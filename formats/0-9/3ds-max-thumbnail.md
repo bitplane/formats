@@ -46,8 +46,6 @@ Later releases are listed on Wikipedia. Whether the preview changed between them
 
 No other reader for the preview was found.
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
 ## Documentation
 
 None found yet.

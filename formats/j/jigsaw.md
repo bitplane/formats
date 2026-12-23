@@ -40,8 +40,8 @@ Names other tools give it: `Jigsaw Puzzle`, `deark: jigsaw_wk`, `JIGSAW :jig:`.
 
 | Version | Date | What changed | Source |
 |---|---|---|---|
-| `.jig` | by 1993 | The puzzle picture | ArchiveTeam wiki |
-| `.sav` | not given | The same, plus a saved game | ArchiveTeam wiki |
+| `.jig` | by 1993 | The puzzle picture | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Jigsaw_(Walter_A._Kuhn)) |
+| `.sav` | not given | The same, plus a saved game | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Jigsaw_(Walter_A._Kuhn)) |
 
 Program versions found: 2.00, 2.14 and 2.17. Whether a version 1 existed isn't known.
 

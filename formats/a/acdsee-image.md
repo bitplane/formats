@@ -45,8 +45,6 @@ By extension: `.apd` or `.acdc`. The ArchiveTeam wiki says both are [TIFF](../t/
 
 No open reader for the layers was found.
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
 ## Documentation
 
 - [ACDSee: supported file formats](https://www.acdsee.com/en/support/file-formats/)

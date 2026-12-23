@@ -54,8 +54,6 @@ Signatures from TrID's definitions:
 | RUNVGA.EXE (DOS) | the kit's own runner; dexvert runs it and takes a screenshot |
 | ScummVM Freescape engine (open source) | partial: its game list names the kit's `THEMAZE.DAT` with the border file `THEMAZE.BDR`, and `DESMAZE.RUN` |
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
 ## Documentation
 
 - Description: <https://en.wikipedia.org/wiki/3D_Construction_Kit>

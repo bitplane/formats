@@ -40,8 +40,6 @@ None recorded yet.
 
 No open reader was found.
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
 ## Documentation
 
 None found yet.

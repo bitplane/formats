@@ -41,12 +41,12 @@ Valid JFIF files begin with  `FF D8 FF E0 ?? ?? 'J' 'F' 'I' 'F' 00`. Some techni
 
 | Version | Date | What changed | Source |
 |---|---|---|---|
-| 1.00 | not known | Little is known about it | [fmt/42](https://pronom.nationalarchives.gov.uk/fmt/42), ArchiveTeam wiki |
-| 1.01 | 10 December 1991 | May have moved the position of reduced-size colour samples to the centre | [fmt/43](https://pronom.nationalarchives.gov.uk/fmt/43), ArchiveTeam wiki |
+| 1.00 | not known | Little is known about it | [fmt/42](https://pronom.nationalarchives.gov.uk/fmt/42), [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/JFIF) |
+| 1.01 | 10 December 1991 | May have moved the position of reduced-size colour samples to the centre | [fmt/43](https://pronom.nationalarchives.gov.uk/fmt/43), [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/JFIF) |
 | 1.02 | 1 September 1992 | Added the optional `JFXX` segment, for thumbnails that are not plain 24-bit RGB | [specification](http://www.textfiles.com/programming/FORMATS/jpegjfif), [fmt/44](https://pronom.nationalarchives.gov.uk/fmt/44) |
 | ITU-T T.871 | May 2011 | Formal standard, essentially version 1.02. An erratum followed in March 2013 | [ITU](https://www.itu.int/rec/T-REC-T.871/en), [Library of Congress](https://www.loc.gov/preservation/digital/formats/fdd/fdd000018.shtml) |
 | ISO/IEC 10918-5 | 2013 | Same text as T.871 | [Library of Congress](https://www.loc.gov/preservation/digital/formats/fdd/fdd000018.shtml) |
-| "2.01" | about 2014 | Written by the Independent JPEG Group's software from release 9a for wide-gamut colour; no specification was found. Some faulty encoders also write 2.01 when they mean 1.02 | ArchiveTeam wiki |
+| "2.01" | about 2014 | Written by the Independent JPEG Group's software from release 9a for wide-gamut colour; no specification was found. Some faulty encoders also write 2.01 when they mean 1.02 | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/JFIF) |
 
 ## What opens it
 

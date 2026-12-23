@@ -64,7 +64,7 @@ None recorded yet.
 
 From Open Rails' loader. Numbers are little-endian.
 
-- 16 bytes: `SIMISA@@@@@@@@@@`, or `SIMISA@F`, a number the loader skips, and `@@@@`; in the second case a zlib stream holds the rest
+- 16 bytes: `SIMISA@@@@@@@@@@`, or `SIMISA@F`, the unpacked size in 4 bytes, and `@@@@`; in the second case a zlib stream holds the rest
 - 4 bytes: `01 00 00 00`
 - 4 bytes each: options, width, height, surface format, number of channels
 - 128 bytes the loader skips

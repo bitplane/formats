@@ -40,8 +40,6 @@ No open reader for the full picture was found.
 |---|---|
 | 3ds Max (closed) | original program: imports the files as shapes, by Autodesk's own help |
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
 ## Documentation
 
 None found yet.
