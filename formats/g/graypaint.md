@@ -36,8 +36,6 @@ Versions 2.0 (2001), 2.1 and 2.2.3 of the program are known.
 
 No open reader for the full picture was found.
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
 | Program | What it does |
 |---|---|
 | GraphicConverter (Macintosh, commercial) | said to import it, according to the ArchiveTeam wiki |

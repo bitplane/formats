@@ -36,8 +36,6 @@ None were found.
 
 No open reader for the full picture was found.
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
 | Program | What it does |
 |---|---|
 | Sharp evaView 1.6 (Windows, closed) | shows the animation; ended in January 2016 |

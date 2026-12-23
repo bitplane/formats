@@ -36,8 +36,6 @@ Versions 1.1 and 2.0 of the program were found; whether the file changed was not
 
 No open reader for the full picture was found.
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
 | Program | What it does |
 |---|---|
 | Elecard Wavelet Image Compressor (Windows, closed) | original program: reads and writes |

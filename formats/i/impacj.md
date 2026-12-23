@@ -36,8 +36,6 @@ None were found.
 
 No open reader was found.
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
 | Program | What it does |
 |---|---|
 | IMJ File Viewer, PICPress (Windows 3.1) | original programs, as demos |

@@ -38,8 +38,6 @@ None were found.
 
 No open reader for the full picture was found.
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
 | Program | What it does |
 |---|---|
 | Graphic Workshop Professional (Windows, commercial) | converts it, according to dexvert |

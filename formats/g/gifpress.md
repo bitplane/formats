@@ -40,8 +40,6 @@ Only version 1.0 of the program was found.
 
 No open reader for the full picture was found.
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
 | Program | What it does |
 |---|---|
 | Gifpress (DOS) | original program: turns the file back into a GIF |

@@ -41,8 +41,6 @@ The ArchiveTeam wiki says that versions 1 to 3 use `.xpr` and version 4 uses `.d
 
 No open reader for the full picture was found.
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
 | Program | What it does |
 |---|---|
 | Microsoft Expression Design (Windows, closed; ended in 2012) | opens `.xpr` and `.design`; exports XAML and JPEG |

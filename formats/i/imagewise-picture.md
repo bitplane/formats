@@ -38,8 +38,6 @@ None were found.
 
 No open reader was found.
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
 | Program | What it does |
 |---|---|
 | [IW2GIF 1.0](http://cd.textfiles.com/swextrav1993/disk1/grprogs/iw2gif.zip), DOS | old converter to GIF |

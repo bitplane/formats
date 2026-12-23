@@ -44,8 +44,6 @@ Names other tools give it: `GIFBLAST bitmap`.
 
 No open reader for the full picture was found.
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
 | Program | What it does |
 |---|---|
 | GIFBLAST (DOS) | original program: with `-D` it turns the file back into a GIF |

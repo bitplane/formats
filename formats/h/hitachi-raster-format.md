@@ -38,8 +38,6 @@ None were found.
 
 No open reader was found.
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
 | Program | What it does |
 |---|---|
 | Image Alchemy (DOS) | reads, according to dexvert, which could not test it |

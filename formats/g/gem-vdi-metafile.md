@@ -45,8 +45,6 @@ As PRONOM lists them:
 
 No open reader that draws all of it was found.
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
 | Program | What it does |
 |---|---|
 | vibe2svg (AI-written decoder in dexvert) | draws the picture; gives no notes and no accuracy |

@@ -39,8 +39,6 @@ Post-5.3.0 databases start with [ASCII](https://fileformats.archiveteam.org/wiki
 
 No open reader for the full picture was found.
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
 | Program | What it does |
 |---|---|
 | Foto-Mosaic-Edda (Windows, closed) | original program |

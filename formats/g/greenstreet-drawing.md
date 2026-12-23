@@ -38,8 +38,6 @@ PRONOM calls it GST Art File 2: [fmt/1878](https://pronom.nationalarchives.gov.u
 
 No open reader for the full picture was found.
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
 | Program | What it does |
 |---|---|
 | dexvert | identifies only |

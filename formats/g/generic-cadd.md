@@ -36,8 +36,6 @@ None were found for the file. Version 6 of the program is from 1992.
 
 No open reader for the full picture was found.
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
 | Program | What it does |
 |---|---|
 | General CADD (Windows, commercial) | the successor: reads the files and saves them as DWG and DXF |
