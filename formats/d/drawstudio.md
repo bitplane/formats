@@ -171,7 +171,7 @@ The last letter of these parts is `P` for the pen or `F` for the fill:
 | `COLP`, `COLF` | one colour, 4 bytes |
 | `PATP`, `PATF` | 8×8 pattern in 8 bytes, then two colours of 4 bytes. It repeats from the corner of the page, not of the object. DrawStudio draws it at one pixel for each pixel of the picture it exports, whatever the resolution |
 | `GRDP`, `GRDF` | a gradient, below |
-| `BMPP`, `BMPF` | u32 number of a bitmap; u32 0 to stretch it over the box around the object, or 1 to repeat it from the top left corner of that box; then two u32 for its size when repeated, in dots per inch across and down. DrawStudio rounds the repeated size down to a whole number of pixels in the picture it exports |
+| `BMPP`, `BMPF` | u32 number of a bitmap; u32 0 to stretch it over the box around the object, or 1 to repeat it from the top left corner of that box; then two u32 for its size when repeated, in dots per inch across and down. DrawStudio rounds the repeated size down to a whole number of pixels in the picture it exports. It can lose one more: a bitmap of 64 pixels at 72 DPI was repeated every 63 pixels in a 72 DPI export |
 | `ENDL`, `ENDR` | 16-byte name of the shape at the start or end of a line, below. Without one the end is flat |
 
 The shapes for the ends of lines are built into the program, so the file only has their names. Each is a filled path whose line points along x, and the numbers were read from its code. Multiply them by half the width of the line, or by 0.667 when the line is thinner than 1.333 points. The tip is at the end of the path, and the line itself is made shorter by the length of the shape. An unknown name gives a flat end.
@@ -241,7 +241,8 @@ A bitmap with the see-through flag leaves out colour 0 of its palette, or white 
 - CU Amiga wrote in 1997 that the converter MetaView would soon support this format. Whether it ever did was not checked.
 - When an object sticks out of the page, DrawStudio Lite shrinks the page it exports so that everything fits. It scales both ways by the same amount, and puts the top left corner of everything at the top left of the picture. Objects that cannot be seen count too, such as a space in a huge size.
 - The values in `ATTH`, and in the fill of a placed bitmap, are sometimes left over from memory. This was only seen where they are not used.
-- Its exports have outlines one pixel too wide, starting one pixel too far up and left. This was the same at 72 and 144 DPI, so it is probably rounding.
+- Its exports have outlines one pixel too wide, starting one pixel too far up and left. This was the same at 72 and 144 DPI, so it is probably rounding. The dashes of a thick line are about a pixel longer too.
+- If the page is not a whole number of pixels, the last row and column of an export can be left white, even where the drawing reaches the edge.
 - In 8-bit colour, on screen and in exports, DrawStudio draws see-through colours as solid. In greyscale and 24-bit colour it blends them.
 
 ## Sources
