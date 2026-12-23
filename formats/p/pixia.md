@@ -58,7 +58,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [Pixia](http://www.pixia.jp/)
+- [Pixia](https://web.archive.org/web/20121229173139/http://www.pixia.jp/) (archived copy)
 
 ## Documentation
 

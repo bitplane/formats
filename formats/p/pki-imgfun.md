@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["pki"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["Chin-Chi Hsu, Speedy Software"]
 first_released: "1993-04-17"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["specification", "samples", "reverse engineering"]
 ---
 
 # PKI (ImgFun)
@@ -32,7 +32,7 @@ PKI files start with ASCII "`PKI100`".
 
 ## Versions and variants
 
-None recorded yet.
+Only one form is known. It came with ImgFun 1.01b; versions 0.99 and 1.00 don't have it.
 
 ## What opens it
 
@@ -78,3 +78,4 @@ Not written yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/PKI_(ImgFun)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PKI_(ImgFun)), CC0
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (PKI/ImgFun bitmap)

@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["2bp"]
 mime_types: []
-platforms: ["Windows"]
-developers: []
+platforms: ["Windows CE"]
+developers: ["Microsoft"]
 first_released: "~1996"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Pocket PC Bitmap
@@ -32,14 +32,14 @@ Not recorded yet.
 
 ## Versions and variants
 
-None recorded yet.
+Microsoft says Windows CE 1.0 and 1.01 only accept 1 or 2 bits per pixel. No other versions are recorded.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Netpbm (C, open source) | decodes the picture: bmptopnm reads it, by the wiki; the file is a Windows bitmap with 2 bits a pixel |
 | XnView | named in its format list, depth unknown |
+| Netpbm bmptopnm | reads, says the wiki |
 
 This comes from an independent secondary source. No files have been opened to test it.
 
@@ -48,8 +48,6 @@ This comes from an independent secondary source. No files have been opened to te
 Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): bmptopnm
 - [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer)
 
 ## Documentation
@@ -69,11 +67,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [BMP](../b/bmp.md): the same layout with other colour depths
 
 ## Technical specification
 
-Not written yet.
+A Windows BMP file with a 40-byte information header and 2 bits per pixel.
 
 ## Open questions and notes
 
@@ -86,3 +84,4 @@ Not written yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Pocket_PC_Bitmap), CC0
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 351
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/PocketPc2bp`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/PocketPc2bp)
+- <https://learn.microsoft.com/en-us/previous-versions/windows/embedded/aa452885(v=msdn.10)>

@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Plan 9"]
+developers: ["Bell Labs"]
 first_released: "1980s?"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # Plan 9 Image
@@ -28,17 +28,22 @@ A Plan 9 image file can be either compressed or uncompressed. The uncompressed f
 
 ## How to recognise it
 
-Not recorded yet.
+No fixed signature. Compressed files begin with the word `compressed` and a line end. Other files begin with five text fields of 12 characters.
 
 ## Versions and variants
 
-None recorded yet.
+| Kind | What differs |
+|---|---|
+| new header | the first field names the colour channels, such as `r8g8b8` |
+| old header | the first field is a number, 0 to 3, for 1, 2, 4 or 8 bits per pixel; no longer recommended |
+
+Either can be compressed. From the [manual page](http://p9f.org/magic/man2html/6/image).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| plan9port topng and page | separate converter |
+| plan9port topng and page | part of the Unix port of the Plan 9 tools; `topng` converts to PNG, `page` shows pictures |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -56,11 +61,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+After the channel field come the corners of the picture's rectangle as decimal text, then the rows. The first pixel is in the high bits of a byte. In a pixel of several bytes the last named channel comes first, so `r8g8b8` is stored blue, green, red. Compressed data is cut into blocks of whole rows, each with its last row number, its length and up to 6000 bytes of LZ77 codes.
 
 ## Open questions and notes
 

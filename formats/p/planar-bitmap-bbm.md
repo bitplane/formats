@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples"]
 ---
 
 # Planar bitmap BBM (PC)
 
-No description yet.
+A `.bbm` picture on the PC, as listed by RECOIL. RECOIL reads it with its ordinary IFF decoder, so it is probably not a separate format from ILBM or PBM.
 
 ## How to recognise it
 
@@ -36,13 +36,13 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: goes to the IFF decoder |
+| RECOIL | reads it as IFF: ILBM, PBM and related kinds; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [RECOIL: list of formats](https://recoil.sourceforge.net/formats.html)
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [ILBM](../i/ilbm.md): the format this seems to be
 
 ## Technical specification
 
-Not written yet.
+See ILBM: a `FORM` of tagged blocks, high byte first.
 
 ## Open questions and notes
 

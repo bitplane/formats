@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["pmbc"]
 mime_types: []
-platforms: ["Black Belt Imagemaster, Amiga"]
-developers: []
-first_released: "1991"
-date_basis: "unsourced estimate"
+platforms: ["Amiga"]
+developers: ["Black Belt Systems"]
+first_released: "<=1991"
+date_basis: "sourced"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["planeMinimizingBitmap"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
+status: researched
+needs: ["versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # Plane Minimizing Bitmap (PMBC)
 
-No description yet.
+A lossless format for 24-bit pictures by Black Belt Systems, made for their Amiga programs Imagemaster and Image Professional.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins `PMBC` (TrID, from 3 files).
 
 ## Versions and variants
 
-None recorded yet.
+The maker said in 1991 that the format could still change without notice. No versions are recorded.
 
 ## What opens it
 
@@ -38,7 +38,7 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-- Notes: only an announcement: lossless 24-bit with 8-bit alpha or a mask; no layout given and called proprietary
+- [AmigaOS wiki: PMBC IFF High-color Image Format](https://wiki.amigaos.net/wiki/PMBC_IFF_High-color_Image_Format): an announcement by the maker, with no layout
 
 ## Samples
 
@@ -54,11 +54,11 @@ No open reader for the full picture was found.
 
 ## Related formats
 
-None recorded yet.
+- [ILBM](../i/ilbm.md): the 24-bit kind is what the maker compared it with
 
 ## Technical specification
 
-Not written yet.
+Not published; the maker called it proprietary. The announcement says it stores 24-bit colour with either 8 bits of alpha or a 1-bit mask, and that it was not yet inside an IFF file.
 
 ## Open questions and notes
 
@@ -66,7 +66,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [AmigaOS wiki: PMBC](https://wiki.amigaos.net/wiki/PMBC_IFF_High-color_Image_Format), notice of 1 December 1991 says it is available now
 - <https://wiki.amigaos.net/wiki/PMBC_IFF_High-color_Image_Format>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Plane Minimizing Bitmap Compression bitmap)
 - <https://aminet.net/search?query=imagemaster>

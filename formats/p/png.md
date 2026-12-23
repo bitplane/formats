@@ -16,8 +16,8 @@ registry_ids:
   loc: ["fdd000153"]
   dexvert: ["png"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # PNG
@@ -38,13 +38,15 @@ Names other tools give it: `Portable Network Graphics`, `PNG image data`, `Mac P
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version | Date | What changed | PRONOM |
+|---|---|---|---|
+| 1.0 | 1996-10-01 (also RFC 2083, January 1997) | first version | [fmt/11](https://pronom.nationalarchives.gov.uk/fmt/11) |
+| 1.1 | 1998-12-31 | clearer gamma and colour rules | [fmt/12](https://pronom.nationalarchives.gov.uk/fmt/12) |
+| 1.2 | 1999-08-11 | adds `iTXt`, for text in any language | [fmt/13](https://pronom.nationalarchives.gov.uk/fmt/13) |
+| second edition | 2003-11-10 | 1.2 rewritten as a W3C and ISO standard | |
+| third edition | 2025-06-24 | adds animation (APNG) and HDR colour (`cICP`) | |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| Portable Network Graphics | 1.0 | [fmt/11](https://pronom.nationalarchives.gov.uk/fmt/11) |
-| Portable Network Graphics | 1.1 | [fmt/12](https://pronom.nationalarchives.gov.uk/fmt/12) |
-| Portable Network Graphics | 1.2 | [fmt/13](https://pronom.nationalarchives.gov.uk/fmt/13) |
+From [Wikipedia](https://en.wikipedia.org/wiki/Portable_Network_Graphics) and the [third edition](https://www.w3.org/TR/png-3/).
 
 ## What opens it
 
@@ -165,3 +167,4 @@ None recorded yet.
 - [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - [oiio](https://github.com/AcademySoftwareFoundation/OpenImageIO)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 358
+- <https://www.w3.org/TR/png-3/>

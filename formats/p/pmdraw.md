@@ -7,8 +7,8 @@ extensions: ["md", "pmd"]
 mime_types: []
 platforms: ["OS/2"]
 developers: []
-first_released: "~1993"
-date_basis: "unsourced estimate"
+first_released: "1992"
+date_basis: "estimate, the oldest date stamp the AI-written notes report in a file"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,21 +16,27 @@ registry_ids:
   loc: []
   dexvert: ["pmDraw"]
 opened_by: "AI-written decoder only"
-status: draft
-needs: ["date", "versions", "specification", "reverse engineering"]
+status: researched
+needs: []
 ---
 
 # PmDraw (OS/2)
 
-No description yet.
+The drawing format of PmDraw, a shareware program for OS/2. A file holds one or more pages of shapes, often clip art.
 
 ## How to recognise it
 
-Names other tools give it: `PMDraw drawing/presentation`.
+Begins `ACW RFW` and a zero byte (TrID, from 73 files).
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Years of the files |
+|---|---|
+| 23 | 1992 |
+| 25 | 1993 |
+| 26 | 1993-1994 |
+
+From the AI-written notes listed below.
 
 ## What opens it
 
@@ -42,7 +48,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [dexvert: `pmDraw.txt`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2svg/pmDraw/pmDraw.txt): AI-written notes on the layout
 
 ## Samples
 
@@ -56,11 +62,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+According to the AI-written notes, the only layout found: low byte first. The header holds the version, a date, and the number of fonts and pages. Next come the offsets of the pages and a list of font names. Newer versions add a palette and paths.
 
 ## Open questions and notes
 
@@ -68,6 +74,7 @@ Not written yet.
 
 ## Sources
 
-- Date: no source
+- Date: [dexvert: `pmDraw.txt`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2svg/pmDraw/pmDraw.txt)
 - [dexvert: `bin/vibe2svg/pmDraw/pmDraw.txt`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2svg/pmDraw/pmDraw.txt)
 - <https://discmaster.textfiles.com/view/15463/OS2PRO194.ISO/os2/wps/graphic/pmdraw/pmdraw.hlp>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (PMDraw drawing/presentation)

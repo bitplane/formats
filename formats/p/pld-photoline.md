@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["pld"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows", "macOS"]
+developers: ["Computerinsel (Gerhard and Martin Huber)"]
 first_released: ">=1996"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["photoLinePLD"]
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["specification", "reverse engineering"]
 ---
 
 # PLD (PhotoLine)
@@ -32,7 +32,14 @@ Names other tools give it: `PhotoLine :pld:`.
 
 ## Versions and variants
 
-None recorded yet.
+| Program version | Date | What changed |
+|---|---|---|
+| first | January 1996 | Atari ST |
+| 2.2 | mid-1997 | first Windows version |
+| 2.30 | not found | last Atari version |
+| 26.0 | 2026-12-05 | newest at the time of writing |
+
+From [Wikipedia](https://en.wikipedia.org/wiki/PhotoLine). Changes to the file itself are not recorded.
 
 ## What opens it
 
@@ -49,7 +56,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 Not all of these have been checked against the table above.
 
-- [PhotoLine](https://www.pl32.com/)
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
 
 ## Documentation
@@ -72,11 +78,11 @@ Not all of these have been checked against the table above.
 
 ## Related formats
 
-None recorded yet.
+- PhotoLine's folder index, `.plb`, begins `Photo Line Browsefile` (TrID); it has no page here.
 
 ## Technical specification
 
-Not written yet.
+Not published. The file holds layers of pixels and shapes. A finished copy of the picture is stored inside as a JPEG or PNG.
 
 ## Open questions and notes
 
@@ -90,3 +96,5 @@ Not written yet.
 - <https://www.pl32.com/>
 - <http://www.pl32.com/forum3/viewforum.php?f=14>
 - <https://newsgroup.xnview.com/viewtopic.php?p=86053>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (PhotoLine32 Document)
+- <https://en.wikipedia.org/wiki/PhotoLine>

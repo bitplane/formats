@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["pmXV"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # PM (XV image)
@@ -30,20 +30,27 @@ To be clear, this is not XV's native image format. But we need a name for it, an
 
 ## How to recognise it
 
-Files begin with a signature consisting of ASCII characters "`VIEW`" or "`WEIV`".
-
-Names other tools give it: `PM XV bitmap`, `deark: pm_xv`, `PM :pm:`.
+`VIEW` means high byte first, `WEIV` low byte first.
 
 ## Versions and variants
 
-None recorded yet.
+| Pixel kind | Code |
+|---|---|
+| `PM_A` | 0x8000 |
+| `PM_C`, bytes | 0x8001 |
+| `PM_S` | 0x8002 |
+| `PM_I` | 0x8004 |
+| `PM_F` | 0xC004 |
+
+From [XV's source](https://github.com/jasper-software/xv/blob/main/src/xvpm.c). No version numbers are used.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture: marked experimental; other pixel types refused |
+| deark | reads byte pixels with 1 or 3 planes and one band; refuses the rest; marked experimental |
 | XnView | named in its format list, depth unknown |
+| XV | reads and writes |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -52,13 +59,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XV](http://www.trilon.com/xv/)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
-None found yet.
+- [XV: `xvpm.c`](https://github.com/jasper-software/xv/blob/main/src/xvpm.c), with the header layout
 
 ## Samples
 
@@ -70,11 +74,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+The header is seven 32-bit numbers: signature, planes, rows, columns, bands, pixel kind and comment length. The picture follows, one plane after another, not compressed. The comment comes last.
 
 ## Open questions and notes
 
@@ -86,3 +90,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PM_(XV_image)), CC0
 - [deark: `modules/misc2.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 318
+- <https://github.com/jasper-software/xv/blob/main/src/xvpm.c>

@@ -652,7 +652,7 @@
 | <=1991 | [PGF (Portfolio Graphics)](formats/p/pgf-portfolio-graphics.md) | pgf | raster | open tool |
 | 1991 | [PGX (Portfolio)](formats/p/pgx-portfolio.md) | pgx | raster | open tool |
 | <=1991 | [PixFolio catalog](formats/p/pixfolio-catalog.md) | cat cix | document, catalogue or container | open tool |
-| 1991 | [Plane Minimizing Bitmap (PMBC)](formats/p/plane-minimizing-bitmap.md) | pmbc | raster | nothing found |
+| <=1991 | [Plane Minimizing Bitmap (PMBC)](formats/p/plane-minimizing-bitmap.md) | pmbc | raster | nothing found |
 | 1991 | [ProShape](formats/p/proshape.md) | psp | vector | nothing found |
 | ~1991 | [Psion PIC](formats/p/psion-pic.md) | pic | raster | open tool |
 | ~1991 | [Q0](formats/q/q0.md) | fal q0 rgb | raster | closed program only |
@@ -743,6 +743,7 @@
 | ~1992 | [PIC2](formats/p/pic2.md) | p2 | raster | open tool |
 | ~1992 | [Picture Catalog (Spinnaker .CAT)](formats/p/picture-catalog.md) | cat | raster | open tool |
 | 1992 | [Picture Packer](formats/p/picture-packer.md) | pp1 pp2 pp3 pac | raster | open tool |
+| 1992 | [PmDraw (OS/2)](formats/p/pmdraw.md) | md pmd | vector | AI-written decoder only |
 | ~1992? | [Portfolio catalog](formats/p/portfolio-catalog.md) | fdb | document, catalogue or container | nothing found |
 | 1992 | [PowerAlbum](formats/p/poweralbum.md) | alb | document, catalogue or container | nothing found |
 | 1992 | [Print Artist](formats/p/print-artist.md) | gfx pa pra | raster and vector | nothing found |
@@ -835,7 +836,6 @@
 | 1993 | [PICTRIS PIC](formats/p/pictris-pic.md) | pic | raster | open tool |
 | <=1993 | [PixArt](formats/p/pixart.md) | pix | raster | open tool |
 | 1993-04-17 | [PKI (ImgFun)](formats/p/pki-imgfun.md) | pki | raster | nothing found |
-| ~1993 | [PmDraw (OS/2)](formats/p/pmdraw.md) | md pmd | vector | AI-written decoder only |
 | ~1993 | [Prism Paint](formats/p/prism-paint.md) | pnt tpi | raster | open tool |
 | 1993 | [ProtoCAD 3D drawing](formats/p/protocad-3d-drawing.md) | pcf | vector | nothing found |
 | ?1993 | [QDV (Random Dot Software)](formats/q/qdv-random-dot-software.md) | qdv | raster | open tool |
@@ -1507,7 +1507,7 @@
 | ~2005 | [NPZ (Npic)](formats/n/npz-npic.md) | npz | scientific or geospatial | open tool |
 | 2005 | [OME-TIFF](formats/o/ome-tiff.md) | ome.tiff | scientific or geospatial | library |
 | 2005 | [OpenDocument Drawing](formats/o/opendocument-drawing.md) | odg fodg otg | vector | library |
-| 2005 | [PlayStation GIM (PSP / PS3)](formats/p/playstation-gim.md) | gim | texture | open tool |
+| >=2005 | [PlayStation GIM (PSP / PS3)](formats/p/playstation-gim.md) | gim | texture | open tool |
 | ~2005 | [PNG Plus](formats/p/png-plus.md) | png | raster | nothing found |
 | 2005 | [Sony SR2](formats/s/sony-sr2.md) | sr2 | camera raw | library |
 | ~2005 | [SRF (Garmin vehicle)](formats/s/srf-garmin-vehicle.md) | srf | raster | library |
@@ -1892,6 +1892,8 @@
 - Graphics 7: see [Atari 8-bit ANTIC / GTIA screen dump](formats/a/atari-8-bit-antic-gtia-screen-dump.md)
 - Graphics 8: see [Atari 8-bit ANTIC / GTIA screen dump](formats/a/atari-8-bit-antic-gtia-screen-dump.md)
 - Graphics 9: see [Atari 8-bit ANTIC / GTIA screen dump](formats/a/atari-8-bit-antic-gtia-screen-dump.md)
+- Graphics Image Map: see [PlayStation GIM (PSP / PS3)](formats/p/playstation-gim.md)
+- Graphics Texture Format: see [PlayStation 3 GTF](formats/p/playstation-3-gtf.md)
 - HD Photo: see [JPEG XR](formats/j/jpeg-xr.md)
 - HGB: see [Amstrad CPC HinterGrundBild](formats/a/amstrad-cpc-hintergrundbild.md)
 - HGR: see [Apple II lo-res / hi-res screen dump](formats/a/apple-ii-lo-res-hi-res-screen-dump.md)

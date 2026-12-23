@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["pmd"]
 mime_types: []
 platforms: ["Atari 8-bit"]
-developers: []
+developers: ["Henryk Karpowicz"]
 first_released: "?1995"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["pmd"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # PMG Designer
@@ -32,21 +32,15 @@ Names other tools give it: `PMG Designer bitmap`.
 
 ## Versions and variants
 
-None recorded yet.
+Only one form is known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: sprites of several shapes, plain |
+| RECOIL | reads; guesses whether pairs of sprites are combined for more colours, since the file doesn't say; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
@@ -64,11 +58,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+A sheet of player and missile shapes, the sprites of the Atari 8-bit computers. After the signature come four colours, the number of sprites (1 to 4), two numbers that multiply to the number of shapes, and the height (up to 48). The shapes follow from offset 11, one byte for each row. From [RECOIL's `recoil.fu`, line 17284](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L17284).
 
 ## Open questions and notes
 

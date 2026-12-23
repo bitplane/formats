@@ -1,14 +1,14 @@
 ---
 id: playstation-gim
 name: "PlayStation GIM (PSP / PS3)"
-also_known_as: []
+also_known_as: ["Graphics Image Map"]
 kinds: ["texture"]
 extensions: ["gim"]
 mime_types: []
-platforms: ["PlayStation"]
-developers: []
-first_released: "2005"
-date_basis: "sourced"
+platforms: ["PlayStation Portable", "PlayStation 3"]
+developers: ["Sony"]
+first_released: ">=2005"
+date_basis: "sourced limit; the PlayStation Portable came out then"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,21 +16,26 @@ registry_ids:
   loc: []
   dexvert: ["psxGIM"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # PlayStation GIM (PSP / PS3)
 
-No description yet.
+A texture file used in PlayStation Portable and PlayStation 3 games.
 
 ## How to recognise it
 
-Names other tools give it: `PlayStation Graphics Image Map`, `image:Psp.GimFormat`.
+Begins `MIG` when the low byte comes first. When the high byte comes first it begins with a zero byte and `GIM1.00` (TrID).
 
 ## Versions and variants
 
-None recorded yet.
+| Kind | Byte order |
+|---|---|
+| `MIG` | low byte first |
+| `GIM` | high byte first |
+
+From [GARbro (shiikwi fork)](https://github.com/shiikwi/GARbro).
 
 ## What opens it
 
@@ -57,19 +62,20 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+A 16-byte header and then blocks, each with a type, its size, the distance to the next block and its header size. Type 4 is the picture and 5 the palette. The picture block gives the colour format, pixel order, width, height and bits per pixel. The pixel order can be plain rows or tiles made for the console.
 
 ## Open questions and notes
 
-None recorded yet.
+- The date is that of the PlayStation Portable.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/PlayStation_Portable>
 - <https://github.com/nickworonekin/puyotools>
-- `sources/p3/garbro/repo/out/Psp_ArcGim.cs` (survey file; public link needed) (github.com/shiikwi/GARbro)
+- <https://github.com/shiikwi/GARbro> (`Psp_ArcGim.cs`)
 - [dexvert: `src/format/image/psxGIM.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/psxGIM.js)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (PlayStation Graphics Image Map)

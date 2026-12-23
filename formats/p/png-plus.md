@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["png"]
 mime_types: ["image/png"]
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Microsoft"]
 first_released: "~2005"
 date_basis: "estimate, with a sourced limit of <=2006"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "samples", "reverse engineering"]
 ---
 
 # PNG Plus
@@ -26,11 +26,11 @@ PNG Plus or Portable Network Graphics Plus (.png+) is a valid [PNG](../p/png.md)
 
 ## How to recognise it
 
-Not recorded yet.
+An ordinary PNG file with a `cpIp` chunk near the end.
 
 ## Versions and variants
 
-None recorded yet.
+No versions are recorded. It took the place of the older MIX format in Picture It! and Digital Image.
 
 ## What opens it
 
@@ -58,11 +58,12 @@ None recorded yet.
 
 ## Original software
 
-- Best starting point available: nothing found yet
+- [Microsoft Digital Image Starter 2006](https://web.archive.org/web/20100222220057/http://download.microsoft.com/download/7/c/1/7c156099-eb1e-4046-9c38-b5eef806f0bc/DigitalImageStarter06.exe) (archived)
 
 ## Related formats
 
-None recorded yet.
+- [PNG](../p/png.md)
+- [MIX](../m/mix-picture-it.md): the format it replaced
 
 ## Technical specification
 
@@ -88,3 +89,4 @@ PNG Plus files have a OLE container near the end of a PNG file in the cpIp chunk
 - Date: <http://fileformats.archiveteam.org/wiki/PNG_Plus>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PNG_Plus), CC0
 - <https://exiftool.org/forum/index.php?msg=83540>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (PNG Plus)

@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "samples"]
 ---
 
 # Playback Bitmap Sequence
 
-No description yet.
+A picture or animation file known only from XnView's list.
 
 ## How to recognise it
 
-Not recorded yet.
+According to PNGCrushCS: begins with the text `BMSWinPlay`.
 
 ## Versions and variants
 
@@ -45,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+- [PNGCrushCS: `PlaybackBitmapSequenceFile.cs`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/PlaybackBitmapSequence/PlaybackBitmapSequenceFile.cs): the only layout found, worked out from XnView's converter
 
 ## Samples
 
@@ -57,15 +57,15 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [BMP](../b/bmp.md): the picture inside
 
 ## Technical specification
 
-Not written yet.
+The only layout found is from PNGCrushCS, which worked it out from XnView's converter. After the ten letters come six bytes of unknown meaning and then a complete BMP file. Whether real files hold several pictures is not known.
 
 ## Open questions and notes
 
-None recorded yet.
+- TrID has no definition for it.
 
 ## Sources
 

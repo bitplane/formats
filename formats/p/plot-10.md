@@ -6,7 +6,7 @@ kinds: ["vector"]
 extensions: []
 mime_types: []
 platforms: []
-developers: []
+developers: ["Tektronix"]
 first_released: "1972"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # PLOT-10
@@ -28,17 +28,17 @@ Details on the format associated with such long-obsolete devices could be diffic
 
 ## How to recognise it
 
-Not recorded yet.
+No signature: the file is a copy of what was sent to the terminal.
 
 ## Versions and variants
 
-None recorded yet.
+There is no single file layout. Tektronix gave no rules for saving the commands, so each program made its own kind of file ([FileFormat.info](http://www.fileformat.info/format/plot10/egff.htm)).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GNU plotutils tek2plot | separate converter: reads Tektronix 4014 graphics files |
+| GNU plotutils tek2plot | reads saved terminal files and turns them into other plotter and picture formats; not files that ask the terminal questions |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -62,11 +62,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+A stream of control codes and coordinates for a drawing terminal. The screen has 1024 positions across. The commands move or draw to a point, write text or clear the screen.
 
 ## Open questions and notes
 
@@ -77,3 +77,5 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/PLOT-10>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PLOT-10), CC0
 - <https://www.gnu.org/software/plotutils/manual/en/html_node/tek2plot.html>
+- <https://www.fileformat.info/format/plot10/egff.htm>
+- <http://www.gaeinc.com/plot10.html>
