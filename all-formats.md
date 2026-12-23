@@ -1,6 +1,6 @@
 # All formats
 
-1795 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+1797 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -932,6 +932,7 @@
 | 1994 | [SmartDraw](formats/s/smartdraw.md) | sdr sdt | vector | closed program only |
 | ~1994 | [TCW (TurboCAD Windows)](formats/t/tcw-turbocad-windows.md) | tcw | vector | AI-written decoder only |
 | 1994 | [TIM (PlayStation graphics)](formats/t/tim-playstation-graphics.md) | tim | texture | library |
+| <=1994 | [TRIM (Imagemaster)](formats/t/trim-imagemaster.md) |  | raster | closed program only |
 | ~1994 | [Visual CADD drawing and symbol](formats/v/visual-cadd-drawing-and-symbol.md) | vcd vcs | vector | closed program only |
 | 1994 | [VRML](formats/v/vrml.md) | wrl | 3D model or scene | open tool |
 | ~1994 | [Winzle Puzzle](formats/w/winzle-puzzle.md) | wzl | raster | open tool |
@@ -983,6 +984,7 @@
 | ~1995 | [ICEDraw](formats/i/icedraw.md) | idf | text or character art | open tool |
 | 1995 | [Icon library (Easy Icons)](formats/i/icon-library-easy-icons.md) | icl | icon or cursor | open tool |
 | ~1995 | [ImageMagick TXT pixel enumeration](formats/i/imagemagick-txt-pixel-enumeration.md) | txt | text or character art | library |
+| <=1995 | [Imagemaster mask](formats/i/imagemaster-mask.md) | msk | raster | closed program only |
 | ~1995 | [INT95a](formats/i/int95a.md) | int | raster | open tool |
 | 1995 | [Interlace Graphics Editor](formats/i/interlace-graphics-editor.md) | ige | raster | open tool |
 | ~1995 | [JEOL TEM image](formats/j/jeol-tem-image.md) | dat img par | scientific or geospatial | open tool |
@@ -1803,6 +1805,7 @@
 ## Other names
 
 - 1SC: see [Bio-Rad Gel 1SC](formats/b/bio-rad-gel-1sc.md)
+- 24-bit TRIM: see [TRIM (Imagemaster)](formats/t/trim-imagemaster.md)
 - 3D Studio MAX scene preview: see [3DS Max thumbnail](formats/0-9/3ds-max-thumbnail.md)
 - 3D Virtual Studio: see [3D Construction Kit graphics](formats/0-9/3d-construction-kit-graphics.md)
 - 3Dc: see [DirectDraw Surface](formats/d/directdraw-surface.md)
@@ -2163,6 +2166,7 @@
 - IM: see [LabEye IM (IFUNC)](formats/l/labeye-im.md)
 - IMAG: see [CD-I IFF IMAG](formats/c/cd-i-iff-imag.md)
 - IMG: see [KONTRON](formats/k/kontron.md)
+- IMMK: see [Imagemaster mask](formats/i/imagemaster-mask.md)
 - IMS: see [Bitplane Imaris IMS](formats/b/bitplane-imaris-ims.md)
 - INCITS 379: see [ANSI 379](formats/a/ansi-379.md)
 - INCITS 381: see [ANSI 381](formats/a/ansi-381.md)

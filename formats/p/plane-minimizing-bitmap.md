@@ -65,6 +65,8 @@ None from the makers with a layout was found. The one below was worked out for t
 ## Related formats
 
 - [ILBM](../i/ilbm.md): the 24-bit kind is what the maker compared it with
+- [TRIM](../t/trim-imagemaster.md): another lossless format by the same maker, usually smaller
+- [Imagemaster mask](../i/imagemaster-mask.md): the same masks in a file of their own
 
 ## Technical specification
 
