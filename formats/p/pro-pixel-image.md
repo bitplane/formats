@@ -48,7 +48,6 @@ None found.
 
 - Pro Pixel 2D (2000); Windows 32-bit; full program
 - Where: Pro Pixel 2D disc and a 1.70 upgrade on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

@@ -55,7 +55,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - RollerCoaster Tycoon 2; Windows 32-bit; game; the format owner's own
 - Where: no copy found by title on archive.org
-- Best starting point available: only a viewer or converter
 - Remark: which of the games reads the file was not checked
 
 ## Related formats

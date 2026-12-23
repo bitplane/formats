@@ -60,7 +60,6 @@ None from the maker. [libstaroffice](https://github.com/fosnola/libstaroffice) i
 
 - StarOffice 5.1 (1999); Windows; full program
 - Where: StarOffice 5.1 (1999) and the StarOffice 8 trial on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

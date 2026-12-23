@@ -72,7 +72,6 @@ See also [KQP](../k/kqp.md).
 
 - PICView 2 and 3.21; Windows 16-bit; viewer; the format owner's own
 - Where: no copy found by title on archive.org
-- Best starting point available: only a viewer or converter
 - Remark: PICPress, which writes the format, is known in demo form
 
 ## Related formats

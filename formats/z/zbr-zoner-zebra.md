@@ -71,7 +71,6 @@ Not all of these have been checked against the table above.
 
 - Zebra for Windows; Windows 16-bit
 - Where: no copy found by title on archive.org
-- Best starting point available: only sample files
 - Remark: no copy found
 
 ## Related formats

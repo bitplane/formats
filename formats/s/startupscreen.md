@@ -48,7 +48,6 @@ None recorded yet.
 ## Original software
 
 - StUpCr (1986); classic Mac
-- Best starting point available: nothing found yet
 - Remark: program named, no copy found
 
 ## Related formats

@@ -49,7 +49,6 @@ None found yet.
 - Baldies (1995); DOS, Windows; game; the format owner's own
 - Where: Baldies is on archive.org (Baldies-bdm, box, disc and manual)
 - Exports: no export known; screens of the running game would be the comparison
-- Best starting point available: only a viewer or converter
 
 ## Related formats
 

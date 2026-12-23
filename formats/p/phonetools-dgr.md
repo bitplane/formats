@@ -54,7 +54,6 @@ None recorded yet.
 
 - BVRP PhoneTools 1.05 (1997); Windows; full program
 - Where: BVRP Software PhoneTools 1.05-02 on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

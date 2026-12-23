@@ -52,7 +52,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-- Best starting point available: nothing found yet
+None recorded yet.
 
 ## Related formats
 

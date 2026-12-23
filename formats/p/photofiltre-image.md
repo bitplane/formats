@@ -56,7 +56,6 @@ This comes from an independent secondary source. No files have been opened to te
 - PhotoFiltre Studio, PhotoFiltre 6.2.6; Windows 32-bit; full program
 - Where: PhotoFiltre Studio from its maker's site; the freeware PhotoFiltre opens compressed PFI since 6.2.6 (2006)
 - Exports: other formats through Save As in the program itself
-- Best starting point available: a program that writes it
 
 ## Related formats
 

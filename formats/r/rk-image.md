@@ -59,7 +59,6 @@ None recorded yet.
 ## Original software
 
 - RK Image; not stated
-- Best starting point available: nothing found yet
 - Remark: the RKIVE item on archive.org is a file packer; no picture support is stated
 
 ## Related formats

@@ -48,7 +48,6 @@ None found yet.
 
 - PageStream; Amiga, classic Mac
 - Where: no copy found by title on archive.org
-- Best starting point available: nothing found yet
 - Remark: no copy found by title
 
 ## Related formats

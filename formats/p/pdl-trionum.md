@@ -59,7 +59,6 @@ None found yet.
 
 - PEP 1.3 and 1.7; DOS; shareware
 - Where: no copy found by title on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

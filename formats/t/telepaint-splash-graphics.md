@@ -76,7 +76,6 @@ Not all of these have been checked against the table above.
 - TelePaint 3.0 (1989); DOS; full program
 - Where: the converter TPCONVRT.EXE is also in dexvert's repository; TelePaint Version 3.0 on archive.org
 - Exports: TPCONVRT.EXE, included with TelePaint 3.0, converts to PCX
-- Best starting point available: a program that writes it
 - Remark: its own converter to PCX is there too
 
 ## Related formats

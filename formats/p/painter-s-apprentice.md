@@ -58,7 +58,6 @@ None recorded yet.
 
 - Painter's Apprentice; DOS; shareware
 - Where: shareware copy on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

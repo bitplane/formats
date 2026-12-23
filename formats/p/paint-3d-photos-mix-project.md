@@ -47,7 +47,6 @@ None recorded yet.
 ## Original software
 
 - Paint 3D, Photos; Windows
-- Best starting point available: nothing found yet
 
 ## Related formats
 

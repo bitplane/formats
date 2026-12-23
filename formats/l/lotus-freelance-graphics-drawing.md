@@ -58,7 +58,6 @@ None found.
 - Freelance Graphics 1.0 for Windows (1991); Windows 16-bit; not stated
 - Where: Freelance Graphics 1.0 (1991) and 2.0 for Windows on archive.org
 - Exports: Freelance itself saves PowerPoint
-- Best starting point available: a program that writes it
 - Remark: whether it writes the DOS version's drawings was not checked
 
 ## Related formats

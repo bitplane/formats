@@ -60,7 +60,6 @@ None recorded yet.
 
 - Genuine Fractals 2.0; classic Mac (PowerPC); full program
 - Where: Genuine Fractals 2.0 AltaMira Group Macintosh PowerPC on archive.org
-- Best starting point available: a program that writes it
 - Remark: a Photoshop plug-in, so Photoshop is needed too
 
 ## Related formats

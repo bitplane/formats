@@ -76,7 +76,6 @@ Not all of these have been checked against the table above.
 
 - LEADCOMP and LEADECOM; DOS; full program
 - Where: leadecom also sits in dexvert's repository, and LEADTOOLS demos of 1993 and 1994 are on archive.org; leadecom (DOS decompressor), used by dexvert
-- Best starting point available: a program that writes it
 
 ## Related formats
 

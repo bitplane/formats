@@ -55,7 +55,6 @@ None recorded yet.
 ## Original software
 
 - PCX-to-Executable 1.00; DOS; shareware
-- Best starting point available: a program that writes it
 
 ## Related formats
 

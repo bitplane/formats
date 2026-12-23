@@ -59,7 +59,6 @@ None found.
 
 - Lotus Ami Pro 1.2, 3.0 and 3.1; Windows 16-bit; full program
 - Where: Lotus Ami Pro 1.2 for Windows is on archive.org; KeyView Pro, the converter dexvert runs, is there as KeyViewPro
-- Best starting point available: a program that writes it
 - Remark: KeyView Pro, a third party's viewer, is on archive.org too
 
 ## Related formats

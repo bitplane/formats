@@ -57,7 +57,6 @@ None recorded yet.
 
 - PCX2BLK, and the WGT library; DOS; full program
 - Where: no copy found by title on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

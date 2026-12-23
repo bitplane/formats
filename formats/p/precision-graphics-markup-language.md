@@ -53,7 +53,6 @@ None recorded yet.
 
 ## Original software
 
-- Best starting point available: nothing found yet
 - Remark: a published W3C Note
 
 ## Related formats

@@ -48,7 +48,6 @@ None found yet.
 
 - CoMa for the Mac; classic Mac; not stated
 - Where: CoMa for the Mac is offered on applefritter (CoMa_Mac.sit); the Atari version is listed on atarimania
-- Best starting point available: a program that writes it
 - Remark: whether the Mac version writes the Atari page file was not checked
 
 ## Related formats

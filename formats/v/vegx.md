@@ -46,7 +46,7 @@ No open reader for the full picture was found.
 
 ## Original software
 
-- Best starting point available: nothing found yet
+None recorded yet.
 
 ## Related formats
 

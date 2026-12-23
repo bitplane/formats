@@ -63,7 +63,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - DAUB 1.24 (1993); Windows 16-bit; shareware; can export EPS: [archive.org](https://archive.org/details/DAUB124_ZIP)
 - DAUB 1.5 (1994); Windows 16-bit; shareware: [archive.org](https://archive.org/details/DAUB15_ZIP)
-- Best starting point available: a program that writes it
 
 ## Related formats
 

@@ -91,7 +91,6 @@ Not all of these have been checked against the table above.
 
 - Harvard Graphics 3.0; DOS; not stated
 - Where: Harvard Graphics 3.0 on archive.org
-- Best starting point available: a program that writes it
 - Remark: the item does not say whether it is the DOS or the Windows edition
 
 ## Related formats

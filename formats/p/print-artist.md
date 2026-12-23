@@ -71,7 +71,6 @@ Not all of these have been checked against the table above.
 
 - Print Artist 4.0 (1996); Windows; full program
 - Where: Print Artist Version 4.0 (PC) | Disc Dump and Scans on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

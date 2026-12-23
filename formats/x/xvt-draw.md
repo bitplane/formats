@@ -63,7 +63,6 @@ None recorded yet.
 
 - XVT-Draw 1.5 (1990); DOS or Windows, not stated which; full program
 - Where: XVT-Draw 1.5 (1990) on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

@@ -86,7 +86,6 @@ Not all of these have been checked against the table above.
 
 - Xerox Pagis Pro 97; Windows 32-bit; full program
 - Where: Pagis Pro 97
-- Best starting point available: a program that writes it
 
 ## Related formats
 

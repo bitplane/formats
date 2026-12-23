@@ -50,7 +50,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-- Best starting point available: only sample files
+None recorded yet.
 
 ## Related formats
 

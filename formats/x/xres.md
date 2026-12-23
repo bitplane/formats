@@ -55,7 +55,6 @@ None found yet.
 
 - xRes 3.0; classic Mac; full program
 - Where: Macromedia xRes v2.0 Demo on archive.org
-- Best starting point available: a program that writes it
 - Remark: a Windows demo of 2.0 is on archive.org; whether it saves is not stated
 
 ## Related formats

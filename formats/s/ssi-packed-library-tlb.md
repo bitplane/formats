@@ -54,7 +54,6 @@ None found that could be read. The converter TLB2BMP has [a text file](http://fr
 
 - TLB2BMP; DOS; converter; a third party's
 - Where: the converter TLB2BMP.EXE is in dexvert's repository; the games were not looked for further
-- Best starting point available: only a viewer or converter
 
 ## Related formats
 

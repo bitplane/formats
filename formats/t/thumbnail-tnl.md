@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-- Best starting point available: nothing found yet
+None recorded yet.
 
 ## Related formats
 

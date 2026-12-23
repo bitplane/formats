@@ -66,7 +66,6 @@ None recorded yet.
 ## Original software
 
 - Picroma Plasma; Windows
-- Best starting point available: nothing found yet
 - Remark: the Cube World item recorded before is a game; whether it holds such files is not known
 
 ## Related formats

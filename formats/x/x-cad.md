@@ -58,7 +58,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 - X-CAD Pro; Amiga; not stated
 - Where: "X-CAD Pro (Amiga)" on archive.org (title search)
 - Exports: DXF, IFF, PostScript and Aegis, from the program itself
-- Best starting point available: a program that writes it
 
 ## Related formats
 

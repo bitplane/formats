@@ -52,7 +52,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - Fax Cover Page Editor; Windows; part of Windows
 - Where: made by Microsoft's Fax Cover Page Editor, part of Windows
-- Best starting point available: a program that writes it
 
 ## Related formats
 

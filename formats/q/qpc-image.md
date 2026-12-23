@@ -55,7 +55,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 - QPCVGA; DOS; viewer; the format owner's own
 - Where: the viewer QPCVGA.EXE is in dexvert's repository
 - Exports: screenshots only, by dexvert's script for the original viewer
-- Best starting point available: only a viewer or converter
 
 ## Related formats
 

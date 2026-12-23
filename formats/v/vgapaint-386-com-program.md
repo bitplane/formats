@@ -56,7 +56,6 @@ None recorded yet.
 
 - VGA Paint, VGAP11; DOS; shareware
 - Where: VGA Paint shareware on archive.org; whether it is this program was not checked
-- Best starting point available: a program that writes it
 - Remark: not confirmed that this is VGAPaint 386
 
 ## Related formats

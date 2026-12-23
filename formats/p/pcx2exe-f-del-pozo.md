@@ -64,7 +64,6 @@ None found yet.
 ## Original software
 
 - PCX2EXE 1.0 beta; DOS; full program
-- Best starting point available: a program that writes it
 
 ## Related formats
 

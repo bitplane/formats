@@ -76,7 +76,6 @@ No open reader that draws all of it was found.
 ## Original software
 
 - GEM and its drawing programs, on WinWorld; DOS, Atari ST; full program
-- Best starting point available: a program that writes it
 - Remark: the archive.org item recorded before is only a symbol pack
 
 ## Related formats

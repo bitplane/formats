@@ -77,7 +77,6 @@ Related:
 
 - Actor 3.x and 4.1; Windows 16-bit; full program
 - Where: Actor 3.x and 4.1 at WinWorld (library, not a viewer)
-- Best starting point available: only sample files
 - Remark: a programming language; whether it carries the ObjectGraphics library was not checked
 
 ## Related formats

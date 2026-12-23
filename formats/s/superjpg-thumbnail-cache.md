@@ -53,7 +53,6 @@ No open reader for the full picture was found.
 
 - SuperJPG (1997); Windows; shareware
 - Where: SuperJPG (1997) on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

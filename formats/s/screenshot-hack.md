@@ -62,7 +62,6 @@ None recorded yet.
 - ScreenShot Hack (2002); Palm OS; shareware
 - Where: 2002 copy on archive.org
 - Exports: the program itself converts its captures to BMP, GIF or JPEG on a memory card
-- Best starting point available: a program that writes it
 
 ## Related formats
 

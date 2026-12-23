@@ -69,7 +69,6 @@ None found.
 ## Original software
 
 - Satori; Windows
-- Best starting point available: only sample files
 - Remark: no copy found; the archive.org item recorded before is a tile game
 
 ## Related formats

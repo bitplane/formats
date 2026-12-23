@@ -54,7 +54,6 @@ None recorded yet.
 
 - StuffIt Deluxe 9 (2004); macOS; full program
 - Where: StuffIt Deluxe 9, 11 and 2009 on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

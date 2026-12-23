@@ -56,7 +56,6 @@ None recorded yet.
 ## Original software
 
 - VGA Paint, VGAP11; DOS; shareware
-- Best starting point available: a program that writes it
 - Remark: not confirmed that this is VGAPaint 386
 
 ## Related formats

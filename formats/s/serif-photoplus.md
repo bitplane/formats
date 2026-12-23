@@ -65,7 +65,6 @@ None recorded yet.
 
 - PhotoPlus 6 (1999); Windows 32-bit; full program, freeware
 - Where: Serif PhotoPlus 6 (2005) on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

@@ -56,7 +56,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Original software
 
 - Windows itself; Windows; part of Windows
-- Best starting point available: a program that writes it
 
 ## Related formats
 

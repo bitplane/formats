@@ -48,7 +48,6 @@ None recorded yet.
 
 - OmniForm 5.0 (2003); Windows 32-bit; full program
 - Where: ScanSoft OmniForm 5.0 on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

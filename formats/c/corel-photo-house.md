@@ -71,7 +71,6 @@ None recorded yet.
 
 - Corel Photo House 1.0 (1997, Dutch); Windows 32-bit; full program
 - Where: Corel Print House 2 & Photo House (Dutch) cd-rom on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

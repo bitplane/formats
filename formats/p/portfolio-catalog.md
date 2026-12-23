@@ -82,7 +82,6 @@ Not all of these have been checked against the table above.
 
 - Extensis Portfolio 4.1 (1999); not stated; not stated
 - Where: Extensis Portfolio 4.1 (1999), 5.0 and 6.0 on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

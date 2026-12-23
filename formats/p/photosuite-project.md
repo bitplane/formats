@@ -63,7 +63,6 @@ None found yet.
 
 - MGI PhotoSuite 4.0 (2001); Windows 32-bit; full program
 - Where: MGI PhotoSuite 3 SE, 4.0 and Roxio PhotoSuite 5 on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

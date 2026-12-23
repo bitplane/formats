@@ -58,7 +58,6 @@ None recorded yet.
 
 - The Icon Librarian 1.1 (1993); Windows 16-bit; shareware
 - Where: v1.1 (1993) on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

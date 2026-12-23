@@ -60,7 +60,6 @@ None recorded yet.
 
 - ImagePrep 3.1; Windows 16-bit; not stated; a third party's
 - Where: IMGPREP.ZIP on the CICA CD at textfiles.com
-- Best starting point available: only a viewer or converter
 
 ## Related formats
 

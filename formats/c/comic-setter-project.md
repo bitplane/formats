@@ -48,7 +48,6 @@ None found yet.
 
 - Comic Setter 1.0a (German); Amiga; full program
 - Where: Comic Setter 1.0a, German, is on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

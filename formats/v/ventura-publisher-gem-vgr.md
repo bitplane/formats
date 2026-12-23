@@ -54,7 +54,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - Ventura Publisher 2.0; DOS; full program
 - Where: Ventura Publisher 2.0 on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

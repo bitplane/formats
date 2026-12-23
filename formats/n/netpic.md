@@ -77,7 +77,6 @@ None found yet.
 
 - NETPIC 1.0d and 1.4; DOS; shareware
 - Where: no copy found by title on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

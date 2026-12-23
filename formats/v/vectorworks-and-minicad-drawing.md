@@ -54,7 +54,6 @@ None recorded yet.
 
 - Vectorworks Viewer; Windows, macOS; viewer, free; the format owner's own
 - Where: the free viewer is on the maker's site; it views and prints
-- Best starting point available: only a viewer or converter
 - Remark: it views and prints; whether it exports is not stated
 
 ## Related formats

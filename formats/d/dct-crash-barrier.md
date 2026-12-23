@@ -52,7 +52,6 @@ None recorded yet.
 
 - [DCT software v1.2](http://cd.textfiles.com/640swstudio/COMPRESS/DCT1_2.ZIP); DOS; shareware; writes the format
 - The ArchiveTeam wiki notes that the program is fussy about its input, and suggests trying a GIF87 picture of at most 320 by 200 pixels with a light background
-- Best starting point available: a program that writes it
 
 ## Related formats
 

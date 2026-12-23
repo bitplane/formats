@@ -56,7 +56,6 @@ None recorded yet.
 
 - PIC Editor 1.4; DOS; shareware
 - Where: no copy found by title on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

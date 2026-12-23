@@ -48,7 +48,6 @@ None found yet.
 
 - Novastorm (1994); DOS; game; the format owner's own
 - Where: the DOS disc is on archive.org
-- Best starting point available: only a viewer or converter
 
 ## Related formats
 

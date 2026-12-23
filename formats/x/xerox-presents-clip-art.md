@@ -48,7 +48,6 @@ None found yet.
 
 - Xerox Presents 1.0; Windows 16-bit; full program; the format owner's own
 - Where: a WinWorld forum post offers Xerox Presents 1.0
-- Best starting point available: only a viewer or converter
 - Remark: offered in a forum post; whether it writes the clip art file was not checked
 
 ## Related formats

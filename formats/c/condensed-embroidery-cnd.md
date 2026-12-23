@@ -55,7 +55,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - Wilcom EmbroideryStudio; Windows; full program, sold; a third party's
 - Where: no copy found (archive.org title search: melco embroidery)
-- Best starting point available: only a viewer or converter
 
 ## Related formats
 

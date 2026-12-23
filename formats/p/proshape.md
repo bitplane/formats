@@ -77,7 +77,6 @@ None found.
 
 - Pro-Shape 1.1 (1991); Windows 16-bit; shareware
 - Where: Pro-Shape v1.1 on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

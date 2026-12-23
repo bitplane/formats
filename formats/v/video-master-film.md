@@ -64,7 +64,6 @@ Not all of these have been checked against the table above.
 
 - Video Master 1.2 (1992); Amiga; full program
 - Where: no copy found by title on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

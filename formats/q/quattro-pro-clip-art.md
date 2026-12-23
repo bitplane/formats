@@ -48,7 +48,6 @@ None recorded yet.
 
 - Quattro Pro 5.0 (1994, German); Windows 16-bit; full program; the format owner's own
 - Where: Quattro Pro 5.0 for Windows floppies on archive.org
-- Best starting point available: only a viewer or converter
 - Remark: whether it writes the clip art files was not checked
 
 ## Related formats

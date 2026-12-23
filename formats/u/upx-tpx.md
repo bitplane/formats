@@ -55,7 +55,6 @@ None found yet.
 
 - Ulead Photo Express 2.0 (1998); Windows 32-bit; full program
 - Where: Ulead Photo Express 2.0 on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

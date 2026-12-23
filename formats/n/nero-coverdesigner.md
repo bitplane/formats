@@ -61,7 +61,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - Nero CoverDesigner; Windows 32-bit; full program
 - Where: on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

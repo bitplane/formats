@@ -60,7 +60,6 @@ None recorded yet.
 
 - ImgFun, IFSE101.ZIP; DOS; shareware
 - Where: IFSE101.ZIP (DOS) at textfiles.com
-- Best starting point available: a program that writes it
 
 ## Related formats
 

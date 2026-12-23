@@ -54,7 +54,6 @@ dexvert can identify the files but not open them.
 - PC-Draft-CAD 3.06g (1993); DOS; shareware
 - Where: PC-Draft-CAD 3.06g on archive.org
 - Exports: GEM Draw and WordPerfect WPG, through GEM--DRV.EXE and WPG--DRV.EXE
-- Best starting point available: a program that writes it
 
 ## Related formats
 

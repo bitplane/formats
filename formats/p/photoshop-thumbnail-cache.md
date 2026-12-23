@@ -60,7 +60,6 @@ None recorded yet.
 ## Original software
 
 - Photoshop and Adobe Bridge; Windows, macOS
-- Best starting point available: nothing found yet
 - Remark: not searched for
 
 ## Related formats

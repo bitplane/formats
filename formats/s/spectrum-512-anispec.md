@@ -54,7 +54,6 @@ None recorded yet.
 
 - Spectrum 512; Atari ST
 - Where: Spectrum 512 manual on archive.org; no program copy found
-- Best starting point available: nothing found yet
 - Remark: only the manual was found
 
 ## Related formats

@@ -70,7 +70,6 @@ None recorded yet.
 
 - Corel DESIGNER; Windows; full program, sold
 - Where: Micrografx Designer 9 (2001) on archive.org; the first Corel version was not found
-- Best starting point available: a program that writes it
 - Remark: current help pages show it is still made
 
 ## Related formats

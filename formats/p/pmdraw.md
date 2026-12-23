@@ -58,7 +58,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - PmDraw; OS/2; shareware
 - Where: the program and its help file are on the OS2PRO194 disc
-- Best starting point available: a program that writes it
 
 ## Related formats
 

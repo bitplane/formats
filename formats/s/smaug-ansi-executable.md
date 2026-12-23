@@ -47,7 +47,6 @@ None recorded yet.
 ## Original software
 
 - sMAUG ANSi^eXeCUTABLe 1.0; DOS; full program
-- Best starting point available: a program that writes it
 
 ## Related formats
 

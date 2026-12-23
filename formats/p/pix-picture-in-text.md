@@ -60,7 +60,6 @@ None recorded yet.
 ## Original software
 
 - PIX 0.22; DOS; full program
-- Best starting point available: a program that writes it
 
 ## Related formats
 

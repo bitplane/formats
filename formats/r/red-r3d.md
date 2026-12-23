@@ -58,7 +58,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 - R3D SDK 9.2.1, REDCINE-X PRO; Windows, macOS, Linux; viewer, free; the format owner's own
 - Where: R3D SDK 9.2.1 (June 2026) is on RED's site, closed
 - Exports: REDCINE-X PRO, RED's own closed program, is on its download page for Windows and Mac
-- Best starting point available: only a viewer or converter
 - Remark: only the cameras write it
 
 ## Related formats

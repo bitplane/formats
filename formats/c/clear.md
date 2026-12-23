@@ -67,7 +67,6 @@ None recorded yet.
 
 - !Translator, and SPRtools (spr2clr, clr2spr); RISC OS; SPRtools also Unix and Win32; full program
 - Where: no copy found by title on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

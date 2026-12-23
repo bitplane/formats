@@ -48,7 +48,6 @@ None found.
 
 - PrintMaster Gold; Windows 32-bit; full program
 - Where: PrintMaster Gold is on archive.org in several versions
-- Best starting point available: a program that writes it
 
 ## Related formats
 

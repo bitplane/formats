@@ -63,7 +63,6 @@ None found yet.
 - NeoDraw 2.1; Windows 16-bit; shareware
 - Where: NeoDraw 2.1, neodrw.zip at textfiles.com
 - Exports: WMF, by dexvert's script for the original program
-- Best starting point available: a program that writes it
 
 ## Related formats
 

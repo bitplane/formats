@@ -54,7 +54,6 @@ None found yet.
 
 - Pocahontas (1995); DOS; game; the format owner's own
 - Where: the DOS game Pocahontas is on archive.org
-- Best starting point available: only a viewer or converter
 
 ## Related formats
 

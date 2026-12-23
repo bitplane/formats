@@ -48,7 +48,6 @@ None found yet.
 
 - p.OS pre-release (1997); p.OS (Amiga); pre-release
 - Where: the p.OS pre-release disc is on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

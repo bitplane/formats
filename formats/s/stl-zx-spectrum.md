@@ -46,7 +46,7 @@ None found. The layout comes from RECOIL.
 
 ## Samples
 
-- [zxart.ee](https://zxart.ee/eng/graphics/database/pictureType:stellar/sortParameter:date/sortOrder:desc/resultsType:zxitem/)
+- [zxart.ee](https://web.archive.org/web/20251001020334/https://zxart.ee/eng/graphics/database/pictureType:stellar/sortParameter:date/sortOrder:desc/resultsType:zxitem/) (archived copy)
 - [dexvert samples: zxStellar](https://sembiance.com/fileFormatSamples/image/zxStellar/)
 
 ## Original software

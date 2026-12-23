@@ -68,7 +68,6 @@ None found yet.
 
 - PCRGB and OPTIKS 2.06; DOS; shareware
 - Where: OPTIKS 2.06, optik206.zip at textfiles.com
-- Best starting point available: a program that writes it
 
 ## Related formats
 

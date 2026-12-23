@@ -47,7 +47,6 @@ None recorded yet.
 ## Original software
 
 - Where: no copy found by title on archive.org
-- Best starting point available: nothing found yet
 
 ## Related formats
 

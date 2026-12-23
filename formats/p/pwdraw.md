@@ -54,7 +54,6 @@ None recorded yet.
 
 - PWDraw; Windows 16-bit; demo; the format owner's own
 - Where: no copy found by title on archive.org
-- Best starting point available: only a viewer or converter
 - Remark: the wiki calls it feature-limited; whether it saves is not stated
 
 ## Related formats

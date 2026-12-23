@@ -58,7 +58,6 @@ None recorded yet.
 - The Print Shop Deluxe 1.2 (1993); DOS; full program; the format owner's own
 - Where: The Print Shop Deluxe 1.2 for DOS on archive.org
 - Exports: "Export Print Shop Deluxe Format" (1993), a DOS utility to export graphics; what it writes is not stated
-- Best starting point available: only a viewer or converter
 - Remark: whether it writes libraries was not checked
 
 ## Related formats

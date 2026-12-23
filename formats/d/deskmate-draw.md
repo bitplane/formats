@@ -48,7 +48,6 @@ No open reader for the full picture was found.
 
 - Draw is in Professional DeskMate (1987) and DeskMate 3 (1988 on), according to the [timeline at toastytech.com](http://toastytech.com/guis/pdm3.html); no download was looked for
 - DeskMate 1.01 (1984), which is on archive.org, is a text-mode version from before Draw
-- Best starting point available: only sample files
 
 ## Related formats
 

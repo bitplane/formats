@@ -69,7 +69,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 - SmartDraw 6; Windows 32-bit; not stated
 - Where: SmartDraw is still sold; dexvert uses SmartDraw 6 on Windows 7
 - Exports: SmartDraw itself exports PDF, PNG, JPG, VSDX
-- Best starting point available: a program that writes it
 - Remark: the copy named in dexvert's script
 
 ## Related formats

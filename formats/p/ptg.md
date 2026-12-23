@@ -73,7 +73,6 @@ Not all of these have been checked against the table above.
 
 - ArtRage 1.1 (2005); Windows 32-bit; full program, freeware
 - Where: ArtRage 1.1 (2005) and ArtRage 2 for Macintosh on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

@@ -69,7 +69,6 @@ None recorded yet.
 
 - PictureGear 4.1; Windows; not stated; the format owner's own
 - Where: PictureGear 4.1 on archive.org
-- Best starting point available: only a viewer or converter
 - Remark: whether 4.1 reads or writes the Studio's project files was not checked
 
 ## Related formats

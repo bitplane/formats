@@ -74,7 +74,6 @@ Not all of these have been checked against the table above.
 
 - PICPress, and Konica PC PictureShow 4; Windows; not stated; the format owner's own
 - Where: no copy found by title on archive.org
-- Best starting point available: only a viewer or converter
 - Remark: the wiki says PICPress "probably supports it"
 
 ## Related formats

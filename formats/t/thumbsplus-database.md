@@ -77,7 +77,6 @@ Not all of these have been checked against the table above.
 
 - ThumbsPlus (2002); Windows 32-bit; shareware
 - Where: ThumbsPlus (2002) on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

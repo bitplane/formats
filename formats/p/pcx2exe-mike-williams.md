@@ -62,7 +62,6 @@ None recorded yet.
 
 - PCX2EXE 1.4 (1994); DOS; shareware
 - Where: PCX2EXE 1.4 on archive.org (which of the three programs of that name was not checked)
-- Best starting point available: a program that writes it
 - Remark: which of the programs of this name it is was not checked
 
 ## Related formats

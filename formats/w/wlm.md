@@ -68,7 +68,6 @@ Not all of these have been checked against the table above.
 
 - XnView with its plug-in, Konvertor; Windows; viewer; a third party's
 - Where: no copy found by title on archive.org
-- Best starting point available: only a viewer or converter
 
 ## Related formats
 

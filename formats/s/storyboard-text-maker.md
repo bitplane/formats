@@ -55,7 +55,6 @@ deark reads the [same old kind of file](../s/storyboard-pic-cap.md) under the ex
 
 - IBM Storyboard Plus, and Storyboard Live 1.0 and 2.0; DOS; full program
 - Where: IBM Storyboard Plus is on WinWorld
-- Best starting point available: a program that writes it
 
 ## Related formats
 

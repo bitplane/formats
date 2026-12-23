@@ -64,7 +64,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - Second Nature screen saver discs (1999); Windows; viewer; the format owner's own
 - Where: several Second Nature discs on archive.org, for example Sky Raiders (1999)
-- Best starting point available: only a viewer or converter
 
 ## Related formats
 

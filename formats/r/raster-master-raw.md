@@ -64,7 +64,6 @@ None recorded yet.
 
 - Raster Master 3.5 (1993); DOS; shareware
 - Where: Raster Master 3.5 (1993) on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

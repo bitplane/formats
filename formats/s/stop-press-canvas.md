@@ -48,7 +48,6 @@ None recorded yet.
 
 - MakeSPC; not stated; source code
 - Where: no copy found by title on archive.org
-- Best starting point available: a program that writes it
 - Remark: third party's writer
 
 ## Related formats

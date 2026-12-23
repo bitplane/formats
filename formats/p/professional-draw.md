@@ -67,7 +67,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 - Professional Draw 3.03 (1992); Amiga; full program
 - Where: version 3.03 (1992) disks at Planet Emulation
 - Exports: Convert writes IFF DR2D; DSImportClip loads clips into DrawStudio
-- Best starting point available: a program that writes it
 
 ## Related formats
 

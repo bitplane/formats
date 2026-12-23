@@ -55,7 +55,6 @@ None recorded yet.
 
 - UHIC 1.0 and 2.0 beta; DOS; full program
 - Where: no copy found by title on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

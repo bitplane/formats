@@ -53,7 +53,6 @@ None recorded yet.
 ## Original software
 
 - OmniGraffle 7; macOS; two-week trial of all features, then a free viewer
-- Best starting point available: a program that writes it
 
 ## Related formats
 

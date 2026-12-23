@@ -54,7 +54,6 @@ None recorded yet.
 
 - VariCAD 7.0 (2000); Linux; not stated
 - Where: a Linux copy of VariCAD 7 is on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

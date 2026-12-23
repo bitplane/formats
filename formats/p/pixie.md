@@ -70,7 +70,6 @@ The [author's page](https://web.archive.org/web/20030202192556/http://www.bhrese
 
 - Pixie 1.13; not stated; shareware
 - Where: Pixie 1.13, Pixie.zip at textfiles.com, with samples
-- Best starting point available: a program that writes it
 
 ## Related formats
 

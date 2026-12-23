@@ -50,7 +50,6 @@ No open reader for the full picture was found.
 
 - DataCAD Professional 5.02 (1993); DOS; full program: [archive.org](https://archive.org/details/datacad-professional-v-5.02-cadkey-1993)
 - [datacad.com](https://www.datacad.com/): the current program, for Windows
-- Best starting point available: a program that writes it
 
 ## Related formats
 

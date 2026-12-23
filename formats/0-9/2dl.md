@@ -54,7 +54,6 @@ None recorded yet.
 ## Original software
 
 - Archicad; Windows, macOS; full program, sold
-- Best starting point available: a program that writes it
 
 ## Related formats
 

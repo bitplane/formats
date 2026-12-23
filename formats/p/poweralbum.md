@@ -71,7 +71,6 @@ None found yet.
 
 - PowerAlbum 1.03 and 2.00; Windows 16-bit; not stated
 - Where: no copy found by title on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

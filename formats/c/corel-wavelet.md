@@ -67,7 +67,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - CorelDRAW and Photo-Paint; Windows; full program, sold
 - Where: no copy found by title on archive.org
-- Best starting point available: a program that writes it
 - Remark: current help pages document import and export
 
 ## Related formats

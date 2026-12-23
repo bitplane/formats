@@ -47,7 +47,6 @@ None found yet.
 ## Original software
 
 - Where: archive.org has a DOS item named Civil War, The - Master Players Edition (1996); not confirmed to be the same game
-- Best starting point available: nothing found yet
 - Remark: the archive.org game was not confirmed to be the same one
 
 ## Related formats

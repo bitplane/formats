@@ -80,7 +80,6 @@ None found yet.
 
 - Top Draw 2.0 (1994); Windows 16-bit; shareware
 - Where: Top Draw v2.0 on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

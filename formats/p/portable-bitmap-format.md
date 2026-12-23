@@ -47,7 +47,6 @@ None recorded yet.
 
 ## Original software
 
-- Best starting point available: nothing found yet
 - Remark: a draft that led to PNG
 
 ## Related formats

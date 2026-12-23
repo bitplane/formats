@@ -69,7 +69,6 @@ None found yet.
 
 - CorelDRAW 5 (1994); Windows 16-bit; full program
 - Where: CorelDRAW 5 (1994) on archive.org
-- Best starting point available: a program that writes it
 - Remark: whether its MOSAIC writes this version was not checked
 
 ## Related formats

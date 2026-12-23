@@ -53,7 +53,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 - TurboCAD Designer 1.0 (1994); Windows 16-bit; full program
 - Where: TurboCAD Designer 1.0 is on archive.org; the program is still sold
 - Exports: DXF and DWG, also in batches
-- Best starting point available: a program that writes it
 
 ## Related formats
 

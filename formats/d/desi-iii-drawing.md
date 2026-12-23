@@ -47,7 +47,6 @@ No open reader for the full picture was found.
 ## Original software
 
 - DESI-III 6.03; DOS; freeware; packaged with [FreeDOS 1.1](https://sunsite2.icm.edu.pl/packages/freedos/distributions/1.1/repos/pkg-info/desi3.txt)
-- Best starting point available: a program that writes it
 
 ## Related formats
 

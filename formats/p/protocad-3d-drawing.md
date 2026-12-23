@@ -48,7 +48,6 @@ None recorded yet.
 
 - ProtoCAD 3D 1.1 (1993); DOS; shareware
 - Where: ProtoCAD 3D is on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

@@ -47,7 +47,6 @@ None recorded yet.
 ## Original software
 
 - Pixelmator; macOS
-- Best starting point available: nothing found yet
 - Remark: the archive.org item recorded before is the iPhone app
 
 ## Related formats

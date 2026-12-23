@@ -54,7 +54,6 @@ None recorded yet.
 
 - WinDraw working model (1991); Windows 16-bit; demo; the format owner's own
 - Where: three demo builds at textfiles.com; working model demo (1991) on archive.org
-- Best starting point available: only a viewer or converter
 - Remark: whether the demo saves is not stated
 
 ## Related formats

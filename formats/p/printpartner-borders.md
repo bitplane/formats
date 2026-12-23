@@ -46,7 +46,6 @@ None found.
 
 ## Original software
 
-- Best starting point available: nothing found yet
 - Remark: the archive.org item recorded before is only a scanned booklet
 - The [PrintPartner](../p/printpartner.md) page links to copies of the program. It was not checked whether they include borders.
 

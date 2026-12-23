@@ -47,7 +47,6 @@ None found yet.
 ## Original software
 
 - TheDraw 4.63 (1995); DOS; full program
-- Best starting point available: a program that writes it
 
 ## Related formats
 

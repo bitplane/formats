@@ -52,7 +52,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - Toon Boom Studio 8.1 (2013); Windows 32-bit; full program
 - Where: Toon Boom Studio 8.1 is on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

@@ -86,7 +86,6 @@ Not all of these have been checked against the table above.
 
 - Corel Gallery Magic, Corel Gallery 380,000; Windows; viewer; the format owner's own
 - Where: Corel Gallery Magic on archive.org; Corel Gallery discs on archive.org
-- Best starting point available: only a viewer or converter
 
 ## Related formats
 

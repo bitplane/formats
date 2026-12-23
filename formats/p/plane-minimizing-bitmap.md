@@ -49,7 +49,6 @@ No open reader for the full picture was found.
 - Imagemaster; Amiga
 - Where: Imagemaster entries exist on Aminet (demo or add-ons, not opened)
 - Exports: the program also writes 24-bit IFF, which the announcement compares it with
-- Best starting point available: nothing found yet
 - Remark: Aminet entries are a demo or add-ons, not opened
 
 ## Related formats

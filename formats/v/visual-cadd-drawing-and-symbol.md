@@ -47,7 +47,6 @@ None recorded yet.
 ## Original software
 
 - Visual CADD; Windows
-- Best starting point available: nothing found yet
 - Remark: only the reference manual was found
 
 ## Related formats

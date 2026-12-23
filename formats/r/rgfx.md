@@ -71,7 +71,6 @@ Not all of these have been checked against the table above.
 
 - DT2RGFX, in the RGFX datatype package; Amiga; full program
 - Where: no copy found by title on archive.org
-- Best starting point available: a program that writes it
 - Remark: converts any picture the Amiga can open
 
 ## Related formats

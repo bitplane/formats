@@ -56,7 +56,6 @@ None recorded yet.
 
 - CorelDRAW 4 (1994); Windows 16-bit; full program
 - Where: Corel CorelDraw 4 on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

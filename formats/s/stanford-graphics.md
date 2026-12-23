@@ -73,7 +73,6 @@ None recorded yet.
 
 - Stanford Graphics 3.0 and 2.1c; Windows 16-bit; full program
 - Where: WinWorld has 3.0 and a German 2.1c; see the software list above
-- Best starting point available: a program that writes it
 
 ## Related formats
 

@@ -46,7 +46,7 @@ None found yet.
 
 ## Original software
 
-- Best starting point available: only sample files
+None recorded yet.
 
 ## Related formats
 

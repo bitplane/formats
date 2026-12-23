@@ -62,7 +62,6 @@ None recorded yet.
 
 - NetMeeting 2.0 beta; Windows 32-bit; beta
 - Where: Microsoft Netmeeting 2.0 (A few betas) on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

@@ -49,7 +49,6 @@ None found yet.
 - QuickLink II Fax (1993); Windows 16-bit; full program
 - Where: QuickLink II Fax is on archive.org in several versions
 - Exports: the program can fax or save pages in its own .qfx format, which deark and others read
-- Best starting point available: a program that writes it
 
 ## Related formats
 

@@ -51,7 +51,6 @@ None found yet.
 
 - Delrina WinFax Pro 4.0; Windows 16-bit; full program
 - Where: Delrina Winfax Pro 4.0 on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

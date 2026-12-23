@@ -61,7 +61,6 @@ None recorded yet.
 ## Original software
 
 - CompuLog 1.00a to 2.01a; DOS; shareware
-- Best starting point available: a program that writes it
 
 ## Related formats
 

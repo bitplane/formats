@@ -67,7 +67,6 @@ Signatures from TrID's definitions:
 - 3D Construction Kit (1991); Amiga, DOS; full program
 - Where: 3D Construction Kit for Amiga and DOS on archive.org; the DOS viewer RUNVGA.EXE is in dexvert's repository
 - Exports: screenshots only, by dexvert's script for the original viewer
-- Best starting point available: a program that writes it
 
 ## Related formats
 

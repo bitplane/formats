@@ -59,7 +59,6 @@ None recorded yet.
 ## Original software
 
 - RealWorld Paint; Windows 32-bit; full program
-- Best starting point available: a program that writes it
 
 ## Related formats
 

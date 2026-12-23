@@ -61,7 +61,6 @@ None recorded yet.
 
 - TypeStyler 2.0; classic Mac; full program
 - Where: no copy found by title on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 

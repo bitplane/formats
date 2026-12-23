@@ -60,7 +60,6 @@ None recorded yet.
 ## Original software
 
 - Pixlr; web browser; online program
-- Best starting point available: a program that writes it
 
 ## Related formats
 

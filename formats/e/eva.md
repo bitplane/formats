@@ -53,7 +53,6 @@ No open reader for the full picture was found.
 
 - evaView 1.6; Windows 32-bit; viewer; the format owner's own
 - Where: said to be downloadable from the Wayback copy of Sharp's page
-- Best starting point available: only a viewer or converter
 - Remark: said to be on the archived copy of Sharp's page
 
 ## Related formats

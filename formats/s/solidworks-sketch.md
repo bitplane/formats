@@ -47,7 +47,6 @@ None found.
 ## Original software
 
 - SolidWorks 2000 SP7; Windows 32-bit; not stated
-- Best starting point available: a program that writes it
 
 ## Related formats
 

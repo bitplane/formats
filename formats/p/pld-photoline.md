@@ -74,7 +74,6 @@ Not all of these have been checked against the table above.
 
 - PhotoLine; Windows, macOS; current program; trial terms not stated
 - Where: yes, current product
-- Best starting point available: a program that writes it
 
 ## Related formats
 

@@ -60,7 +60,6 @@ None recorded yet.
 
 - openCanvas 7.0.25; Windows 32-bit; not stated; the format owner's own
 - Where: OpenCanvas older builds for Windows on archive.org
-- Best starting point available: only a viewer or converter
 - Remark: whether this late version still writes WPB was not checked
 
 ## Related formats

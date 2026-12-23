@@ -53,7 +53,6 @@ None recorded yet.
 
 - ST-CAD; Atari ST
 - Where: listed on atariuptodate; whether it can be downloaded there was not checked
-- Best starting point available: nothing found yet
 - Remark: listed; a download was not checked
 
 ## Related formats

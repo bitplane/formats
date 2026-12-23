@@ -70,7 +70,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 - Photo-Paint 8 (1997); Windows 32-bit; full program
 - Where: Photo-Paint 8 for Windows 95 (disc images) on archive.org
 - Exports: TIFF, PNG and PSD among others; PSD keeps objects and masks; TIFF covers 48-bit RGB
-- Best starting point available: a program that writes it
 - Remark: Photo-Paint 5 and 10 are there too
 
 ## Related formats

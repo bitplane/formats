@@ -73,7 +73,6 @@ The format of this chunk is unknown:
 
 ## Original software
 
-- Best starting point available: nothing found yet
 - Remark: the layout is published
 
 ## Related formats
