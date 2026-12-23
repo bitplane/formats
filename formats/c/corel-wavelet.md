@@ -104,5 +104,5 @@ WI is the filename extension for Wavelet Compressed Bitmap files. The WI file fo
 - Date: <https://en.wikipedia.org/wiki/CorelDRAW>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Corel_Wavelet), CC0
 - [dexvert: `src/format/image/corelWavelet.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/corelWavelet.js)
-- <https://pronom.nationalarchives.gov.uk/x-fmt/202> data/p3/obtain/hits.json
+- <https://pronom.nationalarchives.gov.uk/x-fmt/202>
 - <https://product.corel.com/help/CorelDRAW/540229932/Main/EN/Documentation/CorelDRAW-Wavelet-Compressed-Bitmap-WI.html>

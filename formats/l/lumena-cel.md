@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["cel"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["Time Arts"]
 first_released: "~1986"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,19 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "samples"]
 ---
 
 # Lumena CEL
 
-Lumena CEL is a simple raster graphics format associated with the Lumena software from Time Arts. Images are 15 or 32 bits/pixel, and the 32-bit format supports transparency.
-
-It is distinct from other Lumena formats, such as [Lumena PIX/BPX](../l/lumena-pix-bpx.md) (Lumena Paint), and Lumena "Cell outline files (.CEL)".
+A simple picture cut-out ("cell") from Lumena, a paint program for DOS by Time Arts. Pixels take 15 or 32 bits, and 32-bit cells can be see-through. It is not the same as [Lumena PIX/BPX](../l/lumena-pix-bpx.md) or as Lumena's "cell outline" files, which also end in `.cel`.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The extension is `.cel`, which other programs use too.
 
 ## Versions and variants
 
@@ -38,24 +36,14 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
+| Image Alchemy | listed by the ArchiveTeam wiki |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [Image Alchemy](https://fileformats.archiveteam.org/wiki/Image_Alchemy)
-
 ## Documentation
 
-- Notes: LUMENA.TXT, section on the .CEL file: 15 or 32 bits a pixel, simple layout
-
-### More links
-
-- [LUMENA.TXT: "LUMENA FILE STRUCTURE"](http://www.fileformat.info/format/lumena/spec/23431e80921549a09268cd1132db4e41/view.htm) → Section titled "File Format For Lumena .CEL File"
+- [LUMENA.TXT](https://web.archive.org/web/20181114055656/http://www.fileformat.info/format/lumena/spec/23431e80921549a09268cd1132db4e41/view.htm) (archived copy): Time Arts' own notes; see "File Format For Lumena .CEL File"
 
 ## Samples
 
@@ -67,19 +55,25 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Lumena PIX/BPX](../l/lumena-pix-bpx.md): the same program's full pictures
 
 ## Technical specification
 
-Not written yet.
+| Size | Meaning |
+|---|---|
+| 2 | width |
+| 2 | height |
+| width × height × 2 or 4 | pixels, two bytes each for 16-bit cells and four for 32-bit |
+
+Several cells can follow one another in the same file. Nothing in the header says whether pixels take two or four bytes.
 
 ## Open questions and notes
 
-None recorded yet.
+- The vendor text gives the offset of the height as 3. With a two-byte width it should be 2.
 
 ## Sources
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Lumena_CEL), CC0
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 251
-- <http://www.fileformat.info/format/lumena/spec/23431e80921549a09268cd1132db4e41/view.htm>
+- [LUMENA.TXT, archived copy](https://web.archive.org/web/20181114055656/http://www.fileformat.info/format/lumena/spec/23431e80921549a09268cd1132db4e41/view.htm)

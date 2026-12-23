@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["p64"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Picasso 64
@@ -32,7 +32,7 @@ Names other tools give it: `Picasso 64 Image`, `Picasso 64 :p64:`.
 
 ## Versions and variants
 
-None recorded yet.
+Only one form is known.
 
 ## What opens it
 
@@ -40,18 +40,10 @@ None recorded yet.
 |---|---|
 | abydosconvert | decodes the picture |
 | view64 | decodes the picture |
-| RECOIL | decodes the picture: plain C64 multicolour data at fixed places |
+| RECOIL | reads the one size; no writing |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [abydos](http://snisurset.net/code/abydos/)
 
 ## Documentation
 
@@ -73,7 +65,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+A Commodore 64 multicolour picture, 320x200 on screen, not compressed. After the two-byte load address come the colour memory at offset 2, the screen memory at 0x402, the background colour at 0x801 and the bitmap at 0x802. From [RECOIL's `recoil.fu`, line 22446](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L22446).
 
 ## Open questions and notes
 

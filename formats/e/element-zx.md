@@ -16,33 +16,41 @@ registry_ids:
   loc: []
   dexvert: ["elementZX"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # eLeMeNt ZX (HGFX / HiResColor)
 
-No description yet.
+Screen pictures for the eLeMeNt ZX, a modern computer based on the ZX Spectrum, with more colours and finer pixels than the original.
 
 ## How to recognise it
 
-Not recorded yet.
+There are no signatures. RECOIL tells the kinds apart by extension and size.
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | Picture | Source |
+|---|---|---|
+| `.hgl` | 256 by 192, 2 to 256 colours | RECOIL |
+| `.hgh` | 512 by 192, 2 to 256 colours | RECOIL |
+| `.shr` | 512 by 384, 2 to 16 colours | RECOIL |
+| `.hrc` | 512 by 192, 15,360 bytes | RECOIL |
+| `.hrx` | 512 by 192, 32 colours, 15,456 bytes | RECOIL |
+| `.skl`, `.xkl` | two layers, one with a see-through colour; 13,825 and 30,913 bytes | RECOIL |
+| `.546` | 720 by 546, 4 colours, 98,292 bytes | RECOIL |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: six kinds told by size, up to 256 colours |
+| RECOIL | decodes the picture: all the kinds above; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found yet.
 
 ## Samples
 
@@ -58,11 +66,11 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: `.hgl`, `.hgh` and `.shr` files are bitplanes, one after the other, then the palette with 3 bytes per colour. `.hrx` files have a bitmap, one byte of colours for each 8 by 4 pixels, and a palette of 32 colours. No compression.
 
 ## Open questions and notes
 
-None recorded yet.
+Pages about the computer that were tried could not be opened.
 
 ## Sources
 

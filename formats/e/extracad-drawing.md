@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["extracadDrawing"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # EXTRACAD drawing
 
-No description yet.
+The drawing file of ExtraCAD, a CAD program for Windows. Its publisher seems to be the Spanish branch of Finson, whose address TrID gives.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.cad`. The text `ExtraCAD` comes after 4 bytes, and then the text `DRAWING` (TrID, from 4 files).
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
@@ -42,12 +42,11 @@ None found yet.
 
 ## Samples
 
-- TrID's definition was made from 4 files
+None recorded yet.
 
 ## Original software
 
-- Where: no copy found by title on archive.org
-- Best starting point available: nothing found yet
+Searches by title on archive.org found nothing.
 
 ## Related formats
 
@@ -64,4 +63,4 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (EXTRACAD drawing) scripts/p3_ia.py
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (EXTRACAD drawing)

@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["md0", "tb0", "bc", "bct"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Adobe"]
 first_released: "~2002"
 date_basis: "estimate, with a sourced limit of >=1990"
 registry_ids:
@@ -16,7 +16,7 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
@@ -39,9 +39,11 @@ Some or all "AdobeP8T.tb0" and "Adobe Bridge Cache.bc" files begin with "`hcac`"
 
 Some or all "AdobeP8P.tb0" and "Adobe Bridge Cache.bct" files begin with "`lnbt`".
 
+TrID adds that Bridge's `.bct` files continue with `02`, zeros and `ffmt` after `lnbt`.
+
 ## Versions and variants
 
-None recorded yet.
+The file names point to Photoshop's File Browser (names starting `AdobeP8`) and Adobe Bridge. No dates or version details were found.
 
 ## What opens it
 
@@ -77,3 +79,4 @@ Not written yet.
 
 - Date: <https://en.wikipedia.org/wiki/Adobe_Photoshop>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Photoshop_Thumbnail_Cache), CC0
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Photoshop Thumbnail Cache; Adobe Bridge cache)

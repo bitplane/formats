@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["lwf"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["LuraTech"]
 first_released: "<=1997"
 date_basis: "sourced"
 registry_ids:
@@ -16,54 +16,43 @@ registry_ids:
   loc: []
   dexvert: ["luraWave"]
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["samples"]
 ---
 
 # LuraWave
 
-LuraWave (LWF) is a proprietary raster image format developed by LuraTech. It uses [wavelet compression](https://fileformats.archiveteam.org/wiki/wavelet_compression). Some parts of it were incorporated into the [JPEG 2000](https://fileformats.archiveteam.org/wiki/JPEG_2000) standard.
-
-At one time, LuraTech offered software such as a Netscape plugin, Photoshop plugin, and an application called LuraWave SmartCompress. It appears to have more-or-less abandoned the format around 2002.
+A wavelet picture format by LuraTech, also called LWF. LuraTech sold it with programs such as a Netscape plug-in, a Photoshop plug-in and LuraWave SmartCompress. The ArchiveTeam wiki says parts of it went into [JPEG 2000](https://fileformats.archiveteam.org/wiki/JPEG_2000), and that LuraTech seems to have dropped it around 2002.
 
 ## How to recognise it
 
-Files apparently begin with ASCII characters "`WV`".
+Newer files begin with `57 56 02 00` (`WV`, then the version), followed by the letters `GE`. The extension is `.lwf`.
 
 Names other tools give it: `LuraWave Format bitmap`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Older form | by 1998 | Not divided into chunks | [PNGCrushCS notes](https://github.com/Hawkynt/PNGCrushCS/blob/main/Hawkynt.FileFormats.Images/Formats/LuraWave/SPEC.md) |
+| Version 2 | by 2002 | Divided into named chunks | [PNGCrushCS notes](https://github.com/Hawkynt/PNGCrushCS/blob/main/Hawkynt.FileFormats.Images/Formats/LuraWave/SPEC.md) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: own decoder; its specification was checked against LuraTech's decoder and three vendor files; not independently checked |
-| XnView | needs a closed or Windows-only part |
-| MBF ImageJ plug-in collection (licensed LuraTech decoder, proprietary) | needs a closed or Windows-only part: needs a licence key |
-| luraWave (run by dexvert, win7) | original program |
-
-PNGCrushCS says its layout came from: vendor's own software (LuraTech's decoder).
+| LuraWave browser plug-in and SmartCompress | LuraTech's own programs |
+| [MBF plug-ins for ImageJ](https://imagej.net/imagej-wiki-static/LuraWave) | include LuraTech's closed decoder, under a licence bought by McMaster University |
+| [PNGCrushCS](https://github.com/Hawkynt/PNGCrushCS/tree/main/Hawkynt.FileFormats.Images/Formats/LuraWave) (C#) | has a reader and a writer for version 2, checked by its author against LuraTech's decoder |
+| Konvertor | listed by the ArchiveTeam wiki |
+| XnView | in its format list, but needs a closed or Windows-only part |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [LuraWave 2.0](https://archive.org/download/plug-in-power-pack-for-netscape-communicator/Plug-In%20Power%20Pack%20for%20Netscape%20Communicator.iso/plugins%2Flw20free.exe)
-
 ## Documentation
 
-- Notes: none found; the decoder was only ever sold as a binary SDK; reverse-engineered SPEC.md in PNGCrushCS, derived in part by decompiling the vendor's code
-
-### More links
-
-- [2002 archive of the LuraTech website](http://web.archive.org/web/20020124111936/http://www.luratech.com/)
+- [PNGCrushCS: LuraWave notes](https://github.com/Hawkynt/PNGCrushCS/blob/main/Hawkynt.FileFormats.Images/Formats/LuraWave/SPEC.md): LuraTech never published the format. These notes were worked out by taking LuraTech's programs apart, and are the only description found.
+- [LuraTech website, 2002](http://web.archive.org/web/20020124111936/http://www.luratech.com/) (archived copy)
 
 ## Samples
 
@@ -71,16 +60,32 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-- Where: LuraWave Browser Plug-In on archive.org
+- [LuraWave Browser Plug-In](https://archive.org/details/tucows_59712_LuraWave_Browser_Plug-In), dated May 2000: only shows pictures
+- [LuraWave 2.0](https://archive.org/download/plug-in-power-pack-for-netscape-communicator/Plug-In%20Power%20Pack%20for%20Netscape%20Communicator.iso/plugins%2Flw20free.exe), on a disc of Netscape plug-ins
 
 ## Related formats
 
-- [LuraDocument Format](../l/luradocument-format.md)
-- Compression: LuraDocument LDF, and the LuraWave segments in Bio-Formats' Opera Flex files
+- [LuraDocument Format](../l/luradocument-format.md): uses LuraWave for its colour layers
+- Flex files from the Opera microscope: some hold LuraWave pictures, which Bio-Formats can only read with a licence code
 
 ## Technical specification
 
-Not written yet.
+For version 2, from the PNGCrushCS notes. Big-endian. After the four-byte start come chunks, each with a two-letter name and a two-byte length that includes the name and the length itself.
+
+| Chunk | Meaning |
+|---|---|
+| `GE` | width, height, colour mode |
+| `CB` | size of the coded area, height of a stripe, number of wavelet levels |
+| `QU` | quality |
+| `ST` | length of each stripe |
+| `DP` | dots per inch |
+| `MV` | largest value, in the deeper modes |
+| `PW` | password check |
+| `ER` | areas kept in better quality |
+| `PR` | other data |
+| `DT` | last chunk; the picture data follows |
+
+The picture is split with the reversible 5/3 wavelet, which works in whole numbers.
 
 ## Open questions and notes
 
@@ -96,3 +101,5 @@ Not written yet.
 - <https://imagej.net/imagej-wiki-static/LuraWave>
 - [dexvert: `src/format/image/luraWave.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/luraWave.js)
 - <https://archive.org/details/tucows_59712_LuraWave_Browser_Plug-In>
+- [PNGCrushCS: LuraWave notes](https://github.com/Hawkynt/PNGCrushCS/blob/main/Hawkynt.FileFormats.Images/Formats/LuraWave/SPEC.md)
+- [TrID definitions](https://mark0.net/soft-trid-deflist.html)

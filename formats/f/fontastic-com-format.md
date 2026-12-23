@@ -92,4 +92,3 @@ Not written yet.
 - Date: <http://fileformats.archiveteam.org/wiki/Fontastic_COM_format>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Fontastic_COM_format), CC0
 - [dexvert: `src/format/image/fontasticCOM.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/fontasticCOM.js)
-- data/p3/obtain/hits.json

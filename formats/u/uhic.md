@@ -96,5 +96,4 @@ The fifth byte is a code for the original file format, and compression level:
 
 - Date: <http://fileformats.archiveteam.org/wiki/UHIC>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/UHIC), CC0
-- data/p3/obtain/hits.json
 - <https://compression.ru/arctest/self/uhic.htm>

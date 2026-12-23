@@ -6,7 +6,7 @@ kinds: ["raster and vector"]
 extensions: ["emf", "emz"]
 mime_types: ["image/emf"]
 platforms: ["Windows"]
-developers: []
+developers: ["Microsoft"]
 first_released: "1993"
 date_basis: "sourced"
 registry_ids:
@@ -16,17 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["emf"]
 opened_by: "library"
-status: draft
+status: researched
 needs: ["versions"]
 ---
 
 # Enhanced Metafile
 
-Enhanced Metafile (EMF) is a vector graphics format native to 32-bit versions of Microsoft Windows. It is the successor to [Windows Metafile](../w/windows-metafile.md) (WMF).
-
-There is an extension of the format, named Enhanced Metafile Format Plus Extensions (EMF+).
-
-The .emz filename extension is reportedly used for [gzip](https://fileformats.archiveteam.org/wiki/gzip)-compressed EMF files.
+Enhanced Metafile (EMF) is the drawing format of 32-bit Windows. A file is a list of the drawing calls that made the picture. It replaced [Windows Metafile](../w/windows-metafile.md) (WMF). EMF+ is an extension for the newer GDI+ graphics system, stored inside comments in an EMF file. Files with the extension `.emz` are reportedly EMF packed with gzip.
 
 ## How to recognise it
 
@@ -38,49 +34,29 @@ Names other tools give it: `Windows Enhanced Metafile`, `Microsoft Windows Enhan
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| Microsoft Windows Enhanced Metafile | 1.0 | [x-fmt/153](https://pronom.nationalarchives.gov.uk/x-fmt/153) |
-| Microsoft Windows Enhanced Metafile | 2.0 | [fmt/344](https://pronom.nationalarchives.gov.uk/fmt/344) |
-| Microsoft Windows Enhanced Metafile | 3.0 | [fmt/345](https://pronom.nationalarchives.gov.uk/fmt/345) |
+PRONOM lists versions 1.0 ([x-fmt/153](https://pronom.nationalarchives.gov.uk/x-fmt/153)), 2.0 ([fmt/344](https://pronom.nationalarchives.gov.uk/fmt/344)) and 3.0 ([fmt/345](https://pronom.nationalarchives.gov.uk/fmt/345)). EMF+ data can be added to any of them.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow | reads, with conditions |
-| Pillow plugin (third party) | reads |
-| ImageMagick | reads, with conditions |
-| vibe2svg (AI-written decoder in dexvert) | decodes the picture |
-| abydosconvert | decodes the picture |
-| ImageMagick (via dexvert) | separate converter |
-| deark | stored pictures only |
+| Pillow | reads and draws it on Windows only; elsewhere a plugin is needed |
+| ImageMagick | its own reader is for Windows only; elsewhere it calls LibreOffice |
+| abydos | decodes the picture |
+| Inkscape, Scribus | listed by the ArchiveTeam wiki |
+| [libUEMF](https://sourceforge.net/projects/libuemf/) | library for reading and writing the records |
+| deark | takes out stored pictures only |
+| vibe2svg (AI-written decoder in dexvert) | draws the picture |
+| Konvertor | listed by the ArchiveTeam wiki |
 | XnView | needs a closed or Windows-only part |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Inkscape](http://inkscape.org/)
-- [Scribus](../s/scribus.md)
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [libUEMF](https://sourceforge.net/projects/libuemf/)
-- [abydos](http://snisurset.net/code/abydos/)
-- [vibe2svg:emf](https://github.com/Sembiance/dexvert/tree/master/bin/vibe2svg/emf)
-
 ## Documentation
 
-- [Enhanced Metafile Format](http://msdn.microsoft.com/en-us/library/cc230514.aspx)
-- [Enhanced Metafile Format Plus Extensions](http://msdn.microsoft.com/en-us/library/cc230724.aspx)
-
-### More links
-
-- [Windows Metafile](https://en.wikipedia.org/wiki/Windows_Metafile)
+- [\[MS-EMF\]: Enhanced Metafile Format](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-emf/91c257d7-c39d-4a36-9b1f-63e3f73d30ca), Microsoft; always the latest edition
+- [Enhanced Metafile Format Plus Extensions](http://msdn.microsoft.com/en-us/library/cc230724.aspx), Microsoft
+- [Windows Metafile](https://en.wikipedia.org/wiki/Windows_Metafile) on Wikipedia
 
 ## Samples
 
@@ -92,22 +68,15 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Windows Metafile](../w/windows-metafile.md): the older 16-bit format; similar idea, different records
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Format details
-
-Though EMF is very similar in concept to [WMF](../w/windows-metafile.md), the format itself is quite different, and completely incompatible. It has a different record structure, and different command opcodes.
+Little-endian. A file is a list of records, each with a 4-byte type and a 4-byte size. The first is a header with the size of the picture. The others set up pens, brushes, fonts and positions, or draw something. The records are different from those of WMF, and the two are not compatible.
 
 ## Open questions and notes
 
-- ImageMagick's own reader is for Windows only
-- elsewhere it calls LibreOffice
+Wikipedia dates the format to 1992, with Windows NT 3.1; the ArchiveTeam wiki says 1993.
 
 ## Sources
 
@@ -117,3 +86,4 @@ Though EMF is very similar in concept to [WMF](../w/windows-metafile.md), the fo
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 238
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 480
 - [im: `coders/emf.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/emf.c)
+- [Wikipedia: Windows Metafile](https://en.wikipedia.org/wiki/Windows_Metafile)

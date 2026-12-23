@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["pict"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # PICT
@@ -38,23 +38,20 @@ Names other tools give it: `QuickDraw/PICT`, `Macintosh Quickdraw/PICT`, `Claris
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
+| Version | What changed | Source |
 |---|---|---|
-| Macintosh PICT Image | 1.0 | [x-fmt/80](https://pronom.nationalarchives.gov.uk/x-fmt/80) |
-| Macintosh PICT Image | 2.0 | [fmt/341](https://pronom.nationalarchives.gov.uk/fmt/341) |
+| 1 | one-byte commands; eight colours; bitmaps up to 32 KB | [Wikipedia](https://en.wikipedia.org/wiki/PICT); PRONOM [x-fmt/80](https://pronom.nationalarchives.gov.uk/x-fmt/80) |
+| 2 | came with the Macintosh II and Color QuickDraw; two-byte commands; colour up to 24 bits, and more header fields | Wikipedia; PRONOM [fmt/341](https://pronom.nationalarchives.gov.uk/fmt/341) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ImageMagick | reads and writes |
-| deark | decodes the picture |
+| ImageMagick | reads bitmaps and embedded JPEG; skips drawing commands; writes |
+| deark | reads bitmaps, takes out embedded pictures; doesn't draw the vector commands |
 | netpbm picttoppm | decodes the picture |
 | ffmpeg | decodes the picture |
 | iio2png | decodes the picture |
-| soffice | separate converter |
 | GARbro | separate converter |
 | powerpaint | separate converter |
 | XnView | named in its format list, depth unknown |
@@ -67,6 +64,7 @@ As PRONOM lists them:
 | keyViewPro (run by dexvert, win7) | another old program |
 | graphicWorkshopProfessional (run by dexvert, win7) | another old program |
 | corelDRAW (run by dexvert, win7) | another old program |
+| LibreOffice | reads, keeping lines and shapes |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -78,16 +76,11 @@ Not all of these have been checked against the table above.
 
 (software that can process PICT vectors as vectors)
 - [Scribus](../s/scribus.md)
-- [LibreOffice](https://www.libreoffice.org/)
 
 #### Other software
 
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm)
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick) (for PICT v2)
 - [image2pict1](https://github.com/steventroughtonsmith/image2pict1) (for PICT v1)
 - [IrfanView](http://www.irfanview.com/)
-- [deark](https://entropymine.com/deark/) (for analysis, resource extraction)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 
 ## Documentation
 
@@ -127,7 +120,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+High byte first. After the optional 512-byte header come the size in bytes, the frame rectangle and the version, and then a list of drawing commands with their data, ending with an end command. In version 2 commands start on even bytes. Bitmaps are one of the commands; many are packed with PackBits.
 
 What the ArchiveTeam wiki says:
 
@@ -184,3 +177,4 @@ Once converted, the image can then be added to a HFS disk image using [hfsutils]
 - [dexvert: `src/format/image/pict.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/pict.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 263
 - [im: `coders/pict.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/pict.c)
+- <https://www.fileformat.info/format/macpict/egff.htm>

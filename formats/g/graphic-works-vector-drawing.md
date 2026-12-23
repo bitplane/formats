@@ -64,4 +64,4 @@ Not written yet.
 ## Sources
 
 - Date: no source
-- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (GraphicWorks Vector Drawing) scripts/p3_ia.py
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (GraphicWorks Vector Drawing)

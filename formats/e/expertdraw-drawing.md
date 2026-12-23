@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["expertDrawDrawing"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # ExpertDraw drawing
 
-No description yet.
+The drawing file of ExpertDraw, a vector drawing program for the Amiga.
 
 ## How to recognise it
 
-Not recorded yet.
+Files begin with `EXPD` and the byte `01` (TrID, from 3 files).
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
@@ -42,12 +42,11 @@ None found yet.
 
 ## Samples
 
-- TrID's definition was made from 3 files
+None recorded yet.
 
 ## Original software
 
-- Where: no copy found by title on archive.org or Aminet
-- Best starting point available: nothing found yet
+Searches by title on archive.org and Aminet found nothing.
 
 ## Related formats
 
@@ -59,9 +58,9 @@ Not written yet.
 
 ## Open questions and notes
 
-- begins with "EXPD" 01
+None recorded yet.
 
 ## Sources
 
 - Date: no source
-- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (ExpertDraw drawing) scripts/p3_ia.py
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (ExpertDraw drawing)

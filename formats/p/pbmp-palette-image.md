@@ -22,7 +22,7 @@ needs: ["date", "versions", "specification", "samples", "original software", "re
 
 # PBMP palette image
 
-No description yet.
+A picture type known only from its name in dexvert's list of formats it can't open. Which program made it was not found.
 
 ## How to recognise it
 

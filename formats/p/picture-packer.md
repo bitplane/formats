@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["pp1", "pp2", "pp3", "pac"]
 mime_types: []
-platforms: ["Atari"]
-developers: []
+platforms: ["Atari ST"]
+developers: ["Jeff Prieb"]
 first_released: "1992"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["picturePacker", "picturePackerDAJ"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Picture Packer
@@ -30,11 +30,16 @@ See [STOS packed screen](../s/stos-packed-screen.md) for more information releva
 
 ## How to recognise it
 
-Names other tools give it: `Picture Packer bitmap`, `deark: stos (STOS Packed Screen / Picture Packer)`, `deark: stos_pp`, `deark: stos_daj (STOS Packed Screen / Picture Packer)`.
+Begins `06 07 19 63`, the same as a STOS packed screen.
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | Resolution | Source |
+|---|---|---|
+| `.pp1` | low, 320x200 | [abydos](http://snisurset.net/code/abydos/picturepacker.html) |
+| `.pp2` | medium, 640x200 | same |
+| `.pp3` | high, 640x400 | same |
+| `.daj` | a variant deark reads with its own module | [deark](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt#L730) |
 
 ## What opens it
 
@@ -50,10 +55,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 Not all of these have been checked against the table above.
 
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
 - [Picture Packer](http://cd.textfiles.com/geminiatari/FILES/GRAPHICS/UTILITY/PIC_PACK/)
-- [abydos](http://snisurset.net/code/abydos/)
-- [deark](https://entropymine.com/deark/)
 
 #### ST2BMP
 
@@ -65,6 +67,7 @@ A [ST2BMP](http://www.atari-wiki.com/index.php/ST2BMP) program exists that can c
 
 - <http://snisurset.net/code/abydos/picturepacker.html>
 - [ST Picture Formats](https://temlib.org/AtariForumWiki/index.php/ST_Picture_Formats)
+- [Atari Forum Wiki: Picture Packer file format](https://temlib.org/AtariForumWiki/index.php/Picture_Packer_file_format)
 
 ## Samples
 
@@ -82,11 +85,12 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [STOS packed screen](../s/stos-packed-screen.md): the format it copies
+- [STOS memory bank](../s/stos-memory-bank.md): the usual container for that format
 
 ## Technical specification
 
-Not written yet.
+The program, written in STOS Basic, packs every picture with STOS's own command as if it were in medium resolution. So the header always says medium, and only the extension tells the real resolution. The packing cuts the picture into slices and stores each bitplane separately.
 
 ## Open questions and notes
 
@@ -99,3 +103,5 @@ None recorded yet.
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt)
 - [abydos' format list](http://snisurset.net/code/abydos/)
 - [dexvert: `src/format/image/picturePacker.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/picturePacker.js)
+- <http://snisurset.net/code/abydos/picturepacker.html>
+- [deark: `modules/mbk.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/mbk.c)

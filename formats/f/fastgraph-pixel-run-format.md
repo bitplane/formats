@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["spr", "ppr", "prf"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["Ted Gruber Software"]
 first_released: "<=1991"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["fastgraphPRF"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Fastgraph Pixel Run Format
@@ -36,36 +36,20 @@ Names other tools give it: `Fastgraph Pixel Run Format bitmap`, `deark: fastgrap
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | Difference | Source |
+|---|---|---|
+| usually `.spr` | 8 bits per pixel | ArchiveTeam wiki |
+| usually `.ppr` | "packed", 4 bits per pixel | ArchiveTeam wiki |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark (fastgraph_spr module) | decodes the picture |
+| deark | decodes the picture: the 8-bit kind with the `FASTGRAF` signature |
+| IMPROCES 2.0 and later (DOS) | reads and writes |
+| Fastgraph and Fastgraph/Light (DOS) | the library and its small programs |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- Fastgraph/Light [1991-05-31]: [part 1](http://cd.textfiles.com/swextrav1993/disk1/grprogs/fgl10_a.zip), [2](http://cd.textfiles.com/wextrav1993/disk1/grprogs/fgl10_b.zip), [3](http://cd.textfiles.com/swextrav1993/disk1/grprogs/fgl10_c.zip)
-- Fastgraph/Light [1991-10-05]: [part 1](http://cd.textfiles.com/swextrav1993/disk1/grprogs/fgl105a.zip), [2](http://cd.textfiles.com/swextrav1993/disk1/grprogs/fgl105b.zip), [3](http://cd.textfiles.com/swextrav1993/disk1/grprogs/fgl105c.zip)
-- IMPROCES (v2.0+) - Image processing software for DOS that supports PRF
-  - [v2.0](http://cd.textfiles.com/swextrav1993/disk1/grprogs/improc20.zip)
-  - [v2.1](http://cd.textfiles.com/swextrav1993/disk1/grprogs/improc21.zip)
-  - [v2.2](http://cd.textfiles.com/daytime/020a/improc22.zip)
-  - [v2.3](http://cd.textfiles.com/swextrav1993/disk1/grprogs/improc23.zip)
-  - [v2.4](http://cd.textfiles.com/swextrav1993/disk1/grprogs/improc24.zip)
-  - [v3.0](http://cd.textfiles.com/nightowl/nopv06/020A/IMPROC30.ZIP)
-  - [v3.1](http://cd.textfiles.com//eagleeye/GRAF_APP/IMPROC31.ZIP)
-  - [v3.2](http://cd.textfiles.com/simtel0692/MSDOS/GRAPHICS/IMPROC32.ZIP)
-  - [v4.0](http://cd.textfiles.com/smsharew2/GRAPHICS/IMPROC40.ZIP)
-  - [v4.1](http://cd.textfiles.com/somuch/smsharew3/GRAPHICS/IMPROC41.ZIP)
-  - [v4.2](http://cd.textfiles.com/simtel/simtel20/MSDOS/GRAPHICS/IMPROC42.ZIP)
-  - [improces.exe](http://cd.textfiles.com/swextrav1993/disk1/grprogs/improces.exe) - Original version? (For reference; does not support PRF.)
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
@@ -83,15 +67,14 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- Fastgraph/Light, October 1991, DOS: [part 1](http://cd.textfiles.com/swextrav1993/disk1/grprogs/fgl105a.zip), [2](http://cd.textfiles.com/swextrav1993/disk1/grprogs/fgl105b.zip), [3](http://cd.textfiles.com/swextrav1993/disk1/grprogs/fgl105c.zip); writes the format
+- IMPROCES, DOS: [2.0](http://cd.textfiles.com/swextrav1993/disk1/grprogs/improc20.zip), [3.2](http://cd.textfiles.com/simtel0692/MSDOS/GRAPHICS/IMPROC32.ZIP), [4.2](http://cd.textfiles.com/simtel/simtel20/MSDOS/GRAPHICS/IMPROC42.ZIP); writes the format
 
 ## Related formats
 
 None recorded yet.
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -122,3 +105,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/Fastgraph_Pixel_Run_Format>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Fastgraph_Pixel_Run_Format), CC0
 - [dexvert: `src/format/image/fastgraphPRF.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/fastgraphPRF.js)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Fastgraph Pixel Run Format bitmap)

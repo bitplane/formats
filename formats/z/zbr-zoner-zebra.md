@@ -100,6 +100,5 @@ Each file also contains a 100×100 pixel "preview" bitmap image.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ZBR_(Zoner_Zebra)), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 855
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 505
-- data/p3/obtain/hits.json
 - <https://www.fileformat.info/format/zbr/egff.htm>
 - <https://github.com/Hawkynt/PNGCrushCS/tree/main/Hawkynt.FileFormats.Images/Formats/ZonerBrush>

@@ -94,6 +94,7 @@
 | ~1984 | [IBM Printer Page Segment (PSEG)](formats/i/ibm-printer-page-segment.md) | pse | raster | PNGCrushCS only |
 | ~1984 | [Lisp Machine Bitmap](formats/l/lisp-machine-bitmap.md) | lispm | raster | library |
 | ~1984 | [Lucasfilm picture](formats/l/lucasfilm-picture.md) | lff | raster | open tool |
+| 1984 | [MacDraft drawing](formats/m/macdraft-drawing.md) | mdd | vector | open tool |
 | 1984 | [MacDraw](formats/m/macdraw.md) | pict drw | vector | open tool |
 | 1984 | [MacPaint](formats/m/macpaint.md) | mac pntg pic | raster | library |
 | 1984 | [Magic Painter](formats/m/magic-painter.md) | mgp | raster | open tool |
@@ -217,7 +218,6 @@
 | ~1986 | [Lotus Manuscript graphics](formats/l/lotus-manuscript-graphics.md) | bit rle | vector | open tool |
 | ~1986 | [Lumena CEL](formats/l/lumena-cel.md) | cel | raster | closed program only |
 | ~1986 | [Lumena PIX/BPX](formats/l/lumena-pix-bpx.md) | pix bpx | raster | nothing found |
-| ~1986 | [MacDraft drawing](formats/m/macdraft-drawing.md) | mdd | vector | open tool |
 | 1986 | [Micrografx Draw](formats/m/micrografx-draw.md) | drw drt ds4 dsf | vector | open tool |
 | ~1986 | [NEOchrome Animation](formats/n/neochrome-animation.md) | ani | animation | open tool |
 | 1986 | [PaintPro](formats/p/paintpro.md) | pic | raster | open tool |
@@ -613,9 +613,9 @@
 | ~1991 | [Epson ESC/P2 raster](formats/e/epson-esc-p2-raster.md) |  | raster | open tool |
 | ~1991 | [ExpertDraw drawing](formats/e/expertdraw-drawing.md) |  | vector | nothing found |
 | ~1991 | [Extended DEGAS image](formats/e/extended-degas-image.md) | pi4 pi5 pi6 pi7 pi8 pi9 | raster | open tool |
-| 1991 | [EZ-Art](formats/e/ez-art.md) | ez4 ez5 col | raster | open tool |
+| 1991 | [EZ-Art](formats/e/ez-art.md) | ez4 ez5 col | raster | nothing found |
 | <=1991 | [Fastgraph Pixel Run Format](formats/f/fastgraph-pixel-run-format.md) | spr ppr prf | raster | open tool |
-| <=1991 | [FAXX](formats/f/faxx.md) | faxx | fax or scanned page | open tool |
+| 1991 | [FAXX](formats/f/faxx.md) | faxx | fax or scanned page | open tool |
 | ~1991 | [FM Towns TK4 graphic](formats/f/fm-towns-tk4-graphic.md) | tk4 | raster | nothing found |
 | ~1991 | [FM Towns TownsPaint II](formats/f/fm-towns-townspaint-ii.md) | pii | raster | nothing found |
 | ~1991 | [FM Towns TownsPaint II / TK4 / HEL](formats/f/fm-towns-townspaint-ii-tk4-hel.md) | pii tk4 hel | raster | open tool |
@@ -1328,7 +1328,6 @@
 | ~2000 | [JPK AFM](formats/j/jpk-afm.md) | jpk jpk-qi-image jpk-force jpk-force-map jpk-qi-data | scientific or geospatial | open tool |
 | ~2000 | [Leaf MOS](formats/l/leaf-mos.md) | mos | camera raw | library |
 | ~2000 | [Li-Cor L2D](formats/l/li-cor-l2d.md) | l2d scn tif | scientific or geospatial | open tool |
-| ~2000 | [LSS16](formats/l/lss16.md) | lss 16 | raster | open tool |
 | <=2000 | [Magick Persistent Cache](formats/m/magick-persistent-cache.md) | mpc cache | raster | library |
 | ~2000 | [Matrix Orbital LCD bitmap](formats/m/matrix-orbital-lcd-bitmap.md) |  | raster | nothing found |
 | ?2000 | [Maw-Ware textures](formats/m/maw-ware-textures.md) | mtx | texture | PNGCrushCS only |
@@ -1369,6 +1368,7 @@
 | ~2001 | [Cisco IP Phone image](formats/c/cisco-ip-phone-image.md) | cip | raster | PNGCrushCS only |
 | 2001 | [DataDiagrammingML](formats/d/datadiagrammingml.md) | vdx vsx vtx | vector | open tool |
 | 2001 | [Embedded Vector Editor](formats/e/embedded-vector-editor.md) | eve eve.exe | vector | open tool |
+| <=2001 | [ERocket Skin](formats/e/erocket-skin.md) | skn | raster | open tool |
 | 2001 | [FTEX (Independence War 2)](formats/f/ftex-independence-war-2.md) | ftc ftu | texture | library |
 | ~2001 | [GraphicsGale GAL](formats/g/graphicsgale-gal.md) | gal | animation | open tool |
 | ~2001 | [HP-49 OpenFire GRO2 / GRO4](formats/h/hp-49-openfire-gro2-gro4.md) | gro2 gro4 | raster | closed program only |
@@ -1377,6 +1377,7 @@
 | 2001 | [JNG](formats/j/jng.md) | jng | raster | library |
 | <=2001 | [KIFF](formats/k/kiff.md) | kif kiff | raster | nothing found |
 | ~2001 | [Leveller heightfield](formats/l/leveller-heightfield.md) | ter hf | scientific or geospatial | open tool |
+| 2001 | [LSS16](formats/l/lss16.md) | lss 16 | raster | open tool |
 | ~2001 | [Manga Studio](formats/m/manga-studio.md) | cst cpg | raster | nothing found |
 | <=2001 | [Mindjongg tileset](formats/m/mindjongg-tileset.md) | ipg | game graphics, sprite or bitmap font | open tool |
 | 2001 | [Minolta MRW](formats/m/minolta-mrw.md) | mrw | camera raw | library |
@@ -1498,13 +1499,11 @@
 | 2005 | [CCSDS 122 / 123 image compression](formats/c/ccsds-122-123-image-compression.md) | ccsds | scientific or geospatial | open tool |
 | ~2005 | [DVDFab change graphic picture](formats/d/dvdfab-change-graphic-picture.md) | cgp | raster | nothing found |
 | ?2005 | [Encore Classic Puzzle TEX](formats/e/encore-classic-puzzle-tex.md) | tex | texture | open tool |
-| ?2005 | [ERocket Skin](formats/e/erocket-skin.md) | skn | raster | open tool |
 | ?2005 | [FL32 (FilmLight)](formats/f/fl32-filmlight.md) | fl32 | raster | library |
 | ~2005 | [Hamamatsu NDPI](formats/h/hamamatsu-ndpi.md) | ndpi | scientific or geospatial | library |
 | ~2005 | [HTC splashscreen](formats/h/htc-splashscreen.md) | nb img | raster | open tool |
 | ~2005 | [Imspector MSR / OBF](formats/i/imspector-msr-obf.md) | msr obf | scientific or geospatial | open tool |
 | 2005 | [JPEG-HDR](formats/j/jpeg-hdr.md) | jpg jpeg | raster | library |
-| ~2005 | [Magellan BLX / XLB](formats/m/magellan-blx-xlb.md) | blx | scientific or geospatial | open tool |
 | ~2005 | [NPZ (Npic)](formats/n/npz-npic.md) | npz | scientific or geospatial | open tool |
 | 2005 | [OME-TIFF](formats/o/ome-tiff.md) | ome.tiff | scientific or geospatial | library |
 | 2005 | [OpenDocument Drawing](formats/o/opendocument-drawing.md) | odg fodg otg | vector | library |
@@ -1562,6 +1561,7 @@
 | <=2008 | [FXG](formats/f/fxg.md) | fxg | vector | open tool |
 | ~2008 | [GLPaint PIC](formats/g/glpaint-pic.md) | pic | raster | nothing found |
 | ~2008 | [Leica RWL](formats/l/leica-rwl.md) | rwl | camera raw | library |
+| <=2008 | [Magellan BLX / XLB](formats/m/magellan-blx-xlb.md) | blx | scientific or geospatial | open tool |
 | ~2008 | [MultiArtist](formats/m/multiartist.md) | mg1 mg2 mg4 mg8 | raster | open tool |
 | 2008 | [Nikon NRW](formats/n/nikon-nrw.md) | nrw | camera raw | library |
 | 2008 | [PaintTool SAI](formats/p/painttool-sai.md) | sai sai2 | raster | open tool |
@@ -1680,7 +1680,7 @@
 | 2016 | [FLIF](formats/f/flif.md) | flif | raster | library |
 | <=2016 | [Leica LOF / XLEF](formats/l/leica-lof-xlef.md) | lof xlef | scientific or geospatial | open tool |
 | 2016 | [Lepton](formats/l/lepton.md) | lep ujg | raster | library |
-| 2016 | [Mad Studio](formats/m/mad-studio.md) | gr0 gr1 gr2 gr3 msl mpl | raster | open tool |
+| 2016 | [Mad Studio](formats/m/mad-studio.md) | gr0 gr1 gr2 gr3 an2 an4 an5 tl4 mpl msl | raster | open tool |
 | ~2016 | [MyDraw](formats/m/mydraw.md) | ndx ndb ndtx nlx nlb | vector | nothing found |
 | 2016 | [Perfect Pix](formats/p/perfect-pix.md) | eve odd pph | raster | open tool |
 | ~2017 | [Commodore VIC-20 MINIPAINT](formats/c/commodore-vic-20-minipaint.md) | mg | raster | open tool |

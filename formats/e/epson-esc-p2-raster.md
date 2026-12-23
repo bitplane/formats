@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Epson printers"]
+developers: ["Epson"]
 first_released: "~1991"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,33 +16,35 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # Epson ESC/P2 raster
 
-No description yet.
+ESC/P2 is the language that programs use to control many Epson printers. It includes commands for sending pictures, so a file saved instead of printed can be turned back into one.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. Pictures are sent with the command `ESC .` (bytes `1B 2E`).
 
 ## Versions and variants
 
-None recorded yet.
+ESC/P2 is a newer form of [ESC/P](../e/epson-printer-bitmaps.md), with better graphics commands.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| netpbm escp2topbm | decodes the picture: two-tone raster parts of the printer data |
+| Netpbm `escp2topbm` | converts black-and-white pictures, plain or run-length packed; made mainly for testing, and expects only one picture |
+| Netpbm `pbmtoescp2` | writes |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://netpbm.sourceforge.net/doc/directory.html>
+- [ESC/P Reference Manual](https://files.support.epson.com/pdf/general/escp2ref.pdf), Epson
+- [Netpbm: escp2topbm](https://netpbm.sourceforge.net/doc/escp2topbm.html)
 
 ## Samples
 
@@ -54,7 +56,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Epson Printer Bitmaps](../e/epson-printer-bitmaps.md): the older commands
 
 ## Technical specification
 
@@ -67,4 +69,5 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- `sources/p3/netpbm/escp2topbm.html` (survey file; public link needed)
+- [Wikipedia: ESC/P](https://en.wikipedia.org/wiki/ESC/P)
+- [Netpbm: escp2topbm](https://netpbm.sourceforge.net/doc/escp2topbm.html)

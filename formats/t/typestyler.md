@@ -87,5 +87,4 @@ What the ArchiveTeam wiki says:
 - Date: <http://fileformats.archiveteam.org/wiki/TypeStyler>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/TypeStyler), CC0
 - <https://www.macintoshrepository.org/1063-typestyler-3-and-3-7-2>
-- data/p3/obtain/hits.json
 - <https://www.macintoshrepository.org/1755-typestyler-2-0>

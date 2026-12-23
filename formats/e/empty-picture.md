@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Robert Wallingford"]
 first_released: "1997"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: []
 ---
 
 # Empty Picture
@@ -28,19 +28,20 @@ It stores a copy of the color palette at the end of the file, after the trailer,
 
 ## How to recognise it
 
-Not recorded yet.
+A GIF file. TrID's definition, from 6 files, looks for the text `THE EMPTY PICTURE SYSTEM`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| any GIF reader | decodes the picture: a GIF with an altered palette |
+| any GIF reader | shows one solid colour, because the palette has been overwritten |
+| Empty Picture (DOS) | original program: hides pictures |
 
-This comes from reasoning only. No files have been opened to test it.
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
@@ -52,19 +53,19 @@ This comes from reasoning only. No files have been opened to test it.
 
 ## Samples
 
-None recorded yet.
+- [bgrw1.gif](https://web.archive.org/web/20000819042615im_/http://www.crtelco.com/~robertw/bgrw1.gif) (borderline NSFW)
 
 ## Original software
 
-None recorded yet.
+- [emptypic.zip](https://web.archive.org/web/20000901044635/http://www.crtelco.com/~robertw/emptypic.zip), DOS
 
 ## Related formats
 
-None recorded yet.
+- [GIF](../g/gif.md): the format it hides
 
 ## Technical specification
 
-Not written yet.
+A normal GIF in which every palette colour is the same. The real palette is kept after the end of the picture, in the form of a GIF comment.
 
 ## Open questions and notes
 
@@ -74,3 +75,4 @@ None recorded yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/Empty_Picture>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Empty_Picture), CC0
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (GIF bitmap (hidden by Empty Picture))

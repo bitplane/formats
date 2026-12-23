@@ -6,7 +6,7 @@ kinds: ["document, catalogue or container"]
 extensions: ["php", "4pp"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Callisto"]
 first_released: "~1998"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,7 +16,7 @@ registry_ids:
   loc: []
   dexvert: ["adobePhotoParade"]
 opened_by: "PNGCrushCS only"
-status: draft
+status: researched
 needs: ["date", "versions", "specification"]
 ---
 
@@ -30,17 +30,17 @@ Some or all PhotoParade slideshow files contain embedded [JPEG](../j/jpeg.md) fi
 
 ## How to recognise it
 
-Names other tools give it: `Adobe PhotoParade :aphp:`.
+Begins `00 00 00 18`, then the text `XPB!` (TrID, from 26 files).
 
 ## Versions and variants
 
-None recorded yet.
+No versions are recorded. Older files end in `.php`, newer ones in `.4pp`.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| XnView | unpacks the pictures inside: "contain embedded JPEG files" |
+| XnView | takes out the JPEG pictures |
 | PNGCrushCS (C#, LGPL-3.0, 2025-26) | unpacks the pictures inside: layout from: real sample files; seven samples; the photos come out, the theme's compressed listing is not understood; own claims: written files checked with XnView, ffmpeg |
 
 PNGCrushCS says its layout came from: real sample files.
@@ -52,7 +52,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 
 ## Documentation
 
@@ -65,11 +64,11 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- PhotoParade Maker, by Callisto. No copy was looked for.
 
 ## Related formats
 
-None recorded yet.
+- [PhotoDeluxe](../p/photodeluxe.md): the Adobe program that included PhotoParade
 
 ## Technical specification
 
@@ -84,3 +83,4 @@ None recorded yet.
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PhotoParade_slideshow), CC0
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/PhotoParade`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/PhotoParade)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Photoparade Slideshow)

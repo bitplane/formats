@@ -16,21 +16,23 @@ registry_ids:
   loc: []
   dexvert: ["eroiicaEIF"]
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions", "specification", "original software"]
 ---
 
 # Eroiica EIF
 
-No description yet.
+A document format that holds scanned pages, for a viewer called Eroiica.
 
 ## How to recognise it
+
+Extension `.eif`. Files begin with `7C 3E 24 24 27 58 21 01` (PNGCrushCS, from one sample). Many other kinds of file use this extension.
 
 Names other tools give it: `Eroiica :eif:`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
@@ -45,7 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found yet.
 
 ## Samples
 
@@ -53,15 +55,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+An archived copy of eroiica.com from 2007 has no useful text.
 
 ## Related formats
 
-None recorded yet.
+- [TIFF](../t/tiff.md): the pages inside
 
 ## Technical specification
 
-Not written yet.
+From PNGCrushCS: after the 8-byte signature, TIFF files are stored whole inside the document. This was worked out from one sample.
 
 ## Open questions and notes
 

@@ -1,12 +1,12 @@
 ---
 id: photomod-raster-file
 name: "PHOTOMOD Raster File"
-also_known_as: []
+also_known_as: ["MegaTIFF"]
 kinds: ["scientific or geospatial"]
-extensions: ["prf"]
+extensions: ["prf", "x-dem"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Racurs"]
 first_released: "~2008"
 date_basis: "estimate, with a sourced limit of <=2017"
 registry_ids:
@@ -16,33 +16,39 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # PHOTOMOD Raster File
 
-No description yet.
+The large-image format of PHOTOMOD, mapping software by the company Racurs. A picture is cut into tiles that are kept as separate files.
 
 ## How to recognise it
 
-Not recorded yet.
+The `.prf` or `.x-dem` file is XML. The tiles are in a folder of the same name.
 
 ## Versions and variants
 
-None recorded yet.
+| Kind | What it holds |
+|---|---|
+| `.prf` | pictures |
+| `.x-dem` | heights |
+
+From [GDAL](https://gdal.org/drivers/raster/prf.html).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GDAL | decodes the picture: picture and height kinds, made of TIFF or JPEG 2000 tiles |
+| GDAL | reads both kinds; 8, 16 and 32-bit whole numbers and 32 and 64-bit floating point; no writing; map projection only from a separate `.prj` file |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://gdal.org/drivers/raster/prf.html>
+- [GDAL: PHOTOMOD Raster File](https://gdal.org/drivers/raster/prf.html)
+- [Racurs](http://www.racurs.ru)
 
 ## Samples
 
@@ -54,11 +60,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [TIFF](../t/tiff.md) and [JP2](../j/jp2.md): what the tiles are stored as
 
 ## Technical specification
 
-Not written yet.
+An XML header lists the tiles. Each tile is a TIFF or JPEG 2000 file, kept below a set size such as 1 GB. One more file holds a small overview. The format was made for pictures over 4 GB.
 
 ## Open questions and notes
 

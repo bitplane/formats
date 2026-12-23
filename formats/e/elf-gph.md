@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["gph"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Elf"]
 first_released: "~1997"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,33 +16,35 @@ registry_ids:
   loc: []
   dexvert: ["elfGPHImage"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # Elf GPH
 
-No description yet.
+A picture format in Windows games by the Japanese company Elf.
 
 ## How to recognise it
+
+Extension `.gph`. Files begin with `GPH` and `1D`.
 
 Names other tools give it: `image:Elf.GphFormat`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GARbro | decodes the picture: its source unpacks the pixels |
+| GARbro | decodes the picture: the first one in the file; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found yet.
 
 ## Samples
 
@@ -58,7 +60,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From GARbro: little-endian. After the signature, the number of pictures (2 bytes) and the place of the first (4 bytes). Each has a packed size, flags, a palette unless a flag says otherwise, and the left, top, right and bottom edges. Pictures have 16 colours, 4 bits per pixel, and are packed.
 
 ## Open questions and notes
 
@@ -67,4 +69,4 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- `sources/p3/garbro/repo/out/elf_ImageGPH.cs` (survey file; public link needed) (github.com/morkt/GARbro)
+- [GARbro: `ImageGPH.cs`](https://github.com/morkt/GARbro)

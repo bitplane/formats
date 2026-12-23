@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["mbm"]
 mime_types: []
 platforms: ["Psion"]
-developers: []
+developers: ["Psion"]
 first_released: "1997"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # EPOC MBM
@@ -34,29 +34,22 @@ There is an "exported MBM" format, which begins with `37 00 00 10 8a 00 00 10`. 
 
 ## Versions and variants
 
-None recorded yet.
+| Signature | Kind | Source |
+|---|---|---|
+| `37 00 00 10 42 00 00 10` | normal | TrID, ArchiveTeam wiki |
+| `37 00 00 10 8A 00 00 10` | "exported" | TrID, ArchiveTeam wiki |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark (C, open source) | decodes the picture: epocimage module: MBM, exported MBM, Sketch and AIF |
-| Psiconv (C, open source) | decodes the picture: needs to be built with ImageMagick |
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: layout from: not stated; own claims: written files checked with XnView |
+| deark | decodes the picture: normal and exported files |
+| [Psiconv](http://software.frodo.looijaard.name/psiconv/) | decodes the picture; must be built with ImageMagick |
+| PNGCrushCS (C#) | decodes the picture; gives no source for its layout |
 | XnView | named in its format list, depth unknown |
-
-PNGCrushCS says its layout came from: not stated.
+| Konvertor | listed by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [Psiconv](http://software.frodo.looijaard.name/psiconv/) (must be built with [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick) library in order to support MBM)
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
@@ -91,7 +84,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Little-endian. A file can hold several pictures. Pixels are shades of grey, indexes into a fixed palette, or direct colour, plain or run-length packed. See Psiconv's description for the layout.
 
 ## Open questions and notes
 
@@ -105,3 +98,4 @@ None recorded yet.
 - <http://software.frodo.looijaard.name/psiconv/>
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/SymbianMbm`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/SymbianMbm)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 374
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (EPOC/Symbian MultiBitMap)

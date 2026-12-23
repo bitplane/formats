@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["lvp"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: []
 first_released: "~1998"
 date_basis: "estimate, with a sourced limit of >=1993"
@@ -16,15 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["lViewProImage"]
 opened_by: "PNGCrushCS only"
-status: draft
+status: researched
 needs: ["date", "versions", "specification"]
 ---
 
 # LView Pro LVP
 
-No description yet.
+A picture file of LView Pro, an image viewer for Windows. The one file that has been described holds a short header and an ordinary JPEG.
 
 ## How to recognise it
+
+Begins with `FE CA`. The text `LView Pro Image File` starts at offset 4. The extension is `.lvp`.
 
 Names other tools give it: `LView Pro Image :lvp:`.
 
@@ -36,16 +38,16 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | unpacks the pictures inside: layout from: real sample files; one sample; the picture inside is a JPEG; own claims: written files checked with XnView, IrfanView, ffmpeg |
+| [PNGCrushCS](https://github.com/Hawkynt/PNGCrushCS/tree/main/Hawkynt.FileFormats.Images/Formats/LViewPro) (C#) | takes the JPEG out |
 | XnView | named in its format list, depth unknown |
-
-PNGCrushCS says its layout came from: real sample files.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/LView>
+None found for the file format.
+
+- [LView on Wikipedia](https://en.wikipedia.org/wiki/LView): about the program
 
 ## Samples
 
@@ -57,15 +59,24 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [JPEG](../j/jpeg.md): the picture inside
 
 ## Technical specification
 
-Not written yet.
+The only source is PNGCrushCS, whose author worked it out from a single file. Little-endian.
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 2 | `FE CA` |
+| 4 | 21 | `LView Pro Image File` and a zero |
+| 25 | | colour depth |
+| 29 | 4 | width |
+| 33 | 4 | height |
+| 101 in that file | | the JPEG |
 
 ## Open questions and notes
 
-None recorded yet.
+- Wikipedia dates the first LView to early 1993. When LView Pro began to write `.lvp` files was not found.
 
 ## Sources
 

@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["facePainter"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # Face Painter
 
-Face Painter is a graphics program for the Commodore 64.
+Face Painter is a paint program for the Commodore 64. Its pictures are in the machine's multicolour mode, 160 by 200.
 
 ## How to recognise it
 
@@ -32,26 +32,18 @@ Names other tools give it: `FacePainter :fpt:`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
+| RECOIL | decodes the picture; read only |
 | abydosconvert | decodes the picture |
 | view64 | decodes the picture |
-| RECOIL | decodes the picture: plain multicolour bitmap at fixed offsets |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Face Painter 1.0](https://csdb.dk/release/?id=30873)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [abydos](http://snisurset.net/code/abydos/)
 
 ## Documentation
 
@@ -63,7 +55,7 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- [Face Painter 1.0](https://csdb.dk/release/?id=30873), Commodore 64 (CSDb blocks automated requests, so this was not opened again)
 
 ## Related formats
 
@@ -71,7 +63,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: a 2-byte load address, 8,000 bytes of bitmap, 1,000 bytes of screen colours at offset 8,002, 1,000 of colour memory at 9,002, and the background colour at 10,002. No compression.
 
 ## Open questions and notes
 

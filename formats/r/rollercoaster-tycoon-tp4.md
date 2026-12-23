@@ -74,5 +74,5 @@ Not written yet.
 
 - Date: <https://en.wikipedia.org/wiki/RollerCoaster_Tycoon_(video_game)>
 - [dexvert: `src/format/image/rollerCoasterTycoonPicture.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/rollerCoasterTycoonPicture.js)
-- <https://tid.rctspace.com/TP4.html> data/p3/obtain/hits.json
+- <https://tid.rctspace.com/TP4.html>
 - <https://archive.org/details/rollercoastertycoon2rerelease>

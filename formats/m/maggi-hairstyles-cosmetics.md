@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples"]
 ---
 
 # Maggi Hairstyles & Cosmetics
 
-No description yet.
+Client records from a program called MAGGI Hairstyles & Cosmetics, each with a portrait photo stored as a JPEG. Nothing was found about the program itself.
 
 ## How to recognise it
 
-Not recorded yet.
+The text `hairstyles & cosmetic` stands at offset 452 (`0x1C4`), according to PNGCrushCS. The extension is `.fff`, which Hasselblad and Imacon cameras also use for [a different format](https://fileformats.archiveteam.org/wiki/Imacon_3F).
 
 ## Versions and variants
 
@@ -36,16 +36,14 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: layout from: not stated; own claims: written files checked with XnView, ffmpeg |
+| [PNGCrushCS](https://github.com/Hawkynt/PNGCrushCS/tree/main/Hawkynt.FileFormats.Images/Formats/Fff) (C#) | takes the JPEG out |
 | XnView | named in its format list, depth unknown |
-
-PNGCrushCS says its layout came from: not stated.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found.
 
 ## Samples
 
@@ -57,15 +55,15 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [JPEG](../j/jpeg.md): the portrait inside
 
 ## Technical specification
 
-Not written yet.
+The only source is PNGCrushCS, which does not say where its facts come from. A text at offset 452 names the program, and an ordinary JPEG begins at offset 3272 (`0xCC8`). The meaning of the rest is not known.
 
 ## Open questions and notes
 
-None recorded yet.
+- Looked in the ArchiveTeam wiki and TrID's list; neither has this format.
 
 ## Sources
 

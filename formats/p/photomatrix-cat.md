@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # Photomatrix CAT
 
-No description yet.
+A picture format known only from XnView's list, where it is called "Photomatrix". What program or company that was is not known.
 
 ## How to recognise it
 
@@ -36,7 +36,7 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| XnView | named in its format list, depth unknown |
+| XnView | NConvert lists it as "Photomatrix"; what it reads is not stated |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -62,7 +62,7 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- TrID has no definition for it. Not to be confused with Photomatix, a program for combining exposures; no link between them was found.
 
 ## Sources
 

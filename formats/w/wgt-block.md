@@ -78,5 +78,5 @@ Not written yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/WGT_Block>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/WGT_Block), CC0
-- <http://fileformats.archiveteam.org/wiki/WGT_Block> data/p3/obtain/hits.json
+- <http://fileformats.archiveteam.org/wiki/WGT_Block>
 - <https://github.com/Fissuras/WGT>

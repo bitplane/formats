@@ -71,4 +71,3 @@ None recorded yet.
 
 - Date: no source
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 446
-- data/p3/obtain/hits.json

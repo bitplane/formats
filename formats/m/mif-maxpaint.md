@@ -84,4 +84,4 @@ A MIF file is evidently a [PKWARE DCL Implode](https://fileformats.archiveteam.o
 
 - Date: <http://fileformats.archiveteam.org/wiki/MIF_(MAXpaint)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/MIF_(MAXpaint)), CC0
-- <http://fileformats.archiveteam.org/wiki/MIF_(MAXpaint)> data/p3/obtain/hits.json
+- <http://fileformats.archiveteam.org/wiki/MIF_(MAXpaint)>

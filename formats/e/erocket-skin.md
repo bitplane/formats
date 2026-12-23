@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["skn"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: []
-first_released: "?2005"
-date_basis: "unsourced estimate"
+first_released: "<=2001"
+date_basis: "estimate, with a sourced limit of <=2001"
 registry_ids:
   just_solve: "ERocket Skin"
   pronom: []
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # ERocket Skin
 
-No description yet.
+A skin that changes the look of eRocket, a program for reading Rocket eBook files on a computer.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.skn`. A ZIP file (`PK`).
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
@@ -42,10 +42,7 @@ This comes from an independent secondary source. No files have been opened to te
 
 ## Documentation
 
-### More links
-
-- [Instructions for Creating Your own eRocket Skin](https://web.archive.org/web/20010206210151/http://www.rocket-ebook.com/eRocket/howtomakeskins.html)
-- [eRocket](https://web.archive.org/web/20010620213816/http://www.rocket-ebook.com/eRocket/erktdinstall.exe)
+- [Instructions for creating your own eRocket skin](https://web.archive.org/web/20010206210151/http://www.rocket-ebook.com/eRocket/howtomakeskins.html) (archived), by the maker
 
 ## Samples
 
@@ -53,15 +50,13 @@ This comes from an independent secondary source. No files have been opened to te
 
 ## Original software
 
-None recorded yet.
+- [eRocket installer](https://web.archive.org/web/20010620213816/http://www.rocket-ebook.com/eRocket/erktdinstall.exe) (archived), Windows
 
 ## Related formats
 
-None recorded yet.
+- [BMP](../b/bmp.md): the picture inside
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -79,5 +74,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ERocket_Skin), CC0
+- Date: archived copy of 6 February 2001 of [the instructions](https://web.archive.org/web/20010206210151/http://www.rocket-ebook.com/eRocket/howtomakeskins.html)

@@ -6,7 +6,7 @@ kinds: ["icon or cursor"]
 extensions: ["aif"]
 mime_types: []
 platforms: ["Psion"]
-developers: []
+developers: ["Psion"]
 first_released: "~1997"
 date_basis: "estimate, with a sourced limit of >=1989"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "specification"]
 ---
 
 # EPOC AIF
 
-EPOC Application Information File (AIF, or Symbian AIF) is a format used on EPOC/Symbian operating systems to store an application's icon and caption. Apparently, it is sometimes used as just an icon format, without an associated application.
+AIF (Application Information File) holds the icon and name of a program on Psion's EPOC system and its successor, Symbian. It is sometimes used just for icons.
 
 ## How to recognise it
 
@@ -32,22 +32,16 @@ Others apparently begin with `37 00 00 10 38 3a 00 10`.
 
 ## Versions and variants
 
-None recorded yet.
+Two signatures are known; what differs was not found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture |
+| deark | decodes the picture: takes out the icons |
+| Konvertor | listed by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [deark](https://entropymine.com/deark/) can extract the icon images
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
 
 ## Documentation
 
@@ -66,11 +60,9 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [EPOC MBM](../e/epoc-mbm.md), [EPOC Sketch](../e/epoc-sketch.md): the pictures inside are stored the same way
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -87,3 +79,4 @@ None recorded yet.
 - Date: <https://en.wikipedia.org/wiki/EPOC_(operating_system)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/EPOC_AIF), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (EPOC/Symbian Application Info)

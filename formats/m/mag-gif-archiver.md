@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["mag", "gif"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["Mark Gauthier"]
 first_released: "1996"
 date_basis: "sourced"
 registry_ids:
@@ -16,19 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["versions", "specification", "samples", "reverse engineering"]
 ---
 
 # MAG (GIF archiver)
 
-MAG (Mark Archiver for GIF) is a compression/archiving utility, featuring a special way to compress [GIF](../g/gif.md) image files that usually improves the compression ratio. It was developed by Mark Gauthier, and distributed as shareware.
+Archives made by MAG (Mark Archiver for GIF), a DOS shareware program by Mark Gauthier. It packs files like ZIP does, but handles [GIF](../g/gif.md) pictures in a special way that usually makes them smaller.
 
 ## How to recognise it
 
-There's probably no simple way to distinguish a .MAG file from a standard ZIP file, just by its contents.
-
-The intermediate files made by MAG v0.1 are observed to start with ASCII "`MAG000`".
+A `.mag` file looks like an ordinary ZIP file. If a GIF is taken out with a normal unzip program, the result is not a GIF; with version 0.1 it begins with `MAG000`.
 
 ## Versions and variants
 
@@ -36,17 +34,11 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [MAG v0.1](http://cd.textfiles.com/nightowl/nopv20/029A/MAG02.ZIP) (DOS software)
+Only the original program is known to give the GIF pictures back. Any ZIP program can unpack the archive, but leaves the pictures in MAG's own form.
 
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
@@ -54,25 +46,17 @@ None recorded yet.
 
 ## Original software
 
-- MAG 0.1; DOS; full program
-- Where: no copy found by title on archive.org
-- Best starting point available: a program that writes it
+- [MAG 0.1](http://cd.textfiles.com/nightowl/nopv20/029A/MAG02.ZIP), on the Night Owl shareware disc: writes and unpacks the format
 
 ## Related formats
 
-None recorded yet.
+- [GIF](../g/gif.md): what it stores
+- [ZIP](https://fileformats.archiveteam.org/wiki/ZIP): the container
+- [MAG (File Magic)](../m/mag-file-magic.md) is a different format
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Discussion
-
-A .MAG archive uses standard [ZIP](https://fileformats.archiveteam.org/wiki/ZIP) format, except that any GIF files contained in it require special processing to decompress. After decompression, a GIF file will be functionally equivalent to the original, but not necessarily byte-for-byte identical.
-
-If a GIF file is extracted from a .MAG archive by a standard unzip utility, the result will be a ".GIF" file that's not in GIF format. Instead, it will be in a non-compressed image format we might call "MAG intermediate format".
+A normal ZIP file. Before a GIF is stored, it is turned into an uncompressed form that ZIP can pack better. When it is turned back, the GIF shows the same picture but may not be the same byte for byte. The uncompressed form is not documented.
 
 ## Open questions and notes
 
@@ -82,4 +66,3 @@ None recorded yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/MAG_(GIF_archiver)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/MAG_(GIF_archiver)), CC0
-- data/p3/obtain/hits.json

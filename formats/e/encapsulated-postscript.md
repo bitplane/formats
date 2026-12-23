@@ -4,8 +4,8 @@ name: "Encapsulated PostScript"
 also_known_as: []
 kinds: ["vector"]
 extensions: ["eps", "epsf", "epsi", "epi", "ept"]
-mime_types: []
-platforms: []
+mime_types: ["application/eps", "application/x-eps", "image/eps", "image/x-eps"]
+platforms: ["Macintosh", "Windows"]
 developers: ["Adobe"]
 first_released: "1987"
 date_basis: "sourced"
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["eps"]
 opened_by: "library"
-status: draft
+status: researched
 needs: ["versions"]
 ---
 
 # Encapsulated PostScript
 
-Encapsulated PostScript (EPS) is a format based on [PostScript](https://fileformats.archiveteam.org/wiki/PostScript), designed to be more like an image format than a page description language.
+Encapsulated PostScript (EPS) is a single picture written in Adobe's page language PostScript, with rules that let it be placed inside other documents. It can hold drawings, text and pixels, and often a small preview picture.
 
 ## How to recognise it
 
@@ -32,58 +32,36 @@ All other EPS formats begin with ASCII text "`%!PS-Adobe-x.x EPSF-x.x`" (where e
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| Encapsulated PostScript File Format | 1.2 | [fmt/122](https://pronom.nationalarchives.gov.uk/fmt/122) |
-| Encapsulated PostScript File Format | 2.0 | [fmt/123](https://pronom.nationalarchives.gov.uk/fmt/123) |
-| Encapsulated PostScript File Format | 3 | [fmt/124](https://pronom.nationalarchives.gov.uk/fmt/124) |
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 1.2 | not found | | PRONOM [fmt/122](https://pronom.nationalarchives.gov.uk/fmt/122) |
+| 2.0 | not found | | PRONOM [fmt/123](https://pronom.nationalarchives.gov.uk/fmt/123) |
+| 3.0 | not found | | PRONOM [fmt/124](https://pronom.nationalarchives.gov.uk/fmt/124) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow | writes; reads with conditions |
-| ImageMagick | writes; reads with conditions |
-| deark | decodes the picture |
-| ps2pdf | separate converter |
-| inkscape | separate converter |
-| GIMP | separate converter |
-| XnView | named in its format list, depth unknown |
-| photoDraw (run by dexvert, win7) | another old program |
-| corelDRAW (run by dexvert, win7) | another old program |
-| hiJaakExpress (run by dexvert, win7) | another old program |
-| canvas (run by dexvert, win7) | another old program |
-| picturePublisher (run by dexvert, win7) | another old program |
-| keyViewPro (run by dexvert, win7) | another old program |
+| Ghostscript | draws PostScript; many of the others below use it |
+| Pillow | reads and writes; needs Ghostscript to read |
+| ImageMagick | reads and writes; needs Ghostscript to read |
+| deark | takes out preview pictures |
+| Inkscape, GIMP | convert it |
+| XnView | needs Ghostscript |
+| CorelDRAW, Microsoft PhotoDraw, HiJaak Express, Canvas, Picture Publisher, KeyView Pro | old Windows programs that dexvert uses |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Ghostscript](http://pages.cs.wisc.edu/~ghost/): A free PostScript interpreter
-- [Ghostview and GSview](http://pages.cs.wisc.edu/~ghost/): Viewers based on Ghostscript
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick) (requires Ghostscript)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) (requires Ghostscript)
-- [EPS Viewer](http://epsviewer.org/)
-- CorelDRAW
-
 ## Documentation
 
-- [Encapsulated PostScript Version 3.0](https://web.archive.org/web/19970704051627/http://www3.adobe.com/supportservice/devrelations/PDFS/TN/5002.EPSF_Spec_v3.0.pdf)
-
-- Specification: <https://web.archive.org/web/19970704051627/http://www3.adobe.com/supportservice/devrelations/PDFS/TN/5002.EPSF_Spec_v3.0.pdf>
+- [Encapsulated PostScript File Format Specification, version 3.0](https://web.archive.org/web/19970704051627/http://www3.adobe.com/supportservice/devrelations/PDFS/TN/5002.EPSF_Spec_v3.0.pdf), Adobe (archived)
+- [Encapsulated PostScript File Format Summary](https://www.fileformat.info/format/eps/egff.htm), Encyclopedia of Graphics File Formats
 
 ### More links
 
 - [Wikipedia article](https://en.wikipedia.org/wiki/Encapsulated_PostScript)
-- [Encapsulated PostScript File Format Summary](https://www.fileformat.info/format/eps/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
-- [FireEye blog post about vulnerability in Microsoft's EPS implementation in 2015](https://www.fireeye.com/blog/threat-research/2015/12/the_eps_awakens.html) (and [part 2](https://www.fireeye.com/blog/threat-research/2015/12/the-eps-awakens-part-two.html))
-- [ForensicsWiki entry](https://forensics.wiki/encapsulated_postscript_%28eps%29/) (all information already copied over)
-- [Apple dropping support in MacOS Ventura](https://support.apple.com/en-us/HT213250)
+- [FireEye: a flaw in Microsoft's EPS reader, 2015](https://www.fireeye.com/blog/threat-research/2015/12/the_eps_awakens.html) and [part 2](https://www.fireeye.com/blog/threat-research/2015/12/the-eps-awakens-part-two.html)
+- [Apple ending support in macOS Ventura](https://support.apple.com/en-us/HT213250)
 
 ## Samples
 
@@ -102,8 +80,6 @@ None recorded yet.
 None recorded yet.
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -142,3 +118,4 @@ None recorded yet.
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 1166
 - [dexvert: `src/format/image/eps.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/eps.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 138
+- [Wikipedia: Encapsulated PostScript](https://en.wikipedia.org/wiki/Encapsulated_PostScript)

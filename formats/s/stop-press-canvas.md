@@ -94,4 +94,4 @@ SPC files work from top to bottom and left to right.
 
 - Date: <http://fileformats.archiveteam.org/wiki/Stop_Press_Canvas>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Stop_Press_Canvas), CC0
-- <https://github.com/OliWright/MakeSPC> data/p3/obtain/hits.json
+- <https://github.com/OliWright/MakeSPC>

@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["ecc"]
 mime_types: []
-platforms: []
+platforms: ["DOS", "Amiga"]
 developers: []
-first_released: "~2004"
-date_basis: "unsourced estimate"
+first_released: "<=1997"
+date_basis: "estimate, with a sourced limit of <=1997"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,21 +16,23 @@ registry_ids:
   loc: []
   dexvert: ["ecchi"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "original software", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "reverse engineering"]
 ---
 
 # Ecchi image
 
-No description yet.
+ECC is a format for animated pictures, used for adult anime. An animated file holds a series of whole PNG pictures.
 
 ## How to recognise it
+
+Files begin with `ECCH`, then a 2-byte version number, `01 00` or `02 00`. Still pictures with the extension `.ecc` are plain PNG files.
 
 Names other tools give it: `Ecchi :ecc:`, `Ecchi ECC animation`.
 
 ## Versions and variants
 
-None recorded yet.
+Version numbers 1 and 2 are known. What differs was not found.
 
 ## What opens it
 
@@ -44,8 +46,8 @@ This comes from an independent secondary source. No files have been opened to te
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
-- Notes: forum post: still files are plain PNG, animated ones have their own header with PNGs inside
+- [ArchiveTeam wiki: ECC (Ecchi)](https://fileformats.archiveteam.org/wiki/ECC_(Ecchi))
+- [XnView forum, 2009](https://newsgroup.xnview.com/viewtopic.php?p=74095): says what is inside the files
 
 ## Samples
 
@@ -54,7 +56,8 @@ This comes from an independent secondary source. No files have been opened to te
 
 ## Original software
 
-- Best starting point available: only sample files
+- ECCHI ViEWER 2.00 beta 3 (`eccview`), DOS; on the "MACD 4" CD, according to the ArchiveTeam wiki; only shows the files
+- eccview 2.0, Amiga; only shows the files
 
 ## Related formats
 
@@ -70,6 +73,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
 - <https://newsgroup.xnview.com/viewtopic.php?p=74095>
-- <https://newsgroup.xnview.com/viewtopic.php?p=74095> samples/ecchi
+- Date: [ArchiveTeam wiki: ECC (Ecchi)](https://fileformats.archiveteam.org/wiki/ECC_(Ecchi)), CC0
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Ecchi ECC animation)

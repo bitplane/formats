@@ -51,7 +51,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- <http://www.atari-portfolio.co.uk/library/pages/tx-graphics.html>
+- <http://www.atari-portfolio.co.uk/library/pages/tx-graphics.html> (dead link, no archived copy found)
 
 ## Documentation
 
@@ -60,7 +60,7 @@ Not all of these have been checked against the table above.
 
 ## Samples
 
-- <http://www.atari-portfolio.co.uk/library/pages/tx-pgc-img.html>
+- <https://web.archive.org/web/20121011031342/http://www.atari-portfolio.co.uk/library/pages/tx-pgc-img.html> (archived copy)
 - [dexvert samples: pgc](https://sembiance.com/fileFormatSamples/image/pgc/)
 
 ## Original software

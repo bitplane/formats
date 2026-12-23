@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["document, catalogue or container"]
 extensions: ["pzp", "pspd", "dmsp"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["MGI Software, Roxio, Corel"]
 first_released: "~1998"
 date_basis: "estimate, with a sourced limit of <=1999"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "reverse engineering"]
 ---
 
 # PhotoSuite Project
@@ -26,11 +26,17 @@ MGI PhotoSuite III is image processing software often bundled with digital camer
 
 ## How to recognise it
 
-Not recorded yet.
+All are Microsoft compound files, beginning `D0 CF 11 E0 A1 B1 1A E1`. TrID also expects an entry called `Catalog` in `.pzp` files and one starting `Contents` in `.dmsp` files.
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | Program | Source |
+|---|---|---|
+| `.pzp` | MGI PhotoSuite III and 4 | ArchiveTeam wiki |
+| `.pspd` | Roxio PhotoSuite 5 and later | same |
+| `.dmsp` | Roxio PhotoSuite 7 and later; same structure as `.pspd` | same |
+
+Roxio bought MGI's program in 2001. Corel's help pages still describe `.dmsp`: it keeps layers and lets changes be undone ([Corel](https://help.corel.com/creator/nxt9/en/help/creator/PS_GettingStarted.088.3.html)).
 
 ## What opens it
 
@@ -38,7 +44,7 @@ No open reader for the full picture was found.
 
 | Program | What it does |
 |---|---|
-| XnView | stored pictures only |
+| XnView | takes out the pictures stored inside `.pzp` files; doesn't draw the page |
 | PNGCrushCS (C#, LGPL-3.0, 2025-26) | stored pictures only: hands back the first whole PNG inside the compound file; the page itself is not drawn |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -90,3 +96,4 @@ None recorded yet.
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 258
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/PhotoSuiteProject/PhotoSuiteProjectReader.cs`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/PhotoSuiteProject/PhotoSuiteProjectReader.cs)
 - <https://archive.org/details/MGIPhotoSuite4.02001>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Roxio/MGI PhotoSuite Project)

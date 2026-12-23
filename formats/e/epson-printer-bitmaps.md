@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: []
-developers: []
-first_released: "~1982"
-date_basis: "unsourced estimate"
+platforms: ["Epson printers"]
+developers: ["Epson"]
+first_released: "1980"
+date_basis: "sourced"
 registry_ids:
   just_solve: "Epson Printer Bitmaps"
   pronom: []
@@ -16,44 +16,36 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # Epson Printer Bitmaps
 
-Epson Printer Bitmaps are graphics in the form that can be sent to an Epson printer as part of the [ESC/P](https://fileformats.archiveteam.org/wiki/ESC/P) printer command language. They are stored either uncompressed or with [run-length encoding](https://fileformats.archiveteam.org/wiki/run-length_encoding) (RLE) compression. Some information on the formatting can be found on page C-172 of the ESC/P manual linked below.
+Pictures in the form that is sent to Epson printers, as part of the printer language [ESC/P](https://fileformats.archiveteam.org/wiki/ESC/P). They are plain or run-length packed. The manual describes them on page C-172.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The data is mixed with other printer commands, which begin with the byte `1B`.
 
 ## Versions and variants
 
-None recorded yet.
+ESC/P began with the MX-80 printer in 1980. Not all printers know all commands. Variants include ESC/P2, ESC/P-R for inkjet printers, and ESC/POS for receipt printers.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| PrinterToPDF | separate converter |
+| PrinterToPDF | turns printer data into a PDF |
+| Netpbm `escp2topbm` | converts ESC/P2 pictures only |
+| Netpbm `pbmtoepson`, `pbmtoescp2` | write |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Convert BMP to Epson Bitmap](https://pos.epson.com/download/?AssetPK=21605&File=bmpfileconverter_v100.exe) (Program for Windows; doesn't seem to work in Windows 7; probably needs earlier version)
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): pbmtoepson, pbmtoescp2, escp2topbm
-
 ## Documentation
 
-- Specification: <https://files.support.epson.com/pdf/general/escp2ref.pdf>
-
-### More links
-
-- [Writing a bitmap to Epson TM88IV through ESC/P commands (Write To NVRam)](http://stackoverflow.com/questions/13715950/writing-a-bitmap-to-epson-tm88iv-through-esc-p-commands-write-to-nvram)
+- [ESC/P Reference Manual](https://files.support.epson.com/pdf/general/escp2ref.pdf), Epson
+- [Question about writing a bitmap to an Epson TM88IV](http://stackoverflow.com/questions/13715950/writing-a-bitmap-to-epson-tm88iv-through-esc-p-commands-write-to-nvram)
 
 ## Samples
 
@@ -61,15 +53,13 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Convert BMP to Epson Bitmap](https://pos.epson.com/download/?AssetPK=21605&File=bmpfileconverter_v100.exe), Windows; writes; reported not to work in Windows 7
 
 ## Related formats
 
-None recorded yet.
+- [Epson ESC/P2 raster](../e/epson-esc-p2-raster.md): the newer commands
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -83,6 +73,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Epson_Printer_Bitmaps), CC0
 - <https://raw.githubusercontent.com/RWAP/PrinterToPDF/master/README.md>
+- Date: [Wikipedia: ESC/P](https://en.wikipedia.org/wiki/ESC/P) (the language; the graphics commands may be later)

@@ -110,4 +110,3 @@ Versions 2.00+ include an NPX2GIF utility that converts an executable image file
 - Date: <http://fileformats.archiveteam.org/wiki/NETPIC_(Jim_Tucker)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/NETPIC_(Jim_Tucker)), CC0
 - [dexvert: `src/format/image/netpic.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/netpic.js)
-- data/p3/obtain/hits.json

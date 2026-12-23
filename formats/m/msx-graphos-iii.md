@@ -74,4 +74,3 @@ None recorded yet.
 
 - Date: no source
 - <https://marmsx.msxall.com/projetos/sketch/formats.php>
-- <https://marmsx.msxall.com/projetos/sketch/formats.php> data/p3/obtain/hits.json

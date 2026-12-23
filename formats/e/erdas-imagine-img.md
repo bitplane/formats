@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["img", "ige"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["ERDAS"]
 first_released: "~1992"
 date_basis: "sourced"
 registry_ids:
@@ -16,53 +16,37 @@ registry_ids:
   loc: ["fdd000420"]
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # ERDAS Imagine IMG
 
-ERDAS Imagine IMG (or ERDAS Imagine image, etc.) is a raster image format associated with the ERDAS Imagine geospatial software. It is apparently the successor to [ERDAS LAN/GIS](../e/erdas-lan-gis.md).
-
-See also [ERDAS](https://fileformats.archiveteam.org/wiki/ERDAS).
+The picture format of ERDAS IMAGINE, a program for satellite and aerial pictures. It keeps the pixels in tiles, with smaller copies for quick display. It is built on ERDAS's own container, HFA.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.img`; `.ige` for the pixels of very large pictures. Files begin with `EHFA_HEADER_TAG`, as do other files based on HFA (Library of Congress).
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| Reduced Resolution Dataset | not given | [fmt/1215](https://pronom.nationalarchives.gov.uk/fmt/1215) |
+The Library of Congress describes all versions of the format together. Some files name a version of ERDAS IMAGINE, such as 9.3. PRONOM: [fmt/1215](https://pronom.nationalarchives.gov.uk/fmt/1215).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GDAL | decodes the picture: compressed and missing tiles handled |
+| GDAL | reads and writes: whole, floating-point and complex numbers, palettes, map positions; reads compressed tiles |
+| Image Alchemy | reads (ArchiveTeam wiki) |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [GDAL](http://www.gdal.org/)
-- [Image Alchemy](https://fileformats.archiveteam.org/wiki/Image_Alchemy) (read-only)
-
 ## Documentation
 
-- [Hexagon Geospatial Documentation Portal](https://hexagongeospatial.fluidtopics.net/) → Search for "ERDAS IMAGINE File Format Concept".
-- [ERDAS IMAGINE .img Files](ftp://ftp.ecn.purdue.edu/jshan/86/help/html/appendices/erdas_imagine__img_files.htm)
-
-### More links
-
-- [GDAL page on Erdas Imagine .img](http://www.gdal.org/frmt_hfa.html)
-- [Erdas Imagine](https://en.wikipedia.org/wiki/Erdas_Imagine)
-- [ERDAS Imagine website](https://www.hexagongeospatial.com/products/power-portfolio/erdas-imagine)
+- [Library of Congress: ERDAS IMAGINE .img](https://www.loc.gov/preservation/digital/formats/fdd/fdd000420.shtml), with links to ERDAS's own documents
+- [Hexagon Geospatial Documentation Portal](https://hexagongeospatial.fluidtopics.net/): search for "ERDAS IMAGINE File Format Concept"
+- [GDAL: HFA](https://gdal.org/en/stable/drivers/raster/hfa.html)
+- [Dump of the structure of a sample file](http://web.archive.org/web/20090902221811/http://home.gdal.org/projects/imagine/dump.txt) (archived)
 
 ## Samples
 
@@ -70,15 +54,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- ERDAS IMAGINE, Hexagon, commercial
 
 ## Related formats
 
-None recorded yet.
+- [ERDAS LAN/GIS](../e/erdas-lan-gis.md): the format it seems to have replaced
 
 ## Technical specification
 
-Not written yet.
+HFA is a tree of named parts, and the file describes its own data types. Pictures over 2 GB keep their pixels in a second file.
 
 ## Open questions and notes
 
@@ -89,3 +73,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/ERDAS_Imagine_IMG>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ERDAS_Imagine_IMG), CC0
 - [gdal: `doc/source/drivers/raster/hfa.rst`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/hfa.rst)
+- [Library of Congress: ERDAS IMAGINE .img](https://www.loc.gov/preservation/digital/formats/fdd/fdd000420.shtml)

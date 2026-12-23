@@ -16,33 +16,33 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # Electronika MC 0515 screen
 
-No description yet.
+A copy of the screen of the Electronika MC 0515, a Soviet computer, in black and white.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.scr`, 16,000 bytes, no signature. Amstrad CPC screens can have the same extension and size.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: 16,000 bytes, 640 by 200 in one colour |
+| RECOIL | decodes the picture; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+None found yet.
 
 ## Samples
 
@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: 640 by 200 pixels, one bit each. No compression.
 
 ## Open questions and notes
 

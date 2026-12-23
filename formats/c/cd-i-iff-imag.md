@@ -117,5 +117,5 @@ Not written yet.
 - Date: <http://fileformats.archiveteam.org/wiki/CD-I_IFF_IMAG>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/CD-I_IFF_IMAG), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 156
-- <http://www.icdia.co.uk/authoring/IFF.docs.pdf> data/p3/obtain/hits.json
+- <http://www.icdia.co.uk/authoring/IFF.docs.pdf>
 - <https://cdibits.blogspot.com/2025/05/preparing-for-cd-i-audiovideo-decoder.html>

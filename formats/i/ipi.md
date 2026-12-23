@@ -81,5 +81,5 @@ Not written yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/IPI>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/IPI), CC0
-- <http://cd.textfiles.com/aspcd9502/FILES/GRAPHICS/CIMAGE.ZIP> data/p3/obtain/hits.json
+- <http://cd.textfiles.com/aspcd9502/FILES/GRAPHICS/CIMAGE.ZIP>
 - <https://github.com/nettlep/CMorph>

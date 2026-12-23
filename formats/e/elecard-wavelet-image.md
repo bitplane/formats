@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["wlt"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Elecard"]
 first_released: "2000"
 date_basis: "sourced"
 registry_ids:
@@ -16,46 +16,36 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["versions", "specification", "samples", "reverse engineering"]
 ---
 
 # Elecard Wavelet Image
 
-Elecard Wavelet Image is a [wavelet-compressed](https://fileformats.archiveteam.org/wiki/Wavelet_compression) image format developed by Elecard.
-
-The associated software is variously known as Elecard Wavelet Image Compressor, Elecard Wavelet Codec, Elecard WltCodec, etc.
+A [wavelet-compressed](https://fileformats.archiveteam.org/wiki/Wavelet_compression) image format by Elecard, written by its program Wavelet Image Compressor for Windows.
 
 ## How to recognise it
 
-Files apparently start with ASCII "`ELWL`".
+Extension `.wlt`. Files begin with `ELWL` (TrID, from 2 files).
 
 ## Versions and variants
 
-None recorded yet.
+Versions 1.1 and 2.0 of the program were found; whether the file changed was not.
 
 ## What opens it
 
 No open reader for the full picture was found.
 
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
 | Program | What it does |
 |---|---|
-| Elecard Wavelet Image Compressor (Windows, closed) | original program: files start "ELWL" |
-
-This comes from an independent secondary source. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Elecard Wavelet Image Compressor](https://www.sac.sk/download/graph/wlt20.zip) (Windows 32-bit GUI, shareware distribution)
+| Elecard Wavelet Image Compressor (Windows, closed) | original program: reads and writes |
+| Elecard's Java decompressor | shows pictures from version 2.0 in a web page; the decoder was only 16,439 bytes |
 
 ## Documentation
 
-### More links
-
-- [Elecard Wavelet Image Compressor website (2001 archive)](https://web.archive.org/web/20010617193348/http://www.elecard.com/products/wavelet.shtml)
-- [Elecard website](https://www.elecard.com/)
+- [Elecard: Wavelet Image Compressor](https://web.archive.org/web/20010617193348/http://www.elecard.com/products/wavelet.shtml) (2001 archive): describes the program, not the file
 
 ## Samples
 
@@ -63,9 +53,7 @@ None recorded yet.
 
 ## Original software
 
-- Elecard Wavelet Image Compressor 2.0 (1999); Windows 32-bit; not stated
-- Where: wlt20.zip, SAC FTP archive; compressor 2.0 and 1.1 on archive.org
-- Best starting point available: a program that writes it
+- Elecard Wavelet Image Compressor 2.0: [wlt20.zip](https://www.sac.sk/download/graph/wlt20.zip) and [on archive.org](https://archive.org/details/wlt20_zip); 32-bit Windows, shareware; writes the format
 
 ## Related formats
 
@@ -84,3 +72,5 @@ Not written yet.
 - Date: <http://fileformats.archiveteam.org/wiki/Elecard_Wavelet_Image> <https://archive.org/details/wlt20_zip>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Elecard_Wavelet_Image), CC0
 - <https://archive.org/details/wlt20_zip>
+- [Elecard: Wavelet Image Compressor, 2001](https://web.archive.org/web/20010617193348/http://www.elecard.com/products/wavelet.shtml)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Elecard Wavelet Image bitmap)

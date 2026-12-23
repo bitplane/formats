@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["elas"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["NASA"]
 first_released: "~1980"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "specification", "samples", "original software"]
 ---
 
 # ELAS raster (NASA Earth Resources Laboratory)
 
-No description yet.
+The picture format of ELAS, a program for satellite pictures from NASA's Earth Resources Laboratory. GDAL could read it until version 3.10.
 
 ## How to recognise it
 
@@ -30,7 +30,7 @@ Not recorded yet.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://gdal.org/en/release-3.10/drivers/raster/index.html>
+None found yet.
 
 ## Samples
 
@@ -62,7 +62,7 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+GDAL's change log lists ELAS among the raster drivers taken out in version 3.11. Its older documentation could not be opened, because the site asks automated programs to stay away from old versions.
 
 ## Sources
 

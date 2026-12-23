@@ -89,4 +89,3 @@ Not written yet.
 - Date: <http://fileformats.archiveteam.org/wiki/ImgStar>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ImgStar), CC0
 - <https://mirrors.nic.funet.fi/pub/graphics/packages/imgstar/imgstar.README>
-- <https://mirrors.nic.funet.fi/pub/graphics/packages/imgstar/imgstar.README> data/p3/obtain/hits.json

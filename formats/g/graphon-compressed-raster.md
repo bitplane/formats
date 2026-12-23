@@ -74,4 +74,3 @@ Not written yet.
 
 - Date: no source
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
-- data/p3/obtain/hits.json

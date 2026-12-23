@@ -68,5 +68,5 @@ Not written yet.
 ## Sources
 
 - Date: no source
-- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (PageStream Illustration (IFF ILUS)) scripts/p3_ia.py
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (PageStream Illustration (IFF ILUS))
 - <https://en.wikipedia.org/wiki/PageStream>

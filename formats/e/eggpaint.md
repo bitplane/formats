@@ -16,15 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["eggPaint"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # EggPaint
 
-EggPaint (or Egg Paint) is a raster image format used on Atari Falcon computers. It is presumably associated with a program called EggPaint, but information about such a program is hard to find.
-
-It is a simple uncompressed format with 16 bits/pixel (RGB 5-6-5 format), and an 8-byte header. It is very similar to [GodPaint](../g/godpaint.md) format, and to [Spooky Sprites](../s/spooky-sprites.md) TRP format.
+EggPaint (or Egg Paint) is a paint program for the Atari Falcon. Its pictures are uncompressed, with 16 bits per pixel. They are very similar to those of [GodPaint](../g/godpaint.md) and [Spooky Sprites](../s/spooky-sprites.md).
 
 ## How to recognise it
 
@@ -36,7 +34,7 @@ Names other tools give it: `EggPaint bitmap`, `True Colour Picture bitmap`, `dea
 
 ## Versions and variants
 
-None recorded yet.
+Files are plain, or packed as a whole with the general packer [Pack-Ice](https://fileformats.archiveteam.org/wiki/Pack-Ice).
 
 ## What opens it
 
@@ -44,19 +42,11 @@ None recorded yet.
 |---|---|
 | deark | decodes the picture |
 | wuimg | decodes the picture |
-| RECOIL | decodes the picture: headers TRUP and tru?, 16-bit true colour |
+| RECOIL | decodes the picture; read only |
 | XnView | named in its format list, depth unknown |
+| Konvertor, Tom's Editor | listed by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [Tom's Editor](https://fileformats.archiveteam.org/wiki/Tom%27s_Editor)
 
 ## Documentation
 
@@ -72,15 +62,16 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
-None recorded yet.
+- [GodPaint](../g/godpaint.md): the same pixels with a 6-byte header
+- [Spooky Sprites](../s/spooky-sprites.md): same layout, but beginning with `tru?`
 
 ## Technical specification
 
-Not written yet.
+Big-endian. `TRUP`, width and height (2 bytes each), then 2 bytes per pixel: 5 bits red, 6 green, 5 blue.
 
 ## Open questions and notes
 
@@ -94,3 +85,5 @@ None recorded yet.
 - [dexvert: `src/format/image/eggPaint.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/eggPaint.js)
 - [recoil: `recoil.fu` line 14808](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L14808)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 135
+- [AtariForumWiki: EggPaint](https://temlib.org/AtariForumWiki/index.php/EggPaint_file_format)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (EggPaint bitmap)

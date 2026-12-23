@@ -16,42 +16,39 @@ registry_ids:
   loc: []
   dexvert: ["eci"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # ECI Graphic Editor
 
-ECI Graphic Editor is a graphics program for the Commodore 64.
+ECI Graphic Editor is a graphics program for the Commodore 64. Its pictures show two high-resolution frames in turn, so that their colours mix.
 
 ## How to recognise it
+
+Extension `.eci` or `.ecp`. There is no signature; plain files are 32,770 bytes.
 
 Names other tools give it: `ECI Graphic Editor`.
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | Difference | Source |
+|---|---|---|
+| `.eci` | plain, 32,770 bytes | RECOIL |
+| `.ecp` | packed | RECOIL |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
+| RECOIL | decodes the picture: plain and packed, two blended frames; read only |
 | view64 | decodes the picture |
-| RECOIL | decodes the picture: plain and packed, two blended frames |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [ECI Graphic Editor v1.0](https://csdb.dk/release/?id=19813)
+None found yet.
 
 ## Samples
 
@@ -59,7 +56,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [ECI Graphic Editor 1.0](https://csdb.dk/release/?id=19813), Commodore 64; writes the format (CSDb blocks automated requests, so this was not opened again)
 
 ## Related formats
 
@@ -67,7 +64,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: a 2-byte load address, then two frames of 16,384 bytes. Each has a bitmap of 8,000 bytes and, 8,192 bytes from its start, colours that change on every line of a character ("FLI"). The first three columns are not shown. Packed files have an escape byte at offset 2; in the data it is followed by a count and a value.
 
 ## Open questions and notes
 

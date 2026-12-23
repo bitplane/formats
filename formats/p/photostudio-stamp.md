@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["stm"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["ArcSoft"]
 first_released: "~1998"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples"]
 ---
 
 # PhotoStudio Stamp
 
-No description yet.
+A picture file that XnView calls "PhotoStudio Stamp". According to PNGCrushCS it is a Windows BMP file with another extension.
 
 ## How to recognise it
 
@@ -37,7 +37,7 @@ None recorded yet.
 | Program | What it does |
 |---|---|
 | PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: layout from: XnView's converter; a Windows bitmap under another extension, as XnView reads it; own claims: written files checked with ImageMagick, XnView, IrfanView, ffmpeg |
-| XnView | named in its format list, depth unknown |
+| XnView | NConvert lists it as "PhotoStudio Stamp" |
 
 PNGCrushCS says its layout came from: XnView's converter.
 
@@ -57,7 +57,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [BMP](../b/bmp.md)
 
 ## Technical specification
 
@@ -65,7 +65,7 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- PhotoStudio is a paint program by ArcSoft; that this file comes from it is an assumption from the name.
 
 ## Sources
 

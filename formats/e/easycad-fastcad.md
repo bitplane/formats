@@ -3,10 +3,10 @@ id: easycad-fastcad
 name: "EasyCAD / FastCAD"
 also_known_as: []
 kinds: ["vector"]
-extensions: ["fcd", "fcw", "fct"]
+extensions: ["fcd", "fcw", "fct", "ecw", "fc7"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS", "Windows"]
+developers: ["Mike Riddle"]
 first_released: "~1986"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,21 +16,30 @@ registry_ids:
   loc: []
   dexvert: ["fastCAD"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "reverse engineering"]
 ---
 
 # EasyCAD / FastCAD
 
-No description yet.
+The drawing files of EasyCAD and FastCAD, two CAD programs by Mike Riddle, who also wrote the program that AutoCAD came from. EasyCAD is the smaller, 2D-only one.
 
 ## How to recognise it
+
+All of these start with readable text (TrID):
+
+| Extension | Text at the start | Program |
+|---|---|---|
+| `.fcd` | `ECAD v` and a version number | EasyCAD |
+| `.fcd` | `FCAD v` and a version number | FastCAD |
+| `.ecw` | `ECWin ` and a version number | EasyCAD for Windows |
+| `.fcw`, `.fc7` | `FCW (FastCAD for Windows)` | FastCAD for Windows |
 
 Names other tools give it: `FastCAD drawing`.
 
 ## Versions and variants
 
-None recorded yet.
+TrID knows versions 1.x and 2.x of both DOS programs, 4.x of EasyCAD for Windows and 7.0 of FastCAD for Windows.
 
 ## What opens it
 
@@ -44,7 +53,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [Wikipedia: FastCAD](https://en.wikipedia.org/wiki/FastCAD)
 
 ## Samples
 
@@ -52,14 +61,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-- FastCAD 32; Windows 32-bit; not stated
-- Where: no copy found (archive.org title search: fastcad OR easycad)
-- Best starting point available: a program that writes it
-- Remark: the maker's site, as named in dexvert's script
+- FastCAD 32, Windows, from [fastcad2.com](https://fastcad2.com/), the site dexvert names. The site's security certificate could not be checked, so the page was not opened
 
 ## Related formats
 
-None recorded yet.
+- [DWG (AutoCAD Drawing)](../d/dwg-autocad-drawing.md): also goes back to a program by Mike Riddle
 
 ## Technical specification
 
@@ -67,13 +73,13 @@ Not written yet.
 
 ## Open questions and notes
 
-- signature "FCDV1.0" at offset 24
-- FCW replaced FCD
-- dexvert names fastcad2.com as the home of the FastCAD 32 program it runs
+- Campaign Cartographer, a map drawing program, is based on FastCAD and uses `.fcw` files
+- An archive.org search for either name found nothing
 
 ## Sources
 
 - Date: no source
 - [dexvert: `src/format/image/fastCAD.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/fastCAD.js)
-- `sources/p2/orig.json` (survey file; public link needed)
 - <https://fastcad2.com/>
+- [Wikipedia: FastCAD](https://en.wikipedia.org/wiki/FastCAD)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (FastCAD drawing (generic))

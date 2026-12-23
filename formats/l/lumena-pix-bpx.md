@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["pix", "bpx"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["Time Arts"]
 first_released: "~1986"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,54 +16,33 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # Lumena PIX/BPX
 
-Lumena PIX and Lumena BPX are two versions of a raster graphics format associated with Lumena Paint, and other products from Time Arts. PIX/BPX is similar to [TGA](../t/tga.md).
-
-PIX is also known as Lumena/16, or Time Arts Picture Format.
-
-BPX is also known as Lumena/32, or Time Arts Big Picture Format, or Lumena High-Resolution.
-
-Together they might be referred to as Lumena Paint format, though this is a vague name that could include other formats as well.
-
-PIX/BPX is distinct from [Lumena CEL](../l/lumena-cel.md), and other Lumena formats.
+The full-picture formats of Lumena, a paint program for DOS by Time Arts. They are based on [TGA](../t/tga.md). PIX is also called Lumena/16 or Time Arts Picture Format. BPX, for larger pictures, is also called Lumena/32 or Time Arts Big Picture Format. [Lumena CEL](../l/lumena-cel.md) is a different format.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature at the start. In the older layout, byte 18 is `8E`, and the comment further on usually reads "Time Arts Lumena file." Newer `.pix` files are TGA 2.0 files.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Older layout | not found | Its own 18-byte header and a second "descriptor" header | [LUMENA.TXT](https://web.archive.org/web/20181114055656/http://www.fileformat.info/format/lumena/spec/23431e80921549a09268cd1132db4e41/view.htm) |
+| Lumena/Vista 3.4 | not found | `.pix` files now follow TGA 2.0. `.bpx` files keep the older layout | [LUMENA.TXT](https://web.archive.org/web/20181114055656/http://www.fileformat.info/format/lumena/spec/23431e80921549a09268cd1132db4e41/view.htm) |
 
 ## What opens it
 
-No open reader for the full picture was found.
-
-| Program | What it does |
-|---|---|
-| TGA readers, for v3.4 and later .PIX only | partial: inferred from the vendor text that says the format is based on TGA 2.0; not tried |
-
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) (as "TGA"; unconfirmed)
+No reader that names this format was found. Since `.pix` files from version 3.4 on are said to be TGA 2.0 files, TGA readers may open them, but nobody is known to have tried. The ArchiveTeam wiki lists XnView, "as TGA", also untested.
 
 ## Documentation
 
-- Notes: vendor specification (LUMENA.TXT) and an Encyclopedia of Graphics File Formats entry; .PIX from v3.4 is based on TGA 2.0, .BPX keeps the older layout
-
-### More links
-
-- [Lumena Paint](https://www.fileformat.info/format/lumena/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
-- [LUMENA.TXT: "LUMENA FILE STRUCTURE"](http://www.fileformat.info/format/lumena/spec/23431e80921549a09268cd1132db4e41/view.htm) → Section titled "LUMENA .PIX and .BPX File Format"
+- [LUMENA.TXT](https://web.archive.org/web/20181114055656/http://www.fileformat.info/format/lumena/spec/23431e80921549a09268cd1132db4e41/view.htm) (archived copy): Time Arts' own notes
+- [Lumena Paint](https://www.fileformat.info/format/lumena/egff.htm) in the Encyclopedia of Graphics File Formats
 
 ## Samples
 
@@ -71,27 +50,41 @@ None recorded yet.
 
 ## Original software
 
-- Lumena 1.06 for the Tandy 2000 (1985); DOS (Tandy 2000); full program
-- Where: no copy found by title on archive.org
-- Best starting point available: a program that writes it
-- Remark: whether this version writes the later BPX was not checked
+- [Lumena 1.x on WinWorld](https://winworldpc.com/product/lumena/1x): version 1.06 for the Tandy 2000, from 1985. It is not known whether this version writes these files.
 
 ## Related formats
 
-None recorded yet.
+- [TGA](../t/tga.md): the format it is based on
+- [Lumena CEL](../l/lumena-cel.md): cut-outs from the same program
 
 ## Technical specification
 
-Not written yet.
+The older layout, little-endian:
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 1 | size of the descriptor |
+| 1 | 1 | 1 if there is a small preview |
+| 2 | 1 | 2 = plain, `0A` = run lengths as in TGA, `8E` = an old compression |
+| 3 | 2 + 2 | width and height of the preview |
+| 7 | 1 | bits per pixel of the preview |
+| 8 | 2 + 2 | position, from the bottom left |
+| 12 | 2 + 2 | width and height |
+| 16 | 1 | bits per pixel: 16 or 32 |
+| 17 | 1 | how many of those are alpha bits |
+| 18 | 54 or 62 | descriptor: `8E`, masks for red, green and blue, pixel shape, background colour, 40 bytes of comment |
+
+The masks and the background colour take two bytes each in 16-bit files and four in 32-bit files. Then come the preview, if any, and the picture. 16-bit pixels have five bits per colour and one overlay bit.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #838 (Lumena CEL and PIX/BPX)
+- The two sources disagree on which files have a preview. The Encyclopedia of Graphics File Formats says 32-bit files never do. Time Arts' text shows a 32-bit `.pix` with one, and says that `.bpx` files never do.
+- The old `8E` compression is not described in either.
 
 ## Sources
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Lumena_PIX/BPX), CC0
-- <https://www.fileformat.info/format/lumena/spec/23431e80921549a09268cd1132db4e41/view.htm>
-- <https://www.fileformat.info/format/lumena/egff.htm> data/p3/obtain/hits.json
-- <https://winworldpc.com/product/lumena>
+- [LUMENA.TXT, archived copy](https://web.archive.org/web/20181114055656/http://www.fileformat.info/format/lumena/spec/23431e80921549a09268cd1132db4e41/view.htm)
+- <https://www.fileformat.info/format/lumena/egff.htm>
+- <https://winworldpc.com/product/lumena/1x>

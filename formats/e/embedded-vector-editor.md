@@ -6,7 +6,7 @@ kinds: ["vector"]
 extensions: ["eve", "eve.exe"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Barry Kauler"]
 first_released: "2001"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["specification"]
 ---
 
 # Embedded Vector Editor
@@ -38,22 +38,15 @@ Uncompressed EVE files: Undetermined.
 
 ## Versions and variants
 
-None recorded yet.
+There are at least three kinds of file: packed the old way, packed the new way ("LZP"), and not packed.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| EVE 3.56 (source released 2011) | decodes the picture |
+| EVE 3.56 (Windows, source released in 2011 under the GPL) | original program: reads and writes |
 
-This comes from an independent secondary source. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [EVE v3.56](https://www.sac.sk/download/graph/eve356.zip)
-- Source code (assembly language): <https://bkhome.org/archive/eve/> → [eve_dev-v3.56-aug2003.tar.gz](https://bkhome.org/archive/eve/eve_dev-v3.56-aug2003.tar.gz)
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
@@ -71,7 +64,8 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [EVE 3.56](https://www.sac.sk/download/graph/eve356.zip) (2003), 32-bit Windows; writes the format
+- [Source code](https://bkhome.org/archive/eve/eve_dev-v3.56-aug2003.tar.gz), in assembly language
 
 ## Related formats
 
@@ -79,16 +73,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Format details
-
-There are at least 3 different EVE file formats:
-- Compressed - old
-- Compressed - new (or "LZP")
-- Uncompressed
+There is no description of the drawing commands. EVE's source code is the only full record.
 
 ## Open questions and notes
 
@@ -98,3 +83,4 @@ None recorded yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/Embedded_Vector_Editor>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Embedded_Vector_Editor), CC0
+- [EVE website](https://bkhome.org/archive/eve/)

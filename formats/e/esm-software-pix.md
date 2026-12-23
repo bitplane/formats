@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["pix"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Esm Software"]
 first_released: "<=1997"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["esmSoftwarePIX"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Esm Software PIX
@@ -32,30 +32,20 @@ Names other tools give it: `Esm Software PIX bitmap`, `deark: esm_pix`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark (C, open source) | unpacks the pictures inside: takes out the picture; the file is a short text start and then a whole JPEG or PNG |
+| deark | takes out the picture inside |
 | XnView | named in its format list, depth unknown |
-| deark | stored pictures only |
 
-This comes from an independent secondary source. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [deark](https://entropymine.com/deark/)
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-### More links
-
-- [Esm Software website - 1999 archive](https://web.archive.org/web/19990220085542/http://ourworld.compuserve.com/homepages/esmsoftware/)
+- [Esm Software website](https://web.archive.org/web/19990220085542/http://ourworld.compuserve.com/homepages/esmsoftware/) (1999 archive)
 
 ## Samples
 
@@ -65,15 +55,15 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- Screen savers by Esm Software, Windows; on [Screensavers 98](https://archive.org/details/Screensavers98). Whether a program that writes the files was sold was not found
 
 ## Related formats
 
-None recorded yet.
+- [JPEG](../j/jpeg.md): the picture inside
 
 ## Technical specification
 
-Not written yet.
+21 bytes of text, `Esm Software PIX file`, then a whole JPEG file.
 
 ## Open questions and notes
 
@@ -85,3 +75,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Esm_Software_PIX), CC0
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 131
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 249
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Esm Software PIX bitmap)

@@ -6,7 +6,7 @@ kinds: ["fax or scanned page"]
 extensions: ["fmf"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Data Techniques"]
 first_released: "?1993"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,21 +16,23 @@ registry_ids:
   loc: []
   dexvert: ["faxMan"]
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "original software"]
 ---
 
 # FaxManager
 
-FaxManager is an image format for storing fax images. Also possibly known as Fax man / FaxMan Jr / FaxWizard.
+A fax format by Data Techniques, known as FaxMan. The one sample looked at is a [TIFF](../t/tiff.md) file with its first two bytes changed.
 
 ## How to recognise it
+
+Extension `.fmf`. Files begin with `FF`, `2A 00` (TrID, from 3 files); the text `Man by Data Techniques` is also inside.
 
 Names other tools give it: `Fax man :fmf:`, `FaxMan/ImageMan image`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
@@ -39,12 +41,6 @@ None recorded yet.
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 
 ## Documentation
 
@@ -60,17 +56,16 @@ None recorded yet.
 
 ## Related formats
 
-- Compression: CCITT Group 3 in a TIFF directory
+- [TIFF](../t/tiff.md): the files are built the same way
 
 ## Technical specification
 
-Not written yet.
+The header of one sample reads as a little-endian TIFF directory for a page of 1,728 by 2,156 pixels, packed with CCITT Group 3. Only the first two bytes differ: `FF` instead of `II`.
 
 ## Open questions and notes
 
-- the sample is a TIFF whose first two bytes are "FF" instead of "II": its directory reads as a 1728 x 2156 Group 3 page, so a TIFF reader should need only those bytes changed (seen in the header, not tried)
-- PNGCrushCS's FaxMan entry uses a made-up "FM" header
-- not credited
+- Changing the first two bytes to `II` should let any TIFF reader open the file. This was not tried
+- PNGCrushCS has an entry for this format, but its header is made up, so it is not counted
 
 ## Sources
 
@@ -78,3 +73,4 @@ Not written yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/FaxManager), CC0
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 150
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/FaxMan`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/FaxMan)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (FaxMan/ImageMan image)

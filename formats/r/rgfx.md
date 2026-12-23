@@ -94,5 +94,5 @@ Not written yet.
 - <http://aminet.net/package/util/dtype/RGFX-DT>
 - <https://morphos.aminet.net/util/dtype/rgfx_dt_os4.readme>
 - <http://aminet.net/package/dev/misc/IFF-RGFX>
-- <https://morphos.aminet.net/dev/misc/IFF-RGFX.readme> data/p3/obtain/hits.json
+- <https://morphos.aminet.net/dev/misc/IFF-RGFX.readme>
 - <https://amithlon.aminet.net/package/util/dtype/rgfx_dt_os4>

@@ -83,6 +83,5 @@ Not written yet.
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Cartesian_Perceptual_Compression), CC0
 - <https://www.cartesianinc.com/Help/CPCTool-Doc.html>
-- data/p3/obtain/hits.json
 - <https://en.wikipedia.org/wiki/Cartesian_Perceptual_Compression>
 - <https://cartesianinc.com/Products/CPCTool>

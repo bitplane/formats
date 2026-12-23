@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["xpr", "design"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows", "Macintosh"]
+developers: ["Creature House", "Microsoft"]
 first_released: "1996"
 date_basis: "sourced"
 registry_ids:
@@ -16,43 +16,40 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["versions", "specification", "samples", "reverse engineering"]
 ---
 
 # Expression Design
 
-Expression Design is discontinued design software. Originally developed by Creature House, marketed by MetaCreations as Fractal Design Expression, later purchased by Microsoft and was part of Expression Studio (source: <https://web.archive.org/web/20071029111543/http://www.microsoft.com/Expression/products/overview.aspx?key=design)> until it was discontinued in 2012.  (source: <https://en.wikipedia.org/wiki/Microsoft_Expression_Design)>
+The drawing files of Expression, a vector drawing program that makes lines look like brush strokes. It was written by Creature House in Hong Kong and first sold as Fractal Design Expression. Microsoft bought it in 2003 and later sold it as Expression Design.
 
 ## How to recognise it
 
-Not recorded yet.
+Version 4 files (`.design`) begin with `<XDFV:4>` (TrID).
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| `.xpr` | 1996 | Fractal Design Expression, then Creature House Expression 2 and 3 | ArchiveTeam wiki |
+| `.design` | 2007 to 2012 | Microsoft Expression Design; text and binary kinds | TrID, ArchiveTeam wiki |
+
+The ArchiveTeam wiki says that versions 1 to 3 use `.xpr` and version 4 uses `.design`; it is not clear if that counts Microsoft's own versions 1 to 3.
 
 ## What opens it
 
 No open reader for the full picture was found.
 
-| Program | What it does |
-|---|---|
-| Microsoft Expression Design (free edition existed; discontinued) | original program: opens .xpr and .design, exports XAML and JPEG |
-
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Expression Design 4 fan site](https://expressiondesign4.com/)
-- [Creature House Expression 3](https://archive.org/details/creature-house-expression-3-3)
-- [Fractal Expression 1 for Macintosh](https://macintoshgarden.org/apps/expression-10)
+| Program | What it does |
+|---|---|
+| Microsoft Expression Design (Windows, closed; ended in 2012) | opens `.xpr` and `.design`; exports XAML and JPEG |
 
 ## Documentation
 
-None found yet.
+- [Microsoft Expression Design](https://en.wikipedia.org/wiki/Microsoft_Expression_Design) and [Creature House Expression](https://en.wikipedia.org/wiki/Creature_House) on Wikipedia: the programs, not the file
 
 ## Samples
 
@@ -60,18 +57,15 @@ None recorded yet.
 
 ## Original software
 
-- Expression Studio Ultimate 4 (2010); Windows 32-bit; full program
-- Where: Microsoft Expression Studio Ultimate 4 on archive.org
-- Exports: XAML, JPEG and others
-- Best starting point available: a program that writes it
+- [Fractal Design Expression demo](https://archive.org/details/FractalDesignExpression) (1996), and [version 1 for the Macintosh](https://macintoshgarden.org/apps/expression-10)
+- [Creature House Expression 3](https://archive.org/details/creature-house-expression-3-3); writes `.xpr`
+- [Expression Studio Ultimate 4](https://archive.org/details/rg-mesu4-StudioUltimate) (2010), Windows; writes `.design`
 
 ## Related formats
 
 None recorded yet.
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -90,3 +84,6 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Expression_Design), CC0
 - <https://learn.microsoft.com/en-us/previous-versions/visualstudio/design-tools/expression-studio-3/cc294659(v=expression.30)>
 - <https://archive.org/details/rg-mesu4-StudioUltimate>
+- [Wikipedia: Microsoft Expression Design](https://en.wikipedia.org/wiki/Microsoft_Expression_Design)
+- [Wikipedia: Creature House](https://en.wikipedia.org/wiki/Creature_House)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Expression Design drawing (v4))

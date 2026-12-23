@@ -5,7 +5,7 @@ also_known_as: ["Atari Falcon Fuckpaint (PI4, PI7, PI9)"]
 kinds: ["raster"]
 extensions: ["pi4", "pi5", "pi6", "pi7", "pi8", "pi9"]
 mime_types: []
-platforms: ["Atari Falcon"]
+platforms: ["Atari TT", "Atari Falcon"]
 developers: []
 first_released: "~1991"
 date_basis: "unsourced estimate"
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["degasExtended"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # Extended DEGAS image
@@ -32,25 +32,17 @@ Names other tools give it: `deark: fpaint_pi9`, `deark: atari_pi7`, `deark: fpai
 
 ## Versions and variants
 
-None recorded yet.
+See the table under "Technical specification". RECOIL also reads `.pi5` and `.pi6`, and tells `.pi4`, `.pi7` and `.pi9` files by their size.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture |
-| RECOIL | decodes the picture: several TT and Falcon screens told by size |
+| RECOIL | decodes the picture: all the extensions; read only |
+| deark | decodes the picture: `.pi4`, `.pi7` and `.pi9` files from the Falcon |
+| Konvertor, Tom's Editor | listed by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [deark](https://entropymine.com/deark/)
-- [Tom's Editor](https://fileformats.archiveteam.org/wiki/Tom%27s_Editor)
 
 ## Documentation
 
@@ -73,15 +65,15 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [View ST/TT 1.32](http://cd.textfiles.com/crawlycrypt1/graphics/view132/), Atari; the source of some of these kinds
 
 ## Related formats
 
-None recorded yet.
+- [DEGAS image](../d/degas-image.md): the original formats, `.pi1` to `.pi3`
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: Falcon files have a palette of 256 colours with 4 bytes each (1,024 bytes), then the picture in 8 bitplanes. There is no header.
 
 What the ArchiveTeam wiki says:
 

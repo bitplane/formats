@@ -73,4 +73,3 @@ Not written yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/PWDraw>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PWDraw), CC0
-- data/p3/obtain/hits.json

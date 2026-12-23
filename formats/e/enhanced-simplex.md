@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["esm"]
 mime_types: []
 platforms: ["Atari Falcon"]
-developers: []
+developers: ["TmS"]
 first_released: "?1993"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,48 +16,38 @@ registry_ids:
   loc: []
   dexvert: ["esm"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # Enhanced Simplex
 
-Enhanced Simplex (or is it Enhance Simplex?) (ESM) is a raster graphics format. It is possibly associated with the TMS Cranach Studio or TMS Cranach Paint graphics software for Atari ST computers.
+Enhanced Simplex (ESM) is the picture format of the image editors TmS Cranach Paint and TmS Cranach Studio for Atari computers. It holds black-and-white, 256-colour and full-colour pictures.
 
 ## How to recognise it
 
-ESM files apparently begin with the signature `'T' 'M' 'S' 0x00`.
+Extension `.esm`. Files begin with `TMS` and a zero byte.
 
 Names other tools give it: `Enhanced Simplex bitmap`, `Enhance simplex :esm:`.
 
 ## Versions and variants
 
-None recorded yet.
+The header has a version number, which is 4 in the description on AtariForumWiki.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: header TMS, any size |
+| RECOIL | decodes the picture: 1, 8 and 24 bits per pixel; read only |
 | XnView | named in its format list, depth unknown |
+| [GEM-View](http://www.fiebelkorn.net/) (Atari) | saves it, with an add-on whose [source](http://cd.textfiles.com/230/EMULATOR/ATARI/TOOLS/GEMVIEW/MODULS_SRC/SAVEMODL/ESM/) is available |
+| [Atari ST Plus Picture Viewer](https://web.archive.org/web/20140209022101/http://www.walbeehm.com/download/), Konvertor, Rest7 | listed by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [GEM-View](http://www.fiebelkorn.net/)
-  - [ESM-Save module source code](http://cd.textfiles.com/230/EMULATOR/ATARI/TOOLS/GEMVIEW/MODULS_SRC/SAVEMODL/ESM/)
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [Atari ST Plus Picture Viewer](https://web.archive.org/web/20140209022101/http://www.walbeehm.com/download/) (2014 archive)
-- [Rest7 Online Image Converter](http://imageconverter.rest7.com/)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-None found yet.
+- [AtariForumWiki: TmS Cranach file format](https://temlib.org/AtariForumWiki/index.php/TmS_Cranach_file_format), based on the GEM-View source
 
 ## Samples
 
@@ -66,7 +56,7 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- TmS Cranach Paint and TmS Cranach Studio, Atari; no copy found
 
 ## Related formats
 
@@ -74,7 +64,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Big-endian. The header is usually 812 bytes: signature, header size, width, height, bits per pixel (1, 8 or 24), resolution, and a palette of 256 reds, 256 greens and 256 blues, which only 8-bit pictures use. The pixels follow without compression.
 
 ## Open questions and notes
 
@@ -86,3 +76,5 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Enhanced_Simplex), CC0
 - [recoil: `recoil.fu` line 14955](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L14955)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 140
+- [AtariForumWiki: TmS Cranach](https://temlib.org/AtariForumWiki/index.php/TmS_Cranach_file_format)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Enhanced Simplex bitmap)

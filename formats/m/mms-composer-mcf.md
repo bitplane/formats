@@ -71,4 +71,3 @@ None recorded yet.
 
 - Date: no source
 - [dexvert: `src/format/image/mmsComposerFile.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/mmsComposerFile.js)
-- data/p3/obtain/hits.json

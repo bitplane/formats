@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["pic"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Andrei Romanov"]
 first_released: "~1995"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "samples", "reverse engineering"]
+status: researched
+needs: ["samples", "reverse engineering"]
 ---
 
 # PIC Editor (Andrei Romanov)
@@ -32,7 +32,7 @@ PIC files made by v1.4 end with a 10 byte trailer, the last 8 bytes of which are
 
 ## Versions and variants
 
-None recorded yet.
+Only version 1.4 is known.
 
 ## What opens it
 
@@ -46,9 +46,7 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-- [pic14.zip](https://www.sac.sk/download/graph/pic14.zip) → PIC.DOC, section titled "The structure of a .pic file"
-
-- Notes: PIC.DOC in pic14.zip
+- PIC.DOC, inside [pic14.zip](https://www.sac.sk/download/graph/pic14.zip), has a section called "The structure of a .pic file"
 
 ## Samples
 
@@ -66,7 +64,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+The layout is published in PIC.DOC, which was not opened here. Going by the wiki, a file holds one or more pictures and ends with a 10-byte trailer.
 
 ## Open questions and notes
 
@@ -77,4 +75,3 @@ Not written yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/PIC_Editor_(Andrei_Romanov)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PIC_Editor_(Andrei_Romanov)), CC0
-- <http://fileformats.archiveteam.org/wiki/PIC_Editor_(Andrei_Romanov)> data/p3/obtain/hits.json

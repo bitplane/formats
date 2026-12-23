@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["texture"]
 extensions: ["tex"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: []
 first_released: "?2005"
 date_basis: "unsourced estimate"
@@ -16,33 +16,33 @@ registry_ids:
   loc: []
   dexvert: ["encoreClassicPuzzleImage"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # Encore Classic Puzzle TEX
 
-No description yet.
+A picture format from the PC game collection Encore Classic Puzzle and Board Games, with 256 colours.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.tex`. Files begin with `tex ` and then `L001`, `1001` or `0001` (Game Extractor).
 
 ## Versions and variants
 
-None recorded yet.
+What the second part of the signature means was not found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| gameextractor | decodes the picture: its source reads indexed pictures with their palette |
+| Game Extractor | decodes the picture: indexed pictures with their palette; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found yet.
 
 ## Samples
 
@@ -50,7 +50,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- Encore Classic Puzzle and Board Games, Windows
 
 ## Related formats
 
@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From Game Extractor: an 8-byte signature, then a palette of 256 colours. The layout after that was not written up here.
 
 ## Open questions and notes
 
@@ -67,4 +67,4 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- `sources/p3/ge/ZIP_PK_TEX_TEXL001.java` (survey file; public link needed) (github.com/wattostudios/GameExtractor)
+- [Game Extractor](https://github.com/wattostudios/GameExtractor), `Viewer_ZIP_PK_TEX_TEXL001`

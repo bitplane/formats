@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["fbm", "cbm"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Unix"]
+developers: ["Michael Mauldin"]
 first_released: "1989"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["fuzzyBitmap"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # FBM image
@@ -32,24 +32,17 @@ Names other tools give it: `Fuzzy Bitmap`, `FBM image data`, `Fuzzy Bitmap :fbm:
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| fbm2tga | decodes the picture: part of the format's own open-source tool kit (fbm-1.2) |
+| [fbm 1.2](http://ibiblio.org/pub/linux/apps/graphics/convert/fbm-1.2.tgz) | the format's own open source tools |
 | XnView | named in its format list, depth unknown |
+| Konvertor | listed by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [fbm-1.2.tgz](http://ibiblio.org/pub/linux/apps/graphics/convert/fbm-1.2.tgz)
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 
 ## Documentation
 
@@ -61,15 +54,13 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [fbm-1.2.tgz](http://ibiblio.org/pub/linux/apps/graphics/convert/fbm-1.2.tgz), Unix, source code; reads and writes the format
 
 ## Related formats
 
 None recorded yet.
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -85,5 +76,5 @@ None recorded yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/FBM_image>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/FBM_image), CC0
-- `sources/p3/misc/fbm.html` (survey file; public link needed)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 167
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Fuzzy Bitmap)

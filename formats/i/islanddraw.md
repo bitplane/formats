@@ -64,4 +64,3 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- data/p3/obtain/hits.json

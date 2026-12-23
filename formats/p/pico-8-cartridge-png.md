@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["p8.png"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Lexaloffle Games"]
 first_released: "2015"
 date_basis: "sourced"
 registry_ids:
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # PICO-8 cartridge PNG
 
-No description yet.
+A game for PICO-8, an imaginary game console, saved as a picture of a cartridge. It is a normal PNG file with the game hidden in the lowest bits of its colours.
 
 ## How to recognise it
 
-Not recorded yet.
+A PNG file, usually ending in `.p8.png`, 160 pixels wide.
 
 ## Versions and variants
 
-None recorded yet.
+The data holds a version number at 0x8000. The wiki linked below says the layout stayed the same through several versions.
 
 ## What opens it
 
@@ -39,12 +39,16 @@ None recorded yet.
 | Pillow | only as a PNG file; extra data may be ignored |
 | ImageMagick | only as a PNG file; extra data may be ignored |
 | image-rs | only as a PNG file; extra data may be ignored |
+| picotool | reads and writes the game data; Python |
+| PICO-8 | reads and writes; the format's own program |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://pico-8.fandom.com/wiki/P8PNGFileFormat>
+- [PICO-8 Wiki: P8PNGFileFormat](https://web.archive.org/web/20190825190413/https://pico-8.fandom.com/wiki/P8PNGFileFormat), archived
+- [PICO-8 manual](https://www.lexaloffle.com/dl/docs/pico-8_manual.html)
+- [picotool](https://github.com/dansanderson/picotool)
 
 ## Samples
 
@@ -52,15 +56,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [PICO-8](https://www.lexaloffle.com/pico-8.php)
 
 ## Related formats
 
-None recorded yet.
+- [PNG](../p/png.md)
 
 ## Technical specification
 
-Not written yet.
+Each byte of the 32 KB cartridge is spread over one pixel: two bits in the lowest places of each of the alpha, red, green and blue values, in that order. The rest of the picture shows the cartridge and a label. The program code is compressed.
 
 ## Open questions and notes
 
@@ -70,4 +74,3 @@ Not written yet.
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/PICO-8>
-- ::

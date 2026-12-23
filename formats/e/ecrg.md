@@ -16,33 +16,34 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "specification"]
 ---
 
 # ECRG
 
-No description yet.
+ECRG (Enhanced Compressed Raster Graphic) is a US military format for scanned maps. A map is a set of frames, each an NITF file, with a contents list in `TOC.xml`.
 
 ## How to recognise it
 
-Not recorded yet.
+The frames are NITF files; the set has a file named `TOC.xml`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GDAL | decodes the picture: joins the frames listed in TOC.xml |
+| GDAL | reads the set through `TOC.xml`, joining the frames; reads single frames as NITF; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://gdal.org/drivers/raster/ecrgtoc.html>
+- [MIL-PRF-32283](http://www.everyspec.com/MIL-PRF/MIL-PRF+%28030000+-+79999%29/MIL-PRF-32283_26022/), the specification (address from GDAL, not opened)
+- [GDAL: ECRGTOC](https://gdal.org/en/stable/drivers/raster/ecrgtoc.html)
 
 ## Samples
 
@@ -68,3 +69,4 @@ None recorded yet.
 
 - Date: no source
 - [gdal: `doc/source/drivers/raster/ecrgtoc.rst`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/ecrgtoc.rst)
+- [GDAL: ECRGTOC](https://gdal.org/en/stable/drivers/raster/ecrgtoc.html)

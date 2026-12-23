@@ -87,4 +87,3 @@ Not written yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Clear_(RISC_OS_graphics_format)), CC0
 - <http://www.zeridajh.org/software/translator/index.htm>
 - <https://4corn.co.uk/archive/acornftp/riscos3/36/36DiscImage/Utilities/!ChangeFSI/Documents/Formats>
-- <http://www.zeridajh.org/software/translator/index.htm> data/p3/obtain/hits.json

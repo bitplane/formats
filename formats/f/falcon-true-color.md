@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["ftc"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # Falcon True Color
@@ -36,7 +36,7 @@ Names other tools give it: `deark: ftc`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
@@ -44,18 +44,11 @@ None recorded yet.
 |---|---|
 | deark | decodes the picture |
 | wuimg | decodes the picture |
-| RECOIL | decodes the picture: one size, 384 by 240 |
+| RECOIL | decodes the picture; read only |
+| Farbfeld Utilities | reads with `rgbff 384 240 p2 R5 G6 B5 r11 g5 b0` |
+| Konvertor, Tom's Editor | listed by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [Farbfeld Utilities](https://fileformats.archiveteam.org/wiki/Farbfeld_Utilities): `rgbff 384 240 p2 R5 G6 B5 r11 g5 b0`
-- [Tom's Editor](https://fileformats.archiveteam.org/wiki/Tom%27s_Editor)
 
 ## Documentation
 
@@ -71,15 +64,15 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
-None recorded yet.
+- [XGA (Falcon)](../x/xga-falcon.md): other sizes of the same kind of picture
 
 ## Technical specification
 
-Not written yet.
+384 by 240 pixels of 2 bytes each: 5 bits red, 6 green, 5 blue. No header and no compression.
 
 ## Open questions and notes
 

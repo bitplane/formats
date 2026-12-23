@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["ufo"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Ulead Systems, Corel"]
 first_released: "~1996"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "reverse engineering"]
 ---
 
 # PhotoImpact
@@ -28,18 +28,28 @@ It has several associated file formats, the most notable of which seems to be it
 
 ## How to recognise it
 
-Not recorded yet.
+A Microsoft compound file, so it begins `D0 CF 11 E0 A1 B1 1A E1`. TrID also expects a stream called `LtfHeader`.
 
 ## Versions and variants
 
-None recorded yet.
+| Program version | Date | Source |
+|---|---|---|
+| 3 | 1996 | [Wikipedia](https://en.wikipedia.org/wiki/Ulead_PhotoImpact) |
+| 4 | 1997 | same |
+| 5 | 1999 | same |
+| 6 | 2000 | same |
+| 7 | 2001 | same |
+| 8 | 2002 | same |
+| X3, the last | 2008 | same |
+
+Whether the file changed between them is not recorded. Wikipedia also names a second format, UFP.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Photopea (web, closed) | named in its format list, depth unknown: says it opens .ufo and saves PSD |
-| PhotoImpact, and PaintShop Pro (commercial) | original program: Corel says PaintShop Pro opens .ufo |
+| PaintShop Pro | opens `.ufo`, says Corel; the program was not tried |
+| Photopea | says it opens `.ufo`; runs in the browser; closed source |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -67,7 +77,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Technical specification
 
-Not written yet.
+A Microsoft compound file. Corel says it can hold several objects, as a PSD file holds layers. The streams inside have not been described.
 
 ## Open questions and notes
 
@@ -80,3 +90,4 @@ None recorded yet.
 - <https://photopea.com/tuts/open-ufo-files-without-photoimpact>
 - <https://www.paintshoppro.com/en/pages/ufo-file/>
 - <https://archive.org/details/Ulead_PhotoImpact_4.2_-_Windows95-NT_UleadENG-FRE-DE>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Ulead PhotoImpact Object(s))

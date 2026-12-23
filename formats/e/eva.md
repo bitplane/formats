@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["eva"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Sharp Corporation"]
 first_released: "1996"
 date_basis: "sourced"
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["specification", "reverse engineering"]
 ---
 
 # EVA
@@ -30,31 +30,26 @@ EVA files apparently begin with `'#' 0x0a 'E' 'V' 'A'`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 No open reader for the full picture was found.
 
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
 | Program | What it does |
 |---|---|
-| Sharp evaView 1.6 (Windows, closed) | original program: discontinued in January 2016 |
-
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+| Sharp evaView 1.6 (Windows, closed) | shows the animation; ended in January 2016 |
 
 ## Documentation
 
-- Notes: block structure worked out by an outside author
-
-### More links
-
-- [Wikipedia article](https://en.wikipedia.org/wiki/Extended_Vector_Animation)
-- [EVA Animator Plaza](http://www.sharp.co.jp/sc/excite/evademo/evahome.htm)
+- [EVA file structure](https://difc.sourceforge.io/eva/struct.htm), worked out by an outside author: describes many of the blocks
+- [EVA Animator Plaza](http://www.sharp.co.jp/sc/excite/evademo/evahome.htm), Sharp
 
 ## Samples
 
-- [eva12.eva](http://www.sharp.co.jp/sc/excite/evademo/gallery/sample/eva/eva12.eva), [img1a.eva](http://www.sharp.co.jp/sc/excite/evademo/soft/sample/eva/img1a.eva), [img3a.eva](http://www.sharp.co.jp/sc/excite/evademo/soft/sample/eva/img3a.eva)
-- three on sharp.co.jp, per the wiki
+- [eva12.eva](http://www.sharp.co.jp/sc/excite/evademo/gallery/sample/eva/eva12.eva), [img1a.eva](http://www.sharp.co.jp/sc/excite/evademo/soft/sample/eva/img1a.eva), [img3a.eva](http://www.sharp.co.jp/sc/excite/evademo/soft/sample/eva/img3a.eva), Sharp (addresses from the ArchiveTeam wiki)
 
 ## Original software
 
@@ -69,11 +64,12 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From the outside author's notes: a file starts with `#`, the length of a name and the maker's name, and ends with `FF FF`. In between are blocks that begin with a letter. They set colours for lines and fills, draw lines and polygons, and hold or name pictures. Numbers can be big-endian.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #919 (EVA (Extended Vector Animation, Sharp))
+- Wikipedia's article on the format no longer exists
+- Other work: PNGCrushCS open issue #919
 
 ## Sources
 
@@ -81,3 +77,4 @@ Not written yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/EVA), CC0
 - <https://difc.sourceforge.io/eva/index.htm>
 - <https://difc.sourceforge.io/eva/struct.htm>
+- [EVA file structure](https://difc.sourceforge.io/eva/struct.htm)

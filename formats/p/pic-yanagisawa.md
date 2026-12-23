@@ -7,8 +7,8 @@ extensions: ["pic", "jpc"]
 mime_types: []
 platforms: []
 developers: ["Yanagisawa"]
-first_released: "~1989"
-date_basis: "unsourced estimate"
+first_released: "~1990"
+date_basis: "sourced"
 registry_ids:
   just_solve: "PIC (Yanagisawa)"
   pronom: []
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["yanagisawaPIC"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: []
 ---
 
 # PIC (Yanagisawa)
@@ -32,16 +32,26 @@ Files begin with ASCII "`PIC`". Note that this does not distinguish them from [P
 
 Names other tools give it: `Yanagisawa PIC image file`, `PIC bitmap`, `Yanagisawa PIC bitmap`.
 
+TrID has a separate definition for files with no comment, which begin `50 49 43 1A`.
+
 ## Versions and variants
 
-None recorded yet.
+| Kind | Mark in the header |
+|---|---|
+| Sharp X68000 | platform numbers 0 and 0x1F |
+| FM Towns | platform numbers 2 and 0xC2 |
+| PC-88 VA | platform numbers 0x11 and 0x21 (twice as high) |
+| MSX2 | text `/MM/` after `PIC` |
+| MSX2+ | text `/MS` with A, B or C |
+
+From [RECOIL's `recoil.fu`, line 9245](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L9245).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| wuimg | decodes the picture |
-| RECOIL | decodes the picture: X68000, MSX, FM Towns and PC-88 VA kinds of the same header |
+| wuimg | reads |
+| RECOIL | reads the X68000, FM Towns, PC-88 VA and MSX kinds; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -49,10 +59,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 Not all of these have been checked against the table above.
 
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL) (as Sharp X68000 PIC)
 - [The XV Japanese extension](http://www.ikemo.to/xv-jp-extension/e/) → xv310a-jp-extension-rev5.3.3.tar.gz → xvpic.c
 - [DISP189A.ZIP](http://cd.textfiles.com/simtel/stmsdos9709/disk1/DISC1/GRAPHICS/DISP189A.ZIP), [DISP189B.ZIP](http://cd.textfiles.com/simtel/stmsdos9709/disk1/DISC1/GRAPHICS/DISP189B.ZIP) - DISPLAY by Jih-Shin Ho (DOS software)
-- [wuimg](https://codeberg.org/kaleido/wuimg)
 
 ## Documentation
 
@@ -75,11 +83,12 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Pi](../p/pi-image-format.md): by the same author, for 16 and 256 colours
+- [PIC2](../p/pic2.md): the later format
 
 ## Technical specification
 
-Not written yet.
+High byte first. After `PIC` comes a comment that ends with the byte `1A`, then a zero byte, the platform number, the colour depth, the width and the height, each 16 bits. The picture is packed as a stream of bits. The Japanese specification describes the method; it was not read here.
 
 What the ArchiveTeam wiki says:
 
@@ -95,7 +104,8 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Pi and PIC graphics formats](https://mooncore.eu//bunny/txt/pi-pic.htm), "developed around 1990"
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PIC_(Yanagisawa)), CC0
 - [dexvert: `src/format/image/yanagisawaPIC.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/yanagisawaPIC.js)
 - [recoil: `recoil.fu` line 9245](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L9245)
+- <https://mooncore.eu//bunny/txt/pi-pic.htm>

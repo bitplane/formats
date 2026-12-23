@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["abr"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Adobe"]
 first_released: "~1990"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["adobeBrush"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # Photoshop brush
@@ -26,17 +26,22 @@ Photoshop brush (ABR) is a file format used by [Adobe Photoshop](https://filefor
 
 ## How to recognise it
 
-Names other tools give it: `Adobe Brush :abr:`.
+There is no fixed signature in the old kind. The first two bytes are the version number, high byte first. In the new kind `8BIM` follows at offset 4.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | What it holds | Source |
+|---|---|---|
+| 1, 2 | computed brushes (only settings) and sampled ones (a grey picture) | ArchiveTeam wiki |
+| 6 (sub-versions 1, 2) | tagged blocks: brush pictures, patterns, settings | same |
+| 7 | the same | same |
+| 10 | GIMP's source treats it like version 6 | [GIMP: `gimpbrush-load.c`](https://github.com/GNOME/gimp/blob/master/app/core/gimpbrush-load.c) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GIMP | decodes the picture |
+| GIMP | reads the brush pictures of versions 1, 2, 6 and 10; skips computed brushes and the brush settings; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -73,7 +78,8 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [GIMP brush](../g/gimp-brush.md): another program's brush format
+- [PSD](../p/psd.md): the new kind uses the same tagged blocks
 
 ## Technical specification
 
@@ -132,10 +138,11 @@ v6.2 item:
 
 ## Open questions and notes
 
-None recorded yet.
+- The date is that of Photoshop 1.0. No source was found for the first version that saved brushes to a file.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Adobe_Photoshop>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Photoshop_brush), CC0
 - <https://raw.githubusercontent.com/GNOME/gimp/master/app/core/gimpbrush-load.c>
+- <https://github.com/GNOME/gimp/blob/master/app/core/gimpbrush-load.c>

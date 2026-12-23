@@ -6,9 +6,9 @@ kinds: ["vector"]
 extensions: ["mdd"]
 mime_types: []
 platforms: ["Mac"]
-developers: []
-first_released: "~1986"
-date_basis: "unsourced estimate"
+developers: ["Innovative Data Design", "Microspot"]
+first_released: "1984"
+date_basis: "sourced; first release of the program"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,33 +16,41 @@ registry_ids:
   loc: []
   dexvert: ["macDraftDrawing"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["specification", "samples"]
 ---
 
 # MacDraft drawing
 
-No description yet.
+Drawings from MacDraft, a drafting program for the Macintosh. It was first made by Innovative Data Design and later taken over by Microspot.
 
 ## How to recognise it
 
-Not recorded yet.
+- Version 1 files begin with `00 02 00 00 00 02 02 62 02 62`.
+- Version 4 and 5 files begin with `MDDC20`.
+
+Names other tools give it: `MacDraft drawing` (extension `.mdd`).
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| MacDraft 1 | 1984 | First release of the program | [Wikipedia](https://en.wikipedia.org/wiki/MacDraft) |
+| MacDraft 4 and 5 | not found | A new layout. Libraries of shapes are kept in similar files | [libmwaw](https://github.com/deepin-community/libmwaw/blob/master/src/lib/MacDraft5Parser.cxx) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| libmwaw (LibreOffice) | decodes the picture: shapes, text and bitmaps of the 1.x files; a second parser covers later files |
+| [libmwaw](https://github.com/deepin-community/libmwaw) (used by LibreOffice) | reads versions 1, 4 and 5 |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-None found yet.
+None found. libmwaw's source is the only description.
+
+- [MacDraft on Wikipedia](https://en.wikipedia.org/wiki/MacDraft): about the program
 
 ## Samples
 
@@ -54,7 +62,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [MacDraw](../m/macdraw.md): Apple's own drawing program of the same time
 
 ## Technical specification
 
@@ -62,9 +70,12 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- libmwaw says nothing about versions 2 and 3.
 
 ## Sources
 
-- Date: no source
-- <https://sources.debian.org/src/libmwaw/0.3.22-1/src/lib/MacDraftParser.cxx/>
+- Date: <https://en.wikipedia.org/wiki/MacDraft>
+- [libmwaw: `MacDraftParser.cxx`](https://github.com/deepin-community/libmwaw/blob/master/src/lib/MacDraftParser.cxx)
+- [libmwaw: `MacDraft5Parser.cxx`](https://github.com/deepin-community/libmwaw/blob/master/src/lib/MacDraft5Parser.cxx)
+- [libmwaw: `MWAWDocument.hxx`](https://github.com/deepin-community/libmwaw/blob/master/inc/libmwaw/MWAWDocument.hxx)
+- [TrID definitions](https://mark0.net/soft-trid-deflist.html)

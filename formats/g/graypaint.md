@@ -78,4 +78,3 @@ GrayPaint is, we have to tell you, an exceedingly difficult format to Google for
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/GrayPaint), CC0
-- data/p3/obtain/hits.json

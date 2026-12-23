@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["ecw"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Earth Resource Mapping", "ERDAS", "Hexagon"]
 first_released: "1998"
 date_basis: "sourced"
 registry_ids:
@@ -16,27 +16,29 @@ registry_ids:
   loc: []
   dexvert: ["enhancedCompressedWavelet"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # ECW
 
-ECW (Enhanced Compression Wavelet) is a proprietary [wavelet-compressed](https://fileformats.archiveteam.org/wiki/Wavelet_compression) image file format intended for use with geospatial imagery.
-
-See also [ERDAS](https://fileformats.archiveteam.org/wiki/ERDAS).
+ECW (Enhanced Compression Wavelet) is a closed format for aerial photographs and satellite pictures, which can be very large. It was made by Earth Resource Mapping in Australia, and now belongs to Hexagon.
 
 ## How to recognise it
+
+Extension `.ecw`. Files of versions 1 and 2 begin with `65` and the version number; version 3 files begin with `00 00 00 10` (ecw2tiff). EasyCAD, sound and crossword files also use `.ecw`.
 
 Names other tools give it: `Enhanced Compressed Wavelet`.
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 1 | not found | no map position | ecw2tiff |
+| 2 | not found | adds the map position | ecw2tiff |
+| 3 | not found | made of boxes, as in JPEG 2000 files | ecw2tiff |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| Enhanced Compression Wavelet | not given | [fmt/371](https://pronom.nationalarchives.gov.uk/fmt/371) |
+PRONOM: [fmt/371](https://pronom.nationalarchives.gov.uk/fmt/371), no version given.
 
 ## What opens it
 
@@ -58,11 +60,8 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-- Notes: byte-level decoding specification for v1 to v3 (23 KB) in ecw2tiff; it does not say how the specification was obtained
-
-### More links
-
-- [Wikipedia article](https://en.wikipedia.org/wiki/ECW_%2528file_format%2529)
+- [ecw2tiff: specification](https://github.com/itamarwe/ecw2tiff/blob/main/docs/SPEC.md), byte by byte for versions 1 to 3. It describes what files look like, and does not say how that was found out
+- [Wikipedia: ECW](https://en.wikipedia.org/wiki/ECW_(file_format))
 - [ECW Format (archived)](https://web.archive.org/web/20111110220520/http://www.erdas.com/products/ecw/ecw/details.aspx)
 
 ## Samples
@@ -83,7 +82,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From ecw2tiff's description: the picture is turned into several levels of detail with a wavelet transform. Each level is cut into tiles, and a directory gives the place of each tile. The numbers in a tile are packed with run lengths, Huffman codes or range coding.
 
 ## Open questions and notes
 
@@ -101,3 +100,4 @@ None recorded yet.
 - <https://github.com/itamarwe/ecw2tiff/blob/main/docs/SPEC.md>
 - <https://github.com/itamarwe/ecw2tiff/tree/main/tests/data>
 - [gdal: `doc/source/drivers/raster/ecw.rst`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/ecw.rst)
+- [Wikipedia: ECW (file format)](https://en.wikipedia.org/wiki/ECW_%28file_format%29)

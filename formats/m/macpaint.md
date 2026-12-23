@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["mac", "pntg", "pic"]
 mime_types: []
 platforms: ["Macintosh"]
-developers: ["Claris, Apple Inc."]
+developers: ["Apple", "Claris"]
 first_released: "1984"
 date_basis: "sourced"
 registry_ids:
@@ -16,75 +16,52 @@ registry_ids:
   loc: []
   dexvert: ["macPaint"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # MacPaint
 
-MacPaint is the native image format of the MacPaint paint program for Apple Macintosh.
-
-Images are always bi-level, 576×720 pixels in size, and use [PackBits](https://fileformats.archiveteam.org/wiki/PackBits) compression.
+The black-and-white picture format of MacPaint, the paint program that Apple released with the first Macintosh in January 1984. It was written by Bill Atkinson. Pictures are always 576×720 pixels, which fills a page on Apple's ImageWriter printer.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no real signature. The first four bytes are a version number, 0 or 2. On a Macintosh the file type is `PNTG`, often with the creator `MPNT`.
+
+Copies from other computers often have a 128-byte [MacBinary](https://fileformats.archiveteam.org/wiki/MacBinary) header in front. In those, `PNTG` is at offset 65.
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 0 | 24 January 1984 (program) | The patterns in the header are not used | [Technical Note PT 24](https://web.archive.org/web/20170323225713/http://idea2ic.com/File_Formats/macpaint.pdf), [Wikipedia](https://en.wikipedia.org/wiki/MacPaint) |
+| 2 | not found | The header holds 38 patterns | [Technical Note PT 24](https://web.archive.org/web/20170323225713/http://idea2ic.com/File_Formats/macpaint.pdf) |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| MacPaint Image | 1 | [x-fmt/161](https://pronom.nationalarchives.gov.uk/x-fmt/161) |
+PRONOM lists one kind, [x-fmt/161](https://pronom.nationalarchives.gov.uk/x-fmt/161). MacPaint 2.0, the last version of the program, came out in January 1988.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads, with conditions |
+| [CiderPress II](https://github.com/fadden/CiderPress2) | decodes the picture |
+| [deark](https://entropymine.com/deark/) | decodes the picture |
 | ImageMagick | reads |
-| RECOIL | decodes the picture |
-| deark | decodes the picture |
-| netpbm macptopbm | decodes the picture |
-| iio2png | decodes the picture |
+| [Netpbm](https://netpbm.sourceforge.net/doc/directory.html) `macptopbm` | reads; `-extraskip 128` skips a MacBinary header |
+| Pillow plugin (third party) | reads, with conditions |
+| RECOIL | decodes the picture, with or without a MacBinary header |
 | wuimg | decodes the picture |
-| abydosconvert | decodes the picture |
-| powerpaint | separate converter |
-| imconv (SDSC) | separate converter |
-| ImageMagick (via dexvert) | separate converter |
-| XnView | named in its format list, depth unknown |
-| keyViewPro (run by dexvert, win7) | another old program |
-| pv (run by dexvert, dos) | another old program |
-| canvas5 (run by dexvert, win7) | another old program |
-| tomsViewer (run by dexvert, win7) | another old program |
-| hiJaakExpress (run by dexvert, win7) | another old program |
+| libmwaw | reads versions 1 and 2 of the program's files |
+| Canvas 5, HiJaak Express, Key View Pro, PV, Tom's Viewer | older programs that dexvert uses |
+| Farbfeld Utilities, Konvertor, SDSC imconv, Tom's Editor, XnView | named in format lists |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): macptopbm. Use the `-extraskip 128` option if the file has a MacBinary header.
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [Farbfeld Utilities](https://fileformats.archiveteam.org/wiki/Farbfeld_Utilities)
-- [deark](https://entropymine.com/deark/)
-- [CloudPaint: online MacPaint simulator](http://www.cloudpaint.com/client/index.php)
-- [MacPaint and QuickDraw Source Code](http://www.computerhistory.org/atchm/macpaint-and-quickdraw-source-code/), at the Computer History Museum
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick)
-- [Tom's Editor](https://fileformats.archiveteam.org/wiki/Tom%27s_Editor) (supports MacPaint files with 512 and 640 offset)
-
 ## Documentation
 
-- [Technical Note PT 24](http://www.idea2ic.com/File_Formats/macpaint.pdf)
-- [Picture format docs (of a number of formats including MAC)](http://www.textfiles.com/programming/FORMATS/pix_fmt.txt)
-
-### More links
-
-- [Macintosh Paint](https://www.fileformat.info/format/macpaint/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
-- [MacPaint](https://en.wikipedia.org/wiki/MacPaint)
+- [Technical Note PT 24: MacPaint Document Format](https://web.archive.org/web/20170323225713/http://idea2ic.com/File_Formats/macpaint.pdf) (archived copy): Apple's description, 1983, revised June 1989
+- [CiderPress II notes](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/MacPaint-notes.md)
+- [Macintosh Paint](https://www.fileformat.info/format/macpaint/egff.htm) in the Encyclopedia of Graphics File Formats
+- [Picture format notes](http://www.textfiles.com/programming/FORMATS/pix_fmt.txt), for several formats
 
 ## Samples
 
@@ -98,23 +75,27 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [MacPaint and QuickDraw source code](https://computerhistory.org/blog/macpaint-and-quickdraw-source-code/) at the Computer History Museum
+- [CloudPaint](http://www.cloudpaint.com/client/index.php): an online copy of MacPaint
 
 ## Related formats
 
-- [FMAC2COM](../f/fmac2com.md)
-- [MacBinary](https://fileformats.archiveteam.org/wiki/MacBinary)
-- [PackBits](https://fileformats.archiveteam.org/wiki/PackBits)
+- [FMAC2COM](../f/fmac2com.md): turns a MacPaint picture into a DOS program
+- [MacBinary](https://fileformats.archiveteam.org/wiki/MacBinary): often wrapped around MacPaint files
+- FullPaint wrote the same format, according to libmwaw
 
 ## Technical specification
 
-Not written yet.
+Big-endian.
 
-What the ArchiveTeam wiki says:
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 4 | version |
+| 4 | 304 | 38 patterns of 8 bytes |
+| 308 | 204 | not used |
+| 512 | | picture |
 
-### Format details
-
-Some MacPaint files begin with a 128-byte [MacBinary](https://fileformats.archiveteam.org/wiki/MacBinary) header; others do not. The next 512 bytes have little or no significance to most applications (they contain a version number, and usually a set of brush patterns). The pixel data starts at offset 512, or 640 if there is a MacBinary header.
+Add 128 to each offset if there is a MacBinary header. The picture is 720 rows of 72 bytes, each packed on its own with PackBits. The highest bit is the leftmost pixel, and 1 is black. A file can be at most 53,072 bytes long.
 
 ## Open questions and notes
 
@@ -129,3 +110,7 @@ None recorded yet.
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - [dexvert: `src/format/image/macPaint.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/macPaint.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 261
+- [Technical Note PT 24](https://web.archive.org/web/20170323225713/http://idea2ic.com/File_Formats/macpaint.pdf)
+- [CiderPress II: MacPaint notes](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/MacPaint-notes.md)
+- <https://en.wikipedia.org/wiki/MacPaint>
+- [libmwaw: `MWAWDocument.hxx`](https://github.com/deepin-community/libmwaw/blob/master/inc/libmwaw/MWAWDocument.hxx)

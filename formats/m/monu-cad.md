@@ -103,5 +103,4 @@ This is a list of the formats that it claims to be able to import.
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Monu-CAD), CC0
-- data/p3/obtain/hits.json
 - <https://www.signs101.com/threads/monu-cad-files.63950>

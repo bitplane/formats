@@ -16,41 +16,33 @@ registry_ids:
   loc: []
   dexvert: ["envision"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["original software"]
 ---
 
 # Envision
 
-Envision is a graphics program for the Atari line of computers.
+Envision is a graphics program for the Atari 8-bit computers. Its `.map` files hold large pictures made of characters, together with the fonts.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.map`. There is no signature.
 
 ## Versions and variants
 
-None recorded yet.
+RECOIL also reads a kind from a PC version of the program, with 2-byte sizes.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: character map with its fonts |
+| RECOIL | decodes the picture: Atari and PC files, with their fonts; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [Envision Website](http://www.user.dccnet.com/dschebek/envision.htm)
+- [Envision Website](http://www.user.dccnet.com/dschebek/envision.htm) (did not answer)
 
 ## Samples
 
@@ -58,7 +50,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -66,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: the first byte gives the screen mode, the next two the width and height in characters, less one. The characters start at offset 8. Colours follow, then one or more fonts of 1,024 bytes, each with a number.
 
 ## Open questions and notes
 

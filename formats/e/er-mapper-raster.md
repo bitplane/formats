@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["scientific or geospatial"]
 extensions: ["ers"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Earth Resource Mapping"]
 first_released: "~1990"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,19 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # ER Mapper Raster
 
-ER Mapper Raster (sometimes called ERS) is a raster image file format associated with the ER Mapper and ER Viewer products currently owned by Hexagon Geospatial. "ER" stands for Earth Resource.
-
-It was once owned by [ERDAS](https://fileformats.archiveteam.org/wiki/ERDAS), so it may be called ERDAS ER Mapper, or a similar name.
-
-It consists of a text-based .ers file containing image attributes and metadata, and another file (usually with no extension) containing the image data.
-
-See also [ER Mapper Vector](../e/er-mapper-vector.md) and [ERDAS](https://fileformats.archiveteam.org/wiki/ERDAS).
+The format of ER Mapper, a program for satellite and aerial pictures. A text file with the extension `.ers` describes the picture, and a second file, usually with no extension, holds the pixels.
 
 ## How to recognise it
 
@@ -36,35 +30,21 @@ The .ers file likely begins with a line that reads "`DatasetHeader Begin`", and 
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| Earth Resource Satellite Image Header Format | not given | [fmt/372](https://pronom.nationalarchives.gov.uk/fmt/372) |
+None were found. The text file can also describe a processing recipe (an "algorithm") instead of a picture. PRONOM: [fmt/372](https://pronom.nationalarchives.gov.uk/fmt/372).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GDAL | decodes the picture: raw rasters with an .ers header; ER Mapper algorithms are not supported |
+| GDAL | reads and writes; algorithms are not supported |
+| Image Alchemy | listed by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [GDAL](http://www.gdal.org/)
-- [Image Alchemy](https://fileformats.archiveteam.org/wiki/Image_Alchemy)
-
 ## Documentation
 
-- [Hexagon Geospatial Documentation Portal](https://hexagongeospatial.fluidtopics.net/) → Search for "ER Mapper Raster File Format" and "Raster Datasets and Header Files".
-
-### More links
-
-- [GDAL page on ERS](http://www.gdal.org/frmt_ers.html)
-- [Hexagon Geospatial website](http://www.hexagongeospatial.com/)
+- [Hexagon Geospatial Documentation Portal](https://hexagongeospatial.fluidtopics.net/): search for "ER Mapper Raster File Format" and "Raster Datasets and Header Files"
+- [GDAL: ERS](https://gdal.org/en/stable/drivers/raster/ers.html)
 
 ## Samples
 
@@ -72,15 +52,16 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [ER Mapper 7.1](https://archive.org/details/er-mapper-7.1_202507), Windows, archive.org
 
 ## Related formats
 
-None recorded yet.
+- [ER Mapper Vector](../e/er-mapper-vector.md): drawings from the same program
+- [ECW](../e/ecw.md): compressed format by the same company
 
 ## Technical specification
 
-Not written yet.
+The `.ers` file is a list of names and values in blocks. The pixels have no header of their own.
 
 ## Open questions and notes
 
@@ -91,3 +72,4 @@ None recorded yet.
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ER_Mapper_Raster), CC0
 - [gdal: `doc/source/drivers/raster/ers.rst`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/ers.rst)
+- [GDAL: ERS](https://gdal.org/en/stable/drivers/raster/ers.html)

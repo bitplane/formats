@@ -76,4 +76,3 @@ AEX files appear to be albums which contain one or more raster or vector images 
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Nova_AEX), CC0
-- data/p3/obtain/hits.json

@@ -16,19 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["lucasfilmPicture"]
 opened_by: "open tool"
-status: draft
+status: researched
 needs: ["date", "versions"]
 ---
 
 # Lucasfilm picture
 
-Lucasfilm picture (or Lucasfilm file format, or LFF) is a raster image file format.
-
-It is closely related to [Pixar picture](../p/pixar-picture.md), maybe identical to it, or a predecessor of it.
+A raster picture format from Lucasfilm, also called the Lucasfilm file format or LFF. It is closely related to [Pixar picture](../p/pixar-picture.md). It may be the same format or an earlier form of it.
 
 ## How to recognise it
 
-Files begin with bytes `0x80 0xE8`. Not always?
+Files begin with `80 E8`, though the ArchiveTeam wiki is not sure that all of them do. The extension is `.lff`.
 
 Names other tools give it: `Prims :lff:`.
 
@@ -40,25 +38,15 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| LFF utilities (C source, 1980s-90s) | decodes the picture: the format's own library; read_lff.c and rle.c |
+| [LFF utilities](https://ftp.funet.fi/index/graphics/packages/lff/) | C source for reading the format, in one package |
+| Konvertor | listed by the ArchiveTeam wiki |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [LFF utilities](http://ftp.funet.fi/index/graphics/packages/lff/lff.tar.gz)
-See also [Pixar picture](../p/pixar-picture.md).
-
 ## Documentation
 
-- [LFF utilities](http://ftp.funet.fi/index/graphics/packages/lff/lff.tar.gz) → doc/lff.ps
-
-- Notes: doc/lff.ps in the same package
+- [LFF utilities](https://ftp.funet.fi/index/graphics/packages/lff/): `doc/lff.ps` inside `lff.tar.gz` describes the format
 
 ## Samples
 
@@ -70,7 +58,7 @@ None recorded yet.
 
 ## Related formats
 
-- Pixar picture, Prisms PRI
+- [Pixar picture](../p/pixar-picture.md): begins with the same two bytes
 
 ## Technical specification
 
@@ -78,8 +66,9 @@ Not written yet.
 
 ## Open questions and notes
 
-- PNGCrushCS's LucasFilm entry uses a made-up "LFF" header and is not credited
-- its Prisms reader claims .lff
+- The package on the Funet server is dated February 1997. That is the date of the copy; the format is older, but no first date was found.
+- PNGCrushCS has a "LucasFilm" reader, but its header does not match the bytes above, so it is not listed here.
+- It is not known why XnView calls the format "Prims".
 
 ## Sources
 
@@ -88,3 +77,4 @@ Not written yet.
 - <http://ftp.funet.fi/index/graphics/packages/lff/lff.tar.gz>
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 250
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/LucasFilm`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/LucasFilm)
+- <https://ftp.funet.fi/index/graphics/packages/lff/>

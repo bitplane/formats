@@ -90,5 +90,4 @@ Not written yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/WLM), CC0
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 94
 - [dexvert: `src/format/image/compW.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/compW.js)
-- data/p3/obtain/hits.json
 - <https://xnview.com/wiki/index.php/XnView_User_Guide>

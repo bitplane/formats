@@ -94,4 +94,3 @@ None recorded yet.
 
 - Date: <https://en.wikipedia.org/wiki/Phase_One_Media_Pro>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Media_Pro), CC0
-- data/p3/obtain/hits.json

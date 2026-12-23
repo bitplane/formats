@@ -16,36 +16,34 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # Faxable TIFF
 
-No description yet.
+XnView lists `.ftf` as "Faxable TIFF": a TIFF picture meant for sending as a fax.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.ftf`. If the name is right, files begin like [TIFF](../t/tiff.md) files.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow | only as a TIFF file; extra data may be ignored |
-| ImageMagick | only as a TIFF file; extra data may be ignored |
-| image-rs | only as a TIFF file; extra data may be ignored |
 | XnView | named in its format list, depth unknown |
+| any TIFF reader | should open it, if the files are normal TIFF files; not checked |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -57,7 +55,8 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [TIFF](../t/tiff.md)
+- [TIFF-FX](../t/tiff-fx.md): the standard for faxes in TIFF
 
 ## Technical specification
 
@@ -65,11 +64,9 @@ Not written yet.
 
 ## Open questions and notes
 
-- counted through TIFF
-- no such file was opened
+This may not be a format of its own. No other source for it was found.
 
 ## Sources
 
 - Date: no source
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 152
-- ::

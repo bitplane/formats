@@ -74,4 +74,3 @@ Not written yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/ImageWise_Picture>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ImageWise_Picture), CC0
-- data/p3/obtain/hits.json

@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # Embroidery BMC
 
-No description yet.
+XnView lists `.bmc` as an embroidery format. According to PNGCrushCS, XnView only treats these files as Windows [BMP](../b/bmp.md) pictures with another extension.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.bmc`. PNGCrushCS warns that an embroidery format called "Bitmap Cache", which holds stitches, uses the same extension.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
@@ -45,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -57,7 +57,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [BMP](../b/bmp.md): what the files are said to be
 
 ## Technical specification
 
@@ -65,7 +65,7 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+This may not be a format of its own. No source for the name was found other than XnView's list.
 
 ## Sources
 

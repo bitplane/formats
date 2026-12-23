@@ -93,4 +93,3 @@ None recorded yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/PowerAlbum>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PowerAlbum), CC0
-- data/p3/obtain/hits.json

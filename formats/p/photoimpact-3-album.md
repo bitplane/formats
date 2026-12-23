@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["document, catalogue or container"]
 extensions: ["ab3"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Ulead Systems"]
 first_released: "~1996"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["photoImpact3Album"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions", "specification", "reverse engineering"]
 ---
 
 # PhotoImpact 3 album
 
-No description yet.
+A picture catalogue made by Ulead PhotoImpact 3, a Windows paint program of 1996. It holds a small copy of each picture.
 
 ## How to recognise it
 
-Names other tools give it: `PhotoImpact 3 Album`.
+No signature was found. TrID has no definition for it.
 
 ## Versions and variants
 
@@ -36,7 +36,7 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| foremost (file carver) | unpacks the pictures inside: JPEG thumbnails, stored upside down |
+| foremost | a general file recovery tool; dexvert uses it to cut out the JPEG thumbnails, which are stored upside down |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [PhotoImpact](../p/photoimpact.md): the same program's picture format
 
 ## Technical specification
 
@@ -62,7 +62,7 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- PhotoImpact 3 came out in 1996 ([Wikipedia](https://en.wikipedia.org/wiki/Ulead_PhotoImpact)); whether this album type is older was not found.
 
 ## Sources
 

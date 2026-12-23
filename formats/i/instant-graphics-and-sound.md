@@ -122,5 +122,5 @@ G#L>206,35,225,44:
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Instant_Graphics_and_Sound), CC0
 - <https://breakintochat.com/wiki/Instant_Graphics_and_Sound_(IGS)>
 - [dexvert: `src/format/image/instantGraphicsAndSound.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/instantGraphicsAndSound.js)
-- <https://16colo.rs/pack/ignite01/> data/p3/obtain/hits.json
+- <https://16colo.rs/pack/ignite01/>
 - <https://breakintochat.com/atari/igs.js/>

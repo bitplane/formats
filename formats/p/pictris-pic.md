@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["pic"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Kai Lemke"]
 first_released: "1993"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["pictrisPicture"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # PICTRIS PIC
@@ -32,13 +32,13 @@ Names other tools give it: `Pictris Picture`.
 
 ## Versions and variants
 
-None recorded yet.
+Only one form is known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| wuimg | decodes the picture: simple raw picture |
+| wuimg | reads |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -49,7 +49,6 @@ Not all of these have been checked against the table above.
 - PICTRIS
   - v1.2: [CEUS Online](https://archive.org/details/ceus-online) → SPIELE/PICTRIS!.ZIP
   - v1.4: [PC Spiel CD-ROM October 1995](https://archive.org/details/PCS1095) → SHAREWAR/PICTRIS/PICTR14S.EXE
-- [wuimg](https://codeberg.org/kaleido/wuimg)
 
 ## Documentation
 
@@ -66,11 +65,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+Always 320x200 with 256 colours, not compressed. The pixels start at byte 0x25, right after the text, and the 768-byte palette at 0xFA25, with values from 0 to 63. From [wuimg: `src/auto.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/auto.c#L407).
 
 What the ArchiveTeam wiki says:
 

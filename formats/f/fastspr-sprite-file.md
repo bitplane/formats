@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: []
 mime_types: []
-platforms: []
-developers: []
+platforms: ["RISC OS"]
+developers: ["Andy Southgate"]
 first_released: "?1995"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["fastSprSprite"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: ["date"]
 ---
 
 # FastSpr sprite file
@@ -36,26 +36,23 @@ Names other tools give it: `FastSpr sprite`.
 
 ## Versions and variants
 
-None recorded yet.
+| Signature | Difference | Source |
+|---|---|---|
+| `FSP1` | sprites only | Gamesuite notes |
+| `FSP2` | adds animation frames and copies shifted for speed | Gamesuite notes |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| nobrainer | decodes the picture: "takes a FastSpr file ... and converts it into a multi-sprite spritefile" |
+| [nobrainer](http://asylum.acornarcade.com/a_nobrainer.php) (RISC OS; source code runs elsewhere) | converts to [Acorn Sprite](../a/acorn-sprite.md) |
+| [Gamesuite](http://asylum.acornarcade.com/g_download.php) (RISC OS) | original library |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [nobrainer](http://asylum.acornarcade.com/a_nobrainer.php) - Can convert FastSpr files to [Acorn Sprite](../a/acorn-sprite.md). Includes RISC OS binary, and portable source code.
-- [Gamesuite](http://asylum.acornarcade.com/g_download.php)
-
 ## Documentation
 
-- [Gamesuite Documentation](http://asylum.acornarcade.com/g_docs.php) → [FastSpr file format](http://asylum.acornarcade.com/fspnotes.txt)
+- [FastSpr file format](http://asylum.acornarcade.com/fspnotes.txt), notes from the [Gamesuite documentation](http://asylum.acornarcade.com/g_docs.php); some fields are marked as unknown
 
 ## Samples
 
@@ -64,15 +61,15 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Gamesuite](http://asylum.acornarcade.com/g_download.php), RISC OS
 
 ## Related formats
 
-None recorded yet.
+- [Acorn Sprite](../a/acorn-sprite.md): the normal sprite format of RISC OS
 
 ## Technical specification
 
-Not written yet.
+From the notes: a signature, the number of sprites and where each one starts. Each sprite has its size and centre, a table of rows, and pieces of pixel data. Each piece gives its position on the screen, so gaps between pieces are see-through.
 
 ## Open questions and notes
 
@@ -82,4 +79,5 @@ None recorded yet.
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/FastSpr_sprite_file), CC0
-- `sources/p3/misc/nobrainer.html` (survey file; public link needed)
+- [FastSpr file format](http://asylum.acornarcade.com/fspnotes.txt)
+- [nobrainer](http://asylum.acornarcade.com/a_nobrainer.php)

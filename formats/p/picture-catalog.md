@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["cat"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Spinnaker Software"]
 first_released: "~1992"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["versions"]
 ---
 
 # Picture Catalog (Spinnaker .CAT)
@@ -34,6 +34,8 @@ See also [Template Catalog (Spinnaker .TCT)](../t/template-catalog.md), a simila
 
 Files begin with ASCII "`CAT `", and have "`CLIPFORM`" at offset 8.
 
+TrID, from 6 files, adds `CLIPINFO` at offset 20 and `PATH` at 54.
+
 ## Versions and variants
 
 None recorded yet.
@@ -42,15 +44,9 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture |
+| deark | takes out the thumbnails |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
@@ -69,11 +65,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Template Catalog](../t/template-catalog.md): a similar format from the same company
 
 ## Technical specification
 
-Not written yet.
+A tree of tagged blocks, each with a four-letter name and a length, low byte first. The names include `CLIP`, `FORM`, `INFO` and `PATH`; the picture paths often end in `.PCX`.
 
 What the ArchiveTeam wiki says:
 
@@ -90,3 +86,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/Picture_Catalog_(Spinnaker_.CAT)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Picture_Catalog_(Spinnaker_.CAT)), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Spinnaker picture Catalog)

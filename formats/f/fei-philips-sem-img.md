@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["img"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["FEI", "Philips"]
 first_released: "~1995"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,33 +16,33 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # FEI / Philips SEM IMG
 
-No description yet.
+Pictures from scanning electron microscopes made by FEI and Philips. They are in 256 shades of grey.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.img`. Files begin with `XL` (Bio-Formats).
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Bio-Formats | decodes the picture: its source decodes the whole 8-bit grey picture, un-weaving the interlaced rows; the low score in the table is about metadata and missing documents |
+| Bio-Formats | decodes the picture; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://bio-formats.readthedocs.io/en/stable/supported-formats.html>
+None found yet.
 
 ## Samples
 
@@ -58,14 +58,14 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From Bio-Formats: little-endian. The width is at offset 514, and includes 112 columns that are not part of the picture. The height and the size of the header follow. The pixels are one byte each, not packed. The lines come in four passes (every fourth line), and in each line the even columns come before the odd ones.
 
 ## Open questions and notes
 
-- this batch first called it hard from the table score alone
-- that was wrong
+None recorded yet.
 
 ## Sources
 
 - Date: no source
 - <https://raw.githubusercontent.com/ome/bioformats/develop/components/formats-gpl/src/loci/formats/in/FEIReader.java>
+- [Bio-Formats: `FEIReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/FEIReader.java)

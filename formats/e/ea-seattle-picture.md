@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["pic"]
 mime_types: []
 platforms: ["EA Seattle games"]
-developers: []
+developers: ["Electronic Arts Seattle"]
 first_released: "~1996"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["eaSeattlePictureGameData"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # EA Seattle picture (UNCP)
 
-No description yet.
+A picture format in games by Electronic Arts Seattle.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.pic`. Files begin with `UNCP`. TrID also knows `.act` files from the same games that begin with `UNC2` and `UNCS`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
@@ -42,11 +42,11 @@ None found yet.
 
 ## Samples
 
-- TrID's definition was made from 68 files
+None recorded yet.
 
 ## Original software
 
-- Best starting point available: nothing found yet
+[MobyGames](https://www.mobygames.com/company/1227/electronic-arts-seattle/) lists the studio's games (address from TrID, not opened).
 
 ## Related formats
 
@@ -58,8 +58,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- begins with "UNCP"
-- sister files begin with "UNC2" and "UNCS"
+TrID does not say which games the files came from. Its definition was made from 68 files.
 
 ## Sources
 

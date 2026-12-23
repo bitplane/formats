@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["document, catalogue or container"]
 extensions: ["mag"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Westbrook Technologies"]
 first_released: "~1998"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["fileMagicFMAG"]
 opened_by: "closed program only"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "reverse engineering"]
 ---
 
 # MAG (File Magic)
 
-.MAG is the native graphics format of File Magic. File Magic (sometimes written "Filemagic") is a family of image management software for Windows, developed by Westbrook Technologies.
-
-(Little is known about the format. More research needed.)
+Scanned documents saved by File Magic, a family of document management programs for Windows by Westbrook Technologies. A file can hold several pages. Little is known about the format.
 
 ## How to recognise it
+
+The extension is `.mag`. No signature is documented; see the notes below.
 
 Names other tools give it: `FileMagic :fmag:`.
 
@@ -38,37 +38,29 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| XnView | named in its format list, depth unknown: its list has "FileMagic"; forum users report single-page files converting and multi-page files failing |
-| File Magic / Fortis (Westbrook Technologies) | original program: the original program |
+| File Magic and Fortis (Westbrook Technologies) | the original programs |
+| XnView | named in its format list. In 2010 a user [reported](https://newsgroup.xnview.com/viewtopic.php?p=80882) that only the first page of each file was converted |
 
-This comes from an independent secondary source. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- File Magic Plus 3.0 (for Windows 3.x): <https://discmaster.textfiles.com/browse/29639/ibm0210-0219/ibm0213.tar/ibm0213> → FILEMAG*.ZIP
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) (unconfirmed)
+This comes from the tool's own source, documentation or format list, and from that report. No files have been opened to test it.
 
 ## Documentation
 
-### More links
+None found.
 
-- [Westbrook Technologies - Products website (2001 archive)](https://web.archive.org/web/20010205142300/http://filemagic.com/files/products.html)
-- [Westbrook Technologies website (2013 archive)](https://web.archive.org/web/20131010060758/http://www.westbrooktech.com/index.asp)
+- [File Magic products page, 2001](https://web.archive.org/web/20010205142300/http://filemagic.com/files/products.html) (archived copy)
+- [Westbrook Technologies website, 2013](https://web.archive.org/web/20131010060758/http://www.westbrooktech.com/index.asp) (archived copy)
 
 ## Samples
 
 - [dexvert samples: fileMagicFMAG](https://sembiance.com/fileFormatSamples/image/fileMagicFMAG/)
-- all beginning "WTI"
 
 ## Original software
 
-- Where: File Magic Plus 3.0 for Windows 3.x is on an archived disc linked from the wiki page
+- [File Magic Plus 3.0](https://discmaster.textfiles.com/browse/29639/ibm0210-0219/ibm0213.tar/ibm0213) for Windows 3.x: the files named `FILEMAG*.ZIP`
 
 ## Related formats
 
-- Compression: fax-like two-tone data behind a header of zeros; not identified
+None known. [MAG (GIF archiver)](../m/mag-gif-archiver.md) and other `.mag` files have nothing to do with it.
 
 ## Technical specification
 
@@ -76,12 +68,12 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- The samples linked above are said to begin with the letters `WTI`. No document confirms this.
+- The way the picture is packed has not been worked out.
 
 ## Sources
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/MAG_(File_Magic)), CC0
-- <https://connect.hyland.com/t5/imaging-forum/converting-a-mag-file-to-tiff-or-pdf-file-format-image-library/td-p/397146>
-- <http://fileformats.archiveteam.org/wiki/MAG_(File_Magic)> samples/fileMagicFMAG/I00077F0.MAG
 - <https://newsgroup.xnview.com/viewtopic.php?p=80882>
+- <https://web.archive.org/web/20010205142300/http://filemagic.com/files/products.html>

@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Japanese PCs (PC-88, PC-98, MSX2, FM Towns)"]
 developers: ["Yanagisawa"]
 first_released: "~1990"
-date_basis: "unsourced estimate"
+date_basis: "sourced"
 registry_ids:
   just_solve: "Pi (image format)"
   pronom: []
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["pc88PI"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Pi (image format)
@@ -30,16 +30,24 @@ Files begin with ASCII "`Pi`".
 
 Names other tools give it: `Pi bitmap`, `Yanagisawa Pi 16 color picture`.
 
+The header proper starts after a comment that ends with the byte `1A`. In some files the `Pi` is missing or zeroed.
+
 ## Versions and variants
 
-None recorded yet.
+| Kind | What differs |
+|---|---|
+| 16 colours | depth byte 4 |
+| 256 colours | depth byte 8 |
+
+No version numbers are used.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| wuimg | decodes the picture |
-| RECOIL | decodes the picture: header Pi, 16 or 256 colours |
+| wuimg | reads |
+| RECOIL | reads 16 and 256 colours; not files that rely on a default palette; no writing |
+| sakutool (SuperSakura) | converts to PNG; by the author of the English description |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -70,11 +78,12 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [PIC (Yanagisawa)](../p/pic-yanagisawa.md): by the same author, for pictures with more colours
+- [PIC2](../p/pic2.md): the later format
 
 ## Technical specification
 
-Not written yet.
+High byte first. After the comment come a mode byte, the pixel shape, the depth, a four-letter mark for the program or computer, optional extra data, width, height and the palette in RGB order. The pixels are packed as codes for how recently each colour was used next to its neighbour, mixed with copies of earlier stretches of the picture.
 
 ## Open questions and notes
 
@@ -82,7 +91,8 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Pi and PIC graphics formats](https://mooncore.eu//bunny/txt/pi-pic.htm), "developed around 1990"
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Pi_(image_format)), CC0
 - [dexvert: `src/format/image/pc88PI.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/pc88PI.js)
 - [recoil: `recoil.fu` line 9964](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L9964)
+- <https://mooncore.eu//bunny/txt/pi-pic.htm>

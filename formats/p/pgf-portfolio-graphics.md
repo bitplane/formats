@@ -50,8 +50,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- <http://www.atari-portfolio.co.uk/library/pages/tx-graphics.html>
-- [Rest7 Online Image Converter](http://imageconverter.rest7.com/)
+- <https://web.archive.org/web/20121026174006/http://www.atari-portfolio.co.uk/library/pages/tx-graphics.html> (archived copy)
+- [Rest7 Online Image Converter](http://imageconverter.rest7.com/) (dead link, no archived copy found)
 
 ## Documentation
 
@@ -59,7 +59,7 @@ Not all of these have been checked against the table above.
 
 ## Samples
 
-- <http://www.atari-portfolio.co.uk/library/pages/tx-pgf-img.html>
+- <https://web.archive.org/web/20121011031347/http://www.atari-portfolio.co.uk/library/pages/tx-pgf-img.html> (archived copy)
 - [dexvert samples: portfolioGraphics](https://sembiance.com/fileFormatSamples/image/portfolioGraphics/)
 
 ## Original software

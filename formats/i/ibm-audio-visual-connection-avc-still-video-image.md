@@ -86,6 +86,5 @@ Not written yet.
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/IBM_Audio_Visual_Connection_(AVC)_Still_Video_Image), CC0
 - <https://www.os2.kr/komh/os2books/os2tk45/mmapg/178_L3_FileFormatIOProcedur.html>
-- data/p3/obtain/hits.json
 - <https://discmaster.textfiles.com/view/13501/IBM_UCD_101.ISO/mmpm2/ffc.hlp>
 - <https://winworldpc.com/product/ibm-storyboard/live-20>

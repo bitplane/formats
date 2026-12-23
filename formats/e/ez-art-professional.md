@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["eza"]
 mime_types: []
 platforms: ["Atari ST/STE"]
-developers: []
+developers: ["Richard Stockdale", "Floppyshop"]
 first_released: "1994"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["eza"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # EZ-Art Professional
@@ -38,7 +38,7 @@ Names other tools give it: `EZ-Art Professional bitmap`, `deark: eza`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
@@ -46,17 +46,9 @@ None recorded yet.
 |---|---|
 | deark | decodes the picture |
 | wuimg | decodes the picture |
-| RECOIL | decodes the picture: header EZ, packed 16 colours |
+| RECOIL | decodes the picture: only 200 lines high; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- EZ-Art Professional demo: <https://discmaster.textfiles.com/browse/21225/Floppyshop%20-%20DTP/Floppyshop%20-%20DTP.iso/_floppys.hop/_ezapro_.d>
-- [deark](https://entropymine.com/deark/)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
@@ -73,21 +65,15 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- EZ-Art Professional, Atari ST, sold by Floppyshop. A demo is on the "Floppyshop - DTP" CD, according to the ArchiveTeam wiki
 
 ## Related formats
 
-None recorded yet.
+- [EZ-Art](../e/ez-art.md): the program it came from
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Format details
-
-The image width is always 320 pixels, and is not stored in the file. The height is variable, and is stored at offset 2. The height is probably always between 200 and 640, based on the behavior of the demo. Most common is 200.
+Big-endian. From RECOIL: `EZ`, the height (2 bytes) and a palette of 16 colours. The pixels start at offset 44, in 4 bitplanes, packed line by line with PackBits.
 
 ## Open questions and notes
 
@@ -100,3 +86,4 @@ None recorded yet.
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 252
 - [dexvert: `src/format/image/eza.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/eza.js)
 - [recoil: `recoil.fu` line 12956](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L12956)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (EZ-Art Professional bitmap)

@@ -6,7 +6,7 @@ kinds: ["document, catalogue or container"]
 extensions: ["ldf"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["LuraTech"]
 first_released: "~1998"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,19 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "samples"]
 ---
 
 # LuraDocument Format
 
-LuraDocument Format appears to be a [TIFF](../t/tiff.md)-based container format for [LuraWave](../l/lurawave.md)-compressed images.
+A format for scanned pages by LuraTech. Each page is split into a black-and-white layer with the text, and a foreground and a background with the colours at lower detail. The layers are kept in a [TIFF](../t/tiff.md) file, and the colour ones are [LuraWave](../l/lurawave.md) pictures. The ArchiveTeam wiki says it is apparently not related to the "LuraDocument PDF Compressor" product.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins like any little-endian TIFF, with `49 49 2A 00`. The private tag 37637 names each layer: `bit`, `thm`, `for` or `bac`. The extension is `.ldf`, which many other programs use too.
+
+Names other tools give it: `LuraDocument Format bitmap`.
 
 ## Versions and variants
 
@@ -36,23 +38,16 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: own decoder with a specification checked against IrfanView's LDF.DLL; not independently checked |
-| XnView | needs a closed or Windows-only part |
-
-PNGCrushCS says its layout came from: vendor's own software (IrfanView's LDF.DLL, built on LuraTech's SDK).
+| IrfanView | has a plug-in, `LDF.DLL`, that reads and writes the format |
+| [PNGCrushCS](https://github.com/Hawkynt/PNGCrushCS/tree/main/Hawkynt.FileFormats.Images/Formats/LuraDocument) (C#) | has a reader and a writer, checked by its author against IrfanView's plug-in |
+| Konvertor | listed by the ArchiveTeam wiki |
+| XnView | in its format list, but needs a closed or Windows-only part |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-
 ## Documentation
 
-None found yet.
+- [PNGCrushCS: LuraDocument notes](https://github.com/Hawkynt/PNGCrushCS/blob/main/Hawkynt.FileFormats.Images/Formats/LuraDocument/SPEC.md): LuraTech never published the format. These notes were worked out by taking IrfanView's plug-in apart, and are the only description found.
 
 ## Samples
 
@@ -64,25 +59,25 @@ None recorded yet.
 
 ## Related formats
 
-- Compression: LuraWave (TIFF container, compression 34692)
+- [LuraWave](../l/lurawave.md): compresses the colour layers
+- [TIFF](../t/tiff.md): the container
 
 ## Technical specification
 
-Not written yet.
+All of this comes from the PNGCrushCS notes. Each page has a page directory followed by directories for its layers.
 
-What the ArchiveTeam wiki says:
+| Name | Holds | TIFF compression |
+|---|---|---|
+| `bit` | the page, with the black-and-white mask | 34690 (JBIG, scrambled) |
+| `thm` | small preview, optional | 34692 (LuraWave) |
+| `for` | foreground colours | 34692 |
+| `bac` | background colours | 34692 |
 
-### Disambiguation
-
-LuraDocument Format is apparently not related to the LuraDocument PDF Compressor product.
-
-### Format
-
-May use TIFF compression code 34692.
+For each pixel the mask chooses between foreground and background.
 
 ## Open questions and notes
 
-None recorded yet.
+- The author of the notes found no LuraDocument file made by any program other than IrfanView's plug-in.
 
 ## Sources
 
@@ -90,3 +85,5 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/LuraDocument_Format), CC0
 - <https://github.com/Hawkynt/PNGCrushCS/issues/935>
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 252
+- [PNGCrushCS: LuraDocument notes](https://github.com/Hawkynt/PNGCrushCS/blob/main/Hawkynt.FileFormats.Images/Formats/LuraDocument/SPEC.md)
+- [TrID definitions](https://mark0.net/soft-trid-deflist.html)

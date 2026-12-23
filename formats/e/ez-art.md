@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["ez4", "ez5", "col"]
 mime_types: []
 platforms: ["Atari ST"]
-developers: []
+developers: ["Richard Stockdale"]
 first_released: "1991"
 date_basis: "sourced"
 registry_ids:
@@ -15,39 +15,26 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+opened_by: "nothing found"
+status: researched
+needs: ["specification", "samples", "reverse engineering"]
 ---
 
 # EZ-Art
 
-EZ-Art (also written EZArt) is a paint program for Atari ST computers, developed by Richard Stockdale. It is a predecessor of [EZ-Art Professional](../e/ez-art-professional.md).
-
-Its file formats appear to be very "[raw](../r/raw-bitmap.md)".
+EZ-Art (also written EZArt) is a paint program for the Atari ST, by Richard Stockdale. It came before [EZ-Art Professional](../e/ez-art-professional.md). The ArchiveTeam wiki says that its files seem to be plain copies of the screen.
 
 ## How to recognise it
 
-Not recorded yet.
+Extensions `.ez4`, `.ez5` and `.col`. No signature is known.
 
 ## Versions and variants
 
-None recorded yet.
+Versions 1.50 and 1.70 of the program were found.
 
 ## What opens it
 
-| Program | What it does |
-|---|---|
-| wuimg (open source) | decodes the picture: lists .ez and .eza |
-
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- EZ-Art v1.50: <https://discmaster.textfiles.com/browse/15375/nf_archive_10.iso/MAGS/STELLAR/STELLA02.MSA/FREE_PD/EZART>
-- EZ-Art v1.70: [Floppyshop 2](https://archive.org/details/floppyshop-2) → Floppyshop - 2.zip → Floppyshop - 2.iso → art&graf.ix/art-0050/ez_art.1_7/... (or [at DiscMaster](https://discmaster.textfiles.com/browse/21219/Floppyshop%20-%202/Floppyshop%20-%202.iso/art%26graf.ix/art-0050/ez_art.1_7))
+No open reader for the full picture was found. wuimg and other programs read only the later [EZ-Art Professional](../e/ez-art-professional.md) format.
 
 ## Documentation
 
@@ -59,11 +46,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- EZ-Art 1.70, Atari ST: on [Floppyshop 2](https://archive.org/details/floppyshop-2), in `art&graf.ix/art-0050`; writes the format
 
 ## Related formats
 
-None recorded yet.
+- [EZ-Art Professional](../e/ez-art-professional.md): the later program, whose files are different
 
 ## Technical specification
 
@@ -71,10 +58,9 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+An earlier version of this page said that wuimg opens these files. Its source has only EZ-Art Professional.
 
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/EZ-Art>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/EZ-Art), CC0
-- `sources/p2/wuimg_FORMATS.txt` (survey file; public link needed)

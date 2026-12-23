@@ -16,36 +16,34 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # Faxable PCX
 
-No description yet.
+XnView lists `.fcx` as "Faxable PCX": a PCX picture meant for sending as a fax.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.fcx`. If the name is right, files begin like [PCX](../p/pcx.md) files.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow | only as a PCX file; extra data may be ignored |
-| ImageMagick | only as a PCX file; extra data may be ignored |
-| image-extras | only as a PCX file; extra data may be ignored |
 | XnView | named in its format list, depth unknown |
+| any PCX reader | should open it, if the files are normal PCX files; not checked |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -57,7 +55,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [PCX](../p/pcx.md)
 
 ## Technical specification
 
@@ -65,11 +63,9 @@ Not written yet.
 
 ## Open questions and notes
 
-- counted through PCX
-- no such file was opened
+This may not be a format of its own. No other source for it was found.
 
 ## Sources
 
 - Date: no source
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 151
-- ::
