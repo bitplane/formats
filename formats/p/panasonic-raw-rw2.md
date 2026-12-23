@@ -99,7 +99,7 @@ The Leica version of it contains a [MakerNote](https://fileformats.archiveteam.o
 
 ## Open questions and notes
 
-- raw-pillow-opener no longer counts: Pillow's own page says it needs a rawpy version that cannot be installed on supported Python versions
+- The Pillow plugin [raw-pillow-opener](https://pypi.org/project/raw-pillow-opener/) is tied to [rawpy 0.16.0](https://pypi.org/project/rawpy/0.16.0/) from 2020, which has ready-made builds only for Python 3.6 to 3.9
 - The Panasonic DMC-LC1, announced in 2004, is in LibRaw's camera list, but no source was found for which model wrote the first raw file.
 
 ## Sources

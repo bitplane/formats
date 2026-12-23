@@ -73,6 +73,7 @@ A TIFF. The first directory points to sub-directories, one of which holds the fu
 
 ## Open questions and notes
 
+- The Pillow plugin [raw-pillow-opener](https://pypi.org/project/raw-pillow-opener/) is tied to [rawpy 0.16.0](https://pypi.org/project/rawpy/0.16.0/) from 2020, which has ready-made builds only for Python 3.6 to 3.9
 - Whether the DCS 100 already wrote this layout was not found.
 
 ## Sources
