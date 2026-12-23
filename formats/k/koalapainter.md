@@ -58,7 +58,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- The old "C64 Graphics File Format Specs" page on codebase64.org is gone, and that address now leads to an unrelated site.
+- The old "C64 Graphics File Format Specs" page on codebase64.org is gone, and that address now leads to an unrelated site. There is an [archived copy](http://web.archive.org/web/2022/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03).
 
 ### More links
 

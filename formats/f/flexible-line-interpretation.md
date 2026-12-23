@@ -45,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [C64 Graphics Modes](http://www.studiostyle.sk/dmagic/gallery/gfxmodes.htm)
-- [Codebase 64: C64 graphics file formats](http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03)
+- [Codebase 64: C64 graphics file formats](http://web.archive.org/web/2022/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03), an archived copy. The site is gone, and its old address now leads to an unrelated one
 
 ## Samples
 
