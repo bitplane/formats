@@ -37,7 +37,7 @@ An IFF file of the type `TRIM`: it begins `FORM`, then 4 bytes of length, then `
 
 Either can have a mask. There is no version number in the file. The layout below is the one of Imagemaster 1.60.
 
-TRIM is in every version of Imagemaster R/t that was looked at: 1.00 (August 1993), 1.06, 1.50 and 1.60. It is not in the versions before R/t, up to 9.51 (April 1993). The code for it is the same from 1.06 on. In 1.00 the packing code is the same too, but the code that unpacks is written in another way, and was not compared.
+TRIM is in every version of Imagemaster R/t that was looked at: 1.00 (August 1993), 1.06, 1.50 and 1.60. It is not in the versions before R/t, up to 9.51 (April 1993). All four write the same files. The code that unpacks was rewritten after 1.00, and the new one has a fault, described below.
 
 ## What opens it
 
@@ -75,7 +75,9 @@ Worked out from the code of Imagemaster 1.60, and checked in three ways against 
 - Imagemaster itself was run in an Amiga emulator. It opened 31 pictures from the new writer and saved them again: colour and grey, with and without masks and notes, from 1×1 to 300×3. A 640×400 picture that it saved was read with every pixel right.
 - The maker's sample `Darwin.trm` was read with the same pixels as Imagemaster gives. Imagemaster saves it again byte for byte the same.
 
-It was not tried on a real Amiga.
+- The loading and saving code of R/t 1.00, 1.06, 1.50 and 1.60 was run in a 68000 emulator on about 2,300 more generated pictures. Every pixel was the same both ways, apart from the same two faults.
+
+The layout was also worked out a second time from the programs alone, and the two agree. It was not tried on a real Amiga.
 
 ### Chunks
 
@@ -168,7 +170,7 @@ This goes across the edges of the tiles, so a reader can unpack all the tiles fi
 | 1 to 127 | the next byte is repeated *c* times |
 | 128 to 255 | the next 256 - *c* bytes are copied |
 
-This is PackBits turned round, and without its extra 1.
+This is PackBits turned round, and without its extra 1. The pixels that are missing at the end of a short mask are 0.
 
 ### Example
 
@@ -180,21 +182,46 @@ A grey plane of 4×2 pixels, `0A 0B 0C 0D` over `0A 0B 0C 14`. The differences a
 
 ### Faults in the original program
 
-**One column is read wrong.** If the width is 1 more than a multiple of 16, the last tile in each row of tiles is 1 pixel wide. Imagemaster reads these wrong from their third row on. The files are right, its own too, so another reader gets the true pixels.
+**One column is read wrong.** If the width is 1 more than a multiple of 16, the last tile in each row of tiles is 1 pixel wide. Versions 1.06 to 1.60 read these wrong from their third row on. 1.00 reads them right. The files are right in every version, so another reader gets the true pixels.
 
-**Masks are written wrong.** The program spoils single pixels: those whose neighbours on both sides are different. Each group that is copied has one stray value too many, and the group after it is one value short, so the pixels between are moved by one. The stray value is the first in the group if the mask begins with it, and otherwise the second. To mend a mask:
+**Masks are written wrong.** Every version spoils single pixels: those whose neighbours on both sides are different. A group that is copied should be the values *v1*, *v2*, *v3* and so on up to *vn*. What the program writes is:
 
-1. Take the stray value out of every copied group.
-2. Put one more of its own first value at the start of the group that follows.
+| Group | What is in the file |
+|---|---|
+| the first group of the file | *y*, *v1*, *v2* ... *vn-1* |
+| any later group | *v1*, *x*, *v2* ... *vn-1* |
 
-A mask can be mended only if it has the fault. In a right file, a copied group never has two neighbours that are the same, and is never followed by another copied group unless it is 127 long. In a mask of only two values, a file with the fault nearly always breaks one of these rules.
+*x* and *y* are stray values from memory. *x* is the same in all the groups. If the file begins with a copied group, *x* is the first value of the mask.
 
-This was tried on 1,700 masks of ovals, polygons, lines and dots. About half were stored wrong, and all but 35 of those came back whole. A value is lost for good when 127 single pixels follow each other, or at the very end of the picture, so one pixel stays wrong in such a mask.
+To mend a mask, take *x* or *y* out of every copied group and put *vn* back at its end:
+
+- *vn* is the same as the first value of the group that follows. The exception is a full group of 127, where *vn* is lost.
+- If the mask ends in a copied group, its control byte is wrong: it is a copy of the one before. The group goes on to the end of the chunk. Its *vn*, the last pixel of the picture, is lost.
+- A lost value is never the same as the one before it, so in a mask of only two values it is known.
+
+A file with the fault can be told by its *x*, which must be the same in all later copied groups, and by its length, which must come out right. A few files fit both ways of reading. No other program is known to write these files, so the mended one is the better guess.
+
+This was tried on 3,200 masks written by the program's own code. Those with runs of 2 or more pixels were never spoiled. Of 1,200 more with only two values, 7 had a pixel or two wrong after mending. In soft shapes and noise the only wrong pixels were the lost ones: at most 1 for every 127 single pixels, and the last of the picture. Masks of up to 14 pixels are harder: about 1 in 12 stayed wrong somewhere.
+
+A new writer can begin its masks with a group of 1 pixel, `01`. Imagemaster reads that, but never writes it, so it shows that the file needs no mending.
+
+### Odd files
+
+What Imagemaster does, in 1.00 and 1.60:
+
+| File | Result |
+|---|---|
+| `BMHD` more than once | the last one before the pixels counts |
+| more than one picture | only the first is read |
+| `MSK9` before the pixels | it stops there, with no picture |
+| `RGBT` or `MONO` in a file of the type `ILBM` | opens |
+| unknown chunks | skipped |
 
 ## Open questions and notes
 
 - The only file found that was not made for the test is the maker's sample. It is grey and has no mask, so masks and colour were only tried with files made for the test.
-- Only version 1.60 was run.
+- The full program was only run in version 1.60. Of the others, only the loading and saving code was run.
+- The mask chunk of its 24-bit ILBM files is written by the same code, so it has the same fault. This was read in the code, not tried.
 - The program's code for loading also mentions the names `FORI` and `MSK5`. What they were for is not known.
 
 ## Sources

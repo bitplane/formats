@@ -70,11 +70,11 @@ Numbers are big-endian.
 | Byte | Size | Meaning |
 |---|---|---|
 | 0 | 4 | `IMFM` or `IMCF` |
-| 4 | 2 | planes: 8, or 0 for 4 planes |
+| 4 | 2 | planes: 8, or anything else for 4 planes |
 | 6 | 2 | number of frames |
 | 8 | | the frames |
 
-Imagemaster writes 0 for 4 planes, and reads any number up to 4 as 4. Its strips have from 6 to 4,000 frames.
+Imagemaster writes 0 for 4 planes. Its strips have from 6 to 4,000 frames. If the number of frames is 1, it ignores it, and reads as many as the strip that is open has.
 
 **The last frame comes first.** The first frame in the file is the one with the highest number in the strip, at its right end. To play the strip, begin at the end of the file.
 
