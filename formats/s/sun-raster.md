@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["sun", "ras", "rast", "rs", "sr", "scr", "im1", "im8", "im24", "im32"]
 mime_types: []
-platforms: []
+platforms: ["SunOS"]
 developers: ["Sun Microsystems"]
 first_released: "<=1989"
 date_basis: "sourced"
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["sunRaster"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # Sun Raster
@@ -32,11 +32,19 @@ Names other tools give it: `Sun Raster bitmap`, `image/x-sun-raster`, `piped sun
 
 ## Versions and variants
 
-As PRONOM lists them:
+The header has a type number:
 
-| Name | Version | PRONOM |
-|---|---|---|
-| Sun Raster Image | not given | [x-fmt/184](https://pronom.nationalarchives.gov.uk/x-fmt/184) |
+| Type | Meaning |
+|---|---|
+| 0 | old; the length field may be 0 |
+| 1 | standard; not packed |
+| 2 | packed |
+| 3 | colours in the order red, green, blue |
+| 4 | converted from TIFF |
+| 5 | converted from IFF |
+| FFFF | experimental |
+
+PRONOM has one entry, [x-fmt/184](https://pronom.nationalarchives.gov.uk/x-fmt/184).
 
 ## What opens it
 
@@ -44,7 +52,7 @@ As PRONOM lists them:
 |---|---|
 | Pillow | reads |
 | ImageMagick | reads and writes |
-| netpbm rasttopnm | decodes the picture |
+| netpbm rasttopnm | reads; `pnmtorast` writes |
 | ffmpeg | decodes the picture |
 | wuimg | decodes the picture |
 | GIMP | separate converter |
@@ -64,11 +72,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm):  pnmtorast, rasttopnm
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick) (format named "RAS" or "SUN")
 - [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer)
-- [FFmpeg](https://fileformats.archiveteam.org/wiki/FFmpeg)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 - [abydos](http://snisurset.net/code/abydos/)
 
 ## Documentation
@@ -94,11 +98,13 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Sun icon](../s/sun-icon.md)
 
 ## Technical specification
 
-Not written yet.
+High byte first. The header has eight 32-bit numbers: signature, width, height, bits per pixel, length of the data, type, kind of palette and length of the palette. Pixels have 1, 8, 24 or 32 bits. Lines are filled up to a multiple of 16 bits. 24-bit colours are stored blue first, except in type 3. The palette has all reds, then all greens, then all blues.
+
+In packed files, a byte of 80 (hex) starts a run: the next byte is the count and the one after it the value.
 
 What the ArchiveTeam wiki says:
 
@@ -119,3 +125,4 @@ None recorded yet.
 - [dexvert: `src/format/image/sunRaster.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/sunRaster.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 432
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 742
+- <https://www.fileformat.info/format/sunraster/egff.htm>

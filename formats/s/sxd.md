@@ -6,9 +6,9 @@ kinds: ["vector"]
 extensions: ["sxd", "std"]
 mime_types: ["application/vnd.sun.xml.draw", "application/vnd.sun.xml.draw.template"]
 platforms: []
-developers: []
-first_released: "~2001"
-date_basis: "unsourced estimate"
+developers: ["Sun Microsystems"]
+first_released: "<=2002"
+date_basis: "sourced limit: OpenOffice.org 1.0"
 registry_ids:
   just_solve: "SXD"
   pronom: ["fmt/127"]
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["specification", "samples"]
 ---
 
 # SXD
@@ -26,15 +26,16 @@ SXD (OpenOffice Draw, StarOffice Draw) is a vector graphics format associated wi
 
 ## How to recognise it
 
-Not recorded yet.
+A ZIP file. Its first entry is `mimetype`, with the text `application/vnd.sun.xml.draw`.
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Extension | What it holds |
+|---|---|
+| `.sxd` | a drawing |
+| `.std` | a template |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| OpenOffice Draw | 1.0 | [fmt/127](https://pronom.nationalarchives.gov.uk/fmt/127) |
+PRONOM has one entry, version 1.0: [fmt/127](https://pronom.nationalarchives.gov.uk/fmt/127).
 
 ## What opens it
 
@@ -48,12 +49,11 @@ This comes from an independent secondary source. No files have been opened to te
 
 Not all of these have been checked against the table above.
 
-- [LibreOffice](https://www.libreoffice.org/)
 - [Scribus](../s/scribus.md)
 
 ## Documentation
 
-None found yet.
+- [OpenOffice.org XML](https://en.wikipedia.org/wiki/OpenOffice.org_XML)
 
 ## Samples
 
@@ -69,7 +69,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+XML files in a ZIP file. `META-INF/manifest.xml` lists the others.
 
 What the ArchiveTeam wiki says:
 
@@ -83,5 +83,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: <https://en.wikipedia.org/wiki/OpenOffice.org>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/SXD), CC0
+- <https://en.wikipedia.org/wiki/OpenOffice.org_XML>
+- <https://pronom.nationalarchives.gov.uk/fmt/127>

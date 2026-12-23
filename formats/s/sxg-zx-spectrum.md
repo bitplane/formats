@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["sxg"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # SXG (ZX Spectrum)
@@ -32,25 +32,19 @@ Names other tools give it: `Speccy eXtended Graphics bitmap`.
 
 ## Versions and variants
 
-None recorded yet.
+The header gives the kind: 16 colours or 256 colours.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: header SXG, 16 or 256 colours of any size |
+| RECOIL | reads both kinds in any size; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-None found yet.
+None found. The layout comes from RECOIL.
 
 ## Samples
 
@@ -63,18 +57,19 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [ZX Spectrum screen](../s/scr-zx-spectrum.md)
 
 ## Technical specification
 
-Not written yet.
+Low byte first. The kind is at 7, the width at 8 and the height at 10. The distance to the palette is at 12 and the distance to the pixels at 14; both count from just after the number. Each colour has 16 bits, five for red, green and blue. If the top bit is clear, the values go from 0 to 24. The pixels are not packed. From [RECOIL's `recoil.fu`, line 7297](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L7297).
 
 ## Open questions and notes
 
-None recorded yet.
+- PRONOM says the format was mostly used in early ZX Spectrum games. RECOIL treats it as a format of the much later ZX Evolution.
 
 ## Sources
 
 - Date: [recoil: `www/news.xml`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/www/news.xml) (RECOIL 4.2.0, 2018-02-20)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/SXG_(ZX_Spectrum)), CC0
 - [recoil: `recoil.fu` line 7297](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L7297)
+- <https://pronom.nationalarchives.gov.uk/fmt/1583>

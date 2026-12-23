@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["symbianMachineReadableeGraphic"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "samples", "original software"]
 ---
 
 # Symbian MIF icons
 
-No description yet.
+A file with many icons for Symbian S60 phones. Themes and programs use it.
 
 ## How to recognise it
 
-Not recorded yet.
+Files start with `B##4` (`42 23 23 34`).
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
@@ -44,27 +44,27 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Notes: the wrapper is described in miftool's notes: a "B##4" table of addresses and "C##4" entries holding SVGB drawings
+- [miftool](https://github.com/bodqhrohro/miftool): notes on the layout, worked out from one file
 
 ## Samples
 
-- miftool's notes name a public theme file to take one from
+The miftool notes name a theme that has such a file.
 
 ## Original software
 
-None recorded yet.
+`mifconv.exe`, from a development kit for the phones, made the files, say the miftool notes. No copy was found.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+The file starts with a table of places. Each entry it points to starts with `C##4`, gives its length and holds one icon. The icons are SVGB files, a compact form of SVG.
 
 ## Open questions and notes
 
-- easy: cut out the C##4 entries and pass each to the open SVGB decoder. miftool itself is notes only so far, no code
+- miftool has only notes, no program. A reader could take out each entry and pass it to svgb2svg.
 
 ## Sources
 

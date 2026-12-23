@@ -6,7 +6,7 @@ kinds: ["vector"]
 extensions: ["sf1"]
 mime_types: []
 platforms: ["Windows 3.x"]
-developers: []
+developers: ["Advanced Technology Group"]
 first_released: "~1992"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,21 +16,24 @@ registry_ids:
   loc: []
   dexvert: ["superFlowDiagram"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # SuperFlow diagram
 
-No description yet.
+A flowchart from SuperFlow, a drawing program for Windows 3.x.
 
 ## How to recognise it
 
-Not recorded yet.
+Files start with `Page Definition`, five zero bytes and `V1.00`. From TrID.
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | What it holds | Start of the file |
+|---|---|---|
+| `.sf1` | a flowchart | `Page Definition` |
+| `.stp` | a template | `Object Definition` |
 
 ## What opens it
 
@@ -38,7 +41,7 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
@@ -46,19 +49,17 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+SuperFlow by Advanced Technology Group. No copy was found.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
 Not written yet.
 
 ## Open questions and notes
-
-- begins with the text "Page Definition" and a version
 
 ## Sources
 

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["sgx"]
 mime_types: []
-platforms: ["Amstrad CPC"]
+platforms: ["Amstrad CPC", "MSX"]
 developers: []
 first_released: "~2006"
 date_basis: "sourced"
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["symbOSGraphic"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # SymbOS graphic
@@ -26,25 +26,24 @@ SymbOS graphic is a raster image file format associated with SymbOS operating sy
 
 ## How to recognise it
 
-Not recorded yet.
+No signature. The first byte is the width of the first part in bytes, from 1 to 63, or 64 for a part with a longer header.
 
 ## Versions and variants
 
-None recorded yet.
+| Start of a part | Colours | Header |
+|---|---|---|
+| 1 to 63 | 4 | 3 bytes |
+| 64 | 16 | 8 bytes |
+
+From RECOIL.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: picture built from chunks laid side by side |
+| RECOIL | reads parts with 4 colours, and 16-colour parts with the longer header; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
@@ -60,11 +59,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+A picture is made of parts that lie side by side. A small part has its width in bytes, its width in pixels and its height, one byte each. The longer header has 16-bit numbers, low byte first. A byte of 255 starts a new row of parts, and a byte of 0 ends the file. There is no palette. From [RECOIL's `recoil.fu`, line 6287](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L6287).
 
 ## Open questions and notes
 

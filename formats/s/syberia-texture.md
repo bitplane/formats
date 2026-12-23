@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["syj"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Microïds"]
 first_released: "2002"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["syberiaTexture"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Syberia Texture
@@ -32,7 +32,7 @@ Names other tools give it: `deark: syberia_syj`, `Syberia Texture :syj:`.
 
 ## Versions and variants
 
-None recorded yet.
+Only one version is known.
 
 ## What opens it
 
@@ -42,13 +42,6 @@ None recorded yet.
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
@@ -67,7 +60,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [JPEG](../j/jpeg.md): the same data with the first ten bytes missing
 
 ## Technical specification
 

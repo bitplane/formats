@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # STOS packed screen
@@ -32,19 +32,19 @@ A raw packed screen file starts with bytes `06 07 19 63`. Following that is `00 
 
 ## Versions and variants
 
-None recorded yet.
+The table under "Formats" below lists the kinds. They differ in the number of bit planes and colours.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture |
+| deark | reads both `.mbk` files and plain packed screens |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- [Atari Forum Wiki: STOS.MBK](https://temlib.org/AtariForumWiki/index.php/STOS.MBK), section named "Banktype $81, data, magic $06071963, packed screen"
+- [STOS Memory Bank file format](https://www.atari-wiki.com/index.php?title=STOS_Memory_Bank_file_format): the file that holds several banks
 
 ## Samples
 
@@ -61,7 +61,9 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [STOS memory bank](../s/stos-memory-bank.md): the container
+- [AMOS Picture Bank](../a/amos-picture-bank.md): nearly the same layout, on the Amiga
+- [Picture Packer](../p/picture-packer.md): uses the same packing
 
 ## Technical specification
 

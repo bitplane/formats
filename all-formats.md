@@ -108,7 +108,6 @@
 | ~1984 | [SCODL](formats/s/scodl.md) | scodl scd | vector | closed program only |
 | 1984 | [SHP (Loadstar)](formats/s/shp-loadstar.md) | shp | raster | open tool |
 | 1984 | [Sinclair QL screen](formats/s/sinclair-ql-screen.md) |  | raster | open tool |
-| ~1984 | [Sun icon](formats/s/sun-icon.md) | ico icon pr cursor | icon or cursor | library |
 | 1984 | [TGA](formats/t/tga.md) | tga icb vda vst | raster | library |
 | ~1984 | [The Newsroom](formats/t/the-newsroom.md) | nsr | raster | PNGCrushCS only |
 | 1984 | [The Print Shop](formats/t/the-print-shop.md) | nam dat pnm pog | raster | open tool |
@@ -159,6 +158,7 @@
 | 1985 | [RAMbrandt](formats/r/rambrandt.md) | rm0 rm1 rm2 rm3 rm4 | raster | open tool |
 | ~1985 | [StartupScreen](formats/s/startupscreen.md) | scrn | raster | nothing found |
 | 1985 | [Storyboard PIC/CAP](formats/s/storyboard-pic-cap.md) | pic cap | document, catalogue or container | open tool |
+| <=1985 | [Sun icon](formats/s/sun-icon.md) | ico icon pr cursor | icon or cursor | library |
 | ~1985 | [Tajima DST embroidery](formats/t/tajima-dst-embroidery.md) | dst | vector | open tool |
 | ~1985 | [Vectorworks and MiniCAD drawing](formats/v/vectorworks-and-minicad-drawing.md) | vwx mcd sta | vector | nothing found |
 | <=1985 | [Vidcom 64](formats/v/vidcom-64.md) | vid | raster | open tool |
@@ -566,6 +566,7 @@
 | ?1990 | [Standard Graphics 3 (Atari)](formats/s/standard-graphics-3.md) | sg3 | raster | open tool |
 | ~1990 | [Standard Product Format ASRP / USRP](formats/s/standard-product-format-asrp-usrp.md) | gen img thf | scientific or geospatial | open tool |
 | ?1990 | [Super IRG](formats/s/super-irg.md) | irg ir2 | raster | open tool |
+| <=1990 | [Synthetic Arts](formats/s/synthetic-arts.md) | srt | vector | open tool |
 | ?1990 | [TG4 (Image Machines)](formats/t/tg4-image-machines.md) | tg4 | raster | closed program only |
 | 1990 | [Tgif](formats/t/tgif.md) | obj | vector | open tool |
 | ~1990 | [TI calculator picture](formats/t/ti-calculator-picture.md) | 73i 82i 83i 85i 86i 89i 92i 8xi 8ci 8ca 9xi v2i | raster | open tool |
@@ -662,7 +663,6 @@
 | ~1991 | [SmartFax](formats/s/smartfax.md) | 001 | fax or scanned page | PNGCrushCS only |
 | 1991 | [Sprite Master](formats/s/sprite-master.md) | spr ary | game graphics, sprite or bitmap font | nothing found |
 | ~1991 | [Stanford Graphics](formats/s/stanford-graphics.md) | sg1 sgx shw dat sty | vector | nothing found |
-| 1991 | [Synthetic Arts](formats/s/synthetic-arts.md) | srt | vector | open tool |
 | ~1991 | [Synu](formats/s/synu.md) | synu syn | raster | open tool |
 | <=1991 | [Title-Maker](formats/t/title-maker.md) |  | raster | open tool |
 | 1991 | [Tobias Richter Fullscreen Slideshow](formats/t/tobias-richter-fullscreen-slideshow.md) | pci | raster | open tool |
@@ -1168,6 +1168,7 @@
 | 1997 | [Sith engine texture MAT / BM](formats/s/sith-engine-texture-mat-bm.md) | mat bm | texture | open tool |
 | ~1997 | [SmoothMove Pan Viewer](formats/s/smoothmove-pan-viewer.md) | pan | raster | closed program only |
 | 1997 | [SPIFF](formats/s/spiff.md) | jpg jpeg spf | raster | nothing found |
+| <=1997 | [SuperJPG thumbnail cache](formats/s/superjpg-thumbnail-cache.md) | tnc | raster | nothing found |
 | ~1997 | [TealPaint](formats/t/tealpaint.md) | pdb | raster | open tool |
 | ~1997 | [Vue d'Esprit VOB](formats/v/vue-d-esprit-vob.md) | vob mat | raster | closed program only |
 | ~1997 | [Webshots picture](formats/w/webshots-picture.md) | wbz wb1 wbd wbc wbp | raster | open tool |
@@ -1245,7 +1246,6 @@
 | <=1998 | [Sony Mavica 411](formats/s/sony-mavica-411.md) | 411 | raster | library |
 | ~1998 | [Starlight Xpress SX raw](formats/s/starlight-xpress-sx-raw.md) |  | scientific or geospatial | closed program only |
 | 1998 | [STiNG](formats/s/sting.md) | stn | raster | nothing found |
-| ~1998 | [SuperJPG thumbnail cache](formats/s/superjpg-thumbnail-cache.md) | tnc | raster | nothing found |
 | ~1998 | [Terragen terrain](formats/t/terragen-terrain.md) | ter | scientific or geospatial | open tool |
 | <=1998 | [TIFF-FX](formats/t/tiff-fx.md) | tif tiff tfx | fax or scanned page | library |
 | <=1998 | [Tilez texture](formats/t/tilez-texture.md) | til | texture | PNGCrushCS only |
@@ -1393,7 +1393,6 @@
 | 2001 | [Sega GVR / PVR (Dreamcast to GameCube)](formats/s/sega-gvr-pvr.md) | gvr | texture | open tool |
 | 2001 | [Serious Engine texture file](formats/s/serious-engine-texture-file.md) | tex tbn | texture | open tool |
 | 2001 | [Stronghold GM1](formats/s/stronghold-gm1.md) | gm1 | game graphics, sprite or bitmap font | open tool |
-| ~2001 | [SXD](formats/s/sxd.md) | sxd std | vector | open tool |
 | 2001 | [TGX Graphics](formats/t/tgx-graphics.md) | tgx | raster | open tool |
 | 2001 | [TIFF/EP](formats/t/tiff-ep.md) | tiff tif | camera raw | library |
 | ~2001 | [VTP Binary Terrain](formats/v/vtp-binary-terrain.md) | bt | scientific or geospatial | open tool |
@@ -1418,6 +1417,7 @@
 | ~2002 | [Siemens Mobile BMX](formats/s/siemens-mobile-bmx.md) | bmx | raster | closed program only |
 | 2002 | [Sigma X3F (Foveon)](formats/s/sigma-x3f.md) | x3f | camera raw | library |
 | ~2002 | [Spot DIMAP](formats/s/spot-dimap.md) | dim xml | scientific or geospatial | open tool |
+| <=2002 | [SXD](formats/s/sxd.md) | sxd std | vector | open tool |
 | 2002 | [Syberia Texture](formats/s/syberia-texture.md) | syj | texture | open tool |
 | ~2002 | [Toon Boom Studio](formats/t/toon-boom-studio.md) | tbd | vector | AI-written decoder only |
 | ~2002 | [Wiz Solitaire](formats/w/wiz-solitaire.md) | deck | raster | open tool |
@@ -1510,7 +1510,7 @@
 | ~2005 | [PNG Plus](formats/p/png-plus.md) | png | raster | nothing found |
 | 2005 | [Sony SR2](formats/s/sony-sr2.md) | sr2 | camera raw | library |
 | ~2005 | [SRF (Garmin vehicle)](formats/s/srf-garmin-vehicle.md) | srf | raster | library |
-| 2005 | [StuffIt Image Format](formats/s/stuffit-image-format.md) |  | document, catalogue or container | nothing found |
+| 2005 | [StuffIt Image Format](formats/s/stuffit-image-format.md) | sif | document, catalogue or container | nothing found |
 | ~2005 | [Symbian MIF icons](formats/s/symbian-mif-icons.md) | mif | icon or cursor | nothing found |
 | ?2005 | [Texture Maker0](formats/t/texture-maker0.md) | tx0 | texture | open tool |
 | ~2005 | [Zeiss XRM / TXRM](formats/z/zeiss-xrm-txrm.md) | txm txrm | scientific or geospatial | open tool |
@@ -1601,7 +1601,6 @@
 | 2010 | [Samsung SRW](formats/s/samsung-srw.md) | srw | camera raw | library |
 | 2010 | [Sketch](formats/s/sketch.md) | sketch | vector | open tool |
 | <=2010 | [SpritePad](formats/s/spritepad.md) | spd | game graphics, sprite or bitmap font | open tool |
-| ?2010 | [Sxz](formats/s/sxz.md) |  | raster | open tool |
 | ~2010 | [Unirast](formats/u/unirast.md) |  | raster | open tool |
 | 2010 | [WebP](formats/w/webp.md) | webp | raster | library |
 | ~2010 | [ZXpaintyONE](formats/z/zxpaintyone.md) | zp1 | raster | open tool |
@@ -1655,6 +1654,7 @@
 | ~2014 | [Meta Raster Format (NASA MRF)](formats/m/meta-raster-format.md) | mrf | scientific or geospatial | open tool |
 | ~2014 | [Olympus OIR](formats/o/olympus-oir.md) | oir | scientific or geospatial | open tool |
 | ~2014 | [Sentinel-1 SAFE](formats/s/sentinel-1-safe.md) | safe | scientific or geospatial | open tool |
+| 2014 | [Sxz](formats/s/sxz.md) |  | raster | open tool |
 | 2014 | [XNG](formats/x/xng.md) | xng | raster | open tool |
 | ~2014 | [Zoomify ZIF](formats/z/zoomify-zif.md) | zif | scientific or geospatial | library |
 | 2015 | [Affinity Photo](formats/a/affinity-photo.md) | afphoto aftemplate af | raster | open tool |
@@ -2185,6 +2185,7 @@
 - STK: see [MetaMorph Stack](formats/m/metamorph-stack.md)
 - SVS: see [Aperio SVS](formats/a/aperio-svs.md)
 - SXS: see [Atari 8-bit 16x16 font (SXS)](formats/a/atari-8-bit-16x16-font.md)
+- Shockwave Flash: see [SWF](formats/s/swf.md)
 - SlideBook SLD: see [3i SlideBook](formats/0-9/3i-slidebook.md)
 - Stardent AVS X: see [AVS X image](formats/a/avs-x-image.md)
 - SvPic: see [LdPic](formats/l/ldpic.md)

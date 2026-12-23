@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["structuredFax"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: ["date"]
 ---
 
 # Structured Fax File
@@ -32,14 +32,14 @@ Names other tools give it: `structured fax file`, `Structured Fax Format bitmap`
 
 ## Versions and variants
 
-None recorded yet.
+The header has a version number, which is always 1.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| sfftobmp (open source) | decodes the picture: writes BMP, PBM, JPEG and TIFF |
-| XnView | needs a closed or Windows-only part |
+| sfftobmp | turns a whole fax into BMP, PBM, JPEG or TIFF files; no writing of SFF |
+| XnView | reads on Windows, with a plugin |
 | nconvertWine (run by dexvert, wine) | another old program |
 | irfanView (run by dexvert, win7) | another old program |
 
@@ -50,14 +50,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [SFF Tools](http://sfftools.sourceforge.net/)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [IrfanView](http://www.irfanview.com/) (with SFF PlugIn)
 
 ## Documentation
 
 - [Structured Fax File Format Description](http://delphi.pjh2.de/articles/graphic/sff_format.php)
-
-- Notes: defined by the CAPI interface standard
 
 ### More links
 
@@ -74,11 +70,13 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [CCITT Group 3](../c/ccitt-group-3.md): the packing inside
 
 ## Technical specification
 
-Not written yet.
+Low byte first. The document header has 20 bytes: the signature, the version, the number of pages, and where the first page, the last page and the document end. Each page starts with a byte of 254 and gives its resolution, its width in pixels and its number of lines. The usual width is 1728.
+
+A line starts with a byte. Values from 1 to 216 give the number of bytes in the line. Zero means that a 16-bit length follows. Values from 217 to 253 stand for 1 to 37 empty lines. The pixels are packed with modified Huffman codes, lowest bit first.
 
 ## Open questions and notes
 
@@ -92,3 +90,4 @@ None recorded yet.
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 430
 - [dexvert: `src/format/image/structuredFax.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/structuredFax.js)
 - <https://sources.debian.org/src/sfftobmp/3.1.3-5/doc/readme>
+- <http://delphi.pjh2.de/articles/graphic/sff_format.php>

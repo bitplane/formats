@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["synu", "syn"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["San Diego Supercomputer Center"]
 first_released: "~1991"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["synu"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: ["date", "specification"]
 ---
 
 # Synu
@@ -28,9 +28,11 @@ Synu format (or Synu object file, or Synthetic Universe Image) is a file format 
 
 Names other tools give it: `Synu bitmap`, `Synthetic Universe :synu:`.
 
+TrID's two sample files start with `image` and a space.
+
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
@@ -47,7 +49,6 @@ Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
 - [SDSC Image Tools](ftp://ftp.sdsc.edu/pub/sdsc/graphics/imtools/)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) (untested)
 
 ## Documentation
 
@@ -65,7 +66,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
@@ -79,5 +80,6 @@ None recorded yet.
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Synu), CC0
-- `sources/p3/misc/imtools.html` (survey file; public link needed) (mirrors.nic.funet.fi)
+- [SDSC Image Tools 2.0, release notes](https://mirrors.nic.funet.fi/pub/graphics/packages/imtools/sun4/release2.0.doc)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 435
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html)

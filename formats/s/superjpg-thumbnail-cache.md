@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["tnc"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "~1998"
-date_basis: "unsourced estimate"
+platforms: ["Windows"]
+developers: ["Midnight Blue Software"]
+first_released: "<=1997"
+date_basis: "estimate, with a sourced limit of <=1997"
 registry_ids:
   just_solve: "SuperJPG thumbnail cache"
   pronom: []
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "reverse engineering"]
 ---
 
 # SuperJPG thumbnail cache
@@ -32,7 +32,7 @@ Some or all files begin with `cf 07`.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
@@ -51,12 +51,11 @@ No open reader for the full picture was found.
 
 ## Original software
 
-- SuperJPG (1997); Windows; shareware
-- Where: SuperJPG (1997) on archive.org
+- SuperJPG for Windows, shareware: a 1997 copy is [on archive.org](https://archive.org/details/MB_SuperJPG)
 
 ## Related formats
 
-None recorded yet.
+- [JPEG](../j/jpeg.md): the small pictures inside
 
 ## Technical specification
 
@@ -64,10 +63,11 @@ Not written yet.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #1078 (Thumbnail cache databases (Thumbs.db, thumbcache_*.db, iThmb, ThumbsPlus, ZoomBrowser, Pho)
+- TrID expects `07 00 00 00 00` from the second byte on.
 
 ## Sources
 
-- Date: no source
+- Date: [a copy of the program from 1997](https://archive.org/details/MB_SuperJPG) on archive.org
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/SuperJPG_thumbnail_cache), CC0
 - <https://archive.org/details/MB_SuperJPG>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html)

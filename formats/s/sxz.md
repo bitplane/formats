@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: []
 developers: []
-first_released: "?2010"
-date_basis: "unsourced estimate"
+first_released: "2014"
+date_basis: "sourced: first published on GitHub"
 registry_ids:
   just_solve: "Sxz"
   pronom: []
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["specification"]
 ---
 
 # Sxz
@@ -30,13 +30,13 @@ A Sxz files start with bytes `53 58 5A`, or "`Sxz`" in [ASCII](https://fileforma
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| DarkLilac/Sxz | decodes the picture |
+| DarkLilac/Sxz | the original; reads and writes in C#, and reads in JavaScript |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -48,19 +48,19 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- The `Polyfill` folder of [the project](https://github.com/DarkLilac/Sxz) has demo pages with pictures
 
 ## Original software
 
-None recorded yet.
+- [Sxz Reference Implementation](https://github.com/DarkLilac/Sxz), free software
 
 ## Related formats
 
-None recorded yet.
+[PNG](../p/png.md) was the model, says its author.
 
 ## Technical specification
 
-Not written yet.
+A picture has one or more frames, and each frame has one or more chunks. Pixels are numbers that point into a palette, and a picture can have several palettes. The format has no packing of its own; it relies on something like gzip. The exact layout is not written down apart from the source code.
 
 ## Open questions and notes
 
@@ -68,6 +68,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: <https://github.com/DarkLilac/Sxz>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Sxz), CC0
 - <https://github.com/DarkLilac/Sxz>
+- <https://raw.githubusercontent.com/DarkLilac/Sxz/master/README.md>

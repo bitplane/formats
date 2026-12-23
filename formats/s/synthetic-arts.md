@@ -6,9 +6,9 @@ kinds: ["vector"]
 extensions: ["srt"]
 mime_types: []
 platforms: ["Atari ST/STE"]
-developers: []
-first_released: "1991"
-date_basis: "sourced"
+developers: ["Metal Ages"]
+first_released: "<=1990"
+date_basis: "sourced limit: work on version 2 began in 1990"
 registry_ids:
   just_solve: "Synthetic Arts"
   pronom: []
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["srt"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Synthetic Arts
@@ -48,23 +48,25 @@ Note: This description is only relavant to Synthetic Arts version 1 as later ver
       formats.
 ```
 
+They have `JHSy` at 32000.
+
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed |
+|---|---|---|
+| 1 | 1990 or earlier | `.srt` files |
+| 2.0 | 1991 | 16 colours in low resolution, with formats that already existed |
+| 3.0 | May 1993 | runs on the Falcon and TT |
+
+From the author's page and the Atari Forum Wiki.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: medium screen with trailer JHSy |
+| RECOIL | reads; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
@@ -80,15 +82,15 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Synthetic Arts 3.0](https://cyber.savina.net/synthy/synthy.htm): the author's page. This later version works with other formats.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+An Atari ST screen in medium resolution, 640x200 pixels in four colours, not packed. The palette comes after the picture, at 32006. From [RECOIL's `recoil.fu`, line 12878](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L12878).
 
 ## Open questions and notes
 
@@ -96,6 +98,8 @@ None recorded yet.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/Synthetic_Arts>
+- Date: <https://cyber.savina.net/synthy/synthy.htm>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Synthetic_Arts), CC0
 - [recoil: `recoil.fu` line 12878](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L12878)
+- <https://cyber.savina.net/synthy/synthy.htm>
+- <https://temlib.org/AtariForumWiki/index.php/Synthetic_Arts_file_format>

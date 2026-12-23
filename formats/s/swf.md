@@ -1,12 +1,12 @@
 ---
 id: swf
 name: "SWF"
-also_known_as: []
+also_known_as: ["Shockwave Flash"]
 kinds: ["vector"]
 extensions: ["swf"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["FutureWave Software", "Macromedia", "Adobe"]
 first_released: "1996"
 date_basis: "sourced"
 registry_ids:
@@ -16,33 +16,47 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # SWF
 
-No description yet.
+The file format of Flash: drawings, animations, sound and small programs for the web. FutureWave made it for FutureSplash Animator, which became Macromedia Flash and later Adobe Flash.
 
 ## How to recognise it
 
-Not recorded yet.
+| Start | Meaning |
+|---|---|
+| `FWS` | not packed |
+| `CWS` | packed with zlib; from version 6 |
+| `ZWS` | packed with LZMA; from version 13 |
+
+The next byte is the version.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed |
+|---|---|---|
+| 1 | 1996 | first version |
+| 3 | 1998 | sound |
+| 6 | 2002 | video; zlib packing |
+| 13 | 2011 | LZMA packing |
+| 43 | 2018 | last version listed |
+
+Up to version 10 the number is the same as that of the Flash Player. From Wikipedia and the specification.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Ruffle, Gnash | decodes the picture |
+| Ruffle, Gnash | plays the files; Ruffle is still being worked on |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/SWF>
+- [SWF File Format Specification, version 19](https://open-flash.github.io/mirrors/swf-spec-19.pdf) by Adobe, a copy kept by the Open Flash project
 
 ## Samples
 
@@ -54,11 +68,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [JPEG](../j/jpeg.md): pictures of this kind can be stored inside
 
 ## Technical specification
 
-Not written yet.
+Low byte first. After the signature and the version comes the length of the unpacked file. The size of the picture, the speed and the number of frames follow. The size is measured in twentieths of a pixel. The rest is a list of tags, each with a number, a length and its data. Tags define shapes, pictures and sounds, and place them on the frames.
 
 ## Open questions and notes
 
@@ -68,3 +82,4 @@ None recorded yet.
 
 - Date: <https://en.wikipedia.org/wiki/SWF>
 - <https://github.com/ruffle-rs/ruffle>
+- [SWF File Format Specification, version 19](https://open-flash.github.io/mirrors/swf-spec-19.pdf)

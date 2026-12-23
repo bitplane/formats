@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["iff", "suniff", "taac", "vff"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Sun Microsystems"]
 first_released: "~1987"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["sunTAACBitmap"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "specification"]
 ---
 
 # Sun TAAC image
@@ -34,7 +34,7 @@ Names other tools give it: `Sun TAAC bitmap`, `Sun TAAC Image :taac:`.
 
 ## Versions and variants
 
-None recorded yet.
+Scans from GE micro-CT machines use the same signature and the same kind of header, for grey slices and volumes. See [DESR VFF](../d/desr-vff.md).
 
 ## What opens it
 
@@ -50,13 +50,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 - [SDSC Image Tools](ftp://ftp.sdsc.edu/pub/sdsc/graphics/imtools/)
 - [Xloadimage](http://web.mit.edu/Graphics/src/xloadimage/)
 
 ## Documentation
 
-None found yet.
+- [Release notes of the SDSC Image Tools](https://mirrors.nic.funet.fi/pub/graphics/packages/imtools/sun4/release2.0.doc), which say that these files are not Amiga IFF pictures
 
 ## Samples
 
@@ -68,7 +67,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [DESR VFF](../d/desr-vff.md): probably the same format
 
 ## Technical specification
 
@@ -92,5 +91,5 @@ None recorded yet.
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Sun_TAAC_image), CC0
-- `sources/p3/misc/imtools.html` (survey file; public link needed) (mirrors.nic.funet.fi)
+- [SDSC Image Tools 2.0, release notes](https://mirrors.nic.funet.fi/pub/graphics/packages/imtools/sun4/release2.0.doc)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 433

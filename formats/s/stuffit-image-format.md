@@ -3,10 +3,10 @@ id: stuffit-image-format
 name: "StuffIt Image Format"
 also_known_as: []
 kinds: ["document, catalogue or container"]
-extensions: []
+extensions: ["sif"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Allume Systems"]
 first_released: "2005"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["specification", "samples", "reverse engineering"]
 ---
 
 # StuffIt Image Format
@@ -32,7 +32,7 @@ Not recorded yet.
 
 ## Versions and variants
 
-None recorded yet.
+Two forms were announced in January 2005: a way of packing [JPEG](../j/jpeg.md) pictures inside a StuffIt X file, and a separate file with the extension `.sif`.
 
 ## What opens it
 
@@ -53,11 +53,11 @@ None recorded yet.
 ## Original software
 
 - StuffIt Deluxe 9 (2004); macOS; full program
-- Where: StuffIt Deluxe 9, 11 and 2009 on archive.org
+- StuffIt Deluxe 9, 11 and 2009 are [on archive.org](https://archive.org/details/stuffit-deluxe-9)
 
 ## Related formats
 
-None recorded yet.
+- [JPEG](../j/jpeg.md): what it packs
 
 ## Technical specification
 
@@ -65,10 +65,12 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- The details were kept secret, says Wikipedia. The method undoes the last step of JPEG and packs the numbers in a better way.
 
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/StuffIt_Image_Format>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/StuffIt_Image_Format), CC0
 - <https://archive.org/details/stuffit-deluxe-9>
+- <https://web.archive.org/web/20050326092402/http://www.allume.com/company/pressroom/releases/allume/021605stuffit9.html>
+- <https://en.wikipedia.org/wiki/StuffIt>
