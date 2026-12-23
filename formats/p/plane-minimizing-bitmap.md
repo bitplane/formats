@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["planeMinimizingBitmap"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["versions", "specification", "samples", "original software", "reverse engineering"]
 ---
@@ -34,7 +34,11 @@ The maker said in 1991 that the format could still change without notice. No ver
 
 ## What opens it
 
-No open reader for the full picture was found.
+No open reader was found.
+
+| Program | What it does |
+|---|---|
+| Imagemaster, Image Professional (closed, Amiga) | load and save, with a module by the maker |
 
 ## Documentation
 
@@ -46,10 +50,8 @@ No open reader for the full picture was found.
 
 ## Original software
 
-- Imagemaster; Amiga
-- Where: Imagemaster entries exist on Aminet (demo or add-ons, not opened)
-- Exports: the program also writes 24-bit IFF, which the announcement compares it with
-- Remark: Aminet entries are a demo or add-ons, not opened
+- [Imagemaster 1.60](https://aminet.net/package/gfx/edit/ImageMaster), the full program on seven disk images, from Aminet. Black Belt Systems made it free to use and pass on. Whether these disks include the PMBC module was not checked.
+- [More modules for it](https://aminet.net/package/gfx/edit/ImageMaster_Modules), by others, on the same terms
 
 ## Related formats
 
@@ -57,7 +59,12 @@ No open reader for the full picture was found.
 
 ## Technical specification
 
-Not published; the maker called it proprietary. The announcement says it stores 24-bit colour with either 8 bits of alpha or a 1-bit mask, and that it was not yet inside an IFF file.
+Not published. In December 1991 the maker called it proprietary, and not yet final. The announcement says:
+
+- The packing loses nothing. On average the files were about 16% smaller than 24-bit [ILBM](../i/ilbm.md), and at best 30 to 40 times smaller.
+- It stores 24-bit colour, with 8 bits of alpha or a 1-bit mask.
+- Areas of grey, or of one pure colour, pack better than the rest, so there are no separate kinds for such pictures.
+- It was not inside an IFF file, though the title of the page says IFF.
 
 ## Open questions and notes
 
@@ -68,4 +75,4 @@ None recorded yet.
 - Date: [AmigaOS wiki: PMBC](https://wiki.amigaos.net/wiki/PMBC_IFF_High-color_Image_Format), notice of 1 December 1991 says it is available now
 - <https://wiki.amigaos.net/wiki/PMBC_IFF_High-color_Image_Format>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Plane Minimizing Bitmap Compression bitmap)
-- <https://aminet.net/search?query=imagemaster>
+- Free release: [readme on Aminet](https://aminet.net/package/gfx/edit/ImageMaster), 2008
