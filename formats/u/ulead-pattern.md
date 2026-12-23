@@ -67,4 +67,4 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 449 line 449
+- `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 449

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["iCEDraw"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "specification", "original software"]
+needs: ["date", "original software"]
 ---
 
 # ICEDraw
@@ -68,7 +68,7 @@ None found yet.
 
 ## Technical specification
 
-Text in 16 colours. The file has its own letter shapes and its own colours (Ansilove). The exact layout was not written down in this pass.
+From FFmpeg: a 12-byte header, then the text, with each character and its colours. At the end of the file are 4,096 bytes with the shapes of the letters and 48 bytes with the 16 colours. A SAUCE note may follow.
 
 ## Open questions and notes
 
@@ -82,3 +82,4 @@ None recorded yet.
 - [abydos' format list](http://snisurset.net/code/abydos/)
 - [dexvert: `src/format/image/iCEDraw.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/iCEDraw.js)
 - [Ansilove](https://github.com/ansilove/ansilove)
+- [FFmpeg: bintext.c](https://github.com/FFmpeg/FFmpeg/blob/master/libavformat/bintext.c)

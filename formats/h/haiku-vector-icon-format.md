@@ -72,6 +72,6 @@ None recorded yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/Haiku_Vector_Icon_Format>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Haiku_Vector_Icon_Format), CC0
-- [abydos' format list](http://snisurset.net/code/abydos/), line 109 line 109
+- [abydos' format list](http://snisurset.net/code/abydos/), line 109
 - Date: [Wikipedia: Haiku (operating system)](https://en.wikipedia.org/wiki/Haiku_%28operating_system%29) (July 2006)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Haiku Vector Icon Format)

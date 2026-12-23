@@ -38,19 +38,10 @@ None were found.
 
 | Program | What it does |
 |---|---|
-| deark | unpacks the pictures inside: gives OS/2 icons |
+| deark | takes the icons out, as OS/2 icons |
+| Icon Heaven | original program |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- Icon Heaven
-  - [fih100.zip](http://cd.textfiles.com/cream04/os2/fih100.zip)
-  - [fih110.zip](http://cd.textfiles.com/psl/pslv3nv08/OS2/UT/FIH110.ZIP)
-  - [fih113.zip](http://hobbes.nmsu.edu/download/pub/os2/util/wps/fih113.zip)
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
@@ -66,7 +57,11 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- Icon Heaven
+  - [fih100.zip](http://cd.textfiles.com/cream04/os2/fih100.zip)
+  - [fih110.zip](http://cd.textfiles.com/psl/pslv3nv08/OS2/UT/FIH110.ZIP)
+  - [fih113.zip](http://hobbes.nmsu.edu/download/pub/os2/util/wps/fih113.zip)
+- [deark](https://entropymine.com/deark/)
 
 ## Related formats
 

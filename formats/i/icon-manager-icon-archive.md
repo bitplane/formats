@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["specification"]
+needs: []
 ---
 
 # Icon Manager icon archive
@@ -46,25 +46,9 @@ Newer format files (made by v3.1+) start with ASCII "`IC2`".
 | Program | What it does |
 |---|---|
 | deark | decodes the picture |
+| Icon Manager | original program |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- Icon Manager (for Windows 3.x):
-  - v1.0: [ICMN10.ZIP](http://cd.textfiles.com/ccbwindows93/ICONPRGM/ICMN10.ZIP)
-  - v1.1A: [ICM11A.ZIP](http://cd.textfiles.com/ccbwindows93/ICONPRGM/ICM11A.ZIP)
-  - v2.1 (1992-04-25): [ICM21.ZIP](http://cd.textfiles.com/ccbwindows93/ICONPRGM/ICM21.ZIP)
-  - v3.1 (1992-11-23): [ICM31.ZIP](http://cd.textfiles.com/ccbwindows93/ICONPRGM/ICM31.ZIP)
-  - v3.1a (1993-02-23): [ICM31A.ARJ](http://cd.textfiles.com/silvercollection/disc1/WINDOWS/GAMES/ICM31A.ARJ)
-  - v3.3[1993-07-09]: [ICM.ZIP](http://cd.textfiles.com/psl/psl9310/WIN/GRAPHICS/ICM.ZIP)
-  - v3.3[1993-09-15]: [ICM33.ZIP](http://cd.textfiles.com/psl/psl9312/WIN/GRAPHICS/ICM33.ZIP)
-  - v3.6 (1995-03-01): [ICM36.ZIP](http://cd.textfiles.com/nightowl/nopv16/055A/ICM36.ZIP)
-- Icon Manager for Windows NT:
-  - v1.0 (beta) (1993-05-12):  [imn10.zip](http://cd.textfiles.com/ccbcurrsh1/window/nt_files/imn10.zip)
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
@@ -82,7 +66,18 @@ Various:
 
 ## Original software
 
-None recorded yet.
+- Icon Manager (for Windows 3.x):
+  - v1.0: [ICMN10.ZIP](http://cd.textfiles.com/ccbwindows93/ICONPRGM/ICMN10.ZIP)
+  - v1.1A: [ICM11A.ZIP](http://cd.textfiles.com/ccbwindows93/ICONPRGM/ICM11A.ZIP)
+  - v2.1 (1992-04-25): [ICM21.ZIP](http://cd.textfiles.com/ccbwindows93/ICONPRGM/ICM21.ZIP)
+  - v3.1 (1992-11-23): [ICM31.ZIP](http://cd.textfiles.com/ccbwindows93/ICONPRGM/ICM31.ZIP)
+  - v3.1a (1993-02-23): [ICM31A.ARJ](http://cd.textfiles.com/silvercollection/disc1/WINDOWS/GAMES/ICM31A.ARJ)
+  - v3.3[1993-07-09]: [ICM.ZIP](http://cd.textfiles.com/psl/psl9310/WIN/GRAPHICS/ICM.ZIP)
+  - v3.3[1993-09-15]: [ICM33.ZIP](http://cd.textfiles.com/psl/psl9312/WIN/GRAPHICS/ICM33.ZIP)
+  - v3.6 (1995-03-01): [ICM36.ZIP](http://cd.textfiles.com/nightowl/nopv16/055A/ICM36.ZIP)
+- Icon Manager for Windows NT:
+  - v1.0 (beta) (1993-05-12):  [imn10.zip](http://cd.textfiles.com/ccbcurrsh1/window/nt_files/imn10.zip)
+- [deark](https://entropymine.com/deark/)
 
 ## Related formats
 
@@ -90,11 +85,7 @@ None recorded yet.
 
 ## Technical specification
 
-What the ArchiveTeam wiki says:
-
-### Disambiguation
-
-Be aware that there are several other unrelated programs named "Icon Manager".
+From deark: little-endian. `ICM` or `IC2`, a zero byte, and the length of the file (4 bytes). The icons start at offset 18. Each has a byte with the bits per pixel (4), two positions, a name of 26 bytes in the newer kind, 512 bytes of pixels and 128 bytes of mask. All icons are 32 by 32 pixels, with the bottom line first.
 
 ## Open questions and notes
 
@@ -106,3 +97,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Icon_Manager_icon_archive), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Icon Manager Icon Archive)
+- [deark: `modules/misc2.c` line 2851](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c#L2851)

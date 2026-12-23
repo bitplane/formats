@@ -67,4 +67,4 @@ None recorded yet.
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/ReGIS>
-- [abydos' format list](http://snisurset.net/code/abydos/), line 231 line 231
+- [abydos' format list](http://snisurset.net/code/abydos/), line 231

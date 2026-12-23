@@ -95,7 +95,7 @@ None recorded yet.
 
 - Date: <https://en.wikipedia.org/wiki/QuickTime>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/QTIF), CC0
-- [abydos' format list](http://snisurset.net/code/abydos/), line 215 line 215
+- [abydos' format list](http://snisurset.net/code/abydos/), line 215
 - [dexvert: `src/format/image/qtif.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/qtif.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 382
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 678

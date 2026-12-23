@@ -40,21 +40,10 @@ Icon Manager versions 1.0 to 3.6 write the format (ArchiveTeam wiki).
 
 | Program | What it does |
 |---|---|
-| icoutils wrestool | unpacks the pictures inside |
+| icoutils `wrestool` | takes the icons out |
+| Icon Manager, Microangelo | original programs |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- Icon Manager
-  - v3.6: [ICM36.ZIP](http://cd.textfiles.com/nightowl/nopv16/055A/ICM36.ZIP)
-  - See [Icon Manager icon archive](../i/icon-manager-icon-archive.md) for more versions.
-- Microangelo
-  - v1.0 (1995-08-23): [muangl10.zip](http://cd.textfiles.com/smsharew6/win95/muangl10.zip)
-
-See also [Icon library](../i/icon-library.md).
 
 ## Documentation
 
@@ -71,7 +60,13 @@ See also [Icon library](../i/icon-library.md).
 
 ## Original software
 
-None recorded yet.
+- Icon Manager
+  - v3.6: [ICM36.ZIP](http://cd.textfiles.com/nightowl/nopv16/055A/ICM36.ZIP)
+  - See [Icon Manager icon archive](../i/icon-manager-icon-archive.md) for more versions.
+- Microangelo
+  - v1.0 (1995-08-23): [muangl10.zip](http://cd.textfiles.com/smsharew6/win95/muangl10.zip)
+
+See also [Icon library](../i/icon-library.md).
 
 ## Related formats
 

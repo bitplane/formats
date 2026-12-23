@@ -67,5 +67,5 @@ None recorded yet.
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Printer_Command_Language>
-- [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html), line 544 line 544
+- [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html), line 544
 - [Netpbm: thinkjettopbm](https://netpbm.sourceforge.net/doc/thinkjettopbm.html)

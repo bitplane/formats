@@ -37,6 +37,7 @@ None were found.
 | Program | What it does |
 |---|---|
 | RECOIL | decodes the picture; read only |
+| FFmpeg | accepts the type; whether it gives the right picture was not checked |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 

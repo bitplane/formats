@@ -48,7 +48,7 @@ Each picture says how its changes are stored:
 
 | Program | What it does |
 |---|---|
-| FFmpeg | reads the file; which methods it can unpack was not checked |
+| FFmpeg | accepts the type; which methods it can unpack was not checked |
 | deark | recognises the file |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.

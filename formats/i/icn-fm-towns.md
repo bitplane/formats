@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["fmTownsIcons"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "specification"]
+needs: ["date"]
 ---
 
 # ICN (FM Towns)
@@ -74,7 +74,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From deark: the `ICNFILE` kind has lists of icons. Each icon has its width, height, number of colours and size, and the place of its pixels. In the two older kinds the byte order differs: `CRI-FJ2` is little-endian and `CRI-FUJI` is big-endian.
 
 ## Open questions and notes
 

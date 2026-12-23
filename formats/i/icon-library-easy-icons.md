@@ -38,13 +38,21 @@ The file has the version of the program in it; 3.01 and 3.07 are known (ArchiveT
 
 | Program | What it does |
 |---|---|
-| icoutils wrestool | unpacks the pictures inside: NE container of Windows icons; inferred |
+| icoutils `wrestool` | should take the icons out, because the file is a normal Windows program file; not checked |
+| Easy Icons | original program |
 
-This comes from an independent secondary source. No files have been opened to test it.
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
+## Documentation
 
-Not all of these have been checked against the table above.
+None found yet.
+
+## Samples
+
+- [jim2icl.zip](http://cd.textfiles.com/winfiles/winfiles1/icons-vidgame/jim2icl.zip)
+- [trektng.zip](http://cd.textfiles.com/winfiles/winfiles1/icons-tv/trektng.zip)
+
+## Original software
 
 Software confirmed to write the format covered in this article:
 - Easy Icons
@@ -60,19 +68,6 @@ Other software (for research purposes, etc.):
 - EasyIcons 98 / IconEasel 98: [easyap.exe](http://cd.textfiles.com/windows-6pak/disk2/Icon-Editors/easyap.exe)
 
 See also [Icon library](../i/icon-library.md).
-
-## Documentation
-
-None found yet.
-
-## Samples
-
-- [jim2icl.zip](http://cd.textfiles.com/winfiles/winfiles1/icons-vidgame/jim2icl.zip)
-- [trektng.zip](http://cd.textfiles.com/winfiles/winfiles1/icons-tv/trektng.zip)
-
-## Original software
-
-None recorded yet.
 
 ## Related formats
 
