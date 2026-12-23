@@ -60,6 +60,7 @@ None from a real user was found.
 ## Related formats
 
 - [TRIM](../t/trim-imagemaster.md) and [PMBC](../p/plane-minimizing-bitmap.md): pictures by the same maker, which can hold a mask too
+- [Imagemaster film strip](../i/imagemaster-film-strip.md): small pictures from the same program
 
 ## Technical specification
 

@@ -1,6 +1,6 @@
 # All formats
 
-1799 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+1800 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -713,6 +713,7 @@
 | 1992 | [Hires-Bitmap](formats/h/hires-bitmap.md) | hbm hir hpi gih fgs | raster | open tool |
 | 1992 | [IDW (IntelliDraw)](formats/i/idw-intellidraw.md) | idw | vector | nothing found |
 | <=1992 | [ILDA image data transfer format](formats/i/ilda-image-data-transfer-format.md) | ild ilda | vector, animation | library |
+| <=1992 | [Imagemaster film strip](formats/i/imagemaster-film-strip.md) | flm | raster, animation | closed program only |
 | <=1992 | [Imagemaster mask](formats/i/imagemaster-mask.md) | msk | raster | closed program only |
 | ?1992 | [ISS image](formats/i/iss-image.md) | iss | raster | PNGCrushCS only |
 | <=1992 | [JAM (compressed image)](formats/j/jam-compressed-image.md) | jam | raster | nothing found |
@@ -2170,6 +2171,8 @@
 - ILDA: see [ILDA image data transfer format](formats/i/ilda-image-data-transfer-format.md)
 - IM: see [LabEye IM (IFUNC)](formats/l/labeye-im.md)
 - IMAG: see [CD-I IFF IMAG](formats/c/cd-i-iff-imag.md)
+- IMCF: see [Imagemaster film strip](formats/i/imagemaster-film-strip.md)
+- IMFM: see [Imagemaster film strip](formats/i/imagemaster-film-strip.md)
 - IMG: see [KONTRON](formats/k/kontron.md)
 - IMMK: see [Imagemaster mask](formats/i/imagemaster-mask.md)
 - IMS: see [Bitplane Imaris IMS](formats/b/bitplane-imaris-ims.md)
