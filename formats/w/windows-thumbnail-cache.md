@@ -1,12 +1,12 @@
 ---
 id: windows-thumbnail-cache
 name: "Windows thumbnail cache"
-also_known_as: []
+also_known_as: ["Thumbs.db", "thumbcache"]
 kinds: ["raster"]
 extensions: ["db"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Microsoft"]
 first_released: "~2000"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,54 +16,44 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "specification"]
 ---
 
 # Windows thumbnail cache
 
-Windows thumbnail cache (or Thumbs.db format) is a file format used by some versions of Microsoft Windows to store thumbnails of images and certain other file types. Thumbnails may be written to a file named `Thumbs.db` in the folder containing the image file, or to a file in a central location. The file format is based on [Microsoft Compound File](https://fileformats.archiveteam.org/wiki/Microsoft_Compound_File) format. Apparently the files can be of forensic interest as they sometimes contain references to deleted images.
-
-In versions starting with Vista, separate thumbnail files are usually no longer used, with the thumbnails instead being stored in a centralized database at `\Users\%username%\AppData\Local\Microsoft\Windows\Explorer`. However, separate Thumbs.db files may still be created on network drives.
+Small previews of pictures and other files, which Windows keeps so that it can show folders faster. Older versions of Windows put a hidden file `Thumbs.db` into each folder. Windows Vista and later keep the previews of all folders in one place, in files named `thumbcache_*.db`.
 
 ## How to recognise it
 
-There seems to be no simple way to reliably identify a Thumbs.db file as such, just from its contents. Heuristics must be used. See the "Format details" section above.
+- `Thumbs.db` is a Microsoft Compound File (`D0 CF 11 E0 A1 B1 1A E1`), like many others. The older kind has a part named `Catalog` inside.
+- `thumbcache_*.db` files start with `CMMM`.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| Thumbs DB file | XP | [fmt/682](https://pronom.nationalarchives.gov.uk/fmt/682) |
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Windows 2000 | 2000 | On NTFS disks the previews are kept with each file; `Thumbs.db` only on FAT32 | [Wikipedia](https://en.wikipedia.org/wiki/Windows_thumbnail_cache) |
+| Windows Me and XP | not found | `Thumbs.db` in each folder; PRONOM's [fmt/682](https://pronom.nationalarchives.gov.uk/fmt/682) | as above |
+| Windows Vista and later | not found | `thumbcache_*.db`, one file for each size, and an index; `Thumbs.db` only in shared network folders | as above |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark (Thumbs.db) | unpacks the pictures inside: JPEG or PNG thumbnails; an RGBA variant is extracted but not converted |
+| deark | takes the previews out of `Thumbs.db`; does not read `thumbcache_*.db`; one odd kind of JPEG with four colours comes out with wrong colours |
+| Thumbs Viewer | open source; reads `Thumbs.db` |
+| Thumbcache Viewer | open source; reads `thumbcache_*.db` from Windows Vista to 11 |
+| Vinetto | open source; reads `Thumbs.db`; the newer version for Python 3 also `thumbcache_*.db` |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Thumbs Viewer](https://thumbsviewer.github.io/)
-- [Thumbcache Viewer](https://thumbcacheviewer.github.io/)
-- [Vinetto](http://vinetto.sourceforge.net/)
-- [Vinetto for python3](https://github.com/AtesComp/Vinetto)
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
 ### More links
 
 - [Wikipedia article](https://en.wikipedia.org/wiki/Windows_thumbnail_cache)
-- [Forensics Wiki article](https://forensics.wiki/thumbs.db/)
 - [What do you (or should you do) with ‘thumbs.db’ and other hidden system files?](http://qanda.digipres.org/117/what-you-should-you-with-thumbs-and-other-hidden-system-files)
-- [AccessData: THUMBS DB FILES FORENSIC ISSUES](https://ad-pdf.s3.amazonaws.com/wp.Thumbs_DB_Files.en_us.pdf)
 - [Developing a signature for thumbs.db](https://groups.google.com/forum/#!topic/droid-list/VMRCnzw71gc)
 - [More discussion on identifying thumbs.db](https://groups.google.com/forum/#!msg/droid-list/VMRCnzw71gc/3CO40cUu2vcJ)
 - [Thumbs.db – what are they for and why should I care?](http://digital-archiving.blogspot.co.uk/2017/03/thumbsdb-what-are-they-for-and-why.html)
@@ -78,7 +68,8 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Windows IconCache DB](../w/windows-iconcache-db.md): the same idea for icons
+- [JPEG](../j/jpeg.md) and [PNG](../p/png.md): what most previews are
 
 ## Technical specification
 
@@ -110,3 +101,7 @@ None recorded yet.
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Windows_thumbnail_cache), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 766
+- [Wikipedia: Windows thumbnail cache](https://en.wikipedia.org/wiki/Windows_thumbnail_cache)
+- [deark: `modules/cfb.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/cfb.c)
+- [Thumbcache Viewer](https://thumbcacheviewer.github.io)
+- [TrID definitions](https://mark0.net/soft-trid-e.html)

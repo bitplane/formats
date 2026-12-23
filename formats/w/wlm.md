@@ -1,34 +1,32 @@
 ---
 id: wlm
 name: "WLM"
-also_known_as: []
+also_known_as: ["CompW"]
 kinds: ["raster"]
 extensions: ["wlm"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Paralelo Computação"]
 first_released: "~1998"
-date_basis: "sourced"
+date_basis: "unsourced estimate"
 registry_ids:
   just_solve: "WLM"
   pronom: []
   wikidata: []
   loc: []
   dexvert: ["compW"]
-opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+opened_by: "closed program only"
+status: researched
+needs: ["date", "versions", "specification", "original software", "reverse engineering"]
 ---
 
 # WLM
 
-WLM, also known as CompW format, is a raster image format compressed using [wavelets](https://fileformats.archiveteam.org/wiki/Wavelet_compression). It is associated with the CompW software from Paralelo Computação Ltda.
+Pictures packed with wavelets, a way of packing with loss. They come from CompW, a set of programs by the Brazilian company Paralelo Computação.
 
 ## How to recognise it
 
-All WLM files begin with bytes `D3 23`.
-
-Names other tools give it: `CompW bitmap`.
+Files start with `D3 23`.
 
 ## Versions and variants
 
@@ -36,21 +34,13 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
-
 | Program | What it does |
 |---|---|
-| XnView | needs a closed or Windows-only part |
-| nconvertWine (run by dexvert, wine) | another old program |
+| CompW (Windows 95, also for web pages) | the original programs; made and showed the files |
+| XnView | with a closed plug-in for Windows |
+| Konvertor | named by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) (windows only, requires plugin)
 
 ## Documentation
 
@@ -66,8 +56,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-- XnView with its plug-in, Konvertor; Windows; viewer; a third party's
-- Where: no copy found by title on archive.org
+None recorded yet.
 
 ## Related formats
 
@@ -79,9 +68,8 @@ Not written yet.
 
 ## Open questions and notes
 
-- XnView credits "CompW, copyright 1998 Paralelo Computação Ltda"
-- no copy of CompW itself is known
-- XnView's closed plug-in (nconvert under Windows) gives comparison pictures
+- The CompW page of 2003 said that the package had C++ source code for reading and writing WLM files. No copy of the package was found.
+- The date comes from a copyright line in XnView's plug-in, "copyright 1998".
 
 ## Sources
 
@@ -90,3 +78,4 @@ Not written yet.
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 94
 - [dexvert: `src/format/image/compW.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/compW.js)
 - <https://xnview.com/wiki/index.php/XnView_User_Guide>
+- [CompW website (archived 2003)](https://web.archive.org/web/20030403015026/http://www.paralelo.com.br/pt/solucoes/tecnologia/compw/index.htm), in Portuguese

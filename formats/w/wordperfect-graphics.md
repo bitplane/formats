@@ -1,12 +1,12 @@
 ---
 id: wordperfect-graphics
 name: "WordPerfect Graphics"
-also_known_as: []
+also_known_as: ["WPG"]
 kinds: ["vector"]
 extensions: ["wpg"]
-mime_types: []
+mime_types: ["image/x-wpg"]
 platforms: []
-developers: []
+developers: ["WordPerfect Corporation", "Corel"]
 first_released: "~1987"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,32 +16,26 @@ registry_ids:
   loc: []
   dexvert: ["wpg"]
 opened_by: "library"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: ["date"]
 ---
 
 # WordPerfect Graphics
 
-WordPerfect Graphics (WPG) is an image file format associated with the [WordPerfect](https://fileformats.archiveteam.org/wiki/WordPerfect) word processor. Other names for it include WordPerfect Graphics Metafile and WordPerfect bitmap. The word Corel may also appear in the name.
-
-WPG is fundamentally a vector format, but it was often used as a wrapper for a single raster image. Vector and "raster" WPG images are both common.
+Drawings and pictures for WordPerfect, a word processor by WordPerfect Corporation, later by Corel. The format is made for drawings, but many files hold only one bitmap.
 
 ## How to recognise it
 
-Some or all WPG files begin with bytes `FF 'W' 'P' 'C' 10 00 00 00 01 16 01 00 ?? ?? 00 00`.
-
-Some later WPG files can be contained in the ["OLE2" document container format](https://fileformats.archiveteam.org/wiki/Microsoft_Compound_File).
-
-Names other tools give it: `WordPerfect Graphics bitmap`, `WordPerfect graphic image`, `WordPerfect graphics`, `Wordperfect Bild (WPG) Datei`, `deark: wpg`, `Word Perfect Bitmap :wpg:`.
+Files start with `FF 57 50 43` (`FF` and `WPC`). `01 16` follows at byte 8 and the version, `01 00` or `02 00`, at byte 10. Files from version 7 on can be inside a Microsoft Compound File.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| WordPerfect Graphics Metafile | 1.0 | [x-fmt/395](https://pronom.nationalarchives.gov.uk/x-fmt/395) |
-| WordPerfect Graphics Metafile | 2.0 | [fmt/1042](https://pronom.nationalarchives.gov.uk/fmt/1042) |
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 1.0, WordPerfect 5.0 | not found | A drawing or a bitmap, not both | [Encyclopedia of Graphics File Formats](https://www.fileformat.info/format/wpg/egff.htm), [x-fmt/395](https://pronom.nationalarchives.gov.uk/x-fmt/395) |
+| 1.0, WordPerfect 5.1 | 1989 | Both can be in one file | as above |
+| 2.0 | 1993 (WordPerfect 6.0) | New layout | [fmt/1042](https://pronom.nationalarchives.gov.uk/fmt/1042) |
+| "7.0" | not found | Version 2 with small additions, such as textures; can be wrapped for OLE | [Corel (archived)](https://web.archive.org/web/20010405103731/http://www.corel.com/partners_developers/ds/CO32SDK/docs/ff/B_1GRAPH.HTM) |
 
 ## What opens it
 
@@ -61,16 +55,11 @@ As PRONOM lists them:
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [Scribus](../s/scribus.md)
 - [libwpg](http://libwpg.sourceforge.net/)
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick)
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [Inkscape](http://inkscape.org/)
 
 ## Documentation
 
@@ -85,7 +74,6 @@ Not all of these have been checked against the table above.
 - <http://cd.textfiles.com/wildcatgold/word/> → wpart_*.zip, wpg_*.zip
 - <http://cd.textfiles.com/simtel/simtel9206/MSDOS/WORDPERF/> → CPG?.ZIP, WP50ART?.ZIP
 - <http://cd.textfiles.com/powerpakgold/WP/> ... (see the [index](http://cd.textfiles.com/powerpakgold/WP/DIRX.LST))
-- <http://www.fileformat.info/format/wpg/sample/index.htm>
 - <http://cd.textfiles.com/clipart1996/> → [HOLI](http://cd.textfiles.com/clipart1996/HOLI/OTHER/), [SPORTS](http://cd.textfiles.com/clipart1996/SPORTS/OTHER/), [TRANSP](http://cd.textfiles.com/clipart1996/TRANSP/OTHER/), etc.
 - [GCATWP32.ZIP](http://cd.textfiles.com/simtel/simtel9703/disk1/DISC1/WORDPERF/GCATWP32.ZIP), [WCLIP11.ZIP](http://cd.textfiles.com/simtel/simtel9703/disk1/DISC1/WORDPERF/WCLIP11.ZIP)
 - [WordPerfect Clip Art Samples](https://archive.org/download/word-perfect-clip-art-premium-mac-win-1994/WordPerfect_ClipArt_Premium_MacWin_1994.iso/)
@@ -101,23 +89,18 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From the Encyclopedia of Graphics File Formats, for version 1.
 
-What the ArchiveTeam wiki says:
+- A header of 16 bytes: the signature, the place of the first record, the kind of file, the version, and a number for a password that is never used.
+- Records follow. Each has its kind, its length and its data. The length takes 1, 2 or 4 bytes; `FF` in front of it marks the longer ones.
+- The records are drawing commands, the colour map, bitmaps, or pieces of PostScript. Up to 256 colours can be used.
 
-### Format details
-
-The [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats) states that WPG is a [big-endian](https://fileformats.archiveteam.org/wiki/Endianness) format, but that is incorrect. WPG is mainly a little-endian format; it also has a variable-length integer format that sometimes uses a mixed-endian format.
-
-### Format Specifications
-
-- [WPG format description from the "Encyclopedia of graphics file formats"](https://archive.org/details/mac_Graphics_File_Formats_Second_Edition_1996/page/n989/mode/2up)
-- [WordPerfect 6.0 Format SDK, includes section on WPG 2.0.](http://www.columbia.edu/~em36/wpdos/WP6FileFormatSDK.zip)
-- [Corel WordPerfect® Graphics (WPG) File Format](https://web.archive.org/web/20010405103731/http://www.corel.com/partners_developers/ds/CO32SDK/docs/ff/B_1GRAPH.HTM)
+The book says that numbers have the high byte first. The ArchiveTeam wiki says this is wrong and that nearly all have the low byte first.
 
 ## Open questions and notes
 
-- ImageMagick reads the bitmap and embedded PostScript records of both levels, not the drawing records
+- The description for WordPerfect 6.0, on columbia.edu, could not be reached by automated means (not checked).
+- When WordPerfect 5.0 came out was not checked, so the date is an estimate.
 
 ## Sources
 
@@ -127,3 +110,5 @@ The [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 826
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 484
 - [im: `coders/wpg.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/wpg.c)
+- [Encyclopedia of Graphics File Formats: WPG](https://www.fileformat.info/format/wpg/egff.htm)
+- [Corel: Presentations Graphics File Format (archived)](https://web.archive.org/web/20010405103731/http://www.corel.com/partners_developers/ds/CO32SDK/docs/ff/B_1GRAPH.HTM)

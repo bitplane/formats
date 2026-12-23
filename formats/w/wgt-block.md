@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "open tool"
 status: researched
 needs: ["date", "versions", "samples"]
 ---
@@ -34,12 +34,11 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
+| Program | What it does |
+|---|---|
+| WGT | the library itself; its source code is public |
 
-### From the ArchiveTeam wiki
-
-- WGT: Refer to [WGT Sprite](../w/wgt-sprite.md).
-- [PCX2BLK](http://cd.textfiles.com/nopv09/027A/PCX2BLK.ZIP) (DOS software, write-only)
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 

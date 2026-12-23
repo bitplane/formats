@@ -6,29 +6,27 @@ kinds: ["fax or scanned page"]
 extensions: ["fxr", "fxs", "fxm"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: "~1990"
-date_basis: "sourced"
+developers: ["Delrina"]
+first_released: "1990"
+date_basis: "estimate, with a sourced limit of >=1990"
 registry_ids:
   just_solve: "WinFax Fax Image"
-  pronom: []
+  pronom: ["fmt/1995"]
   wikidata: []
   loc: []
   dexvert: ["winFax"]
-opened_by: "PNGCrushCS only"
-status: draft
-needs: ["versions", "specification"]
+opened_by: "closed program only"
+status: researched
+needs: ["date", "versions", "specification", "reverse engineering"]
 ---
 
 # WinFax Fax Image
 
-WinFax Fax Image is a fax image format associated with the WinFax (including WinFax PRO) line of fax software for Windows. WinFax was developed by Delrina, later Symantec.
+Faxes sent or received with WinFax, a fax program for Windows by Delrina, later Symantec.
 
 ## How to recognise it
 
-More research may be needed, but files are observed to start with bytes `0b 23 ?? c0 06`.
-
-Names other tools give it: `WinFax Pro multipage document`, `WinFax Sent / Received document`, `WinFAX :fxs:`.
+Files start with `0B 23 ?? C0 06`. In files with several pages (`.fxm`) the third byte is `C8`.
 
 ## Versions and variants
 
@@ -38,20 +36,15 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: Group 3 or 4 is guessed by trying both; written from three samples; no outside check claimed |
-| XnView | named in its format list, depth unknown |
-
-PNGCrushCS says its layout came from: real sample files.
+| WinFax | the original program |
+| XnView | in its list of formats; how much it reads was not found |
+| PNGCrushCS | reads the page; worked out from three samples; it tries two kinds of fax packing and keeps the one that gives more of the page |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-
 ## Documentation
+
+- [PRONOM: fmt/1995](https://pronom.nationalarchives.gov.uk/fmt/1995)
 
 ### More links
 
@@ -77,7 +70,8 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- The date is a limit, the year of the first WinFax.
+- PNGCrushCS found nothing in the header that says how a page is packed.
 
 ## Sources
 
@@ -85,3 +79,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/WinFax_Fax_Image), CC0
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/WinFax`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/WinFax)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 472
+- [TrID definitions](https://mark0.net/soft-trid-e.html)

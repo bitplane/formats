@@ -1,12 +1,12 @@
 ---
 id: winmips
 name: "WinMiPS"
-also_known_as: []
+also_known_as: ["IRIS PIC"]
 kinds: ["scientific or geospatial"]
 extensions: ["pic"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Christian Buil"]
 first_released: "?1993"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,19 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["winMiPS"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions"]
 ---
 
 # WinMiPS
 
-WinMiPS .PIC is a raster image format associated with the WinMiPS astronomical image processing software, and its successor, Iris.
-
-WinMiPS is variously capitalized as WinMiPS, WinMIPS, or Winmips. It is not related to the WinMIPS64 instruction set simulator.
+Pictures from WinMiPS and Iris, two programs by Christian Buil for astronomers who take pictures through a telescope. WinMiPS ran on Windows 3.1; Iris replaced it.
 
 ## How to recognise it
 
-Names other tools give it: `WinMIPS :winm:`.
+Files start with `FC 31 22 01`.
 
 ## Versions and variants
 
@@ -38,46 +36,53 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| Siril (C, open source) | decodes the picture: readpic loads IRIS / WinMiPS .pic files at 16 bits per sample |
-| XnView | named in its format list, depth unknown |
+| Siril | open source; reads grey and three-colour pictures with 16 bits per value |
+| Iris (Windows, free) | the later program by the same author |
+| XnView | in its list of formats; how much it reads was not found |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 
 ## Documentation
 
 ### More links
 
 - [IRIS](http://www.astrosurf.com/buil/us/iris/iris.htm)
-- [Iris and WinMiPS overview](http://www.umanitoba.ca/science/astronomy/cbrown/imaging/wmipsovw.htm)
+- [Iris and WinMiPS overview](https://web.archive.org/web/20041103133208/http://www.umanitoba.ca/science/astronomy/cbrown/imaging/wmipsovw.htm)
 
 ## Samples
 
 - [IRIS](http://www.astrosurf.com/buil/us/iris/iris.htm) → [iris.zip](http://www.astrosurf.com/buil/us/iris/zip/iris.zip) → m51.pic
 - [dexvert samples: winMiPS](https://sembiance.com/fileFormatSamples/image/winMiPS/)
-- m51.pic also ships in the free IRIS download
 
 ## Original software
 
-None recorded yet.
+- [Iris 5.59](https://buil.astrosurf.com/iris-software.html) (24 June 2010)
 
 ## Related formats
 
-None recorded yet.
+- [FITS](../f/flexible-image-transport-system.md): the common format in astronomy, which Iris reads too
 
 ## Technical specification
 
-Not written yet.
+From the source of Siril. Numbers have the low byte first.
+
+| Place | Length | What it holds |
+|---|---|---|
+| 0 | 4 | `FC 31 22 01` |
+| 68 | 2 | Width |
+| 70 | 2 | Height |
+| 80 | 12 | Settings of the camera; Siril calls them "bin" |
+| 92 | 2 | Number of colour planes |
+| 94 | 10 | Date |
+| 104 | 12 | Time |
+| 118 | 4 | Highest and lowest value to show |
+
+The header is 290 bytes long. The pixels have 16 bits each, one colour plane after the other.
 
 ## Open questions and notes
 
-None recorded yet.
+- An overview page from 2004 says that values in WinMiPS and Iris go up to 32,767 only.
+- The date is an estimate. No source for it was found.
 
 ## Sources
 
@@ -85,3 +90,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/WinMiPS), CC0
 - <https://gitlab.com/free-astro/siril/-/raw/master/src/io/image_formats_internal.c>
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 473
+- [Iris and WinMiPS overview (archived)](https://web.archive.org/web/20041103133208/http://www.umanitoba.ca/science/astronomy/cbrown/imaging/wmipsovw.htm)

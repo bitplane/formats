@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # Worldport Fax
 
-No description yet.
+Fax pages. XnView calls the format "Worldport Fax"; which program or fax modem made the files was not found.
 
 ## How to recognise it
 
-Not recorded yet.
+No signature was found. Files are known only by the extension `.wfx`.
 
 ## Versions and variants
 
@@ -36,13 +36,13 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| XnView | named in its format list, depth unknown |
+| XnView | in its list of formats; how much it reads was not found |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -62,8 +62,8 @@ Not written yet.
 
 ## Open questions and notes
 
-- PNGCrushCS's WorldportFax entry uses a made-up "WPFX" header
-- not credited
+- PNGCrushCS has a reader for the format, but the header it looks for, `WPFX`, is made up. It should not be relied on.
+- The ArchiveTeam wiki and TrID have nothing on the format.
 
 ## Sources
 

@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["venturaPublisher"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "versions", "specification", "reverse engineering"]
 ---
@@ -36,7 +36,10 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
+| Ventura Publisher for GEM (closed, DOS) | the original program |
 | dexvert | only tells what the file is |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 

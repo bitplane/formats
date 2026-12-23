@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["deck"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Simone Tellini"]
 first_released: "~2002"
-date_basis: "sourced"
+date_basis: "unsourced estimate"
 registry_ids:
   just_solve: "Wiz Solitaire"
   pronom: []
@@ -16,21 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["wizSolitaireDeck"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["date", "versions"]
 ---
 
 # Wiz Solitaire
 
-Wiz Solitaire is computer software for playing card games. It was developed by Simone Tellini.
-
-It has at least one native "deck" format, containing playing card graphics. (It also supports other formats, at least [REKO](../r/reko-cardset.md).)
+Sets of playing cards for Wiz Solitaire, a collection of card games by Simone Tellini. The program can also use [REKO](../r/reko-cardset.md) cards.
 
 ## How to recognise it
 
-Deck files start with ASCII "`WizSolitaireDeck`".
-
-Names other tools give it: `Wiz Solitaire Deck`, `Wiz Solitaire cards Deck`, `deark: wizsolitaire`.
+Files start with the text `WizSolitaireDeck`.
 
 ## Versions and variants
 
@@ -44,12 +40,9 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - <https://ftp.zx.net.nz/pub/software/Win32/WinSite-95/games/> → WizSolitaireJava.zip - Wiz Solitaire v1.7(?) (Java based)
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
@@ -70,11 +63,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [REKO cardset](../r/reko-cardset.md): another format for playing cards, which the program also reads
 
 ## Technical specification
 
-Not written yet.
+From the source of deark. After the text and 4 more bytes, the cards follow one after the other, from byte 20. Each has a little data that says which card it is, a length, and a complete [JPEG](../j/jpeg.md) picture. The first one is the back of the cards.
 
 ## Open questions and notes
 

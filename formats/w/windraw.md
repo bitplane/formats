@@ -6,18 +6,18 @@ kinds: ["vector"]
 extensions: ["wdr", "wdl"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: "<=1991"
-date_basis: "sourced"
+developers: ["John D. Keene", "Addison Research"]
+first_released: "1991"
+date_basis: "estimate, with a sourced limit of <=1991"
 registry_ids:
   just_solve: "WinDraw (John D. Keene)"
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "reverse engineering"]
+opened_by: "closed program only"
+status: researched
+needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # WinDraw (John D. Keene)
@@ -28,7 +28,7 @@ It has a .wdr "drawing" format, and a .wdl "library" format.
 
 ## How to recognise it
 
-Undetermined.
+TrID knows library files (`.wdl`) by the bytes `F1 43` at the start. No signature for drawings (`.wdr`) was found.
 
 ## Versions and variants
 
@@ -36,7 +36,11 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
+| Program | What it does |
+|---|---|
+| WinDraw | the original program |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
@@ -52,9 +56,7 @@ None recorded yet.
 
 ## Original software
 
-- WinDraw working model (1991); Windows 16-bit; demo; the format owner's own
-- Where: three demo builds at textfiles.com; working model demo (1991) on archive.org
-- Remark: whether the demo saves is not stated
+- [WinDraw 1.0a working model](https://archive.org/details/WNDRW10A) (1991), a demo for Windows 3
 
 ## Related formats
 
@@ -66,10 +68,12 @@ Not written yet.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #933 (Legacy DOS/Windows/Amiga vector editors (KwikDraw, WinDraw, PWDraw, Professional Draw, Pro)
+- Whether the demo can save drawings was not found.
+- The date is a limit: the oldest demo known was built on 13 May 1991.
 
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/WinDraw_(John_D._Keene)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/WinDraw_(John_D._Keene)), CC0
 - <https://archive.org/details/WNDRW10A>
+- [TrID definitions](https://mark0.net/soft-trid-e.html)

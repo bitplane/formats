@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "open tool"
 status: researched
 needs: ["date", "samples"]
 ---
@@ -35,13 +35,11 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
+| Program | What it does |
+|---|---|
+| deark | reads the picture as an ordinary PCX file; calls it "VGAPaint 386 PCX-SFX" |
 
-### From the ArchiveTeam wiki
-
-- VGAPaint 386 - Refer to [VGAPaint 386 Animation](https://fileformats.archiveteam.org/wiki/VGAPaint_386_Animation)
-
-Note: Using a hex editor to change the first two bytes from `eb 0e` to `0a 05` should be sufficient to convert the file to a valid [PCX](../p/pcx.md) file.
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
@@ -84,3 +82,4 @@ The documentation says that this feature "Saves the current picture in a special
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/VGAPaint_386_PCX_Self-Extracting_Picture), CC0
 - <https://bttr-software.de/products/vp386>
 - [BTTR Software: VGAPaint 386](https://www.bttr-software.de/products/vp386/)
+- [deark: `modules/pcx.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/pcx.c)

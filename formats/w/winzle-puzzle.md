@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Windows"]
 developers: []
 first_released: "~1994"
-date_basis: "sourced"
+date_basis: "unsourced estimate"
 registry_ids:
   just_solve: "Winzle Puzzle"
   pronom: []
@@ -16,19 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["winzlePuzzle"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # Winzle Puzzle
 
-Winzle! is a jigsaw puzzle game for Windows 3.1. It uses a custom .wzl format for its puzzle image files.
-
-A .wzl file is apparently just a [BMP](../b/bmp.md) file with the first 256 bytes [XORed](https://fileformats.archiveteam.org/wiki/Exclusive_Or) with 0x0d, hence the magic number is 2 bytes: `4F 40`.
+Pictures from Winzle!, a jigsaw puzzle game for Windows 3.1. A file is a [BMP](../b/bmp.md) picture with its first 256 bytes scrambled.
 
 ## How to recognise it
 
-Names other tools give it: `Winzle puzzle`, `deark: winzle`.
+Files start with `4F 40`. Bytes 14 to 17 are `25 0D 0D 0D`.
 
 ## Versions and variants
 
@@ -38,20 +36,9 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| deark | separate converter: undoes the scrambling and writes an ordinary BMP |
-| XnView | named in its format list, depth unknown |
+| deark | undoes the scrambling and saves an ordinary BMP |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [Rest7 Online Image Converter](http://imageconverter.rest7.com/)
-- <http://cd.textfiles.com/beachware/GAMES/WINZLE/>
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
@@ -69,11 +56,12 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [BMP](../b/bmp.md): what the file is once it is put right
+- [Weekly Puzzle JIG](../w/weekly-puzzle-jig.md): another puzzle game with changed BMP files
 
 ## Technical specification
 
-Not written yet.
+Combine each of the first 256 bytes with `0D` by an exclusive or (XOR), and the file is a BMP. The rest is not changed.
 
 ## Open questions and notes
 

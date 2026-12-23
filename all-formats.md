@@ -233,7 +233,7 @@
 | 1986 | [Technicolor Dream](formats/t/technicolor-dream.md) | lum col | raster | open tool |
 | 1986 | [TIFF](formats/t/tiff.md) | tif tiff | raster | library |
 | ~1986 | [Tiny Stuff](formats/t/tiny-stuff.md) | tny tn1 tn2 tn3 tn4 | raster | open tool |
-| 1986 | [Ventura Publisher GEM / VGR](formats/v/ventura-publisher-gem-vgr.md) | img vgr | vector | nothing found |
+| 1986 | [Ventura Publisher GEM / VGR](formats/v/ventura-publisher-gem-vgr.md) | img vgr | vector | closed program only |
 | ~1986 | [Wigmore Artist 64](formats/w/wigmore-artist-64.md) | wig a64 | raster | open tool |
 | ~1987 | [Abekas YUV](formats/a/abekas-yuv.md) | yuv | raster | open tool |
 | ~1987 | [Acorn Sprite](formats/a/acorn-sprite.md) | acorn | raster | open tool |
@@ -289,7 +289,7 @@
 | ~1987 | [Sun TAAC image](formats/s/sun-taac-image.md) | iff suniff taac vff | raster | open tool |
 | ~1987 | [TheDraw Pascal screen image](formats/t/thedraw-pascal-screen-image.md) | pas imm | text or character art | nothing found |
 | ~1987 | [Vector-06C sprite](formats/v/vector-06c-sprite.md) | spr | raster | open tool |
-| ~1987 | [WOBA](formats/w/woba.md) |  | raster | open tool |
+| 1987 | [WOBA](formats/w/woba.md) |  | raster | open tool |
 | ~1987 | [WordPerfect Graphics](formats/w/wordperfect-graphics.md) | wpg | vector | library |
 | ~1987 | [ZX Spectrum snapshot SNA / Hobetta screen](formats/z/zx-spectrum-snapshot-sna-hobetta-screen.md) | sna $c $s !s | raster | library |
 | ~1988 | [Acorn Draw](formats/a/acorn-draw.md) |  | vector | open tool |
@@ -424,7 +424,7 @@
 | ~1989 | [Tandyvision image](formats/t/tandyvision-image.md) | vga | raster | open tool |
 | 1989 | [TheDraw COM File](formats/t/thedraw-com-file.md) | com | text or character art | open tool |
 | 1989 | [TypeStyler](formats/t/typestyler.md) |  | vector | nothing found |
-| <=1989 | [Word for DOS screen capture](formats/w/word-for-dos-screen-capture.md) | scr | raster | open tool |
+| 1989 | [Word for DOS screen capture](formats/w/word-for-dos-screen-capture.md) | scr | raster | open tool |
 | 1989 | [XBM](formats/x/xbm.md) | xbm bm | raster | library |
 | ~1989 | [Xim](formats/x/xim.md) | xim | raster | library |
 | 1989 | [XPM](formats/x/xpm.md) | xpm pm c h | raster | library |
@@ -575,8 +575,8 @@
 | ~1990 | [VORT file](formats/v/vort-file.md) | pix | raster | library |
 | ~1990 | [Windows clipboard](formats/w/windows-clipboard.md) | clp | document, catalogue or container | open tool |
 | 1990 | [Windows Metafile](formats/w/windows-metafile.md) | wmf wmz apm | raster and vector | library |
-| ~1990 | [WinFax Cover Page](formats/w/winfax-cover-page.md) | cvp | fax or scanned page | nothing found |
-| ~1990 | [WinFax Fax Image](formats/w/winfax-fax-image.md) | fxr fxs fxm | fax or scanned page | PNGCrushCS only |
+| 1990 | [WinFax Cover Page](formats/w/winfax-cover-page.md) | cvp | fax or scanned page | closed program only |
+| 1990 | [WinFax Fax Image](formats/w/winfax-fax-image.md) | fxr fxs fxm | fax or scanned page | closed program only |
 | ~1990 | [Worldport Fax](formats/w/worldport-fax.md) | wfx | fax or scanned page | closed program only |
 | <=1990 | [X-Face](formats/x/x-face.md) | face xface | raster | open tool |
 | ~1990 | [Xionics SMP](formats/x/xionics-smp.md) | smp | fax or scanned page | PNGCrushCS only |
@@ -668,7 +668,7 @@
 | ~1991 | [ToyBox icon](formats/t/toybox-icon.md) | icn tbi | icon or cursor | open tool |
 | ~1991 | [UltraDesign drawing](formats/u/ultradesign-drawing.md) | uvw ulb | vector | nothing found |
 | ~1991 | [Video Master Film](formats/v/video-master-film.md) | flm vid vsq | animation | open tool |
-| <=1991 | [WinDraw (John D. Keene)](formats/w/windraw.md) | wdr wdl | vector | nothing found |
+| 1991 | [WinDraw (John D. Keene)](formats/w/windraw.md) | wdr wdl | vector | closed program only |
 | <=1991 | [Zeiss BIVAS](formats/z/zeiss-bivas.md) | dta | scientific or geospatial | open tool |
 | ~1991 | [Zyxel](formats/z/zyxel.md) | fax | fax or scanned page | open tool |
 | ~1992 | [Access G4](formats/a/access-g4.md) | g4 acc | fax or scanned page | closed program only |
@@ -763,7 +763,7 @@
 | 1992 | [Visio](formats/v/visio.md) | vsd vss vst vdx vsx vtx vsdx vssx vstx vsdm vssm vstm vsw vsl | vector | library |
 | ~1992 | [VITec](formats/v/vitec.md) | vitec vit | scientific or geospatial | open tool |
 | 1992 | [Westwood SHP / CPS / WSA](formats/w/westwood-shp-cps-wsa.md) | shp cps wsa | game graphics, sprite or bitmap font | open tool |
-| 1992 | [WGT Block](formats/w/wgt-block.md) | blk | game graphics, sprite or bitmap font | nothing found |
+| 1992 | [WGT Block](formats/w/wgt-block.md) | blk | game graphics, sprite or bitmap font | open tool |
 | 1992 | [WGT Sprite](formats/w/wgt-sprite.md) | spr | game graphics, sprite or bitmap font | open tool |
 | 1992 | [XV thumbnail](formats/x/xv-thumbnail.md) | p7 | raster | library |
 | ~1992 | [ZX Spectrum Profi](formats/z/zx-spectrum-profi.md) | grf | raster | open tool |
@@ -1118,7 +1118,7 @@
 | ~1996 | [TopDesign thumbnail](formats/t/topdesign-thumbnail.md) | b3d b2d | raster | nothing found |
 | <=1996 | [UK2 engine image](formats/u/uk2-engine-image.md) | pdt anm | raster | open tool |
 | 1996 | [VGAPaint 386 COM Program](formats/v/vgapaint-386-com-program.md) | com | raster | nothing found |
-| 1996 | [VGAPaint 386 PCX Self-Extracting Picture](formats/v/vgapaint-386-pcx-self-extracting-picture.md) | pcx | raster | nothing found |
+| 1996 | [VGAPaint 386 PCX Self-Extracting Picture](formats/v/vgapaint-386-pcx-self-extracting-picture.md) | pcx | raster | open tool |
 | 1996 | [XBIN](formats/x/xbin.md) | xb | text or character art | open tool |
 | ~1997 | [101 Clips image](formats/0-9/101-clips-image.md) | img | raster | closed program only |
 | ~1997 | [ABC (LEADTOOLS)](formats/a/abc-leadtools.md) | abc | raster | nothing found |
@@ -1260,7 +1260,7 @@
 | ~1998 | [WebArt Designer MIF](formats/w/webart-designer-mif.md) | mif | raster | open tool |
 | ?1998 | [Weekly Puzzle JIG](formats/w/weekly-puzzle-jig.md) | jig | game graphics, sprite or bitmap font | open tool |
 | ~1998 | [WhyPic](formats/w/whypic.md) | ypc | raster | PNGCrushCS only |
-| ~1998 | [WLM](formats/w/wlm.md) | wlm | raster | nothing found |
+| ~1998 | [WLM](formats/w/wlm.md) | wlm | raster | closed program only |
 | ?1999 | [ACDSee Image](formats/a/acdsee-image.md) | apd acdc | raster | nothing found |
 | ~1999 | [Amira Mesh](formats/a/amira-mesh.md) | am amiramesh grey hx labels | scientific or geospatial | open tool |
 | ~1999 | [Atari 8-bit The Last Word font](formats/a/atari-8-bit-the-last-word-font.md) | f80 | game graphics, sprite or bitmap font | open tool |
@@ -1349,7 +1349,7 @@
 | ?2000 | [TXS](formats/t/txs.md) | txs | raster | open tool |
 | ~2000 | [VertiZontal Interlacing](formats/v/vertizontal-interlacing.md) | vzi | raster | open tool |
 | ~2000 | [Windows thumbnail cache](formats/w/windows-thumbnail-cache.md) | db | raster | open tool |
-| >=2000 | [WPB (openCanvas)](formats/w/wpb-opencanvas.md) | wpb | raster | nothing found |
+| 2000 | [WPB (openCanvas)](formats/w/wpb-opencanvas.md) | wpb | raster | closed program only |
 | 2000 | [XYZ (RPG Maker)](formats/x/xyz-rpg-maker.md) | xyz | game graphics, sprite or bitmap font | open tool |
 | ~2000 | [ZoomBrowser Ex thumbnail cache](formats/z/zoombrowser-ex-thumbnail-cache.md) | info | raster | open tool |
 | 2000 | [Zoomify PFF](formats/z/zoomify-pff.md) | pff | scientific or geospatial | open tool |
@@ -1948,6 +1948,7 @@
 - CUT: see [Atari 8-bit Cut Creator](formats/a/atari-8-bit-cut-creator.md)
 - CVD: see [Calamus vector document (CVD)](formats/c/calamus-vector-document.md)
 - CVG: see [Calamus Vector Graphic](formats/c/calamus-vector-graphic.md)
+- CVP: see [WinFax Cover Page](formats/w/winfax-cover-page.md)
 - CVS: see [ColorViewSquash](formats/c/colorviewsquash.md)
 - CWG: see [C64 Create with Garfield](formats/c/c64-create-with-garfield.md)
 - CadStd: see [CadStd drawing](formats/c/cadstd-drawing.md)
@@ -1962,6 +1963,7 @@
 - ColorSTar BIL: see [Atari ST ColorSTar / MonoSTar](formats/a/atari-st-colorstar-monostar.md)
 - ColorSTar OBJ: see [Atari ST ColorSTar / MonoSTar](formats/a/atari-st-colorstar-monostar.md)
 - Comic Studio: see [Manga Studio](formats/m/manga-studio.md)
+- CompW: see [WLM](formats/w/wlm.md)
 - Composite File Management System: see [Kai's Power Tools](formats/k/kai-s-power-tools.md)
 - Compressed ARC Digitized Raster Graphics: see [CADRG](formats/c/cadrg.md)
 - CompuLog Catalog: see [CompuLog](formats/c/compulog.md)
@@ -2010,6 +2012,7 @@
 - Esri grid: see [Arc/Info Binary Grid](formats/a/arc-info-binary-grid.md)
 - F80: see [Atari 8-bit The Last Word font](formats/a/atari-8-bit-the-last-word-font.md)
 - FAST: see [Landsat FAST-L7A](formats/l/landsat-fast-l7a.md)
+- FBI Fingerprint Format: see [WSQ](formats/w/wsq.md)
 - FIR: see [ANSI 381](formats/a/ansi-381.md)
 - FN2: see [Atari 8-bit Atari FontMaker FN2](formats/a/atari-8-bit-atari-fontmaker-fn2.md)
 - FNT: see [Atari 8-bit bitmap font (8x8)](formats/a/atari-8-bit-bitmap-font.md)
@@ -2053,6 +2056,7 @@
 - INCITS 379: see [ANSI 379](formats/a/ansi-379.md)
 - INCITS 381: see [ANSI 381](formats/a/ansi-381.md)
 - IRIS: see [Vaisala IRIS weather radar](formats/v/vaisala-iris-weather-radar.md)
+- IRIS PIC: see [WinMiPS](formats/w/winmips.md)
 - ISO 8632: see [CGM](formats/c/cgm.md)
 - ISO/IEC 11544: see [JBIG](formats/j/jbig.md)
 - ISO/IEC 14492: see [JBIG2](formats/j/jbig2.md)
@@ -2128,6 +2132,7 @@
 - MSX Interchange Format: see [MIF (MSX)](formats/m/mif-msx.md)
 - MSX screen dump: see [MSX BASIC graphics](formats/m/msx-basic-graphics.md)
 - MSX2 YPIC: see [PIC (Yanagisawa)](formats/p/pic-yanagisawa.md)
+- MWG: see [Word for DOS screen capture](formats/w/word-for-dos-screen-capture.md)
 - MWI: see [C64 Art Studio window](formats/c/c64-art-studio-window.md)
 - MXPaint: see [Ability Photopaint APX](formats/a/ability-photopaint-apx.md)
 - Machine Independent File Format: see [MIFF](formats/m/miff.md)
@@ -2300,6 +2305,7 @@
 - TXE: see [Atari 8-bit Texture Editor by Mikey](formats/a/atari-8-bit-texture-editor-by-mikey.md)
 - Texture Dictionary: see [RenderWare TXD](formats/r/renderware-txd.md)
 - Texture Palette Library: see [Nintendo Wii TPL](formats/n/nintendo-wii-tpl.md)
+- Thumbs.db: see [Windows thumbnail cache](formats/w/windows-thumbnail-cache.md)
 - UBRL: see [Braille raster (BRF, UBRL, ISOBRL)](formats/b/braille-raster.md)
 - UIL: see [Motif UIL icon](formats/m/motif-uil-icon.md)
 - UIMG: see [Atari ST UIMG](formats/a/atari-st-uimg.md)
@@ -2332,14 +2338,17 @@
 - WI: see [Corel Wavelet](formats/c/corel-wavelet.md)
 - WMF: see [Windows Metafile](formats/w/windows-metafile.md)
 - WP2: see [WebP 2](formats/w/webp-2.md)
+- WPG: see [WordPerfect Graphics](formats/w/wordperfect-graphics.md)
 - WVL: see [Corel Wavelet](formats/c/corel-wavelet.md)
 - Wavefront Raster: see [RLA](formats/r/rla.md)
+- Wavelet Scalar Quantization: see [WSQ](formats/w/wsq.md)
 - WebCGM: see [CGM](formats/c/cgm.md)
 - Windows Bitmap: see [BMP](formats/b/bmp.md)
 - Windows Draw Drawing: see [Micrografx Draw](formats/m/micrografx-draw.md)
 - Windows Media Photo: see [JPEG XR](formats/j/jpeg-xr.md)
 - Windows cursor: see [CUR](formats/c/cur.md)
 - Wireless Bitmap: see [WBMP](formats/w/wbmp.md)
+- Wrath of Bill Atkinson: see [WOBA](formats/w/woba.md)
 - X3D: see [VRML / X3D textures and scenes](formats/v/vrml-x3d-textures-and-scenes.md)
 - XML for Visio: see [DataDiagrammingML](formats/d/datadiagrammingml.md)
 - XNB: see [Microsoft XNA Compiled Format](formats/m/microsoft-xna-compiled-format.md)
@@ -2370,6 +2379,7 @@
 - packed font: see [PK bitmap font (TeX)](formats/p/pk-bitmap-font.md)
 - plot(5): see [UNIX Plot Format](formats/u/unix-plot-format.md)
 - rasterfile: see [R "raster" package grid](formats/r/r-raster-package-grid.md)
+- thumbcache: see [Windows thumbnail cache](formats/w/windows-thumbnail-cache.md)
 - vollabel: see [Apple volume label image](formats/a/apple-volume-label-image.md)
 - wwww block: see [Need for Speed FAM / QFS](formats/n/need-for-speed-fam-qfs.md)
 - xvimage: see [VIFF](formats/v/viff.md)
