@@ -42,8 +42,8 @@ None were found.
 
 | Program | What it does |
 |---|---|
+| GDAL (with OpenJPEG) | reads and writes, with the map position |
 | any JP2 reader (such as Pillow and ImageMagick) | shows the picture; the map position is ignored |
-| GDAL | its JPEG 2000 drivers are listed in its documentation; support for GeoJP2 was not checked |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -69,9 +69,10 @@ A JP2 file with an extra box that holds a very small GeoTIFF file, or a "world f
 
 ## Open questions and notes
 
-None recorded yet.
+GeoJP2 was first made by Mapping Science, which published the specification under a licence with limits. LizardTech later bought the company and made it public. LizardTech advised against using the name "GeoJP2" (ArchiveTeam wiki).
 
 ## Sources
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/GeoJP2), CC0
+- [GDAL: JP2OpenJPEG driver](https://gdal.org/en/stable/drivers/raster/jp2openjpeg.html)

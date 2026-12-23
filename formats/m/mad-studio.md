@@ -57,15 +57,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 None found for the file formats. RECOIL's source is the only description.
 
-- [Mad Studio thread on AtariAge](https://web.archive.org/web/20171231085333/http://atariage.com/forums/topic/258728-mad-studio/) (archived copy), by the program's author
-
 ## Samples
 
 - [dexvert samples: madStudio](https://sembiance.com/fileFormatSamples/image/madStudio/)
 
 ## Original software
 
-- [Mad Studio thread on AtariAge](https://web.archive.org/web/20171231085333/http://atariage.com/forums/topic/258728-mad-studio/) (archived copy): versions were attached to the posts
+- [Mad Studio thread on AtariAge](https://atariage.com/forums/topic/258728-mad-studio/): linked by the ArchiveTeam wiki. The site refuses automatic visits, so the thread was not read for this page.
 
 ## Related formats
 
@@ -93,4 +91,3 @@ None recorded yet.
 - [recoil: `recoil.fu` line 18683](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L18683)
 - [dexvert: `src/format/image/madStudio.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/madStudio.js)
 - [RECOIL: `formats.xml`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/formats.xml)
-- <https://web.archive.org/web/20171231085333/http://atariage.com/forums/topic/258728-mad-studio/>

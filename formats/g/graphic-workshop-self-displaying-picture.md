@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["exe"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS", "Windows"]
+developers: ["Alchemy Mindworks"]
 first_released: "1991"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["graphicWorkshopSelfDisplayingImage"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["specification"]
 ---
 
 # Graphic Workshop self-displaying picture
@@ -38,28 +38,21 @@ Names other tools give it: `Graphic Workshop self-displaying picture executable`
 
 ## Versions and variants
 
-None recorded yet.
+| Kind | Since | Source |
+|---|---|---|
+| DOS | Graphic Workshop 6.0 | ArchiveTeam wiki |
+| Windows 3.x | Graphic Workshop for Windows 1.1h | ArchiveTeam wiki |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture: DOS .exe kind only, plain or compressed |
+| the file itself, on DOS or Windows | shows its picture |
+| deark | decodes the picture: DOS kind only, plain or packed |
+| Graphic Workshop | original program: reads and writes |
+| tools that read Windows resources | may find the picture in the Windows kind (ArchiveTeam wiki) |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [deark](https://entropymine.com/deark/)
-- Graphic Workshop (read/write)
-  - [Graphic Workshop 6.0](http://cd.textfiles.com/wildcatgold/graphics/grafwk60.zip)
-  - [Graphic Workshop 7.0f](http://cd.textfiles.com/pdos9606/GRAPHICS/VIEWER/GRFWK70F.ZIP)
-  - [Graphic Workshop for Windows 1.1u](http://cd.textfiles.com/simtel/simtel9606/WIN3/GRAPHICS/GWSWN11U.ZIP)
-  - [Graphic Workshop Professional](https://www.mindworkshop.com/gwspro.html)
-
-In Windows versions of the format, the image may be stored as a standard BITMAP [resource](https://fileformats.archiveteam.org/wiki/Windows_resource), so it can be read by any suitable resource viewer software.
 
 ## Documentation
 
@@ -81,15 +74,15 @@ Windows 3.x EXE:
 
 ## Original software
 
-None recorded yet.
+- [Graphic Workshop 6.0](http://cd.textfiles.com/wildcatgold/graphics/grafwk60.zip) and [7.0f](http://cd.textfiles.com/pdos9606/GRAPHICS/VIEWER/GRFWK70F.ZIP), DOS; write the format
+- [Graphic Workshop for Windows 1.1u](http://cd.textfiles.com/simtel/simtel9606/WIN3/GRAPHICS/GWSWN11U.ZIP), Windows 3.x; writes the format
+- [Graphic Workshop Professional](https://www.mindworkshop.com/gwspro.html), Windows
 
 ## Related formats
 
-None recorded yet.
+- [Graphic Workshop Thumbnail](../g/graphic-workshop-thumbnail.md): by the same makers
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

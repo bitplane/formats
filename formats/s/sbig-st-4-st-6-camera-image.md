@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["st4", "st6"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Santa Barbara Instrument Group"]
 first_released: "~1989"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,35 +16,38 @@ registry_ids:
   loc: []
   dexvert: ["st6CompressedAstrocameraBitmap"]
 opened_by: "library"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # SBIG ST-4 / ST-6 camera image
 
-No description yet.
+Pictures from the ST-4 and ST-6, early digital cameras for astronomy by the Santa Barbara Instrument Group (SBIG). The two cameras use different formats.
 
 ## How to recognise it
 
-Names other tools give it: `ST-6 compressed astrocamera bitmap`, `SBIG CCD ST-6/Standard Image :stx:`.
+ST-6 files begin `ST-6 Image` or `ST-6 Compressed Image`. ST-4 files have no signature, but are always 31,680 bytes long.
 
 ## Versions and variants
 
-None recorded yet.
+| Camera | Picture | Layout |
+|---|---|---|
+| ST-4 | 192x165, 8-bit grey | no header; a last row of text |
+| ST-6 | 375x242, 16-bit grey | 2048-byte text header |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads, with conditions |
-| netpbm st4topgm | decodes the picture |
+| Pillow plugin | reads `.st4` only |
+| netpbm st4topgm | reads ST-4 files only |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [CCD Astrocamera formats for SBIG ST4 and ST6](https://web.archive.org/web/20210610121116/http://hwiegman.home.xs4all.nl/fileformats/sbig/sbig.txt), 5 August 2002 (archived copy)
 
 ## Samples
 
@@ -56,11 +59,13 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [SBIG CCDOPS image](../s/sbig-ccdops-image.md): the later, more general kind
 
 ## Technical specification
 
-Not written yet.
+An ST-4 file is the plain picture. A 166th row of text holds a note, the exposure time and details of the telescope.
+
+An ST-6 file has a header of text lines that ends with `End`. The pixels follow, low byte first. When compressed, each row starts with its length and first pixel. Each further byte is the difference from the pixel before; the byte 128 means that a whole 16-bit pixel follows.
 
 ## Open questions and notes
 
@@ -71,4 +76,6 @@ Not written yet.
 - Date: no source
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 394
-- `sources/p3/plug/pillow-netpbm` (survey file; public link needed) (format.py)
+- <https://pypi.org/project/pillow-netpbm/>
+- <https://web.archive.org/web/20210610121116/http://hwiegman.home.xs4all.nl/fileformats/sbig/sbig.txt>
+- <https://netpbm.sourceforge.net/doc/st4topgm.html>

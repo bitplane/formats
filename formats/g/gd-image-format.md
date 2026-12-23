@@ -83,7 +83,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Technical specification
 
-Not written yet.
+From LibGD's source: big-endian. GD 2.x files have a 2-byte signature, width and height, a byte that tells full colour from a palette, the transparent colour, and the palette of 256 colours if there is one. The pixels follow without packing, with one or four bytes each. GD 1.x files begin directly with the width. LibGD calls the format obsolete.
 
 ## Open questions and notes
 
@@ -95,3 +95,4 @@ Not written yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/GD_image_format), CC0
 - [dexvert: `src/format/image/gd.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/gd.js)
 - [pillow: `src/PIL/GdImageFile.py`](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/GdImageFile.py)
+- [LibGD: `gd_gd.c`](https://github.com/libgd/libgd/blob/master/src/gd_gd.c)

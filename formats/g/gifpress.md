@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["gps"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["John Callicotte"]
 first_released: "1994"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["gifpress"]
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["specification", "reverse engineering"]
 ---
 
 # Gifpress
@@ -28,29 +28,23 @@ A GPS file can be decompressed back to a GIF file that is functionally identical
 
 ## How to recognise it
 
-It's not known how to identify a GPS file from its contents, though in limited testing, the bytes `0xff 0xb4` always appeared at offset 2.
+No sure signature. All 21 files that TrID saw have `FF B4 09` at offset 2.
 
 Names other tools give it: `Gifpress GIF`, `Gifpress compressed GIF`.
 
 ## Versions and variants
 
-None recorded yet.
+Only version 1.0 of the program was found.
 
 ## What opens it
 
 No open reader for the full picture was found.
 
-| Program | What it does |
-|---|---|
-| gifpress (run by dexvert, dos) | original program |
-
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Gifpress v1.0](http://cd.textfiles.com/pier/pier06/023/GIFPRESS.ZIP)
+| Program | What it does |
+|---|---|
+| Gifpress (DOS) | original program: turns the file back into a GIF |
 
 ## Documentation
 
@@ -62,17 +56,14 @@ None found yet.
 
 ## Original software
 
-- GIFPRESS; DOS; full program
-- Where: GIFPRESS.EXE is in dexvert's repository; its script names bsa.zip on the SAC archive as the source
-- Best starting point available: a program that writes it
+- [Gifpress 1.0](http://cd.textfiles.com/pier/pier06/023/GIFPRESS.ZIP), DOS, shareware; writes the format
 
 ## Related formats
 
-None recorded yet.
+- [GIF](../g/gif.md): what is inside
+- [GIFBLAST](../g/gifblast.md): another program for the same purpose
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -91,3 +82,4 @@ There's clear evidence that Gifpress uses the Cx data compression toolkit (v2.01
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Gifpress), CC0
 - [dexvert: `src/format/image/gifpress.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/gifpress.js)
 - [dexvert: `dos/GIFPRESS/GIFPRESS.EXE`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/dos/GIFPRESS/GIFPRESS.EXE)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Gifpress compressed GIF bitmap)

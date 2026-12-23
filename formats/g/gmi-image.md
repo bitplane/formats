@@ -16,33 +16,36 @@ registry_ids:
   loc: []
   dexvert: ["gmiImage"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # GMI image
 
-No description yet.
+A texture format known from Game Extractor, a program that opens the files of many games. Which game it is from was not found.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.img`. The first 4 bytes are ` GMI`.
 
 ## Versions and variants
 
-None recorded yet.
+| Bits | Source |
+|---|---|
+| 5-6-5, no transparency | Game Extractor |
+| 4-4-4-4, with transparency | Game Extractor |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| gameextractor | decodes the picture: its source reads 16-bit pixels, with or without transparency |
+| Game Extractor (Java) | reads and writes |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found yet.
 
 ## Samples
 
@@ -50,7 +53,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -58,7 +61,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From Game Extractor: little-endian. A 4-byte signature, width, height, a number that is always 1, 16 bits per pixel, and four masks that tell which bits belong to transparency, red, green and blue. The pixels follow without packing.
 
 ## Open questions and notes
 
@@ -67,4 +70,4 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- `sources/p3/ge/IMG_GMI.java` (survey file; public link needed) (github.com/wattostudios/GameExtractor)
+- [Game Extractor](https://github.com/wattostudios/GameExtractor), file `IMG_GMI.java`

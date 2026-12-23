@@ -32,7 +32,7 @@ Not recorded yet.
 
 | Version | Date | What changed | Source |
 |---|---|---|---|
-| 1.0 | 1994 or later | community specification | [Wikipedia: GeoTIFF](https://en.wikipedia.org/wiki/GeoTIFF) |
+| 1.0 | not found | community specification | [Wikipedia: GeoTIFF](https://en.wikipedia.org/wiki/GeoTIFF), Library of Congress |
 | 1.1 | September 2019 | official OGC standard; works with later map data | [Wikipedia: GeoTIFF](https://en.wikipedia.org/wiki/GeoTIFF) |
 
 "Cloud Optimized GeoTIFF" (COG) is a GeoTIFF arranged so that parts can be read over a network. PRONOM: [fmt/155](https://pronom.nationalarchives.gov.uk/fmt/155).

@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["npy"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["NumPy project"]
 first_released: "~2007"
 date_basis: "estimate, with a sourced limit of >=2006"
 registry_ids:
@@ -16,33 +16,39 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # PyTorch / NumPy NPY image array
 
-No description yet.
+The file format of NumPy, a Python library for arrays of numbers. A file holds one array, which can be a picture.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins with the byte `93` and the text `NUMPY`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | What changed |
+|---|---|
+| 1.0 | first version |
+| 2.0 | the header can be longer than 65,535 bytes |
+| 3.0 | the header is UTF-8 text |
+
+From [NumPy's documentation](https://numpy.org/doc/stable/reference/generated/numpy.lib.format.html). A `.npz` file is a ZIP file of `.npy` files.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| NumPy | decodes the picture |
+| NumPy | reads and writes |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://numpy.org/doc/stable/reference/generated/numpy.lib.format.html>
+- [NumPy: `numpy.lib.format`](https://numpy.org/doc/stable/reference/generated/numpy.lib.format.html), the full layout
 
 ## Samples
 
@@ -50,19 +56,19 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [NumPy](https://numpy.org/), open source
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+After the signature come the version and the length of the header, low byte first. The header is text in the form of a Python dictionary: the number type, the order of the axes, and the size in each direction. The numbers follow, not compressed. Nothing says whether an array is a picture, or which axis is width, height or colour.
 
 ## Open questions and notes
 
-None recorded yet.
+- No link between this format and PyTorch was found in the sources read.
 
 ## Sources
 

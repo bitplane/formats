@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["3df"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["3dfx Interactive"]
 first_released: "~1996"
 date_basis: "estimate, with a sourced limit of >=1995"
 registry_ids:
@@ -16,37 +16,35 @@ registry_ids:
   loc: []
   dexvert: ["glide3DFXTexture"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "reverse engineering"]
+status: researched
+needs: []
 ---
 
 # Glide 3DFX texture (3DF)
 
-No description yet.
+The texture format of Glide, the programming library for the 3dfx Voodoo graphics cards of the 1990s.
 
 ## How to recognise it
+
+Extension `.3df`. Files begin with `3df v1.` (TrID).
 
 Names other tools give it: `Glide 3DFX Texture`, `3DFX texture format`.
 
 ## Versions and variants
 
-None recorded yet.
+The version is in the first line. TrID has seen only version 1.
 
 ## What opens it
 
-No open reader for the full picture was found.
-
 | Program | What it does |
 |---|---|
-| texus (run by dexvert, wine) | original program |
-| 3dfx TexUS library (source published) | original program: the file begins with a "proprietary source code" notice, so check the licence before reuse; which file types read.c accepts was not confirmed |
+| TexUS (3dfx) | original program: shows the files, and writes `.3df` or Targa files |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/Glide_(API)>
-- Notes: TexUS manual, section 4: ASCII header then data
+- [TexUS manual](https://users.cg.tuwien.ac.at/wimmer/view3dx/TEXUS.html), section 4: full description
 
 ## Samples
 
@@ -54,9 +52,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-- TEXUS.EXE; DOS or Windows, not stated which; full program
-- Where: dexvert's script names a DiscMaster copy of TEXUS.EXE
-- Best starting point available: a program that writes it
+- TexUS, for DOS, Windows NT, OS/2 and Unix. Its library's [source code](https://github.com/sezero/glide/tree/master/swlibs/texus2) is published, with a notice that calls it proprietary
 
 ## Related formats
 
@@ -64,12 +60,11 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From the manual: text lines, then pixels. The lines are `3df v1.0`, comments that begin with `#`, `color format:` with a name such as `rgb565`, `lod range:` with the smallest and largest size, and `aspect ratio:`. The pixels of each size follow. For 16-bit colours, the high byte is first.
 
 ## Open questions and notes
 
-- the TexUS manual documents the header
-- the texture data layouts still have to be worked out or read from the manual
+Since the layout is published, a reader should be easy to write. Only the compressed colours (`yiq`) need more study.
 
 ## Sources
 
@@ -78,3 +73,5 @@ Not written yet.
 - <https://raw.githubusercontent.com/sezero/glide/master/swlibs/texus2/lib/read.c>
 - <https://users.cg.tuwien.ac.at/wimmer/view3dx/TEXUS.html>
 - [dexvert: `src/program/image/texus.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/program/image/texus.js)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (3DFX texture format (v1.x))
+- [TexUS manual](https://users.cg.tuwien.ac.at/wimmer/view3dx/TEXUS.html)

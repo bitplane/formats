@@ -16,35 +16,37 @@ registry_ids:
   loc: []
   dexvert: ["glPaintPIC"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "original software", "reverse engineering"]
 ---
 
 # GLPaint PIC
 
-No description yet.
+A picture format known from sample files with the extension `.pic`. The program that it is named after, GLPaint, was not found.
 
 ## How to recognise it
+
+Extension `.pic`.
 
 Names other tools give it: `GLPaint PIC`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 No open reader for the full picture was found.
 
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
 | Program | What it does |
 |---|---|
-| graphicWorkshopProfessional (run by dexvert, win7) | another old program |
-
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+| Graphic Workshop Professional (Windows, commercial) | converts it, according to dexvert |
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found yet.
 
 ## Samples
 
@@ -52,10 +54,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-- Graphic Workshop Professional; Windows 32-bit; viewer; a third party's
-- Where: no copy found by title on archive.org
-- Best starting point available: only a viewer or converter
-- Remark: the copy named in dexvert's script
+[Graphic Workshop Professional](http://www.mindworkshop.com/gwspro.html) can only be used as a viewer.
 
 ## Related formats
 
@@ -67,7 +66,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #819 (GLPaint PIC)
+The PNGCrushCS project has this format on its to-do list, as issue 819.
 
 ## Sources
 

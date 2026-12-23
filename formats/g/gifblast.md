@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["gfb"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["Isaac Dimitrovsky"]
 first_released: "1992"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["gifblast"]
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["specification"]
 ---
 
 # GIFBLAST
@@ -34,25 +34,21 @@ Names other tools give it: `GIFBLAST bitmap`.
 
 ## Versions and variants
 
-None recorded yet.
+| Third byte | Version | Source |
+|---|---|---|
+| `10` | 1.0 | ArchiveTeam wiki |
+| `11` | 1.1 | ArchiveTeam wiki |
+| `20` | 2.0 | ArchiveTeam wiki |
 
 ## What opens it
 
 No open reader for the full picture was found.
 
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
 | Program | What it does |
 |---|---|
-| gifblast (run by dexvert, dos) | original program: turns GFB back into GIF |
-
-This comes from an independent secondary source. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [GIFBLAST v1.0](http://cd.textfiles.com/swextrav4/swextrav4-2/grview/gifblast.zip) - DOS binary
-- [GIFBLAST v1.1](http://cd.textfiles.com/pier/pier01/001a/gfb101.zip) - DOS binary + source code
-- [GIFBLAST v2.0](http://cd.textfiles.com/svemerald/CDR15/GIFBLAST.ZIP) - DOS binary
+| GIFBLAST (DOS) | original program: with `-D` it turns the file back into a GIF |
 
 ## Documentation
 
@@ -64,14 +60,13 @@ None found yet.
 
 ## Original software
 
-- GIFBLAST; DOS; full program
-- Where: GIFBLAST.EXE is in dexvert's repository; on archive.org
-- Exports: its own decompress switch (-D) gives the unpacked file back
-- Best starting point available: a program that writes it
+- [GIFBLAST 1.0](http://cd.textfiles.com/swextrav4/swextrav4-2/grview/gifblast.zip) and [2.0](http://cd.textfiles.com/svemerald/CDR15/GIFBLAST.ZIP), DOS; write the format
+- [GIFBLAST 1.1](http://cd.textfiles.com/pier/pier01/001a/gfb101.zip), DOS, with source code
 
 ## Related formats
 
-None recorded yet.
+- [GIF](../g/gif.md): what is inside
+- [Gifpress](../g/gifpress.md): another program for the same purpose
 
 ## Technical specification
 
@@ -79,8 +74,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- packed GIF with the original unpacker at hand, so output can be compared byte by byte
-- Other work: PNGCrushCS open issue #550 (GIFBLAST (GFB))
+The source code of version 1.1 is in the download above. It should show the layout, but was not opened.
 
 ## Sources
 

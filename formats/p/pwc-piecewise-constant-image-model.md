@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["pwc"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Paul Ausbeck, Caravian"]
 first_released: "~1998"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # PWC (Piecewise-Constant Image Model)
@@ -26,18 +26,18 @@ PWC (Piecewise-Constant Image Model) is a compressed raster image file format. I
 
 ## How to recognise it
 
-Not recorded yet.
+Begins `4yVa` (TrID, from 15 files).
 
 ## Versions and variants
 
-None recorded yet.
+Only one version is known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: own decoder with a bitstream specification; not independently checked |
-| XnView | needs a closed or Windows-only part |
+| PNGCrushCS | reads and writes; its author says the files match those of the original encoder exactly |
+| XnView | needs a plugin and Windows; the ArchiveTeam wiki says it shows most files wrongly |
 
 PNGCrushCS says its layout came from: vendor's own software (pwcencode 1.5.1).
 
@@ -49,15 +49,11 @@ Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
 - <http://www.caravian.com/research/index.htm> → [pwc.zip](http://www.caravian.com/research/packages/pwc.zip) (Windows binaries)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) (Does not seem to correctly display most PWC images.)
 
 ## Documentation
 
-- Notes: method published: Ausbeck, Proc. IEEE 88(11), 2000, pp. 1779-1789; no file-format document found
-
-### More links
-
-- <http://www.caravian.com/research/index.htm>
+- [PNGCrushCS: PWC bitstream specification](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Pwc/SPEC.md), worked out from the original programs
+- [Caravian: PWC research page](http://www.caravian.com/research/index.htm), with a list of papers on the method
 
 ## Samples
 
@@ -65,15 +61,15 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [pwc.zip](http://www.caravian.com/research/packages/pwc.zip): the encoder and decoder for Windows
 
 ## Related formats
 
-None recorded yet.
+- [GIF](../g/gif.md): the format it was meant to replace on web pages
 
 ## Technical specification
 
-Not written yet.
+The layout comes only from PNGCrushCS, whose author worked it out from the original encoder (version 1.5.1), decoder and library. Low byte first. The header gives the height, width, bits per pixel (1, 4 or 8) and options, then a palette of blue, green and red. The picture is one stream of arithmetic coding. The coder guesses each pixel from its neighbours and can skip over areas of one colour.
 
 ## Open questions and notes
 
@@ -86,3 +82,5 @@ None recorded yet.
 - <https://github.com/Hawkynt/PNGCrushCS/tree/main/Hawkynt.FileFormats.Images/Formats/Pwc>
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 148
 - <https://dblp1.uni-trier.de/rec/journals/pieee/Ausbeck00.html>
+- <http://www.caravian.com/research/index.htm>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Piecewise-Constant Image Model bitmap)

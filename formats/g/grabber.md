@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["com", "exe"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Gerald A. Monroe"]
 first_released: "1987"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["grabber"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # GRABBER
@@ -56,20 +56,35 @@ Names other tools give it: `GRABBER COM`, `deark: grabber`.
 
 ## Versions and variants
 
-None recorded yet.
+The ArchiveTeam wiki has a list of versions by year; see the technical specification below.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture: most .com files up to version 3.35 and most .exe files; some versions between are refused |
-| dosEXEScreenshot (run by dexvert, dos) | another old program |
+| the file itself, on DOS | shows its picture |
+| deark | reads most `.com` files up to version 3.35 and most `.exe` files; some versions between are not read |
+| tools that come with GRABBER 3.87 and later | convert to GIF, PCX and others |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
+## Documentation
 
-Not all of these have been checked against the table above.
+None found yet.
+
+## Samples
+
+- Versions 3.90 and earlier include some DEMO*.EXE or DEMO*.COM sample files.
+- [AMENU310.ZIP](http://cd.textfiles.com/nightowl/nopv06/029A/AMENU310.ZIP) → SCREEN_?.COM
+- [gas06.zip](http://cd.textfiles.com/ultimateswco/gas/gas06.zip) → SCREEN_A.COM
+- [ANDANTE.ZIP](http://cd.textfiles.com/soundsensations/MIDIFILE/ZIPFILES/ANDANTE.ZIP) → README.COM
+- [BIBLMIND.ZIP](http://cd.textfiles.com/psl/pslv3nv03/HOME/DOS/BIBLE_GA/BIBLMIND.ZIP) → README.COM
+- [fedjobs.zip](http://cd.textfiles.com/ccbcurrsh1/textfile/fedjobs.zip) → FJOBS.ZIP → DEMO.ZIP → SCREEN??.COM
+- [Solar Heaven](https://archive.org/details/SolarHeaven) → olddemo/scr*.exe
+- [GRABBER.ZIP](https://archive.org/download/RBBSIABOX/RBBSIABOX31.cdr/HDNO/GRABBER.ZIP) → *.COM, excluding GRABBER.COM
+- [dexvert samples: grabber](https://sembiance.com/fileFormatSamples/image/grabber/)
+
+## Original software
 
 - GRABBER
   - v2.10 (with samples): [RBBS in a Box - Ver 3.1, Number 1](https://archive.org/details/RBBSIABOX) → HDNO/GRABBER.ZIP
@@ -106,33 +121,11 @@ Not all of these have been checked against the table above.
 
 The GRABBER distribution (at least v3.87+) includes utilities for converting to common formats such as [GIF](../g/gif.md) and [PCX](../p/pcx.md).
 
-## Documentation
-
-None found yet.
-
-## Samples
-
-- Versions 3.90 and earlier include some DEMO*.EXE or DEMO*.COM sample files.
-- [AMENU310.ZIP](http://cd.textfiles.com/nightowl/nopv06/029A/AMENU310.ZIP) → SCREEN_?.COM
-- [gas06.zip](http://cd.textfiles.com/ultimateswco/gas/gas06.zip) → SCREEN_A.COM
-- [ANDANTE.ZIP](http://cd.textfiles.com/soundsensations/MIDIFILE/ZIPFILES/ANDANTE.ZIP) → README.COM
-- [BIBLMIND.ZIP](http://cd.textfiles.com/psl/pslv3nv03/HOME/DOS/BIBLE_GA/BIBLMIND.ZIP) → README.COM
-- [fedjobs.zip](http://cd.textfiles.com/ccbcurrsh1/textfile/fedjobs.zip) → FJOBS.ZIP → DEMO.ZIP → SCREEN??.COM
-- [Solar Heaven](https://archive.org/details/SolarHeaven) → olddemo/scr*.exe
-- [GRABBER.ZIP](https://archive.org/download/RBBSIABOX/RBBSIABOX31.cdr/HDNO/GRABBER.ZIP) → *.COM, excluding GRABBER.COM
-- [dexvert samples: grabber](https://sembiance.com/fileFormatSamples/image/grabber/)
-
-## Original software
-
-None recorded yet.
-
 ## Related formats
 
 None recorded yet.
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

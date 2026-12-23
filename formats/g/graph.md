@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["all"]
 mime_types: []
 platforms: ["Atari 8-bit"]
-developers: []
+developers: ["Adam Bienias"]
 first_released: "?1985"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,35 +16,29 @@ registry_ids:
   loc: []
   dexvert: ["all"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # Graph
 
-Graph is a raster graphics format associated with the Atari platform of computers.
+A picture format of `GRAPH.COM`, a program for the Atari 8-bit computers by Adam Bienias. The picture is made like a text screen, with characters whose shapes are pieces of the picture.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.all`. There is no signature. The size is 989 bytes plus a multiple of 1,024.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: screen of 24 lines, each with its own font |
+| RECOIL | decodes the picture; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
@@ -56,7 +50,7 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -64,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: 24 bytes that say which character set each line uses, one to eight character sets of 1,024 bytes, 960 bytes with the characters on the screen, and 5 colours.
 
 ## Open questions and notes
 

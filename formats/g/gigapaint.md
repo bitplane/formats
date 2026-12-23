@@ -16,35 +16,40 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # GigaPaint (C64)
 
-No description yet.
+GigaPaint is a paint program for the Commodore 64.
 
 ## How to recognise it
 
-Not recorded yet.
+| Extension | Kind | Size | Source |
+|---|---|---|---|
+| `.gih` | two colours | 8,002 bytes | RECOIL |
+| `.gig` | more colours | 9,002 bytes, or as a Koala picture | RECOIL |
+
+There is no signature.
 
 ## Versions and variants
 
-None recorded yet.
+See the table above.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: GIG and GIH |
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: own claims: written files checked with recoil2png, IrfanView |
+| RECOIL | decodes the picture: both kinds; read only |
+| PNGCrushCS (C#) | reads and writes |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -52,7 +57,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -60,7 +65,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: a 2-byte load address and the plain bitmap. In 9,002-byte files, 1,000 bytes with two colours for each block follow. RECOIL also reads `.gig` files with the layout of Koala pictures.
 
 ## Open questions and notes
 
@@ -72,3 +77,4 @@ None recorded yet.
 - [recoil: `formats.xml` line 630](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/formats.xml#L630)
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/GigaPaint`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/GigaPaint)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 172
+- [RECOIL: `recoil.fu` line 22082](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L22082)

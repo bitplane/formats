@@ -16,36 +16,42 @@ registry_ids:
   loc: []
   dexvert: ["godotBitmapsContainer"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "specification", "samples"]
 ---
 
 # Godot texture (STEX / CTEX)
 
-No description yet.
+The texture files that the game engine Godot makes when it imports a picture. They are for the engine's own use.
 
 ## How to recognise it
 
-Not recorded yet.
+| Signature | Meaning | Source |
+|---|---|---|
+| `GDST` | Godot 3 | GDRE Tools |
+| `GD3T`, `GDAT` | Godot 3, 3D textures and lists of textures | GDRE Tools |
+| `GST2` | Godot 4 | GDRE Tools |
+| `GSTL` | Godot 4, 3D textures and others | GDRE Tools |
+
+Extension `.stex` or `.ctex`; Godot 4 uses `.ctex`.
 
 ## Versions and variants
 
-None recorded yet.
+See the table above.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GDRE Tools (gdsdecomp, MIT) | decodes the picture: loads the texture files of Godot 3 and 4 and saves them as pictures |
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: layout from: published spec; no outside check claimed |
-
-PNGCrushCS says its layout came from: published spec.
+| [GDRE Tools](https://github.com/GDRETools/gdsdecomp) (C++) | loads textures of Godot 3 and 4 and saves them as pictures |
+| PNGCrushCS (C#) | decodes the picture |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-None found yet.
+- [Godot: CompressedTexture2D](https://docs.godotengine.org/en/stable/classes/class_compressedtexture2d.html)
+- [GDRE Tools: `texture_loader_compat.cpp`](https://github.com/GDRETools/gdsdecomp/blob/master/compat/texture_loader_compat.cpp), source code
 
 ## Samples
 
@@ -53,15 +59,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Godot](https://godotengine.org/), open source; writes the format
 
 ## Related formats
 
-None recorded yet.
+- [PNG](../p/png.md), [WebP](../w/webp.md): may be inside
 
 ## Technical specification
 
-Not written yet.
+GDRE Tools' source shows that the header has flags for how the pixels are stored: as a PNG or WebP picture, or in another form.
 
 ## Open questions and notes
 
@@ -72,3 +78,4 @@ None recorded yet.
 - Date: no source
 - <https://github.com/GDRETools/gdsdecomp/blob/master/compat/texture_loader_compat.cpp>
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/GodotTexture`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/GodotTexture)
+- [Godot: CompressedTexture2D](https://docs.godotengine.org/en/stable/classes/class_compressedtexture2d.html)

@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["ppm"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Pixelstorm"]
 first_released: "~1998"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["pumaStreetSoccerPPM"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Puma Street Soccer PPM
@@ -45,25 +45,19 @@ Names other tools give it: `Puma Street Soccer PPM bitmap`, `deark: pss_ppm (PSS
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture: "an encrypted variant of PPM", signature PX |
+| deark | reads |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [deark](https://entropymine.com/deark/)
-
 ## Documentation
 
-None found yet.
+The layout below is the only description found.
 
 ## Samples
 
@@ -77,7 +71,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+Netpbm's binary PPM: the same layout, not scrambled.
 
 ## Technical specification
 

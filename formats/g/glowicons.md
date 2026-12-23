@@ -6,7 +6,7 @@ kinds: ["icon or cursor"]
 extensions: ["info"]
 mime_types: []
 platforms: ["Amiga"]
-developers: []
+developers: ["Matt Chaput"]
 first_released: "~1999"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["glowIcon"]
 opened_by: "library"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: ["date"]
 ---
 
 # GlowIcons
@@ -38,30 +38,21 @@ Names other tools give it: `Amiga GlowIcon`, `deark: amigaicon (Amiga Workbench 
 
 ## Versions and variants
 
-None recorded yet.
+Used by AmigaOS 3.5, 3.9 and 4.0 (Wikipedia).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads |
 | deark | decodes the picture |
+| Pillow plugin (third party) | reads |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [deark](https://entropymine.com/deark/)
-
 ## Documentation
 
-- <http://www.evillabs.net/index.php/Amiga_Icon_Formats>
-
-### More links
-
-- [NewIcons](https://en.wikipedia.org/wiki/NewIcons) - Also has information about GlowIcons
+- [Amiga Icon Formats](http://www.evillabs.net/index.php/Amiga_Icon_Formats), 2002: full description
+- [Wikipedia: NewIcons](https://en.wikipedia.org/wiki/NewIcons), which also covers GlowIcons
 
 ## Samples
 
@@ -71,15 +62,14 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- AmigaOS 3.5 and later
 
 ## Related formats
 
-None recorded yet.
+- [Amiga Workbench icon](../a/amiga-workbench-icon.md): the older format, also in the file
+- [NewIcons](../n/newicons.md): another extension of it
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -106,3 +96,4 @@ None recorded yet.
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/GlowIcons), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 21
+- [Wikipedia: NewIcons](https://en.wikipedia.org/wiki/NewIcons)

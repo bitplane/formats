@@ -6,7 +6,7 @@ kinds: ["raster and vector"]
 extensions: ["drw"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["PeachWare"]
 first_released: "1995"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["specification", "samples", "reverse engineering"]
 ---
 
 # PWDraw
@@ -30,7 +30,7 @@ DRW files are observed to start with bytes (hex) `20 03 84 03`. Non-empty files 
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
@@ -44,7 +44,7 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
@@ -59,11 +59,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+Not known, apart from the bytes at the start.
 
 ## Open questions and notes
 
@@ -73,3 +73,4 @@ Not written yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/PWDraw>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PWDraw), CC0
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (PWDraw drawing, from 3 files)

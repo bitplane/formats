@@ -16,33 +16,35 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # GRASS raster / ASCII grid
 
-No description yet.
+A text format for tables of heights and other values, used by the map program GRASS GIS to exchange its raster maps. Each number is one square on the map.
 
 ## How to recognise it
 
-Not recorded yet.
+No signature. The first lines are names with numbers, such as `north:`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GDAL | decodes the picture: the ASCII grid only; GRASS's own raster maps need the separate gdal-grass plugin |
+| GRASS GIS | original program: `r.in.ascii` and `r.out.ascii` read and write it |
+| GDAL | reads |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/GRASS_GIS>
+- [GRASS GIS: r.in.ascii](https://grass.osgeo.org/grass-stable/manuals/r.in.ascii.html)
+- [GDAL: GRASS ASCII Grid](https://gdal.org/en/stable/drivers/raster/grassasciigrid.html)
 
 ## Samples
 
@@ -50,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [GRASS GIS](https://grass.osgeo.org/), open source; writes the format
 
 ## Related formats
 
@@ -58,13 +60,15 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+A few lines tell the edges of the area and the number of rows and columns. The numbers follow, row by row. See the manual.
 
 ## Open questions and notes
 
-None recorded yet.
+GRASS GIS keeps its own maps in a different form, in several files. GDAL needs a separate plug-in for those.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/GRASS_GIS>
 - [gdal: `doc/source/drivers/raster/grass.rst`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/grass.rst)
+- [GRASS GIS: r.in.ascii](https://grass.osgeo.org/grass-stable/manuals/r.in.ascii.html)
+- [GDAL: GRASS ASCII Grid](https://gdal.org/en/stable/drivers/raster/grassasciigrid.html)

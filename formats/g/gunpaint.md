@@ -16,45 +16,37 @@ registry_ids:
   loc: []
   dexvert: ["gunpaint"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Gunpaint
 
-Gunpaint is a graphics program for the Commodore 64.
+Gunpaint is a paint program for the Commodore 64. It shows two pictures in turn, which gives the eye more colours. A picture is 296 by 200 pixels.
 
 ## How to recognise it
 
-`.gun` files are exactly 33603 bytes long and start with `0x0040`
+Extension `.gun` or `.ifl`. Files are 33,603 bytes long (RECOIL also accepts 33,602) and begin with `00 40`, the load address.
 
 Names other tools give it: `IFLI :gun:`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
+| RECOIL | decodes the picture; read only |
 | view64 | decodes the picture |
-| RECOIL | decodes the picture: two blended FLI frames, two sizes |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [Gunpaint](https://csdb.dk/release/?id=182017)
+None found yet.
 
 ## Samples
 
@@ -62,15 +54,16 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Gunpaint](https://csdb.dk/release/?id=182017), Commodore 64 (CSDb blocks automated requests, so this was not opened again)
 
 ## Related formats
 
-None recorded yet.
+- [Flexible Line Interpretation](../f/flexible-line-interpretation.md): the graphics trick that it uses
+- [Funpaint](../f/funpaint.md): a similar format
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: the first picture's screen colours are at offset 2 and its bitmap at offset 8,194. The second picture has them at offsets 17,410 and 25,602. Both share the colours at offset 16,386, and the background colours for each line, from offset 16,209.
 
 ## Open questions and notes
 

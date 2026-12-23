@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["grs", "grf"]
 mime_types: []
-platforms: ["Golden Software, DOS"]
-developers: []
+platforms: []
+developers: ["Golden Software"]
 first_released: "~1990"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["gsDrawDrawing"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # GS Draw drawing
 
-No description yet.
+A drawing format by Golden Software, the maker of the map program Surfer. The program that wrote it was not found.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.grf` (TrID) or `.grs` (dexvert). Files begin with `GS Draw File:  Copyright Golden Software Inc.` (TrID, from 2 files).
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
@@ -42,16 +42,15 @@ None found yet.
 
 ## Samples
 
-- TrID's definition was made from 2 files
+None recorded yet.
 
 ## Original software
 
-- Best starting point available: nothing found yet
-- Remark: Surfer 6, 7 and 9 by the same maker are on archive.org; no link to this file was checked
+Versions 6, 7 and 9 of Surfer are on archive.org, but whether they write this file was not checked.
 
 ## Related formats
 
-None recorded yet.
+- [Golden Software Surfer grid](../g/golden-software-surfer-grid.md): by the same makers
 
 ## Technical specification
 

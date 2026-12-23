@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["art"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["GST Technology", "Greenstreet Software"]
 first_released: "1991"
 date_basis: "sourced"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["specification", "samples", "reverse engineering"]
 ---
 
 # GST ART
 
-GST Technology based in the United Kingdom, developed drawing software in the early 1990's to be a companion to its DTP software. GST Designworks, 1st Design, then PressworksDraw. (source: <https://ia800907.us.archive.org/view_archive.php?archive=/22/items/PUBSUITE99/PUBSUITE99.ISO&file=GSTABOUT.HTM)> Software engine was licensed to other distributors using names like, GSP DesignWorks, IMSI TurboDraw, NEBS DesignMagic, WizardWorks CompuWorks Designer.  (source: <https://web.archive.org/web/19970222164645/http://www.gstsoft.com/drawlist.htm)> Later in 2001 GST merged with eGames of Europe to form Greenstreet Software, where they released Greenstreet Draw,  (source: <http://www.bmsoftware.com/greenstreetdraw3.htm)>
+ART is the drawing format of programs by GST, a British company: GST DesignWorks, 1st Design and PressworksDraw. GST later became Greenstreet Software.
 
 ## How to recognise it
 
@@ -30,12 +30,12 @@ Drawing software for these titles produce a vector based drawing file format wit
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
+| Version | How to tell | Source |
 |---|---|---|
-| GST Art File | 1 | [fmt/1877](https://pronom.nationalarchives.gov.uk/fmt/1877) |
-| GST Art File | 2 | [fmt/1878](https://pronom.nationalarchives.gov.uk/fmt/1878) |
+| 1 | `GST:ART` at offset 16 | [PRONOM fmt/1877](https://pronom.nationalarchives.gov.uk/fmt/1877) |
+| 2 | Microsoft compound file | [PRONOM fmt/1878](https://pronom.nationalarchives.gov.uk/fmt/1878) |
+
+The second kind has its own page: [Greenstreet drawing](../g/greenstreet-drawing.md).
 
 ## What opens it
 
@@ -43,7 +43,7 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-- Notes: none found; PRONOM fmt/1877 and fmt/1878 have signatures
+None found yet.
 
 ## Samples
 
@@ -51,25 +51,17 @@ None recorded yet.
 
 ## Original software
 
-- GSP DesignWorks 3.5, Greenstreet Publishing Suite 99, Draw 4; Windows; full program
-- Where: no copy found (archive.org title search: 1st design OR "gst")
-- Best starting point available: a program that writes it
+- [Greenstreet Publishing Suite 99](https://archive.org/details/PUBSUITE99), Windows, archive.org
+- [GSP DesignWorks 3.5](https://archive.org/details/GSPVarietyPack), Windows, archive.org
+- [Greenstreet Draw 4](https://archive.org/details/draw-4_202403), Windows, archive.org
 
 ## Related formats
 
-None recorded yet.
+- [Greenstreet drawing](../g/greenstreet-drawing.md): the second kind
 
 ## Technical specification
 
 Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Software & Samples
-
-- [Greenstreet Publishing Suite 99](https://archive.org/details/PUBSUITE99)
-- [GSP DesignWorks 3.5](https://archive.org/details/GSPVarietyPack)
-- [Greenstreet Draw 4](https://archive.org/details/draw-4_202403)
 
 ## Open questions and notes
 
@@ -80,4 +72,4 @@ What the ArchiveTeam wiki says:
 - Date: <http://fileformats.archiveteam.org/wiki/GST_ART>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/GST_ART), CC0
 - <https://pronom.nationalarchives.gov.uk/fmt/1877>
-- `sources/p2/orig.json` (survey file; public link needed)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Greenstreet Art drawing (old))

@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["cm", "pzl"]
 mime_types: []
 platforms: ["Unix/X11"]
-developers: []
+developers: ["Don Bennett"]
 first_released: "~1988"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["x11Puzzle"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # Puzzle image (X11)
@@ -32,15 +32,16 @@ Names other tools give it: `deark: xpuzzle`, `Puzzle :pzl:`.
 
 ## Versions and variants
 
-None recorded yet.
+Only one version is known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | wuimg | decodes the picture |
-| deark | decodes the picture: size, palette and 8-bit pixels |
+| deark | reads |
 | XnView | named in its format list, depth unknown |
+| Netpbm ppmtopuzz | writes only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -49,36 +50,28 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): ppmtopuzz (write only)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) (apparently requires the file extension to be ".pzl")
-- [puzzle source code and man page](ftp://ftp.x.org/pub/unsupported/programs/puzzle/)
-- [deark](https://entropymine.com/deark/)
+- [puzzle source code and man page](https://xorg.freedesktop.org/archive/unsupported/programs/puzzle/)
 
 ## Documentation
 
-The format is described in a comment in the picture.c file from the source code.
-- <ftp://ftp.x.org/pub/unsupported/programs/puzzle/picture.c>
-
-### More links
-
-- [15 puzzle](https://en.wikipedia.org/wiki/15_puzzle)
+- [puzzle source code: `picture.c`](https://xorg.freedesktop.org/archive/unsupported/programs/puzzle/picture.c), with the layout in a comment
 
 ## Samples
 
-- [mandrill.cm](ftp://ftp.x.org/pub/unsupported/programs/puzzle/mandrill.cm)
+- [mandrill.cm](https://xorg.freedesktop.org/archive/unsupported/programs/puzzle/mandrill.cm)
 - [dexvert samples: x11Puzzle](https://sembiance.com/fileFormatSamples/image/x11Puzzle/)
 
 ## Original software
 
-None recorded yet.
+- [puzzle source code](https://xorg.freedesktop.org/archive/unsupported/programs/puzzle/); the program only reads the format
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+High byte first. The header holds the width and height, four bytes each, and one byte for the number of colours, where 0 means 256. The palette has three bytes per colour: red, green, blue. The picture follows, one byte per pixel.
 
 What the ArchiveTeam wiki says:
 
@@ -97,3 +90,5 @@ None recorded yet.
 - [dexvert: `src/format/image/x11Puzzle.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/x11Puzzle.js)
 - [deark: `modules/misc2.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 376
+- <https://xorg.freedesktop.org/archive/unsupported/programs/puzzle/picture.c>
+- <https://netpbm.sourceforge.net/doc/ppmtopuzz.html>

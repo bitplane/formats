@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["animation"]
 extensions: ["gl"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS", "Amiga"]
+developers: ["Doug Wolfgram", "John Bridges"]
 first_released: "~1986"
 date_basis: "estimate, with a sourced limit of <=1986"
 registry_ids:
@@ -16,34 +16,43 @@ registry_ids:
   loc: []
   dexvert: ["grasp"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # GRASP GL
 
-No description yet.
+GL is the animation format of GRASP, the first multimedia program for the IBM PC. A `.gl` file is a collection of pictures, fonts and a script that tells how to show them.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.gl`. There is no signature. Files for the Amiga begin with `41 47 01 00` (deark).
+
+Names other tools give it: `GRASP animation`, `GRASP GL`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 1.10c | September 1986 | | [Wikipedia: Graphics Animation System for Professionals](https://en.wikipedia.org/wiki/Graphics_Animation_System_for_Professionals) |
+| 2.0 | 1987 | no longer shareware | [Wikipedia: Graphics Animation System for Professionals](https://en.wikipedia.org/wiki/Graphics_Animation_System_for_Professionals) |
+| 4.0 | February 1991 | can use FLI and FLC films | [Wikipedia: Graphics Animation System for Professionals](https://en.wikipedia.org/wiki/Graphics_Animation_System_for_Professionals) |
+| MultiMedia GRASP 1.0 | June 1993 | true colour | [Wikipedia: Graphics Animation System for Professionals](https://en.wikipedia.org/wiki/Graphics_Animation_System_for_Professionals) |
+
+These are versions of the program.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| vibe2avi (AI-written decoder in dexvert) | decodes the picture |
-| deark | unpacks the pictures inside: takes the stored files (pictures, fonts, scripts) out of the library; does not play the animation |
+| deark | takes the pictures, fonts and scripts out; does not play the animation |
+| vibe2avi (AI-written decoder in dexvert) | makes a film |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/Graphics_Animation_System_for_Professionals>
+- [Wikipedia: GRASP](https://en.wikipedia.org/wiki/Graphics_Animation_System_for_Professionals)
 
 ## Samples
 
@@ -55,11 +64,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [FLI / FLC (Autodesk Animator)](../f/fli-flc.md): used by later versions
 
 ## Technical specification
 
-Not written yet.
+From deark: little-endian on the PC. A 2-byte length of the list, then 17 bytes for each file: where it starts and its name (13 bytes). Each file has its length (4 bytes) in front.
 
 ## Open questions and notes
 
@@ -70,3 +79,4 @@ None recorded yet.
 - Date: <https://en.wikipedia.org/wiki/Graphics_Animation_System_for_Professionals>
 - [dexvert: `src/format/video/grasp.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/video/grasp.js)
 - [deark: `modules/grasp.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/grasp.c)
+- [Wikipedia: Graphics Animation System for Professionals](https://en.wikipedia.org/wiki/Graphics_Animation_System_for_Professionals)

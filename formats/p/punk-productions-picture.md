@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "samples", "reverse engineering", "original software"]
 ---
 
 # Punk Productions Picture
 
-No description yet.
+A picture format known only from XnView's list, where it is called "Punk Productions Picture". Which program made it was not found.
 
 ## How to recognise it
 
-Not recorded yet.
+No signature is known. The extension `.ppp` is also used by Pro Pixel 2D for palettes.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found.
 
 ## Samples
 
@@ -54,15 +54,15 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+Not known.
 
 ## Open questions and notes
 
-None recorded yet.
+- TrID, PNGCrushCS, dexvert, deark and RECOIL were searched and do not know this format.
 
 ## Sources
 

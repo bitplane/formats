@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["art"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["GST Technology", "Greenstreet Software"]
 first_released: "~1994"
 date_basis: "estimate, with a sourced limit of <=2001"
 registry_ids:
@@ -16,36 +16,37 @@ registry_ids:
   loc: []
   dexvert: ["greenstreetDrawing"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "reverse engineering"]
 ---
 
 # Greenstreet drawing
 
-No description yet.
+The drawing format of the later programs of GST and Greenstreet Software, such as Draw 3 and DesignWorks. It is the second kind of [GST ART](../g/gst-art.md).
 
 ## How to recognise it
+
+Extension `.art`. Files are Microsoft compound files, which begin with `D0 CF 11 E0`.
 
 Names other tools give it: `Greenstreet Art drawing`.
 
 ## Versions and variants
 
-None recorded yet.
+PRONOM calls it GST Art File 2: [fmt/1878](https://pronom.nationalarchives.gov.uk/fmt/1878).
 
 ## What opens it
 
 No open reader for the full picture was found.
 
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
 | Program | What it does |
 |---|---|
 | dexvert | identifies only |
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
-- Notes: none found; PRONOM fmt/1877 and fmt/1878 cover GST Art, one version being an OLE file
+None found yet.
 
 ## Samples
 
@@ -54,13 +55,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-- Draw 3 (2001); Windows 32-bit; full program
-- Where: Draw 3 (Greenstreet)(2001) on archive.org
-- Best starting point available: a program that writes it
+- [Draw 3](https://archive.org/details/draw-3-greenstreet-2001) (2001), Windows, archive.org
 
 ## Related formats
 
-None recorded yet.
+- [GST ART](../g/gst-art.md): the same family
 
 ## Technical specification
 
@@ -76,3 +75,5 @@ None recorded yet.
 - [dexvert: `src/format/image/greenstreetDrawing.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/greenstreetDrawing.js)
 - <https://pronom.nationalarchives.gov.uk/fmt/1878>
 - <https://archive.org/details/draw-3-greenstreet-2001>
+- [PRONOM: GST Art File 2](https://pronom.nationalarchives.gov.uk/fmt/1878)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Greenstreet Art drawing)

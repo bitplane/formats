@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["gigaCad"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Giga Cad
@@ -26,31 +26,25 @@ Giga Cad is a graphics program for the Commodore 64.
 
 ## How to recognise it
 
+Extension `.gcd`, also `.mon`. Files are 8,002 or 8,194 bytes long. There is no signature. [Generic CADD](../g/generic-cadd.md) also uses `.gcd`.
+
 Names other tools give it: `Gigacad Hires :gcd:`.
 
 ## Versions and variants
 
-None recorded yet.
+Version 2.0 of the program is known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: 8,002 or 8,194 bytes, one-colour bitmap |
+| RECOIL | decodes the picture; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [Giga Cad v2.0](https://csdb.dk/release/?id=178950)
+None found yet.
 
 ## Samples
 
@@ -58,7 +52,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Giga Cad 2.0](https://csdb.dk/release/?id=178950), Commodore 64 (CSDb blocks automated requests, so this was not opened again)
 
 ## Related formats
 
@@ -66,7 +60,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: a 2-byte load address, then the plain Commodore 64 bitmap, 320 by 200 pixels, in blocks of 8 by 8. Two colours; they are not stored.
 
 ## Open questions and notes
 

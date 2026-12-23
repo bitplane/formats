@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["grf"]
 mime_types: []
-platforms: ["Amstrad CPC"]
+platforms: ["Amstrad PCW"]
 developers: []
 first_released: "?1988"
 date_basis: "unsourced estimate"
@@ -16,37 +16,33 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # GRF (Amstrad)
 
-GRF is an uncompressed monochrome raster image format, associated with The Desktop Publisher software on Amstrad PCW computers.
+GRF is a simple black-and-white picture format of The Desktop Publisher, a program for the Amstrad PCW computers.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.grf`. There is no signature; the size of the file must fit the width and height.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: "experimental" layout, in its own words; not independently checked |
-
-PNGCrushCS says its layout came from: published spec (a third-party description, "reconstructed experimentally").
+| PNGCrushCS (C#) | reads and writes; made from the description below |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- [The GRF image format](http://www.chiark.greenend.org.uk/~jacobn/cpm/mdaspec.html#grf)
-
-- Notes: mdaspec, section GRF (uncompressed)
+- [The GRF image format](http://www.chiark.greenend.org.uk/~jacobn/cpm/mdaspec.html#grf): worked out by experiment, says its author
 
 ## Samples
 
@@ -54,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -62,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From the description: width and height (2 bytes each), then one bit per pixel, line by line. Each line fills whole bytes. No compression.
 
 ## Open questions and notes
 

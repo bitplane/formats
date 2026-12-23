@@ -138,7 +138,6 @@
 | 1985 | [GEM VDI Metafile](formats/g/gem-vdi-metafile.md) | gem gdi | vector | AI-written decoder only |
 | ~1985 | [Generic CADD](formats/g/generic-cadd.md) | gcd | vector | nothing found |
 | ~1985 | [Golden Software Surfer grid](formats/g/golden-software-surfer-grid.md) | grd | scientific or geospatial | open tool |
-| ~1985 | [Gould scanner image](formats/g/gould-scanner-image.md) | gould | raster | library |
 | ?1985 | [Graph](formats/g/graph.md) | all | raster | open tool |
 | ~1985 | [GraphOn compressed raster](formats/g/graphon-compressed-raster.md) | go | raster | nothing found |
 | 1985 | [GRIB](formats/g/grib.md) | grb | scientific or geospatial | open tool |
@@ -501,6 +500,7 @@
 | ~1990 | [GeoWorks GEOS background](formats/g/geoworks-geos-background.md) | 000 geo | raster | open tool |
 | ?1990 | [Gephard Hires Graphics](formats/g/gephard-hires-graphics.md) | ghg | raster | open tool |
 | ~1990 | [GOCA (IBM MO:DCA graphics object)](formats/g/goca-ibm-mo-dca-graphics-object.md) | goca | vector | open tool |
+| <=1990 | [Gould scanner image](formats/g/gould-scanner-image.md) | gould | raster | library |
 | ?1990 | [GRFX](formats/g/grfx.md) | grfx grf | raster | open tool |
 | ~1990 | [GROB](formats/g/grob.md) | grb gro | raster | open tool |
 | ?1990 | [GRS16](formats/g/grs16.md) | g16 | raster | closed program only |
@@ -620,7 +620,7 @@
 | ~1991 | [FM Towns TownsPaint II / TK4 / HEL](formats/f/fm-towns-townspaint-ii-tk4-hel.md) | hel | raster | open tool |
 | ~1991 | [Fremont / Frecom Fax96](formats/f/fremont-frecom-fax96.md) | f96 | fax or scanned page | closed program only |
 | 1991 | [GIFEXE](formats/g/gifexe.md) | exe | raster | open tool |
-| 1991 | [GoDot](formats/g/godot.md) | 4bt | raster | open tool |
+| 1991 | [GoDot](formats/g/godot.md) | 4bt clp | raster | open tool |
 | 1991 | [Graphic Workshop self-displaying picture](formats/g/graphic-workshop-self-displaying-picture.md) | exe | raster | open tool |
 | 1991 | [GST ART](formats/g/gst-art.md) | art | vector | nothing found |
 | ~1991 | [GXF (Grid eXchange File)](formats/g/gxf-grid-exchange-file.md) | gxf | scientific or geospatial | open tool |
@@ -1547,7 +1547,7 @@
 | <=2007 | [OLPC 565](formats/o/olpc-565.md) | 565 | raster | open tool |
 | 2007 | [PackJPG](formats/p/packjpg.md) | pjg | raster | open tool |
 | 2007 | [Pixel Perfect](formats/p/pixel-perfect.md) | pp ppp | raster | open tool |
-| >=2007 | [PXM (Pixelmator)](formats/p/pxm-pixelmator.md) | pxm | raster | nothing found |
+| 2007 | [PXM (Pixelmator)](formats/p/pxm-pixelmator.md) | pxm | raster | nothing found |
 | ~2007 | [PyTorch / NumPy NPY image array](formats/p/pytorch-numpy-npy-image-array.md) | npy | scientific or geospatial | open tool |
 | 2007 | [RADARSAT-2 product](formats/r/radarsat-2-product.md) | xml tif | scientific or geospatial | open tool |
 | ~2007 | [RED R3D](formats/r/red-r3d.md) | r3d | camera raw | nothing found |
@@ -1599,7 +1599,7 @@
 | 2010 | [LERC](formats/l/lerc.md) | lrc | scientific or geospatial | open tool |
 | ~2010 | [Olympus cellSens VSI](formats/o/olympus-cellsens-vsi.md) | vsi ets | scientific or geospatial | open tool |
 | ~2010 | [RMC](formats/r/rmc.md) | rmc | game graphics, sprite or bitmap font | nothing found |
-| <=2010 | [Samsung SRW](formats/s/samsung-srw.md) | srw | camera raw | library |
+| 2010 | [Samsung SRW](formats/s/samsung-srw.md) | srw | camera raw | library |
 | 2010 | [Sketch](formats/s/sketch.md) | sketch | vector | open tool |
 | <=2010 | [SpritePad](formats/s/spritepad.md) | spd | game graphics, sprite or bitmap font | open tool |
 | ?2010 | [Sxz](formats/s/sxz.md) |  | raster | open tool |
@@ -1632,7 +1632,7 @@
 | 2012 | [Multi Palette Picture](formats/m/multi-palette-picture.md) | mpp | raster | open tool |
 | ~2012 | [Nitrogen Fingers Paint](formats/n/nitrogen-fingers-paint.md) | nfp | raster | open tool |
 | 2012 | [OpenVDB volume image](formats/o/openvdb-volume-image.md) | vdb | scientific or geospatial | open tool |
-| <=2012 | [PWG Raster](formats/p/pwg-raster.md) |  | raster | open tool |
+| 2012 | [PWG Raster](formats/p/pwg-raster.md) |  | raster | open tool |
 | ~2012 | [Pyxel Edit](formats/p/pyxel-edit.md) | pyxel | animation | open tool |
 | ~2012 | [Raw Media Format (RMF, Canon C300)](formats/r/raw-media-format.md) | rmf | camera raw | library |
 | <=2012 | [SPIF](formats/s/spif.md) | spif | raster | open tool |

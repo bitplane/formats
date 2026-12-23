@@ -16,39 +16,35 @@ registry_ids:
   loc: []
   dexvert: ["gimpAnimatedBrush"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # GIMP Animated Brush
 
-GIMP Animated Brush is one of the formats used by the [GIMP](https://fileformats.archiveteam.org/wiki/GIMP) image editor to store a brush or texture. It appears to be a wrapper format for multiple encapsulated [GIMP Brush](../g/gimp-brush.md) files. Despite its name, it would be a stretch to consider it to be an animation format.
+A file with several brushes for the picture editor [GIMP](https://www.gimp.org/). GIMP calls it an "image pipe".
 
 ## How to recognise it
+
+Extension `.gih`. There is no signature; the file begins with a name as text.
 
 Names other tools give it: `GIMP animated brush data`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GIMP | separate converter |
+| GIMP | original program: reads and writes |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [GIMP](https://fileformats.archiveteam.org/wiki/GIMP)
-
 ## Documentation
 
-None found yet.
+- [GIMP Image Pipe Format](https://developer.gimp.org/core/standards/gih/), GIMP's own description
 
 ## Samples
 
@@ -56,22 +52,21 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- [GIMP](https://www.gimp.org/), open source; writes the format
 
 ## Related formats
 
-- [GIMP Brush](../g/gimp-brush.md)
-- [GIMP](https://fileformats.archiveteam.org/wiki/GIMP)
+- [GIMP Brush](../g/gimp-brush.md): the brushes inside
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
 ### Format
 
 A .gih file apparently begins with a plain text header. The first line contains the brush name. The second begins with the bits/pixel(?), then a space, then a space-separated list of attributes (such as "ncells:", "cellwidth:", "cols:").
+
+From GIMP's description: the text header is followed by complete brush files, one after the other.
 
 ## Open questions and notes
 
@@ -82,3 +77,4 @@ None recorded yet.
 - Date: <https://en.wikipedia.org/wiki/GIMP>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/GIMP_Animated_Brush), CC0
 - [dexvert: `src/format/image/gimpAnimatedBrush.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/gimpAnimatedBrush.js)
+- [GIMP Image Pipe Format](https://developer.gimp.org/core/standards/gih/)

@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["texture"]
 extensions: ["pvr"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Sega Dreamcast"]
+developers: ["Sega"]
 first_released: "1998"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["pvrTexture"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["original software"]
 ---
 
 # PVR Texture
@@ -26,21 +26,24 @@ PVR Texture is a graphics format associated with Sega and the Sega Dreamcast.
 
 ## How to recognise it
 
-Names other tools give it: `Sega PVR image`, `Dreamcast PVR texture format`, `PowerVR Image texture format`.
+Begins `PVRT`, or `GBIX` with `PVRT` at offset 16.
 
 ## Versions and variants
 
-None recorded yet.
+| Beginning | What it is |
+|---|---|
+| `PVRT` | texture alone |
+| `GBIX`, then `PVRT` | with an index number in front |
+
+Imagination Technologies has its own `.pvr` format with a different layout. Some of those files begin `PVR` and the byte 3 (TrID).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | Puyo Tools | decodes the picture: C#, MIT licence; PVR is on its list of textures |
-| gameextractor | decodes the picture: its source reads three 16-bit layouts of the Dreamcast kind |
-| GIMP | separate converter |
-| pvr2png (run by dexvert, win7) | another old program |
-| noesis (run by dexvert, win7) | another old program |
+| gameextractor | reads three 16-bit kinds; no writing |
+| GIMP | named by dexvert as a converter |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -52,9 +55,7 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-### More links
-
-- [File format specification](https://fabiensanglard.net/Mykaruga/tools/segaPVRFormat.txt)
+- [PVR Graphic Formats](https://fabiensanglard.net/Mykaruga/tools/segaPVRFormat.txt), version 0.1, March 2006, a fan's description
 
 ## Samples
 
@@ -66,11 +67,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Sega GVR](../s/sega-gvr-pvr.md): the GameCube relative
 
 ## Technical specification
 
-Not written yet.
+After `PVRT` come the length, the pixel kind, the storage kind, and the width and height. Pixels can be 16-bit colour, with or without transparency, or numbers into a palette. They can be stored in rows, in a zigzag order called "twiddled", or as repeated small blocks ("VQ"). Smaller copies of the picture can be included.
 
 ## Open questions and notes
 
@@ -81,5 +82,7 @@ None recorded yet.
 - Date: <https://en.wikipedia.org/wiki/Dreamcast>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PVR_Texture), CC0
 - <https://github.com/nickworonekin/puyotools>
-- `sources/p3/ge/PVM_PVMH_PVR_PVRT.java` (survey file; public link needed) (github.com/wattostudios/GameExtractor)
+- [Game Extractor: `Viewer_PVM_PVMH_PVR_PVRT.java`](https://github.com/wattostudios/GameExtractor/blob/master/src/org/watto/ge/plugin/viewer/Viewer_PVM_PVMH_PVR_PVRT.java)
 - [dexvert: `src/format/image/pvrTexture.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/pvrTexture.js)
+- <https://fabiensanglard.net/Mykaruga/tools/segaPVRFormat.txt>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Dreamcast PVR texture; PowerVR PVR texture)

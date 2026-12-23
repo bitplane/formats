@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["jpf", "jpx"]
 mime_types: ["image/jpx"]
 platforms: []
-developers: []
+developers: ["Open Geospatial Consortium"]
 first_released: "2006"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: ["fdd000303"]
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["versions", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # GMLJP2
@@ -31,14 +31,17 @@ Not recorded yet.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 1.0 | January 2006 | | ArchiveTeam wiki |
+| 2.0 | June 2014 | | OGC |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow | only as a JP2 file; extra data may be ignored |
-| ImageMagick | only as a JP2 file; extra data may be ignored |
+| GDAL (with OpenJPEG) | reads and writes, with the map position |
+| any JP2 reader (such as Pillow and ImageMagick) | shows the picture; the map position is ignored |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -57,11 +60,10 @@ None recorded yet.
 
 ## Related formats
 
-- [GeoJP2](../g/geojp2.md) is an alternative standard for embedding geospatial metadata in [JPEG 2000](https://fileformats.archiveteam.org/wiki/JPEG_2000) images which is based on the [GeoTIFF](../g/geotiff.md) format.
+- [GeoJP2](../g/geojp2.md): the same purpose, based on GeoTIFF
+- [JPX](../j/jpx.md): the format it is built on
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -81,3 +83,5 @@ None recorded yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/GMLJP2>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/GMLJP2), CC0
+- [OGC: GMLJP2 2.0](https://docs.ogc.org/is/08-085r4/08-085r4.html)
+- [GDAL: JP2OpenJPEG driver](https://gdal.org/en/stable/drivers/raster/jp2openjpeg.html)

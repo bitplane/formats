@@ -16,15 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["gx2"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: ["specification"]
 ---
 
 # GX2
 
-GX2 is a raster graphics format associated with the Show Partner presentation software for MS-DOS.
-
-See also [GX1](../g/gx1.md).
+GX2 is the later picture format of Show Partner F/X, a program for slide shows on DOS.
 
 ## How to recognise it
 
@@ -34,30 +32,19 @@ Names other tools give it: `GX2 bitmap`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| abydosconvert | decodes the picture: marked "Yes" on its own list |
+| abydos | decodes the picture; marked "Yes" on its own list |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [abydos](http://snisurset.net/code/abydos/)
-
 ## Documentation
 
-- [GX2FILE.ZIP](ftp://ftp.oldskool.org/pub/misc/Software/Graphics/Presentation/Show%20Partner%20FX/GX2FILE.ZIP) → GX2SPEC.DOC
-
-### More links
-
-- <ftp://ftp.oldskool.org/pub/misc/Software/Graphics/Presentation/Show%20Partner%20FX/> ...
-- [Archived website of the Show Partner F/X software](http://web.archive.org/web/20021101154759/http://www.megaiq.com/showpartner/), containing the free download of the pack.
+- [GX2FILE.ZIP](ftp://ftp.oldskool.org/pub/misc/Software/Graphics/Presentation/Show%20Partner%20FX/GX2FILE.ZIP), with the makers' description `GX2SPEC.DOC` (not opened)
 
 ## Samples
 
@@ -68,11 +55,11 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Show Partner F/X](http://web.archive.org/web/20021101154759/http://www.megaiq.com/showpartner/), DOS (2002 archive), and at [oldskool.org](ftp://ftp.oldskool.org/pub/misc/Software/Graphics/Presentation/Show%20Partner%20FX/)
 
 ## Related formats
 
-None recorded yet.
+- [GX1](../g/gx1.md): the older format
 
 ## Technical specification
 

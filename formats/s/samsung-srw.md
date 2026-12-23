@@ -5,9 +5,9 @@ also_known_as: []
 kinds: ["camera raw"]
 extensions: ["srw"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "<=2010"
+platforms: ["Samsung NX cameras"]
+developers: ["Samsung"]
+first_released: "2010"
 date_basis: "sourced"
 registry_ids:
   just_solve: "Samsung SRW"
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["original software"]
 ---
 
 # Samsung SRW
@@ -30,14 +30,14 @@ One of the subIFDs of the first [TIFF](../t/tiff.md) IFD has Compression code 32
 
 ## Versions and variants
 
-None recorded yet.
+LibRaw has three decoders for Samsung pictures. TIFF compression 32770 and 32772 are Samsung's own.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | ImageMagick | reads, with conditions |
-| LibRaw | decodes the picture |
+| LibRaw | reads, including compression 32770 and 32772 |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -56,7 +56,7 @@ Not all of these have been checked against the table above.
 
 ## Samples
 
-None recorded yet.
+The sample pictures are linked under Technical specification.
 
 ## Original software
 
@@ -64,11 +64,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [TIFF](../t/tiff.md): what it is built on
 
 ## Technical specification
 
-Not written yet.
+A [TIFF](../t/tiff.md) file. Nothing at the start marks it as SRW, so programs look at the extension or at the compression number of the full picture. No document describing the compression was found; LibRaw's source shows how to read it.
 
 What the ArchiveTeam wiki says:
 
@@ -89,7 +89,8 @@ The full-resolution image is in one of the subIFDs (the second of two?) of the f
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/Samsung_SRW>
+- Date: <http://metadatamadness.blogspot.com/2010/03/stupid-samsung-srw.html>, on the NX10, announced in January 2010 (<https://en.wikipedia.org/wiki/Samsung_NX10>)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Samsung_SRW), CC0
 - [libraw](https://github.com/LibRaw/LibRaw)
 - <https://pillow.readthedocs.io/en/latest/handbook/third-party-plugins.html>
+- [LibRaw: `tiff.cpp`](https://github.com/LibRaw/LibRaw/blob/master/src/metadata/tiff.cpp)

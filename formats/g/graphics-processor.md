@@ -16,42 +16,36 @@ registry_ids:
   loc: []
   dexvert: ["graphicsProcessor"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # Graphics Processor
 
-Graphics Processor is a file format for the Atari ST.
-
-`pg1` files are 16 colors and 320x200
-
-`pg2` files are 4 colors and 640x400
-
-`pg3` files are mono and 640x400
+Graphics Processor is a paint program for the Atari ST, with one format for each of the computer's screen modes.
 
 ## How to recognise it
 
-The test files I have located are all exactly 32331 bytes long. Not sure if this is always the case or not.
+Plain files are exactly 32,331 bytes long and begin with a zero byte. The second byte tells the kind.
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | Picture | Source |
+|---|---|---|
+| `.pg1` | 320 by 200, 16 colours | RECOIL |
+| `.pg2` | 640 by 200, 4 colours | RECOIL |
+| `.pg3` | 640 by 400, 2 colours | RECOIL |
+
+Each can be plain or packed.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| abydosconvert | decodes the picture |
-| RECOIL | decodes the picture: plain and packed, three screen modes |
+| RECOIL | decodes the picture; read only |
+| abydos | decodes the picture |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
@@ -63,7 +57,7 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -71,7 +65,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: a zero byte, a byte with the screen mode (0 to 2, or 10 to 12 if packed) and a palette of 16 colours. Plain pixels start at offset 331. Packed files repeat small groups of pixels, each with a count in front.
 
 ## Open questions and notes
 

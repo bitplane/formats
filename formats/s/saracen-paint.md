@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["sar"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["original software"]
 ---
 
 # Saracen Paint
@@ -32,7 +32,7 @@ Names other tools give it: `Saracen Paint Image`, `Saracen Paint :sar:`.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
@@ -40,22 +40,14 @@ None recorded yet.
 |---|---|
 | abydosconvert | decodes the picture |
 | view64 | decodes the picture |
-| RECOIL | decodes the picture: plain multicolour bitmap |
+| RECOIL | reads files of 10,219 bytes; no writing |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [abydos](http://snisurset.net/code/abydos/)
-
 ## Documentation
 
-### More links
+The layout comes from RECOIL.
 
 - <https://commodore.software/downloads/download/43-hi-res-graphics-editors/11549-saracen-paint>
 - <https://csdb.dk/release/?id=188199>
@@ -70,11 +62,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+KoalaPainter: Saracen Paint can also use its files.
 
 ## Technical specification
 
-Not written yet.
+160x200 in the C64's multicolour mode. Two address bytes come first. The first colour table is at 2, the background colour at 1010, the picture at 1026 and the second colour table at 9218. Nothing is compressed. From [RECOIL's `recoil.fu`, line 22583](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L22583).
 
 ## Open questions and notes
 
@@ -87,3 +79,4 @@ None recorded yet.
 - [dexvert: `src/format/image/sar.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/sar.js)
 - [recoil: `recoil.fu` line 10778](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10778)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 398
+- <https://commodore.software/downloads/download/43-hi-res-graphics-editors/11549-saracen-paint>

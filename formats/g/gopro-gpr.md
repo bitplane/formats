@@ -6,7 +6,7 @@ kinds: ["camera raw"]
 extensions: ["gpr"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["GoPro"]
 first_released: "~2017"
 date_basis: "estimate, with a sourced limit of <=2018"
 registry_ids:
@@ -16,33 +16,34 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # GoPro GPR
 
-No description yet.
+GPR (General Purpose Raw) is the raw photo format of GoPro's cameras. It is based on [DNG](../d/dng.md), with compression so that files are smaller.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.gpr`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| LibRaw | decodes the picture: only when built with GoPro's own open GPR SDK and Adobe's DNG SDK |
+| [gpr](https://github.com/gopro/gpr) (C, C++) | the makers' own library and tools |
+| LibRaw | only when built with GoPro's and Adobe's libraries |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/GoPro>
+- [GPR introduction](https://github.com/gopro/gpr), GoPro
 
 ## Samples
 
@@ -50,15 +51,16 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- GoPro cameras
+- [gpr](https://github.com/gopro/gpr), source code
 
 ## Related formats
 
-None recorded yet.
+- [DNG](../d/dng.md): the format it is based on
 
 ## Technical specification
 
-Not written yet.
+A DNG file with 12-bit pixels and its own compression. See GoPro's introduction.
 
 ## Open questions and notes
 
@@ -68,3 +70,4 @@ None recorded yet.
 
 - Date: <https://github.com/gopro/gpr>
 - [libraw: `README.GoPro.txt`](https://github.com/LibRaw/LibRaw/blob/2dba47617082c23ac149d4840457c468f0f5e632/README.GoPro.txt)
+- [GoPro: GPR introduction](https://github.com/gopro/gpr/blob/master/README.md)

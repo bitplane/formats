@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["gimpPattern"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # GIMP Pattern
@@ -32,28 +32,21 @@ Names other tools give it: `GIMP Pattern`, `GIMP pattern data`, `Gimp Pattern :g
 
 ## Versions and variants
 
-None recorded yet.
+Only version 1 is known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GIMP | separate converter |
+| GIMP | original program: reads and writes |
 | XnView | named in its format list, depth unknown |
+| Konvertor | listed by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [GIMP](https://fileformats.archiveteam.org/wiki/GIMP)
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-
 ## Documentation
 
-None found yet.
+- [GIMP pattern format](https://developer.gimp.org/core/standards/pat/), GIMP's own description
 
 ## Samples
 
@@ -61,15 +54,15 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- [GIMP](https://www.gimp.org/), open source; writes the format
 
 ## Related formats
 
-None recorded yet.
+- [GIMP Brush](../g/gimp-brush.md): almost the same layout
 
 ## Technical specification
 
-Not written yet.
+From GIMP's description: a header with its own size, the version, width, height, bytes per pixel, `GPAT` and a name. The pixels follow without packing.
 
 ## Open questions and notes
 
@@ -81,3 +74,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/GIMP_Pattern), CC0
 - [dexvert: `src/format/image/gimpPattern.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/gimpPattern.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 177
+- [GIMP pattern format](https://developer.gimp.org/core/standards/pat/)

@@ -7,8 +7,8 @@ extensions: ["pdb"]
 mime_types: []
 platforms: ["Palm OS"]
 developers: []
-first_released: "~2000"
-date_basis: "unsourced estimate"
+first_released: "<=2001"
+date_basis: "estimate, with a sourced limit of <=2001"
 registry_ids:
   just_solve: "GrayPaint"
   pronom: []
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "samples", "reverse engineering"]
 ---
 
 # GrayPaint
 
-GrayPaint (also spelled Gray Paint, GrayPaint?, Graypaint, etc.) is a raster graphics editor for Palm OS. Its native images are 16-shade grayscale, and may be found in a [Palm OS Database](https://fileformats.archiveteam.org/wiki/Palm_OS_Database) file named GrayPaintDB.pdb.
+GrayPaint is a paint program for Palm OS pocket computers. Its pictures have 16 shades of grey. They are kept together in one database file, `GrayPaintDB.pdb`.
 
 ## How to recognise it
 
@@ -30,20 +30,22 @@ Based on the demo GrayPaintDB.pdb file, we're assuming that GrayPaint PDB files 
 
 ## Versions and variants
 
-None recorded yet.
+Versions 2.0 (2001), 2.1 and 2.2.3 of the program are known.
 
 ## What opens it
 
 No open reader for the full picture was found.
 
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+| Program | What it does |
+|---|---|
+| GraphicConverter (Macintosh, commercial) | said to import it, according to the ArchiveTeam wiki |
+
 ## Documentation
 
-### More links
-
-- [Gray Paint 2.0 software](https://archive.org/details/tucows_171527_Gray_Paint) from the Internet Archive and Tucows
-- [GrayPaint? 2.1 website](https://web.archive.org/web/20020202212637/http://questions.hyperlink.cz/release.html#%23GrayPaint2), from archive.org
-- [GrayPaint 2.2.3 documentation in plain text](http://www.questions.cz/download/GrayPaint2.txt)
-- [Lemke GraphicConverter 9](https://www.lemkesoft.de/en/products/graphicconverter/key-features/import-and-export-formats/) claims to be able to import this format.
+- [GrayPaint 2.2.3 documentation](http://www.questions.cz/download/GrayPaint2.txt)
+- [GrayPaint 2.1 website](https://web.archive.org/web/20020202212637/http://questions.hyperlink.cz/release.html#%23GrayPaint2) (2002 archive)
 
 ## Samples
 
@@ -51,10 +53,7 @@ None recorded yet.
 
 ## Original software
 
-- GrayPaint; Palm OS
-- Where: no copy found by title on archive.org
-- Best starting point available: nothing found yet
-- Remark: no copy found
+- [Gray Paint 2.0](https://archive.org/details/tucows_171527_Gray_Paint) (2001), Palm OS, archive.org
 
 ## Related formats
 
@@ -64,12 +63,6 @@ None recorded yet.
 
 Not written yet.
 
-What the ArchiveTeam wiki says:
-
-### Disambiguation
-
-GrayPaint is, we have to tell you, an exceedingly difficult format to Google for (or search for in any other search engine competing with Google®). You end up with listings (native and paid) for various physical paint companies advertising the gray-scaled varieties of their products, and attempts to refine the search eventually get you to treatises on doing gray-scaled images in various computerized paint programs, as well as a [conversion program in Visual Basic](http://www.wincodebits.in/2015/07/visual-basic-graypaint.html?189db0) that happens to be called "Graypaint", but only converts established image file formats rather than inventing its own.
-
 ## Open questions and notes
 
 - Other work: PNGCrushCS open issue #820 (GrayPaint (Palm OS))
@@ -78,3 +71,4 @@ GrayPaint is, we have to tell you, an exceedingly difficult format to Google for
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/GrayPaint), CC0
+- Date limit: [archive.org: Gray Paint](https://archive.org/details/tucows_171527_Gray_Paint) (catalogue entry)

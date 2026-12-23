@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["go"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "~1985"
-date_basis: "unsourced estimate"
+developers: ["GraphOn"]
+first_released: "<=1989"
+date_basis: "estimate, with a sourced limit of <=1989"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,35 +16,35 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "samples", "reverse engineering"]
 ---
 
 # GraphOn compressed raster
 
-No description yet.
+Commands that draw a black-and-white picture on a text terminal by GraphOn. It is what a program sends to the terminal, not a file format made for keeping pictures.
 
 ## How to recognise it
 
-Not recorded yet.
+No signature was found in the documentation.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 No open reader for the full picture was found.
 
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
 | Program | What it does |
 |---|---|
-| netpbm pbmtogo | writes only |
-
-This comes from an independent secondary source. No files have been opened to test it.
+| Netpbm `pbmtogo` | only writes |
 
 ## Documentation
 
-- Description: <https://netpbm.sourceforge.net/doc/directory.html>
+- [Netpbm: pbmtogo](https://netpbm.sourceforge.net/doc/pbmtogo.html)
 
 ## Samples
 
@@ -52,10 +52,7 @@ None recorded yet.
 
 ## Original software
 
-- netpbm pbmtogo; any, open source; full program
-- Where: no copy found by title on archive.org
-- Best starting point available: a program that writes it
-- Remark: third party's writer; no viewer known
+- [Netpbm](https://netpbm.sourceforge.net/doc/pbmtogo.html), open source; writes the format
 
 ## Related formats
 
@@ -63,7 +60,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From Netpbm's source: a few commands that begin with the escape character set up the terminal. The picture, at most 1,056 pixels wide, follows line by line. Only the bytes that differ from the line above are sent, packed in runs.
 
 ## Open questions and notes
 
@@ -73,3 +70,4 @@ Not written yet.
 
 - Date: no source
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
+- [Netpbm: pbmtogo](https://netpbm.sourceforge.net/doc/pbmtogo.html) and its [source](https://sourceforge.net/p/netpbm/code/HEAD/tree/trunk/converter/pbm/pbmtogo.c)

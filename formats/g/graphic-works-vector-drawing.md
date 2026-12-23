@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["graphicWorksVectorDrawing"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # Graphic Works vector drawing (Data Becker)
 
-No description yet.
+The drawing format of Graphic Works, a Windows program by Data Becker.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.dvg`. Files begin with `"GraphicWorks ` and a version, with a dot at offset 15 (TrID, from 6 files).
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
@@ -42,12 +42,11 @@ None found yet.
 
 ## Samples
 
-- TrID's definition was made from 6 files
+None recorded yet.
 
 ## Original software
 
-- Where: no copy found by title on archive.org
-- Best starting point available: nothing found yet
+None found yet.
 
 ## Related formats
 
@@ -59,7 +58,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- begins with the quoted text "GraphicWorks" and a version, so it may be text throughout
+The first characters are quoted text, so the whole file may be text. This was not checked.
 
 ## Sources
 

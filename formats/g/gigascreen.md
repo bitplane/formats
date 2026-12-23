@@ -16,41 +16,33 @@ registry_ids:
   loc: []
   dexvert: ["zxGigascreen"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # Gigascreen
 
-Gigascreen is a graphics format for the ZX Spectrum.
+Gigascreen is a way to show more colours on the ZX Spectrum. Two normal pictures are shown in turn so fast that their colours mix.
 
 ## How to recognise it
 
-`.img` files are exactly 13824 bytes long
+Extension `.img`; dexvert also lists `.gsc`. Files are 13,824 or 13,952 bytes long. There is no signature.
 
 ## Versions and variants
 
-None recorded yet.
+There is a kind with a 128-byte header before the two pictures (RECOIL).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: two blended Spectrum screens, with or without a 128-byte header |
+| RECOIL | decodes the picture; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [Wikipedia - ZX Spectrum graphic modes - GigaScreen](https://en.wikipedia.org/wiki/ZX_Spectrum_graphic_modes#GigaScreen)
+- [Wikipedia: GigaScreen](https://en.wikipedia.org/wiki/ZX_Spectrum_graphic_modes#GigaScreen)
 
 ## Samples
 
@@ -59,7 +51,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -67,7 +59,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: two plain ZX Spectrum screens, one after the other. Each has 6,144 bytes of pixels and 768 bytes of colours.
 
 ## Open questions and notes
 

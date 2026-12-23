@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["grfx", "grf"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["PC BIOS"]
+developers: ["American Megatrends"]
 first_released: "?1990"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["amiBIOSLogoSplashBitmap"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # GRFX
@@ -26,33 +26,37 @@ GRFX is a raster graphics file format used for storing logos and splash screens 
 
 ## How to recognise it
 
+Files begin with `GRFX`.
+
 Names other tools give it: `AMI BIOS logo/splash bitmap`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| wuimg | decodes the picture: the AMI BIOS start-up logo |
+| wuimg | decodes the picture |
+| [AMI to PPM converter](http://kannegieser.net/veit/programm/index_e.htm) | converts to PPM |
+| Rest7 Online Image Converter | listed by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-### More links
-
-- [GRFX to PPM converter (with source code)](http://kannegieser.net/veit/programm/index_e.htm)
+- The ArchiveTeam wiki's own notes; see the technical specification
+- wuimg's source names the converter's code as its source
 
 ## Samples
 
+- [GRFX to PPM converter](http://kannegieser.net/veit/programm/index_e.htm), with `.grx` files
 - [dexvert samples: amiBIOSLogoSplashBitmap](https://sembiance.com/fileFormatSamples/image/amiBIOSLogoSplashBitmap/)
 
 ## Original software
 
-None recorded yet.
+- Some start-up programs (BIOS) by AMI, for PCs
 
 ## Related formats
 
@@ -60,25 +64,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Structure
-
-All number values are little-endian.
-
-The file begins with this structure:
-
-### Spftware
-
-- [wuimg](https://codeberg.org/kaleido/wuimg)
-- [Rest7 Online Image Converter](http://imageconverter.rest7.com/)
-
-### Samples
-
-- [GRFX to PPM converter (*.GRX)](http://kannegieser.net/veit/programm/index_e.htm)
-- [dexvert samples](https://sembiance.com/fileFormatSamples/image/amiBIOSLogoSplashBitmap)
+From wuimg and the ArchiveTeam wiki: little-endian. `GRFX`, two short header parts, the width and the height. A palette with 6 bits per colour part follows. wuimg reads pictures with 4 bits per pixel, and possibly more.
 
 ## Open questions and notes
 

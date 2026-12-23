@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # GRS16
 
-No description yet.
+A picture format that XnView lists as "GRS16". Nothing else was found about it.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.g16`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -62,8 +62,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- PNGCrushCS's Grs16 entry guesses the size of a headerless file and gives no source
-- not credited
+PNGCrushCS has an entry for this format, but it guesses the size of the picture and gives no source, so it is not counted.
 
 ## Sources
 

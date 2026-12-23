@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["gxa", "rmp", "bmp"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["Bethesda Softworks"]
 first_released: "~1996"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["xCarGraphics"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # GXA (Bethesda Softworks)
@@ -41,21 +41,15 @@ Names other tools give it: `XCar Graphics`.
 
 ## Versions and variants
 
-None recorded yet.
+wuimg knows three kinds of packing: 0 is none, 1 is run lengths, and 2 is not understood.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| wuimg | decodes the picture: plain and run-length; the packing marked 2 is "unknown" and refused |
+| wuimg | decodes the picture: plain and with run lengths; refuses packing 2 |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [wuimg](https://codeberg.org/kaleido/wuimg)
 
 ## Documentation
 
@@ -68,7 +62,7 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- The Elder Scrolls Adventures: Redguard; XCar: Experimental Racing; T-Mek: DOS games
 
 ## Related formats
 
@@ -76,13 +70,13 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
-
 What the ArchiveTeam wiki says:
 
 ### Format details
 
 GXA has inconsistent endianness. Chunk lengths are big-endian; most other fields are little-endian.
+
+From wuimg: the header part `BMHD` has 34 bytes, with the number of pictures at its offset 32. A palette follows in `BPAL`. Each picture has a small header with its width, height and packing, then one byte per pixel.
 
 ## Open questions and notes
 
@@ -93,3 +87,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/GXA_(Bethesda_Softworks)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/GXA_(Bethesda_Softworks)), CC0
 - [wuimg: `src/lib/bethesda.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/bethesda.c)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (XCar Graphics)

@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["thn"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Alchemy Mindworks"]
 first_released: "1992"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["graphicWorkshopThumbnail"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Graphic Workshop Thumbnail
@@ -34,30 +34,18 @@ Names other tools give it: `Graphics Workshop for Windows Thumbnail`, `deark: gw
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| Graphic Workshop for Windows Thumbnail File | not given | [fmt/336](https://pronom.nationalarchives.gov.uk/fmt/336) |
+There are two fixed sets of colours. The byte at offset 4 tells which one. PRONOM: [fmt/336](https://pronom.nationalarchives.gov.uk/fmt/336).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture: the format is itself a 96x96 thumbnail, so this is the whole picture |
+| deark | decodes the picture |
+| Graphic Workshop for Windows | original program: reads and writes |
 
-This comes from an independent secondary source. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- Graphic Workshop for Windows: [v1.1a](http://cd.textfiles.com/companionforwindows/GRAPHICS/GWSWIN11.ZIP) · [v1.1u](http://cd.textfiles.com/simtel/simtel9606/WIN3/GRAPHICS/GWSWN11U.ZIP)
-- [deark](https://entropymine.com/deark/)
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
-
-### More links
 
 - [Graphic Workshop Professional website](http://www.mindworkshop.com/gwspro.html)
 
@@ -70,15 +58,15 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- Graphic Workshop for Windows [1.1a](http://cd.textfiles.com/companionforwindows/GRAPHICS/GWSWIN11.ZIP) and [1.1u](http://cd.textfiles.com/simtel/simtel9606/WIN3/GRAPHICS/GWSWN11U.ZIP), Windows 3.x; write the format
 
 ## Related formats
 
-None recorded yet.
+- [Graphic Workshop self-displaying picture](../g/graphic-workshop-self-displaying-picture.md): by the same makers
 
 ## Technical specification
 
-Not written yet.
+From deark, whose author worked it out from files: `THNL`, two bytes that may be a version, a comment and key words of 129 bytes each, and the pixels from offset 264. There is one byte per pixel, with the bottom line first.
 
 ## Open questions and notes
 
@@ -88,3 +76,4 @@ None recorded yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/Graphic_Workshop_Thumbnail>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Graphic_Workshop_Thumbnail), CC0
+- [deark: `modules/gws.c` line 305](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/gws.c#L305)

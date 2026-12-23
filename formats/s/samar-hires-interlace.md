@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["samarHiresInterlace"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # SAMAR Hires Interlace
@@ -30,25 +30,19 @@ SAMAR Hires Interlace is a graphics program for the Atari line of computers.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: one size, 17,920 bytes |
+| RECOIL | reads; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
+The layout comes from RECOIL.
 
 - [Discussion about it](https://atariage.com/forums/topic/138640-640-x-200-x-2-color-mode-discussion/?tab=comments#comment-1675241)
 
@@ -62,11 +56,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+320x192, made of two pictures shown in turn. The two pictures, 7,680 bytes each, come first, then two lists of colours. Each picture changes its colour several times along every line. From [RECOIL's `recoil.fu`, line 18255](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L18255).
 
 ## Open questions and notes
 

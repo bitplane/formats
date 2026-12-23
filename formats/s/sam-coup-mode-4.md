@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["samCoupeMode4"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["original software"]
 ---
 
 # SAM Coupé Mode 4
@@ -26,29 +26,23 @@ SAM Coupé Mode 4 is a graphics format for the SAM Coupé computer.
 
 ## How to recognise it
 
-Files are exactly 24617 bytes long
+Usually 24,617 bytes long. No signature.
 
 ## Versions and variants
 
-None recorded yet.
+The basic file has 24,617 bytes. It gets longer when colours change part way down the screen; dexvert also lists 25,113 bytes.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: 16 colours, plain screens with the palette behind |
+| RECOIL | reads, with colour changes; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-None found yet.
+The layout below comes from RECOIL.
 
 ## Samples
 
@@ -60,11 +54,12 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [SAM Coupé modes 1 to 3](../s/sam-coupe-screen-mode-1-3.md)
+- [SAM Coupé interlaced](../s/sam-coupe-interlaced-ssx.md)
 
 ## Technical specification
 
-Not written yet.
+256x192 with 16 colours. The picture is 24,576 bytes, two pixels per byte. The palette follows in 40 bytes. Then comes a list of colour changes, four bytes each, with the line, the colour number and the new colour. The byte `FF` ends it. From [RECOIL's `recoil.fu`, line 8956](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L8956).
 
 ## Open questions and notes
 

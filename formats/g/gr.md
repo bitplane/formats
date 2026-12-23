@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["grStar"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # GR*
 
-GR* is a set of similar graphics formats for the Atari computers with unknown origin.
+These files are plain copies of the Atari 8-bit computers' screen memory, one extension for each graphics mode.
 
 ## How to recognise it
 
@@ -34,21 +34,20 @@ GR* is a set of similar graphics formats for the Atari computers with unknown or
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | Size | Source |
+|---|---|---|
+| `.gr7` | 3,844 | dexvert |
+| `.gr8`, `.gr9` | 7,680, 7,682 or 7,684 | dexvert |
+| `.g10` | 7,689 | dexvert |
+| `.g9s`, `.sfd` | packed | RECOIL |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: modes 7 to 11, 9+ and the packed .g9s/.sfd kind; size and trailing colours tell them apart |
+| RECOIL | decodes the picture: all of them; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
@@ -68,7 +67,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: the pixels without packing, 40 bytes per line. Some files have a few bytes with colours at the end, for example two for `.gr8`. `.gr8` has one bit per pixel.
 
 ## Open questions and notes
 

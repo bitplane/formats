@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["exe"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Steve Enns", "Dan Magosse", "Synergrafix Consulting"]
 first_released: "1991"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["gifexe"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # GIFEXE
@@ -34,32 +34,16 @@ Files made by v3.0-4.5 end with these 8 bytes: ASCII "`GIFEXE3`", then byte `0x0
 
 ## Versions and variants
 
-None recorded yet.
+Versions 1.0 to 4.5 were found; see the links below. Files from versions 1 and 2 end differently from later ones.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| any GIF reader after extraction | unpacks the pictures inside: "the overlay segment contains the original GIF file" |
-| dosEXEScreenshot (run by dexvert, dos) | another old program |
+| the file itself, on DOS | shows its picture |
+| any GIF reader | after the GIF file is cut out |
 
-This comes from an independent secondary source. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [GIFEXE v1.0](http://cd.textfiles.com/swextrav1993/disk1/grprogs/gifexe.zip)
-- [GIFEXE v1.2](http://cd.textfiles.com/640swstudio/GRAPHICS/GIFEXE12.ZIP)
-- [GIFEXE v2.0](http://cd.textfiles.com/swextrav1993/disk1/grprogs/gifexe20.zip)
-- [GIFEXE v3.0](http://cd.textfiles.com/swextrav1993/disk1/grprogs/gifexe30.zip)
-- GIFEXE v3.1: <https://discmaster.textfiles.com/browse/30666/NN_1992_19.iso/spool/alt/graphics/pixutils/2039/gifexe31.zip>
-- GIFEXE v3.2: [Hot Sound & Vision](https://archive.org/details/unica-hot-sound-and-vision) →  hotsv/gif/progs/gifexe32.zip
-- GIFEXE v4.1 [variant 1993-06-09]: [Pain Cave BBS](https://archive.org/details/pain_cave_bbs_compilation) → pain_cave_bbs/Bbsback/8/GIFEXE41.ZIP
-- [GIFEXE v4.1 [variant 1993-06-12]](http://cd.textfiles.com/simtel/simtel20/MSDOS/GIF/GIFEXE41.ZIP)
-- [GIFEXE v4.1 [variant 1993-07-20]](http://cd.textfiles.com/graphics16000/WIN3X/GIF/GIFEXE/GIFEXE41.ZIP)
-- [GIFEXE v4.4](http://cd.textfiles.com/simtel/simtel0595/DISC1/GIF/GIFEXE44.ZIP)
-- [GIFEXE v4.5](http://cd.textfiles.com/simtel/stmsdos9709/disk1/DISC1/GIF/GIFEXE45.ZIP)
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
@@ -74,15 +58,25 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- [GIFEXE v1.0](http://cd.textfiles.com/swextrav1993/disk1/grprogs/gifexe.zip)
+- [GIFEXE v1.2](http://cd.textfiles.com/640swstudio/GRAPHICS/GIFEXE12.ZIP)
+- [GIFEXE v2.0](http://cd.textfiles.com/swextrav1993/disk1/grprogs/gifexe20.zip)
+- [GIFEXE v3.0](http://cd.textfiles.com/swextrav1993/disk1/grprogs/gifexe30.zip)
+- GIFEXE v3.1: <https://discmaster.textfiles.com/browse/30666/NN_1992_19.iso/spool/alt/graphics/pixutils/2039/gifexe31.zip>
+- GIFEXE v3.2: [Hot Sound & Vision](https://archive.org/details/unica-hot-sound-and-vision) →  hotsv/gif/progs/gifexe32.zip
+- GIFEXE v4.1 [variant 1993-06-09]: [Pain Cave BBS](https://archive.org/details/pain_cave_bbs_compilation) → pain_cave_bbs/Bbsback/8/GIFEXE41.ZIP
+- [GIFEXE v4.1 [variant 1993-06-12]](http://cd.textfiles.com/simtel/simtel20/MSDOS/GIF/GIFEXE41.ZIP)
+- [GIFEXE v4.1 [variant 1993-07-20]](http://cd.textfiles.com/graphics16000/WIN3X/GIF/GIFEXE/GIFEXE41.ZIP)
+- [GIFEXE v4.4](http://cd.textfiles.com/simtel/simtel0595/DISC1/GIF/GIFEXE44.ZIP)
+- [GIFEXE v4.5](http://cd.textfiles.com/simtel/stmsdos9709/disk1/DISC1/GIF/GIFEXE45.ZIP)
+
+All are for DOS and write the format.
 
 ## Related formats
 
-None recorded yet.
+- [GIF](../g/gif.md): what is inside
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

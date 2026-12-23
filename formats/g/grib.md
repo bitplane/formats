@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # GRIB
 
-GRIB (Gridded Binary) is data format similar to a raster image format, used mainly for meteorological data.
+GRIB (Gridded Binary) is the standard format for weather data. Each file is a series of tables, for example with the temperature at many points of the Earth. It is not a picture until a program gives the numbers colours.
 
 ## How to recognise it
 
@@ -30,19 +30,21 @@ Files begin with ASCII characters "`GRIB`", and end with "`7777`".
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| first | 1985 | | [Wikipedia: GRIB](https://en.wikipedia.org/wiki/GRIB) |
+| edition 1, revised | February 1994 | major changes | [Wikipedia: GRIB](https://en.wikipedia.org/wiki/GRIB) |
+| edition 2 | 2003 | | [Wikipedia: GRIB](https://en.wikipedia.org/wiki/GRIB) |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| Gridded Binary | 1.0 | [fmt/284](https://pronom.nationalarchives.gov.uk/fmt/284) |
-| Gridded Binary | 2.0 | [fmt/285](https://pronom.nationalarchives.gov.uk/fmt/285) |
+PRONOM: [fmt/284](https://pronom.nationalarchives.gov.uk/fmt/284) and [fmt/285](https://pronom.nationalarchives.gov.uk/fmt/285).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow | identifies only |
-| GDAL | decodes the picture |
+| GDAL | reads the tables |
+| Pillow | recognises the file, but needs another program to read it |
+| GrADS | free program for weather data (Wikipedia, which lists many more) |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -71,11 +73,11 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Big records follow one another. Each begins with `GRIB` and ends with `7777`. Between them are parts that describe the measurement and the grid, and then the packed numbers. See the documentation.
 
 ## Open questions and notes
 
-- counted as read by Pillow, which only names the file
+None recorded yet.
 
 ## Sources
 
@@ -83,3 +85,5 @@ Not written yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/GRIB), CC0
 - [gdal: `doc/source/drivers`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers)
 - [pillow: `src/PIL/GribStubImagePlugin.py`](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/GribStubImagePlugin.py)
+- [Wikipedia: GRIB](https://en.wikipedia.org/wiki/GRIB)
+- [GRIB File Format Summary](https://www.fileformat.info/format/grib/egff.htm)

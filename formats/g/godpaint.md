@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["god"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # GodPaint
@@ -33,26 +33,18 @@ Names other tools give it: `deark: godpaint`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
+| RECOIL | decodes the picture; read only |
 | deark | decodes the picture |
 | wuimg | decodes the picture |
-| RECOIL | decodes the picture: 16-bit true colour of any size |
+| Konvertor | listed by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [GodPaint](http://www.reservoir-gods.com/files/utils/godpaint.zip)
-- [GodPaint demo](http://cd.textfiles.com/atarilibrary/atari_cd09/VISION/GRAFICS/PROGRAMM/GODPAINT/)
 
 ## Documentation
 
@@ -66,7 +58,8 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [GodPaint](http://www.reservoir-gods.com/files/utils/godpaint.zip), Atari Falcon
+- [GodPaint demo](http://cd.textfiles.com/atarilibrary/atari_cd09/VISION/GRAFICS/PROGRAMM/GODPAINT/)
 
 ## Related formats
 
@@ -74,7 +67,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From the Atari Forum Wiki: big-endian. A 2-byte number that the program ignores, width and height, then 2 bytes per pixel with 5 bits of red, 6 of green and 5 of blue. No compression.
 
 ## Open questions and notes
 
@@ -87,3 +80,4 @@ None recorded yet.
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 289
 - [dexvert: `src/format/image/god.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/god.js)
 - [recoil: `recoil.fu` line 14805](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L14805)
+- [Atari Forum Wiki: GodPaint](https://temlib.org/AtariForumWiki/index.php/GodPaint_file_format)

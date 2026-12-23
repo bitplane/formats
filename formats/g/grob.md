@@ -6,8 +6,8 @@ kinds: ["raster"]
 extensions: ["grb", "gro"]
 mime_types: []
 platforms: ["HP 48"]
-developers: []
-first_released: "~1990"
+developers: ["Hewlett-Packard"]
+first_released: "1990"
 date_basis: "sourced"
 registry_ids:
   just_solve: "GROB"
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["grob"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # GROB
@@ -36,34 +36,24 @@ Names other tools give it: `HP 48 binary - Rev D (GROB)`, `HP-48 Graphic Object 
 
 ## Versions and variants
 
-None recorded yet.
+Binary files begin with `HPHP48` or `HPHP49`, for the two families of calculators. There is also a text form.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
+| RECOIL | decodes the picture: the binary form of the HP 48, and the text form; read only |
 | deark | decodes the picture |
-| abydosconvert | decodes the picture |
-| RECOIL | decodes the picture: binary file with HP header, and the text form |
+| abydos | decodes the picture |
 | XnView | named in its format list, depth unknown |
-| imageAlchemy (run by dexvert, dos) | another old program |
+| [grob.to.bitmap](http://ftp.funet.fi/index/misc/hp48sx/graphics/grob.to.bitmap), [grob2eps](http://ftp.funet.fi/index/misc/hp48sx/graphics/grob2eps.c) | separate converters |
+| Image Alchemy (DOS), Konvertor, Farbfeld Utilities | listed by dexvert or the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [grob.to.bitmap](http://ftp.funet.fi/index/misc/hp48sx/graphics/grob.to.bitmap)
-- [grob2eps.c](http://ftp.funet.fi/index/misc/hp48sx/graphics/grob2eps.c)
-- [My HP48 and HP49 software](http://homepage.univie.ac.at/Georg.Zotti/hp/index.html) → [hp48-mf-0.6.zip](http://homepage.univie.ac.at/Georg.Zotti/hp/hp48-mf-0.6.zip) → hp48.dtx → grob2eps.c
-- [Farbfeld Utilities](https://fileformats.archiveteam.org/wiki/Farbfeld_Utilities)
-
 ## Documentation
 
-None found yet.
+
 
 ## Samples
 
@@ -77,15 +67,13 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- HP 48 and HP 49 calculators
 
 ## Related formats
 
 None recorded yet.
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -96,6 +84,8 @@ Binary format has an 18-byte header, followed by the pixel data.
 #### Grayscale images
 
 Although the format only really supports bi-level images, some images are intended to be interpreted as grayscale with 2 bits/pixel (or perhaps more). The physical image consists of the bit-planes stacked vertically. Unfortunately, there does not seem to be any way to detect whether this is the case.
+
+From RECOIL: a binary HP 48 file has the `HPHP48-` line, `1E 2B` at offset 8, and then the length, height and width in numbers of 5 half-bytes. The pixels start at offset 18, one bit each. In the text form, `GROB`, the width and the height are followed by the pixels as hexadecimal digits.
 
 ## Open questions and notes
 
@@ -109,3 +99,4 @@ None recorded yet.
 - [dexvert: `src/format/image/grob.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/grob.js)
 - [recoil: `recoil.fu` line 5296](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L5296)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 182
+- Date: [Wikipedia: HP 48 series](https://en.wikipedia.org/wiki/HP_48_series) (first calculator of the series)

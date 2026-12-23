@@ -6,7 +6,7 @@ kinds: ["vector"]
 extensions: ["goca"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["IBM"]
 first_released: "~1990"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,33 +16,34 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "specification", "samples"]
 ---
 
 # GOCA (IBM MO:DCA graphics object)
 
-No description yet.
+GOCA is the part of IBM's document format MO:DCA that describes line drawings. MO:DCA is used in [AFP](https://en.wikipedia.org/wiki/Advanced_Function_Presentation) print files.
 
 ## How to recognise it
 
-Not recorded yet.
+No separate files are known. GOCA is a part of a larger document.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| afplib | decodes the picture |
+| [afplib](https://github.com/yan74/afplib) (Java) | reads and writes the parts of AFP files; its description does not mention drawing them |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/MODCA>
+- [AFP Consortium: publications](https://www.afpconsortium.org/publications.html), with the AFP GOCA Reference
+- [Wikipedia: MO:DCA](https://en.wikipedia.org/wiki/MODCA)
 
 ## Samples
 
@@ -68,3 +69,5 @@ None recorded yet.
 
 - Date: no source
 - <https://raw.githubusercontent.com/yan74/afplib/master/README.md>
+- [AFP Consortium: publications](https://www.afpconsortium.org/publications.html)
+- [Wikipedia: MODCA](https://en.wikipedia.org/wiki/MODCA)

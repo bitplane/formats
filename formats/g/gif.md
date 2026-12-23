@@ -34,10 +34,10 @@ Names other tools give it: `GIF image data`, `GIF animated bitmap`, `image/gif`,
 
 | Version | Date | What changed | Source |
 |---|---|---|---|
-| 87a | 1987 | several pictures in a file | [Wikipedia: GIF](https://en.wikipedia.org/wiki/GIF) |
-| 89a | 1989 | transparency, time between pictures, comments, extra data for programs | [Wikipedia: GIF](https://en.wikipedia.org/wiki/GIF) |
+| 87a | June 1987 | several pictures in a file | specification |
+| 89a | July 1990 | transparency, time between pictures, comments, extra data for programs | specification |
 
-PRONOM: [fmt/3](https://pronom.nationalarchives.gov.uk/fmt/3) and [fmt/4](https://pronom.nationalarchives.gov.uk/fmt/4).
+Wikipedia gives 1989 for 89a, but the specification itself is dated 31 July 1990. PRONOM: [fmt/3](https://pronom.nationalarchives.gov.uk/fmt/3) and [fmt/4](https://pronom.nationalarchives.gov.uk/fmt/4).
 
 ## What opens it
 
@@ -244,3 +244,5 @@ None recorded yet.
 - [dexvert: `src/format/image/gif.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/gif.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 95
 - [Wikipedia: GIF](https://en.wikipedia.org/wiki/GIF)
+- [GIF87a specification](http://www.martinreddy.net/gfx/2d/GIF87a.txt)
+- [GIF89a specification](https://www.w3.org/Graphics/GIF/spec-gif89a.txt)

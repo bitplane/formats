@@ -16,46 +16,35 @@ registry_ids:
   loc: []
   dexvert: ["gx1"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "specification"]
 ---
 
 # GX1
 
-GX1 is a raster graphics format associated with the Show Partner presentation software for MS-DOS, and supported by the Microsoft Paintbrush graphics editor. It is unclear whether there is just one GX1 format, or perhaps two unrelated formats.
-
-See also [GX2](../g/gx2.md).
+GX1 is a picture format of Show Partner, a program for slide shows on DOS. Microsoft Paintbrush could also use it. It is not clear whether there is one format of this name or two.
 
 ## How to recognise it
 
-At least some GX1 files begin with `fa 04`.
+Extension `.gx1`. All 26 files that TrID saw begin with `FA 04`.
 
 Names other tools give it: `GX1 bitmap`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| abydosconvert | decodes the picture: marked "Yes" on its own list |
+| abydos | decodes the picture; marked "Yes" on its own list |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [abydos](http://snisurset.net/code/abydos/)
-
 ## Documentation
 
-### More links
-
-- [Microsoft Paintbrush 2.0](http://www.danielsays.com/ss-gallery-dos-ms-paintbrush-20.html), from Daniel's Legacy Computer Collections – Note the screenshot showing "GX1" on the menu.
-- <ftp://ftp.oldskool.org/pub/misc/Software/Graphics/Presentation/Show%20Partner%20FX/> ...
+- [Microsoft Paintbrush 2.0](http://www.danielsays.com/ss-gallery-dos-ms-paintbrush-20.html): a screenshot shows "GX1" on the menu
 
 ## Samples
 
@@ -65,11 +54,11 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Show Partner F/X](ftp://ftp.oldskool.org/pub/misc/Software/Graphics/Presentation/Show%20Partner%20FX/), DOS (not checked)
 
 ## Related formats
 
-None recorded yet.
+- [GX2](../g/gx2.md): the later format
 
 ## Technical specification
 
@@ -84,3 +73,4 @@ None recorded yet.
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/GX1), CC0
 - [abydos' format list](http://snisurset.net/code/abydos/)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (GX1 bitmap)

@@ -6,7 +6,7 @@ kinds: ["fax or scanned page"]
 extensions: []
 mime_types: []
 platforms: ["Amiga"]
-developers: []
+developers: ["GPSoftware"]
 first_released: "?1992"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["gpFax"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # GPFax
@@ -34,22 +34,15 @@ Names other tools give it: `GPFax FAX format`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found for the file.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| wuimg | decodes the picture: one- and two-dimensional coding; other packings refused |
+| wuimg | decodes the picture: one- and two-dimensional fax coding only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [GPFax v2.3](https://archive.org/details/GPFax_v2.3_1992_GP_Software)
-- [wuimg](https://codeberg.org/kaleido/wuimg)
 
 ## Documentation
 
@@ -62,15 +55,15 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- [GPFax 2.3](https://archive.org/details/GPFax_v2.3_1992_GP_Software) (1992), Amiga, archive.org
 
 ## Related formats
 
-None recorded yet.
+- [FAXX](../f/faxx.md): a similar format
 
 ## Technical specification
 
-Not written yet.
+An IFF file, which is made of named parts. From wuimg: the header part is `FXHD`. The width and height in it cannot be trusted. The page is packed with normal fax coding.
 
 ## Open questions and notes
 

@@ -6,8 +6,8 @@ kinds: ["raster"]
 extensions: ["pxm"]
 mime_types: []
 platforms: ["Macintosh"]
-developers: []
-first_released: ">=2007"
+developers: ["Pixelmator Team"]
+first_released: "2007"
 date_basis: "sourced"
 registry_ids:
   just_solve: "PXM (Pixelmator)"
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "original software", "reverse engineering"]
+status: researched
+needs: ["specification", "samples", "original software", "reverse engineering"]
 ---
 
 # PXM (Pixelmator)
@@ -26,11 +26,11 @@ PXM is the native raster graphics format of the Pixelmator image editor for Maci
 
 ## How to recognise it
 
-Some or all PXM files begin with ASCII "`PXMD`".
+TrID knows two beginnings: `PXMD` (from 2 files), and `PXMT_DOC` at offset 4 (from 28 files).
 
 ## Versions and variants
 
-None recorded yet.
+The two beginnings may be an older and a newer version; no source says.
 
 ## What opens it
 
@@ -38,10 +38,7 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-### More links
-
-- [Pixelmator website](http://www.pixelmator.com/)
-- [Pixelmator](https://en.wikipedia.org/wiki/Pixelmator)
+None found.
 
 ## Samples
 
@@ -55,11 +52,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known. Pixelmator Pro's `.pxd` is a different format, a ZIP file.
 
 ## Technical specification
 
-Not written yet.
+Not known. Files that begin `PXMT_DOC` contain the names `HEADER` and `METADATA` (TrID).
 
 ## Open questions and notes
 
@@ -68,6 +65,8 @@ Not written yet.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/PXM_(Pixelmator)>
+- Date: <https://en.wikipedia.org/wiki/Pixelmator>, the release of Pixelmator 1.0
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PXM_(Pixelmator)), CC0
 - <https://github.com/yunruse/pxdlib>
+- <https://en.wikipedia.org/wiki/Pixelmator>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Pixelmator bitmap; Pixelmator graphic; Pixelmator Pro image)

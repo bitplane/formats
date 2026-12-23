@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["graphSaurus"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # Graph Saurus
 
-Graph Saurus is a graphics application for MSX computers. It has some associated graphics formats.
+Graph Saurus is a paint program for the MSX2 computers. It has one format for each of the computer's graphics modes.
 
 ## How to recognise it
 
@@ -36,27 +36,25 @@ Names other tools give it: `Graph Saurus bitmap`, `MSX Graph Saurus`.
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | Screen mode | Source |
+|---|---|---|
+| `.sr5`, `.gl5` | 5 (16 colours) | RECOIL, dexvert |
+| `.sr6`, `.gl6` | 6 | dexvert |
+| `.sr7`, `.gl7` | 7 | dexvert |
+| `.sr8`, `.gl8`, `.srs`, `.sri` | 8 (256 colours) | RECOIL, dexvert |
+| `.pl5`, `.pl6`, `.pl7` | the colours for a picture | dexvert |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: screens 5 to 8, packed or not, with colours from a second file |
+| RECOIL | decodes the picture: screens 5 to 8, packed or not, with the colours from the second file; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [Xee forum thread](https://bitbucket.org/WAHa_06x36/xee/issues/310/support-for-msx-image-formats)
+None found yet.
 
 ## Samples
 
@@ -67,7 +65,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -75,7 +73,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: an `.sr` file has a 7-byte header, as in all MSX memory files, and then the screen memory. The first byte is `FE` if the file is plain and `FD` if it is packed. A `.gl8` file has only width and height (2 bytes each, little-endian) before the pixels.
 
 ## Open questions and notes
 
