@@ -139,7 +139,6 @@
 | ~1985 | [Generic CADD](formats/g/generic-cadd.md) | gcd | vector | nothing found |
 | ~1985 | [Golden Software Surfer grid](formats/g/golden-software-surfer-grid.md) | grd | scientific or geospatial | open tool |
 | ?1985 | [Graph](formats/g/graph.md) | all | raster | open tool |
-| ~1985 | [GraphOn compressed raster](formats/g/graphon-compressed-raster.md) | go | raster | nothing found |
 | 1985 | [GRIB](formats/g/grib.md) | grb | scientific or geospatial | open tool |
 | 1985 | [Hi-Eddi](formats/h/hi-eddi.md) | hed | raster | open tool |
 | 1985 | [IFF ILBM HAM / HAM6](formats/i/iff-ilbm-ham-ham6.md) | ham ham6 iff | raster | open tool |
@@ -388,6 +387,7 @@
 | ~1989 | [FRA (Fractint)](formats/f/fra-fractint.md) | fra | raster | open tool |
 | 1989 | [Game Boy tile data (2bpp)](formats/g/game-boy-tile-data.md) | 2bpp gb | game graphics, sprite or bitmap font | open tool |
 | ~1989 | [Gamma Fax GMF](formats/g/gamma-fax-gmf.md) | gmf | fax or scanned page | closed program only |
+| <=1989 | [GraphOn compressed raster](formats/g/graphon-compressed-raster.md) | go | raster | nothing found |
 | ~1989 | [ICN (FM Towns)](formats/i/icn-fm-towns.md) | icn | raster | open tool |
 | ~1989 | [ICR (NCSA Telnet)](formats/i/icr-ncsa-telnet.md) |  | raster | nothing found |
 | ~1989 | [IFF ILBM SHAM (sliced HAM)](formats/i/iff-ilbm-sham.md) | sham | raster | open tool |
@@ -502,7 +502,7 @@
 | ~1990 | [GOCA (IBM MO:DCA graphics object)](formats/g/goca-ibm-mo-dca-graphics-object.md) | goca | vector | open tool |
 | <=1990 | [Gould scanner image](formats/g/gould-scanner-image.md) | gould | raster | library |
 | ?1990 | [GRFX](formats/g/grfx.md) | grfx grf | raster | open tool |
-| ~1990 | [GROB](formats/g/grob.md) | grb gro | raster | open tool |
+| 1990 | [GROB](formats/g/grob.md) | grb gro | raster | open tool |
 | ?1990 | [GRS16](formats/g/grs16.md) | g16 | raster | closed program only |
 | ~1990 | [GS Draw drawing](formats/g/gs-draw-drawing.md) | grs grf | vector | nothing found |
 | ~1990 | [HAM-E (Black Belt)](formats/h/ham-e.md) | iff | raster | open tool |
@@ -975,7 +975,6 @@
 | ~1995 | [GIS Panorama RMF / MTW](formats/g/gis-panorama-rmf-mtw.md) | rsw mtw | scientific or geospatial | open tool |
 | ?1995 | [GMI image](formats/g/gmi-image.md) | img | raster | open tool |
 | 1995 | [GodPaint](formats/g/godpaint.md) | god | raster | open tool |
-| ?1995 | [Grass' Slideshow](formats/g/grass-slideshow.md) | hpm | raster | open tool |
 | ~1995 | [Hamamatsu HIS](formats/h/hamamatsu-his.md) | his | scientific or geospatial | open tool |
 | ?1995 | [HF heightfield image](formats/h/hf-heightfield-image.md) | hf | raster | closed program only |
 | ?1995 | [HMR](formats/h/hmr.md) | hmr | scientific or geospatial | nothing found |
@@ -1072,6 +1071,7 @@
 | ~1996 | [Gigascreen](formats/g/gigascreen.md) | img | raster | open tool |
 | ~1996 | [Glide 3DFX texture (3DF)](formats/g/glide-3dfx-texture.md) | 3df | texture | nothing found |
 | ~1996 | [Graphic Works vector drawing (Data Becker)](formats/g/graphic-works-vector-drawing.md) | dvg | vector | nothing found |
+| 1996 | [Grass' Slideshow](formats/g/grass-slideshow.md) | hpm | raster | open tool |
 | ~1996 | [GXA (Bethesda Softworks)](formats/g/gxa-bethesda-softworks.md) | gxa rmp bmp | game graphics, sprite or bitmap font | open tool |
 | 1996 | [Half-Life / Quake WAD texture (MIP)](formats/h/half-life-quake-wad-texture.md) | mip wad | texture | open tool |
 | ~1996 | [Hard Interlace Picture](formats/h/hard-interlace-picture.md) | hip hps | raster | open tool |
@@ -1317,7 +1317,6 @@
 | 2000 | [FIASCO](formats/f/fiasco.md) | fco | raster | library |
 | ~2000 | [Fujifilm RAF](formats/f/fujifilm-raf.md) | raf | camera raw | library |
 | ?2000 | [G9B](formats/g/g9b.md) | g9b | raster | open tool |
-| ~2000 | [GrayPaint](formats/g/graypaint.md) | pdb | raster | nothing found |
 | ?2000 | [HCI](formats/h/hci.md) | hci hr2 | raster | open tool |
 | ~2000 | [Ikura GDL GAN animation](formats/i/ikura-gdl-gan-animation.md) | gan | raster | open tool |
 | ~2000 | [IVision IPM](formats/i/ivision-ipm.md) | ipm | scientific or geospatial | open tool |
@@ -1370,6 +1369,7 @@
 | <=2001 | [ERocket Skin](formats/e/erocket-skin.md) | skn | raster | open tool |
 | 2001 | [FTEX (Independence War 2)](formats/f/ftex-independence-war-2.md) | ftc ftu | texture | library |
 | ~2001 | [GraphicsGale GAL](formats/g/graphicsgale-gal.md) | gal | animation | open tool |
+| <=2001 | [GrayPaint](formats/g/graypaint.md) | pdb | raster | nothing found |
 | ~2001 | [HP-49 OpenFire GRO2 / GRO4](formats/h/hp-49-openfire-gro2-gro4.md) | gro2 gro4 | raster | closed program only |
 | ~2001 | [Imacon 3F](formats/i/imacon-3f.md) | fff | camera raw | library |
 | <=2001 | [IWC (WaveL)](formats/i/iwc-wavel.md) | iwc | raster | PNGCrushCS only |

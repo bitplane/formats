@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["grfx", "grf"]
 mime_types: []
 platforms: ["PC BIOS"]
-developers: ["American Megatrends"]
+developers: ["AMI"]
 first_released: "?1990"
 date_basis: "unsourced estimate"
 registry_ids:

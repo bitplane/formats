@@ -45,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [LibRaster](https://gitlab.com/libraster/libraster)
-- [RasterView](http://www.msweet.org/projects.php?Z7)
+- [RasterView](https://web.archive.org/web/20130429040346/http://www.msweet.org/projects.php?Z7) (archived copy)
 
 ## Documentation
 
