@@ -65,7 +65,7 @@ No open reader for the full picture was found.
 
 ## Related formats
 
-- [ANIM](../a/anim.md): another film format for the Amiga
+- [ANIM](../i/iff-anim.md): another film format for the Amiga
 
 ## Technical specification
 

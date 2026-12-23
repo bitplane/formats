@@ -53,7 +53,7 @@ Not all of these have been checked against the table above.
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
 - [Javica](https://geocities.ws/mikeyshivas/javica.html) [2](http://web.archive.org/web/20021030171750/http://www.geocities.com/siliconvalley/hills/3140/javica.html)
 
-- [Sony Mavica 411 to PPM file converter](http://alumnus.caltech.edu/~sla/411toppm.html) (origin of Netpbm's 411toppm)
+- [Sony Mavica 411 to PPM file converter](https://web.archive.org/web/20121024081908/http://alumnus.caltech.edu/~sla/411toppm.html) (archived copy) (origin of Netpbm's 411toppm)
 
 ## Documentation
 

@@ -47,6 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Wikipedia: Imagine](https://en.wikipedia.org/wiki/Imagine_(3D_modeling_software))
+- [texturestudio.txt](https://discmaster.textfiles.com/view/1310/Network%20CD%20-%20Volume%202.iso/programs/graphics/texturestudio/docs/texturestudio.txt) on DiscMaster, from the ArchiveTeam wiki; not checked
 
 ## Samples
 

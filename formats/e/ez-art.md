@@ -47,6 +47,8 @@ None recorded yet.
 ## Original software
 
 - EZ-Art 1.70, Atari ST: on [Floppyshop 2](https://archive.org/details/floppyshop-2), in `art&graf.ix/art-0050`; writes the format
+- [EZ-Art v1.50](https://discmaster.textfiles.com/browse/15375/nf_archive_10.iso/MAGS/STELLAR/STELLA02.MSA/FREE_PD/EZART) on DiscMaster, from the ArchiveTeam wiki; not checked
+- [ez art files](https://discmaster.textfiles.com/browse/21219/Floppyshop%20-%202/Floppyshop%20-%202.iso/art%26graf.ix/art-0050/ez_art.1_7) on DiscMaster, from the ArchiveTeam wiki; not checked
 
 ## Related formats
 

@@ -64,7 +64,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- The committee itself dates from September 1984, by [Wikipedia](https://en.wikipedia.org/wiki/Committee_on_Earth_Observation_Satellites). The tape format behind this one may be older.
+- The committee itself dates from September 1984, by [Wikipedia](https://en.wikipedia.org/wiki/Committee_on_Earth_Observation_Satellites).
 
 ## Sources
 

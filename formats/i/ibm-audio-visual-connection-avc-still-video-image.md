@@ -56,6 +56,7 @@ Not all of these have been checked against the table above.
 - [OS/2 Multimedia chapter](http://www.mireality.co.uk/index.php?pageid=writer_technical/chapter/image)
 - [Apparently still supported by eComStation](http://tech.dir.groups.yahoo.com/group/eComStation/message/76318?var=1)
 - [Some technical detective work on the ._im format on the Open Planets Foundation blogs](http://www.openplanetsfoundation.org/blogs/2013-05-13-we-dont-do-migration-future-we-do-it-present-emulation-and-ever-so-slightly).
+- [ffc.hlp](https://discmaster.textfiles.com/view/13501/IBM_UCD_101.ISO/mmpm2/ffc.hlp) on DiscMaster, from the ArchiveTeam wiki; not checked
 
 ## Samples
 

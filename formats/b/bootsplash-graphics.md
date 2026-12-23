@@ -55,6 +55,7 @@ No open reader for the full picture was found.
 ## Samples
 
 - [dexvert samples: bootsplash](https://sembiance.com/fileFormatSamples/image/bootsplash/)
+- [bootsplash](https://discmaster.textfiles.com/view/42736/PHP-Journal.iso/boot/i386/loader/14001050.spl/14001050/bootsplash) on DiscMaster, from the ArchiveTeam wiki; not checked
 
 ## Original software
 

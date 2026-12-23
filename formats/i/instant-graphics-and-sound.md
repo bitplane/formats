@@ -61,13 +61,16 @@ Not all of these have been checked against the table above.
 
 - [Break Into Chat wiki page on IGS](https://breakintochat.com/wiki/Instant_Graphics_and_Sound_(IGS))
 - [In-depth history series on IGS](https://breakintochat.com/blog/category/instant-graphics-and-sound/?order=asc)
+- [IGS specs v2.14](http://discmaster.textfiles.com/view/15782/PD%20Konzentrat.zip/PD%20Konzentrat.iso/Vision/Vi_400/VI_389.ZIP/V_389/IG214/IG214.TXT) on DiscMaster, from the ArchiveTeam wiki; not checked
+- [IGS specs v2.15](http://discmaster.textfiles.com/view/15782/PD%20Konzentrat.zip/PD%20Konzentrat.iso/Vision/Vi_500/VI_403.ZIP/V_403/IG/IG215.TXT) on DiscMaster, from the ArchiveTeam wiki; not checked
+- [IGS specs v2.16](http://discmaster.textfiles.com/view/17025/Suzy%20B%20Software%20CD-ROM%202%20%281994%29.iso/modems/mod_a2l/ig216/ig216.zip/MODEMS/MOD_A2L/IG216/IG216.TXT) on DiscMaster, from the ArchiveTeam wiki; not checked
 
 ## Samples
 
-- [13 sample .IG files from Discmaster](http://discmaster.textfiles.com/search?download=true&q=IG&qfields=ext&family=text&itemid=5622&itemid=10761&itemid=11874&itemid=5625&itemid=5624&itemid=15782&itemid=21220&itemid=17025&itemid=11869&dedup=dedup&sortBy=ts)
-- [24 sample .IGS files from Discmaster](http://discmaster.textfiles.com/search?download=true&q=IGS&qfields=ext&family=text&itemid=5622&itemid=10761&itemid=11874&itemid=5625&itemid=5624&itemid=15782&itemid=21220&itemid=17025&itemid=11869&dedup=dedup&sortBy=ts)
 - [dexvert samples: instantGraphicsAndSound](https://sembiance.com/fileFormatSamples/image/instantGraphicsAndSound/)
 - 12 in dexvert's set; the IGNITE art pack (2025) has more
+- [13 sample .IG files from Discmaster](http://discmaster.textfiles.com/search?download=true&q=IG&qfields=ext&family=text&itemid=5622&itemid=10761&itemid=11874&itemid=5625&itemid=5624&itemid=15782&itemid=21220&itemid=17025&itemid=11869&dedup=dedup&sortBy=ts) on DiscMaster, from the ArchiveTeam wiki; not checked
+- [24 sample .IGS files from Discmaster](http://discmaster.textfiles.com/search?download=true&q=IGS&qfields=ext&family=text&itemid=5622&itemid=10761&itemid=11874&itemid=5625&itemid=5624&itemid=15782&itemid=21220&itemid=17025&itemid=11869&dedup=dedup&sortBy=ts) on DiscMaster, from the ArchiveTeam wiki; not checked
 
 ## Original software
 
@@ -95,9 +98,6 @@ G#L>206,35,225,44:
 - [IGS specs v2.10](https://breakintochat.com/files/graphics/igs/textfiles/IG210.TXT) (1989-10)
 - [IGS specs v2.11](https://breakintochat.com/files/graphics/igs/textfiles/IG211.TXT) (1989-10)
 - [IGS specs v2.12](https://breakintochat.com/files/graphics/igs/textfiles/IG212.TXT) (1989-11)
-- [IGS specs v2.14](http://discmaster.textfiles.com/view/15782/PD%20Konzentrat.zip/PD%20Konzentrat.iso/Vision/Vi_400/VI_389.ZIP/V_389/IG214/IG214.TXT) (1990-05)
-- [IGS specs v2.15](http://discmaster.textfiles.com/view/15782/PD%20Konzentrat.zip/PD%20Konzentrat.iso/Vision/Vi_500/VI_403.ZIP/V_403/IG/IG215.TXT) (1990-09)
-- [IGS specs v2.16](http://discmaster.textfiles.com/view/17025/Suzy%20B%20Software%20CD-ROM%202%20(1994).iso/modems/mod_a2l/ig216/ig216.zip/MODEMS/MOD_A2L/IG216/IG216.TXT) (1991-10)
 - [IGS specs v2.17](https://breakintochat.com/files/graphics/igs/textfiles/IG217.TXT) (1992-01, final contemporary release)
 - [IGS specs v2.18](https://breakintochat.com/files/graphics/igs/textfiles/IG218.TXT) (2022-12)
 - [IGS specs v2.19](https://breakintochat.com/files/graphics/igs/textfiles/IG219.TXT) (2023-06)

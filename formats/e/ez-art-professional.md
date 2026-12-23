@@ -66,6 +66,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Original software
 
 - EZ-Art Professional, Atari ST, sold by Floppyshop. A demo is on the "Floppyshop - DTP" CD, according to the ArchiveTeam wiki
+- [EZ-Art Professional demo](https://discmaster.textfiles.com/browse/21225/Floppyshop%20-%20DTP/Floppyshop%20-%20DTP.iso/_floppys.hop/_ezapro_.d) on DiscMaster, from the ArchiveTeam wiki; not checked
 
 ## Related formats
 

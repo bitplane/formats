@@ -50,6 +50,7 @@ None found.
 
 - [dexvert samples: mldf](https://sembiance.com/fileFormatSamples/image/mldf/)
 - [Mean Streets demo](https://discmaster.textfiles.com/browse/2463/UGASpectrum.cdr/demo/meandemo.exe): has `.mld` and `.cma` files
+- [Example of a CMA file](https://discmaster.textfiles.com/browse/2463/UGASpectrum.cdr/demo/meandemo.exe/IMAGE.ZIP) on DiscMaster, from the ArchiveTeam wiki; not checked
 
 ## Original software
 

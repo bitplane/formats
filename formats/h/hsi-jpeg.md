@@ -51,6 +51,7 @@ Not all of these have been checked against the table above.
 ## Documentation
 
 - [Image Alchemy manual](https://archive.org/details/alchemy.1.10.tar), archive.org
+- [alchemy.doc](https://discmaster.textfiles.com/view/4573/ClipArt%20Heaven%202.iso/utility/alch162/alchemy.doc) on DiscMaster, from the ArchiveTeam wiki; not checked
 
 ## Samples
 

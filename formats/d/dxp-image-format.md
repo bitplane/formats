@@ -48,7 +48,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found yet.
+- [dexter-net.h](https://discmaster.textfiles.com/view/27092/MF_UK_178_1.iso/DiscContents/Software/Games%20toolkit/CornerChaos%201.1c/cornerchaos-osx.dmg/CornerChaos.app/Contents/Frameworks/dexter-net.h) on DiscMaster, from the ArchiveTeam wiki; not checked
 
 ## Samples
 

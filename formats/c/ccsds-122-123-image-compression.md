@@ -57,7 +57,7 @@ None recorded yet.
 
 ## Related formats
 
-- [JPEG 2000](../j/jpeg-2000.md): a similar method
+- [JPEG 2000](../j/jpeg-2000-codestream.md): a similar method
 
 ## Technical specification
 

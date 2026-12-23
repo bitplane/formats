@@ -62,7 +62,7 @@ None recorded yet.
 ## Related formats
 
 - [ILBM](../i/ilbm.md): uses the same bit planes and HAM colours
-- [ANIM](../a/anim.md): another film format for the Amiga
+- [ANIM](../i/iff-anim.md): another film format for the Amiga
 
 ## Technical specification
 

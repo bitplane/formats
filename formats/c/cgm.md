@@ -26,7 +26,7 @@ CGM (Computer Graphics Metafile) is a format for storing graphics in multiple ma
 
 ## How to recognise it
 
-The kind written as plain text starts with `BEGMF`, a figure from the standard's name for "begin metafile" that was not checked here. The PRONOM entries below have signatures for each kind.
+The kind written as plain text starts with `BEGMF`, in capitals or small letters. In the binary kind the first two bytes, with the lowest five bits left out, are `00 20`.
 
 ## Versions and variants
 
@@ -84,7 +84,7 @@ Many programs write CGM. No single original program was found.
 
 ## Related formats
 
-- [SVG](../s/svg.md) and [DXF](../d/dxf-drawing-interchange-format.md): the formats that have mostly replaced it
+- [SVG](../s/scalable-vector-graphics.md) and [DXF](../d/dxf-drawing-interchange-format.md): the formats that have mostly replaced it
 
 ## Technical specification
 

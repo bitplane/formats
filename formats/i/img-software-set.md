@@ -63,6 +63,7 @@ None recorded yet.
 ## Original software
 
 - Img Software Set 1.2, once at MIT; the address was not checked
+- [Img Software Set, Version 1.3](https://discmaster.textfiles.com/browse/29292/2014.06.x.org.tar/x.org/R5contrib/img_1.3.tar.Z) on DiscMaster, from the ArchiveTeam wiki; not checked
 
 ## Related formats
 

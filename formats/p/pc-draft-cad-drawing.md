@@ -43,6 +43,7 @@ dexvert can identify the files but not open them.
 ## Documentation
 
 - Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [DRAFT3.HLP](https://discmaster.textfiles.com/view/9297/Cream%20of%20the%20Crop%201.iso/CAD/PCDCAD1.EXE/DRAFT3.HLP) on DiscMaster, from the ArchiveTeam wiki; not checked
 
 ## Samples
 

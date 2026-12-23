@@ -64,6 +64,8 @@ None found for the file format.
 
 Some versions may include an editor for tile sets.
 
+- [Mindjongg 2.0](https://discmaster.textfiles.com/browse/40908/MULTICD4.BIN/mgg_201) on DiscMaster, from the ArchiveTeam wiki; not checked
+
 ## Related formats
 
 None recorded yet.

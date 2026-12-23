@@ -80,6 +80,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Original software
 
 - [ArtWorx 0.91](http://cd.textfiles.com/darkdomain/programs/dos/editors/artx091a.zip), DOS; it writes the format
+- [ARTX090C.ZIP](https://discmaster.textfiles.com/browse/12423/equalizer-bbs-collection_2004.zip/equalizer-bbs-collection/ANSI-STUFF/ARTX090C.ZIP) on DiscMaster, from the ArchiveTeam wiki; not checked
+- [aw065b.zip](https://discmaster.textfiles.com/browse/43355/archives_thebbs_org.zip/ANSI%20Utilities/aw065b.zip) on DiscMaster, from the ArchiveTeam wiki; not checked
+- [awp075e.zip](https://discmaster.textfiles.com/browse/43355/archives_thebbs_org.zip/ANSI%20Utilities/awp075e.zip) on DiscMaster, from the ArchiveTeam wiki; not checked
 
 ## Related formats
 

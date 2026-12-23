@@ -82,7 +82,7 @@ None recorded yet.
 
 ## Technical specification
 
-From the ArchiveTeam wiki and Wikipedia. A picture has only black and white. A line is a row of runs, white and black in turn, and each run length has a code of its own; common lengths have short codes. In the two-dimensional kind a line can instead tell how its changes of colour are shifted against the line above. Each line ends with a special code. A bare file says nothing about the width; fax pages usually have 1,728 dots per line, a figure that was not checked here.
+From the ArchiveTeam wiki and Wikipedia. A picture has only black and white, and is stored as runs of white and black. The one-dimensional kind packs each line alone, with Huffman codes for the lengths of the runs. The two-dimensional kind uses that lines are often much like the line above. Codes mark the end of a line. A bare file says nothing about the width or height.
 
 ## Open questions and notes
 

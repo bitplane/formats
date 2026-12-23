@@ -21,7 +21,7 @@
 | ~1979 | [Atari 8-bit bitmap font (8x8)](formats/a/atari-8-bit-bitmap-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
 | ~1979 | [DTED](formats/d/dted.md) | dt0 dt1 dt2 dted avg min max | scientific or geospatial | open tool |
 | ~1979 | [Medusa 2D drawing](formats/m/medusa-2d-drawing.md) | she | vector | nothing found |
-| ~1980 | [CCITT Group 3](formats/c/ccitt-group-3.md) | g3 | fax or scanned page | library |
+| 1980 | [CCITT Group 3](formats/c/ccitt-group-3.md) | g3 | fax or scanned page | library |
 | ~1980 | [ELAS raster (NASA Earth Resources Laboratory)](formats/e/elas-raster.md) | elas | scientific or geospatial | open tool |
 | 1980 | [Epson Printer Bitmaps](formats/e/epson-printer-bitmaps.md) |  | raster | open tool |
 | 1980 | [Gerber format](formats/g/gerber-format.md) | gbr | vector | open tool |
@@ -42,7 +42,6 @@
 | 1981 | [ZX81 screen in .P program](formats/z/zx81-screen-in-p-program.md) | p | raster | open tool |
 | ?1982 | [Apple II sprites](formats/a/apple-ii-sprites.md) | spr | game graphics, sprite or bitmap font | open tool |
 | ~1982 | [C64 bitmap font (8x8)](formats/c/c64-bitmap-font.md) | 64c | game graphics, sprite or bitmap font | open tool |
-| ~1982 | [CEOS SAR / image product](formats/c/ceos-sar-image-product.md) | dat | scientific or geospatial | open tool |
 | 1982 | [DWG (AutoCAD Drawing)](formats/d/dwg-autocad-drawing.md) | dwg dwt | vector | open tool |
 | 1982 | [DXF (Drawing Interchange Format)](formats/d/dxf-drawing-interchange-format.md) | dxf | vector | open tool |
 | ?1982 | [GR*](formats/g/gr.md) | gr7 gr8 gr9 g9s sfd gr9p g10 g11 | raster | open tool |
@@ -82,7 +81,8 @@
 | ~1984 | [Atari 8-bit Print Shop PSF](formats/a/atari-8-bit-print-shop-psf.md) | psf | raster | open tool |
 | 1984 | [AtariGraphics](formats/a/atarigraphics.md) | mic | raster | open tool |
 | 1984 | [Blazing Paddles](formats/b/blazing-paddles.md) | pi wnd | raster | open tool |
-| ~1984 | [CCITT Group 4](formats/c/ccitt-group-4.md) |  | fax or scanned page | library |
+| ~1984 | [CCITT Group 4](formats/c/ccitt-group-4.md) | g4 | fax or scanned page | library |
+| ~1984 | [CEOS SAR / image product](formats/c/ceos-sar-image-product.md) | dat | scientific or geospatial | open tool |
 | 1984 | [ComputerEyes](formats/c/computereyes.md) | ce1 ce2 ce3 | raster | open tool |
 | <=1984 | [DMPL](formats/d/dmpl.md) | dmpl | vector | nothing found |
 | 1984 | [Dr. Halo CUT](formats/d/dr-halo-cut.md) | cut | raster | library |
@@ -368,7 +368,7 @@
 | ?1989 | [Atari ST Picworks](formats/a/atari-st-picworks.md) | cp3 | raster | open tool |
 | ~1989 | [C64 FLI Editor](formats/c/c64-fli-editor.md) | fed | raster | open tool |
 | ~1989 | [Canvas (Atari)](formats/c/canvas-atari.md) | cpt ful cnv img pal hbl | raster | open tool |
-| ~1989 | [CD-I IFF IMAG](formats/c/cd-i-iff-imag.md) |  | raster | nothing found |
+| ~1989 | [CD-I IFF IMAG](formats/c/cd-i-iff-imag.md) |  | raster | open tool |
 | 1989 | [CDU-Paint](formats/c/cdu-paint.md) | cdu | raster | open tool |
 | ~1989 | [Command Simulations ILBM](formats/c/command-simulations-ilbm.md) |  | raster | open tool |
 | ~1989 | [Complete PC / Complete Fax](formats/c/complete-pc-complete-fax.md) | cpf cfp | fax or scanned page | open tool |
@@ -465,7 +465,7 @@
 | ~1990 | [Calera / Toshiba tagged fax](formats/c/calera-toshiba-tagged-fax.md) | fax 001 | fax or scanned page | nothing found |
 | <=1990 | [CALS raster](formats/c/cals-raster.md) | ct1 cal ras ct2 ct3 nif ct4 c4 | raster | library |
 | ~1990 | [CDXL](formats/c/cdxl.md) | cdxl xl | animation | open tool |
-| <=1990 | [Centauri Logo Editor](formats/c/centauri-logo-editor.md) | cle | raster | open tool |
+| ~1990 | [Centauri Logo Editor](formats/c/centauri-logo-editor.md) | cle | raster | open tool |
 | 1990-1993 | [Cineon](formats/c/cineon.md) | cin | raster | library |
 | ~1990 | [Clear (RISC OS graphics format)](formats/c/clear.md) |  | raster | nothing found |
 | ?1990 | [Core IDC](formats/c/core-idc.md) | idc | raster | PNGCrushCS only |
@@ -954,7 +954,7 @@
 | ~1995 | [C64 Super Hires Editor](formats/c/c64-super-hires-editor.md) | she | raster | open tool |
 | ~1995 | [C64 X-FLI Editor](formats/c/c64-x-fli-editor.md) | xfl | raster | open tool |
 | ~1995 | [Casio CAM](formats/c/casio-cam.md) | cam | camera raw | open tool |
-| ?1995 | [CH$](formats/c/ch.md) | ch$ | raster | open tool |
+| ~1995 | [CH$](formats/c/ch.md) | ch$ | raster | open tool |
 | ~1995 | [CMX](formats/c/cmx.md) | cmx | vector | open tool |
 | ~1995 | [Creative Edge Studios image](formats/c/creative-edge-studios-image.md) | img8 img16 | game graphics, sprite or bitmap font | nothing found |
 | ~1995 | [Draft Choice for Windows drawing](formats/d/draft-choice-for-windows-drawing.md) | dcw | vector | nothing found |
@@ -1186,7 +1186,7 @@
 | 1998 | [BMF (Dmitry Shkarin)](formats/b/bmf-dmitry-shkarin.md) | bmf | raster | nothing found |
 | ~1998 | [C64 Super Hires Interlace FLI Editor](formats/c/c64-super-hires-interlace-fli-editor.md) | sif | raster | open tool |
 | ~1998 | [Caiman graphics](formats/c/caiman-graphics.md) | dat | game graphics, sprite or bitmap font | open tool |
-| ?1998 | [Champions' Interlace](formats/c/champions-interlace.md) | cci cin | raster | open tool |
+| ~1998 | [Champions' Interlace](formats/c/champions-interlace.md) | cci cin | raster | open tool |
 | ~1998 | [CIFF / CRW (Canon)](formats/c/ciff-crw.md) | crw | camera raw | library |
 | 1998 | [Daikatana / SiN texture (SWL)](formats/d/daikatana-sin-texture.md) | swl | texture | open tool |
 | 1998 | [Dia](formats/d/dia.md) | dia | vector | open tool |
@@ -1359,7 +1359,6 @@
 | 2001 | [ArmA PAA](formats/a/arma-paa.md) | paa | texture | open tool |
 | ~2001 | [Aseprite](formats/a/aseprite.md) | ase aseprite | animation | library |
 | ?2001 | [Blood & Lace compressed TGA](formats/b/blood-lace-compressed-tga.md) | tga | texture | open tool |
-| 2001 | [Canon RAW 2](formats/c/canon-raw-2.md) | cr2 | camera raw | library |
 | 2001 | [CD5](formats/c/cd5.md) | cd5 | raster | nothing found |
 | 2001 | [CDView encrypted image](formats/c/cdview-encrypted-image.md) | jpg | raster | open tool |
 | ~2001 | [Cisco IP Phone image](formats/c/cisco-ip-phone-image.md) | cip | raster | PNGCrushCS only |
@@ -1428,7 +1427,7 @@
 | 2003 | [Apple Pixlet still](formats/a/apple-pixlet-still.md) | mov | raster | open tool |
 | ~2003 | [Atari 8-bit Atari FontMaker FN2](formats/a/atari-8-bit-atari-fontmaker-fn2.md) | fn2 | game graphics, sprite or bitmap font | open tool |
 | 2003 | [CebraText](formats/c/cebratext.md) | ttx | text or character art | open tool |
-| 2003 | [CharPad](formats/c/charpad.md) | ctm | game graphics, sprite or bitmap font | open tool |
+| ~2003 | [CharPad](formats/c/charpad.md) | ctm | game graphics, sprite or bitmap font | open tool |
 | 2003 | [Corel Designer](formats/c/corel-designer.md) | des | vector | nothing found |
 | ~2003 | [Fenix / BennuGD map](formats/f/fenix-bennugd-map.md) | map fpg | game graphics, sprite or bitmap font | open tool |
 | ~2003 | [GeoJP2](formats/g/geojp2.md) | jp2 | scientific or geospatial | library |
@@ -1469,6 +1468,7 @@
 | 2004 | [APNG](formats/a/apng.md) | png | animation | library |
 | ~2004 | [ATI TC / 3Dc in DDS](formats/a/ati-tc-3dc-in-dds.md) | dds | texture | library |
 | 2004 | [BigTIFF](formats/b/bigtiff.md) | tif tiff btf tf8 | raster | library |
+| 2004 | [Canon RAW 2](formats/c/canon-raw-2.md) | cr2 | camera raw | library |
 | ~2004 | [Casio BAY raw](formats/c/casio-bay-raw.md) | bay | camera raw | open tool |
 | 2004 | [DNG](formats/d/dng.md) | dng | camera raw | library |
 | 2004 | [Epson ERF](formats/e/epson-erf.md) | erf | camera raw | library |
@@ -1838,6 +1838,7 @@
 - BGP: see [Bugbiter APAC239i](formats/b/bugbiter-apac239i.md)
 - BIG: see [Cartes Michelin](formats/c/cartes-michelin.md)
 - BIN: see [BIN (Binary Text)](formats/b/bin-binary-text.md)
+- BIP: see [Character Studio thumbnail](formats/c/character-studio-thumbnail.md)
 - BL1: see [Atari ST DEGAS Elite block](formats/a/atari-st-degas-elite-block.md)
 - BL2: see [Atari ST DEGAS Elite block](formats/a/atari-st-degas-elite-block.md)
 - BL3: see [Atari ST DEGAS Elite block](formats/a/atari-st-degas-elite-block.md)
@@ -1894,10 +1895,19 @@
 - CALS: see [CALS raster](formats/c/cals-raster.md)
 - CALS Raster Type 4: see [JEDMICS C4](formats/j/jedmics-c4.md)
 - CAN: see [Canon Navigator Fax](formats/c/canon-navigator-fax.md)
+- CCI: see [Champions' Interlace](formats/c/champions-interlace.md)
 - CCP4 map: see [MRC (Medical Research Council)](formats/m/mrc-medical-research-council.md)
+- CCSDS 122.0: see [CCSDS 122 / 123 image compression](formats/c/ccsds-122-123-image-compression.md)
+- CCSDS 123.0: see [CCSDS 122 / 123 image compression](formats/c/ccsds-122-123-image-compression.md)
+- CCX: see [CCX (Corel)](formats/c/ccx-corel.md)
+- CDU: see [CDU-Paint](formats/c/cdu-paint.md)
 - CFLI: see [C64 CFLI Designer](formats/c/c64-cfli-designer.md)
+- CFT: see [CFAST Disney Animation Studio](formats/c/cfast-disney-animation-studio.md)
+- CHR$: see [CH$](formats/c/ch.md)
+- CIN: see [Champions' Interlace](formats/c/champions-interlace.md)
 - CIPA DC-007: see [Multi-Picture Format](formats/m/multi-picture-format.md)
 - CIS/COD: see [Lightning Strike](formats/l/lightning-strike.md)
+- CLE: see [Centauri Logo Editor](formats/c/centauri-logo-editor.md)
 - COLR Object Editor: see [C.O.L.R. Object Editor](formats/c/c-o-l-r-object-editor.md)
 - CP3: see [Atari ST Picworks](formats/a/atari-st-picworks.md)
 - CPC: see [Cartesian Perceptual Compression](formats/c/cartesian-perceptual-compression.md)
@@ -1905,6 +1915,7 @@
 - CR3: see [Canon CR3](formats/c/canon-cr3.md)
 - CRG: see [Calamus Raster Graphic](formats/c/calamus-raster-graphic.md)
 - CSF: see [PCRaster map](formats/p/pcraster-map.md)
+- CTM: see [CharPad](formats/c/charpad.md)
 - CUT: see [Atari 8-bit Cut Creator](formats/a/atari-8-bit-cut-creator.md)
 - CVD: see [Calamus vector document (CVD)](formats/c/calamus-vector-document.md)
 - CVG: see [Calamus Vector Graphic](formats/c/calamus-vector-graphic.md)
@@ -1914,11 +1925,15 @@
 - Canon Raw v3: see [Canon CR3](formats/c/canon-cr3.md)
 - Canvas: see [Canvas (Atari)](formats/c/canvas-atari.md)
 - Canvas X: see [Canvas (Deneba)](formats/c/canvas-deneba.md)
+- Casio QV CAM: see [Casio CAM](formats/c/casio-cam.md)
+- Chasys Draw Image: see [CD5](formats/c/cd5.md)
 - ColorSTar BIL: see [Atari ST ColorSTar / MonoSTar](formats/a/atari-st-colorstar-monostar.md)
 - ColorSTar OBJ: see [Atari ST ColorSTar / MonoSTar](formats/a/atari-st-colorstar-monostar.md)
 - Comic Studio: see [Manga Studio](formats/m/manga-studio.md)
 - Composite File Management System: see [Kai's Power Tools](formats/k/kai-s-power-tools.md)
 - Compressed ARC Digitized Raster Graphics: see [CADRG](formats/c/cadrg.md)
+- Computer Graphics Metafile: see [CGM](formats/c/cgm.md)
+- Corel Clipart: see [CCX (Corel)](formats/c/ccx-corel.md)
 - Corel pattern preview: see [CorelDRAW](formats/c/coreldraw.md)
 - CorelFlow preview: see [Corel Gallery](formats/c/corel-gallery.md)
 - CsWare GDT: see [AGS engine GDT](formats/a/ags-engine-gdt.md)
@@ -1957,9 +1972,13 @@
 - FIR: see [ANSI 381](formats/a/ansi-381.md)
 - FN2: see [Atari 8-bit Atari FontMaker FN2](formats/a/atari-8-bit-atari-fontmaker-fn2.md)
 - FNT: see [Atari 8-bit bitmap font (8x8)](formats/a/atari-8-bit-bitmap-font.md)
+- Fax3: see [CCITT Group 3](formats/c/ccitt-group-3.md)
+- Fax4: see [CCITT Group 4](formats/c/ccitt-group-4.md)
 - Finder icons file: see [Apple IIGS icon archive](formats/a/apple-iigs-icon-archive.md)
 - Finder.Icons: see [Apple IIGS icon archive](formats/a/apple-iigs-icon-archive.md)
 - Freelance Plus drawing: see [Lotus Freelance Graphics drawing](formats/l/lotus-freelance-graphics-drawing.md)
+- G3: see [CCITT Group 3](formats/c/ccitt-group-3.md)
+- G4: see [CCITT Group 4](formats/c/ccitt-group-4.md)
 - GAD: see [Atari 8-bit Graphic Arts Department](formats/a/atari-8-bit-graphic-arts-department.md)
 - GED: see [Arts & Letters graphics file](formats/a/arts-letters-graphics-file.md)
 - GEM font: see [Atari ST GDOS font](formats/a/atari-st-gdos-font.md)
@@ -1983,10 +2002,12 @@
 - ICE: see [Atari 8-bit Interlace Character Editor](formats/a/atari-8-bit-interlace-character-editor.md)
 - IFUNC Image Memory: see [LabEye IM (IFUNC)](formats/l/labeye-im.md)
 - IM: see [LabEye IM (IFUNC)](formats/l/labeye-im.md)
+- IMAG: see [CD-I IFF IMAG](formats/c/cd-i-iff-imag.md)
 - IMG: see [KONTRON](formats/k/kontron.md)
 - IMS: see [Bitplane Imaris IMS](formats/b/bitplane-imaris-ims.md)
 - INCITS 379: see [ANSI 379](formats/a/ansi-379.md)
 - INCITS 381: see [ANSI 381](formats/a/ansi-381.md)
+- ISO 8632: see [CGM](formats/c/cgm.md)
 - ISO/IEC 11544: see [JBIG](formats/j/jbig.md)
 - ISO/IEC 14492: see [JBIG2](formats/j/jbig2.md)
 - ISO/IEC 14495: see [JPEG-LS](formats/j/jpeg-ls.md)
@@ -2043,6 +2064,7 @@
 - MIL-R-28002: see [CALS raster](formats/c/cals-raster.md)
 - MJPEG over HTTP: see [Multipart JPEG](formats/m/multipart-jpeg.md)
 - ML1: see [Mapletown Network](formats/m/mapletown-network.md)
+- MMR: see [CCITT Group 4](formats/c/ccitt-group-4.md)
 - MPF: see [Multi-Picture Format](formats/m/multi-picture-format.md)
 - MPO: see [Multi-Picture Format](formats/m/multi-picture-format.md)
 - MRC2000: see [MRC (Medical Research Council)](formats/m/mrc-medical-research-council.md)
@@ -2145,12 +2167,16 @@
 - SlideBook SLD: see [3i SlideBook](formats/0-9/3i-slidebook.md)
 - Stardent AVS X: see [AVS X image](formats/a/avs-x-image.md)
 - SvPic: see [LdPic](formats/l/ldpic.md)
+- T.4: see [CCITT Group 3](formats/c/ccitt-group-3.md)
+- T.6: see [CCITT Group 4](formats/c/ccitt-group-4.md)
 - T.82: see [JBIG](formats/j/jbig.md)
 - T.88: see [JBIG2](formats/j/jbig2.md)
 - T2G: see [CAD/DRAW](formats/c/cad-draw.md)
 - T3G: see [CAD/DRAW](formats/c/cad-draw.md)
 - T4G: see [CAD/DRAW](formats/c/cad-draw.md)
 - TDFI: see [Calera / Toshiba tagged fax](formats/c/calera-toshiba-tagged-fax.md)
+- TTV: see [CebraText](formats/c/cebratext.md)
+- TTX: see [CebraText](formats/c/cebratext.md)
 - TVG: see [CAD/DRAW](formats/c/cad-draw.md)
 - TXE: see [Atari 8-bit Texture Editor by Mikey](formats/a/atari-8-bit-texture-editor-by-mikey.md)
 - UBRL: see [Braille raster (BRF, UBRL, ISOBRL)](formats/b/braille-raster.md)
@@ -2167,6 +2193,7 @@
 - Visible Man: see [Male MRI / Male Normal CT slices (XnView names)](formats/m/male-mri-male-normal-ct-slices.md)
 - Visualizer PIC: see [Atari 8-bit Visualizer](formats/a/atari-8-bit-visualizer.md)
 - Vivid IMG: see [Alias PIX](formats/a/alias-pix.md)
+- WebCGM: see [CGM](formats/c/cgm.md)
 - Windows Bitmap: see [BMP](formats/b/bmp.md)
 - Windows Draw Drawing: see [Micrografx Draw](formats/m/micrografx-draw.md)
 - Windows Media Photo: see [JPEG XR](formats/j/jpeg-xr.md)
@@ -2185,6 +2212,7 @@
 - data URL: see [Base64 inline image (data: URI)](formats/b/base64-inline-image.md)
 - disk label: see [Apple volume label image](formats/a/apple-volume-label-image.md)
 - iGrafx FlowCharter: see [ABC FlowCharter chart](formats/a/abc-flowcharter-chart.md)
+- iOS optimized PNG: see [CgBI](formats/c/cgbi.md)
 - iView Media Pro: see [Media Pro](formats/m/media-pro.md)
 - mdipack: see [MDP (FireAlpaca)](formats/m/mdp-firealpaca.md)
 - mpjpeg: see [Multipart JPEG](formats/m/multipart-jpeg.md)

@@ -48,7 +48,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ### More links
 
-
 - [How programs use the Analyze header](https://nifti.nimh.nih.gov/nifti-1/): notes by the makers of NIfTI
 
 ## Samples

@@ -73,16 +73,22 @@ Other software (Most third-party software likely only supports the standard reso
 
 - [Software Publishing Corporation](https://en.wikipedia.org/wiki/Software_Publishing_Corporation)
 - [T/Maker Company](https://en.wikipedia.org/wiki/T/Maker)
+- [OPTIKS](https://discmaster.textfiles.com/view/21317/Hot%20Sound%20&%20Vision.img/hotsv/vision/progs/optics.zip/OPTIKS.DOC) on DiscMaster, from the ArchiveTeam wiki; not checked
 
 ## Samples
 
 - <http://cd.textfiles.com/fantaziasampler/CLIPART/ART/>
 - <http://cd.textfiles.com/swinnund/disk3/CLIPART/> → 1STPUB3.EXE, ARTFILE?.EXE, ART_FPUB.EXE ([Self-extracting ZIP](https://fileformats.archiveteam.org/wiki/Self-extracting_ZIP) format)
 - [dexvert samples: pfsFirstPublisher](https://sembiance.com/fileFormatSamples/image/pfsFirstPublisher/)
+- [*.art (champgn.art and computer.art are hi-res)](https://discmaster.textfiles.com/browse/35431/Select%20Demos%20from%20Computer%20Library%20-%201991%20-%20Premiere%20Issue.BIN/pc/sof10000/trial) on DiscMaster, from the ArchiveTeam wiki; not checked
+- [PORSCHE.ART](https://discmaster.textfiles.com/view/29984/wbiz0000-0009/wbiz0005.tar/wbiz0005/CLCKART1.ARC/PORSCHE.ART) on DiscMaster, from the ArchiveTeam wiki; not checked
+- [FLOWER.ART](https://discmaster.textfiles.com/view/29984/wbiz0000-0009/wbiz0008.tar/wbiz0008/1STPUB-4.ARC/FLOWER.ART) on DiscMaster, from the ArchiveTeam wiki; not checked
 
 ## Original software
 
-None recorded yet.
+- [PFS:First Publisher v1.00:  → FPDISK*.ZIP (other FP*.ZIP files may be related)](https://discmaster.textfiles.com/browse/29986/wbiz0020-0029/wbiz0024.tar/wbiz0024) on DiscMaster, from the ArchiveTeam wiki; not checked
+- [PFS:First Publisher v2.00:  → 1STPUB-*.ARC](https://discmaster.textfiles.com/browse/29984/wbiz0000-0009/wbiz0008.tar/wbiz0008) on DiscMaster, from the ArchiveTeam wiki; not checked
+- [v2.2, Spinnaker licensed](https://discmaster.textfiles.com/browse/33975/PCPRO_1295.ISO/pfs/utils.lib) on DiscMaster, from the ArchiveTeam wiki; not checked
 
 ## Related formats
 

@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["ZX Spectrum"]
 developers: []
 first_released: "~1995"
-date_basis: "unsourced estimate"
+date_basis: "estimate, with a sourced limit of <=2018"
 registry_ids:
   just_solve: "CH$"
   pronom: []
@@ -66,6 +66,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [RECOIL news](https://recoil.sourceforge.net/news.html) (reads it since version 4.2.0, 20 February 2018)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/CH%24), CC0
 - [recoil: `recoil.fu` line 7121](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L7121)

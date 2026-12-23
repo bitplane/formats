@@ -55,6 +55,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Original software
 
 - [Oh!X 2001 Spring Special CD-ROM](https://archive.org/details/Nova_OhX2001Spring_Japan), archive.org: folder `ERI`, with Windows software, documentation and sample files
+- [eri lashade entis files](https://discmaster.textfiles.com/browse/21461/Oh!X%202001%20Spring%20Special%20CD-ROM%20%28Japan%29%20%28Track%201%29.bin/ERI) on DiscMaster, from the ArchiveTeam wiki; not checked
 
 ## Related formats
 

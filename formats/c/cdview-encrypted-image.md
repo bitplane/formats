@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["cdViewEncryptedJPG"]
 opened_by: "open tool"
 status: researched
-needs: []
+needs: ["samples", "original software"]
 ---
 
 # CDView encrypted image
@@ -62,7 +62,7 @@ None that can be linked.
 
 ## Original software
 
-None that can be linked.
+- [this directory](https://discmaster.textfiles.com/browse/7329/PCCREATION3.iso/Pc_creation/idcode) on DiscMaster, from the ArchiveTeam wiki; not checked
 
 ## Related formats
 
