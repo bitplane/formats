@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["vector"]
 extensions: []
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows", "macOS"]
+developers: ["Microsoft"]
 first_released: "2006"
 date_basis: "sourced"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["specification", "samples"]
 ---
 
 # DrawingML
 
-DrawingML is an [XML](https://fileformats.archiveteam.org/wiki/XML)-based format that is not generally found as standalone files, but rather is embedded within files of the XML-based Microsoft Office formats such as [DOCX](https://fileformats.archiveteam.org/wiki/DOCX), [PPTX](https://fileformats.archiveteam.org/wiki/PPTX), and [XLSX](https://fileformats.archiveteam.org/wiki/XLSX). It is a complex conglomeration of specs and namespaces to encompass a number of different sorts of charts, diagrams, and pictures.
+DrawingML is the XML language for shapes, charts, diagrams and pictures inside Microsoft Office files, such as [DOCX](https://fileformats.archiveteam.org/wiki/DOCX), [PPTX](https://fileformats.archiveteam.org/wiki/PPTX) and [XLSX](https://fileformats.archiveteam.org/wiki/XLSX). It is part of the Office Open XML standard and is not normally found as a separate file.
 
 ## How to recognise it
 
@@ -30,21 +30,25 @@ Not recorded yet.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| ECMA-376, 1st edition | December 2006 | first standard | [Wikipedia: Office Open XML](https://en.wikipedia.org/wiki/Office_Open_XML) |
+| ISO/IEC 29500 and ECMA-376, 2nd edition | 2008 | "strict" and "transitional" forms | [Wikipedia: Office Open XML](https://en.wikipedia.org/wiki/Office_Open_XML) |
+| ECMA-376, 5th edition | not found | the latest | [Wikipedia: Office Open XML](https://en.wikipedia.org/wiki/Office_Open_XML) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| LibreOffice (oox/drawingml) | decodes the picture |
+| Microsoft Office | original program: reads and writes |
+| LibreOffice | reads the shapes; its source has a folder for DrawingML |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-### More links
-
-- [DrawingML overview](http://officeopenxml.com/drwOverview.php)
+- ECMA-376 and ISO/IEC 29500, linked from [Wikipedia: Office Open XML](https://en.wikipedia.org/wiki/Office_Open_XML)
+- [DrawingML overview](http://officeopenxml.com/drwOverview.php) no longer works: the address is for sale
 
 ## Samples
 
@@ -52,11 +56,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- Microsoft Office 2007 and later, commercial
 
 ## Related formats
 
-None recorded yet.
+- [Enhanced Metafile](../e/enhanced-metafile.md), [Windows Metafile](../w/windows-metafile.md): older drawing formats still used inside Office files
 
 ## Technical specification
 
@@ -71,3 +75,4 @@ None recorded yet.
 - Date: <https://en.wikipedia.org/wiki/Office_Open_XML>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DrawingML), CC0
 - <https://raw.githubusercontent.com/LibreOffice/core/master/oox/source/drawingml/shape.cxx>
+- [Wikipedia: Office Open XML](https://en.wikipedia.org/wiki/Office_Open_XML)

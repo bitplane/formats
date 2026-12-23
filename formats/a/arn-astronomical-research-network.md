@@ -1,7 +1,7 @@
 ---
 id: arn-astronomical-research-network
 name: "ARN (Astronomical Research Network)"
-also_known_as: []
+also_known_as: ["ARN"]
 kinds: ["scientific or geospatial"]
 extensions: ["arn"]
 mime_types: []
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["versions", "original software"]
 ---
 
 # ARN (Astronomical Research Network)
@@ -26,7 +26,7 @@ ARN is an astronomical imagery format associated with an organization named Astr
 
 ## How to recognise it
 
-Not recorded yet.
+The file starts with a text label. According to PNGCrushCS it has a line `SIMPLE` with a value that begins `T  / ARN PROVISION`. FITS files also start with `SIMPLE`.
 
 ## Versions and variants
 
@@ -43,22 +43,13 @@ PNGCrushCS says its layout came from: XnView's converter.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-
 ## Documentation
 
-### More links
-
-- [Amazing Universe](https://archive.org/details/amazing-universe) - A CD-ROM associated with Astronomical Research Network
+- [Amazing Universe](https://archive.org/details/amazing-universe), a CD-ROM by the same organisation; not a description of the format
 
 ## Samples
 
 - [STARLITE.ZIP](http://cd.textfiles.com/swsii/112/STARLITE.ZIP) → *.ARN
-- STARLITE.ZIP on the swsii CD; the Amazing Universe CD-ROM
 
 ## Original software
 
@@ -66,17 +57,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- PDS and FITS: the label uses the keywords of these two formats for space pictures
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Format details
-
-ARN files have a text-based header, followed by binary data.
+The only source is PNGCrushCS, which worked it out from XnView's behaviour. The label is text with one keyword on each line. `RECORD_BYTES` times `LABEL_RECORDS` gives its length; `LINES`, `LINE_SAMPLES` and `SAMPLE_BITS` give the size and depth, always 8 bits. After the label 1,024 bytes are skipped, then come three tables of 256 bytes for red, green and blue, and the pixels, one byte each. Each part is filled up to a whole number of records.
 
 ## Open questions and notes
 

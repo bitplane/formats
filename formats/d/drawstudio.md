@@ -16,61 +16,43 @@ registry_ids:
   loc: []
   dexvert: ["drawStudio"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "reverse engineering"]
 ---
 
 # DrawStudio
 
-DrawStudio is an image format associated with the DrawStudio drawing program for Amiga computers.
-
-There is no known converter/handler for this format, other than the original Amiga program.
+DrawStudio is a vector drawing program for the Amiga, and `.dsdr` is its [IFF](https://fileformats.archiveteam.org/wiki/IFF) drawing file. No converter is known other than the program itself.
 
 ## How to recognise it
 
-The file begins with the ASCII string `FORM`, and has a type identifier at offset 8 of `DSDR`.
-
-Names other tools give it: `DrawStudio Drawing`.
+Files begin with `FORM`, a 4-byte size, and `DSDRPREF`. Gradient files begin with `FORM`, a size, and `DSDRGRDL` (TrID).
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 No open reader for the full picture was found.
 
-| Program | What it does |
-|---|---|
-| dexvert | identifies only |
-
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [DrawStudio Demo](https://aminet.net/package/gfx/edit/DrawStudioFPU)
-
 ## Documentation
 
-- Notes: none found
+None found yet.
 
 ## Samples
 
 - [dexvert samples: drawStudio](https://sembiance.com/fileFormatSamples/image/drawStudio/)
-- 160 on DiscMaster
 
 ## Original software
 
-- drawSTUDIO (1997); Amiga; full program
-- Where: drawSTUDIO on archive.org
-- Exports: drawSTUDIO saves PostScript and EPS (feature list); it imports DR2D but does not export it
-- Best starting point available: a program that writes it
+- [drawSTUDIO](https://archive.org/details/drawSTUDIO) (1997), Amiga, archive.org; writes the format, and saves PostScript and EPS
+- [Demo version](https://aminet.net/package/gfx/edit/DrawStudioFPU) on Aminet
 
 ## Related formats
 
-None recorded yet.
+- [DR2D](../d/dr2d.md): DrawStudio imports it but does not export it
+- [DesignWorks drawing](../d/designworks-drawing.md): another Amiga drawing format
 
 ## Technical specification
 
@@ -87,3 +69,4 @@ Not written yet.
 - [dexvert: `src/format/image/drawStudio.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/drawStudio.js)
 - <https://archive.org/details/drawSTUDIO>
 - <https://discmaster.textfiles.com/file/272/Mecomp-CD.iso/amiga/websites/drawstudio/dsfeatur.html?html=true>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (DrawStudio Drawing)

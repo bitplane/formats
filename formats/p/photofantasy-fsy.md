@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples"]
 ---
 
 # PhotoFantasy FSY
 
-No description yet.
+A picture file that XnView calls "PhotoFantasy Image". According to PNGCrushCS it is a plain JPEG with another extension.
 
 ## How to recognise it
 
@@ -37,7 +37,7 @@ None recorded yet.
 | Program | What it does |
 |---|---|
 | PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: layout from: not stated; "the bytes are a plain JFIF"; it names Photodex CompuPic, not PhotoFantasy, as the writer; own claims: written files checked with ImageMagick, XnView, IrfanView, ffmpeg |
-| XnView | named in its format list, depth unknown |
+| XnView | NConvert lists it as "PhotoFantasy Image" |
 
 PNGCrushCS says its layout came from: not stated.
 
@@ -57,7 +57,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [JPEG](../j/jpeg.md)
 
 ## Technical specification
 
@@ -65,7 +65,7 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- PNGCrushCS says these files come from Photodex CompuPic, not from a program called PhotoFantasy. Neither claim could be checked. File-extension sites repeat the PhotoFantasy name without a source.
 
 ## Sources
 

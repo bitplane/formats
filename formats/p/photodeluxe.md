@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["photoDeluxeImage"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["specification"]
 ---
 
 # PhotoDeluxe
@@ -30,13 +30,18 @@ PDD files look like [PSD](../p/psd.md) files. The [Image Resources](https://file
 
 Names other tools give it: `Adobe Photoshop Elements (PhotoDeluxe) image`, `Adobe Photoshop Document :pdd:`.
 
+TrID's definition, made from 124 files, starts with the same `8BPS` as PSD and expects three channels of 8 bits in RGB.
+
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
+| Program version | Date | Source |
 |---|---|---|
-| Adobe PhotoDeluxe | not given | [x-fmt/167](https://pronom.nationalarchives.gov.uk/x-fmt/167) |
+| 1.0 | 1996, Mac and Windows | [Wikipedia](https://en.wikipedia.org/wiki/Adobe_PhotoDeluxe) |
+| 2.0 | 1997 | same |
+| 3.0 Home Edition | 1998 | same |
+| Home Edition, called 4.0 | 1999 | same |
+
+Whether the file changed between them is not recorded. PRONOM: [x-fmt/167](https://pronom.nationalarchives.gov.uk/x-fmt/167), Adobe PhotoDeluxe.
 
 ## What opens it
 
@@ -44,7 +49,6 @@ As PRONOM lists them:
 |---|---|
 | iio2png | decodes the picture |
 | GIMP | separate converter |
-| ImageMagick (via dexvert) | separate converter |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -53,7 +57,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 Not all of these have been checked against the table above.
 
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 - [Adobe PhotoDeluxe - Win31-Mac](https://archive.org/details/Adobe_PhotoDeluxe_-_Win31-Mac_Eng) - CD from archive.org
 - [Adobe PhotoDeluxe 4.1 and Adobe Photoshop 5.0LE](https://archive.org/details/Adobe_PhotoDeluxe_4.1_and_Adobe_Photoshop_5.0LE_Adobe_2000) - CD from archive.org
 
@@ -73,11 +76,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [PSD](../p/psd.md): the format it is built on
 
 ## Technical specification
 
-Not written yet.
+The same as [PSD](../p/psd.md), with extra blocks marked `PHUT` among the image resources. What those hold has not been described.
 
 ## Open questions and notes
 
@@ -89,4 +92,5 @@ Not written yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PhotoDeluxe), CC0
 - [dexvert: `src/format/image/photoDeluxeImage.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/photoDeluxeImage.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 335
-- `sources/p3/misc/pdd.html` (survey file; public link needed)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Adobe Photoshop Elements (PhotoDeluxe) image)
+- <https://en.wikipedia.org/wiki/Adobe_PhotoDeluxe>

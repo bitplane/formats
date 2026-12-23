@@ -80,7 +80,6 @@ The 24-bit kind covers about 5 powers of ten in steps of 1.1%, with the colour a
 
 ## Sources
 
-- Date: no source
+- Date: <http://www.anyhere.com/gward/pixformat/tiffluv.html>
 - <https://github.com/image-rs/image-tiff/blob/main/CHANGES.md>
-- <http://www.anyhere.com/gward/pixformat/tiffluv.html>
 - [LibTIFF: TIFF coverage](https://libtiff.gitlab.io/libtiff/specification/coverage.html)

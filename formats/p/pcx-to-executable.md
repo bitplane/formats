@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["samples", "reverse engineering"]
+needs: ["samples", "reverse engineering", "specification"]
 ---
 
 # PCX-to-Executable

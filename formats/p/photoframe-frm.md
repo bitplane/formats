@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples"]
 ---
 
 # PhotoFrame FRM
 
-No description yet.
+A picture file that XnView calls "PhotoFrame". According to PNGCrushCS it is a JPEG or PNG file with another extension.
 
 ## How to recognise it
 
@@ -37,7 +37,7 @@ None recorded yet.
 | Program | What it does |
 |---|---|
 | PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: layout from: XnView's converter; a JPEG under another extension, as XnView reads it; own claims: written files checked with ImageMagick, XnView, IrfanView, ffmpeg |
-| XnView | named in its format list, depth unknown |
+| XnView | NConvert lists it as "PhotoFrame" |
 
 PNGCrushCS says its layout came from: XnView's converter.
 
@@ -57,7 +57,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [JPEG](../j/jpeg.md) and [PNG](../p/png.md)
 
 ## Technical specification
 
@@ -65,7 +65,7 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- Which program wrote these files was not found. TrID has many `.frm` definitions, none of them for a picture frame.
 
 ## Sources
 

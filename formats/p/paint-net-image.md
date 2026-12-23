@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["paintDotNetImage"]
 opened_by: "open tool"
 status: researched
-needs: ["versions"]
+needs: ["versions", "specification"]
 ---
 
 # Paint.NET image

@@ -68,5 +68,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: <https://bio-formats.readthedocs.io/en/stable/formats/leica-lcs-lei.html>
 - [Bio-Formats: `LeicaReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/LeicaReader.java)

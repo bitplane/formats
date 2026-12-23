@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["cut"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Media Cybernetics"]
 first_released: "1984"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["drHalo"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # Dr. Halo CUT
@@ -34,38 +34,23 @@ Names other tools give it: `Dr. Halo device dependent bitmap`, `Dr. Halo Palette
 
 ## Versions and variants
 
-As PRONOM lists them:
+No versions are known. The palette, if there is one, is in a separate [`.pal`](https://fileformats.archiveteam.org/wiki/Dr._Halo_PAL) file.
 
-| Name | Version | PRONOM |
-|---|---|---|
-| Dr Halo Bitmap | not given | [x-fmt/316](https://pronom.nationalarchives.gov.uk/x-fmt/316) |
+PRONOM: [x-fmt/316](https://pronom.nationalarchives.gov.uk/x-fmt/316).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ImageMagick | reads |
+| ImageMagick | reads; uses the `.pal` file if it is beside the picture, otherwise shows grey |
 | deark | decodes the picture |
 | RECOIL | decodes the picture |
 | abydosconvert | decodes the picture |
-| ImageMagick (via dexvert) | separate converter |
+| Farbfeld Utilities | reads and writes, according to the ArchiveTeam wiki |
 | XnView | named in its format list, depth unknown |
-| hiJaakExpress (run by dexvert, win7) | another old program |
-| pv (run by dexvert, dos) | another old program |
+| Konvertor, Tom's Editor, Tom's Viewer | listed by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick) (format named "CUT")
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [Farbfeld Utilities](https://fileformats.archiveteam.org/wiki/Farbfeld_Utilities) (read/write)
-- [Tom's Editor](https://fileformats.archiveteam.org/wiki/Tom%27s_Editor)
-- [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer)
-- Dr. Halo: Refer to [Dr. Halo PIC](../d/dr-halo-pic.md).
 
 ## Documentation
 
@@ -85,15 +70,15 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- Dr. Halo, Media Cybernetics, DOS; writes the format. See [Dr. Halo PIC](../d/dr-halo-pic.md)
 
 ## Related formats
 
-None recorded yet.
+- [Dr. Halo PIC](../d/dr-halo-pic.md): the same program's main picture format
 
 ## Technical specification
 
-Not written yet.
+From the Encyclopedia of Graphics File Formats: little-endian. A 6-byte header: width, height and a zero. Each line starts with its packed length (2 bytes) and is packed separately. A control byte with the top bit set repeats the next byte; without it, that many bytes follow as they are; the low 7 bits are the count, and a count of 0 ends the line.
 
 What the ArchiveTeam wiki says:
 
@@ -123,3 +108,4 @@ Assuming a PAL file is not present or not supported, it seems that the usual pra
 - [dexvert: `src/format/image/drHalo.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/drHalo.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 126
 - [im: `coders/cut.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/cut.c)
+- [Dr. Halo File Format Summary](https://www.fileformat.info/format/drhalo/egff.htm)

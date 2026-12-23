@@ -1,7 +1,7 @@
 ---
 id: atari-8-bit-cut-creator
 name: "Atari 8-bit Cut Creator"
-also_known_as: []
+also_known_as: ["CUT"]
 kinds: ["raster"]
 extensions: ["cut"]
 mime_types: []
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # Atari 8-bit Cut Creator
@@ -26,7 +26,7 @@ No description yet.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The file has 1,188 bytes.
 
 ## Versions and variants
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Dr. Halo](../d/dr-halo-cut.md): another format with the extension `.cut`
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The picture is always 96 × 99 pixels, one bit per pixel, 12 bytes per row, from the top left.
 
 ## Open questions and notes
 
@@ -68,3 +68,4 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 16550](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L16550)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)

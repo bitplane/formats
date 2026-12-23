@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["palmBitmap"]
 opened_by: "library"
 status: researched
-needs: ["date"]
+needs: ["date", "specification"]
 ---
 
 # Palm bitmap

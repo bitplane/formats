@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # ASCII Art
@@ -32,11 +32,11 @@ In general, ASCII art (and its variants for other character encodings) is done u
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The files are ordinary text.
 
 ## Versions and variants
 
-None recorded yet.
+There are no versions. It is a way of drawing and not a file format.
 
 ## What opens it
 
@@ -48,7 +48,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found yet.
+- [Netpbm: `asciitopgm`](https://netpbm.sourceforge.net/doc/asciitopgm.html), on pictures made of darker and lighter letters
 
 ## Samples
 
@@ -60,18 +60,19 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [ANSI Art](../a/ansi-art.md): adds colours and movement of the cursor
+- [Ascii-Art Editor](../a/ascii-art-editor.md): text pictures in the Atari's character set
 
 ## Technical specification
 
-Not written yet.
+Plain text, to be shown in a font where every character has the same width. Line ends differ between systems.
 
 ## Open questions and notes
 
-None recorded yet.
+- Netpbm's `asciitopgm` turns the letters into greys: a full letter such as M is dark, a full stop is light and a space is white.
 
 ## Sources
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ASCII_Art), CC0
-- `sources/p3/netpbm/asciitopgm.html` (survey file; public link needed)
+- [Netpbm: `asciitopgm`](https://netpbm.sourceforge.net/doc/asciitopgm.html)

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples"]
+needs: ["samples", "specification"]
 ---
 
 # JPEG XS

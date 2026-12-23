@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["palmDatabase"]
 opened_by: "library"
 status: researched
-needs: ["versions"]
+needs: ["versions", "specification"]
 ---
 
 # Palm Database ImageViewer

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["jovianLogicVI"]
 opened_by: "open tool"
 status: researched
-needs: []
+needs: ["specification"]
 ---
 
 # Jovian Logic VI

@@ -1,12 +1,12 @@
 ---
 id: applixware-bitmap
 name: "Applixware Bitmap"
-also_known_as: []
+also_known_as: ["Applix Bitmap"]
 kinds: ["raster"]
 extensions: ["im"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Applix"]
 first_released: "~1992"
 date_basis: "estimate, with a sourced limit of <=1997"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "samples", "reverse engineering"]
 ---
 
 # Applixware Bitmap
@@ -28,7 +28,7 @@ It is distinct from [Applixware Graphics](../a/applixware-graphics.md) format.
 
 ## How to recognise it
 
-According to the [PRONOM](https://fileformats.archiveteam.org/wiki/PRONOM) database ([x-fmt/228](https://pronom.nationalarchives.gov.uk/x-fmt/228)), .im files begin with ASCII "`*BEGIN RASTER`" or "`*START RASTER`".
+The file begins with `*BEGIN RASTER VERSION=` or `*START RASTER VERSION=` and ends with `*END RASTER`, by PRONOM's signature. The extension is `.im`.
 
 ## Versions and variants
 
@@ -44,6 +44,8 @@ No open reader for the full picture was found.
 
 ## Documentation
 
+- [Applixware file format, versions 4.3 to 5.0](https://web.archive.org/web/2020/https://hwiegman.home.xs4all.nl/fileformats/A/ag/gefileformat4.40.html), archived copy: describes the parts all Applixware files share, with the way pictures are stored in them
+
 ### More links
 
 - [Applixware Graphics ELF Reference](http://www.vistasource.com/doc/elf/gr_elf_hel.pdf) - Confirms the format's existence
@@ -58,15 +60,16 @@ None recorded yet.
 
 - ApplixWare 4.3.7 (1997); Linux; full program
 - Where: Applixware Office for Linux and FreeBSD, several versions, on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 
-None recorded yet.
+- [Applixware Graphics](../a/applixware-graphics.md): drawings from the same programs, which can hold pictures in the same way
 
 ## Technical specification
 
-Not written yet.
+From Applix's description of its drawing format, which defines pictures for all of its files. A picture is text. It has a width, height and depth: 1 bit per pixel, or 8 bits with a table of colours. Each row is a line of characters that ends with a full stop, and rows can be cut short, with zeros assumed for the rest. Bytes are written as pairs of hexadecimal digits, or six bits to a character using `0` to `o`. They may first be packed by run-length or LZW coding.
+
+The header of `.im` files themselves was not found described.
 
 ## Open questions and notes
 
@@ -77,3 +80,4 @@ Not written yet.
 - Date: <https://archive.org/details/applixware-rh-437>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Applixware_Bitmap), CC0
 - <https://archive.org/details/applixware-rh-437>
+- [Applixware file format, versions 4.3 to 5.0](https://web.archive.org/web/2020/https://hwiegman.home.xs4all.nl/fileformats/A/ag/gefileformat4.40.html), archived copy

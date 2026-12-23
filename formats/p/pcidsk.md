@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "versions", "samples"]
+needs: ["date", "versions", "samples", "specification"]
 ---
 
 # PCIDSK

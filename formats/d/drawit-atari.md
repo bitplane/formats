@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["dit"]
 mime_types: []
 platforms: ["Atari 8-bit"]
-developers: []
+developers: ["Antic Software"]
 first_released: "1985"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["drawIt"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # DrawIt (Atari)
@@ -30,22 +30,16 @@ Files are exactly 3845 bytes long.
 
 ## Versions and variants
 
-None recorded yet.
+No versions are known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: one fixed size of 3,845 bytes, colours at the end |
+| RECOIL | decodes the picture; read only |
 | dexvert | identifies only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
@@ -59,7 +53,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- DrawIt, Atari 8-bit; see [Atarimania](http://www.atarimania.com/utility-atari-400-800-xl-xe-drawit_30485.html)
 
 ## Related formats
 
@@ -67,7 +61,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: a plain dump of an Atari graphics mode 7 screen, 160 by 96 pixels in 4 colours (3,840 bytes of 2-bit pixels), then five bytes of colours.
 
 ## Open questions and notes
 

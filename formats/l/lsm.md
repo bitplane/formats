@@ -76,8 +76,7 @@ A TIFF file. Tag 34412 points to Zeiss' own block, which describes depth, time, 
 
 ## Sources
 
-- Date: no source
+- Date: <https://bio-formats.readthedocs.io/en/stable/formats/zeiss-lsm.html>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/LSM), CC0
 - [Bio-Formats format table](https://bio-formats.readthedocs.io/en/stable/supported-formats.html)
-- <https://bio-formats.readthedocs.io/en/stable/formats/zeiss-lsm.html>
 - [Bio-Formats: `ZeissLSMReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/ZeissLSMReader.java)

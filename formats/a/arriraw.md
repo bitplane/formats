@@ -1,14 +1,14 @@
 ---
 id: arriraw
 name: "ARRIRAW"
-also_known_as: []
+also_known_as: ["ARI"]
 kinds: ["camera raw"]
-extensions: ["ari"]
+extensions: ["ari", "mxf"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Arri"]
 first_released: "~2005"
-date_basis: "sourced"
+date_basis: "unsourced estimate"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,21 +16,24 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # ARRIRAW
 
-No description yet.
+Unprocessed pictures from Arri's digital film cameras. Each file is one frame of a film, with the sensor's data as it was recorded.
 
 ## How to recognise it
 
-Not recorded yet.
+The file starts with `ARRI` and `12 34 56 78`. The extension is `.ari`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Single files (`.ari`) | 16 August 2014 | The published description, SMPTE RDD 30 | [SMPTE](https://pub.smpte.org/doc/rdd30/) |
+| MXF/ARRIRAW (`.mxf`) | not found | All frames of a clip in one MXF file; the ALEXA Mini LF and ALEXA 35 write only this | [Arri's FAQ](https://web.archive.org/web/20240810213807/https://www.arri.com/en/learn-help/learn-help-camera-system/pre-postproduction/file-formats-data-handling/arriraw-faq) |
 
 ## What opens it
 
@@ -43,8 +46,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/Arriflex_D-20>
-- Notes: SMPTE RDD 30 (single files); RDD 54 and 55 (inside MXF), both public; none found for HDE
+- [ARRIRAW FAQ](https://web.archive.org/web/20240810213807/https://www.arri.com/en/learn-help/learn-help-camera-system/pre-postproduction/file-formats-data-handling/arriraw-faq), archived copy of Arri's page
+- [SMPTE RDD 30](https://pub.smpte.org/doc/rdd30/): ARRIRAW image file structure, 2014
+- [rawloader: `ari.rs`](https://github.com/pedrocr/rawloader/blob/master/src/decoders/ari.rs), a short reader in Rust
 
 ## Samples
 
@@ -60,17 +64,17 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From rawloader's source. Numbers are little-endian. The offset of the picture is at 8, the width at 20 and the height at 24, 4 bytes each. Three factors for white balance are at 100 as decimal numbers, and the camera's name is at 668. Pixels have 12 bits, packed into 4-byte groups with one colour per pixel.
 
 ## Open questions and notes
 
-- open only for the older single-frame .ari files
-- ALEXA 35 and later write ARRIRAW inside MXF, and the packed kind (HDE, .arx) and those need ARRI's own software
+- HDE is a lossless packing of ARRIRAW that makes files about 60% of the size. Single files packed this way have the extension `.arx` and the same header, by Arri's FAQ. No open reader for it was found.
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/Arriflex_D-20>
+- Date: no source; [Wikipedia](https://en.wikipedia.org/wiki/Arriflex_D-20) dates the D-20 camera to November 2005
 - <https://github.com/pedrocr/rawloader/blob/master/src/decoders/ari.rs>
 - <https://raw.githubusercontent.com/ncruces/dcraw/master/dcraw.c>
-- <https://pub.smpte.org/doc/rdd30/>
-- <https://arri.com/en/learn-help/learn-help-camera-system/frequently-asked-questions/arriraw-faq>
+- [SMPTE RDD 30](https://pub.smpte.org/doc/rdd30/)
+- [Arri: ARRIRAW FAQ](https://web.archive.org/web/20240810213807/https://www.arri.com/en/learn-help/learn-help-camera-system/pre-postproduction/file-formats-data-handling/arriraw-faq), archived copy
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `ARRIRAW image`, from 15 files

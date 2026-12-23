@@ -1,12 +1,12 @@
 ---
 id: art-duke-nukem-3d
 name: "ART (Duke Nukem 3D)"
-also_known_as: []
+also_known_as: ["Build engine tiles", "ART (Build)"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["art"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["Ken Silverman"]
 first_released: "1996"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: ["samples"]
 ---
 
 # ART (Duke Nukem 3D)
@@ -30,11 +30,13 @@ Image data within the archive are paletted and uncompressed, and can only be con
 
 ## How to recognise it
 
-Not recorded yet.
+There is no real signature: the first four bytes are the version, `01 00 00 00`. The files are named `TILES000.ART`, `TILES001.ART` and so on.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Version 1 | 1996 | The only version described | [ModdingWiki](https://moddingwiki.shikadi.net/wiki/ART_Format_(Build)) |
 
 ## What opens it
 
@@ -171,134 +173,11 @@ None recorded yet.
 
 ## Related formats
 
-- [ART Format (Build) on the DOS Game Modding Wiki](https://moddingwiki.shikadi.net/wiki/ART_Format_(Build))
+- [Build engine games](https://moddingwiki.shikadi.net/wiki/ART_Format_(Build)) that use it: Blood, Duke Nukem 3D, Redneck Rampage, Shadow Warrior, Witchaven and Witchaven II
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### File signature
-
-Whilst the format does not contain a file signature/magic bytes, the version number (`01 00 00 00`) can be used in its place.
-
-### Source
-
-The following source can be used to extract `.ART` files using Python. The script requires two inputs, the ART file and the corresponding `PALETTE.DAT` file.
-
-```
-from PIL import Image as Pillow
-import struct
-import argparse
-import os
-
-header_format = '<llll'
-header_format_size = struct.calcsize(header_format)
-
-tile_dimension_format = "<H"
-tile_dimension_format_size = struct.calcsize(tile_dimension_format)
-
-tile_attribute_format = "<i"
-tile_attribute_format_size = struct.calcsize(tile_attribute_format)
-
-palette_format = "<BBB"
-palette_format_size = struct.calcsize(palette_format)
-
-def palette_to_sequence(fileName, count=256):
-	colors = [None] * count
-	
-	with open(fileName, 'rb') as f:
-		for i in range(0, count):
-			color_tuple = f.read(palette_format_size)
-			r, g, b = struct.unpack(palette_format, color_tuple)
-			
-			# Only 6-bits are used for color information, so each byte will need to be
-			# multiplied by 4
-			colors[i] = [r * 4, g * 4, b * 4]
-		
-	return sum(colors, []) # Flatten the array
-
-def unpack(fileName, paletteFileName):
-	BASE_NAME = os.path.splitext(os.path.basename(fileName))[0]
-	PALETTE = palette_to_sequence(paletteFileName)
-
-	try:
-		os.mkdir(BASE_NAME)
-	except:
-		pass
-
-	with open(fileName, 'rb') as f:
-		[version, _, local_tile_start, local_tile_end] = struct.unpack(header_format, f.read(header_format_size))
-		assert version == 1
-		assert local_tile_start > 1
-		assert local_tile_end > local_tile_start
-
-		print('version:', version)
-		print('local_tile_start:', local_tile_start)
-		print('local_tile_end:', local_tile_end)
-
-		tile_count = local_tile_end - local_tile_start + 1
-		assert tile_count <= 256
-
-		print('tile_count:', tile_count)
-
-		tile_widths = []
-		tile_heights = []
-		tile_attributes = []
-
-		# Read tile widths
-		for _ in range(0, tile_count):
-			temp = struct.unpack(tile_dimension_format, f.read(tile_dimension_format_size))
-			tile_widths.append(temp[0])
-
-		# Read tile heights
-		for _ in range(0, tile_count):
-			temp = struct.unpack(tile_dimension_format, f.read(tile_dimension_format_size))
-			tile_heights.append(temp[0])
-
-		# Read tile attributes
-		for _ in range(0, tile_count):
-			temp = struct.unpack(tile_attribute_format, f.read(tile_attribute_format_size))
-			tile_attributes.append(temp[0])
-		
-		# Read tile image data (image data is stored in a column order, not a row order,
-		# so widths and heights are flipped)
-		entry_begin_offset = f.tell()
-		running_length = 0
-
-		for i in range(0, tile_count):
-			w = tile_heights[i]
-			h = tile_widths[i]
-			length = w * h
-			offset = entry_begin_offset + running_length
-			running_length += length
-			
-			tile_number = local_tile_start + i
-			tile_data = f.read(length)
-			file_name = "{}_{}.png".format(tile_number, offset)
-
-			# Transpose data
-			tile_data = list(tile_data)
-			tile_data = [tile_data[i:i + w] for i in range(0, len(tile_data), w)]
-			tile_data = sum(map(list, zip(*tile_data)), [])
-
-			with open(os.path.join(BASE_NAME, file_name), 'wb') as image_output:
-				im = Pillow.new(mode="P", size=(h, w))
-				im.putpalette(PALETTE)
-				im.putdata(tile_data)
-				im.save(image_output, 'png', transparency=255)
-
-if __name__ == '__main__':
-	parser = argparse.ArgumentParser(
-					prog = 'ART Extractor',
-					description = 'Unpacks Build Engine .ART files')
-	parser.add_argument('INPUT_FILE')
-	parser.add_argument('PALETTE_FILE')
-	args = parser.parse_args()
-	
-	unpack(args.INPUT_FILE, args.PALETTE_FILE)
-```
+The full text by Ken Silverman, the author of the format, is under Documentation above. In short: version, number of tiles, first and last tile number (4 bytes each, little-endian); a list of widths and a list of heights (2 bytes each); a list of settings for animation and centring (4 bytes each); then the pixels of every tile, one byte each, column by column, not compressed. The palette is in another file.
 
 ## Open questions and notes
 
@@ -310,3 +189,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ART_(Duke_Nukem_3D)), CC0
 - <https://vgio.readthedocs.io/en/latest/reference/duke3d/art.html>
 - <https://www.zdoom.org/wiki/Build_tiles>
+- [ModdingWiki: ART format (Build)](https://moddingwiki.shikadi.net/wiki/ART_Format_(Build))

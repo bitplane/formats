@@ -85,7 +85,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [`kygload.c`](https://gist.github.com/Sembiance/2ee395b8d3ebf5e6bfce12918c6aceb4), the author's source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/KYG), CC0
 - [dexvert: `src/format/image/kyssKYG.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/kyssKYG.js)
 - [wuimg: `src/lib/kyg.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/kyg.c)

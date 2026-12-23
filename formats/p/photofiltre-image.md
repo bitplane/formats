@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["pfi"]
 mime_types: []
 platforms: ["PhotoFiltre Studio, Windows"]
-developers: []
+developers: ["Antonio Da Cruz"]
 first_released: "~2003"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["photoFiltreImageBitmap"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "samples", "reverse engineering"]
 ---
 
 # PhotoFiltre image (PFI)
 
-No description yet.
+The layered picture file of PhotoFiltre Studio, a paint program for Windows by Antonio Da Cruz.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins with the text `PhotoFiltre Image`. The word `Thumbnail` follows at offset 298 (TrID, from 8 files).
 
 ## Versions and variants
 
-None recorded yet.
+There is a version field in the header, but the versions are not described. Files may be compressed or not.
 
 ## What opens it
 
@@ -45,7 +45,7 @@ This comes from an independent secondary source. No files have been opened to te
 
 ## Documentation
 
-- Notes: header (signature, version, size, dpi, 256-byte comment, colour count), thumbnail and first layer are described by the author's source; compression and the other layers are not
+- [Loader source by PhotoFiltre's author](http://web.archive.org/web/20070506174111/http://www.photofiltre-studio.com/forum/viewtopic.php?t=4045), forum post, archived
 
 ## Samples
 
@@ -60,11 +60,11 @@ This comes from an independent secondary source. No files have been opened to te
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+The header holds the signature, version, size, resolution, a 256-byte comment and the number of colours. A thumbnail and the bottom layer follow. The compression and the other layers have not been described.
 
 ## Open questions and notes
 
@@ -76,4 +76,5 @@ Not written yet.
 - <http://web.archive.org/web/20070506174111/http://www.photofiltre-studio.com/forum/viewtopic.php?t=4045>
 - <https://newsgroup.xnview.com/viewtopic.php?p=209258>
 - <https://newsgroup.xnview.com/viewtopic.php?p=29707>
-- <https://fileinfo.com/extension/pfi> ::
+- <https://fileinfo.com/extension/pfi>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (PhotoFiltre Image bitmap)

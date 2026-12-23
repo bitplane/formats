@@ -4,9 +4,9 @@ name: "PGF (Progressive Graphics File)"
 also_known_as: []
 kinds: ["raster"]
 extensions: ["pgf"]
-mime_types: []
+mime_types: ["image/x-pgf"]
 platforms: []
-developers: []
+developers: ["Christoph Stamm, xeraina"]
 first_released: "<=2006"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["progressiveGraphicsFile"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # PGF (Progressive Graphics File)
@@ -32,17 +32,22 @@ Names other tools give it: `Progressive Graphics image data`.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
+| Codec version | What changed | Source |
 |---|---|---|
-| Progressive Graphics File | not given | [fmt/1128](https://pronom.nationalarchives.gov.uk/fmt/1128) |
+| 2 | changed header | [`PGFtypes.h`](https://github.com/KDE/digikam/blob/master/core/libs/pgfutils/libpgf/PGFtypes.h) in digiKam's copy of libPGF |
+| 4 | 32-bit values, for up to 31 bits per sample | same |
+| 5 | parts of a picture can be decoded alone | same |
+| 6 | header length stored in 32 bits | same |
+| 7 | fuller version number in the header; new form for 1-bit pictures | same |
+
+Each version still reads the older ones. PRONOM: [fmt/1128](https://pronom.nationalarchives.gov.uk/fmt/1128), Progressive Graphics File.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| pgf | decodes the picture: command-line tool of libPGF, the format's own open-source library |
+| libPGF | reads and writes; the maker's own library, with a command-line tool |
+| digiKam | carries a copy of libPGF in its source |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -51,7 +56,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [libPGF](http://sourceforge.net/projects/libpgf/): C++ library, and command-line utilities
 - [abydos](http://snisurset.net/code/abydos/)
 
 ## Documentation
@@ -75,7 +79,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Wavelet compression in four steps: the colours are converted, a wavelet transform splits the picture into levels of detail, the values are rounded if some loss is allowed, and the bits are run-length coded from the most important down. The coarse levels come first, so a small preview needs only the start of the file. Grey, indexed, RGB, Lab and CMYK pictures are supported, with or without loss.
 
 What the ArchiveTeam wiki says:
 
@@ -92,3 +96,5 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/PGF_(Progressive_Graphics_File)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PGF_(Progressive_Graphics_File)), CC0
 - <https://www.libpgf.org/>
+- <https://en.wikipedia.org/wiki/Progressive_Graphics_File>
+- <https://github.com/KDE/digikam/blob/master/core/libs/pgfutils/libpgf/PGFtypes.h>

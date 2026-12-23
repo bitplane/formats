@@ -1,34 +1,32 @@
 ---
 id: arts-letters-clip-art-library
 name: "Arts & Letters clip art library"
-also_known_as: []
+also_known_as: ["YAL"]
 kinds: ["vector"]
 extensions: ["yal"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Computer Support Corporation"]
 first_released: "~1988"
 date_basis: "unsourced estimate"
 registry_ids:
   just_solve: "Arts & Letters clip art library"
-  pronom: []
+  pronom: ["fmt/1660"]
   wikidata: []
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "reverse engineering"]
 ---
 
 # Arts & Letters clip art library
 
-Arts & Letters clip art library is a multi-image vector graphics format associated with the Arts & Letters drawing application.
-
-Although Arts & Letters has existed since at least the early 1990s, it is hard to find any information about this file format.
+A file with many drawings for Arts & Letters, a drawing program for Windows. Its Clip-Art Manager lists each file as a collection to choose from.
 
 ## How to recognise it
 
-Not recorded yet.
+In the 25 files TrID used, the first bytes are the text `CUSTOM` and a zero byte. The extension is `.yal`.
 
 ## Versions and variants
 
@@ -46,25 +44,21 @@ This comes from an independent secondary source. No files have been opened to te
 
 ## Documentation
 
-### More links
-
-- [Arts & Letters website](http://www.arts-letters.com/)
+- [Arts & Letters DRAW user's guide](https://web.archive.org/web/20100917165021/http://arts-letters.com/draw/dl/ug_draw.pdf), archived copy: how the program finds and lists `.yal` files, not how they are built
 
 ## Samples
 
 - [Warbirds CD](http://cd.textfiles.com/warbirds/) → [draw/instcust/](http://cd.textfiles.com/warbirds/draw/instcust/), etc.
-- Warbirds CD
 
 ## Original software
 
 - Arts & Letters Express; Windows; full program; the format owner's own
 - Where: Arts And Letters Express on archive.org
-- Best starting point available: only a viewer or converter
 - Remark: whether it writes libraries was not checked
 
 ## Related formats
 
-None recorded yet.
+- [Arts & Letters graphics file](../a/arts-letters-graphics-file.md): drawings from the same program
 
 ## Technical specification
 
@@ -78,6 +72,8 @@ Not written yet.
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Arts_%26_Letters_clip_art_library), CC0
-- <https://pronom.nationalarchives.gov.uk/fmt/1660>
 - <http://cd.textfiles.com/warbirds/draw/instcust/>
 - <https://archive.org/details/arts-and-letters-express>
+- [PRONOM: fmt/1660](https://pronom.nationalarchives.gov.uk/fmt/1660)
+- [Arts & Letters DRAW user's guide](https://web.archive.org/web/20100917165021/http://arts-letters.com/draw/dl/ug_draw.pdf), archived copy
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `Arts and Letters clip art library`

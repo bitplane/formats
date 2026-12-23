@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "samples", "original software"]
 ---
 
 # ARF (XnView)
 
-No description yet.
+A picture that XnView lists only as ARF. Which program made it was not found.
 
 ## How to recognise it
 
-Not recorded yet.
+The first four bytes are `BB BB BA AD`, according to PNGCrushCS.
 
 ## Versions and variants
 
@@ -45,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -57,11 +57,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [ARF (Axon Raw Format)](../a/arf-axon-raw-format.md): another format with the same extension, which XnView refuses, says PNGCrushCS
 
 ## Technical specification
 
-Not written yet.
+The only source is PNGCrushCS, which worked it out from XnView's behaviour. The header has eight 4-byte numbers, big-endian: the signature, version 2, height, width, type (0 to 2), one of unknown use, the offset of the pixels, and another of unknown use. Pixels are one byte each.
 
 ## Open questions and notes
 

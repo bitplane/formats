@@ -6,9 +6,9 @@ kinds: ["vector"]
 extensions: ["cad", "slb"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: "~1990"
-date_basis: "estimate, with a sourced limit of >=1986"
+developers: ["Foresight Resources"]
+first_released: "1989"
+date_basis: "sourced"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["unsupported"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["versions", "specification", "samples", "reverse engineering"]
 ---
 
 # Drafix Windows CAD
 
-No description yet.
+The drawing file of Drafix, a 2D CAD program for Windows by Foresight Resources.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.cad`; `.slb` for symbol libraries. TrID's definition, from 17 files, has the byte `0A` at the start, `00 00 00 0B` at offset 2, and the text `Drafix Windows CAD` somewhere in the file.
 
 ## Versions and variants
 
-None recorded yet.
+The DOS program of 1986 came first; the first Windows version, 1.00, is dated 1989. Other versions found: Windows CAD 1.x and 2.x, CAD Professional 3.0 of 1993, Quick CAD 3.01 of 1995. Whether the file changed was not found.
 
 ## What opens it
 
@@ -44,7 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found yet.
 
 ## Samples
 
@@ -52,9 +52,8 @@ None recorded yet.
 
 ## Original software
 
-- Drafix 1.x and 2.x for Windows; Windows 16-bit; full program
-- Where: Drafix 1.x and 2.x for Windows at WinWorld
-- Best starting point available: a program that writes it
+- [Drafix 1.x and 2.x](https://winworldpc.com/product/drafix) at WinWorld; 16-bit Windows; writes the format
+- [Drafix CAD Professional 3.0](https://archive.org/details/drafix-cad-professional-3.0) (1993) and [Drafix Quick CAD 3.01](https://archive.org/details/drafix_quick_cad_v3.01) on archive.org
 
 ## Related formats
 
@@ -72,3 +71,5 @@ None recorded yet.
 
 - Date: <https://winworldpc.com/product/drafix>
 - <https://winworldpc.com/product/drafix>
+- [archive.org: Drafix CAD Professional 3.0](https://archive.org/details/drafix-cad-professional-3.0) (catalogue entry)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Drafix Windows CAD drawing)

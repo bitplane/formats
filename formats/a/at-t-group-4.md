@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # AT&T Group 4
 
-No description yet.
+A fax picture that XnView lists as AT&T Group 4, with the extension `.att`. Which program or device made it was not found.
 
 ## How to recognise it
 
-Not recorded yet.
+Not found.
 
 ## Versions and variants
 
@@ -36,13 +36,13 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| XnView | named in its format list, depth unknown |
+| XnView (closed) | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -62,8 +62,8 @@ Not written yet.
 
 ## Open questions and notes
 
-- PNGCrushCS's AttGroup4 entry has no source for its header
-- not credited
+- PNGCrushCS has an entry with this name that expects the letters `ATT` and a zero byte, then the width and height. It gives no source for that layout, so it is not used here.
+- Searched TrID's definitions and the web by name and extension.
 
 ## Sources
 

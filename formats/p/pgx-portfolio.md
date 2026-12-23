@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["pgx"]
 mime_types: []
 platforms: ["Atari Portfolio"]
-developers: []
+developers: ["Don Messerli, BJ Gleason"]
 first_released: "1991"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["pgx"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # PGX (Portfolio)
@@ -34,13 +34,13 @@ Names other tools give it: `Portfolio PGX bitmap`, `deark: pgx (PGX (Portfolio A
 
 ## Versions and variants
 
-None recorded yet.
+Only version 1, of 25 November 1991, is known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | unpacks the pictures inside: takes out the PGC frames, which deark reads as a second step; text-screen frames are not supported |
+| deark | takes out the PGC frames, which it reads as a second step; text frames are not supported; also finds PGX data inside `.com` programs |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -49,7 +49,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [Deark](http://entropymine.com/deark/) can extract the embedded PGC files.
 - [Rest7 Online Image Converter](http://imageconverter.rest7.com/)
 
 ## Documentation
@@ -67,11 +66,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [PGC](../p/pgc-portfolio-graphics-compressed.md): the picture format of the frames
 
 ## Technical specification
 
-Not written yet.
+An 8-byte header (`PGX`, version, four spare bytes) is followed by frames. Each has its own 8-byte header with a type, a length and a control byte. Four types are defined: PGC picture, PGT text screen, data for a particular program, and end of file. The control byte can make a frame wait for a key press.
 
 ## Open questions and notes
 
@@ -82,3 +81,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/PGX_(Portfolio)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PGX_(Portfolio)), CC0
 - [deark: `modules/portfolio.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/portfolio.c)
+- <https://www.idealine.info/portfolio/library/text/pgxspec.txt>

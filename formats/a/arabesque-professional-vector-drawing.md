@@ -1,14 +1,14 @@
 ---
 id: arabesque-professional-vector-drawing
 name: "Arabesque Professional vector drawing"
-also_known_as: []
+also_known_as: ["AOB"]
 kinds: ["vector"]
 extensions: ["aob"]
 mime_types: []
 platforms: ["Atari ST"]
-developers: []
-first_released: "~1991"
-date_basis: "unsourced estimate"
+developers: ["Shift Computer"]
+first_released: "~1990"
+date_basis: "estimate, with a sourced limit of <=1990"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["arabesqueVectorDrawing"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["versions", "specification", "samples", "reverse engineering"]
 ---
 
 # Arabesque Professional vector drawing
 
-No description yet.
+Drawings made of lines and shapes from Arabesque Professional, a drawing program for the Atari ST published by Shift Computer. The program can mix them with pixel pictures.
 
 ## How to recognise it
 
-Not recorded yet.
+The file starts `74 43 00 64 00 00 00 09 00 00` in the 3 files TrID used. The extension is `.aob`.
 
 ## Versions and variants
 
@@ -42,18 +42,16 @@ None found yet.
 
 ## Samples
 
-- TrID's definition was made from 3 files
+None recorded yet.
 
 ## Original software
 
 - Arabesque Professional; Atari ST; full program
 - Where: atarimania lists the disk; a French manual of Arabesque 2 is on archive.org
-- Best starting point available: a program that writes it
-- Remark: the site lists the disk; whether it can be downloaded was not checked
 
 ## Related formats
 
-- its bitmap files (.abm, .puf) are readable
+- [Atari ST Arabesque](../a/atari-st-arabesque.md): the program's pixel pictures, which can be read
 
 ## Technical specification
 
@@ -65,6 +63,8 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Atarimania: Arabesque Professional](https://www.atarimania.com/games/atari-st-utilities-arabesque-professional-43833) (the program came out in 1990)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Arabesque Professional vector drawing)
 - <https://www.atarimania.com/utility-atari-st-arabesque-professional_43833.html>
+- [Atarimania: Arabesque Professional](https://www.atarimania.com/games/atari-st-utilities-arabesque-professional-43833)
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `Arabesque Professional vector drawing`

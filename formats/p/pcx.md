@@ -70,18 +70,18 @@ Not all of these have been checked against the table above.
 - [IrfanView](https://www.irfanview.com/) (may require PlugIns package)
 - [abydos](http://snisurset.net/code/abydos/)
 - [Applications for Windows 1.x and 2.x](http://toastytech.com/guis/win1x2x.html) ("For historical preservation")
-  - [{PC Paintbrush for Windows} v1.05](http://toastytech.com/guis/PC%20Paintbrush%20for%20Windows%201.05%20(3.5).zip) (for Windows 1.x and 2.x)
-  - [{PC Paintbrush Plus for Windows} v1.22](http://toastytech.com/guis/pbrushwin122.zip) (for Windows 2.x)
+  - [{PC Paintbrush for Windows} v1.05](http://toastytech.com/guis/PC%20Paintbrush%20for%20Windows%201.05%20(3.5) (dead link, no archived copy found).zip) (for Windows 1.x and 2.x)
+  - [{PC Paintbrush Plus for Windows} v1.22](https://web.archive.org/web/20131117173259/http://toastytech.com/guis/pbrushwin122.zip) (archived copy) (for Windows 2.x)
 - [PCXHDR.EXE tool for viewing PCX headers](https://archive.org/details/art-bonus-pack)
 
 ## Documentation
 
-- [ZSoft Technical Reference Manual, Revision 5](https://www.fileformat.info/format/pcx/spec/a10e75307b3a4cc49c3bbe6db4c41fa2/view.htm)
+- [ZSoft Technical Reference Manual, Revision 5](https://web.archive.org/web/20151028182714/http://www.fileformat.info/format/pcx/spec/a10e75307b3a4cc49c3bbe6db4c41fa2/view.htm) (archived copy)
 - [ZSoft Technical Reference Manual](https://www.martinreddy.net/gfx/2d/PCX.txt)
   - [PCX excerpt from the above document](http://www.textfiles.com/programming/FORMATS/pcx.txt)
 - [Picture format docs (of a number of formats including PCX)](http://www.textfiles.com/programming/FORMATS/pix_fmt.txt)
 - [PCX Format](https://moddingwiki.shikadi.net/wiki/PCX_Format), from the DOS Game Modding Wiki
-- [Dr. Dobb's: PCX Graphics](https://www.drdobbs.com/pcx-graphics/184402396)
+- [Dr. Dobb's: PCX Graphics](https://web.archive.org/web/20151028182715/http://www.drdobbs.com/pcx-graphics/184402396) (archived copy)
 - [PCX graphics files explained](https://www.fysnet.net/pcxfile.htm)
 
 ### More links
@@ -94,7 +94,7 @@ Not all of these have been checked against the table above.
 - [Microsoft Paintbrush 2.0](https://danielslegacycomputercollections.com/ssg-dos-microsoft-paintbrush-20.html), from Daniel's Legacy Computer Collections
 - [BetaArchive forum post about PC Paintbrush and PCX](https://www.betaarchive.com/forum/viewtopic.php?t=29671)
 - [PC Paintbrush manual](https://archive.org/details/bitsavers_mindsetPCP_4931746)
-- [The PCX File Format: Very Old and Somewhat Gray](http://www.theohupkens.nl/English/PCX.htm)
+- [The PCX File Format: Very Old and Somewhat Gray](https://web.archive.org/web/20160829155245/http://theohupkens.nl/English/PCX.htm) (archived copy)
 
 ## Samples
 
@@ -103,7 +103,7 @@ Not all of these have been checked against the table above.
 - <https://samples.ffmpeg.org/image-samples/pcx/cga/> - Examples of (bits=2, planes=1)
 - <http://cd.textfiles.com/hof91/icondemo/animals.pcx> - Example of (bits=1, planes=3, version=3)
 - <http://cd.textfiles.com/hof91/icondemo/shuttle1.pcx> - Example of (bits=1, planes=4, version=3)
-- <https://archive.org/details/IM_5_96> → WIN/HOME/ITDEMO.ZIP (most .PCX files) - Example of (bits=4, planes=1)
+- <https://archive.org/details/IM_5_96> (dead link, no archived copy found) → WIN/HOME/ITDEMO.ZIP (most .PCX files) - Example of (bits=4, planes=1)
 - [dexvert samples: pcx](https://sembiance.com/fileFormatSamples/image/pcx/)
 
 ## Original software

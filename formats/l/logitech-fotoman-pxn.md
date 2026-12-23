@@ -66,7 +66,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
 - [libraw: `src/metadata/identify.cpp`](https://github.com/LibRaw/LibRaw/blob/2dba47617082c23ac149d4840457c468f0f5e632/src/metadata/identify.cpp)
 - Date: [Digitalkameramuseum](https://www.digitalkameramuseum.de/en/cameras/item/logitech-fotoman-pixtura)
 - <https://camera-wiki.org/wiki/Kodak_DC40>

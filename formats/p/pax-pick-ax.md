@@ -48,7 +48,7 @@ Not all of these have been checked against the table above.
 
 If you know the password:
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [ImgSource](http://www.smalleranimals.com/isource.htm) (Windows binary library)
+- [ImgSource](http://www.smalleranimals.com/isource.htm) (dead link, no archived copy found) (Windows binary library)
 If not:
 - [PAXCracker](http://www.sinfocol.org/2013/04/paxcracker-pick-ax-secure-image-browser-bruteforce-tool/)
 

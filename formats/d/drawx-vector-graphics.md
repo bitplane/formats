@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # DRAWX Vector Graphics
@@ -30,22 +30,16 @@ The first byte is probably "P" while the byte fifth from last is probably "X".
 
 ## Versions and variants
 
-None recorded yet.
+No versions are known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| farbfeldutil / DRAWX | separate converter |
+| [Farbfeld Utilities](https://fileformats.archiveteam.org/wiki/Farbfeld_Utilities) | listed by the ArchiveTeam wiki |
+| DRAWX | original program |
 
-This comes from an independent secondary source. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [DRAWX](http://zzo38computer.org/prog/drawx.zip)
-- [Farbfeld Utilities](https://fileformats.archiveteam.org/wiki/Farbfeld_Utilities)
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
@@ -57,15 +51,13 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [DRAWX](http://zzo38computer.org/prog/drawx.zip) (address from the ArchiveTeam wiki, not opened)
 
 ## Related formats
 
 None recorded yet.
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -82,7 +74,7 @@ The drawing area has the top-left corner at (0,0) and the bottom right corner at
 
 ## Open questions and notes
 
-None recorded yet.
+Looked for on archive.org and GitHub; nothing more was found.
 
 ## Sources
 

@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: []
-developers: []
+developers: ["Rafał Mantiuk, Grzegorz Krawczyk"]
 first_released: "2003"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # PFS (Portable Floatmap Stream)
@@ -36,21 +36,23 @@ Files begin with bytes `'P' 'F' 'S' '1' 0x0A`.
 
 ## Versions and variants
 
-None recorded yet.
+| Specification | Date | What changed | Source |
+|---|---|---|---|
+| 1.0 | 15 December 2004 | first edition | [specification](http://pfstools.sourceforge.net/papers/pfs_format_spec.pdf) |
+| 1.1 | 14 February 2005 | no colon in tag names | same |
+| 1.3 | 16 August 2006 | registered channel names, byte order | same |
+| 1.5 | 6 August 2007 | longest strings and largest values | same |
+| 1.6 | 3 October 2008 | `BITDEPTH` tag | same |
+
+The document dated 14 October 2008 still calls itself 1.5 on its front page.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| pfstools | decodes the picture |
+| pfstools | reads and writes; the format's own tools |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [pfstools](http://pfstools.sourceforge.net/index.html)
 
 ## Documentation
 
@@ -67,11 +69,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [PFM](../p/pfm-portable-float-map.md): a different format with almost the same name
 
 ## Technical specification
 
-Not written yet.
+A stream of one or more frames. Each frame has a text header with the size, number of channels and tags, ending with `ENDH`, and then one block of 32-bit little-endian floating-point numbers per channel, starting at the top left. Colour is stored as X, Y and Z of the CIE system. Depth and transparency channels are also defined. Nothing is compressed.
 
 ## Open questions and notes
 

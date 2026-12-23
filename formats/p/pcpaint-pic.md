@@ -94,7 +94,7 @@ Not all of these have been checked against the table above.
 
 ## Samples
 
-- <http://samples.libav.org/image-samples/pictor/>
+- <http://samples.libav.org/image-samples/pictor/> (dead link, no archived copy found)
 - [PCPaint31-Installed.zip](https://www.shdon.com/files/PCPaint31-Installed.zip) → *.PIC
 - <http://cd.textfiles.com/carousel344/003/> ...: See the [index](http://cd.textfiles.com/carousel344/023/023.CAT) for "GRASP PICTURE" files.
 - One place to find PIC files is inside of [GRASP GL](https://fileformats.archiveteam.org/wiki/GRASP_GL) container files. (But be warned that such PIC files cannot always stand alone, as they may be scripted to use a palette not contained in that PIC file.)

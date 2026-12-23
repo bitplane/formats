@@ -6,7 +6,7 @@ kinds: ["vector"]
 extensions: ["dcw"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Trius"]
 first_released: "~1995"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["draftChoiceForWindowsDrawing"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # Draft Choice for Windows drawing
 
-No description yet.
+The drawing file of Draft Choice for Windows, a CAD program by Trius.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.dcw`. Files begin with the byte `0E` and the text `DCWIN Drawing`, then `1A` (TrID, from 2 files).
 
 ## Versions and variants
 
-None recorded yet.
+Only version 2.0k of the program (1997) was found.
 
 ## What opens it
 
@@ -42,17 +42,15 @@ None found yet.
 
 ## Samples
 
-- TrID's definition was made from 2 files
+None recorded yet.
 
 ## Original software
 
-- Draft Choice for Windows 2.0k (1997); Windows 16-bit; not stated
-- Where: Draft Choice for Windows 2.0k is on archive.org
-- Best starting point available: a program that writes it
+- [Draft Choice for Windows 2.0k](https://archive.org/details/draft-choice-for-windows-version-2.0k) (1997), archive.org; 16-bit Windows; writes the format
 
 ## Related formats
 
-- DraftChoice (DOS), read only by dexvert's AI-written decoder
+- [DraftChoice](../d/draftchoice.md): the DOS program's format, which is different
 
 ## Technical specification
 
@@ -60,8 +58,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- begins with "DCWIN Drawing"
-- not the same as the DOS version's .dch
+Not the same as the DOS version's `.dch`.
 
 ## Sources
 

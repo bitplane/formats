@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["jpeg2000PGX"]
 opened_by: "library"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: ["date"]
 ---
 
 # PGX (JPEG 2000)
@@ -34,7 +34,7 @@ Names other tools give it: `PGX JPEG 2000 bitmap`, `piped pgx sequence (pgx_pipe
 
 ## Versions and variants
 
-None recorded yet.
+The only variants are the two byte orders: `ML` (high byte first) and `LM` (low byte first).
 
 ## What opens it
 
@@ -43,7 +43,6 @@ None recorded yet.
 | ImageMagick | reads and writes |
 | ffmpeg | decodes the picture |
 | wuimg | decodes the picture |
-| ImageMagick (via dexvert) | separate converter |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -55,8 +54,6 @@ Not all of these have been checked against the table above.
 - [OpenJPEG](http://www.openjpeg.org/) - `opj_compress` can convert PGX to [JP2](../j/jp2.md)
 - [JasPer](http://www.ece.uvic.ca/~frodo/jasper/)
 - [Rest7 Online Image Converter](http://imageconverter.rest7.com/)
-- [FFmpeg](https://fileformats.archiveteam.org/wiki/FFmpeg)
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick)
 
 ## Documentation
 
@@ -73,15 +70,15 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [JP2](../j/jp2.md) and [JPEG 2000 codestream](../j/jpeg-2000-codestream.md): what it is used to test
 
 ## Technical specification
 
-Not written yet.
+One line of text and then plain samples. The line holds `PG`, the byte order, a plus or minus sign for unsigned or signed samples, the number of bits, the width and the height. From [ImageMagick: `coders/pgx.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/pgx.c#L184).
 
 ## Open questions and notes
 
-None recorded yet.
+- openjpeg.org did not answer, so ITU-T T.803, which defines the format, was not opened.
 
 ## Sources
 

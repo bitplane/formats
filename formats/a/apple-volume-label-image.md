@@ -1,12 +1,12 @@
 ---
 id: apple-volume-label-image
 name: "Apple volume label image"
-also_known_as: []
+also_known_as: ["vollabel", "disk label"]
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Mac OS", "Mac OS X"]
+developers: ["Apple"]
 first_released: "~2001"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,23 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["appleVolumeLabelImage"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # Apple volume label image
 
-Apple volume label image is a raster image format apparently associated with the MacOS boot loader.
-
-It is a 16-color grayscale format. The height of the image must be exactly 12 pixels. Images are not compressed.
+A small picture with the name of a disk. The menu that a Mac shows when it starts up, to choose a disk, shows this ready-made picture, which saves it from having to draw text.
 
 ## How to recognise it
 
-Names other tools give it: `deark: applevol`.
+The first byte is 1. Bytes 1 and 2 are the width and bytes 3 and 4 the height, which is always 12. The file is 5 bytes longer than width × 12. It has a fixed place and no extension.
 
 ## Versions and variants
 
-None recorded yet.
+One version is known.
 
 ## What opens it
 
@@ -42,22 +40,17 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
 - [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): ppmtoapplevol (write-only)
 - [rEFIt](http://refit.sourceforge.net/) → vollabel.py
 - [Tom's Editor](https://fileformats.archiveteam.org/wiki/Tom%27s_Editor)
 - [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer)
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
-### More links
-
-- [rEFIt document about volume labels](http://refit.sourceforge.net/info/vollabel.html)
+- [rEFIt: Volume labels](https://refit.sourceforge.net/info/vollabel.html), a full description
 
 ## Samples
 
@@ -74,7 +67,16 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From rEFIt's page. Numbers are big-endian.
+
+| Offset | Size | Content |
+|---|---|---|
+| 0 | 1 | always 1 |
+| 1 | 2 | width |
+| 3 | 2 | height, always 12 |
+| 5 | | pixels, one byte each, from the top left |
+
+Pixels are numbers in the standard Macintosh palette of 256 colours. Intel Macs show only the 16 greys. From white to black these are `00 F6 F7 2A F8 F9 55 FA FB 80 FC FD AB FE FF D6`.
 
 ## Open questions and notes
 
@@ -85,3 +87,4 @@ None recorded yet.
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Apple_volume_label_image), CC0
 - [deark: `modules/misc2.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c)
+- [rEFIt: Volume labels](https://refit.sourceforge.net/info/vollabel.html)

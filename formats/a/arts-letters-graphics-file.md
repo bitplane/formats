@@ -1,12 +1,12 @@
 ---
 id: arts-letters-graphics-file
 name: "Arts & Letters graphics file"
-also_known_as: []
+also_known_as: ["GED"]
 kinds: ["vector"]
 extensions: ["ged"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Computer Support Corporation"]
 first_released: "~1988"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,25 +16,26 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "reverse engineering", "samples"]
 ---
 
 # Arts & Letters graphics file
 
-Arts & Letters is vector graphic design software developed by the Computer Support Corporation. (source: <http://www.arts-letters.com/)> Software titles related to GED format are Arts & Letters Editor, Arts & Letters Draw, and Arts & Letters Express. (source: <https://web.archive.org/web/20100917165021/http://arts-letters.com/draw/dl/ug_draw.pdf)> (source: <https://web.archive.org/web/20060106015427/http://www.arts-letters.com/prodpdf.html)>
+Arts & Letters is vector graphic design software developed by the Computer Support Corporation. (source: <http://www.arts-letters.com/>) Software titles related to GED format are Arts & Letters Editor, Arts & Letters Draw, and Arts & Letters Express. (source: <https://web.archive.org/web/20100917165021/http://arts-letters.com/draw/dl/ug_draw.pdf>) (source: <https://web.archive.org/web/20060106015427/http://www.arts-letters.com/prodpdf.html>)
 
 ## How to recognise it
 
-Not recorded yet.
+There are two kinds. One starts with the text `Arts & Letters`, the other with `A&L-` and, further on, `Arts & Letters`. The name of the program and its version follow. The extension is `.ged`.
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Old kind | not found | Starts `Arts & Letters E` in the 55 files TrID used | [TrID](https://mark0.net/soft-trid-e.html) |
+| Later kind | not found | Starts `A&L-` and a zero byte | [TrID](https://mark0.net/soft-trid-e.html) |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| Arts &amp; Letters Graphics File | not given | [fmt/1458](https://pronom.nationalarchives.gov.uk/fmt/1458) |
+PRONOM lists both as [fmt/1458](https://pronom.nationalarchives.gov.uk/fmt/1458).
 
 ## What opens it
 
@@ -42,7 +43,7 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-None found yet.
+- [Arts & Letters DRAW user's guide](https://web.archive.org/web/20100917165021/http://arts-letters.com/draw/dl/ug_draw.pdf), archived copy: use of the program only
 
 ## Samples
 
@@ -52,11 +53,10 @@ None recorded yet.
 
 - Arts & Letters Express; Windows; full program
 - Where: Arts And Letters Express on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 
-None recorded yet.
+- [Arts & Letters clip art library](../a/arts-letters-clip-art-library.md): collections of drawings for the same program
 
 ## Technical specification
 
@@ -81,3 +81,5 @@ GED graphics files are proprietary binary files. The file header begins with eit
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Arts_%26_Letters_graphics_file), CC0
 - <https://archive.org/details/arts-and-letters-express>
+- [Arts & Letters DRAW user's guide](https://web.archive.org/web/20100917165021/http://arts-letters.com/draw/dl/ug_draw.pdf), archived copy
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `Arts and Letters Graphics file`, `Arts and Letters Graphics (old)`

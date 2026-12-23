@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["vector"]
 extensions: []
 mime_types: []
-platforms: ["Acorn"]
-developers: []
+platforms: ["RISC OS"]
+developers: ["Computer Concepts", "MW Software"]
 first_released: ">=1991"
 date_basis: "sourced"
 registry_ids:
@@ -16,25 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["artWorks"]
 opened_by: "AI-written decoder only"
-status: draft
-needs: ["versions", "reverse engineering"]
+status: researched
+needs: ["versions", "specification"]
 ---
 
 # ArtWorks
 
-ArtWorks is a vector graphics editor, and associated file format, for RISC OS.
-
-It was originally developed by the company now known as Xara (see also [Xar (vector graphics)](../x/xar-vector-graphics.md)). It is currently maintained by MW Software.
+Drawings from ArtWorks, a drawing program for Acorn's RISC OS computers. Computer Concepts, now called Xara, made it in 1991. MW Software has developed it since 1996.
 
 ## How to recognise it
 
-At least some ArtWorks files begin with ASCII "`Top!`".
-
-Names other tools give it: `ArtWorks drawing`.
+The file starts with `Top!`, and `TopDraw` follows at offset 8.
 
 ## Versions and variants
 
-None recorded yet.
+File versions 9 and 10 have been seen, by dexvert's notes. Which release of the program writes which was not found.
 
 ## What opens it
 
@@ -44,40 +40,38 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [vibe2svg:artWorks](https://github.com/Sembiance/dexvert/tree/master/bin/vibe2svg/artWorks)
 
 ## Documentation
 
-- [vibe2svg:artWorks/artWorks.txt](https://github.com/Sembiance/dexvert/blob/master/bin/vibe2svg/artWorks/artWorks.txt)
-
-### More links
-
-- [ArtWorks](https://en.wikipedia.org/wiki/ArtWorks)
+- [dexvert: `artWorks.txt`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2svg/artWorks/artWorks.txt), AI-written notes from 100 sample files
 - [ArtWorks website](http://www.mw-software.com/software/artworks/artworks2.html)
 
 ## Samples
 
 - [ArtWorks ClipArt CD1](https://archive.org/details/cdrom-riscos-clipart)
 - [dexvert samples: artWorks](https://sembiance.com/fileFormatSamples/image/artWorks/)
-- a clip-art CD on archive.org
 
 ## Original software
 
 - ArtWorks; RISC OS; full program, sold
 - Where: ArtWorks is kept up by MW Software
-- Best starting point available: a program that writes it
 
 ## Related formats
 
-None recorded yet.
+- [Xar](../x/xar-vector-graphics.md): the format of the Windows program that Xara developed from ArtWorks
 
 ## Technical specification
 
-Not written yet.
+No description by the makers was found. This summary comes from dexvert's notes, which are AI-written and worked out from 100 files. Only the first two items are confirmed by another source, TrID.
+
+- a header of 128 bytes: `Top!`, version (4 bytes), `TopDraw`, then sizes of the page and settings of the editor
+- from offset 128 a chain of records, each with links to the one before and to its parent, a length, a type and a number
+- a table of colours, found through an offset at 60 in the header
+
+Numbers are little-endian. Lengths are counted in units of 1/46,080 inch, with the origin at the bottom left.
 
 ## Open questions and notes
 
@@ -91,5 +85,7 @@ Not written yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ArtWorks), CC0
 - [dexvert: `bin/vibe2svg/artWorks/artWorks.txt`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2svg/artWorks/artWorks.txt)
 - <https://archive.org/details/cdrom-riscos-clipart>
-- <http://justsolve.archiveteam.org/wiki/ArtWorks>
 - <https://github.com/dpt/PrivateEye>
+- [Wikipedia: ArtWorks](https://en.wikipedia.org/wiki/ArtWorks)
+- [dexvert: `artWorks.txt`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2svg/artWorks/artWorks.txt)
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `ArtWorks drawing`, from 704 files

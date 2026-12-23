@@ -6,7 +6,7 @@ kinds: ["document, catalogue or container"]
 extensions: ["abm", "sld"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["ArcSoft"]
 first_released: "?2000"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,19 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "original software", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # Arcsoft Album/Slide Show
 
-ArcSoft [PhotoStudio](https://fileformats.archiveteam.org/wiki/PSF_(PhotoStudio))/Impression/[PhotoBase](https://fileformats.archiveteam.org/wiki/PhotoBase) software often came bundled with digital cameras for simple image editing on Mac and Windows. (source: <https://en.wikipedia.org/wiki/ArcSoft)> (source: <https://en.wikipedia.org/wiki/PhotoImpression)> Albums of collected images could be created for easy organization. Software would store the path to each image in album in a format with extension ABM.
+ArcSoft [PhotoStudio](https://fileformats.archiveteam.org/wiki/PSF_(PhotoStudio))/Impression/[PhotoBase](https://fileformats.archiveteam.org/wiki/PhotoBase) software often came bundled with digital cameras for simple image editing on Mac and Windows. (source: <https://en.wikipedia.org/wiki/ArcSoft>) (source: <https://en.wikipedia.org/wiki/PhotoImpression>) Albums of collected images could be created for easy organization. Software would store the path to each image in album in a format with extension ABM.
+
+The files hold a list of pictures, not the pictures themselves.
 
 ## How to recognise it
 
-Not recorded yet.
+Album files (`.abm`) begin with the text `PALM`. Slide show files (`.sld`) are said to have the same form. Other programs use both extensions, among them AutoCAD for `.sld`.
 
 ## Versions and variants
 
@@ -52,8 +54,6 @@ None found yet.
 ## Original software
 
 - Where: many ArcSoft discs are on archive.org; which program writes this file was not checked
-- Best starting point available: nothing found yet
-- Remark: which ArcSoft program writes it is not known
 
 ## Related formats
 
@@ -68,14 +68,13 @@ What the ArchiveTeam wiki says:
 ### File Information
 
 ABM Album Files begin with the ascii string `PALM` for the first four bytes.
-SLD Slide Show Files have the same format (PhotoBase v2) and describe the slide show parameters. File is dependent on a slideshow.exe executable and referenced image files. (source: <https://archive.org/details/manualzz-id-1164777/page/n27/mode/2up)>
+SLD Slide Show Files have the same format (PhotoBase v2) and describe the slide show parameters. File is dependent on a slideshow.exe executable and referenced image files. (source: <https://archive.org/details/manualzz-id-1164777/page/n27/mode/2up>)
 
 ## Open questions and notes
 
-None recorded yet.
+- PRONOM names PhotoStudio and PhotoImpression as the programs that write the files; the wiki also names PhotoBase. Which versions do was not found.
 
 ## Sources
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Arcsoft_Album/Slide_Show), CC0
-- <https://archive.org/search?query=title%3A%28arcsoft%29>

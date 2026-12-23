@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["reverse engineering"]
+needs: ["reverse engineering", "specification"]
 ---
 
 # Little Draw

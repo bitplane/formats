@@ -75,7 +75,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: <https://openslide.org/formats/leica/>
 - [Bio-Formats format table](https://bio-formats.readthedocs.io/en/stable/supported-formats.html)
-- <https://openslide.org/formats/leica/>
 - <https://bio-formats.readthedocs.io/en/stable/formats/leica-scn.html>

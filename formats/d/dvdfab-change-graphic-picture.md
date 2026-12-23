@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["cgp"]
 mime_types: []
-platforms: ["DVDFab, Windows"]
+platforms: ["Windows"]
 developers: []
 first_released: "~2005"
 date_basis: "unsourced estimate"
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["dvdFabChangeGraphicPicture"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # DVDFab change graphic picture
 
-No description yet.
+A file of the DVD copying program DVDFab with the picture it shows in place of a title that has been removed, for example a message to change the disc.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.cgp`. Files begin with `DVDFab3 CGP`, and have `DVDFab` again at offset 40 (TrID, from 4 files).
 
 ## Versions and variants
 
-None recorded yet.
+Only the `DVDFab3` kind was found.
 
 ## What opens it
 
@@ -42,12 +42,11 @@ None found yet.
 
 ## Samples
 
-- TrID's definition was made from 4 files; sets of them were passed around on the VideoHelp forum
+Users of the VideoHelp forum passed sets of them around.
 
 ## Original software
 
-- DVDFab; Windows
-- Best starting point available: nothing found yet
+- DVDFab, Windows, commercial; no old copy was found
 
 ## Related formats
 
@@ -59,8 +58,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- begins with "DVDFab3 CGP"
-- a small picture shown in place of removed titles
+None recorded yet.
 
 ## Sources
 

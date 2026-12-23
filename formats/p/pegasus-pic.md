@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["versions", "reverse engineering"]
+needs: ["versions", "reverse engineering", "specification"]
 ---
 
 # Pegasus PIC

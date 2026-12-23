@@ -1,12 +1,12 @@
 ---
 id: artworx-data-format
 name: "ArtWorx Data Format"
-also_known_as: []
+also_known_as: ["ADF"]
 kinds: ["text or character art"]
 extensions: ["adf"]
 mime_types: []
-platforms: []
-developers: ["Artworx"]
+platforms: ["DOS"]
+developers: ["HOOPTiE of Sector Logic"]
 first_released: "1996"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["artworx"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # ArtWorx Data Format
@@ -46,7 +46,9 @@ Names other tools give it: `deark: artworx_adf`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Version 1 | February 1996 | The only version; new in ArtWorx 0.85 | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ArtWorx_Data_Format) |
 
 ## What opens it
 
@@ -60,22 +62,9 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
+### From the ArchiveTeam wiki
 
-Not all of these have been checked against the table above.
-
-- ArtWorx (with ADF support):
-  - v0.90 Rev. B (?): [ARTX090C.ZIP](https://discmaster.textfiles.com/browse/12423/equalizer-bbs-collection_2004.zip/equalizer-bbs-collection/ANSI-STUFF/ARTX090C.ZIP)
-  - v0.91 Rev. A (?): [artx091a.zip](http://cd.textfiles.com/darkdomain/programs/dos/editors/artx091a.zip) (source code: [artx091a-s.zip](http://cd.textfiles.com/darkdomain/programs/code/artx091a-s.zip))
-- ArtWorx (without ADF support, for reference):
-  - v0.50: [aw050b.zip](http://cd.textfiles.com/thegreatunsorted/bbs_apps_and_stuff/ansi_graphics/aw050b.zip)
-  - v0.65: [aw065b.zip](https://discmaster.textfiles.com/browse/43355/archives_thebbs_org.zip/ANSI%20Utilities/aw065b.zip)
-  - v0.75 Rev. D (?): [awp075e.zip](https://discmaster.textfiles.com/browse/43355/archives_thebbs_org.zip/ANSI%20Utilities/awp075e.zip)
-- ADFView - Included with ArtWorx
-- [Ansilove](https://www.ansilove.org/)
 - [Quick ADF Viewer v1.0](http://artscene.textfiles.com/viewers/dos/adfview.zip), by Primus (MS-DOS)
-- [FFmpeg](https://fileformats.archiveteam.org/wiki/FFmpeg)
-- [deark](https://entropymine.com/deark/)
 - [superzz0](https://github.com/zzo38/superzz0) → misc/cbgconv.c and misc/cbgconv.doc
 
 ## Documentation
@@ -90,15 +79,23 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [ArtWorx 0.91](http://cd.textfiles.com/darkdomain/programs/dos/editors/artx091a.zip), DOS; it writes the format
 
 ## Related formats
 
-None recorded yet.
+- [XBIN](../x/xbin.md): a similar format with packing
+- [ANSI Art](../a/ansi-art.md): the usual form of such pictures, without a font or palette
 
 ## Technical specification
 
-Not written yet.
+From the ArtWorx specification and the wiki.
+
+| Offset | Size | Content |
+|---|---|---|
+| 0 | 1 | version, 1 |
+| 1 | 192 | palette: 64 colours, 3 bytes each, values 0 to 63 |
+| 193 | 4,096 | font: 256 characters of 8 × 16 pixels |
+| 4,289 | | the screen: a character and its colour, 2 bytes, 80 to a line |
 
 ## Open questions and notes
 
@@ -110,3 +107,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ArtWorx_Data_Format), CC0
 - [dexvert: `src/format/image/artworx.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/artworx.js)
 - [deark: `modules/bintext.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/bintext.c)
+- [ArtWorx specification](https://github.com/tehmaze/piece/blob/master/docs/format/artworx.txt)

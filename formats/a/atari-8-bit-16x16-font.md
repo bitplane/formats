@@ -1,7 +1,7 @@
 ---
 id: atari-8-bit-16x16-font
 name: "Atari 8-bit 16x16 font (SXS)"
-also_known_as: []
+also_known_as: ["SXS"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["sxs"]
 mime_types: []
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # Atari 8-bit 16x16 font (SXS)
@@ -26,7 +26,7 @@ No description yet.
 
 ## How to recognise it
 
-Not recorded yet.
+The file has 1,030 bytes: a 6-byte load header of the Atari's disk system and 1,024 bytes of font.
 
 ## Versions and variants
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeSxs`
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Atari 8-bit bitmap font](../a/atari-8-bit-bitmap-font.md): the same data for letters of 8 × 8 pixels
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The data is an ordinary Atari font of 128 characters, 8 bytes each. Four characters make one letter of 16 × 16 pixels: in the order top left, top right, bottom left, bottom right.
 
 ## Open questions and notes
 
@@ -68,3 +68,4 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 18444](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L18444)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeSxs`

@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["pic"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["Media Cybernetics"]
 first_released: "1984"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Dr. Halo PIC
@@ -36,29 +36,15 @@ PIC files start with ASCII "`AH`", and the byte at offset 6 is `0x02`.
 
 ## Versions and variants
 
-None recorded yet.
+The header names the graphics card and mode the picture was made for; the layout of the pixels depends on it. See the tables below.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture |
+| deark | decodes the picture: only some cards and modes, see below |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- Dr. Halo
-  - [Dr Halo II](https://winworldpc.com/product/dr-halo/ii) (at WinWorld) - Includes v2.03, and a manual
-  - [Dr. Halo III (v3.00/1988-02-02)](https://archive.org/details/Dr.HaloIII3.0KyeOEM)
-  - [Dr. Halo III](https://winworldpc.com/product/dr-halo/iii) (at WinWorld) - Includes Dr. Halo III (v3.00/1989-02-06) & Dr. Genius (v3.00)
-  - [Dr. Halo Plus (v3.00-German)](https://archive.org/details/Dr.HaloPlus3.00QTronixOEMGerman)
-  - [Dr. Genius (v3.00)](https://archive.org/details/Dr.Genius3.00KyeOEM)
-  - [Various versions at old-dos.ru](http://old-dos.ru/index.php?page=files&mode=files&do=show&id=6195) - Includes Dr. Halo III (v3.01) and Dr. Halo Plus (v3.00).
-  - Possibly relevant: [drhalo.unp](http://cd.textfiles.com/rbbsv3n1/dull/drhalo.unp)
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
@@ -75,15 +61,14 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Dr. Halo II](https://winworldpc.com/product/dr-halo/ii) and [Dr. Halo III](https://winworldpc.com/product/dr-halo/iii) at WinWorld; DOS; write the format
+- [Dr. Halo III 3.0](https://archive.org/details/Dr.HaloIII3.0KyeOEM) on archive.org
 
 ## Related formats
 
-None recorded yet.
+- [Dr. Halo CUT](../d/dr-halo-cut.md): cut-out pictures from the same program
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -109,11 +94,7 @@ A PIC file consists of a header segment, followed by the compressed image data. 
 | 0x3c | VGA (1-plane modes) | 16 |
 | 0x47 | VGA (4-plane modes) | 12 |
 
-|-
-|8 || 2 || Unknown
-|-
-|10 || 2
-|Graphics mode. This field is not always present.
+The size of the header depends on the graphics card (the first column is the board ID). Offset 8 has 2 unknown bytes, and offset 10 has the graphics mode (2 bytes), which is not always present.
 
 Some of the known modes are listed below.
 
@@ -135,7 +116,6 @@ Some of the known modes are listed below.
 | 0x47 | 0x06 | 640x350 16-color |
 | 0x47 | 0x07 | 640x480 16-color |
 
-|}
 
 For 4-color CGA-like modes:
 
@@ -168,3 +148,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/Dr._Halo_PIC>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Dr._Halo_PIC), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt)
+- [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Dr._Halo_PIC)

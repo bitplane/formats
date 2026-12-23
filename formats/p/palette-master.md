@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["paletteMaster"]
 opened_by: "open tool"
 status: researched
-needs: ["date"]
+needs: ["date", "specification"]
 ---
 
 # Palette Master

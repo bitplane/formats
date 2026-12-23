@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["dxpCompressedBitmap"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # DXP (image format)
@@ -36,21 +36,15 @@ Names other tools give it: `DXP compressed bitmap`, `deark: dxp_image`.
 
 ## Versions and variants
 
-None recorded yet.
+Files are plain (method 0) or packed with zlib (method 1). TrID and deark know only the signature `DXP1`.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture: its source reads 16- and 24-bit pictures; others are refused |
+| deark | decodes the picture: 16- and 24-bit pictures; others are refused |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
@@ -72,17 +66,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Discussion
-
-DXP is probably associated with something called Dexter, by Paul Burkey, and maybe the company Shoecake Games. It's not clear what Dexter is; best guess is that it's a framework for portable video game development.
-
-Executable files that use DXP are observed to contain the strings "DexterApp" and "Dexter Application".
-
-One header file from Dexter has been found: [dexter-net.h](https://discmaster.textfiles.com/view/27092/MF_UK_178_1.iso/DiscContents/Software/Games%20toolkit/CornerChaos%201.1c/cornerchaos-osx.dmg/CornerChaos.app/Contents/Frameworks/dexter-net.h).
+Big-endian. From deark: `DXP1`, width and height (2 bytes each), bits per pixel (1 byte), packing method (1 byte: 0 or 1), packed size (4 bytes), then the pixels.
 
 ## Open questions and notes
 
@@ -93,3 +77,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/DXP_(image_format)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DXP_(image_format)), CC0
 - [deark: `modules/misc2.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c)
+- [deark: `modules/misc2.c` line 4207](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c#L4207)

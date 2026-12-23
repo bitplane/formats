@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["slpImage"]
 opened_by: "open tool"
 status: researched
-needs: []
+needs: ["specification"]
 ---
 
 # Age of Empires Graphics File

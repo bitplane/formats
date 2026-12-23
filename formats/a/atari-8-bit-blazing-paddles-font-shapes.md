@@ -1,14 +1,14 @@
 ---
 id: atari-8-bit-blazing-paddles-font-shapes
 name: "Atari 8-bit Blazing Paddles font / shapes"
-also_known_as: []
+also_known_as: ["Blazing Paddles CHR", "Blazing Paddles SHP"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["chr", "shp"]
 mime_types: []
 platforms: ["Atari 8-bit"]
-developers: []
-first_released: "~1984"
-date_basis: "unsourced estimate"
+developers: ["Baudville"]
+first_released: "1984"
+date_basis: "sourced"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # Atari 8-bit Blazing Paddles font / shapes
 
-No description yet.
+Letters and ready-made drawings for Blazing Paddles, a drawing program by Baudville. They are stored as lines, not as pixels.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. Fonts (`.chr`) have 3,072 bytes and shapes (`.shp`) have 1,024.
 
 ## Versions and variants
 
@@ -42,7 +42,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [Blazing Paddles manual](https://www.atarimania.com/8bit/files/Blazing_Paddles.pdf), on using shapes; not on the files
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeBlazingPaddlesVectors`
 
 ## Samples
 
@@ -58,13 +59,14 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The file starts with a list of 2-byte addresses, little-endian, one per shape. They count from `7000` in fonts and from `7C00` in shape files. Each shape is a row of bytes. The two lowest bits give the direction (right, left, up, down) and the four highest the length, less one. `08` ends the shape.
 
 ## Open questions and notes
 
-None recorded yet.
+- Atarimania gives 1986 for the Atari version.
 
 ## Sources
 
-- Date: no source
+- Date: [Blazing Paddles manual](https://www.atarimania.com/8bit/files/Blazing_Paddles.pdf) (copyright 1984)
 - [recoil: `recoil.fu` line 19731](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L19731)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeBlazingPaddlesVectors`

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["dcx"]
 opened_by: "library"
 status: researched
-needs: ["date"]
+needs: ["date", "specification"]
 ---
 
 # DCX

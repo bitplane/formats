@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["pcd"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Eastman Kodak"]
 first_released: "1992"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["pcd"]
 opened_by: "library"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Photo CD
@@ -36,23 +36,24 @@ Names other tools give it: `Kodak PhotoCD bitmap`, `piped photocd sequence (phot
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
+| Kind | What it holds | Source |
 |---|---|---|
-| Kodak Photo CD Image | not given | [fmt/211](https://pronom.nationalarchives.gov.uk/fmt/211) |
+| Image Pac | one photograph at up to five or six sizes | [Encyclopedia of Graphics File Formats](https://www.fileformat.info/format/photocd/egff.htm) |
+| Photo CD Pro | the same with a larger 6144x4096 picture | ArchiveTeam wiki; [pcdtojpeg](https://pcdtojpeg.sourceforge.io/Home.html) calls it 64Base |
+| Overview Pac | small copies of every picture on the disc; begins `PCD_OPA` | same; [TrID's definition list](https://mark0.net/soft-trid-deflist.html) |
+
+PRONOM: [fmt/211](https://pronom.nationalarchives.gov.uk/fmt/211), Kodak Photo CD Image.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow | reads |
-| ImageMagick | reads and writes |
+| Pillow | reads the 768x512 picture only |
+| ImageMagick | reads all sizes up to 3072x2048 and writes |
 | netpbm hpcdtoppm pcdovtoppm | decodes the picture |
 | ffmpeg | decodes the picture |
 | abydosconvert | decodes the picture |
-| pcdtojpeg | separate converter |
-| ImageMagick (via dexvert) | separate converter |
+| pcdtojpeg | reads every size up to 6144x4096 and all compression classes; keeps bright areas that other programs lose; by its author's account |
 | XnView | named in its format list, depth unknown |
 | hiJaakExpress (run by dexvert, win7) | another old program |
 | picturePublisher (run by dexvert, win7) | another old program |
@@ -63,13 +64,6 @@ As PRONOM lists them:
 | pv (run by dexvert, dos) | another old program |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 
 ## Documentation
 
@@ -95,11 +89,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [KQP](../k/kqp.md): Konica's rival photo-on-disk format
 
 ## Technical specification
 
-Not written yet.
+The header with the text `PCD_IPI` is at byte 2048. Three small sizes are stored plain. The larger ones are stored as Huffman-coded differences from the next smaller size, blown up. Colour is Kodak's PhotoYCC, with brightness at full size and the two colour channels at half size.
 
 What the ArchiveTeam wiki says:
 
@@ -169,6 +163,7 @@ The [pcd2html](http://fam-tille.de/debian/pcd2html.html) tool may also be useful
 
 - Pillow reads only the 768 by 512 base picture
 - ImageMagick reads the larger sizes
+- Kodak never published the format; the encyclopedia says it threatened people who tried to work it out. Open readers go back to the program hpcdtoppm.
 
 ## Sources
 
@@ -178,3 +173,6 @@ The [pcd2html](http://fam-tille.de/debian/pcd2html.html) tool may also be useful
 - [dexvert: `src/format/image/pcd.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/pcd.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 242
 - [pillow: `src/PIL/PcdImagePlugin.py`](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/PcdImagePlugin.py)
+- [ImageMagick: `coders/pcd.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/pcd.c)
+- <https://www.fileformat.info/format/photocd/egff.htm>
+- <https://pcdtojpeg.sourceforge.io/Home.html>

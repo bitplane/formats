@@ -6,9 +6,9 @@ kinds: ["vector"]
 extensions: ["pix"]
 mime_types: []
 platforms: ["CP/M and DOS"]
-developers: []
+developers: ["Digital Research"]
 first_released: "1983"
-date_basis: "unsourced estimate"
+date_basis: "sourced"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["drDrawDrawing"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["specification", "samples", "reverse engineering"]
 ---
 
 # DR Draw drawing
 
-No description yet.
+The drawing file of DR Draw, a drawing program by Digital Research for CP/M and DOS. It draws with shapes, and uses the company's GSX graphics library.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.pix`. TrID has a definition, made from 4 files.
 
 ## Versions and variants
 
-None recorded yet.
+Version 1.0 of the program is the only one found, for CP/M-80, CP/M-86 and PC DOS.
 
 ## What opens it
 
@@ -42,13 +42,11 @@ None found yet.
 
 ## Samples
 
-- TrID's definition was made from 4 files
+None recorded yet.
 
 ## Original software
 
-- DR Draw; CP/M, DOS; full program
-- Where: CP/M-80, CP/M-86 and PC DOS versions on WinWorld; manuals on archive.org
-- Best starting point available: a program that writes it
+- [DR Draw 1.0](https://winworldpc.com/product/dr-draw) (1983), Digital Research; CP/M and DOS; writes the format. The DOS version gets confused by disks with more than a few megabytes free (WinWorld)
 
 ## Related formats
 
@@ -64,6 +62,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (DR Draw drawing)
 - <https://winworldpc.com/product/dr-draw>
+- Date: [WinWorld: DR Draw](https://winworldpc.com/product/dr-draw)

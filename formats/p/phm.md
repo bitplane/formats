@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # PHM
@@ -34,23 +34,17 @@ RGB color PHM files start with bytes `'P' 'H' 0x0a`.
 
 ## Versions and variants
 
-None recorded yet.
+No versions are recorded. The idea comes from [a proposal by the Oyranos project](https://web.archive.org/web/20150531083445/http://www.oyranos.org/2015/03/portable-float-map-with-16-bit-half/) of March 2015.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | ImageMagick | reads and writes |
-| ffmpeg | decodes the picture |
+| ffmpeg | reads and writes |
+| libphm | reads and writes; a small C library |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [FFmpeg](https://fileformats.archiveteam.org/wiki/FFmpeg)
-- [libphm](https://github.com/syoyo/libphm)
 
 ## Documentation
 
@@ -68,11 +62,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [PFM](../p/pfm-portable-float-map.md): the same with 32-bit samples
 
 ## Technical specification
 
-Not written yet.
+The same as PFM, with 16-bit floating-point samples in place of 32-bit ones. The case of the second letter tells colour (`PH`) from grey (`Ph`).
 
 ## Open questions and notes
 
@@ -83,3 +77,5 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/PHM>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PHM), CC0
 - ffmpeg decoder/demuxer list
+- <https://github.com/syoyo/libphm>
+- [FFmpeg: `libavcodec/pnmdec.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/pnmdec.c#L506)

@@ -3,10 +3,10 @@ id: perkinelmer-densitometer-pds
 name: "PerkinElmer Densitometer PDS"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: ["pds"]
+extensions: ["pds", "hdr", "img"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["PerkinElmer"]
 first_released: "~1978"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "samples"]
 ---
 
 # PerkinElmer Densitometer PDS
 
-No description yet.
+Scans from a PerkinElmer densitometer. Each scan is a text header file and a file of pixels.
 
 ## How to recognise it
 
-Not recorded yet.
+The `.hdr` file begins with a space and the word `IDENTIFICATION`.
 
 ## Versions and variants
 
@@ -36,13 +36,13 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| Bio-Formats | decodes the picture: its source reads the pixels |
+| Bio-Formats | reads a `.hdr` file with the `.img` file of the same name; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://bio-formats.readthedocs.io/en/stable/supported-formats.html>
+- [Bio-Formats: Perkin Elmer Densitometer](https://bio-formats.readthedocs.io/en/stable/formats/perkin-elmer-densitometer.html). It asks for an official specification, so none is known to its authors.
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None. NASA's [PDS](../p/pds.md) shares only the name.
 
 ## Technical specification
 
-Not written yet.
+The header is text made of names and values, among them `NXP` and `NYP` (the size), `XPOS` and `YPOS`, `SIGNX` and `SIGNY` (the direction of the scan) and `FILE REC LEN` (the record length). The pixels are 16-bit and uncompressed; rows are padded to whole records, and either axis can run backwards.
 
 ## Open questions and notes
 
@@ -67,4 +67,4 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- `sources/p3/bf/PDSReader.java` (survey file; public link needed) (github.com/ome/bioformats)
+- [Bio-Formats: `PDSReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/PDSReader.java)

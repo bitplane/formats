@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["bsaveCompressed"]
 opened_by: "open tool"
 status: researched
-needs: []
+needs: ["specification"]
 ---
 
 # PCPaint BSAVE

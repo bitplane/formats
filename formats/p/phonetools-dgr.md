@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["fax or scanned page"]
 extensions: ["dgr"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["BVRP Software"]
 first_released: "~1994"
 date_basis: "estimate, with a sourced limit of <=1997"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["unsupported"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # PhoneTools DGR
 
-No description yet.
+A fax page saved by PhoneTools, a phone and fax program from BVRP Software.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins with the text `PGF - (c) BVRP Software 89-` (TrID, from 7 files). FILExt has seen `89-95`.
 
 ## Versions and variants
 
@@ -38,7 +38,7 @@ No open reader for the full picture was found.
 
 | Program | What it does |
 |---|---|
-| PhoneTools / BVRP Fax Viewer | original program |
+| PhoneTools / BVRP Fax Viewer | the programs the format belongs to |
 
 This comes from an independent secondary source. No files have been opened to test it.
 
@@ -66,10 +66,11 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- TrID calls it "PhoneTools Internal Graphic Format". Several unrelated formats also use `.dgr`.
 
 ## Sources
 
 - Date: <https://archive.org/details/phonetools-10502>
 - <https://filext.com/file-extension/DGR>
 - <https://archive.org/details/phonetools-10502>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (PhoneTools Internal Graphic Format)

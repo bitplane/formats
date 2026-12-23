@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["art"]
 mime_types: []
 platforms: ["Atari 8-bit"]
-developers: []
+developers: ["David Eaton"]
 first_released: "?1984"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["artistByEaton"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions", "samples"]
 ---
 
 # Artist (David Eaton)
@@ -26,7 +26,7 @@ Artist (David Eaton) is a graphics format for the Atari line of computers.
 
 ## How to recognise it
 
-Not recorded yet.
+The file is always 3,206 bytes long and its first byte is 7. The extension is `.art`.
 
 ## Versions and variants
 
@@ -40,15 +40,9 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-None found yet.
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeAtari8Artist`
 
 ## Samples
 
@@ -64,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The first byte is the number of the computer's screen mode, 7. The next five are the colours: four for drawing, of which one is not used in this mode, and the background. The picture follows from offset 6: 160 × 80 pixels in 4 colours, two bits per pixel, 40 bytes per row.
 
 ## Open questions and notes
 
@@ -75,3 +69,4 @@ None recorded yet.
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Artist_(David_Eaton)), CC0
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeAtari8Artist`

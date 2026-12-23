@@ -1,12 +1,12 @@
 ---
 id: astc-file
 name: "ASTC file"
-also_known_as: []
+also_known_as: ["ASTC"]
 kinds: ["texture"]
 extensions: ["astc"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Arm"]
 first_released: "2012"
 date_basis: "sourced"
 registry_ids:
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["unsupported"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # ASTC file
 
-No description yet.
+A simple file for one picture packed with ASTC, a way of packing textures that graphics chips can read directly. Arm's encoder writes it.
 
 ## How to recognise it
 
-Not recorded yet.
+The first four bytes are `13 AB A1 5C`.
 
 ## Versions and variants
 
-None recorded yet.
+One version is known. ASTC itself was presented in 2012 and became an extension of OpenGL on 6 August 2012.
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/Adaptive_scalable_texture_compression>
+- [Arm: The .astc file format](https://github.com/ARM-software/astc-encoder/blob/main/Docs/FileFormat.md)
 
 ## Samples
 
@@ -54,11 +54,19 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [KTX](../k/ktx.md): a container that can also hold ASTC data
 
 ## Technical specification
 
-Not written yet.
+From Arm's description. The header has 16 bytes.
+
+| Offset | Size | Content |
+|---|---|---|
+| 0 | 4 | `13 AB A1 5C` |
+| 4 | 3 | width, height and depth of a block in pixels |
+| 7 | 9 | width, height and depth of the picture, 3 bytes each, little-endian |
+
+The blocks follow, 16 bytes each whatever their size in pixels. For flat pictures both depths are 1.
 
 ## Open questions and notes
 
@@ -68,3 +76,4 @@ None recorded yet.
 
 - Date: <https://en.wikipedia.org/wiki/Adaptive_scalable_texture_compression>
 - <https://github.com/ARM-software/astc-encoder>
+- [Arm: The .astc file format](https://github.com/ARM-software/astc-encoder/blob/main/Docs/FileFormat.md)

@@ -1,12 +1,12 @@
 ---
 id: articons-icon-collection
 name: "ArtIcons icon collection"
-also_known_as: []
+also_known_as: ["ICC"]
 kinds: ["icon or cursor"]
 extensions: ["icc"]
 mime_types: []
 platforms: ["Aha-Soft ArtIcons, Windows"]
-developers: []
+developers: ["Aha-Soft"]
 first_released: "2002"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["artIconsIconCollection"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # ArtIcons icon collection
 
-No description yet.
+A file that holds many icons, from ArtIcons, an icon editor for Windows by Aha-Soft.
 
 ## How to recognise it
 
-Not recorded yet.
+The file starts `ICC0`, `01 00 00 00` and `ICON`, in the 7 files TrID used. The extension `.icc` is better known for colour profiles, a different thing.
 
 ## Versions and variants
 
@@ -42,18 +42,17 @@ None found yet.
 
 ## Samples
 
-- TrID's definition was made from 7 files
+None recorded yet.
 
 ## Original software
 
 - ArtIcons; Windows 32-bit; not stated
 - Where: Aha-Soft's Icon Extractor and ArtIcons are offered by the maker
 - Exports: .ico, .png and .bmp from the maker's Icon Extractor
-- Best starting point available: a program that writes it
 
 ## Related formats
 
-None recorded yet.
+- Aha-Soft's icon project files (`.icpr`) are another format, which starts `B7 49 43 50`
 
 ## Technical specification
 
@@ -61,7 +60,6 @@ Not written yet.
 
 ## Open questions and notes
 
-- begins with "ICC0" and an "ICON" part
 - introduced with ArtIcons 3.25 in late 2002
 
 ## Sources
@@ -70,3 +68,4 @@ Not written yet.
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Art Icons Pro - IconCollection)
 - <https://www.aha-soft.com/extract-icon/icon-extractor.htm>
 - <https://www.aha-soft.com/news/rev15.htm>
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `Art Icons Pro - IconCollection`, `Art Icons Pro - IconProject`

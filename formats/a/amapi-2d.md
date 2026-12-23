@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "PNGCrushCS only"
 status: researched
-needs: ["date", "versions", "samples", "original software"]
+needs: ["date", "versions", "samples", "original software", "specification"]
 ---
 
 # Amapi 2D

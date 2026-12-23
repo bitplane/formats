@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["dataShowGraphic"]
 opened_by: "open tool"
 status: researched
-needs: []
+needs: ["specification"]
 ---
 
 # DataShow GRA

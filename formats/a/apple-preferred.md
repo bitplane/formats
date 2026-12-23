@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["a2gsPreferred"]
 opened_by: "open tool"
 status: researched
-needs: ["samples"]
+needs: ["samples", "date"]
 ---
 
 # Apple Preferred

@@ -68,7 +68,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: <https://bio-formats.readthedocs.io/en/stable/formats/leica-lif.html>, which lists the specification that also covers LOF and XLEF
 - [Bio-Formats: `LOFReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/LOFReader.java)
 - [Bio-Formats release notes](https://github.com/ome/bio-formats-documentation/blob/master/sphinx/about/whats-new.rst)
 - [TrID definitions](https://mark0.net/soft-trid-deflist.html)

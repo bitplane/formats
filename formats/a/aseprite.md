@@ -1,14 +1,14 @@
 ---
 id: aseprite
 name: "Aseprite"
-also_known_as: []
+also_known_as: ["ASE", "Allegro Sprite Editor"]
 kinds: ["animation"]
 extensions: ["ase", "aseprite"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows", "macOS", "Linux"]
+developers: ["David Capello"]
 first_released: "~2001"
-date_basis: "sourced"
+date_basis: "estimate, with a sourced limit of >=2001"
 registry_ids:
   just_solve: "Aseprite"
   pronom: []
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["aseprite"]
 opened_by: "library"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["samples"]
 ---
 
 # Aseprite
 
-Aseprite is a animated sprite graphics format associated with the Aseprite Windows application.
+Pixel drawings and animations with frames and layers, saved by Aseprite. The program was first released in 2001 as Allegro Sprite Editor.
 
 ## How to recognise it
 
-Names other tools give it: `Aseprite Animated sprite`.
+Bytes 4 and 5 are `E0 A5`. The header is 128 bytes long, and `FA F1` follows at offset 132. The extensions are `.aseprite` and `.ase`. Adobe's colour swatch files also use `.ase`.
 
 ## Versions and variants
 
-None recorded yet.
+The format has no version number in the header. Its description lists the changes; for example, Aseprite 1.1 still wrote the old palette part beside the new one.
 
 ## What opens it
 
@@ -41,16 +41,13 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [Aseprite](https://www.aseprite.org/)
-- [abydos](http://snisurset.net/code/abydos/)
 
 ## Documentation
 
-None found yet.
+- [Aseprite: file format specification](https://github.com/aseprite/aseprite/blob/main/docs/ase-file-specs.md), kept up to date by the makers
 
 ## Samples
 
@@ -62,11 +59,24 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [FLI/FLC](../f/fli-flc.md): the header and the division into frames and parts come from this format
 
 ## Technical specification
 
-Not written yet.
+From the makers' specification. Numbers are little-endian.
+
+| Offset | Size | Content |
+|---|---|---|
+| 0 | 4 | file size |
+| 4 | 2 | `A5E0` as a number |
+| 6 | 2 | number of frames |
+| 8 | 4 | width and height |
+| 12 | 2 | bits per pixel: 32 for colour with transparency, 16 for grey with transparency, 8 for a palette |
+| 14 | 4 | flags |
+| 28 | 1 | the transparent palette colour |
+| 32 | 2 | number of colours |
+
+Each frame has a 16-byte header with its length, `F1FA`, its duration in milliseconds and the number of parts. A part has a length (4 bytes) and a type (2 bytes). There are types for layers, for the pictures in them (packed with zlib), palettes, tags and other things.
 
 ## Open questions and notes
 
@@ -77,3 +87,4 @@ None recorded yet.
 - Date: <https://en.wikipedia.org/wiki/Aseprite>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Aseprite), CC0
 - [dexvert: `src/format/image/aseprite.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/aseprite.js)
+- [Aseprite: file format specification](https://github.com/aseprite/aseprite/blob/main/docs/ase-file-specs.md)

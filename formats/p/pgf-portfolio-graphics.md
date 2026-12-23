@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["portfolioGraphics"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # PGF (Portfolio Graphics)
@@ -28,17 +28,19 @@ PGF is an uncompressed bi-level image file format used on the Atari Portfolio pa
 
 Names other tools give it: `deark: pf_pgf (PGF (Portfolio graphics))`, `Portfolio Graphic Compressed :pgf:`.
 
+There is no signature. A file is always 1,920 bytes long.
+
 ## Versions and variants
 
-None recorded yet.
+Only one form is known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture |
-| wuimg | decodes the picture |
-| RECOIL | decodes the picture: plain 240 by 64 |
+| deark | reads; no writing |
+| wuimg | reads |
+| RECOIL | reads; no writing |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -48,14 +50,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 - <http://www.atari-portfolio.co.uk/library/pages/tx-graphics.html>
 - [Rest7 Online Image Converter](http://imageconverter.rest7.com/)
 
 ## Documentation
 
-None found yet.
+- [PGC specification](http://www.textfiles.com/programming/FORMATS/pgcspec.txt): describes PGF in its introduction
 
 ## Samples
 
@@ -72,7 +72,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+A copy of the Portfolio's screen memory: 64 rows of 30 bytes, one bit per pixel.
 
 What the ArchiveTeam wiki says:
 

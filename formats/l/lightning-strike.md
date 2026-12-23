@@ -58,7 +58,7 @@ This comes from the CIS/COD site and the ArchiveTeam wiki. No files have been op
 
 - [Microsoft Internet Explorer Starter Kit](https://archive.org/details/microsoft-internet-explorer-starter-kit) → WIN95/ENG/EXTRAS/CONTROLS/INFINOP/COD/*.COD
 - [fox.cod](https://entropymine.com/samples/cod/fox.cod), [wolf.cod](https://entropymine.com/samples/cod/wolf.cod)
-- [exodus2000.cod](http://cf.uba.uva.nl/en/collections/rosenthaliana/menasseh/gif/exodus2000.cod)
+- [exodus2000.cod](http://cf.uba.uva.nl/en/collections/rosenthaliana/menasseh/gif/exodus2000.cod) ([archived copy](https://web.archive.org/web/20151028214333/http://cf.uba.uva.nl/en/collections/rosenthaliana/menasseh/gif/exodus2000.cod))
 - 221 confirmed images recovered from the Internet Archive (13 v2.3, 19 v2.4, 147 v2.5, 42 v3.0)
 
 ## Original software

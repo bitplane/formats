@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["dicom"]
 opened_by: "library"
 status: researched
-needs: []
+needs: ["specification"]
 ---
 
 # DICOM

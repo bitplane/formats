@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # Artisan ART
 
-No description yet.
+A picture that XnView lists as Artisan, with the extension `.art`. Which program made it was not found.
 
 ## How to recognise it
 
-Not recorded yet.
+Not found. At least ten other formats use the extension `.art`.
 
 ## Versions and variants
 
@@ -36,13 +36,13 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| XnView | named in its format list, depth unknown |
+| XnView (closed) | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -63,6 +63,7 @@ Not written yet.
 ## Open questions and notes
 
 - PNGCrushCS's Art entry is the Duke Nukem 3D (Build) tile archive, a different format
+- Searched TrID's definitions, PNGCrushCS and the web by name and extension.
 
 ## Sources
 

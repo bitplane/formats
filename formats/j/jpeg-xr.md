@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["jpegXR"]
 opened_by: "library"
 status: researched
-needs: []
+needs: ["specification"]
 ---
 
 # JPEG XR

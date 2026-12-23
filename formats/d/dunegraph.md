@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["duneGraph"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # DuneGraph
@@ -34,29 +34,23 @@ Names other tools give it: `DuneGraph Compressed bitmap`, `DuneGraph Compressed 
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | Signature | Packing | Source |
+|---|---|---|---|
+| `.dg1` | `DGU` and `01` | none | AtariForumWiki |
+| `.dc1` | `DGC` and `00` | none | AtariForumWiki |
+| `.dc1` | `DGC` and `01`, `02` or `03` | runs of 1, 2 or 4 bytes | AtariForumWiki |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: plain .dg1 and packed .dc1 with three packing methods |
+| RECOIL | decodes the picture: `.dg1`, and `.dc1` with all packing methods; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [DuneGraph v0.20](http://no-fragments.atari.org/no_fragments_04/archive/work/gfx/duneg020.zip)
-- [DuneGraph v0.33](http://no-fragments.atari.org/no_fragments_04/archive/work/gfx/duneg033.zip)
-- [DuneGraph v0.33 (alternate)](https://dhs.nu/files.php?t=single&ID=19)
+- [AtariForumWiki: DuneGraph file format](https://temlib.org/AtariForumWiki/index.php/DuneGraph_file_format)
 
 ## Samples
 
@@ -64,7 +58,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [DuneGraph 0.20](http://no-fragments.atari.org/no_fragments_04/archive/work/gfx/duneg020.zip) and [0.33](http://no-fragments.atari.org/no_fragments_04/archive/work/gfx/duneg033.zip), Atari Falcon; also [here](https://dhs.nu/files.php?t=single&ID=19)
 
 ## Related formats
 
@@ -72,7 +66,9 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Big-endian. A 4-byte signature, width (320) and height (200). In `.dc1` files 2 more bytes (`00 FF`) follow. Then 256 Falcon palette entries of 4 bytes and the picture in 8 bitplanes, 64,000 bytes.
+
+Packed files give the length of the packed data in 4 bytes, then pairs of a repeat count less one and a value of 1, 2 or 4 bytes. The bitplanes are stored one after the other instead of mixed.
 
 ## Open questions and notes
 
@@ -83,3 +79,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/DuneGraph>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DuneGraph), CC0
 - [recoil: `recoil.fu` line 14690](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L14690)
+- [AtariForumWiki: DuneGraph](https://temlib.org/AtariForumWiki/index.php/DuneGraph_file_format)

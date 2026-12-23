@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["dpp", "dpx", "dpa", "smf"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Serif"]
 first_released: "1993"
 date_basis: "sourced"
 registry_ids:
@@ -16,14 +16,14 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["specification", "reverse engineering"]
 ---
 
 # DrawPlus
 
 Serif DrawPlus is a vector graphic program. DrawPlus X8 released in 2015 was the last version, replaced with the new [Affinity](../a/affinity-designer.md) software. DrawPlus saves its documents as .DPP (Drawing) , .DPX (Template) or .DPA
-(Animation) files (for Stopframe and Keyframe animation modes). (source: <https://web.archive.org/web/20100401014200/http://www.serif.com/community/pdfs/drawplusx2.pdf)> Drawplus X3 and above can also export into a Serif MetaFile (.SMF) format. (source: <http://support.serif.com/kb/a79/how-to-import-a-drawplus-drawing-into-pageplus.aspx)> (source: <https://web.archive.org/web/20090521035019/http://www.serif.com/community/pdfs/drawplusx3-uk.pdf)>
+(Animation) files (for Stopframe and Keyframe animation modes). (source: <https://web.archive.org/web/20100401014200/http://www.serif.com/community/pdfs/drawplusx2.pdf>) Drawplus X3 and above can also export into a Serif MetaFile (.SMF) format. (source: <http://support.serif.com/kb/a79/how-to-import-a-drawplus-drawing-into-pageplus.aspx>) (source: <https://web.archive.org/web/20090521035019/http://www.serif.com/community/pdfs/drawplusx3-uk.pdf>)
 
 ## How to recognise it
 
@@ -33,9 +33,9 @@ DrawPlus version 2 file headers begin with "{ {Magic|V{DrawPlus Picture V2 DP} }
 
 DrawPlus version 3-X2 files are based on the ["OLE2" document container format](https://fileformats.archiveteam.org/wiki/Microsoft_Compound_File). 
 
-DrawPlus version X3 onward uses newer <SerifXML> file format. (source: <http://support.serif.com/kb/a104/faq-can-i-open-drawplus-file-an-older-version-the-product.aspx)>
+DrawPlus version X3 onward uses newer <SerifXML> file format. (source: <http://support.serif.com/kb/a104/faq-can-i-open-drawplus-file-an-older-version-the-product.aspx>)
 
-Serif skipped DrawPlus X7 and went straight from X6 to X8. (source: <https://web.archive.org/web/20150404023825/http://www.serif.com/_media/img/drawplus/x8/new-features/drawplus-comparison--en.pdf)>
+Serif skipped DrawPlus X7 and went straight from X6 to X8. (source: <https://web.archive.org/web/20150404023825/http://www.serif.com/_media/img/drawplus/x8/new-features/drawplus-comparison--en.pdf>)
 
 | Version | Extension | Year | Container | PRONOM |
 |---|---|---|---|---|
@@ -67,13 +67,7 @@ As PRONOM lists them:
 
 ## What opens it
 
-No open reader for the full picture was found.
-
-| Program | What it does |
-|---|---|
-| Serif DrawPlus (discontinued 2015) | original program: exports PDF, EPS and SVG |
-
-This comes from an independent secondary source. No files have been opened to test it.
+No open reader for the full picture was found. DrawPlus itself (Serif, Windows) reads and writes the format.
 
 ## Documentation
 
@@ -90,17 +84,15 @@ This comes from an independent secondary source. No files have been opened to te
 
 ## Original software
 
-- DrawPlus X8 (2015); Windows 32-bit; full program
-- Where: Serif DrawPlus X8 on archive.org
-- Best starting point available: a program that writes it
+- Serif DrawPlus, Windows; writes the format. On archive.org: [2.0](https://archive.org/details/Serif_DrawPlus_2.0_CD-ROM_Serif_Inc._1994) (1994), [3.0](https://archive.org/details/drawplus-30) (1997), [4.0](https://archive.org/details/drawplus-40) (1998), [X8](https://archive.org/details/esdpk-dpx-8-draw-plus-x-8-en-us) (2015)
 
 ## Related formats
 
-None recorded yet.
+- [Affinity Designer](../a/affinity-designer.md): the program that replaced DrawPlus
 
 ## Technical specification
 
-Not written yet.
+Not documented. Versions 1 and 2 are text-like files, versions 3 to X2 are Microsoft compound files, and X3 and later are ZIP files of XML parts such as `document.xml` and `brushes.xml` (TrID).
 
 ## Open questions and notes
 
@@ -112,3 +104,4 @@ Not written yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DrawPlus), CC0
 - <https://fileinfo.com/extension/dpp>
 - <https://archive.org/details/esdpk-dpx-8-draw-plus-x-8-en-us>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Serif DrawPlus Picture/drawing)

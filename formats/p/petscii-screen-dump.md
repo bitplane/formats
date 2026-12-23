@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["text or character art"]
 extensions: ["seq", "c"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Commodore 8-bit"]
+developers: ["Commodore"]
 first_released: "1977"
 date_basis: "sourced"
 registry_ids:
@@ -16,27 +16,27 @@ registry_ids:
   loc: []
   dexvert: ["petsciiSeq"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["specification"]
 ---
 
 # PETSCII screen dump
 
-No description yet.
+Text pictures made with PETSCII, the character set of Commodore's 8-bit computers. A `.seq` file is the stream of characters and control codes that draws the picture.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature, and dexvert says even the extension is unreliable.
 
 ## Versions and variants
 
-None recorded yet.
+No versions are recorded.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| abydosconvert | separate converter: dexvert does not use it because the format cannot be detected |
+| abydosconvert | converts `.seq` files; can't tell whether a file really is one |
 | dexvert | identifies only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [ANSI Art](../a/ansi-art.md): the same idea with PC characters
 
 ## Technical specification
 
@@ -63,7 +63,7 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- The date is that of the Commodore PET, the first computer with these characters, not of a file format.
 
 ## Sources
 

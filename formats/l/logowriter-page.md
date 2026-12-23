@@ -65,7 +65,6 @@ Not known.
 
 ## Sources
 
-- Date: no source
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Logo Writer page (v2.0))
 - <https://archive.org/details/logowriter_reference_guide>
 - Date: <https://archive.org/details/logowriter_reference_guide>

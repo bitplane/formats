@@ -6,8 +6,8 @@ kinds: ["raster"]
 extensions: ["pgc"]
 mime_types: []
 platforms: ["Atari Portfolio"]
-developers: []
-first_released: "<=1991"
+developers: ["Don Messerli, Software Vineyard"]
+first_released: "1991"
 date_basis: "sourced"
 registry_ids:
   just_solve: "PGC (Portfolio Graphics Compressed)"
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["pgc"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # PGC (Portfolio Graphics Compressed)
@@ -32,18 +32,16 @@ Names other tools give it: `PGC Portfolio Graphics Compressed bitmap`, `deark: p
 
 ## Versions and variants
 
-As PRONOM lists them:
+Only revision 1 is known; the third byte of the file is the revision number.
 
-| Name | Version | PRONOM |
-|---|---|---|
-| Portfolio Graphics Compressed File | not given | [fmt/1734](https://pronom.nationalarchives.gov.uk/fmt/1734) |
+PRONOM: [fmt/1734](https://pronom.nationalarchives.gov.uk/fmt/1734), Portfolio Graphics Compressed File.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture |
-| RECOIL | decodes the picture: packed 240 by 64 |
+| deark | reads; no writing |
+| RECOIL | reads; no writing |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -53,8 +51,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 - <http://www.atari-portfolio.co.uk/library/pages/tx-graphics.html>
 
 ## Documentation
@@ -78,7 +74,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+A three-byte header, then runs. A byte with the top bit set repeats the next byte up to 127 times; a byte without it says how many plain bytes follow. Unpacked, the picture is a 1,920-byte [PGF](../p/pgf-portfolio-graphics.md) screen.
 
 ## Open questions and notes
 
@@ -86,7 +82,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/PGC_(Portfolio_Graphics_Compressed)>
+- Date: [PGC specification](http://www.textfiles.com/programming/FORMATS/pgcspec.txt), revision 1, 4 January 1991
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PGC_(Portfolio_Graphics_Compressed)), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 583
 - [recoil: `recoil.fu` line 5253](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L5253)

@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["art"]
 mime_types: []
 platforms: ["Atari ST/STE"]
-developers: []
+developers: ["Mirrorsoft"]
 first_released: "1986"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["artDirector"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Art Director
@@ -26,13 +26,11 @@ Art Director is a graphics program for the Atari line of computers.
 
 ## How to recognise it
 
-`.art` files are exactly 32512 bytes long
-
-Names other tools give it: `Art Director :artdir:`.
+There is no signature. Files are always 32,512 bytes long. The extension `.art` is shared with many other formats.
 
 ## Versions and variants
 
-None recorded yet.
+One version is known.
 
 ## What opens it
 
@@ -44,17 +42,9 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [Art Director](http://www.atarimania.com/utility-atari-st-art-director_32877.html)
+- [Atari Forum Wiki: Art Director](https://temlib.org/AtariForumWiki/index.php/Art_Director_file_format)
 
 ## Samples
 
@@ -70,7 +60,17 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From the Atari Forum Wiki. Numbers are 2 bytes, big-endian. The format is for the 16-colour low resolution only.
+
+| Offset | Size | Content |
+|---|---|---|
+| 0 | 32,000 | the picture, as screen memory |
+| 32,000 | 32 | 16 colours |
+| 32,032 | 224 | 7 more sets of 16 colours, for animation |
+| 32,256 | 8 | how long to show each set |
+| 32,264 | 248 | unknown |
+
+The picture should be shown with the first set whose time is not zero.
 
 ## Open questions and notes
 
@@ -83,3 +83,5 @@ None recorded yet.
 - [dexvert: `src/format/image/artDirector.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/artDirector.js)
 - [recoil: `recoil.fu` line 12992](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L12992)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 46
+- [Atari Forum Wiki: Art Director](https://temlib.org/AtariForumWiki/index.php/Art_Director_file_format)
+- [Atarimania: Art Director](https://www.atarimania.com/games/atari-st-utilities-art-director-32877): published by Mirrorsoft in 1986

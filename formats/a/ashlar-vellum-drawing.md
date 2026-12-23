@@ -1,14 +1,14 @@
 ---
 id: ashlar-vellum-drawing
 name: "Ashlar-Vellum drawing"
-also_known_as: []
+also_known_as: ["VLM"]
 kinds: ["vector"]
 extensions: ["vlm"]
 mime_types: []
-platforms: ["Mac and Windows"]
-developers: []
-first_released: "~1988"
-date_basis: "unsourced estimate"
+platforms: ["Macintosh", "Windows"]
+developers: ["Ashlar"]
+first_released: "~1989"
+date_basis: "estimate, with a sourced limit of >=1988"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["ashlarVellumDrawing"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # Ashlar-Vellum drawing
 
-No description yet.
+Technical drawings from Vellum, a design program by Ashlar first released in 1989. Its successor is called Graphite.
 
 ## How to recognise it
 
-Not recorded yet.
+The file starts `00 AB CD`, in the 27 files TrID used. The extension is `.vlm`. Ashlar's part files (`.vc6`) start with the same bytes.
 
 ## Versions and variants
 
@@ -42,13 +42,12 @@ None found yet.
 
 ## Samples
 
-- TrID's definition was made from 27 files
+None recorded yet.
 
 ## Original software
 
 - Ashlar-Vellum Graphite; Windows, macOS; full program, sold
 - Where: the program is still made by Ashlar
-- Best starting point available: a program that writes it
 
 ## Related formats
 
@@ -64,6 +63,8 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Wikipedia: Ashlar-Vellum](https://en.wikipedia.org/wiki/Ashlar-Vellum) (the company was founded in 1988 and Vellum came out in 1989)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Ashlar-Vellum Drawing (generic))
 - <https://ashlar.com/>
+- [Wikipedia: Ashlar-Vellum](https://en.wikipedia.org/wiki/Ashlar-Vellum)
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `Ashlar-Vellum Drawing (generic)`, `Ashlar-Vellum Part`

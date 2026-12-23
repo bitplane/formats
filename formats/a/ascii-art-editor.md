@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["asciiArtEditor"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # Ascii-Art Editor
@@ -26,7 +26,7 @@ Ascii-Art Editor is a graphics program for the Atari line of home computers.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The file is text in the Atari's own character set, and its last byte is `9B`, the Atari's line end.
 
 ## Versions and variants
 
@@ -40,17 +40,10 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [Ascii-Art Editor v1.0](https://atarionline.pl/v01/index.php?ct=utils&sub=2.%20Grafika&tg=Ascii-Art%20Editor)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeAsciiArtEditor`
+- [Ascii-Art Editor at atarionline.pl](https://atarionline.pl/v01/index.php?ct=utils&sub=2.%20Grafika&tg=Ascii-Art%20Editor)
 
 ## Samples
 
@@ -62,11 +55,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [ASCII Art](../a/ascii-art.md): the same idea in ordinary text files
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. Each byte is a character, and `9B` ends a line. RECOIL accepts up to 24 lines of up to 64 characters and draws them with the computer's built-in font.
 
 ## Open questions and notes
 
@@ -77,3 +70,4 @@ None recorded yet.
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Ascii-Art_Editor), CC0
 - [recoil: `recoil.fu` line 18719](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L18719)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeAsciiArtEditor`

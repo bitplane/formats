@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["du1", "du2", "duo"]
 mime_types: []
 platforms: ["Atari ST/STE"]
-developers: []
+developers: ["Anders Eriksson"]
 first_released: "?1990"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["duStar"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # DUO
 
-"DUO" is a set of similar graphics formats for the Atari computers with unknown origin. The original name, if anything, is unknown.
+DUO is a set of picture formats for Atari ST computers by Anders Eriksson. Each file holds two pictures larger than the normal screen, which are shown in turn so that their colours mix.
 
 ## How to recognise it
 
@@ -60,29 +60,23 @@ alternating images into one.
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | Picture | Source |
+|---|---|---|
+| `.du1`, `.duo` | 416 by 273, 16 colours, 113,600 bytes | AtariForumWiki |
+| `.du2` | 832 by 273, 4 colours, 113,600 or 113,576 bytes | AtariForumWiki |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
+| RECOIL | decodes the picture: both kinds, blended; read only |
 | abydosconvert | decodes the picture |
-| RECOIL | decodes the picture: two blended frames, low and medium screens |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [abydos](http://snisurset.net/code/abydos/)
-
 ## Documentation
 
-### More links
-
-- <https://web.archive.org/web/20191221202304/http://www.atari-wiki.com/index.php/DUO_file_format>
+- [AtariForumWiki: DUO file format](https://temlib.org/AtariForumWiki/index.php/DUO_file_format)
 
 ## Samples
 
@@ -98,7 +92,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+See the layout at the top of this page. No compression.
 
 ## Open questions and notes
 
@@ -110,3 +104,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DUO), CC0
 - [dexvert: `src/format/image/duStar.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/duStar.js)
 - [recoil: `recoil.fu` line 13765](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L13765)
+- [AtariForumWiki: DUO](https://temlib.org/AtariForumWiki/index.php/DUO_file_format)

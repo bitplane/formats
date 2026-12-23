@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["texture"]
 extensions: ["raw"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: []
 first_released: "2002"
 date_basis: "sourced"
@@ -16,33 +16,33 @@ registry_ids:
   loc: []
   dexvert: ["dungeonSiegeRawImage"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["specification"]
 ---
 
 # Dungeon Siege raw
 
-No description yet.
+The texture format of the PC game Dungeon Siege. A file holds one picture of 32 bits per pixel, usually inside the game's `.dsres` archives.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.raw`. Files begin with `ipaR8888`.
 
 ## Versions and variants
 
-None recorded yet.
+No other kinds were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| gameextractor | decodes the picture: its source reads RGBA pixels, bottom row first |
+| Game Extractor | decodes the picture: reads the first picture only; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/Dungeon_Siege>
+None found yet.
 
 ## Samples
 
@@ -50,7 +50,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- Dungeon Siege (2002), Windows game
 
 ## Related formats
 
@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From Game Extractor: little-endian. `ipaR8888`, 4 bytes that are skipped, width and height in 2 bytes each, then pixels of four bytes (red, green, blue, alpha), bottom row first.
 
 ## Open questions and notes
 
@@ -67,4 +67,4 @@ None recorded yet.
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Dungeon_Siege>
-- `sources/p3/ge/DSRES_DSIGTANK_RAW.java` (survey file; public link needed) (github.com/wattostudios/GameExtractor)
+- [Game Extractor](https://github.com/wattostudios/GameExtractor), `Viewer_DSRES_DSIGTANK_RAW`

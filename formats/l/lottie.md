@@ -35,7 +35,7 @@ Names other tools give it: `LottieFiles animation`, `Lottie animation`.
 | Version | Date | What changed | Source |
 |---|---|---|---|
 | Bodymovin | 2015 | First version, without a specification | [Wikipedia](https://en.wikipedia.org/wiki/Lottie_(file_format)) |
-| dotLottie | 2020 | Several animations and their pictures in one file | [Wikipedia](https://en.wikipedia.org/wiki/Lottie_(file_format)) |
+| [dotLottie](../d/dotlottie.md) | 2020 | Several animations and their pictures in one file | [Wikipedia](https://en.wikipedia.org/wiki/Lottie_(file_format)) |
 | 1.0 | September 2024 | First written specification, for the features most players share | [Changelog](https://lottie.github.io/changelog/) |
 | 1.0.1 | April 2025 | Adds a shape modifier; clearer wording | [Changelog](https://lottie.github.io/changelog/) |
 
@@ -54,7 +54,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Lottie Animation Community](https://lottie.github.io/), with the [specification](https://lottie.github.io/lottie-spec/)
-- [Wikipedia: Lottie](https://en.wikipedia.org/wiki/Lottie_(file_format))
+- [Wikipedia: Lottie](https://en.wikipedia.org/wiki/Lottie_(file_format) (dead link, no archived copy found))
 
 ## Samples
 
@@ -66,7 +66,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [dotLottie](../d/dotlottie.md): a package holding Lottie animations and their pictures
 
 ## Technical specification
 

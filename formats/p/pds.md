@@ -81,7 +81,7 @@ Not all of these have been checked against the table above.
 
 - <http://pds-imaging.jpl.nasa.gov/data/messenger/MSGRMDS_1001/DATA/>
 - <http://atmos.nmsu.edu/PDS/review/Jupiter/AMTN/JUPITER/RAW/>
-- <http://pdsimage.wr.usgs.gov/Missions/Voyager/vg_0001/miranda/>
+- <http://pdsimage.wr.usgs.gov/Missions/Voyager/vg_0001/miranda/> (dead link, no archived copy found)
 - <http://cd.textfiles.com/nasavop/> ...
 - [dexvert samples: pds](https://sembiance.com/fileFormatSamples/image/pds/)
 - [dexvert samples: pds3](https://sembiance.com/fileFormatSamples/image/pds3/)

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["dali"]
 opened_by: "open tool"
 status: researched
-needs: ["date"]
+needs: ["date", "specification"]
 ---
 
 # Dali
