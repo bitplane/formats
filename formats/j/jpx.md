@@ -1,14 +1,14 @@
 ---
 id: jpx
 name: "JPX"
-also_known_as: []
+also_known_as: ["JPEG 2000 Part 2"]
 kinds: ["raster"]
 extensions: ["jpf", "jpx"]
 mime_types: ["image/jpx"]
 platforms: []
-developers: []
-first_released: "~2001"
-date_basis: "unsourced estimate"
+developers: ["Joint Photographic Experts Group"]
+first_released: "2002"
+date_basis: "sourced; date of the ITU edition"
 registry_ids:
   just_solve: "JPX"
   pronom: ["fmt/151"]
@@ -16,8 +16,8 @@ registry_ids:
   loc: ["fdd000154"]
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: []
 ---
 
 # JPX
@@ -43,18 +43,19 @@ Note that some Adobe applications (most notably [Adobe Photoshop](https://filefo
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| ITU-T T.801, ISO/IEC 15444-2 | August 2002 (ITU), 2004 (ISO) | First edition. JPX is Annex M, its metadata Annex N | [ITU](https://www.itu.int/rec/T-REC-T.801/en), [Library of Congress](https://www.loc.gov/preservation/digital/formats/fdd/fdd000154.shtml) |
+| Amendments | 2005–2013 | Several amendments and corrections | [ITU](https://www.itu.int/rec/T-REC-T.801/en) |
+| T.801, later editions | June 2021, August 2023 | 2023 is in force | [ITU](https://www.itu.int/rec/T-REC-T.801/en) |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| JPX (JPEG 2000 part 2) | not given | [fmt/151](https://pronom.nationalarchives.gov.uk/fmt/151) |
+"Baseline JPX" is a simpler subset defined in the same standard. PRONOM lists JPX as [fmt/151](https://pronom.nationalarchives.gov.uk/fmt/151).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow | reads |
-| ImageMagick | reads and writes, with conditions |
+| Pillow, ImageMagick | through OpenJPEG: only files that keep to the plain JP2 layout; the extra JPX features are ignored |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -65,6 +66,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [JPEG 2000 Committee Drafts](http://old.jpeg.org/jpeg2000/CDs15444.html) → [fcd15444-2.pdf](http://old.jpeg.org/public/fcd15444-2.pdf)
 - [ISO/IEC 15444-2](http://www.iso.org/iso/home/store/catalogue_tc/catalogue_detail.htm?csnumber=33160) (not free to download)
 - [ITU-T Rec. T.801](http://www.itu.int/rec/T-REC-T.801/en) (not free to download)
+- [Library of Congress: JPX](https://www.loc.gov/preservation/digital/formats/fdd/fdd000154.shtml)
 
 ### More links
 
@@ -80,7 +82,9 @@ None recorded yet.
 
 ## Related formats
 
-- [GMLJP2](../g/gmljp2.md) is a metadata standard that allows one to include geospatial metadata in georeferenced JPX images.
+- [JP2](../j/jp2.md): the simpler format it extends
+- [JPM](../j/jpm.md): the sister format for layered pages
+- [GMLJP2](../g/gmljp2.md): adds map information to JPX or JP2 files
 
 ## Technical specification
 
@@ -94,11 +98,11 @@ There must be a story behind why the JPX filename extension is .jpf instead of .
 
 ## Open questions and notes
 
-- only files that keep to the plain JP2 layout
-- the extra JPX features are ignored
+- The old jpeg.org copies of Annexes M and N were not checked one by one; the matching JP2 file is gone (404).
 
 ## Sources
 
-- Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/JPX), CC0
 - [pillow: `src/PIL/Jpeg2KImagePlugin.py`](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/Jpeg2KImagePlugin.py)
+- Date: [ITU-T T.801 edition list](https://www.itu.int/rec/T-REC-T.801/en)
+- <https://www.loc.gov/preservation/digital/formats/fdd/fdd000154.shtml>

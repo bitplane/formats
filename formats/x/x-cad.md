@@ -45,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/main/SUPPORTED.md>
+- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
 - Notes: "X-CAD Database format", 1,891 lines, versions 1.3 and 1.4
 
 ## Samples

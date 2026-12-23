@@ -1,12 +1,12 @@
 ---
 id: jpeg-ls
 name: "JPEG-LS"
-also_known_as: []
+also_known_as: ["ISO/IEC 14495", "ITU-T T.87"]
 kinds: ["raster"]
 extensions: ["jls"]
 mime_types: ["image/jls"]
 platforms: []
-developers: ["Joint Photographic Experts Group"]
+developers: ["Joint Photographic Experts Group", "HP Labs"]
 first_released: "1998"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: ["fdd000151"]
   dexvert: ["jpegLS"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # JPEG-LS
@@ -34,11 +34,12 @@ Names other tools give it: `JPEG-LS bitmap`, `piped jpegls sequence (jpegls_pipe
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Part 1, baseline | June 1998 (ITU-T T.87), 1999 (ISO/IEC 14495-1) | The format most programs mean | [ITU](https://www.itu.int/rec/T-REC-T.87/en), [jpeg.org](https://jpeg.org/jpegls/workplan.html) |
+| Part 2, extensions | 2002 (ITU-T T.870), 2003 (ISO/IEC 14495-2, second edition) | Extra coding options. CharLS does not support it | [jpeg.org](https://jpeg.org/jpegls/workplan.html), [CharLS](https://github.com/team-charls/charls) |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| JPEG-LS | not given | [fmt/150](https://pronom.nationalarchives.gov.uk/fmt/150) |
+PRONOM lists it once, as [fmt/150](https://pronom.nationalarchives.gov.uk/fmt/150).
 
 ## What opens it
 
@@ -48,21 +49,11 @@ As PRONOM lists them:
 | ffmpeg | decodes the picture |
 | wuimg | decodes the picture |
 | XnView | needs a closed or Windows-only part |
+| [CharLS](https://github.com/team-charls/charls) (C++) | reads and writes all common features of part 1, lossless and near-lossless. Leaves out subsampled scans, point transform, writing restart markers, and part 2 |
+| [Thomas Richter's libjpeg](https://github.com/thorfdbg/libjpeg) | listed by the ArchiveTeam wiki as JPEG-LS software |
+| Konvertor | named by the ArchiveTeam wiki; not checked |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [CharLS](http://charls.codeplex.com/): A C++ JPEG-LS library. Includes sample files.
-- [Thomas Richter's libjpeg](https://github.com/thorfdbg/libjpeg)
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [UBC JPEG-LS Codec](http://www.stat.columbia.edu/~jakulin/jpeg-ls/mirror.htm)
-- [JPEG-LS Software](http://www.dclunie.com/jpegls.html) (David A. Clunie)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [HP JPEG-LS Reference Encoder v1.00](http://info.elf.stuba.sk/packages/pub/pc/pack/jlsref.zip) (Windows binaries)
-- [wuimg](https://codeberg.org/kaleido/wuimg)
 
 ## Documentation
 
@@ -85,6 +76,9 @@ None recorded yet.
 
 JPEG-LS compression can be used in some other file formats, such as [JPX](../j/jpx.md), [JPM](../j/jpm.md), [SPIFF](../s/spiff.md), and [DICOM](../d/dicom.md).
 
+- [Lossless JPEG](../l/lossless-jpeg.md): a different, older lossless mode of JPEG
+- [JPEG](../j/jpeg.md): same marker structure, different compression
+
 ## Technical specification
 
 Not written yet.
@@ -99,7 +93,8 @@ The terms "JPEG-LS" and "Lossless JPEG" do not have the same meaning(s). See [Lo
 
 ## Open questions and notes
 
-None recorded yet.
+- The old CharLS address on CodePlex is dead; the project is on GitHub.
+- The standard was not opened in this pass, so the coding itself is not described here.
 
 ## Sources
 
@@ -108,3 +103,5 @@ None recorded yet.
 - ffmpeg decoder/demuxer list
 - [dexvert: `src/format/image/jpegLS.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/jpegLS.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 227
+- [CharLS README](https://raw.githubusercontent.com/team-charls/charls/main/README.md)
+- [jpeg.org: JPEG LS parts](https://jpeg.org/jpegls/workplan.html)

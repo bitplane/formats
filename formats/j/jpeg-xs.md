@@ -1,12 +1,12 @@
 ---
 id: jpeg-xs
 name: "JPEG XS"
-also_known_as: []
+also_known_as: ["ISO/IEC 21122"]
 kinds: ["raster"]
-extensions: []
+extensions: ["jxs"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Joint Photographic Experts Group"]
 first_released: "2019"
 date_basis: "sourced"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # JPEG XS
 
-JPEG XS is a compressed image and video format, and related standards. It is published as ISO/IEC 21122. As of 2019-08, all the critical parts of the standard had been published.
+JPEG XS is a light compression method for pictures and video, made for sending high-quality live video with almost no delay. It is published by the JPEG committee as ISO/IEC 21122.
 
 ## How to recognise it
 
@@ -33,7 +33,13 @@ JPEG XS is a compressed image and video format, and related standards. It is pub
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| First edition | 2019 | | [jpeg.org](https://jpeg.org/jpegxs/workplan.html) |
+| Second edition | 2022 | Adds a profile for exact, lossless coding | [jpeg.org](https://jpeg.org/jpegxs/workplan.html), [Wikipedia](https://en.wikipedia.org/wiki/JPEG_XS) |
+| Third edition | 2024 | Current. An amendment to part 1 followed in 2026 | [jpeg.org](https://jpeg.org/jpegxs/workplan.html) |
+
+Part 1 is the coding, part 2 the profiles, and part 3 the file and transport formats.
 
 ## What opens it
 
@@ -52,6 +58,7 @@ This comes from the tool's own source, documentation or format list. No files ha
   - [ISO/IEC 21122-3:2019](https://www.iso.org/standard/74537.html) - Part 3: Transport and container formats
   - [ISO/IEC 21122-4](https://www.iso.org/standard/74538.html) - Part 4: Conformance testing
   - [ISO/IEC 21122-5](https://www.iso.org/standard/74539.html) - Part 5: Reference software
+- [Parts and editions](https://jpeg.org/jpegxs/workplan.html)
 
 ### More links
 
@@ -68,7 +75,8 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [JPEG XL](../j/jpeg-xl.md): a separate standard with a similar name and the same style of container
+- [HEIF](../h/heif.md): can hold JPEG XS, according to the ArchiveTeam wiki
 
 ## Technical specification
 
@@ -82,7 +90,7 @@ From the standard's table of contents, we surmise that there is a still image fi
 
 ## Open questions and notes
 
-None recorded yet.
+- The standard is a paid document and was not opened. The `.jxs` still-picture file is known only from its table of contents, through the ArchiveTeam wiki.
 
 ## Sources
 
@@ -90,3 +98,5 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/JPEG_XS), CC0
 - <https://github.com/OpenVisualCloud/SVT-JPEG-XS>
 - <https://ffmpeg.org/general.html>
+- <https://jpeg.org/jpegxs/workplan.html>
+- <https://en.wikipedia.org/wiki/JPEG_XS>

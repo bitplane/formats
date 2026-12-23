@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["jpegt", "jpet", "jpgt"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Mihai Popa"]
 first_released: "2024"
 date_basis: "sourced"
 registry_ids:
@@ -16,57 +16,40 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # JPEGT
 
-JPEGT and JPEGT+ (JPEG Transparent or JPEG with Transparency) are image formats created by [myself](https://fileformats.archiveteam.org/wiki/User:MihaiPopa7). It's the successor of [Hemera Photo-Object](../h/hemera-photo-object.md).
-
-It's just JPEG with transparency, a feature that didn't come out until earlier with [JNG](../j/jng.md) and [Hemera Photo-Object](../h/hemera-photo-object.md).
-
-Likewise, it's being used for clip art, logos, photos, you name it.
+JPEGT and JPEGT+ store a [JPEG](../j/jpeg.md) picture together with a transparency mask. The ArchiveTeam wiki page was written by the format's author, a wiki user named MihaiPopa7. It is meant as a successor to [Hemera Photo-Object](../h/hemera-photo-object.md).
 
 ## How to recognise it
 
-#### JPEGT
+The file starts with `JPGT%%`, followed by six bytes:
 
-The file starts with `JPGT%%` and then `0x31 0x41 0x59 0x26 0x53 0x58` which it's the first 12 [BCD](https://fileformats.archiveteam.org/wiki/BCD) encoded digits of pi.
-
-Then the JPEG picture comes in, and the PNG mask comes in. A variation of this is mostly the same, but the PNG mask is deflated with Pako, in this case it starts with `CMPR`.
-
-That variation is not longer used, and the current version is using the correct formats.
-
-The idea was also used by [Hemera Photo-Object](../h/hemera-photo-object.md), but the signature is not the same, but how it works it's the same.
-
-#### JPEGT+
-
-The file starts with `JPGT%%` and then `0x58 0x53 0x26 0x59 0x41 0x31` which it's the first 12 [BCD](https://fileformats.archiveteam.org/wiki/BCD) encoded digits of pi, but each byte is in reversed order.
-
-Then the JPEG picture comes in, and the JPEG mask comes in.
+- JPEGT: `31 41 59 26 53 58`, the first twelve digits of pi
+- JPEGT+: `58 53 26 59 41 31`, the same bytes in reverse
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| JPEGT, early | 2024 | Mask is a PNG packed again with deflate, marked `CMPR`. No longer used | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/JPEGT) |
+| JPEGT | 2024 | Mask is a plain PNG | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/JPEGT) |
+| JPEGT+ | 2026 | Mask is a JPEG, for smaller files | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/JPEGT) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| JPEGT web viewer | decodes the picture |
+| [JPEGT converter](https://mpopa2048-source.github.io/jpegt-encoder/) (web page, the author's) | turns PNG into JPEGT or JPEGT+, shows files, and turns them back into PNG |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-It supports PNG files for encoding and JPEGT/JPEGT+ files for viewing and decoding back to PNG.
-
 ## Documentation
 
-None found yet.
+The only description is the author's [ArchiveTeam wiki page](https://fileformats.archiveteam.org/wiki/JPEGT). The converter's page source can be read too.
 
 ## Samples
 
@@ -74,23 +57,16 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [JPEGT converter](https://mpopa2048-source.github.io/jpegt-encoder/): writes both kinds
 
 ## Related formats
 
-None recorded yet.
+- [Hemera Photo-Object](../h/hemera-photo-object.md): the same idea, a JPEG with a mask
+- [JNG](../j/jng.md): another JPEG with transparency
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### JPEGT+
-
-A new version called JPEGT+ uses JPEG for the mask, which reduces file sizes with somewhat minimal loss in mask quality.
-
-JPEGT+ uses the same extensions as JPEGT, but the signature is a little different.
+After the 12-byte signature come the JPEG picture and then the mask, a PNG or a JPEG. How the lengths are stored is not said.
 
 ## Open questions and notes
 

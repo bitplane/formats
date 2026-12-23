@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["bmb"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Kaboom Studios"]
 first_released: "?1999"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["kaboomStudiosBitmapBlock"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # Kaboom Studios bitmap block
 
-No description yet.
+A set of named textures from games by Kaboom Studios. The one game named by a source is [Private Dancer](https://www.mobygames.com/game/174922/private-dancer/).
 
 ## How to recognise it
 
-Names other tools give it: `Kaboom Studios Bitmap Block`.
+The letters `IDX2` at offset 4, after a 32-bit count of pictures whose top three bytes are zero. The blocks `INFO` and `IMAG` follow later in the file. TrID calls it `Kaboom Studios Bitmap Block`.
 
 ## Versions and variants
 
-None recorded yet.
+Only one layout is known. Pictures may be 8-bit with a palette or have more bits per pixel, with or without smaller copies (mipmaps).
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/main/SUPPORTED.md>
+No published description was found. The layout below comes from wuimg's source.
 
 ## Samples
 
@@ -54,17 +54,26 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- Kaboom Studios Model Block (`.mbk`, starts with `MD03`): the same maker's 3D model file, not an image
 
 ## Technical specification
 
-Not written yet.
+Little-endian. The file is a count of pictures (32 bits), then blocks with a four-letter name and a length.
+
+- `IDX2`: for each picture, a 16-bit number and its name, ending in a zero byte. `FFFF` closes the list.
+- Then for each picture:
+  - `INFO` (32 bytes): texture width and height, the same as powers of two, picture width and height, and bits per pixel at offset 20.
+  - `MIPM` (16 bytes, optional): the last number is how many smaller copies there are.
+  - `IMAG`: the raw pixels in blue, green, red order, followed by the smaller copies.
+  - `CLUT`: for 8-bit pictures, up to 256 colours of 4 bytes.
+  - `END `.
 
 ## Open questions and notes
 
-None recorded yet.
+- Several `INFO` and `MIPM` fields are unknown.
+- When the format was first used isn't known.
 
 ## Sources
 
-- Date: no source
 - [wuimg: `src/lib/kaboom.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/kaboom.c)
+- [TrID definitions](https://mark0.net/soft-trid-deflist.html) (`bmb-kaboom`)

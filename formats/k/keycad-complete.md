@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["kcf"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "~1993"
-date_basis: "estimate, with a sourced limit of <=1994"
+platforms: ["Windows"]
+developers: ["SoftKey"]
+first_released: "1994"
+date_basis: "sourced; version 1.0 for Windows"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,21 +16,25 @@ registry_ids:
   loc: []
   dexvert: ["keyCADCompleteDrawing"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "reverse engineering"]
+status: researched
+needs: ["specification", "reverse engineering"]
 ---
 
 # KeyCAD Complete
 
-No description yet.
+The drawing file of KeyCAD Complete for Windows, a computer-aided design program sold by SoftKey in 1994.
 
 ## How to recognise it
 
-Names other tools give it: `KeyCAD Complete drawing`.
+Files begin with `0F` and the text `KeyCad Drawing`, then `1A`. The first byte is the length of the text.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| KeyCAD Complete 1.0 | 1994 | The only version found | [archive.org](https://archive.org/details/key-cad-complete-1) |
+
+Other KeyCAD programs use other formats: KeyCAD 1 (`.key`) and KeyCAD Deluxe for Windows 3 (`.kcw`, an OLE file), according to [TrID](https://mark0.net/soft-trid-deflist.html).
 
 ## What opens it
 
@@ -44,7 +48,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/main/SUPPORTED.md>
+None found.
 
 ## Samples
 
@@ -53,13 +57,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-- KeyCAD Complete for Windows 1.0 (1994); Windows 16-bit; full program
-- Where: KeyCAD Complete for Windows on archive.org
-- Best starting point available: a program that writes it
+- [KeyCAD Complete for Windows 1.0](https://archive.org/details/key-cad-complete-1), SoftKey, 1994, one floppy disk. It writes the format.
 
 ## Related formats
 
-None recorded yet.
+- [KeyCAD](https://fileformats.archiveteam.org/wiki/KeyCAD): the wiki's page on the wider family
 
 ## Technical specification
 
@@ -67,10 +69,11 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- No open reader was found.
 
 ## Sources
 
 - Date: <https://archive.org/details/key-cad-complete-1>
 - [dexvert: `src/format/image/keyCADCompleteDrawing.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/keyCADCompleteDrawing.js)
 - <https://archive.org/details/key-cad-complete-1>
+- [TrID definitions](https://mark0.net/soft-trid-deflist.html) (`kcf-kc`)

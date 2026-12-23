@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["jxl"]
 mime_types: ["image/jxl"]
 platforms: []
-developers: ["Cloudinary, Joint Photographic Experts Group"]
+developers: ["Joint Photographic Experts Group", "Cloudinary"]
 first_released: "2021"
 date_basis: "sourced"
 registry_ids:
@@ -16,15 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["jpegXL"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # JPEG XL
 
-JPEG XL is a compressed image format and/or file format that is yet another attempt to be the next [JPEG](../j/jpeg.md). It was first announced around 2017-08. It is expected to be published as ISO/IEC 18181.
-
-JPEG XL is based in part on the [FUIF](../f/fuif.md) and [PIK](../p/pik.md) formats.<https://github.com/cloudinary/fuif/blob/3ed48249a9cbe68740aa4ea58098ab0cd4b87eaa/README.md> The standard also supports recompression of JPEG files with bit-exact reconstruction.
+JPEG XL is a compressed picture format from the JPEG committee, meant to replace [JPEG](../j/jpeg.md). It handles lossy and lossless pictures, high dynamic range, transparency, layers and animation. It can also repack an existing JPEG into a smaller file and give back exactly the same JPEG later. The project was announced in 2017 and grew out of the [FUIF](../f/fuif.md) and [PIK](../p/pik.md) formats.
 
 ## How to recognise it
 
@@ -38,12 +36,15 @@ Names other tools give it: `JPEG XL codestream`, `JPEG XL bitmap`, `JPEG XL cont
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Part 1, codestream, 1st edition | 2022 | An amendment the same year added profiles and levels; since withdrawn | [jpeg.org](https://jpeg.org/jpegxl/workplan.html) |
+| Part 1, 2nd edition | 2024 | Current | [jpeg.org](https://jpeg.org/jpegxl/workplan.html) |
+| Part 2, file format, 1st edition | 2021 | Later editions in 2024 and 2026; a fourth is in draft | [jpeg.org](https://jpeg.org/jpegxl/workplan.html) |
+| Part 3, conformance | 2022, 2025 | | [jpeg.org](https://jpeg.org/jpegxl/workplan.html) |
+| Part 4, reference software | 2022 | libjxl | [jpeg.org](https://jpeg.org/jpegxl/workplan.html) |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| JPEG XL Codestream | not given | [fmt/1484](https://pronom.nationalarchives.gov.uk/fmt/1484) |
-| JPEG XL | not given | [fmt/1485](https://pronom.nationalarchives.gov.uk/fmt/1485) |
+Files come in two forms: a bare codestream ([fmt/1484](https://pronom.nationalarchives.gov.uk/fmt/1484)) and a container ([fmt/1485](https://pronom.nationalarchives.gov.uk/fmt/1485)).
 
 ## What opens it
 
@@ -57,24 +58,16 @@ As PRONOM lists them:
 | OIIO | decodes the picture |
 | wuimg | decodes the picture |
 | abydosconvert | decodes the picture |
-| iconvert | separate converter |
-| GIMP | separate converter |
+| [libjxl](https://github.com/libjxl/libjxl) (C++) | the reference library: reads and writes everything. Version 0.13.0, November 2026 |
+| [jxl2png](https://github.com/Xelitan/jxl2png) | command-line converter to PNG, BMP, JPG and PNM |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Open-source reference software](https://gitlab.com/wg1/jpeg-xl)
-- [Online converter to JXL](https://jpegxl-converter.com/)
-- [GIMP Support](https://www.reddit.com/r/jpegxl/comments/qcd0ao/gimp_3_to_support_jpeg_xl/)
-- [jxl2png](https://github.com/Xelitan/jxl2png) - Simple command line converter to PNG/BMP/JPG/PNM
 
 ## Documentation
 
 - [Committee Draft of JPEG XL](https://arxiv.org/abs/1908.03565) (2019-08)
 - [ISO/IEC 18181](https://www.iso.org/standard/77977.html)
+- [libjxl format overview](https://github.com/libjxl/libjxl/blob/main/doc/format_overview.md): a readable description of the container and codestream
 
 ### More links
 
@@ -99,18 +92,18 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [JPEG](../j/jpeg.md): can be repacked without loss
+- [FUIF](../f/fuif.md) and [PIK](../p/pik.md): the two formats it was built from
 
 ## Technical specification
 
-Not written yet.
+From the [libjxl format overview](https://github.com/libjxl/libjxl/blob/main/doc/format_overview.md):
 
-What the ArchiveTeam wiki says:
-
-### Libraries
-
-- [libjxl](https://github.com/libjxl/libjxl) - official libjxl implementation in C++
-- [JPEG XL Library for Delphi/Lazarus/FreePascal](https://github.com/Xelitan/JPEG-XL-reader-for-Delphi-Free-Pascal-Lazarus) - simple open source library
+- A bare codestream starts `FF 0A` and holds the picture only. The container is made of boxes, like MP4: a `jxlc` box holds the codestream, and others can hold Exif and similar data.
+- Everything needed to show the picture properly, including colour space and rotation, is in the codestream. Any rotation in the Exif data must be ignored.
+- Pixels are stored either in a stated colour space (needed for lossless) or in XYB, a colour space the decoder converts from.
+- The colour space is given by number or by a compressed ICC profile.
+- A codestream has one or more frames. Frames with a duration make an animation; frames without one are layers.
 
 ## Open questions and notes
 
@@ -124,3 +117,5 @@ None recorded yet.
 - [gdal: `doc/source/drivers`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers) ffmpeg decoder/demuxer list
 - [oiio](https://github.com/AcademySoftwareFoundation/OpenImageIO)
 - [dexvert: `src/format/image/jpegXL.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/jpegXL.js)
+- [jpeg.org: parts and editions](https://jpeg.org/jpegxl/workplan.html)
+- [libjxl changelog](https://raw.githubusercontent.com/libjxl/libjxl/main/CHANGELOG.md)

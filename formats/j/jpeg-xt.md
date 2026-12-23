@@ -1,14 +1,14 @@
 ---
 id: jpeg-xt
 name: "JPEG XT"
-also_known_as: []
+also_known_as: ["ISO/IEC 18477"]
 kinds: ["raster"]
-extensions: []
+extensions: ["jpg", "jpeg"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "2016"
-date_basis: "sourced"
+developers: ["Joint Photographic Experts Group"]
+first_released: "2015"
+date_basis: "sourced; year of parts 1 and 3"
 registry_ids:
   just_solve: "JPEG XT"
   pronom: []
@@ -16,17 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["versions", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # JPEG XT
 
-JPEG XT is a backward-compatible extension of the [JPEG](../j/jpeg.md) graphics format. It offers higher bit depths, high dynamic range, lossless and near-lossless compression, and transparency.
-
-JPEG XT is similar in concept to [JPEG-HDR](../j/jpeg-hdr.md). Its precise relationship to JPEG-HDR is not clear; the formats do not appear to be compatible.
-
-All the critical parts of the standard were published as of 2016-10-15. The final part of the original standard was published in 2018-03.
+JPEG XT is a backward-compatible extension of [JPEG](../j/jpeg.md). It adds higher bit depths, high dynamic range, lossless and near-lossless compression, and transparency. An ordinary JPEG viewer still shows a normal picture.
 
 ## How to recognise it
 
@@ -36,7 +32,17 @@ This does not distinguish JPEG XT from [JUMBF](https://fileformats.archiveteam.o
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Part 1: Core coding | 2015; third edition 2024 | | [jpeg.org](https://jpeg.org/jpegxt/workplan.html) |
+| Part 2: High dynamic range | 2016 | Based on Dolby's [JPEG-HDR](../j/jpeg-hdr.md) | [jpeg.org](https://jpeg.org/jpegxt/workplan.html), [Wikipedia](https://en.wikipedia.org/wiki/JPEG_XT) |
+| Part 3: Box file format | 2015; second edition 2023 | | [jpeg.org](https://jpeg.org/jpegxt/workplan.html) |
+| Part 6: Integer coding | 2016 | | [jpeg.org](https://jpeg.org/jpegxt/workplan.html) |
+| Part 7: Floating-point coding | 2016; second edition 2017 | | [jpeg.org](https://jpeg.org/jpegxt/workplan.html) |
+| Part 8: Lossless coding | 2016; second edition 2020 | | [jpeg.org](https://jpeg.org/jpegxt/workplan.html) |
+| Part 9: Transparency | 2016 | | [jpeg.org](https://jpeg.org/jpegxt/workplan.html) |
+
+Parts 4 and 5 are test material and reference software.
 
 ## What opens it
 
@@ -45,15 +51,9 @@ None recorded yet.
 | Pillow | only as a JPEG file; extra data may be ignored |
 | ImageMagick | only as a JPEG file; extra data may be ignored |
 | image-rs | only as a JPEG file; extra data may be ignored |
+| [Thomas Richter's libjpeg](https://github.com/thorfdbg/libjpeg) (C++) | reads and writes ordinary JPEG with the high dynamic range extensions of JPEG XT |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Software for JPEG XT](http://www.jpeg.org/jpegxt/software.html)
-- [Thomas Richter's libjpeg](https://github.com/thorfdbg/libjpeg)
 
 ## Documentation
 
@@ -83,25 +83,21 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [JPEG-HDR](../j/jpeg-hdr.md): what part 2 was based on, but not the same file layout
+- [JPEG](../j/jpeg.md): the base picture
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Format details
-
-Like [JPEG-HDR](../j/jpeg-hdr.md), it uses APP11 segments. Unlike JPEG-HDR, the data in those segments uses [boxes/atoms format](https://fileformats.archiveteam.org/wiki/boxes/atoms_format), with the brand "`jpxt`".
+The base picture is a normal JPEG. The extra layers and their instructions are kept in boxes, spread over `APP11` segments of up to 64 KB each, with the brand `jpxt`. The box structure is the one used by JPEG 2000 and MP4. Part 2 uses text settings instead of binary ones. (Sources: [Wikipedia](https://en.wikipedia.org/wiki/JPEG_XT), ArchiveTeam wiki.)
 
 ## Open questions and notes
 
-- only the ordinary low-range picture
-- the extension layers are ignored
+- The standard is a paid document and was not opened.
+- Pillow, ImageMagick and image-rs show only the base picture.
 
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/JPEG_XT>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/JPEG_XT), CC0
-- ::
+- <https://jpeg.org/jpegxt/workplan.html>
+- [libjpeg README](https://raw.githubusercontent.com/thorfdbg/libjpeg/master/README.md)

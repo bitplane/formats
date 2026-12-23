@@ -822,7 +822,6 @@
 | 1993 | [JBIG](formats/j/jbig.md) | jbg jbig bie | raster | library |
 | 1993 | [Jet Graphics Planner](formats/j/jet-graphics-planner.md) | jgp | vector | open tool |
 | <=1993 | [Jigsaw (Walter A. Kuhn)](formats/j/jigsaw.md) | jig sav | raster | open tool |
-| ~1993 | [KeyCAD Complete](formats/k/keycad-complete.md) | kcf | vector | nothing found |
 | 1993 | [Kompresor do Animatora](formats/k/kompresor-do-animatora.md) | kpr | animation | open tool |
 | ~1993 | [LIFF](formats/l/liff.md) | liff | scientific or geospatial | open tool |
 | ~1993 | [Logitech Fotoman PXN](formats/l/logitech-fotoman-pxn.md) | pxn | camera raw | open tool |
@@ -910,6 +909,7 @@
 | 1994 | [ImgStar](formats/i/imgstar.md) | flt cpx | raster | open tool |
 | <=1994 | [InShape IIM](formats/i/inshape-iim.md) | iim | raster | open tool |
 | <=1994 | [Interleaf image](formats/i/interleaf-image.md) | iimg img | raster | library |
+| 1994 | [KeyCAD Complete](formats/k/keycad-complete.md) | kcf | vector | nothing found |
 | ~1994 | [Liberty IM](formats/l/liberty-im.md) | im | raster | nothing found |
 | 1994 | [Ludek Maker](formats/l/ludek-maker.md) | ldm | vector | open tool |
 | ~1994 | [Male MRI / Male Normal CT slices (XnView names)](formats/m/male-mri-male-normal-ct-slices.md) | pd t1 t2 fre | scientific or geospatial | closed program only |
@@ -1215,7 +1215,6 @@
 | ~1998 | [J6I](formats/j/j6i.md) | j6i | raster | open tool |
 | ?1998 | [Jing Tao pic format](formats/j/jing-tao-pic-format.md) | ssl | raster | open tool |
 | 1998 | [JPEG-LS](formats/j/jpeg-ls.md) | jls | raster | library |
-| ~1998 | [Just Buttons BTN](formats/j/just-buttons-btn.md) | btn | vector | nothing found |
 | ~1998 | [KQP](formats/k/kqp.md) | kqp | raster | open tool |
 | ~1998 | [Leica LEI](formats/l/leica-lei.md) | lei | scientific or geospatial | open tool |
 | ~1998 | [LuraDocument Format](formats/l/luradocument-format.md) | ldf | document, catalogue or container | PNGCrushCS only |
@@ -1327,7 +1326,7 @@
 | 2000 | [JBIG2](formats/j/jbig2.md) | jb2 jbig2 | raster | open tool |
 | 2000 | [JP2](formats/j/jp2.md) | jp2 | raster | library |
 | 2000 | [JPEG 2000 codestream](formats/j/jpeg-2000-codestream.md) | j2k j2c jpc | raster | library |
-| ~2000 | [JPK AFM](formats/j/jpk-afm.md) | jpk | scientific or geospatial | open tool |
+| ~2000 | [JPK AFM](formats/j/jpk-afm.md) | jpk jpk-qi-image jpk-force jpk-force-map jpk-qi-data | scientific or geospatial | open tool |
 | ~2000 | [Kodak DCR](formats/k/kodak-dcr.md) | dcr | camera raw | library |
 | ~2000 | [Leaf MOS](formats/l/leaf-mos.md) | mos | camera raw | library |
 | ~2000 | [Li-Cor L2D](formats/l/li-cor-l2d.md) | l2d | scientific or geospatial | open tool |
@@ -1378,7 +1377,6 @@
 | ~2001 | [Imacon 3F](formats/i/imacon-3f.md) | fff | camera raw | library |
 | <=2001 | [IWC (WaveL)](formats/i/iwc-wavel.md) | iwc | raster | PNGCrushCS only |
 | 2001 | [JNG](formats/j/jng.md) | jng | raster | library |
-| ~2001 | [JPX](formats/j/jpx.md) | jpf jpx | raster | library |
 | <=2001 | [KIFF](formats/k/kiff.md) | kif kiff | raster | nothing found |
 | ~2001 | [Leveller heightfield](formats/l/leveller-heightfield.md) | hf ter | scientific or geospatial | open tool |
 | ~2001 | [Manga Studio](formats/m/manga-studio.md) | cst cpg | raster | nothing found |
@@ -1414,6 +1412,7 @@
 | 2002 | [Envisat image product](formats/e/envisat-image-product.md) | n1 | scientific or geospatial | open tool |
 | ~2002 | [HP Photo Album](formats/h/hp-photo-album.md) | albm | document, catalogue or container | closed program only |
 | <=2002 | [JGF5 (image format)](formats/j/jgf5-image-format.md) | tga | raster | open tool |
+| 2002 | [JPX](formats/j/jpx.md) | jpf jpx | raster | library |
 | ?2002 | [KinuPix Skin](formats/k/kinupix-skin.md) | thb | raster | PNGCrushCS only |
 | ~2002 | [Knight Online FTN](formats/k/knight-online-ftn.md) | ftn | texture | open tool |
 | ~2002 | [Meteosat Second Generation native](formats/m/meteosat-second-generation-native.md) | nat | scientific or geospatial | open tool |
@@ -1443,6 +1442,7 @@
 | ~2003 | [ICER (NASA)](formats/i/icer-nasa.md) | icr | scientific or geospatial | open tool |
 | 2003 | [Infinity Ward IWI](formats/i/infinity-ward-iwi.md) | iwi | texture | open tool |
 | 2003 | [JPM](formats/j/jpm.md) | jpm | document, catalogue or container | nothing found |
+| <=2003 | [Just Buttons BTN](formats/j/just-buttons-btn.md) | btn | vector | nothing found |
 | ~2003 | [Malie GF bitmap](formats/m/malie-gf-bitmap.md) | mgf | raster | open tool |
 | ~2003 | [MDI](formats/m/mdi.md) | mdi | document, catalogue or container | nothing found |
 | ~2003 | [MMS Composer MCF](formats/m/mms-composer-mcf.md) | mcf | document, catalogue or container | nothing found |
@@ -1529,6 +1529,7 @@
 | 2006 | [GMLJP2](formats/g/gmljp2.md) | jpf jpx | scientific or geospatial | library |
 | ~2006 | [Haiku Vector Icon Format](formats/h/haiku-vector-icon-format.md) | hvif | vector | open tool |
 | ~2006 | [Hasselblad 3FR](formats/h/hasselblad-3fr.md) | 3fr | camera raw | library |
+| 2006 | [JPEG XR](formats/j/jpeg-xr.md) | jxr hdp wdp | raster | library |
 | 2006 | [Microsoft XNA Compiled Format](formats/m/microsoft-xna-compiled-format.md) | xnb | texture | open tool |
 | ~2006 | [Nikon ND2](formats/n/nikon-nd2.md) | nd2 | scientific or geospatial | open tool |
 | 2006-2008 | [Nintendo Wii TPL](formats/n/nintendo-wii-tpl.md) | tpl | texture | open tool |
@@ -1580,7 +1581,6 @@
 | ~2009 | [Abyss Engine AEI](formats/a/abyss-engine-aei.md) | aei | texture | open tool |
 | 2009 | [Atari Interlaced Studio](formats/a/atari-interlaced-studio.md) | ist | raster | open tool |
 | 2009 | [BEF](formats/b/bef.md) | bef | raster | nothing found |
-| <=2009 | [JPEG XR](formats/j/jpeg-xr.md) | jxr hdp wdp | raster | library |
 | ~2009 | [Kolor Raw](formats/k/kolor-raw.md) | kro | raster | open tool |
 | 2009 | [Multi-Picture Format](formats/m/multi-picture-format.md) | mpo jpg | raster | library |
 | ~2009 | [Rice / fpack FITS tile compression](formats/r/rice-fpack-fits-tile-compression.md) | fz | scientific or geospatial | open tool |
@@ -1664,7 +1664,8 @@
 | ~2015 | [Atari ST UIMG](formats/a/atari-st-uimg.md) | bp1 bp2 bp4 bp6 bp8 c01 c16 c24 c02 c04 c06 c08 c32 | raster | open tool |
 | ~2015 | [AVCI (AVC still in HEIF)](formats/a/avci-avc-still-in-heif.md) | avci | raster | library |
 | 2015 | [HEIF image sequence](formats/h/heif-image-sequence.md) | heics | animation | library |
-| ~2015 | [Keller Lab Block (KLB)](formats/k/keller-lab-block.md) | klb | scientific or geospatial | open tool |
+| 2015 | [JPEG XT](formats/j/jpeg-xt.md) | jpg jpeg | raster | library |
+| 2015 | [Keller Lab Block (KLB)](formats/k/keller-lab-block.md) | klb | scientific or geospatial | open tool |
 | 2015 | [Lottie](formats/l/lottie.md) | json | vector | open tool |
 | 2015 | [PHM](formats/p/phm.md) | phm | raster | library |
 | 2015 | [PICO-8 cartridge PNG](formats/p/pico-8-cartridge-png.md) | p8.png | game graphics, sprite or bitmap font | library |
@@ -1677,7 +1678,6 @@
 | 2016 | [Farbfeld](formats/f/farbfeld.md) | ff | raster | library |
 | 2016 | [Figma FIG](formats/f/figma-fig.md) | fig | vector | open tool |
 | 2016 | [FLIF](formats/f/flif.md) | flif | raster | library |
-| 2016 | [JPEG XT](formats/j/jpeg-xt.md) |  | raster | library |
 | 2016 | [Lepton](formats/l/lepton.md) | lep ujg | raster | library |
 | 2016 | [Mad Studio](formats/m/mad-studio.md) | gr0 gr1 gr2 gr3 msl mpl | raster | open tool |
 | ~2016 | [MyDraw](formats/m/mydraw.md) | ndx ndb ndtx nlx nlb | vector | nothing found |
@@ -1706,13 +1706,13 @@
 | 2019 | [Brunsli](formats/b/brunsli.md) |  | raster | open tool |
 | ~2019 | [Google sticker TGS (gzipped Lottie)](formats/g/google-sticker-tgs.md) | tgs | vector | open tool |
 | 2019 | [HTJ2K](formats/h/htj2k.md) | jph | raster | open tool |
-| 2019 | [JPEG XS](formats/j/jpeg-xs.md) |  | raster | open tool |
+| 2019 | [JPEG XS](formats/j/jpeg-xs.md) | jxs | raster | open tool |
 | 2019 | [MIAF](formats/m/miaf.md) |  | raster | library |
 | ~2019 | [Pixelorama PXO](formats/p/pixelorama-pxo.md) | pxo | animation | open tool |
 | ~2019 | [SF3 (Simple File Format Family)](formats/s/sf3-simple-file-format-family.md) | sf3 | raster | library |
 | 2020 | [Adobe Illustrator Exchange](formats/a/adobe-illustrator-exchange.md) | aix | raster and vector | nothing found |
 | 2020 | [dotLottie](formats/d/dotlottie.md) | lottie | vector | open tool |
-| ~2020 | [JPEG Pleno](formats/j/jpeg-pleno.md) |  | raster | open tool |
+| 2020 | [JPEG Pleno](formats/j/jpeg-pleno.md) |  | raster | open tool |
 | ~2020 | [OME-Zarr / NGFF](formats/o/ome-zarr-ngff.md) | zarr | scientific or geospatial | open tool |
 | ~2020 | [Rive](formats/r/rive.md) | riv | vector | open tool |
 | 2020 | [Separations output format](formats/s/separations-output-format.md) |  | raster | open tool |
@@ -1757,6 +1757,7 @@
 - C64 GCD / MON hires: see [Giga Cad](formats/g/giga-cad.md)
 - C64 Pagefox: see [Printfox bitmap](formats/p/printfox-bitmap.md)
 - CALS Raster Type 4: see [JEDMICS C4](formats/j/jedmics-c4.md)
+- Composite File Management System: see [Kai's Power Tools](formats/k/kai-s-power-tools.md)
 - Corel pattern preview: see [CorelDRAW](formats/c/coreldraw.md)
 - CorelFlow preview: see [Corel Gallery](formats/c/corel-gallery.md)
 - DM2: see [Gatan Digital Micrograph 2](formats/g/gatan-digital-micrograph-2.md)
@@ -1769,16 +1770,27 @@
 - Graphics: see [Spectrum 512 (SPU, SPC, SPS)](formats/s/spectrum-512.md)
 - Graphics: see [TI calculator picture](formats/t/ti-calculator-picture.md)
 - Graphics: see [dexNET fax (Fujitsu)](formats/d/dexnet-fax.md)
+- HD Photo: see [JPEG XR](formats/j/jpeg-xr.md)
 - ISO/IEC 11544: see [JBIG](formats/j/jbig.md)
 - ISO/IEC 14492: see [JBIG2](formats/j/jbig2.md)
+- ISO/IEC 14495: see [JPEG-LS](formats/j/jpeg-ls.md)
+- ISO/IEC 18477: see [JPEG XT](formats/j/jpeg-xt.md)
+- ISO/IEC 21122: see [JPEG XS](formats/j/jpeg-xs.md)
+- ISO/IEC 21794: see [JPEG Pleno](formats/j/jpeg-pleno.md)
 - ISO/IEC 6048: see [JPEG AI](formats/j/jpeg-ai.md)
 - ITU-T T.840: see [JPEG AI](formats/j/jpeg-ai.md)
+- ITU-T T.87: see [JPEG-LS](formats/j/jpeg-ls.md)
 - J2C: see [JPEG 2000 codestream](formats/j/jpeg-2000-codestream.md)
 - J2K: see [JPEG 2000 codestream](formats/j/jpeg-2000-codestream.md)
 - JBIG1: see [JBIG](formats/j/jbig.md)
 - JIF: see [Jeff's Image Format](formats/j/jeff-s-image-format.md)
+- JPEG 2000 Part 2: see [JPX](formats/j/jpx.md)
+- JPEG 2000 compound image: see [JPM](formats/j/jpm.md)
+- JPEG Stereo: see [JPS](formats/j/jps.md)
 - JWIC: see [J Wavelet Image Codec](formats/j/j-wavelet-image-codec.md)
 - KEA: see [KEA image](formats/k/kea-image.md)
+- KLB: see [Keller Lab Block (KLB)](formats/k/keller-lab-block.md)
+- KPT: see [Kai's Power Tools](formats/k/kai-s-power-tools.md)
 - MSX2 YPIC: see [PIC (Yanagisawa)](formats/p/pic-yanagisawa.md)
 - MXPaint: see [Ability Photopaint APX](formats/a/ability-photopaint-apx.md)
 - Micrografx FlowCharter: see [ABC FlowCharter chart](formats/a/abc-flowcharter-chart.md)
@@ -1791,6 +1803,7 @@
 - T.88: see [JBIG2](formats/j/jbig2.md)
 - Virtual Reality Studio: see [3D Construction Kit graphics](formats/0-9/3d-construction-kit-graphics.md)
 - Vivid IMG: see [Alias PIX](formats/a/alias-pix.md)
+- Windows Media Photo: see [JPEG XR](formats/j/jpeg-xr.md)
 - XML for Visio: see [DataDiagrammingML](formats/d/datadiagrammingml.md)
 - Xara Flare: see [Xar (vector graphics)](formats/x/xar-vector-graphics.md)
 - ZX Spectrum 3-frame RGB / tricolor: see [Tricolor RGB](formats/t/tricolor-rgb.md)

@@ -1,12 +1,12 @@
 ---
 id: jpm
 name: "JPM"
-also_known_as: []
+also_known_as: ["JPEG 2000 compound image"]
 kinds: ["document, catalogue or container"]
 extensions: ["jpm"]
 mime_types: ["image/jpm"]
 platforms: []
-developers: []
+developers: ["Joint Photographic Experts Group"]
 first_released: "2003"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: ["fdd000144"]
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "reverse engineering"]
+status: researched
+needs: ["reverse engineering"]
 ---
 
 # JPM
@@ -30,11 +30,13 @@ JPM files start with bytes `00 00 00 0c 6a 50 20 20 0d 0a 87 0a 00 00 00 14 66 7
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| ISO/IEC 15444-6:2003 | 2003 | First edition | [Library of Congress](https://www.loc.gov/preservation/digital/formats/fdd/fdd000144.shtml) |
+| Amendment 1 | 2007 | Hidden metadata | [Library of Congress](https://www.loc.gov/preservation/digital/formats/fdd/fdd000144.shtml) |
+| ITU-T T.805 | January 2012 | The ITU's copy of the standard | [ITU](https://www.itu.int/rec/T-REC-T.805/en) |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| JPM (JPEG 2000 part 6) | not given | [fmt/463](https://pronom.nationalarchives.gov.uk/fmt/463) |
+PRONOM lists it as [fmt/463](https://pronom.nationalarchives.gov.uk/fmt/463).
 
 ## What opens it
 
@@ -48,20 +50,13 @@ No open reader for the full picture was found.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-Refer to [JPEG 2000](https://fileformats.archiveteam.org/wiki/JPEG_2000).
-
 ## Documentation
 
 - [ITU-T Rec. T.805](http://www.itu.int/rec/T-REC-T.805/en)
 - [ISO/IEC 15444-6:2013](http://www.iso.org/iso/home/store/catalogue_ics/catalogue_detail_ics.htm?csnumber=61124)
 - [JPEG 2000 Committee Drafts](http://old.jpeg.org/jpeg2000/CDs15444.html) → [fcd15444-6.pdf](http://old.jpeg.org/public/fcd15444-6.pdf)
 - [ITU-T Rec. T.44](http://www.itu.int/rec/T-REC-T.44/en): Mixed Raster Content (referenced by the JPM specification)
-
-- Notes: ISO/IEC 15444-6 (paid standard): pages made of mask and image pairs, each an ordinary JPEG 2000, JBIG2 or fax stream
+- [Library of Congress: JPM](https://www.loc.gov/preservation/digital/formats/fdd/fdd000144.shtml)
 
 ### More links
 
@@ -75,20 +70,26 @@ Refer to [JPEG 2000](https://fileformats.archiveteam.org/wiki/JPEG_2000).
 
 ## Original software
 
-- XnView with a plug-in; Windows; viewer; a third party's
-- Best starting point available: only a viewer or converter
+- LuraTech is said to have sold JPM tools; no download was found.
+- XnView opens it with a third party's plug-in, on Windows only.
 
 ## Related formats
 
-- LuraDocument, whose maker LuraTech also sold JPM tools; TIFF-FX and XIFF use the same layered model
+- [JP2](../j/jp2.md) and [JPX](../j/jpx.md): the same box structure
+- [LuraDocument](../l/luradocument-format.md): another layered page format; its maker, LuraTech, also sold JPM tools
+- [TIFF-FX](../t/tiff-fx.md): uses the same layered page model
 
 ## Technical specification
 
-Not written yet.
+From the [Library of Congress](https://www.loc.gov/preservation/digital/formats/fdd/fdd000144.shtml):
+
+- A file is a list of boxes, as in JP2. It holds one or more pages, each made of layout objects: a mask that shapes an area and a picture that fills it.
+- Masks and pictures can each use a different compression, named by a number: uncompressed, fax Group 3 or 4, JBIG, JPEG, JPEG-LS, JPEG 2000 and others.
+- Parts of the data may sit in other files or on a server.
 
 ## Open questions and notes
 
-None recorded yet.
+- Full readers that draw the pages were not found. OpenJPEG and ImageMagick stop at the plain JP2 layout.
 
 ## Sources
 

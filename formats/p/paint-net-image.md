@@ -62,7 +62,7 @@ Not all of these have been checked against the table above.
 - [.NET Binary Format Data Structure](https://winprotocoldoc.blob.core.windows.net/productionwindowsarchives/MS-NRBF/%5bMS-NRBF%5d.pdf)
 - [Source code for the Document class in C#](https://github.com/rivy/OpenPDN/blob/cca476b0df2a2f70996e6b9486ec45327631568c/src/Data/Document.cs)
 - [Information on the first version of the PDN format](https://web.archive.org/web/20051230140736/http://blogs.msdn.com:80/rickbrew/archive/2005/01/18/355571.aspx)
-- [vibe2png:paintDotNetImage/paint.NET_image_spec.txt](https://github.com/Sembiance/dexvert/blob/main/bin/vibe2png/paintDotNetImage/paint.NET_image_spec.txt)
+- [vibe2png:paintDotNetImage/paint.NET_image_spec.txt](https://github.com/Sembiance/dexvert/blob/master/bin/vibe2png/paintDotNetImage/paint.NET_image_spec.txt)
 
 ### More links
 

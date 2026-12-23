@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["mbm"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Squad"]
 first_released: "2011"
 date_basis: "sourced"
 registry_ids:
@@ -16,33 +16,33 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # Kerbal Space Program MBM
 
-No description yet.
+MBM is the texture format of Kerbal Space Program, the space flight game by Squad first released in June 2011. Mods for the game use it too.
 
 ## How to recognise it
 
-Not recorded yet.
+Files begin with `03 4B 53 50`: a length byte and the letters `KSP`.
 
 ## Versions and variants
 
-None recorded yet.
+Only one layout is known. Pixels have 24 or 32 bits.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads |
+| [pillow-mbm](https://pypi.org/project/pillow-mbm/) (Python) | reads 24-bit and 32-bit files and converts them; does not write |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://pypi.org/pypi/pillow-mbm/json>
+No published description was found. pillow-mbm's [source](https://github.com/drewcassidy/pillow-mbm/blob/main/pillow_mbm/__init__.py) is short and shows the header.
 
 ## Samples
 
@@ -54,16 +54,29 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [EPOC MBM](../e/epoc-mbm.md): a different format with the same extension
 
 ## Technical specification
 
-Not written yet.
+Little-endian:
+
+| Offset | Size | Field |
+|---|---|---|
+| 0 | 4 | `03`, `KSP` |
+| 4 | 4 | width |
+| 8 | 4 | height |
+| 12 | 4 | skipped by the reader; meaning not given |
+| 16 | 4 | bits per pixel: 24 or 32 |
+| 20 | | raw pixels, red, green, blue and, for 32 bits, alpha |
+
+There is no compression. pillow-mbm can flip the result, which suggests the rows run from bottom to top.
 
 ## Open questions and notes
 
-None recorded yet.
+- What the four bytes at offset 12 mean is unknown to us.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Kerbal_Space_Program>
+- [pillow-mbm source](https://github.com/drewcassidy/pillow-mbm/blob/main/pillow_mbm/__init__.py)
+- <https://pypi.org/project/pillow-mbm/>

@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["btn"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "~1998"
-date_basis: "unsourced estimate"
+platforms: ["Windows"]
+developers: ["Lincoln Beach Software"]
+first_released: "<=2003"
+date_basis: "sourced"
 registry_ids:
   just_solve: "Just Buttons BTN"
   pronom: []
@@ -16,26 +16,27 @@ registry_ids:
   loc: []
   dexvert: ["justButtonsButton"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "reverse engineering"]
+status: researched
+needs: ["specification", "reverse engineering"]
 ---
 
 # Just Buttons BTN
 
-Just Buttons .BTN format (spelled JustButtons in some format lists)
-is an animated image / template / project file format associated with the Just Buttons application by Lincoln Beach Software. The application makes button images for web pages.
-
-More research is needed to understand what sort of data might be stored in a BTN file.
+A project file from Just Buttons by Lincoln Beach Software, a Windows program that makes button and banner pictures for web pages, with mouse-over effects. It describes the button; it isn't a picture format as such.
 
 ## How to recognise it
 
-Some or all BTN Files have ASCII "`TPF0`" at offset 12, though that's probably not a format signature.
+Some or all files have the text `TPF0` at offset 12. That marks form data saved by Delphi, so it is probably not the format's own signature.
 
 Names other tools give it: `JustButtons animated bitmap :btn:`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Just Buttons, 2003 release | 3 May 2003 | The date Tucows gives | [archive.org](https://archive.org/details/tucows_209237_Just_Buttons) |
+
+A "Pro" edition also existed.
 
 ## What opens it
 
@@ -43,32 +44,22 @@ No open reader for the full picture was found.
 
 | Program | What it does |
 |---|---|
-| XnView | stored pictures only: takes out bitmaps stored in the project, if there are any |
+| XnView | takes out bitmaps stored in the project, if there are any |
 
-This comes from an independent secondary source. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) - Can decode embedded bitmap images (if any)
+This comes from the ArchiveTeam wiki.
 
 ## Documentation
 
-### More links
-
-- [Lincoln Beach Software website](http://www.lincolnbeach.com/index.asp) (possibly abandoned)
-  - [Just Buttons (Pro) web page](http://www.lincolnbeach.com/justbuttons.asp)
+None found. The maker's site, lincolnbeach.com, no longer exists.
 
 ## Samples
 
-- [Just Buttons Sample Buttons](http://www.lincolnbeach.com/justbuttons_samples.asp) → [buttonsamples.zip](http://www.lincolnbeach.com/downloads/buttonsamples.zip)
+- The maker's sample pack, `buttonsamples.zip`, was on lincolnbeach.com and is gone from there.
 - [dexvert samples: justButtonsButton](https://sembiance.com/fileFormatSamples/image/justButtonsButton/)
 
 ## Original software
 
-- Just Buttons (2003); Windows 32-bit; shareware
-- Best starting point available: a program that writes it
+- [Just Buttons](https://archive.org/details/tucows_209237_Just_Buttons), Windows, shareware, 2003. It writes the format.
 
 ## Related formats
 
@@ -80,11 +71,10 @@ Not written yet.
 
 ## Open questions and notes
 
-- a button project saved as Delphi form data ("TPF0"), not a picture format as such
-- no reader draws the finished button
+- No reader draws the finished button.
+- Nothing before 2003 was found to date the program; the survey's guess was 1998.
 
 ## Sources
 
-- Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Just_Buttons_BTN), CC0
 - <https://archive.org/details/tucows_209237_Just_Buttons>

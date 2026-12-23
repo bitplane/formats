@@ -1,14 +1,14 @@
 ---
 id: jpeg-xr
 name: "JPEG XR"
-also_known_as: []
+also_known_as: ["HD Photo", "Windows Media Photo"]
 kinds: ["raster"]
 extensions: ["jxr", "hdp", "wdp"]
 mime_types: ["image/vnd.ms-photo"]
 platforms: []
-developers: ["Joint Photographic Experts Group"]
-first_released: "<=2009"
-date_basis: "sourced"
+developers: ["Microsoft", "Joint Photographic Experts Group"]
+first_released: "2006"
+date_basis: "sourced; announced as Windows Media Photo"
 registry_ids:
   just_solve: "JPEG XR"
   pronom: ["fmt/590"]
@@ -16,8 +16,8 @@ registry_ids:
   loc: ["fdd000243"]
   dexvert: ["jpegXR"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # JPEG XR
@@ -34,33 +34,32 @@ Names other tools give it: `JPEG XR bitmap`, `JPEG Extended Range`, `JPEG-XR Ima
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Windows Media Photo | 2006 | Announced by Microsoft at WinHEC 2006 | [Wikipedia](https://en.wikipedia.org/wiki/JPEG_XR) |
+| HD Photo | November 2006 | New name | [Wikipedia](https://en.wikipedia.org/wiki/JPEG_XR) |
+| JPEG XR: ITU-T T.832, ISO/IEC 29199-2 | March 2009 | Became a JPEG standard | [ITU](https://www.itu.int/rec/T-REC-T.832/en), [jpeg.org](https://jpeg.org/jpegxr/workplan.html) |
+| T.832 later editions | January 2012, August 2016, June 2019 | | [ITU](https://www.itu.int/rec/T-REC-T.832/en) |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| JPEG Extended Range | not given | [fmt/590](https://pronom.nationalarchives.gov.uk/fmt/590) |
+The `.wdp` and `.hdp` extensions go with the two older names. PRONOM lists the format once, as [fmt/590](https://pronom.nationalarchives.gov.uk/fmt/590).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ImageMagick | reads and writes, with conditions |
 | XnView | depth unclear |
+| jxrlib (C, BSD, Microsoft, 2013) | the reference library, with the tools JxrDecApp and JxrEncApp; reads and writes. Its CodePlex site has closed |
+| ImageMagick | reads and writes by running JxrDecApp and JxrEncApp, if installed |
+| Internet Explorer 9 and later | reads, according to the ArchiveTeam wiki |
+| Konvertor | named by the ArchiveTeam wiki; not checked |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [jxrlib](https://jxrlib.codeplex.com/): JxrDecApp, JxrEncApp
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [Internet Explorer](http://microsoft.com/ie), starting with version 9
 
 ## Documentation
 
 - [ITU-T Rec. T.832](http://www.itu.int/rec/T-REC-T.832)
+- [ITU-T T.832, all editions](https://www.itu.int/rec/T-REC-T.832/en)
+- [Parts of the standard](https://jpeg.org/jpegxr/workplan.html): also motion format, conformance and reference software
 
 ### More links
 
@@ -80,7 +79,8 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [TIFF](../t/tiff.md): the file structure is close to it, but not compatible
+- [JPEG](../j/jpeg.md): similar in how it compresses
 
 ## Technical specification
 
@@ -88,11 +88,12 @@ Not written yet.
 
 ## Open questions and notes
 
-- ImageMagick only calls the outside programs JxrDecApp and JxrEncApp
+- The standard was not opened in this pass, so the tags and coding are not described here.
 
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/JPEG_XR>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/JPEG_XR), CC0
-- code not in Formats.txt
 - [im: `config/delegates.xml.in`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/config/delegates.xml.in)
+- Date: <https://en.wikipedia.org/wiki/JPEG_XR>
+- [ITU-T T.832 edition list](https://www.itu.int/rec/T-REC-T.832/en)
