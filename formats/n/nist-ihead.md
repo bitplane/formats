@@ -41,7 +41,7 @@ There are no version numbers. According to the ArchiveTeam wiki, each NIST datab
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-PNGCrushCS has an entry with this name, but it reads an invented header and not real files.
+PNGCrushCS has a reader with this name. No source was found for the header it expects, so it is not counted as a reader here.
 
 ## Documentation
 

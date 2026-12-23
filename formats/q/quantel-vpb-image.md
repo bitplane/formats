@@ -66,7 +66,7 @@ Not known.
 ## Open questions and notes
 
 - The ArchiveTeam wiki says that the format belongs to Quantel, a maker of lasers. That is a different company, and no source was found for it. The plugin that the wiki names was sold on a site about video design, which fits the television company better.
-- PNGCrushCS has an entry called QuantelVpb, but it reads an invented header (`QVPB`) and not real files.
+- PNGCrushCS has a reader with this name. No source was found for the header it expects (`QVPB`), so it is not counted as a reader here.
 
 ## Sources
 

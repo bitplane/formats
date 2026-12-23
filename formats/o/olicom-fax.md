@@ -62,7 +62,7 @@ Not known.
 
 ## Open questions and notes
 
-- PNGCrushCS has an entry called OlicomFax, but it reads an invented header (`OLFX`) and not real files.
+- PNGCrushCS has a reader with this name. No source was found for the header it expects (`OLFX`), so it is not counted as a reader here.
 - Looked in TrID's definitions, the ArchiveTeam wiki and Wikipedia.
 
 ## Sources

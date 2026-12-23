@@ -65,7 +65,7 @@ Probably a TIFF file with the packing of fax machines (Group 3).
 
 ## Open questions and notes
 
-PNGCrushCS has an entry for this format, but its header is made up, so it is not counted.
+PNGCrushCS has a reader with this name. No source was found for the header it expects, so it is not counted as a reader here.
 
 ## Sources
 

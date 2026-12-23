@@ -65,7 +65,7 @@ The header of one sample reads as a little-endian TIFF directory for a page of 1
 ## Open questions and notes
 
 - Changing the first two bytes to `II` should let any TIFF reader open the file. This was not tried
-- PNGCrushCS has an entry for this format, but its header is made up, so it is not counted
+- PNGCrushCS has a reader with this name. No source was found for the header it expects, so it is not counted as a reader here.
 
 ## Sources
 

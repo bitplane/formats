@@ -62,7 +62,7 @@ Not known.
 
 ## Open questions and notes
 
-- PNGCrushCS has an entry called OazFax, but it reads an invented header (`OAZF`) and not real files.
+- PNGCrushCS has a reader with this name. No source was found for the header it expects (`OAZF`), so it is not counted as a reader here.
 - Looked in TrID's definitions, the ArchiveTeam wiki and fileinfo.com.
 
 ## Sources

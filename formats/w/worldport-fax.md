@@ -62,7 +62,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- PNGCrushCS has a reader for the format, but the header it looks for, `WPFX`, is made up. It should not be relied on.
+- PNGCrushCS has a reader with this name. No source was found for the header it expects (`WPFX`), so it is not counted as a reader here.
 - The ArchiveTeam wiki and TrID have nothing on the format.
 
 ## Sources
