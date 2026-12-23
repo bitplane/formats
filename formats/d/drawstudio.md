@@ -80,7 +80,7 @@ None from the makers was found. The layout below was worked out for this page.
 
 ## Technical specification
 
-Worked out from six drawings and one list of gradients, with the names of features taken from the demo's language file. As a check, all six were drawn from this layout and gave complete pictures. They were not compared with what DrawStudio itself shows, so treat anything marked **?** as a guess. Arcs, round corners and text sizes were checked by drawing them in DrawStudio Lite 2.0.0 with known values and reading the file it saved.
+Worked out from real drawings and from the code of DrawStudio Lite 2.0.0. It was then checked by writing new drawings from this layout, with every kind of object, line and fill in them, opening them in DrawStudio Lite and comparing the bitmaps it exported. Lite exports with at most 256 colours, so how colours blend could not be checked. Treat anything marked **?** as a guess.
 
 Numbers are big-endian. Nothing is compressed. Lengths are in points (72 to the inch), from the top left corner, with y pointing down. Colours are 3 bytes for red, green and blue, then 1 byte for how solid the colour is, from 0 to 100.
 
@@ -93,7 +93,7 @@ Names are padded with whatever was left in memory, so read them only up to the f
 
     object: OBJH ATTH [pen] [fill] [TXAT] [ENDL] [ENDR] [TRPN] [TRPT] [SCPN] [OBJD] BBOX
 
-**The first object is the one on top**, so draw them from last to first. An object of type 1 is a group: its members follow it, up to an empty `GRPE` part. Groups can hold groups. An object without a pen has no outline, and one without a fill is not filled.
+**The first object is the one on top, and so is the first layer**, so draw them from last to first. An object of type 1 is a group: its members follow it, up to an empty `GRPE` part. Groups can hold groups. An object without a pen has no outline, and one without a fill is not filled.
 
 ### Settings and lists
 
@@ -105,9 +105,9 @@ Names are padded with whatever was left in memory, so read them only up to the f
 | `PATL` | u32 count, then for each pattern 8 bytes of 8×8 pixels, two colours of 3 bytes, two solidities, and a 32-byte name |
 | `GRDL` | u32 count, then 108 bytes for each gradient, below |
 | `BTMP` | a bitmap, below |
-| `BMPL` | a list of bitmap fills |
+| `BMPL` | u32 count, then 48 bytes for each named bitmap fill: a 32-byte name, then the same four u32 as in `BMPF`, below |
 | `PAGE` | 16-byte name, width and height as doubles, a byte that is 1 for landscape, and one left over from memory. The width and height are already swapped for landscape. The program accepts a part of another size, and then writes `Page ` over the start of the name |
-| `LAYR` | 16-byte name, u32 state: 0 shown, 1 greyed, 2 hidden; u32 1 if this is the current layer |
+| `LAYR` | 16-byte name, u32 state: 0 shown, 1 greyed, 2 hidden; u32 1 if this is the current layer. When a page is exported, hidden layers are left out and greyed ones are drawn in pale colours |
 
 The settings end with an `ATTH` part and the same parts that follow it in an object. These seem to be the choices for the next new object **?**
 
@@ -124,7 +124,7 @@ The settings end with an `ATTH` part and the same parts that follow it in an obj
 | 32 | 16 | scale across and down, as doubles |
 | 48 | 4 | which of the nine handles the program's window measures from, 0 to 8. It does not affect the picture |
 
-The angle and scale have already been applied to the points of a path and to the size of an ellipse or bitmap. Text, ellipses and bitmaps still need the angle, and text also needs the scale. The name shows how an object began: a rectangle that was bent has the type of a curve.
+The angle and scale have already been applied to the points of a path, and the scale to the size of an ellipse, a bitmap or text. Ellipses, arcs, bitmaps and text still need the angle. The only other use of the scale is its sign: when it is negative, text is mirrored about its starting point before it is turned. The name shows how an object began: a rectangle that was bent has the type of a curve.
 
 | Part | What it holds |
 |---|---|
@@ -133,9 +133,11 @@ The angle and scale have already been applied to the points of a path and to the
 | `SCPN` | u32 1, then two doubles: the radii of an ellipse or arc, or the width and height of a bitmap. The one point in `TRPN` is the centre |
 | `BBOX` | left, top, right and bottom as doubles |
 | `OBJD` | text, with lines split by byte 13 and a zero at the end; the 4-byte number of a bitmap; the start and end angles of an arc in degrees, as doubles; or the corner radius of a round-cornered rectangle, as a double |
-| `TXAT` | 72-byte name of the font, a double that is always 1, a byte for alignment (0 left, 1 centre **?**), a zero byte, then the size and the line spacing as doubles |
+| `TXAT` | 72-byte name of the font, a double that is always 1 and changes nothing, a byte for alignment (0 left, 1 centre, 2 right), a zero byte, then two sizes as doubles: across and down. Lines are as far apart as the second one |
 
-Fonts are Adobe Type 1, and are not in the file. Text on a curve is saved as one turned text object for each letter.
+Fonts are Adobe Type 1, and are not in the file. When a font is missing or its name is empty, the program uses its default font. The point in `TRPN` is on the baseline of the first line, at the left, centre or right of the text. **Text is only filled**: most text in real files has a pen, but the program does not draw an outline with it. Text on a curve is saved as one turned text object for each letter.
+
+An arc is drawn clockwise from its start angle to its end angle, and 0 is at the top. Its fill is closed by a straight line between its ends.
 
 Each byte in `TRPT` says what follows a corner: 1 is a straight line, 2 a Bézier curve, 3 the end of one part of the shape, such as the outside of a letter with a hole, and 0 the end of it all. A 2 takes three points: the corner and two handles. The others take one. In 8 of 552 paths there is one point more than this, which can be ignored. Fills are even-odd.
 
@@ -159,10 +161,10 @@ The last letter of these parts is `P` for the pen or `F` for the fill:
 | `COLP`, `COLF` | one colour, 4 bytes |
 | `PATF` | 8×8 pattern in 8 bytes, then two colours of 4 bytes |
 | `GRDP`, `GRDF` | a gradient, below |
-| `BMPP`, `BMPF` | u32 number of a bitmap, u32 1 or 0, then two u32 for its size in dots per inch **?** |
+| `BMPP`, `BMPF` | u32 number of a bitmap; u32 0 to stretch it over the box around the object, or 1 to repeat it from the top left corner of that box; then two u32 for its size when repeated, in dots per inch across and down |
 | `ENDL`, `ENDR` | 16-byte name of the shape at the start or end of a line, below. Without one the end is flat |
 
-The shapes for the ends of lines are built into the program, so the file only has their names. Each is a filled path whose line points along x, and the numbers were read from its code. How they grow with the width of the line is not checked yet **?**
+The shapes for the ends of lines are built into the program, so the file only has their names. Each is a filled path whose line points along x, and the numbers were read from its code. Multiply them by half the width of the line, or by 0.667 when the line is thinner than 1.333 points. The tip is at the end of the path, and the line itself is made shorter by the length of the shape. An unknown name gives a flat end.
 
 | Name | Length | Path |
 |---|---|---|
@@ -181,14 +183,27 @@ A gradient in an object has seven u32, then a colour of 4 bytes for each step:
 
 | Byte | Meaning |
 |---|---|
-| 0 | type: 0 linear, 1 radial, 2 spherical, 3 circular **?** |
-| 4 | angle in degrees |
-| 8, 12 | how far the centre is moved across and down, in percent, signed |
-| 16 | speed: 0 constant, 1 accelerating, 2 decelerating, 3 dual blend **?** |
-| 20 | how colours are mixed: 0 RGB, 1 HSV1, 2 HSV2, 3 step **?** |
+| 0 | type: 0 linear, 1 radial, 2 spherical, 3 circular |
+| 4 | angle in degrees, clockwise. At 0 a linear gradient starts at the bottom and a circular one at the top. The other two do not use it |
+| 8, 12 | how far the centre is moved across and down, signed. At 100 it moves by 3/8 of the width or height of the box. Linear gradients do not use it |
+| 16 | speed: 0 constant, 1 accelerating, 2 decelerating, 3 dual blend |
+| 20 | how colours are mixed: 0 RGB, 1 HSV1, 2 HSV2, 3 step |
 | 24 | number of colours |
 
-The program's language file has these names in this order, but which number goes with which name was not tested, except that 0 is linear.
+Gradients fill the box around the object, and do not turn with it. Each point gets a position from 0 to 1:
+
+| Type | Position |
+|---|---|
+| linear | along the angle, from the first corner of the box that it reaches to the last |
+| radial | distance from the centre, divided by the distance to the farthest corner |
+| spherical | the same, squared |
+| circular | how far the direction from the centre is turned from the angle, either way, divided by 180° |
+
+The speed then changes a position `p`: accelerating to `p²`, decelerating to `1-(1-p)²`. For `n` colours, the colour is number `p × (n-1)`, counting from 0. Dual blend first makes a longer list: all the colours, then all of them again but the last.
+
+Between two colours, RGB mixes them evenly. HSV1 goes the short way round the colour wheel and HSV2 the long way. Step takes the nearer colour without mixing.
+
+These rules were compared with gradients exported by DrawStudio Lite, and gave the same colour at 99.5% of 41,000 points. The rest were next to the edges between colours.
 
 In `GRDL` a gradient has the same values in less space: u8 type, u8 0, u16 angle, two s16 for the centre, 16 colours of 3 bytes, 16 solidities of 1 byte, u16 number of colours, u8 speed, u8 mixing, and a 32-byte name.
 
@@ -203,17 +218,20 @@ In `GRDL` a gradient has the same values in less space: u8 type, u8 0, u16 angle
 | 20 | 4 | 0 for one bit a pixel, 1 for 8 bits with a palette, 2 for 24-bit colour |
 | 24 | 8 | width and height |
 | 36 | 4 | dots per inch |
+| 40 | 4 | 1 if new copies of it start as see-through. Each copy has its own flag in `OBJH` |
 | 44 | 4 | number of colours in the palette, each 3 bytes |
+
+A bitmap with the see-through flag leaves out colour 0 of its palette, or white if it is 24-bit.
 
 ## Open questions and notes
 
-- The parts marked **?** above could be settled by opening changed files in the demo.
-- Which colour a see-through bitmap leaves out is not known yet.
+- How colours that are partly see-through blend is not known. DrawStudio Lite exported them as solid.
 
 ## Sources
 
 - The meaning of `ATTH`, `LAYR`, flags, ends of lines and doubles in `TRPN`: the code of DrawStudio Lite 2.0.0, disassembled, and 159 drawings on DiscMaster
 - Date: [the demo](https://aminet.net/package/gfx/edit/DrawStudioNON) on Aminet; its introduction is dated 11 November 1996
+- Gradients, bitmap fills, see-through colours, layers, arcs, text sizes and ends of lines: our own test drawings, opened in DrawStudio Lite 2.0.0 and exported as bitmaps on 23 December 2026
 - Layout: the drawings in the [demo](https://aminet.net/package/gfx/edit/DrawStudioNON) and in [DS_picts](https://aminet.net/package/pix/eps/DS_picts), and one from [dexvert's samples](https://sembiance.com/fileFormatSamples/image/drawStudio/), read on 23 December 2026
 - Makers and versions: [readme of the demo](https://aminet.net/package/gfx/edit/DrawStudioFPU) and the readme files of the updates [1.1.0](https://aminet.net/package/gfx/edit/ds101110) and [1.1.1](https://aminet.net/package/gfx/edit/ds101111)
 - Import and export: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DrawStudio), CC0
