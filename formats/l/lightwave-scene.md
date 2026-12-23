@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["lightWaveScene"]
 opened_by: "library"
 status: researched
-needs: ["specification"]
+needs: []
 ---
 
 # LightWave scene
@@ -49,7 +49,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Scene files](https://documentation.help/LightWave/lwsc.html), from LightWave's own documentation, dated 9 November 2001. It covers version 3 and calls itself an incomplete rough draft.
 - [assimp: LWSLoader.cpp](https://github.com/assimp/assimp/blob/master/code/AssetLib/LWS/LWSLoader.cpp) shows how versions 1 to 4 differ
-- The ArchiveTeam wiki's [page](https://fileformats.archiveteam.org/wiki/LightWave_Scene) names an older description of version 1
+- [LightWave Scene File Format](http://www.martinreddy.net/gfx/3d/LWSC.txt), by NewTek, June 1995, for LightWave 4.0: a full guide to version 1, with every keyword and examples
 
 ## Samples
 
@@ -69,11 +69,24 @@ None found yet.
 
 Lines of text: a keyword and its values, with single spaces between them. From LightWave's documentation and assimp's source.
 
+**Order in version 1:** scene, objects, lights, camera, effects, rendering, and the settings of the Layout window. Colours are three numbers from 0 to 255. Objects count from 1 when another item refers to them, as in `ParentObject 3`.
+
 **The scene:** `FirstFrame`, `LastFrame`, `FrameStep` and `FramesPerSecond`.
 
-**Items:** `LoadObjectLayer` (`LoadObject` in older versions) names an object file. `AddNullObject`, `AddLight` and `AddCamera` add other items. The lines that follow belong to that item. Items are numbered from 0 in the order of the file. Where the kind of item isn't clear, the number is written as 8 hexadecimal digits, and the first digit is 1 for an object, 2 for a light, 3 for a camera and 4 for a bone.
+**Items:** `LoadObjectLayer` (`LoadObject` in older versions) names an object file. `AddNullObject`, `AddLight` and `AddCamera` add other items. The lines that follow belong to that item. In version 3 items are numbered from 0 in the order of the file. Where the kind of item isn't clear, the number is written as 8 hexadecimal digits, and the first digit is 1 for an object, 2 for a light, 3 for a camera and 4 for a bone.
 
-**Movements:** `ObjectMotion`, `LightMotion` and `CameraMotion`. There are nine channels: position x, y, z; heading, pitch and bank; scale x, y, z. In older versions a list of keys follows directly. In version 3 each channel has a block of its own:
+**Movements:** `ObjectMotion`, `LightMotion` and `CameraMotion`. There are nine channels: position x, y, z; heading, pitch and bank; scale x, y, z. In version 1 the next lines hold the number of channels (9) and the number of keys. Each key then has two lines:
+
+```
+x y z heading pitch bank
+xscale yscale zscale frame linear tension continuity bias
+```
+
+Positions are in metres and angles in degrees. `linear` is 1 for a straight path and 0 for a curve; the last three go from −1 to 1. `EndBehavior` closes the list. Every item has at least a key at frame 0.
+
+Other values that change over time have `(envelope)` in place of the number, and a list of keys of the same sort with one channel.
+
+In version 3 each channel has a block of its own:
 
 ```
 { Envelope
@@ -95,4 +108,5 @@ None recorded yet.
 - <https://fileformats.archiveteam.org/wiki/LightWave_Scene>
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `LightWave 3D Scene` (224 files)
 - <https://documentation.help/LightWave/lwsc.html>
+- <http://www.martinreddy.net/gfx/3d/LWSC.txt>
 - <https://github.com/assimp/assimp/blob/master/code/AssetLib/LWS/LWSLoader.cpp>

@@ -48,7 +48,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [LWO2 description](https://documentation.help/LightWave/lwo2.html), from LightWave's own documentation, dated 9 November 2001
-- [LWOB description](https://www.oocities.org/tokyo/9996/fmtlwob.html), dated 16 October 1996
+- [LWOB description](https://www.oocities.org/tokyo/9996/fmtlwob.html), dated 16 October 1996, and [an older one](http://www.martinreddy.net/gfx/3d/LWOB.txt) by Allen Hastings and Stuart Ferguson, 28 November 1994, with a worked example
+- [LWLO description](http://www.martinreddy.net/gfx/3d/LWLO.txt), by Stuart Ferguson, 4 October 1995
 
 ## Samples
 
@@ -78,6 +79,18 @@ Everything is in IFF blocks with a 4-letter name and a length; numbers have the 
 | `ENVL` | a value that changes over time |
 | `ICON` | a small picture of the object |
 
+The main blocks of `LWOB` are fewer:
+
+| Block | Contents |
+|---|---|
+| `PNTS` | points: x, y, z as 4-byte floats, usually in metres; y is up and z is forward |
+| `SRFS` | names of the surfaces, each ending in a zero and padded to an even length |
+| `POLS` | for each face: number of points, the points by number, and the surface, all in 2 bytes. Points go clockwise as seen from outside. A negative surface means that smaller faces drawn on top follow: their count in 2 bytes, then the faces |
+| `CRVS` | curves, stored in the same way with 2 bytes of flags at the end |
+| `SURF` | one surface: its name, then smaller blocks whose lengths have only 2 bytes, such as `COLR` (red, green, blue, 0), `FLAG`, `DIFF`, `SPEC` and `TRAN` (256 is 100%) and `RIMG` (name of a picture that it reflects) |
+
+`LWLO` is the same, but a `LAYR` block before each set of points and faces gives the number of the layer (1 to 10), whether it is in use, and its name.
+
 ## Open questions and notes
 
 None recorded yet.
@@ -87,4 +100,5 @@ None recorded yet.
 - Date: <https://en.wikipedia.org/wiki/LightWave_3D> (the program came out in 1990)
 - <https://fileformats.archiveteam.org/wiki/LightWave_Object>
 - <https://documentation.help/LightWave/lwo2.html>
+- <http://www.martinreddy.net/gfx/3d/LWOB.txt> and <http://www.martinreddy.net/gfx/3d/LWLO.txt>
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `LightWave 3D Object`, `(LWOB)`, `(LWO2)`
