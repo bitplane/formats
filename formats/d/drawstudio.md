@@ -80,9 +80,9 @@ None from the makers was found. The layout below was worked out for this page.
 
 ## Technical specification
 
-Worked out from real drawings and from the code of DrawStudio Lite 2.0.0. It was then checked by writing new drawings from this layout, with every kind of object, line and fill in them, opening them in DrawStudio Lite and comparing the bitmaps it exported. Lite exports with at most 256 colours, so how colours blend could not be checked. Treat anything marked **?** as a guess.
+Worked out from real drawings and from the code of DrawStudio Lite 2.0.0. It was then checked by writing new drawings from this layout, with every kind of object, line and fill in them, opening them in DrawStudio Lite and comparing the bitmaps it exported. Blending was checked in its greyscale exports, because its 8-bit colour ones leave out see-through effects. Treat anything marked **?** as a guess.
 
-Numbers are big-endian. Nothing is compressed. Lengths are in points (72 to the inch), from the top left corner, with y pointing down. Colours are 3 bytes for red, green and blue, then 1 byte for how solid the colour is, from 0 to 100.
+Numbers are big-endian. Nothing is compressed. Lengths are in points (72 to the inch), from the top left corner, with y pointing down. Colours are 3 bytes for red, green and blue, then 1 byte for how solid the colour is, from 0 to 100. See-through colours are mixed evenly with what is behind them, and an object's outline is drawn over its fill.
 
 Names are padded with whatever was left in memory, so read them only up to the first zero byte.
 
@@ -107,7 +107,7 @@ Names are padded with whatever was left in memory, so read them only up to the f
 | `BTMP` | a bitmap, below |
 | `BMPL` | u32 count, then 48 bytes for each named bitmap fill: a 32-byte name, then the same four u32 as in `BMPF`, below |
 | `PAGE` | 16-byte name, width and height as doubles, a byte that is 1 for landscape, and one left over from memory. The width and height are already swapped for landscape. The program accepts a part of another size, and then writes `Page ` over the start of the name |
-| `LAYR` | 16-byte name, u32 state: 0 shown, 1 greyed, 2 hidden; u32 1 if this is the current layer. When a page is exported, hidden layers are left out and greyed ones are drawn in pale colours |
+| `LAYR` | 16-byte name, u32 state: 0 shown, 1 greyed, 2 hidden; u32 1 if this is the current layer. When a page is exported, hidden layers are left out. Greyed ones are drawn with their colours at 30% on white, but still hide what is behind them |
 
 The settings end with an `ATTH` part and the same parts that follow it in an object. These seem to be the choices for the next new object **?**
 
@@ -124,7 +124,7 @@ The settings end with an `ATTH` part and the same parts that follow it in an obj
 | 32 | 16 | scale across and down, as doubles |
 | 48 | 4 | which of the nine handles the program's window measures from, 0 to 8. It does not affect the picture |
 
-The angle and scale have already been applied to the points of a path, and the scale to the size of an ellipse, a bitmap or text. Ellipses, arcs, bitmaps and text still need the angle. The only other use of the scale is its sign: when it is negative, text is mirrored about its starting point before it is turned. The name shows how an object began: a rectangle that was bent has the type of a curve.
+The angle and scale have already been applied to the points of a path, and the scale to the size of an ellipse, a bitmap or text. Ellipses, arcs, bitmaps and text still need the angle. The only other use of the scale is its sign: when it is negative, text is mirrored about its starting point, and a bitmap about its centre, before it is turned. No file with a mirrored bitmap has been seen, and DrawStudio Lite mirrors one left to right even when the negative scale is the one down. The name shows how an object began: a rectangle that was bent has the type of a curve.
 
 | Part | What it holds |
 |---|---|
@@ -201,7 +201,7 @@ Gradients fill the box around the object, and do not turn with it. Each point ge
 
 The speed then changes a position `p`: accelerating to `p²`, decelerating to `1-(1-p)²`. For `n` colours, the colour is number `p × (n-1)`, counting from 0. Dual blend first makes a longer list: all the colours, then all of them again but the last.
 
-Between two colours, RGB mixes them evenly. HSV1 goes the short way round the colour wheel and HSV2 the long way. Step takes the nearer colour without mixing.
+Between two colours, RGB mixes them evenly, along with how solid they are. HSV1 mixes hue, saturation and value, going the short way round the colour wheel, and HSV2 does the same the long way round. Step takes the nearer colour without mixing.
 
 These rules were compared with gradients exported by DrawStudio Lite, and gave the same colour at 99.5% of 41,000 points. The rest were next to the edges between colours.
 
@@ -225,13 +225,13 @@ A bitmap with the see-through flag leaves out colour 0 of its palette, or white 
 
 ## Open questions and notes
 
-- How colours that are partly see-through blend is not known. DrawStudio Lite exported them as solid.
+- In 8-bit colour, on screen and in exports, DrawStudio draws see-through colours as solid. In greyscale and 24-bit colour it blends them.
 
 ## Sources
 
 - The meaning of `ATTH`, `LAYR`, flags, ends of lines and doubles in `TRPN`: the code of DrawStudio Lite 2.0.0, disassembled, and 159 drawings on DiscMaster
 - Date: [the demo](https://aminet.net/package/gfx/edit/DrawStudioNON) on Aminet; its introduction is dated 11 November 1996
-- Gradients, bitmap fills, see-through colours, layers, arcs, text sizes and ends of lines: our own test drawings, opened in DrawStudio Lite 2.0.0 and exported as bitmaps on 23 December 2026
+- Gradients, blending, bitmap fills, see-through bitmaps, layers, arcs, text sizes and ends of lines: our own test drawings, opened in DrawStudio Lite 2.0.0 and exported as bitmaps on 23 December 2026
 - Layout: the drawings in the [demo](https://aminet.net/package/gfx/edit/DrawStudioNON) and in [DS_picts](https://aminet.net/package/pix/eps/DS_picts), and one from [dexvert's samples](https://sembiance.com/fileFormatSamples/image/drawStudio/), read on 23 December 2026
 - Makers and versions: [readme of the demo](https://aminet.net/package/gfx/edit/DrawStudioFPU) and the readme files of the updates [1.1.0](https://aminet.net/package/gfx/edit/ds101110) and [1.1.1](https://aminet.net/package/gfx/edit/ds101111)
 - Import and export: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DrawStudio), CC0
