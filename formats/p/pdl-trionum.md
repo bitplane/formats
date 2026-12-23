@@ -6,7 +6,7 @@ kinds: ["vector"]
 extensions: ["pdl"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Trionum"]
 first_released: "<=1992"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["specification", "reverse engineering"]
 ---
 
 # PDL (Trionum)
@@ -34,7 +34,7 @@ Undetermined. There's no obvious way to identify a PDL file from its contents.
 
 ## Versions and variants
 
-None recorded yet.
+PEP versions 1.3 and 1.7 are known. Whether the file changed between them is not.
 
 ## What opens it
 
@@ -63,7 +63,7 @@ None found yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
@@ -71,10 +71,9 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- TrID has no definition for it.
 
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/PDL_(Trionum)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PDL_(Trionum)), CC0
-- data/p3/obtain/hits.json

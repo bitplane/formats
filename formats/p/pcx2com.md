@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["com"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["\"Dr.Destiny\""]
 first_released: "1997?"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["pcx2com"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # PCX2COM
@@ -39,13 +39,13 @@ Names other tools give it: `16bit COM executable PCX2COM`, `deark: pcx2com`.
 
 ## Versions and variants
 
-None recorded yet.
+Only version 1.0 is known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | separate converter: writes the picture out as PCX |
+| deark | reads; writes the picture out as PCX |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -54,7 +54,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [PCX2COM v1.0](https://www.sac.sk/download/graph/pcx2com.zip)
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
@@ -66,15 +65,15 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- [PCX2COM 1.0](https://www.sac.sk/download/graph/pcx2com.zip), DOS
 
 ## Related formats
 
-None recorded yet.
+- [PCX](../p/pcx.md): the pixels inside use the same compression
 
 ## Technical specification
 
-Not written yet.
+The file is a small DOS program followed by the picture. The 256-colour palette is at byte 152, three bytes per colour with values from 0 to 63. PCX-compressed pixels start at byte 920, and the file ends with the byte `0C`. From [deark: `modules/pcx.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/pcx.c#L831).
 
 ## Open questions and notes
 

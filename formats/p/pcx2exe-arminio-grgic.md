@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["exe"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["Arminio Grgic, M&G Software"]
 first_released: "1996"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["pcx2exeArminioGrgic"]
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["specification", "reverse engineering"]
 ---
 
 # PCX2EXE (Arminio Grgic)
@@ -36,9 +36,11 @@ Undetermined. The first 7168 bytes of a generated EXE file are probably always t
 
 Names other tools give it: `16bit DOS PCX2EXE (Arminio Grgic)`, `PCX2EXE (Arminio Grgic)`.
 
+TrID's definition, made from 7 files, matches the first 32 bytes: `4D 5A 00 00 0F 00 00 00 02 00 34 06 34 A6 4C 02 80` and so on.
+
 ## Versions and variants
 
-None recorded yet.
+Only version 1.0 beta is known.
 
 ## What opens it
 
@@ -68,12 +70,11 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-- PCX2EXE 1.0 beta; DOS; full program
-- Best starting point available: a program that writes it
+- [PCX2EXE 1.0 beta](https://www.sac.sk/download/graph/pcx2exe.zip), DOS
 
 ## Related formats
 
-None recorded yet.
+- [PCX](../p/pcx.md): what it converts from
 
 ## Technical specification
 
@@ -94,3 +95,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/PCX2EXE_(Arminio_Grgic)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PCX2EXE_(Arminio_Grgic)), CC0
 - [dexvert: `src/format/image/pcx2exeArminioGrgic.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/pcx2exeArminioGrgic.js)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (16bit DOS PCX2EXE (Arminio Grgic) Executable)

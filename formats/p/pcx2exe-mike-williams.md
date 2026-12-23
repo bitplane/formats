@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["Mike Williams"]
 first_released: "1993"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["specification", "samples", "reverse engineering"]
 ---
 
 # PCX2EXE (Mike Williams)
@@ -28,11 +28,15 @@ Its successor, TICO (The Image Compiler), is a graphics application that include
 
 ## How to recognise it
 
-Undetermined. Files produced by PCX2EXE are derived from one of the available "executable stubs", which may be distributed in individual files (STUB*.EXE), or in a single file (PCXHOST.LIB). But it's not clear how to identify a stub as such.
+The file begins with one of several ready-made viewers. TrID has definitions for versions 1.12 and 1.44; both look for the texts `BLSTUB0` and `65LCK4`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | Source |
+|---|---|---|
+| 1.12 | not found | ArchiveTeam wiki, TrID |
+| 1.44 | 1994 | [archive.org](https://archive.org/details/PCX2EX14_ZIP), TrID |
+| 1.45 | not found; part of TICO 1.03 | ArchiveTeam wiki |
 
 ## What opens it
 
@@ -63,7 +67,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [PCX](../p/pcx.md): what it converts from
 
 ## Technical specification
 
@@ -78,3 +82,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/PCX2EXE_(Mike_Williams)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PCX2EXE_(Mike_Williams)), CC0
 - <https://archive.org/details/PCX2EX14_ZIP>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (16bit DOS PCX2EXE (Mike Williams) Executable)

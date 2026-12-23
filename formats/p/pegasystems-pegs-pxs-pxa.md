@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # Pegasystems Pegs PXS / PXA
 
-No description yet.
+A picture format that XnView's list calls only "Pegs", with the extensions `.pxs` and `.pxa`. Who made it is not known; the company in this page's title is a guess from the survey.
 
 ## How to recognise it
 
@@ -36,7 +36,7 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| XnView | named in its format list, depth unknown |
+| XnView | NConvert lists it as "Pegs"; what it reads is not stated |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -64,6 +64,7 @@ Not written yet.
 
 - XnView's list says only "Pegs"
 - nothing ties it to Pegasystems, so the row's name is doubtful
+- TrID has no definition for it.
 
 ## Sources
 

@@ -2,11 +2,11 @@
 id: pcr-image
 name: "PCR image"
 also_known_as: []
-kinds: ["text or character art"]
+kinds: ["raster"]
 extensions: ["pcr"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Keith P. Graham"]
 first_released: "<=1987"
 date_basis: "sourced"
 registry_ids:
@@ -16,7 +16,7 @@ registry_ids:
   loc: []
   dexvert: ["pcrImage"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["versions", "specification", "reverse engineering"]
 ---
 
@@ -31,6 +31,8 @@ PCR image files apparently start with bytes `'K' 'P' 'G' ?? ?? 0x10`.
 Compare to [PCR font](https://fileformats.archiveteam.org/wiki/PCR_font).
 
 Names other tools give it: `PCR Image`.
+
+TrID's definition, made from 4 files, uses the same bytes.
 
 ## Versions and variants
 
@@ -70,8 +72,8 @@ None found yet.
 
 ## Related formats
 
-- [OPTIKS](https://fileformats.archiveteam.org/wiki/OPTIKS)
-- [ICE (executable compression)](https://fileformats.archiveteam.org/wiki/ICE_(executable_compression)), for other software by the same author
+- [OPTIKS COM image](../o/optiks-com-image.md): a self-displaying picture made by the same program
+- [OPTIKS](https://fileformats.archiveteam.org/wiki/OPTIKS), at the ArchiveTeam wiki
 
 ## Technical specification
 
@@ -80,9 +82,12 @@ Not written yet.
 ## Open questions and notes
 
 - signature 'KPG' ?? ?? 0x10
+- An earlier version of this page put it under text or character art; the wiki describes a raster format.
+- No description of the compression was found. OPTIKS came with documentation (GR_EXT.DOC in version 2.20), which was not opened.
 
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/PCR_image>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PCR_image), CC0
 - [dexvert: `src/format/image/pcrImage.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/pcrImage.js)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (PCR image bitmap)

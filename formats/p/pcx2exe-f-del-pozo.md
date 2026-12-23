@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["exe"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["F. del Pozo"]
 first_released: "1995"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["pcx2exeFDelPozo"]
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["specification", "reverse engineering"]
 ---
 
 # PCX2EXE (F. del Pozo)
@@ -35,7 +35,7 @@ Names other tools give it: `PCX2EXE (F. del Pozo)`.
 
 ## Versions and variants
 
-None recorded yet.
+Only version 1.0 beta is known.
 
 ## What opens it
 
@@ -68,7 +68,7 @@ None found yet.
 
 ## Related formats
 
-None recorded yet.
+- [PCX](../p/pcx.md): what it converts from
 
 ## Technical specification
 
@@ -76,7 +76,7 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- Where the pixels and palette sit in the file has not been written down.
 
 ## Sources
 

@@ -3,10 +3,10 @@ id: pds4
 name: "PDS4"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: []
+extensions: ["xml"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["National Aeronautics and Space Administration"]
 first_released: "2013"
 date_basis: "sourced"
 registry_ids:
@@ -16,29 +16,27 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
+status: researched
 needs: ["versions"]
 ---
 
 # PDS4
 
-PDS4 is a format developed by NASA as the successor to [PDS](../p/pds.md).
-
-The fact that a "PDS4 Version 1.0" exists suggests that the "4" is supposed to be part of the format name, as opposed to a version number.
+NASA's current format for planetary science data, and the successor to [PDS](../p/pds.md). Each product is an XML label file with one or more plain data files beside it.
 
 ## How to recognise it
 
-Not recorded yet.
+The label is an XML file. The data files have no signature of their own.
 
 ## Versions and variants
 
-None recorded yet.
+The standard has been revised many times since version 1.0 of 2013; PDS keeps [all releases](https://pds.nasa.gov/datastandards/documents/). They were not compared.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GDAL | decodes the picture: raw or GeoTIFF data described by an XML label |
+| GDAL | reads and writes; raw or uncompressed GeoTIFF data; also tables; browse pictures in PNG or GeoTIFF from GDAL 3.14, reading only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -50,12 +48,7 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-- PDS4 Standards Reference: [Current version](http://pds.nasa.gov/pds4/doc/sr/current) - [All versions](http://pds.nasa.gov/pds4/doc/sr/)
-
-### More links
-
-- [PDS4 main page](http://pds.nasa.gov/pds4/about/)
-- [PDS4 Version 1.0 Functionality](http://pds.nasa.gov/pds4/about/currentFunction.shtml)
+- [PDS4 documents](https://pds.nasa.gov/datastandards/documents/), including the Standards Reference
 
 ## Samples
 
@@ -67,11 +60,12 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [PDS](../p/pds.md): versions 1 to 3
+- [ISIS3 cube](../u/usgs-isis3-cube.md): GDAL calls it part of the same family
 
 ## Technical specification
 
-Not written yet.
+The XML label describes the arrays in the data file: their size, the order of the axes and the type of each value.
 
 ## Open questions and notes
 

@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["pic", "clp"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["John Bridges, Microtex Industries"]
 first_released: "1985"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["pcPaint"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # PCPaint PIC
@@ -45,19 +45,23 @@ Names other tools give it: `PC Paint/Pictor bitmap`, `PC Paint Bitmap`, `piped p
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| PCPaint 1.0, 1.5 | 1984 | not this format: BSAVE files, see [PCPaint BSAVE](../p/pcpaint-bsave.md) | [Format description by Microtex, 9 February 1988](http://netghost.narod.ru/gff/vendspec/pictor/pictor.txt) |
+| PCPaint 2.0 | October 1985 | this format; 16-colour pictures stored as one plane of 4 bits | same |
+| Pictor 3.0 | not found | 16-colour pictures stored as separate planes | same |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| PC Paint Bitmap | not given | [x-fmt/170](https://pronom.nationalarchives.gov.uk/x-fmt/170) |
+The Encyclopedia of Graphics File Formats describes an earlier version of the header without video mode and palette fields. The makers' own description, which says it covers everything from PCPaint 2.0 to Pictor 3.1, does not mention one.
+
+PRONOM: [x-fmt/170](https://pronom.nationalarchives.gov.uk/x-fmt/170), PC Paint Bitmap.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ffmpeg | decodes the picture |
-| wuimg | decodes the picture |
-| deark | decodes the picture: most files of 8 bits or fewer; some rely on a palette that is not in the file |
+| ffmpeg | reads |
+| wuimg | reads |
+| deark | reads most files of 8 bits or fewer, and text screens; some files rely on a palette that is not in the file |
 | XnView | named in its format list, depth unknown |
 | pv (run by dexvert, dos) | another old program |
 
@@ -76,9 +80,6 @@ Not all of these have been checked against the table above.
   - [Pictor (v3.1b?)](http://cd.textfiles.com/nightowl/carrs/024A/PICTOR.ZIP)
   - [GRASP-four v0.10β](http://cd.textfiles.com/californiacollect/his030/graspedt.zip) - Includes Pictor (no clear version number)
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [deark](https://entropymine.com/deark/)
-- [FFmpeg](https://fileformats.archiveteam.org/wiki/FFmpeg)
 
 ## Documentation
 
@@ -112,7 +113,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Little-endian. The 17-byte header holds the mark 0x1234, the size and position, the number of bits and planes, a letter for the video mode, and the kind and length of the palette. The palette comes next, then the number of packed blocks, or 0 if the pixels are plain. Each block has its own length, unpacked length and marker byte; the marker introduces a run. Rows are stored from the bottom up, and planes one after another.
 
 What the ArchiveTeam wiki says:
 
@@ -146,3 +147,5 @@ None recorded yet.
 - [dexvert: `src/format/image/pcPaint.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/pcPaint.js)
 - [deark: `modules/pcpaint.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/pcpaint.c)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 316
+- [Format description by Microtex, 9 February 1988](http://netghost.narod.ru/gff/vendspec/pictor/pictor.txt)
+- [Encyclopedia of Graphics File Formats: Pictor](https://www.fileformat.info/format/pictor/egff.htm)

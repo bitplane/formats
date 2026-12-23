@@ -66,7 +66,7 @@ None found yet.
 - <http://cd.textfiles.com/pdasoftware/PILOT/> ...
   - E.g. [TRAVEL/](http://cd.textfiles.com/pdasoftware/PILOT/TRAVEL/), [ELECTRON/](http://cd.textfiles.com/pdasoftware/PILOT/INFO/ELECTRON/)
 - [imgvtopgm-2.0.tar.gz](https://sourceforge.net/projects/imgvtopgm/) → samples/*.pdb
-- [MemoWare](http://www.memoware.com/) → [Advanced search](http://www.memoware.com/?screen=advanced_search) → Search for "FireViewer" or "TinyViewer" format
+- [MemoWare](https://web.archive.org/web/20121227075221/http://www.memoware.com/) (archived copy) → [Advanced search](https://web.archive.org/web/20130114101615/http://memoware.com/?screen=advanced_search) (archived copy) → Search for "FireViewer" or "TinyViewer" format
 - [dexvert samples: palmDatabase](https://sembiance.com/fileFormatSamples/image/palmDatabase/)
 
 ## Original software

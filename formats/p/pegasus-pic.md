@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["pic", "kqp"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Pegasus Imaging"]
 first_released: "<=1995"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["versions", "reverse engineering"]
 ---
 
 # Pegasus PIC
@@ -42,7 +42,9 @@ No open reader for the full picture was found.
 
 | Program | What it does |
 |---|---|
-| Accusoft PICTools SDK (commercial) | needs a closed or Windows-only part: users say Seattle FilmWorks / Mystic .PIC and Konica .KQP are the same family |
+| PICTools (Accusoft) | read and wrote it; commercial, no longer sold |
+| XnView MP | reads files renamed to `.kqp`, once "Show all graphic formats" is on |
+| deark | listed by the ArchiveTeam wiki |
 
 This comes from an independent secondary source. No files have been opened to test it.
 
@@ -50,15 +52,14 @@ This comes from an independent secondary source. No files have been opened to te
 
 Not all of these have been checked against the table above.
 
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) (as "Konica Camera File")
 - [PICView 2](https://web.archive.org/web/19961108232018/http://jpg.com:80/zips/pv2.zip)
 - PICView v3.21 (Windows 3.x software): [Especial Internet: Lo Mejor Del Shareware](https://archive.org/details/especial-internet-lo-mejor-del-shareware) → WIN/GRAPHICS/PICVIEW.ZIP
 - [Graphic Workshop for Windows 1.1u](http://cd.textfiles.com/simtel/simtel9606/WIN3/GRAPHICS/GWSWN11U.ZIP) (Windows 3.x software)
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
-None found yet.
+- [Obsolete Thor: ePic](https://preservation.tylerthorsted.com/2024/07/05/epic/), July 2024: takes a file apart byte by byte
+- [Pegasus: ePIC](https://web.archive.org/web/19990224220644/http://www.jpg.com/imagetech_epic.htm), archived
 
 ## Samples
 
@@ -76,7 +77,9 @@ See also [KQP](../k/kqp.md).
 
 ## Related formats
 
-None recorded yet.
+- [KQP](../k/kqp.md): the same format, licensed to Konica
+- [Pegasus PIC2](../p/pegasus-pic2.md): the later format
+- [JPEG](../j/jpeg.md): most of a JPEG file sits inside
 
 ## Technical specification
 
@@ -113,4 +116,5 @@ The scale factor for the luminance table is (approximately?) the luminance code 
 - Date: <http://fileformats.archiveteam.org/wiki/Pegasus_PIC>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Pegasus_PIC), CC0
 - <https://newsgroup.xnview.com/viewtopic.php?p=172585>
-- data/p3/obtain/hits.json
+- <https://preservation.tylerthorsted.com/2024/07/05/epic/>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Pegasus PIC bitmap)

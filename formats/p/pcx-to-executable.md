@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["Birken Software"]
 first_released: "1993"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["samples", "reverse engineering"]
 ---
 
 # PCX-to-Executable
@@ -32,7 +32,7 @@ Undetermined. The generated files don't appear to have any deliberate signatures
 
 ## Versions and variants
 
-None recorded yet.
+Only version 1.00 is known.
 
 ## What opens it
 
@@ -59,7 +59,8 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [PCX](../p/pcx.md): stored whole inside the file
+- Three other programs called PCX2EXE: [Arminio Grgic](../p/pcx2exe-arminio-grgic.md), [F. del Pozo](../p/pcx2exe-f-del-pozo.md), [Mike Williams](../p/pcx2exe-mike-williams.md)
 
 ## Technical specification
 
@@ -77,7 +78,7 @@ A file made by v1.00 (unregistered) appears to consist of a 17891-byte executabl
 
 ## Open questions and notes
 
-None recorded yet.
+- If the wiki's description is right, no special decoder is needed: the PCX file can be cut out unchanged. No program was found that does it.
 
 ## Sources
 

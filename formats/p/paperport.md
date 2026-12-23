@@ -66,7 +66,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Visioneer Wikipedia article](https://en.wikipedia.org/wiki/Visioneer)
 - [General information on MAX files and the MAX to PDF Converter utility](http://nuance.custhelp.com/app/answers/detail/a_id/6327/~/general-information-on-max-files-and-the-max-to-pdf-converter-utility)
 - [Converting MAX to PDF (instructional video)](https://www.youtube.com/watch?v=e9Q05nxV_8Y)
-- [PaperPort User Guides](http://support.nuance.com/usersguides/default.asp?UsersGuidesProduct=paperport)
+- [PaperPort User Guides](http://support.nuance.com/usersguides/default.asp?UsersGuidesProduct=paperport) (dead link, no archived copy found)
 - [Paperman: `filemax.cpp`](https://github.com/sjg20/paperman/blob/master/filemax.cpp): the layout is written out in comments at the top
 
 ## Samples

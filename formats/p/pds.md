@@ -1,7 +1,7 @@
 ---
 id: pds
 name: "PDS"
-also_known_as: []
+also_known_as: ["PDS3"]
 kinds: ["scientific or geospatial"]
 extensions: ["img", "imq", "lbl", "pds"]
 mime_types: []
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["pds", "pds3"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: ["date"]
 ---
 
 # PDS
@@ -44,13 +44,20 @@ Names other tools give it: `PDS image bitmap`, `PDS (JPL) image data`, `Planetar
 
 ## Versions and variants
 
-None recorded yet.
+| Version | How the label begins | Source |
+|---|---|---|
+| 1 | `FILE_TYPE = IMAGE` in the example given | [Encyclopedia of Graphics File Formats](https://www.fileformat.info/format/pds/egff.htm) |
+| 2 | a line ending `= SFDU_LABEL`, or `PDS_VERSION_ID = PDS2` | same; [overview of 1995](http://www.textfiles.com/programming/FORMATS/pds_form.txt) |
+| 3 | `PDS_VERSION_ID = PDS3` | ArchiveTeam wiki |
+| 4 | a different format, see [PDS4](../p/pds4.md) | ArchiveTeam wiki |
+
+The last edition of the version 3 standard is 3.8, dated 27 February 2009 ([PDS](https://pds.nasa.gov/datastandards/pds3/standards/)).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GDAL | decodes the picture: "most PDS imagery configurations" |
+| GDAL | reads most picture layouts, with map position; no writing |
 | pdsTransformTool | separate converter |
 | XnView | named in its format list, depth unknown |
 | imageAlchemy (run by dexvert, dos) | another old program |
@@ -61,16 +68,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 Not all of these have been checked against the table above.
 
-- [Image_Alchemy](https://fileformats.archiveteam.org/wiki/Image_Alchemy)
 - [PDS3 Transform Tool](http://pds.nasa.gov/pds4/software/transform/current/) (Java binary)
 
 ## Documentation
 
-- [PDS Standards Reference](http://pds.nasa.gov/tools/standards-reference.shtml)
-
-### More links
-
-- [PDS File Format Summary](https://www.fileformat.info/format/pds/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
+- [PDS3 Standards Reference 3.8](https://pds.nasa.gov/datastandards/pds3/standards/), NASA, 2009
+- [PDS File Format Summary](https://www.fileformat.info/format/pds/egff.htm), from the Encyclopedia of Graphics File Formats
 - [Planetary Data System web site](http://pds.nasa.gov/)
 - [PDS overview (1995)](http://www.textfiles.com/programming/FORMATS/pds_form.txt)
 
@@ -95,11 +98,11 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+The label is text made of `NAME = VALUE` lines, ending with `END`. It gives the record length, the record at which the picture starts (`^IMAGE`), the number of lines and samples, and the bits per sample. The picture is plain binary data, in the same file after the label or in a file of its own. The standard's appendix I lists the compression methods.
 
 ## Open questions and notes
 
-None recorded yet.
+- The encyclopedia's oldest reference is a JPL document of 1988, so the format is at least that old.
 
 ## Sources
 

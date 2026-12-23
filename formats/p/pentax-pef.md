@@ -6,7 +6,7 @@ kinds: ["camera raw"]
 extensions: ["pef", "ptx"]
 mime_types: ["image/x-pentax-pef", "image/x-ptx"]
 platforms: []
-developers: []
+developers: ["Pentax"]
 first_released: "2003"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["pentaxRaw"]
 opened_by: "library"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Pentax PEF
@@ -32,21 +32,18 @@ Names other tools give it: `Pentax RAW image`.
 
 ## Versions and variants
 
-As PRONOM lists them:
+The data inside changes with the camera, but the format has no version numbers. Early models without this format are read by file size only: LibRaw has entries for the Optio S, S4 and 750Z.
 
-| Name | Version | PRONOM |
-|---|---|---|
-| Pentax PEF Image File | not given | [fmt/1781](https://pronom.nationalarchives.gov.uk/fmt/1781) |
+PRONOM: [fmt/1781](https://pronom.nationalarchives.gov.uk/fmt/1781), Pentax PEF Image File. It says use of the format has declined since DNG came out.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | ImageMagick | reads, with conditions |
-| LibRaw | decodes the picture |
+| LibRaw | reads, including compressed files and four-shot pixel shift pictures; no writing |
 | abydosconvert | decodes the picture |
 | darktable_cli | separate converter |
-| ImageMagick (via dexvert) | separate converter |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -63,6 +60,7 @@ Not all of these have been checked against the table above.
 
 - [ExifTool: Pentax Tags](https://exiftool.org/TagNames/Pentax.html)
 - [Pentax MakerNote Values](https://exiftool.org/makernote_types.html#Pentax)
+- [libopenraw: Pentax PEF](https://libopenraw.pages.freedesktop.org/formats/pef/)
 
 ## Samples
 
@@ -81,11 +79,12 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [TIFF](../t/tiff.md): the container
+- [DNG](../d/dng.md): the other raw format Pentax cameras write
 
 ## Technical specification
 
-Not written yet.
+A TIFF file with a Pentax maker note. The sensor data is marked with TIFF compression number 65535 when it uses Pentax's own coding, which LibRaw decodes as a Huffman code of differences between neighbouring pixels.
 
 ## Open questions and notes
 
@@ -99,3 +98,5 @@ Not written yet.
 - [dexvert: `src/format/image/pentaxRaw.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/pentaxRaw.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 333
 - <https://pillow.readthedocs.io/en/latest/handbook/third-party-plugins.html>
+- [LibRaw: `src/metadata/tiff.cpp`](https://github.com/LibRaw/LibRaw/blob/2dba47617082c23ac149d4840457c468f0f5e632/src/metadata/tiff.cpp#L2339)
+- [LibRaw: `src/decoders/decoders_dcraw.cpp`](https://github.com/LibRaw/LibRaw/blob/2dba47617082c23ac149d4840457c468f0f5e632/src/decoders/decoders_dcraw.cpp#L802)

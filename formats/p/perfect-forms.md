@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["frm"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "~1992"
-date_basis: "unsourced estimate"
+platforms: ["DOS"]
+developers: ["Expert Software"]
+first_released: "1990"
+date_basis: "sourced"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,21 +16,24 @@ registry_ids:
   loc: []
   dexvert: ["perfectForms"]
 opened_by: "AI-written decoder only"
-status: draft
-needs: ["date", "versions", "specification", "reverse engineering"]
+status: researched
+needs: ["reverse engineering"]
 ---
 
 # Perfect Forms
 
-No description yet.
+A business form drawn with Perfect Forms, a cheap DOS program from Expert Software. The page is made of text characters and boxes, not pixels.
 
 ## How to recognise it
 
-Names other tools give it: `Perfect Forms Form`.
+From TrID: version 1.0 files have three zeros at offset 3 and then `FRM`. Version 3.0 files begin `56 00` and have `M` at offset 4.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 1.0 | 1990 | 127-byte header and a plain page of characters | [WinWorld](https://winworldpc.com/product/expert-perfect-forms/10); TrID; dexvert |
+| 3.0 | not found | smaller header, run-length coding | TrID; dexvert |
 
 ## What opens it
 
@@ -42,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [dexvert's notes on the layout](https://github.com/Sembiance/dexvert/blob/master/bin/vibe2svg/perfectForms/perfectForms.txt), written by AI from sample files
 
 ## Samples
 
@@ -50,9 +53,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-- Expert Perfect Forms 1.0 (1990); DOS or Windows, not stated which; full program
-- Where: Expert Perfect Forms 1.0 (1990) is on WinWorld
-- Best starting point available: a program that writes it
+- [Expert Perfect Forms 1.0](https://winworldpc.com/product/expert-perfect-forms/10), DOS, 1990
 
 ## Related formats
 
@@ -60,7 +61,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+This comes from AI-written notes based on samples, with no other source to check it against. The page is a grid of characters from the IBM PC character set (code page 437). In the newer kind the header gives the number of rows, halved, and of columns, then a title and settings; in the page data, `08` is followed by a character and a repeat count.
 
 ## Open questions and notes
 
@@ -68,6 +69,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: <https://winworldpc.com/product/expert-perfect-forms/10>
 - [dexvert: `bin/vibe2svg/perfectForms/perfectForms.txt`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2svg/perfectForms/perfectForms.txt)
 - <https://winworldpc.com/product/expert-perfect-forms/10>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Perfect Forms Form)

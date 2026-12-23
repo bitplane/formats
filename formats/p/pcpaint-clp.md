@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["clp"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["John Bridges, Microtex Industries"]
 first_released: "~1985"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # PCPaint CLP
@@ -32,13 +32,13 @@ Not recorded yet.
 
 ## Versions and variants
 
-None recorded yet.
+The header is 11 or 13 bytes long. Nobody has recorded which program versions wrote which.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture |
+| deark | reads; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -47,7 +47,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [PCPaint 3.1](http://www.shdon.com/software/pcpaint)
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
@@ -66,11 +65,12 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [PCPaint PIC](../p/pcpaint-pic.md): the full-picture format of the same programs
+- [PCPaint BSAVE](../p/pcpaint-bsave.md): the earliest PCPaint format
 
 ## Technical specification
 
-Not written yet.
+A small header gives the file size, the picture size and position, and codes for the number of bits and planes. The pixels follow, either plain or as one run-length block of the same kind as in PCPaint PIC.
 
 What the ArchiveTeam wiki says:
 
@@ -94,3 +94,4 @@ None recorded yet.
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PCPaint_CLP), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt)
+- [deark: `modules/pcpaint.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/pcpaint.c)

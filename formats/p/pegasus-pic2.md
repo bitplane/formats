@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["pic"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Pegasus Imaging"]
 first_released: "<=1998?"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["specification", "reverse engineering"]
 ---
 
 # Pegasus PIC2
@@ -32,9 +32,11 @@ PIC2 files start with ASCII signature "`PIC2`". The next byte might always be `0
 
 The string "`JPGE`" appears somewhere near the beginning of the file, with byte `0x05` appearing 5 bytes before it. In known files, it's observed to be at offset 22, but more than likely it's allowed to be somewhere else.
 
+TrID's definition, made from 37 files, looks for `50 49 43 32 01 08 00 00 00 64 00 01 00` at the start.
+
 ## Versions and variants
 
-None recorded yet.
+No versions are recorded.
 
 ## What opens it
 
@@ -105,6 +107,7 @@ Technical note: PIC2 apparently uses nonstandard JPEG segment type 0xb9 for its 
 
 - PNGCrushCS's Pic2 entry reads raw RGB behind a "PIC2" header and gives no source for it, so it is not credited
 - Other work: PNGCrushCS open issue #572 (Pegasus PIC (PIC/PIC2 JPEG variants))
+- Accusoft's programmer's guide names a header file, PIC2FILE.H, and describes a list of tagged packets that looks like the segments above: one byte of type, four bytes of length, then the data.
 
 ## Sources
 
@@ -112,4 +115,4 @@ Technical note: PIC2 apparently uses nonstandard JPEG segment type 0xb9 for its 
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Pegasus_PIC2), CC0
 - <https://help.accusoft.com/PICTools/ProgrammersReference/Overview.html>
 - <https://help.accusoft.com/PICTools/PICToolsAIMToolsProgrammersGuide.pdf>
-- data/p3/obtain/hits.json
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Pegasus PIC2 bitmap)

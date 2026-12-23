@@ -6,8 +6,8 @@ kinds: ["raster"]
 extensions: ["pcx", "pcc"]
 mime_types: ["image/vnd.zbrush.pcx", "image/x-pcx"]
 platforms: ["DOS"]
-developers: []
-first_released: "~1984"
+developers: ["ZSoft"]
+first_released: "1985"
 date_basis: "sourced"
 registry_ids:
   just_solve: "PCX"
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["pcx"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # PCX
@@ -32,15 +32,15 @@ Names other tools give it: `PCX bitmap`, `piped pcx sequence (pcx_pipe)`, `Zsoft
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version byte | Program | What changed | PRONOM |
+|---|---|---|---|
+| 0 | PC Paintbrush 2.5 | fixed EGA colours | [fmt/86](https://pronom.nationalarchives.gov.uk/fmt/86) |
+| 2 | PC Paintbrush 2.8 | palette in the header | [fmt/87](https://pronom.nationalarchives.gov.uk/fmt/87) |
+| 3 | PC Paintbrush 2.8 | no palette | [fmt/88](https://pronom.nationalarchives.gov.uk/fmt/88) |
+| 4 | PC Paintbrush for Windows | not stated | [fmt/89](https://pronom.nationalarchives.gov.uk/fmt/89) |
+| 5 | PC Paintbrush 3.0 | 256-colour palette at the end of the file; 24-bit colour | [fmt/90](https://pronom.nationalarchives.gov.uk/fmt/90) |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| PCX | 0 | [fmt/86](https://pronom.nationalarchives.gov.uk/fmt/86) |
-| PCX | 2 | [fmt/87](https://pronom.nationalarchives.gov.uk/fmt/87) |
-| PCX | 3 | [fmt/88](https://pronom.nationalarchives.gov.uk/fmt/88) |
-| PCX | 4 | [fmt/89](https://pronom.nationalarchives.gov.uk/fmt/89) |
-| PCX | 5 | [fmt/90](https://pronom.nationalarchives.gov.uk/fmt/90) |
+From [ZSoft's manual](https://www.martinreddy.net/gfx/2d/PCX.txt) of 1988, with version 4 and 24-bit colour from [Wikipedia](https://en.wikipedia.org/wiki/PCX). [DCX](../d/dcx.md) is a container for several PCX pictures.
 
 ## What opens it
 
@@ -54,7 +54,6 @@ As PRONOM lists them:
 | ffmpeg | decodes the picture |
 | iio2png | decodes the picture |
 | wuimg | decodes the picture |
-| ImageMagick (via dexvert) | separate converter |
 | GIMP | separate converter |
 | imconv (SDSC) | separate converter |
 | tkimgConvert | separate converter |
@@ -67,13 +66,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 Not all of these have been checked against the table above.
 
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick)
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): ppmtopcx, pcxtoppm
 - [IrfanView](https://www.irfanview.com/) (may require PlugIns package)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [FFmpeg](https://fileformats.archiveteam.org/wiki/FFmpeg)
-- [deark](https://entropymine.com/deark/)
 - [abydos](http://snisurset.net/code/abydos/)
 - [Applications for Windows 1.x and 2.x](http://toastytech.com/guis/win1x2x.html) ("For historical preservation")
   - [{PC Paintbrush for Windows} v1.05](http://toastytech.com/guis/PC%20Paintbrush%20for%20Windows%201.05%20(3.5).zip) (for Windows 1.x and 2.x)
@@ -127,7 +121,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Little-endian. A 128-byte header, then the pixels, then sometimes a palette. Each row holds its colour planes one after another, with an even number of bytes each. A byte with its top two bits set is a run: the other six bits are the count, and the next byte is repeated. Any other byte stands for itself. A 256-colour palette is the last 769 bytes of the file, beginning with the value 12.
 
 What the ArchiveTeam wiki says:
 
@@ -179,9 +173,10 @@ None recorded yet.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/PCX>
+- Date: <https://en.wikipedia.org/wiki/PCX>. PRONOM gives the same year; the ArchiveTeam wiki says about 1984
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PCX), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 565
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html) ffmpeg decoder/demuxer list
 - [dexvert: `src/format/image/pcx.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/pcx.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 507
+- <https://www.martinreddy.net/gfx/2d/PCX.txt>
