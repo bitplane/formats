@@ -108,7 +108,7 @@
 | 1984 | [SHP (Loadstar)](formats/s/shp-loadstar.md) | shp | raster | open tool |
 | 1984 | [Sinclair QL screen](formats/s/sinclair-ql-screen.md) |  | raster | open tool |
 | 1984 | [TGA](formats/t/tga.md) | tga icb vda vst | raster | library |
-| ~1984 | [The Newsroom](formats/t/the-newsroom.md) | nsr | raster | PNGCrushCS only |
+| ~1984 | [The Newsroom](formats/t/the-newsroom.md) | nsr ph bn | raster | PNGCrushCS only |
 | 1984 | [The Print Shop](formats/t/the-print-shop.md) | nam dat pnm pog | raster | open tool |
 | ~1984 | [TRS-80 Color Computer CLP / MAX / P11](formats/t/trs-80-color-computer-clp-max-p11.md) | clp max p41 pix p11 grf | raster | open tool |
 | 1985 | [ACR-NEMA 1.0 / 2.0](formats/a/acr-nema-1-0-2-0.md) | acr ima | scientific or geospatial | open tool |
@@ -551,7 +551,7 @@
 | 1990 | [PowerPoint embedded images (PPT / PPS)](formats/p/powerpoint-embedded-images.md) | ppt pps | document, catalogue or container | closed program only |
 | ~1990 | [Princeton Instruments SPE](formats/p/princeton-instruments-spe.md) | spe | scientific or geospatial | open tool |
 | 1990 | [PrintPartner](formats/p/printpartner.md) | gph | raster | open tool |
-| 1990 | [Professional Draw](formats/p/professional-draw.md) | pdraw clips | vector | nothing found |
+| 1990 | [Professional Draw](formats/p/professional-draw.md) | pdraw page clips pdfont | vector | library |
 | 1990 | [PSD](formats/p/psd.md) | psd | raster | library |
 | ~1990 | [RenderMan zfile](formats/r/renderman-zfile.md) | z zfile | raster | open tool |
 | ?1990 | [RLI](formats/r/rli.md) | rli | raster | nothing found |
@@ -570,6 +570,7 @@
 | ?1990 | [TG4 (Image Machines)](formats/t/tg4-image-machines.md) | tg4 | raster | closed program only |
 | 1990 | [Tgif](formats/t/tgif.md) | obj sym | vector | open tool |
 | ~1990 | [TI calculator picture](formats/t/ti-calculator-picture.md) | 73i 82i 83i 85i 86i 89i 92i 8xi 8ci 8ca 9xi v2i | raster | open tool |
+| <=1990 | [TIFF Class F (TIFF-F)](formats/t/tiff-class-f.md) | tif | fax or scanned page | library |
 | ~1990 | [UYVY / PAL raw YUV 4:2:2](formats/u/uyvy-pal-raw-yuv-4-2-2.md) | uyvy pal | raster | library |
 | 1990 | [VEGX](formats/v/vegx.md) | vgx egx | raster | nothing found |
 | 1990 | [VIFF](formats/v/viff.md) | xv viff | raster | library |
@@ -848,8 +849,6 @@
 | ~1993 | [Structured Fax File](formats/s/structured-fax-file.md) | sff | fax or scanned page | open tool |
 | 1993 | [The Icon Librarian](formats/t/the-icon-librarian.md) | ilg til | icon or cursor | nothing found |
 | 1993 | [ThumbsPlus database](formats/t/thumbsplus-database.md) | dat idx tud tux tdb td4 tpdb8 | document, catalogue or container | nothing found |
-| ?1993 | [Tiare GRA](formats/t/tiare-gra.md) | gra | raster | open tool |
-| ~1993 | [TIFF Class F (TIFF-F)](formats/t/tiff-class-f.md) | tif | fax or scanned page | library |
 | 1993 | [TIFF/IT](formats/t/tiff-it.md) | tiff tif | raster | library |
 | 1993 | [Top Draw](formats/t/top-draw.md) | tdr tds | vector | nothing found |
 | 1993 | [Trzmiel](formats/t/trzmiel.md) | cpr | raster | open tool |
@@ -1029,6 +1028,7 @@
 | ~1995 | [Teeny Weeny Games graphics](formats/t/teeny-weeny-games-graphics.md) | gra | game graphics, sprite or bitmap font | nothing found |
 | ~1995 | [The Civil War sprite library](formats/t/the-civil-war-sprite-library.md) | spr | game graphics, sprite or bitmap font | nothing found |
 | ?1995 | [Thumbnail TNL](formats/t/thumbnail-tnl.md) | tnl | raster | nothing found |
+| <=1995 | [Tiare GRA](formats/t/tiare-gra.md) | gra | raster | open tool |
 | ?1995 | [Tricolor RGB](formats/t/tricolor-rgb.md) | 3 | raster | open tool |
 | ~1995 | [Ulead pattern](formats/u/ulead-pattern.md) | pst | texture | closed program only |
 | ~1995 | [Unisoku STM](formats/u/unisoku-stm.md) | dat hdr | scientific or geospatial | open tool |
