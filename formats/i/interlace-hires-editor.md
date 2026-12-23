@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["ihe"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Interlace Hires Editor
@@ -26,31 +26,23 @@ Interlace Hires Editor is a graphics program for the Commodore 64.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.ihe`. Files are exactly 16,194 bytes long (RECOIL).
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: two one-colour frames |
+| RECOIL | decodes the picture; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [Interlace Hires Editor v1.0](http://www.pouet.net/prod.php?which=30804)
+None found yet.
 
 ## Samples
 
@@ -58,7 +50,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Interlace Hires Editor 1.0](http://www.pouet.net/prod.php?which=30804), Commodore 64
 
 ## Related formats
 
@@ -66,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: two pictures of 320 by 200 pixels, at offsets 2 and 8,194, that are shown in turn. They have one bit per pixel and no colours of their own.
 
 ## Open questions and notes
 

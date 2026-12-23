@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["iwc"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["WaveL Software"]
 first_released: "<=2001"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # IWC (WaveL)
@@ -32,27 +32,17 @@ Files begin with the ASCII string "`IWC`".
 
 ## Versions and variants
 
-None recorded yet.
+PNGCrushCS knows version 1.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: own decoder; not independently checked |
-| XnView | needs a closed or Windows-only part |
-
-PNGCrushCS says its layout came from: vendor's own software (the WaveL applet).
+| PNGCrushCS (C#) | reads and writes; layout worked out from the makers' own viewer |
+| XnView | named in its format list, depth unknown |
+| Konvertor | listed by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [WaveL Java-Applet](http://www.wavelsoftware.com/java.htm)
-- [WaveL CompressIt v1.2](http://www.wavelsoftware.com/comprsit.zip)
 
 ## Documentation
 
@@ -64,7 +54,7 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- [WaveL CompressIt 1.2](http://www.wavelsoftware.com/comprsit.zip), Windows; the address was not checked
 
 ## Related formats
 
@@ -72,7 +62,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From PNGCrushCS, which is the only source: little-endian. `IWC`, a version byte, the width, height, number of steps and quality, then scale numbers for each step. The picture is changed into brightness and colour, then into waves, and packed with a code that adapts to the data.
 
 ## Open questions and notes
 

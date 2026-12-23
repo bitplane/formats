@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["mos", "tis", "tiz"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["BioWare"]
 first_released: "1998"
 date_basis: "sourced"
 registry_ids:
@@ -16,36 +16,45 @@ registry_ids:
   loc: []
   dexvert: ["infinityEngineGraphic", "infinityEngineTileset"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Infinity Engine MOS / TIS
 
-No description yet.
+Picture formats of the Infinity Engine, the base of games such as Baldur's Gate. MOS holds one large picture. TIS holds the squares from which a map is built.
 
 ## How to recognise it
 
-Names other tools give it: `Infinity Engine graphic`, `Infinity Engine compressed graphic`, `Infinity Engine tileset`, `Infinity Engine Tileset (Compressed)`, `Infinity Engine compressed Tileset`.
+MOS files begin with `MOS V1`, with spaces after the name, or `MOSC` if they are packed.
+
+Names other tools give it: `Infinity Engine graphic`, `Infinity Engine tileset`.
 
 ## Versions and variants
 
-None recorded yet.
+| Kind | What it is | Source |
+|---|---|---|
+| MOS V1 | squares with 256 colours each | IESDP |
+| MOSC V1 | the same, packed with zlib | IESDP |
+| MOS V2 | the pictures are in other files (PVRZ) | GemRB |
+| TIS with palette | squares with 256 colours each | IESDP |
+| TIS with PVRZ | only for the Enhanced Edition games | IESDP |
+| TIZ | packed TIS | dexvert |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| vibe2png (AI-written decoder in dexvert) | decodes the picture |
-| vibeExtract (AI-written decoder in dexvert) | decodes the picture |
-| GemRB | decodes the picture: hand-written readers for MOS V1, compressed MOS and MOS V2, and for TIS with a palette or PVR pages |
-| Near Infinity | decodes the picture: Java; reads MOS V1 pixels |
+| [GemRB](https://github.com/gemrb/gemrb) (C++) | decodes MOS V1, MOSC and V2, and both kinds of TIS |
+| [Near Infinity](https://github.com/NearInfinityBrowser/NearInfinity) (Java) | decodes MOS V1 |
+| dexvert | AI-written decoders for both |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/Baldur's_Gate_(video_game)>
+- [IESDP: MOS](https://gibberlings3.github.io/iesdp/file_formats/ie_formats/mos_v1.htm)
+- [IESDP: TIS](https://gibberlings3.github.io/iesdp/file_formats/ie_formats/tis_v1.htm)
 
 ## Samples
 
@@ -54,7 +63,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- Baldur's Gate (1998) and other games
 
 ## Related formats
 
@@ -62,7 +71,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From IESDP: a MOS file has a header with the size and the number of squares, then a palette for each square, then the places of the pixels, then the pixels with one byte each. A TIS file has for each square a palette of 256 colours and 64 by 64 plain pixels.
 
 ## Open questions and notes
 
@@ -73,5 +82,6 @@ None recorded yet.
 - Date: <https://en.wikipedia.org/wiki/Baldur's_Gate_(video_game)>
 - [dexvert: `src/format/image/infinityEngineGraphic.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/infinityEngineGraphic.js)
 - [dexvert: `src/format/image/infinityEngineTileset.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/infinityEngineTileset.js)
-- `sources/p3/misc/gemrb_mos.cpp` (survey file; public link needed) (github.com/gemrb/gemrb)
-- `sources/p3/misc/near.md` (survey file; public link needed) (github.com/NearInfinityBrowser/NearInfinity)
+- [IESDP: MOS](https://gibberlings3.github.io/iesdp/file_formats/ie_formats/mos_v1.htm)
+- [IESDP: TIS](https://gibberlings3.github.io/iesdp/file_formats/ie_formats/tis_v1.htm)
+- [Wikipedia: Infinity Engine](https://en.wikipedia.org/wiki/Infinity_Engine)

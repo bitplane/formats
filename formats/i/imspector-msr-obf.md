@@ -16,33 +16,34 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # Imspector MSR / OBF
 
-No description yet.
+Formats of Imspector, a program for light microscopes. OBF holds the measured data. MSR is the program's own file: it is built like OBF, with extra data that only Imspector understands.
 
 ## How to recognise it
 
-Not recorded yet.
+Files begin with `OMAS_BF`, a line feed and `FF FF`.
 
 ## Versions and variants
 
-None recorded yet.
+The file has a version number. The makers say that older and newer programs can read each other's files. A still older format, `.dbl`, came before OBF.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Bio-Formats | decodes the picture: its source reads the pixels, plain or zlib-packed; other packings refused |
+| Bio-Formats (Java) | reads the pixels, plain or packed with zlib |
+| the makers' OmasIo library | reads and writes OBF |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://bio-formats.readthedocs.io/en/stable/supported-formats.html>
+- [Imspector documentation: file format](https://imspectordocs.readthedocs.io/en/latest/fileformat.html)
 
 ## Samples
 
@@ -50,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- Imspector, Windows (not looked for)
 
 ## Related formats
 
@@ -58,7 +59,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From the makers: little-endian. A header points to the first stack of data. Each stack has its own header, which begins with `OMAS_BF_STACK`. It has the number of dimensions, the size of each, the kind of number, the packing, and the place of the next stack.
 
 ## Open questions and notes
 
@@ -67,4 +68,5 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- `sources/p3/bf/OBFReader.java` (survey file; public link needed) (github.com/ome/bioformats)
+- [Imspector documentation: file format](https://imspectordocs.readthedocs.io/en/latest/fileformat.html)
+- [Bio-Formats: OBFReader.java](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/OBFReader.java)

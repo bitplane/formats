@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["ing"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # ING 15
@@ -26,25 +26,19 @@ ING 15 is a graphics format for Atari computers with an unknown origin.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.ing`. Files are 16,052 bytes long (dexvert). There is no signature.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: same layout as InterPainter |
+| RECOIL | decodes the picture; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
@@ -56,15 +50,15 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
-None recorded yet.
+- [InterPainter](../i/interpainter.md): the same layout
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: the same as [InterPainter](../i/interpainter.md). Two pictures of 8,000 bytes each are shown in turn, and the colours are at offset 16,000.
 
 ## Open questions and notes
 

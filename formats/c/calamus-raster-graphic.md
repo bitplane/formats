@@ -116,7 +116,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/Calamus_(software)>
+- Date: <https://en.wikipedia.org/wiki/Calamus_%28software%29>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Calamus_Raster_Graphic), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 146 (marked experimental)
 - [dexvert: `src/format/image/crg.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/crg.js)

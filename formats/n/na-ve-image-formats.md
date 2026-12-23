@@ -1,12 +1,12 @@
 ---
 id: na-ve-image-formats
 name: "Naïve Image Formats"
-also_known_as: []
+also_known_as: ["NIE", "NII", "NIA"]
 kinds: ["raster"]
 extensions: ["nie", "nii", "nia"]
 mime_types: ["image/nie", "image/nii", "image/nia"]
 platforms: []
-developers: []
+developers: ["Google (Wuffs project)"]
 first_released: "2018 (draft)"
 date_basis: "sourced"
 registry_ids:
@@ -16,20 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["naiveNIA", "naiveNIE"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: ["samples"]
 ---
 
 # Naïve Image Formats
 
-The Naïve Image Formats are a set of simple uncompressed raster image and animation file formats. They are loosely associated with Google's [Wuffs](https://fileformats.archiveteam.org/wiki/Wuffs) programming language. As of 2019-12, the specifications are a work in progress.
-
-The formats are potentially usable as intermediate or "neutral" formats, similar to the [Netpbm formats](https://fileformats.archiveteam.org/wiki/Netpbm_formats) or [farbfeld](../f/farbfeld.md).
-
-There are three formats:
-- NIE - Still image
-- NII - Animated image, out-of-band frames
-- NIA - Animated image, in-band frames
+Three very simple formats without packing, from the Wuffs project at Google. NIE is for single pictures. NIA and NII are for animations. They are meant for passing pictures between programs.
 
 ## How to recognise it
 
@@ -42,30 +35,22 @@ Names other tools give it: `Naive Image format NIA animated bitmaps`, `deark: ni
 
 ## Versions and variants
 
-None recorded yet.
+There is only version 1. The description is still called a draft, "as of November 2021", and could change.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture: its source reads NIE, NII and NIA; the footer of the last two is ignored |
-| abydosconvert | decodes the picture: marked "Partial" on its own list |
+| [Wuffs](https://github.com/google/wuffs) | the owner's own project |
+| [deark](https://entropymine.com/deark/) | reads NIE, NII and NIA; skips the end part of the last two |
+| [abydos](http://snisurset.net/code/abydos/) | reads; marked "Partial" on its own list |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [deark](https://entropymine.com/deark/)
-
 ## Documentation
 
-- [nie-spec.md](https://github.com/google/wuffs/blob/master/doc/spec/nie-spec.md)
-
-### More links
-
-- [Naïve Image Formats (NIE, NII, NIA) Related Work](https://github.com/google/wuffs/blob/master/doc/spec/nie-related-work.md)
+- [Naïve Image Formats](https://github.com/google/wuffs/blob/main/doc/spec/nie-spec.md), the full specification
+- [Related work](https://github.com/google/wuffs/blob/main/doc/spec/nie-related-work.md): how the formats compare with others
 
 ## Samples
 
@@ -78,11 +63,24 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [farbfeld](../f/farbfeld.md): the same idea
+- [PBM, PGM and PPM](../p/pbm-pgm-ppm.md): older simple formats
 
 ## Technical specification
 
-Not written yet.
+A NIE file has 16 bytes of header and then the pixels. Little-endian.
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 4 | `6E C3 AF 45` ("nïE") |
+| 4 | 1 | `FF`, version 1 |
+| 5 | 1 | `b`: the order is blue, green, red, transparency |
+| 6 | 1 | `n` or `p`: whether the colours were already multiplied by the transparency |
+| 7 | 1 | `4` or `8` bytes per pixel |
+| 8 | 4 | width |
+| 12 | 4 | height |
+
+NIA holds a list of times, each with a whole NIE picture. NII holds only the times, and the pictures are elsewhere. Times are counted in 1/705,600,000 of a second.
 
 ## Open questions and notes
 
@@ -90,7 +88,8 @@ None recorded yet.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/Na%C3%AFve_Image_Formats>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Na%C3%AFve_Image_Formats), CC0
 - [deark: `modules/nie.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/nie.c)
 - [abydos' format list](http://snisurset.net/code/abydos/)
+- Date: <https://fileformats.archiveteam.org/wiki/Na%C3%AFve_Image_Formats>
+- [Naïve Image Formats](https://github.com/google/wuffs/blob/main/doc/spec/nie-spec.md)

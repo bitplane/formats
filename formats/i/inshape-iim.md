@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["iim"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # InShape IIM
@@ -32,32 +32,28 @@ Names other tools give it: `InShape IIM bitmap`, `deark: iim`, `Inshape :iim:`.
 
 ## Versions and variants
 
-None recorded yet.
+| Type | Picture | Source |
+|---|---|---|
+| 0 | black and white | AtariForumWiki |
+| 1 | 256 greys | AtariForumWiki |
+| 4 | 24 bits | AtariForumWiki |
+| 5 | 32 bits, with transparency | AtariForumWiki |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
+| RECOIL | decodes the picture; read only |
 | deark | decodes the picture |
 | wuimg | decodes the picture |
-| RECOIL | decodes the picture: header IS_IMAGE; one-colour, grey and colour kinds |
 | XnView | named in its format list, depth unknown |
+| Konvertor, Rest7 Online Image Converter | listed by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [Rest7 Online image converter](http://imageconverter.rest7.com/)
-- [deark](https://entropymine.com/deark/)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-None found yet.
+- [AtariForumWiki: InShape](https://temlib.org/AtariForumWiki/index.php/InShape_file_format)
 
 ## Samples
 
@@ -66,7 +62,7 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- InShape, Atari TT and Falcon; a demo is at [cd.textfiles.com](http://cd.textfiles.com/crawlycrypt2/crm_demo/inshape/)
 
 ## Related formats
 
@@ -74,7 +70,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From the AtariForumWiki: big-endian. `IS_IMAGE`, the type, the bits per pixel (sometimes wrong), the width and the height (2 bytes each). The plain pixels start at offset 16.
 
 ## Open questions and notes
 
@@ -88,3 +84,4 @@ None recorded yet.
 - [dexvert: `src/format/image/iim.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/iim.js)
 - [recoil: `recoil.fu` line 14613](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L14613)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 212
+- [AtariForumWiki: InShape](https://temlib.org/AtariForumWiki/index.php/InShape_file_format)

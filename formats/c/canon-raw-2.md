@@ -71,39 +71,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Technical specification
 
-Not written yet.
+From the ArchiveTeam wiki, checked where possible against LibRaw's source. The file is a TIFF file with four parts, called IFD0 to IFD3. The usual TIFF header has 8 bytes. After it come the letters `CR`, the version (2 and 0) and the place of IFD3, 4 bytes. IFD0 leads to the camera settings (Exif). IFD3 holds the values of the sensor.
 
-What the ArchiveTeam wiki says:
-
-### Organization
-
-Canon CR2 files are TIFF files. All is organised in a TIFF / IFD file.
-
-On of the differentiation with the CR2 files is that they have a header before the IFD0. This does not violate the TIFF spec. 
-
-| offset | length | description |
-|---|---|---|
-| 0 | 8 | TIFF header |
-| 8 | 2 | literal 'CR' |
-| 10 | 1 | major version (2) |
-| 11 | 1 | minor version (0) |
-| 12 | 4 | (long) for the offset of the IFD3 that contain the RAW data. (in the TIFF byte order) |
-
-Exif is attached to the ExifIFD of IFD0. The CFA data is in IFD3.
-
-### Compression
-
-Canon CR2 files use the old original [Lossless JPEG](../l/lossless-jpeg.md) standard for the RAW data. The same used by [Adobe DNG](../d/dng.md).
-
-The width dimension specified in the JPEG stream is actually half the reality because it takes into account 2 channels per sample (the dimension of the CFA pattern).
-
-350D, 5D and 30D files have a different layout. IFD3 (where the CFA is located) has the tag 0xc640 that contains 3 SHORT. 1, x, y. x is the number of column of the first "slice" of the image, y is for the second "slice". I don't know what the 1 mean.
-
-The slicing means that the output scanlines have to be reorganised as they are shorter to have a top -> bottom then left -> right, a bit like columns of text. (TODO: do a nice diagram)
-
-### Modified files
-
-Apparently Canon's proprietary software modifies the RAW file. Other proprietary software seems to choke on said modified files (https://web.archive.org/web/20150512011452/http://www.prophotohome.com/forum/raw-photo-processing-software-technique/62864-cr2-raws-converted-dpp-won-t-open-aperture.html).
+These values are packed with the old [Lossless JPEG](../l/lossless-jpeg.md) method, as in [DNG](../d/dng.md). The JPEG header counts two values as one pixel, so the width it gives is half of the real one. Some cameras, such as the 350D, 5D and 30D, cut the picture into upright strips, stored one after the other. Tag `C640` in IFD3 has three numbers for this; the last two are the widths of the first strips and of the last one.
 
 ## Open questions and notes
 

@@ -3,7 +3,7 @@ id: msx2-interlaced-screen-5-8
 name: "MSX2 interlaced Screen 5-8"
 also_known_as: []
 kinds: ["raster"]
-extensions: ["s15", "s17", "s18"]
+extensions: ["s15", "s16", "s17", "s18"]
 mime_types: []
 platforms: ["MSX2"]
 developers: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "samples"]
 ---
 
 # MSX2 interlaced Screen 5-8
 
-No description yet.
+The second half of a picture for MSX2 computers with twice as many rows as normal. The first half is an ordinary [MSX BASIC](../m/msx-basic-graphics.md) file, such as `.sc5`.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins with `FE 00 00`, like the first half. The extension is `.s1` and the last digit of the screen mode.
 
 ## Versions and variants
 
@@ -36,13 +36,13 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: joins the second-field file (.s15 and the like) to the first |
+| RECOIL | puts both halves together when it opens the first one |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+None found. RECOIL's source is the only description.
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [MSX BASIC graphics](../m/msx-basic-graphics.md): the first half, and the layout of both
 
 ## Technical specification
 
-Not written yet.
+Each half has 212 rows. The computer shows them in turn, one half a row lower than the other, so that the picture seems to have 424 rows.
 
 ## Open questions and notes
 

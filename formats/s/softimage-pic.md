@@ -59,7 +59,7 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-- [Softimage Wiki: PIC file format](http://softimage.wiki.softimage.com/index.php?title=PIC_file_format)
+- [Softimage Wiki: PIC file format](https://web.archive.org/web/20160802085201/http://softimage.wiki.softimage.com/index.php?title=PIC_file_format) (archived copy)
 
 ### More links
 

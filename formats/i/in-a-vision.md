@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["pic"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Micrografx"]
 first_released: "1986"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["inAVisionDrawing"]
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["specification", "samples", "reverse engineering"]
 ---
 
 # In-A-Vision
@@ -57,7 +57,7 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-- Notes: none found; signature 01FF0104 03060001 000401FF FFFF0020
+None found yet.
 
 ## Samples
 
@@ -65,18 +65,15 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-- In-A-Vision; Windows 16-bit; full program
-- Where: WinWorld
-- Exports: Windows Convert writes AutoCAD DXF
-- Best starting point available: a program that writes it
+- [In-A-Vision](https://winworldpc.com/product/in-a-vision/123), Windows 1.x, WinWorld; writes the format
+- [Micrografx Draw](https://winworldpc.com/product/micrografx-draw/104), WinWorld
+- [Micrografx Windows Convert 2](https://winworldpc.com/product/micrografx-windows-convert/2x), WinWorld; reads the format and writes DXF
 
 ## Related formats
 
-None recorded yet.
+- [Micrografx Draw](../m/micrografx-draw.md): the later format
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

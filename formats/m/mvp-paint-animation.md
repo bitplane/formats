@@ -6,7 +6,7 @@ kinds: ["animation"]
 extensions: ["af"]
 mime_types: []
 platforms: ["MVP Paint, DOS"]
-developers: []
+developers: ["MVP Software"]
 first_released: "~1992"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["mvpPaintAnimation"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # MVP Paint animation
 
-No description yet.
+Animations from MVP Paint, a paint program for DOS by MVP Software.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins with `MVP PAINT ANIMATION`. The extension is `.af`.
 
 ## Versions and variants
 
@@ -34,11 +34,11 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
+No reader was found.
 
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
@@ -46,9 +46,7 @@ None found yet.
 
 ## Original software
 
-- MVP Paint (1994); DOS; shareware
-- Where: MVP Paint is on archive.org (MVPPaint_1020)
-- Best starting point available: a program that writes it
+- [MVP Paint](https://archive.org/details/MVPPaint_1020) on archive.org, shareware. Whether this copy can save animations was not checked.
 
 ## Related formats
 
@@ -60,7 +58,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- begins with "MVP PAINT ANIMATION"
+- TrID's description was made from three files.
 
 ## Sources
 

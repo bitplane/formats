@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: []
-developers: []
+developers: ["Christoph Feck"]
 first_released: "~2012"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,27 +16,27 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "specification", "samples"]
 ---
 
 # ImageZero
 
-ImageZero is a C++ template library for image compression, referred to in 2015 as a work in progress.
+ImageZero is a fast way to pack photos without loss. Its author says that it is much faster than PNG. It is not good for drawings with flat colours.
 
 ## How to recognise it
 
-Not recorded yet.
+No extension or signature was found.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| cfeck/imagezero | decodes the picture |
+| [ImageZero](https://github.com/cfeck/imagezero) (C++) | the author's program; packs PPM pictures and unpacks them |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [ImageZero](https://github.com/cfeck/imagezero), open source; writes the format
 
 ## Related formats
 
@@ -71,3 +71,4 @@ None recorded yet.
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ImageZero), CC0
 - <https://github.com/cfeck/imagezero>
+- [ImageZero README](https://github.com/cfeck/imagezero/blob/master/README)

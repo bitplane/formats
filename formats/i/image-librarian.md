@@ -6,7 +6,7 @@ kinds: ["document, catalogue or container"]
 extensions: ["ril"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Richard L.F. van Paasen"]
 first_released: "1996"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["specification", "samples", "reverse engineering"]
 ---
 
 # Image Librarian
@@ -28,9 +28,11 @@ Image Librarian is an image file cataloguing utility for Windows 3.x, developed 
 
 RIL files start with ASCII "`RIL`", followed by what is presumably a format version number, e.g. "`1.0`" or "`1.5`".
 
+All files that TrID saw also have `RIL` at offset 21.
+
 ## Versions and variants
 
-None recorded yet.
+Files with version 1.0 and 1.5 are known (TrID).
 
 ## What opens it
 
@@ -53,9 +55,8 @@ None recorded yet.
 
 ## Original software
 
-- Image Librarian 0.1 (1996); Windows 16-bit; shareware
-- Where: v0.1 (1996) on archive.org
-- Best starting point available: a program that writes it
+- [Image Librarian 1.0](http://cd.textfiles.com/cica/cica9608/disk2/DISC2/GRAPHICS/IMGLIB01.ZIP), Windows 3.x
+- [Image Librarian 2.0a](https://www.sac.sk/download/graph/imglib20.zip), Windows
 
 ## Related formats
 
@@ -74,3 +75,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/Image_Librarian>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Image_Librarian), CC0
 - <https://archive.org/details/IMGLIB01_ZIP>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Image Librarian archive (v1.0))

@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["pix"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["American Programmers Guild", "Inset Systems"]
 first_released: "<=1986"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["insetPix"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # Inset PIX
@@ -41,6 +41,8 @@ As PRONOM lists them:
 | Name | Version | PRONOM |
 |---|---|---|
 | Inset Systems Bitmap | not given | [x-fmt/171](https://pronom.nationalarchives.gov.uk/x-fmt/171) |
+
+At least two forms exist that do not fit together. The common one has version 3 (ArchiveTeam wiki).
 
 ## What opens it
 
@@ -79,7 +81,8 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [INSET 2.2C](http://cd.textfiles.com/cream02/EDITOR/PCW41B.ZIP), DOS, inside PC-Write
+- [HiJaak 2.10](https://winworldpc.com/product/hijaak/2x-dos), DOS, WinWorld
 
 ## Related formats
 
@@ -87,7 +90,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From deark: little-endian. The version, the number of parts, and a list with the type, length and place of each part. One part describes the picture, one has the colours and one the squares into which it is cut. The squares are packed. The file can also hold a text screen.
 
 ## Open questions and notes
 
@@ -99,3 +102,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Inset_PIX), CC0
 - [deark: `modules/insetpix.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/insetpix.c)
 - [dexvert: `src/format/image/insetPix.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/insetPix.js)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Inset PIX bitmap)

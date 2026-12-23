@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["interPainter"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # InterPainter
@@ -32,27 +32,22 @@ InterPainter is a graphics program for the Atari line of computers.
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | Kind | Source |
+|---|---|---|
+| `.inp` | plain | RECOIL |
+| `.ins` | packed | RECOIL |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: plain .inp and the SFDN-packed .ins |
+| RECOIL | decodes the picture; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [InterPainter v1.1](http://gury.atari8.info/software/1523.php)
+None found yet.
 
 ## Samples
 
@@ -60,7 +55,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [InterPainter 1.1](http://gury.atari8.info/software/1523.php), Atari 8-bit
 
 ## Related formats
 
@@ -68,7 +63,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: two pictures of 8,000 bytes each, shown in turn, with 40 bytes for each of 200 lines and 4 colours. The colours are at offset 16,000.
 
 ## Open questions and notes
 

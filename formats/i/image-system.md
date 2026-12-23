@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["imageSystem"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Image System
@@ -26,35 +26,30 @@ Image System is a graphics program for the Commodore 64.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The extension and the size tell the kind.
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | Kind | Size | Source |
+|---|---|---|---|
+| `.ish` | 320 by 200, 2 colours in each square | 9,194 bytes | RECOIL |
+| `.ish` | the same, two pictures shown in turn | 30,738 bytes | RECOIL |
+| `.ism` | wider pixels, 4 colours in each square | 10,218 bytes | dexvert |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| abydosconvert | decodes the picture |
+| RECOIL | decodes the picture; read only |
+| abydos | decodes the picture |
 | view64 | decodes the picture |
-| RECOIL | decodes the picture: hires .ish (one or two frames) and multicolour .ism |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-
 ## Documentation
 
-### More links
-
-- [The Image System](https://csdb.dk/release/?id=86031)
+None found yet.
 
 ## Samples
 
@@ -62,7 +57,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [The Image System](https://csdb.dk/release/?id=86031), Commodore 64 (CSDb blocks automated requests, so this was not opened again)
 
 ## Related formats
 
@@ -70,7 +65,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL, for the small `.ish` file: two bytes of load address, 8,000 bytes of pixels, and the colours from offset 8,194.
 
 ## Open questions and notes
 

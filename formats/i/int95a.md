@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["int95a"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # INT95a
@@ -32,21 +32,15 @@ Names other tools give it: `Atari INT95a bitmap`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: header INT95a with size, two blended frames |
+| RECOIL | decodes the picture; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
@@ -58,7 +52,7 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -66,7 +60,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: `INT95a`, the bytes per line, the number of lines, and two fixed bytes. Then come 4 colours for each of two pictures. The two pictures start at offset 18, one after the other, and are shown in turn.
 
 ## Open questions and notes
 
@@ -77,3 +71,4 @@ None recorded yet.
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/INT95a), CC0
 - [recoil: `recoil.fu` line 17523](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L17523)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Atari INT95a bitmap)

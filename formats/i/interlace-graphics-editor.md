@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["ige"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Interlace Graphics Editor
@@ -26,31 +26,23 @@ Interlace Graphics Editor is a graphics program for the Atari line of computers.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.ige`. Files are exactly 6,160 bytes long and begin with `FF FF F6 A3 FF BB FF 5F` (RECOIL).
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: one size, 6,160 bytes, two frames |
+| RECOIL | decodes the picture; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [Interlace Graphics Editor v1.0 and v1.31](https://atarionline.pl/v01/index.php?ct=utils&sub=2.%20Grafika&tg=Interlace%20Graphics%20Editor#Interlace%20Graphics%20Editor)
+None found yet.
 
 ## Samples
 
@@ -58,7 +50,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Interlace Graphics Editor 1.0 and 1.31](https://atarionline.pl/v01/index.php?ct=utils&sub=2.%20Grafika&tg=Interlace%20Graphics%20Editor#Interlace%20Graphics%20Editor), Atari 8-bit
 
 ## Related formats
 
@@ -66,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: 4 colours for each of two pictures, from offset 8. The pictures start at offsets 16 and 3,088 and are shown in turn. Each is 256 by 96 pixels on screen, with 4 colours.
 
 ## Open questions and notes
 

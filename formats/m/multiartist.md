@@ -16,25 +16,24 @@ registry_ids:
   loc: []
   dexvert: ["multiArtist"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions"]
 ---
 
 # MultiArtist
 
-multiArtist is a graphics program for Windows that specializes in editing screens from the ZX Spectrum.
+Pictures from multiArtist, a program for Windows for drawing ZX Spectrum screens. Two screens are shown in turn, so that the eye sees more colours. The colours can also change more often from row to row than usual.
 
 ## How to recognise it
 
-All files start with ASCII "`MGH`"
+Begins with `MGH` and the byte 1. The next byte is the height of a colour cell. The size depends on the kind:
 
-`.mg1` files are exactly 19456 bytes long
-
-`.mg2` files are exactly 18688 bytes long
-
-`.mg4` files are exactly 15616 or 18688 bytes long
-
-`.mg8` files are exactly 14080 bytes long
+| Extension | Height of a colour cell | Size in bytes |
+|---|---|---|
+| `.mg1` | 1 | 19,456 |
+| `.mg2` | 2 | 18,688 |
+| `.mg4` | 4 | 15,616 |
+| `.mg8` | 8 | 14,080 |
 
 Names other tools give it: `MultiArtist bitmap`, `multiArtist`.
 
@@ -46,21 +45,15 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: header MGH, four colour cell heights |
+| RECOIL | decodes all four kinds |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
+None found for the file format. RECOIL's source is the only description.
 
-- [multiArtist Website](http://multiartist.untergrund.net/)
+- [multiArtist website](https://web.archive.org/web/20170323210248/http://multiartist.untergrund.net/) (archived copy; the site did not answer), in Russian
 
 ## Samples
 
@@ -68,7 +61,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+The archived website above has a download page. Whether the program itself was saved was not checked.
 
 ## Related formats
 
@@ -76,14 +69,15 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. A header of 256 bytes comes first. Then come the pixels of both screens, 6,144 bytes each, and the colours of both screens.
 
 ## Open questions and notes
 
-None recorded yet.
+- The ArchiveTeam wiki also gives 18,688 bytes as a size for `.mg4`. RECOIL accepts only 15,616.
 
 ## Sources
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/MultiArtist), CC0
 - [recoil: `recoil.fu` line 6760](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L6760)
+- <https://web.archive.org/web/20170323210248/http://multiartist.untergrund.net/>

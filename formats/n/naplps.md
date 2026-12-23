@@ -1,14 +1,14 @@
 ---
 id: naplps
 name: "NAPLPS"
-also_known_as: []
+also_known_as: ["North American Presentation Level Protocol Syntax"]
 kinds: ["vector"]
 extensions: ["nap", "pdi"]
 mime_types: ["image/naplps"]
 platforms: []
-developers: ["Herb Bown"]
-first_released: "~1983"
-date_basis: "unsourced estimate"
+developers: ["Communications Research Centre Canada", "AT&T"]
+first_released: "1983"
+date_basis: "sourced; the year of the standard"
 registry_ids:
   just_solve: "NAPLPS"
   pronom: ["x-fmt/163"]
@@ -16,80 +16,66 @@ registry_ids:
   loc: []
   dexvert: ["naplps"]
 opened_by: "AI-written decoder only"
-status: draft
-needs: ["date", "versions", "reverse engineering"]
+status: researched
+needs: []
 ---
 
 # NAPLPS
 
-NAPLPS (North American Presentation Level Protocol Syntax) is a system for expressing graphics in terms of character-based commands which was developed beginning in the 1970s for use in videotex / teletext systems, and was used as late as the 1990s in the [Prodigy](https://fileformats.archiveteam.org/wiki/Prodigy) service and on some bulletin board systems. It can be used with 7-bit [ASCII](https://fileformats.archiveteam.org/wiki/ASCII) (characters #0-#127 decimal), but "extended" versions also exist which define meanings for 8-bit characters outside the 7-bit range (#128-#255 decimal). It uses a variety of characters with both standard ASCII meanings and specific NAPLPS meanings, as well as multi-character escape sequences, for defining various text and graphical screen layouts in a manner that is platform-independent and capable of efficient transmission (e.g., via telephone modem, or between the frames of TV broadcast signals).
+A language of short codes for drawing pictures and text, made for videotex: information services on the home television, before the web. It grew out of the Canadian system Telidon of 1978, with additions by AT&T. Files are recordings of such code.
 
 ## How to recognise it
+
+There is no fixed signature. TrID describes files that begin with `18 1B 22 46`. The extension is `.nap`.
 
 Names other tools give it: `NAPLPS graphics`, `NAPLPS Image`.
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| ANSI X3.110-1983 / CSA T500-1983 | 1983 | The standard | [Dillon](http://www.martinreddy.net/gfx/2d/NAP.txt) |
+| CSA T500 supplement 1 | 1991 | Makes some points clearer, such as the spacing of letters | [Dillon](http://www.martinreddy.net/gfx/2d/NAP.txt) |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| NAP Metafile | not given | [x-fmt/163](https://pronom.nationalarchives.gov.uk/x-fmt/163) |
+PRONOM lists one kind, [x-fmt/163](https://pronom.nationalarchives.gov.uk/x-fmt/163).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| vibe2png (AI-written decoder in dexvert) | decodes the picture: draws the kinds of command its samples use; layout from samples and the published standard's code sets; no accuracy figure |
-| TelidonP5.js | partial: MIT licence; position and colour but no text or animation |
-| turshow (run by dexvert, dos) | original program |
+| [TelidonP5.js](https://github.com/n1ckfg/telidon) (JavaScript) | shows files in a browser |
+| vibe2png, in dexvert | draws files; its own notes say "Vibe coded by Codex" |
+| TURSHOW | old program for DOS that dexvert uses |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Simtel MS-DOS archive: NAPLPS](http://cd.textfiles.com/simtel/simtel20/MSDOS/NAPLPS/.index.html)
-- [Kirk's Comm Disc 2 - NAPLPS drawing programs & utils](http://annex.retroarchive.org/cdrom/kirks_comm2/DOS/NAPLPS/index.html)
-- [Telidon - JS Based NAPLPS Decoder/Viewer](https://github.com/n1ckfg/Telidon)
-- [UCL's Netscape Navigator 2.0 plugin](http://www.ucl.co.jp/naplps/plugin-e.html)
-
 ## Documentation
 
-- [Format description (unofficial)](http://www.martinreddy.net/gfx/2d/NAP.txt)
-- [Another copy of format description](http://www.textfiles.com/programming/FORMATS/naplps.asc)
+- [NAPLPS](http://www.martinreddy.net/gfx/2d/NAP.txt), a long description by Michael Dillon, 1993; [another copy](http://www.textfiles.com/programming/FORMATS/naplps.asc). It explains the standard but does not replace it
+- [NAPLPS File Format Summary](https://www.fileformat.info/format/naplps/egff.htm), from the Encyclopedia of Graphics File Formats
+- [NAPLPS on Wikipedia](https://en.wikipedia.org/wiki/NAPLPS)
+- [NAPLPS Graphics Gains Legs](https://archive.org/details/Boardwatch_Magazine_Vol_06_10_1992_Dec/page/n41/mode/2up), Boardwatch Magazine, December 1992
 
-### More links
-
-- [Wikipedia article](https://en.wikipedia.org/wiki/NAPLPS)
-- [NAPLPS File Format Summary](https://www.fileformat.info/format/naplps/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
-- [Television Broadcast Videotex (from Canada)](http://www.ic.gc.ca/eic/site/smt-gst.nsf/vwapj/bs14.pdf/$FILE/bs14.pdf)
-- [Teletext Time Travel](http://www.transdiffusion.org/2016/01/07/teletext-time-travel)
-- [Technical Information from UCL](http://www.ucl.co.jp/naplps/naptech-e.html)
-- [NAPLPS Graphics Gains Legs, from Boardwatch Magazine](https://archive.org/details/Boardwatch_Magazine_Vol_06_10_1992_Dec/page/n41/mode/2up)
+The standard itself is sold by ANSI and CSA.
 
 ## Samples
 
-- [NALPANML.ZIP](http://cd.textfiles.com/simtel/simtel20/MSDOS/NAPLPS/NALPANML.ZIP)
-- [NAPFNTA.ZIP](http://cd.textfiles.com/simtel/simtel20/MSDOS/NAPLPS/NAPFNTA.ZIP)
-- [NAPLPS.ZIP](http://cd.textfiles.com/simtel/simtel20/MSDOS/NAPLPS/NAPLPS.ZIP) → *.NAP
-- [UCL sample pictures](http://www.ucl.co.jp/naplps/pics-e.html)
+- [NALPANML.ZIP](http://cd.textfiles.com/simtel/simtel20/MSDOS/NAPLPS/NALPANML.ZIP), [NAPFNTA.ZIP](http://cd.textfiles.com/simtel/simtel20/MSDOS/NAPLPS/NAPFNTA.ZIP) and [NAPLPS.ZIP](http://cd.textfiles.com/simtel/simtel20/MSDOS/NAPLPS/NAPLPS.ZIP)
+- pictures in the [TelidonP5.js](https://github.com/n1ckfg/telidon) project
 - [dexvert samples: naplps](https://sembiance.com/fileFormatSamples/image/naplps/)
-- test pictures in the TelidonP5 project
 
 ## Original software
 
-- NAPLPS drawing programs on Kirk's Comm Disc 2; DOS; not stated
-- Best starting point available: a program that writes it
+- [Programs for DOS on the Simtel archive](http://cd.textfiles.com/simtel/simtel20/MSDOS/NAPLPS/.index.html)
+- [Drawing programs on Kirk's Comm Disc 2](http://annex.retroarchive.org/cdrom/kirks_comm2/DOS/NAPLPS/index.html)
 
 ## Related formats
 
-None recorded yet.
+- [Teletext](../t/teletext.md): the simpler British system for text and blocks on television
 
 ## Technical specification
 
-Not written yet.
+The file is a row of codes without a header. Special codes switch between text and drawing. A drawing command is one byte, such as line, arc, rectangle or polygon. The bytes after it hold positions, with six bits of data in each. Positions are fractions of the screen, so a picture fits any screen. Pictures can also define their own letters and short programs ("macros").
 
 ## Open questions and notes
 
@@ -97,9 +83,9 @@ Not written yet.
 
 ## Sources
 
-- Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/NAPLPS), CC0
 - [dexvert: `bin/vibe2png/naplps/naplps.txt`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2png/naplps/naplps.txt)
-- `sources/p3/misc/telidon.md` (survey file; public link needed) (github.com/n1ckfg/telidon)
 - [dexvert: `src/format/image/naplps.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/naplps.js)
 - <https://github.com/n1ckfg/telidon>
+- Date: <http://www.martinreddy.net/gfx/2d/NAP.txt>
+- <https://en.wikipedia.org/wiki/NAPLPS>

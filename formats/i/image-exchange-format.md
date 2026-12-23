@@ -16,38 +16,33 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "samples"]
+status: researched
+needs: ["samples", "original software"]
 ---
 
 # Image Exchange Format
 
-Image Exchange Format is a subformat of [TIFF](../t/tiff.md), intended to be used for the transmission of bi-level images, especially fax images, over the (early) internet. Image Exchange Format is obsolete as a standard, though the format it defines is still a valid TIFF format.
-
-It is defined in RFC 1314 as a subformat of TIFF Class B (which it calls TIFF-B). TIFF Class B is the bi-level TIFF subformat defined in the TIFF 5.0 specification.
-
-It is not to be confused with [Exchangeable image file format](https://fileformats.archiveteam.org/wiki/Exif) (Exif).
+Image Exchange Format is a set of rules for sending black-and-white pictures, mostly faxes, over the early internet. The files are ordinary [TIFF](../t/tiff.md) files with fewer choices. It was published as RFC 1314 in April 1992. It is not the Exif format of cameras.
 
 ## How to recognise it
 
-Not recorded yet.
+A [TIFF](../t/tiff.md) file; MIME type `image/ief`. There is no other mark.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| any TIFF reader with Group 3/4 | decodes the picture: the TIFF class B subset of RFC 1314 |
+| programs that read TIFF with Group 3 and Group 4 fax packing | should read it, because it is a kind of TIFF; not checked |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- RFC 1314: A File Format for the Exchange of Images in the Internet
-- For the TIFF 5.0 specification, refer to [TIFF](../t/tiff.md).
+- [RFC 1314](https://www.rfc-editor.org/rfc/rfc1314): the standard
 
 ## Samples
 
@@ -55,15 +50,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
-None recorded yet.
+- [TIFF](../t/tiff.md): the main format
 
 ## Technical specification
 
-Not written yet.
+From RFC 1314: a TIFF file of class B, with one or more pages. The usual sizes are those of fax machines, 98 or 196 dots per inch.
 
 ## Open questions and notes
 
@@ -71,6 +66,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/Image_Exchange_Format>
+- Date: [RFC 1314](https://www.rfc-editor.org/rfc/rfc1314) (April 1992)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Image_Exchange_Format), CC0
 - <https://www.rfc-editor.org/rfc/rfc1314>

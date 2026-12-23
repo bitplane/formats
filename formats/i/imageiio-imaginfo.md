@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["pe3", "pe4"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Ulead Systems"]
 first_released: "~1996"
 date_basis: "estimate, with a sourced limit of <=1996"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["uleadPattern", "uleadTexture"]
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "specification", "samples"]
 ---
 
 # Imageiio/imaginfo (Ulead)
@@ -38,16 +38,18 @@ Names other tools give it: `Ulead Pattern :upst:`, `Ulead Texture :upe4:`.
 
 ## Versions and variants
 
-None recorded yet.
+| File | Signature | Source |
+|---|---|---|
+| `imageiio.pe3` | `IIO1$` | ArchiveTeam wiki |
+| `imageiio.pe4` | `IIO2H` | ArchiveTeam wiki |
+| `imaginfo.pe3`, `imaginfo.pe4` | none; the version is at offset 22 | ArchiveTeam wiki |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | unpacks the pictures inside: layout from: real sample files; files opening IIO2 (.pe4); own claims: written files checked with XnView, ffmpeg |
+| PNGCrushCS (C#) | takes the pictures out of `.pe4` files; layout from real sample files; files that it wrote were checked with XnView and FFmpeg |
 | XnView | named in its format list, depth unknown |
-
-PNGCrushCS says its layout came from: real sample files.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -68,11 +70,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- Ulead iPhoto Plus, PhotoImpact and Photo Explorer, Windows (not looked for)
 
 ## Related formats
 
-None recorded yet.
+- [PhotoImpact](../p/photoimpact.md): by the same makers
 
 ## Technical specification
 

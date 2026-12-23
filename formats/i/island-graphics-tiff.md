@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["Unix"]
-developers: []
+developers: ["Island Graphics"]
 first_released: "~1988"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # Island Graphics TIFF
@@ -26,19 +26,17 @@ Island Graphics TIFF is a variant of the [TIFF](../t/tiff.md) graphic format use
 
 ## How to recognise it
 
-Not recorded yet.
+A [TIFF](../t/tiff.md) file with tags from 32953 to 32956.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow | only as a TIFF file; extra data may be ignored |
-| ImageMagick | only as a TIFF file; extra data may be ignored |
-| image-rs | only as a TIFF file; extra data may be ignored |
+| Pillow, ImageMagick, image-rs | only as a TIFF file; may ignore the extra tags |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -54,15 +52,14 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
-None recorded yet.
+- [TIFF](../t/tiff.md): the main format
+- [IslandDraw](../i/islanddraw.md): a drawing program by the same makers
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -77,11 +74,9 @@ The TIFF format uses tags identified by number. Tag numbers 32952 through 32956 
 
 ## Open questions and notes
 
-- counted through TIFF
-- no such file was opened
+It is a TIFF file with a few more tags, not a format of its own.
 
 ## Sources
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Island_Graphics_TIFF), CC0
-- ::

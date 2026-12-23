@@ -6,7 +6,7 @@ kinds: ["text or character art"]
 extensions: ["txt"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["ImageMagick"]
 first_released: "~1995"
 date_basis: "estimate, with a sourced limit of >=1990"
 registry_ids:
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # ImageMagick TXT pixel enumeration
 
-No description yet.
+A text file by ImageMagick that lists every pixel of a picture with its place and its colour. It is made for reading by people and by scripts.
 
 ## How to recognise it
 
-Not recorded yet.
+Files begin with `# ImageMagick pixel enumeration:`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://imagemagick.org/script/formats.php>
+- [ImageMagick: formats](https://imagemagick.org/script/formats.php)
 
 ## Samples
 
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [ImageMagick](https://imagemagick.org/), open source; writes the format
 
 ## Related formats
 
@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From ImageMagick's source: the first line has the width, the height, the largest value and the kind of colours. Each other line is one pixel: its place, its values and its colour in hexadecimal.
 
 ## Open questions and notes
 
@@ -67,3 +67,4 @@ None recorded yet.
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/ImageMagick>
+- [ImageMagick: `coders/txt.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/txt.c)

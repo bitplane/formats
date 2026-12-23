@@ -16,33 +16,33 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # IVision IPM
 
-No description yet.
+IPM is the format of iVision, a program for microscope pictures.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.ipm`. Files begin with a version number in text (Bio-Formats).
 
 ## Versions and variants
 
-None recorded yet.
+None were compared.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Bio-Formats | decodes the picture: its source reads the pixels; 16-bit colour and square-root files refused |
+| Bio-Formats (Java) | reads the pixels; refuses 16-bit colour and square-root files |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://bio-formats.readthedocs.io/en/stable/supported-formats.html>
+- [Bio-Formats: supported formats](https://bio-formats.readthedocs.io/en/stable/supported-formats.html)
 
 ## Samples
 
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From Bio-Formats: a 4-letter version, the type of the numbers, the width and height (4 bytes each) and the number of pictures. The plain pixels follow. Notes in XML are at the end.
 
 ## Open questions and notes
 
@@ -67,4 +67,4 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- `sources/p3/bf/IvisionReader.java` (survey file; public link needed) (github.com/ome/bioformats)
+- [Bio-Formats: IvisionReader.java](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/IvisionReader.java)

@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["imgScan"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # IMG Scan
@@ -34,28 +34,26 @@ IMG Scan is a graphics program for the Atari line of computers.
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | Picture | Size | Source |
+|---|---|---|---|
+| `.rwl` | 320 by 200 | 64,000 bytes | AtariForumWiki, RECOIL |
+| `.raw` | 640 by 200 | 128,000 bytes | RECOIL |
+| `.rwh` | 640 by 400 | 256,000 bytes | AtariForumWiki, RECOIL |
+
+From version 1.84 on, the program writes 128,000 bytes for every size (AtariForumWiki).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
+| RECOIL | decodes the picture; read only |
 | wuimg | decodes the picture |
-| RECOIL | decodes the picture: plain 256-grey picture in three sizes |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- <https://www.atari-forum.com/index.php/IMG_Scan_file_format>
+- [AtariForumWiki: IMG Scan](https://temlib.org/AtariForumWiki/index.php/IMG_Scan_file_format)
 
 ## Samples
 
@@ -63,7 +61,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -71,7 +69,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+No header. One byte per pixel, where 0 is white and 255 is black (AtariForumWiki).
 
 ## Open questions and notes
 
@@ -83,3 +81,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/IMG_Scan), CC0
 - [dexvert: `src/format/image/imgScan.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/imgScan.js)
 - [recoil: `recoil.fu` line 14587](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L14587)
+- [AtariForumWiki: IMG Scan](https://temlib.org/AtariForumWiki/index.php/IMG_Scan_file_format)

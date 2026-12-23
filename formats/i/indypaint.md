@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["indyPaint"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # IndyPaint
@@ -32,25 +32,18 @@ Names other tools give it: `IndyPaint bitmap`, `deark: indypaint`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
+| RECOIL | decodes the picture; read only |
 | deark | decodes the picture |
 | wuimg | decodes the picture |
-| RECOIL | decodes the picture: header Indy, 16-bit true colour of any size |
+| Konvertor | listed by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [IndyPaint](http://cd.textfiles.com/crawlycrypt2/falcon/graphics/indy/)
 
 ## Documentation
 
@@ -63,7 +56,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [IndyPaint](http://cd.textfiles.com/crawlycrypt2/falcon/graphics/indy/), Atari Falcon; writes the format
 
 ## Related formats
 
@@ -71,7 +64,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From the AtariForumWiki: big-endian. `Indy`, the width, the height (2 bytes each), and 248 zero bytes. Each pixel has 2 bytes: 5 bits for red, 6 for green and 5 for blue.
 
 ## Open questions and notes
 
@@ -84,3 +77,4 @@ None recorded yet.
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 370
 - [dexvert: `src/format/image/indyPaint.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/indyPaint.js)
 - [recoil: `recoil.fu` line 14815](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L14815)
+- [AtariForumWiki: IndyPaint](https://temlib.org/AtariForumWiki/index.php/IndyPaint_file_format)

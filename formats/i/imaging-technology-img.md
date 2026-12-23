@@ -16,33 +16,35 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # Imaging Technology IMG
 
-No description yet.
+A picture format that XnView lists under the name Imaging Technology. Nothing else was found about it.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.img`. No signature was found.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
+
+No open reader was found.
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 | Program | What it does |
 |---|---|
 | XnView | named in its format list, depth unknown |
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -50,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 

@@ -16,41 +16,33 @@ registry_ids:
   loc: []
   dexvert: ["mle"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Multi-Lace Editor
 
-Multi-Lace Editor is a graphics program for the Commodore 64.
+Small pictures from Multi-Lace Editor, a drawing program for the Commodore 64 from 1996. Two pictures are shown in turn, one pixel apart, so that the eye sees more colours.
 
 ## How to recognise it
 
-Not recorded yet.
+Files are 4,098 bytes long and have no signature. The extension is `.mle`.
 
 ## Versions and variants
 
-None recorded yet.
+Only one kind is known. The program that was found is version 1.1.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: one size, two frames of 56 lines |
+| RECOIL | decodes the picture |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [Multi-Lace Editor v1.1](https://csdb.dk/release/?id=30871)
+None found. RECOIL's source is the only description.
 
 ## Samples
 
@@ -58,7 +50,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Multi-Lace Editor 1.1](https://csdb.dk/release/?id=30871) on CSDb. The site does not allow automatic visits, so the link was not checked.
 
 ## Related formats
 
@@ -66,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. Two bytes with the address in memory, then two sets of 256 characters, 2,048 bytes each. Each set makes one picture of 320×56 pixels: the characters 0 to 255 in rows of 40. Every pixel has two bits and one of four fixed colours.
 
 ## Open questions and notes
 

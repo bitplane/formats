@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["interpaint"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # Interpaint
@@ -28,30 +28,27 @@ This is an uncompressed format. On platforms that use filename extensions, uncom
 
 ## How to recognise it
 
-Uncompressed files begin with `00 40`. Size is always 9002 bytes.
+Files begin with `00 40`, the load address. `.iph` files are 9,002 bytes long (RECOIL).
 
 Names other tools give it: `Interpaint bitmap`, `Interpaint (Hires) :ciph:`, `InterPaint Multicolor :cipt:`.
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | Kind | Source |
+|---|---|---|
+| `.iph` | 320 by 200, 2 colours in each square | RECOIL |
+| `.ipt` | wider pixels, 4 colours in each square | RECOIL |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
+| RECOIL | decodes the picture; read only |
 | view64 | decodes the picture |
-| RECOIL | decodes the picture: hires .iph and multicolour .ipt |
 | XnView | named in its format list, depth unknown |
+| Tom's Viewer | listed by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer)
 
 ## Documentation
 
@@ -63,7 +60,7 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -71,7 +68,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL, for `.iph`: two bytes of load address, 8,000 bytes of pixels, and the colours from offset 8,002.
 
 ## Open questions and notes
 

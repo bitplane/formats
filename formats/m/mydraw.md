@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["ndx", "ndb", "ndtx", "nlx", "nlb"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows", "macOS"]
+developers: ["Nevron Software"]
 first_released: "~2016"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,27 +16,24 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # MyDraw
 
-MyDraw - Advanced Diagramming Software
-
-MyDraw XML Drawing (NDX) - The default native MyDraw format. Preserves all formatting and information.
-
-MyDraw Binary Drawing (NDB) - Native MyDraw format. Preserves all formatting and information.
-
-MyDraw XML Drawing Template (NDTX) - Native MyDraw format. Preserves all formatting and information. Used as a template for new documents.
-
-MyDraw XML Library (NLX) - The default native MyDraw library format. Preserves all formatting and information.
-
-MyDraw Binary Library (NLB) - Native MyDraw library format. Preserves all formatting and information.
+Drawings and diagrams from MyDraw, a program by Nevron Software that is similar to Microsoft Visio.
 
 ## How to recognise it
 
-Not recorded yet.
+No signature was found. The extensions are:
+
+| Extension | What it is |
+|---|---|
+| `.ndx` | drawing, as XML; the normal format |
+| `.ndb` | drawing, binary |
+| `.ndtx` | model for new drawings |
+| `.nlx`, `.nlb` | collection of shapes, as XML or binary |
 
 ## Versions and variants
 
@@ -44,20 +41,15 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
-
 | Program | What it does |
 |---|---|
-| MyDraw (current, closed) | original program |
+| MyDraw | the original program; can also save Visio (`.vsdx`) and other formats |
 
-This comes from an independent secondary source. No files have been opened to test it.
+No other reader was found.
 
 ## Documentation
 
-### More links
-
-- [MyDraw website](https://www.mydraw.com)
-- [MyDraw formats overview](https://www.mydraw.com/help/file-formats-overview.html)
+- [MyDraw file formats](https://www.mydraw.com/help/file-formats-overview.html), by the maker: a list with a sentence about each
 
 ## Samples
 
@@ -65,9 +57,7 @@ None recorded yet.
 
 ## Original software
 
-- MyDraw; Windows, macOS; current program; trial terms not stated
-- Exports: VSDX, SVG, DXF, EMF and others from MyDraw itself; NDX is the XML form
-- Best starting point available: a program that writes it
+- [MyDraw](https://www.mydraw.com)
 
 ## Related formats
 
@@ -86,3 +76,4 @@ None recorded yet.
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/MyDraw), CC0
 - <https://mydraw.com/help/file-formats-overview.html>
+- <https://www.mydraw.com>

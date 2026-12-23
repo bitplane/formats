@@ -16,33 +16,35 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # Iris Graphics image
 
-No description yet.
+A picture format that XnView lists as "Iris Graphics". It may be the format of Iris printers, or the image format of Silicon Graphics, whose computers were also called IRIS.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.iris`. No signature was found.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
+
+No open reader was found.
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 | Program | What it does |
 |---|---|
 | XnView | named in its format list, depth unknown |
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -50,11 +52,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
-None recorded yet.
+- [SGI (image file format)](../s/sgi-image-file-format.md): may be the same
+- [IRIS CMYK Front End Processor CT](../i/iris-cmyk-front-end-processor-ct.md): from Iris printers
 
 ## Technical specification
 

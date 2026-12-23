@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["img", "hdr"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Mayo Clinic"]
 first_released: "~1989"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,36 +16,31 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # IMG/HDR
 
-No description yet.
+The Analyze 7.5 format holds pictures of the brain and other scans in three dimensions. It has two files, `.hdr` with the description and `.img` with the numbers. It comes from the Mayo Clinic in the USA. [NIfTI](../n/nifti-1.md) is based on it.
 
 ## How to recognise it
 
-Not recorded yet.
+The `.hdr` file begins with the number 348 (4 bytes, in either byte order).
 
 ## Versions and variants
 
-None recorded yet.
+The program SPM uses a changed form (Wikipedia). See also [Analyze AVW](../a/analyze-avw.md), the later format.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Bio-Formats | decodes the picture: its source reads the pixels; a few data types refused |
+| Bio-Formats (Java) | reads the pixels; refuses a few kinds of numbers |
+| [NiBabel](https://github.com/nipy/nibabel) (Python) | reads and writes |
+| [SPM](http://www.fil.ion.ucl.ac.uk/spm/) (Matlab) | reads and writes |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [NiBabel](https://github.com/nipy/nibabel), a Python library for neuroimaging file I/O, supports Analyze.
-- [SPM](http://www.fil.ion.ucl.ac.uk/spm/), a Matlab-based neuroimaging analysis package, also has excellent support.
 
 ## Documentation
 
@@ -61,7 +56,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- Analyze, by the Mayo Clinic
 
 ## Related formats
 
@@ -69,15 +64,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### General description
-
-Essentially a two-file implementation of [NII](https://fileformats.archiveteam.org/wiki/NII) with data and metadata contained in IMG and HDR files respectively, the Analyze file format is one of the oldest neuroimaging file formats in use. Like NIfTI, Analyze is a format for multi-dimensional voxel (pixels with a depth dimension) data. Unlike NIfTI, there are [several different flavors](http://www.grahamwideman.com/gw/brain/analyze/formatdoc.htm) of Analyze data, which require different interpretation of the header fields.
-
-The format is also known as Analyze 7.5. See also its successor, [Analyze AVW](../a/analyze-avw.md).
+From Bio-Formats: a 348-byte header with the number of dimensions, the size of each, the kind of number and the bits per pixel. The `.img` file has only the numbers.
 
 ## Open questions and notes
 
@@ -87,4 +74,5 @@ None recorded yet.
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/IMG/HDR), CC0
-- `sources/p3/bf/AnalyzeReader.java` (survey file; public link needed) (github.com/ome/bioformats)
+- [Bio-Formats: AnalyzeReader.java](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/AnalyzeReader.java)
+- [Wikipedia: Analyze](https://en.wikipedia.org/wiki/Analyze_(imaging_software))

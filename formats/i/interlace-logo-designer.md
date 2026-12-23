@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["ild"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Interlace Logo Designer
@@ -26,31 +26,23 @@ Interlace Logo Designer is a graphics program for the Atari line of computers.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.ild`. Files are exactly 8,195 bytes long (RECOIL). There is no signature.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: one size, two frames |
+| RECOIL | decodes the picture; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [Interlace Logo Designer v1.0](https://atarionline.pl/v01/index.php?ct=utils&sub=2.%20Grafika&tg=Interlace%20Logo%20Designer)
+None found yet.
 
 ## Samples
 
@@ -58,7 +50,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Interlace Logo Designer 1.0](https://atarionline.pl/v01/index.php?ct=utils&sub=2.%20Grafika&tg=Interlace%20Logo%20Designer), Atari 8-bit
 
 ## Related formats
 
@@ -66,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: two pictures of 4,096 bytes each, shown in turn. Each is 256 by 128 pixels on screen, with 4 fixed greys.
 
 ## Open questions and notes
 

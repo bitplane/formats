@@ -1,7 +1,7 @@
 ---
 id: multi-picture-format
 name: "Multi-Picture Format"
-also_known_as: []
+also_known_as: ["MPO", "Multi-Picture Object", "MPF", "CIPA DC-007"]
 kinds: ["raster"]
 extensions: ["mpo", "jpg"]
 mime_types: []
@@ -16,43 +16,42 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # Multi-Picture Format
 
-Multi-Picture Format (also known as MP, MPO, or Multi-Picture Object) is a multi-image extension of the [JPEG](../j/jpeg.md) image format. It is most often used for stereoscopic images, or as a way to include an unusually large thumbnail image. (Most JPEG thumbnail formats are limited to 64KB, but MP supports far larger thumbnails.)
-
-An MP file contains two or more images in JPEG format. When viewed in a JPEG viewer that does not understand MP format, typically just one of the images will be displayed.
+A [JPEG](../j/jpeg.md) file with more than one picture inside. Cameras use it for 3D photos (one picture for each eye), for panoramas and for large previews. Programs that don't know it show the first picture. It is a standard of the Japanese camera makers' association CIPA.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins with `FF D8 FF`, like any JPEG file, and has a segment `APP2` that starts with `MPF` and a zero byte. The extension is `.mpo`, or `.jpg` when the first picture is a normal photo.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| DC-007-2009 | 2009 | First edition | [CIPA](https://www.cipa.jp/std/documents/e/DC-X007-KEY_E.pdf) |
+| DC-007-2021 | 2021 | Not looked up | [CIPA](https://www.cipa.jp/e/std/std-sec.html) |
+| DC-007-2025 | 2025 | Not looked up | [CIPA](https://www.cipa.jp/e/std/std-sec.html) |
+| DC-007-2026 | August 2026 (translation) | Not looked up | [CIPA](https://www.cipa.jp/e/std/std-sec.html) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow | reads and writes |
-| ImageMagick | reads |
-| image-rs | only as a JPEG file; extra data may be ignored |
+| Pillow | reads every picture; writes files with several pictures |
+| ImageMagick | reads the first picture and keeps the list as extra data |
+| [abydos](http://snisurset.net/code/abydos/) | reads |
+| image-rs and other JPEG readers | open it as an ordinary JPEG; the other pictures may be ignored |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [abydos](http://snisurset.net/code/abydos/)
-
 ## Documentation
 
-- [CIPA DC-007-2009](http://www.cipa.jp/std/documents/e/DC-007_E.pdf)
+- [CIPA standards](https://www.cipa.jp/e/std/std-sec.html): DC-007 can be downloaded free of charge after agreeing to the terms
+- [White paper on DC-007](https://www.cipa.jp/std/documents/e/DC-X007-KEY_E.pdf), a short introduction by CIPA
 
 ## Samples
 
@@ -65,19 +64,18 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [JPEG](../j/jpeg.md): the pictures themselves
+- [TIFF](../t/tiff.md): the list of pictures is written in the same way
+- [JPS](../j/jps.md): another way to keep 3D photos in a JPEG file
 
 ## Technical specification
 
-Not written yet.
+The file is made of complete JPEG files, one after another. The first one has an `APP2` segment with a list in TIFF style. For each picture the list gives its kind, its length and where it begins. The kinds are:
 
-What the ArchiveTeam wiki says:
-
-### Format details
-
-MP files are valid [JPEG](../j/jpeg.md) files, except that they have additional data after the EOI marker.
-
-They contain a JPEG APP2 "MPF" segment. The data in this segment uses a format based on a generalization of [TIFF](../t/tiff.md) format.
+- large preview, for a small screen or for full HD
+- panorama
+- pictures for 3D
+- pictures from several angles
 
 ## Open questions and notes
 
@@ -85,6 +83,7 @@ They contain a JPEG APP2 "MPF" segment. The data in this segment uses a format b
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/Multi-Picture_Format>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Multi-Picture_Format), CC0
 - [im: `coders/jpeg.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/jpeg.c)
+- Date: <https://www.cipa.jp/std/documents/e/DC-X007-KEY_E.pdf>
+- <https://www.cipa.jp/e/std/std-sec.html>

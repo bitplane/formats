@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["draw"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Unix"]
+developers: ["Island Graphics"]
 first_released: "~1989"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["unsupported"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # IslandDraw
 
-No description yet.
+The drawing format of IslandDraw, a Unix program by Island Graphics.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.draw`. No signature was found.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
@@ -38,7 +38,7 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found yet.
 
 ## Samples
 
@@ -46,12 +46,11 @@ None recorded yet.
 
 ## Original software
 
-- Where: no copy found by title on archive.org
-- Best starting point available: nothing found yet
+An archive.org search by title found no copy.
 
 ## Related formats
 
-None recorded yet.
+- [Island Graphics TIFF](../i/island-graphics-tiff.md): by the same makers
 
 ## Technical specification
 

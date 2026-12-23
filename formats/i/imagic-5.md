@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["hed", "img"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Image Science"]
 first_released: "~1980"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,33 +16,33 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # IMAGIC-5
 
-No description yet.
+IMAGIC is a program for making 3D shapes of tiny things from many electron microscope pictures. It is by Image Science. The pictures are in two files, `.hed` with the descriptions and `.img` with the pixels.
 
 ## How to recognise it
 
-Not recorded yet.
+Extensions `.hed` and `.img`. There is no clear signature.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Bio-Formats | decodes the picture: its source reads the pixels; two pixel types, COMP and RECO, refused |
+| Bio-Formats (Java) | reads the pixels; refuses the types `COMP` and `RECO` |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://bio-formats.readthedocs.io/en/stable/supported-formats.html>
+- [Bio-Formats: IMAGIC](https://bio-formats.readthedocs.io/en/stable/formats/imagic.html): rates the available information as very good
 
 ## Samples
 
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [IMAGIC](https://www.imagescience.de/), by Image Science
 
 ## Related formats
 
@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From Bio-Formats: the `.hed` file has 1,024 bytes for each picture, with the date, height, width and a 4-letter type. `PACK` is one byte per pixel, `INTG` a whole number and `REAL` a fraction. The `.img` file has the plain pixels.
 
 ## Open questions and notes
 
@@ -67,4 +67,5 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- `sources/p3/bf/ImagicReader.java` (survey file; public link needed) (github.com/ome/bioformats)
+- [Bio-Formats: ImagicReader.java](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/ImagicReader.java)
+- [Bio-Formats: IMAGIC](https://bio-formats.readthedocs.io/en/stable/formats/imagic.html)

@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["ithmb"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["iPod", "iOS"]
+developers: ["Apple"]
 first_released: "~2004"
 date_basis: "estimate, with a sourced limit of >=2001"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # IThmb
@@ -31,28 +31,18 @@ Not recorded yet.
 
 ## Versions and variants
 
-None recorded yet.
+Older files have plain pixels, and newer ones have JPEG pictures (ArchiveTeam wiki). The layout differs from one iPod or iPhone to another.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ithmbrdr and Keith's iPod Photo Reader (open source) | decodes the picture |
+| [ithmbrdr](https://github.com/cyianor/ithmbrdr) | reads files of the third iPod nano |
+| [Keith's iPod Photo Reader](https://github.com/kebwi/Keiths_iPod_Photo_Reader) | reads files of many iPods |
+| XnView | named in its format list, depth unknown |
+| iThmb Converter, Ultra File Opener, CompuClever iThmb Viewer, Konvertor, Tom's Editor and Viewer | closed programs listed by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [iThmb converter](http://www.ithmbconverter.com/)
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [Ultra File Opener](http://www.ultrafileopener.com/formats/ithmb/index2.php?utm_expid=44280878-30)
-- [CompuClever iThmb Viewer](http://apps.microsoft.com/windows/en-us/app/compuclever-ithmb-viewer/6e58b482-8b6e-4fbb-9485-2ba746cbcd7d)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [Tom's Editor](https://fileformats.archiveteam.org/wiki/Tom%27s_Editor)
-- [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer)
-- [Online Converter](https://tomseditor.com/convert/)
 
 ## Documentation
 
@@ -62,13 +52,15 @@ Not all of these have been checked against the table above.
 - [What is iThmb format](http://www.ithmbconverter.com/en/help/welcome-to-ithmb-converter/what-is-ithmb-format/)
 - [Hacking iThmb file format](http://forums.ilounge.com/ipod-classic-legacy-ipods/110066-hacking-ithmb-file-format.html)
 
+- [Keith's notes about the format](https://raw.githubusercontent.com/kebwi/Keiths_iPod_Photo_Reader/master/README.txt)
+
 ## Samples
 
 - Many iThmb files can be found by searching the web for ["index of" ipod photo cache](https://www.google.com/search?q=%22index+of%22+ipod+photo+cache).
 
 ## Original software
 
-None recorded yet.
+- iPod and iPhone; iTunes makes the files
 
 ## Related formats
 
@@ -76,7 +68,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From ithmbrdr: no header. Equal-sized pictures follow one another, and the number in the file's name (such as `F1067`) tells the size. Files of the third iPod nano have 720 by 480 pixels, with brightness and colour stored apart.
 
 ## Open questions and notes
 
@@ -87,3 +79,4 @@ None recorded yet.
 - Date: <https://en.wikipedia.org/wiki/IPod>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/IThmb), CC0
 - <https://github.com/cyianor/ithmbrdr>
+- [ithmbrdr](https://github.com/cyianor/ithmbrdr)

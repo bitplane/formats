@@ -66,7 +66,7 @@
 | 1983 | [KoalaPainter](formats/k/koalapainter.md) | koa gg gig kla | raster | open tool |
 | ~1983 | [Lotus 1-2-3 Chart](formats/l/lotus-1-2-3-chart.md) | pic | vector | open tool |
 | 1983 | [MSX BASIC graphics](formats/m/msx-basic-graphics.md) | grp sc2 sc5 sc6 sc7 sc8 scc | raster | open tool |
-| ~1983 | [NAPLPS](formats/n/naplps.md) | nap pdi | vector | AI-written decoder only |
+| 1983 | [NAPLPS](formats/n/naplps.md) | nap pdi | vector | AI-written decoder only |
 | 1983 | [NES CHR](formats/n/nes-chr.md) | chr | game graphics, sprite or bitmap font | open tool |
 | ~1983 | [Oric font](formats/o/oric-font.md) | chs | game graphics, sprite or bitmap font | open tool |
 | 1983 | [Oric HIRES screen](formats/o/oric-hires-screen.md) | hrs hir tap | raster | open tool |
@@ -150,8 +150,8 @@
 | ~1985 | [Magnetic Scrolls graphics](formats/m/magnetic-scrolls-graphics.md) | gfx | game graphics, sprite or bitmap font | open tool |
 | 1985 | [Movie Maker](formats/m/movie-maker.md) | bkg shp | animation | open tool |
 | 1985 | [MSP (Microsoft Paint)](formats/m/msp-microsoft-paint.md) | msp | raster | library |
-| ~1985 | [MSX2 GL / SH raw](formats/m/msx2-gl-sh-raw.md) | gl5 sh5 gl7 gl8 | raster | open tool |
-| ~1985 | [MSX2 interlaced Screen 5-8](formats/m/msx2-interlaced-screen-5-8.md) | s15 s17 s18 | raster | open tool |
+| ~1985 | [MSX2 GL / SH raw](formats/m/msx2-gl-sh-raw.md) | gl5 gl6 gl7 gl8 sh5 sh6 sh7 sh8 | raster | open tool |
+| ~1985 | [MSX2 interlaced Screen 5-8](formats/m/msx2-interlaced-screen-5-8.md) | s15 s16 s17 s18 | raster | open tool |
 | 1985 | [NEOchrome](formats/n/neochrome.md) | neo | raster | library |
 | ~1985 | [PCPaint CLP](formats/p/pcpaint-clp.md) | clp | raster | open tool |
 | 1985 | [PCPaint PIC](formats/p/pcpaint-pic.md) | pic clp | raster | open tool |
@@ -207,7 +207,7 @@
 | ~1986 | [Imaging Technology IMG](formats/i/imaging-technology-img.md) | img | scientific or geospatial | closed program only |
 | 1986 | [In-A-Vision](formats/i/in-a-vision.md) | pic | vector | nothing found |
 | <=1986 | [Inset PIX](formats/i/inset-pix.md) | pix | raster | open tool |
-| ~1986 | [Intergraph Raster](formats/i/intergraph-raster.md) | cot cit rle rgb | raster | open tool |
+| 1986 | [Intergraph Raster](formats/i/intergraph-raster.md) | cot cit rle rgb | raster | open tool |
 | ~1986 | [Interpaint](formats/i/interpaint.md) | iph ipt | raster | open tool |
 | 1986 | [LdPic](formats/l/ldpic.md) | bbg | raster | open tool |
 | 1986 | [LogoWriter page](formats/l/logowriter-page.md) | lwr | raster and vector | nothing found |
@@ -265,12 +265,12 @@
 | 1987 | [GRABBER](formats/g/grabber.md) | com exe | raster | open tool |
 | 1987 | [Idrisi raster](formats/i/idrisi-raster.md) | rst img | scientific or geospatial | open tool |
 | ~1987 | [IFF RGB8 / RGBN (Turbo Silver)](formats/i/iff-rgb8-rgbn.md) | rgb8 rgbn | raster | open tool |
-| ~1987 | [IntroCAD (Amiga)](formats/i/introcad.md) | cad | vector | AI-written decoder only |
+| 1987 | [IntroCAD (Amiga)](formats/i/introcad.md) | cad | vector | AI-written decoder only |
 | ~1987 | [IOCA / IBM MO:DCA image](formats/i/ioca-ibm-mo-dca-image.md) | ica ioca mod ioc | fax or scanned page | PNGCrushCS only |
 | ~1987 | [Iris Graphics image](formats/i/iris-graphics-image.md) | iris | raster | closed program only |
 | 1987 | [Mono Magic](formats/m/mono-magic.md) | mon | raster | open tool |
-| ~1987 | [MSX Graphos III](formats/m/msx-graphos-iii.md) | scr alf | raster | nothing found |
-| ~1987 | [MSX2 Dynamic Publisher (stamp, screen, font)](formats/m/msx2-dynamic-publisher.md) | stp pct fnt pap | raster | open tool |
+| 1987 | [MSX Graphos III](formats/m/msx-graphos-iii.md) | scr alf lay shp vdc atc | raster | nothing found |
+| 1987 | [MSX2 Dynamic Publisher (stamp, screen, font)](formats/m/msx2-dynamic-publisher.md) | stp pct fnt pap | raster | open tool |
 | ~1987 | [NEC PC-98 Z's Staff Kid98 (ZIM)](formats/n/nec-pc-98-z-s-staff-kid98.md) | zim | raster | open tool |
 | ~1987 | [PC Handy Scanner / Image 72 font](formats/p/pc-handy-scanner-image-72-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
 | <=1987 | [PCR image](formats/p/pcr-image.md) | pcr | raster | nothing found |
@@ -304,7 +304,6 @@
 | 1988 | [AVATAR](formats/a/avatar.md) | avt | text or character art | open tool |
 | ~1988 | [AVS X image](formats/a/avs-x-image.md) | x avs mbfavs | raster | library |
 | 1988 | [BUFR](formats/b/bufr.md) | bufr | scientific or geospatial | open tool |
-| ~1988 | [Canvas (Atari)](formats/c/canvas-atari.md) | cpt ful cnv img pal hbl | raster | open tool |
 | ?1988 | [Cheese](formats/c/cheese.md) | che | raster | open tool |
 | ~1988 | [Comic Setter project](formats/c/comic-setter-project.md) |  | raster and vector | nothing found |
 | ?1988 | [CUT (Amstrad)](formats/c/cut-amstrad.md) | cut | raster | PNGCrushCS only |
@@ -331,7 +330,7 @@
 | <=1988 | [Jovian Logic VI](formats/j/jovian-logic-vi.md) | vi | raster | open tool |
 | ~1988 | [Microtek Eyestar](formats/m/microtek-eyestar.md) | img | raster | closed program only |
 | ~1988 | [MSX2 DD-Graph](formats/m/msx2-dd-graph.md) | cmp pl5 | raster | open tool |
-| ~1988 | [MSX2+ Screen 10 / 12 (YJK)](formats/m/msx2-screen-10-12.md) | sca scc srs yjk | raster | open tool |
+| ~1988 | [MSX2+ Screen 10 / 12 (YJK)](formats/m/msx2-screen-10-12.md) | sca scb sra scc srs yjk s1a s1c | raster | open tool |
 | 1988 | [MTV ray tracer bitmap](formats/m/mtv-ray-tracer-bitmap.md) | pic mtv | raster | library |
 | ~1988 | [NCR image](formats/n/ncr-image.md) | ncr | fax or scanned page | PNGCrushCS only |
 | ~1988 | [NeoDesk icon](formats/n/neodesk-icon.md) | nic | icon or cursor | open tool |
@@ -368,6 +367,7 @@
 | ~1989 | [AT&T Group 4](formats/a/at-t-group-4.md) | att | fax or scanned page | closed program only |
 | ?1989 | [Atari ST Picworks](formats/a/atari-st-picworks.md) | cp3 | raster | open tool |
 | ~1989 | [C64 FLI Editor](formats/c/c64-fli-editor.md) | fed | raster | open tool |
+| ~1989 | [Canvas (Atari)](formats/c/canvas-atari.md) | cpt ful cnv img pal hbl | raster | open tool |
 | ~1989 | [CD-I IFF IMAG](formats/c/cd-i-iff-imag.md) |  | raster | nothing found |
 | 1989 | [CDU-Paint](formats/c/cdu-paint.md) | cdu | raster | open tool |
 | ~1989 | [Command Simulations ILBM](formats/c/command-simulations-ilbm.md) |  | raster | open tool |
@@ -399,7 +399,7 @@
 | 1989 | [Mad Designer](formats/m/mad-designer.md) | mbg | vector | open tool |
 | <=1989 | [Mah Jongg -V-G-A- tile set](formats/m/mah-jongg-v-g-a-tile-set.md) | tis til icn cfg | game graphics, sprite or bitmap font | open tool |
 | ~1989 | [MegaPaint vector](formats/m/megapaint-vector.md) | vek vlb | vector | nothing found |
-| ~1989 | [MSX2+ GLA / GLB / GLC / GLS screen](formats/m/msx2-gla-glb-glc-gls-screen.md) | gla glb glc gls | raster | open tool |
+| ~1989 | [MSX2+ GLA / GLB / GLC / GLS screen](formats/m/msx2-gla-glb-glc-gls-screen.md) | gla glb glc gls sha shb shc | raster | open tool |
 | 1989 | [NASA Raster Metafile](formats/n/nasa-raster-metafile.md) |  | raster | nothing found |
 | ~1989 | [National Imagery Transmission Format](formats/n/national-imagery-transmission-format.md) | ntf | scientific or geospatial | open tool |
 | ~1989 | [NEC PC-88 Kitty](formats/n/nec-pc-88-kitty.md) | kty kt4 | raster | open tool |
@@ -687,7 +687,7 @@
 | 1992 | [BeagleWorks / WordPerfect Works drawing and painting](formats/b/beagleworks-wordperfect-works-drawing-and-painting.md) |  | raster and vector | open tool |
 | 1992 | [Bob ray tracer bitmap](formats/b/bob-ray-tracer-bitmap.md) | bob | raster | open tool |
 | ~1992 | [Burleigh SPM](formats/b/burleigh-spm.md) | img | scientific or geospatial | open tool |
-| 1992 | [CAD Vantage drawing](formats/c/cad-vantage-drawing.md) | dwg | vector | nothing found |
+| ~1992 | [CAD Vantage drawing](formats/c/cad-vantage-drawing.md) | dwg | vector | nothing found |
 | ?1992 | [CImage DSI](formats/c/cimage-dsi.md) | dsi | raster | PNGCrushCS only |
 | 1992 | [Corel Photo-Paint image](formats/c/corel-photo-paint-image.md) | cpt | raster | AI-written decoder only |
 | 1992 | [CorelChart](formats/c/corelchart.md) | cch | vector | nothing found |
@@ -784,7 +784,6 @@
 | ~1993 | [C64 HCB-editor](formats/c/c64-hcb-editor.md) | hcb | raster | open tool |
 | ~1993 | [C64 Super-hires Editor I / II](formats/c/c64-super-hires-editor-i-ii.md) | sh1 sh2 | raster | open tool |
 | ~1993 | [Canon Navigator Fax](formats/c/canon-navigator-fax.md) | can | fax or scanned page | closed program only |
-| ~1993 | [Cartesian Perceptual Compression](formats/c/cartesian-perceptual-compression.md) | cpi cpc | raster | nothing found |
 | ~1993 | [ClarisDraw](formats/c/clarisdraw.md) | cdd | vector | open tool |
 | ~1993 | [CoMa fax page](formats/c/coma-fax-page.md) | f01 f02 f03 | fax or scanned page | nothing found |
 | 1993 | [Corel Gallery](formats/c/corel-gallery.md) | bmf gal | vector | nothing found |
@@ -871,7 +870,7 @@
 | ~1994 | [C64 Hireslace Editor](formats/c/c64-hireslace-editor.md) | hle | raster | open tool |
 | ~1994 | [C64 Interlace-Super-Hires Painter](formats/c/c64-interlace-super-hires-painter.md) | ish | raster | open tool |
 | ~1994 | [C64 Super Hires Interlace Editor](formats/c/c64-super-hires-interlace-editor.md) | shi | raster | open tool |
-| <=1994 | [CADRG](formats/c/cadrg.md) | toc | scientific or geospatial | open tool |
+| 1994 | [CADRG](formats/c/cadrg.md) | toc | scientific or geospatial | open tool |
 | ~1994 | [COKE (Atari Falcon)](formats/c/coke-atari-falcon.md) | tg1 | raster | open tool |
 | ~1994 | [ColorViewSquash](formats/c/colorviewsquash.md) | rgb | raster | open tool |
 | 1994 | [CompuLog](formats/c/compulog.md) | cat dat | scientific or geospatial | nothing found |
@@ -997,7 +996,7 @@
 | 1995 | [Minolta MDC (RD-175)](formats/m/minolta-mdc.md) | mdc | camera raw | library |
 | ~1995 | [MiraMon raster](formats/m/miramon-raster.md) | img rel | scientific or geospatial | open tool |
 | ?1995 | [Multicolor (ZX Spectrum)](formats/m/multicolor.md) | ifl mc mlt | raster | open tool |
-| ~1995 | [Multipart JPEG](formats/m/multipart-jpeg.md) | jpg | raster | open tool |
+| 1995 | [Multipart JPEG](formats/m/multipart-jpeg.md) | jpg | raster | open tool |
 | 1995 | [NETPIC (Jim Tucker)](formats/n/netpic.md) | npx | raster | nothing found |
 | ?1995 | [Ninell graphic](formats/n/ninell-graphic.md) |  | raster | open tool |
 | ~1995 | [NV12](formats/n/nv12.md) |  | raster | open tool |
@@ -1129,7 +1128,7 @@
 | ~1997 | [BTPC](formats/b/btpc.md) | btpc | raster | open tool |
 | ~1997 | [C64 UIFLI-editor](formats/c/c64-uifli-editor.md) | uif | raster | open tool |
 | ~1997 | [C64 Vertical Hires Interlace Editor](formats/c/c64-vertical-hires-interlace-editor.md) | vhi | raster | open tool |
-| ~1997 | [CadStd drawing](formats/c/cadstd-drawing.md) | cad | vector | nothing found |
+| ~1997 | [Cartesian Perceptual Compression](formats/c/cartesian-perceptual-compression.md) | cpi cpc | raster | nothing found |
 | >=1997 | [Cloé picture](formats/c/clo-picture.md) | clo cloe | raster | PNGCrushCS only |
 | ~1997 | [Corel Photo House](formats/c/corel-photo-house.md) | cps | raster | nothing found |
 | ~1997 | [Corel Wavelet](formats/c/corel-wavelet.md) | wi wvl | raster | nothing found |
@@ -1186,7 +1185,7 @@
 | ~1998 | [Bio-Rad Gel 1SC](formats/b/bio-rad-gel-1sc.md) | 1sc | scientific or geospatial | open tool |
 | 1998 | [BMF (Dmitry Shkarin)](formats/b/bmf-dmitry-shkarin.md) | bmf | raster | nothing found |
 | ~1998 | [C64 Super Hires Interlace FLI Editor](formats/c/c64-super-hires-interlace-fli-editor.md) | sif | raster | open tool |
-| ?1998 | [Caiman graphics](formats/c/caiman-graphics.md) | dat | game graphics, sprite or bitmap font | open tool |
+| ~1998 | [Caiman graphics](formats/c/caiman-graphics.md) | dat | game graphics, sprite or bitmap font | open tool |
 | ?1998 | [Champions' Interlace](formats/c/champions-interlace.md) | cci cin | raster | open tool |
 | ~1998 | [CIFF / CRW (Canon)](formats/c/ciff-crw.md) | crw | camera raw | library |
 | 1998 | [Daikatana / SiN texture (SWL)](formats/d/daikatana-sin-texture.md) | swl | texture | open tool |
@@ -1310,6 +1309,7 @@
 | 2000 | [BIF (byLight)](formats/b/bif-bylight.md) | bif | raster | PNGCrushCS only |
 | 2000 | [BodyPaint 3D](formats/b/bodypaint-3d.md) | b3d b2d | raster | PNGCrushCS only |
 | ~2000 | [Border Screen](formats/b/border-screen.md) | bsc bmc4 | raster | open tool |
+| ~2000 | [CadStd drawing](formats/c/cadstd-drawing.md) | cad | vector | nothing found |
 | ~2000 | [Corel 10 texture](formats/c/corel-10-texture.md) | tex | raster | open tool |
 | 2000 | [Elecard Wavelet Image](formats/e/elecard-wavelet-image.md) | wlt | raster | nothing found |
 | 2000 | [ERI (Lashade Entis)](formats/e/eri-lashade-entis.md) | eri | raster | open tool |
@@ -1827,6 +1827,7 @@
 - B3D: see [BodyPaint 3D](formats/b/bodypaint-3d.md)
 - BAG: see [BAG (Bathymetry Attributed Grid)](formats/b/bag-bathymetry-attributed-grid.md)
 - BAMC: see [BAM](formats/b/bam.md)
+- BAY: see [Casio BAY raw](formats/c/casio-bay-raw.md)
 - BBC Micro screen dump: see [BBC Micro mode image](formats/b/bbc-micro-mode-image.md)
 - BC4: see [ATI TC / 3Dc in DDS](formats/a/ati-tc-3dc-in-dds.md)
 - BC5: see [ATI TC / 3Dc in DDS](formats/a/ati-tc-3dc-in-dds.md)
@@ -1835,6 +1836,7 @@
 - BEF: see [BEF](formats/b/bef.md)
 - BFX: see [BitFax](formats/b/bitfax.md)
 - BGP: see [Bugbiter APAC239i](formats/b/bugbiter-apac239i.md)
+- BIG: see [Cartes Michelin](formats/c/cartes-michelin.md)
 - BIN: see [BIN (Binary Text)](formats/b/bin-binary-text.md)
 - BL1: see [Atari ST DEGAS Elite block](formats/a/atari-st-degas-elite-block.md)
 - BL2: see [Atari ST DEGAS Elite block](formats/a/atari-st-degas-elite-block.md)
@@ -1886,20 +1888,37 @@
 - Burleigh IMG: see [Burleigh SPM](formats/b/burleigh-spm.md)
 - C64 GCD / MON hires: see [Giga Cad](formats/g/giga-cad.md)
 - C64 Pagefox: see [Printfox bitmap](formats/p/printfox-bitmap.md)
+- CAD/DRAW: see [CAD/DRAW](formats/c/cad-draw.md)
 - CADC: see [AutoCAD CAD-camera IMG](formats/a/autocad-cad-camera-img.md)
+- CAL: see [CALS raster](formats/c/cals-raster.md)
+- CALS: see [CALS raster](formats/c/cals-raster.md)
 - CALS Raster Type 4: see [JEDMICS C4](formats/j/jedmics-c4.md)
+- CAN: see [Canon Navigator Fax](formats/c/canon-navigator-fax.md)
 - CCP4 map: see [MRC (Medical Research Council)](formats/m/mrc-medical-research-council.md)
 - CFLI: see [C64 CFLI Designer](formats/c/c64-cfli-designer.md)
+- CIPA DC-007: see [Multi-Picture Format](formats/m/multi-picture-format.md)
 - CIS/COD: see [Lightning Strike](formats/l/lightning-strike.md)
 - COLR Object Editor: see [C.O.L.R. Object Editor](formats/c/c-o-l-r-object-editor.md)
 - CP3: see [Atari ST Picworks](formats/a/atari-st-picworks.md)
+- CPC: see [Cartesian Perceptual Compression](formats/c/cartesian-perceptual-compression.md)
+- CR2: see [Canon RAW 2](formats/c/canon-raw-2.md)
+- CR3: see [Canon CR3](formats/c/canon-cr3.md)
+- CRG: see [Calamus Raster Graphic](formats/c/calamus-raster-graphic.md)
 - CSF: see [PCRaster map](formats/p/pcraster-map.md)
 - CUT: see [Atari 8-bit Cut Creator](formats/a/atari-8-bit-cut-creator.md)
+- CVD: see [Calamus vector document (CVD)](formats/c/calamus-vector-document.md)
+- CVG: see [Calamus Vector Graphic](formats/c/calamus-vector-graphic.md)
 - CWG: see [C64 Create with Garfield](formats/c/c64-create-with-garfield.md)
+- CadStd: see [CadStd drawing](formats/c/cadstd-drawing.md)
+- Canon Raw v2: see [Canon RAW 2](formats/c/canon-raw-2.md)
+- Canon Raw v3: see [Canon CR3](formats/c/canon-cr3.md)
+- Canvas: see [Canvas (Atari)](formats/c/canvas-atari.md)
+- Canvas X: see [Canvas (Deneba)](formats/c/canvas-deneba.md)
 - ColorSTar BIL: see [Atari ST ColorSTar / MonoSTar](formats/a/atari-st-colorstar-monostar.md)
 - ColorSTar OBJ: see [Atari ST ColorSTar / MonoSTar](formats/a/atari-st-colorstar-monostar.md)
 - Comic Studio: see [Manga Studio](formats/m/manga-studio.md)
 - Composite File Management System: see [Kai's Power Tools](formats/k/kai-s-power-tools.md)
+- Compressed ARC Digitized Raster Graphics: see [CADRG](formats/c/cadrg.md)
 - Corel pattern preview: see [CorelDRAW](formats/c/coreldraw.md)
 - CorelFlow preview: see [Corel Gallery](formats/c/corel-gallery.md)
 - CsWare GDT: see [AGS engine GDT](formats/a/ags-engine-gdt.md)
@@ -1917,9 +1936,11 @@
 - DRG: see [AtariCAD](formats/a/ataricad.md)
 - DXN: see [ATI TC / 3Dc in DDS](formats/a/ati-tc-3dc-in-dds.md)
 - DatadiagramML: see [DataDiagrammingML](formats/d/datadiagrammingml.md)
+- Deneba Canvas: see [Canvas (Deneba)](formats/c/canvas-deneba.md)
 - Device-Independent Bitmap: see [BMP](formats/b/bmp.md)
 - Digital Camera Raw: see [Kodak DCR](formats/k/kodak-dcr.md)
 - Diskus YUV: see [Abekas YUV](formats/a/abekas-yuv.md)
+- Dot Designer's Club: see [MSX2 DD-Graph](formats/m/msx2-dd-graph.md)
 - Drawing Web Format: see [DWF](formats/d/dwf.md)
 - Dune AAI: see [AAI](formats/a/aai.md)
 - EDMICS C4: see [JEDMICS C4](formats/j/jedmics-c4.md)
@@ -1944,6 +1965,7 @@
 - GEM font: see [Atari ST GDOS font](formats/a/atari-st-gdos-font.md)
 - GFA Raytrace: see [Atari ST GFA Raytrace](formats/a/atari-st-gfa-raytrace.md)
 - GFT: see [Atari ST GDOS font](formats/a/atari-st-gdos-font.md)
+- GFX Data File: see [Caiman graphics](formats/c/caiman-graphics.md)
 - GM: see [Autologic GM / GM2 / GM4](formats/a/autologic-gm-gm2-gm4.md)
 - GRXP: see [Atari ST Grafix GRX](formats/a/atari-st-grafix-grx.md)
 - Graphics 10: see [Atari 8-bit ANTIC / GTIA screen dump](formats/a/atari-8-bit-antic-gtia-screen-dump.md)
@@ -2018,7 +2040,11 @@
 - MEDUSA sheet: see [Medusa 2D drawing](formats/m/medusa-2d-drawing.md)
 - MGA: see [Atari MGA](formats/a/atari-mga.md)
 - MGF: see [Atari ST GEMView MGF](formats/a/atari-st-gemview-mgf.md)
+- MIL-R-28002: see [CALS raster](formats/c/cals-raster.md)
+- MJPEG over HTTP: see [Multipart JPEG](formats/m/multipart-jpeg.md)
 - ML1: see [Mapletown Network](formats/m/mapletown-network.md)
+- MPF: see [Multi-Picture Format](formats/m/multi-picture-format.md)
+- MPO: see [Multi-Picture Format](formats/m/multi-picture-format.md)
 - MRC2000: see [MRC (Medical Research Council)](formats/m/mrc-medical-research-council.md)
 - MRC2014: see [MRC (Medical Research Council)](formats/m/mrc-medical-research-council.md)
 - MRF: see [Meta Raster Format (NASA MRF)](formats/m/meta-raster-format.md)
@@ -2030,6 +2056,7 @@
 - MXPaint: see [Ability Photopaint APX](formats/a/ability-photopaint-apx.md)
 - Machine Independent File Format: see [MIFF](formats/m/miff.md)
 - Magick Image File Format: see [MIFF](formats/m/miff.md)
+- Magick Vector Graphics: see [MVG](formats/m/mvg.md)
 - MaxonCAD 2: see [MaxonCAD (Amiga)](formats/m/maxoncad.md)
 - Medical Imaging NetCDF: see [MINC MRI](formats/m/minc-mri.md)
 - MegaTIFF: see [PHOTOMOD Raster File](formats/p/photomod-raster-file.md)
@@ -2050,12 +2077,17 @@
 - MonoSTar OBJ: see [Atari ST ColorSTar / MonoSTar](formats/a/atari-st-colorstar-monostar.md)
 - Motion JPEG 2000: see [MJ2](formats/m/mj2.md)
 - Multi-Image Application Format: see [MIAF](formats/m/miaf.md)
+- Multi-Picture Object: see [Multi-Picture Format](formats/m/multi-picture-format.md)
 - Multiresolution Seamless Image Database: see [MrSID](formats/m/mrsid.md)
 - NEC PC-88 VA PIC: see [PIC (Yanagisawa)](formats/p/pic-yanagisawa.md)
+- NIA: see [Naïve Image Formats](formats/n/na-ve-image-formats.md)
+- NIE: see [Naïve Image Formats](formats/n/na-ve-image-formats.md)
+- NII: see [Naïve Image Formats](formats/n/na-ve-image-formats.md)
 - NL3: see [Mapletown Network](formats/m/mapletown-network.md)
 - NLQ: see [Atari 8-bit Daisy-Dot font](formats/a/atari-8-bit-daisy-dot-font.md)
 - NOAA L1B: see [AVHRR NOAA Level 1b](formats/a/avhrr-noaa-level-1b.md)
 - NTF: see [Knight Online FTN](formats/k/knight-online-ftn.md)
+- North American Presentation Level Protocol Syntax: see [NAPLPS](formats/n/naplps.md)
 - OCP Art Studio: see [Advanced Art Studio](formats/a/advanced-art-studio.md)
 - OCP Art Studio: see [Art Studio](formats/a/art-studio.md)
 - ODF: see [Atari 8-bit OD Font Editor](formats/a/atari-8-bit-od-font-editor.md)
@@ -2115,6 +2147,11 @@
 - SvPic: see [LdPic](formats/l/ldpic.md)
 - T.82: see [JBIG](formats/j/jbig.md)
 - T.88: see [JBIG2](formats/j/jbig2.md)
+- T2G: see [CAD/DRAW](formats/c/cad-draw.md)
+- T3G: see [CAD/DRAW](formats/c/cad-draw.md)
+- T4G: see [CAD/DRAW](formats/c/cad-draw.md)
+- TDFI: see [Calera / Toshiba tagged fax](formats/c/calera-toshiba-tagged-fax.md)
+- TVG: see [CAD/DRAW](formats/c/cad-draw.md)
 - TXE: see [Atari 8-bit Texture Editor by Mikey](formats/a/atari-8-bit-texture-editor-by-mikey.md)
 - UBRL: see [Braille raster (BRF, UBRL, ISOBRL)](formats/b/braille-raster.md)
 - UIL: see [Motif UIL icon](formats/m/motif-uil-icon.md)
@@ -2150,6 +2187,7 @@
 - iGrafx FlowCharter: see [ABC FlowCharter chart](formats/a/abc-flowcharter-chart.md)
 - iView Media Pro: see [Media Pro](formats/m/media-pro.md)
 - mdipack: see [MDP (FireAlpaca)](formats/m/mdp-firealpaca.md)
+- mpjpeg: see [Multipart JPEG](formats/m/multipart-jpeg.md)
 - oANSI: see [AVATAR](formats/a/avatar.md)
 - packed font: see [PK bitmap font (TeX)](formats/p/pk-bitmap-font.md)
 - vollabel: see [Apple volume label image](formats/a/apple-volume-label-image.md)

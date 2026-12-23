@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["flt", "cpx"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Unix"]
+developers: ["Simon A. J. Winder"]
 first_released: "1994"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # ImgStar
@@ -42,27 +42,19 @@ ImgStar's custom file formats begin with one of the following ASCII signatures:
 
 ## Versions and variants
 
-None recorded yet.
+Each type of number has two forms, one with `Raw` in its name. The README has the details.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ImgStar toolkit (original program, source published, 1994) | decodes the picture: its converters turn the float, complex and colour forms into PGM and PPM; every form is described in its README; the licence text was not read |
+| ImgStar 1.0 (C source code) | the original toolkit; turns its formats into PGM and PPM |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- ImgStar
-  - <http://ftp.funet.fi/index/graphics/packages/imgstar/>
-  - [Simon A. J. Winder's ImgStar Toolset](http://jimsun.linxnet.com/ImgStar.html)
-
 ## Documentation
 
-- Notes: section 6 of the README describes all ten forms
+- [ImgStar README](https://mirrors.nic.funet.fi/pub/graphics/packages/imgstar/imgstar.README): section 6 describes the formats
 
 ## Samples
 
@@ -70,7 +62,7 @@ None recorded yet.
 
 ## Original software
 
-- Where: no copy found by title on archive.org
+- [ImgStar 1.0](http://ftp.funet.fi/index/graphics/packages/imgstar/) (October 1994), Unix, with source code; writes the format
 
 ## Related formats
 
@@ -78,14 +70,14 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+See the README. Files have a header with one of the names above, then the size and the numbers.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #726 (ImgStar (IMG*) high-precision formats)
+None recorded yet.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/ImgStar>
+- Date: [ImgStar README](https://mirrors.nic.funet.fi/pub/graphics/packages/imgstar/imgstar.README) (version 1.0, October 1994)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ImgStar), CC0
 - <https://mirrors.nic.funet.fi/pub/graphics/packages/imgstar/imgstar.README>

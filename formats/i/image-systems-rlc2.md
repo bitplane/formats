@@ -16,33 +16,35 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # Image Systems RLC2
 
-No description yet.
+A picture format that XnView lists as "Image Systems" RLC2. Nothing else was found about it.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.rlc`. No signature was found.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
+
+No open reader was found.
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 | Program | What it does |
 |---|---|
 | XnView | named in its format list, depth unknown |
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -50,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -62,8 +64,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- PNGCrushCS's Rlc2 entry stores plain RGB behind a made-up header
-- not credited
+PNGCrushCS has an entry for this format, but its header is made up, so it is not counted.
 
 ## Sources
 

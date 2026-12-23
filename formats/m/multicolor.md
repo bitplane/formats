@@ -16,19 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["multiColor"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions", "original software"]
 ---
 
 # Multicolor (ZX Spectrum)
 
-Multicolor (ZX Spectrum) is a graphics format for the ZX Spectrum.
+Screens for the ZX Spectrum in which the colours can change on every row, or on every second row, and not only every eight rows as usual.
 
 ## How to recognise it
 
-`.ifl` files are exactly 9216 bytes long
-
-`.mc` and `.mlt` files are exactly 12288 bytes long
+There is no signature. `.mc` and `.mlt` files are 12,288 bytes long, and `.ifl` files are 9,216 bytes long.
 
 ## Versions and variants
 
@@ -38,19 +36,13 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: colours for every line or every second line |
+| RECOIL | decodes all three |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-None found yet.
+None found. RECOIL's source is the only description.
 
 ## Samples
 
@@ -62,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [ZX Spectrum screen](../s/scr-zx-spectrum.md): the normal screen, with colours for every eight rows
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The picture is 256×192. There are 6,144 bytes of pixels, and 32 bytes of colours for each row (`.mc`, `.mlt`) or for every two rows (`.ifl`). The order of the two parts and of the pixel rows depends on the extension.
 
 ## Open questions and notes
 

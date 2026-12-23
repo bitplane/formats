@@ -1,12 +1,12 @@
 ---
 id: mvg
 name: "MVG"
-also_known_as: []
+also_known_as: ["Magick Vector Graphics"]
 kinds: ["vector"]
 extensions: ["mvg"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["ImageMagick Studio"]
 first_released: "~1999"
 date_basis: "estimate, with a sourced limit of >=1990"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions"]
 ---
 
 # MVG
 
-MVG (Magick Vector Graphics) is a text-based vector graphics format associated with [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick). It may appear in a file by itself, or in other places, such as in the command line passed to the `convert` utility.
+ImageMagick's own drawing language. It is plain text, and can be a file or a part of a command.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The files are text and usually begin with `push graphic-context`. The extension is `.mvg`.
 
 ## Versions and variants
 
@@ -36,20 +36,17 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| ImageMagick | reads and writes |
+| ImageMagick | the owner's own program; draws the file. It can also write one, mostly from a drawing made with ImageMagick |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-### More links
-
-- [ImageMagick: Magick Vector Graphics](https://www.imagemagick.org/script/magick-vector-graphics.php)
-- [ImageMagick: -draw command-line option](https://www.imagemagick.org/script/command-line-options.php#draw)
+- [Magick Vector Graphics](https://imagemagick.org/magick-vector-graphics/), the full description by ImageMagick
 
 ## Samples
 
-- [piechart.mvg](https://github.com/ImageMagick/ImageMagick/blob/master/www/source/piechart.mvg)
+- [piechart.mvg](https://github.com/ImageMagick/ImageMagick/blob/master/www/source/piechart.mvg), by ImageMagick
 - [dexvert samples: magickVectorGraphic](https://sembiance.com/fileFormatSamples/image/magickVectorGraphic/)
 
 ## Original software
@@ -58,11 +55,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [MIFF](../m/miff.md): ImageMagick's format for pictures made of pixels
 
 ## Technical specification
 
-Not written yet.
+Each line is one command, such as `fill 'red'`, `stroke-width 4`, `rectangle 1330,100 1370,140`, `text` or `path`. Paths use the same letters as SVG. `push graphic-context` and `pop graphic-context` keep and bring back the settings.
 
 ## Open questions and notes
 
@@ -72,3 +69,4 @@ None recorded yet.
 
 - Date: <https://en.wikipedia.org/wiki/ImageMagick>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/MVG), CC0
+- <https://imagemagick.org/magick-vector-graphics/>

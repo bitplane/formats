@@ -1,7 +1,7 @@
 ---
 id: msx2-dd-graph
 name: "MSX2 DD-Graph"
-also_known_as: []
+also_known_as: ["Dot Designer's Club"]
 kinds: ["raster"]
 extensions: ["cmp", "pl5"]
 mime_types: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "samples", "original software"]
 ---
 
 # MSX2 DD-Graph
 
-No description yet.
+Pictures from DD-Graph, a drawing program for MSX2 computers. RECOIL's list calls it "Dot Designer's Club". Nothing more was found about it.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The first three bytes are the width in pairs of pixels (1 to 128), the height (1 to 212) and a number not larger than the height. The extension is `.cmp`, and the colours are in a file with the same name and `.pl5`.
 
 ## Versions and variants
 
@@ -36,13 +36,13 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: packed, colours from the .pl5 file |
+| RECOIL | decodes the picture |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+None found. RECOIL's source is the only description.
 
 ## Samples
 
@@ -58,7 +58,16 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source.
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 1 | width in bytes, two pixels each |
+| 1 | 1 | height |
+| 2 | 1 | number of rows at the top that are stored as they are |
+| 3 | | packed pixels |
+
+Zero bytes are left out, and flag bits tell where they were. The flags are packed in the same way, twice. After the first rows, each row holds only the difference (XOR) from the row above.
 
 ## Open questions and notes
 

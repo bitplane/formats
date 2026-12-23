@@ -16,33 +16,33 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # IMT (IM Tools)
 
-No description yet.
+A simple format for grey pictures by a program or library named IM Tools or Image Tools.
 
 ## How to recognise it
 
-Not recorded yet.
+A text header. There is no fixed signature.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow | reads |
+| Pillow | reads grey pictures with 8 bits |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://pillow.readthedocs.io/en/stable/handbook/image-file-formats.html>
+- [Pillow: formats](https://pillow.readthedocs.io/en/stable/handbook/image-file-formats.html)
 
 ## Samples
 
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From Pillow: lines of text with a name and a value, such as `width`, `height` and `pixel`. Lines that begin with `*` are remarks. A form feed byte (`0C`) ends the header, and the pixels follow with one byte each.
 
 ## Open questions and notes
 
@@ -67,3 +67,4 @@ None recorded yet.
 ## Sources
 
 - Date: no source
+- [Pillow: `src/PIL/ImtImagePlugin.py`](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/ImtImagePlugin.py)

@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["ipl"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Scanalytics"]
 first_released: "~1990"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,43 +16,35 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # IPLab
 
-IPLab (Image Processing Lab) is image software apparently used in scientific applications, producing image files with a .ipl extension that are apparently raster images and can have multiple images in a file. This is one of the formats that is spottily documented online, with a few scattered references (and one can never be sure that they're even all to the same software; "Image Processing Lab" is a pretty generic name).
-
-The format was developed by Scanalytics for use with advanced digital microscopes.
-
-The software from AForce.NET called IPLab is definitely unrelated. It is written in C# and relies on the built in system classes for loading images.
+IPLab is a program for microscope pictures by Scanalytics. A file can hold a series of pictures. The IPLab library by AForge.NET is something else.
 
 ## How to recognise it
 
-Not recorded yet.
+Files begin with `iiii` or `mmmm`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Bio-Formats | decodes the picture: its source reads the pixels |
+| Bio-Formats (Java) | reads the pixels |
+| ImageMagick | reads and writes, under the name IPL |
+| [IPLab Reader](https://imagej.nih.gov/ij/plugins/iplab-reader.html) | plug-in for ImageJ |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-### More links
-
-- [IPLab Reader (Java code)](https://imagej.nih.gov/ij/plugins/iplab-reader.html)
-- [More IPLab reading code](http://www.mathworks.com/matlabcentral/fileexchange/22300-reads-an-ipl--iplab--file-and-returns-images-it-contains)
-- [IPLab download](http://image-processing-lab.software.informer.com/2.8/)
-- [IPLab GitHub](https://github.com/andrewkirillov/iplab)
-- [IPLab brochure](http://www.meyerinst.com/html/biosciences/iplab/iplab/IPLab_VIEW-me.pdf)
+- [Bio-Formats: IPLab](https://bio-formats.readthedocs.io/en/stable/formats/iplab.html): rates the available information as very good
 
 ## Samples
 
@@ -60,15 +52,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
-None recorded yet.
+- [IPL (Scanalytics image sequence)](../i/ipl-scanalytics-image-sequence.md): the same format
 
 ## Technical specification
 
-Not written yet.
+From Bio-Formats and ImageMagick: `iiii` for little-endian or `mmmm` for big-endian files, a version, and `data`. Then the length, width, height, number of colours, slices and times, and the type of the numbers. The plain pixels start at offset 44.
 
 ## Open questions and notes
 
@@ -78,4 +70,6 @@ None recorded yet.
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/IPLab), CC0
-- `sources/p3/bf/IPLabReader.java` (survey file; public link needed) (github.com/ome/bioformats)
+- [Bio-Formats: IPLabReader.java](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/IPLabReader.java)
+- [Bio-Formats: IPLab](https://bio-formats.readthedocs.io/en/stable/formats/iplab.html)
+- [ImageMagick: `coders/ipl.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/ipl.c)

@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["iimg", "img"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Interleaf"]
 first_released: "<=1994"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["interleafImage"]
 opened_by: "library"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["specification", "samples"]
 ---
 
 # Interleaf image
@@ -32,30 +32,22 @@ Names other tools give it: `Interleaf image`, `Interleaf Image`, `Interleaf :iim
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads, with conditions |
-| netpbm leaftoppm | decodes the picture |
-| leaftoppm | separate converter |
+| Netpbm `leaftoppm`, `ppmtoleaf` | reads and writes |
+| Pillow plug-in (third party) | uses Netpbm |
 | XnView | named in its format list, depth unknown |
+| Konvertor | listed by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): ppmtoleaf, leaftoppm
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-
 ## Documentation
 
-None found yet.
+- [Netpbm: leaftoppm](https://netpbm.sourceforge.net/doc/leaftoppm.html)
 
 ## Samples
 
@@ -63,7 +55,8 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- Interleaf, a program for technical books (not looked for)
+- [Netpbm: ppmtoleaf](https://netpbm.sourceforge.net/doc/ppmtoleaf.html), open source; writes the format
 
 ## Related formats
 
@@ -84,3 +77,5 @@ None recorded yet.
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - [dexvert: `src/format/image/interleafImage.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/interleafImage.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 216
+- [Netpbm: leaftoppm](https://netpbm.sourceforge.net/doc/leaftoppm.html)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Interleaf Image bitmap)

@@ -6,7 +6,7 @@ kinds: ["vector"]
 extensions: ["ig", "igs"]
 mime_types: []
 platforms: ["Atari ST"]
-developers: []
+developers: ["Larry Mears"]
 first_released: "1988"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["instantGraphicsAndSound"]
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: []
 ---
 
 # Instant Graphics and Sound
@@ -34,7 +34,7 @@ Names other tools give it: `Instant Graphics and Sound`.
 
 ## Versions and variants
 
-None recorded yet.
+Descriptions of versions 1.00 (1988) to 2.20 (2024) are linked in the technical specification.
 
 ## What opens it
 
@@ -71,19 +71,13 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-- IGS 2.20 and IGDEV 1.3; Atari ST; full program; the format owner's own
-- Where: no copy found by title on archive.org
-- Best starting point available: only a viewer or converter
-- Remark: the files are plain text commands, so test files can be typed by hand
+- [IGS 2.20 and IGDEV 1.3](https://breakintochat.com/files/graphics/igs/IG220D13.ZIP) (June 2024), Atari ST; shows the format
 
 ## Related formats
 
-- [RIPscrip](../r/ripscrip.md)
-- [Scalable Vector Graphics](../s/scalable-vector-graphics.md)
+- [RIPscrip](../r/ripscrip.md): a similar language for PCs
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -111,10 +105,7 @@ G#L>206,35,225,44:
 
 ## Open questions and notes
 
-- JoshDraw (web) writes IGS but does not read it
-- the program's own source is published
-- the work is writing an emulator for a drawing language
-- Other work: PNGCrushCS open issue #1016 (Instant Graphics and Sound (IG/IGS))
+No open program that draws these files was found, but the language is fully described.
 
 ## Sources
 

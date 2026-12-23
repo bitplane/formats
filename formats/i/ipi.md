@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["ipi"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Paul D. Nettle"]
 first_released: "<=1993"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "reverse engineering"]
+status: researched
+needs: []
 ---
 
 # IPI
@@ -26,25 +26,21 @@ IPI is an obscure raster graphics format apparently associated with The Complete
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.ipi`. There is no signature.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
-No open reader for the full picture was found.
+No open reader was found.
 
-### Software listed by the ArchiveTeam wiki
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-Not all of these have been checked against the table above.
-
-- <http://www.paulnettle.com/pub/2D-Programs/CImage_3.13/>
-  - [CIMAGE.ZIP](http://cd.textfiles.com/aspcd9502/FILES/GRAPHICS/CIMAGE.ZIP) - The Complete Image v3.11
-- <http://www.paulnettle.com/pub/2D-Programs/CMorph_2.10ub/>
-  - [CMORPH21.ZIP](http://cd.textfiles.com/aspcd9502/FILES/GRAPHICS/CMORPH21.ZIP) - The Complete Morph v2.10
-- [Rest7 Online Image Converter](http://imageconverter.rest7.com/)
+| Program | What it does |
+|---|---|
+| The Complete Image (DOS) | original program |
 
 ## Documentation
 
@@ -59,9 +55,8 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-- The Complete Image 3.11; DOS; shareware
-- Where: no copy found by title on archive.org
-- Best starting point available: a program that writes it
+- [The Complete Image 3.11](http://cd.textfiles.com/aspcd9502/FILES/GRAPHICS/CIMAGE.ZIP), DOS
+- [The Complete Image 3.13](http://www.paulnettle.com/pub/2D-Programs/CImage_3.13/), DOS
 
 ## Related formats
 
@@ -69,13 +64,11 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+A 4-byte header with the width and height, then plain pixels in full colour (ArchiveTeam wiki). The program's manual has a chapter about the format.
 
 ## Open questions and notes
 
-- the published CMorph source was searched for IPI and has no IPI code
-- a published layout exists, so this is a reader to write and not a puzzle
-- Other work: PNGCrushCS open issue #831 (IPI (The Complete Image))
+None recorded yet.
 
 ## Sources
 

@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["texture"]
 extensions: ["iwi"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Infinity Ward"]
 first_released: "2003"
 date_basis: "sourced"
 registry_ids:
@@ -16,33 +16,33 @@ registry_ids:
   loc: []
   dexvert: ["unsupported"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["specification", "samples"]
 ---
 
 # Infinity Ward IWI
 
-No description yet.
+IWI is the texture format of the Call of Duty games by Infinity Ward.
 
 ## How to recognise it
 
-Not recorded yet.
+Files begin with `IWi` and a version byte. TrID's 8 files have version 6.
 
 ## Versions and variants
 
-None recorded yet.
+None were compared.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| iwi2dds (open source) | separate converter |
+| [iwi2dds](https://github.com/mauserzjeh/iwi2dds) (Go) | converts to DDS |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/Call_of_Duty_(video_game)>
+None found yet.
 
 ## Samples
 
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- Call of Duty, a series of games
 
 ## Related formats
 
@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From iwi2dds: the pixels are plain (32, 24, 16 or 8 bits) or packed as DXT1, DXT3 or DXT5. The header was not written down in this pass.
 
 ## Open questions and notes
 
@@ -68,3 +68,4 @@ None recorded yet.
 
 - Date: <https://en.wikipedia.org/wiki/Call_of_Duty_(video_game)>
 - <https://github.com/mauserzjeh/iwi2dds>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Infinity Ward Image bitmap)

@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["imagic"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # Imagic Film/Picture
@@ -32,19 +32,23 @@ Names other tools give it: `Imagic picture/animation bitmap`.
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | Size | Byte at offset 5 | Source |
+|---|---|---|---|
+| `.ic1` | low | 0 | AtariForumWiki |
+| `.ic2` | medium | 1 | AtariForumWiki |
+| `.ic3` | high | 2 | AtariForumWiki |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: header IMDC, packed by columns |
+| RECOIL | decodes the picture: packed files that stand alone; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-None found yet.
+- [AtariForumWiki: Imagic](https://temlib.org/AtariForumWiki/index.php/Imagic_Film/Picture_file_format): the full layout
 
 ## Samples
 
@@ -52,7 +56,7 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -60,13 +64,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Format info
-
-- [Information is in this file along with other Atari ST formats](http://www.fileformat.info/format/atari/spec/6ecf9f6eb5be494284a47feb8a214687/view.htm)
+From the AtariForumWiki: big-endian. `IMDC`, the resolution, 16 colours, a date and time, the name of another picture, the length, and a byte that is 1 if the data is packed. The packing uses a special byte before runs. A picture can also take parts from the other picture that it names.
 
 ## Open questions and notes
 
@@ -77,3 +75,4 @@ None recorded yet.
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Imagic_Film/Picture), CC0
 - [recoil: `recoil.fu` line 13125](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L13125)
+- [AtariForumWiki: Imagic](https://temlib.org/AtariForumWiki/index.php/Imagic_Film/Picture_file_format)

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["raw"]
 mime_types: []
-platforms: []
+platforms: ["Amiga"]
 developers: []
 first_released: "~1994"
 date_basis: "unsourced estimate"
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["unsupported"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # ImageKnife raw
 
-No description yet.
+A plain picture format of ImageKnife, a program for editing pictures on the Amiga.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.raw`. Files begin with `IKRA` (TrID, from 2 files).
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
@@ -38,7 +38,7 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found yet.
 
 ## Samples
 
@@ -46,8 +46,7 @@ None recorded yet.
 
 ## Original software
 
-- Where: no copy found by title on archive.org
-- Best starting point available: nothing found yet
+An archive.org search by title found no copy.
 
 ## Related formats
 
@@ -64,3 +63,4 @@ None recorded yet.
 ## Sources
 
 - Date: no source
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (ImageKnife Raw bitmap)

@@ -16,36 +16,34 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # ISS image
 
-No description yet.
+A picture format that XnView lists as "ISS". Which program it comes from was not found.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.iss`. Files begin with `3KCBIMSP` (PNGCrushCS).
 
 ## Versions and variants
 
-None recorded yet.
+PNGCrushCS knows two kinds: 1 is black and white, and 2 is 256 greys.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: layout from: XnView's converter; 512-byte header beginning "3KCBIMSP", then plain rows of 1 or 8 bits; own claims: written files checked with XnView |
+| PNGCrushCS (C#) | reads and writes; layout taken from XnView's reader and checked against XnView |
 | XnView | named in its format list, depth unknown |
-
-PNGCrushCS says its layout came from: XnView's converter.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -53,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -61,7 +59,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From PNGCrushCS, which is the only source: big-endian. A 512-byte header with the kind, the height and the width. The plain lines follow, and 0 is white. Lines of the black-and-white kind are padded to a multiple of 32 bytes.
 
 ## Open questions and notes
 

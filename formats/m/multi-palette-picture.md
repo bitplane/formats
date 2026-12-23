@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["mpp"]
 mime_types: []
-platforms: ["Atari ST/STE"]
-developers: []
+platforms: ["Atari ST", "Atari STE"]
+developers: ["François Galea"]
 first_released: "2012"
 date_basis: "sourced"
 registry_ids:
@@ -16,63 +16,73 @@ registry_ids:
   loc: []
   dexvert: ["mpp"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Multi Palette Picture
 
-Multi Palette Picture (also spelled Multipalette Picture, and abbreviated MPP) is raster graphics format designed to be used with Atari ST computers.
+Pictures for the Atari ST and STE with far more colours than the 16 these computers normally show. François Galea (Zerkman) made the format for a demo by Dune and Sector One and published it in October 2012, with a converter.
 
 ## How to recognise it
+
+Begins with `MPP`. The extension is `.mpp`.
 
 Names other tools give it: `Multi Palette Picture bitmap`.
 
 ## Versions and variants
 
-None recorded yet.
+There is one version with four ways to show a picture:
+
+| Mode | Size | Colours stored per row |
+|---|---|---|
+| 0 | 320×199 | 52 |
+| 1 | 320×199 | 46 |
+| 2 | 320×199 | 54 |
+| 3 | 416×273, the whole screen | 48 |
+
+One mode needs an STE; the others also work on a plain ST.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| abydosconvert | decodes the picture |
-| RECOIL | decodes the picture: four modes with 46 to 54 colours a line, and the two-frame kind |
+| [MPP 1.0.1](http://zerkman.sector1.fr/public/mpp/mpp-1.0.1.zip) | the author's own converter and viewer, with source |
+| RECOIL | decodes all modes, also with two pictures shown in turn |
+| [abydos](http://snisurset.net/code/abydos/) | decodes the picture |
+| Farbfeld Utilities | named by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [MPP reference software v1.0.1](http://zerkman.sector1.fr/public/mpp/mpp-1.0.1.zip)
-- [Farbfeld Utilities](https://fileformats.archiveteam.org/wiki/Farbfeld_Utilities)
-- [abydos](http://snisurset.net/code/abydos/)
-
 ## Documentation
 
-### More links
-
-- [Atari ST(e) Multipalette Picture file format](http://zerkman.sector1.fr/index.php?post/2012/10/08/Atari-ST-Multipalette-Picture-file-format)
+- [Atari ST(e) Multipalette Picture file format](http://zerkman.sector1.fr/index.php?post/2012/10/08/Atari-ST-Multipalette-Picture-file-format), by the author
 
 ## Samples
 
-- [Gallery of MPP files](http://zerkman.sector1.fr/public/mpp/gallery.zip)
+- [Gallery of MPP files](http://zerkman.sector1.fr/public/mpp/gallery.zip), by the author
 - [dexvert samples: mpp](https://sembiance.com/fileFormatSamples/image/mpp/)
 
 ## Original software
 
-None recorded yet.
+- [MPP 1.0.1](http://zerkman.sector1.fr/public/mpp/mpp-1.0.1.zip): writes the format
 
 ## Related formats
 
-None recorded yet.
+- [Spectrum 512](../s/spectrum-512.md): an older way to get more colours on the Atari ST
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source.
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 3 | `MPP` |
+| 3 | 1 | mode, 0 to 3 |
+| 4 | 1 | how colours are stored: 9, 12 or 15 bits each. A further bit says that there are two pictures |
+| 8 | 4 | length of extra data after the 12-byte header |
+
+Then come the colours of every row and the pixels. The pixels are stored in the usual way of the Atari ST.
 
 ## Open questions and notes
 
@@ -84,3 +94,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Multi_Palette_Picture), CC0
 - [dexvert: `src/format/image/mpp.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/mpp.js)
 - [recoil: `recoil.fu` line 14337](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L14337)
+- [Author's page](http://zerkman.sector1.fr/index.php?post/2012/10/08/Atari-ST-Multipalette-Picture-file-format)

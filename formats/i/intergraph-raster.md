@@ -6,8 +6,8 @@ kinds: ["raster"]
 extensions: ["cot", "cit", "rle", "rgb"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "~1986"
+developers: ["Intergraph"]
+first_released: "1986"
 date_basis: "sourced"
 registry_ids:
   just_solve: "Intergraph Raster"
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["intergraphRasterImage"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: ["original software"]
 ---
 
 # Intergraph Raster
@@ -50,40 +50,21 @@ As PRONOM lists them:
 |---|---|---|
 | Intergraph Raster Image | not given | [x-fmt/229](https://pronom.nationalarchives.gov.uk/x-fmt/229) |
 
+The file structure has versions 1, 2 and 3. The first two always have a header of 1,024 bytes, and version 3 can have more. The kind of picture is a number at offset 4. CMYK came in 1989 and JPEG in 1991 (Encyclopedia of Graphics File Formats).
+
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GDAL≤3.4 (INGR driver) | decodes the picture: driver removed later; the source is still in the 3.4 tree |
+| GDAL up to 3.4 | reads and writes; later versions no longer have it |
 | XnView | named in its format list, depth unknown |
+| Image Alchemy | old converter |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [GDAL](http://www.gdal.org/)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [Image Alchemy](https://fileformats.archiveteam.org/wiki/Image_Alchemy)
-
-Note that GDAL has removed support for this format in recent versions.
-
-One way to get a version of GDAL which still has support, is to install FreeBSD 13.1-RELEASE from the DVD image and install the binary GDAL 3.4.2 package from the DVD.
-
 ## Documentation
 
-- [Intergraph Raster File Format](https://web.archive.org/web/20140903185431/http://oreilly.com/www/centers/gff/formats/ingr/index.htm) (from archive.org)
-- Intergraph Raster File Format Reference (formerly at <ftp://ftp.intergraph.com/pub/bbs/scan/note/rffrgps.zip)>
-
-- Specification: <https://web.archive.org/web/20140903185431/http://oreilly.com/www/centers/gff/formats/ingr/index.htm>
-- Notes: Intergraph Raster File Format, O'Reilly GFF
-
-### More links
-
-- [GDAL: Intergraph Raster Format](http://www.gdal.org/frmt_intergraphraster.html)
-- [LEADTOOLS: IntergraphRLE and Intergraph Raster File Formats](https://www.leadtools.com/help/leadtools/v19/main/api/itgfmt.html)
-- [Intergraph](https://en.wikipedia.org/wiki/Intergraph)
+- [Encyclopedia of Graphics File Formats: INGR](https://web.archive.org/web/20140903185431/http://oreilly.com/www/centers/gff/formats/ingr/index.htm) (2014 archive)
 
 ## Samples
 
@@ -91,7 +72,7 @@ One way to get a version of GDAL which still has support, is to install FreeBSD 
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -99,7 +80,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From the Encyclopedia of Graphics File Formats: little-endian. The header is made of blocks of 512 bytes. The first describes the picture, and the second can hold the colours. The picture can be plain, packed in one of many ways, or cut into squares.
 
 ## Open questions and notes
 
@@ -107,8 +88,9 @@ None recorded yet.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/Intergraph_Raster>
+- Date: [Encyclopedia of Graphics File Formats: INGR](https://web.archive.org/web/20140903185431/http://oreilly.com/www/centers/gff/formats/ingr/index.htm) (2014 archive): ready by 1986, made public in 1991
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Intergraph_Raster), CC0
 - [gdal: `NEWS.md` line 10405](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/NEWS.md#L10405)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 215
 - <https://web.archive.org/web/20140903185431/http://oreilly.com/www/centers/gff/formats/ingr/index.htm>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Intergraph Raster bitmap)

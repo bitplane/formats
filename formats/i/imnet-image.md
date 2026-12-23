@@ -16,36 +16,34 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # IMNET image
 
-No description yet.
+A format for scanned black-and-white documents, from a system named IMNET.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.imt`. Files begin with `27 43 31 00` (PNGCrushCS).
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: Group 4 page behind a 22-byte header; layout taken from XnView's reader; own claims: written files checked with XnView |
+| PNGCrushCS (C#) | reads and writes; layout taken from XnView's reader and checked against XnView |
 | XnView | named in its format list, depth unknown |
-
-PNGCrushCS says its layout came from: XnView's converter.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -53,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -61,7 +59,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From PNGCrushCS, which is the only source: a 22-byte header with the height and the bytes per line, and then one page packed as in Group 4 fax. Most of the numbers are little-endian.
 
 ## Open questions and notes
 

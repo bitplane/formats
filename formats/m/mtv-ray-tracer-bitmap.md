@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["pic", "mtv"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Mark T. VandeWettering"]
 first_released: "1988"
 date_basis: "sourced"
 registry_ids:
@@ -16,58 +16,40 @@ registry_ids:
   loc: []
   dexvert: ["mtv"]
 opened_by: "library"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # MTV ray tracer bitmap
 
-MTV ray tracer bitmap refers to the output format of the MTV ray tracer program by Mark T. VandeWettering. It is a simple uncompressed truecolor raster image format, similar to [binary PPM format](https://fileformats.archiveteam.org/wiki/Netpbm_formats). Its name comes from the author's initials, not the Music Television cable channel, so the slogan "I Want My MTV!" doesn't apply to it.
-
-MTV format can also be used by Rayshade (see [Rayshade scene description](https://fileformats.archiveteam.org/wiki/Rayshade_scene_description)). Rayshade reportedly also uses a multi-image extension of it, consisting of multiple files concatenated together.
-
-MTV uses [NFF](https://fileformats.archiveteam.org/wiki/NFF) as its input format.
+Pictures made by the MTV ray tracer, a free program from 1988 by Mark T. VandeWettering. The Rayshade program can write the format too.
 
 ## How to recognise it
 
-The MTV software uses a filename extension of .pic. Third-party applications that support this format sometimes use .mtv instead.
+There is no signature. The file begins with the width and the height as text, such as `640 480`, and a new line. The program itself uses `.pic`; others use `.mtv`.
 
-Names other tools give it: `zlib compressed data`, `MTV / Rayshade :mtv:`.
+Names other tools give it: `MTV / Rayshade :mtv:`.
 
 ## Versions and variants
 
-None recorded yet.
+There is only one version. Rayshade is said to put several pictures one after another in a file.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads, with conditions |
 | ImageMagick | reads and writes |
-| netpbm mtvtoppm | decodes the picture |
-| wuimg | decodes the picture |
-| abydosconvert | decodes the picture |
-| ImageMagick (via dexvert) | separate converter |
+| [Netpbm `mtvtoppm`](https://netpbm.sourceforge.net/doc/mtvtoppm.html) | reads |
+| wuimg, abydos | read |
+| Pillow plugin (third party) | reads, with conditions |
 | XnView | named in its format list, depth unknown |
-| tomsViewer (run by dexvert, win7) | another old program |
+| Tom's Viewer | old program that dexvert uses to convert the files |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick)
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): mtvtoppm
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [MTV source code](http://cd.textfiles.com/graphics16000/GENERAL/RAYTRACE/MTV/MTV.LHA)
-
 ## Documentation
 
-### More links
-
-- [MTV File Format Summary](https://www.fileformat.info/format/mtv/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
+- [MTV File Format Summary](https://www.fileformat.info/format/mtv/egff.htm), from the Encyclopedia of Graphics File Formats. It quotes the author's own description
 
 ## Samples
 
@@ -75,15 +57,15 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [MTV source code](http://cd.textfiles.com/graphics16000/GENERAL/RAYTRACE/MTV/MTV.LHA)
 
 ## Related formats
 
-None recorded yet.
+- [PBM, PGM and PPM](../p/pbm-pgm-ppm.md): binary PPM is almost the same
 
 ## Technical specification
 
-Not written yet.
+The width, a space, the height and a new line, all as text. Then three bytes per pixel: red, green, blue, from the top row down.
 
 ## Open questions and notes
 
@@ -96,3 +78,4 @@ None recorded yet.
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - [dexvert: `src/format/image/mtv.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/mtv.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 260
+- <https://www.fileformat.info/format/mtv/egff.htm>

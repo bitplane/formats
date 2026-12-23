@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # ImageWise Picture
@@ -28,21 +28,21 @@ Little is known about it, but somebody wrote a DOS utility to convert it to [GIF
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.iw`. No signature was found.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
-No open reader for the full picture was found.
+No open reader was found.
 
-### Software listed by the ArchiveTeam wiki
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-Not all of these have been checked against the table above.
-
-- [IW2GIF v1.0](http://cd.textfiles.com/swextrav1993/disk1/grprogs/iw2gif.zip)
+| Program | What it does |
+|---|---|
+| [IW2GIF 1.0](http://cd.textfiles.com/swextrav1993/disk1/grprogs/iw2gif.zip), DOS | old converter to GIF |
 
 ## Documentation
 
@@ -54,9 +54,7 @@ None recorded yet.
 
 ## Original software
 
-- IW2GIF 1.0; DOS; converter; a third party's
-- Where: no copy found by title on archive.org
-- Best starting point available: only a viewer or converter
+An archive.org search by title found no copy.
 
 ## Related formats
 

@@ -51,7 +51,7 @@ None found yet.
 
 ## Related formats
 
-- [DWG](../d/dwg.md): AutoCAD's format, with the same extension
+- [DWG](../d/dwg-autocad-drawing.md): AutoCAD's format, with the same extension
 
 ## Technical specification
 

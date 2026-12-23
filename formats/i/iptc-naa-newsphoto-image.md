@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["iim"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["IPTC", "Newspaper Association of America"]
 first_released: "~1990"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,33 +16,33 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # IPTC / NAA newsphoto image
 
-No description yet.
+A format in which news agencies sent photos to newspapers. The picture and the words about it are in one list of numbered fields. The words part, IIM, is still used inside JPEG photos today.
 
 ## How to recognise it
 
-Not recorded yet.
+Every field begins with the byte `1C`. Extension `.iim`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow | reads |
+| Pillow | limited: plain or JPEG pictures, in grey or colour |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://pillow.readthedocs.io/en/stable/handbook/image-file-formats.html>
+- [Wikipedia: IIM](https://en.wikipedia.org/wiki/IPTC_Information_Interchange_Model)
 
 ## Samples
 
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From Pillow: each field has the byte `1C`, two bytes with its number, and its length. Field 3:20 is the width, 3:30 the height, 3:60 the kind of colours and 3:120 the packing. The picture is in one or more fields with the number 8:10.
 
 ## Open questions and notes
 
@@ -67,3 +67,5 @@ None recorded yet.
 ## Sources
 
 - Date: no source
+- [Wikipedia: IPTC Information Interchange Model](https://en.wikipedia.org/wiki/IPTC_Information_Interchange_Model)
+- [Pillow: `src/PIL/IptcImagePlugin.py`](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/IptcImagePlugin.py)

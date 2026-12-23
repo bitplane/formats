@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["imj"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Pegasus Imaging"]
 first_released: "~1993"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "reverse engineering"]
 ---
 
 # IMPACJ
@@ -26,32 +26,21 @@ IMPACJ is an image compression algorithm and format developed by Pegasus Imaging
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.imj`. A [TIFF](../t/tiff.md) file with compression number 103 (ArchiveTeam wiki).
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
-No open reader for the full picture was found.
-
-| Program | What it does |
-|---|---|
-| IMJ File Viewer 1.10 and PICPress 1.12 demos (Windows 3.1) | original program |
+No open reader was found.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-(generally for Windows 3.1)
-
-- IMJ File Viewer v1.10 Demo: [Pegasus 4.0](https://archive.org/details/Pegasus4.0Starcom1994) → PEGASUS/W_GRAFIK/IMPACJ11.ZIP
-- PICPress 1.12 Demo: [Pegasus 5.0](https://archive.org/details/pegasus_5) → CD1 → PEGASUS/W_GRAFIK/IMPAC111.ZIP
-- PICView v1.14 Demo: [Utility 95 Collection](https://archive.org/details/cdrom-utility-95-collection-1) → VIEWERS/IMJVUE.ZIP
-- PICView v1.14: Some of the files in [Super Bundle Disc 3](https://archive.org/details/super-bundle-disc-3) → CNVRTRS/
+| Program | What it does |
+|---|---|
+| IMJ File Viewer, PICPress (Windows 3.1) | original programs, as demos |
 
 ## Documentation
 
@@ -65,18 +54,18 @@ None found yet.
 
 ## Original software
 
-- IMJ File Viewer 1.10 and PICPress 1.12; Windows 16-bit; demo; the format owner's own
-- Where: 
-- Best starting point available: only a viewer or converter
-- Remark: whether the PICPress demo saves is not stated
+(generally for Windows 3.1)
+
+- IMJ File Viewer v1.10 Demo: [Pegasus 4.0](https://archive.org/details/Pegasus4.0Starcom1994) → PEGASUS/W_GRAFIK/IMPACJ11.ZIP
+- PICPress 1.12 Demo: [Pegasus 5.0](https://archive.org/details/pegasus_5) → CD1 → PEGASUS/W_GRAFIK/IMPAC111.ZIP
+- PICView v1.14 Demo: [Utility 95 Collection](https://archive.org/details/cdrom-utility-95-collection-1) → VIEWERS/IMJVUE.ZIP
+- PICView v1.14: Some of the files in [Super Bundle Disc 3](https://archive.org/details/super-bundle-disc-3) → CNVRTRS/
 
 ## Related formats
 
-- Compression: Pegasus PIC and PIC2 (same company)
+- [Pegasus PIC](../p/pegasus-pic.md) and [Pegasus PIC2](../p/pegasus-pic2.md): by the same makers
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -86,9 +75,7 @@ IMJ files are observed to use TIFF compression method identifier 103.
 
 ## Open questions and notes
 
-- TIFF container, compression 103, by Pegasus Imaging
-- Accusoft still sells PICTools, whose "ePIC" uses its proprietary ELS entropy coder
-- whether IMPACJ is the same coding is not shown
+Whether other programs that read TIFF can open the picture depends on this packing. No open reader for it was found.
 
 ## Sources
 

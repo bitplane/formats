@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["inr"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Inria"]
 first_released: "~1980"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,33 +16,33 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # INRimage
 
-No description yet.
+INRimage holds pictures and 3D scans for research. It comes from Inria, a research centre in France.
 
 ## How to recognise it
 
-Not recorded yet.
+Files begin with `#INRIMAGE`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Bio-Formats | decodes the picture: its source reads the pixels |
+| Bio-Formats (Java) | reads the pixels |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://bio-formats.readthedocs.io/en/stable/supported-formats.html>
+- [Bio-Formats: INR](https://bio-formats.readthedocs.io/en/stable/formats/inr.html)
 
 ## Samples
 
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -58,13 +58,14 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From Bio-Formats: a text header with lines such as `XDIM=`, `YDIM=`, `ZDIM=`, `TYPE=` and `PIXSIZE=`, and then the plain numbers.
 
 ## Open questions and notes
 
-None recorded yet.
+The format's own page at inria.fr no longer exists.
 
 ## Sources
 
 - Date: no source
-- `sources/p3/bf/INRReader.java` (survey file; public link needed) (github.com/ome/bioformats)
+- [Bio-Formats: INRReader.java](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/INRReader.java)
+- [Bio-Formats: INR](https://bio-formats.readthedocs.io/en/stable/formats/inr.html)

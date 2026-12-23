@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["imagingFax"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # Imaging Fax
@@ -26,26 +26,22 @@ Imaging Fax is an image format for storing fax images. Possibly TIFF based?
 
 ## How to recognise it
 
+Extension `.g3n`. It seems to be a [TIFF](../t/tiff.md) file.
+
 Names other tools give it: `TIFF :g3n:`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| TIFF readers (libtiff, Pillow and others) | decodes the picture: the sample is an ordinary Group 3 TIFF with a different extension (header read, not tried) |
+| programs that read TIFF with Group 3 packing | should read it; not checked |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 
 ## Documentation
 
@@ -57,20 +53,19 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
-- Compression: TIFF, CCITT Group 3
+- [TIFF](../t/tiff.md): probably the same format
 
 ## Technical specification
 
-Not written yet.
+Probably a TIFF file with the packing of fax machines (Group 3).
 
 ## Open questions and notes
 
-- PNGCrushCS's ImagingFax entry uses a made-up "IMFX" header
-- not credited
+PNGCrushCS has an entry for this format, but its header is made up, so it is not counted.
 
 ## Sources
 
