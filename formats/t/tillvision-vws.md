@@ -43,7 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Bio-Formats: TillPhotonics TillVision](https://bio-formats.readthedocs.io/en/stable/formats/tillphotonics-tillvision.html)
-- [Bio-Formats: `TillVisionReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-bsd/src/loci/formats/in/TillVisionReader.java) (dead link, no archived copy found)
+- [Bio-Formats: `TillVisionReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/TillVisionReader.java)
 
 Bio-Formats says that it has no official description.
 
@@ -70,5 +70,5 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- [Bio-Formats: `TillVisionReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-bsd/src/loci/formats/in/TillVisionReader.java) (dead link, no archived copy found)
+- [Bio-Formats: `TillVisionReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/TillVisionReader.java)
 - <https://bio-formats.readthedocs.io/en/stable/formats/tillphotonics-tillvision.html>
