@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["pixelPerfect"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Pixel Perfect
@@ -26,26 +26,25 @@ Pixel Perfect is a graphics program for the Commodore 64.
 
 ## How to recognise it
 
-Not recorded yet.
+No signature. Packed files have `10 10 10` at offset 2. Plain files are 33,602 bytes long.
 
 ## Versions and variants
 
-None recorded yet.
+| Kind | Size |
+|---|---|
+| plain | 33,602 bytes |
+| packed | varies |
+
+From [RECOIL's `recoil.fu`, line 11269](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L11269).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: plain and packed, two frames |
+| RECOIL | reads both kinds; no writing |
 | dexvert | identifies only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
@@ -67,7 +66,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+A Commodore 64 picture made of two multicolour frames shown in turn, so their colours mix. Each frame has its own bitmap, at 0x2402 and 0x6402, and its own colours for every line, at 0x402 and 0x4402. Colour memory at offset 2 is shared, and the background colour is at 0x4381. Packed files give the escape byte at offset 5 and run-length coded data from offset 6.
 
 ## Open questions and notes
 

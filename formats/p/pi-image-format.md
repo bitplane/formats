@@ -69,7 +69,7 @@ Not all of these have been checked against the table above.
 ## Samples
 
 - <https://sourceforge.net/p/recoil/bugs/12/> → [NEC_PC98_PI_files.zip](https://sourceforge.net/p/recoil/bugs/12/attachment/NEC_PC98_PI_files.zip)
-- [(forum post)](http://nfggames.com/forum2/index.php?topic=4976.msg32643) → [PIC.rar](https://dl.dropbox.com/u/51368068/PIC.rar) → PIC/pi/...
+- [(forum post)](http://nfggames.com/forum2/index.php?topic=4976.msg32643) → [PIC.rar](https://dl.dropbox.com/u/51368068/PIC.rar) (dead link, no archived copy found) → PIC/pi/...
 - [dexvert samples: pc88PI](https://sembiance.com/fileFormatSamples/image/pc88PI/)
 
 ## Original software

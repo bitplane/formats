@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["Macintosh"]
-developers: []
+developers: ["Pixel Resources, SuperMac"]
 first_released: "1987"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # PixelPaint (SuperMac)
@@ -26,17 +26,22 @@ PixelPaint is a discontinued line of raster graphics editing software for Classi
 
 ## How to recognise it
 
-Not recorded yet.
+From libmwaw: the first two bytes are 0. The next two are `7F FF` in version 1 files and `80 00` in version 2 files.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Picture sizes |
+|---|---|
+| 1 | fixed: 512x512, 720x576, 1024x768 or 1024x1024 |
+| 2 | any size up to 1024x1024 |
+
+From [libmwaw](https://github.com/deepin-community/libmwaw/blob/master/src/lib/PixelPaintParser.cxx). PixelPaint 3 and PixelPaint Professional are not covered there.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| libmwaw (LibreOffice import library) | decodes the picture: v1 to v2.1 |
+| libmwaw (LibreOffice import library) | reads files of versions 1 to 2.1; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -57,6 +62,7 @@ Not all of these have been checked against the table above.
 ### More links
 
 - [PixelPaint](https://en.wikipedia.org/wiki/PixelPaint)
+- [libmwaw: `PixelPaintParser.cxx`](https://github.com/deepin-community/libmwaw/blob/master/src/lib/PixelPaintParser.cxx)
 
 ## Samples
 
@@ -68,11 +74,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+High byte first. A header, a 2048-byte colour table and a table of 144 patterns come before the picture, which has 256 colours. In version 2 the picture block starts with its own size and dimensions.
 
 ## Open questions and notes
 
@@ -83,3 +89,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/PixelPaint_(SuperMac)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PixelPaint_(SuperMac)), CC0
 - <https://raw.githubusercontent.com/deepin-community/libmwaw/master/inc/libmwaw/MWAWDocument.hxx>
+- <https://github.com/deepin-community/libmwaw/blob/master/src/lib/PixelPaintParser.cxx>

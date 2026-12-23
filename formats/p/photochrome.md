@@ -64,7 +64,7 @@ Not all of these have been checked against the table above.
 ## Samples
 
 - <http://cd.textfiles.com/suzybatari2/pcs/>
-- <http://samples.libav.org/image-samples/atarist/photochrome/>
+- <https://web.archive.org/web/20151028055114/http://samples.libav.org/image-samples/atarist/photochrome/> (archived copy)
 - [RECOIL sample files](http://recoil.sourceforge.net/examples.zip) → PAROT2.PCS, TIGER.PCS
 - [PhotoChrome](http://www.page6.org/st_lib/standard/st0788.php) → BAY2.PCS, BETTY.PCS
 - [dexvert samples: photoChrome](https://sembiance.com/fileFormatSamples/image/photoChrome/)

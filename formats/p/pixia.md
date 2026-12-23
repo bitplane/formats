@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["pxa"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Isao Maruoka"]
 first_released: "2000"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["pixia"]
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Pixia
@@ -34,7 +34,12 @@ Names other tools give it: `Pixia bitmap`, `Pixia :pxa:`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | What differs |
+|---|---|
+| 2 | each layer's opacity is its second plane |
+| 3 and later | opacity is the first plane |
+
+From PNGCrushCS. Pixia itself came out in 1998 ([Wikipedia](https://en.wikipedia.org/wiki/Pixia)); how its versions match the file versions was not found.
 
 ## What opens it
 
@@ -54,7 +59,6 @@ Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
 - [Pixia](http://www.pixia.jp/)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) (May display only the JPEG preview of the image, not the full-quality original.)
 
 ## Documentation
 
@@ -72,11 +76,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [JPEG](../j/jpeg.md): the preview
 
 ## Technical specification
 
-Not written yet.
+The only layout found is from PNGCrushCS, which worked it out from ten samples. A 45,796-byte header has room for 64 layers. A JPEG preview usually follows; it is scaled, so it is not the real picture. Then come the layers, each run-length coded: first the colours, then one or more 8-bit planes for opacity and masks.
 
 ## Open questions and notes
 
@@ -89,3 +93,5 @@ Not written yet.
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Pixia`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Pixia)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 347
 - [dexvert: `src/format/image/pixia.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/pixia.js)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Pixia bitmap)
+- <https://en.wikipedia.org/wiki/Pixia>

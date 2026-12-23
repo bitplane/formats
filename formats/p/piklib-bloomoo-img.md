@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["img"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Aidem Media"]
 first_released: "~2000"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,21 +16,28 @@ registry_ids:
   loc: []
   dexvert: ["piklibGraphicData"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # Piklib / BlooMoo IMG
 
-No description yet.
+The picture format of Piklib and BlooMoo, game engines made by Aidem Media.
 
 ## How to recognise it
 
-Names other tools give it: `Piklib/BlooMoo graphic data`.
+Begins `PIK` and a zero byte. Another picture format also uses the extension `.img`: see [GEM IMG](../g/gem-raster.md).
 
 ## Versions and variants
 
-None recorded yet.
+| Kind | What differs |
+|---|---|
+| 16-bit | 5, 6 and 5 bits for the colours |
+| 15-bit | 5 bits for each colour |
+| with or without a mask | the mask has 8 bits per pixel |
+| plain or compressed | set by a field in the header |
+
+From [wuimg: `src/lib/piklib.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/piklib.c). The engines keep animations in a separate format, `.ann`.
 
 ## What opens it
 
@@ -43,7 +50,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [wuimg: `piklib.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/piklib.c), with the header layout
+- [AM-transcoder](https://github.com/mysliwy112/AM-transcoder)
 
 ## Samples
 
@@ -55,11 +63,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+A 40-byte header, low byte first: signature, width, height, colour depth, size of the colour data, two fields that include a compression number, and the size of the mask. The colours follow, then the mask. If the data is compressed, its full and packed sizes come before it.
 
 ## Open questions and notes
 

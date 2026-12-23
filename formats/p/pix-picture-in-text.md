@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "samples", "reverse engineering"]
 ---
 
 # PIX (PIcture in teXt)
@@ -28,11 +28,16 @@ The software includes a utility named PCX2PIX (possibly also called MPIX), for c
 
 ## How to recognise it
 
-Not recorded yet.
+No signature. Files of version 0.22 are always 2800 bytes long.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | What changed |
+|---|---|
+| before 0.22 | an older form that 0.22 can't read; not described |
+| 0.22 | the "second generation" form |
+
+From the ArchiveTeam wiki.
 
 ## What opens it
 

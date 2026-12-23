@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["prc"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Palm OS"]
+developers: ["Sony"]
 first_released: "~2000"
 date_basis: "estimate, with a sourced limit of >=2000"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # PictureGear Pocket
@@ -36,7 +36,12 @@ PictureGear Pocket PRC files are based on [PRC](https://fileformats.archiveteam.
 
 ## Versions and variants
 
-None recorded yet.
+| Colour | What differs |
+|---|---|
+| 8 bits | has a palette; the only kind older software makes |
+| 16 bits | no palette; version number 0x0110 |
+
+From PNGCrushCS's layout notes.
 
 ## What opens it
 
@@ -53,7 +58,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 Not all of these have been checked against the table above.
 
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) - Can write PictureGear Pocket PRC files (not clear if it can read them).
 - PictureGear Lite - Software for managing picture files, covered in the PictureGear Pocket documentation. Presumably, at least some versions can do something with PictureGear Pocket pictures.
   - [PictureGear v4.1 Lite](https://archive.org/details/PictureGear_Version_4.1_Lite_Sony_1999)
 
@@ -65,6 +69,7 @@ Not all of these have been checked against the table above.
 - [PictureGear Pocket Operating Instructions v2.0](https://docs.sony.com/release/PEGN760C_PG_v2.0.pdf)
 
 - [CLIÉ](https://en.wikipedia.org/wiki/CLI%C3%89)
+- [PNGCrushCS: SPEC.md](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/PictureGearPocket/SPEC.md): a full layout. It says the layout was worked out from three releases of Sony's own picture library and twelve Sony samples.
 
 ## Samples
 
@@ -81,7 +86,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+A Palm OS resource database with the type and creator `IMVS`, high byte first. It holds a 44x44 thumbnail and the picture. Each has an information record, a list of frames and its tiles, usually 32x32 pixels, which can be run-length coded. This follows PNGCrushCS's notes and has not been checked against another source.
 
 ## Open questions and notes
 
@@ -93,3 +98,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PictureGear_Pocket), CC0
 - <https://github.com/Hawkynt/PNGCrushCS/tree/main/Hawkynt.FileFormats.Images/Formats/PictureGearPocket>
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 343
+- <https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/PictureGearPocket/SPEC.md>

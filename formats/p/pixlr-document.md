@@ -1,12 +1,12 @@
 ---
 id: pixlr-document
 name: "Pixlr document"
-also_known_as: []
+also_known_as: ["PXD", "PXZ"]
 kinds: ["raster"]
 extensions: ["pxd"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Pixlr"]
 first_released: "2008"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "samples", "reverse engineering"]
+status: researched
+needs: ["samples"]
 ---
 
 # Pixlr document
@@ -26,21 +26,23 @@ Pixlr is a layered raster graphics format associated with the Web based Pixlr ap
 
 ## How to recognise it
 
-Not recorded yet.
+`.pxd` files are packed with zlib from the first byte. `.pxz` files are ZIP files with `manifest.json` first (TrID, from 11 files).
 
 ## Versions and variants
 
-None recorded yet.
+| Kind | What it is | Source |
+|---|---|---|
+| `.pxd`, versions 1 to 3 | the older layered format; version 3 adds a finished copy of the picture | [dev-zzo's notes](https://gist.github.com/dev-zzo/11248826) |
+| `.pxz` | the later one, a ZIP file with a `thumbnail.webp` | [Wikipedia](https://en.wikipedia.org/wiki/Pixlr) names it as the program's own format; TrID |
 
 ## What opens it
 
-No open reader for the full picture was found.
+| Program | What it does |
+|---|---|
+| Photopea | its author says it opens `.pxd` with layer masks, text and styles; runs in the browser; closed source |
+| Pixlr | the format's own program |
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- <https://pixlr.com/editor/>(https://pixlr.com/editor/)
+No open source reader was found. Nothing here was tested by opening files.
 
 ## Documentation
 
@@ -66,7 +68,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+High byte first, after unpacking. This follows two sets of notes made by studying files.
 
 What the ArchiveTeam wiki says:
 
@@ -142,3 +144,5 @@ end every layer
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Pixlr_document), CC0
 - <https://apps.pixlr.com/developer/pxd>
 - <https://gist.github.com/dev-zzo/11248826>
+- <https://en.wikipedia.org/wiki/Pixlr>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Pixlr Zipped layered image)

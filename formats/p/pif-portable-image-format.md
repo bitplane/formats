@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # PIF (Portable Image Format)
@@ -30,13 +30,23 @@ Files start with signature bytes `'P' 'I' 'F' 0x00`.
 
 ## Versions and variants
 
-None recorded yet.
+| Colour mode | Bits per pixel |
+|---|---|
+| RGB888 | 24 |
+| RGB565 | 16 |
+| RGB332 | 8 |
+| RGB16C, 16 fixed colours | 4 |
+| black and white | 1 |
+| indexed, with a palette in RGB332, RGB565 or RGB888 | varies |
+
+Each can be plain or run-length coded. From the [project page](https://github.com/gfcwfzkm/PIF-Image-Format).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| gfcwfzkm/PIF-Image-Format | decodes the picture |
+| gfcwfzkm/PIF-Image-Format | the author's own C and Python libraries, converter and viewer; reads and writes |
+| pascal-pif-library | opens and draws; Lazarus and Delphi |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -49,7 +59,8 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-- <https://github.com/gfcwfzkm/PIF-Image-Format/tree/main/Specification>
+- [PIF Format Specification](https://github.com/gfcwfzkm/PIF-Image-Format/tree/main/Specification), as a PDF and a spreadsheet
+- The project also says it has definitions for ImHex and Kaitai Struct
 
 ## Samples
 
@@ -61,11 +72,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+A file header, an image header, an optional colour table and the pixels, plain or run-length coded. The published specification gives the fields; its PDF could not be read as text here.
 
 ## Open questions and notes
 
@@ -76,3 +87,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/PIF_(Portable_Image_Format)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PIF_(Portable_Image_Format)), CC0
 - <https://github.com/gfcwfzkm/PIF-Image-Format>
+- <https://github.com/dilshan/pascal-pif-library>

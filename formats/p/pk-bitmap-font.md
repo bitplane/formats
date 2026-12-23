@@ -1,14 +1,14 @@
 ---
 id: pk-bitmap-font
 name: "PK bitmap font (TeX)"
-also_known_as: []
+also_known_as: ["packed font"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["pk"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "~1985"
-date_basis: "unsourced estimate"
+developers: ["Tomas Rokicki"]
+first_released: "1985"
+date_basis: "sourced"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,33 +16,34 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # PK bitmap font (TeX)
 
-No description yet.
+A packed bitmap font for the typesetting program TeX. It holds a small picture of each letter and is less than half the size of the GF format it was made from.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins `F7 59` (the numbers 247 and 89).
 
 ## Versions and variants
 
-None recorded yet.
+Only one version is in use; its number, 89, is in the second byte.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| netpbm pktopbm | decodes the picture: one picture per letter |
+| netpbm pktopbm | makes one PBM picture for each letter |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://netpbm.sourceforge.net/doc/directory.html>
+- [TUGboat 6:3, 1985: Packed (PK) Font File Format](https://tug.org/TUGboat/tb06-3/tb13pk.pdf), the full description
+- [Netpbm: pktopbm](https://netpbm.sourceforge.net/doc/pktopbm.html)
 
 ## Samples
 
@@ -50,15 +51,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- GFtoPK, PXtoPK and PKtype, part of METAFONTware; the first two write PK files
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+High byte first. A preamble gives a comment, the design size, a checksum and the resolution. Each letter then has a packet with its length, width, smallest box and pixels, stored as run lengths in half bytes or as plain bits. Other commands may stand between letters. An end mark closes the file, filled to a multiple of four bytes.
 
 ## Open questions and notes
 
@@ -66,5 +67,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
-- `sources/p3/netpbm/pktopbm.html` (survey file; public link needed)
+- Date: [TUGboat 6:3, "Packed (PK) Font File Format"](https://tug.org/TUGboat/tb06-3/tb13pk.pdf)
+- <https://netpbm.sourceforge.net/doc/pktopbm.html>
+- <https://tug.org/TUGboat/tb06-3/tb13pk.pdf>

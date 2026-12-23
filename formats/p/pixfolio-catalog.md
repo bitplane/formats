@@ -6,7 +6,7 @@ kinds: ["document, catalogue or container"]
 extensions: ["cat", "cix"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Allen C. Kempe"]
 first_released: "<=1991"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["versions"]
 ---
 
 # PixFolio catalog
@@ -42,7 +42,7 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| deark | unpacks the pictures inside: a catalogue of thumbnails; deark extracts them |
+| deark | takes out the thumbnails as BMP files, also deleted ones if asked; only files from the Windows 3.x versions |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -62,7 +62,6 @@ There are many versions of PixFolio. Selected versions are listed here.
   - [PixFolio v2.0.155](http://cd.textfiles.com/cream07/windows/pixf2015.zip)
   - PixFolio v2.0.170: [Chip Hitware Vol. 3](https://archive.org/details/chiphitwarevol3) → CHIPHIT3/MULTMEDI/GRAFIK/PIXFOLIO/PIXF16.ZIP
   - [PixFolio 32-bit v2.0.176](http://cd.textfiles.com/cica/cica9608/disk2/DISC2/GRAPHICS/PIXF32.ZIP)
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
@@ -80,11 +79,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [BMP](../b/bmp.md): how the thumbnails are stored
 
 ## Technical specification
 
-Not written yet.
+A plain sequence of items, low byte first. Each has a 373-byte record with the file name at 0, the path at 25, a date near 343 and, from 363, the lengths of the thumbnail, the description and one more part. The description and thumbnail follow. The date is written in at least three ways, and nothing says which. From [deark: `modules/misc2.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c#L3572).
 
 What the ArchiveTeam wiki says:
 

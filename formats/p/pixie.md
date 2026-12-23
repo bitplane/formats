@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["pxi", "pxs"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows, Java"]
+developers: ["Burry Holms Research"]
 first_released: "1997"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["pixie"]
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["specification", "reverse engineering"]
 ---
 
 # Pixie (vector graphics)
@@ -30,11 +30,11 @@ PXI files could be generated from "PixieScript" (.PXS) format.
 
 ## How to recognise it
 
-Names other tools give it: `Pixie vector graphic`.
+Begins `05 DA A7 49 01 2C 99 0B DC 04 10 89` in all four files TrID was built from.
 
 ## Versions and variants
 
-None recorded yet.
+Only one version of the program, 1.13, is recorded here.
 
 ## What opens it
 
@@ -58,6 +58,8 @@ Not all of these have been checked against the table above.
 
 - [Pixie information web page](https://web.archive.org/web/20030202192556/http://www.bhresearch.co.uk/Java/Pixie/PixiInfo.htm) (from archive.org)
 
+The [author's page](https://web.archive.org/web/20030202192556/http://www.bhresearch.co.uk/Java/Pixie/PixiInfo.htm) says the converter takes pictures such as Windows Metafiles. A Java applet of about 6 KB shows the result on a web page.
+
 ## Samples
 
 - [Pixie.zip](http://cd.textfiles.com/amigaplus/sonderheft26/Tools/Text-Viewer/MSWordView/notes/wmf/Pixie.zip) → *.pxi
@@ -72,7 +74,7 @@ Not all of these have been checked against the table above.
 
 ## Related formats
 
-None recorded yet.
+- [WMF](../w/windows-metafile.md): one kind of picture it was made from
 
 ## Technical specification
 
@@ -93,3 +95,5 @@ Not related to the [Pixie programming language](https://fileformats.archiveteam.
 - Date: <http://fileformats.archiveteam.org/wiki/Pixie_(vector_graphics)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Pixie_(vector_graphics)), CC0
 - [dexvert: `src/format/image/pixie.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/pixie.js)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Pixie vector graphic)
+- <https://web.archive.org/web/20030202192556/http://www.bhresearch.co.uk/Java/Pixie/PixiInfo.htm>

@@ -16,7 +16,7 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["versions", "specification", "samples", "reverse engineering"]
 ---
 
@@ -38,15 +38,9 @@ No open reader for the full picture was found.
 
 | Program | What it does |
 |---|---|
-| Pixel Studio 2.0 (Windows, closed) | original program |
+| Pixel Studio 2.0 | the format's own program |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Pixel Studio 2.0](https://archive.org/details/pixel-studiov-2-2003) - CDROM image at Internet Archive
 
 ## Documentation
 
@@ -61,9 +55,7 @@ None recorded yet.
 
 ## Original software
 
-- Pixel Studio 2.0 (2003); Windows 32-bit; full program
-- Where: 
-- Best starting point available: a program that writes it
+- [Pixel Studio 2.0](https://archive.org/details/pixel-studiov-2-2003) (2003), Windows; writes the format
 
 ## Related formats
 
@@ -76,6 +68,7 @@ Not written yet.
 ## Open questions and notes
 
 - Other work: PNGCrushCS open issue #856 (Pixel Studio (FileStream) IBW)
+- TrID has no definition for it.
 
 ## Sources
 

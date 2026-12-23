@@ -16,53 +16,39 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # Piskel canvas
 
-<!--
-| subcat2             = Animated image formats
-| subcat3             = Raster Graphics Formats
-| subcat4             = Icon, Cursor, and Avatar files
-| subcat5             = Metadata Formats
--->
+The project format of Piskel, a free web program for drawing pixel art and small animations.
 
 ## How to recognise it
 
-Not recorded yet.
+A JSON text file with the keys `modelVersion` and `piskel`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | What changed |
+|---|---|
+| 0 | the first form, read by its own code |
+| 1 | has `modelVersion` 1; no name, description or speed |
+| current | adds name, description and frames per second; layers can be cut into several PNG pieces; frames can be marked hidden |
+
+From [Piskel's source](https://github.com/piskelapp/piskel/tree/master/src/js/utils/serialization).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Piskel | decodes the picture |
+| Piskel | the format's own program; reads all versions and writes the current one |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- Piskel
-
-#### Creation
-
-- Piskel
-
-#### Playback
-
-- Piskel
-
 ## Documentation
 
-### More links
-
+- [Piskel: `Serializer.ts` and `Deserializer.ts`](https://github.com/piskelapp/piskel/tree/master/src/js/utils/serialization)
 - <https://piskelapp.com>
 
 ## Samples
@@ -71,15 +57,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Piskel](https://www.piskelapp.com), runs in the browser; writes the format
 
 ## Related formats
 
-None recorded yet.
+- [PNG](../p/png.md): the pictures inside
 
 ## Technical specification
 
-Not written yet.
+The file gives the width, height, speed and a list of layers. Each layer is itself a piece of JSON stored as text, with its name, opacity, number of frames and one or more PNG pictures in base64. A `layout` table says which frames each PNG holds.
 
 What the ArchiveTeam wiki says:
 
@@ -94,7 +80,6 @@ What the ArchiveTeam wiki says:
 ### Example
 
 ```
-<nowiki>
 {
     "modelVersion": 1,
     "piskel": {
@@ -108,7 +93,6 @@ What the ArchiveTeam wiki says:
         ]
     }
 }
-</nowiki>
 ```
 
 ## Open questions and notes
@@ -120,3 +104,4 @@ None recorded yet.
 - Date: <https://github.com/piskelapp/piskel>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Piskel_canvas), CC0
 - <https://github.com/piskelapp/piskel>
+- <https://github.com/piskelapp/piskel/tree/master/src/js/utils/serialization>

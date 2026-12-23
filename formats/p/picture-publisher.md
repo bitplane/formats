@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["pp4", "pp5", "ppf"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Micrografx"]
 first_released: "1990"
 date_basis: "sourced"
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["picturePublisher"]
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["specification"]
 ---
 
 # Picture Publisher
@@ -34,13 +34,13 @@ Names other tools give it: `Micrografx Picture Publisher 5.0 :pp5:`.
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version | Date of the program | How it is stored | PRONOM |
+|---|---|---|---|
+| 4 (`.pp4`) | not found | a short header and a TIFF | [x-fmt/176](https://pronom.nationalarchives.gov.uk/x-fmt/176) |
+| 5 (`.pp5`) | not found | Micrografx's own layout, starting `PPUBII` | [x-fmt/85](https://pronom.nationalarchives.gov.uk/x-fmt/85) |
+| 6-10 (`.ppf`) | last release 2002 | version 5 data inside a Microsoft compound file | [fmt/1360](https://pronom.nationalarchives.gov.uk/fmt/1360) |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| Picture Publisher Bitmap | 4 | [x-fmt/176](https://pronom.nationalarchives.gov.uk/x-fmt/176) |
-| Picture Publisher Bitmap | 5.0 | [x-fmt/85](https://pronom.nationalarchives.gov.uk/x-fmt/85) |
-| Picture Publisher Bitmap | 6-10 | [fmt/1360](https://pronom.nationalarchives.gov.uk/fmt/1360) |
+The program began in 1989 at Astral Development ([Wikipedia](https://en.wikipedia.org/wiki/Picture_Publisher)). The first versions had no format of their own.
 
 ## What opens it
 
@@ -54,12 +54,6 @@ As PRONOM lists them:
 PNGCrushCS says its layout came from: not stated.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) - Claims to support PP4, PP5.
 
 ## Documentation
 
@@ -82,12 +76,13 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+No official description was found. PNGCrushCS says a version 4 file has a pointer at offset 0x2A to a complete TIFF. It says version 5 files hold a stack of objects, each a TIFF-like record packed with zlib.
 
 ## Open questions and notes
 
 - an open decoder covers PP4 and PP5
 - the later .PPF used by versions 6 to 10 still needs the original program
+- The date on this page is the program's. The ArchiveTeam wiki says the format itself first came with version 4.
 
 ## Sources
 
@@ -97,3 +92,4 @@ Not written yet.
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 276
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/PicturePublisher`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/PicturePublisher)
 - [dexvert: `src/format/image/picturePublisher.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/picturePublisher.js)
+- <https://en.wikipedia.org/wiki/Picture_Publisher>

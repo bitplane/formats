@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["pix"]
 mime_types: []
 platforms: ["Atari Falcon"]
-developers: []
-first_released: "~1993"
-date_basis: "unsourced estimate"
+developers: ["Crazy Bits"]
+first_released: "<=1993"
+date_basis: "sourced"
 registry_ids:
   just_solve: "PixArt"
   pronom: ["fmt/1745"]
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["pixArt"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: []
 ---
 
 # PixArt
@@ -32,25 +32,18 @@ Names other tools give it: `PixArt bitmap`.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| PixArt Bitmap | not given | [fmt/1745](https://pronom.nationalarchives.gov.uk/fmt/1745) |
+| Version | Header |
+|---|---|
+| 1 | 14 bytes |
+| 2 | 16 bytes; one more field, purpose unknown |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: header PIXT, versions 1 and 2, 1 to 32 bits |
+| RECOIL | reads both versions, 1 to 32 bits per pixel; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
@@ -58,6 +51,7 @@ Not all of these have been checked against the table above.
 
 - [PixArt v4.52](https://www.atariuptodate.de/en/564/pixart)
 - [PixArt_file_format](https://www.atari-forum.com/index.php/PixArt_file_format)
+- [Atari Forum Wiki copy at temlib.org](https://temlib.org/AtariForumWiki/index.php/PixArt_file_format)
 
 ## Samples
 
@@ -65,7 +59,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [PixArt 4.52](https://www.atariuptodate.de/en/564/pixart), freeware, by Crazy Bits
 
 ## Related formats
 
@@ -117,6 +111,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: an article on PixArt appeared in TOS 06/1993, listed by [Atari Up To Date](https://www.atariuptodate.de/en/564/pixart)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PixArt), CC0
 - [recoil: `recoil.fu` line 14987](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L14987)
+- <https://www.atariuptodate.de/en/564/pixart>

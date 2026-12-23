@@ -50,7 +50,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ### More links
 
-- [Oyranos: Portable Float Map with 16-bit Half](http://www.oyranos.org/2015/03/portable-float-map-with-16-bit-half/)
+- [Oyranos: Portable Float Map with 16-bit Half](https://web.archive.org/web/20150531083445/http://www.oyranos.org/2015/03/portable-float-map-with-16-bit-half/) (archived copy)
 
 ## Samples
 

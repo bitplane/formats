@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "samples"]
 ---
 
 # Pixibox PXB
 
-No description yet.
+A picture format known mainly from XnView's list. PNGCrushCS says Pixibox was a French paint and animation program, but gives no source.
 
 ## How to recognise it
 
-Not recorded yet.
+According to PNGCrushCS: `49 49 00 04 02 00 01 00 08 00 04 00`.
 
 ## Versions and variants
 
@@ -45,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+- [PNGCrushCS: `PixiboxFile.cs`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Pixibox/PixiboxFile.cs), a layout
 
 ## Samples
 
@@ -61,11 +61,11 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+According to PNGCrushCS, which worked from XnView's converter: low byte first, with 16-bit width and height after the signature. The picture starts at offset 1024. It is run-length coded, with a count and four colour bytes, the last unused. Rows run from the bottom up.
 
 ## Open questions and notes
 
-None recorded yet.
+- TrID has no definition for it, and no web page about the program could be opened.
 
 ## Sources
 

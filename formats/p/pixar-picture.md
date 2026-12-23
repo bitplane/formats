@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["pxr", "pixar", "pic", "picio"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Pixar Image Computer"]
+developers: ["Pixar"]
 first_released: "~1986"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["pixarPicture"]
 opened_by: "library"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["specification"]
 ---
 
 # Pixar picture
@@ -34,17 +34,20 @@ Files begin with bytes `0x80 0xE8`.
 
 Names other tools give it: `Pixar picture bitmap`, `image/x-pxr`.
 
+Pillow looks for `80 E8 00 00`. The width is at offset 418 and the height at 416, low byte first.
+
 ## Versions and variants
 
-None recorded yet.
+Going by the wiki and Pillow, files differ in colour type (Pillow knows the plain 8-bit RGB code, 14 and 2) and in whether the picture is stored whole or in tiles. No dated versions were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow | reads |
+| Pillow | reads 8-bit RGB only, stored whole; no writing |
 | imconv (SDSC) | separate converter |
 | XnView | named in its format list, depth unknown |
+| Wolfram Language | says it fully imports and exports 8-bit RGB and grey |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -53,7 +56,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 - [SDSC Image Tools](ftp://ftp.sdsc.edu/pub/sdsc/graphics/imtools/)
 - [Adobe Photoshop](https://fileformats.archiveteam.org/wiki/Adobe_Photoshop)
 
@@ -62,6 +64,8 @@ Not all of these have been checked against the table above.
 ### More links
 
 - [Pixar Image Computer](https://en.wikipedia.org/wiki/Pixar_Image_Computer) - A workstation that apparently used this format
+- [Wolfram: PXR](https://reference.wolfram.com/language/ref/format/PXR.html)
+- [Pillow: `PixarImagePlugin.py`](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/PixarImagePlugin.py)
 
 ## Samples
 
@@ -69,15 +73,15 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- Adobe Photoshop 2.5 and 3.0 wrote the samples Pillow was based on.
 
 ## Related formats
 
-None recorded yet.
+- [Lucasfilm picture](../l/lucasfilm-picture.md): closely related, perhaps the same
 
 ## Technical specification
 
-Not written yet.
+A 512-byte header, low byte first, with the size and colour type. In the files Pillow reads, the pixels start at offset 1024 and are not compressed. The tiled and packed kinds have not been described in an open source found here.
 
 ## Open questions and notes
 
@@ -91,3 +95,4 @@ Not written yet.
 - [dexvert: `src/format/image/pixarPicture.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/pixarPicture.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 345
 - [pillow: `src/PIL/PixarImagePlugin.py`](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/PixarImagePlugin.py)
+- <https://reference.wolfram.com/language/ref/format/PXR.html>

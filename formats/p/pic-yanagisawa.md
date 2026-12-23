@@ -74,7 +74,7 @@ Not all of these have been checked against the table above.
 
 ## Samples
 
-- [(forum post)](http://nfggames.com/forum2/index.php?topic=4976.msg32643) → [PIC.rar](https://dl.dropbox.com/u/51368068/PIC.rar) → PIC/pic/...
+- [(forum post)](http://nfggames.com/forum2/index.php?topic=4976.msg32643) → [PIC.rar](https://dl.dropbox.com/u/51368068/PIC.rar) (dead link, no archived copy found) → PIC/pic/...
 - [dexvert samples: yanagisawaPIC](https://sembiance.com/fileFormatSamples/image/yanagisawaPIC/)
 
 ## Original software

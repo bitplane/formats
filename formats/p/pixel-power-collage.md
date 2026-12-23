@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["ib7", "i17", "i18", "if9"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Pixel Power"]
 first_released: "~1990"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "samples"]
 ---
 
 # Pixel Power Collage
 
-No description yet.
+The picture format of Collage, a television graphics system by Pixel Power.
 
 ## How to recognise it
 
@@ -30,7 +30,7 @@ Not recorded yet.
 
 ## Versions and variants
 
-None recorded yet.
+The four extensions mean the same, says PNGCrushCS. Files can have 8, 24 or 32 bits per pixel.
 
 ## What opens it
 
@@ -45,7 +45,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+- [Filestar: I18](https://filestar.com/skills/i18), a converter site's short description
+- [PNGCrushCS: `PixelPowerCollageFile.cs`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/PixelPowerCollage/PixelPowerCollageFile.cs), a layout
 
 ## Samples
 
@@ -61,7 +62,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+According to PNGCrushCS, which worked from XnView's converter: the first 32 bytes hold the file's own name, and readers refuse the file if it was renamed. The colour depth is given at offset 0x40. The pixels are not compressed, with blue first.
 
 ## Open questions and notes
 

@@ -157,7 +157,7 @@
 | ~1985 | [PCPaint CLP](formats/p/pcpaint-clp.md) | clp | raster | open tool |
 | 1985 | [PCPaint PIC](formats/p/pcpaint-pic.md) | pic clp | raster | open tool |
 | 1985 | [PCX](formats/p/pcx.md) | pcx pcc | raster | library |
-| ~1985 | [PK bitmap font (TeX)](formats/p/pk-bitmap-font.md) | pk | game graphics, sprite or bitmap font | open tool |
+| 1985 | [PK bitmap font (TeX)](formats/p/pk-bitmap-font.md) | pk | game graphics, sprite or bitmap font | open tool |
 | 1985 | [RAMbrandt](formats/r/rambrandt.md) | rm0 rm1 rm2 rm3 rm4 | raster | open tool |
 | ~1985 | [StartupScreen](formats/s/startupscreen.md) | scrn | raster | nothing found |
 | 1985 | [Storyboard PIC/CAP](formats/s/storyboard-pic-cap.md) | pic cap | document, catalogue or container | open tool |
@@ -833,7 +833,7 @@
 | 1993 | [PCX2EXE (Mike Williams)](formats/p/pcx2exe-mike-williams.md) |  | raster | nothing found |
 | 1993 | [PDF](formats/p/pdf.md) | pdf | vector | library |
 | 1993 | [PICTRIS PIC](formats/p/pictris-pic.md) | pic | raster | open tool |
-| ~1993 | [PixArt](formats/p/pixart.md) | pix | raster | open tool |
+| <=1993 | [PixArt](formats/p/pixart.md) | pix | raster | open tool |
 | 1993-04-17 | [PKI (ImgFun)](formats/p/pki-imgfun.md) | pki | raster | nothing found |
 | ~1993 | [PmDraw (OS/2)](formats/p/pmdraw.md) | md pmd | vector | AI-written decoder only |
 | ~1993 | [Prism Paint](formats/p/prism-paint.md) | pnt tpi | raster | open tool |
@@ -1978,6 +1978,8 @@
 - PNM: see [PBM / PGM / PPM (Netpbm)](formats/p/pbm-pgm-ppm.md)
 - PPP: see [Atari ST Paintpro bitmap TB1](formats/a/atari-st-paintpro-bitmap-tb1.md)
 - PSF: see [Atari 8-bit Print Shop PSF](formats/a/atari-8-bit-print-shop-psf.md)
+- PXD: see [Pixlr document](formats/p/pixlr-document.md)
+- PXZ: see [Pixlr document](formats/p/pixlr-document.md)
 - Pac.Pic.: see [AMOS Picture Bank](formats/a/amos-picture-bank.md)
 - Paintpro: see [Atari ST Paintpro bitmap TB1](formats/a/atari-st-paintpro-bitmap-tb1.md)
 - Pixlet: see [Apple Pixlet still](formats/a/apple-pixlet-still.md)
@@ -2031,4 +2033,5 @@
 - disk label: see [Apple volume label image](formats/a/apple-volume-label-image.md)
 - iGrafx FlowCharter: see [ABC FlowCharter chart](formats/a/abc-flowcharter-chart.md)
 - oANSI: see [AVATAR](formats/a/avatar.md)
+- packed font: see [PK bitmap font (TeX)](formats/p/pk-bitmap-font.md)
 - vollabel: see [Apple volume label image](formats/a/apple-volume-label-image.md)

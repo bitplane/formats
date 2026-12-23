@@ -74,7 +74,6 @@ What the ArchiveTeam wiki says:
 Only layer-mode is described here. It is similar to [BIN (Binary Text)](../b/bin-binary-text.md), but with a header. The character set and palette do not necessarily match the ROM character set of PC, though; they are often different (these are not specified in the MZM itself).
 
 ```
-<nowiki>
 All numbers are small-endian. There are two modes, board mode and layer
 mode. Only layer mode is described in this document. This document is
 release into public domain.
@@ -110,7 +109,6 @@ The data is stored in the same format as PC text mode.
 
 When writing out such a file, version 2 is recommended. When reading, only
 the identification, width, height, and storage mode are relevant.
-</nowiki>
 ```
 
 ## Open questions and notes
