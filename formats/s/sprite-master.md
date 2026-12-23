@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["specification", "reverse engineering"]
+needs: ["specification", "reverse engineering", "documentation"]
 ---
 
 # Sprite Master
@@ -66,7 +66,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #868 (Sprite Master (SPR + ARY))
+- PNGCrushCS has a request for this format: [issue 868](https://github.com/Hawkynt/PNGCrushCS/issues/868)
 
 ## Sources
 

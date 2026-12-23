@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "open tool"
 status: researched
 needs: ["reverse engineering"]
 ---
@@ -99,6 +99,8 @@ Versions 3.x and higher use third-party database formats such as [Access](https:
 Early versions may put the main database files (e.g. "thumbs.tud") in the user's "windows" directory, or in the ThumbsPlus installation directory.
 
 ## Open questions and notes
+
+None recorded yet.
 
 ## Sources
 

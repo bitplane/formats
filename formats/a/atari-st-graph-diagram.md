@@ -52,7 +52,7 @@ None found yet.
 ## Original software
 
 - Graph 1.4 (1995); Atari ST; shareware
-- Where: Graph 1.4 by Hans-Christoph Ostendorf, shareware, on Delta Labs disk DL 112; version 1.22 on a CD-ROM
+- Graph 1.4 by Hans-Christoph Ostendorf, shareware, on Delta Labs disk DL 112; version 1.22 on a CD-ROM
 
 ## Related formats
 

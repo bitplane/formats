@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Super Nintendo"]
 developers: ["Nintendo"]
 first_released: "1990"
-date_basis: "sourced"
+date_basis: "sourced limit: the year the console came out"
 registry_ids:
   just_solve: ""
   pronom: []

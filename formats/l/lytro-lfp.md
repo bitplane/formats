@@ -8,7 +8,7 @@ mime_types: []
 platforms: []
 developers: ["Lytro"]
 first_released: "2012"
-date_basis: "sourced"
+date_basis: "sourced limit: the year of the camera"
 registry_ids:
   just_solve: ""
   pronom: []

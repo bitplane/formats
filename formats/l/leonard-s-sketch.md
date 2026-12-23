@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["leonardsSketchDrawing"]
 opened_by: "nothing found"
 status: researched
-needs: ["versions", "specification", "reverse engineering"]
+needs: ["versions", "specification", "reverse engineering", "documentation"]
 ---
 
 # LEONARD's Sketch
@@ -57,11 +57,11 @@ None found.
 
 ## Technical specification
 
-Not written yet. Whether the file differs from other ObjectGraphics files is not known.
+Whether the file differs from other ObjectGraphics files is not known.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #933 (Legacy DOS/Windows/Amiga vector editors (KwikDraw, WinDraw, PWDraw, Professional Draw, Pro)
+- PNGCrushCS has a request for this format: [issue 933](https://github.com/Hawkynt/PNGCrushCS/issues/933)
 
 ## Sources
 

@@ -63,6 +63,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [HP Labs LOCO-I/JPEG-LS Home Page](http://www.hpl.hp.com/research/info_theory/loco/)
 - [Wikipedia: Lossless JPEG: JPEG-LS](http://en.wikipedia.org/wiki/Lossless_JPEG#JPEG-LS)
+- [JPEG-LS mirror page](http://www.stat.columbia.edu/~jakulin/jpeg-ls/mirror.htm) (not checked: the site refuses automated readers)
 
 ## Samples
 
@@ -81,8 +82,6 @@ JPEG-LS compression can be used in some other file formats, such as [JPX](../j/j
 
 ## Technical specification
 
-Not written yet.
-
 What the ArchiveTeam wiki says:
 
 ### Disambiguation
@@ -94,7 +93,7 @@ The terms "JPEG-LS" and "Lossless JPEG" do not have the same meaning(s). See [Lo
 ## Open questions and notes
 
 - The old CharLS address on CodePlex is dead; the project is on GitHub.
-- The standard was not opened in this pass, so the coding itself is not described here.
+- The standard was not opened, so the coding itself is not described here.
 
 ## Sources
 

@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Sega Digio SJ-1 camera"]
 developers: ["Sega"]
 first_released: "1996"
-date_basis: "sourced"
+date_basis: "sourced limit: the year of the camera"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["specification", "samples", "reverse engineering"]
+needs: ["specification", "samples", "reverse engineering", "documentation"]
 ---
 
 # Sega SJ-1 DIGIO

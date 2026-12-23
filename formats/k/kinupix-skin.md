@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "PNGCrushCS only"
 status: researched
-needs: ["date", "samples"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # KinuPix Skin

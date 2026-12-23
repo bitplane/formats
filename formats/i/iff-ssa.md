@@ -64,7 +64,7 @@ Not written yet.
 
 ## Open questions and notes
 
-MultimediaWiki is said to describe both ways of packing. The site did not answer in this pass.
+MultimediaWiki is said to describe both ways of packing. The site did not answer.
 
 ## Sources
 

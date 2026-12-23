@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["printPartnerBorder"]
 opened_by: "nothing found"
 status: researched
-needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
+needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering", "documentation"]
 ---
 
 # PrintPartner borders
@@ -46,7 +46,7 @@ None found.
 
 ## Original software
 
-- Remark: the archive.org item recorded before is only a scanned booklet
+- On archive.org there is only a scanned booklet
 - The [PrintPartner](../p/printpartner.md) page links to copies of the program. It was not checked whether they include borders.
 
 ## Related formats

@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Windows"]
 developers: ["Infinity Ward"]
 first_released: "2003"
-date_basis: "sourced"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-From iwi2dds: the pixels are plain (32, 24, 16 or 8 bits) or packed as DXT1, DXT3 or DXT5. The header was not written down in this pass.
+From iwi2dds: the pixels are plain (32, 24, 16 or 8 bits) or packed as DXT1, DXT3 or DXT5. The header was not written down.
 
 ## Open questions and notes
 

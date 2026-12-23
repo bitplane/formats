@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "versions", "specification", "samples"]
 ---
@@ -56,7 +56,7 @@ None recorded yet.
 ## Original software
 
 - Blackmagic RAW SDK; Windows, macOS, Linux; viewer, free; the format owner's own
-- Remark: only the cameras write it
+- Only the cameras write it
 
 ## Related formats
 
@@ -68,7 +68,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #1551 (Blackmagic RAW (.braw)); PNGCrushCS open issue #1552 (Blackmagic RAW codec)
+- PNGCrushCS has a request for this format: [issue 1551](https://github.com/Hawkynt/PNGCrushCS/issues/1551), [issue 1552](https://github.com/Hawkynt/PNGCrushCS/issues/1552)
 - The FFmpeg decoder's notice is from 2019 and 2025, so the format was understood by outsiders in 2019. The source of the patch is the best base for a description; that was not written here.
 
 ## Sources

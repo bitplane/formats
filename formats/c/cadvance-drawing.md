@@ -47,8 +47,8 @@ None found yet.
 ## Original software
 
 - CADVANCE; DOS, Windows
-- Exports: DWG and DXF
-- Remark: the archive.org item recorded before is Japanese circuit-board software
+- Can export DWG and DXF
+- An archive.org item with a similar name is Japanese circuit-board software
 
 ## Related formats
 

@@ -55,6 +55,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [PhotoCraft: Affinity documents](https://raw.githubusercontent.com/storytold/photocraft/main/book/src/formats/affinity.md)
 - [AFDesignLoad notes](https://raw.githubusercontent.com/NickBeeuwsaert/AFDesignLoad/master/doc/source/affinity.rst)
 - [afread source](https://github.com/VMDevCpp/afread)
+- [Affinity forum: file format specification](https://forum.affinity.serif.com/index.php?/topic/31716-file-format-specification/)
 
 ## Samples
 
@@ -71,7 +72,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Technical specification
 
-Serif has not published the format. AFDesignLoad's notes describe a container with a file table: each entry has an offset, a packed and an unpacked length, a date and a name. TrID finds a main part called `doc.dat` and an embedded PNG. The document is a tree of fields with four-letter names such as `Root`, `Node`, `Rect`, `Opac` and `Blnd`.
+Serif has not published the format; its staff wrote [on the forum](https://forum.affinity.serif.com/index.php?/topic/31716-file-format-specification/) that there are no plans to. AFDesignLoad's notes describe a container with a file table: each entry has an offset, a packed and an unpacked length, a date and a name. TrID finds a main part called `doc.dat` and an embedded PNG. The document is a tree of fields with four-letter names such as `Root`, `Node`, `Rect`, `Opac` and `Blnd`.
 
 ## Open questions and notes
 

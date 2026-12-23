@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["PlayStation"]
 developers: ["Sony"]
 first_released: "1994"
-date_basis: "sourced"
+date_basis: "sourced limit: the year the console came out"
 registry_ids:
   just_solve: "TIM (PlayStation graphics)"
   pronom: []

@@ -46,7 +46,7 @@ None recorded yet.
 
 ## Original software
 
-- Where: no copy found by title on archive.org
+None found; no copy is on archive.org under this name.
 
 ## Related formats
 
@@ -63,7 +63,6 @@ From the makers' page; no byte layout is given:
 
 ## Open questions and notes
 
-- No copy of the reference software was found on archive.org by title.
 - The same page describes two more formats by the group: CHP! (lossless blocks) and FVQC (fractal).
 - PNGCrushCS has an open request for KIFF, issue #561.
 - Not related to the Knowledge Interchange Format, also called KIF.

@@ -47,8 +47,7 @@ None found yet.
 ## Original software
 
 - PageStream; Amiga, classic Mac
-- Where: no copy found by title on archive.org
-- Remark: no copy found by title
+- No copy was found on archive.org
 
 ## Related formats
 

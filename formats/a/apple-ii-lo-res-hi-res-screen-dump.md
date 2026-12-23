@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Apple II"]
 developers: ["Apple"]
 first_released: "1977"
-date_basis: "sourced"
+date_basis: "sourced limit: the year the computer came out"
 registry_ids:
   just_solve: ""
   pronom: []

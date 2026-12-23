@@ -88,7 +88,7 @@ Colours have 4 bits each for red, green and blue. Positions are fixed-point numb
 
 ## Open questions and notes
 
-An earlier version of this page dated the format from GST's Designworks for Windows (1992) by mistake. 1990 is the copyright year in DRAW.h; the program's own release year was not confirmed.
+GST's Designworks for Windows (1992) is another program. 1990 is the copyright year in DRAW.h; the program's own release year was not confirmed.
 
 ## Sources
 

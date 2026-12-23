@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Samsung NX cameras"]
 developers: ["Samsung"]
 first_released: "2010"
-date_basis: "sourced"
+date_basis: "sourced limit: the year of the camera"
 registry_ids:
   just_solve: "Samsung SRW"
   pronom: []

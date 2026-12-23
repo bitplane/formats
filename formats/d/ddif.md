@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["versions", "specification", "samples", "reverse engineering"]
 ---
@@ -70,11 +70,11 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet. What is known: the file is a DDIS stream (tag, length, value, as in ASN.1). A DDIF file can point to other files (DDIF, text, binary or PostScript). Netpbm's pictures are stored uncompressed with the colour parts interleaved by pixel. The source of pnmtoddif shows the smallest structure needed to hold one picture.
+What is known: the file is a DDIS stream (tag, length, value, as in ASN.1). A DDIF file can point to other files (DDIF, text, binary or PostScript). Netpbm's pictures are stored uncompressed with the colour parts interleaved by pixel. The source of pnmtoddif shows the smallest structure needed to hold one picture.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #913 (DEC DDIF (Digital Document Interchange Format) images)
+- PNGCrushCS has a request for this format: [issue 913](https://github.com/Hawkynt/PNGCrushCS/issues/913)
 
 ## Sources
 

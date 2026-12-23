@@ -11,7 +11,7 @@ first_released: "1987"
 date_basis: "sourced"
 registry_ids:
   just_solve: "Adobe Illustrator Artwork"
-  pronom: ["fmt/565"]
+  pronom: ["fmt/565", "x-fmt/20", "fmt/417", "fmt/418", "fmt/419", "fmt/420", "fmt/421", "fmt/422", "fmt/423", "fmt/557", "fmt/558", "fmt/559", "fmt/560", "fmt/561", "fmt/562", "fmt/563", "fmt/564", "fmt/1862", "fmt/1863", "fmt/1864"]
   wikidata: []
   loc: []
   dexvert: ["adobeIllustrator"]

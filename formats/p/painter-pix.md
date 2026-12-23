@@ -60,8 +60,6 @@ None found yet.
 
 ## Technical specification
 
-Not written yet.
-
 What the ArchiveTeam wiki says:
 
 ### File Information

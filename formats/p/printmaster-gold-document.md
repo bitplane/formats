@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["printMasterDocument"]
 opened_by: "closed program only"
 status: researched
-needs: ["date", "specification", "reverse engineering"]
+needs: ["date", "specification", "reverse engineering", "documentation"]
 ---
 
 # PrintMaster Gold document

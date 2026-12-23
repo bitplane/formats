@@ -72,6 +72,7 @@ Searched the web in English and Japanese for the program; nothing found.
 
 ## Sources
 
+- Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DaVinci), CC0
 - [recoil: `recoil.fu` line 9341](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L9341)
 - [RECOIL: `recoil.fu` line 1201](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L1201) (`DaVinciStream`) and [RECOIL: `recoil.fu` line 1180](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L1180) (`PgcStream`)

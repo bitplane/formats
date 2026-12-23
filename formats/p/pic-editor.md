@@ -55,7 +55,7 @@ None recorded yet.
 ## Original software
 
 - PIC Editor 1.4; DOS; shareware
-- Where: no copy found by title on archive.org
+- No copy was found on archive.org
 
 ## Related formats
 
@@ -68,7 +68,7 @@ The layout is published in PIC.DOC, which was not opened here. Going by the wiki
 ## Open questions and notes
 
 - a published layout exists, so this is a reader to write and not a puzzle
-- Other work: PNGCrushCS open issue #853 (PIC Editor sprite library (Andrei Romanov))
+- PNGCrushCS has a request for this format: [issue 853](https://github.com/Hawkynt/PNGCrushCS/issues/853)
 
 ## Sources
 

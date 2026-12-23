@@ -88,7 +88,7 @@ From the [Wikipedia article](https://en.wikipedia.org/wiki/JBIG2), not the stand
 
 ## Open questions and notes
 
-- The standard itself was not opened in this pass, so the segment layout is not described here.
+- The standard itself was not opened, so the segment layout is not described here.
 
 ## Sources
 

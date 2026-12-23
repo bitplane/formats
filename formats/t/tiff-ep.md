@@ -45,6 +45,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Library of Congress: TIFF/EP](https://www.loc.gov/preservation/digital/formats/fdd/fdd000073.shtml)
+- [ISO catalogue entry](http://www.iso.org/iso/iso_catalogue/catalogue_tc/catalogue_detail.htm?csnumber=29377) (not checked: the site refuses automated readers)
+- [Barry Pearson: downloads](http://www.barrypearson.co.uk/top2009/downloads.htm) (not checked: the site refuses automated readers)
 
 ## Samples
 

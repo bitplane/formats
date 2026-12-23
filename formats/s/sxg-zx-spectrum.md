@@ -11,7 +11,7 @@ first_released: "~2012"
 date_basis: "estimate, with a sourced limit of <=2018"
 registry_ids:
   just_solve: "SXG (ZX Spectrum)"
-  pronom: []
+  pronom: ["fmt/1583"]
   wikidata: []
   loc: []
   dexvert: ["sxg"]

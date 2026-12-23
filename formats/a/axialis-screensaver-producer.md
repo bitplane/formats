@@ -52,7 +52,7 @@ No open reader for the full picture was found.
 ## Original software
 
 - ScreenSaver Producer 3.02 (1999); Windows 32-bit; not stated
-- Where: 3.02 (1999) on archive.org
+- 3.02 (1999) on archive.org
 
 ## Related formats
 

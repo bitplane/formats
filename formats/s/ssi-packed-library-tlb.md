@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["ssiTLB"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "specification", "reverse engineering"]
 ---
@@ -53,7 +53,7 @@ None found that could be read. The converter TLB2BMP has [a text file](http://fr
 ## Original software
 
 - TLB2BMP; DOS; converter; a third party's
-- Where: the converter TLB2BMP.EXE is in dexvert's repository; the games were not looked for further
+- The converter TLB2BMP.EXE is in dexvert's repository; the games were not looked for further
 
 ## Related formats
 

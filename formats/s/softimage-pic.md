@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["SGI IRIX", "Windows"]
 developers: ["Softimage"]
 first_released: "~1988"
-date_basis: "sourced"
+date_basis: "sourced limit: the year of the first version of the program"
 registry_ids:
   just_solve: "Softimage PIC"
   pronom: ["fmt/1167"]

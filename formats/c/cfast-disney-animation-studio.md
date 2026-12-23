@@ -61,16 +61,14 @@ No open reader for the full picture was found.
 ## Original software
 
 - Disney's The Animation Studio (1991); Amiga, DOS; full program
-- Where: Disney Animation Studio for DOS and Amiga, with a user guide, on archive.org
-- Remark: which edition writes .cft was not checked
+- Disney Animation Studio for DOS and Amiga, with a user guide, on archive.org
+- Which edition writes .cft was not checked
 
 ## Related formats
 
 - [ANIM](../i/iff-anim.md): another film format for the Amiga
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["bootsplash"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "versions", "specification", "reverse engineering"]
 ---
@@ -60,8 +60,8 @@ No open reader for the full picture was found.
 ## Original software
 
 - SUSE Linux 9.3 live DVD (2005); Linux; boot code; the format owner's own
-- Where: the SUSE Linux 9.3 live DVD is on archive.org
-- Exports: BMP through TomsViewer, by dexvert's script
+- The SUSE Linux 9.3 live DVD is on archive.org
+- Can export BMP through TomsViewer, by dexvert's script
 
 ## Related formats
 
@@ -73,7 +73,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- the kernel patch that read this file was not found in this pass
+- the kernel patch that read this file was not found
 
 ## Sources
 

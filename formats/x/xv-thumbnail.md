@@ -48,6 +48,7 @@ There are two kinds: with a small picture, and with only the name of a built-in 
 | abydosconvert | decodes the picture |
 | uniconvertor | separate converter |
 | XnView | named in its format list, depth unknown |
+| [pillow-netpbm](https://pypi.org/project/pillow-netpbm/) (Pillow plugin) | reads, if Netpbm's converters are installed |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 

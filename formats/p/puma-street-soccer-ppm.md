@@ -75,8 +75,6 @@ Netpbm's binary PPM: the same layout, not scrambled.
 
 ## Technical specification
 
-Not written yet.
-
 What the ArchiveTeam wiki says:
 
 ### Format details

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["jingTaoPicFormatBitmap"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "specification"]
+needs: ["date", "specification", "documentation"]
 ---
 
 # Jing Tao pic format

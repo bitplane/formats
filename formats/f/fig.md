@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Unix/X11"]
 developers: ["Supoj Sutanthavibul"]
 first_released: "1985"
-date_basis: "sourced"
+date_basis: "sourced limit: the year of the first version of the program"
 registry_ids:
   just_solve: "Fig"
   pronom: []

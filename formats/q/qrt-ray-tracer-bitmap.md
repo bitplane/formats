@@ -39,10 +39,10 @@ The "dump" output of DKBTrace, the ray tracer by David Buck and Aaron Collins th
 | Program | What it does |
 |---|---|
 | Netpbm | `qrttoppm` decodes the picture |
-| Pillow, with a plugin by others | reads, with conditions |
 | XnView | in its format list, as QRT and as DKB |
 | PNGCrushCS (C#, LGPL-3.0) | reads and writes `.dis` files under the name Vivid; checked by its author against XnView's DKB reader |
 | [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer) | listed by the ArchiveTeam wiki |
+| [pillow-netpbm](https://pypi.org/project/pillow-netpbm/) (Pillow plugin) | reads, if Netpbm's converters are installed |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 

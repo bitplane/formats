@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Windows"]
 developers: ["LucasArts"]
 first_released: "1997"
-date_basis: "sourced; the year of the game"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -48,7 +48,7 @@ None found from the maker.
 
 ## Samples
 
-None found yet. The files are part of the game.
+The files are part of the game.
 
 ## Original software
 

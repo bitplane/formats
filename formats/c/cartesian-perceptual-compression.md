@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: ["fdd000007"]
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "versions", "specification", "reverse engineering"]
 ---
@@ -59,7 +59,7 @@ No open reader for the full picture was found.
 ## Original software
 
 - CPC Tool; Windows 32-bit; free to unpack; packing on an evaluation licence of up to 1,000 pages
-- Exports: CPC Tool writes TIFF, CALS and JEDMICS
+- CPC Tool writes TIFF, CALS and JEDMICS
 
 ## Related formats
 
@@ -72,7 +72,7 @@ Not written yet.
 ## Open questions and notes
 
 - JSTOR converted its online archive to CPC in 1997
-- Other work: PNGCrushCS open issue #544 (Cartesian Perceptual Compression (CPC))
+- PNGCrushCS has a request for this format: [issue 544](https://github.com/Hawkynt/PNGCrushCS/issues/544)
 
 ## Sources
 

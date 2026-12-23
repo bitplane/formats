@@ -57,7 +57,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Original software
 
 - PmDraw; OS/2; shareware
-- Where: the program and its help file are on the OS2PRO194 disc
+- The program and its help file are on the OS2PRO194 disc
 
 ## Related formats
 
@@ -69,7 +69,7 @@ According to the AI-written notes, the only layout found: low byte first. The he
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS issue 948
+- PNGCrushCS has a request for this format: [issue 948](https://github.com/Hawkynt/PNGCrushCS/issues/948)
 
 ## Sources
 

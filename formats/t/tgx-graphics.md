@@ -43,6 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Gm1KonverterCrossPlatform: `TgxCodec.cs`](https://github.com/PodeCaradox/Gm1KonverterCrossPlatform/blob/8402c8ddd232739052ef1de059a031a7b59fdc90/Gm1KonverterCrossPlatform.Core/Codecs/TgxCodec.cs)
+- [Stronghold wiki: TGX file format](http://stronghold.wikia.com/wiki/TGX_file_format) (not checked: the site refuses automated readers)
 
 ## Samples
 

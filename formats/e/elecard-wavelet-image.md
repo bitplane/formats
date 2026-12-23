@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["versions", "specification", "samples", "reverse engineering"]
 ---
@@ -63,7 +63,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #566 (Lightning Strike (.cod), Corel Wavelet (.wi), Elecard Wavelet (.wlt), J Wavelet (.wic), Wa)
+- PNGCrushCS has a request for this format: [issue 566](https://github.com/Hawkynt/PNGCrushCS/issues/566)
 
 ## Sources
 

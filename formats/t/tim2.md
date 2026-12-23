@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["PlayStation"]
 developers: ["web technology"]
 first_released: "2000"
-date_basis: "sourced"
+date_basis: "sourced limit: the year the console came out"
 registry_ids:
   just_solve: "TIM2"
   pronom: []

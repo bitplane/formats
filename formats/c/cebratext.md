@@ -48,7 +48,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found yet.
 ### More links
 - [CebraText Quick Tutorial](http://projects.lektrolab.com/microtel/tutorial_1_0.htm) by Paul B. Davis
 

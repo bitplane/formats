@@ -8,7 +8,7 @@ mime_types: ["image/x-pentax-pef", "image/x-ptx"]
 platforms: []
 developers: ["Pentax"]
 first_released: "2003"
-date_basis: "sourced"
+date_basis: "sourced limit: the year of the camera"
 registry_ids:
   just_solve: "Pentax PEF"
   pronom: ["fmt/1781"]

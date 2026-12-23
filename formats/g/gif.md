@@ -92,7 +92,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [What Twitter Isn’t Telling You About GIFs](http://blog.embed.ly/post/89265229166/what-twitter-isnt-telling-you-about-gifs)
 - The WHATWG wiki [GIF page](http://wiki.whatwg.org/wiki/GIF) has a good summary, and includes direct links to the implementation source code of a few browsers.
 - [An Algorithm to Extract Looping GIFs From Videos](http://zulko.github.io/blog/2015/02/01/extracting-perfectly-looping-gifs-from-videos-with-python-and-moviepy/)
-- [Library of Congress Digital Preservation page on GIF](http://www.digitalpreservation.gov/formats/fdd/fdd000133.shtml)
+- [Library of Congress Digital Preservation page on GIF](https://www.loc.gov/preservation/digital/formats/fdd/fdd000133.shtml)
 - [High quality GIF with FFmpeg](http://blog.pkh.me/p/21-high-quality-gif-with-ffmpeg.html)
 - [Are GIFs fine art? Ello and the Boulder Museum of Contemporary Art think so](http://theknow.denverpost.com/2017/05/11/gif-exhibit-boulder-museum-of-contemporary-art-ello-2017/143862/)
 - [Graphic documenting format](https://github.com/corkami/pics/blob/master/binary/GIF.png)

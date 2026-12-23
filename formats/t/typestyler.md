@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
-needs: ["specification", "samples", "reverse engineering"]
+needs: ["specification", "samples", "reverse engineering", "documentation"]
 ---
 
 # TypeStyler
@@ -73,8 +73,6 @@ None known.
 
 ## Technical specification
 
-Not written yet.
-
 What the ArchiveTeam wiki says:
 
 ### File Information
@@ -83,6 +81,8 @@ What the ArchiveTeam wiki says:
 - TypeStyler Version 10-11 ([Apple Bundle/Package Format](https://fileformats.archiveteam.org/wiki/Bundle_file_(OS_X))) package uses TSDX extension. Contains binary file with TSX extension.
 
 ## Open questions and notes
+
+None recorded yet.
 
 ## Sources
 

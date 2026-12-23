@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["fastCAD"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "specification", "reverse engineering"]
 ---

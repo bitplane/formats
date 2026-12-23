@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["DOS"]
 developers: ["Ken Silverman"]
 first_released: "1996"
-date_basis: "sourced"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: "ART (Duke Nukem 3D)"
   pronom: []

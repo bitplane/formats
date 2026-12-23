@@ -11,7 +11,7 @@ first_released: "1992"
 date_basis: "sourced"
 registry_ids:
   just_solve: "Visio"
-  pronom: ["fmt/442"]
+  pronom: ["fmt/442", "fmt/1508", "fmt/1509", "fmt/1510", "fmt/443", "fmt/924", "fmt/925", "fmt/926", "fmt/927", "fmt/928", "fmt/929", "x-fmt/113", "x-fmt/258", "x-fmt/259"]
   wikidata: ["Q29439653"]
   loc: ["fdd000021"]
   dexvert: []

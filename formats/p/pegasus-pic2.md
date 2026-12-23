@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["specification", "reverse engineering"]
 ---
@@ -73,16 +73,14 @@ Not all of these have been checked against the table above.
 ## Original software
 
 - PICPress, and Konica PC PictureShow 4; Windows; not stated; the format owner's own
-- Where: no copy found by title on archive.org
-- Remark: the wiki says PICPress "probably supports it"
+- No copy was found on archive.org
+- The wiki says PICPress "probably supports it"
 
 ## Related formats
 
 None recorded yet.
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -105,7 +103,7 @@ Technical note: PIC2 apparently uses nonstandard JPEG segment type 0xb9 for its 
 ## Open questions and notes
 
 - PNGCrushCS's Pic2 entry reads raw RGB behind a "PIC2" header and gives no source for it, so it is not credited
-- Other work: PNGCrushCS open issue #572 (Pegasus PIC (PIC/PIC2 JPEG variants))
+- PNGCrushCS has a request for this format: [issue 572](https://github.com/Hawkynt/PNGCrushCS/issues/572)
 - Accusoft's programmer's guide names a header file, PIC2FILE.H, and describes a list of tagged packets that looks like the segments above: one byte of type, four bytes of length, then the data.
 
 ## Sources

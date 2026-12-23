@@ -52,6 +52,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Library of Congress: TIFF/IT](https://www.loc.gov/preservation/digital/formats/fdd/fdd000072.shtml)
+- ISO catalogue entries [34342](http://www.iso.org/iso/catalogue_detail.htm?csnumber=34342) and [43356](http://www.iso.org/iso/catalogue_detail.htm?csnumber=43356) (not checked: the site refuses automated readers)
 
 ## Samples
 
@@ -67,8 +68,6 @@ None recorded yet.
 - [JBIG2](../j/jbig2.md)
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

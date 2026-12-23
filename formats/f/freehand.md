@@ -11,7 +11,7 @@ first_released: "1988"
 date_basis: "sourced"
 registry_ids:
   just_solve: "FreeHand"
-  pronom: ["x-fmt/303", "x-fmt/304", "x-fmt/53", "fmt/544", "fmt/545", "fmt/546", "fmt/547", "fmt/400"]
+  pronom: ["x-fmt/303", "x-fmt/304", "x-fmt/53", "fmt/544", "fmt/545", "fmt/546", "fmt/547", "fmt/400", "fmt/1449", "fmt/1450"]
   wikidata: []
   loc: []
   dexvert: ["freeHandDrawing"]

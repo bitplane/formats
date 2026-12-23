@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["samples"]
 ---
@@ -135,7 +135,7 @@ end every layer
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #1072 (Pixlr document (PXD))
+- PNGCrushCS has a request for this format: [issue 1072](https://github.com/Hawkynt/PNGCrushCS/issues/1072)
 
 ## Sources
 

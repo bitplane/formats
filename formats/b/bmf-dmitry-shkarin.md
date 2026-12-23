@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["specification", "samples", "reverse engineering"]
 ---
@@ -72,7 +72,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #541 (BMF (Dmitry Shkarin))
+- PNGCrushCS has a request for this format: [issue 541](https://github.com/Hawkynt/PNGCrushCS/issues/541)
 - The page lists `BMFView/DOS` for version 1.1 and `BMF_read`, which reads the same versions. Whether source code comes with them was not found.
 
 ## Sources

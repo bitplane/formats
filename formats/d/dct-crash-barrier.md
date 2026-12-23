@@ -63,7 +63,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #545 (DCT (Crash Barrier))
+- PNGCrushCS has a request for this format: [issue 545](https://github.com/Hawkynt/PNGCrushCS/issues/545)
 - The ArchiveTeam wiki page is the only description found.
 
 ## Sources

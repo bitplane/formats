@@ -44,7 +44,7 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-None found yet. The wiki says that the ArtWorx source code and the file `BINVU.DAT` would show the layout.
+The wiki says that the ArtWorx source code and the file `BINVU.DAT` would show the layout.
 
 ## Samples
 
@@ -59,8 +59,6 @@ None found yet. The wiki says that the ArtWorx source code and the file `BINVU.D
 - [ArtWorx Data Format](../a/artworx-data-format.md): the usual format of the program that makes these files
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

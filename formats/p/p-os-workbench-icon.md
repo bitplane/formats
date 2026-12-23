@@ -47,7 +47,7 @@ None found yet.
 ## Original software
 
 - p.OS pre-release (1997); p.OS (Amiga); pre-release
-- Where: the p.OS pre-release disc is on archive.org
+- The p.OS pre-release disc is on archive.org
 
 ## Related formats
 

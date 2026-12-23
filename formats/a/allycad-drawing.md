@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["allyCADDrawing"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
@@ -51,8 +51,8 @@ None recorded yet.
 ## Original software
 
 - AllyCAD; Windows; full program, sold, now at version 9.1; reads `.drg` files and works with DWG
-- Where: still sold by its maker
-- Exports: DXF and DWG, also in batches
+- AllyCAD is still sold by its maker
+- Can export DXF and DWG, also in batches
 
 ## Related formats
 

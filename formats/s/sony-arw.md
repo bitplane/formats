@@ -8,7 +8,7 @@ mime_types: []
 platforms: []
 developers: ["Sony"]
 first_released: "2006"
-date_basis: "sourced"
+date_basis: "sourced limit: the year of the camera"
 registry_ids:
   just_solve: "Sony ARW"
   pronom: ["fmt/191", "fmt/1127"]
@@ -83,8 +83,6 @@ None recorded yet.
 - [TIFF](../t/tiff.md)
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

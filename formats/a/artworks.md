@@ -57,7 +57,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Original software
 
 - ArtWorks; RISC OS; full program, sold
-- Where: ArtWorks is kept up by MW Software
+- ArtWorks is kept up by MW Software
 
 ## Related formats
 
@@ -77,7 +77,7 @@ Numbers are little-endian. Lengths are counted in units of 1/46,080 inch, with t
 
 - PrivateEye, an open-source RISC OS viewer, says it shows ArtWorks files
 - whether it draws them itself or through the AWRender module was not established
-- Other work: PNGCrushCS issue 894
+- PNGCrushCS has a request for this format: [issue 894](https://github.com/Hawkynt/PNGCrushCS/issues/894)
 
 ## Sources
 

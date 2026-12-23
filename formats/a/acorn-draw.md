@@ -92,7 +92,7 @@ Colours are 32-bit; `FFFFFFFF` means transparent. A reader should skip types it 
 
 ## Open questions and notes
 
-- The survey gave this page the extension `.mvg` and dexvert's ImageMagick entries. Those belong to Magick Vector Graphics, a different format, and have been removed.
+- The extension `.mvg` belongs to [Magick Vector Graphics](../m/mvg.md), a different format.
 - The date of about 1988 is an estimate. RISC OS began in 1987 as Arthur; when Draw joined it was not found.
 
 ## Sources

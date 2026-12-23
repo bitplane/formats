@@ -67,8 +67,6 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
-
 What the ArchiveTeam wiki says:
 
 ### Format details
@@ -79,7 +77,7 @@ PIX v0.22 format is a raw bitmap format, 160×140 pixels, organized as 20 strips
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #1024 (PIX (PIcture in teXt))
+- PNGCrushCS has a request for this format: [issue 1024](https://github.com/Hawkynt/PNGCrushCS/issues/1024)
 
 ## Sources
 

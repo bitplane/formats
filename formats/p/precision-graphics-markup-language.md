@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-- Remark: a published W3C Note
+- PGML was published as a W3C Note
 
 ## Related formats
 
@@ -67,7 +67,7 @@ XML elements describe shapes, text and pictures, using the drawing rules of Post
 ## Open questions and notes
 
 - a published W3C Note, so this is a reader to write and not a puzzle
-- Other work: PNGCrushCS open issue #972 (VML (Vector Markup Language) and PGML)
+- PNGCrushCS has a request for this format: [issue 972](https://github.com/Hawkynt/PNGCrushCS/issues/972)
 
 ## Sources
 

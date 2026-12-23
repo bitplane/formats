@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Atari ST/STE"]
 developers: ["DMC GmbH", "invers Software"]
 first_released: "~1987"
-date_basis: "sourced"
+date_basis: "sourced limit: the year of the first version of the program"
 registry_ids:
   just_solve: "Calamus Raster Graphic"
   pronom: []
@@ -70,8 +70,6 @@ None recorded yet.
 - [Calamus document](../c/calamus-vector-document.md)
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

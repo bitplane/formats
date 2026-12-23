@@ -60,7 +60,7 @@ None found.
 
 ## Related formats
 
-None known. [MAG (GIF archiver)](../m/mag-gif-archiver.md) and other `.mag` files have nothing to do with it.
+[MAG (GIF archiver)](../m/mag-gif-archiver.md) and other `.mag` files have nothing to do with it.
 
 ## Technical specification
 

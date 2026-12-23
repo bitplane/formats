@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["photoLinePLD"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["specification", "reverse engineering"]
 ---
@@ -73,7 +73,7 @@ Not all of these have been checked against the table above.
 ## Original software
 
 - PhotoLine; Windows, macOS; current program; trial terms not stated
-- Where: yes, current product
+- PhotoLine is a current product
 
 ## Related formats
 

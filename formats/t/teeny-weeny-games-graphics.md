@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["teenyWeenyGamesGraphic"]
 opened_by: "nothing found"
 status: researched
-needs: ["date", "specification", "samples", "reverse engineering"]
+needs: ["date", "specification", "samples", "reverse engineering", "documentation"]
 ---
 
 # Teeny Weeny Games graphics
@@ -63,6 +63,8 @@ None known.
 Not written yet.
 
 ## Open questions and notes
+
+None recorded yet.
 
 ## Sources
 

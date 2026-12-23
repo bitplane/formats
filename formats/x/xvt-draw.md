@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["specification", "samples", "reverse engineering"]
+needs: ["specification", "samples", "reverse engineering", "documentation"]
 ---
 
 # XVT-Draw
@@ -68,6 +68,8 @@ None known.
 Not written yet.
 
 ## Open questions and notes
+
+None recorded yet.
 
 ## Sources
 

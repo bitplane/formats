@@ -74,7 +74,7 @@ A form feed (`0C`), any filler and a second form feed end the header. Colours ar
 
 ## Open questions and notes
 
-Other work: PNGCrushCS open issue #1057 (Doré Raster)
+- PNGCrushCS has a request for this format: [issue 1057](https://github.com/Hawkynt/PNGCrushCS/issues/1057)
 
 ## Sources
 

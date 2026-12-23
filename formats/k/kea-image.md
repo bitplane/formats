@@ -66,7 +66,6 @@ From GDAL's page: an HDF5 file holding any number of bands, each with its own nu
 ## Open questions and notes
 
 - The names of the groups inside the HDF5 file were not looked up.
-- The survey had a second entry called "KEA", dated 1998 by guess; it is the same format.
 
 ## Sources
 

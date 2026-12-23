@@ -95,7 +95,7 @@ Sources: [Encyclopedia of Graphics File Formats](https://www.fileformat.info/mir
 
 ## Open questions and notes
 
-- The standard itself was not opened in this pass.
+- The standard itself was not opened.
 
 ## Sources
 

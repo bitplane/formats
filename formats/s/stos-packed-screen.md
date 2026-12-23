@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Atari ST/STE"]
 developers: []
 first_released: "1988"
-date_basis: "sourced"
+date_basis: "sourced limit: the year of the first version of the program"
 registry_ids:
   just_solve: "STOS packed screen"
   pronom: []
@@ -66,8 +66,6 @@ None recorded yet.
 - [Picture Packer](../p/picture-packer.md): uses the same packing
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

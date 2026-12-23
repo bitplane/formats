@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["krisCard"]
 opened_by: "nothing found"
 status: researched
-needs: ["date", "specification", "samples", "reverse engineering"]
+needs: ["date", "specification", "samples", "reverse engineering", "documentation"]
 ---
 
 # KrisCard COM

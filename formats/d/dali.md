@@ -74,8 +74,6 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
-
 In short: big-endian, with no header beyond the palette. Plain files hold the raw ST screen from offset 128. Packed files hold a table of repeat counts (bytes) and a table of 4-byte values; each value is repeated down the screen in strips 4 bytes wide, left to right.
 
 What the ArchiveTeam wiki says:

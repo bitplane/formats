@@ -70,8 +70,6 @@ CDView might require some sort of passcode to make it work.
 
 ## Technical specification
 
-Not written yet.
-
 What the ArchiveTeam wiki says:
 
 ### Format details

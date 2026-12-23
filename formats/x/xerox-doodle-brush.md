@@ -39,6 +39,7 @@ None recorded.
 | Program | What it does |
 |---|---|
 | netpbm brushtopbm | reads; no writing |
+| [pillow-netpbm](https://pypi.org/project/pillow-netpbm/) (Pillow plugin) | reads, if Netpbm's converters are installed; not tested by its author |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 

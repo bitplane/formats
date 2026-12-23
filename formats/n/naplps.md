@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["naplps"]
-opened_by: "AI-written decoder only"
+opened_by: "open tool"
 status: researched
 needs: []
 ---
@@ -79,7 +79,7 @@ The file is a row of codes without a header. Special codes switch between text a
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS issue 940
+- PNGCrushCS has a request for this format: [issue 940](https://github.com/Hawkynt/PNGCrushCS/issues/940)
 
 ## Sources
 

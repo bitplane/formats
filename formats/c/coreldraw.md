@@ -151,8 +151,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Technical specification
 
-Not written yet.
-
 What the ArchiveTeam wiki says:
 
 ### Format description

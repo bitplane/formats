@@ -61,7 +61,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-- Where: Ability Office 4.15 on archive.org
+- Ability Office 4.15 on archive.org
 
 ## Related formats
 
@@ -76,7 +76,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- The survey gave 1994, from the wiki. Wikipedia says the suite was first released in 1995 and gained its image editor in 2000.
+- The ArchiveTeam wiki gives 1994. Wikipedia says the suite was first released in 1995 and gained its image editor in 2000.
 - The wiki says the size of a one-colour test file suggests the picture is compressed. No description of the layout was found.
 - TrID's definition, made from 2 files, also looks for the text `MXLS`.
 

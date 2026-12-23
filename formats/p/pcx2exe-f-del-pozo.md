@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["pcx2exeFDelPozo"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["specification", "reverse engineering"]
 ---

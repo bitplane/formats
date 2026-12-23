@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Atari 8-bit"]
 developers: []
 first_released: "1979"
-date_basis: "sourced"
+date_basis: "sourced limit: the year the computer came out"
 registry_ids:
   just_solve: ""
   pronom: []

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["kofaxGroup4"]
 opened_by: "closed program only"
 status: researched
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+needs: ["date", "versions", "specification", "samples", "reverse engineering", "documentation"]
 ---
 
 # Kofax Group 4

@@ -57,7 +57,7 @@ None found.
 
 ## Original software
 
-- Exports: DXF, through the viewer
+- Can export DXF, through the viewer
 
 ## Related formats
 

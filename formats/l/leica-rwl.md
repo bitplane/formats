@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "versions", "specification", "samples"]
+needs: ["date", "versions", "specification", "samples", "documentation"]
 ---
 
 # Leica RWL
@@ -60,7 +60,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet. It shares its signature with [Panasonic RW2](../p/panasonic-raw-rw2.md); how far the two agree was not checked.
+It shares its signature with [Panasonic RW2](../p/panasonic-raw-rw2.md); how far the two agree was not checked.
 
 ## Open questions and notes
 

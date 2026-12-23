@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["mldf"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "versions", "specification"]
+needs: ["date", "versions", "specification", "documentation"]
 ---
 
 # MLDF

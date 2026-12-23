@@ -59,7 +59,7 @@ None recorded yet.
 ## Original software
 
 - ApplixWare 4.3.7 (1997); Linux; full program
-- Where: Applixware Office for Linux and FreeBSD, several versions, on archive.org
+- Applixware Office for Linux and FreeBSD, several versions, on archive.org
 
 ## Related formats
 
@@ -73,7 +73,7 @@ The header of `.im` files themselves was not found described.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #901 (Applixware Bitmap (.im))
+- PNGCrushCS has a request for this format: [issue 901](https://github.com/Hawkynt/PNGCrushCS/issues/901)
 
 ## Sources
 

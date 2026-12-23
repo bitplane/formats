@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "samples"]
 ---
@@ -65,7 +65,7 @@ None recorded yet.
 ## Original software
 
 - Aegis Draw Plus 2.0 (1985); Amiga; full program
-- Where: Aegis Draw Plus 2.0 and 2.01 (1985) on archive.org, with a manual "Inside Aegis Draw"
+- Aegis Draw Plus 2.0 and 2.01 (1985) on archive.org, with a manual "Inside Aegis Draw"
 - [Aegis Draw demo](https://m68k.aminet.net/gfx/misc/AegisDrawDemo.readme) on Aminet; saving is turned off
 
 ## Related formats
@@ -94,7 +94,7 @@ Angles are in radians, counter-clockwise from the right. A part file is 40186 fo
 ## Open questions and notes
 
 - The numbers were read from a machine-read scan, so `32086` and `40186` should be checked against the page picture.
-- The extension `.draw1` comes from the survey, `.drawing` from TrID. Most of TrID's samples have none.
+- The extension `.draw1` comes from an older list without a source, `.drawing` from TrID. Most of TrID's samples have none.
 
 ## Sources
 

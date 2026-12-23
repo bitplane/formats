@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "PNGCrushCS only"
 status: researched
-needs: ["date", "versions", "samples"]
+needs: ["date", "versions", "samples", "documentation"]
 ---
 
 # LaserData LDA

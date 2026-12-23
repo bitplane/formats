@@ -52,8 +52,7 @@ None recorded yet.
 ## Original software
 
 - ST-CAD; Atari ST
-- Where: listed on atariuptodate; whether it can be downloaded there was not checked
-- Remark: listed; a download was not checked
+- Listed on atariuptodate; whether it can be downloaded there was not checked
 
 ## Related formats
 

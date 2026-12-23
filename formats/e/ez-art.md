@@ -60,7 +60,7 @@ Not written yet.
 
 ## Open questions and notes
 
-An earlier version of this page said that wuimg opens these files. Its source has only EZ-Art Professional.
+wuimg's source has only EZ-Art Professional, not this format.
 
 ## Sources
 

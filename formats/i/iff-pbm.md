@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["iffPBM"]
 opened_by: "open tool"
 status: researched
-needs: ["date"]
+needs: ["date", "samples"]
 ---
 
 # IFF PBM (DeluxePaint PC)

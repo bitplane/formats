@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["satoriPaint"]
 opened_by: "nothing found"
 status: researched
-needs: ["versions", "specification", "original software", "reverse engineering"]
+needs: ["versions", "specification", "original software", "reverse engineering", "documentation"]
 ---
 
 # Spaceward Graphics
@@ -69,15 +69,13 @@ None found.
 ## Original software
 
 - Satori; Windows
-- Remark: no copy found; the archive.org item recorded before is a tile game
+- No copy was found. An archive.org item with a similar name is a tile game
 
 ## Related formats
 
 None known.
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -91,7 +89,7 @@ For ".R" format, [Image Alchemy](https://fileformats.archiveteam.org/wiki/Image_
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #1077 (Spaceward Graphics / Satori (.r, .rir))
+- PNGCrushCS has a request for this format: [issue 1077](https://github.com/Hawkynt/PNGCrushCS/issues/1077)
 - The Satori website that the wiki lists now leads to an unrelated search engine.
 
 ## Sources

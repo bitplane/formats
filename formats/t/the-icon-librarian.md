@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["specification", "samples", "reverse engineering"]
+needs: ["specification", "samples", "reverse engineering", "documentation"]
 ---
 
 # The Icon Librarian
@@ -67,8 +67,6 @@ None recorded yet.
 - [BMP](../b/bmp.md): the parts of a `.til` file look like a Windows bitmap without its file header
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

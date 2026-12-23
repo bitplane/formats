@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["date", "versions", "specification", "reverse engineering"]
+needs: ["date", "versions", "specification", "reverse engineering", "documentation"]
 ---
 
 # Nova AEX
@@ -65,4 +65,5 @@ None recorded yet.
 
 ## Sources
 
+- Date: no source
 - <https://fileformats.archiveteam.org/wiki/Nova_AEX>

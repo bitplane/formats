@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["artworxDrawing"]
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: ["original software", "samples"]
 ---
 
 # C64 Create with Garfield

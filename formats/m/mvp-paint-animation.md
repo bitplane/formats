@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["mvpPaintAnimation"]
 opened_by: "nothing found"
 status: researched
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+needs: ["date", "versions", "specification", "samples", "reverse engineering", "documentation"]
 ---
 
 # MVP Paint animation

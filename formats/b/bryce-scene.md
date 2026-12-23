@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Macintosh", "Windows"]
 developers: ["MetaTools", "MetaCreations", "Corel", "Daz 3D"]
 first_released: "1994"
-date_basis: "sourced; the first version of the program"
+date_basis: "sourced limit: the year of the first version of the program"
 registry_ids:
   just_solve: ""
   pronom: []

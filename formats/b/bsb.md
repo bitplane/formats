@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: ["date", "original software", "samples"]
 ---
 
 # BSB

@@ -37,8 +37,8 @@ None were found.
 | Program | What it does |
 |---|---|
 | Netpbm `hipstopgm` | decodes the picture; puts all pictures of a series below each other |
-| Pillow plug-in (third party) | reads, with conditions |
 | [XV Jumbo Patches](http://www.gregroelofs.com/greg_xv.html) | adds the format to the viewer XV |
+| [pillow-netpbm](https://pypi.org/project/pillow-netpbm/) (Pillow plugin) | reads, if Netpbm's converters are installed; not tested by its author |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 

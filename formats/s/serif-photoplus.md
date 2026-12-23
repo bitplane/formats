@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["specification", "reverse engineering"]
+needs: ["specification", "reverse engineering", "samples"]
 ---
 
 # Serif PhotoPlus
@@ -56,6 +56,7 @@ No open program that reads the full picture was found. In the later kind, unpack
 - [Serif PhotoPlusX4 DVD](https://archive.org/details/dvdrom-photoplus-x4)
 - [Serif PhotoPlus SE download](https://web.archive.org/web/20090527191614/http://www.freeserifsoftware.com/software/photoplus/default.asp)
 - [Sample Files](https://github.com/thorsted/pronom-research-week/tree/master/Serif/Samples/PhotoPlus)
+- Affinity forum: [opening DrawPlus and PhotoPlus files](https://forum.affinity.serif.com/index.php?/topic/21473-open-drawplusphotoplus-files-and-export-to-smf/) and [Affinity does not read `.spp`](https://forum.affinity.serif.com/index.php?/topic/29606-affinity-does-not-read-or-understand-native-photoplus-spp-files/)
 
 ## Samples
 
@@ -64,15 +65,13 @@ None recorded yet.
 ## Original software
 
 - PhotoPlus 6 (1999); Windows 32-bit; full program, freeware
-- Where: Serif PhotoPlus 6 (2005) on archive.org
+- Serif PhotoPlus 6 (2005) on archive.org
 
 ## Related formats
 
 - [Serif DrawPlus](../d/drawplus.md): a drawing program by the same maker
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

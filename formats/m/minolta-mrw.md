@@ -8,7 +8,7 @@ mime_types: ["image/x-minolta-mrw"]
 platforms: []
 developers: ["Minolta", "Konica Minolta"]
 first_released: "2001"
-date_basis: "sourced"
+date_basis: "sourced limit: the year of the camera"
 registry_ids:
   just_solve: ""
   pronom: []

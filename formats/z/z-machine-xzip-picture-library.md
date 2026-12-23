@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "specification"]
+needs: ["date", "specification", "documentation"]
 ---
 
 # Z-machine XZIP Picture Library

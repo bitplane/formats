@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["netpic"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["versions", "reverse engineering"]
 ---
@@ -83,7 +83,7 @@ The file is a DOS program with a GIF picture inside. Text files hold the same th
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #846 (NETPIC (Jim Tucker))
+- PNGCrushCS has a request for this format: [issue 846](https://github.com/Hawkynt/PNGCrushCS/issues/846)
 
 ## Sources
 

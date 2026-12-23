@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["iffYUVN"]
 opened_by: "nothing found"
 status: researched
-needs: ["date", "original software"]
+needs: ["date", "original software", "samples"]
 ---
 
 # IFF YUVN

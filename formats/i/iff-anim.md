@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["iffANIM"]
 opened_by: "open tool"
 status: researched
-needs: []
+needs: ["samples"]
 ---
 
 # IFF ANIM

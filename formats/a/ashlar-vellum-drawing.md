@@ -47,7 +47,7 @@ None recorded yet.
 ## Original software
 
 - Ashlar-Vellum Graphite; Windows, macOS; full program, sold
-- Where: the program is still made by Ashlar
+- The program is still made by Ashlar
 
 ## Related formats
 

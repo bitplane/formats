@@ -15,7 +15,7 @@ registry_ids:
   wikidata: ["Q28206657"]
   loc: []
   dexvert: ["aheadNeroCoverDesigner"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "versions", "specification", "reverse engineering"]
 ---

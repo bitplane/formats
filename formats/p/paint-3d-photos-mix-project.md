@@ -58,7 +58,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- An earlier version of this page gave the extension `.p3d`. FileInfo lists `.p3d` for four other programs, among them KAUTARUMA Paint 3D Project Manager, but not for Microsoft Paint 3D, so it was removed.
+- FileInfo lists `.p3d` for four other programs, among them KAUTARUMA Paint 3D Project Manager, but not for Microsoft Paint 3D.
 - The link with "MIX" projects in the Photos app was not confirmed.
 
 ## Sources

@@ -57,6 +57,7 @@ This comes from an independent secondary source. No files have been opened to te
 
 - [ITU-T Rec. T.84](https://www.itu.int/rec/T-REC-T.84/en): the standard; SPIFF is Annex F
 - [Library of Congress: SPIFF](https://www.loc.gov/preservation/digital/formats/fdd/fdd000019.shtml)
+- [ISO catalogue entry](http://www.iso.org/iso/catalogue_detail.htm?csnumber=30961) (not checked: the site refuses automated readers)
 
 ## Samples
 
@@ -72,8 +73,6 @@ A published standard. No program that writes it was found.
 - [JPEG](../j/jpeg.md)
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

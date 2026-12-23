@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["luraWave"]
-opened_by: "PNGCrushCS only"
+opened_by: "closed program only"
 status: researched
 needs: ["samples"]
 ---

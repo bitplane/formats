@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["medusa2DCADDrawing"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["versions", "specification", "samples", "reverse engineering"]
 ---

@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["specification", "samples", "reverse engineering"]
 ---
@@ -78,7 +78,7 @@ An HSI JPEG file contains what looks like an embedded [JPEG](../j/jpeg.md) file,
 
 - "a combination of JPEG and LZW compression"
 - also written by GIF2JPG
-- Other work: PNGCrushCS open issue #822 (HSI Raw / HSI JPEG (Handmade Software Image Alchemy))
+- PNGCrushCS has a request for this format: [issue 822](https://github.com/Hawkynt/PNGCrushCS/issues/822)
 
 ## Sources
 

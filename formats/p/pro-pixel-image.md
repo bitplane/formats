@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["proPixelImageBitmap"]
 opened_by: "nothing found"
 status: researched
-needs: ["versions", "specification", "samples", "reverse engineering"]
+needs: ["versions", "specification", "samples", "reverse engineering", "documentation"]
 ---
 
 # Pro Pixel image
@@ -47,7 +47,7 @@ None found.
 ## Original software
 
 - Pro Pixel 2D (2000); Windows 32-bit; full program
-- Where: Pro Pixel 2D disc and a 1.70 upgrade on archive.org
+- Pro Pixel 2D disc and a 1.70 upgrade on archive.org
 
 ## Related formats
 

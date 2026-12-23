@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Amiga"]
 developers: ["François Lionet", "Europress Software"]
 first_released: "1990"
-date_basis: "sourced"
+date_basis: "sourced limit: the year of the first version of the program"
 registry_ids:
   just_solve: "AMOS Sprite Bank"
   pronom: []
@@ -85,8 +85,6 @@ None recorded yet.
 - [AMOS Picture Bank](../a/amos-picture-bank.md): whole pictures, in a different layout
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

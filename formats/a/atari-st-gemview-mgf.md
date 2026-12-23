@@ -52,7 +52,7 @@ None found yet.
 ## Original software
 
 - GEM-View 3; Atari ST; shareware
-- Remark: by its readme it saves only packed one-colour MGF
+- By its readme it saves only packed one-colour MGF
 
 ## Related formats
 

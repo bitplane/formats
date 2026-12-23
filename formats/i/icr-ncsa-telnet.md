@@ -73,7 +73,7 @@ Commands that begin with the escape character make a window, set up to 256 colou
 ## Open questions and notes
 
 - a published escape-code description exists
-- Other work: PNGCrushCS open issue #845 (NCSA Telnet Interactive Color Raster (ICR))
+- PNGCrushCS has a request for this format: [issue 845](https://github.com/Hawkynt/PNGCrushCS/issues/845)
 
 ## Sources
 

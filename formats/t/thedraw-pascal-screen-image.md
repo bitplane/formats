@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["theDrawPascalScreenImage"]
 opened_by: "nothing found"
 status: researched
-needs: ["date", "samples", "reverse engineering"]
+needs: ["date", "samples", "reverse engineering", "documentation"]
 ---
 
 # TheDraw Pascal screen image
@@ -58,6 +58,8 @@ None recorded yet.
 The list holds the bytes of the screen as Pascal numbers. How the bytes are arranged was not checked.
 
 ## Open questions and notes
+
+None recorded yet.
 
 ## Sources
 

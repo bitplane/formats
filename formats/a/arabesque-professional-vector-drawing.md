@@ -47,7 +47,7 @@ None recorded yet.
 ## Original software
 
 - Arabesque Professional; Atari ST; full program
-- Where: atarimania lists the disk; a French manual of Arabesque 2 is on archive.org
+- Atarimania lists the disk; a French manual of Arabesque 2 is on archive.org
 
 ## Related formats
 

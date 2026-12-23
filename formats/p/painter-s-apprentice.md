@@ -57,7 +57,7 @@ None recorded yet.
 ## Original software
 
 - Painter's Apprentice; DOS; shareware
-- Where: shareware copy on archive.org
+- Shareware copy on archive.org
 
 ## Related formats
 

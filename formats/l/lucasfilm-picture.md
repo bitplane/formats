@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["lucasfilmPicture"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "versions"]
+needs: ["date", "versions", "specification"]
 ---
 
 # Lucasfilm picture

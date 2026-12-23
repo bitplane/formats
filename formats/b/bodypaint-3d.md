@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Windows", "Macintosh"]
 developers: ["Maxon"]
 first_released: "2000"
-date_basis: "sourced"
+date_basis: "sourced limit: the year of the first version of the program"
 registry_ids:
   just_solve: "BodyPaint 3D"
   pronom: ["fmt/1181"]

@@ -11,7 +11,7 @@ first_released: "2006"
 date_basis: "sourced"
 registry_ids:
   just_solve: "Haiku Vector Icon Format"
-  pronom: []
+  pronom: ["fmt/1791"]
   wikidata: []
   loc: []
   dexvert: ["hvif"]
@@ -26,7 +26,7 @@ HVIF is the icon format of the Haiku operating system. The icons are drawings, n
 
 ## How to recognise it
 
-Extension `.hvif`. Files begin with `ncif` (TrID, from 2 files). PRONOM: fmt/1791 (from dexvert).
+Extension `.hvif`. Files begin with `ncif` (TrID, from 2 files). PRONOM: [fmt/1791](https://pronom.nationalarchives.gov.uk/fmt/1791).
 
 Names other tools give it: `Haiku Vector Icon Format`.
 

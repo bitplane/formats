@@ -88,7 +88,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- The standard was not opened in this pass, so the tags and coding are not described here.
+- The standard was not opened, so the tags and coding are not described here.
 
 ## Sources
 

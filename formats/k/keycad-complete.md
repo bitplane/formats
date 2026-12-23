@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["keyCADCompleteDrawing"]
 opened_by: "nothing found"
 status: researched
-needs: ["specification", "reverse engineering"]
+needs: ["specification", "reverse engineering", "documentation"]
 ---
 
 # KeyCAD Complete

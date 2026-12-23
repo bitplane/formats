@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["tilezTexture"]
 opened_by: "PNGCrushCS only"
 status: researched
-needs: []
+needs: ["documentation"]
 ---
 
 # Tilez texture

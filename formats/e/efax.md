@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
@@ -73,7 +73,7 @@ Not written yet.
 
 - versions 3 and 4 start DC FE
 - the older .JFX is TIFF-F
-- Other work: PNGCrushCS open issue #943 (Other DOS/Windows fax file formats (EZ-Fax .ezf, dexNET .dxn, Digifax/Zetafax .g3f/.g3s, e)
+- PNGCrushCS has a request for this format: [issue 943](https://github.com/Hawkynt/PNGCrushCS/issues/943)
 
 ## Sources
 

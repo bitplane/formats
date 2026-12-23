@@ -8,16 +8,16 @@ mime_types: []
 platforms: ["Windows"]
 developers: ["Samna, later Lotus"]
 first_released: "~1990"
-date_basis: "sourced"
+date_basis: "sourced limit: the year of the first version of the program"
 registry_ids:
   just_solve: "SDW (AmiDraw)"
   pronom: ["x-fmt/290"]
   wikidata: []
   loc: []
   dexvert: ["amiDrawSDW"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
-needs: ["specification", "reverse engineering"]
+needs: ["specification", "reverse engineering", "documentation"]
 ---
 
 # SDW (AmiDraw)
@@ -58,12 +58,11 @@ None found.
 ## Original software
 
 - Lotus Ami Pro 1.2, 3.0 and 3.1; Windows 16-bit; full program
-- Where: Lotus Ami Pro 1.2 for Windows is on archive.org; KeyView Pro, the converter dexvert runs, is there as KeyViewPro
-- Remark: KeyView Pro, a third party's viewer, is on archive.org too
+- Lotus Ami Pro 1.2 for Windows is on archive.org; KeyView Pro, the converter dexvert runs, is there as KeyViewPro
 
 ## Related formats
 
-None known. StarWriter documents also use `.sdw`, but are not drawings.
+StarWriter documents also use `.sdw`, but are not drawings.
 
 ## Technical specification
 
@@ -73,7 +72,7 @@ Not known.
 
 - text header "AMI_METAFILE_FORMAT VERSION"
 - PRONOM has only an outline record
-- Other work: PNGCrushCS open issue #898 (AmiDraw SDW)
+- PNGCrushCS has a request for this format: [issue 898](https://github.com/Hawkynt/PNGCrushCS/issues/898)
 
 ## Sources
 

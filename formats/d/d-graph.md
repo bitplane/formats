@@ -78,6 +78,7 @@ Looked for the program, its author and its date by web search and in RECOIL's re
 
 ## Sources
 
+- Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/D-GRAPH), CC0
 - [recoil: `recoil.fu` line 13779](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L13779)
 - [RECOIL: `recoil.fu` line 13776](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L13776) (`DecodeP3c`) and [RECOIL: `recoil.fu` line 1832](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L1832) (`CaStream`, the unpacker)

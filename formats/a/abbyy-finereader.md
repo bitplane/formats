@@ -15,7 +15,7 @@ registry_ids:
   wikidata: ["Q1416880"]
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["versions", "specification", "samples", "reverse engineering"]
 ---
@@ -90,7 +90,7 @@ None recorded yet.
 ## Original software
 
 - FineReader Professional 4.0 (2000); Windows 32-bit; not stated
-- Where: FineReader Professional 4.0 on archive.org
+- FineReader Professional 4.0 on archive.org
 
 ## Related formats
 

@@ -55,7 +55,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-- Remark: a CD-i source kit named on the wiki has a decoder, but GitHub has blocked that repository
+- A CD-i source kit named on the wiki has a decoder, but GitHub has blocked that repository
 
 ## Related formats
 

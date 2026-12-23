@@ -11,11 +11,11 @@ first_released: "1986"
 date_basis: "sourced"
 registry_ids:
   just_solve: "Harvard Graphics"
-  pronom: ["x-fmt/32", "x-fmt/101", "x-fmt/324", "x-fmt/325"]
+  pronom: ["x-fmt/32", "x-fmt/101", "x-fmt/324", "x-fmt/325", "fmt/1491", "fmt/1492"]
   wikidata: []
   loc: []
   dexvert: ["harvardGraphicsChart"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["specification", "reverse engineering"]
 ---
@@ -90,8 +90,8 @@ Not all of these have been checked against the table above.
 ## Original software
 
 - Harvard Graphics 3.0; DOS; not stated
-- Where: Harvard Graphics 3.0 on archive.org
-- Remark: the item does not say whether it is the DOS or the Windows edition
+- Harvard Graphics 3.0 on archive.org
+- The archive.org item does not say whether it is the DOS or the Windows edition
 
 ## Related formats
 
@@ -121,7 +121,7 @@ Some of the file formats used by Harvard Graphics are listed here, by file exten
 ## Open questions and notes
 
 - dexvert drives ACD Canvas 14 for these charts
-- Other work: PNGCrushCS open issue #925 (Harvard Graphics chart/show (CH3, SY3, CHT, TP3))
+- PNGCrushCS has a request for this format: [issue 925](https://github.com/Hawkynt/PNGCrushCS/issues/925)
 
 ## Sources
 

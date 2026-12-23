@@ -70,7 +70,7 @@ The pixels are plain PNG or JPEG files. The KML text gives the file name and the
 
 ## Open questions and notes
 
-- The OGC standard was not opened in this pass.
+- The OGC standard was not opened.
 
 ## Sources
 

@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
@@ -52,7 +52,7 @@ None recorded yet.
 ## Original software
 
 - Artweaver; Windows 32-bit; not stated
-- Where: Artweaver on archive.org
+- Artweaver on archive.org
 
 ## Related formats
 

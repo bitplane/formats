@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "versions", "samples", "original software"]
+needs: ["date", "versions", "samples", "original software", "specification"]
 ---
 
 # Becker & Hickl SDT FLIM

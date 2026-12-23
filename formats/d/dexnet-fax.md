@@ -58,8 +58,8 @@ Not written yet.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #943 (other DOS and Windows fax file formats)
-- The ArchiveTeam wiki only names the format in its list of graphics formats. An earlier version of this page had copied that whole list by mistake.
+- PNGCrushCS has a request for this format: [issue 943](https://github.com/Hawkynt/PNGCrushCS/issues/943)
+- The ArchiveTeam wiki only names the format in its list of graphics formats.
 
 ## Sources
 

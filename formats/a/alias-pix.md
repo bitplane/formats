@@ -107,7 +107,7 @@ Pixels follow from the top row down as runs that never cross the end of a row. A
 
 ## Open questions and notes
 
-- The survey's date of about 1985 has no source. Alias was founded in 1983 and released its first program in 1985; whether that wrote PIX files was not found.
+- The date of about 1985 has no source. Alias was founded in 1983 and released its first program in 1985; whether that wrote PIX files was not found.
 
 ## Sources
 

@@ -8,7 +8,7 @@ mime_types: []
 platforms: []
 developers: ["Electronic Arts"]
 first_released: "1994"
-date_basis: "sourced"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []

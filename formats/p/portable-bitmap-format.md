@@ -47,7 +47,7 @@ None recorded yet.
 
 ## Original software
 
-- Remark: a draft that led to PNG
+- It was a draft that led to PNG
 
 ## Related formats
 

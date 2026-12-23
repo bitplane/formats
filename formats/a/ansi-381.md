@@ -57,6 +57,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Windows Biometric Framework and images in ANSI-INCITS 381 interchange format...](https://sourceforge.net/p/sourceafis/discussion/1051112/thread/478dd94d/) (Contains a short description of the format)
 - [Overview ofANSI INCITS Fingerprint Standards on Data Interchange Format](https://www.hsdl.org/?view&did=464492)
 - [INCITS Announces the Approval of Five Biometric Data Interchange Format Standards](https://www.incits.org/news-events/press-releases/incits-announces-the-approval-of-five-biometric-data-interchange-format-standards)
+- [What is the fingerprint template format](https://stackoverflow.com/questions/42103773/what-is-fingerprint-template-format) (not checked: the site refuses automated readers)
 
 ## Samples
 

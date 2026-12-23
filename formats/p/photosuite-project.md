@@ -62,7 +62,7 @@ None found yet.
 ## Original software
 
 - MGI PhotoSuite 4.0 (2001); Windows 32-bit; full program
-- Where: MGI PhotoSuite 3 SE, 4.0 and Roxio PhotoSuite 5 on archive.org
+- MGI PhotoSuite 3 SE, 4.0 and Roxio PhotoSuite 5 on archive.org
 
 ## Related formats
 
@@ -71,8 +71,6 @@ None found yet.
 - MGI PhotoSuite 1.0/8.0 Album File (.ctf)
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

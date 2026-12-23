@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Electronika BK"]
 developers: []
 first_released: "1985"
-date_basis: "sourced"
+date_basis: "sourced limit: the year the computer came out"
 registry_ids:
   just_solve: ""
   pronom: []

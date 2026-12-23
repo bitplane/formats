@@ -8,7 +8,7 @@ mime_types: []
 platforms: []
 developers: ["BioWare"]
 first_released: "1998"
-date_basis: "sourced; the year of the first game"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []

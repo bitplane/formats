@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["kfx"]
 opened_by: "open tool"
 status: researched
-needs: ["date"]
+needs: ["date", "documentation"]
 ---
 
 # KFX (Atari graphics format)

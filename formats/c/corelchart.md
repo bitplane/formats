@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["specification", "reverse engineering"]
+needs: ["specification", "reverse engineering", "samples"]
 ---
 
 # CorelChart
@@ -62,8 +62,6 @@ None recorded yet.
 - [TIFF](../t/tiff.md): has the same first four bytes, but nothing else in common
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

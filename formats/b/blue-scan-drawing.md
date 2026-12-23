@@ -47,9 +47,9 @@ None found yet.
 ## Original software
 
 - Blue Scan demo; Amiga; demo; the format owner's own
-- Where: a demo is on Aminet (gfx/edit/bsdemo)
-- Exports: the full version exports text and IFF ILBM; the demo does not claim to
-- Remark: whether the demo saves is not stated
+- A demo is on Aminet (gfx/edit/bsdemo)
+- The full version exports text and IFF ILBM; the demo does not claim to
+- Whether the demo saves is not stated
 
 ## Related formats
 

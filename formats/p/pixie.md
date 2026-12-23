@@ -69,15 +69,13 @@ The [author's page](https://web.archive.org/web/20030202192556/http://www.bhrese
 ## Original software
 
 - Pixie 1.13; not stated; shareware
-- Where: Pixie 1.13, Pixie.zip at textfiles.com, with samples
+- Pixie 1.13, Pixie.zip at textfiles.com, with samples
 
 ## Related formats
 
 - [WMF](../w/windows-metafile.md): one kind of picture it was made from
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -87,7 +85,7 @@ Not related to the [Pixie programming language](https://fileformats.archiveteam.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #947 (Pixie (vector graphics))
+- PNGCrushCS has a request for this format: [issue 947](https://github.com/Hawkynt/PNGCrushCS/issues/947)
 
 ## Sources
 

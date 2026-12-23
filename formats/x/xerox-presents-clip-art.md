@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["xeroxPresentsClipart"]
 opened_by: "nothing found"
 status: researched
-needs: ["specification", "samples", "reverse engineering"]
+needs: ["specification", "samples", "reverse engineering", "documentation"]
 ---
 
 # Xerox Presents clip art

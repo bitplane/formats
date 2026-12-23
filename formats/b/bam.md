@@ -8,7 +8,7 @@ mime_types: []
 platforms: []
 developers: ["BioWare"]
 first_released: "1998"
-date_basis: "sourced"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: "BAM"
   pronom: []
@@ -64,8 +64,6 @@ None recorded yet.
 None recorded yet.
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

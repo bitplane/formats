@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["versions", "samples"]
+needs: ["versions", "samples", "specification"]
 ---
 
 # Microsoft Office Drawing

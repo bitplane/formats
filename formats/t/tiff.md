@@ -196,8 +196,6 @@ See also [Category:TIFF](https://fileformats.archiveteam.org/wiki/Category:TIFF)
 
 ## Technical specification
 
-Not written yet.
-
 What the ArchiveTeam wiki says:
 
 ### Discussion

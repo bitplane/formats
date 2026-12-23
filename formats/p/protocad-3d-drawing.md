@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["protoCAD3DDrawing"]
 opened_by: "nothing found"
 status: researched
-needs: ["specification", "samples", "reverse engineering"]
+needs: ["specification", "samples", "reverse engineering", "documentation"]
 ---
 
 # ProtoCAD 3D drawing
@@ -47,7 +47,7 @@ None recorded yet.
 ## Original software
 
 - ProtoCAD 3D 1.1 (1993); DOS; shareware
-- Where: ProtoCAD 3D is on archive.org
+- ProtoCAD 3D is on archive.org
 
 ## Related formats
 

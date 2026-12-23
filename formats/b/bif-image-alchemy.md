@@ -48,8 +48,8 @@ None recorded yet.
 ## Original software
 
 - Image Alchemy; DOS, Linux; converter; the format owner's own
-- Where: Image Alchemy 1.10 for Linux and the user manual on archive.org
-- Remark: the file is a short text description, so test files can be typed by hand
+- Image Alchemy 1.10 for Linux and the user manual on archive.org
+- The file is a short text description, so test files can be typed by hand
 
 ## Related formats
 
@@ -76,7 +76,7 @@ From the manual. The file is text. After the first line, each line has a tag and
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #1051 (BIF (Image Alchemy binary information file))
+- PNGCrushCS has a request for this format: [issue 1051](https://github.com/Hawkynt/PNGCrushCS/issues/1051)
 
 ## Sources
 

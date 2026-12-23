@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["logoArtDrawing"]
 opened_by: "nothing found"
 status: researched
-needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
+needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering", "documentation"]
 ---
 
 # LogoArt drawing
@@ -52,7 +52,7 @@ No copy was found.
 
 ## Related formats
 
-None known. Many other formats use the extension `.art`.
+Many other formats use the extension `.art`.
 
 ## Technical specification
 

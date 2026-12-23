@@ -57,15 +57,13 @@ None recorded yet.
 ## Original software
 
 - Acrobat Capture 3.0 demonstration CD (2000); Windows 32-bit; demo; the format owner's own
-- Where: Adobe Acrobat Capture 3.0 Demonstration CD (2000) on archive.org
+- Adobe Acrobat Capture 3.0 Demonstration CD (2000) on archive.org
 
 ## Related formats
 
 - [TIFF](../t/tiff.md): the format of the page pictures
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

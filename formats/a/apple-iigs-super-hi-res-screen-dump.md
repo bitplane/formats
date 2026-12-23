@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Apple IIGS"]
 developers: ["Apple"]
 first_released: "1986"
-date_basis: "sourced"
+date_basis: "sourced limit: the year the computer came out"
 registry_ids:
   just_solve: ""
   pronom: []

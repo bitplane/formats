@@ -68,8 +68,8 @@ None recorded yet.
 ## Original software
 
 - PictureGear 4.1; Windows; not stated; the format owner's own
-- Where: PictureGear 4.1 on archive.org
-- Remark: whether 4.1 reads or writes the Studio's project files was not checked
+- PictureGear 4.1 on archive.org
+- Whether 4.1 reads or writes the Studio's project files was not checked
 
 ## Related formats
 
@@ -81,7 +81,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #1076 (Sony PictureGear Studio projects)
+- PNGCrushCS has a request for this format: [issue 1076](https://github.com/Hawkynt/PNGCrushCS/issues/1076)
 
 ## Sources
 

@@ -57,7 +57,7 @@ None recorded yet.
 ## Original software
 
 - 3D Studio MAX 1.0 (1996); Windows 32-bit; full program
-- Where: 3D Studio MAX 1.0 and 4.2 on archive.org
+- 3D Studio MAX 1.0 and 4.2 on archive.org
 
 ## Related formats
 

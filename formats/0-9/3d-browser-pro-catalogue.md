@@ -64,7 +64,7 @@ Not written yet.
 
 - It is a cache kept for the program's own use, not a picture format people exchange.
 - [FilExt](https://filext.com/file-extension/OBV) ties `.obv` to Autodesk 3ds Max; no support for that was found.
-- The Mootools help page cited by the survey is gone, and web searches found no description of the file.
+- The Mootools help page about it is gone, and web searches found no description of the file.
 
 ## Sources
 

@@ -64,8 +64,6 @@ The official repository has [test files](https://github.com/sketch-hq/sketch-doc
 
 ## Technical specification
 
-Not written yet.
-
 What the ArchiveTeam wiki says:
 
 ### Disambiguation

@@ -8,7 +8,7 @@ mime_types: []
 platforms: []
 developers: ["Adobe"]
 first_released: "~1990"
-date_basis: "sourced"
+date_basis: "sourced limit: the year of the first version of the program"
 registry_ids:
   just_solve: "Photoshop brush"
   pronom: []
@@ -82,8 +82,6 @@ None recorded yet.
 - [PSD](../p/psd.md): the new kind uses the same tagged blocks
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

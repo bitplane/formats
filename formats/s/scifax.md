@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "versions", "specification", "samples", "reverse engineering", "original software"]
+needs: ["date", "versions", "specification", "samples", "reverse engineering", "original software", "documentation"]
 ---
 
 # SciFax

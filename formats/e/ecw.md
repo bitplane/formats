@@ -73,8 +73,8 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-- Where: ERDAS ECW/JP2 SDK 5.x, free for desktop decoding
-- Exports: ecw2tiff writes BigTIFF; GDAL with the SDK writes GeoTIFF
+- ERDAS ECW/JP2 SDK 5.x, free for desktop decoding
+- ecw2tiff writes BigTIFF; GDAL with the SDK writes GeoTIFF
 
 ## Related formats
 

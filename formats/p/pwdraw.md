@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["specification", "samples", "reverse engineering"]
+needs: ["specification", "samples", "reverse engineering", "documentation"]
 ---
 
 # PWDraw
@@ -53,8 +53,8 @@ None recorded yet.
 ## Original software
 
 - PWDraw; Windows 16-bit; demo; the format owner's own
-- Where: no copy found by title on archive.org
-- Remark: the wiki calls it feature-limited; whether it saves is not stated
+- No copy was found on archive.org
+- The wiki calls it feature-limited; whether it saves is not stated
 
 ## Related formats
 
@@ -66,7 +66,7 @@ Not known, apart from the bytes at the start.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #933 (Legacy DOS/Windows/Amiga vector editors (KwikDraw, WinDraw, PWDraw, Professional Draw, Pro)
+- PNGCrushCS has a request for this format: [issue 933](https://github.com/Hawkynt/PNGCrushCS/issues/933)
 
 ## Sources
 

@@ -8,7 +8,7 @@ mime_types: []
 platforms: []
 developers: ["Epson"]
 first_released: "2004"
-date_basis: "sourced"
+date_basis: "sourced limit: the year of the camera"
 registry_ids:
   just_solve: "Epson ERF"
   pronom: ["fmt/641"]

@@ -76,7 +76,7 @@ The 24-bit kind covers about 5 powers of ten in steps of 1.1%, with the colour a
 
 ## Open questions and notes
 
-- The Wikipedia article given by the survey was not found.
+None recorded yet.
 
 ## Sources
 

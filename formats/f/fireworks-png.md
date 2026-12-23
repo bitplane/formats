@@ -45,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - Two discussions: [any insight into the format?](https://stackoverflow.com/questions/4242402/the-fireworks-png-format-any-insight-any-libs) and [what is making my PNG so large?](https://stackoverflow.com/questions/23690745/whats-bloating-my-png)
 - [Wikipedia: Adobe Fireworks](https://en.wikipedia.org/wiki/Adobe_Fireworks)
+- [Reading multi-layer Fireworks PNG files without Fireworks](https://superuser.com/questions/50044/how-to-read-fireworks-png-multilayer-files-without-fireworks) (not checked: the site refuses automated readers)
 
 ## Samples
 

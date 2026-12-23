@@ -11,7 +11,7 @@ first_released: "1988"
 date_basis: "sourced"
 registry_ids:
   just_solve: ""
-  pronom: []
+  pronom: ["fmt/406", "fmt/407", "fmt/408", "fmt/409"]
   wikidata: []
   loc: []
   dexvert: ["pbm", "pgm", "ppm"]

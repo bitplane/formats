@@ -47,7 +47,7 @@ None found yet.
 ## Original software
 
 - Fractal Design Painter 3 (1994); Windows 16-bit; not stated
-- Where: Fractal Design Painter 3, 4 and 5 are on archive.org
+- Fractal Design Painter 3, 4 and 5 are on archive.org
 
 ## Related formats
 

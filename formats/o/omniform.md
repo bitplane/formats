@@ -40,6 +40,7 @@ No program that opens it was found, besides OmniForm.
 
 - [OmniForm in 1997](https://web.archive.org/web/19970128105045/http://www.caere.com/live/content/products/oform/ofback.htm), Caere (archived copy)
 - [OmniForm in 2003](https://web.archive.org/web/20030410202701/http://scansoft.com/omniform/), ScanSoft (archived copy)
+- [Nuance support: saving a form from OmniForm to Microsoft Word](http://nuance.custhelp.com/app/answers/detail/a_id/408/~/saving-a-form-from-omniform-to-microsoft-word) (not checked: the site refuses automated readers)
 
 ## Samples
 

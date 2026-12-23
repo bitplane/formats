@@ -44,6 +44,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 None found. The layout comes from RECOIL.
 
+- [AtariAge: Graphics 3 planner](https://atariage.com/forums/topic/225305-graphics-3-planner-early-beta-version/) (not checked: the site refuses automated readers)
+
 ## Samples
 
 - [dexvert samples: sg3](https://sembiance.com/fileFormatSamples/image/sg3/)

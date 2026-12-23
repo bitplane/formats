@@ -11,7 +11,7 @@ first_released: "1987"
 date_basis: "sourced"
 registry_ids:
   just_solve: "BMP"
-  pronom: ["fmt/115", "fmt/116", "fmt/117", "fmt/118", "fmt/119", "x-fmt/270"]
+  pronom: ["fmt/115", "fmt/116", "fmt/117", "fmt/118", "fmt/119", "x-fmt/270", "x-fmt/25"]
   wikidata: ["Q192869"]
   loc: ["fdd000189"]
   dexvert: ["bmp"]
@@ -149,8 +149,6 @@ None recorded yet.
 - [Windows clipboard](../w/windows-clipboard.md): holds bitmaps without the file header
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

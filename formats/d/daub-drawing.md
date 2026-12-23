@@ -74,7 +74,7 @@ Not written yet.
 
 ## Open questions and notes
 
-An earlier version of this page called the format raster; both archive.org descriptions of the program say it is vector based.
+Both archive.org descriptions of the program say it is vector based.
 
 ## Sources
 

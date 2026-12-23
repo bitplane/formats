@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["versions", "specification", "samples", "reverse engineering"]
 ---
@@ -55,7 +55,7 @@ None recorded yet.
 ## Original software
 
 - ArcGIS Pro; Windows; full program, sold; writes AIX but does not read it back
-- Exports: ArcGIS Pro exports the same map to other formats too, so comparison files should be easy to make (not checked in its export list)
+- ArcGIS Pro exports the same map to other formats too, so comparison files should be easy to make (not checked in its export list)
 
 ## Related formats
 
@@ -63,8 +63,6 @@ None recorded yet.
 - [Adobe Illustrator Artwork](../a/adobe-illustrator-artwork.md): what Illustrator saves the map as
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

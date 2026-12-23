@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["date", "specification", "reverse engineering"]
+needs: ["date", "specification", "reverse engineering", "samples"]
 ---
 
 # Arts & Letters graphics file
@@ -52,15 +52,13 @@ None recorded yet.
 ## Original software
 
 - Arts & Letters Express; Windows; full program
-- Where: Arts And Letters Express on archive.org
+- Arts And Letters Express on archive.org
 
 ## Related formats
 
 - [Arts & Letters clip art library](../a/arts-letters-clip-art-library.md): collections of drawings for the same program
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -74,7 +72,7 @@ GED graphics files are proprietary binary files. The file header begins with eit
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #902 (Arts & Letters graphics and clip-art library (GED, YAL))
+- PNGCrushCS has a request for this format: [issue 902](https://github.com/Hawkynt/PNGCrushCS/issues/902)
 
 ## Sources
 

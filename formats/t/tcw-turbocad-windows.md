@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["turboCADDrawing"]
 opened_by: "AI-written decoder only"
 status: researched
-needs: ["date", "specification", "reverse engineering"]
+needs: ["date", "specification", "reverse engineering", "documentation"]
 ---
 
 # TCW (TurboCAD Windows)

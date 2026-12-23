@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Game Boy"]
 developers: ["Nintendo"]
 first_released: "1989"
-date_basis: "sourced"
+date_basis: "sourced limit: the year the console came out"
 registry_ids:
   just_solve: ""
   pronom: []

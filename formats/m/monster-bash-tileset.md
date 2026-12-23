@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["monsterBashTile"]
 opened_by: "open tool"
 status: researched
-needs: ["samples"]
+needs: ["samples", "date"]
 ---
 
 # Monster Bash tileset

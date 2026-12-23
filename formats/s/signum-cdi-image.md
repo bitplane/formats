@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["signumCDI"]
 opened_by: "nothing found"
 status: researched
-needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
+needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering", "documentation"]
 ---
 
 # Signum! CDI image

@@ -8,10 +8,10 @@ mime_types: ["image/x-sigma-x3f"]
 platforms: []
 developers: ["Foveon", "Sigma"]
 first_released: "2002"
-date_basis: "sourced"
+date_basis: "sourced limit: the year of the camera"
 registry_ids:
   just_solve: ""
-  pronom: []
+  pronom: ["fmt/661"]
   wikidata: []
   loc: []
   dexvert: ["x3f"]

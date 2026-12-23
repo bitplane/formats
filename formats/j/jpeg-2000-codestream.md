@@ -101,8 +101,6 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
-
 What the ArchiveTeam wiki says:
 
 ### Format
@@ -111,7 +109,7 @@ A JPEG 2000 codestream uses a variant of [JPEG](../j/jpeg.md) format, with a nea
 
 ## Open questions and notes
 
-- The standard was not opened in this pass, so the header fields are not described here.
+- The standard was not opened, so the header fields are not described here.
 
 ## Sources
 

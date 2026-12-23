@@ -11,11 +11,11 @@ first_released: "1994"
 date_basis: "sourced"
 registry_ids:
   just_solve: ""
-  pronom: []
+  pronom: ["fmt/623"]
   wikidata: []
   loc: []
   dexvert: ["smartDrawDrawing", "smartDrawTemplate"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["specification", "reverse engineering"]
 ---
@@ -67,9 +67,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Original software
 
 - SmartDraw 6; Windows 32-bit; not stated
-- Where: SmartDraw is still sold; dexvert uses SmartDraw 6 on Windows 7
-- Exports: SmartDraw itself exports PDF, PNG, JPG, VSDX
-- Remark: the copy named in dexvert's script
+- SmartDraw is still sold; dexvert uses SmartDraw 6 on Windows 7
+- SmartDraw itself exports PDF, PNG, JPG, VSDX
+- SmartDraw 6 is the copy that dexvert's script names
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["superFlowDiagram"]
 opened_by: "nothing found"
 status: researched
-needs: ["date", "specification", "samples", "original software", "reverse engineering"]
+needs: ["date", "specification", "samples", "original software", "reverse engineering", "documentation"]
 ---
 
 # SuperFlow diagram
@@ -60,6 +60,8 @@ None known.
 Not written yet.
 
 ## Open questions and notes
+
+None recorded yet.
 
 ## Sources
 

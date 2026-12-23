@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["samples", "original software"]
 ---
@@ -66,7 +66,7 @@ None recorded yet.
 ## Original software
 
 - Picroma Plasma; Windows
-- Remark: the Cube World item recorded before is a game; whether it holds such files is not known
+- Cube World, on archive.org, is a game by the same makers; whether it holds such files is not known
 
 ## Related formats
 
@@ -78,7 +78,7 @@ A binary file of named objects with properties, such as smooth mesh shapes; PLXM
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #946 (Picroma Plasma)
+- PNGCrushCS has a request for this format: [issue 946](https://github.com/Hawkynt/PNGCrushCS/issues/946)
 
 ## Sources
 

@@ -62,7 +62,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- no description or other reader found in the surveyed tools' lists
+- No description or other reader was found
 - Searched: the tools surveyed for this collection, TrID, PRONOM and the web.
 
 ## Sources

@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Windows"]
 developers: ["Relic Entertainment"]
 first_released: "2004"
-date_basis: "sourced"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []

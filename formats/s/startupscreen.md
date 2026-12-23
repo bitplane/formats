@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Macintosh"]
 developers: ["Apple"]
 first_released: "~1985"
-date_basis: "estimate, with a sourced limit of <=1986"
+date_basis: "unsourced estimate; the only source found has not been read"
 registry_ids:
   just_solve: "StartupScreen"
   pronom: []
@@ -48,7 +48,7 @@ None recorded yet.
 ## Original software
 
 - StUpCr (1986); classic Mac
-- Remark: program named, no copy found
+- No copy of the program was found
 
 ## Related formats
 
@@ -64,7 +64,7 @@ Not written yet.
 
 ## Sources
 
-- Date: [instructions for StUpCr](https://discmaster.textfiles.com/view/6950/carousel.iso/mactosh/util/startups.sit/Instructions) on DiscMaster; not checked in this pass
+- Date: [instructions for StUpCr](https://discmaster.textfiles.com/view/6950/carousel.iso/mactosh/util/startups.sit/Instructions) on DiscMaster; not checked
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/StartupScreen), CC0
 - <https://68kmla.org/bb/threads/modifying-startup-screens.46375/>
 - <https://www.applefritter.com/node/11511>

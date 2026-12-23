@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["telepaint"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["specification", "reverse engineering"]
 ---
@@ -88,8 +88,6 @@ It comes with TPCONVRT.EXE, which turns the files into [PCX](../p/pcx.md).
 
 ## Technical specification
 
-Not written yet.
-
 What the ArchiveTeam wiki says:
 
 ### Disambiguation
@@ -97,6 +95,8 @@ What the ArchiveTeam wiki says:
 Not related to the video game Telepaint<http://telepaint.com/> by Acid Nerve.
 
 ## Open questions and notes
+
+None recorded yet.
 
 ## Sources
 

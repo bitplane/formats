@@ -39,9 +39,9 @@ None were found.
 | Program | What it does |
 |---|---|
 | Netpbm `leaftoppm`, `ppmtoleaf` | reads and writes |
-| Pillow plug-in (third party) | uses Netpbm |
 | XnView | named in its format list, depth unknown |
 | Konvertor | listed by the ArchiveTeam wiki |
+| [pillow-netpbm](https://pypi.org/project/pillow-netpbm/) (Pillow plugin) | reads, if Netpbm's converters are installed |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 

@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["CADDrawDrawing"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["specification", "samples", "reverse engineering"]
 ---
@@ -63,8 +63,8 @@ None found yet.
 ## Original software
 
 - TommySoftware CAD/DRAW 4 (4.25, 2000); Windows 32-bit; not stated
-- Where: TommySoftware CAD/DRAW 4 (t425l1e.zip) is the copy dexvert runs; TommySoftware CAD/DRAW 4 L2 v4.25 (English) on archive.org
-- Exports: WMF, by dexvert's script for the original program
+- TommySoftware CAD/DRAW 4 (t425l1e.zip) is the copy dexvert runs; TommySoftware CAD/DRAW 4 L2 v4.25 (English) on archive.org
+- Can export WMF, by dexvert's script for the original program
 
 ## Related formats
 

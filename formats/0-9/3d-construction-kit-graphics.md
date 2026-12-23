@@ -15,14 +15,14 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["threeDCK"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["specification", "reverse engineering"]
 ---
 
 # 3D Construction Kit graphics
 
-Files from 3D Construction Kit, a program made by Incentive Software and published by Domark in 1991 for building 3D worlds that can be explored, using Incentive's Freescape system. The `.run` file is a finished world that a separate runner program plays. The survey lists it for the picture the runner shows; the file itself holds a 3D scene, not a bitmap.
+Files from 3D Construction Kit, a program made by Incentive Software and published by Domark in 1991 for building 3D worlds that can be explored, using Incentive's Freescape system. The `.run` file is a finished world that a separate runner program plays. The file holds a 3D scene, not a bitmap; the runner turns it into a picture.
 
 ## How to recognise it
 
@@ -65,8 +65,8 @@ Signatures from TrID's definitions:
 ## Original software
 
 - 3D Construction Kit (1991); Amiga, DOS; full program
-- Where: 3D Construction Kit for Amiga and DOS on archive.org; the DOS viewer RUNVGA.EXE is in dexvert's repository
-- Exports: screenshots only, by dexvert's script for the original viewer
+- 3D Construction Kit for Amiga and DOS on archive.org; the DOS viewer RUNVGA.EXE is in dexvert's repository
+- Can export screenshots only, by dexvert's script for the original viewer
 
 ## Related formats
 

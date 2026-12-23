@@ -70,15 +70,13 @@ None found yet.
 ## Original software
 
 - PowerAlbum 1.03 and 2.00; Windows 16-bit; not stated
-- Where: no copy found by title on archive.org
+- No copy was found on archive.org
 
 ## Related formats
 
 - [Picture Catalog](../p/picture-catalog.md): another Spinnaker picture catalogue
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

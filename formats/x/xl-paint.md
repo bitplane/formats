@@ -11,7 +11,7 @@ first_released: "~1990"
 date_basis: "unsourced estimate"
 registry_ids:
   just_solve: "XL-Paint"
-  pronom: []
+  pronom: ["fmt/1658", "fmt/1659"]
   wikidata: []
   loc: []
   dexvert: ["xlPaint"]

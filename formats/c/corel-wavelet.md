@@ -15,7 +15,7 @@ registry_ids:
   wikidata: ["Q51917410"]
   loc: []
   dexvert: ["corelWavelet"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "versions", "specification", "reverse engineering"]
 ---

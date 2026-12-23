@@ -71,7 +71,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #923 (GST ART)
+- PNGCrushCS has a request for this format: [issue 923](https://github.com/Hawkynt/PNGCrushCS/issues/923)
 
 ## Sources
 

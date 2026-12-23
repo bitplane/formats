@@ -37,6 +37,7 @@ No signature. On an Apple disk it has file type `$F8` and extra type `$C323`. Th
 | `$C311`, `$C321` | patterns |
 | `$C312`, `$C322` | borders |
 | `$C316` | font |
+| `$C324`, `$C325`, `$C328`, `$C329` | "Full Panel" pictures and an "Editor" file; not described |
 
 From [CiderPress II's notes](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/PrintShop-notes.md).
 

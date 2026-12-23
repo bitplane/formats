@@ -65,8 +65,6 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
-
 What the ArchiveTeam wiki says:
 
 ### Format details
@@ -93,7 +91,7 @@ Multi-byte integers are little-endian. Offsets are in bytes, from the beginning 
 ## Open questions and notes
 
 - The purpose of bytes 7–8 is unknown.
-- The survey's date limit (1988) comes from the ArchiveTeam wiki.
+- The date limit (1988) comes from the ArchiveTeam wiki.
 
 ## Sources
 

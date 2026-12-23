@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["PlayStation 3"]
 developers: ["Sony"]
 first_released: "2006"
-date_basis: "sourced"
+date_basis: "sourced limit: the year the console came out"
 registry_ids:
   just_solve: ""
   pronom: []

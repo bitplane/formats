@@ -73,6 +73,7 @@ None recorded yet.
 
 ## Sources
 
+- Date: no source
 - <https://fileformats.archiveteam.org/wiki/NeoDesk_icon>
 - [abydos: supported formats](http://snisurset.net/code/abydos/supported.html)
 - [TrID's definitions](https://mark0.net/soft-trid-deflist.html)

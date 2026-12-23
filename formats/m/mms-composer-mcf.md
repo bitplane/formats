@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["mmsComposerFile"]
 opened_by: "nothing found"
 status: researched
-needs: ["date", "versions", "specification", "original software", "reverse engineering"]
+needs: ["date", "versions", "specification", "original software", "reverse engineering", "documentation"]
 ---
 
 # MMS Composer MCF

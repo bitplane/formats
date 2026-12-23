@@ -83,7 +83,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
 - [zxtools: `hobeta.py`](https://github.com/codeatcpp/zxtools/blob/master/zxtools/hobeta.py)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 499
-- [The Sinclair FAQ: emulator file formats](https://rk.nvg.ntnu.no/sinclair/faq/fileform.html), which lists it as an "image of a TR-DOS file"
+- Date: [The Sinclair FAQ: emulator file formats](https://rk.nvg.ntnu.no/sinclair/faq/fileform.html), which lists it as an "image of a TR-DOS file"

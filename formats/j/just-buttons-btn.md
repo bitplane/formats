@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["justButtonsButton"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["specification", "reverse engineering"]
 ---
@@ -72,7 +72,7 @@ Not written yet.
 ## Open questions and notes
 
 - No reader draws the finished button.
-- Nothing before 2003 was found to date the program; the survey's guess was 1998.
+- Nothing before 2003 was found to date the program.
 
 ## Sources
 

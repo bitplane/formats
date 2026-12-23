@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "open tool"
 status: researched
 needs: ["samples"]
 ---
@@ -69,7 +69,7 @@ The picture is first filtered so that each sample becomes a difference from a gu
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #571 (PCIF)
+- PNGCrushCS has a request for this format: [issue 571](https://github.com/Hawkynt/PNGCrushCS/issues/571)
 
 ## Sources
 

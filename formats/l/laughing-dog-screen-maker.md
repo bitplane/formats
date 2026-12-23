@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["laughingDog"]
 opened_by: "nothing found"
 status: researched
-needs: ["specification", "reverse engineering"]
+needs: ["specification", "reverse engineering", "documentation"]
 ---
 
 # Laughing Dog Screen Maker
@@ -62,7 +62,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #1026 (Self-displaying DOS text screens (ACiDDraw COM, Laughing Dog .DOG/COM, P-Screen, OPTIKS, P)
+- PNGCrushCS has a request for this format: [issue 1026](https://github.com/Hawkynt/PNGCrushCS/issues/1026)
 
 ## Sources
 

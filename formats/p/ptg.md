@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["ambientDesignArtRageProject"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["specification"]
 ---
@@ -72,7 +72,7 @@ Not all of these have been checked against the table above.
 ## Original software
 
 - ArtRage 1.1 (2005); Windows 32-bit; full program, freeware
-- Where: ArtRage 1.1 (2005) and ArtRage 2 for Macintosh on archive.org
+- ArtRage 1.1 (2005) and ArtRage 2 for Macintosh on archive.org
 
 ## Related formats
 
@@ -86,7 +86,7 @@ After the opening text comes the name of the program, then a series of numbered 
 
 - from ArtRage 2.5 (July 2007) files hold a full-size PNG of the picture
 - its developer posted code for finding it
-- Other work: PNGCrushCS open issue #1049 (ArtRage painting (PTG))
+- PNGCrushCS has a request for this format: [issue 1049](https://github.com/Hawkynt/PNGCrushCS/issues/1049)
 
 ## Sources
 

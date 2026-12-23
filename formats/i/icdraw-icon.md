@@ -11,7 +11,7 @@ first_released: "1994"
 date_basis: "sourced"
 registry_ids:
   just_solve: "ICDRAW icon"
-  pronom: []
+  pronom: ["fmt/1792", "fmt/1793"]
   wikidata: []
   loc: []
   dexvert: ["icdrawIcon"]

@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "open tool"
 status: researched
 needs: ["date", "specification"]
 ---
@@ -59,7 +59,7 @@ None from the maker. [libstaroffice](https://github.com/fosnola/libstaroffice) i
 ## Original software
 
 - StarOffice 5.1 (1999); Windows; full program
-- Where: StarOffice 5.1 (1999) and the StarOffice 8 trial on archive.org
+- StarOffice 5.1 (1999) and the StarOffice 8 trial on archive.org
 
 ## Related formats
 

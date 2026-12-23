@@ -70,7 +70,7 @@ Not all of these have been checked against the table above.
 ## Original software
 
 - Print Artist 4.0 (1996); Windows; full program
-- Where: Print Artist Version 4.0 (PC) | Disc Dump and Scans on archive.org
+- Print Artist Version 4.0 (PC) | Disc Dump and Scans on archive.org
 
 ## Related formats
 
@@ -137,7 +137,7 @@ There were also educational offshoots, ca. 1998, named Print Artist Junior and P
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #949 (Print Artist / Instant Artist graphic (GFX))
+- PNGCrushCS has a request for this format: [issue 949](https://github.com/Hawkynt/PNGCrushCS/issues/949)
 
 ## Sources
 

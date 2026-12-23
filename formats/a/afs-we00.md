@@ -62,7 +62,7 @@ From Game Extractor's source. Numbers are little-endian. A 12-byte start gives t
 
 ## Open questions and notes
 
-- The survey guessed the year 2000. The games that use it, by Game Extractor, are from the 2008 and 2009 seasons.
+- The date is a guess. The games that use it, by Game Extractor, are from the 2008 and 2009 seasons.
 
 ## Sources
 

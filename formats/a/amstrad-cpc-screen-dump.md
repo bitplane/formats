@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Amstrad CPC"]
 developers: ["Amstrad"]
 first_released: "1984"
-date_basis: "sourced"
+date_basis: "sourced limit: the year the computer came out"
 registry_ids:
   just_solve: ""
   pronom: []

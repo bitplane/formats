@@ -58,7 +58,7 @@ None found yet.
 ## Original software
 
 - PEP 1.3 and 1.7; DOS; shareware
-- Where: no copy found by title on archive.org
+- No copy was found on archive.org
 
 ## Related formats
 

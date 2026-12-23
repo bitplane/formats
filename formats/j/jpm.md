@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: ["fdd000144"]
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["reverse engineering"]
 ---

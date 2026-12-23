@@ -51,6 +51,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Page and area file specifications](http://www.chiark.greenend.org.uk/~jacobn/cpm/mdaspec.html), Creative Technology, 1992, with added notes; also as [a scan of the original](http://www.chiark.greenend.org.uk/~jacobn/cpm/mdaspec.pdf)
+- [CPCWiki: MicroDesign](http://www.cpcwiki.eu/index.php/MicroDesign) and [MicroDesign Plus](http://www.cpcwiki.eu/index.php/MicroDesign_Plus) (not checked: the site refuses automated readers)
 
 ## Samples
 

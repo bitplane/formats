@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["maxonCADDrawing"]
 opened_by: "nothing found"
 status: researched
-needs: ["date", "versions", "specification", "original software", "reverse engineering"]
+needs: ["date", "versions", "specification", "original software", "reverse engineering", "documentation"]
 ---
 
 # MaxonCAD (Amiga)

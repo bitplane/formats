@@ -53,8 +53,8 @@ None recorded yet.
 ## Original software
 
 - Spectrum 512; Atari ST
-- Where: Spectrum 512 manual on archive.org; no program copy found
-- Remark: only the manual was found
+- Spectrum 512 manual on archive.org; no program copy found
+- Only the manual was found
 
 ## Related formats
 
@@ -66,7 +66,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #866 (Spectrum 512 Anispec (Atari ST animation))
+- PNGCrushCS has a request for this format: [issue 866](https://github.com/Hawkynt/PNGCrushCS/issues/866)
 - The Atari Forum wiki's page on smooshed files names Anispec as a program that reads them. It does not describe the animation files.
 
 ## Sources

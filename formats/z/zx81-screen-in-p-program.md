@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["ZX81"]
 developers: ["Sinclair Research"]
 first_released: "1981"
-date_basis: "sourced"
+date_basis: "sourced limit: the year the computer came out"
 registry_ids:
   just_solve: ""
   pronom: []

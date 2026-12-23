@@ -63,7 +63,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Original software
 
 - Second Nature screen saver discs (1999); Windows; viewer; the format owner's own
-- Where: several Second Nature discs on archive.org, for example Sky Raiders (1999)
+- Several Second Nature discs on archive.org, for example Sky Raiders (1999)
 
 ## Related formats
 
@@ -76,7 +76,7 @@ A `.cat` file has a title, a catalogue number, a palette and a list of the slide
 ## Open questions and notes
 
 - the discs would also be a large source of samples
-- Other work: PNGCrushCS open issue #1075 (Second Nature screensaver graphic (SNX))
+- PNGCrushCS has a request for this format: [issue 1075](https://github.com/Hawkynt/PNGCrushCS/issues/1075)
 
 ## Sources
 

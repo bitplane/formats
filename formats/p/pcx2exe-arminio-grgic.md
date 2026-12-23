@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["pcx2exeArminioGrgic"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["specification", "reverse engineering"]
 ---
@@ -77,8 +77,6 @@ Not all of these have been checked against the table above.
 - [PCX](../p/pcx.md): what it converts from
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

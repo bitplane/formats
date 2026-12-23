@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["versions", "specification", "samples", "reverse engineering"]
+needs: ["versions", "specification", "samples", "reverse engineering", "documentation"]
 ---
 
 # MAG (GIF archiver)

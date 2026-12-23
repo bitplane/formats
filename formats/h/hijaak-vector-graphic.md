@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["hiJaakVectorGraphic"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "specification", "reverse engineering"]
 ---
@@ -66,7 +66,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #933 (Legacy DOS/Windows/Amiga vector editors (KwikDraw, WinDraw, PWDraw, Professional Draw, Pro)
+- PNGCrushCS has a request for this format: [issue 933](https://github.com/Hawkynt/PNGCrushCS/issues/933)
 
 ## Sources
 

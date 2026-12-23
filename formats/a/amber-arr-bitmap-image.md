@@ -22,7 +22,7 @@ needs: ["date", "versions", "specification", "samples", "original software", "re
 
 # Amber ARR Bitmap Image
 
-A picture format that is said to use the extension `.arr` and to have something to do with a microscope. The ArchiveTeam wiki found nothing more about it, and neither did this survey.
+A picture format that is said to use the extension `.arr` and to have something to do with a microscope. The ArchiveTeam wiki found nothing more about it; no other source was found.
 
 ## How to recognise it
 

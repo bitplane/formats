@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "reverse engineering"]
+needs: ["date", "samples", "reverse engineering", "specification"]
 ---
 
 # VGAPaint 386 COM Program

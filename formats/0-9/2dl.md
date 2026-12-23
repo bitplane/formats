@@ -15,7 +15,7 @@ registry_ids:
   wikidata: ["Q506636"]
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
@@ -65,7 +65,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- Graphisoft's help site refuses automated readers, so its file type list has not been re-read in this pass.
+- Graphisoft's help site refuses automated readers, so its file type list has not been re-read.
 - The date is a guess. Archicad's first version came out in 1984, as Radar CH; which version introduced `.2dl` was not found.
 
 ## Sources

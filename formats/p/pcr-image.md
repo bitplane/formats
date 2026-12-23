@@ -67,7 +67,7 @@ None found yet.
 ## Original software
 
 - PCRGB and OPTIKS 2.06; DOS; shareware
-- Where: OPTIKS 2.06, optik206.zip at textfiles.com
+- OPTIKS 2.06, optik206.zip at textfiles.com
 
 ## Related formats
 
@@ -81,7 +81,7 @@ Not written yet.
 ## Open questions and notes
 
 - signature 'KPG' ?? ?? 0x10
-- An earlier version of this page put it under text or character art; the wiki describes a raster format.
+
 - No description of the compression was found. OPTIKS came with documentation (GR_EXT.DOC in version 2.20), which was not opened.
 
 ## Sources

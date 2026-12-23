@@ -65,7 +65,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #540 (BEF (Unified Color HDR))
+- PNGCrushCS has a request for this format: [issue 540](https://github.com/Hawkynt/PNGCrushCS/issues/540)
 
 ## Sources
 

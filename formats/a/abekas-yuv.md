@@ -77,7 +77,7 @@ From netpbm's ppmtoyuv page and the Abekas manual. Rows run from the top down an
 ## Open questions and notes
 
 - The manual gives `0x5A000` (368,640) bytes per field for 525 lines, which counts blanking lines, not only the 243 visible ones.
-- The survey's date of about 1983 had no source; the earliest found is the 1987 manual, which netpbm's program also credits.
+- The earliest source found is the 1987 manual, which netpbm's program also credits.
 
 ## Sources
 

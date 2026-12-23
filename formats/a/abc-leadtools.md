@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
@@ -54,7 +54,7 @@ None recorded yet.
 ## Original software
 
 - LEADTOOLS SDK; Windows; sold; the format owner's own
-- Where: LEADTOOLS demos of 1993 and 1994 on archive.org; whether they include ABC was not checked
+- LEADTOOLS demos of 1993 and 1994 on archive.org; whether they include ABC was not checked
 
 ## Related formats
 
@@ -66,7 +66,7 @@ No specification has been published. LEAD's help says the compression works on 1
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #562 (LEADTOOLS ABC (Advanced Bitonal Compression))
+- PNGCrushCS has a request for this format: [issue 562](https://github.com/Hawkynt/PNGCrushCS/issues/562)
 
 ## Sources
 

@@ -88,6 +88,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [How JPEG XL Compares to Other Image Codecs](https://cloudinary.com/blog/how_jpeg_xl_compares_to_other_image_codecs) (2020-05-26)
 - [Codestream vs Container discussion](https://github.com/exiftool/exiftool/issues/77)
 - [libjxl](https://github.com/libjxl/libjxl), the reference software
+- [Reddit: GIMP 3 to support JPEG XL](https://www.reddit.com/r/jpegxl/comments/qcd0ao/gimp_3_to_support_jpeg_xl/) (not checked: the site refuses automated readers)
 
 ## Samples
 

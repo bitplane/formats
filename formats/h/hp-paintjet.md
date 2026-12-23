@@ -45,7 +45,7 @@ No signature was found.
 |---|---|
 | Netpbm `pjtoppm` | decodes the picture: a small part of the printer's commands, enough for most pictures |
 | Netpbm `ppmtopj`, `ppmtopjxl` | only write |
-| Pillow plug-in (third party) | uses Netpbm |
+| [pillow-netpbm](https://pypi.org/project/pillow-netpbm/) (Pillow plugin) | reads, if Netpbm's converters are installed |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 

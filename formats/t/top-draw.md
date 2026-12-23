@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["topDrawDrawing"]
 opened_by: "nothing found"
 status: researched
-needs: ["specification", "reverse engineering"]
+needs: ["specification", "reverse engineering", "documentation"]
 ---
 
 # Top Draw
@@ -91,6 +91,8 @@ None known.
 Not written yet.
 
 ## Open questions and notes
+
+None recorded yet.
 
 ## Sources
 

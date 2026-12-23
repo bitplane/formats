@@ -54,7 +54,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-- <http://openslide.cs.cmu.edu/download/openslide-testdata/Aperio/>
+- <http://openslide.cs.cmu.edu/download/openslide-testdata/Aperio/> (the site did not answer in December 2026)
 
 ## Original software
 

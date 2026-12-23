@@ -60,7 +60,7 @@ None recorded yet.
 ## Original software
 
 - Photoshop and Adobe Bridge; Windows, macOS
-- Remark: not searched for
+- The program has not been searched for
 
 ## Related formats
 
@@ -72,7 +72,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #1078 (Thumbnail cache databases (Thumbs.db, thumbcache_*.db, iThmb, ThumbsPlus, ZoomBrowser, Pho)
+- PNGCrushCS has a request for this format: [issue 1078](https://github.com/Hawkynt/PNGCrushCS/issues/1078)
 
 ## Sources
 

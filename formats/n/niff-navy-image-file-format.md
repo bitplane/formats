@@ -64,4 +64,5 @@ According to the wiki, the layout is like TIFF with a different file header and 
 
 ## Sources
 
+- Date: no source
 - <https://fileformats.archiveteam.org/wiki/NIFF_%28Navy_Image_File_Format%29>

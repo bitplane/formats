@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Windows"]
 developers: ["Raven Software"]
 first_released: "1998"
-date_basis: "sourced"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []

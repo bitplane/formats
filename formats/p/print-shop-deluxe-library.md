@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["printShopDeluxeGraphicsLibrary"]
 opened_by: "nothing found"
 status: researched
-needs: ["date", "specification", "samples", "reverse engineering"]
+needs: ["date", "specification", "samples", "reverse engineering", "documentation"]
 ---
 
 # Print Shop Deluxe library
@@ -56,9 +56,9 @@ None recorded yet.
 ## Original software
 
 - The Print Shop Deluxe 1.2 (1993); DOS; full program; the format owner's own
-- Where: The Print Shop Deluxe 1.2 for DOS on archive.org
-- Exports: "Export Print Shop Deluxe Format" (1993), a DOS utility to export graphics; what it writes is not stated
-- Remark: whether it writes libraries was not checked
+- The Print Shop Deluxe 1.2 for DOS on archive.org
+- "Export Print Shop Deluxe Format" (1993), a DOS utility to export graphics; what it writes is not stated
+- Whether it writes libraries was not checked
 
 ## Related formats
 

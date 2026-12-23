@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["DOS"]
 developers: ["Impulse"]
 first_released: "1990"
-date_basis: "sourced"
+date_basis: "sourced limit: the year of the first version of the program"
 registry_ids:
   just_solve: ""
   pronom: []

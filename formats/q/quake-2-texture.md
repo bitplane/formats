@@ -8,7 +8,7 @@ mime_types: []
 platforms: []
 developers: ["id Software"]
 first_released: "1997"
-date_basis: "sourced"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: "Quake 2 Texture"
   pronom: []

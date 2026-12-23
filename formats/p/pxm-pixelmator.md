@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["specification", "samples", "original software", "reverse engineering"]
+needs: ["specification", "samples", "original software", "reverse engineering", "documentation"]
 ---
 
 # PXM (Pixelmator)
@@ -47,11 +47,11 @@ None recorded yet.
 ## Original software
 
 - Pixelmator; macOS
-- Remark: the archive.org item recorded before is the iPhone app
+- An archive.org item with this name is the iPhone app
 
 ## Related formats
 
-None known. Pixelmator Pro's `.pxd` is a different format, a ZIP file.
+Pixelmator Pro's `.pxd` is a different format, a ZIP file.
 
 ## Technical specification
 
@@ -60,7 +60,7 @@ Not known. Files that begin `PXMT_DOC` contain the names `HEADER` and `METADATA`
 ## Open questions and notes
 
 - pxdlib reads the later .pxd, not .pxm
-- Other work: PNGCrushCS open issue #1070 (Pixelmator (PXM) and Pixelmator Pro (PXD))
+- PNGCrushCS has a request for this format: [issue 1070](https://github.com/Hawkynt/PNGCrushCS/issues/1070)
 
 ## Sources
 

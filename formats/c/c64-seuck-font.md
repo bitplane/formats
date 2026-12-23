@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Commodore 64"]
 developers: ["Sensible Software"]
 first_released: "1987"
-date_basis: "sourced"
+date_basis: "sourced limit: the year of the first version of the program"
 registry_ids:
   just_solve: ""
   pronom: []

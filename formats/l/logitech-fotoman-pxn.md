@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["versions", "specification", "samples"]
+needs: ["versions", "specification", "samples", "documentation"]
 ---
 
 # Logitech Fotoman PXN

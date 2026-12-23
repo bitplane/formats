@@ -47,8 +47,8 @@ None found yet.
 ## Original software
 
 - Calamus 1.09n (1990); Atari ST; full program
-- Where: DMC Calamus 1.09n is on archive.org
-- Remark: whether this version writes .CVD was not checked
+- DMC Calamus 1.09n is on archive.org
+- Whether this version writes .CVD was not checked
 
 ## Related formats
 

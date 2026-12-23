@@ -11,11 +11,11 @@ first_released: "~1990"
 date_basis: "unsourced estimate"
 registry_ids:
   just_solve: ""
-  pronom: []
+  pronom: ["x-fmt/102"]
   wikidata: []
   loc: []
   dexvert: ["threeDStudio2DShape"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---

@@ -8,7 +8,7 @@ mime_types: []
 platforms: []
 developers: ["Microsoft"]
 first_released: "2006"
-date_basis: "sourced"
+date_basis: "sourced limit: the year of the first version of the program"
 registry_ids:
   just_solve: "Microsoft XNA Compiled Format"
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["xnbTexture2D"]
 opened_by: "open tool"
 status: researched
-needs: ["versions"]
+needs: ["versions", "specification"]
 ---
 
 # Microsoft XNA Compiled Format

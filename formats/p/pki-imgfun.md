@@ -59,7 +59,7 @@ None recorded yet.
 ## Original software
 
 - ImgFun, IFSE101.ZIP; DOS; shareware
-- Where: IFSE101.ZIP (DOS) at textfiles.com
+- IFSE101.ZIP (DOS) at textfiles.com
 
 ## Related formats
 
@@ -71,7 +71,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #858 (PKI (ImgFun))
+- PNGCrushCS has a request for this format: [issue 858](https://github.com/Hawkynt/PNGCrushCS/issues/858)
 
 ## Sources
 

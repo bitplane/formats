@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["abcSnapGraphixGraph"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
@@ -51,7 +51,7 @@ None recorded yet.
 ## Original software
 
 - ABC SnapGraphics 2.0 (1994); Windows 16-bit; full program
-- Where: ABC SnapGraphics 2.0 is on archive.org
+- ABC SnapGraphics 2.0 is on archive.org
 
 ## Related formats
 

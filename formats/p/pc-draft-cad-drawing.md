@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["pcDraftCAD"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
@@ -52,8 +52,8 @@ dexvert can identify the files but not open them.
 ## Original software
 
 - PC-Draft-CAD 3.06g (1993); DOS; shareware
-- Where: PC-Draft-CAD 3.06g on archive.org
-- Exports: GEM Draw and WordPerfect WPG, through GEM--DRV.EXE and WPG--DRV.EXE
+- PC-Draft-CAD 3.06g on archive.org
+- Can export GEM Draw and WordPerfect WPG, through GEM--DRV.EXE and WPG--DRV.EXE
 
 ## Related formats
 

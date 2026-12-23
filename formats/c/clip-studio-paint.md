@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["versions", "specification"]
+needs: ["versions", "specification", "samples"]
 ---
 
 # Clip Studio Paint (CLIP)

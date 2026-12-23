@@ -66,8 +66,6 @@ See [DataShow GRA](../d/datashow-gra.md) for the list of DataShow versions.
 
 ## Technical specification
 
-Not written yet.
-
 From abydos:
 
 | Offset | Size | Contents |

@@ -11,7 +11,7 @@ first_released: "<=2006"
 date_basis: "sourced limit: first beta of TundraDraw, February 2006"
 registry_ids:
   just_solve: "TUNDRA"
-  pronom: []
+  pronom: ["fmt/1603"]
   wikidata: []
   loc: []
   dexvert: ["tundra"]

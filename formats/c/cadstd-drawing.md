@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["cadStdDrawing"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
@@ -49,8 +49,9 @@ None found yet.
 ## Original software
 
 - CadStd Lite 3.1a (2000); Windows 32-bit; limited free edition
-- Where: CadStd Lite, several versions, is on archive.org
-- Exports: DXF
+- CadStd Lite, several versions, is on archive.org
+- Can export DXF
+- [CadStd Lite at Softpedia](https://www.softpedia.com/get/Multimedia/Graphic/Graphic-Editors/CadStd-Lite.shtml) (not checked: the site refuses automated readers)
 
 ## Related formats
 

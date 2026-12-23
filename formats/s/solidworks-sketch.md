@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["solidWorksSketch"]
 opened_by: "nothing found"
 status: researched
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+needs: ["date", "versions", "specification", "samples", "reverse engineering", "documentation"]
 ---
 
 # SolidWorks sketch

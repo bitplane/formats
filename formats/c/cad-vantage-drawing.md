@@ -47,7 +47,7 @@ None found yet.
 ## Original software
 
 - CAD Vantage 1.00 (1992); Windows 16-bit; shareware
-- Where: CAD Vantage 1.00, shareware, is on archive.org
+- CAD Vantage 1.00, shareware, is on archive.org
 
 ## Related formats
 

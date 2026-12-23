@@ -8,7 +8,7 @@ mime_types: []
 platforms: []
 developers: ["Nikon"]
 first_released: "1999"
-date_basis: "sourced; the year of the Nikon D1, an early camera whose raw files LibRaw reads"
+date_basis: "sourced limit: the year of the camera"
 registry_ids:
   just_solve: ""
   pronom: []

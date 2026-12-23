@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Atari Falcon"]
 developers: []
 first_released: "~1992"
-date_basis: "sourced"
+date_basis: "sourced limit: the year the computer came out"
 registry_ids:
   just_solve: "Print-Technik"
   pronom: []

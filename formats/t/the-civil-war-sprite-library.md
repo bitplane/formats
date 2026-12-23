@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["theCivilWarSpriteLibrary"]
 opened_by: "nothing found"
 status: researched
-needs: ["date", "specification", "samples", "original software", "reverse engineering"]
+needs: ["date", "specification", "samples", "original software", "reverse engineering", "documentation"]
 ---
 
 # The Civil War sprite library
@@ -57,6 +57,8 @@ None known.
 Not written yet.
 
 ## Open questions and notes
+
+None recorded yet.
 
 ## Sources
 

@@ -8,14 +8,14 @@ mime_types: []
 platforms: ["PlayStation 4"]
 developers: ["Sony"]
 first_released: "2013"
-date_basis: "sourced"
+date_basis: "sourced limit: the year the console came out"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "PNGCrushCS only"
+opened_by: "open tool"
 status: researched
 needs: ["samples"]
 ---

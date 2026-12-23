@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Nintendo GameCube, Nintendo Wii"]
 developers: ["Sega"]
 first_released: "2001"
-date_basis: "sourced"
+date_basis: "sourced limit: the year the console came out"
 registry_ids:
   just_solve: ""
   pronom: []

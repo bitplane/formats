@@ -61,6 +61,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Maki-chan Graphics](https://mooncore.eu/bunny/txt/makichan.htm): a full description in English of both formats, with copies of the Japanese originals ("MAKI bible", "MAG bible")
 - [MAG format on Japanese Wikipedia](https://ja.wikipedia.org/wiki/MAG%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%83%E3%83%88)
 - [Forum discussion](http://newsgroup.xnview.com/viewtopic.php?f=35&t=23963)
+- [MAKI file layout](http://www.jisyo.com/viewer/faq/maki_tech.htm) and [MAG file layout](http://www.jisyo.com/viewer/faq/mag_tech.htm) (not checked: the site refuses automated readers)
 
 ## Samples
 

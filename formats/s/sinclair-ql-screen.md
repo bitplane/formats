@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Sinclair QL"]
 developers: ["Sinclair Research"]
 first_released: "1984"
-date_basis: "sourced"
+date_basis: "sourced limit: the year the computer came out"
 registry_ids:
   just_solve: "Sinclair QL screen"
   pronom: []

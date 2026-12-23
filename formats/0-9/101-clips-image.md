@@ -62,7 +62,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- The survey noted that the header is that of an OLE presentation stream, with a Windows metafile from byte 40 on in the samples. No public source for this was found.
+- The header is said to be that of an OLE presentation stream, with a Windows metafile from byte 40 on in the samples. No public source for this was found.
 - TrID's definitions have no entry for it, and the maker's site (101clips.com) did not answer.
 
 ## Sources

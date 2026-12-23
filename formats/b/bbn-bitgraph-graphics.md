@@ -54,7 +54,7 @@ None recorded yet.
 ## Original software
 
 - netpbm pbmtobbnbg; any, open source; full program
-- Remark: third party's writer; no viewer known
+- The program listed here is a writer by a third party; no viewer is known
 
 ## Related formats
 

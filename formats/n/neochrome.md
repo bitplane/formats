@@ -47,6 +47,7 @@ Names other tools give it: `deark: neochrome`, `Neochrome :neo:`.
 | [abydos](http://snisurset.net/code/abydos/) | decodes the picture |
 | [pillow-degas](https://pypi.org/project/pillow-degas/) (Pillow plugin) | reads |
 | XnView | in its format list |
+| [pillow-netpbm](https://pypi.org/project/pillow-netpbm/) (Pillow plugin) | reads, if Netpbm's converters are installed |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 

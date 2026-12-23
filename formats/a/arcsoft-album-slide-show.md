@@ -53,15 +53,13 @@ None found yet.
 
 ## Original software
 
-- Where: many ArcSoft discs are on archive.org; which program writes this file was not checked
+- Many ArcSoft discs are on archive.org; which program writes this file was not checked
 
 ## Related formats
 
 None recorded yet.
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

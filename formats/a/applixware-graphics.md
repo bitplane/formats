@@ -57,7 +57,7 @@ None recorded yet.
 ## Original software
 
 - ApplixWare 4.3.7 (1997); Linux; full program
-- Where: ApplixWare For Red Hat Linux 4.3.7 on archive.org
+- ApplixWare For Red Hat Linux 4.3.7 on archive.org
 
 ## Related formats
 

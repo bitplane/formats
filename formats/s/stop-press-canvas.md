@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["date", "original software"]
+needs: ["date", "original software", "samples"]
 ---
 
 # Stop Press Canvas
@@ -47,16 +47,14 @@ None recorded yet.
 ## Original software
 
 - MakeSPC; not stated; source code
-- Where: no copy found by title on archive.org
-- Remark: third party's writer
+- No copy was found on archive.org
+- The program listed here is a writer by a third party
 
 ## Related formats
 
 None known.
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

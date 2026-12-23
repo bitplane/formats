@@ -8,7 +8,7 @@ mime_types: []
 platforms: []
 developers: ["Apple", "Kodak"]
 first_released: "1994"
-date_basis: "sourced"
+date_basis: "sourced limit: the year of the camera"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -61,7 +61,7 @@ None recorded yet.
 
 ## Related formats
 
-None found yet. Wikipedia says the QuickTake 100 has the same sensor as the Kodak DC40.
+Wikipedia says the QuickTake 100 has the same sensor as the Kodak DC40.
 
 ## Technical specification
 

@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
@@ -53,7 +53,7 @@ None recorded yet.
 ## Original software
 
 - BVRP PhoneTools 1.05 (1997); Windows; full program
-- Where: BVRP Software PhoneTools 1.05-02 on archive.org
+- BVRP Software PhoneTools 1.05-02 on archive.org
 
 ## Related formats
 

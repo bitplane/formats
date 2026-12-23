@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["gifpress"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["specification", "reverse engineering"]
 ---
@@ -72,7 +72,7 @@ There's clear evidence that Gifpress uses the Cx data compression toolkit (v2.01
 ## Open questions and notes
 
 - packed GIF with the original unpacker at hand
-- Other work: PNGCrushCS open issue #551 (Gifpress compressed GIF (.gps))
+- PNGCrushCS has a request for this format: [issue 551](https://github.com/Hawkynt/PNGCrushCS/issues/551)
 
 ## Sources
 

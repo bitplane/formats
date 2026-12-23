@@ -11,7 +11,7 @@ first_released: "1996"
 date_basis: "sourced"
 registry_ids:
   just_solve: "XBIN"
-  pronom: []
+  pronom: ["fmt/1612"]
   wikidata: []
   loc: []
   dexvert: ["xb"]

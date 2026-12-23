@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Nintendo Entertainment System"]
 developers: ["Nintendo"]
 first_released: "1983"
-date_basis: "sourced"
+date_basis: "sourced limit: the year the console came out"
 registry_ids:
   just_solve: ""
   pronom: []

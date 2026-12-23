@@ -11,7 +11,7 @@ first_released: "2003"
 date_basis: "sourced"
 registry_ids:
   just_solve: "Corel Designer"
-  pronom: []
+  pronom: ["x-fmt/151"]
   wikidata: []
   loc: []
   dexvert: []

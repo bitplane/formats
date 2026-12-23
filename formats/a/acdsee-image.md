@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
@@ -57,16 +57,13 @@ None recorded yet.
 ## Original software
 
 - ACDSee; Windows
-- Where: ACDSee is on archive.org in many versions; which one writes this file was not checked
-- Remark: many versions exist; which one writes this file is not known
+- ACDSee is on archive.org in many versions; which one writes this file was not checked
 
 ## Related formats
 
 - [TIFF](../t/tiff.md): the format it is said to be built on
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -76,7 +73,7 @@ APD & ACDC image formats are in fact [TIFF](../t/tiff.md) images extended with a
 
 ## Open questions and notes
 
-- The survey's limit of 1994 was the release of the ACDSee viewer, not of these formats, and has been taken out.
+- The ACDSee viewer came out in 1994, but that says nothing about these formats.
 - ACDSee's support article on `.apd`, cited by the wiki, is gone.
 
 ## Sources

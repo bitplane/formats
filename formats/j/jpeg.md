@@ -11,7 +11,7 @@ first_released: "1992"
 date_basis: "sourced; T.81 was approved on 18 September 1992"
 registry_ids:
   just_solve: "JPEG"
-  pronom: ["fmt/41"]
+  pronom: ["fmt/41", "fmt/645", "fmt/1507", "x-fmt/390", "x-fmt/391", "x-fmt/398"]
   wikidata: ["Q27996264"]
   loc: ["fdd000017"]
   dexvert: ["jpg"]

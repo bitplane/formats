@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["cmp"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "versions", "specification", "reverse engineering"]
 ---
@@ -75,8 +75,6 @@ This comes from an independent secondary source. No files have been opened to te
 - [ABC](../a/abc-leadtools.md): another format by LEAD
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

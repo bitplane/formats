@@ -8,14 +8,14 @@ mime_types: []
 platforms: ["DOS", "OS/2", "Windows"]
 developers: ["Lotus Development", "Graphic Communications"]
 first_released: "~1986"
-date_basis: "sourced"
+date_basis: "sourced limit: the year of the first version of the program"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["versions", "specification", "samples", "reverse engineering"]
 ---
@@ -55,10 +55,9 @@ None found.
 
 ## Original software
 
-- Freelance Graphics 1.0 for Windows (1991); Windows 16-bit; not stated
-- Where: Freelance Graphics 1.0 (1991) and 2.0 for Windows on archive.org
-- Exports: Freelance itself saves PowerPoint
-- Remark: whether it writes the DOS version's drawings was not checked
+- Freelance Graphics 1.0 (1991) and 2.0 for Windows on archive.org
+- Freelance itself can save PowerPoint files
+- Whether it writes the DOS version's drawings was not checked
 
 ## Related formats
 

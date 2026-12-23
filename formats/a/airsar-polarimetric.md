@@ -70,7 +70,7 @@ The polarimetric data takes 10 bytes per pixel. They hold a packed form of the S
 
 ## Open questions and notes
 
-- The first version of the format document is from 1996. The survey's date of about 1990 has no source.
+- The first version of the format document is from 1996. The date of about 1990 has no source.
 
 ## Sources
 

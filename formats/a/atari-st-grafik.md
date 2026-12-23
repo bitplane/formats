@@ -62,7 +62,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- PNGCrushCS has a reader that accepts only files of exactly 32,034 bytes, without a source for that layout. The survey found samples of other sizes, which suggests that the pictures are packed.
+- PNGCrushCS has a reader that accepts only files of exactly 32,034 bytes, without a source for that layout. There are samples of other sizes, which suggests that the pictures are packed.
 
 ## Sources
 

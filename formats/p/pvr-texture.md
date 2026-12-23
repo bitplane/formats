@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Sega Dreamcast"]
 developers: ["Sega"]
 first_released: "1998"
-date_basis: "sourced"
+date_basis: "sourced limit: the year the console came out"
 registry_ids:
   just_solve: "PVR Texture"
   pronom: []

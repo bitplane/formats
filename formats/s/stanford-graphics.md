@@ -72,15 +72,13 @@ None recorded yet.
 ## Original software
 
 - Stanford Graphics 3.0 and 2.1c; Windows 16-bit; full program
-- Where: WinWorld has 3.0 and a German 2.1c; see the software list above
+- WinWorld has 3.0 and a German 2.1c; see the software list above
 
 ## Related formats
 
 - [Harvard Graphics](../h/harvard-graphics.md): a competing program
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -95,7 +93,7 @@ Stanford Graphics file formats include:
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #962 (Stanford Graphics)
+- PNGCrushCS has a request for this format: [issue 962](https://github.com/Hawkynt/PNGCrushCS/issues/962)
 
 ## Sources
 

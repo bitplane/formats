@@ -8,7 +8,7 @@ mime_types: []
 platforms: []
 developers: ["Joachim Frank", "Wadsworth Center"]
 first_released: "~1978"
-date_basis: "sourced"
+date_basis: "sourced limit: the year of the first version of the program"
 registry_ids:
   just_solve: ""
   pronom: []

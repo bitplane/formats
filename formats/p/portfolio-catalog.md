@@ -81,15 +81,13 @@ Not all of these have been checked against the table above.
 ## Original software
 
 - Extensis Portfolio 4.1 (1999); not stated; not stated
-- Where: Extensis Portfolio 4.1 (1999), 5.0 and 6.0 on archive.org
+- Extensis Portfolio 4.1 (1999), 5.0 and 6.0 on archive.org
 
 ## Related formats
 
 None known.
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

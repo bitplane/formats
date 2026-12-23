@@ -62,7 +62,7 @@ Black and white, with 60, 120 or 240 dots per inch in each direction (Netpbm).
 
 ## Open questions and notes
 
-The source of the Netpbm tool should show the layout. It was not read in this pass.
+The source of the Netpbm tool should show the layout. It was not read.
 
 ## Sources
 

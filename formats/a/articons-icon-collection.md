@@ -47,8 +47,8 @@ None recorded yet.
 ## Original software
 
 - ArtIcons; Windows 32-bit; not stated
-- Where: Aha-Soft's Icon Extractor and ArtIcons are offered by the maker
-- Exports: .ico, .png and .bmp from the maker's Icon Extractor
+- Aha-Soft's Icon Extractor and ArtIcons are offered by the maker
+- Can export .ico, .png and .bmp from the maker's Icon Extractor
 
 ## Related formats
 

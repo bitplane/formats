@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "PNGCrushCS only"
 status: researched
-needs: ["date", "versions", "specification", "samples"]
+needs: ["date", "versions", "specification", "samples", "documentation"]
 ---
 
 # Maggi Hairstyles & Cosmetics

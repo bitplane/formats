@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["versions", "specification", "samples", "original software", "reverse engineering"]
 ---
@@ -64,7 +64,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #827 (ImageWise picture (.iw))
+- PNGCrushCS has a request for this format: [issue 827](https://github.com/Hawkynt/PNGCrushCS/issues/827)
 
 ## Sources
 

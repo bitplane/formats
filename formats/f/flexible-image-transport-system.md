@@ -1,7 +1,7 @@
 ---
 id: flexible-image-transport-system
 name: "Flexible Image Transport System"
-also_known_as: []
+also_known_as: ["FITS"]
 kinds: ["scientific or geospatial"]
 extensions: ["fits", "fts", "fit"]
 mime_types: ["image/fits", "application/fits"]
@@ -59,6 +59,7 @@ Names other tools give it: `Flexible Image Transport System`, `FITS image data`,
 | ffmpeg, OpenImageIO | decode the picture |
 | [FITS Liberator](https://github.com/esoobservatory/fitsliberator) | makes viewable pictures from FITS files |
 | GIMP, XnView, Konvertor, EMAN 2 | listed by the ArchiveTeam wiki or dexvert |
+| [pillow-netpbm](https://pypi.org/project/pillow-netpbm/) (Pillow plugin) | reads, if Netpbm's converters are installed |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 

@@ -56,6 +56,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [ReactOS: `fileutils.h`](https://github.com/reactos/reactos/blob/master/base/applications/clipbrd/fileutils.h) and [`fileutils.c`](https://github.com/reactos/reactos/blob/master/base/applications/clipbrd/fileutils.c), the clearest description found
 - [Microsoft: Standard clipboard formats](https://learn.microsoft.com/en-us/windows/win32/dataxchg/standard-clipboard-formats), the numbers of the forms
+- [Getting an image out of the clipboard without losing the alpha channel](https://stackoverflow.com/questions/998655/how-can-i-get-an-image-out-of-the-clipboard-without-losing-the-alpha-channel-in) (not checked: the site refuses automated readers)
+- [Reading a JPEG or PNG from the Windows clipboard in Python](https://stackoverflow.com/questions/7045264/how-do-i-read-a-jpg-or-png-from-the-windows-clipboard-in-python-and-vice-versa) (not checked: the site refuses automated readers)
 
 ## Samples
 

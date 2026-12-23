@@ -11,7 +11,7 @@ first_released: "1993"
 date_basis: "sourced"
 registry_ids:
   just_solve: "DrawPlus"
-  pronom: ["fmt/827", "fmt/852", "fmt/853"]
+  pronom: ["fmt/827", "fmt/852", "fmt/853", "fmt/1519", "fmt/1520", "fmt/1521", "fmt/1522", "fmt/1523", "fmt/1524", "fmt/1525", "fmt/1526", "fmt/1527", "fmt/1528"]
   wikidata: []
   loc: []
   dexvert: []
@@ -96,7 +96,7 @@ Not documented. Versions 1 and 2 are text-like files, versions 3 to X2 are Micro
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #957 (Serif DrawPlus (DPP))
+- PNGCrushCS has a request for this format: [issue 957](https://github.com/Hawkynt/PNGCrushCS/issues/957)
 
 ## Sources
 

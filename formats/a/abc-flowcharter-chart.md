@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["abcFlowCharterChart"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "specification", "samples", "reverse engineering"]
 ---
@@ -71,7 +71,7 @@ None recorded yet.
 ## Original software
 
 - ABC FlowCharter 4 (1995); Windows 16-bit; full program
-- Where: ABC FlowCharter 4 is on archive.org
+- ABC FlowCharter 4 is on archive.org
 
 ## Related formats
 

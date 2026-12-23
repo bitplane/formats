@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "versions", "specification", "reverse engineering"]
 ---
@@ -57,8 +57,8 @@ This comes from an independent secondary source. No files have been opened to te
 ## Original software
 
 - Arts & Letters Express; Windows; full program; the format owner's own
-- Where: Arts And Letters Express on archive.org
-- Remark: whether it writes libraries was not checked
+- Arts And Letters Express on archive.org
+- Whether it writes libraries was not checked
 
 ## Related formats
 
@@ -70,7 +70,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #902 (Arts & Letters graphics and clip-art library (GED, YAL))
+- PNGCrushCS has a request for this format: [issue 902](https://github.com/Hawkynt/PNGCrushCS/issues/902)
 
 ## Sources
 

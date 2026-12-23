@@ -8,7 +8,7 @@ mime_types: []
 platforms: []
 developers: ["Sony"]
 first_released: "1996"
-date_basis: "sourced"
+date_basis: "sourced limit: the year of the camera"
 registry_ids:
   just_solve: ""
   pronom: []

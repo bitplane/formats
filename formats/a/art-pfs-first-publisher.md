@@ -96,8 +96,6 @@ Other software (Most third-party software likely only supports the standard reso
 
 ## Technical specification
 
-Not written yet.
-
 What the ArchiveTeam wiki says:
 
 ### Discussion

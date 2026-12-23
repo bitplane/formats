@@ -15,7 +15,7 @@ registry_ids:
   wikidata: ["Q111395863"]
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["specification", "samples", "reverse engineering"]
 ---
@@ -59,16 +59,14 @@ None recorded yet.
 ## Original software
 
 - Genuine Fractals 2.0; classic Mac (PowerPC); full program
-- Where: Genuine Fractals 2.0 AltaMira Group Macintosh PowerPC on archive.org
-- Remark: a Photoshop plug-in, so Photoshop is needed too
+- Genuine Fractals 2.0 AltaMira Group Macintosh PowerPC on archive.org
+- It is a Photoshop plug-in, so Photoshop is needed too
 
 ## Related formats
 
 - Compression: Iterated Systems FIF (fractal)
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -81,7 +79,7 @@ STN files begin with the ascii `STNG`
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #581 (STiNG (STN) resolution-on-demand)
+- PNGCrushCS has a request for this format: [issue 581](https://github.com/Hawkynt/PNGCrushCS/issues/581)
 
 ## Sources
 

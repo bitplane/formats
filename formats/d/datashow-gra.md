@@ -85,8 +85,6 @@ René Michael Plambek's DataShow for DOS, from the ArchiveTeam wiki's list:
 
 ## Technical specification
 
-Not written yet.
-
 Little-endian, uncompressed. The 16-colour layout, from abydos:
 
 | Offset | Size | Contents |

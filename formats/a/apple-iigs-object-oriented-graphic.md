@@ -47,7 +47,7 @@ None recorded yet.
 ## Original software
 
 - AppleWorks GS 1.1, Draw Plus; Apple IIgs; full program
-- Where: AppleWorks GS 1.1, Draw Plus and GraphicWriter III disks on archive.org
+- AppleWorks GS 1.1, Draw Plus and GraphicWriter III disks on archive.org
 
 ## Related formats
 

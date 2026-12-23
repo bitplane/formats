@@ -22,7 +22,7 @@ needs: ["date", "versions", "original software"]
 
 # HAG SS4M
 
-A picture from the data files (`.hag`) of a computer game. Which game was not found out in this pass.
+A picture from the data files (`.hag`) of a computer game. Which game was not found out.
 
 ## How to recognise it
 

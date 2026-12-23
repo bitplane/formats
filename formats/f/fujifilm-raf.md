@@ -8,7 +8,7 @@ mime_types: ["image/x-fuji-raf"]
 platforms: []
 developers: ["Fujifilm"]
 first_released: "~2000"
-date_basis: "sourced"
+date_basis: "sourced limit: the year of the camera"
 registry_ids:
   just_solve: ""
   pronom: []

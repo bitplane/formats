@@ -15,7 +15,7 @@ registry_ids:
   wikidata: ["Q109370242"]
   loc: []
   dexvert: ["xRes"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "specification", "reverse engineering"]
 ---
@@ -66,8 +66,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 None known.
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

@@ -38,7 +38,7 @@ No reader other than the program's own was found. Its package includes a small v
 
 ## Documentation
 
-- The "Programmers manual" section of `README.DOC` in the [program's package](http://cd.textfiles.com/simtel/stmsdos9709/disk1/DISC1/GRAPHICS/LDRAW10B.ZIP) describes the format, according to the ArchiveTeam wiki. It was not opened in this pass.
+- The "Programmers manual" section of `README.DOC` in the [program's package](http://cd.textfiles.com/simtel/stmsdos9709/disk1/DISC1/GRAPHICS/LDRAW10B.ZIP) describes the format, according to the ArchiveTeam wiki. It was not opened.
 
 ## Samples
 
@@ -54,12 +54,12 @@ None known.
 
 ## Technical specification
 
-Not written yet. A description by the authors exists; see Documentation.
+A description by the authors exists; see Documentation.
 
 ## Open questions and notes
 
 - a published layout exists, so this is a reader to write and not a puzzle
-- Other work: PNGCrushCS open issue #933 (Legacy DOS/Windows/Amiga vector editors (KwikDraw, WinDraw, PWDraw, Professional Draw, Pro)
+- PNGCrushCS has a request for this format: [issue 933](https://github.com/Hawkynt/PNGCrushCS/issues/933)
 
 ## Sources
 

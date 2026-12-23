@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["specification", "reverse engineering"]
 ---
@@ -52,8 +52,7 @@ No open reader for the full picture was found.
 ## Original software
 
 - evaView 1.6; Windows 32-bit; viewer; the format owner's own
-- Where: said to be downloadable from the Wayback copy of Sharp's page
-- Remark: said to be on the archived copy of Sharp's page
+- Sharp's page, now only in the Wayback Machine, is said to have a download
 
 ## Related formats
 
@@ -66,7 +65,7 @@ From the outside author's notes: a file starts with `#`, the length of a name an
 ## Open questions and notes
 
 - Wikipedia's article on the format no longer exists
-- Other work: PNGCrushCS open issue #919
+- PNGCrushCS has a request for this format: [issue 919](https://github.com/Hawkynt/PNGCrushCS/issues/919)
 
 ## Sources
 

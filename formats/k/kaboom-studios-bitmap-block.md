@@ -75,5 +75,6 @@ Little-endian. The file is a count of pictures (32 bits), then blocks with a fou
 
 ## Sources
 
+- Date: no source
 - [wuimg: `src/lib/kaboom.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/kaboom.c)
 - [TrID definitions](https://mark0.net/soft-trid-deflist.html) (`bmb-kaboom`)

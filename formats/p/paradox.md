@@ -66,7 +66,7 @@ Two uncompressed Atari four-colour bitmaps of 4,000 bytes each, then eight colou
 
 ## Open questions and notes
 
-- An earlier version of this page called it a vector format. RECOIL's decoder shows it is a bitmap.
+None recorded yet.
 
 ## Sources
 

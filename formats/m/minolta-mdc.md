@@ -8,7 +8,7 @@ mime_types: []
 platforms: []
 developers: ["Minolta"]
 first_released: "1995"
-date_basis: "sourced"
+date_basis: "sourced limit: the year of the camera"
 registry_ids:
   just_solve: ""
   pronom: []

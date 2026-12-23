@@ -77,6 +77,7 @@ Copies of NeoPaint are listed in Wikipedia's references. According to dexvert, t
 
 ## Sources
 
+- Date: no source
 - [abydos: supported formats](http://snisurset.net/code/abydos/supported.html)
 - [PNGCrushCS: `TiffFile.cs`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Tiff/TiffFile.cs)
 - [dexvert: `src/format/image/neoPaintPattern.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/neoPaintPattern.js)

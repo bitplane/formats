@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["photoFiltreImageBitmap"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "samples", "reverse engineering"]
 ---
@@ -54,8 +54,8 @@ This comes from an independent secondary source. No files have been opened to te
 ## Original software
 
 - PhotoFiltre Studio, PhotoFiltre 6.2.6; Windows 32-bit; full program
-- Where: PhotoFiltre Studio from its maker's site; the freeware PhotoFiltre opens compressed PFI since 6.2.6 (2006)
-- Exports: other formats through Save As in the program itself
+- PhotoFiltre Studio is on its maker's site. The freeware PhotoFiltre opens compressed PFI since 6.2.6 (2006)
+- Can export other formats through Save As in the program itself
 
 ## Related formats
 

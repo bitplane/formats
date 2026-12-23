@@ -64,7 +64,7 @@ None recorded yet.
 
 From the author's page. It codes grey and colour pictures of 1 to 16 bits per component, with or without loss, and can use a palette. The picture is turned into a pyramid of smaller ones; each step is predicted from the one before, and what is left is run-length and Huffman coded. This lets a decoder show a rough picture first. The author says no part is patented.
 
-The layout of the file is only given by the source code, which was not read in this pass.
+The layout of the file is only given by the source code, which was not read.
 
 ## Open questions and notes
 

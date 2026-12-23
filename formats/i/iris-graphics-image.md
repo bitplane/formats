@@ -11,7 +11,7 @@ first_released: "~1987"
 date_basis: "unsourced estimate"
 registry_ids:
   just_solve: ""
-  pronom: []
+  pronom: ["x-fmt/194"]
   wikidata: []
   loc: []
   dexvert: []

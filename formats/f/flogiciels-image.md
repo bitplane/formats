@@ -64,7 +64,7 @@ From dexvert's AI-written decoder only: the file is a scrambled BMP. The start o
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS issue 812
+- PNGCrushCS has a request for this format: [issue 812](https://github.com/Hawkynt/PNGCrushCS/issues/812)
 
 ## Sources
 

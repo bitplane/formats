@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["proShapeDrawing"]
 opened_by: "nothing found"
 status: researched
-needs: ["specification", "reverse engineering"]
+needs: ["specification", "reverse engineering", "documentation"]
 ---
 
 # ProShape
@@ -76,7 +76,7 @@ None found.
 ## Original software
 
 - Pro-Shape 1.1 (1991); Windows 16-bit; shareware
-- Where: Pro-Shape v1.1 on archive.org
+- Pro-Shape v1.1 on archive.org
 
 ## Related formats
 
@@ -88,7 +88,7 @@ Not known, apart from the text at the start.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #933 (Legacy DOS/Windows/Amiga vector editors (KwikDraw, WinDraw, PWDraw, Professional Draw, Pro)
+- PNGCrushCS has a request for this format: [issue 933](https://github.com/Hawkynt/PNGCrushCS/issues/933)
 
 ## Sources
 

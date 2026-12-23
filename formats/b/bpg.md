@@ -59,6 +59,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Wikipedia: Better Portable Graphics](https://en.wikipedia.org/wiki/Better_Portable_Graphics)
 - [BPG, a still-image format from video compression](http://lwn.net/Articles/625535/)
 - [Unofficial copy of the source](https://github.com/mirrorer/libbpg)
+- [Apache Tika issue 1491](https://issues.apache.org/jira/browse/TIKA-1491) (not checked: the site refuses automated readers)
 
 ## Samples
 
