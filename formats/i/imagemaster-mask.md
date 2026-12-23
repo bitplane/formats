@@ -7,8 +7,8 @@ extensions: ["msk"]
 mime_types: []
 platforms: ["Amiga"]
 developers: ["Black Belt Systems"]
-first_released: "<=1995"
-date_basis: "sourced limit: the date of the program that was read"
+first_released: "<=1992"
+date_basis: "sourced limit: the date of the oldest program that has it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -101,10 +101,11 @@ The groups are: copy `00`, twice `01`, twice `00`, twice `01`, copy `00`.
 ## Open questions and notes
 
 - No file from a real user was found. All files tested were made for the test.
-- Only version 1.60 was tried.
+- Only version 1.60 was run. The name `IMMK` is in every version that was looked at, from September 1992 on.
 
 ## Sources
 
-- Layout and date: `im` (2,435,888 bytes, 19 April 1995), the main program of Imagemaster 1.60, read and run 2026-12-23
+- Date: the main programs of Imagemaster from 8 September 1992 to R/t 1.60, looked through 2026-12-23
+- Layout: `im` (2,435,888 bytes, 19 April 1995), the main program of Imagemaster 1.60, read and run 2026-12-23
 - What the masks are for: `mf_hlp` and `hlp_arexx10` in the program's manual, read 2026-12-23
 - Free release: [readme on Aminet](https://aminet.net/package/gfx/edit/ImageMaster), 2008

@@ -45,7 +45,7 @@ No open reader was found.
 | Program | What it does |
 |---|---|
 | REG-Paint V2.R23 (closed, Amiga) | load and save |
-| Imagemaster 1.60 and other Black Belt image programs (closed, Amiga) | load only, with the module `upb8rd`, which drops the see-through parts |
+| Imagemaster 1.60 and other Black Belt image programs (closed, Amiga) | load only, with the module `upb8rd`, which drops the see-through parts. The module is the same in every version from 1992 to 1995 |
 
 ## Documentation
 

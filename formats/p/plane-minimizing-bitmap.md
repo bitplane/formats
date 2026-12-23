@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["planeMinimizingBitmap"]
 opened_by: "closed program only"
 status: researched
-needs: ["samples"]
+needs: []
 ---
 
 # Plane Minimizing Bitmap (PMBC)
@@ -35,7 +35,7 @@ Begins `PMBC`, or `PmBC` when the picture has a mask. TrID knows only the first,
 | `PMBC` | red, green and blue |
 | `PmBC` | red, green, blue and a mask, 8 bits each |
 
-There is no version number in the file. The maker said in 1991 that the format could still change without notice. The layout below is the one read and written by the modules of Imagemaster 1.60, whose script is from 1993. No other version was found.
+There is no version number in the file. The maker said in 1991 that the format could still change without notice. The layout below is the one read and written by the modules of Imagemaster 1.60, whose script is from 1993. The two modules are dated 29 February 1992, and are byte for byte the same in all eleven sets of disks that were looked at, from 1992 to 1995.
 
 ## What opens it
 
@@ -55,6 +55,7 @@ None from the makers with a layout was found. The one below was worked out for t
 
 ## Samples
 
+- `Balls.pmbc`, on a [disk of pictures](https://discmaster.textfiles.com/view/21003/BS1%20part%2005.zip/BS1%20part%205/Images.adf) in a collection of Amiga disks on DiscMaster
 - TrID's definition was made from 3 files
 
 ## Original software
@@ -232,8 +233,8 @@ Outside the picture, `wrpmbc` fills edge blocks with whatever follows in memory,
 
 ## Open questions and notes
 
-- No file from a real user was found. All files tested were made for the test.
-- It is not known whether files from before 1993 have the same layout.
+- Only one file was found that was not made for the test, `Balls.pmbc`. `rdpmbc` and the reader made from this layout give the same pixels from it.
+- It is not known whether files from before February 1992 have the same layout.
 - The announcement says a picture can have 8 bits of alpha or a 1-bit mask, and the manual says "an alpha channel and image shape mask". The file has only one way to store both, with 8 bits for each pixel, and nothing in it says which was meant. No program that writes real alpha was found.
 - The announcement says the files were about 16% smaller on average than 24-bit [ILBM](../i/ilbm.md), and at best 30 to 40 times smaller. This was not tested.
 - The title of the wiki's page says IFF, but the file has no IFF chunks. The announcement says so too.

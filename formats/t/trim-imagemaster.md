@@ -3,12 +3,12 @@ id: trim-imagemaster
 name: "TRIM (Imagemaster)"
 also_known_as: ["24-bit TRIM"]
 kinds: ["raster"]
-extensions: []
+extensions: ["trm"]
 mime_types: []
 platforms: ["Amiga"]
 developers: ["Black Belt Systems"]
-first_released: "<=1994"
-date_basis: "sourced limit: a version of the program from 1994 describes it"
+first_released: "<=1993"
+date_basis: "sourced limit: the date of the oldest program that has it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples"]
+needs: []
 ---
 
 # TRIM (Imagemaster)
@@ -26,7 +26,7 @@ A lossless format for 24-bit pictures by Black Belt Systems, built into their Am
 
 ## How to recognise it
 
-An IFF file of the type `TRIM`: it begins `FORM`, then 4 bytes of length, then `TRIM`. The program has no usual file extension for it.
+An IFF file of the type `TRIM`: it begins `FORM`, then 4 bytes of length, then `TRIM`. The maker's own sample has the extension `.trm`. The program doesn't add one.
 
 ## Versions and variants
 
@@ -36,6 +36,8 @@ An IFF file of the type `TRIM`: it begins `FORM`, then 4 bytes of length, then `
 | `MONO` | one plane, for a grey picture |
 
 Either can have a mask. There is no version number in the file. The layout below is the one of Imagemaster 1.60.
+
+TRIM is in every version of Imagemaster R/t that was looked at: 1.00 (August 1993), 1.06, 1.50 and 1.60. It is not in the versions before R/t, up to 9.51 (April 1993). The code for it is the same from 1.06 on. In 1.00 the packing code is the same too, but the code that unpacks is written in another way, and was not compared.
 
 ## What opens it
 
@@ -53,7 +55,7 @@ Nothing with a layout was found. The one below was worked out for this page.
 
 ## Samples
 
-None from a real user was found.
+- `Darwin.trm`, a grey picture of 324×203 pixels by the maker. It is with the pictures of the help in Imagemaster R/t, on the disks below
 
 ## Original software
 
@@ -67,10 +69,11 @@ None from a real user was found.
 
 ## Technical specification
 
-Worked out from the code of Imagemaster 1.60, and checked in two ways against a reader and a writer made from this layout:
+Worked out from the code of Imagemaster 1.60, and checked in three ways against a reader and a writer made from this layout:
 
 - The program's own packing routines were run in a 68000 emulator, on 2,688 generated planes and 2,500 masks. Each side read what the other had packed, with every pixel right, except for the two faults described below.
 - Imagemaster itself was run in an Amiga emulator. It opened 31 pictures from the new writer and saved them again: colour and grey, with and without masks and notes, from 1×1 to 300×3. A 640×400 picture that it saved was read with every pixel right.
+- The maker's sample `Darwin.trm` was read with the same pixels as Imagemaster gives. Imagemaster saves it again byte for byte the same.
 
 It was not tried on a real Amiga.
 
@@ -190,13 +193,14 @@ This was tried on 1,700 masks of ovals, polygons, lines and dots. About half wer
 
 ## Open questions and notes
 
-- No file from a real user was found. All files tested were made for the test.
-- Only version 1.60 was tried. It is not known whether older versions have the same layout, or the same faults.
+- The only file found that was not made for the test is the maker's sample. It is grey and has no mask, so masks and colour were only tried with files made for the test.
+- Only version 1.60 was run.
 - The program's code for loading also mentions the names `FORI` and `MSK5`. What they were for is not known.
 
 ## Sources
 
-- Date: [`hlp_save` from Imagemaster R/t 1.50b (1994)](https://discmaster.textfiles.com/view/21003/BS1%20part%2047.7z/BS1%20part%2047/ImageMaster%20RT%20v1.50b%20(1994)(Black%20Belt%20Systems)(Disk%204%20of%207)[HD].7z/ImageMaster%20RT%20v1.50b%20(1994)(Black%20Belt%20Systems)(Disk%204%20of%207)[HD].adf/apa.lzh.parta/hlp_save). Found by search 2026-12-23
+- Date and versions: the main programs of Imagemaster 9.20 to R/t 1.60, looked through 2026-12-23. The one of R/t 1.00 is dated 31 August 1993
+- Oldest description found: [`hlp_save` from Imagemaster R/t 1.50b (1994)](https://discmaster.textfiles.com/view/21003/BS1%20part%2047.7z/BS1%20part%2047/ImageMaster%20RT%20v1.50b%20(1994)(Black%20Belt%20Systems)(Disk%204%20of%207)[HD].7z/ImageMaster%20RT%20v1.50b%20(1994)(Black%20Belt%20Systems)(Disk%204%20of%207)[HD].adf/apa.lzh.parta/hlp_save). Found by search 2026-12-23
 - What it is for: `hlp_save` in the manual of version 1.60, read 2026-12-23
 - Layout: `im` (2,435,888 bytes, 19 April 1995), the main program of Imagemaster 1.60, read and run 2026-12-23
 - Free release: [readme on Aminet](https://aminet.net/package/gfx/edit/ImageMaster), 2008
