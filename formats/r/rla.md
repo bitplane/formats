@@ -1,12 +1,12 @@
 ---
 id: rla
 name: "RLA"
-also_known_as: []
+also_known_as: ["Wavefront Raster"]
 kinds: ["raster"]
-extensions: ["rla"]
+extensions: ["rla", "rlb"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Wavefront Technologies"]
 first_released: "~1988"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,45 +16,41 @@ registry_ids:
   loc: []
   dexvert: ["rla"]
 opened_by: "library"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # RLA
 
-RLA a raster image file format associated with the Advanced Visualizer animation software from Wavefront Technologies. It uses [RLE](https://fileformats.archiveteam.org/wiki/Run-length_encoding) compression.
+Computed pictures and films from the Advanced Visualizer, a program by Wavefront for making three-dimensional animation. Besides the colours it can keep extra values for each pixel, such as the distance.
 
 ## How to recognise it
+
+There is no signature. The extensions are `.rla` and `.rlb`. XnView also lists `.rpf`.
 
 Names other tools give it: `Alias Wavefront Raster bitmap`, `Wavefront Raster Image :rla:`.
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| first RLA | before 1990 | Ordinary pictures | [Encyclopedia of Graphics File Formats](https://www.fileformat.info/format/wavefrontrla/egff.htm) |
+| RLB | 1990 | Pictures made of two half pictures, as in television | [Encyclopedia of Graphics File Formats](https://www.fileformat.info/format/wavefrontrla/egff.htm) |
+| new RLA | with Advanced Visualizer 3.0 | Several channels | [Encyclopedia of Graphics File Formats](https://www.fileformat.info/format/wavefrontrla/egff.htm) |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| SDSC Image Tool Wavefront Raster Image | not given | [x-fmt/188](https://pronom.nationalarchives.gov.uk/x-fmt/188) |
+PRONOM has one entry, [x-fmt/188](https://pronom.nationalarchives.gov.uk/x-fmt/188).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
+| OpenImageIO | reads and writes |
 | ImageMagick | reads |
-| netpbm rlatopam | decodes the picture |
-| OIIO | decodes the picture |
-| imconv (SDSC) | separate converter |
-| ImageMagick (via dexvert) | separate converter |
-| XnView | named in its format list, depth unknown |
+| Netpbm | `rlatopam` decodes the picture |
+| imconv (SDSC) | used by dexvert to convert |
+| XnView | in its format list |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm) (read-only)
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick) (format named "RLA"; read-only)
 
 ## Documentation
 
@@ -72,17 +68,11 @@ None recorded yet.
 
 ## Related formats
 
-- [Alias PIX](../a/alias-pix.md): An independently-developed image format, but could be confused with RLA because both came to be associated with Alias|Wavefront.
+- [Alias PIX](../a/alias-pix.md): another format. The two are easily confused, because the companies later became one, Alias|Wavefront
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Format
-
-An RLA file begins with a 740 byte header, followed by a table of scan line offsets, followed by the pixel data.
+Numbers are big-endian. The header has 740 bytes, with the size of the picture and of its used part, the number of channels, and many text fields. Then comes a table with the place of each row. The rows are packed in runs, one channel after another.
 
 ## Open questions and notes
 
@@ -96,3 +86,4 @@ None recorded yet.
 - [oiio](https://github.com/AcademySoftwareFoundation/OpenImageIO)
 - [dexvert: `src/format/image/rla.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/rla.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 468
+- <https://www.fileformat.info/format/wavefrontrla/egff.htm>

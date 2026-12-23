@@ -1,12 +1,12 @@
 ---
 id: rli
 name: "RLI"
-also_known_as: []
+also_known_as: ["RealWorld Layered Image"]
 kinds: ["raster"]
 extensions: ["rli"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["RealWorld Graphics"]
 first_released: "?1990"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "samples", "reverse engineering"]
 ---
 
 # RLI
 
-RLI (RealWorld Layered Image) is a raster and vector graphics format associated with RealWorld Paint, and maybe other products from RealWorld Graphics. RealWorld Paint is an image and animation editor for Windows.
+Pictures with layers from RealWorld Paint, a program for Windows to draw pictures and small animations.
 
 ## How to recognise it
 
@@ -30,27 +30,24 @@ Files start with ASCII "`RWLayeredImage_1`".
 
 ## Versions and variants
 
-None recorded yet.
+| Program version | What changed | Source |
+|---|---|---|
+| 2011 | Animation | [RealWorld](http://www.rw-designer.com/rli-specification) |
+| 2012 | Things outside the visible area; layers with lines and shapes | [RealWorld](http://www.rw-designer.com/rli-specification) |
+
+The maker says that older programs may not open newer files.
 
 ## What opens it
 
-No open reader for the full picture was found.
-
 | Program | What it does |
 |---|---|
-| RealWorld Paint (Windows, closed) | original program |
+| [RealWorld Paint](http://www.rw-designer.com/image-editor) (Windows) | the owner's own; reads and writes. Its page also offers the source code |
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+No other program was found.
 
 ## Documentation
 
-- [Specification of the RLI file format](http://www.rw-designer.com/rli-specification)
-
-- Notes: published by RealWorld; published by the vendor: 16-byte RWLayeredImage_1 header and little-endian chunks; described as evolving
-
-### More links
-
-- [RealWorld Paint website](http://www.rw-designer.com/image-editor)
+- [Specification of the RLI file format](http://www.rw-designer.com/rli-specification), RealWorld
 
 ## Samples
 
@@ -58,19 +55,27 @@ None recorded yet.
 
 ## Original software
 
-- RealWorld Paint; Windows 32-bit; full program
+- [RealWorld Paint 2023.1](http://www.rw-designer.com/image-editor): Windows, the full program; writes this format
 
 ## Related formats
 
-None recorded yet.
+- [OpenRaster](../o/openraster.md): an open format with layers
 
 ## Technical specification
 
-Not written yet.
+Numbers are little-endian. After 16 bytes of signature come blocks with four letters, a length and data, filled up to a multiple of 4 bytes:
+
+| Block | What is there |
+|---|---|
+| `CNVS` | size and resolution. Without it, the picture is 256×256 |
+| `FRMI` | how long the next frame is shown |
+| `CHDF` | background colour and gamma |
+| `LAER` | a layer, with blocks for its name and how it is mixed |
+
+A program should skip blocks that it does not know.
 
 ## Open questions and notes
 
-- the maker published the layout
 - Other work: PNGCrushCS open issue #1074 (RLI (RealWorld Layered Image))
 
 ## Sources

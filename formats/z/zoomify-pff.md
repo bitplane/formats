@@ -6,9 +6,9 @@ kinds: ["scientific or geospatial"]
 extensions: ["pff"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "~1999"
-date_basis: "unsourced estimate"
+developers: ["Zoomify"]
+first_released: "2000"
+date_basis: "sourced"
 registry_ids:
   just_solve: "Zoomify PFF"
   pronom: []
@@ -16,55 +16,51 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: []
 ---
 
 # Zoomify PFF
 
-Zoomify PFF is a raster graphics format associated with the Zoomify image viewer. It is a "pyramidal" format that uses [JPEG](../j/jpeg.md) internally.
-
-See also [Zoomify ZIF](../z/zoomify-zif.md).
+A format for very large pictures that people look at in a web browser. Zoomify made it in 2000. The picture is stored in several sizes, each cut into small [JPEG](../j/jpeg.md) tiles, so that the browser needs to load only what it shows.
 
 ## How to recognise it
 
-Not recorded yet.
+Files have the extension `.pff`. No signature is recorded.
 
 ## Versions and variants
 
-None recorded yet.
+The header has a version number; 106 is one that was seen. [ZIF](../z/zoomify-zif.md) took its place.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | Dezoomify (open source) | separate converter: joins the JPEG tiles |
+| pff-extract | reads; written in C |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-### More links
-
-- [Zoomify website](http://www.zoomify.com/)
-- [Dezoomify](https://github.com/lovasoa/dezoomify)
-- [Some discussion of the format](https://github.com/openslide/openslide/issues/57)
+- [PFF file format documentation](https://github.com/lovasoa/pff-extract/wiki/Zoomify-PFF-file-format-documentation), worked out by the author of pff-extract
+- [OpenSlide issue 57](https://github.com/openslide/openslide/issues/57), with notes by another person
 
 ## Samples
 
-None recorded yet.
+- two files are linked at the end of the [PFF documentation](https://github.com/lovasoa/pff-extract/wiki/Zoomify-PFF-file-format-documentation)
 
 ## Original software
 
-None recorded yet.
+None found. The [Zoomify website](https://www.zoomify.com/) is being rebuilt.
 
 ## Related formats
 
-None recorded yet.
+- [Zoomify ZIF](../z/zoomify-zif.md)
 
 ## Technical specification
 
-Not written yet.
+High byte first. The header has 1060 bytes, with the number of tiles at 7C (hex), the width at 41C and the height at 420. Then comes a list of JPEG headers, a list of the places where the tiles end, and the tiles. To save space, the tiles have no JPEG header of their own; the last bytes of each tile say which header from the list it needs.
 
 ## Open questions and notes
 
@@ -72,6 +68,8 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: <https://zif.photo/>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Zoomify_PFF), CC0
 - <https://github.com/lovasoa/dezoomify>
+- <https://github.com/lovasoa/pff-extract/wiki/Zoomify-PFF-file-format-documentation>
+- <https://github.com/openslide/openslide/issues/57>

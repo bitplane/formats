@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # Visilog IM5
 
-No description yet.
+Pictures from Visilog, an image analysis program.
 
 ## How to recognise it
 
-Not recorded yet.
+No signature was found. Files are known only by the extension `.im5`.
 
 ## Versions and variants
 
@@ -36,13 +36,13 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| XnView | named in its format list, depth unknown |
+| XnView | in its list of formats; how much it reads was not found |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -62,11 +62,10 @@ Not written yet.
 
 ## Open questions and notes
 
-- PNGCrushCS's Im5Visilog entry reads a 12-byte size header that names no source and has no outside check
-- not credited
+- PNGCrushCS has a reader for the format, but it gives no source for its layout: a header of three numbers. It should not be relied on.
+- Wikipedia, the ArchiveTeam wiki and TrID have nothing on the format.
 
 ## Sources
 
 - Date: no source
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 197
-- [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Im5Visilog`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Im5Visilog)

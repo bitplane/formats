@@ -6,9 +6,9 @@ kinds: ["vector"]
 extensions: ["zbr"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: "~1994"
-date_basis: "unsourced estimate"
+developers: ["Zoner Software"]
+first_released: "1993"
+date_basis: "sourced: first version of the program"
 registry_ids:
   just_solve: "ZBR (Zoner Zebra)"
   pronom: []
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["zbr"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "original software", "reverse engineering"]
+status: researched
+needs: ["original software", "reverse engineering"]
 ---
 
 # ZBR (Zoner Zebra)
@@ -34,7 +34,14 @@ Names other tools give it: `Zebra metafile`, `deark: zbr`, `Zebra Metafile Previ
 
 ## Versions and variants
 
-None recorded yet.
+| Number in the file | Program version |
+|---|---|
+| 1 | 1.00 to 1.03 |
+| 2 | 1.10 to 1.23 |
+| 3 | 1.49 |
+| 4 | 1.5 |
+
+From [the maker's description](https://web.archive.org/web/19970606135058/http://www.zoner.com:80/us/zbr_ff.htm).
 
 ## What opens it
 
@@ -47,39 +54,27 @@ No open reader for the full picture was found.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) - Can display the preview image.
-
 ## Documentation
 
-### More links
-
-- [ZBR File Format Summary](https://www.fileformat.info/format/zbr/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
-- [Archive of ZBR file format information](https://web.archive.org/web/19970606135058/http://www.zoner.com:80/us/zbr_ff.htm), from archive.org
-- [Archive of Zebra website](https://web.archive.org/web/19970606135424/http://www.zoner.com:80/us/Zebrawin.htm), from archive.org
+- [Zoner: ZBR file format](https://web.archive.org/web/19970606135058/http://www.zoner.com:80/us/zbr_ff.htm) (archived); describes the header and the preview, and leaves out the drawing itself
 
 ## Samples
 
-- <http://www.fileformat.info/format/zbr/sample/index.htm>
+- <https://web.archive.org/web/20140123043732/http://www.fileformat.info/format/zbr/sample/index.htm> (archived copy)
 - [libzmf](https://wiki.documentfoundation.org/DLP/Libraries/libzmf): src/test/data/zebra.zbr
 - [dexvert samples: zbr](https://sembiance.com/fileFormatSamples/image/zbr/)
 
 ## Original software
 
-- Zebra for Windows; Windows 16-bit
-- Where: no copy found by title on archive.org
-- Remark: no copy found
+Zebra for Windows, for Windows 3.1. No copy was found on archive.org.
 
 ## Related formats
 
-None recorded yet.
+- [ZMF](../z/zmf-zoner.md): the format of Zoner Callisto and Zoner Draw
 
 ## Technical specification
 
-Not written yet.
+Low byte first, not packed. The file starts with the number 029A (hex), the version and a comment of 100 bytes. A preview of 100x100 pixels in 16 colours follows, with its palette first. Then come settings of the program, a palette of 256 colours, and the objects: lines, ellipses, rectangles, polygons, stars, texts, tables, bitmaps and WMF pictures. How the objects are stored was not published.
 
 What the ArchiveTeam wiki says:
 
@@ -89,15 +84,13 @@ Each file also contains a 100×100 pixel "preview" bitmap image.
 
 ## Open questions and notes
 
-- uncompressed little-endian metafile, per the Encyclopedia of Graphics File Formats
-- PNGCrushCS also reads only the 100 by 100 preview
-- the archive.org hits are for later Zoner programs, not Zebra
-
 ## Sources
 
-- Date: no source
+- Date: <https://www.zoner.com/en/about-us>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ZBR_(Zoner_Zebra)), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 855
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 505
 - <https://www.fileformat.info/format/zbr/egff.htm>
 - <https://github.com/Hawkynt/PNGCrushCS/tree/main/Hawkynt.FileFormats.Images/Formats/ZonerBrush>
+- <https://web.archive.org/web/19970606135058/http://www.zoner.com:80/us/zbr_ff.htm>
+- <https://web.archive.org/web/19970606135424/http://www.zoner.com:80/us/Zebrawin.htm>

@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["rki"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Malcolm Taylor"]
 first_released: "<=1999"
 date_basis: "sourced"
 registry_ids:
@@ -16,21 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "original software", "reverse engineering"]
+status: researched
+needs: ["versions", "specification", "samples", "reverse engineering"]
 ---
 
 # RK Image
 
-RK Image is an experimental special-purpose compressed file format, and associated software, developed by Malcolm Taylor.
-
-Only certain kinds of image files can be compressed, mainly a certain class of [TGA](../t/tga.md) files. Some versions also support [BMP](../b/bmp.md) and/or [Sun Raster](../s/sun-raster.md).
-
-It was intended to be incorporated into the [RK](https://fileformats.archiveteam.org/wiki/RK) archiving software in some capacity, and that may well have happened: The RK change log says: "New to v1.03.1a: ... New compression algorithm added for 8bit TGA and BMP files."
+A lossless packer for pictures by Malcolm Taylor, made as an experiment. It takes certain [TGA](../t/tga.md) files, and some versions also [BMP](../b/bmp.md) and [Sun Raster](../s/sun-raster.md).
 
 ## How to recognise it
 
-Files are observed to start with ASCII "`RKIM`".
+Begins with the text `RKIM`. The extension is `.rki`. A test in 2012 used `.rkx`.
 
 ## Versions and variants
 
@@ -38,19 +34,18 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
+| Program | What it does |
+|---|---|
+| [RK Image compressor 1.06](https://www.sac.sk/download/pack/rkim106.zip) (Windows) | the owner's own program; packs and unpacks |
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RK image compressor v1.06](https://www.sac.sk/download/pack/rkim106.zip) (for Windows console)
+This comes from an independent secondary source. No files have been opened to test it.
 
 ## Documentation
 
-### More links
+None found on the file.
 
-- [2005 archive of website](https://web.archive.org/web/20050207083628/http://rksoft.virtualave.net/rkim.html)
+- [Website in 2005](https://web.archive.org/web/20050207083628/http://rksoft.virtualave.net/rkim.html) (archived copy)
+- [Test of lossless packers](https://imagecompression.info/gralic/LPCB-Sept2012.html), September 2012: with speed and size
 
 ## Samples
 
@@ -58,8 +53,7 @@ None recorded yet.
 
 ## Original software
 
-- RK Image; not stated
-- Remark: the RKIVE item on archive.org is a file packer; no picture support is stated
+- [RK Image compressor 1.06](https://www.sac.sk/download/pack/rkim106.zip): a command for Windows; it writes this format
 
 ## Related formats
 
@@ -67,15 +61,15 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Not known.
 
 ## Open questions and notes
 
-- appears in a 2012 compression benchmark as rkim
-- Other work: PNGCrushCS open issue #580 (RK Image (RKI))
+- The same author's packer RK later got a method for 8-bit TGA and BMP files, according to its list of changes as given by the [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/RK_Image). Whether it is the same method is not known.
 
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/RK_Image>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/RK_Image), CC0
 - <https://imagecompression.info/gralic/LPCB-Sept2012.html>
+- <https://web.archive.org/web/20050207083628/http://rksoft.virtualave.net/rkim.html>

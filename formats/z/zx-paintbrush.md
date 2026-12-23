@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["zxp"]
 mime_types: []
 platforms: ["ZX Spectrum"]
-developers: []
+developers: ["Claus Jahn"]
 first_released: "~2003"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,27 +16,32 @@ registry_ids:
   loc: []
   dexvert: ["zxp"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # ZX-Paintbrush
 
-ZX-Paintbrush is a windows Graphics program used to create ZX-Spectrum graphics.
+Pictures from ZX-Paintbrush, a Windows program by Claus Jahn for drawing ZX Spectrum graphics. The files are plain text.
 
 ## How to recognise it
 
-Names other tools give it: `ZX-Paintbrush`.
+The text `ZX-Paintbrush image` or `ZX-Paintbrush extended image` at the start.
 
 ## Versions and variants
 
-None recorded yet.
+| First line | Picture |
+|---|---|
+| `ZX-Paintbrush image` | a colour pair for 8x8 pixels, or for each line of 8 pixels |
+| `ZX-Paintbrush extended image` | the same, according to RECOIL |
+
+Either can end with a list of 64 colours, for [ULAplus](../z/zx-spectrum-ulaplus.md).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: text file; plain and extended kinds |
+| RECOIL | reads both; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -45,11 +50,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [ZX-Paintbrush](https://sourcesolutions.itch.io/zx-paintbrush)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
-None found yet.
+None found. The layout comes from RECOIL.
 
 ## Samples
 
@@ -57,15 +61,15 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- [ZX-Paintbrush](https://sourcesolutions.itch.io/zx-paintbrush) for Windows, the last version
 
 ## Related formats
 
-None recorded yet.
+- [ZX Spectrum screen](../s/scr-zx-spectrum.md)
 
 ## Technical specification
 
-Not written yet.
+After the first line and an empty line come the pixels, one character each: `0` or `1`. An empty line ends them. The colours follow as pairs of hex digits, in the form that the ZX Spectrum uses. From [RECOIL's `recoil.fu`, line 6982](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L6982).
 
 ## Open questions and notes
 

@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Related formats
 
-- [DEGAS](../d/degas.md): each of the three parts has the size of such a file
+- [DEGAS](../d/degas-image.md): each of the three parts has the size of such a file
 
 ## Technical specification
 

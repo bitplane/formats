@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["vsd", "vss", "vst", "vdx", "vsx", "vtx", "vsdx", "vssx", "vstx", "vsdm", "vssm", "vstm", "vsw", "vsl"]
 mime_types: ["application/vnd.visio"]
-platforms: []
-developers: ["Microsoft"]
+platforms: ["Windows"]
+developers: ["Shapeware", "Microsoft"]
 first_released: "1992"
 date_basis: "sourced"
 registry_ids:
@@ -16,61 +16,47 @@ registry_ids:
   loc: ["fdd000021"]
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["specification", "original software"]
 ---
 
 # Visio
 
-Visio is a vector-graphic diagramming program by Microsoft, part of some versions of their Office suite. It was formerly an independent program from Shapeware. (source: <https://en.wikipedia.org/wiki/Microsoft_Visio)>
+Drawings from Visio, a program for diagrams. Shapeware brought it out in 1992 and later called itself Visio Corporation. Microsoft bought it in 2000.
 
 ## How to recognise it
 
-| Format | Version | Ext. | PRONOM |
-|---|---|---|---|
-| Microsoft Visio | Generic | .vsd | [fmt/442](https://pronom.nationalarchives.gov.uk/fmt/442) |
-| Visio Drawing | 2.0 | .vsd | [fmt/1508](https://pronom.nationalarchives.gov.uk/fmt/1508) |
-| Visio Drawing | 3.0 | .vsd | [fmt/1509](https://pronom.nationalarchives.gov.uk/fmt/1509) |
-| Visio Drawing | 4.0 | .vsd | [fmt/1510](https://pronom.nationalarchives.gov.uk/fmt/1510) |
-| Microsoft Visio Drawing | 5.0 | .vsd | [x-fmt/113](https://pronom.nationalarchives.gov.uk/x-fmt/113) |
-| Microsoft Visio Drawing | 2000 | .vsd | [x-fmt/258](https://pronom.nationalarchives.gov.uk/x-fmt/258) |
-| Microsoft Visio Drawing | 2002 | .vsd | [x-fmt/259](https://pronom.nationalarchives.gov.uk/x-fmt/259) |
-| Microsoft Visio Drawing | 2003-2010 | .vsd | [fmt/443](https://pronom.nationalarchives.gov.uk/fmt/443) |
-| Microsoft Visio XML Drawing | 2003-2010 | .vdx | [fmt/216](https://pronom.nationalarchives.gov.uk/fmt/216) |
-| Microsoft Visio Drawing | 2013 | .vsdx | [fmt/924](https://pronom.nationalarchives.gov.uk/fmt/924) |
-| Microsoft Visio Macro-Enabled Drawing | 2013 | .vsdm | [fmt/927](https://pronom.nationalarchives.gov.uk/fmt/927) |
-| Microsoft Visio Template | 2013 | .vstx | [fmt/926](https://pronom.nationalarchives.gov.uk/fmt/926) |
-| Microsoft Visio Macro-Enabled Template | 2013 | .vstm | [fmt/929](https://pronom.nationalarchives.gov.uk/fmt/929) |
-| Microsoft Visio Stencil | 2013 | .vssx | [fmt/925](https://pronom.nationalarchives.gov.uk/fmt/925) |
-| Microsoft Visio Macro-Enabled Stencil | 2013 | .vssm | [fmt/928](https://pronom.nationalarchives.gov.uk/fmt/928) |
+The oldest drawings start with the text `Visio (TM) Drawi`. Later `.vsd`, `.vss` and `.vst` files are Microsoft Compound Files, which start with `D0 CF 11 E0 A1 B1 1A E1`. `.vdx` files are XML with a `VisioDocument` element, and files from Visio 2013 on are ZIP files.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| Microsoft Visio (generic) | not given | [fmt/442](https://pronom.nationalarchives.gov.uk/fmt/442) |
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 2.0 to 4.0 | not found | Old binary `.vsd` | [fmt/1508](https://pronom.nationalarchives.gov.uk/fmt/1508), [fmt/1509](https://pronom.nationalarchives.gov.uk/fmt/1509), [fmt/1510](https://pronom.nationalarchives.gov.uk/fmt/1510) |
+| 5.0 | not found | Binary | [x-fmt/113](https://pronom.nationalarchives.gov.uk/x-fmt/113) |
+| 2000 | not found | Binary; first released by Visio Corporation | [x-fmt/258](https://pronom.nationalarchives.gov.uk/x-fmt/258) |
+| 2002 | not found | Binary | [x-fmt/259](https://pronom.nationalarchives.gov.uk/x-fmt/259) |
+| 2003–2010 | 2003 | Binary; the last form of `.vsd` | [fmt/443](https://pronom.nationalarchives.gov.uk/fmt/443) |
+| 2003–2010, XML | 2003 | [`.vdx`](../d/datadiagrammingml.md), one plain XML file | [fmt/216](https://pronom.nationalarchives.gov.uk/fmt/216) |
+| 2013 and later | 2013 | `.vsdx`, a ZIP of XML files; `.vsdm` can hold macros; `.vstx`, `.vstm`, `.vssx` and `.vssm` are templates and stencils | [fmt/924](https://pronom.nationalarchives.gov.uk/fmt/924), [fmt/927](https://pronom.nationalarchives.gov.uk/fmt/927), [fmt/926](https://pronom.nationalarchives.gov.uk/fmt/926), [fmt/929](https://pronom.nationalarchives.gov.uk/fmt/929), [fmt/925](https://pronom.nationalarchives.gov.uk/fmt/925), [fmt/928](https://pronom.nationalarchives.gov.uk/fmt/928) |
+| Any | not given | [fmt/442](https://pronom.nationalarchives.gov.uk/fmt/442) | PRONOM |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ImageMagick | reads, with conditions |
+| libvisio | a library to read and convert drawings; used by LibreOffice |
+| ImageMagick | only by calling LibreOffice |
+| Microsoft Visio | the original program |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Visio (official site)](http://office.microsoft.com/en-us/visio/)
-- [Visio viewer for MSIE](http://www.microsoft.com/en-us/download/details.aspx?id=35811)
-- [libvisio: Library to import Visio files](https://wiki.documentfoundation.org/DLP/Libraries/libvisio)
-
 ## Documentation
 
-None found yet.
+- [Microsoft: Introduction to the Visio file format (.vsdx)](https://learn.microsoft.com/en-us/office/client-developer/visio/introduction-to-the-visio-file-formatvsdx)
+- [Microsoft: \[MS-VSDX\]](https://learn.microsoft.com/en-us/openspecs/sharepoint_protocols/ms-vsdx/), the file format for drawings on a web server
+- [Visio (official site)](http://office.microsoft.com/en-us/visio/) (not checked)
+- [Visio viewer](http://www.microsoft.com/en-us/download/details.aspx?id=35811) (not checked)
 
 ## Samples
 
@@ -95,45 +81,17 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### File versions
-
-#### Proprietary binary
-
-- VSD: Drawing
-- VSS: Stencil
-- VST: Template
-
-#### DataDiagrammingML (XML)
-
-Main article: [DataDiagrammingML](../d/datadiagrammingml.md)
-- VDX: Drawing
-- VSX: Stencil
-- VTX: Template
-
-#### OPC/XML
-
-- VSDX: Drawing (source: <https://docs.microsoft.com/en-us/office/client-developer/visio/introduction-to-the-visio-file-formatvsdx)>
-- VSDM: Drawing, macro-enabled
-- VSSX: Stencil
-- VSSM: Stencil, macro-enabled
-- VSTX: Template
-- VSTM: Template, macro-enabled
-
-#### Other
-
-- VSW: Visio Workspace
-- VSL: Add-on
+Since 2013 a drawing is a ZIP file built by the rules of Office Open XML. The parts inside are XML, much like the older `.vdx`. Microsoft has published an introduction to it. No description by Microsoft of the binary `.vsd` was found; the best source for it is libvisio.
 
 ## Open questions and notes
 
-- ImageMagick only calls LibreOffice as an outside program
+None recorded yet.
 
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/Visio>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Visio), CC0
 - [im: `config/delegates.xml.in`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/config/delegates.xml.in)
+- [libvisio](https://github.com/LibreOffice/libvisio)
+- [Wikipedia: Microsoft Visio](https://en.wikipedia.org/wiki/Microsoft_Visio)
+- [TrID definitions](https://mark0.net/soft-trid-e.html)

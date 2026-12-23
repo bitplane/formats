@@ -6,7 +6,7 @@ kinds: ["vector"]
 extensions: ["vcd", "vcs"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Numera Software"]
 first_released: "~1994"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -15,18 +15,18 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["visualCADDDrawing"]
-opened_by: "nothing found"
-status: draft
+opened_by: "closed program only"
+status: researched
 needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # Visual CADD drawing and symbol
 
-No description yet.
+Drawings (`.vcd`) and symbols (`.vcs`) from Visual CADD, a drawing program for Windows by Numera Software.
 
 ## How to recognise it
 
-Not recorded yet.
+Drawings from version 1 start with `50 00 00 00 70 00 00 00 70 00 00 00` and have the text ` CADD Drawing V` at byte 86. Symbols start with `02 00 3A 00 00 00`.
 
 ## Versions and variants
 
@@ -34,7 +34,11 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
+| Program | What it does |
+|---|---|
+| Visual CADD | the original program |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
@@ -46,12 +50,11 @@ None recorded yet.
 
 ## Original software
 
-- Visual CADD; Windows
-- Remark: only the reference manual was found
+None recorded yet.
 
 ## Related formats
 
-- Generic CADD, a hard row
+- [Generic CADD](../g/generic-cadd.md): an older drawing program
 
 ## Technical specification
 
@@ -59,9 +62,10 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- No copy of the program was found on archive.org by its title.
 
 ## Sources
 
 - Date: no source
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Visual CADD Symbol)
+- [TrID definitions](https://mark0.net/soft-trid-e.html)

@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["zmf"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "~1996"
-date_basis: "unsourced estimate"
+platforms: ["Windows"]
+developers: ["Zoner Software"]
+first_released: "1993"
+date_basis: "sourced: first version of the program"
 registry_ids:
   just_solve: "ZMF (Zoner)"
   pronom: ["fmt/1213"]
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["zonerCallistoMetafilePreview"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["specification"]
 ---
 
 # ZMF (Zoner)
@@ -40,17 +40,20 @@ Names other tools give it: `Zoner Callisto Metafile (preview) :zmf:`.
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Program | Date | Container | Source |
+|---|---|---|---|
+| Zoner Callisto 2 | – | Microsoft Compound File | [PRONOM fmt/1213](https://pronom.nationalarchives.gov.uk/fmt/1213) |
+| Callisto 3 / Zoner Draw 3 | 1998 | not known | [Czech Wikipedia](https://cs.wikipedia.org/wiki/Zoner_Callisto) |
+| 4 | 2000 | not known | [Czech Wikipedia](https://cs.wikipedia.org/wiki/Zoner_Callisto) |
+| 5 | 2004 | not known | [Czech Wikipedia](https://cs.wikipedia.org/wiki/Zoner_Callisto) |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| Zoner Callisto Metafile | 2 | [fmt/1213](https://pronom.nationalarchives.gov.uk/fmt/1213) |
+The wiki knows two more kinds, one with a signature of its own and one in a ZIP file, but doesn't say which versions write them.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| libzmf (LibreOffice) | decodes the picture |
+| libzmf (LibreOffice) | reads files from versions 4 and 5; no writing |
 | Scribus (libzmf) | decodes the picture |
 | XnView | preview only |
 
@@ -61,15 +64,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [LibreOffice](https://www.libreoffice.org/)
-- [libzmf](https://wiki.documentfoundation.org/DLP/Libraries/libzmf) - zmf2svg, etc.
 - [Re-lab / OLE Toy](https://github.com/renyxa/re-lab)
 - [Zoner Draw demo](https://archive.org/details/tucows_219224_Zoner_Draw), from archive.org via Tucows
 
 ## Documentation
 
-### More links
+No description by the maker was found.
 
-- [Archived copies of the Zoner Draw website](https://web.archive.org/web/*/http://www.zoner.com/draw/), from archive.org
+- [libzmf](https://wiki.documentfoundation.org/DLP/Libraries/libzmf), a free library that reads the format
 - [Zoner, Inc. website](https://www.zoner.com/)
 
 ## Samples
@@ -79,11 +81,13 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Zoner Callisto 5 Free](https://www.callisto.cz/), the last version; the page is in Czech and asks for an e-mail address
+- [Zoner Draw demo](https://archive.org/details/tucows_219224_Zoner_Draw), on archive.org
 
 ## Related formats
 
-None recorded yet.
+- [ZBR](../z/zbr-zoner-zebra.md): the format of Zebra, by the same maker
+- [BMI](../b/bmi-zoner.md): Zoner's bitmap format
 
 ## Technical specification
 
@@ -95,8 +99,10 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: <https://www.zoner.com/en/about-us>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ZMF_(Zoner)), CC0
 - <https://raw.githubusercontent.com/LibreOffice/core/master/filter/source/config/fragments/filters/ZMFDocument.xcu>
 - <https://raw.githubusercontent.com/scribusproject/scribus/master/scribus/plugins/import/zmf/importzmf.cpp>
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 504
+- <https://cs.wikipedia.org/wiki/Zoner_Callisto>
+- <https://wiki.documentfoundation.org/DLP/Libraries/libzmf>

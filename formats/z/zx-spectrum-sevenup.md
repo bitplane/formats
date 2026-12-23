@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["sev"]
 mime_types: []
 platforms: ["ZX Spectrum"]
-developers: []
-first_released: "~2003"
-date_basis: "unsourced estimate"
+developers: ["Metalbrain"]
+first_released: "2002"
+date_basis: "sourced"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,33 +16,40 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # ZX Spectrum SevenuP
 
-No description yet.
+Pictures and sprites from SevenuP, a drawing program for ZX Spectrum graphics. It runs on Windows and Linux.
 
 ## How to recognise it
 
-Not recorded yet.
+The text `Sev` and a zero byte at the start.
 
 ## Versions and variants
 
-None recorded yet.
+| Program version | Date | What changed |
+|---|---|---|
+| 0.6 | September 2002 | masks |
+| 0.8 | December 2002 | sprites with up to 32 frames |
+
+Older versions of the program cannot open the newer files. From [the SevenuP news page](https://metalbrain.speccy.org/news-eng.htm).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: header with size, then cells of 9 bytes |
+| RECOIL | reads the first frame of files without a mask; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [SevenuP news](https://metalbrain.speccy.org/news-eng.htm), with the changes to the format
+
+The layout comes from RECOIL.
 
 ## Samples
 
@@ -50,15 +57,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [SevenuP](https://metalbrain.speccy.org/) for Windows and Linux, free software
 
 ## Related formats
 
-None recorded yet.
+- [ZX Spectrum screen](../s/scr-zx-spectrum.md)
 
 ## Technical specification
 
-Not written yet.
+Low byte first. The number of extra frames is at 8, the width at 10, the height at 12, and the picture starts at 14. It is stored in squares of 8x8 pixels. Each has eight bytes for the pixels and one for the two colours. From [RECOIL's `recoil.fu`, line 6888](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L6888).
 
 ## Open questions and notes
 
@@ -66,5 +73,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: <https://metalbrain.speccy.org/news-eng.htm>
 - [recoil: `recoil.fu` line 6888](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L6888)
+- <https://metalbrain.speccy.org/news-eng.htm>

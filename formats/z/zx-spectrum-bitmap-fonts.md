@@ -16,33 +16,39 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # ZX Spectrum bitmap fonts (CH4 / CH6 / CH8)
 
-No description yet.
+Letter shapes for the ZX Spectrum. The number in the extension is the width of a letter in pixels.
 
 ## How to recognise it
 
-Not recorded yet.
+| Extension | Mark |
+|---|---|
+| `.ch8`, `.ch6`, `.ch4` | none |
+| `.chx` | `CHX` and two zero bytes at the start |
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | What it holds |
+|---|---|
+| `.ch8`, `.ch6`, `.ch4` | black and white letters, 8 lines high |
+| `.chx` | up to 256 large letters, which can have colours |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: has its own decoder for each of .ch4, .ch6, .ch8 and .chx |
+| RECOIL | reads all of these; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+None found. The layout comes from RECOIL.
 
 ## Samples
 
@@ -50,15 +56,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [ZX-Paintbrush](https://sourcesolutions.itch.io/zx-paintbrush) for Windows is said to use `.ch8` and `.ch6`; the program was not tried
 
 ## Related formats
 
-None recorded yet.
+- [ZX-Paintbrush](../z/zx-paintbrush.md)
 
 ## Technical specification
 
-Not written yet.
+In `.ch8` files each letter has eight bytes, one for each line, and a set bit is drawn. In `.chx` files a list of 256 places follows the mark. A letter starts with a byte for "no colours", its width and its height, both in squares of 8x8 pixels. From [RECOIL's `recoil.fu`, line 6912](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L6912).
 
 ## Open questions and notes
 

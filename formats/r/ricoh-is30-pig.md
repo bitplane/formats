@@ -6,7 +6,7 @@ kinds: ["fax or scanned page"]
 extensions: ["pig"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Ricoh"]
 first_released: "~1988"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "documentation", "samples"]
 ---
 
 # Ricoh IS30 PIG
 
-No description yet.
+Scanned pages from the Ricoh IS30, a scanner for documents. They are black and white, or have four greys.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins with `01 00`. The extension is `.pig`.
 
 ## Versions and variants
 
@@ -36,16 +36,14 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: 1- and 2-bit scans; layout taken from XnView's converter; own claims: written files checked with XnView |
-| XnView | named in its format list, depth unknown |
-
-PNGCrushCS says its layout came from: XnView's converter.
+| XnView | in its format list |
+| PNGCrushCS | reads and writes; its source says that it follows XnView |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found.
 
 ## Samples
 
@@ -57,11 +55,21 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Ricoh fax](../r/ricoh-fax.md): fax pages from the same maker
 
 ## Technical specification
 
-Not written yet.
+Only PNGCrushCS describes it. This was not checked against any other source.
+
+| Byte | Size | Meaning |
+|---|---|---|
+| 0 | 2 | `01 00` |
+| 2 | 1 | 1 for one bit per pixel, else two |
+| 3 | 3 | dots per inch, as text |
+| 6 | 4 | bytes in a row, as text |
+| 10 | 5 | number of rows, as text |
+| 17 | 1 | 2 |
+| 18 | | pixels, not packed; 0 is white |
 
 ## Open questions and notes
 

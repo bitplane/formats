@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["dat"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Landmark"]
 first_released: "~1980"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,49 +16,50 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date"]
 ---
 
 # ZMap Plus grid
 
-No description yet.
+A text file with a grid of numbers, such as the height or depth of the ground. Landmark made it for its oil and gas programs, and many other programs in that field can read and write it.
 
 ## How to recognise it
 
-Not recorded yet.
+A text file. Lines that start with `!` are comments. The first other line starts with `@` and has the word `GRID`.
 
 ## Versions and variants
 
-None recorded yet.
+Files with points or outlines also exist, according to the description below. GDAL reads grids only.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GDAL | decodes the picture: reads and writes; a text grid |
+| GDAL | reads and writes grids |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://gdal.org/drivers/raster/zmap.html>
+- [GDAL: ZMap](https://gdal.org/en/stable/drivers/raster/zmap.html)
+- [Description by David Baker](https://lists.osgeo.org/pipermail/gdal-dev/2011-June/029173.html), sent to the GDAL mailing list in 2011
 
 ## Samples
 
-None recorded yet.
+- [US Geological Survey, Open-File Report 03-230](https://pubs.usgs.gov/of/2003/ofr-03-230/DATA/), with `.dat` files
 
 ## Original software
 
-None recorded yet.
+None found.
 
 ## Related formats
 
-None recorded yet.
+- [Surfer grid](../g/golden-software-surfer-grid.md): another format for grids of heights
 
 ## Technical specification
 
-Not written yet.
+Three lines after the comments give the width of each number in characters, the value that means "no data", the number of rows and columns, and the edges of the grid. A line with `@` ends the header. The numbers go down the columns, starting at the upper left. Each new column starts on a new line.
 
 ## Open questions and notes
 
@@ -68,3 +69,4 @@ None recorded yet.
 
 - Date: no source
 - [gdal: `doc/source/drivers/raster/zmap.rst`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/zmap.rst)
+- <https://lists.osgeo.org/pipermail/gdal-dev/2011-June/029173.html>

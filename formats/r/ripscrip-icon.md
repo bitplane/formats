@@ -1,12 +1,12 @@
 ---
 id: ripscrip-icon
 name: "RIPscrip Icon"
-also_known_as: []
+also_known_as: ["RIPterm Image"]
 kinds: ["icon or cursor"]
 extensions: ["icn", "msk", "hot", "bmm", "bmh"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS", "Windows"]
+developers: ["TeleGrafix Communications"]
 first_released: "1993"
 date_basis: "sourced"
 registry_ids:
@@ -16,46 +16,36 @@ registry_ids:
   loc: []
   dexvert: ["ripIcon"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # RIPscrip Icon
 
-RIPscrip Icon (also known as RIPterm Image, RIP Icon, etc.) is a family of raster graphics formats associated with the RIPterm BBS software. It usually refers to the ICN format in particular. It is mainly used for icons, such as graphics for buttons, but can be used for other purposes.
-
-RIPterm 1.x uses .ICN format, and also .MSK ("mask") and .HOT ("hot icon") formats.
-
-RIPterm 2.x uses standard [Windows BMP](../b/bmp.md) format, and also .BMM ("mask") and .BMH ("hot icon") formats.
-
-[RIPscrip](../r/ripscrip.md) (also spelled RIPscript) is a format for defining user interfaces.
+Small pictures, mostly for buttons, that go with [RIPscrip](../r/ripscrip.md), a language for drawing the screens of bulletin boards (BBS). They were used by the program RIPterm.
 
 ## How to recognise it
+
+There is no signature. The extension is `.icn`, and `.msk` and `.hot` for masks and for icons that are being clicked.
 
 Names other tools give it: `deark: ripicon`.
 
 ## Versions and variants
 
-None recorded yet.
+| Program | Extensions | What they are | Source |
+|---|---|---|---|
+| RIPterm 1.x | `.icn`, `.msk`, `.hot` | a format of its own | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/RIPscrip_Icon) |
+| RIPterm 2.x | `.bmp`, `.bmm`, `.bmh` | Windows [BMP](../b/bmp.md); `.bmm` and `.bmh` probably too | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/RIPscrip_Icon) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| abydosconvert | decodes the picture |
-| deark | decodes the picture: marked experimental; 16-colour pictures only |
-| XnView | named in its format list, depth unknown |
+| deark | decodes pictures with 16 colours, also several in one file |
+| [abydos](http://snisurset.net/code/abydos/) | decodes the picture |
+| XnView | in its format list |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) (read-only)
-- [RIPterm 1.54](http://cd.textfiles.com/cavebbsfiles/NET/RIPTM154.EXE) ([Self-extracting ZIP](https://fileformats.archiveteam.org/wiki/Self-extracting_ZIP) format)
-- [RIPterm 2.20](http://cd.textfiles.com/cavebbsfiles/NET/RT22001.EXE) ([Self-extracting ZIP](https://fileformats.archiveteam.org/wiki/Self-extracting_ZIP) format)
 
 ## Documentation
 
@@ -76,33 +66,18 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [RIPterm 1.54](http://cd.textfiles.com/cavebbsfiles/NET/RIPTM154.EXE) and [RIPterm 2.20](http://cd.textfiles.com/cavebbsfiles/NET/RT22001.EXE), DOS. Whether they can save icons was not checked.
 
 ## Related formats
 
-None recorded yet.
+- [RIPscrip](../r/ripscrip.md): the language that uses the icons
+- [BGI image](../b/bgi-image.md): the same layout, according to RIPscrip's description
 
 ## Technical specification
 
-Not written yet.
+From deark's source. The width less 1 and the height less 1 come first, 2 bytes each and little-endian. Every row has four colour planes one after another. The colours are the usual 16 of a PC. Two more bytes follow the picture.
 
-What the ArchiveTeam wiki says:
-
-### Format
-
-#### ICN
-
-ICN files have a four-byte header indicating the width and height, followed by uncompressed pixel data. Images use a 16-color predefined palette. 256-color images are also said to be possible, though it's not clear how they could be identified.
-
-According to the RIPSCRIP.DOC file, ICN "is identical in design to the [Borland BGI graphics putimage() and getimage() buffer format](../b/bgi-image.md)."
-
-#### MSK, HOT
-
-Format unknown. Possibly the same as ICN.
-
-#### BMM, BMH
-
-BMM and BMH files presumably use [BMP](../b/bmp.md) format, but interpreted in a special way.
+How `.msk` and `.hot` differ was not found; deark reads them in the same way.
 
 ## Open questions and notes
 

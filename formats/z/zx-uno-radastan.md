@@ -16,33 +16,35 @@ registry_ids:
   loc: []
   dexvert: ["radastan"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # ZX-Uno Radastan
 
-No description yet.
+A picture in the Radastan mode of the ZX-Uno, a new computer that works like the [ZX Spectrum](../s/scr-zx-spectrum.md). Every pixel can have any of 16 colours, which the ZX Spectrum itself cannot do.
 
 ## How to recognise it
 
-Not recorded yet.
+No signature; the size is always 6160 bytes.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded. The extension is `.rad` or `.scr`.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: one size, 6,160 bytes, 128 by 96 in 16 colours |
+| RECOIL | reads; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [Wikipedia: ZX Spectrum graphic modes](https://en.wikipedia.org/wiki/ZX_Spectrum_graphic_modes) describes the mode
+
+The layout comes from RECOIL.
 
 ## Samples
 
@@ -50,15 +52,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+None found.
 
 ## Related formats
 
-None recorded yet.
+- [ZX Spectrum ULAplus](../z/zx-spectrum-ulaplus.md): the same kind of palette
 
 ## Technical specification
 
-Not written yet.
+The picture has 128x96 pixels, each shown two wide and two high. There are two pixels in a byte, the left one in the high half. The palette follows at 6144: 16 bytes, each with three bits of green, three of red and two of blue. From [RECOIL's `recoil.fu`, line 7247](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L7247).
 
 ## Open questions and notes
 
@@ -68,3 +70,4 @@ None recorded yet.
 
 - Date: [recoil: `www/news.xml`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/www/news.xml) (RECOIL 3.2.0, 2015-01-28)
 - [recoil: `recoil.fu` line 7247](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L7247)
+- <https://en.wikipedia.org/wiki/ZX_Spectrum_graphic_modes>

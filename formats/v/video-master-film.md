@@ -1,12 +1,12 @@
 ---
 id: video-master-film
 name: "Video Master Film"
-also_known_as: []
+also_known_as: ["VideoMaster"]
 kinds: ["animation"]
 extensions: ["flm", "vid", "vsq"]
 mime_types: []
-platforms: ["Atari"]
-developers: []
+platforms: ["Atari ST", "Amiga"]
+developers: ["Microdeal"]
 first_released: "~1991"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -15,39 +15,34 @@ registry_ids:
   wikidata: ["Q105859898"]
   loc: []
   dexvert: []
-opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "reverse engineering"]
+opened_by: "open tool"
+status: researched
+needs: ["date"]
 ---
 
 # Video Master Film
 
-Video Master Film is an animated graphics format associated with Video Master (also written "VideoMaster"), a video capture product by Microdeal. There were versions for Atari ST and Amiga computers.
+Short films from Video Master, a video capture product by Microdeal for the Atari ST and the Amiga.
 
 ## How to recognise it
 
-Not recorded yet.
+Files start with the text `VMAS`, followed by the version, such as `1x`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| `.vid` | not found | Pictures only | [Atari Forum Wiki](https://temlib.org/AtariForumWiki/index.php/Video_Master_file_format) |
+| `.flm` | not found | Pictures and sound | as above |
+| `.vsq` | not found | Pictures, sound and a sequence of keys | as above |
 
 ## What opens it
 
-No open reader for the full picture was found.
-
 | Program | What it does |
 |---|---|
-| deark | partial |
+| deark | saves each frame as a picture; leaves out the sound and the sequence |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Video Master Amiga v1.2 software](https://archive.org/details/Videomaster_v1.2_1992_Microdeal)
-- [deark](https://entropymine.com/deark/) (Can extract images.)
 
 ## Documentation
 
@@ -62,8 +57,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-- Video Master 1.2 (1992); Amiga; full program
-- Where: no copy found by title on archive.org
+- [Video Master 1.2 for the Amiga](https://archive.org/details/Videomaster_v1.2_1992_Microdeal) (1992)
 
 ## Related formats
 
@@ -150,10 +144,11 @@ Value   PAL     NTSC    Units
 
 ## Open questions and notes
 
-None recorded yet.
+- The frames are 160 × 100 pixels in 16 colours, by deark's source.
 
 ## Sources
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Video_Master_Film), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt)
+- [deark: `modules/atari-img.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/atari-img.c)

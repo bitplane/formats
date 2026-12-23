@@ -1,34 +1,32 @@
 ---
 id: vips
 name: "VIPS"
-also_known_as: []
+also_known_as: ["libvips image"]
 kinds: ["raster"]
 extensions: ["v"]
 mime_types: []
 platforms: []
 developers: []
-first_released: "~1990"
+first_released: "~1993"
 date_basis: "unsourced estimate"
 registry_ids:
   just_solve: "VIPS"
-  pronom: []
+  pronom: ["fmt/1811"]
   wikidata: []
   loc: []
   dexvert: ["vips"]
 opened_by: "library"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: ["date"]
 ---
 
 # VIPS
 
-VIPS file format is a raster image format associated with the VIPS image processing library.
+The own format of libvips, a library for very large pictures. The library grew out of European research projects on imaging paintings; the first of them, VASARI, ended in 1993.
 
 ## How to recognise it
 
-Files begin with signature bytes `B6 A6 F2 08`.
-
-Names other tools give it: `VIPS bitmap`.
+Files start with `08 F2 A6 B6` when the pixels have the low byte first, or `B6 A6 F2 08` when they have the high byte first.
 
 ## Versions and variants
 
@@ -38,28 +36,17 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| ImageMagick | reads and writes |
-| ImageMagick (via dexvert) | separate converter |
-| XnView | named in its format list, depth unknown |
+| libvips | the format's own library; reads and writes |
+| ImageMagick | reads and writes; libvips calls its support "basic" |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [libvips](http://www.vips.ecs.soton.ac.uk/index.php?title=Libvips) and [nip2](http://www.vips.ecs.soton.ac.uk/index.php?title=Nip2)
-  - Download: [Releases](http://www.vips.ecs.soton.ac.uk/index.php?title=Supported) · [Development](http://www.vips.ecs.soton.ac.uk/index.php?title=Development)
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick) (starting with v6.8.9-1)
-
 ## Documentation
 
-- [VIPS Manual v7.38, §1.2: The VIPS file format](http://www.vips.ecs.soton.ac.uk/supported/7.38/doc/html/vipsmanual/vipsmanualse2.html)
-  - [VIPS Manual, current version](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/vipsmanual/vipsmanual.html)
+- [libvips: The libvips file format](https://www.libvips.org/API/current/file-format.html)
 
 ### More links
 
-- [VIPS website](http://www.vips.ecs.soton.ac.uk/index.php?title=VIPS)
 - [VIPS](https://en.wikipedia.org/wiki/VIPS_%28software%29)
 
 ## Samples
@@ -68,15 +55,20 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [libvips](https://github.com/libvips/libvips): the library, with the tools `vips`, `vipsheader` and `vipsedit`
 
 ## Related formats
 
-None recorded yet.
+- [Radiance HDR](../r/radiance-hdr.md): one of the two ways to pack pixels comes from there
 
 ## Technical specification
 
-Not written yet.
+From the description by libvips.
+
+- A header of 64 bytes, always with the low byte first, gives width, height, number of bands, kind of number, packing, colour model and resolution.
+- The pixels follow, line by line from the top, with the bands mixed and no padding.
+- A pixel can also be packed in 4 bytes, either as L\*a\*b\* colour or as in [Radiance HDR](../r/radiance-hdr.md).
+- After the pixels can come a block of XML with other data, such as a colour profile or EXIF.
 
 ## Open questions and notes
 
@@ -88,3 +80,5 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/VIPS), CC0
 - [dexvert: `src/format/image/vips.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/vips.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 454
+- [libvips: The libvips file format](https://www.libvips.org/API/current/file-format.html)
+- [Wikipedia: VIPS](https://en.wikipedia.org/wiki/VIPS_%28software%29)

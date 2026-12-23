@@ -6,7 +6,7 @@ kinds: ["fax or scanned page"]
 extensions: ["001", "ric"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Ricoh"]
 first_released: "~1992"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "documentation", "samples"]
 ---
 
 # Ricoh Fax
 
-No description yet.
+Fax pages in black and white from a Ricoh product called FaxNet, as far as the text in the files shows.
 
 ## How to recognise it
 
-Not recorded yet.
+The text `FAXNET / RICOH` is at offset 2. The extensions are `.001` and `.ric`.
 
 ## Versions and variants
 
@@ -36,16 +36,14 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: layout from: XnView's converter; Group 3 behind a 256-byte "FAXNET / RICOH" header; an earlier version of its reader was invented and has been replaced; own claims: written files checked with XnView |
-| XnView | named in its format list, depth unknown |
-
-PNGCrushCS says its layout came from: XnView's converter.
+| XnView | in its format list |
+| PNGCrushCS | reads and writes; its source says that it follows XnView |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found.
 
 ## Samples
 
@@ -57,15 +55,16 @@ None recorded yet.
 
 ## Related formats
 
-- Compression: CCITT Group 3
+- [CCITT Group 3](../c/ccitt-group-3.md): how the page is packed
+- [Ricoh IS30](../r/ricoh-is30-pig.md): scans from another Ricoh device
 
 ## Technical specification
 
-Not written yet.
+Only PNGCrushCS describes it. The header has 256 bytes and does not give a size. The width is always 1728 pixels, and the height is the number of rows that are found. The rows are packed with Group 3, one-dimensional, with the lowest bit first. This was not checked against any other source.
 
 ## Open questions and notes
 
-None recorded yet.
+- PNGCrushCS's source says that its first reader for this format was invented, and that this one replaced it.
 
 ## Sources
 

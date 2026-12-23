@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["grf"]
 mime_types: []
-platforms: ["ZX Spectrum"]
+platforms: ["ZX Profi"]
 developers: []
 first_released: "~1992"
 date_basis: "unsourced estimate"
@@ -16,33 +16,33 @@ registry_ids:
   loc: []
   dexvert: ["profi"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # ZX Spectrum Profi
 
-No description yet.
+Pictures for the Profi, a Soviet computer of 1991 that works like the [ZX Spectrum](../s/scr-zx-spectrum.md) but can show more pixels.
 
 ## How to recognise it
 
-Not recorded yet.
+The size is always 30848 bytes, and the file starts with `00 02 F0 00 04 00 80 00 01 13`.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: one size, 30,848 bytes, 16 colours |
+| RECOIL | reads; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found. The layout comes from RECOIL.
 
 ## Samples
 
@@ -50,15 +50,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+None found.
 
 ## Related formats
 
-None recorded yet.
+- [ZX Spectrum screen](../s/scr-zx-spectrum.md)
 
 ## Technical specification
 
-Not written yet.
+The picture has 512x240 pixels. The palette of 16 colours is at 10, one byte each, and the pixels start at 128. Each group of eight pixels has two bytes: one says which pixels are set, and one gives the two colours. From [RECOIL's `recoil.fu`, line 7274](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L7274).
 
 ## Open questions and notes
 
@@ -68,3 +68,4 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 7274](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L7274)
+- <https://en.wikipedia.org/wiki/List_of_ZX_Spectrum_clones>

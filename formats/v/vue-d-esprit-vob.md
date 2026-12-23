@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["vob", "mat"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["e-on software"]
 first_released: "~1997"
 date_basis: "estimate, with a sourced limit of >=1997"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["vueDEspritVOB"]
 opened_by: "closed program only"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "reverse engineering"]
 ---
 
 # Vue d'Esprit VOB
 
-No description yet.
+Objects (`.vob`) and materials (`.mat`) from Vue d'Esprit, later called Vue, a program for making landscapes in three dimensions. The files hold a small picture as a preview.
 
 ## How to recognise it
 
-Names other tools give it: `Vue d'Esprit :vob:`.
+TrID's pattern for objects from Vue 4 starts with `FF FF FF 5D 00 00 00 02`. No pattern for other versions was found.
 
 ## Versions and variants
 
@@ -36,8 +36,9 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| XnView | named in its format list, depth unknown |
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | preview only: layout from: real sample files; only the GIF preview; the 3D object itself is not read; own claims: written files checked with XnView |
+| Vue | the original program; free to download since 2024 |
+| XnView | shows the preview, it seems; how much it reads was not found |
+| PNGCrushCS | reads only the preview, a GIF; worked out from samples |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -48,11 +49,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - [dexvert samples: vueDEspritVOB](https://sembiance.com/fileFormatSamples/image/vueDEspritVOB/)
-- 3 or more local (.vob, .mat)
 
 ## Original software
 
-None recorded yet.
+- [Bentley: e-on software](https://www.bentley.com/software/e-on-software-free-downloads/): free copies of Vue by its present owner
 
 ## Related formats
 
@@ -64,10 +64,11 @@ Not written yet.
 
 ## Open questions and notes
 
-- a 3D object file: the picture in it is a preview, which is also all XnView is likely to show
+- The date is a limit: the program first came out on 8 November 1997.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/E-on_Vue>
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 465
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Vue`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Vue)
+- [TrID definitions](https://mark0.net/soft-trid-e.html)

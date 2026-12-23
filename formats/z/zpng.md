@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["zpng"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Christopher A. Taylor"]
 first_released: "<=2018"
 date_basis: "sourced"
 registry_ids:
@@ -16,29 +16,27 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # Zpng
 
-Zpng is an experimental raster image file format developed by Christopher A. Taylor. It uses [Zstd](https://fileformats.archiveteam.org/wiki/Zstandard) compression.
+A format for photos that loses nothing. Christopher A. Taylor wrote it in one evening to see if the Zstandard packing could beat [PNG](../p/png.md). The author does not expect others to use it.
 
 ## How to recognise it
 
-A Zpng file starts with signature bytes `f8 fb`.
-
-(This is assuming Zpng is intended to be a little-endian format, which seems likely, but hasn't been confirmed.)
+The bytes `F8 FB` at the start.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| catid/Zpng | decodes the picture |
+| catid/Zpng | reads and writes; the author's own library and program |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -50,7 +48,7 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-None found yet.
+- [Zpng: `zpng.cpp`](https://github.com/catid/Zpng/blob/master/zpng.cpp)
 
 ## Samples
 
@@ -58,15 +56,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Zpng](https://github.com/catid/Zpng), free software
 
 ## Related formats
 
-None recorded yet.
+- [PNG](../p/png.md)
 
 ## Technical specification
 
-Not written yet.
+Low byte first. After the signature come the width and the height, 16 bits each, then the number of values in a pixel (1 to 4) and the bytes in a value (1 or 2). Each colour is stored apart, as the difference from the pixel to the left, and the whole is packed with Zstandard.
 
 ## Open questions and notes
 
@@ -77,3 +75,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/Zpng>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Zpng), CC0
 - <https://github.com/catid/Zpng>
+- [Zpng: `zpng.cpp`](https://github.com/catid/Zpng/blob/master/zpng.cpp)

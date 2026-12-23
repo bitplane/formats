@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["zoomBrowserExThumbnailCache"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "reverse engineering"]
 ---
 
 # ZoomBrowser Ex thumbnail cache
 
-ZoomBrowser Ex thumbnail cache (ZbThumbnail.info) is a file output by Canon's [ZoomBrowser Ex](http://web.canon.jp/imaging/software/zbex5-e/) [image organizing](http://en.wikipedia.org/wiki/Image_organizer) application.
+A hidden file named `ZbThumbnail.info`, with small previews of the pictures in a folder. ZoomBrowser EX, a program by Canon for sorting photos, writes one in each folder that it opens.
 
 ## How to recognise it
 
@@ -43,15 +43,13 @@ As PRONOM lists them:
 | Program | What it does |
 |---|---|
 | foremost (file carver) | unpacks the pictures inside: JPEG thumbnails |
+| zbthumbnail-extractor | unpacks the JPEG previews; written in Python |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-### More links
-
-- [ZbThumbnail.info JPEG extractor code in Python](https://github.com/ross-spencer/zbthumbnail-extractor)
-- [Canon ZoomBrowser Ex](http://usa.canon.com/cusa/consumer/standard_display/utility_browser)
+None found. The wiki describes how to take out the previews.
 
 ## Samples
 
@@ -60,33 +58,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+None found.
 
 ## Related formats
 
-None recorded yet.
+- [JPEG](../j/jpeg.md): the format of the previews
 
 ## Technical specification
 
-Not written yet.
+The file starts with `zbex`. The previews are complete JPEG files, one after another, and the last one ends the file. A program can find them by their first bytes (`FF D8`) and last bytes (`FF D9`). The file also has the names of the pictures, sometimes more names than previews. How names and previews belong together is not known.
 
-What the ArchiveTeam wiki says:
-
-### Digital Preservation Notes
-
-Documentation on the file is lacking but its purpose seems to be to support the display of image thumbnails in the Zoombrowser Ex application. Images are indexed and a lower resolution version created, and stored in the file, to be rendered as a thumbnail in the Zoombrowser window. ZbThumbnail files are created for each folder that is indexed by the tool. The file is created as a Windows 'hidden' file and its existence would not be known by the majority of users with a default configuration in Microsoft Windows. The file might contain information not elsewhere present in the Windows system. For example, even in a folder with no images, its existence suggests that images were once present and viewed using Zoombrowser Ex. 
-
-Thumbnail files can be extracted from the object using forensic techniques and we can see what was once there and indexed. The file also seems to maintain a textual component, e.g. the corresponding file names for the images, and in some cases it seems that more file names exist than thumbnails. This is difficult to verify without an open specification for the object. The user would have little or no knowledge of this file, or its content.
-
-This file supports ZoomBrowser Ex, an application independent to Microsoft Windows.
-
-### Thumbnail Extraction
-
-The majority of the payload of the object are the thumbnails themselves. The last byte of the file is the trailing bytes of the last plain-encoded [JPEG](../j/jpeg.md) thumbnail file (`0xFF 0xD9`). The images can be extracted by searching for the opening bytes of a JPEG (`0xFF 0xD8`) and reading the following bytes up to a corresponding footer - this process is then repeated for the entire file. 
-
-Work needs to be done to understand if the file maintains a count of the number of objects one should be able to extract. 
-
-Work also needs to be done to understand how to pair image objects with their corresponding file names.
+The file can show which pictures were once in a folder, even when the pictures are gone.
 
 ## Open questions and notes
 

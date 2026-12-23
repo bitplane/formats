@@ -6,9 +6,9 @@ kinds: ["scientific or geospatial"]
 extensions: ["dta"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "?1990"
-date_basis: "unsourced estimate"
+developers: ["Carl Zeiss"]
+first_released: "<=1991"
+date_basis: "sourced limit, for the files that netpbm reads"
 registry_ids:
   just_solve: "Zeiss BIVAS"
   pronom: []
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # Zeiss BIVAS
@@ -30,17 +30,17 @@ It is not the same as [Zeiss LSM](../l/lsm.md) format.
 
 ## How to recognise it
 
-Not recorded yet.
+No signature. In the files that netpbm reads, the size of the file is the number of pixels plus 1024.
 
 ## Versions and variants
 
-None recorded yet.
+The name BIVAS comes from XnView. netpbm calls its files "Zeiss confocal", which is another kind of microscope. It isn't certain that the two are the same format.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| netpbm zeisstopnm | decodes the picture: grey or colour |
+| netpbm zeisstopnm | reads; no writing |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -50,15 +50,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 - [GrafX2](http://pulkomandy.tk/projects/GrafX2) (format named "img")
-- [PV](http://w-wiedmann.homepage.t-online.de/homepage.htm) (MS-DOS binary)
+- [PV](https://web.archive.org/web/20121217072148/http://w-wiedmann.homepage.t-online.de/homepage.htm) (archived copy) (MS-DOS binary)
 
 ## Documentation
 
-### More links
-
-- [PV documentation](http://w-wiedmann.homepage.t-online.de/pveinfo.htm) has some information
+- [netpbm: `zeisstopnm.c`](https://sourceforge.net/p/netpbm/code/HEAD/tree/trunk/converter/other/zeisstopnm.c), with a description that a Zeiss engineer gave in 1991
 
 ## Samples
 
@@ -66,15 +63,16 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found.
 
 ## Related formats
 
-None recorded yet.
+- [KONTRON](../k/kontron.md)
+- [Zeiss LSM](../l/lsm.md): another microscope format by Zeiss
 
 ## Technical specification
 
-Not written yet.
+These are the files that netpbm reads. The pixels come first, one byte each. A block of 1024 bytes ends the file. It has a colour table with 256 values each for blue, red and green, then the width and the height, and then texts from the screen of the microscope.
 
 ## Open questions and notes
 
@@ -82,7 +80,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: <https://sourceforge.net/p/netpbm/code/HEAD/tree/trunk/converter/other/zeisstopnm.c>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Zeiss_BIVAS), CC0
-- `sources/p3/netpbm/zeisstopnm.html` (survey file; public link needed)
+- [netpbm: `zeisstopnm.c`](https://sourceforge.net/p/netpbm/code/HEAD/tree/trunk/converter/other/zeisstopnm.c)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 503

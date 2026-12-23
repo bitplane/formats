@@ -1,14 +1,14 @@
 ---
 id: viff
 name: "VIFF"
-also_known_as: []
+also_known_as: ["Khoros Visualization/Image File Format", "xvimage"]
 kinds: ["raster"]
 extensions: ["xv", "viff"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "1990"
-date_basis: "sourced"
+platforms: ["Unix"]
+developers: ["University of New Mexico", "Khoral"]
+first_released: "~1990"
+date_basis: "unsourced estimate"
 registry_ids:
   just_solve: "VIFF"
   pronom: []
@@ -16,15 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["viff"]
 opened_by: "library"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # VIFF
 
-VIFF, or Khoros Visualization image, is a raster image file format associated with the Khoros data analysis and visualization software. It is a fairly complex format, supporting a variety of image types, color spaces, compression schemes, etc.
-
-Apparently, there are at least two Khoros formats named VIFF. Khoros 1.x's VIFF format (which we'll call VIFF 1.0) was called xvimage by Khoros 2.x, and a new "VIFF" (2.0) format was introduced. Note that this "xvimage" format is not related to the [XV image viewer](http://www.trilon.com/xv/), and presumably is not related to the [XvImage X Window System format](https://en.wikipedia.org/wiki/XvImage).
+Pictures and other data from Khoros, a visual programming system for image processing and plotting on Unix. There are two different formats with this name: the one of Khoros 1, which Khoros 2 calls "xvimage", and a new one that came with Khoros 2.
 
 ## How to recognise it
 
@@ -36,31 +34,22 @@ Names other tools give it: `Khoros Visualization Image File Format`, `Khoros Vis
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| VIFF 1.0 | about 1990 | Header of 1,024 bytes; starts with `AB 01` | [Encyclopedia of Graphics File Formats](https://www.fileformat.info/format/viff/egff.htm) |
+| VIFF 2.0 | not found | Built on the GNU dbm database format, with one byte in front | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/VIFF) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ImageMagick | reads and writes |
-| Bio-Formats | decodes the picture |
-| abydosconvert | decodes the picture |
-| ImageMagick (via dexvert) | separate converter |
-| imconv (SDSC) | separate converter |
-| XnView | named in its format list, depth unknown |
-| tomsViewer (run by dexvert, win7) | another old program |
+| ImageMagick | reads and writes version 1; only without packing |
+| Bio-Formats | reads version 1; does not write |
+| XnView | in its list of formats; how much it reads was not found |
+| abydos | reads |
+| Image Alchemy, imconv | old converters that dexvert runs |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick) (format named "VIFF" or "XV")
-- [abydos](http://snisurset.net/code/abydos/)
-- Khoros
-  - <http://ftp.funet.fi/index/graphics/packages/khoros/>
-  - [Khoros 2.1](http://www.idi.ntnu.no/~bilde/download/khoros/)
 
 ## Documentation
 
@@ -70,7 +59,6 @@ Not all of these have been checked against the table above.
 
 ## Samples
 
-- <http://www.fileformat.info/format/viff/sample/index.htm>
 - [input.viff](https://github.com/ImageMagick/ImageMagick6/tree/master/PerlMagick/t/input.viff) (PerlMagick test file)
 - [khoros2.0.2+p2DR.tar.gz](http://ftp.funet.fi/index/graphics/packages/khoros/khoros2.0.2+p2DR.tar.gz) → datamanip/data/testdata/
 - [dexvert samples: viff](https://sembiance.com/fileFormatSamples/image/viff/)
@@ -85,23 +73,16 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Version 1, from the Encyclopedia of Graphics File Formats.
 
-What the ArchiveTeam wiki says:
-
-### History
-
-Khoros was originally developed at the University of New Mexico. The first public beta release was in 1990, and the first official release was in 1991. Somehow (in 1992?) it came to be owned by a company named Khoral. In 1996, it was split into two products: Khoros Pro and Advanced Khoros. In 2004, Khoros Pro was sold to Accusoft and renamed VisiQuest.
-
-### Format
-
-VIFF 1.0 files begin with a 1024-byte fixed header.
-
-VIFF 2.0 format is based on [GNU dbm](https://fileformats.archiveteam.org/wiki/GDBM) format, with an additional byte at the beginning of the file to indicate the platform.
+- The header holds the file type, the byte order (byte 4), a comment of 512 bytes, the size, the number of pictures and bands, the kind of number, the packing, the colour map and the colour model.
+- The kind of number can be single bits, 8, 16 or 32 bits, or floating-point, also as complex numbers.
+- The format names five ways of packing. Khoros 1.0 itself supported only one of them, ALZ, and unpacked data.
+- The book puts the colour map after the picture. ImageMagick reads the map first.
 
 ## Open questions and notes
 
-None recorded yet.
+- The history above and in the wiki has no source of its own, so the date is an estimate.
 
 ## Sources
 
@@ -110,3 +91,5 @@ None recorded yet.
 - [Bio-Formats format table](https://bio-formats.readthedocs.io/en/stable/supported-formats.html)
 - [dexvert: `src/format/image/viff.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/viff.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 234
+- [Encyclopedia of Graphics File Formats: VIFF](https://www.fileformat.info/format/viff/egff.htm)
+- [ImageMagick: `coders/viff.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/viff.c)

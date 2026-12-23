@@ -77,7 +77,7 @@ Not all of these have been checked against the table above.
 
 ## Samples
 
-- <http://whatis.rest7.com/how-to-open-pa3-file> (dead link, no archived copy found)
+- <https://web.archive.org/web/20191231092728/http://whatis.rest7.com/how-to-open-pa3-file> (archived copy)
 - [dexvert samples: pabloPaint](https://sembiance.com/fileFormatSamples/image/pabloPaint/)
 
 ## Original software

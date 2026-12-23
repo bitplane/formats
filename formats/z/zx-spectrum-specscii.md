@@ -16,33 +16,33 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # ZX Spectrum SpecSCII
 
-No description yet.
+A picture made of characters for the ZX Spectrum. Nothing was found about the program behind it.
 
 ## How to recognise it
 
-Not recorded yet.
+The text `ZX_SSCII` at the start. The size is always 2452 bytes.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: header ZX_SSCII, one size, text cells |
+| RECOIL | reads; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+None found. The layout comes from RECOIL.
 
 ## Samples
 
@@ -50,15 +50,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found.
 
 ## Related formats
 
-None recorded yet.
+- [ZX Spectrum screen](../s/scr-zx-spectrum.md)
 
 ## Technical specification
 
-Not written yet.
+The file has the shapes of 112 characters from 12 on, eight bytes each. The number of the character for each of the 32x24 places starts at 908, and the colours at 1676. Both go down the columns. From [RECOIL's `recoil.fu`, line 6868](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L6868).
 
 ## Open questions and notes
 

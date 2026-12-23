@@ -5,36 +5,28 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["v", "vp"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "<=1993"
-date_basis: "sourced"
+platforms: ["Unix"]
+developers: ["University of British Columbia"]
+first_released: "~1993"
+date_basis: "unsourced estimate"
 registry_ids:
   just_solve: "Vista data file"
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "open tool"
-status: draft
-needs: ["versions"]
+opened_by: "library"
+status: researched
+needs: ["date", "versions", "original software"]
 ---
 
 # Vista data file
 
-Vista is a computer vision toolkit for [X-Windows](https://fileformats.archiveteam.org/wiki/X_Window_System), developed by Art Pope and David Lowe at the University of British Columbia. It has two native file formats:
-- Vfile - Vista data file format (.v)
-- Vplain - Vista plain file format for images (.vp)
-
-Vfile has a plain text header, followed by binary data. It may store an image, or other data.
-
-Vplain is a plain text format that stores a raster image.
-
-Vista appears to be related in some way to the MIA medical image processing toolkit.
+Two formats from Vista, a computer vision toolkit for the X Window System by Art Pope and David Lowe at the University of British Columbia. `Vfile` (`.v`) can hold pictures, edges and other objects together. `Vplain` (`.vp`) holds one picture as plain text.
 
 ## How to recognise it
 
-Not recorded yet.
+`.v` files start with the text `V-data 2 {`.
 
 ## Versions and variants
 
@@ -44,20 +36,13 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| libvistaio (C, open source, Debian package) | decodes the picture: the original UBC Vista reading code, split out; VistaIOReadImages reads the images in a .v file |
-| XnView | named in its format list, depth unknown |
+| libvistaio (C, open source; in Debian) | the reading and writing part of the original Vista library, taken out for use on its own |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [vista-2.0.tar.gz](ftp://ftp.uni-potsdam.de/pub/unix/graphics/imageprocessing/vista/vista-2.0.tar.gz)
-- <http://sourceforge.net/projects/mia/files/vista/>
-
 ## Documentation
 
+- [Vista: data file format](https://www.cs.ubc.ca/labs/lci/vista/file.html)
 - [vista-2.0.tar.gz](ftp://ftp.uni-potsdam.de/pub/unix/graphics/imageprocessing/vista/vista-2.0.tar.gz) → man/man5/Vfile.man, man/man5/Vplain.man
 
 - Notes: file format page of the Vista library
@@ -77,11 +62,15 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [VIPS](../v/vips.md): another format that uses `.v`
 
 ## Technical specification
 
-Not written yet.
+From Vista's own page, for `.v`:
+
+- The first part is plain text and describes the objects in the file. It can be changed with a text editor.
+- The second part holds what has to be small, such as pixels, with the same byte order on every computer.
+- Users can add their own properties and their own kinds of object.
 
 ## Open questions and notes
 
@@ -94,3 +83,4 @@ None recorded yet.
 - <https://github.com/gerddie/vistaio>
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 462
 - <https://cs.ubc.ca/labs/lci/vista/file.html>
+- [TrID definitions](https://mark0.net/soft-trid-e.html)

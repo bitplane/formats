@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["rmc"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "~2010"
-date_basis: "unsourced estimate"
+platforms: ["Windows"]
+developers: ["The Learning Company"]
+first_released: "<=1999"
+date_basis: "sourced; the year of the program"
 registry_ids:
   just_solve: "RMC"
   pronom: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "original software", "reverse engineering"]
+status: researched
+needs: ["versions", "documentation", "specification", "reverse engineering"]
 ---
 
 # RMC
 
-No description yet.
+Files of Pokémon Project Studio (1999), a program for Windows about the game. They probably hold its pictures, but this is not certain.
 
 ## How to recognise it
 
-Not recorded yet.
+Not known. The extension is `.rmc`. A `.grc` file may belong to each.
 
 ## Versions and variants
 
@@ -34,11 +34,11 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
+No program that opens it was found, besides Pokémon Project Studio.
 
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
@@ -48,7 +48,7 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- [Pokémon Project Studio, Red Version](https://archive.org/details/pokemon-project-studio-red-version) and [Blue Version](https://archive.org/details/PokemonProjectStudioBlue), on archive.org: Windows, 1999. Whether they write this format is not known.
 
 ## Related formats
 
@@ -56,23 +56,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Description
-
-RMC is a mostly unknown filetype. It most likely contains graphics data for the PC program Pokemon Project Studio (Red version and Blue version).
-
-A companion file of extension [GRC](https://fileformats.archiveteam.org/wiki/GRC) may be required, and may hold vital information.
-
-### Extensions
-
-- .rmc
-
-### Interpreters
-
-RMC files are able to be interpreted by the Pokemon Project Studio [EXE](https://fileformats.archiveteam.org/wiki/EXE) file, but can not be directly read from by the end-user.
+Not known.
 
 ## Open questions and notes
 
@@ -80,5 +64,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/RMC), CC0
+- Date: <https://archive.org/details/pokemon-project-studio-red-version>

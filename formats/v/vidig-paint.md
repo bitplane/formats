@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Atari 8-bit"]
 developers: []
 first_released: "1992"
-date_basis: "sourced"
+date_basis: "unsourced estimate"
 registry_ids:
   just_solve: "Vidig Paint"
   pronom: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["rap"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["date", "versions"]
 ---
 
 # Vidig Paint
 
-Vidig Paint is a graphics program for the Atari line of computers.
+Pictures from Vidig Paint, a paint program for the Atari 8-bit computers.
 
 ## How to recognise it
 
-`.rap` files are exactly 7681 bytes long.
+There is no signature. Files are 7,681 bytes long.
 
 ## Versions and variants
 
@@ -36,15 +36,9 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: 16 shades of one colour |
+| RECOIL | reads the picture; since version 3.3.0 (August 2015) |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
@@ -66,14 +60,18 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's decoder.
+
+- 192 lines of 40 bytes in the Atari's graphics mode 9. Each byte holds two pixels, so a line has 80 wide pixels.
+- The last byte is the colour. Every pixel is one of 16 shades of it.
 
 ## Open questions and notes
 
-None recorded yet.
+- The year 1992 comes from the ArchiveTeam wiki, which does not say where it got it.
 
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/Vidig_Paint>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Vidig_Paint), CC0
 - [recoil: `recoil.fu` line 16711](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L16711)
+- [RECOIL news](https://recoil.sourceforge.net/news.html)

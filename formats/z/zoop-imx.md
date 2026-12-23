@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["imx"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Hookstone"]
 first_released: "1995"
 date_basis: "sourced"
 registry_ids:
@@ -16,33 +16,33 @@ registry_ids:
   loc: []
   dexvert: ["zoopGameGraphics"]
 opened_by: "closed program only"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["reverse engineering"]
 ---
 
 # Zoop IMX
 
-No description yet.
+Pictures from Zoop, a puzzle game of 1995 by Hookstone. They are [PCX](../p/pcx.md) files with every byte changed.
 
 ## How to recognise it
 
-Names other tools give it: `Zoop game graphics`.
+The first byte is `A0`, which is the PCX start byte `0A` after the change below.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| XnView | named in its format list, depth unknown |
+| XnView | lists PCX, which it can read once the bytes are changed back |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/Zoop>
+None found. The change is taken from dexvert.
 
 ## Samples
 
@@ -50,15 +50,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+The game Zoop; no link was looked for.
 
 ## Related formats
 
-None recorded yet.
+- [PCX](../p/pcx.md)
 
 ## Technical specification
 
-Not written yet.
+To get a PCX file, change every byte with an exclusive or (XOR) of `AA` (hex). From [dexvert: `src/format/image/zoopGameGraphics.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/zoopGameGraphics.js).
 
 ## Open questions and notes
 

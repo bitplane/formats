@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["zinc"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "~1991"
-date_basis: "unsourced estimate"
+developers: ["Zinc"]
+first_released: "<=1990"
+date_basis: "sourced limit: the netpbm manual page"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,36 +16,34 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # Zinc interface library bitmap
 
-No description yet.
+A black and white picture written as a piece of C source code. It was made for programs that use the Zinc Interface Library, version 1.0.
 
 ## How to recognise it
 
-Not recorded yet.
+A text file that starts with `USHORT`, a name and `[] = {`. The extension `.zinc` comes from PNGCrushCS.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: parses the C source array; not independently checked |
-| netpbm pbmtozinc | writes only |
-
-PNGCrushCS says its layout came from: not stated.
+| PNGCrushCS | reads and writes |
+| netpbm pbmtozinc | writes; no reading |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://netpbm.sourceforge.net/doc/directory.html>
+- [netpbm: `pbmtozinc`](https://netpbm.sourceforge.net/doc/pbmtozinc.html)
 
 ## Samples
 
@@ -53,15 +51,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found.
 
 ## Related formats
 
-None recorded yet.
+- [XBM](../x/xbm.md): another picture format that is C source code
 
 ## Technical specification
 
-Not written yet.
+The first two numbers are the width and the height. The pixels follow as numbers of four hex digits, each with 16 pixels. The highest bit is the leftmost pixel, and a set bit is black. From [netpbm: `pbmtozinc.c`](https://sourceforge.net/p/netpbm/code/HEAD/tree/trunk/converter/pbm/pbmtozinc.c).
 
 ## Open questions and notes
 
@@ -69,6 +67,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: <https://netpbm.sourceforge.net/doc/pbmtozinc.html>
 - <https://github.com/Hawkynt/PNGCrushCS/tree/main/Hawkynt.FileFormats.Images/Formats/Zinc>
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
+- [netpbm: `pbmtozinc.c`](https://sourceforge.net/p/netpbm/code/HEAD/tree/trunk/converter/pbm/pbmtozinc.c)

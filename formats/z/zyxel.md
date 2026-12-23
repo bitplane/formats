@@ -16,39 +16,33 @@ registry_ids:
   loc: []
   dexvert: ["zyxelFAX"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # Zyxel
 
-Zyxel is an image format for storing fax images.
+A fax page. The name comes from the text at the start of the file.
 
 ## How to recognise it
 
-Names other tools give it: `Zyxel FAX format`.
+The text `ZyXEL`, followed by `00 02 00`.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| wuimg | decodes the picture: fax pages |
+| wuimg | reads; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [wuimg](https://codeberg.org/kaleido/wuimg)
-
 ## Documentation
 
-None found yet.
+None found. The layout comes from wuimg.
 
 ## Samples
 
@@ -56,15 +50,15 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+None found.
 
 ## Related formats
 
-None recorded yet.
+- [CCITT Group 3](../c/ccitt-group-3.md): the packing
 
 ## Technical specification
 
-Not written yet.
+The header has 16 bytes, with the width at 10. If the number at 8 is not zero, 32 more bytes follow; what they mean is not known. The page is packed as fax Group 3 in one direction, with the lowest bit first. From [wuimg: `src/lib/fax.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/fax.c#L369).
 
 ## Open questions and notes
 

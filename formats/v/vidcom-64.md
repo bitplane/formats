@@ -7,8 +7,8 @@ extensions: ["vid"]
 mime_types: []
 platforms: ["Commodore 64"]
 developers: []
-first_released: "<=1985"
-date_basis: "sourced"
+first_released: "~1985"
+date_basis: "unsourced estimate"
 registry_ids:
   just_solve: "Vidcom 64"
   pronom: []
@@ -16,19 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["vidcom64"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["date", "versions"]
 ---
 
 # Vidcom 64
 
-Vidcom 64 is a graphics program for the Commodore 64.
+Pictures from Vidcom 64, a paint program for the Commodore 64.
 
 ## How to recognise it
 
-Files start with `0x0058` and are exactly 10050 bytes long.
-
-Names other tools give it: `Drazpaint (C64) bitmap`, `Vidcom 64 :vid:`.
+Files start with `00 58`, the address where the picture is loaded, and are 10,050 bytes long. [Drazpaint](../d/drazpaint.md) files start with the same two bytes, so check the length too.
 
 ## Versions and variants
 
@@ -44,14 +42,6 @@ None recorded yet.
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [abydos](http://snisurset.net/code/abydos/)
 
 ## Documentation
 
@@ -69,15 +59,25 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Drazpaint](../d/drazpaint.md): same load address, other layout
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's decoder. The picture uses the C64's multicolour mode: 160 × 200 pixels, each twice as wide as high, with up to four colours in each block of 4 × 8 pixels.
+
+| Place | Length | What it holds |
+|---|---|---|
+| 0 | 2 | Load address |
+| 2 | 1,000 | Colour memory |
+| 1,026 | 1,000 | Screen memory, with two more colours for each block |
+| 2,026 | 1 | Background colour |
+| 2,050 | 8,000 | The pixels |
+
+The numbers count from the start of the file.
 
 ## Open questions and notes
 
-None recorded yet.
+- The date could not be checked. It comes from csdb.dk, which refuses automated readers.
 
 ## Sources
 

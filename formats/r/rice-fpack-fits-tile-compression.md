@@ -22,7 +22,7 @@ needs: ["samples"]
 
 # Rice / fpack FITS tile compression
 
-A way to pack pictures in [FITS](../f/fits.md), the format of astronomy. The picture is cut into tiles, and each is packed by itself, often with a method called Rice. The program fpack makes such files.
+A way to pack pictures in [FITS](../f/flexible-image-transport-system.md), the format of astronomy. The picture is cut into tiles, and each is packed by itself, often with a method called Rice. The program fpack makes such files.
 
 ## How to recognise it
 
@@ -62,7 +62,7 @@ None recorded yet.
 
 ## Related formats
 
-- [FITS](../f/fits.md): the format it belongs to
+- [FITS](../f/flexible-image-transport-system.md): the format it belongs to
 
 ## Technical specification
 
@@ -75,6 +75,6 @@ None recorded yet.
 ## Sources
 
 - <https://docs.astropy.org/en/stable/io/fits/usage/image.html>
-- Date: <https://fits.gsfc.nasa.gov/registry/tilecompression.html>
 - <https://heasarc.gsfc.nasa.gov/fitsio/fpack/>
 - <https://fits.gsfc.nasa.gov/fits_standard.html>
+- Date: <https://fits.gsfc.nasa.gov/registry/tilecompression.html>
