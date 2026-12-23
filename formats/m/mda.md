@@ -1,12 +1,12 @@
 ---
 id: mda
 name: "MDA"
-also_known_as: []
+also_known_as: ["MicroDesign Area", "MicroDesign Page", "MDP"]
 kinds: ["raster"]
 extensions: ["mda", "mdp"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Amstrad PCW"]
+developers: ["Creative Technology"]
 first_released: "<=1992"
 date_basis: "sourced"
 registry_ids:
@@ -16,51 +16,41 @@ registry_ids:
   loc: []
   dexvert: ["microDesign"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: ["samples"]
 ---
 
 # MDA
 
-MicroDesign Area (MDA) and MicroDesign Page (MDP) are monochrome raster graphics formats with simple lossless compression used by the MicroDesign family of programs on the [Amstrad PCW](https://fileformats.archiveteam.org/wiki/Amstrad_PCW). MDA represents images of arbitrary size, whereas MDP represents the whole of one of a small set of fixed page sizes, and has a little extra metadata associated with that purpose.
-
-Due to the nature of the Amstrad PCW's display, each pixel in this format should be treated as being twice as tall as it is wide.
-
-The MDA format comes in two related versions: one that was produced/consumed by MicroDesign PCW version 2, and a later one with more compression used by MicroDesign 3.
-
-A few other PCW programs could use images in this format; notably, [LocoScript](https://fileformats.archiveteam.org/wiki/LocoScript) version 4 documents could reference MDA version 3 files.
-
-(FIXME: do these formats have any resemblance to the .DR(?) format used on the Amstrad CPC [MicroDesign](http://www.cpcwiki.eu/index.php/MicroDesign) or [MicroDesign Plus](http://www.cpcwiki.eu/index.php/MicroDesign_Plus)?)
+Black-and-white pictures from MicroDesign, a family of page design programs for the Amstrad PCW by Creative Technology. An "area" (`.mda`) can have any size. A "page" (`.mdp`) has one of a few fixed paper sizes. On the PCW's screen each pixel is twice as tall as wide.
 
 ## How to recognise it
+
+Begins with `.MDA` or `.MDP`, followed by `MicroDesignPCW` and a version.
 
 Names other tools give it: `MicroDesign data`, `MicroDesign Area bitmap`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Area, `v1.00` | not found | MicroDesign 2, ProSCAN and Tweak. Only solid black and white are shortened | [Creative Technology](http://www.chiark.greenend.org.uk/~jacobn/cpm/mdaspec.html) |
+| Area, `v1.30` | 1992 or earlier | MicroDesign 3. Each row is packed in the best of three ways | [Creative Technology](http://www.chiark.greenend.org.uk/~jacobn/cpm/mdaspec.html) |
+| Page | 1992 or earlier | MicroDesign 3. As above, with the paper size | [Creative Technology](http://www.chiark.greenend.org.uk/~jacobn/cpm/mdaspec.html) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
+| MicroDesign 3 | reads and writes all kinds |
+| [Netpbm `mdatopbm`](https://netpbm.sourceforge.net/doc/mdatopbm.html) and [`pbmtomda`](https://netpbm.sourceforge.net/doc/pbmtomda.html) | read areas and pages; write areas |
 | Pillow plugin (third party) | reads, with conditions |
-| netpbm mdatopbm | decodes the picture |
-| mdatopbm | separate converter |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm) includes the [mdatopbm](http://netpbm.sourceforge.net/doc/mdatopbm.html) and [pbmtomda](http://netpbm.sourceforge.net/doc/pbmtomda.html) tools to convert from and to these formats.
-
 ## Documentation
 
-- MicroDesign Page (.MDP) & Area (.MDA) File Specifications, Creative Technology, 1992
-  - [Online HTML version](http://www.chiark.greenend.org.uk/~jacobn/cpm/mdaspec.html) with extra annotations
-  - [PDF scan of original](http://www.chiark.greenend.org.uk/~jacobn/cpm/mdaspec.pdf)
+- [Page and area file specifications](http://www.chiark.greenend.org.uk/~jacobn/cpm/mdaspec.html), Creative Technology, 1992, with added notes; also as [a scan of the original](http://www.chiark.greenend.org.uk/~jacobn/cpm/mdaspec.pdf)
 
 ## Samples
 
@@ -76,11 +66,19 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Little-endian. The first 128 bytes are a "stamp" of text: `.MDA` or `.MDP`, `MicroDesignPCW`, the version, and the user's serial number. In a page, byte 34 gives the resolution (240 or 300 dots per inch) and byte 35 the paper size (A4 or A5, upright or sideways).
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 128 | 2 | height, a multiple of 4 |
+| 130 | 2 | width in bytes |
+| 132 | | rows of pixels, the leftmost in the highest bit; 1 is white |
+
+In the old kind, a `00` or `FF` byte is followed by a count, where 0 means 256. In the new kind, each row begins with a byte: 0 = one value for the whole row, 1 = run lengths, 2 = run lengths of the difference from the row above.
 
 ## Open questions and notes
 
-None recorded yet.
+- Whether the Amstrad CPC program MicroDesign uses a similar format is an open question on the ArchiveTeam wiki.
 
 ## Sources
 
@@ -88,3 +86,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/MDA), CC0
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - [dexvert: `src/format/image/microDesign.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/microDesign.js)
+- [Page and area file specifications](http://www.chiark.greenend.org.uk/~jacobn/cpm/mdaspec.html)

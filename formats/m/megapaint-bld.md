@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["bld"]
 mime_types: []
-platforms: ["Atari ST/STE"]
+platforms: ["Atari ST", "MS-DOS", "Windows"]
 developers: ["TommySoftware"]
 first_released: "<=1990"
 date_basis: "sourced"
@@ -16,58 +16,39 @@ registry_ids:
   loc: []
   dexvert: ["bld", "megaPaintPattern"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # MegaPaint BLD
 
-MegaPaint BLD is the main native raster graphics format of MegaPaint, a graphics editor developed by TommySoftware. There were editions of MegaPaint for Atari ST, MS-DOS, and Windows. Some were released as shareware. The best information about MegaPaint might be in German.
-
-In addition to raster graphics, MegaPaint apparently has some sort of support for vector graphics.
+Black-and-white pictures from MegaPaint, a paint program by the German company TommySoftware. It was made for the Atari ST and later for DOS and Windows. This page also covers its pattern files (`.pat`).
 
 ## How to recognise it
+
+`.bld` files have no signature. `.pat` files begin with the byte `07` and `PAT `.
 
 Names other tools give it: `deark: bld`, `MegaPaint :bld:`, `MegaPaint Pattern`, `deark: megapaint_pat`.
 
 ## Versions and variants
 
-None recorded yet.
+One layout is known, plain or packed. No date for each version was found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture |
-| wuimg | decodes the picture |
-| RECOIL | decodes the picture: plain or packed one-colour block of any size |
-| XnView | named in its format list, depth unknown |
+| [deark](https://entropymine.com/deark/) | decodes pictures, patterns and symbol libraries (`.lib`); the last two are partly guesswork, its author says |
+| RECOIL | decodes pictures |
+| wuimg | decodes pictures |
+| Farbfeld Utilities, Konvertor, XnView | named in format lists |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [Farbfeld Utilities](https://fileformats.archiveteam.org/wiki/Farbfeld_Utilities)
-- [Rest7 Online Converter](http://whatis.rest7.com/how-to-open-bld-file)
-- [deark](https://entropymine.com/deark/)
-- [wuimg](https://codeberg.org/kaleido/wuimg)
-- MegaPaint
-  - <http://cd.textfiles.com/pslmonthly25/words/dos/gr_draw/megapnt.exe> - MegaPaint PC Version 1.10; English; shareware
-  - [Weird Science Clip Art CD](https://archive.org/details/weird-science-clipart-cd) → UTILITY/PC/MEGAPANT/ - Another copy of PC v1.10
-  - <http://cd.textfiles.com/crawlycrypt2/crm_demo/megapait/> - MegaPaint Professional Demo v3.00; Atari ST; German
-  - <http://cd.textfiles.com/suzybatari1/picmanip/pic_m2r/mpntdemo/> - MegaPaint Professional Demo 4.00; Atari ST; English
-
 ## Documentation
 
-### More links
-
-- [German Wikipedia: TommySoftware](https://de.wikipedia.org/wiki/TommySoftware)
-- [MegaPaint file format](https://temlib.org/AtariForumWiki/index.php/MegaPaint_file_format), from the Atari Forum Wiki
+- [MegaPaint file format](https://temlib.org/AtariForumWiki/index.php/MegaPaint_file_format), Atari Forum Wiki
+- [TommySoftware on German Wikipedia](https://de.wikipedia.org/wiki/TommySoftware)
 
 ## Samples
 
@@ -78,41 +59,30 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [MegaPaint PC 1.10](http://cd.textfiles.com/pslmonthly25/words/dos/gr_draw/megapnt.exe) for DOS, shareware, with sample pictures
+- [MegaPaint Professional demo 3.00](http://cd.textfiles.com/crawlycrypt2/crm_demo/megapait/) for the Atari ST, in German
+- [MegaPaint Professional demo 4.00](http://cd.textfiles.com/suzybatari1/picmanip/pic_m2r/mpntdemo/) for the Atari ST, in English
+
+Whether the demos can save was not checked.
 
 ## Related formats
 
-Other MegaPaint formats include:
-- .PAT - MegaPaint pattern
-- .VEK - MegaPaint vector format
-- .LIB - MegaPaint symbols library
-- .VLB - MegaPaint vector symbols library
-- .FNT - MegaPaint font
+- [MegaPaint vector](../m/megapaint-vector.md): the program's drawings
+- `.pat` patterns, `.lib` symbols, `.vlb` vector symbols, `.fnt` fonts: all begin with the byte `07` and three letters that match the extension
 
 ## Technical specification
 
-Not written yet.
+Big-endian.
 
-What the ArchiveTeam wiki says:
-
-### Format details
-
-BLD format:
-
-| Offset | Type | Details |
+| Offset | Size | Meaning |
 |---|---|---|
-| 0 | signed int16 [BE](https://fileformats.archiveteam.org/wiki/Endianness) | Code for the image width and compression scheme. Actual width is 1 + the absolute value of this field. If negative, image is compressed. |
-| 2 | signed(?) int16 BE | Code for the image height. Actual height is 1 + the value of this field. |
-| 4 | bytes | The pixel data. After decompression if necessary (see below), the format is 1 bit/pixel, white-is-zero. Rows are padded to the next byte boundary. |
+| 0 | 2 | width minus 1. If the number is negative, the picture is packed |
+| 2 | 2 | height minus 1 |
+| 4 | | pixels, one bit each; 1 is black. Every row is filled up to a whole byte |
 
-#### Decompression algorithm
+To unpack: `00` or `FF` is followed by a count, and stands for that byte count + 1 times. Every other byte stands for itself. The largest picture is 1440×1856, says the Atari Forum Wiki.
 
-Read the next byte, follow the instructions below, repeat.
-
-| Code byte (N) | Instructions |
-|---|---|
-| N=0 or N=255 | Read the next byte (C). Emit C+1 bytes of value N. |
-| Any other | Emit 1 byte of value N. |
+A `.pat` file has an 8-byte header and then 32 patterns of 32×32 pixels.
 
 ## Open questions and notes
 
@@ -126,3 +96,5 @@ None recorded yet.
 - [dexvert: `src/format/image/bld.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/bld.js)
 - [recoil: `recoil.fu` line 12485](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L12485)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 271
+- <https://temlib.org/AtariForumWiki/index.php/MegaPaint_file_format>
+- [deark: `modules/megapaint.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/megapaint.c)

@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["vek", "vlb"]
 mime_types: []
-platforms: ["Atari ST"]
-developers: []
+platforms: ["Atari ST", "MS-DOS", "Windows"]
+developers: ["TommySoftware"]
 first_released: "~1989"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,20 @@ registry_ids:
   loc: []
   dexvert: ["megaPaintVector"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # MegaPaint vector
 
-No description yet.
+Vector drawings from MegaPaint, a paint and drawing program by the German company TommySoftware. A `.vek` file is a drawing and a `.vlb` file is a library of symbols.
 
 ## How to recognise it
 
-Not recorded yet.
+- `.vek`: begins with the byte `07` and `VEK `
+- `.vlb`: begins with the byte `07` and `VLB `
+
+Names other tools give it: `MegaPaint Vector format`, `MegaPaint Vector symbols Library`.
 
 ## Versions and variants
 
@@ -34,11 +37,11 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
+No reader was found.
 
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
@@ -46,14 +49,11 @@ None found yet.
 
 ## Original software
 
-- MegaPaint; Atari ST
-- Where: no copy found by title on archive.org
-- Best starting point available: nothing found yet
-- Remark: not searched for in this pass
+Demos of MegaPaint are listed on the [MegaPaint BLD](../m/megapaint-bld.md) page. Whether they can save drawings was not checked.
 
 ## Related formats
 
-- MegaPaint BLD, readable
+- [MegaPaint BLD](../m/megapaint-bld.md): the program's pictures, which can be read
 
 ## Technical specification
 
@@ -61,8 +61,8 @@ Not written yet.
 
 ## Open questions and notes
 
-- begins 07 "VEK"
-- the program's other files (.PAT, .LIB, .POP) start the same way
+- TrID's description was made from two files.
+- Other files of the program, such as fonts and printer drivers, begin in the same way, with other letters.
 
 ## Sources
 

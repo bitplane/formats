@@ -7,8 +7,8 @@
 | ?1960 | [Raw bitmap](formats/r/raw-bitmap.md) | raw rgb yuv | raster | library |
 | ~1963 | [ASCII Art](formats/a/ascii-art.md) | txt asc ascii | text or character art | open tool |
 | ~1966 | [VICAR](formats/v/vicar.md) | vic vicar img | scientific or geospatial | library |
+| 1972 | [McIDAS area file](formats/m/mcidas-area-file.md) | area | scientific or geospatial | library |
 | 1972 | [PLOT-10](formats/p/plot-10.md) |  | vector | open tool |
-| ~1973 | [McIDAS area file](formats/m/mcidas-area-file.md) | area | scientific or geospatial | library |
 | ~1975 | [UNIX Plot Format](formats/u/unix-plot-format.md) |  | vector | open tool |
 | 1976 | [Teletext (raw page / T42 packets)](formats/t/teletext.md) | bin t42 tti ep1 | text or character art | open tool |
 | 1977 | [Apple II lo-res / hi-res screen dump](formats/a/apple-ii-lo-res-hi-res-screen-dump.md) | hgr | raster | open tool |
@@ -20,14 +20,14 @@
 | 1979 | [Atari 8-bit ANTIC / GTIA screen dump](formats/a/atari-8-bit-antic-gtia-screen-dump.md) | gr7 gr8 gr9 g10 g11 pic | raster | open tool |
 | ~1979 | [Atari 8-bit bitmap font (8x8)](formats/a/atari-8-bit-bitmap-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
 | ~1979 | [DTED](formats/d/dted.md) | dt0 dt1 dt2 dted avg min max | scientific or geospatial | open tool |
+| ~1979 | [Medusa 2D drawing](formats/m/medusa-2d-drawing.md) | she | vector | nothing found |
 | ~1980 | [CCITT Group 3](formats/c/ccitt-group-3.md) | g3 | fax or scanned page | library |
 | ~1980 | [ELAS raster (NASA Earth Resources Laboratory)](formats/e/elas-raster.md) | elas | scientific or geospatial | open tool |
 | 1980 | [Epson Printer Bitmaps](formats/e/epson-printer-bitmaps.md) |  | raster | open tool |
-| ~1980 | [Gerber format](formats/g/gerber-format.md) | gbr | vector | open tool |
+| 1980 | [Gerber format](formats/g/gerber-format.md) | gbr | vector | open tool |
 | 1980 | [IGES](formats/i/iges.md) | igs | vector | open tool |
 | ~1980 | [IMAGIC-5](formats/i/imagic-5.md) | hed img | scientific or geospatial | open tool |
 | ~1980 | [INRimage](formats/i/inrimage.md) | inr | scientific or geospatial | open tool |
-| ~1980 | [Medusa 2D drawing](formats/m/medusa-2d-drawing.md) | she | vector | nothing found |
 | 1980s? | [Plan 9 Image](formats/p/plan-9-image.md) |  | raster | open tool |
 | ~1980 | [USGS ASCII DEM](formats/u/usgs-ascii-dem.md) | dem | scientific or geospatial | open tool |
 | ~1980 | [VersaCAD 2D](formats/v/versacad-2d.md) | 2d | vector | open tool |
@@ -1084,7 +1084,7 @@
 | ~1996 | [Little Draw](formats/l/little-draw.md) | ldw | raster | nothing found |
 | ~1996 | [LogoArt drawing](formats/l/logoart-drawing.md) | art | vector | nothing found |
 | 1996 | [MAG (GIF archiver)](formats/m/mag-gif-archiver.md) | mag gif | raster | nothing found |
-| ~1996 | [Mayura Draw](formats/m/mayura-draw.md) | md pdx | vector | open tool |
+| <=1996 | [Mayura Draw](formats/m/mayura-draw.md) | md pdx | vector | open tool |
 | ~1996 | [Media Pro](formats/m/media-pro.md) | ivc mpcatalog | document, catalogue or container | nothing found |
 | 1996 | [Microsoft Comic Chat](formats/m/microsoft-comic-chat.md) | avb bgb | vector | open tool |
 | ~1996 | [Microsoft Image Composer](formats/m/microsoft-image-composer.md) | mic | raster | library |
@@ -1222,7 +1222,6 @@
 | ~1998 | [MAG (File Magic)](formats/m/mag-file-magic.md) | mag | document, catalogue or container | closed program only |
 | ~1998 | [Maggi Hairstyles & Cosmetics](formats/m/maggi-hairstyles-cosmetics.md) | fff | raster | PNGCrushCS only |
 | ~1998 | [Maya icons / swatches](formats/m/maya-icons-swatches.md) | swatches | raster | open tool |
-| 1998 | [McPainter](formats/m/mcpainter.md) | mcp | raster | open tool |
 | <=1998 | [MIF (MAXpaint)](formats/m/mif-maxpaint.md) | mif | raster | nothing found |
 | ~1998 | [Nokia Group Graphic](formats/n/nokia-group-graphic.md) | ngg | raster | open tool |
 | ~1998 | [Nokia Logo Manager bitmap](formats/n/nokia-logo-manager-bitmap.md) | nlm | raster | open tool |
@@ -1379,6 +1378,7 @@
 | ~2001 | [Leveller heightfield](formats/l/leveller-heightfield.md) | ter hf | scientific or geospatial | open tool |
 | 2001 | [LSS16](formats/l/lss16.md) | lss 16 | raster | open tool |
 | 2001 | [Manga Studio](formats/m/manga-studio.md) | cst cpg | raster | nothing found |
+| ~2001 | [McPainter](formats/m/mcpainter.md) | mcp | raster | open tool |
 | <=2001 | [Mindjongg tileset](formats/m/mindjongg-tileset.md) | ipg | game graphics, sprite or bitmap font | open tool |
 | 2001 | [Minolta MRW](formats/m/minolta-mrw.md) | mrw | camera raw | library |
 | 2001 | [MJ2](formats/m/mj2.md) | mj2 mjp2 | animation | open tool |
@@ -1414,7 +1414,6 @@
 | 2002 | [JPX](formats/j/jpx.md) | jpf jpx | raster | library |
 | ?2002 | [KinuPix Skin](formats/k/kinupix-skin.md) | thb | raster | PNGCrushCS only |
 | ~2002 | [Knight Online FTN](formats/k/knight-online-ftn.md) | ftn | texture | open tool |
-| ~2002 | [Meteosat Second Generation native](formats/m/meteosat-second-generation-native.md) | nat | scientific or geospatial | open tool |
 | ~2002 | [Photoshop Thumbnail Cache](formats/p/photoshop-thumbnail-cache.md) | md0 tb0 bc bct | raster | nothing found |
 | ~2002 | [Pocket PC Theme](formats/p/pocket-pc-theme.md) | tsk | document, catalogue or container | open tool |
 | 2002 | [Project Nomads NTX](formats/p/project-nomads-ntx.md) | ntx | texture | open tool |
@@ -1445,7 +1444,8 @@
 | <=2003 | [LSM](formats/l/lsm.md) | lsm | scientific or geospatial | library |
 | ~2003 | [Malie GF bitmap](formats/m/malie-gf-bitmap.md) | mgf | raster | open tool |
 | <=2003 | [Matrix Orbital LCD bitmap](formats/m/matrix-orbital-lcd-bitmap.md) |  | raster | nothing found |
-| ~2003 | [MDI](formats/m/mdi.md) | mdi | document, catalogue or container | nothing found |
+| <=2003 | [MDI](formats/m/mdi.md) | mdi | document, catalogue or container | nothing found |
+| ~2003 | [Meteosat Second Generation native](formats/m/meteosat-second-generation-native.md) | nat | scientific or geospatial | open tool |
 | ~2003 | [MMS Composer MCF](formats/m/mms-composer-mcf.md) | mcf | document, catalogue or container | nothing found |
 | 2003 | [NIfTI-1](formats/n/nifti-1.md) | nii hdr img | scientific or geospatial | open tool |
 | ~2003 | [OME-XML](formats/o/ome-xml.md) | ome | scientific or geospatial | open tool |
@@ -1614,7 +1614,7 @@
 | 2011 | [Kerbal Space Program MBM](formats/k/kerbal-space-program-mbm.md) | mbm | texture | library |
 | 2011 | [LazPaint](formats/l/lazpaint.md) | lzp | raster | open tool |
 | ~2011 | [MBTiles](formats/m/mbtiles.md) | mbtiles | scientific or geospatial | open tool |
-| ~2011 | [MDP (FireAlpaca)](formats/m/mdp-firealpaca.md) | mdp | raster | open tool |
+| 2011 | [MDP (FireAlpaca)](formats/m/mdp-firealpaca.md) | mdp | raster | open tool |
 | ~2011 | [Nintendo 3DS CTPK / BFLIM / BCLIM](formats/n/nintendo-3ds-ctpk-bflim-bclim.md) | ctpk bflim bclim | texture | open tool |
 | 2011 | [PackPNM](formats/p/packpnm.md) | ppn | raster | open tool |
 | 2011 | [Picroma Plasma](formats/p/picroma-plasma.md) | plx | vector | nothing found |
@@ -1985,20 +1985,28 @@
 - MAT-file: see [MATLAB MAT-file image](formats/m/matlab-mat-file-image.md)
 - MCM: see [Atari 8-bit Multi Color Map (MCM)](formats/a/atari-8-bit-multi-color-map.md)
 - MD GEL: see [Amersham Biosciences Gel](formats/a/amersham-biosciences-gel.md)
+- MDP: see [MDA](formats/m/mda.md)
+- MEDUSA sheet: see [Medusa 2D drawing](formats/m/medusa-2d-drawing.md)
 - MGA: see [Atari MGA](formats/a/atari-mga.md)
 - MGF: see [Atari ST GEMView MGF](formats/a/atari-st-gemview-mgf.md)
 - ML1: see [Mapletown Network](formats/m/mapletown-network.md)
+- MRF: see [Meta Raster Format (NASA MRF)](formats/m/meta-raster-format.md)
 - MSX2 YPIC: see [PIC (Yanagisawa)](formats/p/pic-yanagisawa.md)
 - MXPaint: see [Ability Photopaint APX](formats/a/ability-photopaint-apx.md)
 - MaxonCAD 2: see [MaxonCAD (Amiga)](formats/m/maxoncad.md)
 - MegaTIFF: see [PHOTOMOD Raster File](formats/p/photomod-raster-file.md)
 - Micro Illustrator: see [Koala MicroIllustrator](formats/k/koala-microillustrator.md)
+- MicroDesign Area: see [MDA](formats/m/mda.md)
+- MicroDesign Page: see [MDA](formats/m/mda.md)
 - Micrografx FlowCharter: see [ABC FlowCharter chart](formats/a/abc-flowcharter-chart.md)
 - Microsoft Digital Image MIC (OLE FPX): see [Microsoft Image Composer](formats/m/microsoft-image-composer.md)
+- Microsoft Document Imaging Format: see [MDI](formats/m/mdi.md)
+- Microsoft Expression Media: see [Media Pro](formats/m/media-pro.md)
 - Microsoft Fax: see [AWD (At Work Document)](formats/a/awd-at-work-document.md)
 - Mode 5: see [Amstrad CPC mode 5 (CM5 + GFX)](formats/a/amstrad-cpc-mode-5.md)
 - Molecular Dynamics GEL: see [Amersham Biosciences Gel](formats/a/amersham-biosciences-gel.md)
 - MonoSTar OBJ: see [Atari ST ColorSTar / MonoSTar](formats/a/atari-st-colorstar-monostar.md)
+- Multi-Image Application Format: see [MIAF](formats/m/miaf.md)
 - NEC PC-88 VA PIC: see [PIC (Yanagisawa)](formats/p/pic-yanagisawa.md)
 - NL3: see [Mapletown Network](formats/m/mapletown-network.md)
 - NLQ: see [Atari 8-bit Daisy-Dot font](formats/a/atari-8-bit-daisy-dot-font.md)
@@ -2052,6 +2060,7 @@
 - SSP: see [Axialis ScreenSaver Producer](formats/a/axialis-screensaver-producer.md)
 - SST: see [AVHRR SST image](formats/a/avhrr-sst-image.md)
 - SS_SIF: see [ArtMaster88](formats/a/artmaster88.md)
+- STK: see [MetaMorph Stack](formats/m/metamorph-stack.md)
 - SVS: see [Aperio SVS](formats/a/aperio-svs.md)
 - SXS: see [Atari 8-bit 16x16 font (SXS)](formats/a/atari-8-bit-16x16-font.md)
 - SlideBook SLD: see [3i SlideBook](formats/0-9/3i-slidebook.md)
@@ -2086,6 +2095,8 @@
 - data URL: see [Base64 inline image (data: URI)](formats/b/base64-inline-image.md)
 - disk label: see [Apple volume label image](formats/a/apple-volume-label-image.md)
 - iGrafx FlowCharter: see [ABC FlowCharter chart](formats/a/abc-flowcharter-chart.md)
+- iView Media Pro: see [Media Pro](formats/m/media-pro.md)
+- mdipack: see [MDP (FireAlpaca)](formats/m/mdp-firealpaca.md)
 - oANSI: see [AVATAR](formats/a/avatar.md)
 - packed font: see [PK bitmap font (TeX)](formats/p/pk-bitmap-font.md)
 - vollabel: see [Apple volume label image](formats/a/apple-volume-label-image.md)

@@ -98,7 +98,7 @@ See also [Photoshop](https://fileformats.archiveteam.org/wiki/Photoshop).
   - [PsdKing](http://www.psdking.eu/)
   - [psdGraphics](http://www.psdgraphics.com/)
   - [Freepik → PSD](http://www.freepik.com/free-psd)
-- [tombexcavator samples](https://github.com/devbrain/tombexcavator/tree/master/data/PSD)
+- [tombexcavator samples](https://github.com/devbrain/tombexcavator/tree/master/data/PSD) (dead link, no archived copy found)
 - [dexvert samples: psd](https://sembiance.com/fileFormatSamples/image/psd/)
 
 ## Original software

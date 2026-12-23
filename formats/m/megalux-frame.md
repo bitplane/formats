@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "samples"]
 ---
 
 # Megalux Frame
 
-No description yet.
+One frame of video, saved as a plain picture. According to PNGCrushCS, Megalux was a video capture product; nothing else was found about it.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins with `FRM` and a number from 1 to 5. The extension is `.frm`.
 
 ## Versions and variants
 
@@ -36,17 +36,15 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| FFmpeg (C, open source) | decodes the picture: frm demuxer, five pixel layouts; PNGCrushCS says XnView starts the picture 16 bytes later than FFmpeg does, so one of them may be shifted |
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: layout from: XnView's converter; one of the five pixel layouts; own claims: written files checked with XnView |
-| XnView | named in its format list, depth unknown |
-
-PNGCrushCS says its layout came from: XnView's converter.
+| FFmpeg | reads five kinds of pixels |
+| [PNGCrushCS](https://github.com/Hawkynt/PNGCrushCS/tree/main/Hawkynt.FileFormats.Images/Formats/MegaluxFrame) (C#) | reads and writes kind 4 only |
+| XnView | reads kind 4 only, according to PNGCrushCS |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found.
 
 ## Samples
 
@@ -62,11 +60,27 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From FFmpeg's source. Little-endian.
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 3 | `FRM` |
+| 3 | 1 | kind of pixels |
+| 4 | 2 | width |
+| 6 | 2 | height |
+| 8 | | pixels, not packed |
+
+| Kind | Pixels |
+|---|---|
+| 1 | 16 bits, five for each colour |
+| 2 | red, green, blue, unused |
+| 3 | red, green, blue |
+| 4 | blue, green, red, unused |
+| 5 | blue, green, red, transparency (stored the wrong way round) |
 
 ## Open questions and notes
 
-None recorded yet.
+- PNGCrushCS says that XnView expects the pixels at offset 24 and not at 8. Which is right was not found, since no real file is at hand. PNGCrushCS follows XnView.
 
 ## Sources
 

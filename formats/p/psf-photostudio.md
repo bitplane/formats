@@ -50,7 +50,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [ArcSoft PhotoStudio](http://www.arcsoft.com/photostudio/)
+- [ArcSoft PhotoStudio](https://web.archive.org/web/20121228025011/http://www.arcsoft.com/photostudio/) (archived copy)
 - [Canon Photo Home Edition](https://archive.org/details/canon-photo-home-edition-win-mac-2000)
 
 ## Documentation

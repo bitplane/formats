@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["megamidGrayscaleBitMap"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # Megamid grayscale bitmap
 
-No description yet.
+Grey pictures used by Megamid, a MIDI music player for DOS.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins with `gBM`. The extension is `.gbm`.
 
 ## Versions and variants
 
@@ -34,11 +34,11 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
+No reader was found.
 
 ## Documentation
 
-None found yet.
+None found. TrID's list is the only source that names the format, and it was made from two files.
 
 ## Samples
 
@@ -46,9 +46,7 @@ None found yet.
 
 ## Original software
 
-- Where: only inside a shareware disc on archive.org (budget-gold-23 matches the name; not opened)
-- Best starting point available: nothing found yet
-- Remark: the disc recorded before only matches by name
+No copy was found for certain. A shareware disc on archive.org, [budget-gold-23](https://archive.org/details/budget-gold-23), may have the program; this comes from a search by name, and the disc was not opened.
 
 ## Related formats
 
@@ -60,8 +58,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- begins with "gBM"
-- used only by one DOS music player
+- The extension `.map` was also on this page's list. TrID gives only `.gbm`.
 
 ## Sources
 

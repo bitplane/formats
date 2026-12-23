@@ -6,9 +6,9 @@ kinds: ["scientific or geospatial"]
 extensions: ["nat"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "~2002"
-date_basis: "unsourced estimate"
+developers: ["EUMETSAT"]
+first_released: "~2003"
+date_basis: "sourced; the satellites came into service in 2003 or 2004"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # Meteosat Second Generation native
 
-No description yet.
+Pictures from the European weather satellites of the Meteosat Second Generation, as EUMETSAT's archive hands them out. A file has up to 12 bands with 10 bits per pixel. One of them is a sharper band in visible light.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins with the text `FormatName                  : NATIVE`. The extension is `.nat`.
 
 ## Versions and variants
 
@@ -36,13 +36,16 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| GDAL | decodes the picture: native files are built in; the wavelet-packed broadcast files need an extra library |
+| GDAL | reads all bands. `HRV:` in front of the file name gives the sharp band, and `RAD:` gives measured brightness in place of raw numbers |
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+This comes from the tool's own source, documentation or format list. No files have been opened to test it. GDAL's own page warns that its map positions may not be exact.
 
 ## Documentation
 
-- Description: <https://gdal.org/drivers/raster/msgn.html>
+No public description by EUMETSAT was found. GDAL's source names a document called "MSG native format 1.5".
+
+- [GDAL: MSGN](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/msgn.rst)
+- [Meteosat on Wikipedia](https://en.wikipedia.org/wiki/Meteosat)
 
 ## Samples
 
@@ -58,7 +61,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From GDAL's source. The file begins with two headers in plain text. Each line is 80 characters: a name of 30, then a value of 50. They give the format, the date, the size of the file, which bands are inside and which part of the Earth was chosen. After them come binary headers and the rows of pixels.
 
 ## Open questions and notes
 
@@ -66,5 +69,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
 - [gdal: `doc/source/drivers/raster/msgn.rst`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/msgn.rst)
+- Date: <https://en.wikipedia.org/wiki/Meteosat>
+- [gdal: `frmts/msgn/msg_basic_types.h`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/frmts/msgn/msg_basic_types.h)
+- [gdal: `frmts/msgn/msgndataset.cpp`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/frmts/msgn/msgndataset.cpp)

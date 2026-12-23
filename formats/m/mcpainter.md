@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["mcp"]
 mime_types: []
 platforms: ["Atari 8-bit"]
-developers: []
-first_released: "1998"
-date_basis: "sourced"
+developers: ["McMaster (SSG)"]
+first_released: "~2001"
+date_basis: "sourced; its own page says 2001-2002, and the way it shows colours dates from 1998"
 registry_ids:
   just_solve: "McPainter"
   pronom: []
@@ -16,42 +16,36 @@ registry_ids:
   loc: []
   dexvert: ["mcPainter"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # McPainter
 
-McPainter is a graphics program for the Atari line of computers.
+Pictures from McPainter, a drawing program for 8-bit Atari computers. It shows two pictures in turn very quickly, so that the eye sees 16 colours at 160×200.
 
 ## How to recognise it
 
-`.mcp` files are exactly 16008 bytes long.
+Files are exactly 16,008 bytes long and have no signature. The extension is `.mcp`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 0.4 beta | 2001 to 2002 | | [McPainter page](https://east.atari8.info/mcp/index.htm) |
+| 0.42 | not found | | [Atarionline.pl](https://atarionline.pl/v01/index.php?ct=utils&sub=2.%20Grafika&tg=McPainter#McPainter) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: 16,008 bytes, two four-colour frames |
+| RECOIL | decodes the picture by mixing the two frames |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [McPainter v0.42](http://atarionline.pl/v01/index.php?ct=utils&sub=2.+Grafika&tg=McPainter#McPainter)
-- [McPainter v0.4 beta](http://east.atari8.info/mcp/index.htm)
+None found. RECOIL's source is the only description.
 
 ## Samples
 
@@ -59,7 +53,8 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [McPainter 0.4 beta](https://east.atari8.info/mcp/index.htm), on its author's page: comes with converters from BMP and INP
+- [McPainter 0.42](https://atarionline.pl/v01/index.php?ct=utils&sub=2.%20Grafika&tg=McPainter#McPainter)
 
 ## Related formats
 
@@ -67,7 +62,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. Two frames of 160×200 pixels, two bits each (8,000 bytes per frame), then two sets of four colours. The even and odd rows use different sets, and the second frame swaps them.
 
 ## Open questions and notes
 
@@ -75,6 +70,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/McPainter>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/McPainter), CC0
 - [recoil: `recoil.fu` line 17576](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L17576)
+- Date: [McPainter page](https://east.atari8.info/mcp/index.htm)

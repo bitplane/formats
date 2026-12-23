@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["mcs"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions", "samples"]
 ---
 
 # MCS
 
-MCS is a graphics format for the Atari line of computers. Little is known about it.
+Pictures for 8-bit Atari computers, made of characters with their own fonts. RECOIL's source mentions a disk with a slide show called "Super Bilder". Nothing more is known about where they come from.
 
 ## How to recognise it
 
-`.mcs` files are exactly 10185 bytes long.
+Files are exactly 10,185 bytes long and have no signature. The extension is `.mcs`.
 
 ## Versions and variants
 
@@ -36,19 +36,13 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: one size, 10,185 bytes, characters with their own fonts |
+| RECOIL | decodes the picture |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-None found yet.
+None found. RECOIL's source is the only description.
 
 ## Samples
 
@@ -64,7 +58,15 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The picture is 160×192.
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 9 | colours |
+| 9 | 8,192 | eight fonts, one for every three rows of characters |
+| 8,201 | 960 | 40×24 characters |
+| 9,161 | 640 | hardware sprites that add colour behind the characters |
+| 9,801 | 384 | seems unused |
 
 ## Open questions and notes
 

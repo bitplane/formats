@@ -6,7 +6,7 @@ kinds: ["vector"]
 extensions: ["mmf"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["S. Mike Dierken", "WindowWorks"]
 first_released: "1992"
 date_basis: "sourced"
 registry_ids:
@@ -16,37 +16,29 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["versions", "specification", "samples", "reverse engineering"]
 ---
 
 # MDraw (S. Mike Dierken)
 
-mDraw, also written Mdraw, is a simple vector graphics editor for Windows 3.x. It was developed by S. Mike Dierken and WindowWorks. It has a native .mmf file format.
+Drawings from mDraw, a small vector drawing program for Windows 3.x by S. Mike Dierken.
 
 ## How to recognise it
 
-Undetermined.
+The extension is `.mmf`. No signature is known.
 
 ## Versions and variants
 
-None recorded yet.
+The program versions that were found are 0.4e, 0.5 (1993), 0.7e (1994) and 0.8. Whether the file format changed is not known.
 
 ## What opens it
 
-No open reader for the full picture was found.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [mDraw v0.4e](http://cd.textfiles.com/ccbwindows93/GRAPHICS/MDRAW04E.ZIP)
-- [mDraw v0.7e](http://cd.textfiles.com/cica/cica9404/WIN3/DESKTOP/MDRAW07E.ZIP)
-- [mDraw v0.8](http://cd.textfiles.com/sv/svwin2/CDR17/MDRAW08.ZIP)
+Only mDraw itself. No other reader was found.
 
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
@@ -54,9 +46,10 @@ None recorded yet.
 
 ## Original software
 
-- MDraw 0.7e (1994); Windows 16-bit; shareware
-- Where: 0.4e, 0.7e and 0.8 at textfiles.com; v0.5 (1993) and v0.7E (1994) on archive.org
-- Best starting point available: a program that writes it
+- mDraw [0.4e](http://cd.textfiles.com/ccbwindows93/GRAPHICS/MDRAW04E.ZIP), [0.7e](http://cd.textfiles.com/cica/cica9404/WIN3/DESKTOP/MDRAW07E.ZIP) and [0.8](http://cd.textfiles.com/sv/svwin2/CDR17/MDRAW08.ZIP)
+- [mDraw 0.7E on archive.org](https://archive.org/details/MDRAW07E_ZIP), dated 1994
+
+All are shareware that writes the format.
 
 ## Related formats
 
