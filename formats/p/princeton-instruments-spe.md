@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["spe"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Princeton Instruments"]
 first_released: "~1990"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,34 +16,41 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # Princeton Instruments SPE
 
-No description yet.
+The picture format of cameras by Princeton Instruments, used in laboratories. A file can hold a series of pictures.
 
 ## How to recognise it
 
-Not recorded yet.
+No signature was found in the sources read. The header is always 4100 bytes long.
 
 ## Versions and variants
 
-None recorded yet.
+| Kind | What differs |
+|---|---|
+| before 3 | all details are in the header |
+| 3 | an XML text at the end of the file holds the details |
+
+The version is a number at offset 1992. From the [imageio plugin](https://github.com/imageio/imageio/blob/master/imageio/plugins/spe.py).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Gwyddion | decodes the picture: height or intensity map |
-| Bio-Formats | decodes the picture: its source reads the pixels |
+| Gwyddion | reads, as a map of heights or brightness |
+| Bio-Formats | reads the pixels |
+| imageio | reads, for Python; also gives the details in the header |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://bio-formats.readthedocs.io/en/stable/supported-formats.html>
+- [Bio-Formats: SPE](https://bio-formats.readthedocs.io/en/stable/supported-formats.html)
+- [imageio: `spe.py`](https://github.com/imageio/imageio/blob/master/imageio/plugins/spe.py), with the positions of many fields
 
 ## Samples
 
@@ -55,11 +62,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+Low byte first. The header gives the width at offset 42, the height at 656, the number type at 108 and the number of pictures at 1446. The pixels start at 4100 and are not compressed. They can be 32-bit floating point or 16 or 32-bit whole numbers.
 
 ## Open questions and notes
 
@@ -68,5 +75,6 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- `sources/p3/gwy/formats.html` (survey file; public link needed) (gwyddion.net/documentation/user-guide-en/file-formats.html)
-- `sources/p3/bf/SPEReader.java` (survey file; public link needed) (github.com/ome/bioformats)
+- [Gwyddion: supported file formats](http://gwyddion.net/documentation/user-guide-en/file-formats.html)
+- [Bio-Formats: `SPEReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/SPEReader.java)
+- <https://github.com/imageio/imageio/blob/master/imageio/plugins/spe.py>

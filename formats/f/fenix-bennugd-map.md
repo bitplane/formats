@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["map", "fpg"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Fenix Team", "SplinterGU"]
 first_released: "~2003"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,35 +16,40 @@ registry_ids:
   loc: []
   dexvert: ["fenixMap"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # Fenix / BennuGD map
 
-No description yet.
+The picture files of Fenix and BennuGD, two free languages for writing games. They grew out of [DIV Games Studio](../d/div-games-studio.md) and use its layout, but allow more colours than DIV's 256.
 
 ## How to recognise it
+
+Extension `.map` for one picture and `.fpg` for a collection. The files are often packed with gzip.
 
 Names other tools give it: `Fenix Map :map:`.
 
 ## Versions and variants
 
-None recorded yet.
+The first 8 bytes tell how many bits a pixel has: 1, 8, 16 or 32. DIV's own files have 8.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| BennuGD engine (C, open source) | decodes the picture: its load_map and save_map read and write the format, 1 to 32 bits a pixel; the engine source was not read |
+| BennuGD, and PixTudio, made from it (C, open source) | reads and writes `.map`, 1, 8, 16 and 32 bits a pixel |
+| deark | reads DIV's own files, with 8 bits a pixel; not checked for the others |
+| PNGCrushCS (C#) | reads the first picture of a DIV `.fpg` file; gives no source for its layout |
 | XnView | named in its format list, depth unknown |
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | partial: layout from: not stated; first picture of a DIV .fpg set; no outside check claimed |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [PixTudio: `file_map.c`](https://github.com/panreyes/pixtudio/blob/master/modules/mod_map/file_map.c), source code
+- [DIV: MAP format](https://github.com/vii1/DIV/wiki/Formato-MAP) (in Spanish): the original layout
+- The BennuGD wiki no longer exists
 
 ## Samples
 
@@ -53,15 +58,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [BennuGD 2](https://github.com/SplinterGU/BennuGD2), source code
 
 ## Related formats
 
-None recorded yet.
+- [DIV Games Studio](../d/div-games-studio.md): the original format
 
 ## Technical specification
 
-Not written yet.
+From the source of PixTudio: an 8-byte signature, width and height (2 bytes each), a number (4 bytes) and a name (32 bytes). A palette follows if the picture has 256 colours. Next come the control points, which mark places on the picture, and then the pixels without packing.
 
 ## Open questions and notes
 
@@ -70,6 +75,7 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- <https://wiki.bennugd.org/index.php?title=MAP>
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 153
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/DivGameMap`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/DivGameMap)
+- [PixTudio: `file_map.c`](https://github.com/panreyes/pixtudio/blob/master/modules/mod_map/file_map.c)
+- [vii1/DIV wiki: MAP format](https://github.com/vii1/DIV/wiki/Formato-MAP)

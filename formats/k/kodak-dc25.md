@@ -73,7 +73,7 @@ From LibRaw: pixels start at offset 15,424, 8 bits each, uncompressed. Rows are 
 ## Open questions and notes
 
 - The Pillow plugin [raw-pillow-opener](https://pypi.org/project/raw-pillow-opener/) is tied to [rawpy 0.16.0](https://pypi.org/project/rawpy/0.16.0/) from 2020, which has ready-made builds only for Python 3.6 to 3.9
-No Kodak document, and no reader made for this camera alone, was found.
+- No Kodak document, and no reader made for this camera alone, was found.
 
 ## Sources
 

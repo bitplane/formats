@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["pam"]
 mime_types: ["image/x-portable-arbitrarymap"]
 platforms: []
-developers: []
+developers: ["Netpbm project"]
 first_released: "2000"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["pam"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # Portable Arbitrary Map
@@ -32,13 +32,11 @@ Note that this is a little different from PBM/PGM/PPM format, in which the third
 
 Names other tools give it: `Portable Arbitrary Map bitmap`, `Portable Any Map`, `Netpbm PAM image file`, `piped pam sequence (pam_pipe)`, `PAM :pam:`.
 
+XV thumbnail files also begin with `P7`, but they have a different header.
+
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| Portable Any Map | not given | [fmt/405](https://pronom.nationalarchives.gov.uk/fmt/405) |
+There is one version. The kinds of picture, called tuple types, are `BLACKANDWHITE`, `GRAYSCALE` and `RGB`, each with or without `_ALPHA` ([Netpbm](https://netpbm.sourceforge.net/doc/pam.html)).
 
 ## What opens it
 
@@ -60,9 +58,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm)
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick)
 - [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [FFmpeg](https://fileformats.archiveteam.org/wiki/FFmpeg)
 - [deark](https://entropymine.com/deark/)
 - [abydos](http://snisurset.net/code/abydos/)
 
@@ -88,13 +84,11 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
+The header is lines of text: `P7`, then the width, height, depth (values per pixel) and highest value, then optionally the kind of picture, and `ENDHDR`. The values follow as plain numbers, not compressed: one byte each, or two with the high byte first when the highest value is over 255. A file can hold several pictures, one after another.
 
 ### Disambiguation
 
-Some sources incorrectly name this format "Portable Any Map". "Portable anymap" is [PNM](https://fileformats.archiveteam.org/wiki/Netpbm_formats), not PAM.
+Some sources wrongly call this format "Portable Any Map". "Portable anymap" is PNM, the group name for PBM, PGM and PPM.
 
 ## Open questions and notes
 
@@ -106,3 +100,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Portable_Arbitrary_Map), CC0
 - [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - [dexvert: `src/format/image/pam.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/pam.js)
+- <https://netpbm.sourceforge.net/doc/pam.html>

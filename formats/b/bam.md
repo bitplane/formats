@@ -1,12 +1,12 @@
 ---
 id: bam
 name: "BAM"
-also_known_as: []
+also_known_as: ["BAMC"]
 kinds: ["game graphics, sprite or bitmap font"]
-extensions: []
+extensions: ["bam"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["BioWare"]
 first_released: "1998"
 date_basis: "sourced"
 registry_ids:
@@ -16,21 +16,25 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples", "original software"]
 ---
 
 # BAM
 
-BAM is an animated image format used in the Infinity Engine, a game engine.
+An animated picture used by the Infinity Engine, on which the Baldur's Gate, Icewind Dale and Planescape: Torment games run. It holds creatures, spells, buttons and also fonts.
 
 ## How to recognise it
 
-Not recorded yet.
+The file starts with `BAM V1  `, `BAM V2  ` or, if packed, `BAMCV1  `. The extension is `.bam`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| V1 | 1998 | 256 colours | [IESDP](https://gibberlings3.github.io/iesdp/file_formats/ie_formats/bam_v1.htm) |
+| BAMC V1 | not found | The same, packed with zlib | [GemRB](https://raw.githubusercontent.com/gemrb/gemrb/master/gemrb/plugins/BAMImporter/BAMImporter.cpp) |
+| V2 | not found | Made of parts of larger textures | as above |
 
 ## What opens it
 
@@ -42,10 +46,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Notes: IESDP
-
+- [IESDP: BAM V1](https://gibberlings3.github.io/iesdp/file_formats/ie_formats/bam_v1.htm), a description by players
 ### More links
-
 - [Infinity Engine](https://en.wikipedia.org/wiki/Infinity_Engine)
 - [List of Infinity Engine games](https://en.wikipedia.org/wiki/Category%3AInfinity_Engine_games)
 
@@ -67,13 +69,11 @@ Not written yet.
 
 What the ArchiveTeam wiki says:
 
-### Format description
-
-- [BAM file format](http://gemrb.org/iesdp/file_formats/ie_formats/bam_v1.htm)
-
 ### Metaformat files
 
 - [Synalysis grammar file](https://www.synalysis.net/Grammars/bam.grammar) (for Hexinator / Synalize It!; [more details](https://fileformats.archiveteam.org/wiki/Synalysis_grammar_file))
+
+From IESDP. The version 1 header holds the number of frames (2 bytes), the number of sequences (1 byte), the colour that is packed (1 byte), and the places of the frame list and the palette (4 bytes each). The parts of the file are: header, frames, sequences, palette, a table that says which frames a sequence shows, and the pixels. Only one colour, the see-through one, is packed as runs. A pure green (0, 255, 0) in the palette marks that colour.
 
 ## Open questions and notes
 
@@ -81,7 +81,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/Baldur's_Gate_(video_game)>
+- Date: [Wikipedia: Baldur's Gate](https://en.wikipedia.org/wiki/Baldur%27s_Gate_%28video_game%29) (21 December 1998, the first game with this engine)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/BAM), CC0
 - <https://raw.githubusercontent.com/gemrb/gemrb/master/gemrb/plugins/BAMImporter/BAMImporter.cpp>
-- <http://gemrb.org/iesdp/file_formats/ie_formats/bam_v1.htm>
+- [IESDP: BAM V1](https://gibberlings3.github.io/iesdp/file_formats/ie_formats/bam_v1.htm)

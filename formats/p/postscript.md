@@ -4,9 +4,9 @@ name: "PostScript"
 also_known_as: []
 kinds: ["vector"]
 extensions: ["ps"]
-mime_types: []
+mime_types: ["application/postscript"]
 platforms: []
-developers: []
+developers: ["Adobe"]
 first_released: "1984"
 date_basis: "sourced"
 registry_ids:
@@ -16,35 +16,41 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # PostScript
 
-No description yet.
+A language made by Adobe for describing pages, mainly for printers. A file is a program that draws text, shapes and pictures.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins `%!`, usually `%!PS`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | PRONOM |
+|---|---|---|---|
+| Level 1 | 1984 | first version | [x-fmt/91](https://pronom.nationalarchives.gov.uk/x-fmt/91) |
+| Level 2 | 1991 | several improvements | [x-fmt/406](https://pronom.nationalarchives.gov.uk/x-fmt/406), [x-fmt/407](https://pronom.nationalarchives.gov.uk/x-fmt/407) |
+| 3 | 1997 | better colour, smooth shading, more filters | [x-fmt/408](https://pronom.nationalarchives.gov.uk/x-fmt/408) |
+
+From [Wikipedia](https://en.wikipedia.org/wiki/PostScript).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ImageMagick | writes; reads with conditions |
-| netpbm pstopnm | decodes the picture |
-| XnView | needs a closed or Windows-only part |
+| ImageMagick | reads through Ghostscript; writes |
+| netpbm pstopnm | turns pages into pictures, through Ghostscript |
+| XnView | reads if Ghostscript is installed |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/PostScript>
+- [Wikipedia: PostScript](https://en.wikipedia.org/wiki/PostScript), with links to Adobe's reference manuals
 
 ## Samples
 
@@ -56,11 +62,12 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [EPS](../e/encapsulated-postscript.md): one picture, made to be placed in another document
+- [PDF](../p/pdf.md): Adobe's later page format
 
 ## Technical specification
 
-Not written yet.
+Plain text made of commands, with the values written before the command that uses them. A position is counted in points, 1/72 inch. Lines starting with `%` are comments.
 
 ## Open questions and notes
 

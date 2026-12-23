@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "specification"]
+needs: ["date"]
 ---
 
 # FSH (EA Sports)
@@ -26,7 +26,7 @@ FSH is a texture format in PC games by Electronic Arts, such as the NBA Live ser
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.fsh`. Type 1 files begin with `SHPI`, and type 2 files with `ShpF`. The sister formats have other last letters, such as `SHPS` or `ShpX`.
 
 ## Versions and variants
 
@@ -45,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [EA SSH FSH Image, type 1](https://rewiki.miraheze.org/wiki/EA_SSH_FSH_Image_(Type_1)) and [type 2](https://rewiki.miraheze.org/wiki/EA_SSH_FSH_Image_(Type_2)) (addresses from EA Graphics Manager, not opened)
+- [EA SSH FSH Image, type 1](https://rewiki.miraheze.org/wiki/EA_SSH_FSH_Image_(Type_1)) and [type 2](https://rewiki.miraheze.org/wiki/EA_SSH_FSH_Image_(Type_2)), Reverse Engineering Wiki: the layout
 - The NBA Live wiki's page on FSH no longer exists
 
 ## Samples
@@ -63,7 +63,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From the Reverse Engineering Wiki, for type 1: little-endian. `SHPI`, the size of the file, the number of pictures and a 4-letter version. A list with a 4-letter name and an offset for each picture follows. Each picture has a 16-byte header with its kind, width, height and position, then the pixels, and after them a palette or notes.
 
 ## Open questions and notes
 
@@ -77,3 +77,4 @@ Not written yet.
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Fsh`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Fsh)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 128
 - [EA Graphics Manager](https://github.com/bartlomiejduda/EA-Graphics-Manager)
+- [Reverse Engineering Wiki: EA SSH FSH Image (Type 1)](https://rewiki.miraheze.org/wiki/EA_SSH_FSH_Image_(Type_1)) and [(Type 2)](https://rewiki.miraheze.org/wiki/EA_SSH_FSH_Image_(Type_2))

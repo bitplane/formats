@@ -6,9 +6,9 @@ kinds: ["raster and vector"]
 extensions: []
 mime_types: []
 platforms: ["Mac"]
-developers: []
-first_released: "~1992"
-date_basis: "unsourced estimate"
+developers: ["Beagle Bros"]
+first_released: "1992"
+date_basis: "sourced"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["beagleWorksImage"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["versions", "samples", "original software"]
 ---
 
 # BeagleWorks / WordPerfect Works drawing and painting
 
-No description yet.
+Pictures from BeagleWorks, later WordPerfect Works, a Macintosh program by Beagle Bros that does several office jobs in one. It was licensed to WordPerfect in 1992 and renamed.
 
 ## How to recognise it
 
-Not recorded yet.
+A painting has the Macintosh type `BWpt` and the creator `BWks`. The painting's file starts with the same letters: `BWksBWptBWpt`, in the 2 files TrID used.
 
 ## Versions and variants
 
-None recorded yet.
+Painting and drawing are two kinds of file. Versions were not found.
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found yet.
+- [libmwaw: `BeagleWksBMParser.cxx`](https://sourceforge.net/p/libmwaw/libmwaw/ci/master/tree/src/lib/BeagleWksBMParser.cxx), the reader for paintings
 
 ## Samples
 
@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From libmwaw's source, for paintings. The file has a header of 120 bytes or more, then settings, a colour map and the rows. Each row starts with its length and is packed with PackBits. The colour map has 3 values of 2 bytes for each colour.
 
 ## Open questions and notes
 
@@ -66,5 +66,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Wikipedia: Beagle Bros](https://en.wikipedia.org/wiki/Beagle_Bros)
 - <https://sources.debian.org/src/libmwaw/0.3.22-1/src/lib/BeagleWksBMParser.cxx/>
+- [libmwaw: `BeagleWksBMParser.cxx`](https://sourceforge.net/p/libmwaw/libmwaw/ci/master/tree/src/lib/BeagleWksBMParser.cxx)
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `BeagleWorks Painting document`

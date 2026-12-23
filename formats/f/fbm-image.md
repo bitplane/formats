@@ -68,6 +68,8 @@ What the ArchiveTeam wiki says:
 
 FBM files have a 256-byte header, composed of fixed-length ASCII text fields.
 
+PNGCrushCS, checked by its author against one real file, gives the fields: `%bitmap`, width, height, number of colour channels, bits, the length of a line, a channel and the palette, the shape of a pixel, and a title from offset 96. The palette and pixels follow, one channel after the other, with the bottom line first.
+
 ## Open questions and notes
 
 None recorded yet.
@@ -78,3 +80,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/FBM_image), CC0
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 167
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Fuzzy Bitmap)
+- [PNGCrushCS: `FbmHeader.cs`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Fbm/FbmHeader.cs)

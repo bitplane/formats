@@ -1,12 +1,12 @@
 ---
 id: bif-image-alchemy
 name: "BIF (Image Alchemy)"
-also_known_as: []
+also_known_as: ["Binary Information File"]
 kinds: ["raster"]
 extensions: ["bif"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS", "Windows", "Unix"]
+developers: ["Handmade Software"]
 first_released: "~1991"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "samples", "reverse engineering"]
+status: researched
+needs: ["samples"]
 ---
 
 # BIF (Image Alchemy)
@@ -26,11 +26,11 @@ BIF (Binary Information File) is a text-based file format associated with [Image
 
 ## How to recognise it
 
-The first line of the file consists of the signature "`BIF`".
+The first line of the file is `BIF`. The extension is `.bif`.
 
 ## Versions and variants
 
-None recorded yet.
+The manual names the `.bif` that a person writes to describe a file, and five kinds of data that the program writes: plain, three files, text, fax and packed.
 
 ## What opens it
 
@@ -41,8 +41,6 @@ No open reader for the full picture was found.
 - [Image Alchemy manual](http://tex.imm.uran.ru/alchemy.pdf), Appendix E
 See [Image Alchemy](https://fileformats.archiveteam.org/wiki/Image_Alchemy) for other versions.
 
-- Notes: Image Alchemy manual, appendix E: a text description of a raw bitmap
-
 ## Samples
 
 None recorded yet.
@@ -51,16 +49,30 @@ None recorded yet.
 
 - Image Alchemy; DOS, Linux; converter; the format owner's own
 - Where: Image Alchemy 1.10 for Linux and the user manual on archive.org
-- Best starting point available: only a viewer or converter
 - Remark: the file is a short text description, so test files can be typed by hand
 
 ## Related formats
 
-None recorded yet.
+- [Raw bitmap](../r/raw-bitmap.md): what the file describes
+- [BIF (byLight)](../b/bif-bylight.md): another format with the same extension
 
 ## Technical specification
 
-Not written yet.
+From the manual. The file is text. After the first line, each line has a tag and a value. Lines that start with `#` are notes. Numbers can be decimal or, after `0x`, hexadecimal.
+
+| Tag | Meaning |
+|---|---|
+| `filename` | the file with the pixels; three times for red, green and blue in separate files |
+| `width`, `height` | size in pixels; one of them can often be left out |
+| `planes` | 1 grey, 2 grey with transparency, 3 RGB, 4 RGB with transparency |
+| `header` | number of bytes to skip at the start |
+| `leftpadding`, `rightpadding` | bytes to skip in each line |
+| `order` | order of the colours, such as `rgb` or `bgr` |
+| `interleave` | 0 by pixel, 1 by line, 2 by plane |
+| `upsidedown` | the lowest line comes first |
+| `format` | `ascii`, `group3` or `group4` |
+| `bitspersample` | 1, 8 or 16 |
+| `bitorder`, `byteorder`, `signed`, `faxoptions` | details of the numbers |
 
 ## Open questions and notes
 

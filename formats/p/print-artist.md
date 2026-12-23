@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["specification", "reverse engineering"]
 ---
 
 # Print Artist
@@ -30,7 +30,13 @@ The GFX files we've examined all begin with bytes `f0 0d 03 00` (not counting th
 
 ## Versions and variants
 
-None recorded yet.
+| Program version | Date | How files are stored |
+|---|---|---|
+| 1.0 to about 6.0 | 1992-1999 | the maker's own layout, `F0 0D 03 00` |
+| 8.0 to 22 | 1999-2007 | Microsoft compound file |
+| 23 to 27 | 2010-2026 | XML |
+
+A summary of the wiki's full table, further down this page.
 
 ## What opens it
 
@@ -69,11 +75,11 @@ Not all of these have been checked against the table above.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+The oldest kind is described only by examples, in [a file format researcher's article](https://preservation.tylerthorsted.com/2026/12/18/print-artist/).
 
 What the ArchiveTeam wiki says:
 
@@ -139,3 +145,4 @@ There were also educational offshoots, ca. 1998, named Print Artist Junior and P
 - Date: <http://fileformats.archiveteam.org/wiki/Print_Artist>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Print_Artist), CC0
 - <https://archive.org/details/print-artist-4>
+- <https://preservation.tylerthorsted.com/2026/12/18/print-artist/>

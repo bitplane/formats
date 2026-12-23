@@ -16,43 +16,36 @@ registry_ids:
   loc: []
   dexvert: ["funnyPaint"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # Funny Paint
 
-Funny Paint is a graphics program for the Atari line of computers.
+Funny Paint is a paint program for the Atari Falcon. Pictures can have any size, from 2 colours to 65,536, and can be animated.
 
 ## How to recognise it
+
+Extension `.fun`. Files begin with `00 0A CF E2`. [Funpaint](../f/funpaint.md) for the Commodore 64 also uses `.fun`.
 
 Names other tools give it: `Funny Paint`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: 1 to 8 planes and true colour of any size |
+| RECOIL | decodes the picture: 1, 2, 4, 8 and 16 bits per pixel; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [FunnyPaint](https://www.atari-forum.com/viewtopic.php?t=31171)
-- [Funny_Paint_file_format] Atari Forum Wiki page](https://temlib.org/AtariForumWiki/index.php/Funny_Paint_file_format] Atari Forum Wiki page)
-  - [Funny_Paint_file_format (google cache)](http://webcache.googleusercontent.com/search?q=cache%3Ahttp%3A%2F%2Fwww.atari-wiki.com%2Findex.php%2FFunny_Paint_file_format&oq=cache%3Ahttp%3A%2F%2Fwww.atari-wiki.com%2Findex.php%2FFunny_Paint_file_format&aqs=chrome..69i57j69i58.1200j0j1&sourceid=chrome&ie=UTF-8)
+- [Funny Paint file format](https://temlib.org/AtariForumWiki/index.php/Funny_Paint_file_format), Atari Forum Wiki
+- [FunnyPaint](https://www.atari-forum.com/viewtopic.php?t=31171), a forum discussion (the forum blocks automated requests, so this was not opened again)
 
 ## Samples
 
@@ -60,15 +53,13 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
 None recorded yet.
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -115,3 +106,4 @@ None recorded yet.
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Funny_Paint), CC0
 - [recoil: `recoil.fu` line 14919](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L14919)
+- [Atari Forum Wiki: Funny Paint file format](https://temlib.org/AtariForumWiki/index.php/Funny_Paint_file_format)

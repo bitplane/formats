@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["pmc", "pmg", "ico"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "~1987"
-date_basis: "unsourced estimate"
+platforms: ["DOS"]
+developers: ["Epyx"]
+first_released: "1988"
+date_basis: "sourced"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,33 +16,38 @@ registry_ids:
   loc: []
   dexvert: ["printMagicCard", "printMagicGraphic"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Print Magic card / graphic
 
-No description yet.
+Pictures and cards from Print Magic, a program by Epyx for making cards, signs and banners. It came out in 1988 for the Apple II and DOS.
 
 ## How to recognise it
 
-Names other tools give it: `Print Magic Card`, `Print Magic Graphic`.
+Graphics begin `PMGRAF` and cards begin `PMCARD`.
 
 ## Versions and variants
 
-None recorded yet.
+| Kind | Extension | Header |
+|---|---|---|
+| graphic | `.pmg`, `.ico` | 24 bytes |
+| card | `.pmc` | 32 bytes |
+
+TrID also lists Print Magic pages (`PMPAGE`), banners (`PMBANER`) and fonts (`PMFONT`).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| wuimg | decodes the picture: both the graphic (PMGRAF) and card (PMCARD) kinds |
+| wuimg | reads both graphics and cards |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [wuimg: `pmg.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/pmg.c), with the header layout
 
 ## Samples
 
@@ -55,11 +60,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Print Shop](../p/print-shop-deluxe-library.md): the rival program
 
 ## Technical specification
 
-Not written yet.
+Low byte first. The header gives the width and height; in graphics each is stored less one. The black and white picture is run-length coded: the byte `BF` is followed by a count less one and the byte to repeat.
 
 ## Open questions and notes
 
@@ -67,5 +72,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: <https://en.wikipedia.org/wiki/Print_Magic>
 - [wuimg: `src/lib/pmg.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/pmg.c)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Print Magic Graphic; Print Magic Card)
+- <https://en.wikipedia.org/wiki/Print_Magic>

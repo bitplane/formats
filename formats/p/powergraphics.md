@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["pgr"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # PowerGraphics
@@ -32,25 +32,15 @@ Names other tools give it: `PowerGraphics bitmap`.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| PowerGraphics Image File | not given | [fmt/1731](https://pronom.nationalarchives.gov.uk/fmt/1731) |
+Only one form is known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: header PowerGFX; runs the colour program of each line |
+| RECOIL | reads, by working through the colour changes on each line as the computer would; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
@@ -66,11 +56,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+An Atari 8-bit program file that loads at address 0x8200. It holds a list of display modes for up to 240 lines, the starting colours, shapes for the sprites, a small program that changes colours during each line, and the picture itself. From [RECOIL's `recoil.fu`, line 20148](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L20148).
 
 ## Open questions and notes
 

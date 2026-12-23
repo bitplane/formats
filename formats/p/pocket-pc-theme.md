@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["document, catalogue or container"]
 extensions: ["tsk"]
 mime_types: []
-platforms: ["Windows"]
-developers: []
+platforms: ["Windows Mobile"]
+developers: ["Microsoft"]
 first_released: "~2002"
 date_basis: "estimate, with a sourced limit of >=2000"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "samples"]
 ---
 
 # Pocket PC Theme
@@ -26,7 +26,7 @@ A Pocket PC Theme file (.tsk) contains a theme (wallpaper images, etc.) for cert
 
 ## How to recognise it
 
-Not recorded yet.
+Begins `MSCF`, as every Microsoft CAB file does.
 
 ## Versions and variants
 
@@ -36,8 +36,8 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| any CAB extractor | unpacks the pictures inside: ordinary JPEG and GIF files in a CAB |
-| XnView | stored pictures only |
+| any CAB extractor | takes out the files, which are ordinary JPEG and GIF pictures and others |
+| XnView | takes out the pictures |
 
 This comes from an independent secondary source. No files have been opened to test it.
 
@@ -46,7 +46,6 @@ This comes from an independent secondary source. No files have been opened to te
 Not all of these have been checked against the table above.
 
 - 7zip. Duh
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) can extract the graphics. [Ed. note: Seems glitchy, as of v2.43.]
 - You can probably use a general-purpose [CAB extractor](https://fileformats.archiveteam.org/wiki/Cabinet), and if necessary rename the extracted files to have their usual extensions.
 
 ## Documentation
@@ -65,11 +64,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [JPEG](../j/jpeg.md) and [GIF](../g/gif.md): the pictures inside
 
 ## Technical specification
 
-Not written yet.
+A Microsoft CAB file. The wallpapers are ordinary picture files. Other files in it were not described in the sources found.
 
 ## Open questions and notes
 
@@ -80,3 +79,4 @@ None recorded yet.
 - Date: <https://en.wikipedia.org/wiki/Windows_Mobile>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Pocket_PC_Theme), CC0
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 352
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Skin / Theme for Pocket PC PDAs)

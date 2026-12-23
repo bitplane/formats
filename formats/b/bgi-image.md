@@ -1,12 +1,12 @@
 ---
 id: bgi-image
 name: "BGI image"
-also_known_as: []
+also_known_as: ["Borland Graphics Interface image"]
 kinds: ["vector"]
 extensions: ["bgi", "icn"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["Borland"]
 first_released: "1987"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # BGI image
@@ -26,11 +26,11 @@ The [Borland Graphics Interface](https://fileformats.archiveteam.org/wiki/Borlan
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The first four bytes are the width and the height, each less one.
 
 ## Versions and variants
 
-None recorded yet.
+The layout after the header depends on the driver, the part of the library that talks to the screen. Only the kind for 16 colours is described here.
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [Turbo Pascal GetImage/PutImage format--a summary](http://www.verycomputer.com/12_66eccb758dc9a4f8_1.htm) - a message with reverse-engineered information about one BGI image format
+- [deark: `misc2.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c), module `ripicon`
 
 ## Samples
 
@@ -55,11 +55,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [RIPscrip icon](../r/ripscrip-icon.md): the same layout
 
 ## Technical specification
 
-Not written yet.
+From deark's source, for 16 colours. Two little-endian numbers of 2 bytes come first: the width less one and the height less one. Then come the rows from top to bottom. Each row has four parts, one for each bit plane, with 8 pixels per byte. Two bytes of unknown use end the picture. One file can hold several pictures.
 
 ## Open questions and notes
 
@@ -67,6 +67,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/BGI_image>
+- Date: [Wikipedia: Borland Graphics Interface](https://en.wikipedia.org/wiki/Borland_Graphics_Interface)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/BGI_image), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt)
+- [deark: `misc2.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c)

@@ -6,7 +6,7 @@ kinds: ["vector"]
 extensions: ["fxg"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Adobe"]
 first_released: "<=2008"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["fxg"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # FXG
@@ -32,24 +32,21 @@ Names other tools give it: `Flash XML Graphics`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 1.0 | | | Adobe |
+| 2.0 | <=2010 | changes to text, among others | Adobe |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| abydosconvert | decodes the picture: marked "Partial" on its own list, so some parts are not drawn |
-| fxg2svg | partial: Python; fills only, no lines |
+| Adobe Illustrator, Photoshop, Flash Builder, Catalyst and Flex | some versions; at least they write it (ArchiveTeam wiki) |
+| abydos | decodes the picture; marked "Partial" on its own list |
+| [fxg2svg](https://github.com/lirancr/fxg2svg) (Python) | converts to SVG: filled shapes only, no lines |
+| Inkscape | only writes (ArchiveTeam wiki) |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- Some versions of a number of Adobe products (including Illustrator, [Photoshop](https://fileformats.archiveteam.org/wiki/Photoshop), Flash Builder, Catalyst, Flex) support the format, at least for export.
-- [Inkscape](https://inkscape.org/) (write-only)
-- [abydos](http://snisurset.net/code/abydos/)
 
 ## Documentation
 
@@ -72,11 +69,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- svg: FXG's design is close to it
 
 ## Technical specification
 
-Not written yet.
+An XML text file. Its top element is `Graphic`, which holds groups, paths, rectangles, ellipses, lines, text and bitmaps, with fills and strokes. See the specification.
 
 ## Open questions and notes
 
@@ -88,3 +85,5 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/FXG), CC0
 - [abydos' format list](http://snisurset.net/code/abydos/)
 - <https://github.com/lirancr/fxg2svg>
+- [Wikipedia: FXG](https://en.wikipedia.org/wiki/FXG)
+- [FXG 2.0 specification](https://web.archive.org/web/20111003025207/http://opensource.adobe.com/wiki/display/flexsdk/FXG+2.0+Specification) (archived)

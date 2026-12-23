@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["specification", "reverse engineering"]
 ---
 
 # Portfolio catalog
@@ -38,7 +38,13 @@ It's not certain that this FDB format is specific to Portfolio. It might be some
 
 ## Versions and variants
 
-None recorded yet.
+| Name | Owner | Years |
+|---|---|---|
+| Fetch | Aldus | from 1992 |
+| Fetch | Adobe | from 1994 |
+| Fetch, then Portfolio | Extensis | from 1996 |
+
+From the ArchiveTeam wiki. Fetch 1.5 used an older kind of file.
 
 ## What opens it
 
@@ -80,7 +86,7 @@ Not all of these have been checked against the table above.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
@@ -108,10 +114,11 @@ Extensis later renamed Fetch to Portfolio.
 
 ## Open questions and notes
 
-None recorded yet.
+- TrID's definition, built from 99 files, agrees with the wiki on the bytes `47 02 44 02` at offset 48.
 
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/Portfolio_catalog>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Portfolio_catalog), CC0
 - <https://archive.org/details/portfolio_202611>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Portfolio catalog)

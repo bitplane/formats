@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["prf"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Brian Raiter"]
 first_released: "2001"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # PRF (Polychrome Recursive Format)
@@ -30,15 +30,15 @@ Files begin with a 4-byte ASCII signature: "`PRF1`".
 
 ## Versions and variants
 
-None recorded yet.
+Only one version is known; its number is in the signature.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| prf tools (C, public domain) | decodes the picture: the author's converters between PRF and PNM, called the "reference version" |
 | zgv (C, open source) | decodes the picture: by the wiki |
 | XnView | named in its format list, depth unknown |
+| prf tools | the author's own programs; convert to and from PNM; public domain |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -48,8 +48,6 @@ Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
 - [prf.tar.gz](http://www.muppetlabs.com/~breadbox/pub/software/prf.tar.gz)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [zgv](http://www.svgalib.org/rus/zgv/)
 - [xzgv 0.8](ftp://ftp.ibiblio.org/pub/Linux/apps/graphics/viewers/X/xzgv-0.8.tar.gz) (but not necessarily newer versions)
 
 ## Documentation
@@ -66,11 +64,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [MRF](../m/mrf-monochrome-recursive-format.md): the black and white format it extends
 
 ## Technical specification
 
-Not written yet.
+High byte first. After the signature come 32-bit width and height and the number of bits per pixel less one. The picture is cut into squares of 64x64 pixels. Each is split into four again and again until all its pixels are the same; high bits that all pixels share are written once.
 
 ## Open questions and notes
 

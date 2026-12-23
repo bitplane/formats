@@ -1,12 +1,12 @@
 ---
 id: bif-bylight
 name: "BIF (byLight)"
-also_known_as: []
+also_known_as: ["byLight Image Format"]
 kinds: ["raster"]
 extensions: ["bif"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["byLight Technologies"]
 first_released: "2000"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["versions", "samples", "original software"]
 ---
 
 # BIF (byLight)
@@ -28,7 +28,7 @@ BIF (byLight Image Format) is an image file format associated with 20/20 by byLi
 
 ## How to recognise it
 
-Not recorded yet.
+The file starts `FA BA`, and the byte at offset 3 is `04`, in the 10 files TrID used. The extension is `.bif`.
 
 ## Versions and variants
 
@@ -45,21 +45,16 @@ PNGCrushCS says its layout came from: XnView's converter.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
+### From the ArchiveTeam wiki
 
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) (untested)
 - 20/20
   - <https://www.ordi-netfr.com/2020.php> - Has a download link that might work
 
 ## Documentation
 
-### More links
-
-- [byLight website](https://web.archive.org/web/20040724081122/http://www.hotfreeware.com/) (from archive.org)
-  - [20/20 website](https://web.archive.org/web/20040703082914/http://www.hotfreeware.com/2020/2020.htm) (from archive.org)
-  - [20/20 Help information](https://web.archive.org/web/20040703083952/http://www.hotfreeware.com/ftp/2020/2020doc.zip) (from archive.org)
+- [byLight website](https://web.archive.org/web/20040724081122/http://www.hotfreeware.com/), archived copy
+- [20/20 website](https://web.archive.org/web/20040703082914/http://www.hotfreeware.com/2020/2020.htm), archived copy
+- [20/20 help](https://web.archive.org/web/20040703083952/http://www.hotfreeware.com/ftp/2020/2020doc.zip), archived copy
 
 ## Samples
 
@@ -67,19 +62,20 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- 20/20 for Windows by byLight Technologies; version 2.2.7 reads and writes the format, says its [archived page](https://web.archive.org/web/20040703082914/http://www.hotfreeware.com/2020/2020.htm)
 
 ## Related formats
 
-None recorded yet.
+- [JPEG](../j/jpeg.md): what is inside
+- [BIF (Image Alchemy)](../b/bif-image-alchemy.md): another format with the same extension
 
 ## Technical specification
 
-Not written yet.
+From PNGCrushCS, which worked it out from XnView's behaviour; there is no other source. A record of 374 bytes comes first, and a complete JPEG file follows it. Of the record only the first two bytes are known.
 
 ## Open questions and notes
 
-None recorded yet.
+- PNGCrushCS writes that the maker's manual calls the format multi-page, but only one picture can be reached this way. Where notes and further pages are stored is not known.
 
 ## Sources
 
@@ -87,3 +83,6 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/BIF_(byLight)), CC0
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/ByLight`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/ByLight)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 508
+- [PNGCrushCS: `ByLightFile.cs`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/ByLight/ByLightFile.cs)
+- [20/20 website](https://web.archive.org/web/20040703082914/http://www.hotfreeware.com/2020/2020.htm), archived copy
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `byLight Image Format bitmap`

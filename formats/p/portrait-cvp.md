@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "samples"]
 ---
 
 # Portrait CVP (XnView)
 
-No description yet.
+A picture format known only from XnView's list, where it is called "Portrait". Which program made it was not found.
 
 ## How to recognise it
 
-Not recorded yet.
+No signature. The file must be 786,432 bytes long.
 
 ## Versions and variants
 
@@ -45,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+- [PNGCrushCS: `PortraitFile.cs`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Portrait/PortraitFile.cs): the only layout found, worked out from XnView's converter
 
 ## Samples
 
@@ -61,11 +61,11 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+The only layout found is from PNGCrushCS, which worked it out from XnView's converter. The picture is always 512x512 in full colour, with no header. All the red values come first, then green, then blue, one byte each.
 
 ## Open questions and notes
 
-None recorded yet.
+- TrID has no definition for it.
 
 ## Sources
 

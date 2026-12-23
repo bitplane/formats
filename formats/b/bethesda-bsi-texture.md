@@ -1,12 +1,12 @@
 ---
 id: bethesda-bsi-texture
 name: "Bethesda BSI texture"
-also_known_as: []
+also_known_as: ["BSI"]
 kinds: ["texture"]
 extensions: ["bsi"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Bethesda Softworks"]
 first_released: "1996"
 date_basis: "sourced"
 registry_ids:
@@ -16,21 +16,25 @@ registry_ids:
   loc: []
   dexvert: ["bethesdaBSITexture"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["original software"]
 ---
 
 # Bethesda BSI texture
 
-No description yet.
+A texture from games by Bethesda Softworks of the 1990s, such as The Elder Scrolls II: Daggerfall.
 
 ## How to recognise it
 
-Names other tools give it: `Bethesda Image texture`.
+There are three starts: `IFHD`, `BSIF` and, as TrID found, `BHDR`. The extension is `.bsi`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| `IFHD` | not found | Can have its own palette; can be packed by lines | [wuimg](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/bethesda.c) |
+| `BSIF` | not found | No palette, never packed | as above |
+| `BHDR` | not found | Starts with the picture header; not in wuimg | [TrID](https://mark0.net/soft-trid-e.html) |
 
 ## What opens it
 
@@ -42,7 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/The_Elder_Scrolls_II:_Daggerfall>
+- [wuimg: `bethesda.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/bethesda.c), a reader with notes on the layout
 
 ## Samples
 
@@ -54,11 +58,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [GXA](../g/gxa-bethesda-softworks.md): another picture format by the same company
 
 ## Technical specification
 
-Not written yet.
+From wuimg's source. The file is made of chunks with a four-letter name and a big-endian length, but the numbers inside are little-endian. `BHDR` has 26 bytes: width at offset 4, height at 6, number of pictures at 14 and the packing at 24 (0 or 4). `CMAP` is a palette of 256 colours with values from 0 to 63. `DATA` holds the pixels, one byte each, and `END ` closes the file.
 
 ## Open questions and notes
 
@@ -68,3 +72,5 @@ None recorded yet.
 
 - Date: <https://en.wikipedia.org/wiki/The_Elder_Scrolls_II:_Daggerfall>
 - [wuimg: `src/lib/bethesda.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/bethesda.c)
+- [wuimg: `bethesda.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/bethesda.c)
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `Bethesda Image texture`

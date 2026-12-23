@@ -70,7 +70,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 - <http://cd.textfiles.com/carousel344/PIC/>
 - <http://cd.textfiles.com/clipart1996/GRAPHICS/OTHER/>
 - [CHRISTIE.MAC](https://www.dan.info/sampledata/CHRISTIE.MAC)
-- <http://whatis.rest7.com/how-to-open-mac-file>
 - [dexvert samples: macPaint](https://sembiance.com/fileFormatSamples/image/macPaint/)
 
 ## Original software

@@ -6,7 +6,7 @@ kinds: ["document, catalogue or container"]
 extensions: ["alb"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Power Up Software"]
 first_released: "1992"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["specification", "reverse engineering"]
 ---
 
 # PowerAlbum
@@ -38,7 +38,13 @@ PowerAlbum album v2.00
 
 ## Versions and variants
 
-None recorded yet.
+| Version in the file | Program |
+|---|---|
+| `PowerUp Album v1.00` | not known |
+| `PowerUp Album v1.02` | not known |
+| `PowerAlbum album v2.00` | PowerAlbum Multimedia |
+
+From the ArchiveTeam wiki. TrID also lists a "PowerAlbum document" with the extension `.pwr`, which is a Microsoft compound file.
 
 ## What opens it
 
@@ -69,7 +75,7 @@ None found yet.
 
 ## Related formats
 
-None recorded yet.
+- [Picture Catalog](../p/picture-catalog.md): another Spinnaker picture catalogue
 
 ## Technical specification
 
@@ -93,3 +99,4 @@ None recorded yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/PowerAlbum>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PowerAlbum), CC0
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (PowerAlbum Album)

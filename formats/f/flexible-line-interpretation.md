@@ -63,17 +63,7 @@ None recorded yet.
 
 ## Technical specification
 
-What the ArchiveTeam wiki says:
-
-### Specific formats
-
-Examples of formats that (presumably) use FLI:
-- [AFLI-Editor](../a/afli-editor.md)
-- [BFLI](../b/bfli.md)
-- [FFLI](../f/ffli.md)
-- [FLI Graph](../f/fli-graph.md)
-- [FLI Profi](../f/fli-profi.md)
-- [Hires FLI Designer](../h/hires-fli-designer.md)
+There is no single layout. See the pages of the formats listed above.
 
 ## Open questions and notes
 

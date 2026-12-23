@@ -16,41 +16,33 @@ registry_ids:
   loc: []
   dexvert: ["fwa"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["original software"]
 ---
 
 # Fun with Art
 
-Fun with Art is a graphics program for the Atari line of computers.
+Fun with Art is a paint program from 1983 for the Atari 8-bit computers. A picture is 160 by 192 pixels, and the colours can change from line to line.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.fwa`. Files begin with `FE FE`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: follows the file's own display list and colour changes |
+| RECOIL | decodes the picture; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [Fun With Art](http://gury.atari8.info/software/208.php)
+- [Fun With Art](http://gury.atari8.info/software/208.php): a page about the program
 
 ## Samples
 
@@ -66,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: a few colours, then the list of screen lines from offset 6, and the pixels with 2 bits each from offset 262. From offset 7,960 there is a small piece of machine code that changes the colours on some lines. A reader has to follow this code.
 
 ## Open questions and notes
 

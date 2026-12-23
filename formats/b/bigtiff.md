@@ -3,10 +3,10 @@ id: bigtiff
 name: "BigTIFF"
 also_known_as: []
 kinds: ["raster"]
-extensions: ["tif", "tiff"]
+extensions: ["tif", "tiff", "btf", "tf8"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Adobe", "libtiff"]
 first_released: "2004"
 date_basis: "sourced"
 registry_ids:
@@ -16,19 +16,17 @@ registry_ids:
   loc: ["fdd000328"]
   dexvert: ["bigTIFF"]
 opened_by: "library"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # BigTIFF
 
-No description yet.
+A TIFF for files of more than 4 gigabytes. It is TIFF with larger numbers for places in the file, and old readers can't open it.
 
 ## How to recognise it
 
-Files begin with `49 49 2B 00 08 00 00 00` (little-endian BigTIFF), or `4D 4D 00 2B 00 08 00 00` (big-endian BigTIFF).
-
-Names other tools give it: `ZoomifyImageFormat bitmap`, `BigTIFF bitmap`, `deark: tiff (BigTIFF)`.
+The file starts `49 49 2B 00 08 00 00 00` or `4D 4D 00 2B 00 08 00 00`. TIFF has `2A` where BigTIFF has `2B`. The usual extension is `.tif`; the design also proposes `.tf8` and `.btf`.
 
 ## Versions and variants
 
@@ -48,26 +46,22 @@ As PRONOM lists them:
 | wuimg | decodes the picture |
 | ImageMagick (via dexvert) | separate converter |
 | GIMP | separate converter |
+| libtiff | reads and writes, from version 4 on |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
+### From the ArchiveTeam wiki
 
-Not all of these have been checked against the table above.
-
-- [](https://libtiff.gitlab.io/libtiff/), starting with version 4.
 - [Fork of libtiff](http://bigtiff.org/), apparently unofficial fork of libtiff which originated with Aperio, now part of Leica Biosystems.
 
 ## Documentation
 
-### More links
-
-- [AWare Systems BigTIFF page](http://www.awaresystems.be/imaging/tiff/bigtiff.html)
-- [BigTIFF Proposal](https://libtiff.gitlab.io/libtiff/bigtiffpr.html)
+- [BigTIFF design](https://libtiff.gitlab.io/libtiff/specification/bigtiff.html), from the libtiff project
+- [AWare Systems: The BigTIFF File Format](https://web.archive.org/web/2018/https://www.awaresystems.be/imaging/tiff/bigtiff.html), archived copy
+- [Library of Congress: BigTIFF](https://www.loc.gov/preservation/digital/formats/fdd/fdd000328.shtml)
 
 ## Samples
 
-- <ftp://ftp.graphicsmagick.org/pub/tiff-samples/>
 - <http://awaresystems.be/imaging/tiff/bigtiff/BigTIFFSamples.zip>
 - [dexvert samples: bigTIFF](https://sembiance.com/fileFormatSamples/image/bigTIFF/)
 
@@ -77,17 +71,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [TIFF](../t/tiff.md): the format it extends
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Overview
-
-BigTIFF is a [TIFF](../t/tiff.md)-like image file format, which supports larger files and data structures than does TIFF. It is logically almost identical to TIFF, though it is not compatible with it.
+From the design text, which is based on a proposal by Steve Carlsen of Adobe. The header has 16 bytes: byte order, version 43, the size of a file position (always 8), two zero bytes, and the place of the first list of tags (8 bytes). A list starts with the number of tags (8 bytes). Each tag takes 20 bytes in place of 12: number, type, count (8 bytes), and the value or its place (8 bytes). Three new types with 8 bytes were added: 16, 17 and 18. All else is as in TIFF.
 
 ## Open questions and notes
 
@@ -98,3 +86,5 @@ None recorded yet.
 - Date: <https://www.loc.gov/preservation/digital/formats/fdd/fdd000328.shtml>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/BigTIFF), CC0
 - [dexvert: `src/format/image/bigTIFF.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/bigTIFF.js)
+- [BigTIFF design](https://libtiff.gitlab.io/libtiff/specification/bigtiff.html)
+- [fmt/1917](https://pronom.nationalarchives.gov.uk/fmt/1917)

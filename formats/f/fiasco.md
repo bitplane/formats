@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["fco"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Ullrich Hafner"]
 first_released: "2000"
 date_basis: "sourced"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["fiasco"]
 opened_by: "library"
-status: draft
+status: researched
 needs: ["versions", "specification"]
 ---
 
 # FIASCO
 
-FIASCO is an image and video format based on fractal compression. FIASCO stands for Fractal Image And Sequence Codec.
+FIASCO (Fractal Image And Sequence Codec) is a format for pictures and films by Ullrich Hafner, made for a doctoral thesis. It is a form of fractal compression: parts of the picture are described with the help of other parts.
 
 ## How to recognise it
 
@@ -32,32 +32,22 @@ Names other tools give it: `FIASCO image/video`.
 
 ## Versions and variants
 
-None recorded yet.
+Version 1.3 of the software is the one that can be found. A list of file versions was not found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
+| [FIASCO](https://github.com/megatherion/Fiasco) | the original software, slightly updated: reads and writes |
+| Netpbm `fiascotopnm` and `pnmtofiasco` | read and write; based on the original software |
 | Pillow plugin (third party) | reads, with conditions |
-| netpbm fiascotopnm | decodes the picture |
-| fiascotopnm | separate converter |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Ullrich Hafner's FIASCO software 1.3](ftp://hpux.connect.org.uk/hpux/Physics/fiasco-1.3/fiasco-1.3-src-11.00.tar.gz)
-- [FIASCO software 1.3](http://attila.kinali.ch/fiasco/fiasco-1.3.tar.bz2)
-- [FIASCO software](https://github.com/megatherion/Fiasco) - Slightly updated version
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm) - Uses a fork of the FIASCO software
-
 ## Documentation
 
-### More links
-
-- [MultimediaWiki article](http://wiki.multimedia.cx/index.php?title=FIASCO)
+- [Netpbm: fiascotopnm](https://netpbm.sourceforge.net/doc/fiascotopnm.html)
+- [MultimediaWiki article](http://wiki.multimedia.cx/index.php?title=FIASCO) (did not answer when tried)
 
 ## Samples
 
@@ -66,11 +56,11 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [FIASCO 1.3](http://attila.kinali.ch/fiasco/fiasco-1.3.tar.bz2), source code; reads and writes
 
 ## Related formats
 
-None recorded yet.
+- [Fractal Image Format](../f/fractal-image-format.md): another format with fractal compression
 
 ## Technical specification
 
@@ -86,3 +76,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/FIASCO), CC0
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - [dexvert: `src/format/image/fiasco.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/fiasco.js)
+- [FIASCO: `README`](https://github.com/megatherion/Fiasco/blob/master/README)

@@ -280,7 +280,6 @@
 | <=1987 | [PCR image](formats/p/pcr-image.md) | pcr | raster | nothing found |
 | ~1987 | [PDS](formats/p/pds.md) | img imq lbl pds | scientific or geospatial | open tool |
 | 1987 | [PixelPaint (SuperMac)](formats/p/pixelpaint.md) |  | raster | open tool |
-| ~1987 | [Print Magic card / graphic](formats/p/print-magic-card-graphic.md) | pmc pmg ico | raster | open tool |
 | ~1987 | [Print Shop GS graphic](formats/p/print-shop-gs-graphic.md) |  | raster | open tool |
 | ~1987 | [Prisms PRI](formats/p/prisms-pri.md) | pri | raster | PNGCrushCS only |
 | 1987 | [QDV (Giffer)](formats/q/qdv-giffer.md) | qdv | raster | open tool |
@@ -348,6 +347,7 @@
 | 1988 | [PBM / PGM / PPM (Netpbm)](formats/p/pbm-pgm-ppm.md) | pbm pgm ppm pnm | raster | library |
 | ~1988 | [PC-Draft-CAD drawing](formats/p/pc-draft-cad-drawing.md) | dwg | vector | nothing found |
 | 1988 | [Presentation Manager Metafile](formats/p/presentation-manager-metafile.md) | met | vector | open tool |
+| 1988 | [Print Magic card / graphic](formats/p/print-magic-card-graphic.md) | pmc pmg ico | raster | open tool |
 | ~1988 | [Puzzle image (X11)](formats/p/puzzle-image.md) | cm pzl | raster | open tool |
 | ~1988 | [Ricoh IS30 PIG](formats/r/ricoh-is30-pig.md) | pig | fax or scanned page | PNGCrushCS only |
 | ~1988 | [RLA](formats/r/rla.md) | rla | raster | library |
@@ -686,7 +686,7 @@
 | ~1992 | [Async Professional Fax](formats/a/async-professional-fax.md) | apf | fax or scanned page | open tool |
 | ?1992 | [Atari ST Grafix GRX](formats/a/atari-st-grafix-grx.md) | grx | raster | open tool |
 | ?1992 | [Atari ST Highres Medium](formats/a/atari-st-highres-medium.md) | hrm | raster | open tool |
-| ~1992 | [BeagleWorks / WordPerfect Works drawing and painting](formats/b/beagleworks-wordperfect-works-drawing-and-painting.md) |  | raster and vector | open tool |
+| 1992 | [BeagleWorks / WordPerfect Works drawing and painting](formats/b/beagleworks-wordperfect-works-drawing-and-painting.md) |  | raster and vector | open tool |
 | 1992 | [Bob ray tracer bitmap](formats/b/bob-ray-tracer-bitmap.md) | bob | raster | open tool |
 | ~1992 | [Burleigh SPM](formats/b/burleigh-spm.md) | img | scientific or geospatial | open tool |
 | 1992 | [CAD Vantage drawing](formats/c/cad-vantage-drawing.md) | dwg | vector | nothing found |
@@ -748,7 +748,7 @@
 | 1992 | [PowerAlbum](formats/p/poweralbum.md) | alb | document, catalogue or container | nothing found |
 | 1992 | [Print Artist](formats/p/print-artist.md) | gfx pa pra | raster and vector | nothing found |
 | ~1992 | [Print Shop Deluxe library](formats/p/print-shop-deluxe-library.md) | psg pbk pbr pcg prg | vector | nothing found |
-| ~1992 | [Print-Technik](formats/p/print-technik.md) | pir | raster | open tool |
+| ~1992 | [Print-Technik](formats/p/print-technik.md) | hir pir | raster | open tool |
 | ~1992 | [PrintPartner borders](formats/p/printpartner-borders.md) | bdr | icon or cursor | nothing found |
 | 1992 | [Public Painter](formats/p/public-painter.md) | cmp | raster | open tool |
 | ~1992 | [Quattro Pro clip art](formats/q/quattro-pro-clip-art.md) | clp | vector | nothing found |
@@ -1179,7 +1179,7 @@
 | ?1998 | [Album b b FRM](formats/a/album-b-b-frm.md) | frm | raster | PNGCrushCS only |
 | ?1998 | [ARF (Axon Raw Format)](formats/a/arf-axon-raw-format.md) | arf | scientific or geospatial | open tool |
 | ?1998 | [Atari 8-bit Plama 256](formats/a/atari-8-bit-plama-256.md) | pls | raster | open tool |
-| 1998 | [BAM](formats/b/bam.md) |  | game graphics, sprite or bitmap font | open tool |
+| 1998 | [BAM](formats/b/bam.md) | bam | game graphics, sprite or bitmap font | open tool |
 | 1998 | [Base64 inline image (data: URI)](formats/b/base64-inline-image.md) | txt | raster | library |
 | ?1998 | [Beam Software SIFF image](formats/b/beam-software-siff-image.md) | pim | game graphics, sprite or bitmap font | open tool |
 | ~1998 | [BIAS FringeProcessor](formats/b/bias-fringeprocessor.md) | msk img raw flt | scientific or geospatial | PNGCrushCS only |
@@ -1470,7 +1470,7 @@
 | 2004 | [ANSI 381](formats/a/ansi-381.md) | firpiv fir | scientific or geospatial | open tool |
 | 2004 | [APNG](formats/a/apng.md) | png | animation | library |
 | ~2004 | [ATI TC / 3Dc in DDS](formats/a/ati-tc-3dc-in-dds.md) | dds | texture | library |
-| 2004 | [BigTIFF](formats/b/bigtiff.md) | tif tiff | raster | library |
+| 2004 | [BigTIFF](formats/b/bigtiff.md) | tif tiff btf tf8 | raster | library |
 | ~2004 | [Casio BAY raw](formats/c/casio-bay-raw.md) | bay | camera raw | open tool |
 | 2004 | [DNG](formats/d/dng.md) | dng | camera raw | library |
 | 2004 | [Epson ERF](formats/e/epson-erf.md) | erf | camera raw | library |
@@ -1585,7 +1585,7 @@
 | ~2009 | [SlideShow for VBXE](formats/s/slideshow-for-vbxe.md) | dap | raster | open tool |
 | ~2009 | [ZX Spectrum ULAplus](formats/z/zx-spectrum-ulaplus.md) | scr tcu | raster | open tool |
 | ?2010 | [Atari 8-bit Multi Color Map (MCM)](formats/a/atari-8-bit-multi-color-map.md) | mcm | raster | open tool |
-| >=2010 | [BCIF](formats/b/bcif.md) | bcif | raster | open tool |
+| ~2010 | [BCIF](formats/b/bcif.md) | bcif | raster | open tool |
 | ?2010 | [BSP (ZX Spectrum)](formats/b/bsp-zx-spectrum.md) | bsp | raster | open tool |
 | <=2010 | [C64 NUFLI Editor](formats/c/c64-nufli-editor.md) | nuf nup | raster | open tool |
 | ~2010 | [ECRG](formats/e/ecrg.md) | ntf | scientific or geospatial | open tool |
@@ -1701,7 +1701,7 @@
 | ~2018 | [Turbo Rascal Syntax Error](formats/t/turbo-rascal-syntax-error.md) | flf | raster | open tool |
 | <=2018 | [Zpng](formats/z/zpng.md) | zpng | raster | open tool |
 | 2019 | [AVIF image sequence](formats/a/avif-image-sequence.md) | avifs | animation | library |
-| ~2019 | [Basis Universal](formats/b/basis-universal.md) | basis | texture | open tool |
+| 2019 | [Basis Universal](formats/b/basis-universal.md) | basis | texture | open tool |
 | 2019 | [Brunsli](formats/b/brunsli.md) |  | raster | open tool |
 | ~2019 | [Google sticker TGS (gzipped Lottie)](formats/g/google-sticker-tgs.md) | tgs | vector | open tool |
 | 2019 | [HTJ2K](formats/h/htj2k.md) | jph | raster | open tool |
@@ -1822,16 +1822,27 @@
 - Atari Falcon Fuckpaint (PI4, PI7, PI9): see [Extended DEGAS image](formats/e/extended-degas-image.md)
 - AutoSketch ICN: see [AutoSketch icon library](formats/a/autosketch-icon-library.md)
 - Avizo: see [Amira Mesh](formats/a/amira-mesh.md)
+- BAG: see [BAG (Bathymetry Attributed Grid)](formats/b/bag-bathymetry-attributed-grid.md)
+- BAMC: see [BAM](formats/b/bam.md)
+- BBC Micro screen dump: see [BBC Micro mode image](formats/b/bbc-micro-mode-image.md)
 - BC4: see [ATI TC / 3Dc in DDS](formats/a/ati-tc-3dc-in-dds.md)
 - BC5: see [ATI TC / 3Dc in DDS](formats/a/ati-tc-3dc-in-dds.md)
+- BDV: see [BigDataViewer XML + HDF5](formats/b/bigdataviewer-xml-hdf5.md)
+- BEF: see [BEF](formats/b/bef.md)
 - BL1: see [Atari ST DEGAS Elite block](formats/a/atari-st-degas-elite-block.md)
 - BL2: see [Atari ST DEGAS Elite block](formats/a/atari-st-degas-elite-block.md)
 - BL3: see [Atari ST DEGAS Elite block](formats/a/atari-st-degas-elite-block.md)
 - BRIK/HEAD: see [AFNI BRIK / HEAD](formats/a/afni-brik-head.md)
+- BSI: see [Bethesda BSI texture](formats/b/bethesda-bsi-texture.md)
+- Bathymetric Attributed Grid: see [BAG (Bathymetry Attributed Grid)](formats/b/bag-bathymetry-attributed-grid.md)
+- Big FLI: see [BFLI](formats/b/bfli.md)
+- Binary Information File: see [BIF (Image Alchemy)](formats/b/bif-image-alchemy.md)
+- BitGraph DPD: see [BBN BitGraph graphics](formats/b/bbn-bitgraph-graphics.md)
 - Blazing Paddles CHR: see [Atari 8-bit Blazing Paddles font / shapes](formats/a/atari-8-bit-blazing-paddles-font-shapes.md)
 - Blazing Paddles SHP: see [Atari 8-bit Blazing Paddles font / shapes](formats/a/atari-8-bit-blazing-paddles-font-shapes.md)
 - Bob Bank: see [AMOS Sprite Bank](formats/a/amos-sprite-bank.md)
 - Bodymovin: see [Lottie](formats/l/lottie.md)
+- Borland Graphics Interface image: see [BGI image](formats/b/bgi-image.md)
 - Brooks format: see [Apple IIGS 3200-colour (3201 / SH3)](formats/a/apple-iigs-3200-colour.md)
 - Build engine tiles: see [ART (Duke Nukem 3D)](formats/a/art-duke-nukem-3d.md)
 - C64 GCD / MON hires: see [Giga Cad](formats/g/giga-cad.md)
@@ -1981,10 +1992,12 @@
 - PF4: see [Augmented PFM](formats/a/augmented-pfm.md)
 - PFS First Publisher clip art: see [ART (PFS: First Publisher)](formats/a/art-pfs-first-publisher.md)
 - PIC: see [Lotus 1-2-3 Chart](formats/l/lotus-1-2-3-chart.md)
+- PIM: see [Beam Software SIFF image](formats/b/beam-software-siff-image.md)
 - PLS: see [Atari 8-bit Plama 256](formats/a/atari-8-bit-plama-256.md)
 - PNM: see [PBM / PGM / PPM (Netpbm)](formats/p/pbm-pgm-ppm.md)
 - PPP: see [Atari ST Paintpro bitmap TB1](formats/a/atari-st-paintpro-bitmap-tb1.md)
 - PSF: see [Atari 8-bit Print Shop PSF](formats/a/atari-8-bit-print-shop-psf.md)
+- PXAN: see [Beam Software SIFF image](formats/b/beam-software-siff-image.md)
 - PXD: see [Pixlr document](formats/p/pixlr-document.md)
 - PXZ: see [Pixlr document](formats/p/pixlr-document.md)
 - Pac.Pic.: see [AMOS Picture Bank](formats/a/amos-picture-bank.md)
@@ -2000,6 +2013,7 @@
 - RTS3: see [Age of Empires III DDT](formats/a/age-of-empires-iii-ddt.md)
 - Ricoh J6I: see [J6I](formats/j/j6i.md)
 - SCR: see [Amstrad CPC screen dump](formats/a/amstrad-cpc-screen-dump.md)
+- SDT: see [Becker & Hickl SDT FLIM](formats/b/becker-hickl-sdt-flim.md)
 - SGILOG: see [LogLuv TIFF](formats/l/logluv-tiff.md)
 - SGILOG24: see [LogLuv TIFF](formats/l/logluv-tiff.md)
 - SH3: see [Apple IIGS 3200-colour (3201 / SH3)](formats/a/apple-iigs-3200-colour.md)
@@ -2010,6 +2024,7 @@
 - SKF: see [AutoSketch](formats/a/autosketch.md)
 - SLDY: see [3i SlideBook](formats/0-9/3i-slidebook.md)
 - SLP: see [Age of Empires Graphics File](formats/a/age-of-empires-graphics-file.md)
+- SPCImage: see [Becker & Hickl SDT FLIM](formats/b/becker-hickl-sdt-flim.md)
 - SPR: see [Atari 8-bit SprEd](formats/a/atari-8-bit-spred.md)
 - SSP: see [Axialis ScreenSaver Producer](formats/a/axialis-screensaver-producer.md)
 - SST: see [AVHRR SST image](formats/a/avhrr-sst-image.md)
@@ -2023,6 +2038,7 @@
 - T.88: see [JBIG2](formats/j/jbig2.md)
 - TXE: see [Atari 8-bit Texture Editor by Mikey](formats/a/atari-8-bit-texture-editor-by-mikey.md)
 - UIMG: see [Atari ST UIMG](formats/a/atari-st-uimg.md)
+- Unified Color BEF: see [BEF](formats/b/bef.md)
 - VLM: see [Ashlar-Vellum drawing](formats/a/ashlar-vellum-drawing.md)
 - VT100 animation: see [ANSIMation](formats/a/ansimation.md)
 - VectorDrawable: see [Android VectorDrawable](formats/a/android-vectordrawable.md)
@@ -2039,6 +2055,10 @@
 - ZX Spectrum 3-frame RGB / tricolor: see [Tricolor RGB](formats/t/tricolor-rgb.md)
 - ZX Spectrum attributes: see [ATR (ZX Spectrum)](formats/a/atr-zx-spectrum.md)
 - Zeiss LSM: see [LSM](formats/l/lsm.md)
+- basisu: see [Basis Universal](formats/b/basis-universal.md)
+- byLight Image Format: see [BIF (byLight)](formats/b/bif-bylight.md)
+- data URI: see [Base64 inline image (data: URI)](formats/b/base64-inline-image.md)
+- data URL: see [Base64 inline image (data: URI)](formats/b/base64-inline-image.md)
 - disk label: see [Apple volume label image](formats/a/apple-volume-label-image.md)
 - iGrafx FlowCharter: see [ABC FlowCharter chart](formats/a/abc-flowcharter-chart.md)
 - oANSI: see [AVATAR](formats/a/avatar.md)

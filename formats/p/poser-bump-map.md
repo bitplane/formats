@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # Poser Bump Map
@@ -26,19 +26,19 @@ A Poser Bump Map (BUM) is a file used by a program called Poser for storing bump
 
 ## How to recognise it
 
-Not recorded yet.
+Begins `BM`, like any BMP file.
 
 ## Versions and variants
 
-None recorded yet.
+No versions are recorded.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| BMP readers (Pillow, ImageMagick and others) | decodes the picture: the wiki says these are ordinary Windows bitmaps that open once renamed |
 | PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: layout from: real sample files; three samples, all plain 32-bit bitmaps; own claims: written files checked with ImageMagick, XnView, IrfanView, ffmpeg |
 | XnView | named in its format list, depth unknown |
+| Pillow, ImageMagick and other BMP readers | read it as BMP once it is renamed, says the wiki |
 
 PNGCrushCS says its layout came from: real sample files.
 
@@ -49,7 +49,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 - [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer)
 
 ## Documentation
@@ -70,11 +69,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [BMP](../b/bmp.md): the same format
 
 ## Technical specification
 
-Not written yet.
+A Windows BMP file. PNGCrushCS found that three samples were plain 32-bit bitmaps.
 
 ## Open questions and notes
 
@@ -82,7 +81,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/Poser_(software)>
+- Date: [Wikipedia: Poser](https://en.wikipedia.org/wiki/Poser_%28software%29)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Poser_Bump_Map), CC0
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Bmp`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Bmp)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 363

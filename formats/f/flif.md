@@ -89,16 +89,7 @@ None recorded yet.
 
 ## Technical specification
 
-What the ArchiveTeam wiki says:
-
-### History
-
-FLIF was first announced in 2015, and the first stable version (named FLIF16) was released in 2016. Note that FLIF files or software created before about 2016-08 are likely to be incompatible with the current FLIF format. The creator, Jon Sneyers, later created another graphic format, [FUIF](../f/fuif.md), designed for responsive web design.
-
-### Libraries
-
-- [FLIF reference software](https://github.com/FLIF-hub/FLIF)
-- [Library for Delphi/Lazarus/Free Pascal](https://github.com/Xelitan/FLIF-for-Delphi-Lazarus) - open source library
+From the FLIF16 specification: `FLIF`, one byte for the kind and the number of channels, one for the depth, then width and height, stored in as many bytes as they need. Optional parts for Exif, XMP and colour profiles follow, packed with DEFLATE. A second header lists the changes made to the colours before packing. The pixels are packed with a method of their own, called MANIAC, which learns from the picture itself.
 
 ## Open questions and notes
 
@@ -110,3 +101,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/FLIF), CC0
 - [dexvert: `src/format/image/flif.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/flif.js)
 - [Wikipedia: Free Lossless Image Format](https://en.wikipedia.org/wiki/Free_Lossless_Image_Format)
+- [FLIF16 specification](http://flif.info/spec.html)

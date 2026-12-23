@@ -49,7 +49,7 @@ None found from Mamiya.
 
 ## Samples
 
-- <http://www.rawzor.com/downloads/samples2_original.zip> → MMFC0184.MEF
+- <http://www.rawzor.com/downloads/samples2_original.zip> (dead link, no archived copy found) → MMFC0184.MEF
 - [RAW-Samples: Mamiya](http://www.rawsamples.ch/index.php/en/mamiya)
 
 ## Original software

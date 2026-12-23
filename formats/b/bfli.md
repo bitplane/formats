@@ -1,12 +1,12 @@
 ---
 id: bfli
 name: "BFLI"
-also_known_as: []
+also_known_as: ["Big FLI"]
 kinds: ["raster"]
 extensions: ["bfli"]
 mime_types: []
 platforms: ["Commodore 64"]
-developers: []
+developers: ["Pasi Ojala"]
 first_released: "?1995"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["bfli"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # BFLI
@@ -30,13 +30,11 @@ See also [Flexible Line Interpretation](../f/flexible-line-interpretation.md).
 
 ## How to recognise it
 
-A BFLI file is exactly 33795 bytes long. It begins with bytes `FF 3B 62`.
-
-Names other tools give it: `Big Flexible Line Interpretation bitmap`, `BFLI :bfli:`.
+The file has exactly 33,795 bytes and starts `FF 3B 62`, the last of which is the letter `b`.
 
 ## Versions and variants
 
-None recorded yet.
+One version is known.
 
 ## What opens it
 
@@ -47,25 +45,18 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [C64Gfx](http://www.cs.tut.fi/~albert/Dev/C64Gfx/)
 - [Tom's Editor](https://fileformats.archiveteam.org/wiki/Tom%27s_Editor)
 
 ## Documentation
 
-- <http://www.antimon.org/dl/c64/code/bfli.txt>
+- [BFLI - New graphics modes 2](http://www.antimon.org/dl/c64/code/bfli.txt) by Pasi Ojala, with program code and the layout
 - [C64Gfx.lha](http://www.zimmers.net/anonftp/pub/cbm/crossplatform/graphics/Amiga/C64Gfx.lha) → man/bfli.doc
 
 ## Samples
 
-- <http://www.cs.tut.fi/~albert/Dev/C64Gfx/examples.html>
-- <http://whatis.rest7.com/how-to-open-bfli-file>
 - [dexvert samples: bfli](https://sembiance.com/fileFormatSamples/image/bfli/)
 
 ## Original software
@@ -74,11 +65,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [FLI](../f/flexible-line-interpretation.md): the method it is built on, with half the height
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The picture has 400 lines, twice the height of the screen. After the three bytes at the start come 1,024 bytes of colours for the whole screen, eight tables of 1,024 bytes with two colours for each line of a square, and 8,192 bytes of pixels. The second half follows with its own tables and pixels and uses the same first 1,024 bytes. Each pixel has 2 bits and is twice as wide as high. The tables wrap round at 1,024 bytes, so the start of a table belongs to the bottom of the screen; Ojala's text has a table of this.
 
 ## Open questions and notes
 
@@ -90,3 +81,5 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/BFLI), CC0
 - [recoil: `recoil.fu` line 11321](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L11321)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 64
+- [BFLI - New graphics modes 2](http://www.antimon.org/dl/c64/code/bfli.txt)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeBfli`

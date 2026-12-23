@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Apple IIGS"]
+developers: ["Broderbund"]
 first_released: "~1987"
 date_basis: "estimate, with a sourced limit of >=1984"
 registry_ids:
@@ -16,33 +16,42 @@ registry_ids:
   loc: []
   dexvert: ["printShopGSGraphic"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # Print Shop GS graphic
 
-No description yet.
+A small clip art picture for the Apple IIGS version of The Print Shop, a program by Broderbund for making cards, signs and banners.
 
 ## How to recognise it
 
-Not recorded yet.
+No signature. On an Apple disk it has file type `$F8` and extra type `$C323`. The file is 1716 bytes long.
 
 ## Versions and variants
 
-None recorded yet.
+| Extra type | What it is |
+|---|---|
+| `$C313` | one colour, 88x52 |
+| `$C323` | eight colours, 88x52 |
+| `$C311`, `$C321` | patterns |
+| `$C312`, `$C322` | borders |
+| `$C316` | font |
+
+From [CiderPress II's notes](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/PrintShop-notes.md).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture |
+| deark | reads the eight-colour picture |
+| CiderPress II | its notes describe the format and it shows these files |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/The_Print_Shop>
+- [CiderPress II: Print Shop graphics notes](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/PrintShop-notes.md)
 
 ## Samples
 
@@ -54,11 +63,12 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Print Shop Deluxe library](../p/print-shop-deluxe-library.md): drawings for a later version
+- [The Print Shop](../t/the-print-shop.md): the original one-colour art
 
 ## Technical specification
 
-Not written yet.
+An 88x52 picture in three separate planes of 572 bytes, one after another, not compressed. The eight colours are fixed.
 
 ## Open questions and notes
 
@@ -68,3 +78,4 @@ None recorded yet.
 
 - Date: <https://en.wikipedia.org/wiki/The_Print_Shop>
 - [deark: `modules/printshop.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/printshop.c)
+- <https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/PrintShop-notes.md>

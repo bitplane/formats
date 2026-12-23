@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["pbf"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Thomas Boutell"]
 first_released: "1995"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "samples", "original software", "reverse engineering"]
+status: researched
+needs: ["samples", "original software", "reverse engineering"]
 ---
 
 # Portable Bitmap Format
@@ -30,7 +30,7 @@ Some or all PBF files begin with the ASCII signature "`.PBF`".
 
 ## Versions and variants
 
-None recorded yet.
+The published text is the third draft, dated 15 January 1995. It says there are many important changes from the first two, which were not found.
 
 ## What opens it
 
@@ -38,12 +38,7 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-- [PBF Specification, Third Draft](http://cool.conservation-us.org/bytopic/imaging/std/pbf.html)
-
-- Notes: third draft, dated 1995-01-15
-
-### More links
-
+- [PBF Specification, Third Draft](https://cool.culturalheritage.org/bytopic/imaging/std/pbf.html), 15 January 1995
 - [History of PNG](http://www.libpng.org/pub/png/pnghist.html)
 
 ## Samples
@@ -57,11 +52,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [PNG](../p/png.md): what it became
 
 ## Technical specification
 
-Not written yet.
+High byte first. After `.PBF` come blocks, each with a four-letter type, a length and its data. Types that start with `A` can be skipped. The last block is `EOF`. The draft describes deflate compression and an alpha channel, and assumes a gamma of 1.0.
 
 ## Open questions and notes
 

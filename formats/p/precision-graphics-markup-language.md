@@ -6,7 +6,7 @@ kinds: ["vector"]
 extensions: ["pgml"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Adobe, IBM, Netscape, Sun Microsystems"]
 first_released: "1998-04-10"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "original software", "reverse engineering"]
+status: researched
+needs: ["samples", "original software", "reverse engineering"]
 ---
 
 # Precision Graphics Markup Language
@@ -26,11 +26,11 @@ Precision Graphics Markup Language (PGML) is an [XML](https://fileformats.archiv
 
 ## How to recognise it
 
-Not recorded yet.
+An XML text file. TrID looks for `DOCTYPE PGML SYSTEM` and `pgml.dtd`, from 19 files.
 
 ## Versions and variants
 
-None recorded yet.
+Only the note of 10 April 1998 is known.
 
 ## What opens it
 
@@ -44,12 +44,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Notes: W3C Note
-
-### More links
-
-- <https://www.w3.org/TR/1998/NOTE-PGML-19980410>
-- [Precision Graphics Markup Language](https://en.wikipedia.org/wiki/Precision_Graphics_Markup_Language)
+- [W3C Note: Precision Graphics Markup Language](https://www.w3.org/TR/1998/NOTE-PGML-19980410), 10 April 1998
+- [Wikipedia: Precision Graphics Markup Language](https://en.wikipedia.org/wiki/Precision_Graphics_Markup_Language)
 
 ## Samples
 
@@ -62,11 +58,12 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [SVG](../s/scalable-vector-graphics.md): the W3C format it influenced
+- [PostScript](../p/postscript.md) and [PDF](../p/pdf.md): where its drawing rules come from
 
 ## Technical specification
 
-Not written yet.
+XML elements describe shapes, text and pictures, using the drawing rules of PostScript and PDF. It was also meant to handle scripts and simple animation.
 
 ## Open questions and notes
 
@@ -79,3 +76,4 @@ Not written yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Precision_Graphics_Markup_Language), CC0
 - <https://github.com/argouml-tigris-org/argouml/blob/master/src/argouml-app/src/org/argouml/persistence/PGMLStackParser.java>
 - <https://www.w3.org/TR/1998/NOTE-PGML-19980410>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Precision Graphics Markup Language)

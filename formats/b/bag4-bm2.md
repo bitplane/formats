@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["bag4BM2Image"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions", "samples", "original software"]
 ---
 
 # BAG4 BM2
 
-No description yet.
+A picture from the game Austerlitz.
 
 ## How to recognise it
 
-Not recorded yet.
+The file starts with `BM`, as a Windows bitmap does. The extension is `.bm2`.
 
 ## Versions and variants
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [GameExtractor: `BAG_4_BM2_BM.java`](https://github.com/wattostudios/GameExtractor/blob/master/src/org/watto/ge/plugin/viewer/BAG_4_BM2_BM.java), a reader with notes on the layout
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [BMP](../b/bmp.md): the header is nearly the same
 
 ## Technical specification
 
-Not written yet.
+From GameExtractor's source. The header is that of a Windows bitmap, with the width at offset 18 and the height at 22, 4 bytes each, little-endian. It claims 24 bits per pixel, but the reader takes the pixels as 16 bits, with 5 bits of red, 6 of green and 5 of blue, from offset 58.
 
 ## Open questions and notes
 
@@ -67,4 +67,3 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- `sources/p3/ge/BAG_4_BM2_BM.java` (survey file; public link needed) (github.com/wattostudios/GameExtractor)

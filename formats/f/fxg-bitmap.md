@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["fxgBitmap"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "original software", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "original software", "reverse engineering"]
 ---
 
 # FXG bitmap ("FXG01")
 
-No description yet.
+A picture format known only from sample files. The program that made it was not found.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.fxg`. Files begin with the byte `DB` and `FXG01:` (TrID, from 3 files). They are not related to Adobe's [FXG](../f/fxg.md).
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
@@ -64,3 +64,4 @@ Not written yet.
 ## Sources
 
 - Date: no source
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (FXG bitmap)

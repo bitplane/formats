@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "specification", "samples", "original software"]
 ---
 
 # BIAS FringeProcessor
 
-No description yet.
+By its name, pictures from FringeProcessor, a program by BIAS for measuring with light patterns (fringes). Only one line in XnView's format list was found about it.
 
 ## How to recognise it
 
-Not recorded yet.
+Not found. XnView links the extensions `.msk`, `.img`, `.raw` and `.flt` with it.
 
 ## Versions and variants
 
@@ -36,16 +36,14 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: layout from: XnView's converter; a Windows bitmap under another extension, as XnView reads it; own claims: written files checked with ImageMagick, XnView, IrfanView, ffmpeg |
-| XnView | named in its format list, depth unknown |
-
-PNGCrushCS says its layout came from: XnView's converter.
+| XnView (closed) | listed; PNGCrushCS found that it reads these files as Windows bitmaps |
+| PNGCrushCS | treats `.msk` and `.flt` as Windows bitmaps |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -57,7 +55,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [BMP](../b/bmp.md): what XnView seems to expect in these files
 
 ## Technical specification
 
@@ -65,10 +63,10 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- PNGCrushCS found that XnView's entry is only its Windows bitmap reader with other extensions. The program's own `.img` and `.raw` files may be something else.
 
 ## Sources
 
 - Date: no source
-- [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Bmp`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Bmp)
-- `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 65
+- [PNGCrushCS: `BmpFile.cs`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Bmp/BmpFile.cs)
+- [XnView: NConvert](https://www.xnview.com/en/nconvert/), format list

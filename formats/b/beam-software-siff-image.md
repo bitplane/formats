@@ -1,12 +1,12 @@
 ---
 id: beam-software-siff-image
 name: "Beam Software SIFF image"
-also_known_as: []
+also_known_as: ["PIM", "PXAN"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["pim"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Beam Software"]
 first_released: "?1998"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,21 +16,24 @@ registry_ids:
   loc: []
   dexvert: ["beamSoftwareSIFFImage"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # Beam Software SIFF image
 
-No description yet.
+A still or moving picture from PC games by Beam Software. SIFF is the company's container for pictures, sound and video.
 
 ## How to recognise it
 
-Names other tools give it: `Beam Software SIFF sprite/image`.
+The file starts with `SIFF`, and `PXANAHDR` follows at offset 8. The extension is `.pim`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Still picture | not found | Kind 1 in the header | [wuimg](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/siff.c) |
+| Animation | not found | Kind 3; a list of frame sizes comes before the pixels | as above |
 
 ## What opens it
 
@@ -42,7 +45,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [MultimediaWiki: SIFF](https://wiki.multimedia.cx/index.php/SIFF)
+- [wuimg: `siff.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/siff.c)
 
 ## Samples
 
@@ -54,11 +58,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [ILBM](../i/ilbm.md): the model for the container
 
 ## Technical specification
 
-Not written yet.
+From wuimg's source. The file is made of chunks with a four-letter name and a big-endian length. All other numbers are little-endian. `AHDR` has 32 bytes: the kind at offset 1, then width, height, number of frames and number of colours, 2 bytes each. `CMAP` is the palette, 3 bytes for each colour. `BODY` holds the pixels, one byte each, packed as runs.
 
 ## Open questions and notes
 
@@ -68,3 +72,6 @@ None recorded yet.
 
 - Date: no source
 - [wuimg: `src/lib/siff.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/siff.c)
+- [wuimg: `siff.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/siff.c)
+- [MultimediaWiki: SIFF](https://wiki.multimedia.cx/index.php/SIFF)
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `Beam Software SIFF sprite/image`

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["fpr"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: []
 first_released: "~1998"
 date_basis: "unsourced estimate"
@@ -16,36 +16,37 @@ registry_ids:
   loc: []
   dexvert: ["funPhotor"]
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # Fun Photor
 
-No description yet.
+FunPhotor is a Windows program that puts a face into a funny picture. A `.fpr` file is one of its picture templates: a [PNG](../p/png.md) with a few bytes in front.
 
 ## How to recognise it
+
+Extension `.fpr`. A PNG file starts at offset 4 (TrID, from 223 files).
 
 Names other tools give it: `FunPhotor :fpr:`, `funPhotor project/template`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | unpacks the pictures inside: layout from: real sample files; three samples; a PNG inside a wrapper; own claims: written files checked with XnView, IrfanView |
+| PNGCrushCS (C#) | takes out the picture; worked out from three sample files |
 | XnView | named in its format list, depth unknown |
-
-PNGCrushCS says its layout came from: real sample files.
+| any PNG reader | after the first 4 bytes are removed |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found yet.
 
 ## Samples
 
@@ -53,15 +54,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [FunPhotor](https://www.funphotor.com/), Windows, shareware
 
 ## Related formats
 
-None recorded yet.
+- [PNG](../p/png.md): the picture inside
 
 ## Technical specification
 
-Not written yet.
+Four bytes whose meaning was not found, then a complete PNG file.
 
 ## Open questions and notes
 
@@ -72,3 +73,5 @@ None recorded yet.
 - Date: no source
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/FunPhotor`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/FunPhotor)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 166
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (funPhotor project/template)
+- [FunPhotor website](https://www.funphotor.com/)

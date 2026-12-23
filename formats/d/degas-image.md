@@ -122,6 +122,8 @@ There are nine main DEGAS image formats:
 
 For formats with extensions .PI4 through .PI9, see [Extended DEGAS image](../e/extended-degas-image.md).
 
+From the Atari Forum Wiki, for the plain files: big-endian. A 2-byte resolution, a palette of 16 colours (32 bytes) and 32,000 bytes of screen memory. DEGAS Elite adds 32 bytes at the end, for animation by changing colours.
+
 ## Open questions and notes
 
 None recorded yet.
@@ -138,3 +140,4 @@ None recorded yet.
 - [RECOIL: `recoil.fu` line 22491](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L22491) (`.suh` handled as a plain DEGAS picture)
 - [pillow-degas](https://pypi.org/project/pillow-degas/)
 - [archive.org: Degas Elite v1.1](https://archive.org/details/degas-elite-v1.1) (catalogue entry)
+- [Atari Forum Wiki: DEGAS](https://temlib.org/AtariForumWiki/index.php/DEGAS_file_format) and [DEGAS Elite](https://temlib.org/AtariForumWiki/index.php/DEGAS_Elite_file_format) file formats

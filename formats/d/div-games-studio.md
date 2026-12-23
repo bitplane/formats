@@ -101,6 +101,8 @@ Some native formats that all have a similar signature style are listed below. "I
 | `dtf` | ? |  |
 | `dcb` | Fenix bytecode (?) | Third-party extension. |
 
+From the DIV wiki, for `.map`: little-endian. A 7-byte signature (`map 1A 0D 0A 00`), a version, width, height, a number and a 32-byte description. Then 256 colours of 3 bytes each, with values up to 63, and 16 groups of 36 bytes that describe colour ranges. Next come the control points, and then one byte per pixel without packing.
+
 ## Open questions and notes
 
 None recorded yet.

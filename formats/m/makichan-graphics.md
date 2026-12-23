@@ -64,7 +64,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-- [Maki-chan discussion](https://bitbucket.org/WAHa_06x36/xee/issues/309/add-support-to-the-japanese-maki-chan) → MAG-MAX_samples.zip, MoreMAGfiles.zip
+- [Maki-chan discussion](https://bitbucket.org/WAHa_06x36/xee/issues/309/add-support-to-the-japanese-maki-chan) (dead link, no archived copy found) → MAG-MAX_samples.zip, MoreMAGfiles.zip
 - <http://www.msxarchive.nl/pub/msx/graphics/mag/> (adult-oriented images)
 - <http://www.ateliermw.com/cglib/ewakalst0001.html> (adult-oriented; NSFW thumbnails)
 - [dexvert samples: makichan](https://sembiance.com/fileFormatSamples/image/makichan/)

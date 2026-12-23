@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["ffli"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # FFLI
@@ -34,24 +34,17 @@ Names other tools give it: `Flickering Flexible Line Interpratation bitmap`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: one size, 26,115 bytes, two frames |
+| RECOIL | decodes the picture; read only |
+| [C64Gfx](http://www.cs.tut.fi/~albert/Dev/C64Gfx/) (Amiga) | its package has the description and an example |
+| Konvertor, Tom's Editor | listed by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [C64Gfx](http://www.cs.tut.fi/~albert/Dev/C64Gfx/)
-- [Tom's Editor](https://fileformats.archiveteam.org/wiki/Tom%27s_Editor)
 
 ## Documentation
 
@@ -69,11 +62,12 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Flexible Line Interpretation](../f/flexible-line-interpretation.md): the graphics trick
+- [BFLI](../b/bfli.md): another format of the same kind
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: one bitmap is shared by two pictures, shown in turn. Each has its own screen colours, from offsets 1,283 and 17,667, and its own list of background colours for each line, from offsets 3 and 25,859. The other colours start at offset 259 and the bitmap at offset 9,475.
 
 ## Open questions and notes
 

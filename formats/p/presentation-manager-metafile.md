@@ -6,7 +6,7 @@ kinds: ["vector"]
 extensions: ["met"]
 mime_types: []
 platforms: ["OS/2"]
-developers: []
+developers: ["IBM, Microsoft"]
 first_released: "1988"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # Presentation Manager Metafile
@@ -26,15 +26,11 @@ A Presentation Manager Metafile (MET) is a file format used by OS/2 to hold a se
 
 ## How to recognise it
 
-Not recorded yet.
+The bytes `D3 A8 A8` are at offset 2 (TrID, from 27 files).
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| OS/2 Presentation Manager Metafile (MET) | not given | [x-fmt/67](https://pronom.nationalarchives.gov.uk/x-fmt/67) |
+No versions are recorded.
 
 ## What opens it
 
@@ -44,18 +40,13 @@ As PRONOM lists them:
 
 This comes from an independent secondary source. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [LibreOffice](https://www.libreoffice.org/)
-
 ## Documentation
 
 ### More links
 
 - [PC Magazine article on OS/2 graphics](https://books.google.com/books?id=LVCsAZClkfUC&pg=PT460&lpg=PT460&dq=Presentation+Manager+Metafile&source=bl&ots=SCbAZHANjj&sig=5case5j3WC8a8Qj-HI_gMefU1p4&hl=en&sa=X&ei=PXCgVKmDEoWcNtTkgpAP&ved=0CDsQ6AEwBg#v=onepage&q=Presentation%20Manager%20Metafile&f=false)
 - [InfoWorld article mentioning OS/2 metafiles](https://books.google.com/books?id=1DsEAAAAMBAJ&pg=PT69&lpg=PT69&dq=Presentation+Manager+Metafile&source=bl&ots=yHjPGfQqMa&sig=S_1W7uggVr7DkQtAGpoZZdENTKI&hl=en&sa=X&ei=uH2gVOjuG4eYNrGBhAg&ved=0CB8Q6AEwATgK#v=onepage&q=Presentation%20Manager%20Metafile&f=false)
+- [Presentation Manager Programming Reference, Appendix G](https://netghost.narod.ru/gff/vendspec/presmeta/pm.txt): the layout
 
 ## Samples
 
@@ -67,11 +58,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [WMF](../w/windows-metafile.md): the Windows format for the same purpose
 
 ## Technical specification
 
-Not written yet.
+A sequence of records, high byte first. Each has a two-byte length, a three-byte type that starts with `D3`, a flag byte and a sequence number. They hold document details, colour tables and the drawing commands.
 
 What the ArchiveTeam wiki says:
 
@@ -88,3 +79,5 @@ None recorded yet.
 
 - Date: <https://en.wikipedia.org/wiki/Presentation_Manager>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Presentation_Manager_Metafile), CC0
+- <https://netghost.narod.ru/gff/vendspec/presmeta/pm.txt>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (OS/2 Metafile)

@@ -1,14 +1,14 @@
 ---
 id: becker-hickl-sdt-flim
 name: "Becker & Hickl SDT FLIM"
-also_known_as: []
+also_known_as: ["SDT", "SPCImage"]
 kinds: ["scientific or geospatial"]
 extensions: ["sdt"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Becker & Hickl"]
 first_released: "~2000"
-date_basis: "unsourced estimate"
+date_basis: "estimate, with a sourced limit of <=2006"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "samples", "original software"]
 ---
 
 # Becker & Hickl SDT FLIM
 
-No description yet.
+Measurements from microscopes with detectors by Becker & Hickl. For each pixel the file holds how the light fades over a very short time after a laser pulse (fluorescence lifetime imaging, FLIM).
 
 ## How to recognise it
 
-Not recorded yet.
+Not found. The extension is `.sdt`.
 
 ## Versions and variants
 
@@ -42,7 +42,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://bio-formats.readthedocs.io/en/stable/supported-formats.html>
+- [Bio-Formats: Becker & Hickl SPCImage](https://bio-formats.readthedocs.io/en/stable/formats/becker-hickl-spcimage.html)
+- [Bio-Formats: `SDTReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/SDTReader.java)
 
 ## Samples
 
@@ -62,9 +63,9 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- The Bio-Formats page mentions two specifications by the maker, from June 2006 and April 2008, which may not be passed on.
 
 ## Sources
 
-- Date: no source
-- `sources/p3/bf/SDTReader.java` (survey file; public link needed) (github.com/ome/bioformats)
+- Date: [Bio-Formats](https://bio-formats.readthedocs.io/en/stable/formats/becker-hickl-spcimage.html) (it lists a specification from June 2006)
+- [Bio-Formats: Becker & Hickl SPCImage](https://bio-formats.readthedocs.io/en/stable/formats/becker-hickl-spcimage.html)

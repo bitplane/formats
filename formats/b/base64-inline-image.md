@@ -1,7 +1,7 @@
 ---
 id: base64-inline-image
 name: "Base64 inline image (data: URI)"
-also_known_as: []
+also_known_as: ["data URI", "data URL"]
 kinds: ["raster"]
 extensions: ["txt"]
 mime_types: []
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["base64EncodedImage"]
 opened_by: "library"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["samples"]
 ---
 
 # Base64 inline image (data: URI)
 
-No description yet.
+An ordinary picture file written as text inside a web address, so that a page or a style sheet can contain it. It is a way to carry pictures and not a picture format of its own.
 
 ## How to recognise it
 
-Not recorded yet.
+The text starts with `data:image/`, a type such as `png`, and `;base64,`.
 
 ## Versions and variants
 
-None recorded yet.
+There are no versions.
 
 ## What opens it
 
@@ -43,7 +43,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/Data_URI_scheme>
+- [RFC 2397](https://www.rfc-editor.org/rfc/rfc2397), August 1998
+- [Wikipedia: Data URI scheme](https://en.wikipedia.org/wiki/Data_URI_scheme)
 
 ## Samples
 
@@ -55,11 +56,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [PNG](../p/png.md), [JPEG](../j/jpeg.md), [GIF](../g/gif.md): what is usually inside
 
 ## Technical specification
 
-Not written yet.
+The parts are `data:`, a MIME type, `;base64`, a comma and the data. Base64 writes 3 bytes as 4 letters or digits, so the text is about 33% longer than the file.
 
 ## Open questions and notes
 
