@@ -1,12 +1,12 @@
 ---
 id: kqp
 name: "KQP"
-also_known_as: []
+also_known_as: ["Konica Quality Photo", "Konica Quality Picture"]
 kinds: ["raster"]
 extensions: ["kqp"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Konica", "Pegasus Imaging"]
 first_released: "~1998"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,42 +16,32 @@ registry_ids:
   loc: []
   dexvert: ["konicaQualityPhoto"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions"]
 ---
 
 # KQP
 
-.KQP is a raster graphics format associated with Konica Picture Show, and related software (PC PictureShow). Konica Picture Show seems to have been a 1990s-era photo development service that provided digital images on floppy disk.
-
-The .KQP file extension was probably derived from Konica Quality Photo, a division of Konica. It is also said to stand for Konica Quality Picture
-
-KQP is a form of [Pegasus PIC](../p/pegasus-pic.md). See [Pegasus PIC](../p/pegasus-pic.md) for more information relevant to KQP.
+KQP is the picture file of Konica's PC PictureShow, a 1990s service that gave customers their developed photos on floppy disk. It is a form of [Pegasus PIC](../p/pegasus-pic.md): a JPEG picture in a BMP-like wrapper.
 
 ## How to recognise it
 
-Refer to [Pegasus PIC](../p/pegasus-pic.md). It's not known if it's possible to distinguish between KQP and PIC.
+Begins with `BM`, has `44 00 00 00` at offset 14 and `JPEG` at offset 30, the same as Pegasus PIC. No sure way to tell the two apart is known.
 
-Names other tools give it: `Konica Quality Photo`, `Pegasus PIC bitmap`, `Konica Camera File :kqp:`, `deark: picjpeg (Pegasus JPEG or KQP)`.
+Names other tools give it: `Konica Quality Photo`, `Pegasus PIC bitmap`, `Konica Camera File :kqp:`.
 
 ## Versions and variants
 
-None recorded yet.
+No versions were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | separate converter: marked experimental; rewrites the Pegasus wrapper as ordinary JPEG |
+| [deark](https://entropymine.com/deark/) | rewrites it as an ordinary JPEG file |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
@@ -74,11 +64,12 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Pegasus PIC](../p/pegasus-pic.md): the same format, or nearly
+- [JPEG](../j/jpeg.md): the picture inside
 
 ## Technical specification
 
-Not written yet.
+See [Pegasus PIC](../p/pegasus-pic.md). The JPEG data inside lacks its quantisation tables, and sometimes its Huffman tables, so it can't simply be cut out. A reader has to rebuild them from two quality numbers.
 
 ## Open questions and notes
 
@@ -90,3 +81,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/KQP), CC0
 - [deark: `modules/bmp.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/bmp.c)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 245
+- [TrID definitions](https://mark0.net/soft-trid-deflist.html)

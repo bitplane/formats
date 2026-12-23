@@ -1,12 +1,12 @@
 ---
 id: kontron
 name: "KONTRON"
-also_known_as: []
+also_known_as: ["IMG"]
 kinds: ["scientific or geospatial"]
 extensions: ["img"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Kontron"]
 first_released: "?1990"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,48 +16,38 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # KONTRON
 
-KONTRON refers to a raster image format apparently associated the Kontron image analysis software, which is used with scanning electron microscopy. It may also be associated with other things, such as KONTRON PEP, and the IMCO/S system. Kontron is a German company associated with embedded systems.
-
-The format is related to [Zeiss BIVAS](../z/zeiss-bivas.md) (DTA) format. The distinction between these two formats is not clear.
+A 256-colour picture format linked to image analysis systems by the German company Kontron, used with electron microscopes. It is close to the [Zeiss BIVAS](../z/zeiss-bivas.md) format, and where one ends and the other starts is not clear.
 
 ## How to recognise it
 
-Not recorded yet.
+Files begin with `01 00 47 12 6D B0`. The extension `.img` is shared with many other formats.
 
 ## Versions and variants
 
-None recorded yet.
+No versions were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GrafX2 (C, open source) | decodes the picture: format named "img"; its table lists both a loader and a saver, and the same 6-byte signature is written by its emergency backup; the wiki says it reads KONTRON |
-| XnView | named in its format list, depth unknown |
+| GrafX2 | reads and writes, as "img". Its source says it took the format from the program PV |
+| XnView | named in its format list; may want the extension `.dta` |
+| PV (DOS, W. Wiedmann) | named by the ArchiveTeam wiki |
+| Konvertor | named by the ArchiveTeam wiki; not checked |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) (may require .dta file extension)
-- [GrafX2](http://pulkomandy.tk/projects/GrafX2) (format named "img")
-- [PV](http://w-wiedmann.homepage.t-online.de/homepage.htm) (MS-DOS binary)
-
 ## Documentation
 
-### More links
+No description by the maker was found. The layout comes from [GrafX2's source](https://gitlab.com/GrafX2/grafX2/-/raw/master/src/fileformats.c).
 
-- [KONTRON company site](http://www.kontron.com/)
-- [PV documentation](http://w-wiedmann.homepage.t-online.de/pveinfo.htm) has some information
+- The PV documentation (`w-wiedmann.homepage.t-online.de/pveinfo.htm`) and the em2em manual, both named by the ArchiveTeam wiki, are gone from their addresses.
 
 ## Samples
 
@@ -69,22 +59,24 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Zeiss BIVAS](../z/zeiss-bivas.md)
 
 ## Technical specification
 
-Not written yet.
+From GrafX2; numbers are little-endian:
 
-What the ArchiveTeam wiki says:
-
-### Supported-formats lists mentioning KONTRON
-
-- [em2em](https://www.imagescience.de/manuals/em2em.pdf)
-- [Reischke](http://www.reischke.de/dtr/formats.htm)
+| Offset | Size | Field |
+|---|---|---|
+| 0 | 6 | `01 00 47 12 6D B0` |
+| 6 | 2 | width |
+| 8 | 2 | height |
+| 10 | 118 | not used by GrafX2 |
+| 128 | 768 | 256 colours, 3 bytes each |
+| 896 | | pixels, 1 byte each, uncompressed |
 
 ## Open questions and notes
 
-None recorded yet.
+- That GrafX2's "img" is the Kontron format is the ArchiveTeam wiki's statement. GrafX2 itself doesn't name Kontron.
 
 ## Sources
 
@@ -92,3 +84,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/KONTRON), CC0
 - <https://gitlab.com/GrafX2/grafX2/-/raw/master/src/loadsave.c>
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 233
+- [GrafX2: `fileformats.c`](https://gitlab.com/GrafX2/grafX2/-/raw/master/src/fileformats.c)

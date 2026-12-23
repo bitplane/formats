@@ -6,7 +6,7 @@ kinds: ["camera raw"]
 extensions: ["raw", "rw2", "rwl"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Panasonic, Leica"]
 first_released: "~2004"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,15 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["panasonicRaw"]
 opened_by: "library"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # Panasonic RAW/RW2
 
-Panasonic RAW/RW2, also known as Leica RAW or RWL, is a [raw image format](https://fileformats.archiveteam.org/wiki/Cameras_and_Digital_Image_Sensors) used by some Panasonic and Leica digital cameras. It can also be known by a camera-specific name such as Lumix RAW or Panasonic LX3 RAW.
-
-Different cameras produce different versions of it, and at some point the .raw file extension was changed  to .rw2. The term Panasonic RAW might refer to just the .raw files, but more likely includes both .raw and .rw2.
+The raw files of Panasonic Lumix cameras and of some Leica cameras. Older ones end in `.raw`, newer ones in `.rw2`; Leica's end in `.rwl`.
 
 ## How to recognise it
 
@@ -34,21 +32,23 @@ Names other tools give it: `Panasonic RAW image`, `Panasonic Raw`, `Leica RAW im
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Variant | Date | What changed | Source |
+|---|---|---|---|
+| `.raw` | not found | no preview in the oldest files | [libopenraw](https://libopenraw.pages.freedesktop.org/formats/rw2/) |
+| `.rw2` | 2008 | full JPEG preview with Exif; Panasonic's Windows codec of 30 October 2008 lists the DMC-LX3, FX150, FZ28 and G1 | [Panasonic support](https://av.jpn.support.panasonic.com/support/global/cs/dsc/download/raw/index.html) |
+| `.rwl` | not found | not seen to differ from `.rw2`; from Leica cameras | libopenraw |
+| Format 8 | not found | newer coding of the sensor data, for the DC-GH6, DC-S5M2 and later | [LibRaw: `src/metadata/tiff.cpp`](https://github.com/LibRaw/LibRaw/blob/2dba47617082c23ac149d4840457c468f0f5e632/src/metadata/tiff.cpp#L212) |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| Panasonic Raw | not given | [fmt/662](https://pronom.nationalarchives.gov.uk/fmt/662) |
+PRONOM: [fmt/662](https://pronom.nationalarchives.gov.uk/fmt/662), Panasonic Raw.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | ImageMagick | reads, with conditions |
-| LibRaw | decodes the picture |
+| LibRaw | reads; has separate decoders for the older coding and for formats 6, 7 and 8; no writing |
 | abydosconvert | decodes the picture |
 | darktable_cli | separate converter |
-| ImageMagick (via dexvert) | separate converter |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -65,6 +65,7 @@ Not all of these have been checked against the table above.
 
 - [ExifTool: PanasonicRaw Tags](https://sno.phy.queensu.ca/~phil/exiftool/TagNames/PanasonicRaw.html)
 - [libopenraw: Panasonic RAW and RW2](https://libopenraw.pages.freedesktop.org/formats/rw2/)
+- [Dissecting Panasonic RW2 files](http://thinkfat.blogspot.com/2009/02/dissecting-panasonic-rw2-files.html), on the lens correction data in the file
 
 ## Samples
 
@@ -82,11 +83,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [TIFF](../t/tiff.md): same structure with a different signature
 
 ## Technical specification
 
-Not written yet.
+Little-endian and built like TIFF, but the number after `II` is 0x55 in place of 42 and many tags are Panasonic's own. The main directory holds the sensor data and points to an Exif directory. The sensor data is compressed; libopenraw gives the colour filter layout as BGGR.
 
 What the ArchiveTeam wiki says:
 
@@ -99,6 +100,7 @@ The Leica version of it contains a [MakerNote](https://fileformats.archiveteam.o
 ## Open questions and notes
 
 - raw-pillow-opener no longer counts: Pillow's own page says it needs a rawpy version that cannot be installed on supported Python versions
+- The Panasonic DMC-LC1, announced in 2004, is in LibRaw's camera list, but no source was found for which model wrote the first raw file.
 
 ## Sources
 
@@ -108,3 +110,5 @@ The Leica version of it contains a [MakerNote](https://fileformats.archiveteam.o
 - [dexvert: `src/format/image/panasonicRaw.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/panasonicRaw.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 331
 - <https://pillow.readthedocs.io/en/latest/handbook/third-party-plugins.html>
+- <https://libopenraw.pages.freedesktop.org/formats/rw2/>
+- [LibRaw: `src/decoders/pana8.cpp`](https://github.com/LibRaw/LibRaw/blob/2dba47617082c23ac149d4840457c468f0f5e632/src/decoders/pana8.cpp)

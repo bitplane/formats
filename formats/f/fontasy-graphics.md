@@ -60,11 +60,11 @@ Not all of these have been checked against the table above.
 
 - [Fontasy v2.07](https://archive.org/details/prosoft_fontasy_207_for_dos) (1986)
 - [Iconvert](https://fileformats.archiveteam.org/wiki/Iconvert)
-- [vibe2png:fontasyPreview](https://github.com/Sembiance/dexvert/tree/main/bin/vibe2png/fontasyPreview) (.PV format)
+- [vibe2png:fontasyPreview](https://github.com/Sembiance/dexvert/tree/master/bin/vibe2png/fontasyPreview) (.PV format)
 
 ## Documentation
 
-- [vibe2png:fontasyPreview.txt](https://github.com/Sembiance/dexvert/blob/main/bin/vibe2png/fontasyPreview/fontasyPreview.txt) (.PV format)
+- [vibe2png:fontasyPreview.txt](https://github.com/Sembiance/dexvert/blob/master/bin/vibe2png/fontasyPreview/fontasyPreview.txt) (.PV format)
 
 ## Samples
 

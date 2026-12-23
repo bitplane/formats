@@ -1,9 +1,9 @@
 ---
 id: krita
 name: "Krita"
-also_known_as: []
+also_known_as: ["Krita document"]
 kinds: ["raster"]
-extensions: ["kra"]
+extensions: ["kra", "krz"]
 mime_types: ["application/x-krita"]
 platforms: []
 developers: ["Krita Foundation"]
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
+status: researched
 needs: ["versions", "specification"]
 ---
 
 # Krita
 
-Krita is an open source graphics editor. It has a native layered raster graphics format called .kra or Krita document. The format uses a [ZIP](https://fileformats.archiveteam.org/wiki/ZIP) container, and appears to be similar to [OpenRaster](../o/openraster.md).
+The layered picture file of Krita, a free painting program from the KDE community. It is a [ZIP](https://fileformats.archiveteam.org/wiki/ZIP) archive, much like [OpenRaster](../o/openraster.md).
 
 ## How to recognise it
 
@@ -30,21 +30,26 @@ Similar to OpenRaster, one of the files in the ZIP container is named "`mimetype
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| `.kra` | 2004 or 2005 | The normal file, with a finished picture inside for other programs | [Krita manual](https://docs.krita.org/en/general_concepts/file_formats/file_kra.html), [Krita history](https://krita.org/en/about/history/) |
+| `.krz` | not given | The same without the finished picture, and always compressed | [Krita manual](https://docs.krita.org/en/general_concepts/file_formats/file_kra.html) |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| Krita Document Format | not given | [fmt/999](https://pronom.nationalarchives.gov.uk/fmt/999) |
+PRONOM lists it as [fmt/999](https://pronom.nationalarchives.gov.uk/fmt/999).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Krita / KImageFormats | decodes the picture |
+| Krita | reads and writes everything, layers included |
+| [KImageFormats](https://github.com/KDE/kimageformats) (KDE) | reads only the finished picture inside |
+| Scribus | uses the finished picture, according to Krita's manual |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
+
+- [Krita manual: `.kra`](https://docs.krita.org/en/general_concepts/file_formats/file_kra.html)
 
 ### More links
 
@@ -59,22 +64,30 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Krita](https://krita.org/), free. It writes the format.
 
 ## Related formats
 
-None recorded yet.
+- [OpenRaster](../o/openraster.md): a similar format shared between programs
 
 ## Technical specification
 
-Not written yet.
+A ZIP archive. The parts described in public:
+
+- `mimetype`: the text `application/x-krita`
+- `mergedimage.png`: the whole picture, always RGBA or grey
+
+How the layers are stored was not found in any document. Krita's own source is the reference.
 
 ## Open questions and notes
 
-None recorded yet.
+- Krita's history page says the first public release came with KOffice 1.4 in 2004. Wikipedia gives 21 June 2005.
 
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/Krita>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Krita), CC0
-- `sources/p2/kimageformats.md` (survey file; public link needed)
+- [Krita history](https://krita.org/en/about/history/)
+- [Krita manual](https://docs.krita.org/en/general_concepts/file_formats/file_kra.html)
+- [KImageFormats README](https://github.com/KDE/kimageformats/blob/master/README.md)
+- <https://en.wikipedia.org/wiki/Krita>

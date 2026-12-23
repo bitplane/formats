@@ -46,7 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/main/SUPPORTED.md>
+- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
 - Notes: iflFIT manual page: Silicon Graphics' own format for its ImageVision library, "primarily intended as a programming example"
 
 ## Samples

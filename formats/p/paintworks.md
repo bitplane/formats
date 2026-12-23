@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["cl0", "sc0", "cl1", "sc1", "cl2", "sc2", "pg0", "pg1", "pg2"]
 mime_types: []
 platforms: ["Atari ST/STE"]
-developers: []
+developers: ["Audio Light, Activision"]
 first_released: "1986"
 date_basis: "sourced"
 registry_ids:
@@ -16,19 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["paintworks"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Paintworks
 
-Paintworks is a graphics program for the Atari ST published by Activision in 1986.
-
-`CL0/SC0` files are 320x200 with 16 colors
-
-`CL1/SC1` files are 640x200 with 4 colors
-
-`CL2/SC2` files are 640x400 in mono
+The picture files of Paintworks, a paint program for the Atari ST written by Audio Light and published by Activision in 1986. Early versions were called N-Vision.
 
 ## How to recognise it
 
@@ -110,14 +104,19 @@ Names other tools give it: `Paintworks`.
 
 ## Versions and variants
 
-None recorded yet.
+| Variant | What it holds | Source |
+|---|---|---|
+| `.sc0` `.sc1` `.sc2` | one screen in low, medium or high resolution | [Atari Forum Wiki](https://temlib.org/AtariForumWiki/index.php/Paintworks_file_format) |
+| `.cl0` `.cl1` `.cl2` | clip art, stored at the same three sizes | same |
+| `.pg0` `.pg1` `.pg2` | double-height page: 320x400, 640x400, 640x800 | same |
+| pattern | type 4 in the header; not documented | same |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | abydosconvert | decodes the picture |
-| RECOIL | decodes the picture: header ANvisionA; plain or packed, three screen modes, double-height pages |
+| RECOIL | reads screens, clip art and pages, plain or packed; not patterns; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -126,15 +125,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
-### More links
-
-- <http://www.atarimania.com/utility-atari-st-paintworks_28363.html>
-- [Atari Forum Wiki page](https://temlib.org/AtariForumWiki/index.php/Paintworks_file_format)
-  - [Paintworks_file_format (google cache)](http://webcache.googleusercontent.com/search?q=cache%3Ahttp%3A%2F%2Fwww.atari-wiki.com%2Findex.php%2FPaintworks_file_format&oq=cache%3Ahttp%3A%2F%2Fwww.atari-wiki.com%2Findex.php%2FPaintworks_file_format&aqs=chrome..69i57j69i58.975j0j4&sourceid=chrome&ie=UTF-8)
+- [Atari Forum Wiki: Paintworks file format](https://temlib.org/AtariForumWiki/index.php/Paintworks_file_format)
+- [Atarimania: Paintworks](http://www.atarimania.com/utility-atari-st-paintworks_28363.html)
 
 ## Samples
 
@@ -150,7 +145,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+A 128-byte big-endian header holds the resolution, 16 palette words, a file name, the text `ANvisionA` at offset 54 and a flags byte at offset 63. Plain images are ST screen dumps. Compressed ones are run-length coded with each bitplane stored whole, one after another, so they need reordering afterwards. The header and decoder are quoted above.
 
 ## Open questions and notes
 
@@ -158,7 +153,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/Paintworks>
+- Date: <http://www.atarimania.com/utility-atari-st-paintworks_28363.html>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Paintworks), CC0
 - [dexvert: `src/format/image/paintworks.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/paintworks.js)
 - [recoil: `recoil.fu` line 13193](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L13193)

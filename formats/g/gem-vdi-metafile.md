@@ -54,7 +54,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 Not all of these have been checked against the table above.
 
-- [vibe2svg:gemMetafile](https://github.com/Sembiance/dexvert/tree/main/bin/vibe2svg/gemMetafile)
+- [vibe2svg:gemMetafile](https://github.com/Sembiance/dexvert/tree/master/bin/vibe2svg/gemMetafile)
 
 ## Documentation
 

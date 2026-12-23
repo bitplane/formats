@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["palm"]
 mime_types: []
 platforms: ["Palm OS"]
-developers: []
+developers: ["Palm"]
 first_released: "~1996"
 date_basis: "estimate, with a sourced limit of >=1996"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["palmBitmap"]
 opened_by: "library"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: ["date"]
 ---
 
 # Palm bitmap
@@ -32,31 +32,29 @@ Names other tools give it: `deark: palmbitmap`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Palm OS | What changed | Source |
+|---|---|---|---|
+| 0 | 1 | header without a version number | [Trantor: Palm native image format](http://www.trantor.de/kawt/doc/palmimages.html) |
+| 1 | 3 | pixel size field, colour table | same |
+| 2 | 3.5 | transparency and run-length coding | same |
+| 3 | not found | longer header, screen density, 32-bit offset to the next image | ArchiveTeam wiki, from the Palm OS Reference |
+
+Palm OS 3.0 came out on 9 March 1998 ([Wikipedia](https://en.wikipedia.org/wiki/Palm_OS)).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow | writes |
-| ImageMagick | reads and writes |
-| deark | decodes the picture |
+| Pillow | writes only; can't read |
+| ImageMagick | reads versions 0 to 2, with no, scanline or run-length compression; writes the same versions |
+| deark | reads |
 | netpbm palmtopnm | decodes the picture |
-| ImageMagick (via dexvert) | separate converter |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): pnmtopalm, palmtopnm
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick) (format named "PALM")
-- [deark](https://entropymine.com/deark/)
-
 ## Documentation
 
-- [Palm OS Reference](https://stuff.mit.edu/afs/sipb/user/yonah/docs/Palm%20OS%20Reference.pdf) - See "BitmapType" and "BitmapTypeV..." sections starting on p. 518
+- [Palm OS Reference](https://web.archive.org/web/20191224145412/https://stuff.mit.edu/afs/sipb/user/yonah/docs/Palm%20OS%20Reference.pdf) (archived copy) - See "BitmapType" and "BitmapTypeV..." sections starting on p. 518
 - [Palm Native Image Format](http://www.trantor.de/kawt/doc/palmimages.html)
 
 ## Samples
@@ -70,7 +68,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Palm Database ImageViewer](../p/palm-database-imageviewer.md): a different Palm picture format, not a wrapper for this one
 
 ## Technical specification
 
@@ -126,3 +124,6 @@ None recorded yet.
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 540
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - [dexvert: `src/format/image/palmBitmap.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/palmBitmap.js)
+- [ImageMagick: `coders/palm.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/palm.c#L338)
+- [Pillow: `src/PIL/PalmImagePlugin.py`](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/PalmImagePlugin.py)
+- <http://www.trantor.de/kawt/doc/palmimages.html>

@@ -48,11 +48,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 Not all of these have been checked against the table above.
 
-- [vibe2svg:artWorks](https://github.com/Sembiance/dexvert/tree/main/bin/vibe2svg/artWorks)
+- [vibe2svg:artWorks](https://github.com/Sembiance/dexvert/tree/master/bin/vibe2svg/artWorks)
 
 ## Documentation
 
-- [vibe2svg:artWorks/artWorks.txt](https://github.com/Sembiance/dexvert/blob/main/bin/vibe2svg/artWorks/artWorks.txt)
+- [vibe2svg:artWorks/artWorks.txt](https://github.com/Sembiance/dexvert/blob/master/bin/vibe2svg/artWorks/artWorks.txt)
 
 ### More links
 

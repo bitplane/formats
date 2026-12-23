@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["palmDatabase"]
 opened_by: "library"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["versions"]
 ---
 
 # Palm Database ImageViewer
@@ -36,7 +36,7 @@ Names other tools give it: `Palm FireViewer bitmap`, `FireViewer/ImageViewer Pal
 
 ## Versions and variants
 
-None recorded yet.
+The header has a field that may be a version number. The ArchiveTeam wiki notes signs of other, quite different versions, but nobody has described them.
 
 ## What opens it
 
@@ -46,7 +46,6 @@ None recorded yet.
 | ImageMagick | reads and writes |
 | deark | decodes the picture |
 | netpbm pdbimgtopam | decodes the picture |
-| ImageMagick (via dexvert) | separate converter |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -55,10 +54,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 Not all of these have been checked against the table above.
 
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick) (format named "PDB")
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm) (v10.52+): pdbimgtopam, pamtopdbimg
 - [imgvtopgm/imgvtopnm](https://sourceforge.net/projects/imgvtopgm/)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 - [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer)
 
 ## Documentation
@@ -75,11 +71,11 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- Image Viewer III, also called FireViewer (Palm OS). No copy was looked for.
 
 ## Related formats
 
-None recorded yet.
+- [Palm bitmap](../p/palm-bitmap.md): the system's own bitmap; not used inside this format
 
 ## Technical specification
 
@@ -138,7 +134,7 @@ The comment data apparently consists entirely of the comment text, presumably us
 
 ## Open questions and notes
 
-None recorded yet.
+- There is no written specification. What is known comes from the source of imgvtopgm, from which the Netpbm code was made (ArchiveTeam wiki).
 
 ## Sources
 

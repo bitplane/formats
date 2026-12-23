@@ -1,12 +1,12 @@
 ---
 id: kriscard-com
 name: "KrisCard COM"
-also_known_as: []
+also_known_as: ["KrisCards"]
 kinds: ["raster"]
 extensions: ["com"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["Duckbill Group"]
 first_released: "~1990"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,35 +16,34 @@ registry_ids:
   loc: []
   dexvert: ["krisCard"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "samples", "reverse engineering"]
 ---
 
 # KrisCard COM
 
-No description yet.
+A greeting card that is also a DOS program: running the `.com` file shows the card. Cards were made with KrisCards, by Duckbill Group LLC.
 
 ## How to recognise it
+
+By the program code at the start of the file. TrID has patterns for cards made with KrisCards Jr 1.2 and KrisCards 2.0. It also knows a card or template file, `.krs`, which begins `4B 43 80 02 5E 01 00 00 FF FF`.
 
 Names other tools give it: `16bit COM self displaying KrisCard`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| KrisCards Jr 1.2 | not found | Starts `B8 00 1A CD 10` | [TrID](https://mark0.net/soft-trid-deflist.html) |
+| KrisCards 2.0 | not found | Different code: `B8`, then `01 BB` at offset 2 | [TrID](https://mark0.net/soft-trid-deflist.html) |
 
 ## What opens it
 
-No open reader for the full picture was found.
-
-| Program | What it does |
-|---|---|
-| dosEXEScreenshot (run by dexvert, dos) | another old program |
-
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+No reader for the picture was found. dexvert runs the card in a DOS emulator and takes a screenshot.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/main/SUPPORTED.md>
+None found.
 
 ## Samples
 
@@ -52,9 +51,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-- each file displays itself; DOS; viewer inside the file; the format owner's own
-- Where: no copy found by title on archive.org
-- Best starting point available: only a viewer or converter
+KrisCards itself was not found; archive.org has nothing under that name. Each card shows itself when run in DOS.
 
 ## Related formats
 
@@ -62,15 +59,14 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Not known. The picture data is inside the program file.
 
 ## Open questions and notes
 
-- a self-displaying DOS program
-- the picture data sits inside the program file
+- Looked in TrID, dexvert and the archive.org search.
 
 ## Sources
 
 - Date: no source
 - [dexvert: `src/format/image/krisCard.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/krisCard.js)
-- data/p3/obtain/hits.json
+- [TrID definitions](https://mark0.net/soft-trid-deflist.html)

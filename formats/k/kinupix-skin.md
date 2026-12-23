@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["thb"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["David Cox"]
 first_released: "?2002"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,36 +16,40 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # KinuPix Skin
 
-No description yet.
+A picture used as a "skin" by KinuPix, a slide show and presentation program for Windows by David Cox. XnView and PNGCrushCS treat it as an ordinary [BMP](../b/bmp.md) with another extension.
 
 ## How to recognise it
 
-Not recorded yet.
+By the `.thb` extension; the contents start like a BMP (`BM`).
+
+TrID also knows a "KinuPix Skin" file with the extension `.kws`, which starts with `KWE1`. That is a different file.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| `.thb` | not known | A BMP picture | [PNGCrushCS](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Bmp), [NConvert](https://www.xnview.com/en/nconvert/) |
+| `.kws` | not known | Starts with `KWE1`; contents not known | [TrID](https://mark0.net/soft-trid-deflist.html) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: layout from: XnView's converter; a Windows bitmap under another extension, as XnView reads it; own claims: written files checked with ImageMagick, XnView, IrfanView, ffmpeg |
+| PNGCrushCS (C#, LGPL-3.0, 2025-26) | reads it as a BMP |
 | XnView | named in its format list, depth unknown |
-
-PNGCrushCS says its layout came from: XnView's converter.
+| Other BMP readers | should open it if the extension is changed; not tested |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found.
 
 ## Samples
 
@@ -57,18 +61,19 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [BMP](../b/bmp.md): the same file
 
 ## Technical specification
 
-Not written yet.
+See [BMP](../b/bmp.md). That it is a plain BMP rests on PNGCrushCS, which took it from XnView's behaviour.
 
 ## Open questions and notes
 
-None recorded yet.
+- The program's site was kinupix.com, according to TrID. It was not looked up.
 
 ## Sources
 
 - Date: no source
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Bmp`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Bmp)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 235
+- [TrID definitions](https://mark0.net/soft-trid-deflist.html)

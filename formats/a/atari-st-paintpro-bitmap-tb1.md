@@ -38,7 +38,7 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/main/SUPPORTED.md>
+- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
 
 ## Samples
 

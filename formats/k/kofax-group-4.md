@@ -6,7 +6,7 @@ kinds: ["fax or scanned page"]
 extensions: ["kfx"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Kofax"]
 first_released: "~1990"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,15 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["kofaxGroup4"]
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # Kofax Group 4
 
-Kofax Group 4 is an image format for storing fax images.
+A file for scanned or faxed pages from Kofax. The name says that the page is packed with Group 4 fax compression.
 
 ## How to recognise it
+
+Files begin with `.KFh` (bytes `2E 4B 46 68`).
 
 Names other tools give it: `Kofax Group 4 bitmap`, `Kofax Group 4 :kfx:`.
 
@@ -34,22 +36,18 @@ None recorded yet.
 
 ## What opens it
 
+No open reader was found.
+
 | Program | What it does |
 |---|---|
 | XnView | named in its format list, depth unknown |
-| hiJaakExpress (run by dexvert, win7) | another old program |
+| HiJaak Express (Windows) | converts it, according to dexvert |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
@@ -61,7 +59,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [KFX, Atari graphics format](../k/kfx-atari-graphics-format.md): same extension, unrelated
 
 ## Technical specification
 
@@ -69,8 +67,8 @@ Not written yet.
 
 ## Open questions and notes
 
-- PNGCrushCS's KofaxKfx entry says it reads a headerless bitmap that RECOIL draws, not a Group 4 fax
-- a different format with the same extension, so not credited
+- PNGCrushCS has a reader called KofaxKfx, but it says it reads a bitmap without a header that RECOIL draws. That is the Atari format, not this one.
+- Beyond the signature, no description was found in TrID, the ArchiveTeam wiki, deark, dexvert or PNGCrushCS.
 
 ## Sources
 
@@ -79,3 +77,4 @@ Not written yet.
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 244
 - [dexvert: `src/format/image/kofaxGroup4.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/kofaxGroup4.js)
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/KofaxKfx`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/KofaxKfx)
+- [TrID definitions](https://mark0.net/soft-trid-deflist.html)

@@ -63,6 +63,7 @@
 | 1983 | [Flow Charting](formats/f/flow-charting.md) | cht fcd gfc pdq fc5 fcx | vector | nothing found |
 | 1983 | [Fun with Art](formats/f/fun-with-art.md) | fwa | animation | open tool |
 | 1983 | [Koala MicroIllustrator](formats/k/koala-microillustrator.md) | pic | raster | open tool |
+| 1983 | [KoalaPainter](formats/k/koalapainter.md) | koa gg gig kla | raster | open tool |
 | ~1983 | [Lotus 1-2-3 Chart](formats/l/lotus-1-2-3-chart.md) | pic | vector | open tool |
 | 1983 | [MSX BASIC graphics](formats/m/msx-basic-graphics.md) | grp sc2 sc5 sc6 sc7 sc8 scc | raster | open tool |
 | ~1983 | [NAPLPS](formats/n/naplps.md) | nap pdi | vector | AI-written decoder only |
@@ -90,7 +91,6 @@
 | 1984 | [HP ThinkJet raster](formats/h/hp-thinkjet-raster.md) |  | raster | open tool |
 | ?1984 | [HR (TRS-80)](formats/h/hr-trs-80.md) | hr | raster | open tool |
 | ~1984 | [IBM Printer Page Segment (PSEG)](formats/i/ibm-printer-page-segment.md) | pse | raster | PNGCrushCS only |
-| 1984 | [KoalaPainter](formats/k/koalapainter.md) | koa gg gig kla | raster | open tool |
 | ~1984 | [Lisp Machine Bitmap](formats/l/lisp-machine-bitmap.md) | lispm | raster | library |
 | ~1984 | [Lucasfilm picture](formats/l/lucasfilm-picture.md) | lff | raster | open tool |
 | 1984 | [MacDraw](formats/m/macdraw.md) | pict drw | vector | open tool |
@@ -637,6 +637,7 @@
 | 1991 | [Image Gallery (Alchemy Mindworks)](formats/i/image-gallery.md) | gal | raster | open tool |
 | 1991 | [JFIF](formats/j/jfif.md) | jpg jpeg jfif jfi | raster | library |
 | 1991 | [KiSS CEL](formats/k/kiss-cel.md) | cel kcf | game graphics, sprite or bitmap font | open tool |
+| 1991 | [Kodak DCR](formats/k/kodak-dcr.md) | dcr | camera raw | library |
 | 1991 | [LEONARD's Sketch](formats/l/leonard-s-sketch.md) | ogf | vector | nothing found |
 | ~1991 | [Mapletown Network](formats/m/mapletown-network.md) | ml1 mx1 nl3 | raster | open tool |
 | ~1991 | [NEOchrome Master](formats/n/neochrome-master.md) | neo rst | raster | open tool |
@@ -985,7 +986,7 @@
 | 1995 | [Interlace Graphics Editor](formats/i/interlace-graphics-editor.md) | ige | raster | open tool |
 | ~1995 | [JEOL TEM image](formats/j/jeol-tem-image.md) | dat img par | scientific or geospatial | open tool |
 | ?1995 | [KFX (Atari graphics format)](formats/k/kfx-atari-graphics-format.md) | kfx | raster | open tool |
-| ~1995 | [Kodak DC40/DC50/DC120 (KDC)](formats/k/kodak-dc40-dc50-dc120.md) | kdc | camera raw | library |
+| 1995 | [Kodak DC40/DC50/DC120 (KDC)](formats/k/kodak-dc40-dc50-dc120.md) | kdc | camera raw | library |
 | ?1995 | [KYG](formats/k/kyg.md) | kyg | raster | open tool |
 | ?1995 | [Larka Edytor Obiekt](formats/l/larka-edytor-obiekt.md) | leo | game graphics, sprite or bitmap font | open tool |
 | ?1995 | [Mamut](formats/m/mamut.md) | rys | raster | open tool |
@@ -1076,7 +1077,7 @@
 | ~1996 | [Imageiio/imaginfo (Ulead)](formats/i/imageiio-imaginfo.md) | pe3 pe4 | raster | PNGCrushCS only |
 | 1996 | [Interlace Hires Editor](formats/i/interlace-hires-editor.md) | ihe | raster | open tool |
 | 1996 | [InterPainter](formats/i/interpainter.md) | inp ins | raster | open tool |
-| ~1996 | [Kodak DC25 (K25)](formats/k/kodak-dc25.md) | k25 | camera raw | library |
+| 1996 | [Kodak DC25 (K25)](formats/k/kodak-dc25.md) | k25 | camera raw | library |
 | <=1996 | [Lightning Strike](formats/l/lightning-strike.md) | cod | raster | nothing found |
 | ~1996 | [Little Draw](formats/l/little-draw.md) | ldw | raster | nothing found |
 | ~1996 | [LogoArt drawing](formats/l/logoart-drawing.md) | art | vector | nothing found |
@@ -1326,7 +1327,6 @@
 | 2000 | [JP2](formats/j/jp2.md) | jp2 | raster | library |
 | 2000 | [JPEG 2000 codestream](formats/j/jpeg-2000-codestream.md) | j2k j2c jpc | raster | library |
 | ~2000 | [JPK AFM](formats/j/jpk-afm.md) | jpk jpk-qi-image jpk-force jpk-force-map jpk-qi-data | scientific or geospatial | open tool |
-| ~2000 | [Kodak DCR](formats/k/kodak-dcr.md) | dcr | camera raw | library |
 | ~2000 | [Leaf MOS](formats/l/leaf-mos.md) | mos | camera raw | library |
 | ~2000 | [Li-Cor L2D](formats/l/li-cor-l2d.md) | l2d | scientific or geospatial | open tool |
 | ~2000 | [LSS16](formats/l/lss16.md) | lss 16 | raster | open tool |
@@ -1478,8 +1478,8 @@
 | 2004? | [Foto-Mosaic-Edda Database](formats/f/foto-mosaic-edda-database.md) | dat idx fmedb | document, catalogue or container | nothing found |
 | ~2004 | [IIQ](formats/i/iiq.md) | iiq tif | camera raw | library |
 | ~2004 | [IThmb](formats/i/ithmb.md) | ithmb | raster | open tool |
-| 2004 | [KML ground overlay (KMZ)](formats/k/kml-ground-overlay.md) | kmz | scientific or geospatial | open tool |
-| 2004 | [Krita](formats/k/krita.md) | kra | raster | open tool |
+| 2004 | [KML ground overlay (KMZ)](formats/k/kml-ground-overlay.md) | kmz kml | scientific or geospatial | open tool |
+| 2004 | [Krita](formats/k/krita.md) | kra krz | raster | open tool |
 | ~2004 | [Leica LIF](formats/l/leica-lif.md) | lif | scientific or geospatial | open tool |
 | ~2004 | [Mamiya MEF](formats/m/mamiya-mef.md) | mef | camera raw | library |
 | 2004 | [NeatReceipts](formats/n/neatreceipts.md) | nrx nrf nrt | document, catalogue or container | nothing found |
@@ -1580,7 +1580,6 @@
 | ~2009 | [Abyss Engine AEI](formats/a/abyss-engine-aei.md) | aei | texture | open tool |
 | 2009 | [Atari Interlaced Studio](formats/a/atari-interlaced-studio.md) | ist | raster | open tool |
 | 2009 | [BEF](formats/b/bef.md) | bef | raster | nothing found |
-| ~2009 | [Kolor Raw](formats/k/kolor-raw.md) | kro | raster | open tool |
 | 2009 | [Multi-Picture Format](formats/m/multi-picture-format.md) | mpo jpg | raster | library |
 | ~2009 | [Rice / fpack FITS tile compression](formats/r/rice-fpack-fits-tile-compression.md) | fz | scientific or geospatial | open tool |
 | ~2009 | [SlideShow for VBXE](formats/s/slideshow-for-vbxe.md) | dap | raster | open tool |
@@ -1640,6 +1639,7 @@
 | ~2013 | [Animated WebP](formats/a/animated-webp.md) | webp | animation | library |
 | 2013? | [DM4](formats/d/dm4.md) | dm4 | scientific or geospatial | open tool |
 | 2013 | [KEA image](formats/k/kea-image.md) | kea | scientific or geospatial | open tool |
+| <=2013 | [Kolor Raw](formats/k/kolor-raw.md) | kro | raster | open tool |
 | ~2013 | [MagicaVoxel VOX](formats/m/magicavoxel-vox.md) | vox | game graphics, sprite or bitmap font | open tool |
 | ~2013 | [Nitrogen Fingers Text](formats/n/nitrogen-fingers-text.md) | nft | text or character art | open tool |
 | 2013 | [OpenEXR deep / multipart (v2)](formats/o/openexr-deep-multipart.md) | exr | raster | open tool |
@@ -1787,10 +1787,12 @@
 - DM2: see [Gatan Digital Micrograph 2](formats/g/gatan-digital-micrograph-2.md)
 - DRG: see [AllyCAD drawing](formats/a/allycad-drawing.md)
 - DatadiagramML: see [DataDiagrammingML](formats/d/datadiagrammingml.md)
+- Digital Camera Raw: see [Kodak DCR](formats/k/kodak-dcr.md)
 - Diskus YUV: see [Abekas YUV](formats/a/abekas-yuv.md)
 - Dune AAI: see [AAI](formats/a/aai.md)
 - EDMICS C4: see [JEDMICS C4](formats/j/jedmics-c4.md)
 - HD Photo: see [JPEG XR](formats/j/jpeg-xr.md)
+- IMG: see [KONTRON](formats/k/kontron.md)
 - ISO/IEC 11544: see [JBIG](formats/j/jbig.md)
 - ISO/IEC 14492: see [JBIG2](formats/j/jbig2.md)
 - ISO/IEC 14495: see [JPEG-LS](formats/j/jpeg-ls.md)
@@ -1803,21 +1805,34 @@
 - J2C: see [JPEG 2000 codestream](formats/j/jpeg-2000-codestream.md)
 - J2K: see [JPEG 2000 codestream](formats/j/jpeg-2000-codestream.md)
 - JBIG1: see [JBIG](formats/j/jbig.md)
+- JIF: see [JPEG](formats/j/jpeg.md)
 - JIF: see [Jeff's Image Format](formats/j/jeff-s-image-format.md)
+- JPEG 1: see [JPEG](formats/j/jpeg.md)
 - JPEG 2000 Part 2: see [JPX](formats/j/jpx.md)
 - JPEG 2000 compound image: see [JPM](formats/j/jpm.md)
 - JPEG Stereo: see [JPS](formats/j/jps.md)
 - JWIC: see [J Wavelet Image Codec](formats/j/j-wavelet-image-codec.md)
+- KDC: see [Kodak DC40/DC50/DC120 (KDC)](formats/k/kodak-dc40-dc50-dc120.md)
 - KEA: see [KEA image](formats/k/kea-image.md)
 - KLB: see [Keller Lab Block (KLB)](formats/k/keller-lab-block.md)
 - KPT: see [Kai's Power Tools](formats/k/kai-s-power-tools.md)
+- KRO: see [Kolor Raw](formats/k/kolor-raw.md)
+- Keyhole Markup Language: see [KML ground overlay (KMZ)](formats/k/kml-ground-overlay.md)
+- Koala Paint: see [KoalaPainter](formats/k/koalapainter.md)
+- Kompresor do grafiki z Animatora: see [Kompresor do Animatora](formats/k/kompresor-do-animatora.md)
+- Konica Quality Photo: see [KQP](formats/k/kqp.md)
+- Konica Quality Picture: see [KQP](formats/k/kqp.md)
+- KrisCards: see [KrisCard COM](formats/k/kriscard-com.md)
+- Krita document: see [Krita](formats/k/krita.md)
 - MD GEL: see [Amersham Biosciences Gel](formats/a/amersham-biosciences-gel.md)
 - MSX2 YPIC: see [PIC (Yanagisawa)](formats/p/pic-yanagisawa.md)
 - MXPaint: see [Ability Photopaint APX](formats/a/ability-photopaint-apx.md)
+- Micro Illustrator: see [Koala MicroIllustrator](formats/k/koala-microillustrator.md)
 - Micrografx FlowCharter: see [ABC FlowCharter chart](formats/a/abc-flowcharter-chart.md)
 - Microsoft Digital Image MIC (OLE FPX): see [Microsoft Image Composer](formats/m/microsoft-image-composer.md)
 - Molecular Dynamics GEL: see [Amersham Biosciences Gel](formats/a/amersham-biosciences-gel.md)
 - NEC PC-88 VA PIC: see [PIC (Yanagisawa)](formats/p/pic-yanagisawa.md)
+- NTF: see [Knight Online FTN](formats/k/knight-online-ftn.md)
 - OCP Art Studio: see [Advanced Art Studio](formats/a/advanced-art-studio.md)
 - Pro Evolution Soccer textures: see [AFS WE00](formats/a/afs-we00.md)
 - RISC OS Sprite: see [Acorn Sprite](formats/a/acorn-sprite.md)

@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["art"]
 mime_types: []
 platforms: ["Atari ST"]
-developers: []
+developers: ["Kevin Cowtan"]
 first_released: "?1988"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["paletteMaster"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # Palette Master
@@ -26,17 +26,17 @@ Palette Master is an obscure paint program for the Atari ST, developed by Kevin 
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. Readers look for a file of exactly 36,864 bytes. RECOIL also checks that the bytes at 0x8C80 are `FF FF`.
 
 ## Versions and variants
 
-None recorded yet.
+Only one form is known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: 36,864 bytes, new colours along the lines |
+| RECOIL | reads the one size, with its palette changes; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -59,7 +59,7 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- Palette Master, Atari ST, with its manual (MANUAL.DOC): [directory on cd.textfiles.com](http://cd.textfiles.com/atarilibrary/atari_cd12/CLASSICW/ST/GRAPHICS/PALETMST/)
 
 ## Related formats
 
@@ -81,7 +81,7 @@ The palette area stores the palettes. The first one stores sixteen colours in th
 
 ## Open questions and notes
 
-None recorded yet.
+- The program and its manual were not opened, so the date is still an estimate.
 
 ## Sources
 

@@ -1,12 +1,12 @@
 ---
 id: koala-microillustrator
 name: "Koala MicroIllustrator"
-also_known_as: []
+also_known_as: ["Micro Illustrator"]
 kinds: ["raster"]
 extensions: ["pic"]
 mime_types: []
 platforms: ["Atari 8-bit"]
-developers: []
+developers: ["Koala Technologies", "Island Graphics"]
 first_released: "1983"
 date_basis: "sourced"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["koalaMicroillustrator"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Koala MicroIllustrator
 
-Koala MicroIllustrator is a graphics program for the Atari line of computers.
+The packed picture file of Micro Illustrator, the drawing program that came with Koala Technologies' KoalaPad drawing tablet (1983) on the Atari 8-bit computers. On the Commodore 64 the tablet came with [KoalaPainter](../k/koalapainter.md).
 
 ## How to recognise it
 
@@ -32,28 +32,20 @@ Names other tools give it: `Koala Micro Illustrator bitmap`.
 
 ## Versions and variants
 
-None recorded yet.
+RECOIL reads three kinds, told apart by header values: text mode (24 rows), four colours at 160 × 192, and sixteen shades at 80 × 192.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| view64 | decodes the picture |
-| RECOIL | decodes the picture: unpacks the runs, several screen modes |
+| RECOIL | decodes the picture: all three kinds, packed and raw |
+| view64 | decodes the picture, according to dexvert |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [Koala MicroIllustrator](http://gury.atari8.info/software/251.php)
+No document was found. The layout comes from RECOIL's source.
 
 ## Samples
 
@@ -61,15 +53,25 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Micro Illustrator](http://gury.atari8.info/software/251.php) on Atari 8-bit Forever
 
 ## Related formats
 
-None recorded yet.
+- [KoalaPainter](../k/koalapainter.md): sister program for the Commodore 64, different format
 
 ## Technical specification
 
-Not written yet.
+Offsets as RECOIL uses them:
+
+| Offset | Field |
+|---|---|
+| 0 | signature `FF 80 C9 C7 1A` |
+| 8 and 20 | together choose the screen mode |
+| 12 | number of rows |
+| 13–17 | five Atari colour registers |
+| after the header | pixels, 40 bytes per row |
+
+Packed data is a list of runs. A byte below 128 is a count, followed by the value to repeat. From 128 up, the low seven bits count bytes to copy. If the count is zero, the next two bytes hold a bigger count, high byte first.
 
 ## Open questions and notes
 
@@ -81,3 +83,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Koala_MicroIllustrator), CC0
 - [dexvert: `src/format/image/koalaMicroillustrator.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/koalaMicroillustrator.js)
 - [recoil: `recoil.fu` line 17065](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L17065)
+- <https://en.wikipedia.org/wiki/KoalaPad>

@@ -44,7 +44,7 @@ This comes from an independent secondary source. No files have been opened to te
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/main/SUPPORTED.md>
+- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
 - Notes: forum post: still files are plain PNG, animated ones have their own header with PNGs inside
 
 ## Samples

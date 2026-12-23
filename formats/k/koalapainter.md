@@ -1,13 +1,13 @@
 ---
 id: koalapainter
 name: "KoalaPainter"
-also_known_as: []
+also_known_as: ["Koala Paint"]
 kinds: ["raster"]
 extensions: ["koa", "gg", "gig", "kla"]
 mime_types: []
 platforms: ["Commodore 64"]
-developers: []
-first_released: "1984"
+developers: ["Audio Light", "Koala Technologies"]
+first_released: "1983"
 date_basis: "sourced"
 registry_ids:
   just_solve: "KoalaPainter"
@@ -16,15 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["koalaPaint"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # KoalaPainter
 
-KoalaPainter (sometimes called Koala Paint) was a paint program included with the KoalaPad graphics tablet. This article is mainly about the graphics format associated with the Commodore 64 version of KoalaPainter, which was a popular image format on that platform.
-
-There is an uncompressed format, and an [RLE-compressed](https://fileformats.archiveteam.org/wiki/Run-length_encoding) format. On platforms that use filename extensions, the compressed format may use a .gg extension.
+KoalaPainter was the paint program sold with the KoalaPad drawing tablet. This page is about the picture file of the Commodore 64 version, written by Audio Light and released in 1983. It became a common picture format on that computer, with a plain form and a packed form.
 
 ## How to recognise it
 
@@ -34,7 +32,14 @@ Names other tools give it: `Koala Paint`, `Koala Paint (Compressed) :gg:`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| KoalaPainter (C64) | 1983 | Plain file, 10,003 bytes | [Wikipedia](https://en.wikipedia.org/wiki/KoalaPad), [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/KoalaPainter) |
+| KoalaPainter II (C64) | 1984 | Whether the file changed was not found | [Wikipedia](https://en.wikipedia.org/wiki/KoalaPad) |
+| Packed (`.gg`) | not given | Same data with run lengths | [RECOIL](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10838) |
+| No load address (10,001 bytes) | not given | The first two bytes are missing | [RECOIL](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10838) |
+
+The program sold for Atari 8-bit computers used [another format](../k/koala-microillustrator.md).
 
 ## What opens it
 
@@ -45,29 +50,19 @@ None recorded yet.
 | wuimg | decodes the picture |
 | RECOIL | decodes the picture: plain and packed |
 | XnView | named in its format list, depth unknown |
-| tomsViewer (run by dexvert, win7) | another old program |
+| FreeImage | reads, according to the ArchiveTeam wiki; perhaps only the plain form |
+| GrafX2 | reads and writes C64 pictures, `.koa` among them |
+| Konvertor, Tom's Editor | named by the ArchiveTeam wiki; not checked |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [Tom's Editor](https://fileformats.archiveteam.org/wiki/Tom%27s_Editor)
-- [Tom's Editor Desktop](https://fileformats.archiveteam.org/wiki/Tom%27s_Editor_Desktop)
-- [FreeImage](http://freeimage.sourceforge.net/) (uncompressed only?)
-- [Rest7 Online Image Converter](http://imageconverter.rest7.com/)
-- [abydos](http://snisurset.net/code/abydos/)
-
 ## Documentation
+
+- The old "C64 Graphics File Format Specs" page on codebase64.org is gone, and that address now leads to an unrelated site.
 
 ### More links
 
 - [KoalaPad](https://en.wikipedia.org/wiki/KoalaPad)
-- [C64 Graphics File Format Specs](http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03)
 - [The 8-Bit Guy: The KoalaPad - How we used to create graphics](https://www.youtube.com/watch?v=0JXi1WSSfHw) (video)
 
 ## Samples
@@ -84,19 +79,22 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Koala MicroIllustrator](../k/koala-microillustrator.md): the Atari version's format
+- Many other C64 paint programs store the same three blocks in another order or at another address
 
 ## Technical specification
 
-Not written yet.
+A 320 × 200 screen in the C64's multicolour mode, so 160 × 200 double-width pixels:
 
-What the ArchiveTeam wiki says:
+| Offset | Size | Contents |
+|---|---|---|
+| 0 | 2 | load address `00 60` |
+| 2 | 8,000 | bitmap, 8 bytes per 8 × 8 cell |
+| 8,002 | 1,000 | screen memory: two colours per cell |
+| 9,002 | 1,000 | colour memory: a third colour per cell |
+| 10,002 | 1 | background colour |
 
-### Format
-
-Images use the C64's standard [16-color palette](https://fileformats.archiveteam.org/wiki/Commodore_64_color_palette). The dimensions are 160×200 pixels, though some viewers may horizontally replicate the pixels to make them 320×200. The format uses [Multicolor](https://fileformats.archiveteam.org/wiki/Multicolor) graphics mode of Commodore 64.
-
-An uncompressed KoalaPainter file is exactly 10003 bytes in size, but depending on how it was migrated from the C64 platform, it may have some unused padding bytes appended to it.
+The packed form keeps the load address and packs the rest: `FE`, value, count stands for a run, and any other byte stands for itself.
 
 ## Open questions and notes
 
@@ -109,3 +107,5 @@ None recorded yet.
 - [dexvert: `src/format/image/koalaPaint.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/koalaPaint.js)
 - [recoil: `recoil.fu` line 10838](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10838)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 238
+- [GrafX2's format table](https://gitlab.com/GrafX2/grafX2/-/raw/master/src/loadsave.c)
+- <https://en.wikipedia.org/wiki/KoalaPad>

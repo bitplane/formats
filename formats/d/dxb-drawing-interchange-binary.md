@@ -44,7 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/main/SUPPORTED.md>
+- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
 - Notes: layout described in the DXF article
 
 ## Samples

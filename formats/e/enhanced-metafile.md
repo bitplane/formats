@@ -71,7 +71,7 @@ Not all of these have been checked against the table above.
 - [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 - [libUEMF](https://sourceforge.net/projects/libuemf/)
 - [abydos](http://snisurset.net/code/abydos/)
-- [vibe2svg:emf](https://github.com/Sembiance/dexvert/tree/main/bin/vibe2svg/emf)
+- [vibe2svg:emf](https://github.com/Sembiance/dexvert/tree/master/bin/vibe2svg/emf)
 
 ## Documentation
 

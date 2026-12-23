@@ -77,7 +77,7 @@ Not all of these have been checked against the table above.
 - [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick)
 - [abydos](http://snisurset.net/code/abydos/)
 - [iff-convert](http://www.boomerangsworld.de/cms/tools/iff-convert.html)
-- [vibe2png:iffILBM](https://github.com/Sembiance/dexvert/tree/main/bin/vibe2png/iffILBM)
+- [vibe2png:iffILBM](https://github.com/Sembiance/dexvert/tree/master/bin/vibe2png/iffILBM)
 
 ## Documentation
 

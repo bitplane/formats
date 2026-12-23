@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["cel", "kcf"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["NEC PC-98", "others"]
+developers: ["K.O.S."]
 first_released: "1991"
-date_basis: "sourced"
+date_basis: "sourced; the first KiSS viewer, March 1991"
 registry_ids:
   just_solve: "KiSS CEL"
   pronom: []
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["kissCel"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # KiSS CEL
@@ -44,7 +44,11 @@ Names other tools give it: `KiSS CEL bitmap`, `KISS/GS`, `KiSS Cel :cel:`, `imag
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Original | March 1991 | No header: 16-bit width, height, then 4-bit pixels. Palettes of 4,096 possible colours, also without a header | [KiSS/GS document](http://otakuworld.com/kiss/download/kissfrmt.txt) |
+| KiSS/GS1 to GS4 | not given | 32-byte headers added; 256 colours from GS2; palettes up to 24-bit; several palettes per doll; screens up to 768 × 480 from GS3 (draft) | [KiSS/GS document](http://otakuworld.com/kiss/download/kissfrmt.txt) |
+| Cherry KiSS (CKiSS) | not given | 32-bit pictures with real transparency, no palette file | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/KiSS_CEL) |
 
 ## What opens it
 
@@ -52,25 +56,17 @@ None recorded yet.
 |---|---|
 | wuimg | decodes the picture |
 | abydosconvert | decodes the picture: marked "Yes" on its own list |
-| GIMP | decodes the picture: its source reads .cel with a palette from .kcf |
 | XnView | named in its format list, depth unknown |
+| GIMP | reads and writes `.cel`, with the palette from a `.kcf` file |
+| GrafX2 | reads and writes `.cel` and `.kcf` |
+| Konvertor | named by the ArchiveTeam wiki; not checked |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [List of KiSS viewers](http://otakuworld.com/index.html?/kiss/viewers.htm)
-- [GIMP](https://fileformats.archiveteam.org/wiki/GIMP) [Ed. note: We could not confirm that GIMP correctly writes CEL files.]
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) (Apparently requires the KCF file to have the same base filename as the CEL file.)
-- [abydos](http://snisurset.net/code/abydos/)
-- [wuimg](https://codeberg.org/kaleido/wuimg)
 
 ## Documentation
 
 - [English translation of KiSS/GS](http://otakuworld.com/kiss/download/kissfrmt.txt)
+- The English text above is an abridged translation of the Japanese original, `kissgs.doc`.
 
 ### More links
 
@@ -87,23 +83,31 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [List of KiSS viewers](http://otakuworld.com/index.html?/kiss/viewers.htm)
 
 ## Related formats
 
-None recorded yet.
+- [LHA](https://fileformats.archiveteam.org/wiki/LHA) and ZIP: how dolls are packed for sharing
+- KiSS CNF: the text file that says how the pictures are stacked and moved
 
 ## Technical specification
 
-Not written yet.
+Little-endian. A `.cel` file:
 
-What the ArchiveTeam wiki says:
+| Offset | Size | Field |
+|---|---|---|
+| 0 | 4 | `KiSS` |
+| 4 | 1 | `20` for a picture (`21` in some CKiSS files) |
+| 5 | 1 | bits per pixel: 4 or 8 (32 in CKiSS) |
+| 8 | 2 + 2 | width, height |
+| 12 | 2 + 2 | x and y offset, so parts of a doll line up |
+| 32 | | uncompressed pixels, top row first; with 4 bits, the left pixel is in the high half and odd widths are padded |
 
-### Format
+Pixel value 0 is transparent.
 
-The original KiSS CEL format supports 4- and 8-bit paletted images, with binary transparency. A newer version of it called Cherry KiSS (CKiSS) supports 32-bit RGBA images, and does not use a KCF file.
+A `.kcf` file has `KiSS`, `10`, bits per colour (12 or 24), then at offset 8 the number of colours per palette (up to 256) and the number of palettes (up to 10). Colours start at offset 32: 3 bytes each, or 2 bytes packed as red-blue, zero-green.
 
-CEL and KCF files all begin with a 32-byte fixed header.
+Files that don't start with `KiSS` use the original layout without a header.
 
 ## Open questions and notes
 
@@ -115,5 +119,6 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/KiSS_CEL), CC0
 - [dexvert: `src/format/image/kissCel.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/kissCel.js)
 - [abydos' format list](http://snisurset.net/code/abydos/)
-- `sources/p3/gimp/gimp-cel.c` (survey file; public link needed)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 236
+- [GIMP: `file-cel.c`](https://github.com/GNOME/gimp/blob/master/plug-ins/common/file-cel.c)
+- [GrafX2: `loadsave.c`](https://gitlab.com/GrafX2/grafX2/-/raw/master/src/loadsave.c)

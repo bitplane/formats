@@ -1,14 +1,14 @@
 ---
 id: jpeg
 name: "JPEG"
-also_known_as: []
+also_known_as: ["JPEG 1", "JIF"]
 kinds: ["raster"]
 extensions: ["jpg", "jpeg", "jpe", "jif"]
 mime_types: ["image/jpeg"]
 platforms: []
-developers: []
+developers: ["Joint Photographic Experts Group (ISO/IEC and CCITT, now ITU-T)"]
 first_released: "1992"
-date_basis: "sourced"
+date_basis: "sourced; T.81 was approved on 18 September 1992"
 registry_ids:
   just_solve: "JPEG"
   pronom: ["fmt/41"]
@@ -16,13 +16,13 @@ registry_ids:
   loc: ["fdd000017"]
   dexvert: ["jpg"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # JPEG
 
-JPEG is a popular raster image format well-suited to photographic images. It usually uses lossy [DCT compression](https://fileformats.archiveteam.org/wiki/DCT_compression). It is named after the Joint Photographic Experts Group, the organization which developed the format. It is sometimes called JPEG1, JPEG-1, or JPEG 1992 to help disambiguate it. (Also see [JPEG 2000](https://fileformats.archiveteam.org/wiki/JPEG_2000) and [JP2](../j/jp2.md).)
+JPEG is the best known way of storing photographs. It usually throws away some detail to make the file small ([DCT compression](https://fileformats.archiveteam.org/wiki/DCT_compression)). It is named after the committee that wrote it, the Joint Photographic Experts Group. The same committee later made [JPEG 2000](https://fileformats.archiveteam.org/wiki/JPEG_2000), [JPEG-LS](../j/jpeg-ls.md), [JPEG XR](../j/jpeg-xr.md) and [JPEG XL](../j/jpeg-xl.md), which are different formats. Most `.jpg` files are [JFIF](../j/jfif.md) or [Exif](https://fileformats.archiveteam.org/wiki/Exif) files: JPEG data with a small extra header.
 
 ## How to recognise it
 
@@ -51,50 +51,40 @@ Names other tools give it: `JFIF JPEG bitmap`, `JPEG image data`, `JPEG bitmap`,
 
 ## Versions and variants
 
-As PRONOM lists them:
+The standard has several parts. ITU-T and ISO/IEC publish the same text under two numbers.
 
-| Name | Version | PRONOM |
-|---|---|---|
-| Raw JPEG Stream | not given | [fmt/41](https://pronom.nationalarchives.gov.uk/fmt/41) |
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| T.81 (ISO/IEC 10918-1) | September 1992; corrected January 2004 | The format itself | [ITU-T](https://www.itu.int/rec/T-REC-T.81/en) |
+| T.83 (10918-2) | November 1994 | How to test programs | [ITU-T](https://www.itu.int/rec/T-REC-T.83/en) |
+| T.84 (10918-3) | July 1996; amended April 1999 | Extensions, and the [SPIFF](../s/spiff.md) file format | [ITU-T](https://www.itu.int/rec/T-REC-T.84/en) |
+| T.86 (10918-4) | June 1998; amended June 2012; new edition February 2024 | Registering profiles and application markers | [ITU-T](https://www.itu.int/rec/T-REC-T.86/en) |
+| T.851 | September 2005 | Another arithmetic coder | [ITU-T](https://www.itu.int/rec/T-REC-T.851/en) |
+| T.871 (10918-5) | May 2011 | [JFIF](../j/jfif.md) | [ITU-T](https://www.itu.int/rec/T-REC-T.871/en) |
+| T.872 (10918-6) | June 2012 | Use in printing | [ITU-T](https://www.itu.int/rec/T-REC-T.872/en) |
+| T.873 (10918-7) | May 2019; new editions June 2021 and September 2023 | Reference software | [ITU-T](https://www.itu.int/rec/T-REC-T.873/en) |
+
+PRONOM lists a "Raw JPEG Stream" as [fmt/41](https://pronom.nationalarchives.gov.uk/fmt/41).
+
+The kinds of JPEG a program may meet (baseline, progressive, lossless, arithmetic-coded, 12-bit, hierarchical) are described under Technical specification.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
+| [libjpeg](http://www.ijg.org/) (Independent JPEG Group) | reads and writes. First released 7 October 1991; release 10 is from 25 January 2026 |
+| [libjpeg-turbo](https://github.com/libjpeg-turbo/libjpeg-turbo) | reads and writes; faster, with the same programming interface |
+| [mozjpeg](https://github.com/mozilla/mozjpeg) | reads and writes; built on libjpeg-turbo, tuned for smaller files |
+| [Thomas Richter's libjpeg](https://github.com/thorfdbg/libjpeg) | reads and writes. Describes itself as a complete implementation of 10918-1, so also the rare kinds, and adds [JPEG XT](../j/jpeg-xt.md) |
+| [Guetzli](https://github.com/google/guetzli) | writes only |
 | Pillow | reads and writes |
 | ImageMagick | reads and writes |
 | image-rs | reads and writes |
-| deark | decodes the picture |
-| netpbm jpegtopnm | decodes the picture |
-| GDAL | decodes the picture |
-| ffmpeg | decodes the picture |
-| OIIO | decodes the picture |
-| iio2png | decodes the picture |
-| wuimg | decodes the picture |
-| ImageMagick (via dexvert) | separate converter |
-| iconvert | separate converter |
-| XnView | named in its format list, depth unknown |
-| imageAlchemy (run by dexvert, dos) | another old program |
-| pv (run by dexvert, dos) | another old program |
-| noesis (run by dexvert, win7) | another old program |
-| photoDraw (run by dexvert, win7) | another old program |
+| GDAL, ffmpeg, OIIO, netpbm, deark, wuimg | decode the picture |
+
+Web browsers and nearly all picture programs open it too.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-Nearly all serious graphics applications, including web browsers, support JPEG. This section primarily lists libraries and tools.
-
-- [The Independent JPEG Group's software](http://www.ijg.org/), commonly known as libjpeg or IJG libjpeg
-- [libjpeg-turbo](http://libjpeg-turbo.virtualgl.org/)
-- [Thomas Richter's libjpeg](https://github.com/thorfdbg/libjpeg): C++ library that supports all of the JPEG standard
-- [mozjpeg: Improved JPEG encoding library from Mozilla](https://github.com/mozilla/mozjpeg/)
-  - [Info on mozjpeg 3.0](http://calendar.perfplanet.com/2014/mozjpeg-3-0/)
-- [Guetzli](https://research.googleblog.com/2017/03/announcing-guetzli-new-open-source-jpeg.html) - JPEG encoder optimized for file size
-  - [Source code at GitHub](https://github.com/google/guetzli)
-- [Bad Peggy: scans images for problems](http://coptr.digipres.org/Bad_Peggy)
 
 ## Documentation
 
@@ -177,10 +167,6 @@ Formats that are not compatible with JPEG include [JPEG-LS](../j/jpeg-ls.md), [J
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
 ### Terminology
 
 (In which we discuss the tired old question of whether JPEG is a file format, or a compression standard)
@@ -208,7 +194,7 @@ In practice, a portable JPEG file is pretty much "whatever the libjpeg software 
 
 ### Format
 
-A JPEG file consists largely of a sequence of tagged segments. Each segment begins with a two-byte "marker". (The term "marker" is often used to refer to the entire segment.) The first byte of a marker is 0xff. The second may have any value except 0x00 or 0xff, and indicates the type of data stored in the segment. Segment types are assigned names; for example, 0xd9 is "SOI", and 0xe1 is "APP1".
+A JPEG file consists largely of a sequence of tagged segments. Each segment begins with a two-byte "marker". (The term "marker" is often used to refer to the entire segment.) The first byte of a marker is 0xff. The second may have any value except 0x00 or 0xff, and indicates the type of data stored in the segment. Segment types are assigned names; for example, 0xd8 is "SOI", and 0xe1 is "APP1".
 
 Segment types 0x01, and 0xd0 through 0xd9, consist entirely of the two-byte marker. All other markers are followed by a two-byte integer indicating the size of the segment, followed by the payload data contained in the segment.
 

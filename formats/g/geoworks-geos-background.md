@@ -43,7 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/main/SUPPORTED.md>
+- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
 - Notes: Include/backgrnd.def gives the header (size, offset, type); the picture is a graphics string, defined in Include/gstring.def
 
 ## Samples

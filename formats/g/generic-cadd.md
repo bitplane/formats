@@ -44,7 +44,7 @@ This comes from an independent secondary source. No files have been opened to te
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/main/SUPPORTED.md>
+- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
 
 ## Samples
 

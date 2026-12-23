@@ -58,11 +58,11 @@ Not all of these have been checked against the table above.
 
 - [Genuine Fractals](https://en.wikipedia.org/wiki/Genuine_Fractals) Photoshop plug-in
 - Microsoft Encarta Encyclopedia licensed FIF for image compression.
-- [vibe2png:fractalImageFormat](https://github.com/Sembiance/dexvert/tree/main/bin/vibe2png/fractalImageFormat)
+- [vibe2png:fractalImageFormat](https://github.com/Sembiance/dexvert/tree/master/bin/vibe2png/fractalImageFormat)
 
 ## Documentation
 
-- [vibe2png:fractalImageFormat/fractalImageFormat.txt](https://github.com/Sembiance/dexvert/blob/main/bin/vibe2png/fractalImageFormat/fractalImageFormat.txt)
+- [vibe2png:fractalImageFormat/fractalImageFormat.txt](https://github.com/Sembiance/dexvert/blob/master/bin/vibe2png/fractalImageFormat/fractalImageFormat.txt)
 
 ### More links
 
