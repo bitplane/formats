@@ -6,8 +6,8 @@ kinds: ["raster"]
 extensions: ["xcf", "xcfgz", "xcfbz2"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "~1997"
+developers: ["GIMP project"]
+first_released: "1997"
 date_basis: "sourced"
 registry_ids:
   just_solve: "XCF"
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["xcf"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # XCF
@@ -36,11 +36,15 @@ Names other tools give it: `The GIMP image format`, `GIMP image format`, `GIMP X
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version | GIMP | Date | What changed |
+|---|---|---|---|
+| 0, 1 | 0.99.16 | December 1997 | first version; palettes |
+| 2 | 1.3.10 | November 2002 | more ways to mix layers, and paths |
+| 3 | 2.7.1 | June 2010 | groups of layers |
+| 4 to 13 | 2.10.0 | April 2018 | more than 8 bits for each colour, zlib packing, files over 4 GB |
+| 14 and later | 3.0.0 | March 2025 | several layers selected at once, and more |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| Gimp Image File Format | not given | [fmt/615](https://pronom.nationalarchives.gov.uk/fmt/615) |
+PRONOM has one entry, [fmt/615](https://pronom.nationalarchives.gov.uk/fmt/615). CinePaint has its own format, also called XCF, which is different.
 
 ## What opens it
 
@@ -48,7 +52,7 @@ As PRONOM lists them:
 |---|---|
 | ImageMagick | reads |
 | xcf2png | separate converter |
-| GIMP | separate converter |
+| GIMP | reads and writes it as its own format |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -57,20 +61,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 Not all of these have been checked against the table above.
 
-- [GIMP](https://fileformats.archiveteam.org/wiki/GIMP)
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick)
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 - [abydos](http://snisurset.net/code/abydos/)
 
 ## Documentation
 
-- [Specification of the XCF file format (draft)](http://git.gnome.org/browse/gimp/tree/devel-docs/xcf.txt)
-The Wikipedia article says that the reference documentation is the source code for GIMP itself.
-
-### More links
-
-- [Wikipedia article](https://en.wikipedia.org/wiki/XCF_%2528file_format%2529)
+- [GIMP: Documentation of the XCF file format](https://developer.gimp.org/core/standards/xcf/)
 
 ## Samples
 
@@ -78,15 +74,16 @@ The Wikipedia article says that the reference documentation is the source code f
 
 ## Original software
 
-None recorded yet.
+- [GIMP](https://www.gimp.org/), free software
 
 ## Related formats
 
-None recorded yet.
+- [GIMP brush](../g/gimp-brush.md)
+- [OpenRaster](../o/openraster.md): an open format for swapping pictures with layers
 
 ## Technical specification
 
-Not written yet.
+High byte first. After the signature come the version, the size, the kind of colours and a list of properties. Then come the places of the layers and channels in the file. Each layer has its own properties and is cut into tiles of 64x64 pixels. The tiles are packed with RLE or, in newer files, with zlib.
 
 ## Open questions and notes
 
@@ -94,7 +91,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/XCF_(file_format)>
+- Date: <https://developer.gimp.org/core/standards/xcf/>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/XCF), CC0
 - [dexvert: `src/format/image/xcf.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/xcf.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 174

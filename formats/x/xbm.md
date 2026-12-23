@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["xbm", "bm"]
 mime_types: ["image/x-xbitmap"]
 platforms: ["Unix/X11"]
-developers: []
+developers: ["X Consortium"]
 first_released: "1989"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["xbm"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # XBM
@@ -28,16 +28,18 @@ An XBM file is plain text, and doubles as a fragment of [C](https://fileformats.
 
 ## How to recognise it
 
-Not recorded yet.
+A text file with lines like `#define name_width 16` and `#define name_height 16`, then `static char name_bits[]`.
+
+Names other tools give it: `X11 Bitmap`, `X-Windows Bitmap Image`.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
+| Version | Numbers in the file | PRONOM |
 |---|---|---|
-| X-Windows Bitmap Image | X10 | [x-fmt/299](https://pronom.nationalarchives.gov.uk/x-fmt/299) |
-| X-Windows Bitmap Image | X11 | [x-fmt/207](https://pronom.nationalarchives.gov.uk/x-fmt/207) |
+| X10 | 16 bits each | [x-fmt/299](https://pronom.nationalarchives.gov.uk/x-fmt/299) |
+| X11 | 8 bits each | [x-fmt/207](https://pronom.nationalarchives.gov.uk/x-fmt/207) |
+
+Web browsers once showed XBM pictures too. Internet Explorer 6 and Firefox 3.6 dropped it.
 
 ## What opens it
 
@@ -62,12 +64,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [X Window System](https://fileformats.archiveteam.org/wiki/X_Window_System): [XReadBitmapFile](http://cgit.freedesktop.org/xorg/lib/libX11/tree/src/RdBitF.c) & [XWriteBitmapFile](http://cgit.freedesktop.org/xorg/lib/libX11/tree/src/WrBitF.c) in [libX11](http://cgit.freedesktop.org/xorg/lib/libX11)
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): pbmtoxbm, xbmtopbm
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick)
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [FFmpeg](https://fileformats.archiveteam.org/wiki/FFmpeg)
-- [GIMP](https://fileformats.archiveteam.org/wiki/GIMP)
 - [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer)
 - [abydos](http://snisurset.net/code/abydos/)
 
@@ -94,11 +91,11 @@ None recorded yet.
 
 ## Related formats
 
-- [XPM](../x/xpm.md)
+- [Xcursor](../x/xcursor.md): the later cursor format for the same system
 
 ## Technical specification
 
-Not written yet.
+The file is C source code. Two lines give the width and the height, and two more may give the active point of a cursor. The pixels are a list of numbers. Each line of the picture starts with a new number. The first pixel is the lowest bit, and a set bit is black.
 
 ## Open questions and notes
 
@@ -112,3 +109,6 @@ None recorded yet.
 - [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - [dexvert: `src/format/image/xbm.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/xbm.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 487
+- <https://xorg.freedesktop.org/releases/X11R7.7/doc/libX11/libX11/libX11.html>
+- <https://en.wikipedia.org/wiki/X_BitMap>
+- <https://www.fileformat.info/format/xbm/egff.htm>

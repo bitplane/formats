@@ -16,49 +16,38 @@ registry_ids:
   loc: []
   dexvert: ["qrt"]
 opened_by: "library"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["documentation"]
 ---
 
 # QRT Ray Tracer bitmap
 
-QRT Ray Tracer bitmap is the default output format of the QRT Ray Tracer (also known as Quick Ray Tracer or QRT) software. It is an uncompressed truecolor raster image format.
-
-This format is also used by the DKBTrace (DKB Ray Tracer) software, which uses a default filename of data.dis.
+Pictures from QRT (Quick Ray Tracer), a program that computes pictures of three-dimensional scenes. DKBTrace, another ray tracer, uses the same format.
 
 ## How to recognise it
 
-The QRT Ray Tracer software uses the .raw filename extension for this format. Some third-party applications use .qrt, though this conflicts with [QRT Ray Tracer scene description](https://fileformats.archiveteam.org/wiki/QRT_Ray_Tracer_scene_description) format.
+There is no signature. The extension is `.raw` in QRT itself. Other programs use `.qrt`, which is also the extension of QRT's scene files. DKBTrace calls its file `data.dis`.
 
 ## Versions and variants
 
-None recorded yet.
+Only one is known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads, with conditions |
-| netpbm qrttoppm | decodes the picture |
-| qrttoppm | separate converter |
-| XnView | named in its format list, depth unknown |
+| Netpbm | `qrttoppm` decodes the picture |
+| Pillow, with a plugin by others | reads, with conditions |
+| XnView | in its format list |
+| [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer) | listed by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [QRT Ray Tracer source code](http://www.programmersheaven.com/download/14195/download.aspx) (RAYSRC.ZIP)
-- [DKBTrace](http://cd.textfiles.com/graphics16000/GENERAL/RAYTRACE/DKB/)
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): qrttoppm
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) (format named QRT or DIS)
-- [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer)
-
 ## Documentation
 
-None found yet.
+None found from the maker.
+
+- [qrttoppm](https://netpbm.sourceforge.net/doc/qrttoppm.html), Netpbm: only how to run it
 
 ## Samples
 
@@ -66,22 +55,16 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- [DKBTrace](http://cd.textfiles.com/graphics16000/GENERAL/RAYTRACE/DKB/), which writes this format
+- [QRT source code](http://www.programmersheaven.com/download/14195/download.aspx) (RAYSRC.ZIP)
 
 ## Related formats
 
-- [QRT Ray Tracer scene description](https://fileformats.archiveteam.org/wiki/QRT_Ray_Tracer_scene_description) (.QRT)
-- [DKBTrace scene description](https://fileformats.archiveteam.org/wiki/DKBTrace_scene_description)
+- QRT and DKBTrace scene descriptions: text files from which the pictures are made
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Format
-
-Files have a 4-byte header, containing the width and height. Each row has a 2-byte prefix containing the row number.
+From Netpbm's source. The width and the height come first, 2 bytes each and little-endian. Then every row has its number (2 bytes), all its red values, all its green values and all its blue values. Each value is one byte. Nothing is packed.
 
 ## Open questions and notes
 
@@ -94,3 +77,4 @@ None recorded yet.
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - [dexvert: `src/format/image/qrt.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/qrt.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 379
+- [Netpbm: `qrttoppm.c`](https://sourceforge.net/p/netpbm/code/HEAD/tree/trunk/converter/ppm/qrttoppm.c)

@@ -54,7 +54,7 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-- [OS/2 Presentation Manager Programming Reference Guide, Vol III](http://www.fileformat.info/format/os2bmp/spec/902d5c253f2a43ada39c2b81034f27fd/view.htm)
+- [OS/2 Presentation Manager Programming Reference Guide, Vol III](http://www.fileformat.info/format/os2bmp/spec/902d5c253f2a43ada39c2b81034f27fd/view.htm) ([archived copy](https://web.archive.org/web/20151028105849/http://www.fileformat.info/format/os2bmp/spec/902d5c253f2a43ada39c2b81034f27fd/view.htm))
 
 ### More links
 
@@ -64,7 +64,7 @@ Not all of these have been checked against the table above.
 
 - [OS/2 BBS Files Archive](https://archive.org/details/OS2BBS) → 25-Icons.zip
 - <http://cd.textfiles.com/hobbesos29804/disk1/CURSORS/>
-- Some pointer sets can be found at <http://kimludvigsen.dk/os2/os2/graphx/index.php>
+- Some pointer sets can be found at <http://kimludvigsen.dk/os2/os2/graphx/index.php> ([archived copy](https://web.archive.org/web/20140515105835/http://kimludvigsen.dk:80/os2/os2/graphx/index.php))
 - [prak1.rar](http://wp1028399.wp048.webpack.hosteurope.de/prak1.rar)
 - [dexvert samples: os2Pointer](https://sembiance.com/fileFormatSamples/image/os2Pointer/)
 

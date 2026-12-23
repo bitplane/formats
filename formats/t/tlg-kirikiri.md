@@ -57,7 +57,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 Not all of these have been checked against the table above.
 
-- <http://kikyou.info/tvp/files/>
+- <https://web.archive.org/web/20121213070736/http://kikyou.info/tvp/files/> (archived copy)
 
 ## Documentation
 
@@ -65,7 +65,7 @@ Not all of these have been checked against the table above.
 
 ## Samples
 
-There are a few TLG files in the source distribution, e.g. [kr2_224r3_src.tar.gz](http://files.kikyou.info/tvp/files/kr2_224r3_src.tar.gz).
+There are a few TLG files in the source distribution, e.g. [kr2_224r3_src.tar.gz](https://web.archive.org/web/20151028052009/http://files.kikyou.info/tvp/files/kr2_224r3_src.tar.gz) (archived copy).
 
 ## Original software
 

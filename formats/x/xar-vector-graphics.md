@@ -5,8 +5,8 @@ also_known_as: ["Xara Flare"]
 kinds: ["vector"]
 extensions: ["xar", "web"]
 mime_types: ["application/vnd.xara"]
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Xara"]
 first_released: "1997"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["xara"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # Xar (vector graphics)
@@ -32,21 +32,23 @@ Names other tools give it: `Xara graphics file`, `Corel Xara Web document`, `Xar
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
+| Name | Date | What changed |
 |---|---|---|
-| Xar Image Format | not given | [fmt/922](https://pronom.nationalarchives.gov.uk/fmt/922) |
+| Flare, `.web` | 1997 | first published |
+| Xar, `.xar` | 2004 | new name; more kinds of records since |
+
+New kinds of records are added without a new version number, and older programs skip what they don't know. `.wix` is the same drawing as text. PRONOM has one entry, [fmt/922](https://pronom.nationalarchives.gov.uk/fmt/922).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | vibe2svg (AI-written decoder in dexvert) | decodes the picture |
-| uniconvertor | decodes the picture: its translator turns XAR records into drawing objects |
+| uniconvertor | reads |
 | XnView | stored pictures only |
 | graphicWorkshopProfessional (run by dexvert, win7) | another old program |
 | tomsViewer (run by dexvert, win7) | another old program |
+| Xara programs | read and write it as their own format |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -56,17 +58,10 @@ Not all of these have been checked against the table above.
 
 - [Xara Specifications](http://site.xara.com/support/docs/webformat/spec/) → [XarLib](http://site.xara.com/support/docs/webformat/spec/XarLib.zip)
 - [Scribus](../s/scribus.md)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 
 ## Documentation
 
-- [Xara Specifications](http://site.xara.com/support/docs/webformat/spec/) → [Xar Format Specification](http://site.xara.com/support/docs/webformat/spec/XARFormatDocument.pdf)
-
-### More links
-
-- [Xara Flare](https://en.wikipedia.org/wiki/Xara_Flare)
-- [Xara Photo & Graphic Designer](https://en.wikipedia.org/wiki/Xara_Photo_%26_Graphic_Designer)
-- [Xara website](http://www.xara.com/us/)
+- [Xar Format Specification](https://web.archive.org/web/20141208071325/http://site.xara.com/support/docs/webformat/spec/XARFormatDocument.pdf), archived copy, 2007
 
 ## Samples
 
@@ -79,11 +74,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [SVG](../s/scalable-vector-graphics.md): the open web format with the same aim
 
 ## Technical specification
 
-Not written yet.
+Low byte first. After the eight-byte signature comes a list of records. Each has a number for its kind, a length and its data. The first record is the file header and the last one marks the end. Special records say which objects belong inside others, so the list forms a tree. Shapes, colours, text and effects are all records. Pictures inside are stored as [JPEG](../j/jpeg.md) or [PNG](../p/png.md). Most of the file can be packed with zlib.
 
 ## Open questions and notes
 
@@ -94,5 +89,6 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/Xar_(vector_graphics)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Xar_(vector_graphics)), CC0
 - [dexvert: `src/format/image/xara.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/xara.js)
-- `sources/p3/misc/uc_xar_translators.py` (survey file; public link needed) (github.com/sk1project/uniconvertor)
+- [Xar Format Specification](https://web.archive.org/web/20141208071325/http://site.xara.com/support/docs/webformat/spec/XARFormatDocument.pdf)
+- <https://en.wikipedia.org/wiki/Xara_Flare>
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 490

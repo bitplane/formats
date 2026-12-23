@@ -6,7 +6,7 @@ kinds: ["text or character art"]
 extensions: ["xb"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["ACiD Productions"]
 first_released: "1996"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["xb"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # XBIN
@@ -34,7 +34,7 @@ Names other tools give it: `XBIN image`, `eXtended BINary text (XBIN) (xbin)`, `
 
 ## Versions and variants
 
-None recorded yet.
+None recorded. PRONOM has it as [fmt/1612](https://pronom.nationalarchives.gov.uk/fmt/1612).
 
 ## What opens it
 
@@ -53,9 +53,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [ACiD View](http://sourceforge.net/projects/acidview6-win32/): Viewer for Windows
-- [FFmpeg](https://fileformats.archiveteam.org/wiki/FFmpeg)
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor) Free Viewer / Converter for Windows
-- [Ansilove](https://www.ansilove.org/)
 
 See also [ANSI Art](../a/ansi-art.md).
 
@@ -81,11 +79,13 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [BIN](../b/bin-binary-text.md): the older format without a header
+- [ANSI art](../a/ansi-art.md)
+- [TUNDRA](../t/tundra.md)
 
 ## Technical specification
 
-Not written yet.
+Low byte first. The header has 11 bytes: the signature, the width and the height in characters, the height of a character in pixels, and flags. The flags say whether a palette, a font and packing are used, whether characters can blink, and whether the font has 512 characters. A palette of 48 bytes and the font follow, if they are there. The picture has two bytes for each cell: the character and its colours.
 
 What the ArchiveTeam wiki says:
 
@@ -104,3 +104,4 @@ None recorded yet.
 - [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - [dexvert: `src/format/image/xb.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/xb.js)
 - [deark: `modules/bintext.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/bintext.c)
+- <https://web.archive.org/web/20120204063040/http://www.acid.org/info/xbin/x_spec.htm>

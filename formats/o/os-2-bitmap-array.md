@@ -43,7 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [OS/2 Presentation Manager Programming Reference Guide, Vol III](http://www.fileformat.info/format/os2bmp/spec/902d5c253f2a43ada39c2b81034f27fd/view.htm)
+- [OS/2 Presentation Manager Programming Reference Guide, Vol III](http://www.fileformat.info/format/os2bmp/spec/902d5c253f2a43ada39c2b81034f27fd/view.htm) ([archived copy](https://web.archive.org/web/20151028105849/http://www.fileformat.info/format/os2bmp/spec/902d5c253f2a43ada39c2b81034f27fd/view.htm))
 
 - [OS/2 Bitmap](https://www.fileformat.info/format/os2bmp/egff.htm), Encyclopedia of Graphics File Formats
 

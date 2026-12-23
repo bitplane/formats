@@ -46,7 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [OS/2 Presentation Manager Programming Reference Guide, Vol III](http://www.fileformat.info/format/os2bmp/spec/902d5c253f2a43ada39c2b81034f27fd/view.htm)
+- [OS/2 Presentation Manager Programming Reference Guide, Vol III](http://www.fileformat.info/format/os2bmp/spec/902d5c253f2a43ada39c2b81034f27fd/view.htm) ([archived copy](https://web.archive.org/web/20151028105849/http://www.fileformat.info/format/os2bmp/spec/902d5c253f2a43ada39c2b81034f27fd/view.htm))
 
 ### More links
 
@@ -56,10 +56,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 #### BA/CI
 (Most, but not all, of the icons at these locations use BA/CI format.)
-- <http://ftp.sunet.se/pub/OS2/hobbes/multimedia/images/icons/>
+- <http://ftp.sunet.se/pub/OS2/hobbes/multimedia/images/icons/> ([archived copy](https://web.archive.org/web/20151028105851/http://ftp.sunet.se/pub/OS2/hobbes/multimedia/images/icons/))
 - <http://cd.textfiles.com/hobbesos29804/disk1/ICONS/>
 - <http://cd.textfiles.com/hobbesos29503/ICONS/>
-- Some icon collections can be found at <http://kimludvigsen.dk/os2/os2/graphx/index.php>
+- Some icon collections can be found at <http://kimludvigsen.dk/os2/os2/graphx/index.php> ([archived copy](https://web.archive.org/web/20140515105835/http://kimludvigsen.dk:80/os2/os2/graphx/index.php))
 - [ICONSOS2.ZIP](http://cd.textfiles.com/640swstudio/OS2/ICONSOS2.ZIP)
 #### BA/IC
 - [YAOS181.ZIP](http://cd.textfiles.com/hobbesos29804/disk2/SHELLUTL/YAOS181.ZIP) → yaos.ico

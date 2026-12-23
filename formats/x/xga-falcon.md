@@ -7,8 +7,8 @@ extensions: ["xga"]
 mime_types: []
 platforms: ["Atari Falcon"]
 developers: []
-first_released: "~1994"
-date_basis: "unsourced estimate"
+first_released: "<=1993"
+date_basis: "sourced limit: date of the readme file of an XGA tool"
 registry_ids:
   just_solve: "XGA (Falcon)"
   pronom: []
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["xga"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: []
 ---
 
 # XGA (Falcon)
@@ -28,11 +28,13 @@ It is the same as [Falcon True Color](../f/falcon-true-color.md), except that th
 
 ## How to recognise it
 
+No signature. The file has 153,600 or 368,640 bytes.
+
 Names other tools give it: `deark: falcon_xga`.
 
 ## Versions and variants
 
-None recorded yet.
+There are two sizes; see below.
 
 ## What opens it
 
@@ -50,7 +52,6 @@ Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
 - [Rest7 Online Image Converter](http://imageconverter.rest7.com/)
-- [abydos](http://snisurset.net/code/abydos/)
 
 ## Documentation
 
@@ -72,11 +73,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Falcon True Color](../f/falcon-true-color.md): the same pixels in another size
 
 ## Technical specification
 
-Not written yet.
+Only the pixels, 16 bits each, from the top line down. RECOIL shows the 384x480 pictures with double width. From [RECOIL's `recoil.fu`, line 14793](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L14793).
 
 What the ArchiveTeam wiki says:
 
@@ -98,7 +99,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: <http://cd.textfiles.com/crawlycrypt1/falcon/graphics/xga__tga/read_me.1st>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/XGA_(Falcon)), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 844
 - [dexvert: `src/format/image/xga.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/xga.js)

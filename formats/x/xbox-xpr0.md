@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["texture"]
 extensions: ["xbx", "xpr"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Xbox"]
+developers: ["Microsoft"]
 first_released: "2001"
 date_basis: "sourced"
 registry_ids:
@@ -16,34 +16,33 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # Xbox XPR0 (XBX)
 
-No description yet.
+A texture file for games on the first Xbox. It was made with Microsoft's development kit. The small pictures that go with saved games are `.xbx` files of this kind.
 
 ## How to recognise it
 
-Not recorded yet.
+The text `XPR0` at the start.
 
 ## Versions and variants
 
-None recorded yet.
+Only `XPR0` was looked into.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| xbxTool (open source) | separate converter: save-game and title images to DDS; other textures not claimed |
+| xbxTool | turns the pictures of saved games into [DDS](../d/directdraw-surface.md); no writing yet |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/Xbox_(console)>
-- Notes: header layout
+- [xboxdevwiki: XPR](https://xboxdevwiki.net/XPR)
 
 ## Samples
 
@@ -55,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [DDS](../d/directdraw-surface.md): can hold the same packed textures
 
 ## Technical specification
 
-Not written yet.
+Low byte first. After the signature come the size of the file and the size of the header. Then there is a list of resources, which ends with `FFFFFFFF` (hex). Each has its kind, such as a texture, and the place of its data. For a texture, the same numbers that go to the graphics chip give the format, the width, the height and the number of smaller copies. The header is filled up with `AD` to a multiple of 2048 bytes.
 
 ## Open questions and notes
 
@@ -67,6 +66,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/Xbox_(console)>
+- Date: [Wikipedia: Xbox](https://en.wikipedia.org/wiki/Xbox_%28console%29)
 - <https://github.com/faithvoid/xbxtool>
 - <https://xboxdevwiki.net/XPR>

@@ -6,9 +6,9 @@ kinds: ["vector"]
 extensions: ["xpp"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: "~1989"
-date_basis: "unsourced estimate"
+developers: ["Xerox"]
+first_released: "1988"
+date_basis: "sourced: year of Xerox Presents 1.0"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["xeroxPresentsClipart"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["specification", "samples", "reverse engineering"]
 ---
 
 # Xerox Presents clip art
 
-No description yet.
+A set of drawings for Xerox Presents, a program of 1988 for making slides and charts on early versions of Windows. It later became CA Cricket Presents.
 
 ## How to recognise it
 
@@ -30,7 +30,7 @@ Not recorded yet.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
@@ -38,21 +38,19 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
-- TrID's definition was made from 34 files
+None recorded yet.
 
 ## Original software
 
-- Xerox Presents 1.0; Windows 16-bit; full program; the format owner's own
-- Where: a WinWorld forum post offers Xerox Presents 1.0
-- Remark: offered in a forum post; whether it writes the clip art file was not checked
+- [Xerox Presents 1.0](https://winworldpc.com/product/xerox-presents) for Windows 2, on WinWorld
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
@@ -64,6 +62,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: <https://winworldpc.com/product/xerox-presents>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Xerox Presents clipart)
 - <https://forum.winworldpc.com/discussion/comment/175827>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html)

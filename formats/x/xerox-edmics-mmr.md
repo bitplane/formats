@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["mmr", "ed"]
 mime_types: ["image/vnd.fujixerox.edmics-mmr"]
 platforms: []
-developers: []
+developers: ["Fuji Xerox"]
 first_released: "~1988"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # Xerox EDMICS-MMR
 
-Xerox EDMICS-MMR is a fax image format used by some Fuji/Xerox products. It presumably uses [MMR](https://fileformats.archiveteam.org/wiki/Modified_Modified_READ) compression.
+A format for scanned drawings and documents from Fuji Xerox. The company registered it for its programs EDMICS 2000 and DocuFile. From the name, it is probably packed with MMR, a method for faxes.
 
 ## How to recognise it
 
@@ -30,7 +30,7 @@ Files begin with bytes `FF FF 00 01`.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
@@ -38,11 +38,7 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-- Notes: IANA registration only
-
-### More links
-
-- [Media type registration](http://www.iana.org/assignments/media-types/image/vnd.fujixerox.edmics-mmr)
+- [Media type registration](https://www.iana.org/assignments/media-types/image/vnd.fujixerox.edmics-mmr). It says that no description has been published.
 
 ## Samples
 
@@ -55,6 +51,7 @@ None recorded yet.
 ## Related formats
 
 - [Xerox EDMICS-RLC](../x/xerox-edmics-rlc.md)
+- [CCITT Group 4](../c/ccitt-group-4.md): packed with MMR
 
 ## Technical specification
 

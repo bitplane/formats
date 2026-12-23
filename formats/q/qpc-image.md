@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["qpc"]
 mime_types: []
-platforms: []
+platforms: ["DOS"]
 developers: []
 first_released: "?1995"
 date_basis: "unsourced estimate"
@@ -16,15 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["qpcImage"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "documentation", "specification", "reverse engineering"]
 ---
 
 # QPC image
 
-No description yet.
+Pictures for a DOS program called QPCVGA. Nothing else was found about the format.
 
 ## How to recognise it
+
+The extension is `.qpc`.
 
 Names other tools give it: `QPC Image`.
 
@@ -34,17 +36,15 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
-
 | Program | What it does |
 |---|---|
-| qpcvga (run by dexvert, dos) | original program |
+| QPCVGA (DOS) | shows the picture; dexvert runs it and takes pictures of the screen |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found.
 
 ## Samples
 
@@ -52,9 +52,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-- QPCVGA; DOS; viewer; the format owner's own
-- Where: the viewer QPCVGA.EXE is in dexvert's repository
-- Exports: screenshots only, by dexvert's script for the original viewer
+- [QPCVGA.EXE](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/dos/QPCVGA.EXE), in dexvert's repository: a viewer for DOS. It does not write the format as far as is known.
 
 ## Related formats
 
@@ -62,7 +60,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Not known.
 
 ## Open questions and notes
 

@@ -3,12 +3,12 @@ id: x-cad
 name: "X-CAD (Amiga)"
 also_known_as: []
 kinds: ["vector"]
-extensions: ["xdr"]
+extensions: ["xdr", "sym", "sft"]
 mime_types: []
 platforms: ["Amiga"]
 developers: []
-first_released: "~1989"
-date_basis: "estimate, with a sourced limit of <=1996"
+first_released: "<=1988"
+date_basis: "sourced limit: sold in a magazine of December 1988"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,21 +16,29 @@ registry_ids:
   loc: []
   dexvert: ["xCADDrawing"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "reverse engineering"]
+status: researched
+needs: ["specification", "reverse engineering"]
 ---
 
 # X-CAD (Amiga)
 
-No description yet.
+A technical drawing from X-CAD, a drawing program for the Amiga. Shops sold it by December 1988.
 
 ## How to recognise it
+
+| File | Start |
+|---|---|
+| symbols, `.sym` | `ACSY` |
+| fonts, `.sft` | `ACSF` |
+| screen menus | `ACSM` |
+
+From TrID. The start of a drawing (`.xdr`) was not found.
 
 Names other tools give it: `X-CAD Drawing`.
 
 ## Versions and variants
 
-None recorded yet.
+The program was sold in versions called Designer, Professional, 2000 and 3000. A description of the database format covers versions 1.3 and 1.4.
 
 ## What opens it
 
@@ -45,8 +53,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
-- Notes: "X-CAD Database format", 1,891 lines, versions 1.3 and 1.4
+- [X-CAD Database format](https://discmaster.textfiles.com/view/6987/CAM_CD_1.iso/files/213b.lha/XCad_DBase_Format/XCAD_DBFORMAT): the program's drawing file, for versions 1.3 and 1.4 (not checked)
 
 ## Samples
 
@@ -55,13 +62,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-- X-CAD Pro; Amiga; not stated
-- Where: "X-CAD Pro (Amiga)" on archive.org (title search)
-- Exports: DXF, IFF, PostScript and Aegis, from the program itself
+None confirmed. archive.org has items called X-CAD Pro for the Amiga.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
@@ -69,12 +74,12 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- The site with the description of the format does not allow automated readers, so the description was not read for this page.
 
 ## Sources
 
-- Date: <https://discmaster.textfiles.com/view/6987/CAM_CD_1.iso/files/213b.lha/XCad_DBase_Format/XCAD_DBFORMAT>
+- Date: <https://archive.org/stream/Ahoys_AmigaUser_Issue_4_1988-12_Ion_International_US/Ahoys_AmigaUser_Issue_4_1988-12_Ion_International_US_djvu.txt>
 - <https://discmaster.textfiles.com/view/13174/globalamigaexperience.iso/graphic/cad/xcad3000/info>
 - [dexvert: `src/format/image/xCADDrawing.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/xCADDrawing.js)
 - <https://discmaster.textfiles.com/view/6987/CAM_CD_1.iso/files/213b.lha/XCad_DBase_Format/XCAD_DBFORMAT>
-- `sources/p2/iasearch.json` (survey file; public link needed)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html)

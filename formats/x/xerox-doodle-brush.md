@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["brush"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Xerox"]
 first_released: "1980"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples", "original software"]
 ---
 
 # Xerox Doodle brush
@@ -32,31 +32,19 @@ Not recorded yet.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads, with conditions |
-| netpbm brushtopbm | decodes the picture |
+| netpbm brushtopbm | reads; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): brushtopbm
-
 ## Documentation
 
-### More links
-
-- [IEEE Bushy Tree wiki: Doodle](http://bushytree.wikia.com/wiki/Doodle)
-- [The Xerox "Star": A Retrospective](http://www.digibarn.com/friends/curbow/star/retrospect/)
-- [Dan Silva Biography](http://www.amigahistory.co.uk/dansilva.html)
-- [Xerox Star](https://en.wikipedia.org/wiki/Xerox_Star) (Discusses Xerox Dandelion)
+- [netpbm: `brushtopbm.c`](https://sourceforge.net/p/netpbm/code/HEAD/tree/trunk/converter/pbm/brushtopbm.c), source code
 
 ## Samples
 
@@ -68,11 +56,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [ILBM](../i/ilbm.md): from Deluxe Paint, by one of the authors of Doodle
 
 ## Technical specification
 
-Not written yet.
+High byte first. The header has 16 bytes: `01 00`, the width, the height, and ten bytes that the author of the netpbm reader could not explain. The length of the header is a guess, too. The pixels follow, one bit each, and each line is filled up to 16 bits. A set bit is white.
 
 What the ArchiveTeam wiki says:
 
@@ -89,3 +77,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/Xerox_Doodle_brush>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Xerox_Doodle_brush), CC0
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
+- [netpbm: `brushtopbm.c`](https://sourceforge.net/p/netpbm/code/HEAD/tree/trunk/converter/pbm/brushtopbm.c)

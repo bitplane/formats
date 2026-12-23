@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["rlc"]
 mime_types: ["image/vnd.fujixerox.edmics-rlc"]
 platforms: []
-developers: []
+developers: ["Fuji Xerox"]
 first_released: "~1988"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # Xerox EDMICS-RLC
 
-Xerox EDMICS-RLC is an image format used by some Fuji/Xerox products. Presumably, it is similar to [Xerox EDMICS-MMR](../x/xerox-edmics-mmr.md), but with some sort of [RLE](https://fileformats.archiveteam.org/wiki/run-length_encoding) compression (maybe [MH](https://fileformats.archiveteam.org/wiki/Modified_Huffman) or [MR](https://fileformats.archiveteam.org/wiki/Modified_READ)).
+A format for scanned drawings and documents from Fuji Xerox. The company registered it for its programs EDMICS 2000 and DocuFile. How it is packed is not known.
 
 ## How to recognise it
 
@@ -30,7 +30,7 @@ Files begin with bytes `53 61 6E 65`, or `52 4C 43 00`.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded. The registration gives two signatures, which may stand for two kinds.
 
 ## What opens it
 
@@ -38,11 +38,7 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-- Notes: IANA registration only
-
-### More links
-
-- [Media type registration](http://www.iana.org/assignments/media-types/image/vnd.fujixerox.edmics-rlc)
+- [Media type registration](https://www.iana.org/assignments/media-types/image/vnd.fujixerox.edmics-rlc). It says that no description has been published.
 
 ## Samples
 
@@ -54,7 +50,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Xerox EDMICS-MMR](../x/xerox-edmics-mmr.md)
 
 ## Technical specification
 

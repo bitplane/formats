@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["vector"]
 extensions: []
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Macintosh"]
+developers: ["Strider Software"]
 first_released: "1989"
 date_basis: "sourced"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["specification", "samples", "reverse engineering"]
 ---
 
 # TypeStyler
 
-TypeStyler is an extremely sophisticated yet simple and intuitive application that allows users to customize, manipulate and create special effects with any PostScript or TrueType font. (source: <https://web.archive.org/web/19961229115706/http://www.typestyler.com/>) Developed for the Macintosh by Ken Stillman (source: <https://www.facebook.com/photo?fbid=689264349659536&set=a.560349649217674>) from Strider Software (source: <http://typestyler.com/index.html>) (source: <https://www.huffpost.com/entry/the-long-haul_b_562055>) and distributed through Broderbund software for a time. Development slowed in late 1990's and re-developed in 2009 for Mac OS X (source: <https://www.macworld.com/article/218665/typestyler_11_sports_new_grunge_styles_better_documentation_lower_price.html>)
+A design file from TypeStyler, a Macintosh program by Strider Software for making fancy lettering. Broderbund sold it for a time.
 
 ## How to recognise it
 
@@ -30,7 +30,12 @@ Not recorded yet.
 
 ## Versions and variants
 
-None recorded yet.
+| Program version | File |
+|---|---|
+| 1 to 3 | one binary file |
+| 10 and 11 | a folder with the extension `.tsdx`, with a `.tsx` file inside |
+
+From the wiki.
 
 ## What opens it
 
@@ -51,7 +56,7 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
@@ -59,12 +64,12 @@ None recorded yet.
 
 ## Original software
 
-- TypeStyler 2.0; classic Mac; full program
-- Where: no copy found by title on archive.org
+- [TypeStyler 2.0](https://www.macintoshrepository.org/1755-typestyler-2-0) for the classic Macintosh
+- [TypeStyler 3 and 3.7.2](https://www.macintoshrepository.org/1063-typestyler-3-and-3-7-2) for the classic Macintosh
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
@@ -79,11 +84,10 @@ What the ArchiveTeam wiki says:
 
 ## Open questions and notes
 
-- the archive.org hits are for the Varitronics lettering machine, not the Macintosh program
-
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/TypeStyler>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/TypeStyler), CC0
 - <https://www.macintoshrepository.org/1063-typestyler-3-and-3-7-2>
 - <https://www.macintoshrepository.org/1755-typestyler-2-0>
+- <https://www.macworld.com/article/218665/typestyler_11_sports_new_grunge_styles_better_documentation_lower_price.html>

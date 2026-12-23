@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["text or character art"]
 extensions: ["tnd"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "~1994"
-date_basis: "unsourced estimate"
+platforms: ["Windows", "Linux"]
+developers: ["TundraDraw project"]
+first_released: "<=2006"
+date_basis: "sourced limit: first beta of TundraDraw, February 2006"
 registry_ids:
   just_solve: "TUNDRA"
   pronom: []
@@ -16,15 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["tundra"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: []
 ---
 
 # TUNDRA
 
-TUNDRA is one of several systems for expressing text-mode graphics using text characters and control characters setting positions and colors. [ANSI Art](../a/ansi-art.md) was the main system of this sort, but a few others were invented during the BBS era.
-
-The ansilove (and Ansilove-C and ansilove.js) open-source software can display TUNDRA among other formats.
+A picture made of text characters, with any of 16.7 million colours for each character. It comes from TundraDraw, a drawing program whose first beta came out in February 2006.
 
 ## How to recognise it
 
@@ -34,7 +32,7 @@ Names other tools give it: `TUNDRA text-mode graphics`.
 
 ## Versions and variants
 
-None recorded yet.
+One version is known. The start of the file has the number 24, for 24-bit colour. PRONOM has it as [fmt/1603](https://pronom.nationalarchives.gov.uk/fmt/1603).
 
 ## What opens it
 
@@ -43,18 +41,13 @@ None recorded yet.
 | abydosconvert | decodes the picture: marked "Yes" on its own list |
 | ansilove | decodes the picture: .TND with 24-bit colour is in its documentation |
 | textmode2png | separate converter |
+| PabloDraw | reads |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Ansilove](https://www.ansilove.org/)
-
 ## Documentation
 
-None found yet.
+- [ansilove](https://github.com/ansilove/ansilove): its source has a reader
 
 ## Samples
 
@@ -63,15 +56,16 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- [TundraDraw](https://sourceforge.net/projects/tundradraw/), free software for Windows and Linux
 
 ## Related formats
 
-None recorded yet.
+- [ANSI art](../a/ansi-art.md)
+- [XBIN](../x/xbin.md)
 
 ## Technical specification
 
-Not written yet.
+The file is a list of characters. Codes in between move the cursor or change the colours. The full list is below.
 
 What the ArchiveTeam wiki says:
 
@@ -99,8 +93,9 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: <https://sourceforge.net/p/tundradraw/news/>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/TUNDRA), CC0
 - [abydos' format list](http://snisurset.net/code/abydos/)
-- `sources/p3/misc/ansilove.md` (survey file; public link needed) (github.com/ansilove/ansilove)
+- <https://github.com/ansilove/ansilove>
 - [dexvert: `src/format/image/tundra.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/tundra.js)
+- <https://picoe.ca/products/pablodraw/>

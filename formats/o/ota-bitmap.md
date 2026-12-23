@@ -1,12 +1,12 @@
 ---
 id: ota-bitmap
 name: "OTA bitmap"
-also_known_as: []
+also_known_as: ["OTB", "Over the Air Bitmap"]
 kinds: ["raster"]
 extensions: ["otb"]
 mime_types: []
 platforms: ["Nokia phones"]
-developers: []
+developers: ["Nokia"]
 first_released: "~1997"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,48 +16,42 @@ registry_ids:
   loc: []
   dexvert: ["otaBitmap"]
 opened_by: "library"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: ["date"]
 ---
 
 # OTA bitmap
 
-OTA bitmap (Nokia Over the Air Bitmap) is a raster image format intended for use with SMS text messages.
+Small black and white pictures that Nokia made for sending to mobile phones in text messages (SMS). They belong to its Smart Messaging rules.
 
 ## How to recognise it
+
+There is no real signature. A simple file begins with `00`, the width, the height and `01`. The usual sizes are 72×28 for picture messages and 72×14 for operator logos. The extension is `.otb`. The same bytes may also be written as text, in hexadecimal.
 
 Names other tools give it: `Nokia OTA bitmap :otb:`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Smart Messaging 3.0.0 | 18 December 2000 | The revision that was read; older ones were not found | [Nokia](https://web.archive.org/web/20151028024229/https://www.csoft.co.uk/documents/sms3_0_0.pdf) (archived copy) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ImageMagick | reads and writes |
+| ImageMagick | reads and writes (OTB) |
 | image-extras | reads and writes |
 | wuimg | decodes the picture |
-| ImageMagick (via dexvert) | separate converter |
-| GIMP | separate converter |
-| XnView | named in its format list, depth unknown |
+| GIMP | used by dexvert to convert |
+| XnView | in its format list |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick) (format named OTB)
-
 ## Documentation
 
-- [Smart Messaging Specification 3.0.0](http://www.csoft.co.uk/documents/sms3_0_0.pdf)
-
-### More links
-
-- [Wikipedia article](https://en.wikipedia.org/wiki/OTA_bitmap)
+- [Smart Messaging Specification 3.0.0](https://web.archive.org/web/20151028024229/https://www.csoft.co.uk/documents/sms3_0_0.pdf), Nokia (archived copy)
+- [Wikipedia: OTA bitmap](https://en.wikipedia.org/wiki/OTA_bitmap)
 
 ## Samples
 
@@ -69,19 +63,14 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Nokia operator logo](../n/nokia-operator-logo.md), [Nokia picture message](../n/nokia-picture-message.md): files for the same phones
+- [WBMP](../w/wbmp.md): another small format for phones
 
 ## Technical specification
 
-Not written yet.
+The header has four bytes: a byte with flags, the width, the height, and the number of colours, which is 1. With a flag set, the width and height take two bytes each. The flags leave room for grey and colour, but this was never fully defined.
 
-What the ArchiveTeam wiki says:
-
-### Format
-
-In simplest form, files have a 4-byte header. The first byte is `0x00`, the second is the width, the third is the height, and the fourth is `0x01`. This defines an uncompressed bi-level image, with a maximum pixel dimension of 255.
-
-If the first byte is not zero, the file begins with one or more bytes containing flags that extend the format. The only extension that appears to be fully defined is one that allows pixel dimensions up to 65535. Incompletely-defined extensions imply that the format could support grayscale and paletted images, compression, and simple animation.
+The pixels take one bit each, and 1 is black. According to Wikipedia, a row does not begin on a new byte.
 
 ## Open questions and notes
 
@@ -93,3 +82,5 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/OTA_bitmap), CC0
 - [dexvert: `src/format/image/otaBitmap.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/otaBitmap.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 300
+- <https://en.wikipedia.org/wiki/OTA_bitmap>
+- [image-extras: `src/otb.rs`](https://github.com/ImageMagick/Website/blob/a4aba5a65b1aa7d9e671813181b1acaea0008930/src/otb.rs)

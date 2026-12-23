@@ -59,7 +59,7 @@ None found from IBM. The ArchiveTeam wiki has a description.
 - [PrepLogo](http://cd.textfiles.com/hobbesos29804/disk2/WPSUTIL/PLOGO100.ZIP) → logos.zip
   - [WARPLOGO.ZIP](http://cd.textfiles.com/hobbesos29804/disk2/SYSUTIL/WARPLOGO.ZIP) - Older version of the above?
 - <http://www.altsan.org/os2/graphics/index.html>
-- [os2logo](http://www.oldzipsarchive.dreamhosters.com/os-2/warp4-1.dsk/os2logo)
+- [os2logo](http://www.oldzipsarchive.dreamhosters.com/os-2/warp4-1.dsk/os2logo) ([archived copy](https://web.archive.org/web/20191229194721/https://oldzipsarchive.dreamhosters.com/os-2/warp4-1.dsk/os2logo))
 - [dexvert samples: os2BootLogo](https://sembiance.com/fileFormatSamples/image/os2BootLogo/)
 
 ## Original software

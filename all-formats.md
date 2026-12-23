@@ -110,7 +110,6 @@
 | 1984 | [TGA](formats/t/tga.md) | tga icb vda vst | raster | library |
 | ~1984 | [The Newsroom](formats/t/the-newsroom.md) | nsr ph bn | raster | PNGCrushCS only |
 | 1984 | [The Print Shop](formats/t/the-print-shop.md) | nam dat pnm pog | raster | open tool |
-| ~1984 | [TRS-80 Color Computer CLP / MAX / P11](formats/t/trs-80-color-computer-clp-max-p11.md) | clp max p41 pix p11 grf | raster | open tool |
 | 1985 | [ACR-NEMA 1.0 / 2.0](formats/a/acr-nema-1-0-2-0.md) | acr ima | scientific or geospatial | open tool |
 | 1985 | [Advanced Art Studio](formats/a/advanced-art-studio.md) | ocp scr win pal | raster | open tool |
 | 1985 | [Aegis Draw (Amiga)](formats/a/aegis-draw.md) | draw1 drawing | vector | nothing found |
@@ -159,6 +158,7 @@
 | 1985 | [Storyboard PIC/CAP](formats/s/storyboard-pic-cap.md) | pic cap | document, catalogue or container | open tool |
 | <=1985 | [Sun icon](formats/s/sun-icon.md) | ico icon pr cursor | icon or cursor | library |
 | ~1985 | [Tajima DST embroidery](formats/t/tajima-dst-embroidery.md) | dst | vector | open tool |
+| <=1985 | [TRS-80 Color Computer CLP / MAX / P11](formats/t/trs-80-color-computer-clp-max-p11.md) | clp max p41 pix p11 grf | raster | open tool |
 | ~1985 | [Vectorworks and MiniCAD drawing](formats/v/vectorworks-and-minicad-drawing.md) | vwx mcd sta | vector | nothing found |
 | <=1985 | [Vidcom 64](formats/v/vidcom-64.md) | vid | raster | open tool |
 | 1985 | [Windows 1.0 Cursor](formats/w/windows-1-0-cursor.md) | cur | icon or cursor | open tool |
@@ -354,8 +354,10 @@
 | <=1988 | [TelePaint/Splash graphics](formats/t/telepaint-splash-graphics.md) | ss st | raster | nothing found |
 | 1988 | [TheDraw Save File](formats/t/thedraw-save-file.md) | td tdl | text or character art | open tool |
 | >=1988 | [Verity Image](formats/v/verity-image.md) | vif | raster | closed program only |
+| <=1988 | [X-CAD (Amiga)](formats/x/x-cad.md) | xdr sym sft | vector | nothing found |
 | ~1988 | [Xerox EDMICS-MMR](formats/x/xerox-edmics-mmr.md) | mmr ed | raster | nothing found |
 | ~1988 | [Xerox EDMICS-RLC](formats/x/xerox-edmics-rlc.md) | rlc | raster | nothing found |
+| 1988 | [Xerox Presents clip art](formats/x/xerox-presents-clip-art.md) | xpp | vector | nothing found |
 | ~1988 | [XLD4](formats/x/xld4.md) | q4 q4d | raster | open tool |
 | ~1988 | [Z-machine XZIP Picture Library](formats/z/z-machine-xzip-picture-library.md) | dat | game graphics, sprite or bitmap font | open tool |
 | 1988 | [ZZ ROUGH](formats/z/zz-rough.md) | rgh | raster | open tool |
@@ -424,10 +426,7 @@
 | 1989 | [TypeStyler](formats/t/typestyler.md) |  | vector | nothing found |
 | ~1989 | [USGS ISIS2 cube](formats/u/usgs-isis2-cube.md) | cub qub | scientific or geospatial | open tool |
 | <=1989 | [Word for DOS screen capture](formats/w/word-for-dos-screen-capture.md) | scr | raster | open tool |
-| ~1989 | [X-CAD (Amiga)](formats/x/x-cad.md) | xdr | vector | nothing found |
-| ~1989-1990 | [X-Face](formats/x/x-face.md) | face xface | raster | open tool |
 | 1989 | [XBM](formats/x/xbm.md) | xbm bm | raster | library |
-| ~1989 | [Xerox Presents clip art](formats/x/xerox-presents-clip-art.md) | xpp | vector | nothing found |
 | ~1989 | [Xim](formats/x/xim.md) | xim | raster | library |
 | 1989 | [XPM](formats/x/xpm.md) | xpm pm c h | raster | library |
 | <=1989 | [YBM](formats/y/ybm.md) | bm | raster | library |
@@ -580,6 +579,7 @@
 | ~1990 | [WinFax Cover Page](formats/w/winfax-cover-page.md) | cvp | fax or scanned page | nothing found |
 | ~1990 | [WinFax Fax Image](formats/w/winfax-fax-image.md) | fxr fxs fxm | fax or scanned page | PNGCrushCS only |
 | ~1990 | [Worldport Fax](formats/w/worldport-fax.md) | wfx | fax or scanned page | closed program only |
+| <=1990 | [X-Face](formats/x/x-face.md) | face xface | raster | open tool |
 | ~1990 | [Xionics SMP](formats/x/xionics-smp.md) | smp | fax or scanned page | PNGCrushCS only |
 | ~1990 | [XL-Paint](formats/x/xl-paint.md) | xlp max raw | raster | open tool |
 | <=1990 | [XVT-Draw](formats/x/xvt-draw.md) | vtd | vector | nothing found |
@@ -857,6 +857,7 @@
 | 1993 | [Windows Animated Cursor](formats/w/windows-animated-cursor.md) | ani | icon or cursor | open tool |
 | ?1993 | [WinMiPS](formats/w/winmips.md) | pic | scientific or geospatial | open tool |
 | ~1993 | [WSQ](formats/w/wsq.md) | wsq | raster | library |
+| <=1993 | [XGA (Falcon)](formats/x/xga-falcon.md) | xga | raster | open tool |
 | ~1993 | [XV thumbnail](formats/x/xv-thumbnail.md) | p7 | raster | library |
 | <=1993 | [Young Picasso](formats/y/young-picasso.md) | yp | raster | open tool |
 | ~1994 | [ABC FlowCharter chart](formats/a/abc-flowcharter-chart.md) | af3 abc af2 aft afp afw | vector | nothing found |
@@ -921,12 +922,10 @@
 | 1994 | [SmartDraw](formats/s/smartdraw.md) | sdr sdt | vector | nothing found |
 | ~1994 | [TCW (TurboCAD Windows)](formats/t/tcw-turbocad-windows.md) | tcw | vector | AI-written decoder only |
 | 1994 | [TIM (PlayStation graphics)](formats/t/tim-playstation-graphics.md) | tim | texture | library |
-| ~1994 | [TUNDRA](formats/t/tundra.md) | tnd | text or character art | open tool |
 | ~1994 | [VariCAD drawing](formats/v/varicad-drawing.md) | dwb bkb | vector | nothing found |
 | ~1994 | [Visual CADD drawing and symbol](formats/v/visual-cadd-drawing-and-symbol.md) | vcd vcs | vector | nothing found |
 | 1994 | [VRML / X3D textures and scenes](formats/v/vrml-x3d-textures-and-scenes.md) | wrl | vector | open tool |
 | ~1994 | [Winzle Puzzle](formats/w/winzle-puzzle.md) | wzl | raster | open tool |
-| ~1994 | [XGA (Falcon)](formats/x/xga-falcon.md) | xga | raster | open tool |
 | ~1994 | [ZBR (Zoner Zebra)](formats/z/zbr-zoner-zebra.md) | zbr | vector | nothing found |
 | ?1995 | [2DL](formats/0-9/2dl.md) | 2dl | vector | nothing found |
 | ?1995 | [AAA logo](formats/a/aaa-logo.md) | bpr | raster | closed program only |
@@ -1172,7 +1171,7 @@
 | ~1997 | [Vue d'Esprit VOB](formats/v/vue-d-esprit-vob.md) | vob mat | raster | closed program only |
 | ~1997 | [Webshots picture](formats/w/webshots-picture.md) | wbz wb1 wbd wbc wbp | raster | open tool |
 | 1997 | [Xar (vector graphics)](formats/x/xar-vector-graphics.md) | xar web | vector | open tool |
-| ~1997 | [XCF](formats/x/xcf.md) | xcf xcfgz xcfbz2 | raster | library |
+| 1997 | [XCF](formats/x/xcf.md) | xcf xcfgz xcfbz2 | raster | library |
 | <=1997 | [XIFF](formats/x/xiff.md) | xif | fax or scanned page | nothing found |
 | ~1998 | [3i SlideBook](formats/0-9/3i-slidebook.md) | sld sldy sldyz | scientific or geospatial | open tool |
 | ?1998 | [AirNav ANV](formats/a/airnav-anv.md) | anv | scientific or geospatial | PNGCrushCS only |
@@ -1537,6 +1536,7 @@
 | 2006 | [Sony ARW](formats/s/sony-arw.md) | arw | camera raw | library |
 | ~2006 | [SymbOS graphic](formats/s/symbos-graphic.md) | sgx | raster | open tool |
 | ?2006 | [TAP (Tencent)](formats/t/tap-tencent.md) | tap | raster | open tool |
+| <=2006 | [TUNDRA](formats/t/tundra.md) | tnd | text or character art | open tool |
 | ~2006 | [Unreal Engine Texture2D](formats/u/unreal-engine-texture2d.md) | uasset texture2d | texture | open tool |
 | 2006 | [V.Flash PTX](formats/v/v-flash-ptx.md) | ptx | raster | open tool |
 | ~2006 | [Weresc CADE drawing](formats/w/weresc-cade-drawing.md) | dtc | vector | nothing found |
@@ -1697,7 +1697,7 @@
 | 2018 | [FUIF](formats/f/fuif.md) | fuif | raster | open tool |
 | ~2018 | [Godot texture (STEX / CTEX)](formats/g/godot-texture.md) | stex ctex | texture | open tool |
 | 2018 (draft) | [Naïve Image Formats](formats/n/na-ve-image-formats.md) | nie nii nia | raster | open tool |
-| ~2018 | [Turbo Rascal Syntax Error](formats/t/turbo-rascal-syntax-error.md) | flf | raster | open tool |
+| 2018 to 2019 | [Turbo Rascal Syntax Error](formats/t/turbo-rascal-syntax-error.md) | flf | raster | open tool |
 | <=2018 | [Zpng](formats/z/zpng.md) | zpng | raster | open tool |
 | 2019 | [AVIF image sequence](formats/a/avif-image-sequence.md) | avifs | animation | library |
 | 2019 | [Basis Universal](formats/b/basis-universal.md) | basis | texture | open tool |

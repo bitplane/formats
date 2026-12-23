@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["txs"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # TXS
@@ -26,11 +26,11 @@ TXS is a graphics format for the Atari 8-bit line of computers. Little is known 
 
 ## How to recognise it
 
-Not recorded yet.
+The file always has 262 bytes and starts with `FF FF 00 06 FF 06` (hex).
 
 ## Versions and variants
 
-None recorded yet.
+None recorded. A similar format, `.tx0`, has 257 bytes and no program header.
 
 ## What opens it
 
@@ -40,15 +40,9 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-None found yet.
+The layout comes from RECOIL.
 
 ## Samples
 
@@ -60,15 +54,15 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+The first six bytes are the header of an Atari program file. Then come 256 bytes, one for each block of a 16x16 picture. Each value from 0 to 15 is a shade of gray. From [RECOIL's `recoil.fu`, line 16755](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L16755).
 
 ## Open questions and notes
 
-None recorded yet.
+- The program that made these files was not found.
 
 ## Sources
 

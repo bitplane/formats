@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["qdv"]
 mime_types: []
 platforms: ["Macintosh"]
-developers: []
+developers: ["Steve Blackstock"]
 first_released: "1987"
 date_basis: "sourced"
 registry_ids:
@@ -16,53 +16,39 @@ registry_ids:
   loc: []
   dexvert: ["gifferQDV"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["documentation"]
 ---
 
 # QDV (Giffer)
 
-QDV is a raster image format associated with Giffer, an image viewer for Macintosh developed by Steve Blackstock.
-
-According to the documentation, "QDV format is a simple color image storage format I [Stephen Blackstock] developed which does not use compression. You normally won't ever need to use it."
+Pictures with up to 256 colours from Giffer, a picture viewer for the Macintosh by Steve Blackstock. The author wrote that people would normally not need it.
 
 ## How to recognise it
+
+There is no signature. The extension is `.qdv`.
 
 Names other tools give it: `deark: qdv`, `Qdv :qdv:`.
 
 ## Versions and variants
 
-None recorded yet.
+Only one is known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
+| deark | decodes the picture; its source warns that it is based on reverse engineering and may be wrong |
 | wuimg | decodes the picture |
-| deark | decodes the picture: "based on reverse engineering, and may be incorrect or incomplete" |
-| XnView | named in its format list, depth unknown |
-| konvertor (run by dexvert, win7) | named in its format list, depth unknown |
-| imageAlchemy (run by dexvert, dos) | another old program |
+| XnView | in its format list, as "Qdv (Random Dot Software)" |
+| Konvertor | used by dexvert to convert |
+| Image Alchemy (DOS) | used by dexvert to convert |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- Giffer
-  - [GIFER112.CPT](http://cd.textfiles.com/garbo/MAC/GIF/GIFER112.CPT)
-  - [GIFFER.HQX](http://cd.textfiles.com/gifsgalore/VIEWERS/MAC/GIFFER.HQX)
-  - [GIFFER.SEA](http://cd.textfiles.com/bestofbus/VIEWERS/MACVIEW/GIFFER.SEA)
-  - [GIFFER.SIT](http://cd.textfiles.com/carousel344/MACTOSH/APPL/GIFFER.SIT)
-- [Image Alchemy](https://fileformats.archiveteam.org/wiki/Image_Alchemy)
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) (Might only support files with exactly 256 colors.)
-- [deark](https://entropymine.com/deark/)
-
 ## Documentation
 
-None found yet.
+None found, except what the program's own text says.
 
 ## Samples
 
@@ -70,32 +56,29 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+Giffer for the Macintosh. The wiki names it as software for this format:
+
+- [GIFER112.CPT](http://cd.textfiles.com/garbo/MAC/GIF/GIFER112.CPT)
+- [GIFFER.HQX](http://cd.textfiles.com/gifsgalore/VIEWERS/MAC/GIFFER.HQX)
+- [GIFFER.SEA](http://cd.textfiles.com/bestofbus/VIEWERS/MACVIEW/GIFFER.SEA)
+- [GIFFER.SIT](http://cd.textfiles.com/carousel344/MACTOSH/APPL/GIFFER.SIT)
 
 ## Related formats
 
-None recorded yet.
+- [QDV (Random Dot Software)](../q/qdv-random-dot-software.md): perhaps the same format under another name
 
 ## Technical specification
 
-Not written yet.
+From deark's source:
 
-What the ArchiveTeam wiki says:
-
-### Disambiguation
-
-Some lists include an image format called "QDV (Random Dot Software)". It is not clear whether that is a distinct format, or even whether it exists at all. See [QDV (Random Dot Software)](../q/qdv-random-dot-software.md) for more information.
-
-Other programs named "Giffer" exist, such as 
-[this one](https://itunes.apple.com/us/app/giffer-animated-gif-maker-app/id416952536) by Taber Buhl, and [this one](http://cd.textfiles.com/crawlycrypt2/graphics/giffer/) by Eric Gisin.
-
-### Format details
-
-QDV appears to have a 5-byte header with no signature, followed by the palette, followed by the image data (always 1 byte/pixel?).
+- the width and the height, 2 bytes each, big-endian
+- the number of colours less 1, one byte
+- the palette, 3 bytes for each colour
+- the pixels, one byte each, not packed
 
 ## Open questions and notes
 
-None recorded yet.
+- Other programs are also called Giffer: [one by Taber Buhl](https://itunes.apple.com/us/app/giffer-animated-gif-maker-app/id416952536) and [one by Eric Gisin](http://cd.textfiles.com/crawlycrypt2/graphics/giffer/).
 
 ## Sources
 
