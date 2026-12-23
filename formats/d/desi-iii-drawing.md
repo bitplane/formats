@@ -6,7 +6,7 @@ kinds: ["vector"]
 extensions: ["din", "bin"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["H. Marien"]
 first_released: "~1990"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["desiIIIDrawing"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # DESI-III drawing
 
-No description yet.
+The drawing file of DESI-III, a free 2D CAD program for DOS by H. Marien.
 
 ## How to recognise it
 
-Not recorded yet.
+Extensions `.din` and `.bin`. Files begin with the text `DESI-III-BIN-V` and a version (TrID, from 7 files).
 
 ## Versions and variants
 
-None recorded yet.
+The version number follows the signature, but no list of versions was found.
 
 ## What opens it
 
@@ -38,7 +38,7 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-None found yet.
+- [The program's home page, archived 2006](https://web.archive.org/web/20060117025912/http://users.pandora.be/desi-iii/index.html), in five languages; the pages opened say nothing about the file
 
 ## Samples
 
@@ -46,8 +46,7 @@ None found yet.
 
 ## Original software
 
-- DESI-III 6.03; DOS; full program, freeware
-- Where: freeware, 6.03, packaged with FreeDOS
+- DESI-III 6.03; DOS; freeware; packaged with [FreeDOS 1.1](https://sunsite2.icm.edu.pl/packages/freedos/distributions/1.1/repos/pkg-info/desi3.txt)
 - Best starting point available: a program that writes it
 
 ## Related formats
@@ -60,7 +59,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- begins with the text "DESI-III-BIN-V" and a version
+Searched the web and GitHub for the format; only signature lists came up.
 
 ## Sources
 

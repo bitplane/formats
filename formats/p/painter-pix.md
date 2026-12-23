@@ -22,7 +22,7 @@ needs: ["date", "versions"]
 
 # Painter PIX
 
-`PREVIEW.PIX` is a file that early versions of [Painter](../p/painter-riff.md) made in a folder of pictures, holding a thumbnail of each one. Painter showed the thumbnail when opening a file ([CGSociety forum](http://forums.cgsociety.org/t/how-to-preview-painter-files/1017453/3), by way of the ArchiveTeam wiki).
+`PREVIEW.PIX` is a file that early versions of [Painter](../p/painter-riff.md) made in a folder of pictures, holding a thumbnail of each one. Painter showed the thumbnail when opening a file ([CGSociety forum](https://web.archive.org/web/20250930221940/https://www.domestika.org/en/courses/category/13-3d-animation) (archived copy), by way of the ArchiveTeam wiki).
 
 ## How to recognise it
 

@@ -3,10 +3,10 @@ id: deltavision
 name: "DeltaVision"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: ["dv"]
+extensions: ["dv", "r3d"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Applied Precision"]
 first_released: "~1993"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,38 +16,35 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # DeltaVision
 
-DeltaVision is a format used for microscopy images from Applied Precision, used in health care.
+DeltaVision is the image file of the DeltaVision microscopes and their softWoRx software, by Applied Precision. It holds stacks of pictures over depth, time and wavelength, and is based on the [MRC](../m/mrc-medical-research-council.md) format.
 
 ## How to recognise it
 
-Not recorded yet.
+Extensions `.dv` and `.r3d`; also `.r3d_d3d` for processed stacks. A 16-bit value at offset 96 is `C0 A0` (little-endian file) or `A0 C0` (big-endian). Bio-Formats also checks that offset 208 does not hold `MAP`, which marks an MRC file.
 
 ## Versions and variants
 
-None recorded yet.
+Bio-Formats knows an older and a newer header, told apart by a type number (100 for the newer one), and a separate variant with the extension `.rcpnl`, which needs its own reader.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Bio-Formats | decodes the picture: its source reads the pixels |
+| Bio-Formats | decodes the picture: all planes, with the metadata from the two optional log files; read only |
+| Deltavision Opener, DV Loader (ImageJ plugins) | listed by the ArchiveTeam wiki; not checked |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-### More links
-
-- [softWorx Imaging Workstation User's Manual Revision F](http://www.cbmg.umd.edu/files/cbmg/corelab/softWoRx%20Imaging%20Workstation%20User%20Manual%2004-720103-000%20rev%20F.pdf)
-- [Deltavision Opener](http://rsb.info.nih.gov/ij/plugins/track/delta.html)
-- [DV Loader](http://www.embl.de/eamnet/html/dv_loader.html)
-- [Some info on DeltaVision format](http://www.openmicroscopy.org/site/support/bio-formats5/formats/deltavision.html)
+- [Bio-Formats: DeltaVision](https://bio-formats.readthedocs.io/en/stable/formats/deltavision.html), which says a DV specification exists but does not link it
+- [DeltavisionReader.java](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/DeltavisionReader.java) documents the header in code
 
 ## Samples
 
@@ -59,18 +56,19 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [MRC (Medical Research Council)](../m/mrc-medical-research-council.md): the format it is based on
 
 ## Technical specification
 
-Not written yet.
+From Bio-Formats: byte order varies. A header of 1,024 bytes, then an extended header whose size is given at offset 92, then uncompressed planes. The number of wavelengths is at offset 196. Depth, wavelength and time planes come in one of several orders set in the header. The extended header holds numbers for each plane, such as time, position and exposure.
 
 ## Open questions and notes
 
-None recorded yet.
+The links to the softWoRx manual and plugins come from the ArchiveTeam wiki and were not opened.
 
 ## Sources
 
-- Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DeltaVision), CC0
-- `sources/p3/bf/DeltavisionReader.java` (survey file; public link needed) (github.com/ome/bioformats)
+- Date: no source
+- [Bio-Formats: DeltaVision](https://bio-formats.readthedocs.io/en/stable/formats/deltavision.html)
+- [Bio-Formats: `DeltavisionReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/DeltavisionReader.java)

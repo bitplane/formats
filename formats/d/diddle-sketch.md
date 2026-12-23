@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # Diddle sketch
@@ -32,26 +32,25 @@ The ASCII string "`DIDL`" appears at offset 64.
 
 ## Versions and variants
 
-None recorded yet.
+| File | Contents | Source |
+|---|---|---|
+| `DiddleDB.pdb` | unnamed scratch sketches | Netpbm |
+| `DiddleIDB.pdb` | saved sketches with names | Netpbm |
+
+[DiddleBug sketch](../d/diddlebug-sketch.md) is a later program with its own packed format.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| netpbm ddbugtopbm | separate converter |
+| Netpbm ddbugtopbm | decodes the picture: every sketch in the database, written as PBM files; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): ddbugtopbm ([documentation](http://netpbm.sourceforge.net/doc/ddbugtopbm.html))
-- <http://www.palmopensource.com/software/> → [diddle-1.23.tar.gz](http://www.palmopensource.com/software/diddle-1.23.tar.gz)
-
 ## Documentation
 
-None found yet.
+- [ddbugtopbm manual](https://netpbm.sourceforge.net/doc/ddbugtopbm.html)
+- [ddbugtopbm source](https://sourceforge.net/p/netpbm/code/HEAD/tree/trunk/converter/pbm/ddbugtopbm.c)
 
 ## Samples
 
@@ -59,15 +58,16 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [diddle-1.23.tar.gz](http://www.palmopensource.com/software/diddle-1.23.tar.gz), from [palmopensource.com](http://www.palmopensource.com/software/) (links from the ArchiveTeam wiki, not opened)
 
 ## Related formats
 
-- [DiddleBug sketch](../d/diddlebug-sketch.md)
+- [DiddleBug sketch](../d/diddlebug-sketch.md): based on Diddle, but packed
+- [Doodle (Atari)](../d/doodle-atari.md) and [Doodle! (C64)](../d/doodle-c64.md) are unrelated; Diddle grew out of [Doodle for PalmOS](https://elf.org/doodle/)
 
 ## Technical specification
 
-Not written yet.
+A Palm database: a header, a list of record positions, then the records. Each sketch starts with 3,200 bytes of plain 1-bit pixels, 160 by 160, followed by its name if it has one.
 
 ## Open questions and notes
 
@@ -78,3 +78,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/Diddle_sketch>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Diddle_sketch), CC0
 - <https://netpbm.sourceforge.net/doc/ddbugtopbm.html>
+- [ddbugtopbm source](https://sourceforge.net/p/netpbm/code/HEAD/tree/trunk/converter/pbm/ddbugtopbm.c)

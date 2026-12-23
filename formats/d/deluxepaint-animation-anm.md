@@ -5,48 +5,53 @@ also_known_as: []
 kinds: ["animation"]
 extensions: ["anm"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "~1989"
-date_basis: "unsourced estimate"
+platforms: ["DOS"]
+developers: ["Electronic Arts"]
+first_released: "1989"
+date_basis: "sourced"
 registry_ids:
-  just_solve: ""
-  pronom: []
-  wikidata: []
+  just_solve: "DeluxePaint Animation"
+  pronom: ["fmt/1363"]
+  wikidata: ["Q27978744"]
   loc: []
   dexvert: ["deluxePaintAnimation"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["original software"]
 ---
 
 # DeluxePaint Animation ANM
 
-No description yet.
+The animation file of DeluxePaint Animation, Electronic Arts' MS-DOS paint and animation program, which was adapted from Deluxe Paint. Games such as Duke Nukem 3D and Shadow Warrior also used it for cut scenes. It is not the Amiga's IFF [ANIM](https://fileformats.archiveteam.org/wiki/ANIM).
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.anm`. Files begin with `LPF ` followed by `00 01`, and have `ANIM` at offset 16.
 
 ## Versions and variants
 
-None recorded yet.
+Only one kind of file is known: 320 by 200 pixels in 256 colours. The header has fields for a variant, a version and other pixel types that were reserved for later use.
+
+PRONOM: [fmt/1363](https://pronom.nationalarchives.gov.uk/fmt/1363). Its signature fits, but its description (text files with bones of a 3D model) belongs to some other `.anm` format.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ffmpeg | decodes the picture: unknown record types refused |
+| ffmpeg | decodes the picture: 256 pages at most, unknown record types refused; read only |
+| Showanim | listed by the ArchiveTeam wiki: a simple DOS player with source code |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/main/SUPPORTED.md>
+- [MultimediaWiki: DeluxePaint Animation](https://wiki.multimedia.cx/index.php/DeluxePaint_Animation): full header and page layout, rescued from a page that has gone
+- [ArchiveTeam wiki: DeluxePaint Animation](https://fileformats.archiveteam.org/wiki/DeluxePaint_Animation)
 
 ## Samples
 
-None recorded yet.
+- <http://samples.mplayerhq.hu/game-formats/anm/>
+- [dexvert samples: deluxePaintAnimation](https://sembiance.com/fileFormatSamples/video/deluxePaintAnimation/)
 
 ## Original software
 
@@ -54,11 +59,15 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [ILBM](../i/ilbm.md): Deluxe Paint's still picture format
 
 ## Technical specification
 
-Not written yet.
+Little-endian. From MultimediaWiki:
+
+- A header of 2,816 bytes: `LPF `, page and record counts, `ANIM`, width, height, flags, frame count and frames per second (128 bytes); 128 bytes of colour cycling; a palette of 256 four-byte entries; a table of 256 six-byte page entries.
+- Then "large pages" of 64 KB, which can be out of order. Each has its first record number, record count, byte count, and a list of record lengths.
+- One record is one frame, stored as its difference from the frame before, packed with a run, skip and dump scheme. An extra last record can lead from the last frame back to the first.
 
 ## Open questions and notes
 
@@ -66,5 +75,8 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
 - [ffmpeg: `libavcodec/anm.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/anm.c)
+- Date: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DeluxePaint_Animation)
+- [MultimediaWiki](https://wiki.multimedia.cx/index.php/DeluxePaint_Animation)
+- [FFmpeg: `libavformat/anm.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/anm.c)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (DeluxePaint Animation)

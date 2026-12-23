@@ -3,12 +3,12 @@ id: dgn-microstation-intergraph
 name: "DGN (MicroStation / Intergraph)"
 also_known_as: []
 kinds: ["vector"]
-extensions: ["dgn"]
+extensions: ["dgn", "cel", "dgnlib"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "~1984"
-date_basis: "estimate, with a sourced limit of <=1984"
+developers: ["Intergraph", "Bentley Systems"]
+first_released: "<=1985"
+date_basis: "estimate, with a sourced limit of <=1985"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,33 +16,44 @@ registry_ids:
   loc: []
   dexvert: ["unsupported"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # DGN (MicroStation / Intergraph)
 
-No description yet.
+DGN ("design") is the drawing file of Intergraph's IGDS and Bentley's MicroStation CAD programs. Two quite different formats share the name: the older one Intergraph published as ISFF, now called V7, and the V8 format Bentley brought out in 2000. It is used for buildings, roads, plants and maps.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.dgn`; also `.cel` for cell libraries and `.dgnlib` for V8 libraries. From TrID:
+
+- V7: starts with `08 09 FE 02`, or `C8 09 FE 02` in one variant; cell libraries start with `08 05 17 00`
+- V8: a Microsoft compound file, starting with `D0 CF 11 E0 A1 B1 1A E1`
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| V7 (ISFF) | specification published in the late 1980s | drawing as a chain of numbered binary elements | [Wikipedia: DGN](https://en.wikipedia.org/wiki/DGN) |
+| V8 | 2000 | new inner structure in a compound file, holding several models | [Wikipedia: DGN](https://en.wikipedia.org/wiki/DGN), TrID |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GDAL vector driver DGN (V7) | decodes the picture |
+| Bentley MicroStation | original program: reads and writes |
+| DGNLib (C++, MIT/X licence) | V7: most 2D and 3D elements and colour tables; reads, with basic writing; no V8 |
+| GDAL vector driver DGN | V7, built on DGNLib |
+| GDAL vector driver DGNv8 | V8, reads and writes; needs the Open Design Alliance's closed library |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/DGN>
+- [ISFF/DGN file format](http://dgnlib.maptools.org/dgn.html), tidied and extended by Frank Warmerdam; also the [original text](http://dgnlib.maptools.org/isff.txt)
+- [MicroStation 95 ISFF description](http://dgnlib.maptools.org/dl/ref18.pdf) (PDF)
+- [Wikipedia: DGN](https://en.wikipedia.org/wiki/DGN)
 
 ## Samples
 
@@ -50,7 +61,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- MicroStation, Bentley Systems, commercial
 
 ## Related formats
 
@@ -58,13 +69,18 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+V7 is a sequence of binary elements of varying length. The first three hold the file's settings and drawing begins with the fourth. Each element has a type number: 3 for a line, 4 for a line string, 6 for a shape, 15 for an ellipse, 16 for an arc, 17 for text, 2 for a cell, 21 to 28 for B-splines, 87 and 88 for raster pictures. The layout of each is given in the ISFF document.
+
+V8 has no public layout that was found.
 
 ## Open questions and notes
 
-None recorded yet.
+The start year was not found. MicroStation 1.0 could already read DGN files in 1985 (Wikipedia), so the format is at least that old; Intergraph's IGDS used it before that.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/MicroStation>
 - <https://gdal.org/en/stable/drivers/vector/dgn.html>
+- [DGNLib](http://dgnlib.maptools.org/)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Bentley MicroStation CAD drawing)
+- [GDAL: DGNv8](https://gdal.org/en/stable/drivers/vector/dgnv8.html)

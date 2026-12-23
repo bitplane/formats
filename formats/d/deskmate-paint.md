@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["pnt"]
 mime_types: []
 platforms: ["TRS-80/Tandy"]
-developers: []
+developers: ["Tandy"]
 first_released: "1986"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["deskMatePaint"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["original software"]
 ---
 
 # DeskMate Paint
@@ -36,24 +36,23 @@ Names other tools give it: `DeskMate Paint image`, `DeskMate Paint Alt`, `deark:
 
 ## Versions and variants
 
-None recorded yet.
+| Program | Date | What changed | Source |
+|---|---|---|---|
+| Personal DeskMate | late 1986 | first version with Paint | [timeline](http://toastytech.com/guis/pdm3.html), ArchiveTeam wiki |
+| Personal DeskMate 2 | late 1987 | full 16-colour "Canvas" screen | timeline |
+| DeskMate 3 | 1988 | Paint replaced by Draw | timeline |
+
+Files are plain or packed; both kinds have the same size of picture.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture |
+| deark | decodes the picture: plain and packed |
 | RECOIL | decodes the picture: plain or packed 312 by 176 in 16 colours |
+| Tom's Viewer | listed by the ArchiveTeam wiki; not checked |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
@@ -75,11 +74,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [DeskMate Draw](../d/deskmate-draw.md): vector format of the program that replaced Paint
 
 ## Technical specification
 
-Not written yet.
+From deark: 22 bytes of header, then a picture of 312 by 176 pixels at 4 bits per pixel, two pixels to a byte, in the standard 16 PC colours. If the file is not exactly the size of a plain picture, the data is packed as pairs of bytes: a value and how many times to repeat it. There is no palette in the file.
 
 ## Open questions and notes
 
@@ -91,3 +90,5 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DeskMate_Paint), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 211
 - [recoil: `recoil.fu` line 20607](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L20607)
+- [DeskMate timeline](http://toastytech.com/guis/pdm3.html)
+- [deark: `modules/misc2.c` line 1822](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c#L1822)

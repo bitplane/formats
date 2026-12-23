@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["ap3", "apv", "dgi", "dgp", "ilc", "esc", "pzm"]
 mime_types: []
 platforms: ["Atari 8-bit"]
-developers: []
-first_released: "1987"
-date_basis: "sourced"
+developers: ["Volker Eloesser"]
+first_released: "~1990"
+date_basis: "unsourced estimate"
 registry_ids:
   just_solve: "Digi Paint"
   pronom: []
@@ -16,42 +16,37 @@ registry_ids:
   loc: []
   dexvert: ["digiPaint"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # Digi Paint
 
-Digi Paint is a graphics program for the Atari published by NewTek.
+Digi Paint is a paint program for Atari 8-bit computers by Volker Eloesser. Its pictures mix two screens, one for brightness and one for colour, to show many shades.
 
 ## How to recognise it
 
-Files are exactly 15360 or 15362 bytes long (except `.ap3` files are 15872 bytes long
+No signature. Files are exactly 15,360 or 15,362 bytes long, or 15,872 for some `.ap3` files. Several extensions are used for the same layout.
 
 ## Versions and variants
 
-None recorded yet.
+| Size | Difference | Source |
+|---|---|---|
+| 15,360 bytes | two frames of 7,680 bytes | RECOIL |
+| 15,362 bytes | the same with two more bytes at the end | RECOIL |
+| 15,872 bytes | 512 bytes between the frames | RECOIL |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: brightness and hue frames blended, 15,360 to 15,872 bytes |
+| RECOIL | decodes the picture: brightness and hue frames blended; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [Digi Paint 1.0](https://atarionline.pl/v01/index.php?ct=utils&sub=2.%20Grafika&tg=Digi%20Paint#Digi%20Paint)
-- <http://www.computinghistory.org.uk/det/27283/Digi-Paint-3-from-NewTek/>
+- [AtariOnline: Digi Paint](https://atarionline.pl/v01/index.php?ct=utils&sub=2.%20Grafika&tg=Digi%20Paint#Digi%20Paint)
 
 ## Samples
 
@@ -59,7 +54,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- Digi Paint 1.0 (German), on [AtariOnline](https://atarionline.pl/v01/index.php?ct=utils&sub=2.%20Grafika&tg=Digi%20Paint#Digi%20Paint)
 
 ## Related formats
 
@@ -67,14 +62,14 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Uncompressed, no palette. Two frames, one after the other: one in graphics mode 9 (16 brightness levels) and one in mode 11 (hues). Each has 192 lines of 40 bytes. Brightness and hue alternate from line to line on two screens, and the screens are shown in turn so that they blend together.
 
 ## Open questions and notes
 
-None recorded yet.
+The ArchiveTeam wiki says the program was published by NewTek in 1987. NewTek's Digi-Paint is an Amiga program; the Atari 8-bit one that these files belong to is credited to Volker Eloesser by AtariOnline, which dates it only "199x".
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/Digi_Paint>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Digi_Paint), CC0
 - [recoil: `recoil.fu` line 17719](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L17719)
+- Date and author: [AtariOnline](https://atarionline.pl/v01/index.php?ct=utils&sub=2.%20Grafika&tg=Digi%20Paint#Digi%20Paint) ("199x")

@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["dgi"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["Basi Angulo", "Dion Kraft"]
 first_released: "1986"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["dgi"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["original software"]
 ---
 
 # DGI (Digi-Pic)
@@ -36,26 +36,17 @@ Names other tools give it: `Digi-Pic 2`, `deark: dgi`.
 
 ## Versions and variants
 
-None recorded yet.
+The wiki knows two Digi-Pic releases; only the second used DGI. No versions of the file are known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture: puts the four interlaced quadrants together at 640 x 400 with the CGA palette |
-| dgiwind (run by dexvert, dos) | another old program |
+| deark | decodes the picture: puts the four interlaced quarters together at 640 by 400 with the CGA palette |
+| [Turbo DiGI](http://cd.textfiles.com/carousel344/003/TURBODGI.ZIP), [CGADGI](http://cd.textfiles.com/carousel344/015/CGADGI.ZIP), EGADGI, DGIWIND | old DOS viewers |
+| [DGIMAC.EXE](http://cd.textfiles.com/carousel344/003/CONV125.ZIP) | old DOS converter to MacPaint |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [TURBODGI.ZIP](http://cd.textfiles.com/carousel344/003/TURBODGI.ZIP): Turbo DiGI Vision Display Utility, a viewer for DOS by Basi Angulo
-- [CGADGI.ZIP](http://cd.textfiles.com/carousel344/015/CGADGI.ZIP): Viewer for DOS
-- <https://archive.org/details/shareware-grab-bag> → Shareware_Grab_Bag_1988.zip → 008/egadgi.arc:  Viewer for DOS
-- [CONV125.ZIP](http://cd.textfiles.com/carousel344/003/CONV125.ZIP) → DGIMAC.EXE: MS-DOS utility to convert DGI to [MacPaint](../m/macpaint.md) format
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
@@ -82,7 +73,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+No header. 2 bits per pixel, four pixels to a byte. The only marker is the 8 bytes in the middle of the file.
 
 What the ArchiveTeam wiki says:
 

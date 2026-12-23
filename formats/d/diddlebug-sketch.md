@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["pdb"]
 mime_types: []
 platforms: ["Palm OS"]
-developers: []
+developers: ["Mitch Blevins", "Peter Putzer"]
 first_released: "1999"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # DiddleBug sketch
@@ -34,27 +34,20 @@ The string "`Data`" probably appears at offset 60, though this has not been conf
 
 ## Versions and variants
 
-None recorded yet.
+Netpbm's reader was tested with files from DiddleBug 2.50; its author expected later versions and 2.15 to work too.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| netpbm ddbugtopbm | decodes the picture: every sketch in the Palm database |
+| Netpbm ddbugtopbm | decodes the picture: every sketch in the database, written as PBM files; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): ddbugtopbm ([documentation](http://netpbm.sourceforge.net/doc/ddbugtopbm.html))
-- [DiddleBug](http://diddlebug.sourceforge.net/)
-- <http://www.palmopensource.com/software/> → [diddlebug-2.15.zip](http://www.palmopensource.com/software/diddlebug-2.15.zip), [diddlebug-source-2.15.tar.gz](http://www.palmopensource.com/software/diddlebug-source-2.15.tar.gz)
-
 ## Documentation
 
-None found yet.
+- [ddbugtopbm manual](https://netpbm.sourceforge.net/doc/ddbugtopbm.html)
+- [ddbugtopbm source](https://sourceforge.net/p/netpbm/code/HEAD/tree/trunk/converter/pbm/ddbugtopbm.c), with the unpacking code from DiddleBug itself
 
 ## Samples
 
@@ -62,7 +55,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [DiddleBug](http://diddlebug.sourceforge.net/), open source (GPL); writes the format
 
 ## Related formats
 
@@ -70,7 +63,11 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+A Palm database with one record per sketch. The picture is 160 by 160 pixels, 1 bit each, 1 for black. It is packed by bytes with one control byte at a time:
+
+- top bit clear: a run of white bytes, length in the low 7 bits plus 1
+- top bits `10`: a run of black bytes, length in the low 6 bits plus 1
+- top bits `11`: that many bytes (low 6 bits plus 1) follow as they are
 
 ## Open questions and notes
 
@@ -80,4 +77,5 @@ None recorded yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/DiddleBug_sketch>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DiddleBug_sketch), CC0
-- `sources/p3/netpbm/ddbugtopbm.html` (survey file; public link needed)
+- [ddbugtopbm source](https://sourceforge.net/p/netpbm/code/HEAD/tree/trunk/converter/pbm/ddbugtopbm.c)
+- [DiddleBug home page](http://diddlebug.sourceforge.net/)

@@ -83,7 +83,6 @@
 | 1984 | [Blazing Paddles](formats/b/blazing-paddles.md) | pi wnd | raster | open tool |
 | ~1984 | [CCITT Group 4](formats/c/ccitt-group-4.md) |  | fax or scanned page | library |
 | 1984 | [ComputerEyes](formats/c/computereyes.md) | ce1 ce2 ce3 | raster | open tool |
-| ~1984 | [DGN (MicroStation / Intergraph)](formats/d/dgn-microstation-intergraph.md) | dgn | vector | open tool |
 | 1984 | [Dr. Halo CUT](formats/d/dr-halo-cut.md) | cut | raster | library |
 | 1984 | [Dr. Halo PIC](formats/d/dr-halo-pic.md) | pic | raster | open tool |
 | 1984 | [DVI](formats/d/dvi.md) | dvi imr img imb imy imi imq imm ima imc i8 i16 cmy cmi cmq c16 | raster | nothing found |
@@ -129,6 +128,7 @@
 | ~1985 | [Autologic GM / GM2 / GM4](formats/a/autologic-gm-gm2-gm4.md) | gm gm2 gm4 | raster | PNGCrushCS only |
 | ~1985 | [Condensed embroidery CND (Melco)](formats/c/condensed-embroidery-cnd.md) | cnd | vector | nothing found |
 | 1985 | [DEGAS image](formats/d/degas-image.md) | pi1 pi2 pi3 suh pc1 pc2 pc3 | raster | library |
+| <=1985 | [DGN (MicroStation / Intergraph)](formats/d/dgn-microstation-intergraph.md) | dgn cel dgnlib | vector | open tool |
 | 1985 | [DICOM](formats/d/dicom.md) | dcm dic | scientific or geospatial | library |
 | ~1985 | [Doodle (Atari)](formats/d/doodle-atari.md) | doo | raster | open tool |
 | ~1985 | [Doodle! (C64)](formats/d/doodle-c64.md) | dd jj | raster | open tool |
@@ -258,8 +258,8 @@
 | 1987 | [Cyber Paint Sequence](formats/c/cyber-paint-sequence.md) | seq | animation | open tool |
 | ?1987 | [DaVinci](formats/d/davinci.md) | img | raster | open tool |
 | 1987 | [DBW Render](formats/d/dbw-render.md) | tmp | raster | open tool |
+| 1987 | [DeskMate Draw](formats/d/deskmate-draw.md) | fig | vector | nothing found |
 | ~1987 | [Dexxa TIFF](formats/d/dexxa-tiff.md) | tif | raster | library |
-| 1987 | [Digi Paint](formats/d/digi-paint.md) | ap3 apv dgi dgp ilc esc pzm | raster | open tool |
 | ~1987 | [Electronika MC 0515 screen](formats/e/electronika-mc-0515-screen.md) | scr | raster | open tool |
 | 1987 | [Encapsulated PostScript](formats/e/encapsulated-postscript.md) | eps epsf epsi epi ept | vector | library |
 | 1987 | [FaceSaver](formats/f/facesaver.md) | face fac fs txt | raster | library |
@@ -315,7 +315,6 @@
 | ?1988 | [Cheese](formats/c/cheese.md) | che | raster | open tool |
 | ~1988 | [Comic Setter project](formats/c/comic-setter-project.md) |  | raster and vector | nothing found |
 | ?1988 | [CUT (Amstrad)](formats/c/cut-amstrad.md) | cut | raster | PNGCrushCS only |
-| ~1988 | [DeskMate Draw](formats/d/deskmate-draw.md) | fig | vector | nothing found |
 | ~1988 | [dexNET fax (Fujitsu)](formats/d/dexnet-fax.md) | dxn | fax or scanned page | nothing found |
 | ~1988 | [Face Painter](formats/f/face-painter.md) | fpt fcp | raster | open tool |
 | ~1988 | [Fontasy BSG](formats/f/fontasy-bsg.md) | bsg | raster | closed program only |
@@ -381,7 +380,7 @@
 | 1989 | [CorelDRAW](formats/c/coreldraw.md) | cdr cdt cdx cpx csl pat | vector | open tool |
 | ~1989 | [Crack Art](formats/c/crack-art.md) | ca1 ca2 ca3 | raster | open tool |
 | <=1989 | [Dali](formats/d/dali.md) | sd0 sd1 sd2 hpk lpk mpk | raster | open tool |
-| ~1989 | [DeluxePaint Animation ANM](formats/d/deluxepaint-animation-anm.md) | anm | animation | open tool |
+| 1989 | [DeluxePaint Animation ANM](formats/d/deluxepaint-animation-anm.md) | anm | animation | open tool |
 | ~1989 | [DKB ray tracer (dis)](formats/d/dkb-ray-tracer.md) | dis | raster | closed program only |
 | 1989 | [FBM image](formats/f/fbm-image.md) | fbm cbm | raster | open tool |
 | ~1989 | [Flexible Line Interpretation](formats/f/flexible-line-interpretation.md) | fli srf | raster | open tool |
@@ -483,8 +482,9 @@
 | ~1990 | [DCTV (Digital Creations)](formats/d/dctv-digital-creations.md) | dct dctv | raster | open tool |
 | <=1990 | [DCX](formats/d/dcx.md) | dcx | raster | library |
 | ~1990 | [DESI-III drawing](formats/d/desi-iii-drawing.md) | din bin | vector | nothing found |
-| ?1990 | [DesignWorks drawing](formats/d/designworks-drawing.md) |  | vector | nothing found |
+| ~1990 | [DesignWorks drawing](formats/d/designworks-drawing.md) |  | vector | open tool |
 | ?1990 | [DESR VFF](formats/d/desr-vff.md) | vff | scientific or geospatial | open tool |
+| ~1990 | [Digi Paint](formats/d/digi-paint.md) | ap3 apv dgi dgp ilc esc pzm | raster | open tool |
 | ~1990 | [Digital F/X TDIM](formats/d/digital-f-x-tdim.md) | tdim | raster | PNGCrushCS only |
 | ~1990 | [Digital Instruments / Veeco NanoScope](formats/d/digital-instruments-veeco-nanoscope.md) | 000 spm | scientific or geospatial | open tool |
 | ~1990 | [Drafix Windows CAD](formats/d/drafix-windows-cad.md) | cad slb | vector | nothing found |
@@ -794,7 +794,7 @@
 | 1993 | [DataCAD drawing](formats/d/datacad-drawing.md) | dc5 | vector | nothing found |
 | <=1993 | [DAUB drawing](formats/d/daub-drawing.md) | dob | vector | nothing found |
 | <=1993 | [DCS](formats/d/dcs.md) | dcs eps c m y k | document, catalogue or container | open tool |
-| ~1993 | [DeltaVision](formats/d/deltavision.md) | dv | scientific or geospatial | open tool |
+| ~1993 | [DeltaVision](formats/d/deltavision.md) | dv r3d | scientific or geospatial | open tool |
 | 1993 | [Doom ENDOOM text screen](formats/d/doom-endoom-text-screen.md) | lmp endstrf endtext loading | text or character art | open tool |
 | 1993 | [Doom picture format / flat](formats/d/doom-picture-format-flat.md) | lmp titlepic interpic | game graphics, sprite or bitmap font | open tool |
 | 1993 | [DrawPlus](formats/d/drawplus.md) | dpp dpx dpa smf | vector | nothing found |
@@ -1191,7 +1191,7 @@
 | ?1998 | [Champions' Interlace](formats/c/champions-interlace.md) | cci cin | raster | open tool |
 | ~1998 | [CIFF / CRW (Canon)](formats/c/ciff-crw.md) | crw | camera raw | library |
 | 1998 | [Daikatana / SiN texture (SWL)](formats/d/daikatana-sin-texture.md) | swl | texture | open tool |
-| ~1998 | [Dia](formats/d/dia.md) | dia | vector | open tool |
+| 1998 | [Dia](formats/d/dia.md) | dia | vector | open tool |
 | ~1998 | [DIV Games Studio](formats/d/div-games-studio.md) | map fpg pal fnt | game graphics, sprite or bitmap font | open tool |
 | 1998 | [DjVu](formats/d/djvu.md) | djvu | raster | library |
 | 1998 | [ECW](formats/e/ecw.md) | ecw | scientific or geospatial | open tool |
@@ -1776,11 +1776,6 @@
 - Diskus YUV: see [Abekas YUV](formats/a/abekas-yuv.md)
 - Dune AAI: see [AAI](formats/a/aai.md)
 - EDMICS C4: see [JEDMICS C4](formats/j/jedmics-c4.md)
-- Graphics: see [Complete PC / Complete Fax](formats/c/complete-pc-complete-fax.md)
-- Graphics: see [Mitsubishi DJ-1000 raw](formats/m/mitsubishi-dj-1000-raw.md)
-- Graphics: see [Spectrum 512 (SPU, SPC, SPS)](formats/s/spectrum-512.md)
-- Graphics: see [TI calculator picture](formats/t/ti-calculator-picture.md)
-- Graphics: see [dexNET fax (Fujitsu)](formats/d/dexnet-fax.md)
 - HD Photo: see [JPEG XR](formats/j/jpeg-xr.md)
 - ISO/IEC 11544: see [JBIG](formats/j/jbig.md)
 - ISO/IEC 14492: see [JBIG2](formats/j/jbig2.md)

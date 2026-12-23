@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-- JAM 1.10 for DOS, shareware: `jam110.zip`, from the [Garbo archive](http://www.retroarchive.org/garbo/pc/graphics/jam110.zip). The site did not answer when we tried it. It compresses pictures to the format.
+- JAM 1.10 for DOS, shareware: `jam110.zip`, from the [Garbo archive](http://www.retroarchive.org/garbo/pc/graphics/jam110.zip) ([archived copy](https://web.archive.org/web/20170714092757/http://www.retroarchive.org/garbo/pc/graphics/jam110.zip)). The site did not answer when we tried it. It compresses pictures to the format.
 
 ## Related formats
 

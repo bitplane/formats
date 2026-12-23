@@ -16,35 +16,36 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # DESR VFF
 
-DESR VFF is a type of greyscale raster (bitmap) image file. Such a thing apparently existed at some point and managed to get on lists of image formats, from which a multiplicity of sites that purport to give information about file formats created pages with little more information than that it is a greyscale bitmap image file. Another multiplicity of sites that purport to give the meanings of acronyms also weighed in on it, with the same limited information. So here comes this site to create yet another virtually-information-free page on it... but at least this one doesn't have ads or dodgy downloads. Plus, it's a wiki, so if you happen to actually know something about this format, you can edit it to provide this information. Neat!
-
-It's nothing to do with a BFF, which is a Best Friend Forever.
+Lists of image formats name a "DESR VFF" as a greyscale bitmap file, but no document about it was found. The only `.vff` files that could be traced are those with a `ncaa` text header: [Sun TAAC images](../s/sun-taac-image.md), and the scans of GE micro-CT machines, which use the same header.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.vff`. GE micro-CT files start with `ncaa`, followed by lines of text.
 
 ## Versions and variants
 
-None recorded yet.
+| Kind | Difference | Source |
+|---|---|---|
+| Sun TAAC (Visualization File Format) | colour pictures | see [Sun TAAC image](../s/sun-taac-image.md) |
+| GE micro-CT | grey 8- or 16-bit slices, or a whole volume in one file | Bio-Formats `MicroCTReader.java` |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Bio-Formats | decodes the picture: its source reads the pixels |
+| Bio-Formats | decodes the picture: GE micro-CT files, one slice or a volume; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-None found yet.
+- [MicroCTReader.java](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/MicroCTReader.java) shows the header fields
 
 ## Samples
 
@@ -56,18 +57,19 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Sun TAAC image](../s/sun-taac-image.md): same signature and header style
 
 ## Technical specification
 
-Not written yet.
+From Bio-Formats, for GE micro-CT: `ncaa`, then lines of the form `name=value;`. `rank` gives the number of dimensions, `size` the length of each, `bits` the bits per value and `elementsize` the size of a value in millimetres. Uncompressed signed values follow the header.
 
 ## Open questions and notes
 
-None recorded yet.
+- What "DESR" stands for was not found.
+- This page and [Sun TAAC image](../s/sun-taac-image.md) probably describe the same file format and could be merged.
 
 ## Sources
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DESR_VFF), CC0
-- `sources/p3/bf/MicroCTReader.java` (survey file; public link needed) (github.com/ome/bioformats)
+- [Bio-Formats: `MicroCTReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/MicroCTReader.java)

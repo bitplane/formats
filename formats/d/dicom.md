@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["dcm", "dic"]
 mime_types: ["application/dicom", "image/dicom-rle"]
 platforms: []
-developers: []
+developers: ["American College of Radiology", "NEMA"]
 first_released: "1985"
 date_basis: "sourced"
 registry_ids:
@@ -16,19 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["dicom"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # DICOM
 
-DICOM (Digital Imaging and Communications in Medicine) is far and away the most widely-used (and probably the oldest) electronic file format in medical imaging. Nearly every device that acquires medical images – ultrasound, CT, PET, and MRI – acquires DICOM images in normal operation. There's a [20-part specification](http://medical.nema.org/standard.html) detailing the file format and its ecosystem. The IANA has assigned TCP and UDP port 104 to DICOM-related traffic.
-
-It's kind of a big deal.
-
-However, as with any sufficiently-adopted standard, there are splinter factions. The most common format is 2-dimensional images or "slices" that can be formed into a 3-dimensional image; however, some manufacturers have extended the standard to save 3 or even 4-dimensional images in a "mosaic" format.
-
-The earliest versions of the standard were known as ACR/NEMA, after the American College of Radiology and National Electrical Manufacturers Association.
+DICOM (Digital Imaging and Communications in Medicine) is the standard file format and network protocol for medical images such as X-ray, CT, MRI and ultrasound. It is kept by the American College of Radiology and NEMA, whose earlier versions were called ACR/NEMA. A file holds the picture together with data about the patient and the scan.
 
 ## How to recognise it
 
@@ -42,54 +36,35 @@ Names other tools give it: `DICOM medical imaging bitmap`, `Digital Imaging and 
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| ACR/NEMA 300 | 1985 | first standard | [Wikipedia: DICOM](https://en.wikipedia.org/wiki/DICOM) |
+| ACR/NEMA 2.0 | 1988 | second version | [Wikipedia: DICOM](https://en.wikipedia.org/wiki/DICOM) |
+| DICOM ("3.0") | 1993 | new name, network support; still the current version, with regular additions | [Wikipedia: DICOM](https://en.wikipedia.org/wiki/DICOM) |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| Digital Imaging and Communications in Medicine File Format | not given | [fmt/574](https://pronom.nationalarchives.gov.uk/fmt/574) |
+Files can also differ in byte order, in whether data types are stored, and in how the pixels are packed; see below. PRONOM: [fmt/574](https://pronom.nationalarchives.gov.uk/fmt/574).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ImageMagick | reads |
+| Pydicom (Python), Grassroots DICOM (C++) | specialist libraries, listed by the ArchiveTeam wiki |
+| ImageMagick | reads: plain, RLE, JPEG and JPEG 2000 pixels; the last two need those libraries |
 | Bio-Formats | decodes the picture |
-| OIIO | decodes the picture |
+| OpenImageIO | decodes the picture |
 | abydosconvert | decodes the picture |
-| iconvert | separate converter |
 | GIMP | separate converter |
 | XnView | named in its format list, depth unknown |
-| noesis (run by dexvert, win7) | another old program |
-| paintDotNet (run by dexvert, win7) | another old program |
-| canvas (run by dexvert, win7) | another old program |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-Software that reads DICOM files is pretty much everywhere. Most neuroimaging analysis packages have some way of importing DICOMs and turning them in to a higher-dimensional file; open-source stand-alone libraries abound, as well.
-
-- [Pydicom](http://www.pydicom.org/)
-- [dcm2nii](http://www.cabiatl.com/mricro/mricron/dcm2nii.html)
-- [Grassroots DICOM](http://sourceforge.net/apps/mediawiki/gdcm/index.php?title=Main_Page)
-- [Philips DICOM Viewer](http://www.healthcare.philips.com/main/about/connectivity/) For Microsoft Windows. Linked to in the sidebar of pages such as this one.
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick) (read-only)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [abydos](http://snisurset.net/code/abydos/)
-
 ## Documentation
 
-- [The DICOM Standard](http://medical.nema.org/standard.html)
-
-### More links
-
-- [DICOM home page](http://medical.nema.org/)
-- [Wikipedia article](https://en.wikipedia.org/wiki/DICOM)
-- [A little bit of discussion](http://www.textfiles.com/programming/FORMATS/acr-nema.txt)
-- [Understanding DICOM with Orthanc](https://orthanc.chu.ulg.ac.be/book/dicom-guide.html), "a gentle, informal, high-level introduction to DICOM"
+- [The DICOM Standard, current edition](https://www.dicomstandard.org/current), free in PDF, HTML and other forms
+- [Part 10, section 7.1](https://dicom.nema.org/medical/dicom/current/output/chtml/part10/chapter_7.html): the file header
+- [Understanding DICOM with Orthanc](https://orthanc.chu.ulg.ac.be/book/dicom-guide.html)
 - [DICOM File Format Basics](https://www.vladsiv.com/dicom-file-format-basics/)
+- [A little bit of discussion](http://www.textfiles.com/programming/FORMATS/acr-nema.txt) of ACR/NEMA
 
 ## Samples
 
@@ -173,8 +148,7 @@ The image format is determined by attribute (0002,0010): Transfer Syntax UID. If
 
 ## Open questions and notes
 
-- reads plain, RLE, JPEG and JPEG 2000 pixels
-- the last two need those libraries
+None recorded yet.
 
 ## Sources
 
@@ -185,3 +159,5 @@ The image format is determined by attribute (0002,0010): Transfer Syntax UID. If
 - [dexvert: `src/format/image/dicom.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/dicom.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 116
 - [im: `coders/dcm.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/dcm.c)
+- [DICOM Part 10](https://dicom.nema.org/medical/dicom/current/output/chtml/part10/chapter_7.html)
+- [Wikipedia: DICOM](https://en.wikipedia.org/wiki/DICOM)

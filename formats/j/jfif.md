@@ -67,7 +67,7 @@ This comes from the tool's own source, documentation or format list. No files ha
   - [Archive of www.ijg.org/files/](https://web.archive.org/web/20011026132227/http://www.ijg.org/files/) → jfif.ps.gz, jfif.txt.gz
 - Based on JFIF 1.02:
   - [ITU-T Rec. T.871](https://www.itu.int/rec/T-REC-T.871/en)
-  - [ECMA TR/98](https://www.ecma-international.org/publications/techreports/E-TR-098.htm)
+  - [ECMA TR/98](https://www.ecma-international.org/publications/techreports/E-TR-098.htm) ([archived copy](https://web.archive.org/web/20111018151836/http://www.ecma-international.org/publications/techreports/E-TR-098.htm))
   - [ISO/IEC 10918-5:2013](https://www.iso.org/standard/54989.html) (Not free to download)
 - [JFIF 1.01](https://entropymine.com/archived/jpeg.jfif.doc.1.01.ps.Z)
 

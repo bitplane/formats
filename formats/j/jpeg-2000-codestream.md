@@ -82,11 +82,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [JPEG 2000](https://en.wikipedia.org/wiki/JPEG_2000)
 - [JPEG 2000 web site](http://www.jpeg.org/jpeg2000/)
-- [JPEG 2000 Part 1 web site](http://www.jpeg.org/jpeg2000/j2kpart1.html)
+- [JPEG 2000 Part 1 web site](http://www.jpeg.org/jpeg2000/j2kpart1.html) ([archived copy](https://web.archive.org/web/20040415040318/http://www.jpeg.org:80/jpeg2000/j2kpart1.html))
 
 ## Samples
 
-- <http://www.openjpeg.org/index.php?menu=samples>
+- <http://www.openjpeg.org/index.php?menu=samples> ([archived copy](https://web.archive.org/web/20070426031455/http://www.openjpeg.org:80/index.php?menu=samples))
 - <http://www.opf-labs.org/format-corpus/jp2k-formats/balloon.j2c>
 
 ## Original software

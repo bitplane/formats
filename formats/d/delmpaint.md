@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["del", "dph"]
 mime_types: []
-platforms: ["Atari"]
-developers: []
+platforms: ["Atari Falcon"]
+developers: ["Mr. Coke (The Independent)"]
 first_released: "1994"
 date_basis: "sourced"
 registry_ids:
@@ -16,42 +16,39 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # DelmPaint
 
-DelmPaint is a graphics program for the Atari line of computers.
+DelmPaint is a paint program for the Atari Falcon by Mr. Coke of The Independent, a demo-scene coder. `.del` is its packed 256-colour picture; `.dph` is a larger one, 640 by 480.
 
 ## How to recognise it
 
-Not recorded yet.
+Extensions `.del` and `.dph`. No signature. The file starts with packed block sizes as 4-byte big-endian numbers: two of them in a `.del`, ten in a `.dph`.
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | Picture | Source |
+|---|---|---|
+| `.del` | 256 colours, 320 by 240 on VGA or 320 by 200 on TV | program manual, RECOIL |
+| `.dph` | 640 by 480, 256 colours | RECOIL |
+
+The manual of an early version warns that `.del` might change in the next version. No older layout was found described.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture |
+| RECOIL | decodes the picture: both kinds; read only |
 
-This comes from an independent secondary source. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-### More links
-
-- [DelmPaint v4.0 (on Diskette DL 151](https://www.deltalabs.biz/atari-pd-serie-dl-151.htm)
-- <http://cd.textfiles.com/crawlycrypt2/falcon/graphics/delmpain/>
+- [Program manual](http://cd.textfiles.com/crawlycrypt2/falcon/graphics/delmpain/delmanua.txt) (text): says `.del` uses the Crack Art packer
+- [DelmPaint v4.0 on Delta Labs disk DL 151](https://www.deltalabs.biz/atari-pd-serie-dl-151.htm)
 
 ## Samples
 
@@ -59,15 +56,20 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [DelmPaint](http://cd.textfiles.com/crawlycrypt2/falcon/graphics/delmpain/) (textfiles.com), Falcon only; writes `.del`
+- DelmPaint 4.0 is on [Delta Labs disk DL 151](https://www.deltalabs.biz/atari-pd-serie-dl-151.htm)
 
 ## Related formats
 
-None recorded yet.
+- [Crack Art](../c/crack-art.md): same compression
 
 ## Technical specification
 
-Not written yet.
+Big-endian. From RECOIL:
+
+- A table of packed block sizes, then the blocks. Each block unpacks to 32,000 bytes with the Crack Art method.
+- `.del`: three blocks; the size of the third is not stored, it runs to the end of the file. They unpack to a 256-colour Falcon palette of 1,024 bytes and eight bitplanes.
+- `.dph`: ten blocks. After the palette come four 320 by 240 quarters: top left, top right, bottom left, bottom right.
 
 ## Open questions and notes
 
@@ -77,3 +79,5 @@ None recorded yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/DelmPaint>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DelmPaint), CC0
+- [DelmPaint manual](http://cd.textfiles.com/crawlycrypt2/falcon/graphics/delmpain/delmanua.txt)
+- [RECOIL: `recoil.fu` line 14745](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L14745) (`DecodeDel`, `DecodeDph`) and [RECOIL: `recoil.fu` line 1908](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L1908) (`UnpackDel`)

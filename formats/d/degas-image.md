@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["pi1", "pi2", "pi3", "suh", "pc1", "pc2", "pc3"]
 mime_types: []
 platforms: ["Atari ST/STE"]
-developers: []
+developers: ["Tom Hudson"]
 first_released: "1985"
 date_basis: "sourced"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["degasHi", "degasHiPI", "degasLow", "degasLowPI", "degasMed", "degasMedPI"]
 opened_by: "library"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # DEGAS image
 
-DEGAS image refers to a family of raster graphics formats associated with the DEGAS (or D.E.G.A.S., for Design & Entertainment Graphic Arts System) and DEGAS Elite paint programs for Atari ST.
+DEGAS image refers to a family of raster graphics formats associated with the DEGAS (or D.E.G.A.S., for Design & Entertainment Graphic Arts System) and DEGAS Elite paint programs for Atari ST, written by Tom Hudson and published by Batteries Included.
 
 The compressed formats use [PackBits](https://fileformats.archiveteam.org/wiki/PackBits) compression.
 
@@ -32,34 +32,28 @@ Names other tools give it: `DEGAS hi-res compressed bitmap`, `Degas (High Resolu
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | Picture | Packed | Program | Source |
+|---|---|---|---|---|
+| `.pi1`, `.pi2`, `.pi3` | low, medium and high ST resolution | no | DEGAS (1985) | ArchiveTeam wiki |
+| the same, with 32 more bytes for colour cycling | as above | no | DEGAS Elite (1986) | ArchiveTeam wiki, [Wikipedia: DEGAS (software)](https://en.wikipedia.org/wiki/DEGAS_%28software%29) |
+| `.pc1`, `.pc2`, `.pc3` | as above | PackBits, one colour plane row at a time | DEGAS Elite (1986) | ArchiveTeam wiki, dexvert |
+| `.suh` | high resolution, same layout as `.pi3` | no | not found | RECOIL |
+
+Pictures for later Atari machines are on [Extended DEGAS image](../e/extended-degas-image.md).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads |
-| RECOIL | decodes the picture |
-| netpbm pi1toppm pi3topbm pc1toppm | decodes the picture |
+| Pillow plugin pillow-degas (third party) | reads `.pi1` to `.pi3` and `.pc1` to `.pc3` |
+| RECOIL | decodes the picture: plain and packed, all three resolutions |
+| Netpbm pi1toppm, pi3topbm, pc1toppm | decodes the picture: only `.pi1`, `.pi3` and `.pc1` |
 | wuimg | decodes the picture |
+| deark | decodes the picture |
 | abydosconvert | decodes the picture |
-| XnView | named in its format list, depth unknown |
+| XnView | named in its format list, depth unknown; dexvert's notes say it gets some files wrong |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): pi1toppm, pi3topbm, pc1toppm
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [Tom's Editor](https://fileformats.archiveteam.org/wiki/Tom%27s_Editor)
-- [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer)
-- [deark](https://entropymine.com/deark/)
-- [abydos](http://snisurset.net/code/abydos/)
-- [pillow-degas](https://bitplane.net/dev/python/pillow-degas/) - Pillow plugin for Python
 
 ## Documentation
 
@@ -92,7 +86,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- DEGAS (1985) and DEGAS Elite (1986), Batteries Included, Atari ST; write the format. One copy: [Degas Elite v1.1](https://archive.org/details/degas-elite-v1.1) (archive.org)
 
 ## Related formats
 
@@ -107,8 +101,6 @@ See also:
 - [Atari ST color palette](https://fileformats.archiveteam.org/wiki/Atari_ST_color_palette)
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -132,15 +124,17 @@ For formats with extensions .PI4 through .PI9, see [Extended DEGAS image](../e/e
 
 ## Open questions and notes
 
-- covers .pi1 to .pi3 and .pc1 to .pc3
-- the Extended DEGAS kinds are not listed
+None recorded yet.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/DEGAS_(software)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DEGAS_image), CC0
-- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu) (decoder source; formats.xml entry)
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - [dexvert: `src/format/image/degasHi.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/degasHi.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 114
-- `sources/p3/plug/pillow-degas` (survey file; public link needed) (degas_image.py)
+- [Wikipedia: DEGAS (software)](https://en.wikipedia.org/wiki/DEGAS_%28software%29)
+- [deark: `formats.txt` line 203](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt#L203)
+- [RECOIL: `recoil.fu` line 22491](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L22491) (`.suh` handled as a plain DEGAS picture)
+- [pillow-degas](https://pypi.org/project/pillow-degas/)
+- [archive.org: Degas Elite v1.1](https://archive.org/details/degas-elite-v1.1) (catalogue entry)

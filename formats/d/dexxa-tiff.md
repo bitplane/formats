@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["tif"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["Logitech", "Dexxa International"]
 first_released: "~1987"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Dexxa TIFF
@@ -32,28 +32,21 @@ Not recorded yet.
 
 ## Versions and variants
 
-None recorded yet.
+The picture mode depends on how the program was started (see below).
+
+| Program | Date | Source |
+|---|---|---|
+| PaintShow 1.1 (Logitech) | 1987 | [WinWorld](https://winworldpc.com/product/paintshow-plus/1x) |
+| PaintShow Plus 2.x (Logitech), RainBow Paint 2.2 (Dexxa) | not found | ArchiveTeam wiki |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow | only as a TIFF file; extra data may be ignored |
-| ImageMagick | only as a TIFF file; extra data may be ignored |
-| image-rs | only as a TIFF file; extra data may be ignored |
+| deark | decodes the picture: also the 16-colour kind, which normal TIFF readers get wrong |
+| Pillow, ImageMagick, image-rs | only as ordinary TIFF: fits the black-and-white files, not the 16-colour ones |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [PaintShow 1.1](https://archive.org/details/PAINTSHOW_Version_1.1) by Logitech
-- [PaintShow 1.x](https://winworldpc.com/product/paintshow-plus/1x) by Logitech (at WinWorld)
-- [PaintShow Plus 2.0](https://vetusware.com/download/PaintShow%20Plus%202.0%202.0/?id=8374) by Logitech (at Vetusware)
-- [PaintShow Plus 2.x](https://winworldpc.com/product/paintshow-plus/2x) by Logitech (at WinWorld)
-- [RainBow Paint 2.2](https://archive.org/details/paint_20201126) by Dexxa
-- [deark](https://entropymine.com/deark/) - Supports 16-color images
 
 ## Documentation
 
@@ -67,11 +60,13 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [PaintShow 1.1](https://archive.org/details/PAINTSHOW_Version_1.1) and [PaintShow 1.x](https://winworldpc.com/product/paintshow-plus/1x), Logitech; write the format
+- [PaintShow Plus 2.0](https://vetusware.com/download/PaintShow%20Plus%202.0%202.0/?id=8374) and [2.x](https://winworldpc.com/product/paintshow-plus/2x), Logitech
+- [RainBow Paint 2.2](https://archive.org/details/paint_20201126), Dexxa
 
 ## Related formats
 
-None recorded yet.
+- [TIFF](../t/tiff.md): the format it departs from
 
 ## Technical specification
 
@@ -108,11 +103,10 @@ Bi-level black and white images use a standard TIFF format.
 
 ## Open questions and notes
 
-- counted through TIFF
-- no such file was opened
+Listed from what the readers support; no such file was opened.
 
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/Dexxa_TIFF>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Dexxa_TIFF), CC0
-- ::
+- [WinWorld: PaintShow Plus](https://winworldpc.com/product/paintshow-plus/1x)

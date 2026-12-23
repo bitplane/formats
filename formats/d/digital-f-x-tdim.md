@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["tdim"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Digital F/X"]
 first_released: "~1990"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,36 +16,34 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # Digital F/X TDIM
 
-No description yet.
+TDIM is a true-colour image file from the company Digital F/X, packed with a simple run-length scheme.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.tdim`. According to PNGCrushCS, files start with `00 02 00 20`.
 
 ## Versions and variants
 
-None recorded yet.
+No versions are known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: layout taken from XnView's converter; own claims: written files checked with XnView |
+| PNGCrushCS (C#, LGPL-3.0) | reads and writes; its layout was worked out by testing XnView's converter |
 | XnView | named in its format list, depth unknown |
-
-PNGCrushCS says its layout came from: XnView's converter.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -61,14 +59,25 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Only from PNGCrushCS, which worked it out by testing XnView's converter and did not have a document. Big-endian:
+
+| Offset | Size | Contents |
+|---|---|---|
+| 0 | 4 | `00 02 00 20` |
+| 4 | 4 | not known |
+| 8 | 2 | height |
+| 10 | 2 | width |
+| 12 | 4 | start of the picture |
+
+Pixels have four bytes: one that is not shown (perhaps alpha), then red, green, blue. A control byte of 0 to 127 repeats the next pixel that many times plus one; a negative one means that its low 7 bits plus one whole pixels follow as they are. Runs carry on from one line to the next.
 
 ## Open questions and notes
 
-None recorded yet.
+A web search found no document on the format, and the pages about the company that came up refused automated requests.
 
 ## Sources
 
 - Date: no source
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/DigitalFx`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/DigitalFx)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 117
+- [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/DigitalFx/DigitalFxFile.cs`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/DigitalFx/DigitalFxFile.cs)

@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["gfb"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # DeskPic
 
-DeskPic is a graphics program for the Atari line of computers.
+GFB is the picture format of DeskPic, a program for Atari ST computers. The ArchiveTeam wiki quotes its author as having first made the format for another program, GemFrac.
 
 ## How to recognise it
 
@@ -32,28 +32,19 @@ Names other tools give it: `DeskPic bitmap`.
 
 ## Versions and variants
 
-None recorded yet.
+The first four bytes, `GF25`, include a version number; no other version was found. TrID separates files by number of colours: 2, 4, 16 or 256.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: header GF25, 2 to 256 colours |
+| RECOIL | decodes the picture: 2, 4, 16 or 256 colours; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [DeskPic v1.05](http://www.atariuptodate.de/en/8058/khgkjhjk.php)
-- [DeskPic_file_format](https://www.atari-forum.com/index.php/DeskPic_file_format)
+- [AtariForumWiki: DeskPic file format](https://www.atari-wiki.com/index.php?title=DeskPic_file_format) (header layout)
 
 ## Samples
 
@@ -69,7 +60,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+In short: big-endian, uncompressed; a 20-byte header, then bitplanes, then a 768-byte palette at the end.
 
 What the ArchiveTeam wiki says:
 
@@ -92,10 +83,11 @@ The following data can be found in this image format:
 
 ## Open questions and notes
 
-None recorded yet.
+The page about DeskPic 1.05 on Atariuptodate, linked by the ArchiveTeam wiki, is gone. No year was found.
 
 ## Sources
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DeskPic), CC0
 - [recoil: `recoil.fu` line 13228](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L13228)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (DeskPic Bitmap)
