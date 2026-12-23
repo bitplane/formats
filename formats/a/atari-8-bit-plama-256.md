@@ -22,7 +22,7 @@ needs: ["date", "samples"]
 
 # Atari 8-bit Plama 256
 
-No description yet.
+A picture of 80 × 96 pixels in 256 colours for Atari 8-bit computers, from the program Plama 256.
 
 ## How to recognise it
 

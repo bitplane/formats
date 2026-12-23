@@ -22,7 +22,7 @@ needs: ["date", "samples"]
 
 # Atari 8-bit Visualizer
 
-No description yet.
+A picture of 160 × 79 pixels in 4 colours, with four lines of text, for Atari 8-bit computers. It comes from the program Visualizer.
 
 ## How to recognise it
 

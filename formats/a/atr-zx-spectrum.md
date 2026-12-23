@@ -1,7 +1,7 @@
 ---
 id: atr-zx-spectrum
 name: "ATR (ZX Spectrum)"
-also_known_as: []
+also_known_as: ["ZX Spectrum attributes"]
 kinds: ["raster"]
 extensions: ["atr"]
 mime_types: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["zxAtr"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # ATR (ZX Spectrum)
 
-ATR (ZX Spectrum) is a graphics format for the ZX Spectrum. ATR is short for Attributes.
+A picture made only of the colour squares of the ZX Spectrum, without any pixels. The Spectrum's screen has one pair of colours for each square of 8 × 8 pixels.
 
 ## How to recognise it
 
-`.atr` files are exactly 768 bytes long
+There is no signature. The file has 768 bytes. The extension `.atr` is better known for disk images of Atari computers.
 
 ## Versions and variants
 
@@ -40,19 +40,12 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-None found yet.
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeAtr`
 
 ## Samples
 
-- [zxart.ee](https://zxart.ee/eng/graphics/database/pictureType:attributes/sortParameter:date/sortOrder:desc/resultsType:zxitem/)
 - [dexvert samples: zxAtr](https://sembiance.com/fileFormatSamples/image/zxAtr/)
 
 ## Original software
@@ -65,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. There is one byte for each of the 32 × 24 squares, row by row. The byte is the same as in the computer's screen memory. RECOIL draws a chequer pattern in every square, so that both colours can be seen.
 
 ## Open questions and notes
 
@@ -76,3 +69,4 @@ None recorded yet.
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ATR_(ZX_Spectrum)), CC0
 - [recoil: `recoil.fu` line 6796](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L6796)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeAtr`

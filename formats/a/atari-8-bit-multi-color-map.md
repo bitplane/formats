@@ -22,7 +22,7 @@ needs: ["date", "samples", "original software"]
 
 # Atari 8-bit Multi Color Map (MCM)
 
-No description yet.
+A picture of 160 × 240 pixels in up to 8 colours for Atari 8-bit computers, built from letters and sprites. Which program made it was not found.
 
 ## How to recognise it
 

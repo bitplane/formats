@@ -1,12 +1,12 @@
 ---
 id: ataricad
 name: "AtariCAD"
-also_known_as: []
+also_known_as: ["Atari CAD", "DRG"]
 kinds: ["raster"]
 extensions: ["drg"]
 mime_types: []
 platforms: ["Atari 8-bit"]
-developers: []
+developers: ["John Foskett"]
 first_released: "?1985"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["atariCAD"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # AtariCAD
 
-Atari CAD is a raster graphics program for the Atari line of computers.
+Drawings from Atari CAD, a program by John Foskett for Atari 8-bit computers. It was made for drawing electronic circuits and was given out on a disk of the magazine Page 6.
 
 ## How to recognise it
 
-The files are exactly 6400 bytes in length.
+There is no signature. The file has 6,400 bytes. The extension is `.drg`.
 
 ## Versions and variants
 
@@ -41,16 +41,10 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [abydos](http://snisurset.net/code/abydos/)
-
 ## Documentation
 
-None found yet.
+- [Page 6: Atari CAD](https://page6.org/pd_lib/special/pd_ds136.htm), about the program
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeDrg`
 
 ## Samples
 
@@ -58,7 +52,7 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- [Atari CAD](https://page6.org/pd_lib/special/pd_ds136.htm), Atari 8-bit, on disk DS#136 of Page 6; the disk has example drawings
 
 ## Related formats
 
@@ -66,7 +60,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The picture has 320 × 160 pixels, one bit per pixel, 40 bytes per row, from the top left.
 
 ## Open questions and notes
 
@@ -78,3 +72,5 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/AtariCAD), CC0
 - [dexvert: `src/format/image/atariCAD.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/atariCAD.js)
 - [recoil: `recoil.fu` line 16547](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L16547)
+- [Page 6: Atari CAD](https://page6.org/pd_lib/special/pd_ds136.htm)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeDrg`

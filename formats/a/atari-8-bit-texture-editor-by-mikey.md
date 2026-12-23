@@ -22,7 +22,7 @@ needs: ["date", "samples"]
 
 # Atari 8-bit Texture Editor by Mikey
 
-No description yet.
+A picture of 80 × 96 pixels in 16 shades for Atari 8-bit computers, from a texture editor by an author known as Mikey.
 
 ## How to recognise it
 

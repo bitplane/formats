@@ -1,7 +1,7 @@
 ---
 id: atari-st-picworks
 name: "Atari ST Picworks"
-also_known_as: []
+also_known_as: ["CP3"]
 kinds: ["raster"]
 extensions: ["cp3"]
 mime_types: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["picworks"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # Atari ST Picworks
 
-No description yet.
+A packed black and white picture of 640 × 400 pixels from Picworks, a program for the Atari ST.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The extension is `.cp3`.
 
 ## Versions and variants
 
@@ -42,7 +42,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [Atari Forum Wiki: Picworks](https://temlib.org/AtariForumWiki/index.php/Picworks_file_format), with code to unpack
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeCp3`
 
 ## Samples
 
@@ -58,7 +59,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From the Atari Forum Wiki and RECOIL's source. Numbers are 2 bytes, big-endian. The file has two parts: a list of counts, and the data. The first number is how many pairs of counts there are, and two bytes follow that are not used. In each pair, the first says how many blocks of 8 bytes to copy from the data, and the second how often to repeat the next block. What is left of the 32,000 bytes is copied as it is.
 
 ## Open questions and notes
 
@@ -68,3 +69,5 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 12620](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L12620)
+- [Atari Forum Wiki: Picworks](https://temlib.org/AtariForumWiki/index.php/Picworks_file_format)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeCp3`

@@ -1,12 +1,12 @@
 ---
 id: atari-st-highres-medium
 name: "Atari ST Highres Medium"
-also_known_as: []
+also_known_as: ["HRM"]
 kinds: ["raster"]
 extensions: ["hrm"]
 mime_types: []
 platforms: ["Atari ST/STE"]
-developers: []
+developers: ["Paradox"]
 first_released: "?1992"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["hrm"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # Atari ST Highres Medium
 
-No description yet.
+Pictures from a single demo for the Atari STE, HighResMode by the group Paradox. Two pictures are shown in turn, to get 640 × 400 pixels with 35 colours on each line.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The unpacked file has 92,000 bytes. In the demo the files are packed with the Ice packer.
 
 ## Versions and variants
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [Atari Forum Wiki: HighresMedium](https://temlib.org/AtariForumWiki/index.php/HighresMedium_file_format)
 
 ## Samples
 
@@ -58,7 +58,9 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From the Atari Forum Wiki. The first 64,000 bytes are the picture, 160 bytes for each of 400 lines, as in the screen memory of the medium resolution. The next 28,000 bytes are colours, 70 bytes per line. Which of the 35 colours a pixel uses depends on its position on the line; the wiki gives a short formula. Even lines belong to one picture and odd lines to the other.
+
+The wiki gives 96,000 bytes as the total, but its own numbers add up to 92,000, which is also what RECOIL expects.
 
 ## Open questions and notes
 
@@ -68,3 +70,5 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 14383](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L14383)
+- [Atari Forum Wiki: HighresMedium](https://temlib.org/AtariForumWiki/index.php/HighresMedium_file_format)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeHrm`

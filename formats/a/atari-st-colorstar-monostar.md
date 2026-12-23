@@ -1,7 +1,7 @@
 ---
 id: atari-st-colorstar-monostar
 name: "Atari ST ColorSTar / MonoSTar"
-also_known_as: []
+also_known_as: ["ColorSTar BIL", "ColorSTar OBJ", "MonoSTar OBJ"]
 kinds: ["raster"]
 extensions: ["bil", "obj"]
 mime_types: []
@@ -16,21 +16,25 @@ registry_ids:
   loc: []
   dexvert: ["colorSTar"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # Atari ST ColorSTar / MonoSTar
 
-No description yet.
+Pictures and parts of pictures from two paint programs for the Atari ST: ColorSTar, for colour, and MonoSTar, for black and white.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. Screens have the extension `.bil` and always 32,034 bytes, starting with two zero bytes. Parts of pictures have the extension `.obj`, which is better known for 3D models.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Screen (`.bil`) | not found | The same as a low-resolution DEGAS picture | [RECOIL](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu) |
+| MonoSTar object (`.obj`) | not found | Black and white, any size | as above |
+| ColorSTar object (`.obj`) | not found | 16 colours, any size | as above |
 
 ## What opens it
 
@@ -42,7 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeBil`, `DecodeObj`
 
 ## Samples
 
@@ -54,17 +58,22 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [DEGAS](../d/degas-image.md): screens have the same layout as its `.pi1` files
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. Numbers are big-endian, 2 bytes each.
+
+- a black and white object: width less one, height less one, the number 1, then the pixels, one bit each
+- a colour object: 16 colours written as numbers in text, then width less one, height less one, the number 4 and the pixels, as in the Atari's screen memory
 
 ## Open questions and notes
 
-None recorded yet.
+- AtariUpToDate lists Colorstar as a colour paint program without a maker or date.
 
 ## Sources
 
 - Date: no source
 - [recoil: `recoil.fu` line 13093](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L13093)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeBil`, `DecodeObj`
+- [AtariUpToDate: colour paint programs](https://atariuptodate.de/en/categories/paint-programs-color)

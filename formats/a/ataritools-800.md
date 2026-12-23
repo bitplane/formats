@@ -1,11 +1,11 @@
 ---
 id: ataritools-800
 name: "AtariTools-800"
-also_known_as: []
+also_known_as: ["AGP"]
 kinds: ["raster"]
-extensions: ["agp", "acs", "pla", "4pl", "mis", "4pm"]
+extensions: ["agp", "acs", "pla", "4pl", "mis", "4pm", "4mi"]
 mime_types: []
-platforms: ["Atari 8-bit"]
+platforms: ["Atari 8-bit", "Windows"]
 developers: []
 first_released: "?1990"
 date_basis: "unsourced estimate"
@@ -16,27 +16,28 @@ registry_ids:
   loc: []
   dexvert: ["atariTools800"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # AtariTools-800
 
-AtariTools-800 is a graphics program for Windows.
+Screens, letters and moving figures for Atari 8-bit computers, made with AtariTools-800, a set of editors for Windows.
 
 ## How to recognise it
 
-`.agp` files are 'graphic' and are exactly 7690 bytes long
-
-`.acs` files are 'font' and are exactly 7690 bytes long
-
-`.pla` files are 'player' files and `.4pl` are the 4-player versions.
-
-`.mis` files are 'missile' files and `.4pm` are the 4-player versions.
+There is no signature. Every kind has a fixed size, given below.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| `.agp` | not found | Screen, 7,690 bytes | [RECOIL](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu) |
+| `.acs` | not found | Letters, 1,028 bytes | as above |
+| `.pla` | not found | One figure 8 pixels wide ("player"), 241 bytes | as above |
+| `.4pl` | not found | Four players, 964 bytes | as above |
+| `.mis` | not found | One figure 2 pixels wide ("missile"), 61 or 241 bytes | as above |
+| `.4pm` | not found | Four players and four missiles, 1,204 bytes | as above |
 
 ## What opens it
 
@@ -46,13 +47,9 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
+
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeAgp` and others
 
 ### More links
 
@@ -64,7 +61,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [AtariTools-800](https://ataritools.fr.gd/ATARITOOLS_800--k1-8_BIT-k2-.htm), for Windows, still kept up by its author; the page says it comes with samples
 
 ## Related formats
 
@@ -72,14 +69,20 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. All files start with their colours, and data follows without packing.
+
+- `.agp`: the number of the screen mode (8, 9, 10, 11 or 15), 9 colours, then 192 rows of 40 bytes
+- `.acs`: 4 colours, then 128 letters of 8 bytes, two bits per pixel
+- `.pla`: one colour, then 240 rows of one byte
 
 ## Open questions and notes
 
-None recorded yet.
+- The wiki gives 7,690 bytes for `.acs` too, but RECOIL accepts only 1,028.
 
 ## Sources
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/AtariTools-800), CC0
 - [recoil: `recoil.fu` line 18221](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L18221)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)
+- [AtariTools-800](https://ataritools.fr.gd/ATARITOOLS_800--k1-8_BIT-k2-.htm)

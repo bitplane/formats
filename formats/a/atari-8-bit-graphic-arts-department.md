@@ -22,7 +22,7 @@ needs: ["date", "samples"]
 
 # Atari 8-bit Graphic Arts Department
 
-No description yet.
+A picture of 160 × 96 pixels for Atari 8-bit computers, from the drawing program Graphic Arts Department. It has 4 colours at a time, which can change from row to row.
 
 ## How to recognise it
 

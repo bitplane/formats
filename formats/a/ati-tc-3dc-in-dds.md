@@ -1,12 +1,12 @@
 ---
 id: ati-tc-3dc-in-dds
 name: "ATI TC / 3Dc in DDS"
-also_known_as: []
+also_known_as: ["3Dc", "ATI1", "ATI2", "DXN", "BC4", "BC5"]
 kinds: ["texture"]
 extensions: ["dds"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["ATI"]
 first_released: "~2004"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,21 +16,24 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # ATI TC / 3Dc in DDS
 
-No description yet.
+Two ways, made by ATI, of packing textures inside DDS files. 3Dc is meant for normal maps, which store the direction of a surface instead of a colour. They are kinds of DDS and not a format of their own.
 
 ## How to recognise it
 
-Not recorded yet.
+The file starts with `DDS ` like any DDS file, and has `ATI1` or `ATI2` at offset 84 in place of `DXT1` and the like.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| `ATI1` | not found | One value per pixel; the same as BC4 | [Pillow](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/DdsImagePlugin.py) |
+| `ATI2` | not found | 3Dc: two values per pixel; the same as BC5 | [Pillow](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/DdsImagePlugin.py), [Wikipedia](https://en.wikipedia.org/wiki/3Dc) |
 
 ## What opens it
 
@@ -44,7 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/3Dc>
+- [Wikipedia: 3Dc](https://en.wikipedia.org/wiki/3Dc)
 
 ## Samples
 
@@ -56,11 +59,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [DDS](../d/directdraw-surface.md): the file format around them
 
 ## Technical specification
 
-Not written yet.
+From Wikipedia. The picture is cut into blocks of 4 × 4 pixels. A block of one value has 8 bytes: the two ends of a range, one byte each, and 3 bits for each pixel, which choose one of 8 steps between them. 3Dc stores two such blocks, for two directions, so 16 bytes in all. The third direction is worked out from the other two.
 
 ## Open questions and notes
 
@@ -70,3 +73,4 @@ Not written yet.
 
 - Date: no source
 - <https://raw.githubusercontent.com/python-pillow/Pillow/main/src/PIL/DdsImagePlugin.py>
+- [Wikipedia: 3Dc](https://en.wikipedia.org/wiki/3Dc)

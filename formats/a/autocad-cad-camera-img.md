@@ -1,7 +1,7 @@
 ---
 id: autocad-cad-camera-img
 name: "AutoCAD CAD-camera IMG"
-also_known_as: []
+also_known_as: ["CADC"]
 kinds: ["raster"]
 extensions: ["img"]
 mime_types: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # AutoCAD CAD-camera IMG
 
-No description yet.
+A picture that XnView lists as Autocad CAD-Camera, with the extension `.img`. Which program made it was not confirmed.
 
 ## How to recognise it
 
-Not recorded yet.
+Not found. Many other formats use `.img`.
 
 ## Versions and variants
 
@@ -36,13 +36,13 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| XnView | named in its format list, depth unknown |
+| XnView (closed) | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -62,7 +62,7 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- Searched TrID's definitions, PNGCrushCS and the web by name.
 
 ## Sources
 

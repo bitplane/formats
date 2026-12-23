@@ -22,7 +22,7 @@ needs: ["date", "samples"]
 
 # Atari 8-bit Zoom-4
 
-No description yet.
+A picture of 64 × 64 pixels in 16 shades for Atari 8-bit computers, from Zoom-4 Graphics Editor.
 
 ## How to recognise it
 

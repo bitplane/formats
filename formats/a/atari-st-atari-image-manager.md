@@ -22,7 +22,7 @@ needs: ["date", "samples", "original software"]
 
 # Atari ST Atari Image Manager
 
-No description yet.
+A square picture of 128 or 256 pixels a side for the Atari ST, in greys or in colour, from a program that RECOIL calls Atari Image Manager.
 
 ## How to recognise it
 

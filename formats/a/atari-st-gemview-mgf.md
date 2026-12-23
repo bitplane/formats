@@ -1,7 +1,7 @@
 ---
 id: atari-st-gemview-mgf
 name: "Atari ST GEMView MGF"
-also_known_as: []
+also_known_as: ["MGF"]
 kinds: ["raster"]
 extensions: ["mgf"]
 mime_types: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["gemViewMGF"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # Atari ST GEMView MGF
 
-No description yet.
+A picture from GEM-View, a picture viewer and converter for the Atari ST. Almost nothing is known about the format.
 
 ## How to recognise it
 
-Names other tools give it: `GEMView MGF`.
+Not found. The extension is `.mgf`.
 
 ## Versions and variants
 
@@ -40,11 +40,9 @@ No open reader for the full picture was found.
 |---|---|
 | dexvert | identifies only |
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found yet.
 
 ## Samples
 
@@ -54,8 +52,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Original software
 
 - GEM-View 3; Atari ST; shareware
-- Where: no copy found (archive.org title search: gemview)
-- Best starting point available: a program that writes it
 - Remark: by its readme it saves only packed one-colour MGF
 
 ## Related formats
@@ -68,11 +64,10 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- The viewer's readme was said to describe `.mgf` as a packed picture in one colour that the program can save. The site that holds the readme refuses automated readers, so this was not checked.
+- Searched TrID's definitions, RECOIL, PNGCrushCS and the Atari Forum Wiki by name and extension.
 
 ## Sources
 
 - Date: no source
 - [dexvert: `src/format/image/gemViewMGF.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/gemViewMGF.js)
-- `sources/p2/orig.json` (survey file; public link needed)
-- <https://websites.umich.edu/~archive/atari/Graphics/Gemview/v303/GVW_READ.TXT>

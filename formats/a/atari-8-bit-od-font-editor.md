@@ -22,7 +22,7 @@ needs: ["date", "samples"]
 
 # Atari 8-bit OD Font Editor
 
-No description yet.
+A set of 128 letters, each 8 × 10 pixels, for Atari 8-bit computers, made with OD Font Editor.
 
 ## How to recognise it
 

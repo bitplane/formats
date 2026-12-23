@@ -1,7 +1,7 @@
 ---
 id: atari-st-degas-elite-block
 name: "Atari ST DEGAS Elite block"
-also_known_as: []
+also_known_as: ["BL1", "BL2", "BL3"]
 kinds: ["raster"]
 extensions: ["bl1", "bl2", "bl3"]
 mime_types: []
@@ -16,21 +16,25 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # Atari ST DEGAS Elite block
 
-No description yet.
+A part cut out of a picture in DEGAS Elite, a paint program for the Atari ST.
 
 ## How to recognise it
 
-Not recorded yet.
+The file is an IFF file: it starts with `FORM` and has `ILBM` at offset 8.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| `.bl1` | not found | Low resolution | [Atari Forum Wiki](https://temlib.org/AtariForumWiki/index.php/DEGAS_Elite_Block_file_format) |
+| `.bl2` | not found | Medium resolution | as above |
+| `.bl3` | not found | High resolution | as above |
 
 ## What opens it
 
@@ -42,7 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [Atari Forum Wiki: DEGAS Elite Block](https://temlib.org/AtariForumWiki/index.php/DEGAS_Elite_Block_file_format)
 
 ## Samples
 
@@ -54,11 +58,12 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [ILBM](../i/ilbm.md): the format these files really are
+- [DEGAS](../d/degas-image.md): whole pictures from the same program
 
 ## Technical specification
 
-Not written yet.
+From the Atari Forum Wiki. The file is an ILBM picture with the parts `BMHD`, `CMAP` and `BODY`. The [ILBM](../i/ilbm.md) page describes them.
 
 ## Open questions and notes
 
@@ -68,3 +73,4 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 15935](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L15935)
+- [Atari Forum Wiki: DEGAS Elite Block](https://temlib.org/AtariForumWiki/index.php/DEGAS_Elite_Block_file_format)

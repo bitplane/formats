@@ -1,13 +1,13 @@
 ---
 id: augmented-pfm
 name: "Augmented PFM"
-also_known_as: []
+also_known_as: ["PF4"]
 kinds: ["raster"]
 extensions: ["pfm"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "?2004"
+developers: ["Tien-Tsin Wong", "Liang Wan", "Yingge Qu"]
+first_released: "~2005"
 date_basis: "unsourced estimate"
 registry_ids:
   just_solve: "Augmented PFM"
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
+status: researched
+needs: ["date"]
 ---
 
 # Augmented PFM
@@ -38,35 +38,30 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-- Notes: "PF4"
-
-### More links
-
-- [Synthetic HDR Fire Sequence](https://www.cse.cuhk.edu.hk/~ttwong/data/hdrfire/hdrfire.html) → "Augmented PFM Format"
+- [Synthetic HDR Fire Sequence](https://web.archive.org/web/2015/https://www.cse.cuhk.edu.hk/~ttwong/data/hdrfire/hdrfire.html), archived copy: defines the format
 
 ## Samples
 
-None recorded yet.
+- [Synthetic HDR Fire Sequence](https://web.archive.org/web/2015/https://www.cse.cuhk.edu.hk/~ttwong/data/hdrfire/hdrfire.html), archived copy: 120 pictures of 768 × 1,024 pixels. Whether the download was archived was not checked.
 
 ## Original software
 
-- Best starting point available: nothing found yet
-- Remark: the layout is published
+None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [PFM](../p/pfm-portable-float-map.md): the same without transparency
 
 ## Technical specification
 
-Not written yet.
+From its makers' page. The header is text of three lines: `PF4`, the width and height, and `-1`. In the example each line ends with a carriage return. The pixels follow, row by row from the bottom, with red, green, blue and transparency as 4-byte decimal numbers.
 
 ## Open questions and notes
 
-- a published layout exists, so this is a reader to write and not a puzzle
+- The page says that code to read and write the format, `pfm.cpp`, comes with the pictures. The pictures were made for a paper of June 2005.
 
 ## Sources
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Augmented_PFM), CC0
-- <https://www.cse.cuhk.edu.hk/~ttwong/data/hdrfire/hdrfire.html>
+- [Synthetic HDR Fire Sequence](https://web.archive.org/web/2015/https://www.cse.cuhk.edu.hk/~ttwong/data/hdrfire/hdrfire.html), archived copy

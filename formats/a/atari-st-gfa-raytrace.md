@@ -1,9 +1,9 @@
 ---
 id: atari-st-gfa-raytrace
 name: "Atari ST GFA Raytrace"
-also_known_as: []
+also_known_as: ["GFA Raytrace"]
 kinds: ["raster"]
-extensions: ["sul", "scl", "suh", "sch"]
+extensions: ["sul", "scl", "suh", "sch", "sal", "sah"]
 mime_types: []
 platforms: ["Atari ST"]
 developers: []
@@ -16,21 +16,26 @@ registry_ids:
   loc: []
   dexvert: ["gfaRaytraceBitmap"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # Atari ST GFA Raytrace
 
-No description yet.
+Pictures and short animations made by GFA Raytrace, a program for the Atari ST that computed pictures of 3D scenes. By changing the colours several times on each line it shows more of them than the computer normally can.
 
 ## How to recognise it
 
-Names other tools give it: `Gfa Raytrace :gfaray:`.
+The file starts with three letters and a line end (`0D 0A`): `sul`, `scl`, `sal` or `sah`. TrID also knows `suh` and `sch`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| `.sul` | not found | Low resolution, not packed | [Atari Forum Wiki](https://temlib.org/AtariForumWiki/index.php/GFA_Raytrace_file_format) |
+| `.scl`, `.sch` | not found | Low and high resolution, packed | as above |
+| `.suh` | not found | High resolution, not packed; like a DEGAS `.pi3` file | as above |
+| `.sal`, `.sah` | not found | Animation of up to 10 pictures, packed | as above |
 
 ## What opens it
 
@@ -44,7 +49,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [Atari Forum Wiki: GFA Raytrace](https://temlib.org/AtariForumWiki/index.php/GFA_Raytrace_file_format)
+- [zView: `gfartimg.c`](https://github.com/th-otto/zview/blob/master/zview/plugins/gfartimg/gfartimg.c), a reader for the Atari with the code to unpack
+- [wuimg: `atari.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/atari.c), a reader
 
 ## Samples
 
@@ -56,15 +63,22 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [DEGAS](../d/degas-image.md): `.suh` files have the layout of its `.pi3` files
 
 ## Technical specification
 
-Not written yet.
+From the Atari Forum Wiki and wuimg's source, for single pictures.
+
+- the three letters and a line end
+- a digit and a line end: 1, 2, 4 or 8, by which the height is divided
+- the colours, 18,400 bytes divided by the digit; the first row is always black and has none
+- the picture, 32,000 bytes divided by the digit, as in the Atari's screen memory
+
+In packed files the colours and the picture are packed. The page says that the packing is not described, but zView and wuimg have code for it. Animations have a longer header, with the number of pictures and their offsets.
 
 ## Open questions and notes
 
-None recorded yet.
+- The wiki says that `.suh` files begin like DEGAS files, but TrID found the letters `suh` in 2 files.
 
 ## Sources
 
@@ -72,3 +86,6 @@ None recorded yet.
 - [wuimg: `src/lib/atari.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/atari.c)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 171
 - [dexvert: `src/format/image/gfaRaytraceBitmap.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/gfaRaytraceBitmap.js)
+- [Atari Forum Wiki: GFA Raytrace](https://temlib.org/AtariForumWiki/index.php/GFA_Raytrace_file_format)
+- [wuimg: `atari.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/atari.c)
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `GFA Raytrace Compressed image`, `GFA Raytrace Uncompressed image`

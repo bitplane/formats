@@ -1,7 +1,7 @@
 ---
 id: atari-st-grafik
 name: "Atari ST Grafik"
-also_known_as: []
+also_known_as: ["PCP"]
 kinds: ["raster"]
 extensions: ["pcp"]
 mime_types: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["atariGrafik"]
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "original software", "reverse engineering"]
 ---
 
 # Atari ST Grafik
 
-No description yet.
+A picture for the Atari ST that XnView lists as Atari grafik. Which program made it was not found.
 
 ## How to recognise it
 
-Names other tools give it: `Atari Grafik :pcp:`.
+Not found. The extension is `.pcp`.
 
 ## Versions and variants
 
@@ -36,13 +36,13 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| XnView | named in its format list, depth unknown |
+| XnView (closed) | named in its format list, depth unknown; dexvert uses it to convert these files |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found yet.
 
 ## Samples
 
@@ -62,9 +62,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- PNGCrushCS's AtariGrafik entry accepts only files of exactly 32,034 bytes
-- the three local samples are 10,238, 14,858 and 26,722 bytes, so they are compressed and it cannot open them
-- not credited
+- PNGCrushCS has a reader that accepts only files of exactly 32,034 bytes, without a source for that layout. The survey found samples of other sizes, which suggests that the pictures are packed.
 
 ## Sources
 

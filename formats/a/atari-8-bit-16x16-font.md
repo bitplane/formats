@@ -22,7 +22,7 @@ needs: ["date", "samples", "original software"]
 
 # Atari 8-bit 16x16 font (SXS)
 
-No description yet.
+A set of large letters, 16 × 16 pixels each, for Atari 8-bit computers. Which program made it was not found.
 
 ## How to recognise it
 

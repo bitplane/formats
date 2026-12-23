@@ -22,7 +22,7 @@ needs: ["date", "samples", "original software"]
 
 # Atari 8-bit Cut Creator
 
-No description yet.
+A black and white picture of 96 × 99 pixels for Atari 8-bit computers, from a program that RECOIL calls Cut Creator.
 
 ## How to recognise it
 

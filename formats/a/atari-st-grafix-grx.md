@@ -1,7 +1,7 @@
 ---
 id: atari-st-grafix-grx
 name: "Atari ST Grafix GRX"
-also_known_as: []
+also_known_as: ["GRXP"]
 kinds: ["raster"]
 extensions: ["grx"]
 mime_types: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["grafixGRX"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # Atari ST Grafix GRX
 
-No description yet.
+A picture for the Atari ST and later Atari computers in 2 to 256 colours, from a program that RECOIL calls Grafix.
 
 ## How to recognise it
 
-Names other tools give it: `Grafix GRX`.
+The file starts `GRXP 01 01`, that is, four letters and two bytes with the value 1.
 
 ## Versions and variants
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeGrx`
 
 ## Samples
 
@@ -58,7 +58,20 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. Numbers are big-endian.
+
+| Offset | Size | Content |
+|---|---|---|
+| 0 | 6 | `GRXP`, 1, 1 |
+| 28 | 2 | 1 if packed, 0 if not |
+| 30 | 4 | width and height |
+| 34 | 2 | number of colours: 2, 4, 16 or 256 |
+| 36 | | palette |
+| 1,574 | 4 | size of the picture in memory |
+| 1,578 | 8 | sizes of the two packed halves |
+| 1,586 | | the picture, in bit planes |
+
+A packed picture is packed in two halves.
 
 ## Open questions and notes
 
@@ -68,3 +81,4 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 13387](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L13387)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeGrx`
