@@ -16,33 +16,35 @@ registry_ids:
   loc: []
   dexvert: ["hcm"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # Hard Color Map (HCM)
 
-No description yet.
+Hard Color Map is a picture mode for the Atari 8-bit computers. It lays sprites over the picture to get more colours in each place.
 
 ## How to recognise it
+
+Files are exactly 8,208 bytes long and begin with `HCMA8` and the byte `01`.
 
 Names other tools give it: `Hard Color Map bitmap`.
 
 ## Versions and variants
 
-None recorded yet.
+RECOIL knows two arrangements of the sprites. The byte at offset 6 is 0 or 2.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: header HCMA8, two sprite layouts |
+| RECOIL | decodes the picture; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- The author's description was at [bitbucket.org](https://bitbucket.org/sandor-hard/reharden/src/master/HCM.md) (address from TrID); its text could not be opened
 
 ## Samples
 
@@ -50,7 +52,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -58,7 +60,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: a 16-byte header with the arrangement and the colours at offsets 7 to 10 and on, then the sprites and the pixels.
 
 ## Open questions and notes
 
@@ -68,3 +70,4 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 20051](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L20051)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Hard Color Map bitmap)

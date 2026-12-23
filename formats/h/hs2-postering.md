@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["hs2"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # HS2 (POSTERING)
@@ -32,23 +32,16 @@ Names other tools give it: `deark: hs2`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | deark | decodes the picture |
-| RECOIL | decodes the picture: plain one-colour strip, 840 wide |
+| RECOIL | decodes the picture; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
@@ -62,7 +55,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [view510.zip](http://ftp.lip6.fr/pub/pc/garbo/pc/graphics/view510.zip), DOS: a viewer, with a sample file (not opened)
 
 ## Related formats
 
@@ -70,7 +63,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From deark and RECOIL: no header. Each line has 105 bytes, which is 840 pixels with one bit each. The number of lines comes from the size of the file.
 
 ## Open questions and notes
 

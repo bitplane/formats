@@ -67,13 +67,13 @@ Not all of these have been checked against the table above.
 ### More links
 
 - [Scitex HandShake Formats](https://web.archive.org/web/20140711150035/http://oreilly.com/www/centers/gff/formats/scitex/) (from archive.org)
-- [The Scitex CT File Format](http://electricmessiah.org/press/the-scitex-ct-file-format/)
+- [The Scitex CT File Format](https://web.archive.org/web/20130506073138/http://electricmessiah.org/press/the-scitex-ct-file-format/) (archived copy)
 - [Wikipedia article](https://en.wikipedia.org/wiki/Scitex_CT)
 - [Encyclopedia of Graphics File Formats: Scitex HandShake Formats](https://web.archive.org/web/20140711150035/http://oreilly.com/www/centers/gff/formats/scitex/): the layout of all five kinds
 
 ## Samples
 
-- [test_rgb.ct](http://electricmessiah.org/jay/test_rgb.ct)
+- [test_rgb.ct](https://web.archive.org/web/20120507235628/http://electricmessiah.org/jay/test_rgb.ct) (archived copy)
 - [dexvert samples: scitexCT](https://sembiance.com/fileFormatSamples/image/scitexCT/)
 
 ## Original software

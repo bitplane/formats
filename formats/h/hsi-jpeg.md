@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["hsi", "jpg"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Handmade Software"]
 first_released: "1991"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["specification", "samples", "reverse engineering"]
 ---
 
 # HSI JPEG
@@ -26,13 +26,11 @@ HSI JPEG is a proprietary raster graphics format associated with [Image Alchemy]
 
 ## How to recognise it
 
-Image Alchemy's documentation says that the file extension is .jpg, but most or all versions of the software actually use .hsi.
-
-Files begin with ASCII "`hsi1`".
+Files begin with `hsi1`. The extension is `.hsi`; Image Alchemy's manual says `.jpg`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
@@ -52,7 +50,7 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-- Notes: partial notes on the wiki; starts "hsi1"
+- [Image Alchemy manual](https://archive.org/details/alchemy.1.10.tar), archive.org
 
 ## Samples
 
@@ -60,17 +58,14 @@ None recorded yet.
 
 ## Original software
 
-- Image Alchemy; DOS, Linux; full program
-- Where: Image Alchemy is in dexvert's repository (DOS) and on archive.org (1.10 for Linux, with the user manual)
-- Best starting point available: a program that writes it
+- [Image Alchemy 1.10](https://archive.org/details/alchemy.1.10.tar), Linux, archive.org; writes the format
 
 ## Related formats
 
-None recorded yet.
+- [JPEG](../j/jpeg.md): what it is based on
+- [HSI Raw](../h/hsi-raw.md): by the same makers
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -89,4 +84,4 @@ An HSI JPEG file contains what looks like an embedded [JPEG](../j/jpeg.md) file,
 - Date: <http://fileformats.archiveteam.org/wiki/HSI_JPEG>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/HSI_JPEG), CC0
 - <https://archive.org/details/alchemy.1.10.tar>
-- <https://discmaster.textfiles.com/view/4573/ClipArt> Heaven 2.iso/utility/alch162/alchemy.doc
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (HSI JPEG bitmap)

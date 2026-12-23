@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["c64HiRes"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["original software"]
 ---
 
 # Hires-Bitmap
@@ -30,29 +30,27 @@ Hires-Bitmap is a graphics format for the Commodore 64.
 
 ## How to recognise it
 
-Files begin are exactly 8002 bytes long.
+Files are exactly 8,002 bytes long. RECOIL also accepts files of 8,194 bytes with other extensions.
 
-Names other tools give it: `C64 Hires bitmap`, `Koala Paint`, `Hires C64 :hir:`, `Fun Graphics Machine Hires :fgs:`, `GigaPaint Hi-res :gih:`.
+Names other tools give it: `C64 Hires bitmap`, `Hires C64 :hir:`, `Fun Graphics Machine Hires :fgs:`, `GigaPaint Hi-res :gih:`.
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | Program | Source |
+|---|---|---|
+| `.fgs` | Fun Graphics Machine | ArchiveTeam wiki |
+| `.gih` | Gigapaint | ArchiveTeam wiki |
+| `.hbm`, `.hir`, `.hpi` | not known | |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
+| RECOIL | decodes the picture; read only |
 | view64 | decodes the picture |
-| RECOIL | decodes the picture: .hbm, .fgs, .gih and .hpi, one-colour |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
@@ -64,7 +62,7 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -72,7 +70,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: two bytes of load address and 8,000 bytes of pixels, one bit each. The colours are not in the file. RECOIL uses black and white.
 
 ## Open questions and notes
 

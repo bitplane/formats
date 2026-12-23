@@ -16,33 +16,35 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # HF heightfield image
 
-No description yet.
+A format for tables of heights that XnView lists as "HF". Which program it comes from was not found.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.hf`. No signature was found.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
+
+No open reader was found.
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 | Program | What it does |
 |---|---|
 | XnView | named in its format list, depth unknown |
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -50,11 +52,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
-- Leveller heightfield, HF2 / HFZ heightfield (both read by GDAL); whether XnView's .hf is the Leveller file was not established
+- [HF2 / HFZ heightfield](../h/hf2-hfz-heightfield.md): a later format with a similar name; no link between them was found
+- [Leveller heightfield](../l/leveller-heightfield.md): whether this is the same file was not found out
 
 ## Technical specification
 
@@ -62,8 +65,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- PNGCrushCS's HfImage entry uses a made-up "HF" header
-- not credited
+PNGCrushCS has an entry for this format, but its header is made up, so it is not counted.
 
 ## Sources
 

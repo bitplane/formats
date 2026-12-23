@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["raw", "hst"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Handmade Software"]
 first_released: "<=1991"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["hsiRaw"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # HSI Raw
@@ -36,25 +36,17 @@ Names other tools give it: `HSI Raw bitmap`, `deark: hsiraw`, `HSI Raw :hsi:`.
 
 ## Versions and variants
 
-None recorded yet.
+Files have a version number at offset 6. deark knows version 4, and warns about others.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture: 24-bit and paletted pictures; other kinds refused |
+| deark | decodes the picture: 256 colours and full colour; refuses packed files and transparency |
 | XnView | named in its format list, depth unknown |
-| imageAlchemy (run by dexvert, dos) | another old program |
+| Image Alchemy | original program: reads and writes |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [Image Alchemy](https://fileformats.archiveteam.org/wiki/Image_Alchemy)
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
@@ -66,15 +58,13 @@ Refer to the [Image Alchemy documentation](https://fileformats.archiveteam.org/w
 
 ## Original software
 
-None recorded yet.
+- [Image Alchemy 1.10](https://archive.org/details/alchemy.1.10.tar), Linux, archive.org; writes the format
 
 ## Related formats
 
 - [MPlayer bitmap font](https://fileformats.archiveteam.org/wiki/MPlayer_bitmap_font)
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -85,6 +75,8 @@ HSI Raw is a full-fledged image format, not a [raw bitmap](../r/raw-bitmap.md) f
 The .hst file extension is used by Image Alchemy when it generates a (picture of a) histogram of another image.
 
 [MPlayer bitmap font](https://fileformats.archiveteam.org/wiki/MPlayer_bitmap_font) format uses an extension of HSI Raw, to support images wider than 65535 pixels. The origin of this extension is unknown.
+
+From deark: big-endian. `mhwanh`, the version (2 bytes), width, height, number of colours, two resolutions, gamma, packing and transparency (2 bytes each). The data starts at offset 32, with the colours first if there are any.
 
 ## Open questions and notes
 

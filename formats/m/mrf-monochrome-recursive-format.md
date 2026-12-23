@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["mrf"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Russell Marks"]
 first_released: "1997"
 date_basis: "sourced"
 registry_ids:
@@ -16,15 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["monochromeRecursiveFormat"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # MRF (Monochrome Recursive Format)
 
-MRF (Monochrome Recursive Format) is a bi-level raster image file format developed by Russell Marks.
-
-MRF images are always compressed. The compression scheme is somewhat unusual, and involves recursively subdividing tiles until each is a single color.
+A small format for black-and-white pictures by Russell Marks. It cuts the picture into smaller and smaller squares until each has one colour.
 
 ## How to recognise it
 
@@ -34,31 +32,21 @@ Names other tools give it: `Monochrome Recursive Format`, `Mrf :mrf:`.
 
 ## Versions and variants
 
-None recorded yet.
+Only one version is known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
+| [Netpbm `mrftopbm`](https://netpbm.sourceforge.net/doc/mrftopbm.html) and `pbmtomrf` | read and write; made from the author's own programs, which are in the public domain |
 | Pillow plugin (third party) | reads, with conditions |
-| netpbm mrftopbm | decodes the picture |
-| mrftopbm | separate converter |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): pbmtomrf, mrftopbm
-- [pbmtomrf-1.0.tar.gz](ftp://ibiblio.org/pub/linux/apps/graphics/convert/pbmtomrf-1.0.tar.gz)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-
 ## Documentation
 
-- [MRF format](http://netpbm.sourceforge.net/doc/mrf.html)
+- [MRF format](https://netpbm.sourceforge.net/doc/mrf.html), the full specification by the author
 
 ## Samples
 
@@ -66,29 +54,29 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Netpbm](https://netpbm.sourceforge.net/): `pbmtomrf` writes the format
 
 ## Related formats
 
-- [PRF (Polychrome Recursive Format)](../p/prf-polychrome-recursive-format.md)
+- [PRF (Polychrome Recursive Format)](../p/prf-polychrome-recursive-format.md): a later format for grey and colour
+- [Meta Raster Format](../m/meta-raster-format.md): another format with the extension `.mrf`; not related
 
 ## Technical specification
 
-Not written yet.
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 4 | `MRF1` |
+| 4 | 4 | width, big-endian |
+| 8 | 4 | height, big-endian |
+| 12 | 1 | always 0 |
+| 13 | | packed pixels, to the end of the file |
 
-What the ArchiveTeam wiki says:
-
-### Disambiguation
-
-Some sources say that the MR in MRF stands for Marks Russel (i.e., the developer's name backwards and misspelled), but the pbmtomrf-1.0 distribution makes it clear that it stands for Mono Recursive or Monochrome Recursive.
-
-### Format
-
-Files have a 13-byte header, followed by the compressed image data.
+The picture is cut into squares of 64×64. For each square, a 1 bit means "all one colour" and the next bit gives it: 0 black, 1 white. A 0 bit means that the square is cut into four, and each quarter is treated the same way. Single pixels have only the colour bit.
 
 ## Open questions and notes
 
-None recorded yet.
+- The author's text says that the name stands for "monochrome recursive format". Some lists have a different story, based on the author's name.
+- Netpbm's copy of the text is dated 1991. The ArchiveTeam wiki gives 1997. The text mentions JPEG 2000 and PNG, so it was changed later than 1991.
 
 ## Sources
 
@@ -97,3 +85,4 @@ None recorded yet.
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - [dexvert: `src/format/image/monochromeRecursiveFormat.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/monochromeRecursiveFormat.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 267
+- [MRF format](https://netpbm.sourceforge.net/doc/mrf.html)

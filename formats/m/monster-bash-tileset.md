@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["tbg", "tfg", "tbn", "pbg", "pfg", "pbn"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["MS-DOS"]
+developers: ["Apogee Software"]
 first_released: "~1993"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,24 @@ registry_ids:
   loc: []
   dexvert: ["monsterBashTile"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["samples"]
 ---
 
 # Monster Bash tileset
 
-No description yet.
+Pictures of 16×16 pixels ("tiles") that make up the levels of Monster Bash, a game for DOS. The game Scubaventure uses the same format.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The files are inside the game's `.dat` archive.
+
+| Extension | What it holds |
+|---|---|
+| `.tbg` | background tiles |
+| `.tfg` | foreground tiles |
+| `.tbn` | bonus items |
+| `.pbg`, `.pfg` | what each tile does in the game; no pictures |
 
 ## Versions and variants
 
@@ -36,13 +43,13 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| gametls | decodes the picture: "Monster Bash (tiles)" is on its list; the colours come from outside the file |
+| [libgamegraphics](https://github.com/Malvineous/libgamegraphics) (C++) | reads the tiles, says its list |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [Monster Bash Tileset Format](https://moddingwiki.shikadi.net/wiki/Monster_Bash_Tileset_Format), ModdingWiki
 
 ## Samples
 
@@ -58,7 +65,9 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+The tiles follow one another without a header. The colours are the 16 standard EGA colours.
+
+A background tile is 128 bytes: four planes of 32 bytes, two bytes per row. The planes are intensity, red, green and blue. Foreground tiles and bonus items have a fifth plane in front, for transparency.
 
 ## Open questions and notes
 
@@ -67,4 +76,5 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- `sources/p3/misc/libgg.md` (survey file; public link needed) (github.com/Malvineous/libgamegraphics)
+- [ModdingWiki](https://moddingwiki.shikadi.net/wiki/Monster_Bash_Tileset_Format)
+- [libgamegraphics](https://github.com/Malvineous/libgamegraphics)

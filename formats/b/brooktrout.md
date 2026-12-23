@@ -1,12 +1,12 @@
 ---
 id: brooktrout
 name: "Brooktrout"
-also_known_as: []
+also_known_as: ["BRK", "Brooktrout 301"]
 kinds: ["fax or scanned page"]
-extensions: ["301", "302", "300", "brk"]
+extensions: ["301", "302", "300", "brk", "brt"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Brooktrout"]
 first_released: "?1990"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["brooktroutFaxImage"]
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions", "original software"]
 ---
 
 # Brooktrout
 
-Brooktrout is an image format for storing fax images.
+Fax pages for the fax cards of Brooktrout.
 
 ## How to recognise it
 
-Names other tools give it: `Brooktrout 301 :brk:`, `Brooktrout fax image`.
+The file starts `BB 01 00 01 C8 00`, in the 7 files TrID used. The extensions are `.301`, `.302`, `.300`, `.brk` and `.brt`.
 
 ## Versions and variants
 
@@ -43,15 +43,9 @@ PNGCrushCS says its layout came from: not stated.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-
 ## Documentation
 
-None found yet.
+- [PNGCrushCS: BrooktroutFax](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/BrooktroutFax/BrooktroutFaxFile.cs), a reader
 
 ## Samples
 
@@ -63,11 +57,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [CCITT Group 3](../c/ccitt-group-3.md): the usual packing of fax pages
 
 ## Technical specification
 
-Not written yet.
+From PNGCrushCS; no other source was found, and it does not say where its layout comes from. The header has 128 bytes. The width is at offset 9 and the height at 45, 2 bytes each, little-endian. The page follows with a fax packing, where white is 0.
 
 ## Open questions and notes
 
@@ -79,3 +73,5 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Brooktrout), CC0
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/BrooktroutFax`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/BrooktroutFax)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 75
+- [PNGCrushCS: BrooktroutFax](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/BrooktroutFax/BrooktroutFaxFile.cs)
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `Brooktrout fax image`

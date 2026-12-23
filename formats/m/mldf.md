@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["mld", "cma"]
 mime_types: []
 platforms: ["Amiga"]
-developers: []
+developers: ["Access Software"]
 first_released: "?1992"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,19 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["mldf"]
 opened_by: "open tool"
-status: draft
+status: researched
 needs: ["date", "versions", "specification"]
 ---
 
 # MLDF
 
-MLDF is a graphics format in an [IFF](https://fileformats.archiveteam.org/wiki/IFF) file. It was used by the video game Mean Streets, by Access Software.
+Pictures from the video game Mean Streets by Access Software. It is a kind of [IFF](../i/ilbm.md) file.
 
 ## How to recognise it
 
-`.mld` files begin with `'F' 'O' 'R' 'M' ?? ?? ?? ?? 'M' 'L' 'D' 'F'`.
-
-They also tend to have `BMHD` chunks.
+Begins with `FORM`, four bytes of size and `MLDF`. After that usually comes `BMHD`. The extension is `.mld`.
 
 Names other tools give it: `MLDF BMHD file`, `IFF MLDF bitmap`.
 
@@ -40,50 +38,34 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| abydosconvert | decodes the picture: marked "Yes" on its own list |
+| [abydos](http://snisurset.net/code/abydos/) | decodes the picture, at least when the file has its colours inside |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Mean Streets Demo](https://discmaster.textfiles.com/browse/2463/UGASpectrum.cdr/demo/meandemo.exe)
-- [abydos](https://snisurset.net/code/abydos/) (at least supports files with a palette)
-- [deark](https://entropymine.com/deark/) (at least supports files with a palette)
-
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
-- Example of a CMA file: <https://discmaster.textfiles.com/browse/2463/UGASpectrum.cdr/demo/meandemo.exe/IMAGE.ZIP>
 - [dexvert samples: mldf](https://sembiance.com/fileFormatSamples/image/mldf/)
+- [Mean Streets demo](https://discmaster.textfiles.com/browse/2463/UGASpectrum.cdr/demo/meandemo.exe): has `.mld` and `.cma` files
 
 ## Original software
 
-None recorded yet.
+- [Mean Streets demo](https://discmaster.textfiles.com/browse/2463/UGASpectrum.cdr/demo/meandemo.exe): the game, which only reads the files
 
 ## Related formats
 
-None recorded yet.
+- [ILBM](../i/ilbm.md): a close relative
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Format details
-
-MLDF is similar to [IFF-PBM](../i/ilbm.md).
-
-Some files contain an image, and a palette. Others contain a paletted image, but no palette. The palette must presumably be read from a separate .CMA file, but it's not obvious how to find the correct file.
+The file is made of IFF chunks: `BMHD` for the size, `CMAP` for the colours and `BODY` for the pixels. Some files have no colours. They are probably in a separate `.cma` file, but how to find the right one is not known.
 
 ## Open questions and notes
 
-None recorded yet.
+- The game came out in 1989, says Wikipedia. That gives an earliest date, but no source gives one for the format.
 
 ## Sources
 

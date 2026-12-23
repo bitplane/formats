@@ -6,44 +6,49 @@ kinds: ["vector"]
 extensions: ["hus"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Husqvarna Viking"]
 first_released: "~1995"
 date_basis: "unsourced estimate"
 registry_ids:
-  just_solve: ""
-  pronom: []
+  just_solve: "HUS"
+  pronom: ["fmt/2000"]
   wikidata: []
   loc: []
   dexvert: ["husqvarnaViking"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # Husqvarna HUS embroidery
 
-No description yet.
+HUS holds a design for embroidery machines by Husqvarna Viking, a Swedish maker of sewing machines. It lists the stitches one by one. It was used in the 1990s and then replaced by VIP.
 
 ## How to recognise it
 
-Names other tools give it: `Husqvarna Viking embroidery format`, `Husqvarna Designer I Embroidery Machine Format`.
+| First bytes | Kind | Source |
+|---|---|---|
+| `5B AF C8 00` | Husqvarna Viking | TrID (8 files) |
+| `5B FF C8 00` | variant | TrID (4 files) |
+| `5D FC C8 00` | Designer I (HUS3) | TrID (317 files) |
 
 ## Versions and variants
 
-None recorded yet.
+PRONOM: fmt/2000 (from dexvert).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| pyembroidery (Python, open source) | decodes the picture: HusReader reads the stitches, which it can draw to PNG |
-| konvertor (run by dexvert, win7) | named in its format list, depth unknown |
+| [pyembroidery](https://github.com/EmbroidePy/pyembroidery) (Python) | reads the stitches and can draw them |
+| Konvertor | used by dexvert |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [ArchiveTeam wiki: HUS](http://fileformats.archiveteam.org/wiki/HUS)
+- [Embroidery formats](https://preservation.tylerthorsted.com/2023/12/01/embroidery-formats/) (address from TrID; not opened)
 
 ## Samples
 
@@ -51,15 +56,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
-None recorded yet.
+- [Brother / Embrid PES](../b/brother-embrid-pes.md) and [Tajima DST embroidery](../t/tajima-dst-embroidery.md): embroidery formats of other makers
 
 ## Technical specification
 
-Not written yet.
+From pyembroidery: little-endian. The signature, the numbers of stitches and colours, the size of the design, and three offsets. The colours are numbers from a fixed list. The commands, the x moves and the y moves are kept apart, and each part is packed.
 
 ## Open questions and notes
 
@@ -70,3 +75,6 @@ None recorded yet.
 - Date: no source
 - <https://github.com/EmbroidePy/pyembroidery>
 - [dexvert: `src/format/image/husqvarnaViking.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/husqvarnaViking.js)
+- [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/HUS)
+- [pyembroidery: HusReader.py](https://github.com/EmbroidePy/pyembroidery/blob/main/pyembroidery/HusReader.py)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Husqvarna Viking embroidery format)

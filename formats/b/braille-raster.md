@@ -1,12 +1,12 @@
 ---
 id: braille-raster
 name: "Braille raster (BRF, UBRL, ISOBRL)"
-also_known_as: []
-kinds: ["text or character art"]
-extensions: ["brf", "ubrl", "isobrl"]
+also_known_as: ["BRF", "UBRL", "ISOBRL"]
+kinds: ["raster"]
+extensions: ["brf", "ubrl", "isobrl", "ubrl6", "isobrl6"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["ImageMagick"]
 first_released: "~2016"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,21 +16,25 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date"]
 ---
 
 # Braille raster (BRF, UBRL, ISOBRL)
 
-No description yet.
+A black and white picture written in braille characters, each of which stands for a small block of dots. ImageMagick makes such files but can't read them back.
 
 ## How to recognise it
 
-Not recorded yet.
+The kinds made of text start with `Width:` on the first line, or with `Title:`, `X:` or `Y:`. The last kind has no signature.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| `brf` | not found | Letters as used by braille printers; 6 dots per character | [ImageMagick](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/braille.c) |
+| `ubrl` and `ubrl6` | not found | Unicode braille characters with 8 or 6 dots | as above |
+| `isobrl` and `isobrl6` | not found | One byte per character, after ISO/TR 11548-1, with 8 or 6 dots | as above |
 
 ## What opens it
 
@@ -38,14 +42,11 @@ No open reader for the full picture was found.
 
 | Program | What it does |
 |---|---|
-| ImageMagick | writes |
 | ImageMagick | writes only: only writes it |
-
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://imagemagick.org/script/formats.php>
+- [ImageMagick: `braille.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/braille.c)
 
 ## Samples
 
@@ -54,20 +55,18 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Original software
 
 - ImageMagick; any, open source; full program
-- Best starting point available: a program that writes it
 
 ## Related formats
 
-None recorded yet.
+- [ANSI Art](../a/ansi-art.md): another way to show pictures as text
 
 ## Technical specification
 
-Not written yet.
+From ImageMagick's source. The picture is first turned into black and white. Each character covers 2 dots across and 3 or 4 down. The text kinds start with lines for title, position, width and height, then an empty line. The ISO kind has only the characters, without line ends or a size.
 
 ## Open questions and notes
 
-- text in which each character stands for a block of six or eight dots. Easy, but these are normally documents, and any text editor shows them
-- counted as read by ImageMagick, which only writes it
+- Text documents for blind readers often use `.brf` too. They are not pictures.
 
 ## Sources
 

@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["hta"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Hemera Technologies"]
 first_released: "late 1990s"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # HTA (Hemera)
@@ -30,26 +30,15 @@ An HTA file starts with bytes `89 'H' 'T' 'A' 0d 0a 1a 0a`.
 
 ## Versions and variants
 
-None recorded yet.
+deark accepts only version 100.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark (C, open source) | unpacks the pictures inside: takes out the PNG or GIF thumbnails |
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | unpacks the pictures inside: layout from: XnView's converter; own claims: written files checked with XnView, IrfanView |
-| XnView | named in its format list, depth unknown |
-
-PNGCrushCS says its layout came from: XnView's converter.
+| deark | takes out the small pictures |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
@@ -64,21 +53,21 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- [Hemera Photo Object](https://archive.org/details/hemera-photo-object-2006) (2006), archive.org
 
 ## Related formats
 
-- [Hemera Photo-Object](../h/hemera-photo-object.md)
+- [Hemera Photo-Object](../h/hemera-photo-object.md): the full pictures
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
 ### Format details
 
 HTA is a simple container format for embedded image files in some standard format. Internal formats of [PNG](../p/png.md) and [GIF](../g/gif.md) have been observed.
+
+From deark: little-endian. The signature, the version (4 bytes), the number of pictures, and then the position and length of each one.
 
 ## Open questions and notes
 
@@ -91,3 +80,4 @@ None recorded yet.
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt)
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Hta`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Hta)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 190
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Hemera Thumbnails Archive)

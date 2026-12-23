@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["texture"]
 extensions: ["vmc", "vram"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Sega"]
 first_released: "1998"
 date_basis: "sourced"
 registry_ids:
@@ -16,33 +16,35 @@ registry_ids:
   loc: []
   dexvert: ["houseOfTheDeadTextures"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # House of the Dead textures
 
-No description yet.
+Textures of the Windows version of The House of the Dead, a game by Sega.
 
 ## How to recognise it
+
+Extension `.vmc` or `.vram`. No signature was found.
 
 Names other tools give it: `The House of the Dead textures`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| wuimg | decodes the picture: the texture banks |
+| wuimg | decodes the picture |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/The_House_of_the_Dead_(video_game)>
+None found yet.
 
 ## Samples
 
@@ -50,7 +52,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- The House of the Dead, a game for Windows
 
 ## Related formats
 
@@ -58,7 +60,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From wuimg: a file made of named chunks. The `BODY` chunk has the length of its header, width, height, bits per pixel and four masks that tell which bits belong to which colour. The plain pixels follow.
 
 ## Open questions and notes
 

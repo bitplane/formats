@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["hiResPlayerMissile"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "specification", "original software"]
 ---
 
 # HiRes Player Missile
@@ -30,21 +30,15 @@ Files are exactly 19203 bytes long.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| abydosconvert | decodes the picture: marked "Yes" on its own list |
+| abydos | decodes the picture |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [abydos](http://snisurset.net/code/abydos/)
 
 ## Documentation
 
@@ -56,11 +50,11 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
-None recorded yet.
+- [Grass' Slideshow](../g/grass-slideshow.md): also uses `.hpm`, for something else
 
 ## Technical specification
 

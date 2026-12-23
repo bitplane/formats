@@ -16,33 +16,35 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # Hayes JTFax
 
-No description yet.
+A fax format of JTFax, a fax board and program by Hayes. Only XnView is known to read it.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.jtf`. No signature was found.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
+
+No open reader was found.
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 | Program | What it does |
 |---|---|
 | XnView | named in its format list, depth unknown |
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -50,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -62,8 +64,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- PNGCrushCS's HayesJtfax entry uses a made-up "JT" header
-- not credited
+PNGCrushCS has an entry for this format, but its header is made up, so it is not counted.
 
 ## Sources
 

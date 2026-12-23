@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["dcimg"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Hamamatsu"]
 first_released: "~2012"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,33 +16,33 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # Hamamatsu DCIMG
 
-No description yet.
+A format for long series of pictures from scientific cameras by Hamamatsu.
 
 ## How to recognise it
 
-Not recorded yet.
+Files begin with `DCIMG`.
 
 ## Versions and variants
 
-None recorded yet.
+The file has a version number at offset 8. Bio-Formats knows more than one version, and warns that its reading is certain only for some.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Bio-Formats | decodes the picture: its source reads the pixels |
+| Bio-Formats (Java) | reads the pixels |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://bio-formats.readthedocs.io/en/stable/supported-formats.html>
+- [Bio-Formats: Hamamatsu DCIMG](https://bio-formats.readthedocs.io/en/stable/formats/hamamatsu-dcimg.html)
 
 ## Samples
 
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From Bio-Formats: a header with the version, the number of frames and the size of the file. The plain pixels follow, frame by frame. In some files four pixels of each frame are kept in another place.
 
 ## Open questions and notes
 
@@ -67,4 +67,5 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- `sources/p3/bf/DCIMGReader.java` (survey file; public link needed) (github.com/ome/bioformats)
+- [Bio-Formats: DCIMGReader.java](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/DCIMGReader.java)
+- [Bio-Formats: Hamamatsu DCIMG](https://bio-formats.readthedocs.io/en/stable/formats/hamamatsu-dcimg.html)

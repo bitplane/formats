@@ -16,48 +16,46 @@ registry_ids:
   loc: []
   dexvert: ["hitachiRaster"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # Hitachi Raster Format
 
-No description yet.
+A picture format with the name of the Japanese maker Hitachi. It was probably used in drawing offices, because files begin with `CADC/KR RST`.
 
 ## How to recognise it
+
+Extension `.hrf`. All 15 files that TrID saw begin with `CADC/KR RST`.
 
 Names other tools give it: `Hitachi Raster Format bitmap`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
-No open reader for the full picture was found.
-
-| Program | What it does |
-|---|---|
-| Image Alchemy (DOS, closed) | another old program: dexvert names it as the converter but could not test it |
-| dexvert | identifies only |
+No open reader was found.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
+| Program | What it does |
+|---|---|
+| Image Alchemy (DOS) | reads, according to dexvert, which could not test it |
+| dexvert | identifies only |
+
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found yet.
 
 ## Samples
 
-- [dexvert samples: hitachiRaster](https://sembiance.com/fileFormatSamples/image/hitachiRaster/)
-- dexvert's author "could not locate any working sample files"
+dexvert's author found no working files.
 
 ## Original software
 
-- Image Alchemy; DOS, Linux; converter; a third party's
-- Where: Image Alchemy for DOS is in dexvert's repository, and Image Alchemy 1.10 for Linux is on archive.org; no copy found (archive.org title search: "hitachi raster")
-- Best starting point available: only a viewer or converter
-- Remark: whether it also writes the format was not checked
+None found yet.
 
 ## Related formats
 
@@ -76,4 +74,4 @@ None recorded yet.
 - Date: no source
 - [dexvert: `src/format/image/hitachiRaster.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/hitachiRaster.js)
 - <https://archive.org/details/alchemy.1.10.tar>
-- `sources/p2/orig.json` (survey file; public link needed)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Hitachi Raster Format bitmap)

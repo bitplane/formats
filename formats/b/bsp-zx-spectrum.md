@@ -1,14 +1,14 @@
 ---
 id: bsp-zx-spectrum
 name: "BSP (ZX Spectrum)"
-also_known_as: []
+also_known_as: ["Border Screen by Trefi"]
 kinds: ["raster"]
 extensions: ["bsp"]
 mime_types: []
 platforms: ["ZX Spectrum"]
-developers: []
-first_released: "?2010"
-date_basis: "unsourced estimate"
+developers: ["Trefi"]
+first_released: "~2010"
+date_basis: "estimate, with a sourced limit of <=2020"
 registry_ids:
   just_solve: "BSP (ZX Spectrum)"
   pronom: []
@@ -16,23 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["zxBSP"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # BSP (ZX Spectrum)
 
-BSP (ZX Spectrum) is a graphics format for the ZX Spectrum. Maybe. Very little is known about it.
+A picture for the ZX Spectrum, with or without a border around the usual screen area. It can hold two pictures that are shown in turn, so that their colours mix.
 
 ## How to recognise it
 
-`.bsp` files start with ASCII "`bsp`"
-
-Names other tools give it: `ZX Spectrum BSP`, `BSP bitmap`.
+The file starts with the letters `bsp`. The extension is `.bsp`.
 
 ## Versions and variants
 
-None recorded yet.
+The byte at offset 3 tells the kind: `40` is set if there is a border, `80` if there are two pictures.
 
 ## What opens it
 
@@ -42,19 +40,12 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-None found yet.
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeBsp`
 
 ## Samples
 
-- [zxart.ee](https://zxart.ee/eng/graphics/database/pictureType:bsp/sortParameter:date/sortOrder:desc/resultsType:zxitem/)
 - [dexvert samples: zxBSP](https://sembiance.com/fileFormatSamples/image/zxBSP/)
 
 ## Original software
@@ -63,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Border Screen](../b/border-screen.md): another format with a border
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The header has 70 bytes; with a border and two pictures it has 72, and the last two give the place of the second border. Each picture is an ordinary ZX Spectrum screen of 6,912 bytes. The border comes last and is packed as runs: the lowest three bits of a byte are the colour, the others the length. With a border the picture has 384 × 304 pixels, else 256 × 192.
 
 ## Open questions and notes
 
@@ -75,6 +66,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [RECOIL news](https://recoil.sourceforge.net/news.html) (reads it since version 5.1.0, 8 September 2020)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/BSP_(ZX_Spectrum)), CC0
 - [recoil: `recoil.fu` line 7222](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L7222)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)

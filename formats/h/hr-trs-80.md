@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["trs80HR"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # HR (TRS-80)
@@ -32,7 +32,7 @@ Names other tools give it: `deark: hr`, `TRS-80 :hr:`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
@@ -40,21 +40,11 @@ None recorded yet.
 |---|---|
 | deark | decodes the picture |
 | wuimg | decodes the picture |
-| RECOIL | decodes the picture: plain 640 by 240 black-and-white screen |
+| RECOIL | decodes the picture; read only |
 | XnView | named in its format list, depth unknown |
-| tomsViewer (run by dexvert, win7) | another old program |
+| Konvertor, Tom's Editor | listed by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [deark](https://entropymine.com/deark/)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [Tom's Editor](https://fileformats.archiveteam.org/wiki/Tom%27s_Editor)
 
 ## Documentation
 
@@ -74,7 +64,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -82,7 +72,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From deark and RECOIL: no header. 240 lines of 80 bytes, with one bit per pixel. Extra bytes at the end are ignored. The pixels are twice as high as they are wide.
 
 ## Open questions and notes
 

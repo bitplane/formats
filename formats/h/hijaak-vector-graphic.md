@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["pdw"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Inset Systems"]
 first_released: "~1993"
 date_basis: "estimate, with a sourced limit of <=1993"
 registry_ids:
@@ -16,35 +16,37 @@ registry_ids:
   loc: []
   dexvert: ["hiJaakVectorGraphic"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "reverse engineering"]
 ---
 
 # HiJaak vector graphic
 
-No description yet.
+A drawing format of HiJaak, a family of Windows programs for converting and viewing pictures, by Inset Systems.
 
 ## How to recognise it
+
+Extension `.pdw`. No signature was found.
 
 Names other tools give it: `HiJaak vector graphics`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
-No open reader for the full picture was found.
-
-| Program | What it does |
-|---|---|
-| hiJaakExpress (run by dexvert, win7) | another old program |
+No open reader was found.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
+| Program | What it does |
+|---|---|
+| HiJaak Express | reads; dexvert uses it to make a BMP |
+
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found yet.
 
 ## Samples
 
@@ -52,10 +54,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-- HiJaak Graphics Suite 3.0 (1995); Windows 16-bit; full program
-- Where: HiJaak Express, the program dexvert runs, is on archive.org; Inset Systems Hijaak Graphics Suite 3.0 on archive.org
-- Exports: BMP, by dexvert's script for HiJaak Express
-- Best starting point available: a program that writes it
+- [HiJaak Express](https://archive.org/details/hijaak-express) (1998), Windows, archive.org
+- [HiJaak Graphics Suite 3.0](https://archive.org/details/inset-systems-hijaak-graphics-suite-3.0-3.0-1995-06-english-cd) (1995), Windows, archive.org
+- [HiJaak Pro 2.0](https://archive.org/details/HiJaakProV2.0Windows3.5), Windows, archive.org
 
 ## Related formats
 

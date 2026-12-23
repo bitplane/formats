@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["hlf"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Hires Interlace
@@ -26,31 +26,23 @@ Hires Interlace is a graphics program for the Commodore 64.
 
 ## How to recognise it
 
-`.hlf` files begin with ASCII `0x0020`.
+Extension `.hlf`. Files begin with `00 20`, the load address, and are 24,578 bytes long (RECOIL).
 
 ## Versions and variants
 
-None recorded yet.
+RECOIL also reads two similar files with other sizes, `.hle` and `.vhi`.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: one size, 24,578 bytes, two frames |
+| RECOIL | decodes the picture; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [Highres Interlace v1.0](https://csdb.dk/release/?id=84444)
+None found yet.
 
 ## Samples
 
@@ -58,7 +50,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Highres Interlace 1.0](https://csdb.dk/release/?id=84444), Commodore 64 (CSDb blocks automated requests, so this was not opened again)
 
 ## Related formats
 
@@ -66,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: two pictures of 320 by 200 pixels that are shown in turn. The first picture's pixels start at offset 2 and its colours at offset 10,242. The second one's are at 16,386 and 9,218.
 
 ## Open questions and notes
 

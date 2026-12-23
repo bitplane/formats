@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["naf"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Hamamatsu"]
 first_released: "~1998"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,33 +16,33 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "samples", "original software"]
 ---
 
 # Hamamatsu Aquacosmos NAF
 
-No description yet.
+A microscope image format of Aquacosmos, a program by Hamamatsu.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.naf`. The first two bytes give the byte order; `II` means little-endian (Bio-Formats).
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Bio-Formats | decodes the picture: its source reads the pixels; compressed files refused |
+| Bio-Formats (Java) | reads the pixels; refuses compressed files |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://bio-formats.readthedocs.io/en/stable/supported-formats.html>
+- [Bio-Formats: Hamamatsu Aquacosmos NAF](https://bio-formats.readthedocs.io/en/stable/formats/hamamatsu-aquacosmos-naf.html): rates the available information as poor
 
 ## Samples
 
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From Bio-Formats: the number of series is at offset 98 and a description at offset 192. For each series there are width, height, bits per sample, and the number of channels, slices and times.
 
 ## Open questions and notes
 
@@ -67,4 +67,5 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- `sources/p3/bf/NAFReader.java` (survey file; public link needed) (github.com/ome/bioformats)
+- [Bio-Formats: NAFReader.java](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/NAFReader.java)
+- [Bio-Formats: Hamamatsu Aquacosmos NAF](https://bio-formats.readthedocs.io/en/stable/formats/hamamatsu-aquacosmos-naf.html)

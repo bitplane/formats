@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["pdb"]
 mime_types: []
-platforms: ["Nokia phones"]
-developers: []
+platforms: ["Palm OS"]
+developers: ["Primate Systems"]
 first_released: "~2000"
 date_basis: "estimate, with a sourced limit of <=2001"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "reverse engineering"]
+status: researched
+needs: ["versions", "specification", "reverse engineering"]
 ---
 
 # MonkeyLogo
 
-MonkeyLogo is a Palm OS program for creating, installing, and sharing "operator logo" images on Nokia phones. It was developed by a company named Primate Systems. It apparently has a graphics format associated with it.
+Small logos from MonkeyLogo, a Palm OS program for drawing the operator and caller group logos of Nokia phones and sending them to a phone.
 
 ## How to recognise it
 
-Not recorded yet.
+The files are Palm OS databases with the extension `.pdb`, like many other Palm files. How to tell them from others was not found.
 
 ## Versions and variants
 
@@ -36,22 +36,16 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
+| MonkeyLogo | the original program |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [MonkeyLogo demo software](https://archive.org/details/tucows_221758_MonkeyLogo), from archive.org and Tucows
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) claims to support MonkeyLogo images, but it's not clear what form it wants them to be in.
-
 ## Documentation
 
-### More links
+None found for the file format.
 
-- [2001 archive of MonkeyLogo website](https://web.archive.org/web/20010205004000/http://primatesys.com/monkeylogo.html)
+- [MonkeyLogo website, February 2001](https://web.archive.org/web/20010205004000/http://primatesys.com/monkeylogo.html) (archived copy)
 
 ## Samples
 
@@ -59,13 +53,12 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-- Where: MonkeyLogo demo on archive.org
+- [MonkeyLogo demo](https://archive.org/details/tucows_221758_MonkeyLogo) on archive.org
 
 ## Related formats
 
-- [MonkeyCard](../m/monkeycard.md)
-- [Palm OS Database](https://fileformats.archiveteam.org/wiki/Palm_OS_Database)
-- Possibly related: [Nokia Operator Logo](../n/nokia-operator-logo.md)
+- [MonkeyCard](../m/monkeycard.md): from the same company
+- [Nokia Operator Logo](../n/nokia-operator-logo.md): the kind of logo that the phones use; whether the formats have anything in common is not known
 
 ## Technical specification
 
@@ -81,3 +74,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/MonkeyLogo), CC0
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 283
 - <https://archive.org/details/tucows_221758_MonkeyLogo>
+- [MonkeyLogo website, February 2001](https://web.archive.org/web/20010205004000/http://primatesys.com/monkeylogo.html)

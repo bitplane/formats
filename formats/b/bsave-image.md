@@ -1,14 +1,14 @@
 ---
 id: bsave-image
 name: "BSAVE Image"
-also_known_as: []
+also_known_as: ["BSAVE", "BLOAD", "BSV"]
 kinds: ["raster"]
 extensions: ["pic", "scn", "bsv", "cgx"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS", "Apple II", "MSX", "Commodore"]
+developers: ["Microsoft"]
 first_released: "~1981"
-date_basis: "unsourced estimate"
+date_basis: "estimate, with a sourced limit of <=1981"
 registry_ids:
   just_solve: "BSAVE Image"
   pronom: []
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["bsave"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["original software"]
 ---
 
 # BSAVE Image
@@ -34,13 +34,20 @@ A BSAVE file starts with the byte `0xfd`.
 
 One issue to be aware of is that both BSAVE and compressed [MegaPaint BLD](../m/megapaint-bld.md) can start with `0xfd`, and can use the .bld extension.
 
-(TODO: Discuss heuristics that can help to identify BSAVE files.)
-
 Names other tools give it: `QuickBasic BSAVE binary data`.
 
 ## Versions and variants
 
-None recorded yet.
+deark tells these kinds apart. The file does not say which one it is.
+
+| Kind | Size | Colours |
+|---|---|---|
+| CGA | 640 × 200 | 2 |
+| CGA | 320 × 200 | 4 |
+| CGA text mode | 160 × 100 | 16 |
+| MCGA | 320 × 200 | 256 |
+| with a longer header | any | 2, 4, 16 or 256 |
+| text screen | in characters | 16 |
 
 ## What opens it
 
@@ -50,19 +57,17 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
+### From the ArchiveTeam wiki
 
-Not all of these have been checked against the table above.
-
-- [deark](https://entropymine.com/deark/)
-(This section needs expansion. There are many DOS programs that support BSAVE in some way.)
+Many DOS programs support BSAVE in some way.
 
 ## Documentation
+
+- [deark: `bsave.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/bsave.c), a reader for many kinds
 
 ### More links
 
 - [BSAVE (bitmap format)](https://en.wikipedia.org/wiki/BSAVE_%28bitmap_format%29)
-- [Micosoft Support: BSAVE/BLOAD File Format Explained for Basic](http://support.microsoft.com/kb/34407)
 - [QuickBasic BSAVE Format](http://ffenc.blogspot.com/2008/04/quickbasic-bsave-format.html)
 - [Pictor PC Paint File Format Summary](https://www.fileformat.info/format/pictor/egff.htm) from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats) - Has information about the [BSAVE format](../p/pcpaint-bsave.md) used by PC Paint
 
@@ -114,6 +119,8 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Wikipedia: BSAVE](https://en.wikipedia.org/wiki/BSAVE_%28bitmap_format%29) (the IBM PC of 1981 came with a BASIC that has the command; other computers had it before)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/BSAVE_Image), CC0
 - [deark: `modules/bsave.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/bsave.c)
+- [deark: `bsave.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/bsave.c)
+- [Wikipedia: BSAVE](https://en.wikipedia.org/wiki/BSAVE_%28bitmap_format%29)

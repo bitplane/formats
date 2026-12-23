@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["document, catalogue or container"]
 extensions: ["abx", "abm"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "~1992"
-date_basis: "unsourced estimate"
+platforms: ["Windows"]
+developers: ["Software Publishing Corporation"]
+first_released: "<=1995"
+date_basis: "estimate, with a sourced limit of <=1995"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["unsupported"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "samples", "reverse engineering"]
 ---
 
 # Harvard Montage album
 
-No description yet.
+Albums of clip art and pictures from Harvard Montage, a Windows program by Software Publishing Corporation.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.abm` or `.abx`. All 7 files that TrID saw begin with `D6 C5 6F 4D 02 00 40 00`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
@@ -38,21 +38,19 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found yet.
 
 ## Samples
 
-None recorded yet.
+- The program disks on archive.org have albums (not opened)
 
 ## Original software
 
-- Harvard Montage 1.0 (1995); Windows 16-bit; full program
-- Where: Harvard Montage 1.0, its albums and the user manual on archive.org
-- Best starting point available: a program that writes it
+- [Harvard Montage 1.0](https://archive.org/details/harvard-montage-v-1.0-spc-software-1995) (1995), Windows, archive.org
 
 ## Related formats
 
-None recorded yet.
+- [Harvard Graphics](../h/harvard-graphics.md): by the same makers
 
 ## Technical specification
 
@@ -60,9 +58,11 @@ Not written yet.
 
 ## Open questions and notes
 
-- the albums on archive.org would also be a large source of samples
+None recorded yet.
 
 ## Sources
 
 - Date: no source
 - <https://archive.org/details/harvard-montage-v-1.0-spc-software-1995>
+- Date limit: [archive.org: Harvard Montage 1.0](https://archive.org/details/harvard-montage-v-1.0-spc-software-1995)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Harvard Montage Album)

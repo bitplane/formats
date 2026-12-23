@@ -1,7 +1,7 @@
 ---
 id: c64-art-studio-window
 name: "C64 Art Studio window"
-also_known_as: []
+also_known_as: ["MWI"]
 kinds: ["raster"]
 extensions: ["mwi", "mwin"]
 mime_types: []
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # C64 Art Studio window
 
-No description yet.
+A part cut out of a picture in the Advanced Art Studio, a drawing program for the Commodore 64.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The extensions are `.mwi` and `.mwin`.
 
 ## Versions and variants
 
-None recorded yet.
+One version is known.
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeMwi`
 
 ## Samples
 
@@ -54,17 +54,18 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Advanced Art Studio](../a/advanced-art-studio.md): the full pictures
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The first byte is not used. The next two give the position of the cut inside its first square. Then come the width in wide pixels and the height, one byte each. After these 5 bytes comes each square of 8 × 8 pixels with 10 bytes: two colours in one byte, a third colour in the next, and 8 bytes of pixels, 2 bits each. The background is not stored; RECOIL uses black.
 
 ## Open questions and notes
 
-None recorded yet.
+- RECOIL's format list calls it "Art Studio window".
 
 ## Sources
 
 - Date: no source
 - [recoil: `recoil.fu` line 10915](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10915)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)

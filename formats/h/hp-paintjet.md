@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["pjxl"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "~1987"
-date_basis: "unsourced estimate"
+developers: ["Hewlett-Packard"]
+first_released: "<=1991"
+date_basis: "estimate, with a sourced limit of <=1991"
 registry_ids:
   just_solve: "HP Paintjet"
   pronom: []
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "specification", "samples"]
 ---
 
 # HP Paintjet
@@ -30,30 +30,28 @@ All things considered, this site is admittedly not being all that much more help
 
 ## How to recognise it
 
-Not recorded yet.
+No signature was found.
 
 ## Versions and variants
 
-None recorded yet.
+| Kind | Netpbm tools | Source |
+|---|---|---|
+| PaintJet | `ppmtopj`, `pjtoppm` | Netpbm |
+| PaintJet XL | `ppmtopjxl`, writes only | Netpbm |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads, with conditions |
-| netpbm pjtoppm | decodes the picture |
+| Netpbm `pjtoppm` | decodes the picture: a small part of the printer's commands, enough for most pictures |
+| Netpbm `ppmtopj`, `ppmtopjxl` | only write |
+| Pillow plug-in (third party) | uses Netpbm |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [NetPBM](https://fileformats.archiveteam.org/wiki/Netpbm) ppmtopjxl
-
 ## Documentation
 
-None found yet.
+- [Netpbm: pjtoppm](https://netpbm.sourceforge.net/doc/pjtoppm.html) and [ppmtopjxl](https://netpbm.sourceforge.net/doc/ppmtopjxl.html)
 
 ## Samples
 
@@ -61,7 +59,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Netpbm](https://netpbm.sourceforge.net/), open source; writes the format
 
 ## Related formats
 
@@ -81,4 +79,5 @@ Not written yet.
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/HP_Paintjet), CC0
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
-- `sources/p3/plug/pillow-netpbm` (survey file; public link needed) (format.py)
+- Date limit: [Netpbm: ppmtopjxl](https://netpbm.sourceforge.net/doc/ppmtopjxl.html) (March 1991)
+- [Netpbm: pjtoppm](https://netpbm.sourceforge.net/doc/pjtoppm.html)

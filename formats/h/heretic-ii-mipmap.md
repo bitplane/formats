@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["texture"]
 extensions: ["m8", "m32"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Raven Software"]
 first_released: "1998"
 date_basis: "sourced"
 registry_ids:
@@ -16,37 +16,40 @@ registry_ids:
   loc: []
   dexvert: ["hereticIIMipMap"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Heretic II MipMap (M8 / M32)
 
-No description yet.
+Textures of the game Heretic II. Each file holds the same picture in several sizes, so that the game can use a small one for things that are far away.
 
 ## How to recognise it
+
+Extension `.m8` or `.m32`. An `.m8` file begins with the number 2 (4 bytes, little-endian).
 
 Names other tools give it: `Heretic II MipMap :m8:`.
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | Pixels | Source |
+|---|---|---|
+| `.m8` | one of 256 colours | GtkRadiant |
+| `.m32` | not checked | |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GtkRadiant (C++, open source) | decodes the picture: image plugin for .m8; .m32 was not checked there |
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: layout from: real sample files; own claims: written files checked with XnView |
+| GtkRadiant (C++, open source) | decodes the largest picture in `.m8` |
+| PNGCrushCS (C#) | reads and writes `.m8` and `.m32`; layout from real sample files |
 | XnView | named in its format list, depth unknown |
-
-PNGCrushCS says its layout came from: real sample files.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/Heretic_II>
+- [GtkRadiant: m8.h](https://github.com/TTimo/GtkRadiant/blob/master/plugins/imagem8/m8.h): the header
 
 ## Samples
 
@@ -54,7 +57,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- Heretic II, a game for Windows, by Raven Software
 
 ## Related formats
 
@@ -62,7 +65,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From GtkRadiant, for `.m8`: the version, a name of 32 bytes, then lists with the width, height and offset of each size. A second name for animations, the 256 colours and some settings follow. The pixels have one byte each.
 
 ## Open questions and notes
 
@@ -71,6 +74,6 @@ None recorded yet.
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Heretic_II>
-- `sources/p3/m8.cpp` (survey file; public link needed)
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/HereticM8`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/HereticM8)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 191
+- [GtkRadiant: m8.cpp](https://github.com/TTimo/GtkRadiant/blob/master/plugins/imagem8/m8.cpp)

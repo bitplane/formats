@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["hgt"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["NASA"]
 first_released: "~2003"
 date_basis: "estimate, with a sourced limit of >=2000"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # HGT
@@ -30,21 +30,16 @@ The filename extension .hgt is used.
 
 ## Versions and variants
 
-None recorded yet.
+GDAL knows three kinds, with a height for every 3 seconds, 1 second or half a second of a degree.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GDAL | decodes the picture: also the 0.5 second kind since 3.10 |
+| GDAL | reads the kinds with 3 seconds and 1 second, also inside a zip file; reads and writes the kind with half a second |
+| [python-hgt](https://bitbucket.org/dboddie/python-hgt) | Python tools that read the format |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [python-hgt](https://bitbucket.org/dboddie/python-hgt) - Python module and tools for reading height (hgt) files.
 
 ## Documentation
 
@@ -69,8 +64,6 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
-
 What the ArchiveTeam wiki says:
 
 ### Format
@@ -90,3 +83,4 @@ None recorded yet.
 - Date: <https://en.wikipedia.org/wiki/Shuttle_Radar_Topography_Mission>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/HGT), CC0
 - [gdal: `doc/source/drivers/raster/srtmhgt.rst`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/srtmhgt.rst)
+- [GDAL: SRTM HGT](https://gdal.org/en/stable/drivers/raster/srtmhgt.html)

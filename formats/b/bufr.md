@@ -1,12 +1,12 @@
 ---
 id: bufr
 name: "BUFR"
-also_known_as: []
+also_known_as: ["Binary Universal Form for the Representation of meteorological data"]
 kinds: ["scientific or geospatial"]
 extensions: ["bufr"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["World Meteorological Organization"]
 first_released: "1988"
 date_basis: "sourced"
 registry_ids:
@@ -16,21 +16,24 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # BUFR
 
-No description yet.
+Weather observations as numbers, from stations, balloons and satellites. It is a container for measurements, not a picture format, though satellite data in it can be drawn as a picture.
 
 ## How to recognise it
 
-Not recorded yet.
+A message starts with the letters `BUFR`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Edition 3 | not found | Still used | [Wikipedia](https://en.wikipedia.org/wiki/BUFR) |
+| Edition 4 | not found | The latest | as above |
 
 ## What opens it
 
@@ -43,7 +46,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/BUFR>
+- [Wikipedia: BUFR](https://en.wikipedia.org/wiki/BUFR)
+- [Pillow: `BufrStubImagePlugin.py`](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/BufrStubImagePlugin.py), which only recognises the file
 
 ## Samples
 
@@ -55,18 +59,17 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [GRIB](../g/grib.md): the WMO's format for values on a grid
 
 ## Technical specification
 
-Not written yet.
+From Wikipedia. A message has six parts, 0 to 5. Part 3 lists what the message contains, as 16-bit codes whose meaning is in tables published by the WMO. Part 4 holds the values as a string of bits in that order. Part 2 is optional.
 
 ## Open questions and notes
 
-- counted as read by Pillow, which only names the file
+None recorded yet.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/BUFR>
-- <https://www.ecmwf.int/node/29697>
 - [pillow: `src/PIL/BufrStubImagePlugin.py`](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/BufrStubImagePlugin.py)

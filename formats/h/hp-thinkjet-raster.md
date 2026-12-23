@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: []
-developers: []
+developers: ["Hewlett-Packard"]
 first_released: "1984"
 date_basis: "sourced"
 registry_ids:
@@ -16,33 +16,33 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["specification", "samples"]
 ---
 
 # HP ThinkJet raster
 
-No description yet.
+Pictures as sent to the HP ThinkJet, an inkjet printer from 1984. Older HP measuring devices used it to print what was on their screens.
 
 ## How to recognise it
 
-Not recorded yet.
+No signature. The file is a stream of printer commands that begin with the escape character.
 
 ## Versions and variants
 
-None recorded yet.
+The printer's language is PCL 1 (Wikipedia).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| netpbm thinkjettopbm | decodes the picture: "convert HP Thinkjet printer stream to PBM" |
+| Netpbm `thinkjettopbm` | decodes the picture: a small part of the commands; ignores text |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://netpbm.sourceforge.net/doc/directory.html>
+- [Netpbm: thinkjettopbm](https://netpbm.sourceforge.net/doc/thinkjettopbm.html)
 
 ## Samples
 
@@ -50,11 +50,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- HP measuring devices with a printer connection
 
 ## Related formats
 
-None recorded yet.
+- [PCL raster / Printer Command Language](../p/pcl-raster-printer-command-language.md): the later form of the language
 
 ## Technical specification
 
@@ -68,3 +68,4 @@ None recorded yet.
 
 - Date: <https://en.wikipedia.org/wiki/Printer_Command_Language>
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html), line 544 line 544
+- [Netpbm: thinkjettopbm](https://netpbm.sourceforge.net/doc/thinkjettopbm.html)

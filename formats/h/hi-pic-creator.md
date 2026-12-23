@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["hiPic"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # Hi-Pic Creator
@@ -32,21 +32,15 @@ Names other tools give it: `Koala Paint`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: hires screen of about 9,000 bytes |
+| RECOIL | decodes the picture; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
@@ -58,7 +52,7 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -66,7 +60,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: two bytes of load address, 8,000 bytes of pixels, and the colours from offset 8,002. One byte is left over at the end.
 
 ## Open questions and notes
 

@@ -16,15 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["mmsComposerFile"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "original software", "reverse engineering"]
 ---
 
 # MMS Composer MCF
 
-No description yet.
+Picture messages for mobile phones, made with MMS Composer. TrID's list links it to ArcSoft. The file seems to be a bundle of pictures, sound and text.
 
 ## How to recognise it
+
+Begins with a byte that varies and then `00`. At offset 3 is `00 14` and `MA-MMSComposer (MCF)`. The extension is `.mcf`.
 
 Names other tools give it: `MMS Composer File`.
 
@@ -34,17 +36,15 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
+No open reader was found.
 
 | Program | What it does |
 |---|---|
-| foremost (file carver) | stored pictures only: "don't really know what this file is", the one sample holds a PNG |
-
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+| foremost | finds a picture inside by searching for its signature. dexvert uses it this way; its one sample holds a PNG |
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found.
 
 ## Samples
 
@@ -52,8 +52,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-- Where: no copy found by title on archive.org
-- Best starting point available: only sample files
+No copy was found on archive.org by name.
 
 ## Related formats
 
@@ -65,7 +64,7 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- TrID's list says that files contain the words `TEMP.SMIL`, `.AMR` and `.TXT`. SMIL describes a slide show and AMR is speech, so the bundle probably has a slide show with sound.
 
 ## Sources
 

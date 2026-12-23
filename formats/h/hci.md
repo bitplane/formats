@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["hci"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # HCI
@@ -30,21 +30,15 @@ HCI is a graphics format for the Atari line of computers with an unknown origin.
 
 ## Versions and variants
 
-None recorded yet.
+RECOIL gives the same layout to `.hci` and `.hr2`.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: one size, two frames of different modes |
+| RECOIL | decodes the picture; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
@@ -56,7 +50,7 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -64,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: two pictures that are shown in turn. The first has 1 bit per pixel and 320 by 200 pixels. The second starts at offset 8,000 and has 2 bits per pixel. The colours are in the last 6 bytes.
 
 ## Open questions and notes
 

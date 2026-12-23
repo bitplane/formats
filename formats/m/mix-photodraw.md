@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["mix"]
 mime_types: ["image/vnd.mix"]
-platforms: []
+platforms: ["Windows"]
 developers: ["Microsoft"]
 first_released: "1999"
 date_basis: "sourced"
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["photoDraw"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["versions", "specification", "reverse engineering"]
 ---
 
 # MIX (PhotoDraw)
 
-MIX is a proprietary vector and raster image format associated with Microsoft's PhotoDraw (a.k.a. PhotoDraw 2000) graphics software. PhotoDraw was the successor to [Microsoft Image Composer](../m/microsoft-image-composer.md).
-
-It is based on [Microsoft Compound File](https://fileformats.archiveteam.org/wiki/Microsoft_Compound_File) format. It is related to [Picture It! MIX format](../m/mix-picture-it.md), but is not identical to it.
+Pictures from Microsoft PhotoDraw, a program for drawing and photo editing that came with some editions of Office 2000. It took the place of [Microsoft Image Composer](../m/microsoft-image-composer.md). Files can mix shapes, text and photos.
 
 ## How to recognise it
+
+It is an [OLE2](https://en.wikipedia.org/wiki/Compound_File_Binary_Format) file and begins with `D0 CF 11 E0 A1 B1 1A E1`, like old Word files. The extension is `.mix`, the same as for [Picture It!](../m/mix-picture-it.md), whose files are different.
 
 Names other tools give it: `Microsoft PhotoDraw drawing`.
 
@@ -44,26 +44,16 @@ No open reader for the full picture was found.
 
 | Program | What it does |
 |---|---|
-| deark | preview only |
-| photoDraw (run by dexvert, win7) | original program |
-| PhotoDraw, and Digital Image Starter (pi.exe) | original program: Microsoft Q&A answer; layers need these programs |
+| Microsoft PhotoDraw | the original program |
+| [deark](https://entropymine.com/deark/) | takes out the small preview only |
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor) (thumbnail only)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) can display the thumbnail image inside a .mix file
+According to Wikipedia, only PhotoDraw can open the files with everything in them. An answer on a [Microsoft forum](https://learn.microsoft.com/en-us/answers/questions/2434725/converting-from-*-mix-to-*-jpeg) says that Microsoft Digital Image Starter can help too.
 
 ## Documentation
 
-- Notes: none found; XnView's author calls it a closed format
+None found for the file format.
 
-### More links
-
-- [Microsoft PhotoDraw](https://en.wikipedia.org/wiki/Microsoft_PhotoDraw)
+- [Microsoft PhotoDraw on Wikipedia](https://en.wikipedia.org/wiki/Microsoft_PhotoDraw)
 
 ## Samples
 
@@ -72,13 +62,12 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-- PhotoDraw 2000 version 2 (1999); Windows 32-bit; full program
-- Where: Microsoft PhotoDraw 2000 Version 2, Disc 2 on archive.org
-- Best starting point available: a program that writes it
+- [Microsoft PhotoDraw 2000 Version 2, disc 2](https://archive.org/details/X05-29858) on archive.org: writes the format
 
 ## Related formats
 
-None recorded yet.
+- [MIX (Picture It!)](../m/mix-picture-it.md): another format with the same extension
+- [Microsoft Image Composer](../m/microsoft-image-composer.md): the program before it
 
 ## Technical specification
 
@@ -86,7 +75,8 @@ Not written yet.
 
 ## Open questions and notes
 
-- dexvert batch-saves these through PhotoDraw 2000 version 2, so comparison pictures can be made
+- dexvert runs PhotoDraw 2000 Version 2 to convert these files, so pictures for comparison can be made.
+- Wikipedia says that PhotoDraw was announced in September 1998. The ArchiveTeam wiki gives 1999 for the format.
 
 ## Sources
 

@@ -6,7 +6,7 @@ kinds: ["camera raw"]
 extensions: ["3fr"]
 mime_types: ["image/x-hasselblad-3fr"]
 platforms: []
-developers: []
+developers: ["Hasselblad"]
 first_released: "~2006"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # Hasselblad 3FR
@@ -32,11 +32,7 @@ TIFF tag 271 ("Make") of the first IFD has the value "Hasselblad". A [TIFF](../t
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| Hasselblad 3FR Raw Image | not given | [fmt/1062](https://pronom.nationalarchives.gov.uk/fmt/1062) |
+PRONOM: [fmt/1062](https://pronom.nationalarchives.gov.uk/fmt/1062).
 
 ## What opens it
 
@@ -78,13 +74,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Format
-
-The 3FR format is based on [TIFF](../t/tiff.md). Although it may use some [DNG](../d/dng.md) tags, it is not DNG. The full-resolution image apparently uses a variant of [lossless JPEG](../l/lossless-jpeg.md) compression.
+Based on TIFF, with some tags from DNG. The full picture seems to use a kind of lossless JPEG (ArchiveTeam wiki).
 
 ## Open questions and notes
 

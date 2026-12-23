@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["hlr"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # HLR
@@ -32,27 +32,19 @@ Names other tools give it: `GigaScreen bitmap`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: one size with a program header, two frames of colours |
+| RECOIL | decodes the picture; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [Wikipedia - ZX Spectrum graphic modes - GigaScreen](https://en.wikipedia.org/wiki/ZX_Spectrum_graphic_modes#GigaScreen)
+- [Wikipedia: GigaScreen](https://en.wikipedia.org/wiki/ZX_Spectrum_graphic_modes#GigaScreen)
 
 ## Samples
 
@@ -60,15 +52,15 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
-None recorded yet.
+- [Gigascreen](../g/gigascreen.md): the same idea, with pixels
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: 84 bytes of machine code that show the picture, 8 bytes with a pattern, and two sets of 768 colours from offsets 92 and 860. The computer shows them in turn. There are no other pixels: each square of 8 by 8 has the same pattern.
 
 ## Open questions and notes
 

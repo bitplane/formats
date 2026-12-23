@@ -1,7 +1,7 @@
 ---
 id: bugbiter-apac239i
 name: "Bugbiter APAC239i"
-also_known_as: []
+also_known_as: ["BGP"]
 kinds: ["raster"]
 extensions: ["bgp"]
 mime_types: []
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["bgp"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # Bugbiter APAC239i
@@ -26,13 +26,13 @@ Bugbiter APAC239i is a graphics format for the Atari line of home computers.
 
 ## How to recognise it
 
-Files start with ASCII `BUGBITER_APAC239I_PICTURE`.
-
-Names other tools give it: `Bugbiter APAC239i bitmap`.
+The file starts with the text `BUGBITER_APAC239I_PICTURE_V1.0`. The extension is `.bgp`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 1.0 | not found | The only version known | [RECOIL](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu) |
 
 ## What opens it
 
@@ -42,17 +42,9 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- <https://atariage.com/forums/topic/216997-apac-256-color-mode-80x240-interlaced-has-this-been-done/>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeBgp`
 
 ## Samples
 
@@ -64,11 +56,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None found yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The picture has 80 × 239 wide pixels with up to 256 colours, made by showing two screens in turn. After the text come the bytes `FF 50 EF`, the last two being the size. The length of a comment is at offset 37 (2 bytes), and the comment starts at 39. Two screens of 9,560 bytes follow, each with its length in front. In one the lines hold the brightness, in the other the colour, and they swap places from line to line.
 
 ## Open questions and notes
 
@@ -79,3 +71,4 @@ None recorded yet.
 - Date: [recoil: `www/news.xml`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/www/news.xml) (RECOIL 3.0.0, 2014-02-26)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Bugbiter_APAC239i), CC0
 - [recoil: `recoil.fu` line 17744](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L17744)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)

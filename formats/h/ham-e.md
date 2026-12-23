@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["iff"]
 mime_types: []
 platforms: ["Amiga"]
-developers: []
+developers: ["Black Belt"]
 first_released: "~1990"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,33 +16,36 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # HAM-E (Black Belt)
 
-No description yet.
+Pictures for HAM-E, a device by Black Belt that gave older Amiga computers many more colours. The picture is an ordinary Amiga file, with hidden orders for the device in its first lines.
 
 ## How to recognise it
 
-Not recorded yet.
+An IFF picture whose first line has the bytes `A2 F5 84 DC 6D B0 7F`, followed by `14` or `18` (RECOIL). The bytes are spread over the bitplanes, so they cannot be seen in the file.
 
 ## Versions and variants
 
-None recorded yet.
+| Mode | Byte | Source |
+|---|---|---|
+| REG: 256 colours | `14` | RECOIL |
+| HAME: colours made from the pixel before | `18` | RECOIL |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: finds the HAM-E signature inside an IFF picture |
+| RECOIL | decodes the picture; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [Wikipedia: Hold-And-Modify](https://en.wikipedia.org/wiki/Hold-And-Modify), section about HAM-E
 
 ## Samples
 
@@ -50,15 +53,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
-None recorded yet.
+- [DCTV (Digital Creations)](../d/dctv-digital-creations.md): a device with a similar idea
 
 ## Technical specification
 
-Not written yet.
+Two pixels of 4 bits together make one byte for the device. Lines that begin with the special bytes set 64 colours each. In the HAME mode the top 2 bits of a byte say whether it is a colour from the list or a change to one part of the colour before it (RECOIL).
 
 ## Open questions and notes
 
@@ -68,3 +71,5 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 15935](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L15935)
+- [Wikipedia: Hold-And-Modify](https://en.wikipedia.org/wiki/Hold-And-Modify)
+- [RECOIL: `recoil.fu` line 15720](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L15720)

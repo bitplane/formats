@@ -1,7 +1,7 @@
 ---
 id: c64-boogie-down-paint
 name: "C64 Boogie Down Paint"
-also_known_as: []
+also_known_as: ["BDP"]
 kinds: ["raster"]
 extensions: ["bdp"]
 mime_types: []
@@ -16,21 +16,25 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # C64 Boogie Down Paint
 
-No description yet.
+A picture from Boogie Down Paint, a drawing program for the Commodore 64.
 
 ## How to recognise it
 
-Not recorded yet.
+Files of version 5 have the text `BDP 5.00` at offset 2. An older kind has `02 04 10 36 30 30` there. The first kind has no signature. The extension is `.bdp`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Oldest | not found | Packed with the bytes `FE` and `FF` as marks | [RECOIL](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu) |
+| Second | not found | Packed with one mark, which stands in the header | as above |
+| 5.00 | not found | Two marks, for short and long runs | as above |
 
 ## What opens it
 
@@ -42,7 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeBdp`
 
 ## Samples
 
@@ -54,11 +58,15 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [KoalaPainter](../k/koalapainter.md): the picture after unpacking
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The unpacked data has 10,001 bytes, the same as a KoalaPainter picture without its load address: 160 × 200 pixels with 16 colours.
+
+- Oldest: the data starts at offset 2. `FF` starts a run of up to 256 equal bytes, `FE` a longer stretch of plain bytes.
+- Second: the mark is at offset 8 and the data starts at 10. After a mark come the length and the value.
+- 5.00: the marks are at offsets 10 and 11 and the data starts at 12. The second mark has a length of 2 bytes.
 
 ## Open questions and notes
 
@@ -68,3 +76,4 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 10896](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10896)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)

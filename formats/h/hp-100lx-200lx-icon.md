@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["icon or cursor"]
 extensions: ["icn", "xbg"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["HP 100LX/200LX"]
+developers: ["Hewlett-Packard"]
 first_released: "~1993"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["hpPalmtopIcon"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # HP 100LX/200LX icon
@@ -34,22 +34,16 @@ Names other tools give it: `deark: hpicn`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
+| deark | decodes the picture |
 | wuimg | decodes the picture |
-| deark | decodes the picture: two-tone picture after an 8-byte header |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
@@ -66,15 +60,13 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- HP 100LX and 200LX pocket computers
 
 ## Related formats
 
 None recorded yet.
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

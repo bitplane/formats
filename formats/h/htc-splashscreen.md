@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["nb", "img"]
 mime_types: []
 platforms: ["Android"]
-developers: []
+developers: ["HTC"]
 first_released: "~2005"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # HTC splashscreen
@@ -26,17 +26,17 @@ A HTC splashscreen is an image used on HTC [Android](https://fileformats.archive
 
 ## How to recognise it
 
-Not recorded yet.
+A plain NB picture has no signature. An image that holds it can begin with `HTCIMAGE` or `R000FF` (nbimg).
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| nbimg (open source) | separate converter |
+| [nbimg](https://github.com/poliva/nbimg) (C) | converts between NB and BMP |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -53,15 +53,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [nbimg](https://github.com/poliva/nbimg), open source; writes the format
 
 ## Related formats
 
 None recorded yet.
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -85,3 +83,4 @@ None recorded yet.
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/HTC_splashscreen), CC0
 - <https://github.com/poliva/nbimg>
+- [nbimg: nbimg.c](https://github.com/poliva/nbimg/blob/master/nbimg.c)

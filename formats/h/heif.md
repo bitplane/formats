@@ -6,8 +6,8 @@ kinds: ["raster"]
 extensions: ["heic", "heif"]
 mime_types: ["image/heic", "image/heif"]
 platforms: []
-developers: []
-first_released: "2017"
+developers: ["MPEG"]
+first_released: "2015"
 date_basis: "sourced"
 registry_ids:
   just_solve: "HEIF"
@@ -16,8 +16,8 @@ registry_ids:
   loc: ["fdd000525", "fdd000526"]
   dexvert: ["heic"]
 opened_by: "library"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # HEIF
@@ -38,12 +38,15 @@ As PRONOM lists them:
 |---|---|---|
 | High Efficiency Image File Format | not given | [fmt/1101](https://pronom.nationalarchives.gov.uk/fmt/1101) |
 
+HEIF is a container. The extension says how the picture inside is packed: `.heic` is HEVC. See also [AVIF](../a/avif.md) (AV1), [AVCI](../a/avci-avc-still-in-heif.md) (AVC) and [HEJ2](../h/hej2-jpeg-2000-in-heif.md) (JPEG 2000).
+
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | Pillow plugin (third party) | reads and writes |
 | ImageMagick | reads and writes, with conditions |
+| [libheif](https://github.com/strukturag/libheif) | reads and writes; many other programs use it |
 | GDAL | decodes the picture |
 | ffmpeg | decodes the picture |
 | OIIO | decodes the picture |
@@ -97,28 +100,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Format details
-
-The standard defines:
-- A still image ("image collection") container format, with brand `mif1`.
-- An animated image ("image sequence") container format, with brand `msf1`.
-- An image compression scheme, with brand `heic`, based on [HEVC](https://fileformats.archiveteam.org/wiki/HEVC).
-- Various other compression schemes, including [AVC](https://fileformats.archiveteam.org/wiki/H.264) and [JPEG](../j/jpeg.md).
-- Compositing and layering of multiple images, including transparency.
-
-The file extension .heic typically denotes single still images using [HEVC](https://fileformats.archiveteam.org/wiki/HEVC) in 8- or 10-bit. .heif may include any of the wider features.
-
-The "HEIC" variation is used by some versions of Apple's iOS, when "High Efficiency" is selected as the storage option. (The alternative, "Most Compatible", uses [JPEG](../j/jpeg.md).)
-
-### Libraries
-
-- [Nokia Technologies HEIF Reader/Writer Engine](https://github.com/nokiatech/heif)
-- [libheif](https://github.com/strukturag/libheif)
-- [Unit for Delphi/Free Pascal/Lazarus](https://github.com/Xelitan/AVIF-and-HEIC-for-Delphi-Lazarus) - reads and writes AVIF and HEIC images
+A list of boxes, each with a length and a 4-letter name, as in MP4. One box lists the pictures in the file and another tells their size, colours and rotation. Large pictures are often made of square tiles: Apple uses 512 by 512 pixels (Wikipedia).
 
 ## Open questions and notes
 
@@ -126,9 +108,10 @@ None recorded yet.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/HEIF>
+- Date: [Wikipedia: High Efficiency Image File Format](https://en.wikipedia.org/wiki/High_Efficiency_Image_File_Format) (standard finished in 2015; Apple used it from 2017)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/HEIF), CC0
 - [gdal: `doc/source/drivers`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers)
 - [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - [oiio](https://github.com/AcademySoftwareFoundation/OpenImageIO)
 - [dexvert: `src/format/image/heic.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/heic.js)
+- [libheif](https://github.com/strukturag/libheif)

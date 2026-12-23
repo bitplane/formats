@@ -16,41 +16,35 @@ registry_ids:
   loc: []
   dexvert: ["monoMagic"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Mono Magic
 
-Mono Magic is a graphics program for the Commodore 64.
+Pictures from Mono Magic, a paint program for the Commodore 64. They are black and white, 320×200 pixels.
 
 ## How to recognise it
+
+Files are 8,194 bytes long and have no signature. The extension is `.mon`.
 
 Names other tools give it: `Mono Magic :mon:`.
 
 ## Versions and variants
 
-None recorded yet.
+Only one kind is known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: 8,002 or 8,194 bytes, one-colour bitmap |
+| RECOIL | decodes the picture |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [Mono Magic](https://csdb.dk/release/?id=81802)
+None found. RECOIL's source is the only description.
 
 ## Samples
 
@@ -58,7 +52,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Mono Magic](https://csdb.dk/release/?id=81802) on CSDb. The site does not allow automatic visits, so the link was not checked.
 
 ## Related formats
 
@@ -66,7 +60,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. Two bytes with the address in memory come first, as in most Commodore 64 files. Then come 8,000 bytes of pixels, one bit each, in the usual order of the computer's bitmap screen: blocks of 8×8 pixels, eight bytes per block. 192 bytes at the end are not used.
 
 ## Open questions and notes
 

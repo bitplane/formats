@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["mix"]
 mime_types: ["image/vnd.mix"]
-platforms: []
+platforms: ["Windows"]
 developers: ["Microsoft"]
 first_released: "1996"
 date_basis: "sourced"
@@ -16,27 +16,28 @@ registry_ids:
   loc: []
   dexvert: ["pictureIt"]
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["specification", "reverse engineering"]
 ---
 
 # MIX (Picture It!)
 
-MIX is the native image format of Microsoft's Picture It! photo editing software.
-
-It is based on [Microsoft Compound File](https://fileformats.archiveteam.org/wiki/Microsoft_Compound_File) format. It is related to [PhotoDraw's MIX format](../m/mix-photodraw.md), but is not identical to it. It is also a variation of the [FlashPix](../f/flashpix.md) format. Software was rebranded as Microsoft Digital Image in 2003 and had switched to using PNG Plus as the native format.
+Pictures from Microsoft Picture It!, a photo program for home use that first came out in September 1996. The format is a variation of [FlashPix](../f/flashpix.md).
 
 ## How to recognise it
 
-Not recorded yet.
+It is an [OLE2](https://en.wikipedia.org/wiki/Compound_File_Binary_Format) file and begins with `D0 CF 11 E0 A1 B1 1A E1`, like old Word files. Inside, the part `CompObj` contains the words `Picture It!`. The extension is `.mix`.
 
 ## Versions and variants
 
-As PRONOM lists them:
+PRONOM lists one kind, [fmt/936](https://pronom.nationalarchives.gov.uk/fmt/936) (version 1). The ArchiveTeam wiki knows four, by the text in `CompObj`:
 
-| Name | Version | PRONOM |
+| Version | Text | Number |
 |---|---|---|
-| Microsoft Picture It! Image File | 1 | [fmt/936](https://pronom.nationalarchives.gov.uk/fmt/936) |
+| 1 | `Picture It! Picture`, `Microsoft Picture It! Picture`, `Microsoft Picture It! version 1 Picture`, `Picture It! Collage` | `56616800-C154-11CE-8553-00AA00A1F95B` |
+| 2 | `Microsoft Picture It! version 2 Picture` | `2D722850-8C4B-11D0-A96F-00A0C905410D` |
+| 3 | `Microsoft Picture It! version 3 Picture` | `18B8D020-B4FD-11D0-A97E-00A0C905410D` |
+| 4 | `Microsoft Picture It! version 4 Picture` | the same as version 3 |
 
 ## What opens it
 
@@ -44,25 +45,14 @@ No open reader for the full picture was found.
 
 | Program | What it does |
 |---|---|
-| deark | preview only |
-| XnView | preview only: shows only the small preview, by the wiki and an XnView forum post |
-| photoDraw (run by dexvert, win7) | original program |
-
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor) (thumbnail only)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) can display the thumbnail image inside a .mix file
-- [Microsoft Digital Image Starter 2006](https://web.archive.org/web/20100222220057/http://download.microsoft.com/download/7/c/1/7c156099-eb1e-4046-9c38-b5eef806f0bc/DigitalImageStarter06.exe)
+| Microsoft Picture It!, PhotoDraw | the original programs |
+| deark, XnView | show the small preview only |
 
 ## Documentation
 
-### More links
+None found for the file format.
 
-- [Microsoft Picture It!](https://en.wikipedia.org/wiki/Microsoft_Picture_It%21)
+- [Microsoft Picture It! on Wikipedia](https://en.wikipedia.org/wiki/Microsoft_Picture_It%21)
 
 ## Samples
 
@@ -72,43 +62,17 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-- Microsoft Digital Image Starter 2006, PhotoDraw 2000; Windows 32-bit; full program, free; the format owner's own
-- Where: Microsoft Digital Image Starter 2006, free from Microsoft and archived; the archive link is on the wiki page
-- Best starting point available: only a viewer or converter
-- Remark: whether either still writes this older form was not checked
+- [Microsoft Digital Image Starter 2006](https://web.archive.org/web/20100222220057/http://download.microsoft.com/download/7/c/1/7c156099-eb1e-4046-9c38-b5eef806f0bc/DigitalImageStarter06.exe) (archived copy), a free program from Microsoft; whether it writes this format was not checked
+- [Microsoft Picture It! 99](https://archive.org/details/microsoft_graphics_studio_-_picture_it_99) on archive.org
 
 ## Related formats
 
-- MIX (PhotoDraw), FlashPix
-- Compression: compound document, a variation of FlashPix
+- [FlashPix](../f/flashpix.md): the format it comes from
+- [MIX (PhotoDraw)](../m/mix-photodraw.md): another format with the same extension
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Format Information
-
-Four versions of MIX formats exist.
-They can be distinguished by the header inside the CompObj file within the OLE container.
-
-```
-Version 1 samples:
-Picture It! Picture'{56616800-C154-11CE-8553-00AA00A1F95B}
-Microsoft Picture It! Picture'{56616800-C154-11CE-8553-00AA00A1F95B}
-Microsoft Picture It! version 1 Picture'{56616800-C154-11CE-8553-00AA00A1F95B}
-Picture It! Collage'{56616800-C154-11CE-8553-00AA00A1F95B}
-
-Version 2 samples:
-Microsoft Picture It! version 2 Picture'{2D722850-8C4B-11D0-A96F-00A0C905410D}
-
-Version 3 samples:
-Microsoft Picture It! version 3 Picture'{18B8D020-B4FD-11D0-A97E-00A0C905410D}
-
-Version 4 samples:
-Microsoft Picture It! version 4 Picture'{18B8D020-B4FD-11D0-A97E-00A0C905410D}
-```
+Nothing more than the way to tell the versions apart is known. See the table above.
 
 ## Open questions and notes
 

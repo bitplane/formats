@@ -1,12 +1,12 @@
 ---
 id: mj2
 name: "MJ2"
-also_known_as: []
+also_known_as: ["Motion JPEG 2000"]
 kinds: ["animation"]
 extensions: ["mj2", "mjp2"]
 mime_types: ["video/mj2"]
 platforms: []
-developers: ["Joint Photographic Experts Group"]
+developers: ["Joint Photographic Experts Group (JPEG)"]
 first_released: "2001"
 date_basis: "sourced"
 registry_ids:
@@ -16,55 +16,41 @@ registry_ids:
   loc: ["fdd000127"]
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: ["samples"]
 ---
 
 # MJ2
 
-MJ2 (also known as Motion JPEG 2000 or Motion JPEG2000) is a video format defined by Part 3 of the [JPEG 2000](https://fileformats.archiveteam.org/wiki/JPEG_2000) standard. MJ2 supports audio as well.
+Video in which every picture is packed on its own with [JPEG 2000](../j/jpeg-2000-codestream.md). It can have sound. It is Part 3 of the JPEG 2000 standard.
 
 ## How to recognise it
 
-The registered MIME type is video/mj2. At least one document (source: [Part 3 Final Proposed Draft Amendment 2](http://www.jpeg.org/public/15444-3fpdam2.doc)) says it is video/mjp2 instead.
-
-The preferred filename extension is .mj2. The MIME type registration lists .mjp2 as an alternate extension.
-
-MJ2 files start with bytes `00 00 00 0c 6a 50 20 20 0d 0a 87 0a ?? ?? ?? ?? 66 74 79 70 6d 6a 70 32`.
+Begins with `00 00 00 0C 6A 50 20 20 0D 0A 87 0A`, then four bytes, then `66 74 79 70 6D 6A 70 32` (`ftypmjp2`). The extension is `.mj2`, sometimes `.mjp2`. The media type is `video/mj2`.
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| T.802 (01/2005) | January 2005 | First edition from the ITU | [ITU](https://www.itu.int/rec/T-REC-T.802/en) |
+| ISO/IEC 15444-3:2007 | 2007 | Second ISO edition, by its number | [Library of Congress](https://www.loc.gov/preservation/digital/formats/fdd/fdd000127.shtml) |
+| T.802 Amendment 1 | April 2010 | More profiles for archives | [ITU](https://www.itu.int/rec/T-REC-T.802/en), [Library of Congress](https://www.loc.gov/preservation/digital/formats/fdd/fdd000127.shtml) |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| MJ2 (Motion JPEG 2000) | not given | [fmt/337](https://pronom.nationalarchives.gov.uk/fmt/337) |
+The first ISO edition came out in 2001 or 2002. PRONOM lists one kind, [fmt/337](https://pronom.nationalarchives.gov.uk/fmt/337).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| FFmpeg / OpenJPEG | decodes the picture |
+| FFmpeg | plays the video; the pictures are decoded with its own JPEG 2000 decoder or with OpenJPEG |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-
 ## Documentation
 
-- ISO/IEC 15444-3
-- [ITU-T Rec. T.802](http://www.itu.int/rec/T-REC-T.802/en) (not free to download)
-- [JPEG 2000 Committee Drafts](http://old.jpeg.org/jpeg2000/CDs15444.html) → [fcd15444-3.pdf](http://old.jpeg.org/public/fcd15444-3.pdf)
-
-### More links
-
-- [JPEG 2000](https://en.wikipedia.org/wiki/JPEG_2000)
-- [JPEG 2000 standard](http://www.jpeg.org/jpeg2000/)
-- [JPEG 2000 Part 3 web site](http://www.jpeg.org/jpeg2000/j2kpart3.html)
+- [ITU-T T.802](https://www.itu.int/rec/T-REC-T.802/en), the same text as ISO/IEC 15444-3
+- [RFC 3745](https://www.rfc-editor.org/rfc/rfc3745.txt): media types and extensions
+- [Library of Congress: Motion JPEG 2000](https://www.loc.gov/preservation/digital/formats/fdd/fdd000127.shtml)
 
 ## Samples
 
@@ -77,17 +63,12 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [JPEG 2000 codestream](../j/jpeg-2000-codestream.md): how each picture is packed
+- [JP2](../j/jp2.md): the format for single pictures
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Format
-
-Like the other JPEG 2000 file formats, MJ2 files are structured as a sequence of objects called [boxes](https://fileformats.archiveteam.org/wiki/Boxes/atoms_format). Unlike the other JPEG 2000 formats, MJ2 is based on [ISO Base Media File Format](https://fileformats.archiveteam.org/wiki/ISO_Base_Media_File_Format). Codestreams in Motion JPEG 2000 files are JP2 codestreams, as defined for [JPEG 2000](https://fileformats.archiveteam.org/wiki/JPEG_2000).
+The file is a row of boxes, like other JPEG 2000 files. Unlike them, it follows the ISO base media file format, as MP4 does: the box `moov` describes the tracks and their times, and the pictures are in `mdat`.
 
 ## Open questions and notes
 
@@ -98,3 +79,7 @@ None recorded yet.
 - Date: <https://www.wikidata.org/wiki/Q3273017>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/MJ2), CC0
 - <https://ffmpeg.org/general.html>
+- <https://www.itu.int/rec/T-REC-T.802/en>
+- <https://www.rfc-editor.org/rfc/rfc3745.txt>
+- <https://www.loc.gov/preservation/digital/formats/fdd/fdd000127.shtml>
+- [ffmpeg: `libavformat/mov.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/mov.c)

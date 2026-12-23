@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["hpx"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Human Monitoring"]
 first_released: "2010"
 date_basis: "sourced"
 registry_ids:
@@ -16,7 +16,7 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
@@ -26,11 +26,11 @@ hipix (HPX) is a proprietary lossy image format, developed by a company named Hu
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.hpx`. No signature was found.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
@@ -56,10 +56,7 @@ None recorded yet.
 
 ## Original software
 
-- hipix; Windows
-- Where: no copy found (archive.org title search: hipix)
-- Best starting point available: nothing found yet
-- Remark: no copy found
+The maker's site is gone. Its archived copy has download pages, but the files were not checked.
 
 ## Related formats
 
@@ -78,4 +75,3 @@ Not written yet.
 - Date: <http://fileformats.archiveteam.org/wiki/Hipix>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Hipix), CC0
 - <https://web.archive.org/web/20131014174846/http://www.hipixpro.com/>
-- `sources/p2/orig.json` (survey file; public link needed)

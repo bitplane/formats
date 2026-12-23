@@ -16,7 +16,7 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
@@ -26,11 +26,11 @@ HMR is a raster graphic format, apparently a proprietary format from Bentley Sys
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.hmr`. No signature was found.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
@@ -38,10 +38,8 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-### More links
-
-- [Some discussion](http://gis.stackexchange.com/questions/21290/convert-hmr-to-geotiff)
-- [Another discussion](http://www.theswamp.org/index.php?topic=34061.0)
+- [Discussion at GIS Stack Exchange](http://gis.stackexchange.com/questions/21290/convert-hmr-to-geotiff)
+- [Discussion at The Swamp](http://www.theswamp.org/index.php?topic=34061.0)
 
 ## Samples
 
@@ -49,7 +47,7 @@ None recorded yet.
 
 ## Original software
 
-- Best starting point available: nothing found yet
+None found yet.
 
 ## Related formats
 

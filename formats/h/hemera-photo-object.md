@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["hpi"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Hemera Technologies"]
 first_released: "~1998"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["hpi"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # Hemera Photo-Object
@@ -34,31 +34,23 @@ Hemera Technologies bought rights to all Corel Photos, Clipart in the year 2000,
 
 ## How to recognise it
 
-The HPI file format header begins with hex values "`89 48 50 49 0d 0a 1a 0a`". The embedded JPEG usually starts at byte 32.
+Files begin with `89 48 50 49 0D 0A 1A 0A` (`.HPI`; TrID, from 2,051 files).
 
 Names other tools give it: `Hemera Photo-Object Image bitmap`, `deark: hpi`, `Hemera Photo Image :hpi:`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | unpacks the pictures inside: takes out the colour JPEG and the separate PNG mask |
+| deark | takes out the photo (JPEG) and the mask (PNG) |
 | XnView | named in its format list, depth unknown |
+| [HPI Extractor](https://etgdesign.com/programming/hpi-extractor) | Perl script that takes out both parts |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [Hemera Big Box of Art](https://archive.org/details/hemerabboadisk01)
-- [HPI Image Extractor](https://etgdesign.com/programming/hpi-extractor)
-- [Trial Photo-Object software and Samples](https://web.archive.org/web/20001209195400/http://www.hemera.com/downloads/trialpoeng.htm)
 
 ## Documentation
 
@@ -71,15 +63,16 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- [Hemera Photo Object](https://archive.org/details/hemera-photo-object-2006) (2006), archive.org
+- [Hemera 100,000 Photo ClipArt](https://archive.org/details/Hemera_100_000_Photo_ClipArt_7_CDs_Set_WinMac_2002_Eng) (2002), archive.org
 
 ## Related formats
 
-- [HTA (Hemera)](../h/hta-hemera.md)
+- [HTA (Hemera)](../h/hta-hemera.md): thumbnails from the same programs
 
 ## Technical specification
 
-Not written yet.
+From deark: little-endian. An 8-byte signature, 4 bytes, and then the position and length of a JPEG picture and of a PNG mask. If the mask's length is 0, there is none.
 
 ## Open questions and notes
 
@@ -91,3 +84,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Hemera_Photo-Object), CC0
 - [deark: `modules/misc.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc.c)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 189
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Hemera Photo-Object Image bitmap)

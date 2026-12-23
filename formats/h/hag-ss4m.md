@@ -16,33 +16,33 @@ registry_ids:
   loc: []
   dexvert: ["hagSS4M"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions", "original software"]
 ---
 
 # HAG SS4M
 
-No description yet.
+A picture from the data files (`.hag`) of a computer game. Which game was not found out in this pass.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.ss`. Files begin with `SS4M` (Game Extractor).
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| gameextractor | decodes the picture: its source unpacks indexed pictures |
+| Game Extractor (Java) | decodes the picture: 256 colours |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found yet.
 
 ## Samples
 
@@ -50,7 +50,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From Game Extractor: `SS4M`, a number, and then blocks, each with a 4-letter name and its length. The palette block has the number of colours, then the colours with 6 bits per colour part.
 
 ## Open questions and notes
 
@@ -67,4 +67,4 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- `sources/p3/ge/HAG_SS_SS4M.java` (survey file; public link needed) (github.com/wattostudios/GameExtractor)
+- [Game Extractor](https://github.com/wattostudios/GameExtractor), `HAG_SS_SS4M`

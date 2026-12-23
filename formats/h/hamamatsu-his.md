@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["his"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Hamamatsu"]
 first_released: "~1995"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,33 +16,34 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # Hamamatsu HIS
 
-No description yet.
+An image format of programs by Hamamatsu for scientific cameras. A file can hold a series of pictures.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.his`. Files begin with `IM` (Bio-Formats).
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Bio-Formats | decodes the picture: its source reads the pixels |
+| Bio-Formats (Java) | reads the pixels |
+| Image SXM (Macintosh) | reads, according to Bio-Formats |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://bio-formats.readthedocs.io/en/stable/supported-formats.html>
+- [Bio-Formats: Hamamatsu HIS](https://bio-formats.readthedocs.io/en/stable/formats/hamamatsu-his.html): rates the available information as fair
 
 ## Samples
 
@@ -50,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -58,7 +59,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From Bio-Formats: little-endian. Each picture has a 64-byte header: `IM`, the length of a comment, width, height, and the type of the pixels. The number of pictures is at offset 14. The comment and the pixels follow.
 
 ## Open questions and notes
 
@@ -67,4 +68,5 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- `sources/p3/bf/HISReader.java` (survey file; public link needed) (github.com/ome/bioformats)
+- [Bio-Formats: HISReader.java](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/HISReader.java)
+- [Bio-Formats: Hamamatsu HIS](https://bio-formats.readthedocs.io/en/stable/formats/hamamatsu-his.html)

@@ -1,7 +1,7 @@
 ---
 id: msx-basic-graphics
 name: "MSX BASIC graphics"
-also_known_as: []
+also_known_as: ["MSX screen dump", "BSAVE"]
 kinds: ["raster"]
 extensions: ["grp", "sc2", "sc5", "sc6", "sc7", "sc8", "scc"]
 mime_types: []
@@ -16,47 +16,50 @@ registry_ids:
   loc: []
   dexvert: ["msxBASIC"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # MSX BASIC graphics
 
-MSX BASIC graphics refers to a family of raster graphics formats associated with MSX computers, and apparently MSX BASIC in particular. They appear to be the MSX version of [BSAVE Image](../b/bsave-image.md).
+Pictures of MSX home computers, saved straight from the memory of the video chip with the BASIC command `BSAVE`. There is one kind for each screen mode. They are the MSX version of [BSAVE images](../b/bsave-image.md).
 
 ## How to recognise it
 
-Names other tools give it: `MSX BASIC Graphics bitmap`, `MSX SC2/GRP`, `MSX GE5/GE6`, `MSX screen 7-12`, `Msx 2 Screen :msx2:`.
+Begins with `FE 00 00`. The next two bytes are the last address, low byte first, and then usually `00 00`. The extension tells the screen mode.
+
+Names other tools give it: `MSX BASIC Graphics bitmap`, `MSX SC2/GRP`, `MSX GE5/GE6`, `MSX screen 7-12`.
 
 ## Versions and variants
 
-None recorded yet.
+| Screen | Picture | Extensions |
+|---|---|---|
+| 2 | 256×192, 15 colours | `.sc2`, `.grp` |
+| 3 | 64×48, 15 colours | `.sc3` |
+| 4 | 256×192, 16 colours | `.sc4` |
+| 5 | 256×212, 16 colours | `.sc5`, `.ge5` |
+| 6 | 512×212, 4 colours | `.sc6` |
+| 7 | 512×212, 16 colours | `.sc7`, `.ge7` |
+| 8 | 256×212, 256 colours | `.sc8`, `.ge8`, `.pic` |
+| 10 | 256×212, 12,515 colours | `.sca`, `.s10` |
+| 12 | 256×212, 19,268 colours | `.scc`, `.srs`, `.yjk`, `.s12`, `.scs` |
+
+Source: ArchiveTeam wiki. Screens 5 to 12 can have twice as many rows, with the other half in a second file (`.s15`, `.s16`, `.s17`, `.s18`, `.s1a`, `.s1c`). Screens 5 to 8 need an MSX2, and 10 to 12 an MSX2+.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
+| RECOIL | decodes screens 2 to 8 and 10 to 12, with colours, second halves and sprites |
 | wuimg | decodes the picture |
-| RECOIL | decodes the picture: screens 2 to 8 and 10 to 12, with palettes, second fields and sprites |
 | XnView | named in its format list, depth unknown |
+| [MSX Screen Converter](http://msx.jannone.org/conv/) | makes such files from modern pictures |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [MSX Screen Converter](http://msx.jannone.org/conv/)
-- [PIC2MSX (GUI) and PICMSX (CMD)](http://www.msxblue.com/temp2/PIC2MSX.zip)
-- [MSXViewer5 Screen Converter (MarMSX)](https://marmsx.msxall.com/msxvw/msxvw5/download/MSX_Viewer_5.2.3_Win.zip)
-
 ## Documentation
 
-### More links
-
-- [Xee forum thread (taken down)](https://bitbucket.org/WAHa_06x36/xee/issues/310/support-for-msx-image-formats)
+None found by the makers. RECOIL's source is the best description.
 
 ## Samples
 
@@ -67,37 +70,26 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+An MSX computer writes such files itself, from BASIC.
+
+- [MSX Viewer 5](https://marmsx.msxall.com/msxvw/msxvw5/download/MSX_Viewer_5.2.3_Win.zip): converter for Windows
 
 ## Related formats
 
-- [Graph Saurus](../g/graph-saurus.md)
+- [BSAVE image](../b/bsave-image.md): the same idea on the IBM PC
+- [Graph Saurus](../g/graph-saurus.md): similar files with their own packing
 
 ## Technical specification
 
-Not written yet.
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 1 | `FE` |
+| 1 | 2 | 0 |
+| 3 | 2 | last address |
+| 5 | 2 | 0 |
+| 7 | | the video memory |
 
-What the ArchiveTeam wiki says:
-
-### Formats
-
-| Format name | Format details | Ext. | Signature | File size |
-|---|---|---|---|---|
-| Screen 2 | 256x192, 15 colors | .SC2 .GRP | `FE 00 00 FF 37 00 00` | 14343 or 16391 |
-| Screen 3 | 64x48, 15 colors | .SC3 | `FE 00 00 ?` | ? |
-| Screen 4 | 256x192, 16 colors | .SC4 | `FE 00 00 ?` | 16391 |
-| Screen 5 | 256x212, 16 colors | .SC5 .GE5 | `FE 00 00 ?` | ? |
-| Screen 5 Interlaced | 256x424, 16 colors | .SC5 .S15 | `FE 00 00 ?` | 30375 |
-| Screen 6 | 512x212, 4 colors | .SC6 | `FE 00 00 ?` | ? |
-| Screen 6 Interlaced | 512x424, 4 colors | .SC6 .S16 | `FE 00 00 ?` | ? |
-| Screen 7 | 512x212, 16 colors | .SC7 .GE7 | `FE 00 00 FF D3 00 00` | ? |
-| Screen 7 Interlaced | 512x424, 16 colors | .SC7 .S17 | ? | ? |
-| Screen 8 | 256x212, 256 colors | .SC8 .GE8 .PIC | `FE 00 00 FF D3 00 00` | ? |
-| Screen 8 Interlaced | 256x424, 256 colors | .SC8 .S18 | ? | ? |
-| Screen 10 | 256x212, 12,515 colors | .SCA .S10 (MSXViewer5 Screen Converter) | `FE 00 00 ?` | 54279 |
-| Screen 10 Interlaced | 256x424, 12,515 colors | .SCA .S1A | `FE 00 00 ?` | ? |
-| Screen 12 | 256x212, 19,268 colors | .SCC .SRS .YJK .S12 (MSX Screen Converter) .SCS (PIC2MSX / PICMSX) | `FE 00 00 FF D3 00 00` | 54279 |
-| Screen 12 Interlaced | 256x424, 19,268 colors | .SCC .S1C | `FE 00 00 ?` | ? |
+Colours, when they are saved, are at the place where the video chip's memory keeps them: offset 7,047 for screen 2 and 30,343 for screen 5. If they are missing, the standard colours are used.
 
 ## Open questions and notes
 

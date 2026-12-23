@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["msp"]
 mime_types: []
-platforms: ["PC"]
-developers: []
+platforms: ["Windows"]
+developers: ["Microsoft"]
 first_released: "1985"
 date_basis: "sourced"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["msp"]
 opened_by: "library"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # MSP (Microsoft Paint)
 
-MSP (Microsoft Paint, or Windows Paint) is the native file format of the Paint application included with Microsoft Windows versions 1 and 2. It is a bi-level raster image format.
+Black-and-white pictures from Paint in Windows 1 and 2. Windows 3 replaced it with [BMP](../b/bmp.md).
 
 ## How to recognise it
 
@@ -34,42 +34,26 @@ Names other tools give it: `Microsoft Paint bitmap`, `Microsoft Paint :msp:`.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| Microsoft Paint | 1 | [x-fmt/214](https://pronom.nationalarchives.gov.uk/x-fmt/214) |
-| Microsoft Paint | 2 | [fmt/912](https://pronom.nationalarchives.gov.uk/fmt/912) |
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Version 1, [x-fmt/214](https://pronom.nationalarchives.gov.uk/x-fmt/214) | 1985 (Windows 1) | Pixels are not packed | [EGFF](https://www.fileformat.info/format/mspaint/egff.htm) |
+| Version 2, [fmt/912](https://pronom.nationalarchives.gov.uk/fmt/912) | not found | Every row is packed with run lengths | [EGFF](https://www.fileformat.info/format/mspaint/egff.htm) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow | reads and writes |
-| RECOIL | decodes the picture |
-| deark | decodes the picture |
-| ffmpeg | decodes the picture |
+| Microsoft Paint | the original program; the one in Windows 3.1 could still read the files |
+| Pillow | reads versions 1 and 2, writes version 1 |
+| deark, FFmpeg, RECOIL | decode the picture |
 | XnView | named in its format list, depth unknown |
-| hiJaakExpress (run by dexvert, win7) | another old program |
-| pv (run by dexvert, dos) | another old program |
+| HiJaak Express, pv | old programs that dexvert uses to convert the files |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Microsoft Paint](https://fileformats.archiveteam.org/wiki/Microsoft_Paint) (Windows 3.1x version can convert to [a .bmp file](../b/bmp.md).)
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) (MSP version 2 only?)[[citation needed](http://en.wikipedia.org/wiki/WP:NEEDCITE)]
-- [deark](https://entropymine.com/deark/)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [Microsoft Paint File Format Summary](https://www.fileformat.info/format/mspaint/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
+- [Microsoft Paint File Format Summary](https://www.fileformat.info/format/mspaint/egff.htm), from the Encyclopedia of Graphics File Formats
 
 ## Samples
 
@@ -83,17 +67,24 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [BMP](../b/bmp.md): the format that took its place
 
 ## Technical specification
 
-Not written yet.
+Little-endian, two bytes per number. The header has 32 bytes:
 
-What the ArchiveTeam wiki says:
+| Offset | Meaning |
+|---|---|
+| 0 | `DanM` (version 1) or `LinS` (version 2) |
+| 4, 6 | width and height |
+| 8, 10 | shape of the pixels on the screen |
+| 12, 14 | shape of the pixels on the printer |
+| 16, 18 | size of the printer's page |
+| 24 | checksum: the first twelve numbers combined with XOR |
 
-### Format
+One bit is one pixel, and 1 is white. In version 1 the rows follow the header.
 
-Files have a 32-byte header.
+In version 2 a list with the length of each packed row comes first. In a row, a zero byte is followed by a count and a value to repeat. Any other byte is the number of plain bytes that follow.
 
 ## Open questions and notes
 
@@ -108,3 +99,4 @@ None recorded yet.
 - [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 278
 - [dexvert: `src/format/image/msp.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/msp.js)
+- [Microsoft Paint File Format Summary](https://www.fileformat.info/format/mspaint/egff.htm)

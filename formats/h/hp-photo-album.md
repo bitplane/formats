@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["document, catalogue or container"]
 extensions: ["albm"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Hewlett-Packard"]
 first_released: "~2002"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "samples"]
 ---
 
 # HP Photo Album
@@ -26,7 +26,7 @@ HP PhotoSmart Photo Printing Software creates a file with the extension .ALBM wh
 
 ## How to recognise it
 
-Not recorded yet.
+A Microsoft compound file, which begins with `D0 CF 11 E0`. It has parts named `ImagesStore` and `PagesStore`.
 
 ## Versions and variants
 
@@ -65,15 +65,13 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [HP Photo Printing Software](https://archive.org/details/HP_Photosmart_1315-1218-1215-1115-1100-1000-100_Printers_C8441-10005_HP_2001) (2001), Windows, archive.org; writes the format
 
 ## Related formats
 
 None recorded yet.
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

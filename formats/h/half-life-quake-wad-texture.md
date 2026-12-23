@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["mip", "wad"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["id Software", "Valve"]
 first_released: "1996"
 date_basis: "sourced"
 registry_ids:
@@ -16,34 +16,37 @@ registry_ids:
   loc: []
   dexvert: ["halfLifeMIP"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Half-Life / Quake WAD texture (MIP)
 
-No description yet.
+The wall and floor pictures of the games Quake and Half-Life. Each is kept in four sizes, so that the game can use a small one for things that are far away. The pictures sit together in a `.wad` file.
 
 ## How to recognise it
 
-Not recorded yet.
+A `.wad` file begins with `WAD2` (Quake) or `WAD3` (Half-Life). A picture alone (`.mip`) has no signature.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Game | Difference | Source |
+|---|---|---|---|
+| WAD2 | Quake | | TWHL |
+| WAD3 | Half-Life | each picture has its own 256 colours | TWHL, Game Extractor |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| gameextractor | decodes the picture: its source reads indexed pixels and the palette |
+| Game Extractor (Java) | decodes the picture: the WAD3 kind |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/Quake_(video_game)>
+- [TWHL: WAD3 specification](https://twhl.info/wiki/page/Specification:_WAD3)
 
 ## Samples
 
@@ -51,15 +54,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- Quake and Half-Life, games for DOS and Windows
 
 ## Related formats
 
-None recorded yet.
+- [Quake 2 Texture](../q/quake-2-texture.md): the next game
 
 ## Technical specification
 
-Not written yet.
+From the TWHL description and Game Extractor: a name of 16 bytes, width and height (4 bytes each), and four offsets, one for each size. The pixels follow, with one byte each. In WAD3 a 2-byte number and the colours come after the smallest picture.
 
 ## Open questions and notes
 
@@ -68,5 +71,6 @@ None recorded yet.
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Quake_(video_game)>
-- `sources/p3/ge/WAD_WAD3_MIP.java` (survey file; public link needed) (github.com/wattostudios/GameExtractor)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 466
+- [TWHL: WAD3 specification](https://twhl.info/wiki/page/Specification:_WAD3)
+- [Game Extractor](https://github.com/wattostudios/GameExtractor), `WAD_WAD3_MIP`

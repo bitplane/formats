@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["hru"]
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "specification"]
 ---
 
 # HRU
@@ -34,28 +34,20 @@ Names other tools give it: `HRU bitmap`, `HRU :hru:`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: layout from: not stated; a GIF whose signature is replaced by 28 fixed bytes; own claims: written files checked with XnView |
-| XnView | named in its format list, depth unknown |
-
-PNGCrushCS says its layout came from: not stated.
+| XnView | reads and writes, according to the ArchiveTeam wiki |
+| PNGCrushCS (C#) | reads and writes; gives no source for its layout, but says that its files were checked with XnView |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) (read/write)
-
 ## Documentation
 
-- Notes: XnView writes files beginning "5KP51"; no published description
+None found yet.
 
 ## Samples
 
@@ -63,7 +55,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [XnView](https://www.xnview.com/); writes the format
 
 ## Related formats
 
@@ -71,7 +63,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Only from PNGCrushCS, with no other source to check it: a GIF picture whose first bytes are replaced by 28 fixed bytes.
 
 ## Open questions and notes
 

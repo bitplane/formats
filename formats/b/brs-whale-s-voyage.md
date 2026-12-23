@@ -1,12 +1,12 @@
 ---
 id: brs-whale-s-voyage
 name: "BRS (Whale's Voyage)"
-also_known_as: []
+also_known_as: ["BRS"]
 kinds: ["raster"]
 extensions: ["brs"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Amiga"]
+developers: ["Neo Software"]
 first_released: "1993"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["whalesVoyageGraphic"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # BRS (Whale's Voyage)
@@ -34,7 +34,7 @@ Names other tools give it: `Whale's Voyage graphic`.
 
 ## Versions and variants
 
-None recorded yet.
+One version is known.
 
 ## What opens it
 
@@ -45,18 +45,13 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [wuimg](https://codeberg.org/kaleido/wuimg)
-- [deark](https://entropymine.com/deark/) (Converts to ILBM)
 
 ## Documentation
 
-### More links
-
-- [Moby Games: Whale's Voyage](https://www.mobygames.com/game/10545/whales-voyage/)
+- [deark: `ilbm.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/ilbm.c), module `wv_brs`
 
 ## Samples
 
@@ -68,11 +63,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [ILBM](../i/ilbm.md): the format it hides
 
 ## Technical specification
 
-Not written yet.
+From deark's source. The file is an ILBM file whose four-letter names were changed: `NEO!` stands for `FORM`, `NEOP` for `ILBM`, `NEOA` for `CAMG`, `NEOB` for `BMHD`, `NEOC` for `CMAP` and `NEOD` for `BODY`. The rest is as in ILBM.
 
 ## Open questions and notes
 
@@ -84,3 +79,5 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/BRS_(Whale%27s_Voyage)), CC0
 - [dexvert: `src/format/image/whalesVoyageGraphic.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/whalesVoyageGraphic.js)
 - [deark: `modules/ilbm.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/ilbm.c)
+- [deark: `ilbm.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/ilbm.c)
+- [Wikipedia: Whale's Voyage](https://en.wikipedia.org/wiki/Whale%27s_Voyage)

@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["ndpi"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Hamamatsu"]
 first_released: "~2005"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,36 +16,35 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # Hamamatsu NDPI
 
-No description yet.
+NDPI is the format of Hamamatsu's slide scanners, which turn a whole microscope slide into one very large picture. It is much like TIFF.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.ndpi`. It looks like a TIFF file, with the tag 65420 (OpenSlide).
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow | only as a TIFF file; extra data may be ignored |
-| ImageMagick | only as a TIFF file; extra data may be ignored |
-| image-rs | only as a TIFF file; extra data may be ignored |
-| Bio-Formats | decodes the picture |
+| OpenSlide | reads the whole slide |
+| Bio-Formats | reads |
+| Pillow, ImageMagick, image-rs | only as a TIFF file; probably only the smaller pictures |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://bio-formats.readthedocs.io/en/stable/supported-formats.html>
+- [OpenSlide: Hamamatsu format](https://openslide.org/formats/hamamatsu/)
 
 ## Samples
 
@@ -53,22 +52,24 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
-None recorded yet.
+- [TIFF](../t/tiff.md): the base
+- [Hamamatsu VMS](../h/hamamatsu-vms.md): by the same makers
 
 ## Technical specification
 
-Not written yet.
+From OpenSlide: a TIFF-like file with extra tags. Each size of the slide is one JPEG picture. The largest is bigger than JPEG allows, so its width and height are set to 0. A tag lists places where decoding can start.
 
 ## Open questions and notes
 
-- only the smaller levels are likely to open: a full slide is one JPEG larger than JPEG allows, which needs OpenSlide's special handling
+libtiff, which many programs use, cannot read the headers of these files, according to OpenSlide.
 
 ## Sources
 
 - Date: no source
 - [Bio-Formats format table](https://bio-formats.readthedocs.io/en/stable/supported-formats.html)
 - <https://openslide.org/formats/hamamatsu/>
+- [OpenSlide: Hamamatsu format](https://openslide.org/formats/hamamatsu/)

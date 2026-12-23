@@ -52,7 +52,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Scribus wiki](http://wiki.scribus.net/canvas/Scribus)
 - [List of Scribus file formats](http://wiki.scribus.net/canvas/File_types_and_resources_used_by_Scribus)
 - [Scribus](https://en.wikipedia.org/wiki/Scribus)
-- [XML Processing of SLA Files](http://www.thomas-zastrow.de/scribus/AutomatisationOfSLA.pdf)
+- [XML Processing of SLA Files](https://web.archive.org/web/20140327060728/http://www.thomas-zastrow.de/scribus/AutomatisationOfSLA.pdf) (archived copy)
 
 ## Samples
 

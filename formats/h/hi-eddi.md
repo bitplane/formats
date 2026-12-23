@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["hed"]
 mime_types: []
 platforms: ["Commodore 64"]
-developers: []
+developers: ["Hans Haberl"]
 first_released: "1985"
 date_basis: "sourced"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["hiEddi"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Hi-Eddi
 
-Drazpaint is a raster graphics program for the Commodore 64. It was developed by Hasn Haberl and published by Markt & Technik Verlag. Each image is 320x200 and broken up into 8x8 cells in which each cell can use 2 colors.
+Hi-Eddi is a paint program for the Commodore 64 by Hans Haberl. It was first printed in the magazine 64'er in January 1985, for readers to type in. A picture is 320 by 200 pixels, with 2 colours in each square of 8 by 8 pixels.
 
 ## How to recognise it
 
@@ -32,33 +32,28 @@ Names other tools give it: `Hi-Eddi :hed:`.
 
 ## Versions and variants
 
-None recorded yet.
+| Kind | Memory | Source |
+|---|---|---|
+| black and white | `$2000`–`$3FFF` | C64-Wiki |
+| colour | `$2000`–`$4400` | C64-Wiki |
+
+RECOIL and the ArchiveTeam wiki only know the colour kind.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| abydosconvert | decodes the picture |
+| RECOIL | decodes the picture; read only |
+| abydos | decodes the picture |
 | view64 | decodes the picture |
-| RECOIL | decodes the picture: plain C64 hi-res data |
 | XnView | named in its format list, depth unknown |
-| tomsViewer (run by dexvert, win7) | another old program |
+| Tom's Viewer | old viewer, used by dexvert |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [abydos](http://snisurset.net/code/abydos/)
-
 ## Documentation
 
-### More links
-
-- <https://www.c64-wiki.de/wiki/Hi-Eddi>
-- <https://csdb.dk/release/?id=180430>
+- [C64-Wiki: Hi-Eddi](https://www.c64-wiki.de/wiki/Hi-Eddi) (in German), with the file format
 
 ## Samples
 
@@ -66,7 +61,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Hi-Eddi](https://csdb.dk/release/?id=180430), Commodore 64 (CSDb blocks automated requests, so this was not opened again)
 
 ## Related formats
 
@@ -74,7 +69,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: two bytes of load address, 8,000 bytes of pixels, and the colours from offset 8,194.
 
 ## Open questions and notes
 
@@ -82,7 +77,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/Hi-Eddi>
+- Date: [C64-Wiki: Hi-Eddi](https://www.c64-wiki.de/wiki/Hi-Eddi) (January 1985)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Hi-Eddi), CC0
 - [dexvert: `src/format/image/hiEddi.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/hiEddi.js)
 - [recoil: `recoil.fu` line 10722](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10722)

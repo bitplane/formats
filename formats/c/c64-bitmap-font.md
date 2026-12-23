@@ -1,7 +1,7 @@
 ---
 id: c64-bitmap-font
 name: "C64 bitmap font (8x8)"
-also_known_as: []
+also_known_as: ["64C"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["64c"]
 mime_types: []
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # C64 bitmap font (8x8)
 
-No description yet.
+A set of characters for the Commodore 64, copied from memory. The computer shows letters and simple graphics by using such a set.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The file has at most 2,050 bytes, and its first byte is zero. The extension is `.64c`.
 
 ## Versions and variants
 
-None recorded yet.
+There are no versions.
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `Decode64c`
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [CharPad](../c/charpad.md): a later format for character sets
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. After the load address (2 bytes) come the characters, 8 bytes each, one byte for each row of 8 pixels. A full set has 256 characters.
 
 ## Open questions and notes
 
@@ -68,3 +68,4 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 10514](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10514)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)

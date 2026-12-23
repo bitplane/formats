@@ -1,14 +1,14 @@
 ---
 id: btpc
 name: "BTPC"
-also_known_as: []
+also_known_as: ["Binary Tree Predictive Coding"]
 kinds: ["raster"]
 extensions: ["btpc"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "mid 1990s"
-date_basis: "sourced"
+developers: ["John Robinson"]
+first_released: "~1997"
+date_basis: "estimate, with a sourced limit of <=1997"
 registry_ids:
   just_solve: "BTPC"
   pronom: []
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # BTPC
@@ -28,11 +28,14 @@ BTPC was succeeded by [APT](../a/adaptive-prediction-trees.md).
 
 ## How to recognise it
 
-Version 5 files start with ASCII "`btpc 5.`".
+Files of version 5 start with `btpc 5.`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 4.1 | not found | Faster, but weaker with colour and with two-colour pictures | [BTPC Version 5](http://www.intuac.com/userport/john/btpc5/) |
+| 5 | March 2003 | Packs colour and two-colour pictures better | as above |
 
 ## What opens it
 
@@ -44,7 +47,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found yet.
+- [BTPC Version 5](http://www.intuac.com/userport/john/btpc5/), the author's page with source code
+- J. A. Robinson, "Efficient General-Purpose Image Compression with Binary Tree Predictive Coding", IEEE Transactions on Image Processing 6 (4), April 1997, pages 601 to 607; not read for this page
 
 ## Samples
 
@@ -52,22 +56,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [BTPC Version 5](http://www.intuac.com/userport/john/btpc5/): source code and Windows programs; `cbtpc` writes the format from PBM, PGM and PPM, `dbtpc` reads it
 
 ## Related formats
 
-None recorded yet.
+- [APT](../a/adaptive-prediction-trees.md): the next method by the same author
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Link
-
-- [BTPC Version 5 website](http://www.intuac.com/userport/john/btpc5/)
-- [Efficient general-purpose image compression with binary tree predictive coding](https://www.ncbi.nlm.nih.gov/pubmed/18282953)
+From the author's page. The picture is stored from coarse to fine. Each step guesses the points between those already known and stores the error, packed with Huffman codes. The quality goes from 0 to 100, and 100 means no loss. The exact layout is only in the source code.
 
 ## Open questions and notes
 
@@ -75,6 +72,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/BTPC>
+- Date: [BTPC Version 5](http://www.intuac.com/userport/john/btpc5/) (it names a paper from April 1997); the wiki says mid 1990s
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/BTPC), CC0
 - <http://www.intuac.com/userport/john/btpc5/>

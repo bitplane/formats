@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["hic"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "~1993"
-date_basis: "unsourced estimate"
+platforms: ["DOS"]
+developers: ["HomeBrew Software"]
+first_released: "1993"
+date_basis: "sourced"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["homeBrewIcon"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "reverse engineering"]
+status: researched
+needs: ["specification", "samples", "reverse engineering"]
 ---
 
 # HomeBrew / Gateworld icon
 
-No description yet.
+The small pictures from which the DOS game GateWorld builds its levels. The game is by HomeBrew Software.
 
 ## How to recognise it
 
-Names other tools give it: `HomeBrew Icon`.
+Extension `.hic`. Files begin with `HomeBrew Icon File` and the byte `1A` (TrID, from 3 files).
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
@@ -44,17 +44,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [ModdingWiki: Gateworld](https://moddingwiki.shikadi.net/wiki/Gateworld): lists the game's files, with no layout for this one yet
 
 ## Samples
 
-- [dexvert samples: homeBrewIcon](https://sembiance.com/fileFormatSamples/image/homeBrewIcon/)
+None recorded yet.
 
 ## Original software
 
-- GateWorld (1993); DOS; game; the format owner's own
-- Where: GateWorld: The Home Planet (1993) on archive.org
-- Best starting point available: only a viewer or converter
+- [GateWorld: The Home Planet](https://archive.org/details/gateworld-the-home-planet) (1993), DOS game, archive.org; only reads the format
 
 ## Related formats
 
@@ -66,10 +64,12 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+The colours are in other files, `.hpa`, which begin with `HomeBrew Palette File` (TrID).
 
 ## Sources
 
-- Date: no source
 - [dexvert: `src/format/image/homeBrewIcon.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/homeBrewIcon.js)
 - <https://archive.org/details/gateworld-the-home-planet>
+- Date: [archive.org: GateWorld](https://archive.org/details/gateworld-the-home-planet)
+- [ModdingWiki: Gateworld](https://moddingwiki.shikadi.net/wiki/Gateworld)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (HomeBrew Icon)

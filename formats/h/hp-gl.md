@@ -7,7 +7,7 @@ extensions: ["hpgl", "hpg", "hgl", "plt"]
 mime_types: []
 platforms: []
 developers: ["Hewlett-Packard"]
-first_released: "~1977"
+first_released: "1977"
 date_basis: "sourced"
 registry_ids:
   just_solve: "HP-GL"
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["hpgl"]
 opened_by: "library"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # HP-GL
@@ -37,6 +37,11 @@ As PRONOM lists them:
 | Hewlett Packard Graphics Language | not given | [x-fmt/293](https://pronom.nationalarchives.gov.uk/x-fmt/293) |
 | Hewlett Packard Vector Graphic Plotter File | not given | [x-fmt/83](https://pronom.nationalarchives.gov.uk/x-fmt/83) |
 | Hewlett Packard Graphics Language | 2 | [fmt/1174](https://pronom.nationalarchives.gov.uk/fmt/1174) |
+
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| HP-GL | 1977 | first used with the plotter HP 9872 | [Wikipedia: HP-GL](https://en.wikipedia.org/wiki/HP-GL) |
+| HP-GL/2 | <=1990 | line widths, and a binary form | [Wikipedia: HP-GL](https://en.wikipedia.org/wiki/HP-GL) |
 
 ## What opens it
 
@@ -82,7 +87,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+A text file with short commands of two letters and numbers. `PU50,50;` lifts the pen and moves it to a point, and `PD` lowers it. One unit is 1/40 of a millimetre (Wikipedia).
 
 ## Open questions and notes
 
@@ -95,3 +100,4 @@ Not written yet.
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 184
 - [dexvert: `src/format/image/hpgl.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/hpgl.js)
 - [im: `config/delegates.xml.in`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/config/delegates.xml.in)
+- [Wikipedia: HP-GL](https://en.wikipedia.org/wiki/HP-GL)

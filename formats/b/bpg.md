@@ -1,12 +1,12 @@
 ---
 id: bpg
 name: "BPG"
-also_known_as: []
+also_known_as: ["Better Portable Graphics"]
 kinds: ["raster"]
 extensions: ["bpg"]
-mime_types: []
+mime_types: ["image/bpg"]
 platforms: []
-developers: []
+developers: ["Fabrice Bellard"]
 first_released: "2014"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["bpg"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # BPG
@@ -28,17 +28,14 @@ BPG (Better Portable Graphics) is a compressed raster graphic format, using [HEV
 
 ## How to recognise it
 
-BPG files start with the following 4-byte magic pattern: `42 50 47 fb`.
-
-Names other tools give it: `Better Portable Graphics`, `BPG (Better Portable Graphics)`.
+The file starts `42 50 47 FB`. The extension is `.bpg`. The type `image/bpg` is in use but not registered.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| Better Portable Graphics | not given | [fmt/687](https://pronom.nationalarchives.gov.uk/fmt/687) |
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 0.9.5 | 2015 | The version that the specification describes | [specification](https://bellard.org/bpg/bpg_spec.txt) |
+| 0.9.8 | 21 April 2018 | The last release of the software | [bellard.org](https://bellard.org/bpg/) |
 
 ## What opens it
 
@@ -49,28 +46,19 @@ As PRONOM lists them:
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [Tom's Editor](https://fileformats.archiveteam.org/wiki/Tom%27s_Editor)
 - [libbpg](https://bellard.org/bpg/)
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick)
 
 ## Documentation
 
-- [BPG Specification](http://bellard.org/bpg/bpg_spec.txt)
-
+- [BPG specification](https://bellard.org/bpg/bpg_spec.txt), version 0.9.5
+- [BPG Image format](https://bellard.org/bpg/), the author's page
 ### More links
-
-- [Official format specification](https://bellard.org/bpg/bpg_spec.txt)
-- [Official site](http://bellard.org/bpg/)
-- [Wikipedia article](https://en.wikipedia.org/wiki/Better_Portable_Graphics)
+- [Wikipedia: Better Portable Graphics](https://en.wikipedia.org/wiki/Better_Portable_Graphics)
 - [BPG, a still-image format from video compression](http://lwn.net/Articles/625535/)
-- [Some discussion](https://news.ycombinator.com/item?id=8704629)
-- [Identification of BPG format](https://issues.apache.org/jira/browse/TIKA-1491)
-- [Online demonstrator](http://xooyoozoo.github.io/yolo-octo-bugfixes/)- shows quality differences between similarly-sized images in [JPEG](../j/jpeg.md), [JP2](../j/jp2.md), [WebP](../w/webp.md) and BPG formats
-- [Unofficial Github mirror](https://github.com/mirrorer/libbpg)
+- [Unofficial copy of the source](https://github.com/mirrorer/libbpg)
 
 ## Samples
 
@@ -81,7 +69,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [libbpg](https://bellard.org/bpg/) by Fabrice Bellard: open source, for Linux, Windows and Mac; `bpgenc` writes and `bpgdec` reads the format, and `bpgview` shows it
 
 ## Related formats
 
@@ -90,7 +78,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From the specification. After the signature come the kind of colour (3 bits) and transparency (1 bit), the bit depth less 8 (4 bits), the colour space (4 bits) and four flags, among them one for animation. The width, the height and the length of the data follow as numbers of varying size: 7 bits per byte, and the top bit says that more follows. Then come optional extra parts (EXIF, colour profile, XMP, settings for an animation) and the HEVC data, whose headers are shortened. A component can have 8 to 14 bits. The loss-free kind uses the same layout.
 
 ## Open questions and notes
 
@@ -102,3 +90,4 @@ Not written yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/BPG), CC0
 - [dexvert: `src/format/image/bpg.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/bpg.js)
 - [im: `config/delegates.xml.in`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/config/delegates.xml.in)
+- [BPG specification](https://bellard.org/bpg/bpg_spec.txt)

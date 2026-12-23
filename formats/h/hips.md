@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: []
 mime_types: []
 platforms: ["Unix"]
-developers: []
+developers: ["New York University", "Michael S. Landy"]
 first_released: "~1982"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "specification", "samples", "original software"]
 ---
 
 # HIPS
@@ -26,32 +26,26 @@ HIPS is a proprietary image processing and computer vision toolkit for Unix comp
 
 ## How to recognise it
 
-Not recorded yet.
+No signature was found.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads, with conditions |
-| netpbm hipstopgm | decodes the picture |
+| Netpbm `hipstopgm` | decodes the picture; puts all pictures of a series below each other |
+| Pillow plug-in (third party) | reads, with conditions |
+| [XV Jumbo Patches](http://www.gregroelofs.com/greg_xv.html) | adds the format to the viewer XV |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): hipstopgm
-- [XV Jumbo Patches](http://www.gregroelofs.com/greg_xv.html)
-- [The HIPS Image Processing System](http://www.cns.nyu.edu/~msl/hipsdescr.html)
-
 ## Documentation
 
-None found yet.
+- [Netpbm: hipstopgm](https://netpbm.sourceforge.net/doc/hipstopgm.html)
+- [The HIPS Image Processing System](http://www.cns.nyu.edu/~msl/hipsdescr.html) (did not answer in December 2026)
 
 ## Samples
 
@@ -59,15 +53,13 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
 None recorded yet.
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -84,3 +76,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/HIPS>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/HIPS), CC0
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
+- [Netpbm: hipstopgm](https://netpbm.sourceforge.net/doc/hipstopgm.html)

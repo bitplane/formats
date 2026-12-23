@@ -71,15 +71,15 @@ Not all of these have been checked against the table above.
 
 - <http://www.worldofspectrum.org/faq/reference/formats.htm>
 - [Speccy Emulator File Formats](https://web.archive.org/web/20120330020033/http://www.nvg.ntnu.no/sinclair/faq/fileform.html#SCR) (from archive.org)
-- [ZX Spectrum computers from the 1980s to be made again in Beeston](http://www.nottinghampost.com/Retro-consoles-1980s-Beeston/story-25853247-detail/story.html)
+- [ZX Spectrum computers from the 1980s to be made again in Beeston](https://web.archive.org/web/20150226211106/http://www.nottinghampost.com/Retro-consoles-1980s-Beeston/story-25853247-detail/story.html) (archived copy)
 - [ZX Spectrum graphic modes (WikiPedia)](https://en.wikipedia.org/wiki/ZX_Spectrum_graphic_modes)
 
 ## Samples
 
-- ZXscrconv-0.2.tar.gz ([FTP](ftp://ftp.worldofspectrum.org/pub/sinclair/tools/unix/ZXscrconv-0.2.tar.gz) [HTTP](http://www.worldofspectrum.org/pub/sinclair/tools/unix/ZXscrconv-0.2.tar.gz)) → scrs/*.scr
+- ZXscrconv-0.2.tar.gz ([FTP](ftp://ftp.worldofspectrum.org/pub/sinclair/tools/unix/ZXscrconv-0.2.tar.gz) [HTTP](https://web.archive.org/web/20150908020837/http://www.worldofspectrum.org/pub/sinclair/tools/unix/ZXscrconv-0.2.tar.gz) (archived copy)) → scrs/*.scr
 - [EXAMPLES.TAP](http://cd.textfiles.com/230/EMULATOR/SINCLAIR/DOSTOOLS/BMP2SPEC/EXAMPLES.TAP)
-- [zxart.ee](https://zxart.ee/eng/graphics/database/pictureType:standard/)
-- [World Of Spectrum Screens](https://worldofspectrum.net/pub/sinclair/screens/load/)
+- [zxart.ee](https://web.archive.org/web/20140122004042/http://zxart.ee/eng/graphics/database/pictureType:standard) (archived copy)
+- [World Of Spectrum Screens](https://web.archive.org/web/20230402030915/https://worldofspectrum.net/pub/sinclair/screens/load/) (archived copy)
 - [dexvert samples: timexHiColor](https://sembiance.com/fileFormatSamples/image/timexHiColor/)
 - [dexvert samples: timexHiRes](https://sembiance.com/fileFormatSamples/image/timexHiRes/)
 - [dexvert samples: timexHiResGigascreen](https://sembiance.com/fileFormatSamples/image/timexHiResGigascreen/)

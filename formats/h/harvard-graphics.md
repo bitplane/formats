@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["harvardGraphicsChart"]
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["specification", "reverse engineering"]
 ---
 
 # Harvard Graphics
@@ -25,6 +25,13 @@ needs: ["versions", "specification", "reverse engineering"]
 Harvard Graphics (originally named Harvard Presentation Graphics) was a presentation and vector graphics program, used mainly on the MS-DOS platform. Technical information about its file formats is difficult to find.
 
 ## How to recognise it
+
+| Signature | File | Source |
+|---|---|---|
+| `PCOK` | chart, version A.01 | TrID (3 files) |
+| `Falc` | chart, version 2 | TrID (125 files) |
+| `HGB3` | chart, version 3 | TrID (233 files) |
+| `FNTF` | font, version 3 | TrID (7 files) |
 
 Names other tools give it: `Harvard Graphics Chart`.
 
@@ -38,6 +45,13 @@ As PRONOM lists them:
 | Harvard Graphics Vector Graphics | 2.0 | [x-fmt/325](https://pronom.nationalarchives.gov.uk/x-fmt/325) |
 | Harvard Graphics Show | 3.0 | [x-fmt/101](https://pronom.nationalarchives.gov.uk/x-fmt/101) |
 | Harvard Graphics Chart | 3.0 | [x-fmt/32](https://pronom.nationalarchives.gov.uk/x-fmt/32) |
+
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 1 | 1986 | named Harvard Presentation Graphics | [Wikipedia: Harvard Graphics](https://en.wikipedia.org/wiki/Harvard_Graphics) |
+| 2 | 1987 | drawing tools | [Wikipedia: Harvard Graphics](https://en.wikipedia.org/wiki/Harvard_Graphics) |
+| 3.0 | 1991 | | [Wikipedia: Harvard Graphics](https://en.wikipedia.org/wiki/Harvard_Graphics) |
+| for Windows | 1991 | | [Wikipedia: Harvard Graphics](https://en.wikipedia.org/wiki/Harvard_Graphics) |
 
 ## What opens it
 
@@ -86,8 +100,6 @@ Not all of these have been checked against the table above.
 
 ## Technical specification
 
-Not written yet.
-
 What the ArchiveTeam wiki says:
 
 ### Formats
@@ -120,3 +132,5 @@ Some of the file formats used by Harvard Graphics are listed here, by file exten
 - [dexvert: `src/format/image/harvardGraphicsChart.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/harvardGraphicsChart.js)
 - <https://pronom.nationalarchives.gov.uk/x-fmt/32>
 - <https://archive.org/details/harvard-graphics-3.0>
+- [Wikipedia: Harvard Graphics](https://en.wikipedia.org/wiki/Harvard_Graphics)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Harvard Graphics Chart)

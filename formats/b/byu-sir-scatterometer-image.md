@@ -1,12 +1,12 @@
 ---
 id: byu-sir-scatterometer-image
 name: "BYU SIR scatterometer image"
-also_known_as: []
+also_known_as: ["BYU-MERS SIR"]
 kinds: ["scientific or geospatial"]
 extensions: ["sir"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Brigham Young University"]
 first_released: "~1993"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "samples"]
 ---
 
 # BYU SIR scatterometer image
 
-No description yet.
+Maps of the Earth made from radar and radio measurements by satellites (scatterometers and radiometers), with the data needed to find each pixel on the globe. A research group at Brigham Young University made the format.
 
 ## How to recognise it
 
-Not recorded yet.
+Not found. The extension is `.sir`.
 
 ## Versions and variants
 
@@ -43,8 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
-- Notes: published by BYU
+- [Documentation of the BYU-MERS "SIR" image format](https://web.archive.org/web/20150906061244/http://www.scp.byu.edu/software/sir_readme.html), archived copy; the live page did not answer
 
 ## Samples
 
@@ -56,21 +55,19 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [AVHRR NOAA Level 1b](../a/avhrr-noaa-level-1b.md): other satellite data
 
 ## Technical specification
 
-Not written yet.
+From BYU's description. The file has one or more headers of 512 bytes, then the pixels without packing. A pixel is usually a whole number of 2 bytes, big-endian; one byte or a 4-byte decimal number is also possible. The header has the factors that turn it into the real value. The first pixel is at the bottom left, and rows go from left to right. The header also names the map projection: none, latitude and longitude, Lambert, polar or EASE grid. The exact header is described only in the source code of BYU's readers.
 
 ## Open questions and notes
 
-- PNGCrushCS's ByuSir entry uses a made-up 12-byte header
-- not credited
+None recorded yet.
 
 ## Sources
 
 - Date: no source
-- <https://www.scp.byu.edu/software/py/README.txt>
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 68
-- <https://www.scp.byu.edu/software/sir_readme.html>
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/ByuSir`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/ByuSir)
+- [Documentation of the BYU-MERS "SIR" image format](https://web.archive.org/web/20150906061244/http://www.scp.byu.edu/software/sir_readme.html), archived copy

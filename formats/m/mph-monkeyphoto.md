@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["mph"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Monkeymen"]
 first_released: "~2001"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,54 +16,42 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # MPH (MonkeyPhoto)
 
-.mph files are image template files for MonkeyPhoto. MonkeyPhoto is a discontinued application for photo management, greeting cards, etc. It was developed by a company named Monkeymen.
-
-All the MPH files we've examined are just [JPEG](../j/jpeg.md) files with an unconventional filename extension. So, MPH probably isn't actually a format. We document it because it appears in some lists of graphics formats.
-
-More research would be needed to determine if MPH files can have any formats other than JPEG.
+Photo frames and card designs that come with MonkeyPhoto, a program for photos and greeting cards. All the files that the ArchiveTeam wiki looked at were ordinary [JPEG](../j/jpeg.md) files with another extension.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins with `FF D8 FF`, like any JPEG file. The extension is `.mph`.
 
 ## Versions and variants
 
-None recorded yet.
+Nothing but JPEG has been seen.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| JPEG readers (libjpeg, Pillow and others) | decodes the picture: the wiki found every file it examined to be a plain JPEG |
+| any JPEG reader | should open it once the extension is changed |
 | XnView | named in its format list, depth unknown |
-
-This comes from an independent secondary source. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [MonkeyPhoto trial software](https://monkeymen.com/InstallMonkeyPhoto.exe)
 
 ## Documentation
 
-### More links
+Not needed: see [JPEG](../j/jpeg.md).
 
 - [MonkeyPhoto website](https://monkeymen.com/photo-greeting-cards.htm)
 
 ## Samples
 
-Many MPH files are included with the software. Some versions of the InstallMonkeyPhoto.exe distribution file are in an [NSIS](https://fileformats.archiveteam.org/wiki/NSIS) format that can be opened by [7-Zip](https://fileformats.archiveteam.org/wiki/7-Zip), without installing.
+Many files come with the program below.
 
 ## Original software
 
-None recorded yet.
+- [MonkeyPhoto trial](https://monkeymen.com/InstallMonkeyPhoto.exe). 7-Zip can open some versions of the installer without running it.
 
 ## Related formats
 
@@ -71,7 +59,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+See [JPEG](../j/jpeg.md).
 
 ## Open questions and notes
 
@@ -82,3 +70,4 @@ None recorded yet.
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/MPH_(MonkeyPhoto)), CC0
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 284
+- <https://monkeymen.com/photo-greeting-cards.htm>

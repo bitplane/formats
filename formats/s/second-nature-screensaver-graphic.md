@@ -53,7 +53,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Software download and reviews](https://download.cnet.com/Second-Nature-Screen-Saver/3000-2257_4-10079348.html)
 - [Another download/review site](https://second-nature-screen-saver-update.software.informer.com/4.4/)
-- [Forum discussion about accessing/converting these files](https://answers.microsoft.com/en-us/windows/forum/windows_10-files/convert-snx-image-files-second-nature/fec32ad8-b354-4044-a3bb-f7ffbea0d012)
+- [Forum discussion about accessing/converting these files](https://web.archive.org/web/20151123224348/http://answers.microsoft.com/en-us/windows/forum/windows_10-files/convert-snx-image-files-second-nature/fec32ad8-b354-4044-a3bb-f7ffbea0d012) (archived copy)
 
 ## Samples
 

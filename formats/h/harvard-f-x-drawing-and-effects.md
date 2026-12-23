@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["hdp", "hfx"]
 mime_types: []
-platforms: ["Harvard Graphics, Windows"]
-developers: []
+platforms: ["Windows"]
+developers: ["Software Publishing Corporation"]
 first_released: "~1994"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["harvardFXAdditionalGraphics"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "samples", "reverse engineering"]
 ---
 
 # Harvard F/X drawing and effects
 
-No description yet.
+Drawings and effects of F/X, the drawing part of Harvard Graphics for Windows.
 
 ## How to recognise it
 
-Not recorded yet.
+RIFF files with `HDRWDRHD` at offset 8 (TrID, from 12 drawings and 20 effect files). Drawings are `.hdp` and effects `.hfx`.
 
 ## Versions and variants
 
-None recorded yet.
+Another drawing format of the same family, Harvard Draw for Windows (`.hdw`), begins in the same way (TrID).
 
 ## What opens it
 
@@ -42,18 +42,16 @@ None found yet.
 
 ## Samples
 
-- TrID's definitions were made from 12 drawings and 20 effect files
+None recorded yet.
 
 ## Original software
 
-- Harvard Graphics for Windows 1.00; Windows 16-bit
-- Where: came with Harvard Graphics for Windows; the 1.00 version on archive.org was not checked for it
-- Best starting point available: nothing found yet
-- Remark: not checked for the F/X part
+- [Harvard Graphics for Windows 1.00](https://archive.org/details/hgw.-002) (1991), archive.org; whether it has the F/X part was not checked
 
 ## Related formats
 
-- Harvard Graphics and Harvard Montage, both hard rows
+- [Harvard Graphics](../h/harvard-graphics.md): the main program
+- [Harvard Montage album](../h/harvard-montage-album.md): by the same makers
 
 ## Technical specification
 

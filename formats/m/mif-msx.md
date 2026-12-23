@@ -53,7 +53,7 @@ None found. RECOIL's source is the only description.
 ## Original software
 
 - [MIF package 2.1](http://www.msx.org/downloads/mif-package-v21). The site does not allow automatic visits, so this link was not checked. The ArchiveTeam wiki thinks that it only writes the format.
-- [MIF2BMP.EXE](http://www.geocities.ws/SiliconValley/Vista/2653/mif2bmp.zip) for DOS: only reads
+- [MIF2BMP.EXE](http://www.geocities.ws/SiliconValley/Vista/2653/mif2bmp.zip) ([archived copy](https://web.archive.org/web/20151028190326/http://www.geocities.ws/SiliconValley/Vista/2653/mif2bmp.zip)) for DOS: only reads
 
 ## Related formats
 

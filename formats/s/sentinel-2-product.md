@@ -33,7 +33,8 @@ A folder with a main `.xml` file, whose name is typically like `S2A_OPER_MTD_SAF
 | Level | What it is |
 |---|---|
 | 1B | pieces of about 25x23 km, as the satellite saw them |
-| 1C and 2A | not described in the source read |
+| 1C | fitted to a map, in squares of 100x100 km |
+| 2A | as 1C, with light values as they would be at the ground |
 
 Level 1C also comes in a "Safe Compact" form. From GDAL's documentation.
 

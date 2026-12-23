@@ -56,7 +56,7 @@ Not all of these have been checked against the table above.
 
 ## Samples
 
-- [secret.exe](http://www.colorpilot.com/load/secret.exe) ([Inno Setup self-extracting archive](https://fileformats.archiveteam.org/wiki/Inno_Setup_self-extracting_archive) format) → *.xp0
+- [secret.exe](https://web.archive.org/web/20151028180055/http://www.colorpilot.com/load/secret.exe) (archived copy) ([Inno Setup self-extracting archive](https://fileformats.archiveteam.org/wiki/Inno_Setup_self-extracting_archive) format) → *.xp0
 - [dexvert samples: secretPhotosPuzzle](https://sembiance.com/fileFormatSamples/archive/secretPhotosPuzzle/)
 
 ## Original software

@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["him"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # Hires Manager
@@ -30,28 +30,20 @@ Hires Manager is a graphics program for the Commodore 64.
 
 ## Versions and variants
 
-None recorded yet.
+Files can be plain (16,385 bytes, with `FF` at offset 3) or packed (`F2 7F` at offset 4).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
+| RECOIL | decodes the picture; read only |
 | view64 | decodes the picture |
-| RECOIL | decodes the picture: plain and packed, 192 lines |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [Hires Manager v1.0](https://csdb.dk/release/?id=73020)
+None found yet.
 
 ## Samples
 
@@ -59,7 +51,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Hires Manager 1.0](https://csdb.dk/release/?id=73020), Commodore 64 (CSDb blocks automated requests, so this was not opened again)
 
 ## Related formats
 
@@ -67,7 +59,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: a load address, then the pixels and colours in the plain kind. The packed kind has its end address at offset 2 and is unpacked from the last byte to the first. The picture has 192 lines.
 
 ## Open questions and notes
 

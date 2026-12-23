@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["hiresFLIDesigner"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Hires FLI Designer
@@ -26,31 +26,23 @@ Hires FLI Designer is a graphics program for the Commodore 64.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.hfc`. Files are exactly 16,386 bytes long (RECOIL).
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: one size, 16,386 bytes |
+| RECOIL | decodes the picture; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [Hires FLI Designer](https://csdb.dk/release/?id=98268)
+None found yet.
 
 ## Samples
 
@@ -58,15 +50,15 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Hires FLI Designer](https://csdb.dk/release/?id=98268), Commodore 64 (CSDb blocks automated requests, so this was not opened again)
 
 ## Related formats
 
-None recorded yet.
+- [Flexible Line Interpretation](../f/flexible-line-interpretation.md): the graphics trick that it uses
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: two bytes of load address, the pixels, and at offset 8,194 the colours, with new colours for every line. The picture is 296 by 112 pixels.
 
 ## Open questions and notes
 
