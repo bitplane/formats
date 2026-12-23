@@ -1,6 +1,6 @@
 # All formats
 
-1797 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+1799 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -547,6 +547,7 @@
 | ~1990 | [Pixel Power Collage](formats/p/pixel-power-collage.md) | ib7 i17 i18 if9 | raster | PNGCrushCS only |
 | ~1990 | [Pixibox PXB](formats/p/pixibox-pxb.md) | pxb | raster | PNGCrushCS only |
 | ?1990 | [PL4](formats/p/pl4.md) | pl4 | raster | open tool |
+| 1990 | [PLT8 palette](formats/p/plt8-palette.md) | pa8 | document, catalogue or container | closed program only |
 | ?1990 | [PowerGraphics](formats/p/powergraphics.md) | pgr | raster | open tool |
 | 1990 | [PowerPoint embedded images (PPT / PPS)](formats/p/powerpoint-embedded-images.md) | ppt pps | document, catalogue or container | closed program only |
 | ~1990 | [Princeton Instruments SPE](formats/p/princeton-instruments-spe.md) | spe | scientific or geospatial | open tool |
@@ -671,6 +672,7 @@
 | 1991 | [Tobias Richter Fullscreen Slideshow](formats/t/tobias-richter-fullscreen-slideshow.md) | pci | raster | open tool |
 | ~1991 | [ToyBox icon](formats/t/toybox-icon.md) | icn tbi | icon or cursor | open tool |
 | ~1991 | [UltraDesign drawing](formats/u/ultradesign-drawing.md) | uvw ulb | vector | nothing found |
+| <=1991 | [UPB8 brush](formats/u/upb8.md) | br8 | raster | closed program only |
 | ~1991 | [Video Master Film](formats/v/video-master-film.md) | flm vid vsq | animation | open tool |
 | 1991 | [Westwood CPS](formats/w/westwood-cps.md) | cps cmp | game graphics, sprite or bitmap font | nothing found |
 | 1991 | [WinDraw (John D. Keene)](formats/w/windraw.md) | wdr wdl | vector | closed program only |
@@ -1958,6 +1960,7 @@
 - Binary Universal Form for the Representation of meteorological data: see [BUFR](formats/b/bufr.md)
 - Bio-Rad PIC: see [BioRad confocal image](formats/b/biorad-confocal-image.md)
 - BitGraph DPD: see [BBN BitGraph graphics](formats/b/bbn-bitgraph-graphics.md)
+- Black Belt unpacked brush: see [UPB8 brush](formats/u/upb8.md)
 - Blackmagic RAW: see [Blackmagic BRAW](formats/b/blackmagic-braw.md)
 - Blazing Paddles CHR: see [Atari 8-bit Blazing Paddles font / shapes](formats/a/atari-8-bit-blazing-paddles-font-shapes.md)
 - Blazing Paddles SHP: see [Atari 8-bit Blazing Paddles font / shapes](formats/a/atari-8-bit-blazing-paddles-font-shapes.md)
@@ -2142,6 +2145,8 @@
 - Graphics Texture Format: see [PlayStation 3 GTF](formats/p/playstation-3-gtf.md)
 - Greenstreet drawing: see [GST ART](formats/g/gst-art.md)
 - HAM: see [ILBM](formats/i/ilbm.md)
+- HAM-E brush: see [UPB8 brush](formats/u/upb8.md)
+- HAM-E palette: see [PLT8 palette](formats/p/plt8-palette.md)
 - HAM6: see [ILBM](formats/i/ilbm.md)
 - HAM8: see [ILBM](formats/i/ilbm.md)
 - HD Photo: see [JPEG XR](formats/j/jpeg-xr.md)

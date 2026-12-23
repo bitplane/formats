@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # HAM-E (Black Belt)
@@ -53,11 +53,12 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+- The HAM-E support software by Black Belt Systems, on three disks, with the paint program REG-Paint V2.R23 of 1991 on disk 2. Copies are on the [ANews 1 CD](https://discmaster.textfiles.com/browse/4907/AnewsCD01.iso/SiteWeb/Install/install/video_card), as `hame_d1.dms` to `hame_d3.dms`. In that copy of disk 2 one bit is damaged, so it has to be mended before it unpacks
 
 ## Related formats
 
 - [DCTV (Digital Creations)](../d/dctv-digital-creations.md): a device with a similar idea
+- [UPB8](../u/upb8.md) and [PLT8](../p/plt8-palette.md): brushes and palettes of the paint program REG-Paint
 
 ## Technical specification
 

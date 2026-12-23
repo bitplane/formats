@@ -67,6 +67,7 @@ None from the makers with a layout was found. The one below was worked out for t
 - [ILBM](../i/ilbm.md): the 24-bit kind is what the maker compared it with
 - [TRIM](../t/trim-imagemaster.md): another lossless format by the same maker, usually smaller
 - [Imagemaster mask](../i/imagemaster-mask.md): the same masks in a file of their own
+- [UPB8](../u/upb8.md): brushes from an older paint program by the same maker
 
 ## Technical specification
 
