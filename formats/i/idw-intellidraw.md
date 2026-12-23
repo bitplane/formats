@@ -1,0 +1,84 @@
+---
+id: idw-intellidraw
+name: "IDW (IntelliDraw)"
+also_known_as: []
+kinds: ["vector"]
+extensions: ["idw"]
+mime_types: []
+platforms: ["Macintosh"]
+developers: []
+first_released: "1992"
+date_basis: "sourced"
+registry_ids:
+  just_solve: "IDW (IntelliDraw)"
+  pronom: ["x-fmt/327"]
+  wikidata: ["Q48912069"]
+  loc: []
+  dexvert: []
+opened_by: "nothing found"
+status: draft
+needs: ["versions", "specification", "samples", "reverse engineering"]
+---
+
+# IDW (IntelliDraw)
+
+Aldus IntelliDraw Drawing (.IDW) is a vector graphics format associated with Aldus IntelliDraw, a vector graphics application for Windows and Macintosh.
+
+## How to recognise it
+
+The IDW files included with the software start with bytes (hex) `06 69 46 70 53 77 02 77 05 78 00 78 00` (which contains ASCII "`iFpSw`" at offset 1), and end with ASCII "`C4`". More research is needed, as it seems unlikely that all of this can be relied on as a signature.
+
+## Versions and variants
+
+As PRONOM lists them:
+
+| Name | Version | PRONOM |
+|---|---|---|
+| IntelliDraw Vector Graphics | not given | [x-fmt/327](https://pronom.nationalarchives.gov.uk/x-fmt/327) |
+
+## What opens it
+
+No open reader for the full picture was found.
+
+### Software listed by the ArchiveTeam wiki
+
+Not all of these have been checked against the table above.
+
+- [Aldus IntelliDraw 2.0 for Windows](https://archive.org/details/disk-2_202104), at Internet Archive
+- [Aldus IntelliDraw](https://winworldpc.com/product/intellidraw/10), at WinWorld
+- [Aldus IntelliDraw 1.x](https://www.macintoshrepository.org/80608-aldus-intellidraw-1-x), at Macintosh Repository
+- [Aldus IntelliDraw 2.0](https://www.macintoshrepository.org/364-aldus-intellidraw-2-0), at Macintosh Repository
+
+## Documentation
+
+### More links
+
+- [Aldus IntelliDraw - Adobe Fandom Wiki article](https://adobe.fandom.com/wiki/Aldus_IntelliDraw)
+
+## Samples
+
+None recorded yet.
+
+## Original software
+
+- Aldus IntelliDraw 2.0 (1993); Windows 16-bit; full program
+- Where: Aldus Intellidraw 2.0 (1993) on archive.org
+- Best starting point available: a program that writes it
+
+## Related formats
+
+None recorded yet.
+
+## Technical specification
+
+Not written yet.
+
+## Open questions and notes
+
+- Other work: PNGCrushCS open issue #933 (Legacy DOS/Windows/Amiga vector editors (KwikDraw, WinDraw, PWDraw, Professional Draw, Pro)
+
+## Sources
+
+- Date: <http://fileformats.archiveteam.org/wiki/IDW_(IntelliDraw)>
+- Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/IDW_(IntelliDraw)), CC0
+- <https://archive.org/details/disk-2_202104>

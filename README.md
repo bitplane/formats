@@ -9,7 +9,8 @@ documents and samples are, and how it works inside. Image formats come first.
 - Pages are in `formats/`, in folders by first letter. The file name is the format's permanent ID, and its
   address on the site: `formats/i/ilbm.md` is <https://bitplane.github.io/formats/ilbm/>.
 - The block at the top of each page holds the facts scripts use. `needs` says what the page is still missing.
-- `status: draft` means the page was put together from existing lists and nobody has checked it by hand yet.
+- `status: draft` means the page was put together from existing lists and nobody has checked it yet.
+  `status: researched` means someone has looked for what was missing and read the sources they cite.
 
 ## Rules for pages
 

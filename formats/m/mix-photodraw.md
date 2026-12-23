@@ -22,7 +22,7 @@ needs: ["versions", "specification", "reverse engineering"]
 
 # MIX (PhotoDraw)
 
-MIX is a proprietary vector and raster image format associated with Microsoft's PhotoDraw (a.k.a. PhotoDraw 2000) graphics software. PhotoDraw was the successor to [Microsoft Image Composer](https://fileformats.archiveteam.org/wiki/Microsoft_Image_Composer).
+MIX is a proprietary vector and raster image format associated with Microsoft's PhotoDraw (a.k.a. PhotoDraw 2000) graphics software. PhotoDraw was the successor to [Microsoft Image Composer](../m/microsoft-image-composer.md).
 
 It is based on [Microsoft Compound File](https://fileformats.archiveteam.org/wiki/Microsoft_Compound_File) format. It is related to [Picture It! MIX format](../m/mix-picture-it.md), but is not identical to it.
 

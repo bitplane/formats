@@ -1,0 +1,186 @@
+---
+id: pict
+name: "PICT"
+also_known_as: []
+kinds: ["raster and vector"]
+extensions: ["pict", "pct", "pic"]
+mime_types: ["image/x-pict", "image/pict"]
+platforms: ["Macintosh"]
+developers: ["Apple Inc."]
+first_released: "1984"
+date_basis: "sourced"
+registry_ids:
+  just_solve: "PICT"
+  pronom: ["fmt/341", "x-fmt/80"]
+  wikidata: ["Q2044200"]
+  loc: []
+  dexvert: ["pict"]
+opened_by: "library"
+status: draft
+needs: ["versions"]
+---
+
+# PICT
+
+PICT, or QuickDraw/PICT, is a graphics format native to Macintosh computers. It is associated with the QuickDraw API.
+
+Though it is a vector format, it is often used as if it were a raster format. Many files contain just a single bitmap image.
+
+PICT format is complicated and quirky. Although plenty of documentation about it exists, there does not appear to be any single source that provides a reasonably clear and complete specification.
+
+## How to recognise it
+
+A version 1 PICT file has (hex) bytes `11 01` at offset 522 (or 10 if there is no header), and should end with `ff`.
+
+A version 2 PICT file has bytes `00 11 02 ff 0c 00` at offset 522 (or 10 if there is no header), and should end with `00 ff`.
+
+Names other tools give it: `QuickDraw/PICT`, `Macintosh Quickdraw/PICT`, `Claris clip art`, `Claris CAD drawing`, `Macintosh Pict image (MacBinary)`, `Mac PICT bitmap`, `image/x-pict`, `piped qdraw sequence (qdraw_pipe)`, `image:Apple.PictFormat`.
+
+## Versions and variants
+
+As PRONOM lists them:
+
+| Name | Version | PRONOM |
+|---|---|---|
+| Macintosh PICT Image | 1.0 | [x-fmt/80](https://pronom.nationalarchives.gov.uk/x-fmt/80) |
+| Macintosh PICT Image | 2.0 | [fmt/341](https://pronom.nationalarchives.gov.uk/fmt/341) |
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| ImageMagick | reads and writes |
+| deark | decodes the picture |
+| netpbm picttoppm | decodes the picture |
+| ffmpeg | decodes the picture |
+| iio2png | decodes the picture |
+| soffice | separate converter |
+| GARbro | separate converter |
+| powerpaint | separate converter |
+| XnView | named in its format list, depth unknown |
+| qtPicViewer (run by dexvert, win7) | another old program |
+| photoDraw (run by dexvert, win7) | another old program |
+| canvas (run by dexvert, win7) | another old program |
+| hiJaakExpress (run by dexvert, win7) | another old program |
+| picturePublisher (run by dexvert, win7) | another old program |
+| imageAlchemy (run by dexvert, dos) | another old program |
+| keyViewPro (run by dexvert, win7) | another old program |
+| graphicWorkshopProfessional (run by dexvert, win7) | another old program |
+| corelDRAW (run by dexvert, win7) | another old program |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+### Software listed by the ArchiveTeam wiki
+
+Not all of these have been checked against the table above.
+
+#### Vector-based software
+
+(software that can process PICT vectors as vectors)
+- [Scribus](../s/scribus.md)
+- [LibreOffice](https://www.libreoffice.org/)
+
+#### Other software
+
+- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm)
+- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick) (for PICT v2)
+- [image2pict1](https://github.com/steventroughtonsmith/image2pict1) (for PICT v1)
+- [IrfanView](http://www.irfanview.com/)
+- [deark](https://entropymine.com/deark/) (for analysis, resource extraction)
+- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
+
+## Documentation
+
+- [Inside Macintosh: Imaging With QuickDraw](https://developer.apple.com/legacy/library/documentation/mac/pdf/ImagingWithQuickDraw.pdf)
+- [PICT File Format Notes](http://show.docjava.com/posterous/file/2012/07/9614410-DOC01.PDF)
+- [Macintosh Technical Note QD14 (a.k.a. TN21)](http://web.archive.org/web/20010703041301/<http://developer.apple.com/technotes/qd/qd_14.html):> QuickDraw's Internal Picture Definition - PICT version 1 (from archive.org)
+- [PICT.ZIP](ftp://ftp.oreilly.com/pub/examples/9781565920583/CDROM/GFF/VENDSPEC/MACPIC/PICT.ZIP) - Probably a lot of information here, but in inconvenient formats
+- [Macintosh Technical Note QD06 (a.k.a TN181)](http://web.archive.org/web/20010422094136/<http://developer.apple.com/technotes/qd/qd_06.html):> Every Picture [Comment] Tells Its Story, Don't It? - PICT Application Comments (from archive.org)
+- [HELIOS ICC profile tagging specifications](http://research.stowers-institute.org/efg/ScientificSoftware/Utility/TiffTags/ICC-tag.pdf) - Tells how to embed an ICC profile in a PICT file
+
+### More links
+
+- [Macintosh PICT File Format Summary](https://www.fileformat.info/format/macpict/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
+- [ExifTool: PICT Tags](https://exiftool.org/TagNames/PICT.html)
+- [Wikipedia article](https://en.wikipedia.org/wiki/PICT)
+
+## Samples
+
+- <http://www.fileformat.info/format/macpict/sample/index.htm>
+- <http://cd.textfiles.com/cdreview/cdreview66/PCT01_01/PC0101P/>
+- <http://cd.textfiles.com/fantaziasampler/CLIPART/PCT/> - Version 1
+- <http://www.ngdc.noaa.gov/mgg/geology/lazarus/ch7/pict_plots/> - Vector-only PICTs
+- [Photo Pics PICT format for Macintosh](https://archive.org/details/parsons-photo-pics-on-cd-rom-macintosh)
+- [dexvert samples: pict](https://sembiance.com/fileFormatSamples/image/pict/)
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+- Many bitmap images are compressed using [PackBits](https://fileformats.archiveteam.org/wiki/PackBits).
+- Opcodes 0x8200 and 0x8201 use a format based on [QuickTime](https://fileformats.archiveteam.org/wiki/QuickTime) or [QTIF](../q/qtif.md). This, in turn, is often used as a wrapper for an image in [JPEG](../j/jpeg.md) format.
+- [Macintosh resource file](https://fileformats.archiveteam.org/wiki/Macintosh_resource_file) - Often contains "PICT" resources in this format
+- PICT is used for graphics stored within [Keynote](https://fileformats.archiveteam.org/wiki/Keynote) documents.
+- [Encapsulated PostScript](../e/encapsulated-postscript.md)
+
+## Technical specification
+
+Not written yet.
+
+What the ArchiveTeam wiki says:
+
+### Format details
+
+When PICT is used as a standalone file format, the file usually starts with an unused 512-byte header, usually with all bytes set to 0. When PICT is embedded as a resource inside some other format, this header is usually not present.
+
+### Application data
+
+Custom application data can be stored in PICT files by using the "LongComment" opcode. Each comment has an integer that identifies its "kind".
+
+- [A file with a list of comment kinds](http://www.opennt.net/projects/opennt/repository/revisions/26/entry/trunk/com/ole32/olecnv32/qdcoment.i)
+
+Notable comment kinds:
+- 100 is an Application Comment (see below).
+- 220 is used for [ICC profile](https://fileformats.archiveteam.org/wiki/ICC_profile) data.
+- 498 appears to be related to [Photoshop](https://fileformats.archiveteam.org/wiki/Photoshop), though it might also be used for other things.
+
+The "kind" does little to identify the application, or prevent collisions. A better way is to use kind 100, which has a standard way to include a 4-byte application signature.
+
+### Converting
+
+#### Converting from PICT
+
+An image can be converted from a PICT using [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick):
+   convert image.pict image.png
+This example shows a [PNG](../p/png.md) image as the destination image, but ImageMagick supports many other output formats.
+
+#### Converting to PICT
+
+An image can be converted to a PICT using ImageMagick:
+   convert image.png image.pict
+This example shows a PNG image as the source image, but ImageMagick supports many other input formats.
+
+##### Using converted images on a classic Mac system
+
+Once converted, the image can then be added to a HFS disk image using [hfsutils](https://linux.die.net/man/1/hfsutils):
+   hmount disk.img                      # mount the HFS disk
+   hcopy ./image.pict :image.pic        # copy the PICT image to the disk
+   hattrib -t PICT -c 8BIM :image.pic   # set the type and creator codes to ensure that the image is recognised by Mac OS
+   humount                              # unmount the disk
+
+## Open questions and notes
+
+- handles bitmaps, direct bits and embedded JPEG
+- drawing commands are skipped
+
+## Sources
+
+- Date: <http://fileformats.archiveteam.org/wiki/PICT>
+- Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PICT), CC0
+- [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 1166
+- [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html) ffmpeg decoder/demuxer list
+- [dexvert: `src/format/image/pict.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/pict.js)
+- `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 263
+- [im: `coders/pict.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/pict.c)

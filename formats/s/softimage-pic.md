@@ -1,0 +1,94 @@
+---
+id: softimage-pic
+name: "Softimage PIC"
+also_known_as: []
+kinds: ["raster"]
+extensions: ["pic"]
+mime_types: []
+platforms: []
+developers: []
+first_released: "~1988"
+date_basis: "sourced"
+registry_ids:
+  just_solve: "Softimage PIC"
+  pronom: ["fmt/1167"]
+  wikidata: []
+  loc: []
+  dexvert: ["softimage"]
+opened_by: "open tool"
+status: draft
+needs: ["versions"]
+---
+
+# Softimage PIC
+
+Softimage PIC is a raster graphics format associated with the Softimage 3D graphics software.
+
+See [Softimage](https://fileformats.archiveteam.org/wiki/Softimage) for related formats.
+
+## How to recognise it
+
+PIC files begin with bytes `53 80 f6 34`, and have ASCII "`PICT`" at offset 88.
+
+Names other tools give it: `Softimage Picture bitmap`, `Softimage :soft:`.
+
+## Versions and variants
+
+As PRONOM lists them:
+
+| Name | Version | PRONOM |
+|---|---|---|
+| Softimage 3D Picture File Format | not given | [fmt/1167](https://pronom.nationalarchives.gov.uk/fmt/1167) |
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| OIIO | decodes the picture: raw and both run-length packings, 8 bits per channel only |
+| XnView | named in its format list, depth unknown |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+### Software listed by the ArchiveTeam wiki
+
+Not all of these have been checked against the table above.
+
+- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
+- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
+- [stb_image](https://github.com/nothings/stb/blob/master/stb_image.h)
+- [Softimage "pic" file converter](http://paulbourke.net/dataformats/softimagepic/)
+
+## Documentation
+
+- [Softimage Wiki: PIC file format](http://softimage.wiki.softimage.com/index.php?title=PIC_file_format)
+
+### More links
+
+- [Autodesk Softimage](https://en.wikipedia.org/wiki/Autodesk_Softimage)
+
+## Samples
+
+- [dexvert samples: softimage](https://sembiance.com/fileFormatSamples/image/softimage/)
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+None recorded yet.
+
+## Technical specification
+
+Not written yet.
+
+## Open questions and notes
+
+None recorded yet.
+
+## Sources
+
+- Date: <https://en.wikipedia.org/wiki/Softimage_3D>
+- Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Softimage_PIC), CC0
+- [oiio: `src/softimage.imageio/softimageinput.cpp`](https://github.com/AcademySoftwareFoundation/OpenImageIO/blob/3aa2025971b79c644a14ff031d049bf1a44dbd5b/src/softimage.imageio/softimageinput.cpp)
+- `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 414

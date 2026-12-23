@@ -1,0 +1,102 @@
+---
+id: psion-pic
+name: "Psion PIC"
+also_known_as: []
+kinds: ["raster"]
+extensions: ["pic"]
+mime_types: []
+platforms: ["Psion"]
+developers: ["Psion"]
+first_released: "~1991"
+date_basis: "sourced"
+registry_ids:
+  just_solve: "Psion PIC"
+  pronom: ["fmt/1744"]
+  wikidata: []
+  loc: []
+  dexvert: ["psionPIC"]
+opened_by: "open tool"
+status: draft
+needs: ["versions"]
+---
+
+# Psion PIC
+
+Psion PIC (also known as Psion Series 3 bitmap or EPOC PIC) is a raster image file format associated with Psion's EPOC operating system, and used mainly on Psion PDA devices.
+
+A Psion PIC file contains one or more bi-level bitmaps. Sometimes, two bitmaps should be combined to make a grayscale image. It's not clear whether it's possible to reliably determine which bitmaps should be combined.
+
+## How to recognise it
+
+Files begin with bytes `'P' 'I' 'C' 0xDC '0' '0'`.
+
+Names other tools give it: `Psion Serie 3 bitmap`, `deark: psionpic`, `Psion Series 3 Bitmap file :psion3:`.
+
+## Versions and variants
+
+As PRONOM lists them:
+
+| Name | Version | PRONOM |
+|---|---|---|
+| Psion Series 3 Bitmap | not given | [fmt/1744](https://pronom.nationalarchives.gov.uk/fmt/1744) |
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| deark | decodes the picture |
+| abydosconvert | decodes the picture |
+| RECOIL | decodes the picture: plain one-colour bitmap; reads the first picture |
+| XnView | named in its format list, depth unknown |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+### Software listed by the ArchiveTeam wiki
+
+Not all of these have been checked against the table above.
+
+- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
+- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
+- [PBM2PIC.TGZ](http://cd.textfiles.com/blackphiles/PHILES/PSION/PBM2PIC.TGZ)
+- [deark](https://entropymine.com/deark/)
+- [Tom's Editor Desktop](https://fileformats.archiveteam.org/wiki/Tom%27s_Editor_Desktop)
+
+## Documentation
+
+- <http://www.davros.org/psion/psionics/bitmap.fmt>
+
+### More links
+
+- [EPOC](https://en.wikipedia.org/wiki/EPOC_%28operating_system%29)
+
+## Samples
+
+- [This Psion CD](http://cd.textfiles.com/psion/) contains some Psion PIC files, for example at [.../GRAPHICS/PICTURES/](http://cd.textfiles.com/psion/disk1/GRAPHICS/PICTURES/) and[.../GRAPHICS/DRA_0001/5PIC/](http://cd.textfiles.com/psion/disk1/GRAPHICS/DRA_0001/5PIC/)
+- [dexvert samples: psionPIC](https://sembiance.com/fileFormatSamples/image/psionPIC/)
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+- [EPOC MBM](../e/epoc-mbm.md) (successor format)
+- [Psion IMG/APP](https://fileformats.archiveteam.org/wiki/Psion_IMG/APP) (may contain embedded PIC files)
+- [Psion OPO/OPA](https://fileformats.archiveteam.org/wiki/Psion_OPO/OPA) (may contain embedded PIC files)
+
+## Technical specification
+
+Not written yet.
+
+## Open questions and notes
+
+None recorded yet.
+
+## Sources
+
+- Date: <http://fileformats.archiveteam.org/wiki/Psion_PIC>
+- Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Psion_PIC), CC0
+- [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 662
+- [dexvert: `src/format/image/psionPIC.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/psionPIC.js)
+- [recoil: `recoil.fu` line 5265](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L5265)
+- `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 373

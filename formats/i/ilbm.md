@@ -123,9 +123,9 @@ None recorded yet.
 ## Related formats
 
 - [ANIM](https://fileformats.archiveteam.org/wiki/ANIM)
-- [BRS (Whale's Voyage)](https://fileformats.archiveteam.org/wiki/BRS_(Whale%27s_Voyage))
-- [Command Simulations ILBM](https://fileformats.archiveteam.org/wiki/Command_Simulations_ILBM)
-- [NEOchrome Master](https://fileformats.archiveteam.org/wiki/NEOchrome_Master)
+- [BRS (Whale's Voyage)](../b/brs-whale-s-voyage.md)
+- [Command Simulations ILBM](../c/command-simulations-ilbm.md)
+- [NEOchrome Master](../n/neochrome-master.md)
 
 ## Technical specification
 
@@ -198,7 +198,7 @@ Extra-Halfbrite files are identified by bit 7 of the `CAMG` chunk being set.
 
 #### Deep images
 
-Non-paletted (for example, 24-bit RGB) ILBM images are sometimes called "deep images". This is not to be confused with [IFF-DEEP](https://fileformats.archiveteam.org/wiki/IFF-DEEP), a different format.
+Non-paletted (for example, 24-bit RGB) ILBM images are sometimes called "deep images". This is not to be confused with [IFF-DEEP](../i/iff-deep.md), a different format.
 
 #### PBM
 
@@ -218,7 +218,7 @@ RGBN (12-bit RGB) and RGB8 (24-bit RGB) were used by Impulse's Silver and Turbo 
 
 #### VDAT
 
-In the ILBM variant we're calling VDAT (reportedly used by "the ST version of DPAINT"), instead of raw image data, the `BODY` chunk contains a sequence of `VDAT` chunks. It uses compression type 2. The format is similar, but not identical, to that used in [Tiny Stuff](https://fileformats.archiveteam.org/wiki/Tiny_Stuff) files.
+In the ILBM variant we're calling VDAT (reportedly used by "the ST version of DPAINT"), instead of raw image data, the `BODY` chunk contains a sequence of `VDAT` chunks. It uses compression type 2. The format is similar, but not identical, to that used in [Tiny Stuff](../t/tiny-stuff.md) files.
 
 #### DCTV
 
@@ -226,7 +226,7 @@ DCTV is a format designed to work with particular video hardware from Digital Cr
 
 #### NEOchrome Master
 
-Uses a `RAST` chunk. Refer to [NEOchrome Master](https://fileformats.archiveteam.org/wiki/NEOchrome_Master).
+Uses a `RAST` chunk. Refer to [NEOchrome Master](../n/neochrome-master.md).
 
 ## Open questions and notes
 

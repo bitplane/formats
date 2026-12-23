@@ -22,7 +22,7 @@ needs: ["versions", "specification", "reverse engineering"]
 
 # Corel Photo-Paint image
 
-Corel Photo-Paint image (CPT) is the native format of the Corel Photo-Paint program, though this program also supports some other, more widely-used formats. It is apparently a different program from [Ability Office PhotoPaint](https://fileformats.archiveteam.org/wiki/Ability_Office_PhotoPaint), though they both seem to be intended as replacements for [Adobe Photoshop](https://fileformats.archiveteam.org/wiki/Adobe_Photoshop), and support the [PSD](https://fileformats.archiveteam.org/wiki/PSD) format among others.
+Corel Photo-Paint image (CPT) is the native format of the Corel Photo-Paint program, though this program also supports some other, more widely-used formats. It is apparently a different program from [Ability Office PhotoPaint](../a/ability-office-photopaint.md), though they both seem to be intended as replacements for [Adobe Photoshop](https://fileformats.archiveteam.org/wiki/Adobe_Photoshop), and support the [PSD](../p/psd.md) format among others.
 
 The CPT format is a multi-layer bitmap with additional information stored. There are several versions, with considerable differences. An online document referred to as "CPT file format specification" is not to be an official spec (it contains comment "Zajebiście tajemnicze pole :-P" which translates from Polish as "Awesomly mysterious field :-P"), but rather an attempt to describe the format (most likely by reverse-engineering), and is incomplete (with lots of "TODO" notes).
 
@@ -75,7 +75,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Related formats
 
-- [Corel Gallery](https://fileformats.archiveteam.org/wiki/Corel_Gallery)
+- [Corel Gallery](../c/corel-gallery.md)
 - version 6 files are TIFF underneath (XnView reads those only); Corel Gallery and CorelDRAW come from the same maker
 - Compression: tiles, each plain, one colour, LZW or a variable-width code, with an optional difference filter (from the AI-written notes, not checked)
 

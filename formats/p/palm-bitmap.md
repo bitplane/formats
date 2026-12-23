@@ -1,0 +1,128 @@
+---
+id: palm-bitmap
+name: "Palm bitmap"
+also_known_as: []
+kinds: ["raster"]
+extensions: ["palm"]
+mime_types: []
+platforms: ["Palm OS"]
+developers: []
+first_released: "~1996"
+date_basis: "estimate, with a sourced limit of >=1996"
+registry_ids:
+  just_solve: "Palm bitmap"
+  pronom: []
+  wikidata: []
+  loc: []
+  dexvert: ["palmBitmap"]
+opened_by: "library"
+status: draft
+needs: ["date", "versions"]
+---
+
+# Palm bitmap
+
+Palm bitmap, or Palm BitmapType (also called Palm Pilot Tbmp, Palm Pilot Bitmap, Palm pixmap, etc.), is a native bitmap format of Palm OS. It supports a variety of image types and compression schemes.
+
+It can be found embedded in some Palm file formats, and apparently has also been used by itself as a file format. In a [PRC](https://fileformats.archiveteam.org/wiki/PRC_(Palm_OS)) file, resources named "Tbmp", "tAIB", and probably others, use this format.
+
+## How to recognise it
+
+Names other tools give it: `deark: palmbitmap`.
+
+## Versions and variants
+
+None recorded yet.
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| Pillow | writes |
+| ImageMagick | reads and writes |
+| deark | decodes the picture |
+| netpbm palmtopnm | decodes the picture |
+| ImageMagick (via dexvert) | separate converter |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+### Software listed by the ArchiveTeam wiki
+
+Not all of these have been checked against the table above.
+
+- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): pnmtopalm, palmtopnm
+- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick) (format named "PALM")
+- [deark](https://entropymine.com/deark/)
+
+## Documentation
+
+- [Palm OS Reference](https://stuff.mit.edu/afs/sipb/user/yonah/docs/Palm%20OS%20Reference.pdf) - See "BitmapType" and "BitmapTypeV..." sections starting on p. 518
+- [Palm Native Image Format](http://www.trantor.de/kawt/doc/palmimages.html)
+
+## Samples
+
+Many [PRC](https://fileformats.archiveteam.org/wiki/PRC_(Palm_OS)) files contain embedded Palm bitmaps.
+- [dexvert samples: palmBitmap](https://sembiance.com/fileFormatSamples/image/palmBitmap/)
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+None recorded yet.
+
+## Technical specification
+
+Not written yet.
+
+What the ArchiveTeam wiki says:
+
+### Format details
+
+There can be multiple images in a file. Each image begins with a header. In some cases the header is followed by a color table, or a "DirectInfoType" structure. The pixel data follows.
+
+There are about four different versions of the bitmap format. This section summarizes the information in the Palm OS Reference (see the Links section below), and uses some terms defined there. It does not include every detail. "Same" means the field is the same as in the previous version. Different bitmap versions often appear in the same file.
+
+Some newer-format bitmaps begin with an extra 16-byte "dummy" header, whose would-be pixelSize field is set to 0xff. This header must be skipped over to get to the real header.
+
+Multi-byte numeric fields are normally big-endian. Little-endian variants of the format evidently exist, but are not covered here. For one thing, the documentation implies there is a V3 variant with version=0x83.
+
+#### Header
+
+| Offs. | BitmapTypeV0 | BitmapTypeV1 | BitmapTypeV2 | BitmapTypeV3 |
+|---|---|---|---|---|
+| 0 | width<Int16> | same | same | same |
+| 2 | height<Int16> | same | same | same |
+| 4 | rowBytes<UInt16> | same | same | same |
+| 6 | flags<BitmapFlagsType>valid flags: compressed [unset=uncompressed, set=ScanLine] | flags<BitmapFlagsType>valid flags: compressed [unset=uncompressed, set=ScanLine], hasColorTable | flags<BitmapFlagsType>valid flags: compressed [unset=uncompressed, set=use compressionType field], hasColorTable, hasTransparency, directColor | flags<BitmapFlagsType>valid flags: compressed [unset=uncompressed, set=use compressionType field], hasColorTable, hasTransparency, directColor, noDither |
+| 8 | reserved | pixelSizevalid values: 1, 2, 4, 8(?)(The documentation doesn't list 8, but such images exist.) | pixelSizevalid values: 1, 2, 4, 8, 16 | pixelSizevalid values: 1, 2, 4, 8, 16(The documentation doesn't list 16, but that looks like a clerical error.) |
+| 9 | reserved=0 | version=1 | version=2 | version=3 |
+| 10 | reserved | nextDepthOffset<UInt16>(in 4-byte units) | same | size (header size) |
+| 11 | pixelFormat<PixelFormatType>0=Indexed, 1=565, 2=565LE, 3=IndexedLE |  |  |  |
+| 12 | reserved | reserved | transparentIndex | unused |
+| 13 | compressionType<BitmapCompressionType>0=ScanLine, 1=RLE, 2=PackBits, 255=None | same |  |  |
+| 14 | reserved | reserved | reserved | density<DensityType>72=kDensityLow, 108=kDensityOneAndAHalf, ... |
+| 16 | (end of header) | (end of header) | (end of header) | transparentValue<UInt32> |
+| 20 |  |  |  | nextBitmapOffset<UInt32>(in bytes) |
+| 24 | (additional fields could exist here) |  |  |  |
+
+#### Color table
+
+Images with ≤ 8 bits/pixel may, or may not, use a custom color table (palette) contained in the file.
+
+Some educated guesses about color tables: If there is no custom color table (i.e. if the hasColorTable flag is not set, or the number of colors in the color table is 0), then images with ≤ 4 bits/pixel are grayscale, and 8-bit images use a standard color table. The standard color table may be found in the source code of programs that support this format.
+
+The color table begins with a "numEntries" field, about which the documentation says "high bits (numEntries > 256) reserved." Images with numEntries=4096 have been observed, which actually have 256 entries.
+
+## Open questions and notes
+
+None recorded yet.
+
+## Sources
+
+- Date: <https://en.wikipedia.org/wiki/Palm_OS>
+- Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Palm_bitmap), CC0
+- [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 540
+- [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
+- [dexvert: `src/format/image/palmBitmap.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/palmBitmap.js)

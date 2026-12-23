@@ -1,0 +1,108 @@
+---
+id: glowicons
+name: "GlowIcons"
+also_known_as: []
+kinds: ["icon or cursor"]
+extensions: ["info"]
+mime_types: []
+platforms: ["Amiga"]
+developers: []
+first_released: "~1999"
+date_basis: "unsourced estimate"
+registry_ids:
+  just_solve: "GlowIcons"
+  pronom: []
+  wikidata: []
+  loc: []
+  dexvert: ["glowIcon"]
+opened_by: "library"
+status: draft
+needs: ["date", "versions"]
+---
+
+# GlowIcons
+
+GlowIcons (or Glow Icon) is the native icon file format for AmigaOS 3.5–4.0. It is sometimes known as OS35 images or OS3.5 extension icons.
+
+A GlowIcons image is usually 46×46 pixels, with up to 256 colors.
+
+See [Amiga Workbench icon](../a/amiga-workbench-icon.md) for more information about Amiga icons.
+
+## How to recognise it
+
+As with all the Amiga Workbench icon formats, files begin with bytes `0xE3 0x10`.
+
+The ASCII string "`FORM`" appears somewhere in the file, followed (with 4 intervening bytes) by "`ICON`".
+
+Names other tools give it: `Amiga GlowIcon`, `deark: amigaicon (Amiga Workbench Icon, GlowIcons)`.
+
+## Versions and variants
+
+None recorded yet.
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| Pillow plugin (third party) | reads |
+| deark | decodes the picture |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+### Software listed by the ArchiveTeam wiki
+
+Not all of these have been checked against the table above.
+
+- [deark](https://entropymine.com/deark/)
+
+## Documentation
+
+- <http://www.evillabs.net/index.php/Amiga_Icon_Formats>
+
+### More links
+
+- [NewIcons](https://en.wikipedia.org/wiki/NewIcons) - Also has information about GlowIcons
+
+## Samples
+
+- <http://www.amiga-look.org/category/glowicons>
+- Some of the icons at <http://aminet.net/pix/icon>
+- [dexvert samples: glowIcon](https://sembiance.com/fileFormatSamples/image/glowIcon/)
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+None recorded yet.
+
+## Technical specification
+
+Not written yet.
+
+What the ArchiveTeam wiki says:
+
+### Format
+
+A GlowIcons file is (more or less) a valid [original format](https://fileformats.archiveteam.org/wiki/Amiga_Workbench_icon) icon file. It contains an icon in the old format, which will be displayed by applications that don't support GlowIcons format. This icon may be a placeholder (a blank 1×1 or 4×4 icon is common), a generic icon, or a low-quality version of the real icon.
+
+A GlowIcons file can also contain an icon in [NewIcons](../n/newicons.md) format, to be used by applications that support NewIcons but not GlowIcons.
+
+Starting at the position where a file in the original format would be expected to end, the real GlowIcons data begins. Locating this position in the file is nontrivial.
+
+The GlowIcons data is in [IFF](https://fileformats.archiveteam.org/wiki/IFF) format, and so begins with the ASCII string "`FORM`".
+
+The icon usually consists of two images. By convention, the second image is outlined with a yellow "glowing" effect.
+
+Each image or palette may be compressed, using a variant of [PackBits](https://fileformats.archiveteam.org/wiki/PackBits) compression.
+
+## Open questions and notes
+
+None recorded yet.
+
+## Sources
+
+- Date: no source
+- Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/GlowIcons), CC0
+- [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 21

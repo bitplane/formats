@@ -1,0 +1,92 @@
+---
+id: photosuite-project
+name: "PhotoSuite Project"
+also_known_as: []
+kinds: ["document, catalogue or container"]
+extensions: ["pzp", "pspd", "dmsp"]
+mime_types: []
+platforms: []
+developers: []
+first_released: "~1998"
+date_basis: "estimate, with a sourced limit of <=1999"
+registry_ids:
+  just_solve: "PhotoSuite Project"
+  pronom: []
+  wikidata: ["Q111395829"]
+  loc: []
+  dexvert: []
+opened_by: "nothing found"
+status: draft
+needs: ["date", "versions", "specification", "reverse engineering"]
+---
+
+# PhotoSuite Project
+
+MGI PhotoSuite III is image processing software often bundled with digital cameras. (source: <https://web.archive.org/web/20000824081206fw_/http://www.mgisoft.com/photo/photosuite/whybuy.asp)> MGI sold the product to Roxio in 2001. (source: <https://www.cbc.ca/news/business/roxio-buys-mgi-software-for-51-7-million-1.276688)> DMSP is PhotoSuite’s native file format for edited photos and projects. (source: <https://help.corel.com/creator/nxt9/en/help/creator/PS_GettingStarted.088.3.html)>
+
+## How to recognise it
+
+Not recorded yet.
+
+## Versions and variants
+
+None recorded yet.
+
+## What opens it
+
+No open reader for the full picture was found.
+
+| Program | What it does |
+|---|---|
+| XnView | stored pictures only |
+| PNGCrushCS (C#, LGPL-3.0, 2025-26) | stored pictures only: hands back the first whole PNG inside the compound file; the page itself is not drawn |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+## Documentation
+
+None found yet.
+
+## Samples
+
+- [MGI PhotoSuite III with sample PZP files](https://archive.org/details/mgi-photo-suite-iii-family-edition-1999)
+- [MGI PhotoSuite 4 with sample PZP files](https://archive.org/details/MGIPhotoSuite4.02001)
+- [Roxio EMC 7 with DMSP files](https://archive.org/details/roxio-emc7-content)
+
+## Original software
+
+- MGI PhotoSuite 4.0 (2001); Windows 32-bit; full program
+- Where: MGI PhotoSuite 3 SE, 4.0 and Roxio PhotoSuite 5 on archive.org
+- Best starting point available: a program that writes it
+
+## Related formats
+
+- MGI PhotoSuite III Slide Show File (.pzs)
+- MGI PhotoSuite III Album File (.pza)
+- MGI PhotoSuite 1.0/8.0 Album File (.ctf)
+
+## Technical specification
+
+Not written yet.
+
+What the ArchiveTeam wiki says:
+
+### File Information
+
+The PZP format was developed by MGI as a means to store MGI PhotoSuite III project files.
+
+PZP files are in the [Microsoft Compound File](https://fileformats.archiveteam.org/wiki/Microsoft_Compound_File) format. 
+PSPD files are for Roxio version 5+ and are also in the [Microsoft Compound File](https://fileformats.archiveteam.org/wiki/Microsoft_Compound_File) format.
+DMSP files are for Roxio version 7+ and are also in the [Microsoft Compound File](https://fileformats.archiveteam.org/wiki/Microsoft_Compound_File) format. Structure is the same as PSPD files.
+
+## Open questions and notes
+
+None recorded yet.
+
+## Sources
+
+- Date: <http://fileformats.archiveteam.org/wiki/PhotoSuite_Project>
+- Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PhotoSuite_Project), CC0
+- `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 258
+- [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/PhotoSuiteProject/PhotoSuiteProjectReader.cs`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/PhotoSuiteProject/PhotoSuiteProjectReader.cs)
+- <https://archive.org/details/MGIPhotoSuite4.02001>

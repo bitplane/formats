@@ -1,0 +1,86 @@
+---
+id: photoparade-slideshow
+name: "PhotoParade slideshow"
+also_known_as: []
+kinds: ["document, catalogue or container"]
+extensions: ["php", "4pp"]
+mime_types: []
+platforms: []
+developers: []
+first_released: "~1998"
+date_basis: "unsourced estimate"
+registry_ids:
+  just_solve: "PhotoParade slideshow"
+  pronom: []
+  wikidata: []
+  loc: []
+  dexvert: ["adobePhotoParade"]
+opened_by: "PNGCrushCS only"
+status: draft
+needs: ["date", "versions", "specification"]
+---
+
+# PhotoParade slideshow
+
+PhotoParade slideshow is an image file format associated with the PhotoParade photo management software by Callisto Corporation. PhotoParade was integrated into some versions of [Adobe PhotoDeluxe](../p/photodeluxe.md).
+
+The original filename extension was .php, but it was later changed to .4pp in deference to [PHP](https://fileformats.archiveteam.org/wiki/PHP).
+
+Some or all PhotoParade slideshow files contain embedded [JPEG](../j/jpeg.md) files.
+
+## How to recognise it
+
+Names other tools give it: `Adobe PhotoParade :aphp:`.
+
+## Versions and variants
+
+None recorded yet.
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| XnView | unpacks the pictures inside: "contain embedded JPEG files" |
+| PNGCrushCS (C#, LGPL-3.0, 2025-26) | unpacks the pictures inside: layout from: real sample files; seven samples; the photos come out, the theme's compressed listing is not understood; own claims: written files checked with XnView, ffmpeg |
+
+PNGCrushCS says its layout came from: real sample files.
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+### Software listed by the ArchiveTeam wiki
+
+Not all of these have been checked against the table above.
+
+- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
+- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
+
+## Documentation
+
+None found yet.
+
+## Samples
+
+- <http://laci.hostcentric.com/photoparade/>
+- [dexvert samples: adobePhotoParade](https://sembiance.com/fileFormatSamples/image/adobePhotoParade/)
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+None recorded yet.
+
+## Technical specification
+
+Not written yet.
+
+## Open questions and notes
+
+None recorded yet.
+
+## Sources
+
+- Date: no source
+- Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PhotoParade_slideshow), CC0
+- [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/PhotoParade`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/PhotoParade)

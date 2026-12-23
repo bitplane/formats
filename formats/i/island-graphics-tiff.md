@@ -1,0 +1,87 @@
+---
+id: island-graphics-tiff
+name: "Island Graphics TIFF"
+also_known_as: []
+kinds: ["raster"]
+extensions: []
+mime_types: []
+platforms: ["Unix"]
+developers: []
+first_released: "~1988"
+date_basis: "unsourced estimate"
+registry_ids:
+  just_solve: "Island Graphics TIFF"
+  pronom: []
+  wikidata: []
+  loc: []
+  dexvert: []
+opened_by: "library"
+status: draft
+needs: ["date", "versions", "specification", "samples"]
+---
+
+# Island Graphics TIFF
+
+Island Graphics TIFF is a variant of the [TIFF](../t/tiff.md) graphic format used by software from Island Graphics, which has been developing graphics software for Unix-type platforms since the 1980s. ([Islandsoft](http://www.islandsoft.com/products.html) is an office software company that was spun off from Island Graphics.)
+
+## How to recognise it
+
+Not recorded yet.
+
+## Versions and variants
+
+None recorded yet.
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| Pillow | only as a TIFF file; extra data may be ignored |
+| ImageMagick | only as a TIFF file; extra data may be ignored |
+| image-rs | only as a TIFF file; extra data may be ignored |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+## Documentation
+
+### More links
+
+- [Header file noting the Island Graphics tag values](http://cran.r-project.org/bin/windows/extsoft/3.2/include/tiff.h)
+
+## Samples
+
+None recorded yet.
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+None recorded yet.
+
+## Technical specification
+
+Not written yet.
+
+What the ArchiveTeam wiki says:
+
+### Tag values
+
+The TIFF format uses tags identified by number. Tag numbers 32952 through 32956 are registered to Island Graphics for its own specialized use. These values are known:
+
+- `TIFFTAG_REFPTS`			32953	Image reference points
+- `TIFFTAG_REGIONTACKPOINT`		32954	Region-xform tack point
+- `TIFFTAG_REGIONWARPCORNERS`	32955	Warp quadrilateral
+- `TIFFTAG_REGIONAFFINE`		32956	Affine transformation mat
+
+## Open questions and notes
+
+- counted through TIFF
+- no such file was opened
+
+## Sources
+
+- Date: no source
+- Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Island_Graphics_TIFF), CC0
+- ::

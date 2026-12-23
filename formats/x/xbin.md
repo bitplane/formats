@@ -1,0 +1,106 @@
+---
+id: xbin
+name: "XBIN"
+also_known_as: []
+kinds: ["text or character art"]
+extensions: ["xb"]
+mime_types: []
+platforms: []
+developers: []
+first_released: "1996"
+date_basis: "sourced"
+registry_ids:
+  just_solve: "XBIN"
+  pronom: []
+  wikidata: []
+  loc: []
+  dexvert: ["xb"]
+opened_by: "open tool"
+status: draft
+needs: ["versions"]
+---
+
+# XBIN
+
+XBIN (eXtended BIN) is a character graphics format. Its purpose is similar to that of [ANSI Art](../a/ansi-art.md). It was designed to be a successor to [BIN](../b/bin-binary-text.md) format. It uses a specialized [RLE](https://fileformats.archiveteam.org/wiki/Run-length_encoding) compression algorithm.
+
+It is closely tied to the capabilities of the text modes of VGA graphics cards. The font can be customized. Though limited to 16 colors, a custom palette can be used.
+
+## How to recognise it
+
+Files begin with `'X' 'B' 'I' 'N' 0x1A`.
+
+Names other tools give it: `XBIN image`, `eXtended BINary text (XBIN) (xbin)`, `deark: xbin`.
+
+## Versions and variants
+
+None recorded yet.
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| ffmpeg | decodes the picture |
+| ansilove | decodes the picture |
+| abydosconvert | decodes the picture |
+| deark | decodes the picture: own font, palette and compression; 512-character fonts refused |
+| textmode2png | separate converter |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+### Software listed by the ArchiveTeam wiki
+
+Not all of these have been checked against the table above.
+
+- [ACiD View](http://sourceforge.net/projects/acidview6-win32/): Viewer for Windows
+- [FFmpeg](https://fileformats.archiveteam.org/wiki/FFmpeg)
+- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor) Free Viewer / Converter for Windows
+- [Ansilove](https://www.ansilove.org/)
+
+See also [ANSI Art](../a/ansi-art.md).
+
+## Documentation
+
+- [eXtended BIN Format specification](http://www.acid.org/images/0896/XBIN.TXT)
+  - [acdu0896.zip](http://cd.textfiles.com/darkdomain/artpacks/1996/acdu0896.zip) → XBIN.TXT
+- [XBin Specifications](http://web.archive.org/web/20120204063040/<http://www.acid.org/info/xbin/x_spec.htm)> (from archive.org)
+
+### More links
+
+- [Wikipedia article](https://en.wikipedia.org/wiki/XBin)
+
+## Samples
+
+- [acdu0896.zip](http://cd.textfiles.com/darkdomain/artpacks/1996/acdu0896.zip) → *.XB
+- [blocktronics_block_to_the_future.zip](http://www.blocktronics.org/downloads/artpacks/blocktronics_block_to_the_future.zip) → *.xb
+- [dexvert samples: xb](https://sembiance.com/fileFormatSamples/image/xb/)
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+None recorded yet.
+
+## Technical specification
+
+Not written yet.
+
+What the ArchiveTeam wiki says:
+
+### Disambiguation
+
+xbin is also the name of an old utility<http://cd.textfiles.com/sourcecode/unix_c/macintsh/> that translates [BinHex](https://fileformats.archiveteam.org/wiki/BinHex) files.
+
+## Open questions and notes
+
+None recorded yet.
+
+## Sources
+
+- Date: <http://fileformats.archiveteam.org/wiki/XBIN>
+- Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/XBIN), CC0
+- ffmpeg decoder/demuxer list
+- [dexvert: `src/format/image/xb.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/xb.js)
+- [deark: `modules/bintext.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/bintext.c)

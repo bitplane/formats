@@ -1,0 +1,138 @@
+---
+id: cals-raster
+name: "CALS raster"
+also_known_as: []
+kinds: ["raster"]
+extensions: ["ct1", "cal", "ras", "ct2", "ct3", "nif", "ct4", "c4"]
+mime_types: []
+platforms: []
+developers: ["United States Department of Defense"]
+first_released: "<=1990"
+date_basis: "sourced"
+registry_ids:
+  just_solve: "CALS raster"
+  pronom: ["x-fmt/28"]
+  wikidata: []
+  loc: []
+  dexvert: ["cals"]
+opened_by: "library"
+status: draft
+needs: ["versions"]
+---
+
+# CALS raster
+
+CALS raster is a collection of image file formats developed by the U.S. Department of Defense as part of the CALS initiative.
+
+CALS stands for Continuous Acquisition and Life-cycle Support (new name), or Computer Aided Acquisition and Logistics Support (old name).
+
+## How to recognise it
+
+Type 1 files most likely begin with ASCII string "`srcdocid:`", "`rorient:`", or "`version: MIL-STD-1840`".
+
+Names other tools give it: `CALS raster bitmap`, `CALS Compressed Bitmap`, `CALS Raster :cals:`.
+
+## Versions and variants
+
+As PRONOM lists them:
+
+| Name | Version | PRONOM |
+|---|---|---|
+| CALS Compressed Bitmap | not given | [x-fmt/28](https://pronom.nationalarchives.gov.uk/x-fmt/28) |
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| ImageMagick | reads and writes |
+| GDAL | decodes the picture |
+| ImageMagick (via dexvert) | separate converter |
+| XnView | named in its format list, depth unknown |
+| canvas5 (run by dexvert, win7) | another old program |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+### Software listed by the ArchiveTeam wiki
+
+Not all of these have been checked against the table above.
+
+- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick)
+- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
+- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
+
+## Documentation
+
+- [MIL-PRF-28002C](http://www.navsea.navy.mil/nswc/carderock/tecinfsys/cal-std/doc/28002c.pdf): CALS raster; defines Type 1, 3, and 4.
+- [FIPS PUB 194](http://www.itl.nist.gov/fipspubs/fip194.txt): Type 2
+- [MIL-STD-1840C](https://acc.dau.mil/adl/en-US/33655/file/6825/MIL-STD-1840C.pdf): CALS
+
+### More links
+
+- [Tiled Raster Graphics and MIL-R-28002A: A Tutorial and Implementation Guide](http://www.dtic.mil/dtic/tr/fulltext/u2/a261244.pdf) (Type 1 and 2)
+- [CALS Raster File Format Summary](https://www.fileformat.info/format/cals/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
+- [Wikipedia article](https://en.wikipedia.org/wiki/CALS_Raster_file_format)
+
+## Samples
+
+- [dexvert samples: cals](https://sembiance.com/fileFormatSamples/image/cals/)
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+None recorded yet.
+
+## Technical specification
+
+Not written yet.
+
+What the ArchiveTeam wiki says:
+
+### Format
+
+There are two main formats (Type 1 and Type 2), and two more that have also been placed under the CALS umbrella.
+
+#### Type 1
+
+- Filename extension: .ct1 (MIL-PRF-28002C), .cal (MIL-PRF-28002B)
+
+Type 1 files have a 2048-byte ASCII header, consisting of up to 16 128-byte header fields.
+
+Bi-level image data follows, which always uses [CCITT Group 4](../c/ccitt-group-4.md) compression.
+
+There are two versions of Type 1 format: one defined in MIL-PRF-28002B, and one defined in MIL-PRF-28002C.
+
+#### Type 2
+
+- Description: Office Document Architecture (ODA) Raster Document Application Profile (DAP)
+- Filename extension: .ct2
+
+Type 2 is a more complex format, which adds support for multiple images, uncompressed images, and other things.
+
+#### Type 3
+
+- Description: Navy Image File Format (NIFF)
+- Filename extension: .ct3, .nif
+
+Refer to [NIFF (Navy Image File Format)](../n/niff-navy-image-file-format.md).
+
+#### Type 4
+
+- Description: JEDMICS C4
+- Filename extension: .ct4, .c4
+
+Refer to [JEDMICS C4](../j/jedmics-c4.md).
+
+## Open questions and notes
+
+None recorded yet.
+
+## Sources
+
+- Date: <http://fileformats.archiveteam.org/wiki/CALS_raster>
+- Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/CALS_raster), CC0
+- [gdal: `doc/source/drivers`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers)
+- [dexvert: `src/format/image/cals.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/cals.js)
+- `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 78

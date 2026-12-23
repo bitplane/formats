@@ -22,19 +22,19 @@ needs: ["versions"]
 
 # PNG
 
-Portable Network Graphics (PNG) was devised starting in a discussion on newsgroup comp.graphics in 1995, with the first version of its specification released in 1996. The motivation for its creation was to create a free and unencumbered image format in the wake of the patent issue with [GIF](https://fileformats.archiveteam.org/wiki/GIF).
+Portable Network Graphics (PNG) was devised starting in a discussion on newsgroup comp.graphics in 1995, with the first version of its specification released in 1996. The motivation for its creation was to create a free and unencumbered image format in the wake of the patent issue with [GIF](../g/gif.md).
 
 PNG has become a very popular graphic format, but widespread adoption on the Web was slow due to the fact that the first specification came out over a year after the Web had begun to be popular with the general public, meaning that there were many sites and browsers out there not using and supporting the new format; subsequently, browsers began to support it, but often had rendering problems which persisted even in fairly late versions years later; this caused webmasters to be slow to switch from GIF to PNG, though many eventually did so. Since the [LZW](https://fileformats.archiveteam.org/wiki/LZW) patent that affected GIF is expired now, the "free format" motivation for the switch no longer applies.
 
-Unlike GIF, PNG officially supports only still graphics, not animation. However [APNG](https://fileformats.archiveteam.org/wiki/APNG), an unofficial extension of the PNG image format that retains the .png file extention does support animation. Another related format, [MNG](https://fileformats.archiveteam.org/wiki/MNG), officially does support animation.
+Unlike GIF, PNG officially supports only still graphics, not animation. However [APNG](../a/apng.md), an unofficial extension of the PNG image format that retains the .png file extention does support animation. Another related format, [MNG](../m/mng.md), officially does support animation.
 
 ## How to recognise it
 
 A file begins with an 8-byte signature: `89 50 4E 47 0D 0A 1A 0A`.
 
-A standard PNG file also has ASCII "`IHDR`" at offset 12. You can check for this to distinguish it from [CgBI](https://fileformats.archiveteam.org/wiki/CgBI).
+A standard PNG file also has ASCII "`IHDR`" at offset 12. You can check for this to distinguish it from [CgBI](../c/cgbi.md).
 
-Names other tools give it: `Portable Network Graphics`, `PNG image data`, `Mac PNG bitmap (MacBinary)`, `PNG Plus`, `PNG Bild`, `PNG image, `, `image/png`, `piped png sequence (png_pipe)`, `image/apng`, `Animated Portable Network Graphics (apng)`, `Animated Portable Network Graphics`, `deark: png (PNG)`, `deark: png (APNG)`, `Format: PNG`, `image:PngFormat`, `Fireworks PNG bitmap`, `Krita Paint Op Preset`.
+Names other tools give it: `Portable Network Graphics`, `PNG image data`, `Mac PNG bitmap (MacBinary)`, `PNG Plus`, `PNG Bild`, `image/png`, `piped png sequence (png_pipe)`, `image/apng`, `Animated Portable Network Graphics (apng)`, `Animated Portable Network Graphics`, `deark: png (PNG)`, `deark: png (APNG)`, `Format: PNG`, `image:PngFormat`, `Fireworks PNG bitmap`, `Krita Paint Op Preset`.
 
 ## Versions and variants
 
@@ -108,11 +108,11 @@ None recorded yet.
 
 ## Related formats
 
-- [APNG](https://fileformats.archiveteam.org/wiki/APNG)
-- [MNG](https://fileformats.archiveteam.org/wiki/MNG)
-- [JNG](https://fileformats.archiveteam.org/wiki/JNG)
-- [CgBI](https://fileformats.archiveteam.org/wiki/CgBI)
-- [Portable Bitmap Format](https://fileformats.archiveteam.org/wiki/Portable_Bitmap_Format)
+- [APNG](../a/apng.md)
+- [MNG](../m/mng.md)
+- [JNG](../j/jng.md)
+- [CgBI](../c/cgbi.md)
+- [Portable Bitmap Format](../p/portable-bitmap-format.md)
 - [zlib](https://fileformats.archiveteam.org/wiki/zlib)-style [DEFLATE](https://fileformats.archiveteam.org/wiki/DEFLATE) compression: Used to compress image and other data.
 - [CRC-32](https://fileformats.archiveteam.org/wiki/CRC-32): Used to calculate a checksum of each chunk.
 - [ICC profile](https://fileformats.archiveteam.org/wiki/ICC_profile): The format used by iCCP chunks.
@@ -136,13 +136,13 @@ A PNG file consists of an 8-byte signature, followed by a sequence of chunks. Ea
 | `oFFs`, `pCAL`, `sCAL`, `gIFg`, `gIFx`, `gIFt`, `fRAc` | Refer to [Extensions to the PNG 1.2 Specification, v1.2.0](http://pmt.sourceforge.net/specs/pngext-1.2.0-pdg-h20.html). |
 | `sTER` | Refer to [Extensions to the PNG 1.2 Specification, v1.3.0](ftp://ftp.simplesystems.org/pub/libpng/png/documents/pngext-1.3.0-pdg.html). |
 | `dSIG` | Refer to [Extensions to the PNG 1.2 Specification, v1.4.0](ftp://ftp.simplesystems.org/pub/libpng/png/documents/pngext-1.4.0-pdg.html), and the [PNG dSIG website](http://png-dsig.sourceforge.net/). |
-| `acTL`, `fcTL`, `fdAT` | Used in [APNG](https://fileformats.archiveteam.org/wiki/APNG) files. |
+| `acTL`, `fcTL`, `fdAT` | Used in [APNG](../a/apng.md) files. |
 | `vpAg`, `caNv`, `orNT` | Used by [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick). |
-| `CgBI` | Refer to [CgBI](https://fileformats.archiveteam.org/wiki/CgBI). |
+| `CgBI` | Refer to [CgBI](../c/cgbi.md). |
 | `eXIf`, `exIf` | [Exif](https://fileformats.archiveteam.org/wiki/Exif) metadata. Refer to [PNG Proposed eXIf chunk](http://ftp-osl.osuosl.org/pub/libpng/documents/proposals/eXIf/png-proposed-eXIf-chunk-2017-06-15.html) [approved 2017-07]. |
 | `iDOT` | Used by Apple products. Some info at <https://www.hackerfactor.com/blog/index.php?/archives/895-Connecting-the-iDOTs.html>. |
-| `cpIp`, `cmOD` | Used in [PNG Plus](https://fileformats.archiveteam.org/wiki/PNG_Plus). |
-| `prVW`, `mkBF`, `mkBS`, `mkBT`, `mkTS` | Used in [Fireworks PNG](https://fileformats.archiveteam.org/wiki/Fireworks_PNG). |
+| `cpIp`, `cmOD` | Used in [PNG Plus](../p/png-plus.md). |
+| `prVW`, `mkBF`, `mkBS`, `mkBT`, `mkTS` | Used in [Fireworks PNG](../f/fireworks-png.md). |
 
 #### Other extensions
 

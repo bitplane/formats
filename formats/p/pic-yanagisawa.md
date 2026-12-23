@@ -22,13 +22,13 @@ needs: ["date", "versions"]
 
 # PIC (Yanagisawa)
 
-PIC is a raster graphics format that was used mainly in Japan. It was apparently developed by the same "Yanagisawa" person who developed [Pi](https://fileformats.archiveteam.org/wiki/Pi_(image_format)) and [PIC2](https://fileformats.archiveteam.org/wiki/PIC2).
+PIC is a raster graphics format that was used mainly in Japan. It was apparently developed by the same "Yanagisawa" person who developed [Pi](../p/pi-image-format.md) and [PIC2](../p/pic2.md).
 
 Yanagisawa's full name is reported to be Akira Yanagisawa. (source: [OS/2 Shareware BBS Full Collection](https://archive.org/details/os2sharewarebbs) → Graphics.zip → image2.zip → read_himage.txt) (source: [Acorn User Cover CD 9](https://archive.org/details/cdrom-riscos-au-cd9) → Art_Directory/Viewers/Megumi/!Megumi/!Help)
 
 ## How to recognise it
 
-Files begin with ASCII "`PIC`". Note that this does not distinguish them from [Psion PIC](https://fileformats.archiveteam.org/wiki/Psion_PIC).
+Files begin with ASCII "`PIC`". Note that this does not distinguish them from [Psion PIC](../p/psion-pic.md).
 
 Names other tools give it: `Yanagisawa PIC image file`, `PIC bitmap`, `Yanagisawa PIC bitmap`.
 

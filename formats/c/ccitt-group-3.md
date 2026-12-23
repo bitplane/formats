@@ -22,7 +22,7 @@ needs: ["date", "versions"]
 
 # CCITT Group 3
 
-CCITT Group 3 is a lossless compressed data format for bi-level images. It is also known as T4, T.4, Fax3, Group 3, G3, or ITU-T Fax Group 3. It is one of the formats used by [fax machine](https://fileformats.archiveteam.org/wiki/fax_machine)s. It is usually embedded in another image file format such as [TIFF](https://fileformats.archiveteam.org/wiki/TIFF), but can be stored in a file by itself.
+CCITT Group 3 is a lossless compressed data format for bi-level images. It is also known as T4, T.4, Fax3, Group 3, G3, or ITU-T Fax Group 3. It is one of the formats used by [fax machine](https://fileformats.archiveteam.org/wiki/fax_machine)s. It is usually embedded in another image file format such as [TIFF](../t/tiff.md), but can be stored in a file by itself.
 
 It comes in two main varieties: so-called 1-dimensional and 2-dimensional (though both are used on 2-dimensional images). The 1-dimensional variety uses [Modified Huffman](https://fileformats.archiveteam.org/wiki/Modified_Huffman) (MH) compression, and the 2-dimensional variety uses [Modified READ](https://fileformats.archiveteam.org/wiki/Modified_READ) (MR) compression.
 
@@ -80,11 +80,11 @@ None recorded yet.
 
 Many of the formats listed in the [Fax formats](https://fileformats.archiveteam.org/wiki/Fax_formats) article use CCITT Group 3 compression.
 
-In a [TIFF](https://fileformats.archiveteam.org/wiki/TIFF) file, compression codes 2, 3, and 32771 are varieties of CCITT Group 3 compression.
+In a [TIFF](../t/tiff.md) file, compression codes 2, 3, and 32771 are varieties of CCITT Group 3 compression.
 
-Other formats that can use CCITT Group 3 compression include [PDF](https://fileformats.archiveteam.org/wiki/PDF) and [SPIFF](https://fileformats.archiveteam.org/wiki/SPIFF).
+Other formats that can use CCITT Group 3 compression include [PDF](https://fileformats.archiveteam.org/wiki/PDF) and [SPIFF](../s/spiff.md).
 
-- [CCITT Group 4](https://fileformats.archiveteam.org/wiki/CCITT_Group_4)
+- [CCITT Group 4](../c/ccitt-group-4.md)
 
 ## Technical specification
 

@@ -1,0 +1,148 @@
+---
+id: pcpaint-pic
+name: "PCPaint PIC"
+also_known_as: []
+kinds: ["raster"]
+extensions: ["pic", "clp"]
+mime_types: []
+platforms: ["DOS"]
+developers: []
+first_released: "1985"
+date_basis: "sourced"
+registry_ids:
+  just_solve: "PCPaint PIC"
+  pronom: ["x-fmt/170"]
+  wikidata: ["Q105858850"]
+  loc: []
+  dexvert: ["pcPaint"]
+opened_by: "open tool"
+status: draft
+needs: ["versions"]
+---
+
+# PCPaint PIC
+
+PCPaint PIC, also known as Pictor format, is an image format associated with the PCPaint family of raster image editing software for DOS. The software was originally developed by John Bridges and Douglas Wolfgram, and published by Mouse Systems and Microtex. The PCPaint family also includes PC Paint Plus and Pictor.
+
+"PC Paint" (with a space) seems to be the most authoritative spelling, though "PCPaint" is perhaps more common.
+
+The software has several native graphics formats. This article is focused on the format with the 0x34 0x12 signature, which we'll call "PIC", though other formats also use the .pic filename extension. This article also covers the software in general.
+
+A PIC file usually contains a raster image, but text modes (character graphics) are also possible.
+
+There are separate articles for some formats:
+- [PCPaint CLP](../p/pcpaint-clp.md)
+- BSAVE (uncompressed): Refer to [PCPaint BSAVE](../p/pcpaint-bsave.md).
+- Compressed BSAVE: Refer to [PCPaint BSAVE](../p/pcpaint-bsave.md).
+
+## How to recognise it
+
+Files begin with signature bytes `0x34 0x12`.
+
+Except possibly for the obscure "old format", the byte at offset 11 is `0xff`.
+
+Names other tools give it: `PC Paint/Pictor bitmap`, `PC Paint Bitmap`, `piped pictor sequence (pictor_pipe)`, `PC Paint :pic:`.
+
+## Versions and variants
+
+As PRONOM lists them:
+
+| Name | Version | PRONOM |
+|---|---|---|
+| PC Paint Bitmap | not given | [x-fmt/170](https://pronom.nationalarchives.gov.uk/x-fmt/170) |
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| ffmpeg | decodes the picture |
+| wuimg | decodes the picture |
+| deark | decodes the picture: most files of 8 bits or fewer; some rely on a palette that is not in the file |
+| XnView | named in its format list, depth unknown |
+| pv (run by dexvert, dos) | another old program |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+### Software listed by the ArchiveTeam wiki
+
+Not all of these have been checked against the table above.
+
+- PCPaint family
+  - [PCPaint 3.1](https://www.shdon.com/software/pcpaint)
+  - [PC Paint 1.00A, at WinWorld](https://winworldpc.com/product/pc-paint/100a)
+  - [PC Paint 2.x, at WinWorld](https://winworldpc.com/product/pc-paint/2x)
+  - [PC Paint 3.x, at WinWorld](https://winworldpc.com/product/pc-paint/3x)
+  - [Varous versions at old-dos.ru](http://old-dos.ru/index.php?page=files&mode=files&do=show&id=6) - Has 1.00A & 2.01
+  - [Pictor (v3.1b?)](http://cd.textfiles.com/nightowl/carrs/024A/PICTOR.ZIP)
+  - [GRASP-four v0.10β](http://cd.textfiles.com/californiacollect/his030/graspedt.zip) - Includes Pictor (no clear version number)
+- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
+- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
+- [deark](https://entropymine.com/deark/)
+- [FFmpeg](https://fileformats.archiveteam.org/wiki/FFmpeg)
+
+## Documentation
+
+- [Pictor PC Paint File Format Summary](https://www.fileformat.info/format/pictor/egff.htm) from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
+- [PCPAINT/Pictor description](http://netghost.narod.ru/gff/vendspec/pictor/pictor.txt) by John Bridges himself
+- [Picture format docs (of a number of formats including this one)](http://www.textfiles.com/programming/FORMATS/pix_fmt.txt)
+
+### More links
+
+- [PICtor PIC image format](https://en.wikipedia.org/wiki/PICtor_PIC_image_format)
+- [PCPaint](https://en.wikipedia.org/wiki/PCPaint)
+
+## Samples
+
+- <http://samples.libav.org/image-samples/pictor/>
+- [PCPaint31-Installed.zip](https://www.shdon.com/files/PCPaint31-Installed.zip) → *.PIC
+- <http://cd.textfiles.com/carousel344/003/> ...: See the [index](http://cd.textfiles.com/carousel344/023/023.CAT) for "GRASP PICTURE" files.
+- One place to find PIC files is inside of [GRASP GL](https://fileformats.archiveteam.org/wiki/GRASP_GL) container files. (But be warned that such PIC files cannot always stand alone, as they may be scripted to use a palette not contained in that PIC file.)
+  - [v7vga.gl](http://cd.textfiles.com/vgaspectrum/animate/gl/v7vga.gl) → wsscreen.pic - Example of a text mode PIC
+- [dexvert samples: pcPaint](https://sembiance.com/fileFormatSamples/image/pcPaint/)
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+- [GRASP GL](https://fileformats.archiveteam.org/wiki/GRASP_GL)
+- [PCPaint BSAVE](../p/pcpaint-bsave.md)
+- [PCPaint CLP](../p/pcpaint-clp.md)
+
+## Technical specification
+
+Not written yet.
+
+What the ArchiveTeam wiki says:
+
+### Disambiguation
+
+Be aware that there are about four different formats that could be known as "PCPaint PIC". This article and related articles attempt to explain the situation.
+
+Not to be confused with the PC Paintbrush family of software, and the associated [PCX](../p/pcx.md) format.
+
+### Format details
+
+For most PIC files, the byte at offset 11 (named "emark" or "PaletteFlag") has value `0xff`. The header consists of 19 or more bytes, of which the first 17 have a fixed layout. At offset 17 is a variable-length "extra data" field, which if present usually contains the palette, or information about the palette. If the last two bytes of the header (after the "extra data") are 0, the image is uncompressed; otherwise it is compressed with [run-length encoding](https://fileformats.archiveteam.org/wiki/run-length_encoding).
+
+Some files with an extension of .clp use the PIC format described in this article, and some use a different ["clipping" format](../p/pcpaint-clp.md).
+
+Images in PIC files can be stored in a variety of ways, and it is somewhat challenging to decode all of them.
+
+#### Old format
+
+There might be an "old" PIC format, which starts with `0x34 0x12` but does not have `0xff` at offset 11. It is mentioned in the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats) ("If the Marker field value is not FFh..."), and is possibly written by [Iconvert](https://fileformats.archiveteam.org/wiki/Iconvert). But it's vanishingly rare at best, and it's not clear what version of PC Paint it would be associated with.
+
+## Open questions and notes
+
+None recorded yet.
+
+## Sources
+
+- Date: <http://fileformats.archiveteam.org/wiki/PCPaint_PIC>
+- Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PCPaint_PIC), CC0
+- ffmpeg decoder/demuxer list
+- [dexvert: `src/format/image/pcPaint.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/pcPaint.js)
+- [deark: `modules/pcpaint.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/pcpaint.c)
+- `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 316

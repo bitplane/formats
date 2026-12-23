@@ -24,7 +24,7 @@ needs: ["versions", "specification", "reverse engineering"]
 
 MIX is the native image format of Microsoft's Picture It! photo editing software.
 
-It is based on [Microsoft Compound File](https://fileformats.archiveteam.org/wiki/Microsoft_Compound_File) format. It is related to [PhotoDraw's MIX format](../m/mix-photodraw.md), but is not identical to it. It is also a variation of the [FlashPix](https://fileformats.archiveteam.org/wiki/FlashPix) format. Software was rebranded as Microsoft Digital Image in 2003 and had switched to using PNG Plus as the native format.
+It is based on [Microsoft Compound File](https://fileformats.archiveteam.org/wiki/Microsoft_Compound_File) format. It is related to [PhotoDraw's MIX format](../m/mix-photodraw.md), but is not identical to it. It is also a variation of the [FlashPix](../f/flashpix.md) format. Software was rebranded as Microsoft Digital Image in 2003 and had switched to using PNG Plus as the native format.
 
 ## How to recognise it
 

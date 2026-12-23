@@ -1,0 +1,75 @@
+---
+id: canon-cr3
+name: "Canon CR3"
+also_known_as: []
+kinds: ["camera raw"]
+extensions: ["cr3"]
+mime_types: []
+platforms: []
+developers: []
+first_released: "2018"
+date_basis: "sourced"
+registry_ids:
+  just_solve: ""
+  pronom: []
+  wikidata: []
+  loc: []
+  dexvert: ["canonCR3"]
+opened_by: "library"
+status: draft
+needs: ["versions", "specification"]
+---
+
+# Canon CR3
+
+No description yet.
+
+## How to recognise it
+
+Names other tools give it: `Canon Digital Camera RAW image`.
+
+## Versions and variants
+
+None recorded yet.
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| ImageMagick | reads, with conditions |
+| LibRaw | decodes the picture |
+| darktable_cli | separate converter |
+| GIMP | separate converter |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+## Documentation
+
+- Description: <https://en.wikipedia.org/wiki/Canon_EOS_M50>
+
+## Samples
+
+- [dexvert samples: canonCR3](https://sembiance.com/fileFormatSamples/image/canonCR3/)
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+None recorded yet.
+
+## Technical specification
+
+Not written yet.
+
+## Open questions and notes
+
+- raw-pillow-opener no longer counts: Pillow's own page says it needs a rawpy version that cannot be installed on supported Python versions
+
+## Sources
+
+- Date: <https://en.wikipedia.org/wiki/Canon_EOS_M50>
+- [libraw](https://github.com/LibRaw/LibRaw)
+- [dexvert: `src/format/image/canonCR3.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/canonCR3.js)
+- <https://pillow.readthedocs.io/en/latest/handbook/third-party-plugins.html>

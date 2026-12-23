@@ -1,0 +1,100 @@
+---
+id: iiq
+name: "IIQ"
+also_known_as: []
+kinds: ["camera raw"]
+extensions: ["iiq", "tif"]
+mime_types: []
+platforms: []
+developers: []
+first_released: "~2004"
+date_basis: "unsourced estimate"
+registry_ids:
+  just_solve: "IIQ"
+  pronom: ["fmt/1061"]
+  wikidata: []
+  loc: []
+  dexvert: []
+opened_by: "library"
+status: draft
+needs: ["date", "versions", "specification"]
+---
+
+# IIQ
+
+IIQ Raw is a proprietary raw image format developed by [Phase One](https://en.wikipedia.org/wiki/Phase_One_(company)). Structurally, an IIQ Raw image is a valid [TIFF](../t/tiff.md) image. The actual raw image content is embedded in a TIFF [MakerNote](https://fileformats.archiveteam.org/wiki/MakerNote) tag. Readers that cannot process the contents of this MakerNote tag will read a IIQ Raw image as a regular TIFF. However, such readers will only be able to read the TIFF-compatible image data (usually a lower-quality preview).
+
+There are two variations on the format: a lossless IIQ Large format, and an IIQ Small format, which the [Phase One website describes as](https://help.phaseone.com/en/CO8/Output/File-formats/Capture-One-and-RAW.aspx) 'not 100% lossless'.
+
+## How to recognise it
+
+Since IIQ Raw is structurally identical to a TIFF, magic-based identification tools like Unix file and Apache Tika identify these files as `image/tiff`. Exiftool is able to correctly identify the format: 
+
+`
+
+<File:FileType>IIQ</File:FileType>
+
+<File:MIMEType>image/x-raw</File:MIMEType>
+
+`
+
+## Versions and variants
+
+As PRONOM lists them:
+
+| Name | Version | PRONOM |
+|---|---|---|
+| Phase One IIQ Raw Image | not given | [fmt/1061](https://pronom.nationalarchives.gov.uk/fmt/1061) |
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| ImageMagick | reads, with conditions |
+| LibRaw | decodes the picture |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+### Software listed by the ArchiveTeam wiki
+
+Not all of these have been checked against the table above.
+
+- [Capture One](https://en.wikipedia.org/wiki/Capture_One)
+- See also [Cameras and Digital Image Sensors: Software](https://fileformats.archiveteam.org/wiki/Cameras_and_Digital_Image_Sensors)
+
+## Documentation
+
+### More links
+
+- [.TIF vs .IIQ](https://captureintegration.com/tif-vs-iiq/)
+- [RAW and Output File Formats](https://help.phaseone.com/en/CO8/Output/File-formats/Capture-One-and-RAW.aspx) (Phase One website)
+- [Phase One .IIQ raw files](http://u88.n24.queensu.ca/exiftool/forum/index.php?topic=3071.0) (thread in ExifTool forum)
+- [IIQ RAW images / generic RAW support](http://www.multipole.org/discourse-server/viewtopic.php?t=26495) (thread in ImageMagick forum)
+- [Phase One Tags](https://sno.phy.queensu.ca/~phil/exiftool/TagNames/PhaseOne.html)
+
+## Samples
+
+- [PhaseOne.iiq](https://sourceforge.net/p/exiftool/code/ci/master/tree/t/images/PhaseOne.iiq) - Test image from Exiftool repository
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+None recorded yet.
+
+## Technical specification
+
+Not written yet.
+
+## Open questions and notes
+
+- raw-pillow-opener no longer counts: Pillow's own page says it needs a rawpy version that cannot be installed on supported Python versions
+
+## Sources
+
+- Date: no source
+- Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/IIQ), CC0
+- [libraw](https://github.com/LibRaw/LibRaw)
+- <https://pillow.readthedocs.io/en/latest/handbook/third-party-plugins.html>

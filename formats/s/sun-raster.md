@@ -1,0 +1,120 @@
+---
+id: sun-raster
+name: "Sun Raster"
+also_known_as: []
+kinds: ["raster"]
+extensions: ["sun", "ras", "rast", "rs", "sr", "scr", "im1", "im8", "im24", "im32"]
+mime_types: []
+platforms: []
+developers: ["Sun Microsystems"]
+first_released: "<=1989"
+date_basis: "sourced"
+registry_ids:
+  just_solve: "Sun Raster"
+  pronom: ["x-fmt/184"]
+  wikidata: []
+  loc: []
+  dexvert: ["sunRaster"]
+opened_by: "library"
+status: draft
+needs: ["versions"]
+---
+
+# Sun Raster
+
+Sun Raster, or Sun Rasterfile, is an image file format associated with Sun operating systems. It supports grayscale, paletted, and full color images. Images may be uncompressed, or use [RLE](https://fileformats.archiveteam.org/wiki/Run-length_encoding) compression.
+
+## How to recognise it
+
+Files begin with signature bytes `59 a6 6a 95`.
+
+Names other tools give it: `Sun Raster bitmap`, `image/x-sun-raster`, `piped sunrast sequence (sunrast_pipe)`, `deark: sunras`, `Sun Raster File :ras:`.
+
+## Versions and variants
+
+As PRONOM lists them:
+
+| Name | Version | PRONOM |
+|---|---|---|
+| Sun Raster Image | not given | [x-fmt/184](https://pronom.nationalarchives.gov.uk/x-fmt/184) |
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| Pillow | reads |
+| ImageMagick | reads and writes |
+| netpbm rasttopnm | decodes the picture |
+| ffmpeg | decodes the picture |
+| wuimg | decodes the picture |
+| GIMP | separate converter |
+| imconv (SDSC) | separate converter |
+| tkimgConvert | separate converter |
+| XnView | named in its format list, depth unknown |
+| deark | partial |
+| canvas (run by dexvert, win7) | another old program |
+| picturePublisher (run by dexvert, win7) | another old program |
+| pv (run by dexvert, dos) | another old program |
+| keyViewPro (run by dexvert, win7) | another old program |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+### Software listed by the ArchiveTeam wiki
+
+Not all of these have been checked against the table above.
+
+- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
+- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm):  pnmtorast, rasttopnm
+- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick) (format named "RAS" or "SUN")
+- [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer)
+- [FFmpeg](https://fileformats.archiveteam.org/wiki/FFmpeg)
+- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
+- [abydos](http://snisurset.net/code/abydos/)
+
+## Documentation
+
+- <http://www.fileformat.info/format/sunraster/spec/index.htm>
+- <http://www.martinreddy.net/gfx/2d/RAS.txt>
+- <https://hg.java.net/hg/solaris-x11~x-s12-clone/file/b0bfd498768f/open-src/data/rasterfile/sun-src>
+
+### More links
+
+- [Sun Raster File Format Summary](https://www.fileformat.info/format/sunraster/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
+- [MultimediaWiki article](http://wiki.multimedia.cx/index.php?title=Sun_rasterfile)
+- [Sun Raster](https://en.wikipedia.org/wiki/Sun_Raster)
+
+## Samples
+
+- <http://samples.libav.org/image-samples/sunrast/> (Caution: 32bpp.ras dated 2012 has color channels in the wrong order.)
+- [dexvert samples: sunRaster](https://sembiance.com/fileFormatSamples/image/sunRaster/)
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+None recorded yet.
+
+## Technical specification
+
+Not written yet.
+
+What the ArchiveTeam wiki says:
+
+### Format details
+
+Files have a fixed 32-byte header, followed by an optional color palette, followed by the image data.
+
+## Open questions and notes
+
+None recorded yet.
+
+## Sources
+
+- Date: <http://fileformats.archiveteam.org/wiki/Sun_Raster>
+- Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Sun_Raster), CC0
+- [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html) ffmpeg decoder/demuxer list
+- [dexvert: `src/format/image/sunRaster.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/sunRaster.js)
+- `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 432
+- [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 742

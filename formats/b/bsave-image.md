@@ -1,0 +1,119 @@
+---
+id: bsave-image
+name: "BSAVE Image"
+also_known_as: []
+kinds: ["raster"]
+extensions: ["pic", "scn", "bsv", "cgx"]
+mime_types: []
+platforms: []
+developers: []
+first_released: "~1981"
+date_basis: "unsourced estimate"
+registry_ids:
+  just_solve: "BSAVE Image"
+  pronom: []
+  wikidata: []
+  loc: []
+  dexvert: ["bsave"]
+opened_by: "open tool"
+status: draft
+needs: ["date", "versions", "specification"]
+---
+
+# BSAVE Image
+
+BSAVE Image (or BSAVED Image, BSAVE graphics, BSV, BLOAD format, etc.) is a loosely-defined family of raster and character-based graphics file formats, based on the behavior of the `BSAVE` and `BLOAD` commands in QuickBASIC and certain other implementations of the [BASIC](https://fileformats.archiveteam.org/wiki/BASIC) programming language. This article is mainly about the formats used by DOS/PC software.
+
+The file consists of a header, followed by a raw dump of video memory (or something approximating that). The Wikipedia article seems to be the best source of information about it.
+
+BSAVE Image files are not very portable. There are many varieties of them, and no reliable way to distinguish all of them.
+
+## How to recognise it
+
+A BSAVE file starts with the byte `0xfd`.
+
+One issue to be aware of is that both BSAVE and compressed [MegaPaint BLD](../m/megapaint-bld.md) can start with `0xfd`, and can use the .bld extension.
+
+(TODO: Discuss heuristics that can help to identify BSAVE files.)
+
+Names other tools give it: `QuickBasic BSAVE binary data`.
+
+## Versions and variants
+
+None recorded yet.
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| deark | decodes the picture: the kind of picture often has to be named by the user, since the file does not say |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+### Software listed by the ArchiveTeam wiki
+
+Not all of these have been checked against the table above.
+
+- [deark](https://entropymine.com/deark/)
+(This section needs expansion. There are many DOS programs that support BSAVE in some way.)
+
+## Documentation
+
+### More links
+
+- [BSAVE (bitmap format)](https://en.wikipedia.org/wiki/BSAVE_%28bitmap_format%29)
+- [Micosoft Support: BSAVE/BLOAD File Format Explained for Basic](http://support.microsoft.com/kb/34407)
+- [QuickBasic BSAVE Format](http://ffenc.blogspot.com/2008/04/quickbasic-bsave-format.html)
+- [Pictor PC Paint File Format Summary](https://www.fileformat.info/format/pictor/egff.htm) from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats) - Has information about the [BSAVE format](../p/pcpaint-bsave.md) used by PC Paint
+
+## Samples
+
+- [Between Heaven and Hell Version II CD](http://cd.textfiles.com/bthevhell/) → [100/](http://cd.textfiles.com/bthevhell/100/){8, 21, 22, 92}, [200/](http://cd.textfiles.com/bthevhell/200/){109, 111, 112}, [300/](http://cd.textfiles.com/bthevhell/300/){218, 230, 265}, [400/](http://cd.textfiles.com/bthevhell/400/){349, 393}, [500/](http://cd.textfiles.com/bthevhell/500/){419, 431, 432} (some images are adult-oriented)
+- <http://cd.textfiles.com/advheaven2/PUZZLES/DRCODE12/>
+- <http://cd.textfiles.com/advheaven2/SOLITAIR/SP107/>
+- <http://cd.textfiles.com/vgaspectrum/games/unzip/hurkle/>
+- <http://cd.textfiles.com/advswgames/LASTHALF/> → *.PIX
+- <http://cd.textfiles.com/hamradio/misc/mapr86/>
+- <http://cd.textfiles.com/hamradio/misc/monalith/>
+- [kd_lib1.zip](http://cd.textfiles.com/internetconnection/graphics/kd_lib1.zip)
+- → *.ART
+- [dexvert samples: bsave](https://sembiance.com/fileFormatSamples/image/bsave/)
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+- [PCPaint BSAVE](../p/pcpaint-bsave.md)
+
+## Technical specification
+
+Not written yet.
+
+What the ArchiveTeam wiki says:
+
+### Format details
+
+BSAVE Image files (of the PC variety) begin with the byte `0xFD`. They may have a 7-byte header, or an 11-byte header that includes the width (measured in bits, not pixels) and height.
+
+After the image data, there might or might not be a `0x1A` (Ctrl+Z) byte, and/or extra data or padding.
+
+### Platform-specific images
+
+Since BSAVE images are raw dumps of graphic data in memory, they are platform-specific and depend in format on how the graphics are stored (and on what header bytes are attached to binary files) on the particular platform on which they were created. Some of the platform-specific graphics are documented here:
+
+- [Apple II graphics formats](https://fileformats.archiveteam.org/wiki/Apple_II_graphics_formats)
+- [Atari graphics formats](https://fileformats.archiveteam.org/wiki/Atari_graphics_formats)
+- [Commodore graphics formats](https://fileformats.archiveteam.org/wiki/Commodore_graphics_formats)
+- [MSX BASIC graphics](../m/msx-basic-graphics.md) and [Graph Saurus](../g/graph-saurus.md)
+
+## Open questions and notes
+
+None recorded yet.
+
+## Sources
+
+- Date: no source
+- Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/BSAVE_Image), CC0
+- [deark: `modules/bsave.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/bsave.c)

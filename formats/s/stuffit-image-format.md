@@ -1,0 +1,75 @@
+---
+id: stuffit-image-format
+name: "StuffIt Image Format"
+also_known_as: []
+kinds: ["document, catalogue or container"]
+extensions: []
+mime_types: []
+platforms: []
+developers: []
+first_released: "2005"
+date_basis: "sourced"
+registry_ids:
+  just_solve: "StuffIt Image Format"
+  pronom: []
+  wikidata: []
+  loc: []
+  dexvert: []
+opened_by: "nothing found"
+status: draft
+needs: ["versions", "specification", "samples", "reverse engineering"]
+---
+
+# StuffIt Image Format
+
+StuffIt Image Format (SIF) is a special-purpose compression scheme that adds additional lossless compression to [JPEG](../j/jpeg.md) files. It can reportedly be used in [StuffIt X](https://fileformats.archiveteam.org/wiki/StuffIt_X) format.
+
+There was a plan to make a standalone file format based on it, but that doesn't seem to have happened.
+
+## How to recognise it
+
+Not recorded yet.
+
+## Versions and variants
+
+None recorded yet.
+
+## What opens it
+
+No open reader for the full picture was found.
+
+## Documentation
+
+### More links
+
+- [StuffIt](https://en.wikipedia.org/wiki/StuffIt)
+- [Announcement](https://web.archive.org/web/20050326092402/<http://www.allume.com/company/pressroom/releases/allume/021605stuffit9.html)> (from archive.org)
+- [NewScientist article](https://web.archive.org/web/20050117081954/<http://www.newscientist.com/article.ns?id=dn6876)> (from archive.org)
+
+## Samples
+
+None recorded yet.
+
+## Original software
+
+- StuffIt Deluxe 9 (2004); macOS; full program
+- Where: StuffIt Deluxe 9, 11 and 2009 on archive.org
+- Best starting point available: a program that writes it
+
+## Related formats
+
+None recorded yet.
+
+## Technical specification
+
+Not written yet.
+
+## Open questions and notes
+
+None recorded yet.
+
+## Sources
+
+- Date: <http://fileformats.archiveteam.org/wiki/StuffIt_Image_Format>
+- Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/StuffIt_Image_Format), CC0
+- <https://archive.org/details/stuffit-deluxe-9>

@@ -1,0 +1,119 @@
+---
+id: graphic-workshop-self-displaying-picture
+name: "Graphic Workshop self-displaying picture"
+also_known_as: []
+kinds: ["raster"]
+extensions: ["exe"]
+mime_types: []
+platforms: []
+developers: []
+first_released: "1991"
+date_basis: "sourced"
+registry_ids:
+  just_solve: "Graphic Workshop self-displaying picture"
+  pronom: []
+  wikidata: []
+  loc: []
+  dexvert: ["graphicWorkshopSelfDisplayingImage"]
+opened_by: "open tool"
+status: draft
+needs: ["versions", "specification"]
+---
+
+# Graphic Workshop self-displaying picture
+
+Graphic Workshop self-displaying picture is a family of raster graphics formats associated with the Graphic Workshop lines of image processing software from Alchemy Mindworks. 
+
+It is in the form of a [DOS](https://fileformats.archiveteam.org/wiki/MS-DOS_EXE) or [Windows 3.x EXE](https://fileformats.archiveteam.org/wiki/New_Executable) file that displays the image when executed. Quite possibly there are newer formats as well, but more research is needed.
+
+The DOS format was introduced in Graphic Workshop 6.0.
+
+The Windows 3.x format was introduced in Graphic Workshop for Windows 1.1h. Note that Graphic Workshop for Windows also supports the DOS format.
+
+## How to recognise it
+
+Undetermined. For DOS EXE format, a software name like "`GraphicWorkshop 7.0`" or "`GWS/Windows 1.1u`" appears at offset 541.
+
+Names other tools give it: `Graphic Workshop self-displaying picture executable`.
+
+## Versions and variants
+
+None recorded yet.
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| deark | decodes the picture: DOS .exe kind only, plain or compressed |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+### Software listed by the ArchiveTeam wiki
+
+Not all of these have been checked against the table above.
+
+- [deark](https://entropymine.com/deark/)
+- Graphic Workshop (read/write)
+  - [Graphic Workshop 6.0](http://cd.textfiles.com/wildcatgold/graphics/grafwk60.zip)
+  - [Graphic Workshop 7.0f](http://cd.textfiles.com/pdos9606/GRAPHICS/VIEWER/GRFWK70F.ZIP)
+  - [Graphic Workshop for Windows 1.1u](http://cd.textfiles.com/simtel/simtel9606/WIN3/GRAPHICS/GWSWN11U.ZIP)
+  - [Graphic Workshop Professional](https://www.mindworkshop.com/gwspro.html)
+
+In Windows versions of the format, the image may be stored as a standard BITMAP [resource](https://fileformats.archiveteam.org/wiki/Windows_resource), so it can be read by any suitable resource viewer software.
+
+## Documentation
+
+None found yet.
+
+## Samples
+
+Various:
+DOS EXE:
+- [BGI20.ZIP](http://cd.textfiles.com/simtel/stmsdos9709/disk1/DISC1/INFO/BGI20.ZIP) → most EXE files
+- [INFODSK3.ZIP](http://cd.textfiles.com/simtel/stmsdos9709/disk1/DISC1/FINANCE/INFODSK3.ZIP) → most EXE files
+- [HERBAGE.ZIP](http://cd.textfiles.com/simtel/stmsdos9709/disk1/DISC1/HEALTH/HERBAGE.ZIP) → *.EXE
+- [dmenu2.zip](http://cd.textfiles.com/cream05/utility/dmenu2.zip) → DALOGO.EXE
+- [MTRCYCLE.ZIP](http://cd.textfiles.com/sv/svplatinum/CDR06/MTRCYCLE.ZIP) → README.EXE
+- [Fantazia Fonts 4 U](https://archive.org/details/cdrom-fantaziafonts4u1994) → */PICTURES/*.EXE (files compressed with [PKLITE](https://fileformats.archiveteam.org/wiki/PKLITE))
+Windows 3.x EXE:
+- [GWSWN11U.ZIP](http://cd.textfiles.com/simtel/simtel9606/WIN3/GRAPHICS/GWSWN11U.ZIP) → gwswn11u.exe → CLICKME*.EXE
+- [dexvert samples: graphicWorkshopSelfDisplayingImage](https://sembiance.com/fileFormatSamples/image/graphicWorkshopSelfDisplayingImage/)
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+None recorded yet.
+
+## Technical specification
+
+Not written yet.
+
+What the ArchiveTeam wiki says:
+
+### Format details
+
+#### Compression scheme
+
+In DOS EXE format, the image data is compressed by default. It uses what appears to be a simple byte-oriented [RLE](https://fileformats.archiveteam.org/wiki/Run-length_encoding) scheme.
+
+To decompress: Read a byte (N), follow the instructions for the corresponding table row, repeat.
+
+| Code byte (N) | Instructions |
+|---|---|
+| N < 0xc0 | Emit byte N literally. |
+| N ≥ 0xc0 | Emit the next byte N−0xc0 times. |
+
+The compression scheme is probably given by the 2-byte integer at offset 531: 1=uncompressed, 2=RLE.
+
+## Open questions and notes
+
+None recorded yet.
+
+## Sources
+
+- Date: <http://fileformats.archiveteam.org/wiki/Graphic_Workshop_self-displaying_picture>
+- Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Graphic_Workshop_self-displaying_picture), CC0
+- [deark: `modules/gws.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/gws.c)

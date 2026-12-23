@@ -1,0 +1,99 @@
+---
+id: paperport
+name: "PaperPort (MAX)"
+also_known_as: []
+kinds: ["document, catalogue or container"]
+extensions: ["max"]
+mime_types: []
+platforms: []
+developers: []
+first_released: "1995"
+date_basis: "sourced"
+registry_ids:
+  just_solve: "PaperPort (MAX)"
+  pronom: ["fmt/1223", "fmt/1224", "fmt/1225", "fmt/1339"]
+  wikidata: ["Q29651047"]
+  loc: []
+  dexvert: ["paperPortMAX"]
+opened_by: "open tool"
+status: draft
+needs: ["versions", "specification"]
+---
+
+# PaperPort (MAX)
+
+PaperPort (MAX) is a proprietary image format used in early versions of the PaperPort document scanning and management software originally from Visioneer, then ScanSoft then Nuance Communications. In version 14 they switched to MAX files being read-only and to using the [PDF](https://fileformats.archiveteam.org/wiki/PDF) format instead (source: <http://supportcontent.nuance.com/paperport/14/doc/Getting_Started_Guide.pdf#page=16)>, making it possible to use standard tools with the files instead of being locked into proprietary tools from the original vendor.
+
+## How to recognise it
+
+Paperport MAX files begin with three bytes in ascii "`ViG`"
+
+- PaperPort 2 files begin with  `ViGAe` or `ViGBe`
+- PaperPort 3-4 files begin with  `ViGCj`
+- PaperPort 5-7 files begin with  `ViGEm`
+- PaperPort 8-12 files begin with  `ViGFk`
+
+In order to migrate from version 2 to 5-7 you need to first convert to version 3-4 using the utility included with the install. (source: <http://nuance.custhelp.com/app/answers/detail/a_id/1473/kw/MAX)>
+
+Names other tools give it: `PaperPort scanned document/image`, `Visioneer PaperPort`, `Archive: PaperPort`.
+
+## Versions and variants
+
+As PRONOM lists them:
+
+| Name | Version | PRONOM |
+|---|---|---|
+| PaperPort MAX | 2 | [fmt/1223](https://pronom.nationalarchives.gov.uk/fmt/1223) |
+| PaperPort MAX | 3-4 | [fmt/1224](https://pronom.nationalarchives.gov.uk/fmt/1224) |
+| PaperPort MAX | 5-7 | [fmt/1225](https://pronom.nationalarchives.gov.uk/fmt/1225) |
+| PaperPort MAX | 8-12 | [fmt/1339](https://pronom.nationalarchives.gov.uk/fmt/1339) |
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| Paperman | decodes the picture |
+| Maxview | decodes the picture |
+| Paperman, Maxview and vigb-decoder (open source) | decodes the picture: vigb-decoder covers the ViGBe variant |
+| paperPort (run by dexvert, win7) | original program |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+## Documentation
+
+### More links
+
+- [Official site](http://www.nuance.com/for-business/by-product/paperport/index.htm)
+- [Wikipedia article](https://en.wikipedia.org/wiki/PaperPort)
+- [Visioneer Wikipedia article](https://en.wikipedia.org/wiki/Visioneer)
+- [General information on MAX files and the MAX to PDF Converter utility](http://nuance.custhelp.com/app/answers/detail/a_id/6327/~/general-information-on-max-files-and-the-max-to-pdf-converter-utility)
+- [Converting MAX to PDF (instructional video)](https://www.youtube.com/watch?v=e9Q05nxV_8Y)
+- [PaperPort User Guides](http://support.nuance.com/usersguides/default.asp?UsersGuidesProduct=paperport)
+
+## Samples
+
+- [dexvert samples: paperPortMAX](https://sembiance.com/fileFormatSamples/image/paperPortMAX/)
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+None recorded yet.
+
+## Technical specification
+
+Not written yet.
+
+## Open questions and notes
+
+None recorded yet.
+
+## Sources
+
+- Date: <http://fileformats.archiveteam.org/wiki/PaperPort_(MAX)>
+- Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PaperPort_(MAX)), CC0
+- <https://raw.githubusercontent.com/sjg20/paperman/master/README.md>
+- <https://sourceforge.net/projects/maxview/>
+- [dexvert: `src/format/image/paperPortMAX.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/paperPortMAX.js)

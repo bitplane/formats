@@ -1,0 +1,89 @@
+---
+id: secret-photos-puzzle
+name: "Secret Photos puzzle"
+also_known_as: []
+kinds: ["game graphics, sprite or bitmap font"]
+extensions: ["xp0"]
+mime_types: []
+platforms: []
+developers: []
+first_released: "~2000"
+date_basis: "unsourced estimate"
+registry_ids:
+  just_solve: "Secret Photos puzzle"
+  pronom: []
+  wikidata: []
+  loc: []
+  dexvert: []
+opened_by: "PNGCrushCS only"
+status: draft
+needs: ["date", "versions", "specification"]
+---
+
+# Secret Photos puzzle
+
+Secret Photos puzzle (XP0) is a file format associated with Secret Photos, an application that creates and plays scrambled-tile puzzles. It contains images and other data.
+
+## How to recognise it
+
+Not recorded yet.
+
+## Versions and variants
+
+None recorded yet.
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| PNGCrushCS (C#, LGPL-3.0, 2025-26) | unpacks the pictures inside: layout from: XnView's converter; also samples; a JPEG at byte 1779; own claims: written files checked with ffmpeg |
+| XnView | named in its format list, depth unknown |
+
+PNGCrushCS says its layout came from: XnView's converter.
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+### Software listed by the ArchiveTeam wiki
+
+Not all of these have been checked against the table above.
+
+- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
+- [Secret Photos](http://www.colorpilot.com/secretphotos.html)
+- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
+
+## Documentation
+
+None found yet.
+
+## Samples
+
+- [secret.exe](http://www.colorpilot.com/load/secret.exe) ([Inno Setup self-extracting archive](https://fileformats.archiveteam.org/wiki/Inno_Setup_self-extracting_archive) format) → *.xp0
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+None recorded yet.
+
+## Technical specification
+
+Not written yet.
+
+What the ArchiveTeam wiki says:
+
+### Format
+
+An XP0 file apparently has two embedded [JPEG](../j/jpeg.md) files: one for the "secret" image, and one for other graphics used by the puzzle.
+
+## Open questions and notes
+
+None recorded yet.
+
+## Sources
+
+- Date: no source
+- Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Secret_Photos_puzzle), CC0
+- [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/SecretPhotos`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/SecretPhotos)
+- `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 403

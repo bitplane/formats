@@ -71,7 +71,7 @@ What the ArchiveTeam wiki says:
 
 ### Format
 
-WSQ is similar to [JPEG](https://fileformats.archiveteam.org/wiki/JPEG) format, though it is not compatible with it.
+WSQ is similar to [JPEG](../j/jpeg.md) format, though it is not compatible with it.
 
 ## Open questions and notes
 

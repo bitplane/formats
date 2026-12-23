@@ -1,0 +1,118 @@
+---
+id: storyboard-pic-cap
+name: "Storyboard PIC/CAP"
+also_known_as: []
+kinds: ["document, catalogue or container"]
+extensions: ["pic", "cap"]
+mime_types: []
+platforms: []
+developers: []
+first_released: "1985"
+date_basis: "sourced"
+registry_ids:
+  just_solve: "Storyboard PIC/CAP"
+  pronom: []
+  wikidata: ["Q105850199"]
+  loc: []
+  dexvert: ["ibmStoryboardPic"]
+opened_by: "open tool"
+status: draft
+needs: ["versions", "specification"]
+---
+
+# Storyboard PIC/CAP
+
+Storyboard .PIC and .CAP are full-screen graphics formats associated with Storyboard, a line of presentation software by IBM.
+
+There are at least three editions of Storyboard: PC Storyboard, Storyboard Plus, and Storyboard Live!.
+
+PIC format is primarily associated with the Picture Maker component of Storyboard. PIC format can also be called Picture Maker PIC, or something like that.
+
+A CAP file is created by the Picture Taker component of Storyboard.
+
+Picture Maker can read PIC and CAP files. Some versions of Storyboard also include a SHOWPIC.EXE utility that can display them, and a PICTYPE.EXE utility that prints information about them.
+
+## How to recognise it
+
+Old format files start with ASCII "`EP_CAP`".
+
+For new format, the following byte patterns may appear at the start of the file:
+
+ ?? 84 c1 01 00 = 640x200 16-color mode
+ ?? 84 c1 03 00 = 640x350 16-color mode
+ ?? 84 c1 07 00 = 640x480 16-color mode
+ ?? 84 c1 08 00 = 320x200 4-color mode
+ ?? 85 c1 0a 00 = 320x200 256-color mode
+ ?? 86 c1 0b 00 = 640x480 256-color mode
+
+The first byte is observed to be either 0x00 or 0x54. Stricter identification, using the bytes at offsets 5 through 12, may be possible. It's not clear how flexible the format is.
+
+Names other tools give it: `IBM Storyboard bitmap`, `IBM Storyboard screen Capture`, `deark: storyboard (Storyboard picture (new))`.
+
+## Versions and variants
+
+None recorded yet.
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| deark | decodes the picture: marked experimental; old and new kinds "mostly supported" |
+| storyboardLiveShowPic (run by dexvert, dos) | original program |
+| imageAlchemy (run by dexvert, dos) | another old program |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+### Software listed by the ArchiveTeam wiki
+
+Not all of these have been checked against the table above.
+
+- [IBM Storyboard 1.x at WinWorld](https://winworldpc.com/product/ibm-storyboard/1x)
+- [IBM Storyboard Plus 1.x, at WinWorld](https://winworldpc.com/product/ibm-storyboard/plus-1x)
+- [IBM Storyboard Live! 1.0, at Internet Archive](https://archive.org/details/ibm-storyboard-live-1.0-3.5)
+- [IBM Storyboard Live 1.0, at WinWorld](https://winworldpc.com/product/ibm-storyboard/live-10)
+- [IBM Storyboard Live 2.0, at WinWorld](https://winworldpc.com/product/ibm-storyboard/live-20)
+- [Image Alchemy](https://fileformats.archiveteam.org/wiki/Image_Alchemy)
+- [deark](https://entropymine.com/deark/)
+
+## Documentation
+
+None found yet.
+
+## Samples
+
+- [The World Of Computer Software](https://archive.org/details/the-world-of-computer-software) → SBL5.ZIP → DEMO*.TEM - New-format files for various screen modes
+- [dexvert samples: ibmStoryboardPic](https://sembiance.com/fileFormatSamples/image/ibmStoryboardPic/)
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+None recorded yet.
+
+## Technical specification
+
+Not written yet.
+
+What the ArchiveTeam wiki says:
+
+### Format details
+
+Whether there's any important distinction between PIC and CAP isn't clear, but there are definitely two distinct PIC/CAP file formats: An "old" format that starts with "`EP_CAP`", and a "new" format that has byte `0xc1` at offset 2.
+
+An old format file contains either raster or character graphics. New format is apparently only for raster graphics.
+
+Storyboard PC uses only old format. Storyboard Plus seems to use old format for text mode CAP files, and new format otherwise. Storyboard Live seems to use only new format.
+
+## Open questions and notes
+
+None recorded yet.
+
+## Sources
+
+- Date: <http://fileformats.archiveteam.org/wiki/Storyboard_PIC/CAP>
+- Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Storyboard_PIC/CAP), CC0
+- [deark: `modules/storyboard.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/storyboard.c)
+- [dexvert: `src/format/image/ibmStoryboardPic.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/ibmStoryboardPic.js)

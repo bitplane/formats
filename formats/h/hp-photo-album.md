@@ -1,0 +1,92 @@
+---
+id: hp-photo-album
+name: "HP Photo Album"
+also_known_as: []
+kinds: ["document, catalogue or container"]
+extensions: ["albm"]
+mime_types: []
+platforms: []
+developers: []
+first_released: "~2002"
+date_basis: "unsourced estimate"
+registry_ids:
+  just_solve: "HP Photo Album"
+  pronom: ["fmt/1332"]
+  wikidata: []
+  loc: []
+  dexvert: []
+opened_by: "closed program only"
+status: draft
+needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+---
+
+# HP Photo Album
+
+HP PhotoSmart Photo Printing Software creates a file with the extension .ALBM which contains the images for a printing project.
+
+## How to recognise it
+
+Not recorded yet.
+
+## Versions and variants
+
+As PRONOM lists them:
+
+| Name | Version | PRONOM |
+|---|---|---|
+| HP Photo Album | not given | [fmt/1332](https://pronom.nationalarchives.gov.uk/fmt/1332) |
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| Albm++ (free, Windows) | unpacks the pictures inside: unpacks the stored photos |
+
+This comes from an independent secondary source. No files have been opened to test it.
+
+### Software listed by the ArchiveTeam wiki
+
+Not all of these have been checked against the table above.
+
+- [HP Photo Printing Software](https://archive.org/details/HP_Photosmart_1315-1218-1215-1115-1100-1000-100_Printers_C8441-10005_HP_2001)
+- [Albm++](https://www.logipole.com/download-en.htm)
+
+## Documentation
+
+### More links
+
+- [HP Photo and Imaging Software Versions 1.1 and 2.0 Versions](https://support.hp.com/sg-en/product/hp-photosmart-1200-photo-scanner/215156/document/c01285033/)
+- [Open .albm files from Photosmart](https://h30434.www3.hp.com/t5/Printers-Archive-Read-Only/Open-albm-files-from-Photosmart/td-p/3530205)
+- [HP Photo and Imaging Softwares](http://hpanswers.blogspot.com/2008/05/hp-photo-and-imaging-softwaresold.html)
+
+## Samples
+
+None recorded yet.
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+None recorded yet.
+
+## Technical specification
+
+Not written yet.
+
+What the ArchiveTeam wiki says:
+
+### File Format
+
+.ALBM files are are based on [Microsoft Compound File](https://fileformats.archiveteam.org/wiki/Microsoft_Compound_File) format. OLE container contains two folders "ImagesStore" and "PagesStore" as well as a file "AlbumAttributesStream".
+
+## Open questions and notes
+
+None recorded yet.
+
+## Sources
+
+- Date: no source
+- Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/HP_Photo_Album), CC0
+- <https://www.softpedia.com/get/Multimedia/Graphic/Graphic-Viewers/Albm.shtml>

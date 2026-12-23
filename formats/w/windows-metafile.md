@@ -24,7 +24,7 @@ needs: ["versions"]
 
 Windows Metafile (WMF) is a vector graphics format native to Microsoft Windows 3.x. It stores a list of commands which, when executed, generate an image.
 
-The term Windows Metafile usually refers specifically to WMF format, though it can also be an umbrella term that includes the successor format, [Enhanced Metafile](https://fileformats.archiveteam.org/wiki/Enhanced_Metafile) (EMF).
+The term Windows Metafile usually refers specifically to WMF format, though it can also be an umbrella term that includes the successor format, [Enhanced Metafile](../e/enhanced-metafile.md) (EMF).
 
 The .wmz extension reportedly indicates a [ZIP](https://fileformats.archiveteam.org/wiki/ZIP)-compressed WMF file, but the only .wmz files we've seen are actually [gzip](https://fileformats.archiveteam.org/wiki/gzip)-compressed.
 
@@ -34,7 +34,7 @@ Most WMF files begin with a 22-byte "Aldus Placeable Metafile" header, which sup
 
 WMF data (usually?) begins with the byte sequence `01 00 09 00` or `02 00 09 00`. This sequence may appear at the beginning of a WMF file, but it is usually at offset 22, and the file begins with the Aldus Placeable Metafile signature of `D7 CD C6 9A`.
 
-Names other tools give it: `Aldus Placeable Metafile`, `image/wmf`, `deark: wmf (WMF`.
+Names other tools give it: `Aldus Placeable Metafile`, `image/wmf`.
 
 ## Versions and variants
 
@@ -71,7 +71,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Inkscape](http://inkscape.org/)
-- [Scribus](https://fileformats.archiveteam.org/wiki/Scribus)
+- [Scribus](../s/scribus.md)
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
 - [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 - [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick)
@@ -106,8 +106,8 @@ None recorded yet.
 
 ## Related formats
 
-- [Enhanced Metafile](https://fileformats.archiveteam.org/wiki/Enhanced_Metafile)
-- [Segmented Hypergraphics](https://fileformats.archiveteam.org/wiki/Segmented_Hypergraphics)
+- [Enhanced Metafile](../e/enhanced-metafile.md)
+- [Segmented Hypergraphics](../s/segmented-hypergraphics.md)
 
 ## Technical specification
 

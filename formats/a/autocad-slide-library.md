@@ -1,0 +1,93 @@
+---
+id: autocad-slide-library
+name: "AutoCAD Slide Library"
+also_known_as: []
+kinds: ["vector"]
+extensions: ["slb"]
+mime_types: []
+platforms: []
+developers: ["Autodesk"]
+first_released: "~1985"
+date_basis: "estimate, with a sourced limit of >=1982"
+registry_ids:
+  just_solve: "AutoCAD Slide Library"
+  pronom: ["x-fmt/104"]
+  wikidata: []
+  loc: []
+  dexvert: []
+opened_by: "open tool"
+status: draft
+needs: ["date", "versions", "specification", "samples"]
+---
+
+# AutoCAD Slide Library
+
+AutoCAD Slide Library is a simple container format for multiple [AutoCAD Slide](../a/autocad-slide.md) images.
+
+## How to recognise it
+
+A file begins with ASCII "`AutoCAD Slide Library 1.0`", followed by `0x0d 0x0a 0x1a 0x00`.
+
+## Versions and variants
+
+As PRONOM lists them:
+
+| Name | Version | PRONOM |
+|---|---|---|
+| AutoCAD Slide Library | not given | [x-fmt/104](https://pronom.nationalarchives.gov.uk/x-fmt/104) |
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| netpbm sldtoppm -lib | decodes the picture |
+| deark | decodes the picture |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+### Software listed by the ArchiveTeam wiki
+
+Not all of these have been checked against the table above.
+
+- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): sldtoppm, with `-lib` or `-dir` option
+- [deark](https://entropymine.com/deark/) - Can extract the individual slides
+
+## Documentation
+
+### More links
+
+- [Slide Library File Format](https://www.autodesk.com/techpubs/autocad/acadr14/dxf/slide_library_file_format_al_u05_b.htm)
+
+## Samples
+
+None recorded yet.
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+None recorded yet.
+
+## Technical specification
+
+Not written yet.
+
+What the ArchiveTeam wiki says:
+
+### Samples files
+
+- [CIVILCD4.ZIP](http://cd.textfiles.com/640swstudio/CAD/CIVILCD4.ZIP) → PROGSLB.ZIP → *.SLB
+- * [dexvert samples](https://sembiance.com/fileFormatSamples/archive/autoCADSlideLibrary)
+
+## Open questions and notes
+
+None recorded yet.
+
+## Sources
+
+- Date: <https://en.wikipedia.org/wiki/AutoCAD>
+- Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/AutoCAD_Slide_Library), CC0
+- <https://netpbm.sourceforge.net/doc/sldtoppm.html>
+- [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt)
