@@ -1312,6 +1312,7 @@
 | 1999 | [Serif PhotoPlus](formats/s/serif-photoplus.md) | spp | raster | nothing found |
 | ~1999 | [SNG (Scriptable Network Graphics)](formats/s/sng-scriptable-network-graphics.md) | sng | text or character art | open tool |
 | ~1999 | [TilePic](formats/t/tilepic.md) | tjp | raster | PNGCrushCS only |
+| <=1999 | [TIM2](formats/t/tim2.md) | tm2 tim2 cl2 | texture | library |
 | 1999 | [True Paint I](formats/t/true-paint-i.md) | mci mcp | raster | open tool |
 | ~2000 | [3D Browser Pro catalogue](formats/0-9/3d-browser-pro-catalogue.md) | obv | document, catalogue or container | closed program only |
 | 2000 | [Ability Office PhotoPaint](formats/a/ability-office-photopaint.md) | apx | raster | closed program only |
@@ -1366,7 +1367,6 @@
 | 2000 | [SketchUp model (SKP)](formats/s/sketchup.md) | skp | 3D model or scene | open tool |
 | <=2000 | [Somera Graphic Format](formats/s/somera-graphic-format.md) | sgf | raster | open tool |
 | ~2000 | [Sony PictureGear Studio](formats/s/sony-picturegear-studio.md) | amu lmu bxu | document, catalogue or container | nothing found |
-| 2000 | [TIM2](formats/t/tim2.md) | tm2 tim2 | texture | library |
 | ?2000 | [TXS](formats/t/txs.md) | txs | raster | open tool |
 | ~2000 | [VertiZontal Interlacing](formats/v/vertizontal-interlacing.md) | vzi | raster | open tool |
 | ~2000 | [Windows thumbnail cache](formats/w/windows-thumbnail-cache.md) | db | raster | open tool |
@@ -2005,6 +2005,7 @@
 - CLH: see [CorelMOSAIC library](formats/c/corelmosaic-library.md)
 - CLIM: see [Nintendo BCLIM / BFLIM](formats/n/nintendo-bclim-bflim.md)
 - CLP: see [Windows clipboard](formats/w/windows-clipboard.md)
+- CLUT2: see [TIM2](formats/t/tim2.md)
 - COG: see [Cloud Optimized GeoTIFF](formats/c/cloud-optimized-geotiff.md)
 - COKE: see [COKE (Atari Falcon)](formats/c/coke-atari-falcon.md)
 - COLR Object Editor: see [C.O.L.R. Object Editor](formats/c/c-o-l-r-object-editor.md)

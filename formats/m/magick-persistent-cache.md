@@ -26,7 +26,7 @@ A way for ImageMagick to keep a picture on disk so that its next command can use
 
 ## How to recognise it
 
-In ImageMagick 7, the `.mpc` file begins with `id=MagickPixelCache`. The ArchiveTeam wiki gives `id=MagickCache`, which is probably from older versions.
+In ImageMagick 6 and 7, the `.mpc` file begins with `id=MagickPixelCache`. The ArchiveTeam wiki gives `id=MagickCache`, which may be from older versions.
 
 ## Versions and variants
 
@@ -72,3 +72,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Magick_Persistent_Cache), CC0
 - [ImageMagick: `coders/mpc.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/mpc.c)
 - <https://usage.imagemagick.org/files/>
+- [ImageMagick 6: `coders/mpc.c`](https://github.com/ImageMagick/ImageMagick6/blob/main/coders/mpc.c)

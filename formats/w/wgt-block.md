@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "versions", "samples"]
+needs: ["date"]
 ---
 
 # WGT Block
@@ -30,7 +30,7 @@ There is no signature. The file starts with the width and height, so it can be c
 
 ## Versions and variants
 
-None recorded yet.
+None. The description is the same in 1994 and 1995.
 
 ## What opens it
 
@@ -42,17 +42,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- WGTFILES.TXT (refer to [WGT Sprite](../w/wgt-sprite.md)), section named "Block Files"
+- `WGTFILES.TXT`, the maker's description of the formats: revision of 27 March 1994 in [WGT 4.0](http://cd.textfiles.com/freedom/CODE/GRAPH/LIBRARY/WGT4.ZIP) (inside `DOCS.ZIP`), and of 2 June 1995 in [WGT 5.1](https://archive.org/download/programmers-heaven-2/Programmers%20Heaven%202.iso/FILES%2FGRAPHICS%2FLIBRARY%2FWGT51_R2.ZIP) (`WGT5/DOC`). The section is "Block Files"
 
 ## Samples
 
-None recorded yet.
+- `SAMPLE.BLK` in [WGT 5.1](https://archive.org/download/programmers-heaven-2/Programmers%20Heaven%202.iso/FILES%2FGRAPHICS%2FLIBRARY%2FWGT51_R2.ZIP), in `WGT5/EXAMPLES`
 
 ## Original software
 
 - [PCX2BLK](http://cd.textfiles.com/nopv09/027A/PCX2BLK.ZIP) (DOS), which makes these files from [PCX](../p/pcx.md) pictures
 - [WGT 4.0](http://cd.textfiles.com/freedom/CODE/GRAPH/LIBRARY/WGT4.ZIP), the library itself
-- [WGT source code](https://github.com/Fissuras/WGT)
+- [WGT source code](https://github.com/Fissuras/WGT/releases/tag/opensource): WGT 4.5, 5.1 and 95 as released by the maker in September 1999, under the GNU Library General Public License. They had been lost until the owner of that repository found them on an old hard drive
 
 ## Related formats
 
@@ -61,7 +61,15 @@ None recorded yet.
 
 ## Technical specification
 
-The width, the height and then the pixels, by the wiki's account. The full description is in the file WGTFILES.TXT that comes with the library; it was not opened for this page.
+From the maker's description, and checked against `SAMPLE.BLK` (16 × 27 pixels, 436 bytes). Low byte first.
+
+| Offset | Size | What it is |
+|---|---|---|
+| 0 | 2 | width |
+| 2 | 2 | height |
+| 4 | width × height | the pixels, one byte each, not packed |
+
+There is no palette. Programs load one from a separate `.PAL` file: 256 colours, 3 bytes each for red, green and blue, from 0 to 63.
 
 ## Open questions and notes
 
@@ -73,3 +81,4 @@ The width, the height and then the pixels, by the wiki's account. The full descr
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/WGT_Block), CC0
 - <http://fileformats.archiveteam.org/wiki/WGT_Block>
 - <https://github.com/Fissuras/WGT>
+- `WGTFILES.TXT` in WGT 4.0 and 5.1, read 2026-12-23
