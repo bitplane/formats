@@ -1,0 +1,86 @@
+---
+id: scitex-lw
+name: "Scitex LW (Linework)"
+also_known_as: ["Scitex HandShake LW"]
+kinds: ["raster"]
+extensions: []
+mime_types: []
+platforms: ["Scitex workstations"]
+developers: ["Scitex"]
+first_released: "1986"
+date_basis: "sourced"
+registry_ids:
+  just_solve: ""
+  pronom: []
+  wikidata: []
+  loc: []
+  dexvert: []
+opened_by: "nothing found"
+status: researched
+needs: ["samples", "original software"]
+---
+
+# Scitex LW (Linework)
+
+Pictures with up to 255 colours from Scitex systems for preparing pages for print. LW means linework: flat areas of colour, such as text and logos. It is one of the five Scitex HandShake formats.
+
+## How to recognise it
+
+The letters `LW` at offset 80.
+
+## Versions and variants
+
+No versions were found.
+
+## What opens it
+
+No open reader was found.
+
+## Documentation
+
+- [Graphics File Formats: Scitex HandShake](https://web.archive.org/web/20140711150035/http://oreilly.com/www/centers/gff/formats/scitex/) (archived copy)
+
+## Samples
+
+None found yet.
+
+## Original software
+
+None found yet.
+
+## Related formats
+
+- [Scitex CT](../s/scitex-ct.md): full-colour pictures
+- [Scitex BM](../s/scitex-bm.md): two colours
+- [Scitex PG](../s/scitex-pg.md): pages
+
+## Technical specification
+
+From "Graphics File Formats", in an archived copy on O'Reilly's site. Numbers are written as text: a sign and digits.
+
+Two headers, each filling 1024 bytes, come first. The first has the file name (80 bytes) and the two-letter kind at offset 80. The second has:
+
+| Offset | Size | What it is |
+|---|---|---|
+| 0 | 1 | 0 = millimetres, 1 = inches |
+| 1 | 1 | number of inks |
+| 2 | 2 | which inks: bit 0 cyan, 1 magenta, 2 yellow, 3 black |
+| 4 | 14 | height in those units |
+| 18 | 14 | width |
+| 32 | 12 | height in pixels |
+| 44 | 12 | width in pixels |
+| 56 | 1 | number of colours, 1 to 255 |
+| 57 | 1 | direction of scanning, as in Scitex CT |
+
+Then comes a table with 18 bytes for each colour: its number, a zero, and the amounts of up to 16 inks.
+
+The pixels are always packed as pairs of bytes: a colour number, and how many pixels have it (1 to 255). Every row begins and ends with a pair of zeros.
+
+## Open questions and notes
+
+None recorded yet.
+
+## Sources
+
+- Date, the year HandShake came into use: <https://web.archive.org/web/20140711150035/http://oreilly.com/www/centers/gff/formats/scitex/>
+- <https://web.archive.org/web/20140711150035/http://oreilly.com/www/centers/gff/formats/scitex/>

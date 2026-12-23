@@ -66,6 +66,8 @@ None recorded yet.
 ## Related formats
 
 - [PrintPartner borders](../p/printpartner-borders.md)
+- [PrintPartner font](../p/printpartner-font.md): from the same program
+- [PrintPartner banner](../p/printpartner-banner.md): from the same program
 
 ## Technical specification
 

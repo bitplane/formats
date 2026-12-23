@@ -26,7 +26,7 @@ A record of a session with GKS, the Graphical Kernel System, which was the first
 
 ## How to recognise it
 
-Not known. Descriptions often call the format GKSM; no fixed beginning was found in a source that could be read.
+Begins with the letters `GKSM` in the layout of annex E. The name of the author or the installation follows and can fill 40 bytes; in files from Sun's GKS it contains `SunGKS` at offset 24 (libmagic).
 
 ## Versions and variants
 
@@ -42,9 +42,10 @@ No open reader was found.
 
 ## Documentation
 
-- [ISO 7942:1985, Amendment 1 (1991)](https://cdn.standards.iteh.ai/samples/14916/03ec1554545d4c3096e5b96becef9007/ISO-7942-1985-Amd-1-1991.pdf): the first pages, with the start of the session metafile
-- [Enderle, Kansy, Pfaff: "The GKS Metafile"](https://link.springer.com/chapter/10.1007/978-3-642-96707-8_12), a book chapter of 1984 (not read)
-- DEC GKS Reference Manual, volume I, April 1989: its chapter 10 is about writing and reading these files (not read; the scan is large)
+- [RFC 965](https://www.rfc-editor.org/rfc/rfc965.txt) (December 1985): its appendix A repeats most of annex E from the draft of the GKS standard, with all items
+- [DEC GKS Reference Manual, volume I](https://archive.decromancer.ca/vtda.org/docs/computing/DEC/VMS/AA-HW43C-TE_DEC_GKS_Reference_Manual_Volume_I_Apr1989.pdf) (April 1989, scan of 41 MB): chapter 10 tells how DEC's program writes and reads these files. The layout is in appendix E, which is not in this volume.
+- [ISO 7942:1985, Amendment 1 (1991)](https://cdn.standards.iteh.ai/samples/14916/03ec1554545d4c3096e5b96becef9007/ISO-7942-1985-Amd-1-1991.pdf): the first pages, with the start of the session metafile; the rest is sold
+- [Enderle, Kansy, Pfaff: "The GKS Metafile"](https://link.springer.com/chapter/10.1007/978-3-642-96707-8_12), a book chapter of 1984, sold (not read)
 
 ## Samples
 
@@ -61,7 +62,40 @@ None found yet.
 
 ## Technical specification
 
-Of the session metafile, the pages that could be read say this. A file is one session, not a row of pictures. It is put between the elements BEGIN GKS SESSION METAFILE and END GKS SESSION METAFILE, with a description, then the body of the session. Unlike in CGM, nothing has a default value, so the writer stores every setting when the session starts. The byte layout of the older GKSM was not found.
+**GKSM, annex E.** From RFC 965, which quotes the draft standard. The file is a record of the calls to GKS: a file header, then items, then an end item. The header has 90 bytes, all as text:
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 4 | `GKSM` |
+| 4 | 40 | name of the author or installation |
+| 44 | 8 | date, such as `79/12/31` |
+| 52 | 2 | version, 1 |
+| 54 | 2 | how many letters of `GKSM` begin each item, 0 to 4 |
+| 56 | 2 | length of the item number |
+| 58 | 2 | length of the field for the item's length |
+| 60 | 2 | length of a whole number |
+| 62 | 2 | length of a real number |
+| 64 | 2 | 1 if numbers are text, 2 if they are binary |
+| 66 | 2 | 1 if real numbers are stored as such, 2 if as whole numbers |
+| 68 | 11 | the whole number that stands for 0.0 |
+| 79 | 11 | the whole number that stands for 1.0 |
+
+(The offsets were added up from the sizes.) An item has the letters, its number, its length and its data:
+
+| Item | Meaning |
+|---|---|
+| 0 | end of the file |
+| 1 to 6 | clear, redraw, update, when to draw, message, escape |
+| 11 to 16 | line, markers, text, filled area, grid of colours, other shapes |
+| 21 to 44 | settings such as line type, text height and colour number |
+| 51 to 56 | tables of the device; 56 sets a colour |
+| 61, 71, 72 | clipping, window and viewport |
+| 81 to 84, 91 to 95 | segments, which are groups of drawing steps |
+| over 100 | defined by the user |
+
+A line, item 11, has the number of points and then the points, as fractions of the drawing area. The binary form of numbers isn't defined, so such files can only be moved between like machines. DEC's manual says that the contents of the items differ from one GKS program to another.
+
+**Session metafile, annex H.** From the pages that could be read: a file is one session. It stands between the elements BEGIN GKS SESSION METAFILE and END GKS SESSION METAFILE, with a description and then the body. Unlike in CGM, nothing has a default value, so the writer stores every setting at the start.
 
 ## Open questions and notes
 
@@ -72,3 +106,6 @@ None recorded yet.
 - Date: <https://en.wikipedia.org/wiki/Graphical_Kernel_System> (ISO 7942 was ratified in 1985)
 - <https://cdn.standards.iteh.ai/samples/14916/03ec1554545d4c3096e5b96becef9007/ISO-7942-1985-Amd-1-1991.pdf>
 - [PPPL: CGM supplement](https://w3.pppl.gov/ngdoc/ng/supplements/cgm_supp/cgm_supp.html), for annex E
+- <https://www.rfc-editor.org/rfc/rfc965.txt>
+- DEC GKS Reference Manual, volume I, chapter 10 (linked above)
+- `file`: [its magic file for images](https://github.com/file/file/blob/master/magic/Magdir/images), for `GKSM` and `SunGKS`

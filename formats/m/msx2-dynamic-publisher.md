@@ -69,7 +69,7 @@ RECOIL's source is the best description of the layout.
 
 ## Related formats
 
-None recorded yet.
+- [Dynamic Publisher document](../d/dynamic-publisher-document.md): the program's documents and texts
 
 ## Technical specification
 

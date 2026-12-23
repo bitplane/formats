@@ -63,6 +63,7 @@ None found.
 
 - [ZIP](https://fileformats.archiveteam.org/wiki/ZIP): the outer file
 - DXF: what the viewer exports
+- [KOMPAS-3D model](../k/kompas-3d-model.md): 3D parts and assemblies from the same program
 
 ## Technical specification
 

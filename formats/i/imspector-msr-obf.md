@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Imspector DBL](../i/imspector-dbl.md): the format before these
 
 ## Technical specification
 

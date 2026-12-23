@@ -68,7 +68,7 @@ This comes from the CIS/COD site and the ArchiveTeam wiki. No files have been op
 
 ## Related formats
 
-- Lightning Strike Video (LSVX), by the same company
+- [Lightning Strike Video](../l/lightning-strike-video.md) (LSVX): a video codec with the same name
 
 ## Technical specification
 

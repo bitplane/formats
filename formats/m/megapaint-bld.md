@@ -69,6 +69,7 @@ Whether the demos can save was not checked.
 
 - [MegaPaint vector](../m/megapaint-vector.md): the program's drawings
 - `.pat` patterns, `.lib` symbols, `.vlb` vector symbols, `.fnt` fonts: all begin with the byte `07` and three letters that match the extension
+- [MegaPaint bitmap (Amiga)](../m/megapaint-bitmap-amiga.md): from an Amiga program with the same name
 
 ## Technical specification
 

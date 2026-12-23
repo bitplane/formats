@@ -38,7 +38,7 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-- [Research and development page](http://archiv.sega-dc.de/_ch3/randd_e.html) of KiTa laboratory, in English: describes the steps of the compression, but not the file layout. It has a section on reference software.
+- [Research and development page](http://archiv.sega-dc.de/_ch3/randd_e.html) of KiTa laboratory, in English: has the header and the steps of the compression, but not the code tables. It offers a library with sample source, versions 0.07 and 0.08, free to use (not downloaded).
 
 ## Samples
 
@@ -51,19 +51,32 @@ None found; no copy is on archive.org under this name.
 ## Related formats
 
 - [JPEG](../j/jpeg.md): the same method in outline
+- [CHP!](../c/chp-kita.md) and [FVQC](../f/fvqc.md): by the same group
 
 ## Technical specification
 
-From the makers' page; no byte layout is given:
+From the makers' page. It doesn't say which byte comes first.
+
+| Offset | Size | What it is |
+|---|---|---|
+| 0 | 4 | `KIFF` |
+| 4 | 1 | 0 = YUV, 1 = RGB |
+| 5 | 1 | table of steps: 0 = KIFF's own, 1 = JPEG standard, 2 = for drawings and animation |
+| 6 | 1 | quality setting, 0 to 15 |
+| 7 | 1 | 0 |
+| 8 | 4 | width |
+| 12 | 4 | height |
+| 16 | | packed picture |
+
+The packed picture is made like this. The tables of the Huffman code are not given.
 
 1. Red, green and blue are changed to YUV. This step can be skipped.
-2. The picture is cut into blocks.
-3. Each block goes through a two-dimensional DCT.
+2. The picture is cut into blocks of 8×8 pixels.
+3. Each block goes through a two-dimensional DCT. The colour parts are not made smaller first, as JPEG often does.
 4. The result is packed with run lengths and a Huffman code made for KIFF.
 
 ## Open questions and notes
 
-- The same page describes two more formats by the group: CHP! (lossless blocks) and FVQC (fractal).
 - PNGCrushCS has an open request for KIFF, issue #561.
 - Not related to the Knowledge Interchange Format, also called KIF.
 

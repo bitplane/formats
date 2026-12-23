@@ -64,7 +64,7 @@ None recorded yet.
 
 - [Olympus OIR](../o/olympus-oir.md): the format of later FluoView microscopes
 - [TIFF](../t/tiff.md): the pictures inside
-- An older FluoView format is a TIFF file with extra fields. It has a [page of its own at Bio-Formats](https://bio-formats.readthedocs.io/en/stable/formats/olympus-fluoview-tiff.html)
+- [Olympus FluoView TIFF](../o/olympus-fluoview-tiff.md): an older format, a TIFF file with extra fields
 
 ## Technical specification
 

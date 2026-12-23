@@ -61,7 +61,8 @@ None found.
 
 ## Related formats
 
-- Freelance also has presentations (`.prz`), templates (`.mas`) and a text metafile (`.gmf`), all known to TrID
+- [Lotus Freelance presentation](../l/lotus-freelance-presentation.md): slide shows (`.prz`) and their designs (`.mas`)
+- [Freelance metafile](../f/freelance-metafile.md) (`.gmf`): for passing drawings to other programs
 
 ## Technical specification
 
@@ -77,5 +78,5 @@ None recorded yet.
 - <https://docs.oracle.com/cd/E29542_01/doc.1111/e26693/dc_file_formats.htm>
 - <https://pptfaq.com/FAQ00345_Converting_from_Freelance_to_PowerPoint.htm>
 - <https://public.dhe.ibm.com/software/lotus/desktop/Freelance/dos/utils>
-- <https://archive.org/details/lotusfreelancegraphics1.0forwindows1.0199110english3.51>
+- <https://archive.org/details/lotusfreelancegraphics1.0forwindows1.0199110english3.51.44mb>
 - [TrID definitions](https://mark0.net/soft-trid-deflist.html)

@@ -43,7 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [CiderPress II: Applesoft Shape Table](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/ShapeTable-notes.md)
-- Applesoft II BASIC Programming Reference Manual, chapter 9 (not read)
+- [Applesoft BASIC Programming Reference Manual](https://archive.org/stream/Applesoft_BASIC_Programming_Reference_Manual_Apple_Computer/Applesoft_BASIC_Programming_Reference_Manual_Apple_Computer_djvu.txt), by Apple, chapter 9, "High-Resolution Shapes": how to make a table by hand
 
 ## Samples
 
@@ -75,7 +75,11 @@ Each byte of a shape holds up to three steps:
 | 5 | draw a point before the second step |
 | 6 and 7 | direction of the third step, which never draws |
 
-The directions are 0 up, 1 right, 2 down and 3 left. A zero byte ends the shape. The table has no colours.
+The directions are 0 up, 1 right, 2 down and 3 left. A zero byte ends the shape.
+
+If all the bits that are left in a byte are zero, those steps are skipped. So a step up without a point can't stand last in a byte. It has to go into the next byte, together with a step that isn't zero.
+
+The table has no colours. The program sets the colour, size and angle when it draws. Apple's example is a table with one shape, a small square: `01 00 04 00 12 3F 20 64 2D 15 36 1E 07 00`.
 
 ## Open questions and notes
 
@@ -85,3 +89,4 @@ The table can have unused entries and gaps, which makes these files hard to reco
 
 - Date: <https://en.wikipedia.org/wiki/Applesoft_BASIC> (Applesoft came out in 1977)
 - <https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/ShapeTable-notes.md>
+- <https://archive.org/stream/Applesoft_BASIC_Programming_Reference_Manual_Apple_Computer/Applesoft_BASIC_Programming_Reference_Manual_Apple_Computer_djvu.txt>

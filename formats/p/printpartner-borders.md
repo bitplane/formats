@@ -52,6 +52,7 @@ None found.
 ## Related formats
 
 - [PrintPartner](../p/printpartner.md): the program's pictures
+- [PrintPartner font](../p/printpartner-font.md): from the same program
 
 ## Technical specification
 

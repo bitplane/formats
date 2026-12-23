@@ -62,6 +62,7 @@ None recorded yet.
 ## Related formats
 
 - [BMP](../b/bmp.md): the same file
+- [KinuPix KWS file](../k/kinupix-presentation.md): the program's other file
 
 ## Technical specification
 

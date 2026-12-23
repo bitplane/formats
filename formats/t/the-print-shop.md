@@ -92,6 +92,13 @@ None recorded yet.
 
 The program first came out in 1984 for the Apple II. Its clip art has 88x52 pixels in black and white, with the first pixel in the highest bit. A set bit is black. When printed, each pixel becomes twice as wide and three times as high. The Apple IIGS version also has clip art in eight colours, stored as three pictures: yellow, then magenta, then cyan.
 
+The Apple II version also has:
+
+- Borders of 12×12 pixels, in files of 144 or 148 bytes.
+- Fonts with 59 characters, from the space to Z. `@` stands for the chosen picture. The file has 59 widths, 59 heights, the low bytes of 59 addresses, the high bytes, and then the pixels, one bit each, with the lowest bit first. The addresses count from `6000`, where the program loads the file. Fonts made with the Print Shop Companion have 12 more bytes in front.
+
+This is from [CiderPress II's notes](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/PrintShop-notes.md).
+
 What the ArchiveTeam wiki says:
 
 ### Format details
@@ -170,3 +177,4 @@ None recorded yet.
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 369
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/PrintShop`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/PrintShop)
 - <https://raw.githubusercontent.com/fadden/CiderPress2/main/FileConv/Gfx/PrintShop-notes.md>
+- [CiderPress II: PrintShop-notes.md](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/PrintShop-notes.md)

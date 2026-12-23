@@ -194,6 +194,9 @@ See also [Category:TIFF](https://fileformats.archiveteam.org/wiki/Category:TIFF)
 - [Raw camera formats](https://fileformats.archiveteam.org/wiki/Cameras_and_Digital_Image_Sensors) are often based on TIFF.
 - [IslandDraw](../i/islanddraw.md): a drawing program by the same makers
 - [BTIF bank image](../b/btif-bank-image.md): an extension for bank cheques
+- [Olympus FluoView TIFF](../o/olympus-fluoview-tiff.md): microscope pictures
+- [Nikon Elements TIFF](../n/nikon-elements-tiff.md): microscope pictures
+- [Nikon EZ-C1 TIFF](../n/nikon-ez-c1-tiff.md): microscope pictures
 
 ## Technical specification
 

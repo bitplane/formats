@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["reverse engineering"]
+needs: ["specification"]
 ---
 
 # Novastorm Media
@@ -44,6 +44,7 @@ No open reader was found.
 ## Documentation
 
 - [MultimediaWiki: Novastorm Media](https://wiki.multimedia.cx/index.php/Novastorm_Media)
+- [A look on some of Psygnosis formats](https://codecs.multimedia.cx/2024/09/a-look-on-some-of-psygnosis-formats/), by Kostya, the author of na_game_tool (2024): how the frames are packed, in outline
 
 ## Samples
 
@@ -70,7 +71,7 @@ A row of blocks: four letters, the length of the data (4 bytes, low byte first) 
 | `FRAM` | one packed frame |
 | `EOFL` | the end |
 
-MultimediaWiki guesses about 14 frames each second, from the length of the pieces of sound. The packing of the frames is not described.
+MultimediaWiki guesses about 14 frames each second, from the length of the pieces of sound. Kostya, the author of na_game_tool, studied how a frame is packed. The picture is made of blocks. A block has 16 colours and a mask that says which pixel gets which. The codes in the file only change them: they copy colours from an earlier block, read new ones, or change the whole mask or some of its rows. A block of one colour is that colour 16 times. A list of flags tells which blocks stay as they are. The codes themselves are not listed.
 
 ## Open questions and notes
 
@@ -80,3 +81,4 @@ None recorded yet.
 
 - Date: <https://wiki.multimedia.cx/index.php/Novastorm_Media> (the game is from 1994)
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `Novastorm Media video` (383 files), `Novastorm Media animation`
+- <https://codecs.multimedia.cx/2024/09/a-look-on-some-of-psygnosis-formats/>

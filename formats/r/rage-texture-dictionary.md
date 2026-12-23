@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["grandTheftAuto5TextureDictionary"]
-opened_by: "library"
+opened_by: "open tool"
 status: researched
-needs: ["specification", "samples"]
+needs: ["samples"]
 ---
 
 # RAGE texture dictionary
@@ -26,7 +26,12 @@ Collections of textures in the later Grand Theft Auto games, from Grand Theft Au
 
 ## How to recognise it
 
-The files of Grand Theft Auto V begin with `RSC7` (`52 53 43 37`). The beginning of the older ones was not found.
+| Beginning | Game |
+|---|---|
+| `52 53 43 05` (`RSC` and the byte 5) | Grand Theft Auto IV. The next 4 bytes are 8 for a Windows texture file and 7 for an Xbox 360 one |
+| `52 53 43 37` (`RSC7`) | Grand Theft Auto V |
+
+Models and other files of these games begin in the same way.
 
 ## Versions and variants
 
@@ -46,13 +51,16 @@ The first letter of the extension stands for the machine:
 | Program | What it does |
 |---|---|
 | [rage-rpf](https://docs.rs/crate/rage-rpf/0.5.1/source/src/ytd.rs) (Rust library) | reads the `.ytd` files of Grand Theft Auto V and saves the textures as DDS |
+| [SparkIV](https://github.com/ahmed605/SparkIV) (open source, C#) | opens and changes the `.wtd` files of Grand Theft Auto IV |
 | [OpenIV](https://openiv.com/) | shows the textures; free, not open |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- [Grand Theft Wiki: texture archive](https://www.grandtheftwiki.com/Texture_archive)
+- [Grand Theft Wiki: texture archive](https://www.grandtheftwiki.com/Texture_archive), an overview without a layout
+- [SparkIV: source of the texture reader](https://github.com/ahmed605/SparkIV/blob/master/SRC/RageLib/Textures/Resource/TextureInfo.cs), for `.wtd`
+- [rage-rpf: ytd.rs](https://docs.rs/crate/rage-rpf/0.5.1/source/src/ytd.rs), for `.ytd`
 
 ## Samples
 
@@ -69,11 +77,37 @@ None found yet.
 
 ## Technical specification
 
-The layout is only in the source of rage-rpf, which was not worked through. Textures can have several sizes, and are usually packed with the DXT methods.
+Worked out from the source of SparkIV (`.wtd`) and rage-rpf (`.ytd`). Numbers have the low byte first.
+
+A file is a short header and then packed data. Unpacked, the data has two parts. The first ("system") has the lists and the second ("graphics") has the pixels. Pointers that begin with the hexadecimal digit 5 go to the first part, and those with 6 to the second.
+
+| Header | `.wtd` | `.ytd` |
+|---|---|---|
+| 0 | `RSC`, 5 | `RSC7` |
+| 4 | 8, the kind of file | a version, not used by the reader |
+| 8 | sizes of both parts, as bit fields | size of the first part, as bit fields |
+| 12 | the packed data, which begins `78 DA` (zlib) | size of the second part |
+| 16 | | the packed data (deflate) |
+
+The first part begins with the dictionary, and each texture has a record:
+
+| Field | `.wtd` | `.ytd` |
+|---|---|---|
+| pointer to the name hashes | 16 | 32 |
+| number of hashes | 20 (2 bytes) | 40 |
+| pointer to the list of textures | 24 | 48 |
+| **In a record:** pointer to the name | 20 | 40 |
+| width and height, 2 bytes each | 28, 30 | 80, 82 |
+| pixel format | 32 | 88 |
+| bytes in a row | 36 | 86 |
+| number of sizes | 39 | 93 |
+| pointer to the pixels | 72 | 112 |
+
+The pixel format is a code of Direct3D, such as `DXT1`, `DXT3`, `DXT5`, 21 for 32-bit colour or 50 for grey. `.ytd` also has `ATI1`, `ATI2` and `BC7`. The smaller sizes follow the full picture.
 
 ## Open questions and notes
 
-None recorded yet.
+The files for the consoles are not covered by these readers, except that SparkIV knows the header of the Xbox 360 files, which can have the high byte first and use another packing (LZX).
 
 ## Sources
 
@@ -81,3 +115,5 @@ None recorded yet.
 - <https://www.grandtheftwiki.com/Texture_archive>
 - <https://docs.rs/crate/rage-rpf/0.5.1/source/src/ytd.rs>
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `Grand Theft Auto 5 Texture Dictionary` (23 files)
+- <https://github.com/ahmed605/SparkIV/blob/master/SRC/RageLib/Textures/Resource/TextureInfo.cs> and [Header.cs](https://github.com/ahmed605/SparkIV/blob/master/SRC/RageLib/Textures/Resource/Header.cs)
+- [SparkIV: ResourceHeader.cs](https://github.com/ahmed605/SparkIV/blob/master/SRC/RageLib/Common/Resources/ResourceHeader.cs)

@@ -39,12 +39,14 @@ CT is one of five kinds of Scitex HandShake file:
 | Kind | Holds | Packing |
 |---|---|---|
 | CT | full-colour picture, usually CMYK | none |
-| LW | picture of up to 256 colours | run-length |
+| LW | picture of up to 255 colours | run-length |
 | BM | two-colour picture | none |
 | PG | page made of the others | none |
 | TX | text | none |
 
 PRONOM lists CT as [x-fmt/146](https://pronom.nationalarchives.gov.uk/x-fmt/146).
+
+TX files hold text with typesetting commands. Their second header has the language (`ST` Scitex, `AP` Autologic or `LN` Linotype CORA) and the size of the text.
 
 ## What opens it
 
@@ -82,7 +84,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [Scitex LW](../s/scitex-lw.md), [Scitex BM](../s/scitex-bm.md) and [Scitex PG](../s/scitex-pg.md): the other HandShake formats
 
 ## Technical specification
 

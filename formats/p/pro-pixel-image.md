@@ -51,7 +51,8 @@ None found.
 
 ## Related formats
 
-None known.
+- [Pro Pixel 2D palette](../p/pro-pixel-palette.md): from the same program
+- [Pro Pixel demo image](../p/pro-pixel-demo-image.md): from the same program
 
 ## Technical specification
 

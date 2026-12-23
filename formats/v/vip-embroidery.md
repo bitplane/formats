@@ -15,9 +15,9 @@ registry_ids:
   wikidata: ["Q105853137"]
   loc: []
   dexvert: ["husqvarnaVikingEmbroideryFormat"]
-opened_by: "nothing found"
+opened_by: "library"
 status: researched
-needs: ["specification", "samples"]
+needs: ["samples"]
 ---
 
 # VIP embroidery
@@ -34,11 +34,16 @@ Two beginnings are known; what the difference means was not found.
 
 ## What opens it
 
-No open reader was found.
+| Program | What it does |
+|---|---|
+| [libembroidery](https://github.com/Embroidermodder/libembroidery/blob/main/format-vip.c) (C library) | reads and writes |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
 - [Tyler Thorsted: embroidery formats](https://preservation.tylerthorsted.com/2023/12/01/embroidery-formats/)
+- [libembroidery: format-vip.c](https://github.com/Embroidermodder/libembroidery/blob/main/format-vip.c), the layout as source code
 
 ## Samples
 
@@ -55,7 +60,25 @@ None found yet.
 
 ## Technical specification
 
-Not known. The first four bytes are close to those of HUS.
+From libembroidery's source. The low byte comes first.
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 4 | signature |
+| 4 | 4 | number of stitches |
+| 8 | 4 | number of colours |
+| 12 | 4 × 2 | how far the design goes: +x, +y, −x, −y |
+| 20 | 4 | position of the kinds of stitch |
+| 24 | 4 | position of the x moves |
+| 28 | 4 | position of the y moves |
+| 32 | 8 | a text |
+| 40 | 2 | not known |
+| 42 | 4 | length of the colours |
+| 46 | 4 for each colour | red, green, blue and one more byte, scrambled |
+
+To read a colour byte, combine it (exclusive or) with a fixed table in the source, and then with the scrambled byte before it.
+
+The kinds, the x moves and the y moves are three lists with one byte for each stitch, packed in the same way as in [HUS](../h/husqvarna-hus-embroidery.md). A move is in tenths of a millimetre, from −127 to 127. The kinds are `80` stitch, `81` cut, `84` stop for a new colour and `90` end.
 
 ## Open questions and notes
 
@@ -67,3 +90,4 @@ None recorded yet.
 - [PRONOM fmt/2001](https://pronom.nationalarchives.gov.uk/fmt/2001)
 - <https://fileformats.archiveteam.org/wiki/VIP>
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `Husqvarna Viking/Pfaff Home Embroidery Format`
+- <https://github.com/Embroidermodder/libembroidery/blob/main/format-vip.c>

@@ -38,7 +38,7 @@ The programs of WGT itself, whose source is public.
 
 ## Documentation
 
-The file `WGTFILES.TXT`, in later versions of WGT, describes the formats. It was not read.
+The file `WGTFILES.TXT`, in later versions of WGT, describes the formats. It is inside the software archives, which were not downloaded.
 
 ## Samples
 

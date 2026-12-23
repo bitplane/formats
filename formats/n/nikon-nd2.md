@@ -67,6 +67,7 @@ None recorded yet.
 
 - [Nikon LIM](../n/nikon-lim.md): an older format from the same makers
 - [JPEG 2000 codestream](../j/jpeg-2000-codestream.md): the packing in old files
+- [Nikon Elements TIFF](../n/nikon-elements-tiff.md): the same program's TIFF files
 
 ## Technical specification
 

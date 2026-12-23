@@ -35,7 +35,7 @@ Graphics begin `PMGRAF` and cards begin `PMCARD`.
 | graphic | `.pmg`, `.ico` | 24 bytes |
 | card | `.pmc` | 32 bytes |
 
-TrID also lists Print Magic pages (`PMPAGE`), banners (`PMBANER`) and fonts (`PMFONT`).
+[Pages and banners](../p/print-magic-page-banner.md) and [fonts](../p/print-magic-font.md) have pages of their own.
 
 ## What opens it
 

@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-Not found on its own. The source code of the program is public.
+No description was found. The source code of the program is public, but only inside a ZIP archive of old software, which was not downloaded.
 
 ## Samples
 
@@ -59,7 +59,7 @@ None found yet.
 
 ## Technical specification
 
-Not known. The names of the blocks look like `VPAN` for the animation, `VPFR` for a frame and `VPAD` for sound; the source code would settle it.
+Not known. The names of the blocks look like `VPAN` for the animation, `VPFR` for a frame and `VPAD` for sound.
 
 ## Open questions and notes
 

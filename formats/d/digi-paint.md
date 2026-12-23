@@ -58,7 +58,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Related formats
 
-None recorded yet.
+- [NewTek DigiPaint data](../n/newtek-digipaint-data.md): from an Amiga program with the same name
 
 ## Technical specification
 

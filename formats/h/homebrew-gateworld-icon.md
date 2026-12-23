@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["homeBrewIcon"]
 opened_by: "nothing found"
 status: researched
-needs: ["specification", "samples", "reverse engineering"]
+needs: ["samples", "reverse engineering"]
 ---
 
 # HomeBrew / Gateworld icon
@@ -30,7 +30,10 @@ Extension `.hic`. Files begin with `HomeBrew Icon File` and the byte `1A` (TrID,
 
 ## Versions and variants
 
-None were found.
+| Version number | Where |
+|---|---|
+| `0122` | the first version of the game: one file for each world |
+| `0124` | G.O.R.G., the CD version: one file for each level |
 
 ## What opens it
 
@@ -44,7 +47,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [ModdingWiki: Gateworld](https://moddingwiki.shikadi.net/wiki/Gateworld): lists the game's files, with no layout for this one yet
+- [ModdingWiki: HomeBrew Icon File Format](https://moddingwiki.shikadi.net/wiki/HomeBrew_Icon_File_Format): the layout, partly known
+- [ModdingWiki: Gateworld](https://moddingwiki.shikadi.net/wiki/Gateworld): the game's files
 
 ## Samples
 
@@ -56,11 +60,25 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [HomeBrew / Gateworld palette](../h/homebrew-gateworld-palette.md): the colours
+- [HomeBrew / Gateworld picture](../h/homebrew-gateworld-picture.md)
+- [HomeBrew / Gateworld sprite](../h/homebrew-gateworld-sprite.md)
 
 ## Technical specification
 
-Not written yet.
+From ModdingWiki. Tiles have 16×16 pixels, one byte each. Colour 255 is transparent. The low byte comes first.
+
+| Offset | Size | What it is |
+|---|---|---|
+| 0 | 20 | `HomeBrew Icon File` and `1A 1A` |
+| 32 | 2 | version number |
+| 36 | 2 | number of tiles, N |
+| 40 | 2 | size of the list of frames |
+| 46 | 2 | number of tiles with a stored picture; 0 in the first version, where all are stored |
+| 64 | N | for each tile, whether its picture is stored |
+| 64 + N | N | not known |
+
+Lists follow that are only partly understood. The pixels begin at the file size − 288 × the number of stored tiles − 1008, with 256 bytes for each stored tile. How G.O.R.G. builds the tiles that are not stored is not fully known.
 
 ## Open questions and notes
 
@@ -73,3 +91,4 @@ The colours are in other files, `.hpa`, which begin with `HomeBrew Palette File`
 - Date: [archive.org: GateWorld](https://archive.org/details/gateworld-the-home-planet)
 - [ModdingWiki: Gateworld](https://moddingwiki.shikadi.net/wiki/Gateworld)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (HomeBrew Icon)
+- <https://moddingwiki.shikadi.net/wiki/HomeBrew_Icon_File_Format>

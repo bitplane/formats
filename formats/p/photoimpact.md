@@ -81,7 +81,7 @@ A Microsoft compound file. Corel says it can hold several objects, as a PSD file
 
 ## Open questions and notes
 
-None recorded yet.
+- NConvert lists a second PhotoImpact format, `.upi`. FILExt says that it holds a picture and its editing details. No description was found, so it has no page of its own.
 
 ## Sources
 
@@ -91,3 +91,5 @@ None recorded yet.
 - <https://www.paintshoppro.com/en/pages/ufo-file/>
 - <https://archive.org/details/Ulead_PhotoImpact_4.2_-_Windows95-NT_UleadENG-FRE-DE>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Ulead PhotoImpact Object(s))
+- `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 450
+- <https://filext.com/file-extension/UPI>

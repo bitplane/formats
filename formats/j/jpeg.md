@@ -177,6 +177,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 Formats that are not compatible with JPEG include [JPEG-LS](../j/jpeg-ls.md), [JPEG 2000](https://fileformats.archiveteam.org/wiki/JPEG_2000), [JPEG XR](../j/jpeg-xr.md), and presumably [JPEG XL](../j/jpeg-xl.md).
 
+- [JPEG DNA](../j/jpeg-dna.md): a standard by the same group for pictures in DNA
+
 ## Technical specification
 
 ### Terminology

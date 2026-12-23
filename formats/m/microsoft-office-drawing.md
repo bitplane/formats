@@ -3,8 +3,8 @@ id: microsoft-office-drawing
 name: "Microsoft Office Drawing"
 also_known_as: ["OfficeArt", "Escher", "MS-ODRAW"]
 kinds: ["vector"]
-extensions: []
-mime_types: []
+extensions: ["msod"]
+mime_types: ["image/x-msod"]
 platforms: []
 developers: ["Microsoft"]
 first_released: "1996"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["versions", "samples", "specification"]
+needs: ["versions", "samples"]
 ---
 
 # Microsoft Office Drawing
@@ -26,7 +26,9 @@ The shapes, pictures and drawings inside old Microsoft Office files, such as `.d
 
 ## How to recognise it
 
-It has no signature or extension, because it is always inside another file.
+Inside Office files it has no signature of its own. Each record has a type between `F000` and `FFFF`.
+
+The Linux list of file types (shared-mime-info) gives it the name `image/x-msod` and the extension `.msod`. No program that saves such a file was found.
 
 ## Versions and variants
 
@@ -44,6 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [MS-ODRAW: Office Drawing Binary File Format](https://learn.microsoft.com/en-us/openspecs/office_file_formats/ms-odraw/), the full specification by Microsoft
+- [Microsoft Office 97 Drawing File Format](https://chicago.sourceforge.net/devel/docs/escher/index.html): an older description by Microsoft, on a site for the Chicago project
 
 ## Samples
 
@@ -59,7 +62,26 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From Microsoft's older description. The low byte comes first.
+
+Everything is made of records. Each begins with 8 bytes: 4 bits for the version, 12 bits for the "instance", a 16-bit type, and the length of the rest. Some records only hold other records; their version is 15. A reader can skip types that it doesn't know.
+
+| Type | What it is |
+|---|---|
+| `F000` | facts for the whole document |
+| `F001` | the store of all pictures |
+| `F007` | one picture in the store |
+| `F002` | one drawing: a page, sheet or slide |
+| `F003` | a group of shapes |
+| `F004` | one shape |
+| `F00A` | the shape's number and flags; the instance is the kind of shape |
+| `F00B` | the shape's properties, as pairs of number and value |
+| `F00D` | its text, in the program's own form |
+| `F00F`, `F010` | its place |
+
+A picture is kept once, even if many shapes use it. WMF, EMF and PICT pictures are packed with zlib. JPEG, PNG and DIB pictures are stored as they are, after a short header.
+
+When a drawing is copied to the clipboard, Office writes a form that doesn't depend on the program.
 
 ## Open questions and notes
 
@@ -71,3 +93,5 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Microsoft_Office_Drawing), CC0
 - [LibreOffice: `msdffimp.cxx`](https://github.com/LibreOffice/core/blob/master/filter/source/msfilter/msdffimp.cxx)
 - <https://learn.microsoft.com/en-us/openspecs/office_file_formats/ms-odraw/>
+- <https://chicago.sourceforge.net/devel/docs/escher/index.html>
+- [shared-mime-info](https://gitlab.freedesktop.org/xdg/shared-mime-info): `image/x-msod`

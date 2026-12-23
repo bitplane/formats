@@ -57,6 +57,7 @@ The miftool notes name a theme that has such a file.
 ## Related formats
 
 - [SVGB](../s/svgb.md): the icons inside
+- [Symbian NVG](../s/symbian-nvg.md): the later kind of icon
 
 ## Technical specification
 

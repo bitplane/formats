@@ -55,7 +55,7 @@ KrisCards itself was not found; archive.org has nothing under that name. Each ca
 
 ## Related formats
 
-None recorded yet.
+- [KrisCards card or template](../k/kriscards-card.md): the card before it is made into a program
 
 ## Technical specification
 
