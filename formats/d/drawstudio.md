@@ -41,6 +41,7 @@ An [IFF](https://fileformats.archiveteam.org/wiki/IFF) file of the type `DSDR`: 
 | 1.1.0 | January 1997 or before | Accented letters in text; German version |
 | 1.1.1 | 1997 or before | Corrections |
 | 2.0.0 | 1997 | 24-bit screens and printing |
+| 2.0.0 Lite | August 1997 | Given away on a magazine's cover disc. It saves drawings, but has no text on a curve, PostScript or 24-bit export |
 
 These are versions of the program, from its [update files on Aminet](https://aminet.net/search?query=drawstudio). The files do not say which version wrote them, and no difference in layout was seen between the drawings looked at.
 
@@ -69,6 +70,8 @@ None from the makers was found. The layout below was worked out for this page.
 - [DrawStudio](https://archive.org/details/drawSTUDIO) (1997) for the Amiga, on archive.org
 - Demo of version 2.0.0 on Aminet, for processors [with](https://aminet.net/package/gfx/edit/DrawStudioFPU) and [without](https://aminet.net/package/gfx/edit/DrawStudioNON) a floating point unit. It opens files, but cannot save or print.
 
+- [DrawStudio Lite](https://discmaster.textfiles.com/browse/1080/amigaformatcd28.iso/-seriously_amiga-/commercial/drawstudio_lite) on the cover disc of Amiga Format 28, at DiscMaster. It can save.
+
 ## Related formats
 
 - [DR2D](../d/dr2d.md): DrawStudio imports it but does not export it
@@ -77,7 +80,7 @@ None from the makers was found. The layout below was worked out for this page.
 
 ## Technical specification
 
-Worked out from six drawings and one list of gradients, with the names of features taken from the demo's language file. As a check, all six were drawn from this layout and gave complete pictures. They were not compared with what DrawStudio itself shows, so treat anything marked **?** as a guess.
+Worked out from six drawings and one list of gradients, with the names of features taken from the demo's language file. As a check, all six were drawn from this layout and gave complete pictures. They were not compared with what DrawStudio itself shows, so treat anything marked **?** as a guess. Arcs, round corners and text sizes were checked by drawing them in DrawStudio Lite 2.0.0 with known values and reading the file it saved.
 
 Numbers are big-endian. Nothing is compressed. Lengths are in points (72 to the inch), from the top left corner, with y pointing down. Colours are 3 bytes for red, green and blue, then 1 byte for how solid the colour is, from 0 to 100.
 
@@ -115,7 +118,7 @@ The settings end with an `ATTH` part and the same parts that follow it in an obj
 | Byte | Size | Meaning |
 |---|---|---|
 | 0 | 16 | name, such as `BEZIER.0` |
-| 16 | 4 | type: 1 group, 2 line, 3 ellipse, 4 curve, 5 text, 7 bitmap, 8 rectangle |
+| 16 | 4 | type: 1 group, 2 line, 3 ellipse, 4 curve, 5 text, 6 arc, 7 bitmap, 8 rectangle, 9 rectangle with round corners |
 | 20 | 4 | 1 if the path is closed |
 | 24 | 8 | angle in degrees, clockwise, as a double |
 | 32 | 16 | scale across and down, as doubles |
@@ -127,12 +130,12 @@ The angle and scale have already been applied to the points of a path and to the
 |---|---|
 | `TRPN` | u32 count, then x and y as 4-byte floats for each point |
 | `TRPT` | u32 count, then a byte for each corner, below |
-| `SCPN` | u32 1, then two doubles: the radii of an ellipse, or the width and height of a bitmap. The one point in `TRPN` is the centre |
+| `SCPN` | u32 1, then two doubles: the radii of an ellipse or arc, or the width and height of a bitmap. The one point in `TRPN` is the centre |
 | `BBOX` | left, top, right and bottom as doubles |
-| `OBJD` | text, with lines split by byte 13 and a zero at the end; or the 4-byte number of a bitmap |
-| `TXAT` | 72-byte name of the font, a double that is always 1, a byte for alignment (0 left, 1 centre **?**), a zero byte, then the size and the line spacing as doubles **?** |
+| `OBJD` | text, with lines split by byte 13 and a zero at the end; the 4-byte number of a bitmap; the start and end angles of an arc in degrees, as doubles; or the corner radius of a round-cornered rectangle, as a double |
+| `TXAT` | 72-byte name of the font, a double that is always 1, a byte for alignment (0 left, 1 centre **?**), a zero byte, then the size and the line spacing as doubles |
 
-Fonts are Adobe Type 1, and are not in the file.
+Fonts are Adobe Type 1, and are not in the file. Text on a curve is saved as one turned text object for each letter.
 
 Each byte in `TRPT` says what follows a corner: 1 is a straight line, 2 a Bézier curve, 3 the end of one part of the shape, such as the outside of a letter with a hole, and 0 the end of it all. A 2 takes three points: the corner and two handles. The others take one. In 8 of 552 paths there is one point more than this, which can be ignored. Fills are even-odd **?**
 
