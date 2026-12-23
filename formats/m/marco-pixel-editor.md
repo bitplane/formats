@@ -16,41 +16,33 @@ registry_ids:
   loc: []
   dexvert: ["cpi"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["versions"]
 ---
 
 # Marco Pixel Editor
 
-Marco Pixel Editor is a graphics program for the Atari line of home computers.
+Pictures from Marco Pixel Editor, a drawing program for 8-bit Atari computers.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The extension is `.cpi`, which other formats use too.
 
 ## Versions and variants
 
-None recorded yet.
+Only version 2.1 of the program, from 15 November 1995, was found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: packed four-shade screen |
+| RECOIL | decodes the picture |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- <https://archive.org/details/a8b_Marco_Pixel_Editor_v2.1_1995_11_15_Marco>
+None found. RECOIL's source is the only description.
 
 ## Samples
 
@@ -58,7 +50,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Marco Pixel Editor 2.1](https://archive.org/details/a8b_Marco_Pixel_Editor_v2.1_1995_11_15_Marco) on archive.org
 
 ## Related formats
 
@@ -66,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. Unpacked, the file is 7,936 bytes: 160×192 pixels of two bits, 40 bytes to a row. The four colours are fixed greys. To unpack it: when the same byte comes twice in a row, the next byte says how many more there are.
 
 ## Open questions and notes
 
@@ -77,3 +69,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/Marco_Pixel_Editor>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Marco_Pixel_Editor), CC0
 - [recoil: `recoil.fu` line 17029](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L17029)
+- <https://archive.org/details/a8b_Marco_Pixel_Editor_v2.1_1995_11_15_Marco>

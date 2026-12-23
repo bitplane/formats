@@ -16,15 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["malieGFBitmap"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions"]
 ---
 
 # Malie GF bitmap
 
-No description yet.
+A PNG picture with its first bytes changed, used by games made with the Malie engine.
 
 ## How to recognise it
+
+Begins with `MalieGF` and a zero. The extension is `.mgf`.
 
 Names other tools give it: `MalieGF bitmap`, `image:Malie.MgfFormat`.
 
@@ -36,14 +38,14 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
+| [GARbro](https://github.com/morkt/GARbro) | reads and writes |
 | wuimg | decodes the picture |
-| GARbro | decodes the picture: a PNG with a different signature |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found. [GARbro's source](https://github.com/morkt/GARbro/blob/master/ArcFormats/Malie/ImageMGF.cs) is the only description.
 
 ## Samples
 
@@ -55,11 +57,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [PNG](../p/png.md): what it is underneath
 
 ## Technical specification
 
-Not written yet.
+A PNG file whose first eight bytes are replaced by `MalieGF` and a zero. Put the PNG signature (`89 50 4E 47 0D 0A 1A 0A`) back and any PNG reader can open it.
 
 ## Open questions and notes
 
@@ -69,4 +71,5 @@ None recorded yet.
 
 - Date: no source
 - [dexvert: `src/format/image/malieGFBitmap.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/malieGFBitmap.js)
-- `sources/p3/garbro/repo/out/Malie_ImageMGF.cs` (survey file; public link needed) (github.com/morkt/GARbro)
+- [GARbro: `ImageMGF.cs`](https://github.com/morkt/GARbro/blob/master/ArcFormats/Malie/ImageMGF.cs)
+- [TrID definitions](https://mark0.net/soft-trid-deflist.html)

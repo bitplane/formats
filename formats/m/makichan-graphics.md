@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["mag", "max", "mki"]
 mime_types: []
-platforms: ["Japanese PCs (PC-88, PC-98, X68000, MSX2)"]
+platforms: ["PC-88", "PC-98", "Sharp X68000", "MSX2"]
 developers: ["Woody-Rinn"]
-first_released: "~1990"
-date_basis: "unsourced estimate"
+first_released: "<=1991"
+date_basis: "sourced; MAG came out in February 1991, and MAKI is older"
 registry_ids:
   just_solve: "MAKIchan Graphics"
   pronom: []
@@ -16,70 +16,51 @@ registry_ids:
   loc: []
   dexvert: ["makichan"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: []
 ---
 
 # MAKIchan Graphics
 
-MAKIchan Graphics (also spelled Maki-chan) is a family of raster graphics formats that were used mainly in Japan. It may be associated with MSX computers. It's been accused of having an overly-complex compression scheme.
-
-There appear to be three main subformats: MKI (or MAKI), MAG, and MAX. MAG is probably the most common. MAX is a slight variant of MAG, and uses a native MSX color model known as YJK.
-
-It is also spelled MAGIchan, though that might be a typo.
+Picture formats by Woody Rinn that were widely used in Japan before the web, mostly on NEC PC-98 computers. The first is MAKI (`.mki`). The second is MAG (`.mag`), which Japanese users also called "maguro" (tuna). MAX (`.max`) is a kind of MAG for MSX2+ computers, with their special colours.
 
 ## How to recognise it
 
-MKI files begin with the ASCII signature "`MAKI01A `" or "`MAKI01B `".
-
-MAG and MAX files begin with "`MAKI02  `".
+- MAKI: begins with `MAKI01A ` or `MAKI01B `.
+- MAG and MAX: begins with `MAKI02  ` (two spaces).
 
 Names other tools give it: `MAG v2 bitmap`, `Maki-chan v2 image`, `deark: makichan`, `MAGIchan graphics :mag:`, `image:Otemoto.MagFormat`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| MAKI, kinds A and B | before February 1991 | 640×400 pixels, 16 colours | [Mooncore](https://mooncore.eu/bunny/txt/makichan.htm), [Japanese Wikipedia](https://ja.wikipedia.org/wiki/MAG%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%83%E3%83%88) |
+| MAG | 13 February 1991 | Any size, up to 256 colours, smaller files | [Japanese Wikipedia](https://ja.wikipedia.org/wiki/MAG%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%83%E3%83%88) |
+| MAX | not found | MAG with the MSX2+ colour system | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/MAKIchan_Graphics) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture |
+| [deark](https://entropymine.com/deark/) | decodes the picture |
+| RECOIL | decodes MAKI A and B, and MAG |
 | wuimg | decodes the picture |
-| RECOIL | decodes the picture: versions 1A, 1B and 2 |
-| GARbro | separate converter |
-| XnView | named in its format list, depth unknown |
+| GARbro | converts MAG |
+| sakutool (part of SuperSakura) | turns MAKI, MAG and MAX into PNG |
+| mag2png | [archived copy](https://web.archive.org/web/20130926202300/http://www1.linkclub.or.jp/~zhidao/zlab/computing/mag2png.html), MAG only, with source |
+| [XV with the Japanese patches](https://github.com/DavidGriffith/xv) | MAG and MAKI, if switched on when it is built |
+| IrfanView | MAG only |
+| Farbfeld Utilities | MAKI only |
+| GV, Xee, XnView | listed by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) (MAG format only)
-- [IrfanView](http://www.irfanview.com/) (MAG format only)
-- [XV Jumbo Patches](http://www.gregroelofs.com/greg_xv.html) (MAG/MKI) (need to manually enable MAG and MAKI support before compiling)
-  - MAG/MKI support is from [xv310a-jp-extension-rev5.3.3.tar.gz](http://mirror.ancl.hawaii.edu/pub/FreeBSD/ports/local-distfiles/shige/xv/xv310a-jp-extension-rev5.3.3.tar.gz)
-  - XV repositories that include this patch: <https://github.com/DavidGriffith/xv>, <https://github.com/edescourtis/xv>
-- [mag2png](https://web.archive.org/web/20130926202300/http://www1.linkclub.or.jp/~zhidao/zlab/computing/mag2png.html) → [mag2png-1.01.tgz](https://web.archive.org/web/20130926202300/http://www1.linkclub.or.jp/~zhidao/zlab/computing/lib/mag2png-1.01.tgz) (from archive.org) (MAG format only)
-- <http://cd.textfiles.com/fujitsufree/vol04/DATA/MAGLREX/> - Appears to have source code (C + assembly) for a MAG/MKI decoder
-- [GV](http://www2h.biglobe.ne.jp/~tobita/gv/gv.htm) (old Windows binary; untested)
-- [Xee](http://xee.c3.cx/) (Macintosh commercial software; untested)
-- [Farbfeld Utilities](https://fileformats.archiveteam.org/wiki/Farbfeld_Utilities) (MKI format only)
-
 ## Documentation
 
-- [MAG format specification](http://www.jisyo.com/viewer/faq/mag_tech.htm) (MAG format) (Japanese)
-  - Also available as magbible.doc in the mag2png distribution (see below)
-- [Maki-chan Graphics](http://mooncore.eu/bunny/txt/makichan.htm) (MAG format)
-- [MAKI format specification](http://www.jisyo.com/viewer/faq/maki_tech.htm) (MKI format) (Japanese)
-
-### More links
-
+- [Maki-chan Graphics](https://mooncore.eu/bunny/txt/makichan.htm): a full description in English of both formats, with copies of the Japanese originals ("MAKI bible", "MAG bible")
+- [MAG format on Japanese Wikipedia](https://ja.wikipedia.org/wiki/MAG%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%83%E3%83%88)
 - [Forum discussion](http://newsgroup.xnview.com/viewtopic.php?f=35&t=23963)
-- [Maki-chan discussion, links, samples](https://bitbucket.org/WAHa_06x36/xee/issues/309/add-support-to-the-japanese-maki-chan)
 
 ## Samples
 
@@ -90,7 +71,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- Multi Paint, first called Maguro Paint System, by the same author; [Mooncore](https://mooncore.eu/bunny/txt/makichan.htm) links to disk images. It was sold from 1992.
 
 ## Related formats
 
@@ -98,7 +79,23 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+**MAKI**, big-endian: the 8-byte signature, 4 letters for the computer, 20 bytes of text, sizes, position, width and height, then 16 colours (green, red, blue) at offset 48. From offset 96 come 1000 bytes of flags, more flags, and the pixels. The flags say which pixel pairs differ from the pair two rows (kind A) or four rows (kind B) above. Pictures are always 640×400.
+
+**MAG**, little-endian: the signature, 4 letters for the computer, a text that ends with `1A`, and then a header:
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 1 | 0 |
+| 1 | 1 | kind of computer |
+| 2 | 1 | settings for that computer |
+| 3 | 1 | screen mode; the top bit means 256 colours |
+| 4 | 2 × 4 | left, top, right and bottom edge |
+| 12 | 4 | where flags A begin |
+| 16 | 4 + 4 | where flags B begin, and their size |
+| 24 | 4 + 4 | where the colours of the pixels begin, and their size |
+| 32 | | palette, green, red, blue |
+
+The flags tell which groups of pixels are copies of earlier ones. In some screen modes, pixels are twice as high as wide.
 
 ## Open questions and notes
 
@@ -106,9 +103,11 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/MAKIchan_Graphics), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 462
 - [dexvert: `src/format/image/makichan.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/makichan.js)
 - [recoil: `recoil.fu` line 10093](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10093)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 257
+- Date: [MAG format on Japanese Wikipedia](https://ja.wikipedia.org/wiki/MAG%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%83%E3%83%88)
+- <https://mooncore.eu/bunny/txt/makichan.htm>
+- [TrID definitions](https://mark0.net/soft-trid-deflist.html)

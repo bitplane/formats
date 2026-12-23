@@ -8,7 +8,7 @@ mime_types: []
 platforms: []
 developers: ["Mamiya"]
 first_released: "~2004"
-date_basis: "unsourced estimate"
+date_basis: "sourced; the year the camera was announced"
 registry_ids:
   just_solve: "Mamiya MEF"
   pronom: []
@@ -16,19 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["versions", "specification"]
 ---
 
 # Mamiya MEF
 
-Mamiya MEF is a [raw camera image format](https://fileformats.archiveteam.org/wiki/Cameras_and_Digital_Image_Sensors) (or family of formats?) used by some Mamiya digital cameras.
-
-It is sometimes known as Mamiya RAW, though this can also be a collective name for both MEF and [Leaf MOS](../l/leaf-mos.md).
+Raw pictures from Mamiya's digital cameras. Mamiya announced the ZD, a medium format camera with 22 million pixels, in 2004, and later a separate ZD back for its film cameras. "Mamiya RAW" can also mean [Leaf MOS](../l/leaf-mos.md) files.
 
 ## How to recognise it
 
-Not recorded yet.
+The extension is `.mef`. At least some files are built like [DNG](../d/dng.md), so they should begin like a [TIFF](../t/tiff.md).
 
 ## Versions and variants
 
@@ -38,20 +36,16 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| ImageMagick | reads, with conditions |
-| LibRaw | decodes the picture |
+| LibRaw | decodes the picture; its camera list has the Mamiya ZD |
+| ImageMagick | reads, with the help of a raw library |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- Refer to [Cameras and Digital Image Sensors: Software](https://fileformats.archiveteam.org/wiki/Cameras_and_Digital_Image_Sensors).
-
 ## Documentation
 
-None found yet.
+None found from Mamiya.
+
+- [Mamiya on Wikipedia](https://en.wikipedia.org/wiki/Mamiya)
 
 ## Samples
 
@@ -64,19 +58,12 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [DNG](../d/dng.md) and [TIFF](../t/tiff.md): the layout is like these
+- [Leaf MOS](../l/leaf-mos.md)
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Format
-
-At least some MEF files use [DNG](../d/dng.md) format, or something similar to DNG. The first IFD (refer to [TIFF](../t/tiff.md)) contains a thumbnail image, and is expected to have three sub-IFDs. The first sub-IFD contains the full-resolution image, and the others contain reduced-resolution images.
-
-There is also an [Exif](https://fileformats.archiveteam.org/wiki/Exif) IFD. It includes a [MakerNote](https://fileformats.archiveteam.org/wiki/MakerNote) with no signature, which appears to be an integrated or embedded IFD.
+From the ArchiveTeam wiki, for at least some files. The first directory holds a small preview and points to three more. The first of those has the full picture and the other two have smaller versions. There is also an Exif part, with Mamiya's own notes stored without a signature.
 
 ## Open questions and notes
 
@@ -84,7 +71,7 @@ There is also an [Exif](https://fileformats.archiveteam.org/wiki/Exif) IFD. It i
 
 ## Sources
 
-- Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Mamiya_MEF), CC0
 - [libraw](https://github.com/LibRaw/LibRaw)
-- <https://pillow.readthedocs.io/en/latest/handbook/third-party-plugins.html>
+- Date: <https://en.wikipedia.org/wiki/Mamiya>
+- <https://www.libraw.org/supported-cameras>

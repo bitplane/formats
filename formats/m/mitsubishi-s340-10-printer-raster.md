@@ -67,7 +67,6 @@ Not written yet.
 ## Open questions and notes
 
 - writer source (netpbm ppmtomitsu.c) shows the layout
-- an easy target
 
 ## Sources
 

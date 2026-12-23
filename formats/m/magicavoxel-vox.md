@@ -6,9 +6,9 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["vox"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "~2013"
-date_basis: "estimate, with a sourced limit of <=2015"
+developers: ["ephtracy"]
+first_released: "<=2016"
+date_basis: "sourced; date of the published description"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,33 +16,39 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # MagicaVoxel VOX
 
-No description yet.
+A 3D model made of small coloured cubes ("voxels"), from MagicaVoxel, an editor by ephtracy. It describes a solid shape and not a flat picture.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins with `VOX ` (with a space), then a version number, which is 150 in the published description. The extension is `.vox`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Basic | by 18 October 2016 | Models and a palette | [ephtracy](https://github.com/ephtracy/voxel-model/blob/master/MagicaVoxel-file-format-vox.txt) |
+| Extended | not found | Adds scenes, layers, materials, cameras and colour names. The palette is always stored | [ephtracy](https://github.com/ephtracy/voxel-model/blob/master/MagicaVoxel-file-format-vox-extension.txt) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ogt_vox / dot_vox | decodes the picture |
+| MagicaVoxel | the original program |
+| [ogt_vox](https://github.com/jpaver/opengametools) (C++) | loads whole scenes |
+| [dot_vox](https://github.com/dust-engine/dot_vox) (Rust) | reads the format |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://raw.githubusercontent.com/ephtracy/voxel-model/master/MagicaVoxel-file-format-vox.txt>
+- [MagicaVoxel .vox file format](https://github.com/ephtracy/voxel-model/blob/master/MagicaVoxel-file-format-vox.txt), by the program's author
+- [Its extension](https://github.com/ephtracy/voxel-model/blob/master/MagicaVoxel-file-format-vox-extension.txt)
 
 ## Samples
 
@@ -58,13 +64,25 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Little-endian. After `VOX ` and the version comes one chunk called `MAIN`, which holds all the others. Each chunk has a four-letter name, the length of its content, the length of the chunks inside it, and then both.
+
+| Chunk | Meaning |
+|---|---|
+| `PACK` | number of models, if there are several (old files) |
+| `SIZE` | size of a model in three directions; the third is up |
+| `XYZI` | number of cubes, then four bytes for each: position and colour number |
+| `RGBA` | palette of 256 colours, where the first entry is colour 1, not 0 |
+| `nTRN`, `nGRP`, `nSHP` | how the models are placed in a scene |
+| `MATL` | materials, such as metal or glass |
+| `LAYR`, `rOBJ`, `rCAM`, `NOTE`, `IMAP` | layers, drawing settings, cameras, colour names, order of the palette |
 
 ## Open questions and notes
 
-None recorded yet.
+- The program's website could not be reached, so its first release date was not checked.
 
 ## Sources
 
-- Date: <https://github.com/ephtracy/voxel-model>
 - <https://github.com/dust-engine/dot_vox>
+- Date: [MagicaVoxel .vox file format](https://github.com/ephtracy/voxel-model/blob/master/MagicaVoxel-file-format-vox.txt)
+- [Its extension](https://github.com/ephtracy/voxel-model/blob/master/MagicaVoxel-file-format-vox-extension.txt)
+- <https://github.com/jpaver/opengametools>

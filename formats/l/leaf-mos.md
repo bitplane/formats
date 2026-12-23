@@ -64,6 +64,7 @@ A TIFF file. The full picture is in the first directory, packed as lossless JPEG
 
 ## Open questions and notes
 
+- The Pillow plugin [raw-pillow-opener](https://pypi.org/project/raw-pillow-opener/) is tied to [rawpy 0.16.0](https://pypi.org/project/rawpy/0.16.0/) from 2020, which has ready-made builds only for Python 3.6 to 3.9
 - Wikipedia says that Leaf brought out its first digital back in 1991. When this file started was not found.
 - Infinity Engine games use `.mos` for something else, according to TrID.
 

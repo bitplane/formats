@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["rys"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions"]
 ---
 
 # Mamut
 
-Mamut is a graphics program or format for the Atari line of computers. Little is known about it.
+A picture format for 8-bit Atari computers. Almost nothing is known about the program that made it.
 
 ## How to recognise it
 
-Names other tools give it: `Truevision TGA`.
+Files are exactly 3,840 bytes long and have no signature. The extension is `.rys`.
 
 ## Versions and variants
 
@@ -36,19 +36,13 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: one size, 3,840 bytes, default colours |
+| RECOIL | decodes the picture, with the computer's standard colours |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-None found yet.
+None found. RECOIL's source is the only description.
 
 ## Samples
 
@@ -64,14 +58,16 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The file holds only pixels: 160×96, two bits each, 40 bytes to a row. The colours are not in the file.
 
 ## Open questions and notes
 
-None recorded yet.
+- Tools can take these files for Truevision TGA, which they are not.
+- The program is not in the graphics section of Atarionline.pl.
 
 ## Sources
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Mamut), CC0
 - [recoil: `recoil.fu` line 16675](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L16675)
+- <https://atarionline.pl/v01/index.php?ct=utils&sub=2.%20Grafika&tg=Mamut>

@@ -68,7 +68,6 @@ Not written yet.
 ## Open questions and notes
 
 - writer source (netpbm pbmtogo.c) shows the layout
-- an easy target
 
 ## Sources
 

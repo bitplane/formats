@@ -64,6 +64,7 @@ Not written yet. It shares its signature with [Panasonic RW2](../p/panasonic-raw
 
 ## Open questions and notes
 
+- The Pillow plugin [raw-pillow-opener](https://pypi.org/project/raw-pillow-opener/) is tied to [rawpy 0.16.0](https://pypi.org/project/rawpy/0.16.0/) from 2020, which has ready-made builds only for Python 3.6 to 3.9
 - Looked in TrID, LibRaw's source and ImageMagick's format list.
 
 ## Sources

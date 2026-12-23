@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["magicDraw"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["versions"]
 ---
 
 # MagicDraw
 
-MagicDraw is a graphics program for the TRS-80.
+Black-and-white pictures from MagicDraw, a drawing program for TRS-80 computers.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The extensions are `.shr` and `.hr`. Other formats use `.shr` too.
 
 ## Versions and variants
 
@@ -36,21 +36,13 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: packed one-colour screen, 640 wide |
+| RECOIL | decodes the `.shr` picture |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [MagicDraw](http://members.iinet.net.au/~ianmav/hires/hires.htm)
+None found. RECOIL's source is the only description. A page about TRS-80 pictures by Ian Mavric, which the ArchiveTeam wiki linked, is gone.
 
 ## Samples
 
@@ -66,11 +58,11 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The picture is 640×240 with pixels twice as high as wide, one bit each, and a 1 is white. It is packed: a byte below 128 says how many plain bytes follow, and a byte of 128 or more says how often (minus 128) to repeat the next byte.
 
 ## Open questions and notes
 
-None recorded yet.
+- RECOIL does not read `.hr`, and nothing was found about it.
 
 ## Sources
 

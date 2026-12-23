@@ -46,7 +46,7 @@ No open source reader was found. Nothing here was tested by opening files.
 
 ## Documentation
 
-- Specification: <https://apps.pixlr.com/developer/pxd>
+- Specification: <https://web.archive.org/web/20150110191222/http://apps.pixlr.com/developer/pxd> (archived copy)
 - Notes: limited documentation by Pixlr; layout written up by dev-zzo
 
 ### More links
@@ -74,11 +74,11 @@ What the ArchiveTeam wiki says:
 
 ### History
 
-Pixlr was founded in 2008. It was acquired by Autodesk in 2011, then by 123RF in 2017<https://www.123rf.com/pressroom/press-20170424.php>.
+Pixlr was founded in 2008. It was acquired by Autodesk in 2011, then by 123RF in 2017<https://web.archive.org/web/20191222132407/https://www.123rf.com/pressroom/press-20170424.php> (archived copy).
 
 ### Format Specification
 
-[pixlr.com limited documentation](https://apps.pixlr.com/developer/pxd)
+[pixlr.com limited documentation](https://web.archive.org/web/20150110191222/http://apps.pixlr.com/developer/pxd) (archived copy)
 <i>
 Pixlr document format
 The pixlr format is a compressed binary format, why we choose this and not a xml/jpg ish format is due to many reasons.
@@ -142,7 +142,7 @@ end every layer
 
 - Date: <http://fileformats.archiveteam.org/wiki/Pixlr_document>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Pixlr_document), CC0
-- <https://apps.pixlr.com/developer/pxd>
+- <https://web.archive.org/web/20150110191222/http://apps.pixlr.com/developer/pxd> (archived copy)
 - <https://gist.github.com/dev-zzo/11248826>
 - <https://en.wikipedia.org/wiki/Pixlr>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Pixlr Zipped layered image)

@@ -1,14 +1,14 @@
 ---
 id: manga-studio
 name: "Manga Studio"
-also_known_as: []
+also_known_as: ["Comic Studio"]
 kinds: ["raster"]
 extensions: ["cst", "cpg"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "~2001"
-date_basis: "estimate, with a sourced limit of >=2001"
+platforms: ["Windows", "macOS"]
+developers: ["Celsys"]
+first_released: "2001"
+date_basis: "sourced; first release of the program"
 registry_ids:
   just_solve: "Manga Studio"
   pronom: []
@@ -16,44 +16,40 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["versions", "specification", "samples", "reverse engineering"]
 ---
 
 # Manga Studio
 
-Manga Studio (also known as Comic Studio and Clip Studio Paint) is a program used by artists in the creation of electronic [comics](https://fileformats.archiveteam.org/wiki/comics). Its highest-priced version creates stories which are composed of pages (the lower-priced version only creates single pages not organized into stories); a story is saved in a .cst file, while a page saved separately from a story is saved with the .cpg extension.
-
-This software originated in Japan where it was designed for manga-style comics, but current versions have features useful for American-style comics as well.
+Comic pages from Comic Studio, a drawing program by the Japanese company Celsys. It was sold in the West as Manga Studio, first by E Frontier and then by Smith Micro. A page is a `.cpg` file, and a story made of several pages has a `.cst` file. The later program Clip Studio Paint, sold for a while as "Manga Studio 5", has [its own format](../c/clip-studio-paint.md).
 
 ## How to recognise it
 
-Not recorded yet.
+The extensions are `.cpg` for a page and `.cst` for a story. No signature is known.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Comic Studio | 2001 | First release, in Japan. Early versions were for black-and-white pages with spot colours | [Wikipedia](https://en.wikipedia.org/wiki/Clip_Studio_Paint) |
+| Version 4 | not found | Full colour | [Wikipedia](https://en.wikipedia.org/wiki/Clip_Studio_Paint) |
+
+How the file format changed between versions is not known.
 
 ## What opens it
 
-No open reader for the full picture was found.
+No open reader was found.
 
 | Program | What it does |
 |---|---|
-| Clip Studio Paint (desktop, not Debut) | original program: imports .cpg pages and .cst books and exports common formats |
-
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+| Comic Studio / Manga Studio up to version 4 | the original program |
 
 ## Documentation
 
-### More links
+None found for the file format.
 
-- [Official site (Japanese)](http://www.comicstudio.net/)
-- [Official site (English)](http://manga.smithmicro.com/mangastudio5/)
-- [Wikipedia article](https://en.wikipedia.org/wiki/Manga_Studio)
-- [How To Import An Existing Page Into A Story In Manga Studio](http://mario-live.com/blog/2010/09/how-to-import-an-existing-page-into-a-story-in-manga-studio/)
-- [Importing Manga Studio 4 files](http://manga.smithmicro.com/tutorials/manga5/new/importing-manga-studio-4-files.html)
-- [Exporting A Manga Studio File into Photoshop For Colouring - Scribbles with Jonathan (video)](http://www.youtube.com/watch?v=6qR8bn5Rdg0)
+- [Clip Studio Paint on Wikipedia](https://en.wikipedia.org/wiki/Clip_Studio_Paint): covers the older programs too
 
 ## Samples
 
@@ -61,13 +57,11 @@ None recorded yet.
 
 ## Original software
 
-- Manga Studio 3.0 Debut; Windows, classic Mac or macOS not stated; full program
-- Where: Manga Studio 3.0 Debut and 4.0 EX on archive.org
-- Best starting point available: a program that writes it
+- [Manga Studio 3.0 Debut](https://archive.org/details/ms-debut), for Windows
 
 ## Related formats
 
-None recorded yet.
+- [Clip Studio Paint](../c/clip-studio-paint.md): the later program by the same company
 
 ## Technical specification
 
@@ -75,11 +69,10 @@ Not written yet.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #1041 (CLIP STUDIO PAINT document (CLIP) / Manga Studio)
+- This page used to say that Clip Studio Paint can import `.cpg` and `.cst` files. The manual page it was based on now shows something else and does not mention them, so this could not be checked.
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/Clip_Studio_Paint>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Manga_Studio), CC0
-- <https://www.clip-studio.com/site/gd_en/csp/userguide/csp_userguide/500_menu/500_menu_page_import.htm>
 - <https://archive.org/details/ms-debut>
+- Date: <https://en.wikipedia.org/wiki/Clip_Studio_Paint>

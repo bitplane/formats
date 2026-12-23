@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["til"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["Nels Anderson"]
 first_released: "1990"
 date_basis: "sourced"
 registry_ids:
@@ -16,63 +16,38 @@ registry_ids:
   loc: []
   dexvert: ["mahJonggTileSet"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Mah Jongg (Nels Anderson) tile set
 
-Mah Jongg is a computer version of the tile game Mahjong solitaire. It was developed by Nels Anderson. It runs on DOS. (Note that there are several different accepted spellings of Mahjong.)
-
-Starting with v3.3, it has a .TIL tile set format, containing graphics. It also includes a tile editor. Many custom tile sets have been made and shared.
-
-A single-tile version of TIL format also exists, used by the editor.
-
-The format is also supported by the game Tile Match, by the same author.
-
-Compare to [Mah Jongg -V-G-A- tile set](../m/mah-jongg-v-g-a-tile-set.md).
+Pictures of the tiles for Mah Jongg, a DOS solitaire game by Nels Anderson. The game comes with a tile editor, and many players made and shared their own sets. The game Tile Match by the same author uses the files too. The game [Mah Jongg -V-G-A-](../m/mah-jongg-v-g-a-tile-set.md) has a different format with the same extension.
 
 ## How to recognise it
 
-Identification of a TIL file from its contents is not impossible to do reasonably well. But it is not easy.
-
-Files are usually (but not always) exactly 33600 bytes in size. Failing that, they're usually (but not always) at least a multiple of 800 bytes in size. File sizes up to 48000 bytes (60 tiles) have been observed.
-
-There's more that can be done. Consider that the images include the edges of the tiles, which usually follow a predictable pattern. A full investigation is beyond the scope of this article.
+There is no signature. Files are usually exactly 33,600 bytes long, and nearly always a multiple of 800. Files of up to 48,000 bytes (60 tiles) are known. The extension is `.til`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Mah Jongg 3.3 | 22 March 1990 | First version with tile set files | https://fileformats.archiveteam.org/wiki/Mah_Jongg_(Nels_Anderson)_tile_set |
+
+The tile editor also uses files with a single tile.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture: draws every tile on one sheet with a fixed 16-colour palette |
+| Mah Jongg, Tile Match and Tile Maker | the original programs |
+| [deark](https://entropymine.com/deark/) | draws all tiles on one sheet |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- Mah Jongg by Nels Anderson
-  - v2.0 (1987-09-09): [mahjong3.zip](http://cd.textfiles.com/gigabytesw/010b/mahjong3.zip) (for reference; does not support TIL format)
-  - v3.3 (1990-03-22): [MJONGG33.ZIP](http://cd.textfiles.com/megarom1/GRAPHICS/MJONGG33.ZIP) (Note the TILES.COM self-extracting archive.)
-  - v4.2 (1994-09-01)
-    - [MAHJNG42.ZIP](http://cd.textfiles.com/psl/pslv2nv11/DOS/GAMES/MAHJNG42.ZIP)
-    - [At Internet Archive](https://archive.org/details/MahJongg)
-- Tile Match
-  - [v1.0](http://cd.textfiles.com/nightowl/nopv08/005A/TMATCH10.ZIP)
-  - [v1.2](http://cd.textfiles.com/nightowl/nogames3/010a/tmatch12.zip)
-- Tile Maker - Usually included with Mah Jongg and Tile Match.
-- [deark](https://entropymine.com/deark/)
-
 ## Documentation
 
-### More links
-
-- [Mahjong solitaire](https://en.wikipedia.org/wiki/Mahjong_solitaire)
+None found from the author. The layout below comes from the ArchiveTeam wiki.
 
 ## Samples
 
@@ -82,25 +57,21 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Mah Jongg 3.3](http://cd.textfiles.com/megarom1/GRAPHICS/MJONGG33.ZIP) (1990), with tiles in a self-extracting `TILES.COM`
+- [Mah Jongg 4.2](http://cd.textfiles.com/psl/pslv2nv11/DOS/GAMES/MAHJNG42.ZIP) (1994), also [on archive.org](https://archive.org/details/MahJongg)
+- Tile Match [1.0](http://cd.textfiles.com/nightowl/nopv08/005A/TMATCH10.ZIP) and [1.2](http://cd.textfiles.com/nightowl/nogames3/010a/tmatch12.zip)
+
+Tile Maker, the editor that writes these files, usually comes with both games.
 
 ## Related formats
 
-None recorded yet.
+- [Mah Jongg -V-G-A- tile set](../m/mah-jongg-v-g-a-tile-set.md): another game, another format
 
 ## Technical specification
 
-Not written yet.
+The file is a row of tiles, normally 42. Each has 40×40 pixels in 16 colours and takes 800 bytes. The colours are fixed and are not in the file.
 
-What the ArchiveTeam wiki says:
-
-### Format details
-
-TIL is a seemingly simple uncompressed format, consisting entirely of a sequence of 800-byte 40x40-pixel tile images. There are normally 42 such images. The images use a predefined 16-color palette, not contained in the file.
-
-A complication is that the first 21-ish bytes of the file are overloaded. They may be graphical data, or they may be a "name" field, possibly depending on whether the first byte of the file is 0.
-
-Technical minutiae: The tile editor, and the Tile Match game, think the name field is 21 bytes in size. The Mah Jongg game thinks it's 22 bytes, with the last byte ignored. If the field is deemed to be present, bytes replaced by it are rendered graphically as if they were 0. Pathological files exist whose first byte is not 0, but which are not intended to have a name field.
+The first 21 or 22 bytes can hold a name instead of pixels. This seems to be so when the first byte is not 0, but some files break the rule. The programs then draw the replaced pixels as 0. The editor and Tile Match count 21 bytes, while Mah Jongg counts 22 and ignores the last.
 
 ## Open questions and notes
 

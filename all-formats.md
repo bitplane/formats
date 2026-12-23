@@ -527,7 +527,6 @@
 | ?1990 | [KONTRON](formats/k/kontron.md) | img | scientific or geospatial | open tool |
 | ~1990 | [KrisCard COM](formats/k/kriscard-com.md) | com | raster | nothing found |
 | 1990 | [Mah Jongg (Nels Anderson) tile set](formats/m/mah-jongg-nels-anderson-tile-set.md) | til | game graphics, sprite or bitmap font | open tool |
-| ~1990 | [MAKIchan Graphics](formats/m/makichan-graphics.md) | mag max mki | raster | open tool |
 | ~1990 | [MATLAB MAT-file image](formats/m/matlab-mat-file-image.md) | mat | scientific or geospatial | library |
 | ~1990 | [Maya IFF](formats/m/maya-iff.md) | iff tdi | raster | open tool |
 | <=1990 | [MegaPaint BLD](formats/m/megapaint-bld.md) | bld | raster | open tool |
@@ -641,6 +640,7 @@
 | 1991 | [KiSS CEL](formats/k/kiss-cel.md) | cel kcf | game graphics, sprite or bitmap font | open tool |
 | 1991 | [Kodak DCR](formats/k/kodak-dcr.md) | dcr | camera raw | library |
 | 1991 | [LEONARD's Sketch](formats/l/leonard-s-sketch.md) | ogf | vector | nothing found |
+| <=1991 | [MAKIchan Graphics](formats/m/makichan-graphics.md) | mag max mki | raster | open tool |
 | ~1991 | [Mapletown Network](formats/m/mapletown-network.md) | ml1 mx1 nl3 | raster | open tool |
 | ~1991 | [NEOchrome Master](formats/n/neochrome-master.md) | neo rst | raster | open tool |
 | <=1991 | [NIFF (xloadimage)](formats/n/niff-xloadimage.md) | niff | raster | open tool |
@@ -910,7 +910,7 @@
 | 1994 | [KeyCAD Complete](formats/k/keycad-complete.md) | kcf | vector | nothing found |
 | ~1994 | [Liberty IM](formats/l/liberty-im.md) | im | raster | nothing found |
 | 1994 | [Ludek Maker](formats/l/ludek-maker.md) | ldm | vector | open tool |
-| ~1994 | [Male MRI / Male Normal CT slices (XnView names)](formats/m/male-mri-male-normal-ct-slices.md) | pd t1 t2 fre | scientific or geospatial | closed program only |
+| 1994 | [Male MRI / Male Normal CT slices (XnView names)](formats/m/male-mri-male-normal-ct-slices.md) | pd t1 t2 fre | scientific or geospatial | closed program only |
 | ~1994 | [MZM](formats/m/mzm.md) | mzm | text or character art | open tool |
 | 1994 | [Need for Speed FAM / QFS](formats/n/need-for-speed-fam-qfs.md) | fam qfs | texture | open tool |
 | ~1994 | [NeoBook Cartoon](formats/n/neobook-cartoon.md) | car | animation | PNGCrushCS only |
@@ -1329,7 +1329,6 @@
 | ~2000 | [Leaf MOS](formats/l/leaf-mos.md) | mos | camera raw | library |
 | ~2000 | [Li-Cor L2D](formats/l/li-cor-l2d.md) | l2d scn tif | scientific or geospatial | open tool |
 | <=2000 | [Magick Persistent Cache](formats/m/magick-persistent-cache.md) | mpc cache | raster | library |
-| ~2000 | [Matrix Orbital LCD bitmap](formats/m/matrix-orbital-lcd-bitmap.md) |  | raster | nothing found |
 | ?2000 | [Maw-Ware textures](formats/m/maw-ware-textures.md) | mtx | texture | PNGCrushCS only |
 | ~2000 | [MonkeyCard](formats/m/monkeycard.md) | pdb | raster | closed program only |
 | ~2000 | [MonkeyLogo](formats/m/monkeylogo.md) | pdb | raster | closed program only |
@@ -1378,7 +1377,7 @@
 | <=2001 | [KIFF](formats/k/kiff.md) | kif kiff | raster | nothing found |
 | ~2001 | [Leveller heightfield](formats/l/leveller-heightfield.md) | ter hf | scientific or geospatial | open tool |
 | 2001 | [LSS16](formats/l/lss16.md) | lss 16 | raster | open tool |
-| ~2001 | [Manga Studio](formats/m/manga-studio.md) | cst cpg | raster | nothing found |
+| 2001 | [Manga Studio](formats/m/manga-studio.md) | cst cpg | raster | nothing found |
 | <=2001 | [Mindjongg tileset](formats/m/mindjongg-tileset.md) | ipg | game graphics, sprite or bitmap font | open tool |
 | 2001 | [Minolta MRW](formats/m/minolta-mrw.md) | mrw | camera raw | library |
 | 2001 | [MJ2](formats/m/mj2.md) | mj2 mjp2 | animation | open tool |
@@ -1445,6 +1444,7 @@
 | <=2003 | [Just Buttons BTN](formats/j/just-buttons-btn.md) | btn | vector | nothing found |
 | <=2003 | [LSM](formats/l/lsm.md) | lsm | scientific or geospatial | library |
 | ~2003 | [Malie GF bitmap](formats/m/malie-gf-bitmap.md) | mgf | raster | open tool |
+| <=2003 | [Matrix Orbital LCD bitmap](formats/m/matrix-orbital-lcd-bitmap.md) |  | raster | nothing found |
 | ~2003 | [MDI](formats/m/mdi.md) | mdi | document, catalogue or container | nothing found |
 | ~2003 | [MMS Composer MCF](formats/m/mms-composer-mcf.md) | mcf | document, catalogue or container | nothing found |
 | 2003 | [NIfTI-1](formats/n/nifti-1.md) | nii hdr img | scientific or geospatial | open tool |
@@ -1641,7 +1641,6 @@
 | 2013? | [DM4](formats/d/dm4.md) | dm4 | scientific or geospatial | open tool |
 | 2013 | [KEA image](formats/k/kea-image.md) | kea | scientific or geospatial | open tool |
 | <=2013 | [Kolor Raw](formats/k/kolor-raw.md) | kro | raster | open tool |
-| ~2013 | [MagicaVoxel VOX](formats/m/magicavoxel-vox.md) | vox | game graphics, sprite or bitmap font | open tool |
 | ~2013 | [Nitrogen Fingers Text](formats/n/nitrogen-fingers-text.md) | nft | text or character art | open tool |
 | 2013 | [OpenEXR deep / multipart (v2)](formats/o/openexr-deep-multipart.md) | exr | raster | open tool |
 | 2013 | [PDS4](formats/p/pds4.md) | xml | scientific or geospatial | open tool |
@@ -1681,6 +1680,7 @@
 | <=2016 | [Leica LOF / XLEF](formats/l/leica-lof-xlef.md) | lof xlef | scientific or geospatial | open tool |
 | 2016 | [Lepton](formats/l/lepton.md) | lep ujg | raster | library |
 | 2016 | [Mad Studio](formats/m/mad-studio.md) | gr0 gr1 gr2 gr3 an2 an4 an5 tl4 mpl msl | raster | open tool |
+| <=2016 | [MagicaVoxel VOX](formats/m/magicavoxel-vox.md) | vox | game graphics, sprite or bitmap font | open tool |
 | ~2016 | [MyDraw](formats/m/mydraw.md) | ndx ndb ndtx nlx nlb | vector | nothing found |
 | 2016 | [Perfect Pix](formats/p/perfect-pix.md) | eve odd pph | raster | open tool |
 | ~2017 | [Commodore VIC-20 MINIPAINT](formats/c/commodore-vic-20-minipaint.md) | mg | raster | open tool |
@@ -1844,6 +1844,7 @@
 - CUT: see [Atari 8-bit Cut Creator](formats/a/atari-8-bit-cut-creator.md)
 - ColorSTar BIL: see [Atari ST ColorSTar / MonoSTar](formats/a/atari-st-colorstar-monostar.md)
 - ColorSTar OBJ: see [Atari ST ColorSTar / MonoSTar](formats/a/atari-st-colorstar-monostar.md)
+- Comic Studio: see [Manga Studio](formats/m/manga-studio.md)
 - Composite File Management System: see [Kai's Power Tools](formats/k/kai-s-power-tools.md)
 - Corel pattern preview: see [CorelDRAW](formats/c/coreldraw.md)
 - CorelFlow preview: see [Corel Gallery](formats/c/corel-gallery.md)
@@ -1947,12 +1948,15 @@
 - Leica Image File Format: see [Leica LIF](formats/l/leica-lif.md)
 - Leica Object Format: see [Leica LOF / XLEF](formats/l/leica-lof-xlef.md)
 - Lotus PIC: see [Lotus 1-2-3 Chart](formats/l/lotus-1-2-3-chart.md)
+- MAT-file: see [MATLAB MAT-file image](formats/m/matlab-mat-file-image.md)
 - MCM: see [Atari 8-bit Multi Color Map (MCM)](formats/a/atari-8-bit-multi-color-map.md)
 - MD GEL: see [Amersham Biosciences Gel](formats/a/amersham-biosciences-gel.md)
 - MGA: see [Atari MGA](formats/a/atari-mga.md)
 - MGF: see [Atari ST GEMView MGF](formats/a/atari-st-gemview-mgf.md)
+- ML1: see [Mapletown Network](formats/m/mapletown-network.md)
 - MSX2 YPIC: see [PIC (Yanagisawa)](formats/p/pic-yanagisawa.md)
 - MXPaint: see [Ability Photopaint APX](formats/a/ability-photopaint-apx.md)
+- MaxonCAD 2: see [MaxonCAD (Amiga)](formats/m/maxoncad.md)
 - MegaTIFF: see [PHOTOMOD Raster File](formats/p/photomod-raster-file.md)
 - Micro Illustrator: see [Koala MicroIllustrator](formats/k/koala-microillustrator.md)
 - Micrografx FlowCharter: see [ABC FlowCharter chart](formats/a/abc-flowcharter-chart.md)
@@ -1962,6 +1966,7 @@
 - Molecular Dynamics GEL: see [Amersham Biosciences Gel](formats/a/amersham-biosciences-gel.md)
 - MonoSTar OBJ: see [Atari ST ColorSTar / MonoSTar](formats/a/atari-st-colorstar-monostar.md)
 - NEC PC-88 VA PIC: see [PIC (Yanagisawa)](formats/p/pic-yanagisawa.md)
+- NL3: see [Mapletown Network](formats/m/mapletown-network.md)
 - NLQ: see [Atari 8-bit Daisy-Dot font](formats/a/atari-8-bit-daisy-dot-font.md)
 - NOAA L1B: see [AVHRR NOAA Level 1b](formats/a/avhrr-noaa-level-1b.md)
 - NTF: see [Knight Online FTN](formats/k/knight-online-ftn.md)
@@ -2022,6 +2027,8 @@
 - VT100 animation: see [ANSIMation](formats/a/ansimation.md)
 - VectorDrawable: see [Android VectorDrawable](formats/a/android-vectordrawable.md)
 - Virtual Reality Studio: see [3D Construction Kit graphics](formats/0-9/3d-construction-kit-graphics.md)
+- Visible Human Project CT and MRI images: see [Male MRI / Male Normal CT slices (XnView names)](formats/m/male-mri-male-normal-ct-slices.md)
+- Visible Man: see [Male MRI / Male Normal CT slices (XnView names)](formats/m/male-mri-male-normal-ct-slices.md)
 - Visualizer PIC: see [Atari 8-bit Visualizer](formats/a/atari-8-bit-visualizer.md)
 - Vivid IMG: see [Alias PIX](formats/a/alias-pix.md)
 - Windows Media Photo: see [JPEG XR](formats/j/jpeg-xr.md)

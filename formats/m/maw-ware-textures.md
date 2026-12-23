@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "samples"]
 ---
 
 # Maw-Ware textures
 
-No description yet.
+A simple picture for 3D graphics, known only from XnView's format list. Nothing was found about Maw-Ware or its programs.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins with `69 00 00 00`, which is not enough to be sure. The extension is `.mtx`.
 
 ## Versions and variants
 
@@ -36,16 +36,14 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: layout from: XnView's converter; no sample seen; own claims: written files checked with XnView |
-| XnView | named in its format list, depth unknown |
-
-PNGCrushCS says its layout came from: XnView's converter.
+| [PNGCrushCS](https://github.com/Hawkynt/PNGCrushCS/tree/main/Hawkynt.FileFormats.Images/Formats/MawWareTexture) (C#) | has a reader and a writer |
+| XnView | reads it, according to PNGCrushCS |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found.
 
 ## Samples
 
@@ -61,7 +59,18 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+The only source is PNGCrushCS. Its author had no real file, and worked the layout out by giving XnView made-up files to see which ones it accepted. Little-endian:
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 4 | `69 00 00 00` |
+| 4 | 4 | width |
+| 8 | 4 | height |
+| 12 | 4 | bytes per pixel: 1 (grey), 3 (red, green, blue) or 4 (one more, meaning unknown) |
+| 16 | 4 | not known |
+| 20 | | pixels, from the top, not packed |
+
+XnView also accepts 2 bytes per pixel, but how those are to be read is not known.
 
 ## Open questions and notes
 

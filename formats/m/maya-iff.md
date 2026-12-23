@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["iff", "tdi"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Alias", "Autodesk"]
 first_released: "~1990"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,51 +16,39 @@ registry_ids:
   loc: []
   dexvert: ["mayaIFF"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions"]
 ---
 
 # Maya IFF
 
-Maya IFF is a raster image file format associated with Autodesk Maya graphics software, originally developed by Alias Systems. It uses a variant of the [IFF](https://fileformats.archiveteam.org/wiki/IFF) container format.
-
-It may also be known as TDI Explore (Thompson Digital Image) format.
+The picture format of Maya, a 3D program that was first made by Alias and now belongs to Autodesk. It can hold colours, transparency and depth. It is a variant of the Amiga's [IFF](https://fileformats.archiveteam.org/wiki/IFF) system, but is not the same as the Amiga picture format. It is also known as the TDI Explore format.
 
 ## How to recognise it
 
-Some or all Maya IFF files contain ASCII strings "`FOR4`", "`CIMG`", and "`BMHD`" near the beginning of the file.
+Begins with `FOR4`, then a length, then `CIMG`. The extensions are `.iff` and `.tdi`. Amiga pictures with the same extension begin with `FORM`.
 
 Names other tools give it: `Alias Maya Image File`, `Maya IFF bitmap`, `Maya/TDI Explore :tdi:`.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| Maya IFF Image File | not given | [fmt/1169](https://pronom.nationalarchives.gov.uk/fmt/1169) |
+PRONOM lists one kind, [fmt/1169](https://pronom.nationalarchives.gov.uk/fmt/1169). No list of versions was found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| OIIO | decodes the picture: tiled files with colour and depth; files without tiles refused |
+| OpenImageIO | reads and writes files with tiles, plain or with run lengths; a depth channel is read along with the colours, but not on its own |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-
 ## Documentation
 
-### More links
+None found that is still open to the public.
 
-- [Autodesk Maya](https://en.wikipedia.org/wiki/Autodesk_Maya)
-- [Autodesk Maya web site](http://www.autodesk.com/products/autodesk-maya/overview)
+- [OpenImageIO: IFF](https://openimageio.readthedocs.io/en/latest/builtinplugins.html#iff)
+- OpenImageIO's source names its own sources: a PDF of Maya's "File Formats" manual on a University of Washington server, which now needs a login, and the Affine Toolkit by Thomas E. Burge.
 
 ## Samples
 
@@ -72,11 +60,21 @@ None recorded yet.
 
 ## Related formats
 
-- [Maya scene](https://fileformats.archiveteam.org/wiki/Maya_scene)
+- [ILBM](../i/ilbm.md): the Amiga picture format, which uses the same extension
+- [Maya icons / swatches](../m/maya-icons-swatches.md)
 
 ## Technical specification
 
-Not written yet.
+From OpenImageIO's source. Big-endian blocks, each with a four-letter name and a length, as in IFF.
+
+| Block | Meaning |
+|---|---|
+| `FOR4` … `CIMG` | the whole picture |
+| `TBHD` | width, height, kinds of channels, bits per value, number of tiles, packing (0 = none, 1 = run lengths) |
+| `AUTH`, `DATE` | who made it, and when |
+| `FOR4` … `TBMP` | the pixels |
+| `RGBA` | one tile: its four edges, then the colours |
+| `ZBUF` | the same for depth |
 
 ## Open questions and notes
 
@@ -88,3 +86,6 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Maya_IFF), CC0
 - [oiio: `src/iff.imageio/iffinput.cpp`](https://github.com/AcademySoftwareFoundation/OpenImageIO/blob/3aa2025971b79c644a14ff031d049bf1a44dbd5b/src/iff.imageio/iffinput.cpp)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 144
+- <https://openimageio.readthedocs.io/en/latest/builtinplugins.html>
+- [oiio: `src/iff.imageio/iff_pvt.h`](https://github.com/AcademySoftwareFoundation/OpenImageIO/blob/3aa2025971b79c644a14ff031d049bf1a44dbd5b/src/iff.imageio/iff_pvt.h)
+- [TrID definitions](https://mark0.net/soft-trid-deflist.html)
