@@ -1,12 +1,12 @@
 ---
 id: canon-navigator-fax
 name: "Canon Navigator Fax"
-also_known_as: []
+also_known_as: ["CAN"]
 kinds: ["fax or scanned page"]
 extensions: ["can"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Canon"]
 first_released: "~1993"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # Canon Navigator Fax
 
-No description yet.
+By its name, fax pages from Canon Navigator. Only a line in XnView's format list was found about it.
 
 ## How to recognise it
 
-Not recorded yet.
+Not found. The extension is `.can`.
 
 ## Versions and variants
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [CCITT Group 3](../c/ccitt-group-3.md): the usual packing of fax pages; whether it is used here was not found
 
 ## Technical specification
 
@@ -62,8 +62,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- PNGCrushCS's CanonNavFax entry uses a made-up "CNFX" header
-- not credited
+- PNGCrushCS has an entry for the format whose signature `CNFX` has no source, so it is not used here.
 
 ## Sources
 

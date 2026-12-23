@@ -1,12 +1,12 @@
 ---
 id: calamus-vector-document
 name: "Calamus vector document (CVD)"
-also_known_as: []
+also_known_as: ["CVD"]
 kinds: ["vector"]
 extensions: ["cvd"]
 mime_types: []
 platforms: ["Atari ST"]
-developers: []
+developers: ["DMC GmbH"]
 first_released: "~1990"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["calamusVectorDocument"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # Calamus vector document (CVD)
 
-No description yet.
+Drawings kept with a document of Calamus, a desktop publishing program for the Atari ST.
 
 ## How to recognise it
 
-Not recorded yet.
+The file starts with the text `DMC CALAMUS  CVD`. The extension is `.cvd`.
 
 ## Versions and variants
 
@@ -48,12 +48,12 @@ None found yet.
 
 - Calamus 1.09n (1990); Atari ST; full program
 - Where: DMC Calamus 1.09n is on archive.org
-- Best starting point available: a program that writes it
 - Remark: whether this version writes .CVD was not checked
 
 ## Related formats
 
-- Calamus Vector Graphic (CVG)
+- [Calamus Vector Graphic](../c/calamus-vector-graphic.md): a drawing format of the same program that has a reader; how much they share was not found
+- [Calamus Raster Graphic](../c/calamus-raster-graphic.md)
 
 ## Technical specification
 
@@ -61,11 +61,11 @@ Not written yet.
 
 ## Open questions and notes
 
-- begins "DMC CALAMUS  CVD"
-- a sister of the Calamus Vector Graphic (.cvg), which is readable, so much may be shared
+- The program's page files (`.cdk`) start `DMC CALAMUS`, then `CDK` at offset 13.
 
 ## Sources
 
 - Date: no source
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Calamus Vector Document)
 - <https://archive.org/details/dmc-calamus-v1.09n>
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `Calamus Vector Document`

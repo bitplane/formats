@@ -6,7 +6,7 @@ kinds: ["text or character art"]
 extensions: ["com"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["sMAUG"]
 first_released: "1996"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["samples"]
 ---
 
 # SMAUG ANSI Executable
@@ -26,27 +26,19 @@ sMAUG ANSI Executable (stylized as "sMAUG ANSi^eXeCUTABLe"), or ANSI2COM, is a D
 
 ## How to recognise it
 
-The ASCII signature "`sMAUG!`" appears at offset 2 of a generated COM file, but as that is the name of the organization, not the format, it might not be unique to this format.
-
-For v1.0 at least, the first 500+ bytes always seem to be the same. The substring "`ANSi^eXECuTABLe`" appears at offset 403, for example.
+Files start with `EB 09` and `sMAUG!`. That is only the group's name, so other programs of theirs may start the same way. In version 1.0, the first 500 bytes or so always seem to be the same, with the text "`ANSi^eXECuTABLe`" at 403. From the wiki and TrID.
 
 ## Versions and variants
 
-None recorded yet.
+Only version 1.0 is known.
 
 ## What opens it
 
-No open reader for the full picture was found.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [sMAUG ANSi^eXeCUTABLe v1.0](https://www.sac.sk/download/utiltext/smg-anse.zip)
+The file is a DOS program and shows the picture when it is run. No reader that takes the picture out was found.
 
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
@@ -59,11 +51,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [ANSI Art](../a/ansi-art.md): what goes in
 
 ## Technical specification
 
-Not written yet.
+A small program with the ANSI art behind it. How the text is stored was not found.
 
 ## Open questions and notes
 
@@ -73,3 +65,4 @@ None recorded yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/SMAUG_ANSI_Executable>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/SMAUG_ANSI_Executable), CC0
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html)

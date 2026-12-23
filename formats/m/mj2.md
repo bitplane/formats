@@ -54,7 +54,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-- [OpenJPEG samples](http://www.openjpeg.org/index.php?menu=samples) → [Speedway.mj2](http://www.openjpeg.org/samples/Speedway.mj2)
+- [OpenJPEG samples](http://www.openjpeg.org/index.php?menu=samples) ([archived copy](https://web.archive.org/web/20070426031455/http://www.openjpeg.org:80/index.php?menu=samples)) → [Speedway.mj2](http://www.openjpeg.org/samples/Speedway.mj2)
 - [dexvert samples: motionJPEG2000](https://sembiance.com/fileFormatSamples/video/motionJPEG2000/)
 
 ## Original software

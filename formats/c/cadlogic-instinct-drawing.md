@@ -6,7 +6,7 @@ kinds: ["vector"]
 extensions: ["dp"]
 mime_types: []
 platforms: ["not stated"]
-developers: []
+developers: ["Cadlogic"]
 first_released: ""
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["cadlogicInstinctDrawing"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # Cadlogic Instinct drawing
 
-No description yet.
+Drawings from Instinct, a drawing program by Cadlogic.
 
 ## How to recognise it
 
-Not recorded yet.
+The file starts with the text `; DP ver. `. The extension is `.dp`.
 
 ## Versions and variants
 
@@ -46,11 +46,11 @@ None found yet.
 
 ## Original software
 
-- Best starting point available: nothing found yet
+None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None found yet.
 
 ## Technical specification
 
@@ -58,10 +58,10 @@ Not written yet.
 
 ## Open questions and notes
 
-- seems to be readable text: begins "
-- DP ver." and names layers and grids
+- The files seem to be plain text. TrID found the words `LAYER 1 STANDARD` in all of its 7 files.
 
 ## Sources
 
 - Date: no source
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Cadlogic Instinct Drawing)
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `Cadlogic Instinct Drawing`

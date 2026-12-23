@@ -52,7 +52,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [SGX-Specs.lha](http://aminet.net/package/docs/misc/SGX-Specs) → FormatSpecs: The SGX Graphics File Format, V4.2, 2009-04-06
-- [SVG Version 3 draft, 2007-04-17](http://ivop.free.fr/multimediawiki/svg-specs.txt)
+- [SVG Version 3 draft, 2007-04-17](https://web.archive.org/web/20151028085724/http://ivop.free.fr/multimediawiki/svg-specs.txt) (archived copy)
 - [SVG Version 1 draft, 1997-01-03](http://cd.textfiles.com/amigama/amigama199807/Datatypes/akSVG-Datatype/Docs/FormatSpecs)
 - [SVG Version 1, 1995-09-24](http://cd.textfiles.com/amigaacs/amigaacs02/Utilities/Shareware/Workbench/DataTypes/akSVG/Docs/FormatSpecs.txt)
 

@@ -16,27 +16,27 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # Skantek SKN
 
-No description yet.
+A scanned page or fax in black and white. The name is in XnView's format list. Who made the format was not found.
 
 ## How to recognise it
 
-Not recorded yet.
+PNGCrushCS expects `FF FF 00 01 FF FF FF FE FF FD 00 00` at the start.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: Group 4 pages; own claims: written files checked with XnView |
+| PNGCrushCS | reads and writes; its author says that written files were checked with XnView |
 | XnView | named in its format list, depth unknown |
 
 PNGCrushCS says its layout came from: not stated.
@@ -45,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found. [NConvert's page](https://www.xnview.com/en/nconvert/) only gives the name.
 
 ## Samples
 
@@ -57,11 +57,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+This layout comes only from PNGCrushCS, which does not say what it was worked out from. The header has 740 bytes. The height is at 732 and the width at 736. The page follows with CCITT Group 4 compression, and the bits of each byte are in reverse order.
 
 ## Open questions and notes
 

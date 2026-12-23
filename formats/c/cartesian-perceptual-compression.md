@@ -1,14 +1,14 @@
 ---
 id: cartesian-perceptual-compression
 name: "Cartesian Perceptual Compression"
-also_known_as: []
+also_known_as: ["CPC"]
 kinds: ["raster"]
 extensions: ["cpi", "cpc"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "~1993"
-date_basis: "unsourced estimate"
+developers: ["Cartesian Products"]
+first_released: "~1997"
+date_basis: "estimate, with a sourced limit of <=1997"
 registry_ids:
   just_solve: "Cartesian Perceptual Compression"
   pronom: ["fmt/727"]
@@ -16,7 +16,7 @@ registry_ids:
   loc: ["fdd000007"]
   dexvert: []
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "reverse engineering"]
 ---
 
@@ -44,13 +44,11 @@ No open reader for the full picture was found.
 |---|---|
 | Cartesian CPC Tool (Windows, closed; reading and converting is free) | original program: converts CPC to TIFF |
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
 ## Documentation
 
+- [CPC Technical Information](http://www.cartesianinc.com/Tech/) by the maker; tells what it does, not how a file is built
+- [CPC Tool User's Guide](https://www.cartesianinc.com/Help/CPCTool-Doc.html), version 5.2
 ### More links
-
-- [CPC Technical Information](http://www.cartesianinc.com/Tech/)
 - [Cartesian Products, Inc.](http://www.cartesianinc.com/)
 - [Wikipedia article](https://en.wikipedia.org/wiki/Cartesian_Perceptual_Compression)
 
@@ -61,13 +59,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Original software
 
 - CPC Tool; Windows 32-bit; free to unpack; packing on an evaluation licence of up to 1,000 pages
-- Where: no copy found by title on archive.org
 - Exports: CPC Tool writes TIFF, CALS and JEDMICS
-- Best starting point available: a program that writes it
 
 ## Related formats
 
-None recorded yet.
+- [CCITT Group 4](../c/ccitt-group-4.md): the usual packing for scanned pages, which it was made to beat
 
 ## Technical specification
 
@@ -80,7 +76,7 @@ Not written yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Wikipedia](https://en.wikipedia.org/wiki/Cartesian_Perceptual_Compression) (JSTOR changed its archive to it in 1997)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Cartesian_Perceptual_Compression), CC0
 - <https://www.cartesianinc.com/Help/CPCTool-Doc.html>
 - <https://en.wikipedia.org/wiki/Cartesian_Perceptual_Compression>

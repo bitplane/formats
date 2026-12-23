@@ -1,12 +1,12 @@
 ---
 id: calamus-raster-graphic
 name: "Calamus Raster Graphic"
-also_known_as: []
+also_known_as: ["CRG"]
 kinds: ["raster"]
 extensions: ["crg"]
 mime_types: []
 platforms: ["Atari ST/STE"]
-developers: []
+developers: ["DMC GmbH", "invers Software"]
 first_released: "~1987"
 date_basis: "sourced"
 registry_ids:
@@ -16,15 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["crg", "delmPaint"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["original software"]
 ---
 
 # Calamus Raster Graphic
 
-Calamus Raster Graphic (CRG) is a graphics format associated with the [Calamus](https://fileformats.archiveteam.org/wiki/Calamus) desktop publishing software by invers Software. At least some CRG images are compressed using a simple [run-length encoding](https://fileformats.archiveteam.org/wiki/run-length_encoding) scheme.
-
-Refer to [Calamus](https://fileformats.archiveteam.org/wiki/Calamus) for more information about the software, and related formats.
+A black and white picture of the desktop publishing program Calamus for the Atari ST. DMC first released the program in 1987; invers Software took it over in 1997.
 
 ## How to recognise it
 
@@ -34,7 +32,7 @@ Names other tools give it: `Calamus Raster Graphic bitmap`, `deark: crg`, `Calam
 
 ## Versions and variants
 
-None recorded yet.
+One version is known.
 
 ## What opens it
 
@@ -47,18 +45,14 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) (Does not seem to work perfectly.)
-- [deark](https://entropymine.com/deark/) supports some CRG files
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
-None found yet.
+- [deark: `misc2.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c), module `crg`
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeCrg`
 
 ## Samples
 
@@ -72,7 +66,8 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Calamus Vector Graphic](../c/calamus-vector-graphic.md): drawings of the same program
+- [Calamus document](../c/calamus-vector-document.md)
 
 ## Technical specification
 
@@ -127,3 +122,4 @@ None recorded yet.
 - [dexvert: `src/format/image/crg.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/crg.js)
 - [recoil: `recoil.fu` line 12500](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L12500)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 84
+- [Wikipedia: Calamus](https://en.wikipedia.org/wiki/Calamus_%28software%29)

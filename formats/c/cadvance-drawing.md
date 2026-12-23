@@ -6,7 +6,7 @@ kinds: ["vector"]
 extensions: ["vwf", "bin"]
 mime_types: []
 platforms: ["DOS and Windows"]
-developers: []
+developers: ["F I T Inc."]
 first_released: "~1986"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["cadvanceDrawing"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # CADVANCE drawing
 
-No description yet.
+Drawings from CADVANCE, a drawing program for building plans and technical drawings on DOS and Windows.
 
 ## How to recognise it
 
-Not recorded yet.
+The file starts with the text `F I T, Inc.` and spaces, and the text `.VWF` comes later. The extension is `.vwf`.
 
 ## Versions and variants
 
@@ -48,12 +48,11 @@ None found yet.
 
 - CADVANCE; DOS, Windows
 - Exports: DWG and DXF
-- Best starting point available: nothing found yet
 - Remark: the archive.org item recorded before is Japanese circuit-board software
 
 ## Related formats
 
-None recorded yet.
+None found yet.
 
 ## Technical specification
 
@@ -61,10 +60,11 @@ Not written yet.
 
 ## Open questions and notes
 
-- begins with a text line naming F I T, Inc. and the file version
+None recorded yet.
 
 ## Sources
 
 - Date: no source
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (CADVANCE drawing)
 - <https://www.file-extensions.org/extension/vwf>
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `CADVANCE drawing`

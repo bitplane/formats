@@ -16,25 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["slowScanTelevision"]
 opened_by: "library"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["original software"]
 ---
 
 # Slow-scan television
 
-Slow-scan television is an image file format whose origin is unclear but it might originate from Ham Radio Deluxe first released in 2003. It's undoubtedly related to the Slow-scan television (SSTV) image transmission method used in amateur radio. SSTV can be described as an analogue protocol and digital data is often converted directly into a sound file (such as WAV).
-
-Its name is punctuated and capitalized in various ways, sometimes with a capital V: "Slow Scan TeleVision". It might also be called HRZ.
-
-The image format is a simple RGB [raw bitmap](../r/raw-bitmap.md) format. The image dimensions are 256×240 pixels. A file is 184320 bytes in size.
+A plain picture file of 256x240 pixels in RGB, called HRZ. The name comes from slow-scan television, a way to send still pictures over amateur radio. Who made the file format is not known.
 
 ## How to recognise it
 
-Names other tools give it: `Slow Scan Television :hrz:`.
+No signature. The file is always 184,320 bytes long.
 
 ## Versions and variants
 
-None recorded yet.
+Only one version is known.
 
 ## What opens it
 
@@ -50,16 +46,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 Not all of these have been checked against the table above.
 
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick) (format named "HRZ")
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 - [Rest7 Online Image Converter](http://imageconverter.rest7.com/)
 
 ## Documentation
 
-### More links
-
-- [Slow-scan television](https://en.wikipedia.org/wiki/Slow-scan_television)
+None found. The layout comes from ImageMagick.
 
 ## Samples
 
@@ -71,15 +63,16 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Raw bitmap](../r/raw-bitmap.md)
 
 ## Technical specification
 
-Not written yet.
+Red, green and blue, one byte each, top line first. ImageMagick reads the values as 0 to 63, a quarter of the usual range. There is no compression.
 
 ## Open questions and notes
 
 - one fixed size, 256 by 240
+- The wiki says that the format may come from Ham Radio Deluxe of 2003, but also that it existed by 1992. Both cannot be right.
 
 ## Sources
 

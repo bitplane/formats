@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["dap"]
 mime_types: []
-platforms: ["Atari 8-bit VBXE"]
+platforms: ["Atari 8-bit"]
 developers: []
 first_released: "~2009"
 date_basis: "unsourced estimate"
@@ -16,27 +16,27 @@ registry_ids:
   loc: []
   dexvert: ["dap"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # SlideShow for VBXE
 
-SlideShow for VBXE is a graphics program for the Atari ST.
+A picture format for the VBXE, a graphics board for Atari 8-bit computers. The wiki names a program called SlideShow for VBXE.
 
 ## How to recognise it
 
-Files are exactly 77568 bytes long.
+No signature. The file is always 77,568 bytes long.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: one size, 320 by 240 in 256 colours |
+| RECOIL | reads; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -45,11 +45,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
-None found yet.
+- [Atariki: VBXE](https://atariki.krap.pl/index.php/VBXE) (Polish), about the board
 
 ## Samples
 
@@ -61,18 +60,19 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+320x240 pixels, one byte each, top line first. The palette of 256 colours follows: all red values, then all green, then all blue. From [RECOIL's `recoil.fu`, line 20594](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L20594).
 
 ## Open questions and notes
 
-None recorded yet.
+- The wiki calls it a program for the Atari ST. The VBXE is a board for the 8-bit Atari computers.
 
 ## Sources
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/SlideShow_for_VBXE), CC0
 - [recoil: `recoil.fu` line 20594](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L20594)
+- <https://atariki.krap.pl/index.php/VBXE>

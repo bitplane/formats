@@ -1,10 +1,10 @@
 ---
 id: canon-raw-2
 name: "Canon RAW 2"
-also_known_as: []
+also_known_as: ["CR2", "Canon Raw v2"]
 kinds: ["camera raw"]
 extensions: ["cr2"]
-mime_types: []
+mime_types: ["image/x-canon-cr2"]
 platforms: []
 developers: ["Canon Inc."]
 first_released: "2001"
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["cr2"]
 opened_by: "library"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["samples"]
 ---
 
 # Canon RAW 2
@@ -26,7 +26,7 @@ Canon RAW 2 (CR2) is a raw image format used by Canon cameras. It replaced [CRW]
 
 ## How to recognise it
 
-Names other tools give it: `Canon RAW 2 format`, `Canon CR2 raw image data`.
+The file starts like a TIFF file, `49 49 2A 00`, and has `CR` at offset 8 and the version at 10.
 
 ## Versions and variants
 
@@ -51,7 +51,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found yet.
+- [LibRaw](https://www.libraw.org/), a reader; its source is the most complete description that was read
+- [libcraw2](https://github.com/lclevy/libcraw2) by Laurent Clévy: tools to look inside the files
+- [PRONOM: fmt/592](https://pronom.nationalarchives.gov.uk/fmt/592)
 
 ## Samples
 
@@ -59,11 +61,13 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- The cameras write the format. Canon's own programs were not looked at for this page.
 
 ## Related formats
 
-None recorded yet.
+- [TIFF](../t/tiff.md): the format it is built on
+- [CRW](../c/ciff-crw.md): the format before it
+- [Canon CR3](../c/canon-cr3.md): the format after it
 
 ## Technical specification
 
@@ -91,8 +95,6 @@ Exif is attached to the ExifIFD of IFD0. The CFA data is in IFD3.
 
 Canon CR2 files use the old original [Lossless JPEG](../l/lossless-jpeg.md) standard for the RAW data. The same used by [Adobe DNG](../d/dng.md).
 
-Source: <http://www.adobeforums.com/cgi-bin/webx/.3bc36454/0> (link dead)
-
 The width dimension specified in the JPEG stream is actually half the reality because it takes into account 2 channels per sample (the dimension of the CFA pattern).
 
 350D, 5D and 30D files have a different layout. IFD3 (where the CFA is located) has the tag 0xc640 that contains 3 SHORT. 1, x, y. x is the number of column of the first "slice" of the image, y is for the second "slice". I don't know what the 1 mean.
@@ -103,13 +105,10 @@ The slicing means that the output scanlines have to be reorganised as they are s
 
 Apparently Canon's proprietary software modifies the RAW file. Other proprietary software seems to choke on said modified files (https://web.archive.org/web/20150512011452/http://www.prophotohome.com/forum/raw-photo-processing-software-technique/62864-cr2-raws-converted-dpp-won-t-open-aperture.html).
 
-ExifTool has some info:
-- <http://www.cpanforum.com/threads/1055>
-- <http://www.cpanforum.com/threads/5170>
-
 ## Open questions and notes
 
-- The Pillow plugin [raw-pillow-opener](https://pypi.org/project/raw-pillow-opener/) is tied to [rawpy 0.16.0](https://pypi.org/project/rawpy/0.16.0/) from 2020, which has ready-made builds only for Python 3.6 to 3.9
+- The date is from the wiki. It fits the first EOS-1D, but the EOS 20D, also named there, came out in 2004.
+- Clévy's well-known description of the format is on a site that refuses automated readers, so it was not read.
 
 ## Sources
 
@@ -119,3 +118,4 @@ ExifTool has some info:
 - [dexvert: `src/format/image/cr2.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/cr2.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 85
 - <https://pillow.readthedocs.io/en/latest/handbook/third-party-plugins.html>
+- [libcraw2](https://github.com/lclevy/libcraw2)

@@ -921,7 +921,7 @@
 | 1994 | [Reunion graphic](formats/r/reunion-graphic.md) | pic | game graphics, sprite or bitmap font | open tool |
 | ~1994 | [Seattle FilmWorks](formats/s/seattle-filmworks.md) | sfw pwp pwm alb | raster | library |
 | 1994 | [Simple Vector Format](formats/s/simple-vector-format.md) | svf | vector | open tool |
-| ~1994 | [SmartDraw](formats/s/smartdraw.md) | sdr sdt | vector | nothing found |
+| 1994 | [SmartDraw](formats/s/smartdraw.md) | sdr sdt | vector | nothing found |
 | ~1994 | [TCW (TurboCAD Windows)](formats/t/tcw-turbocad-windows.md) | tcw | vector | AI-written decoder only |
 | 1994 | [TIM (PlayStation graphics)](formats/t/tim-playstation-graphics.md) | tim | texture | library |
 | ~1994 | [TUNDRA](formats/t/tundra.md) | tnd | text or character art | open tool |
@@ -1242,7 +1242,7 @@
 | 1998 | [Red Storm RSB](formats/r/red-storm-rsb.md) | rsb | texture | open tool |
 | ~1998 | [SimplePCI CXD](formats/s/simplepci-cxd.md) | cxd | scientific or geospatial | open tool |
 | ~1998 | [Sinar CaptureShop STI](formats/s/sinar-captureshop-sti.md) | sti | camera raw | library |
-| ~1998 | [Skencil SK](formats/s/skencil-sk.md) | sk | vector | open tool |
+| 1998 | [Skencil SK](formats/s/skencil-sk.md) | sk | vector | open tool |
 | <=1998 | [Sony Mavica 411](formats/s/sony-mavica-411.md) | 411 | raster | library |
 | ~1998 | [Starlight Xpress SX raw](formats/s/starlight-xpress-sx-raw.md) |  | scientific or geospatial | closed program only |
 | 1998 | [STiNG](formats/s/sting.md) | stn | raster | nothing found |

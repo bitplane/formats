@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["skp"]
 mime_types: []
 platforms: ["Atari 8-bit"]
-developers: []
+developers: ["Víctor Parada"]
 first_released: "2017"
 date_basis: "sourced"
 registry_ids:
@@ -16,41 +16,33 @@ registry_ids:
   loc: []
   dexvert: ["sketchPaddles"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Sketch-PadDles
 
-Sketch-PadDles is a graphics program for the Atari line of computers.
+The picture file of Sketch-PadDles, a small drawing game for Atari 8-bit computers. It was written in March 2017 for a contest for BASIC programs of ten lines.
 
 ## How to recognise it
 
-`.skp` files begin with ASCII "`tm89PS`".
+No signature. RECOIL accepts only files of 7680 bytes. The wiki also gives a signature, ASCII "`tm89PS`". RECOIL does not look for it.
 
 ## Versions and variants
 
-None recorded yet.
+Only one version is known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: 7,680 bytes with fixed colours |
+| RECOIL | reads; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [Sketch-PadDles Website](http://www.vitoco.cl/atari/10liner/SKETCH/)
+The layout comes from RECOIL.
 
 ## Samples
 
@@ -58,15 +50,15 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Sketch-PadDles](http://www.vitoco.cl/atari/10liner/SKETCH/) on its author's site; it writes and reads the files
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+A plain copy of an Atari screen of 160x192 pixels, two bits each, top line first. The colours are fixed and not in the file. From [RECOIL's `recoil.fu`, line 16854](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L16854).
 
 ## Open questions and notes
 
@@ -77,3 +69,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/Sketch-PadDles>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Sketch-PadDles), CC0
 - [recoil: `recoil.fu` line 16854](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L16854)
+- <http://www.vitoco.cl/atari/10liner/SKETCH/>

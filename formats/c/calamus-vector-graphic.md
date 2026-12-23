@@ -1,12 +1,12 @@
 ---
 id: calamus-vector-graphic
 name: "Calamus Vector Graphic"
-also_known_as: []
+also_known_as: ["CVG"]
 kinds: ["vector"]
 extensions: ["cvg"]
 mime_types: []
 platforms: ["Atari ST/STE"]
-developers: []
+developers: ["DMC GmbH", "invers Software"]
 first_released: ">=1987"
 date_basis: "sourced"
 registry_ids:
@@ -16,15 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["cvg"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: ["original software"]
 ---
 
 # Calamus Vector Graphic
 
-Calamus Vector Graphic (CVG) is a graphics format associated with the [Calamus](https://fileformats.archiveteam.org/wiki/Calamus) desktop publishing software by invers Software.
-
-Refer to [Calamus](https://fileformats.archiveteam.org/wiki/Calamus) for more information.
+Drawings of the desktop publishing program Calamus for the Atari ST. DMC first released the program in 1987.
 
 ## How to recognise it
 
@@ -34,7 +32,7 @@ Names other tools give it: `Calamus Vector Graphic`.
 
 ## Versions and variants
 
-None recorded yet.
+One version is known.
 
 ## What opens it
 
@@ -44,17 +42,13 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [Scribus](../s/scribus.md)
 
 ## Documentation
 
-- [1.0 CALAMUS CVG format](http://phoenix.inf.upol.cz/~opichals/libhyp/hypview.cgi?url=<http://jaysoft.atari.org/docs/ataripf.hyp&index=38)>
-
-- Specification: <http://phoenix.inf.upol.cz/~opichals/libhyp/hypview.cgi?url=http://jaysoft.atari.org/docs/ataripf.hyp&index=38>
+- [Scribus: `importcvg.cpp`](https://raw.githubusercontent.com/scribusproject/scribus/master/scribus/plugins/import/cvg/importcvg.cpp), a reader
 
 ## Samples
 
@@ -68,18 +62,19 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Calamus Raster Graphic](../c/calamus-raster-graphic.md): pictures of the same program
+- [Calamus document](../c/calamus-vector-document.md)
 
 ## Technical specification
 
-Not written yet.
+From Scribus's source. Numbers are big-endian. After the 10 letters at the start come a version and the size of the page. The rest is a list of objects, each with a kind and a length. An object has a place and size, a colour for the fill and one for the line, and the width of the line. Then come steps: 0 moves the pen, 1 draws a line, 2 draws a curve with two control points, and 15 ends the object. A group holds other objects.
 
 ## Open questions and notes
 
-None recorded yet.
+- A description from the "ataripf" collection, linked by the wiki, no longer opens; the server says that its file is damaged.
 
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/Calamus_Vector_Graphic>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Calamus_Vector_Graphic), CC0
-- `sources/p3/misc/cvg.cpp` (survey file; public link needed) (github.com/scribusproject/scribus)
+- [Scribus: `importcvg.cpp`](https://raw.githubusercontent.com/scribusproject/scribus/master/scribus/plugins/import/cvg/importcvg.cpp)

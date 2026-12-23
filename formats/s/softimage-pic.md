@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["pic"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["SGI IRIX", "Windows"]
+developers: ["Softimage"]
 first_released: "~1988"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["softimage"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: ["original software"]
 ---
 
 # Softimage PIC
@@ -44,7 +44,7 @@ As PRONOM lists them:
 
 | Program | What it does |
 |---|---|
-| OIIO | decodes the picture: raw and both run-length packings, 8 bits per channel only |
+| OIIO | reads plain and run-length packed pictures, 8 bits for each colour; no writing |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -54,7 +54,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 - [stb_image](https://github.com/nothings/stb/blob/master/stb_image.h)
 - [Softimage "pic" file converter](http://paulbourke.net/dataformats/softimagepic/)
 
@@ -65,6 +64,7 @@ Not all of these have been checked against the table above.
 ### More links
 
 - [Autodesk Softimage](https://en.wikipedia.org/wiki/Autodesk_Softimage)
+- [Paul Bourke: Softimage PIC](http://paulbourke.net/dataformats/softimagepic/): the header as a C structure
 
 ## Samples
 
@@ -76,15 +76,15 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+High byte first. The header has the signature, a version number, an 80-byte comment, `PICT`, the width and height, the shape of a pixel and which lines are stored: none, odd, even or all. Then come one or more descriptions of colour channels. Each one says which channels it covers and how they are packed. The lines follow.
 
 ## Open questions and notes
 
-None recorded yet.
+- Softimage was shown in 1988 and first sold in January 1989, says Wikipedia.
 
 ## Sources
 
@@ -92,3 +92,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Softimage_PIC), CC0
 - [oiio: `src/softimage.imageio/softimageinput.cpp`](https://github.com/AcademySoftwareFoundation/OpenImageIO/blob/3aa2025971b79c644a14ff031d049bf1a44dbd5b/src/softimage.imageio/softimageinput.cpp)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 414
+- <http://paulbourke.net/dataformats/softimagepic/>

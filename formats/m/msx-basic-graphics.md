@@ -64,8 +64,8 @@ None found by the makers. RECOIL's source is the best description.
 ## Samples
 
 - <http://www.msxarchive.nl/pub/msx/graphics/> → samp7.pma, samp8.pma
-- [Xee forum thread](https://bitbucket.org/WAHa_06x36/xee/issues/310/support-for-msx-image-formats) → MSXImages2.zip
-- <http://marmsx.msxall.com/msxvw/oldmsxvw/imgs.zip>
+- [Xee forum thread](https://bitbucket.org/WAHa_06x36/xee/issues/310/support-for-msx-image-formats) (dead link, no archived copy found) → MSXImages2.zip
+- <http://marmsx.msxall.com/msxvw/oldmsxvw/imgs.zip> ([archived copy](https://web.archive.org/web/20151028190300/http://marmsx.msxall.com/msxvw/oldmsxvw/imgs.zip))
 - [dexvert samples: msxBASIC](https://sembiance.com/fileFormatSamples/image/msxBASIC/)
 
 ## Original software

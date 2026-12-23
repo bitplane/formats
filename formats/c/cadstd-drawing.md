@@ -1,14 +1,14 @@
 ---
 id: cadstd-drawing
 name: "CadStd drawing"
-also_known_as: []
+also_known_as: ["CadStd"]
 kinds: ["vector"]
 extensions: ["cad"]
 mime_types: []
 platforms: ["Windows"]
 developers: []
-first_released: "~1997"
-date_basis: "unsourced estimate"
+first_released: "~2000"
+date_basis: "estimate, with a sourced limit of <=2000"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["cadStdDrawing"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # CadStd drawing
 
-No description yet.
+Drawings from CadStd, a simple drawing program for Windows, for plans and technical drawings.
 
 ## How to recognise it
 
-Not recorded yet.
+The file starts with the text `CADSTD` and the byte `1A`. The extension is `.cad`.
 
 ## Versions and variants
 
@@ -34,7 +34,9 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
+| Program | What it does |
+|---|---|
+| CadStd Lite and Pro (closed, Windows) | original program; the free Lite edition reads all drawings and writes DXF, the Pro edition also writes SVG and HPGL |
 
 ## Documentation
 
@@ -49,11 +51,10 @@ None found yet.
 - CadStd Lite 3.1a (2000); Windows 32-bit; limited free edition
 - Where: CadStd Lite, several versions, is on archive.org
 - Exports: DXF
-- Best starting point available: a program that writes it
 
 ## Related formats
 
-None recorded yet.
+- [DXF](../d/dxf-drawing-interchange-format.md): what the program exports
 
 ## Technical specification
 
@@ -61,11 +62,12 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- The maker's site, [cadstd.com](https://www.cadstd.com/), was still active in December 2026.
 
 ## Sources
 
-- Date: no source
+- Date: [CadStd Lite v3.1a](https://archive.org/details/cslte31a_zip) on archive.org gives 2000 for the program
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (CadStd drawing)
 - <https://archive.org/details/cslte31a_zip>
-- <https://www.softpedia.com/get/Multimedia/Graphic/Graphic-Editors/CadStd-Lite.shtml>
+- [CadStd](https://www.cadstd.com/)
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `CadStd drawing`

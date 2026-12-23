@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["pic"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Soft House Sprite"]
 first_released: "?1992"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,33 +16,33 @@ registry_ids:
   loc: []
   dexvert: ["softHouseSprite"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # Soft House sprite bitmap
 
-No description yet.
+A picture format from games by Soft House Sprite. It is a [BMP](../b/bmp.md) file with a changed start.
 
 ## How to recognise it
 
-Names other tools give it: `image:Sprite.PicFormat`.
+Files start with `PIC` and a zero byte (`50 49 43 00`).
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GARbro | decodes the picture: its source hands the data to a BMP reader after its own header |
+| GARbro | reads and writes |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [GARbro: `ImagePIC.cs`](https://github.com/morkt/GARbro/blob/master/ArcFormats/ImagePIC.cs)
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [BMP](../b/bmp.md)
 
 ## Technical specification
 
-Not written yet.
+The first 10 bytes of a BMP file are replaced by `PIC` and zeros. The rest is an ordinary BMP file.
 
 ## Open questions and notes
 
@@ -67,4 +67,4 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- `sources/p3/garbro/repo/out/ImagePIC.cs` (survey file; public link needed) (github.com/morkt/GARbro)
+- [GARbro: `ImagePIC.cs`](https://github.com/morkt/GARbro/blob/master/ArcFormats/ImagePIC.cs)

@@ -6,7 +6,7 @@ kinds: ["vector"]
 extensions: ["sketch"]
 mime_types: []
 platforms: ["Macintosh"]
-developers: []
+developers: ["Sketch B.V."]
 first_released: "2010"
 date_basis: "sourced"
 registry_ids:
@@ -16,21 +16,24 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "samples"]
+status: researched
+needs: []
 ---
 
 # Sketch
 
-Sketch (sometimes called Sketch App) is a proprietary vector graphics editor for Mac OS X, developed by a company named Bohemian. It has a native .sketch file format.
+The drawing format of Sketch, a vector drawing program for the Mac by Sketch B.V., formerly Bohemian Coding. The program came out on 7 September 2010.
 
 ## How to recognise it
 
-Not recorded yet.
+Files from version 43 on are ZIP files, with `meta.json` and `document.json` inside.
 
 ## Versions and variants
 
-None recorded yet.
+| Written by | Format |
+|---|---|
+| versions before 43 | binary; the wiki says SQLite |
+| version 43 and later | ZIP file with JSON inside |
 
 ## What opens it
 
@@ -42,27 +45,22 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Specification: <https://developer.sketch.com/file-format/>
-
-### More links
-
-- [Sketch (application)](https://en.wikipedia.org/wiki/Sketch_%28application%29)
-- [Main website](https://www.sketchapp.com/)
-- <http://sketchapp.rocks/>
-- [Why You Need to Know About Sketch’s New File Format](https://www.sitepoint.com/need-know-sketchs-new-file-format/)
-- [Sketch monorepo with format .sketch examples](https://github.com/sketch-hq/sketch-document)
+- [Sketch: File format](https://developer.sketch.com/file-format/): the official description
+- [sketch-document](https://github.com/sketch-hq/sketch-document): the official schemas
+- [Why You Need to Know About Sketch's New File Format](https://www.sitepoint.com/need-know-sketchs-new-file-format/)
+- [Wikipedia: Sketch](https://en.wikipedia.org/wiki/Sketch_(software))
 
 ## Samples
 
-None recorded yet.
+The official repository has [test files](https://github.com/sketch-hq/sketch-document/tree/4493900abbfa49ae82fbcb8ad85cccf2cc2256b0/packages/file/src/__tests__) and reference files.
 
 ## Original software
 
-None recorded yet.
+- [Sketch](https://www.sketch.com/): writes the format; still sold
 
 ## Related formats
 
-None recorded yet.
+- [Skencil SK](../s/skencil-sk.md): a different program, once also called Sketch
 
 ## Technical specification
 
@@ -96,3 +94,5 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/Sketch>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Sketch), CC0
 - <https://developer.sketch.com/file-format/>
+- <https://en.wikipedia.org/wiki/Sketch_(software)>
+- <https://www.sitepoint.com/need-know-sketchs-new-file-format/>

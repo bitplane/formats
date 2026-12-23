@@ -1,7 +1,7 @@
 ---
 id: cals-raster
 name: "CALS raster"
-also_known_as: []
+also_known_as: ["CALS", "CAL", "MIL-R-28002"]
 kinds: ["raster"]
 extensions: ["ct1", "cal", "ras", "ct2", "ct3", "nif", "ct4", "c4"]
 mime_types: []
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["cals"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: ["original software"]
 ---
 
 # CALS raster
@@ -28,49 +28,34 @@ CALS stands for Continuous Acquisition and Life-cycle Support (new name), or Com
 
 ## How to recognise it
 
-Type 1 files most likely begin with ASCII string "`srcdocid:`", "`rorient:`", or "`version: MIL-STD-1840`".
-
-Names other tools give it: `CALS raster bitmap`, `CALS Compressed Bitmap`, `CALS Raster :cals:`.
+A file of type 1 starts with text such as `srcdocid:` or `rorient:`, in lines of 128 characters filled with spaces.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| CALS Compressed Bitmap | not given | [x-fmt/28](https://pronom.nationalarchives.gov.uk/x-fmt/28) |
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Type 1 | <=1990 | One black and white picture after a text header | [Encyclopedia of Graphics File Formats](https://www.fileformat.info/format/cals/egff.htm), [x-fmt/28](https://pronom.nationalarchives.gov.uk/x-fmt/28) |
+| Type 2 | <=1991 | Adds several pages, and pictures cut into squares of 512 pixels | as above |
+| Type 3 | not found | [NIFF](../n/niff-navy-image-file-format.md) | [GDAL](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/cals.rst) |
+| Type 4 | not found | [JEDMICS C4](../j/jedmics-c4.md) | as above |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ImageMagick | reads and writes |
-| GDAL | decodes the picture |
-| ImageMagick (via dexvert) | separate converter |
-| XnView | named in its format list, depth unknown |
-| canvas5 (run by dexvert, win7) | another old program |
+| GDAL | reads and writes type 1 |
+| ImageMagick | reads and writes type 1 |
+| Canvas 5 (closed; run by dexvert) | another old program |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick)
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-
 ## Documentation
 
-- [MIL-PRF-28002C](http://www.navsea.navy.mil/nswc/carderock/tecinfsys/cal-std/doc/28002c.pdf): CALS raster; defines Type 1, 3, and 4.
-- [FIPS PUB 194](http://www.itl.nist.gov/fipspubs/fip194.txt): Type 2
-- [MIL-STD-1840C](https://acc.dau.mil/adl/en-US/33655/file/6825/MIL-STD-1840C.pdf): CALS
-
+- [CALS Raster File Format Summary](https://www.fileformat.info/format/cals/egff.htm), from the Encyclopedia of Graphics File Formats
+- [GDAL: CALS](https://gdal.org/drivers/raster/cals.html)
+- [FIPS PUB 194](http://www.itl.nist.gov/fipspubs/fip194.txt), about type 2
 ### More links
-
-- [Tiled Raster Graphics and MIL-R-28002A: A Tutorial and Implementation Guide](http://www.dtic.mil/dtic/tr/fulltext/u2/a261244.pdf) (Type 1 and 2)
-- [CALS Raster File Format Summary](https://www.fileformat.info/format/cals/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
-- [Wikipedia article](https://en.wikipedia.org/wiki/CALS_Raster_file_format)
+- [Wikipedia: CALS Raster file format](https://en.wikipedia.org/wiki/CALS_Raster_file_format)
 
 ## Samples
 
@@ -82,7 +67,8 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [CCITT Group 4](../c/ccitt-group-4.md): the packing of the picture
+- [NIFF](../n/niff-navy-image-file-format.md) and [JEDMICS C4](../j/jedmics-c4.md): types 3 and 4
 
 ## Technical specification
 
@@ -127,7 +113,7 @@ Refer to [JEDMICS C4](../j/jedmics-c4.md).
 
 ## Open questions and notes
 
-None recorded yet.
+- The links to the military standards (MIL-PRF-28002C, MIL-STD-1840C) no longer open or refuse automated readers.
 
 ## Sources
 
@@ -136,3 +122,5 @@ None recorded yet.
 - [gdal: `doc/source/drivers`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers)
 - [dexvert: `src/format/image/cals.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/cals.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 78
+- [CALS Raster File Format Summary](https://www.fileformat.info/format/cals/egff.htm)
+- [ImageMagick: `cals.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/cals.c)

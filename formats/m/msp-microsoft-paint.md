@@ -57,7 +57,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-- <http://www.fileformat.info/format/mspaint/sample/index.htm>
+- <http://www.fileformat.info/format/mspaint/sample/index.htm> ([archived copy](https://web.archive.org/web/20071026141014/http://www.fileformat.info:80/format/mspaint/sample/index.htm))
 - [MSP1.ZIP](http://cd.textfiles.com/carousel344/024/MSP1.ZIP)
 - [dexvert samples: msp](https://sembiance.com/fileFormatSamples/image/msp/)
 

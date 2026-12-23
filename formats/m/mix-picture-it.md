@@ -56,7 +56,7 @@ None found for the file format.
 
 ## Samples
 
-- Random MIX files found on the web: <http://northstarcadillac.org/Copy_caddie_website/past_events/03_msra/03_msra/>, <http://www.flynnpc.com/images/>
+- Random MIX files found on the web: <http://northstarcadillac.org/Copy_caddie_website/past_events/03_msra/03_msra/> ([archived copy](https://web.archive.org/web/20191225204117/https://northstarcadillac.org/Copy_caddie_website/past_events/03_msra/03_msra/)), <http://www.flynnpc.com/images/>
 - [Sample MIX files](https://archive.org/details/microsoft_graphics_studio_-_picture_it_99)
 - [dexvert samples: pictureIt](https://sembiance.com/fileFormatSamples/image/pictureIt/)
 

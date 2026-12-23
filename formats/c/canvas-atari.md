@@ -1,14 +1,14 @@
 ---
 id: canvas-atari
 name: "Canvas (Atari)"
-also_known_as: []
+also_known_as: ["Canvas"]
 kinds: ["raster"]
 extensions: ["cpt", "ful", "cnv", "img", "pal", "hbl"]
 mime_types: []
 platforms: ["Atari ST/STE"]
-developers: []
-first_released: "~1988"
-date_basis: "unsourced estimate"
+developers: ["Kingfisher Software", "Microdeal"]
+first_released: "~1989"
+date_basis: "estimate, with a sourced limit of <=1990"
 registry_ids:
   just_solve: "Canvas (Atari)"
   pronom: []
@@ -16,50 +16,41 @@ registry_ids:
   loc: []
   dexvert: ["canvasAtari"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: []
 ---
 
 # Canvas (Atari)
 
-Canvas is a graphics application for Atari ST computers. It has several associated graphics file formats, including:
-- Compact Picture Format (.CPT)
-- Compact Picture Format Hue Balance info? (.HBL)
-- FullPic Picture Format (.FUL)
-- Canvas Picture Format (.CNV)
-- IMG Picture Format (.IMG)
-- Palette Format (.PAL)
-
-`.cpt` can be converted on their own. If a corresponding .hbl file is present, then additional information in the .hbl file produces a picture with better colors.
+Pictures from Canvas, a drawing program for the Atari ST by John Gymer (Kingfisher Software), published by Microdeal in 1990. It has a packed format of its own and several plain ones. A second file can hold extra colours for each part of the screen.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The kinds are told apart by extension.
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | What it holds |
+|---|---|
+| `.cpt` | the picture, packed, with its 16 colours |
+| `.hbl` | extra colours for parts of the screen; goes with a `.cpt` file |
+| `.ful` | `.hbl`, animation list and `.cpt` in one file |
+| `.cnv` | 16 colours of 3 bytes, then the plain screen of 32,000 bytes |
+| `.img` | only the plain screen of 32,000 bytes |
+| `.pal` | only the colours |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: raster kinds .ful and .cpt with the .hbl file |
+| RECOIL | reads `.cpt`, with or without `.hbl`, and `.ful` |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL) (.CPT format)
-- [Canvas v1.17](http://cd.textfiles.com/crawlycrypt1/graphics/canvas17/)
-
 ## Documentation
 
-- [Canvas v1.17 manual](http://cd.textfiles.com/crawlycrypt1/graphics/canvas17/manual.txt), "File Formats" section
-- [ST Picture Formats](https://temlib.org/AtariForumWiki/index.php/ST_Picture_Formats)
+- [Canvas v1.17 manual](http://cd.textfiles.com/crawlycrypt1/graphics/canvas17/manual.txt), section "File Formats"
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeCpt` and `DecodeFul`
 
 ## Samples
 
@@ -68,15 +59,18 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Canvas v1.17](http://cd.textfiles.com/crawlycrypt1/graphics/canvas17/) for the Atari ST; writes all these files
 
 ## Related formats
 
-None recorded yet.
+- [DEGAS](../d/degas-image.md): Canvas also reads and writes it
+- [GEM Raster](../g/gem-raster.md): another format with the extension `.img`
 
 ## Technical specification
 
-Not written yet.
+From the manual and RECOIL's source. A `.cpt` file starts with 16 colours (2 bytes each) and the screen mode (2 bytes): 0 has 16 colours, 1 has 4, 2 has 2. The packed screen follows. It is made of groups of 16 pixels, which take 8, 4 or 2 bytes. First come runs: a count, the place of the first group, and its data. A count of −1 ends the list. The groups that are still missing follow one after the other.
+
+The `.hbl` file starts with a table of 50 numbers, one for every four lines, that tells where new colours start.
 
 ## Open questions and notes
 
@@ -84,6 +78,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [manual of version 1.17](http://cd.textfiles.com/crawlycrypt1/graphics/canvas17/manual.txt) (written from January 1988, named Canvas in December 1989, copyright 1990)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Canvas_(Atari)), CC0
 - [recoil: `recoil.fu` line 13496](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L13496)
+- [Canvas v1.17 manual](http://cd.textfiles.com/crawlycrypt1/graphics/canvas17/manual.txt)

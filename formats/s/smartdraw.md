@@ -5,9 +5,9 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["sdr", "sdt"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "~1994"
+platforms: ["Windows"]
+developers: ["SmartDraw"]
+first_released: "1994"
 date_basis: "sourced"
 registry_ids:
   just_solve: ""
@@ -16,21 +16,33 @@ registry_ids:
   loc: []
   dexvert: ["smartDrawDrawing", "smartDrawTemplate"]
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["specification", "reverse engineering"]
 ---
 
 # SmartDraw
 
-No description yet.
+The file format of SmartDraw, a program for charts and diagrams. SmartDraw 1.0 came out in 1994.
 
 ## How to recognise it
 
-Names other tools give it: `SmartDraw Drawing`, `SmartDraw document`, `SmartDraw template`, `SmartDraw 6 template :sdt:`.
+| Version | Start of the file |
+|---|---|
+| 1.x | `02 00 FF FF 00 00 00 00` |
+| later | `53 4D 41 52 54 44 52 57 01 80` (`SMARTDRW`) |
+
+From TrID.
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | What it holds |
+|---|---|
+| `.sdr` | a drawing |
+| `.sdt` | a template |
+| `.sdl` | a library of symbols |
+| `.scz` | a collection |
+
+From Wikipedia. PRONOM lists `.sdr` as [fmt/623](https://pronom.nationalarchives.gov.uk/fmt/623).
 
 ## What opens it
 
@@ -51,7 +63,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [dexvert samples: smartDrawDrawing](https://sembiance.com/fileFormatSamples/image/smartDrawDrawing/)
 - [dexvert samples: smartDrawTemplate](https://sembiance.com/fileFormatSamples/image/smartDrawTemplate/)
-- 3 drawings and 3 templates local; both begin "SMARTDRW" followed by tagged blocks
 
 ## Original software
 
@@ -63,7 +74,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
@@ -81,3 +92,5 @@ None recorded yet.
 - [dexvert](https://github.com/Sembiance/dexvert)
 - <https://www.smartdraw.com/software/sdr.htm>
 - <https://archive.org/details/twilight-dvd069>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html)
+- <https://pronom.nationalarchives.gov.uk/fmt/623>

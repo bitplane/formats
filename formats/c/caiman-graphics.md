@@ -1,13 +1,13 @@
 ---
 id: caiman-graphics
 name: "Caiman graphics"
-also_known_as: []
+also_known_as: ["GFX Data File"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["dat"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "?1998"
+developers: ["Caiman"]
+first_released: "~1998"
 date_basis: "unsourced estimate"
 registry_ids:
   just_solve: ""
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["caimanGraphics"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions", "samples", "original software"]
 ---
 
 # Caiman graphics
 
-No description yet.
+A pack of pictures for games by Caiman, such as Yo Matias II.
 
 ## How to recognise it
 
-Names other tools give it: `Caiman graphics Data`.
+The file starts with the text `GFX Data File.` and the byte `1A`. The extension is `.dat`.
 
 ## Versions and variants
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [wuimg: `caiman.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/caiman.c), a reader
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [BMP](../b/bmp.md): the pictures are stored in a similar way
 
 ## Technical specification
 
-Not written yet.
+From wuimg's source. Numbers are little-endian. After the 15 bytes at the start comes the number of pictures (2 bytes), then a list: a name of 32 bytes and a place of 4 bytes for each. A picture starts with `info` and a header of 47 bytes: width, height, bits per pixel (8 or 24), some flags and a centre point. One flag gives the order of the colours, another seems to make magenta transparent. With 8 bits a palette follows, marked `pal `. The pixels come after `data`, without packing.
 
 ## Open questions and notes
 
@@ -68,3 +68,4 @@ None recorded yet.
 
 - Date: no source
 - [wuimg: `src/lib/caiman.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/caiman.c)
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `Caiman graphics Data`

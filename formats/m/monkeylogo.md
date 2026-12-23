@@ -49,7 +49,7 @@ None found for the file format.
 
 ## Samples
 
-- ["3000 logos for MonkeyLogo 0.1" (from archive.org)](https://web.archive.org/web/20010202075400/http://palmnokia.tripod.com/primate.html) → [3000demo.zip](http://palmnokia.tripod.com/3000demo.zip)
+- ["3000 logos for MonkeyLogo 0.1" (from archive.org)](https://web.archive.org/web/20010202075400/http://palmnokia.tripod.com/primate.html) → [3000demo.zip](http://palmnokia.tripod.com/3000demo.zip) ([archived copy](https://web.archive.org/web/20190607154726/http://palmnokia.tripod.com/3000demo.zip))
 
 ## Original software
 

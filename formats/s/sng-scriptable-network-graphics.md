@@ -6,7 +6,7 @@ kinds: ["text or character art"]
 extensions: ["sng"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Eric S. Raymond"]
 first_released: "~1999"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,33 +16,34 @@ registry_ids:
   loc: []
   dexvert: ["sng"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # SNG (Scriptable Network Graphics)
 
-No description yet.
+A text form of [PNG](../p/png.md) by Eric S. Raymond. A PNG file can be turned into text, edited and turned back with nothing lost.
 
 ## How to recognise it
 
-Names other tools give it: `Scriptable Network Graphics`.
+Files start with `#SNG`, then a version (optional) and a colon.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| sng | decodes the picture: text form of PNG; the tool turns it back into the same PNG |
+| sng | turns PNG into SNG and back |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [sng manual page](http://sng.sourceforge.net/sng.html): describes the whole language
+- [Project page](http://sng.sourceforge.net/)
 
 ## Samples
 
@@ -50,15 +51,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [sng](http://sng.sourceforge.net/): free, open source; writes and reads the format
 
 ## Related formats
 
-None recorded yet.
+- [PNG](../p/png.md): what it stands for
 
 ## Technical specification
 
-Not written yet.
+Plain text. Each part of the PNG file has a block with its name and its values in braces. The pixels are in an `IMAGE` block, already unpacked, or as raw `IDAT` blocks.
 
 ## Open questions and notes
 
@@ -67,4 +68,4 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- `sources/p3/misc/sng.html` (survey file; public link needed)
+- <http://sng.sourceforge.net/sng.html>

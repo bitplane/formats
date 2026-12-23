@@ -51,7 +51,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [MRC2014](https://www.ccpem.ac.uk/mrc-format/mrc2014/), the full specification by CCP-EM
 - [IMOD's description](https://bio3d.colorado.edu/imod/doc/mrc_format.txt), with IMOD's additions
-- [MRC on Wikipedia](https://en.wikipedia.org/wiki/MRC_(file_format))
+- [MRC on Wikipedia](https://en.wikipedia.org/wiki/MRC_(file_format) (dead link, no archived copy found))
 
 ## Samples
 

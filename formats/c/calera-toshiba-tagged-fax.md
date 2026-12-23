@@ -1,7 +1,7 @@
 ---
 id: calera-toshiba-tagged-fax
 name: "Calera / Toshiba tagged fax"
-also_known_as: []
+also_known_as: ["TDFI"]
 kinds: ["fax or scanned page"]
 extensions: ["fax", "001"]
 mime_types: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["unsupported"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # Calera / Toshiba tagged fax
 
-No description yet.
+Fax documents in several files: one `.fax` file for the document, and one file for each page, numbered `.001`, `.002` and so on. The name links it to Calera and Toshiba; nothing more was found about its origin.
 
 ## How to recognise it
 
-Not recorded yet.
+All the files start with the text `TDFI` and the bytes `10 00 01`, then zeros.
 
 ## Versions and variants
 
@@ -38,7 +38,7 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found yet.
 
 ## Samples
 
@@ -46,12 +46,11 @@ None recorded yet.
 
 ## Original software
 
-- Where: no copy found by title on archive.org
-- Best starting point available: nothing found yet
+None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None found yet.
 
 ## Technical specification
 
@@ -59,8 +58,9 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- One document is a set of files.
 
 ## Sources
 
 - Date: no source
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `Calera/Toshiba Tagged Document Format`

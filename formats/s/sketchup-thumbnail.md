@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["skp"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows", "Macintosh"]
+developers: ["@Last Software"]
 first_released: "2000"
 date_basis: "sourced"
 registry_ids:
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # SketchUp thumbnail
 
-No description yet.
+The small preview picture inside a SketchUp `.skp` model. SketchUp is a program for 3D models, first released in August 2000 by @Last Software and now owned by Trimble.
 
 ## How to recognise it
 
-Not recorded yet.
+TrID: a SketchUp model starts with `FF FE FF 0E` and the words "SketchUp Model" with two bytes for each letter. The preview inside starts with the PNG signature.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
@@ -43,7 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/SketchUp>
+None found for the preview.
 
 ## Samples
 
@@ -51,15 +51,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [SketchUp](https://www.sketchup.com/): writes the files; still sold
 
 ## Related formats
 
-None recorded yet.
+- [PNG](../p/png.md): the format of the preview
 
 ## Technical specification
 
-Not written yet.
+The preview is a whole PNG file inside the model. The script listed above searches for the PNG signature and copies from there. Where the header says it is was not found.
 
 ## Open questions and notes
 
@@ -71,3 +71,4 @@ Not written yet.
 - <https://gist.github.com/Deleplace/50387a5d1c22acb2647d16fa74dcac29>
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 59
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html)

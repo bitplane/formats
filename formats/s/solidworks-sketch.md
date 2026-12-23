@@ -6,7 +6,7 @@ kinds: ["vector"]
 extensions: ["ske"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["SolidWorks"]
 first_released: "~1995"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["solidWorksSketch"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # SolidWorks sketch
 
-No description yet.
+TrID lists this as a sketch file of SolidWorks, a Windows program for designing parts and machines. dexvert lists it among the formats it cannot open.
 
 ## How to recognise it
 
-Not recorded yet.
+From byte 1: `04 00 00 FF FF 01 00 08 00`, then the text `sgSketch`. `sgLineHandle` is at 103. From TrID.
 
 ## Versions and variants
 
-None recorded yet.
+Not known.
 
 ## What opens it
 
@@ -38,7 +38,7 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
@@ -59,10 +59,11 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- Searched: TrID, dexvert's list of unsupported formats, PRONOM, FileInfo and the web.
 
 ## Sources
 
 - Date: no source
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (SolidWorks Sketch)
 - <https://archive.org/details/solid-works>
+- [dexvert: `UNSUPPORTED.md`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/UNSUPPORTED.md)

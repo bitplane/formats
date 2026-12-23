@@ -57,7 +57,7 @@ None found for the file format.
 
 ## Samples
 
-- Various MIX files found on the web: <http://www.dominiquewalter.com/images/>, <http://www.noelcoward.net/archive/tenchimneys/kspics/>, <http://www.tamu.edu/faculty/takashi/psyc689/Stroop%20effect/>, <http://people.clarkson.edu/projects/reu../public_html/archives/2002/Montreal/>
+- Various MIX files found on the web: <http://www.dominiquewalter.com/images/>, <http://www.noelcoward.net/archive/tenchimneys/kspics/> ([archived copy](https://web.archive.org/web/20151028174555/http://www.noelcoward.net/archive/tenchimneys/kspics/)), <http://www.tamu.edu/faculty/takashi/psyc689/Stroop%20effect/>, <http://people.clarkson.edu/projects/reu../public_html/archives/2002/Montreal/>
 - [dexvert samples: photoDraw](https://sembiance.com/fileFormatSamples/image/photoDraw/)
 
 ## Original software

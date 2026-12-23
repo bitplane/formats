@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["six", "sixel"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Digital Equipment Corporation"]
 first_released: "1983"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["sixel"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: ["original software"]
 ---
 
 # Sixel
@@ -30,7 +30,13 @@ Sixel files begin with `0x90` (DCS), or `0x1B 0x50` (Esc P).
 
 ## Versions and variants
 
-None recorded yet.
+| Device | What it accepts |
+|---|---|
+| LA50 and other DEC dot matrix printers | the first use |
+| VT200 series, VT320 | sixels only for loading character sets |
+| VT240, VT241, VT330, VT340 | whole pictures on the screen |
+
+From Wikipedia. The number of colours depends on the device.
 
 ## What opens it
 
@@ -48,12 +54,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 Not all of these have been checked against the table above.
 
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick) (starting with v6.8.9-9)
 - [libsixel](http://saitoha.github.io/libsixel/)
 - [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): ppmtosixel (write-only)
 - [Farbfeld Utilities](https://fileformats.archiveteam.org/wiki/Farbfeld_Utilities) (write only)
 - xterm
-- [abydos](http://snisurset.net/code/abydos/)
 
 ## Documentation
 
@@ -73,11 +77,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+Text, made to be sent to a terminal or printer. It starts with `ESC P`, up to three numbers and the letter `q`. Each character from `?` to `~` then holds six pixels, one above the other. `!` and a number repeat a character, `#` picks or defines a colour, `$` goes back to the start of the line and `-` starts the next one. Colours are given as RGB in percent or as hue, lightness and saturation. The data ends with `ESC \`.
 
 ## Open questions and notes
 
@@ -88,3 +92,4 @@ None recorded yet.
 - Date: <https://en.wikipedia.org/wiki/Sixel>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Sixel), CC0
 - [dexvert: `src/format/image/sixel.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/sixel.js)
+- <http://www.vt100.net/docs/vt3xx-gp/chapter14.html>
