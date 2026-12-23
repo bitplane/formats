@@ -70,7 +70,7 @@ Not all of these have been checked against the table above.
 - [IrfanView](https://www.irfanview.com/) (may require PlugIns package)
 - [abydos](http://snisurset.net/code/abydos/)
 - [Applications for Windows 1.x and 2.x](http://toastytech.com/guis/win1x2x.html) ("For historical preservation")
-  - [{PC Paintbrush for Windows} v1.05](http://toastytech.com/guis/PC%20Paintbrush%20for%20Windows%201.05%20(3.5) (dead link, no archived copy found).zip) (for Windows 1.x and 2.x)
+  - [{PC Paintbrush for Windows} v1.05](http://toastytech.com/guis/PC%20Paintbrush%20for%20Windows%201.05%20(3.5).zip) (for Windows 1.x and 2.x)
   - [{PC Paintbrush Plus for Windows} v1.22](https://web.archive.org/web/20131117173259/http://toastytech.com/guis/pbrushwin122.zip) (archived copy) (for Windows 2.x)
 - [PCXHDR.EXE tool for viewing PCX headers](https://archive.org/details/art-bonus-pack)
 

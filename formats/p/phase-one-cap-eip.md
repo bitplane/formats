@@ -30,10 +30,12 @@ An `.eip` file is a ZIP archive, so it begins `50 4B 03 04`. In TrID's 29 exampl
 
 ## Versions and variants
 
-| Type | What it is | Source |
-|---|---|---|
-| `.cap` | raw picture | LibRaw |
-| `.eip` | ZIP archive holding an IIQ or TIFF raw file and settings files (`.cos`) | [ExifTool](https://man.archlinux.org/man/Image::ExifTool::CaptureOne.3pm.en), [Capture One](https://www.captureone.com/blog/eip-file-format-enhanced-image-package) |
+| Type | Date | What it is | Source |
+|---|---|---|---|
+| `.cap` | not found | raw picture | LibRaw |
+| `.eip` | April 2009, with Capture One 4.7 | ZIP archive holding an IIQ or TIFF raw file and settings files | [DPReview, archived](https://web.archive.org/web/20150405174025/http://www.dpreview.com/articles/7621185408/phaseonecaptureone47); [ExifTool](https://man.archlinux.org/man/Image::ExifTool::CaptureOne.3pm.en); [Capture One](https://www.captureone.com/blog/eip-file-format-enhanced-image-package) |
+
+PRONOM: [fmt/1856](https://pronom.nationalarchives.gov.uk/fmt/1856), Enhanced Image Package.
 
 ## What opens it
 
