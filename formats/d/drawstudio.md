@@ -7,8 +7,8 @@ extensions: ["dsdr"]
 mime_types: []
 platforms: ["Amiga"]
 developers: ["Graham Dean", "Andy Dean", "LH Publishing"]
-first_released: "<=1996"
-date_basis: "sourced limit: the demo's introduction, dated November 1996, says the program is on sale"
+first_released: "1996"
+date_basis: "sourced: CU Amiga says it was released in September 1996"
 registry_ids:
   just_solve: "DrawStudio"
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["drawStudio"]
 opened_by: "closed program only"
 status: researched
-needs: ["date", "reverse engineering"]
+needs: ["reverse engineering"]
 ---
 
 # DrawStudio
@@ -40,7 +40,8 @@ An [IFF](https://fileformats.archiveteam.org/wiki/IFF) file of the type `DSDR`: 
 | 1.0.1, 1.0.2 | not found | |
 | 1.1.0 | January 1997 or before | Accented letters in text; German version |
 | 1.1.1 | 1997 or before | Corrections |
-| 2.0.0 | 1997 | 24-bit screens and printing |
+| 2.0.0 | May 1997 | 24-bit screens and printing |
+| 2 Lite | October 1997 | Free with a magazine. No 24-bit screens, printing or bitmap export, no PostScript export, and no text on a curve |
 
 These are versions of the program, from its [update files on Aminet](https://aminet.net/search?query=drawstudio). The files do not say which version wrote them, and no difference in layout was seen between the drawings looked at.
 
@@ -67,6 +68,7 @@ None from the makers was found. The layout below was worked out for this page.
 ## Original software
 
 - [DrawStudio](https://archive.org/details/drawSTUDIO) (1997) for the Amiga, on archive.org
+- DrawStudio 2 Lite, on the [cover CD of CU Amiga](https://archive.org/details/cu-amiga-super-cd-rom-16) for November 1997. The [magazine](https://archive.org/details/cuamiga-magazine-093) says it can save, print and export bitmaps, and its instructions mention no serial number. It needs MUI. The copy on the CD has not been tried.
 - Demo of version 2.0.0 on Aminet, for processors [with](https://aminet.net/package/gfx/edit/DrawStudioFPU) and [without](https://aminet.net/package/gfx/edit/DrawStudioNON) a floating point unit. It opens files, but cannot save or print.
 
 ## Related formats
@@ -180,12 +182,13 @@ In `GRDL` a gradient has the same values in less space: u8 type, u8 0, u16 angle
 
 ## Open questions and notes
 
+- CU Amiga wrote in 1997 that the converter MetaView would soon support this format. Whether it ever did was not checked.
 - The parts marked **?** above could be settled by opening changed files in the demo.
 - Which shapes a line can end in, how lines are dashed and how their corners are joined were not found in the files. Nearly all objects have the same values in the rest of `ATTH`, so it probably holds these.
 
 ## Sources
 
-- Date: [the demo](https://aminet.net/package/gfx/edit/DrawStudioNON) on Aminet; its introduction is dated 11 November 1996
+- Date and the Lite version: [CU Amiga 93](https://archive.org/details/cuamiga-magazine-093), November 1997, and the [makers' news page, archived 1999](https://web.archive.org/web/19991114125241/http://www.ajdean.demon.co.uk/studio/dsnews.html)
 - Layout: the drawings in the [demo](https://aminet.net/package/gfx/edit/DrawStudioNON) and in [DS_picts](https://aminet.net/package/pix/eps/DS_picts), and one from [dexvert's samples](https://sembiance.com/fileFormatSamples/image/drawStudio/), read on 23 December 2026
 - Makers and versions: [readme of the demo](https://aminet.net/package/gfx/edit/DrawStudioFPU) and the readme files of the updates [1.1.0](https://aminet.net/package/gfx/edit/ds101110) and [1.1.1](https://aminet.net/package/gfx/edit/ds101111)
 - Import and export: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DrawStudio), CC0
