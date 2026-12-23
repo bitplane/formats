@@ -1,12 +1,12 @@
 ---
 id: miff
 name: "MIFF"
-also_known_as: []
+also_known_as: ["Magick Image File Format", "Machine Independent File Format"]
 kinds: ["raster"]
 extensions: ["miff", "mif"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["John Cristy", "ImageMagick Studio"]
 first_released: "1990"
 date_basis: "sourced"
 registry_ids:
@@ -16,34 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["miff"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # MIFF
 
-Magick Image File Format (MIFF) is a raster image file format associated with the image processing software [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick). It was originally named Machine Independent File Format.
-
-It is designed to support all of the metadata and pixel formats supported internally by ImageMagick. For example, it supports floating-point samples and high dynamic range.
-
-There is no formal MIFF specification. Each copy of the ImageMagick software includes a copy of the MIFF documentation, and each new version of ImageMagick may add new features to the format.
-
-Despite the potential instability and ambiguity of the format, it is portable enough to be usable by other applications. But it is primarily useful for temporary files, and should probably be avoided for long term storage or public distribution.
-
-See also [Magick Persistent Cache](../m/magick-persistent-cache.md).
+ImageMagick's own picture format. It can keep everything that ImageMagick knows about a picture. It is meant for passing pictures between steps of a job, not for long storage, since every new version of ImageMagick may add to it.
 
 ## How to recognise it
 
-MIFF files usually begin with "`id=ImageMagick`".
-This is recommended so that programs like `file` can easily identify such files.
-However, there are also examples in which this combination appears in a different capitalization, such as "`Id=ImageMagick`".
-<!-- see 
-ImageMagick-7.0.9-2\Magick++\demo\model.miff
-ImageMagick-7.0.9-2\Magick++\demo\smile_anim.miff
-ImageMagick-7.0.9-2\Magick++\demo\tile.miff
--->
-Furthermore there exist also examples like in the Encyclopedia of Graphic File Formats, where this phrase does not appear at the beginning but later.
-Such examples usually start with a comment that is introduced in this file format by a curly brace.
+Usually begins with `id=ImageMagick`, sometimes with a capital `I`. In old files a comment in curly brackets may come first. The extensions are `.miff` and `.mif`.
 
 Names other tools give it: `MIFF image data`, `ImageMagick Machine independent File Format bitmap`.
 
@@ -55,31 +38,22 @@ As PRONOM lists them:
 |---|---|---|
 | Magick Image File Format | not given | [fmt/930](https://pronom.nationalarchives.gov.uk/fmt/930) |
 
+There are no version numbers for the format itself. A header may have a `version` line, but the documentation does not list its values.
+
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ImageMagick | reads and writes |
-| imconv (SDSC) | separate converter |
-| ImageMagick (via dexvert) | separate converter |
+| ImageMagick | the owner's own program; reads and writes everything |
+| imconv (San Diego Supercomputer Center) | old converter |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-
 ## Documentation
 
-- [MIFF Documentation](http://www.imagemagick.org/script/miff.php)
-
-### More links
-
-- [MIFF File Format Summary](https://www.fileformat.info/format/miff/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
+- [MIFF](https://imagemagick.org/miff/), ImageMagick's own description
+- [MIFF File Format Summary](https://www.fileformat.info/format/miff/egff.htm), from the Encyclopedia of Graphics File Formats
 
 ## Samples
 
@@ -87,15 +61,25 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [ImageMagick](https://imagemagick.org/): writes the format
 
 ## Related formats
 
-None recorded yet.
+- [Magick Persistent Cache](../m/magick-persistent-cache.md): ImageMagick's other format, for use on the same computer only
 
 ## Technical specification
 
-Not written yet.
+The header is text made of `key=value` pairs, separated by spaces or new lines. It ends with a colon. Only the first of these keys and the two sizes are required:
+
+| Key | Meaning |
+|---|---|
+| `id` | always `ImageMagick` |
+| `class` | `DirectClass` (every pixel has its colour) or `PseudoClass` (with a colour table) |
+| `columns`, `rows` | width and height |
+| `depth` | bits per colour value: 8, 16 or 32 |
+| `colorspace`, `compression`, `matte` | colours, packing, transparency |
+
+After it come any colour profile, the colour table and the pixels. Several pictures can follow one another in one file.
 
 ## Open questions and notes
 
@@ -107,3 +91,5 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/MIFF), CC0
 - [dexvert: `src/format/image/miff.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/miff.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 203
+- [MIFF](https://imagemagick.org/miff/)
+- <https://www.fileformat.info/format/miff/egff.htm>

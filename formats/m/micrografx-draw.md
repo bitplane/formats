@@ -1,12 +1,12 @@
 ---
 id: micrografx-draw
 name: "Micrografx Draw"
-also_known_as: []
+also_known_as: ["Micrografx Designer Drawing", "Windows Draw Drawing"]
 kinds: ["vector"]
 extensions: ["drw", "drt", "ds4", "dsf"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Micrografx", "Corel"]
 first_released: "1986"
 date_basis: "sourced"
 registry_ids:
@@ -16,27 +16,25 @@ registry_ids:
   loc: []
   dexvert: ["micrografxDraw"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["specification"]
 ---
 
 # Micrografx Draw
 
-Micrografx Draw (or Micrografx Designer Drawing, or Windows Draw Drawing) is a family of vector graphics formats native to the Micrografx Designer (originally Micrografx [In*A*Vision](../i/in-a-vision.md), later [Corel Designer](../c/corel-designer.md), also released in some form as Windows Draw) software for Microsoft Windows. Also known as iGrafx Designer. (source: <https://web.archive.org/web/20000817025536/http://www.micrografx.com/igrafx/designer/faq.asp)>
-
-File extensions .ds4 and .dsf were used by later versions of the software. [TODO: Do these represent newer versions of the same format, or what?]
-
-File extension .drt was used for templates. (Is this supposed to be DST?)
-
-Micrografx Draw format seems to be well-known in vector graphics communities, but technical documentation about it is elusive. A dedicated researcher could presumably learn about it from the [Scribus](../s/scribus.md) source code.
+Drawings from the Windows programs of Micrografx: In\*A\*Vision (1986), which became Micrografx Designer, and Windows Draw. The name covers three quite different file formats. Corel bought the company in 2001.
 
 ## How to recognise it
 
-- .DRW files begin with `01 ff 02 04 03`.
-- .DS4 & .MGX files are based on the [RIFF](https://fileformats.archiveteam.org/wiki/RIFF) format
-- .DSF & .DST files are based on ["OLE2" document container format](https://fileformats.archiveteam.org/wiki/Microsoft_Compound_File).
+| Extension | Begins with |
+|---|---|
+| `.drw`, `.drt` | `01 FF 02 04 03` |
+| `.ds4`, `.mgx` | `RIFF`, with `MGX ` at offset 8 |
+| `.dsf`, `.dst` | `D0 CF 11 E0 A1 B1 1A E1`, the start of every [OLE2](https://en.wikipedia.org/wiki/Compound_File_Binary_Format) file |
 
-Names other tools give it: `Micrografx Designer Drawing`, `Micrografx Designer Graphics`, `RIFF Datei: unbekannter Typ 'MGX '`, `Windows Draw drawing`.
+`.drw` is used by many other programs too.
+
+Names other tools give it: `Micrografx Designer Drawing`, `Micrografx Designer Graphics`, `Windows Draw drawing`.
 
 ## Versions and variants
 
@@ -50,34 +48,25 @@ As PRONOM lists them:
 | Micrografx Designer | 3.1 | [x-fmt/296](https://pronom.nationalarchives.gov.uk/x-fmt/296) |
 | Micrografx Draw | 4.0 | [x-fmt/295](https://pronom.nationalarchives.gov.uk/x-fmt/295) |
 
+The older `.drw` files are a plain list of records. Designer 4 changed to `.ds4`, and later versions to `.dsf`. PRONOM's numbers are the only list of versions that was found.
+
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| scribus | decodes the picture: its source draws shapes, text and bitmaps; some record numbers are only printed out as unknown |
-| canvas5 (run by dexvert, win7) | another old program |
-| corelDRAW (run by dexvert, win7) | another old program |
-| hiJaakExpress (run by dexvert, win7) | another old program |
-| photoDraw (run by dexvert, win7) | another old program |
-| picturePublisher (run by dexvert, win7) | another old program |
-| canvas (run by dexvert, win7) | another old program |
+| Micrografx Designer, Windows Draw | the original programs |
+| Corel Designer | took over from Micrografx Designer |
+| [Scribus](https://github.com/scribusproject/scribus/tree/master/scribus/plugins/import/drw) | imports `.drw` only: shapes, text and bitmaps |
+| Canvas, CorelDRAW, HiJaak, Microsoft PhotoDraw, Picture Publisher | old programs for Windows that dexvert uses to convert the files |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Scribus](../s/scribus.md)
-- [Corel Designer](../c/corel-designer.md)
-
 ## Documentation
 
-### More links
+No official description was found online. A note in Scribus's source shows that its authors had one, since it complains that one part of "the documentation" is wrong.
 
-- [Corel Designer](https://en.wikipedia.org/wiki/Corel_Designer)
-- [Micrografx](https://en.wikipedia.org/wiki/Micrografx)
-- [iGrafx website](http://www.igrafx.com/)
+- [Scribus: `importdrw.cpp`](https://github.com/scribusproject/scribus/blob/master/scribus/plugins/import/drw/importdrw.cpp), the best description of `.drw` that was found
+- [Micrografx on Wikipedia](https://en.wikipedia.org/wiki/Micrografx)
 
 ## Samples
 
@@ -93,17 +82,12 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [In\*A\*Vision](../i/in-a-vision.md): the program's first name
+- [Corel Designer](../c/corel-designer.md): the program's later name; files after version 9 are different
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### History
-
-Micrografx was acquired by Corel in 2001, and the Micrografx division was renamed iGrafx. Micrografx Designer was briefly released as [Corel Designer](../c/corel-designer.md), but versions of [Corel Designer](../c/corel-designer.md) after 9.x are not based on Micrografx Designer.
+From Scribus's source. A `.drw` file is a row of records. Each has a number for its kind, a length and data. There are kinds for the version, the colours, the fonts, the page and the shapes ("symbols"), such as lines, polygons, text and bitmaps.
 
 ## Open questions and notes
 
@@ -113,5 +97,6 @@ None recorded yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/Micrografx_Draw>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Micrografx_Draw), CC0
-- `sources/p3/misc/drw.cpp` (survey file; public link needed) (github.com/scribusproject/scribus)
 - [dexvert: `src/format/image/micrografxDraw.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/micrografxDraw.js)
+- [Scribus: `importdrw.cpp`](https://github.com/scribusproject/scribus/blob/master/scribus/plugins/import/drw/importdrw.cpp)
+- <https://en.wikipedia.org/wiki/Micrografx>

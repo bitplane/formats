@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "reverse engineering", "samples"]
 ---
 
 # SCODL
@@ -26,11 +26,11 @@ SCODL (Scan Conversion Object Description Language; SCD) is a low-level language
 
 ## How to recognise it
 
-Not recorded yet.
+Begins with the bytes `E0 01` (TrID, from 32 files).
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
@@ -42,9 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-### More links
-
-- [SCODL Programmer's guide](https://archive.org/details/SCODLProgrammersGuide)
+- [SCODL Programmers Guide](https://archive.org/details/SCODLProgrammersGuide), by Imapro Corp, 1989
 
 ## Samples
 
@@ -56,18 +54,20 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+See the Programmers Guide. It was not studied for this page.
 
 ## Open questions and notes
 
-None recorded yet.
+- The format is at least as old as the guide of 1989.
 
 ## Sources
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/SCODL), CC0
 - <https://www.logipole.com/formats-g-en.htm>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (SCODL image)
+- <https://archive.org/details/SCODLProgrammersGuide>

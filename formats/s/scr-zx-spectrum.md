@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["scr", "hrg"]
 mime_types: []
 platforms: ["ZX Spectrum"]
-developers: []
+developers: ["Sinclair Research"]
 first_released: "1982"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["timexHiColor", "timexHiRes", "timexHiResGigascreen", "zxMonochrome", "zxSCR", "zxULAPlus"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # SCR (ZX Spectrum)
@@ -35,11 +35,11 @@ SCR (also called ZX-Spectrum SCREEN$) is a raster image file format used on ZX S
 
 ## How to recognise it
 
-Names other tools give it: `Z80 Screen dump :zxscr:`.
+No signature. Programs go by the length of the file, as in the table above.
 
 ## Versions and variants
 
-None recorded yet.
+The table above lists the kinds. RECOIL also reads `.scr` files from other computers, such as the Amstrad CPC, which are different formats.
 
 ## What opens it
 
@@ -47,11 +47,9 @@ None recorded yet.
 |---|---|
 | Pillow plugin (third party) | reads |
 | ImageMagick | reads |
-| RECOIL | decodes the picture |
+| RECOIL | reads the kinds in the table above; no writing |
 | abydosconvert | decodes the picture |
-| ImageMagick (via dexvert) | separate converter |
 | XnView | named in its format list, depth unknown |
-| dexvert | identifies only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -59,12 +57,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 Not all of these have been checked against the table above.
 
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick) (format named "SCR")
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 - [SCRplus](http://sourceforge.net/projects/scrplus/)
 - [Farbfeld Utilities](https://fileformats.archiveteam.org/wiki/Farbfeld_Utilities)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
@@ -98,11 +93,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [SAM Coupé modes 1 to 3](../s/sam-coupe-screen-mode-1-3.md): mode 1 has the same screen layout
 
 ## Technical specification
 
-Not written yet.
+The first 6,144 bytes are the picture, one bit per pixel. The rows are not in order: the screen has three parts, and in each part the first row of every line of letters comes first, then the second, and so on. The last 768 bytes give each 8x8 block two colours, a brightness and a flash setting.
 
 What the ArchiveTeam wiki says:
 
@@ -122,3 +117,5 @@ None recorded yet.
 - [dexvert: `src/format/image/zxSCR.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/zxSCR.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 501
 - [dexvert: `src/format/image/timexHiColor.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/timexHiColor.js)
+- [RECOIL's `recoil.fu`, line 20933](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L20933)
+- <https://en.wikipedia.org/wiki/ZX_Spectrum_graphic_modes>

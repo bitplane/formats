@@ -16,28 +16,30 @@ registry_ids:
   loc: ["fdd000515"]
   dexvert: ["svg"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # Scalable Vector Graphics
 
-Scalable Vector Graphics (SVG) is an [XML](https://fileformats.archiveteam.org/wiki/XML)-based method for storing [vector images](../s/spectrum-512.md).
+Scalable Vector Graphics (SVG) is an [XML](https://fileformats.archiveteam.org/wiki/XML)-based format for drawings, made by the World Wide Web Consortium (W3C). Web browsers can show it.
 
 ## How to recognise it
 
-Names other tools give it: `SVG Scalable Vector Graphics image`, `Scalable Vector Graphics`, `SVG XML document`, `image/svg+xml`, `piped svg sequence (svg_pipe)`.
+A text file whose main element is `svg`. TrID looks for `<svg `, `<?xml ` or `<!DOCTYPE svg ` at the start. An `.svgz` file is the same text packed with gzip.
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version | Date | What changed | PRONOM |
+|---|---|---|---|
+| 1.0 | 4 September 2001 | first version | [fmt/91](https://pronom.nationalarchives.gov.uk/fmt/91) |
+| 1.1 | 14 January 2003 | split into modules; little else changed | [fmt/92](https://pronom.nationalarchives.gov.uk/fmt/92) |
+| Tiny and Basic 1.1 | 14 January 2003 | smaller versions of 1.1 for mobile devices | |
+| Tiny 1.2 | 22 December 2008 | adds multimedia, such as video and sound | [fmt/413](https://pronom.nationalarchives.gov.uk/fmt/413) |
+| 1.1, second edition | 16 August 2011 | update of 1.1 | |
+| 2 | not final | candidate recommendation since 15 September 2016; latest draft 6 October 2026 | |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| Scalable Vector Graphics Compressed | not given | [x-fmt/109](https://pronom.nationalarchives.gov.uk/x-fmt/109) |
-| Scalable Vector Graphics | 1.0 | [fmt/91](https://pronom.nationalarchives.gov.uk/fmt/91) |
-| Scalable Vector Graphics | 1.1 | [fmt/92](https://pronom.nationalarchives.gov.uk/fmt/92) |
-| Scalable Vector Graphics Tiny | 1.2 | [fmt/413](https://pronom.nationalarchives.gov.uk/fmt/413) |
+`.svgz` files are [x-fmt/109](https://pronom.nationalarchives.gov.uk/x-fmt/109). Dates from [Wikipedia](https://en.wikipedia.org/wiki/SVG) and the [W3C](https://www.w3.org/TR/SVG2/).
 
 ## What opens it
 
@@ -98,11 +100,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [PGML](../p/precision-graphics-markup-language.md): an earlier proposal to the W3C
 
 ## Technical specification
 
-Not written yet.
+Shapes, text and pictures are XML elements. They can be grouped, moved, turned, styled and animated. Curves are written as short commands in the `d` attribute of a `path` element.
 
 What the ArchiveTeam wiki says:
 
@@ -128,3 +130,5 @@ The following is an example of a simple SVG file:
 - [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 397
 - [im: `coders/svg.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/svg.c)
+- <https://en.wikipedia.org/wiki/SVG>
+- <https://www.w3.org/TR/SVG2/>

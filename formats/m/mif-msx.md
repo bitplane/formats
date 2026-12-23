@@ -1,7 +1,7 @@
 ---
 id: mif-msx
 name: "MIF (MSX)"
-also_known_as: []
+also_known_as: ["MSX Interchange Format"]
 kinds: ["raster"]
 extensions: ["mif"]
 mime_types: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["msxInterchangeFormat"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["versions"]
 ---
 
 # MIF (MSX)
 
-MIF (MSX Interchange Format) is a compressed graphics file format designed for use on MSX computers. It is apparently associated with a software package called MIF Tools.
+A packed picture format for MSX2 and MSX2+ computers. It belongs to a package called MIF Tools.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The first byte gives the screen mode: 0 to 9, or 16 and up for interlaced pictures. The extension is `.mif`, which several other formats use too.
 
 ## Versions and variants
 
@@ -36,21 +36,14 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: packed, screen kinds 0, 1 and more |
+| RECOIL | decodes the picture in all the screen modes below |
+| MIF2BMP | old converter for DOS |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [MIF package](http://www.msx.org/downloads/mif-package-v21) (write-only?)
-- [MIF2BMP.EXE](http://www.geocities.ws/SiliconValley/Vista/2653/mif2bmp.zip) (MS-DOS binary)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-None found yet.
+None found. RECOIL's source is the only description.
 
 ## Samples
 
@@ -59,7 +52,8 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- [MIF package 2.1](http://www.msx.org/downloads/mif-package-v21). The site does not allow automatic visits, so this link was not checked. The ArchiveTeam wiki thinks that it only writes the format.
+- [MIF2BMP.EXE](http://www.geocities.ws/SiliconValley/Vista/2653/mif2bmp.zip) for DOS: only reads
 
 ## Related formats
 
@@ -67,7 +61,15 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source.
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 1 | screen mode: 0 = screen 5, 1 = 6, 2 = 7, 3 = 8, 4 = 10, 5 = 12, 9 = 3. 16 and up are interlaced |
+| 2 | 32 | 16 colours; left out in modes 3 and 5 |
+| 34, or 2 | | packed pixels |
+
+The packing is a kind of LZW. A 0 bit is followed by the number of an earlier piece of the picture, which is repeated with one byte more. A 1 bit is followed by a plain byte. The numbers start with 2 bits and grow.
 
 ## Open questions and notes
 

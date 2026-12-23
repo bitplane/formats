@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["mil", "microIllustrator"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["versions"]
 ---
 
 # Micro Illustrator
 
-Micro Illustrator is a raster graphics program for the Commodore 64.
+Pictures from Micro Illustrator, a paint program for the Commodore 64 and 8-bit Atari computers. The `.mil` files here come from the Commodore version.
 
 ## How to recognise it
 
-Files are exactly 10022 bytes long.
+Plain `.mil` files are exactly 10,022 bytes long. Packed ones can have any size. There is no signature.
 
 Names other tools give it: `Micro Illustrator Uncompressed :mil:`.
 
@@ -38,24 +38,17 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: Atari 8-bit screens with or without colours; C64 files plain or packed |
+| RECOIL | decodes plain and packed `.mil` files, and Atari pictures (`.mic`) |
 | XnView | named in its format list, depth unknown |
 | dexvert | identifies only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
+None found for the file format. RECOIL's source is the only description.
 
-- <https://www.flickr.com/photos/loguidice/6793492013/in/photostream/>
+- [A photo of the package](https://www.flickr.com/photos/loguidice/6793492013/in/photostream/)
 
 ## Samples
 
@@ -64,7 +57,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Micro Illustrator for Atari](https://atarionline.pl/v01/index.php?ct=utils&sub=2.%20Grafika&tg=Micro%20Illustrator), including a 1983 cartridge from Chalk Board that needs the PowerPad tablet
 
 ## Related formats
 
@@ -72,7 +65,10 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source.
+
+- **Commodore 64, `.mil`:** a normal 160×200 multicolour screen. Byte 7 says how it is stored: 0 plain, 1 or 2 packed. In a plain file the header is 22 bytes long.
+- **Atari, `.mic`:** 40 bytes per row, 160 pixels of four colours, usually 192 rows. There is no header. Some files have four or five colours at the end.
 
 ## Open questions and notes
 

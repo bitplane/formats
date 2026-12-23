@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["mig"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions"]
 ---
 
 # MIG
 
-MIG is a graphics format for the MSX computer system.
+A packed picture format for MSX2 and MSX2+ computers.
 
 ## How to recognise it
 
-`.mig` files begin with ASCII "`MSXMIG`".
+Begins with `MSXMIG`. The extension is `.mig`.
 
 Names other tools give it: `MSX compressed Image bitmap`.
 
@@ -38,19 +38,13 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: header MSXMIG, packed, several MSX2 screen modes |
+| RECOIL | decodes pictures in screen modes 2, 3, 5 to 8, 10 and 12, also interlaced |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-None found yet.
+None found. RECOIL's source is the only description. TrID's list names a page at `www.louthrax.net/mgr/`, but that site is gone.
 
 ## Samples
 
@@ -66,7 +60,15 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. Little-endian. After the signature come four bytes with the size of the rest of the file, and then packed data. The packing copies earlier pieces of the data (LZ77). Unpacked, the file is a list of blocks:
+
+| First byte | Meaning |
+|---|---|
+| 0 | settings for the video chip |
+| 1 | colours |
+| 2 | pixels |
+
+The settings of the video chip tell which screen mode the picture uses.
 
 ## Open questions and notes
 

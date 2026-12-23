@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["xp0"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: []
 first_released: "~2000"
 date_basis: "unsourced estimate"
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # Secret Photos puzzle
@@ -26,11 +26,11 @@ Secret Photos puzzle (XP0) is a file format associated with Secret Photos, an ap
 
 ## How to recognise it
 
-Not recorded yet.
+Begins `01 00 00 00` and the text `00/00/00`, with `JFIF` at offset 1785 (TrID, from 7 files).
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
@@ -49,11 +49,10 @@ Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
 - [Secret Photos](http://www.colorpilot.com/secretphotos.html)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 
 ## Documentation
 
-None found yet.
+- [PNGCrushCS: `SecretPhotosFile.cs`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/SecretPhotos/SecretPhotosFile.cs)
 
 ## Samples
 
@@ -66,11 +65,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [JPEG](../j/jpeg.md): the pictures inside
 
 ## Technical specification
 
-Not written yet.
+The first JPEG starts at offset 1779. PNGCrushCS found this in XnView's converter, and TrID's definition agrees. What the bytes before it mean is not known.
 
 What the ArchiveTeam wiki says:
 
@@ -88,3 +87,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Secret_Photos_puzzle), CC0
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/SecretPhotos`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/SecretPhotos)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 403
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Secret Photos puzzle)

@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["camera raw"]
 extensions: ["sj1"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "~1996"
-date_basis: "unsourced estimate"
+platforms: ["Sega Digio SJ-1 camera"]
+developers: ["Sega"]
+first_released: "1996"
+date_basis: "sourced"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["specification", "samples", "reverse engineering"]
 ---
 
 # Sega SJ-1 DIGIO
 
-No description yet.
+The picture format of the Digio SJ-1, a cheap digital camera by Sega. The camera came out in Japan in 1996 and took pictures of 320x240 pixels.
 
 ## How to recognise it
 
-Not recorded yet.
+No signature is known.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found.
 
 ## Samples
 
@@ -50,15 +50,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- Sega's transfer programs for Windows and Macintosh, sold separately in 1996. No copy was looked for.
 
 ## Related formats
 
-None recorded yet.
+- [JPEG](../j/jpeg.md): what a 1996 news report says the camera used
 
 ## Technical specification
 
-Not written yet.
+Not certain. PC Watch wrote in 1996 that the camera's data format is JPEG. The Digital Camera Museum says that the `.SJ1` files could only be used with Sega's own program. Both would be true if the file is a JPEG in a wrapper, but no source says so.
 
 ## Open questions and notes
 
@@ -67,6 +67,8 @@ Not written yet.
 
 ## Sources
 
-- Date: no source
+- Date: <https://pc.watch.impress.co.jp/docs/article/960911/digio.htm>: announced 11 September 1996, on sale in late November
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 404
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/SegaSj1`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/SegaSj1)
+- <https://pc.watch.impress.co.jp/docs/article/960911/digio.htm> (in Japanese)
+- <https://www.digitalkameramuseum.de/en/cameras/item/sega-digio-sj-1>

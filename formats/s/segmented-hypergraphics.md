@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["document, catalogue or container"]
 extensions: ["shg", "mrb"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Microsoft"]
 first_released: "~1990"
 date_basis: "estimate, with a sourced limit of <=1997"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["multipleResolutionBitmap", "shg"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: ["date"]
 ---
 
 # Segmented Hypergraphics
@@ -34,13 +34,18 @@ Names other tools give it: `Multiple Resolution Bitmap`, `deark: shg (SHG)`, `Se
 
 ## Versions and variants
 
-None recorded yet.
+| Signature | Name | Meant for |
+|---|---|---|
+| `6C 50` (`lP`) | SHG | one picture |
+| `6C 70` (`lp`) | MRB | several pictures |
+
+From the notes of helpdeco's author. TrID gives the names the other way round. Files do not always follow the rule.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | unpacks the pictures inside: BMP-like or WMF pictures plus hotspots |
+| deark | reads all the pictures; saves them as BMP or WMF |
 
 This comes from an independent secondary source. No files have been opened to test it.
 
@@ -49,7 +54,6 @@ This comes from an independent secondary source. No files have been opened to te
 Not all of these have been checked against the table above.
 
 - [helpdeco](http://sourceforge.net/projects/helpdeco/) → splitmrb [Ed. note: The splitmrb (v1.5) utility is in disrepair, and is unlikely to work correctly if built with a modern compiler.]
-- [Deark](http://entropymine.com/deark/)
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
 See also [HLP (WinHelp)](https://fileformats.archiveteam.org/wiki/HLP_(WinHelp)). (Open source WinHelp software can presumably decode SHG/MRB in some way, though it may not expose that functionality to the user.)
 
@@ -78,11 +82,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [BMP](../b/bmp.md) and [WMF](../w/windows-metafile.md): the pictures inside
 
 ## Technical specification
 
-Not written yet.
+Low byte first. After the signature come the number of pictures and where each one starts. A picture is a bitmap for one device, an ordinary bitmap, or a metafile. It can be packed with run-length coding, LZ77 or both. A list of areas that act as links can follow it.
 
 ## Open questions and notes
 
@@ -92,3 +96,5 @@ None recorded yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/Segmented_Hypergraphics>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Segmented_Hypergraphics), CC0
+- <https://www.oocities.org/mwinterhoff/helpfile.htm>
+- [deark: `modules/shg.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/shg.c)

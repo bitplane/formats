@@ -223,7 +223,7 @@
 | ~1986 | [Pixar picture](formats/p/pixar-picture.md) | pxr pixar pic picio | raster | library |
 | 1986 | [Printfox bitmap](formats/p/printfox-bitmap.md) | bs pg gb bin | raster | open tool |
 | 1986 | [PrintMaster](formats/p/printmaster.md) | sdr shp sdx sig pmx | raster | open tool |
-| ~1986 | [Scitex CT](formats/s/scitex-ct.md) | sct ct ch | raster | library |
+| 1986 | [Scitex CT](formats/s/scitex-ct.md) | sct ct ch | raster | library |
 | ~1986 | [SGI (image file format)](formats/s/sgi-image-file-format.md) | sgi bw rgb rgba | raster | library |
 | ~1986 | [Solitaire film recorder (SIR)](formats/s/solitaire-film-recorder.md) | sir | raster | library |
 | ~1986 | [SPOT satellite scene (CEOS)](formats/s/spot-satellite-scene.md) | dat | scientific or geospatial | library |
@@ -728,7 +728,7 @@
 | <=1992 | [MDA](formats/m/mda.md) | mda mdp | raster | library |
 | 1992 | [MDraw (S. Mike Dierken)](formats/m/mdraw.md) | mmf | vector | nothing found |
 | ~1992 | [Micrografx Icon](formats/m/micrografx-icon.md) | icn | icon or cursor | open tool |
-| ~1992 | [MINC MRI](formats/m/minc-mri.md) | mnc | scientific or geospatial | open tool |
+| 1992 | [MINC MRI](formats/m/minc-mri.md) | mnc | scientific or geospatial | open tool |
 | ~1992 | [Mitsubishi S340-10 printer raster](formats/m/mitsubishi-s340-10-printer-raster.md) |  | raster | nothing found |
 | ?1992 | [MLDF](formats/m/mldf.md) | mld cma | raster | open tool |
 | ~1992 | [MVP Paint animation](formats/m/mvp-paint-animation.md) | af | animation | nothing found |
@@ -1111,7 +1111,7 @@
 | 1996 | [Quake 2D graphic (LMP)](formats/q/quake-2d-graphic.md) | lmp | game graphics, sprite or bitmap font | open tool |
 | 1996 | [Quake sprite (SPR / SP2)](formats/q/quake-sprite.md) | spr spr32 | game graphics, sprite or bitmap font | open tool |
 | ~1996 | [Rocky Interlace Picture](formats/r/rocky-interlace-picture.md) | rip | raster | open tool |
-| ~1996 | [Sega SJ-1 DIGIO](formats/s/sega-sj-1-digio.md) | sj1 | camera raw | closed program only |
+| 1996 | [Sega SJ-1 DIGIO](formats/s/sega-sj-1-digio.md) | sj1 | camera raw | closed program only |
 | 1996 | [SMAUG ANSI Executable](formats/s/smaug-ansi-executable.md) | com | text or character art | nothing found |
 | 1996 | [Sony DSC-F1 Cyber-shot PMP](formats/s/sony-dsc-f1-cyber-shot-pmp.md) | pmp | camera raw | PNGCrushCS only |
 | ~1996 | [Spaceward Graphics](formats/s/spaceward-graphics.md) | r cvs rir | raster | nothing found |
@@ -1153,7 +1153,7 @@
 | <=1997 | [JPS](formats/j/jps.md) | jps | raster | library |
 | ~1997 | [KOMPAS drawing](formats/k/kompas-drawing.md) | cdw frw | vector | closed program only |
 | <=1997 | [LuraWave](formats/l/lurawave.md) | lwf | raster | PNGCrushCS only |
-| ~1997 | [Mitsubishi DJ-1000 raw](formats/m/mitsubishi-dj-1000-raw.md) | dat | camera raw | open tool |
+| 1997 | [Mitsubishi DJ-1000 raw](formats/m/mitsubishi-dj-1000-raw.md) | dat | camera raw | open tool |
 | 1997 | [MRF (Monochrome Recursive Format)](formats/m/mrf-monochrome-recursive-format.md) | mrf | raster | library |
 | 1997 | [OmniForm](formats/o/omniform.md) | ofm | raster and vector | nothing found |
 | ~1997 | [OTA bitmap](formats/o/ota-bitmap.md) | otb | raster | library |
@@ -1392,6 +1392,7 @@
 | 2001 | [Red Faction VBM](formats/r/red-faction-vbm.md) | vbm | texture | open tool |
 | ~2001 | [RenderWare TXD](formats/r/renderware-txd.md) | txd txd_tex | texture | open tool |
 | 2001 | [Scalable Vector Graphics](formats/s/scalable-vector-graphics.md) | svg svgz | vector | library |
+| 2001 | [Scribus](formats/s/scribus.md) | sla scd | document, catalogue or container | open tool |
 | 2001 | [Sega GVR / PVR (Dreamcast to GameCube)](formats/s/sega-gvr-pvr.md) | gvr | texture | open tool |
 | 2001 | [Serious Engine texture file](formats/s/serious-engine-texture-file.md) | tex tbn | texture | open tool |
 | 2001 | [Stronghold GM1](formats/s/stronghold-gm1.md) | gm1 | game graphics, sprite or bitmap font | open tool |
@@ -1455,7 +1456,6 @@
 | ~2003 | [PhotoFiltre image (PFI)](formats/p/photofiltre-image.md) | pfi | raster | nothing found |
 | <=2003 | [Pixel Studio (FileStream)](formats/p/pixel-studio.md) | ibw | raster | nothing found |
 | 2003 | [PSB](formats/p/psb.md) | psb | raster | library |
-| 2003 | [Scribus](formats/s/scribus.md) | sla scd | document, catalogue or container | open tool |
 | ?2003 | [Simbiosis IMX](formats/s/simbiosis-imx.md) | imx | game graphics, sprite or bitmap font | open tool |
 | 2003 | [Sony SRF](formats/s/sony-srf.md) | srf | camera raw | library |
 | ~2003 | [STJ stereoscopic](formats/s/stj-stereoscopic.md) | stj | raster | open tool |
@@ -1885,6 +1885,7 @@
 - DHR: see [Apple II double hi-res screen dump](formats/a/apple-ii-double-hi-res-screen-dump.md)
 - DIA: see [Atari ST Graph Diagram](formats/a/atari-st-graph-diagram.md)
 - DIB: see [BMP](formats/b/bmp.md)
+- DJ-1: see [Mitsubishi DJ-1000 raw](formats/m/mitsubishi-dj-1000-raw.md)
 - DM/PL: see [DMPL](formats/d/dmpl.md)
 - DM2: see [Gatan Digital Micrograph 2](formats/g/gatan-digital-micrograph-2.md)
 - DRG: see [AllyCAD drawing](formats/a/allycad-drawing.md)
@@ -1901,6 +1902,7 @@
 - EPA: see [Award BIOS logo](formats/a/award-bios-logo.md)
 - ESO8: see [Atari ST Arabesque](formats/a/atari-st-arabesque.md)
 - EnvisionPC map: see [Atari 8-bit EnvisionPC](formats/a/atari-8-bit-envisionpc.md)
+- Escher: see [Microsoft Office Drawing](formats/m/microsoft-office-drawing.md)
 - Esko ArtPro: see [ArtPro](formats/a/artpro.md)
 - Esri ASCII grid: see [Arc/Info ASCII Grid](formats/a/arc-info-ascii-grid.md)
 - Esri grid: see [Arc/Info Binary Grid](formats/a/arc-info-binary-grid.md)
@@ -1991,18 +1993,27 @@
 - MGF: see [Atari ST GEMView MGF](formats/a/atari-st-gemview-mgf.md)
 - ML1: see [Mapletown Network](formats/m/mapletown-network.md)
 - MRF: see [Meta Raster Format (NASA MRF)](formats/m/meta-raster-format.md)
+- MS-ODRAW: see [Microsoft Office Drawing](formats/m/microsoft-office-drawing.md)
+- MSX Interchange Format: see [MIF (MSX)](formats/m/mif-msx.md)
 - MSX2 YPIC: see [PIC (Yanagisawa)](formats/p/pic-yanagisawa.md)
 - MXPaint: see [Ability Photopaint APX](formats/a/ability-photopaint-apx.md)
+- Machine Independent File Format: see [MIFF](formats/m/miff.md)
+- Magick Image File Format: see [MIFF](formats/m/miff.md)
 - MaxonCAD 2: see [MaxonCAD (Amiga)](formats/m/maxoncad.md)
+- Medical Imaging NetCDF: see [MINC MRI](formats/m/minc-mri.md)
 - MegaTIFF: see [PHOTOMOD Raster File](formats/p/photomod-raster-file.md)
 - Micro Illustrator: see [Koala MicroIllustrator](formats/k/koala-microillustrator.md)
 - MicroDesign Area: see [MDA](formats/m/mda.md)
 - MicroDesign Page: see [MDA](formats/m/mda.md)
+- Micrografx Designer Drawing: see [Micrografx Draw](formats/m/micrografx-draw.md)
 - Micrografx FlowCharter: see [ABC FlowCharter chart](formats/a/abc-flowcharter-chart.md)
 - Microsoft Digital Image MIC (OLE FPX): see [Microsoft Image Composer](formats/m/microsoft-image-composer.md)
 - Microsoft Document Imaging Format: see [MDI](formats/m/mdi.md)
 - Microsoft Expression Media: see [Media Pro](formats/m/media-pro.md)
 - Microsoft Fax: see [AWD (At Work Document)](formats/a/awd-at-work-document.md)
+- Minolta RAW: see [Minolta MRW](formats/m/minolta-mrw.md)
+- MiraMon IMG: see [MiraMon raster](formats/m/miramon-raster.md)
+- MiraMonRaster: see [MiraMon raster](formats/m/miramon-raster.md)
 - Mode 5: see [Amstrad CPC mode 5 (CM5 + GFX)](formats/a/amstrad-cpc-mode-5.md)
 - Molecular Dynamics GEL: see [Amersham Biosciences Gel](formats/a/amersham-biosciences-gel.md)
 - MonoSTar OBJ: see [Atari ST ColorSTar / MonoSTar](formats/a/atari-st-colorstar-monostar.md)
@@ -2016,6 +2027,7 @@
 - OCP Art Studio: see [Art Studio](formats/a/art-studio.md)
 - ODF: see [Atari 8-bit OD Font Editor](formats/a/atari-8-bit-od-font-editor.md)
 - Object Bank: see [AMOS Sprite Bank](formats/a/amos-sprite-bank.md)
+- OfficeArt: see [Microsoft Office Drawing](formats/m/microsoft-office-drawing.md)
 - Openlab LIFF: see [LIFF](formats/l/liff.md)
 - PAA: see [ArmA PAA](formats/a/arma-paa.md)
 - PCP: see [Atari ST Grafik](formats/a/atari-st-grafik.md)
@@ -2070,6 +2082,7 @@
 - T.88: see [JBIG2](formats/j/jbig2.md)
 - TXE: see [Atari 8-bit Texture Editor by Mikey](formats/a/atari-8-bit-texture-editor-by-mikey.md)
 - UIMG: see [Atari ST UIMG](formats/a/atari-st-uimg.md)
+- UMAX PhotoRun: see [Mitsubishi DJ-1000 raw](formats/m/mitsubishi-dj-1000-raw.md)
 - Unified Color BEF: see [BEF](formats/b/bef.md)
 - VLM: see [Ashlar-Vellum drawing](formats/a/ashlar-vellum-drawing.md)
 - VT100 animation: see [ANSIMation](formats/a/ansimation.md)
@@ -2080,8 +2093,10 @@
 - Visualizer PIC: see [Atari 8-bit Visualizer](formats/a/atari-8-bit-visualizer.md)
 - Vivid IMG: see [Alias PIX](formats/a/alias-pix.md)
 - Windows Bitmap: see [BMP](formats/b/bmp.md)
+- Windows Draw Drawing: see [Micrografx Draw](formats/m/micrografx-draw.md)
 - Windows Media Photo: see [JPEG XR](formats/j/jpeg-xr.md)
 - XML for Visio: see [DataDiagrammingML](formats/d/datadiagrammingml.md)
+- XNB: see [Microsoft XNA Compiled Format](formats/m/microsoft-xna-compiled-format.md)
 - Xara Flare: see [Xar (vector graphics)](formats/x/xar-vector-graphics.md)
 - YAL: see [Arts & Letters clip art library](formats/a/arts-letters-clip-art-library.md)
 - ZM4: see [Atari 8-bit Zoom-4](formats/a/atari-8-bit-zoom-4.md)

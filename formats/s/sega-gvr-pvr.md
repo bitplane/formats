@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["texture"]
 extensions: ["gvr"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Nintendo GameCube, Nintendo Wii"]
+developers: ["Sega"]
 first_released: "2001"
 date_basis: "sourced"
 registry_ids:
@@ -16,33 +16,40 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples", "original software"]
 ---
 
 # Sega GVR / PVR (Dreamcast to GameCube)
 
-No description yet.
+A texture format used in Sega's games for the GameCube and Wii. It follows the Dreamcast's PVR textures, but stores the pixels in the way the GameCube needs.
 
 ## How to recognise it
 
-Not recorded yet.
+Contains `GVRT`, at the start or after a short block that begins `GBIX` (GameCube) or `GCIX` (Wii).
 
 ## Versions and variants
 
-None recorded yet.
+| Beginning | Where |
+|---|---|
+| `GBIX` | GameCube games |
+| `GCIX` | Wii games |
+
+From PNGCrushCS.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Puyo Tools | decodes the picture |
+| Puyo Tools | the textures it can work with include GVR |
+| PNGCrushCS | reads and writes |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://raw.githubusercontent.com/nickworonekin/puyotools/master/README.md>
+- [PNGCrushCS: GVR texture notes](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Gvr/SPEC.md), based on Puyo Tools and notes by GameCube fans
+- [Puyo Tools](https://github.com/nickworonekin/puyotools), open source
 
 ## Samples
 
@@ -54,11 +61,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [PVR Texture](../p/pvr-texture.md): the Dreamcast format
 
 ## Technical specification
 
-Not written yet.
+After `GVRT` come the length, the palette kind and flags, the pixel kind, the width and the height. Lengths are low byte first; everything else is high byte first. A palette and smaller copies of the picture are optional. The palette can be in a separate `.gvp` file. The pixels are in one of the GameCube's own forms, stored in small blocks.
 
 ## Open questions and notes
 
@@ -68,3 +75,4 @@ None recorded yet.
 
 - Date: <https://en.wikipedia.org/wiki/GameCube>
 - <https://github.com/nickworonekin/puyotools>
+- [PNGCrushCS: GVR texture notes](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Gvr/SPEC.md)

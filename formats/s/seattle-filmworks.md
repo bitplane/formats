@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["sfw", "pwp", "pwm", "alb"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows, Macintosh"]
+developers: ["Seattle FilmWorks"]
 first_released: "~1994"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["seattleFilmWorks"]
 opened_by: "library"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Seattle FilmWorks
@@ -38,19 +38,14 @@ Names other tools give it: `Seattle FilmWorks`, `Seattle Film Works :sfw:`.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| Seattle FilmWorks SFW Image Format | not given | [fmt/1104](https://pronom.nationalarchives.gov.uk/fmt/1104) |
+The table under Technical specification lists the kinds. In short: SFW93A up to 1994, then SFW94A, SFW95B for pictures fetched from the Internet, and SFW98A. The company sent out files from 1993 or 1994 to 2001. PRONOM lists SFW as [fmt/1104](https://pronom.nationalarchives.gov.uk/fmt/1104).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ImageMagick | reads |
+| ImageMagick | reads files that begin `SFW94` only |
 | abydosconvert | decodes the picture |
-| ImageMagick (via dexvert) | separate converter |
 | GIMP | separate converter |
 | XnView | named in its format list, depth unknown |
 
@@ -67,9 +62,7 @@ Not all of these have been checked against the table above.
   - [sfwwhichfmt.c](http://jonesrh.info/sfw/sfwwhichfmt.c) - Utility to display information about SFW/PWP files.
 - [File format conversion software for Seattle FilmWorks products](https://web.archive.org/web/20130603014126/http://www.lipman.org/software/sfw/) → [sfwjpg-unix.tar](https://web.archive.org/web/20130603014126/http://www.lipman.org/software/sfw/sfwjpg-unix.tar) (from archive.org)
   - [SFWJPG](http://www.joenord.com/apps/sfwjpg/) (Windows version of sfwjpg-unix.tar)
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick)
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 
 ## Documentation
 
@@ -78,6 +71,7 @@ Not all of these have been checked against the table above.
 - [jonesrh .sfw conversion portal](http://jonesrh.info/sfw/index.html)
 - [Seattle FilmWorks](https://en.wikipedia.org/wiki/Seattle_FilmWorks)
 - [PhotoWorks software FAQ (archived)](https://web.archive.org/web/20000511114258/http://www.photoworks.com/support/faq/softwarefaq.asp)
+- [jonesrh.info: .sfw conversion portal](https://jonesrh.info/sfw/index.html), the fullest description of the formats
 
 ## Samples
 
@@ -89,11 +83,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [JPEG](../j/jpeg.md) and [BMP](../b/bmp.md): the pictures inside
 
 ## Technical specification
 
-Not written yet.
+An SFW94A file is a JPEG with some of its marker bytes changed and its standard Huffman tables left out. A program can turn it back into an ordinary JPEG by putting them right.
 
 What the ArchiveTeam wiki says:
 
@@ -119,3 +113,6 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Seattle_FilmWorks), CC0
 - [dexvert: `src/format/image/seattleFilmWorks.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/seattleFilmWorks.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 416
+- <https://jonesrh.info/sfw/index.html>
+- [ImageMagick: `sfw.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/sfw.c)
+- <https://en.wikipedia.org/wiki/Seattle_FilmWorks>

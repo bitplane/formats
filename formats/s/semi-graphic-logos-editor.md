@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["sge"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # Semi-Graphic logos Editor
@@ -26,29 +26,23 @@ Semi-Graphic logos Editor is a graphics program for the Atari line of computers.
 
 ## How to recognise it
 
-Not recorded yet.
+No signature. The file is always 960 bytes long.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: 960 characters with four changed ones |
+| RECOIL | reads; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-None found yet.
+The layout comes from RECOIL.
 
 ## Samples
 
@@ -60,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+A screen of 40x24 characters, one byte each. It is drawn with the Atari's own character set, in which two characters are replaced by chequered blocks. From [RECOIL's `recoil.fu`, line 18623](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L18623).
 
 ## Open questions and notes
 

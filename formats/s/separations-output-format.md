@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples", "original software"]
 ---
 
 # Separations output format
@@ -32,7 +32,7 @@ The file starts with seven ASCII characters `SepOutF` and then the next byte has
 
 ## Versions and variants
 
-None recorded yet.
+Only one version is known.
 
 ## What opens it
 
@@ -44,7 +44,7 @@ This comes from an independent secondary source. No files have been opened to te
 
 ## Documentation
 
-None found yet.
+The documentation is in the source code of TeXnicard, says the wiki. The server that holds it did not answer when this page was written.
 
 ## Samples
 
@@ -56,11 +56,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+Only what the wiki says is known here: one page, up to 255 named colours, up to 16 bits each.
 
 ## Open questions and notes
 

@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["avb", "bgb"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Microsoft"]
 first_released: "1996"
 date_basis: "sourced"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Microsoft Comic Chat
 
-Microsoft Comic Chat was an IRC chat client that tried to represent a chat in the style of a comic book, with participants as graphical characters and their messages displayed in speech bubbles. It could use custom background and character graphics, given the extensions ".bgb" and ".avb", respectively. Characters and backgrounds were initially greyscale, but version 2.1 allowed the inclusion of color. (source: <https://www.mermeliz.com/cchars.htm#mschat21)> It was conceived, and its development led, by David Kurlander. (source: <https://kurlander.net/DJ/Projects/ComicChat/resources.html)> Comic Chat was released 1996 and last updated in 1999. (source: [Microsoft Comic Chat](https://en.wikipedia.org/wiki/Microsoft_Comic_Chat)) The source code was released in 2026.
+Characters (`.avb`) and backgrounds (`.bgb`) for Microsoft Comic Chat, a chat program that showed conversations as a comic strip. David Kurlander of Microsoft Research led the work. Microsoft published the program's source code in July 2026.
 
 ## How to recognise it
 
@@ -36,38 +36,26 @@ All files normally end with bytes `07 00`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Version 1 | August 1996 (program) | Used by Comic Chat 1.0 to 2.1. Pictures are kept as [BMP](../b/bmp.md) | https://fileformats.archiveteam.org/wiki/Microsoft_Comic_Chat, [Wikipedia](https://en.wikipedia.org/wiki/Microsoft_Comic_Chat) |
+| Version 2 | not found | Used by Comic Chat 2.5. Pictures are packed with zlib | https://fileformats.archiveteam.org/wiki/Microsoft_Comic_Chat |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture |
+| [Microsoft Comic Chat](https://github.com/microsoft/comic-chat) | the original program, now open source (MIT) |
+| [deark](https://entropymine.com/deark/) | takes out the pictures |
+| [AVBuster](https://archive.org/details/AVBuster) (C++) | takes out the pictures; [source with comments](https://pastebin.com/NdHLHRPJ) |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- Microsoft Comic Chat itself
-  - [Source code](https://github.com/microsoft/comic-chat)
-- [AVBuster](https://archive.org/details/AVBuster), [C++](https://fileformats.archiveteam.org/wiki/C%2B%2B) program to extract images
-  - [Annotated source](https://pastebin.com/NdHLHRPJ)
-- [Page with creation programs](https://www.mermeliz.com/programs.htm)
-- [deark](https://entropymine.com/deark/)
-
 ## Documentation
 
-### More links
-
-- [David Kurlander's Comic Chat Resources](https://kurlander.net/DJ/Projects/ComicChat/resources.html)
-  - [Comic Chat - How to Get Started](https://kurlander.net/DJ/Projects/ComicChat/GettingStarted.html)
-- [Mermaid Elizabeth's Microsoft Comic Chat Resources Link Page & Support](https://mermeliz.com/) (Somehow still being updated in 2020)
-  - [Phoenix Comic Chat Help](https://www.mermeliz.com/phoenix-online/helpsite/cchelp.htm)
-- [Microsoft Comic Chat How2](http://www.angelfire.com/comics/botender/how2.html)
-- [Sniffles' Comic Chat Place](https://web.archive.org/web/20090706192510/http://sniffles.ca/)
-- [Microsoft Comic Chat](https://en.wikipedia.org/wiki/Microsoft_Comic_Chat)
+- [Source code of Comic Chat](https://github.com/microsoft/comic-chat), by Microsoft
+- [Comic Chat resources](https://kurlander.net/DJ/Projects/ComicChat/resources.html), by David Kurlander
+- [Microsoft Comic Chat on Wikipedia](https://en.wikipedia.org/wiki/Microsoft_Comic_Chat)
 
 ## Samples
 
@@ -122,3 +110,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/Microsoft_Comic_Chat>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Microsoft_Comic_Chat), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt)
+- [Microsoft: comic-chat](https://github.com/microsoft/comic-chat)

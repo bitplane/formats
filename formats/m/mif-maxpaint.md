@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["mif"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["MS-DOS"]
+developers: ["Larry L. Athey", "BBS Utiliteez"]
 first_released: "<=1998"
 date_basis: "sourced"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["versions", "samples", "reverse engineering"]
 ---
 
 # MIF (MAXpaint)
 
-MIF is an obscure raster graphics format associated with MAXpaint, a graphics program for DOS developed by Larry L. Athey and BBS Utiliteez.
+Pictures from MAXpaint, a paint program for DOS by Larry L. Athey and BBS Utiliteez. A file is a [PCX](../p/pcx.md) picture packed once more with PKWARE's Implode method.
 
 ## How to recognise it
 
-It seems likely that the intermediate PCX file always begins with bytes `0a 05 01 08`, and that the same compression settings are always used. If so, a MIF file always begins with bytes (hex) `00 06 14 14 08 80`.
+Files probably begin with `00 06 14 14 08 80`. This is worked out on the ArchiveTeam wiki from how PCX files begin, and is not certain. The extension is `.mif`, which several other formats use too.
 
 ## Versions and variants
 
@@ -34,22 +34,16 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
+No open reader was found.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [VIEW.EXE v2.10](http://cd.textfiles.com/thebbsorg/max_files/view_210.rar) - Image viewer for DOS
-- [MAXpaint v2.10](http://cd.textfiles.com/thebbsorg/max_files/mxp_v210.rar)
+| Program | What it does |
+|---|---|
+| MAXpaint, VIEW.EXE | the original programs |
 
 ## Documentation
 
-- Notes: PCX compressed with PKWARE Implode
-
-### More links
-
-- [Developer's website (1999 archive)](https://web.archive.org/web/19990424123621/http://www.maxgfx.com/index.htm)
+- [MIF (MAXpaint)](https://fileformats.archiveteam.org/wiki/MIF_(MAXpaint)) on the ArchiveTeam wiki, the only description
+- [The maker's website in 1999](https://web.archive.org/web/19990424123621/http://www.maxgfx.com/index.htm) (archived copy)
 
 ## Samples
 
@@ -57,28 +51,20 @@ None recorded yet.
 
 ## Original software
 
-- MAXpaint 2.10; DOS; shareware
-- Where: no copy found by title on archive.org
-- Best starting point available: a program that writes it
+- [MAXpaint 2.10](http://cd.textfiles.com/thebbsorg/max_files/mxp_v210.rar): writes the format
+- [VIEW.EXE 2.10](http://cd.textfiles.com/thebbsorg/max_files/view_210.rar): only shows pictures
 
 ## Related formats
 
-None recorded yet.
+- [PCX](../p/pcx.md): what is inside
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Format details
-
-A MIF file is evidently a [PKWARE DCL Implode](https://fileformats.archiveteam.org/wiki/PKWARE_DCL_Implode)-compressed [PCX](../p/pcx.md) file.
+Unpack the whole file with PKWARE DCL "explode". The result is an ordinary PCX file.
 
 ## Open questions and notes
 
-- a published layout exists (PCX packed with PKWARE Implode), so this is a reader to write and not a puzzle
-- Other work: PNGCrushCS open issue #841 (MIF (MAXpaint))
+- Since both steps are well known, a reader would be easy to write.
 
 ## Sources
 

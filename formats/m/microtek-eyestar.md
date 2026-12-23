@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # Microtek Eyestar
 
-No description yet.
+Pictures from Eyestar, which seems to be scanner software by Microtek. Only XnView's format list names the format.
 
 ## How to recognise it
 
-Not recorded yet.
+The extension is `.img`, which many other formats use too. No signature is known.
 
 ## Versions and variants
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found.
 
 ## Samples
 

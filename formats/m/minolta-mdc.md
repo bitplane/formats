@@ -6,7 +6,7 @@ kinds: ["camera raw"]
 extensions: ["mdc"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Minolta"]
 first_released: "1995"
 date_basis: "sourced"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
+status: researched
 needs: ["versions", "specification", "samples"]
 ---
 
 # Minolta MDC (RD-175)
 
-No description yet.
+Raw pictures from the Minolta RD-175, a digital SLR camera of 1995 with three small sensors.
 
 ## How to recognise it
 
-Not recorded yet.
+LibRaw knows the files by their size of 1,138,688 bytes. The extension is `.mdc`.
 
 ## Versions and variants
 
@@ -36,14 +36,16 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| ImageMagick | reads, with conditions |
-| LibRaw | decodes the picture |
+| LibRaw | reads the raw picture, 1534×986 |
+| ImageMagick | reads it through LibRaw |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/Minolta_RD-175>
+None found for the file format. LibRaw's source is the only description.
+
+- [Minolta RD-175 on Wikipedia](https://en.wikipedia.org/wiki/Minolta_RD-175)
 
 ## Samples
 
@@ -55,11 +57,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Minolta MRW](../m/minolta-mrw.md): the raw format of Minolta's later cameras
 
 ## Technical specification
 
-Not written yet.
+From LibRaw's source. The file is 1,481 rows of 768 bytes after a header of 513 bytes, with 8 bits per value. The rows are not in the order of the picture: they come in groups of 82, and LibRaw puts them in place.
 
 ## Open questions and notes
 

@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "samples", "reverse engineering", "original software"]
 ---
 
 # SciFax
 
-No description yet.
+A fax picture format known only from lists: XnView names it "SciFax", and FILExt says that GraphicConverter for Windows used the name too. Which program made it was not found.
 
 ## How to recognise it
 
-Not recorded yet.
+No signature is known. The extension `.sci` is mostly used by Scilab, a program for mathematics.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found.
 
 ## Samples
 
@@ -54,19 +54,21 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+Not known.
 
 ## Open questions and notes
 
 - PNGCrushCS's SciFax entry uses a made-up "SF" header
 - not credited
+- TrID, dexvert, deark and RECOIL do not know this format.
 
 ## Sources
 
 - Date: no source
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 399
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/SciFax`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/SciFax)
+- <https://filext.com/file-extension/SCI>

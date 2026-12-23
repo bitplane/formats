@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["icon or cursor"]
 extensions: ["bdr"]
 mime_types: []
-platforms: ["Microsoft Publisher and Word"]
-developers: []
+platforms: ["Windows"]
+developers: ["Microsoft"]
 first_released: "~1993"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,19 @@ registry_ids:
   loc: []
   dexvert: ["microsoftBorderArt"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # Microsoft border art
 
-No description yet.
+Patterns for decorated borders in Microsoft Publisher. Publisher 97 came with 162 patterns in fifteen files. One file holds several patterns.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins with `58 54 01 00` (`XT`), according to TrID. The extension is `.bdr`.
+
+Names other tools give it: `Microsoft Border art`.
 
 ## Versions and variants
 
@@ -34,23 +36,26 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
+No open reader was found.
+
+| Program | What it does |
+|---|---|
+| Microsoft Publisher | the original program; reads the patterns, and changes the file when a pattern is deleted |
 
 ## Documentation
 
-None found yet.
+None found for the file format.
+
+- [Microsoft article Q169246](https://ftp.zx.net.nz/pub/archive/ftp.microsoft.com/MISC/KB/en-us/169/246.HTM): where the files are and what is in them
+- [Microsoft article Q212639](https://ftp.zx.net.nz/pub/archive/ftp.microsoft.com/MISC/KB/en-us/212/639.HTM): how to turn a border into a single picture in Publisher 2000
 
 ## Samples
 
-- TrID's definition was made from 15 files; Publisher 97 keeps its set in a Borders folder
+The fifteen files are on the Publisher 97 disc, in the `Borders` folder.
 
 ## Original software
 
-- Microsoft Publisher 97; Windows 32-bit; full program; the format owner's own
-- Where: Microsoft Publisher 97 is on archive.org
-- Exports: a Microsoft article shows how to turn a border into a single picture inside Publisher
-- Best starting point available: only a viewer or converter
-- Remark: whether it writes border files was not checked
+- [Microsoft Publisher 97](https://archive.org/details/microsoft-publisher-97) on archive.org
 
 ## Related formats
 
@@ -62,8 +67,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- each file holds several border patterns
-- begins with "XT" 01 00
+- TrID's description was made from 15 files, the number that Publisher 97 has.
 
 ## Sources
 

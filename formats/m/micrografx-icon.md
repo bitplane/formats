@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["icon or cursor"]
 extensions: ["icn"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Micrografx"]
 first_released: "~1992"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["micrografxIcon"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions"]
 ---
 
 # Micrografx Icon
 
-Micrografx Icon (ICN) is an icon format used by some Micrografx applications, such as Simply 3D.
+Small pictures of 80×60 pixels that some Micrografx programs, such as Simply 3D, show in their menus.
 
 ## How to recognise it
 
-At least some ICN files begin with ASCII "`ZZZZ`".
+Begins with `ZZZZ`, then `64 01 00 00` in the files wuimg accepts. The extension is `.icn`.
 
 Names other tools give it: `Micrografx Icon`.
 
@@ -38,13 +38,13 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| wuimg | decodes the picture: the .icn files of Micrografx programs |
+| wuimg | decodes the pictures |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-None found yet.
+None found. wuimg's source is the only description.
 
 ## Samples
 
@@ -61,7 +61,17 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From wuimg's source; parts marked "?" are its author's guesses. Little-endian.
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 4 | `ZZZZ` |
+| 4 | 4 | version? (`0x164`) |
+| 8 | 1 | 0 = colour, four bytes per pixel; 1 = one byte per pixel, grey? |
+| 36 | 4 | number of pictures |
+| 40 | | the pictures |
+
+Each picture has a byte that says whether it holds one or two images, a type and a name of up to 20 letters each, and then the pixels, not packed, with the bottom row first.
 
 ## Open questions and notes
 

@@ -1,7 +1,7 @@
 ---
 id: microsoft-xna-compiled-format
 name: "Microsoft XNA Compiled Format"
-also_known_as: []
+also_known_as: ["XNB"]
 kinds: ["texture"]
 extensions: ["xnb"]
 mime_types: []
@@ -16,36 +16,34 @@ registry_ids:
   loc: []
   dexvert: ["xnbTexture2D"]
 opened_by: "open tool"
-status: draft
+status: researched
 needs: ["versions"]
 ---
 
 # Microsoft XNA Compiled Format
 
-XNB files are created by [Microsoft XNA](https://en.wikipedia.org/wiki/Microsoft_XNA) and distributed with many games. XNB is a general serialization format capable of representing arbitrary .NET objects, but there are common definitions for textures, sound samples, 3D models, fonts, and other game data. XNB files may use [LZX](https://fileformats.archiveteam.org/wiki/LZX) compression (referred to as the Xbox XMemCompress format).
+Game data prepared by Microsoft XNA, a set of tools for making games for Windows and Xbox. An `.xnb` file can hold a picture ("texture"), a sound, a 3D model, a font or anything else that a game needs.
 
 ## How to recognise it
 
-Files begin with ASCII characters "`XNB`", followed by "`w`", "`m`", or "`x`".
+Begins with `XNB` and one more letter: `w`, `m` or `x`, for the kind of device. The extension is `.xnb`.
 
 ## Versions and variants
 
-None recorded yet.
+The published description is for XNA Game Studio 4.0 (2011). Older versions were not looked up.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| vibe2png (AI-written decoder in dexvert) | decodes the picture |
-| XnaConvert (New BSD) | separate converter: Texture2D to PNG |
+| [XnaConvert](https://github.com/Athari/XnaConvert) | turns pictures into PNG; free program under the BSD licence |
+| vibe2png, in dexvert | decodes pictures without their header (`.texture2d`); its own files say that it was written with AI |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-Microsoft provides [XNB format documentation and sample code (archived)](https://web.archive.org/web/20180731134229/http://xbox.create.msdn.com/en-US/sample/xnb_format).
-
-- Specification: <https://web.archive.org/web/20180731134229/http://xbox.create.msdn.com/en-US/sample/xnb_format>
+- [Compiled (XNB) Content Format](https://web.archive.org/web/20180731134229/http://xbox.create.msdn.com/en-US/sample/xnb_format) (archived copy), by Microsoft, July 2011, with an example reader in C++
 
 ## Samples
 
@@ -57,7 +55,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [DirectDraw Surface](../d/directdraw-surface.md): also used for game textures
 
 ## Technical specification
 
@@ -73,3 +71,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Microsoft_XNA_Compiled_Format), CC0
 - [dexvert: `src/format/image/xnbTexture2D.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/xnbTexture2D.js)
 - <https://github.com/Athari/XnaConvert>
+- [Compiled (XNB) Content Format](https://web.archive.org/web/20180731134229/http://xbox.create.msdn.com/en-US/sample/xnb_format)

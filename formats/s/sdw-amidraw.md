@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["sdw"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Samna, later Lotus"]
 first_released: "~1990"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["amiDrawSDW"]
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["specification", "reverse engineering"]
 ---
 
 # SDW (AmiDraw)
@@ -28,19 +28,11 @@ At least some versions are associated with something called AmiDraw (a component
 
 ## How to recognise it
 
-Some files begin with ASCII "`SM`".
-
-According to [PRONOM](https://fileformats.archiveteam.org/wiki/PRONOM), some files begin with ASCII "`AMI_METAFILE_FORMAT VERSION`".
-
-Names other tools give it: `AmiDraw Drawing`.
+TrID knows two kinds: `SM` with the byte 1 at offset 3 (from 172 files), and `AMI_METAFILE_FORMAT VERSION` (from 2 files).
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| AMI Draw Vector Image | not given | [x-fmt/290](https://pronom.nationalarchives.gov.uk/x-fmt/290) |
+The two beginnings above are the only known kinds.
 
 ## What opens it
 
@@ -49,19 +41,13 @@ No open reader for the full picture was found.
 | Program | What it does |
 |---|---|
 | Oracle Outside In (commercial SDK) | needs a closed or Windows-only part: "Ami Draw (SDW)" |
-| keyViewPro (run by dexvert, win7) | another old program |
+| keyViewPro | an old Windows viewer; dexvert uses it to convert these files |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [KeyView Pro](https://archive.org/details/KeyViewPro/)
-
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
@@ -78,11 +64,11 @@ None found yet.
 
 ## Related formats
 
-None recorded yet.
+None known. StarWriter documents also use `.sdw`, but are not drawings.
 
 ## Technical specification
 
-Not written yet.
+Not known.
 
 ## Open questions and notes
 
@@ -99,3 +85,4 @@ Not written yet.
 - <https://archive.org/details/KeyViewPro/>
 - <https://pronom.nationalarchives.gov.uk/x-fmt/290>
 - <https://archive.org/details/lotus-ami-pro-3.1>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (AmiDraw Drawing)

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["fax or scanned page"]
 extensions: ["pbt"]
 mime_types: []
-platforms: []
+platforms: ["Classic Mac OS"]
 developers: []
 first_released: "~1990"
 date_basis: "unsourced estimate"
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "samples", "original software"]
 ---
 
 # Micro Dynamics MARS
 
-No description yet.
+A scanned black-and-white page from MARS, a Macintosh program for keeping documents on optical discs. PNGCrushCS is the only source found that says what the program was.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins with `02 00` and `PBIT`, according to PNGCrushCS. The extension is `.pbt`.
 
 ## Versions and variants
 
@@ -36,16 +36,14 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: Group 4 page behind a 512-byte header; layout taken from XnView's converter; own claims: written files checked with XnView |
 | XnView | named in its format list, depth unknown |
-
-PNGCrushCS says its layout came from: XnView's converter.
+| [PNGCrushCS](https://github.com/Hawkynt/PNGCrushCS/tree/main/Hawkynt.FileFormats.Images/Formats/MicroDynamicsMars) (C#) | reads and writes |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found.
 
 ## Samples
 
@@ -61,7 +59,17 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+This is known only from PNGCrushCS, whose author worked it out by testing files with XnView. It has not been compared with a real file.
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 6 | signature |
+| 6 | 4 | dots per inch |
+| 12 | 4 | height |
+| 16 | 4 | width |
+| 512 | | the page, packed as CCITT Group 4 fax |
+
+Numbers are big-endian.
 
 ## Open questions and notes
 

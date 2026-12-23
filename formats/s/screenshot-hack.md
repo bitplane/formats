@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["pdb"]
 mime_types: []
 platforms: ["Palm OS"]
-developers: []
+developers: ["Linkesoft"]
 first_released: "~2000"
 date_basis: "estimate, with a sourced limit of <=2002"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "samples", "reverse engineering"]
 ---
 
 # ScreenShot Hack
@@ -30,11 +30,11 @@ ScreenShot Hack stores captured images in a file named ScreenShotDB.pdb, which i
 
 ## How to recognise it
 
-Not recorded yet.
+A Palm OS database file named `ScreenShotDB.pdb`.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
@@ -50,10 +50,8 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-### More links
-
+- [ScreenShot manual](https://linkesoft.com/screenshot/manual.html); it does not describe the file
 - [Palm Review: ScreenShot Hack](http://www.geek.com/hwswrev/palmpilot/scrshothack.htm)
-- <http://cd.textfiles.com/palmpilotc/INTRFACE/> - Hack Master, and some other apps that use it, can be found here
 
 ## Samples
 
@@ -68,11 +66,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [TealPaint](../t/tealpaint.md) and [Palm Database ImageViewer](../p/palm-database-imageviewer.md): other pictures kept in Palm databases
 
 ## Technical specification
 
-Not written yet.
+Not known.
 
 ## Open questions and notes
 

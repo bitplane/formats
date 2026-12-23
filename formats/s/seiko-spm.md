@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["xqd", "xqf"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Seiko Instruments"]
 first_released: "~1995"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,34 +16,35 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # Seiko SPM
 
-No description yet.
+A measurement format from scanning probe microscopes by Seiko Instruments. A file holds a map of heights or similar values.
 
 ## How to recognise it
 
-Not recorded yet.
+No signature was found in the sources read. Gwyddion lists the extensions `.xqb`, `.xqd`, `.xqt`, `.xqp`, `.xqj` and `.xqi`.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Gwyddion | decodes the picture: listed as Seiko SII, .xqb to .xqt |
-| Bio-Formats | decodes the picture: its source reads the pixels |
+| Gwyddion | reads; no writing |
+| Bio-Formats | reads the pixels, the comment and the scale |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://bio-formats.readthedocs.io/en/stable/supported-formats.html>
+- [Bio-Formats: `SeikoReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/SeikoReader.java)
+- [Gwyddion: supported file formats](http://gwyddion.net/documentation/user-guide-en/file-formats.html)
 
 ## Samples
 
@@ -55,11 +56,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+Low byte first. The header has 2944 bytes. It holds a comment at 40, the pixel sizes at 156 and 164, and the width and height at 1402 and 1404. One picture of 16-bit whole numbers follows.
 
 ## Open questions and notes
 
@@ -68,5 +69,5 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- `sources/p3/gwy/formats.html` (survey file; public link needed)
-- `sources/p3/bf/SeikoReader.java` (survey file; public link needed) (github.com/ome/bioformats)
+- [Gwyddion: supported file formats](http://gwyddion.net/documentation/user-guide-en/file-formats.html)
+- [Bio-Formats: `SeikoReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/SeikoReader.java)

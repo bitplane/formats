@@ -6,7 +6,7 @@ kinds: ["vector"]
 extensions: ["sda"]
 mime_types: ["application/vnd.stardivision.draw", "application/x-stardraw"]
 platforms: []
-developers: []
+developers: ["Star Division, later Sun Microsystems"]
 first_released: "~1995"
 date_basis: "estimate, with a sourced limit of >=1985"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "reverse engineering"]
+status: researched
+needs: ["date", "specification"]
 ---
 
 # SDA (StarOffice)
@@ -44,13 +44,13 @@ No open reader for the full picture was found.
 
 | Program | What it does |
 |---|---|
-| libstaroffice, used by LibreOffice Draw (open source) | partial: basic shapes, bitmaps and some formatting; "still incomplete" |
+| libstaroffice, used by LibreOffice Draw | reads basic shapes, bitmaps and some formatting; its authors call it incomplete |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-None found yet.
+None from the maker. [libstaroffice](https://github.com/fosnola/libstaroffice) is open source.
 
 ## Samples
 
@@ -64,11 +64,11 @@ None found yet.
 
 ## Related formats
 
-None recorded yet.
+- [SXD](../s/sxd.md): the format that replaced it
 
 ## Technical specification
 
-Not written yet.
+Not described in any document found. libstaroffice's source shows how to read the basic shapes.
 
 What the ArchiveTeam wiki says:
 

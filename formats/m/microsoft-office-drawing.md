@@ -1,12 +1,12 @@
 ---
 id: microsoft-office-drawing
 name: "Microsoft Office Drawing"
-also_known_as: []
+also_known_as: ["OfficeArt", "Escher", "MS-ODRAW"]
 kinds: ["vector"]
 extensions: []
 mime_types: []
 platforms: []
-developers: []
+developers: ["Microsoft"]
 first_released: "1996"
 date_basis: "sourced"
 registry_ids:
@@ -16,35 +16,34 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["versions", "samples"]
 ---
 
 # Microsoft Office Drawing
 
-Microsoft Office Drawing Specification 97 - 2007 
-
-This file format is incorporated into various [Microsoft Office](https://fileformats.archiveteam.org/wiki/Microsoft_Office) application binary file formats but has also been published separately. The 'OfficeArt' data represents the drawing elements and associated formatting in MS Office applications.
+The shapes, pictures and drawings inside old Microsoft Office files, such as `.doc`, `.xls` and `.ppt`. It is not a file of its own. Microsoft calls it OfficeArt.
 
 ## How to recognise it
 
-Not recorded yet.
+It has no signature or extension, because it is always inside another file.
 
 ## Versions and variants
 
-None recorded yet.
+Microsoft's document covers Office 97 to 2007. Which parts came with which version was not looked up.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| LibreOffice (msfilter) | decodes the picture |
+| Microsoft Office | the original programs |
+| LibreOffice | draws the shapes |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-None found yet.
+- [MS-ODRAW: Office Drawing Binary File Format](https://learn.microsoft.com/en-us/openspecs/office_file_formats/ms-odraw/), the full specification by Microsoft
 
 ## Samples
 
@@ -52,11 +51,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- Microsoft Office 97 and later
 
 ## Related formats
 
-None recorded yet.
+- [WMF](../w/windows-metafile.md) and [EMF](../e/enhanced-metafile.md): kinds of picture that can be inside
 
 ## Technical specification
 
@@ -70,4 +69,5 @@ None recorded yet.
 
 - Date: <https://en.wikipedia.org/wiki/Microsoft_Office_97>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Microsoft_Office_Drawing), CC0
-- <https://raw.githubusercontent.com/LibreOffice/core/master/filter/source/msfilter/msdffimp.cxx>
+- [LibreOffice: `msdffimp.cxx`](https://github.com/LibreOffice/core/blob/master/filter/source/msfilter/msdffimp.cxx)
+- <https://learn.microsoft.com/en-us/openspecs/office_file_formats/ms-odraw/>

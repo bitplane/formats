@@ -5,8 +5,8 @@ also_known_as: ["Microsoft Digital Image MIC (OLE FPX)"]
 kinds: ["raster"]
 extensions: ["mic"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Microsoft"]
 first_released: "~1996"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["microsoftImageComposer"]
 opened_by: "library"
-status: draft
+status: researched
 needs: ["date", "versions", "specification"]
 ---
 
 # Microsoft Image Composer
 
-Microsoft Image Composer was a graphics editor bundled with some versions of Microsoft FrontPage. It has a proprietary native .mic image format.
-
-Its successor was [PhotoDraw](../m/mix-photodraw.md).
+Pictures from Microsoft Image Composer, a graphics editor that came with some versions of FrontPage. A picture is put together from separate cut-out images, called sprites.
 
 ## How to recognise it
+
+It is an [OLE2](https://en.wikipedia.org/wiki/Compound_File_Binary_Format) file and begins with `D0 CF 11 E0 A1 B1 1A E1`, like old Word files. Inside are parts whose names end in `.ACI`, each with an `Image`. The extension is `.mic`.
 
 Names other tools give it: `Microsoft Image Composer graphics`.
 
@@ -38,25 +38,15 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| Pillow | reads, with conditions |
-| XnView | named in its format list, depth unknown |
-| photoDraw (run by dexvert, win7) | another old program |
+| Pillow | opens each sprite as a picture of its own, but does not put the whole picture together; needs the olefile package |
+| Microsoft PhotoDraw | old program that dexvert uses to convert the files |
+| Konvertor, ThumbsPlus, XnView | named in format lists |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [ThumbsPlus](http://www.cerious.com/)
-
 ## Documentation
 
-### More links
-
-- [Microsoft_IC.pdf](http://www.emcp.com/product_catalog/marquee_resource_center/FrontPage/student_resources/Microsoft_IC.pdf)
+None found. Pillow's source shows where the sprites are.
 
 ## Samples
 
@@ -68,11 +58,12 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [MIX (PhotoDraw)](../m/mix-photodraw.md): the format of the program that replaced it
+- [TIFF](../t/tiff.md): how each sprite is stored
 
 ## Technical specification
 
-Not written yet.
+From Pillow's source. Every part named `<something>.ACI/Image` is a complete [TIFF](../t/tiff.md) file. How the sprites are placed was not found.
 
 ## Open questions and notes
 

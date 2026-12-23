@@ -52,8 +52,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [byLight website](https://web.archive.org/web/20040724081122/http://www.hotfreeware.com/), archived copy
-- [20/20 website](https://web.archive.org/web/20040703082914/http://www.hotfreeware.com/2020/2020.htm), archived copy
+- [byLight website](http://hotfreeware.com/)
+- [20/20 website](http://hotfreeware.com/2020/2020.htm)
 - [20/20 help](https://web.archive.org/web/20040703083952/http://www.hotfreeware.com/ftp/2020/2020doc.zip), archived copy
 
 ## Samples
@@ -62,7 +62,7 @@ None recorded yet.
 
 ## Original software
 
-- 20/20 for Windows by byLight Technologies; version 2.2.7 reads and writes the format, says its [archived page](https://web.archive.org/web/20040703082914/http://www.hotfreeware.com/2020/2020.htm)
+- 20/20 for Windows by byLight Technologies; version 2.2.7 reads and writes the format, says its [page](http://hotfreeware.com/2020/2020.htm)
 
 ## Related formats
 
@@ -84,5 +84,5 @@ From PNGCrushCS, which worked it out from XnView's behaviour; there is no other 
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/ByLight`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/ByLight)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 508
 - [PNGCrushCS: `ByLightFile.cs`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/ByLight/ByLightFile.cs)
-- [20/20 website](https://web.archive.org/web/20040703082914/http://www.hotfreeware.com/2020/2020.htm), archived copy
+- [20/20 website](http://hotfreeware.com/2020/2020.htm)
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `byLight Image Format bitmap`
