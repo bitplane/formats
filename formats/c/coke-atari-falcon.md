@@ -1,38 +1,38 @@
 ---
 id: coke-atari-falcon
 name: "COKE (Atari Falcon)"
-also_known_as: []
+also_known_as: ["COKE", "TG1"]
 kinds: ["raster"]
 extensions: ["tg1"]
 mime_types: []
 platforms: ["Atari Falcon"]
 developers: []
-first_released: "~1994"
-date_basis: "unsourced estimate"
+first_released: "~1993"
+date_basis: "estimate, with a sourced limit of >=1992"
 registry_ids:
   just_solve: "COKE (Atari Falcon)"
-  pronom: []
+  pronom: ["fmt/1587"]
   wikidata: []
   loc: []
   dexvert: ["tg1"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # COKE (Atari Falcon)
 
-COKE format is a simple uncompressed raster image format associated with Atari Falcon computers.
+A simple picture format for the Atari Falcon, with 16 bits for each pixel.
 
 ## How to recognise it
 
-Files begin with ASCII "`COKE format.`".
-
-Names other tools give it: `COKE format bitmap`, `deark: coke`.
+The files start with the text `COKE format.`
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 1.00 | not found | The header is 18 bytes long | [Atari Forum Wiki](https://temlib.org/AtariForumWiki/index.php/COKE_file_format) |
 
 ## What opens it
 
@@ -44,16 +44,15 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
+### From the ArchiveTeam wiki
 
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 - [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer)
 
 ## Documentation
 
 - [COKE file format](https://temlib.org/AtariForumWiki/index.php/COKE_file_format), from the Atari Forum Wiki
+- [Atari Forum Wiki: COKE file format](https://temlib.org/AtariForumWiki/index.php/COKE_file_format)
+- [PRONOM: fmt/1587](https://pronom.nationalarchives.gov.uk/fmt/1587)
 
 ## Samples
 
@@ -70,7 +69,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From the Atari Forum Wiki. After the 12 letters come the width, the height and the place where the pixels start, 2 bytes each. The pixels have 2 bytes each: 5 bits of red, 6 of green and 5 of blue. All numbers are big-endian, and there is no packing.
 
 ## Open questions and notes
 
@@ -78,7 +77,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Wikipedia: Atari Falcon](https://en.wikipedia.org/wiki/Atari_Falcon) (the computer came out in 1992)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/COKE_(Atari_Falcon)), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 162
 - [dexvert: `src/format/image/tg1.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/tg1.js)

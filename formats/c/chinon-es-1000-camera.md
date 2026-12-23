@@ -6,7 +6,7 @@ kinds: ["camera raw"]
 extensions: ["cmt"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Chinon"]
 first_released: "~1996"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "samples"]
 ---
 
 # Chinon ES-1000 camera (CMT)
 
-No description yet.
+Pictures from the Chinon ES-1000, a digital camera.
 
 ## How to recognise it
 
-Not recorded yet.
+The files start with `COMET` and are 125,056 bytes long, going by PNGCrushCS.
 
 ## Versions and variants
 
@@ -45,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -61,11 +61,11 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From PNGCrushCS, which follows `cmttoppm.c` by YOSHIDA Hideki. That program was not found, so this is the only source. A file header of 128 bytes and a camera header of 512 bytes come first. Then come 243 lines with 512 values of the sensor, one byte each. The finished picture has 500 × 241 pixels.
 
 ## Open questions and notes
 
-- cmttoppm.c itself was not found by that search, so it is not credited as a separate reader
+- The layout has one source only, and that is a port of a program that could not be found.
 
 ## Sources
 

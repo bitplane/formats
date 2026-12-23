@@ -4,9 +4,9 @@ name: "NeoDesk icon"
 also_known_as: []
 kinds: ["icon or cursor"]
 extensions: ["nic"]
-mime_types: []
+mime_types: ["image/x-neodesk-icon"]
 platforms: ["Atari ST"]
-developers: []
+developers: ["Gribnif Software"]
 first_released: "~1988"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,47 +16,39 @@ registry_ids:
   loc: []
   dexvert: ["neoDeskIcon"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # NeoDesk icon
 
-NeoDesk icon is an icon format associated with the NeoDesk graphical environment for the Atari ST family of computers, developed by Gribnif Software.
+Icons for NeoDesk, a replacement for the desktop of the Atari ST, by Gribnif Software. One file holds many icons.
 
 ## How to recognise it
 
-There are 3 versions NeoDesk icon files. Version 1 and 2 are uncompressed and have no signature or header. (Since the first icon often depicts a floppy drive which is oblong in its appearance, the top row, consisting of 32 bits, is often empty and thus consisting of zeros.)
+Version 3 begins with the text `.NIC`. Versions 1 and 2 have no signature, and only their length helps. The first 4 bytes are often zero, because the first icon is mostly a disk drive that is wider than it is high.
 
-Version 1 always have 9 icon, 232 bytes each, a total file size of exactly 2088 bytes.
-
-Version 2 can have any number of icons, 244 bytes each. Thus the file size is a multiple of 244.
-
-Version 3 begin with the ASCII signature "`.NIC`".
-
-Names other tools give it: `NeoDesk icon`.
+The extension is `.nic`. Names other tools give it: `NeoDesk icon`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 1 | not found | 9 icons of 232 bytes; the file is exactly 2,088 bytes long | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/NeoDesk_icon) |
+| 2 | not found | Any number of icons of 244 bytes | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/NeoDesk_icon) |
+| 3 | not found | Packed; begins with `.NIC` | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/NeoDesk_icon), [TrID](https://mark0.net/soft-trid-deflist.html) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| abydosconvert | decodes the picture: marked "Yes" on its own list |
+| [abydos](http://snisurset.net/code/abydos/) | decodes the icons |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [abydos](http://snisurset.net/code/abydos/)
-
 ## Documentation
 
-None found yet.
+None found besides the [wiki page](https://fileformats.archiveteam.org/wiki/NeoDesk_icon). abydos's source would show the layout.
 
 ## Samples
 
@@ -73,7 +65,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Only the sizes given above are known here. How version 3 is packed was not looked up in abydos's source.
 
 ## Open questions and notes
 
@@ -81,6 +73,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
-- Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/NeoDesk_icon), CC0
-- [abydos' format list](http://snisurset.net/code/abydos/)
+- <https://fileformats.archiveteam.org/wiki/NeoDesk_icon>
+- [abydos: supported formats](http://snisurset.net/code/abydos/supported.html)
+- [TrID's definitions](https://mark0.net/soft-trid-deflist.html)
+- [dexvert: `src/format/image/neoDeskIcon.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/neoDeskIcon.js)

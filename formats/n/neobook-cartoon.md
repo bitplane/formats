@@ -6,7 +6,7 @@ kinds: ["animation"]
 extensions: ["car"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["NeoSoft"]
 first_released: "~1994"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "documentation", "samples"]
 ---
 
 # NeoBook Cartoon
 
-No description yet.
+A drawn figure for NeoBook, a program by NeoSoft for making multimedia books and presentations. The part that was worked out is a small header with a PNG picture behind it.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins with `53 4E 0C 00` ("SN", then the number 12). A PNG picture begins at byte 12. The extension is `.car`.
 
 ## Versions and variants
 
@@ -45,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found.
 
 ## Samples
 
@@ -57,18 +57,20 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [PNG](../p/png.md): the picture inside
+- [NeoPaint](../n/neopaint-mask-stamp-pattern.md), [NeoDraw](../n/neodraw.md): other programs from NeoSoft
 
 ## Technical specification
 
-Not written yet.
+From PNGCrushCS. Its layout comes from TrID's definition, which was made from three real files, and from trying made-up files on XnView. The file has the letters `SN`, a 4-byte little-endian number that says where the PNG begins, some bytes of unknown meaning, and the PNG itself. In the three real files the number was 12.
 
 ## Open questions and notes
 
-None recorded yet.
+- NeoSoft's old web address now leads to [VisualNEO](https://visualneo.com/), which does not mention the format.
 
 ## Sources
 
 - Date: no source
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/NeoBookCartoon`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/NeoBookCartoon)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 292
+- [TrID's definitions](https://mark0.net/soft-trid-deflist.html)

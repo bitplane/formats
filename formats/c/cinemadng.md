@@ -6,7 +6,7 @@ kinds: ["camera raw"]
 extensions: ["dng"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Adobe"]
 first_released: "2008"
 date_basis: "sourced"
 registry_ids:
@@ -16,21 +16,24 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # CinemaDNG
 
-No description yet.
+Adobe's format for unprocessed film from digital cinema cameras. Each frame is a [DNG](../d/dng.md) picture. The frames are single files in a folder, or are put together in one MXF file, with sound and notes about the recording.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature of its own. The folder kind has one `.dng` file for each frame.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Announcement | 14 April 2008 | Adobe says it is working on the format | [Wikipedia](https://en.wikipedia.org/wiki/CinemaDNG) |
+| Pre-release | 10 September 2009 | First texts of the specification | as above |
 
 ## What opens it
 
@@ -54,7 +57,8 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [DNG](../d/dng.md): the single frames
+- [DPX](../d/dpx.md) and [Cineon](../c/cineon.md): other formats with one file for each frame of a film
 
 ## Technical specification
 
@@ -67,5 +71,5 @@ Not written yet.
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/CinemaDNG>
+- Date: [Wikipedia: CinemaDNG](https://en.wikipedia.org/wiki/CinemaDNG)
 - [im: `coders/dng.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/dng.c)

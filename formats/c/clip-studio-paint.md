@@ -6,8 +6,8 @@ kinds: ["raster"]
 extensions: ["clip"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "2012"
+developers: ["Celsys"]
+first_released: "2016"
 date_basis: "sourced"
 registry_ids:
   just_solve: ""
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["versions", "specification"]
 ---
 
 # Clip Studio Paint (CLIP)
 
-No description yet.
+Drawings from Clip Studio Paint, a program by Celsys for comics, painting and animation. The program is from 2012, but it has used this format only since 2016.
 
 ## How to recognise it
 
-Not recorded yet.
+The files start with `CSFCHUNK`, with `CHNKHead` at 24 and `CHNKExta` at 80.
 
 ## Versions and variants
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Photoshop](../p/psd.md): `clip_to_psd` converts to it
 
 ## Technical specification
 
-Not written yet.
+The file is a row of parts whose names start with `CHNK`. It holds an SQLite database. The page of `clip_to_psd` says it converts pictures, text and some of the filter layers, but not drawn lines kept as shapes, tone, animation or 3D.
 
 ## Open questions and notes
 
@@ -66,5 +66,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/Clip_Studio_Paint>
+- Date: [Wikipedia: Clip Studio Paint](https://en.wikipedia.org/wiki/Clip_Studio_Paint) (the extension came with version 1.5.4; the program is from 2012)
 - <https://github.com/dobrokot/clip_to_psd>
+- [TrID definitions](https://mark0.net/soft-trid-e.html)

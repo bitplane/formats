@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: ["Acorn"]
-developers: []
+platforms: ["RISC OS"]
+developers: ["John Kortink"]
 first_released: "~1990"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,19 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "samples"]
 ---
 
 # Clear (RISC OS graphics format)
 
-Clear is a raster graphics format associated with the RISC OS application named Translator, or possibly some predecessor of it. It was developed by John Kortink. Translator may also be spelled "!Translator", "Translatr", or "!Translatr".
-
-The [RISC OS filetype](https://fileformats.archiveteam.org/wiki/RISC_OS_filetype) is 690. Clear files have no signature, and cannot easily be identified from their contents.
+A picture format for RISC OS computers by John Kortink. It holds pixels with 1, 2, 4, 8 or 24 bits.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no known signature. On RISC OS the files have the type `690`.
 
 ## Versions and variants
 
@@ -43,21 +41,16 @@ No open reader for the full picture was found.
 | !Translator (RISC OS) | original program |
 | ChangeFSI (Acorn, RISC OS) | another old program: reads Clear at 1, 2, 4, 8 and 24 bits per pixel, file type 690; writes Sprite or JPEG |
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [Translator](http://www.zeridajh.org/software/translator/index.htm) (RISC OS only)
 - [SPRtools](https://armclub.org.uk/free/) - clr2spr, spr2clr, clr_info
 
 ## Documentation
 
-- [Translator](http://www.zeridajh.org/software/translator/index.htm): translator_830.bin → !Translatr/Docs/Guide, section titled "The Clear file format"
-- There is some information in the clear.h file from the [SPRtools](https://armclub.org.uk/free/) source code.
-
-- Notes: Translator's distribution
+- [Translator](http://www.zeridajh.org/software/translator/index.htm), John Kortink's converter, which reads and writes Clear
+- [ChangeFSI: formats](https://4corn.co.uk/archive/acornftp/riscos3/36/36DiscImage/Utilities/!ChangeFSI/Documents/Formats)
+- [SPRtools](https://armclub.org.uk/free/), more programs for it
 
 ## Samples
 
@@ -66,11 +59,10 @@ None recorded yet.
 ## Original software
 
 - !Translator, and SPRtools (spr2clr, clr2spr); RISC OS; SPRtools also Unix and Win32; full program
-- Where: no copy found by title on archive.org
 
 ## Related formats
 
-None recorded yet.
+- [Acorn sprite](../a/acorn-sprite.md): the usual picture format of RISC OS
 
 ## Technical specification
 
@@ -78,7 +70,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #799 (Clear (RISC OS Translator))
+- The layout may be described inside the download of Translator, which was not opened.
 
 ## Sources
 

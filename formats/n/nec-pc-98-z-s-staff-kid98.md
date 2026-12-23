@@ -64,7 +64,7 @@ The pixels come in blocks of up to 512 bytes. Three layers of flag bits say whic
 
 ## Open questions and notes
 
-None recorded yet.
+- The way of packing is only outlined above. Besides the flag bits, each byte is combined with bytes before it (exclusive or). RECOIL's source has the details.
 
 ## Sources
 

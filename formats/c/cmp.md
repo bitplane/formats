@@ -1,12 +1,12 @@
 ---
 id: cmp
 name: "CMP"
-also_known_as: []
+also_known_as: ["LEAD CMP"]
 kinds: ["raster"]
 extensions: ["cmp"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["LEAD Technologies"]
 first_released: "~1991"
 date_basis: "estimate, with a sourced limit of <=1993"
 registry_ids:
@@ -16,29 +16,25 @@ registry_ids:
   loc: []
   dexvert: ["cmp"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "reverse engineering"]
 ---
 
 # CMP
 
-CMP Image Compression from LEADTools. LEADTools proprietary image compression format. Related formats [.CMW](https://fileformats.archiveteam.org/wiki/CMW_(LEADTOOLS)), [.ABC](../a/abc-leadtools.md)
+A packed picture format by LEAD Technologies, which makes programming tools for pictures under the name LEADTOOLS.
 
 ## How to recognise it
 
-- 8 & 24 bit files header begin with ASCII "`LEAD`"
-- 1-bit file header begins with ASCII "`LTRI`"
-
-Names other tools give it: `LEADTools CMP Image Compressed bitmap`, `LEADToolsCompressed Image`.
+- 8 and 24 bits: the files start with `LEAD` or `Lead`, followed by `00`
+- 1 bit: the files start `4C 54 52 49 01 00` (`LTRI`)
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| LEADTools Lead 1Bit Compressed Image | not given | [fmt/1336](https://pronom.nationalarchives.gov.uk/fmt/1336) |
-| LEADToolsCompressed Image | not given | [fmt/1337](https://pronom.nationalarchives.gov.uk/fmt/1337) |
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 1 bit | not found | Black and white | [fmt/1336](https://pronom.nationalarchives.gov.uk/fmt/1336) |
+| 8 and 24 bits | not found | Grey and colour | [fmt/1337](https://pronom.nationalarchives.gov.uk/fmt/1337) |
 
 ## What opens it
 
@@ -51,21 +47,18 @@ No open reader for the full picture was found.
 
 This comes from an independent secondary source. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [LEADTools Demo software circa 1993, includes samples](https://archive.org/details/JPEG35_ZIP)
 
 ## Documentation
 
-- Notes: none found; PRONOM fmt/1336 and fmt/1337 have signatures
+- [LEAD: the CMP format](https://www.leadtools.com/sdk/compression/cmp), without a layout
+- [PRONOM: fmt/1336](https://pronom.nationalarchives.gov.uk/fmt/1336) and [fmt/1337](https://pronom.nationalarchives.gov.uk/fmt/1337)
 
 ### More links
 
-- [Wikipedia](https://en.wikipedia.org/wiki/LEAD_Technologies)
 - [CMP Image Compression SDK Technology](https://www.leadtools.com/sdk/compression/cmp)
-- [LEADTools list of supported formats](https://www.leadtools.com/help/leadtools/v20/dh/to/file-formats.html)
 
 ## Samples
 
@@ -74,12 +67,12 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-- LEADCOMP and LEADECOM; DOS; full program
-- Where: leadecom also sits in dexvert's repository, and LEADTOOLS demos of 1993 and 1994 are on archive.org; leadecom (DOS decompressor), used by dexvert
+- LEADCOMP and LEADECOM, programs for DOS that pack and unpack the files. [LEADECOM](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/dos/LEADTOOL) is kept by dexvert
+- [LEADTOOLS demo of 1993](https://archive.org/details/JPEG35_ZIP)
 
 ## Related formats
 
-None recorded yet.
+- [ABC](../a/abc-leadtools.md): another format by LEAD
 
 ## Technical specification
 
@@ -95,11 +88,11 @@ Two types of CMP Files.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #563 (LEADTOOLS CMP (LEAD compressed image))
+- No description of the layout was found on the maker's site or the wiki.
 
 ## Sources
 
-- Date: <https://archive.org/details/JPEG35_ZIP>
+- Date: [Leadtools demo](https://archive.org/details/JPEG35_ZIP) (1993)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/CMP), CC0
 - <https://pronom.nationalarchives.gov.uk/fmt/1336>
 - [dexvert: `src/format/image/cmp.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/cmp.js)

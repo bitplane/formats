@@ -1,12 +1,12 @@
 ---
 id: cisco-ip-phone-image
 name: "Cisco IP Phone image"
-also_known_as: []
+also_known_as: ["CIP"]
 kinds: ["raster"]
 extensions: ["cip"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Cisco"]
 first_released: "~2001"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,23 +16,24 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # Cisco IP Phone image
 
-Cisco IP Phone image is an uncompressed raster image file format for bi-level and 4-tone grayscale images. It is a text format, based on [XML](https://fileformats.archiveteam.org/wiki/XML).
-
-The file can contain additional data describing how to present the image on a Cisco IP Phone.
+Small pictures for the screens of Cisco's office telephones. A picture is an XML text.
 
 ## How to recognise it
 
-Files begin with a "`CiscoIPPhoneImage`" XML element.
+The text starts with the element `<CiscoIPPhoneImage>`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| CiscoIPPhoneImage | not found | Up to four shades of grey, with the pixels in the text | [Cisco manual](https://www.manualsdir.com/manuals/63300/cisco-ol-20949-01.html?page=27) |
+| CiscoIPPhoneImageFile | not found | Names a [PNG](../p/png.md) file instead of holding the pixels; can be in colour | as above |
 
 ## What opens it
 
@@ -46,22 +47,16 @@ PNGCrushCS says its layout came from: XnView's converter.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick) (format named "CIP"; write-only)
 - [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer)
-- [Cisco/IPPhone Perl module](http://search.cpan.org/~mrpalmer/Cisco-IPPhone-0.05/IPPhone.pm)
 
 ## Documentation
 
-- Cisco Unified IP Phone Services Application Development Notes: [IPPS Developer Center](http://developer.cisco.com/web/ipps/home) → Documentation...
-- [Developer notes for Release 3.3(2)](http://www.cisco.com/en/US/docs/voice_ip_comm/cuipph/all_models/xsi/8_0_1/xmlobjects.html#wp1033528) (old version)
+- [Developer notes for Release 3.3(2)](http://www.cisco.com/en/US/docs/voice_ip_comm/cuipph/all_models/xsi/8_0_1/xmlobjects.html#wp1033528) (old version) (the site refuses automated readers; not checked)
 
-- Notes: Cisco publishes the layout in its IP Phone Services development notes
+- [Cisco: application development notes, page 27](https://www.manualsdir.com/manuals/63300/cisco-ol-20949-01.html?page=27)
 
 ## Samples
 
@@ -77,11 +72,11 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From Cisco's manual and ImageMagick's source. The elements are `Title`, `LocationX`, `LocationY`, `Width`, `Height`, `Depth` and `Data`. `Depth` is 2, for four shades. `Data` has the pixels as hexadecimal digits, four pixels to a byte, with the first pixel in the lowest bits.
 
 ## Open questions and notes
 
-- counted as read by ImageMagick, which only writes it
+- ImageMagick writes the format but does not read it.
 
 ## Sources
 

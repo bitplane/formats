@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "samples"]
 ---
 
 # CImage DSI
 
-No description yet.
+Black and white pictures named "CImage" in the format list of XnView. Nothing was found about the program or its maker.
 
 ## How to recognise it
 
-Not recorded yet.
+The files start with `DI`, by PNGCrushCS.
 
 ## Versions and variants
 
@@ -45,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -61,11 +61,11 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From PNGCrushCS, whose author worked it out from how XnView reads the files; there is no second source. The header has 164 bytes. The resolution is at 0x28 and 0x2A, the kind of packing at 0x84, and the width at 0x86. The picture is stored plain or packed with [CCITT Group 4](../c/ccitt-group-4.md). A set bit is white.
 
 ## Open questions and notes
 
-None recorded yet.
+- The layout has one source only.
 
 ## Sources
 

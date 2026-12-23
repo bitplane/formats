@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["document, catalogue or container"]
 extensions: ["ncd", "nct"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Ahead Software (later Nero)"]
 first_released: "~1999"
 date_basis: "estimate, with a sourced limit of >=1997"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["aheadNeroCoverDesigner"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "reverse engineering"]
 ---
 
 # Nero CoverDesigner
 
-Nero CoverDesigner (also spelled Nero Cover Designer) is an application for creating covers for CDs, DVDs, etc. Two proprietary file formats associated with it are CoverDesigner Document (.ncd) and CoverDesigner Template (.nct), which contain graphics and other data.
+Covers and labels for CDs and DVDs, from the program Nero CoverDesigner. `.ncd` files are finished documents and `.nct` files are templates. They hold pictures, texts and their places on the page.
 
 ## How to recognise it
 
-Names other tools give it: `Ahead Nero CoverDesigner`, `Nero CoverDesigner`.
+Begins with the text `COVER EDITOR`. Names other tools give it: `Ahead Nero CoverDesigner`, `Nero CoverDesigner`.
 
 ## Versions and variants
 
@@ -38,20 +38,18 @@ As PRONOM lists them:
 
 ## What opens it
 
-No open reader for the full picture was found.
-
 | Program | What it does |
 |---|---|
-| XnView | stored pictures only |
-| PNGCrushCS | stored pictures only: unwraps the JPEG or PNG stored in the file; the cover layout is not read |
+| Nero CoverDesigner | the original program |
+| XnView | in its format list. The wiki editors had no luck with it |
+| [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor) | listed by the ArchiveTeam wiki |
+| PNGCrushCS | takes out the JPEG or PNG picture inside. It does not read the cover's layout |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-### More links
-
-- [Nero Cover Designer User Guide](http://h10032.www1.hp.com/ctg/Manual/c00109443.pdf)
+- [Nero Cover Designer User Guide](http://h10032.www1.hp.com/ctg/Manual/c00109443.pdf), about the program and not the files
 
 ## Samples
 
@@ -59,28 +57,19 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-- Nero CoverDesigner; Windows 32-bit; full program
-- Where: on archive.org
+- [Nero CoverDesigner](https://archive.org/details/nero-coverdesigner) on archive.org. It writes both kinds of file.
 
 ## Related formats
 
-None recorded yet.
+- [JPEG](../j/jpeg.md), [PNG](../p/png.md): the pictures inside
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Applications
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [Nero CoverDesigner](http://www.nero.com/enu/downloads/)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) (Claims to support NCD and NCT, but we've had no luck)
+Only the beginning is known: the text `COVER EDITOR`, then data of unknown meaning, with whole JPEG or PNG files further on.
 
 ## Open questions and notes
 
-- the wiki editors had "no luck" with XnView on these
+None recorded yet.
 
 ## Sources
 
@@ -89,3 +78,5 @@ What the ArchiveTeam wiki says:
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 105
 - <https://github.com/Hawkynt/PNGCrushCS/tree/main/Hawkynt.FileFormats.Images/Formats/NeroCoverDesigner>
 - <https://archive.org/details/nero-coverdesigner>
+- <https://pronom.nationalarchives.gov.uk/fmt/1368>
+- [TrID's definitions](https://mark0.net/soft-trid-deflist.html)

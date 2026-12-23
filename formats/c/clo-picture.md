@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["clo", "cloe"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Pierre-e Gougelet"]
 first_released: ">=1997"
 date_basis: "sourced"
 registry_ids:
@@ -15,42 +15,34 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "PNGCrushCS only"
-status: draft
-needs: ["versions", "samples"]
+opened_by: "closed program only"
+status: researched
+needs: ["date", "specification", "samples"]
 ---
 
 # Cloé picture
 
-Cloé picture (also spelled CLOE or cloe) is a raster graphics format associated with the Cloé ray-tracer software by Pierre-e Gougelet (better known as the author of [XnView](https://fileformats.archiveteam.org/wiki/XnView)).
-
-It supports images whose samples are 8-bit integers, 16-bit integers, or floating point numbers.
+Pictures from Cloé, a program by Pierre-e Gougelet that makes 3D pictures by following rays of light.
 
 ## How to recognise it
 
-Files start with ASCII "`CLOEII`" or "`CLOEMM`", followed by `0x8b 0x8b`, `0x8c 0x8c`, or `0x8d 0x8d`.
+The files start with `CLOEII` or `CLOEMM`. Then come `8B 8B`, `8C 8C` or `8D 8D` for the kind of pixels.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 8B 8B | not found | 8 bits | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/CLO) |
+| 8C 8C | not found | 16 bits | as above |
+| 8D 8D | not found | Numbers with a decimal point | as above |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: layout from: not stated; no outside check claimed |
-| XnView | named in its format list, depth unknown |
-
-PNGCrushCS says its layout came from: not stated.
+| XnView, NConvert | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [Cloé](http://cloe.xnview.com/)
 
 ## Documentation
 
@@ -76,7 +68,8 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- The wiki says a description is in `docrtf.zip` from the author's site. It was not opened.
+- PNGCrushCS has a reader named after this format, but it expects no signature and so contradicts the wiki. It was not used here.
 
 ## Sources
 

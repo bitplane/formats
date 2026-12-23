@@ -1,40 +1,38 @@
 ---
 id: cineon
 name: "Cineon"
-also_known_as: []
+also_known_as: ["CIN"]
 kinds: ["raster"]
 extensions: ["cin"]
 mime_types: []
 platforms: []
-developers: ["Eastman Kodak"]
-first_released: "1990-1993"
+developers: ["Kodak"]
+first_released: "1990"
 date_basis: "sourced"
 registry_ids:
   just_solve: "Cineon"
-  pronom: []
+  pronom: ["fmt/2051"]
   wikidata: []
   loc: []
   dexvert: ["cin"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: ["original software"]
 ---
 
 # Cineon
 
-Cineon file format is an image format associated with Kodak's Cineon film production system.
-
-Cineon images (usually?) use 30-bit RGB color.
+A format for scanned film, one file for each frame. Kodak made it for Cineon, its system for editing film on computers, which was first sold in 1992 and had ended by 1997.
 
 ## How to recognise it
 
-Files begin with signature bytes `80 2A 5F D7`, or `D7 5F 2A 80`.
-
-Names other tools give it: `Kodak Cineon bitmap`, `Cineon image data`, `Kodak Cineon :cin:`.
+The files start `80 2A 5F D7`. The extension is `.cin`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 4.5, draft | 30 November 1990 | The version that is described in public | [Cineon file format draft](https://web.archive.org/web/20100822184913/http://www.cineon.com/ff_draft.php), [fmt/2051](https://pronom.nationalarchives.gov.uk/fmt/2051) |
 
 ## What opens it
 
@@ -48,23 +46,17 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
+### From the ArchiveTeam wiki
 
-Not all of these have been checked against the table above.
-
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick)
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 
 ## Documentation
 
-- [cineonfileformat4.5.pdf](http://www.kodak.com/US/plugins/acrobat/en/motion/support/dlad/cineonfileformat4.5.pdf)
-- [Cineon File Format Version 4.5](http://www.cineon.com/ff_draft.php#draft)
-
+- [Cineon file format draft 4.5](https://web.archive.org/web/20100822184913/http://www.cineon.com/ff_draft.php), archived copy; the site is gone
+- [PRONOM: fmt/2051](https://pronom.nationalarchives.gov.uk/fmt/2051)
 ### More links
-
-- [Cineon](https://en.wikipedia.org/wiki/Cineon)
-- [GraphicsMagick Cineon and SMTPE DPX Support](http://www.graphicsmagick.org/motion-picture.html)
+- [Cineon](https://en.wikipedia.org/wiki/Cineon) on Wikipedia
+- [GraphicsMagick: Cineon and DPX support](http://www.graphicsmagick.org/motion-picture.html)
 
 ## Samples
 
@@ -77,17 +69,13 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [DPX](../d/dpx.md): a similar format for the same purpose, with a different header
 
 ## Technical specification
 
-Not written yet.
+From the draft and ImageMagick's source. The header starts with the signature, the place of the picture, the lengths of the parts of the header and the length of the file, 4 bytes each. Then come the version, the file's name, the date and the time.
 
-What the ArchiveTeam wiki says:
-
-### Disambiguation
-
-Cineon and [DPX](../d/dpx.md) are sometimes lumped together as if they were two versions of the same format. There is some truth to that, but because they have different names and completely incompatible header formats, we opt to treat them as separate formats.
+The next part says which way up the picture is and how many channels it has. There is room for 8 channels, each with its bits per value, width and height. More parts hold facts about the film. The colour values follow a logarithmic scale.
 
 ## Open questions and notes
 
@@ -95,7 +83,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/Cineon>
+- Date: [Cineon file format draft](https://web.archive.org/web/20100822184913/http://www.cineon.com/ff_draft.php) (version 4.5, 30 November 1990)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Cineon), CC0
 - [oiio](https://github.com/AcademySoftwareFoundation/OpenImageIO)
 - [dexvert: `src/format/image/cin.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/cin.js)

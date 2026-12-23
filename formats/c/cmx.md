@@ -1,12 +1,12 @@
 ---
 id: cmx
 name: "CMX"
-also_known_as: []
+also_known_as: ["Corel Presentation Exchange", "Corel Metafile Exchange"]
 kinds: ["vector"]
 extensions: ["cmx"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Corel"]
 first_released: "~1995"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["cmx"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # CMX
@@ -28,18 +28,14 @@ There is also a compressed form of CMX: [CCX](../c/ccx-corel.md).
 
 ## How to recognise it
 
-CMX files start with "`RIFF`" or "`RIFX`", and have "`CMX1`" at offset 8.
-
-Names other tools give it: `Corel Metafile Exchange Image`, `Corel Presentation Exchange File`, `RIFF Datei: unbekannter Typ 'CMX1'`, `Generic RIFF file CMX1`, `deark: riff (Corel CMX)`, `Corel Metafile Exchange :cmx:`.
+The files start with `RIFF` or `RIFX`, with `CMX1` at 8.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| Corel Presentation Exchange File | 5.0 | [x-fmt/34](https://pronom.nationalarchives.gov.uk/x-fmt/34) |
-| Corel Presentation Exchange File | 6 and Later | [x-fmt/35](https://pronom.nationalarchives.gov.uk/x-fmt/35) |
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 5.0 | not found | not found | [x-fmt/34](https://pronom.nationalarchives.gov.uk/x-fmt/34) |
+| 6 and later | not found | not found | [x-fmt/35](https://pronom.nationalarchives.gov.uk/x-fmt/35) |
 
 ## What opens it
 
@@ -54,16 +50,15 @@ As PRONOM lists them:
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [libcdr](https://wiki.documentfoundation.org/DLP/Libraries/libcdr)
 - [LibreOffice](https://www.libreoffice.org/)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) (preview/thumbnail image only)
 - [deark](https://entropymine.com/deark/) (preview/thumbnail image only)
 
 ## Documentation
+
+- [PRONOM: x-fmt/34](https://pronom.nationalarchives.gov.uk/x-fmt/34) and [x-fmt/35](https://pronom.nationalarchives.gov.uk/x-fmt/35)
 
 ### More links
 
@@ -80,11 +75,12 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [CorelDRAW](../c/coreldraw.md): the drawings themselves
+- [CCX](../c/ccx-corel.md): a packed kind of CMX
 
 ## Technical specification
 
-Not written yet.
+The file is made of named parts, as in other RIFF files. There is a kind with the low byte of each number first (Intel) and one with the high byte first (Motorola). The libcdr library reads the format, and its source is the best open description that was found.
 
 ## Open questions and notes
 

@@ -41,7 +41,7 @@ The two extensions are different formats:
 
 | Program | What it does |
 |---|---|
-| [TailsLab](https://github.com/AndyGura/nfs-resources-converter), before called nfs-resources-converter | opens both, shows the pictures and saves them as PNG. It writes `.qfs`, but not `.fam` |
+| [TailsLab](https://github.com/AndyGura/nfs-resources-converter), before called nfs-resources-converter | opens both, shows the pictures and saves them as PNG. It can also put PNG files back into `.qfs`, and 3D models (OBJ) back into `.fam` |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 

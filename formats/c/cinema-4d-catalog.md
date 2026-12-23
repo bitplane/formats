@@ -6,7 +6,7 @@ kinds: ["document, catalogue or container"]
 extensions: ["cat"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Maxon"]
 first_released: "~2008"
 date_basis: "estimate, with a sourced limit of >=1990"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["maxonCinema4DCatalog"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions", "specification", "reverse engineering"]
 ---
 
 # Cinema 4D catalog
 
-No description yet.
+A catalogue file of Cinema 4D, a program for 3D pictures and animation by Maxon. It holds small preview pictures.
 
 ## How to recognise it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found yet.
 
 ## Samples
 
@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [JPEG](../j/jpeg.md): the kind of the previews
 
 ## Technical specification
 
@@ -62,7 +62,9 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- deark finds the JPEG previews by searching for them; no open tool was found that understands the rest of the file.
+- TrID knows several other files of Cinema 4D, but not this one.
+- Cinema 4D itself dates from 1990, by [Wikipedia](https://en.wikipedia.org/wiki/Cinema_4D).
 
 ## Sources
 

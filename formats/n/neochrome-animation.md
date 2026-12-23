@@ -6,7 +6,7 @@ kinds: ["animation"]
 extensions: ["ani"]
 mime_types: []
 platforms: ["Atari ST"]
-developers: []
+developers: ["Atari"]
 first_released: "~1986"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions", "original software"]
 ---
 
 # NEOchrome Animation
 
-NEOchrome Animation is a simple animation format, presumably associated with the NEOchrome graphics editor for Atari ST (see also [NEOchrome](../n/neochrome.md)).
+A short animation from NEOchrome, the paint program for the Atari ST. A part of the screen is stored again and again, once for each step.
 
 ## How to recognise it
 
-Files start with signature bytes `ba be eb ea`.
+Begins with `BA BE EB EA`. The extension is `.ani`.
 
 ## Versions and variants
 
@@ -36,22 +36,14 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture |
+| deark | decodes the frames, in shades of grey, since the file has no colours. It warns that they may be wrong |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [deark](https://entropymine.com/deark/)
-
 ## Documentation
 
-### More links
-
-- [ST Picture Formats](https://temlib.org/AtariForumWiki/index.php/ST_Picture_Formats)
+- [NEOchrome Animation](https://temlib.org/AtariForumWiki/index.php/NEOchrome_Animation_file_format), Atari Forum Wiki: the layout, and how to switch on the hidden animation part of the program
+- [Atari ST Graphics Formats](https://www.fileformat.info/format/atari/egff.htm), Encyclopedia of Graphics File Formats
 
 ## Samples
 
@@ -64,26 +56,34 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [NEOchrome](../n/neochrome.md): the program's still pictures
 
 ## Technical specification
 
-Not written yet.
+All numbers are big-endian. The header is 22 bytes long:
 
-What the ArchiveTeam wiki says:
+| Byte | Size | Meaning |
+|---|---|---|
+| 0 | 4 | `BABEEBEA` |
+| 4 | 2 | width in bytes, always a multiple of 8 |
+| 6 | 2 | height in rows |
+| 8 | 2 | size of one frame in bytes, plus 10 |
+| 10 | 2 | horizontal position, less 1 |
+| 12 | 2 | vertical position, less 1 |
+| 14 | 2 | number of frames |
+| 16 | 2 | speed: screen refreshes between frames |
+| 18 | 4 | zero |
 
-### Format details
-
-A file consists of a 22-byte header, followed by the image data.
-
-It is apparently a 16-color paletted format, but no palette is stored in the file. It's not clear whether it uses a predefined palette, or if the palette must come from some other source.
+The frames follow, in the layout of the screen's memory with 16 colours. There is no palette in the file.
 
 ## Open questions and notes
 
-None recorded yet.
+- Where the colours should come from is not described. The wiki and deark both leave it open.
 
 ## Sources
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/NEOchrome_Animation), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt)
+- <https://temlib.org/AtariForumWiki/index.php/NEOchrome_Animation_file_format>
+- <https://www.fileformat.info/format/atari/egff.htm>

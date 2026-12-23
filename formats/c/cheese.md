@@ -7,7 +7,7 @@ extensions: ["che"]
 mime_types: []
 platforms: ["Commodore 64"]
 developers: []
-first_released: "?1988"
+first_released: "~1988"
 date_basis: "unsourced estimate"
 registry_ids:
   just_solve: "Cheese"
@@ -16,19 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["cheese"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions"]
 ---
 
 # Cheese
 
-Cheese is a raster graphics program for the Commodore 64.
+Pictures from Cheese, a drawing program for the Commodore 64. They have 160 × 200 pixels and 16 colours.
 
 ## How to recognise it
 
-The files are exactly 20482 bytes in length.
-
-Names other tools give it: `Cheese :che:`.
+There is no signature. The files are exactly 20,482 bytes long.
 
 ## Versions and variants
 
@@ -44,13 +42,9 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [abydos](http://snisurset.net/code/abydos/)
 
 ## Documentation
 
@@ -70,7 +64,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. After 2 bytes for the load address come 8,000 bytes with the pixels, 2 bits each. Two colours for each square of 4 × 8 pixels start at 16,898, the third at 18,434, and the background colour is at 20,479.
 
 ## Open questions and notes
 

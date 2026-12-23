@@ -4,9 +4,9 @@ name: "NEOchrome"
 also_known_as: []
 kinds: ["raster"]
 extensions: ["neo"]
-mime_types: []
+mime_types: ["image/x-neo", "image/x-neochrome"]
 platforms: ["Atari ST/STE"]
-developers: []
+developers: ["Dave Staugas", "Atari"]
 first_released: "1985"
 date_basis: "sourced"
 registry_ids:
@@ -16,55 +16,45 @@ registry_ids:
   loc: []
   dexvert: ["neochrome"]
 opened_by: "library"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # NEOchrome
 
-NEOchrome format is a raster image file format associated with the NEOchrome graphics editor for Atari ST.
-
-See also [NEOchrome Master](../n/neochrome-master.md).
+Pictures from NEOchrome, an early paint program for the Atari ST. Dave Staugas of Atari wrote it. The pictures are 320×200 pixels with 16 colours and are not packed.
 
 ## How to recognise it
+
+There is no real signature. The file is 32,128 bytes long and begins with zero bytes. The extension is `.neo`.
 
 Names other tools give it: `deark: neochrome`, `Neochrome :neo:`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| NEOchrome | 1985 | 320×200, 16 colours | [Wikipedia](https://en.wikipedia.org/wiki/NEOchrome) |
+| Virtual canvas | not found | 640×400, 16 colours, 128,128 bytes; begins with `BA BE`. From NEOchrome 0.9h, which came with Atari's 7800 development kit | [Atari Forum Wiki](https://temlib.org/AtariForumWiki/index.php/NEOchrome_file_format) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads |
-| RECOIL | decodes the picture |
+| RECOIL | decodes both kinds |
 | deark | decodes the picture |
-| netpbm neotoppm | decodes the picture |
-| abydosconvert | decodes the picture |
-| XnView | named in its format list, depth unknown |
+| [Netpbm](https://netpbm.sourceforge.net/doc/neotoppm.html) | `neotoppm` reads, `ppmtoneo` writes |
+| [abydos](http://snisurset.net/code/abydos/) | decodes the picture |
+| Pillow plugin (third party) | reads |
+| XnView | in its format list |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [deark](https://entropymine.com/deark/)
-- [abydos](http://snisurset.net/code/abydos/)
-
 ## Documentation
 
-### More links
-
-- [MultimediaWiki article](http://wiki.multimedia.cx/index.php?title=Neochrome)
-- [ST Picture Formats](https://temlib.org/AtariForumWiki/index.php/ST_Picture_Formats)
-- [Atari ST Graphics Formats File Format Summary](https://www.fileformat.info/format/atari/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
+- [NEOchrome](https://temlib.org/AtariForumWiki/index.php/NEOchrome_file_format), Atari Forum Wiki
+- [Neochrome](https://wiki.multimedia.cx/index.php?title=Neochrome), MultimediaWiki
+- [Atari ST Graphics Formats](https://www.fileformat.info/format/atari/egff.htm), Encyclopedia of Graphics File Formats
 
 ## Samples
 
@@ -80,25 +70,31 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [NEOchrome Animation](../n/neochrome-animation.md): the program's animations
+- [NEOchrome Master](../n/neochrome-master.md): a later version by other people
 
 ## Technical specification
 
-Not written yet.
+All numbers are big-endian and have 2 bytes, except the name.
 
-What the ArchiveTeam wiki says:
-
-### Format details
-
-NEOchrome files have a 128-byte header, followed by 32000 bytes of uncompressed image data, for a total file size of 32128 bytes.
-
-NEOchrome images are 320×200 pixels, with 16 colors.
-
-The format may seem to allow for other video modes, and other image dimensions. However, such files are generally not supported, and are probably not valid.
+| Byte | Meaning |
+|---|---|
+| 0 | zero |
+| 2 | screen: 0 low, 1 medium, 2 high |
+| 4 | palette of 16 colours, `0RGB` with 3 bits for each colour |
+| 36 | file name, 12 characters |
+| 48 | which colours move, for colour cycling |
+| 50 | speed and direction of the cycling |
+| 52 | number of steps before the next picture, for slide shows |
+| 54, 56 | position of the picture, always 0 |
+| 58, 60 | width 320 and height 200 |
+| 62 | 66 bytes not used |
+| 128 | 32,000 bytes, as in the screen's memory |
 
 ## Open questions and notes
 
-None recorded yet.
+- The header has fields for other screens and sizes. According to the wiki, such files are mostly not supported, and are probably not valid.
+- The Encyclopedia of Graphics File Formats says that the header has 79 bytes and the picture 16,000. Its own table adds up to 128, and the other sources give 128 and 32,000.
 
 ## Sources
 
@@ -109,3 +105,6 @@ None recorded yet.
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - [dexvert: `src/format/image/neochrome.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/neochrome.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 293
+- <https://temlib.org/AtariForumWiki/index.php/NEOchrome_file_format>
+- <https://wiki.multimedia.cx/index.php?title=Neochrome>
+- <https://www.fileformat.info/format/atari/egff.htm>

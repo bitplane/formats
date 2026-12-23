@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["chromeSpecForceTEX"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions", "samples"]
 ---
 
 # Chrome SpecForce TEX
 
-No description yet.
+Pictures for the surfaces of 3D objects in the PC game Chrome SpecForce.
 
 ## How to recognise it
 
-Not recorded yet.
+No signature is known. The extension is `.tex`, which many games use.
 
 ## Versions and variants
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [DirectDraw Surface](../d/directdraw-surface.md): has the same kinds of packed pixels
 
 ## Technical specification
 
-Not written yet.
+From Game Extractor. All numbers have 4 bytes. After 4 bytes of unknown meaning come the kind of packing (1 for DXT1, 4 for DXT3), the width and the height. The pixels follow after 8 more unknown bytes.
 
 ## Open questions and notes
 
@@ -67,4 +67,4 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- `sources/p3/ge/TEX_ChromeSpecForce.java` (survey file; public link needed) (github.com/wattostudios/GameExtractor)
+- [Game Extractor: `Viewer_TEX_ChromeSpecForce`](https://github.com/wattostudios/GameExtractor/blob/master/src/org/watto/ge/plugin/viewer/Viewer_TEX_ChromeSpecForce.java)

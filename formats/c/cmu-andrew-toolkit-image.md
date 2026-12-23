@@ -1,12 +1,12 @@
 ---
 id: cmu-andrew-toolkit-image
 name: "CMU Andrew Toolkit image"
-also_known_as: []
+also_known_as: ["ATK raster"]
 kinds: ["raster"]
 extensions: ["cmu", "atk"]
 mime_types: []
 platforms: []
-developers: ["Andrew Project"]
+developers: ["Carnegie Mellon University"]
 first_released: "~1986"
 date_basis: "estimate, with a sourced limit of >=1982"
 registry_ids:
@@ -16,21 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["andrewRasterObject"]
 opened_by: "library"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # CMU Andrew Toolkit image
 
-CMU Andrew Toolkit image (or Andrew Toolkit raster object) refers to the use of the Andrew Toolkit Data Stream format to store raster images. 
-
-The Data Stream format is a multimedia format developed at Carnegie Mellon University in conjunction with the [Andrew system](https://fileformats.archiveteam.org/wiki/Andrew_File_System). It is an [ASCII](https://fileformats.archiveteam.org/wiki/ASCII) text file containing a series of elements which can specify text, raster images, and other objects. Its raster image features are notable in that they are supported by some third-party software.
+The picture part of documents from the Andrew Toolkit, made at Carnegie Mellon University. It is written as text.
 
 ## How to recognise it
 
-Files usually start with ASCII text "`\begindata{`".
-
-Names other tools give it: `Andrew Raster object :atk:`, `Andrew Toolkit raster image data`.
+The text starts with `\begindata{raster,` and a number.
 
 ## Versions and variants
 
@@ -46,16 +42,13 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): pbmtoatk, atktopbm
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 
 ## Documentation
 
+- [Description from the makers](http://netghost.narod.ru/gff/vendspec/cmu/cmu.txt)
 - [Data stream formats](http://netghost.narod.ru/gff/vendspec/cmu/cmu.txt)
 
 ### More links
@@ -73,15 +66,15 @@ None recorded yet.
 
 ## Related formats
 
-- [CMU Window Manager bitmap](../c/cmu-window-manager-bitmap.md)
+- [CMU Window Manager bitmap](../c/cmu-window-manager-bitmap.md): another picture format from the same project
 
 ## Technical specification
 
-Not written yet.
+From the makers' description. The second line has the version (2), settings for turning or inverting the picture, the scale, and the part of the picture to show. The third line has the word `bits`, a number, the width and the height. Each row of black and white pixels is then written as text, with codes for repeated bytes. The last line is `\enddata{raster,` with the same number. The description also names two other forms, `refer` and `file`, which were not in use.
 
 ## Open questions and notes
 
-None recorded yet.
+- The Andrew project began in 1982 and was put to use in 1985, by [Wikipedia](https://en.wikipedia.org/wiki/Andrew_Project). netpbm's reader is from 1991.
 
 ## Sources
 
