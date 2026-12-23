@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["ultraDesignDrawing"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "documentation", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # UltraDesign drawing
 
-No description yet.
+Drawings from UltraDesign, a program for technical drawing on the Amiga.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins with `FORM`, four bytes for the length, and `2DOFLIMS`. The extensions are `.uvw` and `.ulb`.
 
 ## Versions and variants
 
@@ -34,11 +34,11 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
+No program that opens it was found, besides UltraDesign.
 
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
@@ -46,19 +46,19 @@ None recorded yet.
 
 ## Original software
 
-- Where: no copy found by title on archive.org
+None found.
 
 ## Related formats
 
-None recorded yet.
+- [ILBM](../i/ilbm.md): another format built as an IFF file
 
 ## Technical specification
 
-Not written yet.
+Not known. It is an IFF file with the type `2DOF`, and its first block is `LIMS`. TrID also found names of settings in it, such as `DIMENSION_LINE_PEN`.
 
 ## Open questions and notes
 
-- an IFF file of type 2DOF
+- Looked for on the web, on archive.org and in the ArchiveTeam wiki. Only TrID knows the format.
 
 ## Sources
 

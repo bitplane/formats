@@ -1,7 +1,7 @@
 ---
 id: uyvy-pal-raw-yuv-4-2-2
 name: "UYVY / PAL raw YUV 4:2:2"
-also_known_as: []
+also_known_as: ["YCbCr 4:2:2", "Y422", "UYNV"]
 kinds: ["raster"]
 extensions: ["uyvy", "pal"]
 mime_types: []
@@ -16,34 +16,40 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # UYVY / PAL raw YUV 4:2:2
 
-No description yet.
+Bare pixels from video, with nothing else in the file. Each pixel has its own brightness, and two neighbours share their colour.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. ImageMagick uses `.uyvy` and `.pal`. XnView uses `.uyvy`, `.yuv` and `.qtl`.
 
 ## Versions and variants
 
-None recorded yet.
+| Name | Order of the bytes | Source |
+|---|---|---|
+| UYVY | blue difference, first pixel, red difference, second pixel | [Microsoft](https://learn.microsoft.com/en-us/windows/win32/medfound/recommended-8-bit-yuv-formats-for-video-rendering) |
+| YUY2 | the same with each pair of bytes swapped | [Microsoft](https://learn.microsoft.com/en-us/windows/win32/medfound/recommended-8-bit-yuv-formats-for-video-rendering) |
+| HDYC | as UYVY, with the colours of HD television | [fourcc.org](https://fourcc.org/pixel-format/yuv-uyvy/) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ImageMagick | reads and writes |
-| XnView | named in its format list, depth unknown |
+| ImageMagick | reads and writes; the user must give the size |
+| XnView | in its format list, as "YUV 16Bits" |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://imagemagick.org/script/formats.php>
+- [8-bit YUV formats](https://learn.microsoft.com/en-us/windows/win32/medfound/recommended-8-bit-yuv-formats-for-video-rendering), Microsoft
+- [UYVY](https://fourcc.org/pixel-format/yuv-uyvy/), fourcc.org
+- [YCbCr 4:2:2](https://wiki.multimedia.cx/index.php/UYVY), MultimediaWiki
 
 ## Samples
 
@@ -55,18 +61,22 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [YUV](../y/yuv.md): other orders of the same kind of pixels
+- [QTL](../q/qtl.md): an extension that XnView uses for this format
 
 ## Technical specification
 
-Not written yet.
+Four bytes hold two pixels: U, Y of the first pixel, V, Y of the second. There is no header, and the rows follow each other. ImageMagick makes an odd width even.
 
 ## Open questions and notes
 
-- the size must be given by the user
+- PAL is also the name of a television system. ImageMagick uses the word only as a second name for these files.
 
 ## Sources
 
 - Date: no source
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 494
 - [im: `coders/uyvy.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/uyvy.c)
+- <https://learn.microsoft.com/en-us/windows/win32/medfound/recommended-8-bit-yuv-formats-for-video-rendering>
+- <https://fourcc.org/pixel-format/yuv-uyvy/>
+- <https://wiki.multimedia.cx/index.php/UYVY>

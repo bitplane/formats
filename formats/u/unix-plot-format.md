@@ -1,14 +1,14 @@
 ---
 id: unix-plot-format
 name: "UNIX Plot Format"
-also_known_as: []
+also_known_as: ["plot(5)"]
 kinds: ["vector"]
 extensions: []
 mime_types: []
-platforms: []
+platforms: ["Unix"]
 developers: []
-first_released: "~1975"
-date_basis: "unsourced estimate"
+first_released: "<=1975"
+date_basis: "sourced; in the manual of Version 6 Unix"
 registry_ids:
   just_solve: "UNIX Plot Format"
   pronom: []
@@ -16,35 +16,41 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # UNIX Plot Format
 
-The UNIX Plot Format is a vector graphics format used in the `plot` command of some versions of UNIX-type operating systems. It consists of a series of plotting instructions, each of which is an [ASCII](https://fileformats.archiveteam.org/wiki/ASCII) letter followed by binary information (of [endianness](https://fileformats.archiveteam.org/wiki/endianness) that is machine-dependent). A point is specified by four bytes representing two signed integers for the x and y values, deemed to be in a square field starting at (0, 0) and extending (depending on system version) to either (2048, 2048), (3120, 3120), or (4096, 4096).
+A list of steps for drawing lines, circles and short texts, made by programs on early Unix systems. The command `plot` turns it into what a certain screen or printer understands.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature and no usual extension.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Version 6 Unix | May 1975 | The oldest manual found; the low byte of a number comes first | [Manual](http://man.cat-v.org/unix-6th/6/plot), [Wikipedia](https://en.wikipedia.org/wiki/Version_6_Unix) |
+| Version 7 Unix | 1979 | A step for drawing on from the last point; the dotted line of the older manual is gone | [Manual](http://man.cat-v.org/unix_7th/5/plot), [Wikipedia](https://en.wikipedia.org/wiki/Version_7_Unix) |
+| ASCII kind | not found | Numbers as text; rare | [GNU](https://www.gnu.org/software/plotutils/manual/en/html_node/plot-Invocation.html) |
+
+GNU's own metafile, which begins with `#PLOT 1` or `#PLOT 2`, and the plot files of Plan 9 are different formats.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GNU plotutils plot | separate converter |
+| GNU plotutils `plot` | reads all three kinds and converts to other formats; the user must say which kind it is |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-### More links
-
-- [Format description](http://www.lehman.cuny.edu/cgi-bin/man-cgi?plot+1)
+- [plot(5)](http://man.cat-v.org/unix_7th/5/plot), manual of Version 7 Unix: the format's description
+- [plot(VI)](http://man.cat-v.org/unix-6th/6/plot), manual of Version 6 Unix
+- [Using plot](https://www.gnu.org/software/plotutils/manual/en/html_node/plot-Invocation.html), GNU plotutils
 - [The GNU Graphics Utilities](http://www.math.utah.edu/docs/info/graphics_1.html)
 
 ## Samples
@@ -57,11 +63,24 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Plot 10](../p/plot-10.md): for screens by Tektronix, which `plot` could draw on
 
 ## Technical specification
 
-Not written yet.
+Each step is a letter and then numbers of 2 bytes, x before y. Their byte order depends on the computer.
+
+| Letter | Numbers | Meaning |
+|---|---|---|
+| `s` | 4 | size of the drawing area |
+| `m` | 2 | go to a point |
+| `n` | 2 | draw a line from the last point |
+| `l` | 4 | draw a line between two points |
+| `p` | 2 | draw a point |
+| `c` | 3 | circle: middle and radius |
+| `a` | 6 | arc: middle, start and end |
+| `t` | text | write the text; a new line ends it |
+| `f` | text | kind of line, such as `dotted` |
+| `e` | none | a new page |
 
 ## Open questions and notes
 
@@ -69,6 +88,10 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/UNIX_Plot_Format), CC0
 - <https://www.gnu.org/software/plotutils/manual/en/html_node/plot.html>
+- Date: <http://man.cat-v.org/unix-6th/6/plot>
+- <http://man.cat-v.org/unix_7th/5/plot>
+- <https://www.gnu.org/software/plotutils/manual/en/html_node/plot-Invocation.html>
+- <https://www.gnu.org/software/plotutils/manual/en/html_node/Metafiles.html>
+- <http://man.cat-v.org/plan_9/6/plot>

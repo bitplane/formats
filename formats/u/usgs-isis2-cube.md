@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["scientific or geospatial"]
 extensions: ["cub", "qub"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "~1989"
-date_basis: "unsourced estimate"
+platforms: ["Unix"]
+developers: ["USGS Astrogeology Science Center"]
+first_released: "1992"
+date_basis: "sourced"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,33 +16,34 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["versions", "samples"]
 ---
 
 # USGS ISIS2 cube
 
-No description yet.
+Pictures of planets and moons from space probes, for ISIS 2, a program by the United States Geological Survey (USGS). A picture can have many layers, one for each colour of light, so it is called a cube.
 
 ## How to recognise it
 
-Not recorded yet.
+The file begins with lines of text. GDAL looks for `^QUBE` there. The extensions are `.cub` and `.qub`. The text can also be in a separate `.lbl` file.
 
 ## Versions and variants
 
-None recorded yet.
+ISIS 2 was in use from 1992 to 2005.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GDAL | decodes the picture: "most ISIS2 imagery configurations" |
+| GDAL | reads most kinds |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://gdal.org/drivers/raster/isis2.html>
+- [ISIS history](https://astrogeology.usgs.gov/docs/concepts/history/isis-history/), USGS
+- [ISIS2](https://gdal.org/drivers/raster/isis2.html), GDAL
 
 ## Samples
 
@@ -54,17 +55,19 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [PDS](../p/pds.md): NASA's format for space data, with the same kind of text at the start
+- [ISIS3 cube](../u/usgs-isis3-cube.md): the later format
 
 ## Technical specification
 
-Not written yet.
+From GDAL's source. The text is made of names and values. `^QUBE` says where the pixels begin, or in which file they are. The pixels are not packed. They can be stored layer by layer, row by row, or with all layers of a pixel together.
 
 ## Open questions and notes
 
-None recorded yet.
+- Wikipedia gives 1989 for the start of the program; USGS gives 1992.
 
 ## Sources
 
-- Date: no source
 - [gdal: `doc/source/drivers/raster/isis2.rst`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/isis2.rst)
+- Date: <https://astrogeology.usgs.gov/docs/concepts/history/isis-history/>
+- [GDAL: `frmts/pds/isis2dataset.cpp`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/frmts/pds/isis2dataset.cpp)

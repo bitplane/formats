@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["uhi"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Uwe Herklotz"]
 first_released: "1998"
 date_basis: "sourced"
 registry_ids:
@@ -16,36 +16,39 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["versions", "specification", "samples", "reverse engineering"]
 ---
 
 # UHIC
 
-UHIC is a special-purpose file compression utility for DOS. It compresses only certain types of [BMP](../b/bmp.md), [TGA](../t/tga.md), and [Sun Raster](../s/sun-raster.md) graphics files. It was developed by Uwe Herklotz.
+A lossless packer for 24-bit pictures, for DOS. It turns a [BMP](../b/bmp.md), [TGA](../t/tga.md) or [Sun Raster](../s/sun-raster.md) file into a smaller one and back.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins with the text `UHI`, according to the ArchiveTeam wiki. The extension is `.uhi`. A test in 2012 used `.uhm`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Fourth byte | Source |
+|---|---|---|
+| 1.0 beta | `10` | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/UHIC) |
+| 2.0 beta | `20` | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/UHIC) |
 
 ## What opens it
 
-No open reader for the full picture was found.
+| Program | What it does |
+|---|---|
+| UHIC (DOS) | the owner's own program; packs and unpacks |
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- UHIC 1.0 (beta): <https://ftp.freexp.de/freexp/tools/Packer/UHIC10.RAR>, <http://ambrosia60.ddnss.org/53f8ee03/drv_q/xp/freexp/tools/packer/UHIC10.ZIP>
-- [UHIC 2.0 (beta)](https://www.sac.sk/download/pack/uhic20.zip)
+This comes from an independent secondary source. No files have been opened to test it.
 
 ## Documentation
 
-None found yet.
+None found on the file.
+
+- [UHIC](https://compression.ru/arctest/self/uhic.htm), compression.ru: the author's words about the program
+- [Test of lossless packers](https://imagecompression.info/gralic/LPCB-Sept2012.html), September 2012
 
 ## Samples
 
@@ -53,12 +56,12 @@ None recorded yet.
 
 ## Original software
 
-- UHIC 1.0 and 2.0 beta; DOS; full program
-- Where: no copy found by title on archive.org
+- [UHIC 2.0 beta](https://www.sac.sk/download/pack/uhic20.zip): DOS; writes this format
+- [UHIC 1.0 beta](https://ftp.freexp.de/freexp/tools/Packer/UHIC10.RAR) (dead link, no archived copy found): DOS; writes this format
 
 ## Related formats
 
-- [UHARC](https://fileformats.archiveteam.org/wiki/UHARC) and [UHARC](https://fileformats.archiveteam.org/wiki/UHARC) - Other software by the same author
+None recorded yet.
 
 ## Technical specification
 
@@ -87,12 +90,11 @@ The fifth byte is a code for the original file format, and compression level:
 
 ## Open questions and notes
 
-- lossless, 24-bit
-- the author's page calls it a public beta
-- Other work: PNGCrushCS open issue #585 (UHIC)
+- The author called the program experimental, and a public beta.
 
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/UHIC>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/UHIC), CC0
 - <https://compression.ru/arctest/self/uhic.htm>
+- <https://imagecompression.info/gralic/LPCB-Sept2012.html>

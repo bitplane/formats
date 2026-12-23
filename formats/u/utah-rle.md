@@ -1,14 +1,14 @@
 ---
 id: utah-rle
 name: "Utah RLE"
-also_known_as: []
+also_known_as: ["URT RLE", "Run Length Encoded"]
 kinds: ["raster"]
 extensions: ["rle"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "<=1987"
-date_basis: "sourced"
+developers: ["Spencer W. Thomas, University of Utah"]
+first_released: "~1983"
+date_basis: "sourced; the Encyclopedia of Graphics File Formats says about 1983"
 registry_ids:
   just_solve: "Utah RLE"
   pronom: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["utahRLE"]
 opened_by: "library"
-status: draft
+status: researched
 needs: ["versions"]
 ---
 
 # Utah RLE
 
-Utah RLE (or URT RLE, or sometimes just RLE) is a raster image file format associated with the Utah Raster Toolkit software.
+Pictures for the Utah Raster Toolkit, a set of small programs from the University of Utah for changing and joining pictures. Spencer Thomas designed the format.
 
 ## How to recognise it
 
-Files begin with signature bytes `0x52 0xCC`.
+Begins with `52 CC`. The extension is `.rle`, which other formats also use.
 
 Names other tools give it: `Utah Raster Toolkit bitmap`, `RLE image data`, `Utah Raster :rle:`.
 
@@ -38,34 +38,22 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| [pillow-netpbm](https://pypi.org/project/pillow-netpbm/) (Pillow plugin) | reads, if Netpbm's converters are installed |
+| [Utah Raster Toolkit](https://www2.cs.utah.edu/gdc/projects/urt/) (C) | the owner's own programs; read and write |
+| Netpbm | reads with `rletopnm`, writes with `pnmtorle` |
 | ImageMagick | reads |
-| netpbm rletopnm | decodes the picture |
 | wuimg | decodes the picture |
-| imconv (SDSC) | separate converter |
-| ImageMagick (via dexvert) | separate converter |
-| XnView | named in its format list, depth unknown |
+| pillow-netpbm (Python) | lets Pillow read it through Netpbm |
+| imconv (SDSC) | used by dexvert to convert |
+| XnView | in its format list |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): rletopnm, pnmtorle (uses a fork of the Utah Raster Toolkit)
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick) (format named "RLE"; read-only)
-- Utah Raster Toolkit source code: [GraphicsMagick delegates](ftp://ftp.graphicsmagick.org/pub/GraphicsMagick/delegates/) → urt-*
-- [Utah Raster Toolkit source code](ftp://ftp.uni-potsdam.de/pub/unix/graphics/imageprocessing/urt/)
-
 ## Documentation
 
-- [Design of the Utah RLE format](http://www.martinreddy.net/gfx/2d/RLE.txt) (figure 2-1 and 2-2 are not included)
-
-### More links
-
-- [Utah Raster Toolkit documentation](http://www.cs.utah.edu/gdc/projects/urt/)
-- [Utah RLE File Format Summary](https://www.fileformat.info/format/utah/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
-- [Encyclopedia of graphics file formats](https://archive.org/details/mac_Graphics_File_Formats_Second_Edition_1996/page/n943/mode/2up)
+- [Design of the Utah RLE format](http://www.martinreddy.net/gfx/2d/RLE.txt), Spencer W. Thomas: the specification, without its figures. There is [another copy](https://paulbourke.net/dataformats/urt/index.html)
+- [rle(5)](https://www2.cs.utah.edu/gdc/projects/urt/help/man5/RLE.html), University of Utah: a short description of the bytes
+- [Utah Raster Toolkit](https://www2.cs.utah.edu/gdc/projects/urt/), University of Utah
+- [Utah RLE](https://www.fileformat.info/format/utah/egff.htm), Encyclopedia of Graphics File Formats
 
 ## Samples
 
@@ -74,26 +62,28 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Utah Raster Toolkit](https://www2.cs.utah.edu/gdc/projects/urt/): Unix; writes this format
 
 ## Related formats
 
-None recorded yet.
+- [Sun Raster](../s/sun-raster.md): another picture format from Unix computers of that time
 
 ## Technical specification
 
-Not written yet.
+Numbers are little-endian. The header has 15 bytes:
 
-What the ArchiveTeam wiki says:
+| Byte | Size | Meaning |
+|---|---|---|
+| 0 | 2 | `52 CC` |
+| 2 | 4 | place of the lower left corner |
+| 6 | 4 | width and height |
+| 10 | 1 | flags: 1 clear first, 2 no background, 4 alpha, 8 comments |
+| 11 | 1 | colour channels |
+| 12 | 1 | bits per pixel in each channel: 8 |
+| 13 | 1 | channels in the palette |
+| 14 | 1 | size of the palette, as a power of two |
 
-### Format
-
-A Utah RLE file contains the following entities, in this order. (Not all of them are present in every file.)
-- Fixed 15-byte header
-- Background color
-- Color map
-- Comments
-- Pixel data
+Then come the background colour, the palette (2 bytes per value) and comments. The picture is a list of steps, from the lowest row to the highest: go to another row, choose a channel, skip pixels, copy pixels, or repeat one pixel. A step has a long form for numbers above 255.
 
 ## Open questions and notes
 
@@ -101,8 +91,11 @@ None recorded yet.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/Utah_RLE>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Utah_RLE), CC0
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - [dexvert: `src/format/image/utahRLE.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/utahRLE.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 453
+- Date: <https://www.fileformat.info/format/utah/egff.htm>
+- <http://www.martinreddy.net/gfx/2d/RLE.txt>
+- <https://www2.cs.utah.edu/gdc/projects/urt/help/man5/RLE.html>
+- [Pillow: third-party plugins](https://pillow.readthedocs.io/en/stable/handbook/third-party-plugins.html)

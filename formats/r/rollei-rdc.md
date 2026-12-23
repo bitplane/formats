@@ -6,9 +6,9 @@ kinds: ["camera raw"]
 extensions: ["rdc"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "~1997"
-date_basis: "unsourced estimate"
+developers: ["Rollei"]
+first_released: "<=2002"
+date_basis: "sourced; the year of the d530 flex"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["versions", "samples", "original software"]
 ---
 
 # Rollei RDC
 
-No description yet.
+Raw pictures, straight from the sensor, from the Rollei d530 flex, a digital camera from 2002. One picture takes about 6.5 MB.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins with the text `DSC-Image`. The extension is `.rdc`.
 
 ## Versions and variants
 
@@ -36,13 +36,15 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| LibRaw | decodes the picture: one camera, the d530flex |
+| LibRaw | decodes the picture, and the small preview. It names every such file a d530 flex |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://www.libraw.org/supported-cameras>
+None found from Rollei.
+
+- [Rollei d530 flex](https://www.ephotozine.com/article/five-million-pixel-rollei-d530-flex-announced-1026), ePHOTOzine, 25 September 2002: news that names the format
 
 ## Samples
 
@@ -58,13 +60,24 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From LibRaw's source. The file begins with lines of text, each a name, `=` and a value. The last line begins with `EOHD`.
+
+| Name | Meaning |
+|---|---|
+| `DAT`, `TIM` | date and time |
+| `X`, `Y` | size of the picture |
+| `TX`, `TY` | size of the preview |
+| `HDR` | where the preview begins |
+| `ORI` | how the camera was held |
+
+The preview has 2 bytes per pixel. The picture follows it, with 10 bits per pixel. Eight pixels take 10 bytes, but the last three of them belong to a place in the second part of the picture.
 
 ## Open questions and notes
 
-None recorded yet.
+- An older camera, the d30 flex, was shown in 1998. Whether its files are the same was not found.
 
 ## Sources
 
-- Date: no source
 - [libraw: `src/metadata/misc_parsers.cpp`](https://github.com/LibRaw/LibRaw/blob/2dba47617082c23ac149d4840457c468f0f5e632/src/metadata/misc_parsers.cpp)
+- Date: <https://www.ephotozine.com/article/five-million-pixel-rollei-d530-flex-announced-1026>
+- [LibRaw: `src/decoders/decoders_dcraw.cpp`](https://github.com/LibRaw/LibRaw/blob/2dba47617082c23ac149d4840457c468f0f5e632/src/decoders/decoders_dcraw.cpp)

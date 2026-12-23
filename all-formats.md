@@ -9,7 +9,7 @@
 | ~1966 | [VICAR](formats/v/vicar.md) | vic vicar img | scientific or geospatial | library |
 | 1972 | [McIDAS area file](formats/m/mcidas-area-file.md) | area | scientific or geospatial | library |
 | 1972 | [PLOT-10](formats/p/plot-10.md) |  | vector | open tool |
-| ~1975 | [UNIX Plot Format](formats/u/unix-plot-format.md) |  | vector | open tool |
+| <=1975 | [UNIX Plot Format](formats/u/unix-plot-format.md) |  | vector | open tool |
 | 1976 | [Teletext (raw page / T42 packets)](formats/t/teletext.md) | bin t42 tti ep1 ttx | text or character art | open tool |
 | 1977 | [Apple II lo-res / hi-res screen dump](formats/a/apple-ii-lo-res-hi-res-screen-dump.md) | hgr | raster | open tool |
 | 1977 | [HP-GL](formats/h/hp-gl.md) | hpgl hpg hgl plt | vector | library |
@@ -29,7 +29,6 @@
 | ~1980 | [IMAGIC-5](formats/i/imagic-5.md) | hed img | scientific or geospatial | open tool |
 | ~1980 | [INRimage](formats/i/inrimage.md) | inr | scientific or geospatial | open tool |
 | 1980s? | [Plan 9 Image](formats/p/plan-9-image.md) |  | raster | open tool |
-| ~1980 | [USGS ASCII DEM](formats/u/usgs-ascii-dem.md) | dem | scientific or geospatial | open tool |
 | ~1980 | [VersaCAD 2D](formats/v/versacad-2d.md) | 2d | vector | open tool |
 | 1980 | [Xerox Doodle brush](formats/x/xerox-doodle-brush.md) | brush | raster | library |
 | ~1980 | [YUV](formats/y/yuv.md) | yuv qtl uyvy | raster | library |
@@ -72,7 +71,9 @@
 | 1983 | [Sixel](formats/s/sixel.md) | six sixel | raster | library |
 | 1983 | [The Graphics Magician Picture Painter](formats/t/the-graphics-magician-picture-painter.md) | spc | vector | open tool |
 | 1983 | [Timex 2048 / 2068 hi-colour and hi-res SCR](formats/t/timex-2048-2068-hi-colour-and-hi-res-scr.md) | scr thc thr hrg | raster | open tool |
-| ~1983 | [USGS LULC Composite Theme Grid](formats/u/usgs-lulc-composite-theme-grid.md) |  | scientific or geospatial | open tool |
+| <=1983 | [USGS ASCII DEM](formats/u/usgs-ascii-dem.md) | dem | scientific or geospatial | open tool |
+| <=1983 | [USGS LULC Composite Theme Grid](formats/u/usgs-lulc-composite-theme-grid.md) |  | scientific or geospatial | open tool |
+| ~1983 | [Utah RLE](formats/u/utah-rle.md) | rle | raster | library |
 | 1984 | [Amstrad CPC screen dump](formats/a/amstrad-cpc-screen-dump.md) | scr cpc | raster | open tool |
 | ?1984 | [Artist (David Eaton)](formats/a/artist.md) | art | raster | open tool |
 | 1984 | [Atari 8-bit Blazing Paddles font / shapes](formats/a/atari-8-bit-blazing-paddles-font-shapes.md) | chr shp | game graphics, sprite or bitmap font | open tool |
@@ -287,7 +288,6 @@
 | ~1987 | [Storyboard text maker](formats/s/storyboard-text-maker.md) | txm pic | text or character art | AI-written decoder only |
 | ~1987 | [Sun TAAC image](formats/s/sun-taac-image.md) | iff suniff taac vff | raster | open tool |
 | ~1987 | [TheDraw Pascal screen image](formats/t/thedraw-pascal-screen-image.md) | pas imm | text or character art | nothing found |
-| <=1987 | [Utah RLE](formats/u/utah-rle.md) | rle | raster | library |
 | ~1987 | [Vector-06C sprite](formats/v/vector-06c-sprite.md) | spr | raster | open tool |
 | ~1987 | [WOBA](formats/w/woba.md) |  | raster | open tool |
 | ~1987 | [WordPerfect Graphics](formats/w/wordperfect-graphics.md) | wpg | vector | library |
@@ -415,7 +415,7 @@
 | ~1989 | [QuantumPaint](formats/q/quantumpaint.md) | pbx | raster | open tool |
 | ~1989 | [Radiance HDR](formats/r/radiance-hdr.md) | hdr rgbe xyze pic rad | raster | library |
 | ~1989 | [Rayshade image (pic)](formats/r/rayshade-image.md) | pic | raster | closed program only |
-| 1989 | [RUN Paint](formats/r/run-paint.md) | rpm | raster | open tool |
+| 1989 | [RUN Paint](formats/r/run-paint.md) | rpm rph rpo | raster | open tool |
 | 1989 | [SAM Coupe SCREEN$ mode 1-3](formats/s/sam-coupe-screen-mode-1-3.md) | ss1 ss2 ss3 | raster | open tool |
 | 1989 | [SAM Coupé Mode 4](formats/s/sam-coup-mode-4.md) | ss4 scs4 | raster | open tool |
 | ~1989 | [SBIG CCDOPS image](formats/s/sbig-ccdops-image.md) | sbig | scientific or geospatial | library |
@@ -424,7 +424,6 @@
 | ~1989 | [Tandyvision image](formats/t/tandyvision-image.md) | vga | raster | open tool |
 | 1989 | [TheDraw COM File](formats/t/thedraw-com-file.md) | com | text or character art | open tool |
 | 1989 | [TypeStyler](formats/t/typestyler.md) |  | vector | nothing found |
-| ~1989 | [USGS ISIS2 cube](formats/u/usgs-isis2-cube.md) | cub qub | scientific or geospatial | open tool |
 | <=1989 | [Word for DOS screen capture](formats/w/word-for-dos-screen-capture.md) | scr | raster | open tool |
 | 1989 | [XBM](formats/x/xbm.md) | xbm bm | raster | library |
 | ~1989 | [Xim](formats/x/xim.md) | xim | raster | library |
@@ -668,7 +667,6 @@
 | 1991 | [Tobias Richter Fullscreen Slideshow](formats/t/tobias-richter-fullscreen-slideshow.md) | pci | raster | open tool |
 | ~1991 | [ToyBox icon](formats/t/toybox-icon.md) | icn tbi | icon or cursor | open tool |
 | ~1991 | [UltraDesign drawing](formats/u/ultradesign-drawing.md) | uvw ulb | vector | nothing found |
-| ~1991 | [USGS DOQ](formats/u/usgs-doq.md) | doq | scientific or geospatial | open tool |
 | ~1991 | [Video Master Film](formats/v/video-master-film.md) | flm vid vsq | animation | open tool |
 | <=1991 | [WinDraw (John D. Keene)](formats/w/windraw.md) | wdr wdl | vector | nothing found |
 | <=1991 | [Zeiss BIVAS](formats/z/zeiss-bivas.md) | dta | scientific or geospatial | open tool |
@@ -759,6 +757,7 @@
 | ~1992 | [Teli Fax](formats/t/teli-fax.md) | mh | fax or scanned page | closed program only |
 | ~1992 | [Template Catalog (Spinnaker .TCT)](formats/t/template-catalog.md) | tct | raster | open tool |
 | ~1992 | [Topometrix AFM](formats/t/topometrix-afm.md) | tfr ffr zfr zfp 2fl | scientific or geospatial | open tool |
+| 1992 | [USGS ISIS2 cube](formats/u/usgs-isis2-cube.md) | cub qub | scientific or geospatial | open tool |
 | 1992 | [Vidig Paint](formats/v/vidig-paint.md) | rap | raster | open tool |
 | ~1992 | [Visilog IM5](formats/v/visilog-im5.md) | im5 | scientific or geospatial | closed program only |
 | 1992 | [Visio](formats/v/visio.md) | vsd vss vst vdx vsx vtx vsdx vssx vstx vsdm vssm vstm vsw vsl | vector | library |
@@ -1117,6 +1116,7 @@
 | ~1996 | [Taquart Interlace Picture](formats/t/taquart-interlace-picture.md) | tip | raster | open tool |
 | ~1996 | [TechnoBrain IPF](formats/t/technobrain-ipf.md) | ipf | raster | open tool |
 | ~1996 | [TopDesign thumbnail](formats/t/topdesign-thumbnail.md) | b3d b2d | raster | nothing found |
+| <=1996 | [UK2 engine image](formats/u/uk2-engine-image.md) | pdt anm | raster | open tool |
 | 1996 | [VGAPaint 386 COM Program](formats/v/vgapaint-386-com-program.md) | com | raster | nothing found |
 | 1996 | [VGAPaint 386 PCX Self-Extracting Picture](formats/v/vgapaint-386-pcx-self-extracting-picture.md) | pcx | raster | nothing found |
 | 1996 | [XBIN](formats/x/xbin.md) | xb | text or character art | open tool |
@@ -1163,12 +1163,12 @@
 | ~1997 | [PSF (PhotoStudio)](formats/p/psf-photostudio.md) | psf | raster | PNGCrushCS only |
 | 1997 | [Quake 2 Texture](formats/q/quake-2-texture.md) | wal | texture | library |
 | 1997 | [RGFX](formats/r/rgfx.md) | rgfx rgx | raster | open tool |
-| ~1997 | [Rollei RDC](formats/r/rollei-rdc.md) | rdc | camera raw | open tool |
 | 1997 | [Sith engine texture MAT / BM](formats/s/sith-engine-texture-mat-bm.md) | mat bm | texture | open tool |
 | ~1997 | [SmoothMove Pan Viewer](formats/s/smoothmove-pan-viewer.md) | pan | raster | closed program only |
 | 1997 | [SPIFF](formats/s/spiff.md) | jpg jpeg spf | raster | nothing found |
 | <=1997 | [SuperJPG thumbnail cache](formats/s/superjpg-thumbnail-cache.md) | tnc | raster | nothing found |
 | ~1997 | [TealPaint](formats/t/tealpaint.md) | pdb | raster | open tool |
+| <=1997 | [USGS DOQ](formats/u/usgs-doq.md) | doq | scientific or geospatial | open tool |
 | 1997 | [VTP Binary Terrain](formats/v/vtp-binary-terrain.md) | bt | scientific or geospatial | library |
 | ~1997 | [Vue d'Esprit VOB](formats/v/vue-d-esprit-vob.md) | vob mat | raster | closed program only |
 | ~1997 | [Webshots picture](formats/w/webshots-picture.md) | wbz wb1 wbd wbc wbp | raster | open tool |
@@ -1253,7 +1253,6 @@
 | ~1998 | [TillVision VWS](formats/t/tillvision-vws.md) | vws pst inf | scientific or geospatial | open tool |
 | >=1998 | [TMSat image](formats/t/tmsat-image.md) | imi | scientific or geospatial | PNGCrushCS only |
 | 1998 | [UHIC](formats/u/uhic.md) | uhi | raster | nothing found |
-| ?1998 | [UK2 engine image](formats/u/uk2-engine-image.md) | pdt anm | raster | open tool |
 | 1998 | [Unreal texture (UTX)](formats/u/unreal-texture.md) | utx | texture | open tool |
 | ~1998 | [UPX/TPX (Photo Express)](formats/u/upx-tpx.md) | upx tpx | raster | nothing found |
 | 1998 | [VML](formats/v/vml.md) |  | vector | open tool |
@@ -1415,6 +1414,7 @@
 | ~2002 | [Photoshop Thumbnail Cache](formats/p/photoshop-thumbnail-cache.md) | md0 tb0 bc bct | raster | nothing found |
 | ~2002 | [Pocket PC Theme](formats/p/pocket-pc-theme.md) | tsk | document, catalogue or container | open tool |
 | 2002 | [Project Nomads NTX](formats/p/project-nomads-ntx.md) | ntx | texture | open tool |
+| <=2002 | [Rollei RDC](formats/r/rollei-rdc.md) | rdc | camera raw | open tool |
 | ~2002 | [Siemens Mobile BMX](formats/s/siemens-mobile-bmx.md) | bmx | raster | closed program only |
 | 2002 | [Sigma X3F (Foveon)](formats/s/sigma-x3f.md) | x3f | camera raw | library |
 | ~2002 | [Spot DIMAP](formats/s/spot-dimap.md) | dim xml | scientific or geospatial | open tool |
@@ -1458,7 +1458,6 @@
 | ~2003 | [STJ stereoscopic](formats/s/stj-stereoscopic.md) | stj | raster | open tool |
 | ~2003 | [TLG (KiriKiri)](formats/t/tlg-kirikiri.md) | tlg | raster | open tool |
 | ~2003 | [Trestle slide](formats/t/trestle-slide.md) | tif | scientific or geospatial | library |
-| ~2003 | [USGS ISIS3 cube](formats/u/usgs-isis3-cube.md) | cub | scientific or geospatial | open tool |
 | ~2003 | [Volocity](formats/v/volocity.md) | mvd2 acff | scientific or geospatial | library |
 | ~2003 | [ZX-Paintbrush](formats/z/zx-paintbrush.md) | zxp | raster | open tool |
 | 2004 | [Adaptive Prediction Trees](formats/a/adaptive-prediction-trees.md) | apt | raster | open tool |
@@ -1513,6 +1512,7 @@
 | 2005 | [StuffIt Image Format](formats/s/stuffit-image-format.md) | sif | document, catalogue or container | nothing found |
 | ~2005 | [Symbian MIF icons](formats/s/symbian-mif-icons.md) | mif | icon or cursor | nothing found |
 | ?2005 | [Texture Maker0](formats/t/texture-maker0.md) | tx0 | texture | open tool |
+| 2005 | [USGS ISIS3 cube](formats/u/usgs-isis3-cube.md) | cub | scientific or geospatial | open tool |
 | ~2005 | [Zeiss XRM / TXRM](formats/z/zeiss-xrm-txrm.md) | txm txrm | scientific or geospatial | open tool |
 | ~2006 | [AWD (Artweaver)](formats/a/awd-artweaver.md) | awd | raster | nothing found |
 | 2006 | [BAG (Bathymetry Attributed Grid)](formats/b/bag-bathymetry-attributed-grid.md) | bag | scientific or geospatial | open tool |
@@ -1600,7 +1600,7 @@
 | 2010 | [Samsung SRW](formats/s/samsung-srw.md) | srw | camera raw | library |
 | 2010 | [Sketch](formats/s/sketch.md) | sketch | vector | open tool |
 | <=2010 | [SpritePad](formats/s/spritepad.md) | spd | game graphics, sprite or bitmap font | open tool |
-| ~2010 | [Unirast](formats/u/unirast.md) |  | raster | open tool |
+| <=2010 | [Unirast](formats/u/unirast.md) | urf | raster | library |
 | 2010 | [WebP](formats/w/webp.md) | webp | raster | library |
 | 2011 | [Animated WebP](formats/a/animated-webp.md) | webp | animation | library |
 | 2011 | [Atari 8-bit Interlace Character Editor](formats/a/atari-8-bit-interlace-character-editor.md) | ice | game graphics, sprite or bitmap font | open tool |
@@ -1632,7 +1632,6 @@
 | ~2012 | [Raw Media Format (RMF, Canon C300)](formats/r/raw-media-format.md) | rmf | camera raw | library |
 | <=2012 | [SPIF](formats/s/spif.md) | spif | raster | open tool |
 | ~2012 | [SXG (ZX Spectrum)](formats/s/sxg-zx-spectrum.md) | sxg | raster | open tool |
-| ~2012 | [Ugoira](formats/u/ugoira.md) | ugoira | animation | open tool |
 | <=2012 | [Zeiss CZI](formats/z/zeiss-czi.md) | czi | scientific or geospatial | open tool |
 | 2012 | [Zoomify ZIF](formats/z/zoomify-zif.md) | zif | scientific or geospatial | library |
 | 2013? | [DM4](formats/d/dm4.md) | dm4 | scientific or geospatial | open tool |
@@ -1655,6 +1654,7 @@
 | ~2014 | [Olympus OIR](formats/o/olympus-oir.md) | oir poir mpoir | scientific or geospatial | open tool |
 | ~2014 | [Sentinel-1 SAFE](formats/s/sentinel-1-safe.md) | safe | scientific or geospatial | open tool |
 | 2014 | [Sxz](formats/s/sxz.md) |  | raster | open tool |
+| <=2014 | [Ugoira](formats/u/ugoira.md) | ugoira | animation | open tool |
 | 2014 | [XNG](formats/x/xng.md) | xng | raster | open tool |
 | >=2014 | [XnView Frame](formats/x/xnview-frame.md) | xnf | animation | open tool |
 | 2015 | [Affinity Photo](formats/a/affinity-photo.md) | afphoto aftemplate af | raster | open tool |
@@ -1804,6 +1804,7 @@
 - AWBM: see [Award BIOS logo](formats/a/award-bios-logo.md)
 - AXSSP: see [Axialis ScreenSaver Producer](formats/a/axialis-screensaver-producer.md)
 - Abyss Engine Image: see [Abyss Engine AEI](formats/a/abyss-engine-aei.md)
+- Adaptive HDR: see [Ultra HDR / gain-map JPEG (ISO 21496-1)](formats/u/ultra-hdr-gain-map-jpeg.md)
 - Advanced Bitonal Compression: see [ABC (LEADTOOLS)](formats/a/abc-leadtools.md)
 - Advanced OCP Art Studio: see [Advanced Art Studio](formats/a/advanced-art-studio.md)
 - Aegis Draw 2000: see [Aegis Draw (Amiga)](formats/a/aegis-draw.md)
@@ -1820,6 +1821,7 @@
 - Any Point Any Color: see [Apac3 APP](formats/a/apac3-app.md)
 - Applause II picture: see [Applause Picture](formats/a/applause-picture.md)
 - Apple IIGS multi-palette: see [Apple Preferred](formats/a/apple-preferred.md)
+- Apple Raster: see [Unirast](formats/u/unirast.md)
 - Applix Bitmap: see [Applixware Bitmap](formats/a/applixware-bitmap.md)
 - Arabesque Professional bitmap: see [Atari ST Arabesque](formats/a/atari-st-arabesque.md)
 - Art Explosion album: see [Nova AEX](formats/n/nova-aex.md)
@@ -1910,6 +1912,7 @@
 - CCSDS 122.0: see [CCSDS 122 / 123 image compression](formats/c/ccsds-122-123-image-compression.md)
 - CCSDS 123.0: see [CCSDS 122 / 123 image compression](formats/c/ccsds-122-123-image-compression.md)
 - CCX: see [CCX (Corel)](formats/c/ccx-corel.md)
+- CDED: see [USGS ASCII DEM](formats/u/usgs-ascii-dem.md)
 - CDR: see [CorelDRAW](formats/c/coreldraw.md)
 - CDU: see [CDU-Paint](formats/c/cdu-paint.md)
 - CEG: see [Continuous Edge Graphic (CEG)](formats/c/continuous-edge-graphic.md)
@@ -1939,6 +1942,7 @@
 - CRG: see [Calamus Raster Graphic](formats/c/calamus-raster-graphic.md)
 - CRW: see [CIFF / CRW (Canon)](formats/c/ciff-crw.md)
 - CSF: see [PCRaster map](formats/p/pcraster-map.md)
+- CTG: see [USGS LULC Composite Theme Grid](formats/u/usgs-lulc-composite-theme-grid.md)
 - CTM: see [CharPad](formats/c/charpad.md)
 - CUPS Raster Format: see [CUPS Raster](formats/c/cups-raster.md)
 - CUT: see [Atari 8-bit Cut Creator](formats/a/atari-8-bit-cut-creator.md)
@@ -1988,6 +1992,7 @@
 - Device-Dependent Bitmap: see [Windows DDB](formats/w/windows-ddb.md)
 - Device-Independent Bitmap: see [BMP](formats/b/bmp.md)
 - Digital Camera Raw: see [Kodak DCR](formats/k/kodak-dcr.md)
+- Digital Orthophoto Quadrangle: see [USGS DOQ](formats/u/usgs-doq.md)
 - Diskus YUV: see [Abekas YUV](formats/a/abekas-yuv.md)
 - Dot Designer's Club: see [MSX2 DD-Graph](formats/m/msx2-dd-graph.md)
 - Drawing Web Format: see [DWF](formats/d/dwf.md)
@@ -2073,6 +2078,7 @@
 - JPEG 2000 Part 2: see [JPX](formats/j/jpx.md)
 - JPEG 2000 compound image: see [JPM](formats/j/jpm.md)
 - JPEG Stereo: see [JPS](formats/j/jps.md)
+- JPEG with gain map: see [Ultra HDR / gain-map JPEG (ISO 21496-1)](formats/u/ultra-hdr-gain-map-jpeg.md)
 - JWIC: see [J Wavelet Image Codec](formats/j/j-wavelet-image-codec.md)
 - Johnson-Grace: see [ART (AOL compressed image)](formats/a/art-aol-compressed-image.md)
 - Joint BIIF Profile: see [National Imagery Transmission Format](formats/n/national-imagery-transmission-format.md)
@@ -2208,6 +2214,7 @@
 - PBX: see [QuantumPaint](formats/q/quantumpaint.md)
 - PCP: see [Atari ST Grafik](formats/a/atari-st-grafik.md)
 - PDS3: see [PDS](formats/p/pds.md)
+- PDT/5: see [UK2 engine image](formats/u/uk2-engine-image.md)
 - PES: see [Brother / Embrid PES](formats/b/brother-embrid-pes.md)
 - PF4: see [Augmented PFM](formats/a/augmented-pfm.md)
 - PFS First Publisher clip art: see [ART (PFS: First Publisher)](formats/a/art-pfs-first-publisher.md)
@@ -2248,6 +2255,7 @@
 - Remote Graphic Instruction Set: see [ReGIS](formats/r/regis.md)
 - Remote Imaging Protocol: see [RIPscrip](formats/r/ripscrip.md)
 - Ricoh J6I: see [J6I](formats/j/j6i.md)
+- Run Length Encoded: see [Utah RLE](formats/u/utah-rle.md)
 - SCR: see [Amstrad CPC screen dump](formats/a/amstrad-cpc-screen-dump.md)
 - SDT: see [Becker & Hickl SDT FLIM](formats/b/becker-hickl-sdt-flim.md)
 - SGILOG: see [LogLuv TIFF](formats/l/logluv-tiff.md)
@@ -2275,6 +2283,7 @@
 - SpidyGfx: see [Reunion graphic](formats/r/reunion-graphic.md)
 - Stardent AVS X: see [AVS X image](formats/a/avs-x-image.md)
 - Stop Press CUT: see [CUT (Amstrad)](formats/c/cut-amstrad.md)
+- Super HDR: see [Ultra HDR / gain-map JPEG (ISO 21496-1)](formats/u/ultra-hdr-gain-map-jpeg.md)
 - SvPic: see [LdPic](formats/l/ldpic.md)
 - T.4: see [CCITT Group 3](formats/c/ccitt-group-3.md)
 - T.6: see [CCITT Group 4](formats/c/ccitt-group-4.md)
@@ -2296,7 +2305,12 @@
 - UIMG: see [Atari ST UIMG](formats/a/atari-st-uimg.md)
 - UMAX PhotoRun: see [Mitsubishi DJ-1000 raw](formats/m/mitsubishi-dj-1000-raw.md)
 - UNI: see [Brother fax UNI](formats/b/brother-fax-uni.md)
+- URF: see [Unirast](formats/u/unirast.md)
+- URT RLE: see [Utah RLE](formats/u/utah-rle.md)
+- USGS DEM: see [USGS ASCII DEM](formats/u/usgs-ascii-dem.md)
+- UYNV: see [UYVY / PAL raw YUV 4:2:2](formats/u/uyvy-pal-raw-yuv-4-2-2.md)
 - Unified Color BEF: see [BEF](formats/b/bef.md)
+- Unisoku SPM: see [Unisoku STM](formats/u/unisoku-stm.md)
 - VBN: see [Vizrt Binary Image (VBN)](formats/v/vizrt-binary-image.md)
 - VLM: see [Ashlar-Vellum drawing](formats/a/ashlar-vellum-drawing.md)
 - VRML: see [VRML / X3D textures and scenes](formats/v/vrml-x3d-textures-and-scenes.md)
@@ -2330,7 +2344,9 @@
 - XML for Visio: see [DataDiagrammingML](formats/d/datadiagrammingml.md)
 - XNB: see [Microsoft XNA Compiled Format](formats/m/microsoft-xna-compiled-format.md)
 - Xara Flare: see [Xar (vector graphics)](formats/x/xar-vector-graphics.md)
+- Y422: see [UYVY / PAL raw YUV 4:2:2](formats/u/uyvy-pal-raw-yuv-4-2-2.md)
 - YAL: see [Arts & Letters clip art library](formats/a/arts-letters-clip-art-library.md)
+- YCbCr 4:2:2: see [UYVY / PAL raw YUV 4:2:2](formats/u/uyvy-pal-raw-yuv-4-2-2.md)
 - YPC: see [WhyPic](formats/w/whypic.md)
 - ZIM: see [NEC PC-98 Z's Staff Kid98 (ZIM)](formats/n/nec-pc-98-z-s-staff-kid98.md)
 - ZM4: see [Atari 8-bit Zoom-4](formats/a/atari-8-bit-zoom-4.md)
@@ -2352,6 +2368,7 @@
 - mpjpeg: see [Multipart JPEG](formats/m/multipart-jpeg.md)
 - oANSI: see [AVATAR](formats/a/avatar.md)
 - packed font: see [PK bitmap font (TeX)](formats/p/pk-bitmap-font.md)
+- plot(5): see [UNIX Plot Format](formats/u/unix-plot-format.md)
 - rasterfile: see [R "raster" package grid](formats/r/r-raster-package-grid.md)
 - vollabel: see [Apple volume label image](formats/a/apple-volume-label-image.md)
 - wwww block: see [Need for Speed FAM / QFS](formats/n/need-for-speed-fam-qfs.md)

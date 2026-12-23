@@ -3,10 +3,10 @@ id: run-paint
 name: "RUN Paint"
 also_known_as: []
 kinds: ["raster"]
-extensions: ["rpm"]
+extensions: ["rpm", "rph", "rpo"]
 mime_types: []
 platforms: ["Commodore 64"]
-developers: []
+developers: ["RUN Magazine"]
 first_released: "1989"
 date_basis: "sourced"
 registry_ids:
@@ -16,45 +16,46 @@ registry_ids:
   loc: []
   dexvert: ["runPaint"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["original software"]
 ---
 
 # RUN Paint
 
-RUN Paint is a raster graphics program for the Commodore 64. It was published in the March 1989 issue of RUN Magazine.
+Pictures from RUN Paint, a drawing program for the Commodore 64. RUN, a magazine, printed it in March 1989.
 
 ## How to recognise it
+
+There is no signature. RECOIL knows the files by extension and length:
+
+| Extension | Length | Kind |
+|---|---|---|
+| `.rpm` | 10,006 bytes | 160×200, 16 colours |
+| `.rph` | 9,026 bytes | 320×200, 16 colours |
+| `.rpo` | 8,002 bytes | 320×200, two colours |
 
 Names other tools give it: `Koala Paint`, `RunPaint Multicolor :rpm:`.
 
 ## Versions and variants
 
-None recorded yet.
+There are three kinds, one for each extension.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| view64 | decodes the picture |
-| abydosconvert | decodes the picture |
-| RECOIL | decodes the picture: multicolour .rpm, hires .rph and .rpo |
-| XnView | named in its format list, depth unknown |
+| RECOIL | decodes all three |
+| [abydos](http://snisurset.net/code/abydos/) | decodes the picture |
+| view64 | used by dexvert to convert |
+| XnView | lists `.rpm` |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
+None found on the files.
 
-- <https://archive.org/details/run-magazine-63>
+- [RUN, issue 63](https://archive.org/details/run-magazine-63), March 1989, on archive.org
 
 ## Samples
 
@@ -66,11 +67,20 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [KoalaPainter](../k/koalapainter.md): `.rpm` has the same layout, with three more bytes at the end
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. All begin with 2 bytes that say where the file goes in memory.
+
+| Byte in `.rpm` | What is there |
+|---|---|
+| 2 | bitmap, 8,000 bytes |
+| 8,002 | colours for each cell of 8×8, 1,000 bytes |
+| 9,002 | more colours, 1,000 bytes |
+| 10,002 | background colour |
+
+A `.rph` has the cell colours at byte 2 and the bitmap at byte 1,026. A `.rpo` has only the bitmap.
 
 ## Open questions and notes
 

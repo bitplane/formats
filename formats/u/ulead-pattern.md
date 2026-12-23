@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["texture"]
 extensions: ["pst"]
 mime_types: []
-platforms: ["Ulead programs, Windows"]
-developers: []
+platforms: ["Windows"]
+developers: ["Ulead Systems"]
 first_released: "~1995"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["uleadPatternImage"]
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "documentation", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # Ulead pattern
 
-No description yet.
+Patterns from a program by Ulead, for filling areas in a picture. XnView's list is the only source found.
 
 ## How to recognise it
 
-Not recorded yet.
+No signature was found. The extension is `.pst`.
 
 ## Versions and variants
 
@@ -36,13 +36,13 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| XnView | named in its format list, depth unknown: listed as Ulead Pattern |
+| XnView | in its format list, as "Ulead Pattern" |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
@@ -58,11 +58,11 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Not known.
 
 ## Open questions and notes
 
-None recorded yet.
+- Looked for in XnView's list and the ArchiveTeam wiki. The list also has two other Ulead formats, PhotoImpact (`.upi`) and Texture (`.pe4`). Which programs use `.pst` was not found.
 
 ## Sources
 

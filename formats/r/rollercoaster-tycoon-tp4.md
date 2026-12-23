@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["tp4"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Chris Sawyer"]
 first_released: "1999"
 date_basis: "sourced"
 registry_ids:
@@ -16,36 +16,31 @@ registry_ids:
   loc: []
   dexvert: ["rollerCoasterTycoonPicture"]
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["reverse engineering"]
 ---
 
 # RollerCoaster Tycoon TP4
 
-No description yet.
+Small pictures of rides from RollerCoaster Tycoon, a game from 1999 about building a theme park. They go with saved ride designs. Each has 254×200 pixels and 256 colours.
 
 ## How to recognise it
+
+Begins with `90 01 92 02 94 03`. The file is 52,000 bytes long, and the extension is `.tp4`.
 
 Names other tools give it: `RollerCoaster Tycoon Track Picture/screenshot`.
 
 ## Versions and variants
 
-None recorded yet.
+Only one is known. All files have the same header.
 
 ## What opens it
 
-No open reader for the full picture was found.
-
-| Program | What it does |
-|---|---|
-| paintDotNet (run by dexvert, win7) | another old program |
-
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+No open source reader was found. dexvert converts it with Paint.NET, a program for Windows.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/RollerCoaster_Tycoon_(video_game)>
-- Notes: 52,000 bytes: 400-byte header, then 254 x 200 pixels with 4 flag bytes a row
+- [TP4 file format](https://tid.rctspace.com/TP4.html), RCT TID: the full layout, worked out by players
 
 ## Samples
 
@@ -53,9 +48,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-- RollerCoaster Tycoon 2; Windows 32-bit; game; the format owner's own
-- Where: no copy found by title on archive.org
-- Remark: which of the games reads the file was not checked
+- RollerCoaster Tycoon 2, for Windows: no copy was found by title on archive.org except [this item](https://archive.org/details/rollercoastertycoon2rerelease). Which of the games write the file was not checked.
 
 ## Related formats
 
@@ -63,11 +56,16 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+| Part | Size | What is there |
+|---|---|---|
+| header | 400 bytes | always the same; it says nothing about the picture |
+| 200 rows | 258 bytes each | `7F 00`, 127 pixels, `FF 7F`, 127 pixels |
+
+A pixel is one byte, a number in the game's palette. The palette is not in the file.
 
 ## Open questions and notes
 
-- the layout is fully described on the wiki, so this is a reader to write and not a puzzle
+None recorded yet.
 
 ## Sources
 

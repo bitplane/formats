@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["upx", "tpx"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Ulead Systems"]
 first_released: "~1998"
 date_basis: "estimate, with a sourced limit of <=1998"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "documentation", "specification", "reverse engineering"]
 ---
 
 # UPX/TPX (Photo Express)
 
-UPX is an image file format associated with Photo Express by Ulead and also Photo Explosion by Nova Development. TPX is a related format for projects. The formats are based on [Microsoft Compound File](https://fileformats.archiveteam.org/wiki/Microsoft_Compound_File) format.
+Pictures (`.upx`) and projects (`.tpx`) from Photo Express, a program by Ulead for changing and printing photos. Photo Explosion by Nova Development uses them too.
 
 ## How to recognise it
 
-Not recorded yet.
+The files are [Microsoft Compound Files](https://fileformats.archiveteam.org/wiki/Microsoft_Compound_File), according to the ArchiveTeam wiki. Other programs use that container too. The names of the parts inside were not found.
 
 ## Versions and variants
 
@@ -34,45 +34,32 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor) (unconfirmed)
+No open source reader was found. The ArchiveTeam wiki lists the program Konvertor, but marks it as unconfirmed.
 
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
-- [Ulead Systes Photo Express Special Edition (Packard Bell)(1998)](https://archive.org/details/Ulead_Systes_Photo_Express_Special_Edition_Packard_Bell_1998) (CD image from archive.org) → ISO → *.UPX, *.TPX
-- [Photo Explosion® Deluxe Version 2.0](https://archive.org/details/explosion_thumb) → ISO → *.UPX, *.TPX
+- [Ulead Photo Express Special Edition](https://archive.org/details/Ulead_Systes_Photo_Express_Special_Edition_Packard_Bell_1998) (1998), a CD on archive.org with `.upx` and `.tpx` files
+- [Photo Explosion Deluxe 2.0](https://archive.org/details/explosion_thumb), a CD on archive.org with `.upx` and `.tpx` files
 
 ## Original software
 
-- Ulead Photo Express 2.0 (1998); Windows 32-bit; full program
-- Where: Ulead Photo Express 2.0 on archive.org
+- [Ulead Photo Express 2.0](https://archive.org/details/ulead-photo-express-2.0), on archive.org: Windows. Whether this version writes the format was not checked.
 
 ## Related formats
 
-None recorded yet.
+- [Ulead pattern](../u/ulead-pattern.md): from the same company
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Disambiguation
-
-This UPX format is not related to the [UPX executable compression utility](https://fileformats.archiveteam.org/wiki/UPX).
+Not known.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #1080 (Ulead Photo Express UPX/TPX)
+- The format has nothing to do with UPX, a packer for programs.
 
 ## Sources
 

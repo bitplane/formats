@@ -1,12 +1,12 @@
 ---
 id: unisoku-stm
 name: "Unisoku STM"
-also_known_as: []
+also_known_as: ["Unisoku SPM"]
 kinds: ["scientific or geospatial"]
 extensions: ["dat", "hdr"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Unisoku"]
 first_released: "~1995"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "documentation", "samples"]
 ---
 
 # Unisoku STM
 
-No description yet.
+Measurements of very small surfaces from the microscopes of Unisoku, a Japanese company. They scan a surface with a fine tip.
 
 ## How to recognise it
 
-Not recorded yet.
+A measurement is two files with the same name: `.hdr` with text, and `.dat` with the values. The `.hdr` file begins with `:STM data`.
 
 ## Versions and variants
 
@@ -36,14 +36,14 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| Gwyddion | decodes the picture: listed as Unisoku, .hdr with .dat |
-| Bio-Formats | decodes the picture: its source reads the pixels |
+| Gwyddion | reads |
+| Bio-Formats (Java) | reads |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://bio-formats.readthedocs.io/en/stable/supported-formats.html>
+None found.
 
 ## Samples
 
@@ -55,11 +55,13 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [RHK Technology SPM](../r/rhk-technology-spm.md): files from another maker's microscopes
 
 ## Technical specification
 
-Not written yet.
+From Bio-Formats' source. The `.hdr` file is made of pairs: a line that begins with `:` names something, and the lines after it give the value. `:data volume(x*y)` gives the width and height, `:ascii flag; data type` the kind of value, and `:x_data ->` and `:y_data ->` the scale.
+
+The `.dat` file has only the values, little-endian. The number for the kind, halved, gives the bytes per value; an odd number means that values can be negative. Values of 4 bytes are floating point.
 
 ## Open questions and notes
 
@@ -68,5 +70,5 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- `sources/p3/gwy/formats.html` (survey file; public link needed)
-- `sources/p3/bf/UnisokuReader.java` (survey file; public link needed) (github.com/ome/bioformats)
+- [Gwyddion: file formats](http://gwyddion.net/documentation/user-guide-en/file-formats.html)
+- [Bio-Formats: `UnisokuReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/UnisokuReader.java)

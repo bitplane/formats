@@ -1,14 +1,14 @@
 ---
 id: uk2-engine-image
 name: "UK2 engine image"
-also_known_as: []
+also_known_as: ["PDT/5"]
 kinds: ["raster"]
 extensions: ["pdt", "anm"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "?1998"
-date_basis: "unsourced estimate"
+developers: ["AyPio"]
+first_released: "<=1996"
+date_basis: "sourced; GARbro names a game of July 1996"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,15 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["uk2EngineImage"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["versions", "documentation"]
 ---
 
 # UK2 engine image
 
-No description yet.
+Pictures with 16 colours from Japanese games by AyPio. GARbro names Chuushaki, from July 1996, as one of them.
 
 ## How to recognise it
+
+The first byte is `35`, the digit 5. The extensions are `.pdt` and `.anm`.
 
 Names other tools give it: `image:AyPio.Pdt5Format`.
 
@@ -36,13 +38,13 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| GARbro | decodes the picture: its source unpacks the pixels |
+| GARbro (C#) | decodes the picture |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found.
 
 ## Samples
 
@@ -54,11 +56,20 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [RealLive PDT](../r/reallive-pdt-g00.md): a different format with the same extension
 
 ## Technical specification
 
-Not written yet.
+From GARbro's source. Numbers are little-endian.
+
+| Byte | Size | Meaning |
+|---|---|---|
+| 0 | 1 | `35` |
+| 1 | 32 | 16 colours, with 4 bits each for green, red and blue |
+| 33 | 8 | left, top, right and bottom; left and right count in steps of 8 pixels |
+| 41 | | packed pixels |
+
+The pixels are read bit by bit. A pixel can be new, repeat the last one, or repeat a pair.
 
 ## Open questions and notes
 
@@ -66,5 +77,4 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
-- `sources/p3/garbro/repo/out/AyPio_ImagePDT5.cs` (survey file; public link needed) (github.com/morkt/GARbro)
+- Date: <https://github.com/morkt/GARbro/blob/master/Legacy/AyPio/ImagePDT5.cs>
