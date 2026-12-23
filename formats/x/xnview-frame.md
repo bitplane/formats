@@ -68,7 +68,7 @@ What the ArchiveTeam wiki says:
 ### Format details
 
 An XNF file is a standard [JFIF](../j/jfif.md)/[JPEG](../j/jpeg.md) file containing a still image of the relevant frame. It also has embedded [XMP](https://fileformats.archiveteam.org/wiki/XMP)+[RDF](https://fileformats.archiveteam.org/wiki/RDF) metadata containing the video file's name, and a frame number. The metadata includes an attribute similar to the following:
- xmlns:xnvmp="<http://ns.xnview.com/xnf/1.0/">
+ xmlns:xnvmp="<http://ns.xnview.com/xnf/1.0/"> (dead link, no archived copy found)
 
 There might be other XNF formats. The original proposal<https://newsgroup.xnview.com/viewtopic.php?t=29541> was different.
 

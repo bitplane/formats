@@ -6,9 +6,9 @@ kinds: ["scientific or geospatial"]
 extensions: ["fz"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "~2009"
-date_basis: "estimate, with a sourced limit of <=2010"
+developers: ["NASA HEASARC"]
+first_released: "~2001"
+date_basis: "sourced; about 2001, says the FITS registry"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,33 +16,41 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # Rice / fpack FITS tile compression
 
-No description yet.
+A way to pack pictures in [FITS](../f/fits.md), the format of astronomy. The picture is cut into tiles, and each is packed by itself, often with a method called Rice. The program fpack makes such files.
 
 ## How to recognise it
 
-Not recorded yet.
+It is a FITS file, so it begins with `SIMPLE  =`. fpack adds `.fz` to the name.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| CFITSIO | about 2001 | First use | [FITS registry](https://fits.gsfc.nasa.gov/registry/tilecompression.html) |
+| 2.0 | November 2006 | Sent in for registration, which followed in March 2007 | [FITS registry](https://fits.gsfc.nasa.gov/registry/tilecompression.html) |
+| 2.3 | July 2013 | A new kind of gzip | [FITS registry](https://fits.gsfc.nasa.gov/registry/tilecompression.html) |
+| FITS 4.0 | 22 July 2016 | Became part of the FITS standard | [FITS standard](https://fits.gsfc.nasa.gov/fits_standard.html) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Astropy CompImageHDU | decodes the picture |
+| CFITSIO, with [fpack and funpack](https://heasarc.gsfc.nasa.gov/fitsio/fpack/) (C) | the owner's own library and tools; read and write |
+| Astropy (Python) | reads |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://heasarc.gsfc.nasa.gov/fitsio/fpack/>
+- [Tiled image compression convention](https://fits.gsfc.nasa.gov/registry/tilecompression.html), FITS registry: with the full description, version 2.3
+- [FITS standard 4.0](https://fits.gsfc.nasa.gov/fits_standard.html)
+- [fpack](https://heasarc.gsfc.nasa.gov/fitsio/fpack/), HEASARC: papers and a guide
 
 ## Samples
 
@@ -54,11 +62,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [FITS](../f/fits.md): the format it belongs to
 
 ## Technical specification
 
-Not written yet.
+The packed tiles are kept in a table inside the FITS file, one row for each tile. The methods are gzip, Rice, H-Compress and the pixel lists of the program IRAF.
 
 ## Open questions and notes
 
@@ -66,5 +74,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: <https://heasarc.gsfc.nasa.gov/fitsio/fpack/>
 - <https://docs.astropy.org/en/stable/io/fits/usage/image.html>
+- Date: <https://fits.gsfc.nasa.gov/registry/tilecompression.html>
+- <https://heasarc.gsfc.nasa.gov/fitsio/fpack/>
+- <https://fits.gsfc.nasa.gov/fits_standard.html>

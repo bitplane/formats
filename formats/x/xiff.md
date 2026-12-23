@@ -22,17 +22,13 @@ needs: ["reverse engineering"]
 
 # XIFF
 
-XIFF (eXtended Image File Format, Xerox Image File Format (source: <https://archive.org/download/gov.uspto.patents.application.10767044/10767044-2004-01-29-00007-SPEC.pdf>, p.5)), also known as XIF (eXtended Image Format, Xerox Image Format (source: <https://web.archive.org/web/20070223154220/http://www.objectrescue.com/products/recover-file-types.html))> and also DigiPaper/XIF (source: <http://www.vincent-net.com/luc/papers/99isdm_document_talk.pdf>) (source: <http://www.dlib.org/dlib/january00/moll/01moll.html>), and apparently also Xerox DIFF, is a raster graphics format associated with ScanSoft and Xerox. It is a compound image format, similar in concept to [Mixed Raster Content](https://fileformats.archiveteam.org/wiki/Mixed_Raster_Content) or [JPM](../j/jpm.md).
+A format by Xerox for scanned pages, based on [TIFF](../t/tiff.md). A page is split into layers, so that text stays sharp while photos are packed more tightly. The Pagis programs by Xerox and ScanSoft used it, and so did the CallWave fax service.
 
-XIFF is probably considered to be proprietary, though the MIME type registration indicates that there was a specification at the (long dead) URL <http://www.xerox.com/xis/xiff/>. (source: <https://web.archive.org/web/19990224033629/http://www.xerox.com/scansoft/xiff/index.htm>)
-
-Also used as the file format for Fax software such as the FaxWave service. (source: <https://web.archive.org/web/20000512013555/http://www.callwave.com/faxviewers.html>)
-
-ScanSoft has a long and complicated history. It was a part of Xerox around the time XIFF was developed, and since 2005 is a part of Nuance Communications.
+The name stands for "eXtended Image File Format". The files are also called XIF.
 
 ## How to recognise it
 
-XIFF 3.0 Header begins with the standard [TIFF](../t/tiff.md) header, at offset 8 for 10 bytes contains either "`XEROX DIFF`", or "` eXtended `" for version 2 & 3 respectively. At offset 18 there is one byte to indicate version, followed by another byte at offset 19 to indicate a revision number. See page 25 of XIFF 3.0 spec  (source: <https://github.com/thorsted/pronom-research-week/blob/master/XIFF/Xiff3_0.doc>) and this forensic book  (source: <https://files.transtutors.com/cdn/uploadassignments/3103417_1_guide-to-computer-forensics-and-investigations-------pg-384--407---1-.pdf#page=11>). Also some source code. (source: <https://archive.org/download/2014.01.ftp.parc.xerox.com/2014.01.ftp.parc.xerox.com.zip/ftp.parc.xerox.com%2Fpub%2Fmkrocken%2Fsilx.tar.gz>)
+The file starts like a TIFF file. At 8 it has the text `XEROX DIFF` (version 2) or ` eXtended ` (version 3, with a space on each side). The byte at 18 is the version, and the byte at 19 the revision.
 
 ## Versions and variants
 
@@ -86,27 +82,14 @@ Not all of these have been checked against the table above.
 
 ## Technical specification
 
-The file starts as a normal TIFF file. From 8 on there is an extra header, which gives the version and a list of further data: tables of pages, a store of letter shapes, notes, small previews and author data. Layers with an even number are black and white and work as stencils for the colour layer above them. Black and white layers are packed with CCITT Group 4 or with Xerox's own ways. Two of those store each repeated letter only once (TIFF numbers 34667 and 34673), and one is for dotted pictures (34672). Colour layers are packed with JPEG or with a wavelet method (34668).
+The file starts as a normal TIFF file. From 8 on there is an extra header, which gives the version and a list of further data: tables of pages, a store of letter shapes, notes, small previews and author data. TIFF readers skip this list, so they miss that data, and may show the layers as separate pages.
 
-What the ArchiveTeam wiki says:
-
-### Format details
-
-XIFF is an extension of [TIFF](../t/tiff.md). There is extension data starting at offset 8, which is not referenced by any TIFF tag. Also related to the TIFF-F (source: <https://tools.ietf.org/html/rfc2306#:~:text=TIFF-F>) specification. (source: <https://archive.org/details/MacAddict-073-200209/page/n23/mode/2up?q=xif>)
-
-XIFF is possibly related to [TIFF-FX](../t/tiff-fx.md) mixed raster content subtype (See RFC 2301 & RFC 2531).
-
-A TIFF viewer that does not support XIFF will likely either not display certain elements at all, or display them as separate pages.
-
-### Disambiguation
-
-- Not related to the [XIFF instant messaging library](https://www.igniterealtime.org/projects/xiff/).
-- Not related to [XLIFF](https://fileformats.archiveteam.org/wiki/XLIFF) (XML Localisation Interchange File Format). (It's apparently a common typo to write "XIFF" instead of "XLIFF".)
-See also the [XIF](https://fileformats.archiveteam.org/wiki/XIF) disambiguation page.
+Layers with an even number are black and white and work as stencils for the colour layer above them. Black and white layers are packed with CCITT Group 4 or with Xerox's own ways. Two of those store each repeated letter only once (TIFF numbers 34667 and 34673), and one is for dotted pictures (34672). Colour layers are packed with JPEG or with a wavelet method (34668).
 
 ## Open questions and notes
 
 - The wiki lists two source code archives from Xerox PARC, `silx.tar.gz` and `digipaper.tar.gz`, that may deal with XIFF. They were not opened for this page.
+- XIFF has nothing to do with the XIFF instant messaging library, or with XLIFF, a format for translations.
 
 ## Sources
 
@@ -117,3 +100,4 @@ See also the [XIF](https://fileformats.archiveteam.org/wiki/XIF) disambiguation 
 - <https://web.archive.org/web/19970513184002/http://www.xerox.com/xis/pagis/pagisviewer.htm>
 - <https://archive.org/details/xerox-pagis-pro-97-1997>
 - [XIFF 3.0 specification](https://github.com/thorsted/pronom-research-week/blob/master/XIFF/Xiff3_0.doc)
+- <https://web.archive.org/web/20000512013555/http://www.callwave.com/faxviewers.html>

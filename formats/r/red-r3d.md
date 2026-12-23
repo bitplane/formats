@@ -1,14 +1,14 @@
 ---
 id: red-r3d
 name: "RED R3D"
-also_known_as: []
+also_known_as: ["REDCODE RAW"]
 kinds: ["camera raw"]
 extensions: ["r3d"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "~2007"
-date_basis: "estimate, with a sourced limit of >=2005"
+developers: ["RED Digital Cinema"]
+first_released: "2007"
+date_basis: "sourced; the year of the first camera, the Red One"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["versions", "specification", "reverse engineering"]
 ---
 
 # RED R3D
 
-No description yet.
+Raw video from RED's film cameras. It is a film format and not one for single pictures, but each frame is a raw photo.
 
 ## How to recognise it
 
-Not recorded yet.
+The extension is `.r3d`.
 
 ## Versions and variants
 
@@ -34,45 +34,46 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
-
 | Program | What it does |
 |---|---|
-| libredcode in old Blender releases (2.50 to 2.69) | partial: open decoder through OpenJPEG, written in 2008 from early files; its author gives no guarantee for later ones |
-| OIIO | needs a closed SDK: the plug-in is only built when RED's R3D SDK is present |
-| FFmpeg r3d demuxer | identifies only: splits the container and labels the stream JPEG 2000; the decoding request is still open as ticket 2690 |
+| [REDCINE-X PRO](https://www.red.com/downloads) (Windows, Mac) | the owner's own program; reads. Not open source |
+| libredcode in Blender 2.50 to 2.69 | decodes early files. It was written in 2008 by looking at files, and its author gives no guarantee for later ones |
+| OpenImageIO | reads, only if built with RED's own kit (SDK), which is not open |
+| FFmpeg | takes the file apart, but does not decode the pictures |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/Red_Digital_Cinema>
-- Notes: none published; layout notes only in the libredcode and FFmpeg sources
+None found from RED.
+
+- [libredcode: NOTES](https://raw.githubusercontent.com/blender/blender/v2.69/extern/libredcode/NOTES), Peter Schlaile, 2008
+- [REDCode](https://wiki.multimedia.cx/index.php?title=REDCode), MultimediaWiki
 
 ## Samples
 
-- an r3d folder exists on FFmpeg's sample server
+- [Sample R3D files](https://www.red.com/download/r3d-sdk), on RED's page for the kit
+- [r3d folder](https://samples.ffmpeg.org/r3d/), on FFmpeg's sample server
 
 ## Original software
 
-- R3D SDK 9.2.1, REDCINE-X PRO; Windows, macOS, Linux; viewer, free; the format owner's own
-- Where: R3D SDK 9.2.1 (June 2026) is on RED's site, closed
-- Exports: REDCINE-X PRO, RED's own closed program, is on its download page for Windows and Mac
-- Remark: only the cameras write it
+- [REDCINE-X PRO](https://www.red.com/downloads): Windows and Mac, free
+- [R3D SDK](https://www.red.com/download/r3d-sdk): Windows, macOS and Linux, free, not open source
+
+Only the cameras write the format.
 
 ## Related formats
 
-- Compression: JPEG 2000 wavelet frames of raw sensor data (early files); later variants not established
+- [JPEG 2000](../j/jpeg-2000-codestream.md): how the pictures in early files are packed
+- [DNG](../d/dng.md): an open format for raw photos
 
 ## Technical specification
 
-Not written yet.
+From MultimediaWiki. The pictures are packed with a special kind of JPEG 2000. It has four parts for the pattern of the sensor: two green, one red and one blue. The sound is not packed. The same video can also be in a QuickTime file (`REDC`). How later cameras pack the pictures is not known.
 
 ## Open questions and notes
 
-- video raw format from cinema cameras rather than a still-image format
-- RED holds a compressed-raw video patent, US 8872933
-- Other work: PNGCrushCS open issue #1553 (RED R3D (REDCODE RAW container)); PNGCrushCS open issue #1554 (REDCODE RAW)
+- RED holds a patent on packed raw video, US 8872933.
 
 ## Sources
 
@@ -84,3 +85,4 @@ Not written yet.
 - <https://www.red.com/download/r3d-sdk>
 - <https://www.red.com/downloads>
 - <https://en.wikipedia.org/wiki/Red_Digital_Cinema>
+- <https://wiki.multimedia.cx/index.php?title=REDCode>

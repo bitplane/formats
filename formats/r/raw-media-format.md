@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "documentation", "specification", "samples"]
 ---
 
 # Raw Media Format (RMF, Canon C300)
 
-No description yet.
+Raw video pictures that ImageMagick calls "Raw Media Format", with the extension `.rmf`. They may come from Canon's film camera EOS C300, but no source was found for that.
 
 ## How to recognise it
 
@@ -36,13 +36,13 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| ImageMagick | reads, with conditions |
+| ImageMagick | reads, by handing the file to its reader for camera raw files (LibRaw) |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://imagemagick.org/script/formats.php>
+None found.
 
 ## Samples
 
@@ -58,12 +58,15 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Not known.
 
 ## Open questions and notes
 
-None recorded yet.
+- [Wikipedia's page on the EOS C300](https://en.wikipedia.org/wiki/Canon_EOS_C300) does not mention `.rmf` or a raw format. The camera was announced on 3 November 2011.
+- LibRaw's lists of file types and cameras do not mention `.rmf`.
 
 ## Sources
 
 - Date: no source
+- [ImageMagick: `coders/dng.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/dng.c)
+- <https://en.wikipedia.org/wiki/Canon_EOS_C300>

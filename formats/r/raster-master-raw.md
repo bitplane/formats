@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["raw"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS", "Windows"]
+developers: ["Nick Onoufriou", "Blueview Software"]
 first_released: "<=1993"
 date_basis: "sourced"
 registry_ids:
@@ -16,45 +16,29 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "samples", "reverse engineering"]
+status: researched
+needs: ["samples", "specification", "reverse engineering"]
 ---
 
 # Raster Master RAW
 
-Raster Master RAW, or RM RAW, is a simple raster graphics format associated with Raster Master v3.0+.
-
-Raster Master is a sprite/icon editor for DOS (later Windows), designed for use in software development. It was developed by Nick Onoufriou and Blueview Software.
-
-The format is minimalistic. There's no simple way to identify a RAW file as such, just from its contents. However, it is not a [raw bitmap](../r/raw-bitmap.md) format.
+Small pictures from Raster Master, a program for DOS and later Windows to draw icons and sprites for games. The format came with version 3.0.
 
 ## How to recognise it
 
-Not recorded yet.
+It cannot be recognised by its contents. The extension is `.raw`.
 
 ## Versions and variants
 
-None recorded yet.
+Only one is known.
 
 ## What opens it
 
-No open reader for the full picture was found.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- Raster Master for DOS (See the RM.DOC file to learn about changing the format.)
-  - [v3.6](http://cd.textfiles.com/svgold/CDR15/RMASTR36.ZIP)
-  - [v3.7A](http://cd.textfiles.com/ems/emspro1/PASUTIL/RMAST37A.ZIP)
-  - [v4.0](http://cd.textfiles.com/ems/emspro20/disk1/PASUTIL/RMAST40.ZIP)
-  - [v5.0](https://www.sac.sk/download/graph/rmast50.zip)
-  - [Source code at GitHub](https://github.com/RetroNick2020/raster-master-dos)
-- [Raster Master for Windows - GitHub project](https://github.com/RetroNick2020/raster-master)
+No open program that reads it was found, besides Raster Master itself, whose [source is public](https://github.com/RetroNick2020/raster-master-dos).
 
 ## Documentation
 
-- [rmast50.zip](https://www.sac.sk/download/graph/rmast50.zip) → rm.doc, section named "THE 'RAW' FORMAT"
+- [rmast50.zip](https://www.sac.sk/download/graph/rmast50.zip): the file `rm.doc` inside has a section "THE 'RAW' FORMAT", according to the ArchiveTeam wiki
 
 ## Samples
 
@@ -62,20 +46,24 @@ None recorded yet.
 
 ## Original software
 
-- Raster Master 3.5 (1993); DOS; shareware
-- Where: Raster Master 3.5 (1993) on archive.org
+- [Raster Master 3.5](https://archive.org/details/RM09_ZIP), DOS, 1993, on archive.org
+- [3.6](http://cd.textfiles.com/svgold/CDR15/RMASTR36.ZIP), [3.7A](http://cd.textfiles.com/ems/emspro1/PASUTIL/RMAST37A.ZIP), [4.0](http://cd.textfiles.com/ems/emspro20/disk1/PASUTIL/RMAST40.ZIP) and [5.0](https://www.sac.sk/download/graph/rmast50.zip) for DOS
+- [Raster Master for Windows](https://github.com/RetroNick2020/raster-master), with source
+
+The wiki says that `RM.DOC` tells how to change to this format.
 
 ## Related formats
 
-- [Young Picasso](../y/young-picasso.md) - Same developer
+- [Young Picasso](../y/young-picasso.md): from the same author
+- [Raw bitmap](../r/raw-bitmap.md): a different thing in spite of the extension
 
 ## Technical specification
 
-Not written yet.
+Not written. The description is inside a package that was not opened.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #861 (Raster Master RAW)
+None recorded yet.
 
 ## Sources
 

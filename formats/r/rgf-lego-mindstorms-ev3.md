@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["rgf"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["LEGO"]
 first_released: "2013"
 date_basis: "sourced"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["versions", "documentation", "samples"]
 ---
 
 # RGF (LEGO Mindstorms EV3)
 
-No description yet.
+Black and white pictures for the small screen of the LEGO Mindstorms EV3, a computer for building robots from 2013.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The extension is `.rgf`.
 
 ## Versions and variants
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/Lego_Mindstorms_EV3>
+None found from LEGO.
 
 ## Samples
 
@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From ImageMagick's source. The first byte is the width and the second the height. The pixels follow, one bit each, with the leftmost in the lowest bit. Every row begins on a new byte, and a 1 is black.
 
 ## Open questions and notes
 
@@ -67,3 +67,4 @@ None recorded yet.
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Lego_Mindstorms_EV3>
+- [ImageMagick: `coders/rgf.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/rgf.c)

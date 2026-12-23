@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "documentation", "specification", "samples", "reverse engineering"]
 ---
 
 # Rayshade image (pic)
 
-No description yet.
+XnView's format list has an entry "Rayshade" with the extension `.pic`. Rayshade is a free ray tracer, a program that computes pictures of three-dimensional scenes. Its first version was written in 1987 and 1988 by Craig Kolb.
 
 ## How to recognise it
 
@@ -36,13 +36,15 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| XnView | named in its format list, depth unknown |
+| XnView | in its format list |
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+Rayshade itself writes other formats, see below.
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found.
+
+- [Wikipedia: Rayshade](https://en.wikipedia.org/wiki/Rayshade)
 
 ## Samples
 
@@ -54,16 +56,15 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Utah RLE](../u/utah-rle.md), [MTV ray tracer bitmap](../m/mtv-ray-tracer-bitmap.md): the two formats that Rayshade can write
 
 ## Technical specification
 
-Not written yet.
+Not known. It is not clear if this is a format of its own.
 
 ## Open questions and notes
 
-- Rayshade writes Utah RLE or the MTV format depending on how it was built, and both have open readers
-- XnView's "ray" entry was not tied to either
+- According to the guide of Rayshade 4.0.2, the program writes Utah RLE or the MTV format, depending on how it was built.
 
 ## Sources
 

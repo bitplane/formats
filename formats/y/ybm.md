@@ -78,7 +78,7 @@ What the ArchiveTeam wiki says:
 
 ### Disambiguation
 
-The name "Bennet Yee's face format" has also been used (source: [faces.c](http://ftp.andrew.cmu.edu/pub/AUIS/src/atk/image/faces.c): Example of FaceSaver being called "Bennet Yee's face format") when referring to [FaceSaver](../f/facesaver.md), a completely different format. This may or may not be an error.
+The name "Bennet Yee's face format" has also been used (source: [faces.c](https://web.archive.org/web/20151028195012/http://ftp.andrew.cmu.edu/pub/AUIS/src/atk/image/faces.c) (archived copy): Example of FaceSaver being called "Bennet Yee's face format") when referring to [FaceSaver](../f/facesaver.md), a completely different format. This may or may not be an error.
 
 ### Format
 
@@ -86,7 +86,7 @@ Files have a 6-byte header, followed by the image data.
 
 ### Editors' notes
 
-It would be nice to find copies of the "face" and "xbm" utilities. They are referenced in the man pages of old versions of Netpbm (source: [Old pbmtoybm man page](http://www.manpager.com/linux/man1/pbmtoybm.1.html)), which suggests that they were publicly available.
+It would be nice to find copies of the "face" and "xbm" utilities. They are referenced in the man pages of old versions of Netpbm (source: [Old pbmtoybm man page](http://www.manpager.com/linux/man1/pbmtoybm.1.html) (dead link, no archived copy found)), which suggests that they were publicly available.
 
 ## Open questions and notes
 

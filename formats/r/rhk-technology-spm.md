@@ -3,10 +3,10 @@ id: rhk-technology-spm
 name: "RHK Technology SPM"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: ["sm2", "sm3"]
+extensions: ["sm2", "sm3", "sm4"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["RHK Technology"]
 first_released: "~1992"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,34 +16,39 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "documentation", "samples"]
 ---
 
 # RHK Technology SPM
 
-No description yet.
+Measurements of very small surfaces from RHK Technology's microscopes, which feel or scan a surface with a fine tip.
 
 ## How to recognise it
 
-Not recorded yet.
+| Extension | Begins with |
+|---|---|
+| `.sm3` | `AA 00`, according to Bio-Formats, which calls it XPM |
+| `.sm2` | text |
+
+No signature for `.sm4` was found.
 
 ## Versions and variants
 
-None recorded yet.
+There are three: SM2, SM3 and SM4. Gwyddion has a separate reader for each.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Gwyddion | decodes the picture: lists SM2, SM3 and SM4 as separate importers |
-| Bio-Formats | decodes the picture: its source reads the pixels |
+| Gwyddion | reads SM2, SM3 and SM4 |
+| Bio-Formats (Java) | reads SM2 and SM3 |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://bio-formats.readthedocs.io/en/stable/supported-formats.html>
+None found.
 
 ## Samples
 
@@ -55,11 +60,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Quesant AFM](../q/quesant-afm.md): files from another maker's microscopes
 
 ## Technical specification
 
-Not written yet.
+From Bio-Formats' source. Numbers are little-endian. The older kind has a header of text with fixed places: at byte 32 the kind of value, the width and the height, and then the scale. The pixels come after it. In the newer kind the width is at byte 64, the height at byte 68, and the place of the pixels at byte 88. A pixel is a floating point number or a whole number of 1, 2 or 4 bytes.
 
 ## Open questions and notes
 
@@ -68,5 +73,5 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- `sources/p3/gwy/formats.html` (survey file; public link needed) (gwyddion.net/documentation/user-guide-en/file-formats.html)
-- `sources/p3/bf/RHKReader.java` (survey file; public link needed) (github.com/ome/bioformats)
+- [Gwyddion: file formats](http://gwyddion.net/documentation/user-guide-en/file-formats.html)
+- [Bio-Formats: `RHKReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/RHKReader.java)

@@ -32,7 +32,7 @@
 | ~1980 | [USGS ASCII DEM](formats/u/usgs-ascii-dem.md) | dem | scientific or geospatial | open tool |
 | ~1980 | [VersaCAD 2D](formats/v/versacad-2d.md) | 2d | vector | open tool |
 | 1980 | [Xerox Doodle brush](formats/x/xerox-doodle-brush.md) | brush | raster | library |
-| ~1980 | [YUV](formats/y/yuv.md) |  | raster | library |
+| ~1980 | [YUV](formats/y/yuv.md) | yuv qtl uyvy | raster | library |
 | ~1980 | [ZMap Plus grid](formats/z/zmap-plus-grid.md) | dat | scientific or geospatial | open tool |
 | ~1981 | [AVHRR SST image](formats/a/avhrr-sst-image.md) | sst | scientific or geospatial | closed program only |
 | 1981 | [BBC Micro mode image](formats/b/bbc-micro-mode-image.md) | bb0 bb1 bb2 bb4 bb5 | raster | open tool |
@@ -164,7 +164,7 @@
 | 1985 | [Windows 1.0 Cursor](formats/w/windows-1-0-cursor.md) | cur | icon or cursor | open tool |
 | 1985 | [Windows 1.0 Icon](formats/w/windows-1-0-icon.md) | ico | icon or cursor | open tool |
 | 1985 | [Windows DDB](formats/w/windows-ddb.md) | ddb bmp | raster | open tool |
-| ~1985 | [XWD](formats/x/xwd.md) | xwd | raster | library |
+| 1985 | [XWD](formats/x/xwd.md) | xwd | raster | library |
 | ~1986 | [Amstrad CPC Advanced OCP Art Studio window](formats/a/amstrad-cpc-advanced-ocp-art-studio-window.md) | win | raster | open tool |
 | ~1986 | [Apple IIGS icon archive](formats/a/apple-iigs-icon-archive.md) |  | icon or cursor | open tool |
 | 1986 | [Apple IIGS super hi-res screen dump](formats/a/apple-iigs-super-hi-res-screen-dump.md) | shr pic pnt | raster | open tool |
@@ -767,6 +767,7 @@
 | 1992 | [Westwood SHP / CPS / WSA](formats/w/westwood-shp-cps-wsa.md) | shp cps wsa | game graphics, sprite or bitmap font | open tool |
 | 1992 | [WGT Block](formats/w/wgt-block.md) | blk | game graphics, sprite or bitmap font | nothing found |
 | 1992 | [WGT Sprite](formats/w/wgt-sprite.md) | spr | game graphics, sprite or bitmap font | open tool |
+| 1992 | [XV thumbnail](formats/x/xv-thumbnail.md) | p7 | raster | library |
 | ~1992 | [ZX Spectrum Profi](formats/z/zx-spectrum-profi.md) | grf | raster | open tool |
 | 1993 | [ABBYY Finereader](formats/a/abbyy-finereader.md) | pac frdat | document, catalogue or container | nothing found |
 | ~1993 | [Amersham Biosciences Gel](formats/a/amersham-biosciences-gel.md) | gel | scientific or geospatial | open tool |
@@ -859,7 +860,6 @@
 | ?1993 | [WinMiPS](formats/w/winmips.md) | pic | scientific or geospatial | open tool |
 | ~1993 | [WSQ](formats/w/wsq.md) | wsq | raster | library |
 | <=1993 | [XGA (Falcon)](formats/x/xga-falcon.md) | xga | raster | open tool |
-| ~1993 | [XV thumbnail](formats/x/xv-thumbnail.md) | p7 | raster | library |
 | <=1993 | [Young Picasso](formats/y/young-picasso.md) | yp | raster | open tool |
 | ~1994 | [ABC FlowCharter chart](formats/a/abc-flowcharter-chart.md) | af3 abc af2 aft afp afw | vector | nothing found |
 | ~1994 | [ABC SnapGraphics graph](formats/a/abc-snapgraphics-graph.md) | sg sgp sgw | vector | nothing found |
@@ -1038,7 +1038,7 @@
 | ~1995 | [Vertical Mapper NWT grid](formats/v/vertical-mapper-nwt-grid.md) | grd grc | scientific or geospatial | open tool |
 | ~1995 | [Vexcel MFF / MFF2](formats/v/vexcel-mff-mff2.md) | hdr hkv | scientific or geospatial | library |
 | 1995 | [Windows Fax cover page (CPE)](formats/w/windows-fax-cover-page.md) | cpe | fax or scanned page | AI-written decoder only |
-| ~1995 | [XRes](formats/x/xres.md) | lrg | raster | nothing found |
+| ~1995 | [XRes](formats/x/xres.md) | lrg mmi | raster | nothing found |
 | 1995 | [Zoop IMX](formats/z/zoop-imx.md) | imx | game graphics, sprite or bitmap font | closed program only |
 | 1996 | [3DS Max thumbnail](formats/0-9/3ds-max-thumbnail.md) | max | raster | nothing found |
 | ~1996 | [AN2](formats/a/an2.md) | an2 | raster | nothing found |
@@ -1350,7 +1350,6 @@
 | ~2000 | [VertiZontal Interlacing](formats/v/vertizontal-interlacing.md) | vzi | raster | open tool |
 | ~2000 | [Windows thumbnail cache](formats/w/windows-thumbnail-cache.md) | db | raster | open tool |
 | >=2000 | [WPB (openCanvas)](formats/w/wpb-opencanvas.md) | wpb | raster | nothing found |
-| ?2000 | [XnView Frame](formats/x/xnview-frame.md) | xnf | animation | open tool |
 | 2000 | [XYZ (RPG Maker)](formats/x/xyz-rpg-maker.md) | xyz | game graphics, sprite or bitmap font | open tool |
 | ~2000 | [ZoomBrowser Ex thumbnail cache](formats/z/zoombrowser-ex-thumbnail-cache.md) | info | raster | open tool |
 | 2001 | [ACE texture (Microsoft Train Simulator)](formats/a/ace-texture.md) | ace | texture | open tool |
@@ -1398,7 +1397,7 @@
 | ~2001 | [VTP Binary Terrain](formats/v/vtp-binary-terrain.md) | bt | scientific or geospatial | open tool |
 | ~2001 | [Windows IconCache DB](formats/w/windows-iconcache-db.md) | db | document, catalogue or container | nothing found |
 | 2001 | [Xbox XPR0 (XBX)](formats/x/xbox-xpr0.md) | xbx xpr | texture | open tool |
-| ~2001 | [Yaneurao YGA](formats/y/yaneurao-yga.md) | yga | raster | open tool |
+| ~2001 | [Yaneurao YGA](formats/y/yaneurao-yga.md) | yga epf | raster | open tool |
 | ~2001 | [Zeiss ZVI](formats/z/zeiss-zvi.md) | zvi | scientific or geospatial | open tool |
 | 2002 | [ArtIcons icon collection](formats/a/articons-icon-collection.md) | icc | icon or cursor | nothing found |
 | 2002 | [BLP](formats/b/blp.md) | blp | texture | library |
@@ -1549,7 +1548,7 @@
 | 2007 | [PXM (Pixelmator)](formats/p/pxm-pixelmator.md) | pxm | raster | nothing found |
 | ~2007 | [PyTorch / NumPy NPY image array](formats/p/pytorch-numpy-npy-image-array.md) | npy | scientific or geospatial | open tool |
 | 2007 | [RADARSAT-2 product](formats/r/radarsat-2-product.md) | xml tif | scientific or geospatial | open tool |
-| ~2007 | [RED R3D](formats/r/red-r3d.md) | r3d | camera raw | nothing found |
+| 2007 | [RED R3D](formats/r/red-r3d.md) | r3d | camera raw | nothing found |
 | ~2007 | [SK1](formats/s/sk1.md) | sk1 | vector | open tool |
 | 2007 | [TerraSAR-X / COSAR](formats/t/terrasar-x-cosar.md) | cos | scientific or geospatial | open tool |
 | ~2008 | [AAI](formats/a/aai.md) | aai | raster | library |
@@ -1569,7 +1568,6 @@
 | ~2008 | [PCORAW (PCO recorder)](formats/p/pcoraw.md) | pcoraw rec | scientific or geospatial | library |
 | ~2008 | [PHOTOMOD Raster File](formats/p/photomod-raster-file.md) | prf x-dem | scientific or geospatial | open tool |
 | 2008 | [Pixlr document](formats/p/pixlr-document.md) | pxd | raster | nothing found |
-| ~2008 | [R "raster" package grid](formats/r/r-raster-package-grid.md) | grd gri | scientific or geospatial | open tool |
 | ?2008 | [SAMAR Hires Interlace](formats/s/samar-hires-interlace.md) | shc | raster | open tool |
 | ?2008 | [STL (ZX Spectrum)](formats/s/stl-zx-spectrum.md) | stl | raster | open tool |
 | 2008 | [TkImg RAW](formats/t/tkimg-raw.md) | raw | raster | open tool |
@@ -1597,6 +1595,7 @@
 | 2010 | [Leica SCN](formats/l/leica-scn.md) | scn | scientific or geospatial | library |
 | 2010 | [LERC](formats/l/lerc.md) | lrc | scientific or geospatial | open tool |
 | ~2010 | [Olympus cellSens VSI](formats/o/olympus-cellsens-vsi.md) | vsi ets | scientific or geospatial | open tool |
+| <=2010 | [R "raster" package grid](formats/r/r-raster-package-grid.md) | grd gri | scientific or geospatial | open tool |
 | ~2010 | [RMC](formats/r/rmc.md) | rmc | game graphics, sprite or bitmap font | nothing found |
 | 2010 | [Samsung SRW](formats/s/samsung-srw.md) | srw | camera raw | library |
 | 2010 | [Sketch](formats/s/sketch.md) | sketch | vector | open tool |
@@ -1656,6 +1655,7 @@
 | ~2014 | [Sentinel-1 SAFE](formats/s/sentinel-1-safe.md) | safe | scientific or geospatial | open tool |
 | 2014 | [Sxz](formats/s/sxz.md) |  | raster | open tool |
 | 2014 | [XNG](formats/x/xng.md) | xng | raster | open tool |
+| >=2014 | [XnView Frame](formats/x/xnview-frame.md) | xnf | animation | open tool |
 | ~2014 | [Zoomify ZIF](formats/z/zoomify-zif.md) | zif | scientific or geospatial | library |
 | 2015 | [Affinity Photo](formats/a/affinity-photo.md) | afphoto aftemplate af | raster | open tool |
 | ~2015 | [Atari ST UIMG](formats/a/atari-st-uimg.md) | bp1 bp2 bp4 bp6 bp8 c01 c16 c24 c02 c04 c06 c08 c32 | raster | open tool |
@@ -1795,6 +1795,7 @@
 - ATK raster: see [CMU Andrew Toolkit image](formats/c/cmu-andrew-toolkit-image.md)
 - AVCI: see [AVCI (AVC still in HEIF)](formats/a/avci-avc-still-in-heif.md)
 - AVCS: see [AVCI (AVC still in HEIF)](formats/a/avci-avc-still-in-heif.md)
+- AVG32 PDT: see [RealLive PDT / G00](formats/r/reallive-pdt-g00.md)
 - AVIFS: see [AVIF image sequence](formats/a/avif-image-sequence.md)
 - AVS: see [AVS X image](formats/a/avs-x-image.md)
 - AVT: see [AVATAR](formats/a/avatar.md)
@@ -2220,12 +2221,19 @@
 - Pro Evolution Soccer textures: see [AFS WE00](formats/a/afs-we00.md)
 - Program Embroidery Stitch: see [Brother / Embrid PES](formats/b/brother-embrid-pes.md)
 - QCAD thumbnail: see [Autodesk QuickCAD / SKETCH thumbnail](formats/a/autodesk-quickcad-sketch-thumbnail.md)
+- QOI: see [Quite OK Image Format](formats/q/quite-ok-image-format.md)
+- QTVR: see [QuickTime VR panorama](formats/q/quicktime-vr-panorama.md)
 - QuickTime Image: see [QTIF](formats/q/qtif.md)
 - RAGC: see [Atari Falcon Music Compile 2 (RAGC)](formats/a/atari-falcon-music-compile-2.md)
+- REDCODE RAW: see [RED R3D](formats/r/red-r3d.md)
+- RGBE: see [Radiance HDR](formats/r/radiance-hdr.md)
+- RIFF DIB: see [RDIB](formats/r/rdib.md)
 - RISC OS Sprite: see [Acorn Sprite](formats/a/acorn-sprite.md)
 - RIX: see [ColoRIX](formats/c/colorix.md)
 - RP: see [Atari 8-bit RastaConverter](formats/a/atari-8-bit-rastaconverter.md)
 - RTS3: see [Age of Empires III DDT](formats/a/age-of-empires-iii-ddt.md)
+- Radiance Picture: see [Radiance HDR](formats/r/radiance-hdr.md)
+- Remote Graphic Instruction Set: see [ReGIS](formats/r/regis.md)
 - Ricoh J6I: see [J6I](formats/j/j6i.md)
 - SCR: see [Amstrad CPC screen dump](formats/a/amstrad-cpc-screen-dump.md)
 - SDT: see [Becker & Hickl SDT FLIM](formats/b/becker-hickl-sdt-flim.md)
@@ -2315,5 +2323,6 @@
 - mpjpeg: see [Multipart JPEG](formats/m/multipart-jpeg.md)
 - oANSI: see [AVATAR](formats/a/avatar.md)
 - packed font: see [PK bitmap font (TeX)](formats/p/pk-bitmap-font.md)
+- rasterfile: see [R "raster" package grid](formats/r/r-raster-package-grid.md)
 - vollabel: see [Apple volume label image](formats/a/apple-volume-label-image.md)
 - wwww block: see [Need for Speed FAM / QFS](formats/n/need-for-speed-fam-qfs.md)

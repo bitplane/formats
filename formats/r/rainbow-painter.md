@@ -16,47 +16,38 @@ registry_ids:
   loc: []
   dexvert: ["rainbowPainter"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["documentation"]
 ---
 
 # Rainbow Painter
 
-Rainbow Painter is a raster graphics program for the Commodore 64.
+Pictures from Rainbow Painter, a painting program for the Commodore 64 from 1984. They have 160×200 wide pixels and 16 colours.
 
 ## How to recognise it
 
-Files are exactly 10242 bytes long.
+There is no signature. The file is exactly 10,242 bytes long. The extension is `.rp`.
 
 Names other tools give it: `Rainbow Painter :rp:`.
 
 ## Versions and variants
 
-None recorded yet.
+Only one is known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| abydosconvert | decodes the picture |
+| RECOIL | decodes the picture |
+| [abydos](http://snisurset.net/code/abydos/) | decodes the picture |
 | view64 | decodes the picture |
-| RECOIL | decodes the picture: plain C64 multicolour data at fixed places |
-| XnView | named in its format list, depth unknown |
+| XnView | in its format list |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- <https://csdb.dk/release/?id=100759>
+None found on the file.
 
 ## Samples
 
@@ -64,15 +55,21 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Rainbow Painter](https://csdb.dk/release/?id=100759), at CSDb. The site does not allow automatic visits, so the link was not checked.
 
 ## Related formats
 
-None recorded yet.
+- [KoalaPainter](../k/koalapainter.md): the same kind of picture in another order
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The first two bytes are the address in memory. Three areas follow:
+
+| Byte | What it is |
+|---|---|
+| 2 | two colours for each square |
+| 1026 | the pixels, 2 bits each |
+| 9218 | the third colour for each square |
 
 ## Open questions and notes
 

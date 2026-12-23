@@ -1,12 +1,12 @@
 ---
 id: radiance-hdr
 name: "Radiance HDR"
-also_known_as: []
+also_known_as: ["RGBE", "Radiance Picture"]
 kinds: ["raster"]
 extensions: ["hdr", "rgbe", "xyze", "pic", "rad"]
 mime_types: ["image/vnd.radiance"]
 platforms: []
-developers: []
+developers: ["Greg Ward", "Lawrence Berkeley National Laboratory"]
 first_released: "~1989"
 date_basis: "estimate, with a sourced limit of >=1985"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["radiance"]
 opened_by: "library"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: ["date"]
 ---
 
 # Radiance HDR
 
-Radiance HDR, also known as RGBE or Radiance Picture, is raster image file format associated with the Radiance (or RADIANCE) lighting simulation software by Greg Ward. It supports high dynamic range imaging, and may have been one of the first formats to do so.
+Pictures with a very large range of brightness, from Radiance, a program by Greg Ward that computes how light falls in a room. The values are real amounts of light, and not only colours for a screen.
 
 ## How to recognise it
 
@@ -34,52 +34,35 @@ Names other tools give it: `Radiance RGBE Image Format`, `Radiance HDR image dat
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
+| Version | What changed | Source |
 |---|---|---|
-| Radiance RGBE Image Format | not given | [fmt/591](https://pronom.nationalarchives.gov.uk/fmt/591) |
+| before Radiance 2.0 | the older way of packing | [ra_rgbe](https://radsite.lbl.gov/radiance/man_html/ra_rgbe.1.html) |
+| from Radiance 2.0 | the newer one; older programs cannot read it | [ra_rgbe](https://radsite.lbl.gov/radiance/man_html/ra_rgbe.1.html) |
+
+PRONOM has one entry, [fmt/591](https://pronom.nationalarchives.gov.uk/fmt/591).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ImageMagick | reads and writes |
+| [Radiance](https://www.radiance-online.org/) (C) | the owner's own; reads and writes |
+| ImageMagick | reads and writes (HDR) |
 | image-rs | reads and writes |
-| ffmpeg | decodes the picture |
-| OIIO | decodes the picture |
-| abydosconvert | decodes the picture |
-| pfsconvert | separate converter |
-| ImageMagick (via dexvert) | separate converter |
-| iconvert | separate converter |
-| GIMP | separate converter |
-| XnView | named in its format list, depth unknown |
-| noesis (run by dexvert, win7) | another old program |
+| FFmpeg | decodes the picture |
+| OpenImageIO | decodes the picture |
+| [abydos](http://snisurset.net/code/abydos/) | decodes the picture |
+| [pfstools](http://pfstools.sourceforge.net/index.html) | used by dexvert to convert |
+| GIMP | used by dexvert to convert |
+| XnView | in its format list |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Radiance source code](http://radsite.lbl.gov/radiance/dist/)
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick) (format named "HDR")
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [pfstools](http://pfstools.sourceforge.net/index.html)
-- [abydos](http://snisurset.net/code/abydos/)
-- [HDR Software](http://www.hdrlabs.com/tools/links.html)
-
 ## Documentation
 
-- <http://radsite.lbl.gov/radiance/refer/filefmts.pdf> ("Picture" file format)
-
-### More links
-
-- [Radiance web site](http://radsite.lbl.gov/radiance/)
-- [RGBE image format](https://en.wikipedia.org/wiki/RGBE_image_format)
-- [Radiance](https://en.wikipedia.org/wiki/Radiance_%28software%29)
-- [Media type registration](http://www.iana.org/assignments/media-types/image/vnd.radiance)
+- [Radiance file formats](https://radsite.lbl.gov/radiance/refer/filefmts.pdf), Greg Ward Larson, page 28: the owner's description
+- [Radiance website](https://radsite.lbl.gov/radiance/)
+- [Wikipedia: RGBE image format](https://en.wikipedia.org/wiki/RGBE_image_format)
+- [Media type registration](https://www.iana.org/assignments/media-types/image/vnd.radiance), IANA
 
 ## Samples
 
@@ -93,21 +76,19 @@ None recorded yet.
 
 ## Related formats
 
-- [JPEG-HDR](../j/jpeg-hdr.md)
-- [packPNM](../p/packpnm.md)
-- [Radiance Scene Description](https://fileformats.archiveteam.org/wiki/Radiance_Scene_Description)
+- [JPEG-HDR](../j/jpeg-hdr.md): a later format by the same author
+- [OpenEXR](../o/openexr.md): another format for the same kind of picture
+- [packPNM](../p/packpnm.md): a packer that also reads HDR
 
 ## Technical specification
 
-Not written yet.
+The file has three parts:
 
-What the ArchiveTeam wiki says:
+1. Lines of text. The first is `#?RADIANCE`. A line `FORMAT=` must say `32-bit_rle_rgbe` or `32-bit_rle_xyze`. Others give the exposure, the program and the view. An empty line ends this part.
+2. One line with the size, such as `-Y 480 +X 640`.
+3. The rows, packed in runs.
 
-### Format
-
-Each pixel is encoded as four bytes: three color values (RGB or XYZ), and a shared exponent.
-
-There are at least two versions of the format. The documentation for the ra_rgbe utility says "The file format for RADIANCE pictures was changed between release 1.4 and release 2.0."
+Each row is packed on its own. A pixel has four bytes: one for each of three colours, and an exponent for all of them. The error is about 1%.
 
 ## Open questions and notes
 
@@ -121,3 +102,5 @@ None recorded yet.
 - [oiio](https://github.com/AcademySoftwareFoundation/OpenImageIO)
 - [dexvert: `src/format/image/radiance.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/radiance.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 180
+- <https://radsite.lbl.gov/radiance/refer/filefmts.pdf>
+- <https://radsite.lbl.gov/radiance/man_html/ra_rgbe.1.html>

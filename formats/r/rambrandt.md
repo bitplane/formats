@@ -16,39 +16,39 @@ registry_ids:
   loc: []
   dexvert: ["rambrandt"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["documentation"]
 ---
 
 # RAMbrandt
 
-RAMbrandt is a graphics program for the Atari line of computers.
+Pictures from RAMbrandt, a painting program from 1985 for Atari's 8-bit computers. The last digit of the extension gives the screen mode.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. Files that are not packed have 8,192 bytes. The extensions are `.rm0` to `.rm4`.
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | Atari screen mode | Source |
+|---|---|---|
+| `.rm0` | 7 | [RECOIL](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L18203) |
+| `.rm1` | 9 | [RECOIL](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L18203) |
+| `.rm2` | 10 | [RECOIL](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L18203) |
+| `.rm3` | 11 | [RECOIL](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L18203) |
+| `.rm4` | 15 | [RECOIL](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L18203) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: packed or plain, five screen modes |
+| RECOIL | decodes all five modes, packed or not |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
@@ -60,11 +60,13 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Koala MicroIllustrator](../k/koala-microillustrator.md): files packed in the same way
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The program itself wrote to disks with its own kind of folder: ten pictures on a disk, with names of 32 letters and no extension. A plugin wrote packed files.
+
+A picture has the pixels, the colours, and a list of changes: at a given row, one colour is replaced by another. This way a screen can show more colours than usual.
 
 ## Open questions and notes
 

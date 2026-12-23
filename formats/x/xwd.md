@@ -71,7 +71,7 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-- [Specs as .h file](http://www.fileformat.info/format/xwd/spec/index.htm)
+- [Specs as .h file](https://web.archive.org/web/20120323105543/http://www.fileformat.info/format/xwd/spec/index.htm) (archived copy)
 
 ### More links
 
@@ -81,8 +81,8 @@ Not all of these have been checked against the table above.
 
 ## Samples
 
-- <http://www.fileformat.info/format/xwd/sample/index.htm>
-- <http://stuff.mit.edu/afs/athena/contrib/graphics/images/xpix/>
+- <https://web.archive.org/web/20120323105509/http://www.fileformat.info/format/xwd/sample/index.htm> (archived copy)
+- <https://web.archive.org/web/20151028055102/https://stuff.mit.edu/afs/athena/contrib/graphics/images/xpix/> (archived copy)
 - [dexvert samples: xwd](https://sembiance.com/fileFormatSamples/image/xwd/)
 
 ## Original software

@@ -1,12 +1,12 @@
 ---
 id: relic-rgt-rsh
 name: "Relic RGT / RSH"
-also_known_as: []
+also_known_as: ["Relic Chunky texture"]
 kinds: ["texture"]
 extensions: ["rgt", "rsh"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Relic Entertainment"]
 first_released: "2004"
 date_basis: "sourced"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["relicRGTImage"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["versions", "documentation"]
 ---
 
 # Relic RGT / RSH
 
-No description yet.
+Pictures for walls and objects in games by Relic, such as Warhammer 40,000: Dawn of War (2004). A `.rgt` file has one picture. What a `.rsh` file has was not found.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins with the text `Relic Chunky`. Relic uses this container for other files too.
 
 ## Versions and variants
 
@@ -36,13 +36,13 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| gameextractor | decodes the picture: its source reads DXT and plain pixels of .rgt; .rsh was not checked |
+| Game Extractor (Java) | decodes `.rgt`: DXT and plain pixels, but not masks, grey or bump maps |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/Warhammer_40,000:_Dawn_of_War>
+None found.
 
 ## Samples
 
@@ -54,11 +54,19 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [DDS](../d/directdraw-surface.md): also keeps DXT pictures with smaller copies
 
 ## Technical specification
 
-Not written yet.
+From Game Extractor's source. Numbers are little-endian. After 36 bytes of header come blocks. Each begins with `DATA` or `FOLD` (a block with others inside), four letters, a version, a length and a name:
+
+| Block | What is there |
+|---|---|
+| `TFMT` | width, height and kind of pixel |
+| `TMAN` | for each copy: its full and its packed length |
+| `TDAT` | the pixels, from the smallest copy to the largest |
+
+If the two lengths are different, the copy is packed with zlib.
 
 ## Open questions and notes
 
@@ -67,4 +75,4 @@ None recorded yet.
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Warhammer_40,000:_Dawn_of_War>
-- `sources/p3/ge/RGT_RELIC.java` (survey file; public link needed) (github.com/wattostudios/GameExtractor)
+- [Game Extractor: `Viewer_RGT_RELIC.java`](https://github.com/wattostudios/GameExtractor/blob/master/src/org/watto/ge/plugin/viewer/Viewer_RGT_RELIC.java)

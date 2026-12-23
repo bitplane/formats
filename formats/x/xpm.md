@@ -22,16 +22,9 @@ needs: []
 
 # XPM
 
-X PixMap (XPM) is an uncompressed raster image file format. It is essentially the color version of [XBM](../x/xbm.md).
+A colour picture format for the X Window System, mostly used for icons. The files are plain text, and most of them are also pieces of C source code that a program can include. Daniel Dardailler and Colas Nahaboo made it in 1989, as a colour version of [XBM](../x/xbm.md).
 
-An XPM file is plain text. But some like the mentioned example `dframeIB.xpm` contain special characters like zero-byte or Control-Z at the end. These then no longer represent pure ASCII text, which leads to malfunction of some programs. Except for the little-used XPM version 2, it doubles as a fragment of [C](https://fileformats.archiveteam.org/wiki/C) program code.
-Therefore, instead of the usual extension xpm for the file name, you can also find the suffix h as in the example `progressui_gtk_icon.h` 
-or the suffix c as in the example `xpmputty.c`. In some cases these also contain other C expressions.
-Unfortunately, this leads to some confusion.
-On some systems, such examples are now considered as C header text or C source text based on the file extension.
-When trying to edit them, they are usually opened with a text editor like Emacs or vi.
-On other systems, however, the examples are viewed as X pixmap files based on the magic comment.
-When trying to edit them, they are then usually opened with an image editor.
+Some files have the extension `.h` or `.c` instead of `.xpm`, because they are C code.
 
 ## How to recognise it
 
@@ -97,15 +90,15 @@ Not all of these have been checked against the table above.
 
 ## Samples
 
-- <http://www.fileformat.info/format/xpm/sample/index.htm>
-- <http://stuff.mit.edu/afs/athena/contrib/graphics/images/icons/>
+- <https://web.archive.org/web/20120323182225/http://www.fileformat.info/format/xpm/sample/index.htm> (archived copy)
+- <https://web.archive.org/web/20151028055103/http://stuff.mit.edu/afs/athena/contrib/graphics/images/icons/> (archived copy)
 - <https://www.qemu.org/> - [qemu-7.0.0-rc4.tar.xz](https://download.qemu.org/qemu-7.0.0-rc4.tar.xz) → logo.xpm
 - <http://ftp.mozilla.org/pub/thunderbird/> - [thunderbird-60.5.3.source.tar.xz](http://ftp.mozilla.org/pub/thunderbird/releases/60.5.3/source/thunderbird-60.5.3.source.tar.xz) → mozicon16.xpm mozicon50.xpm
 - <https://archive.apache.org/dist/openoffice/> - [apache-openoffice-4.1.7-46059c9192-src.zip](https://archive.apache.org/dist/openoffice/4.1.7/source/apache-openoffice-4.1.7-46059c9192-src.zip) →  aoo-4.1.7/main/padmin/source/ psetupl.xpm
 - <http://raspbian.raspberrypi.org/> - [icewm-themes_1.2.26.orig.tar.gz](http://raspbian.raspberrypi.org/raspbian/pool/main/i/icewm-themes/icewm-themes_1.2.26.orig.tar.gz) → icewm-themes-1.2.26/gnomeish/ dframeIB.xpm
 - <http://ftp.gnu.org/gnu/emacs/> - [emacs-28.1.tar.gz](http://ftp.gnu.org/gnu/emacs/emacs-28.1.tar.gz) →  emacs-28.1/etc/images/ mh-logo.xpm
-- <https://the.earth.li/~sgtatham/putty/0.76/> [putty-0.76.tar.gz](https://the.earth.li/~sgtatham/putty/latest/putty-0.76.tar.gz) →  putty-0.76/unix/ xpmputty.c
-- <https://www.libreoffice.org/download/download/> [libreoffice-7.3.2.2.tar.xz](https://download.documentfoundation.org/libreoffice/src/7.3.2/libreoffice-7.3.2.2.tar.xz) → libreoffice-7.3.2.2/onlineupdate/source/update/updater/ progressui_gtk_icon.h
+- <https://the.earth.li/~sgtatham/putty/0.76/> [putty-0.76.tar.gz](https://web.archive.org/web/20210729093027/https://the.earth.li/~sgtatham/putty/0.76/putty-0.76.tar.gz) (archived copy) →  putty-0.76/unix/ xpmputty.c
+- <https://web.archive.org/web/20170201203639/http://www.libreoffice.org/download/download/> (archived copy) [libreoffice-7.3.2.2.tar.xz](https://download.documentfoundation.org/libreoffice/src/7.3.2/libreoffice-7.3.2.2.tar.xz) → libreoffice-7.3.2.2/onlineupdate/source/update/updater/ progressui_gtk_icon.h
 - [dexvert samples: xpm](https://sembiance.com/fileFormatSamples/image/xpm/)
 
 ## Original software

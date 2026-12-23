@@ -16,41 +16,34 @@ registry_ids:
   loc: []
   dexvert: ["rgbIntermediate"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "documentation"]
 ---
 
 # RGB Intermediate Format
 
-RGB Intermediate Format is a graphics format for the Atari line of computers.
+Colour pictures for Atari ST computers, kept as three grey pictures: one for red, one for green and one for blue. They have 320×200 pixels and 4,096 colours. A program can show the three quickly one after another.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The file is exactly 96,102 bytes long. The extension is `.rgb`, which many other formats also use.
 
 ## Versions and variants
 
-None recorded yet.
+Only one is known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| abydosconvert | decodes the picture |
-| RECOIL | decodes the picture: three grey screens joined into red, green and blue |
+| RECOIL | decodes the picture |
+| [abydos](http://snisurset.net/code/abydos/) | decodes the picture |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [abydos](http://snisurset.net/code/abydos/)
-
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
@@ -62,11 +55,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [DEGAS](../d/degas.md): each of the three parts has the size of such a file
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The file has three parts of 32,034 bytes: red, green and blue. Each has 34 bytes in front and then an ordinary Atari screen of 320×200 with 16 values.
 
 ## Open questions and notes
 

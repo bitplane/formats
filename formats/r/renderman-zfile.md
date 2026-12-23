@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["z", "zfile"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Pixar"]
 first_released: "~1990"
 date_basis: "estimate, with a sourced limit of >=1988"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "documentation", "samples"]
 ---
 
 # RenderMan zfile
 
-No description yet.
+Depth pictures for RenderMan, Pixar's program for computing pictures of three-dimensional scenes. Each pixel says how far away the nearest object is. They are used for shadows.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins with `2F 08 67 AB`, or with `AB 67 08 2F` in the other byte order. The extension is `.zfile` or `.z`.
 
 ## Versions and variants
 
@@ -36,13 +36,13 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| OIIO | decodes the picture: both byte orders |
+| OpenImageIO | reads and writes, in both byte orders |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://openimageio.readthedocs.io/en/latest/builtinplugins.html>
+- [zfile](https://openimageio.readthedocs.io/en/latest/builtinplugins.html), OpenImageIO: a short note
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Pixar picture](../p/pixar-picture.md): colour pictures from the same company
 
 ## Technical specification
 
-Not written yet.
+From OpenImageIO's source. The header has the signature (4 bytes), the width and the height (2 bytes each), and two tables of 4×4 numbers that place the camera. Then comes one 4-byte floating point number for each pixel.
 
 ## Open questions and notes
 

@@ -1,7 +1,7 @@
 ---
 id: quite-ok-image-format
 name: "Quite OK Image Format"
-also_known_as: []
+also_known_as: ["QOI"]
 kinds: ["raster"]
 extensions: ["qoi"]
 mime_types: []
@@ -16,15 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["quiteOK"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # Quite OK Image Format
 
-Quite OK Image Format (QOI) is a raster image file format. It was developed by Dominic Szablewski.
-
-Its compression scheme ([RLE](https://fileformats.archiveteam.org/wiki/run-length_encoding) with some bells and whistles) is designed to be faster and simpler than that of formats like [PNG](../p/png.md), while having a file size that is only moderately larger.
+A simple format for lossless colour pictures, made by Dominic Szablewski. It is much faster to read and write than [PNG](../p/png.md), and the files are a little larger.
 
 ## How to recognise it
 
@@ -34,42 +32,34 @@ Names other tools give it: `Quite OK Image Format bitmap`, `image/qoi`, `piped q
 
 ## Versions and variants
 
-None recorded yet.
+There is only one.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
+| [qoi.h](https://github.com/phoboslab/qoi) (C) | the owner's own library; reads and writes |
 | Pillow | reads and writes |
 | ImageMagick | reads and writes |
 | image-rs | reads and writes |
-| netpbm qoitopam | decodes the picture |
-| ffmpeg | decodes the picture |
+| Netpbm | `qoitopam` decodes the picture |
+| FFmpeg | decodes the picture |
 | wuimg | decodes the picture |
-| ImageMagick (via dexvert) | separate converter |
+| [Farbfeld Utilities](https://fileformats.archiveteam.org/wiki/Farbfeld_Utilities) | `qoiff` reads |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Reference software at GitHub](https://github.com/phoboslab/qoi)
-- [Farbfeld Utilities](https://fileformats.archiveteam.org/wiki/Farbfeld_Utilities) (qoiff; read-only)
-
 ## Documentation
 
-- [The Quite OK Image Format Specification](https://qoiformat.org/qoi-specification.pdf)
-- [qoi.h](https://github.com/phoboslab/qoi/blob/master/qoi.h), "Data Format" section
-
-### More links
-
+- [The Quite OK Image Format specification](https://qoiformat.org/qoi-specification.pdf), one page
 - [Website](https://qoiformat.org/)
-- [Announcement](https://phoboslab.org/log/2021/11/qoi-fast-lossless-image-compression)
+- [`qoi.h`](https://github.com/phoboslab/qoi/blob/master/qoi.h), section "Data Format"
+- [Announcement](https://phoboslab.org/log/2021/11/qoi-fast-lossless-image-compression), 24 November 2021
 
 ## Samples
 
 - [dexvert samples: quiteOK](https://sembiance.com/fileFormatSamples/image/quiteOK/)
+- [Test images](https://qoiformat.org/), on the format's website: a ZIP file with the same pictures in QOI and PNG
 
 ## Original software
 
@@ -77,11 +67,21 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [QOIR](../q/qoir.md): an experiment that goes on from this format
+- [PNG](../p/png.md)
 
 ## Technical specification
 
-Not written yet.
+Numbers are big-endian. The header has 14 bytes: `qoif`, the width and the height (4 bytes each), the number of channels (3 or 4), and a byte about the colours.
+
+Each pixel is then written in the shortest of these ways:
+
+- as before (a run)
+- as one of the last 64 colours seen
+- as a small difference from the one before
+- in full
+
+The end is marked by seven zero bytes and a 1.
 
 ## Open questions and notes
 
@@ -94,3 +94,5 @@ None recorded yet.
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - [dexvert: `src/format/image/quiteOK.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/quiteOK.js)
+- <https://github.com/phoboslab/qoi/blob/master/qoi.h>
+- <https://qoiformat.org/>

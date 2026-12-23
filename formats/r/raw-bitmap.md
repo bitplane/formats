@@ -16,55 +16,37 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Raw bitmap
 
-By a raw bitmap image format, we refer to the loosely-defined class of raster image formats in which the file contains only a list of pixel colors, and nothing else.
-
-Raw bitmap formats are generally not portable, and are best used for temporary files. There is no algorithm to decode an arbitrary raw bitmap image file, but a human expert can often do so, given enough effort.
+Not one format, but a name for files that have only pixels and nothing else. There is no size, no colour information and no signature, so somebody has to know these. They are best for short use inside one program.
 
 ## How to recognise it
 
-Not recorded yet.
+It cannot be recognised. Sometimes the size of the file helps: width × height × bytes per pixel must fit. The extension `.raw` is used for many other things too, such as the raw photos of cameras.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| Raw Bitmap | not given | [x-fmt/185](https://pronom.nationalarchives.gov.uk/x-fmt/185) |
+None. PRONOM has an entry [x-fmt/185](https://pronom.nationalarchives.gov.uk/x-fmt/185), "Raw Bitmap", without a version.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ImageMagick | reads and writes |
-| netpbm rawtoppm | decodes the picture |
-| XnView | named in its format list, depth unknown |
+| ImageMagick | reads and writes, if the size and depth are given. It has names such as `RGB`, `GRAY`, `CMYK`, `YUV` and `MONO`, and others for one colour only (`R`, `G`, `B`) |
+| Netpbm | `rawtoppm` decodes the picture, if the size is given |
+| [Farbfeld Utilities](https://fileformats.archiveteam.org/wiki/Farbfeld_Utilities) | `rgbff` and `bitff` read many orders of colours and bits |
+| [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer) | listed by the ArchiveTeam wiki |
+| XnView | in its format list |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-Some image editors are capable of importing (some) raw bitmap formats, after prompting the user for information about the image's dimensions, color format, etc.
-
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick)
-  - Formats named CMYK, CMYKA, GRAY, MONO, PAL, RGB, RGBA, RGBO, UYVY, YCbCr, YCbCrA, YUV (complete image)
-  - Formats named A, B, C, G, K, M, O, R, Y (single sample)
-- [Farbfeld Utilities](https://fileformats.archiveteam.org/wiki/Farbfeld_Utilities)
-  - `rgbff` - RGB/RGBA, in various orders and padding, planar, premultiplied-alpha, etc
-  - `bitff` - Indexed colour images, with 1, 2, 4, or 8 bits per pixel, various kinds of bit orders and packing
-- [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer)
-
 ## Documentation
 
-None found yet.
+None, as there is no one format.
 
 ## Samples
 
@@ -76,46 +58,25 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+Files that are only pixels, but have a known size or one more small part:
+
+- [Sony Mavica 411](../s/sony-mavica-411.md), [PGF (Portfolio Graphics)](../p/pgf-portfolio-graphics.md): always the same size, so they can be read
+- [BSAVE](../b/bsave-image.md): has a header, but it does not say enough
+- [NV12](../n/nv12.md), [UYVY](../u/uyvy-pal-raw-yuv-4-2-2.md), [YUV](../y/yuv.md): raw video pictures
+- Many screens of old home computers are a copy of the computer's memory
 
 ## Technical specification
 
-Not written yet.
+To read such a file one must know:
 
-What the ArchiveTeam wiki says:
-
-### Disambiguation
-
-This type of "raw" format is not related to the [digital negative formats](https://fileformats.archiveteam.org/wiki/Cameras_and_Digital_Image_Sensors) used by many digital cameras. There, the word "raw" refers to the fact that the image has not been post-processed, and does not refer to the structure of the file.
-
-### Details
-
-The scope of "raw bitmap" formats cannot be precisely defined, but typical characteristics include:
-- No header or footer
-- Uncompressed
-- Does not use a color palette
-- Cannot be decoded without external information, such as:
-  - Color type and sample order (RGB, BGR, grayscale, etc.)
-  - Image width in pixels
-  - Row padding logic
-  - [Byte order](https://fileformats.archiveteam.org/wiki/Endianness) and/or [bit order](https://fileformats.archiveteam.org/wiki/bit_order)
-
-### Variations
-
-It is a matter of opinion whether the types of formats described in the section should be considered to be raw bitmap formats.
-
-Some image formats are structured as raw bitmaps, but can still be reliably decoded just by knowing the name of the format, because all images in that format have the same attributes. Examples include [Sony Mavica 411](../s/sony-mavica-411.md) and [PGF (Portfolio Graphics)](../p/pgf-portfolio-graphics.md).
-
-Many older formats, especially those associated with home computer systems, are (more or less) just a dump of the computer's video memory. They often use a standard color palette, and can be reliably decoded if you know the name of the format. The pixels and/or the bits corresponding to a particular pixel are often arranged in (what today seems like) an unusual order. Examples include many [Apple II graphics formats](https://fileformats.archiveteam.org/wiki/Apple_II_graphics_formats) and [Atari graphics formats](https://fileformats.archiveteam.org/wiki/Atari_graphics_formats).
-
-Some formats do have a header, but it is insufficient to reliably decode the image. The PC variant of [BSAVE Image](../b/bsave-image.md) is an example.
-
-Some formats contain only one plane of an image, e.g. only the red samples.
+- the width, and whether rows are filled up to a fixed length
+- the order of the colours (RGB, BGR, grey and so on) and whether they are mixed or one after another
+- the number of bits, and the order of bytes and bits
+- how many bytes to skip at the beginning, if any
 
 ## Open questions and notes
 
-- ImageMagick must be told the size and depth
-- the file does not hold them
+None recorded yet.
 
 ## Sources
 
