@@ -63,7 +63,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-- <https://github.com/KhronosGroup/KTX/tree/master/testimages>
+- <https://github.com/KhronosGroup/KTX/tree/master/testimages> (dead link, no archived copy found)
 - [dexvert samples: khronosTexture](https://sembiance.com/fileFormatSamples/image/khronosTexture/)
 
 ## Original software

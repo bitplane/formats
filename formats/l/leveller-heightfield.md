@@ -3,10 +3,10 @@ id: leveller-heightfield
 name: "Leveller heightfield"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: ["hf", "ter"]
+extensions: ["ter", "hf"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Daylon Graphics"]
 first_released: "~2001"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,33 +16,40 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # Leveller heightfield
 
-No description yet.
+A height map from Leveller, a terrain editor by Daylon Graphics. Each value is the height of one point of land. The extension `.ter` is also used by [Terragen](../t/terragen-terrain.md), another terrain program, for a different file.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins with `trrn`, then one byte with the version number.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 4 and 5 | not found | Heights as fixed-point numbers | [GDAL](https://gdal.org/en/stable/drivers/raster/leveller.html) |
+| 6 | not found | Heights as floating-point numbers | [GDAL](https://gdal.org/en/stable/drivers/raster/leveller.html) |
+| 7 | not found | Real-world map position; came with Leveller 2.6 | [GDAL source](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/frmts/leveller/levellerdataset.cpp) |
+| 8 to 12 | not found | Not found | [GDAL](https://gdal.org/en/stable/drivers/raster/leveller.html) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GDAL | decodes the picture: format versions 4 to 12, with some limits |
+| Leveller | the maker's own program |
+| GDAL | reads versions 4 to 12, writes version 7. The driver was written by Daylon Graphics |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://gdal.org/drivers/raster/leveller.html>
+- [GDAL: Leveller](https://gdal.org/en/stable/drivers/raster/leveller.html)
+- GDAL says the Leveller SDK from [Daylon Graphics](https://www.daylongraphics.com/) documents the format. It was not found on the site.
 
 ## Samples
 
@@ -54,11 +61,16 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Terragen terrain](../t/terragen-terrain.md): same extension, different file
 
 ## Technical specification
 
-Not written yet.
+From GDAL's source. After `trrn` and the version byte, the file is a list of named items. Each has a one-byte name length, the name, a 4-byte data length (little-endian), and the data. The main ones:
+
+- `hf_w`, `hf_b`: width and depth in points
+- `hf_worldspacing`: distance between points
+- `coordsys_...`: map projection and units, from version 7
+- `hf_data`: the heights, 32 bits each, top row first
 
 ## Open questions and notes
 
@@ -68,3 +80,4 @@ None recorded yet.
 
 - Date: no source
 - [gdal: `doc/source/drivers/raster/leveller.rst`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/leveller.rst)
+- [GDAL: `levellerdataset.cpp`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/frmts/leveller/levellerdataset.cpp)

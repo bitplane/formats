@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["im"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows", "SGI"]
+developers: ["Chyron", "Video Design Software"]
 first_released: "~1994"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # Liberty IM
 
-Liberty IM is the native graphic format of the Liberty paint/animation software from Chyron (later from VDS, Video Design Software). This is a package widely used in professional broadcasting and production, for Windows and SGI workstations (older versions were not compatible with recent Windows versions from Vista onward, but a newer Windows 7 release has been made). Some other formats including [TIFF](../t/tiff.md) are also supported, and may be better suited for import/export with other programs which may not support IM.
+The picture file of Liberty, a paint and animation program for television work. Chyron made it and Video Design Software sold it later. It ran on Windows and on SGI workstations.
 
 ## How to recognise it
 
@@ -30,20 +30,15 @@ Not recorded yet.
 
 ## Versions and variants
 
-None recorded yet.
+Nothing was found about versions of the file. Release 7.0 of the program is from 31 August 1999, according to the ArchiveTeam wiki.
 
 ## What opens it
 
-No open reader for the full picture was found.
+No reader was found.
 
 ## Documentation
 
-### More links
-
-- [Official product page](http://videodesignsoftware.com/Products/Liberty.aspx)
-- [Liberty 7.0 release notes](http://031909e.netsolhost.com/Portals/0/Brochures/release7_0.pdf) (1999-08-31)
-- [Liberty Paint Artist's Manual](http://031909e.netsolhost.com/Portals/0/Brochures/liberty60.pdf)
-- [Photoshop to Chyron Infinit!? (discussion)](http://forums.cgsociety.org/archive/index.php?t-136696.html)
+None that can be opened now. The ArchiveTeam wiki links a product page, release notes and a manual on `videodesignsoftware.com` and `031909e.netsolhost.com`; neither address exists any more.
 
 ## Samples
 
@@ -51,23 +46,21 @@ None recorded yet.
 
 ## Original software
 
-- Where: no copy found by title on archive.org
-- Best starting point available: nothing found yet
+No copy was found on archive.org by title.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+Not known.
 
 ## Open questions and notes
 
-None recorded yet.
+- Looked in TrID, XnView's list, Bio-Formats, deark, dexvert and the ArchiveTeam wiki. Only the wiki mentions it.
 
 ## Sources
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Liberty_IM), CC0
-- data/p3/obtain/hits.json

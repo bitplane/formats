@@ -15,7 +15,7 @@
 | ~1977 | [HP-GL](formats/h/hp-gl.md) | hpgl hpg hgl plt | vector | library |
 | 1977 | [PETSCII screen dump](formats/p/petscii-screen-dump.md) | seq c | text or character art | open tool |
 | ~1978 | [AVHRR NOAA Level 1b](formats/a/avhrr-noaa-level-1b.md) | l1b | scientific or geospatial | open tool |
-| ~1978 | [PerkinElmer Densitometer PDS](formats/p/perkinelmer-densitometer-pds.md) | pds | scientific or geospatial | open tool |
+| ~1978 | [PerkinElmer Densitometer PDS](formats/p/perkinelmer-densitometer-pds.md) | pds hdr img | scientific or geospatial | open tool |
 | ~1978 | [SPIDER](formats/s/spider.md) | spi spider | scientific or geospatial | library |
 | 1979 | [Atari 8-bit ANTIC / GTIA screen dump](formats/a/atari-8-bit-antic-gtia-screen-dump.md) | gr7 gr8 gr9 g10 g11 pic | raster | open tool |
 | ~1979 | [Atari 8-bit bitmap font (8x8)](formats/a/atari-8-bit-bitmap-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
@@ -77,7 +77,7 @@
 | ~1983 | [USGS LULC Composite Theme Grid](formats/u/usgs-lulc-composite-theme-grid.md) |  | scientific or geospatial | open tool |
 | 1984 | [Amstrad CPC screen dump](formats/a/amstrad-cpc-screen-dump.md) | scr cpc | raster | open tool |
 | ?1984 | [Artist (David Eaton)](formats/a/artist.md) | art | raster | open tool |
-| ~1984 | [Atari 8-bit Blazing Paddles font / shapes](formats/a/atari-8-bit-blazing-paddles-font-shapes.md) | chr shp | game graphics, sprite or bitmap font | open tool |
+| 1984 | [Atari 8-bit Blazing Paddles font / shapes](formats/a/atari-8-bit-blazing-paddles-font-shapes.md) | chr shp | game graphics, sprite or bitmap font | open tool |
 | ~1984 | [Atari 8-bit Graphic Arts Department](formats/a/atari-8-bit-graphic-arts-department.md) | pic | raster | open tool |
 | ~1984 | [Atari 8-bit Print Shop PSF](formats/a/atari-8-bit-print-shop-psf.md) | psf | raster | open tool |
 | ~1984 | [AtariGraphics](formats/a/atarigraphics.md) | mic | raster | open tool |
@@ -173,7 +173,7 @@
 | 1986 | [Apple IIGS super hi-res screen dump](formats/a/apple-iigs-super-hi-res-screen-dump.md) | shr pic pnt | raster | open tool |
 | <=1986 | [ART (PFS: First Publisher)](formats/a/art-pfs-first-publisher.md) | art | raster | library |
 | 1986 | [Art Director](formats/a/art-director.md) | art | raster | open tool |
-| ?1986 | [ArtMaster88](formats/a/artmaster88.md) | img | raster | open tool |
+| ?1986 | [ArtMaster88](formats/a/artmaster88.md) | img arv | raster | open tool |
 | ~1986 | [Atari ST DEGAS Elite block](formats/a/atari-st-degas-elite-block.md) | bl1 bl2 bl3 | raster | open tool |
 | ~1986 | [Atari ST GDOS font](formats/a/atari-st-gdos-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
 | ~1986 | [AutoCAD CAD-camera IMG](formats/a/autocad-cad-camera-img.md) | img | raster | closed program only |
@@ -194,7 +194,7 @@
 | 1986 | [DEGAS Elite icon](formats/d/degas-elite-icon.md) | icn | icon or cursor | open tool |
 | 1986 | [DeskMate Paint](formats/d/deskmate-paint.md) | pnt | raster | open tool |
 | 1986 | [DGI (Digi-Pic)](formats/d/dgi-digi-pic.md) | dgi | raster | open tool |
-| ~1986 | [EasyCAD / FastCAD](formats/e/easycad-fastcad.md) | fcd fcw fct | vector | nothing found |
+| ~1986 | [EasyCAD / FastCAD](formats/e/easycad-fastcad.md) | fcd fcw fct ecw fc7 | vector | nothing found |
 | 1986 | [Envision](formats/e/envision.md) | map | raster | open tool |
 | 1986 | [FMAC2COM](formats/f/fmac2com.md) | com | raster | open tool |
 | <=1986 | [FONTASY graphics](formats/f/fontasy-graphics.md) | pic tem pv blk | raster | nothing found |
@@ -212,7 +212,7 @@
 | ~1986 | [Intergraph Raster](formats/i/intergraph-raster.md) | cot cit rle rgb | raster | open tool |
 | ~1986 | [Interpaint](formats/i/interpaint.md) | iph ipt | raster | open tool |
 | 1986 | [LdPic](formats/l/ldpic.md) | bbg | raster | open tool |
-| ~1986 | [LogoWriter page](formats/l/logowriter-page.md) | lwr | raster and vector | nothing found |
+| 1986 | [LogoWriter page](formats/l/logowriter-page.md) | lwr | raster and vector | nothing found |
 | ~1986 | [Lotus Freelance Graphics drawing](formats/l/lotus-freelance-graphics-drawing.md) | drw | vector | nothing found |
 | ~1986 | [Lotus Manuscript graphics](formats/l/lotus-manuscript-graphics.md) | bit rle | vector | open tool |
 | ~1986 | [Lumena CEL](formats/l/lumena-cel.md) | cel | raster | closed program only |
@@ -244,7 +244,7 @@
 | ~1987 | [ANSIMation](formats/a/ansimation.md) | ans vt | text or character art | open tool |
 | ~1987 | [Applause Picture](formats/a/applause-picture.md) | p | vector | nothing found |
 | ~1987 | [Apple Preferred](formats/a/apple-preferred.md) | apf shr pnt gs iigs | raster | open tool |
-| ~1987 | [Atari 8-bit Daisy-Dot font](formats/a/atari-8-bit-daisy-dot-font.md) | nlq | game graphics, sprite or bitmap font | open tool |
+| 1987 | [Atari 8-bit Daisy-Dot font](formats/a/atari-8-bit-daisy-dot-font.md) | nlq | game graphics, sprite or bitmap font | open tool |
 | 1987 | [BGI image](formats/b/bgi-image.md) | bgi icn | vector | open tool |
 | ~1987 | [BioRad confocal image](formats/b/biorad-confocal-image.md) | pic | scientific or geospatial | open tool |
 | 1987 | [BMP](formats/b/bmp.md) | bmp rle dib | raster | library |
@@ -304,7 +304,6 @@
 | ~1988 | [Apple IIgs Object Oriented Graphic](formats/a/apple-iigs-object-oriented-graphic.md) |  | vector | nothing found |
 | ~1988 | [Arts & Letters clip art library](formats/a/arts-letters-clip-art-library.md) | yal | vector | nothing found |
 | ~1988 | [Arts & Letters graphics file](formats/a/arts-letters-graphics-file.md) | ged | vector | nothing found |
-| ~1988 | [Ashlar-Vellum drawing](formats/a/ashlar-vellum-drawing.md) | vlm | vector | nothing found |
 | ?1988 | [Atari ST ColorSTar / MonoSTar](formats/a/atari-st-colorstar-monostar.md) | bil obj | raster | open tool |
 | ~1988 | [Atari ST GFA Raytrace](formats/a/atari-st-gfa-raytrace.md) | sul scl suh sch | raster | open tool |
 | ?1988 | [Atari ST Paintpro bitmap TB1](formats/a/atari-st-paintpro-bitmap-tb1.md) | tb1 | raster | nothing found |
@@ -370,6 +369,7 @@
 | ?1989 | [Animatic Film](formats/a/animatic-film.md) | flm | animation | open tool |
 | 1989 | [Animator PIC/CEL](formats/a/animator-pic-cel.md) | pic cel | raster | open tool |
 | ~1989 | [Apple IIGS 3200-colour (3201 / SH3)](formats/a/apple-iigs-3200-colour.md) | 3201 sh3 3200 | raster | open tool |
+| ~1989 | [Ashlar-Vellum drawing](formats/a/ashlar-vellum-drawing.md) | vlm | vector | nothing found |
 | ~1989 | [AT&T Group 4](formats/a/at-t-group-4.md) | att | fax or scanned page | closed program only |
 | ?1989 | [Atari ST Picworks](formats/a/atari-st-picworks.md) | cp3 | raster | open tool |
 | 1989 | [C64 FLI Editor](formats/c/c64-fli-editor.md) | fed | raster | open tool |
@@ -382,6 +382,7 @@
 | <=1989 | [Dali](formats/d/dali.md) | sd0 sd1 sd2 hpk lpk mpk | raster | open tool |
 | 1989 | [DeluxePaint Animation ANM](formats/d/deluxepaint-animation-anm.md) | anm | animation | open tool |
 | ~1989 | [DKB ray tracer (dis)](formats/d/dkb-ray-tracer.md) | dis | raster | open tool |
+| 1989 | [Drafix Windows CAD](formats/d/drafix-windows-cad.md) | cad slb | vector | nothing found |
 | 1989 | [FBM image](formats/f/fbm-image.md) | fbm cbm | raster | open tool |
 | ~1989 | [Flexible Line Interpretation](formats/f/flexible-line-interpretation.md) | fli srf | raster | open tool |
 | 1989 | [FLI / FLC (Autodesk Animator)](formats/f/fli-flc.md) | fli flc | animation | library |
@@ -443,6 +444,7 @@
 | 1990 | [AMOS Picture Bank](formats/a/amos-picture-bank.md) | abk | game graphics, sprite or bitmap font | library |
 | 1990 | [AMOS Picture Packer](formats/a/amos-picture-packer.md) | bin | game graphics, sprite or bitmap font | open tool |
 | 1990 | [AMOS Sprite Bank](formats/a/amos-sprite-bank.md) | abk | game graphics, sprite or bitmap font | library |
+| ~1990 | [Arabesque Professional vector drawing](formats/a/arabesque-professional-vector-drawing.md) | aob | vector | nothing found |
 | ?1990 | [Ascii-Art Editor](formats/a/ascii-art-editor.md) | art | text or character art | open tool |
 | ?1990 | [Atari 8-bit 16x16 font (SXS)](formats/a/atari-8-bit-16x16-font.md) | sxs | game graphics, sprite or bitmap font | open tool |
 | ?1990 | [Atari 8-bit Cut Creator](formats/a/atari-8-bit-cut-creator.md) | cut | raster | open tool |
@@ -488,7 +490,6 @@
 | ~1990 | [Digital F/X TDIM](formats/d/digital-f-x-tdim.md) | tdim | raster | PNGCrushCS only |
 | ~1990 | [Digital Instruments / Veeco NanoScope](formats/d/digital-instruments-veeco-nanoscope.md) | 000 spm | scientific or geospatial | open tool |
 | 1990 | [DL Video](formats/d/dl-video.md) | dl | animation | open tool |
-| ~1990 | [Drafix Windows CAD](formats/d/drafix-windows-cad.md) | cad slb | vector | nothing found |
 | ?1990 | [DUO](formats/d/duo.md) | du1 du2 duo | raster | open tool |
 | ~1990 | [Electric Image](formats/e/electric-image.md) | ei eidi | raster | open tool |
 | ~1990 | [ER Mapper Raster](formats/e/er-mapper-raster.md) | ers | scientific or geospatial | open tool |
@@ -545,6 +546,7 @@
 | ~1990 | [Optigraphics CTF / TTF](formats/o/optigraphics-ctf-ttf.md) | ctf ttf | fax or scanned page | PNGCrushCS only |
 | 1990 | [PaintShop Pro](formats/p/paintshop-pro.md) | psp pspimage jbr pspbrush jsl pfr tub | raster | open tool |
 | 1990 | [Perfect Forms](formats/p/perfect-forms.md) | frm | vector | AI-written decoder only |
+| 1990 | [PhotoChrome](formats/p/photochrome.md) | pcs | raster | open tool |
 | ~1990 | [Photoshop brush](formats/p/photoshop-brush.md) | abr | raster | open tool |
 | ~1990 | [Pi (image format)](formats/p/pi-image-format.md) | pi | raster | open tool |
 | 1990 | [Picture Publisher](formats/p/picture-publisher.md) | pp4 pp5 ppf | raster | PNGCrushCS only |
@@ -591,7 +593,6 @@
 | 1991 | [AFLI-Editor](formats/a/afli-editor.md) | afl afli | raster | open tool |
 | ~1991 | [Amstrad plus SCR + KIT](formats/a/amstrad-plus-scr-kit.md) | scr kit | raster | open tool |
 | 1991 | [Animator Pro PIC](formats/a/animator-pro-pic.md) | pic msk | raster | open tool |
-| ~1991 | [Arabesque Professional vector drawing](formats/a/arabesque-professional-vector-drawing.md) | aob | vector | nothing found |
 | ~1991 | [Arc/Info ASCII Grid](formats/a/arc-info-ascii-grid.md) | asc | scientific or geospatial | open tool |
 | ~1991 | [Arc/Info Binary Grid](formats/a/arc-info-binary-grid.md) | adf | scientific or geospatial | open tool |
 | >=1991 | [ArtWorks](formats/a/artworks.md) |  | vector | AI-written decoder only |
@@ -608,6 +609,7 @@
 | <=1991 | [DCT (Crash Barrier)](formats/d/dct-crash-barrier.md) | dct | raster | nothing found |
 | ?1991 | [DeskPic](formats/d/deskpic.md) | gfb | raster | open tool |
 | ~1991 | [DR2D](formats/d/dr2d.md) | dr2d | vector | open tool |
+| <=1991 | [DraftChoice](formats/d/draftchoice.md) | dch | vector | AI-written decoder only |
 | 1991 | [DRAWX Vector Graphics](formats/d/drawx-vector-graphics.md) | vec | vector | open tool |
 | 1991 | [ECI Graphic Editor](formats/e/eci-graphic-editor.md) | eci ecp | raster | open tool |
 | ~1991 | [Epson ESC/P2 raster](formats/e/epson-esc-p2-raster.md) |  | raster | open tool |
@@ -648,7 +650,7 @@
 | >=1991 | [Painter PIX](formats/p/painter-pix.md) | pix | raster | open tool |
 | 1991 | [Painter RIFF](formats/p/painter-riff.md) | rif | raster | open tool |
 | ~1991 | [PCRaster map](formats/p/pcraster-map.md) | map | scientific or geospatial | open tool |
-| <=1991 | [PGC (Portfolio Graphics Compressed)](formats/p/pgc-portfolio-graphics-compressed.md) | pgc | raster | open tool |
+| 1991 | [PGC (Portfolio Graphics Compressed)](formats/p/pgc-portfolio-graphics-compressed.md) | pgc | raster | open tool |
 | <=1991 | [PGF (Portfolio Graphics)](formats/p/pgf-portfolio-graphics.md) | pgf | raster | open tool |
 | 1991 | [PGX (Portfolio)](formats/p/pgx-portfolio.md) | pgx | raster | open tool |
 | <=1991 | [PixFolio catalog](formats/p/pixfolio-catalog.md) | cat cix | document, catalogue or container | open tool |
@@ -697,7 +699,6 @@
 | 1992 | [DIN](formats/d/din.md) | din | raster | open tool |
 | 1992 | [Dir Logo Maker](formats/d/dir-logo-maker.md) | dlm | raster | open tool |
 | ?1992 | [Discorp CMP](formats/d/discorp-cmp.md) | cmp | raster | closed program only |
-| ~1992 | [DraftChoice](formats/d/draftchoice.md) | dch | vector | AI-written decoder only |
 | 1992? | [Draw256](formats/d/draw256.md) | vga | raster | open tool |
 | ~1992 | [ERDAS Imagine IMG](formats/e/erdas-imagine-img.md) | img ige | scientific or geospatial | open tool |
 | ?1992 | [FIT image](formats/f/fit-image.md) | fit | raster | open tool |
@@ -741,7 +742,6 @@
 | ~1992 | [Painter paper grain](formats/p/painter-paper-grain.md) | pap | texture | nothing found |
 | <=1992 | [PDL (Trionum)](formats/p/pdl-trionum.md) | pdl | vector | nothing found |
 | 1992 | [Photo CD](formats/p/photo-cd.md) | pcd | raster | library |
-| ~1992 | [PhotoChrome](formats/p/photochrome.md) | pcs | raster | open tool |
 | ~1992 | [PIC2](formats/p/pic2.md) | p2 | raster | open tool |
 | ~1992 | [Picture Catalog (Spinnaker .CAT)](formats/p/picture-catalog.md) | cat | raster | open tool |
 | 1992 | [Picture Packer](formats/p/picture-packer.md) | pp1 pp2 pp3 pac | raster | open tool |
@@ -825,7 +825,6 @@
 | <=1993 | [Jigsaw (Walter A. Kuhn)](formats/j/jigsaw.md) | jig sav | raster | open tool |
 | 1993 | [Kompresor do Animatora](formats/k/kompresor-do-animatora.md) | kpr | animation | open tool |
 | ~1993 | [LIFF](formats/l/liff.md) | liff | scientific or geospatial | open tool |
-| ~1993 | [Logitech Fotoman PXN](formats/l/logitech-fotoman-pxn.md) | pxn | camera raw | open tool |
 | ~1993 | [Magic Desk icon](formats/m/magic-desk-icon.md) | icn tbi | icon or cursor | open tool |
 | 1993 | [MagicDraw](formats/m/magicdraw.md) | shr hr | vector | open tool |
 | ~1993 | [Microsoft border art](formats/m/microsoft-border-art.md) | bdr | icon or cursor | nothing found |
@@ -965,7 +964,7 @@
 | ~1995 | [Draft Choice for Windows drawing](formats/d/draft-choice-for-windows-drawing.md) | dcw | vector | nothing found |
 | ?1995 | [DVM movie still](formats/d/dvm-movie-still.md) | dvm | raster | open tool |
 | ~1995 | [DWF](formats/d/dwf.md) | dwf dwfx | vector | open tool |
-| ~1995 | [ECAT7 PET volume](formats/e/ecat7-pet-volume.md) | v | scientific or geospatial | open tool |
+| ~1995 | [ECAT7 PET volume](formats/e/ecat7-pet-volume.md) | v | raster | open tool |
 | ~1995 | [Embroidery BMC](formats/e/embroidery-bmc.md) | bmc | vector | PNGCrushCS only |
 | ?1995 | [FastSpr sprite file](formats/f/fastspr-sprite-file.md) |  | game graphics, sprite or bitmap font | open tool |
 | ~1995 | [FEI / Philips SEM IMG](formats/f/fei-philips-sem-img.md) | img | scientific or geospatial | open tool |
@@ -989,6 +988,7 @@
 | ?1995 | [KFX (Atari graphics format)](formats/k/kfx-atari-graphics-format.md) | kfx | raster | open tool |
 | 1995 | [Kodak DC40/DC50/DC120 (KDC)](formats/k/kodak-dc40-dc50-dc120.md) | kdc | camera raw | library |
 | ?1995 | [Larka Edytor Obiekt](formats/l/larka-edytor-obiekt.md) | leo | game graphics, sprite or bitmap font | open tool |
+| 1995 | [Logitech Fotoman PXN](formats/l/logitech-fotoman-pxn.md) | pxn | camera raw | open tool |
 | ?1995 | [Mamut](formats/m/mamut.md) | rys | raster | open tool |
 | 1995 | [Marco Pixel Editor](formats/m/marco-pixel-editor.md) | cpi | raster | open tool |
 | ?1995 | [MCS](formats/m/mcs.md) | mcs | raster | open tool |
@@ -1133,6 +1133,7 @@
 | >=1997 | [Cloé picture](formats/c/clo-picture.md) | clo cloe | raster | PNGCrushCS only |
 | ~1997 | [Corel Photo House](formats/c/corel-photo-house.md) | cps | raster | nothing found |
 | ~1997 | [Corel Wavelet](formats/c/corel-wavelet.md) | wi wvl | raster | nothing found |
+| <=1997 | [Ecchi image](formats/e/ecchi-image.md) | ecc | raster | nothing found |
 | ~1997 | [Elf GPH](formats/e/elf-gph.md) | gph | raster | open tool |
 | 1997 | [Empty Picture](formats/e/empty-picture.md) |  | raster | open tool |
 | ~1997 | [EPOC AIF](formats/e/epoc-aif.md) | aif | icon or cursor | open tool |
@@ -1150,8 +1151,6 @@
 | <=1997 | [JEDMICS C4](formats/j/jedmics-c4.md) | c4 ct4 | raster | closed program only |
 | <=1997 | [JPS](formats/j/jps.md) | jps | raster | library |
 | ~1997 | [KOMPAS drawing](formats/k/kompas-drawing.md) | cdw frw | vector | closed program only |
-| ~1997 | [LogLuv TIFF](formats/l/logluv-tiff.md) | tif | raster | library |
-| ~1997 | [LSM](formats/l/lsm.md) | lsm | scientific or geospatial | library |
 | <=1997 | [LuraWave](formats/l/lurawave.md) | lwf | raster | PNGCrushCS only |
 | ~1997 | [Mitsubishi DJ-1000 raw](formats/m/mitsubishi-dj-1000-raw.md) | dat | camera raw | open tool |
 | 1997 | [MRF (Monochrome Recursive Format)](formats/m/mrf-monochrome-recursive-format.md) | mrf | raster | library |
@@ -1217,6 +1216,7 @@
 | ?1998 | [Jing Tao pic format](formats/j/jing-tao-pic-format.md) | ssl | raster | open tool |
 | 1998 | [JPEG-LS](formats/j/jpeg-ls.md) | jls | raster | library |
 | ~1998 | [KQP](formats/k/kqp.md) | kqp | raster | open tool |
+| 1998 | [LogLuv TIFF](formats/l/logluv-tiff.md) | tif | raster | library |
 | ~1998 | [LuraDocument Format](formats/l/luradocument-format.md) | ldf | document, catalogue or container | PNGCrushCS only |
 | ~1998 | [LView Pro LVP](formats/l/lview-pro-lvp.md) | lvp | raster | PNGCrushCS only |
 | ~1998 | [MAG (File Magic)](formats/m/mag-file-magic.md) | mag | document, catalogue or container | closed program only |
@@ -1328,7 +1328,7 @@
 | 2000 | [JPEG 2000 codestream](formats/j/jpeg-2000-codestream.md) | j2k j2c jpc | raster | library |
 | ~2000 | [JPK AFM](formats/j/jpk-afm.md) | jpk jpk-qi-image jpk-force jpk-force-map jpk-qi-data | scientific or geospatial | open tool |
 | ~2000 | [Leaf MOS](formats/l/leaf-mos.md) | mos | camera raw | library |
-| ~2000 | [Li-Cor L2D](formats/l/li-cor-l2d.md) | l2d | scientific or geospatial | open tool |
+| ~2000 | [Li-Cor L2D](formats/l/li-cor-l2d.md) | l2d scn tif | scientific or geospatial | open tool |
 | ~2000 | [LSS16](formats/l/lss16.md) | lss 16 | raster | open tool |
 | <=2000 | [Magick Persistent Cache](formats/m/magick-persistent-cache.md) | mpc cache | raster | library |
 | ~2000 | [Matrix Orbital LCD bitmap](formats/m/matrix-orbital-lcd-bitmap.md) |  | raster | nothing found |
@@ -1377,7 +1377,7 @@
 | <=2001 | [IWC (WaveL)](formats/i/iwc-wavel.md) | iwc | raster | PNGCrushCS only |
 | 2001 | [JNG](formats/j/jng.md) | jng | raster | library |
 | <=2001 | [KIFF](formats/k/kiff.md) | kif kiff | raster | nothing found |
-| ~2001 | [Leveller heightfield](formats/l/leveller-heightfield.md) | hf ter | scientific or geospatial | open tool |
+| ~2001 | [Leveller heightfield](formats/l/leveller-heightfield.md) | ter hf | scientific or geospatial | open tool |
 | ~2001 | [Manga Studio](formats/m/manga-studio.md) | cst cpg | raster | nothing found |
 | <=2001 | [Mindjongg tileset](formats/m/mindjongg-tileset.md) | ipg | game graphics, sprite or bitmap font | open tool |
 | 2001 | [Minolta MRW](formats/m/minolta-mrw.md) | mrw | camera raw | library |
@@ -1428,6 +1428,7 @@
 | 2003 | [Alicona AL3D](formats/a/alicona-al3d.md) | al3d | scientific or geospatial | open tool |
 | ~2003 | [Aperio SVS](formats/a/aperio-svs.md) | svs | scientific or geospatial | library |
 | 2003 | [Apple Pixlet still](formats/a/apple-pixlet-still.md) | mov | raster | open tool |
+| ~2003 | [Atari 8-bit Atari FontMaker FN2](formats/a/atari-8-bit-atari-fontmaker-fn2.md) | fn2 | game graphics, sprite or bitmap font | open tool |
 | ~2003 | [Bitplane Imaris IMS](formats/b/bitplane-imaris-ims.md) | ims | scientific or geospatial | open tool |
 | 2003 | [CebraText](formats/c/cebratext.md) | ttx | text or character art | open tool |
 | 2003 | [CharPad](formats/c/charpad.md) | ctm | game graphics, sprite or bitmap font | open tool |
@@ -1442,6 +1443,7 @@
 | 2003 | [Infinity Ward IWI](formats/i/infinity-ward-iwi.md) | iwi | texture | open tool |
 | 2003 | [JPM](formats/j/jpm.md) | jpm | document, catalogue or container | nothing found |
 | <=2003 | [Just Buttons BTN](formats/j/just-buttons-btn.md) | btn | vector | nothing found |
+| <=2003 | [LSM](formats/l/lsm.md) | lsm | scientific or geospatial | library |
 | ~2003 | [Malie GF bitmap](formats/m/malie-gf-bitmap.md) | mgf | raster | open tool |
 | ~2003 | [MDI](formats/m/mdi.md) | mdi | document, catalogue or container | nothing found |
 | ~2003 | [MMS Composer MCF](formats/m/mms-composer-mcf.md) | mcf | document, catalogue or container | nothing found |
@@ -1472,7 +1474,6 @@
 | 2004 | [BigTIFF](formats/b/bigtiff.md) | tif tiff | raster | library |
 | ~2004 | [Casio BAY raw](formats/c/casio-bay-raw.md) | bay | camera raw | open tool |
 | 2004 | [DNG](formats/d/dng.md) | dng | camera raw | library |
-| ~2004 | [Ecchi image](formats/e/ecchi-image.md) | ecc | raster | nothing found |
 | ~2004 | [Epson ERF](formats/e/epson-erf.md) | erf | camera raw | library |
 | 2004? | [Foto-Mosaic-Edda Database](formats/f/foto-mosaic-edda-database.md) | dat idx fmedb | document, catalogue or container | nothing found |
 | ~2004 | [IIQ](formats/i/iiq.md) | iiq tif | camera raw | library |
@@ -1493,7 +1494,7 @@
 | ~2004 | [SAGA GIS binary grid](formats/s/saga-gis-binary-grid.md) | sdat sgrd | scientific or geospatial | open tool |
 | 2004 | [Valve Texture Format](formats/v/valve-texture-format.md) | vtf | texture | open tool |
 | 2005 | [Age of Empires III DDT](formats/a/age-of-empires-iii-ddt.md) | ddt | texture | open tool |
-| ~2005 | [ARRIRAW](formats/a/arriraw.md) | ari | camera raw | open tool |
+| ~2005 | [ARRIRAW](formats/a/arriraw.md) | ari mxf | camera raw | open tool |
 | ?2005 | [Atari Graphics Studio](formats/a/atari-graphics-studio.md) | ags | raster | open tool |
 | 2005 | [CCSDS 122 / 123 image compression](formats/c/ccsds-122-123-image-compression.md) | ccsds | scientific or geospatial | open tool |
 | ~2005 | [DVDFab change graphic picture](formats/d/dvdfab-change-graphic-picture.md) | cgp | raster | nothing found |
@@ -1691,7 +1692,6 @@
 | 2017 (draft) | [PIK](formats/p/pik.md) | pik | raster | open tool |
 | 2017 | [Sketch-PadDles](formats/s/sketch-paddles.md) | skp | raster | open tool |
 | ~2017 | [TileDB raster](formats/t/tiledb-raster.md) |  | scientific or geospatial | open tool |
-| ~2018 | [Atari 8-bit Atari FontMaker FN2](formats/a/atari-8-bit-atari-fontmaker-fn2.md) | fn2 | game graphics, sprite or bitmap font | open tool |
 | 2018 (draft) | [AVIF](formats/a/avif.md) | avif avifs | raster | library |
 | ~2018 | [Blackmagic BRAW](formats/b/blackmagic-braw.md) | braw | camera raw | nothing found |
 | 2018 | [Canon CR3](formats/c/canon-cr3.md) | cr3 | camera raw | library |
@@ -1747,12 +1747,14 @@
 
 - 3D Studio MAX scene preview: see [3DS Max thumbnail](formats/0-9/3ds-max-thumbnail.md)
 - 3D Virtual Studio: see [3D Construction Kit graphics](formats/0-9/3d-construction-kit-graphics.md)
+- AAIGrid: see [Arc/Info ASCII Grid](formats/a/arc-info-ascii-grid.md)
 - AB2I: see [AmiBlitz2 bitmap](formats/a/amiblitz2-bitmap.md)
 - ABC SnapGraphix: see [ABC SnapGraphics graph](formats/a/abc-snapgraphics-graph.md)
 - ACDSee Photo Document: see [ACDSee Image](formats/a/acdsee-image.md)
 - ACE: see [Aces200](formats/a/aces200.md)
 - ACR/NEMA 300: see [ACR-NEMA 1.0 / 2.0](formats/a/acr-nema-1-0-2-0.md)
 - ADEX ChromaGraph: see [ADEX IMG](formats/a/adex-img.md)
+- ADF: see [ArtWorx Data Format](formats/a/artworx-data-format.md)
 - AFLI: see [AFLI-Editor](formats/a/afli-editor.md)
 - AIRSAR compressed Stokes matrix: see [AIRSAR polarimetric](formats/a/airsar-polarimetric.md)
 - AIX: see [Adobe Illustrator Exchange](formats/a/adobe-illustrator-exchange.md)
@@ -1763,19 +1765,30 @@
 - ANSI animation: see [ANSIMation](formats/a/ansimation.md)
 - ANSI graphics: see [ANSI Art](formats/a/ansi-art.md)
 - ANSI/2: see [AN2](formats/a/an2.md)
+- AOB: see [Arabesque Professional vector drawing](formats/a/arabesque-professional-vector-drawing.md)
+- AOL ART: see [ART (AOL compressed image)](formats/a/art-aol-compressed-image.md)
 - APAC: see [AP*](formats/a/ap.md)
 - APAC: see [Apac3 APP](formats/a/apac3-app.md)
 - APD: see [AIPD](formats/a/aipd.md)
 - APF: see [Apple Preferred](formats/a/apple-preferred.md)
+- APF: see [Async Professional Fax](formats/a/async-professional-fax.md)
 - APT: see [Adaptive Prediction Trees](formats/a/adaptive-prediction-trees.md)
 - APX: see [Ability Office PhotoPaint](formats/a/ability-office-photopaint.md)
 - ARC Digitized Raster Graphics: see [ADRG](formats/a/adrg.md)
+- ARC/INFO GRID: see [Arc/Info Binary Grid](formats/a/arc-info-binary-grid.md)
+- ARF: see [ARF (Axon Raw Format)](formats/a/arf-axon-raw-format.md)
+- ARI: see [ARRIRAW](formats/a/arriraw.md)
+- ARN: see [ARN (Astronomical Research Network)](formats/a/arn-astronomical-research-network.md)
+- ART (Build): see [ART (Duke Nukem 3D)](formats/a/art-duke-nukem-3d.md)
+- ASE: see [Aseprite](formats/a/aseprite.md)
+- ASTC: see [ASTC file](formats/a/astc-file.md)
 - Abyss Engine Image: see [Abyss Engine AEI](formats/a/abyss-engine-aei.md)
 - Advanced Bitonal Compression: see [ABC (LEADTOOLS)](formats/a/abc-leadtools.md)
 - Advanced OCP Art Studio: see [Advanced Art Studio](formats/a/advanced-art-studio.md)
 - Aegis Draw 2000: see [Aegis Draw (Amiga)](formats/a/aegis-draw.md)
 - Aegis Draw Plus: see [Aegis Draw (Amiga)](formats/a/aegis-draw.md)
 - Alias Matte: see [Alias PIX](formats/a/alias-pix.md)
+- Allegro Sprite Editor: see [Aseprite](formats/a/aseprite.md)
 - Amiga colour font: see [Amiga bitmap font (strike)](formats/a/amiga-bitmap-font.md)
 - AmigaMetaFile: see [Amiga Metafile](formats/a/amiga-metafile.md)
 - AmiraMesh: see [Amira Mesh](formats/a/amira-mesh.md)
@@ -1786,20 +1799,28 @@
 - Any Point Any Color: see [Apac3 APP](formats/a/apac3-app.md)
 - Applause II picture: see [Applause Picture](formats/a/applause-picture.md)
 - Apple IIGS multi-palette: see [Apple Preferred](formats/a/apple-preferred.md)
+- Applix Bitmap: see [Applixware Bitmap](formats/a/applixware-bitmap.md)
 - Atari Falcon Fuckpaint (PI4, PI7, PI9): see [Extended DEGAS image](formats/e/extended-degas-image.md)
 - Avizo: see [Amira Mesh](formats/a/amira-mesh.md)
 - BRIK/HEAD: see [AFNI BRIK / HEAD](formats/a/afni-brik-head.md)
+- Blazing Paddles CHR: see [Atari 8-bit Blazing Paddles font / shapes](formats/a/atari-8-bit-blazing-paddles-font-shapes.md)
+- Blazing Paddles SHP: see [Atari 8-bit Blazing Paddles font / shapes](formats/a/atari-8-bit-blazing-paddles-font-shapes.md)
 - Bob Bank: see [AMOS Sprite Bank](formats/a/amos-sprite-bank.md)
+- Bodymovin: see [Lottie](formats/l/lottie.md)
 - Brooks format: see [Apple IIGS 3200-colour (3201 / SH3)](formats/a/apple-iigs-3200-colour.md)
+- Build engine tiles: see [ART (Duke Nukem 3D)](formats/a/art-duke-nukem-3d.md)
 - C64 GCD / MON hires: see [Giga Cad](formats/g/giga-cad.md)
 - C64 Pagefox: see [Printfox bitmap](formats/p/printfox-bitmap.md)
 - CALS Raster Type 4: see [JEDMICS C4](formats/j/jedmics-c4.md)
+- CIS/COD: see [Lightning Strike](formats/l/lightning-strike.md)
 - CSF: see [PCRaster map](formats/p/pcraster-map.md)
+- CUT: see [Atari 8-bit Cut Creator](formats/a/atari-8-bit-cut-creator.md)
 - Composite File Management System: see [Kai's Power Tools](formats/k/kai-s-power-tools.md)
 - Corel pattern preview: see [CorelDRAW](formats/c/coreldraw.md)
 - CorelFlow preview: see [Corel Gallery](formats/c/corel-gallery.md)
 - CsWare GDT: see [AGS engine GDT](formats/a/ags-engine-gdt.md)
 - DA1: see [AGS engine GDT](formats/a/ags-engine-gdt.md)
+- DAISY-DOT: see [Atari 8-bit Daisy-Dot font](formats/a/atari-8-bit-daisy-dot-font.md)
 - DDT: see [Age of Empires III DDT](formats/a/age-of-empires-iii-ddt.md)
 - DHGR: see [Apple II double hi-res screen dump](formats/a/apple-ii-double-hi-res-screen-dump.md)
 - DHR: see [Apple II double hi-res screen dump](formats/a/apple-ii-double-hi-res-screen-dump.md)
@@ -1809,16 +1830,31 @@
 - DatadiagramML: see [DataDiagrammingML](formats/d/datadiagrammingml.md)
 - Digital Camera Raw: see [Kodak DCR](formats/k/kodak-dcr.md)
 - Diskus YUV: see [Abekas YUV](formats/a/abekas-yuv.md)
+- Drawing Web Format: see [DWF](formats/d/dwf.md)
 - Dune AAI: see [AAI](formats/a/aai.md)
 - EDMICS C4: see [JEDMICS C4](formats/j/jedmics-c4.md)
 - EOSAT Fast Format: see [Landsat FAST-L7A](formats/l/landsat-fast-l7a.md)
+- EnvisionPC map: see [Atari 8-bit EnvisionPC](formats/a/atari-8-bit-envisionpc.md)
+- Esko ArtPro: see [ArtPro](formats/a/artpro.md)
+- Esri ASCII grid: see [Arc/Info ASCII Grid](formats/a/arc-info-ascii-grid.md)
+- Esri grid: see [Arc/Info Binary Grid](formats/a/arc-info-binary-grid.md)
 - FAST: see [Landsat FAST-L7A](formats/l/landsat-fast-l7a.md)
 - FIR: see [ANSI 381](formats/a/ansi-381.md)
+- FN2: see [Atari 8-bit Atari FontMaker FN2](formats/a/atari-8-bit-atari-fontmaker-fn2.md)
+- FNT: see [Atari 8-bit bitmap font (8x8)](formats/a/atari-8-bit-bitmap-font.md)
 - Finder icons file: see [Apple IIGS icon archive](formats/a/apple-iigs-icon-archive.md)
 - Finder.Icons: see [Apple IIGS icon archive](formats/a/apple-iigs-icon-archive.md)
+- Freelance Plus drawing: see [Lotus Freelance Graphics drawing](formats/l/lotus-freelance-graphics-drawing.md)
+- GED: see [Arts & Letters graphics file](formats/a/arts-letters-graphics-file.md)
+- Graphics 10: see [Atari 8-bit ANTIC / GTIA screen dump](formats/a/atari-8-bit-antic-gtia-screen-dump.md)
+- Graphics 11: see [Atari 8-bit ANTIC / GTIA screen dump](formats/a/atari-8-bit-antic-gtia-screen-dump.md)
+- Graphics 7: see [Atari 8-bit ANTIC / GTIA screen dump](formats/a/atari-8-bit-antic-gtia-screen-dump.md)
+- Graphics 8: see [Atari 8-bit ANTIC / GTIA screen dump](formats/a/atari-8-bit-antic-gtia-screen-dump.md)
+- Graphics 9: see [Atari 8-bit ANTIC / GTIA screen dump](formats/a/atari-8-bit-antic-gtia-screen-dump.md)
 - HD Photo: see [JPEG XR](formats/j/jpeg-xr.md)
 - HGB: see [Amstrad CPC HinterGrundBild](formats/a/amstrad-cpc-hintergrundbild.md)
 - HGR: see [Apple II lo-res / hi-res screen dump](formats/a/apple-ii-lo-res-hi-res-screen-dump.md)
+- ICC: see [ArtIcons icon collection](formats/a/articons-icon-collection.md)
 - IFUNC Image Memory: see [LabEye IM (IFUNC)](formats/l/labeye-im.md)
 - IM: see [LabEye IM (IFUNC)](formats/l/labeye-im.md)
 - IMG: see [KONTRON](formats/k/kontron.md)
@@ -1843,6 +1879,7 @@
 - JPEG 2000 compound image: see [JPM](formats/j/jpm.md)
 - JPEG Stereo: see [JPS](formats/j/jps.md)
 - JWIC: see [J Wavelet Image Codec](formats/j/j-wavelet-image-codec.md)
+- Johnson-Grace: see [ART (AOL compressed image)](formats/a/art-aol-compressed-image.md)
 - KDC: see [Kodak DC40/DC50/DC120 (KDC)](formats/k/kodak-dc40-dc50-dc120.md)
 - KEA: see [KEA image](formats/k/kea-image.md)
 - KLB: see [Keller Lab Block (KLB)](formats/k/keller-lab-block.md)
@@ -1858,9 +1895,12 @@
 - Krita document: see [Krita](formats/k/krita.md)
 - LDOG: see [Laughing Dog Screen Maker](formats/l/laughing-dog-screen-maker.md)
 - LI-FLIM: see [Lambert Instruments FLIM](formats/l/lambert-instruments-flim.md)
+- LWI: see [LightWork Image](formats/l/lightwork-image.md)
 - LZP: see [LazPaint](formats/l/lazpaint.md)
+- Layered Image File Format: see [LIFF](formats/l/liff.md)
 - Leica Image File Format: see [Leica LIF](formats/l/leica-lif.md)
 - Leica Object Format: see [Leica LOF / XLEF](formats/l/leica-lof-xlef.md)
+- Lotus PIC: see [Lotus 1-2-3 Chart](formats/l/lotus-1-2-3-chart.md)
 - MD GEL: see [Amersham Biosciences Gel](formats/a/amersham-biosciences-gel.md)
 - MSX2 YPIC: see [PIC (Yanagisawa)](formats/p/pic-yanagisawa.md)
 - MXPaint: see [Ability Photopaint APX](formats/a/ability-photopaint-apx.md)
@@ -1870,10 +1910,14 @@
 - Mode 5: see [Amstrad CPC mode 5 (CM5 + GFX)](formats/a/amstrad-cpc-mode-5.md)
 - Molecular Dynamics GEL: see [Amersham Biosciences Gel](formats/a/amersham-biosciences-gel.md)
 - NEC PC-88 VA PIC: see [PIC (Yanagisawa)](formats/p/pic-yanagisawa.md)
+- NLQ: see [Atari 8-bit Daisy-Dot font](formats/a/atari-8-bit-daisy-dot-font.md)
 - NTF: see [Knight Online FTN](formats/k/knight-online-ftn.md)
 - OCP Art Studio: see [Advanced Art Studio](formats/a/advanced-art-studio.md)
 - Object Bank: see [AMOS Sprite Bank](formats/a/amos-sprite-bank.md)
+- Openlab LIFF: see [LIFF](formats/l/liff.md)
+- PAA: see [ArmA PAA](formats/a/arma-paa.md)
 - PDS3: see [PDS](formats/p/pds.md)
+- PIC: see [Lotus 1-2-3 Chart](formats/l/lotus-1-2-3-chart.md)
 - PNM: see [PBM / PGM / PPM (Netpbm)](formats/p/pbm-pgm-ppm.md)
 - Pac.Pic.: see [AMOS Picture Bank](formats/a/amos-picture-bank.md)
 - Pixlet: see [Apple Pixlet still](formats/a/apple-pixlet-still.md)
@@ -1883,15 +1927,20 @@
 - RTS3: see [Age of Empires III DDT](formats/a/age-of-empires-iii-ddt.md)
 - Ricoh J6I: see [J6I](formats/j/j6i.md)
 - SCR: see [Amstrad CPC screen dump](formats/a/amstrad-cpc-screen-dump.md)
+- SGILOG: see [LogLuv TIFF](formats/l/logluv-tiff.md)
+- SGILOG24: see [LogLuv TIFF](formats/l/logluv-tiff.md)
 - SH3: see [Apple IIGS 3200-colour (3201 / SH3)](formats/a/apple-iigs-3200-colour.md)
 - SHR: see [Apple IIGS super hi-res screen dump](formats/a/apple-iigs-super-hi-res-screen-dump.md)
 - SLDY: see [3i SlideBook](formats/0-9/3i-slidebook.md)
 - SLP: see [Age of Empires Graphics File](formats/a/age-of-empires-graphics-file.md)
+- SS_SIF: see [ArtMaster88](formats/a/artmaster88.md)
 - SVS: see [Aperio SVS](formats/a/aperio-svs.md)
+- SXS: see [Atari 8-bit 16x16 font (SXS)](formats/a/atari-8-bit-16x16-font.md)
 - SlideBook SLD: see [3i SlideBook](formats/0-9/3i-slidebook.md)
 - SvPic: see [LdPic](formats/l/ldpic.md)
 - T.82: see [JBIG](formats/j/jbig.md)
 - T.88: see [JBIG2](formats/j/jbig2.md)
+- VLM: see [Ashlar-Vellum drawing](formats/a/ashlar-vellum-drawing.md)
 - VT100 animation: see [ANSIMation](formats/a/ansimation.md)
 - VectorDrawable: see [Android VectorDrawable](formats/a/android-vectordrawable.md)
 - Virtual Reality Studio: see [3D Construction Kit graphics](formats/0-9/3d-construction-kit-graphics.md)
@@ -1899,5 +1948,9 @@
 - Windows Media Photo: see [JPEG XR](formats/j/jpeg-xr.md)
 - XML for Visio: see [DataDiagrammingML](formats/d/datadiagrammingml.md)
 - Xara Flare: see [Xar (vector graphics)](formats/x/xar-vector-graphics.md)
+- YAL: see [Arts & Letters clip art library](formats/a/arts-letters-clip-art-library.md)
 - ZX Spectrum 3-frame RGB / tricolor: see [Tricolor RGB](formats/t/tricolor-rgb.md)
+- Zeiss LSM: see [LSM](formats/l/lsm.md)
+- disk label: see [Apple volume label image](formats/a/apple-volume-label-image.md)
 - iGrafx FlowCharter: see [ABC FlowCharter chart](formats/a/abc-flowcharter-chart.md)
+- vollabel: see [Apple volume label image](formats/a/apple-volume-label-image.md)

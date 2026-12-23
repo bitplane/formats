@@ -6,9 +6,9 @@ kinds: ["camera raw"]
 extensions: ["pxn"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "~1993"
-date_basis: "unsourced estimate"
+developers: ["Logitech", "Kodak"]
+first_released: "1995"
+date_basis: "sourced; year of the camera"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,33 +16,33 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["versions", "specification", "samples"]
 ---
 
 # Logitech Fotoman PXN
 
-No description yet.
+The raw picture file of the Logitech Fotoman Pixtura, a digital camera from 1995. The camera is a Kodak DC40 sold under Logitech's name.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins with `PXN`.
 
 ## Versions and variants
 
-None recorded yet.
+No versions were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| LibRaw | decodes the picture: recognised by "PXN"; its own size and decoder (kodak_radc_load_raw) |
+| [LibRaw](https://www.libraw.org/) and programs built on it | decodes the raw picture |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://www.libraw.org/supported-cameras>
+None found.
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Kodak DC40/DC50/DC120](../k/kodak-dc40-dc50-dc120.md): the same camera under Kodak's name, and the same packing
 
 ## Technical specification
 
-Not written yet.
+LibRaw unpacks it with the same routine as the Kodak DC40, called RADC. No description in words was found.
 
 ## Open questions and notes
 
@@ -68,3 +68,5 @@ None recorded yet.
 
 - Date: no source
 - [libraw: `src/metadata/identify.cpp`](https://github.com/LibRaw/LibRaw/blob/2dba47617082c23ac149d4840457c468f0f5e632/src/metadata/identify.cpp)
+- Date: [Digitalkameramuseum](https://www.digitalkameramuseum.de/en/cameras/item/logitech-fotoman-pixtura)
+- <https://camera-wiki.org/wiki/Kodak_DC40>

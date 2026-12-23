@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "samples"]
 ---
 
 # LaserData LDA
 
-No description yet.
+A scanned black-and-white page in a file called LaserData in XnView's format list. Who made it was not found.
 
 ## How to recognise it
 
-Not recorded yet.
+PNGCrushCS takes files that begin with `DC DC`.
 
 ## Versions and variants
 
-None recorded yet.
+No versions were found.
 
 ## What opens it
 
@@ -45,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found.
 
 ## Samples
 
@@ -57,15 +57,28 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+The only description found is the source of PNGCrushCS, a recent program that says it checked its files against XnView. A 512-byte header, little-endian:
+
+| Offset | Size | Field |
+|---|---|---|
+| 0 | 2 | `DC DC` |
+| 6 | 2 | height |
+| 8 | 2 | width |
+| 12 | 1 | compression: 0 none, 2 Group 3, 5 Group 4 |
+| 13 | 1 | bit order; not 0 means the highest bit comes first |
+| 16 | 2 + 2 | vertical and horizontal resolution |
+| 512 | | pixels |
+
+In uncompressed files a set bit is white.
 
 ## Open questions and notes
 
-None recorded yet.
+- The layout needs a second source.
+- TrID has no definition for it.
 
 ## Sources
 

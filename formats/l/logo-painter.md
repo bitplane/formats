@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["lp3"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["versions"]
 ---
 
 # Logo-Painter
 
-Logo-Painter is a graphics program for the Commodore 64.
+Large logos made of redefined characters, from Logo-Painter, a drawing program for the Commodore 64 from 1989.
 
 ## How to recognise it
 
-Names other tools give it: `Picasso 64 Image`.
+Begins with `00 18`, the load address, and is 4,098 or 4,174 bytes long.
 
 ## Versions and variants
 
-None recorded yet.
+RECOIL reads two sizes. It takes the colours from the file only in the longer one, and uses fixed colours for the other. Program versions 3 and 3+ are listed on CSDb.
 
 ## What opens it
 
@@ -41,18 +41,9 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [Logo-Painter v3](https://csdb.dk/release/?id=84141)
-- [Logo-Painter v3+](https://csdb.dk/release/?id=30050)
+No document was found. The layout comes from [RECOIL's source](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L11331).
 
 ## Samples
 
@@ -60,15 +51,22 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Logo-Painter v3](https://csdb.dk/release/?id=84141) and [v3+](https://csdb.dk/release/?id=30050) on CSDb. The site blocks automatic requests, so these pages were not opened.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL. The picture is 40 × 50 characters in the C64's multicolour mode, 320 × 400 pixels:
+
+| Offset | Size | Contents |
+|---|---|---|
+| 0 | 2 | load address `00 18` |
+| 2 | 2,000 | character numbers, 40 per row |
+| 2,045 | 4 | the four colours, used in the longer file only |
+| 2,050 | 2,048 | the shapes of 256 characters, 8 bytes each |
 
 ## Open questions and notes
 

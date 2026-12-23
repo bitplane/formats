@@ -1,12 +1,12 @@
 ---
 id: lightwork-image
 name: "LightWork Image"
-also_known_as: []
+also_known_as: ["LWI"]
 kinds: ["raster"]
 extensions: ["lwi"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Lightwork Design"]
 first_released: "~1992"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,15 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["lightWorkImage"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions"]
 ---
 
 # LightWork Image
 
-LightWork Image (.lwi) is a raster graphics format. It is apparently a CAD-related format associated with the software company Lightwork Design Ltd.
-
-The distinction, if any, between the words "LightWork", "Lightwork", "LightWorks", and "Lightworks" is undetermined.
+A picture file by Lightwork Design, a company in Sheffield founded in 1989 that makes 3D rendering software for other programs. IntelliCAD came with textures in this format.
 
 ## How to recognise it
 
@@ -34,29 +32,20 @@ Names other tools give it: `LightWork Image bitmap`, `Light Work Image :lwi:`.
 
 ## Versions and variants
 
-None recorded yet.
+No versions were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| wuimg | decodes the picture: unknown header fields refused |
+| wuimg | decodes the picture; refuses files with header fields it doesn't know |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [wuimg](https://codeberg.org/kaleido/wuimg)
-
 ## Documentation
 
-### More links
-
-- [Lightwork Design Ltd.](https://en.wikipedia.org/wiki/Lightwork_Design_Ltd.)
+No maker's document was found. The layout comes from [wuimg's source](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/lwi.c).
 
 ## Samples
 
@@ -70,11 +59,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+From wuimg; numbers are big-endian. After the signature text comes a list of fields, each with a type byte and a length byte: the tool, the source, the author, the copyright and the date, all as text. The picture field has the width and height, 4 bytes each. The pixels follow in red, green and blue, 8 bits each, packed with run lengths.
 
 ## Open questions and notes
 
@@ -86,3 +75,5 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/LightWork_Image), CC0
 - [wuimg: `src/lib/lwi.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/lwi.c)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 249
+- <https://en.wikipedia.org/wiki/Lightwork_Design_Ltd.>
+- [TrID definitions](https://mark0.net/soft-trid-deflist.html)

@@ -6,7 +6,7 @@ kinds: ["text or character art"]
 extensions: ["com"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Jeff Sloan", "Yardbird Software"]
 first_released: "1992"
 date_basis: "sourced"
 registry_ids:
@@ -16,15 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["laughingDogCOM"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Laughing Dog Screen Maker COM file
 
-Laughing Dog Screen Maker COM file is one of the formats that Laughing Dog Screen Maker (a text mode screen editor for DOS) can save to. See [Laughing Dog Screen Maker](../l/laughing-dog-screen-maker.md) for more information about the software.
-
-The COM file format is in the form of a [DOS COM](https://fileformats.archiveteam.org/wiki/DOS_executable_(.com)) file which, when executed, displays its contents in a simple viewer.
+A text screen that is also a DOS program, made by [Laughing Dog Screen Maker](../l/laughing-dog-screen-maker.md), a text screen editor for DOS. Running the `.com` file shows the screen.
 
 ## How to recognise it
 
@@ -40,7 +38,7 @@ Names other tools give it: `Laughing Dog COM`, `16bit DOS Laughing Dog Screen Ma
 
 ## Versions and variants
 
-None recorded yet.
+All known versions of the program seem to write the same file, according to the ArchiveTeam wiki.
 
 ## What opens it
 
@@ -50,16 +48,9 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- Laughing Dog Screen Maker: Refer to [Laughing Dog Screen Maker](../l/laughing-dog-screen-maker.md).
-- [deark](https://entropymine.com/deark/)
-
 ## Documentation
 
-None found yet.
+No document was found. The layout comes from [deark's source](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/bintext.c).
 
 ## Samples
 
@@ -70,21 +61,24 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+See [Laughing Dog Screen Maker](../l/laughing-dog-screen-maker.md). To write this kind of file, choose "Generate Source Code/Export" in the main menu.
 
 ## Related formats
 
-None recorded yet.
+- [Laughing Dog Screen Maker](../l/laughing-dog-screen-maker.md): the program's own file
 
 ## Technical specification
 
-Not written yet.
+From deark:
 
-What the ArchiveTeam wiki says:
+| Offset | Size | Field |
+|---|---|---|
+| 0 | 16 | `06 B4 0F CD 10 3C 07 74 06 B8 00 B8 EB 04 90 B8` |
+| 23 | 2 | address of the screen data; subtract 256 for the place in the file |
+| 66 | 1 | rows |
+| 68 | 1 | columns |
 
-### Discussion
-
-To save to COM file format, start by selecting "Generate Source Code/Export" from the main menu.
+The data is the usual PC text screen: a character byte and a colour byte for each place, not compressed. A screen of 80 × 25 makes a file of 4,091 bytes.
 
 ## Open questions and notes
 

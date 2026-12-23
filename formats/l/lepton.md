@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["lep", "ujg"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Dropbox"]
 first_released: "2016"
-date_basis: "sourced"
+date_basis: "sourced; announced 14 July 2016"
 registry_ids:
   just_solve: "Lepton"
   pronom: []
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # Lepton
 
-Lepton is a special-purpose compression algorithm and file format, developed by Dropbox. It only compresses [JPEG](../j/jpeg.md) files.
+Lepton packs an existing [JPEG](../j/jpeg.md) file about 22% smaller and can restore it exactly, byte for byte. Dropbox released it in July 2016 and no longer supports it; Microsoft has its own version of the program.
 
 ## How to recognise it
 
@@ -32,22 +32,25 @@ The lepton software appears to also support a format it calls "UJG", which start
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 1 | July 2016 | The only version number in Microsoft's source | [Dropbox](https://dropbox.tech/infrastructure/lepton-image-compression-saving-22-losslessly-from-images-at-15mbs), [Microsoft's source](https://github.com/microsoft/lepton_jpeg_rust/blob/main/lib/src/consts.rs) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ImageMagick | reads and writes, with conditions |
+| [lepton](https://github.com/dropbox/lepton) (Dropbox) | the original; packs and restores; no longer supported |
+| [lepton_jpeg_rust](https://github.com/microsoft/lepton_jpeg_rust) (Microsoft) | packs and restores the same format |
+| ImageMagick | calls the `lepton` program if it is installed |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-### More links
-
-- [Lepton announcement](https://blogs.dropbox.com/tech/2016/07/lepton-image-compression-saving-22-losslessly-from-images-at-15mbs/)
-- [GitHub repository](https://github.com/dropbox/lepton)
+- [Dropbox announcement](https://dropbox.tech/infrastructure/lepton-image-compression-saving-22-losslessly-from-images-at-15mbs), which explains how it works
+- [Dropbox repository](https://github.com/dropbox/lepton)
+- [Microsoft repository](https://github.com/microsoft/lepton_jpeg_rust)
 
 ## Samples
 
@@ -59,11 +62,21 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [JPEG](../j/jpeg.md): what it holds
 
 ## Technical specification
 
-Not written yet.
+From Microsoft's source and Dropbox's article:
+
+| Offset | Size | Field |
+|---|---|---|
+| 0 | 2 | `CF 84`, the Greek letter tau in UTF-8 |
+| 2 | 1 | version, 1 |
+| 3 | 1 | `Z` for baseline, `X` for progressive JPEG |
+| 4 | 1 | number of parts that can be unpacked side by side |
+| 8 | 12 | which program version wrote it, and other notes |
+
+The picture stays in JPEG's 8 × 8 blocks. Each number is guessed from the blocks around it, and packed with the arithmetic coder from VP8.
 
 ## Open questions and notes
 
@@ -74,3 +87,5 @@ Not written yet.
 - Date: <http://fileformats.archiveteam.org/wiki/Lepton>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Lepton), CC0
 - [im: `config/delegates.xml.in`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/config/delegates.xml.in)
+- <https://dropbox.tech/infrastructure/lepton-image-compression-saving-22-losslessly-from-images-at-15mbs>
+- [lepton_jpeg_rust: `lepton_header.rs`](https://github.com/microsoft/lepton_jpeg_rust/blob/main/lib/src/structs/lepton_header.rs)

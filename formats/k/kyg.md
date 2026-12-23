@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["kyg"]
 mime_types: []
 platforms: ["FM Towns"]
-developers: []
-first_released: "?1995"
-date_basis: "unsourced estimate"
+developers: ["Kyss"]
+first_released: "1992"
+date_basis: "sourced; date in the author's source code, 28 February 1992"
 registry_ids:
   just_solve: "KYG"
   pronom: []
@@ -16,40 +16,36 @@ registry_ids:
   loc: []
   dexvert: ["kyssKYG"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: []
 ---
 
 # KYG
 
-KYG is an image file format found on the FM Towns computers.
+A picture format by a programmer or group called Kyss for the FM Towns computers. wuimg's author knows it from one slide show program.
 
 ## How to recognise it
+
+Files begin with `KYGformat ver`, then `.0.10` and a line end in the known version.
 
 Names other tools give it: `KYG bitmap`.
 
 ## Versions and variants
 
-None recorded yet.
+Only version 0.10 is known, dated 28 February 1992 in the author's source.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| abydosconvert | decodes the picture |
-| wuimg | decodes the picture: a full decoder |
+| wuimg | a full decoder |
+| [abydos](http://snisurset.net/code/abydos/) | decodes the picture |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [abydos](http://snisurset.net/code/abydos/)
-
 ## Documentation
 
-C code that describes and parses this format: <https://gist.github.com/Sembiance/2ee395b8d3ebf5e6bfce12918c6aceb4>
+- [`kygload.c`](https://gist.github.com/Sembiance/2ee395b8d3ebf5e6bfce12918c6aceb4): the author's own reader in C, with notes in Japanese
 
 ## Samples
 
@@ -61,17 +57,27 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+Numbers are little-endian:
 
-What the ArchiveTeam wiki says:
+| Offset | Size | Field |
+|---|---|---|
+| 0 | 20 | `KYGformat ver.0.10` and a line end |
+| 20 | 80 | message |
+| 100 | 1 | end of the message |
+| 102 | 2 + 2 | width, height |
+| 106 | 2 + 2 | position on screen |
+| 112 | 4 | length of the packed data |
+| 116 | 2 | type: 0 plain, 1 packed |
+| 118 | 2 | number of colours, 32,768 |
+| 132 | | pixels |
 
-### Format
+The author's source calls the header 128 bytes, but the compiler added gaps, so it is 132.
 
-Files start with ASCII `KYGformat ver`
+A pixel has 5 bits each of green, red and blue, in that order, below one spare bit. Packed data mixes new pixels with copies from the line above, up to a few pixels to the side. Each can have a repeat count.
 
 ## Open questions and notes
 

@@ -1,12 +1,12 @@
 ---
 id: ldpic
 name: "LdPic"
-also_known_as: []
+also_known_as: ["SvPic"]
 kinds: ["raster"]
 extensions: ["bbg"]
 mime_types: []
 platforms: ["BBC Micro"]
-developers: []
+developers: ["David Acton", "Bruce Smith"]
 first_released: "1986"
 date_basis: "sourced"
 registry_ids:
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["ldpic"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # LdPic
 
-LdPic and SvPic were graphics program for the BBC Micro. Originally published in the October 1986 issue of Acorn User magazine.
+A packed BBC Micro screen, saved by the SvPic program and loaded by LdPic. Both were by David Acton and Bruce Smith and were published in the October 1986 issue of Acorn User magazine.
 
 ## How to recognise it
 
-Not recorded yet.
+RECOIL checks for no signature. The first byte is the number of bits per value (1 to 8) and the second is the BBC screen mode.
 
 ## Versions and variants
 
-None recorded yet.
+No versions were found.
 
 ## What opens it
 
@@ -40,17 +40,9 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- <https://nerdoftheherd.com/projects/libbeebimage/ldpic/>
+- [LdPic / SvPic file format](https://nerdoftheherd.com/projects/libbeebimage/ldpic/) by Matt Robinson, worked out from the program
 
 ## Samples
 
@@ -58,15 +50,25 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+The source code is in Acorn User, issue 51, October 1986, pages 126 to 128.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+The file is a stream of bits, not bytes, and the bits of each number are in reverse order.
+
+| Bits | Field |
+|---|---|
+| 8 | bits per value |
+| 8 | screen mode; RECOIL reads 0, 1, 2, 4 and 5 |
+| 64 | 16 colours, 4 bits each, colour 15 first |
+| 8 | step between bytes in screen memory |
+| 8 | bits per repeat count |
+
+Then, over and over: a 1 bit, a count and a value, or a 0 bit and a single value. Bytes are not stored in order. They are written a "step" apart, going back to the top when the end is reached.
 
 ## Open questions and notes
 
@@ -77,3 +79,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/LdPic>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/LdPic), CC0
 - [recoil: `recoil.fu` line 5662](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L5662)
+- <https://nerdoftheherd.com/projects/libbeebimage/ldpic/>

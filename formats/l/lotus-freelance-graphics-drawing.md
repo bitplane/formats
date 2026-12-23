@@ -1,12 +1,12 @@
 ---
 id: lotus-freelance-graphics-drawing
 name: "Lotus Freelance Graphics drawing"
-also_known_as: []
+also_known_as: ["Freelance Plus drawing"]
 kinds: ["vector"]
 extensions: ["drw"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS", "OS/2", "Windows"]
+developers: ["Lotus Development", "Graphic Communications"]
 first_released: "~1986"
 date_basis: "sourced"
 registry_ids:
@@ -16,42 +16,42 @@ registry_ids:
   loc: []
   dexvert: ["unsupported"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["versions", "specification", "samples", "reverse engineering"]
 ---
 
 # Lotus Freelance Graphics drawing
 
-No description yet.
+A drawing from Freelance, a program for business charts and slides. Lotus got it by buying Graphic Communications Inc. in 1986.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins with `07 00`, then `gwtree`, a zero and `(`.
+
+Names other tools give it: `Freelance Graphics Drawing`.
 
 ## Versions and variants
 
-None recorded yet.
+No list was found.
 
 ## What opens it
 
-No open reader for the full picture was found.
+No open reader was found.
 
 | Program | What it does |
 |---|---|
-| Oracle Outside In / Dynamic Converter (commercial) | needs a closed or Windows-only part: lists Freelance 1.0 and 2.0 for OS/2 and Windows |
-| Oracle Outside In (commercial SDK) | needs a closed or Windows-only part: Freelance for Windows to Millennium 9.6 and OS/2 to 2.0; presentations, .DRW not named |
-| Freelance Graphics 9.6 (exports PowerPoint) | original program: LibreOffice and OpenOffice have open requests, no importer |
+| Freelance Graphics | the original; later versions can save PowerPoint files |
+| Oracle Outside In (sold to companies) | lists Freelance for Windows up to Millennium 9.6 and for OS/2 up to 2.0. It means presentations; `.drw` is not named |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/Lotus_Freelance_Graphics>
-- Notes: IBM's support library lists a "Freelance Plus 3X/4X Metafile Formats" document
+None found about `.drw`. IBM's [Freelance support files](https://public.dhe.ibm.com/software/lotus/desktop/Freelance/dos/utils/) are only tools.
 
 ## Samples
 
-None recorded yet.
+None found.
 
 ## Original software
 
@@ -63,11 +63,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- Freelance also has presentations (`.prz`), templates (`.mas`) and a text metafile (`.gmf`), all known to TrID
 
 ## Technical specification
 
-Not written yet.
+Not known.
 
 ## Open questions and notes
 
@@ -80,3 +80,4 @@ None recorded yet.
 - <https://pptfaq.com/FAQ00345_Converting_from_Freelance_to_PowerPoint.htm>
 - <https://public.dhe.ibm.com/software/lotus/desktop/Freelance/dos/utils>
 - <https://archive.org/details/lotusfreelancegraphics1.0forwindows1.0199110english3.51>
+- [TrID definitions](https://mark0.net/soft-trid-deflist.html)

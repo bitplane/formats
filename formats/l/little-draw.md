@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["ldw"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Shachar Greenberg", "Eyal Mush"]
 first_released: "~1996"
 date_basis: "sourced"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["reverse engineering"]
 ---
 
 # Little Draw
 
-Little Draw is a raster graphics editor for DOS, developed by Shachar Greenberg and Eyal Mush. It has a native .LDW graphics format.
+The picture file of Little Draw, a paint program for DOS by Shachar Greenberg and Eyal Mush.
 
 ## How to recognise it
 
@@ -30,40 +30,31 @@ LDW files start with ASCII "`LDRAW`", then 3 characters for the format version: 
 
 ## Versions and variants
 
-None recorded yet.
+Only "96a" is known; the version is written in the file. A Simtel list dates the program's package 7 December 1996.
 
 ## What opens it
 
-No open reader for the full picture was found.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Little Draw v1.0-beta](http://cd.textfiles.com/simtel/stmsdos9709/disk1/DISC1/GRAPHICS/LDRAW10B.ZIP)
-
-The distribution includes some example LDW files, information about the LDW format (README.DOC, "Programmers manual" section), and a simple LDW viewer with source code.
+No reader other than the program's own was found. Its package includes a small viewer with source code.
 
 ## Documentation
 
-- Notes: in the program's own documentation, LDRAW10B.ZIP
+- The "Programmers manual" section of `README.DOC` in the [program's package](http://cd.textfiles.com/simtel/stmsdos9709/disk1/DISC1/GRAPHICS/LDRAW10B.ZIP) describes the format, according to the ArchiveTeam wiki. It was not opened in this pass.
 
 ## Samples
 
-- example files in LDRAW10B.ZIP
+- Example files are in the [program's package](http://cd.textfiles.com/simtel/stmsdos9709/disk1/DISC1/GRAPHICS/LDRAW10B.ZIP)
 
 ## Original software
 
-- Little Draw 1.0 beta; DOS; full program, with viewer source
-- Best starting point available: a program that writes it
+- [Little Draw 1.0 beta](http://cd.textfiles.com/simtel/stmsdos9709/disk1/DISC1/GRAPHICS/LDRAW10B.ZIP) for DOS. It writes the format.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+Not written yet. A description by the authors exists; see Documentation.
 
 ## Open questions and notes
 
@@ -74,3 +65,4 @@ Not written yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/Little_Draw>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Little_Draw), CC0
+- [Simtel index](http://cd.textfiles.com/simtel/stmsdos9709/disk1/DISC1/GRAPHICS/00_INDEX.TXT)

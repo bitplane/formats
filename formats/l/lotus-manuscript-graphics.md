@@ -6,7 +6,7 @@ kinds: ["vector"]
 extensions: ["bit", "rle"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Lotus Development"]
 first_released: "~1986"
 date_basis: "sourced"
 registry_ids:
@@ -16,45 +16,40 @@ registry_ids:
   loc: []
   dexvert: ["lotusManuscriptGraphic"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Lotus Manuscript graphics
 
-Lotus Manuscript was a word processor for DOS. It apparently had native .BIT and .RLE raster graphics formats.
+Black-and-white pictures for Lotus Manuscript, a word processor for DOS first released in 1986. There is a plain kind (`.bit`) and a packed kind (`.rle`).
 
 ## How to recognise it
 
-Names other tools give it: `Lotus Manuscript bitmap`, `Lotus Manuscript bitmap (Alt)`, `deark: lotus_mscr`.
+Begins with `B` (plain) or `R` (packed). TrID looks for `BH`, where the second byte is part of the resolution.
+
+Names other tools give it: `Lotus Manuscript bitmap`.
 
 ## Versions and variants
 
-None recorded yet.
+No versions were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture: marked experimental; plain and run-length two-tone pictures |
+| deark | decodes both kinds; marked experimental |
+| [The Graphics Link Plus 2.00a](http://cd.textfiles.com/microhaus/mhblackbox3/GRPHUTIL/TGLPLUS.ZIP) (DOS) | reads and writes the plain kind |
+| [ART2WP 1.7](http://cd.textfiles.com/psl/pslmonthly25/words/dos/gr_tools/art2wp.com) (DOS) | writes both kinds |
+| [PixEdit](http://www.pixedit.com/) (Windows) | claims to read the plain kind |
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [The Graphics Link Plus v2.00a](http://cd.textfiles.com/microhaus/mhblackbox3/GRPHUTIL/TGLPLUS.ZIP) - DOS utility that can read and write BIT format
-- [ART2WP v1.7](http://cd.textfiles.com/psl/pslmonthly25/words/dos/gr_tools/art2wp.com) - DOS utility that can write BIT and RLE formats
-- [ART2WP v2.1](http://cd.textfiles.com/californiacollect/his029/art2wp21.zip) (RLE support seems broken in this version)
-- [PixEdit/PixView](http://www.pixedit.com/) - Commercial software that [claims to read](http://www.pixedit.com/media/6527/scanned-document-and-image-file-formats.pdf) .BIT format
-- [deark](https://entropymine.com/deark/)
+This comes from the tools' own documentation, deark's source and the ArchiveTeam wiki. No files have been opened to test it.
 
 ## Documentation
 
-### More links
+No maker's document was found.
 
-- [Lotus Manuscript](https://en.wikipedia.org/wiki/Lotus_Manuscript)
+- [Wikipedia: Lotus Manuscript](https://en.wikipedia.org/wiki/Lotus_Manuscript)
 
 ## Samples
 
@@ -66,13 +61,9 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
-
-Not written yet.
-
-What the ArchiveTeam wiki says:
 
 ### File structure
 

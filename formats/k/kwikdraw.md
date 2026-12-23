@@ -6,7 +6,7 @@ kinds: ["vector"]
 extensions: ["kwk"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Paul Schimpf"]
 first_released: "1992"
 date_basis: "sourced"
 registry_ids:
@@ -16,59 +16,38 @@ registry_ids:
   loc: []
   dexvert: ["kwikDrawDrawing"]
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["specification", "reverse engineering"]
 ---
 
 # KwikDraw
 
-KwikDraw is a vector graphics editor for Windows, developed by Paul Schimpf. It has a native .kwk file format.
-
-Versions 1.x-2.x are for Windows 3.x.
-
-Version 3.0 was a significant rewrite, and the .kwk format was completely changed. The 3.x versions possibly only work on 32-bit Windows, even though they are Windows 3.x programs (?!).
+The drawing file of KwikDraw, a small vector drawing program for Windows by Paul Schimpf. The file changed completely in version 3.0.
 
 ## How to recognise it
 
-KWK v1.x-v2.x files start with an ASCII identification string that begins "`KwikDraw`". The full string is version-specific; an example is "`KwikDraw v1.4, (c)1991-93`".
-
-v3.x: (TODO)
+- Versions 1 and 2 start with text naming the program, for example `KwikDraw v1.4, (c)1991-93`.
+- Version 3 starts `00 00`, with `CKwik` at offset 184.
 
 Names other tools give it: `KwikDraw drawing`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 1.x | 1992 | Starts with a line of text; Windows 3.x | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/KwikDraw) |
+| 2.x | not found | Still a line of text | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/KwikDraw) |
+| 3.x | 1996 | New file layout after a rewrite | [archive.org](https://archive.org/details/KDRAW300_ZIP), [TrID](https://mark0.net/soft-trid-deflist.html) |
 
 ## What opens it
 
-No open reader for the full picture was found.
-
-| Program | What it does |
-|---|---|
-| kwikDraw (run by dexvert, win7) | original program |
-| kwikDraw130 (run by dexvert, win7) | original program |
-
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- KwikDraw
-  - [v1.00](http://cd.textfiles.com/garbo/PC/WIN3/GRAPHICS/KWIKDRAW.ZIP)
-  - [v1.10b](http://cd.textfiles.com/eagleeye/WIN_UT_2/KWIKDRAW.ZIP)
-  - [v1.30f](http://cd.textfiles.com/eagleeye/WIN_UT_2/KWDRW130.ZIP)
-  - [v1.40](http://cd.textfiles.com/cica/cica9404/WIN3/DESKTOP/KDRAW140.ZIP)
-  - [v2.02](http://cd.textfiles.com/cica/cica9608/disk2/DISC2/GRAPHICS/KDRAW202.ZIP)
-  - [v3.01](http://cd.textfiles.com/pslv5nv09/WORDS/WIN/DRAWING/KDRAW301.ZIP) (also [here](https://www.sac.sk/download/graph/kdraw301.zip))
-  - v3.02 - May be downloaded from the [archived website](https://web.archive.org/web/20201026222917/https://sites.google.com/site/pschimpf99/home/software/kwikdraw).
+No reader other than KwikDraw was found.
 
 ## Documentation
 
 ### More links
 
-- [KwikDraw website](https://sites.google.com/site/pschimpf99/home-page-for-paul-h-schimpf/software-projects/kwikdraw)
+- [KwikDraw website](https://sites.google.com/site/pschimpf99/home-page-for-paul-h-schimpf/software-projects/kwikdraw) (dead link, no archived copy found)
 - [Archived copy of website](https://web.archive.org/web/20201026222917/https://sites.google.com/site/pschimpf99/home/software/kwikdraw)
 
 ## Samples
@@ -77,14 +56,15 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-- KwikDraw 1.30, 1.40 and 3.00; Windows 16-bit; full program, freeware
-- Where: versions 1.30 and 1.40 in dexvert's repository (os/aux/winxp/app); KwikDraw v3.00 on archive.org
-- Exports: prints to PostScript, which dexvert's script turns into PDF
-- Best starting point available: a program that writes it
+KwikDraw itself; it writes the format.
+
+- [1.00](http://cd.textfiles.com/garbo/PC/WIN3/GRAPHICS/KWIKDRAW.ZIP), [1.10b](http://cd.textfiles.com/eagleeye/WIN_UT_2/KWIKDRAW.ZIP), [1.30f](http://cd.textfiles.com/eagleeye/WIN_UT_2/KWDRW130.ZIP), [1.40](http://cd.textfiles.com/cica/cica9404/WIN3/DESKTOP/KDRAW140.ZIP)
+- [2.02](http://cd.textfiles.com/cica/cica9608/disk2/DISC2/GRAPHICS/KDRAW202.ZIP)
+- [3.00](https://archive.org/details/KDRAW300_ZIP), [3.01](http://cd.textfiles.com/pslv5nv09/WORDS/WIN/DRAWING/KDRAW301.ZIP), and 3.02 on the [author's archived page](https://web.archive.org/web/20201026222917/https://sites.google.com/site/pschimpf99/home/software/kwikdraw)
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
@@ -101,3 +81,5 @@ Not written yet.
 - [dexvert: `src/format/image/kwikDrawDrawing.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/kwikDrawDrawing.js)
 - [dexvert: `src/program/image/kwikDraw.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/program/image/kwikDraw.js)
 - <https://archive.org/details/KDRAW300_ZIP>
+- [TrID definitions](https://mark0.net/soft-trid-deflist.html)
+- <https://web.archive.org/web/20201026222917/https://sites.google.com/site/pschimpf99/home/software/kwikdraw>

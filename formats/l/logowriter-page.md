@@ -6,9 +6,9 @@ kinds: ["raster and vector"]
 extensions: ["lwr"]
 mime_types: []
 platforms: ["LogoWriter, DOS"]
-developers: []
-first_released: "~1986"
-date_basis: "unsourced estimate"
+developers: ["Logo Computer Systems"]
+first_released: "1986"
+date_basis: "sourced; date of the reference guide on archive.org"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,48 +16,47 @@ registry_ids:
   loc: []
   dexvert: ["logoWriterPage"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
+status: researched
+needs: ["versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # LogoWriter page
 
-No description yet.
+A page from LogoWriter, a program by Logo Computer Systems that let children write and program in the Logo language. A page can hold text, a drawing and program code.
 
 ## How to recognise it
 
-Not recorded yet.
+Has `2F 02` at offset 4 and the text `MS-DOS Logowriter 2.0page` at offset 16.
+
+Names other tools give it: `Logo Writer page (v2.0)`.
 
 ## Versions and variants
 
-None recorded yet.
+Only version 2.0 for DOS is known from the file itself.
 
 ## What opens it
 
-No open reader for the full picture was found.
+No reader was found.
 
 ## Documentation
 
-None found yet.
+None found about the file.
 
 ## Samples
 
-- TrID's definition was made from 85 files
+None found.
 
 ## Original software
 
-- LogoWriter; DOS
-- Where: the reference guide is on archive.org; no copy of the DOS program was found by title
-- Best starting point available: nothing found yet
-- Remark: only the reference guide was found
+No copy of the DOS program was found. The [reference guide](https://archive.org/details/logowriter_reference_guide) is on archive.org.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+Not known.
 
 ## Open questions and notes
 
@@ -69,3 +68,4 @@ Not written yet.
 - Date: no source
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Logo Writer page (v2.0))
 - <https://archive.org/details/logowriter_reference_guide>
+- Date: <https://archive.org/details/logowriter_reference_guide>

@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["leo"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # Larka Edytor Obiekt
 
-Larka Edytor Obiekt is a graphics program for the Atari line of computers.
+A set of tiles from Larka Edytor Obiekt, a graphics program for the Atari 8-bit computers.
 
 ## How to recognise it
 
-Not recorded yet.
+By the extension and the exact size of 2,580 bytes. RECOIL checks for no signature.
 
 ## Versions and variants
 
-None recorded yet.
+No versions were found.
 
 ## What opens it
 
@@ -40,15 +40,9 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-None found yet.
+No document was found. The layout comes from [RECOIL's source](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L18557).
 
 ## Samples
 
@@ -64,11 +58,18 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL. The picture is 32 × 8 characters, 256 × 64 pixels:
+
+| Offset | Size | Contents |
+|---|---|---|
+| 0 | 2,048 | two character sets, used on alternate rows |
+| 2,048 | 512 | character numbers, stored in an interleaved order |
+| 2,560 | 5 | Atari colour registers |
+| 2,565 | 15 | colours as red, green and blue; RECOIL ignores them |
 
 ## Open questions and notes
 
-None recorded yet.
+- No date or author was found in the ArchiveTeam wiki, dexvert or RECOIL.
 
 ## Sources
 

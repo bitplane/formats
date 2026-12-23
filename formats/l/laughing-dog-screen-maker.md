@@ -1,12 +1,12 @@
 ---
 id: laughing-dog-screen-maker
 name: "Laughing Dog Screen Maker"
-also_known_as: []
+also_known_as: ["LDOG"]
 kinds: ["text or character art"]
 extensions: ["dog"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Jeff Sloan", "Yardbird Software"]
 first_released: "1992"
 date_basis: "sourced"
 registry_ids:
@@ -16,15 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["laughingDog"]
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["specification", "reverse engineering"]
 ---
 
 # Laughing Dog Screen Maker
 
-Laughing Dog Screen Maker (sometimes abbreviated LDOG) is a character graphics screen editor for DOS. It was developed by Jeff Sloan and Yardbird Software.
-
-It can save or export to a number of formats, including its native .DOG format (described in this article), and its [self-displaying COM format](../l/laughing-dog-screen-maker-com-file.md).
+The text screen file of Laughing Dog Screen Maker, a text screen editor for DOS by Jeff Sloan and Yardbird Software. The program can also save a [`.com` file that shows itself](../l/laughing-dog-screen-maker-com-file.md).
 
 ## How to recognise it
 
@@ -32,30 +30,15 @@ More research may be needed. DOG files usually start with bytes `ea 03 50 19 00 
 
 ## Versions and variants
 
-None recorded yet.
+No versions of the file were found. Program versions 1.00, 1.11 and 1.14 are known.
 
 ## What opens it
 
-No open reader for the full picture was found.
-
-| Program | What it does |
-|---|---|
-| laughingDog (run by dexvert, dos) | original program |
-
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- Laughing Dog Screen Maker
-  - v1.00: [LDOG100.ARJ](http://cd.textfiles.com/mhblackbox4/ANSI/LDOG100.ARJ)
-  - v1.11: [ldog111.zip](http://cd.textfiles.com/pier01/007a/ldog111.zip)
-  - v1.14: [LDOG114.ZIP](http://cd.textfiles.com/psl/pslv2nv06/PRGMMING/DOS/GEN_VID/LDOG114.ZIP)
+No reader other than the program itself was found.
 
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
@@ -65,13 +48,13 @@ None found yet.
 
 ## Original software
 
-- LDOG 1.00, 1.11 and 1.14; DOS; shareware
-- Where: the program folder LAUGHDOG is in dexvert's repository; LDOG 1.00, 1.11 and 1.14 at textfiles.com
-- Best starting point available: a program that writes it
+The program writes the format.
+
+- [1.00](http://cd.textfiles.com/mhblackbox4/ANSI/LDOG100.ARJ), [1.11](http://cd.textfiles.com/pier01/007a/ldog111.zip), [1.14](http://cd.textfiles.com/psl/pslv2nv06/PRGMMING/DOS/GEN_VID/LDOG114.ZIP); shareware
 
 ## Related formats
 
-None recorded yet.
+- [Laughing Dog COM file](../l/laughing-dog-screen-maker-com-file.md)
 
 ## Technical specification
 

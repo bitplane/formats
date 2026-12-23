@@ -1,11 +1,11 @@
 ---
 id: lotus-1-2-3-chart
 name: "Lotus 1-2-3 Chart"
-also_known_as: []
+also_known_as: ["Lotus PIC", "PIC"]
 kinds: ["vector"]
 extensions: ["pic"]
 mime_types: []
-platforms: []
+platforms: ["DOS"]
 developers: ["Lotus Software"]
 first_released: "~1983"
 date_basis: "sourced"
@@ -16,33 +16,23 @@ registry_ids:
   loc: []
   dexvert: ["lotusChart"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Lotus 1-2-3 Chart
 
-Lotus 1-2-3 Chart, or Lotus PIC, is a vector graphics format associated with [Lotus 1-2-3](https://fileformats.archiveteam.org/wiki/Lotus_1-2-3) and associated program PrintGraph. Based on Lotus Picture Description Language.
+A chart saved by the Lotus 1-2-3 spreadsheet so that a second program, PrintGraph, could print it. It is a short list of drawing commands.
 
 ## How to recognise it
 
-Known Lotus PIC files begin with 16 bytes `01 00 00 00 01 00 08 00 44 00 00 00 00 0c 7f 09 06`. The significance of these byte values is not known. The last four bytes may equal the width and height minus one.
-
-[Ed. note: The Encyclopedia of Graphics File Formats appears to have an error: It says there are three 0x00 bytes after the 0x44 byte, when there probably should be four.]
-
-All PIC files start with the 16 byte header and end with opcode 6nh, this terminates the interpretation of the PDL instructions. The variable n represents the lower order four bits of the opcode byte, and can be any value.
-
-PIC files can be device specific on how they are interpreted.
+Known files begin with `01 00 00 00 01 00 08 00 44 00 00 00 00 0C 7F 09 06`. This is 17 bytes; the last one may already be the first drawing command. The Encyclopedia of Graphics File Formats prints one zero too few.
 
 Names other tools give it: `Lotus Picture`.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| Lotus 1-2-3 Chart | not given | [x-fmt/82](https://pronom.nationalarchives.gov.uk/x-fmt/82) |
+No versions were found. PRONOM lists it as [x-fmt/82](https://pronom.nationalarchives.gov.uk/x-fmt/82). Later versions of 1-2-3 also used [CGM](../c/cgm.md).
 
 ## What opens it
 
@@ -74,11 +64,25 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [CGM](../c/cgm.md): what 1-2-3 used later
 
 ## Technical specification
 
-Not written yet.
+After the header, numbers are 16 bits, high byte first, and 0,0 is the lower left corner. Charts are 3,200 wide and 2,311 high.
+
+| Byte | Command | Data |
+|---|---|---|
+| `B0`–`BF` | choose a colour | in the low half of the byte |
+| `A0` | move | x, y |
+| `A2` | draw a line | x, y |
+| `30` | filled shape | number of points less one, then the points |
+| `D0` | filled shape with an outline | the same |
+| `AC` | character size | x, y |
+| `A7` | font | 0 or 1 |
+| `A8` | text | one byte for position and turning, then the text and a zero |
+| `60`–`6F` | end | |
+
+This joins two accounts that agree: Jim Kyle's notes from March 1984 and the Encyclopedia of Graphics File Formats.
 
 ## Open questions and notes
 
@@ -90,3 +94,5 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Lotus_1-2-3_Chart), CC0
 - [abydos' format list](http://snisurset.net/code/abydos/)
 - [dexvert: `src/format/image/lotusChart.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/lotusChart.js)
+- <http://sunsite.icm.edu.pl/ftp/pub/coast/msdos/lotus123/picfile.txt>
+- <https://www.fileformat.info/format/lotuspic/egff.htm>

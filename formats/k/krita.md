@@ -54,7 +54,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ### More links
 
 - [Krita website](https://krita.org/)
-  - [Krita History](https://krita.org/about/history/)
+  - [Krita History](https://krita.org/about/history/) ([archived copy](https://web.archive.org/web/20141214231330/https://krita.org/about/history/))
   - [KRITA Documentation: *.kra](https://docs.krita.org/*.kra) - Very minimal information about the .kra format
 - [Krita](https://en.wikipedia.org/wiki/Krita)
 

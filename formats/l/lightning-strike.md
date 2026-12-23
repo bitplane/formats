@@ -1,12 +1,12 @@
 ---
 id: lightning-strike
 name: "Lightning Strike"
-also_known_as: []
+also_known_as: ["CIS/COD"]
 kinds: ["raster"]
 extensions: ["cod"]
 mime_types: ["image/cis-cod"]
 platforms: []
-developers: []
+developers: ["Infinop", "Computer and Information Sciences"]
 first_released: "<=1996"
 date_basis: "sourced"
 registry_ids:
@@ -16,51 +16,43 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["specification", "reverse engineering"]
 ---
 
 # Lightning Strike
 
-Lightning Strike is a [wavelet-compressed](https://fileformats.archiveteam.org/wiki/Wavelet_compression) raster image format, and associated software, developed by Infinop, Inc.
+A lossy picture format by Infinop, meant for web pages in the mid-1990s. It packs pictures with [wavelets](https://fileformats.archiveteam.org/wiki/Wavelet_compression). Browsers needed a plug-in to show it. The satellite pictures on the German D-Sat 1 disc use it too.
 
 ## How to recognise it
 
-Files apparently begin with the ASCII signature "`CIS`".
+Files begin with `CIS`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 2.3, 2.4, 2.5, 3.0 | 1996 and later | Four versions of the file are known | [CIS/COD site](https://cod.igada.de/documentation.html) |
+
+The version of the program is not always the same as the version of the file.
 
 ## What opens it
 
-No open reader for the full picture was found.
+No open reader was found.
 
 | Program | What it does |
 |---|---|
-| Infinop Java applet NEWJAVA.ZIP | partial: opens some but not all version 3.0 images |
-| LSIC 2.5 / 2.6 (Windows) and Netscape plug-ins 1.7 to 3.1.3 | original program: LSIC reads COD and writes BMP or TGA |
+| Lightning Strike Image Compressor 2.5 and 2.6 (Windows) | the maker's own: reads and writes |
+| Netscape plug-ins 1.7 to 3.1.3 | the maker's own: show it in the browser |
+| Infinop's Java applet | shows some version 3.0 pictures |
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Lightning Strike Image Compressor (LSIC) v2.5](https://www.sac.sk/download/graph/lsic25.zip) (32-bit Windows GUI)
-- [ls26.exe](ftp://ftp.cis.nctu.edu.tw/pub/csie/Software/Windows/WWW-Browsers/Plug-In/ls26.exe) - Netscape plug-in v2.6
-- [lstplug.exe](http://ftp.sunet.se/pub/pc/windows/winsock-indstate/WWW-Browsers/Plug-In/lstplug.exe) - Netscape plug-in v1.7
+This comes from the CIS/COD site and the ArchiveTeam wiki. No files have been opened to test it.
 
 ## Documentation
 
-- Notes: header documented (Kaitai Struct for version 3.0, file(1) magic); the wavelet and entropy coding are not; patent WO1998040842A1 describes the method
-
-### More links
-
-- [Lightning Strike Information](https://web.archive.org/web/19970613234152/http://www.infinop.com/nhtml/lsinfo.shtml) (from archive.org)
-- [A press release about the ActiveX control](http://www.thefreelibrary.com/Infinop,+Inc.+Announces+the+Lightning+Strike+Wavelet+Images+for...-a018572292)
-- Patents possibly related to this format: [WO1998040842A1](https://www.google.com/patents/WO1998040842A1)
-- [DSat - Decoding a 1990s file format](https://dsat.igada.de/) ...
+- [CIS/COD site](https://cod.igada.de/documentation.html): collects what is known, with a description of the version 3.0 header for the Kaitai Struct tool
+- [Infinop's information page](https://web.archive.org/web/19970613234152/http://www.infinop.com/nhtml/lsinfo.shtml), archived 1997
+- [Patent WO1998040842A1](https://www.google.com/patents/WO1998040842A1), possibly about this method
 
 ## Samples
 
@@ -71,22 +63,21 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-- Lightning Strike Image Compressor 2.5; Windows 32-bit; not stated
-- Exports: LSIC 2.5 opens COD and saves BMP or TGA; the site's author converted all 42 v3.0 images this way
-- Best starting point available: a program that writes it
+- [Lightning Strike Image Compressor 2.5](https://www.sac.sk/download/graph/lsic25.zip), file dated 11 April 1996; reads and writes COD, BMP and TGA
+- Version 2.6, file dated 17 October 1996, also handles GIF and JPEG; see the [CIS/COD site](https://cod.igada.de/resources.html)
 
 ## Related formats
 
-- Compression: Lightning Strike Video (LSVX), same company; decoder notes on MultimediaWiki
+- Lightning Strike Video (LSVX), by the same company
 
 ## Technical specification
 
-Not written yet.
+The header is known in part, through the [CIS/COD site](https://cod.igada.de/documentation.html). How the wavelet data is packed is not known.
 
 ## Open questions and notes
 
-- someone is already working on an open viewer: the CIS/COD site by R. Jäschke states that as its goal
-- Other work: PNGCrushCS open issue #566 (Lightning Strike (.cod), Corel Wavelet (.wi), Elecard Wavelet (.wlt), J Wavelet (.wic), Wa)
+- The author of the CIS/COD site is working towards an open viewer.
+- What "CIS" stands for is not certain; the site thinks it is the company Computer and Information Sciences, Inc.
 
 ## Sources
 

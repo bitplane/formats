@@ -1,7 +1,7 @@
 ---
 id: liff
 name: "LIFF"
-also_known_as: []
+also_known_as: ["Openlab LIFF", "Layered Image File Format"]
 kinds: ["scientific or geospatial"]
 extensions: ["liff"]
 mime_types: []
@@ -16,36 +16,38 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # LIFF
 
-LIFF (Layered Image File Format) is used in microscope image processing by the OpenLab suite. Despite "open" in this name, it is a proprietary format. It does, however, have extensibility built into the format, similarly to [TIFF](../t/tiff.md), which is regarded as "open" by some definition of the term. The name was apparently inspired by the book [The Meaning of Liff](https://en.wikipedia.org/wiki/The_Meaning_of_Liff) by Douglas Adams and John Lloyd.
+LIFF (Layered Image File Format) is the file of Openlab, a program for microscope pictures. One file holds many pictures, or layers. The ArchiveTeam wiki says the name was apparently inspired by the book The Meaning of Liff. Openlab was later on PerkinElmer's website.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins with `00 00 FF FF`, then `impr`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 2 | not found | Pixels stored plain or as Macintosh PICT | [Bio-Formats source](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/OpenlabReader.java) |
+| 5 | 2009 or earlier | Longer file positions; pixels packed with LZO, or as PICT | [Bio-Formats source](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/OpenlabReader.java) |
+
+Version 5 goes with Openlab 5.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Bio-Formats | decodes the picture: its source reads the pixels; some kinds of plane refused |
+| [Bio-Formats](https://bio-formats.readthedocs.io/en/stable/supported-formats.html) | reads versions 2 and 5; refuses some kinds of layer |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-### More links
-
-- [Wikipedia article](https://en.wikipedia.org/wiki/Layered_Image_File_Format)
-- [OpenLab site](http://www.perkinelmer.com/pages/020/cellularimaging/products/openlab.xhtml)
+None found. The Wikipedia article and the Openlab product page that the ArchiveTeam wiki links are gone.
 
 ## Samples
 
@@ -57,11 +59,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [PICT](../p/pict.md): used for the pixels of some layers
 
 ## Technical specification
 
-Not written yet.
+From Bio-Formats' source. After the signature come the version, the number of layers and the place of the first one. The file is then a chain of tagged blocks, each saying where the next one is. Positions are 4 bytes in version 2 and 8 bytes in version 5. A picture block has the size, the pixel type and a name; others hold colour tables, sizes in real units and user notes.
 
 ## Open questions and notes
 
@@ -71,4 +73,4 @@ None recorded yet.
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/LIFF), CC0
-- `sources/p3/bf/OpenlabReader.java` (survey file; public link needed) (github.com/ome/bioformats)
+- [Bio-Formats: `OpenlabReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/OpenlabReader.java)

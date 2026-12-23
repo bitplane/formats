@@ -6,7 +6,7 @@ kinds: ["vector"]
 extensions: ["art"]
 mime_types: []
 platforms: ["OS/2"]
-developers: []
+developers: ["WORKLab System Solutions"]
 first_released: "~1996"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,49 +16,51 @@ registry_ids:
   loc: []
   dexvert: ["logoArtDrawing"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # LogoArt drawing
 
-No description yet.
+A drawing from LogoArt, a graphics editor for OS/2 by WORKLab System Solutions GmbH.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins with `MK0`.
+
+Names other tools give it: `LogoArt drawing`.
 
 ## Versions and variants
 
-None recorded yet.
+No versions were found.
 
 ## What opens it
 
-No open reader for the full picture was found.
+No reader was found.
 
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
-- TrID's definition was made from 37 files
+None found.
 
 ## Original software
 
-- Best starting point available: nothing found yet
+No copy was found.
 
 ## Related formats
 
-None recorded yet.
+None known. Many other formats use the extension `.art`.
 
 ## Technical specification
 
-Not written yet.
+Not known.
 
 ## Open questions and notes
 
-- begins with "MK0"
+- Only TrID mentions this format.
 
 ## Sources
 
