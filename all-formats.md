@@ -758,7 +758,7 @@
 | ~1992 | [SuperFlow diagram](formats/s/superflow-diagram.md) | sf1 | vector | nothing found |
 | ~1992 | [Teli Fax](formats/t/teli-fax.md) | mh | fax or scanned page | closed program only |
 | ~1992 | [Template Catalog (Spinnaker .TCT)](formats/t/template-catalog.md) | tct | raster | open tool |
-| ~1992 | [Topometrix AFM](formats/t/topometrix-afm.md) | tfr ffr | scientific or geospatial | open tool |
+| ~1992 | [Topometrix AFM](formats/t/topometrix-afm.md) | tfr ffr zfr zfp 2fl | scientific or geospatial | open tool |
 | 1992 | [Vidig Paint](formats/v/vidig-paint.md) | rap | raster | open tool |
 | ~1992 | [Visilog IM5](formats/v/visilog-im5.md) | im5 | scientific or geospatial | closed program only |
 | 1992 | [Visio](formats/v/visio.md) | vsd vss vst vdx vsx vtx vsdx vssx vstx vsdm vssm vstm vsw vsl | vector | library |
@@ -1029,7 +1029,7 @@
 | ~1995 | [The Civil War sprite library](formats/t/the-civil-war-sprite-library.md) | spr | game graphics, sprite or bitmap font | nothing found |
 | ?1995 | [Thumbnail TNL](formats/t/thumbnail-tnl.md) | tnl | raster | nothing found |
 | <=1995 | [Tiare GRA](formats/t/tiare-gra.md) | gra | raster | open tool |
-| ?1995 | [Tricolor RGB](formats/t/tricolor-rgb.md) | 3 | raster | open tool |
+| ?1995 | [Tricolor RGB](formats/t/tricolor-rgb.md) | 3 rgb | raster | open tool |
 | ~1995 | [Ulead pattern](formats/u/ulead-pattern.md) | pst | texture | closed program only |
 | ~1995 | [Unisoku STM](formats/u/unisoku-stm.md) | dat hdr | scientific or geospatial | open tool |
 | ~1995 | [Vaisala IRIS weather radar](formats/v/vaisala-iris-weather-radar.md) | ppi | scientific or geospatial | open tool |
@@ -1249,8 +1249,8 @@
 | ~1998 | [Terragen terrain](formats/t/terragen-terrain.md) | ter | scientific or geospatial | open tool |
 | <=1998 | [TIFF-FX](formats/t/tiff-fx.md) | tif tiff tfx | fax or scanned page | library |
 | <=1998 | [Tilez texture](formats/t/tilez-texture.md) | til | texture | PNGCrushCS only |
-| ~1998 | [TillVision VWS](formats/t/tillvision-vws.md) | vws | scientific or geospatial | open tool |
-| ~1998 | [TMSat image](formats/t/tmsat-image.md) | imi | scientific or geospatial | PNGCrushCS only |
+| ~1998 | [TillVision VWS](formats/t/tillvision-vws.md) | vws pst inf | scientific or geospatial | open tool |
+| >=1998 | [TMSat image](formats/t/tmsat-image.md) | imi | scientific or geospatial | PNGCrushCS only |
 | 1998 | [UHIC](formats/u/uhic.md) | uhi | raster | nothing found |
 | ?1998 | [UK2 engine image](formats/u/uk2-engine-image.md) | pdt anm | raster | open tool |
 | 1998 | [Unreal texture (UTX)](formats/u/unreal-texture.md) | utx | texture | open tool |
@@ -1346,7 +1346,7 @@
 | 2000 | [SketchUp thumbnail](formats/s/sketchup-thumbnail.md) | skp | raster | open tool |
 | <=2000 | [Somera Graphic Format](formats/s/somera-graphic-format.md) | sgf | raster | open tool |
 | ~2000 | [Sony PictureGear Studio](formats/s/sony-picturegear-studio.md) | amu lmu bxu | document, catalogue or container | nothing found |
-| 2000 | [TIM2](formats/t/tim2.md) | tm2 | texture | library |
+| 2000 | [TIM2](formats/t/tim2.md) | tm2 tim2 | texture | library |
 | ?2000 | [TXS](formats/t/txs.md) | txs | raster | open tool |
 | ~2000 | [VertiZontal Interlacing](formats/v/vertizontal-interlacing.md) | vzi | raster | open tool |
 | ~2000 | [Windows thumbnail cache](formats/w/windows-thumbnail-cache.md) | db | raster | open tool |
@@ -1395,6 +1395,7 @@
 | 2001 | [Stronghold GM1](formats/s/stronghold-gm1.md) | gm1 | game graphics, sprite or bitmap font | open tool |
 | 2001 | [TGX Graphics](formats/t/tgx-graphics.md) | tgx | raster | open tool |
 | 2001 | [TIFF/EP](formats/t/tiff-ep.md) | tiff tif | camera raw | library |
+| 2001 | [Toon Boom Studio](formats/t/toon-boom-studio.md) | tbd tbp | vector | AI-written decoder only |
 | ~2001 | [VTP Binary Terrain](formats/v/vtp-binary-terrain.md) | bt | scientific or geospatial | open tool |
 | ~2001 | [Windows IconCache DB](formats/w/windows-iconcache-db.md) | db | document, catalogue or container | nothing found |
 | 2001 | [Xbox XPR0 (XBX)](formats/x/xbox-xpr0.md) | xbx xpr | texture | open tool |
@@ -1419,7 +1420,6 @@
 | ~2002 | [Spot DIMAP](formats/s/spot-dimap.md) | dim xml | scientific or geospatial | open tool |
 | <=2002 | [SXD](formats/s/sxd.md) | sxd std | vector | open tool |
 | 2002 | [Syberia Texture](formats/s/syberia-texture.md) | syj | texture | open tool |
-| ~2002 | [Toon Boom Studio](formats/t/toon-boom-studio.md) | tbd | vector | AI-written decoder only |
 | ~2002 | [Wiz Solitaire](formats/w/wiz-solitaire.md) | deck | raster | open tool |
 | ~2002 | [Xcursor](formats/x/xcursor.md) |  | icon or cursor | open tool |
 | 2003 | [Alicona AL3D](formats/a/alicona-al3d.md) | al3d | scientific or geospatial | open tool |
@@ -1723,7 +1723,7 @@
 | 2021 | [KTX2](formats/k/ktx2.md) | ktx2 | texture | open tool |
 | ~2021 | [PMTiles](formats/p/pmtiles.md) | pmtiles | scientific or geospatial | open tool |
 | 2021 | [Quite OK Image Format](formats/q/quite-ok-image-format.md) | qoi | raster | library |
-| 2021 (draft) | [TinyVG](formats/t/tinyvg.md) | tvg | vector | open tool |
+| 2021 (draft) | [TinyVG](formats/t/tinyvg.md) | tvg tvgt | vector | open tool |
 | 2021 | [Tldraw](formats/t/tldraw.md) | tldr | vector | open tool |
 | ~2021 | [VVC still image (VVIC)](formats/v/vvc-still-image.md) | vvic | raster | open tool |
 | <=2021 | [WebP 2](formats/w/webp-2.md) | wp2 | raster | open tool |

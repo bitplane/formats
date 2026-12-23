@@ -3,10 +3,10 @@ id: tinyvg
 name: "TinyVG"
 also_known_as: []
 kinds: ["vector"]
-extensions: ["tvg"]
+extensions: ["tvg", "tvgt"]
 mime_types: ["image/tinyvg"]
 platforms: []
-developers: []
+developers: ["Felix Queißner"]
 first_released: "2021 (draft)"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # TinyVG
@@ -30,13 +30,13 @@ Files begin with bytes `0x72 0x56 0x01`.
 
 ## Versions and variants
 
-None recorded yet.
+There is one version, number 1. The specification is still a draft. `.tvgt` is the same picture written as text.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| TinyVG/sdk | decodes the picture |
+| TinyVG/sdk | reads and writes; turns SVG into TinyVG and draws the picture |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -67,11 +67,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [SVG](../s/scalable-vector-graphics.md): what TinyVG files are usually made from
 
 ## Technical specification
 
-Not written yet.
+Low byte first. After the signature and the version come the number of digits kept in each coordinate, the kind of colours, the width and the height. Then comes a table of colours, and then the drawing commands: lines, rectangles, polygons and paths. Each can be filled with one colour or with a blend of two.
 
 ## Open questions and notes
 
@@ -82,3 +82,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/TinyVG>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/TinyVG), CC0
 - <https://github.com/TinyVG/sdk>
+- <https://tinyvg.tech/download/specification.pdf>

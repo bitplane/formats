@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["tim"]
 mime_types: []
 platforms: ["PlayStation"]
-developers: []
+developers: ["Sony"]
 first_released: "1994"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["tim"]
 opened_by: "library"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # TIM (PlayStation graphics)
@@ -36,7 +36,7 @@ Names other tools give it: `TIM image`, `PSX TIM`, `deark: tim`, `TIM PSX :tim:`
 
 ## Versions and variants
 
-None recorded yet.
+There are pictures with 4, 8, 16 and 24 bits for each pixel. The newer [TIM2](../t/tim2.md) is a different format.
 
 ## What opens it
 
@@ -60,18 +60,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 Not all of these have been checked against the table above.
 
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick)
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 - [tim2bmp](ftp://ibiblio.org/pub/linux/apps/graphics/convert/tim2bmp-1.0.tar.gz)
 
 ## Documentation
 
-### More links
-
-- [TIM Graphic Formats, By Klarth, Version 1.0](http://www.romhacking.net/documents/31/)
-- [TIM Graphic Formats, By Klarth, Version 0.7](http://mrclick.zophar.net/TilEd/download/timgfx.txt)
+The [source of wuimg](https://codeberg.org/kaleido/wuimg) also describes the header.
 
 ## Samples
 
@@ -86,11 +80,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [TIM2](../t/tim2.md): the PlayStation 2 format with a similar name
 
 ## Technical specification
 
-Not written yet.
+Low byte first. A picture without a palette has type 2 (16 bits) or 3 (24 bits). In 16-bit colours the top bit controls whether the pixel is see-through. The full layout is below.
 
 What the ArchiveTeam wiki says:
 
@@ -134,19 +128,21 @@ typedef struct {
 
 #### Image data
 
-- 4 bits images: Each pixel is stored in 4 bits (so 2 pixels per byte), bits 7-4 for first pixel, and bits 3-0 for second pixel. The value is an index in a palette stored in the beginning of the file.
+- 4 bits images: Each pixel is stored in 4 bits (so 2 pixels per byte), bits 3-0 for the first pixel, and bits 7-4 for the second. The value is an index in a palette stored in the beginning of the file.
 - 8 bits images: Each pixel is stored in a byte, which is an index in a palette stored in the beginning of the file.
 - 16 bits images: Each pixel is in [A1B5G5R5](https://fileformats.archiveteam.org/wiki/A1B5G5R5) format.
 
 ## Open questions and notes
 
-None recorded yet.
+- For 4-bit pictures the wiki says that the high half of a byte is the first pixel. RECOIL and wuimg both take the low half first.
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/PlayStation_(console)>
+- Date: [Wikipedia: PlayStation](https://en.wikipedia.org/wiki/PlayStation_%28console%29)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/TIM_(PlayStation_graphics)), CC0
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu) (decoder source; formats.xml entry)
 - [dexvert: `src/format/image/tim.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/tim.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 419
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 796
+- [RECOIL's `recoil.fu`, line 5505](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L5505)
+- [wuimg: `src/lib/tim.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/tim.c)

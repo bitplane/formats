@@ -3,12 +3,12 @@ id: toon-boom-studio
 name: "Toon Boom Studio"
 also_known_as: []
 kinds: ["vector"]
-extensions: ["tbd"]
+extensions: ["tbd", "tbp"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "~2002"
-date_basis: "unsourced estimate"
+platforms: ["Windows", "Macintosh"]
+developers: ["Toon Boom Animation"]
+first_released: "2001"
+date_basis: "sourced"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,21 +16,28 @@ registry_ids:
   loc: []
   dexvert: ["toonBoomStudioDrawing"]
 opened_by: "AI-written decoder only"
-status: draft
-needs: ["date", "versions", "specification", "reverse engineering"]
+status: researched
+needs: ["reverse engineering"]
 ---
 
 # Toon Boom Studio
 
-No description yet.
+A drawing or a whole project from Toon Boom Studio, an animation program for home users. It was sold from 2001 to 2015.
 
 ## How to recognise it
 
-Names other tools give it: `Toon Boom Studio Drawing`.
+The text `ToonBoomTechnologiesInc` at the start, then the version as two digits at 25.
+
+Names other tools give it: `Toon Boom Studio Drawing`, `Toon Boom Studio animation`.
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | What it holds |
+|---|---|
+| `.tbd` | one drawing |
+| `.tbp` | a project, which points to drawings in other files |
+
+The dexvert notes know the versions 25, 27, 30, 31 and 51.
 
 ## What opens it
 
@@ -42,7 +49,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/Toon_Boom>
+- [dexvert: notes on the format](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2svg/toonBoomStudioDrawing/toonBoomStudioAnimation.txt), AI-written and incomplete by their own account
 
 ## Samples
 
@@ -50,23 +57,22 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-- Toon Boom Studio 8.1 (2013); Windows 32-bit; full program
-- Where: Toon Boom Studio 8.1 is on archive.org
+- [Toon Boom Studio 8.1](https://archive.org/details/toonboomstudio8) (2013) for Windows, on archive.org
 
 ## Related formats
 
-None recorded yet.
+The company's later programs use `.tvg` drawings, which start with `OTVGfull` (from TrID). They are not the same as [TinyVG](../t/tinyvg.md).
 
 ## Technical specification
 
-Not written yet.
+This comes only from the AI-written notes in dexvert. Low byte first. After the signature comes a number: 0 for a project, 1 for a drawing. The drawing is a list of records without packing.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS issue 969
-
 ## Sources
 
-- Date: no source
+- Date: <https://en.wikipedia.org/wiki/Toon_Boom_Animation>
 - [dexvert: `bin/vibe2svg/toonBoomStudioDrawing/toonBoomStudioAnimation.txt`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2svg/toonBoomStudioDrawing/toonBoomStudioAnimation.txt)
 - <https://archive.org/details/toonboomstudio8>
+- [dexvert: notes on the format](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2svg/toonBoomStudioDrawing/toonBoomStudioAnimation.txt)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html)

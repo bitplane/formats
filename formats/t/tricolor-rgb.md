@@ -3,7 +3,7 @@ id: tricolor-rgb
 name: "Tricolor RGB"
 also_known_as: ["ZX Spectrum 3-frame RGB / tricolor"]
 kinds: ["raster"]
-extensions: ["3"]
+extensions: ["3", "rgb"]
 mime_types: []
 platforms: ["ZX Spectrum"]
 developers: []
@@ -16,21 +16,24 @@ registry_ids:
   loc: []
   dexvert: ["zx3"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # Tricolor RGB
 
-Tricolor RGB is a graphics format for the ZX Spectrum.
+A picture for the [ZX Spectrum](../s/scr-zx-spectrum.md) made of three screens: one red, one green and one blue. They are shown in turn so fast that the colours mix.
 
 ## How to recognise it
 
-`.3` files are exactly 18432 bytes long
+No signature. The file always has 18,432 bytes.
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | Order of the screens |
+|---|---|
+| `.3` | blue, red, green |
+| `.rgb` | red, green, blue |
 
 ## What opens it
 
@@ -41,16 +44,9 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [abydos](http://snisurset.net/code/abydos/)
-
 ## Documentation
 
-None found yet.
+The layout comes from RECOIL.
 
 ## Samples
 
@@ -63,15 +59,13 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [ZX Spectrum screen](../s/scr-zx-spectrum.md)
 
 ## Technical specification
 
-Not written yet.
+Three times 6144 bytes, one bit for each of 256x192 pixels, with the lines in the mixed order of the ZX Spectrum. There are no colour cells, so every pixel can have any of eight colours. From [RECOIL's `recoil.fu`, line 6836](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L6836).
 
 ## Open questions and notes
-
-- also saved as .rgb, the same three frames in another colour order
 
 ## Sources
 

@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["til"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Björn Ischo"]
 first_released: "<=1998"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["tilezTexture"]
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Tilez texture
@@ -40,7 +40,7 @@ Names other tools give it: `Tilez texture`, `Buttonz & Tilez texture :til:`.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded for the pictures. The programs are known in version 1.0. A second kind of file, `.bff`, was not looked into.
 
 ## What opens it
 
@@ -58,11 +58,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [PC Direkt 9/2002](https://archive.org/details/cdrom-pcd0902) → digicam/tools/Buttonz/bt.exe - Buttonz and Tilez v1.0
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
@@ -71,15 +70,15 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- [PC Direkt 9/2002](https://archive.org/details/cdrom-pcd0902), a magazine CD on archive.org: Buttonz and Tilez 1.0 in `digicam/tools/Buttonz`
 
 ## Related formats
 
-None recorded yet.
+- [JPEG](../j/jpeg.md): the picture inside
 
 ## Technical specification
 
-Not written yet.
+The file is a small database made with QDB, a set of tools for Delphi programs. The picture is a whole JPEG file that starts at 8.
 
 ## Open questions and notes
 

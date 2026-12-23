@@ -6,7 +6,7 @@ kinds: ["vector"]
 extensions: ["tdr", "tds"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Top Software"]
 first_released: "1993"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["topDrawDrawing"]
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["specification", "reverse engineering"]
 ---
 
 # Top Draw
@@ -40,7 +40,7 @@ Names other tools give it: `Top Draw Drawing`.
 
 ## Versions and variants
 
-None recorded yet.
+There are an older and a newer kind of `.tdr` file; the change seems to have come with version 3.00. The program is known in versions 1.0 to 3.10, linked above.
 
 ## What opens it
 
@@ -67,7 +67,7 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
@@ -78,12 +78,13 @@ None found yet.
 
 ## Original software
 
-- Top Draw 2.0 (1994); Windows 16-bit; shareware
-- Where: Top Draw v2.0 on archive.org
+- [Top Draw 2.0](https://archive.org/details/TOPDR_zip) (1994), shareware for Windows, on archive.org
+
+The wiki's list above has other versions.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
@@ -91,11 +92,10 @@ Not written yet.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #933 (Legacy DOS/Windows/Amiga vector editors (KwikDraw, WinDraw, PWDraw, Professional Draw, Pro)
-
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/Top_Draw>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Top_Draw), CC0
 - [dexvert: `src/format/image/topDrawDrawing.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/topDrawDrawing.js)
 - <https://archive.org/details/TOPDR_zip>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html)

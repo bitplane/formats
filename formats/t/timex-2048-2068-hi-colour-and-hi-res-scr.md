@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["scr", "thc", "thr", "hrg"]
 mime_types: []
 platforms: ["Timex 2048/2068"]
-developers: []
+developers: ["Timex Sinclair"]
 first_released: "1983"
 date_basis: "sourced"
 registry_ids:
@@ -16,33 +16,37 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # Timex 2048 / 2068 hi-colour and hi-res SCR
 
-No description yet.
+Screens saved from the Timex computers that were based on the [ZX Spectrum](../s/scr-zx-spectrum.md). They can show more colours or twice as many pixels across.
 
 ## How to recognise it
 
-Not recorded yet.
+No signature. The size tells the kinds apart.
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | Size in bytes | Picture |
+|---|---|---|
+| `.scr`, `.thc` | 12288 | 256x192, two colours for each 8x1 pixels |
+| `.scr`, `.thr` | 12289 | 512x192, two colours in all |
+| `.hrg` | 24578 | two 512x192 pictures, shown in turn |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: told apart by size; .thc, .thr and .hrg have decoders of their own |
+| RECOIL | reads all of these; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/Timex_Sinclair_2068>
+The layout comes from RECOIL. For the computer, see [Wikipedia](https://en.wikipedia.org/wiki/Timex_Sinclair_2068).
 
 ## Samples
 
@@ -54,11 +58,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [ZX Spectrum screen](../s/scr-zx-spectrum.md)
 
 ## Technical specification
 
-Not written yet.
+In the many-colour kind, the pixels come first and then the colours, 6144 bytes each. In the wide kind, columns of eight pixels come in turn from the first and the second half of the pixels. The last byte sets the ink colour, and the paper has the opposite colour. The lines are in the same mixed order as on the ZX Spectrum. From [RECOIL's `recoil.fu`, line 6714](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L6714).
 
 ## Open questions and notes
 

@@ -6,7 +6,7 @@ kinds: ["icon or cursor"]
 extensions: ["icn", "tbi"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Virtual Magic Software"]
 first_released: "~1991"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["toyBoxIcon"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # ToyBox icon
@@ -38,7 +38,7 @@ Names other tools give it: `deark: mdesk_icn (ToyBox icon)`.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded. ToyBox and ToyBox II use the same icons.
 
 ## What opens it
 
@@ -54,11 +54,10 @@ Not all of these have been checked against the table above.
 
 - [ToyBox v1.1](http://cd.textfiles.com/640swstudio/MENU/TOYBOX11.ZIP)
 - [ToyBox II v2.02](http://cd.textfiles.com/somuch/smsharew2/UTIL2/TOY202.ZIP)
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
-None found yet.
+The layout comes from deark.
 
 ## Samples
 
@@ -69,15 +68,16 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- [ToyBox 1.1](http://cd.textfiles.com/640swstudio/MENU/TOYBOX11.ZIP) for DOS
+- [ToyBox II 2.02](http://cd.textfiles.com/somuch/smsharew2/UTIL2/TOY202.ZIP) for DOS
 
 ## Related formats
 
-None recorded yet.
+- [Magic Desk icon](../m/magic-desk-icon.md): the same layout with other colours
 
 ## Technical specification
 
-Not written yet.
+After three bytes come 32x32 pixels with four bits each, 512 bytes in all. The 16 colours are fixed and not in the file.
 
 ## Open questions and notes
 

@@ -6,9 +6,9 @@ kinds: ["scientific or geospatial"]
 extensions: ["imi"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "~1998"
-date_basis: "unsourced estimate"
+developers: ["Surrey Satellite Technology"]
+first_released: ">=1998"
+date_basis: "sourced limit: the satellite was launched in July 1998"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # TMSat image
 
-No description yet.
+A picture from TMSat 1, the first Thai microsatellite, later called Thai-Paht 1. It was launched on 10 July 1998.
 
 ## How to recognise it
 
-Not recorded yet.
+No signature. The file has 1,040,400 bytes, and the name says which camera and which colour band it came from.
 
 ## Versions and variants
 
-None recorded yet.
+There was also a packed kind, `.imc`. No description of it was found.
 
 ## What opens it
 
@@ -45,7 +45,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+- [TMSat, with its cameras](https://www.fplib.org/partners/mwade/details/tmsat.htm)
+
+PNGCrushCS names the help text of the program CCD Display by Colin Hurst as its source. That text was not found.
 
 ## Samples
 
@@ -57,11 +59,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+Only the pixels: 1020 lines of 1020 pixels, one byte each, from the top. This comes from PNGCrushCS, and the size fits the camera described on the TMSat page. That page says that three pictures, taken through different filters, can be put together in one colour picture.
 
 ## Open questions and notes
 
@@ -69,6 +71,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: <https://space.skyrocket.de/doc_sdat/tmsat-1.htm>
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/TmSat`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/TmSat)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 439
+- <https://www.fplib.org/partners/mwade/details/tmsat.htm>

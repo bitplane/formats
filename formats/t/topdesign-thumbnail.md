@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # TopDesign thumbnail
 
-No description yet.
+A file from a program called TopDesign. XnView can show the small preview picture in it. Nothing else about the program was found.
 
 ## How to recognise it
 
@@ -30,7 +30,7 @@ Not recorded yet.
 
 ## Versions and variants
 
-None recorded yet.
+Not known. The two extensions may stand for flat and 3D designs.
 
 ## What opens it
 
@@ -44,7 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found. [NConvert's page](https://www.xnview.com/en/nconvert/) only gives the name.
 
 ## Samples
 
@@ -52,11 +52,11 @@ None recorded yet.
 
 ## Original software
 
-- Where: no copy found by title on archive.org
+None found.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
@@ -64,7 +64,7 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- Searches of the web and archive.org for TopDesign with `.b3d` found other programs only.
 
 ## Sources
 

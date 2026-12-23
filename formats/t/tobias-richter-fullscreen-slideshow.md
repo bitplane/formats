@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["pci"]
 mime_types: []
 platforms: ["Atari ST/STE"]
-developers: []
+developers: ["Douglas Little"]
 first_released: "1991"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["tobiasRichterSlideshow"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Tobias Richter Fullscreen Slideshow
@@ -26,11 +26,11 @@ Tobias Richter Fullscreen Slideshow is a format from the Atari ST. It was create
 
 ## How to recognise it
 
-Not recorded yet.
+No signature. The file always has 115,648 bytes.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
@@ -41,18 +41,9 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [abydos](http://snisurset.net/code/abydos/)
-
 ## Documentation
 
-### More links
-
-- [The history of The Pixel Twins (Demozoo)](https://demozoo.org/groups/33737/)
+The layout comes from RECOIL.
 
 ## Samples
 
@@ -64,11 +55,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [PhotoChrome](../p/photochrome.md): a later format by the same author
 
 ## Technical specification
 
-Not written yet.
+Two pictures of 352x278 pixels are shown in turn, so that the eye mixes them. Each picture has its four bit planes one after another. After both pictures come the palettes: 16 colours for every line of each picture. From [RECOIL's `recoil.fu`, line 14120](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L14120).
 
 ## Open questions and notes
 

@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Title-Maker
@@ -34,13 +34,14 @@ But only the evaluation version has been located, and due to its nag message, it
 
 ## Versions and variants
 
-None recorded yet.
+Only the evaluation version has been found. It has no version number.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | any GIF reader after extraction | unpacks the pictures inside: a DOS program with GIFs inside |
+| any GIF reader | after the pictures are taken out of the program |
 
 This comes from an independent secondary source. No files have been opened to test it.
 
@@ -52,7 +53,7 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
@@ -60,15 +61,15 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- [TITLEMAK.ZIP](http://cd.textfiles.com/simtel/simtel0595/DISC1/GIF/TITLEMAK.ZIP): the program for DOS, evaluation version
 
 ## Related formats
 
-None recorded yet.
+- [GIF](../g/gif.md): the pictures inside
 
 ## Technical specification
 
-Not written yet.
+A file is a DOS program with several GIF files inside, each for another kind of screen.
 
 ## Open questions and notes
 

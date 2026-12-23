@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["tlg"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["W.Dee"]
 first_released: "~2003"
 date_basis: "estimate, with a sourced limit of >=1998"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # TLG (KiriKiri)
 
-TLG is a raster image file format associated with the [KiriKiri Adventure Game System](https://fileformats.archiveteam.org/wiki/KiriKiri_Adventure_Game_System). It appears to use a sophisticated compression algorithm.
+A picture without loss from KiriKiri, a free Japanese program for making story games. KiriKiri was written by W.Dee and first came out in 1998.
 
 ## How to recognise it
 
@@ -36,13 +36,20 @@ For TLG6, the signature is `"TLG6.0" 00 "raw" 1A`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Made for |
+|---|---|
+| TLG5 | fast unpacking |
+| TLG6 | smaller files, a little slower; can also lose a little |
+| TLG0 | a wrapper with notes around one of the others |
+
+From the KiriKiri source.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| wuimg (v5) | decodes the picture |
+| KiriKiri Z | reads TLG5 and TLG6 |
+| wuimg | reads TLG5 only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -51,11 +58,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - <http://kikyou.info/tvp/files/>
-- [wuimg](https://codeberg.org/kaleido/wuimg)
 
 ## Documentation
 
-None found yet.
+- [KiriKiri Z: `LoadTLG.cpp`](https://github.com/krkrz/krkrz/blob/master/visual/LoadTLG.cpp), source code
 
 ## Samples
 
@@ -63,15 +69,15 @@ There are a few TLG files in the source distribution, e.g. [kr2_224r3_src.tar.gz
 
 ## Original software
 
-None recorded yet.
+- [KiriKiri Z](https://github.com/krkrz/krkrz), source code of the newer version
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+Low byte first. After the signature come the number of channels (1, 3 or 4), the width and the height. TLG5 stores the picture in strips. In each strip, blue, green, red and see-through values are packed one after another with a form of LZSS. The values are differences from the pixel to the left and the line above, and blue and red are also stored as differences from green. TLG6 works on small blocks, with a choice of filters and Golomb codes.
 
 ## Open questions and notes
 
@@ -81,4 +87,5 @@ None recorded yet.
 
 - Date: <https://en.wikipedia.org/wiki/List_of_visual_novel_engines>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/TLG_(KiriKiri)), CC0
-- `sources/p2/wuimg_FORMATS.txt` (survey file; public link needed)
+- [KiriKiri Z: `LoadTLG.cpp`](https://github.com/krkrz/krkrz/blob/master/visual/LoadTLG.cpp)
+- [wuimg: `src/lib/tlg.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/tlg.c)

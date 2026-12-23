@@ -3,10 +3,10 @@ id: topometrix-afm
 name: "Topometrix AFM"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: ["tfr", "ffr"]
+extensions: ["tfr", "ffr", "zfr", "zfp", "2fl"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["TopoMetrix"]
 first_released: "~1992"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,34 +16,37 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # Topometrix AFM
 
-No description yet.
+A height map from a TopoMetrix scanning probe microscope, saved by its SPMLab program. TopoMetrix later became ThermoMicroscopes and then part of Veeco.
 
 ## How to recognise it
 
-Not recorded yet.
+No fixed signature known. The version number is text at 2.
 
 ## Versions and variants
 
-None recorded yet.
+Gwyddion reads SPMLab R4 to R7. Bio-Formats treats version 5 apart from the others. SPMLab also has a separate `.flt` format with floating-point numbers.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Gwyddion | decodes the picture: listed as Thermicroscopes SPMLab R4 to R7 |
-| Bio-Formats | decodes the picture: its source reads the pixels |
+| Gwyddion | reads R4 to R7; no writing |
+| Bio-Formats | reads; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://bio-formats.readthedocs.io/en/stable/supported-formats.html>
+- [Bio-Formats: Topometrix](https://bio-formats.readthedocs.io/en/stable/formats/topometrix.html)
+- [Bio-Formats: `TopometrixReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/TopometrixReader.java)
+
+Bio-Formats says that it has no official description. Its reader follows code from ImageSXM.
 
 ## Samples
 
@@ -55,11 +58,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+Low byte first. The start of the file is text: the version, the place where the pixels start, the date and a comment. Then come the width and the height, the real size and the scan settings. Each pixel has 16 bits.
 
 ## Open questions and notes
 
@@ -68,5 +71,6 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- `sources/p3/gwy/formats.html` (survey file; public link needed) (gwyddion.net/documentation/user-guide-en/file-formats.html)
-- `sources/p3/bf/TopometrixReader.java` (survey file; public link needed) (github.com/ome/bioformats)
+- [Gwyddion: supported file formats](https://gwyddion.net/documentation/user-guide-en/file-formats.html)
+- [Bio-Formats: `TopometrixReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/TopometrixReader.java)
+- <https://bio-formats.readthedocs.io/en/stable/formats/topometrix.html>

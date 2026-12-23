@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["tkImgRAW"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # TkImg RAW
@@ -26,25 +26,21 @@ TkImg RAW format is a simple raster graphics file format associated with the TkI
 
 ## How to recognise it
 
+The text `Magic=RAW` on the first line. Files without a header have no signature.
+
 Names other tools give it: `TkImg RAW bitmap`.
 
 ## Versions and variants
 
-None recorded yet.
+There are two kinds: with a header of seven lines, and without a header.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| tkimgConvert | decodes the picture: open source; plain pixels with a short text header, or without one if the size is given |
+| TkImg (img::raw) | reads and writes both kinds; writes 8-bit pixels only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [TkImg](https://wiki.tcl-lang.org/page/Img)
 
 ## Documentation
 
@@ -56,15 +52,26 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [TkImg](https://wiki.tcl-lang.org/page/Img), free software for Tcl/Tk
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+The seven lines of the header are:
+
+| Line | Values |
+|---|---|
+| `Magic` | `RAW` |
+| `Width`, `Height` | in pixels |
+| `NumChan` | 1 (gray) or 3 (colour) |
+| `ByteOrder` | `Intel` or `Motorola` |
+| `ScanOrder` | `TopDown` or `BottomUp` |
+| `PixelType` | `float`, `short` or `byte` |
+
+The pixels follow, without packing.
 
 What the ArchiveTeam wiki says:
 
@@ -80,4 +87,4 @@ None recorded yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/TkImg_RAW>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/TkImg_RAW), CC0
-- `sources/p3/misc/tkimg_raw.html` (survey file; public link needed)
+- [Ubuntu manual page: img-raw](https://manpages.ubuntu.com/manpages/bionic/man3/img-raw.3tk.html)
