@@ -1,7 +1,7 @@
 ---
 id: atari-mga
 name: "Atari MGA"
-also_known_as: []
+also_known_as: ["MGA"]
 kinds: ["raster"]
 extensions: ["mga"]
 mime_types: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["atariMGA"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # Atari MGA
 
-No description yet.
+A picture in 256 colours for Atari 8-bit computers. Which program made it was not found.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The file has 7,856 bytes. The extension is `.mga`.
 
 ## Versions and variants
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeMga`
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Plama 256](../a/atari-8-bit-plama-256.md): also mixes rows of shades and rows of colours
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The picture has 80 × 96 pixels. Rows of 40 bytes with 16 shades take turns with rows of 40 bytes with 16 colours, four bits per pixel. At offset 7,680 are 40 bytes of text in the computer's screen codes. The last 136 bytes are unknown.
 
 ## Open questions and notes
 
@@ -68,3 +68,4 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 17704](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L17704)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeMga`

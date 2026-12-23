@@ -1,12 +1,12 @@
 ---
 id: atari-8-bit-super-irg-font
 name: "Atari 8-bit Super-IRG font"
-also_known_as: []
+also_known_as: ["SIF"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["sif"]
 mime_types: []
 platforms: ["Atari 8-bit"]
-developers: []
+developers: ["Bill Kendrick"]
 first_released: "?1990"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # Atari 8-bit Super-IRG font
 
-No description yet.
+A set of letters for Atari 8-bit computers with nearly twice the usual number of colours. Two fonts are shown in turn, so fast that their colours mix. The likely source is SIFE, Bill Kendrick's Super IRG Font Editor.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The file has 2,048 bytes. The extension is `.sif`.
 
 ## Versions and variants
 
@@ -42,7 +42,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [New Breed Software: SIFE](https://newbreedsoftware.com/atari/), what the editor does
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeAtari8Sif`
 
 ## Samples
 
@@ -54,17 +55,19 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Interlace Character Editor](../a/atari-8-bit-interlace-character-editor.md): a later editor that also has this mode
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. Two fonts of 1,024 bytes follow each other. Each has 128 characters of 8 bytes, with two bits per pixel, so letters are 4 pixels wide. Colours are not stored; RECOIL uses red, green and blue.
 
 ## Open questions and notes
 
-None recorded yet.
+- That SIFE writes `.sif` files is a guess from the names; no source says so.
 
 ## Sources
 
 - Date: no source
 - [recoil: `recoil.fu` line 18575](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L18575)
+- [New Breed Software](https://newbreedsoftware.com/atari/)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeAtari8Sif`

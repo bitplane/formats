@@ -1,7 +1,7 @@
 ---
 id: atari-8-bit-multi-color-map
 name: "Atari 8-bit Multi Color Map (MCM)"
-also_known_as: []
+also_known_as: ["MCM"]
 kinds: ["raster"]
 extensions: ["mcm"]
 mime_types: []
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # Atari 8-bit Multi Color Map (MCM)
@@ -26,7 +26,7 @@ No description yet.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The file has 11,626 bytes. The extension is `.mcm`.
 
 ## Versions and variants
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeMcm`
 
 ## Samples
 
@@ -58,7 +58,14 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The picture has 160 × 240 pixels. It is made of characters, with sprites laid over them for extra colours, up to 8 in all.
+
+| Offset | Size | Content |
+|---|---|---|
+| 0 | 10,240 | ten fonts of 1,024 bytes, one for every 3 rows of characters |
+| 10,240 | 1,200 | the map: 40 × 30 characters, one byte each |
+| 11,440 | | sprites, 30 bytes for each column of them |
+| 11,620 | 6 | colours |
 
 ## Open questions and notes
 
@@ -68,3 +75,4 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 20017](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L20017)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeMcm`

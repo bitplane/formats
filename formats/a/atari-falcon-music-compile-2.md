@@ -1,7 +1,7 @@
 ---
 id: atari-falcon-music-compile-2
 name: "Atari Falcon Music Compile 2 (RAGC)"
-also_known_as: []
+also_known_as: ["RAGC"]
 kinds: ["raster"]
 extensions: ["ragc"]
 mime_types: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # Atari Falcon Music Compile 2 (RAGC)
 
-No description yet.
+A picture in 256 colours for the Atari Falcon. RECOIL names the program that uses it as Falcon Music Compile 2; nothing else about it was found.
 
 ## How to recognise it
 
-Not recorded yet.
+The file starts with the text `RAG-D!` and two zero bytes. The extension is `.ragc`.
 
 ## Versions and variants
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeRagc`
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [RAG-D](../r/rag-d.md): the format it is a variant of; there the colours of a pixel are spread over bit planes
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. Numbers are big-endian. The width is at offset 12 and the height, less one, at 14, 2 bytes each. Offset 17 holds the bits per pixel, always 8, and offset 18 the length of the palette, always 1,024 (4 bytes). The palette starts at 30, with 4 bytes per colour: red, green, an unused byte and blue. The pixels follow, one byte each.
 
 ## Open questions and notes
 
@@ -68,3 +68,4 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 14904](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L14904)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeRagc`

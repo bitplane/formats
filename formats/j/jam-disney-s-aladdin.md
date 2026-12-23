@@ -94,7 +94,6 @@ The pixels are run-length coded. A byte below `40` hex repeats the next byte tha
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/JAM_(Disney's_Aladdin)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/JAM_(Disney%27s_Aladdin)), CC0
 - [wuimg: `src/lib/jam.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/jam.c)
 - [ModdingWiki: JAM Format](https://moddingwiki.shikadi.net/wiki/JAM_Format)

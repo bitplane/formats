@@ -71,5 +71,5 @@ From [jpeg.org](https://jpeg.org/jpegai/): brightness and colour are coded separ
 
 ## Sources
 
-- Date and description: <https://jpeg.org/jpegai/>
+- Date: <https://jpeg.org/jpegai/>, also the description
 - [Reference software README](https://gitlab.com/wg1/jpeg-ai/jpeg-ai-reference-software/-/raw/main/README.md)

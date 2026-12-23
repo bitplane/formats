@@ -1,7 +1,7 @@
 ---
 id: atari-8-bit-the-last-word-font
 name: "Atari 8-bit The Last Word font"
-also_known_as: []
+also_known_as: ["F80"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["f80"]
 mime_types: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # Atari 8-bit The Last Word font
 
-No description yet.
+Narrow letters for The Last Word, a word processor for Atari 8-bit computers that can show 80 columns of text.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The file has 512 bytes. The extension is `.f80`.
 
 ## Versions and variants
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeF80`
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Atari 8-bit bitmap font](../a/atari-8-bit-bitmap-font.md): the computer's usual font
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The data is 64 characters of 8 bytes, one bit per pixel. RECOIL draws them 16 to a row, as they are. As the letters are half the usual width, each character probably holds two of them, but no source says so.
 
 ## Open questions and notes
 
@@ -68,3 +68,4 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 18434](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L18434)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeF80`

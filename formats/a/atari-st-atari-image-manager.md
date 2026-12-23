@@ -1,7 +1,7 @@
 ---
 id: atari-st-atari-image-manager
 name: "Atari ST Atari Image Manager"
-also_known_as: []
+also_known_as: ["AIM"]
 kinds: ["raster"]
 extensions: ["im", "col"]
 mime_types: []
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["atariImageManager"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # Atari ST Atari Image Manager
@@ -26,11 +26,14 @@ No description yet.
 
 ## How to recognise it
 
-Names other tools give it: `AIM :aim:`.
+There is no signature. Sizes are fixed: grey pictures (`.im`) have 16,384 or 65,536 bytes, colour pictures (`.col`) 65,536 or 262,144.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Grey (`.im`) | not found | One byte per pixel | [RECOIL](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu) |
+| Colour (`.col`) | not found | Four bytes per pixel | as above |
 
 ## What opens it
 
@@ -43,7 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeIm`, `DecodeCol`
 
 ## Samples
 
@@ -59,7 +62,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. Pictures have 128 × 128 or 256 × 256 pixels, from the top left. Grey pictures are one byte per pixel. Colour pictures are four such pictures one after the other: one that RECOIL skips, then red, green and blue.
 
 ## Open questions and notes
 
@@ -70,3 +73,4 @@ None recorded yet.
 - Date: no source
 - [recoil: `recoil.fu` line 14448](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L14448)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 20
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeIm`, `DecodeCol`

@@ -1,7 +1,7 @@
 ---
 id: atari-8-bit-print-shop-psf
 name: "Atari 8-bit Print Shop PSF"
-also_known_as: []
+also_known_as: ["PSF"]
 kinds: ["raster"]
 extensions: ["psf"]
 mime_types: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # Atari 8-bit Print Shop PSF
 
-No description yet.
+A small black and white picture for The Print Shop on Atari 8-bit computers, a program for cards, signs and banners.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. RECOIL accepts files of 572 to 640 bytes. The extension `.psf` has other uses too.
 
 ## Versions and variants
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodePsf`
 
 ## Samples
 
@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The picture has 88 × 52 pixels, one bit per pixel, 11 bytes per row, 572 bytes in all. A set bit is black. What may follow is unknown.
 
 ## Open questions and notes
 
@@ -68,3 +68,4 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 16558](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L16558)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodePsf`

@@ -1,7 +1,7 @@
 ---
 id: atari-player-editor
 name: "Atari Player Editor"
-also_known_as: []
+also_known_as: ["APL"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["apl"]
 mime_types: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["apl"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # Atari Player Editor
 
-No description yet.
+Moving figures (sprites, called players on the Atari) for Atari 8-bit computers, from an editor that RECOIL calls Atari Player Editor.
 
 ## How to recognise it
 
-Not recorded yet.
+The file starts `9A F8 39 21` and has 1,677 bytes. The extension is `.apl`.
 
 ## Versions and variants
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeApl`
 
 ## Samples
 
@@ -58,7 +58,18 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. Each image is made of two figures 8 pixels wide.
+
+| Offset | Size | Content |
+|---|---|---|
+| 0 | 4 | `9A F8 39 21` |
+| 4 | 1 | number of images, up to 16 |
+| 5 | 1 | height, up to 48 |
+| 6 | 1 | how far apart the two figures are, up to 8 |
+| 7 | 16 | colours of the first figures |
+| 24 | 16 | colours of the second figures |
+| 42 | 768 | first figures, 48 bytes each, one bit per pixel |
+| 858 | 768 | second figures |
 
 ## Open questions and notes
 
@@ -68,3 +79,4 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 17334](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L17334)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeApl`

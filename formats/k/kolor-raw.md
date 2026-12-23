@@ -88,4 +88,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Kolor_Raw), CC0
 - [dexvert: `src/format/image/kro.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/kro.js)
 - [gdal: `doc/source/drivers/raster/kro.rst`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/kro.rst)
-- Date and layout: <https://web.archive.org/web/20140202144715/http://www.autopano.net/wiki-en/Format_KRO>
+- Date: <https://web.archive.org/web/20140202144715/http://www.autopano.net/wiki-en/Format_KRO>

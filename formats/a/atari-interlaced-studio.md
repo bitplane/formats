@@ -1,12 +1,12 @@
 ---
 id: atari-interlaced-studio
 name: "Atari Interlaced Studio"
-also_known_as: []
+also_known_as: ["IST"]
 kinds: ["raster"]
 extensions: ["ist"]
 mime_types: []
 platforms: ["Atari 8-bit"]
-developers: []
+developers: ["MadTeam"]
 first_released: "2009"
 date_basis: "sourced"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["ist"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["samples"]
 ---
 
 # Atari Interlaced Studio
 
-Atari Interlaced Studio is a graphics program for Windows.
+Pictures for Atari 8-bit computers, made with Atari Interlaced Studio, a program for Windows. Two pictures are shown in turn, so fast that their colours mix.
 
 ## How to recognise it
 
-`.ist` files are exactly 17184 bytes long.
+There is no signature. The file has 17,184 bytes. The extension is `.ist`.
 
 ## Versions and variants
 
@@ -40,13 +40,9 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
+
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeIst`
 
 ### More links
 
@@ -66,7 +62,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. Each of the two pictures has 160 × 200 pixels in 4 colours, two bits per pixel, 40 bytes per row. The first starts at offset 16 and the second at 8,208. From 16,384 come the colours: four lists of 200 bytes, one value per row, used for both pictures.
 
 ## Open questions and notes
 
@@ -77,3 +73,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/Atari_Interlaced_Studio>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Atari_Interlaced_Studio), CC0
 - [recoil: `recoil.fu` line 17546](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L17546)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeIst`

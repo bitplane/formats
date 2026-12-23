@@ -1,7 +1,7 @@
 ---
 id: atari-8-bit-visualizer
 name: "Atari 8-bit Visualizer"
-also_known_as: []
+also_known_as: ["Visualizer PIC"]
 kinds: ["raster"]
 extensions: ["pic"]
 mime_types: []
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # Atari 8-bit Visualizer
@@ -26,7 +26,7 @@ No description yet.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The file has 3,325 bytes. The extension `.pic` is shared with many other formats.
 
 ## Versions and variants
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeVisualizer`
 
 ## Samples
 
@@ -58,13 +58,14 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. Five bytes of colours come first, then a picture of 160 × 79 pixels in 4 colours, two bits per pixel, 40 bytes per row. The last 160 bytes are four lines of text in the computer's screen codes.
 
 ## Open questions and notes
 
-None recorded yet.
+- The Polish site atarionline.pl lists the program. No author or date was found.
 
 ## Sources
 
 - Date: no source
 - [recoil: `recoil.fu` line 16652](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L16652)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeVisualizer`

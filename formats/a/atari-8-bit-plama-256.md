@@ -1,7 +1,7 @@
 ---
 id: atari-8-bit-plama-256
 name: "Atari 8-bit Plama 256"
-also_known_as: []
+also_known_as: ["PLS"]
 kinds: ["raster"]
 extensions: ["pls"]
 mime_types: []
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # Atari 8-bit Plama 256
@@ -26,7 +26,7 @@ No description yet.
 
 ## How to recognise it
 
-Not recorded yet.
+The file starts with `S101`, the mark of the SFDN packing program. The extension is `.pls`.
 
 ## Versions and variants
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodePls`, `SfdnStream`
 
 ## Samples
 
@@ -54,17 +54,18 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Atari MGA](../a/atari-mga.md): also mixes rows of shades and rows of colours
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The file is packed with SFDN, which stores the difference between each half byte and the next in codes of varying length. The size of the unpacked data is at offset 4 (2 bytes, little-endian) and is always 7,680. The unpacked picture has 80 × 96 pixels in 256 colours. Rows of 40 bytes with colours take turns with rows of 40 bytes with shades, four bits per pixel.
 
 ## Open questions and notes
 
-None recorded yet.
+- The Polish site atarionline.pl lists the program. No author or date was found.
 
 ## Sources
 
 - Date: no source
 - [recoil: `recoil.fu` line 17824](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L17824)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodePls`, `SfdnStream`

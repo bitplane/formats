@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["date", "specification", "reverse engineering", "samples"]
+needs: ["date", "specification", "reverse engineering"]
 ---
 
 # Arts & Letters graphics file
 
-Arts & Letters is vector graphic design software developed by the Computer Support Corporation. (source: <http://www.arts-letters.com/>) Software titles related to GED format are Arts & Letters Editor, Arts & Letters Draw, and Arts & Letters Express. (source: <https://web.archive.org/web/20100917165021/http://arts-letters.com/draw/dl/ug_draw.pdf>) (source: <https://web.archive.org/web/20060106015427/http://www.arts-letters.com/prodpdf.html>)
+Drawings from Arts & Letters, a family of drawing programs for Windows by Computer Support Corporation. It includes Arts & Letters Editor, Draw and Express.
 
 ## How to recognise it
 

@@ -1,7 +1,7 @@
 ---
 id: atari-8-bit-zoom-4
 name: "Atari 8-bit Zoom-4"
-also_known_as: []
+also_known_as: ["ZM4"]
 kinds: ["raster"]
 extensions: ["zm4"]
 mime_types: []
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["zoom4"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # Atari 8-bit Zoom-4
@@ -26,7 +26,7 @@ No description yet.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The file has 2,048 bytes. The extension is `.zm4`.
 
 ## Versions and variants
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeZm4`
 
 ## Samples
 
@@ -58,13 +58,14 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The picture has 64 × 64 pixels in 16 shades, four bits per pixel, 32 bytes per row, from the top left.
 
 ## Open questions and notes
 
-None recorded yet.
+- The Polish site atarionline.pl lists the program as Zoom-4 Graphics Editor. No author or date was found.
 
 ## Sources
 
 - Date: no source
 - [recoil: `recoil.fu` line 16746](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L16746)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeZm4`

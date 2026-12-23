@@ -1,12 +1,12 @@
 ---
 id: atari-8-bit-texture-editor-by-mikey
 name: "Atari 8-bit Texture Editor by Mikey"
-also_known_as: []
+also_known_as: ["TXE"]
 kinds: ["texture"]
 extensions: ["txe"]
 mime_types: []
 platforms: ["Atari 8-bit"]
-developers: []
+developers: ["Mikey"]
 first_released: "?2000"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["txe"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # Atari 8-bit Texture Editor by Mikey
@@ -26,7 +26,7 @@ No description yet.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The file has 3,840 bytes. The extension is `.txe`.
 
 ## Versions and variants
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeTxe`
 
 ## Samples
 
@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The picture has 80 × 96 pixels in 16 shades, four bits per pixel, 40 bytes per row. The original program leaves an empty line below each row.
 
 ## Open questions and notes
 
@@ -68,3 +68,4 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 16722](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L16722)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeTxe`

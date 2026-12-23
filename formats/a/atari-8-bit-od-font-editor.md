@@ -1,7 +1,7 @@
 ---
 id: atari-8-bit-od-font-editor
 name: "Atari 8-bit OD Font Editor"
-also_known_as: []
+also_known_as: ["ODF"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["odf"]
 mime_types: []
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # Atari 8-bit OD Font Editor
@@ -26,7 +26,7 @@ No description yet.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The file has 1,280 bytes. The extension is `.odf`.
 
 ## Versions and variants
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeOdf`
 
 ## Samples
 
@@ -54,17 +54,18 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Atari 8-bit bitmap font](../a/atari-8-bit-bitmap-font.md): the usual font, with letters 8 rows high
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. There are 128 characters of 10 bytes. Each byte is a row of 8 pixels, with the leftmost pixel in the highest bit.
 
 ## Open questions and notes
 
-None recorded yet.
+- The Polish site atarionline.pl lists the program as OD Fonts Editor. No author or date was found.
 
 ## Sources
 
 - Date: no source
 - [recoil: `recoil.fu` line 18471](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L18471)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeOdf`

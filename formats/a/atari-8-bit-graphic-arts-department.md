@@ -1,7 +1,7 @@
 ---
 id: atari-8-bit-graphic-arts-department
 name: "Atari 8-bit Graphic Arts Department"
-also_known_as: []
+also_known_as: ["GAD"]
 kinds: ["raster"]
 extensions: ["pic"]
 mime_types: []
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # Atari 8-bit Graphic Arts Department
@@ -26,7 +26,7 @@ No description yet.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The file has 4,325 bytes. The extension `.pic` is shared with many other formats.
 
 ## Versions and variants
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeGad`
 
 ## Samples
 
@@ -58,13 +58,23 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The picture has 160 × 96 pixels in 4 colours.
+
+| Offset | Size | Content |
+|---|---|---|
+| 0 | 5 | colours |
+| 5 | 3,840 | the picture, two bits per pixel, 40 bytes per row |
+| 3,845 | 96 | one byte per row; below 128 if the row changes the colours |
+| 3,941 | 384 | new colours: four lists of 96 bytes, one value per row |
+
+A change of colours stays in force for the rows below.
 
 ## Open questions and notes
 
-None recorded yet.
+- The Polish site atarionline.pl lists the program. No page with its author or date was found.
 
 ## Sources
 
 - Date: no source
 - [recoil: `recoil.fu` line 20901](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L20901)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeGad`

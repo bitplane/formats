@@ -1,7 +1,7 @@
 ---
 id: atari-8-bit-spred
 name: "Atari 8-bit SprEd"
-also_known_as: []
+also_known_as: ["SPR"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["spr"]
 mime_types: []
@@ -16,21 +16,24 @@ registry_ids:
   loc: []
   dexvert: ["sprEd"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # Atari 8-bit SprEd
 
-No description yet.
+Moving figures (sprites) for Atari 8-bit computers, with one or more pictures for animation, from the editor SprEd.
 
 ## How to recognise it
 
-Names other tools give it: `SprEd Sprite`.
+The file starts with `Spr!`. The extension is `.spr`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Older kind | not found | Number of pictures at offset 16, height at 17 | [RECOIL](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu) |
+| Newer kind | not found | Zero at offset 16, then the same values one byte later | as above |
 
 ## What opens it
 
@@ -42,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeSprEd`
 
 ## Samples
 
@@ -58,13 +61,15 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The Atari draws figures 8 pixels wide, so an image is built from 2 or 4 of them, side by side or on top of each other. The header has 19 bytes. It says if rows are doubled (offset 9), how the parts are joined (10), the gaps between them (11 to 13) and if colours change on each row (14). Then come the colours of all parts, the pictures, one bit per pixel, and the colours for each row, if there are any.
 
 ## Open questions and notes
 
-None recorded yet.
+- A newer sprite editor of the same name runs in web browsers and was announced in 2022. Whether it is related was not checked, as the forum refuses automated readers.
 
 ## Sources
 
 - Date: [recoil: `www/news.xml`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/www/news.xml) (RECOIL 3.3.0, 2015-08-07)
 - [recoil: `recoil.fu` line 17380](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L17380)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeSprEd`
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `SprEd Sprite`, from 3 files

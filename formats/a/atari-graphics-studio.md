@@ -1,12 +1,12 @@
 ---
 id: atari-graphics-studio
 name: "Atari Graphics Studio"
-also_known_as: []
+also_known_as: ["AGS"]
 kinds: ["raster"]
 extensions: ["ags"]
 mime_types: []
 platforms: ["Atari 8-bit"]
-developers: []
+developers: ["MadTeam"]
 first_released: "?2005"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["ags"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # Atari Graphics Studio
 
-Atari Graphics Studio (AGS) is a raster graphics format associated with the Atari Graphics Studio application.
+Pictures from Atari Graphics Studio, a program by MadTeam for making pictures for Atari 8-bit computers.
 
 ## How to recognise it
 
-Names other tools give it: `Atari Graphics Studio bitmap`.
+The file starts with the letters `AGS`. The extension is `.ags`.
 
 ## Versions and variants
 
@@ -40,16 +40,13 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
+### From the ArchiveTeam wiki
 
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 - [Atari Graphics Studio](http://g2f.atari8.info/)
 
 ## Documentation
 
-None found yet.
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeAgs`
 
 ## Samples
 
@@ -57,7 +54,7 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- [Atari Graphics Studio](https://g2f.atari8.info/), offered by its maker
 
 ## Related formats
 
@@ -65,7 +62,18 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. Numbers are little-endian.
+
+| Offset | Size | Content |
+|---|---|---|
+| 0 | 3 | `AGS` |
+| 3 | 1 | kind of picture; RECOIL knows `0B` and `13` |
+| 4 | 1 | bytes in a row |
+| 5 | 2 | number of rows |
+| 7 | 8 | colours, two sets of four |
+| 16 | | the picture, in two parts of the same size |
+
+Kind `0B` has two pictures of 4 colours each, whose rows take turns. Kind `13` has 16 shades.
 
 ## Open questions and notes
 
@@ -76,3 +84,6 @@ None recorded yet.
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Atari_Graphics_Studio), CC0
 - [recoil: `recoil.fu` line 17943](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L17943)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeAgs`
+- [Atari Graphics Studio](https://g2f.atari8.info/)
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `Atari Graphics Studio bitmap`

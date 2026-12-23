@@ -92,7 +92,6 @@ Not written yet.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/JPEG_XR>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/JPEG_XR), CC0
 - [im: `config/delegates.xml.in`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/config/delegates.xml.in)
 - Date: <https://en.wikipedia.org/wiki/JPEG_XR>

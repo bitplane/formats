@@ -89,4 +89,4 @@ Not written yet.
 
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/JPEG_Pleno), CC0
 - <https://gitlab.com/wg1/jpeg-pleno-refsw>
-- Date and parts: <https://jpeg.org/jpegpleno/workplan.html>
+- Date: <https://jpeg.org/jpegpleno/workplan.html>
