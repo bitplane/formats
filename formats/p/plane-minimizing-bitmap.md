@@ -49,6 +49,8 @@ No open reader was found.
 
 - [AmigaOS wiki: PMBC IFF High-color Image Format](https://wiki.amigaos.net/wiki/PMBC_IFF_High-color_Image_Format): an announcement by the maker, with no layout
 
+- The program's manual, in `apa.lzh` on the [disks of Imagemaster 1.60](https://aminet.net/package/gfx/edit/ImageMaster), cut in two on disks 4 and 5. It describes the format in a few lines, in `hlp_save` and `imh_idfile`
+
 None from the makers with a layout was found. The one below was worked out for this page.
 
 ## Samples
@@ -73,7 +75,9 @@ Worked out from the code of `rdpmbc` and `wrpmbc`, the maker's own reader and wr
 - 3,000 cut-off or altered files were tried, to see what is refused.
 - 640×400, 4095×9, 32767×1 and 1×32767 were tried too.
 
-It was not tried in Imagemaster itself, on a real Amiga, or with a file from a real user.
+A second reader and writer were made from this page alone, and compared with `rdpmbc` and `wrpmbc` in the same way. They agreed on 31,306 blocks written by both, and on 350 valid files that `wrpmbc` would not write. Of 350 damaged files, the new reader refused 200 and read the rest exactly as `rdpmbc` did.
+
+Imagemaster 1.60 itself was then run in an Amiga emulator. It opened a 640×400 picture from the new writer, and saved it again with every pixel the same. It was not tried on a real Amiga, or with a file from a real user.
 
 ### Header
 
@@ -108,6 +112,12 @@ Red, green and blue are packed separately, as planes of 64 values. A plane that 
 In a `PmBC` file, a plane for the mask follows in every block, also after kinds 5 to 7.
 
 The second and later planes, and the mask, begin with a mode byte of their own. Only its low 5 bits count. `wrpmbc` puts the block's top 3 bits there again, but after a block of kind 5 to 7 the mask gets those of an earlier block. A reader has to ignore them.
+
+### Masks
+
+A mask is 0 for pixels outside the shape. **Imagemaster writes 1, not 255, for those inside**, for example when an oval is cut out of a picture. A reader that uses the mask as alpha must turn 1 into 255, or the picture is almost invisible.
+
+When Imagemaster lays a picture over another, any value from 1 to 255 is fully solid. It has no half see-through pixels. It ignores the mask when it shows a picture by itself, so the colours outside the shape can be seen. In a cut-out they are black.
 
 ### Modes of a plane
 
@@ -221,7 +231,7 @@ Outside the picture, `wrpmbc` fills edge blocks with whatever follows in memory,
 
 - No file from a real user was found. All files tested were made for the test.
 - It is not known whether files from before 1993 have the same layout.
-- The announcement says a picture can have 8 bits of alpha or a 1-bit mask. The file has only one way to store both, with 8 bits for each pixel, and nothing in it says which was meant. Which values are solid was not found.
+- The announcement says a picture can have 8 bits of alpha or a 1-bit mask, and the manual says "an alpha channel and image shape mask". The file has only one way to store both, with 8 bits for each pixel, and nothing in it says which was meant. No program that writes real alpha was found.
 - The announcement says the files were about 16% smaller on average than 24-bit [ILBM](../i/ilbm.md), and at best 30 to 40 times smaller. This was not tested.
 - The title of the wiki's page says IFF, but the file has no IFF chunks. The announcement says so too.
 - The program's own list of modules calls the format "PMBC exact file".
@@ -232,4 +242,6 @@ Outside the picture, `wrpmbc` fills edge blocks with whatever follows in memory,
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Plane Minimizing Bitmap Compression bitmap)
 - Layout: `rdpmbc` (26,324 bytes), `wrpmbc` (26,888 bytes) and `pmbc.rexx`, in `piarc.lzh` on the disks of Imagemaster 1.60, read and run 2026-12-23
 - How the program passes a picture to a module: `texture.c` in the maker's developer kit, `dd.lzh` on disk 1 of the same disks, read 2026-12-23
+- Masks: Imagemaster 1.60 in an Amiga emulator, 2026-12-23. An oval was cut out and saved, and a picture with 16 mask values was laid over another with the `merge` command
+- What the format is for: `hlp_save` and `imh_idfile` in the program's manual, read 2026-12-23
 - Free release: [readme on Aminet](https://aminet.net/package/gfx/edit/ImageMaster), 2008
