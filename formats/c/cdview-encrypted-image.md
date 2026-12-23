@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["cdViewEncryptedJPG"]
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # CDView encrypted image
@@ -57,7 +57,6 @@ CDView might require some sort of passcode to make it work.
 
 ## Samples
 
-None that can be linked.
 - [dexvert samples: cdViewEncryptedJPG](https://sembiance.com/fileFormatSamples/image/cdViewEncryptedJPG/)
 
 ## Original software
@@ -82,7 +81,7 @@ Essentially, to decrypt or encrypt a file, [xor](https://fileformats.archiveteam
 
 ## Open questions and notes
 
-- The wiki names samples on a site that refuses automated readers, so its links were left out. They hold adult content.
+- The original files hold adult content. The links to DiscMaster are from the wiki; that site refuses automated readers, so they were not opened.
 
 ## Sources
 
