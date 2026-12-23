@@ -45,7 +45,7 @@ The table above lists the kinds. RECOIL also reads `.scr` files from other compu
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads |
+| [pillow-zx-spectrum](https://pypi.org/project/pillow-zx-spectrum/) (Pillow plugin) | reads |
 | ImageMagick | reads |
 | RECOIL | reads the kinds in the table above; no writing |
 | abydosconvert | decodes the picture |

@@ -1,7 +1,7 @@
 ---
 id: windows-metafile
 name: "Windows Metafile"
-also_known_as: []
+also_known_as: ["WMF"]
 kinds: ["raster and vector"]
 extensions: ["wmf", "wmz", "apm"]
 mime_types: ["image/wmf"]
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["wmf"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: ["original software"]
 ---
 
 # Windows Metafile
@@ -38,18 +38,19 @@ Names other tools give it: `Aldus Placeable Metafile`, `image/wmf`.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| Windows Metafile Image | not given | [x-fmt/119](https://pronom.nationalarchives.gov.uk/x-fmt/119) |
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Windows 3.0 | 1990 | First version | [Wikipedia: Windows Metafile](https://en.wikipedia.org/wiki/Windows_Metafile) |
+| Windows 3.1 | 1992 | Fully described for the first time, in the books of the development kit | as above |
+| [MS-WMF] | September 2006 | New description by Microsoft; version 18 is from 23 April 2024 | [Microsoft](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-wmf/4813e7fd-52d0-4f42-965f-228c8b7488d2) |
+| Any | not given | [x-fmt/119](https://pronom.nationalarchives.gov.uk/x-fmt/119) | PRONOM |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | Pillow | reads, with conditions |
-| Pillow plugin (third party) | reads |
+| [pillow-wmf](https://pypi.org/project/pillow-wmf/) (Pillow plugin) | draws the picture on any system, as Windows does |
 | ImageMagick | reads, with conditions |
 | iio2png | decodes the picture |
 | wmf2svg | separate converter |
@@ -66,15 +67,10 @@ As PRONOM lists them:
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
+### From the ArchiveTeam wiki
 
-Not all of these have been checked against the table above.
-
-- [Inkscape](http://inkscape.org/)
 - [Scribus](../s/scribus.md)
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick)
 - [libUEMF](https://sourceforge.net/projects/libuemf/)
 - [libwmf](http://wvware.sourceforge.net/libwmf.html)
 - [UniConvertor](https://sk1project.net/modules.php?name=Products&product=uniconvertor)
@@ -82,7 +78,7 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-- [[MS-WMF]: Windows Metafile Format](https://msdn.microsoft.com/en-us/library/cc250370.aspx) - Current version
+- [[MS-WMF]: Windows Metafile Format](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-wmf/4813e7fd-52d0-4f42-965f-228c8b7488d2) - Current version
 - [Windows Metafile Format (wmf) Specification](https://www.loc.gov/preservation/digital/formats/digformatspecs/WindowsMetafileFormat(wmf)Specification.pdf) - Unknown version, 2007
 - [Microsoft Docs: Windows-Format Metafiles](http://msdn.microsoft.com/en-us/library/dd145202%28v=VS.85%29.aspx)
 
@@ -90,7 +86,6 @@ Not all of these have been checked against the table above.
 
 - [Wikipedia article](https://en.wikipedia.org/wiki/Windows_Metafile)
 - [Microsoft Windows Metafile File Format Summary](https://www.fileformat.info/format/wmf/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats).
-- [Microsoft support: Windows Metafile Functions & Aldus Placeable Metafiles](http://support.microsoft.com/kb/66949)
 - [MSDN: WmfPlaceableFileHeader structure](http://msdn.microsoft.com/en-us/library/windows/desktop/ms534075%28v=vs.85%29.aspx)
 - <http://wvware.sourceforge.net/caolan/ora-wmf.html>
 
@@ -111,11 +106,17 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From the source of deark and Wikipedia.
+
+- Most files start with 22 bytes added by Aldus: `D7 CD C6 9A`, the frame of the picture and its scale. Without them, the size of the drawing is not known.
+- A header of 18 bytes follows, starting with `01 00 09 00`.
+- Then come records, one for each drawing command. Each has its size, its number and its values.
+- Some records make a tool, such as a pen, a brush or a font. It goes into a table, and later records choose it by its number.
+- Bitmaps are stored inside records too, so a WMF file can hold nothing but one picture.
 
 ## Open questions and notes
 
-- ImageMagick uses libwmf where built, and LibreOffice as an outside program otherwise
+None recorded yet.
 
 ## Sources
 
@@ -124,3 +125,6 @@ Not written yet.
 - [dexvert: `src/format/image/wmf.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/wmf.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 474
 - [im: `config/delegates.xml.in`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/config/delegates.xml.in)
+- [Microsoft: \[MS-WMF\]](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-wmf/4813e7fd-52d0-4f42-965f-228c8b7488d2)
+- [Wikipedia: Windows Metafile](https://en.wikipedia.org/wiki/Windows_Metafile)
+- [deark: `modules/wmf.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/wmf.c)

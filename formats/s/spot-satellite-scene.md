@@ -36,7 +36,7 @@ None recorded.
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads, with conditions |
+| [pillow-netpbm](https://pypi.org/project/pillow-netpbm/) (Pillow plugin) | reads, if Netpbm's converters are installed |
 | netpbm spottopgm spottopgm | decodes the picture |
 | XnView | named in its format list, depth unknown |
 | netpbm spottopgm | reads one band at a time; made with only a few example files |

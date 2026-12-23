@@ -38,7 +38,7 @@ The version number is in the header: 1.00, 2.00, 2.10 or 2.20. The flat view is 
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads, with conditions |
+| [pillow-netpbm](https://pypi.org/project/pillow-netpbm/) (Pillow plugin) | reads, if Netpbm's converters are installed |
 | netpbm srftopam | reads all pictures; `pamtosrf` writes |
 | abydosconvert | decodes the picture |
 | srftopam | separate converter |

@@ -41,7 +41,7 @@ From netpbm.
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads, with conditions |
+| [pillow-netpbm](https://pypi.org/project/pillow-netpbm/) (Pillow plugin) | reads, if Netpbm's converters are installed |
 | netpbm sirtopnm | reads types 11 and 17; `pnmtosir` writes |
 | XnView | named in its format list, depth unknown |
 

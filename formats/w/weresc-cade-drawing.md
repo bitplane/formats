@@ -6,7 +6,7 @@ kinds: ["vector"]
 extensions: ["dtc"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Weresc"]
 first_released: "~2006"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -15,18 +15,18 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["werescCADEDrawing"]
-opened_by: "nothing found"
-status: draft
+opened_by: "closed program only"
+status: researched
 needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # Weresc CADE drawing
 
-No description yet.
+Technical drawings from CADE and CADE Pro, drawing programs for Windows by Weresc (Web Resource Co).
 
 ## How to recognise it
 
-Not recorded yet.
+Files start with `0C 1E`, the text `CADEbinary`, and `01 00 00 00`.
 
 ## Versions and variants
 
@@ -34,7 +34,11 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
+| Program | What it does |
+|---|---|
+| CADE | the original program |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
@@ -58,9 +62,10 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- The maker's website, www.weresc.com, refuses automated readers, so nothing could be learnt there.
 
 ## Sources
 
 - Date: no source
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Weresc CADE drawing)
+- [TrID definitions](https://mark0.net/soft-trid-e.html)

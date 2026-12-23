@@ -45,7 +45,7 @@ Names other tools give it: `deark: neochrome`, `Neochrome :neo:`.
 | deark | decodes the picture |
 | [Netpbm](https://netpbm.sourceforge.net/doc/neotoppm.html) | `neotoppm` reads, `ppmtoneo` writes |
 | [abydos](http://snisurset.net/code/abydos/) | decodes the picture |
-| Pillow plugin (third party) | reads |
+| [pillow-degas](https://pypi.org/project/pillow-degas/) (Pillow plugin) | reads |
 | XnView | in its format list |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.

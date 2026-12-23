@@ -1,14 +1,14 @@
 ---
 id: wigmore-artist-64
 name: "Wigmore Artist 64"
-also_known_as: []
+also_known_as: ["Artist 64"]
 kinds: ["raster"]
 extensions: ["wig", "a64"]
 mime_types: []
 platforms: ["Commodore 64"]
 developers: []
 first_released: "~1986"
-date_basis: "sourced"
+date_basis: "unsourced estimate"
 registry_ids:
   just_solve: "Wigmore Artist 64"
   pronom: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["artist64"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["date", "versions"]
 ---
 
 # Wigmore Artist 64
 
-Wigmore Artist 64 is a raster image format associated with the Wigmore Artist 64 drawing program for Commodore computers.
+Pictures from Wigmore Artist 64, a paint program for the Commodore 64.
 
 ## How to recognise it
 
-Names other tools give it: `Artist 64 :a64:`.
+Files are 10,242 bytes long. No signature is recorded.
 
 ## Versions and variants
 
@@ -36,19 +36,11 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| abydosconvert | decodes the picture |
-| RECOIL | decodes the picture: plain multicolour bitmap |
-| XnView | named in its format list, depth unknown |
+| RECOIL | reads the picture; since version 3.2.0 (January 2015) |
+| abydos | reads the picture |
+| XnView | in its list of formats; how much it reads was not found |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [abydos](http://snisurset.net/code/abydos/)
 
 ## Documentation
 
@@ -70,7 +62,17 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's decoder. The picture uses the C64's multicolour mode: 160 × 200 pixels, with up to four colours in each block of 4 × 8 pixels.
+
+| Place | Length | What it holds |
+|---|---|---|
+| 0 | 2 | Load address |
+| 2 | 8,000 | The pixels |
+| 8,194 | 1,000 | Screen memory, with two colours for each block |
+| 9,218 | 1,000 | Colour memory |
+| 10,241 | 1 | Background colour |
+
+The numbers count from the start of the file.
 
 ## Open questions and notes
 
@@ -83,3 +85,4 @@ None recorded yet.
 - [dexvert: `src/format/image/artist64.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/artist64.js)
 - [recoil: `recoil.fu` line 10778](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10778)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 48
+- [RECOIL news](https://recoil.sourceforge.net/news.html)

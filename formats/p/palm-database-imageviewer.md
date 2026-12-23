@@ -42,7 +42,7 @@ The header has a field that may be a version number. The ArchiveTeam wiki notes 
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads, with conditions |
+| [pillow-netpbm](https://pypi.org/project/pillow-netpbm/) (Pillow plugin) | reads, if Netpbm's converters are installed |
 | ImageMagick | reads and writes |
 | deark | decodes the picture |
 | netpbm pdbimgtopam | decodes the picture |

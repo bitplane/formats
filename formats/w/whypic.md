@@ -1,14 +1,14 @@
 ---
 id: whypic
 name: "WhyPic"
-also_known_as: []
+also_known_as: ["YPC"]
 kinds: ["raster"]
 extensions: ["ypc"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows", "DOS", "OS/2"]
+developers: ["Osamu Yamaji"]
 first_released: "~1998"
-date_basis: "sourced"
+date_basis: "unsourced estimate"
 registry_ids:
   just_solve: "WhyPic"
   pronom: []
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["whyPic"]
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["versions"]
+status: researched
+needs: ["date", "specification", "reverse engineering"]
 ---
 
 # WhyPic
 
-WhyPic is a compressed image file format and associated software, developed by Osamu Yamaji. Most of the information about it is in Japanese.
+Packed pictures by a program of the same name by Osamu Yamaji of Kyoto University. Program and documentation are in Japanese.
 
 ## How to recognise it
 
@@ -32,29 +32,21 @@ Names other tools give it: `WhyPic bitmap`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 1.0 | not found | First version | [WhyPic website (archived)](https://web.archive.org/web/20051120055113/http://www-lab25.kuee.kyoto-u.ac.jp/member/yamaji/freesoft.html) |
+| 1.1 | not found | The file format changed; 16-colour pictures unpack twice as fast | as above |
+| 1.2 | not found | 256-colour pictures | as above |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: own decoder; not independently checked |
-| konvertor (run by dexvert, win7) | named in its format list, depth unknown |
-| XnView | needs a closed or Windows-only part |
-
-PNGCrushCS says its layout came from: not stated.
+| WhyPic (Windows, DOS) | the original program; turns the files into [BMP](../b/bmp.md) and back |
+| XnView, Konvertor | named by the wiki; how much they read was not found |
+| PNGCrushCS | has a decoder; does not say where the layout comes from, and nobody else has checked it |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- WhyPic
-  - [Vector Software Pack for Win Gold](https://archive.org/details/VectorSoftwarePackforWinGold20000Titles) → (Disc 6) → WIN95/ART/GRAPHICS/CONV/WHYPIC11.LZH
-  - [WhyPic for OS/2 Warp (archived)](https://web.archive.org/web/20210525133949/http://nyaos.org/VA009797/warp/whypic.html) → ypc12os2r2.lzh (apparently an OS/2 port)
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 
 ## Documentation
 
@@ -83,7 +75,7 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- The author's own description, FORMAT.DOC, is inside the archives linked above, which were not opened. A summary can still be written.
 
 ## Sources
 
@@ -92,3 +84,4 @@ None recorded yet.
 - <https://github.com/Hawkynt/PNGCrushCS/tree/main/Hawkynt.FileFormats.Images/Formats/WhyPic>
 - [dexvert: `src/format/image/whyPic.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/whyPic.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 471
+- [WhyPic website (archived)](https://web.archive.org/web/20051120055113/http://www-lab25.kuee.kyoto-u.ac.jp/member/yamaji/freesoft.html), in Japanese; the original is gone

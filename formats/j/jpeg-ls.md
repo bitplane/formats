@@ -45,7 +45,7 @@ PRONOM lists it once, as [fmt/150](https://pronom.nationalarchives.gov.uk/fmt/15
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads and writes |
+| [pillow-jpls](https://pypi.org/project/pillow-jpls/) (Pillow plugin) | reads and writes |
 | ffmpeg | decodes the picture |
 | wuimg | decodes the picture |
 | XnView | needs a closed or Windows-only part |

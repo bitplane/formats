@@ -73,6 +73,6 @@ Low byte first. The picture is cut into tiles of 512x512 pixels. Each tile is pa
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/TG4_(Image_Machines)), CC0
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 436
-- <https://hwiegman.home.xs4all.nl/fileformats/tg4/tg4.doc>
+- <https://web.archive.org/web/20210610121243/http://hwiegman.home.xs4all.nl/fileformats/tg4/tg4.doc> (archived copy)
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Tg4`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Tg4)
 - TG4 File Format, IMageCenter User's Guide: <http://web.archive.org/web/20221211212122/http://hwiegman.home.xs4all.nl/fileformats/tg4/tg4.doc>

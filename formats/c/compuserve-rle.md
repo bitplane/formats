@@ -49,7 +49,7 @@ Names other tools give it: `CompuServe RLE bitmap`, `deark: cserve_rle`, `Color 
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads, with conditions |
+| [pillow-netpbm](https://pypi.org/project/pillow-netpbm/) (Pillow plugin) | reads, if Netpbm's converters are installed |
 | RECOIL | decodes the picture |
 | deark | decodes the picture |
 | netpbm cistopbm | decodes the picture |

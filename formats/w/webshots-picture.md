@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["wbz", "wb1", "wbd", "wbc", "wbp"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Webshots"]
 first_released: "~1997"
 date_basis: "estimate, with a sourced limit of >=1995"
 registry_ids:
@@ -16,23 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["webshotsPicture"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: ["date", "versions", "specification"]
 ---
 
 # Webshots picture
 
-Webshots picture is a family of proprietary raster image file formats associated with the Webshots Desktop application (predecessor of Smile Desktop).
-
-A Webshots file contains one or more embedded [JPEG](../j/jpeg.md) files. Part of the JPEG file may be obfuscated.
+Wallpaper pictures and collections of them for Webshots, a program that changes the picture on the desktop. Inside are ordinary [JPEG](../j/jpeg.md) pictures, partly scrambled in some files.
 
 ## How to recognise it
 
-WBC files begin with bytes `AB 16 FA 95`.
-
-WBZ files begin with bytes `43 AB 91 67`.
-
-Names other tools give it: `Webshots Image`, `WebShots Collection`, `WebShots :wbc:`.
+| Extension | Start of the file |
+|---|---|
+| `.wbz` | `43 AB 91 67` |
+| `.wbc` | `AB 16 FA 95` |
+| `.wb1` | the text `WWBB1111` |
 
 ## Versions and variants
 
@@ -42,18 +40,10 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| UWC, Ultimate Webshots Converter (Visual Basic, open source) and kUWC (Python) | decodes the picture: named by the wiki, with PDF descriptions of WBZ, WBC and WBX by the same project |
-| XnView | unpacks the pictures inside: JPEGs inside, some scrambled; reverse-engineering notes linked from the wiki |
+| Ultimate Webshots Converter (UWC) | open source; turns the files into ordinary pictures; kUWC is a version in Python |
+| XnView | in its list of formats; how much it reads was not found |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [UWC](http://uwc.setaou.net/): Ultimate Webshots Converter; open source [Visual Basic](https://fileformats.archiveteam.org/wiki/Visual_Basic) utility
-- [kUWC](http://sourceforge.net/projects/uwc/files/kUWC%20%28UWC%20for%20Linux%29/): [Python](https://fileformats.archiveteam.org/wiki/Python) port of UWC
 
 ## Documentation
 
@@ -74,7 +64,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [JPEG](../j/jpeg.md): what the files hold
 
 ## Technical specification
 
@@ -82,8 +72,9 @@ Not written yet.
 
 ## Open questions and notes
 
-- PNGCrushCS's WebShots entry names no source and has no outside check
-- not credited
+- The UWC project describes the layout in three PDF files, linked above. They were not read for this page (not checked), because the site refuses automated readers. A summary can still be written.
+- The company was founded in September 1995. Its desktop program came later, so the date is an estimate.
+- The reader in PNGCrushCS does not say where its layout comes from.
 
 ## Sources
 
@@ -92,3 +83,5 @@ Not written yet.
 - <http://uwc.setaou.net/>
 - <http://downloads.sourceforge.net/uwc/WBZ-File-Format.pdf>
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/WebShots`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/WebShots)
+- [TrID definitions](https://mark0.net/soft-trid-e.html)
+- [Wikipedia: Webshots](https://en.wikipedia.org/wiki/Webshots)

@@ -45,7 +45,7 @@ Files begin with ASCII characters "`AmSp`".
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads |
+| [amos-abk](https://pypi.org/project/amos-abk/) (Pillow plugin) | reads |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 

@@ -44,7 +44,7 @@ Files begin with `AmBk` and have `Pac.Pic.` at offset 12. The extension is `.abk
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads |
+| [amos-abk](https://pypi.org/project/amos-abk/) (Pillow plugin) | reads |
 | RECOIL | decodes the picture |
 | deark | decodes the picture |
 | abydosconvert | decodes the picture |

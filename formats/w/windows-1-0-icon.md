@@ -6,9 +6,9 @@ kinds: ["icon or cursor"]
 extensions: ["ico"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Microsoft"]
 first_released: "1985"
-date_basis: "sourced"
+date_basis: "estimate, with a sourced limit of >=1985"
 registry_ids:
   just_solve: "Windows 1.0 Icon"
   pronom: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # Windows 1.0 Icon
 
-The Windows 1.x variant of the ICO format is used in Microsoft Windows versions 1 and 2 to define monochrome icons. It has little in common with the [ICO](../i/ico.md) format used by Windows 3 and above.
+Black-and-white icons for Windows 1 and 2. They have little in common with the [ICO](../i/ico.md) files of Windows 3 and later.
 
 ## How to recognise it
 
-Not recorded yet.
+Files start with `01 00`, `01 01` or `01 02`.
 
 ## Versions and variants
 
@@ -36,7 +36,7 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture |
+| deark | turns the icon into a picture |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -89,10 +89,11 @@ A file in 'device independent' format is stored at double its eventual size (so 
 
 ## Open questions and notes
 
-None recorded yet.
+- The date is a limit: Windows 1.0 came out on 20 November 1985.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Windows_1.0>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Windows_1.0_Icon), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt)
+- [deark: `modules/ico.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/ico.c)

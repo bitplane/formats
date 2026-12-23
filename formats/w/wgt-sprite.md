@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["spr"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["Chris Egerter"]
 first_released: "1992"
-date_basis: "sourced"
+date_basis: "unsourced estimate"
 registry_ids:
   just_solve: "WGT Sprite"
   pronom: []
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["wgtSprite"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: ["date", "versions"]
 ---
 
 # WGT Sprite
@@ -46,9 +46,7 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - WGT
   - v1.0: [WGT_TC1.ZIP](http://cd.textfiles.com/swexplorer/disk2/A065/WGT_TC1.ZIP), [WGT_TP1.ZIP](http://cd.textfiles.com/megmonster/PASPROG/WGT_TP1.ZIP)
@@ -80,7 +78,13 @@ Other WGT formats include:
 
 ## Technical specification
 
-Not written yet.
+From wuimg's reader. Numbers have the low byte first.
+
+- The version, 2 bytes, up to 5.
+- The text ` Sprite File `, 13 letters long with the spaces.
+- A palette of 256 colours, 3 bytes each with 6 bits used.
+- The number of sprites, 2 bytes. From version 4 on, one more sprite follows than the number says.
+- For each sprite: 2 bytes that say whether it is used; if it is, the width and height, 2 bytes each, and the pixels, one byte each and not packed.
 
 ## Open questions and notes
 
@@ -91,3 +95,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/WGT_Sprite>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/WGT_Sprite), CC0
 - [wuimg: `src/lib/wgtspr.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/wgtspr.c)
+- [WGT source code](https://github.com/Fissuras/WGT)

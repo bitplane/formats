@@ -46,7 +46,7 @@ Pictures from Spectrum 512, a paint program for the Atari ST by Trio Engineering
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads, with conditions |
+| [pillow-netpbm](https://pypi.org/project/pillow-netpbm/) (Pillow plugin) | reads, if Netpbm's converters are installed |
 | RECOIL | reads all kinds; no writing |
 | deark | decodes the picture |
 | netpbm sputoppm | reads `.spu`; `spctoppm` reads `.spc` and `ppmtospu` writes `.spu` |

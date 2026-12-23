@@ -50,7 +50,7 @@ Files come in two forms: a bare codestream ([fmt/1484](https://pronom.nationalar
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads and writes |
+| [pillow-jxl-plugin](https://pypi.org/project/pillow-jxl-plugin/), [jxlpy](https://pypi.org/project/jxlpy/) (Pillow plugins) | reads and writes |
 | ImageMagick | reads and writes, with conditions |
 | netpbm jpegxltopam | decodes the picture |
 | GDAL | decodes the picture |

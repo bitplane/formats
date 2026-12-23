@@ -36,7 +36,7 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads and writes |
+| [wsq](https://pypi.org/project/wsq/) (Pillow plugin) | reads and writes |
 | NIST NBIS (dwsq) | decodes the picture |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.

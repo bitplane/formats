@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["mif"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["IBM"]
 first_released: "~1998"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["webArtDesignerGraphics"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions", "specification", "reverse engineering"]
 ---
 
 # WebArt Designer MIF
 
-No description yet.
+Pictures from WebArt Designer, a program for web graphics that was part of IBM's WebSphere products.
 
 ## How to recognise it
 
-Names other tools give it: `WebArt Designer graphics`.
+Files start with `MIMG` and `0D 0A 1A` (`4D 49 4D 47 0D 0A 1A`). `MHDR` follows at byte 12 and `IPNG`, with a PNG picture after it, at byte 24.
 
 ## Versions and variants
 
@@ -36,7 +36,7 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| foremost (file carver) | unpacks the pictures inside |
+| foremost | a tool that finds files inside other files; it takes out the PNG pictures |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [PNG](../p/png.md): the file is built in a similar way and holds PNG pictures
 
 ## Technical specification
 
@@ -62,9 +62,10 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- What the file holds besides the PNG pictures was not found out. TrID's pattern shows texts about pages and backgrounds.
 
 ## Sources
 
 - Date: no source
 - [dexvert: `src/format/image/webArtDesignerGraphics.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/webArtDesignerGraphics.js)
+- [TrID definitions](https://mark0.net/soft-trid-e.html)

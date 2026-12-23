@@ -3,12 +3,12 @@ id: windows-fax-cover-page
 name: "Windows Fax cover page (CPE)"
 also_known_as: []
 kinds: ["fax or scanned page"]
-extensions: ["cpe"]
+extensions: ["cpe", "cov"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Microsoft"]
 first_released: "1995"
-date_basis: "sourced"
+date_basis: "estimate, with a sourced limit of >=1995"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,33 +16,37 @@ registry_ids:
   loc: []
   dexvert: ["windowsFAXCover"]
 opened_by: "AI-written decoder only"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["date", "samples", "reverse engineering"]
 ---
 
 # Windows Fax cover page (CPE)
 
-No description yet.
+Cover pages for faxes, made with the Fax Cover Page Editor that came with Windows. A page holds text, lines and pictures, with places for names and numbers that are filled in when the fax is sent.
 
 ## How to recognise it
 
-Names other tools give it: `Windows FAX cover`.
+Files start with the text `FAXCOVER-VER` and three digits.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 003 and 004 (`.cpe`) | not found | A list of drawn objects | [dexvert](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2png/windowsFAXCover) |
+| 005 (`.cov`) | not found | Holds the page as an [EMF](../e/enhanced-metafile.md) drawing | as above |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| vibe2png (AI-written decoder in dexvert) | decodes the picture: versions 003, 004 and 005 (.cov, which holds an EMF); no accuracy figure and no word on how the layout was found |
+| Fax Cover Page Editor | the original program |
+| dexvert (`vibe2png`) | an AI-written decoder for all three versions; does not say how well it was tested |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [dexvert: notes on the format](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2png/windowsFAXCover/windowsFAXCover.txt), written by AI
 
 ## Samples
 
@@ -50,23 +54,24 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-- Fax Cover Page Editor; Windows; part of Windows
-- Where: made by Microsoft's Fax Cover Page Editor, part of Windows
+- The Fax Cover Page Editor is part of the Business, Ultimate and Enterprise editions of Windows, by [FileInfo](https://fileinfo.com/extension/cov).
 
 ## Related formats
 
-None recorded yet.
+- [EMF](../e/enhanced-metafile.md): the drawing inside newer files
+- [WinFax Cover Page](../w/winfax-cover-page.md): the same idea in another program
 
 ## Technical specification
 
-Not written yet.
+The only description found was written by AI, so check it against real files. By its account, version 005 has a header of 36 bytes with the size of the page in hundredths of an inch, and a complete EMF drawing after it. Versions 003 and 004 have a header of 30 or 32 bytes and then the objects, stored the way Microsoft's MFC library does.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS issue 973
+- The date is a limit, the year of Windows 95.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Windows_95>
 - [dexvert: `bin/vibe2png/windowsFAXCover/windowsFAXCover.txt`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2png/windowsFAXCover/windowsFAXCover.txt)
 - <https://fileinfo.com/extension/cov>
+- [TrID definitions](https://mark0.net/soft-trid-e.html)

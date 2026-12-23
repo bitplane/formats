@@ -49,7 +49,7 @@ Names other tools give it: `JBIG raster bitmap`.
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads, with conditions |
+| [pillow-netpbm](https://pypi.org/project/pillow-netpbm/) (Pillow plugin) | reads, if Netpbm's converters are installed |
 | wuimg | decodes the picture |
 | XnView | needs a closed or Windows-only part |
 | [JBIG-KIT](https://www.cl.cam.ac.uk/~mgk25/jbigkit/) (C, Markus Kuhn) | reads and writes: `jbig.c` handles nearly all of the standard but holds the whole picture in memory; `jbig85.c` does only the T.85 fax profile, a few lines at a time. Comes with command-line converters. Latest release 2.2, 2026-10-09 |

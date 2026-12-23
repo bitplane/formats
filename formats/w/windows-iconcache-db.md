@@ -1,12 +1,12 @@
 ---
 id: windows-iconcache-db
 name: "Windows IconCache DB"
-also_known_as: []
+also_known_as: ["ShellIconCache", "IconCache.db"]
 kinds: ["document, catalogue or container"]
 extensions: ["db"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Microsoft"]
 first_released: "~2001"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -15,51 +15,51 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["windowsIconCacheDB"]
-opened_by: "nothing found"
-status: draft
+opened_by: "open tool"
+status: researched
 needs: ["date", "versions", "specification", "reverse engineering"]
 ---
 
 # Windows IconCache DB
 
-No description yet.
+A hidden file in which Windows keeps the icons it has already loaded, so that it can show them faster.
 
 ## How to recognise it
 
-Names other tools give it: `Format: Windows IconCacheDB`.
+The older kind starts with `48 00 00 00` and the text `Win4`. The newer kind starts with `CMMM`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| `ShellIconCache`, `IconCache.db` | not found | One file, starts with `Win4` after 4 bytes | [TrID definitions](https://mark0.net/soft-trid-e.html) |
+| `iconcache_*.db` | Windows Vista | One file for each size, starts with `CMMM`; same kind as the [thumbnail cache](../w/windows-thumbnail-cache.md) | [Thumbcache Viewer](https://thumbcacheviewer.github.io) |
 
 ## What opens it
 
-No open reader for the full picture was found.
-
 | Program | What it does |
 |---|---|
-| Thumbcache Viewer | partial: open source; reads the later iconcache_*.db files (Vista on), a different format from the samples here |
-| konvertor (run by dexvert, win7) | partial: dexvert notes that it "doesn't seem to work for all samples" |
+| Thumbcache Viewer | open source; reads only the newer kind |
+| Konvertor | reads some of the older files, by dexvert's notes |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
-- Notes: two forensic papers describe the header, paths and image data; they were found by search, not read
+- [Think DFIR: Examining the IconCache database](https://thinkdfir.com/2025/12/28/examining-the-iconcache-database) (not checked)
+- [Open University: a study of the IconCache](https://oro.open.ac.uk/70045) (not checked)
 
 ## Samples
 
 - [dexvert samples: windowsIconCacheDB](https://sembiance.com/fileFormatSamples/image/windowsIconCacheDB/)
-- all the older ShellIconCache kind
 
 ## Original software
 
-- Windows itself; Windows; part of Windows
+None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Windows thumbnail cache](../w/windows-thumbnail-cache.md): the newer kind is stored the same way
 
 ## Technical specification
 
@@ -67,16 +67,11 @@ Not written yet.
 
 ## Open questions and notes
 
-- scripts and a 010 Editor template exist for some versions
-- none was confirmed to save the icons of the older ones
-- the three local samples are the older ShellIconCache (signature "Win4", version 0x0401 and 0x0403), read from their headers
-- no open reader was found for that kind
+- Both documents above are on sites that refuse automated readers. They are said to describe the layout, so a person should look at them.
 
 ## Sources
 
 - Date: no source
 - <https://thumbcacheviewer.github.io>
 - [dexvert: `src/format/image/windowsIconCacheDB.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/windowsIconCacheDB.js)
-- <https://oro.open.ac.uk/70045> samples/windowsIconCacheDB
-- <https://thinkdfir.com/2025/12/28/examining-the-iconcache-database>
-- <https://archive.org/details/windows-95-iso_202503>
+- [TrID definitions](https://mark0.net/soft-trid-e.html)

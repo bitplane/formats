@@ -44,7 +44,7 @@ HEIF is a container. The extension says how the picture inside is packed: `.heic
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads and writes |
+| [pillow-heif](https://pypi.org/project/pillow-heif/), [pi-heif](https://pypi.org/project/pi-heif/), [heif-image-plugin](https://pypi.org/project/heif-image-plugin/) (Pillow plugins) | reads and writes |
 | ImageMagick | reads and writes, with conditions |
 | [libheif](https://github.com/strukturag/libheif) | reads and writes; many other programs use it |
 | GDAL | decodes the picture |

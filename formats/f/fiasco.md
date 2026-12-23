@@ -40,7 +40,7 @@ Version 1.3 of the software is the one that can be found. A list of file version
 |---|---|
 | [FIASCO](https://github.com/megatherion/Fiasco) | the original software, slightly updated: reads and writes |
 | Netpbm `fiascotopnm` and `pnmtofiasco` | read and write; based on the original software |
-| Pillow plugin (third party) | reads, with conditions |
+| [pillow-netpbm](https://pypi.org/project/pillow-netpbm/) (Pillow plugin) | reads, if Netpbm's converters are installed |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 

@@ -54,7 +54,7 @@ Some kinds have their own pages: [HAM](../i/iff-ilbm-ham-ham6.md), [HAM8](../i/i
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads, with conditions |
+| [pillow-netpbm](https://pypi.org/project/pillow-netpbm/) (Pillow plugin) | reads, if Netpbm's converters are installed |
 | ImageMagick | reads and writes, with conditions |
 | RECOIL | decodes the picture |
 | deark | decodes the picture |

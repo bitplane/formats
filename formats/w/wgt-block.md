@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["blk"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["Chris Egerter"]
 first_released: "1992"
-date_basis: "sourced"
+date_basis: "unsourced estimate"
 registry_ids:
   just_solve: "WGT Block"
   pronom: []
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "samples"]
 ---
 
 # WGT Block
@@ -26,7 +26,7 @@ WGT Block File is a simple raster graphics format associated with WordUp Graphi
 
 ## How to recognise it
 
-A Block file consists of fields for the width and height, followed by pixel data. It can't be distinguished from various other formats that follow this pattern.
+There is no signature. The file starts with the width and height, so it can be confused with other simple formats.
 
 ## Versions and variants
 
@@ -36,9 +36,7 @@ None recorded yet.
 
 No open reader for the full picture was found.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - WGT: Refer to [WGT Sprite](../w/wgt-sprite.md).
 - [PCX2BLK](http://cd.textfiles.com/nopv09/027A/PCX2BLK.ZIP) (DOS software, write-only)
@@ -47,31 +45,27 @@ Not all of these have been checked against the table above.
 
 - WGTFILES.TXT (refer to [WGT Sprite](../w/wgt-sprite.md)), section named "Block Files"
 
-- Notes: WGTFILES.TXT: width, height, pixels
-
 ## Samples
 
 None recorded yet.
 
 ## Original software
 
-- PCX2BLK, and the WGT library; DOS; full program
-- Where: no copy found by title on archive.org
+- [PCX2BLK](http://cd.textfiles.com/nopv09/027A/PCX2BLK.ZIP) (DOS), which makes these files from [PCX](../p/pcx.md) pictures
+- [WGT 4.0](http://cd.textfiles.com/freedom/CODE/GRAPH/LIBRARY/WGT4.ZIP), the library itself
+- [WGT source code](https://github.com/Fissuras/WGT)
 
 ## Related formats
 
-None recorded yet.
+- [WGT Sprite](../w/wgt-sprite.md): the other picture format of the same library
 
 ## Technical specification
 
-Not written yet.
+The width, the height and then the pixels, by the wiki's account. The full description is in the file WGTFILES.TXT that comes with the library; it was not opened for this page.
 
 ## Open questions and notes
 
 - Egerter Software released the source of its libraries on 14 September 1999
-- the page names the archived copies, which were not opened
-- a published layout exists, so this is a reader to write and not a puzzle
-- Other work: PNGCrushCS open issue #878 (WGT Block and Sprite files)
 
 ## Sources
 

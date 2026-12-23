@@ -62,7 +62,7 @@ Not all of these have been checked against the table above.
 
 ## Samples
 
-- [Cursors from the Bluecurve theme](https://www.archlinux.org/packages/community/any/xcursor-bluecurve/download/)
+- [Cursors from the Bluecurve theme](https://www.archlinux.org/packages/community/any/xcursor-bluecurve/download/) (dead link, no archived copy found)
 - [dexvert samples: xCursor](https://sembiance.com/fileFormatSamples/image/xCursor/)
 
 ## Original software

@@ -40,7 +40,8 @@ PRONOM lists versions 1.0 ([x-fmt/153](https://pronom.nationalarchives.gov.uk/x-
 
 | Program | What it does |
 |---|---|
-| Pillow | reads and draws it on Windows only; elsewhere a plugin is needed |
+| Pillow | reads and draws it on Windows only |
+| [pillow-wmf](https://pypi.org/project/pillow-wmf/) (Pillow plugin) | draws the picture on any system, as Windows does, including EMF+ |
 | ImageMagick | its own reader is for Windows only; elsewhere it calls LibreOffice |
 | abydos | decodes the picture |
 | Inkscape, Scribus | listed by the ArchiveTeam wiki |

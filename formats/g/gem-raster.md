@@ -60,7 +60,7 @@ PRONOM: [x-fmt/159](https://pronom.nationalarchives.gov.uk/x-fmt/159).
 | deark | decodes the picture |
 | RECOIL | decodes the picture |
 | abydos | listed by the ArchiveTeam wiki |
-| Pillow plugin (third party) | reads, with conditions |
+| [pillow-netpbm](https://pypi.org/project/pillow-netpbm/) (Pillow plugin) | reads, if Netpbm's converters are installed |
 | Konvertor | listed by the ArchiveTeam wiki |
 | XnView | named in its format list, depth unknown |
 

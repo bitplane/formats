@@ -1,14 +1,14 @@
 ---
 id: windows-clipboard
 name: "Windows clipboard"
-also_known_as: []
+also_known_as: ["CLP"]
 kinds: ["document, catalogue or container"]
 extensions: ["clp"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: "~1987"
-date_basis: "sourced"
+developers: ["Microsoft"]
+first_released: "~1990"
+date_basis: "unsourced estimate"
 registry_ids:
   just_solve: "Windows clipboard"
   pronom: []
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["windowsClipboard"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # Windows clipboard
 
-The Windows clipboard holds data being temporarily copied/cut and pasted within programs running under the Microsoft [Windows](https://fileformats.archiveteam.org/wiki/Windows) operating system. There are various sub-formats of it to handle different sorts of text, graphical, and other data. While this is usually just held in memory, sometimes it may be saved in files with a .clp extension.
+What was on the Windows clipboard, saved to a file by the Clipboard Viewer. A file can hold the same thing in several forms at once, for example as a picture, a metafile and text.
 
 ## How to recognise it
 
@@ -35,39 +35,27 @@ Names other tools give it: `Windows Clipboard`, `deark: clp`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Windows 3.1 | not found | Starts with `50 C3`; names of the forms in 8-bit letters | [ReactOS](https://github.com/reactos/reactos/blob/master/base/applications/clipbrd/fileutils.h) |
+| Windows NT | not found | Starts with `51 C3`; names in 16-bit letters | as above |
+| "BK" | not found | Starts with `52 C3`; built like the NT files | as above |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture: device bitmaps and DIBs become pictures; metafiles are taken out as WMF files |
-| XnView | named in its format list, depth unknown |
-| irfanView (run by dexvert, win7) | another old program |
-| hiJaakExpress (run by dexvert, win7) | another old program |
+| deark | turns bitmaps into pictures and takes out metafiles |
+| ReactOS Clipboard Viewer | reads and writes |
+| XnView | in its list of formats; how much it reads was not found |
+| IrfanView, HiJaak Express | old Windows programs that dexvert runs |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-For .clp files:
-- Clipboard Viewer / ClipBook Viewer - Included with Microsoft Windows prior to Vista.
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) - Can read graphical files.
-- [IrfanView](https://www.irfanview.com/) - Can read graphical files.
-- [deark](https://entropymine.com/deark/)
-
 ## Documentation
 
-Documentation of the .clp file format is lacking, but [ReactOS](https://reactos.org/) is open source, and appears to support at least one version of the standard format (WriteClipboardFile() in [clipbrd/fileutils.c](https://github.com/reactos/reactos/blob/master/base/applications/clipbrd/fileutils.c)).
-
-### More links
-
-- [Standard Clipboard Formats](https://msdn.microsoft.com/en-us/library/windows/desktop/ff729168%28v=vs.85%29.aspx)
-- [How can I get an image out of the clipboard without losing the alpha channel in .NET?](https://stackoverflow.com/questions/998655/how-can-i-get-an-image-out-of-the-clipboard-without-losing-the-alpha-channel-in)
-- [How do I read a jpg or png from the windows clipboard in python and vice versa?](https://stackoverflow.com/questions/7045264/how-do-i-read-a-jpg-or-png-from-the-windows-clipboard-in-python-and-vice-versa)
-- [Win32::Clipboard Perl module](http://search.cpan.org/~jdb/Win32-Clipboard-0.58/Clipboard.pm)
+- [ReactOS: `fileutils.h`](https://github.com/reactos/reactos/blob/master/base/applications/clipbrd/fileutils.h) and [`fileutils.c`](https://github.com/reactos/reactos/blob/master/base/applications/clipbrd/fileutils.c), the clearest description found
+- [Microsoft: Standard clipboard formats](https://learn.microsoft.com/en-us/windows/win32/dataxchg/standard-clipboard-formats), the numbers of the forms
 
 ## Samples
 
@@ -80,11 +68,15 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Windows DDB](../w/windows-ddb.md), [BMP](../b/bmp.md) and [WMF](../w/windows-metafile.md): the forms a picture can have
 
 ## Technical specification
 
-Not written yet.
+From the source of ReactOS and deark. Numbers have the low byte first.
+
+- Two bytes of signature and the number of forms, 2 bytes.
+- A list with one entry for each form: its number, the length and place of its data, and its name (79 letters). An entry has 89 bytes in Windows 3.1 files and 172 in the others.
+- The data of each form. Pictures are a device-dependent bitmap, a DIB (a [BMP](../b/bmp.md) without its file header) or a [metafile](../w/windows-metafile.md).
 
 ## Open questions and notes
 

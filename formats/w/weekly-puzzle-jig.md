@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # Weekly Puzzle JIG
 
-No description yet.
+Pictures for a jigsaw puzzle game. The file is a [BMP](../b/bmp.md) picture with other letters at the start.
 
 ## How to recognise it
 
-Not recorded yet.
+Files start with `JG` instead of `BM`. TrID also looks for the name "Walter A. Kuhn" inside.
 
 ## Versions and variants
 
@@ -36,22 +36,19 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| deark (C, open source) | decodes the picture: module jigsaw_wk |
-| wuimg (C, open source) | decodes the picture: "Jigsaw Puzzle image", read as a bitmap |
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: layout from: real sample files; eleven samples; the piece layout is ignored; no outside check claimed |
-| XnView | named in its format list, depth unknown |
-
-PNGCrushCS says its layout came from: real sample files.
+| deark | turns the file into an ordinary BMP |
+| wuimg | reads it as a BMP |
+| PNGCrushCS | reads the picture but leaves out the shapes of the pieces |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
-- beginning "JG"
+None recorded yet.
 
 ## Original software
 
@@ -59,11 +56,12 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [BMP](../b/bmp.md): the same file, but for the first two bytes
+- [Winzle Puzzle](../w/winzle-puzzle.md): another puzzle game with changed BMP files
 
 ## Technical specification
 
-Not written yet.
+Change the first two bytes from `JG` to `BM` and the file is a BMP. The size of the picture part is at byte 2, as in every BMP. What follows after it belongs to the game.
 
 ## Open questions and notes
 
@@ -73,6 +71,8 @@ None recorded yet.
 
 - Date: no source
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt)
-- `sources/p2/wuimg_FORMATS.txt` (survey file; public link needed)
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/JigsawPuzzle`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/JigsawPuzzle)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 470
+- [deark: `modules/bmp.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/bmp.c)
+- [wuimg: `src/lib/dib.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/dib.c)
+- [TrID definitions](https://mark0.net/soft-trid-e.html)

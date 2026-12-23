@@ -45,7 +45,7 @@ Used by AmigaOS 3.5, 3.9 and 4.0 (Wikipedia).
 | Program | What it does |
 |---|---|
 | deark | decodes the picture |
-| Pillow plugin (third party) | reads |
+| [amigainfo](https://pypi.org/project/amigainfo/) (Pillow plugin) | reads |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 

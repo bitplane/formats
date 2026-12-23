@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["webp"]
 opened_by: "library"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # WebP
@@ -38,13 +38,12 @@ Names other tools give it: `WebP bitmap`, `RIFF Datei: unbekannter Typ 'WEBP'`, 
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| WebP | Extended | [fmt/568](https://pronom.nationalarchives.gov.uk/fmt/568) |
-| WebP | Lossless | [fmt/567](https://pronom.nationalarchives.gov.uk/fmt/567) |
-| WebP | Lossy | [fmt/566](https://pronom.nationalarchives.gov.uk/fmt/566) |
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Lossy | 30 September 2010 | First version; packed like a frame of VP8 video | [Wikipedia: WebP](https://en.wikipedia.org/wiki/WebP), [fmt/566](https://pronom.nationalarchives.gov.uk/fmt/566) |
+| Extended | 3 October 2011 | Animation, colour profile, Exif and XMP | as above, [fmt/568](https://pronom.nationalarchives.gov.uk/fmt/568) |
+| Lossless | 18 November 2011 | A new way of packing without loss; transparency for both kinds | as above, [fmt/567](https://pronom.nationalarchives.gov.uk/fmt/567) |
+| RFC 9649 | November 2024 | Published as an internet standard document | [RFC 9649](https://www.rfc-editor.org/rfc/rfc9649.html) |
 
 ## What opens it
 
@@ -59,17 +58,17 @@ As PRONOM lists them:
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
 - [Google Chrome](https://www.google.com/chrome/) can display WebP images
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick)
 - [abydos](http://snisurset.net/code/abydos/)
 - [webp2png](https://github.com/Xelitan/webp2png) - simple command line converter to PNG, BMP, JPG, PNM
 
 ## Documentation
+
+- [RFC 9649: WebP Image Format](https://www.rfc-editor.org/rfc/rfc9649.html)
+- [Google: WebP container specification](https://developers.google.com/speed/webp/docs/riff_container)
 
 ### More links
 
@@ -88,18 +87,15 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [WebP 2](../w/webp-2.md): an experiment to improve on it
 
 ## Technical specification
 
-Not written yet.
+From RFC 9649.
 
-What the ArchiveTeam wiki says:
-
-### Libraries
-
-- libwebp: [download](https://developers.google.com/speed/webp/download) · [development](http://www.webmproject.org/code/#webp-repositories)
-- [Library for Delphi/Lazarus/Free Pascal](https://github.com/Xelitan/WEBP-for-Delphi-Lazarus) - open source library to read/write WEBP
+- The file is a RIFF file: `RIFF`, the size, `WEBP`, and then blocks, each with a name of four letters and a size. The whole file can have at most 4 GiB.
+- Simple pictures have one block: `VP8 ` (with a space) with loss, or `VP8L` without loss.
+- Extended files start with a `VP8X` block, which says what else is there. Then come `ICCP` (colour profile), `ANIM` and `ANMF` (animation), `ALPH` (transparency), the picture, and `EXIF` and `XMP `.
 
 ## Open questions and notes
 
@@ -112,3 +108,5 @@ None recorded yet.
 - [gdal: `doc/source/drivers`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers)
 - [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - [oiio](https://github.com/AcademySoftwareFoundation/OpenImageIO)
+- [RFC 9649](https://www.rfc-editor.org/rfc/rfc9649.html)
+- [Wikipedia: WebP](https://en.wikipedia.org/wiki/WebP)

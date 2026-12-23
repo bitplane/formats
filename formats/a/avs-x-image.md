@@ -36,7 +36,7 @@ One version is known.
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads, with conditions |
+| [pillow-netpbm](https://pypi.org/project/pillow-netpbm/) (Pillow plugin) | reads, if Netpbm's converters are installed |
 | ImageMagick | reads and writes |
 | netpbm avstopam | decodes the picture |
 | wuimg | decodes the picture |

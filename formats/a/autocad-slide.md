@@ -41,7 +41,7 @@ The file starts with the text `AutoCAD Slide` and the bytes `0D 0A 1A 00`. The e
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads, with conditions |
+| [pillow-netpbm](https://pypi.org/project/pillow-netpbm/) (Pillow plugin) | reads, if Netpbm's converters are installed |
 | netpbm sldtoppm | decodes the picture |
 | sldtoppm | separate converter |
 

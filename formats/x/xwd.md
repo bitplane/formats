@@ -45,7 +45,7 @@ Names other tools give it: `X-Windows screen dump`, `X-Window screen dump image 
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads, with conditions |
+| [pillow-netpbm](https://pypi.org/project/pillow-netpbm/) (Pillow plugin) | reads, if Netpbm's converters are installed |
 | ImageMagick | reads and writes, with conditions |
 | deark | decodes the picture |
 | netpbm xwdtopnm | decodes the picture |

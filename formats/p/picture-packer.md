@@ -75,7 +75,7 @@ A [ST2BMP](http://www.atari-wiki.com/index.php/ST2BMP) program exists that can c
 - [dexvert samples: picturePacker](https://sembiance.com/fileFormatSamples/image/picturePacker/)
 - [dexvert samples: picturePackerDAJ](https://sembiance.com/fileFormatSamples/image/picturePackerDAJ/)
 - plus 3 DAJ
-- [dexvert samples: picturePackerLowRes](https://sembiance.com/fileFormatSamples/image/picturePackerLowRes/)
+- [dexvert samples: picturePackerLowRes](https://sembiance.com/fileFormatSamples/image/picturePackerLowRes/) (dead link, no archived copy found)
 - [dexvert samples: picturePackerMedRes](https://sembiance.com/fileFormatSamples/image/picturePackerMedRes/) (dead link, no archived copy found)
 - [dexvert samples: picturePackerHiRes](https://sembiance.com/fileFormatSamples/image/picturePackerHiRes/) (dead link, no archived copy found)
 

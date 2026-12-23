@@ -49,7 +49,7 @@ There is an older kind with a 6-byte header and a newer one with 8 bytes. No dat
 |---|---|
 | [MGR](https://www.ibiblio.org/pub/linux/apps/MGR/) | the original program |
 | [Netpbm `mgrtopbm`](https://netpbm.sourceforge.net/doc/mgrtopbm.html) and `pbmtomgr` | read `yz`, `xz`, `zz` and `zy`, one-bit pictures only; write |
-| Pillow plugin (third party) | reads, with conditions |
+| [pillow-netpbm](https://pypi.org/project/pillow-netpbm/) (Pillow plugin) | reads, if Netpbm's converters are installed |
 | Konvertor, XnView | named in format lists |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.

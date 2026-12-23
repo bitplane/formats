@@ -42,7 +42,7 @@ There is one version. The kinds of picture, called tuple types, are `BLACKANDWHI
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads and writes |
+| [pillow-netpbm](https://pypi.org/project/pillow-netpbm/) (Pillow plugin) | reads and writes |
 | ImageMagick | reads and writes |
 | image-rs | reads and writes |
 | ffmpeg | decodes the picture |

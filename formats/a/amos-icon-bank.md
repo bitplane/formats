@@ -38,7 +38,7 @@ One version is known.
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads |
+| [amos-abk](https://pypi.org/project/amos-abk/) (Pillow plugin) | reads |
 | deark | decodes the picture |
 | RECOIL | reads |
 

@@ -49,7 +49,7 @@ Names other tools give it: `Amiga Workbench project icon`, `Format: Amiga Icon F
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads |
+| [amigainfo](https://pypi.org/project/amigainfo/) (Pillow plugin) | reads and writes |
 | RECOIL | decodes the picture |
 | deark | decodes the picture |
 | netpbm infotopam | decodes the picture |

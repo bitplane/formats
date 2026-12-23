@@ -52,7 +52,7 @@ Not all of these have been checked against the table above.
 
 ### More links
 
-- [Pocket PC Central: How to Install .TSK Pocket PC Themes](http://pocketpccentral.net/help/tsk_files.htm)
+- [Pocket PC Central: How to Install .TSK Pocket PC Themes](https://web.archive.org/web/20121118043953/http://pocketpccentral.net/help/tsk_files.htm) (archived copy)
 
 ## Samples
 

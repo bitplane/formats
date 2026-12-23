@@ -40,7 +40,7 @@ The maker's note of December 2004 describes Type 3 files and says that the forma
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads, with conditions |
+| [pillow-netpbm](https://pypi.org/project/pillow-netpbm/) (Pillow plugin) | reads, if Netpbm's converters are installed |
 | netpbm sbigtopgm | reads Type 3 files |
 | XnView | named in its format list, depth unknown |
 

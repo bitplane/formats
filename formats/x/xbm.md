@@ -80,7 +80,7 @@ Not all of these have been checked against the table above.
 
 ## Samples
 
-- <http://www.fileformat.info/format/xbm/sample/index.htm>
+- <https://web.archive.org/web/20130114214000/http://www.fileformat.info/format/xbm/sample/index.htm> (archived copy)
 - <http://ftp.x.org/pub/individual/data/xbitmaps-1.1.1.tar.gz>
 - <http://cd.textfiles.com/blackcrawling/ICONS/>
 - [dexvert samples: xbm](https://sembiance.com/fileFormatSamples/image/xbm/)

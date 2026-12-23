@@ -1,14 +1,14 @@
 ---
 id: windows-ddb
 name: "Windows DDB"
-also_known_as: []
+also_known_as: ["Device-Dependent Bitmap"]
 kinds: ["raster"]
 extensions: ["ddb", "bmp"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Microsoft"]
 first_released: "1985"
-date_basis: "sourced"
+date_basis: "estimate, with a sourced limit of >=1985"
 registry_ids:
   just_solve: "Windows DDB"
   pronom: ["fmt/114"]
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # Windows DDB
@@ -28,7 +28,7 @@ This article covers both a particular file format, and the BITMAP structure on w
 
 ## How to recognise it
 
-Not recorded yet.
+Files written by the editor of the Windows 2 development kit start with `02 00` and then two zero bytes. PRONOM looks for `00 00` at the start and for the number of colour planes (1) and bits per pixel (1, 4 or 8) after six more bytes.
 
 ## Versions and variants
 
@@ -42,15 +42,10 @@ As PRONOM lists them:
 
 | Program | What it does |
 |---|---|
-| libwps (MSWrite embedded DDB) | decodes the picture |
+| libwps | a library that reads such bitmaps inside Microsoft Write documents |
+| deark | reads the files, and such bitmaps inside [clipboard files](../w/windows-clipboard.md) |
 
-This comes from an independent secondary source. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- The MSWrite decoder from [libwps](https://sourceforge.net/projects/libwps/) appears to have source code for reading embedded DDB objects.
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
@@ -72,7 +67,8 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [BMP](../b/bmp.md): what came after it
+- [Windows 1.0 Icon](../w/windows-1-0-icon.md) and [Windows 1.0 Cursor](../w/windows-1-0-cursor.md): made with the same editor
 
 ## Technical specification
 
@@ -98,7 +94,7 @@ BITMAP16:
 | 0x0006 | WORD | bmWidthBytes: Width of a line in bytes |
 | 0x0008 | BYTE | bmPlanes: Number of planes in bitmap |
 | 0x0009 | BYTE | bmBitsPixel: Number of bits per pixel |
-| 0x00A0 | DWORD | bmBits: Pointer to pixels |
+| 0x000A | DWORD | bmBits: Pointer to pixels |
 
 Other formats that can contain this structure include [HLP](https://fileformats.archiveteam.org/wiki/HLP) (via [SHG](../s/segmented-hypergraphics.md)), [WRI](https://fileformats.archiveteam.org/wiki/Microsoft_Write), [WMF](../w/windows-metafile.md), and resources in [EXE/NE](https://fileformats.archiveteam.org/wiki/New_Executable) files of that era.
 
@@ -119,9 +115,12 @@ This is followed by the bitmap, in top-to-bottom order, with bmWidthBytes bytes 
 
 ## Open questions and notes
 
-None recorded yet.
+- The date is a limit: Windows 1.0 came out on 20 November 1985.
 
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/Windows_DDB>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Windows_DDB), CC0
+- [deark: `modules/bmp.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/bmp.c)
+- [PRONOM: fmt/114](https://pronom.nationalarchives.gov.uk/fmt/114)
+- [Wikipedia: Windows 1.0](https://en.wikipedia.org/wiki/Windows_1.0)

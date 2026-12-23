@@ -45,7 +45,7 @@ A text file whose main element is `svg`. TrID looks for `<svg `, `<?xml ` or `<!
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads |
+| [pillow-lunasvg](https://pypi.org/project/pillow-lunasvg/) (Pillow plugin) | reads |
 | ImageMagick | reads and writes |
 | netpbm svgtopam | decodes the picture |
 | ffmpeg | decodes the picture |

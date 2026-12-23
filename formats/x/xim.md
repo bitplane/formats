@@ -39,7 +39,7 @@ No fixed signature. The file starts with numbers written as text; the second one
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads, with conditions |
+| [pillow-netpbm](https://pypi.org/project/pillow-netpbm/) (Pillow plugin) | reads, if Netpbm's converters are installed |
 | netpbm ximtoppm | reads; no writing |
 | XnView | named in its format list, depth unknown |
 

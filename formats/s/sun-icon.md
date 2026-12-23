@@ -40,7 +40,7 @@ The version in the header is always 1. Most icons are black and white. Icons wit
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads, with conditions |
+| [pillow-netpbm](https://pypi.org/project/pillow-netpbm/) (Pillow plugin) | reads, if Netpbm's converters are installed |
 | netpbm sunicontopnm | reads black and white icons, and 8-bit ones as grey; `pbmtosunicon` writes |
 | imconv (SDSC) | separate converter |
 | XnView | named in its format list, depth unknown |

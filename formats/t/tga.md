@@ -89,7 +89,7 @@ TGA is widely supported. Software listed here has been semi-arbitrarily selected
 
 ## Documentation
 
-- Truevision TGA File Format Specification, Version 2.0: [PostScript](http://googlesites.inequation.org/tgautilities) · [PDF](http://www.dca.fee.unicamp.br/~martino/disciplinas/ea978/tgaffs.pdf) · [HTML](http://www.ludorg.net/amnesia/TGA_File_Format_Spec.html)
+- Truevision TGA File Format Specification, Version 2.0: [PostScript](https://web.archive.org/web/20130603182112/http://googlesites.inequation.org/tgautilities) (archived copy) · [PDF](https://web.archive.org/web/20130206052029/http://www.dca.fee.unicamp.br/~martino/disciplinas/ea978/tgaffs.pdf) (archived copy) · [HTML](http://www.ludorg.net/amnesia/TGA_File_Format_Spec.html)
 - [Information extracted by Martin Reddy from Appendix C of the Truevision Technical Guide](http://www.martinreddy.net/gfx/2d/TGA.txt)
 - [Another copy of the file](http://www.textfiles.com/programming/FORMATS/targafor.pro)
 - [Picture format docs (of a number of formats including this one)](http://www.textfiles.com/programming/FORMATS/pix_fmt.txt)
@@ -103,10 +103,10 @@ TGA is widely supported. Software listed here has been semi-arbitrarily selected
 
 ## Samples
 
-- <http://www.fileformat.info/format/tga/sample/index.htm>
-- <https://samples.libav.org/image-samples/TGA/>
+- <https://web.archive.org/web/20130117085158/http://www.fileformat.info/format/tga/sample/index.htm> (archived copy)
+- <https://web.archive.org/web/20151028094223/http://samples.libav.org/image-samples/TGA/> (archived copy)
 - <http://links.uwaterloo.ca/Repository/TGA/>
-- <http://downloads.oldschoolbg.com/cstrike/gfx/env/>
+- <http://downloads.oldschoolbg.com/cstrike/gfx/env/> (dead link, no archived copy found)
 - <https://github.com/timfel/tombexcavator/tree/master/data/TGA>
 - [dexvert samples: tga](https://sembiance.com/fileFormatSamples/image/tga/)
 

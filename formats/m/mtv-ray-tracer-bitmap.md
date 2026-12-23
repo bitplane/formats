@@ -41,7 +41,7 @@ There is only one version. Rayshade is said to put several pictures one after an
 | ImageMagick | reads and writes |
 | [Netpbm `mtvtoppm`](https://netpbm.sourceforge.net/doc/mtvtoppm.html) | reads |
 | wuimg, abydos | read |
-| Pillow plugin (third party) | reads, with conditions |
+| [pillow-netpbm](https://pypi.org/project/pillow-netpbm/) (Pillow plugin) | reads, if Netpbm's converters are installed |
 | XnView | named in its format list, depth unknown |
 | Tom's Viewer | old program that dexvert uses to convert the files |
 

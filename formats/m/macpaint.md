@@ -47,7 +47,7 @@ PRONOM lists one kind, [x-fmt/161](https://pronom.nationalarchives.gov.uk/x-fmt/
 | [deark](https://entropymine.com/deark/) | decodes the picture |
 | ImageMagick | reads |
 | [Netpbm](https://netpbm.sourceforge.net/doc/directory.html) `macptopbm` | reads; `-extraskip 128` skips a MacBinary header |
-| Pillow plugin (third party) | reads, with conditions |
+| [pillow-netpbm](https://pypi.org/project/pillow-netpbm/) (Pillow plugin) | reads, if Netpbm's converters are installed |
 | RECOIL | decodes the picture, with or without a MacBinary header |
 | wuimg | decodes the picture |
 | libmwaw | reads versions 1 and 2 of the program's files |

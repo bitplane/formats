@@ -39,7 +39,7 @@ No versions of the format itself were found. The program is mentioned in a magaz
 | Program | What it does |
 |---|---|
 | deark | decodes the icons |
-| Pillow plugin (third party) | reads |
+| [amigainfo](https://pypi.org/project/amigainfo/) (Pillow plugin) | reads |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 

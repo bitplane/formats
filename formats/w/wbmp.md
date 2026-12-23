@@ -1,12 +1,12 @@
 ---
 id: wbmp
 name: "WBMP"
-also_known_as: []
+also_known_as: ["Wireless Bitmap", "WAP Bitmap"]
 kinds: ["raster"]
-extensions: ["wbmp"]
+extensions: ["wbmp", "wap", "wbm"]
 mime_types: ["image/vnd.wap.wbmp"]
 platforms: []
-developers: ["Open Mobile Alliance"]
+developers: ["WAP Forum"]
 first_released: "~1998"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,31 +16,30 @@ registry_ids:
   loc: []
   dexvert: ["wirelessBMP"]
 opened_by: "library"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # WBMP
 
-WBMP (Wireless Bitmap, or WAP Bitmap) is an image file format associated with WAP (Wireless Application Protocol). It stores uncompressed bi-level raster images.
+Small black-and-white pictures for early mobile phones with WAP, a way to read simple web pages. The WAP Forum, an industry group, made the format.
 
 ## How to recognise it
 
-Names other tools give it: `WAP bmp :wbmp:`.
+Files start with two zero bytes. That is not enough to be sure, so check the size too.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| Wireless Bitmap | not given | [fmt/497](https://pronom.nationalarchives.gov.uk/fmt/497) |
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Type 0 | not found | The only type in use: black and white, no packing | [Wikipedia: WBMP](https://en.wikipedia.org/wiki/Wireless_Application_Protocol_Bitmap_Format) |
+| Any | not given | [fmt/497](https://pronom.nationalarchives.gov.uk/fmt/497) | PRONOM |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads, with conditions |
+| [pillow-netpbm](https://pypi.org/project/pillow-netpbm/) (Pillow plugin) | reads, if Netpbm's converters are installed |
 | ImageMagick | reads and writes |
 | image-extras | reads and writes |
 | netpbm wbmptopbm | decodes the picture |
@@ -56,16 +55,9 @@ As PRONOM lists them:
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
+### From the ArchiveTeam wiki
 
-Not all of these have been checked against the table above.
-
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): pbmtowbmp, wbmptopbm
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 - [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer)
-- [LibGD](http://libgd.bitbucket.org/)
-- [abydos](http://snisurset.net/code/abydos/)
 
 ## Documentation
 
@@ -89,11 +81,13 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+- One number for the type, always 0, and one zero byte.
+- The width and the height. Each byte of these numbers holds 7 bits; the highest bit says that another byte follows.
+- The pixels, 8 to a byte, line by line. Every line starts with a new byte. 0 is black and 1 is white.
 
 ## Open questions and notes
 
-None recorded yet.
+- PRONOM says that width and height take one byte each. That is true only for sizes below 128.
 
 ## Sources
 
@@ -103,3 +97,5 @@ None recorded yet.
 - [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - [dexvert: `src/format/image/wirelessBMP.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/wirelessBMP.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 483
+- [Wikipedia: WBMP](https://en.wikipedia.org/wiki/Wireless_Application_Protocol_Bitmap_Format)
+- [ImageMagick: `coders/wbmp.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/wbmp.c)

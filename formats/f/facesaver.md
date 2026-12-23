@@ -40,7 +40,7 @@ None were found.
 |---|---|
 | Netpbm `fstopgm` | converts to PGM; tells you how to stretch pictures whose pixels are not square |
 | Netpbm `pgmtofs` | writes |
-| Pillow plugin (third party) | reads, with conditions |
+| [pillow-netpbm](https://pypi.org/project/pillow-netpbm/) (Pillow plugin) | reads, if Netpbm's converters are installed |
 | [face2ppm](https://git.sr.ht/~milobanks/face2ppm) | converts to PPM |
 | abydosconvert | decodes the picture |
 | XnView | lists "FaceServer", but the ArchiveTeam wiki says that it cannot open these files |

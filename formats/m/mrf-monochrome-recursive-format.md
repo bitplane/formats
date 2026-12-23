@@ -39,7 +39,7 @@ Only one version is known.
 | Program | What it does |
 |---|---|
 | [Netpbm `mrftopbm`](https://netpbm.sourceforge.net/doc/mrftopbm.html) and `pbmtomrf` | read and write; made from the author's own programs, which are in the public domain |
-| Pillow plugin (third party) | reads, with conditions |
+| [pillow-netpbm](https://pypi.org/project/pillow-netpbm/) (Pillow plugin) | reads, if Netpbm's converters are installed |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.

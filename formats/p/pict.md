@@ -85,7 +85,7 @@ Not all of these have been checked against the table above.
 ## Documentation
 
 - [Inside Macintosh: Imaging With QuickDraw](https://developer.apple.com/legacy/library/documentation/mac/pdf/ImagingWithQuickDraw.pdf)
-- [PICT File Format Notes](http://show.docjava.com/posterous/file/2012/07/9614410-DOC01.PDF)
+- [PICT File Format Notes](https://web.archive.org/web/20151028214855/http://show.docjava.com/posterous/file/2012/07/9614410-DOC01.PDF) (archived copy)
 - [Macintosh Technical Note QD14 (a.k.a. TN21)](http://web.archive.org/web/20010703041301/http://developer.apple.com/technotes/qd/qd_14.html): QuickDraw's Internal Picture Definition - PICT version 1 (from archive.org)
 - [PICT.ZIP](ftp://ftp.oreilly.com/pub/examples/9781565920583/CDROM/GFF/VENDSPEC/MACPIC/PICT.ZIP) - Probably a lot of information here, but in inconvenient formats
 - [Macintosh Technical Note QD06 (a.k.a TN181)](http://web.archive.org/web/20010422094136/http://developer.apple.com/technotes/qd/qd_06.html): Every Picture [Comment] Tells Its Story, Don't It? - PICT Application Comments (from archive.org)
@@ -99,7 +99,7 @@ Not all of these have been checked against the table above.
 
 ## Samples
 
-- <http://www.fileformat.info/format/macpict/sample/index.htm>
+- <https://web.archive.org/web/20121202170838/http://www.fileformat.info/format/macpict/sample/index.htm> (archived copy)
 - <http://cd.textfiles.com/cdreview/cdreview66/PCT01_01/PC0101P/>
 - <http://cd.textfiles.com/fantaziasampler/CLIPART/PCT/> - Version 1
 - <http://www.ngdc.noaa.gov/mgg/geology/lazarus/ch7/pict_plots/> - Vector-only PICTs

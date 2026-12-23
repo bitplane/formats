@@ -41,7 +41,7 @@ Names other tools give it: `ZX Spectrum Snapshot :zxsna:`, `Z80 Screen dump :zxh
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads |
+| [pillow-zx-spectrum](https://pypi.org/project/pillow-zx-spectrum/) (Pillow plugin) | reads |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
