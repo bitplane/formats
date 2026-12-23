@@ -40,7 +40,7 @@ No open reader for the full picture was found.
 
 - [NeatReceipts overview](https://support.neat.com/neatreceipt/neat-receipts-mobile-scanner-overview), about the scanner
 - [History of the company](https://www.neat.com/our-history)
-- [Review of NeatReceipts](https://www.thebalancesmb.com/neat-receipts-review-1294154)
+- [Review of NeatReceipts](https://www.thebalancesmb.com/neat-receipts-review-1294154) ([archived copy](https://web.archive.org/web/20220816235959/https://www.thebalancesmb.com/neat-receipts-review-1294154))
 
 ## Samples
 
@@ -48,8 +48,7 @@ None recorded yet.
 
 ## Original software
 
-- Where: no copy found by title on archive.org
-- Remark: only manuals were found
+No copy of the program was found on archive.org, only manuals.
 
 ## Related formats
 

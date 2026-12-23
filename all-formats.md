@@ -534,7 +534,7 @@
 | ?1990 | [NAS](formats/n/nas.md) | nas | raster | nothing found |
 | ~1990 | [NEC PC-98 ARTV](formats/n/nec-pc-98-artv.md) | arv | raster | open tool |
 | ~1990 | [NEC PC-98 EBD](formats/n/nec-pc-98-ebd.md) | ebd | raster | open tool |
-| 1990 | [netCDF](formats/n/netcdf.md) | nc | scientific or geospatial | open tool |
+| 1990 | [netCDF](formats/n/netcdf.md) | nc cdf | scientific or geospatial | open tool |
 | ~1990 | [ObjectGraphics OGL](formats/o/objectgraphics-ogl.md) | ogl | vector | nothing found |
 | ~1990 | [Optigraphics CTF / TTF](formats/o/optigraphics-ctf-ttf.md) | ctf ttf | fax or scanned page | PNGCrushCS only |
 | 1990 | [PaintShop Pro](formats/p/paintshop-pro.md) | psp pspimage jbr pspbrush jsl pfr tub | raster | open tool |
@@ -1904,6 +1904,7 @@
 - CDU: see [CDU-Paint](formats/c/cdu-paint.md)
 - CFLI: see [C64 CFLI Designer](formats/c/c64-cfli-designer.md)
 - CFT: see [CFAST Disney Animation Studio](formats/c/cfast-disney-animation-studio.md)
+- CHR ROM: see [NES CHR](formats/n/nes-chr.md)
 - CHR$: see [CH$](formats/c/ch.md)
 - CIFF: see [CIFF / CRW (Canon)](formats/c/ciff-crw.md)
 - CIN: see [Champions' Interlace](formats/c/champions-interlace.md)
@@ -2116,6 +2117,7 @@
 - Multi-Picture Object: see [Multi-Picture Format](formats/m/multi-picture-format.md)
 - Multiresolution Seamless Image Database: see [MrSID](formats/m/mrsid.md)
 - NEC PC-88 VA PIC: see [PIC (Yanagisawa)](formats/p/pic-yanagisawa.md)
+- NES pattern table: see [NES CHR](formats/n/nes-chr.md)
 - NIA: see [Naïve Image Formats](formats/n/na-ve-image-formats.md)
 - NIE: see [Naïve Image Formats](formats/n/na-ve-image-formats.md)
 - NII: see [Naïve Image Formats](formats/n/na-ve-image-formats.md)
@@ -2126,6 +2128,7 @@
 - NOAA L1B: see [AVHRR NOAA Level 1b](formats/a/avhrr-noaa-level-1b.md)
 - NSIF: see [National Imagery Transmission Format](formats/n/national-imagery-transmission-format.md)
 - NTF: see [Knight Online FTN](formats/k/knight-online-ftn.md)
+- Network Common Data Form: see [netCDF](formats/n/netcdf.md)
 - North American Presentation Level Protocol Syntax: see [NAPLPS](formats/n/naplps.md)
 - OCP Art Studio: see [Advanced Art Studio](formats/a/advanced-art-studio.md)
 - OCP Art Studio: see [Art Studio](formats/a/art-studio.md)

@@ -58,7 +58,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-- <http://samples.libav.org/image-samples/atarist/neochrome/>
+- <http://samples.libav.org/image-samples/atarist/neochrome/> ([archived copy](https://web.archive.org/web/20191230075529/https://samples.libav.org/image-samples/atarist/neochrome/))
 - <http://cd.textfiles.com/806atari/001-200/173/NEOPICS/>
 - <http://cd.textfiles.com/atarilibrary/atari_cd01/DRAWING/NEO.14/>
 - [ST Library](http://www.page6.org/st_lib/st_lib.htm) → [ST3](http://www.page6.org/st_lib/standard/st0003.php), [ST72](http://www.page6.org/st_lib/standard/st0072.php), [ST377](http://www.page6.org/st_lib/standard/st0377.php)

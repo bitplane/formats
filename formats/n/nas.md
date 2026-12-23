@@ -73,7 +73,7 @@ The format of this chunk is unknown:
 
 ## Original software
 
-- Remark: the layout is published
+Not found.
 
 ## Related formats
 
