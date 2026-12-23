@@ -69,13 +69,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [JPEG 2000 Committee Drafts](http://old.jpeg.org/jpeg2000/CDs15444.html) → [fcd15444-1.pdf](http://old.jpeg.org/public/fcd15444-1.pdf)
+- [JPEG 2000 Committee Drafts](http://old.jpeg.org/jpeg2000/CDs15444.html) ([archived copy](https://web.archive.org/web/20160909080158/http://old.jpeg.org/jpeg2000/CDs15444.html)) → [fcd15444-1.pdf](http://old.jpeg.org/public/fcd15444-1.pdf)
 - [ITU-T Rec.T.800](http://www.itu.int/rec/T-REC-T.800/en): JPEG 2000: Core coding system (not free to download)
 - [ISO/IEC 15444-1](http://www.iso.org/iso/home/store/catalogue_ics/catalogue_detail_ics.htm?csnumber=37674) (not free to download)
 - [ISO/IEC 15444-1:2004/Amd 1:2006](http://www.iso.org/iso/home/store/catalogue_tc/catalogue_detail.htm?csnumber=41719): Profiles for digital cinema applications (not free to download)
 - [ISO/IEC 15444-1:2004/Amd 2:2009](http://www.iso.org/iso/home/store/catalogue_tc/catalogue_detail.htm?csnumber=52174): Extended profiles for cinema and video production and archival applications (not free to download)
 - [ISO/IEC 15444-1:2004/Amd 3:2010](http://www.iso.org/iso/home/store/catalogue_tc/catalogue_detail.htm?csnumber=53333): Profiles for broadcast applications (not free to download)
-- [BIIF Profile for JPEG 2000](http://www.gwg.nga.mil/ntb/baseline/docs/bpj2k01/ISOJ2K_profile.pdf)
+- [BIIF Profile for JPEG 2000](http://www.gwg.nga.mil/ntb/baseline/docs/bpj2k01/ISOJ2K_profile.pdf) ([archived copy](https://web.archive.org/web/20210919190838/https://www.gwg.nga.mil/ntb/baseline/docs/bpj2k01/ISOJ2K_profile.pdf))
 - [JPEG 2000 Profile for the National Digital Newspaper Program](http://www.loc.gov/ndnp/guidelines/docs/NDNP_JP2HistNewsProfile.pdf) (NDNP Profile)
 
 ### More links

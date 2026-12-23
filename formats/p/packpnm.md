@@ -53,7 +53,7 @@ Not all of these have been checked against the table above.
 
 ### More links
 
-- [packPNM website](http://packjpg.encode.ru/?page_id=73)
+- [packPNM website](http://packjpg.encode.ru/?page_id=73) (dead link, no archived copy found)
 
 ## Samples
 

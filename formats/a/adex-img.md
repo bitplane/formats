@@ -1,12 +1,12 @@
 ---
 id: adex-img
 name: "ADEX IMG"
-also_known_as: []
+also_known_as: ["ADEX ChromaGraph"]
 kinds: ["raster"]
 extensions: ["img", "rle"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["ADEX Corporation"]
 first_released: "<=1991"
 date_basis: "sourced"
 registry_ids:
@@ -16,7 +16,7 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
+status: researched
 needs: ["versions", "specification", "samples", "reverse engineering"]
 ---
 
@@ -34,7 +34,10 @@ Files are observed to start with ASCII "`PICT`", followed by the byte 0x00 (for 
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Uncompressed | by 1991 | Begins `PICT` and `00`; usually `.img` | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ADEX_IMG), [TrID](https://mark0.net/soft-trid-e.html) |
+| RLE | by 1991 | Begins `PICT` and `01`; usually `.rle` | as above |
 
 ## What opens it
 
@@ -44,11 +47,8 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
+### From the ArchiveTeam wiki
 
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 - [Image Alchemy](https://fileformats.archiveteam.org/wiki/Image_Alchemy) (read/write)
 
 ## Documentation
@@ -76,17 +76,18 @@ What the ArchiveTeam wiki says:
 ### Discussion
 
 It's difficult to find any information about ADEX ChromaGraph. We can confirm the existence of:
-- A product named "ADEX ChromaGraph II" (source: <http://www.mcamafia.de/mcapage0/adflist5.htm)>
-- A company named Adex Corp., of San Jose, CA, whose products include ADEX ChromaTron monitors and ADEX 8514 graphics boards (source: <http://cd.textfiles.com/ems/emspro20/disk4/PRODUCTS/TEXT/DATABASE.TXT)> (source: [PC Magazine article, June 25, 1991, p. 110-](https://books.google.com/books?id=DXn-87kyJksC&lpg=PT115&pg=PT113#v=onepage&q&f=false))
+- A product named "ADEX ChromaGraph II" (source: <http://www.mcamafia.de/mcapage0/adflist5.htm>)
+- A company named Adex Corp., of San Jose, CA, whose products include ADEX ChromaTron monitors and ADEX 8514 graphics boards (source: <http://cd.textfiles.com/ems/emspro20/disk4/PRODUCTS/TEXT/DATABASE.TXT>) (source: [PC Magazine article, June 25, 1991, p. 110-](https://books.google.com/books?id=DXn-87kyJksC&lpg=PT115&pg=PT113#v=onepage&q&f=false))
 
 ## Open questions and notes
 
-- PNGCrushCS's AdexImage entry uses a made-up "ADEX" header
-- not credited
-- the closed Image Alchemy also reads the format
+- PNGCrushCS has an entry for ADEX with a different signature (`ADEX`) that matches neither the wiki nor TrID, and names no source. It is not used here.
+- A 1992 product list gives Adex Corp of San Jose, California, as a maker of graphics boards and monitors.
 
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/ADEX_IMG>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ADEX_IMG), CC0
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 19
+- [TrID definitions](https://mark0.net/soft-trid-e.html): from 46 plain files and 2 RLE files
+- [EMS product database, 1992](http://cd.textfiles.com/ems/emspro20/disk4/PRODUCTS/TEXT/DATABASE.TXT)

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["document, catalogue or container"]
 extensions: ["acd", "aci"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Adobe"]
 first_released: "1995"
 date_basis: "sourced"
@@ -16,33 +16,39 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["specification", "samples", "reverse engineering"]
 ---
 
 # Adobe Acrobat Capture
 
-Adobe Acrobat Capture was an early scanning/OCR software for converting scanned images into searchable [PDF](https://fileformats.archiveteam.org/wiki/PDF) as part of their ePaper solutions. (source: <https://en.wikipedia.org/wiki/Adobe_Acrobat#Discontinued_services)> (source: <https://web.archive.org/web/19961121193027/http://www.adobe.com/prodindex/capture/details.html)> (source: <https://archive.org/details/Adobe_Acrobat_Capture_3.0_Demonstration_CD_SST082-12-00_2000)> Adobe released Versions 1.0, 2.0 and 3.0 before discontinuing the software in 2010. (source: <https://web.archive.org/web/20101028083711/http://www.adobe.com/products/acrcapture/index.html)>
+The working files of Adobe Acrobat Capture, which turned scanned paper into searchable PDF. A document file (`.acd`) holds the text and layout, and one or more `.aci` files hold the scanned pages.
 
 ## How to recognise it
 
-Not recorded yet.
+Version 2 `.acd` files may begin `02 04 47 47 C9 00`. Version 3 `.acd` files are ZIP archives. `.aci` files are 1-bit [TIFF](../t/tiff.md) pictures.
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 1.0 | 1995 |  | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Adobe_Acrobat_Capture) |
+| 2.0 | not found | `.acd` is a binary file next to `.aci` pictures | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Adobe_Acrobat_Capture) |
+| 3.0 | 2000 or 2001 | `.acd` is a ZIP archive holding ACD, ACP and FILES.LST | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Adobe_Acrobat_Capture), [Adobe, 2010](https://web.archive.org/web/20101028083711/http://www.adobe.com/products/acrcapture/index.html) |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| Adobe ACD | not given | [x-fmt/217](https://pronom.nationalarchives.gov.uk/x-fmt/217) |
+Adobe stopped selling it in 2010. PRONOM lists the document file as [x-fmt/217](https://pronom.nationalarchives.gov.uk/x-fmt/217).
 
 ## What opens it
 
-No open reader for the full picture was found.
+| Program | What it does |
+|---|---|
+| TIFF readers | should open the `.aci` page pictures, which the wiki says are ordinary TIFF files; not tested |
+
+Nothing was found that opens the `.acd` document file.
 
 ## Documentation
 
-None found yet.
+- [Adobe's product page, 1996](https://web.archive.org/web/19961121193027/http://www.adobe.com/prodindex/capture/details.html) (what the program does, not the format)
 
 ## Samples
 
@@ -51,13 +57,11 @@ None recorded yet.
 ## Original software
 
 - Acrobat Capture 3.0 demonstration CD (2000); Windows 32-bit; demo; the format owner's own
-- Where: Adobe Acrobat Capture 3.0 Demonstration CD (SST082 12 00)(2000) on archive.org; 3.0 demonstration CD on archive.org
-- Best starting point available: only a viewer or converter
-- Remark: whether the demo saves is not stated
+- Where: Adobe Acrobat Capture 3.0 Demonstration CD (2000) on archive.org
 
 ## Related formats
 
-None recorded yet.
+- [TIFF](../t/tiff.md): the format of the page pictures
 
 ## Technical specification
 
@@ -67,7 +71,7 @@ What the ArchiveTeam wiki says:
 
 ### File Information
 
-Scanned images processed through Adobe Acrobat Capture software would use the intermediary ACD (Adobe Capture Document) (source: <https://archive.org/details/adobefaqadobesmo00adob/page/60/mode/2up)> format to store all the document information. This would be linked to one or more ACI bitmapped image files which are 1-bit [TIFF](../t/tiff.md) images.
+Scanned images processed through Adobe Acrobat Capture software would use the intermediary ACD (Adobe Capture Document) (source: <https://archive.org/details/adobefaqadobesmo00adob/page/60/mode/2up>) format to store all the document information. This would be linked to one or more ACI bitmapped image files which are 1-bit [TIFF](../t/tiff.md) images.
 
 #### Format Information
 
@@ -80,8 +84,7 @@ Version 3
 
 ## Open questions and notes
 
-- ACD must be accompanied by ACI bitmap image files
-- the scans are in those
+- Adobe's page says version 3 was released in 2001; the demonstration CD on archive.org is dated 2000.
 
 ## Sources
 
@@ -89,3 +92,4 @@ Version 3
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Adobe_Acrobat_Capture), CC0
 - <https://archive.org/details/Adobe_Acrobat_Capture_3.0_Demonstration_CD_SST082-12-00_2000>
 - <https://pronom.nationalarchives.gov.uk/x-fmt/217>
+- [Adobe: Acrobat Capture 3 discontinued](https://web.archive.org/web/20101028083711/http://www.adobe.com/products/acrcapture/index.html)

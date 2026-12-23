@@ -1,7 +1,7 @@
 ---
 id: aces200
 name: "Aces200"
-also_known_as: []
+also_known_as: ["ACE"]
 kinds: ["raster"]
 extensions: ["ace"]
 mime_types: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # Aces200
 
-No description yet.
+A picture format that XnView lists as Aces200, with the extension `.ace`. Nothing else about it was found.
 
 ## How to recognise it
 
-Not recorded yet.
+Not found. `.ace` is also used by [Microsoft Train Simulator textures](../a/ace-texture.md) and by ACE archives, which have `**ACE**` at offset 7.
 
 ## Versions and variants
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -62,10 +62,10 @@ Not written yet.
 
 ## Open questions and notes
 
-- web catalogues call Aces200 an obsolete bitmap viewer and editor
-- no description of the file found
+- Searched TrID's definitions, PNGCrushCS and the web by name and extension.
 
 ## Sources
 
 - Date: no source
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 27
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `ACE compressed archive`

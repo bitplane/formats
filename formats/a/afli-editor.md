@@ -1,9 +1,9 @@
 ---
 id: afli-editor
 name: "AFLI-Editor"
-also_known_as: []
+also_known_as: ["AFLI"]
 kinds: ["raster"]
-extensions: ["afl"]
+extensions: ["afl", "afli"]
 mime_types: []
 platforms: ["Commodore 64"]
 developers: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["afl"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["versions"]
 ---
 
 # AFLI-Editor
 
-AFLI-Editor is a graphics program for the Commodore 64.
+Pictures from AFLI-Editor, a drawing program for the Commodore 64. Each strip of 8 × 1 pixels has its own two colours, where the computer's normal high-resolution mode shares two colours over 8 × 8 pixels.
 
 ## How to recognise it
 
-Not recorded yet.
+The file is 16,385 bytes long. The first two bytes are the load address, and there is no signature. The extension `.afl` may not be original; dexvert's author calls it "somewhat made up".
 
 ## Versions and variants
 
@@ -36,16 +36,10 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: one size, 16,385 bytes |
-| dexvert | identifies only |
+| RECOIL | reads files of 16,385 bytes |
+| dexvert | recognises them but does not convert; its author had one sample and got a garbled picture from RECOIL and view64 |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
@@ -69,11 +63,17 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source.
+
+- 2 bytes: load address
+- 8 blocks of 1,024 bytes: the colours for lines 0 to 7 of each character row
+- 8,000 bytes from offset 8194: the picture, one bit per pixel
+
+RECOIL leaves out the first three characters of each row, calling them the "FLI bug", and gives a picture 296 pixels wide and 200 high.
 
 ## Open questions and notes
 
-None recorded yet.
+- The release pages on csdb.dk refuse automated readers, so the versions named in the wiki (1.1, 2.0 and 2.1) were not checked.
 
 ## Sources
 

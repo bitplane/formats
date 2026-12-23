@@ -1,12 +1,12 @@
 ---
 id: age-of-empires-graphics-file
 name: "Age of Empires Graphics File"
-also_known_as: []
+also_known_as: ["SLP"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["slp"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Ensemble Studios"]
 first_released: "1997"
 date_basis: "sourced"
 registry_ids:
@@ -16,23 +16,27 @@ registry_ids:
   loc: []
   dexvert: ["slpImage"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Age of Empires Graphics File
 
 Age of Empires Graphics Files are a way of storing graphics for the PC game Age of Empires. They are usually found archived inside of another file like a [Data Resource File](https://fileformats.archiveteam.org/wiki/Data_Resource_File). They can store multiple frames for animation, and simple chroma keying so that graphics can be drawn with different colors to represent different teams within the game.
 
-__TOC__
-
 ## How to recognise it
 
-Names other tools give it: `SLP Image`, `Age of Empires Graphics`.
+The first four bytes give the version as text: `2.0N`, `3.0`, `4.0X`, `4.1X` or `4.2P`. Files of version `2.0N` have `ArtDesk 1.00 SLP Writer` at offset 8. The extension is `.slp`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| `2.0N` | 1997 | Age of Empires, Age of Empires II, Star Wars: Galactic Battlegrounds and Age of Empires II: HD | [openage](https://github.com/SFTtech/openage/blob/master/doc/media/slp-files.md) |
+| `3.0` | not found | Age of Empires: Definitive Edition; close to 2.0N | as above |
+| `4.0X` | not found | Definitive Edition; more header fields, several layers per frame | as above |
+| `4.1X` | not found | Definitive Edition, added by a patch; extra data for single pixels | as above |
+| `4.2P` | not found | Definitive Edition from build 38862; any of the others packed with LZ4 | as above |
 
 ## What opens it
 
@@ -45,13 +49,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Notes: https://github.com/SFTtech/openage/blob/master/doc/media/slp-files.md
-
-### More links
-
-- [A command line tool for extracting slp files](http://artho.com/age/files/slpcnvt.html)
-- [SLP Studio](http://aoe.heavengames.com/dl-php/showfile.php?fileid=1714)
-- [How to use SLP Studio](http://aoe.heavengames.com/siegeworkshop/graphicslpediting/)
+- [openage: SLP files](https://github.com/SFTtech/openage/blob/master/doc/media/slp-files.md), the fullest description, covering all five versions
 
 ## Samples
 
@@ -159,5 +157,6 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/Age_of_Empires_Graphics_File>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Age_of_Empires_Graphics_File), CC0
 - [dexvert: `src/format/image/slpImage.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/slpImage.js)
-- `sources/p3/slp/slp.pyx` (survey file; public link needed) (github.com/SFTtech/openage)
-- `sources/p3/misc/openage_slp.md` (survey file; public link needed)
+- [openage: SLP files](https://github.com/SFTtech/openage/blob/master/doc/media/slp-files.md)
+- [Wikipedia: Age of Empires](https://en.wikipedia.org/wiki/Age_of_Empires)
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `Age of Empires Graphics`

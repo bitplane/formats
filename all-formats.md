@@ -116,7 +116,7 @@
 | ~1984 | [TRS-80 Color Computer CLP / MAX / P11](formats/t/trs-80-color-computer-clp-max-p11.md) | clp max p41 pix p11 grf | raster | open tool |
 | 1985 | [ACR-NEMA 1.0 / 2.0](formats/a/acr-nema-1-0-2-0.md) | acr ima | scientific or geospatial | open tool |
 | 1985 | [Advanced Art Studio](formats/a/advanced-art-studio.md) | ocp scr win pal | raster | open tool |
-| ~1985 | [Aegis Draw (Amiga)](formats/a/aegis-draw.md) | draw1 | vector | nothing found |
+| 1985 | [Aegis Draw (Amiga)](formats/a/aegis-draw.md) | draw1 drawing | vector | nothing found |
 | ~1985 | [Alias PIX](formats/a/alias-pix.md) | img pix als | raster | library |
 | ~1985 | [Amiga bitmap font (strike)](formats/a/amiga-bitmap-font.md) | font | game graphics, sprite or bitmap font | open tool |
 | 1985 | [Amiga Workbench icon](formats/a/amiga-workbench-icon.md) | info | icon or cursor | library |
@@ -298,7 +298,7 @@
 | ~1987 | [WOBA](formats/w/woba.md) |  | raster | open tool |
 | ~1987 | [WordPerfect Graphics](formats/w/wordperfect-graphics.md) | wpg | vector | library |
 | ~1987 | [ZX Spectrum snapshot SNA / Hobetta screen](formats/z/zx-spectrum-snapshot-sna-hobetta-screen.md) | sna $c | raster | library |
-| ~1988 | [Acorn Draw](formats/a/acorn-draw.md) | mvg | vector | open tool |
+| ~1988 | [Acorn Draw](formats/a/acorn-draw.md) |  | vector | open tool |
 | ?1988 | [Amstrad CPC HinterGrundBild](formats/a/amstrad-cpc-hintergrundbild.md) | hgb | raster | open tool |
 | 1988 | [AnimBrush](formats/a/animbrush.md) | anmb | animation | open tool |
 | ~1988 | [Apple IIgs Object Oriented Graphic](formats/a/apple-iigs-object-oriented-graphic.md) |  | vector | nothing found |
@@ -586,7 +586,7 @@
 | ?1990 | [Zeiss BIVAS](formats/z/zeiss-bivas.md) | dta | scientific or geospatial | open tool |
 | 1991 | [3D Construction Kit graphics](formats/0-9/3d-construction-kit-graphics.md) | run 3bs | game graphics, sprite or bitmap font | nothing found |
 | <=1991 | [ADEX IMG](formats/a/adex-img.md) | img rle | raster | closed program only |
-| 1991 | [AFLI-Editor](formats/a/afli-editor.md) | afl | raster | open tool |
+| 1991 | [AFLI-Editor](formats/a/afli-editor.md) | afl afli | raster | open tool |
 | ~1991 | [Amiga Metafile](formats/a/amiga-metafile.md) | amf | vector | open tool |
 | ~1991 | [Amstrad plus SCR + KIT](formats/a/amstrad-plus-scr-kit.md) | scr kit | raster | open tool |
 | 1991 | [Animator Pro PIC](formats/a/animator-pro-pic.md) | pic msk | raster | open tool |
@@ -867,6 +867,7 @@
 | <=1993 | [Young Picasso](formats/y/young-picasso.md) | yp | raster | open tool |
 | ~1994 | [ABC FlowCharter chart](formats/a/abc-flowcharter-chart.md) | af3 abc af2 aft afp afw | vector | nothing found |
 | ~1994 | [ABC SnapGraphics graph](formats/a/abc-snapgraphics-graph.md) | sg sgp sgw | vector | nothing found |
+| 1994 | [AFNI BRIK / HEAD](formats/a/afni-brik-head.md) | BRIK HEAD | scientific or geospatial | open tool |
 | 1994 | [Apple QuickTake raw](formats/a/apple-quicktake-raw.md) | qtk | camera raw | open tool |
 | ~1994 | [ART (AOL compressed image)](formats/a/art-aol-compressed-image.md) | art | raster | open tool |
 | ~1994 | [AutoFX PhotoGraphic Edges AFX](formats/a/autofx-photographic-edges-afx.md) | afx | raster | PNGCrushCS only |
@@ -939,7 +940,6 @@
 | ?1995 | [AAA logo](formats/a/aaa-logo.md) | bpr | raster | closed program only |
 | 1995 | [ACiDDraw COM file](formats/a/aciddraw-com-file.md) | com | text or character art | open tool |
 | 1995 | [Adobe Acrobat Capture](formats/a/adobe-acrobat-capture.md) | acd aci | document, catalogue or container | nothing found |
-| ~1995 | [AFNI BRIK / HEAD](formats/a/afni-brik-head.md) | brik head | scientific or geospatial | open tool |
 | ?1995 | [AIPD](formats/a/aipd.md) | aipd | scientific or geospatial | open tool |
 | ~1995 | [Amapi 2D](formats/a/amapi-2d.md) | 2d | raster | PNGCrushCS only |
 | ?1995 | [Amber ARR Bitmap Image](formats/a/amber-arr-bitmap-image.md) | arr | raster | nothing found |
@@ -1304,7 +1304,7 @@
 | ~2000 | [3D Browser Pro catalogue](formats/0-9/3d-browser-pro-catalogue.md) | obv | document, catalogue or container | closed program only |
 | 2000 | [Ability Office PhotoPaint](formats/a/ability-office-photopaint.md) | apx | raster | closed program only |
 | 2000 | [Ability Photopaint APX](formats/a/ability-photopaint-apx.md) | apx | raster | PNGCrushCS only |
-| ?2000 | [AFS WE00](formats/a/afs-we00.md) |  | raster | open tool |
+| ?2000 | [AFS WE00](formats/a/afs-we00.md) |  | texture | open tool |
 | ~2000 | [AGS engine GDT](formats/a/ags-engine-gdt.md) | gdt da1 | game graphics, sprite or bitmap font | open tool |
 | ?2000 | [Amstrad CPC mode 5 (CM5 + GFX)](formats/a/amstrad-cpc-mode-5.md) | cm5 gfx | raster | open tool |
 | ?2000 | [Arcsoft Album/Slide Show](formats/a/arcsoft-album-slide-show.md) | abm sld | document, catalogue or container | nothing found |
@@ -1649,7 +1649,7 @@
 | 2013 | [PlayStation 4 GNF](formats/p/playstation-4-gnf.md) | gnf | texture | PNGCrushCS only |
 | ~2013 | [Rasterlite2 / SpatiaLite coverage](formats/r/rasterlite2-spatialite-coverage.md) | sqlite | scientific or geospatial | open tool |
 | 2013 | [RGF (LEGO Mindstorms EV3)](formats/r/rgf-lego-mindstorms-ev3.md) | rgf | raster | library |
-| 2014 | [Affinity Designer](formats/a/affinity-designer.md) | afdesign aftemplate | vector | nothing found |
+| 2014 | [Affinity Designer](formats/a/affinity-designer.md) | afdesign aftemplate af | vector | open tool |
 | 2014 | [Android VectorDrawable](formats/a/android-vectordrawable.md) | xml | vector | open tool |
 | 2014 | [BPG](formats/b/bpg.md) | bpg | raster | library |
 | ~2014 | [C64 PETSCII Editor / PetDraw64 / PETSCII BOT](formats/c/c64-petscii-editor-petdraw64-petscii-bot.md) | pet pdr pbot scr col | text or character art | open tool |
@@ -1660,7 +1660,7 @@
 | ~2014 | [Sentinel-1 SAFE](formats/s/sentinel-1-safe.md) | safe | scientific or geospatial | open tool |
 | 2014 | [XNG](formats/x/xng.md) | xng | raster | open tool |
 | ~2014 | [Zoomify ZIF](formats/z/zoomify-zif.md) | zif | scientific or geospatial | library |
-| 2015 | [Affinity Photo](formats/a/affinity-photo.md) | afphoto aftemplate | raster | nothing found |
+| 2015 | [Affinity Photo](formats/a/affinity-photo.md) | afphoto aftemplate af | raster | open tool |
 | ~2015 | [Atari ST UIMG](formats/a/atari-st-uimg.md) | bp1 bp2 bp4 bp6 bp8 c01 c16 c24 c02 c04 c06 c08 c32 | raster | open tool |
 | ~2015 | [AVCI (AVC still in HEIF)](formats/a/avci-avc-still-in-heif.md) | avci | raster | library |
 | 2015 | [HEIF image sequence](formats/h/heif-image-sequence.md) | heics | animation | library |
@@ -1749,11 +1749,22 @@
 - 3D Virtual Studio: see [3D Construction Kit graphics](formats/0-9/3d-construction-kit-graphics.md)
 - ABC SnapGraphix: see [ABC SnapGraphics graph](formats/a/abc-snapgraphics-graph.md)
 - ACDSee Photo Document: see [ACDSee Image](formats/a/acdsee-image.md)
+- ACE: see [Aces200](formats/a/aces200.md)
+- ACR/NEMA 300: see [ACR-NEMA 1.0 / 2.0](formats/a/acr-nema-1-0-2-0.md)
+- ADEX ChromaGraph: see [ADEX IMG](formats/a/adex-img.md)
+- AFLI: see [AFLI-Editor](formats/a/afli-editor.md)
+- AIX: see [Adobe Illustrator Exchange](formats/a/adobe-illustrator-exchange.md)
+- APT: see [Adaptive Prediction Trees](formats/a/adaptive-prediction-trees.md)
 - APX: see [Ability Office PhotoPaint](formats/a/ability-office-photopaint.md)
+- ARC Digitized Raster Graphics: see [ADRG](formats/a/adrg.md)
 - Abyss Engine Image: see [Abyss Engine AEI](formats/a/abyss-engine-aei.md)
 - Advanced Bitonal Compression: see [ABC (LEADTOOLS)](formats/a/abc-leadtools.md)
+- Advanced OCP Art Studio: see [Advanced Art Studio](formats/a/advanced-art-studio.md)
+- Aegis Draw 2000: see [Aegis Draw (Amiga)](formats/a/aegis-draw.md)
+- Aegis Draw Plus: see [Aegis Draw (Amiga)](formats/a/aegis-draw.md)
 - Apple IIGS multi-palette (32K): see [Apple Preferred](formats/a/apple-preferred.md)
 - Atari Falcon Fuckpaint (PI4, PI7, PI9): see [Extended DEGAS image](formats/e/extended-degas-image.md)
+- BRIK/HEAD: see [AFNI BRIK / HEAD](formats/a/afni-brik-head.md)
 - C64 GCD / MON hires: see [Giga Cad](formats/g/giga-cad.md)
 - C64 Pagefox: see [Printfox bitmap](formats/p/printfox-bitmap.md)
 - CALS Raster Type 4: see [JEDMICS C4](formats/j/jedmics-c4.md)
@@ -1796,8 +1807,12 @@
 - Micrografx FlowCharter: see [ABC FlowCharter chart](formats/a/abc-flowcharter-chart.md)
 - Microsoft Digital Image MIC (OLE FPX): see [Microsoft Image Composer](formats/m/microsoft-image-composer.md)
 - NEC PC-88 VA PIC: see [PIC (Yanagisawa)](formats/p/pic-yanagisawa.md)
+- OCP Art Studio: see [Advanced Art Studio](formats/a/advanced-art-studio.md)
+- Pro Evolution Soccer textures: see [AFS WE00](formats/a/afs-we00.md)
+- RISC OS Sprite: see [Acorn Sprite](formats/a/acorn-sprite.md)
 - Ricoh J6I: see [J6I](formats/j/j6i.md)
 - SLDY: see [3i SlideBook](formats/0-9/3i-slidebook.md)
+- SLP: see [Age of Empires Graphics File](formats/a/age-of-empires-graphics-file.md)
 - SlideBook SLD: see [3i SlideBook](formats/0-9/3i-slidebook.md)
 - T.82: see [JBIG](formats/j/jbig.md)
 - T.88: see [JBIG2](formats/j/jbig2.md)

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["ai"]
 mime_types: []
-platforms: []
+platforms: ["Macintosh", "Windows"]
 developers: ["Adobe"]
 first_released: "1987"
 date_basis: "sourced"
@@ -16,22 +16,23 @@ registry_ids:
   loc: []
   dexvert: ["adobeIllustrator"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # Adobe Illustrator Artwork
 
-Adobe Illustrator Artwork (AI) is a proprietary vector graphics format used by the Adobe Illustrator program.
-
-The original format of these files was known as "PGF", but it was later embedded in a [PDF](https://fileformats.archiveteam.org/wiki/PDF) wrapper for compatibility with that format, but includes AIPrivateData tags. The format is also related to [Encapsulated PostScript](../e/encapsulated-postscript.md) (EPS), and some versions of the file format are made to be compatible with that. Some forms of the file have multiple versions of the data embedded in it for multi-format compatibility.
+The drawing format of Adobe Illustrator. It has been through two main forms: PostScript text up to version 8, and since version 9 a PDF file with Illustrator's own data stored inside it. That private data holds everything the program knows about the drawing, while the PDF part is there so other programs can show it.
 
 ## How to recognise it
 
-Version 1-8 (EPSF)
-Version 11(CS) - 16(CS6)
-Version 17(CC)
-Version 24 (2020)
+Files up to version 8 are PostScript and begin `%!PS-`. Files from version 9 on are PDF files. The extension is `.ai`.
+
+Names other tools give it: `Adobe Illustrator graphics`, `Postscript :ai:`.
+
+## Versions and variants
+
+From the ArchiveTeam wiki. "AI5" is the version number the file itself gives.
 
 | Version | AI5 | Ext. | Year | PDF Version | PRONOM |
 |---|---|---|---|---|---|
@@ -65,27 +66,18 @@ Version 24 (2020)
 | 26.0 | 14 | .ai, .pdf | 2021 | 1.6 | [fmt/1864](https://pronom.nationalarchives.gov.uk/fmt/1864) |
 | 27.0 | 14 | .ai, .pdf | 2022 | 1.6 | [fmt/1864](https://pronom.nationalarchives.gov.uk/fmt/1864) |
 
-Names other tools give it: `Adobe Illustrator graphics`, `Postscript :ai:`.
-
-## Versions and variants
-
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| Adobe Illustrator | 16.0 | [fmt/565](https://pronom.nationalarchives.gov.uk/fmt/565) |
+Version 9 changed the form of the file from PostScript to PDF.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ImageMagick | writes; reads with conditions |
+| Adobe Illustrator (closed) | the original program; reads and writes |
+| ImageMagick | reads the PDF part, through its PDF reader, and writes PDF under the name AI |
 | XnView | named in its format list, depth unknown |
-| adobeIllustrator (run by dexvert, win7) | original program |
-| canvas5 (run by dexvert, win7) | another old program |
-| picturePublisher (run by dexvert, win7) | another old program |
-| hiJaakExpress (run by dexvert, win7) | another old program |
-| corelDRAW (run by dexvert, win7) | another old program |
+| Canvas 5, Picture Publisher, HiJaak Express, CorelDRAW (closed, old) | open older files; dexvert runs them |
+
+Programs that open AI files without Adobe's software read the PostScript or PDF part. No open reader for the private data was found.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -115,15 +107,20 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Encapsulated PostScript](../e/encapsulated-postscript.md): the older files are a form of it
+- PDF: wraps the files since version 9
+- [Adobe Illustrator Exchange](../a/adobe-illustrator-exchange.md): a different format by Esri, in spite of the name
 
 ## Technical specification
 
-Not written yet.
+**Up to version 8**, from Adobe's Technical Note 5007: the file is a PostScript program that follows Adobe's structuring comments. It has a prolog, with the definitions other programs need to print it, and a script, with the drawing itself. Adobe published this for version 3 in 1992 and version 7 in 1998.
+
+**From version 9**: a PDF file. It also holds a complete copy of the drawing in Illustrator's own form, called PGF, in entries marked `AIPrivateData`. Adobe staff say this part is not an open format. A user who took it apart reports that it is packed with zlib or, in newer versions, zstd. Turning off compression when saving leaves the drawing commands readable.
 
 ## Open questions and notes
 
-- works through the PostScript or PDF part of the file
+- PGF here is not [Progressive Graphics File](../p/pgf-progressive-graphics-file.md).
+- An `.ai` file saved without "PDF compatible" content may show little or nothing in other programs; this was not checked.
 
 ## Sources
 
@@ -132,3 +129,8 @@ Not written yet.
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 30
 - [dexvert: `src/format/image/adobeIllustrator.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/adobeIllustrator.js)
 - [im: `coders/pdf.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/pdf.c)
+- [Adobe Technical Note 5007, version 3.0 draft, 28 October 1992](https://web.archive.org/web/19970114021419/http://www2.adobe.com/supportservice/devrelations/PDFS/TN/5007.AI_Spec_v3.0_Draft.pdf)
+- [Adobe Technical Note 5007 for version 7](https://web.archive.org/web/20010602222615/http://partners.adobe.com/asn/developer/pdfs/tn/5007.AI7FileFormat.pdf)
+- [Wikipedia: Adobe Illustrator Artwork](https://en.wikipedia.org/wiki/Adobe_Illustrator_Artwork)
+- [Adobe community: how an AI file is stored](https://community.adobe.com/questions-652/where-is-a-rectangle-path-with-stroke-fill-none-stored-in-ai-file-s-internal-structure-816566)
+- [TrID definitions](https://mark0.net/soft-trid-e.html)

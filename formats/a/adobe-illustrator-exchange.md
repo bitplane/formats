@@ -1,12 +1,12 @@
 ---
 id: adobe-illustrator-exchange
 name: "Adobe Illustrator Exchange"
-also_known_as: []
+also_known_as: ["AIX"]
 kinds: ["raster and vector"]
 extensions: ["aix"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Esri"]
 first_released: "2020"
 date_basis: "sourced"
 registry_ids:
@@ -16,35 +16,37 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["versions", "specification", "samples", "reverse engineering"]
 ---
 
 # Adobe Illustrator Exchange
 
-ArcGIS from ESRI has an Adobe Creative Cloud add-on (source: <https://www.esri.com/en-us/arcgis/products/maps-for-adobecc/downloads)> which adds support for a ArcGIS map exchange. Added in 2020 with ArcGIS 2.5 (source: <https://www.esri.com/arcgis-blog/products/maps-for-adobecc/mapping/mapsforadobe-2-2/)>, the format adds some additional features beyond using [PDF](https://fileformats.archiveteam.org/wiki/PDF) for exchange. Once add-on is installed Adobe Illustrator and Photoshop can open the AIX format directly. (source: <https://doc.arcgis.com/en/maps-for-adobecc/latest/install/using-aix-files.htm)> (source: <https://pro.arcgis.com/en/pro-app/latest/help/sharing/overview/aix-export.htm)>
+A map export format from Esri, the maker of ArcGIS. It carries a map or layout from ArcGIS Pro into Adobe Illustrator with its layers in order, so that a designer can finish it there. In spite of the name it is not Adobe's format.
 
 ## How to recognise it
 
-Not recorded yet.
+The file begins with `%AIX-` and a version, `%AIX-1.7` in the files the wiki saw. The extension is `.aix`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| AIX 1.7 | 2020 | Added with ArcGIS Pro 2.5 | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Adobe_Illustrator_Exchange) |
 
 ## What opens it
 
-No open reader for the full picture was found.
-
 | Program | What it does |
 |---|---|
-| ArcGIS add-on for Adobe Creative Cloud (closed) | original program: starts "%AIX-1.7", structure close to PDF |
+| ArcGIS Maps for Adobe Creative Cloud (closed) | Esri's add-on, which lets Illustrator open the files; it needs an ArcGIS account |
+| ArcGIS Pro and Map Viewer (closed) | write the files; they cannot read them back |
 
-This comes from an independent secondary source. No files have been opened to test it.
+No open reader was found.
 
 ## Documentation
 
-None found yet.
+- [Esri: Use .aix files](https://doc.arcgis.com/en/maps-for-adobecc/latest/install/using-aix-files.htm)
+- [Esri: Export to AIX](https://doc.esri.com/en/arcgis-pro/latest/help/sharing/overview/aix-export.html)
 
 ## Samples
 
@@ -52,13 +54,13 @@ None recorded yet.
 
 ## Original software
 
-- ArcGIS Pro; Windows; full program, sold
+- ArcGIS Pro; Windows; full program, sold; writes AIX but does not read it back
 - Exports: ArcGIS Pro exports the same map to other formats too, so comparison files should be easy to make (not checked in its export list)
-- Best starting point available: a program that writes it
 
 ## Related formats
 
-None recorded yet.
+- PDF: the structure is said to be close to it
+- [Adobe Illustrator Artwork](../a/adobe-illustrator-artwork.md): what Illustrator saves the map as
 
 ## Technical specification
 
@@ -80,3 +82,6 @@ AIX have a similar structure to [PDF](https://fileformats.archiveteam.org/wiki/P
 - Date: <http://fileformats.archiveteam.org/wiki/Adobe_Illustrator_Exchange>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Adobe_Illustrator_Exchange), CC0
 - <https://gis.mono.ca.gov/webgis/help/en/maps-for-adobecc/11.2/install/using-aix-files.htm>
+- [Esri: Use .aix files](https://doc.arcgis.com/en/maps-for-adobecc/latest/install/using-aix-files.htm)
+- [Esri: Export to AIX](https://doc.esri.com/en/arcgis-pro/latest/help/sharing/overview/aix-export.html)
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `Adobe Illustrator Exchange`, from 4 files

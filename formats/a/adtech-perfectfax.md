@@ -6,7 +6,7 @@ kinds: ["fax or scanned page"]
 extensions: ["adt"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["AdTech"]
 first_released: "~1992"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # AdTech perfectfax
 
-No description yet.
+A fax page format that XnView lists as AdTech PerfectFax. FilExt lists the same extension as "AdTech Fax". Nothing else about it was found.
 
 ## How to recognise it
 
-Not recorded yet.
+Not found. The extension is `.adt`, which is also used by ACT! templates and Advantage database tables.
 
 ## Versions and variants
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -62,11 +62,12 @@ Not written yet.
 
 ## Open questions and notes
 
-- PNGCrushCS's AdTechFax entry uses a made-up "ADTF" header
-- not credited
+- Searched TrID's definitions, FilExt and the web. None says anything about the layout.
+- PNGCrushCS has an entry with the signature `ADTF`, but names no source for it, so it is not used here.
 
 ## Sources
 
 - Date: no source
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 29
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/AdTechFax`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/AdTechFax)
+- [FilExt: ADT](https://filext.com/file-extension/ADT)

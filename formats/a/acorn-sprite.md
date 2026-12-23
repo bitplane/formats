@@ -1,12 +1,12 @@
 ---
 id: acorn-sprite
 name: "Acorn Sprite"
-also_known_as: []
+also_known_as: ["RISC OS Sprite"]
 kinds: ["raster"]
 extensions: ["acorn"]
 mime_types: []
-platforms: ["Acorn"]
-developers: []
+platforms: ["Acorn Archimedes", "RISC OS"]
+developers: ["Acorn Computers"]
 first_released: "~1987"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["acornSprite"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # Acorn Sprite
@@ -34,7 +34,11 @@ Names other tools give it: `deark: rosprite`, `GLS_BINARY_LSB_FIRST`, `GLS_BINAR
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Old | about 1987 | Up to 8 bits per pixel. The size and shape of pixels come from the number of a screen mode | [Acorn page at 4corn](https://www.4corn.co.uk/articles/websites/www95/acorn/library/ref/sprite.html) |
+| New | not found | The mode number is replaced by a type and a resolution; adds 16 and 32 bits per pixel and CMYK | [16/32 bit sprite format](http://www.wss.co.uk/pinknoise/Docs/Arc/Sprites/32bit.html) |
+| With alpha channel | not found | Added in a later RISC OS | [Wikipedia: History of RISC OS](https://en.wikipedia.org/wiki/History_of_RISC_OS) |
 
 ## What opens it
 
@@ -45,9 +49,7 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
 - [Spritefile](http://www.boddie.org.uk/david/Projects/Python/Spritefile/) - a Python module for reading and writing Sprite files
@@ -78,27 +80,22 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Acorn Draw](../a/acorn-draw.md): drawings can hold sprites
 
 ## Technical specification
 
-Not written yet.
+From the documents listed above. Numbers are little-endian, 4 bytes unless noted.
 
-What the ArchiveTeam wiki says:
+- 12-byte file header: number of sprites, offset of the first one, offset of the end. The offsets are 4 too large, because a word that exists only in memory is left out of the file.
+- Each sprite: length, name (12 bytes, padded with zeros), width in words minus 1, height minus 1, first and last bit used in a row, offset of the picture, offset of the mask, mode
+- then a palette, if there is one: two colours per entry, for flashing
+- then the picture, uncompressed, and a mask if its offset differs from the picture's
 
-### Format details
-
-A Sprite file consists of a 12-byte header, possibly followed by some extension data, followed by a sequence of images. Each image object begins with a 4-byte integer indicating its size.
-
-The 4-byte integer at offset 0 is the number of images in the file.
-
-The 4-byte integer at offset 4 is the offset of the first image, plus 4. It is usually 16, meaning 12.
-
-The 4-byte integer at offset 8 is the file size, plus 4.
+In the new kind, the mode word has bit 0 set, the resolution in bits 1 to 13 and 14 to 26, and the type in bits 27 to 31: 1 to 4 for 1, 2, 4 and 8 bits per pixel, 5 for 16, 6 for 32 and 7 for CMYK. 16-bit pixels hold red in the lowest five bits, then green, then blue.
 
 ## Open questions and notes
 
-None recorded yet.
+- The two documents disagree on the height field: one says it is the number of rows, the other the number minus 1.
 
 ## Sources
 
@@ -106,3 +103,5 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Acorn_Sprite), CC0
 - [deark: `modules/rosprite.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/rosprite.c)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 28
+- [Sprite file format, copy of Acorn's page at 4corn](https://www.4corn.co.uk/articles/websites/www95/acorn/library/ref/sprite.html)
+- [The new 16/32 bit sprite format](http://www.wss.co.uk/pinknoise/Docs/Arc/Sprites/32bit.html)

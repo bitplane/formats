@@ -59,8 +59,8 @@ Not all of these have been checked against the table above.
 ## Documentation
 
 - [packJPG source and documentation](https://github.com/packjpg/packJPG)
-- [packJPEG website](http://packjpg.encode.ru/)
-- [Old packJPG website](http://www.elektronik.htw-aalen.de/packjpg/)
+- [packJPEG website](https://web.archive.org/web/20160328181618/http://packjpg.encode.ru/) (archived copy)
+- [Old packJPG website](https://web.archive.org/web/20130110210536/http://www.elektronik.htw-aalen.de/packjpg) (archived copy)
 
 ## Samples
 

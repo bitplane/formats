@@ -1,12 +1,12 @@
 ---
 id: advanced-art-studio
 name: "Advanced Art Studio"
-also_known_as: []
+also_known_as: ["OCP Art Studio", "Advanced OCP Art Studio"]
 kinds: ["raster"]
 extensions: ["ocp", "scr", "win", "pal"]
 mime_types: []
-platforms: ["C64, Atari ST, Amstrad CPC, ZX Spectrum"]
-developers: []
+platforms: ["Commodore 64", "Atari ST", "Amstrad CPC", "ZX Spectrum"]
+developers: ["Oxford Computer Publishing"]
 first_released: "1985"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["advancedArtStudio"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Advanced Art Studio
@@ -26,31 +26,25 @@ Advanced Art Studio is a graphics program for the Commodore 64, Atari ST, Amstra
 
 ## How to recognise it
 
-`.ocp` files are self contained and are 10018 bytes long.
-
-`.scr` and `.win` files both require a corresponding `.pal` file.
-
-Names other tools give it: `Advanced Art Studio :ocp:`.
+Commodore 64 files (`.ocp`) are always 10,018 bytes long. Amstrad files come in pairs: a screen (`.scr`) or window (`.win`) with a palette (`.pal`) of the same name.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| OCP Art Studio | 1985 | ZX Spectrum; Amstrad CPC and Commodore 64 followed in 1986 | [Wikipedia](https://en.wikipedia.org/wiki/OCP_Art_Studio) |
+| Advanced OCP Art Studio | 1986 | ZX Spectrum 128 | [Wikipedia](https://en.wikipedia.org/wiki/OCP_Art_Studio) |
+| Advanced OCP Art Studio | 1987 | Commodore 64, Amstrad CPC and Atari ST | [Wikipedia](https://en.wikipedia.org/wiki/OCP_Art_Studio) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| wuimg | decodes the picture |
-| RECOIL | decodes the picture: C64 files of 10,018 bytes, and Amstrad windows plain or packed |
+| RECOIL | Commodore 64 files, and Amstrad windows in screen mode 0, plain or packed |
+| wuimg | Commodore 64 files |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
@@ -69,11 +63,23 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Amstrad CPC Advanced OCP Art Studio window](../a/amstrad-cpc-advanced-ocp-art-studio-window.md): the `.win` files
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source.
+
+**Commodore 64, 10,018 bytes**, multicolour:
+
+| Offset | Content |
+|---|---|
+| 0 | load address, 2 bytes |
+| 2 | bitmap, 8,000 bytes |
+| 8002 | screen colours, 1,000 bytes |
+| 9003 | background colour, 1 byte |
+| 9018 | colour memory, 1,000 bytes |
+
+**Amstrad window (`.win`)**: the picture rows first, then 5 bytes at the end. The first two of the last four bytes give the width in the finest pixels (up to 640) and the next one the height (up to 200). The rows may be packed. Colours are in the `.pal` file.
 
 ## Open questions and notes
 
@@ -86,3 +92,4 @@ None recorded yet.
 - [dexvert: `src/format/image/advancedArtStudio.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/advancedArtStudio.js)
 - [recoil: `recoil.fu` line 6224](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L6224)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 33
+- [Wikipedia: OCP Art Studio](https://en.wikipedia.org/wiki/OCP_Art_Studio)

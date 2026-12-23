@@ -61,9 +61,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [JPEG 2000 Part 2 (Extensions) Annex M](http://old.jpeg.org/public/15444-2annexm.pdf): JPX extended file format Syntax
+- [JPEG 2000 Part 2 (Extensions) Annex M](http://old.jpeg.org/public/15444-2annexm.pdf) ([archived copy](https://web.archive.org/web/20161011044237/http://old.jpeg.org/public/15444-2annexm.pdf)): JPX extended file format Syntax
 - [JPEG 2000 Part 2 (Extensions) Annex N](http://old.jpeg.org/public/15444-2annexn.pdf): JPX file format extended metadata definition and syntax
-- [JPEG 2000 Committee Drafts](http://old.jpeg.org/jpeg2000/CDs15444.html) → [fcd15444-2.pdf](http://old.jpeg.org/public/fcd15444-2.pdf)
+- [JPEG 2000 Committee Drafts](http://old.jpeg.org/jpeg2000/CDs15444.html) ([archived copy](https://web.archive.org/web/20160909080158/http://old.jpeg.org/jpeg2000/CDs15444.html)) → [fcd15444-2.pdf](http://old.jpeg.org/public/fcd15444-2.pdf)
 - [ISO/IEC 15444-2](http://www.iso.org/iso/home/store/catalogue_tc/catalogue_detail.htm?csnumber=33160) (not free to download)
 - [ITU-T Rec. T.801](http://www.itu.int/rec/T-REC-T.801/en) (not free to download)
 - [Library of Congress: JPX](https://www.loc.gov/preservation/digital/formats/fdd/fdd000154.shtml)

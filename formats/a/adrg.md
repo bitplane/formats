@@ -1,12 +1,12 @@
 ---
 id: adrg
 name: "ADRG"
-also_known_as: []
+also_known_as: ["ARC Digitized Raster Graphics"]
 kinds: ["scientific or geospatial"]
 extensions: ["gen", "thf", "img"]
 mime_types: []
 platforms: []
-developers: ["National Geospatial-Intelligence Agency"]
+developers: ["Defense Mapping Agency", "National Geospatial-Intelligence Agency"]
 first_released: "~1989"
 date_basis: "sourced"
 registry_ids:
@@ -16,41 +16,37 @@ registry_ids:
   loc: ["fdd000282"]
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # ADRG
 
-ARC Digitized Raster Graphics (ADRG ) is a set of file formats, and a file layout scheme, intended for use with systems that display raster graphics of maps.
-
-See also [CADRG](../c/cadrg.md) (Compressed ARC Digital Raster Graphics).
+Scanned paper maps from the US military mapping agency, cut to a common world grid called ARC, with text files that describe them. It was meant for systems that display maps.
 
 ## How to recognise it
 
-Not recorded yet.
+A dataset is a set of files: `.GEN` (general information), `.IMG` (the picture) and `.THF` (transmission header, which can list several pictures). They follow ISO 8211. No signature was looked for beyond that.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| MIL-A-89007 | 22 February 1990 | The specification | [Library of Congress](https://www.loc.gov/preservation/digital/formats/fdd/fdd000282.shtml) |
+| Inactive | 1 December 1997 | Kept only for existing systems; new designs use [CADRG](../c/cadrg.md), specified in 1994 | [Library of Congress](https://www.loc.gov/preservation/digital/formats/fdd/fdd000282.shtml) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GDAL | decodes the picture: opened through the .gen or .thf file |
+| GDAL | reads through the `.GEN` or `.THF` file; leaves out overviews, legends and insets, and the polar zones 9 and 18 |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [GDAL](http://www.gdal.org/)
-
 ## Documentation
 
-- [MIL-A-89007: ARC Digitized Raster Graphics](http://earth-info.nga.mil/publications/specs/printed/89007/89007_ADRG.pdf) (1990-02-22)
+- [MIL-A-89007](https://web.archive.org/web/20161223092022/http://earth-info.nga.mil/publications/specs/printed/89007/89007_ADRG.pdf), scanned, archived copy; the original link is dead
+- [Library of Congress: ADRG](https://www.loc.gov/preservation/digital/formats/fdd/fdd000282.shtml)
 
 ### More links
 
@@ -66,11 +62,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [CADRG](../c/cadrg.md): the compressed format that replaced it
 
 ## Technical specification
 
-Not written yet.
+From the Library of Congress and GDAL. Each file has a text description of its fields in the ISO 8211 form, followed by the data. The picture is stored one colour band after another.
 
 ## Open questions and notes
 
@@ -81,3 +77,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/ADRG>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ADRG), CC0
 - [gdal: `doc/source/drivers/raster/adrg.rst`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/adrg.rst)
+- [Library of Congress: ADRG](https://www.loc.gov/preservation/digital/formats/fdd/fdd000282.shtml)

@@ -3,10 +3,10 @@ id: affinity-photo
 name: "Affinity Photo"
 also_known_as: []
 kinds: ["raster"]
-extensions: ["afphoto", "aftemplate"]
+extensions: ["afphoto", "aftemplate", "af"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["macOS", "Windows", "iPadOS"]
+developers: ["Serif", "Canva"]
 first_released: "2015"
 date_basis: "sourced"
 registry_ids:
@@ -15,37 +15,42 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "reverse engineering"]
+opened_by: "open tool"
+status: researched
+needs: ["specification", "samples"]
 ---
 
 # Affinity Photo
 
-Affinity Photo is raster image editing software released by the UK software company Serif. The Affinity products [Designer](../a/affinity-designer.md), [Publisher](https://fileformats.archiveteam.org/wiki/Affinity_Publisher) and Photo replaced earlier Serif products like [DrawPlus](../d/drawplus.md), [PagePlus](https://fileformats.archiveteam.org/wiki/Serif_PagePlus), and [PhotoPlus](https://fileformats.archiveteam.org/wiki/Serif_PhotoPlus). (source: <https://en.wikipedia.org/wiki/Affinity_Photo)> Originally released in July 2015 as a Macintosh only software (source: <https://web.archive.org/web/20150212061152/https://affinity.serif.com/en-gb/photo/)>, it was later released for Windows as well. (source: <https://web.archive.org/web/20160618045330/http://press.affinity.serif.com/pressreleases/affinity-applications-are-coming-to-windows-1428108)>
+The picture format of Affinity Photo, a photo editor from Serif that replaced its PhotoPlus. It keeps layers, masks and adjustments. [Affinity Designer](../a/affinity-designer.md) and Affinity Publisher use the same kind of file.
 
 ## How to recognise it
 
-Not recorded yet.
+The file begins `00 FF 4B 41` and has `23 49 6E 66` (`#Inf`) at offset 12.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Affinity Photo 1.3.1 | 9 July 2015 | First full release, macOS; a test version came out in February 2015 | [Wikipedia](https://en.wikipedia.org/wiki/Affinity_Photo) |
+| Affinity 3 | 2025 | One program replaces Photo, Designer and Publisher, and `.af` replaces their extensions | [XnView forum](https://newsgroup.xnview.com/viewtopic.php?p=209818) |
 
 ## What opens it
 
-No open reader for the full picture was found.
-
 | Program | What it does |
 |---|---|
-| PhotoCraft (open source, Rust) | partial: opens .afphoto read only with layers, vectors, text, images and masks; effects and adjustments are not supported |
-| afread | preview only |
+| Affinity (closed) | the original program |
+| PhotoCraft (open source, Rust) | reads the files with layers, text, pictures and masks as 8-bit RGB; leaves out effects, adjustment layers and live filters, and says so; no writing |
+| afread (C++, MIT, 2020) | turns the document into JSON; also has example programs for layers and pixels |
+
+Without these, the small PNG preview inside the file can still be shown.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-None found yet.
+- [PhotoCraft: Affinity documents](https://raw.githubusercontent.com/storytold/photocraft/main/book/src/formats/affinity.md)
+- [afread source](https://github.com/VMDevCpp/afread)
 
 ## Samples
 
@@ -54,30 +59,14 @@ None recorded yet.
 ## Original software
 
 - Affinity Photo; Windows, macOS; current program; trial terms not stated
-- Where: no copy found by title on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 
-None recorded yet.
+- [Affinity Designer](../a/affinity-designer.md): the same container and signature; what is known of the layout is there
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Format Identification
-
-All Affinity software uses a proprietary file format. (source: <https://forum.affinity.serif.com/index.php?/topic/31716-file-format-specification/)>
-
-They all appear to contain hex values "`00FF4B41`" for the first 4 bytes.
-
-### Software & Samples
-
-- [Serif AffinityPhoto Website](https://affinity.serif.com/en-us/photo/)
-- [Affinity reader](https://github.com/VMDevCpp/afread)
-- [Affinity Designer loader & Samples](https://github.com/NickBeeuwsaert/AFDesignLoad)
+See [Affinity Designer](../a/affinity-designer.md). Serif has not published the format.
 
 ## Open questions and notes
 
@@ -85,8 +74,9 @@ They all appear to contain hex values "`00FF4B41`" for the first 4 bytes.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/Affinity_Photo>
+- Date: [Wikipedia: Affinity Photo](https://en.wikipedia.org/wiki/Affinity_Photo)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Affinity_Photo), CC0
-- <https://github.com/storytold/photocraft>
-- <https://github.com/VMDevCpp/afread>
-- data/p3/obtain/hits.json
+- [PhotoCraft: Affinity documents](https://raw.githubusercontent.com/storytold/photocraft/main/book/src/formats/affinity.md)
+- [afread](https://raw.githubusercontent.com/VMDevCpp/afread/master/README.md)
+- [XnView forum: Affinity's new format](https://newsgroup.xnview.com/viewtopic.php?p=209818)
+- [TrID definitions](https://mark0.net/soft-trid-e.html): the `Affinity` entries

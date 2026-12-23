@@ -3,10 +3,10 @@ id: affinity-designer
 name: "Affinity Designer"
 also_known_as: []
 kinds: ["vector"]
-extensions: ["afdesign", "aftemplate"]
+extensions: ["afdesign", "aftemplate", "af"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["macOS", "Windows", "iPadOS"]
+developers: ["Serif", "Canva"]
 first_released: "2014"
 date_basis: "sourced"
 registry_ids:
@@ -15,76 +15,74 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "reverse engineering"]
+opened_by: "open tool"
+status: researched
+needs: ["specification", "samples"]
 ---
 
 # Affinity Designer
 
-Affinity Designer is vector design software released by the UK software company Serif. The Affinity products Designer, [Publisher](https://fileformats.archiveteam.org/wiki/Affinity_Publisher) and [Photo](../a/affinity-photo.md) replaced earlier Serif products like [DrawPlus](../d/drawplus.md), [PagePlus](https://fileformats.archiveteam.org/wiki/Serif_PagePlus), and [PhotoPlus](https://fileformats.archiveteam.org/wiki/Serif_PhotoPlus). (source: <https://en.wikipedia.org/wiki/Affinity_Designer)> Originally released in October 2014 as a Macintosh only software (source: <https://web.archive.org/web/20160711055342/http://www.serif.com/company/aboutus)>, it was later released for Windows as well. (source: <https://web.archive.org/web/20160618045330/http://press.affinity.serif.com/pressreleases/affinity-applications-are-coming-to-windows-1428108)>
+The drawing format of Affinity Designer, a vector drawing program from Serif that replaced its [DrawPlus](../d/drawplus.md). [Affinity Photo](../a/affinity-photo.md) and Affinity Publisher use the same kind of file under other extensions.
 
 ## How to recognise it
 
-Not recorded yet.
+The file begins `00 FF 4B 41` and has `23 49 6E 66` (`#Inf`) at offset 12. TrID's definitions match this for `.afdesign`, `.afphoto` and the newer `.af`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Affinity Designer 1.0 | 2 October 2014 | First release, macOS only; Windows from November 2016 | [Wikipedia](https://en.wikipedia.org/wiki/Affinity_Designer) |
+| 1.2 to 1.7 | 2015 to 2019 | Artboards (1.4), symbols (1.5) and other features; no list of file changes was found | [Wikipedia](https://en.wikipedia.org/wiki/Affinity_Designer) |
+| Affinity 3 | 2025 | One program replaces Designer, Photo and Publisher, and one extension, `.af`, replaces theirs | [XnView forum](https://newsgroup.xnview.com/viewtopic.php?p=209818), [Wikipedia](https://en.wikipedia.org/wiki/Affinity_Designer) |
 
 ## What opens it
 
-No open reader for the full picture was found.
-
 | Program | What it does |
 |---|---|
-| PhotoCraft (open source, Rust) | partial: opens .afdesign read only with artboards, layers, vectors, text and images; effects are not supported |
-| afread / AFDesignLoad | preview only |
+| Affinity (closed) | the original program |
+| PhotoCraft (open source, Rust) | reads `.af`, `.afdesign`, `.afphoto` and `.afpub` with layers, shapes, text, pictures, masks and artboards; lists what it leaves out, such as effects and adjustments; turns CMYK and Lab into RGB; no writing |
+| afread (C++, MIT, 2020) | turns the document into JSON; also has example programs for layers and pixels |
+| AFDesignLoad (Python) | loads the header, the list of parts and the layers; unfinished, by its own notes |
+
+Without these, the small PNG preview inside the file can still be shown.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-None found yet.
+- [PhotoCraft: Affinity documents](https://raw.githubusercontent.com/storytold/photocraft/main/book/src/formats/affinity.md)
+- [AFDesignLoad notes](https://raw.githubusercontent.com/NickBeeuwsaert/AFDesignLoad/master/doc/source/affinity.rst)
+- [afread source](https://github.com/VMDevCpp/afread)
 
 ## Samples
 
-None recorded yet.
+- [AFDesignLoad test files](https://github.com/NickBeeuwsaert/AFDesignLoad/tree/master/testDesigns): small `.afdesign` drawings
 
 ## Original software
 
 - Affinity Designer; Windows, macOS; current program; trial terms not stated
-- Best starting point available: a program that writes it
 
 ## Related formats
 
-None recorded yet.
+- [Affinity Photo](../a/affinity-photo.md): the same container and signature
+- [DrawPlus](../d/drawplus.md): Serif's earlier drawing program
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Format Identification
-
-All Affinity software uses a proprietary file format. (source: <https://forum.affinity.serif.com/index.php?/topic/31716-file-format-specification/)>
-
-They all appear to contain hex values "`00FF4B41`" for the first 4 bytes.
-
-### Software & Samples
-
-- [Serif AffinityDesigner Website](https://affinity.serif.com/en-us/designer/)
-- [Affinity reader](https://github.com/VMDevCpp/afread)
-- [Affinity Designer loader & Samples](https://github.com/NickBeeuwsaert/AFDesignLoad)
+Serif has not published the format. AFDesignLoad's notes describe a container with a file table: each entry has an offset, a packed and an unpacked length, a date and a name. TrID finds a main part called `doc.dat` and an embedded PNG. The document is a tree of fields with four-letter names such as `Root`, `Node`, `Rect`, `Opac` and `Blnd`.
 
 ## Open questions and notes
 
 - Other work: PNGCrushCS open issue #897 (Affinity Photo / Designer / Publisher documents)
+- The survey said nothing opens the files. PhotoCraft now reads them in full, by its own notes.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/Affinity_Designer>
+- Date: [Wikipedia: Affinity Designer](https://en.wikipedia.org/wiki/Affinity_Designer)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Affinity_Designer), CC0
-- <https://github.com/storytold/photocraft>
-- <https://github.com/VMDevCpp/afread>
+- [PhotoCraft: Affinity documents](https://raw.githubusercontent.com/storytold/photocraft/main/book/src/formats/affinity.md)
+- [afread](https://raw.githubusercontent.com/VMDevCpp/afread/master/README.md)
+- [AFDesignLoad: notes](https://raw.githubusercontent.com/NickBeeuwsaert/AFDesignLoad/master/doc/source/affinity.rst) and [`AFDoc.py`](https://raw.githubusercontent.com/NickBeeuwsaert/AFDesignLoad/master/affinity/AFDoc.py)
+- [XnView forum: Affinity's new format](https://newsgroup.xnview.com/viewtopic.php?p=209818)
+- [TrID definitions](https://mark0.net/soft-trid-e.html): the `Affinity` entries

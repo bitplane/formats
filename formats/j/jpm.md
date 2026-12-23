@@ -54,7 +54,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [ITU-T Rec. T.805](http://www.itu.int/rec/T-REC-T.805/en)
 - [ISO/IEC 15444-6:2013](http://www.iso.org/iso/home/store/catalogue_ics/catalogue_detail_ics.htm?csnumber=61124)
-- [JPEG 2000 Committee Drafts](http://old.jpeg.org/jpeg2000/CDs15444.html) → [fcd15444-6.pdf](http://old.jpeg.org/public/fcd15444-6.pdf)
+- [JPEG 2000 Committee Drafts](http://old.jpeg.org/jpeg2000/CDs15444.html) ([archived copy](https://web.archive.org/web/20160909080158/http://old.jpeg.org/jpeg2000/CDs15444.html)) → [fcd15444-6.pdf](http://old.jpeg.org/public/fcd15444-6.pdf)
 - [ITU-T Rec. T.44](http://www.itu.int/rec/T-REC-T.44/en): Mixed Raster Content (referenced by the JPM specification)
 - [Library of Congress: JPM](https://www.loc.gov/preservation/digital/formats/fdd/fdd000144.shtml)
 
@@ -62,7 +62,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [JPEG 2000](https://en.wikipedia.org/wiki/JPEG_2000)
 - [JPEG 2000 web site](http://www.jpeg.org/jpeg2000/index.html)
-- [JPEG 2000 Part 6 web site](http://www.jpeg.org/jpeg2000/j2kpart6.html)
+- [JPEG 2000 Part 6 web site](http://www.jpeg.org/jpeg2000/j2kpart6.html) ([archived copy](https://web.archive.org/web/20140404015856/http://jpeg.org/jpeg2000/j2kpart6.html))
 
 ## Samples
 

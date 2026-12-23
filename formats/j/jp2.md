@@ -79,10 +79,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [ITU-T Rec. T.800](http://www.itu.int/rec/T-REC-T.800/en) (not free to download)
-- [JPEG 2000 Committee Drafts](http://old.jpeg.org/jpeg2000/CDs15444.html) → [fcd15444-1.pdf](http://old.jpeg.org/public/fcd15444-1.pdf)
+- [JPEG 2000 Committee Drafts](http://old.jpeg.org/jpeg2000/CDs15444.html) ([archived copy](https://web.archive.org/web/20160909080158/http://old.jpeg.org/jpeg2000/CDs15444.html)) → [fcd15444-1.pdf](http://old.jpeg.org/public/fcd15444-1.pdf)
 - [Updated ICC profile support, bit depth  and resolution clarifications](http://www.itu.int/rec/T-REC-T.800-201303-P!Amd6/en) - 2013 amendment to the filespec that extends support of ICC profiles and clarifies use of resolution fields in JP2
-- [Updated ICC profile support, bit depth  and resolution clarifications](http://www.itscj.ipsj.or.jp/sc29/open/29view/29n12288t.doc) - August 2011 draft of above amendment (freely available)
-- [BIIF Profile for JPEG 2000](http://www.gwg.nga.mil/ntb/baseline/docs/bpj2k01/ISOJ2K_profile.pdf)
+- [Updated ICC profile support, bit depth  and resolution clarifications](http://www.itscj.ipsj.or.jp/sc29/open/29view/29n12288t.doc) (dead link, no archived copy found) - August 2011 draft of above amendment (freely available)
+- [BIIF Profile for JPEG 2000](http://www.gwg.nga.mil/ntb/baseline/docs/bpj2k01/ISOJ2K_profile.pdf) ([archived copy](https://web.archive.org/web/20210919190838/https://www.gwg.nga.mil/ntb/baseline/docs/bpj2k01/ISOJ2K_profile.pdf))
 - [JPEG 2000 Profile for the National Digital Newspaper Program](http://www.loc.gov/ndnp/guidelines/docs/NDNP_JP2HistNewsProfile.pdf) (NDNP Profile)
 - [Library of Congress: JP2](https://www.loc.gov/preservation/digital/formats/fdd/fdd000143.shtml)
 
