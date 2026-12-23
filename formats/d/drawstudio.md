@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["drawStudio"]
 opened_by: "closed program only"
 status: researched
-needs: ["date", "reverse engineering"]
+needs: ["date"]
 ---
 
 # DrawStudio
@@ -80,7 +80,7 @@ None from the makers was found. The layout below was worked out for this page.
 
 ## Technical specification
 
-Worked out from real drawings and from the code of DrawStudio Lite 2.0.0. It was then checked by writing new drawings from this layout, with every kind of object, line and fill in them, opening them in DrawStudio Lite and comparing the bitmaps it exported. Blending was checked in its greyscale exports, because its 8-bit colour ones leave out see-through effects. Treat anything marked **?** as a guess.
+Worked out from real drawings and from the code of DrawStudio Lite 2.0.0. It was then checked by writing new drawings from this layout, with every kind of object, line and fill in them, opening them in DrawStudio Lite and comparing the bitmaps it exported. Blending was checked in its greyscale exports, because its 8-bit colour ones leave out see-through effects.
 
 Numbers are big-endian. Nothing is compressed. Lengths are in points (72 to the inch), from the top left corner, with y pointing down. Colours are 3 bytes for red, green and blue, then 1 byte for how solid the colour is, from 0 to 100. See-through colours are mixed evenly with what is behind them, and an object's outline is drawn over its fill.
 
@@ -94,6 +94,8 @@ Names are padded with whatever was left in memory, so read them only up to the f
     object: OBJH ATTH [pen] [fill] [TXAT] [ENDL] [ENDR] [TRPN] [TRPT] [SCPN] [OBJD] BBOX
 
 **The first object is the one on top, and so is the first layer**, so draw them from last to first. An object of type 1 is a group: its members follow it, up to an empty `GRPE` part. Groups can hold groups. An object without a pen has no outline, and one without a fill is not filled.
+
+DrawStudio skips parts it does not know. It refuses to open a file that ends too early.
 
 ### Settings and lists
 
@@ -109,7 +111,7 @@ Names are padded with whatever was left in memory, so read them only up to the f
 | `PAGE` | 16-byte name, width and height as doubles, a byte that is 1 for landscape, and one left over from memory. The width and height are already swapped for landscape. The program accepts a part of another size, and then writes `Page ` over the start of the name |
 | `LAYR` | 16-byte name, u32 state: 0 shown, 1 greyed, 2 hidden; u32 1 if this is the current layer. When a page is exported, hidden layers are left out. Greyed ones are drawn with their colours at 30% on white, but still hide what is behind them |
 
-The settings end with an `ATTH` part and the same parts that follow it in an object. These seem to be the choices for the next new object **?**
+The settings end with an `ATTH` part and the same parts that follow it in an object. They are the choices for the next new object, and do not affect the ones in the file.
 
 ### Objects
 
@@ -188,7 +190,7 @@ A gradient in an object has seven u32, then a colour of 4 bytes for each step:
 | 8, 12 | how far the centre is moved across and down, signed. At 100 it moves by 3/8 of the width or height of the box. Linear gradients do not use it |
 | 16 | speed: 0 constant, 1 accelerating, 2 decelerating, 3 dual blend |
 | 20 | how colours are mixed: 0 RGB, 1 HSV1, 2 HSV2, 3 step |
-| 24 | number of colours |
+| 24 | number of colours. DrawStudio reads no more than 16 |
 
 Gradients fill the box around the object, and do not turn with it. Each point gets a position from 0 to 1:
 
