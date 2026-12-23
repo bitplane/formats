@@ -45,7 +45,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 ### From the ArchiveTeam wiki
 
 - [MetaView](http://cd.textfiles.com/amigaplus/sonderheft26/PublicDomain/Anwendungen/MetaView/) (Amiga software)
-- [abydos](http://snisurset.net/code/abydos/)
 
 ## Documentation
 
@@ -53,7 +52,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-- <http://cd.textfiles.com/amigaacs/.../MetaView/examples/AMF/>(http://cd.textfiles.com/amigaacs/amigaacs199804/Utilities/CommercialDemos/ArtStudioPro/Tools/MetaView/examples/AMF/)
+- <http://cd.textfiles.com/amigaacs/amigaacs199804/Utilities/CommercialDemos/ArtStudioPro/Tools/MetaView/examples/AMF/>
 - [dexvert samples: amf](https://sembiance.com/fileFormatSamples/image/amf/)
 
 ## Original software

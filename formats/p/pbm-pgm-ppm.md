@@ -1,12 +1,12 @@
 ---
 id: pbm-pgm-ppm
 name: "PBM / PGM / PPM (Netpbm)"
-also_known_as: []
+also_known_as: ["PNM"]
 kinds: ["raster"]
 extensions: ["pbm", "pgm", "ppm", "pnm"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Jef Poskanzer"]
 first_released: "1988"
 date_basis: "sourced"
 registry_ids:
@@ -16,21 +16,36 @@ registry_ids:
   loc: []
   dexvert: ["pbm", "pgm", "ppm"]
 opened_by: "library"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # PBM / PGM / PPM (Netpbm)
 
-No description yet.
+Three very simple picture formats: PBM for black and white, PGM for grey and PPM for colour. Together they are called PNM. Jef Poskanzer invented PBM in the 1980s so that a picture could be sent in an email; the first tools, Pbmplus, came out in 1988.
 
 ## How to recognise it
 
-Names other tools give it: `Portable BitMap`, `Portable Bitmap Image`, `image/x-portable-bitmap`, `piped pbm sequence (pbm_pipe)`, `Portable GrayMap bitmap (ASCII)`, `Portable GrayMap bitmap (binary)`, `Portable Grey Map`, `image/x-portable-graymap`, `piped pgm sequence (pgm_pipe)`, `Portable PixMap bitmap (Binary)`, `Portable PixMap bitmap (ASCII)`, `Portable Pixel Map`, `image/x-portable-pixmap`, `piped ppm sequence (ppm_pipe)`.
+The first two characters are `P` and a digit:
+
+| Format | Text ("plain") | Binary ("raw") |
+|---|---|---|
+| PBM | `P1` | `P4` |
+| PGM | `P2` | `P5` |
+| PPM | `P3` | `P6` |
+
+`P7` is the later [PAM](../p/portable-arbitrary-map.md) format.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Plain PBM | 1980s | the first form, all text | [Netpbm: PBM](https://netpbm.sourceforge.net/doc/pbm.html), [Wikipedia](https://en.wikipedia.org/wiki/Netpbm) |
+| Raw forms | not found | binary pixels, now the normal kind | same |
+| Large values | April 2000 | raw PGM and PPM may have values above 255, two bytes each | [Netpbm: PGM](https://netpbm.sourceforge.net/doc/pgm.html) |
+| Several pictures per file | July 2000 | raw files may hold a sequence | same |
+
+PRONOM: [fmt/406](https://pronom.nationalarchives.gov.uk/fmt/406) and [fmt/407](https://pronom.nationalarchives.gov.uk/fmt/407) (PGM binary, text), [fmt/408](https://pronom.nationalarchives.gov.uk/fmt/408) (PPM binary), [fmt/409](https://pronom.nationalarchives.gov.uk/fmt/409) (PBM binary).
 
 ## What opens it
 
@@ -44,21 +59,17 @@ None recorded yet.
 | OIIO | decodes the picture |
 | iio2png | decodes the picture |
 | wuimg | decodes the picture |
-| ImageMagick (via dexvert) | separate converter |
 | GIMP | separate converter |
 | imconv (SDSC) | separate converter |
 | XnView | named in its format list, depth unknown |
-| paintDotNet (run by dexvert, win7) | another old program |
-| hiJaakExpress (run by dexvert, win7) | another old program |
-| canvas (run by dexvert, win7) | another old program |
-| tomsViewer (run by dexvert, win7) | another old program |
-| pv (run by dexvert, dos) | another old program |
+| Netpbm | reads and writes every form; the format owner's own tools |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://gdal.org/drivers/raster/pnm.html>
+- Netpbm's specifications: [PBM](https://netpbm.sourceforge.net/doc/pbm.html), [PGM](https://netpbm.sourceforge.net/doc/pgm.html), [PPM](https://netpbm.sourceforge.net/doc/ppm.html)
+- [GDAL: PNM driver](https://gdal.org/drivers/raster/pnm.html)
 
 ## Samples
 
@@ -68,15 +79,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Netpbm](https://netpbm.sourceforge.net/), successor to Pbmplus
 
 ## Related formats
 
-None recorded yet.
+- [Portable Arbitrary Map (PAM)](../p/portable-arbitrary-map.md): the later general format, magic number `P7`
 
 ## Technical specification
 
-Not written yet.
+The header is text: the two-character type, width, height and, except in PBM, the highest value a sample can have (up to 65535). Fields are separated by white space, and `#` starts a comment. Raw PGM and PPM use one byte per sample, or two when the highest value is above 255. Plain files write every sample as a decimal number, or as 0 and 1 in PBM, with lines of 70 characters at most. Nothing is compressed.
 
 ## Open questions and notes
 

@@ -6,7 +6,7 @@ kinds: ["document, catalogue or container"]
 extensions: ["max"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Visioneer, ScanSoft, Nuance"]
 first_released: "1995"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["paperPortMAX"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # PaperPort (MAX)
@@ -52,10 +52,8 @@ As PRONOM lists them:
 
 | Program | What it does |
 |---|---|
-| Paperman | decodes the picture |
-| Maxview | decodes the picture |
-| Paperman, Maxview and vigb-decoder (open source) | decodes the picture: vigb-decoder covers the ViGBe variant |
-| paperPort (run by dexvert, win7) | original program |
+| Paperman | reads `.max` files and writes its own variant of them; converts to PDF. Open source; it used to be called Maxview |
+| PaperPort | wrote the format in its early versions; version 14 only reads it |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -69,6 +67,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [General information on MAX files and the MAX to PDF Converter utility](http://nuance.custhelp.com/app/answers/detail/a_id/6327/~/general-information-on-max-files-and-the-max-to-pdf-converter-utility)
 - [Converting MAX to PDF (instructional video)](https://www.youtube.com/watch?v=e9Q05nxV_8Y)
 - [PaperPort User Guides](http://support.nuance.com/usersguides/default.asp?UsersGuidesProduct=paperport)
+- [Paperman: `filemax.cpp`](https://github.com/sjg20/paperman/blob/master/filemax.cpp): the layout is written out in comments at the top
 
 ## Samples
 
@@ -76,7 +75,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- PaperPort, Windows. Its predecessor, MaxMate, came out in 1994 ([Wikipedia](https://en.wikipedia.org/wiki/PaperPort)).
 
 ## Related formats
 
@@ -84,7 +83,9 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From the comments in Paperman's source, worked out by its author and with many fields still unknown. A header gives the number of pages and of chunks and the positions of several tables. Each chunk starts with the 16-bit value 0x5A56 and a size.
+
+A page image chunk has the size in pixels, resolution, bits per pixel, number of channels and preview size, then the picture cut into tiles. The source decodes tiles with fax Group 4 coding or, for 8-bit and 24-bit pictures, JPEG. The oldest files have the same parts at other positions.
 
 ## Open questions and notes
 
@@ -92,8 +93,9 @@ None recorded yet.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/PaperPort_(MAX)>
+- Date: <https://en.wikipedia.org/wiki/PaperPort>, first released 30 May 1995
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PaperPort_(MAX)), CC0
 - <https://raw.githubusercontent.com/sjg20/paperman/master/README.md>
 - <https://sourceforge.net/projects/maxview/>
 - [dexvert: `src/format/image/paperPortMAX.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/paperPortMAX.js)
+- [Paperman: `filemax.cpp`](https://github.com/sjg20/paperman/blob/master/filemax.cpp)

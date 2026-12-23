@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["bsaveCompressed"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # PCPaint BSAVE
@@ -42,13 +42,16 @@ Names other tools give it: `deark: bsave_cmpr`.
 
 ## Versions and variants
 
-None recorded yet.
+| Variant | Program version | What changed | Source |
+|---|---|---|---|
+| Standard | from 1.0 | an ordinary BSAVE screen, usually with `PCPaint V1.0` or `V1.5` near the end | ArchiveTeam wiki |
+| Compressed | from 1.5 | blocks compressed as in PCPaint PIC | ArchiveTeam wiki; [deark: `modules/pcpaint.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/pcpaint.c) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture: unpacks the compressed blocks, then reads the result as an ordinary BSAVE picture |
+| deark | reads both; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -57,7 +60,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - PCPaint/Pictor: Refer to [PCPaint PIC](../p/pcpaint-pic.md). Most PCPaint software can read compressed format, but perhaps only the hard-to-find v1.5 can create it.
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
@@ -73,11 +75,12 @@ Compressed:
 
 ## Original software
 
-None recorded yet.
+- PCPaint for DOS, versions [1.00A](https://winworldpc.com/product/pc-paint/100a) and [2.x](https://winworldpc.com/product/pc-paint/2x) at WinWorld. The wiki says perhaps only version 1.5 could write the compressed kind.
 
 ## Related formats
 
-None recorded yet.
+- [BSAVE image](../b/bsave-image.md): the parent format
+- [PCPaint PIC](../p/pcpaint-pic.md): same compression
 
 ## Technical specification
 

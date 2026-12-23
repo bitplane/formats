@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["pix"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["PCI Geomatics"]
 first_released: "~1982"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "samples"]
 ---
 
 # PCIDSK
 
-No description yet.
+The database file of PCI's EASI/PACE and Geomatica image analysis software. One file can hold image channels, vectors, colour tables and map references.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins with the characters `PCIDSK` and two spaces.
 
 ## Versions and variants
 
@@ -36,13 +36,15 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| GDAL | decodes the picture: all pixel types and layouts; lookup-table segments ignored |
+| GDAL | reads and writes; all pixel types; pixel, band, file and tiled layouts; run-length and JPEG compression in tiled files; reads vectors and built-in overviews. Lookup tables and ground control points are ignored |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/PCI_Geomatica>
+- [GDAL: PCIDSK driver](https://gdal.org/drivers/raster/pcidsk.html)
+- [PCIDSK SDK](https://web.archive.org/web/20130730111701/http://home.gdal.org/projects/pcidsk/index.html) (archived; not opened, the archive was down)
+- [PCI Geomatica on Wikipedia](https://en.wikipedia.org/wiki/PCI_Geomatica)
 
 ## Samples
 
@@ -54,7 +56,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [PCI .aux labelled raw](../p/pci-aux-labelled-raw.md): the same company's label for plain raster files
 
 ## Technical specification
 
@@ -68,3 +70,4 @@ None recorded yet.
 
 - Date: no source
 - [gdal: `doc/source/drivers/raster/pcidsk.rst`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/pcidsk.rst)
+- [gdal: `frmts/pcidsk/pcidskdrivercore.cpp`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/frmts/pcidsk/pcidskdrivercore.cpp#L28)

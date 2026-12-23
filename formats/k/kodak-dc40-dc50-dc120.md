@@ -83,7 +83,6 @@ From LibRaw:
 
 - [dexvert: `src/format/image/kodakKDC.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/kodakKDC.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 240
-- <https://pillow.readthedocs.io/en/latest/handbook/third-party-plugins.html>
 - Date: <https://camera-wiki.org/wiki/Kodak_DC40>
 - <https://en.wikipedia.org/wiki/Kodak_DC_Series>
 - [LibRaw: `identify.cpp`](https://github.com/LibRaw/LibRaw/blob/2dba47617082c23ac149d4840457c468f0f5e632/src/metadata/identify.cpp)

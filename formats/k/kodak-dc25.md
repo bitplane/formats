@@ -78,7 +78,6 @@ No Kodak document, and no reader made for this camera alone, was found.
 
 - [dexvert: `src/format/image/kodakK25.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/kodakK25.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 241
-- <https://pillow.readthedocs.io/en/latest/handbook/third-party-plugins.html>
 - Date: [camera-wiki.org](https://camera-wiki.org/wiki/Kodak_DC25), [Digitalkameramuseum](https://www.digitalkameramuseum.de/en/cameras/item/kodak-dc25)
 - [LibRaw: `identify.cpp`](https://github.com/LibRaw/LibRaw/blob/2dba47617082c23ac149d4840457c468f0f5e632/src/metadata/identify.cpp)
 - [ArchiveTeam wiki: Kodak](https://fileformats.archiveteam.org/wiki/Kodak)

@@ -2,7 +2,7 @@
 id: paradox
 name: "Paradox (graphics)"
 also_known_as: []
-kinds: ["vector"]
+kinds: ["raster"]
 extensions: ["mcpp"]
 mime_types: []
 platforms: ["Atari 8-bit"]
@@ -16,35 +16,31 @@ registry_ids:
   loc: []
   dexvert: ["mcpp"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Paradox (graphics)
 
-Paradox is a graphics program for the Atari line of computers.
+A picture made with Paradox, a graphics program for Atari 8-bit computers. It gets extra colours by combining two screens.
 
 ## How to recognise it
 
 `.mcpp` files are exactly 8008 bytes long.
 
+There is no signature; readers go by the extension and the size.
+
 ## Versions and variants
 
-None recorded yet.
+Only one form is known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: one size, 8,008 bytes |
+| RECOIL | reads the one size; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
@@ -66,11 +62,11 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Two uncompressed Atari four-colour bitmaps of 4,000 bytes each, then eight colour bytes, four for each bitmap. RECOIL shows it as 320x200, taking lines from the two bitmaps in turn. See [RECOIL's `recoil.fu`, line 17460](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L17460).
 
 ## Open questions and notes
 
-None recorded yet.
+- An earlier version of this page called it a vector format. RECOIL's decoder shows it is a bitmap.
 
 ## Sources
 

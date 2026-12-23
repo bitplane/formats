@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["b16"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["PCO"]
 first_released: "~1995"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # PCO B16
@@ -30,14 +30,17 @@ Files begin with ASCII characters "`PCO-`"
 
 ## Versions and variants
 
-None recorded yet.
+| Variant | What changed | Source |
+|---|---|---|
+| Basic header | six values | [pco.camware manual, December 2004](https://web.archive.org/web/2013/http://www.pco.de/fileadmin/user_upload/db/download/MA_CWDCOPIE_0412b.pdf) |
+| Extended header | 32 values, adding display settings | same |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| pco-tools (Python, Apache 2.0) | decodes the picture: loads .b16 files into an array |
 | XnView | named in its format list, depth unknown |
+| pco-tools | reads into an array; tested by its author with the SensiCam qe. Python; first released February 2017 |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -46,19 +49,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 
 ## Documentation
 
-- An overview of the format can be found in various PCO manuals, such as:
-  - [pco.camware User's Manual](http://www.pco.de/fileadmin/user_upload/db/download/MA_CWDCOPIE_0412b.pdf), §8.1
-  - [pco.1300 User Manual](http://www.pco.de/fileadmin/user_upload/db/download/pco_1300_V1-03_01.pdf), Appendix 4
-
-- Notes: pco.camware User's Manual, section 8.1
-
-### More links
-
-- [PCO website](http://www.pco.de/)
+- [pco.camware manual](https://web.archive.org/web/2013/http://www.pco.de/fileadmin/user_upload/db/download/MA_CWDCOPIE_0412b.pdf), December 2004, section 8.1 (archived)
+- [pco.1300 manual](https://web.archive.org/web/2015/http://www.pco.de/fileadmin/user_upload/db/download/pco_1300_V1-03_01.pdf), appendix (archived)
 
 ## Samples
 
@@ -66,20 +61,20 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- CamWare, by PCO. Old pco.de links now lead to [Excelitas](https://www.excelitas.com/product-category/pco).
 
 ## Related formats
 
-None recorded yet.
+- [PCORAW](../p/pcoraw.md): the same company's format for recordings
 
 ## Technical specification
 
-Not written yet.
+After the four characters `PCO-` come 32-bit integers: file size, header length, width, height and a flag that is -1 if the extended header follows. The extended header adds a black-and-white or colour flag and the lowest and highest values to show for grey, red, green and blue. A text comment may follow. The pixels are whole numbers stored in one run without compression; a 12-bit camera leaves the top four bits at zero.
 
 ## Open questions and notes
 
-- PNGCrushCS's Pco16Bit entry uses a made-up 8-byte header, where real files begin "PCO-"
-- not credited
+- PNGCrushCS has an entry named Pco16Bit, but its 8-byte header doesn't match the manual, so it is not listed above.
+- The manual doesn't state the byte order.
 
 ## Sources
 

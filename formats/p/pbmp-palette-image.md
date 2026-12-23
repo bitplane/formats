@@ -16,7 +16,7 @@ registry_ids:
   loc: []
   dexvert: ["pbmpPaletteImage"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
@@ -34,13 +34,7 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
-
-| Program | What it does |
-|---|---|
-| dexvert (pbmp2png, AI-written, not in use) | partial: its own note says it has no palette support |
-
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+No open reader for the full picture was found. dexvert's source has an AI-written decoder, `pbmp2png`, that is not in use and says it has no palette support.
 
 ## Documentation
 
@@ -65,6 +59,7 @@ Not written yet.
 ## Open questions and notes
 
 - which program writes these files is not known
+- TrID has no definition with this name, and dexvert, which is where the name comes from, gives no origin.
 
 ## Sources
 

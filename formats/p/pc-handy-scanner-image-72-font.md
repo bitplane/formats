@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "samples", "original software"]
 ---
 
 # PC Handy Scanner / Image 72 font
 
-No description yet.
+A bitmap font of 256 characters, all 8 pixels wide. RECOIL's code calls it an "Image 72" font; what that program was is not known.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins `00 08`, followed by the height of a character. The file length must be 3 plus 256 times the height.
 
 ## Versions and variants
 
@@ -36,7 +36,7 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: 256 characters, 8 pixels wide |
+| RECOIL | reads 8-pixel-wide fonts and shows them as a character sheet; its author notes wider fonts as still to do; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Three header bytes: 0, 8 (the width) and the character height. Then 256 characters one after another, one byte per row. Not compressed. From [RECOIL's `recoil.fu`, line 20664](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L20664).
 
 ## Open questions and notes
 

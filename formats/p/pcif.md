@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["pcf"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Stefano Brocchi"]
 first_released: "<=2008"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "samples", "reverse engineering"]
+status: researched
+needs: ["samples"]
 ---
 
 # PCIF
@@ -32,28 +32,21 @@ According to the specification, PCIF files begin with the following 57-byte stri
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 1.1 | not found | the published version | [specification](https://web.archive.org/web/20160828105444/http://researchandtechnology.net/pcif/downloads/pcif_documentation_v0_1.pdf) |
 
 ## What opens it
 
-No open reader for the full picture was found.
+| Program | What it does |
+|---|---|
+| PCIF | the author's own program, in Java with source; 24-bit pictures only |
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [PCIF downloads](http://www.researchandtechnology.net/pcif/downloads.php)
-  - [PCIF source code](http://www.researchandtechnology.net/pcif/sources.php) (Java)
-  - [PCIF executables](http://www.researchandtechnology.net/pcif/classes_executables.php)
+The site's pages came back empty when tried here, so the source was not seen. The specification refers to it line by line.
 
 ## Documentation
 
-- [PCIF documentation](http://www.researchandtechnology.net/pcif/docs.php) → [Specification for the PCIF format 1.1](http://www.researchandtechnology.net/pcif/downloads/pcif_documentation_v0_1.pdf)
-
-- Notes: 2009 paper by Barcucci, Brlek and Brocchi (listing only)
-
-### More links
-
+- [Specification for the PCIF format 1.1](https://web.archive.org/web/20160828105444/http://researchandtechnology.net/pcif/downloads/pcif_documentation_v0_1.pdf), archived copy
 - [PCIF website](http://www.researchandtechnology.net/pcif/)
 
 ## Samples
@@ -62,17 +55,17 @@ None recorded yet.
 
 ## Original software
 
-- PCIF; any (Java); full program, with source
-- Best starting point available: a program that writes it
-- Remark: check first: the wiki links published Java source, which may already settle the format; the site's certificate is invalid and it was not opened
+- PCIF, in Java, by the author: [downloads page](http://www.researchandtechnology.net/pcif/downloads.php)
 
 ## Related formats
 
-None recorded yet.
+- [BCIF](../b/bcif.md): the author's newer format
 
 ## Technical specification
 
-Not written yet.
+After the 57-byte signature come two version bytes, the 54-byte header of the original BMP file, a 4-byte check value and the filter settings, then the picture data. Only 24-bit pictures are supported.
+
+The picture is first filtered so that each sample becomes a difference from a guess based on its neighbours. It is then split into 24 layers of single bits, and each layer is stored in one of three ways: as polyominoes (shapes made of joined squares), run-length and Huffman coded, or plain.
 
 ## Open questions and notes
 

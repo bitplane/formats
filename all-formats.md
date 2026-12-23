@@ -1008,6 +1008,7 @@
 | ~1995 | [PageStream illustration (IFF ILUS)](formats/p/pagestream-illustration.md) | ilus | vector | nothing found |
 | 1995 | [PaperPort (MAX)](formats/p/paperport.md) | max | document, catalogue or container | open tool |
 | ~1995 | [PCI .aux labelled raw](formats/p/pci-aux-labelled-raw.md) | aux | scientific or geospatial | open tool |
+| 1995 | [PCL XL raster](formats/p/pcl-xl-raster.md) | pxl | raster | open tool |
 | ~1995 | [PCO B16](formats/p/pco-b16.md) | b16 | scientific or geospatial | open tool |
 | 1995 | [PCX2EXE (F. del Pozo)](formats/p/pcx2exe-f-del-pozo.md) | exe | raster | nothing found |
 | <=1995 | [Pegasus PIC](formats/p/pegasus-pic.md) | pic kqp | raster | nothing found |
@@ -1094,8 +1095,7 @@
 | <=1996 | [NeoDraw](formats/n/neodraw.md) | teo | vector | nothing found |
 | ~1996 | [NewIcons](formats/n/newicons.md) | info | icon or cursor | library |
 | ~1996 | [Palm bitmap](formats/p/palm-bitmap.md) | palm | raster | library |
-| 1996 | [Paradox (graphics)](formats/p/paradox.md) | mcpp | vector | open tool |
-| ~1996 | [PCL XL raster](formats/p/pcl-xl-raster.md) | pxl | raster | open tool |
+| 1996 | [Paradox (graphics)](formats/p/paradox.md) | mcpp | raster | open tool |
 | 1996 | [PCX2EXE (Arminio Grgic)](formats/p/pcx2exe-arminio-grgic.md) | exe | raster | nothing found |
 | ~1996 | [Pegasystems Pegs PXS / PXA](formats/p/pegasystems-pegs-pxs-pxa.md) | pxs pxa | raster | closed program only |
 | 1996 | [PhotoDeluxe](formats/p/photodeluxe.md) | pdd | raster | open tool |
@@ -1567,7 +1567,7 @@
 | 2008 | [Nikon NRW](formats/n/nikon-nrw.md) | nrw | camera raw | library |
 | 2008 | [PaintTool SAI](formats/p/painttool-sai.md) | sai sai2 | raster | open tool |
 | <=2008 | [PCIF](formats/p/pcif.md) | pcf | raster | nothing found |
-| ~2008 | [PCORAW (PCO recorder)](formats/p/pcoraw.md) | pcoraw | scientific or geospatial | library |
+| ~2008 | [PCORAW (PCO recorder)](formats/p/pcoraw.md) | pcoraw rec | scientific or geospatial | library |
 | ~2008 | [PHOTOMOD Raster File](formats/p/photomod-raster-file.md) | prf | scientific or geospatial | open tool |
 | 2008 | [Pixlr document](formats/p/pixlr-document.md) | pxd | raster | nothing found |
 | ~2008 | [Ptex](formats/p/ptex.md) | ptx ptex | texture | open tool |
@@ -1834,6 +1834,7 @@
 - NEC PC-88 VA PIC: see [PIC (Yanagisawa)](formats/p/pic-yanagisawa.md)
 - NTF: see [Knight Online FTN](formats/k/knight-online-ftn.md)
 - OCP Art Studio: see [Advanced Art Studio](formats/a/advanced-art-studio.md)
+- PNM: see [PBM / PGM / PPM (Netpbm)](formats/p/pbm-pgm-ppm.md)
 - Pro Evolution Soccer textures: see [AFS WE00](formats/a/afs-we00.md)
 - RISC OS Sprite: see [Acorn Sprite](formats/a/acorn-sprite.md)
 - RTS3: see [Age of Empires III DDT](formats/a/age-of-empires-iii-ddt.md)

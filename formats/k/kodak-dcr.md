@@ -79,7 +79,6 @@ A TIFF. The first directory points to sub-directories, one of which holds the fu
 
 - [dexvert: `src/format/image/kodakDCR.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/kodakDCR.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 243
-- <https://pillow.readthedocs.io/en/latest/handbook/third-party-plugins.html>
 - Date: <https://en.wikipedia.org/wiki/Kodak_DCS>
 - [LibRaw: `kodak.cpp`](https://github.com/LibRaw/LibRaw/blob/2dba47617082c23ac149d4840457c468f0f5e632/src/metadata/kodak.cpp)
 - [ArchiveTeam wiki: Kodak](https://fileformats.archiveteam.org/wiki/Kodak)

@@ -3,10 +3,10 @@ id: pcoraw
 name: "PCORAW (PCO recorder)"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: ["pcoraw"]
+extensions: ["pcoraw", "rec"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["PCO"]
 first_released: "~2008"
 date_basis: "estimate, with a sourced limit of <=2013"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples"]
 ---
 
 # PCORAW (PCO recorder)
 
-No description yet.
+Recordings from PCO scientific cameras. Ordinary TIFF readers can open the files.
 
 ## How to recognise it
 
@@ -39,13 +39,13 @@ None recorded yet.
 | Pillow | only as a TIFF file; extra data may be ignored |
 | ImageMagick | only as a TIFF file; extra data may be ignored |
 | image-rs | only as a TIFF file; extra data may be ignored |
-| Bio-Formats | decodes the picture |
+| Bio-Formats | reads; lists the extensions `.pcoraw` and `.rec`; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://bio-formats.readthedocs.io/en/stable/supported-formats.html>
+- [Bio-Formats: PCORAW](https://bio-formats.readthedocs.io/en/stable/formats/pcoraw.html)
 
 ## Samples
 
@@ -57,7 +57,8 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [TIFF](../t/tiff.md): the container
+- [PCO B16](../p/pco-b16.md): the same company's single-picture format
 
 ## Technical specification
 
@@ -65,7 +66,7 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- No description from PCO was found.
 
 ## Sources
 

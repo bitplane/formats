@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["dwg"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["Natural Software"]
 first_released: "~1988"
 date_basis: "estimate, with a sourced limit of <=1993"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["pcDraftCAD"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # PC-Draft-CAD drawing
 
-No description yet.
+The drawing file of PC-Draft-CAD, a shareware CAD program for DOS by Natural Software. It uses the extension `.dwg` but is not an AutoCAD drawing.
 
 ## How to recognise it
 
-Names other tools give it: `PC-Draft-CAD drawing`.
+TrID's definition for version 3.x drawings, made from 9 files, looks for zeros at offsets 5 to 8, 10, 12 and 14 to 16, then `80 3D` at offset 17. There is no text signature.
 
 ## Versions and variants
 
@@ -34,14 +34,11 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
-
 | Program | What it does |
 |---|---|
-| PC-Draft-CAD (DOS shareware, closed) | original program: exports GEM Draw and WPG |
-| dexvert | identifies only |
+| PC-Draft-CAD (DOS shareware, closed) | the program the format belongs to; exports GEM Draw and WPG |
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+dexvert can identify the files but not open them.
 
 ## Documentation
 
@@ -77,3 +74,4 @@ None recorded yet.
 - [dexvert: `src/format/image/pcDraftCAD.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/pcDraftCAD.js)
 - <https://archive.org/details/PCD306G1_ZIP>
 - <https://discmaster.textfiles.com/view/9297/Cream> of the Crop 1.iso/CAD/PCDCAD1.EXE/DRAFT3.HLP
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (PC-Draft-CAD drawing v3.x)
