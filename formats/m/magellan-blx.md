@@ -1,6 +1,6 @@
 ---
-id: magellan-blx-xlb
-name: "Magellan BLX / XLB"
+id: magellan-blx
+name: "Magellan BLX"
 also_known_as: []
 kinds: ["scientific or geospatial"]
 extensions: ["blx"]
@@ -20,7 +20,7 @@ status: researched
 needs: ["date", "versions", "samples"]
 ---
 
-# Magellan BLX / XLB
+# Magellan BLX
 
 Height maps for Magellan GPS receivers. Each value is the height of one point of land.
 
@@ -79,7 +79,7 @@ Heights are 16-bit whole numbers, and -32768 means "no data". Each tile is packe
 
 ## Open questions and notes
 
-- The page name also mentions XLB. GDAL's page and source do not use that name.
+- Lists of formats also name the extension `.xlb`. GDAL's page and source do not use it.
 
 ## Sources
 

@@ -1,8 +1,8 @@
 ---
-id: google-sticker-tgs
-name: "Google sticker TGS (gzipped Lottie)"
+id: telegram-tgs
+name: "Telegram animated sticker (TGS)"
 also_known_as: []
-kinds: ["vector"]
+kinds: ["vector", "animation"]
 extensions: ["tgs"]
 mime_types: []
 platforms: []
@@ -20,9 +20,9 @@ status: researched
 needs: ["date", "samples"]
 ---
 
-# Google sticker TGS (gzipped Lottie)
+# Telegram animated sticker (TGS)
 
-TGS is the format of animated stickers in the message service Telegram. It is a [Lottie](../l/lottie.md) animation packed with gzip. It is not from Google; the name of this page is a mistake.
+TGS is the format of animated stickers in the message service Telegram. It is a [Lottie](../l/lottie.md) animation packed with gzip.
 
 ## How to recognise it
 

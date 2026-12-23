@@ -22,7 +22,7 @@ needs: ["specification", "reverse engineering"]
 
 # Serif PhotoPlus
 
-The picture format of PhotoPlus, a Windows paint program by Serif. PhotoPlus has been replaced by [Affinity Photo](../a/affinity-photo.md), which cannot open these files.
+The picture format of PhotoPlus, a Windows paint program by Serif. PhotoPlus has been replaced by [Affinity Photo](../a/affinity.md), which cannot open these files.
 
 ## How to recognise it
 

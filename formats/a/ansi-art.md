@@ -1,9 +1,9 @@
 ---
 id: ansi-art
 name: "ANSI Art"
-also_known_as: ["ANSI graphics"]
+also_known_as: ["ANSI graphics", "ANSI animation", "VT100 animation", "ANSIMation"]
 kinds: ["text or character art"]
-extensions: ["ans"]
+extensions: ["ans", "vt"]
 mime_types: []
 platforms: ["DOS"]
 developers: []
@@ -32,6 +32,23 @@ There is no reliable signature. Files often start with an escape code, `1B 5B`. 
 
 There are no numbered versions. The wiki notes many variants and extensions, usually with nothing in the file to tell them apart.
 
+### ANSIMation
+
+ANSI Animation, or ANSIMation (also capitalized as ANSiMation, ANSImation, Ansimation), is the practice of using [ANSI escape code](https://fileformats.archiveteam.org/wiki/ANSI_escape_code)s, in conjunction with some timing mechanism (such as processing a fixed number of bytes per second), to create animated character graphics. It is essentially the animated form of [ANSI Art](../a/ansi-art.md).
+
+A variant of it called VT100 Animation specifically targets VT100 terminals.
+
+ANSIMation data might be stored in a file, or it might be transmitted in realtime by a server (e.g. a telnet server).
+
+There is no way to tell these files from ordinary ANSI art, except that they draw over the same places many times.
+
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| ANSI animation | 1992 or earlier | For DOS computers and bulletin boards; samples from 1992 exist | [Artscene](http://artscene.textfiles.com/acid/ARTPACKS/1992/) |
+| VT100 animation | not found | For VT100 terminals; the extension is `.vt` | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ANSIMation) |
+
+Date: ~1987 (estimate, with a sourced limit of <=1992).
+
 ## What opens it
 
 | Program | What it does |
@@ -54,6 +71,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [MegaZeux](https://fileformats.archiveteam.org/wiki/MegaZeux)
 - See also GitHub repository zzo38/superzz0 files misc/cbgconv.c and misc/cbgconv.doc
 
+### ANSIMation
+
+| Program | What it does |
+|---|---|
+| FFmpeg | decodes the picture |
+
+FFmpeg's support is named by the ArchiveTeam wiki. No files have been opened to test it.
+
 ## Documentation
 
 ### More links
@@ -73,6 +98,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Artpacks.org](https://artpacks.org/)
 - [dexvert samples: ans](https://sembiance.com/fileFormatSamples/image/ans/)
 - [BBS Ninja](http://bbs.ninja/) (the site refuses automated readers; not checked)
+- [ACiD Art Packs: 1992](http://artscene.textfiles.com/acid/ARTPACKS/1992/) →  [acdu0992.zip](http://artscene.textfiles.com/acid/ARTPACKS/1992/acdu0992.zip) → BOGACID1.ANS
+- [VT100 Art and Animations](http://artscene.textfiles.com/vt100/)
+- [Nyan Cat in telnet-accessible ANSI animation](http://nyancat.dakko.us/)
 
 ## Original software
 
@@ -81,7 +109,6 @@ None recorded yet.
 ## Related formats
 
 - [ANSI escape code](https://fileformats.archiveteam.org/wiki/ANSI_escape_code)
-- [ANSIMation](../a/ansimation.md)
 - [AN2](../a/an2.md)
 - [ArtWorx Data Format](../a/artworx-data-format.md)
 - [BIN (Binary Text)](../b/bin-binary-text.md)
@@ -120,6 +147,10 @@ For information about the escape codes used in ANSI Art files, see [ANSI escape 
 - [24-bit Ansi](http://picoe.ca/2014/03/07/24-bit-ansi/)
 - [abydos information about ANSI graphics](http://snisurset.net/code/abydos/ansi.html)
 
+### ANSIMation
+
+The file holds no timing. The speed is that of the modem line or a number of bytes per second chosen by the viewer.
+
 ## Open questions and notes
 
 - The date of about 1985 has no source. TheDraw, the best-known early editor, came out in 1986.
@@ -133,3 +164,5 @@ For information about the escape codes used in ANSI Art files, see [ANSI escape 
 - [deark: `modules/ansiart.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/ansiart.c)
 - [Wikipedia: ANSI art](https://en.wikipedia.org/wiki/ANSI_art)
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `ANSI escape sequence text`, `ANSI Art with SAUCE metadata`
+- Date of ANSIMation: <http://fileformats.archiveteam.org/wiki/ANSIMation>
+- Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ANSIMation), CC0

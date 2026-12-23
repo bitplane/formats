@@ -1,10 +1,10 @@
 ---
 id: tiff
 name: "TIFF"
-also_known_as: []
+also_known_as: ["Image Exchange Format", "Island Graphics TIFF"]
 kinds: ["raster"]
 extensions: ["tif", "tiff"]
-mime_types: ["image/tiff"]
+mime_types: ["image/tiff", "image/ief"]
 platforms: []
 developers: ["Aldus", "Adobe"]
 first_released: "1986"
@@ -65,6 +65,22 @@ Names other tools give it: `Tagged Image File Format`, `TIFF image data`, `TIFF 
 | 6.0 supplements | September 1995, March 2002 | see the technical notes below |
 
 For revision 5.0, the copies linked below are dated 8 August 1988, while Wikipedia says October 1988. PRONOM has one entry, [fmt/353](https://pronom.nationalarchives.gov.uk/fmt/353).
+
+### Image Exchange Format
+
+Image Exchange Format is a set of rules for sending black-and-white pictures, mostly faxes, over the early internet. The files are ordinary [TIFF](../t/tiff.md) files with fewer choices. It was published as RFC 1314 in April 1992. It is not the Exif format of cameras.
+
+How to recognise it: A [TIFF](../t/tiff.md) file; MIME type `image/ief`. There is no other mark.
+
+Date: 1992 (sourced).
+
+### Island Graphics TIFF
+
+Island Graphics TIFF is a variant of the [TIFF](../t/tiff.md) graphic format used by software from Island Graphics, which has been developing graphics software for Unix-type platforms since the 1980s. ([Islandsoft](https://web.archive.org/web/19970414170349/http://www.islandsoft.com/products.html) is an office software company that was spun off from Island Graphics.)
+
+How to recognise it: A [TIFF](../t/tiff.md) file with tags from 32953 to 32956.
+
+Date: ~1988 (unsourced estimate).
 
 ## What opens it
 
@@ -144,6 +160,8 @@ Most multi-format image viewers and editors support TIFF to some extent. Applica
 - [Graphic documenting format (LE)](https://github.com/corkami/pics/blob/master/binary/TIFF_LE.png)
 - [Graphic documenting format (BE)](https://github.com/corkami/pics/blob/master/binary/TIFF_BE.png)
 - [Mr TIFF](https://inventingthefuture.ghost.io/mr-tiff/)
+- [RFC 1314](https://www.rfc-editor.org/rfc/rfc1314): the standard
+- [Header file noting the Island Graphics tag values](http://cran.r-project.org/bin/windows/extsoft/3.2/include/tiff.h)
 
 ## Samples
 
@@ -174,6 +192,7 @@ See also [Category:TIFF](https://fileformats.archiveteam.org/wiki/Category:TIFF)
 - Tag 37724 (ImageSourceData) contains (after a 36-byte signature) a "series of tagged blocks", as described in the Photoshop [PSD](../p/psd.md) specification and the Adobe Photoshop TIFF Technical Notes document. In some TIFF files, this data has been observed to use little-endian byte order, with block signatures of "MIB8" instead of the usual "8BIM".
 - Tag 50933 (ExtraCameraProfiles) points to [DNG camera profiles](https://fileformats.archiveteam.org/wiki/DNG_camera_profile).
 - [Raw camera formats](https://fileformats.archiveteam.org/wiki/Cameras_and_Digital_Image_Sensors) are often based on TIFF.
+- [IslandDraw](../i/islanddraw.md): a drawing program by the same makers
 
 ## Technical specification
 
@@ -278,6 +297,23 @@ Tag 262 indicates the color type ("photometric interpretation") of the image, as
 - [TinyTIFF](https://github.com/jkriege2/TinyTIFF) - simple C/C++ library to read some TIFF files
 - [Library for Delphi/Lazarus/Free Pascal](https://github.com/Xelitan/TIFF-for-Delphi-Lazarus-Free-Pascal) - open source library
 
+### Image Exchange Format
+
+From RFC 1314: a TIFF file of class B, with one or more pages. It allows the sizes of fax machines, or 300, 400 or 600 dots per inch.
+
+### Island Graphics TIFF
+
+What the ArchiveTeam wiki says:
+
+#### Tag values
+
+The TIFF format uses tags identified by number. Tag numbers 32952 through 32956 are registered to Island Graphics for its own specialized use. These values are known:
+
+- `TIFFTAG_REFPTS`			32953	Image reference points
+- `TIFFTAG_REGIONTACKPOINT`		32954	Region-xform tack point
+- `TIFFTAG_REGIONWARPCORNERS`	32955	Warp quadrilateral
+- `TIFFTAG_REGIONAFFINE`		32956	Affine transformation mat
+
 ## Open questions and notes
 
 None recorded yet.
@@ -293,3 +329,7 @@ None recorded yet.
 - [dexvert: `src/format/image/tiff.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/tiff.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 438
 - <https://en.wikipedia.org/wiki/TIFF>
+- Date of Image Exchange Format: [RFC 1314](https://www.rfc-editor.org/rfc/rfc1314) (April 1992)
+- Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Image_Exchange_Format), CC0
+- <https://www.rfc-editor.org/rfc/rfc1314>
+- Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Island_Graphics_TIFF), CC0

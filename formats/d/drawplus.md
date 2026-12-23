@@ -22,7 +22,7 @@ needs: ["specification", "reverse engineering"]
 
 # DrawPlus
 
-Serif DrawPlus is a vector graphic program. DrawPlus X8 released in 2015 was the last version, replaced with the new [Affinity](../a/affinity-designer.md) software. DrawPlus saves its documents as .DPP (Drawing) , .DPX (Template) or .DPA
+Serif DrawPlus is a vector graphic program. DrawPlus X8 released in 2015 was the last version, replaced with the new [Affinity](../a/affinity.md) software. DrawPlus saves its documents as .DPP (Drawing) , .DPX (Template) or .DPA
 (Animation) files (for Stopframe and Keyframe animation modes). (source: <https://web.archive.org/web/20100401014200/http://www.serif.com/community/pdfs/drawplusx2.pdf>) Drawplus X3 and above can also export into a Serif MetaFile (.SMF) format. (source: <http://support.serif.com/kb/a79/how-to-import-a-drawplus-drawing-into-pageplus.aspx>) (source: <https://web.archive.org/web/20090521035019/http://www.serif.com/community/pdfs/drawplusx3-uk.pdf>)
 
 ## How to recognise it
@@ -88,7 +88,7 @@ No open reader for the full picture was found. DrawPlus itself (Serif, Windows) 
 
 ## Related formats
 
-- [Affinity Designer](../a/affinity-designer.md): the program that replaced DrawPlus
+- [Affinity Designer](../a/affinity.md): the program that replaced DrawPlus
 
 ## Technical specification
 

@@ -1,9 +1,9 @@
 ---
-id: pytorch-numpy-npy-image-array
-name: "PyTorch / NumPy NPY image array"
-also_known_as: []
+id: numpy-npy
+name: "NumPy NPY / NPZ"
+also_known_as: ["NPY", "NPZ"]
 kinds: ["scientific or geospatial"]
-extensions: ["npy"]
+extensions: ["npy", "npz"]
 mime_types: []
 platforms: []
 developers: ["NumPy project"]
@@ -20,7 +20,7 @@ status: researched
 needs: ["date", "samples"]
 ---
 
-# PyTorch / NumPy NPY image array
+# NumPy NPY / NPZ
 
 The file format of NumPy, a Python library for arrays of numbers. A file holds one array, which can be a picture.
 
@@ -68,7 +68,7 @@ After the signature come the version and the length of the header, low byte firs
 
 ## Open questions and notes
 
-- No link between this format and PyTorch was found in the sources read.
+None recorded yet.
 
 ## Sources
 

@@ -1,6 +1,6 @@
 ---
 id: raw-media-format
-name: "Raw Media Format (RMF, Canon C300)"
+name: "Raw Media Format (RMF)"
 also_known_as: []
 kinds: ["camera raw"]
 extensions: ["rmf"]
@@ -20,7 +20,7 @@ status: researched
 needs: ["date", "versions", "documentation", "specification", "samples"]
 ---
 
-# Raw Media Format (RMF, Canon C300)
+# Raw Media Format (RMF)
 
 Raw video pictures that ImageMagick calls "Raw Media Format", with the extension `.rmf`. They may come from Canon's film camera EOS C300, but no source was found for that.
 

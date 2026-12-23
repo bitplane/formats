@@ -1,11 +1,11 @@
 ---
 id: msx-basic-graphics
 name: "MSX BASIC graphics"
-also_known_as: ["MSX screen dump", "BSAVE"]
+also_known_as: ["MSX screen dump", "BSAVE", "MSX2 interlaced Screen 5-8", "MSX2+ Screen 10 / 12 (YJK)"]
 kinds: ["raster"]
-extensions: ["grp", "sc2", "sc5", "sc6", "sc7", "sc8", "scc"]
+extensions: ["grp", "sc2", "sc5", "sc6", "sc7", "sc8", "scc", "s15", "s16", "s17", "s18", "sca", "scb", "sra", "srs", "yjk", "s1a", "s1c"]
 mime_types: []
-platforms: ["MSX"]
+platforms: ["MSX", "MSX2", "MSX2+"]
 developers: []
 first_released: "1983"
 date_basis: "sourced"
@@ -46,6 +46,22 @@ Names other tools give it: `MSX BASIC Graphics bitmap`, `MSX SC2/GRP`, `MSX GE5/
 
 Source: ArchiveTeam wiki. Screens 5 to 12 can have twice as many rows, with the other half in a second file (`.s15`, `.s16`, `.s17`, `.s18`, `.s1a`, `.s1c`). Screens 5 to 8 need an MSX2, and 10 to 12 an MSX2+.
 
+### Second halves (`.s15` to `.s18`)
+
+The second half of a picture for MSX2 computers with twice as many rows as normal. The first half is an ordinary [MSX BASIC](../m/msx-basic-graphics.md) file, such as `.sc5`.
+
+How to recognise it: Begins with `FE 00 00`, like the first half. The extension is `.s1` and the last digit of the screen mode.
+
+Date: ~1985 (unsourced estimate).
+
+### Screens 10 and 12
+
+Pictures from MSX2+ computers with up to 19,268 colours at 256×212 pixels, saved straight from the video chip's memory.
+
+How to recognise it: Plain files begin with `FE 00 00`. The extensions `.sca`, `.scb` and `.sra` are for screen 10, and `.scc`, `.srs` and `.yjk` for screen 12.
+
+Date: ~1988 (unsourced estimate).
+
 ## What opens it
 
 | Program | What it does |
@@ -54,6 +70,18 @@ Source: ArchiveTeam wiki. Screens 5 to 12 can have twice as many rows, with the 
 | wuimg | decodes the picture |
 | XnView | named in its format list, depth unknown |
 | [MSX Screen Converter](http://msx.jannone.org/conv/) | makes such files from modern pictures |
+
+### Second halves (`.s15` to `.s18`)
+
+| Program | What it does |
+|---|---|
+| RECOIL | puts both halves together when it opens the first one |
+
+### Screens 10 and 12
+
+| Program | What it does |
+|---|---|
+| RECOIL | decodes plain and packed files, also with the second half (`.s1a`, `.s1c`) |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -78,6 +106,7 @@ An MSX computer writes such files itself, from BASIC.
 
 - [BSAVE image](../b/bsave-image.md): the same idea on the IBM PC
 - [Graph Saurus](../g/graph-saurus.md): similar files with their own packing
+- [MSX2+ GLA / GLB / GLC / GLS](../m/msx2-gl-sh.md): pieces of such pictures
 
 ## Technical specification
 
@@ -91,6 +120,16 @@ An MSX computer writes such files itself, from BASIC.
 
 Colours, when they are saved, are at the place where the video chip's memory keeps them: offset 7,047 for screen 2 and 30,343 for screen 5. If they are missing, the standard colours are used.
 
+### Second halves (`.s15` to `.s18`)
+
+Each half has 212 rows. The computer shows them in turn, one half a row lower than the other, so that the picture seems to have 424 rows.
+
+### Screens 10 and 12
+
+From RECOIL's source. After a header of seven bytes comes one byte per pixel, with 192, 212 or 256 rows. Every four pixels share two colour values, called J and K, and each pixel has its own brightness, Y, with five bits.
+
+In screen 10 the lowest brightness bit is a switch: when it is set, the pixel takes one of 16 fixed colours. These may be in a file with the same name and `.pla`.
+
 ## Open questions and notes
 
 None recorded yet.
@@ -102,3 +141,5 @@ None recorded yet.
 - [dexvert: `src/format/image/msxBASIC.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/msxBASIC.js)
 - [recoil: `recoil.fu` line 7667](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L7667)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 286
+- [recoil: `recoil.fu` line 7832](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L7832)
+- [recoil: `recoil.fu` line 8184](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L8184)

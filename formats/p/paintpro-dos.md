@@ -1,6 +1,6 @@
 ---
-id: atari-st-paintpro-bitmap-tb1
-name: "Atari ST Paintpro bitmap TB1"
+id: paintpro-dos
+name: "Paintpro (DOS)"
 also_known_as: ["Paintpro", "PPP"]
 kinds: ["raster"]
 extensions: ["tb1", "ppp"]
@@ -20,9 +20,9 @@ status: researched
 needs: ["samples"]
 ---
 
-# Atari ST Paintpro bitmap TB1
+# Paintpro (DOS)
 
-A picture from Paintpro, a paint program for DOS that Vince Weaver wrote as a school student. The survey took it for an Atari ST format, because an Atari program has nearly the same name.
+A picture from Paintpro, a paint program for DOS that Vince Weaver wrote as a school student. An [Atari ST program](../p/paintpro.md) has nearly the same name.
 
 ## How to recognise it
 

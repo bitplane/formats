@@ -2,7 +2,7 @@
 id: magicavoxel-vox
 name: "MagicaVoxel VOX"
 also_known_as: []
-kinds: ["game graphics, sprite or bitmap font"]
+kinds: ["3D model or scene"]
 extensions: ["vox"]
 mime_types: []
 platforms: []

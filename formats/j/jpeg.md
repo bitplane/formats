@@ -1,9 +1,9 @@
 ---
 id: jpeg
 name: "JPEG"
-also_known_as: ["JPEG 1", "JIF"]
+also_known_as: ["JPEG 1", "JIF", "MPH (MonkeyPhoto)"]
 kinds: ["raster"]
-extensions: ["jpg", "jpeg", "jpe", "jif"]
+extensions: ["jpg", "jpeg", "jpe", "jif", "mph"]
 mime_types: ["image/jpeg"]
 platforms: []
 developers: ["Joint Photographic Experts Group (ISO/IEC and CCITT, now ITU-T)"]
@@ -67,6 +67,16 @@ The standard has several parts. ITU-T and ISO/IEC publish the same text under tw
 PRONOM lists a "Raw JPEG Stream" as [fmt/41](https://pronom.nationalarchives.gov.uk/fmt/41).
 
 The kinds of JPEG a program may meet (baseline, progressive, lossless, arithmetic-coded, 12-bit, hierarchical) are described under Technical specification.
+
+### MonkeyPhoto (`.mph`)
+
+Photo frames and card designs that come with MonkeyPhoto, a program for photos and greeting cards. All the files that the ArchiveTeam wiki looked at were ordinary [JPEG](../j/jpeg.md) files with another extension.
+
+How to recognise it: Begins with `FF D8 FF`, like any JPEG file. The extension is `.mph`.
+
+Nothing but JPEG has been seen.
+
+Date: ~2001 (unsourced estimate).
 
 ## What opens it
 
@@ -136,14 +146,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Using EXIFTool to address “Tag out of sequence” errors in images (and a 101 level dive into tags)](http://openpreservation.org/blog/2017/04/09/using-exiftool-to-address-tag-out-of-sequence-errors-in-images-and-a-101-level-dive-into-tags/)
 - [JPEG Got the Blues](https://openpreservation.org/blog/2019/11/07/jpeg-got-the-blues/) - on properly rendering 32-bit (CMYK) JPEGs
 - [Understanding and Decoding a JPEG Image using Python](https://yasoob.me/posts/understanding-and-writing-jpeg-decoder-in-python/)
+- [MonkeyPhoto website](https://monkeymen.com/photo-greeting-cards.htm)
 
 ## Samples
 
 - [dexvert samples: jpg](https://sembiance.com/fileFormatSamples/image/jpg/)
+- `.mph`: many files come with the MonkeyPhoto trial, below
 
 ## Original software
 
-None recorded yet.
+- [MonkeyPhoto trial](https://monkeymen.com/InstallMonkeyPhoto.exe). 7-Zip can open some versions of the installer without running it.
 
 ## Related formats
 
@@ -306,3 +318,6 @@ None recorded yet.
 - [oiio](https://github.com/AcademySoftwareFoundation/OpenImageIO)
 - [dexvert: `src/format/image/jpg.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/jpg.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 223
+- Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/MPH_(MonkeyPhoto)), CC0
+- `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 284
+- <https://monkeymen.com/photo-greeting-cards.htm>

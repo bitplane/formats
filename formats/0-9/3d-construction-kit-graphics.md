@@ -2,7 +2,7 @@
 id: 3d-construction-kit-graphics
 name: "3D Construction Kit graphics"
 also_known_as: ["Virtual Reality Studio", "3D Virtual Studio"]
-kinds: ["game graphics, sprite or bitmap font"]
+kinds: ["3D model or scene"]
 extensions: ["run", "3bs"]
 mime_types: []
 platforms: ["DOS", "Amiga", "Atari ST", "Commodore 64", "Acorn Archimedes", "Amstrad CPC", "ZX Spectrum"]

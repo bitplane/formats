@@ -1,6 +1,6 @@
 ---
-id: topdesign-thumbnail
-name: "TopDesign thumbnail"
+id: topdesign
+name: "TopDesign"
 also_known_as: []
 kinds: ["raster"]
 extensions: ["b3d", "b2d"]
@@ -20,7 +20,7 @@ status: researched
 needs: ["date", "specification", "samples", "original software", "reverse engineering"]
 ---
 
-# TopDesign thumbnail
+# TopDesign
 
 A file from a program called TopDesign. XnView can show the small preview picture in it. Nothing else about the program was found.
 

@@ -1,9 +1,9 @@
 ---
-id: vrml-x3d-textures-and-scenes
-name: "VRML / X3D textures and scenes"
-also_known_as: ["VRML", "X3D"]
-kinds: ["vector"]
-extensions: ["wrl", "x3d"]
+id: vrml
+name: "VRML"
+also_known_as: ["Virtual Reality Modeling Language"]
+kinds: ["3D model or scene"]
+extensions: ["wrl"]
 mime_types: []
 platforms: []
 developers: ["Web3D Consortium"]
@@ -20,13 +20,13 @@ status: researched
 needs: ["samples"]
 ---
 
-# VRML / X3D textures and scenes
+# VRML
 
-Scenes in three dimensions, made for the web. VRML is plain text; X3D, which followed it, is usually XML. Pictures on the surfaces are mostly separate files, but small ones can be written into the scene itself.
+Scenes in three dimensions, made for the web, as plain text. [X3D](../x/x3d.md) followed it. Pictures on the surfaces are mostly separate files, but small ones can be written into the scene itself.
 
 ## How to recognise it
 
-VRML97 files start with the text `#VRML V2.0 utf8`. X3D files in the VRML-like form start with `#X3D V`.
+VRML97 files start with the text `#VRML V2.0 utf8`.
 
 ## Versions and variants
 
@@ -34,13 +34,12 @@ VRML97 files start with the text `#VRML V2.0 utf8`. X3D files in the VRML-like f
 |---|---|---|---|
 | VRML 1.0 | November 1994 | The first version; close to SGI's Open Inventor | [Wikipedia: VRML](https://en.wikipedia.org/wiki/VRML) |
 | VRML97 (2.0) | 1997 | ISO/IEC 14772-1; first published as a draft in August 1996 | as above |
-| X3D | 2001 | Follows VRML; ISO/IEC 19775 to 19777; XML, VRML-like text or binary | [Wikipedia: X3D](https://en.wikipedia.org/wiki/X3D) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Castle Model Viewer (open source) | shows VRML 1.0, VRML 2.0 and X3D; a sister program converts them to X3D |
+| Castle Model Viewer (open source) | shows VRML 1.0 and VRML 2.0; a sister program converts them to X3D |
 | PNGCrushCS | reads only pictures written inside a `PixelTexture` |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -49,7 +48,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - Description: <https://en.wikipedia.org/wiki/VRML>
 - [Web3D: VRML97, the nodes](https://www.web3d.org/documents/specifications/14772/V2.0/part1/nodesRef.html)
-- [Web3D: X3D 3.3, textures](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing.html)
 
 ## Samples
 
@@ -61,7 +59,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [X3D](../x/x3d.md): the format that followed it
 
 ## Technical specification
 
@@ -81,5 +79,3 @@ Pictures get into a scene in three ways:
 - <https://github.com/castle-engine/castle-model-viewer>
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Vrml`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Vrml)
 - [Web3D: VRML97, the nodes](https://www.web3d.org/documents/specifications/14772/V2.0/part1/nodesRef.html)
-- [Web3D: X3D 3.3, textures](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing.html)
-- [Wikipedia: X3D](https://en.wikipedia.org/wiki/X3D)

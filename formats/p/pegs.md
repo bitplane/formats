@@ -1,6 +1,6 @@
 ---
-id: pegasystems-pegs-pxs-pxa
-name: "Pegasystems Pegs PXS / PXA"
+id: pegs
+name: "Pegs"
 also_known_as: []
 kinds: ["raster"]
 extensions: ["pxs", "pxa"]
@@ -20,9 +20,9 @@ status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
-# Pegasystems Pegs PXS / PXA
+# Pegs
 
-A picture format that XnView's list calls only "Pegs", with the extensions `.pxs` and `.pxa`. Who made it is not known; the company in this page's title is a guess from the survey.
+A picture format that XnView's list calls only "Pegs", with the extensions `.pxs` and `.pxa`. Who made it is not known.
 
 ## How to recognise it
 
@@ -62,8 +62,6 @@ Not written yet.
 
 ## Open questions and notes
 
-- XnView's list says only "Pegs"
-- nothing ties it to Pegasystems, so the row's name is doubtful
 - TrID has no definition for it.
 
 ## Sources

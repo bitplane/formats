@@ -1,8 +1,8 @@
 ---
-id: fm-towns-townspaint-ii-tk4-hel
-name: "FM Towns TownsPaint II / TK4 / HEL"
+id: fm-towns-hel
+name: "FM Towns HEL"
 also_known_as: []
-kinds: ["raster"]
+kinds: ["raster", "animation"]
 extensions: ["hel"]
 mime_types: []
 platforms: ["FM Towns"]
@@ -20,9 +20,9 @@ status: researched
 needs: ["date", "original software"]
 ---
 
-# FM Towns TownsPaint II / TK4 / HEL
+# FM Towns HEL
 
-HEL (Herahera Animation) is a format for short black-and-white films on the FM Towns, a Japanese computer by Fujitsu. The other two formats in this page's title have pages of their own: [TownsPaint II](../f/fm-towns-townspaint-ii.md) and [TK4](../f/fm-towns-tk4-graphic.md).
+HEL (Herahera Animation) is a format for short black-and-white films on the FM Towns, a Japanese computer by Fujitsu.
 
 ## How to recognise it
 

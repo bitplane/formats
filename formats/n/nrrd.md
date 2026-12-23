@@ -67,7 +67,7 @@ None recorded yet.
 
 ## Related formats
 
-- [NIfTI](../n/nifti-1.md): another format for medical scans
+- [NIfTI](../n/nifti.md): another format for medical scans
 - [Netpbm](../p/pbm-pgm-ppm.md): the description compares the two; a simple NRRD header says the same as a PPM header
 
 ## Technical specification

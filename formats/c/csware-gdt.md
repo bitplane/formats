@@ -1,7 +1,7 @@
 ---
-id: ags-engine-gdt
-name: "AGS engine GDT"
-also_known_as: ["CsWare GDT", "DA1"]
+id: csware-gdt
+name: "CsWare GDT"
+also_known_as: ["AGS engine GDT", "DA1"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["gdt", "da1"]
 mime_types: []
@@ -20,7 +20,7 @@ status: researched
 needs: ["date", "versions"]
 ---
 
-# AGS engine GDT
+# CsWare GDT
 
 Pictures from older Japanese computer games made by CsWare, as named by GARbro, which calls the game engine "AGS". This does not appear to be Adventure Game Studio, a different engine with the same initials.
 
@@ -73,7 +73,7 @@ The palette is next, if there is one, then four 2-byte lengths and four packed b
 
 ## Open questions and notes
 
-- The survey described this as Adventure Game Studio and took the date limit of 1997 from it. GARbro's source files it under CsWare, so both were removed.
+- GARbro calls the game engine "AGS". The date is not known.
 
 ## Sources
 

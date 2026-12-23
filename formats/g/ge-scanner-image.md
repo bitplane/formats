@@ -1,7 +1,7 @@
 ---
-id: male-mri-male-normal-ct-slices
-name: "Male MRI / Male Normal CT slices (XnView names)"
-also_known_as: ["Visible Human Project CT and MRI images", "Visible Man"]
+id: ge-scanner-image
+name: "GE scanner image (IMGF)"
+also_known_as: ["Male MRI", "Male Normal CT", "Visible Human Project CT and MRI images", "Visible Man"]
 kinds: ["scientific or geospatial"]
 extensions: ["pd", "t1", "t2", "fre"]
 mime_types: []
@@ -20,9 +20,9 @@ status: researched
 needs: []
 ---
 
-# Male MRI / Male Normal CT slices (XnView names)
+# GE scanner image (IMGF)
 
-CT and MRI scans of a man's body from the Visible Human Project of the US National Library of Medicine. They are kept in the file format of the General Electric scanners that made them. "Male MRI" and "Male Normal CT" are the titles of the Library's notes on these pictures, and XnView uses them as format names.
+The picture files of CT and MRI scanners by General Electric, one slice of the body in each. The best-known examples are the scans of a man's body from the Visible Human Project of the US National Library of Medicine. XnView lists the format under the titles "Male MRI" and "Male Normal CT".
 
 ## How to recognise it
 
@@ -84,7 +84,6 @@ The header gives, in this order: `IMGF`, its own length, width, height, bits per
 ## Open questions and notes
 
 - The text copies of the headers call the picture "line length map packed", but also gives length 0 for the tables that packing would need. The files were not opened to check this.
-- The format is really the one of GE's scanners, so the page could be named after that.
 
 ## Sources
 

@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Related formats
 
-- [Nintendo 3DS CTPK, BFLIM and BCLIM](../n/nintendo-3ds-ctpk-bflim-bclim.md): textures on an older console
+- [Nintendo 3DS CTPK, BFLIM and BCLIM](../n/nintendo-3ds-ctpk.md): textures on an older console
 - [DDS](../d/directdraw-surface.md): textures on PCs
 
 ## Technical specification

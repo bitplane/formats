@@ -22,7 +22,7 @@ needs: ["date", "samples"]
 
 # IMG/HDR
 
-The Analyze 7.5 format holds pictures of the brain and other scans in three dimensions. It has two files, `.hdr` with the description and `.img` with the numbers. It comes from the Mayo Clinic in the USA. [NIfTI](../n/nifti-1.md) is based on it.
+The Analyze 7.5 format holds pictures of the brain and other scans in three dimensions. It has two files, `.hdr` with the description and `.img` with the numbers. It comes from the Mayo Clinic in the USA. [NIfTI](../n/nifti.md) is based on it.
 
 ## How to recognise it
 

@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["z80ScreenDumpZXHOB"]
-opened_by: "library"
+opened_by: "open tool"
 status: researched
 needs: ["date", "original software"]
 ---
@@ -38,7 +38,6 @@ No versions are known. `B`, `C`, `D` and `#` are the usual file types.
 
 | Program | What it does |
 |---|---|
-| [pillow-zx-spectrum](https://pypi.org/project/pillow-zx-spectrum/) (Pillow plugin) | reads a screen |
 | [zxtools](https://github.com/codeatcpp/zxtools) (Python) | shows the header and takes it off |
 | XnView | named in its format list, for `.$c`, `.$s` and `.!s` |
 

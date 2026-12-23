@@ -2,7 +2,7 @@
 id: red-r3d
 name: "RED R3D"
 also_known_as: ["REDCODE RAW"]
-kinds: ["camera raw"]
+kinds: ["camera raw", "video"]
 extensions: ["r3d"]
 mime_types: []
 platforms: []

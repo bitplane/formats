@@ -2,7 +2,7 @@
 id: motif-uil-icon
 name: "Motif UIL icon"
 also_known_as: ["UIL"]
-kinds: ["text or character art"]
+kinds: ["icon or cursor"]
 extensions: ["uil"]
 mime_types: []
 platforms: ["Unix"]
@@ -67,7 +67,7 @@ From ImageMagick's source. The text has two parts:
 
 ## Open questions and notes
 
-- An earlier version of this page counted ImageMagick as a reader. It only writes the format.
+None recorded yet.
 
 ## Sources
 

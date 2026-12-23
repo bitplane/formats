@@ -2,7 +2,7 @@
 id: daisy-dot-iii-font
 name: "Daisy-Dot III font"
 also_known_as: []
-kinds: ["font"]
+kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["nlq"]
 mime_types: []
 platforms: ["Atari 8-bit"]

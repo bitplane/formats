@@ -1,9 +1,9 @@
 ---
-id: affinity-designer
-name: "Affinity Designer"
-also_known_as: []
-kinds: ["vector"]
-extensions: ["afdesign", "aftemplate", "af"]
+id: affinity
+name: "Affinity documents"
+also_known_as: ["Affinity Designer", "Affinity Photo", "Affinity Publisher"]
+kinds: ["raster and vector"]
+extensions: ["af", "afdesign", "afphoto", "afpub", "aftemplate"]
 mime_types: []
 platforms: ["macOS", "Windows", "iPadOS"]
 developers: ["Serif", "Canva"]
@@ -20,9 +20,9 @@ status: researched
 needs: ["specification", "samples"]
 ---
 
-# Affinity Designer
+# Affinity documents
 
-The drawing format of Affinity Designer, a vector drawing program from Serif that replaced its [DrawPlus](../d/drawplus.md). [Affinity Photo](../a/affinity-photo.md) and Affinity Publisher use the same kind of file under other extensions.
+The documents of three programs by Serif: Affinity Designer for drawings, Affinity Photo for photos and Affinity Publisher for page layout. They keep layers, masks and adjustments, and all use the same kind of file. Designer replaced [DrawPlus](../d/drawplus.md), and Photo replaced [PhotoPlus](../s/serif-photoplus.md). Since 2025 there is one program, Affinity, with one extension.
 
 ## How to recognise it
 
@@ -33,7 +33,8 @@ The file begins `00 FF 4B 41` and has `23 49 6E 66` (`#Inf`) at offset 12. TrID'
 | Version | Date | What changed | Source |
 |---|---|---|---|
 | Affinity Designer 1.0 | 2 October 2014 | First release, macOS only; Windows from November 2016 | [Wikipedia](https://en.wikipedia.org/wiki/Affinity_Designer) |
-| 1.2 to 1.7 | 2015 to 2019 | Artboards (1.4), symbols (1.5) and other features; no list of file changes was found | [Wikipedia](https://en.wikipedia.org/wiki/Affinity_Designer) |
+| Designer 1.2 to 1.7 | 2015 to 2019 | Artboards (1.4), symbols (1.5) and other features; no list of file changes was found | [Wikipedia](https://en.wikipedia.org/wiki/Affinity_Designer) |
+| Affinity Photo 1.3.1 | 9 July 2015 | First full release, macOS; a test version came out in February 2015 | [Wikipedia](https://en.wikipedia.org/wiki/Affinity_Photo) |
 | Affinity 3 | 2025 | One program replaces Designer, Photo and Publisher, and one extension, `.af`, replaces theirs | [XnView forum](https://newsgroup.xnview.com/viewtopic.php?p=209818), [Wikipedia](https://en.wikipedia.org/wiki/Affinity_Designer) |
 
 ## What opens it
@@ -62,10 +63,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Original software
 
 - Affinity Designer; Windows, macOS; current program; trial terms not stated
+- Affinity Photo; Windows, macOS; current program; trial terms not stated
 
 ## Related formats
 
-- [Affinity Photo](../a/affinity-photo.md): the same container and signature
 - [DrawPlus](../d/drawplus.md): Serif's earlier drawing program
 
 ## Technical specification
@@ -74,8 +75,7 @@ Serif has not published the format. AFDesignLoad's notes describe a container wi
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #897 (Affinity Photo / Designer / Publisher documents)
-- The survey said nothing opens the files. PhotoCraft now reads them in full, by its own notes.
+None recorded yet.
 
 ## Sources
 
@@ -86,3 +86,5 @@ Serif has not published the format. AFDesignLoad's notes describe a container wi
 - [AFDesignLoad: notes](https://raw.githubusercontent.com/NickBeeuwsaert/AFDesignLoad/master/doc/source/affinity.rst) and [`AFDoc.py`](https://raw.githubusercontent.com/NickBeeuwsaert/AFDesignLoad/master/affinity/AFDoc.py)
 - [XnView forum: Affinity's new format](https://newsgroup.xnview.com/viewtopic.php?p=209818)
 - [TrID definitions](https://mark0.net/soft-trid-e.html): the `Affinity` entries
+- Date of Affinity Photo: [Wikipedia: Affinity Photo](https://en.wikipedia.org/wiki/Affinity_Photo)
+- Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Affinity_Photo), CC0

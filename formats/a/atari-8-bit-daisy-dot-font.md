@@ -2,7 +2,7 @@
 id: atari-8-bit-daisy-dot-font
 name: "Atari 8-bit Daisy-Dot font"
 also_known_as: ["NLQ", "DAISY-DOT"]
-kinds: ["font"]
+kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["nlq"]
 mime_types: []
 platforms: ["Atari 8-bit"]

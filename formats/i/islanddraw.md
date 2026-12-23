@@ -50,7 +50,7 @@ An archive.org search by title found no copy.
 
 ## Related formats
 
-- [Island Graphics TIFF](../i/island-graphics-tiff.md): by the same makers
+- [Island Graphics TIFF](../t/tiff.md): by the same makers
 
 ## Technical specification
 

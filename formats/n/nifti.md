@@ -1,7 +1,7 @@
 ---
-id: nifti-1
-name: "NIfTI-1"
-also_known_as: ["NIfTI", "NIfTI-2"]
+id: nifti
+name: "NIfTI"
+also_known_as: ["NIfTI-1", "NIfTI-2"]
 kinds: ["scientific or geospatial"]
 extensions: ["nii", "nii.gz", "hdr", "img"]
 mime_types: []
@@ -20,7 +20,7 @@ status: researched
 needs: []
 ---
 
-# NIfTI-1
+# NIfTI
 
 Brain scans, mostly from MRI. A file holds a block of measurements in three dimensions, or a row of such blocks over time, and says how it lies in the head. A working group at the American National Institutes of Health made it from the older [Analyze 7.5](../i/img-hdr.md) format.
 
@@ -79,7 +79,7 @@ A program that does not find the mark at byte 344 should read the header as Anal
 
 ## Open questions and notes
 
-- NIfTI-2 has no page of its own here.
+None recorded yet.
 
 ## Sources
 
