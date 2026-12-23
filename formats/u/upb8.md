@@ -85,7 +85,7 @@ Numbers are big-endian.
 | | width × height | the mask, only if the number at byte 20 is 600 |
 | | 1 | a spare byte, only if the size so far is odd |
 
-Pixels and mask run from left to right, then from top to bottom. Nothing is packed. In the mask 1 is shown and 0 is see-through.
+Pixels and mask run from left to right, then from top to bottom. Nothing is packed. In the mask 1 is shown and 0 is see-through. REG-Paint shows any other number too, and saves it as 1.
 
 It looks like an IFF file but has no chunks inside, so general IFF tools can't list its parts.
 
@@ -99,6 +99,10 @@ The manual gives 0 to 255, 300 and 600. For the others, REG-Paint does this:
 |---|---|
 | 256 to 299 | a see-through colour: the number less 256 |
 | 301 or more, but not 600 | nothing is see-through |
+
+### Widest brush
+
+REG-Paint does not check the width, and crashes the computer if a row is longer than the space it has set aside: 1,040 pixels when loading, and 798 when saving. Brushes 1,040 and 797 wide worked, and 1,100 and 800 wide crashed. `upb8rd` reads wider ones: 5,000 pixels worked.
 
 ### Which kind the program writes
 
