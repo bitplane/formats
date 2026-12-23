@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["ami"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions"]
 ---
 
 # Amica Paint
 
-Amica Paint is a graphics program for the Commodore 64.
+Pictures from Amica Paint, a drawing program for the Commodore 64.
 
 ## How to recognise it
 
-Names other tools give it: `Amica Paint :ami:`.
+There is no signature. Files are packed, so their length varies; dexvert expects between 1,000 and 14,000 bytes. The extension is `.ami`.
 
 ## Versions and variants
 
@@ -41,12 +41,6 @@ None recorded yet.
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
@@ -64,11 +58,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [KoalaPainter](../k/koalapainter.md): the same picture data, unpacked
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. After a 2-byte load address, the file is run-length packed: `C2` is followed by a count and the byte to repeat, and any other byte stands for itself. Unpacked, it has the layout of a KoalaPainter picture: 8,000 bytes of bitmap, 1,000 of screen colours, 1,000 of colour memory and the background colour.
 
 ## Open questions and notes
 

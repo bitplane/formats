@@ -1,12 +1,12 @@
 ---
 id: amiga-bitmap-font
 name: "Amiga bitmap font (strike)"
-also_known_as: []
+also_known_as: ["Amiga colour font"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["font"]
 mime_types: []
 platforms: ["Amiga"]
-developers: []
+developers: ["Commodore"]
 first_released: "~1985"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,21 +16,25 @@ registry_ids:
   loc: []
   dexvert: ["amigaBitmapFont"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # Amiga bitmap font (strike)
 
-No description yet.
+The fonts of the Amiga's system, stored as pictures of letters. A font is a small `.font` file that lists the sizes, and a folder of the same name with one file for each size, named by its height in pixels.
 
 ## How to recognise it
 
-Not recorded yet.
+The `.font` file begins `0F 00`, or `0F 02` if it also stores the shape of pixels. `0F 03` marks an outline font, which is something else. The size files begin like any Amiga program, `00 00 03 F3`, and have `0F 80` further in.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| `0F 00` | not found | Name, height and style of each size | [AmigaOS documentation](https://wiki.amigaos.net/wiki/Graphics_Library_and_Text#Composition_of_a_Bitmap_Font_on_Disk) |
+| `0F 02` | not found | Adds tags, used for the horizontal and vertical resolution | as above |
+| Colour font | not found | Several bit planes and a colour table in the size file | [monobit](https://github.com/robhagemans/monobit/blob/master/monobit/storage/fontformats/amiga.py) |
 
 ## What opens it
 
@@ -43,11 +47,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/main/SUPPORTED.md>
+- [AmigaOS documentation: Composition of a bitmap font on disk](https://wiki.amigaos.net/wiki/Graphics_Library_and_Text#Composition_of_a_Bitmap_Font_on_Disk)
+- [monobit: `amiga.py`](https://github.com/robhagemans/monobit/blob/master/monobit/storage/fontformats/amiga.py), a readable description in code
 
 ## Samples
 
-None recorded yet.
+- [monobit's test font](https://github.com/robhagemans/monobit/tree/master/tests/fonts/wbfont.amiga)
 
 ## Original software
 
@@ -59,7 +64,12 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From the AmigaOS documentation. Numbers are big-endian.
+
+- `.font` file: identifier and number of sizes, 2 bytes each. Each size takes 260 bytes: a file name such as `sapphire/19` (256), the height (2), style (1) and flags (1).
+- Size file: a program file that holds a font header in place of code. The header gives the height, width, baseline, first and last character, and the places of the letter picture and of the tables of positions, spacing and kerning.
+
+All letters stand side by side in one wide picture with one bit per pixel. The position table gives each letter's start and width in pixels.
 
 ## Open questions and notes
 
@@ -70,3 +80,6 @@ None recorded yet.
 - Date: no source
 - <https://github.com/robhagemans/monobit>
 - [dexvert: `src/format/font/amigaBitmapFont.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/font/amigaBitmapFont.js)
+- [AmigaOS documentation: Graphics Library and Text](https://wiki.amigaos.net/wiki/Graphics_Library_and_Text)
+- [monobit: `amiga.py`](https://github.com/robhagemans/monobit/blob/master/monobit/storage/fontformats/amiga.py)
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `Amiga bitmap Font`

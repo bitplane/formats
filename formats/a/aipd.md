@@ -1,12 +1,12 @@
 ---
 id: aipd
 name: "AIPD"
-also_known_as: []
+also_known_as: ["APD"]
 kinds: ["scientific or geospatial"]
-extensions: ["aipd"]
+extensions: ["apd", "aipd"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["National Instruments"]
 first_released: "?1995"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,19 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["aipdNI"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions"]
 ---
 
 # AIPD
 
-AIPD is a proprietary raster image format associated with National Instruments products such as LabVIEW.
+The internal picture format of National Instruments' vision software for LabVIEW. It holds any kind of picture that software can handle, together with its calibration.
 
 ## How to recognise it
 
-Files apparently begin with the ASCII signature "`AIPD`".
-
-Names other tools give it: `AIPD bitmap`, `AIPD :aipd:`.
+The first four bytes are `AIPD`. TrID confirms this from 11 files. National Instruments gives the extension as `.apd`.
 
 ## Versions and variants
 
@@ -42,19 +40,14 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
+### From the ArchiveTeam wiki
 
-Not all of these have been checked against the table above.
-
-- [wuimg](https://codeberg.org/kaleido/wuimg)
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
 - [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 
 ## Documentation
 
-### More links
-
-- [National Instruments web site](http://www.ni.com/)
+- [National Instruments: Reading and writing image files](https://www.ni.com/en/support/documentation/supplemental/06/reading-and-writing-image-files.html): describes the purpose, not the layout
 
 ## Samples
 
@@ -70,13 +63,18 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+National Instruments says the data is not compressed. The rest is from wuimg's source, which reads only two kinds. Numbers are big-endian.
 
-What the ArchiveTeam wiki says:
+| Offset | Size | Content |
+|---|---|---|
+| 0 | 4 | `AIPD` |
+| 4 | 4 | skipped |
+| 8 | 2 | bits per pixel: 8 for grey, 32 for colour |
+| 10 | about 8 | fixed values |
+| after | 2 + 2 | width, height |
+| 512 | | pixels; colour ones are alpha, red, green, blue |
 
-### Format
-
-At least some AIPD files appear to have a 512-byte header, followed by uncompressed image data with 4 bytes/pixel.
+wuimg notes that it is not sure of the colour order.
 
 ## Open questions and notes
 
@@ -87,3 +85,5 @@ None recorded yet.
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/AIPD), CC0
 - [wuimg: `src/auto.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/auto.c)
+- [National Instruments: Reading and writing image files](https://www.ni.com/en/support/documentation/supplemental/06/reading-and-writing-image-files.html)
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `AIPD bitmap`

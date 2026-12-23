@@ -6,9 +6,9 @@ kinds: ["scientific or geospatial"]
 extensions: ["al3d"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "~2005"
-date_basis: "estimate, with a sourced limit of <=2009"
+developers: ["Alicona Imaging"]
+first_released: "2003"
+date_basis: "estimate, with a sourced limit of <=2003"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,33 +16,36 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["versions", "samples"]
 ---
 
 # Alicona AL3D
 
-No description yet.
+Surface measurements from the 3D microscopes of Alicona Imaging. A file holds a height map and can hold an ordinary picture of the same surface.
 
 ## How to recognise it
 
-Not recorded yet.
+The file begins `AliconaImaging` followed by 0 and 0D (hexadecimal).
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 1.0 | 2003 | The version of the specification Bio-Formats has | [Bio-Formats](https://bio-formats.readthedocs.io/en/stable/formats/alicona-3d.html) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Bio-Formats | decodes the picture: pixels rated very good |
+| Bio-Formats (Java, GPL) | reads version 1.0, pixels and settings; its developers rate it "very good"; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://bio-formats.readthedocs.io/en/stable/supported-formats.html>
+- [Bio-Formats: Alicona AL3D](https://bio-formats.readthedocs.io/en/stable/formats/alicona-3d.html). Its developers have the maker's specification, version 1.0 of 2003, but the page does not link to it
+- [Bio-Formats: `AliconaReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/AliconaReader.java)
 
 ## Samples
 
@@ -58,7 +61,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From Bio-Formats' source. After the 17 signature bytes comes a list of tags of 52 bytes each: a name (20 bytes), a value as text (30 bytes) and a line end. `TagCount` gives the number of tags, `Rows` and `Cols` the size, and `TextureImageOffset` and `DepthImageOffset` the places of the picture and the height map. Numbers in the data are little-endian.
 
 ## Open questions and notes
 
@@ -66,5 +69,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: <https://raw.githubusercontent.com/ome/bio-formats-documentation/master/sphinx/about/whats-new.rst>
-- <https://bio-formats.readthedocs.io/en/latest/supported-formats.html>
+- Date: [Bio-Formats: Alicona AL3D](https://bio-formats.readthedocs.io/en/stable/formats/alicona-3d.html) (its developers hold a specification of version 1.0 from 2003)
+- [Bio-Formats: `AliconaReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/AliconaReader.java)
+- [Bio-Formats version history](https://bio-formats.readthedocs.io/en/stable/about/whats-new.html): support added on 27 October 2006
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `Alicona 3D image`, from 3 files

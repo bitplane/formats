@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "samples", "original software"]
 ---
 
 # AirNav ANV
 
-No description yet.
+A 256-colour picture that XnView lists as AirNav, with the extension `.anv`. By PNGCrushCS's account it is a Windows bitmap with a changed signature. Which program made it was not found.
 
 ## How to recognise it
 
-Not recorded yet.
+The first two bytes are `AN`, where a Windows bitmap has `BM`, according to PNGCrushCS.
 
 ## Versions and variants
 
@@ -45,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -57,15 +57,15 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Windows BMP](../b/bmp.md): the same layout except for the first two bytes
 
 ## Technical specification
 
-Not written yet.
+The only source is PNGCrushCS, which worked it out by giving XnView changed bitmaps. Width is at offset 18 and height at 22, as in a Windows bitmap. The 256 colours are at 54 and the pixels at 1078, one byte each, from the bottom row up, with each row filled out to a multiple of four bytes.
 
 ## Open questions and notes
 
-None recorded yet.
+- Searched TrID's definitions and the web; nothing else was found.
 
 ## Sources
 

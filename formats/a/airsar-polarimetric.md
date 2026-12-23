@@ -1,12 +1,12 @@
 ---
 id: airsar-polarimetric
 name: "AIRSAR polarimetric"
-also_known_as: []
+also_known_as: ["AIRSAR compressed Stokes matrix"]
 kinds: ["scientific or geospatial"]
-extensions: []
+extensions: ["dat"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["NASA Jet Propulsion Laboratory"]
 first_released: "~1990"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,33 +16,39 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # AIRSAR polarimetric
 
-No description yet.
+Radar pictures from AIRSAR, a radar that NASA's Jet Propulsion Laboratory flew on an aircraft. Each pixel describes how the ground reflected radio waves of different polarisation. The files are usually named after the flight, ending in `_l.dat` or `_c.dat` for the radio band.
 
 ## How to recognise it
 
-Not recorded yet.
+The file starts with a text header. Its first field is `RECORD LENGTH IN BYTES =`, in a line of 50 characters.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Data formats 0.10 | 29 February 1996 | First version of the document | [JPL document](http://airsar.jpl.nasa.gov/data/data_format.pdf) |
+| 0.12 | 14 April 1999 | More fields written down for the height map header | as above |
+| 0.17 | 20 May 2003 | Calibration and processing versions added to the first header | as above |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GDAL | decodes the picture: "most variants"; unpacks the Stokes matrix |
+| GDAL | reads most kinds; turns the packed matrix into six bands of numbers; ignores the other files that come with a picture |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://gdal.org/drivers/raster/airsar.html>
+- [AIRSAR integrated processor: data formats, version 0.17](http://airsar.jpl.nasa.gov/data/data_format.pdf), 9 June 2003, the full specification
+- [AIRSAR data format pages](http://airsar.jpl.nasa.gov/documents/dataformat.htm)
+- [GDAL: AIRSAR](https://gdal.org/drivers/raster/airsar.html)
 
 ## Samples
 
@@ -58,13 +64,16 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From JPL's document. The file is a row of records, all of the same length. The first ones are headers written as text, in fields of 50 characters: a name on the left and the value on the right. The first header has 20 fields, among them the record length, the number of header records, the size of the picture, and the offsets of the data and the other headers.
+
+The polarimetric data takes 10 bytes per pixel. They hold a packed form of the Stokes matrix, a 4 × 4 table of numbers that is the same on both sides of its diagonal.
 
 ## Open questions and notes
 
-None recorded yet.
+- The first version of the format document is from 1996. The survey's date of about 1990 has no source.
 
 ## Sources
 
 - Date: no source
 - [gdal: `doc/source/drivers/raster/airsar.rst`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/airsar.rst)
+- [AIRSAR data formats, version 0.17](http://airsar.jpl.nasa.gov/data/data_format.pdf)

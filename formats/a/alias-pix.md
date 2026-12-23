@@ -1,12 +1,12 @@
 ---
 id: alias-pix
 name: "Alias PIX"
-also_known_as: ["Vivid IMG"]
+also_known_as: ["Vivid IMG", "Alias Matte"]
 kinds: ["raster"]
 extensions: ["img", "pix", "als"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["SGI IRIX", "Windows"]
+developers: ["Alias Research"]
 first_released: "~1985"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["aliasPIX"]
 opened_by: "library"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # Alias PIX
@@ -44,11 +44,13 @@ Names other tools give it: `Alias PIX`, `Alias/Wavefront PIX image (alias_pix)`,
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| PIX | not found | 24 bits per pixel | [Autodesk](https://download.autodesk.com/us/alias/2012help/files/GUID-FD35BBF5-820E-43C8-81DC-4BA6E1F9D86-1476.htm) |
+| Matte | not found | 8 bits per pixel, for how much of each pixel is covered; kept in a separate file | [Autodesk](https://download.autodesk.com/us/alias/2012help/files/GUID-3F9E1BF1-F8A0-4374-BA2A-5A2D5DEFC79-1477.htm) |
+| Vivid IMG | not found | Practically the same layout, from another program | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Alias_PIX) |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| Alias Pix Image File | not given | [fmt/1092](https://pronom.nationalarchives.gov.uk/fmt/1092) |
+PRONOM lists the format as [fmt/1092](https://pronom.nationalarchives.gov.uk/fmt/1092). Alias's 2012 help says the program no longer writes it.
 
 ## What opens it
 
@@ -64,9 +66,7 @@ As PRONOM lists them:
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick) (format named "PIX")
 - [deark](https://entropymine.com/deark/)
@@ -79,8 +79,6 @@ Not all of these have been checked against the table above.
 - [Autodesk website: Alias Pix image file](https://download.autodesk.com/us/alias/2012help/files/GUID-FD35BBF5-820E-43C8-81DC-4BA6E1F9D86-1476.htm)
 - [Autodesk website: Matte file](https://download.autodesk.com/us/alias/2012help/files/GUID-3F9E1BF1-F8A0-4374-BA2A-5A2D5DEFC79-1477.htm)
 
-See also Vivid IMG.
-
 ## Samples
 
 - [dexvert samples: aliasPIX](https://sembiance.com/fileFormatSamples/image/aliasPIX/)
@@ -91,25 +89,25 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [RLA](../r/rla.md): a different format from the same line of companies
 
 ## Technical specification
 
-Not written yet.
+From Autodesk's help and Martin Reddy's copy of an older note. Numbers are big-endian.
 
-What the ArchiveTeam wiki says:
+| Offset | Size | Content |
+|---|---|---|
+| 0 | 2 | width |
+| 2 | 2 | height |
+| 4 | 2 | x offset, unused |
+| 6 | 2 | y offset, unused |
+| 8 | 2 | bits per pixel: 24, or 8 for matte files |
 
-### Disambiguation
-
-Not to be confused with [RLA](../r/rla.md). PIX and RLA are different formats that are both related to the terms "Alias" and "Wavefront".
-
-### Format details
-
-An Alias PIX file has a 10 byte header, followed by the pixel data.
+Pixels follow from the top row down as runs that never cross the end of a row. A run is a count from 1 to 255 and then blue, green and red, or one coverage value in a matte file.
 
 ## Open questions and notes
 
-None recorded yet.
+- The survey's date of about 1985 has no source. Alias was founded in 1983 and released its first program in 1985; whether that wrote PIX files was not found.
 
 ## Sources
 
@@ -118,3 +116,6 @@ None recorded yet.
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 15 ffmpeg decoder/demuxer list
 - [dexvert: `src/format/image/aliasPIX.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/aliasPIX.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 36
+- [Autodesk: Alias Pix image file](https://download.autodesk.com/us/alias/2012help/files/GUID-FD35BBF5-820E-43C8-81DC-4BA6E1F9D86-1476.htm) and [Matte file](https://download.autodesk.com/us/alias/2012help/files/GUID-3F9E1BF1-F8A0-4374-BA2A-5A2D5DEFC79-1477.htm)
+- [Alias PIX notes](https://www.martinreddy.net/gfx/2d/PIX.txt), 1996
+- [Wikipedia: Alias Systems Corporation](https://en.wikipedia.org/wiki/Alias_Systems_Corporation)

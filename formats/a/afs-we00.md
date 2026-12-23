@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [Game Extractor: `Viewer_AFS_AFS_WE00.java`](https://github.com/wattostudios/GameExtractor), the only description found
+- [Game Extractor: `Viewer_AFS_AFS_WE00.java`](https://github.com/wattostudios/GameExtractor/blob/master/src/org/watto/ge/plugin/viewer/Viewer_AFS_AFS_WE00.java), the only description found
 
 ## Samples
 
@@ -67,5 +67,5 @@ From Game Extractor's source. Numbers are little-endian. A 12-byte start gives t
 ## Sources
 
 - Date: no source
-- [Game Extractor](https://github.com/wattostudios/GameExtractor): `Viewer_AFS_AFS_WE00.java`
 - [Wikipedia: Winning Eleven](https://en.wikipedia.org/wiki/Winning_Eleven)
+- [Game Extractor: `Viewer_AFS_AFS_WE00.java`](https://github.com/wattostudios/GameExtractor/blob/master/src/org/watto/ge/plugin/viewer/Viewer_AFS_AFS_WE00.java)

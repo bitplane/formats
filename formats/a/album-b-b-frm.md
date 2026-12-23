@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "samples", "original software"]
 ---
 
 # Album b b FRM
 
-No description yet.
+A picture that XnView lists as "Album b b", with the extension `.frm`. By PNGCrushCS's account it is an ordinary PNG file under another name. The program it belongs to was not found.
 
 ## How to recognise it
 
-Not recorded yet.
+The same first bytes as PNG, according to PNGCrushCS. Two other formats in XnView's list also use `.frm`: Megalux Frame and PhotoFrame.
 
 ## Versions and variants
 
@@ -45,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -57,7 +57,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- PNG: said to be the same format
 
 ## Technical specification
 
@@ -65,7 +65,7 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- Searched TrID's definitions and the web; nothing else was found.
 
 ## Sources
 

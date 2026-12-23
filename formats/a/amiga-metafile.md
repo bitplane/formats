@@ -1,14 +1,14 @@
 ---
 id: amiga-metafile
 name: "Amiga Metafile"
-also_known_as: []
+also_known_as: ["AMF", "AMFF", "AmigaMetaFile"]
 kinds: ["vector"]
 extensions: ["amf"]
 mime_types: []
 platforms: ["Amiga"]
-developers: []
-first_released: "~1991"
-date_basis: "unsourced estimate"
+developers: ["Henk Jonas"]
+first_released: "1997"
+date_basis: "estimate, with a sourced limit of <=1997"
 registry_ids:
   just_solve: "Amiga Metafile"
   pronom: []
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["amf"]
 opened_by: "open tool"
-status: draft
+status: researched
 needs: ["date", "versions", "specification"]
 ---
 
 # Amiga Metafile
 
-Amiga Metafile format (or AMF, AMFF) is apparently a vector graphics format associated with Amiga computers. It is based on [IFF](https://fileformats.archiveteam.org/wiki/IFF), with FORM type "AMFF".
+A vector format for the Amiga by Henk Jonas, who compares it to Windows metafiles. It stores drawing commands in coordinates that do not depend on the screen. It comes with a library that can play the commands in a window or turn them into other formats.
 
 ## How to recognise it
 
@@ -42,16 +42,14 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [MetaView](http://cd.textfiles.com/amigaplus/sonderheft26/PublicDomain/Anwendungen/MetaView/) (Amiga software)
 - [abydos](http://snisurset.net/code/abydos/)
 
 ## Documentation
 
-None found yet.
+- [AmigaMetaFile 6.0 on Aminet](https://aminet.net/util/libs/AmigaMetaFile.readme): the package holds the format description, a library and a viewer with source. The archive was not opened for this page
 
 ## Samples
 
@@ -60,11 +58,11 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- [MetaView 2.8](http://cd.textfiles.com/amigaplus/sonderheft26/PublicDomain/Anwendungen/MetaView/MetaView.readme), December 1999, also by Henk Jonas; Amiga; shareware; reads and writes AMF and converts many other vector formats
 
 ## Related formats
 
-None recorded yet.
+- [IFF ILBM](../i/ilbm.md): the same container, with another content
 
 ## Technical specification
 
@@ -76,6 +74,8 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Aminet: AmigaMetaFile 6.0](https://aminet.net/util/libs/AmigaMetaFile.readme) (package dated 7 May 1997)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Amiga_Metafile), CC0
 - [abydos' format list](http://snisurset.net/code/abydos/)
+- [Aminet: AmigaMetaFile readme](https://aminet.net/util/libs/AmigaMetaFile.readme)
+- [MetaView readme](http://cd.textfiles.com/amigaplus/sonderheft26/PublicDomain/Anwendungen/MetaView/MetaView.readme)

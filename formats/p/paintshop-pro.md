@@ -96,7 +96,7 @@ None found yet.
 
 ## Samples
 
-- [Some sample picture tube files](http://www.angelfire.com/on2/LuxurysTubes/)
+- [Some sample picture tube files](https://web.archive.org/web/20130507103638/http://www.angelfire.com/on2/LuxurysTubes/) (archived copy)
 - [dexvert samples: paintShopPro](https://sembiance.com/fileFormatSamples/image/paintShopPro/)
 
 ## Original software
@@ -126,7 +126,7 @@ What the ArchiveTeam wiki says:
 
 - [Official site](http://www.corel.com/corel/product/index.jsp?&mapcounter=2&pid=prod5100069)
 - [Wikipedia article](https://en.wikipedia.org/wiki/PaintShop_Pro)
-- [Supported file types list](http://www.michelespaintshop.com/forum/viewtopic.php?f=20&t=243)
+- [Supported file types list](https://web.archive.org/web/20121117021807/http://www.michelespaintshop.com/forum/viewtopic.php?f=20&t=243) (archived copy)
 - [All about tubes](http://www.pinoy7.com/psptutorials/misc-abouttubes.shtml)
 - [Create your own picture tubes](http://www.corel.com/content/pdf/paintshop/tutorials/286PictureTubes.pdf)
 

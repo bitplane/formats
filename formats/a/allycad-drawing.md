@@ -1,12 +1,12 @@
 ---
 id: allycad-drawing
 name: "AllyCAD drawing"
-also_known_as: []
+also_known_as: ["DRG"]
 kinds: ["vector"]
 extensions: ["drg"]
 mime_types: []
-platforms: ["AllyCAD, Windows"]
-developers: []
+platforms: ["Windows"]
+developers: ["AllyCAD"]
 first_released: ""
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["allyCADDrawing"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # AllyCAD drawing
 
-No description yet.
+The drawing format of AllyCAD, a drawing and design program that is still sold.
 
 ## How to recognise it
 
-Not recorded yet.
+The file begins `AC 01 00 00 01 00` followed by zeros, in the 287 files TrID used.
 
 ## Versions and variants
 
@@ -34,22 +34,25 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
+| Program | What it does |
+|---|---|
+| AllyCAD (closed) | the original program; also reads and writes DWG |
+
+No other reader was found.
 
 ## Documentation
 
-None found yet.
+- [AllyCAD features](https://allycad.com/features/): lists the formats the program reads
 
 ## Samples
 
-- TrID's definition was made from 287 files
+None recorded yet.
 
 ## Original software
 
-- AllyCAD; Windows; full program, sold
+- AllyCAD; Windows; full program, sold, now at version 9.1; reads `.drg` files and works with DWG
 - Where: still sold by its maker
 - Exports: DXF and DWG, also in batches
-- Best starting point available: a program that writes it
 
 ## Related formats
 
@@ -61,7 +64,7 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- AllyCAD now works with DWG files. Its site lists DRG only among the formats it can read, so current versions may not write it.
 
 ## Sources
 
@@ -69,3 +72,4 @@ None recorded yet.
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (AllyCAD Drawing)
 - <https://allycad.com>
 - <https://allycad.com/?p=1375>
+- [AllyCAD features](https://allycad.com/features/)

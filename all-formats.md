@@ -436,8 +436,8 @@
 | 1989 | [XPM](formats/x/xpm.md) | xpm pm c h | raster | library |
 | <=1989 | [YBM](formats/y/ybm.md) | bm | raster | library |
 | ~1990 | [3D Studio 2D shape](formats/0-9/3d-studio-2d-shape.md) | shp | vector | nothing found |
-| ~1990 | [AIRSAR polarimetric](formats/a/airsar-polarimetric.md) |  | scientific or geospatial | open tool |
-| ?1990 | [Alpha Microsystems BMP](formats/a/alpha-microsystems-bmp.md) | bmp | raster | open tool |
+| ~1990 | [AIRSAR polarimetric](formats/a/airsar-polarimetric.md) | dat | scientific or geospatial | open tool |
+| 1990 | [Alpha Microsystems BMP](formats/a/alpha-microsystems-bmp.md) | bmp | raster | open tool |
 | ~1990 | [Amica Paint](formats/a/amica-paint.md) | ami | raster | open tool |
 | 1990 | [AMOS Icon Bank](formats/a/amos-icon-bank.md) | abk | game graphics, sprite or bitmap font | library |
 | 1990 | [AMOS Picture Bank](formats/a/amos-picture-bank.md) | abk | game graphics, sprite or bitmap font | library |
@@ -587,7 +587,6 @@
 | 1991 | [3D Construction Kit graphics](formats/0-9/3d-construction-kit-graphics.md) | run 3bs | game graphics, sprite or bitmap font | nothing found |
 | <=1991 | [ADEX IMG](formats/a/adex-img.md) | img rle | raster | closed program only |
 | 1991 | [AFLI-Editor](formats/a/afli-editor.md) | afl afli | raster | open tool |
-| ~1991 | [Amiga Metafile](formats/a/amiga-metafile.md) | amf | vector | open tool |
 | ~1991 | [Amstrad plus SCR + KIT](formats/a/amstrad-plus-scr-kit.md) | scr kit | raster | open tool |
 | 1991 | [Animator Pro PIC](formats/a/animator-pro-pic.md) | pic msk | raster | open tool |
 | ~1991 | [Arabesque Professional vector drawing](formats/a/arabesque-professional-vector-drawing.md) | aob | vector | nothing found |
@@ -940,7 +939,7 @@
 | ?1995 | [AAA logo](formats/a/aaa-logo.md) | bpr | raster | closed program only |
 | 1995 | [ACiDDraw COM file](formats/a/aciddraw-com-file.md) | com | text or character art | open tool |
 | 1995 | [Adobe Acrobat Capture](formats/a/adobe-acrobat-capture.md) | acd aci | document, catalogue or container | nothing found |
-| ?1995 | [AIPD](formats/a/aipd.md) | aipd | scientific or geospatial | open tool |
+| ?1995 | [AIPD](formats/a/aipd.md) | apd aipd | scientific or geospatial | open tool |
 | ~1995 | [Amapi 2D](formats/a/amapi-2d.md) | 2d | raster | PNGCrushCS only |
 | ?1995 | [Amber ARR Bitmap Image](formats/a/amber-arr-bitmap-image.md) | arr | raster | nothing found |
 | ~1995 | [Analyze AVW](formats/a/analyze-avw.md) | avw | scientific or geospatial | closed program only |
@@ -1126,6 +1125,7 @@
 | ~1997 | [101 Clips image](formats/0-9/101-clips-image.md) | img | raster | closed program only |
 | ~1997 | [ABC (LEADTOOLS)](formats/a/abc-leadtools.md) | abc | raster | nothing found |
 | 1997 | [Age of Empires Graphics File](formats/a/age-of-empires-graphics-file.md) | slp | game graphics, sprite or bitmap font | open tool |
+| 1997 | [Amiga Metafile](formats/a/amiga-metafile.md) | amf | vector | open tool |
 | ~1997 | [C64 UIFLI-editor](formats/c/c64-uifli-editor.md) | uif | raster | open tool |
 | ~1997 | [C64 Vertical Hires Interlace Editor](formats/c/c64-vertical-hires-interlace-editor.md) | vhi | raster | open tool |
 | ~1997 | [CadStd drawing](formats/c/cadstd-drawing.md) | cad | vector | nothing found |
@@ -1265,7 +1265,7 @@
 | ~1998 | [WhyPic](formats/w/whypic.md) | ypc | raster | PNGCrushCS only |
 | ~1998 | [WLM](formats/w/wlm.md) | wlm | raster | nothing found |
 | ?1999 | [ACDSee Image](formats/a/acdsee-image.md) | apd acdc | raster | nothing found |
-| ~1999 | [Amira Mesh](formats/a/amira-mesh.md) | am | scientific or geospatial | open tool |
+| ~1999 | [Amira Mesh](formats/a/amira-mesh.md) | am amiramesh grey hx labels | scientific or geospatial | open tool |
 | ~1999 | [Atari 8-bit The Last Word font](formats/a/atari-8-bit-the-last-word-font.md) | f80 | game graphics, sprite or bitmap font | open tool |
 | ~1999 | [Autodesk QuickCAD / SKETCH thumbnail](formats/a/autodesk-quickcad-sketch-thumbnail.md) | cad skf | raster | nothing found |
 | ~1999 | [Axialis ScreenSaver Producer](formats/a/axialis-screensaver-producer.md) | ssp | document, catalogue or container | nothing found |
@@ -1305,7 +1305,6 @@
 | 2000 | [Ability Office PhotoPaint](formats/a/ability-office-photopaint.md) | apx | raster | closed program only |
 | 2000 | [Ability Photopaint APX](formats/a/ability-photopaint-apx.md) | apx | raster | PNGCrushCS only |
 | ?2000 | [AFS WE00](formats/a/afs-we00.md) |  | texture | open tool |
-| ~2000 | [AGS engine GDT](formats/a/ags-engine-gdt.md) | gdt da1 | game graphics, sprite or bitmap font | open tool |
 | ?2000 | [Amstrad CPC mode 5 (CM5 + GFX)](formats/a/amstrad-cpc-mode-5.md) | cm5 gfx | raster | open tool |
 | ?2000 | [Arcsoft Album/Slide Show](formats/a/arcsoft-album-slide-show.md) | abm sld | document, catalogue or container | nothing found |
 | ?2000 | [Atari 8-bit Texture Editor by Mikey](formats/a/atari-8-bit-texture-editor-by-mikey.md) | txe | texture | open tool |
@@ -1426,6 +1425,7 @@
 | ~2002 | [Toon Boom Studio](formats/t/toon-boom-studio.md) | tbd | vector | AI-written decoder only |
 | ~2002 | [Wiz Solitaire](formats/w/wiz-solitaire.md) | deck | raster | open tool |
 | ~2002 | [Xcursor](formats/x/xcursor.md) |  | icon or cursor | open tool |
+| 2003 | [Alicona AL3D](formats/a/alicona-al3d.md) | al3d | scientific or geospatial | open tool |
 | ?2003 | [Anime 4ever slideshow](formats/a/anime-4ever-slideshow.md) | a4r | raster | open tool |
 | ~2003 | [Aperio SVS](formats/a/aperio-svs.md) | svs | scientific or geospatial | library |
 | 2003 | [Apple Pixlet still](formats/a/apple-pixlet-still.md) |  | raster | open tool |
@@ -1494,7 +1494,6 @@
 | ~2004 | [SAGA GIS binary grid](formats/s/saga-gis-binary-grid.md) | sdat sgrd | scientific or geospatial | open tool |
 | 2004 | [Valve Texture Format](formats/v/valve-texture-format.md) | vtf | texture | open tool |
 | 2005 | [Age of Empires III DDT](formats/a/age-of-empires-iii-ddt.md) | ddt | texture | open tool |
-| ~2005 | [Alicona AL3D](formats/a/alicona-al3d.md) | al3d | scientific or geospatial | open tool |
 | ~2005 | [ARRIRAW](formats/a/arriraw.md) | ari | camera raw | open tool |
 | ?2005 | [Atari Graphics Studio](formats/a/atari-graphics-studio.md) | ags | raster | open tool |
 | 2005 | [CCSDS 122 / 123 image compression](formats/c/ccsds-122-123-image-compression.md) | ccsds | scientific or geospatial | open tool |
@@ -1737,6 +1736,7 @@
 | 2024 | [JPEGT](formats/j/jpegt.md) | jpegt jpet jpgt | raster | open tool |
 | 2025 | [JPEG AI](formats/j/jpeg-ai.md) | jai | raster | open tool |
 | 2025 | [PEP (Prediction-Encoded Pixels)](formats/p/pep-prediction-encoded-pixels.md) | pep | raster | open tool |
+|  | [AGS engine GDT](formats/a/ags-engine-gdt.md) | gdt da1 | game graphics, sprite or bitmap font | open tool |
 |  | [AllyCAD drawing](formats/a/allycad-drawing.md) | drg | vector | nothing found |
 |  | [Cadlogic Instinct drawing](formats/c/cadlogic-instinct-drawing.md) | dp | vector | nothing found |
 |  | [FXG bitmap ("FXG01")](formats/f/fxg-bitmap.md) | fxg | game graphics, sprite or bitmap font | nothing found |
@@ -1747,13 +1747,18 @@
 
 - 3D Studio MAX scene preview: see [3DS Max thumbnail](formats/0-9/3ds-max-thumbnail.md)
 - 3D Virtual Studio: see [3D Construction Kit graphics](formats/0-9/3d-construction-kit-graphics.md)
+- AB2I: see [AmiBlitz2 bitmap](formats/a/amiblitz2-bitmap.md)
 - ABC SnapGraphix: see [ABC SnapGraphics graph](formats/a/abc-snapgraphics-graph.md)
 - ACDSee Photo Document: see [ACDSee Image](formats/a/acdsee-image.md)
 - ACE: see [Aces200](formats/a/aces200.md)
 - ACR/NEMA 300: see [ACR-NEMA 1.0 / 2.0](formats/a/acr-nema-1-0-2-0.md)
 - ADEX ChromaGraph: see [ADEX IMG](formats/a/adex-img.md)
 - AFLI: see [AFLI-Editor](formats/a/afli-editor.md)
+- AIRSAR compressed Stokes matrix: see [AIRSAR polarimetric](formats/a/airsar-polarimetric.md)
 - AIX: see [Adobe Illustrator Exchange](formats/a/adobe-illustrator-exchange.md)
+- AMF: see [Amiga Metafile](formats/a/amiga-metafile.md)
+- AMFF: see [Amiga Metafile](formats/a/amiga-metafile.md)
+- APD: see [AIPD](formats/a/aipd.md)
 - APT: see [Adaptive Prediction Trees](formats/a/adaptive-prediction-trees.md)
 - APX: see [Ability Office PhotoPaint](formats/a/ability-office-photopaint.md)
 - ARC Digitized Raster Graphics: see [ADRG](formats/a/adrg.md)
@@ -1762,8 +1767,13 @@
 - Advanced OCP Art Studio: see [Advanced Art Studio](formats/a/advanced-art-studio.md)
 - Aegis Draw 2000: see [Aegis Draw (Amiga)](formats/a/aegis-draw.md)
 - Aegis Draw Plus: see [Aegis Draw (Amiga)](formats/a/aegis-draw.md)
+- Alias Matte: see [Alias PIX](formats/a/alias-pix.md)
+- Amiga colour font: see [Amiga bitmap font (strike)](formats/a/amiga-bitmap-font.md)
+- AmigaMetaFile: see [Amiga Metafile](formats/a/amiga-metafile.md)
+- AmiraMesh: see [Amira Mesh](formats/a/amira-mesh.md)
 - Apple IIGS multi-palette (32K): see [Apple Preferred](formats/a/apple-preferred.md)
 - Atari Falcon Fuckpaint (PI4, PI7, PI9): see [Extended DEGAS image](formats/e/extended-degas-image.md)
+- Avizo: see [Amira Mesh](formats/a/amira-mesh.md)
 - BRIK/HEAD: see [AFNI BRIK / HEAD](formats/a/afni-brik-head.md)
 - C64 GCD / MON hires: see [Giga Cad](formats/g/giga-cad.md)
 - C64 Pagefox: see [Printfox bitmap](formats/p/printfox-bitmap.md)
@@ -1771,7 +1781,11 @@
 - Composite File Management System: see [Kai's Power Tools](formats/k/kai-s-power-tools.md)
 - Corel pattern preview: see [CorelDRAW](formats/c/coreldraw.md)
 - CorelFlow preview: see [Corel Gallery](formats/c/corel-gallery.md)
+- CsWare GDT: see [AGS engine GDT](formats/a/ags-engine-gdt.md)
+- DA1: see [AGS engine GDT](formats/a/ags-engine-gdt.md)
+- DDT: see [Age of Empires III DDT](formats/a/age-of-empires-iii-ddt.md)
 - DM2: see [Gatan Digital Micrograph 2](formats/g/gatan-digital-micrograph-2.md)
+- DRG: see [AllyCAD drawing](formats/a/allycad-drawing.md)
 - DatadiagramML: see [DataDiagrammingML](formats/d/datadiagrammingml.md)
 - Diskus YUV: see [Abekas YUV](formats/a/abekas-yuv.md)
 - Dune AAI: see [AAI](formats/a/aai.md)
@@ -1797,14 +1811,17 @@
 - KEA: see [KEA image](formats/k/kea-image.md)
 - KLB: see [Keller Lab Block (KLB)](formats/k/keller-lab-block.md)
 - KPT: see [Kai's Power Tools](formats/k/kai-s-power-tools.md)
+- MD GEL: see [Amersham Biosciences Gel](formats/a/amersham-biosciences-gel.md)
 - MSX2 YPIC: see [PIC (Yanagisawa)](formats/p/pic-yanagisawa.md)
 - MXPaint: see [Ability Photopaint APX](formats/a/ability-photopaint-apx.md)
 - Micrografx FlowCharter: see [ABC FlowCharter chart](formats/a/abc-flowcharter-chart.md)
 - Microsoft Digital Image MIC (OLE FPX): see [Microsoft Image Composer](formats/m/microsoft-image-composer.md)
+- Molecular Dynamics GEL: see [Amersham Biosciences Gel](formats/a/amersham-biosciences-gel.md)
 - NEC PC-88 VA PIC: see [PIC (Yanagisawa)](formats/p/pic-yanagisawa.md)
 - OCP Art Studio: see [Advanced Art Studio](formats/a/advanced-art-studio.md)
 - Pro Evolution Soccer textures: see [AFS WE00](formats/a/afs-we00.md)
 - RISC OS Sprite: see [Acorn Sprite](formats/a/acorn-sprite.md)
+- RTS3: see [Age of Empires III DDT](formats/a/age-of-empires-iii-ddt.md)
 - Ricoh J6I: see [J6I](formats/j/j6i.md)
 - SLDY: see [3i SlideBook](formats/0-9/3i-slidebook.md)
 - SLP: see [Age of Empires Graphics File](formats/a/age-of-empires-graphics-file.md)

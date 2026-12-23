@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "samples", "original software"]
 ---
 
 # Amapi 2D
 
-No description yet.
+A picture that XnView lists as Amapi, with the extension `.2d`. By PNGCrushCS's account XnView reads it as a Windows bitmap. Amapi is a 3D modelling program, and no link from it to these files was found.
 
 ## How to recognise it
 
-Not recorded yet.
+The same first bytes as a Windows bitmap, according to PNGCrushCS. Amapi's own files, which start with `AMAP` or `AMSH`, are 3D models and materials.
 
 ## Versions and variants
 
@@ -45,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -57,7 +57,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Windows BMP](../b/bmp.md): said to be the same format
 
 ## Technical specification
 
@@ -65,10 +65,11 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- Searched TrID's definitions and the web; nothing else was found for `.2d`.
 
 ## Sources
 
 - Date: no source
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Bmp`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Bmp)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 38
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `Amapi 3D model`, `Amapi Shader`

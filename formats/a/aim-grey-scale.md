@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "samples", "original software"]
 ---
 
 # AIM grey scale
 
-No description yet.
+Plain grey pictures that XnView lists as AIM Grey Scale, with the extensions `.ima` and `.im`. What AIM stands for, and who made it, was not found.
 
 ## How to recognise it
 
-Not recorded yet.
+The file has no signature. A second file with the same name and the extension `.hd` gives the size.
 
 ## Versions and variants
 
@@ -45,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -57,11 +57,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- Atari Image Manager pictures also use `.im`, but have a header, says PNGCrushCS
 
 ## Technical specification
 
-Not written yet.
+The only source is PNGCrushCS, which worked it out from XnView's behaviour: one byte per pixel, 0 is black, starting at the top left, with no header. If the `.hd` file is missing, a file of 65,536 bytes is taken as 256 × 256.
 
 ## Open questions and notes
 
