@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Commodore 64"]
+developers: ["Berkeley Softworks"]
 first_released: "1986"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # GeoPaint
@@ -32,23 +32,21 @@ Not recorded yet.
 
 ## Versions and variants
 
-None recorded yet.
+The Commodore 64 version is described here. Whether other GEOS computers use the same layout is not known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| geosLib (Python, open source) | separate converter: converts geoPaint in CVT files and disk images to PNG |
+| [geosLib](https://github.com/karstenw/geosLib) (Python) | converts geoPaint pictures in CVT files and disk images to PNG |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- [GEOPAINT FILE FORMAT](http://zimmers.net/anonftp/pub/cbm/geos/programming/documents/geoPaint%20format.txt)
-- [GeoPaint File Format](http://commodore64.wikispaces.com/GeoPaint+File+Format)
-
-- Notes: GEOPAINT FILE FORMAT text
+- [GEOPAINT FILE FORMAT](http://zimmers.net/anonftp/pub/cbm/geos/programming/documents/geoPaint%20format.txt): full description
+- [GeoPaint File Format](http://commodore64.wikispaces.com/GeoPaint+File+Format): the site has closed
 
 ## Samples
 
@@ -56,7 +54,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- GEOS for the Commodore 64
 
 ## Related formats
 
@@ -64,11 +62,11 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From the description: a page is 640 by 720 pixels. The file has 45 parts, one for every 16 lines. A part holds the bitmap in blocks of 8 by 8 pixels, and one byte with two of 16 colours for each block. Each part is packed.
 
 ## Open questions and notes
 
-- PNGCrushCS reads bare scanlines, not the VLIR file
+PNGCrushCS reads plain lines of pixels, not the real file structure.
 
 ## Sources
 

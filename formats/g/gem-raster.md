@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["img", "ximg", "timg"]
 mime_types: []
-platforms: ["Atari ST, DOS"]
-developers: []
+platforms: ["Atari ST", "DOS"]
+developers: ["Digital Research"]
 first_released: "1985"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["gem"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # GEM Raster
@@ -40,36 +40,31 @@ Names other tools give it: `GEM bitmap`, `GEM HYPERPAINT Image data`, `GEM Image
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
+| Kind | How to tell | Source |
 |---|---|---|
-| GEM Image | not given | [x-fmt/159](https://pronom.nationalarchives.gov.uk/x-fmt/159) |
+| standard | header of 8 words, 1 bit per pixel | Atari Forum Wiki |
+| NOSIG | palette in the header, after `00 80` | Atari Forum Wiki |
+| HyperPaint | palette in the header | Atari Forum Wiki |
+| XIMG | `XIMG` in the header | Atari Forum Wiki |
+| STTT | `STTT` in the header | Atari Forum Wiki |
+| TIMG | true colour | ArchiveTeam wiki |
+
+PRONOM: [x-fmt/159](https://pronom.nationalarchives.gov.uk/x-fmt/159).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow plugin (third party) | reads, with conditions |
-| RECOIL | decodes the picture |
-| deark | decodes the picture |
-| netpbm gemtopnm | decodes the picture |
+| Netpbm `gemtopnm`, `pbmtogem` | reads and writes |
 | ffmpeg | decodes the picture |
+| deark | decodes the picture |
+| RECOIL | decodes the picture |
+| abydos | listed by the ArchiveTeam wiki |
+| Pillow plugin (third party) | reads, with conditions |
+| Konvertor | listed by the ArchiveTeam wiki |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): pbmtogem, gemtopnm
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [FFmpeg](https://fileformats.archiveteam.org/wiki/FFmpeg)
-- [deark](https://entropymine.com/deark/)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [abydos](http://snisurset.net/code/abydos/)
 
 ## Documentation
 
@@ -104,7 +99,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Big-endian. The header has a version, its own length, the number of bitplanes, the length of a pattern, the size of a pixel, and the width and height. Each line is packed by itself, with codes for runs of black or white, for repeated patterns, for bytes stored as they are, and for lines that repeat. In colour files, the palette is a part of the header.
 
 ## Open questions and notes
 
@@ -119,4 +114,4 @@ Not written yet.
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 118
-- `sources/p3/plug/pillow-netpbm` (survey file; public link needed) (format.py)
+- [Atari Forum Wiki: IMG file](https://temlib.org/AtariForumWiki/index.php/IMG_file)

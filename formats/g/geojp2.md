@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["jp2"]
 mime_types: ["image/jp2"]
 platforms: []
-developers: []
+developers: ["Mapping Science"]
 first_released: "~2003"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # GeoJP2
@@ -36,20 +36,20 @@ Not recorded yet.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow | only as a JP2 file; extra data may be ignored |
-| ImageMagick | only as a JP2 file; extra data may be ignored |
+| any JP2 reader (such as Pillow and ImageMagick) | shows the picture; the map position is ignored |
+| GDAL | its JPEG 2000 drivers are listed in its documentation; support for GeoJP2 was not checked |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- [GeoJP2](http://www.lizardtech.com/download/geo/geotiff_box.txt) (unofficial?) specification.
+- The specification used to be at LizardTech's website, as `geotiff_box.txt`; the address no longer works
 
 ## Samples
 
@@ -65,13 +65,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Licensing and trademark issues
-
-GeoJP2 was first implemented by Mapping Science Inc., which made the specification available under certain licensing restrictions. Mapping Science was subsequently bought by LizardTech, Inc., which made the specification publicly available. Interestingly, LizardTech advises against using the term "GeoJP2" because of trademark issues, but it doesn't provide any alternative name (other than "The GeoTIFF Box Specification for JPEG 2000 Metadata").
+A JP2 file with an extra box that holds a very small GeoTIFF file, or a "world file" with six numbers. They tell where the picture lies on the map.
 
 ## Open questions and notes
 

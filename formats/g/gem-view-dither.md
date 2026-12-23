@@ -16,38 +16,32 @@ registry_ids:
   loc: []
   dexvert: ["gemViewDither"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # GEM-View Dither
 
-GEM-View Dither is a graphics format associated with the GEM-View application for the Atari ST.
+A dither pattern of GEM-View, a picture viewer for the Atari ST. Such a pattern tells a program how to show shades of grey with black and white dots.
 
 ## How to recognise it
 
-Files are exactly 266 bytes long.
+Extension `.dit`, 266 bytes. Files begin with `B&W256` and usually `00 10 00 10` (TrID, from 44 files).
 
 Names other tools give it: `GEM-View Dither`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| wuimg | decodes the picture: simple raw picture |
+| wuimg | shows it as a small grey picture |
+| XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [GEM-View](https://www.atariuptodate.de/en/768/gem-view)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 
 ## Documentation
 
@@ -59,7 +53,7 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- [GEM-View](https://www.atariuptodate.de/en/768/gem-view), Atari ST
 
 ## Related formats
 
@@ -67,7 +61,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From wuimg: big-endian. `B&W256`, width, height, then one byte per pixel.
 
 ## Open questions and notes
 
@@ -78,3 +72,4 @@ None recorded yet.
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/GEM-View_Dither), CC0
 - [wuimg: `src/auto.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/auto.c)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (GEM-View Dither)

@@ -1,7 +1,7 @@
 ---
 id: bitfax
 name: "BitFax"
-also_known_as: []
+also_known_as: ["BFX"]
 kinds: ["fax or scanned page"]
 extensions: ["bfx"]
 mime_types: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["bitFax"]
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # BitFax
 
-BitFax is an image format for storing fax images.
+Fax pages. The tools that know the format link it with the names BitFax and BitWare. Who made it was not found.
 
 ## How to recognise it
 
-Names other tools give it: `BFX :bfx:`, `BitFax Image`, `Bitware BitFax page`.
+The file starts with `BIT  FAX` (two spaces), in the 24 files TrID used. The extension is `.bfx`.
 
 ## Versions and variants
 
@@ -39,12 +39,6 @@ None recorded yet.
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 
 ## Documentation
 
@@ -60,7 +54,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [CCITT Group 3](../c/ccitt-group-3.md): the usual packing of fax pages; whether this format uses it was not found
 
 ## Technical specification
 
@@ -68,8 +62,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- PNGCrushCS's BfxBitware entry uses a made-up "BFX" header
-- not credited
+- PNGCrushCS has a Bitware entry whose file starts with `BFX` and a zero byte. TrID's real files start differently, so it is not used here.
 
 ## Sources
 
@@ -77,3 +70,4 @@ Not written yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/BitFax), CC0
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 70
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/BfxBitware`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/BfxBitware)
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `Bitware BitFax page`

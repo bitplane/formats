@@ -6,8 +6,8 @@ kinds: ["vector"]
 extensions: ["gbr"]
 mime_types: ["application/vnd.gerber"]
 platforms: []
-developers: ["Ucamco"]
-first_released: "~1980"
+developers: ["Gerber Systems", "Ucamco"]
+first_released: "1980"
 date_basis: "sourced"
 registry_ids:
   just_solve: "Gerber format"
@@ -16,35 +16,34 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # Gerber format
 
-The Gerber format is not a type of baby food, but a vector image format (bi-level 2D) used to describe printed circuit board designs. It exists in two formats, the Standard Gerber (RS-274-D, now deprecated) and Extended Gerber (RS-274X, in common use now).
-
-The Gerber formats are expressed in [ASCII](https://fileformats.archiveteam.org/wiki/ASCII) form as sequences of commands and coordinates.
-
-Utilities exist to convert between this and the [Excellon drill format](https://fileformats.archiveteam.org/wiki/Excellon_drill_format).
+Gerber is the format that tells a factory what a circuit board looks like. Each layer of the board is one file: a drawing in black and white, made of lines, shapes and flashes of light.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.gbr`; many programs use others. Files usually contain `%ADD` or begin with `G04 ` (TrID).
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Standard Gerber (RS-274-D) | August 1980 | taken out of use in 2014 | [Wikipedia: Gerber format](https://en.wikipedia.org/wiki/Gerber_format) |
+| Extended Gerber (RS-274X, X1) | September 1998 | | [Wikipedia: Gerber format](https://en.wikipedia.org/wiki/Gerber_format) |
+| X2 | February 2014 | notes about the parts of the picture | [Wikipedia: Gerber format](https://en.wikipedia.org/wiki/Gerber_format) |
+| X3 | 2020 | | [Wikipedia: Gerber format](https://en.wikipedia.org/wiki/Gerber_format) |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| Gerber Format | not given | [fmt/664](https://pronom.nationalarchives.gov.uk/fmt/664) |
+PRONOM: [fmt/664](https://pronom.nationalarchives.gov.uk/fmt/664).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| gerbv | decodes the picture |
+| [gerbv](https://github.com/gerbv/gerbv) | open source viewer: draws the files |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -71,7 +70,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+A text file of short commands. `%ADD...` commands define the shapes of the light, called apertures. Others move it, draw lines and flash the shape at a point. See the specification.
 
 ## Open questions and notes
 
@@ -82,3 +81,5 @@ None recorded yet.
 - Date: <https://en.wikipedia.org/wiki/Gerber_format>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Gerber_format), CC0
 - <https://github.com/gerbv/gerbv>
+- [Wikipedia: Gerber format](https://en.wikipedia.org/wiki/Gerber_format)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Gerber format)

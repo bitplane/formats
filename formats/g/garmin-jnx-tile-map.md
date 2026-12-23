@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["jnx"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Garmin"]
 first_released: "~2010"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,33 +16,33 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # Garmin JNX tile map
 
-No description yet.
+JNX is a map format for Garmin's navigation devices. A file holds many small [JPEG](../j/jpeg.md) pictures of a map or satellite photo, at up to several scales.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.jnx`.
 
 ## Versions and variants
 
-None recorded yet.
+Versions 3 and 4 are known. Version 4 adds a drawing order (ImageMagick).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ImageMagick | reads |
+| ImageMagick | reads versions 3 and 4 |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://imagemagick.org/script/formats.php>
+None found yet.
 
 ## Samples
 
@@ -50,15 +50,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
-None recorded yet.
+- [JPEG](../j/jpeg.md): used for the tiles
 
 ## Technical specification
 
-Not written yet.
+From ImageMagick's source: little-endian. A version, a number for the device, the corners of the area in degrees, and the number of scales. For each scale there is a number of tiles, where their list starts, and the scale. Each tile has its own corners, size, length and place.
 
 ## Open questions and notes
 
@@ -67,3 +67,4 @@ None recorded yet.
 ## Sources
 
 - Date: no source
+- [ImageMagick: `coders/jnx.c`](https://github.com/ImageMagick/ImageMagick/blob/main/coders/jnx.c)

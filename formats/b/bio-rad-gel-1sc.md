@@ -1,12 +1,12 @@
 ---
 id: bio-rad-gel-1sc
 name: "Bio-Rad Gel 1SC"
-also_known_as: []
+also_known_as: ["1SC"]
 kinds: ["scientific or geospatial"]
 extensions: ["1sc"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Bio-Rad"]
 first_released: "~1998"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "samples", "original software"]
 ---
 
 # Bio-Rad Gel 1SC
 
-No description yet.
+Pictures of gels, thin sheets on which laboratories separate DNA or proteins, from cameras and scanners by Bio-Rad.
 
 ## How to recognise it
 
-Not recorded yet.
+The file starts `AF AF`. The extension is `.1sc`.
 
 ## Versions and variants
 
@@ -42,7 +42,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://bio-formats.readthedocs.io/en/stable/supported-formats.html>
+- [Bio-Formats: Bio-Rad Gel](https://bio-formats.readthedocs.io/en/stable/formats/bio-rad-gel.html)
+- [Bio-Formats: `BioRadGelReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/BioRadGelReader.java)
 
 ## Samples
 
@@ -54,11 +55,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Bio-Rad confocal image](../b/biorad-confocal-image.md): microscope pictures by the same company
 
 ## Technical specification
 
-Not written yet.
+Bio-Formats worked the layout out without a specification. After the two bytes at the start comes a chain of records from offset 160 on, each with a code and a length. They lead to the width and height (2 bytes each) and the number of bits. The pixels are at the end of the file or near offset 59,654, and the lowest line comes first. The reader uses several fixed distances, so parts of the layout are not understood.
 
 ## Open questions and notes
 
@@ -67,4 +68,4 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- `sources/p3/bf/BioRadGelReader.java` (survey file; public link needed) (github.com/ome/bioformats)
+- [Bio-Formats: Bio-Rad Gel](https://bio-formats.readthedocs.io/en/stable/formats/bio-rad-gel.html)

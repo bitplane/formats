@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["pi", "wnd"]
 mime_types: []
-platforms: ["Commodore 64, Atari 8-bit"]
-developers: []
+platforms: ["Commodore 64", "Atari 8-bit"]
+developers: ["Michael Darooge", "Baudville"]
 first_released: "1984"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["blazingPaddles", "blazingPaddlesWindow"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["original software"]
 ---
 
 # Blazing Paddles
@@ -26,15 +26,14 @@ Blazing Paddles is a graphics program for the Commodore 64 computer system. It w
 
 ## How to recognise it
 
-`.pi` files picture filesare either exactly 10240 or exactly 10242 bytes in length.
-
-`.wnd` files are 'Window' files whcih also contain graphical content.
-
-Names other tools give it: `Blazing Paddles :pi:`.
+There is no signature. Pictures from the Commodore 64 (`.pi`) have 10,240 or 10,242 bytes. Windows, which are parts of a picture, have 3,072 bytes on the Atari and the extension `.wnd`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| `.pi`, Commodore 64 | 1984 | A full picture of 160 × 200 pixels with many colours | [RECOIL](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu) |
+| `.wnd`, Atari 8-bit | not found | A part of a picture with 4 colours | as above |
 
 ## What opens it
 
@@ -46,11 +45,8 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
+### From the ArchiveTeam wiki
 
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 - [abydos](http://snisurset.net/code/abydos/)
 
 ## Documentation
@@ -71,11 +67,13 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Koala](../k/koalapainter.md): the same kind of Commodore 64 picture in another order
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The `.pi` file has a load address (2 bytes), then the pixels, 2 bits each, 8,000 bytes. The background colour is at offset 8,066 (`1F82`), two colours for each square at 8,194 (`2002`), and a third at 9,218 (`2402`).
+
+The `.wnd` file has the width in pixels less one, then the height in lines, one byte each. The pixels follow, 2 bits each. The colours are not stored; RECOIL uses the program's usual ones.
 
 ## Open questions and notes
 
@@ -88,3 +86,4 @@ None recorded yet.
 - [dexvert: `src/format/image/blazingPaddles.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/blazingPaddles.js)
 - [recoil: `recoil.fu` line 10789](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10789)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 72
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeBpl`, `DecodeWnd`

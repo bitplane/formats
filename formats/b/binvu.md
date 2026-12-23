@@ -1,11 +1,11 @@
 ---
 id: binvu
 name: "BinVU"
-also_known_as: []
+also_known_as: ["BinVU"]
 kinds: ["text or character art"]
 extensions: []
 mime_types: []
-platforms: []
+platforms: ["DOS"]
 developers: []
 first_released: "1996"
 date_basis: "sourced"
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "reverse engineering"]
+status: researched
+needs: ["specification", "reverse engineering"]
 ---
 
 # BinVU
@@ -28,25 +28,23 @@ See [ArtWorx Data Format](../a/artworx-data-format.md) for information about Art
 
 ## How to recognise it
 
-Files start with the bytes in the BINVU.DAT file included with ArtWorx. Only one version of this file is known.
+The file is a DOS program. It starts with the same bytes as the file `BINVU.DAT` that comes with ArtWorx; only one version of that file is known.
 
 ## Versions and variants
 
-None recorded yet.
+One version is known.
 
 ## What opens it
 
 No open reader for the full picture was found.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - ArtWorx: Refer to [ArtWorx Data Format](../a/artworx-data-format.md) for links to ArtWorx v0.85+.
 
 ## Documentation
 
-The format could be learned about from the ArtWorx source code and the BINVU.DAT file.
+None found yet. The wiki says that the ArtWorx source code and the file `BINVU.DAT` would show the layout.
 
 ## Samples
 
@@ -55,11 +53,10 @@ The format could be learned about from the ArtWorx source code and the BINVU.DAT
 ## Original software
 
 - ArtWorx; DOS; full program
-- Best starting point available: a program that writes it
 
 ## Related formats
 
-None recorded yet.
+- [ArtWorx Data Format](../a/artworx-data-format.md): the usual format of the program that makes these files
 
 ## Technical specification
 

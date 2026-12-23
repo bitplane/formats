@@ -6,7 +6,7 @@ kinds: ["vector"]
 extensions: ["000"]
 mime_types: []
 platforms: ["PC/GEOS"]
-developers: []
+developers: ["GeoWorks"]
 first_released: "1990"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["geoWorksGeoDrawDrawing"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "specification", "samples"]
 ---
 
 # GeoWorks GeoDraw drawing
 
-No description yet.
+The drawing format of GeoDraw, a program that came with GeoWorks Ensemble. That was a graphical system for DOS, also called PC/GEOS.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.000`, as for all GEOS files. Files begin with `C7 45 C1 53`, with `DDAT` at offset 56 (TrID, from 8 files).
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
@@ -42,19 +42,20 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Notes: the published source gives the layout: DrawMapBlock (drawDocument.def), then the drawing library's object, transform and attribute structures (Include/grobj.def)
+- [PC/GEOS: GeoDraw source code](https://github.com/bluewaysw/pcgeos/tree/master/Appl/GeoDraw)
+- [PC/GEOS: `grobj.def`](https://github.com/bluewaysw/pcgeos/blob/master/Include/grobj.def): the drawing objects
 
 ## Samples
 
-- TrID's definition was made from 8 files
+None recorded yet.
 
 ## Original software
 
-- Where: open source
+- [PC/GEOS](https://github.com/bluewaysw/pcgeos), source code; writes the format
 
 ## Related formats
 
-- GeoWorks GEOS background
+- [GeoWorks GEOS background](../g/geoworks-geos-background.md)
 
 ## Technical specification
 

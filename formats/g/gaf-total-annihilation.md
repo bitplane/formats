@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["gaf"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Cavedog Entertainment"]
 first_released: "1997"
 date_basis: "sourced"
 registry_ids:
@@ -16,47 +16,38 @@ registry_ids:
   loc: []
   dexvert: ["totalAnnihilationGAF"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # GAF (Total Annihilation)
 
-GAF is a file format associated with Total Annihilation, a 1997 video game by Cavedog Entertainment. It apparently contains one or more raster graphics images.
+GAF is the format for the moving pictures of Total Annihilation, a strategy game from 1997 by Cavedog Entertainment. One file holds several animations, each with several pictures.
 
 ## How to recognise it
 
-More research needed. Files are observed to start with bytes `00 01 01 00`, followed by a field that likely tells the number of images in the file.
+Extension `.gaf`. Files begin with `00 01 01 00` (TrID, from 201 files). The number of animations comes next.
 
 Names other tools give it: `Total Annihilation :gaf:`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| kbot (Go, open source) | decodes the picture: "kbot gaf" exports the animation frames as PNG; it also documents the format |
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: layout from: not stated; first frame only; no outside check claimed |
-| XnView | named in its format list, depth unknown |
-
-PNGCrushCS says its layout came from: not stated.
+| [kbot](https://github.com/coreprime/kbot) (Go) | saves every picture as PNG; can also build new files; has a full description |
+| PNGCrushCS (C#) | reads the first picture; gives no source for its layout |
+| XnView | listed by the ArchiveTeam wiki, which says that it may only show the first picture |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) (Might only decode the first image.)
-
 ## Documentation
 
-### More links
-
-- [Total Annihilation](https://en.wikipedia.org/wiki/Total_Annihilation)
+- [kbot: GAF](https://github.com/coreprime/kbot/blob/main/docs/formats/gaf.md): full description
+- [Wikipedia: Total Annihilation](https://en.wikipedia.org/wiki/Total_Annihilation)
 
 ## Samples
 
@@ -65,7 +56,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- Total Annihilation (1997), Windows game
 
 ## Related formats
 
@@ -73,7 +64,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From kbot: little-endian. A 12-byte header, then the place of each animation. Each animation has a 40-byte header with its number of pictures, and a list of the pictures with the time each is shown. A picture has a 24-byte header with its size and centre. Pixels are one byte each and can be packed in runs of transparent pixels. A picture can also be put together from several others.
 
 ## Open questions and notes
 
@@ -86,3 +77,5 @@ None recorded yet.
 - <https://github.com/coreprime/kbot>
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Gaf`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Gaf)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 447
+- [kbot: GAF](https://github.com/coreprime/kbot/blob/main/docs/formats/gaf.md)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Total Annihilation game data)

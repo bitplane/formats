@@ -1,11 +1,11 @@
 ---
 id: bin-binary-text
 name: "BIN (Binary Text)"
-also_known_as: []
+also_known_as: ["BIN", "BinText", "Binary Text"]
 kinds: ["text or character art"]
 extensions: ["bin"]
 mime_types: []
-platforms: []
+platforms: ["DOS"]
 developers: []
 first_released: "?1990"
 date_basis: "unsourced estimate"
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["binaryText"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # BIN (Binary Text)
@@ -26,11 +26,11 @@ BIN (or Binary Text, BinaryText, BinText, Binary, BiNARY, etc.) is a character g
 
 ## How to recognise it
 
-Names other tools give it: `Binary text (bin)`, `deark: bintext`.
+There is no signature. Some files end with a SAUCE record, a note about the picture that starts with the letters `SAUCE`. The extension is `.bin`, which many other kinds of file use too.
 
 ## Versions and variants
 
-None recorded yet.
+There are no versions.
 
 ## What opens it
 
@@ -44,22 +44,18 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
+### From the ArchiveTeam wiki
 
-Not all of these have been checked against the table above.
-
-- [FFmpeg](https://fileformats.archiveteam.org/wiki/FFmpeg) (codec named "bintext")
 - [Ansilove](https://www.ansilove.org/)
 See also [ANSI Art](../a/ansi-art.md).
 
 ## Documentation
 
-None found yet.
+- [ArchiveTeam wiki: BIN (Binary Text)](https://fileformats.archiveteam.org/wiki/BIN_(Binary_Text))
 
 ## Samples
 
 - [2013 - 16 - TCF - 16 - Colors.bin](http://sixteencolors.net/pack/tcf20/2013%20-%2016%20-%20TCF%20-%2016%20-%20Colors.bin)
-- [blocktronics_block_to_the_future.zip](http://www.blocktronics.org/downloads/artpacks/blocktronics_block_to_the_future.zip) → [fil-412.bin](http://blocktronics.org/fil-412-bin/)
 - [dexvert samples: binaryText](https://sembiance.com/fileFormatSamples/image/binaryText/)
 
 ## Original software
@@ -68,8 +64,8 @@ None recorded yet.
 
 ## Related formats
 
-- [ANSI Art](../a/ansi-art.md)
-- [XBIN](../x/xbin.md)
+- [ANSI Art](../a/ansi-art.md): the same pictures as text with commands
+- [XBIN](../x/xbin.md): a later format that adds a header, a palette and a font
 
 ## Technical specification
 
@@ -83,7 +79,7 @@ BIN is basically a raw copy of PC screen memory, with each character encoded as 
 
 ## Open questions and notes
 
-None recorded yet.
+- deark takes the width from the SAUCE record or from the user. Without one of them, 160 is the usual guess.
 
 ## Sources
 

@@ -1,23 +1,23 @@
 ---
 id: bmp
 name: "BMP"
-also_known_as: []
+also_known_as: ["DIB", "Windows Bitmap", "Device-Independent Bitmap"]
 kinds: ["raster"]
 extensions: ["bmp", "rle", "dib"]
-mime_types: ["image/bmp"]
-platforms: ["Windows, OS/2"]
-developers: ["Microsoft"]
+mime_types: ["image/bmp", "image/x-bmp", "image/x-ms-bmp"]
+platforms: ["Windows", "OS/2"]
+developers: ["Microsoft", "IBM"]
 first_released: "1987"
 date_basis: "sourced"
 registry_ids:
   just_solve: "BMP"
-  pronom: ["fmt/116"]
+  pronom: ["fmt/115", "fmt/116", "fmt/117", "fmt/118", "fmt/119", "x-fmt/270"]
   wikidata: ["Q192869"]
   loc: ["fdd000189"]
   dexvert: ["bmp"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # BMP
@@ -52,11 +52,14 @@ Names other tools give it: `Windows Bitmap`, `Device independent bitmap graphic`
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| Windows Bitmap | 3.0 | [fmt/116](https://pronom.nationalarchives.gov.uk/fmt/116) |
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Windows 2.0, OS/2 1.x | 1987 or 1988 | Header of 12 bytes | [Wikipedia](https://en.wikipedia.org/wiki/BMP_file_format), [fmt/115](https://pronom.nationalarchives.gov.uk/fmt/115) |
+| Windows 3.0 | 1990 | Header of 40 bytes, by far the most common; adds packing of runs | as above, [fmt/116](https://pronom.nationalarchives.gov.uk/fmt/116) |
+| OS/2 2.0 | 1992 | Header of up to 64 bytes, with two packings of its own | as above, [x-fmt/270](https://pronom.nationalarchives.gov.uk/x-fmt/270) |
+| Windows NT | 1993 | 16 and 32 bits per pixel, with masks for the colours | as above, [fmt/117](https://pronom.nationalarchives.gov.uk/fmt/117) |
+| Windows 4 | 1995 | Header of 108 bytes; transparency and colour spaces | as above, [fmt/118](https://pronom.nationalarchives.gov.uk/fmt/118) |
+| Windows 5 | not found here | Header of 124 bytes; ICC colour profiles; came with Windows 98, says the wiki | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/BMP), [fmt/119](https://pronom.nationalarchives.gov.uk/fmt/119) |
 
 ## What opens it
 
@@ -90,14 +93,9 @@ As PRONOM lists them:
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 BMP is widely supported by graphics software, including web browsers. Software listed here has been arbitrarily selected.
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): bmptopnm, ppmtobmp
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 - [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer)
 
 ## Documentation
@@ -111,24 +109,17 @@ BMP is widely supported by graphics software, including web browsers. Software l
 - [BITMAPV4HEADER](https://docs.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-bitmapv4header)
 - [BITMAPV5HEADER](https://docs.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-bitmapv5header)
 - [Another site with format descriptions](http://www.digicamsoft.com/bmp/bmp.html)
-- [OS/2 Presentation Manager Programming Reference Guide, Vol III](http://www.fileformat.info/format/os2bmp/spec/902d5c253f2a43ada39c2b81034f27fd/view.htm)
-- [Specification of BMP headers](http://whatis.rest7.com/how-to-open-bmp-file)
-- [BMP format information by T. Schultz](http://zig.tgschultz.com/bmp_file_format.txt)
 
 ### More links
 
 - [BMP file format](https://en.wikipedia.org/wiki/BMP_file_format)
 - [Microsoft Windows Bitmap File Format Summary](https://www.fileformat.info/format/bmp/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
 - [OS/2 Bitmap File Format Summary](https://www.fileformat.info/format/os2bmp/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
-- [Bad Peggy: scans images for problems](http://coptr.digipres.org/Bad_Peggy)
-- [ForensicsWiki entry](https://web.archive.org/web/20190919034602/http://forensicswiki.org/wiki/BMP) (not much useful info except for a link to an iOS tool for reading metadata)
-- [Graphic documenting format](https://github.com/corkami/pics/blob/master/binary/BMP.png)
 
 ## Samples
 
 #### Windows BMP v2
 This format is fairly common, but examples of it can be hard to spot amidst all the BMPv3 files.
-- [money-2-(os2).bmp](https://samples.libav.org/image-samples/money-2-%28os2%29.bmp), [money-16-(os2).bmp](https://samples.libav.org/image-samples/money-16-%28os2%29.bmp), [money-256-(os2).bmp](https://samples.libav.org/image-samples/money-256-%28os2%29.bmp), [money-24bit-os2.bmp](https://samples.libav.org/image-samples/money-24bit-os2.bmp)
 - <http://cd.textfiles.com/hobbesos29709/disk2/MULTIMED/BMP/> → BMPS*.ZIP, OS2ORBIT.ZIP, REALMERL.BMP
 #### Windows BMP v3
 - <http://cd.textfiles.com/mmplatinum/IMAGES/BMP/>
@@ -136,13 +127,11 @@ This format is fairly common, but examples of it can be hard to spot amidst all 
 - <http://cd.textfiles.com/maxx/tothemaxww/BMPMISC/>
 #### OS/2 BMP 2.0
 - [teamlog2.zip](http://kimludvigsen.dk/os2/os2/graphx/teamlog2.zip) → TEAMcol.bmp, teamcol2.bmp
-- [test4os2v2.bmp](https://samples.libav.org/image-samples/bmp-files/test4os2v2.bmp)
 - [CARDBMPS.ZIP](http://cd.textfiles.com/hobbesos29709/disk2/MULTIMED/BMP/CARDBMPS.ZIP) - Most of the files are OS/2 BMP 2.0
 - [MAKMAN10.ZIP](http://cd.textfiles.com/hobbesos29709/disk1/GAMES/MAKMAN10.ZIP) - Some of the files are files OS/2 BMP 2.0
 - [JUR_OS2.BMP](http://cd.textfiles.com/monstmedia/IMAGES/JUR_OS2.BMP)
 - <http://cd.textfiles.com/pier/pier09/cdrom/036/> → os2bmp*.zip
 #### Various
-- [Example BMP images (all Windows v3 except as indicated)](http://wvnvms.wvnet.edu/vmswww/bmp.html)
 - [OS/2 BBS Files Archive](https://archive.org/details/OS2BBS) → 13-Bitmap.zip - Lots of OS/2 BMP 1.0 & 2.0 files
 - [BMP Suite Image List](https://entropymine.com/jason/bmpsuite/bmpsuite/html/bmpsuite.html)
 - [dexvert samples: bmp](https://sembiance.com/fileFormatSamples/image/bmp/)
@@ -153,22 +142,10 @@ None recorded yet.
 
 ## Related formats
 
-- [CUR](../c/cur.md)
-- [ICO](../i/ico.md)
-- [KQP](../k/kqp.md)
-- [OS/2 bitmap family](https://fileformats.archiveteam.org/wiki/OS/2_bitmap_family)
-- [OS/2 Bitmap Array](../o/os-2-bitmap-array.md)
-- [packPNM](../p/packpnm.md)
-- [Pegasus PIC](../p/pegasus-pic.md)
-- [Pocket PC Bitmap](../p/pocket-pc-bitmap.md)
-- [Poser Bump Map](../p/poser-bump-map.md)
-- [Segmented Hypergraphics](../s/segmented-hypergraphics.md)
-- [Windows DDB](../w/windows-ddb.md)
-- [Winzle Puzzle](../w/winzle-puzzle.md)
-- BMP is sometimes used as a base format for [steganography](https://fileformats.archiveteam.org/wiki/steganography) and similar things. For examples, see:
-  - [Data Hiding/Embedding](https://fileformats.archiveteam.org/wiki/Data_Hiding/Embedding)
-  - [Encryption](https://fileformats.archiveteam.org/wiki/Encryption)
-  - [Encryption](https://fileformats.archiveteam.org/wiki/Encryption)
+- [OS/2 Bitmap Array](../o/os-2-bitmap-array.md): several bitmaps in one file
+- [Windows DDB](../w/windows-ddb.md): the bitmap of Windows 1.0
+- [Pocket PC Bitmap](../p/pocket-pc-bitmap.md): Windows CE's version with 2 bits per pixel
+- [Windows clipboard](../w/windows-clipboard.md): holds bitmaps without the file header
 
 ## Technical specification
 
@@ -332,7 +309,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/BMP>
+- Date: [Wikipedia: BMP file format](https://en.wikipedia.org/wiki/BMP_file_format) (Windows 2.x, 1987; sources differ on whether OS/2 1.1 of 1988 had it first)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/BMP), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 1166
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
@@ -341,3 +318,4 @@ None recorded yet.
 - [oiio](https://github.com/AcademySoftwareFoundation/OpenImageIO)
 - [dexvert: `src/format/image/bmp.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/bmp.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 476
+- [Wikipedia: BMP file format](https://en.wikipedia.org/wiki/BMP_file_format)

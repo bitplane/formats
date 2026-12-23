@@ -1,14 +1,14 @@
 ---
 id: bootsplash-graphics
 name: "Bootsplash graphics (Linux)"
-also_known_as: []
+also_known_as: ["Bootsplash"]
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Linux"]
+developers: ["Stefan Reinauer"]
 first_released: "~2002"
-date_basis: "estimate, with a sourced limit of <=2006"
+date_basis: "estimate, with a sourced limit of <=2005"
 registry_ids:
   just_solve: "Bootsplash graphics (Linux)"
   pronom: []
@@ -16,7 +16,7 @@ registry_ids:
   loc: []
   dexvert: ["bootsplash"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "reverse engineering"]
 ---
 
@@ -30,13 +30,11 @@ The software allows custom graphics to be displayed while the computer is bootin
 
 ## How to recognise it
 
-Files start with ASCII "`BOOTSPL1`", "`BOOTSPL2`", or  "`BOOTSPL3`".
-
-Names other tools give it: `Bootsplash image`, `Bootsplash graphics bitmap`.
+The file starts with the letters `BOOTSPL1`, `BOOTSPL2` or `BOOTSPL3`.
 
 ## Versions and variants
 
-None recorded yet.
+The digit in the signature gives three versions. What changed was not found.
 
 ## What opens it
 
@@ -46,25 +44,16 @@ No open reader for the full picture was found.
 |---|---|
 | tomsViewer (run by dexvert, win7) | another old program |
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - <https://gitweb.mageia.org/software/bootsplash/> → (e.g.) bootsplash-3_1_11_1mdk.tar.bz2 → .../splash/splash.c does something with the format.
 
 ## Documentation
 
-- Notes: the 2017 kernel patches describe their own file format; not the older bootsplash.org one
-
-### More links
-
-- [www.bootsplash.org - Wayback Machine archives](https://web.archive.org/web/20060000000000*/http://www.bootsplash.org/)
+- [bootsplash.org](https://web.archive.org/web/2005/http://www.bootsplash.org/), archived copy; the layout is not on its first page
 
 ## Samples
 
-- <https://discmaster.textfiles.com/view/42736/PHP-Journal.iso/boot/i386/loader/14001050.spl/14001050/bootsplash>
 - [dexvert samples: bootsplash](https://sembiance.com/fileFormatSamples/image/bootsplash/)
 
 ## Original software
@@ -72,11 +61,10 @@ Not all of these have been checked against the table above.
 - SUSE Linux 9.3 live DVD (2005); Linux; boot code; the format owner's own
 - Where: the SUSE Linux 9.3 live DVD is on archive.org
 - Exports: BMP through TomsViewer, by dexvert's script
-- Best starting point available: only a viewer or converter
 
 ## Related formats
 
-None recorded yet.
+- [JPEG](../j/jpeg.md) and [MNG](../m/mng.md): the project's page says that its pictures use the first and its animations the second
 
 ## Technical specification
 
@@ -88,9 +76,9 @@ Not written yet.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/Bootsplash_graphics_(Linux)>
+- Date: [bootsplash.org](https://web.archive.org/web/2005/http://www.bootsplash.org/) (the archived page is from December 2005)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Bootsplash_graphics_(Linux)), CC0
 - [dexvert: `src/format/image/bootsplash.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/bootsplash.js)
-- <https://github.com/parov0z/bootsplash-theme-manjaro-glitch/blob/master/bootsplash.rst>
 - <https://archive.org/details/SL9.3LiveDVDI3861>
 - [dexvert: `src/program/image`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/program/image)
+- [bootsplash.org](https://web.archive.org/web/2005/http://www.bootsplash.org/), archived copy

@@ -16,8 +16,8 @@ registry_ids:
   loc: ["fdd000279"]
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # GeoTIFF
@@ -30,34 +30,27 @@ Not recorded yet.
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 1.0 | 1994 or later | community specification | [Wikipedia: GeoTIFF](https://en.wikipedia.org/wiki/GeoTIFF) |
+| 1.1 | September 2019 | official OGC standard; works with later map data | [Wikipedia: GeoTIFF](https://en.wikipedia.org/wiki/GeoTIFF) |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| Geographic Tagged Image File Format (GeoTIFF) | not given | [fmt/155](https://pronom.nationalarchives.gov.uk/fmt/155) |
+"Cloud Optimized GeoTIFF" (COG) is a GeoTIFF arranged so that parts can be read over a network. PRONOM: [fmt/155](https://pronom.nationalarchives.gov.uk/fmt/155).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow | only as a TIFF file; extra data may be ignored |
-| ImageMagick | only as a TIFF file; extra data may be ignored |
-| image-rs | only as a TIFF file; extra data may be ignored |
-| GDAL | decodes the picture |
+| GDAL | reads and writes, with the map position |
+| Pillow, ImageMagick, image-rs | show it as a TIFF; the map position is ignored |
+| [checkit_tiff](https://github.com/SLUB-digitalpreservation/checkit_tiff) | checks files against rules, also for GeoTIFF |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-Most multi-format image viewers and editors support TIFF to some extent. Applications listed here have been selected arbitrarily.
-
-- [checkit_tiff (validates baseline TIFFs against textual rules, has special support for GeoTIFF extensions)](https://github.com/SLUB-digitalpreservation/checkit_tiff)
-
 ## Documentation
 
-None found yet.
+- [Wikipedia: GeoTIFF](https://en.wikipedia.org/wiki/GeoTIFF)
+- [Library of Congress: GeoTIFF](https://www.loc.gov/preservation/digital/formats/fdd/fdd000279.shtml)
 
 ## Samples
 
@@ -69,11 +62,12 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [TIFF](../t/tiff.md)
+- [GeoJP2](../g/geojp2.md): the same idea for JPEG 2000
 
 ## Technical specification
 
-Not written yet.
+A TIFF file with a few extra tags. They give the kind of map projection and the place on Earth of points in the picture. See the documentation.
 
 ## Open questions and notes
 
@@ -84,3 +78,4 @@ None recorded yet.
 - Date: <https://www.wikidata.org/wiki/Q1502796>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/GeoTIFF), CC0
 - [gdal: `doc/source/drivers`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers)
+- [Wikipedia: GeoTIFF](https://en.wikipedia.org/wiki/GeoTIFF)

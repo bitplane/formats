@@ -1,12 +1,12 @@
 ---
 id: bob-ray-tracer-bitmap
 name: "Bob ray tracer bitmap"
-also_known_as: []
+also_known_as: ["BOB"]
 kinds: ["raster"]
 extensions: ["bob"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Stephen Coy"]
 first_released: "1992"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["bobRayTracerBitmap"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["original software"]
 ---
 
 # Bob ray tracer bitmap
@@ -26,11 +26,11 @@ Bob ray tracer bitmap refers to the raster image format used for output by the B
 
 ## How to recognise it
 
-Names other tools give it: `deark: bob`, `Bob :bob:`.
+There is no signature. The size of the file is width × height + 772 bytes. The extension is `.bob`.
 
 ## Versions and variants
 
-None recorded yet.
+One version is known.
 
 ## What opens it
 
@@ -43,24 +43,20 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 - [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer)
 
 ## Documentation
 
+- [deark: `misc2.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c), module `bob`
 ### More links
-
-- [Photorealism and Ray Tracing in C](http://www.fileformat.info/resource/book/1558512470/index.htm) - book by Christopher D. Watkins, Stephen B. Coy, Mark Finlay
-- [Vivid and Bob File Format Summary](https://www.fileformat.info/format/vividbob/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats) - Related information, but doesn't mention this format directly
+- [Photorealism and Ray Tracing in C](http://www.fileformat.info/resource/book/1558512470/index.htm), the book that Bob came with, by Christopher D. Watkins, Stephen B. Coy and Mark Finlay; its author says that it describes the formats
+- [Vivid and Bob File Format Summary](https://www.fileformat.info/format/vividbob/egff.htm), about the scene files
 
 ## Samples
 
-- <http://www.fileformat.info/format/vividbob/sample/index.htm> → MARBLES.BOB
 - [dexvert samples: bobRayTracerBitmap](https://sembiance.com/fileFormatSamples/image/bobRayTracerBitmap/)
 
 ## Original software
@@ -74,13 +70,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Format
-
-The format appears to be a simple uncompressed paletted image format. A file begins with 4 bytes for the dimensions, then 768 bytes for the palette. The rest of the file is the image pixels.
+From deark's source. The width and the height come first, 2 bytes each, little-endian. Then come 256 colours of 3 bytes each and the pixels, one byte each.
 
 ## Open questions and notes
 
@@ -93,3 +83,5 @@ None recorded yet.
 - [dexvert: `src/format/image/bobRayTracerBitmap.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/bobRayTracerBitmap.js)
 - [deark: `modules/misc2.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 73
+- [deark: `misc2.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c)
+- [Vivid and Bob File Format Summary](https://www.fileformat.info/format/vividbob/egff.htm)

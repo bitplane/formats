@@ -1,14 +1,14 @@
 ---
 id: bmg-bert-s-coloring-programs
 name: "BMG (Bert's Coloring Programs)"
-also_known_as: []
+also_known_as: ["BMG"]
 kinds: ["raster"]
 extensions: ["bmg", "ibg"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
-first_released: "<=1993"
-date_basis: "sourced"
+developers: ["Theron Wierenga"]
+first_released: "~1993"
+date_basis: "estimate, with a sourced limit of <=1993"
 registry_ids:
   just_solve: "BMG (Bert's Coloring Programs)"
   pronom: []
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["bertsColoringPrograms"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # BMG (Bert's Coloring Programs)
@@ -34,7 +34,7 @@ Names other tools give it: `Zsoft Paintbrush :bmg:`, `deark: berts_bmg`.
 
 ## Versions and variants
 
-None recorded yet.
+The palette differs by program and version, but the layout is the same.
 
 ## What opens it
 
@@ -45,9 +45,7 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - Bert's etc. (selected releases)
   - [Bert's African Animals v3.0](http://cd.textfiles.com/ccbcurrsh1/games/bertaf30.zip)
@@ -65,11 +63,10 @@ Not all of these have been checked against the table above.
   - [Bert's Whales and Dolphins v3.2](http://cd.textfiles.com/ccbcurrsh1/games/bwdcc32.zip)
   - [Bert's Whales and Dolphins v4.6](http://cd.textfiles.com/simtel/stmsdos9709/disk1/DISC1/EDUCATE/BERTWA46.ZIP)
   - [Rachel's Fashion Dolls 2.6](http://cd.textfiles.com/simtel/stmsdos9709/disk1/DISC1/EDUCATE/DOLLA26.ZIP)
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
-None found yet.
+- [ArchiveTeam wiki: BMG](https://fileformats.archiveteam.org/wiki/BMG_(Bert%27s_Coloring_Programs))
 
 ## Samples
 
@@ -82,7 +79,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [PCX](../p/pcx.md): the format it is built on
 
 ## Technical specification
 

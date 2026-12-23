@@ -55,8 +55,8 @@ Not all of these have been checked against the table above.
 
 ### More links
 
-- [Mastering Bump Maps for Poser and Bryce](http://docs.daz3d.com/doku.php/artzone/pub/tutorials/textures/textures-poser03)
-- [Bump Maps and File Formats](http://docs.daz3d.com/doku.php/artzone/pub/tutorials/poser/poser-maps02)
+- [Mastering Bump Maps for Poser and Bryce](https://web.archive.org/web/20140306122453/http://docs.daz3d.com/doku.php/artzone/pub/tutorials/textures/textures-poser03) (archived copy)
+- [Bump Maps and File Formats](https://web.archive.org/web/20130601112524/http://docs.daz3d.com/doku.php/artzone/pub/tutorials/poser/poser-maps02) (archived copy)
 - [Converting BUM files to jpg (forum discussion)](http://forum.runtimedna.com/showthread.php?10354-Converting-BUM-files-to-jpg)
 
 ## Samples

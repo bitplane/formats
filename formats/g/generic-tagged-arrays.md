@@ -16,33 +16,35 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "specification", "samples"]
 ---
 
 # Generic Tagged Arrays (GTA)
 
-No description yet.
+GTA is a format for large tables of numbers of any kind, including pictures and measurements. Each number, row and table can have notes attached.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.gta`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found for the file. The library's latest version is 1.2.1, from 2019.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GDAL | decodes the picture: read and write, needs the libgta library |
+| libgta (C, C++) and gtatool | the makers' own library and tool: read and write, and convert to other formats |
+| GDAL | reads and writes, when built with libgta |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://gdal.org/drivers/raster/gta.html>
+- [GTA website](https://marlam.de/gta/)
+- [GDAL: GTA driver](https://gdal.org/en/stable/drivers/raster/gta.html)
 
 ## Samples
 
@@ -50,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [libgta and gtatool](https://marlam.de/gta/download/), source code
 
 ## Related formats
 
@@ -68,3 +70,4 @@ None recorded yet.
 
 - Date: [gdal: `NEWS-1.x.md`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/NEWS-1.x.md) (GDAL 1.9.0 adds the GTA driver)
 - [gdal: `doc/source/drivers/raster/gta.rst`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/gta.rst)
+- [GTA website](https://marlam.de/gta/)

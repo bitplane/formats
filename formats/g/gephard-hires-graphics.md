@@ -16,35 +16,29 @@ registry_ids:
   loc: []
   dexvert: ["ghg"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # Gephard Hires Graphics
 
-Gephard Hires Graphics is a graphics format for the Atari line of computers.
+A black-and-white picture format of the Atari 8-bit computers.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.ghg`. There is no signature; the size of the file must fit the width and height.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: small header with size, one-colour |
+| RECOIL | decodes the picture; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
@@ -56,7 +50,7 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -64,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: width (2 bytes, little-endian, at most 320), height (1 byte, at most 200), then one bit per pixel. No compression.
 
 ## Open questions and notes
 

@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["g9b"]
 mime_types: []
 platforms: ["MSX V9990 VDP"]
-developers: []
+developers: ["Team Bomba"]
 first_released: "?2000"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["g9b"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: ["date"]
 ---
 
 # G9B
@@ -26,19 +26,25 @@ G9B is a raster graphics format associated with the GFX9000 a.k.a. GFX9k library
 
 ## How to recognise it
 
-Files begin with ASCII "`G9B`".
+Files begin with `G9B` and the bytes `0B 00`.
 
 Names other tools give it: `G9B graphics format bitmap`.
 
 ## Versions and variants
 
-None recorded yet.
+| Bits per pixel | Colours | Source |
+|---|---|---|
+| 2, 4 | 4 or 16, chosen freely | RECOIL |
+| 8 | 64 chosen freely, 256 fixed, or two kinds of packed colour (YJK, YUV) | RECOIL |
+| 16 | not checked | |
+
+Files can be plain or packed.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: header G9B, several depths, packed or not |
+| RECOIL | decodes the picture: several depths, packed or not; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -57,7 +63,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- The [GFX9k Library](http://www.teambomba.net/gfx9klib.html) for MSX, by Team Bomba
 
 ## Related formats
 
@@ -65,7 +71,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: little-endian. The number of bits per pixel is at offset 5, the kind of colours at 6 and the number of palette colours at 7. Width and height follow. The palette starts at offset 16, with 3 bytes per colour, and then the pixels.
 
 ## Open questions and notes
 

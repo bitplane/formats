@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["gd"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Thomas Boutell"]
 first_released: "~1994"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["gd"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # GD image format
@@ -40,26 +40,21 @@ GD 2.x truecolor: Starts with bytes `0xff 0xff` (v2.0.0-2.0.11) or `0xff 0xfe` (
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Colours | Source |
+|---|---|---|
+| GD 1.x | 256, no signature | ArchiveTeam wiki |
+| GD 2.x | 256 | ArchiveTeam wiki |
+| GD 2.x truecolor | full colour | ArchiveTeam wiki |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow | reads, with conditions |
-| gdtopng | separate converter |
+| LibGD | the library the format comes from: reads and writes |
+| Pillow | only when asked for by name, not in `Image.open` |
+| gdtopng | converter that comes with LibGD |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- GD/LibGD
-  - [GD 1.2](https://web.archive.org/web/19961201000000*/http://www.boutell.com/gd/gd1.2.tar.Z), from the Wayback Machine
-  - <https://ftp.mizar.org/packages/gd/> - Various versions
-  - See the [LibGD website](https://libgd.github.io/pages/downloads.html) for the latest release.
-  - [LibGD GitHub project](https://github.com/libgd/libgd)
 
 ## Documentation
 
@@ -76,11 +71,15 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- GD/LibGD
+  - [GD 1.2](https://web.archive.org/web/19961201000000*/http://www.boutell.com/gd/gd1.2.tar.Z), from the Wayback Machine
+  - <https://ftp.mizar.org/packages/gd/> - Various versions
+  - See the [LibGD website](https://libgd.github.io/pages/downloads.html) for the latest release.
+  - [LibGD GitHub project](https://github.com/libgd/libgd)
 
 ## Related formats
 
-None recorded yet.
+- [GD2 image format](../g/gd2-image-format.md): the later form
 
 ## Technical specification
 

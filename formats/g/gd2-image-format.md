@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["gd2"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Philip Warner"]
 first_released: "1999"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["gd2"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # GD2 image format
@@ -34,22 +34,21 @@ Names other tools give it: `GDLib Image`.
 
 ## Versions and variants
 
-None recorded yet.
+| Kind | Meaning | Source |
+|---|---|---|
+| 1, 2 | 256 colours, plain or packed | LibGD |
+| 3, 4 | full colour, plain or packed | LibGD |
+
+The file also has a version number; LibGD's own example is 2.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| libgd | decodes the picture: the library the format comes from; plain and zlib-packed, indexed and full colour |
-| gd2topng | separate converter |
+| LibGD | reads and writes: all four kinds |
+| gd2topng | converter that comes with LibGD |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- LibGD: Refer to [GD image format](../g/gd-image-format.md) (v1.5+).
 
 ## Documentation
 
@@ -66,7 +65,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- LibGD 1.5 or later; see [GD image format](../g/gd-image-format.md) for links
 
 ## Related formats
 
@@ -74,7 +73,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From LibGD's source: big-endian. `gd2` and a zero byte, a version, width, height, the size of a tile, the kind, and the number of tiles across and down. If the file is packed, a list of the tiles follows with the place and length of each. Each tile is packed separately with zlib.
 
 ## Open questions and notes
 
@@ -84,5 +83,5 @@ None recorded yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/GD2_image_format>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/GD2_image_format), CC0
-- `sources/p3/misc/gd_gd2.c` (survey file; public link needed) (github.com/libgd/libgd)
 - [dexvert: `src/format/image/gd2.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/gd2.js)
+- [LibGD: `gd_gd2.c`](https://github.com/libgd/libgd/blob/master/src/gd_gd2.c)

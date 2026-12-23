@@ -16,39 +16,31 @@ registry_ids:
   loc: []
   dexvert: ["ged"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # GED
 
-GED is a graphics format for the Atari with an unknown origin.
-The images have a resolution 160x200. (source: <https://recoil.sourceforge.net/formats.html#Atari-8-bit)>
-The file name extension is `ged` and the file size is 11302.
+GED is a picture format of the Atari 8-bit computers. Where it comes from is not known. Pictures are 160 by 200 pixels.
 
 ## How to recognise it
 
-Such graphic images start with byte sequence `0xFF 0xFF 0SO 0x7F`.
+Extension `.ged`. Files are 11,302 bytes long and begin with `FF FF 30 53 4F 7F`.
 
 Names other tools give it: `Atari GED bitmap`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: one size, 11,302 bytes, with sprites |
+| RECOIL | decodes the picture, with the sprites; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
@@ -60,7 +52,7 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -68,7 +60,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: the file is an Atari memory dump. It holds the bitmap, colours, and the shape, size and position of the sprites, which add colours to the picture. The sprites' settings start at offset 3,286.
 
 ## Open questions and notes
 

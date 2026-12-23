@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["gif"]
 mime_types: ["image/gif"]
 platforms: []
-developers: ["Steve Wilhite, CompuServe"]
+developers: ["Steve Wilhite", "CompuServe"]
 first_released: "1987"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: ["fdd000133"]
   dexvert: ["gif"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # GIF
@@ -32,58 +32,30 @@ Names other tools give it: `GIF image data`, `GIF animated bitmap`, `image/gif`,
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 87a | 1987 | several pictures in a file | [Wikipedia: GIF](https://en.wikipedia.org/wiki/GIF) |
+| 89a | 1989 | transparency, time between pictures, comments, extra data for programs | [Wikipedia: GIF](https://en.wikipedia.org/wiki/GIF) |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| Graphics Interchange Format | 87a | [fmt/3](https://pronom.nationalarchives.gov.uk/fmt/3) |
-| Graphics Interchange Format | 89a | [fmt/4](https://pronom.nationalarchives.gov.uk/fmt/4) |
+PRONOM: [fmt/3](https://pronom.nationalarchives.gov.uk/fmt/3) and [fmt/4](https://pronom.nationalarchives.gov.uk/fmt/4).
 
 ## What opens it
 
-| Program | What it does |
-|---|---|
-| Pillow | reads and writes |
-| ImageMagick | reads and writes |
-| image-rs | reads and writes |
-| deark | decodes the picture |
-| netpbm giftopnm | decodes the picture |
-| GDAL | decodes the picture |
-| ffmpeg | decodes the picture |
-| OIIO | decodes the picture |
-| wuimg | decodes the picture |
-| iconvert | separate converter |
-| tkimgConvert | separate converter |
-| powerpaint | separate converter |
-| XnView | named in its format list, depth unknown |
-| keyViewPro (run by dexvert, win7) | another old program |
-| photoDraw (run by dexvert, win7) | another old program |
-| hiJaakExpress (run by dexvert, win7) | another old program |
-| picturePublisher (run by dexvert, win7) | another old program |
-| canvas5 (run by dexvert, win7) | another old program |
-| canvas (run by dexvert, win7) | another old program |
-| tomsViewer (run by dexvert, win7) | another old program |
-| corelDRAW (run by dexvert, win7) | another old program |
+Almost every program that deals with pictures reads GIF. Some of them:
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-Support for GIF is ubiquitous. The software listed here has been arbitrarily selected.
-- [GIFLIB](http://giflib.sourceforge.net/)
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): ppmtogif, pamtogif, giftopnm
-- [Animated GIF converter/player for Apple II series](https://github.com/nategri/apple2/tree/master/animation_2color) ([Video](https://www.youtube.com/watch?v=OYiPmqjFEqQ) of it in action)
-- [Microsoft GIF Animator](https://archive.org/download/MicrosoftGifAnimator/GIFAnimator.zip): small software program created by Microsoft in 1996 for making animated GIFs. Still works in Windows 8.
-- [JavaScript GIF encoding library](https://github.com/jnordberg/gif.js)
-- [screentogif](https://screentogif.codeplex.com/) (creates animated GIFs from screen activity)
-- [Bad Peggy: scans images for problems](http://coptr.digipres.org/Bad_Peggy)
-- [Apple II GIF viewer](http://mirrors.apple2.org.za/ftp.apple.asimov.net/images/productivity/graphics/misc/Apple%20II%20Gif%20Viewer.shk) ([Documentation](http://mirrors.apple2.org.za/ftp.apple.asimov.net/images/productivity/graphics/misc/Apple%20II%20Gif%20Viewer.TXT))
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [Tom's Editor](https://fileformats.archiveteam.org/wiki/Tom%27s_Editor)
-- [Online animated GIF maker](https://ezgif.com/maker)
-- [CompuShow 2000! v2.04a](http://cd.textfiles.com/simtel/stmsdos9709/disk1/DISC1/GRAPHICS/2SHOW204.ZIP) - DOS program, descendant of one of the first GIF viewers
+| Program | What it does |
+|---|---|
+| [GIFLIB](http://giflib.sourceforge.net/) (C) | specialist library: reads and writes |
+| Pillow, ImageMagick, image-rs | read and write |
+| Netpbm `giftopnm`, `pamtogif` | read and write |
+| ffmpeg, GDAL, OpenImageIO, deark, wuimg | decode the picture |
+| [gif.js](https://github.com/jnordberg/gif.js) (JavaScript) | only writes |
+| [Microsoft GIF Animator](https://archive.org/download/MicrosoftGifAnimator/GIFAnimator.zip) (1996, Windows) | makes animations |
+| [CompuShow 2000! 2.04a](http://cd.textfiles.com/simtel/stmsdos9709/disk1/DISC1/GRAPHICS/2SHOW204.ZIP) (DOS) | descendant of one of the first GIF viewers |
+| [Animated GIF player](https://github.com/nategri/apple2/tree/master/animation_2color) (Apple II) | converts and plays |
+| XnView, Tom's Editor | listed by the ArchiveTeam wiki |
 
 ## Documentation
 
@@ -152,8 +124,6 @@ None recorded yet.
 - [Title-Maker](../t/title-maker.md)
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -273,3 +243,4 @@ None recorded yet.
 - [oiio](https://github.com/AcademySoftwareFoundation/OpenImageIO)
 - [dexvert: `src/format/image/gif.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/gif.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 95
+- [Wikipedia: GIF](https://en.wikipedia.org/wiki/GIF)

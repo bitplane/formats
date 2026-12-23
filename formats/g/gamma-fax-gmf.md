@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # Gamma Fax GMF
 
-No description yet.
+A fax picture format that XnView lists as "Gamma Fax".
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.gmf`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -62,8 +62,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- PNGCrushCS's GammaFax entry uses a made-up "GF" header
-- not credited
+PNGCrushCS has an entry for this format, but its header is made up, so it is not counted.
 
 ## Sources
 

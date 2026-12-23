@@ -1,14 +1,14 @@
 ---
 id: bodypaint-3d
 name: "BodyPaint 3D"
-also_known_as: []
+also_known_as: ["B3D"]
 kinds: ["raster"]
-extensions: ["b3d"]
+extensions: ["b3d", "b2d"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "~1999"
-date_basis: "estimate, with a sourced limit of >=1990"
+platforms: ["Windows", "Macintosh"]
+developers: ["Maxon"]
+first_released: "2000"
+date_basis: "sourced"
 registry_ids:
   just_solve: "BodyPaint 3D"
   pronom: ["fmt/1181"]
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["b3dImage"]
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["versions"]
 ---
 
 # BodyPaint 3D
@@ -28,7 +28,7 @@ This file format is unrelated to the [Blitz3D Model](https://fileformats.archive
 
 ## How to recognise it
 
-Names other tools give it: `B3D :b3d:`.
+The file starts with the letters `AC4DBody`. The extension is `.b3d`.
 
 ## Versions and variants
 
@@ -49,18 +49,13 @@ PNGCrushCS says its layout came from: real sample files (ten samples).
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) (This seems to the unnamed "B3D" format supported by XnView. The level of support is unknown.)
 
 ## Documentation
 
-### More links
-
-- [Official site](http://www.maxon.net/products/bodypaint-3d/why-this-package.html)
+- [PNGCrushCS: BodyPaint3D](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/BodyPaint3D/BodyPaint3DFile.cs), notes on the layout
 
 ## Samples
 
@@ -68,19 +63,19 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-- Where: R3 on archive.org
+- BodyPaint 3D by Maxon, for Windows and Macintosh; it writes the format. Since R21 it is part of Cinema 4D.
 
 ## Related formats
 
-None recorded yet.
+None found yet.
 
 ## Technical specification
 
-Not written yet.
+From PNGCrushCS, which worked it out from ten files; there is no other source except PRONOM for the first eight bytes. Numbers are big-endian. After `AC4DBody` the file is a chain of records without lengths, so a reader must go through all of them. A record starts with the tag 1 and a name of four letters, and ends with the tag 2. `BdTx` holds the size, `BdLy` describes a layer, and `BdVx` holds pixels. The pixels are stored line by line, for each line red, green and blue one after the other, each packed with PackBits. With layers, the finished picture comes first.
 
 ## Open questions and notes
 
-None recorded yet.
+- XnView lists `.b2d` as "TopDesign Thumbnail". PNGCrushCS found that XnView reads it with the same code.
 
 ## Sources
 
@@ -88,4 +83,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/BodyPaint_3D), CC0
 - <https://github.com/Hawkynt/PNGCrushCS/tree/main/Hawkynt.FileFormats.Images/Formats/BodyPaint3D>
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 63
-- <https://archive.org/details/bodypaint_3d_r3>
+- [fmt/1181](https://pronom.nationalarchives.gov.uk/fmt/1181)
