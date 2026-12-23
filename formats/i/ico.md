@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["ico"]
 opened_by: "library"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # ICO
@@ -41,6 +41,13 @@ As PRONOM lists them:
 | Name | Version | PRONOM |
 |---|---|---|
 | Icon file format | not given | [x-fmt/418](https://pronom.nationalarchives.gov.uk/x-fmt/418) |
+
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Windows 1.0 | | one black-and-white picture, without a list | [Wikipedia: ICO (file format)](https://en.wikipedia.org/wiki/ICO_%28file_format%29) |
+| Windows 3.0 | | several pictures in one file, with a list | [Wikipedia: ICO (file format)](https://en.wikipedia.org/wiki/ICO_%28file_format%29) |
+| Windows 95 | | sizes up to 256 pixels, 32 bits per pixel | [Wikipedia: ICO (file format)](https://en.wikipedia.org/wiki/ICO_%28file_format%29) |
+| Windows Vista | | PNG pictures | [Wikipedia: ICO (file format)](https://en.wikipedia.org/wiki/ICO_%28file_format%29) |
 
 ## What opens it
 
@@ -73,7 +80,7 @@ Many image viewers and web browsers support ICO format.
 
 ## Documentation
 
-None found yet.
+- [Wikipedia](https://en.wikipedia.org/wiki/ICO_(file_format))
 
 ## Samples
 
@@ -93,8 +100,6 @@ None recorded yet.
 - [Windows 1.0 Icon](../w/windows-1-0-icon.md)
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -137,3 +142,4 @@ None recorded yet.
 - [oiio](https://github.com/AcademySoftwareFoundation/OpenImageIO)
 - [dexvert: `src/format/image/ico.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/ico.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 481
+- [Wikipedia: ICO (file format)](https://en.wikipedia.org/wiki/ICO_%28file_format%29)

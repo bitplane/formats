@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["a", "g"]
 mime_types: []
 platforms: ["Commodore 64"]
-developers: []
+developers: ["Sensible Software"]
 first_released: "1987"
 date_basis: "sourced"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["seuckSprite"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["original software"]
 ---
 
 # Shoot 'Em Up Construction Kit
 
-Shoot Em Up Construction Kit (aka S.E.U.C.K.) is a application for the Commodore 64 that allows people to create their own Shoot 'Em Up games.
+Sprites and character sets from the Shoot 'Em Up Construction Kit, a program for making shooting games. Sensible Software wrote it, and it came out in 1987.
 
 ## How to recognise it
 
@@ -32,21 +32,20 @@ Shoot Em Up Construction Kit (aka S.E.U.C.K.) is a application for the Commodore
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | What it holds |
+|---|---|
+| `.a` | sprites; always 8130 bytes |
+| `.g` | a character set |
+
+The program also came out for the Amiga and the Atari ST. Their files were not looked at.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: the sprite file of 8,130 bytes; the font file .g has its own row |
+| RECOIL | reads the `.a` files; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
@@ -67,11 +66,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+The `.a` file starts with `42 00`. Then come 127 C64 sprites of 64 bytes each: 63 bytes of pixels and one byte with the sprite's colour. A sprite is 24x21 pixels. Every two bits give one of four colours. From [RECOIL's `recoil.fu`, line 11448](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L11448).
 
 ## Open questions and notes
 
@@ -82,3 +81,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/Shoot_'Em_Up_Construction_Kit>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Shoot_%27Em_Up_Construction_Kit), CC0
 - [recoil: `recoil.fu` line 11448](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L11448)
+- <https://en.wikipedia.org/wiki/Shoot-'Em-Up_Construction_Kit>

@@ -16,21 +16,27 @@ registry_ids:
   loc: []
   dexvert: ["pet", "petsciiEditor"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # C64 PETSCII Editor / PetDraw64 / PETSCII BOT
 
-No description yet.
+Pictures made of the letters and signs of the Commodore 64, with a colour for each. Several programs save them, each in its own way, and they share this page.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature, except in C64 OS files of version 2, which start with `D0 C5 D4 32`. RECOIL tells the kinds apart by extension and size.
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | Program | Size in bytes | Screen |
+|---|---|---|---|
+| `.pet` | PETSCII Editor | 2,026 | 40 × 25 signs |
+| `.pet` | C64 OS, screenshot version 2 | 4,105 | 40 × 25 signs, with its own characters |
+| `.scr` and `.col` | PETSCII Editor | 1,002 each | 40 × 25 signs |
+| `.pdr` | PetDraw64 | 2,029 | 40 × 25 signs |
+| `.pbot` | PETSCII BOT | 70 or 384 | 5 × 7 or 12 × 16 signs |
 
 ## What opens it
 
@@ -42,7 +48,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodePet`, `DecodeScrCol`, `DecodePdr` and `DecodePbot`
+- [PETSCII Editor](https://petscii.krissz.hu/), an editor that runs in a web browser
+### More links
+- [PETSCII](https://en.wikipedia.org/wiki/PETSCII), the set of characters
 
 ## Samples
 
@@ -55,17 +64,24 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [PETSCII screen dump](../p/petscii-screen-dump.md)
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. Each kind has one byte per place for the sign and one for its colour.
+
+- PETSCII Editor, one file: signs at 2, background at 1,003, colours at 1,026.
+- PETSCII Editor, two files: after a load address (2 bytes) `.scr` has the signs and `.col` the colours.
+- PetDraw64: background at 3, signs at 5, colours at 1,029.
+- PETSCII BOT: colours first, then signs.
+- C64 OS: signs at 55, colours at 1,055, background at 2,056, then the shapes of the characters.
 
 ## Open questions and notes
 
-None recorded yet.
+- These are several formats on one page. They could be split.
 
 ## Sources
 
 - Date: no source
 - [recoil: `recoil.fu` line 11603](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L11603)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)

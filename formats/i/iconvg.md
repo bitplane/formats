@@ -4,9 +4,9 @@ name: "IconVG"
 also_known_as: []
 kinds: ["vector"]
 extensions: ["ivg"]
-mime_types: ["image/ivg"]
+mime_types: ["image/x-iconvg"]
 platforms: []
-developers: []
+developers: ["Google"]
 first_released: "<=2021"
 date_basis: "sourced"
 registry_ids:
@@ -16,35 +16,34 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # IconVG
 
-IconVG is a vector graphics format designed to be used for icons and similar things. It is associated with Google. As of 2021-06, it is a work in progress.
+IconVG is a compact format for simple drawings such as icons and logos. It comes from Google.
 
 ## How to recognise it
 
-Based on draft information, files begin with bytes `0x89 'I' 'V' 'G'`.
+Extension `.iconvg` or `.ivg`. Files begin with `8A 49 56 47` or `89 49 56 47`; the last three bytes are `IVG`.
 
 ## Versions and variants
 
-None recorded yet.
+Files of the first version begin with `89 49 56 47`, and those of the newer one with `8A 49 56 47`. The older form is obsolete (IconVG project).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| google/iconvg | decodes the picture |
+| [IconVG](https://github.com/google/iconvg) (C, Go) | the makers' library; reads the format |
+| [the first Go package](https://pkg.go.dev/golang.org/x/exp/shiny/iconvg) | reads and writes the older form |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-### More links
-
-- <https://github.com/google/iconvg>
+- [IconVG specification](https://github.com/google/iconvg/blob/main/spec/iconvg-spec.md)
 
 ## Samples
 
@@ -52,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [IconVG](https://github.com/google/iconvg), open source; writes the format
 
 ## Related formats
 
@@ -60,7 +59,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+See the specification. It is a binary list of drawing commands, not text like SVG.
 
 ## Open questions and notes
 
@@ -71,3 +70,5 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/IconVG>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/IconVG), CC0
 - <https://github.com/google/iconvg>
+- [IconVG](https://github.com/google/iconvg)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (IconVG vector graphics)

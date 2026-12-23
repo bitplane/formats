@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["icn"]
 mime_types: []
 platforms: ["FM Towns"]
-developers: []
+developers: ["Fujitsu"]
 first_released: "~1989"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["fmTownsIcons"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["date", "specification"]
 ---
 
 # ICN (FM Towns)
@@ -40,23 +40,15 @@ Names other tools give it: `Towns OS Icon (ICNFILE)`, `Towns OS Icon`, `deark: f
 
 ## Versions and variants
 
-None recorded yet.
+Three kinds are known; see the signatures above.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture: two layouts; uses a standard palette, "which isn't ideal in all cases" |
+| deark | decodes the picture: two layouts, with a standard set of colours that is not always right |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [FM Towns Free Software Collection 11](https://archive.org/details/fm-towns-free-software-collection-11) → TAROPYON/MISC/DEVTOOL/ICNDAT/ - ICN utilities, with source code
-- [FM Towns Free Software Collection 5](https://archive.org/details/fm-towns-free-software-collection-5) → FREESOFT.BIN → fb386/icnmerge - A utility to combine ICN files (Japanese)
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
@@ -74,7 +66,7 @@ ICNFILE:
 
 ## Original software
 
-None recorded yet.
+- [FM Towns Free Software Collection 11](https://archive.org/details/fm-towns-free-software-collection-11), archive.org: `ICNDAT`, tools with source code
 
 ## Related formats
 

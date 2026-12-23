@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # C64 Hireslace Editor
 
-No description yet.
+A picture for the Commodore 64 made of two fine images shown in turn, so that their colours mix.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The file has exactly 32,770 bytes. The extension is `.hle`.
 
 ## Versions and variants
 
-None recorded yet.
+One version is known.
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeHle`
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Vertical Hires Interlace Editor](../c/c64-vertical-hires-interlace-editor.md): the same idea
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The pixels of the two images start at 2 and 24,578, and their tables with two colours per square at 8,194 and 16,386. Each has 320 × 200 pixels.
 
 ## Open questions and notes
 
@@ -68,3 +68,4 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 11041](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L11041)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)

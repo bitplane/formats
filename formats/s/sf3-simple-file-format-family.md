@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["sf3"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Shirakumo"]
 first_released: "~2019"
 date_basis: "estimate, with a sourced limit of <=2019"
 registry_ids:
@@ -16,54 +16,57 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date"]
 ---
 
 # SF3 (Simple File Format Family)
 
-No description yet.
+A family of simple file formats by the Shirakumo collective. One member holds a picture. The others hold sound, 3D models, tables, text, drawings and more.
 
 ## How to recognise it
 
-Not recorded yet.
+Files start with `81 53 46 33 00 E0 D0 0D 0A 0A`. The next byte is the kind of file: 3 means a picture, 9 a drawing.
 
 ## Versions and variants
 
-None recorded yet.
+The specification lists nine kinds: archive, audio, image, log, model, physics model, table, text and vector graphic.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ImageMagick | reads and writes |
+| ImageMagick | reads and writes the picture kind |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://imagemagick.org/script/formats.php>
+- [Specification](https://codeberg.org/shirakumo/sf3/raw/branch/master/specification.mess) (source text), and [as a web page](https://shirakumo.github.io/sf3/)
+- [Source repository](https://codeberg.org/shirakumo/sf3), which moved there from GitHub in August 2025
 
 ## Samples
 
-None recorded yet.
+- [Sample files in the repository](https://codeberg.org/shirakumo/sf3/src/branch/master/samples)
 
 ## Original software
 
-None recorded yet.
+The project lists its own libraries: [libsf3](https://shirakumo.org/docs/libsf3) (C) and [cl-sf3](https://shirakumo.org/docs/cl-sf3) (Common Lisp).
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+Low byte first. After the 10-byte signature come the kind, a CRC32 checksum and a zero byte. The picture header at 16 has the width, height and depth, 32 bits each, then a byte for the channels and a byte for the number type. Channels can be grey, RGB or CMYK, in several orders, with or without alpha. The numbers can be whole or floating point. The pixels follow with no packing.
 
 ## Open questions and notes
 
-None recorded yet.
+- No date was found. The licence file in the repository was last changed in July 2023.
 
 ## Sources
 
 - Date: <https://github.com/Shirakumo/sf3>
+- <https://codeberg.org/shirakumo/sf3>
+- [ImageMagick: `coders/sf3.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/sf3.c)

@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["spp"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Serif"]
 first_released: "1999"
 date_basis: "sourced"
 registry_ids:
@@ -16,30 +16,35 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["specification", "reverse engineering"]
 ---
 
 # Serif PhotoPlus
 
-PhotoPlus released by Serif was a Windows raster graphic editing software. (source: <https://en.wikipedia.org/wiki/Serif_PhotoPlus>) PhotoPlus's native file format was .SPP. (source: <https://community.serif.com/appresources/hpx6/tutorials/en-gb/photoplus.htm#help/exporting_to_another_file_format.htm>) (source: <https://web.archive.org/web/20071110025617/http://www.serif.com/community/pdfs/PhotoPlus5.pdf>) Serif replaced the software with the new [Affinity](../a/affinity-photo.md) software line which is incompatible with "Plus" formats. (source: <https://forum.affinity.serif.com/index.php?/topic/29606-affinity-does-not-read-or-understand-native-photoplus-spp-files/>) (source: <https://forum.affinity.serif.com/index.php?/topic/21473-open-drawplusphotoplus-files-and-export-to-smf/>)
+The picture format of PhotoPlus, a Windows paint program by Serif. PhotoPlus has been replaced by [Affinity Photo](../a/affinity-photo.md), which cannot open these files.
 
 ## How to recognise it
 
-Not recorded yet.
+| Version | Start of the file | Mark |
+|---|---|---|
+| 5 to X2 | `D0 CF 11 E0 A1 B1 1A E1` | an OLE2 file with a part named `SCFFPreview` |
+| X3 and later | `50 4B 03 04` | a ZIP file with parts such as `Document.xml`, `Flattened.png` and `Preview.jpg` |
+
+From PRONOM and TrID.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
+| Kind | Written by | PRONOM |
 |---|---|---|
-| Serif PhotoPlus Image | 5-X2 | [fmt/1517](https://pronom.nationalarchives.gov.uk/fmt/1517) |
-| Serif PhotoPlus Image | X3 Onwards | [fmt/1518](https://pronom.nationalarchives.gov.uk/fmt/1518) |
+| OLE2 | versions 5 (1999) to X2 (2007) | [fmt/1517](https://pronom.nationalarchives.gov.uk/fmt/1517) |
+| ZIP with XML | versions X3 (2009) to X8 (2015) | [fmt/1518](https://pronom.nationalarchives.gov.uk/fmt/1518) |
+
+The years are from Wikipedia.
 
 ## What opens it
 
-No open reader for the full picture was found.
+No open program that reads the full picture was found. In the later kind, unpacking the ZIP file gives a flattened PNG and a preview JPEG.
 
 ## Documentation
 
@@ -47,7 +52,7 @@ No open reader for the full picture was found.
 
 ### More links
 
-- [Serif PhotoPlus | Wikipedia](https://en.wikipedia.org/wiki/Seri_PhotoPlus)
+- [Serif PhotoPlus | Wikipedia](https://en.wikipedia.org/wiki/Serif_PhotoPlus)
 - [Serif PhotoPlusX4 DVD](https://archive.org/details/dvdrom-photoplus-x4)
 - [Serif PhotoPlus SE download](https://web.archive.org/web/20090527191614/http://www.freeserifsoftware.com/software/photoplus/default.asp)
 - [Sample Files](https://github.com/thorsted/pronom-research-week/tree/master/Serif/Samples/PhotoPlus)
@@ -64,7 +69,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Serif DrawPlus](../d/drawplus.md): a drawing program by the same maker
 
 ## Technical specification
 
@@ -88,3 +93,5 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Serif_PhotoPlus), CC0
 - <https://pronom.nationalarchives.gov.uk/fmt/1517>
 - <https://archive.org/details/serif-photo-plus-6>
+- <https://en.wikipedia.org/wiki/Serif_PhotoPlus>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html)

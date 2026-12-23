@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # Sharp GPB
 
-No description yet.
+XnView lists this format as "Sharp GPB". Nothing else about it was found, not even which Sharp device or program made it.
 
 ## How to recognise it
 
@@ -30,7 +30,7 @@ Not recorded yet.
 
 ## Versions and variants
 
-None recorded yet.
+Not known.
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found. [NConvert's page](https://www.xnview.com/en/nconvert/) has the only mention.
 
 ## Samples
 
@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
@@ -63,6 +63,7 @@ Not written yet.
 ## Open questions and notes
 
 - no description or other reader found in the surveyed tools' lists
+- Searched: the tools surveyed for this collection, TrID, PRONOM and the web.
 
 ## Sources
 

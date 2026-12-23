@@ -7,8 +7,8 @@ extensions: ["fed"]
 mime_types: []
 platforms: ["Commodore 64"]
 developers: []
-first_released: "1989"
-date_basis: "sourced"
+first_released: "~1989"
+date_basis: "unsourced estimate"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # C64 FLI Editor
 
-No description yet.
+A picture from FLI Editor, an early program for a trick that shows more colours on the Commodore 64.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The file has exactly 17,665 bytes. The extension is `.fed`.
 
 ## Versions and variants
 
-None recorded yet.
+One version is known.
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeFed`
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [FLI](../f/flexible-line-interpretation.md): the trick that it uses, new colours for each line
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. After the load address (2 bytes) come lists for each line, one with the background and one for the colours at the left edge. At 258 is a table with a colour for each square, at 1,282 eight tables of 1,024 bytes with two more colours for each line, and at 9,474 the pixels, 2 bits each. The picture shows 148 × 200 pixels.
 
 ## Open questions and notes
 
@@ -66,5 +66,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: <https://csdb.dk/release/?id=222856>
+- Date: no source that could be opened; the first survey named <https://csdb.dk/release/?id=222856>, a site that refuses automated readers
 - [recoil: `recoil.fu` line 11134](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L11134)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)

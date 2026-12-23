@@ -7,8 +7,8 @@ extensions: ["het"]
 mime_types: []
 platforms: ["Commodore 64"]
 developers: []
-first_released: "1991"
-date_basis: "sourced"
+first_released: "~1991"
+date_basis: "unsourced estimate"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["hiresEditor"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # C64 Hires-Editor
 
-No description yet.
+A picture from Hires-Editor, a drawing program for the Commodore 64. It is fine, but each square of 8 × 8 pixels has only two colours.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The extension is `.het`. RECOIL knows plain files of 9,026, 9,217, 9,218 and 9,346 bytes for this layout; Hires-Editor makes the second size.
 
 ## Versions and variants
 
-None recorded yet.
+One version is known.
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeDd`
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Advanced Art Studio](../a/advanced-art-studio.md): another drawing program for this computer
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. After the load address (2 bytes) come 1,000 bytes with two colours for each square, and at 1,026 the pixels, one bit each. The picture has 320 × 200 pixels. RECOIL also tries files of other sizes as packed ones.
 
 ## Open questions and notes
 
@@ -66,5 +66,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: <https://csdb.dk/release/?id=7135>
+- Date: no source that could be opened; the first survey named <https://csdb.dk/release/?id=7135>, a site that refuses automated readers
 - [recoil: `recoil.fu` line 10732](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10732)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)

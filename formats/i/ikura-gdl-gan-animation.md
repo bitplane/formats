@@ -16,33 +16,33 @@ registry_ids:
   loc: []
   dexvert: ["ikuraGAN"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # Ikura GDL GAN animation
 
-No description yet.
+Animations from games made with IKURA GDL, a Japanese system for story games.
 
 ## How to recognise it
 
-Names other tools give it: `archive:Ikura.GanOpener`.
+Files begin with `GANM0100` (GARbro).
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GARbro | unpacks the pictures inside: opened as an archive of frames |
+| GARbro (C#) | takes the pictures out |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found yet.
 
 ## Samples
 
@@ -50,7 +50,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From GARbro: little-endian. The number of pictures is at offset 12. A list from offset 8,208 gives 16 bytes for each: a number, the picture it is based on, and its place and length. The pictures have 3 bytes per pixel and are packed.
 
 ## Open questions and notes
 
@@ -67,4 +67,4 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- `sources/p3/garbro/repo/out/Ikura_ArcGAN.cs` (survey file; public link needed) (github.com/morkt/GARbro)
+- [GARbro](https://github.com/morkt/GARbro), `Ikura/ArcGAN.cs`

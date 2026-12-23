@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # C64 MUIFLI Editor
 
-No description yet.
+Two MUFLI pictures for the Commodore 64 in one file. They are shown in turn, so that their colours mix.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The file has exactly 44,034 bytes. The extension is `.mui`.
 
 ## Versions and variants
 
-None recorded yet.
+One version is known.
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeMui`
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [MUFLI Editor](../c/c64-mufli-editor.md): the single picture
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The first picture is stored as in a MUFLI file. The second is in two pieces, at 32,770 and 22,018. Both show 296 × 200 pixels.
 
 ## Open questions and notes
 
@@ -68,3 +68,4 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 12356](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L12356)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)

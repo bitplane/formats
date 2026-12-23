@@ -6,7 +6,7 @@ kinds: ["icon or cursor"]
 extensions: ["icl"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Paul Traver"]
 first_released: "1995"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Icon library (Easy Icons)
@@ -32,7 +32,7 @@ Not recorded yet.
 
 ## Versions and variants
 
-None recorded yet.
+The file has the version of the program in it; 3.01 and 3.07 are known (ArchiveTeam wiki).
 
 ## What opens it
 
@@ -79,8 +79,6 @@ None recorded yet.
 None recorded yet.
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["icdrawIcon"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # ICDRAW icon
@@ -34,22 +34,20 @@ Names other tools give it: `ICDRAW group icon bitmap`, `ICDRAW single icon bitma
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | Kind | Size | Source |
+|---|---|---|---|
+| `.ibi` | one icon | 704 or 1,600 bytes | RECOIL |
+| `.ib3` | group of icons | 704 or 1,600 bytes | RECOIL |
+
+PRONOM: fmt/1792 and fmt/1793 (from dexvert).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: header ICB, 32 by 32 |
+| RECOIL | decodes the first picture; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [ICDRAW](http://cd.textfiles.com/suzybatari1/falcon/icdraw14/)
 
 ## Documentation
 
@@ -62,7 +60,7 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- [ICDRAW 1.4](http://cd.textfiles.com/suzybatari1/falcon/icdraw14/), Atari Falcon; writes the format
 
 ## Related formats
 
@@ -70,7 +68,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: big-endian. The width and height (always 32) are at offsets 8 and 10. The picture starts at offset 64, with 16 colours in four bitplanes. The colours are the computer's usual ones.
 
 ## Open questions and notes
 

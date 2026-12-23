@@ -7,8 +7,8 @@ extensions: ["cgx"]
 mime_types: []
 platforms: ["Commodore 64"]
 developers: []
-first_released: "?1986"
-date_basis: "unsourced estimate"
+first_released: "<=2023"
+date_basis: "sourced"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # C64 Commodore Grafix
 
-No description yet.
+A set of one or more pictures for the Commodore 64 from the program Commodore Grafix, stored in a RIFF file.
 
 ## How to recognise it
 
-Not recorded yet.
+The file starts with `RIFF`, with `CGFX` at offset 8. The extension is `.cgx`.
 
 ## Versions and variants
 
-None recorded yet.
+One version is known.
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeCgx`
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [KoalaPainter](../k/koalapainter.md): the same mode of the computer, without the trick
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The file is made of RIFF parts. `META` is skipped. `FRMT` has 12 bytes: how many frames there are down and across, the size of a frame in squares of 8 × 8 pixels, and the mode. `DATA` holds the frames. Each has 8 bytes of pixels per square, then one byte with two colours per square, one more colour per square, and at the end the background and one more byte. RECOIL reads only mode 4, the multicolour mode, and joins the frames to one picture.
 
 ## Open questions and notes
 
@@ -66,5 +66,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [RECOIL news](https://recoil.sourceforge.net/news.html) (reads it since version 6.4.0, 30 October 2023)
 - [recoil: `recoil.fu` line 11643](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L11643)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)

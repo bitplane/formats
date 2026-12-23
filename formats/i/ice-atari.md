@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["iceStar"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # ICE (Atari)
@@ -32,25 +32,26 @@ Formats:
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The first byte is the number of the mode.
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | Name | Source |
+|---|---|---|
+| `.icn` | ICE CIN | ArchiveTeam wiki |
+| `.imn` | ICE MIN | ArchiveTeam wiki |
+| `.ipc` | ICE PCIN | ArchiveTeam wiki |
+| `.ip2` | ICE PCIN+ | ArchiveTeam wiki |
+
+Each has several modes. RECOIL tells them apart by the first byte of the file.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: .icn, .imn, .ipc and .ip2 |
+| RECOIL | decodes the picture; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
@@ -62,7 +63,7 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -70,7 +71,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: a mode byte, the colours, and then one or two sets of character shapes. The shapes are shown in a fixed order, so the file has no list of characters. Most modes show two pictures in turn, to get more colours.
 
 ## Open questions and notes
 

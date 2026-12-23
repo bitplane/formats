@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["tex", "tbn"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Croteam"]
 first_released: "2001"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["croteamTextureFile"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["original software"]
 ---
 
 # Serious Engine texture file
@@ -41,13 +41,18 @@ Names other tools give it: `Croteam texture file`, `Croteam texture Min`, `Crote
 
 ## Versions and variants
 
-None recorded yet.
+| Version number | Seen in |
+|---|---|
+| 3 | some files of a Serious Sam demo |
+| 4 | most files |
+
+From the wiki.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| wuimg | decodes the picture: Croteam textures, frames and all |
+| wuimg | reads version 4 and all its frames; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -56,7 +61,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Serious Engine, at GitHub](https://github.com/Croteam-official/Serious-Engine) (e.g., [Texture.cpp](https://github.com/Croteam-official/Serious-Engine/blob/master/Sources/Engine/Graphics/Texture.cpp))
-- [wuimg](https://codeberg.org/kaleido/wuimg)
 
 ## Documentation
 
@@ -77,11 +81,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+Low byte first. After `TVER`, the version and `TDAT` come seven 32-bit numbers: flags, width, height, an unknown one, a shift and the number of frames, and then a four-letter mark. The stored width and height are divided by two as many times as the shift says. The pixels start at 40, frame after frame, as RGB or RGBA with 8 bits each. An animation part named `ANIM` can follow. The layout is from [wuimg: `src/lib/croteam.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/croteam.c#L70).
 
 ## Open questions and notes
 

@@ -16,33 +16,33 @@ registry_ids:
   loc: []
   dexvert: ["iffChunkyBitmap"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "specification", "original software"]
 ---
 
 # IFF Chunky bitmap (CIFF)
 
-No description yet.
+An Amiga picture format in which each pixel has its own bytes, unlike the usual ILBM format. The program that made it was not found.
 
 ## How to recognise it
 
-Names other tools give it: `IFF Chunky bitmap`.
+Files begin with `FORM`, with `CHKYCHHD` at offset 8 (TrID, from 6 files).
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| wuimg | decodes the picture: listed as "IFF Chunky" |
+| wuimg | decodes the picture |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found yet.
 
 ## Samples
 
@@ -50,15 +50,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
-None recorded yet.
+- [ILBM](../i/ilbm.md): the usual Amiga format
 
 ## Technical specification
 
-Not written yet.
+An IFF file with a header `CHHD` and the picture in `CBDY` (TrID and wuimg).
 
 ## Open questions and notes
 
@@ -68,3 +68,4 @@ None recorded yet.
 
 - Date: no source
 - [wuimg: `src/auto.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/auto.c)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (IFF Chunky bitmap)

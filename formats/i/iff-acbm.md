@@ -11,38 +11,38 @@ first_released: "~1986"
 date_basis: "unsourced estimate"
 registry_ids:
   just_solve: ""
-  pronom: []
+  pronom: ["x-fmt/301"]
   wikidata: []
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # IFF ACBM (continuous bitmap)
 
-No description yet.
+ACBM is a kind of [ILBM](../i/ilbm.md) made for programs in AmigaBASIC. It keeps the picture in the same order as the computer's memory, so that a program can load it fast.
 
 ## How to recognise it
 
-Not recorded yet.
+Files begin with `FORM`, with `ACBM` at offset 8. PRONOM: [x-fmt/301](https://pronom.nationalarchives.gov.uk/x-fmt/301).
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: its own case in the IFF decoder |
+| RECOIL | decodes the picture; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- The ArchiveTeam wiki has a short note under [ILBM](http://fileformats.archiveteam.org/wiki/ILBM)
 
 ## Samples
 
@@ -50,15 +50,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
-None recorded yet.
+- [ILBM](../i/ilbm.md): the main format
 
 ## Technical specification
 
-Not written yet.
+The same as ILBM, except for the name and the picture data. The data is in a chunk named `ABIT`, with one whole bitplane after another and no packing (ArchiveTeam wiki, for the order).
 
 ## Open questions and notes
 
@@ -68,3 +68,4 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 15935](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L15935)
+- [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ILBM)

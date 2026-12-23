@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # C64 Super Hires Studio
 
-No description yet.
+A detailed picture for the Commodore 64. Movable objects (sprites) lie over the middle of the picture and add colours there.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The file has exactly 14,338 bytes. The extension is `.shs`.
 
 ## Versions and variants
 
-None recorded yet.
+One version is known.
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeShs`
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Super Hires Editor](../c/c64-super-hires-editor.md): a similar format
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. After the load address (2 bytes) come the pixels, 320 × 200 with one bit each. Two layers of sprites are at 8,194 and 10,242 and cover 96 × 168 pixels, with a colour for each sprite column at 8,002 and 8,006. The table with two colours per square is at 13,314.
 
 ## Open questions and notes
 
@@ -68,3 +68,4 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 11921](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L11921)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)

@@ -6,7 +6,7 @@ kinds: ["camera raw"]
 extensions: ["sti"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Sinar"]
 first_released: "~1998"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,34 +16,34 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software", "reverse engineering", "specification"]
 ---
 
 # Sinar CaptureShop STI
 
-No description yet.
+A raw picture format from CaptureShop, the program for Sinar camera backs.
 
 ## How to recognise it
 
-Not recorded yet.
+No signature was found in the sources read.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ImageMagick | reads, with conditions |
-| LibRaw | decodes the picture |
+| ImageMagick | lists `.sti` as a raw format and passes it to its raw library; no writing |
+| LibRaw | supports several Sinar backs; `.sti` is not named in its source |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://imagemagick.org/script/formats.php>
+None found. ImageMagick's [list of raw formats](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/dng.c) gives the name.
 
 ## Samples
 
@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [TIFF](../t/tiff.md): LibRaw reads some Sinar files through TIFF tags. Whether `.sti` files are among them was not found.
 
 ## Technical specification
 
@@ -63,9 +63,11 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- The same extension is used for StarOffice presentation templates and SampleTank data, says FileInfo.
 
 ## Sources
 
 - Date: no source
 - [libraw](https://github.com/LibRaw/LibRaw)
+- [ImageMagick: `coders/dng.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/dng.c)
+- <https://fileinfo.com/extension/sti>

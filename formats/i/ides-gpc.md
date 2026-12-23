@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["gpc"]
 mime_types: []
-platforms: []
+platforms: ["PC-98"]
 developers: []
 first_released: "~1997"
 date_basis: "unsourced estimate"
@@ -16,34 +16,36 @@ registry_ids:
   loc: []
   dexvert: ["idesGPC"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # IDES GPC
 
-No description yet.
+A picture format from computer games for the Japanese PC-98 computers. IDES is the name of a game maker.
 
 ## How to recognise it
 
-Names other tools give it: `IDES GPC Image`, `image:Adv98.GpcFormat`.
+Files begin with `PC98` (GARbro).
+
+Names other tools give it: `IDES GPC Image`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GARbro | decodes the picture: its source unpacks the pixels |
-| wuimg | decodes the picture: a second decoder; its author notes one game file that comes out wrong |
+| GARbro (C#) | decodes the picture |
+| wuimg | decodes the picture; its author notes one game file that comes out wrong |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found yet.
 
 ## Samples
 
@@ -51,7 +53,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -59,7 +61,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From GARbro: little-endian. The header has the line order at offset 16 and the places of the colours and the picture at offsets 20 and 24. There are 16 colours in four bitplanes, packed with bit masks that mark which bytes are stored.
 
 ## Open questions and notes
 
@@ -68,5 +70,5 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- `sources/p3/garbro/repo/out/Adv98_ImageGPC.cs` (survey file; public link needed) (github.com/morkt/GARbro)
 - [wuimg: `src/lib/pc98.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/pc98.c)
+- [GARbro](https://github.com/morkt/GARbro), `Adv98/ImageGPC.cs`

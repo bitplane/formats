@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["sgi", "bw", "rgb", "rgba"]
 mime_types: []
-platforms: []
+platforms: ["SGI IRIX"]
 developers: ["Paul Haeberli"]
 first_released: "~1986"
 date_basis: "unsourced estimate"
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["sgi"]
 opened_by: "library"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: ["date"]
 ---
 
 # SGI (image file format)
@@ -26,23 +26,23 @@ SGI image (also known as IRIS, and sometimes called RGB or Irix RGB) is a raster
 
 ## How to recognise it
 
-Files begin with bytes `01 DA`.
-
-Names other tools give it: `SGI image data`, `piped sgi sequence (sgi_pipe)`, `deark: sgiimage`, `SGI RGB :sgi:`.
+Files start with `01 DA`. The next byte is 0 for plain or 1 for run-length coding, and the one after is the number of bytes for each value, 1 or 2.
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Specification | Year |
+|---|---|
+| 0.95 | 1995 |
+| 0.97 (draft) | 1996 |
+| 1.00 | 1996 |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| Silicon Graphics Image | not given | [x-fmt/140](https://pronom.nationalarchives.gov.uk/x-fmt/140) |
+The years are from Wikipedia. PRONOM lists it as [x-fmt/140](https://pronom.nationalarchives.gov.uk/x-fmt/140).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow | reads and writes |
+| Pillow | reads both kinds; writes only without packing |
 | ImageMagick | reads and writes |
 | image-extras | reads |
 | netpbm sgitopnm | decodes the picture |
@@ -70,11 +70,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): pnmtosgi, sgitopnm
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick) (format named "SGI")
-- [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer)
 - [libimage](http://svn.osgeo.org/grass/grass/branches/releasebranch_5_5/src.contrib/CERL/SGI/libimage/)
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
@@ -99,7 +95,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
@@ -129,6 +125,7 @@ The following image types are supported:
 ## Open questions and notes
 
 - Pillow writes only uncompressed files
+- The year 1986 is an estimate. No year before 1995 was found on Paul Bourke's pages, on Wikipedia or in the Encyclopedia of Graphics File Formats.
 
 ## Sources
 
@@ -141,3 +138,5 @@ The following image types are supported:
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 408
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 705
 - [pillow: `src/PIL/SgiImagePlugin.py`](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/SgiImagePlugin.py)
+- <https://en.wikipedia.org/wiki/Silicon_Graphics_Image>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html)

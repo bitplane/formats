@@ -6,7 +6,7 @@ kinds: ["camera raw"]
 extensions: ["iiq", "tif"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Phase One"]
 first_released: "~2004"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # IIQ
@@ -28,15 +28,7 @@ There are two variations on the format: a lossless IIQ Large format, and an IIQ 
 
 ## How to recognise it
 
-Since IIQ Raw is structurally identical to a TIFF, magic-based identification tools like Unix file and Apache Tika identify these files as `image/tiff`. Exiftool is able to correctly identify the format: 
-
-`
-
-<File:FileType>IIQ</File:FileType>
-
-<File:MIMEType>image/x-raw</File:MIMEType>
-
-`
+A TIFF file with `IIIICwaR` at offset 8 (TrID, from 15 files). ExifTool also recognises the format.
 
 ## Versions and variants
 
@@ -86,7 +78,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+A TIFF file. The real picture is in the camera maker's own field (MakerNote). A program that does not know it shows only a smaller picture (ArchiveTeam wiki).
 
 ## Open questions and notes
 
@@ -98,3 +90,4 @@ Not written yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/IIQ), CC0
 - [libraw](https://github.com/LibRaw/LibRaw)
 - <https://pillow.readthedocs.io/en/latest/handbook/third-party-plugins.html>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Intelligent Image Quality - Phase One RAW image)

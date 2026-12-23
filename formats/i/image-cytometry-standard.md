@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Image Cytometry Standard
@@ -37,20 +37,19 @@ As PRONOM lists them:
 | Image Cytometry Standard | 1 | [fmt/577](https://pronom.nationalarchives.gov.uk/fmt/577) |
 | Image Cytometry Standard | 2 | [fmt/578](https://pronom.nationalarchives.gov.uk/fmt/578) |
 
+| Version | Files | Source |
+|---|---|---|
+| 1.0 | `.ics` with a text description and `.ids` with the pixels | Bio-Formats |
+| 2.0 | one `.ics` file with both | Bio-Formats |
+
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Bio-Formats | decodes the picture: its source reads the pixels |
+| [libics](http://libics.sourceforge.net/) | the reference library |
+| Bio-Formats | reads and writes |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [libics](http://libics.sourceforge.net/)
-- [Bio-Formats](http://www.openmicroscopy.org/site/products/bio-formats)
 
 ## Documentation
 
@@ -59,6 +58,8 @@ Not all of these have been checked against the table above.
 - [Wikipedia article](https://en.wikipedia.org/wiki/Image_Cytometry_Standard)
 - [Original proposal for ICS](http://onlinelibrary.wiley.com/doi/10.1002/cyto.990110502/abstract)
 
+- [Bio-Formats: ICS](https://bio-formats.readthedocs.io/en/stable/formats/ics.html)
+
 ## Samples
 
 - [libics](http://libics.sourceforge.net/) → test/*
@@ -66,7 +67,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [libics](http://libics.sourceforge.net/), open source; writes the format
 
 ## Related formats
 
@@ -74,7 +75,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+The description is plain text and begins with `ics_version` (TrID). It gives the sizes, the kind of numbers and the packing.
 
 ## Open questions and notes
 
@@ -84,4 +85,5 @@ None recorded yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/Image_Cytometry_Standard>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Image_Cytometry_Standard), CC0
-- `sources/p3/bf/ICSReader.java` (survey file; public link needed) (github.com/ome/bioformats)
+- [Bio-Formats: ICS](https://bio-formats.readthedocs.io/en/stable/formats/ics.html)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Image Cytometry Standard)

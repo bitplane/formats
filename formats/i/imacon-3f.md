@@ -6,7 +6,7 @@ kinds: ["camera raw"]
 extensions: ["fff"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Imacon", "Hasselblad"]
 first_released: "~2001"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # Imacon 3F
@@ -74,11 +74,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Hasselblad 3FR](../h/hasselblad-3fr.md): the later format
 
 ## Technical specification
 
-Not written yet.
+Based on TIFF. Tag 46275 in the first part of the file marks it as 3F (ArchiveTeam wiki).
 
 ## Open questions and notes
 

@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # C64 Flimatic
 
-No description yet.
+A picture from Flimatic, a drawing program for the Commodore 64.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The extension is `.flm`. A plain file has 17,410 bytes.
 
 ## Versions and variants
 
-None recorded yet.
+Plain and packed files both exist, with the same extension.
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeFlm`
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [FLI](../f/flexible-line-interpretation.md): the trick that it uses, new colours for each line
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. A plain file has a table with a colour for each square, at 1,026 eight tables of 1,024 bytes with two more colours for each line, and at 9,218 the pixels. The background is at 17,281. A packed file is read from its end to its start: the last byte is a mark, and a marked place holds a length and a value. If the first 1,000 bytes are all zero after unpacking, RECOIL shows 296 × 200 pixels with two colours per group of 8, else 148 × 200 with 2 bits each.
 
 ## Open questions and notes
 
@@ -68,3 +68,4 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 11227](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L11227)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)

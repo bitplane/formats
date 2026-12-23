@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["idw"]
 mime_types: []
-platforms: ["Macintosh"]
-developers: []
+platforms: ["Windows", "Macintosh"]
+developers: ["Aldus"]
 first_released: "1992"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["specification", "samples", "reverse engineering"]
 ---
 
 # IDW (IntelliDraw)
@@ -61,9 +61,8 @@ None recorded yet.
 
 ## Original software
 
-- Aldus IntelliDraw 2.0 (1993); Windows 16-bit; full program
-- Where: Aldus Intellidraw 2.0 (1993) on archive.org
-- Best starting point available: a program that writes it
+- [Aldus IntelliDraw 2.0](https://archive.org/details/disk-2_202104) (1993), Windows, archive.org; writes the format
+- [Aldus IntelliDraw 1.0](https://winworldpc.com/product/intellidraw/10), WinWorld
 
 ## Related formats
 
@@ -75,10 +74,11 @@ Not written yet.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #933 (Legacy DOS/Windows/Amiga vector editors (KwikDraw, WinDraw, PWDraw, Professional Draw, Pro)
+None recorded yet.
 
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/IDW_(IntelliDraw)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/IDW_(IntelliDraw)), CC0
 - <https://archive.org/details/disk-2_202104>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Aldus IntelliDraw Drawing)

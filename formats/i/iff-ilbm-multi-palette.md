@@ -16,33 +16,38 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # IFF ILBM multi-palette (PCHG, CTBL, Dynamic HiRes)
 
-No description yet.
+Amiga pictures that change their colours from line to line, to show more colours at once. They are [ILBM](../i/ilbm.md) files with one extra chunk.
 
 ## How to recognise it
 
-Not recorded yet.
+An ILBM file with a chunk `PCHG`, `CTBL` or `BEAM`.
 
 ## Versions and variants
 
-None recorded yet.
+| Chunk | Name | Source |
+|---|---|---|
+| `CTBL`, with `DYCP` | NewTek Dynamic HAM | ArchiveTeam wiki, TrID |
+| `BEAM` | the same layout as `CTBL` | RECOIL |
+| `PCHG` | Palette Changes | ArchiveTeam wiki, TrID |
+| `SHAM` | [Sliced HAM](../i/iff-ilbm-sham.md) | ArchiveTeam wiki |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: goes to the IFF decoder; colour changes for each line are handled there |
+| RECOIL | decodes the picture; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+None found yet.
 
 ## Samples
 
@@ -50,15 +55,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
-None recorded yet.
+- [ILBM](../i/ilbm.md): the file format
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: `CTBL` has the same number of colours for every line, with 2 bytes each. `PCHG` lists only the changes.
 
 ## Open questions and notes
 
@@ -68,3 +73,5 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 15935](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L15935)
+- [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ILBM)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (IFF Newtek Dynamic HAM bitmap)

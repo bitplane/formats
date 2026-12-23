@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["ssb"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # Sinbad Slideshow
@@ -30,25 +30,19 @@ Files are exactly 32768 bytes long.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: 32,768 bytes, 16 colours |
+| RECOIL | reads; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-None found yet.
+None found. The layout comes from RECOIL.
 
 ## Samples
 
@@ -60,18 +54,19 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [DEGAS](../d/degas-image.md): the same screen layout with a header
 
 ## Technical specification
 
-Not written yet.
+A plain Atari ST screen of 320x200 pixels in 16 colours, 32,000 bytes. The palette of 16 colours follows at 32,000. The use of the last 736 bytes is not known. From [RECOIL's `recoil.fu`, line 12997](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L12997).
 
 ## Open questions and notes
 
-None recorded yet.
+- The program is not in the Atari Forum wiki's list of picture formats.
 
 ## Sources
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Sinbad_Slideshow), CC0
 - [recoil: `recoil.fu` line 12997](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L12997)
+- <https://temlib.org/AtariForumWiki/index.php/ST_Picture_Formats>

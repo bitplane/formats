@@ -16,33 +16,33 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # IFF ILBM SHAM (sliced HAM)
 
-No description yet.
+Sliced HAM is a kind of [HAM](../i/iff-ilbm-ham-ham6.md) picture with 16 new colours on each line. This makes the picture cleaner.
 
 ## How to recognise it
 
-Not recorded yet.
+An ILBM file with a chunk `SHAM`.
 
 ## Versions and variants
 
-None recorded yet.
+RECOIL knows two kinds: with new colours for each line, or for every second line of a picture with twice as many lines.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: goes to the IFF decoder; the colour change for each line is handled there |
+| RECOIL | decodes the picture; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [Wikipedia: Hold-And-Modify](https://en.wikipedia.org/wiki/Hold-And-Modify), about SHAM
 
 ## Samples
 
@@ -50,15 +50,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
-None recorded yet.
+- [IFF ILBM multi-palette (PCHG, CTBL, Dynamic HiRes)](../i/iff-ilbm-multi-palette.md): other formats with the same idea
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: the `SHAM` chunk has two zero bytes and then 32 bytes for each line: 16 colours with 2 bytes each.
 
 ## Open questions and notes
 
@@ -68,3 +68,6 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 15935](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L15935)
+- [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ILBM)
+- [Wikipedia: Hold-And-Modify](https://en.wikipedia.org/wiki/Hold-And-Modify)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (IFF Sliced HAM bitmap)

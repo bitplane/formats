@@ -6,7 +6,7 @@ kinds: ["icon or cursor"]
 extensions: ["ica"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Leonard A. Gray", "Impact Software"]
 first_released: "1991"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["specification"]
 ---
 
 # Icon Manager icon archive
@@ -36,7 +36,10 @@ Newer format files (made by v3.1+) start with ASCII "`IC2`".
 
 ## Versions and variants
 
-None recorded yet.
+| Signature | Versions of Icon Manager | Source |
+|---|---|---|
+| `ICM` | 1.0 to 2.1 | ArchiveTeam wiki |
+| `IC2` | 3.1 and later | ArchiveTeam wiki |
 
 ## What opens it
 
@@ -87,8 +90,6 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
-
 What the ArchiveTeam wiki says:
 
 ### Disambiguation
@@ -104,3 +105,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/Icon_Manager_icon_archive>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Icon_Manager_icon_archive), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Icon Manager Icon Archive)

@@ -7,8 +7,8 @@ extensions: ["ile"]
 mime_types: []
 platforms: ["Commodore 64"]
 developers: []
-first_released: "<=1995"
-date_basis: "sourced"
+first_released: "~1995"
+date_basis: "unsourced estimate"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # C64 Interlaced Logo Editor
 
-No description yet.
+A wide, low picture for the Commodore 64, meant for titles. Two images are shown in turn so that their colours mix.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The file has exactly 4,098 bytes. The extension is `.ile`.
 
 ## Versions and variants
 
-None recorded yet.
+One version is known.
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeIle`
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Centauri Logo-Editor](../c/centauri-logo-editor.md): another format for titles
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. After the load address (2 bytes) comes one image of 320 × 48 pixels, at 2,050 the other, moved by one pixel. Both use the same four colours, whose numbers are at 4,094.
 
 ## Open questions and notes
 
@@ -66,5 +66,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: <https://csdb.dk/release/?id=98590>
+- Date: no source that could be opened; the first survey named <https://csdb.dk/release/?id=98590>, a site that refuses automated readers
 - [recoil: `recoil.fu` line 10588](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10588)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)

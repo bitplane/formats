@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # C64 X-FLI Editor
 
-No description yet.
+A detailed picture from the X-FLI Editor for the Commodore 64. It has new colours on each line, and movable objects (sprites) add three more.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The extension is `.xfl`.
 
 ## Versions and variants
 
-None recorded yet.
+One version is known.
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeXfl`
 
 ## Samples
 
@@ -54,11 +54,12 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [FLI](../f/flexible-line-interpretation.md): the trick that it uses, new colours for each line
+- [Super Hires FLI Editor](../c/c64-super-hires-fli-editor-shf-xl.md): a similar format
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The file is packed and is read from the end to the start, with a mark in the third byte. Unpacked, it has 16,192 bytes: tables of colours for each line, the sprites, and from 8,192 the pixels, one bit each. A list says which colour of a sprite changes on every second line. The picture has 192 × 167 pixels.
 
 ## Open questions and notes
 
@@ -68,3 +69,4 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 12231](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L12231)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)

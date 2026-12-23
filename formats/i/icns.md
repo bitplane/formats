@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["icns"]
 opened_by: "library"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # ICNS
@@ -41,6 +41,14 @@ As PRONOM lists them:
 | Name | Version | PRONOM |
 |---|---|---|
 | Apple Icon Image Format | not given | [fmt/1185](https://pronom.nationalarchives.gov.uk/fmt/1185) |
+
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Mac OS 8.5 | | 16, 32 and 48 pixels, up to full colour | [Wikipedia: Apple Icon Image format](https://en.wikipedia.org/wiki/Apple_Icon_Image_format) |
+| Mac OS X 10.0 | | 128 pixels | [Wikipedia: Apple Icon Image format](https://en.wikipedia.org/wiki/Apple_Icon_Image_format) |
+| Mac OS X 10.5 | | 256 and 512 pixels, as JPEG 2000 or PNG | [Wikipedia: Apple Icon Image format](https://en.wikipedia.org/wiki/Apple_Icon_Image_format) |
+| Mac OS X 10.7 | | 1,024 pixels | [Wikipedia: Apple Icon Image format](https://en.wikipedia.org/wiki/Apple_Icon_Image_format) |
+| Mac OS X 10.8 | | double sizes for sharper screens | [Wikipedia: Apple Icon Image format](https://en.wikipedia.org/wiki/Apple_Icon_Image_format) |
 
 ## What opens it
 
@@ -91,7 +99,7 @@ Some ICNS files contain icons in the form of embedded [PNG](../p/png.md) or [JP2
 
 ## Technical specification
 
-Not written yet.
+Big-endian. `icns`, the length of the file, and then the icons. Each icon has a 4-letter type, its length and its data. The type tells the size and the kind of picture: bitmap, PNG or JPEG 2000 (Wikipedia).
 
 ## Open questions and notes
 
@@ -105,3 +113,4 @@ Not written yet.
 - [dexvert: `src/format/image/icns.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/icns.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 262
 - [image-extras: `src/icns.rs`](https://github.com/image-rs/image-extras/blob/5bd13ba53dc17e0e24af991cca849161427f863a/src/icns.rs)
+- [Wikipedia: Apple Icon Image format](https://en.wikipedia.org/wiki/Apple_Icon_Image_format)

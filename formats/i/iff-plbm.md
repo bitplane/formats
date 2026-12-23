@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["iffPlanarBitmap"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "original software", "reverse engineering"]
 ---
 
 # IFF PLBM (planar bitmap)
 
-No description yet.
+An old Amiga picture format that came before [ILBM](../i/ilbm.md), according to TrID.
 
 ## How to recognise it
 
-Not recorded yet.
+Files begin with `FORM`, with `PLBMBMHD` at offset 8 (TrID, from 20 files).
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
@@ -46,11 +46,11 @@ None found yet.
 
 ## Original software
 
-- Best starting point available: nothing found yet
+None found yet.
 
 ## Related formats
 
-None recorded yet.
+- [ILBM](../i/ilbm.md): the later format
 
 ## Technical specification
 
@@ -58,8 +58,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- an IFF file of type PLBM with the usual BMHD header. RECOIL's IFF reader does not accept that type name
-- the data may be plain ILBM under another name, which would make it very easy
+RECOIL's reader for ILBM does not accept the name `PLBM`. The data may be ILBM under another name, but this was not checked.
 
 ## Sources
 

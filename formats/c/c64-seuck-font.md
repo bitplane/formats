@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["g"]
 mime_types: []
 platforms: ["Commodore 64"]
-developers: []
+developers: ["Sensible Software"]
 first_released: "1987"
 date_basis: "sourced"
 registry_ids:
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples", "original software"]
 ---
 
 # C64 SEUCK font
 
-No description yet.
+The letters for a game made with the Shoot-'Em-Up Construction Kit, a program by Sensible Software for making shooting games.
 
 ## How to recognise it
 
-Not recorded yet.
+The file starts `42 00` and has exactly 514 bytes. The extension is `.g`.
 
 ## Versions and variants
 
-None recorded yet.
+One version is known.
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/Shoot-'Em-Up_Construction_Kit>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeG`
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Shoot-'Em-Up Construction Kit](../s/shoot-em-up-construction-kit.md): other files of the same program
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. After the first 2 bytes come 64 characters of 8 × 8 pixels, 8 bytes each. There are no colours.
 
 ## Open questions and notes
 
@@ -68,3 +68,4 @@ None recorded yet.
 
 - Date: <https://en.wikipedia.org/wiki/Shoot-'Em-Up_Construction_Kit>
 - [recoil: `recoil.fu` line 10505](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10505)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)

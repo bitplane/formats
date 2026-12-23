@@ -7,8 +7,8 @@ extensions: ["sh1", "sh2"]
 mime_types: []
 platforms: ["Commodore 64"]
 developers: []
-first_released: "1993"
-date_basis: "sourced"
+first_released: "~1993"
+date_basis: "unsourced estimate"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,21 +16,24 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # C64 Super-hires Editor I / II
 
-No description yet.
+A small, detailed picture for the Commodore 64. Movable objects (sprites) lie on top of the picture and give each square more than its usual two colours.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The extension is `.sh1` or `.sh2`. Plain files have 14,770 bytes.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| I (`.sh1`) | not found | 96 × 168 pixels, with two layers of sprites | [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu) |
+| II (`.sh2`) | not found | 192 × 168 pixels, with one layer | as above |
 
 ## What opens it
 
@@ -42,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeSh1` and `DecodeSh2`
 
 ## Samples
 
@@ -54,11 +57,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Super Hires Editor](../c/c64-super-hires-editor.md): another format of this kind
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The picture has one bit per pixel and two colours for each square. Each sprite, 24 pixels wide, has one colour of its own. In a packed file the first byte is a mark for repeated bytes. Unpacked, the pixels come first.
 
 ## Open questions and notes
 
@@ -66,5 +69,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: <https://csdb.dk/release/?id=128082>
+- Date: no source that could be opened; the first survey named <https://csdb.dk/release/?id=128082>, a site that refuses automated readers
 - [recoil: `recoil.fu` line 11970](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L11970)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)

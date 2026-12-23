@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["iCEDraw"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["date", "specification", "original software"]
 ---
 
 # ICEDraw
@@ -32,31 +32,23 @@ Names other tools give it: `iCEDraw graphic`, `iCE Draw File (idf)`, `deark: ice
 
 ## Versions and variants
 
-None recorded yet.
+Known files are for version 1.4: the first bytes say `1.4`.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ffmpeg | decodes the picture |
-| abydosconvert | decodes the picture: marked "Yes" on its own list |
-| ansilove | decodes the picture: .IDF with its own letters and colours is in its documentation |
+| FFmpeg | decodes the picture |
+| Ansilove | decodes the picture, with the file's own letters and colours |
+| abydos | decodes the picture |
 | textmode2png | separate converter |
+| [iCEView](http://archive.scene.org/pub/resources/graphics/icev066.zip) | viewer |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [FFmpeg](https://fileformats.archiveteam.org/wiki/FFmpeg) (codec named "idf")
-- [Ansilove](https://www.ansilove.org/)
-- [iCEView](http://archive.scene.org/pub/resources/graphics/icev066.zip)
-See also [ANSI Art](../a/ansi-art.md).
-
 ## Documentation
 
-None found yet.
+- [Ansilove](https://github.com/ansilove/ansilove)
 
 ## Samples
 
@@ -68,15 +60,15 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
-None recorded yet.
+- [ANSI Art](../a/ansi-art.md): the family of formats
 
 ## Technical specification
 
-Not written yet.
+Text in 16 colours. The file has its own letter shapes and its own colours (Ansilove). The exact layout was not written down in this pass.
 
 ## Open questions and notes
 
@@ -88,5 +80,5 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ICEDraw), CC0
 - [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - [abydos' format list](http://snisurset.net/code/abydos/)
-- `sources/p3/misc/ansilove.md` (survey file; public link needed) (github.com/ansilove/ansilove)
 - [dexvert: `src/format/image/iCEDraw.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/iCEDraw.js)
+- [Ansilove](https://github.com/ansilove/ansilove)

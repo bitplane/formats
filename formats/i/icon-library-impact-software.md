@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["icon or cursor"]
 extensions: ["icl"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Impact Software"]
 first_released: "1991"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Icon library (Impact Software)
@@ -34,7 +34,7 @@ Refer to the Format details section above.
 
 ## Versions and variants
 
-None recorded yet.
+Icon Manager versions 1.0 to 3.6 write the format (ArchiveTeam wiki).
 
 ## What opens it
 
@@ -81,8 +81,6 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
-
 What the ArchiveTeam wiki says:
 
 ### Format details
@@ -108,3 +106,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/Icon_library_(Impact_Software)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Icon_library_(Impact_Software)), CC0
 - <https://www.nongnu.org/icoutils/>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Icon library (Impact Software))

@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # C64 Vertical Hires Interlace Editor
 
-No description yet.
+A picture for the Commodore 64 made of two fine images shown in turn, so that their colours mix.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The extension is `.vhi`. A plain file has 17,389 bytes.
 
 ## Versions and variants
 
-None recorded yet.
+Plain and packed files both exist, with the same extension.
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeVhi`
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Hireslace Editor](../c/c64-hireslace-editor.md): the same idea with a table for each image
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. Each image has 320 × 200 pixels, one bit each. They start at 2 and 8,194, and share one table with two colours per square at 16,386. In a packed file a byte of 0 or 1 says whether plain or repeated bytes follow, and the next byte is their number, where 0 means 256.
 
 ## Open questions and notes
 
@@ -68,3 +68,4 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 11043](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L11043)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)

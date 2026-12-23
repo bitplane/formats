@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["signumBitmap"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # Signum! Compressed Image (IMC)
@@ -26,17 +26,17 @@ This file format is used for the images that are embedded into Signum! 1/2 docum
 
 ## How to recognise it
 
-Names other tools give it: `Signum! bitmap`.
+Files start with `bimc0002`.
 
 ## Versions and variants
 
-None recorded yet.
+Only `bimc0002` is described in the sources read.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| wuimg | decodes the picture: unpacks the two-tone picture |
+| wuimg | reads; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -45,11 +45,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Signum! Document Toolbox](https://github.com/Xiphoseer/sdo-tool)
-- [wuimg](https://codeberg.org/kaleido/wuimg)
 
 ## Documentation
 
-- [Reverse engineered bimc0002 spec](https://xiphoseer.github.io/sdo-tool/format-bimc.html)
+- [The Signum! image format (IMC)](https://github.com/Xiphoseer/sdo-tool/blob/main/docs/formats/bimc.md), worked out by the sdo-tool project
 
 ## Samples
 
@@ -61,11 +60,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Signum! CDI image](../s/signum-cdi-image.md): another picture kind with the same name
 
 ## Technical specification
 
-Not written yet.
+Black and white, 1 for black. The header has the packed size, the width and height, the number of blocks and the lengths of two data streams. The picture is cut into blocks of 16x16 pixels. A stream of bits says which blocks are empty and how each other one is stored. A stream of bytes holds the pixels. Some blocks store only the difference from the rows above. A last step can mix a pattern into the whole picture.
 
 ## Open questions and notes
 

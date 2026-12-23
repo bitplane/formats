@@ -16,33 +16,33 @@ registry_ids:
   loc: []
   dexvert: ["ignitionPIC"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # Ignition PIC
 
-No description yet.
+Pictures from Ignition, a racing game for the PC.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.pic`. There is no signature. The first 4 bytes are the length of the file (Game Extractor).
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| gameextractor | decodes the picture: its source reads indexed pixels and the palette |
+| Game Extractor (Java) | decodes the picture: 256 colours |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/Ignition_(video_game)>
+None found yet.
 
 ## Samples
 
@@ -50,7 +50,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- Ignition, a game for the PC
 
 ## Related formats
 
@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From Game Extractor: little-endian. The length of the file, 2 bytes, the width and the height (2 bytes each), and more header fields. A palette part of 776 bytes and the pixels, one byte each, are also in the file.
 
 ## Open questions and notes
 
@@ -67,4 +67,4 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- `sources/p3/ge/PIC_Ignition.java` (survey file; public link needed) (github.com/wattostudios/GameExtractor)
+- [Game Extractor](https://github.com/wattostudios/GameExtractor), `PIC_Ignition`

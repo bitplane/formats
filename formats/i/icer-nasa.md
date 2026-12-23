@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["icr"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["NASA"]
 first_released: "~2003"
 date_basis: "estimate, with a sourced limit of <=2003"
 registry_ids:
@@ -16,33 +16,34 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "specification", "samples"]
 ---
 
 # ICER (NASA)
 
-No description yet.
+ICER is the picture packing used by the Mars rovers of NASA. It can be exact or lossy, and still gives a rough picture if only a part of the data arrives.
 
 ## How to recognise it
 
-Not recorded yet.
+No signature was found.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| icer_compression | decodes the picture |
+| [icer_compression](https://github.com/TheRealOrange/icer_compression) (C) | open library that decodes and encodes |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/ICER_(file_format)>
+- [The ICER progressive wavelet image compressor](https://ipnpr.jpl.nasa.gov/progress_report/42-155/155J.pdf): NASA paper of 2003
+- [Wikipedia](https://en.wikipedia.org/wiki/ICER_(file_format))
 
 ## Samples
 
@@ -50,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -58,7 +59,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+The picture is changed into waves of different sizes (a wavelet method) and cut into parts that can be read alone. The most important data comes first (Wikipedia).
 
 ## Open questions and notes
 
@@ -68,3 +69,4 @@ None recorded yet.
 
 - Date: <https://ipnpr.jpl.nasa.gov/progress_report/42-155/155J.pdf>
 - <https://github.com/TheRealOrange/icer_compression>
+- [Wikipedia: ICER (file format)](https://en.wikipedia.org/wiki/ICER_%28file_format%29)

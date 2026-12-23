@@ -6,7 +6,7 @@ kinds: ["icon or cursor"]
 extensions: ["fim"]
 mime_types: []
 platforms: ["OS/2"]
-developers: []
+developers: ["Paul van Keep"]
 first_released: "1994"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Icon Heaven library
@@ -32,7 +32,7 @@ Known files begin with bytes `4c 49 00 01 00 00 00 00`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
@@ -73,8 +73,6 @@ None recorded yet.
 None recorded yet.
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

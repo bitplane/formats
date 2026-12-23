@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # C64 Interlace-Super-Hires Painter
 
-No description yet.
+A picture for the Commodore 64 made of two images shown in turn, with movable objects (sprites) on top for more colours.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The file has exactly 30,738 bytes. The extension is `.ish`. Image System uses the same extension for files of 9,194 bytes.
 
 ## Versions and variants
 
-None recorded yet.
+One version is known.
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeIsh`
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Image System](../i/image-system.md): a different format with the same extension
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The two images start at 2 and 15,370 and have 320 × 200 pixels each. The mixing of picture and sprites is in the source, but was not described here.
 
 ## Open questions and notes
 
@@ -68,3 +68,4 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 12082](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L12082)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)

@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # C64 Dolphin Ed
 
-No description yet.
+A picture from Dolphin Ed, a drawing program for the Commodore 64.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The extension is `.dol` or `.bed`. Files have 10,050, 10,241 or 10,242 bytes.
 
 ## Versions and variants
 
-None recorded yet.
+One version is known.
 
 ## What opens it
 
@@ -43,7 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeDol`
 
 ## Samples
 
@@ -55,11 +55,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [KoalaPainter](../k/koalapainter.md): the same mode of the computer, without the trick
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. After the load address (2 bytes) come 1,000 bytes with one colour for each square, at 1,026 another 1,000 with two colours, and at 2,050 the pixels, 8,000 bytes with 2 bits each. The background is at 2,026. The picture has 160 × 200 pixels and 16 colours.
 
 ## Open questions and notes
 
@@ -70,3 +70,4 @@ None recorded yet.
 - Date: no source
 - [recoil: `recoil.fu` line 10876](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10876)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 122
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)

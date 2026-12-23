@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["bmx"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Siemens mobile phones"]
+developers: ["Siemens"]
 first_released: "~2002"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "samples", "original software", "reverse engineering", "specification"]
 ---
 
 # Siemens Mobile BMX
 
-No description yet.
+Small moving pictures for some Siemens mobile phones. A file holds four frames, one above the other.
 
 ## How to recognise it
 
@@ -30,7 +30,7 @@ Not recorded yet.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+- [FileInfo: `.bmx`](https://fileinfo.com/extension/bmx): the only description found
 
 ## Samples
 
@@ -54,18 +54,15 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [BMP](../b/bmp.md): FileInfo says that a BMP viewer can open the files
 
 ## Technical specification
 
-Not written yet.
+FileInfo says that the file is a bitmap, for example 16x64 pixels for four frames of 16x16. No other source confirms this.
 
 ## Open questions and notes
 
-- web catalogues say it is a bitmap of four frames stacked vertically that a BMP viewer opens, which would make it easy
-- not confirmed
-- PNGCrushCS calls its SiemensBmx layout "this library's own"
-- not credited
+- PNGCrushCS has a reader with this name. Its own notes say that the layout is made up and that files from a phone are not expected to open.
 
 ## Sources
 

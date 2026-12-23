@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Macintosh"]
+developers: ["NCSA"]
 first_released: "~1989"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "samples", "reverse engineering"]
 ---
 
 # ICR (NCSA Telnet)
@@ -26,11 +26,11 @@ Interactive Color Raster (ICR) is a protocol for displaying graphics on a workst
 
 ## How to recognise it
 
-Not recorded yet.
+No signature was found.
 
 ## Versions and variants
 
-None recorded yet.
+Netpbm's tool was made for NCSA Telnet 2.3 for the Macintosh.
 
 ## What opens it
 
@@ -59,9 +59,8 @@ None recorded yet.
 
 ## Original software
 
-- netpbm ppmtoicr; any, open source; full program
-- Best starting point available: a program that writes it
-- Remark: NCSA Telnet displays it
+- [Netpbm: ppmtoicr](https://netpbm.sourceforge.net/doc/ppmtoicr.html), open source; writes the format
+- NCSA Telnet, Macintosh; shows the pictures
 
 ## Related formats
 
@@ -69,7 +68,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Commands that begin with the escape character make a window, set up to 256 colours, and send the pixels. The method is like that of Tektronix terminals (Netpbm). The user's guide describes it.
 
 ## Open questions and notes
 
@@ -81,3 +80,4 @@ Not written yet.
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ICR_(NCSA_Telnet)), CC0
 - <http://dwardmac.pitzer.edu/classes/skills/telnet/MacTelnet.pdf>
+- [Netpbm: ppmtoicr](https://netpbm.sourceforge.net/doc/ppmtoicr.html)

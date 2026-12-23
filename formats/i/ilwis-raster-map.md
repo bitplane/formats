@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["mpr", "mpl"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["ITC Enschede"]
 first_released: "~1988"
 date_basis: "estimate, with a sourced limit of >=1984"
 registry_ids:
@@ -16,33 +16,34 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "specification", "samples"]
 ---
 
 # ILWIS raster map
 
-No description yet.
+The raster format of ILWIS, a map program from ITC in the Netherlands. Each number is one square on the map.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.mpr` for a map and `.mpl` for a list of maps.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GDAL | decodes the picture: raster maps and map lists, read and write |
+| ILWIS | original program |
+| GDAL | reads and writes; knows only some kinds of map position |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/ILWIS>
+- [GDAL: ILWIS](https://gdal.org/en/stable/drivers/raster/ilwis.html)
 
 ## Samples
 
@@ -50,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [ILWIS](https://52north.org/), free since July 2007
 
 ## Related formats
 
@@ -68,3 +69,5 @@ None recorded yet.
 
 - Date: <https://en.wikipedia.org/wiki/ILWIS>
 - [gdal: `doc/source/drivers/raster/ilwis.rst`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/ilwis.rst)
+- [GDAL: ILWIS](https://gdal.org/en/stable/drivers/raster/ilwis.html)
+- [Wikipedia: ILWIS](https://en.wikipedia.org/wiki/ILWIS)

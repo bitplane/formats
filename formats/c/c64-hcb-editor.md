@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # C64 HCB-editor
 
-No description yet.
+A picture for the Commodore 64 from the HCB-editor. The colours can change every four lines.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The file has exactly 12,148 bytes. The extension is `.hcb`.
 
 ## Versions and variants
 
-None recorded yet.
+One version is known.
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeHcb`
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [FLI](../f/flexible-line-interpretation.md): the trick that it uses, new colours for each line
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. After the load address (2 bytes) come colour tables, two for each of the upper and lower halves of the squares, then the pixels at 4,098, 2 bits each. At 12,098 is a list of 50 backgrounds, one for every four lines. The picture shows 148 × 200 pixels.
 
 ## Open questions and notes
 
@@ -68,3 +68,4 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 11124](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L11124)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)

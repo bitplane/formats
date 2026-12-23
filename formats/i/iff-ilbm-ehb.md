@@ -16,49 +16,51 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date"]
 ---
 
 # IFF ILBM EHB (Extra Half-Brite)
 
-No description yet.
+Extra Half-Brite is a way to show 64 colours on the Amiga. A picture sets 32 colours, and the computer adds the same 32 at half brightness. Such a picture is an ordinary [ILBM](../i/ilbm.md) file.
 
 ## How to recognise it
 
-Not recorded yet.
+An ILBM file with 6 bitplanes and 32 colours, in which bit 7 of the `CAMG` chunk is set (ArchiveTeam wiki).
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| any ILBM reader that honours the CAMG chunk | decodes the picture: a display mode of ILBM, not a separate format |
+| RECOIL | decodes the picture; read only |
+| other ILBM readers | right only if they know the mode |
 
-This comes from reasoning only. No files have been opened to test it.
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/Amiga_Halfbrite_mode>
+- [Wikipedia: Extra Half Brite](https://en.wikipedia.org/wiki/Amiga_Halfbrite_mode)
 
 ## Samples
 
-None recorded yet.
+See [ILBM](../i/ilbm.md).
 
 ## Original software
 
-None recorded yet.
+See [ILBM](../i/ilbm.md).
 
 ## Related formats
 
-None recorded yet.
+- [ILBM](../i/ilbm.md): the file format
+- [IFF ILBM HAM / HAM6](../i/iff-ilbm-ham-ham6.md): another special mode
 
 ## Technical specification
 
-Not written yet.
+The first five bits of a pixel choose one of the 32 colours. If the sixth is set, the colour is half as bright (Wikipedia).
 
 ## Open questions and notes
 
@@ -67,3 +69,5 @@ Not written yet.
 ## Sources
 
 - Date: no source
+- [Wikipedia: Amiga Halfbrite mode](https://en.wikipedia.org/wiki/Amiga_Halfbrite_mode)
+- [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ILBM)

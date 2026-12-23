@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # C64 UIFLI-editor
 
-No description yet.
+Two UFLI pictures for the Commodore 64 in one file. They are shown in turn, so that their colours mix.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The extension is `.uif`.
 
 ## Versions and variants
 
-None recorded yet.
+One version is known.
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeUif`
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [UFLI-editor](../c/c64-ufli-editor.md): the single picture
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The file is packed and is read from the end to the start, with a mark in the third byte. Unpacked, each picture takes 16,384 bytes: the sprites, then the colours at 4,096, then the pixels at 8,192. Each has 288 × 200 pixels.
 
 ## Open questions and notes
 
@@ -68,3 +68,4 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 12217](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L12217)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)

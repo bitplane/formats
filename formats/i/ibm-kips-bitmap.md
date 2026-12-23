@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["kps", "pal", "kpl"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["IBM"]
 first_released: "~1988"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["ibmKIPS"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # IBM KIPS bitmap
@@ -36,29 +36,22 @@ Names other tools give it: `IBM KIPS bitmap`, `IBM Kips :kps:`.
 
 ## Versions and variants
 
-None recorded yet.
+The colours are in a second file, of the `.pal` or `.kpl` kind.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| wuimg | decodes the picture: drawn in grey: the palette is a separate file it does not read |
+| Generalised Bitmap Module (GBM) | reads, with the colours from the second file (ArchiveTeam wiki) |
+| wuimg | decodes the picture in grey; does not read the colours |
 | XnView | named in its format list, depth unknown |
+| Konvertor, Rest7 Online Image Converter | listed by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [GBM](http://heikon.home.tlink.de/) (Generalised Bitmap Module)
-- [Rest7 Online Image Converter](http://imageconverter.rest7.com/)
-
 ## Documentation
 
-None found yet.
+- [Generalised Bitmap Module](http://heikon.home.tlink.de/)
 
 ## Samples
 
@@ -66,7 +59,7 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+None found yet.
 
 ## Related formats
 
@@ -74,14 +67,14 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
-
 What the ArchiveTeam wiki says:
 
 ### Examples
 
 To use GBM to convert from KPS/KPL to BMP:
   gbmref example.kps,kpl example.bmp
+
+From wuimg: little-endian. `DFIMAG00`, the height and the width (2 bytes each), the bytes `01 00 00 00` and 16 bytes that it skips. The pixels follow, one byte each.
 
 ## Open questions and notes
 
@@ -93,3 +86,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/IBM_KIPS_bitmap), CC0
 - [wuimg: `src/auto.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/auto.c)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 195
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (IBM KIPS bitmap)

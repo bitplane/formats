@@ -16,33 +16,34 @@ registry_ids:
   loc: []
   dexvert: ["iffPBM"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date"]
 ---
 
 # IFF PBM (DeluxePaint PC)
 
-No description yet.
+PBM is the DOS cousin of the Amiga's [ILBM](../i/ilbm.md) format. Each pixel has its own byte, which suits the VGA screens of PCs. It is not the PBM format of Netpbm.
 
 ## How to recognise it
 
-Not recorded yet.
+Files begin with `FORM`, with `PBM ` (with a space) at offset 8.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| FFmpeg IFF demuxer | decodes the picture |
+| FFmpeg | decodes the picture |
+| RECOIL | decodes the picture: 8 bits per pixel; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- The ArchiveTeam wiki has a short note under [ILBM](http://fileformats.archiveteam.org/wiki/ILBM)
 
 ## Samples
 
@@ -50,15 +51,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- Deluxe Paint for DOS (not looked for)
 
 ## Related formats
 
-None recorded yet.
+- [ILBM](../i/ilbm.md): the main format
 
 ## Technical specification
 
-Not written yet.
+The same chunks as ILBM. The picture in `BODY` has one byte per pixel, plain or packed in the same way as ILBM.
 
 ## Open questions and notes
 
@@ -68,3 +69,5 @@ None recorded yet.
 
 - Date: no source
 - <https://raw.githubusercontent.com/FFmpeg/FFmpeg/master/libavformat/iff.c>
+- [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ILBM)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (IFF Packed Bitmap)

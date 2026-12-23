@@ -16,7 +16,7 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
@@ -26,11 +26,11 @@ The IBM OS/2 Audio Visual Connection system supported a number of native multime
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `._im`. No signature was found.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
@@ -63,11 +63,7 @@ None recorded yet.
 
 ## Original software
 
-- IBM Storyboard Live 1.0 and 2.0; DOS; full program
-- Where: no copy found by title on archive.org
-- Exports: OS/2's Multimedia Player converts to OS/2 bitmap
-- Best starting point available: a program that writes it
-- Remark: the wiki names its Picture Maker as software for this format; writing was not confirmed
+- [IBM Storyboard Live! 2.0](https://winworldpc.com/product/ibm-storyboard/live-20), DOS, WinWorld; its Picture Maker is listed by the ArchiveTeam wiki
 
 ## Related formats
 
@@ -86,5 +82,4 @@ Not written yet.
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/IBM_Audio_Visual_Connection_(AVC)_Still_Video_Image), CC0
 - <https://www.os2.kr/komh/os2books/os2tk45/mmapg/178_L3_FileFormatIOProcedur.html>
-- <https://discmaster.textfiles.com/view/13501/IBM_UCD_101.ISO/mmpm2/ffc.hlp>
 - <https://winworldpc.com/product/ibm-storyboard/live-20>

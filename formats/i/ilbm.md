@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["iffILBM"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # ILBM
@@ -47,6 +47,8 @@ As PRONOM lists them:
 | Interchange File Format Interleaved Bitmap | not given | [fmt/338](https://pronom.nationalarchives.gov.uk/fmt/338) |
 | ACBM Graphics | not given | [x-fmt/301](https://pronom.nationalarchives.gov.uk/x-fmt/301) |
 | Deluxe Paint bitmap | not given | [x-fmt/424](https://pronom.nationalarchives.gov.uk/x-fmt/424) |
+
+Some kinds have their own pages: [HAM](../i/iff-ilbm-ham-ham6.md), [HAM8](../i/iff-ilbm-ham8.md), [Sliced HAM](../i/iff-ilbm-sham.md), [other colour changes](../i/iff-ilbm-multi-palette.md), [Extra Half-Brite](../i/iff-ilbm-ehb.md), [ACBM](../i/iff-acbm.md), [PBM](../i/iff-pbm.md), [RGB8 and RGBN](../i/iff-rgb8-rgbn.md), [HAM-E](../h/ham-e.md) and [DCTV](../d/dctv-digital-creations.md).
 
 ## What opens it
 
@@ -128,8 +130,6 @@ None recorded yet.
 - [NEOchrome Master](../n/neochrome-master.md)
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

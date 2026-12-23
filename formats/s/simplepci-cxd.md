@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["cxd"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Compix"]
 first_released: "~1998"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,33 +16,34 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software", "specification"]
 ---
 
 # SimplePCI CXD
 
-No description yet.
+A microscope image format from SimplePCI, a program by Compix. HCImage files of the same kind also exist. A file can hold several depths, times and channels.
 
 ## How to recognise it
 
-Not recorded yet.
+Files start with `D0 CF 11 E0`, like every OLE2 file. The extension and the names of the parts inside tell it apart.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Bio-Formats | decodes the picture: its source reads the pixels |
+| Bio-Formats | reads the pixels and the camera details; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://bio-formats.readthedocs.io/en/stable/supported-formats.html>
+- [Bio-Formats: SimplePCI & HCImage](https://bio-formats.readthedocs.io/en/stable/formats/simplepci-hcimage.html)
+- [Bio-Formats: `PCIReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/PCIReader.java)
 
 ## Samples
 
@@ -54,11 +55,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+An OLE2 file, which works like a small disk with folders. Each picture is in a part whose name starts with `Bitmap`, or in a part named `Data` below a folder named `Image`. Other parts hold the size, the time and the comments, among them `Field Count` and `Comments`.
 
 ## Open questions and notes
 
@@ -67,4 +68,4 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- `sources/p3/bf/PCIReader.java` (survey file; public link needed) (github.com/ome/bioformats)
+- [Bio-Formats: `PCIReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/PCIReader.java)

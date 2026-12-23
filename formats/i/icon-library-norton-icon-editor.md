@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["icon or cursor"]
 extensions: ["nil"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: []
 first_released: "1991?"
 date_basis: "sourced"
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # Icon library (Norton Icon Editor)
@@ -28,11 +28,11 @@ Norton Icon Editor is a component of some or all versions of Norton Desktop for 
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.nil`. No short signature is known; see the technical specification.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
@@ -68,8 +68,6 @@ None recorded yet.
 None recorded yet.
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

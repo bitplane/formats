@@ -6,7 +6,7 @@ kinds: ["animation"]
 extensions: ["anim", "ssa"]
 mime_types: []
 platforms: ["Amiga"]
-developers: []
+developers: ["proDAD"]
 first_released: "~1991"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "original software", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "original software", "reverse engineering"]
 ---
 
 # IFF-SSA
@@ -30,7 +30,7 @@ Files begin with bytes `'F' 'O' 'R' 'M' ?? ?? ?? ?? 'S' 'S' 'A' ' '`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
@@ -52,9 +52,7 @@ No known modern player or converter exists.
 
 ## Original software
 
-- ClariSSA; Amiga
-- Best starting point available: only sample files
-- Remark: program named, no copy found
+An archive.org search for ClariSSA found no copy.
 
 ## Related formats
 
@@ -66,7 +64,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- both compression methods are documented, so this is a reader to write and not a puzzle
+MultimediaWiki is said to describe both ways of packing. The site did not answer in this pass.
 
 ## Sources
 

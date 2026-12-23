@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["yuvn"]
 mime_types: []
 platforms: ["Amiga"]
-developers: []
+developers: ["MacroSystem"]
 first_released: "~1990"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["iffYUVN"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # IFF YUVN
 
-No description yet.
+YUVN keeps pictures for television work on the Amiga. It stores brightness and colour apart, as TV systems do. It comes from MacroSystem in Germany.
 
 ## How to recognise it
 
-Not recorded yet.
+An IFF file with `YUVN` at offset 8. TrID's 3 files begin with `FROM`, not the usual `FORM`.
 
 ## Versions and variants
 
-None recorded yet.
+The header has a mode, such as 400 (grey), 411, 422 or 444. It tells how much colour information there is (AmigaOS wiki).
 
 ## What opens it
 
@@ -44,8 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
-- Notes: yuvn.doc by MacroSystem, chunks YCHD, DATY, DATU, DATV
+- [AmigaOS wiki: YUVN](https://wiki.amigaos.net/wiki/YUVN_IFF_YUV_Image_Data)
 
 ## Samples
 
@@ -53,15 +52,15 @@ None recorded yet.
 
 ## Original software
 
-- Best starting point available: nothing found yet
+None found yet.
 
 ## Related formats
 
-None recorded yet.
+- [ILBM](../i/ilbm.md): the family
 
 ## Technical specification
 
-Not written yet.
+From the AmigaOS wiki: a header `YCHD` with the width, height and mode. The brightness is in `DATY`, and the two colour parts are in `DATU` and `DATV`. In mode 422 there is one colour value for two pixels, and in mode 411 for four.
 
 ## Open questions and notes
 
@@ -72,3 +71,5 @@ Not written yet.
 - Date: no source
 - [dexvert: `SUPPORTED.md`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/SUPPORTED.md)
 - <https://wiki.amigaos.net/wiki/YUVN_IFF_YUV_Image_Data>
+- [AmigaOS wiki: YUVN](https://wiki.amigaos.net/wiki/YUVN_IFF_YUV_Image_Data)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (IFF YUVN bitmap)

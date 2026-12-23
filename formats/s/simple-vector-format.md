@@ -6,7 +6,7 @@ kinds: ["vector"]
 extensions: ["svf"]
 mime_types: ["image/vnd.svf"]
 platforms: []
-developers: []
+developers: ["SoftSource", "NCSA"]
 first_released: "1994"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["simpleVectorFormat"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: ["original software"]
 ---
 
 # Simple Vector Format
@@ -28,18 +28,15 @@ There is also an [XML](https://fileformats.archiveteam.org/wiki/XML) variant of 
 
 ## How to recognise it
 
-Files apparently begin with ASCII "`SVF`".
-
-Names other tools give it: `Simple Vector Format`.
+Files start with `SVF v` and the version, such as `SVF v1.10` or `SVF v2.00`.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| Simple Vector Format | 1 | [fmt/933](https://pronom.nationalarchives.gov.uk/fmt/933) |
-| Simple Vector Format | 2 | [fmt/934](https://pronom.nationalarchives.gov.uk/fmt/934) |
+| Version | PRONOM |
+|---|---|
+| 1.1 | [fmt/933](https://pronom.nationalarchives.gov.uk/fmt/933) |
+| 2.0 | [fmt/934](https://pronom.nationalarchives.gov.uk/fmt/934) |
+| SVF XML | not listed |
 
 ## What opens it
 
@@ -51,15 +48,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [Technical Information on SVF](http://www.softsource.com/svf/tech.html) (v1.1)
-- [Specification for Simple Vector Format (SVF) v2.0](http://www.svf.org/spec.html)
-
-### More links
-
-- [Simple Vector Format - SVF](http://svf.org/)
-  - [Information on SVF](http://svf.org/svf1/) (v1.1)
-  - [SVF XML](http://www.svf.org/svfxml.html)
-- [SoftSource: Information on SVF](http://www.softsource.com/svf/)
+- [Specification for the Simple Vector Format (SVF) v1.1](http://www.softsource.com/svf/spec.html)
 
 ## Samples
 
@@ -73,11 +62,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+A binary file with the high byte first. It has a text line that names the format, a header with layers, size and colours, and a body with the drawing. Each command is one byte. Its two top bits say whether its numbers have 1, 2, 4 or 8 bytes. The point 0,0 is at the lower left. It can draw points, lines, circles, arcs, curves and text, and mark areas as links. From the 1.1 specification.
 
 What the ArchiveTeam wiki says:
 
@@ -94,3 +83,5 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/Simple_Vector_Format>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Simple_Vector_Format), CC0
 - [abydos' format list](http://snisurset.net/code/abydos/)
+- <http://www.softsource.com/svf/spec.html>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html)

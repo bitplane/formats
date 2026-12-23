@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: []
-developers: []
+developers: ["Bell Labs"]
 first_released: "1985"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["samples"]
 ---
 
 # Ikon
@@ -28,11 +28,11 @@ The format is readable as ASCII plaintext. It consists of comma-separated big-en
 
 ## How to recognise it
 
-Not recorded yet.
+A text file with numbers such as `0x1234` and commas. There is no signature.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
@@ -55,8 +55,7 @@ None recorded yet.
 
 ## Original software
 
-- compface and Plan 9; any, open source; full program
-- Best starting point available: a program that writes it
+- [Plan 9](http://p9f.org/), open source
 
 ## Related formats
 
@@ -64,7 +63,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Text: numbers of 16 or 32 bits in hexadecimal, with commas between them. Each bit, or each pair of bits, is one pixel (ArchiveTeam wiki).
 
 ## Open questions and notes
 

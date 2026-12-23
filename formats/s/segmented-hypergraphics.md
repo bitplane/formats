@@ -67,11 +67,11 @@ See also [HLP (WinHelp)](https://fileformats.archiveteam.org/wiki/HLP_(WinHelp))
 ### More links
 
 - [Segmented Hyper Graphics](https://en.wikipedia.org/wiki/Segmented_Hyper_Graphics)
-- [Using Graphics Within a Help File](http://support.microsoft.com/kb/90291)
+- [Using Graphics Within a Help File](https://web.archive.org/web/20100819114844/http://support.microsoft.com/kb/90291/) (archived copy)
 
 ## Samples
 
-- Some examples found on the web: <http://www.ticalc.org/archives/files/fileinfo/137/13715.html>, <http://www.lugaru.com/ftp/misc/manrtf9.zip>, <http://axp1.nbpfaus.net/freeware/4/wxwindows/utils/tex2rtf/docs/>, <http://web.mit.edu/Ghudson/dev/99/third/openafs/src/WINNT/win9xpanel/Help/>
+- Some examples found on the web: <http://www.ticalc.org/archives/files/fileinfo/137/13715.html>, <http://www.lugaru.com/ftp/misc/manrtf9.zip>, <https://web.archive.org/web/20151028185732/http://axp1.nbpfaus.net/freeware/4/wxwindows/utils/tex2rtf/docs/> (archived copy), <http://web.mit.edu/Ghudson/dev/99/third/openafs/src/WINNT/win9xpanel/Help/>
 - SHG/MRB files are embedded in countless [HLP](https://fileformats.archiveteam.org/wiki/HLP_(WinHelp)) files.
 - [dexvert samples: multipleResolutionBitmap](https://sembiance.com/fileFormatSamples/image/multipleResolutionBitmap/)
 - [dexvert samples: shg](https://sembiance.com/fileFormatSamples/image/shg/)

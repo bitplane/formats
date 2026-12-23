@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["icon or cursor"]
 extensions: ["il"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["hDC"]
 first_released: "~1991"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # Icon library (hDC Icon Designer)
@@ -26,11 +26,11 @@ hDC Icon Designer is an icon editor for Wndows 2.x and 3.x. Its .IL format is a 
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.il`. The text `hDC Icon Designer Library` is at offset 80 (ArchiveTeam wiki).
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
@@ -67,8 +67,6 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
-
 What the ArchiveTeam wiki says:
 
 ### Format details
@@ -89,3 +87,4 @@ None recorded yet.
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Icon_library_(hDC_Icon_Designer)), CC0
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Icon library (hDC Icon Designer))

@@ -7,7 +7,7 @@ extensions: ["vic"]
 mime_types: []
 platforms: ["Commodore 64"]
 developers: []
-first_released: "?1990"
+first_released: "~1990"
 date_basis: "unsourced estimate"
 registry_ids:
   just_solve: ""
@@ -16,21 +16,32 @@ registry_ids:
   loc: []
   dexvert: ["vic"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # C64 VIC raw
 
-No description yet.
+Pictures for the Commodore 64 that were saved with the extension `.vic`. It stands for several formats, not one.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The extension is `.vic`. Only the size tells the kind.
 
 ## Versions and variants
 
-None recorded yet.
+RECOIL reads these sizes as the formats on the right.
+
+| Size in bytes | Read as |
+|---|---|
+| 9,002, 9,003, 9,009 | fine picture, one bit per pixel |
+| 10,018 | [Advanced Art Studio](../a/advanced-art-studio.md) |
+| 10,241 | [Dolphin Ed](../c/c64-dolphin-ed.md) |
+| 10,242 | plain picture with 2 bits per pixel |
+| 17,218, 17,409 | [FLI raw screen](../c/c64-fli-raw-screen.md) |
+| 17,410 | [Flimatic](../c/c64-flimatic.md) |
+| 17,474, 17,665, 17,666 | FLI Graph |
+| 18,242, 33,602, 33,603, 33,694 | other pictures with the FLI trick, some with two images |
 
 ## What opens it
 
@@ -43,7 +54,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeVic`
 
 ## Samples
 
@@ -55,18 +66,20 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [FLI](../f/flexible-line-interpretation.md): the trick that it uses, new colours for each line
+- [KoalaPainter](../k/koalapainter.md): the same mode of the computer, without the trick
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. There is no layout of its own. Every kind starts with a load address of 2 bytes and is then a copy of the memory that the video chip shows.
 
 ## Open questions and notes
 
-None recorded yet.
+- The name of the extension probably comes from the video chip VIC-II. No source was found for that.
 
 ## Sources
 
 - Date: no source
 - [dexvert: `src/format/image/vic.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/vic.js)
 - [recoil: `recoil.fu` line 11414](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L11414)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)

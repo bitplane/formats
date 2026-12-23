@@ -61,18 +61,7 @@ None recorded yet.
 
 ## Technical specification
 
-What the ArchiveTeam wiki says:
-
-### android-info.txt contents
-
-This is a sample android-info-txt (downloadable [here](http://rootzwiki.com/index.php?app=core&module=attach§ion=attach&attach_id=31394)); apparently you have to duplicate this exactly for the splashscreen to work:
-
- hbootpreupdate:13
- modelid: PH3910000
- cidnum: CWS__001
- mainver: 3.26.502.56
- hbootpreupdate:12
- DelCache:1
+From nbimg: a plain NB picture has no header. Each pixel has 2 bytes, with 5 bits for red, 6 for green and 5 for blue, line by line from the top.
 
 ## Open questions and notes
 

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["icon or cursor"]
 extensions: ["icl", "dll"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: []
 first_released: "~1991"
 date_basis: "unsourced estimate"
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # Icon library
@@ -32,33 +32,22 @@ Refer to the articles listed above for specific derivative formats.
 
 ## Versions and variants
 
-None recorded yet.
+See the four kinds listed in the technical specification.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark (C, open source) | unpacks the pictures inside: extracts icon resources from NE and PE files, which is what an .icl is |
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | unpacks the pictures inside: layout from: published spec; reads the icon groups of NE and PE libraries; own claims: written files checked with IrfanView |
+| deark | takes the icons out |
+| PNGCrushCS (C#) | takes the icons out; made from a published description, and says that its files were checked with IrfanView |
 | XnView | named in its format list, depth unknown |
-
-PNGCrushCS says its layout came from: published spec.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [ExtractIcon function](http://msdn.microsoft.com/en-us/library/windows/desktop/ms648068%28v=vs.85%29.aspx)
-- [ICL extractor programs](http://en.softonic.com/s/icl-extractor)
-
 ## Documentation
 
-### More links
-
-- [Icon library (RW-Designer)](http://www.rw-designer.com/icon-library-icl)
-- [ICO (file format)](https://en.wikipedia.org/wiki/ICO_%28file_format%29)
+- [RW-Designer: Icon library](http://www.rw-designer.com/icon-library-icl)
+- [Wikipedia: ICO](https://en.wikipedia.org/wiki/ICO_(file_format))
 
 ## Samples
 
@@ -70,15 +59,13 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- Icon Manager, Easy Icons, hDC Icon Designer and Norton Icon Editor; see their pages
 
 ## Related formats
 
 None recorded yet.
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

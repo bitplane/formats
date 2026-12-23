@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["rst", "img"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Clark Labs"]
 first_released: "1987"
 date_basis: "sourced"
 registry_ids:
@@ -16,33 +16,34 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # Idrisi raster
 
-No description yet.
+The raster format of Idrisi, a map program by Clark University in the USA. The program is now called TerrSet. Each number is one square on the map.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.rst`, with a text file `.rdc` of the same name. There is no signature.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GDAL | decodes the picture: 8-bit, 16-bit, float and RGB rasters, nearly raw data |
+| GDAL | reads and writes |
+| Idrisi, TerrSet | original program |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/TerrSet>
+- [GDAL: Idrisi](https://gdal.org/en/stable/drivers/raster/idrisi.html)
 
 ## Samples
 
@@ -50,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- Idrisi and TerrSet, by Clark Labs, Windows; no copy was looked for
 
 ## Related formats
 
@@ -58,7 +59,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From GDAL: plain numbers with no header. They are 8-bit or 16-bit whole numbers, or 32-bit fractions. True colour pictures have 3 bytes per pixel, in the order blue, green, red. The `.rdc` text file describes the picture, and `.smp` has the colours.
 
 ## Open questions and notes
 
@@ -68,3 +69,4 @@ None recorded yet.
 
 - Date: <https://en.wikipedia.org/wiki/TerrSet>
 - [gdal: `doc/source/drivers/raster/idrisi.rst`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/idrisi.rst)
+- [GDAL: Idrisi](https://gdal.org/en/stable/drivers/raster/idrisi.html)

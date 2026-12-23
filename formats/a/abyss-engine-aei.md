@@ -33,19 +33,12 @@ The file begins `41 45 69 6D 61 67 65 00` (`AEimage` and a zero byte). The exten
 The byte after the signature names the compression. AEPi lists these:
 
 | Value | Compression |
-
 |---|---|
-
 | `01`, `03` | none |
-
 | `81`, `C2` | none, cube map |
-
 | `0D`, `10` | PVRTC, 2 and 4 bits per pixel |
-
 | `11` | ATC |
-
 | `17`, `40` | ETC2, ETC1 |
-
 | `20`, `21`, `24` | DXT1, DXT3, DXT5 |
 
 Adding 2 to the value means smaller copies (mipmaps) follow.

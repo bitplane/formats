@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # C64 Fuckpaint
 
-No description yet.
+A picture for the Commodore 64 from a drawing program of this name. Two images are shown in turn, one moved by half a pixel, so that colours mix and the picture looks finer.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The file has exactly 19,266 bytes. The extension is `.fp`.
 
 ## Versions and variants
 
-None recorded yet.
+One version is known.
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeFp` and `DecodeMciLike`
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [KoalaPainter](../k/koalapainter.md): the same mode of the computer, without the trick
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The two images start at 3,074 and 11,266, and their colour tables at 1,026 and 2,050. A third table at offset 2 and the background at 11,074 serve both. Each image has 160 × 200 pixels, 2 bits each.
 
 ## Open questions and notes
 
@@ -68,3 +68,4 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 11062](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L11062)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)

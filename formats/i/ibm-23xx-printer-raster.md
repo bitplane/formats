@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: []
-developers: []
+developers: ["IBM"]
 first_released: "~1988"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,35 +16,35 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "samples", "reverse engineering"]
 ---
 
 # IBM 23XX printer raster
 
-No description yet.
+Pictures as sent to dot-matrix printers of the IBM 23XX family. It is a stream of printer commands, not a file format made for keeping pictures.
 
 ## How to recognise it
 
-Not recorded yet.
+No signature was found.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
-No open reader for the full picture was found.
+No open reader was found.
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 | Program | What it does |
 |---|---|
-| netpbm pbmtoibm23xx | writes only |
-
-This comes from an independent secondary source. No files have been opened to test it.
+| Netpbm `pbmtoibm23xx` | only writes |
 
 ## Documentation
 
-- Description: <https://netpbm.sourceforge.net/doc/directory.html>
+- [Netpbm: pbmtoibm23xx](https://netpbm.sourceforge.net/doc/pbmtoibm23xx.html)
 
 ## Samples
 
@@ -52,9 +52,7 @@ None recorded yet.
 
 ## Original software
 
-- netpbm pbmtoibm23xx; any, open source; full program
-- Best starting point available: a program that writes it
-- Remark: third party's writer
+- [Netpbm](https://netpbm.sourceforge.net/doc/pbmtoibm23xx.html), open source; writes the format
 
 ## Related formats
 
@@ -62,13 +60,14 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Black and white, with 60, 120 or 240 dots per inch in each direction (Netpbm).
 
 ## Open questions and notes
 
-- writer source (netpbm pbmtoibm23xx.c) shows the layout
+The source of the Netpbm tool should show the layout. It was not read in this pass.
 
 ## Sources
 
 - Date: no source
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
+- [Netpbm: pbmtoibm23xx](https://netpbm.sourceforge.net/doc/pbmtoibm23xx.html)
