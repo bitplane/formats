@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # Discorp CMP
 
-No description yet.
+An image format that XnView lists as "Discorp CMP Image", with the extension `.cmp`. Nothing else was found about it or its maker.
 
 ## How to recognise it
 
@@ -62,9 +62,10 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+Looked for in GitHub code search and in the copies of dexvert and PNGCrushCS. Only XnView's own list, and copies of it, name the format. dexvert has it on its list of weak matches.
 
 ## Sources
 
 - Date: no source
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 120
+- [dexvert: `src/WEAK.js` line 737](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/WEAK.js#L737)

@@ -16,21 +16,23 @@ registry_ids:
   loc: []
   dexvert: ["dorlingKindersleySBMP"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # Dorling Kindersley SBMP
 
-No description yet.
+A picture format named after the publisher Dorling Kindersley. It cuts a 256-colour bitmap into tiles.
 
 ## How to recognise it
+
+Extension `.sbm`. Files start with `RIFF`, a 4-byte size, and `SBMPsbmh`.
 
 Names other tools give it: `Dorling Kindersley SBMP`, `Generic RIFF file SBMP`.
 
 ## Versions and variants
 
-None recorded yet.
+Tiles are either plain or packed with Windows RLE8. A mode number in the header sets whether tile rows run from the top or the bottom.
 
 ## What opens it
 
@@ -42,7 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found yet.
 
 ## Samples
 
@@ -54,11 +56,16 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- Windows BMP: the header inside is a Windows bitmap header
 
 ## Technical specification
 
-Not written yet.
+Little-endian RIFF file. From na_eofdec:
+
+- `sbmh`, 30 bytes: number of tiles, mode, a size, tile width and height, 10 more bytes
+- `bmi `: a Windows bitmap header with its palette
+- `indx`: 12 bytes for each tile: number, position in the file (`FFFFFFFF` for none), and x and y in the picture
+- each tile: 4 unknown bytes, a size, and the pixels. If the size equals tile width times height they are plain, otherwise RLE8
 
 ## Open questions and notes
 
@@ -67,4 +74,4 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- `sources/p3/nihav/na_eofdec-0.1.5/src/input/archives/sbmp.rs` (survey file; public link needed)
+- [na_eofdec](https://nihav.org/), 0.1.5: `src/input/archives/sbmp.rs`

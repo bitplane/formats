@@ -1,12 +1,12 @@
 ---
 id: applause-picture
 name: "Applause Picture"
-also_known_as: []
+also_known_as: ["Applause II picture"]
 kinds: ["vector"]
 extensions: ["p"]
 mime_types: []
-platforms: ["Ashton-Tate Applause, DOS"]
-developers: []
+platforms: ["DOS"]
+developers: ["Ashton-Tate"]
 first_released: "~1987"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["applausePicture"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # Applause Picture
 
-No description yet.
+Pictures from Applause, a program for charts and presentations on DOS by Ashton-Tate.
 
 ## How to recognise it
 
-Not recorded yet.
+The file starts with the text `PICTURE FILE`, a version number with a full stop in it, and spaces, in the 14 files TrID used. The extension is `.p`.
 
 ## Versions and variants
 
@@ -42,12 +42,11 @@ None found yet.
 
 ## Samples
 
-- TrID's definition was made from 14 files; DiscMaster lists such files under applausePicture
+None recorded yet.
 
 ## Original software
 
-- Where: no copy found on archive.org by title
-- Best starting point available: nothing found yet
+None recorded yet.
 
 ## Related formats
 
@@ -59,12 +58,11 @@ Not written yet.
 
 ## Open questions and notes
 
-- files begin with the text "PICTURE FILE" and a version, then spaces
-- whether the rest is drawing commands or pixels is not known
+- Whether the rest of the file holds drawing commands or pixels is not known.
+- Searched TrID, the archived disks on archive.org by title, and Wikipedia's page on Ashton-Tate.
 
 ## Sources
 
 - Date: no source
-- [dexvert: `UNSUPPORTED.md`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/UNSUPPORTED.md) scripts/p3_ia.py
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Applause Picture)
-- scripts/p3_ia.py
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `Applause Picture`

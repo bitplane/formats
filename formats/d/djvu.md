@@ -3,10 +3,10 @@ id: djvu
 name: "DjVu"
 also_known_as: []
 kinds: ["raster"]
-extensions: ["djvu"]
+extensions: ["djvu", "djv", "iw4", "iw44"]
 mime_types: ["image/vnd.djvu"]
 platforms: []
-developers: []
+developers: ["AT&T Labs", "LizardTech"]
 first_released: "1998"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["djvuBitmap"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # DjVu
@@ -36,30 +36,27 @@ There is an extension of DjVu called Secure DjVu. Secure DjVu files begin with "
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 1 to 19 | 1996 to 1999 | development versions at AT&T | [Wikipedia: DjVu](https://en.wikipedia.org/wiki/DjVu) |
+| 20 ("DjVu 3") | April 1999 | several pages in one file | [Wikipedia: DjVu](https://en.wikipedia.org/wiki/DjVu) |
+| 21 | September 1999 | new way to split a document over files; text layer | [Wikipedia: DjVu](https://en.wikipedia.org/wiki/DjVu) |
+| 22 | April 2001 | page direction; colour for JB2 shapes | [Wikipedia: DjVu](https://en.wikipedia.org/wiki/DjVu) |
+| 25 | May 2003 | bookmarks | [Wikipedia: DjVu](https://en.wikipedia.org/wiki/DjVu) |
+| 26 | April 2005 | text and line notes; the latest | [Wikipedia: DjVu](https://en.wikipedia.org/wiki/DjVu) |
+| Secure DjVu | not found | starts with `SDJV` | ArchiveTeam wiki |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| DjVu File Format | not given | [fmt/255](https://pronom.nationalarchives.gov.uk/fmt/255) |
-| Secure DjVU | not given | [fmt/318](https://pronom.nationalarchives.gov.uk/fmt/318) |
+PRONOM: DjVu [fmt/255](https://pronom.nationalarchives.gov.uk/fmt/255), Secure DjVu [fmt/318](https://pronom.nationalarchives.gov.uk/fmt/318). TrID also knows files that hold only one IW44 picture: `BM44` (grey) or `PM44` (colour) at offset 12.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
+| DjVuLibre (GPL) | the original authors' reference library, viewers and tools; reads and writes |
 | ImageMagick | reads, with conditions |
-| ddjvu | separate converter |
 | XnView | needs a closed or Windows-only part |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [DjVuLibre](http://djvu.sourceforge.net/): Viewers, tools, C++ reference library
-- [Viewers & Plug-ins](http://www.djvu.org/resources/)
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
 
 ## Documentation
 
@@ -82,21 +79,15 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [DjVuLibre](http://djvu.sourceforge.net/), open source; reads and writes
 
 ## Related formats
 
-None recorded yet.
+- [ILBM](../i/ilbm.md): same container (IFF), otherwise unrelated
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Format
-
-Files have a 4-byte preamble. The rest of the file uses [IFF](https://fileformats.archiveteam.org/wiki/IFF) format.
+After `AT&T`, the file is an IFF file. A page (`FORM:DJVU`) starts with an `INFO` chunk: width, height, version, resolution, gamma and rotation. Other chunks hold the picture layers, the text, notes and bookmarks. A document of several pages is a `FORM:DJVM`.
 
 ## Open questions and notes
 
@@ -109,3 +100,5 @@ Files have a 4-byte preamble. The rest of the file uses [IFF](https://fileformat
 - [dexvert: `src/format/image/djvuBitmap.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/djvuBitmap.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 121
 - <https://pillow.readthedocs.io/en/latest/handbook/third-party-plugins.html>
+- [Wikipedia: DjVu](https://en.wikipedia.org/wiki/DjVu)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (DjVu multi-page document)

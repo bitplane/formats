@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["000", "spm"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Digital Instruments", "Veeco", "Bruker"]
 first_released: "~1990"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,34 +16,44 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "specification", "samples"]
 ---
 
 # Digital Instruments / Veeco NanoScope
 
-No description yet.
+Scan files from the NanoScope controllers of atomic force and other scanning probe microscopes. They were made by Digital Instruments, then Veeco, now Bruker. A file holds height maps and other measured channels, not ordinary pictures.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.spm`, or a number such as `.000`, `.001`, `.002`. From TrID:
+
+- NanoScope II: starts with `Data_File_Type 7`
+- NanoScope III and later, binary: starts with `\*File list`
+- NanoScope III, force curves: starts with `\*Force file list`
+- NanoScope III, text: starts with `?*File list`
 
 ## Versions and variants
 
-None recorded yet.
+| Kind | Source |
+|---|---|
+| NanoScope II | Gwyddion has a separate module for it |
+| NanoScope III, "version 3 or newer", binary or text | Gwyddion |
+| software versions 5.12 to 10.00 | range covered by Bruker's own Python package |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Gwyddion | decodes the picture: its format list: Nanoscope III (.spm, .001, .002) and Nanoscope II |
-| nanoscope (Python) | decodes the picture: published by Bruker under the Apache licence; versions 5.12 to 10.00, Windows only |
+| Gwyddion | reads NanoScope II, and NanoScope version 3 or newer: height maps and curves, limited support for volume data; read only |
+| nanoscope (Python) | Bruker's own package, Apache licence; reads versions 5.12 to 10.00; Windows only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://bio-formats.readthedocs.io/en/stable/supported-formats.html>
+- [Gwyddion's list of formats](https://gwyddion.net/documentation/user-guide-en/file-formats.html)
+- [nanoscope on PyPI](https://pypi.org/project/nanoscope/)
 
 ## Samples
 
@@ -59,15 +69,16 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+NanoScope III files start with a text header, beginning with the line `\*File list`; there is a binary and a text kind. The layout was not studied further.
 
 ## Open questions and notes
 
-- this batch first called it hard because Bio-Formats does not read it
-- that was wrong
+None recorded yet.
 
 ## Sources
 
 - Date: no source
-- `sources/p3/gwy/formats.html` (survey file; public link needed) (gwyddion.net/documentation/user-guide-en/file-formats.html)
 - <https://pypi.org/project/nanoscope/>
+- [Gwyddion module list](http://gwyddion.net/module-list.en.php)
+- [Gwyddion: file formats](https://gwyddion.net/documentation/user-guide-en/file-formats.html)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Veeco Nanoscope III SPM data)

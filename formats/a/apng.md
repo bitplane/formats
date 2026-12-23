@@ -1,12 +1,12 @@
 ---
 id: apng
 name: "APNG"
-also_known_as: []
+also_known_as: ["Animated Portable Network Graphics"]
 kinds: ["animation"]
 extensions: ["png"]
 mime_types: ["image/vnd.mozilla.apng", "image/png", "image/apng"]
 platforms: []
-developers: []
+developers: ["Stuart Parmenter", "Vladimir Vukićević", "Mozilla"]
 first_released: "2004"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # APNG
@@ -30,15 +30,16 @@ APNG supports 24-bit color and 8-bit transparency, whereas  GIF supports 256 col
 
 ## How to recognise it
 
-Not recorded yet.
+A normal PNG file (`89 50 4E 47 0D 0A 1A 0A`) that has an `acTL` chunk before its first `IDAT` chunk. The extension is `.png`, sometimes `.apng`.
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| First specification | 27 August 2004 | Written for Mozilla's own animations | [Wikipedia](https://en.wikipedia.org/wiki/APNG) |
+| PNG, third edition | 24 June 2025 | APNG becomes part of the PNG standard of the W3C | [Wikipedia](https://en.wikipedia.org/wiki/APNG), [W3C](https://www.w3.org/TR/png/#apng-frame-based-animation) |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| Animated Portable Network Graphics | not given | [fmt/935](https://pronom.nationalarchives.gov.uk/fmt/935) |
+PRONOM lists the format as [fmt/935](https://pronom.nationalarchives.gov.uk/fmt/935). The PNG group had voted against it in April 2007.
 
 ## What opens it
 
@@ -51,9 +52,7 @@ As PRONOM lists them:
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 - [Tom's Editor](https://fileformats.archiveteam.org/wiki/Tom%27s_Editor) (it's an image editor so displays only the first frame)
@@ -73,7 +72,6 @@ Not all of these have been checked against the table above.
 ## Samples
 
 - <http://littlesvr.ca/apng/samples.html>
-- <http://people.mozilla.com/~dolske/apng/demo.html>
 
 ## Original software
 
@@ -81,23 +79,19 @@ None recorded yet.
 
 ## Related formats
 
-- [MNG](../m/mng.md)
+- [PNG](../p/png.md): the format it extends
+- [MNG](../m/mng.md): the PNG group's own, more complex animation format
+- [GIF](../g/gif.md): the format it was meant to replace
 
 ## Technical specification
 
-Not written yet.
+From the PNG specification and Wikipedia. Three kinds of chunk are added to PNG:
 
-What the ArchiveTeam wiki says:
+- `acTL`: number of frames and of repeats
+- `fcTL`: one for each frame, with its size, place, time on screen and how it is mixed with the picture before
+- `fdAT`: like `IDAT`, but for the frames after the first, with a counter in front
 
-### Browser support
-
-APNG is supported on Mozilla Firefox (Gecko layout engine) as of version 3.0 (June 17, 2008), Safari (WebKit layout engine) as of version 8.0 (October 16, 2014), and Chrome (Blink layout engine) as of version 59 (June 5, 2017). It's also supported on Firefox for Android and iOS Safari.
-
-Blink layout engine based browsers like Google Chrome (pre version 59) and Opera (post version 15, pre version 46) require an add-on to render APNG files. 
-
-It was supported natively on Opera (Presto layout engine) from version 9.5 (June 12, 2008) through version 12.17 (April 23, 2014). Support was re-added in version 46 (Jun 20, 2017) when the Blink layout engine added APNG support.
-
-Microsoft Internet Explorer (Trident layout engine) does not support APNG.
+Old programs skip these chunks and show the ordinary picture.
 
 ## Open questions and notes
 
@@ -108,3 +102,4 @@ None recorded yet.
 - Date: <https://en.wikipedia.org/wiki/APNG>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/APNG), CC0
 - ffmpeg decoder/demuxer list
+- [Wikipedia: APNG](https://en.wikipedia.org/wiki/APNG)

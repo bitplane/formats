@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["dm4"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Gatan"]
 first_released: "2013?"
 date_basis: "sourced"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # DM4
 
-DM4 is an image format used by Digital Micrograph, a program used in [transmission electron microscopy](https://en.wikipedia.org/wiki/transmission_electron_microscopy), often in order to interface with the hardware made by the company that releases it ([Gatan](https://www.gatan.com/)). It contains a large amount of metadata in addition to the image itself. It succeeded [DM3](../d/dm3.md). It seems that it has only minor differences from DM3, possibily only limited to use of 64-bit integers as opposed to 32-bit ones and a size count for each tag (section).
+DM4 is the newer image file of Gatan's Digital Micrograph, a program for [transmission electron microscopy](https://en.wikipedia.org/wiki/transmission_electron_microscopy). It is [DM3](../d/dm3.md) with 8-byte sizes, so files can be larger than 2 GB, and came with version 2 of the Gatan Microscopy Suite.
 
 ## How to recognise it
 
@@ -30,31 +30,23 @@ DM4 files have the extension ".dm4". Their contents start with the version numbe
 
 ## Versions and variants
 
-None recorded yet.
+Files differ in byte order, given by the number at offset 12: 0 for big-endian (Mac), 1 for little-endian (PC).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | Bio-Formats | decodes the picture |
+| Gwyddion | decodes the picture |
+| [dm4](https://github.com/jamesra/dm4) (Python), James Anderson | reader; not checked further |
+| [DM3_Reader](https://imagej.nih.gov/ij/plugins/DM3_Reader.html) (ImageJ plugin) | listed by the ArchiveTeam wiki |
+| [Matlab importer by Fred Sigworth](https://www.mathworks.com/matlabcentral/fileexchange/43005-read-dm3-and-dm4-image-files) | listed by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- Digital Micrograph (made part of "Gatan Microscopy Suite") itself
-- [Bio-Formats](https://www.openmicroscopy.org/bio-formats/)
-- The [DM3_Reader plugin](https://imagej.nih.gov/ij/plugins/DM3_Reader.html) for [ImageJ](https://imagej.nih.gov/ij/index.html)
-- [Fred Sigworth's importer](https://www.mathworks.com/matlabcentral/fileexchange/43005-read-dm3-and-dm4-image-files) for [Matlab](https://fileformats.archiveteam.org/wiki/Matlab)
-- [DM4Reader by James Anderson](https://github.com/jamesra/dm4reader), written in [Python](https://fileformats.archiveteam.org/wiki/Python)
-
 ## Documentation
 
-### More links
-
-- [Unofficial format documentation](https://www.ntu.edu.sg/home/cbb/info/dmformat/index.html#dm4)
+- [Unofficial description of DM2, DM3 and DM4, archived 2019](https://web.archive.org/web/20190701081137/https://www.ntu.edu.sg/home/cbb/info/dmformat/index.html). Gatan does not publish the format; this was worked out from files
 
 ## Samples
 
@@ -62,15 +54,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- Gatan Microscopy Suite, commercial
 
 ## Related formats
 
-None recorded yet.
+- [DM3](../d/dm3.md): the version before
 
 ## Technical specification
 
-Not written yet.
+As DM3, with two differences: 8-byte integers replace the 4-byte ones in the file's structure, and each entry also has its length in bytes, so unknown ones can be skipped.
 
 ## Open questions and notes
 
@@ -81,3 +73,5 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/DM4>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DM4), CC0
 - <https://bio-formats.readthedocs.io/en/stable/formats/gatan-digital-micrograph.html>
+- [Unofficial description of DM2, DM3 and DM4, archived 2019](https://web.archive.org/web/20190701081137/https://www.ntu.edu.sg/home/cbb/info/dmformat/index.html)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Digital Micrograph DM4 format)

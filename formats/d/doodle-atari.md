@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["doodleAtari"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # Doodle (Atari)
@@ -26,11 +26,17 @@ Doodle is a raster image format used on Atari ST computers. It is apparently the
 
 ## How to recognise it
 
-Names other tools give it: `deark: doodle`, `Doodle Atari :doodle:`.
+Extension `.doo`. No signature; files are exactly 32,000 bytes long.
 
 ## Versions and variants
 
-None recorded yet.
+| Resolution | Colours | Source |
+|---|---|---|
+| 640 by 400 | 2 | the original kind |
+| 640 by 200 | 4 | written by other programs |
+| 320 by 200 | 16 | written by other programs |
+
+All are 32,000 bytes, and nothing in the file tells them apart ([MultimediaWiki](https://wiki.multimedia.cx/index.php?title=Doodle)).
 
 ## What opens it
 
@@ -38,20 +44,11 @@ None recorded yet.
 |---|---|
 | deark | decodes the picture |
 | abydosconvert | decodes the picture |
-| RECOIL | decodes the picture: plain 640 by 400 black-and-white screen |
+| RECOIL | decodes the picture: only 640 by 400 black and white |
 | XnView | named in its format list, depth unknown |
+| Konvertor, Tom's Editor, Tom's Viewer | listed by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL) (Supports only HiRes images)
-- [Tom's Editor](https://fileformats.archiveteam.org/wiki/Tom%27s_Editor)
-- [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer)
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
@@ -80,11 +77,10 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [DEGAS image](../d/degas-image.md): the same kind of screen dump, with a header
+- [Doodle! (C64)](../d/doodle-c64.md) is unrelated
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -106,3 +102,4 @@ None recorded yet.
 - [dexvert: `src/format/image/doodleAtari.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/doodleAtari.js)
 - [recoil: `recoil.fu` line 12455](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L12455)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 123
+- [MultimediaWiki: Doodle](https://wiki.multimedia.cx/index.php?title=Doodle)

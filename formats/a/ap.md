@@ -1,7 +1,7 @@
 ---
 id: ap
 name: "AP*"
-also_known_as: []
+also_known_as: ["APAC", "Any Point Any Color", "Plasma 256"]
 kinds: ["raster"]
 extensions: ["256", "ap2", "apa", "apc", "plm"]
 mime_types: []
@@ -16,17 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["apStar"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # AP*
 
-AP* is a set of similar graphics formats for the Atari with unknown origin.
-
-`.plm` files may be from a program called Plasma 256.
-
-`.apc` files may be from something called Any Point, Any Color.
+A set of closely related picture formats for Atari 8-bit computers, with 80 × 96 large pixels in 256 colours. The page's name stands for extensions that begin with `.ap`. Where they come from is mostly unknown.
 
 ## How to recognise it
 
@@ -34,7 +30,10 @@ Files are exactly 7684, 7680, or 7720 bytes long. (source: [RECOIL](https://file
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| `.256`, `.ap2` | not found | 7,680 or 7,684 bytes; colours in the first half, brightness in the second | [RECOIL](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu) |
+| `.apc`, `.apa`, `.plm` | not found | 7,680 or 7,720 bytes; lines of colour and brightness in turn | as above |
 
 ## What opens it
 
@@ -44,15 +43,9 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-None found yet.
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `Decode256` and `DecodeApc`
 
 ## Samples
 
@@ -64,18 +57,21 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Apac3 APP](../a/apac3-app.md): the same pictures, packed
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The picture is 96 rows. Each row has 40 bytes that give 80 pixels one of 16 brightness levels, and 40 bytes that give them one of 16 colours. The computer shows the two on lines next to each other, so the eye mixes them.
+
+In `.256` and `.ap2` files all colour rows come first and the brightness rows start at offset 3,840. In the other files a colour row and a brightness row alternate.
 
 ## Open questions and notes
 
-None recorded yet.
+- The wiki connects `.plm` with a program called Plasma 256 and `.apc` with "Any Point, Any Color". RECOIL's list calls `.256` and `.ap2` "Paint 256".
 
 ## Sources
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/AP%2A), CC0
 - [recoil: `recoil.fu` line 17678](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L17678)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `Decode256` and `DecodeApc`

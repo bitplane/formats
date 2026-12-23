@@ -11,13 +11,13 @@ first_released: "2004"
 date_basis: "sourced"
 registry_ids:
   just_solve: "DNG"
-  pronom: ["fmt/436", "fmt/152", "fmt/437", "fmt/438", "fmt/730"]
+  pronom: ["fmt/436", "fmt/152", "fmt/437", "fmt/438", "fmt/730", "fmt/1841", "fmt/1842", "fmt/1943"]
   wikidata: []
   loc: ["fdd000188"]
   dexvert: ["dng"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # DNG
@@ -36,15 +36,18 @@ Names other tools give it: `TIFF image data`.
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version | Date | PRONOM | Source |
+|---|---|---|---|
+| 1.0 | September 2004 | [fmt/436](https://pronom.nationalarchives.gov.uk/fmt/436) | ArchiveTeam wiki |
+| 1.1 | February 2005 | [fmt/152](https://pronom.nationalarchives.gov.uk/fmt/152) | [Wikipedia: Digital Negative](https://en.wikipedia.org/wiki/Digital_Negative) |
+| 1.2 | May 2008 (wiki: April) | [fmt/437](https://pronom.nationalarchives.gov.uk/fmt/437) | [Wikipedia: Digital Negative](https://en.wikipedia.org/wiki/Digital_Negative) |
+| 1.3 | June 2009 | [fmt/438](https://pronom.nationalarchives.gov.uk/fmt/438) | [Wikipedia: Digital Negative](https://en.wikipedia.org/wiki/Digital_Negative) |
+| 1.4 | September 2012 (wiki: June) | [fmt/730](https://pronom.nationalarchives.gov.uk/fmt/730) | [Wikipedia: Digital Negative](https://en.wikipedia.org/wiki/Digital_Negative) |
+| 1.5 | May 2019 | [fmt/1841](https://pronom.nationalarchives.gov.uk/fmt/1841) | [Wikipedia: Digital Negative](https://en.wikipedia.org/wiki/Digital_Negative) |
+| 1.6 | December 2021 | [fmt/1842](https://pronom.nationalarchives.gov.uk/fmt/1842) | [Wikipedia: Digital Negative](https://en.wikipedia.org/wiki/Digital_Negative) |
+| 1.7 | June 2023; 1.7.1 in September | [fmt/1943](https://pronom.nationalarchives.gov.uk/fmt/1943) | [Wikipedia: Digital Negative](https://en.wikipedia.org/wiki/Digital_Negative) |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| Digital Negative Format (DNG) | 1.0 | [fmt/436](https://pronom.nationalarchives.gov.uk/fmt/436) |
-| Digital Negative Format (DNG) | 1.1 | [fmt/152](https://pronom.nationalarchives.gov.uk/fmt/152) |
-| Digital Negative Format (DNG) | 1.2 | [fmt/437](https://pronom.nationalarchives.gov.uk/fmt/437) |
-| Digital Negative Format (DNG) | 1.3 | [fmt/438](https://pronom.nationalarchives.gov.uk/fmt/438) |
-| Digital Negative Format (DNG) | 1.4 | [fmt/730](https://pronom.nationalarchives.gov.uk/fmt/730) |
+Version 1.7 added JPEG XL compression.
 
 ## What opens it
 
@@ -97,7 +100,7 @@ Although the DNG specification is freely available, it makes frequent reference 
 
 ## Original software
 
-None recorded yet.
+- Adobe DNG Converter, free; writes the format
 
 ## Related formats
 
@@ -106,8 +109,6 @@ None recorded yet.
 - [TIFF/EP](../t/tiff-ep.md)
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -127,3 +128,5 @@ The term digital negative is also used generically, to mean any raw image from a
 - [libraw](https://github.com/LibRaw/LibRaw)
 - [dexvert: `src/format/image/dng.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/dng.js)
 - <https://pillow.readthedocs.io/en/latest/handbook/third-party-plugins.html>
+- [Wikipedia: Digital Negative](https://en.wikipedia.org/wiki/Digital_Negative)
+- [DNG specification 1.7](https://helpx.adobe.com/content/dam/help/en/photoshop/pdf/DNG_Spec_1_7_0_0.pdf)

@@ -1,12 +1,12 @@
 ---
 id: apple-pixlet-still
 name: "Apple Pixlet still"
-also_known_as: []
+also_known_as: ["Pixlet"]
 kinds: ["raster"]
-extensions: []
+extensions: ["mov"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Mac OS X"]
+developers: ["Apple"]
 first_released: "2003"
 date_basis: "sourced"
 registry_ids:
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # Apple Pixlet still
 
-No description yet.
+Single frames of Pixlet, a wavelet video codec that Apple presented in 2003. It is meant for editing film: every frame is packed on its own, so any of them can be seen as a still picture. It is stored in QuickTime files, not as a file of its own.
 
 ## How to recognise it
 
-Not recorded yet.
+Not a separate file type. In a QuickTime movie the codec would be named in the track's description.
 
 ## Versions and variants
 
-None recorded yet.
+FFmpeg's decoder accepts version 1 only.
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://ffmpeg.org/general.html>
+- [ffmpeg: `libavcodec/pixlet.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/pixlet.c)
 
 ## Samples
 
@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From FFmpeg's source. A frame starts with its length, version 1, width, height, number of wavelet levels and bit depth. The three colour planes follow, each split into bands of detail that are packed separately. FFmpeg gives pictures of up to 16 bits per part.
 
 ## Open questions and notes
 
@@ -66,5 +66,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/Pixlet>
+- Date: [Wikipedia: Pixlet](https://en.wikipedia.org/wiki/Pixlet) (shown at Apple's developer conference in 2003)
 - [ffmpeg: `libavcodec/pixlet.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/pixlet.c)

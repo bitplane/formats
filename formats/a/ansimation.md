@@ -1,7 +1,7 @@
 ---
 id: ansimation
 name: "ANSIMation"
-also_known_as: []
+also_known_as: ["ANSI animation", "VT100 animation"]
 kinds: ["text or character art"]
 extensions: ["ans", "vt"]
 mime_types: []
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # ANSIMation
@@ -30,11 +30,14 @@ ANSIMation data might be stored in a file, or it might be transmitted in realtim
 
 ## How to recognise it
 
-Not recorded yet.
+There is no way to tell these files from ordinary [ANSI Art](../a/ansi-art.md), except that they draw over the same places many times.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| ANSI animation | 1992 or earlier | For DOS computers and bulletin boards; samples from 1992 exist | [Artscene](http://artscene.textfiles.com/acid/ARTPACKS/1992/) |
+| VT100 animation | not found | For VT100 terminals; the extension is `.vt` | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ANSIMation) |
 
 ## What opens it
 
@@ -42,13 +45,7 @@ None recorded yet.
 |---|---|
 | FFmpeg | decodes the picture |
 
-This comes from an independent secondary source. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [FFmpeg](https://fileformats.archiveteam.org/wiki/FFmpeg)
+FFmpeg's support is named by the ArchiveTeam wiki. No files have been opened to test it.
 
 ## Documentation
 
@@ -66,11 +63,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [ANSI Art](../a/ansi-art.md): the same codes for still pictures
 
 ## Technical specification
 
-Not written yet.
+See [ANSI Art](../a/ansi-art.md). The file holds no timing. The speed is that of the modem line or a number of bytes per second chosen by the viewer.
 
 ## Open questions and notes
 

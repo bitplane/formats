@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["map", "fpg", "pal", "fnt"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["Hammer Technologies"]
 first_released: "~1998"
 date_basis: "sourced"
 registry_ids:
@@ -16,15 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["divGamesStudioMap"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # DIV Games Studio
 
-DIV Games Studio is a video game creation application originally developed by Hammer Technologies. It has a number of native data file formats.
-
-It was originally for DOS. Later versions support other platforms.
+DIV Games Studio is a program for making games, originally for DOS, by Hammer Technologies. It has its own formats for single pictures (`.map`), sets of pictures (`.fpg`), palettes (`.pal`) and fonts (`.fnt`).
 
 ## How to recognise it
 
@@ -38,37 +36,31 @@ Names other tools give it: `DIV Games Studio Map`, `deark: div_map (DIV MAP)`, `
 
 ## Versions and variants
 
-None recorded yet.
+| Kind | Signature | Contents |
+|---|---|---|
+| `.map` | `map` | one picture in 256 colours |
+| `.fpg` | `fpg` | up to 999 pictures sharing one palette |
+| `.fpg`, 16-bit | `f16` | the same with 16-bit pixels |
+| `.pal` | `pal` | palette |
+| `.fnt` | `fnt` | font in 256 colours |
+| `.ifs` | `IFS` and a zero byte | outlines for the font maker |
+
+Later systems such as Fenix and BennuGD have variants with more colours and compression; see [Fenix / BennuGD map](../f/fenix-bennugd-map.md). Signatures are from TrID.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture: marked experimental; the notes name only the .map picture, not .fpg libraries, .pal or .fnt |
+| DIV Games Studio | original program: reads and writes; source code published |
+| deark | decodes the picture: `.map` only |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-DIV Games Studio:
-- [DIV Games Studio](https://winworldpc.com/product/div-games-studio/1x), at WinWorld
-- [Joystick 123](https://archive.org/details/Joystick_Magazine_-_Numero_CD_123_-_Fevrier_2001) → joycd123_2.iso → Data/sharewares/Utilitaires/div_trial.zip
-Other:
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [deark](https://entropymine.com/deark/)
-
 ## Documentation
 
-- <https://github.com/vii1/DIV/wiki/Formatos-de-archivo> (in Spanish)
-
-### More links
-
+- [File formats](https://github.com/vii1/DIV/wiki/Formatos-de-archivo) (in Spanish), with pages for [MAP](https://github.com/vii1/DIV/wiki/Formato-MAP), [FPG](https://github.com/vii1/DIV/wiki/Formato-FPG), [FNT](https://github.com/vii1/DIV/wiki/Formato-FNT) and others
 - [DIV-Arena](https://div-arena.co.uk/)
-- <https://github.com/DIVGAMES/DIV-Games-Studio>
-- <https://github.com/vii1/DIV>
 
 ## Samples
 
@@ -84,15 +76,14 @@ Other:
 
 ## Original software
 
-None recorded yet.
+- [DIV Games Studio](https://winworldpc.com/product/div-games-studio/1x) at WinWorld, and [versions 1 and 2](https://archive.org/details/div-games-studio) on archive.org; write the formats
+- Source code: [DIVGAMES/DIV-Games-Studio](https://github.com/DIVGAMES/DIV-Games-Studio), [vii1/DIV](https://github.com/vii1/DIV)
 
 ## Related formats
 
-None recorded yet.
+- [Fenix / BennuGD map](../f/fenix-bennugd-map.md): later variants
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -120,3 +111,5 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DIV_Games_Studio), CC0
 - [deark: `modules/divgs.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/divgs.c)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 108
+- vii1/DIV wiki: [MAP](https://github.com/vii1/DIV/wiki/Formato-MAP), [FPG](https://github.com/vii1/DIV/wiki/Formato-FPG), [FNT](https://github.com/vii1/DIV/wiki/Formato-FNT)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (DIV Games Studio Map)

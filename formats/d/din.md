@@ -16,35 +16,29 @@ registry_ids:
   loc: []
   dexvert: ["din"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["original software"]
 ---
 
 # DIN
 
-DIN is a graphics format for the Atari line of computers.
+DIN is a picture format for Atari 8-bit computers. It shows two frames in turn, one in a fine two-colour text mode and one in a four-colour text mode, both made from redefined characters. Together they give up to 10 colours at 320 by 192.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.din`. Files are exactly 17,351 bytes long and the first byte is `03`.
 
 ## Versions and variants
 
-None recorded yet.
+No versions are known. RECOIL reads it with the same code as the Interlace Character Editor formats.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: shares the ICE decoder; its mode is picked by the caller |
+| RECOIL | decodes the picture: both frames, blended; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
@@ -64,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: a type byte (3), six colour bytes, 16,384 bytes of character shapes and a 960-byte screen of 40 by 24 characters used by both frames. No compression.
 
 ## Open questions and notes
 
@@ -75,3 +69,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/DIN>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DIN), CC0
 - [recoil: `recoil.fu` line 19179](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L19179)
+- [RECOIL: `recoil.fu` line 19240](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L19240) (`DecodeAtari8Ice`, mode 3)

@@ -1,12 +1,12 @@
 ---
 id: apple-ii-double-hi-res-screen-dump
 name: "Apple II double hi-res screen dump"
-also_known_as: []
+also_known_as: ["DHR", "DHGR"]
 kinds: ["raster"]
 extensions: ["dhgr", "dhr"]
 mime_types: []
 platforms: ["Apple IIe"]
-developers: []
+developers: ["Apple"]
 first_released: "1983"
 date_basis: "sourced"
 registry_ids:
@@ -16,33 +16,37 @@ registry_ids:
   loc: []
   dexvert: ["a2eDoubleHighRes"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["samples"]
 ---
 
 # Apple II double hi-res screen dump
 
-No description yet.
+A copy of the screen memory of an Apple IIe or later in its double high-resolution mode. Many drawing programs saved pictures this way.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. Files are 16,384 bytes long. On the Apple II they have type `BIN` or `FOT`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Not packed | not found | 16 KB; file type `FOT`, extra type 0000 to 3FFF, or `BIN` | [CiderPress II](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/DoubleHiRes-notes.md) |
+| Packed | not found | Packed with Apple's PackBytes; file type `FOT`, extra type 4001 | as above |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: plain 16,384-byte screens, drawn in black and white |
+| CiderPress II (open source, C#) | reads both kinds, in black and white or colour |
+| RECOIL | reads plain 16,384-byte files, in black and white |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/Apple_IIe>
+- [CiderPress II: Double hi-res notes](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/DoubleHiRes-notes.md)
 
 ## Samples
 
@@ -54,11 +58,13 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Apple II lo-res / hi-res screen dump](../a/apple-ii-lo-res-hi-res-screen-dump.md): the older mode with the same order of lines
 
 ## Technical specification
 
-Not written yet.
+From CiderPress II's notes. The first 8 KB come from the computer's extra memory and the second 8 KB from its main memory. Bytes from the two halves alternate across the screen, and seven bits of each byte are used. The picture can be seen as 560 × 192 pixels in black and white, or as 140 × 192 pixels in 16 colours.
+
+The rows are not in order: they are stored in the same mixed-up way as in normal high resolution.
 
 ## Open questions and notes
 
@@ -68,3 +74,4 @@ None recorded yet.
 
 - Date: <https://en.wikipedia.org/wiki/Apple_IIe>
 - [recoil: `recoil.fu` line 8672](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L8672)
+- [CiderPress II: Double hi-res notes](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/DoubleHiRes-notes.md)

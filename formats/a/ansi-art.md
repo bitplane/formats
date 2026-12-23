@@ -1,11 +1,11 @@
 ---
 id: ansi-art
 name: "ANSI Art"
-also_known_as: []
+also_known_as: ["ANSI graphics"]
 kinds: ["text or character art"]
 extensions: ["ans"]
 mime_types: []
-platforms: []
+platforms: ["DOS"]
 developers: []
 first_released: "~1985"
 date_basis: "unsourced estimate"
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["ans"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: ["date"]
 ---
 
 # ANSI Art
@@ -26,11 +26,11 @@ ANSI Art is a variant on [ASCII Art](../a/ascii-art.md) which uses [ANSI escape 
 
 ## How to recognise it
 
-Names other tools give it: `ANSI escape sequence text`, `ANSI Art with SAUCE metadata`, `ISO-8859 text, with escape sequences`, `deark: ansiart`.
+There is no reliable signature. Files often start with an escape code, `1B 5B`. The end of the file may hold a SAUCE record, whose first bytes are `SAUCE00`. The usual extension is `.ans`; `.ice` and others are rarer.
 
 ## Versions and variants
 
-None recorded yet.
+There are no numbered versions. The wiki notes many variants and extensions, usually with nothing in the file to tell them apart.
 
 ## What opens it
 
@@ -43,13 +43,10 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [Ansilove](https://www.ansilove.org/): Open-source tools to convert ANSI art and similar formats to [PNG](../p/png.md) images
 - [ACiD View](https://sourceforge.net/projects/acidview6-win32/): ANSI art (and other format) viewer for Windows
-- [FFmpeg](https://fileformats.archiveteam.org/wiki/FFmpeg)
 - [PabloDraw](http://picoe.ca/products/pablodraw/)
 - [Moebius](http://www.andyh.org/moebius/)
 - [piece](https://github.com/tehmaze/piece)
@@ -58,8 +55,6 @@ Not all of these have been checked against the table above.
 - See also GitHub repository zzo38/superzz0 files misc/cbgconv.c and misc/cbgconv.doc
 
 ## Documentation
-
-- Specification: <https://github.com/bbsninja/piece/blob/master/docs/format/ansi.txt>
 
 ### More links
 
@@ -75,10 +70,7 @@ Not all of these have been checked against the table above.
 - [Sixteen Colors Archive at GitHub](https://github.com/sixteencolors/sixteencolors-archive)
 - [TEXTFILES: The ANSI Art Collection](http://artscene.textfiles.com/ansi/)
 - <http://cd.textfiles.com/darkdomain/artpacks/>
-- [BBS Ninja](http://bbs.ninja/)
 - [Artpacks.org](https://artpacks.org/)
-- → PAINCAVE.ANS
-- , contains some *.ANS files
 - [dexvert samples: ans](https://sembiance.com/fileFormatSamples/image/ans/)
 
 ## Original software
@@ -124,13 +116,12 @@ A few programs implement "doorway mode" which allows all character codes 0 to 31
 
 For information about the escape codes used in ANSI Art files, see [ANSI escape code](https://fileformats.archiveteam.org/wiki/ANSI_escape_code). Only documents with information specific to ANSI Art are listed here.
 
-- [piece: docs/format/ansi.txt](https://github.com/bbsninja/piece/blob/master/docs/format/ansi.txt)
 - [24-bit Ansi](http://picoe.ca/2014/03/07/24-bit-ansi/)
 - [abydos information about ANSI graphics](http://snisurset.net/code/abydos/ansi.html)
 
 ## Open questions and notes
 
-None recorded yet.
+- The date of about 1985 has no source. TheDraw, the best-known early editor, came out in 1986.
 
 ## Sources
 
@@ -139,3 +130,5 @@ None recorded yet.
 - ffmpeg decoder/demuxer list
 - [dexvert: `src/format/image/ans.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/ans.js)
 - [deark: `modules/ansiart.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/ansiart.c)
+- [Wikipedia: ANSI art](https://en.wikipedia.org/wiki/ANSI_art)
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `ANSI escape sequence text`, `ANSI Art with SAUCE metadata`

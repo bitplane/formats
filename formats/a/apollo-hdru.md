@@ -15,18 +15,18 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+opened_by: "PNGCrushCS only"
+status: researched
+needs: ["date", "versions", "samples", "original software"]
 ---
 
 # Apollo HDRU
 
-No description yet.
+A scanned black-and-white page that XnView lists as Apollo HDRU. A link to Apollo Computer, whose name it has, was not found.
 
 ## How to recognise it
 
-Not recorded yet.
+The first two bytes are `01 01`, according to PNGCrushCS. The extensions are `.hdru`, `.hdr` and `.gn`.
 
 ## Versions and variants
 
@@ -43,7 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -55,11 +55,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [HRU](../h/hru.md): XnView's list has it next to this one, and the ArchiveTeam wiki calls its origin unknown, says PNGCrushCS
 
 ## Technical specification
 
-Not written yet.
+The only source is PNGCrushCS, which worked it out by giving XnView files built on a guess. The header has 16 bytes, big-endian: `01 01`, kind of compression (none, Group 3 or Group 4 fax), dots per inch, width, height, and 6 bytes that seem to do nothing. The picture has one bit per pixel, and a set bit is white.
 
 ## Open questions and notes
 

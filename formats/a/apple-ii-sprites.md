@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["a2Sprites"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions", "samples", "original software"]
 ---
 
 # Apple II sprites
 
-No description yet.
+A list of numbers in plain text that draws one or more shapes on an Apple II screen. Which program made it was not found.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The file is text; the extension `.spr` is shared with many other formats.
 
 ## Versions and variants
 
@@ -43,7 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeAppleSpr`
 
 ## Samples
 
@@ -59,14 +59,15 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The file is a row of numbers, separated by spaces or line ends. They can be decimal, hexadecimal with `$` in front, or binary with `%`. For each shape there are five numbers: width in bytes, height, order, and left and top position. Then come the bytes of the shape, 8 pixels each, column by column if the order is 2, otherwise row by row. A height of 0 ends the list.
 
 ## Open questions and notes
 
-None recorded yet.
+- dexvert's author knew only one sample.
 
 ## Sources
 
 - Date: no source
 - [recoil: `recoil.fu` line 8756](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L8756)
 - [dexvert: `src/format/image/a2Sprites.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/a2Sprites.js)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeAppleSpr`

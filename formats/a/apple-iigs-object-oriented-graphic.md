@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["unsupported"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # Apple IIgs Object Oriented Graphic
 
-No description yet.
+Drawings made of shapes from drawing programs on the Apple IIGS, such as the one in AppleWorks GS and Draw Plus. dexvert lists the type but does not convert it.
 
 ## How to recognise it
 
-Not recorded yet.
+On the Apple IIGS the file type is `DRW`, by dexvert's list. Nothing about the contents was found.
 
 ## Versions and variants
 
@@ -38,7 +38,7 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found yet.
 
 ## Samples
 
@@ -48,11 +48,10 @@ None recorded yet.
 
 - AppleWorks GS 1.1, Draw Plus; Apple IIgs; full program
 - Where: AppleWorks GS 1.1, Draw Plus and GraphicWriter III disks on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 
-None recorded yet.
+- [Apple IIGS super hi-res screen dump](../a/apple-iigs-super-hi-res-screen-dump.md): pixel pictures from the same computer
 
 ## Technical specification
 
@@ -60,7 +59,7 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- Apple's File Type Notes may describe these files. The copies found on the web were on sites that refuse automated readers.
 
 ## Sources
 

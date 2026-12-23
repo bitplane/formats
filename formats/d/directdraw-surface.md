@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["texture"]
 extensions: ["dds"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Microsoft"]
 first_released: "~1999"
 date_basis: "sourced"
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["dds", "ddsMIPChain", "dxtMipmap"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # DirectDraw Surface
@@ -32,11 +32,13 @@ Names other tools give it: `DirectX DirectDraw Surface`, `Microsoft DirectDraw S
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| DirectX 7 | 1999 | first version | [Wikipedia: DirectDraw Surface](https://en.wikipedia.org/wiki/DirectDraw_Surface) |
+| DirectX 8 | not found | volume textures | [Wikipedia: DirectDraw Surface](https://en.wikipedia.org/wiki/DirectDraw_Surface) |
+| Direct3D 10 | not found | arrays of textures | [Wikipedia: DirectDraw Surface](https://en.wikipedia.org/wiki/DirectDraw_Surface) |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| DirectDraw Surface | not given | [fmt/1040](https://pronom.nationalarchives.gov.uk/fmt/1040) |
+PRONOM: [fmt/1040](https://pronom.nationalarchives.gov.uk/fmt/1040).
 
 ## What opens it
 
@@ -73,12 +75,9 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-- Microsoft's [Reference for DDS](http://msdn.microsoft.com/en-us/library/windows/desktop/bb943992%28v=vs.85%29.aspx)
-
-### More links
-
+- [Programming Guide for DDS](https://learn.microsoft.com/en-us/windows/win32/direct3ddds/dx-graphics-dds-pguide), Microsoft: file layout and header
+- Older addresses of the same reference: [1](http://msdn.microsoft.com/en-us/library/windows/desktop/bb943992%28v=vs.85%29.aspx), [2](http://msdn.microsoft.com/en-us/library/windows/desktop/bb943990%28v=vs.85%29.aspx)
 - [Wikipedia article](https://en.wikipedia.org/wiki/DirectDraw_Surface)
-- [Microsoft's DDS page](http://msdn.microsoft.com/en-us/library/windows/desktop/bb943990%28v=vs.85%29.aspx)
 
 ## Samples
 
@@ -93,11 +92,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- `.dxtmipmap`: a similar texture found in games, read by Game Extractor through dexvert
 
 ## Technical specification
 
-Not written yet.
+Little-endian. From Microsoft's guide: the file starts with `DDS `, then a header that describes the picture and its pixel format, then the pixels, uncompressed or in DXTn blocks. One file can hold a single picture, a picture with smaller copies (mipmaps), a cube map, a volume or, since Direct3D 10, an array of pictures.
 
 ## Open questions and notes
 
@@ -113,3 +112,4 @@ Not written yet.
 - [dexvert: `src/format/image/dds.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/dds.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 119
 - [im: `coders/dds.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/dds.c)
+- [Microsoft: Programming Guide for DDS](https://learn.microsoft.com/en-us/windows/win32/direct3ddds/dx-graphics-dds-pguide)

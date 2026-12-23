@@ -1,12 +1,12 @@
 ---
 id: apple-ii-lo-res-hi-res-screen-dump
 name: "Apple II lo-res / hi-res screen dump"
-also_known_as: []
+also_known_as: ["HGR"]
 kinds: ["raster"]
 extensions: ["hgr"]
 mime_types: []
 platforms: ["Apple II"]
-developers: []
+developers: ["Apple"]
 first_released: "1977"
 date_basis: "sourced"
 registry_ids:
@@ -16,33 +16,40 @@ registry_ids:
   loc: []
   dexvert: ["a2HighRes"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["samples"]
 ---
 
 # Apple II lo-res / hi-res screen dump
 
-No description yet.
+A copy of the screen memory of an Apple II home computer, mostly in its high-resolution mode. Many drawing programs and games stored pictures this way.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. Files are 8,184 to 8,192 bytes long. On the Apple II they have type `BIN` or `FOT`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Not packed | 1977 | About 8 KB | [CiderPress II](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/HiRes-notes.md) |
+| Packed | not found | Packed with Apple's PackBytes; file type `FOT`, extra type 4000 | as above |
+| LZ4FH | not found | A modern packed kind; extra type 8066 | as above |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: high resolution only, drawn in black and white; lo-res screens were not found in it |
+| CiderPress II (open source, C#) | reads the plain, PackBytes and LZ4FH kinds, in black and white or colour |
+| RECOIL | reads plain files, in black and white |
+
+No program was found that opens low-resolution screens as files.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/Apple_II_(original)>
+- [CiderPress II: Hi-res notes](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/HiRes-notes.md)
 
 ## Samples
 
@@ -54,17 +61,20 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Apple II double hi-res screen dump](../a/apple-ii-double-hi-res-screen-dump.md): the later mode with twice the pixels
 
 ## Technical specification
 
-Not written yet.
+From CiderPress II's notes. The picture is 280 × 192 pixels, 40 bytes per row, 7 pixels per byte with the leftmost in the lowest bit. Rows are not in order: groups of three rows, one from each third of the screen, share 128 bytes, 8 of which are not shown.
+
+There is no colour stored as such. Two set pixels side by side are white. Single ones look green or purple by their position, and the top bit of the byte changes that to orange or blue.
 
 ## Open questions and notes
 
-None recorded yet.
+- The low-resolution screen (40 × 48 blocks) is another part of the memory. No file format that holds it was found.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Apple_II_(original)>
 - [recoil: `recoil.fu` line 8655](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L8655)
+- [CiderPress II: Hi-res notes](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/HiRes-notes.md)

@@ -1,12 +1,12 @@
 ---
 id: ansi-379
 name: "ANSI 379"
-also_known_as: []
+also_known_as: ["INCITS 379"]
 kinds: ["scientific or geospatial"]
 extensions: []
 mime_types: []
 platforms: []
-developers: []
+developers: ["INCITS"]
 first_released: "2004"
 date_basis: "sourced"
 registry_ids:
@@ -16,37 +16,33 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "samples", "reverse engineering"]
+status: researched
+needs: ["specification", "samples"]
 ---
 
 # ANSI 379
 
-ANSI 379, AKA INCITS 379, is a raster graphics format for storing images of human irises for the purpose of biometric identification. (source: <https://www.incits.org/news-events/press-releases/incits-announces-the-approval-of-five-biometric-data-interchange-format-standards)> It can be compressed or uncompressed, and use rectangular or polar coordinates.
+ANSI 379, AKA INCITS 379, is a raster graphics format for storing images of human irises for the purpose of biometric identification. (source: <https://www.incits.org/news-events/press-releases/incits-announces-the-approval-of-five-biometric-data-interchange-format-standards>) It can be compressed or uncompressed, and use rectangular or polar coordinates.
 
 ## How to recognise it
 
-Not recorded yet.
+Not found. Records of the related ISO/IEC 19794-6 start with `IIR` and a zero byte, by BiomDI's header file; whether INCITS 379 does the same was not confirmed.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| INCITS 379-2004 | 2004 | First edition | [INCITS](https://www.incits.org/news-events/press-releases/incits-announces-the-approval-of-five-biometric-data-interchange-format-standards) |
 
 ## What opens it
-
-No open reader for the full picture was found.
 
 | Program | What it does |
 |---|---|
 | BiomDI | partial |
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+### From the ArchiveTeam wiki
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Megamatcher](https://neurotechnology.com/download.html#megamatcher_verifinger_verilook_verieye_sdk_trial) (source: <https://neurotechnology.com/cgi-bin/biometric-components.cgi?ref=mm&component=iris-fast-xtr)> (Untested)
+- [Megamatcher](https://neurotechnology.com/download.html#megamatcher_verifinger_verilook_verieye_sdk_trial) (source: <https://neurotechnology.com/cgi-bin/biometric-components.cgi?ref=mm&component=iris-fast-xtr>) (Untested)
 
 ## Documentation
 
@@ -63,12 +59,11 @@ None recorded yet.
 ## Original software
 
 - BiomDI; any, open source; library; a third party's
-- Best starting point available: only a viewer or converter
-- Remark: reads part of the format
 
 ## Related formats
 
-None recorded yet.
+- ISO/IEC 19794-6: the international standard for iris pictures, which NIST's BiomDI library supports
+- [ANSI 381](../a/ansi-381.md): fingerprint pictures, from the same group of standards
 
 ## Technical specification
 
@@ -85,3 +80,4 @@ Not written yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ANSI_379), CC0
 - <https://www.nist.gov/services-resources/software/biomdi-software-tools-supporting-standard-biometric-data-interchange>
 - <https://github.com/usnistgov/biomdi/tree/master/irisimage>
+- [BiomDI: `iid.h`](https://github.com/usnistgov/biomdi/blob/master/irisimage/src/include/iid.h)
