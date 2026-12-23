@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # Flexible Line Interpretation
@@ -32,29 +32,20 @@ Not recorded yet.
 
 ## Versions and variants
 
-None recorded yet.
+This page is about the graphics trick and the family of formats that use it. The formats have their own pages; see below.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture |
+| RECOIL | decodes many of the formats |
 
-This comes from an independent secondary source. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- <http://www.zimmers.net/anonftp/pub/cbm/c64/graphics/viewers/>
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-### More links
-
 - [C64 Graphics Modes](http://www.studiostyle.sk/dmagic/gallery/gfxmodes.htm)
-- [Codebase 64 wiki: C64 Graphics File Format Specs](http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03)
+- [Codebase 64: C64 graphics file formats](http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03)
 
 ## Samples
 
@@ -68,11 +59,9 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [AFLI-Editor](../a/afli-editor.md), [BFLI](../b/bfli.md), [FFLI](../f/ffli.md), [FLI Graph](../f/fli-graph.md), [FLI Profi](../f/fli-profi.md), [Hires FLI Designer](../h/hires-fli-designer.md): formats that use it
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -88,7 +77,7 @@ Examples of formats that (presumably) use FLI:
 
 ## Open questions and notes
 
-None recorded yet.
+Not one format but a family.
 
 ## Sources
 

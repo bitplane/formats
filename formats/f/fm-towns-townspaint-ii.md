@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["townsPaintII"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "original software", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "original software", "reverse engineering"]
 ---
 
 # FM Towns TownsPaint II
 
-No description yet.
+The picture format of TownsPaint II, a paint program for the FM Towns, a Japanese computer by Fujitsu.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.pii`. Files begin with `PII TownsPaintII` and a version, such as `V1.1L10` or `V2.1L10`.
 
 ## Versions and variants
 
-None recorded yet.
+Versions 1 and 2 are known by their signatures (TrID).
 
 ## What opens it
 
@@ -46,10 +46,7 @@ None found yet.
 
 ## Original software
 
-- TownsPaint II; FM Towns
-- Where: no copy of the program, loader or format note found: file listings of Free Software Collections 4, 6, 7, 8, 10 and 11 and the Neo Kobe list were read; what it exports is unknown
-- Best starting point available: only sample files
-- Remark: no copy found
+The file lists of FM Towns Free Software Collections 4, 6, 7, 8, 10 and 11 on archive.org were read.
 
 ## Related formats
 
@@ -61,12 +58,11 @@ Not written yet.
 
 ## Open questions and notes
 
-- begins "PII TownsPaintII V1.1L10" or "V2.1L10"
 - sizes from 54 to 411 KB
 - no reader found in deark, RECOIL, abydos, wuimg, XnView or PNGCrushCS's lists
 
 ## Sources
 
 - Date: no source
-- `sources/p3/un` (survey file; public link needed) (towns_*.html, nk.json)
 - [dexvert: `src/format/unsupported.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/unsupported.js)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (TownsPaint II (v1))

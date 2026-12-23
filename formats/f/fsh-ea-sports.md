@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["texture"]
 extensions: ["fsh"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Electronic Arts"]
 first_released: "~1995"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "specification"]
 ---
 
 # FSH (EA Sports)
 
-FSH is a graphics format used by the NBA Live series of video games, and maybe other video games from EA Sports.
-
-FSH files may appear on their own, or be contained inside .[VIV](https://fileformats.archiveteam.org/wiki/VIV) files.
-
-It appears that there are multiple incompatible versions of FSH. We've had little success getting viewers that claim to support FSH to actually do so.
+FSH is a texture format in PC games by Electronic Arts, such as the NBA Live series. One file can hold many pictures. Other machines have sister formats, such as SSH, XSH, PSH and GSH.
 
 ## How to recognise it
 
@@ -34,38 +30,23 @@ Not recorded yet.
 
 ## Versions and variants
 
-None recorded yet.
+There are two main types, according to the wiki pages that EA Graphics Manager links to, and many ways to store the pixels. The ArchiveTeam wiki warns that some viewers fail for this reason.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| EA Graphics Manager (Python, open source) | decodes the picture: opens, previews and exports FSH images |
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: layout from: not stated; no outside check claimed |
-| XnView | named in its format list, depth unknown |
-
-PNGCrushCS says its layout came from: not stated.
+| [EA Graphics Manager](https://github.com/bartlomiejduda/EA-Graphics-Manager) (Python) | shows, exports and replaces pictures; also reads the sister formats; its README lists the kinds |
+| PNGCrushCS (C#) | decodes the picture; gives no source for its layout |
+| [FshEd](http://forums.nba-live.com/downloads.php?cat=3) (Windows) | editor, listed by the ArchiveTeam wiki |
+| IrfanView (with a plug-in), XnView, Konvertor | listed by the ArchiveTeam wiki; not confirmed |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [FshEd](http://forums.nba-live.com/downloads.php?cat=3)
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) (unconfirmed)
-- [IrfanView](http://www.irfanview.com/) (with plugin; read/write; unconfirmed)
-
 ## Documentation
 
-### More links
-
-- [FSH Files](http://wiki.nba-live.com/index.php?n=Patching.FSH), from the NBA Live Series Center Wiki
-- [VIV Files](http://wiki.nba-live.com/index.php?n=Patching.VIV), from the NBA Live Series Center Wiki
-- [Brien Smith / EA Graphics Editor / FshEd](http://wiki.nba-live.com/index.php?n=People.BrienSmith), from the NBA Live Series Center Wiki
-- [NBA Live (video game series)](https://en.wikipedia.org/wiki/NBA_Live_%28video_game_series%29)
-- [EA Sports](https://en.wikipedia.org/wiki/EA_Sports)
+- [EA SSH FSH Image, type 1](https://rewiki.miraheze.org/wiki/EA_SSH_FSH_Image_(Type_1)) and [type 2](https://rewiki.miraheze.org/wiki/EA_SSH_FSH_Image_(Type_2)) (addresses from EA Graphics Manager, not opened)
+- The NBA Live wiki's page on FSH no longer exists
 
 ## Samples
 
@@ -95,3 +76,4 @@ Not written yet.
 - <https://github.com/bartlomiejduda/EA-Graphics-Manager>
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Fsh`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Fsh)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 128
+- [EA Graphics Manager](https://github.com/bartlomiejduda/EA-Graphics-Manager)

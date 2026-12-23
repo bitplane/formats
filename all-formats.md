@@ -133,7 +133,7 @@
 | ~1985 | [Doodle (Atari)](formats/d/doodle-atari.md) | doo | raster | open tool |
 | 1985 | [DrawIt (Atari)](formats/d/drawit-atari.md) | dit | raster | open tool |
 | 1985 | [Electronika BK screen](formats/e/electronika-bk-screen.md) | pic bks | raster | open tool |
-| ~1985 | [Fig](formats/f/fig.md) | fig | vector | open tool |
+| 1985 | [Fig](formats/f/fig.md) | fig | vector | open tool |
 | 1985 | [GEM Raster](formats/g/gem-raster.md) | img ximg timg | raster | library |
 | 1985 | [GEM VDI Metafile](formats/g/gem-vdi-metafile.md) | gem gdi | vector | AI-written decoder only |
 | ~1985 | [Generic CADD](formats/g/generic-cadd.md) | gcd | vector | nothing found |
@@ -618,7 +618,7 @@
 | 1991 | [FAXX](formats/f/faxx.md) | faxx | fax or scanned page | open tool |
 | ~1991 | [FM Towns TK4 graphic](formats/f/fm-towns-tk4-graphic.md) | tk4 | raster | nothing found |
 | ~1991 | [FM Towns TownsPaint II](formats/f/fm-towns-townspaint-ii.md) | pii | raster | nothing found |
-| ~1991 | [FM Towns TownsPaint II / TK4 / HEL](formats/f/fm-towns-townspaint-ii-tk4-hel.md) | pii tk4 hel | raster | open tool |
+| ~1991 | [FM Towns TownsPaint II / TK4 / HEL](formats/f/fm-towns-townspaint-ii-tk4-hel.md) | hel | raster | open tool |
 | ~1991 | [Fremont / Frecom Fax96](formats/f/fremont-frecom-fax96.md) | f96 | fax or scanned page | closed program only |
 | 1991 | [GIFEXE](formats/g/gifexe.md) | exe | raster | open tool |
 | 1991 | [GoDot](formats/g/godot.md) | 4bt | raster | open tool |
@@ -968,6 +968,7 @@
 | ?1995 | [FastSpr sprite file](formats/f/fastspr-sprite-file.md) |  | game graphics, sprite or bitmap font | open tool |
 | ~1995 | [FEI / Philips SEM IMG](formats/f/fei-philips-sem-img.md) | img | scientific or geospatial | open tool |
 | <=1995 | [FFLI](formats/f/ffli.md) | ffli | raster | open tool |
+| ~1995 | [Flogiciels image](formats/f/flogiciels-image.md) | cpt lcr | raster | AI-written decoder only |
 | ~1995 | [FSH (EA Sports)](formats/f/fsh-ea-sports.md) | fsh | texture | open tool |
 | ~1995 | [Fugawi map](formats/f/fugawi-map.md) | fx3 | scientific or geospatial | PNGCrushCS only |
 | ~1995 | [GIS Panorama RMF / MTW](formats/g/gis-panorama-rmf-mtw.md) | rsw mtw | scientific or geospatial | open tool |
@@ -1067,7 +1068,6 @@
 | 1996 | [EVA](formats/e/eva.md) | eva | vector | nothing found |
 | 1996 | [Expression Design](formats/e/expression-design.md) | xpr design | vector | nothing found |
 | 1996 | [FlashPix](formats/f/flashpix.md) | fpx | raster | library |
-| ?1996 | [Flogiciels image](formats/f/flogiciels-image.md) | cpt lcr | raster | AI-written decoder only |
 | ~1996 | [Gigascreen](formats/g/gigascreen.md) | img | raster | open tool |
 | ~1996 | [Glide 3DFX texture (3DF)](formats/g/glide-3dfx-texture.md) | 3df | texture | nothing found |
 | ~1996 | [Graphic Works vector drawing (Data Becker)](formats/g/graphic-works-vector-drawing.md) | dvg | vector | nothing found |

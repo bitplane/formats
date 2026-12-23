@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["flif"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Jon Sneyers", "Pieter Wuille"]
 first_released: "2016"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["flif"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # FLIF
@@ -38,30 +38,27 @@ Names other tools give it: `Free Lossless Image Format`, `FLIF`.
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| first test version | October 2015 | | [Wikipedia: Free Lossless Image Format](https://en.wikipedia.org/wiki/Free_Lossless_Image_Format) |
+| FLIF16 | September 2016 | first stable version; older files may not open | [Wikipedia: Free Lossless Image Format](https://en.wikipedia.org/wiki/Free_Lossless_Image_Format), ArchiveTeam wiki |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| Free Lossless Image Format (FLIF) | not given | [fmt/872](https://pronom.nationalarchives.gov.uk/fmt/872) |
+The latest software is 0.4, from November 2021. Its author has moved on to FUIF and JPEG XL, and FLIF is no longer developed. PRONOM: [fmt/872](https://pronom.nationalarchives.gov.uk/fmt/872).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ImageMagick | reads and writes, with conditions |
-| abydosconvert | decodes the picture |
+| [FLIF](https://github.com/FLIF-hub/FLIF) (C++) | the reference library and tools: read and write |
+| [FLIF for Delphi, Lazarus and Free Pascal](https://github.com/Xelitan/FLIF-for-Delphi-Lazarus) | library |
+| [flif2png](https://github.com/Xelitan/flif2png) | converts to PNG, PNM, BMP and JPG |
+| ImageMagick | reads and writes, when built with the FLIF library |
 | wuimg | decodes the picture |
+| abydos | decodes the picture |
+| XnView, IrfanView | read (Wikipedia) |
+| Tom's Editor | listed by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [FLIF reference software](https://github.com/FLIF-hub/FLIF)
-- [Tom's Editor](https://fileformats.archiveteam.org/wiki/Tom%27s_Editor)
-- [abydos](http://snisurset.net/code/abydos/)
-- [flif2png](https://github.com/Xelitan/flif2png) - command line converter FLIF to PNG/PNM/BMP/JPG
 
 ## Documentation
 
@@ -87,11 +84,10 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [FUIF](../f/fuif.md): a later format by the same author
+- [JPEG XL](../j/jpeg-xl.md): the format that both led to
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -113,3 +109,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/FLIF>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/FLIF), CC0
 - [dexvert: `src/format/image/flif.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/flif.js)
+- [Wikipedia: Free Lossless Image Format](https://en.wikipedia.org/wiki/Free_Lossless_Image_Format)

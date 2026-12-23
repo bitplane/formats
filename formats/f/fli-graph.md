@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["fliGraph"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # FLI Graph
 
-FLI Graph is a graphics program for the Commodore 64.
+FLI Graph is a paint program for the Commodore 64. It uses [Flexible Line Interpretation](../f/flexible-line-interpretation.md), a trick that allows more colours close together.
 
 ## How to recognise it
 
@@ -34,31 +34,25 @@ Names other tools give it: `FLI :bfli:`.
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | Difference | Source |
+|---|---|---|
+| `.fli` | plain, 17,409 bytes | RECOIL |
+| `.bml` | plain, 17,474 bytes, with a background colour for each line | RECOIL |
+| `.bml` | packed | RECOIL |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
+| RECOIL | decodes the picture: all three kinds; read only |
 | view64 | decodes the picture |
-| RECOIL | decodes the picture: plain and packed .bml, and the plain .fli |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [FLI Graph v1.1](https://commodore.software/downloads/download/43-hi-res-graphics-editors/729-fli-graph-v1-1)
-- [FLI Graph v1.8](https://csdb.dk/release/?id=47644)
-- [Graph v2.2 by Black Mail](https://csdb.dk/release/?id=3773)
+None found yet.
 
 ## Samples
 
@@ -66,15 +60,16 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [FLI Graph 1.1](https://commodore.software/downloads/download/43-hi-res-graphics-editors/729-fli-graph-v1-1), Commodore 64
+- [FLI Graph 1.8](https://csdb.dk/release/?id=47644) and [2.2 by Black Mail](https://csdb.dk/release/?id=3773) (CSDb blocks automated requests, so this was not opened again)
 
 ## Related formats
 
-None recorded yet.
+- [Flexible Line Interpretation](../f/flexible-line-interpretation.md)
 
 ## Technical specification
 
-Not written yet.
+From RECOIL, for `.fli`: a 2-byte load address, 1,000 bytes of colours at offset 2, eight sets of screen colours from offset 1,026, and the bitmap from offset 9,218. `.bml` files have 256 more bytes near the start, for the background colours. Packed files are unpacked from the end backwards.
 
 ## Open questions and notes
 

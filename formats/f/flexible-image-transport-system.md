@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["fits", "fts", "fit"]
 mime_types: ["image/fits", "application/fits"]
 platforms: []
-developers: []
+developers: ["IAU FITS Working Group"]
 first_released: "1981"
 date_basis: "sourced"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: ["fdd000317"]
   dexvert: ["fits"]
 opened_by: "library"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Flexible Image Transport System
 
-No description yet.
+FITS is the standard format of astronomy, for pictures from telescopes, tables and other measurements. It has been in use since 1981, and new versions stay able to read old files.
 
 ## How to recognise it
 
@@ -36,43 +36,37 @@ Names other tools give it: `Flexible Image Transport System`, `FITS image data`,
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| first | 1981 | | [Wikipedia: FITS](https://en.wikipedia.org/wiki/FITS) |
+| NOST 100-1.0 | June 1993 | | [Wikipedia: FITS](https://en.wikipedia.org/wiki/FITS) |
+| NOST 100-2.0 | March 1999 | | [Wikipedia: FITS](https://en.wikipedia.org/wiki/FITS) |
+| 2.1b | December 2005 | 64-bit whole numbers | [Wikipedia: FITS](https://en.wikipedia.org/wiki/FITS) |
+| 3.0 | July 2008 | | NASA |
+| 4.0 | July 2016 | the current one; edited text August 2018 | NASA |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| Flexible Image Transport System | not given | [x-fmt/383](https://pronom.nationalarchives.gov.uk/x-fmt/383) |
+[PSRFITS](https://fileformats.archiveteam.org/wiki/PSRFITS) is a kind for pulsar data. PRONOM: [x-fmt/383](https://pronom.nationalarchives.gov.uk/x-fmt/383).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow | reads |
-| ImageMagick | reads and writes |
-| netpbm fitstopnm | decodes the picture |
-| GDAL | decodes the picture |
-| ffmpeg | decodes the picture |
-| OIIO | decodes the picture |
-| iconvert | separate converter |
-| GIMP | separate converter |
-| XnView | named in its format list, depth unknown |
+| CFITSIO (C) and Astropy (Python) | specialist libraries, listed by NASA's FITS Support Office |
+| Pillow | reads, including GZIP_1 compressed pictures |
+| ImageMagick | reads and writes the plain picture part only |
+| Netpbm `fitstopnm` | converts to PNM |
+| GDAL | reads and writes |
+| ffmpeg, OpenImageIO | decode the picture |
+| [FITS Liberator](https://github.com/esoobservatory/fitsliberator) | makes viewable pictures from FITS files |
+| GIMP, XnView, Konvertor, EMAN 2 | listed by the ArchiveTeam wiki or dexvert |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [EMAN 2](https://blake.bcm.edu/emanwiki/EMAN2ImageFormats)
-See the [FITS support office](http://fits.gsfc.nasa.gov).
-
-Also [FITS Liberator](http://www.spacetelescope.org/projects/fits_liberator/), with source code [here](https://github.com/esoobservatory/fitsliberator).
-
 ## Documentation
 
-None found yet.
+- [FITS Standard](https://fits.gsfc.nasa.gov/fits_standard.html), NASA: version 4.0 and older ones
+- [FITS File Format Summary](https://www.fileformat.info/format/fits/egff.htm), Encyclopedia of Graphics File Formats
+- [Library of Congress: FITS](https://www.loc.gov/preservation/digital/formats/fdd/fdd000317.shtml)
 
 ## Samples
 
@@ -90,7 +84,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+A file is made of blocks of 2,880 bytes. The header is text, in lines of 80 characters without line breaks. The numbers after it are big-endian whole or floating-point numbers.
 
 What the ArchiveTeam wiki says:
 
@@ -118,8 +112,7 @@ For further information, see:
 
 ## Open questions and notes
 
-- ImageMagick reads the plain image part only
-- Pillow also reads GZIP_1 compressed images
+None recorded yet.
 
 ## Sources
 
@@ -132,3 +125,5 @@ For further information, see:
 - [dexvert: `src/format/image/fits.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/fits.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 160
 - [pillow: `src/PIL/FitsImagePlugin.py`](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/FitsImagePlugin.py)
+- [NASA: FITS Standard](https://fits.gsfc.nasa.gov/fits_standard.html)
+- [Wikipedia: FITS](https://en.wikipedia.org/wiki/FITS)

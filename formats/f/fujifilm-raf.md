@@ -4,9 +4,9 @@ name: "Fujifilm RAF"
 also_known_as: []
 kinds: ["camera raw"]
 extensions: ["raf"]
-mime_types: []
+mime_types: ["image/x-fuji-raf"]
 platforms: []
-developers: []
+developers: ["Fujifilm"]
 first_released: "~2000"
 date_basis: "sourced"
 registry_ids:
@@ -16,38 +16,38 @@ registry_ids:
   loc: []
   dexvert: ["raf"]
 opened_by: "library"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["versions"]
 ---
 
 # Fujifilm RAF
 
-No description yet.
+RAF is the raw photo format of Fujifilm's digital cameras. A file has a JPEG preview, a table of settings and the raw values from the sensor.
 
 ## How to recognise it
+
+Extension `.raf`. Files begin with `FUJIFILMCCD-RAW` (libopenraw).
 
 Names other tools give it: `Fujifilm Raw image`, `Fujifilm RAF raw image data`, `image/x-fuji-raf`.
 
 ## Versions and variants
 
-None recorded yet.
+Differs from camera to camera; a list was not made. X-Trans cameras have a different pattern of colours on the sensor, which the file describes.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ImageMagick | reads, with conditions |
 | LibRaw | decodes the picture |
-| abydosconvert | decodes the picture |
-| darktable_cli | separate converter |
-| ImageMagick (via dexvert) | separate converter |
+| ImageMagick | reads through other raw libraries |
+| abydosconvert, darktable | used by dexvert |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/FinePix_S1_Pro>
+- [libopenraw: Fujifilm RAF](https://libopenraw.freedesktop.org/formats/raf/): the layout
 
 ## Samples
 
@@ -55,7 +55,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- Fujifilm cameras
 
 ## Related formats
 
@@ -63,7 +63,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From libopenraw: after the signature and the camera's name comes a list of offsets and lengths, for the JPEG preview, the settings and the raw data. The settings are big-endian, each with a number and a length: `0x100` is the size of the sensor and `0x131` its colour pattern.
 
 ## Open questions and notes
 
@@ -76,3 +76,4 @@ Not written yet.
 - [dexvert: `src/format/image/raf.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/raf.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 164
 - <https://pillow.readthedocs.io/en/latest/handbook/third-party-plugins.html>
+- [libopenraw: Fujifilm RAF](https://libopenraw.freedesktop.org/formats/raf/)

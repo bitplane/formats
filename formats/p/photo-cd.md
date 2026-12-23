@@ -79,7 +79,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - <http://cd.textfiles.com/prettywomen/IMAGES/>
-- <http://www.fileformat.info/format/photocd/sample/index.htm> (file uses a [PICT](../p/pict.md) wrapper)
+- <https://web.archive.org/web/20150518113241/http://www.fileformat.info/format/photocd/sample/index.htm> (archived copy) (file uses a [PICT](../p/pict.md) wrapper)
 - [Kodak PhotoCD Sampler Disc Image](https://archive.org/details/Kodak_PhotoCD_Photo_Sampler_Eastman_Kodak_Company_1991)
 - [dexvert samples: pcd](https://sembiance.com/fileFormatSamples/image/pcd/)
 
@@ -153,7 +153,7 @@ i.e. (0,1) are identical, as are (6,7,8), with (1) being the lowest resolution a
 $ convert BlownJohn.pcd[6] BlownJohn.png
 ```
 
-The [pcd2html](http://fam-tille.de/debian/pcd2html.html) tool may also be useful.
+The [pcd2html](https://web.archive.org/web/20121130071319/http://fam-tille.de/debian/pcd2html.html) (archived copy) tool may also be useful.
 
 ### Libraries
 

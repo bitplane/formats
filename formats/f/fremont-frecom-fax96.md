@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # Fremont / Frecom Fax96
 
-No description yet.
+A fax picture format that XnView lists as "Fremont Fax96" or "Frecom Fax96".
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.f96`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -62,8 +62,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- PNGCrushCS's FremontFax entry uses a made-up "F96" header
-- not credited
+PNGCrushCS has an entry for this format, but its header is made up, so it is not counted.
 
 ## Sources
 

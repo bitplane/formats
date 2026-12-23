@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["pix"]
 mime_types: []
-platforms: ["Fractal Design programs, Mac and Windows"]
-developers: []
+platforms: ["Macintosh", "Windows"]
+developers: ["Fractal Design"]
 first_released: "~1994"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["fractalDesignPreviewBitmap"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "samples", "reverse engineering"]
 ---
 
 # Fractal Design preview bitmap
 
-No description yet.
+Small preview pictures saved by several programs of Fractal Design, the maker of Painter.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.pix`. TrID's definition, from 4 files, has `00 00 01 00 00` at the start and `00 11 02 FF 0C 00` at offset 270.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
@@ -42,17 +42,15 @@ None found yet.
 
 ## Samples
 
-- TrID's definition was made from 4 files
+None recorded yet.
 
 ## Original software
 
-- Fractal Design Painter 3 (1994); Windows 16-bit; not stated
-- Where: Fractal Design Painter 3, 4 and 5 are on archive.org
-- Best starting point available: a program that writes it
+- Fractal Design Painter 3 (1994), Windows, and versions 4 and 5, on archive.org; one is [here](https://archive.org/details/fdp-2.0). Whether they write this file was not checked
 
 ## Related formats
 
-None recorded yet.
+- [PICT](../p/pict.md): the picture that seems to be inside
 
 ## Technical specification
 
@@ -60,8 +58,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- looks like a saved Mac resource file with a PICT inside (resource header at the start, type name PICT, picture opcodes 00 11 02 FF at byte 270), so a PICT reader may do once the wrapper is removed
-- not tried
+The start of the file looks like a Macintosh resource file with a PICT picture in it. If so, any PICT reader could be used after removing the wrapping. This was not tried.
 
 ## Sources
 

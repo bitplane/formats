@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["png"]
 mime_types: ["image/png"]
-platforms: []
-developers: []
+platforms: ["Windows", "Macintosh"]
+developers: ["Macromedia", "Adobe"]
 first_released: "1998"
 date_basis: "sourced"
 registry_ids:
@@ -16,35 +16,35 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
+status: researched
 needs: ["versions", "specification"]
 ---
 
 # Fireworks PNG
 
-Fireworks PNG is the native format used by the now discontinued Fireworks software developed by Macromedia and later Adobe. (source: <https://en.wikipedia.org/wiki/Adobe_Fireworks)> Unlike a standard PNG file, Fireworks used custom chunks to enhance the PNG format to allow for layers and multiple pages to used within the PNG structure. (source: <https://superuser.com/questions/50044/how-to-read-fireworks-png-multilayer-files-without-fireworks)>
+The file format of Fireworks, a picture editor for web designers by Macromedia and later Adobe. A file is a normal [PNG](../p/png.md) picture, but layers, shapes and text are kept in extra private parts. Other programs show only the finished picture.
 
 ## How to recognise it
 
-Not recorded yet.
+A PNG file with chunks named `prVW`, `mkBF`, `mkTS`, `mkBS` or `mkBT`.
 
 ## Versions and variants
 
-None recorded yet.
+Fireworks was sold from 1998 (version 1) to 2012 (CS6, version 12). What changed in the files was not found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow | only as a PNG file; extra data may be ignored |
-| ImageMagick | only as a PNG file; extra data may be ignored |
-| image-rs | only as a PNG file; extra data may be ignored |
+| Fireworks | original program: reads and writes |
+| any PNG reader (such as Pillow, ImageMagick, image-rs) | shows the finished picture only; skips the private chunks |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-None found yet.
+- Two discussions: [any insight into the format?](https://stackoverflow.com/questions/4242402/the-fireworks-png-format-any-insight-any-libs) and [what is making my PNG so large?](https://stackoverflow.com/questions/23690745/whats-bloating-my-png)
+- [Wikipedia: Adobe Fireworks](https://en.wikipedia.org/wiki/Adobe_Fireworks)
 
 ## Samples
 
@@ -52,15 +52,13 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- Fireworks, Windows and Macintosh, commercial; ended in 2013
 
 ## Related formats
 
-None recorded yet.
+- [PNG](../p/png.md): the format it is built on
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -105,11 +103,10 @@ Sample File and Fireworks custom chunks as reported by [pngcheck](http://www.lib
 
 ## Open questions and notes
 
-- only the flattened picture
-- the layers are in private chunks the libraries skip
+None recorded yet.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Adobe_Fireworks>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Fireworks_PNG), CC0
-- ::
+- [Wikipedia: Adobe Fireworks](https://en.wikipedia.org/wiki/Adobe_Fireworks)

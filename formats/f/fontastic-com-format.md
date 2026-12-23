@@ -6,7 +6,7 @@ kinds: ["text or character art"]
 extensions: ["com"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Ray Carson", "RC Software"]
 first_released: "1993"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["fontasticCOM"]
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["specification", "reverse engineering"]
 ---
 
 # Fontastic COM format
@@ -40,24 +40,15 @@ Names other tools give it: `16bit DOS Fontastic screen loader Command`.
 
 ## Versions and variants
 
-None recorded yet.
+Versions 1.00 and 1.30 of the program were found.
 
 ## What opens it
 
-No open reader for the full picture was found.
-
 | Program | What it does |
 |---|---|
-| dosEXEScreenshot (run by dexvert, dos) | another old program |
+| the file itself, on DOS | shows its picture; dexvert runs it and copies the screen |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Fontastic v1.00](http://cd.textfiles.com/pier03/018/font100.zip)
-- [Fontastic v1.30](http://cd.textfiles.com/pier03/049/font130.zip)
 
 ## Documentation
 
@@ -71,13 +62,11 @@ None found yet.
 
 ## Original software
 
-- Fontastic 1.00 and 1.30; DOS; shareware
-- Where: no copy found by title on archive.org
-- Best starting point available: a program that writes it
+- [Fontastic 1.00](http://cd.textfiles.com/pier03/018/font100.zip) and [1.30](http://cd.textfiles.com/pier03/049/font130.zip), DOS, shareware; writes the format
 
 ## Related formats
 
-None recorded yet.
+- [ANSI Art](../a/ansi-art.md): also pictures made of characters
 
 ## Technical specification
 
@@ -85,10 +74,11 @@ Not written yet.
 
 ## Open questions and notes
 
-- the archive.org hits are for Altsys FONTastic, a Macintosh font editor
+Not related to Altsys FONTastic, a font editor for the Macintosh.
 
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/Fontastic_COM_format>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Fontastic_COM_format), CC0
 - [dexvert: `src/format/image/fontasticCOM.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/fontasticCOM.js)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (16bit DOS Fontastic screen loader Command)

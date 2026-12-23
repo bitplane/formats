@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["tk4"]
 mime_types: []
 platforms: ["FM Towns"]
-developers: []
+developers: ["Karou Uota"]
 first_released: "~1991"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["fmTownsTK4"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "reverse engineering"]
 ---
 
 # FM Towns TK4 graphic
 
-No description yet.
+TK4 is a compressed picture format for the FM Towns, a Japanese computer by Fujitsu. It stores where the colours change, in the way of the [PIC](https://fileformats.archiveteam.org/wiki/PIC_(Yanagisawa)) format of the X68000.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.tk4`. Files begin with `TK4` and the byte `1A`.
 
 ## Versions and variants
 
-None recorded yet.
+An older format, TK3, is named by the author's own program.
 
 ## What opens it
 
@@ -38,7 +38,7 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-- Notes: TK4.DOC by the author, KXC KAROU UOTA (Japanese): full header, colour-change points and chains in the manner of Yanagisawa's PIC, difference-coded colours; the dither block and exact codes are named, not spelled out
+- `TK4.DOC`, by the author, Karou Uota (KXC), in Japanese: on [FM Towns Free Software Collection 4](https://archive.org/details/fm-towns-free-software-collection-4-disc-1). It gives the full header; some of the codes are named but not explained
 
 ## Samples
 
@@ -47,10 +47,7 @@ No open reader for the full picture was found.
 
 ## Original software
 
-- TUG; FM Towns; viewer and converter; the format owner's own
-- Where: TUG, the author's own viewer and converter, is on the same disc
-- Exports: TUG saves uncompressed TIFF, PIC, TK3 and TK4, so exact comparison pictures can be made
-- Best starting point available: only a viewer or converter
+- TUG, FM Towns, by the format's author: shows and converts pictures, and writes TK4, TK3, PIC and TIFF. On [the same disc](https://archive.org/details/fm-towns-free-software-collection-4-disc-1)
 
 ## Related formats
 
@@ -58,7 +55,7 @@ No open reader for the full picture was found.
 
 ## Technical specification
 
-Not written yet.
+After the signature: a mode, the width, the height and a 4-byte number smaller than the file. The colour changes and packed colours follow.
 
 ## Open questions and notes
 
@@ -69,6 +66,6 @@ Not written yet.
 ## Sources
 
 - Date: no source
-- <https://archive.org/details/fm-towns-free-software-collection-4-disc-1> samples/fmTownsTK4
+- <https://archive.org/details/fm-towns-free-software-collection-4-disc-1>
 - [dexvert: `src/format/unsupported.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/unsupported.js)
 - <https://archive.org/details/fm-towns-free-software-collection-4-disc-1>

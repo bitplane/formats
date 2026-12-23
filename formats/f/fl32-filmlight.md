@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["fl32"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["FilmLight"]
 first_released: "?2005"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "specification", "samples"]
 ---
 
 # FL32 (FilmLight)
@@ -30,28 +30,20 @@ Files begin with ASCII "`FL32`".
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ImageMagick | reads and writes |
+| ImageMagick | reads and writes, from 7.0.10-42 |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick), as of v7.0.10-42
-
 ## Documentation
 
-### More links
-
+- [ImageMagick discussion about adding the format](https://github.com/ImageMagick/ImageMagick/discussions/2847)
 - [FilmLight website](https://www.filmlight.ltd.uk/)
-- [ImageMagick forum discussion](https://github.com/ImageMagick/ImageMagick/discussions/2847)
 
 ## Samples
 
@@ -59,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- Baselight, FilmLight, commercial
 
 ## Related formats
 
@@ -67,7 +59,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+See ImageMagick's source, [`coders/fl32.c`](https://github.com/ImageMagick/ImageMagick/blob/main/coders/fl32.c).
 
 ## Open questions and notes
 
@@ -77,3 +69,5 @@ None recorded yet.
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/FL32_(FilmLight)), CC0
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (FilmLight bitmap)
+- [ImageMagick: `coders/fl32.c`](https://github.com/ImageMagick/ImageMagick/blob/main/coders/fl32.c)

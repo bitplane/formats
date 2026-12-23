@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["bsg"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["Prosoft"]
 first_released: "~1988"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,33 +16,34 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "samples", "reverse engineering"]
 ---
 
 # Fontasy BSG
 
-No description yet.
+XnView lists `.bsg` as "Fontasy Grafik". It is one of the extensions of the clip art blocks of the DOS program FONTASY; see [FONTASY graphics](../f/fontasy-graphics.md).
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.bsg`. There is no signature.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | XnView | named in its format list, depth unknown |
+| Iconvert (DOS) | an example with this extension was seen, according to the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -54,7 +55,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [FONTASY graphics](../f/fontasy-graphics.md): the same program's formats, including this one
 
 ## Technical specification
 
@@ -62,11 +63,11 @@ Not written yet.
 
 ## Open questions and notes
 
-- PNGCrushCS's FontasyGrafik entry describes an Atari ST screen, with no source given
-- not credited
+PNGCrushCS has an entry for this name, but it describes an Atari ST screen and gives no source, so it is not counted.
 
 ## Sources
 
 - Date: no source
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 161
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/FontasyGrafik`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/FontasyGrafik)
+- [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/FONTASY_graphics)

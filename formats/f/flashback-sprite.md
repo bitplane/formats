@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["spr"]
 mime_types: []
-platforms: ["Flashback, Amiga and DOS"]
+platforms: ["Amiga", "DOS"]
 developers: []
 first_released: "1992"
 date_basis: "unsourced estimate"
@@ -16,27 +16,27 @@ registry_ids:
   loc: []
   dexvert: ["flashbackSprite"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "specification", "samples"]
 ---
 
 # Flashback sprite
 
-No description yet.
+The sprites of the adventure game Flashback, for the Amiga and DOS. A `.spr` file holds the pictures of the moving figures.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.spr`. Files begin with `SPP`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| REminiscence (open Flashback engine) | decodes the picture: loads the .SPR files, checks "SPP" and draws the frames; needs the companion offset file |
+| REminiscence (open source engine for the game) | loads and draws the sprites; needs a second file, `.off`, that says where each one starts |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- Flashback, Amiga and DOS game
 
 ## Related formats
 

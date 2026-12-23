@@ -66,7 +66,7 @@ Not all of these have been checked against the table above.
 ### More links
 
 - [PictureGear Pocket Operating Instructions v1.12](https://www.manualslib.com/products/Sony-Picturegear-Pocket-6117450.html)
-- [PictureGear Pocket Operating Instructions v2.0](https://docs.sony.com/release/PEGN760C_PG_v2.0.pdf)
+- [PictureGear Pocket Operating Instructions v2.0](https://web.archive.org/web/20191121034832/https://docs.sony.com/release/PEGN760C_PG_v2.0.pdf) (archived copy)
 
 - [CLIÉ](https://en.wikipedia.org/wiki/CLI%C3%89)
 - [PNGCrushCS: SPEC.md](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/PictureGearPocket/SPEC.md): a full layout. It says the layout was worked out from three releases of Sony's own picture library and twelve Sony samples.

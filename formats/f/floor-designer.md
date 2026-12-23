@@ -16,41 +16,33 @@ registry_ids:
   loc: []
   dexvert: ["fge"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Floor Designer
 
-Floor Designer is a graphics program for the Atari line of computers.
+Floor Designer is a graphics program for the Atari 8-bit computers. Its pictures have 16 shades.
 
 ## How to recognise it
 
-Names other tools give it: `Atari XE Executable`.
+Extension `.fge`, 1,286 bytes. Files have the 6-byte header of any Atari program file.
 
 ## Versions and variants
 
-None recorded yet.
+Version 1.0 of the program is known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: 1,286 bytes, 16 shades |
+| RECOIL | decodes the picture; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [Floor Designer v1.0](http://atarionline.pl/v01/index.php?ct=utils&sub=2.%20Grafika&tg=Floor%20Designer)
+None found yet.
 
 ## Samples
 
@@ -58,7 +50,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Floor Designer 1.0](http://atarionline.pl/v01/index.php?ct=utils&sub=2.%20Grafika&tg=Floor%20Designer), Atari 8-bit
 
 ## Related formats
 
@@ -66,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: a 6-byte header, then 1,280 bytes with 4 bits per pixel. Each pixel is drawn as a block of 4 by 4 points, in a picture of 256 by 160. No compression.
 
 ## Open questions and notes
 

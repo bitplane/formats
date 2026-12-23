@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["fra"]
 mime_types: []
-platforms: []
+platforms: ["DOS"]
 developers: []
 first_released: "~1989"
 date_basis: "sourced"
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["specification", "samples"]
 ---
 
 # FRA (Fractint)
@@ -34,22 +34,21 @@ Not recorded yet.
 
 ## Versions and variants
 
-None recorded yet.
+Fractint versions 5 to 13 wrote this format. Later versions keep the settings in a normal GIF89a "application extension".
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| any GIF reader | decodes the picture: an ordinary GIF87a or GIF89a with Fractint data added |
+| any GIF reader | shows the picture; the settings are ignored |
+| Fractint | original program: reads the settings too |
 
-This comes from reasoning only. No files have been opened to test it.
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-### More links
-
-- [Fractint GIF Save File Format](http://www.nahee.com/spanky/www/fractint/gif_format.html)
 - [Fractint web site](http://www.fractint.org/)
+- [Fractint GIF Save File Format](http://www.nahee.com/spanky/www/fractint/gif_format.html): the address no longer works
 
 ## Samples
 
@@ -57,15 +56,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Fractint](http://www.fractint.org/), DOS, free
 
 ## Related formats
 
-None recorded yet.
+- [GIF](../g/gif.md)
 
 ## Technical specification
 
-Not written yet.
+A normal GIF87a file with the settings of the fractal added after the end.
 
 ## Open questions and notes
 

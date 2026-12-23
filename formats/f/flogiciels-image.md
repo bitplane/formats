@@ -7,7 +7,7 @@ extensions: ["cpt", "lcr"]
 mime_types: []
 platforms: []
 developers: []
-first_released: "?1996"
+first_released: "~1995"
 date_basis: "unsourced estimate"
 registry_ids:
   just_solve: ""
@@ -16,21 +16,23 @@ registry_ids:
   loc: []
   dexvert: ["flogicielsImage"]
 opened_by: "AI-written decoder only"
-status: draft
-needs: ["date", "versions", "specification", "original software", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "original software"]
 ---
 
 # Flogiciels image
 
-No description yet.
+Picture files with the extensions `.cpt` and `.lcr`. According to dexvert, they are ordinary [BMP](../b/bmp.md) pictures scrambled with a password by a small program called CRYPTON, from 1995.
 
 ## How to recognise it
+
+Extension `.cpt` or `.lcr`.
 
 Names other tools give it: `Flogiciels Image`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
@@ -42,7 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [dexvert: `flogicielsImage.py`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibeExtract/flogicielsImage/flogicielsImage.py), AI-written source code
 
 ## Samples
 
@@ -50,15 +52,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-- Best starting point available: only sample files
+None found yet.
 
 ## Related formats
 
-None recorded yet.
+- [BMP](../b/bmp.md): the picture inside
 
 ## Technical specification
 
-Not written yet.
+From dexvert's AI-written decoder only: the file is a scrambled BMP. The start of a BMP file is always much the same, so the password can be worked out from it.
 
 ## Open questions and notes
 

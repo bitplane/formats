@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["fpx"]
 mime_types: ["image/vnd.fpx"]
 platforms: []
-developers: ["Eastman Kodak"]
+developers: ["Eastman Kodak", "Hewlett-Packard", "Live Picture", "Microsoft"]
 first_released: "1996"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["fpx"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # FlashPix
@@ -36,32 +36,21 @@ Names other tools give it: `Kodak FlashPix bitmap`, `image/vnd.fpx`.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| Kodak FlashPix Image | not given | [x-fmt/56](https://pronom.nationalarchives.gov.uk/x-fmt/56) |
+Two editions of the specification are known: 1.0 (1996) and 1.0.2. PRONOM: [x-fmt/56](https://pronom.nationalarchives.gov.uk/x-fmt/56).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow | reads, with conditions |
-| ImageMagick | reads and writes, with conditions |
+| [libfpx](http://www.imagemagick.org/download/delegates/) | the makers' own library, released by Kodak and others in 1999; now kept by ImageMagick |
+| Pillow | reads plain, single-colour and JPEG tiles |
+| ImageMagick | reads and writes, when built with libfpx |
 | abydosconvert | decodes the picture |
-| ImageMagick (via dexvert) | separate converter |
 | XnView | needs a closed or Windows-only part |
-| photoDraw (run by dexvert, win7) | another old program |
+| Microsoft PhotoDraw, Picture Publisher and other old Windows programs | used by dexvert |
+| Konvertor | listed by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick)
-- Flashpix OpenSource Toolkit (libfpx): [ImageMagick delegates](http://www.imagemagick.org/download/delegates/) → libfpx-*
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
 
 ## Documentation
 
@@ -97,7 +86,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+A Microsoft compound file, which is like a small disk with folders. It holds the picture at several sizes, each cut into tiles. See the specification.
 
 ## Open questions and notes
 
@@ -110,3 +99,4 @@ Not written yet.
 - [dexvert: `src/format/image/fpx.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/fpx.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 159
 - [pillow: `src/PIL/FpxImagePlugin.py`](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/FpxImagePlugin.py)
+- [Wikipedia: FlashPix](https://en.wikipedia.org/wiki/FlashPix)

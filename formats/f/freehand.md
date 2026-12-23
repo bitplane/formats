@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["fh3", "fh4", "fh5", "fh7", "fh8", "fh9", "fh10", "fh11"]
 mime_types: []
-platforms: ["Macintosh, Windows"]
-developers: ["Aldus, Macromedia"]
+platforms: ["Macintosh", "Windows"]
+developers: ["Altsys", "Aldus", "Macromedia", "Adobe"]
 first_released: "1988"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["freeHandDrawing"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["specification"]
 ---
 
 # FreeHand
@@ -49,18 +49,18 @@ Names other tools give it: `FreeHand drawing`, `Freehand 11 Project`.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
+| Version | Signature | Source |
 |---|---|---|
-| Macromedia FreeHand | 10 | [fmt/547](https://pronom.nationalarchives.gov.uk/fmt/547) |
-| Macromedia FreeHand MX | 11 | [fmt/400](https://pronom.nationalarchives.gov.uk/fmt/400) |
-| Aldus Freehand Drawing | 3 | [x-fmt/303](https://pronom.nationalarchives.gov.uk/x-fmt/303) |
-| Aldus Freehand Drawing | 4 | [x-fmt/304](https://pronom.nationalarchives.gov.uk/x-fmt/304) |
-| Macromedia Freehand | 4 &amp; 5 | [x-fmt/53](https://pronom.nationalarchives.gov.uk/x-fmt/53) |
-| Macromedia FreeHand | 7 | [fmt/544](https://pronom.nationalarchives.gov.uk/fmt/544) |
-| Macromedia FreeHand | 8 | [fmt/545](https://pronom.nationalarchives.gov.uk/fmt/545) |
-| Macromedia FreeHand | 9 | [fmt/546](https://pronom.nationalarchives.gov.uk/fmt/546) |
+| 1 | `acf3` | TrID |
+| 2 | `FHD2` | TrID |
+| 3 | `FH31` | TrID |
+| 4 and 5 | `AGD1` | TrID |
+| 7 | `AGD2` | TrID |
+| 8 | `AGD3` | TrID |
+| 9 | `AGD4` | TrID |
+| 10 and MX (11) | `FreeHand10` or `FreeHand11` near the start | TrID |
+
+The first version came out in 1988 and the last, MX, in 2003 (Wikipedia). PRONOM has entries [x-fmt/53](https://pronom.nationalarchives.gov.uk/x-fmt/53), [x-fmt/303](https://pronom.nationalarchives.gov.uk/x-fmt/303), [x-fmt/304](https://pronom.nationalarchives.gov.uk/x-fmt/304), [fmt/400](https://pronom.nationalarchives.gov.uk/fmt/400), [fmt/544](https://pronom.nationalarchives.gov.uk/fmt/544), [fmt/545](https://pronom.nationalarchives.gov.uk/fmt/545), [fmt/546](https://pronom.nationalarchives.gov.uk/fmt/546) and [fmt/547](https://pronom.nationalarchives.gov.uk/fmt/547).
 
 ## What opens it
 
@@ -95,8 +95,6 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
-
 What the ArchiveTeam wiki says:
 
 ### Sample Files & Software
@@ -120,5 +118,7 @@ None recorded yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/FreeHand>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/FreeHand), CC0
-- `sources/p3/misc/fh.cpp` (survey file; public link needed) (github.com/LibreOffice/libfreehand)
 - [dexvert: `src/format/image/freeHandDrawing.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/freeHandDrawing.js)
+- [libfreehand](https://github.com/LibreOffice/libfreehand)
+- [Wikipedia: Adobe FreeHand](https://en.wikipedia.org/wiki/Adobe_FreeHand)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (FreeHand drawing (generic))

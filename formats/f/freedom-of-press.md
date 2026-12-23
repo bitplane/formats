@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster and vector"]
 extensions: ["001", "fop"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Macintosh"]
+developers: ["Custom Applications"]
 first_released: "<=1988"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "original software", "reverse engineering"]
+status: researched
+needs: ["specification", "samples", "original software", "reverse engineering"]
 ---
 
 # Freedom of Press
@@ -30,21 +30,21 @@ A Freedom of Press raster "file" consists of two files: a text-based file named 
 
 ## Versions and variants
 
-None recorded yet.
+Version 3.0 of the program is known from its manual.
 
 ## What opens it
 
 No open reader for the full picture was found.
 
-### Software listed by the ArchiveTeam wiki
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-Not all of these have been checked against the table above.
-
-- [Image Alchemy](https://fileformats.archiveteam.org/wiki/Image_Alchemy)
+| Program | What it does |
+|---|---|
+| Image Alchemy (closed) | listed by the ArchiveTeam wiki |
 
 ## Documentation
 
-- Notes: a text info.* file plus a raw output.* bitmap
+- [Freedom of Press 3.0 user manual](https://archive.org/details/freedom-of-press-3.0-user-manual), archive.org
 
 ## Samples
 
@@ -52,18 +52,13 @@ None recorded yet.
 
 ## Original software
 
-- Freedom of Press 3.0; classic Mac
-- Where: user manual for version 3.0 on archive.org; no program copy found
-- Best starting point available: nothing found yet
-- Remark: only the manual was found
+- Freedom of Press 3.0, Macintosh: only the manual was found
 
 ## Related formats
 
-None recorded yet.
+- [Raw bitmap](../r/raw-bitmap.md): the pixels are stored this way
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

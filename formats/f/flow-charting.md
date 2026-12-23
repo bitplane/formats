@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["cht", "fcd", "gfc", "pdq", "fc5", "fcx"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS", "Windows"]
+developers: ["Patton & Patton Software"]
 first_released: "1983"
 date_basis: "sourced"
 registry_ids:
@@ -16,17 +16,23 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["specification", "reverse engineering"]
 ---
 
 # Flow Charting
 
-Flow Charting was developed by Patton & Patton Software Corporation.
+The files of Flow Charting, a program for drawing flow charts by Patton & Patton Software. It ran on DOS and later on Windows.
 
 ## How to recognise it
 
-Not recorded yet.
+From TrID:
+
+| Extension | Signature | Version |
+|---|---|---|
+| `.fcd` | `3C 02 24 00` and `FLOCHT3` | 3 |
+| `.gfc` | `0C EF CD AB` | 4 |
+| `.fcx` | `FC6` | 6 |
 
 ## Versions and variants
 
@@ -46,26 +52,17 @@ As PRONOM lists them:
 
 No open reader for the full picture was found.
 
-| Program | What it does |
-|---|---|
-| Flow Charting 3 (DOS, closed) | original program |
-
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [FlowCharting Version 6 Demo link from Wayback Machine capture.](https://web.archive.org/web/20071011225729/http://patton-patton.com/appprograms/Setup_Fc6Demo.EXE)
+| Program | What it does |
+|---|---|
+| Flow Charting (closed) | original program |
 
 ## Documentation
 
-- Notes: none found; PRONOM fmt/1406 to 1412 have signatures
-
-### More links
-
-- [Wayback Machine capture from 1996](https://web.archive.org/web/19961103051638/http://www.patton-patton.com/index.html)
-- [Flow Charting PDQ review in PC Magazine 1997](https://books.google.com/books?id=wVDB2C8IJRYC&lpg=PA46&dq=%22Flow%20Charting%20PDQ%22&pg=PA46#v=onepage&q=%22Flow%20Charting%20PDQ%22&f=false)
+- PRONOM has signatures for each version; see above
+- [Patton & Patton website](https://web.archive.org/web/19961103051638/http://www.patton-patton.com/index.html) (1996 archive)
+- [Review of Flow Charting PDQ](https://books.google.com/books?id=wVDB2C8IJRYC&lpg=PA46&dq=%22Flow%20Charting%20PDQ%22&pg=PA46#v=onepage&q=%22Flow%20Charting%20PDQ%22&f=false), PC Magazine, 1997
 
 ## Samples
 
@@ -73,17 +70,14 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-- Flow Charting 3 (1992); DOS; full program
-- Where: Flow Charting 3 - Patton And Patton (1992) on archive.org
-- Best starting point available: a program that writes it
+- [Flow Charting 3](https://winworldpc.com/product/flow-charting) (1991), DOS, WinWorld, with its manual; writes the format. A [1992 disk](https://archive.org/details/flow-charting-3-patton-and-patton-1992-program-disk) is on archive.org
+- [Flow Charting 6 demo](https://web.archive.org/web/20071011225729/http://patton-patton.com/appprograms/Setup_Fc6Demo.EXE), Windows (archived)
 
 ## Related formats
 
 None recorded yet.
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 
@@ -118,3 +112,4 @@ None recorded yet.
 - <https://winworldpc.com/product/flow-charting>
 - <https://www.nationalarchives.gov.uk/PRONOM/fmt/1406>
 - <https://archive.org/details/flow-charting-3-patton-and-patton-1992-program-disk>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Flow Charting 3 Drawing)

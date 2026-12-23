@@ -6,8 +6,8 @@ kinds: ["vector"]
 extensions: ["fig"]
 mime_types: []
 platforms: ["Unix/X11"]
-developers: []
-first_released: "~1985"
+developers: ["Supoj Sutanthavibul"]
+first_released: "1985"
 date_basis: "sourced"
 registry_ids:
   just_solve: "Fig"
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["fig"]
 opened_by: "open tool"
-status: draft
+status: researched
 needs: ["versions"]
 ---
 
 # Fig
 
-Fig is a file format for figures supported by the Xfig drawing package ([X Window System](https://fileformats.archiveteam.org/wiki/X_Window_System)), and the Transfig suite, which transforms .fig files into other formats suitable for printing or embedding in other objects (such as [LaTeX](https://fileformats.archiveteam.org/wiki/LaTeX) documents.) Although primarily a vector graphics format it supports embedded raster images and embedded [Encapsulated PostScript](../e/encapsulated-postscript.md).
+Fig is the text format of Xfig, a drawing program for Unix. Its companion fig2dev turns Fig files into other formats, for example for use in LaTeX documents. Fig files are mostly shapes, but can also place pictures.
 
 ## How to recognise it
 
@@ -32,31 +32,27 @@ Names other tools give it: `FIG image text`, `FIG vector drawing`, `image/x-xfig
 
 ## Versions and variants
 
-None recorded yet.
+The version number is in the first line of the file. fig2dev reads versions 1.3 to 3.2. The program dates from 1985; dates for the versions of the file were not found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| fig2dev | decodes the picture: the format's own tool set, open source; versions 1.3 to 3.2 |
+| Xfig | original program: reads and writes |
+| fig2dev | converts versions 1.3 to 3.2 to many other formats |
+| WinFIG (Windows, shareware) | a program like Xfig (Wikipedia) |
+| Konvertor | listed by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- Xfig: [Xfig web site](http://xfig.org/) → [Download](http://xfig.org/art17.html)
-
 ## Documentation
 
-- The Xfig source distribution includes specifications for several versions of Fig format, in the "doc" directory.
+- The Xfig source code has descriptions of several versions of the format, in the folder `doc`
 
 ### More links
 
-- [Xfig](https://en.wikipedia.org/wiki/Xfig)
-- [Home site for the Xfig package](http://xfig.org/)
+- [Xfig on SourceForge](https://sourceforge.net/projects/mcj/)
+- [Xfig on Wikipedia](https://en.wikipedia.org/wiki/Xfig)
 
 ## Samples
 
@@ -65,7 +61,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Xfig and fig2dev](https://sourceforge.net/projects/mcj/), Unix, source code; writes the format
 
 ## Related formats
 
@@ -83,4 +79,4 @@ None recorded yet.
 
 - Date: <https://en.wikipedia.org/wiki/Xfig>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Fig), CC0
-- `sources/p3/misc/fig2dev.html` (survey file; public link needed)
+- Date: [Wikipedia: Xfig](https://en.wikipedia.org/wiki/Xfig) (first release of the program)

@@ -16,36 +16,34 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # Flash Image FI
 
-No description yet.
+A picture format that XnView lists as "Flash Image". Pictures have 256 colours, or are JPEG files with a header in front.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.fi`. Files begin with `09 43 22 13` (PNGCrushCS). It is not related to the fractal `.fif` format.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: layout from: XnView's converter; a different format from the fractal .fi files; own claims: written files checked with XnView |
+| PNGCrushCS (C#) | reads and writes; the layout was taken from XnView's converter |
 | XnView | named in its format list, depth unknown |
-
-PNGCrushCS says its layout came from: XnView's converter.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -61,7 +59,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From PNGCrushCS, which worked it out from XnView's converter: a 20-byte big-endian header with signature, width, height, a mode and the number of colours. In modes 1 and 2 a JPEG file follows at offset 598. In the others, zlib-packed data holds the palette and then one byte per pixel.
 
 ## Open questions and notes
 

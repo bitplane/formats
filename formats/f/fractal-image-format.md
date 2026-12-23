@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["fif"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Iterated Systems"]
 first_released: "~1992"
 date_basis: "estimate, with a sourced limit of <=1996"
 registry_ids:
@@ -16,29 +16,26 @@ registry_ids:
   loc: []
   dexvert: ["fractalImageFormat"]
 opened_by: "AI-written decoder and PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "reverse engineering"]
+status: researched
+needs: ["date", "specification"]
 ---
 
 # Fractal Image Format
 
-FIF (Fractal Image Format) is a raster image format that uses lossy [fractal compression](https://fileformats.archiveteam.org/wiki/fractal_compression). It is apparently a proprietary format developed by Iterated Systems.
+FIF (Fractal Image Format) by Iterated Systems packs pictures by finding parts that look like other parts at a different size. This is called [fractal compression](https://fileformats.archiveteam.org/wiki/fractal_compression). Files can be shown larger than the original without visible blocks, but some detail is lost.
 
 ## How to recognise it
 
-Some FIF files begin with bytes `'F' 'I' 'F' 0x01`.
-
-[This demo](http://cd.textfiles.com/wthreepack/wthreepack-1/COMPRESS/FIFDEMO.ZIP) includes FIF files that begin with "`FTC`".
+| Signature | Meaning | Source |
+|---|---|---|
+| `FIF` and `01` | complete file | TrID, ArchiveTeam wiki |
+| `FTC` | needs a second file, a "template" that begins with `FTT` | TrID |
 
 Names other tools give it: `Fractal Image Format bitmap`.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| Fractal Image | not given | [x-fmt/320](https://pronom.nationalarchives.gov.uk/x-fmt/320) |
+PNGCrushCS and dexvert both name versions 1.1 and 3.1 to 3.3 of the `FTC` kind, and `FIF1`. No dates were found. PRONOM: [x-fmt/320](https://pronom.nationalarchives.gov.uk/x-fmt/320).
 
 ## What opens it
 
@@ -81,11 +78,8 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-- FIF viewer demo (fifdemo.zip); Windows 16-bit; viewer; the format owner's own
-- Where: Genuine Fractals 2.0 for the Mac is on archive.org; dexvert runs a Windows FIF viewer
-- Exports: Iterated's decoder kit shows and converts files
-- Best starting point available: only a viewer or converter
-- Remark: Genuine Fractals 2.0 for the Mac may write FIF; not checked
+- FIF viewer demo, 16-bit Windows, by Iterated Systems: [fifdemo.zip](http://cd.textfiles.com/wthreepack/wthreepack-1/COMPRESS/FIFDEMO.ZIP); only shows the files, and has samples
+- [Genuine Fractals 2.0](https://archive.org/details/Genuine_Fractals_2.0_AltaMira_Group_Macintosh_PowerPC), Macintosh plug-in for Photoshop; whether it writes FIF was not checked
 
 ## Related formats
 
@@ -110,3 +104,4 @@ None recorded yet.
 - <https://archive.org/details/Genuine_Fractals_2.0_AltaMira_Group_Macintosh_PowerPC>
 - <https://www.drdobbs.com/tools/inside-iterated-systems-fractal-developm/184410115>
 - [dexvert: `src/program/image/fifView.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/program/image/fifView.js)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Fractal Image Format bitmap (standalone))

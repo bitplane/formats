@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["com"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Keith P. Graham"]
 first_released: "1986"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # FMAC2COM
@@ -34,26 +34,16 @@ For example, ASCII "`$KPG PC-ROCKLAND BBS`" appears at offset 26.
 
 ## Versions and variants
 
-None recorded yet.
+The ArchiveTeam wiki tells several versions of the program apart by the byte at offset 408.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| netpbm macptopbm | decodes the picture |
+| the file itself, on DOS | shows its picture |
+| Netpbm `macptopbm` | may read it as a MacPaint picture; not checked |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- FMAC2COM
-  - [FMAC2COM.ZIP](http://cd.textfiles.com/simtel/simtel9510/disk1/DISC1/MAC/FMAC2COM.ZIP) - 0x18 variant
-  - [fmac2com.arc](http://cd.textfiles.com/simtel/simtel9211/msdos/mac/fmac2com.arc) - 0x18 variant
-  - [FMAC2COM.ZIP](http://cd.textfiles.com/nightowl/carrs/010B/FMAC2COM.ZIP) - 0x10 variant
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm) - Use a command similar to "`macptopbm -extraskip 128 input.com > output.pbm`". Expect a warning about the version number.
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
@@ -71,11 +61,9 @@ None recorded yet.
 
 ## Related formats
 
-- [ICE (executable compression)](https://fileformats.archiveteam.org/wiki/ICE_(executable_compression)), for other software by the same author
+- [MacPaint](../m/macpaint.md): the picture inside
 
 ## Technical specification
-
-Not written yet.
 
 What the ArchiveTeam wiki says:
 

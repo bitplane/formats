@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["document, catalogue or container"]
 extensions: ["dat", "idx", "fmedb"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Steffen Schirmer"]
 first_released: "2004?"
 date_basis: "sourced"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "original software", "reverse engineering"]
+status: researched
+needs: ["specification", "samples", "reverse engineering"]
 ---
 
 # Foto-Mosaic-Edda Database
 
-A Foto-Mosaic-Edda Database is used by Foto-Mosaic-Edda (called just "Foto-Mosaic" before a rewrite in version 5.3.0 (2009) (source: <https://web.archive.org/web/20100527063456/http://sixdots.de/mosaik/changelog.txt))>, a program by Steffen Schirmer (source: <https://web.archive.org/web/20041226201450/http://www.sixdots.de/mosaik/en/download.php)> that takes a large number of images and arranges and colors them into a "mosaic" that resembles another image, to store the constituent images. It is presumably a collection of thumbnails (of user-choosable size) of these images. It consisted of two files, one starting with ".dat" (which looks to be nothing more than a concatenation of the images) and the other with ".idx" (an index), before v. 5.3.0; afterwards, it is a single file with extension ".fmedb".
+A collection of small pictures made by Foto-Mosaic-Edda, a Windows program by Steffen Schirmer that builds a large picture from many small ones.
 
 ## How to recognise it
 
@@ -30,17 +30,24 @@ Post-5.3.0 databases start with [ASCII](https://fileformats.archiveteam.org/wiki
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | Version of the program | Source |
+|---|---|---|
+| `.dat`, `.idx` | before 5.3.0 | ArchiveTeam wiki |
+| `.fmedb`, `.idx` | 5.3.0 (2009) and later | ArchiveTeam wiki |
 
 ## What opens it
 
 No open reader for the full picture was found.
 
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+| Program | What it does |
+|---|---|
+| Foto-Mosaic-Edda (Windows, closed) | original program |
+
 ## Documentation
 
-### More links
-
-- [First website](https://web.archive.org/web/20041023064839/http://www.sixdots.de/mosaik/en/)
+- [First website](https://web.archive.org/web/20041023064839/http://www.sixdots.de/mosaik/en/) (2004 archive)
 - [Second website](https://fmedda.com/en/home)
 
 ## Samples
@@ -49,9 +56,7 @@ None recorded yet.
 
 ## Original software
 
-- Foto-Mosaic-Edda; Windows
-- Best starting point available: nothing found yet
-- Remark: its maker's sites are on the wiki; not checked for a copy
+- Foto-Mosaic-Edda, Windows, from [its maker](https://fmedda.com/en/home); whether it can still be downloaded was not checked
 
 ## Related formats
 
@@ -69,3 +74,4 @@ None recorded yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/Foto-Mosaic-Edda_Database>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Foto-Mosaic-Edda_Database), CC0
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Foto-Mosaic-Edda Data Base)

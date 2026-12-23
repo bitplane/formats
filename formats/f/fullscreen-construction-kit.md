@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["kid"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Fullscreen Construction Kit
 
-Fullscreen Construction Kit is a graphics program for the Atari ST line of computers.
+Fullscreen Construction Kit is a program for the Atari ST that shows pictures larger than the normal screen, without the usual border. A picture is 448 by 274 pixels in 16 colours.
 
 ## How to recognise it
 
@@ -32,28 +32,19 @@ Names other tools give it: `Fullscreen Construction Kit`.
 
 ## Versions and variants
 
-None recorded yet.
+Version 2.0 of the program is known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: one size, 448 by 274 in 16 colours |
+| RECOIL | decodes the picture; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [Fullscreen Construction Kit v2.0](https://demozoo.org/productions/95910/)
-- [Fullscreen Construction Kit v2.0 (alternate)](http://www.pouet.net/prod.php?which=21162)
+None found yet.
 
 ## Samples
 
@@ -61,7 +52,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Fullscreen Construction Kit 2.0](https://demozoo.org/productions/95910/), Atari ST; also [here](http://www.pouet.net/prod.php?which=21162)
 
 ## Related formats
 
@@ -69,7 +60,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL: `KD`, a palette of 16 colours (32 bytes), then the pixels from offset 34, in 4 bitplanes and 230 bytes per line. No compression.
 
 ## Open questions and notes
 

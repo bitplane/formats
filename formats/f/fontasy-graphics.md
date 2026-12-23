@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["pic", "tem", "pv", "blk"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Prosoft"]
 first_released: "<=1986"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["fontasyPicture", "fontasyPreview"]
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "reverse engineering"]
+status: researched
+needs: ["specification", "reverse engineering"]
 ---
 
 # FONTASY graphics
@@ -41,30 +41,20 @@ Names other tools give it: `FONTASY Picture`, `FONTASY Preview`.
 
 ## Versions and variants
 
-None recorded yet.
+There are three kinds; see the top of the page.
 
 ## What opens it
 
-No open reader for the full picture was found.
-
 | Program | What it does |
 |---|---|
-| vibeExtract (AI-written decoder in dexvert) | partial: reads only the .pv preview collections, not the .pic and .tem pictures |
-| iconvertDOS (run by dexvert, win7) | another old program |
+| Iconvert (DOS) | the only tool dexvert has for the `.pic` and `.tem` pictures |
+| vibeExtract (AI-written decoder in dexvert) | decodes the `.pv` preview collections only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Fontasy v2.07](https://archive.org/details/prosoft_fontasy_207_for_dos) (1986)
-- [Iconvert](https://fileformats.archiveteam.org/wiki/Iconvert)
-- [vibe2png:fontasyPreview](https://github.com/Sembiance/dexvert/tree/master/bin/vibe2png/fontasyPreview) (.PV format)
-
 ## Documentation
 
-- [vibe2png:fontasyPreview.txt](https://github.com/Sembiance/dexvert/blob/master/bin/vibe2png/fontasyPreview/fontasyPreview.txt) (.PV format)
+- [Layout notes for `.pv` files](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibeExtract/fontasyPreview/fontasyPreview.txt) in dexvert, AI-written
 
 ## Samples
 
@@ -75,17 +65,17 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-- Fontasy 2.07; DOS; full program
-- Where: Fontasy 2.07 (1986) for DOS on archive.org
-- Best starting point available: a program that writes it
+- [Fontasy 2.07](https://archive.org/details/prosoft_fontasy_207_for_dos) (1986), DOS, archive.org; writes the format
 
 ## Related formats
 
-- the closed row "Fontasy BSG" is this program's clip-art block kind
+- [Fontasy BSG](../f/fontasy-bsg.md): another name for the Block kind
 
 ## Technical specification
 
-Not written yet.
+Block: width and height, then the plain bitmap (ArchiveTeam wiki).
+
+Preview, only from dexvert's AI-written notes: little-endian. `PVV`, the number of pictures, and where each one starts; the header has 404 bytes. Pictures are black and white, and packed: `55`, a count and a value repeat the value.
 
 ## Open questions and notes
 

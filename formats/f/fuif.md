@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["fuif"]
 mime_types: []
 platforms: []
-developers: ["Jon Sneyers, Cloudinary"]
+developers: ["Jon Sneyers", "Cloudinary"]
 first_released: "2018"
 date_basis: "sourced"
 registry_ids:
@@ -16,37 +16,29 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["specification", "samples"]
 ---
 
 # FUIF
 
-FUIF (Free Universal Image Format) is an image format created by Jon Sneyers, who previously created another format, [FLIF](../f/flif.md). FUIF is designed for responsive web design, so that shortened versions of a file will render as lower-resolution versions of the image.
-
-Development of FUIF has been discontinued in favor of [JPEG XL](../j/jpeg-xl.md).
+FUIF (Free Universal Image Format) is a picture format by Jon Sneyers of Cloudinary. A file can be cut short and still give a smaller version of the picture. It was never finished: its ideas went into [JPEG XL](../j/jpeg-xl.md).
 
 ## How to recognise it
 
-Not recorded yet.
+Files begin with `FUIF`, or with `FUAF` if they have several frames (TrID).
 
 ## Versions and variants
 
-None recorded yet.
+The format was never fixed. Its author warned that files would probably not open in later versions.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| cloudinary/fuif | decodes the picture |
+| [fuif](https://github.com/cloudinary/fuif) (C++) | the makers' own program: reads and writes |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [FUIF software Github](https://github.com/cloudinary/fuif)
 
 ## Documentation
 
@@ -62,11 +54,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [fuif](https://github.com/cloudinary/fuif), source code
 
 ## Related formats
 
-None recorded yet.
+- [FLIF](../f/flif.md): an earlier format by the same author
+- [JPEG XL](../j/jpeg-xl.md): what it became
 
 ## Technical specification
 
@@ -81,3 +74,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/FUIF>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/FUIF), CC0
 - <https://github.com/cloudinary/fuif>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Free Universal Image Format bitmap)

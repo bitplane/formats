@@ -16,36 +16,34 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # FlashCam NCY
 
-No description yet.
+XnView lists `.ncy` as "FlashCam". According to PNGCrushCS, XnView treats these files as [JPEG](../j/jpeg.md) pictures with another extension.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.ncy`.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: layout from: XnView's converter; a JPEG under another extension, as XnView reads it; own claims: written files checked with ImageMagick, XnView, IrfanView, ffmpeg |
+| any JPEG reader | should open it, if the files are normal JPEG files; not checked |
 | XnView | named in its format list, depth unknown |
-
-PNGCrushCS says its layout came from: XnView's converter.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -57,7 +55,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [JPEG](../j/jpeg.md)
 
 ## Technical specification
 
@@ -65,7 +63,7 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+This may not be a format of its own. No other source for it was found.
 
 ## Sources
 

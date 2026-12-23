@@ -16,36 +16,34 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # Fugawi map
 
-No description yet.
+A map file of Fugawi, a navigation program. According to PNGCrushCS, it is a [TIFF](../t/tiff.md) picture with another extension.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.fx3`. If the description is right, files begin like TIFF files.
 
 ## Versions and variants
 
-None recorded yet.
+None were found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: layout from: XnView's converter; a TIFF under another extension; it also quotes Global Mapper's developer saying so; the map position is lost; own claims: written files checked with ImageMagick, XnView, IrfanView, ffmpeg |
+| PNGCrushCS (C#) | reads the picture as a TIFF; the map position is lost |
 | XnView | named in its format list, depth unknown |
-
-PNGCrushCS says its layout came from: XnView's converter.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -57,7 +55,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [TIFF](../t/tiff.md)
 
 ## Technical specification
 
@@ -65,7 +63,7 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+PNGCrushCS also quotes the developer of Global Mapper saying that the files are TIFF. Fugawi's own site asks automated programs to stay away, so it was not opened.
 
 ## Sources
 
