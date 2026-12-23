@@ -1,28 +1,28 @@
 ---
 id: coreldraw
 name: "CorelDRAW"
-also_known_as: ["Corel pattern preview"]
+also_known_as: ["CDR"]
 kinds: ["vector"]
 extensions: ["cdr", "cdt", "cdx", "cpx", "csl", "pat"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Corel"]
 first_released: "1989"
 date_basis: "sourced"
 registry_ids:
   just_solve: "CorelDRAW"
-  pronom: ["fmt/430"]
+  pronom: ["fmt/467", "fmt/466", "x-fmt/379", "fmt/465", "fmt/464", "x-fmt/29", "x-fmt/291", "x-fmt/292", "fmt/1924", "x-fmt/374", "x-fmt/375", "x-fmt/378", "fmt/427", "fmt/428", "fmt/429", "fmt/430", "fmt/1925", "fmt/1926", "fmt/1927", "fmt/1928", "fmt/1929", "fmt/1930", "fmt/1931", "fmt/1932", "fmt/1933", "fmt/1934", "x-fmt/30", "x-fmt/31", "x-fmt/36", "x-fmt/76"]
   wikidata: []
   loc: []
   dexvert: ["cdr", "corelDrawPattern", "corelThumbnails"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # CorelDRAW
 
-CorelDRAW is a vector graphics drawing program. Its native file format is generally found in .cdr files, but other extensions exist for variants of it. The format has gone through several major revisions over the years.
+Drawings from CorelDRAW, a program by Corel for drawing with lines and shapes. The layout changed several times since the first version of 1989.
 
 ## How to recognise it
 
@@ -76,11 +76,14 @@ Names other tools give it: `CorelDraw Document`, `CorelDraw Drawing`, `Corel Dra
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 1 and 2 | January 1989, September 1991 | Files start with `WL` | [Wikipedia](https://en.wikipedia.org/wiki/CorelDRAW), [fmt/467](https://pronom.nationalarchives.gov.uk/fmt/467), [fmt/466](https://pronom.nationalarchives.gov.uk/fmt/466) |
+| 3 to X3 | from May 1992 | A RIFF file with `CDR` and a letter or number for the version at 8 | [Wikipedia](https://en.wikipedia.org/wiki/CorelDRAW), [x-fmt/379](https://pronom.nationalarchives.gov.uk/x-fmt/379) and others |
+| X4 and X5 | from January 2008 | A ZIP file with the RIFF file inside | [Wikipedia](https://en.wikipedia.org/wiki/CorelDRAW), [fmt/429](https://pronom.nationalarchives.gov.uk/fmt/429), [fmt/430](https://pronom.nationalarchives.gov.uk/fmt/430) |
+| X6 and later | not found | A ZIP file; the drawing is in `content/root.dat` | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/CorelDRAW), [fmt/1925](https://pronom.nationalarchives.gov.uk/fmt/1925) |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| CorelDraw Drawing | X5 | [fmt/430](https://pronom.nationalarchives.gov.uk/fmt/430) |
+The table above has all versions with their PRONOM numbers.
 
 ## What opens it
 
@@ -100,9 +103,7 @@ As PRONOM lists them:
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [libcdr](https://wiki.documentfoundation.org/DLP/Libraries/libcdr)
 - [LibreOffice](https://www.libreoffice.org/)
@@ -111,6 +112,8 @@ Not all of these have been checked against the table above.
 - [Converts .CDR to .SVG](https://github.com/Xelitan/cdr2svg---converts-Corel-Draw-.CDR-to-.SVG)
 
 ## Documentation
+
+- [libcdr](https://github.com/LibreOffice/libcdr), whose source is the best open description
 
 ### More links
 
@@ -131,7 +134,9 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [CorelDRAW 2.5 for OS/2](https://archive.org/details/coreldraw2.5foros2-cdrom) (1991)
+- [CorelDRAW 4](https://archive.org/details/corel-corel-draw-4-4.0-1994-02-english-cd) (1994), for Windows
+- [CorelDRAW 5](https://archive.org/details/CorelDraw5) (1994), for Windows
 
 ## Related formats
 
@@ -155,7 +160,7 @@ What the ArchiveTeam wiki says:
 Early CorelDraw files are of an undocumented proprietary format where the first two bytes spell `WL` in [ASCII](https://fileformats.archiveteam.org/wiki/ASCII). Later formats were based on [RIFF](https://fileformats.archiveteam.org/wiki/RIFF), with `RIFF` as the first four bytes and a version identifier in bytes 9 to 15. Til version 15 at offset 12 four character identifier vrsn occur, followed by the 32-bit integer 2 for chunk size and a 2 byte chunk content. The value of the content is calculated by sum of major version number multiplied by 100 and minor version number.
 From version 16 at offset 12 four character identifier fver occur, followed by the 32-bit integer 16 for chunk size and a 16 bytes chunk content. The byte before the last byte of this chunk contains the major version number and the byte before contains the minor version number. The inner details (the data chunk of the RIFF version) remain proprietary.
 
-Compressed formats, .CPX & .CDX are open/import only filters in versions of CorelDraw from version 6 on. Support for CDX was dropped after X6. Released as compressed formats on the Corel ArtShow CD's during the 1990's (source: <ftp://ftp.corel.com/pub/Other_Graphics_Apps/ArtShow/4550.txt)>. 
+Compressed formats, .CPX & .CDX are open/import only filters in versions of CorelDraw from version 6 on. Support for CDX was dropped after X6. Released as compressed formats on the Corel ArtShow CD's during the 1990's (source: <ftp://ftp.corel.com/pub/Other_Graphics_Apps/ArtShow/4550.txt>). 
 
 - ArtShow 91 (File formats supported: CDR, PCX, DIB, MID)
 - [ArtShow 3](https://archive.org/details/corel-art-show-3-1992) (File formats supported: BMP, CDR, PCX, PCD)
@@ -165,16 +170,16 @@ Compressed formats, .CPX & .CDX are open/import only filters in versions of Core
 
 ## Open questions and notes
 
-- pattern files (.pat) are CorelDRAW files in a RIFF wrapper
-- for those only the preview image was found to open
+- Corel has not published the format, by [Wikipedia](https://en.wikipedia.org/wiki/CorelDRAW).
+- Pattern files (`.pat`) are CorelDRAW files too. For those only the preview was found to open.
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/CorelDRAW>
+- Date: [Wikipedia: CorelDRAW](https://en.wikipedia.org/wiki/CorelDRAW) (16 January 1989)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/CorelDRAW), CC0
 - [dexvert: `src/format/image/corelThumbnails.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/corelThumbnails.js)
-- `sources/p3/misc/cdrdet.cpp` (survey file; public link needed) (github.com/LibreOffice/libcdr)
 - [dexvert: `src/format/image/cdr.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/cdr.js)
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 33
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 99
 - [dexvert: `src/format/image/corelDrawPattern.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/corelDrawPattern.js)
+- [libcdr](https://github.com/LibreOffice/libcdr)

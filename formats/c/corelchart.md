@@ -1,11 +1,11 @@
 ---
 id: corelchart
 name: "CorelChart"
-also_known_as: []
+also_known_as: ["CCH"]
 kinds: ["vector"]
 extensions: ["cch"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Corel"]
 first_released: "1992"
 date_basis: "sourced"
@@ -16,19 +16,18 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["specification", "reverse engineering"]
 ---
 
 # CorelChart
 
-CorelCHART was software included with [CorelDRAW](../c/coreldraw.md) version 3, 4 & 5. CorelCHART was able to make vector graphics charts and other tables using [CorelDRAW](../c/coreldraw.md) symbols (source: <https://books.google.com/books?id=hqQJaNzN9IcC&lpg=PA42&dq=%22corelchart%22&pg=PA42#v=onepage&q=%22corelchart%22&f=false)>.
-
-CorelCHART was released with CorelDRAW in 1992, but dropped in 1994 with the release of [CorelDRAW](../c/coreldraw.md) 6 (source: [CorelDRAW](https://en.wikipedia.org/wiki/CorelDRAW)). CorelDRAW 6 for Windows95 (source: <https://web.archive.org/web/19961219005430/http://www.corel.com/products/graphicsandpublishing/draw6/index.htm)> does not show CorelCHART included, but CorelDRAW 6 for Macintosh (source: <https://web.archive.org/web/19961219022435/http://www.corel.com/products/macintosh/draw6mac/index.htm)> does.
+Charts from CorelCHART, which came with [CorelDRAW](../c/coreldraw.md) versions 3, 4 and 5.
 
 ## How to recognise it
 
-Not recorded yet.
+- Versions 3 and 4: `49 49 2A 00` at the start, then `3DF.0002 04dec91` at 8
+- Version 5: `49 49 2A 00` at the start, then `CorelCHART V5` at 8
 
 ## Versions and variants
 
@@ -46,7 +45,8 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-None found yet.
+- [PRONOM: x-fmt/310](https://pronom.nationalarchives.gov.uk/x-fmt/310), [fmt/1312](https://pronom.nationalarchives.gov.uk/fmt/1312) and [fmt/1313](https://pronom.nationalarchives.gov.uk/fmt/1313)
+- [Notes on CorelCHART in a magazine](https://books.google.com/books?id=hqQJaNzN9IcC&lpg=PA42&dq=%22corelchart%22&pg=PA42#v=onepage&q=%22corelchart%22&f=false), from the ArchiveTeam wiki; not checked
 
 ## Samples
 
@@ -54,12 +54,12 @@ None recorded yet.
 
 ## Original software
 
-- CorelDRAW 4 (1994); Windows 16-bit; full program
-- Where: Corel CorelDraw 4 on archive.org
+- [CorelDRAW 4](https://archive.org/details/corel-corel-draw-4-4.0-1994-02-english-cd) (1994), for Windows
 
 ## Related formats
 
-None recorded yet.
+- [CorelDRAW](../c/coreldraw.md): the program it came with
+- [TIFF](../t/tiff.md): has the same first four bytes, but nothing else in common
 
 ## Technical specification
 
@@ -82,8 +82,7 @@ CCH files have a [TIFF](../t/tiff.md) header, but are incompatible with the [TIF
 
 ## Open questions and notes
 
-- "bundled with CorelDRAW from 1992 to 1994"
-- Other work: PNGCrushCS open issue #911 (Corel Designer, CorelChart, Corel R.A.V.E., CorelMOSAIC)
+- The wiki says CorelCHART was dropped in 1994 with CorelDRAW 6. [Wikipedia](https://en.wikipedia.org/wiki/CorelDRAW) dates CorelDRAW 6 to 24 August 1995. PRONOM gives 1992 to 1994 for the time it was sold.
 
 ## Sources
 

@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Commodore 128"]
 developers: []
 first_released: "~1987"
-date_basis: "unsourced estimate"
+date_basis: "estimate, with a sourced limit of <=2017"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["iPaint"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions", "original software"]
 ---
 
 # Commodore 128 I Paint
 
-No description yet.
+Pictures from I Paint, a drawing program for the Commodore 128. They have 16 colours.
 
 ## How to recognise it
 
-Names other tools give it: `Ipaint bitmap`.
+The files have `BRUS` at 2, like those of BASIC 8, but also have `COLR` after the pixels.
 
 ## Versions and variants
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [BASIC 8](../c/commodore-128-basic-8.md): the same format without colours
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The header and the pixels are those of [BASIC 8](../c/commodore-128-basic-8.md). After the pixels come the letters `COLR` and packed colours. Each group of 8 lines has two rows of colours, one for the even and one for the odd lines. A byte has two colours for 8 pixels next to each other.
 
 ## Open questions and notes
 
@@ -66,5 +66,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [RECOIL news](https://recoil.sourceforge.net/news.html) (read since version 4.1.0, 18 October 2017)
 - [recoil: `recoil.fu` line 10245](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10245)

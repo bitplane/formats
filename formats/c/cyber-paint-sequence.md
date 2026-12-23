@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: ["versions", "original software"]
 ---
 
 # Cyber Paint Sequence
 
-Cyber Paint Sequence (SEQ) is an animated raster graphics format associated with the Cyber Paint application for Atari ST computers.
+Animations from Cyber Paint, a program for drawn animation on the Atari ST by Jim Kent. They have 320 × 200 pixels and 16 colours. Jim Kent later wrote Autodesk Animator for the PC.
 
 ## How to recognise it
 
-Not recorded yet.
+The files start `FE DB 00 00` or `FE DC 00 00`.
 
 ## Versions and variants
 
@@ -40,16 +40,14 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
 - [SEQConverter](http://www.randelshofer.ch/seqconverter/) (Java app)
-- [Cyber Paint source distribution](http://www.ataricq.org/index.php?option=com_content&view=article&id=198:cyber-paint&catid=56:paintdraw&Itemid=88)
 
 ## Documentation
 
+- [Atari Forum Wiki: Cyber Paint Sequence](https://temlib.org/AtariForumWiki/index.php/Cyber_Paint_Sequence_file_format)
 - [Atari ST Graphics Formats File Format Summary](https://www.fileformat.info/format/atari/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
 
 ### More links
@@ -69,11 +67,14 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Cyber Paint Cell](../c/cyber-paint-cell.md): single pictures of the same program
+- [FLI](../f/fli-flc.md): the animations of Autodesk Animator
 
 ## Technical specification
 
-Not written yet.
+From the Atari Forum Wiki. The header has 128 bytes: the signature, a version (2 bytes), the number of frames (4 bytes) and the speed. Each frame has a header of 128 bytes with its colours, place, width, height, a way to draw it and a way it is stored, and then its pixels.
+
+A frame only has the smallest box around what changed. The box is either copied onto the last picture or combined with it (exclusive or). If the width or the height is 0, nothing changed. The pixels are plain or packed; the packing splits the picture into its bit layers and shortens runs going down the columns.
 
 ## Open questions and notes
 
@@ -84,3 +85,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/Cyber_Paint_Sequence>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Cyber_Paint_Sequence), CC0
 - <http://www.randelshofer.ch/seqconverter/>
+- [Cyber Paint history](https://doudoroff.com/atari/cyberpaint.html)

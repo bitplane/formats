@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["text or character art"]
 extensions: ["anc"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["Tobias Svensson", "Topologi Software"]
 first_released: "1996"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # ComAnsi
@@ -31,11 +31,13 @@ The software includes these DOS utilities:
 
 ## How to recognise it
 
-Not recorded yet.
+No signature was found. A file is like ANSI art, but without the `[` after each Escape character.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 1.0 | 1996 | The only version that was found | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ComAnsi) |
 
 ## What opens it
 
@@ -45,9 +47,7 @@ None recorded yet.
 
 This comes from an independent secondary source. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [comansi.zip](https://www.sac.sk/download/pack/comansi.zip) - ComAnsi/DeAnsi v1.0 (for DOS)
 
@@ -67,8 +67,7 @@ None recorded yet.
 
 ## Related formats
 
-- [ANSI Art](../a/ansi-art.md)
-- [ASD Archiver](https://fileformats.archiveteam.org/wiki/ASD_Archiver) - for other software by the same author
+- [ANSI art](../a/ansi-art.md): what it is made from
 
 ## Technical specification
 

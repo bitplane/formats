@@ -61,7 +61,7 @@ Not all of these have been checked against the table above.
 
 ## Samples
 
-- <http://www.fileformat.info/format/sunicon/sample/index.htm>
+- <https://web.archive.org/web/20140314104953/http://www.fileformat.info/format/sunicon/sample/index.htm> (archived copy)
 - <https://github.com/bitplane/sunos-icon-test-data>
 - [dexvert samples: sunIcon](https://sembiance.com/fileFormatSamples/image/sunIcon/)
 

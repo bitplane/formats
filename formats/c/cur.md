@@ -1,14 +1,14 @@
 ---
 id: cur
 name: "CUR"
-also_known_as: []
+also_known_as: ["Windows cursor"]
 kinds: ["icon or cursor"]
 extensions: ["cur"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: "~1990"
-date_basis: "unsourced estimate"
+developers: ["Microsoft"]
+first_released: "1990"
+date_basis: "sourced"
 registry_ids:
   just_solve: "CUR"
   pronom: ["fmt/385"]
@@ -16,15 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["cur"]
 opened_by: "library"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["original software"]
 ---
 
 # CUR
 
-CUR is a Microsoft Windows cursor format.
-
-CUR files can have multiple icon images of different sizes in the same file, so that programs displaying them can pick the size that is appropriate for a particular use. Image data within the file is either in [BMP](../b/bmp.md) or [PNG](../p/png.md) format, with some header bytes defined by the CUR standard.
+Mouse pointers for Microsoft Windows. One file can hold the same pointer in several sizes.
 
 ## How to recognise it
 
@@ -34,11 +32,10 @@ Names other tools give it: `MS Windows cursor resource`, `Microsoft Windows Curs
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| Microsoft Windows Cursor | not given | [fmt/385](https://pronom.nationalarchives.gov.uk/fmt/385) |
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Windows 1 and 2 | not found | One picture, without a list; see [Windows 1.0 cursor](../w/windows-1-0-cursor.md) | [Wikipedia](https://en.wikipedia.org/wiki/ICO_(file_format)) |
+| Windows 3.0 and later | 22 May 1990 | A list of pictures in front | as above, [fmt/385](https://pronom.nationalarchives.gov.uk/fmt/385) |
 
 ## What opens it
 
@@ -56,17 +53,14 @@ As PRONOM lists them:
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [icoutils](http://www.nongnu.org/icoutils/) (icotool)
-- [deark](https://entropymine.com/deark/)
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick)
 
 ## Documentation
 
-None found yet.
+- [Wikipedia: ICO](https://en.wikipedia.org/wiki/ICO_(file_format)), which also covers CUR
+- [PRONOM: fmt/385](https://pronom.nationalarchives.gov.uk/fmt/385)
 
 ## Samples
 
@@ -79,21 +73,13 @@ None recorded yet.
 
 ## Related formats
 
-- [ANI (Windows Animated Cursor)](../w/windows-animated-cursor.md)
-- [CUR (Windows 1.0)](../w/windows-1-0-cursor.md)
-- [ICO](../i/ico.md)
+- [ICO](../i/ico.md): almost the same format, for icons
+- [Windows animated cursor](../w/windows-animated-cursor.md): holds a row of CUR pictures
+- [Windows 1.0 cursor](../w/windows-1-0-cursor.md): the older layout
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Format
-
-Files have a 6-byte fixed header, followed by one or more 16-byte directory entries, followed by the image data.
-
-CUR format is very similar to [ICO](../i/ico.md) (icon) format.
+The file has 6 bytes of header, 16 bytes for each picture in the list, and then the pictures, as [BMP](../b/bmp.md) without the file header or as [PNG](../p/png.md). It differs from [ICO](../i/ico.md) only in the third byte, which is 2 instead of 1, and in the list: there each entry has the hot spot, the point of the picture that the user points with.
 
 ## Open questions and notes
 
@@ -101,7 +87,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Wikipedia: ICO](https://en.wikipedia.org/wiki/ICO_(file_format)) and [Windows 3.0](https://en.wikipedia.org/wiki/Windows_3.0) (this layout came with Windows 3.0, 22 May 1990)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/CUR), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 815
 - [dexvert: `src/format/image/cur.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/cur.js)

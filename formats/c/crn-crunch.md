@@ -1,14 +1,14 @@
 ---
 id: crn-crunch
 name: "CRN (crunch)"
-also_known_as: []
+also_known_as: ["crunch"]
 kinds: ["texture"]
 extensions: ["crn", "res"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Rich Geldreich", "Binomial"]
 first_released: "~2011"
-date_basis: "unsourced estimate"
+date_basis: "estimate, with a sourced limit of <=2016"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,21 +16,24 @@ registry_ids:
   loc: []
   dexvert: ["dxtCrunchedTexture"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # CRN (crunch)
 
-No description yet.
+Pictures for the surfaces of 3D objects, packed very small by the open source tool crunch. A game can turn them into the [DXT](../d/directdraw-surface.md) form for graphics cards without unpacking them fully.
 
 ## How to recognise it
 
-Not recorded yet.
+The files start with `48 78` (`Hx`).
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Binomial's crunch 1.04 | <=2016 | DXT1, DXT5 and similar kinds | [crunch](https://github.com/BinomialLLC/crunch) |
+| Unity's kind | not found | Same header, but the data are packed in another way | [PNGCrushCS](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Crunch) |
 
 ## What opens it
 
@@ -42,7 +45,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [crunch: README](https://github.com/BinomialLLC/crunch/blob/master/README.md)
+- [`crn_decomp.h`](https://github.com/BinomialLLC/crunch/blob/master/inc/crn_decomp.h), the reader, with the layout of the header
 
 ## Samples
 
@@ -54,11 +58,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [DirectDraw Surface](../d/directdraw-surface.md): what it is unpacked to
 
 ## Technical specification
 
-Not written yet.
+From `crn_decomp.h`. All numbers have the high byte first. The header has the signature, its own length, two checksums with the length of the file between them, the width and the height (2 bytes each), then one byte each for the number of sizes, the number of sides (6 for a cube) and the kind of pixels. After some flags and free fields come the places of four shared tables: two for the colours and two for the transparent parts. The blocks of each size only point into these tables.
 
 ## Open questions and notes
 
@@ -66,5 +70,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
-- `sources/p3/misc/crunch.md` (survey file; public link needed)
+- Date: [crunch on GitHub](https://github.com/BinomialLLC/crunch) (put there on 16 June 2016)
+- [crunch](https://github.com/BinomialLLC/crunch)

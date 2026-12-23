@@ -1,12 +1,12 @@
 ---
 id: condensed-embroidery-cnd
 name: "Condensed embroidery CND (Melco)"
-also_known_as: []
+also_known_as: ["Melco CND"]
 kinds: ["vector"]
 extensions: ["cnd"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Melco"]
 first_released: "~1985"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["condensedEmbroidery"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # Condensed embroidery CND (Melco)
 
-No description yet.
+Designs from the embroidery software of Melco. A file keeps the outlines and the settings for the stitches, not the stitches themselves.
 
 ## How to recognise it
 
-Names other tools give it: `cnd/Dos Condensed embroidery format`.
+The files start `87 09 00 00 81 00 00 00 00`.
 
 ## Versions and variants
 
@@ -38,27 +38,24 @@ No open reader for the full picture was found.
 
 | Program | What it does |
 |---|---|
-| Wilcom EmbroideryStudio (commercial, current) | needs a closed or Windows-only part: rebuilds the stitches, so counts can differ by about 10% |
+| Wilcom EmbroideryStudio (commercial, current) | needs a closed or Windows-only part: makes the stitches anew from the outlines |
 | dexvert | identifies only |
-
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [Wilcom: reading Melco CND files](https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Production/convert/convert-7.htm), what the files hold and leave out
 
 ## Samples
 
-- 20 on DiscMaster
+None that can be linked. The makers of dexvert know of 20 files on DiscMaster.
 
 ## Original software
 
-- Wilcom EmbroideryStudio; Windows; full program, sold; a third party's
-- Where: no copy found (archive.org title search: melco embroidery)
+None found. Wilcom EmbroideryStudio, a program by another maker, reads the files.
 
 ## Related formats
 
-None recorded yet.
+- [Brother PES](../b/brother-embrid-pes.md): another embroidery format
 
 ## Technical specification
 
@@ -66,11 +63,11 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- The files have no thread colours, by Wilcom's account.
 
 ## Sources
 
 - Date: no source
-- <https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Production/convert/convert-7.htm>
+- [Wilcom: reading Melco CND files](https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Production/convert/convert-7.htm)
+- [TrID definitions](https://mark0.net/soft-trid-e.html)
 - [dexvert: `src/format/image/condensedEmbroidery.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/condensedEmbroidery.js)
-- `sources/p2/orig.json` (survey file; public link needed)

@@ -1,12 +1,12 @@
 ---
 id: continuous-edge-graphic
 name: "Continuous Edge Graphic (CEG)"
-also_known_as: []
+also_known_as: ["CEG"]
 kinds: ["raster"]
 extensions: ["ceg"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Edsun Laboratories"]
 first_released: "~1991"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["continuousEdge"]
 opened_by: "AI-written decoder only"
-status: draft
-needs: ["date", "versions", "specification", "original software", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "samples", "original software", "reverse engineering"]
 ---
 
 # Continuous Edge Graphic (CEG)
 
-No description yet.
+Pictures for the graphics cards called Continuous Edge Graphics (CEG) by Edsun Laboratories.
 
 ## How to recognise it
 
-Names other tools give it: `Continuous Edge Graphic bitmap`.
+The files have `Edsun CEG` at 2.
 
 ## Versions and variants
 
@@ -58,15 +58,15 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+The only description is by an AI-written decoder in [dexvert](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2png/continuousEdge/continuousEdge.txt), so it may be wrong. By its account the header has 1,000 bytes, with the width at 0x67, the height at 0x69 and 256 colours at 0xC9. The pixels follow, one byte each. Some values are not colours but orders to mix two neighbours or to change the palette.
 
 ## Open questions and notes
 
-- the table counted it as PCX
-- the .ceg file has its own 1,000-byte header with the words "Edsun CEG", so no PCX reader takes it
+- No description by the maker was found.
 
 ## Sources
 
 - Date: no source
 - [dexvert: `src/format/image/continuousEdge.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/continuousEdge.js)
 - [dexvert: `bin/vibe2png/continuousEdge/continuousEdge.txt`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2png/continuousEdge/continuousEdge.txt)
+- [TrID definitions](https://mark0.net/soft-trid-e.html)

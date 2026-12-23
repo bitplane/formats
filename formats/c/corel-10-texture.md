@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["tex"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Corel"]
 first_released: "~2000"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["corel10Texture"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # Corel 10 texture
 
-No description yet.
+Patterns for filling shapes in Corel's programs. TrID calls them procedural textures, which are pictures that a program works out from a set of rules.
 
 ## How to recognise it
 
-Names other tools give it: `Corel 10 Texture`.
+The files start with `TDIPLOOM` and a zero byte.
 
 ## Versions and variants
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/CorelDRAW>
+None found yet.
 
 ## Samples
 
@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [CorelDRAW](../c/coreldraw.md): from the same maker
 
 ## Technical specification
 
@@ -62,9 +62,10 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- foremost only searches for ordinary pictures inside the file. No description of the rules was found.
 
 ## Sources
 
 - Date: no source
 - [dexvert: `src/format/image/corel10Texture.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/corel10Texture.js)
+- [TrID definitions](https://mark0.net/soft-trid-e.html)

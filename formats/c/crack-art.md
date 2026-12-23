@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["ca1", "ca2", "ca3"]
 mime_types: []
 platforms: ["Atari ST/STE"]
-developers: []
+developers: ["Detlef Röttger", "Jan Borchers"]
 first_released: "~1989"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["crackArt"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # Crack Art
 
-Crack Art (also spelled CrackArt or CRACK ART) is a shareware paint program for Atari ST computers. Its native graphics formats use extensions .CA1, .CA2, and .CA3. Images may be uncompressed, or use [run-length encoding](https://fileformats.archiveteam.org/wiki/run-length_encoding).
+Pictures from Crack Art, a shareware paint program for the Atari ST by Detlef Röttger and Jan Borchers.
 
 ## How to recognise it
 
@@ -32,7 +32,11 @@ Names other tools give it: `Crack Art bitmap`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| `.ca1` | not found | 320 × 200 pixels, 16 colours | [MultimediaWiki](https://wiki.multimedia.cx/index.php?title=Crack_Art) |
+| `.ca2` | not found | 640 × 200 pixels, 4 colours | as above |
+| `.ca3` | not found | 640 × 400 pixels, 2 colours | as above |
 
 ## What opens it
 
@@ -43,12 +47,9 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 - Crack Art
   - <http://cd.textfiles.com/crawlycrypt2/graphics/crack136/crackart/>
   - [CrackArt v1.3 TT+](http://dhs.nu/files.php?t=single&ID=14)
@@ -64,9 +65,7 @@ Not all of these have been checked against the table above.
 
 ## Samples
 
-- <http://samples.libav.org/image-samples/atarist/crackart/>
 - <http://cd.textfiles.com/suzybatari1/games/game_d2k/gchess31/pic/>
-- <http://whatis.rest7.com/how-to-open-ca1-file>
 - [dexvert samples: crackArt](https://sembiance.com/fileFormatSamples/image/crackArt/)
 
 ## Original software
@@ -75,11 +74,13 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Degas](../d/degas-image.md): another paint format of the Atari ST with the same three sizes
 
 ## Technical specification
 
-Not written yet.
+From MultimediaWiki and RECOIL. After `CA` come a byte that says if the file is packed (0 or 1) and a byte for the size (0, 1 or 2). Then come 16, 4 or no colours, 2 bytes each, high byte first. In a plain file the 32,000 bytes of the screen follow.
+
+A packed file goes on with a marker byte, a byte that the whole screen is filled with first, and a step of 2 bytes. Runs of the same byte are shortened with the marker. The bytes are not written one after another but a step apart, and start again at the first free place when the end is reached.
 
 ## Open questions and notes
 

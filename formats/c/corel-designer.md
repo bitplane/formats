@@ -1,12 +1,12 @@
 ---
 id: corel-designer
 name: "Corel Designer"
-also_known_as: []
+also_known_as: ["DESIGNER", "DES"]
 kinds: ["vector"]
 extensions: ["des"]
 mime_types: ["application/x-vnd.corel.designer.document+zip", "application/x-vnd.corel.zcf.designer.document+zip"]
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Corel"]
 first_released: "2003"
 date_basis: "sourced"
 registry_ids:
@@ -16,17 +16,22 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["specification", "samples", "reverse engineering"]
 ---
 
 # Corel Designer
 
-Corel Designer is a engineering and graphic design application which belongs to the Corel Draw Technical Suite. Originally [Micrografx Draw](../m/micrografx-draw.md), Corel purchased in 2001.
+Technical drawings from Corel DESIGNER. The program was [Micrografx Designer](../m/micrografx-draw.md) until Corel bought its maker in 2001. The extension `.des` came with Corel's version 10 in 2003.
 
 ## How to recognise it
 
-Corel Designer 9 was Micrografx last release, Designer 10-12 was based on the [RIFF](https://fileformats.archiveteam.org/wiki/RIFF) format, while X4-onward is based on [ZIP](https://fileformats.archiveteam.org/wiki/ZIP)/[XML](https://fileformats.archiveteam.org/wiki/XML) format with X4-X6 wrapped around a `[.CDR](../c/coreldraw.md)`. This begins with the characteristic local ZIP file header signature `PK`. The first archive member is an uncompressed file named `mimetype`. This 8-byte string is therefore also found at offset 30. The content of this file specifies the mime type of the corresponding Corel Designer graphic. From version 17 this type is `application/x-vnd.corel.zcf.designer.document+zip`. For older ZIP based versions this type is `application/x-vnd.corel.designer.document+zip`. Therefore we find this 49 or 45 byte long string at offset 38 in the ZIP archive. Starting with version 16, the RIFF based part is stored in a file named `root.dat`. For older ZIP based versions the corresponding file is called `riffData.cdr`. These files are stored in a folder called `content` in the archive. [PRONOM](https://fileformats.archiveteam.org/wiki/PRONOM) binary signatures needed.
+- Versions 10 to 12: the files start with `RIFF`, with `DES` and a letter for the version at 8
+- Version X4 and later: a ZIP file whose first entry is named `mimetype`
+
+## Versions and variants
+
+From the ArchiveTeam wiki. The letters are at byte 8 of the RIFF file; from X4 on that file is inside a ZIP file.
 
 | Format / Version | Ext. | RIFF type | PRONOM | Year |
 |---|---|---|---|---|
@@ -45,15 +50,13 @@ Corel Designer 9 was Micrografx last release, Designer 10-12 was based on the [R
 | Designer 23 | .des | `DESM` |  | 2021 |
 | Designer 24 | .des | `DESN` |  | 2022 |
 
-## Versions and variants
-
-None recorded yet.
-
 ## What opens it
 
 No open reader for the full picture was found.
 
 ## Documentation
+
+- [Wikipedia: Corel Designer](https://en.wikipedia.org/wiki/Corel_Designer), with a table of versions
 
 ### More links
 
@@ -68,13 +71,13 @@ None recorded yet.
 
 ## Original software
 
-- Corel DESIGNER; Windows; full program, sold
-- Where: Micrografx Designer 9 (2001) on archive.org; the first Corel version was not found
-- Remark: current help pages show it is still made
+- Corel DESIGNER for Windows, sold as part of a CorelDRAW package. No old copy was found
+- [Micrografx Designer 9](https://archive.org/details/designer9) (2001), the last version before Corel's; it writes the older `.dsf` files
 
 ## Related formats
 
-- Compression: CorelDRAW CDR (versions 10 to 12 are RIFF, X4 onward ZIP)
+- [CorelDRAW](../c/coreldraw.md): built the same way; from version X4 on both are ZIP files
+- [Micrografx Draw](../m/micrografx-draw.md): the older format of the same program
 
 ## Technical specification
 
@@ -82,7 +85,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #911 (Corel Designer, CorelChart, Corel R.A.V.E., CorelMOSAIC)
+- No PRONOM entry for the `.des` files was found. x-fmt/151 is the older `.dsf` kind by Micrografx.
 
 ## Sources
 
@@ -90,3 +93,5 @@ Not written yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Corel_Designer), CC0
 - <https://archive.org/details/designer9>
 - <https://product.corel.com/help/Designer/540235012/Main/EN/Documentation/Corel-DESIGNER-Wavelet-Compressed-Bitmap-WI.html>
+- [Wikipedia: Corel Designer](https://en.wikipedia.org/wiki/Corel_Designer)
+- [TrID definitions](https://mark0.net/soft-trid-e.html)

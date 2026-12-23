@@ -1,12 +1,12 @@
 ---
 id: corelmosaic-library
 name: "CorelMOSAIC library"
-also_known_as: []
+also_known_as: ["CLB", "CLH"]
 kinds: ["document, catalogue or container"]
 extensions: ["clb", "clh"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Corel"]
 first_released: "<=1993"
 date_basis: "sourced"
 registry_ids:
@@ -16,15 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: []
 ---
 
 # CorelMOSAIC library
 
-CorelMOSAIC is an image management and gallery application. It is a component of [CorelDRAW](../c/coreldraw.md).
-
-A CorelMOSAIC library is an image collection, in the form of a pair of files: .CLB and .CLH. The CLB file contains thumbnail images and some metadata. The CLH file contains the full image files.
+A collection of drawings from CorelMOSAIC, a program that came with [CorelDRAW](../c/coreldraw.md) to look through pictures. It is a pair of files: `.clb` has small previews and facts, and `.clh` has the drawings.
 
 ## How to recognise it
 
@@ -44,14 +42,9 @@ No open reader for the full picture was found.
 |---|---|
 | deark | preview only |
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [Corel DRAW V3.0](https://archive.org/download/corel-draw-v-3.0)
-- [deark](https://entropymine.com/deark/)
 
 See also [LHA](https://fileformats.archiveteam.org/wiki/LHA).
 
@@ -67,22 +60,21 @@ None found yet.
 
 ## Original software
 
-- CorelDRAW 5 (1994); Windows 16-bit; full program
-- Where: CorelDRAW 5 (1994) on archive.org
-- Remark: whether its MOSAIC writes this version was not checked
+- [CorelDRAW 5](https://archive.org/details/CorelDraw5) (1994), for Windows; whether its CorelMOSAIC writes this kind of library is not known
+- [CorelDRAW 3](https://archive.org/download/corel-draw-v-3.0)
 
 ## Related formats
 
-None recorded yet.
+- [CorelDRAW](../c/coreldraw.md): the program it came with
+- [Corel Gallery](../c/corel-gallery.md): Corel's later collections of drawings
 
 ## Technical specification
 
-Not written yet.
+From deark's source and the wiki. The `.clb` file is a row of entries. Each has the length of a name (2 bytes), the name, the length of a preview (4 bytes), the preview as a Windows bitmap for one device, some keywords, and the size of the original file. The `.clh` file is an ordinary LHA archive.
 
 ## Open questions and notes
 
-- whether the disc's MOSAIC version writes this file was not checked
-- Other work: PNGCrushCS open issue #911 (Corel Designer, CorelChart, Corel R.A.V.E., CorelMOSAIC)
+None recorded yet.
 
 ## Sources
 

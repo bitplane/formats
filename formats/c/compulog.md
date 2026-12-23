@@ -1,12 +1,12 @@
 ---
 id: compulog
 name: "CompuLog"
-also_known_as: []
+also_known_as: ["CompuLog Catalog"]
 kinds: ["scientific or geospatial"]
 extensions: ["cat", "dat"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Canyon State Systems"]
 first_released: "1994"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["specification", "samples", "reverse engineering"]
 ---
 
 # CompuLog
@@ -26,9 +26,7 @@ CompuLog is an image file cataloguing software product for DOS. It was developed
 
 ## How to recognise it
 
-The .CAT file is observed to start with bytes `00 08`, followed by ASCII "`COMPULOG`".
-
-.DAT: Undetermined.
+The `.cat` file has `COMPULOG` at 2. How to know the `.dat` file was not found.
 
 ## Versions and variants
 
@@ -38,9 +36,7 @@ None recorded yet.
 
 No open reader for the full picture was found.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - CompuLog
   - [v1.00a](http://cd.textfiles.com/cream05/database/cmplg100.zip)
@@ -60,7 +56,9 @@ None recorded yet.
 
 ## Original software
 
-- CompuLog 1.00a to 2.01a; DOS; shareware
+- CompuLog 1.00a to 2.01a, shareware for DOS; the versions are listed below
+### Discussion
+CompuLog keeps a database of two files, COMPULOG.CAT and COMPULOG.DAT. The DAT file apparently has small copies of the pictures, and the CAT file has facts about them. There may also be .SRT files with settings.
 
 ## Related formats
 

@@ -1,11 +1,11 @@
 ---
 id: cut-amstrad
 name: "CUT (Amstrad)"
-also_known_as: []
+also_known_as: ["Stop Press CUT"]
 kinds: ["raster"]
 extensions: ["cut"]
 mime_types: []
-platforms: ["Amstrad CPC"]
+platforms: ["Amstrad CPC", "Amstrad PCW"]
 developers: []
 first_released: "?1988"
 date_basis: "unsourced estimate"
@@ -16,19 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # CUT (Amstrad)
 
-CUT is an uncompressed monochrome raster image format, originally associated with the Stop Press graphics package for Amstrad CPC and PCW computers (but widely supported by later software such as MicroDesign).
-
-It is not related to [Dr. Halo's CUT](../d/dr-halo-cut.md) format.
+Black and white pictures from Stop Press, a program for making pages on the Amstrad CPC and PCW computers. Later programs such as MicroDesign also use it. It has nothing to do with the [CUT format of Dr. Halo](../d/dr-halo-cut.md).
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature.
 
 ## Versions and variants
 
@@ -48,8 +46,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [The CUT image format](http://www.chiark.greenend.org.uk/~jacobn/cpm/mdaspec.html#cut)
 
-- Notes: mdaspec, section CUT (uncompressed)
-
 ## Samples
 
 - [mdaspec.com](http://www.classiccmp.org/cpmarchives/cpm/mirrors/ftp.demon.com/pub/cpm/mdaspec.com) ([PMA](https://fileformats.archiveteam.org/wiki/PMA) format) → diagram.cut
@@ -60,11 +56,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Dr. Halo CUT](../d/dr-halo-cut.md): another format with the same extension
 
 ## Technical specification
 
-Not written yet.
+From the [description](http://www.chiark.greenend.org.uk/~jacobn/cpm/mdaspec.html) linked above, which was worked out by trying and is not official. The file starts with a code for the height and a code for the width, 2 bytes each. The height is the code plus 3, divided by 2; the width is the code plus 2. The pixels follow row by row, one bit each, with the leftmost pixel in the highest bit. A row takes the width plus 8, divided by 8 and rounded down, in bytes, so there is one unused byte when the width is a multiple of 8.
 
 ## Open questions and notes
 

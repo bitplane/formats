@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster and vector"]
 extensions: []
 mime_types: []
-platforms: ["Gold Disk Comic Setter, Amiga"]
-developers: []
+platforms: ["Amiga"]
+developers: ["Gold Disk"]
 first_released: "~1988"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["comicSetterProject"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # Comic Setter project
 
-No description yet.
+A comic made with Comic Setter, a program by Gold Disk for the Amiga.
 
 ## How to recognise it
 
-Not recorded yet.
+The files are IFF files: they start with `FORM`, with `COMCLIST` at 8.
 
 ## Versions and variants
 
@@ -42,16 +42,15 @@ None found yet.
 
 ## Samples
 
-- TrID's definition was made from 2 files
+None recorded yet.
 
 ## Original software
 
-- Comic Setter 1.0a (German); Amiga; full program
-- Where: Comic Setter 1.0a, German, is on archive.org
+- [Comic Setter 1.0a, German](https://archive.org/details/comic-setter)
 
 ## Related formats
 
-None recorded yet.
+- [ILBM](../i/ilbm.md): the usual picture format of the Amiga, built from the same kind of parts
 
 ## Technical specification
 
@@ -59,11 +58,11 @@ Not written yet.
 
 ## Open questions and notes
 
-- an IFF file of type COMC
-- pictures placed on the pages are probably ordinary ILBM parts, not confirmed
+- No description of the parts inside was found. That the pictures are ordinary ILBM parts is likely but not confirmed.
 
 ## Sources
 
 - Date: no source
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Comic Setter project)
 - <https://archive.org/details/comic-setter>
+- [TrID definitions](https://mark0.net/soft-trid-e.html)

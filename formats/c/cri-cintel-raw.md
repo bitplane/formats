@@ -1,14 +1,14 @@
 ---
 id: cri-cintel-raw
 name: "CRI (Cintel raw)"
-also_known_as: []
+also_known_as: ["Cintel RAW"]
 kinds: ["camera raw"]
 extensions: ["cri"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Blackmagic Design"]
 first_released: "~2014"
-date_basis: "unsourced estimate"
+date_basis: "estimate, with a sourced limit of >=2012"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions"]
 ---
 
 # CRI (Cintel raw)
 
-No description yet.
+Unprocessed pictures from the Cintel film scanner by Blackmagic Design, one file for each frame of film.
 
 ## How to recognise it
 
-Not recorded yet.
+A file is a row of numbered parts. The first part that ffmpeg expects has the number 1 and holds `DVCC`.
 
 ## Versions and variants
 
@@ -42,11 +42,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://ffmpeg.org/general.html>
+- [ffmpeg: `libavcodec/cri.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/cri.c), the best open description that was found
 
 ## Samples
 
-None recorded yet.
+- [Blackmagic Design: Cintel](https://www.blackmagicdesign.com/products/cintel) has raw sample clips to download; which format they use was not checked
 
 ## Original software
 
@@ -54,11 +54,12 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [DNG](../d/dng.md) and [CinemaDNG](../c/cinemadng.md): other formats for unprocessed film
+- [Lossless JPEG](../l/lossless-jpeg.md): may be used for the packed kind
 
 ## Technical specification
 
-Not written yet.
+From ffmpeg's source. Each part has a number and a length, 4 bytes each, with the low byte first. Part 100 has the width, the height and the kind of pixels; part 102 has the name `cintel_craw`; part 103 has the pixels. Parts 105 and 106 say if the picture is mirrored, 107 has the speed of the film, and 119 the lengths of four tiles for a packed picture. Pixels have 10, 12 or 16 bits, one colour each, in the pattern of the sensor. The tiles of a packed picture are JPEG pictures.
 
 ## Open questions and notes
 
@@ -66,5 +67,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Wikipedia: Cintel](https://en.wikipedia.org/wiki/Cintel) (Blackmagic Design bought Cintel's assets on 24 July 2012)
 - [ffmpeg: `libavcodec/cri.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/cri.c)

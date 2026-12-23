@@ -1,12 +1,12 @@
 ---
 id: colorix
 name: "ColoRIX"
-also_known_as: []
+also_known_as: ["RIX", "EGA Paint"]
 kinds: ["raster"]
 extensions: ["sc?", "scf", "sci", "scr", "scx", "rix", "vmg"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["RIX SoftWorks"]
 first_released: "<=1986"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["rix"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # ColoRIX
@@ -67,7 +67,10 @@ Names other tools give it: `ColoRIX bitmap`, `ColoRIX Image`, `deark: colorix`, 
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Old kind (EGA Paint) | <=1986 | No header; 16 colours | [deark](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/colorix.c), [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ColoRIX) |
+| New kind (ColoRIX VGA Paint) | not found | Starts with `RIX3`, holds the size, 16 or 256 colours | as above |
 
 ## What opens it
 
@@ -79,23 +82,18 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [ColoRIX VGA Paint 1.36](https://archive.org/details/colorix-vga-paint-1.36) (at Internet Archive)
 - [ColoRIX VGA Paint](http://old-dos.ru/index.php?page=files&mode=files&do=show&id=6763) - Various versions at old-dos.ru
 - RIXLATE.EXE - Format conversion utility for DOS, included with, e.g., ColoRIX VGA Paint 1.36
 - EGA Paint, version "2001" (1986): <https://discmaster.textfiles.com/browse/29984/wbiz0000-0009/wbiz0004.tar/wbiz0004/EGAPAINT.ARC>
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 - [GrafX2](http://pulkomandy.tk/projects/GrafX2)
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
 - [RIX File Format Summary](https://www.fileformat.info/format/rix/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
-- [RIX image File Format](https://www.fileformat.info/format/rix/spec/e384b123f2bf49108c71b7a3d595bfc8/view.htm)
 - [Picture format docs (of a number of formats including this one)](http://www.textfiles.com/programming/FORMATS/pix_fmt.txt)
 - [Fallout 2 RIX File Format](http://falloutmods.wikia.com/wiki/RIX_File_Format)
 - [ColoRIX compressed image format](https://entropymine.wordpress.com/2023/04/12/colorix-compressed-image-format/)
@@ -121,25 +119,19 @@ And some people modified it to display a custom image. A few of these mods may b
 
 ## Original software
 
-None recorded yet.
+- [ColoRIX VGA Paint 1.36](https://archive.org/details/colorix-vga-paint-1.36) (1990), for DOS
 
 ## Related formats
 
-None recorded yet.
+- [PCPaint PIC](../p/pcpaint-pic.md): another paint format for DOS
 
 ## Technical specification
 
-Not written yet.
+From deark's source, the wiki and the [Encyclopedia of Graphics File Formats](https://www.fileformat.info/format/rix/egff.htm). In the new kind come after `RIX3` the width and the height (2 bytes each, low byte first), a byte for the palette (`AB` for 16 colours, `AF` for 256) and a byte for how the pixels are stored. In that byte, 80 means packed, 40 an extra block and 20 encrypted (all hexadecimal). The palette follows with 3 bytes for each colour, then the pixels.
 
-What the ArchiveTeam wiki says:
+The old kind has no header: 16 bytes of palette, then the pixels from byte 16 on. If the first byte is 80 or more, the file is packed.
 
-### Format details
-
-The "new" format (with "RIX3" signature) has a 10-byte header, then an optional and rare "extension block", then a color palette, then the image data. If the image is compressed, the high bit of the byte at offset 9 is set.
-
-The "old" format lacks the header. If the image is compressed, the high bit of the first byte of the file is set. The low 6 bits of the first 16 bytes are an EGA-style color palette. The image data starts at offset 16.
-
-Both old and new ColoRIX files may optionally be compressed, using a fairly complex compression scheme. The compression scheme starts by splitting the image data into one or more segments. For 256-color images only, an [XOR](https://fileformats.archiveteam.org/wiki/Exclusive_Or) filter is applied. Then comes [run-length encoding](https://fileformats.archiveteam.org/wiki/run-length_encoding), followed by [Huffman coding](https://fileformats.archiveteam.org/wiki/Huffman_coding). It is vaguely similar to [Squeeze](https://fileformats.archiveteam.org/wiki/Squeeze), though the details are different.
+The maker did not publish the packing, calling it "extremely complicated". The author of deark worked it out: the picture is cut into pieces, equal bytes in a row are shortened, and the result is written with a Huffman code. The table of that code is stored in front of the first piece.
 
 ## Open questions and notes
 

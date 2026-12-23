@@ -1,12 +1,12 @@
 ---
 id: commodore-128-basic-8
 name: "Commodore 128 BASIC 8"
-also_known_as: []
+also_known_as: ["BRUS"]
 kinds: ["raster"]
 extensions: ["brus", "pict"]
 mime_types: []
 platforms: ["Commodore 128"]
-developers: []
+developers: ["Walrusoft", "Patech Software"]
 first_released: "1986"
 date_basis: "sourced"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # Commodore 128 BASIC 8
 
-No description yet.
+Pictures from BASIC 8, which gave the Commodore 128 more commands for graphics. Louis Wallace and David Darus of Walrusoft wrote it, and Patech Software sold it.
 
 ## How to recognise it
 
-Not recorded yet.
+The files have `BRUS` at 2.
 
 ## Versions and variants
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [I Paint](../c/commodore-128-i-paint.md): the same format with colours added
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. After `BRUS` come a 4 at byte 6, a 1 at 10 and a 2 at 11. Byte 12 has the width in groups of 8 pixels, up to 90. Bytes 13 and 14 have the height, low byte first, up to 700. The packed pixels start at 18, one bit each, in black and white.
 
 ## Open questions and notes
 

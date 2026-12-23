@@ -1,12 +1,12 @@
 ---
 id: complete-pc-complete-fax
 name: "Complete PC / Complete Fax"
-also_known_as: []
+also_known_as: ["CPC"]
 kinds: ["fax or scanned page"]
 extensions: ["cpf", "cfp"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["The Complete PC"]
 first_released: "~1989"
 date_basis: "estimate, with a sourced limit of <=1990"
 registry_ids:
@@ -16,33 +16,38 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # Complete PC / Complete Fax
 
-No description yet.
+Pages from the fax card "The Complete FAX" and the scanners of the company The Complete PC. Each page is a file of its own.
 
 ## How to recognise it
 
-Not recorded yet.
+- Fax: the files start `80 01 40 02`
+- Scanners: `80 01 40 00`
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Type 1 | <=1990 | Fax, always 1,728 pixels wide | [cpctopbm](https://www.tuhs.org/Usenet/alt.sources/1990-December/003205.html) |
+| Type 2 | not found | Hand scanner, before release 2.0 | as above |
+| Type 3 | not found | Scanner, release 2.1 and later; the width can vary | as above |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| cpctopbm (source posted to alt.sources) | separate converter: fax files to PBM |
+| `cpctopbm` by Steve Hayman | turns type 1 into PBM; the other types are not read |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-None found yet.
+- [cpctopbm, with a description of the format](https://www.tuhs.org/Usenet/alt.sources/1990-December/003205.html). The description came from the maker's technical support in 1990
 
 ## Samples
 
@@ -54,15 +59,17 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [PBM](../p/pbm-pgm-ppm.md): what `cpctopbm` writes
 
 ## Technical specification
 
-Not written yet.
+From that description. The header has 100 bytes: the signature, the time and the date the fax came in, the resolution at 78, the first column at 79, and for type 3 the resolution at 90 and the bytes per line at 91.
+
+Each line is a row of runs, white first, then black and white in turn. A byte from 1 to 64 stands for a run of 0 to 63 pixels; 65 to 104 stand for multiples of 64. A byte with the highest bit set holds 7 pixels directly. The byte 105 ends a line, and 127 is a white line. The file ends with four bytes of 105.
 
 ## Open questions and notes
 
-None recorded yet.
+- The extensions `.cpf` and `.cfp` are not named in the description; its author's files end in `.001`, `.002` and so on.
 
 ## Sources
 

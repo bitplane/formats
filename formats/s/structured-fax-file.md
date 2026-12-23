@@ -57,7 +57,7 @@ Not all of these have been checked against the table above.
 
 ### More links
 
-- [Wikipedia article](https://en.wikipedia.org/wiki/Structured_fax_file)
+- [Wikipedia article](https://web.archive.org/web/20080527181333/http://en.wikipedia.org/wiki/Structured_Fax_File) (archived copy)
 
 ## Samples
 

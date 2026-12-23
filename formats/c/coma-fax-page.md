@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["coMaFAXPage"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # CoMa fax page
 
-No description yet.
+A page of a fax from CoMa, a program for sending and receiving faxes and voice messages on the Atari and the Macintosh. The name stands for "Communication Manager".
 
 ## How to recognise it
 
-Not recorded yet.
+The files start with `TM-Fax` and two zero bytes.
 
 ## Versions and variants
 
@@ -42,17 +42,15 @@ None found yet.
 
 ## Samples
 
-- TrID's definition was made from 3 files
+None recorded yet.
 
 ## Original software
 
-- CoMa for the Mac; classic Mac; not stated
-- Where: CoMa for the Mac is offered on applefritter (CoMa_Mac.sit); the Atari version is listed on atarimania
-- Remark: whether the Mac version writes the Atari page file was not checked
+- [CoMa for the Macintosh, 4.1.0](https://www.applefritter.com/node/14836), as `CoMa_Mac.sit`; whether it writes this format is not known
 
 ## Related formats
 
-None recorded yet.
+- [CCITT Group 3](../c/ccitt-group-3.md): the usual packing for faxes
 
 ## Technical specification
 
@@ -60,11 +58,11 @@ Not written yet.
 
 ## Open questions and notes
 
-- begins with "TM-Fax"
-- the data is probably ordinary fax coding, not confirmed
+- The pixels may be packed in one of the usual ways for faxes, but no source says so.
 
 ## Sources
 
 - Date: no source
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (CoMa FAX page)
 - <https://www.applefritter.com/node/14836>
+- [TrID definitions](https://mark0.net/soft-trid-e.html)

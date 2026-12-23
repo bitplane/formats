@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["cel"]
 mime_types: []
 platforms: ["Atari ST/STE"]
-developers: []
+developers: ["Jim Kent"]
 first_released: "1987"
 date_basis: "sourced"
 registry_ids:
@@ -16,48 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["cyberPaintCel"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["samples"]
 ---
 
 # Cyber Paint Cell
 
-Cyber Paint Cell (CEL) is a raster graphics format associated with the Cyber Paint application for Atari ST computers.
+Single pictures or parts of pictures from Cyber Paint, a program for drawn animation on the Atari ST by Jim Kent.
 
 ## How to recognise it
 
-```
-Cyber Paint Cell    *.CEL
-
-Saved much like a sequence frame, however some fields are not used.
-They can be any size up to 320x200.
-
-1 word      magic [$FFFF]
-1 word      resolution [always 0 = low res]
-16 words    palette
-12 bytes    filename [usually "        .   "]
-1 word      limits [not used]
-1 word      speed [not used]
-1 word      steps [not used]
-1 word      x offset [0 - 319]
-1 word      y offset [0 - 199]
-1 word      width in pixels [max. 320]
-1 word      height in pixels [max. 200]
-1 byte      operation [always 0 = copy]
-1 byte      storage method [always 0 = uncompressed]
-1 long      length of data in bytes
-30 bytes    reserved
-30 bytes    padding
---------
-128 bytes   total for header
-
-? bytes     image data
-
-The image data is always uncompressed and is simply copied onto the 
-screen at position (x, y) specified in the header.
-```
-
-Names other tools give it: `Cyber Paint Cell animation`.
+The files start `FF FF 00 00`.
 
 ## Versions and variants
 
@@ -72,18 +41,10 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [Cyber Paint history](http://doudoroff.com/atari/cyberpaint.html)
-- [Cyber_Paint_Cell_file_format](https://web.archive.org/web/20191231150330/http://www.atari-wiki.com/index.php/Cyber_Paint_Cell_file_format)
+- [Atari Forum Wiki: Cyber Paint Cell](https://temlib.org/AtariForumWiki/index.php/Cyber_Paint_Cell_file_format)
+- [Cyber Paint history](https://doudoroff.com/atari/cyberpaint.html)
 
 ## Samples
 
@@ -95,11 +56,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Cyber Paint Sequence](../c/cyber-paint-sequence.md): the animations of the same program
 
 ## Technical specification
 
-Not written yet.
+From the Atari Forum Wiki. The header has 128 bytes and uses the high byte first. After the signature and the resolution come 16 colours and a name. At 58 and 60 are the width (up to 320) and the height (up to 200). The pixels start at 128. They are not packed, and have 4 bits each in the way of the Atari ST's screen.
 
 ## Open questions and notes
 

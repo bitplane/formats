@@ -1,11 +1,11 @@
 ---
 id: corel-wavelet
 name: "Corel Wavelet"
-also_known_as: []
+also_known_as: ["WI", "WVL"]
 kinds: ["raster"]
 extensions: ["wi", "wvl"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Corel"]
 first_released: "~1997"
 date_basis: "estimate, with a sourced limit of >=1989"
@@ -16,20 +16,18 @@ registry_ids:
   loc: []
   dexvert: ["corelWavelet"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "reverse engineering"]
 ---
 
 # Corel Wavelet
 
-A Corel Wavelet Compressed Bitmap is a raster image format. Format was available in the Corel Graphic Suites for importing from Clip art collections and exporting from Corel Draw, Photo-Paint, Photo-House, etc. Early versions use the .WVL extension.
+Photos packed by the wavelet method, which makes them smaller by losing detail. CorelDRAW, Photo-Paint and Photo House could read and write them, and Corel used them in its collections of photos.
 
 ## How to recognise it
 
-- WI file headers begin with "`57 49 04`" "WI "
-- WVL file headers begin with "`43 4F 52 57 41 56`" "CORWAV"
-
-Names other tools give it: `Corel Wavelet Compressed bitmap`.
+- `.wi`: the files start `57 49 04`
+- `.wvl`, the older kind: `43 4F 52 57 41 56` (`CORWAV`)
 
 ## Versions and variants
 
@@ -47,11 +45,10 @@ No open reader for the full picture was found.
 |---|---|
 | wi2ppm (run by dexvert, wine) | another old program |
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
 ## Documentation
 
-- Notes: none found; PRONOM x-fmt/202, magic "CORWAV" or "WI "
+- [Corel: Wavelet Compressed Bitmap](https://product.corel.com/help/CorelDRAW/540229932/Main/EN/Documentation/CorelDRAW-Wavelet-Compressed-Bitmap-WI.html), what the programs support
+- [PRONOM: x-fmt/202](https://pronom.nationalarchives.gov.uk/x-fmt/202)
 
 ### More links
 
@@ -65,38 +62,19 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-- CorelDRAW and Photo-Paint; Windows; full program, sold
-- Where: no copy found by title on archive.org
-- Remark: current help pages document import and export
+- CorelDRAW and Photo-Paint for Windows, which read and write the format. No copy was found under these names on archive.org
 
 ## Related formats
 
-None recorded yet.
+- [JPEG 2000](../j/jpeg-2000-codestream.md): also packs with wavelets
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### File Information
-
-WI is the filename extension for Wavelet Compressed Bitmap files. The WI file format is bitmap based and is used for storing bitmap information at high compression levels.
-
-- Color modes supported when opening, Grayscale (8-bit) and RGB (24-bit).
-- Color modes supported when saving, Grayscale (8-bit) and 16-million Colors (24-bit).
-- Maximum image size, 2048 pixels.
-- Compression, Wavelet compression.
-- The WI file format supports a minimum image size of 16 pixels.
-- When you save to the WI file format, the Wavelet Export dialog box lets you change the quality of the file.
+Not published. Corel's help says a picture is grey with 8 bits or colour with 24 bits, and has from 16 to 2,048 pixels on a side.
 
 ## Open questions and notes
 
-- Corel states its own support is 32-bit only. A forum post says South African licence barcodes carry the same codec
-- a search for a decoder there found none
-- the archive.org hits checked were for Photo-Paint
-- whether any version writes this file was not established
-- Other work: PNGCrushCS open issue #566 (Lightning Strike (.cod), Corel Wavelet (.wi), Elecard Wavelet (.wlt), J Wavelet (.wic), Wa)
+- Corel says that only the 32-bit versions of its programs can use the format.
 
 ## Sources
 

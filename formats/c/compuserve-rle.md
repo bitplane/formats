@@ -6,18 +6,18 @@ kinds: ["raster"]
 extensions: ["rle"]
 mime_types: []
 platforms: ["CompuServe; many 8-bit machines"]
-developers: []
+developers: ["CompuServe"]
 first_released: "<=1986"
 date_basis: "sourced"
 registry_ids:
   just_solve: "CompuServe RLE"
-  pronom: []
+  pronom: ["fmt/1538"]
   wikidata: ["Q28205858", "Q105859195"]
   loc: []
   dexvert: ["compuServeRLE"]
 opened_by: "library"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # CompuServe RLE
@@ -40,7 +40,10 @@ Names other tools give it: `CompuServe RLE bitmap`, `deark: cserve_rle`, `Color 
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| High resolution | <=1986 | 256 × 192 pixels, starts `1B 47 48` | [fmt/1538](https://pronom.nationalarchives.gov.uk/fmt/1538), [TrID definitions](https://mark0.net/soft-trid-e.html) |
+| Medium resolution | not found | 128 × 96 pixels, starts `1B 47 4D` | as above |
 
 ## What opens it
 
@@ -55,16 +58,14 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
+### From the ArchiveTeam wiki
 
-Not all of these have been checked against the table above.
-
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm) (starting with version 10.48): cistopbm, pbmtocis
 - [Tom's Editor](https://fileformats.archiveteam.org/wiki/Tom%27s_Editor)
-- [deark](https://entropymine.com/deark/)
 - [CompuShow 2000! v2.04a](http://cd.textfiles.com/simtel/stmsdos9709/disk1/DISC1/GRAPHICS/2SHOW204.ZIP) (DOS software)
 
 ## Documentation
+
+- [PRONOM: fmt/1538](https://pronom.nationalarchives.gov.uk/fmt/1538)
 
 ### More links
 
@@ -83,11 +84,12 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [GIF](../g/gif.md): the format CompuServe made next
+- [Color RLE](../c/color-rle.md): a kind with colours
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. After the three bytes of the signature the picture is a row of runs, black first, then white and black in turn. Each byte is the length of a run plus 32, so that it is a character that can be sent as text. A run may be 0 pixels long, to keep the same colour for more than 95 pixels. The last pixel is often missing.
 
 ## Open questions and notes
 

@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Command Simulations"]
 first_released: "~1989"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["commandSimulationsGameGraphic"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["samples"]
 ---
 
 # Command Simulations ILBM
@@ -26,9 +26,7 @@ Command Simulations ILBM refers to an image file format used in at least two DOS
 
 ## How to recognise it
 
-File start with ASCII "`MROF`", and have "`MBLI`" at offset 8. All known files also have "`DHMB`" at offset 12.
-
-Names other tools give it: `Command Simulations game graphics`.
+The files start with `MROF`, with `MBLI` at 8 and, in all known files, `DHMB` at 12. These are the names of an ordinary ILBM file, spelled backwards.
 
 ## Versions and variants
 
@@ -42,12 +40,9 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [wuimg](https://codeberg.org/kaleido/wuimg)
-- [deark](https://entropymine.com/deark/) (Converts to ILBM)
 
 ## Documentation
 
@@ -69,7 +64,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [ILBM](../i/ilbm.md): the same format with the bytes of names and numbers in the other order
 
 ## Technical specification
 

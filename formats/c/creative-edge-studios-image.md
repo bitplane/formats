@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["img8", "img16"]
 mime_types: []
 platforms: ["DOS / Windows games"]
-developers: []
+developers: ["Creative Edge Studios"]
 first_released: "~1995"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["creativeEdgeStudiosImage"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # Creative Edge Studios image
 
-No description yet.
+Pictures from the games of Creative Edge Studios, such as Baldies (1995).
 
 ## How to recognise it
 
-Not recorded yet.
+The files start with `IMGB`; most have `IMGBSODA`.
 
 ## Versions and variants
 
@@ -42,13 +42,11 @@ None found yet.
 
 ## Samples
 
-- TrID's definitions were made from 124 and 33 files
+None recorded yet.
 
 ## Original software
 
-- Baldies (1995); DOS, Windows; game; the format owner's own
-- Where: Baldies is on archive.org (Baldies-bdm, box, disc and manual)
-- Exports: no export known; screens of the running game would be the comparison
+- [Baldies](https://archive.org/details/Baldies-bdm) (1995), a game for DOS and Windows
 
 ## Related formats
 
@@ -60,12 +58,11 @@ Not written yet.
 
 ## Open questions and notes
 
-- begins with "IMGB", in most files "IMGBSODA"
-- the extensions suggest 8-bit and 16-bit versions of each picture. NihAV reads the same maker's video, not these
+- The extensions `.img8` and `.img16` suggest pictures with 8 and 16 bits for each pixel. No source confirms it.
 
 ## Sources
 
 - Date: no source
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Creative Edge Studios Image)
-- <https://archive.org/details/Baldies-bdm> ::
 - <https://archive.org/details/Baldies-bdm>
+- [TrID definitions](https://mark0.net/soft-trid-e.html)

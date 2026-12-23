@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["cps"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Corel"]
 first_released: "~1997"
 date_basis: "estimate, with a sourced limit of <=1997"
 registry_ids:
@@ -16,33 +16,25 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # Corel Photo House
 
-Corel Photo House is a discontinued photo editor and paint program. It is a component of some editions of [Corel Print House](https://fileformats.archiveteam.org/wiki/Corel_Print_House) and [Corel Print Office](https://fileformats.archiveteam.org/wiki/Corel_Print_Office), and was reportedly bundled with some scanners.
-
-It has a native .cps file format, which (according to [TrID](https://fileformats.archiveteam.org/wiki/TrID) <http://file-extension.net/seeker/file_extension_cps>) is based on [Microsoft Compound File](https://fileformats.archiveteam.org/wiki/Microsoft_Compound_File) format.
-
-Photo House was succeeded by [Corel Photo-Paint](../c/corel-photo-paint-image.md).
+Pictures from Corel Photo House, a photo editor and paint program that came with Corel Print House and Corel Print Office.
 
 ## How to recognise it
 
-Corel Photo House came bundled with Corel Print House and Print Office along with some Corel Gallery titles. Photo House 2.1 did not use .CPS as its native format, .CPS was introduced in version 3.
-
-- Corel Photo House version 2.1 came bundled with Print Office v3 and some Clip Art Gallery collections.
-- Corel Photo House version 3 came bundled with Print House Magic 4
-- Corel Photo House version 5 came bundled with Print Office 2000
+The files are Microsoft Compound Files, a kind of file that holds others. PRONOM can tell them by what is inside, but does not publish how.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| Corel Photo House Image | not given | [fmt/1422](https://pronom.nationalarchives.gov.uk/fmt/1422) |
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Photo House 1 and 2 | 1997 | Did not use `.cps`, by the wiki's account of 2.1 | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Corel_Photo_House), [Print House 2 disc](https://archive.org/details/ph-4-class) |
+| Photo House 3 | not found | First with `.cps`; came with Print House Magic 4 | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Corel_Photo_House) |
+| Photo House 5 | 2000 | Came with Print Office 2000 | as above |
 
 ## What opens it
 
@@ -56,7 +48,7 @@ This comes from an independent secondary source. No files have been opened to te
 
 ## Documentation
 
-- Notes: none found; PRONOM fmt/1422 has a signature
+- [PRONOM: fmt/1422](https://pronom.nationalarchives.gov.uk/fmt/1422)
 
 ### More links
 
@@ -69,12 +61,12 @@ None recorded yet.
 
 ## Original software
 
-- Corel Photo House 1.0 (1997, Dutch); Windows 32-bit; full program
-- Where: Corel Print House 2 & Photo House (Dutch) cd-rom on archive.org
+- [Corel Photo House 1.0](https://archive.org/details/ph-4-class) (1997), on the Dutch disc of Print House 2
+- [Corel Print Office](https://archive.org/details/Corel_Print_Office_Limited_Edition_Corel_25PRP0ENG2K_2000) (2000), with Photo House 5
 
 ## Related formats
 
-None recorded yet.
+- [Corel Photo-Paint](../c/corel-photo-paint-image.md): Corel's larger photo editor, which cannot open these files
 
 ## Technical specification
 
@@ -82,7 +74,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #1054 (Corel Photo House (CPS))
+- The date is that of Photo House 1.0. The wiki says `.cps` came later, with version 3, so the format is probably somewhat younger.
 
 ## Sources
 

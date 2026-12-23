@@ -77,9 +77,9 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-- <http://www.fileformat.info/format/sunraster/spec/index.htm>
+- <https://web.archive.org/web/20121105022732/http://www.fileformat.info/format/sunraster/spec/index.htm> (archived copy)
 - <http://www.martinreddy.net/gfx/2d/RAS.txt>
-- <https://hg.java.net/hg/solaris-x11~x-s12-clone/file/b0bfd498768f/open-src/data/rasterfile/sun-src>
+- <https://web.archive.org/web/20151028183004/https://hg.java.net/hg/solaris-x11~x-s12-clone/file/b0bfd498768f/open-src/data/rasterfile/sun-src> (archived copy)
 
 ### More links
 
@@ -89,7 +89,7 @@ Not all of these have been checked against the table above.
 
 ## Samples
 
-- <http://samples.libav.org/image-samples/sunrast/> (Caution: 32bpp.ras dated 2012 has color channels in the wrong order.)
+- <https://web.archive.org/web/20150523181231/http://samples.libav.org/image-samples/sunrast/> (archived copy) (Caution: 32bpp.ras dated 2012 has color channels in the wrong order.)
 - [dexvert samples: sunRaster](https://sembiance.com/fileFormatSamples/image/sunRaster/)
 
 ## Original software

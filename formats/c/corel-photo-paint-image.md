@@ -1,7 +1,7 @@
 ---
 id: corel-photo-paint-image
 name: "Corel Photo-Paint image"
-also_known_as: []
+also_known_as: ["CPT"]
 kinds: ["raster"]
 extensions: ["cpt"]
 mime_types: []
@@ -16,29 +16,26 @@ registry_ids:
   loc: []
   dexvert: ["corelPhotoPaint"]
 opened_by: "AI-written decoder only"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["specification", "samples", "reverse engineering"]
 ---
 
 # Corel Photo-Paint image
 
-Corel Photo-Paint image (CPT) is the native format of the Corel Photo-Paint program, though this program also supports some other, more widely-used formats. It is apparently a different program from [Ability Office PhotoPaint](../a/ability-office-photopaint.md), though they both seem to be intended as replacements for [Adobe Photoshop](https://fileformats.archiveteam.org/wiki/Adobe_Photoshop), and support the [PSD](../p/psd.md) format among others.
-
-The CPT format is a multi-layer bitmap with additional information stored. There are several versions, with considerable differences. An online document referred to as "CPT file format specification" is not to be an official spec (it contains comment "Zajebiście tajemnicze pole :-P" which translates from Polish as "Awesomly mysterious field :-P"), but rather an attempt to describe the format (most likely by reverse-engineering), and is incomplete (with lots of "TODO" notes).
-
-It usually (always?) contains a thumbnail. Both image and thumbnail are compressed.
+Pictures from Corel Photo-Paint, a program for editing photos. A file keeps the layers, which Corel calls objects, with their masks and transparent parts.
 
 ## How to recognise it
 
-Names other tools give it: `Corel Photo Paint bitmap`, `Corel Photo-Paint image`.
+The files start with `CPT7FILE`, `CPT8FILE` or `CPT9FILE`. Files of version 6 look like [TIFF](../t/tiff.md) files.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| Corel Photo-Paint Image | not given | [x-fmt/144](https://pronom.nationalarchives.gov.uk/x-fmt/144) |
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 6 | not found | From Photo-Paint 6; a kind of TIFF file | [draft description](https://web.archive.org/web/20151028103812/http://blog.argasinski.eu/wp-content/uploads/2011/08/cpt-specification-0.01.pdf) |
+| 7 | not found | From Photo-Paint 7 and 8; a new layout | as above, [x-fmt/144](https://pronom.nationalarchives.gov.uk/x-fmt/144) |
+| 8 | not found | From Photo-Paint 8, for some pictures | as above |
+| 9 | not found | From Photo-Paint 9 and later; colour profiles and text in Unicode | as above |
 
 ## What opens it
 
@@ -52,50 +49,38 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Notes: draft 0.01 (2011), incomplete: file header, colour models and chunk names, nothing on the compression
-
+- [CPT file format specification, draft 0.01](https://web.archive.org/web/20151028103812/http://blog.argasinski.eu/wp-content/uploads/2011/08/cpt-specification-0.01.pdf) (2011), archived copy; the site's own link no longer works. It is not by Corel, and does not explain the packing
+- [PRONOM: x-fmt/144](https://pronom.nationalarchives.gov.uk/x-fmt/144)
+- [Corel: exporting from Photo-Paint](https://product.corel.com/help/PHOTO-PAINT/540227992/Main/EN/Documentation/Corel-PHOTO-PAINT-Exporting-images-to-other-file-formats.html)
 ### More links
-
-- [Wikipedia article](https://en.wikipedia.org/wiki/Corel_Photo-Paint)
-- [Corel site](http://www.corel.com/)
+- [Corel Photo-Paint](https://en.wikipedia.org/wiki/Corel_Photo-Paint) on Wikipedia
 
 ## Samples
 
 - [Gallery 3 Software and CPT samples in directory IMGLISTS](https://archive.org/details/cg1000000disk01)
 - [dexvert samples: corelPhotoPaint](https://sembiance.com/fileFormatSamples/image/corelPhotoPaint/)
-- more on the Corel Gallery 1,000,000 disc (folder IMGLISTS)
 
 ## Original software
 
-- Photo-Paint 8 (1997); Windows 32-bit; full program
-- Where: Photo-Paint 8 for Windows 95 (disc images) on archive.org
-- Exports: TIFF, PNG and PSD among others; PSD keeps objects and masks; TIFF covers 48-bit RGB
-- Remark: Photo-Paint 5 and 10 are there too
+- [Photo-Paint 8](https://archive.org/details/pp8images), for Windows 95
+- By Corel's help, Photo-Paint can also save TIFF, PNG and PSD, among others
 
 ## Related formats
 
-- [Corel Gallery](../c/corel-gallery.md)
-- version 6 files are TIFF underneath (XnView reads those only); Corel Gallery and CorelDRAW come from the same maker
-- Compression: tiles, each plain, one colour, LZW or a variable-width code, with an optional difference filter (from the AI-written notes, not checked)
+- [Photoshop](../p/psd.md): serves the same purpose
+- [TIFF](../t/tiff.md): what version 6 is based on
+- [Corel Photo House](../c/corel-photo-house.md): Corel's smaller photo editor
 
 ## Technical specification
 
-Not written yet.
+From the 2011 draft, for versions 7 to 9. The file starts with a header of 256 bytes, which has the signature, the way colours are stored, the resolution and the place of a list. Then may come a colour profile and a comment. The list says where each picture block starts, and the blocks follow.
 
-What the ArchiveTeam wiki says:
-
-### Format description
-
-- [Draft spec v0.01](http://blog.argasinski.eu/wp-content/uploads/2011/08/cpt-specification-0.01.pdf)
+The draft gives these numbers for the colours: 1 is RGB, 3 CMYK, 5 grey, 6 black and white, 10 a palette, 11 Lab, 12 RGB with 48 bits, and 14 grey with 16 bits.
 
 ## Open questions and notes
 
-- how the layout was found: about 2,060 sample files plus study of PhotoPnt.exe and CNSFlt80.dll, by its own account
-- gaps found by reading: the value at byte 8, which the AI-written notes call a format version, is the colour model in the 2011 draft (1 RGB, 3 CMYK, 5 grey, 6 black and white, 10 indexed, 11 Lab, 12 48-bit RGB, 14 16-bit grey)
-- so CMYK, Lab and 48-bit RGB are refused, and 16-bit grey is read as grey plus transparency
-- files marked CPT8FILE are refused
-- at most 16 blocks are read, while two of the three local samples hold 18 and 20
-- Other work: none in PNGCrushCS's list of missing formats
+- The program is from 1992, by Wikipedia. The draft only knows the format from Photo-Paint 6 on.
+- The only open reader is dexvert's AI-written one. Its notes call the number at byte 8 a version, while the draft calls it the kind of colours. Going by its source, it refuses CMYK, Lab and 48-bit pictures and files marked `CPT8FILE`.
 
 ## Sources
 
@@ -108,5 +93,4 @@ What the ArchiveTeam wiki says:
 - <http://justsolve.archiveteam.org/wiki/Corel_Photo-Paint_image>
 - <https://archive.org/details/pp8images>
 - <https://product.corel.com/help/PHOTO-PAINT/540227992/Main/EN/Documentation/Corel-PHOTO-PAINT-Exporting-images-to-other-file-formats.html>
-- `sources/p3/cpt/cpt-spec-wb.pdf` (survey file; public link needed)
 - [dexvert: `bin/vibe2png/corelPhotoPaint/corelPhotoPaint.py`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2png/corelPhotoPaint/corelPhotoPaint.py)

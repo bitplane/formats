@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "samples", "original software"]
 ---
 
 # Core IDC
 
-No description yet.
+Pictures named "Core IDC" in the format list of XnView. Nothing was found about the program or its maker.
 
 ## How to recognise it
 
-Not recorded yet.
+The signature is at the end: the letters `IDC21` start 8 bytes before the end of the file. This is by PNGCrushCS.
 
 ## Versions and variants
 
@@ -45,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -61,11 +61,11 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From PNGCrushCS, whose author worked it out from how XnView reads the files; there is no second source. The pixels come first, without packing. The last 32 bytes have the width, the height, the number of colour layers and the bits per pixel, high byte first, and the signature. If there are three layers, they are stored one after another, for red, green and blue. A pixel has 1, 4, 8 or 24 bits.
 
 ## Open questions and notes
 
-None recorded yet.
+- The layout has one source only.
 
 ## Sources
 

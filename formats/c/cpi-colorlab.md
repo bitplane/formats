@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["cpi"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["ColorLab"]
 first_released: "<=1990"
 date_basis: "sourced"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["versions", "specification", "samples", "reverse engineering"]
 ---
 
 # CPI (ColorLab)
 
-CPI is a raster image file format associated with scanning products from ColorLab.
+Pictures from the scanning products of ColorLab.
 
 ## How to recognise it
 
-More research is needed, but some or all files start with ASCII "`CPI`".
+Some or all files start with `CPI`.
 
 ## Versions and variants
 
@@ -42,9 +42,7 @@ No open reader for the full picture was found.
 
 This comes from an independent secondary source. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [ImagePrep v3.1](http://cd.textfiles.com/cica/cica9404/WIN3/DESKTOP/IMGPREP.ZIP) by Computer Presentations (for Windows 3.x; trial version; read/write)
 
@@ -58,8 +56,7 @@ None recorded yet.
 
 ## Original software
 
-- ImagePrep 3.1; Windows 16-bit; not stated; a third party's
-- Where: IMGPREP.ZIP on the CICA CD at textfiles.com
+- [ImagePrep 3.1](http://cd.textfiles.com/cica/cica9404/WIN3/DESKTOP/IMGPREP.ZIP) for Windows 3, a program by another maker that could write the format
 
 ## Related formats
 
@@ -71,7 +68,7 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- Only the ArchiveTeam wiki has anything about this format. ImagePrep 3.1 could read and write it, so that program could make files to study.
 
 ## Sources
 

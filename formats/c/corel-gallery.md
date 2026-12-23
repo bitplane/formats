@@ -5,8 +5,8 @@ also_known_as: ["CorelFlow preview"]
 kinds: ["vector"]
 extensions: ["bmf", "gal"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Corel"]
 first_released: "1993"
 date_basis: "sourced"
 registry_ids:
@@ -16,19 +16,15 @@ registry_ids:
   loc: []
   dexvert: ["corelGallery"]
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["specification", "samples", "reverse engineering"]
 ---
 
 # Corel Gallery
 
-Corel Gallery was a vector clipart product released by Corel around 1993-94. The first version came loaded with 10,000 clipart files in the BMF format on the PC and the [PICT](../p/pict.md) format on the Macintosh. The proprietary BMF format meant you had to use the included Gallery software to then copy & paste into other applications or export into another format for use in your other documents. Later versions of Gallery used [.CCX](../c/ccx-corel.md) or [.CMX](../c/cmx.md) for the ClipArt format. (source: <https://web.archive.org/web/20001005011336/http://kb.corel.com/kbdocs/MISC/CLIPARTGALLERIESWIN/CLIPARTGALLERIESWIN_101559.htm)>
+Drawings from Corel Gallery, a collection of ready-made pictures that Corel sold from about 1993 on. The first version for Windows had 10,000 drawings in the BMF format; the one for the Macintosh used [PICT](../p/pict.md). Later versions used [CCX](../c/ccx-corel.md) or [CMX](../c/cmx.md) instead.
 
-There are some references alleging the format is a Corel Flow image format, but no evidence to support. Also not to be confused with [other formats named BMF](https://fileformats.archiveteam.org/wiki/BMF).
-
-It's not clear what BMF stands for. Some format lists say Binary Material Format, but that does not seem plausible.
-
-Starting in Gallery 2, Corel used a .GAL format to reference groups of ClipArt. This [OLE](https://fileformats.archiveteam.org/wiki/Microsoft_Compound_File) container referenced multiple .CMX or .CCX files and their thumbnails.
+From Gallery 2 on, `.gal` files list groups of such drawings with small previews. They are Microsoft Compound Files, a kind of file that holds others.
 
 ## How to recognise it
 
@@ -55,18 +51,14 @@ No open reader for the full picture was found.
 | deark | preview only |
 | XnView | preview only |
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [Gallery Software and Sample files](https://archive.org/details/Corel_Gallery_10000_Cliparts_for_Win31)
 - [Gallery 3 Software and Sample files](https://archive.org/details/cg1000000disk01)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) (can display the BMF preview image)
-- [Structured Storage Viewer](http://www.mitec.cz/ssv.html) (can display structure and elements of OLE based gallery)
 
 ## Documentation
+
+- [PRONOM: fmt/1413](https://pronom.nationalarchives.gov.uk/fmt/1413)
 
 ### More links
 
@@ -84,22 +76,22 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-- Corel Gallery Magic, Corel Gallery 380,000; Windows; viewer; the format owner's own
-- Where: Corel Gallery Magic on archive.org; Corel Gallery discs on archive.org
+- [Corel Gallery Magic](https://archive.org/details/corel-gallery-magic-disc-2), for Windows 95
+- [Corel Gallery 380,000](https://archive.org/details/Corel_Gallery_380000_Images_Corel_Corporation_1999) (1999)
+- [Corel Gallery with 10,000 drawings](https://archive.org/details/Corel_Gallery_10000_Cliparts_for_Win31), for Windows 3.1
 
 ## Related formats
 
-None recorded yet.
+- [CCX](../c/ccx-corel.md) and [CMX](../c/cmx.md): what later versions used
+- [CorelMOSAIC library](../c/corelmosaic-library.md): another way of Corel's to keep collections of drawings
 
 ## Technical specification
 
-Not written yet.
+Only the start of a BMF file is understood. PNGCrushCS found 69 bytes of text in each of seven files, and after them the preview as an ordinary Windows picture ([BMP](../b/bmp.md) without its file header) of 96 × 96 pixels. The drawing itself follows, and no description of it was found.
 
 ## Open questions and notes
 
-- deark and XnView show only the preview
-- PNGCrushCS also reads only the thumbnail and says the drawing records are "not read here"
-- XnView calls the same .bmf files "Corel Flow"
+- XnView and TrID give the format other names, "Corel Flow" and "Corel Binary Material Format". The ArchiveTeam wiki found no evidence for either.
 
 ## Sources
 

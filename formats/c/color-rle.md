@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["rle"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["Tom Morgan", "Micro-Technologies"]
 first_released: "<=1987"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # Color RLE
@@ -26,9 +26,8 @@ Color RLE is an obscure variant of [CompuServe RLE](../c/compuserve-rle.md) grap
 
 ## How to recognise it
 
-4-color files start with bytes `0x1b 'G' 'C'`.
-
-If 16-color files exist, they start with  `0x1b 'G' 'E'`.
+- 4 colours: the files start `1B 47 43` (Escape, `GC`)
+- 16 colours: `1B 47 45` (Escape, `GE`), if such files exist
 
 ## Versions and variants
 
@@ -42,14 +41,11 @@ None recorded yet.
 
 This comes from an independent secondary source. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [crle.zip](http://cd.textfiles.com/gigabytesw/010a/crle.zip) (~1987-01-09)
 - [RBBS in a Box V3.1 #1](https://archive.org/details/RBBSIABOX) → ROCK/RLETOOLS.ZIP (~1987-01-14)
 - [RBBS in a Box V3.1 #1](https://archive.org/details/RBBSIABOX) → HDNO/GRAFTOOL.ZIP (~1987-02-18)
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
@@ -70,7 +66,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [CompuServe RLE](../c/compuserve-rle.md): the format it was made from, with black and white only
 
 ## Technical specification
 
@@ -92,3 +88,4 @@ None recorded yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/Color_RLE>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Color_RLE), CC0
+- [TrID definitions](https://mark0.net/soft-trid-e.html)
