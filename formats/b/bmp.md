@@ -121,7 +121,7 @@ BMP is widely supported by graphics software, including web browsers. Software l
 - [Microsoft Windows Bitmap File Format Summary](https://www.fileformat.info/format/bmp/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
 - [OS/2 Bitmap File Format Summary](https://www.fileformat.info/format/os2bmp/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
 - [Bad Peggy: scans images for problems](http://coptr.digipres.org/Bad_Peggy)
-- [ForensicsWiki entry](https://web.archive.org/web/20190919034602/<http://forensicswiki.org/wiki/BMP)> (not much useful info except for a link to an iOS tool for reading metadata)
+- [ForensicsWiki entry](https://web.archive.org/web/20190919034602/http://forensicswiki.org/wiki/BMP) (not much useful info except for a link to an iOS tool for reading metadata)
 - [Graphic documenting format](https://github.com/corkami/pics/blob/master/binary/BMP.png)
 
 ## Samples

@@ -63,7 +63,7 @@ See also [ANSI Art](../a/ansi-art.md).
 
 - [eXtended BIN Format specification](http://www.acid.org/images/0896/XBIN.TXT)
   - [acdu0896.zip](http://cd.textfiles.com/darkdomain/artpacks/1996/acdu0896.zip) → XBIN.TXT
-- [XBin Specifications](http://web.archive.org/web/20120204063040/<http://www.acid.org/info/xbin/x_spec.htm)> (from archive.org)
+- [XBin Specifications](http://web.archive.org/web/20120204063040/http://www.acid.org/info/xbin/x_spec.htm) (from archive.org)
 
 ### More links
 

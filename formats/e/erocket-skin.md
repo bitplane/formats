@@ -44,12 +44,12 @@ This comes from an independent secondary source. No files have been opened to te
 
 ### More links
 
-- [Instructions for Creating Your own eRocket Skin](https://web.archive.org/web/20010206210151/<http://www.rocket-ebook.com/eRocket/howtomakeskins.html)>
-- [eRocket](https://web.archive.org/web/20010620213816/<http://www.rocket-ebook.com/eRocket/erktdinstall.exe)>
+- [Instructions for Creating Your own eRocket Skin](https://web.archive.org/web/20010206210151/http://www.rocket-ebook.com/eRocket/howtomakeskins.html)
+- [eRocket](https://web.archive.org/web/20010620213816/http://www.rocket-ebook.com/eRocket/erktdinstall.exe)
 
 ## Samples
 
-- [eRocket Skins collection](https://web.archive.org/web/20010606001709/<http://www.rocket-ebook.com/eRocket/skins.html)>
+- [eRocket Skins collection](https://web.archive.org/web/20010606001709/http://www.rocket-ebook.com/eRocket/skins.html)
 
 ## Original software
 

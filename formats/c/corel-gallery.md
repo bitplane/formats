@@ -70,12 +70,12 @@ Not all of these have been checked against the table above.
 
 ### More links
 
-- [Corel GALLERY™ for Windows® (archived)](https://web.archive.org/web/19961219042623/<http://www.corel.com/products/clipartandphotos/gallery1forpc/index.htm)>
+- [Corel GALLERY™ for Windows® (archived)](https://web.archive.org/web/19961219042623/http://www.corel.com/products/clipartandphotos/gallery1forpc/index.htm)
 - [BMF Description](https://www.filedesc.com/en/file/bmf)
 - [InfoWorld May 2, 1994](https://books.google.com/books?id=hDgEAAAAMBAJ&lpg=PA129&ots=SApe3kdXjG&dq=%22corel%20gallery%22&pg=PA129#v=onepage&q=%22corel%20gallery%22&f=false)
 - [Twitter Gallery 1994 feed](https://twitter.com/Clipart1994bot)
-- [Corel Ships Corel GALLERY 2](https://web.archive.org/web/19961219021934/<http://www.corel.com/news/1995/march/march6.htm)>
-- [Corel First to Market with One Million Images (Gallery 3)](https://web.archive.org/web/19990203013033/<http://www.corel.com/news/1998/august/1million.htm)>
+- [Corel Ships Corel GALLERY 2](https://web.archive.org/web/19961219021934/http://www.corel.com/news/1995/march/march6.htm)
+- [Corel First to Market with One Million Images (Gallery 3)](https://web.archive.org/web/19990203013033/http://www.corel.com/news/1998/august/1million.htm)
 
 ## Samples
 

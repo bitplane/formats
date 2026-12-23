@@ -70,7 +70,7 @@ Not all of these have been checked against the table above.
 
 ## Samples
 
-- [Xara.xar](https://web.archive.org/web/20091214181400/<http://site.xara.com:80/news/august07/xara.xar)>
+- [Xara.xar](https://web.archive.org/web/20091214181400/http://site.xara.com:80/news/august07/xara.xar)
 - [dexvert samples: xara](https://sembiance.com/fileFormatSamples/image/xara/)
 
 ## Original software

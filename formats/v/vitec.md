@@ -61,8 +61,8 @@ Not all of these have been checked against the table above.
 
 ### More links
 
-- [VITec Imaging website (1998 archive)](https://web.archive.org/web/19980613015528/<http://www.vitec.com/default.htm)>
-  - [VITec ELT Application Kit / Programmer's Guide](https://web.archive.org/web/19980613015652/<http://www.vitec.com/docs/apptools.ps)>
+- [VITec Imaging website (1998 archive)](https://web.archive.org/web/19980613015528/http://www.vitec.com/default.htm)
+  - [VITec ELT Application Kit / Programmer's Guide](https://web.archive.org/web/19980613015652/http://www.vitec.com/docs/apptools.ps)
 
 ## Samples
 

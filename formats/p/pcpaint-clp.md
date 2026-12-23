@@ -58,6 +58,7 @@ Not all of these have been checked against the table above.
 ## Samples
 
 - [GRASP GL](https://fileformats.archiveteam.org/wiki/GRASP_GL) files often contain embedded CLP files.
+- [dexvert samples: pcPaint](https://sembiance.com/fileFormatSamples/image/pcPaint/)
 
 ## Original software
 

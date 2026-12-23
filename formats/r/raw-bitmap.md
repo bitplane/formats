@@ -68,7 +68,7 @@ None found yet.
 
 ## Samples
 
-None recorded yet.
+- [dexvert samples: rawBitmap](https://sembiance.com/fileFormatSamples/image/rawBitmap/)
 
 ## Original software
 

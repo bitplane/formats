@@ -70,6 +70,7 @@ Not all of these have been checked against the table above.
 ## Samples
 
 - <http://www.nba-live.com/jaosming/> → *.fsh
+- [dexvert samples: fshArchive](https://sembiance.com/fileFormatSamples/archive/fshArchive/)
 
 ## Original software
 

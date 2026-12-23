@@ -49,7 +49,7 @@ Not all of these have been checked against the table above.
 
 ### More links
 
-- [Developer's website (1999 archive)](https://web.archive.org/web/19990424123621/<http://www.maxgfx.com/index.htm)>
+- [Developer's website (1999 archive)](https://web.archive.org/web/19990424123621/http://www.maxgfx.com/index.htm)
 
 ## Samples
 

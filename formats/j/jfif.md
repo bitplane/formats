@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["jpg", "jpeg", "jfif", "jfi"]
 mime_types: ["image/jpeg"]
 platforms: []
-developers: []
+developers: ["Eric Hamilton, C-Cube Microsystems"]
 first_released: "1991"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: ["fdd000018"]
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["versions", "samples"]
+status: researched
+needs: []
 ---
 
 # JFIF
@@ -39,13 +39,14 @@ Valid JFIF files begin with  `FF D8 FF E0 ?? ?? 'J' 'F' 'I' 'F' 00`. Some techni
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| JPEG File Interchange Format | 1.00 | [fmt/42](https://pronom.nationalarchives.gov.uk/fmt/42) |
-| JPEG File Interchange Format | 1.01 | [fmt/43](https://pronom.nationalarchives.gov.uk/fmt/43) |
-| JPEG File Interchange Format | 1.02 | [fmt/44](https://pronom.nationalarchives.gov.uk/fmt/44) |
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 1.00 | not known | Little is known about it | [fmt/42](https://pronom.nationalarchives.gov.uk/fmt/42), ArchiveTeam wiki |
+| 1.01 | 10 December 1991 | May have moved the position of reduced-size colour samples to the centre | [fmt/43](https://pronom.nationalarchives.gov.uk/fmt/43), ArchiveTeam wiki |
+| 1.02 | 1 September 1992 | Added the optional `JFXX` segment, for thumbnails that are not plain 24-bit RGB | [specification](http://www.textfiles.com/programming/FORMATS/jpegjfif), [fmt/44](https://pronom.nationalarchives.gov.uk/fmt/44) |
+| ITU-T T.871 | May 2011 | Formal standard, essentially version 1.02. An erratum followed in March 2013 | [ITU](https://www.itu.int/rec/T-REC-T.871/en), [Library of Congress](https://www.loc.gov/preservation/digital/formats/fdd/fdd000018.shtml) |
+| ISO/IEC 10918-5 | 2013 | Same text as T.871 | [Library of Congress](https://www.loc.gov/preservation/digital/formats/fdd/fdd000018.shtml) |
+| "2.01" | about 2014 | Written by the Independent JPEG Group's software from release 9a for wide-gamut colour; no specification was found. Some faulty encoders also write 2.01 when they mean 1.02 | ArchiveTeam wiki |
 
 ## What opens it
 
@@ -63,7 +64,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - JFIF 1.02:
   - [jfif3.pdf](https://www.w3.org/Graphics/JPEG/jfif3.pdf)
   - [JFIF description (Eric Hamilton, 1992-09-01)](http://www.textfiles.com/programming/FORMATS/jpegjfif)
-  - [Archive of www.ijg.org/files/](https://web.archive.org/web/20011026132227/<http://www.ijg.org/files/)> → jfif.ps.gz, jfif.txt.gz
+  - [Archive of www.ijg.org/files/](https://web.archive.org/web/20011026132227/http://www.ijg.org/files/) → jfif.ps.gz, jfif.txt.gz
 - Based on JFIF 1.02:
   - [ITU-T Rec. T.871](https://www.itu.int/rec/T-REC-T.871/en)
   - [ECMA TR/98](https://www.ecma-international.org/publications/techreports/E-TR-098.htm)
@@ -78,7 +79,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+See [JPEG](../j/jpeg.md).
 
 ## Original software
 
@@ -86,27 +87,26 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [JPEG](../j/jpeg.md): the compression and marker structure; "JPEG Interchange Format" means that, not JFIF
+- [JNG](../j/jng.md): the JPEG data inside must follow JFIF colour rules
+- [JPEG-HDR](../j/jpeg-hdr.md): adds its data to a JFIF file
 
 ## Technical specification
 
-Not written yet.
+JFIF is a JPEG whose first segment, right after the start marker, is this one (big-endian):
 
-What the ArchiveTeam wiki says:
+| Size | Field |
+|---|---|
+| 2 | marker `FF E0` (APP0) |
+| 2 | segment length |
+| 5 | `JFIF` and a zero byte |
+| 2 | version, `01 02` for 1.02 |
+| 1 | units: 0 none (the next two give the pixel shape), 1 dots per inch, 2 dots per cm |
+| 2 + 2 | horizontal and vertical density |
+| 1 + 1 | thumbnail width and height |
+| 3 × n | thumbnail pixels, 24-bit RGB |
 
-### Disambiguation
-
-Don't confuse JPEG File Interchange Format with JPEG Interchange Format. The former is JFIF; the latter means approximately the same thing as [JPEG](../j/jpeg.md).
-
-### Versions
-
-- The original version (let's call it JFIF 1.00) must have existed in some form, but little seems to be known about it.
-
-- JFIF 1.01 (1991-12-10) may have changed the subsampling position to centered.
-
-- JFIF 1.02 (1992-09-01) added an optional JFXX segment, capable of storing a compressed thumbnail image.
-
-- JFIF 2.xx (~2014): Starting with version 9a, the Independent JPEG Group's software supports "JFIF 2.01" (e.g. using `cjpeg -bgycc`), which apparently implies that the image uses "big gamut YCC". We have not located any specifications for this JFIF version. Note that some buggy JFIF encoders have been known to label a file as version 2.01, when 1.02 was intended.
+A second APP0 segment marked `JFXX` may follow from version 1.02 on. Pictures have one component (grey) or three (YCbCr, with the conversion given in the specification).
 
 ## Open questions and notes
 
@@ -117,3 +117,5 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/JFIF>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/JFIF), CC0
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 222
+- [JFIF 1.02 specification](http://www.textfiles.com/programming/FORMATS/jpegjfif), 1 September 1992
+- [Library of Congress: fdd000018](https://www.loc.gov/preservation/digital/formats/fdd/fdd000018.shtml)

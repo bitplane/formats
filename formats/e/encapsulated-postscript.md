@@ -73,7 +73,7 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-- [Encapsulated PostScript Version 3.0](https://web.archive.org/web/19970704051627/<http://www3.adobe.com/supportservice/devrelations/PDFS/TN/5002.EPSF_Spec_v3.0.pdf)>
+- [Encapsulated PostScript Version 3.0](https://web.archive.org/web/19970704051627/http://www3.adobe.com/supportservice/devrelations/PDFS/TN/5002.EPSF_Spec_v3.0.pdf)
 
 - Specification: <https://web.archive.org/web/19970704051627/http://www3.adobe.com/supportservice/devrelations/PDFS/TN/5002.EPSF_Spec_v3.0.pdf>
 

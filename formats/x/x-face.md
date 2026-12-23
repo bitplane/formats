@@ -56,9 +56,9 @@ Not all of these have been checked against the table above.
 - [x-face-el](https://packages.debian.org/sid/x-face-el) — extends the format, in a manner unsupported by other software, adding colour/greyscale pixels, animation, and larger image sizes.
   - <https://web.archive.org/web/20051029080636/http://www.jpl.org/elips/> - Additional Emacs Lisp scripts that handle X-Face, plus examples of extended X-Face.
 
-- [Datula](https://web.archive.org/web/20040405125946*/<http://www.onsystems.co.jp)> - A Japanese e-mail client which supported plugins in versions such as [1.52.01.01](https://web.archive.org/web/20040405125946*/<http://www.onsystems.co.jp:80/download/datula1.52.01.01.exe)>, two of which involved extended X-Face.
-  - [Datula DFaceEX X-Face Plugin](https://web.archive.org/web/20001025151154/<http://www.find.co.jp:80/~saku/download/dfaceex1001.zip)> - An X-Face viewer plugin for Datula capable of viewing extended X-Faces.
-  - [XFacePlugin with FaceMake](https://web.archive.org/web/20080828060424/<http://cgisv.chldren.net:80/~saku/xfaceplugin.html)> - Another viewer plugin by the same author (saku/Saku works/SAKUDA Yasunori) which includes a program called FaceMake which, on the latest version (Datula's is, but the version of FaceMake shipped in X-FaceTool004, a version for e-mail clients like EdMax and Eudora, among others, isn't) combines the X-Face-el extensions into a unified format of 24-bit RGB with animation (needs to be done frame-by-frame, but the decoder will happily decode it, at least where Datula is concerned) and beyond-48x48px. The 24-bit support in FaceMake doesn't exist in the build bundled with X-FaceTool004, unlike the FaceMake for Datula's X-Face plugin that it is bundled with. FaceMake is also picky, but it does support beyond-48x48px and animated grayscale images (assuming frame-by-frame assembly for animated) (or both), unlike X-Face-el.
+- [Datula](https://web.archive.org/web/20040405125946*/http://www.onsystems.co.jp) - A Japanese e-mail client which supported plugins in versions such as [1.52.01.01](https://web.archive.org/web/20040405125946*/http://www.onsystems.co.jp:80/download/datula1.52.01.01.exe), two of which involved extended X-Face.
+  - [Datula DFaceEX X-Face Plugin](https://web.archive.org/web/20001025151154/http://www.find.co.jp:80/~saku/download/dfaceex1001.zip) - An X-Face viewer plugin for Datula capable of viewing extended X-Faces.
+  - [XFacePlugin with FaceMake](https://web.archive.org/web/20080828060424/http://cgisv.chldren.net:80/~saku/xfaceplugin.html) - Another viewer plugin by the same author (saku/Saku works/SAKUDA Yasunori) which includes a program called FaceMake which, on the latest version (Datula's is, but the version of FaceMake shipped in X-FaceTool004, a version for e-mail clients like EdMax and Eudora, among others, isn't) combines the X-Face-el extensions into a unified format of 24-bit RGB with animation (needs to be done frame-by-frame, but the decoder will happily decode it, at least where Datula is concerned) and beyond-48x48px. The 24-bit support in FaceMake doesn't exist in the build bundled with X-FaceTool004, unlike the FaceMake for Datula's X-Face plugin that it is bundled with. FaceMake is also picky, but it does support beyond-48x48px and animated grayscale images (assuming frame-by-frame assembly for animated) (or both), unlike X-Face-el.
 Furthermore, if a 24bit 48x48px X-Face of any type is loaded in X-Face-el, it will have wrong colors, but anything larger is garbled.
 
 ## Documentation
@@ -66,7 +66,7 @@ Furthermore, if a 24bit 48x48px X-Face of any type is loaded in X-Face-el, it wi
 ### More links
 
 - [Faces Archive](http://www.cs.indiana.edu/ftp/faces/) - Lists some X-Face resources.
-  - [Faces Archive](https://web.archive.org/web/20170319101112/<http://www.cs.indiana.edu/ftp/faces/)> - Archived page
+  - [Faces Archive](https://web.archive.org/web/20170319101112/http://www.cs.indiana.edu/ftp/faces/) - Archived page
 - [faces man page](http://faces.sourceforge.net/Documents/faces.txt)
 - [X-Face](https://en.wikipedia.org/wiki/X-Face)
 

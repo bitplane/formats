@@ -63,6 +63,7 @@ Not all of these have been checked against the table above.
 
 - [dexvert samples: blazingPaddles](https://sembiance.com/fileFormatSamples/image/blazingPaddles/)
 - [dexvert samples: blazingPaddlesWindow](https://sembiance.com/fileFormatSamples/image/blazingPaddlesWindow/)
+- [dexvert samples: blazingPaddlesFont](https://sembiance.com/fileFormatSamples/font/blazingPaddlesFont/)
 
 ## Original software
 

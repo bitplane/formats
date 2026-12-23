@@ -22,7 +22,7 @@ needs: ["versions"]
 
 # XCF
 
-XCF is the native file format for [GIMP](https://fileformats.archiveteam.org/wiki/GIMP) (GNU Image Manipulation Program). It supports all the possible information about an image, including layers and transparency, except for undo information (source: <http://docs.gimp.org/2.8/en/gimp-images-out.html)>.
+XCF is the native file format for [GIMP](https://fileformats.archiveteam.org/wiki/GIMP) (GNU Image Manipulation Program). It supports all the possible information about an image, including layers and transparency, except for undo information (source: <http://docs.gimp.org/2.8/en/gimp-images-out.html>).
 
 An XCF file may be compressed using [gzip](https://fileformats.archiveteam.org/wiki/gzip) or [bzip2](https://fileformats.archiveteam.org/wiki/bzip2) format. Such files usually use extension .xcf.gz, .xcfgz, .xcf.bz2, or .xcfbz2.
 

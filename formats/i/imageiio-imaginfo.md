@@ -64,6 +64,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - Or try searching the web for the relevant filenames.
 - [dexvert samples: uleadPattern](https://sembiance.com/fileFormatSamples/image/uleadPattern/)
 - [dexvert samples: uleadTexture](https://sembiance.com/fileFormatSamples/image/uleadTexture/)
+- [dexvert samples: uleadImageiioThumbnailInfo](https://sembiance.com/fileFormatSamples/other/uleadImageiioThumbnailInfo/)
 
 ## Original software
 

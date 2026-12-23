@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # Access G4
 
-No description yet.
+A fax or scanned page format that XnView lists as "Access", with the extensions `.g4` and `.acc`. The name suggests CCITT Group 4 compression. What program wrote it was not found.
 
 ## How to recognise it
 
-Not recorded yet.
+Not found. TrID's definitions have no entry for it.
 
 ## Versions and variants
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -62,8 +62,8 @@ Not written yet.
 
 ## Open questions and notes
 
-- PNGCrushCS's AccessFax entry uses a made-up header
-- not credited
+- PNGCrushCS has an entry called AccessFax with a two-byte zero signature and an 8-byte header. It names no source for that layout, so it is not used here.
+- Web searches for the name with either extension found nothing.
 
 ## Sources
 

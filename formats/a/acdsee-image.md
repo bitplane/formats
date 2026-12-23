@@ -1,14 +1,14 @@
 ---
 id: acdsee-image
 name: "ACDSee Image"
-also_known_as: []
+also_known_as: ["ACDSee Photo Document"]
 kinds: ["raster"]
 extensions: ["apd", "acdc"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["ACD Systems"]
 first_released: "?1999"
-date_basis: "estimate, with a sourced limit of >=1994"
+date_basis: "unsourced estimate"
 registry_ids:
   just_solve: "ACDSee Image"
   pronom: []
@@ -16,35 +16,41 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # ACDSee Image
 
-ACDSee is photo viewing, editing, and management software developed by ACD Systems (source: <https://en.wikipedia.org/wiki/ACDSee)>. Early versions of the Photo Editor software could save a image with all editing intact using the APD extension (source: <https://support.acdsee.com/en/support/solutions/articles/60000474856-why-does-acdsee-launch-when-i-double-click-on-my-photo-editor-file-)>. Later versions of Photo Editor and Ultimate software would save images and layers (source: <https://help.acdsystems.com/en/acdsee-ultimate-8/Content/1Topics/5_Process_mode/Editing/Layered%20Editor/IDDH_LAYERED_EDITOR.htm)> with the ACDC extension (source: <https://www.acdsee.com/en/support/file-formats)>.
+Pictures saved by ACD Systems' photo editors with their layers intact. There are two: `.apd`, from the older ACDSee Photo Editor, and `.acdc`, from ACDSee Ultimate.
 
 ## How to recognise it
 
-Not recorded yet.
+By extension: `.apd` or `.acdc`. The ArchiveTeam wiki says both are [TIFF](../t/tiff.md) files with additions, so they should begin like a TIFF.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| .apd | not found | From ACDSee Photo Editor | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ACDSee_Image) |
+| .acdc | by ACDSee Ultimate 8 | Keeps layers; new pictures can be 32-bit or 64-bit per pixel | [ACDSee Ultimate 8 help](https://help.acdsystems.com/en/acdsee-ultimate-8/Content/1Topics/5_Process_mode/Editing/Layered%20Editor/IDDH_LAYERED_EDITOR.htm) |
 
 ## What opens it
 
-No open reader for the full picture was found.
-
 | Program | What it does |
 |---|---|
-| TIFF readers | partial: "in fact TIFF images extended with additional features" |
+| ACDSee Ultimate (closed) | reads and writes `.acdc`; this is what it saves layered pictures as by default |
+| ACDSee Pro 9, ACDSee 19, Gemstone Photo Editor (closed) | cannot write `.acdc`, says ACDSee's own list |
+| TIFF readers | may show a flat picture, if the wiki is right that these are TIFF files; not tested |
 
-This comes from an independent secondary source. No files have been opened to test it.
+No open reader for the layers was found.
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-None found yet.
+- [ACDSee: supported file formats](https://www.acdsee.com/en/support/file-formats/)
+- [ACDSee Ultimate 8 help: Layered Editor](https://help.acdsystems.com/en/acdsee-ultimate-8/Content/1Topics/5_Process_mode/Editing/Layered%20Editor/IDDH_LAYERED_EDITOR.htm)
 
 ## Samples
 
@@ -54,12 +60,11 @@ None recorded yet.
 
 - ACDSee; Windows
 - Where: ACDSee is on archive.org in many versions; which one writes this file was not checked
-- Best starting point available: nothing found yet
 - Remark: many versions exist; which one writes this file is not known
 
 ## Related formats
 
-None recorded yet.
+- [TIFF](../t/tiff.md): the format it is said to be built on
 
 ## Technical specification
 
@@ -73,10 +78,13 @@ APD & ACDC image formats are in fact [TIFF](../t/tiff.md) images extended with a
 
 ## Open questions and notes
 
-None recorded yet.
+- The survey's limit of 1994 was the release of the ACDSee viewer, not of these formats, and has been taken out.
+- ACDSee's support article on `.apd`, cited by the wiki, is gone.
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/ACDSee>
+- Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ACDSee_Image), CC0
 - <https://archive.org/search?query=title%3A%28acdsee%29>
+- [ACDSee: supported file formats](https://www.acdsee.com/en/support/file-formats/)
+- [ACDSee Ultimate 8 help: Layered Editor](https://help.acdsystems.com/en/acdsee-ultimate-8/Content/1Topics/5_Process_mode/Editing/Layered%20Editor/IDDH_LAYERED_EDITOR.htm)

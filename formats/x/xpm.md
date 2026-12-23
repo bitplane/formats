@@ -98,7 +98,7 @@ Not all of these have been checked against the table above.
 ### More links
 
 - [XPM File Format Summary](https://www.fileformat.info/format/xpm/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
-- [The XPM Story](https://web.archive.org/web/20181114053701/<http://www.w3.org/People/danield/xpm_story.html)>
+- [The XPM Story](https://web.archive.org/web/20181114053701/http://www.w3.org/People/danield/xpm_story.html)
 - [Wikipedia article](https://en.wikipedia.org/wiki/X_PixMap)
 
 ## Samples

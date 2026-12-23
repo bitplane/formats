@@ -63,7 +63,7 @@ Not all of these have been checked against the table above.
 
 ### More links
 
-- [Scitex HandShake Formats](https://web.archive.org/web/20140711150035/<http://oreilly.com/www/centers/gff/formats/scitex/)> (from archive.org)
+- [Scitex HandShake Formats](https://web.archive.org/web/20140711150035/http://oreilly.com/www/centers/gff/formats/scitex/) (from archive.org)
 - [The Scitex CT File Format](http://electricmessiah.org/press/the-scitex-ct-file-format/)
 - [Wikipedia article](https://en.wikipedia.org/wiki/Scitex_CT)
 

@@ -49,7 +49,7 @@ Not all of these have been checked against the table above.
 
 - [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 - [A C file in the Quake 2 source containing a function "R_LoadWal", which presumably reads .wal files](https://github.com/id-Software/Quake-2/blob/master/ref_soft/r_image.c)
-- ["Wally", a program apparently capable of reading from and writing to .wal files, among other things](https://web.archive.org/web/20000817085545/<http://www.telefragged.com/wally/)>
+- ["Wally", a program apparently capable of reading from and writing to .wal files, among other things](https://web.archive.org/web/20000817085545/http://www.telefragged.com/wally/)
 - [<https://www.moddb.com/mods/berserkerquake2/downloads/berserkerquake2-138-full> A [ZIP](https://fileformats.archiveteam.org/wiki/ZIP) file that includes a program (with source) called "Wal2TGA" that purportedly reads .wal files]
 
 ## Documentation

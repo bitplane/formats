@@ -80,6 +80,7 @@ Other:
 - [SESSION.DTF](https://discmaster.textfiles.com/view/12544/PCMania%20CD84_1.iso/Div2/Data/system/SESSION.DTF)
 - [battlecity.dcb](https://discmaster.textfiles.com/view/16445/Retro%20Gamer%2009.iso/Remakes%20Competition%202004/battle_city_remake.zip/RELEASE/battlecity.dcb)
 - [dexvert samples: divGamesStudioMap](https://sembiance.com/fileFormatSamples/image/divGamesStudioMap/)
+- [dexvert samples: divGamesStudioGraphicsLibrary](https://sembiance.com/fileFormatSamples/archive/divGamesStudioGraphicsLibrary/)
 
 ## Original software
 

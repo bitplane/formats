@@ -55,7 +55,7 @@ Not all of these have been checked against the table above.
 
 ### More links
 
-- [Esm Software website - 1999 archive](https://web.archive.org/web/19990220085542/<http://ourworld.compuserve.com/homepages/esmsoftware/)>
+- [Esm Software website - 1999 archive](https://web.archive.org/web/19990220085542/http://ourworld.compuserve.com/homepages/esmsoftware/)
 
 ## Samples
 

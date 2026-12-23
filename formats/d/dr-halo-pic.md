@@ -71,6 +71,7 @@ Not all of these have been checked against the table above.
 
 - [1169.ZIP](http://cd.textfiles.com/librisbritannia/GRAPHICS/CLIPDRHA/1169.ZIP)
 - <http://cd.textfiles.com/bthevhell/200/150/> → screen*.pic (NSFW)
+- [dexvert samples: drHalo](https://sembiance.com/fileFormatSamples/image/drHalo/)
 
 ## Original software
 

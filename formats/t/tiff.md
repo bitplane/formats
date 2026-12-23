@@ -110,17 +110,17 @@ Most multi-format image viewers and editors support TIFF to some extent. Applica
 
 ## Documentation
 
-- [TIFF, Revision 6.0 (archived)](https://web.archive.org/web/20240105065600/<https://developer.adobe.com/content/dam/udp/en/open/standards/tiff/TIFF6.pdf)> (1992-06-03)
-- TIFF Revision 5.0 (1988-08-08): [HTML](http://cool.conservation-us.org/bytopic/imaging/std/tiff5.html), [Text](http://www.martinreddy.net/gfx/2d/TIFF-5.txt), [TIFF_50.DOC](https://web.archive.org/web/20040906203648/<http://myfileformats.com/files/TIFF_50.ZIP)>
+- [TIFF, Revision 6.0 (archived)](https://web.archive.org/web/20240105065600/https://developer.adobe.com/content/dam/udp/en/open/standards/tiff/TIFF6.pdf) (1992-06-03)
+- TIFF Revision 5.0 (1988-08-08): [HTML](http://cool.conservation-us.org/bytopic/imaging/std/tiff5.html), [Text](http://www.martinreddy.net/gfx/2d/TIFF-5.txt), [TIFF_50.DOC](https://web.archive.org/web/20040906203648/http://myfileformats.com/files/TIFF_50.ZIP)
 - Tag Image File Format Rev 4.0 (1987-04-31): [HTML](http://cool.conservation-us.org/bytopic/imaging/std/tiff4.html), [Text](http://www.martinreddy.net/gfx/2d/TIFF-4.txt)
-- [Adobe PageMaker 6.0 TIFF Technical Notes (archived)](https://web.archive.org/web/20150906224809/<http://partners.adobe.com/public/developer/en/tiff/TIFFPM6.pdf)> (1995-09-14)
-- [Adobe Photoshop TIFF Technical Notes (archived)](https://web.archive.org/web/20150907180418/<http://partners.adobe.com/public/developer/en/tiff/TIFFphotoshop.pdf)> (2002-03-22) - Defines tag 37724, compression types 7 and 8, photometric interpretation types 8 and 9
+- [Adobe PageMaker 6.0 TIFF Technical Notes (archived)](https://web.archive.org/web/20150906224809/http://partners.adobe.com/public/developer/en/tiff/TIFFPM6.pdf) (1995-09-14)
+- [Adobe Photoshop TIFF Technical Notes (archived)](https://web.archive.org/web/20150907180418/http://partners.adobe.com/public/developer/en/tiff/TIFFphotoshop.pdf) (2002-03-22) - Defines tag 37724, compression types 7 and 8, photometric interpretation types 8 and 9
 - [Adobe Photoshop TIFF Technical Note 3](http://chriscox.org/TIFFTN3d1.pdf) (2005-04-08)
 - [TIFF/A draft specification](http://www.digitalmeetsculture.net/wp-content/uploads/2015/04/EASY-INNOVA-4.-TIFF-A-Standard-Proposal.pdf) (2015-02)
 
 #### Metadata tags
 
-- [AWare Systems TIFF Tag Reference (archived)](https://web.archive.org/web/20240408220931/<https://www.awaresystems.be/imaging/tiff/tifftags.html)>
+- [AWare Systems TIFF Tag Reference (archived)](https://web.archive.org/web/20240408220931/https://www.awaresystems.be/imaging/tiff/tifftags.html)
 - <http://www.digitizationguidelines.gov/guidelines/TIFF_Metadata_Final.pdf>
 - <http://www.digitalpreservation.gov/formats/content/tiff_tags.shtml>
 

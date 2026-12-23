@@ -1,7 +1,7 @@
 ---
 id: jpeg-2000-codestream
 name: "JPEG 2000 codestream"
-also_known_as: ["JPC (LuraWave)"]
+also_known_as: ["J2K", "J2C"]
 kinds: ["raster"]
 extensions: ["j2k", "j2c", "jpc"]
 mime_types: []
@@ -16,8 +16,8 @@ registry_ids:
   loc: ["fdd000138"]
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # JPEG 2000 codestream
@@ -46,7 +46,13 @@ Files start with bytes `FF 4F FF 51`.
 
 ## Versions and variants
 
-None recorded yet.
+See [JP2](../j/jp2.md) for the editions of the standard (ISO/IEC 15444-1, ITU-T T.800). Amendments between 2005 and 2014 added profiles, limits on the options a file may use:
+
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Digital cinema profiles | September 2005 | Amendment 1 | [ITU](https://www.itu.int/rec/T-REC-T.800/en) |
+| Extended cinema, video and archive profiles | March 2009 | Amendment 2 | [ITU](https://www.itu.int/rec/T-REC-T.800/en), ISO title in the documentation list |
+| Broadcast profiles | June 2010 | Amendment 3 | [ITU](https://www.itu.int/rec/T-REC-T.800/en), ISO title in the documentation list |
 
 ## What opens it
 
@@ -55,14 +61,11 @@ None recorded yet.
 | Pillow | reads and writes |
 | ImageMagick | reads and writes, with conditions |
 | XnView | needs a closed or Windows-only part |
+| [OpenJPEG](https://github.com/uclouvain/openjpeg) (C, BSD) | reads and writes. Its README now calls the project unmaintained; latest release 2.5.4, September 2025 |
+| wuimg | decodes the picture |
+| [jpylyzer](https://jpylyzer.openpreservation.org/) | checks a codestream against the standard; shows no picture |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- Refer to [JPEG 2000](https://fileformats.archiveteam.org/wiki/JPEG_2000)
 
 ## Documentation
 
@@ -92,7 +95,9 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [JP2](../j/jp2.md): the usual file it is stored in
+- [JPX](../j/jpx.md), [JPM](../j/jpm.md): other files that hold it
+- [JPEG](../j/jpeg.md): the marker structure is similar
 
 ## Technical specification
 
@@ -106,10 +111,12 @@ A JPEG 2000 codestream uses a variant of [JPEG](../j/jpeg.md) format, with a nea
 
 ## Open questions and notes
 
-None recorded yet.
+- The standard was not opened in this pass, so the header fields are not described here.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/JPEG_2000>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/JPEG_2000_codestream), CC0
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 225
+- [ITU-T T.800 edition list](https://www.itu.int/rec/T-REC-T.800/en)
+- [OpenJPEG README](https://raw.githubusercontent.com/uclouvain/openjpeg/master/README.md)

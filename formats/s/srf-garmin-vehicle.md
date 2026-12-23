@@ -57,7 +57,7 @@ Not all of these have been checked against the table above.
 
 ### More links
 
-- [Garmin: Custom Vehicles](https://web.archive.org/web/20070216201210/<http://www.garmin.com/vehicles/)> (from archive.org)
+- [Garmin: Custom Vehicles](https://web.archive.org/web/20070216201210/http://www.garmin.com/vehicles/) (from archive.org)
 
 ## Samples
 

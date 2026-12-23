@@ -43,8 +43,8 @@ No open reader for the full picture was found.
 ### More links
 
 - [StuffIt](https://en.wikipedia.org/wiki/StuffIt)
-- [Announcement](https://web.archive.org/web/20050326092402/<http://www.allume.com/company/pressroom/releases/allume/021605stuffit9.html)> (from archive.org)
-- [NewScientist article](https://web.archive.org/web/20050117081954/<http://www.newscientist.com/article.ns?id=dn6876)> (from archive.org)
+- [Announcement](https://web.archive.org/web/20050326092402/http://www.allume.com/company/pressroom/releases/allume/021605stuffit9.html) (from archive.org)
+- [NewScientist article](https://web.archive.org/web/20050117081954/http://www.newscientist.com/article.ns?id=dn6876) (from archive.org)
 
 ## Samples
 

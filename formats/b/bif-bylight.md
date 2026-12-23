@@ -57,9 +57,9 @@ Not all of these have been checked against the table above.
 
 ### More links
 
-- [byLight website](https://web.archive.org/web/20040724081122/<http://www.hotfreeware.com/)> (from archive.org)
-  - [20/20 website](https://web.archive.org/web/20040703082914/<http://www.hotfreeware.com/2020/2020.htm)> (from archive.org)
-  - [20/20 Help information](https://web.archive.org/web/20040703083952/<http://www.hotfreeware.com/ftp/2020/2020doc.zip)> (from archive.org)
+- [byLight website](https://web.archive.org/web/20040724081122/http://www.hotfreeware.com/) (from archive.org)
+  - [20/20 website](https://web.archive.org/web/20040703082914/http://www.hotfreeware.com/2020/2020.htm) (from archive.org)
+  - [20/20 Help information](https://web.archive.org/web/20040703083952/http://www.hotfreeware.com/ftp/2020/2020doc.zip) (from archive.org)
 
 ## Samples
 

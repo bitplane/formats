@@ -113,7 +113,7 @@ The [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/
 
 - [WPG format description from the "Encyclopedia of graphics file formats"](https://archive.org/details/mac_Graphics_File_Formats_Second_Edition_1996/page/n989/mode/2up)
 - [WordPerfect 6.0 Format SDK, includes section on WPG 2.0.](http://www.columbia.edu/~em36/wpdos/WP6FileFormatSDK.zip)
-- [Corel WordPerfect® Graphics (WPG) File Format](https://web.archive.org/web/20010405103731/<http://www.corel.com/partners_developers/ds/CO32SDK/docs/ff/B_1GRAPH.HTM)>
+- [Corel WordPerfect® Graphics (WPG) File Format](https://web.archive.org/web/20010405103731/http://www.corel.com/partners_developers/ds/CO32SDK/docs/ff/B_1GRAPH.HTM)
 
 ## Open questions and notes
 

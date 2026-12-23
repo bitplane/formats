@@ -53,7 +53,7 @@ Not all of these have been checked against the table above.
 ### More links
 
 - [Picroma website](https://picroma.com/)
-- [2011 archive of Picroma website](https://web.archive.org/web/20110628163519/<https://picroma.com/)>
+- [2011 archive of Picroma website](https://web.archive.org/web/20110628163519/https://picroma.com/)
 - [Picroma YouTube channel](https://www.youtube.com/user/Picroma/videos)
 - [Restoring Picroma Plasma Without Patching it](https://github.com/ChrisMiuchiz/Plasma-Writeup)
 

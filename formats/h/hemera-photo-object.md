@@ -58,7 +58,7 @@ Not all of these have been checked against the table above.
 - [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 - [Hemera Big Box of Art](https://archive.org/details/hemerabboadisk01)
 - [HPI Image Extractor](https://etgdesign.com/programming/hpi-extractor)
-- [Trial Photo-Object software and Samples](https://web.archive.org/web/20001209195400/<http://www.hemera.com/downloads/trialpoeng.htm)>
+- [Trial Photo-Object software and Samples](https://web.archive.org/web/20001209195400/http://www.hemera.com/downloads/trialpoeng.htm)
 
 ## Documentation
 

@@ -58,6 +58,7 @@ Not all of these have been checked against the table above.
 ## Samples
 
 - <https://archive.org/details/Videomaster_v1.2_1992_Microdeal> → Videomaster_v1.2_1992_Microdeal.adf → VIDEO/DEMO.VSQ
+- [dexvert samples: videoMasterFilm](https://sembiance.com/fileFormatSamples/video/videoMasterFilm/)
 
 ## Original software
 

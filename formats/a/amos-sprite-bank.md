@@ -70,6 +70,7 @@ Not all of these have been checked against the table above.
 - Most of the files at <http://cd.textfiles.com/amospd/Sprites/>
 - <http://sourceforge.net/projects/javaamosabk/files/abk/> (e.g. Mouse.Abk)
 - [teletube_h.abk](http://cd.textfiles.com/zoom2/graphics/misc/procad/brushes/teletube_h.abk)
+- [dexvert samples: amosSpriteBank](https://sembiance.com/fileFormatSamples/archive/amosSpriteBank/)
 
 ## Original software
 

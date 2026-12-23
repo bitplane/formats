@@ -60,7 +60,7 @@ Not all of these have been checked against the table above.
 
 ### More links
 
-- [Website](https://web.archive.org/web/19990203173241/<http://www.geocities.com/SiliconValley/Way/9629/dl.htm)> (archived)
+- [Website](https://web.archive.org/web/19990203173241/http://www.geocities.com/SiliconValley/Way/9629/dl.htm) (archived)
 
 ## Samples
 

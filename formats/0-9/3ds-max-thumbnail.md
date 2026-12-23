@@ -1,12 +1,12 @@
 ---
 id: 3ds-max-thumbnail
 name: "3DS Max thumbnail"
-also_known_as: []
+also_known_as: ["3D Studio MAX scene preview"]
 kinds: ["raster"]
 extensions: ["max"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Autodesk", "Kinetix", "Yost Group"]
 first_released: "1996"
 date_basis: "sourced"
 registry_ids:
@@ -16,35 +16,41 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["specification", "samples", "reverse engineering"]
 ---
 
 # 3DS Max thumbnail
 
-No description yet.
+The small preview picture inside a `.max` scene file from 3D Studio MAX, now Autodesk 3ds Max. The scene itself is a 3D model; only the preview is a picture.
 
 ## How to recognise it
 
-Not recorded yet.
+A `.max` file is an OLE compound file, so it begins with `D0 CF 11 E0 A1 B1 1A E1`. TrID tells it from other compound files by stream names such as `ClassDirectory`, `DllDirectory`, `ClassData`, `Config` and `Scene`. No source describing where the preview is stored was found.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 3D Studio MAX 1.0 | 1996 | First version for Windows, a rewrite of the DOS 3D Studio | [Wikipedia](https://en.wikipedia.org/wiki/Autodesk_3ds_Max) |
+| 3D Studio MAX R2 | 1997 |  | [Wikipedia](https://en.wikipedia.org/wiki/Autodesk_3ds_Max) |
+| 3D Studio MAX R3 | 1999 |  | [Wikipedia](https://en.wikipedia.org/wiki/Autodesk_3ds_Max) |
+
+Later releases are listed on Wikipedia. Whether the preview changed between them was not found.
 
 ## What opens it
-
-No open reader for the full picture was found.
 
 | Program | What it does |
 |---|---|
 | XnView | preview only |
 
+No other reader for the preview was found.
+
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/Autodesk_3ds_Max>
+None found yet.
 
 ## Samples
 
@@ -54,11 +60,10 @@ None recorded yet.
 
 - 3D Studio MAX 1.0 (1996); Windows 32-bit; full program
 - Where: 3D Studio MAX 1.0 and 4.2 on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 
-None recorded yet.
+- [3D Studio 2D shape](../0-9/3d-studio-2d-shape.md): from the older DOS 3D Studio
 
 ## Technical specification
 
@@ -73,3 +78,5 @@ None recorded yet.
 - Date: <https://en.wikipedia.org/wiki/Autodesk_3ds_Max>
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 16
 - <https://archive.org/details/3dsmax1>
+- [Wikipedia: Compound File Binary Format](https://en.wikipedia.org/wiki/Compound_File_Binary_Format)
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `3D Studio Max Scene`, made from 1,093 files

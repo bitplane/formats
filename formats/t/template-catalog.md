@@ -57,6 +57,7 @@ None found yet.
 - <https://discmaster.textfiles.com/browse/33975/PCPRO_1295.ISO/pfs/template.lib> → *.TCT
 - <https://discmaster.textfiles.com/browse/29636/ibm0180-0189/ibm0189.tar/ibm0189/BMW-3.ZIP/CATALOG.LIB>
 - <https://discmaster.textfiles.com/browse/30007/wbiz0230-0239/wbiz0239.tar/wbiz0239> → WPFSPUB*.ZIP (see WPFSPUB2.ZIP/TEMPLATE.PPK)
+- [dexvert samples: templateCatalogSpinnaker](https://sembiance.com/fileFormatSamples/archive/templateCatalogSpinnaker/)
 
 ## Original software
 

@@ -56,7 +56,7 @@ Not all of these have been checked against the table above.
 
 ### More links
 
-- [Pixie information web page](https://web.archive.org/web/20030202192556/<http://www.bhresearch.co.uk/Java/Pixie/PixiInfo.htm)> (from archive.org)
+- [Pixie information web page](https://web.archive.org/web/20030202192556/http://www.bhresearch.co.uk/Java/Pixie/PixiInfo.htm) (from archive.org)
 
 ## Samples
 

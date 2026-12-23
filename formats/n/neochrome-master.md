@@ -65,6 +65,7 @@ Not all of these have been checked against the table above.
 ## Samples
 
 - [RECOIL formats](http://recoil.sourceforge.net/formats.html) → examples.zip → FISH.neo
+- [dexvert samples: neochrome](https://sembiance.com/fileFormatSamples/image/neochrome/)
 
 ## Original software
 

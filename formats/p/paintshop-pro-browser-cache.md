@@ -66,7 +66,7 @@ Not all of these have been checked against the table above.
 
 ## Samples
 
-None recorded yet.
+- [dexvert samples: paintShopProBrowserCache](https://sembiance.com/fileFormatSamples/archive/paintShopProBrowserCache/)
 
 ## Original software
 

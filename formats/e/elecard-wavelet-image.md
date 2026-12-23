@@ -54,7 +54,7 @@ Not all of these have been checked against the table above.
 
 ### More links
 
-- [Elecard Wavelet Image Compressor website (2001 archive)](https://web.archive.org/web/20010617193348/<http://www.elecard.com/products/wavelet.shtml)>
+- [Elecard Wavelet Image Compressor website (2001 archive)](https://web.archive.org/web/20010617193348/http://www.elecard.com/products/wavelet.shtml)
 - [Elecard website](https://www.elecard.com/)
 
 ## Samples

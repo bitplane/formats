@@ -55,6 +55,7 @@ Not all of these have been checked against the table above.
 ## Samples
 
 - <http://cd.textfiles.com/geminiatari/FILES/GRAPHICS/UTILITY/ANIMATIC/> → *.FLM
+- [dexvert samples: animaticFilm](https://sembiance.com/fileFormatSamples/video/animaticFilm/)
 
 ## Original software
 

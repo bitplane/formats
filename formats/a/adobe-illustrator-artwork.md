@@ -91,8 +91,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [1992 Adobe Illustrator file format specification](https://web.archive.org/web/19970114021419/<http://www2.adobe.com/supportservice/devrelations/PDFS/TN/5007.AI_Spec_v3.0_Draft.pdf)>
-- [1998 Adobe Illustrator file format specification](https://web.archive.org/web/20010602222615/<http://partners.adobe.com/asn/developer/pdfs/tn/5007.AI7FileFormat.pdf)>
+- [1992 Adobe Illustrator file format specification](https://web.archive.org/web/19970114021419/http://www2.adobe.com/supportservice/devrelations/PDFS/TN/5007.AI_Spec_v3.0_Draft.pdf)
+- [1998 Adobe Illustrator file format specification](https://web.archive.org/web/20010602222615/http://partners.adobe.com/asn/developer/pdfs/tn/5007.AI7FileFormat.pdf)
 
 ### More links
 
@@ -101,7 +101,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Adobe Illustrator File Format Summary](https://www.fileformat.info/format/ai/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
 - [The Adobe Illustrator Story](http://vimeo.com/95415863) (video)
 - [Adobe Illustrator to HTML open-source script](http://ai2html.org/)
-- [Illustrator 9 PDF Compatibility](https://web.archive.org/web/20000815075652/<http://www.adobe.com/products/illustrator/keyfeature12.html)>
+- [Illustrator 9 PDF Compatibility](https://web.archive.org/web/20000815075652/http://www.adobe.com/products/illustrator/keyfeature12.html)
 - [Difference between an AI file and PDF](https://community.adobe.com/t5/illustrator-discussions/pdf-vs-ai/td-p/9710786)
 - [Support for Type 1 fonts dropped in 2023](https://helpx.adobe.com/fonts/kb/postscript-type-1-fonts-end-of-support.html)
 

@@ -52,7 +52,7 @@ Not all of these have been checked against the table above.
 - [AWBMTools](http://www.blackfiveservices.co.uk/awbmtools.shtml) - Has source code to read and write (some) v2 files
 - [Deark](http://entropymine.com/deark/)
 - [Tom's Editor](https://fileformats.archiveteam.org/wiki/Tom%27s_Editor)
-- [EPACoder 1.52](https://web.archive.org/web/20080203033307/<http://www.biosmods.com/download.php)>
+- [EPACoder 1.52](https://web.archive.org/web/20080203033307/http://www.biosmods.com/download.php)
 
 ## Documentation
 

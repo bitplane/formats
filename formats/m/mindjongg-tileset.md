@@ -56,8 +56,8 @@ Not all of these have been checked against the table above.
 
 Mindjongg with IPG support:
 - Mindjongg 6.0: [Twilight 63](https://archive.org/details/dvdrom-twilight-063) → Games/124/... (or  [at DiscMaster](https://discmaster.textfiles.com/browse/41776/TWILIGHT63B.ISO/Games/124))
-- [Mindjongg 6.2 (Wayback Machine archives)](https://web.archive.org/web/20051201000000*/<http://www.mindertech.com/product/mindjongg6.2.zip)>
-- [Mindjongg 7.0 (Wayback Machine archives)](https://web.archive.org/web/20120401000000*/<http://www.mindertech.com/product/mindjongg7.0.5.zip)>
+- [Mindjongg 6.2 (Wayback Machine archives)](https://web.archive.org/web/20051201000000*/http://www.mindertech.com/product/mindjongg6.2.zip)
+- [Mindjongg 7.0 (Wayback Machine archives)](https://web.archive.org/web/20120401000000*/http://www.mindertech.com/product/mindjongg7.0.5.zip)
 
 Other Mindjongg / Shanghai 97 (for reference):
 - Shanghai 97 v1.0: [Hot Shareware 35](https://archive.org/details/hot-shareware-cd35) → ficheros/9GAME/SH97_10.ZIP
@@ -72,7 +72,7 @@ Other:
 
 ### More links
 
-- [Archives of Minder Technology website](https://web.archive.org/web/20121001000000*/<http://www.mindertech.com/)>
+- [Archives of Minder Technology website](https://web.archive.org/web/20121001000000*/http://www.mindertech.com/)
 
 ## Samples
 

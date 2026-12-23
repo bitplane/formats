@@ -60,6 +60,7 @@ None found yet.
 - [Photo Clip Art 10,000](https://archive.org/details/photo-clip-art-10000) → Data/Photo Clip Art 10,000/thumbs.hta (GIF)
 - [PC Answers #87](https://archive.org/details/pc-answers-87) → graphics/HEMERA/INSTALL/THUMBS.HTA (PNG)
 - [PC Format issue 112](https://archive.org/details/pc-format-112_202204) → 101/Creative/PoGd63/INSTALL/THUMBS.HTA (PNG)
+- [dexvert samples: hemeraThumbnailsArchive](https://sembiance.com/fileFormatSamples/archive/hemeraThumbnailsArchive/)
 
 ## Original software
 

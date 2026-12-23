@@ -22,7 +22,7 @@ needs: ["date", "versions", "specification", "reverse engineering"]
 
 # PhotoSuite Project
 
-MGI PhotoSuite III is image processing software often bundled with digital cameras. (source: <https://web.archive.org/web/20000824081206fw_/http://www.mgisoft.com/photo/photosuite/whybuy.asp)> MGI sold the product to Roxio in 2001. (source: <https://www.cbc.ca/news/business/roxio-buys-mgi-software-for-51-7-million-1.276688)> DMSP is PhotoSuite’s native file format for edited photos and projects. (source: <https://help.corel.com/creator/nxt9/en/help/creator/PS_GettingStarted.088.3.html)>
+MGI PhotoSuite III is image processing software often bundled with digital cameras. (source: <https://web.archive.org/web/20000824081206fw_/http://www.mgisoft.com/photo/photosuite/whybuy.asp>) MGI sold the product to Roxio in 2001. (source: <https://www.cbc.ca/news/business/roxio-buys-mgi-software-for-51-7-million-1.276688>) DMSP is PhotoSuite’s native file format for edited photos and projects. (source: <https://help.corel.com/creator/nxt9/en/help/creator/PS_GettingStarted.088.3.html>)
 
 ## How to recognise it
 

@@ -66,14 +66,14 @@ Not all of these have been checked against the table above.
 ## Documentation
 
 - [FlashPix Format Specification Version 1.0](http://graphcomp.com/info/specs/livepicture/fpx.pdf)
-- [FlashPix Format Specification Version 1.0.2](https://web.archive.org/web/20030717200315/<http://www.ee.sunysb.edu:80/~cvl/ese558/sp2001/refdocs/FPX_SPEC.PDF)>
+- [FlashPix Format Specification Version 1.0.2](https://web.archive.org/web/20030717200315/http://www.ee.sunysb.edu:80/~cvl/ese558/sp2001/refdocs/FPX_SPEC.PDF)
 
 ### More links
 
 - [Wikipedia article](https://en.wikipedia.org/wiki/FlashPix)
 - [FlashPix Whitepaper 1996](https://www.w3.org/Graphics/FlashPix/FPwhite.pdf)
-- [Kodak FlashPix Home (archived)](https://web.archive.org/web/19970319181242/<http://www2.kodak.com/drgHome/productsTechnologies/FPX.shtml)>
-- [Kodak FlashPix Digital Learning Center (archived)](https://web.archive.org/web/19991013131517/<http://kodak.com/US/en/digital/flashPix/flashPixHome.shtml)>
+- [Kodak FlashPix Home (archived)](https://web.archive.org/web/19970319181242/http://www2.kodak.com/drgHome/productsTechnologies/FPX.shtml)
+- [Kodak FlashPix Digital Learning Center (archived)](https://web.archive.org/web/19991013131517/http://kodak.com/US/en/digital/flashPix/flashPixHome.shtml)
 - [FlashPix Interoperability Test Suite User's Manual](https://archive.org/details/manualzilla-id-5857833/mode/2up)
 - [ExifTool FlashPix Tags](https://exiftool.org/TagNames/FlashPix.html)
 

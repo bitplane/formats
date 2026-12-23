@@ -48,7 +48,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 If you know the password:
-- [Pick Ax](https://web.archive.org/web/20130120054532/<http://www.smalleranimals.com/pickaxe.htm)> - image viewer/converter (2013 archive from archive.org)
+- [Pick Ax](https://web.archive.org/web/20130120054532/http://www.smalleranimals.com/pickaxe.htm) - image viewer/converter (2013 archive from archive.org)
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
 - [ImgSource](http://www.smalleranimals.com/isource.htm) (Windows binary library)
 - [XnView](https://fileformats.archiveteam.org/wiki/XnView) (?)

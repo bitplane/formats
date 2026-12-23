@@ -83,10 +83,10 @@ QV Series cameras would capture images in a proprietary .CAM format. The CAM for
 ### Software & Samples
 
 - [Casio QV-Link v2.6 LK-12S Software](https://archive.org/details/casioqvlink2.6lk12s1998)
-- [TWAIN Drivers for Windows/Macintosh](https://web.archive.org/web/20011213230332/<http://world.casio.com/euro/qv/downloads/)>
-- [CAM2JPG Software (archived)](https://web.archive.org/web/20011215220651/<http://www2r.biglobe.ne.jp/~tascal/download/hpc/cam2jpg_e.htm)>
+- [TWAIN Drivers for Windows/Macintosh](https://web.archive.org/web/20011213230332/http://world.casio.com/euro/qv/downloads/)
+- [CAM2JPG Software (archived)](https://web.archive.org/web/20011215220651/http://www2r.biglobe.ne.jp/~tascal/download/hpc/cam2jpg_e.htm)
 - [source code for QVPlay software](http://www.asahi-net.or.jp/~xg2k-hys/index-e.html)
-- [Software for CASIO QV Series](https://web.archive.org/web/19990203091430/<http://hp.vector.co.jp/authors/VA008636/swindex.html)>
+- [Software for CASIO QV Series](https://web.archive.org/web/19990203091430/http://hp.vector.co.jp/authors/VA008636/swindex.html)
 - [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 
 ## Open questions and notes

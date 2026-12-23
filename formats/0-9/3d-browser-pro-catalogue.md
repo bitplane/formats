@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["document, catalogue or container"]
 extensions: ["obv"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Mootools"]
 first_released: "~2000"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["threeDBrowserProCatalogue"]
 opened_by: "closed program only"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "reverse engineering"]
 ---
 
 # 3D Browser Pro catalogue
 
-No description yet.
+A cache of thumbnails written by 3D Browser Pro, a Windows program from Mootools for looking through 3D models and pictures. The program is still sold, as 3DBrowser.
 
 ## How to recognise it
 
-Names other tools give it: `3D Browser Pro Catalogue`.
+The extension is `.obv`. dexvert matches it by a signature named `3D Browser Pro Catalogue`, but TrID's current definitions have no such entry and the bytes were not found.
 
 ## Versions and variants
 
@@ -36,13 +36,13 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| konvertor (run by dexvert, win7) | named in its format list, depth unknown |
+| Konvertor (closed) | named in its format list, depth unknown; dexvert uses it |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/main/SUPPORTED.md>
+None found yet.
 
 ## Samples
 
@@ -62,10 +62,12 @@ Not written yet.
 
 ## Open questions and notes
 
-- a thumbnail cache written by a program that is still sold (now 3D Photo Browser), not a picture format people exchange
+- It is a cache kept for the program's own use, not a picture format people exchange.
+- [FilExt](https://filext.com/file-extension/OBV) ties `.obv` to Autodesk 3ds Max; no support for that was found.
+- The Mootools help page cited by the survey is gone, and web searches found no description of the file.
 
 ## Sources
 
 - Date: no source
 - [dexvert: `src/format/image/threeDBrowserProCatalogue.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/threeDBrowserProCatalogue.js)
-- <https://www.mootools.com/en/software/3dbrowser/online-help/en/prooverview.htm>
+- [FilExt: OBV](https://filext.com/file-extension/OBV)

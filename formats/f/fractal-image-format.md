@@ -67,11 +67,11 @@ Not all of these have been checked against the table above.
 ### More links
 
 - [Fractal compression](https://en.wikipedia.org/wiki/Fractal_compression)
-- [(AltaMira) Fractal Technology (archived)](https://web.archive.org/web/19970403013947/<http://www.altamira-group.com/faq4.html)>
-- [Archived web page about discontinued Fractal Imager and Fractal Viewer products](https://web.archive.org/web/19980626190724/<http://www.iterated.com/products/fractalviewer.htm)>
+- [(AltaMira) Fractal Technology (archived)](https://web.archive.org/web/19970403013947/http://www.altamira-group.com/faq4.html)
+- [Archived web page about discontinued Fractal Imager and Fractal Viewer products](https://web.archive.org/web/19980626190724/http://www.iterated.com/products/fractalviewer.htm)
 - [Atlanta Journal Article about Iterated Systems](https://www.bizjournals.com/atlanta/stories/1999/04/12/focus11.html) (1999-04-12)
-- [Fractal Image Compression, American Scientist](https://web.archive.org/web/19971210205745/<http://www.sigmaxi.org:80/amsci/issues/Sciobs96/Sciobs96-09image.html)> (1996 Sept-Oct issue)
-- [Mathematics Awareness Week - April 1998](https://web.archive.org/web/20160831070652/<http://www.mathaware.org/mam/98/articles/theme.essay.html#Fractals)> - High-level explanation of technology behind the format.
+- [Fractal Image Compression, American Scientist](https://web.archive.org/web/19971210205745/http://www.sigmaxi.org:80/amsci/issues/Sciobs96/Sciobs96-09image.html) (1996 Sept-Oct issue)
+- [Mathematics Awareness Week - April 1998](https://web.archive.org/web/20160831070652/http://www.mathaware.org/mam/98/articles/theme.essay.html#Fractals) - High-level explanation of technology behind the format.
 
 ## Samples
 

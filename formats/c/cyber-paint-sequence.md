@@ -61,6 +61,7 @@ Not all of these have been checked against the table above.
 - <http://cd.textfiles.com/geminiatari/FILES/GRAPHICS/SEQ/>
 - Some files on [The Crawly Crypt Collection CD 2](http://cd.textfiles.com/crawlycrypt2/demos/), such as [jack.seq](http://cd.textfiles.com/crawlycrypt2/demos/jack/jack.seq)
 - [Atari ST Animations](http://www.randelshofer.ch/animations/atari.html) - Some of the animations are offered in SEQ format, such as [landscp.seq.zip](http://www.randelshofer.ch/animations/anims_atari/chris_harmon/atari/landscp.seq.zip)
+- [dexvert samples: cyberPaintSeq](https://sembiance.com/fileFormatSamples/video/cyberPaintSeq/)
 
 ## Original software
 

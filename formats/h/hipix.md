@@ -46,8 +46,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ### More links
 
-- [Archived copy of website](https://web.archive.org/web/20131014174846/<http://www.hipixpro.com/)>
-  - [Archived copy of hipix for Windows User Guide](https://web.archive.org/web/20120105140455/<http://www.hipixpro.com/pdf/hipix_user_guide_March_2011.pdf)> (PDF)
+- [Archived copy of website](https://web.archive.org/web/20131014174846/http://www.hipixpro.com/)
+  - [Archived copy of hipix for Windows User Guide](https://web.archive.org/web/20120105140455/http://www.hipixpro.com/pdf/hipix_user_guide_March_2011.pdf) (PDF)
 - [Press release from BusinessWire](https://www.businesswire.com/news/home/20101006005229/en/hipix%E2%84%A2--Radically-Reduces-Image-Size-New-Compression)
 
 ## Samples

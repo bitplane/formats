@@ -73,7 +73,7 @@ One way to get a version of GDAL which still has support, is to install FreeBSD 
 
 ## Documentation
 
-- [Intergraph Raster File Format](https://web.archive.org/web/20140903185431/<http://oreilly.com/www/centers/gff/formats/ingr/index.htm)> (from archive.org)
+- [Intergraph Raster File Format](https://web.archive.org/web/20140903185431/http://oreilly.com/www/centers/gff/formats/ingr/index.htm) (from archive.org)
 - Intergraph Raster File Format Reference (formerly at <ftp://ftp.intergraph.com/pub/bbs/scan/note/rffrgps.zip)>
 
 - Specification: <https://web.archive.org/web/20140903185431/http://oreilly.com/www/centers/gff/formats/ingr/index.htm>

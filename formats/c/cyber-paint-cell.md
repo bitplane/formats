@@ -83,7 +83,7 @@ Not all of these have been checked against the table above.
 ### More links
 
 - [Cyber Paint history](http://doudoroff.com/atari/cyberpaint.html)
-- [Cyber_Paint_Cell_file_format](https://web.archive.org/web/20191231150330/<http://www.atari-wiki.com/index.php/Cyber_Paint_Cell_file_format)>
+- [Cyber_Paint_Cell_file_format](https://web.archive.org/web/20191231150330/http://www.atari-wiki.com/index.php/Cyber_Paint_Cell_file_format)
 
 ## Samples
 

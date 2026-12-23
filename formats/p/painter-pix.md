@@ -22,7 +22,7 @@ needs: ["versions", "specification"]
 
 # Painter PIX
 
-Early [Painter](../p/painter-riff.md) software would create a "PREVIEW.PIX" file which contained a thumbnail of every file in the folder. (source: <http://forums.cgsociety.org/t/how-to-preview-painter-files/1017453/3)> This thumbnail would display when opening the file in Painter.
+Early [Painter](../p/painter-riff.md) software would create a "PREVIEW.PIX" file which contained a thumbnail of every file in the folder. (source: <http://forums.cgsociety.org/t/how-to-preview-painter-files/1017453/3>) This thumbnail would display when opening the file in Painter.
 
 ## How to recognise it
 

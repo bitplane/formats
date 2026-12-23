@@ -46,7 +46,7 @@ No open reader for the full picture was found.
 Not all of these have been checked against the table above.
 
 - [iView versions 2 & 3](https://macintoshgarden.org/apps/iview)
-- [Microsoft Expression Media 2 Trial](https://web.archive.org/web/20090822192047/<http://download.microsoft.com/download/4/7/B/47B6E0F3-EF66-4A38-AA36-3C6ECF690F36/Media_en.msi)>
+- [Microsoft Expression Media 2 Trial](https://web.archive.org/web/20090822192047/http://download.microsoft.com/download/4/7/B/47B6E0F3-EF66-4A38-AA36-3C6ECF690F36/Media_en.msi)
 
 ## Documentation
 

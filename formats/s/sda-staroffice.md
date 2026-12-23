@@ -54,7 +54,7 @@ None found yet.
 
 ## Samples
 
-None recorded yet.
+- [dexvert samples: starOfficeDraw](https://sembiance.com/fileFormatSamples/document/starOfficeDraw/)
 
 ## Original software
 

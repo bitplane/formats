@@ -63,7 +63,7 @@ Not all of these have been checked against the table above.
 - [XV Jumbo Patches](http://www.gregroelofs.com/greg_xv.html) (MAG/MKI) (need to manually enable MAG and MAKI support before compiling)
   - MAG/MKI support is from [xv310a-jp-extension-rev5.3.3.tar.gz](http://mirror.ancl.hawaii.edu/pub/FreeBSD/ports/local-distfiles/shige/xv/xv310a-jp-extension-rev5.3.3.tar.gz)
   - XV repositories that include this patch: <https://github.com/DavidGriffith/xv>, <https://github.com/edescourtis/xv>
-- [mag2png](https://web.archive.org/web/20130926202300/<http://www1.linkclub.or.jp/~zhidao/zlab/computing/mag2png.html)> → [mag2png-1.01.tgz](https://web.archive.org/web/20130926202300/<http://www1.linkclub.or.jp/~zhidao/zlab/computing/lib/mag2png-1.01.tgz)> (from archive.org) (MAG format only)
+- [mag2png](https://web.archive.org/web/20130926202300/http://www1.linkclub.or.jp/~zhidao/zlab/computing/mag2png.html) → [mag2png-1.01.tgz](https://web.archive.org/web/20130926202300/http://www1.linkclub.or.jp/~zhidao/zlab/computing/lib/mag2png-1.01.tgz) (from archive.org) (MAG format only)
 - <http://cd.textfiles.com/fujitsufree/vol04/DATA/MAGLREX/> - Appears to have source code (C + assembly) for a MAG/MKI decoder
 - [GV](http://www2h.biglobe.ne.jp/~tobita/gv/gv.htm) (old Windows binary; untested)
 - [Xee](http://xee.c3.cx/) (Macintosh commercial software; untested)

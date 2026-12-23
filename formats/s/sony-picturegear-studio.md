@@ -55,7 +55,7 @@ Not all of these have been checked against the table above.
 
 ### More links
 
-- [PictureGear Studio website (archived)](https://web.archive.org/web/20040717231722/<http://www.vaio.net/sonyvaio658.html)>
+- [PictureGear Studio website (archived)](https://web.archive.org/web/20040717231722/http://www.vaio.net/sonyvaio658.html)
 - [PictureGear Studio 1.0 manual](http://www.sonyclie.org/manuals/UX40-50/CLIE_application_manual/00_oth/pgs_00001.html)
 - [PictureGear Studio Vaio 2004 Advertisement](https://books.google.com/books?id=v10XGkrWKY4C&lpg=PA43&ots=ESLbykP0KG&dq=sony%20vaio%20picturegear%20studio&pg=PA43#v=onepage&q=picturegear%20studio&f=false)
 

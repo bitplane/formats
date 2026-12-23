@@ -62,6 +62,7 @@ None found yet.
 
 - [GALLRY.ZIP](http://cd.textfiles.com/gifgalaxy/PIC/GIFPROG/GALLRY.ZIP) → EXAMPLE*.GAL
 - <http://cd.textfiles.com/gifgalaxy/IMAGGALL/>
+- [dexvert samples: alchemyMindworksGallery](https://sembiance.com/fileFormatSamples/archive/alchemyMindworksGallery/)
 
 ## Original software
 

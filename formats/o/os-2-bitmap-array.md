@@ -62,6 +62,7 @@ Not all of these have been checked against the table above.
 - [MEMSZ128.ZIP](http://cd.textfiles.com/powerpakgold/OS2/MEMSZ128.ZIP) → MEMSIZE.BMP
 #### BA/CI
 - Refer to [OS/2 Icon](../o/os-2-icon.md).
+- [dexvert samples: os2BitmapArray](https://sembiance.com/fileFormatSamples/archive/os2BitmapArray/)
 
 ## Original software
 

@@ -56,6 +56,7 @@ Not all of these have been checked against the table above.
 ## Samples
 
 - [BIRD2.ANI](http://cd.textfiles.com/atarilibrary/atari_cd01/CYBER/DEMO.67/BIRD2.ANI)
+- [dexvert samples: neochromeAnimation](https://sembiance.com/fileFormatSamples/video/neochromeAnimation/)
 
 ## Original software
 

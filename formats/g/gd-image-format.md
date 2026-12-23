@@ -56,7 +56,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - GD/LibGD
-  - [GD 1.2](https://web.archive.org/web/19961201000000*/<http://www.boutell.com/gd/gd1.2.tar.Z)>, from the Wayback Machine
+  - [GD 1.2](https://web.archive.org/web/19961201000000*/http://www.boutell.com/gd/gd1.2.tar.Z), from the Wayback Machine
   - <https://ftp.mizar.org/packages/gd/> - Various versions
   - See the [LibGD website](https://libgd.github.io/pages/downloads.html) for the latest release.
   - [LibGD GitHub project](https://github.com/libgd/libgd)

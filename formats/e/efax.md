@@ -51,7 +51,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Current Version of eFax Messenger](https://www.efax.com/efax-help-center/efax-messenger/download-efax-messenger)
-- [Archived version of eFax v3 (Mac) & v4 (Windows)](https://web.archive.org/web/20171106091322/<https://www.efax.com/efax-help-center/efax-messenger/download-efax-messenger)>
+- [Archived version of eFax v3 (Mac) & v4 (Windows)](https://web.archive.org/web/20171106091322/https://www.efax.com/efax-help-center/efax-messenger/download-efax-messenger)
 
 ## Documentation
 

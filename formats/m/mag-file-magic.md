@@ -54,8 +54,8 @@ Not all of these have been checked against the table above.
 
 ### More links
 
-- [Westbrook Technologies - Products website (2001 archive)](https://web.archive.org/web/20010205142300/<http://filemagic.com/files/products.html)>
-- [Westbrook Technologies website (2013 archive)](https://web.archive.org/web/20131010060758/<http://www.westbrooktech.com/index.asp)>
+- [Westbrook Technologies - Products website (2001 archive)](https://web.archive.org/web/20010205142300/http://filemagic.com/files/products.html)
+- [Westbrook Technologies website (2013 archive)](https://web.archive.org/web/20131010060758/http://www.westbrooktech.com/index.asp)
 
 ## Samples
 

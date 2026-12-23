@@ -72,6 +72,7 @@ None found yet.
 
 - [Aztech's Super Games](https://archive.org/details/Aztechs_Super_Games_Aztech_New_Media_Corp_1994) → FOR_PC/*.{CAT,CIX}
 - [Masterclips - The Art of Business](https://archive.org/details/MasterClipsBusiness) → CATALOGS/
+- [dexvert samples: pixfolioCatalog](https://sembiance.com/fileFormatSamples/archive/pixfolioCatalog/)
 
 ## Original software
 

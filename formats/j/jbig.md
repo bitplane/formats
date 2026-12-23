@@ -1,7 +1,7 @@
 ---
 id: jbig
 name: "JBIG"
-also_known_as: []
+also_known_as: ["JBIG1", "T.82", "ISO/IEC 11544"]
 kinds: ["raster"]
 extensions: ["jbg", "jbig", "bie"]
 mime_types: []
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["jbig"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # JBIG
@@ -36,33 +36,33 @@ Names other tools give it: `JBIG raster bitmap`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| T.82 (ISO/IEC 11544) | March 1993 | The standard | [ITU](https://www.itu.int/rec/T-REC-T.82/en) |
+| T.85 | August 1995 | A profile for fax machines: a restricted set of options | [ITU](https://www.itu.int/rec/T-REC-T.85/en) |
+| T.85 amendments | October 1996, October 1997 | Changes to the fax profile, plus a correction in February 1997 | [ITU](https://www.itu.int/rec/T-REC-T.85/en) |
+| T.82 corrections | March 1995, March 2001 | Technical corrections | [ITU](https://www.itu.int/rec/T-REC-T.82/en) |
+
+[JBIG2](../j/jbig2.md) is a separate, later standard.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | Pillow plugin (third party) | reads, with conditions |
-| ImageMagick | reads and writes, with conditions |
-| netpbm jbigtopnm | decodes the picture |
 | wuimg | decodes the picture |
-| ImageMagick (via dexvert) | separate converter |
 | XnView | needs a closed or Windows-only part |
+| [JBIG-KIT](https://www.cl.cam.ac.uk/~mgk25/jbigkit/) (C, Markus Kuhn) | reads and writes: `jbig.c` handles nearly all of the standard but holds the whole picture in memory; `jbig85.c` does only the T.85 fax profile, a few lines at a time. Comes with command-line converters. Latest release 2.2, 2026-10-09 |
+| netpbm jbigtopnm | decodes the picture, with a fork of JBIG-KIT |
+| ImageMagick | reads and writes when built with JBIG-KIT |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [JBIG-KIT](http://www.cl.cam.ac.uk/~mgk25/jbigkit/): A free C library
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm) - Uses a fork of JBIG-KIT.
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick)
 
 ## Documentation
 
 - [ITU-T Rec. T.82](http://www.itu.int/rec/T-REC-T.82)
 - [ITU-T Rec. T.85](http://www.itu.int/rec/T-REC-T.85) - Defines a subformat ("application profile") of JBIG.
+- [JBIG-KIT revision history](https://www.cl.cam.ac.uk/~mgk25/jbigkit/CHANGES)
 
 ### More links
 
@@ -80,16 +80,22 @@ None recorded yet.
 
 ## Related formats
 
-- [JBIG2](../j/jbig2.md)
-- [TIFF-FX](../t/tiff-fx.md)
+- [JBIG2](../j/jbig2.md): the successor
+- [TIFF-FX](../t/tiff-fx.md): can hold JBIG data
+- [CCITT Group 4](../c/ccitt-group-4.md): the older fax compression it was measured against
 
 ## Technical specification
 
-Not written yet.
+- Pictures are coded with an adaptive arithmetic coder. It predicts each pixel from a small pattern ("template") of nearby pixels, and part of the template can move to suit the picture.
+- A file may be sequential, holding one layer from top to bottom, or progressive, holding a low-resolution layer first and then the data to sharpen it step by step.
+- Pictures can be split into stripes, and can have several bit planes. Grey pictures are usually Gray-coded first.
+- The standard does not say how to read several planes as colours, so grey and colour files depend on the program that wrote them.
+
+Sources: [Encyclopedia of Graphics File Formats](https://www.fileformat.info/mirror/egff/ch09_07.htm), [JBIG-KIT](https://www.cl.cam.ac.uk/~mgk25/jbigkit/), ArchiveTeam wiki.
 
 ## Open questions and notes
 
-None recorded yet.
+- The standard itself was not opened in this pass.
 
 ## Sources
 
@@ -98,3 +104,5 @@ None recorded yet.
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - [dexvert: `src/format/image/jbig.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/jbig.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 220
+- [JBIG-KIT home page](https://www.cl.cam.ac.uk/~mgk25/jbigkit/)
+- ITU-T [T.82](https://www.itu.int/rec/T-REC-T.82/en) and [T.85](https://www.itu.int/rec/T-REC-T.85/en) edition lists

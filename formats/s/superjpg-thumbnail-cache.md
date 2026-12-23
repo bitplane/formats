@@ -42,11 +42,12 @@ No open reader for the full picture was found.
 
 ### More links
 
-- [2004 archive of SuperJPG website](https://web.archive.org/web/20040614114038/<http://www.midnightblue.com/superjpg/index.htm)>
+- [2004 archive of SuperJPG website](https://web.archive.org/web/20040614114038/http://www.midnightblue.com/superjpg/index.htm)
 
 ## Samples
 
 - A web search for ["superjpg.tnc"](https://www.google.com/search?q=%22superjpg.tnc%22) should turn up some files.
+- [dexvert samples: superJPGThumbnailCache](https://sembiance.com/fileFormatSamples/archive/superJPGThumbnailCache/)
 
 ## Original software
 

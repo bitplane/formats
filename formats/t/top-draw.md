@@ -74,6 +74,7 @@ None found yet.
 - Some example files are included with the software. Installation or decompression may be necessary.
 - [dexvert samples: topDrawDrawing](https://sembiance.com/fileFormatSamples/image/topDrawDrawing/)
 - 5 on DiscMaster
+- [dexvert samples: topDrawShapes](https://sembiance.com/fileFormatSamples/archive/topDrawShapes/)
 
 ## Original software
 

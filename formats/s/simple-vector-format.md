@@ -63,7 +63,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-- [svflogo.svf](https://web.archive.org/web/20191229065220/<http://www.svf.org/svflogo.svf)>
+- [svflogo.svf](https://web.archive.org/web/20191229065220/http://www.svf.org/svflogo.svf)
 - [stocks.svf](http://www.softsource.com/svf/stocks.svf), [housepln.svf](http://www.softsource.com/svf/housepln.svf)
 - [dexvert samples: simpleVectorFormat](https://sembiance.com/fileFormatSamples/image/simpleVectorFormat/)
 

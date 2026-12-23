@@ -65,7 +65,7 @@ Not all of these have been checked against the table above.
 
 - [DjVu v3 Reference](http://www.djvu.org/docs/DjVu3Spec.djvu) (requires DjVu plug-in)
 - [DjVu 1999-04-29 (v2) Reference](http://sourceforge.net/p/djvu/djvulibre-git/ci/master/tree/doc/djvu2spec.djvu?format=raw) (requires DjVu plug-in)
-- [Secure DjVu Specification](http://web.archive.org/web/20130121032015/<http://www.celartem.com/product/doc/specs/sdjvuspec.djvu)> (requires DjVu plug-in)
+- [Secure DjVu Specification](http://web.archive.org/web/20130121032015/http://www.celartem.com/product/doc/specs/sdjvuspec.djvu) (requires DjVu plug-in)
 
 ### More links
 

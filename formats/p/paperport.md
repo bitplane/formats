@@ -22,7 +22,7 @@ needs: ["versions", "specification"]
 
 # PaperPort (MAX)
 
-PaperPort (MAX) is a proprietary image format used in early versions of the PaperPort document scanning and management software originally from Visioneer, then ScanSoft then Nuance Communications. In version 14 they switched to MAX files being read-only and to using the [PDF](https://fileformats.archiveteam.org/wiki/PDF) format instead (source: <http://supportcontent.nuance.com/paperport/14/doc/Getting_Started_Guide.pdf#page=16)>, making it possible to use standard tools with the files instead of being locked into proprietary tools from the original vendor.
+PaperPort (MAX) is a proprietary image format used in early versions of the PaperPort document scanning and management software originally from Visioneer, then ScanSoft then Nuance Communications. In version 14 they switched to MAX files being read-only and to using the [PDF](https://fileformats.archiveteam.org/wiki/PDF) format instead (source: <http://supportcontent.nuance.com/paperport/14/doc/Getting_Started_Guide.pdf#page=16>), making it possible to use standard tools with the files instead of being locked into proprietary tools from the original vendor.
 
 ## How to recognise it
 
@@ -33,7 +33,7 @@ Paperport MAX files begin with three bytes in ascii "`ViG`"
 - PaperPort 5-7 files begin with  `ViGEm`
 - PaperPort 8-12 files begin with  `ViGFk`
 
-In order to migrate from version 2 to 5-7 you need to first convert to version 3-4 using the utility included with the install. (source: <http://nuance.custhelp.com/app/answers/detail/a_id/1473/kw/MAX)>
+In order to migrate from version 2 to 5-7 you need to first convert to version 3-4 using the utility included with the install. (source: <http://nuance.custhelp.com/app/answers/detail/a_id/1473/kw/MAX>)
 
 Names other tools give it: `PaperPort scanned document/image`, `Visioneer PaperPort`, `Archive: PaperPort`.
 

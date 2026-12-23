@@ -22,7 +22,7 @@ needs: ["versions", "specification", "samples", "reverse engineering"]
 
 # STiNG
 
-The STiNG file format was developed by Iterated Systems to provide resolution-on-demand images. Image resolution can be specified at the time of output. A still image format which combines fractal encoding with wavelet compression. (source: <https://books.google.com/books?id=Rfch7R2SmMEC&lpg=PA10&ots=EXLvliATAy&dq=STiNG&pg=PA10)> (source: <https://www.bizjournals.com/atlanta/stories/1998/08/31/newscolumn7.html)> (source: <https://en.wikipedia.org/wiki/Genuine_Fractals)> (source: <https://www.latimes.com/archives/la-xpm-1998-dec-14-fi-53860-story.html)> Purchased by OnOne Software in 2005. (source: <https://web.archive.org/web/20090124133324/http://www.ononesoftware.com/downloads/pdf/eval_guide_GenuineFractals5.pdf)>
+The STiNG file format was developed by Iterated Systems to provide resolution-on-demand images. Image resolution can be specified at the time of output. A still image format which combines fractal encoding with wavelet compression. (source: <https://books.google.com/books?id=Rfch7R2SmMEC&lpg=PA10&ots=EXLvliATAy&dq=STiNG&pg=PA10>) (source: <https://www.bizjournals.com/atlanta/stories/1998/08/31/newscolumn7.html>) (source: <https://en.wikipedia.org/wiki/Genuine_Fractals>) (source: <https://www.latimes.com/archives/la-xpm-1998-dec-14-fi-53860-story.html>) Purchased by OnOne Software in 2005. (source: <https://web.archive.org/web/20090124133324/http://www.ononesoftware.com/downloads/pdf/eval_guide_GenuineFractals5.pdf>)
 
 ## How to recognise it
 
@@ -46,7 +46,7 @@ This comes from an independent secondary source. No files have been opened to te
 
 Not all of these have been checked against the table above.
 
-- [Genuine Fractals Readers](https://web.archive.org/web/20061005090303/<http://www.ononesoftware.com/download.php)>
+- [Genuine Fractals Readers](https://web.archive.org/web/20061005090303/http://www.ononesoftware.com/download.php)
 
 ## Documentation
 

@@ -52,7 +52,7 @@ Not all of these have been checked against the table above.
 
 ### More links
 
-- [Pixel Studio website](https://web.archive.org/web/20061018184300/<http://www.filestream.com/pixelstudio/)> (2006 archive)
+- [Pixel Studio website](https://web.archive.org/web/20061018184300/http://www.filestream.com/pixelstudio/) (2006 archive)
 - [FileStream website](http://www.filestream.com/)
 
 ## Samples

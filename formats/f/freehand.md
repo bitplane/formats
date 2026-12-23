@@ -78,7 +78,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Wikipedia article](https://en.wikipedia.org/wiki/Adobe_FreeHand)
 - [File extensions itemized](http://www.file-extensions.org/adobe-freehand-mx-file-extensions)
-- [Discussion of file format specs, or lack of same (archived)](https://web.archive.org/web/20151028155956/<https://forums.adobe.com/thread/115280)>
+- [Discussion of file format specs, or lack of same (archived)](https://web.archive.org/web/20151028155956/https://forums.adobe.com/thread/115280)
 - [More discussion of FreeHand files](https://groups.google.com/forum/#!topic/macromedia.freehand/g6bGwP-YYks)
 
 ## Samples

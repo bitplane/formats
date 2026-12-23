@@ -54,7 +54,7 @@ Not all of these have been checked against the table above.
 #### Old format
 
 - [Photoshop File Formats Specification V6.0 Release 2](ftp://ftp.buerliag.ch/pub/Documentation/Adobe/Photoshop/ps6ffspecsv2.pdf)
-- [Photoshop Brushes (ABR) Specification](https://web.archive.org/web/20140107211448/<http://0xfeedface.org/~shawn/graphics/photoshop/abr/abr-spec.htm)> (from archive.org)
+- [Photoshop Brushes (ABR) Specification](https://web.archive.org/web/20140107211448/http://0xfeedface.org/~shawn/graphics/photoshop/abr/abr-spec.htm) (from archive.org)
 
 #### New format
 

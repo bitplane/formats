@@ -22,7 +22,7 @@ needs: ["versions", "specification", "samples", "reverse engineering"]
 
 # Serif PhotoPlus
 
-PhotoPlus released by Serif was a Windows raster graphic editing software. (source: <https://en.wikipedia.org/wiki/Serif_PhotoPlus)> PhotoPlus's native file format was .SPP. (source: <https://community.serif.com/appresources/hpx6/tutorials/en-gb/photoplus.htm#help/exporting_to_another_file_format.htm)> (source: <https://web.archive.org/web/20071110025617/http://www.serif.com/community/pdfs/PhotoPlus5.pdf)> Serif replaced the software with the new [Affinity](../a/affinity-photo.md) software line which is incompatible with "Plus" formats. (source: <https://forum.affinity.serif.com/index.php?/topic/29606-affinity-does-not-read-or-understand-native-photoplus-spp-files/)> (source: <https://forum.affinity.serif.com/index.php?/topic/21473-open-drawplusphotoplus-files-and-export-to-smf/)>
+PhotoPlus released by Serif was a Windows raster graphic editing software. (source: <https://en.wikipedia.org/wiki/Serif_PhotoPlus>) PhotoPlus's native file format was .SPP. (source: <https://community.serif.com/appresources/hpx6/tutorials/en-gb/photoplus.htm#help/exporting_to_another_file_format.htm>) (source: <https://web.archive.org/web/20071110025617/http://www.serif.com/community/pdfs/PhotoPlus5.pdf>) Serif replaced the software with the new [Affinity](../a/affinity-photo.md) software line which is incompatible with "Plus" formats. (source: <https://forum.affinity.serif.com/index.php?/topic/29606-affinity-does-not-read-or-understand-native-photoplus-spp-files/>) (source: <https://forum.affinity.serif.com/index.php?/topic/21473-open-drawplusphotoplus-files-and-export-to-smf/>)
 
 ## How to recognise it
 
@@ -49,7 +49,7 @@ No open reader for the full picture was found.
 
 - [Serif PhotoPlus | Wikipedia](https://en.wikipedia.org/wiki/Seri_PhotoPlus)
 - [Serif PhotoPlusX4 DVD](https://archive.org/details/dvdrom-photoplus-x4)
-- [Serif PhotoPlus SE download](https://web.archive.org/web/20090527191614/<http://www.freeserifsoftware.com/software/photoplus/default.asp)>
+- [Serif PhotoPlus SE download](https://web.archive.org/web/20090527191614/http://www.freeserifsoftware.com/software/photoplus/default.asp)
 - [Sample Files](https://github.com/thorsted/pronom-research-week/tree/master/Serif/Samples/PhotoPlus)
 
 ## Samples

@@ -56,7 +56,7 @@ Not all of these have been checked against the table above.
 
 ### More links
 
-- [1997 archive of BRender web site](http://web.archive.org/web/19970524151531/<http://www.argonaut.com/brender/index.html)>
+- [1997 archive of BRender web site](http://web.archive.org/web/19970524151531/http://www.argonaut.com/brender/index.html)
 - [Argonaut Games](https://en.wikipedia.org/wiki/Argonaut_Games)
 
 ## Samples

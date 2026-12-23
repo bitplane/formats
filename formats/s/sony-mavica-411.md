@@ -53,7 +53,7 @@ Not all of these have been checked against the table above.
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
 - [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): 411toppm
 - [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [Javica](https://geocities.ws/mikeyshivas/javica.html) [2](http://web.archive.org/web/20021030171750/<http://www.geocities.com/siliconvalley/hills/3140/javica.html)>
+- [Javica](https://geocities.ws/mikeyshivas/javica.html) [2](http://web.archive.org/web/20021030171750/http://www.geocities.com/siliconvalley/hills/3140/javica.html)
 
 - [Sony Mavica 411 to PPM file converter](http://alumnus.caltech.edu/~sla/411toppm.html) (origin of Netpbm's 411toppm)
 
@@ -66,8 +66,8 @@ Not all of these have been checked against the table above.
 ## Samples
 
 - <http://www.asciipr0n.com/~drew/mavica/>
-- [Index containing .411 files](https://web.archive.org/web/20100613235658/<http://chem.wisc.edu/deptfiles/clc/MISC/new%20building%20pix/)>
-- [MVC-004S.411](https://web.archive.org/web/20180723030917/<https://edresources.wikispaces.com/file/view/MVC-004S.411)>
+- [Index containing .411 files](https://web.archive.org/web/20100613235658/http://chem.wisc.edu/deptfiles/clc/MISC/new%20building%20pix/)
+- [MVC-004S.411](https://web.archive.org/web/20180723030917/https://edresources.wikispaces.com/file/view/MVC-004S.411)
 - [dexvert samples: mavicaThumbnail](https://sembiance.com/fileFormatSamples/image/mavicaThumbnail/)
 
 ## Original software

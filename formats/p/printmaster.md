@@ -69,7 +69,7 @@ Not all of these have been checked against the table above.
 
 ## Samples
 
-- [PrintMaster 4 Card project sample](https://web.archive.org/web/19980505093924/<http://printmaster.com/images/gallery/freeseas/seastemp/vday4.car)>
+- [PrintMaster 4 Card project sample](https://web.archive.org/web/19980505093924/http://printmaster.com/images/gallery/freeseas/seastemp/vday4.car)
 - <http://cd.textfiles.com/swinnund/disk3/CLIPART/> → BOBPMGR?.EXE, KENSPM.EXE, MONEYPM.EXE, PEANUTS2.EXE, PM*.EXE, SYMBOLS.EXE ([Self-extracting ZIP](https://fileformats.archiveteam.org/wiki/Self-extracting_ZIP) format)
 - <http://cd.textfiles.com/somuch/smsharew/CLIPART/> → PM-*.ZIP
 - <http://www.page6.org/st_lib/standard/st0140.php>

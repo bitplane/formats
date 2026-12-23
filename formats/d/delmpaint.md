@@ -55,7 +55,7 @@ Not all of these have been checked against the table above.
 
 ## Samples
 
-None recorded yet.
+- [dexvert samples: delmPaint](https://sembiance.com/fileFormatSamples/image/delmPaint/)
 
 ## Original software
 

@@ -57,7 +57,7 @@ This comes from an independent secondary source. No files have been opened to te
 ### More links
 
 - [AutoSketch](https://en.wikipedia.org/wiki/AutoSketch)
-- [Special AutoSketch Version 2.1 for converting older SKD files to version 2.1 so they can be opened with AutoSketch 5 and later.](https://web.archive.org/web/20040528172325/<http://adeskftp.autodesk.com:80/prodsupp/retail/patches/sketch/sk_21fc.exe)>
+- [Special AutoSketch Version 2.1 for converting older SKD files to version 2.1 so they can be opened with AutoSketch 5 and later.](https://web.archive.org/web/20040528172325/http://adeskftp.autodesk.com:80/prodsupp/retail/patches/sketch/sk_21fc.exe)
 
 ## Samples
 

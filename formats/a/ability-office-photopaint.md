@@ -1,13 +1,13 @@
 ---
 id: ability-office-photopaint
 name: "Ability Office PhotoPaint"
-also_known_as: []
+also_known_as: ["APX"]
 kinds: ["raster"]
 extensions: ["apx"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "1994"
+platforms: ["Windows"]
+developers: ["Ability Plus Software"]
+first_released: "2000"
 date_basis: "sourced"
 registry_ids:
   just_solve: "Ability Office PhotoPaint"
@@ -16,15 +16,15 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["specification", "reverse engineering"]
 ---
 
 # Ability Office PhotoPaint
 
 Ability Office PhotoPaint (APX) is the native format of the PhotoPaint program in the Ability Office suite, though this program also supports some other, more widely-used formats. It is apparently a different program from [Corel Photo-Paint](../c/corel-photo-paint-image.md), though they both seem to be intended as replacements for [Adobe Photoshop](https://fileformats.archiveteam.org/wiki/Adobe_Photoshop), and support the [PSD](../p/psd.md) format among others.
 
-The format stores 24 bits per pixel (uncompressed?), so its files are bulky but include a large amount of information in a loss-free manner. It does not appear to be widely supported or documented, so your best bet when encountering such a file would be to obtain Ability Office (a 30-day trial version is downloadable) in order to load the file and save it out in a better-supported format.
+This page covers the current files, which begin `SD3S`. The older kind has its own page, [Ability Photopaint APX](../a/ability-photopaint-apx.md).
 
 ## How to recognise it
 
@@ -34,7 +34,10 @@ Ability PhotoPaint versions 2000-2002 headers have the ascii `MXPaint-NickAvrion
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Older files | 2000 to 2002 | Begin with `MXPaint-NickAvrionov`; see [Ability Photopaint APX](../a/ability-photopaint-apx.md) | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Ability_Office_PhotoPaint) |
+| Current files | by 2014 | Begin with `SD3S`. When the change came was not found | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Ability_Office_PhotoPaint) |
 
 ## What opens it
 
@@ -65,7 +68,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Ability Database](https://fileformats.archiveteam.org/wiki/Ability_Database)
 - [Ability Spreadsheet](https://fileformats.archiveteam.org/wiki/Ability_Spreadsheet)
 - [Ability Write](https://fileformats.archiveteam.org/wiki/Ability_Write)
-- Ability Photopaint APX
+- [Ability Photopaint APX](../a/ability-photopaint-apx.md): the older format with the same name and extension
 
 ## Technical specification
 
@@ -73,12 +76,14 @@ Not written yet.
 
 ## Open questions and notes
 
-- the wiki's current files begin "SD3S"
-- PNGCrushCS's Apx reader wants a 21-byte MXPaint signature, so it covers only the older files in the row "Ability Photopaint APX"
+- The survey gave 1994, from the wiki. Wikipedia says the suite was first released in 1995 and gained its image editor in 2000.
+- The wiki says the size of a one-colour test file suggests the picture is compressed. No description of the layout was found.
+- TrID's definition, made from 2 files, also looks for the text `MXLS`.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/Ability_Office_PhotoPaint>
+- Date: [Wikipedia: Ability Office](https://en.wikipedia.org/wiki/Ability_Office) (an image editing module was added in 2000)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Ability_Office_PhotoPaint), CC0
 - <https://reaconverter.com/convert/apx.html>
 - <https://archive.org/details/abilityoffice4>
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `Ability Office PhotoPaint bitmap`

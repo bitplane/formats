@@ -61,6 +61,7 @@ None found yet.
 - <https://discmaster.textfiles.com/browse/33975/PCPRO_1295.ISO/pfs/art1.lib> → *.CAT
 - <https://discmaster.textfiles.com/browse/30054/wbiz0700-0709/wbiz0704.tar/wbiz0704/BMW-3.ZIP/ARTCAT.LIB>
 - <https://discmaster.textfiles.com/browse/30007/wbiz0230-0239/wbiz0239.tar/wbiz0239> → WPFSPUB*.ZIP (see WPFSPUB2.ZIP/ART.PPK)
+- [dexvert samples: pictureCatalogSpinnaker](https://sembiance.com/fileFormatSamples/image/pictureCatalogSpinnaker/)
 
 ## Original software
 

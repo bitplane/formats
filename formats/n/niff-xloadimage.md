@@ -50,7 +50,7 @@ Not all of these have been checked against the table above.
 
 ### More links
 
-- [2008 archive of xloadimage website](https://web.archive.org/web/20081120124546/<http://www.frostbytes.com/~jimf/xloadimage.html)>
+- [2008 archive of xloadimage website](https://web.archive.org/web/20081120124546/http://www.frostbytes.com/~jimf/xloadimage.html)
 
 ## Samples
 

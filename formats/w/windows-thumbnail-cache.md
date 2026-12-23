@@ -70,7 +70,7 @@ Not all of these have been checked against the table above.
 
 ## Samples
 
-None recorded yet.
+- [dexvert samples: windowsThumbDB](https://sembiance.com/fileFormatSamples/archive/windowsThumbDB/)
 
 ## Original software
 

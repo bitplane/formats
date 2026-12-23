@@ -45,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ### More links
 
 - [SourceForge page](https://sourceforge.net/projects/epsilon-project/)
-- [Author's homepage](https://web.archive.org/web/20180910202252/<http://entropyware.info/)> (Russian)
+- [Author's homepage](https://web.archive.org/web/20180910202252/http://entropyware.info/) (Russian)
 - [GIS Raster benchmark](http://www.gaia-gis.it/raster_benchmark/)
 
 ## Samples

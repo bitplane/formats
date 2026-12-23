@@ -63,7 +63,7 @@ Not all of these have been checked against the table above.
 ### More links
 
 - [Wikipedia article](https://en.wikipedia.org/wiki/ECW_%2528file_format%2529)
-- [ECW Format (archived)](https://web.archive.org/web/20111110220520/<http://www.erdas.com/products/ecw/ecw/details.aspx)>
+- [ECW Format (archived)](https://web.archive.org/web/20111110220520/http://www.erdas.com/products/ecw/ecw/details.aspx)
 
 ## Samples
 

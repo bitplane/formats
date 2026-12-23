@@ -63,7 +63,7 @@ Not all of these have been checked against the table above.
 
 ### More links
 
-- [2002 archive of the LuraTech website](http://web.archive.org/web/20020124111936/<http://www.luratech.com/)>
+- [2002 archive of the LuraTech website](http://web.archive.org/web/20020124111936/http://www.luratech.com/)
 
 ## Samples
 

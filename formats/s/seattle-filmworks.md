@@ -26,7 +26,7 @@ Seattle FilmWorks, later renamed PhotoWorks, was a mail order film processing co
 
 There are at least three different SFW formats, and one PWP format. The are also at least two other related formats that don't directly contain images: .pwm and .alb.
 
-By 2003 PhotoWorks stopped using the SFW format. (source: <https://web.archive.org/web/20030403194535/http://www.photoworks.com/Support/FAQs/Default.aspx?FAQ=POD)>
+By 2003 PhotoWorks stopped using the SFW format. (source: <https://web.archive.org/web/20030403194535/http://www.photoworks.com/Support/FAQs/Default.aspx?FAQ=POD>)
 
 ## How to recognise it
 
@@ -61,11 +61,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Seattle FilmWorks v2.3 Mac/Windows](https://archive.org/details/photo-works-v-2.3)
-- [PhotoWorks Desktop software version 2.41 for Windows 95/98](https://web.archive.org/web/20000511205723/<http://www.photoworks.com/photoworks/software/PhotoworksDesktop.asp?circ=1)>
+- [PhotoWorks Desktop software version 2.41 for Windows 95/98](https://web.archive.org/web/20000511205723/http://www.photoworks.com/photoworks/software/PhotoworksDesktop.asp?circ=1)
 - [PhotoWorks DarkRoom](https://archive.org/details/photoworks-darkroom)
 - [jonesrh .sfw conversion portal](http://jonesrh.info/sfw/index.html) - Has information about conversion software
   - [sfwwhichfmt.c](http://jonesrh.info/sfw/sfwwhichfmt.c) - Utility to display information about SFW/PWP files.
-- [File format conversion software for Seattle FilmWorks products](https://web.archive.org/web/20130603014126/<http://www.lipman.org/software/sfw/)> → [sfwjpg-unix.tar](https://web.archive.org/web/20130603014126/<http://www.lipman.org/software/sfw/sfwjpg-unix.tar)> (from archive.org)
+- [File format conversion software for Seattle FilmWorks products](https://web.archive.org/web/20130603014126/http://www.lipman.org/software/sfw/) → [sfwjpg-unix.tar](https://web.archive.org/web/20130603014126/http://www.lipman.org/software/sfw/sfwjpg-unix.tar) (from archive.org)
   - [SFWJPG](http://www.joenord.com/apps/sfwjpg/) (Windows version of sfwjpg-unix.tar)
 - [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick)
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
@@ -77,7 +77,7 @@ Not all of these have been checked against the table above.
 
 - [jonesrh .sfw conversion portal](http://jonesrh.info/sfw/index.html)
 - [Seattle FilmWorks](https://en.wikipedia.org/wiki/Seattle_FilmWorks)
-- [PhotoWorks software FAQ (archived)](https://web.archive.org/web/20000511114258/<http://www.photoworks.com/support/faq/softwarefaq.asp)>
+- [PhotoWorks software FAQ (archived)](https://web.archive.org/web/20000511114258/http://www.photoworks.com/support/faq/softwarefaq.asp)
 
 ## Samples
 

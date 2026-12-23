@@ -22,11 +22,11 @@ needs: ["versions", "specification"]
 
 # Picture Publisher
 
-Picture Publisher is a discontinued graphics application from Micrografx who purchased the product from Astral in 1991 (source: <https://www.cbronline.com/news/micrografx_buys_astral_for_its_picture_publisher/)>, later purchased in 2001 by Corel (source: <https://web.archive.org/web/20030221152618/http://www3.corel.com/cgi-bin/gx.cgi/AppLogic+FTContentServer?pagename=Corel/PressRelease/Details&id=ZZZZ8DJU86T)>. After the acquisition by Corel, it was supported briefly, then quietly phased out in favor of [Corel Photo-Paint](../c/corel-photo-paint-image.md). This article is about its native raster graphics format which didn't exist until version 4. [CorelDRAW](../c/coreldraw.md) supports all 3 formats, but not in the latest 64bit versions (source: <http://product.corel.com/help/CorelDRAW/540223850/Main/EN/Documentation/wwhelp/wwhimpl/common/html/wwhelp.htm#href=CorelDRAW-Other-file-formats.html#4057796&single=true)>.
+Picture Publisher is a discontinued graphics application from Micrografx who purchased the product from Astral in 1991 (source: <https://www.cbronline.com/news/micrografx_buys_astral_for_its_picture_publisher/>), later purchased in 2001 by Corel (source: <https://web.archive.org/web/20030221152618/http://www3.corel.com/cgi-bin/gx.cgi/AppLogic+FTContentServer?pagename=Corel/PressRelease/Details&id=ZZZZ8DJU86T>). After the acquisition by Corel, it was supported briefly, then quietly phased out in favor of [Corel Photo-Paint](../c/corel-photo-paint-image.md). This article is about its native raster graphics format which didn't exist until version 4. [CorelDRAW](../c/coreldraw.md) supports all 3 formats, but not in the latest 64bit versions (source: <http://product.corel.com/help/CorelDRAW/540223850/Main/EN/Documentation/wwhelp/wwhimpl/common/html/wwhelp.htm#href=CorelDRAW-Other-file-formats.html#4057796&single=true>).
 
 ## How to recognise it
 
-- PP4 - Picture Publisher version 4 file headers begin with a similar sequence as [TIFF](../t/tiff.md)  `49 49 02 01`, and seem to have a TIFF marker later around byte 52. May be same format as MicroGrafx Crayola ART format (source: <https://archive.org/download/Crayola_Art_Studio_2_Micrografx_1995/Crayola%20Art%20Studio%202%20%28Micrografx%29%20%281995%29.ISO/FILES%2FBOARDW01.ART)>
+- PP4 - Picture Publisher version 4 file headers begin with a similar sequence as [TIFF](../t/tiff.md)  `49 49 02 01`, and seem to have a TIFF marker later around byte 52. May be same format as MicroGrafx Crayola ART format (source: <https://archive.org/download/Crayola_Art_Studio_2_Micrografx_1995/Crayola%20Art%20Studio%202%20%28Micrografx%29%20%281995%29.ISO/FILES%2FBOARDW01.ART>)
 - PP5 - Picture Publisher version 5 file headers begin with `50 50 55 42 49 49` or "PPUBII" in ASCII.
 - PPF - Picture Publisher version 6-10 files are based on [Microsoft Compound File](https://fileformats.archiveteam.org/wiki/Microsoft_Compound_File) format, with a "Contents" file within the container with the same format as PP5 files.
 
@@ -65,7 +65,7 @@ Not all of these have been checked against the table above.
 
 ### More links
 
-- [MicroGrafx Picture Publisher 10 (archived)](https://web.archive.org/web/20011205234314/<http://www.micrografx.com/mgxproducts/picturepublisher/prodinfo.asp)>
+- [MicroGrafx Picture Publisher 10 (archived)](https://web.archive.org/web/20011205234314/http://www.micrografx.com/mgxproducts/picturepublisher/prodinfo.asp)
 
 ## Samples
 

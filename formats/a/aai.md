@@ -1,12 +1,12 @@
 ---
 id: aai
 name: "AAI"
-also_known_as: []
+also_known_as: ["Dune AAI"]
 kinds: ["raster"]
 extensions: ["aai"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Dune HD media players"]
+developers: ["Dune HD"]
 first_released: "~2008"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["aai"]
 opened_by: "library"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: ["date"]
 ---
 
 # AAI
 
-AAI is a raster image file format associated with Dune HD media players. It is a simple uncompressed truecolor format, with support for alpha transparency.
+The picture format that Dune HD media players use internally. It is plain uncompressed 32-bit colour with transparency.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The file is 8 bytes longer than width × height × 4, with width and height from 1 to 2047, which is a usable check. The extension is `.aai`.
 
 ## Versions and variants
 
-None recorded yet.
+Only one version is known.
 
 ## What opens it
 
@@ -40,14 +40,12 @@ None recorded yet.
 | wuimg | decodes the picture |
 | ImageMagick (via dexvert) | separate converter |
 | tomsViewer (run by dexvert, win7) | another old program |
+| AAImageGen.exe (Windows, by Dune HD) | converts BMP, PNG, JPEG, PSD and others to AAI, and AAI to BMP |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
+### Also listed by the ArchiveTeam wiki
 
-Not all of these have been checked against the table above.
-
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick)
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
 - [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer)
 - [Dune Firmware Zone](http://dune-hd.com/firmware/misc/) → AAImageGen.exe
@@ -76,13 +74,13 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From Dune HD's own notes. All numbers are little-endian.
 
-What the ArchiveTeam wiki says:
+- 4 bytes: width
+- 4 bytes: height
+- width × height pixels of 4 bytes, uncompressed. ImageMagick reads the bytes as blue, green, red, alpha.
 
-### Format
-
-Files have an 8-byte header containing the width and height, followed by the image data.
+Alpha runs from 0 (clear) to 254 (solid); 255 is reserved and must not be written, so writers store 254 instead. The largest size is 2047 × 2047.
 
 ## Open questions and notes
 
@@ -93,3 +91,5 @@ None recorded yet.
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/AAI), CC0
 - [dexvert: `src/format/image/aai.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/aai.js)
+- [AAImageGen-README.txt](http://dune-hd.com/firmware/misc/AAImageGen-README.txt), Dune HD
+- [ImageMagick: `coders/aai.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/aai.c)

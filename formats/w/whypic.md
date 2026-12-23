@@ -52,7 +52,7 @@ Not all of these have been checked against the table above.
 
 - WhyPic
   - [Vector Software Pack for Win Gold](https://archive.org/details/VectorSoftwarePackforWinGold20000Titles) → (Disc 6) → WIN95/ART/GRAPHICS/CONV/WHYPIC11.LZH
-  - [WhyPic for OS/2 Warp (archived)](https://web.archive.org/web/20210525133949/<http://nyaos.org/VA009797/warp/whypic.html)> → ypc12os2r2.lzh (apparently an OS/2 port)
+  - [WhyPic for OS/2 Warp (archived)](https://web.archive.org/web/20210525133949/http://nyaos.org/VA009797/warp/whypic.html) → ypc12os2r2.lzh (apparently an OS/2 port)
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
 - [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 
@@ -62,7 +62,7 @@ Not all of these have been checked against the table above.
 
 ### More links
 
-- [2006 archive of the WhyPic website](https://web.archive.org/web/20060517003614/<http://www-lab25.kuee.kyoto-u.ac.jp/member/yamaji/freesoft.html)>
+- [2006 archive of the WhyPic website](https://web.archive.org/web/20060517003614/http://www-lab25.kuee.kyoto-u.ac.jp/member/yamaji/freesoft.html)
 
 ## Samples
 

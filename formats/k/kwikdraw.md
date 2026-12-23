@@ -62,14 +62,14 @@ Not all of these have been checked against the table above.
   - [v1.40](http://cd.textfiles.com/cica/cica9404/WIN3/DESKTOP/KDRAW140.ZIP)
   - [v2.02](http://cd.textfiles.com/cica/cica9608/disk2/DISC2/GRAPHICS/KDRAW202.ZIP)
   - [v3.01](http://cd.textfiles.com/pslv5nv09/WORDS/WIN/DRAWING/KDRAW301.ZIP) (also [here](https://www.sac.sk/download/graph/kdraw301.zip))
-  - v3.02 - May be downloaded from the [archived website](https://web.archive.org/web/20201026222917/<https://sites.google.com/site/pschimpf99/home/software/kwikdraw)>.
+  - v3.02 - May be downloaded from the [archived website](https://web.archive.org/web/20201026222917/https://sites.google.com/site/pschimpf99/home/software/kwikdraw).
 
 ## Documentation
 
 ### More links
 
 - [KwikDraw website](https://sites.google.com/site/pschimpf99/home-page-for-paul-h-schimpf/software-projects/kwikdraw)
-- [Archived copy of website](https://web.archive.org/web/20201026222917/<https://sites.google.com/site/pschimpf99/home/software/kwikdraw)>
+- [Archived copy of website](https://web.archive.org/web/20201026222917/https://sites.google.com/site/pschimpf99/home/software/kwikdraw)
 
 ## Samples
 

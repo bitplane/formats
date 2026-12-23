@@ -61,7 +61,7 @@ Not all of these have been checked against the table above.
 
 - [DevIL](https://en.wikipedia.org/wiki/DevIL)
 - [DevIL project at SourceForge](https://sourceforge.net/projects/openil/)
-- [2001 archive of DevIL website](https://web.archive.org/web/20010925214354/<http://www.imagelib.org/)>
+- [2001 archive of DevIL website](https://web.archive.org/web/20010925214354/http://www.imagelib.org/)
 
 ## Samples
 

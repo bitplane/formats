@@ -45,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 Not all of these have been checked against the table above.
 
-- [SpritePad](https://web.archive.org/web/20210122003513/<http://www.subchristsoftware.com/spritepadfree/index.htm)> (archived)
+- [SpritePad](https://web.archive.org/web/20210122003513/http://www.subchristsoftware.com/spritepadfree/index.htm) (archived)
 - [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation

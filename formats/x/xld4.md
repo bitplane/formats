@@ -67,6 +67,7 @@ Not all of these have been checked against the table above.
 
 - [XLD4_images.zip](https://sourceforge.net/p/recoil/bugs/14/attachment/XLD4_images.zip)
 - [dexvert samples: q4](https://sembiance.com/fileFormatSamples/image/q4/)
+- [dexvert samples: q4d](https://sembiance.com/fileFormatSamples/text/q4d/)
 
 ## Original software
 

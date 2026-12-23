@@ -46,9 +46,9 @@ This comes from reasoning only. No files have been opened to test it.
 
 ### More links
 
-- [Homepage (archived)](https://web.archive.org/web/20000901044635/<http://www.crtelco.com/~robertw/)>
-  - [Software](https://web.archive.org/web/20000901044635/<http://www.crtelco.com/~robertw/emptypic.zip)>
-  - [Sample file](https://web.archive.org/web/20000819042615im_/<http://www.crtelco.com/~robertw/bgrw1.gif)> (borderline NSFW)
+- [Homepage (archived)](https://web.archive.org/web/20000901044635/http://www.crtelco.com/~robertw/)
+  - [Software](https://web.archive.org/web/20000901044635/http://www.crtelco.com/~robertw/emptypic.zip)
+  - [Sample file](https://web.archive.org/web/20000819042615im_/http://www.crtelco.com/~robertw/bgrw1.gif) (borderline NSFW)
 
 ## Samples
 

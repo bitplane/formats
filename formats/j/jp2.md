@@ -16,8 +16,8 @@ registry_ids:
   loc: ["fdd000143"]
   dexvert: ["jpeg2000"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # JP2
@@ -46,11 +46,16 @@ Names other tools give it: `JPEG 2000`, `Mac JPEG 2000 bitmap (MacBinary)`, `JPE
 
 ## Versions and variants
 
-As PRONOM lists them:
+The standard is ISO/IEC 15444-1, which is also ITU-T T.800:
 
-| Name | Version | PRONOM |
-|---|---|---|
-| JP2 (JPEG 2000 part 1) | not given | [x-fmt/392](https://pronom.nationalarchives.gov.uk/x-fmt/392) |
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| First edition | 2000 | JP2 defined in Annex I | [Wikipedia](https://en.wikipedia.org/wiki/JPEG_2000) |
+| T.800 (2002) | August 2002 | Amendments 1–2 and corrections 1–4 merged in | [ITU](https://www.itu.int/rec/T-REC-T.800/en) |
+| Amendments 1–7 | 2005–2014 | Mostly new profiles: digital cinema (2005), broadcast; amendment 6 (2013) widened ICC profile support in JP2 | [ITU](https://www.itu.int/rec/T-REC-T.800/en) |
+| T.800 (2015), (2019), (2024) | November 2015, June 2019, July 2024 | Later editions; 2024 is the one in force | [ITU](https://www.itu.int/rec/T-REC-T.800/en) |
+
+PRONOM lists JP2 once, as [x-fmt/392](https://pronom.nationalarchives.gov.uk/x-fmt/392).
 
 ## What opens it
 
@@ -64,37 +69,22 @@ As PRONOM lists them:
 | ffmpeg | decodes the picture |
 | OIIO | decodes the picture |
 | wuimg | decodes the picture |
-| grk_decompress | separate converter |
-| iconvert | separate converter |
-| GIMP | separate converter |
-| ImageMagick (via dexvert) | separate converter |
 | XnView | needs a closed or Windows-only part |
-| noesis (run by dexvert, win7) | another old program |
-| paintDotNet (run by dexvert, win7) | another old program |
-| canvas (run by dexvert, win7) | another old program |
+| [OpenJPEG](https://github.com/uclouvain/openjpeg) (C, BSD) | reads and writes JP2 and bare codestreams; Pillow and many others use it. Its README now calls the project unmaintained; latest release 2.5.4, September 2025 |
+| Grok (grk_decompress) | reads; used by dexvert |
+| [jpylyzer](https://jpylyzer.openpreservation.org/) (Python) | does not show pictures: checks files against the standard and lists their properties. From version 2.2 also JPH files |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-See also [JPEG 2000](https://fileformats.archiveteam.org/wiki/JPEG_2000).
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [Jpylyzer](http://jpylyzer.openpreservation.org/): JP2 validator and property extractor
-Note also that the [jpylyzer manual](http://jpylyzer.openpreservation.org/userManual.html) includes a detailed breakdown of the JP2 format structure.
-- [Compute compression ratio for all JP2s in directory tree (shell script)](https://gist.github.com/bitsgalore/eeff2b7dd2e44a5f6195)
-- [RAIS Image Server: An IIIF-compliant, 100% open source tile server for JP2 images](https://github.com/uoregon-libraries/rais-image-server)
-
 ## Documentation
 
-- [ISO/IEC 15444-1 Annex I: JP2 file format syntax](http://old.jpeg.org/public/15444-1annexi.pdf)
 - [ITU-T Rec. T.800](http://www.itu.int/rec/T-REC-T.800/en) (not free to download)
 - [JPEG 2000 Committee Drafts](http://old.jpeg.org/jpeg2000/CDs15444.html) → [fcd15444-1.pdf](http://old.jpeg.org/public/fcd15444-1.pdf)
 - [Updated ICC profile support, bit depth  and resolution clarifications](http://www.itu.int/rec/T-REC-T.800-201303-P!Amd6/en) - 2013 amendment to the filespec that extends support of ICC profiles and clarifies use of resolution fields in JP2
 - [Updated ICC profile support, bit depth  and resolution clarifications](http://www.itscj.ipsj.or.jp/sc29/open/29view/29n12288t.doc) - August 2011 draft of above amendment (freely available)
 - [BIIF Profile for JPEG 2000](http://www.gwg.nga.mil/ntb/baseline/docs/bpj2k01/ISOJ2K_profile.pdf)
 - [JPEG 2000 Profile for the National Digital Newspaper Program](http://www.loc.gov/ndnp/guidelines/docs/NDNP_JP2HistNewsProfile.pdf) (NDNP Profile)
+- [Library of Congress: JP2](https://www.loc.gov/preservation/digital/formats/fdd/fdd000143.shtml)
 
 ### More links
 
@@ -122,15 +112,22 @@ None recorded yet.
 
 ## Related formats
 
-- [GeoJP2](../g/geojp2.md) is an extension of the JP2 format which allows one to include geospatial metadata in georeferenced JP2 images.
+- [JPEG 2000 codestream](../j/jpeg-2000-codestream.md): the picture data stored inside
+- [JPX](../j/jpx.md) and [JPM](../j/jpm.md): the extended formats, using the same box structure
+- [GeoJP2](../g/geojp2.md): a JP2 with map information added
 
 ## Technical specification
 
-Not written yet.
+From the [Library of Congress](https://www.loc.gov/preservation/digital/formats/fdd/fdd000143.shtml):
+
+- The file is a list of boxes, each with a length and a four-letter type, big-endian. The first box is the 12-byte signature.
+- A JP2 Header box gives the size, number of channels and bit depth, and a colour box. Colour is sRGB, sYCC or grey by number, or an embedded ICC profile. A palette box and a component mapping box are used for indexed pictures.
+- The picture is one [codestream](../j/jpeg-2000-codestream.md).
+- Optional boxes hold XML, UUID data and resolution.
 
 ## Open questions and notes
 
-None recorded yet.
+- The free Annex I copy that used to be on jpeg.org is gone (404).
 
 ## Sources
 
@@ -142,3 +139,6 @@ None recorded yet.
 - [oiio](https://github.com/AcademySoftwareFoundation/OpenImageIO)
 - [dexvert: `src/format/image/jpeg2000.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/jpeg2000.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 226
+- [ITU-T T.800 edition list](https://www.itu.int/rec/T-REC-T.800/en)
+- [OpenJPEG README](https://raw.githubusercontent.com/uclouvain/openjpeg/master/README.md) and [news](https://raw.githubusercontent.com/uclouvain/openjpeg/master/NEWS.md)
+- <https://jpylyzer.openpreservation.org/>

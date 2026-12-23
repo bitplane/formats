@@ -60,8 +60,8 @@ Not all of these have been checked against the table above.
 ### More links
 
 - [EVE website](https://bkhome.org/archive/eve/)
-- [Archived website (2001-07)](https://web.archive.org/web/20010721222105/<http://www.myeve.org/)>
-- [Archived website (2003-09)](https://web.archive.org/web/20030923141127/<http://www.goosee.com/)>
+- [Archived website (2001-07)](https://web.archive.org/web/20010721222105/http://www.myeve.org/)
+- [Archived website (2003-09)](https://web.archive.org/web/20030923141127/http://www.goosee.com/)
 - [Eve Web Edition website](https://bkhome.org/archive/goosee/evewe/)
 
 ## Samples

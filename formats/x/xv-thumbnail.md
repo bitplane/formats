@@ -68,7 +68,7 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-The format is described in a "THUMBNAIL FILE FORMAT" comment in the xvbrowse.c file from the XV source distribution (v3.10a, at least). (source: <https://github.com/ingowald/updated-xv/blob/master/xvbrowse.c#L4034)>
+The format is described in a "THUMBNAIL FILE FORMAT" comment in the xvbrowse.c file from the XV source distribution (v3.10a, at least). (source: <https://github.com/ingowald/updated-xv/blob/master/xvbrowse.c#L4034>)
 
 - Specification: <https://github.com/ingowald/updated-xv/blob/master/xvbrowse.c#L4034</ref>>
 

@@ -44,7 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 Not all of these have been checked against the table above.
 
-- [ZXpaintyONE](https://web.archive.org/web/20160507112745/<http://matt.west.co.tt/demoscene/zxpaintyone/)>
+- [ZXpaintyONE](https://web.archive.org/web/20160507112745/http://matt.west.co.tt/demoscene/zxpaintyone/)
 - [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation

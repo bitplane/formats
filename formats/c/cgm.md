@@ -69,7 +69,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 Not all of these have been checked against the table above.
 
-- [UniConvertor (archived)](https://web.archive.org/web/20161025233143/<https://sk1project.net/modules.php?name=Products&product=uniconvertor)>
+- [UniConvertor (archived)](https://web.archive.org/web/20161025233143/https://sk1project.net/modules.php?name=Products&product=uniconvertor)
 - [UniConvertor (current)](https://sk1project.net/uc2/)
 - [LibreOffice](https://www.libreoffice.org/)
 

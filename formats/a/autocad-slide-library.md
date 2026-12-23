@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: draft
-needs: ["date", "versions", "specification", "samples"]
+needs: ["date", "versions", "specification"]
 ---
 
 # AutoCAD Slide Library
@@ -60,7 +60,7 @@ Not all of these have been checked against the table above.
 
 ## Samples
 
-None recorded yet.
+- [dexvert samples: autoCADSlideLibrary](https://sembiance.com/fileFormatSamples/archive/autoCADSlideLibrary/)
 
 ## Original software
 

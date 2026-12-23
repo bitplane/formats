@@ -62,7 +62,7 @@ Not all of these have been checked against the table above.
 
 - [Format info from Psiconv](http://software.frodo.looijaard.name/psiconv/formats/MBM_File.html)
 - [Epoc32 File formats](http://www.koeniglich.de/epoc32_fileformats.txt)
-- [The MBM file format](https://web.archive.org/web/20080518193347/<http://www.newlc.com/article.php3?id_article=59)> (from archive.org)
+- [The MBM file format](https://web.archive.org/web/20080518193347/http://www.newlc.com/article.php3?id_article=59) (from archive.org)
 
 ### More links
 
@@ -77,6 +77,7 @@ Not all of these have been checked against the table above.
 - <http://cd.textfiles.com/psion/disk3/SPE_0003/WAL_0008/>
 - <http://www.pscience5.net/colouricons.htm> - Many MBM files are in the ZIP files here (and in the ZIP files inside the ZIP files).
 - [ColoredS5mboles.zip](http://www.pscience5.net/downloads/ColoredS5mboles.zip) → *.mbm ("exported MBM" format)
+- [dexvert samples: epocMBM](https://sembiance.com/fileFormatSamples/archive/epocMBM/)
 
 ## Original software
 

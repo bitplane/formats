@@ -57,7 +57,7 @@ Not all of these have been checked against the table above.
 ### More links
 
 - [Homepage](http://compression.ru/ds/) (Russian)
-- [BMF 2.0 (Apr 29, 2009)](https://web.archive.org/web/20160409222033/<http://encode.ru/threads/351-BMF-2-0-(Apr-29-2009))>
+- [BMF 2.0 (Apr 29, 2009)](https://web.archive.org/web/20160409222033/http://encode.ru/threads/351-BMF-2-0-(Apr-29-2009))
 - [Dmitry Shkarin](https://en.wikipedia.org/wiki/Dmitry_Shkarin)
 
 ## Samples

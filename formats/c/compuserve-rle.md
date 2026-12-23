@@ -68,7 +68,7 @@ Not all of these have been checked against the table above.
 
 ### More links
 
-- [CompuServe standard for RLE file format](http://staticweb.rasip.fer.hr/research/compress/algorithms_run-length_coding.htm#examples) ([archived](https://web.archive.org/web/20140721001738/<http://staticweb.rasip.fer.hr/research/compress/algorithms_run-length_coding.htm#examples))>
+- [CompuServe standard for RLE file format](http://staticweb.rasip.fer.hr/research/compress/algorithms_run-length_coding.htm#examples) ([archived](https://web.archive.org/web/20140721001738/http://staticweb.rasip.fer.hr/research/compress/algorithms_run-length_coding.htm#examples))
 - [Rediscovering Compuserve RLE Graphics](https://www.brutman.com/RLE/RLE_Graphics.html)
 
 ## Samples

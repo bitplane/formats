@@ -1,14 +1,14 @@
 ---
 id: abekas-yuv
 name: "Abekas YUV"
-also_known_as: []
+also_known_as: ["Diskus YUV"]
 kinds: ["raster"]
 extensions: ["yuv"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "~1983"
-date_basis: "unsourced estimate"
+platforms: ["Abekas A60 and A64 digital disk recorders"]
+developers: ["Abekas Video Systems"]
+first_released: "~1987"
+date_basis: "estimate, with a sourced limit of <=1987"
 registry_ids:
   just_solve: "Abekas YUV"
   pronom: []
@@ -16,43 +16,40 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # Abekas YUV
 
-Abekas YUV is a raster image file format. Images use the [YUV](../y/yuv.md) color space, and are subsampled.
+Raw frames from the Abekas A60 and A64, digital disk recorders used in television work in the 1980s. The file is the recorder's own data with no header, so the size has to be known. The colour is at half the resolution of the brightness.
 
-It is a [raw](../r/raw-bitmap.md) format, storing only the bitmap. It cannot be decoded unless you know, or can figure out, the image dimensions.
-
-Note that there are other YUV image formats that also use the .yuv extension. The Diskus YUV format is apparently the same as the Abekas one, using only raw data for the three color layers and no headers. Apparently "qcif format" is one label for a family of YUV formats, but the format of a particular file can vary in the size of each of the layers and whether they are interlaced or progressive. Quantel raw uncompressed YCbCr (QNT) is another format label.
+Other raw YUV files also use `.yuv`; see [YUV](../y/yuv.md).
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature or header. A full frame is 720 × 486 pixels on 525-line systems and 720 × 576 on 625-line systems, two bytes per pixel, so files of 699,840 or 829,440 bytes are likely.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 525 lines | 1987 | 720 × 486, in two fields of 243 lines | [Abekas manual](https://archive.decromancer.ca/bitsavers.org/pdf/abekas/Abekas_A60_A64_Digital_Disk_Recorder_Preliminary_Interface_Manual_Aug87.pdf) |
+| 625 lines | 1987 | 720 × 576, in two fields of 288 lines | as above |
+| SCSI form | 1987 | The same data with sync codes and line numbers added | as above |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| netpbm yuvtoppm | decodes the picture: the size must be given, as the file does not hold it |
+| netpbm yuvtoppm | decodes the picture; the size must be given |
+| netpbm ppmtoyuv | writes it |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): ppmtoyuv, yuvtoppm
-- [YUVTools](http://www.sunrayimage.com/yuvtools.html)
-
 ## Documentation
+
+- [Abekas A60/A64 Preliminary Interface Manual](https://archive.decromancer.ca/bitsavers.org/pdf/abekas/Abekas_A60_A64_Digital_Disk_Recorder_Preliminary_Interface_Manual_Aug87.pdf), August 1987, with example conversion programs in C
 
 ### More links
 
@@ -70,18 +67,22 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [YUV](../y/yuv.md): the general name for raw files of this kind
+- [Raw bitmap](../r/raw-bitmap.md)
 
 ## Technical specification
 
-Not written yet.
+From netpbm's ppmtoyuv page and the Abekas manual. Rows run from the top down and pixels from left to right. Every two pixels take four bytes: U, Y of the left pixel, V, Y of the right pixel. Y is offset by 16; U and V are centred on 128. The manual calls the sampling 4:2:2. Netpbm averages U and V over neighbouring pixels, with the left pixel of the pair counting double.
 
 ## Open questions and notes
 
-None recorded yet.
+- The manual gives `0x5A000` (368,640) bytes per field for 525 lines, which counts blanking lines, not only the 243 visible ones.
+- The survey's date of about 1983 had no source; the earliest found is the 1987 manual, which netpbm's program also credits.
 
 ## Sources
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Abekas_YUV), CC0
-- `sources/p3/netpbm/yuvtoppm.html` (survey file; public link needed)
+- [netpbm: yuvtoppm](https://netpbm.sourceforge.net/doc/yuvtoppm.html)
+- [netpbm: ppmtoyuv](https://netpbm.sourceforge.net/doc/ppmtoyuv.html)
+- [Abekas A60/A64 Preliminary Interface Manual, August 1987](https://archive.decromancer.ca/bitsavers.org/pdf/abekas/Abekas_A60_A64_Digital_Disk_Recorder_Preliminary_Interface_Manual_Aug87.pdf)

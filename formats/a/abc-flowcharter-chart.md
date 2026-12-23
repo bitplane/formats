@@ -1,14 +1,14 @@
 ---
 id: abc-flowcharter-chart
 name: "ABC FlowCharter chart"
-also_known_as: []
+also_known_as: ["Micrografx FlowCharter", "iGrafx FlowCharter"]
 kinds: ["vector"]
-extensions: ["af3"]
+extensions: ["af3", "abc", "af2", "aft", "afp", "afw"]
 mime_types: []
-platforms: ["Micrografx, Windows"]
-developers: []
+platforms: ["Windows"]
+developers: ["Micrografx", "iGrafx"]
 first_released: "~1994"
-date_basis: "unsourced estimate"
+date_basis: "estimate, with a sourced limit of <=1995"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,25 +16,51 @@ registry_ids:
   loc: []
   dexvert: ["abcFlowCharterChart"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "samples", "reverse engineering"]
 ---
 
 # ABC FlowCharter chart
 
-No description yet.
+Flowcharts from ABC FlowCharter, a Windows diagram program by Micrografx that later became iGrafx FlowCharter.
 
 ## How to recognise it
 
-Not recorded yet.
+From TrID's definitions:
+
+| Extension | What it is | Begins with |
+|---|---|---|
+| `af3` | chart | `00 18 00 4A 46 4F 00` |
+| `af3` | protected chart | `00 18 00 4A 46 4F 00 73 63 70 70` |
+| `aft` | template | `00 18 00 4A 46 4F 00` |
+| `afp` | shapes palette | `00 18 00 4A 46 4F` |
+| `afw` | workspace | `00 18 00 4A 46 4F 00 00 1B DE 2D` |
+| `abc` | document | `00 38 00 4A 46 4F` |
+
+`4A 46 4F` is `JFO` in ASCII.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 1 | by 1991 | Extension `.abc` | [iGrafx](https://doc.igrafx.com/docs/desktop-client/desktop-client-igrafx-cannot-open-an-abc-file), [Wikipedia](https://en.wikipedia.org/wiki/ABC_FlowCharter) |
+| 2 | not found | Extension `.af2` | [iGrafx](https://doc.igrafx.com/docs/desktop-client/desktop-client-igrafx-cannot-open-an-abc-file) |
+| 3 and 4 | 4.0 in 1995 | Extension `.af3` for both. Version 4 can still read version 1 files | as above |
+| 5 |  | Never released | as above |
+| 6 | not found | `.abc` used again for a new format; version 1 files can no longer be read | as above |
+| 7 | not found | Extension `.flo` | as above |
+| 8 on | not found | Extension `.igx`, as iGrafx | as above |
 
 ## What opens it
 
-No open reader for the full picture was found.
+| Program | What it does |
+|---|---|
+| iGrafx FlowCharter (closed, current) | reads `.af3`, says iGrafx's help, but not version 1 `.abc` |
+| ABC FlowCharter 4 (closed) | reads and writes `.af3`, and reads version 1 `.abc` |
+
+No open reader was found.
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
@@ -42,17 +68,16 @@ None found yet.
 
 ## Samples
 
-- TrID's definition was made from 20 files
+None recorded yet.
 
 ## Original software
 
 - ABC FlowCharter 4 (1995); Windows 16-bit; full program
 - Where: ABC FlowCharter 4 is on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 
-None recorded yet.
+- [ABC SnapGraphics graph](../a/abc-snapgraphics-graph.md): from the same maker, with a different header
 
 ## Technical specification
 
@@ -60,7 +85,8 @@ Not written yet.
 
 ## Open questions and notes
 
-- iGrafx's present software still opens .af3
+- The iGrafx page is the only source found for the list of versions and extensions.
+- Wikipedia gives 25 August 1989 as the release, but that is the day the trademark was filed.
 
 ## Sources
 
@@ -68,3 +94,5 @@ Not written yet.
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (ABC FlowCharter chart)
 - <https://archive.org/details/abc-flowcharter-4>
 - <https://doc.igrafx.com/docs/desktop-client/desktop-client-igrafx-cannot-open-an-abc-file>
+- [Wikipedia: ABC FlowCharter](https://en.wikipedia.org/wiki/ABC_FlowCharter)
+- [TrID definitions](https://mark0.net/soft-trid-e.html)

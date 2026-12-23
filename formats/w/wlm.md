@@ -57,8 +57,8 @@ Not all of these have been checked against the table above.
 ### More links
 
 - CompW website
-  - [2000 archive](https://web.archive.org/web/20000620182803/<http://www.paralelo.com.br/main.htm)>
-  - [2003 archive](https://web.archive.org/web/20030403015026/<http://www.paralelo.com.br/pt/solucoes/tecnologia/compw/index.htm)> (in Portuguese)
+  - [2000 archive](https://web.archive.org/web/20000620182803/http://www.paralelo.com.br/main.htm)
+  - [2003 archive](https://web.archive.org/web/20030403015026/http://www.paralelo.com.br/pt/solucoes/tecnologia/compw/index.htm) (in Portuguese)
 
 ## Samples
 

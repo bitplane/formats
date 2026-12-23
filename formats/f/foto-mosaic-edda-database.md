@@ -40,7 +40,7 @@ No open reader for the full picture was found.
 
 ### More links
 
-- [First website](https://web.archive.org/web/20041023064839/<http://www.sixdots.de/mosaik/en/)>
+- [First website](https://web.archive.org/web/20041023064839/http://www.sixdots.de/mosaik/en/)
 - [Second website](https://fmedda.com/en/home)
 
 ## Samples

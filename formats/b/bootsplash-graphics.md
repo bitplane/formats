@@ -60,7 +60,7 @@ Not all of these have been checked against the table above.
 
 ### More links
 
-- [www.bootsplash.org - Wayback Machine archives](https://web.archive.org/web/20060000000000*/<http://www.bootsplash.org/)>
+- [www.bootsplash.org - Wayback Machine archives](https://web.archive.org/web/20060000000000*/http://www.bootsplash.org/)
 
 ## Samples
 

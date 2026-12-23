@@ -68,14 +68,14 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-- [SCR screen format (archived)](https://web.archive.org/web/20180424204026/<http://www.zx-modules.de/fileformats/scrformat.html)>
+- [SCR screen format (archived)](https://web.archive.org/web/20180424204026/http://www.zx-modules.de/fileformats/scrformat.html)
 
 - Specification: <https://web.archive.org/web/20180424204026/http://www.zx-modules.de/fileformats/scrformat.html>
 
 ### More links
 
 - <http://www.worldofspectrum.org/faq/reference/formats.htm>
-- [Speccy Emulator File Formats](https://web.archive.org/web/20120330020033/<http://www.nvg.ntnu.no/sinclair/faq/fileform.html#SCR)> (from archive.org)
+- [Speccy Emulator File Formats](https://web.archive.org/web/20120330020033/http://www.nvg.ntnu.no/sinclair/faq/fileform.html#SCR) (from archive.org)
 - [ZX Spectrum computers from the 1980s to be made again in Beeston](http://www.nottinghampost.com/Retro-consoles-1980s-Beeston/story-25853247-detail/story.html)
 - [ZX Spectrum graphic modes (WikiPedia)](https://en.wikipedia.org/wiki/ZX_Spectrum_graphic_modes)
 

@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["vi"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Jovian Logic"]
 first_released: "<=1988"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["jovianLogicVI"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Jovian Logic VI
@@ -34,7 +34,7 @@ Names other tools give it: `Jovian Logic VI bitmap`, `deark: jovianvi`, `Jovian 
 
 ## Versions and variants
 
-None recorded yet.
+No versions are known. Eight picture types are; see the table below.
 
 ## What opens it
 
@@ -42,22 +42,14 @@ None recorded yet.
 |---|---|
 | deark | decodes the picture: marked experimental, from reverse engineering; unknown picture types refused |
 | XnView | named in its format list, depth unknown |
-| imageAlchemy (run by dexvert, dos) | another old program |
 | pv (run by dexvert, dos) | another old program |
+| Image Alchemy | reads it, according to dexvert and the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [Image Alchemy](https://fileformats.archiveteam.org/wiki/Image_Alchemy)
-- [deark](https://entropymine.com/deark/)
-
 ## Documentation
 
-None found yet.
+No published description was found. The layout below was worked out by deark's author.
 
 ## Samples
 
@@ -65,7 +57,7 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+Jovian Logic's own capture software was not found.
 
 ## Related formats
 
@@ -100,7 +92,8 @@ Multi-byte integers are little-endian. Offsets are in bytes, from the beginning 
 
 ## Open questions and notes
 
-None recorded yet.
+- The purpose of bytes 7–8 is unknown.
+- The survey's date limit (1988) comes from the ArchiveTeam wiki.
 
 ## Sources
 

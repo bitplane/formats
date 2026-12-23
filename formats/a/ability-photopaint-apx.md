@@ -1,14 +1,14 @@
 ---
 id: ability-photopaint-apx
 name: "Ability Photopaint APX"
-also_known_as: []
+also_known_as: ["MXPaint"]
 kinds: ["raster"]
 extensions: ["apx"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "~1997"
-date_basis: "unsourced estimate"
+platforms: ["Windows"]
+developers: ["Ability Plus Software"]
+first_released: "2000"
+date_basis: "estimate, with a sourced limit of <=2000"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,30 +16,32 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # Ability Photopaint APX
 
-No description yet.
+The older picture format of the Photopaint program in Ability Office, used by versions 2000 to 2002. It keeps layers and transparency. The signature names Nick Avrionov, author of MXPaint, the program it seems to come from.
 
 ## How to recognise it
 
-Not recorded yet.
+The first 21 bytes are one of two texts: `MXPaint-NickAvrionov` followed by a zero byte, or `MXPaintPro-NickAvrion`. The extension is `.apx`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| MXPaint | by 2000 | Signature `MXPaint-NickAvrionov` | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Ability_Office_PhotoPaint) |
+| MXPaintPro | not found | Signature `MXPaintPro-NickAvrion` | [PNGCrushCS](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Apx/ApxFile.cs) |
+| Newer files | not found | A different format that begins `SD3S`; see [Ability Office PhotoPaint](../a/ability-office-photopaint.md) | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Ability_Office_PhotoPaint) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: layout from: XnView's converter; layout taken from XnView's reader; two signature texts naming MXPaint's author; own claims: written files checked with XnView |
-| XnView | named in its format list, depth unknown |
-
-PNGCrushCS says its layout came from: XnView's converter.
+| XnView | named in its format list; PNGCrushCS found that its reader takes only the two older signatures |
+| PNGCrushCS (C#, LGPL-3.0, 2025-26) | reads and writes one flattened picture; its layout was worked out from XnView's converter |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -57,11 +59,21 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Ability Office PhotoPaint](../a/ability-office-photopaint.md): the newer format with the same extension
 
 ## Technical specification
 
-Not written yet.
+The only description is in PNGCrushCS, whose author worked it out from XnView's reader, not from documents. All numbers are little-endian 32-bit words.
+
+- 21 bytes: signature
+- 3 words, meaning unknown
+- 2 words, a and b; then skip a × b × 4 + 40 bytes
+- dots per inch, width, height, number of layers (0 is refused)
+- 2 words unknown, then 16 bytes skipped
+- for each layer: 4 words unknown, a length, that many bytes (the name), 3 words unknown
+- the picture: 4 bytes per pixel, uncompressed, in the order alpha, blue, green, red, with the bottom row first
+
+What the unknown words mean, and where the separate layers are kept, was not found.
 
 ## Open questions and notes
 
@@ -72,3 +84,4 @@ None recorded yet.
 - Date: no source
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Apx`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Apx)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 25
+- [ArchiveTeam wiki: Ability Office PhotoPaint](https://fileformats.archiveteam.org/wiki/Ability_Office_PhotoPaint)

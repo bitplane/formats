@@ -52,7 +52,7 @@ None found yet.
 
 ## Samples
 
-None recorded yet.
+- [dexvert samples: apStar](https://sembiance.com/fileFormatSamples/image/apStar/)
 
 ## Original software
 

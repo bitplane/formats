@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["texture"]
 extensions: ["ace"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Kuju Entertainment", "Microsoft"]
 first_released: "2001"
 date_basis: "sourced"
 registry_ids:
@@ -16,34 +16,37 @@ registry_ids:
   loc: []
   dexvert: ["aceTexture"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # ACE texture (Microsoft Train Simulator)
 
-No description yet.
+The texture format of Microsoft Train Simulator (2001), made by Kuju Entertainment. The open source simulator Open Rails uses the same files.
 
 ## How to recognise it
 
-Not recorded yet.
+The file begins with `SIMISA@@@@@@@@@@` when it is not compressed, or `SIMISA@F`, four more bytes and `@@@@` when it is. After that, unpacked, comes `01 00 00 00`. The extension is `.ace`, which is also used by ACE archives and by [Aces200](../a/aces200.md) pictures.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| `SIMISA@@` | 2001 | Not compressed | [Open Rails](https://raw.githubusercontent.com/openrails/openrails/master/Source/Orts.Formats.Msts/AceFile.cs) |
+| `SIMISA@F` | 2001 | Everything after the header is compressed with zlib | as above |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Open Rails (C#, open source) | decodes the picture: the simulator's own texture loader |
+| Open Rails (C#, open source) | reads the pictures with mipmaps, masks and alpha; its table covers 16-bit colour, DXT1, DXT3 and DXT5 |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/Microsoft_Train_Simulator>
+- [Open Rails: `AceFile.cs`](https://github.com/openrails/openrails/blob/master/Source/Orts.Formats.Msts/AceFile.cs), a readable description of the layout
 
 ## Samples
 
@@ -51,7 +54,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Microsoft Train Simulator](https://en.wikipedia.org/wiki/Microsoft_Train_Simulator) (Windows, 2001) reads the files. What tool Kuju made them with was not found.
 
 ## Related formats
 
@@ -59,7 +62,16 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From Open Rails' loader. Numbers are little-endian.
+
+- 16 bytes: `SIMISA@@@@@@@@@@`, or `SIMISA@F`, a number the loader skips, and `@@@@`; in the second case a zlib stream holds the rest
+- 4 bytes: `01 00 00 00`
+- 4 bytes each: options, width, height, surface format, number of channels
+- 128 bytes the loader skips
+- for each channel: its size in bits and its type (mask, red, green, blue or alpha), 8 bytes each
+- a table of offsets, then the picture data
+
+Option `01` means mipmaps are present, and the picture must then be square with a side that is a power of two. Option `10` (hexadecimal) means the data is in the graphics card's own format, named by the surface format: `0E` BGR 565, `10` BGRA 5551, `11` BGRA 4444, `12` DXT1, `14` DXT3, `16` DXT5. Otherwise each row holds the channels one after another, 8 bits per sample, or 1 bit for a mask.
 
 ## Open questions and notes
 
@@ -68,5 +80,5 @@ None recorded yet.
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Microsoft_Train_Simulator>
-- `sources/p3/acefile.cs` (survey file; public link needed)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 18
+- [Open Rails: `AceFile.cs`](https://raw.githubusercontent.com/openrails/openrails/master/Source/Orts.Formats.Msts/AceFile.cs)

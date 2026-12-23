@@ -42,7 +42,7 @@ No open reader for the full picture was found.
 
 ### More links
 
-- [About Unified Color](https://web.archive.org/web/20130817103526/<http://www.unifiedcolor.com/about)> → Information sheets → ... (from archive.org)
+- [About Unified Color](https://web.archive.org/web/20130817103526/http://www.unifiedcolor.com/about) → Information sheets → ... (from archive.org)
   - [BEF Format](http://www.unifiedcolor.com/download/Unified_Color_BEF_format.pdf)
   - [HDR Expose](http://www.unifiedcolor.com/download/Unified_Color_HDR_Expose.pdf) - Confirms .bef file extension
 - [BEF (image format)](https://en.wikipedia.org/wiki/BEF_%28image_format%29)

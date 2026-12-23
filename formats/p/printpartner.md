@@ -58,6 +58,7 @@ None found yet.
 
 - Some of the files at <http://cd.textfiles.com/powerpakgold/GRAPHC_F/>, such as [PP_ANML1.ZIP](http://cd.textfiles.com/powerpakgold/GRAPHC_F/PP_ANML1.ZIP) - See the [index](http://cd.textfiles.com/powerpakgold/GRAPHC_F/DIRX.LST).
 - Some graphics are included with the PrintPartner software listed above.
+- [dexvert samples: printPartnerGraphics](https://sembiance.com/fileFormatSamples/archive/printPartnerGraphics/)
 
 ## Original software
 

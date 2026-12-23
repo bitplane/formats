@@ -22,7 +22,7 @@ needs: ["versions", "specification", "samples", "reverse engineering"]
 
 # TypeStyler
 
-TypeStyler is an extremely sophisticated yet simple and intuitive application that allows users to customize, manipulate and create special effects with any PostScript or TrueType font. (source: <https://web.archive.org/web/19961229115706/http://www.typestyler.com/)> Developed for the Macintosh by Ken Stillman (source: <https://www.facebook.com/photo?fbid=689264349659536&set=a.560349649217674)> from Strider Software (source: <http://typestyler.com/index.html)> (source: <https://www.huffpost.com/entry/the-long-haul_b_562055)> and distributed through Broderbund software for a time. Development slowed in late 1990's and re-developed in 2009 for Mac OS X (source: <https://www.macworld.com/article/218665/typestyler_11_sports_new_grunge_styles_better_documentation_lower_price.html)>
+TypeStyler is an extremely sophisticated yet simple and intuitive application that allows users to customize, manipulate and create special effects with any PostScript or TrueType font. (source: <https://web.archive.org/web/19961229115706/http://www.typestyler.com/>) Developed for the Macintosh by Ken Stillman (source: <https://www.facebook.com/photo?fbid=689264349659536&set=a.560349649217674>) from Strider Software (source: <http://typestyler.com/index.html>) (source: <https://www.huffpost.com/entry/the-long-haul_b_562055>) and distributed through Broderbund software for a time. Development slowed in late 1990's and re-developed in 2009 for Mac OS X (source: <https://www.macworld.com/article/218665/typestyler_11_sports_new_grunge_styles_better_documentation_lower_price.html>)
 
 ## How to recognise it
 
@@ -46,8 +46,8 @@ This comes from an independent secondary source. No files have been opened to te
 
 Not all of these have been checked against the table above.
 
-- [Last version of Typestyler 3.7.2](https://web.archive.org/web/20060621072553/<http://typestyler.com:80/downloads/TS3.7.2_Installer.hqx)>
-- [Typestyler 11.6](https://web.archive.org/web/20220408094842/<http://typestyler.com/download/TypeStyler_11.6.dmg.zip)>
+- [Last version of Typestyler 3.7.2](https://web.archive.org/web/20060621072553/http://typestyler.com:80/downloads/TS3.7.2_Installer.hqx)
+- [Typestyler 11.6](https://web.archive.org/web/20220408094842/http://typestyler.com/download/TypeStyler_11.6.dmg.zip)
 
 ## Documentation
 

@@ -63,8 +63,8 @@ Not all of these have been checked against the table above.
 - [FaceSaver File Format Summary](https://www.fileformat.info/format/face/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
 - [Some format description](http://www.textfiles.com/programming/FORMATS/face.pro)
 - [Promotional info](http://www.metron.com/FaceSaver/)
-- [1992 discussion about converting this format](https://web.archive.org/web/20151028075124/<http://www.graphicsgroups.com/1-graphics-misc/0ef8c095e2f6459a.htm)>
-- [Adding your face](https://web.archive.org/web/20050415105324/<http://plan9.bell-labs.com/wiki/plan9/Adding_your_face/index.html)>
+- [1992 discussion about converting this format](https://web.archive.org/web/20151028075124/http://www.graphicsgroups.com/1-graphics-misc/0ef8c095e2f6459a.htm)
+- [Adding your face](https://web.archive.org/web/20050415105324/http://plan9.bell-labs.com/wiki/plan9/Adding_your_face/index.html)
 - [fstopgm man page; Linux/Unix command to convert FaceSaver to PGM](http://netpbm.sourceforge.net/doc/fstopgm.html)
 
 ## Samples

@@ -57,7 +57,7 @@ Not all of these have been checked against the table above.
 
 ### More links
 
-- [Lightning Strike Information](https://web.archive.org/web/19970613234152/<http://www.infinop.com/nhtml/lsinfo.shtml)> (from archive.org)
+- [Lightning Strike Information](https://web.archive.org/web/19970613234152/http://www.infinop.com/nhtml/lsinfo.shtml) (from archive.org)
 - [A press release about the ActiveX control](http://www.thefreelibrary.com/Infinop,+Inc.+Announces+the+Lightning+Strike+Wavelet+Images+for...-a018572292)
 - Patents possibly related to this format: [WO1998040842A1](https://www.google.com/patents/WO1998040842A1)
 - [DSat - Decoding a 1990s file format](https://dsat.igada.de/) ...

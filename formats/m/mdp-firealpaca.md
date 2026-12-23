@@ -55,7 +55,7 @@ This comes from the tool's own source, documentation or format list. No files ha
   - [PGN Inc.](https://pgn.co.jp/) (Japanese)
 - [Medibang Paint](https://medibangpaint.com/en/)
 - [Firealpaca autosave turned off and now it's crashing nonstop?!](https://muut.com/i/everythingfirealpaca/general:firealpaca-autosave-turned)
-- [Some unofficial documentation on the format](https://web.archive.org/web/20211228023818/<https://um6ra1.blog.fc2.com/blog-entry-28.html)> (Japanese)
+- [Some unofficial documentation on the format](https://web.archive.org/web/20211228023818/https://um6ra1.blog.fc2.com/blog-entry-28.html) (Japanese)
 
 ## Samples
 

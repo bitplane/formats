@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["img"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["101 Clips"]
 first_released: "~1997"
-date_basis: "unsourced estimate"
+date_basis: "estimate, with a sourced limit of <=2004"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["oneOhOneClipsImage"]
 opened_by: "closed program only"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "reverse engineering"]
 ---
 
 # 101 Clips image
 
-No description yet.
+A clipboard picture saved by 101 Clips, a Windows program that keeps the last 30 things copied or captured, including screenshots and web graphics, and shows them as thumbnails.
 
 ## How to recognise it
 
-Not recorded yet.
+The extension is `.img`, which many unrelated formats share. The byte at offset 4 differs between files: dexvert's notes say 2 marks a screenshot and 3 a copied image. No signature was found.
 
 ## Versions and variants
 
@@ -36,23 +36,21 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| Konvertor | named in its format list, depth unknown: through dexvert |
+| Konvertor (closed) | named in its format list, depth unknown; dexvert uses it, and first sets the byte at offset 4 to 2 because Konvertor only accepts screenshots |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/main/SUPPORTED.md>
-- Notes: the header of an OLE presentation stream; the samples hold a Windows metafile from byte 40 on
+None found yet.
 
 ## Samples
 
 - [dexvert samples: oneOhOneClipsImage](https://sembiance.com/fileFormatSamples/image/oneOhOneClipsImage/)
-- 15 on the sample site
 
 ## Original software
 
-None recorded yet.
+- 101 Clips Pro, Windows, listed by Tucows in July 2004 ([archive.org](https://archive.org/details/tucows_370916_101_Clips_Pro))
 
 ## Related formats
 
@@ -64,9 +62,11 @@ Not written yet.
 
 ## Open questions and notes
 
-- callFunction removed: it only changes one byte and hands the file to Konvertor, a closed program
+- The survey noted that the header is that of an OLE presentation stream, with a Windows metafile from byte 40 on in the samples. No public source for this was found.
+- TrID's definitions have no entry for it, and the maker's site (101clips.com) did not answer.
 
 ## Sources
 
 - Date: no source
 - [dexvert: `src/format/image/oneOhOneClipsImage.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/oneOhOneClipsImage.js)
+- [101 Clips Pro on archive.org](https://archive.org/details/tucows_370916_101_Clips_Pro)

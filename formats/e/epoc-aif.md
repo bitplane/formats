@@ -58,6 +58,7 @@ None found yet.
 - <http://www.pscience5.net/colouricons.htm> → ColourIcons_*.zip
 - Some AIF files can be found on [this Psion CD](http://cd.textfiles.com/psion/disk1/).
 - [Icons-pack5.zip](http://theripper.uiwap.com/files/Icons-pack5.zip)
+- [dexvert samples: epocAIF](https://sembiance.com/fileFormatSamples/archive/epocAIF/)
 
 ## Original software
 

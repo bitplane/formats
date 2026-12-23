@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["jig", "sav"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Walter A. Kuhn"]
 first_released: "<=1993"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["jigsawPuzzle"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Jigsaw (Walter A. Kuhn)
@@ -38,7 +38,12 @@ Names other tools give it: `Jigsaw Puzzle`, `deark: jigsaw_wk`, `JIGSAW :jig:`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| `.jig` | by 1993 | The puzzle picture | ArchiveTeam wiki |
+| `.sav` | not given | The same, plus a saved game | ArchiveTeam wiki |
+
+Program versions found: 2.00, 2.14 and 2.17. Whether a version 1 existed isn't known.
 
 ## What opens it
 
@@ -49,20 +54,9 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- Jigsaw 2
-  - [JIGSAW20.ZIP](http://cd.textfiles.com/nightowl/nopv12/052A/JIGSAW20.ZIP) - v2.00
-  - [Pegasus Vol.3](https://archive.org/details/pegasusvol3) → Pegasus_Vol_3_CD1.iso → PEGASUS/WIN31/GAMES_2/JIGSAW21.ZIP - v2.14
-  - [WDR Computer Club Digital - CD 03/98](https://archive.org/details/cc-9803-2) → CC9803-2.BIN → SHARE/JIGSAW/JIGSAW20.ZIP - v2.17
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [deark](https://entropymine.com/deark/)
-
 ## Documentation
 
-None found yet.
+No document was found.
 
 ## Samples
 
@@ -73,19 +67,27 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+Jigsaw 2 for Windows 3.x, by Walter A. Kuhn. Whether it can make new .jig files is not known to us.
+
+- [JIGSAW20.ZIP](http://cd.textfiles.com/nightowl/nopv12/052A/JIGSAW20.ZIP), version 2.00
+- [Pegasus Vol. 3](https://archive.org/details/pegasusvol3), JIGSAW21.ZIP, version 2.14
+- [WDR Computer Club Digital CD 03/98](https://archive.org/details/cc-9803-2), JIGSAW20.ZIP, version 2.17
 
 ## Related formats
 
-None recorded yet.
+- [BMP](../b/bmp.md): the picture stored inside
+- [ART (AOL)](../a/art-aol-compressed-image.md): some files also begin with `JG`, but the format is unrelated
 
 ## Technical specification
 
-Not written yet.
+- Offset 0: a complete Windows BMP file whose first two bytes are `JG` instead of `BM`. Everything else about the picture is as in [BMP](../b/bmp.md).
+- After the end of the BMP (its size is the 32-bit number at offset 2): puzzle data, not described anywhere we found.
+
+To get the picture, change the first two bytes and cut the file at that size; deark does this.
 
 ## Open questions and notes
 
-None recorded yet.
+- The data after the BMP is unknown.
 
 ## Sources
 

@@ -54,8 +54,8 @@ Not all of these have been checked against the table above.
 ## Documentation
 
 - [FXG 2.0](https://sourceforge.net/adobe/flexsdk/wiki/FXG%202.0%20Specification/)
-- [FXG 2.0](https://web.archive.org/web/20111003025207/<http://opensource.adobe.com/wiki/display/flexsdk/FXG+2.0+Specification)> (from archive.org)
-- [FXG 1.0](https://web.archive.org/web/20111023160738/<http://opensource.adobe.com/wiki/display/flexsdk/FXG+1.0+Specification)> (from archive.org)
+- [FXG 2.0](https://web.archive.org/web/20111003025207/http://opensource.adobe.com/wiki/display/flexsdk/FXG+2.0+Specification) (from archive.org)
+- [FXG 1.0](https://web.archive.org/web/20111023160738/http://opensource.adobe.com/wiki/display/flexsdk/FXG+1.0+Specification) (from archive.org)
 
 ### More links
 

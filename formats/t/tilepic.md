@@ -53,18 +53,18 @@ Not all of these have been checked against the table above.
 - [TilePic reader](https://sourceforge.net/projects/tilepicreader/)
 
 The original TilePic software is open source, but we have not been able to locate a copy of it. It was once available at <ftp://elib.cs.berkeley.edu/pub/gis/tilepic.tar.gz>.
-- [Archive of the TilePic software web page](https://web.archive.org/web/20070822201638/<http://elib.cs.berkeley.edu/tilepic/download.html)>
+- [Archive of the TilePic software web page](https://web.archive.org/web/20070822201638/http://elib.cs.berkeley.edu/tilepic/download.html)
 
 ## Documentation
 
-- [tilepic file format man page](https://web.archive.org/web/20070503035834/<http://elib.cs.berkeley.edu/tilepic/tilepic.5.html)> (from archive.org)
+- [tilepic file format man page](https://web.archive.org/web/20070503035834/http://elib.cs.berkeley.edu/tilepic/tilepic.5.html) (from archive.org)
 
 - Specification: <https://web.archive.org/web/20070503035834/http://elib.cs.berkeley.edu/tilepic/tilepic.5.html>
 - Notes: tilepic(5) manual page
 
 ### More links
 
-- [Archive of TilePic website](https://web.archive.org/web/20070819041839/<http://elib.cs.berkeley.edu/tilepic/)>
+- [Archive of TilePic website](https://web.archive.org/web/20070819041839/http://elib.cs.berkeley.edu/tilepic/)
 - [TilePic: a file format for tiled hierarchical data](https://www.researchgate.net/publication/220924208_TilePic_a_file_format_for_tiled_hierarchical_data) - ResearchGate page about a paper about the format
 
 ## Samples

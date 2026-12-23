@@ -51,11 +51,11 @@ Not all of these have been checked against the table above.
 
 ### More links
 
-- [2001 archive of MonkeyLogo website](https://web.archive.org/web/20010205004000/<http://primatesys.com/monkeylogo.html)>
+- [2001 archive of MonkeyLogo website](https://web.archive.org/web/20010205004000/http://primatesys.com/monkeylogo.html)
 
 ## Samples
 
-- ["3000 logos for MonkeyLogo 0.1" (from archive.org)](https://web.archive.org/web/20010202075400/<http://palmnokia.tripod.com/primate.html)> → [3000demo.zip](http://palmnokia.tripod.com/3000demo.zip)
+- ["3000 logos for MonkeyLogo 0.1" (from archive.org)](https://web.archive.org/web/20010202075400/http://palmnokia.tripod.com/primate.html) → [3000demo.zip](http://palmnokia.tripod.com/3000demo.zip)
 
 ## Original software
 

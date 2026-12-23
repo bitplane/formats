@@ -52,7 +52,7 @@ Not all of these have been checked against the table above.
 
 ## Samples
 
-None recorded yet.
+- [dexvert samples: riffRDIB](https://sembiance.com/fileFormatSamples/archive/riffRDIB/)
 
 ## Original software
 

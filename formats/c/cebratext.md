@@ -46,7 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 Not all of these have been checked against the table above.
 
-- [CebraText](https://web.archive.org/web/20180330054702/<http://projects.lektrolab.com/microtel/technical_information.htm)>
+- [CebraText](https://web.archive.org/web/20180330054702/http://projects.lektrolab.com/microtel/technical_information.htm)
 - [abydos](http://snisurset.net/code/abydos/)
 
 ## Documentation

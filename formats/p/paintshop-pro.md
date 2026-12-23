@@ -118,10 +118,10 @@ What the ArchiveTeam wiki says:
 
 ### File format specs
 
-- [PSP file format specification v3](https://web.archive.org/web/20050712042055/<http://telegraphics.com.au/svn/pspformat/trunk/psp5spec.pdf)>
-- [PSP file format specification v4](https://web.archive.org/web/20220314151636/<http://telegraphics.com.au/svn/pspformat/trunk/psp6spec.pdf)>
-- [PSP file format specification v5](https://web.archive.org/web/20050712092409/<http://telegraphics.com.au/svn/pspformat/trunk/psp7spec.pdf)>
-- [PSP file format specification v6](https://web.archive.org/web/20220314151644/<http://telegraphics.com.au/svn/pspformat/trunk/psp8spec.pdf)>
+- [PSP file format specification v3](https://web.archive.org/web/20050712042055/http://telegraphics.com.au/svn/pspformat/trunk/psp5spec.pdf)
+- [PSP file format specification v4](https://web.archive.org/web/20220314151636/http://telegraphics.com.au/svn/pspformat/trunk/psp6spec.pdf)
+- [PSP file format specification v5](https://web.archive.org/web/20050712092409/http://telegraphics.com.au/svn/pspformat/trunk/psp7spec.pdf)
+- [PSP file format specification v6](https://web.archive.org/web/20220314151644/http://telegraphics.com.au/svn/pspformat/trunk/psp8spec.pdf)
 - [PSP file format specification v7](https://ftpmirror.your.org/pub/misc/ftp.corel.com/pub/documentation/PSP/PSP%20File%20Format%20Specification%207.pdf)
 - [PSP file format specification v8](https://ftpmirror.your.org/pub/misc/ftp.corel.com/pub/documentation/PSP/PSP%20File%20Format%20Specification%208.pdf.zip)
 

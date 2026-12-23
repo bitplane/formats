@@ -41,7 +41,7 @@ No open reader for the full picture was found.
 ### More links
 
 - [Gray Paint 2.0 software](https://archive.org/details/tucows_171527_Gray_Paint) from the Internet Archive and Tucows
-- [GrayPaint? 2.1 website](https://web.archive.org/web/20020202212637/<http://questions.hyperlink.cz/release.html#%23GrayPaint2)>, from archive.org
+- [GrayPaint? 2.1 website](https://web.archive.org/web/20020202212637/http://questions.hyperlink.cz/release.html#%23GrayPaint2), from archive.org
 - [GrayPaint 2.2.3 documentation in plain text](http://www.questions.cz/download/GrayPaint2.txt)
 - [Lemke GraphicConverter 9](https://www.lemkesoft.de/en/products/graphicconverter/key-features/import-and-export-formats/) claims to be able to import this format.
 

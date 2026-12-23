@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["shp"]
 mime_types: []
-platforms: ["3D Studio, DOS"]
-developers: []
+platforms: ["DOS"]
+developers: ["Autodesk", "Yost Group"]
 first_released: "~1990"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["threeDStudio2DShape"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # 3D Studio 2D shape
 
-No description yet.
+Outlines drawn in the 2D Shaper of the DOS version of Autodesk 3D Studio. The file holds polygons, not a picture with colours.
 
 ## How to recognise it
 
-Not recorded yet.
+TrID's definition, made from 24 files, looks for `2D 2D` (`--`) at offset 0 and two zero bytes at offset 4. That is short, so check the extension `.shp` too. [Shapefiles](../s/shapefile.md) also use `.shp`.
 
 ## Versions and variants
 
-None recorded yet.
+The kit's DOS releases were 1.0 (1990), 2.0 (1992), 3.0 (1993) and 4.0 (1994), by [Wikipedia](https://en.wikipedia.org/wiki/Autodesk_3ds_Max). Whether the shape file changed between them was not found.
 
 ## What opens it
 
@@ -48,16 +48,15 @@ None found yet.
 
 ## Samples
 
-- TrID's definition was made from 24 files
+None recorded yet.
 
 ## Original software
 
 - 3D Studio Release 3 (1993); DOS; full program
-- Best starting point available: a program that writes it
 
 ## Related formats
 
-None recorded yet.
+- [3DS Max thumbnail](../0-9/3ds-max-thumbnail.md): from the later Windows program
 
 ## Technical specification
 
@@ -65,8 +64,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- begins with "--"
-- polygons drawn in the 2D Shaper, not a picture with colours
+None recorded yet.
 
 ## Sources
 
@@ -75,3 +73,5 @@ Not written yet.
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (3D Studio Shape)
 - <https://www.nationalarchives.gov.uk/PRONOM/x-fmt/102>
 - <https://archive.org/details/3ds3studio>
+- [Wikipedia: Autodesk 3ds Max](https://en.wikipedia.org/wiki/Autodesk_3ds_Max)
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `3D Studio Shape`

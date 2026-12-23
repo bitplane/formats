@@ -22,7 +22,7 @@ needs: ["versions", "specification"]
 
 # Painter RIFF
 
-Painter is raster based painting software. Originally developed by the Fractal Design Corporation for the Macintosh. Later became part of the MetaCreations product line, then in the year 2000 was bought by Corel Corporation (source: <https://web.archive.org/web/20000510195949/http://www.corel.com/news/2000/april/april_10_2000.htm)> (source: <https://web.archive.org/web/20000815061733/http://www.metacreations.com/press/corel-meta.shtml)>. Creator Code `FSX3`
+Painter is raster based painting software. Originally developed by the Fractal Design Corporation for the Macintosh. Later became part of the MetaCreations product line, then in the year 2000 was bought by Corel Corporation (source: <https://web.archive.org/web/20000510195949/http://www.corel.com/news/2000/april/april_10_2000.htm>) (source: <https://web.archive.org/web/20000815061733/http://www.metacreations.com/press/corel-meta.shtml>). Creator Code `FSX3`
 
 ## How to recognise it
 
@@ -77,10 +77,10 @@ What the ArchiveTeam wiki says:
 
 ### File Information
 
-The RIFF file format is the native format for the Painter software. Format is similar to the Photoshop [PSD](../p/psd.md) format and can contain all edits, layers and transparency (source: <http://product.corel.com/help/Painter/540235477/707000/EN/Doc/wwhelp/wwhimpl/common/html/wwhelp.htm?context=Win&file=Choosing_a_file_format.html)>. Format was used by original Painter software in 1991 and is still in use today with Corel Painter 2020 (source: <http://product.corel.com/help/Painter/540219480/Main/EN/User-Guide/Corel-Painter-2020.pdf#page=116)>.
+The RIFF file format is the native format for the Painter software. Format is similar to the Photoshop [PSD](../p/psd.md) format and can contain all edits, layers and transparency (source: <http://product.corel.com/help/Painter/540235477/707000/EN/Doc/wwhelp/wwhimpl/common/html/wwhelp.htm?context=Win&file=Choosing_a_file_format.html>). Format was used by original Painter software in 1991 and is still in use today with Corel Painter 2020 (source: <http://product.corel.com/help/Painter/540219480/Main/EN/User-Guide/Corel-Painter-2020.pdf#page=116>).
 
-- The RIFF raster image format is not to be confused with the [Resource Interchange File Format](https://fileformats.archiveteam.org/wiki/RIFF) used by formats such as [WAV](https://fileformats.archiveteam.org/wiki/WAV) for [CorelDRAW](../c/coreldraw.md) (source: <https://de.wikipedia.org/wiki/Corel_Painter#Dateiformate)>.
-- The RIFF raster image format is also used for Painter Pattern and Nozzle image format (source: <https://archive.org/download/Painter_Classic_Z-PTC-C10-R-001_MetaCreations_1998/Painter%20Classic%20Z-PTC-C10-R-001%20MetaCreations%20%281998%29.iso/Documents%2FExchanging%20Files.pdf)>.
+- The RIFF raster image format is not to be confused with the [Resource Interchange File Format](https://fileformats.archiveteam.org/wiki/RIFF) used by formats such as [WAV](https://fileformats.archiveteam.org/wiki/WAV) for [CorelDRAW](../c/coreldraw.md) (source: <https://de.wikipedia.org/wiki/Corel_Painter#Dateiformate>).
+- The RIFF raster image format is also used for Painter Pattern and Nozzle image format (source: <https://archive.org/download/Painter_Classic_Z-PTC-C10-R-001_MetaCreations_1998/Painter%20Classic%20Z-PTC-C10-R-001%20MetaCreations%20%281998%29.iso/Documents%2FExchanging%20Files.pdf>).
 
 #### File Identification
 

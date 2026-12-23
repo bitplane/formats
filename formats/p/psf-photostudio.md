@@ -66,7 +66,7 @@ Not all of these have been checked against the table above.
 
 ### More links
 
-- [PhotoStudio FAQ](https://web.archive.org/web/20111118114851/<http://www.arcsoft.com/support/photostudio/faqs.html)> → "What is a PSF file?"
+- [PhotoStudio FAQ](https://web.archive.org/web/20111118114851/http://www.arcsoft.com/support/photostudio/faqs.html) → "What is a PSF file?"
 - [Trid PSF definition](https://github.com/digipres/digipres.github.io/blob/master/_sources/registries/trid/triddefs_xml/bitmap-psf.trid.xml)
 
 ## Samples

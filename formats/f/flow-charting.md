@@ -56,7 +56,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 Not all of these have been checked against the table above.
 
-- [FlowCharting Version 6 Demo link from Wayback Machine capture.](https://web.archive.org/web/20071011225729/<http://patton-patton.com/appprograms/Setup_Fc6Demo.EXE)>
+- [FlowCharting Version 6 Demo link from Wayback Machine capture.](https://web.archive.org/web/20071011225729/http://patton-patton.com/appprograms/Setup_Fc6Demo.EXE)
 
 ## Documentation
 
@@ -64,12 +64,12 @@ Not all of these have been checked against the table above.
 
 ### More links
 
-- [Wayback Machine capture from 1996](https://web.archive.org/web/19961103051638/<http://www.patton-patton.com/index.html)>
+- [Wayback Machine capture from 1996](https://web.archive.org/web/19961103051638/http://www.patton-patton.com/index.html)
 - [Flow Charting PDQ review in PC Magazine 1997](https://books.google.com/books?id=wVDB2C8IJRYC&lpg=PA46&dq=%22Flow%20Charting%20PDQ%22&pg=PA46#v=onepage&q=%22Flow%20Charting%20PDQ%22&f=false)
 
 ## Samples
 
-None recorded yet.
+- [dexvert samples: flowCharting](https://sembiance.com/fileFormatSamples/document/flowCharting/)
 
 ## Original software
 

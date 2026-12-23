@@ -50,7 +50,7 @@ Not all of these have been checked against the table above.
 
 ### More links
 
-- [2005 archive of website](https://web.archive.org/web/20050207083628/<http://rksoft.virtualave.net/rkim.html)>
+- [2005 archive of website](https://web.archive.org/web/20050207083628/http://rksoft.virtualave.net/rkim.html)
 
 ## Samples
 

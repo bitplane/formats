@@ -55,7 +55,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [Atari ST Plus Picture Viewer](https://web.archive.org/web/20140209022101/<http://www.walbeehm.com/download/)> (Windows binary) (2014 archive)
+- [Atari ST Plus Picture Viewer](https://web.archive.org/web/20140209022101/http://www.walbeehm.com/download/) (Windows binary) (2014 archive)
 - [deark](https://entropymine.com/deark/)
 - [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 - [abydos](http://snisurset.net/code/abydos/)

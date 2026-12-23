@@ -69,7 +69,7 @@ Not all of these have been checked against the table above.
 
 ### More links
 
-- [Archived copies of the Zoner Draw website](https://web.archive.org/web/*/<http://www.zoner.com/draw/)>, from archive.org
+- [Archived copies of the Zoner Draw website](https://web.archive.org/web/*/http://www.zoner.com/draw/), from archive.org
 - [Zoner, Inc. website](https://www.zoner.com/)
 
 ## Samples

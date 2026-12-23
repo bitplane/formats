@@ -43,7 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-Microsoft provides [XNB format documentation and sample code (archived)](https://web.archive.org/web/20180731134229/<http://xbox.create.msdn.com/en-US/sample/xnb_format)>.
+Microsoft provides [XNB format documentation and sample code (archived)](https://web.archive.org/web/20180731134229/http://xbox.create.msdn.com/en-US/sample/xnb_format).
 
 - Specification: <https://web.archive.org/web/20180731134229/http://xbox.create.msdn.com/en-US/sample/xnb_format>
 

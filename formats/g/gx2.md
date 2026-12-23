@@ -57,7 +57,7 @@ Not all of these have been checked against the table above.
 ### More links
 
 - <ftp://ftp.oldskool.org/pub/misc/Software/Graphics/Presentation/Show%20Partner%20FX/> ...
-- [Archived website of the Show Partner F/X software](http://web.archive.org/web/20021101154759/<http://www.megaiq.com/showpartner/)>, containing the free download of the pack.
+- [Archived website of the Show Partner F/X software](http://web.archive.org/web/20021101154759/http://www.megaiq.com/showpartner/), containing the free download of the pack.
 
 ## Samples
 

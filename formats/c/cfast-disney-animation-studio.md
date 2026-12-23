@@ -55,6 +55,7 @@ Not all of these have been checked against the table above.
 
 - [DASFLICK.ARJ](http://cd.textfiles.com/silvercollection/disc2/GRAPHVEW/DASFLICK.ARJ)
   - [DASFLICK.ZIP](https://www.pcorner.com/list/ANIM/DASFLICK.ZIP/INFO/) - Another copy
+- [dexvert samples: disneyCFAST](https://sembiance.com/fileFormatSamples/video/disneyCFAST/)
 
 ## Original software
 

@@ -67,6 +67,7 @@ Not all of these have been checked against the table above.
 
 - <http://cd.textfiles.com/suzybatari2/stos/> ...
 - [dexvert samples: stosBank](https://sembiance.com/fileFormatSamples/image/stosBank/)
+- [dexvert samples: stosBAS](https://sembiance.com/fileFormatSamples/document/stosBAS/)
 
 ## Original software
 

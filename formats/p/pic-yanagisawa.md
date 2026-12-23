@@ -56,7 +56,7 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-- [PIC format specifications](https://web.archive.org/web/20160514054841/<http://www.jisyo.com/viewer/faq/pic_tech.htm)> (from archive.org, in Japanese)
+- [PIC format specifications](https://web.archive.org/web/20160514054841/http://www.jisyo.com/viewer/faq/pic_tech.htm) (from archive.org, in Japanese)
 
 - Specification: <https://web.archive.org/web/20160514054841/http://www.jisyo.com/viewer/faq/pic_tech.htm>
 

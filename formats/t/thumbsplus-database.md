@@ -71,6 +71,7 @@ Not all of these have been checked against the table above.
 
 - [Holiday Collection](https://archive.org/details/WWHCOLLECTION) → /*.TU*
 - [Media Plus.iso/viewers/thumbsup](https://discmaster.textfiles.com/browse/1184/Media%20Plus.iso/viewers/thumbsup)/*.tu*
+- [dexvert samples: thumbsUpDatabase](https://sembiance.com/fileFormatSamples/archive/thumbsUpDatabase/)
 
 ## Original software
 

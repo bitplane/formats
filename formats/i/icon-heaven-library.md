@@ -62,6 +62,7 @@ Not all of these have been checked against the table above.
 
 - Some FIM files are included with Icon Heaven (see above).
 - [ticn10ih.zip](http://hobbes.nmsu.edu/download/pub/multimedia/images/icons/ticn10ih.zip) - THE OS/2 Icon Collection #10, Icon Heaven edition
+- [dexvert samples: iconHeaven](https://sembiance.com/fileFormatSamples/archive/iconHeaven/)
 
 ## Original software
 

@@ -22,7 +22,7 @@ needs: ["versions", "specification", "reverse engineering"]
 
 # Pegasus PIC
 
-Pegasus PIC is a raster graphics format associated with some products from Pegasus Imaging Corporation. It may also be known as Pegasus JPEG, or PIC JPEG. It was also rebranded in some form as [Konica Quality Photo](../k/kqp.md) (KQP). Format is proprietary from Pegasus, branded under the ePic name. (source: <https://web.archive.org/web/19990224220644/http://www.jpg.com/imagetech_epic.htm)> Now owned by Accusoft and not distributed. (source: <https://www.accusoft.com/products/sdks/pictools-photo/)>
+Pegasus PIC is a raster graphics format associated with some products from Pegasus Imaging Corporation. It may also be known as Pegasus JPEG, or PIC JPEG. It was also rebranded in some form as [Konica Quality Photo](../k/kqp.md) (KQP). Format is proprietary from Pegasus, branded under the ePic name. (source: <https://web.archive.org/web/19990224220644/http://www.jpg.com/imagetech_epic.htm>) Now owned by Accusoft and not distributed. (source: <https://www.accusoft.com/products/sdks/pictools-photo/>)
 
 PIC format is an incompatible extension of [BMP](../b/bmp.md).
 
@@ -51,7 +51,7 @@ This comes from an independent secondary source. No files have been opened to te
 Not all of these have been checked against the table above.
 
 - [XnView](https://fileformats.archiveteam.org/wiki/XnView) (as "Konica Camera File")
-- [PICView 2](https://web.archive.org/web/19961108232018/<http://jpg.com:80/zips/pv2.zip)>
+- [PICView 2](https://web.archive.org/web/19961108232018/http://jpg.com:80/zips/pv2.zip)
 - PICView v3.21 (Windows 3.x software): [Especial Internet: Lo Mejor Del Shareware](https://archive.org/details/especial-internet-lo-mejor-del-shareware) → WIN/GRAPHICS/PICVIEW.ZIP
 - [Graphic Workshop for Windows 1.1u](http://cd.textfiles.com/simtel/simtel9606/WIN3/GRAPHICS/GWSWN11U.ZIP) (Windows 3.x software)
 - [deark](https://entropymine.com/deark/)
@@ -90,7 +90,7 @@ Though the PICView software gives the impression that they are different formats
 
 ### Format details
 
-A PIC file contains embedded [JPEG](../j/jpeg.md) data, but it lacks the critical DQT segment(s), and may lack DHT segment(s), so it can't just be extracted as a standard JPEG file. PIC format compression  replaces the JPEG Huffman encoder with the proprietary ELS entropy encoder (source: <https://web.archive.org/web/20120523022533/http://accusoft.com/technology/elscoder.pdf)> for 15% more compression.
+A PIC file contains embedded [JPEG](../j/jpeg.md) data, but it lacks the critical DQT segment(s), and may lack DHT segment(s), so it can't just be extracted as a standard JPEG file. PIC format compression  replaces the JPEG Huffman encoder with the proprietary ELS entropy encoder (source: <https://web.archive.org/web/20120523022533/http://accusoft.com/technology/elscoder.pdf>) for 15% more compression.
 
 #### Notes on decoding
 

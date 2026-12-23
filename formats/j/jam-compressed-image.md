@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["jam"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["MS-DOS"]
+developers: ["J. Russell Cook", "Daniel E. Johnson"]
 first_released: "<=1992"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["specification", "samples", "reverse engineering"]
 ---
 
 # JAM (compressed image)
@@ -28,25 +28,21 @@ JAM files have no signature, and there's no obvious way to identify them from th
 
 ## How to recognise it
 
-Not recorded yet.
+By the `.jam` extension only. The ArchiveTeam wiki says the files have no signature and no obvious mark of their own.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| program version 1.10 | not given | The only release found | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/JAM_(compressed_image)) |
 
 ## What opens it
 
 No open reader for the full picture was found.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [JAM 1.10](http://www.retroarchive.org/garbo/pc/graphics/jam110.zip) (DOS software)
-
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
@@ -54,13 +50,11 @@ None recorded yet.
 
 ## Original software
 
-- JAM 1.10; DOS; shareware
-- Where: JAM 1.10 (DOS)
-- Best starting point available: a program that writes it
+- JAM 1.10 for DOS, shareware: `jam110.zip`, from the [Garbo archive](http://www.retroarchive.org/garbo/pc/graphics/jam110.zip). The site did not answer when we tried it. It compresses pictures to the format.
 
 ## Related formats
 
-None recorded yet.
+- [JAM (Disney's Aladdin)](../j/jam-disney-s-aladdin.md): a different format with the same extension
 
 ## Technical specification
 
@@ -68,7 +62,8 @@ Not written yet.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #832 (JAM compressed image (DOS))
+- No open reader and no description of the compression were found.
+- PNGCrushCS has an open request for it, issue #832.
 
 ## Sources
 

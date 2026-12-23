@@ -75,6 +75,7 @@ None found yet.
 "IC2" format:
 - [ICM33.ZIP](http://cd.textfiles.com/psl/psl9312/WIN/GRAPHICS/ICM33.ZIP) → SAMPLE*.IC_ → SAMPLE*.ICA
 Various:
+- [dexvert samples: iconManagerIconArchive](https://sembiance.com/fileFormatSamples/archive/iconManagerIconArchive/)
 
 ## Original software
 

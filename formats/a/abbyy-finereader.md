@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["document, catalogue or container"]
 extensions: ["pac", "frdat"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["ABBYY"]
 first_released: "1993"
 date_basis: "sourced"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["versions", "specification", "samples", "reverse engineering"]
 ---
 
 # ABBYY Finereader
 
-ABBYY FineReader is OCR software developed by [ABBYY](https://www.abbyy.com) with global headquarters in Russia, Europe and America.
+The working folder of ABBYY FineReader, a program that turns scanned pages into editable text. Each folder holds the scanned pages, their layout and the recognised text, so that work can be carried on later. The page pictures are in `.frdat` files.
 
 ## How to recognise it
 
@@ -69,7 +69,13 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
+| Program | What it does |
+|---|---|
+| FineReader (closed) | the original program |
+
+No open reader was found.
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
@@ -87,7 +93,6 @@ None recorded yet.
 
 - FineReader Professional 4.0 (2000); Windows 32-bit; not stated
 - Where: FineReader Professional 4.0 on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 
@@ -99,10 +104,12 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- The folder listing is from FineReader 11, on the ArchiveTeam wiki. How pictures are packed inside `.frdat` was not found.
+- TrID knows only FineReader's XML export and its language data, not `.frdat` or `.pac`.
 
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/ABBYY_Finereader>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ABBYY_Finereader), CC0
 - <https://archive.org/details/fr40pro_zip>
+- [ABBYY: FineReader's first 25 years](https://pdf.abbyy.com/blog/finereader-25-years/) (version 1.0 in 1993)

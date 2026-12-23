@@ -66,7 +66,7 @@ Not all of these have been checked against the table above.
 - [Mermaid Elizabeth's Microsoft Comic Chat Resources Link Page & Support](https://mermeliz.com/) (Somehow still being updated in 2020)
   - [Phoenix Comic Chat Help](https://www.mermeliz.com/phoenix-online/helpsite/cchelp.htm)
 - [Microsoft Comic Chat How2](http://www.angelfire.com/comics/botender/how2.html)
-- [Sniffles' Comic Chat Place](https://web.archive.org/web/20090706192510/<http://sniffles.ca/)>
+- [Sniffles' Comic Chat Place](https://web.archive.org/web/20090706192510/http://sniffles.ca/)
 - [Microsoft Comic Chat](https://en.wikipedia.org/wiki/Microsoft_Comic_Chat)
 
 ## Samples
@@ -81,6 +81,7 @@ AVB v2.5:
 BGB:
 - [Directory of pages with backgrounds](https://www.mermeliz.com/ccbacks.htm)
 - <https://archive.org/details/Digital_Concepts_Inc_PCWorld_SUPER_HOT_SHAREWARE> → Win98/Msie540/mschat25.cab → *.bgb
+- [dexvert samples: microsoftComicChat](https://sembiance.com/fileFormatSamples/archive/microsoftComicChat/)
 
 ## Original software
 

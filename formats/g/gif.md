@@ -89,21 +89,21 @@ Support for GIF is ubiquitous. The software listed here has been arbitrarily sel
 
 - GIF87a
   - [Text](http://www.w3.org/Graphics/GIF/spec-gif87.txt) (W3C)
-  - [Text](http://web.archive.org/web/20100929230301/<http://www.etsimo.uniovi.es/gifanim/gif87a.txt)> (Stanford)
+  - [Text](http://web.archive.org/web/20100929230301/http://www.etsimo.uniovi.es/gifanim/gif87a.txt) (Stanford)
   - [Text](http://www.textfiles.com/programming/FORMATS/gif.txt) (textfiles.com)
 - GIF89a
   - [Text](http://www.w3.org/Graphics/GIF/spec-gif89a.txt) (W3C)
   - [Text](http://www.textfiles.com/programming/FORMATS/gif89a.txt) (textfiles.com)
   - [HTML](http://odur.let.rug.nl/~kleiweg/gif/GIF89a.html) (rug.nl)
 - [Netscape Looping Application Extension](http://www.vurdalakov.net/misc/gif/netscape-looping-application-extension)
-- [GIF Application Extension: NETSCAPE2.0](http://odur.let.rug.nl/~kleiweg/gif/netscape.html) ([alternate link](http://web.archive.org/web/20130317195536/<http://odur.let.rug.nl/~kleiweg/gif/netscape.html)> from archive.org)
+- [GIF Application Extension: NETSCAPE2.0](http://odur.let.rug.nl/~kleiweg/gif/netscape.html) ([alternate link](http://web.archive.org/web/20130317195536/http://odur.let.rug.nl/~kleiweg/gif/netscape.html) from archive.org)
 
 ### More links
 
 - [Graphics Interchange Format](https://en.wikipedia.org/wiki/Graphics_Interchange_Format)
 - [What's in a GIF](http://www.matthewflickinger.com/lab/whatsinagif/)
 - [Gifology: Understanding GIF Files & GIF Animation](http://www.theimage.com/animation/toc/toc.html)
-- [All About GIF89a](http://web.archive.org/web/20100929231133/<http://www.etsimo.uniovi.es/gifanim/gifabout.htm)>
+- [All About GIF89a](http://web.archive.org/web/20100929231133/http://www.etsimo.uniovi.es/gifanim/gifabout.htm)
 - [Archive format info, including GIF](http://apple2.org.za/gswv/a2zine/GS.WorldView/Resources/The.MacShrinkIt.Project/ARCHIVES.TXT)
 - [GIF File Format Summary](https://www.fileformat.info/format/gif/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
 - [Inside the GIF file format](http://www.infinitepartitions.com/cgi-bin/showarticle.cgi?article=art011)

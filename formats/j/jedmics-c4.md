@@ -1,14 +1,14 @@
 ---
 id: jedmics-c4
 name: "JEDMICS C4"
-also_known_as: []
+also_known_as: ["EDMICS C4", "CALS Raster Type 4"]
 kinds: ["raster"]
 extensions: ["c4", "ct4"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "~1989"
-date_basis: "unsourced estimate"
+developers: ["Image Machines Corporation"]
+first_released: "<=1997"
+date_basis: "sourced"
 registry_ids:
   just_solve: "JEDMICS C4"
   pronom: []
@@ -16,17 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "samples", "reverse engineering"]
+status: researched
+needs: ["samples"]
 ---
 
 # JEDMICS C4
 
-JEDMICS C4 is a bi-level raster image file format. It is also known by other names, such as EDMICS C4. It was incorporated into [CALS raster](../c/cals-raster.md) as CALS Raster Type 4.
-
-The name comes from an entity named JEDMICS (Joint Engineering Data Management Information and Control System), which is related in some way to the U.S. Department of Defense.
-
-It was designed by Image Machines Corporation. See also [TG4 (Image Machines)](../t/tg4-image-machines.md).
+JEDMICS C4 is a black-and-white format for scanned engineering drawings, developed by Image Machines Corporation of Herndon, Virginia. It is used by JEDMICS, the US Department of Defense's store of engineering drawings (Joint Engineering Data Management Information and Control System), and became type 4 of [CALS raster](../c/cals-raster.md).
 
 ## How to recognise it
 
@@ -34,30 +30,27 @@ Files begin with (hex) bytes `80 00 00 00`. The byte at offset 36 is `04` or `06
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| MIL-PRF-28002C, Appendix B | 30 September 1997 | First published description found | [JEDMICS specification](https://www.jedmics.net/public/C4-Img-Spec.pdf) |
+| Specification 1.0 | 8 April 2002 | Replaces Appendix B. Preview is either 0 or 6 tiles, tile index order is stated, any non-zero value marks an uncompressed tile, the QA flag is dropped | [JEDMICS specification](https://www.jedmics.net/public/C4-Img-Spec.pdf) |
+
+A file has format code 4 when it holds up to 252 tiles and 6 when it holds more.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | XnView | named in its format list, depth unknown |
+| Konvertor, Image Alchemy | named by the ArchiveTeam wiki; not checked |
+| PNGCrushCS | has a writer, but its notes say "a file another program wrote is not expected to open" |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [Image Alchemy](https://fileformats.archiveteam.org/wiki/Image_Alchemy)
-
 ## Documentation
 
-- [MIL-PRF-28002C](http://www.navsea.navy.mil/nswc/carderock/tecinfsys/cal-std/doc/28002c.pdf) Appendix B
-- <https://www.jedmics.net/public/C4-Img-Spec.pdf>
-
-- Notes: MIL-PRF-28002C Appendix B, and the C4 image specification from JEDMICS
+- [JEDMICS C4 Compressed Image File Format Technical Specification](https://www.jedmics.net/public/C4-Img-Spec.pdf), version 1.0, 2002: complete, and cleared for public release
+- [MIL-PRF-28002C](http://www.navsea.navy.mil/nswc/carderock/tecinfsys/cal-std/doc/28002c.pdf), Appendix B: the older description
 
 ## Samples
 
@@ -69,29 +62,41 @@ None recorded yet.
 
 ## Related formats
 
-- [CALS raster](../c/cals-raster.md)
-- [TG4 (Image Machines)](../t/tg4-image-machines.md)
-- TG4 (Image Machines), CALS raster type 4
+- [CALS raster](../c/cals-raster.md): C4 is its type 4
+- [TG4 (Image Machines)](../t/tg4-image-machines.md): same maker and same tile compression, different header
+- Tiled TIFF 6.0: the specification calls the structure very similar
+- [CCITT Group 4](../c/ccitt-group-4.md): the tile compression
 
 ## Technical specification
 
-Not written yet.
+A 128-byte header, a tile index, the tiles, then optionally a preview index and six preview tiles. Integers are a mix of little-endian and big-endian.
 
-What the ArchiveTeam wiki says:
+| Offset | Size | Field |
+|---|---|---|
+| 0 | 4, little | tile index offset, always 128 |
+| 4 | 2, little | height in pixels |
+| 6 | 2, little | width in bytes |
+| 8 | 4, big | offset of the tiles |
+| 12 | 1 | number of tiles, or 0 if more than 252 |
+| 14 | 4, little | preview index offset, 0 for none |
+| 18 | 2 + 2, little | preview height, preview width in bytes |
+| 22 | 4, big | preview data offset |
+| 26 | 1 | preview tiles: 0 or 6 |
+| 36 | 1 | format: 4, or 6 above 252 tiles |
+| 38 | 2, big | dots per inch; 0 or above 400 means 200 |
+| 41 | 80 | text from the aperture card |
 
-### Format details
-
-Files have a 128-byte header, followed by a tile index, followed by the pixel data in the form of a set of 512×512-pixel tiles. Each tile is compressed with [CCITT Group 4](../c/ccitt-group-4.md), or is uncompressed.
+Each index entry is 4 bytes: tile number, a flag set when the tile is stored uncompressed, and the tile's size (little-endian). Tiles are 512 × 512 pixels, numbered left to right and top to bottom. Each is compressed on its own with Group 4, or stored raw as 32,768 bytes when that would be smaller.
 
 ## Open questions and notes
 
-- PNGCrushCS's EdmicsC4 entry says "a file another program wrote is not expected to open"
-- not credited
+- No open reader was found, although the layout is fully published and simple.
+- The program it came from was Image Machines' IMageCenter; the specification lists its 1991 user's guide.
 
 ## Sources
 
-- Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/JEDMICS_C4), CC0
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 134
 - <https://www.jedmics.net/public/C4-Img-Spec.pdf>
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/EdmicsC4`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/EdmicsC4)
+- Date: Appendix B of MIL-PRF-28002C is dated 30 September 1997 in the JEDMICS specification

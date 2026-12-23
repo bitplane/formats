@@ -68,7 +68,7 @@ Not all of these have been checked against the table above.
 
 ## Samples
 
-- [Digital_LAD_cin.zip](https://web.archive.org/web/20151020125130/<http://motion.kodak.com/motion/uploadedFiles/Digital_LAD_cin.zip)>
+- [Digital_LAD_cin.zip](https://web.archive.org/web/20151020125130/http://motion.kodak.com/motion/uploadedFiles/Digital_LAD_cin.zip)
 - [dexvert samples: cin](https://sembiance.com/fileFormatSamples/image/cin/)
 
 ## Original software

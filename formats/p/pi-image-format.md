@@ -54,8 +54,8 @@ Not all of these have been checked against the table above.
 
 ### More links
 
-- [pi_tech.htm](https://web.archive.org/web/20160506202845/<http://www.jisyo.com/viewer/faq/pi_tech.htm)> (from archive.org; Japanese)
-- [PITECH.LZH](https://web.archive.org/web/20101125181854/<http://www.jisyo.com/viewer/faq/PITECH.LZH)> (from archive.org; Japanese)
+- [pi_tech.htm](https://web.archive.org/web/20160506202845/http://www.jisyo.com/viewer/faq/pi_tech.htm) (from archive.org; Japanese)
+- [PITECH.LZH](https://web.archive.org/web/20101125181854/http://www.jisyo.com/viewer/faq/PITECH.LZH) (from archive.org; Japanese)
 - [pi-pic.htm](https://mooncore.eu//bunny/txt/pi-pic.htm) Pi graphics format (English)
 
 ## Samples

@@ -72,12 +72,12 @@ Although the DNG specification is freely available, it makes frequent reference 
 
 - [Digital Negative Specification, Version 1.7.0.0](https://helpx.adobe.com/content/dam/help/en/photoshop/pdf/DNG_Spec_1_7_0_0.pdf) (2023-06) [fmt/1943](https://pronom.nationalarchives.gov.uk/fmt/1943)
 - [Digital Negative Specification, Version 1.6.0.0](https://helpx.adobe.com/content/dam/help/en/photoshop/pdf/dng_spec_1_6_0_0.pdf) (2021-12) [fmt/1842](https://pronom.nationalarchives.gov.uk/fmt/1842)
-- [Digital Negative Specification, Version 1.5.0.0](https://web.archive.org/web/20191211020918/<https://wwwimages2.adobe.com/content/dam/acom/en/products/photoshop/pdfs/dng_spec_1.5.0.0.pdf)> (2019-05; from archive.org) [fmt/1841](https://pronom.nationalarchives.gov.uk/fmt/1841)
-- [Digital Negative Specification, Version 1.4.0.0](https://web.archive.org/web/20151028165215/<http://wwwimages.adobe.com/www.adobe.com/content/dam/Adobe/en/products/photoshop/pdfs/dng_spec_1.4.0.0.pdf)> (2012-06; from archive.org) [fmt/730](https://pronom.nationalarchives.gov.uk/fmt/730)
-- [Digital Negative Specification, Version 1.3.0.0](http://web.archive.org/web/20100525075805/<http://www.adobe.com/products/dng/pdfs/dng_spec_1_3_0_0.pdf)> (2009-06; from archive.org) [fmt/438](https://pronom.nationalarchives.gov.uk/fmt/438)
-- [Digital Negative Specification, Version 1.2.0.0](http://web.archive.org/web/20090521113533/<http://www.adobe.com/products/dng/pdfs/dng_spec_1_2_0_0.pdf)> (2008-04; from archive.org) [fmt/437](https://pronom.nationalarchives.gov.uk/fmt/437)
-- [Digital Negative Specification, Version 1.1.0.0](http://web.archive.org/web/20070323050148/<http://www.adobe.com/products/dng/pdfs/dng_spec.pdf)> (2005-02; from archive.org) [fmt/152](https://pronom.nationalarchives.gov.uk/fmt/152)
-- [Digital Negative Specification, Version 1.0.0.0](http://web.archive.org/web/20041204034106/<http://www.adobe.com/products/dng/pdfs/dng_spec.pdf)> (2004-09; from archive.org) [fmt/436](https://pronom.nationalarchives.gov.uk/fmt/436)
+- [Digital Negative Specification, Version 1.5.0.0](https://web.archive.org/web/20191211020918/https://wwwimages2.adobe.com/content/dam/acom/en/products/photoshop/pdfs/dng_spec_1.5.0.0.pdf) (2019-05; from archive.org) [fmt/1841](https://pronom.nationalarchives.gov.uk/fmt/1841)
+- [Digital Negative Specification, Version 1.4.0.0](https://web.archive.org/web/20151028165215/http://wwwimages.adobe.com/www.adobe.com/content/dam/Adobe/en/products/photoshop/pdfs/dng_spec_1.4.0.0.pdf) (2012-06; from archive.org) [fmt/730](https://pronom.nationalarchives.gov.uk/fmt/730)
+- [Digital Negative Specification, Version 1.3.0.0](http://web.archive.org/web/20100525075805/http://www.adobe.com/products/dng/pdfs/dng_spec_1_3_0_0.pdf) (2009-06; from archive.org) [fmt/438](https://pronom.nationalarchives.gov.uk/fmt/438)
+- [Digital Negative Specification, Version 1.2.0.0](http://web.archive.org/web/20090521113533/http://www.adobe.com/products/dng/pdfs/dng_spec_1_2_0_0.pdf) (2008-04; from archive.org) [fmt/437](https://pronom.nationalarchives.gov.uk/fmt/437)
+- [Digital Negative Specification, Version 1.1.0.0](http://web.archive.org/web/20070323050148/http://www.adobe.com/products/dng/pdfs/dng_spec.pdf) (2005-02; from archive.org) [fmt/152](https://pronom.nationalarchives.gov.uk/fmt/152)
+- [Digital Negative Specification, Version 1.0.0.0](http://web.archive.org/web/20041204034106/http://www.adobe.com/products/dng/pdfs/dng_spec.pdf) (2004-09; from archive.org) [fmt/436](https://pronom.nationalarchives.gov.uk/fmt/436)
 
 ### More links
 

@@ -93,9 +93,9 @@ Not all of these have been checked against the table above.
 
 - [Inside Macintosh: Imaging With QuickDraw](https://developer.apple.com/legacy/library/documentation/mac/pdf/ImagingWithQuickDraw.pdf)
 - [PICT File Format Notes](http://show.docjava.com/posterous/file/2012/07/9614410-DOC01.PDF)
-- [Macintosh Technical Note QD14 (a.k.a. TN21)](http://web.archive.org/web/20010703041301/<http://developer.apple.com/technotes/qd/qd_14.html):> QuickDraw's Internal Picture Definition - PICT version 1 (from archive.org)
+- [Macintosh Technical Note QD14 (a.k.a. TN21)](http://web.archive.org/web/20010703041301/http://developer.apple.com/technotes/qd/qd_14.html): QuickDraw's Internal Picture Definition - PICT version 1 (from archive.org)
 - [PICT.ZIP](ftp://ftp.oreilly.com/pub/examples/9781565920583/CDROM/GFF/VENDSPEC/MACPIC/PICT.ZIP) - Probably a lot of information here, but in inconvenient formats
-- [Macintosh Technical Note QD06 (a.k.a TN181)](http://web.archive.org/web/20010422094136/<http://developer.apple.com/technotes/qd/qd_06.html):> Every Picture [Comment] Tells Its Story, Don't It? - PICT Application Comments (from archive.org)
+- [Macintosh Technical Note QD06 (a.k.a TN181)](http://web.archive.org/web/20010422094136/http://developer.apple.com/technotes/qd/qd_06.html): Every Picture [Comment] Tells Its Story, Don't It? - PICT Application Comments (from archive.org)
 - [HELIOS ICC profile tagging specifications](http://research.stowers-institute.org/efg/ScientificSoftware/Utility/TiffTags/ICC-tag.pdf) - Tells how to embed an ICC profile in a PICT file
 
 ### More links

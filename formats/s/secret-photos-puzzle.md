@@ -58,6 +58,7 @@ None found yet.
 ## Samples
 
 - [secret.exe](http://www.colorpilot.com/load/secret.exe) ([Inno Setup self-extracting archive](https://fileformats.archiveteam.org/wiki/Inno_Setup_self-extracting_archive) format) → *.xp0
+- [dexvert samples: secretPhotosPuzzle](https://sembiance.com/fileFormatSamples/archive/secretPhotosPuzzle/)
 
 ## Original software
 

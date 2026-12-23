@@ -28,7 +28,7 @@ needs: ["date", "versions", "specification"]
 
 Files are exactly 113600 bytes long.
 
-From [the AtariForumWiki page](https://web.archive.org/web/20191221202304/<http://www.atari-wiki.com/index.php/DUO_file_format):>
+From [the AtariForumWiki page](https://web.archive.org/web/20191221202304/http://www.atari-wiki.com/index.php/DUO_file_format):
 
 ```
 DUO    *.DU1 *.DUO (low resolution)

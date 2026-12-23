@@ -51,7 +51,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [ISO 12234-2:2001](http://www.iso.org/iso/iso_catalogue/catalogue_tc/catalogue_detail.htm?csnumber=29377) (not free to download)
 - [ISO 12234-2-2001 Draft](https://cdn.standards.iteh.ai/samples/29377/618c99c88aee4ac59072db49d56a89e0/ISO-12234-2-2001.pdf)
 - [ISO/DIS 12234-2](http://www.barrypearson.co.uk/top2009/downloads.htm) - Working draft specification
-- [ISO/DIS 12234-2 1998-11-24 draft](https://web.archive.org/web/20000816203953/<http://www.pima.net:80/standards/iso/standards/documents/N4378.pdf)>
+- [ISO/DIS 12234-2 1998-11-24 draft](https://web.archive.org/web/20000816203953/http://www.pima.net:80/standards/iso/standards/documents/N4378.pdf)
 
 ### More links
 

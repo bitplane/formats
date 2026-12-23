@@ -1,14 +1,14 @@
 ---
 id: abc-snapgraphics-graph
 name: "ABC SnapGraphics graph"
-also_known_as: []
+also_known_as: ["ABC SnapGraphix"]
 kinds: ["vector"]
-extensions: ["sg"]
+extensions: ["sg", "sgp", "sgw"]
 mime_types: []
-platforms: ["Micrografx, Windows"]
-developers: []
+platforms: ["Windows"]
+developers: ["Micrografx"]
 first_released: "~1994"
-date_basis: "unsourced estimate"
+date_basis: "estimate, with a sourced limit of <=1994"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["abcSnapGraphixGraph"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # ABC SnapGraphics graph
 
-No description yet.
+Business diagrams from ABC SnapGraphics, a Windows program by Micrografx for quick charts of ideas and relationships.
 
 ## How to recognise it
 
-Not recorded yet.
+By TrID's definitions, graphs (`.sg`, 71 files), palettes (`.sgp`) and workspaces (`.sgw`) all begin with `00 1D 00 47 46 2A 00 00`. `47 46` is `GF` in ASCII.
 
 ## Versions and variants
 
@@ -34,7 +34,13 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
+| Program | What it does |
+|---|---|
+| ABC SnapGraphics (closed) | the original program |
+
+No open reader was found.
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
@@ -42,17 +48,16 @@ None found yet.
 
 ## Samples
 
-- TrID's definition was made from 71 files
+None recorded yet.
 
 ## Original software
 
 - ABC SnapGraphics 2.0 (1994); Windows 16-bit; full program
 - Where: ABC SnapGraphics 2.0 is on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 
-- ABC FlowCharter, same maker; header differs
+- [ABC FlowCharter chart](../a/abc-flowcharter-chart.md): from the same maker, with a different header
 
 ## Technical specification
 

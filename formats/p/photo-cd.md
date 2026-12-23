@@ -26,7 +26,7 @@ Kodak Photo CD (PCD) is an image file format that was used by products and servi
 
 Photo CD files combine six different resolution versions of the original image into a single compressed file.
 
-Designed for 35 mm photography, the original Photo CD Master disc can hold about 100 images, or four, 24-exposure rolls of film. The images are stored using the Photo YCC color encoding metric, developed by Kodak, which stores data at multiple levels of resolution in units called IMAGE PAC files. (source: <https://web.archive.org/web/19961227013151/http://www.kodak.com/digitalImaging/aboutPhotoCD/aboutPCD5.shtml)>
+Designed for 35 mm photography, the original Photo CD Master disc can hold about 100 images, or four, 24-exposure rolls of film. The images are stored using the Photo YCC color encoding metric, developed by Kodak, which stores data at multiple levels of resolution in units called IMAGE PAC files. (source: <https://web.archive.org/web/19961227013151/http://www.kodak.com/digitalImaging/aboutPhotoCD/aboutPCD5.shtml>)
 
 ## How to recognise it
 
@@ -77,7 +77,7 @@ Not all of these have been checked against the table above.
 
 - [Wikipedia article](https://en.wikipedia.org/wiki/Photo_CD)
 - [Kodak Photo CD web page](http://www.kodak.com/go/photocd)
-- [Kodak Image Pac Learning (archived)](https://web.archive.org/web/19991013140924/<http://kodak.com/US/en/digital/dlc/book2/chapter4/imgpacp1.shtml)>
+- [Kodak Image Pac Learning (archived)](https://web.archive.org/web/19991013140924/http://kodak.com/US/en/digital/dlc/book2/chapter4/imgpacp1.shtml)
 - [Kodak Photo CD File Format Summary](https://www.fileformat.info/format/photocd/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
 - [Encyclopedia of Graphics File Formats Chapter on PCD](https://archive.org/details/mac_Graphics_File_Formats_Second_Edition_1996/page/n543/mode/2up)
 - [PCD Developers Info](http://tedfelix.com/PhotoCD/PCDDeveloper.html)

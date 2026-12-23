@@ -59,6 +59,7 @@ Not all of these have been checked against the table above.
 ## Samples
 
 - [dexvert samples: seuckSprite](https://sembiance.com/fileFormatSamples/image/seuckSprite/)
+- [dexvert samples: seuckFont](https://sembiance.com/fileFormatSamples/font/seuckFont/)
 
 ## Original software
 

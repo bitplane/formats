@@ -55,7 +55,7 @@ Not all of these have been checked against the table above.
 
 ### More links
 
-- [Developer's website (2003 archive)](https://web.archive.org/web/20030803170629/<http://hem.passagen.se/svto/)>
+- [Developer's website (2003 archive)](https://web.archive.org/web/20030803170629/http://hem.passagen.se/svto/)
 
 ## Samples
 

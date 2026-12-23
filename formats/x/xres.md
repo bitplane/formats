@@ -22,7 +22,7 @@ needs: ["date", "versions", "specification", "reverse engineering"]
 
 # XRes
 
-xRes was raster editing software developed by Macromedia (source: <https://en.wikipedia.org/wiki/Macromedia_xRes)>. Discontinued in 1998. (source: <https://web.archive.org/web/19981206161847/http://www.macromedia.com/software/xres/)>
+xRes was raster editing software developed by Macromedia (source: <https://en.wikipedia.org/wiki/Macromedia_xRes>). Discontinued in 1998. (source: <https://web.archive.org/web/19981206161847/http://www.macromedia.com/software/xres/>)
 
 ## How to recognise it
 
@@ -70,7 +70,7 @@ What the ArchiveTeam wiki says:
 
 ### File Information
 
-xRes could save into a xRes Multi-resolution Bitmap with extension LRG. (source: <https://web.archive.org/web/19961027191939/http://www.macromedia.com/support/technotes/xres/tn3804.html)> (source: <https://books.google.com/books?id=QVZ3k_kTQ-oC&lpg=PA40&ots=fpzsUJhj-V&dq=XRES%20LARGE%20FORMAT&pg=PA40#v=onepage&q=.LRG%20format&f=false)>
+xRes could save into a xRes Multi-resolution Bitmap with extension LRG. (source: <https://web.archive.org/web/19961027191939/http://www.macromedia.com/support/technotes/xres/tn3804.html>) (source: <https://books.google.com/books?id=QVZ3k_kTQ-oC&lpg=PA40&ots=fpzsUJhj-V&dq=XRES%20LARGE%20FORMAT&pg=PA40#v=onepage&q=.LRG%20format&f=false>)
 
 ### Format Information
 

@@ -65,6 +65,7 @@ Note that some of the image files are compressed with [Pack-Ice](https://filefor
 - [coe_2_0.zip](http://no-fragments.atari.org/no_fragments_04/archive/games/sharewar/coe_2_0.zip)
 - [dexvert samples: rleTRE](https://sembiance.com/fileFormatSamples/image/rleTRE/)
 - [dexvert samples: trs](https://sembiance.com/fileFormatSamples/image/trs/)
+- [dexvert samples: eggPaint](https://sembiance.com/fileFormatSamples/image/eggPaint/)
 
 ## Original software
 

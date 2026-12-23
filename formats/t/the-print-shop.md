@@ -84,6 +84,7 @@ Not all of these have been checked against the table above.
 - Some files at <http://cd.textfiles.com/640swstudio/CLIPART/> ([index](http://cd.textfiles.com/640swstudio/CLIPART/FILES.BBS))
 - Some files at <http://cd.textfiles.com/somuch/smsharew/CLIPART/>
 - Some files at <http://cd.textfiles.com/powerpakgold/GRAPHC_F/> ([index](http://cd.textfiles.com/powerpakgold/GRAPHC_F/DIRX.LST))
+- [dexvert samples: printShopDAT](https://sembiance.com/fileFormatSamples/archive/printShopDAT/)
 
 ## Original software
 

@@ -62,7 +62,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Graphics Workshop Professional w/ Plugin](http://www.mindworkshop.com/gwsplugins.html#ART)
-- [Older Acdsee Software compatibility](https://web.archive.org/web/20111001034124/<https://www.acdsee.com/en/support/file-formats/)>
+- [Older Acdsee Software compatibility](https://web.archive.org/web/20111001034124/https://www.acdsee.com/en/support/file-formats/)
 
 ## Documentation
 

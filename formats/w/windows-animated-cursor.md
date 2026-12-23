@@ -65,7 +65,7 @@ Not all of these have been checked against the table above.
 
 ### More links
 
-- [GFF Format Summary: Microsoft RIFF](https://web.archive.org/web/20130530192915/<http://oreilly.com/www/centers/gff/formats/micriff)> (from archive.org)
+- [GFF Format Summary: Microsoft RIFF](https://web.archive.org/web/20130530192915/http://oreilly.com/www/centers/gff/formats/micriff) (from archive.org)
 - [Wikipedia article](https://en.wikipedia.org/wiki/ANI_%2528file_format%2529)
 
 ## Samples

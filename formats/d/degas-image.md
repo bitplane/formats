@@ -88,6 +88,7 @@ Not all of these have been checked against the table above.
 - [dexvert samples: degasLowPI](https://sembiance.com/fileFormatSamples/image/degasLowPI/)
 - [dexvert samples: degasMed](https://sembiance.com/fileFormatSamples/image/degasMed/)
 - [dexvert samples: degasMedPI](https://sembiance.com/fileFormatSamples/image/degasMedPI/)
+- [dexvert samples: iffILBM](https://sembiance.com/fileFormatSamples/image/iffILBM/)
 
 ## Original software
 

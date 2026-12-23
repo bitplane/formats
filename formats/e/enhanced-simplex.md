@@ -51,7 +51,7 @@ Not all of these have been checked against the table above.
   - [ESM-Save module source code](http://cd.textfiles.com/230/EMULATOR/ATARI/TOOLS/GEMVIEW/MODULS_SRC/SAVEMODL/ESM/)
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
 - [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [Atari ST Plus Picture Viewer](https://web.archive.org/web/20140209022101/<http://www.walbeehm.com/download/)> (2014 archive)
+- [Atari ST Plus Picture Viewer](https://web.archive.org/web/20140209022101/http://www.walbeehm.com/download/) (2014 archive)
 - [Rest7 Online Image Converter](http://imageconverter.rest7.com/)
 - [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 

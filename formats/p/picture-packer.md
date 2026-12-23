@@ -57,7 +57,7 @@ Not all of these have been checked against the table above.
 
 #### ST2BMP
 
-A [ST2BMP](http://www.atari-wiki.com/index.php/ST2BMP) program exists that can convert these files (and many others) into BMP. Unfortunately the only place the program and it's source code was uploaded to was the [Atari Forum](http://www.atari-forum.com/viewtopic.php?p=177293) which has been offline and "under maintenance" for quite some time. WayBack machine has an archive of the [forum page](https://web.archive.org/web/20130217085228/<http://www.atari-forum.com/viewtopic.php?p=177293)> but sadly the program and source was uploaded as an attachment, which required user registration. Over on this [English Amiga Board thread](http://eab.abime.net/showthread.php?t=78790) there were folks discussing it.
+A [ST2BMP](http://www.atari-wiki.com/index.php/ST2BMP) program exists that can convert these files (and many others) into BMP. Unfortunately the only place the program and it's source code was uploaded to was the [Atari Forum](http://www.atari-forum.com/viewtopic.php?p=177293) which has been offline and "under maintenance" for quite some time. WayBack machine has an archive of the [forum page](https://web.archive.org/web/20130217085228/http://www.atari-forum.com/viewtopic.php?p=177293) but sadly the program and source was uploaded as an attachment, which required user registration. Over on this [English Amiga Board thread](http://eab.abime.net/showthread.php?t=78790) there were folks discussing it.
 
 ## Documentation
 
@@ -72,6 +72,9 @@ A [ST2BMP](http://www.atari-wiki.com/index.php/ST2BMP) program exists that can c
 - [dexvert samples: picturePacker](https://sembiance.com/fileFormatSamples/image/picturePacker/)
 - [dexvert samples: picturePackerDAJ](https://sembiance.com/fileFormatSamples/image/picturePackerDAJ/)
 - plus 3 DAJ
+- [dexvert samples: picturePackerLowRes](https://sembiance.com/fileFormatSamples/image/picturePackerLowRes/)
+- [dexvert samples: picturePackerMedRes](https://sembiance.com/fileFormatSamples/image/picturePackerMedRes/)
+- [dexvert samples: picturePackerHiRes](https://sembiance.com/fileFormatSamples/image/picturePackerHiRes/)
 
 ## Original software
 

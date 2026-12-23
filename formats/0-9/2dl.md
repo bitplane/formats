@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["2dl"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows", "macOS"]
+developers: ["Graphisoft"]
 first_released: "?1995"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,7 +16,7 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
@@ -26,7 +26,7 @@ needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 
 ## How to recognise it
 
-Not recorded yet.
+The extension is `.2dl`. No signature was found; TrID's definitions have no entry for it.
 
 ## Versions and variants
 
@@ -34,11 +34,11 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
-
 | Program | What it does |
 |---|---|
-| Archicad (current, closed) | original program |
+| Archicad (current, closed) | the original program |
+
+No open reader was found.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -68,10 +68,12 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- Graphisoft's help site refuses automated readers, so its file type list has not been re-read in this pass.
+- The date is a guess. Archicad's first version came out in 1984, as Radar CH; which version introduced `.2dl` was not found.
 
 ## Sources
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/2DL), CC0
 - <https://helpcenter.graphisoft.com/user-guide/65750/>
+- [Wikipedia: Archicad](https://en.wikipedia.org/wiki/ArchiCAD)

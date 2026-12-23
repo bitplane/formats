@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["bpr"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: []
 first_released: "?1995"
 date_basis: "unsourced estimate"
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # AAA logo
 
-No description yet.
+A project file from AAA Logo, a program for making logos. It is on record here because XnView lists it.
 
 ## How to recognise it
 
-Not recorded yet.
+The extension is `.bpr`. No signature was found; TrID's definitions have no entry for it.
 
 ## Versions and variants
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -62,9 +62,10 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- The program's site ([aaa-logo.com](https://www.aaa-logo.com/)) is now a blog that says nothing about the file.
 
 ## Sources
 
 - Date: no source
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 17
+- <https://www.aaa-logo.com/>

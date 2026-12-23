@@ -78,7 +78,7 @@ Andrea Pessino commented on the format: <https://twitter.com/AndreaPessino/statu
 - [Power Goo Sample](https://archive.org/download/POWERGOO/POWERGOO.iso/GOOVIES%2FALIEN.GOO)
 - [Bryce 3D BR3 Samples](https://archive.org/details/Bryce3DCD)
 - [Bryce BR4 Sample](https://archive.org/download/bryce4content/Bryce4_Content.iso/Artists%2FBill%20Munns%2FBryce%20Scene%2FPAGODAMA.BR4)
-- [Bryce BR5 Sample](https://web.archive.org/web/20061007080416/<http://www.daz3d.com:80/support/tutorial/files/1646/CloudsLoop.zip)>
+- [Bryce BR5 Sample](https://web.archive.org/web/20061007080416/http://www.daz3d.com:80/support/tutorial/files/1646/CloudsLoop.zip)
 
 ## Open questions and notes
 

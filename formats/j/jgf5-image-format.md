@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["tga"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["GMM Entertainment"]
 first_released: "<=2002"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # JGF5 (image format)
@@ -32,30 +32,25 @@ Files start with ASCII "`JGF5`".
 
 ## Versions and variants
 
-None recorded yet.
+Only one layout is known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture |
+| deark | decodes the picture, including transparency; refuses files that are not 32 bits per pixel |
+| [bl_unpack.c](https://nihav.org/bl_unpack.c) (C, Kostya, 2026) | unpacks Blood & Lace files and turns JGF5 pictures into TGA |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Blood & Lace unpacker](https://codecs.multimedia.cx/2026/01/blood-lace-unpacker/) → [bl_unpack.c](https://nihav.org/bl_unpack.c)
-- [deark](https://entropymine.com/deark/)
-
 ## Documentation
 
-None found yet.
+- [Blood & Lace unpacker](https://codecs.multimedia.cx/2026/01/blood-lace-unpacker/), a short article about the reader
+- No published specification; the layout below comes from deark's source.
 
 ## Samples
 
-None recorded yet.
+- [dexvert samples: bloodLaceCompressedTGA](https://sembiance.com/fileFormatSamples/image/bloodLaceCompressedTGA/)
 
 ## Original software
 
@@ -63,24 +58,33 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [JFX1 (compressed file)](https://fileformats.archiveteam.org/wiki/JFX1_(compressed_file)): the same game's general compressed file
+- [TGA](../t/tga.md): shares the extension, but not the layout
 
 ## Technical specification
 
-Not written yet.
+Little-endian 32-bit numbers:
 
-What the ArchiveTeam wiki says:
+| Offset | Field |
+|---|---|
+| 0 | `JGF5`; deark does not explain the bytes up to 12 |
+| 12 | width |
+| 16 | height |
+| 20 | unpacked size, always width × height × 4 |
+| 24 | packed size |
+| 28 | packed pixels |
 
-### Discussion
-
-Though the file extension is .tga, the format does not appear to have any particular resemblance to [TGA](../t/tga.md).
+The pixels are packed with LHA's `-lh1-` method. Unpacked, they are 4 bytes each in the order blue, green, red, alpha, from top to bottom. The colours look as if they were already multiplied by alpha, but deark's author isn't sure.
 
 ## Open questions and notes
 
-None recorded yet.
+- What bytes 4–11 hold is not known.
+- dexvert's author reported about 1,200 of these files in the Discmaster collection (comment on the article above).
 
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/JGF5_(image_format)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/JGF5_(image_format)), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt)
+- [deark: `modules/misc2.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c), JGF5 section
+- <https://codecs.multimedia.cx/2026/01/blood-lace-unpacker/>

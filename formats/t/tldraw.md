@@ -22,7 +22,7 @@ needs: ["versions", "specification", "samples"]
 
 # Tldraw
 
-tldraw (source: <https://www.tldraw.com/)> is a tiny little web-based drawing app released in 2021. (source: <https://www.reddit.com/r/webdev/comments/qwovzg/tldraw_a_tiny_little_drawing_app_just_released/)>
+tldraw (source: <https://www.tldraw.com/>) is a tiny little web-based drawing app released in 2021. (source: <https://www.reddit.com/r/webdev/comments/qwovzg/tldraw_a_tiny_little_drawing_app_just_released/>)
 
 ## How to recognise it
 
@@ -64,7 +64,7 @@ What the ArchiveTeam wiki says:
 
 ### Format Information
 
-TLDR files are [JSON](https://fileformats.archiveteam.org/wiki/JSON) text files with the key "tldrawFileFormatVersion". (source: <https://tldraw.dev/reference/tldraw/TldrawFile#tldrawFileFormatVersion)> (source: <https://github.com/tldraw/tldraw/blob/v4.2.0/packages/tldraw/src/lib/utils/tldr/file.ts#L42)>
+TLDR files are [JSON](https://fileformats.archiveteam.org/wiki/JSON) text files with the key "tldrawFileFormatVersion". (source: <https://tldraw.dev/reference/tldraw/TldrawFile#tldrawFileFormatVersion>) (source: <https://github.com/tldraw/tldraw/blob/v4.2.0/packages/tldraw/src/lib/utils/tldr/file.ts#L42>)
 
 ### Examples
 

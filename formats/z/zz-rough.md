@@ -55,7 +55,7 @@ Not all of these have been checked against the table above.
 ### More links
 
 - [ZZ_ROUGH v1.0](https://demozoo.org/productions/132440/)
-- [ZZ_ROUGH_file_format](https://web.archive.org/web/*/<https://www.atari-forum.com/index.php/ZZ_ROUGH_file_format)>
+- [ZZ_ROUGH_file_format](https://web.archive.org/web/*/https://www.atari-forum.com/index.php/ZZ_ROUGH_file_format)
 
 ## Samples
 

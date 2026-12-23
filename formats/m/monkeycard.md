@@ -51,7 +51,7 @@ Not all of these have been checked against the table above.
 
 ### More links
 
-- [2001 archive of MonkeyCard website](https://web.archive.org/web/20010205163900/<http://primatesys.com/monkeycard.html)>
+- [2001 archive of MonkeyCard website](https://web.archive.org/web/20010205163900/http://primatesys.com/monkeycard.html)
 
 ## Samples
 

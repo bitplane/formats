@@ -63,6 +63,7 @@ None found yet.
 
 - [CLIPLIB](https://archive.org/details/CLIPLIB1_ZIP) (also [here](http://cd.textfiles.com/mmplus/MEDIA/IMAGES/CLIP/CLIPLIB/))
 - [XMASCLB.ZIP](http://cd.textfiles.com/640swstudio/CLIPART/XMASCLB.ZIP)
+- [dexvert samples: corelMOSAIC](https://sembiance.com/fileFormatSamples/archive/corelMOSAIC/)
 
 ## Original software
 

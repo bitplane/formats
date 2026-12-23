@@ -60,12 +60,12 @@ Not all of these have been checked against the table above.
 - [A forum thread, with KQP links](https://newsgroup.xnview.com/viewtopic.php?t=23489)
 - [Usenet thread - rec.photo.digital](https://groups.google.com/g/rec.photo.digital/c/lkz_8p8S2U0)
 - [Usenet thread - comp.graphics.misc](https://groups.google.com/g/comp.graphics.misc/c/nPQyhOi_LRw)
-- [Archived Konica PC PictureShow website](https://web.archive.org/web/19971009124355/<http://www.konica.com/soft.htm)>
+- [Archived Konica PC PictureShow website](https://web.archive.org/web/19971009124355/http://www.konica.com/soft.htm)
 - [Konica Minolta PC Picture Show](https://archive.org/details/Konica_Minolta_PC_Picture_Show_ML2-084271-924781_11-08-05_2004) - CD image at Internet Archive (no idea if this supports KQP format)
 
 ## Samples
 
-- [Archived PC PictureShow website](https://web.archive.org/web/19971009124355/<http://www.konica.com/soft.htm)> → [v1.4.1 for Mac](https://web.archive.org/web/19971009124355/<http://www.konica.com/software/Konica_PC_PictureShow.sit.hqx)> → ... → *.KQP
+- [Archived PC PictureShow website](https://web.archive.org/web/19971009124355/http://www.konica.com/soft.htm) → [v1.4.1 for Mac](https://web.archive.org/web/19971009124355/http://www.konica.com/software/Konica_PC_PictureShow.sit.hqx) → ... → *.KQP
 - [dexvert samples: konicaQualityPhoto](https://sembiance.com/fileFormatSamples/image/konicaQualityPhoto/)
 
 ## Original software

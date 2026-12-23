@@ -58,8 +58,8 @@ Not all of these have been checked against the table above.
 ### More links
 
 - [ZBR File Format Summary](https://www.fileformat.info/format/zbr/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
-- [Archive of ZBR file format information](https://web.archive.org/web/19970606135058/<http://www.zoner.com:80/us/zbr_ff.htm)>, from archive.org
-- [Archive of Zebra website](https://web.archive.org/web/19970606135424/<http://www.zoner.com:80/us/Zebrawin.htm)>, from archive.org
+- [Archive of ZBR file format information](https://web.archive.org/web/19970606135058/http://www.zoner.com:80/us/zbr_ff.htm), from archive.org
+- [Archive of Zebra website](https://web.archive.org/web/19970606135424/http://www.zoner.com:80/us/Zebrawin.htm), from archive.org
 
 ## Samples
 
