@@ -1,0 +1,7 @@
+{%- case include.by -%}
+{%- when "library" -%}programming libraries
+{%- when "open tool" -%}open-source programs
+{%- when "closed program only" -%}closed programs only
+{%- when "nothing found" -%}nothing we know of
+{%- else -%}{{ include.by | escape }}
+{%- endcase -%}

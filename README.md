@@ -12,6 +12,12 @@ documents and samples are, and how it works inside. Image formats come first.
 - `status: draft` means the page was put together from existing lists and nobody has checked it yet.
   `status: researched` means someone has looked for what was missing and read the sources they cite.
 
+## The site
+
+GitHub Pages builds the site with Jekyll on every push to `master`. `index.html` and `assets/search.js` are the
+front page and its search, which reads `search.json`. `_layouts/format.html` makes the box of facts at the top of
+each page from the block in the file, so those facts don't need repeating in the text.
+
 ## Rules for pages
 
 - Every fact has a source. If we don't know something, the page says so.

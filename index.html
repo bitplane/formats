@@ -1,0 +1,26 @@
+---
+layout: default
+title: Format encyclopedia
+---
+{%- assign list = site.pages | where: "layout", "format" -%}
+<h1 class="lead">What is this file?</h1>
+<p>Look up a graphics format by its name or its extension. There are {{ list.size }} pages so far, from 1970s plotters to phone cameras: how to recognise each format, what opens it, where the documents and samples are, and how it works inside.</p>
+<form id="find" role="search" action="">
+  <label class="big">Name, extension or platform <input type="search" name="q" id="q" autocomplete="off" autocapitalize="none" spellcheck="false"></label>
+  <label>Kind <select name="kind" id="kind"><option value="">Any</option></select></label>
+  <label>Opened by <select name="by" id="by"><option value="">Any</option></select></label>
+  <noscript><p>The search needs JavaScript. <a href="{{ '/all-formats/' | relative_url }}">All formats</a> is one long list that works without it.</p></noscript>
+</form>
+<p id="count" role="status"></p>
+<ul id="results"></ul>
+<button id="more" type="button" hidden>Show more</button>
+<section id="browse">
+<h2>Browse by kind</h2>
+<ul class="kinds" id="kinds"></ul>
+<p><a href="{{ '/all-formats/' | relative_url }}">All formats, oldest first</a></p>
+<h2>About</h2>
+<p>Most of these formats are long dead, and what is known about them is scattered or disappearing. This is a place to keep it. Image formats come first; other kinds of file will follow. Each page says where its facts come from and what is still missing.</p>
+<p>Corrections, old manuals and sample files are welcome <a href="https://github.com/bitplane/formats">on GitHub</a>.</p>
+</section>
+<script>var BASE = {{ '/' | relative_url | jsonify }};</script>
+<script src="{{ '/assets/search.js' | relative_url }}"></script>

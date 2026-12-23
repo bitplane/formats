@@ -1,0 +1,6 @@
+---
+layout: null
+permalink: /search.json
+---
+{% assign list = site.pages | where: "layout", "format" %}[{% for p in list %}[{{ p.id | jsonify }},{{ p.title | default: p.id | jsonify }},{{ p.also_known_as | jsonify }},{{ p.extensions | jsonify }},{{ p.kinds | jsonify }},{{ p.platforms | jsonify }},{{ p.first_released | jsonify }},{{ p.opened_by | jsonify }}]{% unless forloop.last %},
+{% endunless %}{% endfor %}]

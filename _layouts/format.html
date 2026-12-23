@@ -1,0 +1,33 @@
+---
+layout: default
+---
+{%- assign r = page.registry_ids -%}
+{%- capture facts %}</h1>
+<dl class="facts">
+{%- if page.extensions.size > 0 %}
+<dt>Extensions</dt><dd>{% for e in page.extensions %}<a class="ext" href="{{ '/' | relative_url }}?q=.{{ e | url_encode }}">.{{ e | escape }}</a> {% endfor %}</dd>{% endif %}
+<dt>First released</dt><dd>{% include year.html year=page.first_released %}{% if page.date_basis contains "unsourced" %} <small>(an estimate, without a source)</small>{% endif %}</dd>
+<dt>Kind</dt><dd>{% for k in page.kinds %}<a href="{{ '/' | relative_url }}?kind={{ k | url_encode }}">{{ k | escape }}</a>{% unless forloop.last %}; {% endunless %}{% endfor %}</dd>
+{%- if page.platforms.size > 0 %}
+<dt>Platforms</dt><dd>{{ page.platforms | join: ", " | escape }}</dd>{% endif %}
+{%- if page.developers.size > 0 %}
+<dt>Made by</dt><dd>{{ page.developers | join: ", " | escape }}</dd>{% endif %}
+{%- if page.also_known_as.size > 0 %}
+<dt>Other names</dt><dd>{{ page.also_known_as | join: "; " | escape }}</dd>{% endif %}
+<dt>Opened by</dt><dd>{% include opened_by.html by=page.opened_by %}</dd>
+{%- if page.mime_types.size > 0 %}
+<dt>MIME types</dt><dd>{% for m in page.mime_types %}<code>{{ m | escape }}</code> {% endfor %}</dd>{% endif %}
+{%- capture ids %}
+{%- if r.just_solve and r.just_solve != "" %}<li><a href="https://fileformats.archiveteam.org/wiki/{{ r.just_solve | replace: ' ', '_' | replace: '?', '%3F' | escape }}">ArchiveTeam wiki</a></li>{% endif %}
+{%- for i in r.pronom %}<li>PRONOM <a href="https://pronom.nationalarchives.gov.uk/{{ i }}">{{ i }}</a></li>{% endfor %}
+{%- for i in r.wikidata %}<li>Wikidata <a href="https://www.wikidata.org/wiki/{{ i }}">{{ i }}</a></li>{% endfor %}
+{%- for i in r.loc %}<li>Library of Congress <a href="https://www.loc.gov/preservation/digital/formats/fdd/{{ i }}.shtml">{{ i }}</a></li>{% endfor %}
+{%- for i in r.dexvert %}<li>dexvert <code>{{ i | escape }}</code></li>{% endfor %}
+{%- endcapture %}
+{%- if ids != "" %}
+<dt>Elsewhere</dt><dd><ul>{{ ids }}</ul></dd>{% endif %}
+{%- if page.needs.size > 0 %}
+<dt>Still missing here</dt><dd>{{ page.needs | join: ", " | escape }}</dd>{% endif %}
+</dl>
+{% endcapture -%}
+{{ content | replace_first: "</h1>", facts }}

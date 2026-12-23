@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{%- if page.layout == "format" %}{% assign words = content | split: "<h2" | first | split: "</dl>" | last | strip_html | normalize_whitespace | truncate: 200 %}{% else %}{% assign words = site.description %}{% endif %}
+<title>{% if page.url == "/" %}{{ site.title }}{% else %}{{ page.title | default: page.id | escape }} | {{ site.title }}{% endif %}</title>
+<meta name="description" content="{{ words | escape_once }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'%3E%3Cpath fill='%23146c74' d='M0 0h8v8H0z'/%3E%3Cpath fill='%23fff' d='M2 1h4v1H3v2h2v1H3v2H2z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+</head>
+<body>
+<header class="top">
+  <a class="site" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+  <nav>
+    {%- if page.url != "/" %}
+    <form action="{{ '/' | relative_url }}" role="search"><input type="search" name="q" aria-label="Search for a format" placeholder="Name or extension"></form>
+    {%- endif %}
+    <a href="{{ '/all-formats/' | relative_url }}">All formats</a>
+    <a href="https://github.com/bitplane/formats">GitHub</a>
+  </nav>
+</header>
+<main>
+{{ content }}
+</main>
+<footer>
+  <p>Something wrong or missing? <a href="https://github.com/bitplane/formats{% if page.layout == 'format' %}/edit/master/{{ page.path }}{% endif %}">{% if page.layout == 'format' %}Edit this page on GitHub{% else %}Help on GitHub{% endif %}</a>.
+  Text quoted from the <a href="https://fileformats.archiveteam.org/">ArchiveTeam file formats wiki</a> is CC0.</p>
+</footer>
+</body>
+</html>

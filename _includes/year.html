@@ -1,0 +1,9 @@
+{%- assign y = include.year -%}
+{%- assign mark = y | slice: 0 -%}
+{%- assign two = y | slice: 0, 2 -%}
+{%- if y == "" or y == nil -%}not known
+{%- elsif two == "<=" -%}{{ y | remove_first: "<=" }} or earlier
+{%- elsif two == ">=" -%}{{ y | remove_first: ">=" }} or later
+{%- elsif mark == "~" -%}about {{ y | remove_first: "~" }}
+{%- elsif mark == "?" -%}{{ y | remove_first: "?" }}, uncertain
+{%- else -%}{{ y }}{%- endif -%}

@@ -1,11 +1,13 @@
 title: Format encyclopedia
-description: A page for every file format
+description: How to recognise and open graphics file formats, old and new.
 url: https://bitplane.github.io
 baseurl: /formats
 permalink: pretty
-exclude: [tools]
+exclude: [tools, README.md]
 
 # formats/i/ilbm.md is published as /formats/ilbm/, so an address never depends on the folder
 defaults:
   - scope: {path: formats}
-    values: {permalink: "/:basename/"}
+    values: {permalink: "/:basename/", layout: format}
+  - scope: {path: all-formats.md}
+    values: {title: All formats, layout: default}
