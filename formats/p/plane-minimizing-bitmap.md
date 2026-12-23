@@ -81,7 +81,7 @@ Worked out from the code of `rdpmbc` and `wrpmbc`, the maker's own reader and wr
 
 A second reader and writer were made from this page alone, and compared with `rdpmbc` and `wrpmbc` in the same way. They agreed on 31,306 blocks written by both, and on 350 valid files that `wrpmbc` would not write. Of 350 damaged files, the new reader refused 200 and read the rest exactly as `rdpmbc` did.
 
-Imagemaster 1.60 itself was then run in an Amiga emulator. It opened a 640×400 picture from the new writer, and saved it again with every pixel the same. It was not tried on a real Amiga, or with a file from a real user.
+Imagemaster 1.60 itself was then run in an Amiga emulator. It opened a 640×400 picture from the new writer, and saved it again with every pixel the same. It was not tried on a real Amiga. One file from elsewhere, `Balls.pmbc`, was read too: see the open questions below.
 
 ### Header
 
