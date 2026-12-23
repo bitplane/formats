@@ -67,7 +67,7 @@ The standard itself is sold by ANSI and CSA.
 ## Original software
 
 - [Programs for DOS on the Simtel archive](http://cd.textfiles.com/simtel/simtel20/MSDOS/NAPLPS/.index.html)
-- [Drawing programs on Kirk's Comm Disc 2](http://annex.retroarchive.org/cdrom/kirks_comm2/DOS/NAPLPS/index.html)
+- [Drawing programs on Kirk's Comm Disc 2](http://annex.retroarchive.org/cdrom/kirks_comm2/DOS/NAPLPS/index.html) ([archived copy](https://web.archive.org/web/20240520072635/http://annex.retroarchive.org/cdrom/kirks_comm2//DOS/NAPLPS/index.html))
 
 ## Related formats
 

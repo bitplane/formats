@@ -1,12 +1,12 @@
 ---
 id: casio-cam
 name: "Casio CAM"
-also_known_as: []
+also_known_as: ["Casio QV CAM"]
 kinds: ["camera raw"]
 extensions: ["cam"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Casio"]
 first_released: "~1995"
 date_basis: "estimate, with a sourced limit of >=1994"
 registry_ids:
@@ -16,29 +16,24 @@ registry_ids:
   loc: []
   dexvert: ["casioQVCAM"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # Casio CAM
 
-The Casio QV-10 was the worlds first consumer LCD digital camera. (source: <http://www.computinghistory.org.uk/det/50788/Casio-QV-10A-LCD-Camera)> (source: <https://en.wikipedia.org/wiki/History_of_the_camera#Digital_SLRs_(DSLRs))> The Casio QV series camera's originally shipped with built in flash memory to store images with a special data cable to transfer to a personal computer while using the QV-Link software. (source: <https://support.casio.com/en/manual/manualfile.php?cid=001015002)> (source: <https://web.archive.org/web/19990427130502/http://www.casio.co.jp/personal/dcamera/qvlink.html)>
+Pictures from the digital cameras of Casio's QV series, starting with the QV-10. The program QV-Link copied them from the camera to a computer, and could send them back.
 
 ## How to recognise it
 
-CAM files have the header hex values "`07204D4D`" (source: <https://git.cgsecurity.org/cgit/testdisk/tree/src/file_cam.c)> (source: <https://github.com/digipres/digipres.github.io/blob/master/_sources/registries/trid/triddefs_xml/bitmap-cam-qv.trid.xml)>. Some files have JFIF encoding while others have something else. More research needed.
-
-JPEG encoded images can simply be extracted by deleting the first 54 bytes of the file and saving with .[JPG](https://fileformats.archiveteam.org/wiki/JPG) extension.
-
-Names other tools give it: `Casio QV digital CAMera bitmap`, `QV-10 Camera :cam:`, `QV-5000sx Camera :cam:`.
+The file starts `07 20 4D 4D`. The extension is `.cam`.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| Casio QV CAM | not given | [fmt/1772](https://pronom.nationalarchives.gov.uk/fmt/1772) |
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| First kind (QV-10) | not found | A JPEG picture without its headers and tables of codes | [PNGCrushCS](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/CasioQv/CasioQvFile.cs) |
+| Later kind (such as QV-5000) | not found | A complete JPEG file inside | as above |
 
 ## What opens it
 
@@ -54,7 +49,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found yet.
+- [Information about CASIO QV-10](http://www.asahi-net.or.jp/~xg2k-hys/index-e.html) by Ken-ichi Hayashi: the program `qvplay` with its source, and links to a description of the format
+- [PRONOM: fmt/1772](https://pronom.nationalarchives.gov.uk/fmt/1772)
 
 ## Samples
 
@@ -64,30 +60,17 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- [Casio QV-Link v2.6 LK-12S](https://archive.org/details/casioqvlink2.6lk12s1998)
+- QV-Link saves the pictures as TIFF, JPEG, BMP or PICT, by PRONOM's account
 
 ## Related formats
 
-None recorded yet.
+- [JPEG](../j/jpeg.md): what is inside
+- [Casio BAY raw](../c/casio-bay-raw.md): unprocessed pictures of later cameras
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### File Information
-
-QV Series cameras would capture images in a proprietary .CAM format. The CAM format appears to have different encodings, one being a JPEG format.
-
-### Software & Samples
-
-- [Casio QV-Link v2.6 LK-12S Software](https://archive.org/details/casioqvlink2.6lk12s1998)
-- [TWAIN Drivers for Windows/Macintosh](https://web.archive.org/web/20011213230332/http://world.casio.com/euro/qv/downloads/)
-- [CAM2JPG Software (archived)](https://web.archive.org/web/20011215220651/http://www2r.biglobe.ne.jp/~tascal/download/hpc/cam2jpg_e.htm)
-- [source code for QVPlay software](http://www.asahi-net.or.jp/~xg2k-hys/index-e.html)
-- [Software for CASIO QV Series](https://web.archive.org/web/19990203091430/http://hp.vector.co.jp/authors/VA008636/swindex.html)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
+From PNGCrushCS, which follows `qvplay`. After the signature comes the number of parts (2 bytes, big-endian), then 16 bytes for each part with its number and its length. The parts follow one after the other. Part 12 is a complete JPEG file. Part 3 is the picture of a QV-10: its number, three lengths, two tables of 64 values, then the brightness and the two colour parts. To get a JPEG file, a reader has to add the headers and the usual tables of codes. The stored picture has 480 × 240 pixels that are not square; it is meant to be shown at 320 × 240.
 
 ## Open questions and notes
 
@@ -95,8 +78,9 @@ None recorded yet.
 
 ## Sources
 
-- Date: <https://www.nationalarchives.gov.uk/PRONOM/fmt/1772>
+- Date: [fmt/1772](https://pronom.nationalarchives.gov.uk/fmt/1772.xml); Casio's QV-10, the first camera of the series
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Casio_CAM), CC0
 - <http://www.asahi-net.or.jp/~xg2k-hys/index-e.html>
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/CasioQv`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/CasioQv)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 89
+- [PNGCrushCS: CasioQv](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/CasioQv/CasioQvFile.cs)

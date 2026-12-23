@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
+status: researched
+needs: ["date", "samples", "original software", "specification", "reverse engineering"]
 ---
 
 # Spectrum 512 Anispec
@@ -32,11 +32,11 @@ Files begin with ASCII "`SS`".
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
-No open reader for the full picture was found.
+No program that opens the animations was found.
 
 ## Documentation
 
@@ -59,7 +59,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Spectrum 512](../s/spectrum-512.md): the picture format, with a smooshed kind that uses the same extension
 
 ## Technical specification
 
@@ -68,9 +68,12 @@ Not written yet.
 ## Open questions and notes
 
 - Other work: PNGCrushCS open issue #866 (Spectrum 512 Anispec (Atari ST animation))
+- The Atari Forum wiki's page on smooshed files names Anispec as a program that reads them. It does not describe the animation files.
 
 ## Sources
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Spectrum_512_Anispec), CC0
 - <https://archive.org/details/spectrum-512-manual-1987>
+- <https://temlib.org/AtariForumWiki/index.php/Spectrum_512_Smooshed_file_format>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html)

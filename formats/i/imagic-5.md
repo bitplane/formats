@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-From Bio-Formats: the `.hed` file has 1,024 bytes for each picture, with the date, height, width and a 4-letter type. `PACK` is one byte per pixel, `INTG` a whole number and `REAL` a fraction. The `.img` file has the plain pixels.
+From Bio-Formats: the `.hed` file has 1,024 bytes for each picture, with the date, height, width and a 4-letter type for the numbers. `PACK` is one byte per pixel, `INTG` a whole number and `REAL` a fraction. The `.img` file has the plain pixels.
 
 ## Open questions and notes
 

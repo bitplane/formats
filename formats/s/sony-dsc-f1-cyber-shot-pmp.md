@@ -6,7 +6,7 @@ kinds: ["camera raw"]
 extensions: ["pmp"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Sony"]
 first_released: "1996"
 date_basis: "sourced"
 registry_ids:
@@ -16,36 +16,40 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # Sony DSC-F1 Cyber-shot PMP
 
-No description yet.
+The picture format of the Sony DSC-F1, the first Cyber-shot camera, from 1996. It is a [JPEG](../j/jpeg.md) picture with a short header in front.
 
 ## How to recognise it
 
-Not recorded yet.
+No signature was found. A JPEG picture (`FF D8`) starts at 124.
 
 ## Versions and variants
 
-None recorded yet.
+Only one version is known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | unpacks the pictures inside: layout from: published spec; a 124-byte camera header, "documented" in its words, then one JPEG; own claims: written files checked with XnView, IrfanView, ffmpeg |
+| PNGCrushCS | reads and writes; the JPEG picture is copied out |
 | XnView | named in its format list, depth unknown |
 
 PNGCrushCS says its layout came from: published spec.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
+- [ExifTool](https://exiftool.org/): reads the header and can take out the JPEG picture
+- [pmp2jpeg.py](https://gist.github.com/ramalho/ccd58b503ccd257f1a3408423f8dcef9): a short Python script that saves the JPEG picture
+
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/Cyber-shot>
+- [ExifTool: Sony PMP Tags](https://exiftool.org/TagNames/Sony.html): the header field by field
+- [Optimal Conversion of DSC-F1 PMP to JPEG](https://mike.pub/20041015-pmp-to-jpeg): notes by an owner of the camera
 
 ## Samples
 
@@ -57,11 +61,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [JPEG](../j/jpeg.md)
 
 ## Technical specification
 
-Not written yet.
+A header of 124 bytes and then a whole JPEG file. The start of the JPEG file is at 8 and its length at 12. The width is at 22, the height at 24, the way the camera was held at 27 and the quality at 29. A comment is at 52 and the date from 76. Exposure details follow.
 
 ## Open questions and notes
 
@@ -72,3 +76,5 @@ None recorded yet.
 - Date: <https://en.wikipedia.org/wiki/Cyber-shot>
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/SonyPmp`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/SonyPmp)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 416
+- <https://exiftool.org/TagNames/Sony.html>
+- <https://mike.pub/20041015-pmp-to-jpeg>

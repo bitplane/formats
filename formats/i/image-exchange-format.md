@@ -58,7 +58,7 @@ None found yet.
 
 ## Technical specification
 
-From RFC 1314: a TIFF file of class B, with one or more pages. The usual sizes are those of fax machines, 98 or 196 dots per inch.
+From RFC 1314: a TIFF file of class B, with one or more pages. It allows the sizes of fax machines, or 300, 400 or 600 dots per inch.
 
 ## Open questions and notes
 

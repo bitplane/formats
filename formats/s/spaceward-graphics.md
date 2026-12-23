@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["r", "cvs", "rir"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Spaceward"]
 first_released: "~1996"
 date_basis: "sourced"
 registry_ids:
@@ -16,7 +16,7 @@ registry_ids:
   loc: []
   dexvert: ["satoriPaint"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["versions", "specification", "original software", "reverse engineering"]
 ---
 
@@ -26,11 +26,21 @@ Spaceward Graphics refers to the graphics file formats associated with a company
 
 ## How to recognise it
 
-Names other tools give it: `Satori Paint Canvas`, `Satori RIR scaled raster`.
+| File | Start of the file |
+|---|---|
+| `.cvs` | `30 00 00 00` and the text `GLCWIND picture file (c) Spa...` |
+| `.rir` | `A1 00 00 00`, with `RIR scaled rasters (c) Spaceward` at 16 |
+| `.r` | not found |
+
+From TrID.
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | What it holds |
+|---|---|
+| `.r` | a picture |
+| `.cvs` | a Satori canvas; the wiki takes it for a drawing |
+| `.rir` | a picture stored at several sizes, going by its signature |
 
 ## What opens it
 
@@ -50,16 +60,11 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-### More links
-
-- [Satori Paint](https://en.wikipedia.org/wiki/Satori_Paint)
-- [Satori website](http://www.satoripaint.com/) (Seems to be abandoned)
-  - [Supported Raster Image Formats](http://www.satoripaint.com/ProdInfo/imageformats.htm)
+None found.
 
 ## Samples
 
 - [dexvert samples: satoriPaint](https://sembiance.com/fileFormatSamples/image/satoriPaint/)
-- 229 on DiscMaster, "all appear to be ones distributed with the program itself"
 
 ## Original software
 
@@ -69,7 +74,7 @@ Not all of these have been checked against the table above.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
@@ -88,9 +93,11 @@ For ".R" format, [Image Alchemy](https://fileformats.archiveteam.org/wiki/Image_
 ## Open questions and notes
 
 - Other work: PNGCrushCS open issue #1077 (Spaceward Graphics / Satori (.r, .rir))
+- The Satori website that the wiki lists now leads to an unrelated search engine.
 
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/Spaceward_Graphics>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Spaceward_Graphics), CC0
 - [dexvert: `src/format/image/satoriPaint.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/satoriPaint.js)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html)

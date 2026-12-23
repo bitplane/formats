@@ -39,14 +39,14 @@ Names other tools give it: `Infinity Engine graphic`, `Infinity Engine tileset`.
 | MOS V2 | the pictures are in other files (PVRZ) | GemRB |
 | TIS with palette | squares with 256 colours each | IESDP |
 | TIS with PVRZ | only for the Enhanced Edition games | IESDP |
-| TIZ | packed TIS | dexvert |
+| TIZ | another extension for TIS | dexvert |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | [GemRB](https://github.com/gemrb/gemrb) (C++) | decodes MOS V1, MOSC and V2, and both kinds of TIS |
-| [Near Infinity](https://github.com/NearInfinityBrowser/NearInfinity) (Java) | decodes MOS V1 |
+| [Near Infinity](https://github.com/NearInfinityBrowser/NearInfinity) (Java) | decodes both versions of MOS and TIS |
 | dexvert | AI-written decoders for both |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -85,3 +85,5 @@ None recorded yet.
 - [IESDP: MOS](https://gibberlings3.github.io/iesdp/file_formats/ie_formats/mos_v1.htm)
 - [IESDP: TIS](https://gibberlings3.github.io/iesdp/file_formats/ie_formats/tis_v1.htm)
 - [Wikipedia: Infinity Engine](https://en.wikipedia.org/wiki/Infinity_Engine)
+- [GemRB: MOSImporter.cpp](https://github.com/gemrb/gemrb/blob/master/gemrb/plugins/MOSImporter/MOSImporter.cpp)
+- [GemRB: TISImporter.cpp](https://github.com/gemrb/gemrb/blob/master/gemrb/plugins/TISImporter/TISImporter.cpp)

@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["jpg"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["E.S.I."]
 first_released: "2001"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["cdViewEncryptedJPG"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # CDView encrypted image
@@ -36,7 +36,7 @@ Names other tools give it: `CDView Encrypted JPG`, `CDView encrypted JPEG bitmap
 
 ## Versions and variants
 
-None recorded yet.
+There are no versions.
 
 ## What opens it
 
@@ -47,32 +47,26 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 CDView might require some sort of passcode to make it work.
 
-- CDView 2001: The files in [this directory](https://discmaster.textfiles.com/browse/7329/PCCREATION3.iso/Pc_creation/idcode) (excluding subdirectories)
-- [deark](https://entropymine.com/deark/)
-
 ## Documentation
 
-None found yet.
+- [deark: `jpeg.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/jpeg.c), module `cdview_enc`
 
 ## Samples
 
-All images should be assumed to be NSFW.
-- <https://discmaster.textfiles.com/browse/34243/samuko.iso/pc/SAMUKO/IDCODE/MANGA202> - Some JPEG, some GIF
+None that can be linked.
 - [dexvert samples: cdViewEncryptedJPG](https://sembiance.com/fileFormatSamples/image/cdViewEncryptedJPG/)
 
 ## Original software
 
-None recorded yet.
+None that can be linked.
 
 ## Related formats
 
-None recorded yet.
+- [JPEG](../j/jpeg.md) and [GIF](../g/gif.md): what is inside
 
 ## Technical specification
 
@@ -88,7 +82,7 @@ Essentially, to decrypt or encrypt a file, [xor](https://fileformats.archiveteam
 
 ## Open questions and notes
 
-None recorded yet.
+- The wiki names samples on a site that refuses automated readers, so its links were left out. They hold adult content.
 
 ## Sources
 

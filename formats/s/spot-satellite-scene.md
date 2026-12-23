@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "specification", "samples", "original software"]
 ---
 
 # SPOT satellite scene (CEOS)
 
-No description yet.
+Pictures from the SPOT satellites, which photograph the Earth. The first, SPOT 1, was launched on 22 February 1986.
 
 ## How to recognise it
 
-Not recorded yet.
+No signature was found in the sources read.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
@@ -39,12 +39,14 @@ None recorded yet.
 | Pillow plugin (third party) | reads, with conditions |
 | netpbm spottopgm spottopgm | decodes the picture |
 | XnView | named in its format list, depth unknown |
+| netpbm spottopgm | reads one band at a time; made with only a few example files |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/SPOT_(satellite)>
+- [netpbm: spottopgm](https://netpbm.sourceforge.net/doc/spottopgm.html)
+- [Wikipedia: SPOT](https://en.wikipedia.org/wiki/SPOT_(satellite))
 
 ## Samples
 
@@ -56,11 +58,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Spot DIMAP](../s/spot-dimap.md): a later way to deliver the pictures
 
 ## Technical specification
 
-Not written yet.
+One or three bands. Pictures have about 3000 lines of 3000 or more pixels. The file gives the width but not the number of lines, says netpbm's manual.
 
 ## Open questions and notes
 
@@ -71,3 +73,4 @@ None recorded yet.
 - Date: <https://en.wikipedia.org/wiki/SPOT_(satellite)>
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 396
+- <https://netpbm.sourceforge.net/doc/spottopgm.html>

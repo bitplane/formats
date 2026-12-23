@@ -1,23 +1,23 @@
 ---
 id: cgm
 name: "CGM"
-also_known_as: []
+also_known_as: ["Computer Graphics Metafile", "ISO 8632", "WebCGM"]
 kinds: ["raster and vector"]
 extensions: ["cgm"]
 mime_types: ["image/cgm"]
 platforms: []
-developers: []
+developers: ["ANSI", "ISO"]
 first_released: "1986"
 date_basis: "sourced"
 registry_ids:
   just_solve: "CGM"
-  pronom: ["fmt/306"]
+  pronom: ["x-fmt/142", "fmt/303", "fmt/304", "fmt/301", "fmt/305", "fmt/302", "fmt/306"]
   wikidata: ["Q1122267"]
   loc: ["fdd000521"]
   dexvert: ["cgm"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # CGM
@@ -26,25 +26,18 @@ CGM (Computer Graphics Metafile) is a format for storing graphics in multiple ma
 
 ## How to recognise it
 
-| Version | PRONOM |  |
-|---|---|---|
-| 1 | ASCII | [x-fmt/142](https://pronom.nationalarchives.gov.uk/x-fmt/142) |
-| binary | [fmt/303](https://pronom.nationalarchives.gov.uk/fmt/303) |  |
-| 2 | binary | [fmt/304](https://pronom.nationalarchives.gov.uk/fmt/304) |
-| 3 | ASCII | [fmt/301](https://pronom.nationalarchives.gov.uk/fmt/301) |
-| binary | [fmt/305](https://pronom.nationalarchives.gov.uk/fmt/305) |  |
-| 4 | ASCII | [fmt/302](https://pronom.nationalarchives.gov.uk/fmt/302) |
-| binary | [fmt/306](https://pronom.nationalarchives.gov.uk/fmt/306) |  |
-
-Names other tools give it: `Computer Graphics Metafile`, `binary Computer Graphics Metafile`, `clear text Computer Graphics Metafile`.
+The kind written as plain text starts with `BEGMF`, a figure from the standard's name for "begin metafile" that was not checked here. The PRONOM entries below have signatures for each kind.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| Computer Graphics Metafile (Binary) | 4 | [fmt/306](https://pronom.nationalarchives.gov.uk/fmt/306) |
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 1 | 1986 (ANSI), 1987 (ISO) | Lines, areas, text and plain pictures | [Wikipedia](https://en.wikipedia.org/wiki/Computer_Graphics_Metafile), [Encyclopedia of Graphics File Formats](https://www.fileformat.info/format/cgm/egff.htm), [text](https://pronom.nationalarchives.gov.uk/x-fmt/142), [binary](https://pronom.nationalarchives.gov.uk/fmt/303) |
+| 2 | <=1992 | Closed figures | as above, [binary](https://pronom.nationalarchives.gov.uk/fmt/304) |
+| 3 | <=1992 | Curves, packed pictures in tiles | as above, [text](https://pronom.nationalarchives.gov.uk/fmt/301), [binary](https://pronom.nationalarchives.gov.uk/fmt/305) |
+| 4 | not found | Not described in the sources read | [text](https://pronom.nationalarchives.gov.uk/fmt/302), [binary](https://pronom.nationalarchives.gov.uk/fmt/306) |
+| ISO/IEC 8632:1999 | 1999 | Second edition of the standard | [Wikipedia](https://en.wikipedia.org/wiki/Computer_Graphics_Metafile) |
+| WebCGM | 17 December 2001 | A reduced form for web pages; 2.0 in January 2007, 2.1 on 1 March 2010 | as above, [W3C](https://www.w3.org/TR/webcgm21/) |
 
 ## What opens it
 
@@ -65,45 +58,37 @@ As PRONOM lists them:
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
+### From the ArchiveTeam wiki
 
-Not all of these have been checked against the table above.
-
-- [UniConvertor (archived)](https://web.archive.org/web/20161025233143/https://sk1project.net/modules.php?name=Products&product=uniconvertor)
 - [UniConvertor (current)](https://sk1project.net/uc2/)
 - [LibreOffice](https://www.libreoffice.org/)
 
 ## Documentation
 
-- [ISO/IEC 8632-1:1999](https://standards.iso.org/ittf/PubliclyAvailableStandards/c032378_ISO_IEC_8632-1_1999(E).zip)
-- [ISO/IEC 8632-1:1999/Cor 2:2007](https://standards.iso.org/ittf/PubliclyAvailableStandards/c032381_ISO_IEC_8632-4_1999(E).zip)
-- [ISO/IEC 8632-3:1999](https://standards.iso.org/ittf/PubliclyAvailableStandards/c032380_ISO_IEC_8632-3_1999(E).zip)
-- [ISO/IEC 8632-4:1999](https://standards.iso.org/ittf/PubliclyAvailableStandards/c032381_ISO_IEC_8632-4_1999(E).zip)
-
+- ISO/IEC 8632:1999, in four parts; ISO gives it away for free on its page of publicly available standards, which refuses automated readers, so there is no direct link here
+- [WebCGM 2.1](https://www.w3.org/TR/webcgm21/), W3C Recommendation
+- [CGM File Format Summary](https://www.fileformat.info/format/cgm/egff.htm), from the Encyclopedia of Graphics File Formats
 ### More links
-
 - [Wikipedia article](https://en.wikipedia.org/wiki/Computer_Graphics_Metafile)
-- [CGM File Format Summary](https://www.fileformat.info/format/cgm/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
 - [Some discussion about what CGM is](http://www.textfiles.com/programming/FORMATS/cgm.txt)
 
 ## Samples
 
-- <http://www.fileformat.info/format/cgm/sample/index.htm>
 - <http://cd.textfiles.com/libris/GRAPHICS/CLIP_ART/> → [2738A.ZIP](http://cd.textfiles.com/libris/GRAPHICS/CLIP_ART/2738A.ZIP), [2738B.ZIP](http://cd.textfiles.com/libris/GRAPHICS/CLIP_ART/2738B.ZIP)
 - [CGM Samples](https://archive.org/download/word-perfect-clip-art-premium-mac-win-1994/WordPerfect_ClipArt_Premium_MacWin_1994.iso/)
 - [dexvert samples: cgm](https://sembiance.com/fileFormatSamples/image/cgm/)
 
 ## Original software
 
-None recorded yet.
+Many programs write CGM. No single original program was found.
 
 ## Related formats
 
-None recorded yet.
+- [SVG](../s/svg.md) and [DXF](../d/dxf-drawing-interchange-format.md): the formats that have mostly replaced it
 
 ## Technical specification
 
-Not written yet.
+From the Encyclopedia of Graphics File Formats. A file is a list of commands that draw the picture, starting with "begin metafile". There are three ways to write the same commands: as short codes made of letters, in binary, and as readable text. A file can hold several pictures. Pictures made of dots are stored as cells, which can be packed with run lengths or fax codes. Programs may add commands of their own, and many read only part of the standard.
 
 ## Open questions and notes
 

@@ -1,12 +1,12 @@
 ---
 id: cebratext
 name: "CebraText"
-also_known_as: []
+also_known_as: ["TTX", "TTV"]
 kinds: ["text or character art"]
 extensions: ["ttx"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Cebra"]
 first_released: "2003"
 date_basis: "sourced"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["cebraText"]
 opened_by: "open tool"
-status: draft
+status: researched
 needs: ["versions", "specification"]
 ---
 
 # CebraText
 
-CebraText was a character based editor released in 2003. Its native format was `ttx` but it also supported opening TeleText files ending in `.ttv`
+Teletext pages from CebraText, a free editor for Windows by the Danish company Cebra. Teletext pages are screens of letters and simple blocks, sent along with a television signal.
 
 ## How to recognise it
 
@@ -42,18 +42,15 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
+### From the ArchiveTeam wiki
 
-Not all of these have been checked against the table above.
-
-- [CebraText](https://web.archive.org/web/20180330054702/http://projects.lektrolab.com/microtel/technical_information.htm)
-- [abydos](http://snisurset.net/code/abydos/)
+- [CebraText](http://projects.lektrolab.com/microtel/technical_information.htm)
 
 ## Documentation
 
+None found yet.
 ### More links
-
-- [Tutorial](http://projects.lektrolab.com/microtel/tutorial_1_0.htm)
+- [CebraText Quick Tutorial](http://projects.lektrolab.com/microtel/tutorial_1_0.htm) by Paul B. Davis
 
 ## Samples
 
@@ -61,11 +58,11 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [CebraText](http://projects.lektrolab.com/microtel/technical_information.htm): free, for Windows 9x to XP; the page links to the installer
 
 ## Related formats
 
-None recorded yet.
+- `.ttv`, called "971 Format" by the program: another teletext format that it saves
 
 ## Technical specification
 

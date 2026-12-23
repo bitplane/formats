@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # SPIF
@@ -32,15 +32,11 @@ Not recorded yet.
 
 ## Versions and variants
 
-None recorded yet.
+Only one version is known.
 
 ## What opens it
 
-| Program | What it does |
-|---|---|
-| any JPEG reader after splitting | unpacks the pictures inside: "multiple independent JPEG files" |
-
-This comes from an independent secondary source. No files have been opened to test it.
+SPIF's own JavaScript viewer shows the files in a web browser. Any program that can find [JPEG](../j/jpeg.md) files inside another file could take the pictures out.
 
 ## Documentation
 
@@ -55,15 +51,15 @@ This comes from an independent secondary source. No files have been opened to te
 
 ## Original software
 
-None recorded yet.
+- [multires on GitHub](https://github.com/kig/multires): the viewer and tools; open source
 
 ## Related formats
 
-None recorded yet.
+- [JPEG](../j/jpeg.md): the pictures inside
 
 ## Technical specification
 
-Not written yet.
+A header lists the start and size of each picture. The pictures follow, smallest first. Each is the same picture at another size. The viewer loads only as far as it needs for the size on the screen.
 
 ## Open questions and notes
 
@@ -73,3 +69,4 @@ None recorded yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/SPIF>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/SPIF), CC0
+- <http://fhtr.org/multires/spif/spif.html>

@@ -1,14 +1,14 @@
 ---
 id: charpad
 name: "CharPad"
-also_known_as: []
+also_known_as: ["CTM"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["ctm"]
 mime_types: []
 platforms: ["Commodore 64"]
-developers: []
-first_released: "2003"
-date_basis: "sourced"
+developers: ["Subchrist Software"]
+first_released: "~2003"
+date_basis: "estimate, with a sourced limit of <=2020"
 registry_ids:
   just_solve: "CharPad"
   pronom: []
@@ -16,21 +16,24 @@ registry_ids:
   loc: []
   dexvert: ["charPad"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["date", "versions"]
 ---
 
 # CharPad
 
-CharPad is a file format associated with the CharPad Windows application that helps create C64 graphics.
+Characters, tiles and maps for Commodore 64 games, made with CharPad, an editor for Windows. A map is built from tiles, and a tile from characters of 8 × 8 pixels.
 
 ## How to recognise it
 
-Names other tools give it: `CharPad`.
+The file starts with the letters `CTM`. The next byte is the version. The extension is `.ctm`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 5 | not found | The only version that RECOIL reads | [RECOIL](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu) |
+| Others | not found | Not described in the sources read | as above |
 
 ## What opens it
 
@@ -41,16 +44,9 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [CharPad](https://subchristsoftware.itch.io/charpad-c64-free)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-None found yet.
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeCtm`
 
 ## Samples
 
@@ -58,15 +54,15 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- CharPad C64 (free) is on itch.io, a site that refuses automated readers, so it was not checked
 
 ## Related formats
 
-None recorded yet.
+- [C64 bitmap font](../c/c64-bitmap-font.md): the characters alone
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source, for version 5. The header has 20 bytes. Offset 8 tells how colours are given: one for all, one per tile or one per character. Flags at 9 say whether there are tiles and whether pixels have 2 bits. Then come the number of characters, the number of tiles, the size of a tile and the size of the map. After the header come 8 bytes for each character, one byte for its colour, the tiles, the colours of the tiles, and the map with 2 bytes for each place.
 
 ## Open questions and notes
 
@@ -74,7 +70,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: <https://csdb.dk/release/?id=26959>
+- Date: [RECOIL news](https://recoil.sourceforge.net/news.html) (reads it since version 5.1.0, 8 September 2020); the first survey named <https://csdb.dk/release/?id=26959>, a site that refuses automated readers
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/CharPad), CC0
 - [dexvert: `src/format/image/charPad.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/charPad.js)
 - [recoil: `recoil.fu` line 11739](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L11739)

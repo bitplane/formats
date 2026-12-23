@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["411"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Sony"]
 first_released: "<=1998"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["mavicaThumbnail"]
 opened_by: "library"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["original software"]
 ---
 
 # Sony Mavica 411
@@ -34,14 +34,14 @@ Names other tools give it: `Mavica Thumbnail :411:`.
 
 ## Versions and variants
 
-None recorded yet.
+Only one version is known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | Pillow plugin (third party) | reads, with conditions |
-| netpbm 411toppm | decodes the picture |
+| netpbm 411toppm | reads; no writing |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -51,17 +51,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): 411toppm
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 - [Javica](https://geocities.ws/mikeyshivas/javica.html) [2](http://web.archive.org/web/20021030171750/http://www.geocities.com/siliconvalley/hills/3140/javica.html)
 
 - [Sony Mavica 411 to PPM file converter](http://alumnus.caltech.edu/~sla/411toppm.html) (origin of Netpbm's 411toppm)
 
 ## Documentation
 
-### More links
-
-- [Sony Mavica](https://en.wikipedia.org/wiki/Sony_Mavica)
+- [netpbm: `411toppm.c`](https://sourceforge.net/p/netpbm/code/HEAD/tree/advanced/converter/ppm/411toppm.c), with notes on the layout
 
 ## Samples
 
@@ -76,11 +72,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Raw bitmap](../r/raw-bitmap.md)
 
 ## Technical specification
 
-Not written yet.
+64x48 pixels with no header. Every four pixels take six bytes: four brightness values, then one U and one V value for all four. Sony did not publish the layout. Steve Allen worked it out for the netpbm program.
 
 ## Open questions and notes
 
@@ -92,3 +88,5 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Sony_Mavica_411), CC0
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 268
+- <https://netpbm.sourceforge.net/doc/411toppm.html>
+- <https://sourceforge.net/p/netpbm/code/HEAD/tree/advanced/converter/ppm/411toppm.c>

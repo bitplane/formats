@@ -1,12 +1,12 @@
 ---
 id: cfast-disney-animation-studio
 name: "CFAST Disney Animation Studio"
-also_known_as: []
+also_known_as: ["CFT"]
 kinds: ["animation"]
 extensions: ["cft"]
 mime_types: []
 platforms: ["Amiga"]
-developers: []
+developers: ["Walt Disney Software"]
 first_released: "1991"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["reverse engineering"]
 ---
 
 # CFAST Disney Animation Studio
@@ -26,19 +26,20 @@ CFAST is an animated raster graphics format associated with the Disney Animation
 
 ## How to recognise it
 
-Not recorded yet.
+The file starts with `GUCF`, `LOCK` or `STDY`. `LOCK` marks a film that should not be changed, and `STDY` one of Disney's samples.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| CFAST, `.cft` | 1991 | The kind described below | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/CFAST) |
+| `.sec` | not found | A different format of the same program | as above |
 
 ## What opens it
 
 No open reader for the full picture was found.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [Disney Animation Studio](https://fileformats.archiveteam.org/wiki/Disney_Animation_Studio)
 - [DASFLICK.ARJ](http://cd.textfiles.com/silvercollection/disc2/GRAPHVEW/DASFLICK.ARJ) → FLICK.EXE - Player for MS-DOS
@@ -54,19 +55,17 @@ Not all of these have been checked against the table above.
 ## Samples
 
 - [DASFLICK.ARJ](http://cd.textfiles.com/silvercollection/disc2/GRAPHVEW/DASFLICK.ARJ)
-  - [DASFLICK.ZIP](https://www.pcorner.com/list/ANIM/DASFLICK.ZIP/INFO/) - Another copy
 - [dexvert samples: disneyCFAST](https://sembiance.com/fileFormatSamples/video/disneyCFAST/)
 
 ## Original software
 
 - Disney's The Animation Studio (1991); Amiga, DOS; full program
 - Where: Disney Animation Studio for DOS and Amiga, with a user guide, on archive.org
-- Best starting point available: a program that writes it
 - Remark: which edition writes .cft was not checked
 
 ## Related formats
 
-None recorded yet.
+- [ANIM](../a/anim.md): another film format for the Amiga
 
 ## Technical specification
 

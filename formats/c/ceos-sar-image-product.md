@@ -6,8 +6,8 @@ kinds: ["scientific or geospatial"]
 extensions: ["dat"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "~1982"
+developers: ["Committee on Earth Observation Satellites"]
+first_released: "~1984"
 date_basis: "unsourced estimate"
 registry_ids:
   just_solve: ""
@@ -16,33 +16,35 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples"]
 ---
 
 # CEOS SAR / image product
 
-No description yet.
+Pictures from satellites with radar or cameras, in a form agreed by a committee of space agencies (CEOS). It was used for ERS, JERS-1, Radarsat, PALSAR and Spot.
 
 ## How to recognise it
 
-Not recorded yet.
+Not found. A product is a set of files; the picture is in one of them, and the others describe it.
 
 ## Versions and variants
 
-None recorded yet.
+No list of versions was found. Each agency has its own variant.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GDAL | decodes the picture: two drivers: 8-bit Spot scenes, and radar products from ERS, JERS-1, Radarsat and PALSAR; others may fail |
+| GDAL, driver CEOS | reads pictures from Spot Image with 8 bits; no position data |
+| GDAL, driver SAR_CEOS | reads radar pictures from Radarsat, JERS-1, ERS and PALSAR, with position data; other products may fail |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://gdal.org/drivers/raster/ceos.html>
+- [GDAL: CEOS](https://gdal.org/drivers/raster/ceos.html)
+- [GDAL: SAR_CEOS](https://gdal.org/drivers/raster/sar_ceos.html)
 
 ## Samples
 
@@ -54,7 +56,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None found yet.
 
 ## Technical specification
 
@@ -62,7 +64,7 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- The committee itself dates from September 1984, by [Wikipedia](https://en.wikipedia.org/wiki/Committee_on_Earth_Observation_Satellites). The tape format behind this one may be older.
 
 ## Sources
 

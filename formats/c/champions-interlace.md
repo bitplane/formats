@@ -1,13 +1,13 @@
 ---
 id: champions-interlace
 name: "Champions' Interlace"
-also_known_as: []
+also_known_as: ["CIN", "CCI"]
 kinds: ["raster"]
 extensions: ["cci", "cin"]
 mime_types: []
 platforms: ["Atari 8-bit"]
 developers: []
-first_released: "?1998"
+first_released: "~1998"
 date_basis: "unsourced estimate"
 registry_ids:
   just_solve: "Champions' Interlace"
@@ -16,23 +16,26 @@ registry_ids:
   loc: []
   dexvert: ["championsInterlace"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # Champions' Interlace
 
-Champions' Interlace is a graphics program for the Atari line of home computers. `.cci` files are compressed versions of `.cin` files.
+A picture from Champions' Interlace, a drawing program for the 8-bit Atari computers. Two images are shown in turn to get more colours. `.cci` files are packed `.cin` files.
 
 ## How to recognise it
 
-Currently known `.cin` files are either 15360, 16004 or 16384 bytes long.
-
-Names other tools give it: `Compressed Champions' Interlace bitmap`.
+A `.cci` file starts with the text `CIN 1.2 `. A `.cin` file has no signature and has 15,360, 16,004 or 16,384 bytes.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| `.cin`, 15,360 bytes | not found | No colours of its own; 192 lines | [RECOIL](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu) |
+| `.cin`, 16,004 bytes | not found | Four colours for the whole picture; 200 lines | as above |
+| `.cin`, 16,384 bytes | not found | Four colours for each line; 192 lines | as above |
+| `.cci` | not found | The last kind, packed | as above |
 
 ## What opens it
 
@@ -42,17 +45,11 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeCin` and `DecodeCci`
 ### More links
-
-- [Champion's Interlace v1.2](https://atarionline.pl/v01/index.php?ct=utils&sub=2.%20Grafika&tg=Champions%27%20Interlace)
+- [Champion's Interlace v1.2](https://atarionline.pl/v01/index.php?ct=utils&sub=2.%20Grafika&tg=Champions%27%20Interlace), in Polish
 
 ## Samples
 
@@ -64,11 +61,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None found yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The first half has 40 bytes for each line, 160 pixels with 2 bits each. The second half has 80 pixels per line with 4 bits, in turn colours and brightness. The computer changes between the halves on every line, and in the next image swaps them. The packed kind goes through the data column by column.
 
 ## Open questions and notes
 

@@ -22,7 +22,7 @@ needs: ["date", "samples", "original software"]
 
 # Island Graphics TIFF
 
-Island Graphics TIFF is a variant of the [TIFF](../t/tiff.md) graphic format used by software from Island Graphics, which has been developing graphics software for Unix-type platforms since the 1980s. ([Islandsoft](http://www.islandsoft.com/products.html) is an office software company that was spun off from Island Graphics.)
+Island Graphics TIFF is a variant of the [TIFF](../t/tiff.md) graphic format used by software from Island Graphics, which has been developing graphics software for Unix-type platforms since the 1980s. ([Islandsoft](https://web.archive.org/web/19970414170349/http://www.islandsoft.com/products.html) is an office software company that was spun off from Island Graphics.)
 
 ## How to recognise it
 
@@ -36,7 +36,7 @@ None were found.
 
 | Program | What it does |
 |---|---|
-| Pillow, ImageMagick, image-rs | only as a TIFF file; may ignore the extra tags |
+| programs that read TIFF | should open the picture, but may ignore the extra tags; not checked |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 

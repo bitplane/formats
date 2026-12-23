@@ -3,10 +3,10 @@ id: spot-dimap
 name: "Spot DIMAP"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: ["dim"]
+extensions: ["dim", "xml"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Spot Image"]
 first_released: "~2002"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,33 +16,39 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # Spot DIMAP
 
-No description yet.
+The way pictures from SPOT satellites are delivered. An XML file describes the picture, and a separate file holds it.
 
 ## How to recognise it
 
-Not recorded yet.
+A folder with one of the files in the table below.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Main file |
+|---|---|
+| DIMAP 1 | `METADATA.DIM` |
+| DIMAP 2 | `VOL_PHR.XML` |
+| DIMAP 2, VHR-2020 | `VOL_PNEO.XML` |
+
+From GDAL's documentation.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GDAL | unpacks the pictures inside: the pictures are mostly TIFF files that DIMAP describes |
+| GDAL | reads all three; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://gdal.org/drivers/raster/dimap.html>
+- [GDAL: Spot DIMAP](https://gdal.org/en/stable/drivers/raster/dimap.html)
 
 ## Samples
 
@@ -54,11 +60,12 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [TIFF](../t/tiff.md): the usual format of the picture
+- [SPOT satellite scene](../s/spot-satellite-scene.md): an older format for the same satellites
 
 ## Technical specification
 
-Not written yet.
+The XML file names the picture file and says what each band is and where on the Earth the picture lies. The picture file is often a TIFF file. A product can have several parts.
 
 ## Open questions and notes
 

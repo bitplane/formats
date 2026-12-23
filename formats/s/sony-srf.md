@@ -4,9 +4,9 @@ name: "Sony SRF"
 also_known_as: []
 kinds: ["camera raw"]
 extensions: ["srf"]
-mime_types: []
+mime_types: ["image/x-sony-srf"]
 platforms: []
-developers: []
+developers: ["Sony"]
 first_released: "2003"
 date_basis: "sourced"
 registry_ids:
@@ -16,35 +16,36 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # Sony SRF
 
-No description yet.
+The first raw picture format of Sony's Cyber-shot cameras. It came with the DSC-F828, which was announced in August 2003 and sold from January 2004. SRF probably stands for Sony Raw File.
 
 ## How to recognise it
 
-Not recorded yet.
+A TIFF file with the low byte first (`49 49 2A 00`). The extension and the camera name inside tell it apart.
 
 ## Versions and variants
 
-None recorded yet.
+The DSC-F828 and the DSC-V3 (December 2004) write it.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ImageMagick | reads, with conditions |
-| LibRaw | decodes the picture |
+| ImageMagick | reads through LibRaw; no writing |
+| LibRaw | reads; no writing |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/Sony_Cyber-shot_DSC-F828>
+- [Description of Sony RAW file formats](https://github.com/lclevy/sony_raw): structure of a file from the DSC-F828
+- [Library of Congress: camera raw formats](https://www.loc.gov/preservation/digital/formats/fdd/fdd000241.shtml)
 
 ## Samples
 
@@ -56,11 +57,12 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Sony SR2](../s/sony-sr2.md): the format after it
+- [TIFF](../t/tiff.md): the container
 
 ## Technical specification
 
-Not written yet.
+A TIFF file. The raw picture has 12 bits for each pixel and is not compressed. Sony's own notes in the file are in several parts. Two of these are encrypted.
 
 ## Open questions and notes
 
@@ -72,3 +74,5 @@ Not written yet.
 - [libraw](https://github.com/LibRaw/LibRaw)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 417
 - <https://pillow.readthedocs.io/en/latest/handbook/third-party-plugins.html>
+- <https://github.com/lclevy/sony_raw>
+- <https://www.loc.gov/preservation/digital/formats/fdd/fdd000241.shtml>

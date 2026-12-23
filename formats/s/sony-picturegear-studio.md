@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["document, catalogue or container"]
 extensions: ["amu", "lmu", "bxu"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Sony"]
 first_released: "~2000"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,29 +16,31 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "samples", "reverse engineering"]
 ---
 
 # Sony PictureGear Studio
 
-Sony's exclusive PictureGear Studio is a software package bundled with Vaio systems as well as some photo printers in the early 2000's. Discontinued around 2005. Software consists of software titles PhotoAlbum, PrintStudio and Binder.
+Project files of PictureGear Studio, a set of Sony programs for albums, prints and binders. It came with Vaio computers and some photo printers in the early 2000s.
 
 ## How to recognise it
 
-- .AMU files are album files created by PhotoAlbum. .AMD are template files.
-- .LMU files are PrintStudio project files for printing Postcards, Calendars, and Labels. .LMD files are template files.
-- .BXU files are Binder project files for printing Diaries, Recipes, etc. .BXT are template files.
+From PRONOM:
+
+| Kind | Start of the file |
+|---|---|
+| PhotoAlbum | `10 00 00 00 01 00 00 01` |
+| PrintStudio | `4C 4D 55 44 00 00 01 00` (`LMUD`) |
+| Binder | `38 00 00 00 54 47 42 4E` |
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| Sony PictureGear Studio PhotoAlbum | not given | [fmt/1333](https://pronom.nationalarchives.gov.uk/fmt/1333) |
-| Sony PictureGear Studio PrintStudio | not given | [fmt/1334](https://pronom.nationalarchives.gov.uk/fmt/1334) |
-| Sony PictureGear Studio Binder | not given | [fmt/1335](https://pronom.nationalarchives.gov.uk/fmt/1335) |
+| Program | Project | Template | PRONOM |
+|---|---|---|---|
+| PhotoAlbum | `.amu` | `.amd` | [fmt/1333](https://pronom.nationalarchives.gov.uk/fmt/1333) |
+| PrintStudio | `.lmu` | `.lmd` | [fmt/1334](https://pronom.nationalarchives.gov.uk/fmt/1334) |
+| Binder | `.bxu` | `.bxt` | [fmt/1335](https://pronom.nationalarchives.gov.uk/fmt/1335) |
 
 ## What opens it
 

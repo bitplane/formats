@@ -6,7 +6,7 @@ kinds: ["camera raw"]
 extensions: ["arw"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Sony"]
 first_released: "2006"
 date_basis: "sourced"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["arw"]
 opened_by: "library"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Sony ARW
 
-Sony ARW is a raw image format used by some Sony digital cameras. It is based on [TIFF](../t/tiff.md).
+The raw picture format of Sony's Alpha cameras. It first came with the DSLR-A100 of July 2006 and is based on [TIFF](../t/tiff.md). ARW probably stands for Alpha RAW.
 
 ## How to recognise it
 
@@ -32,19 +32,24 @@ Names other tools give it: `Sony ARW RAW Image File`, `Sony digital camera RAW i
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
+| Version | First camera | What changed |
 |---|---|---|
-| Sony ARW RAW Image File | 1.x | [fmt/191](https://pronom.nationalarchives.gov.uk/fmt/191) |
-| Sony ARW RAW Image File | 2.x | [fmt/1127](https://pronom.nationalarchives.gov.uk/fmt/1127) |
+| 1.0 | A100, 2006 | 12 bits, not compressed |
+| 2.0 | A700, 2007 | |
+| 2.1 | A900, 2008 | adds a smaller kind that loses some detail (cRAW) |
+| 2.3 | RX100, 2012 | 14 bits from the A99 on |
+| 4.0 | A1, 2021 | adds compression that loses nothing |
+| 5.0 | A9 III, 2023 | |
+| 6.0 | A7 V, 2026 | |
+
+A variant named ARQ came in 2017. It joins several shots that the camera takes with its sensor slightly moved. The table is from [Description of Sony RAW file formats](https://github.com/lclevy/sony_raw). PRONOM lists 1.x as [fmt/191](https://pronom.nationalarchives.gov.uk/fmt/191) and 2.x as [fmt/1127](https://pronom.nationalarchives.gov.uk/fmt/1127).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ImageMagick | reads, with conditions |
-| LibRaw | decodes the picture |
+| ImageMagick | reads through LibRaw; no writing |
+| LibRaw | reads all versions up to 6; no writing |
 | darktable_cli | separate converter |
 | ImageMagick (via dexvert) | separate converter |
 
@@ -58,9 +63,7 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-### More links
-
-- [ExifTool: Sony Tags](https://exiftool.org/TagNames/Sony.html) (MakerNote info)
+- [Description of Sony RAW file formats](https://github.com/lclevy/sony_raw): structure, versions and cameras
 
 ## Samples
 
@@ -76,7 +79,8 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Sony SRF](../s/sony-srf.md) and [SR2](../s/sony-sr2.md): the formats before it
+- [TIFF](../t/tiff.md)
 
 ## Technical specification
 
@@ -99,3 +103,4 @@ Apparently, there are two main [TIFF](../t/tiff.md) IFDs, containing reduced-siz
 - [libraw](https://github.com/LibRaw/LibRaw)
 - [dexvert: `src/format/image/arw.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/arw.js)
 - <https://pillow.readthedocs.io/en/latest/handbook/third-party-plugins.html>
+- <https://github.com/lclevy/sony_raw>

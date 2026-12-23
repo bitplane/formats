@@ -36,7 +36,7 @@ The program SPM uses a changed form (Wikipedia). See also [Analyze AVW](../a/ana
 
 | Program | What it does |
 |---|---|
-| Bio-Formats (Java) | reads the pixels; refuses a few kinds of numbers |
+| Bio-Formats (Java) | reads the pixels |
 | [NiBabel](https://github.com/nipy/nibabel) (Python) | reads and writes |
 | [SPM](http://www.fil.ion.ucl.ac.uk/spm/) (Matlab) | reads and writes |
 
@@ -48,7 +48,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ### More links
 
-- [Analyze 7.5 description](http://rocfy.com/Protocol/Amira/doc/hximio/HxFileFormat_Analyze75.html)
+
+- [How programs use the Analyze header](https://nifti.nimh.nih.gov/nifti-1/): notes by the makers of NIfTI
 
 ## Samples
 
@@ -76,3 +77,5 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/IMG/HDR), CC0
 - [Bio-Formats: AnalyzeReader.java](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/AnalyzeReader.java)
 - [Wikipedia: Analyze](https://en.wikipedia.org/wiki/Analyze_(imaging_software))
+- [NIfTI-1](https://nifti.nimh.nih.gov/nifti-1/)
+- [NiBabel](https://nipy.org/nibabel/)

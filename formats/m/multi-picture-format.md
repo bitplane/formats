@@ -55,7 +55,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-- <http://spiffsmpo.com/mpoGALLERY.html>
+- <http://spiffsmpo.com/mpoGALLERY.html> ([archived copy](https://web.archive.org/web/20210918220925/http://www.spiffsmpo.com/mpoGALLERY.html))
 - [CMSoft 3D picture gallery](http://www.cmsoft.com.br/downloads/cmsoft-stereoscopic-picture-editor-converter/3d-picture-gallery/)
 
 ## Original software

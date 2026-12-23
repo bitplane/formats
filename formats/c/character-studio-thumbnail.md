@@ -1,12 +1,12 @@
 ---
 id: character-studio-thumbnail
 name: "Character Studio thumbnail"
-also_known_as: []
+also_known_as: ["BIP"]
 kinds: ["raster"]
 extensions: ["bip"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Discreet"]
 first_released: "~1996"
 date_basis: "estimate, with a sourced limit of <=1998"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["characterStudioThumbnail"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # Character Studio thumbnail
 
-No description yet.
+A small preview picture inside `.bip` files. Character Studio, an addition to the 3D program 3D Studio MAX, uses these files for the movements of a figure with two legs.
 
 ## How to recognise it
 
-Names other tools give it: `Character Studio (thumbnail) :bip:`, `Character Studio Biped motion`.
+The file starts with `90 01`, a changing byte, then `00 00 00 58 01`. The extension is `.bip`.
 
 ## Versions and variants
 
@@ -44,7 +44,7 @@ This comes from an independent secondary source. No files have been opened to te
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found yet.
 
 ## Samples
 
@@ -54,11 +54,10 @@ This comes from an independent secondary source. No files have been opened to te
 
 - Character Studio Release 2 (2000); Windows 32-bit; full program
 - Where: Release 2 on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 
-None recorded yet.
+None found yet.
 
 ## Technical specification
 
@@ -66,10 +65,12 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- The picture is only a part of a file with movements, so this may not be an image format of its own.
+- TrID found the text `TRUEVISION-XFILE.` in all 747 files it used. TGA files end with that text, so the preview may be a [TGA](../t/tga.md) picture.
 
 ## Sources
 
 - Date: <https://archive.org/details/character-studio-discreet-release-2-patched>
-- code not in Formats.txt
 - <https://archive.org/details/Character_Studio_Discreet_Release_2_13902-014831-0011_2000>
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `Character Studio Biped motion`
+- [Wikipedia: 3ds Max](https://en.wikipedia.org/wiki/3ds_Max)

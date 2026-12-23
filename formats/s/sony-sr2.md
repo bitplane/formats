@@ -6,7 +6,7 @@ kinds: ["camera raw"]
 extensions: ["sr2"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Sony"]
 first_released: "2005"
 date_basis: "sourced"
 registry_ids:
@@ -16,34 +16,34 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # Sony SR2
 
-No description yet.
+The raw picture format of the Sony DSC-R1, a camera from 2005. The name probably means version 2 of [SRF](../s/sony-srf.md).
 
 ## How to recognise it
 
-Not recorded yet.
+A TIFF file with the low byte first (`49 49 2A 00`). The extension and the camera name inside tell it apart.
 
 ## Versions and variants
 
-None recorded yet.
+Only the DSC-R1 is known to write it.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ImageMagick | reads, with conditions |
-| LibRaw | decodes the picture |
+| ImageMagick | reads through LibRaw; no writing |
+| LibRaw | reads; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/Sony_Cyber-shot_DSC-R1>
+- [Description of Sony RAW file formats](https://github.com/lclevy/sony_raw): structure of a file from the DSC-R1
 
 ## Samples
 
@@ -55,11 +55,13 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Sony SRF](../s/sony-srf.md): the format before it
+- [Sony ARW](../s/sony-arw.md): the format after it
+- [TIFF](../t/tiff.md): the container
 
 ## Technical specification
 
-Not written yet.
+A TIFF file. The raw picture has 12 bits for each pixel and is not compressed.
 
 ## Open questions and notes
 
@@ -70,3 +72,5 @@ Not written yet.
 - Date: <https://en.wikipedia.org/wiki/Sony_Cyber-shot_DSC-R1>
 - [libraw](https://github.com/LibRaw/LibRaw)
 - <https://pillow.readthedocs.io/en/latest/handbook/third-party-plugins.html>
+- <https://github.com/lclevy/sony_raw>
+- <https://libopenraw.freedesktop.org/formats/sr2/>

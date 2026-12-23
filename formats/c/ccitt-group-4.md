@@ -1,14 +1,14 @@
 ---
 id: ccitt-group-4
 name: "CCITT Group 4"
-also_known_as: []
+also_known_as: ["T.6", "G4", "Fax4", "MMR"]
 kinds: ["fax or scanned page"]
-extensions: []
+extensions: ["g4"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["CCITT", "ITU"]
 first_released: "~1984"
-date_basis: "unsourced estimate"
+date_basis: "estimate, with a sourced limit of <=1988"
 registry_ids:
   just_solve: "CCITT Group 4"
   pronom: ["x-cmp/15"]
@@ -16,8 +16,8 @@ registry_ids:
   loc: ["fdd000136"]
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["date", "versions", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # CCITT Group 4
@@ -28,11 +28,13 @@ It uses [Modified Modified READ](https://fileformats.archiveteam.org/wiki/Modifi
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature and no header.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| T.6 (11/88) | November 1988 | The text in force | [ITU](https://www.itu.int/rec/T-REC-T.6/en) |
 
 ## What opens it
 
@@ -42,16 +44,14 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [Farbfeld Utilities](https://fileformats.archiveteam.org/wiki/Farbfeld_Utilities)
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick) (specify the file format as "GROUP4")
 
 ## Documentation
 
-- [T.6 : Facsimile coding schemes and coding control functions for Group 4 facsimile apparatus](http://www.itu.int/rec/T-REC-T.6-198811-I/en)
+- [ITU-T Recommendation T.6](https://www.itu.int/rec/T-REC-T.6/en)
+- [Wikipedia: Group 4 compression](https://en.wikipedia.org/wiki/Group_4_compression)
 
 ## Samples
 
@@ -63,15 +63,13 @@ None recorded yet.
 
 ## Related formats
 
-In a [TIFF](../t/tiff.md) file, compression type 4 is CCITT Group 4.
-
-Other formats that can use CCITT Group 4 compression include [PDF](https://fileformats.archiveteam.org/wiki/PDF) and [SPIFF](../s/spiff.md).
-
-- [CCITT Group 3](../c/ccitt-group-3.md)
+- [CCITT Group 3](../c/ccitt-group-3.md): the older method it is based on
+- [TIFF](../t/tiff.md): compression code 4 is this packing
+- [CALS raster](../c/cals-raster.md), [SPIFF](../s/spiff.md) and PDF also use it
 
 ## Technical specification
 
-Not written yet.
+From Wikipedia. Every line is stored as the difference from the line above, as in the two-dimensional kind of Group 3, but without codes for the end of a line. A page with text usually shrinks to about a twentieth. A pattern of single dots can make the file larger than the plain picture.
 
 ## Open questions and notes
 
@@ -79,6 +77,6 @@ Not written yet.
 
 ## Sources
 
-- Date: no source
+- Date: [ITU](https://www.itu.int/rec/T-REC-T.6/en) (the text in force is from November 1988)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/CCITT_Group_4), CC0
 - [im: `coders/fax.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/fax.c)

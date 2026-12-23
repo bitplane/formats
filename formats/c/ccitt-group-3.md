@@ -1,14 +1,14 @@
 ---
 id: ccitt-group-3
 name: "CCITT Group 3"
-also_known_as: []
+also_known_as: ["T.4", "G3", "Fax3"]
 kinds: ["fax or scanned page"]
 extensions: ["g3"]
 mime_types: ["image/g3fax"]
 platforms: []
-developers: []
-first_released: "~1980"
-date_basis: "unsourced estimate"
+developers: ["CCITT", "ITU"]
+first_released: "1980"
+date_basis: "sourced"
 registry_ids:
   just_solve: "CCITT Group 3"
   pronom: ["x-cmp/14"]
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["faxGroup3"]
 opened_by: "library"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: ["original software"]
 ---
 
 # CCITT Group 3
@@ -28,11 +28,16 @@ It comes in two main varieties: so-called 1-dimensional and 2-dimensional (thoug
 
 ## How to recognise it
 
-Names other tools give it: `Fax G3 :fax:`.
+There is no signature. Files are often told by the extension `.g3` only.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| One-dimensional (MH) | 1980 | Each line is packed alone with fixed codes for run lengths | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/CCITT_Group_3), [Wikipedia](https://en.wikipedia.org/wiki/Group_4_compression) |
+| Two-dimensional (MR) | not found | Most lines are stored as the difference from the line above | as above |
+| T.4 (11/88), (03/93), (07/96) | 1988 to 1996 | Older texts of the standard | [ITU](https://www.itu.int/rec/T-REC-T.4/en) |
+| T.4 (07/03) | July 2003 | The text in force | as above |
 
 ## What opens it
 
@@ -48,23 +53,16 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): g3topbm, pbmtog3
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick) (format named "FAX")
 - [Farbfeld Utilities](https://fileformats.archiveteam.org/wiki/Farbfeld_Utilities)
 - [abydos](http://snisurset.net/code/abydos/)
 
 ## Documentation
 
-- [ITU-T Recommendation T.4](https://www.itu.int/rec/T-REC-T.4/en)
-- [Adobe TIFF standards](https://www.adobe.io/open/standards/TIFF.html) → TIFF6.pdf, Section 10: Modified Huffman Compression - Defines a slightly simplified form of the 1-d format
-
+- [ITU-T Recommendation T.4](https://www.itu.int/rec/T-REC-T.4/en), all versions
 ### More links
-
 - RFC 1494: Equivalences between 1988 X.400 and RFC-822 Message Bodies
 - RFC 2159: A MIME Body Part for FAX
 
@@ -78,17 +76,13 @@ None recorded yet.
 
 ## Related formats
 
-Many of the formats listed in the [Fax formats](https://fileformats.archiveteam.org/wiki/Fax_formats) article use CCITT Group 3 compression.
-
-In a [TIFF](../t/tiff.md) file, compression codes 2, 3, and 32771 are varieties of CCITT Group 3 compression.
-
-Other formats that can use CCITT Group 3 compression include [PDF](https://fileformats.archiveteam.org/wiki/PDF) and [SPIFF](../s/spiff.md).
-
-- [CCITT Group 4](../c/ccitt-group-4.md)
+- [CCITT Group 4](../c/ccitt-group-4.md): the next method, which drops the one-dimensional lines
+- [TIFF](../t/tiff.md): compression codes 2, 3 and 32771 are kinds of this packing
+- [SPIFF](../s/spiff.md) and PDF can also hold it
 
 ## Technical specification
 
-Not written yet.
+From the ArchiveTeam wiki and Wikipedia. A picture has only black and white. A line is a row of runs, white and black in turn, and each run length has a code of its own; common lengths have short codes. In the two-dimensional kind a line can instead tell how its changes of colour are shifted against the line above. Each line ends with a special code. A bare file says nothing about the width; fax pages usually have 1,728 dots per line, a figure that was not checked here.
 
 ## Open questions and notes
 
@@ -96,7 +90,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Wikipedia: Fax](https://en.wikipedia.org/wiki/Fax) (Recommendation T.4)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/CCITT_Group_3), CC0
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - [dexvert: `src/format/image/faxGroup3.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/faxGroup3.js)

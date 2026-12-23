@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["spr"]
 mime_types: []
-platforms: ["Sprite Artist, DOS"]
-developers: []
+platforms: ["DOS"]
+developers: ["Oleg Alexeev"]
 first_released: ""
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["spriteArtistSprite"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # Sprite Artist sprite
 
-No description yet.
+A sprite file from Sprite Artist, a DOS program by Oleg Alexeev for drawing sprites. Only TrID knows the format.
 
 ## How to recognise it
 
-Not recorded yet.
+Files start with `FF 43 44 46 0D 0A 1A`, which has the letters `CDF`. `RPS` is at 9.
 
 ## Versions and variants
 
-None recorded yet.
+Not known.
 
 ## What opens it
 
@@ -38,7 +38,7 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
@@ -50,7 +50,7 @@ None found yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 

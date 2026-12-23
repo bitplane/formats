@@ -50,11 +50,12 @@ None found yet.
 
 ## Samples
 
-- [demo.iwc](http://www.wavelsoftware.com/demo.iwc)
+- [demo.iwc](https://web.archive.org/web/20020205162350/http://www.wavelsoftware.com/demo.iwc) (2002 archive)
 
 ## Original software
 
-- [WaveL CompressIt 1.2](http://www.wavelsoftware.com/comprsit.zip), Windows; the address was not checked
+- [WaveL CompressIt 1.2](https://web.archive.org/web/20020822184713/http://www.wavelsoftware.com/comprsit.zip), Windows (2002 archive)
+- [WaveL Java-Applet](https://web.archive.org/web/20010603023508/http://www.wavelsoftware.com/java.htm), a viewer (2001 archive)
 
 ## Related formats
 

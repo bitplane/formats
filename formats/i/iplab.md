@@ -38,7 +38,6 @@ None were found.
 |---|---|
 | Bio-Formats (Java) | reads the pixels |
 | ImageMagick | reads and writes, under the name IPL |
-| [IPLab Reader](https://imagej.nih.gov/ij/plugins/iplab-reader.html) | plug-in for ImageJ |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 

@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["specification", "reverse engineering"]
 ---
 
 # Sprite Master
@@ -32,7 +32,7 @@ There doesn't appear to be any good way to identify the files from their content
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
@@ -46,7 +46,7 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
@@ -54,13 +54,11 @@ None found yet.
 
 ## Original software
 
-- The Sprite Master; DOS; shareware
-- Where: no copy found by title on archive.org
-- Best starting point available: a program that writes it
+- [The Sprite Master](http://cd.textfiles.com/psl/pslmonthly25/words/dos/gr_draw/spr_mast.zip): shareware for DOS; writes the files
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 

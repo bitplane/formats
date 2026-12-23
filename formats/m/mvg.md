@@ -46,7 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-- [piechart.mvg](https://github.com/ImageMagick/ImageMagick/blob/master/www/source/piechart.mvg), by ImageMagick
+- [piechart.mvg](https://github.com/ImageMagick/ImageMagick/blob/master/www/source/piechart.mvg) (dead link, no archived copy found), by ImageMagick
 - [dexvert samples: magickVectorGraphic](https://sembiance.com/fileFormatSamples/image/magickVectorGraphic/)
 
 ## Original software

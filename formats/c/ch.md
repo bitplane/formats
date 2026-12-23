@@ -1,13 +1,13 @@
 ---
 id: ch
 name: "CH$"
-also_known_as: []
+also_known_as: ["CHR$"]
 kinds: ["raster"]
 extensions: ["ch$"]
 mime_types: []
 platforms: ["ZX Spectrum"]
 developers: []
-first_released: "?1995"
+first_released: "~1995"
 date_basis: "unsourced estimate"
 registry_ids:
   just_solve: "CH$"
@@ -16,23 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["zxCHR"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # CH$
 
-CH$ is a graphics format for the ZX Spectrum.
+A picture for the ZX Spectrum of any size, cut into squares of 8 × 8 pixels. It can hold two pictures that are shown in turn, so that their colours mix.
 
 ## How to recognise it
 
-`.ch$` files start with ASCII "`chr$`"
-
-Names other tools give it: `ZX Spectrum CHR$ bitmap`, `ZX Spectrum CHR`.
+The file starts with the letters `chr$`. The extension is `.ch$`.
 
 ## Versions and variants
 
-None recorded yet.
+The byte at offset 6 is 9 for one picture and 18 for two.
 
 ## What opens it
 
@@ -42,19 +40,12 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-None found yet.
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeChrd`
 
 ## Samples
 
-- [zxart.ee](https://zxart.ee/eng/graphics/database/pictureType:chr$/sortParameter:date/sortOrder:desc/resultsType:zxitem/)
 - [dexvert samples: zxCHR](https://sembiance.com/fileFormatSamples/image/zxCHR/)
 
 ## Original software
@@ -63,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Border Screen by Trefi](../b/bsp-zx-spectrum.md): another format with two mixed pictures
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The header has 7 bytes: the four letters, the width and the height in squares, and the bytes per square. Each square follows with 8 bytes of pixels, one bit each, and one byte with its two colours. If there are two pictures, the square of the second comes right after that of the first.
 
 ## Open questions and notes
 

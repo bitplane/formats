@@ -1,7 +1,7 @@
 ---
 id: cdu-paint
 name: "CDU-Paint"
-also_known_as: []
+also_known_as: ["CDU"]
 kinds: ["raster"]
 extensions: ["cdu"]
 mime_types: []
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["cdu"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["original software"]
 ---
 
 # CDU-Paint
@@ -26,13 +26,11 @@ CDU-Paint is a graphics program for the Commodore 64.
 
 ## How to recognise it
 
-Files are exactly 10277 bytes long.
-
-Names other tools give it: `CDU Paint :cdu:`.
+There is no signature. The file has exactly 10,277 bytes. The extension is `.cdu`.
 
 ## Versions and variants
 
-None recorded yet.
+One version is known.
 
 ## What opens it
 
@@ -44,17 +42,9 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [CDU-Paint](https://csdb.dk/release/?id=50245)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeC64Multicolor`
 
 ## Samples
 
@@ -66,11 +56,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [KoalaPainter](../k/koalapainter.md): the same parts in another place
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The picture has 160 × 200 pixels with 16 colours. The first 275 bytes are not used by the reader; they may be a small program that shows the picture. The pixels follow, 2 bits each, 8,000 bytes. At 8,275 is a table with two colours for each square of 8 × 8 pixels, at 9,275 one with a third colour, and at 10,275 the background.
 
 ## Open questions and notes
 

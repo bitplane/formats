@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["spd"]
 mime_types: []
-platforms: ["Commodore 64"]
-developers: []
+platforms: ["Windows"]
+developers: ["Subchrist Software"]
 first_released: "<=2010"
 date_basis: "sourced"
 registry_ids:
@@ -16,28 +16,33 @@ registry_ids:
   loc: []
   dexvert: ["spritePad"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # SpritePad
 
-SpritePad is a windows program that could create sprites and animations for the C64.
+The file format of SpritePad, a Windows program by Subchrist Software for drawing sprites for the Commodore 64. It has been in development since 2003.
 
 ## How to recognise it
 
-Names other tools give it: `Sprite Pad Data`.
+Files of SpritePad 2 start with `53 50 44 01` (`SPD`). Older files have no signature.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Header |
+|---|---|
+| SpritePad 1 | 3 bytes |
+| SpritePad 2 | 9 bytes, with a signature |
+
+From RECOIL. The files of later versions were not looked at.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | view64 | decodes the picture |
-| RECOIL | decodes the picture: files of SpritePad 2 (header SPD) and the older kind without a header |
+| RECOIL | reads both versions; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -46,11 +51,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [SpritePad](https://web.archive.org/web/20210122003513/http://www.subchristsoftware.com/spritepadfree/index.htm) (archived)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
-None found yet.
+None found. The layout comes from RECOIL.
 
 ## Samples
 
@@ -58,15 +62,15 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- [SpritePad C64 Pro](https://subchristsoftware.itch.io/spritepad-c64-pro): the present version; sold for Windows
 
 ## Related formats
 
-None recorded yet.
+- [Shoot 'Em Up Construction Kit](../s/shoot-em-up-construction-kit.md): another file of C64 sprites
 
 ## Technical specification
 
-Not written yet.
+In version 2, the number of sprites minus one is at 4 and three colours are at 6. Version 1 starts with the three colours. Each sprite then takes 64 bytes: 63 for 24x21 pixels and one for its own colour. The top bit of that last byte is set for sprites with four colours, which have half as many pixels across. From [RECOIL's `recoil.fu`, line 11491](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L11491).
 
 ## Open questions and notes
 
@@ -78,3 +82,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/SpritePad), CC0
 - [dexvert: `src/format/image/spritePad.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/spritePad.js)
 - [recoil: `recoil.fu` line 11491](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L11491)
+- <https://subchristsoftware.itch.io/spritepad-c64-pro>

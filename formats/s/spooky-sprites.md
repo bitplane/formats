@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["rleTRE", "trs"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # Spooky Sprites
 
-This article describes several raster graphics formats associated with Spooky Sprites, a graphics editor for Atari Falcon computers. It's not certain that the formats actually originate from Spooky Sprites.
+This article describes several raster graphics formats associated with Spooky Sprites, a graphics editor for Atari Falcon computers.
 
 ## How to recognise it
 
@@ -30,14 +30,20 @@ Names other tools give it: `Run length encoded True Colour Picture bitmap`, `Tru
 
 ## Versions and variants
 
-None recorded yet.
+| Kind | Signature | What it holds |
+|---|---|---|
+| TRS | `TCSF` | many sprites |
+| TRP | `tru?` | one picture |
+| TRE | `tre1` | one picture, run-length coded |
+
+The manual calls the TRS layout version 1.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| wuimg | decodes the picture |
-| RECOIL | decodes the picture: packed .tre here, plain .trp in DecodeTrp; true colour |
+| wuimg | reads all three kinds; no writing |
+| RECOIL | reads `.trp` and `.tre`; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -45,7 +51,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 Not all of these have been checked against the table above.
 
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 - [Spooky Sprites 4](http://cd.textfiles.com/atarilibrary/atari_cd07/GRAPHICS/PAINT/SPOOKY4/)
 - [spooky5.zip](http://no-fragments.atari.org/no_fragments_04/archive/work/gfx/spooky5.zip) - Spooky Sprites 5
 - [TRS_extraction](https://github.com/ArguablyUseful/TRS_extraction)
@@ -73,11 +78,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [EggPaint](../e/eggpaint.md) and [IndyPaint](../i/indypaint.md): similar formats for the same computer
 
 ## Technical specification
 
-Not written yet.
+High byte first. A pixel has 16 bits, as on the Atari Falcon. In TRP and TRE files, the width and height follow the signature. A TRE file then has the number of runs. Runs of new pixels and counts that repeat the last pixel take turns. A TRS file has the number of sprites, a version and a table with each sprite's size and place. Each sprite is stored plain, packed or both. The packed kind leaves out black pixels. From the program's manual, dated 11 August 1995.
 
 What the ArchiveTeam wiki says:
 
@@ -109,3 +114,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Spooky_Sprites), CC0
 - [dexvert: `src/format/image/rleTRE.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/rleTRE.js)
 - [recoil: `recoil.fu` line 14837](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L14837)
+- <http://cd.textfiles.com/atarilibrary/atari_cd07/GRAPHICS/PAINT/SPOOKY4/SPOOKY.TXT>

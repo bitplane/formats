@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["jpg", "jpeg", "spf"]
 mime_types: ["image/jpeg"]
 platforms: []
-developers: []
+developers: ["Joint Photographic Experts Group"]
 first_released: "1997"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: ["fdd000019"]
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "samples", "original software", "reverse engineering"]
+status: researched
+needs: ["samples"]
 ---
 
 # SPIFF
@@ -36,12 +36,12 @@ Valid SPIFF files begin with `FF D8 FF E8 ?? ?? 'S' 'P' 'I' 'F' 'F' 00`.
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version | PRONOM |
+|---|---|
+| 1.0 | [fmt/112](https://pronom.nationalarchives.gov.uk/fmt/112) |
+| 2.0 | [fmt/113](https://pronom.nationalarchives.gov.uk/fmt/113) |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| Still Picture Interchange File Format | 1.0 | [fmt/112](https://pronom.nationalarchives.gov.uk/fmt/112) |
-| Still Picture Interchange File Format | 2.0 | [fmt/113](https://pronom.nationalarchives.gov.uk/fmt/113) |
+The standard is ISO/IEC 10918-3 of 1997, also published as ITU-T T.84 of 1996. An addition from 1999 lets new kinds of compression be registered.
 
 ## What opens it
 
@@ -55,18 +55,8 @@ This comes from an independent secondary source. No files have been opened to te
 
 ## Documentation
 
-- [ITU-T Rec. T.84 Annex F](http://www.jpeg.org/public/spiff.pdf)
-- [ITU-T Rec. T.86](http://www.itu.int/rec/T-REC-T.86) - Includes information about registration of SPIFF extensions
-- [ITU-T Rec. T.87](http://www.itu.int/rec/T-REC-T.87/en) - Defines compression type 6 (JPEG-LS)
-- ISO/IEC 10918: Digital compression and coding of continuous-tone still images
-  - [ISO/IEC 10918-3:1997](http://www.iso.org/iso/catalogue_detail.htm?csnumber=25037) - Extensions
-    - [ISO/IEC 10918-3:1997/Amd 1:1999](http://www.iso.org/iso/catalogue_detail.htm?csnumber=30961) - Provisions to allow registration of new compression types and versions in the SPIFF header
-  - [ISO/IEC 10918-4:1999](http://www.iso.org/iso/catalogue_detail.htm?csnumber=25431) - Registration of JPEG profiles, SPIFF profiles, SPIFF tags, SPIFF colour spaces, APPn markers, SPIFF compression types and Registration Authorities (REGAUT)
-    - [SO/IEC 10918-4:1999/Amd 1:2013](http://www.iso.org/iso/catalogue_detail.htm?csnumber=59454) - Application specific marker list
-
-### More links
-
-- [SPIFF File Format Summary](https://www.fileformat.info/format/spiff/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
+- [ITU-T Rec. T.84](https://www.itu.int/rec/T-REC-T.84/en): the standard; SPIFF is Annex F
+- [Library of Congress: SPIFF](https://www.loc.gov/preservation/digital/formats/fdd/fdd000019.shtml)
 
 ## Samples
 
@@ -74,12 +64,12 @@ None recorded yet.
 
 ## Original software
 
-- Best starting point available: nothing found yet
-- Remark: a published standard
+A published standard. No program that writes it was found.
 
 ## Related formats
 
-None recorded yet.
+- [JFIF](../j/jfif.md): the simpler format that most programs use
+- [JPEG](../j/jpeg.md)
 
 ## Technical specification
 
@@ -114,3 +104,5 @@ SPIFF files contain a JPEG APP8 segment, with an identifier of "SPIFF".
 - Date: <http://fileformats.archiveteam.org/wiki/SPIFF>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/SPIFF), CC0
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Spiff/SpiffFile.cs`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Spiff/SpiffFile.cs)
+- <https://www.loc.gov/preservation/digital/formats/fdd/fdd000019.shtml>
+- <https://www.fileformat.info/format/spiff/egff.htm>

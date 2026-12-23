@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["someraGraphicFormat"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["original software"]
 ---
 
 # Somera Graphic Format
@@ -30,31 +30,23 @@ See also [Somera Sound Format](https://fileformats.archiveteam.org/wiki/Somera_S
 
 ## How to recognise it
 
-Files are observed to have ASCII "`SoMERA GRaPHIc FORMAT`" at offset 1.
-
-Names other tools give it: `Somera Graphic Format`.
+The text `SoMERA GRaPHIc FORMAT r10 - by T.Pomar a.k.a. Sobakus` is at 1.
 
 ## Versions and variants
 
-None recorded yet.
+The signature in the files that wuimg reads names release 10 (`r10`). No other was found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| wuimg | decodes the picture: a full decoder |
+| wuimg | reads all the pictures in a file; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [wuimg](https://codeberg.org/kaleido/wuimg)
-
 ## Documentation
 
-None found yet.
+None found. The layout comes from wuimg.
 
 ## Samples
 
@@ -66,11 +58,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+Low byte first. The first byte is the number of pictures minus one. The header has 256 bytes, with zeros after the signature. Each picture has its width and height, 16 bits each, and then its pixels, 16 bits each (5 red, 6 green, 5 blue). They are run-length coded. A 16-bit count comes first. If its top bit is set, one pixel is repeated that many times. If not, that many pixels follow. From [wuimg: `src/lib/sgf.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/sgf.c).
 
 ## Open questions and notes
 

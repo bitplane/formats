@@ -1,12 +1,12 @@
 ---
 id: cgbi
 name: "CgBI"
-also_known_as: []
+also_known_as: ["iOS optimized PNG"]
 kinds: ["raster"]
 extensions: ["png"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["iOS"]
+developers: ["Apple"]
 first_released: "2007"
 date_basis: "sourced"
 registry_ids:
@@ -16,15 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["iOSOptimizedPNG"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["versions", "original software"]
 ---
 
 # CgBI
 
-CgBI is the informal name of a [PNG](../p/png.md)-like image file format developed by Apple. It is also called iOS optimized PNG, and other similar names.
-
-It is not compatible with PNG. PNG decoders that don't support it should fail completely, due to an unknown "critical chunk".
+A changed form of [PNG](../p/png.md) made by Apple for the iPhone. Apple's tools change the PNG pictures of a program into it, so that the phone can show them faster. Normal PNG readers can't open it.
 
 ## How to recognise it
 
@@ -50,24 +48,16 @@ PNGCrushCS says its layout came from: published spec.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
+### From the ArchiveTeam wiki
 
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [Farbfeld Utilities](https://fileformats.archiveteam.org/wiki/Farbfeld_Utilities): pngff
-- [pngdefry](http://www.jongware.com/pngdefry.html) (C)
 - <https://github.com/briancollins/PNGNormalizer> (C)
 - <https://github.com/jongwook/libpng> (libpng patch)
 - <https://github.com/jakubknejzlik/cgbi-to-png> (CoffeeScript)
 - <https://github.com/swcai/iphone-png-normalizer> (Ruby)
-- [Pincrush](http://howett.net/pincrush/) (encoder)
 
 ## Documentation
 
-### More links
-
-- <http://iphonedevwiki.net/index.php/CgBI_file_format>
+- [stb_image](https://github.com/nothings/stb/blob/master/stb_image.h), section "iPhone PNG support"
 
 ## Samples
 
@@ -75,19 +65,24 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Pincrush](https://www.howett.net/projects/pincrush/): a program that writes the format
 
 ## Related formats
 
-None recorded yet.
+- [PNG](../p/png.md): the format it is based on
 
 ## Technical specification
 
-Not written yet.
+From the source of stb_image and deark. The file is built like a PNG file, with these differences:
+
+- A part named `CgBI` comes first, before `IHDR`.
+- The packed data has no zlib header.
+- The colours are stored as blue, green, red.
+- Colours have already been multiplied by the transparency, so half-clear pixels are darker.
 
 ## Open questions and notes
 
-None recorded yet.
+- The page that the wiki used for the layout, on iphonedevwiki.net, is gone. The address now leads to an unrelated site.
 
 ## Sources
 
@@ -97,3 +92,4 @@ None recorded yet.
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Cgbi`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Cgbi)
 - [dexvert: `src/format/image/iOSOptimizedPNG.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/iOSOptimizedPNG.js)
 - [deark: `modules/png.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/png.c)
+- [stb_image](https://github.com/nothings/stb/blob/master/stb_image.h)
