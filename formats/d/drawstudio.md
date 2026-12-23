@@ -93,9 +93,9 @@ Names are padded with whatever was left in memory, so read them only up to the f
 
     object: OBJH ATTH [pen] [fill] [TXAT] [ENDL] [ENDR] [TRPN] [TRPT] [SCPN] [OBJD] BBOX
 
-**The first object is the one on top, and so is the first layer**, so draw them from last to first. An object of type 1 is a group: its members follow it, up to an empty `GRPE` part. Groups can hold groups. An object without a pen has no outline, and one without a fill is not filled.
+**The first object is the one on top, and so is the first layer**, so draw them from last to first. An object of type 1 is a group: its members follow it, up to an empty `GRPE` part. Groups can hold groups. A group can have a pen, a fill, dashes and an angle of its own, but they are ignored. An object without a pen has no outline, and one without a fill is not filled.
 
-DrawStudio skips parts it does not know. It refuses to open a file that ends too early.
+DrawStudio skips parts it does not know. It refuses to open a file that ends too early. In 3 of 159 real files, all copies of one drawing, a text object has a position that is not a number.
 
 ### Settings and lists
 
@@ -109,7 +109,7 @@ DrawStudio skips parts it does not know. It refuses to open a file that ends too
 | `BTMP` | a bitmap, below |
 | `BMPL` | u32 count, then 48 bytes for each named bitmap fill: a 32-byte name, then the same four u32 as in `BMPF`, below |
 | `PAGE` | 16-byte name, width and height as doubles, a byte that is 1 for landscape, and one left over from memory. The width and height are already swapped for landscape. The program accepts a part of another size, and then writes `Page ` over the start of the name |
-| `LAYR` | 16-byte name, u32 state: 0 shown, 1 greyed, 2 hidden; u32 1 if this is the current layer. When a page is exported, hidden layers are left out. Greyed ones are drawn with their colours at 30% on white, but still hide what is behind them |
+| `LAYR` | 16-byte name, u32 state: 0 shown, 1 greyed, 2 hidden; u32 1 if this is the current layer. When a page is exported, hidden layers are left out. Greyed ones are drawn with their colours at 30% on white, but still hide what is behind them. In them, a placed bitmap is a pale box with a cross in it, and a bitmap fill is not made pale |
 
 The settings end with an `ATTH` part and the same parts that follow it in an object. They are the choices for the next new object, and do not affect the ones in the file.
 
@@ -126,7 +126,7 @@ The settings end with an `ATTH` part and the same parts that follow it in an obj
 | 32 | 16 | scale across and down, as doubles |
 | 48 | 4 | which of the nine handles the program's window measures from, 0 to 8. It does not affect the picture |
 
-The angle and scale have already been applied to the points of a path, and the scale to the size of an ellipse, a bitmap or text. Ellipses, arcs, bitmaps and text still need the angle. The only other use of the scale is its sign: when it is negative, text is mirrored about its starting point, and a bitmap about its centre, before it is turned. No file with a mirrored bitmap has been seen, and DrawStudio Lite mirrors one left to right even when the negative scale is the one down. The name shows how an object began: a rectangle that was bent has the type of a curve.
+The angle and scale have already been applied to the points of a path, and the scale to the size of an ellipse, a bitmap or text. Ellipses, arcs, bitmaps and text still need the angle. A curve's angle does not turn its fill either. The only other use of the scale is its sign: when it is negative, text is mirrored about its starting point, and a bitmap about its centre, before it is turned. No file with a mirrored bitmap has been seen, and DrawStudio Lite mirrors one left to right even when the negative scale is the one down. The name shows how an object began: a rectangle that was bent has the type of a curve.
 
 | Part | What it holds |
 |---|---|
@@ -138,6 +138,8 @@ The angle and scale have already been applied to the points of a path, and the s
 | `TXAT` | 72-byte name of the font, a double that is always 1 and changes nothing, a byte for alignment (0 left, 1 centre, 2 right), a zero byte, then two sizes as doubles: across and down. Lines are as far apart as the second one |
 
 Fonts are Adobe Type 1, and are not in the file. When a font is missing or its name is empty, the program uses its default font. The point in `TRPN` is on the baseline of the first line, at the left, centre or right of the text. **Text is only filled**: most text in real files has a pen, but the program does not draw an outline with it. Text on a curve is saved as one turned text object for each letter.
+
+Characters are looked up in the font by their PostScript names, following `ISOLatin1Encoding`. That makes byte 45, the hyphen, a `minus`, and byte 39 a `quoteright`. A character the font does not have is left out and takes no space, so hyphens vanish in fonts without a `minus`. A tab is drawn as a space. The default font seems to be the first in the program's list, `Aachen-Bold` in DrawStudio Lite.
 
 An arc is drawn clockwise from its start angle to its end angle, and 0 is at the top. Its fill is closed by a straight line between its ends.
 
@@ -154,6 +156,10 @@ Each byte in `TRPT` says what follows a corner: 1 is a straight line, 2 a Bézie
 | 16 | 4 | dash pattern: 16 bits, the highest first, each 1/16 of that length. 1 is drawn, and `FFFF` is a solid line |
 | 20 | 4 | how corners are joined: 0 butt, 1 miter, 2 bevel, 3 round. The program's windows do not offer 0 |
 
+Dashes start at the first point. On an ellipse they start at the top and go anticlockwise, before it is turned.
+
+The outline is painted as one area, so a see-through line is no darker where it crosses itself. Gradients and bitmaps in a pen spread over the box around the object with the width of the line included.
+
 The patterns the program offers are `AAAA`, `EEEE`, `8888` and `FF18`, each 72 or 144 points long.
 
 The last letter of these parts is `P` for the pen or `F` for the fill:
@@ -161,12 +167,14 @@ The last letter of these parts is `P` for the pen or `F` for the fill:
 | Part | What it holds |
 |---|---|
 | `COLP`, `COLF` | one colour, 4 bytes |
-| `PATF` | 8×8 pattern in 8 bytes, then two colours of 4 bytes |
+| `PATP`, `PATF` | 8×8 pattern in 8 bytes, then two colours of 4 bytes. It repeats from the corner of the page, not of the object. DrawStudio draws it at one pixel for each pixel of the picture it exports, whatever the resolution |
 | `GRDP`, `GRDF` | a gradient, below |
 | `BMPP`, `BMPF` | u32 number of a bitmap; u32 0 to stretch it over the box around the object, or 1 to repeat it from the top left corner of that box; then two u32 for its size when repeated, in dots per inch across and down |
 | `ENDL`, `ENDR` | 16-byte name of the shape at the start or end of a line, below. Without one the end is flat |
 
 The shapes for the ends of lines are built into the program, so the file only has their names. Each is a filled path whose line points along x, and the numbers were read from its code. Multiply them by half the width of the line, or by 0.667 when the line is thinner than 1.333 points. The tip is at the end of the path, and the line itself is made shorter by the length of the shape. An unknown name gives a flat end.
+
+Only open lines, curves and arcs have ends. When a shape has several parts, the start goes on the first part and the end on the last. An end that is longer than the straight segment it goes on is left off, and so are both ends of a single straight line that is too short for the two together. An arc that covers an exact number of quarter turns gets no shape at its end.
 
 | Name | Length | Path |
 |---|---|---|
@@ -227,13 +235,15 @@ A bitmap with the see-through flag leaves out colour 0 of its palette, or white 
 
 ## Open questions and notes
 
+- When an object sticks out of the page, DrawStudio Lite seems to shrink the page it exports so that everything fits.
+- Its exports have outlines one pixel too wide, starting one pixel too far up and left. This was the same at 72 and 144 DPI, so it is probably rounding.
 - In 8-bit colour, on screen and in exports, DrawStudio draws see-through colours as solid. In greyscale and 24-bit colour it blends them.
 
 ## Sources
 
 - The meaning of `ATTH`, `LAYR`, flags, ends of lines and doubles in `TRPN`: the code of DrawStudio Lite 2.0.0, disassembled, and 159 drawings on DiscMaster
 - Date: [the demo](https://aminet.net/package/gfx/edit/DrawStudioNON) on Aminet; its introduction is dated 11 November 1996
-- Gradients, blending, bitmap fills, see-through bitmaps, layers, arcs, text sizes and ends of lines: our own test drawings, opened in DrawStudio Lite 2.0.0 and exported as bitmaps on 23 December 2026
+- Gradients, blending, bitmap fills, see-through bitmaps, layers, arcs, text sizes and ends of lines: our own test drawings, opened in DrawStudio Lite 2.0.0 and exported as bitmaps on 23 December 2026. So were dashes, patterns, groups, greyed layers and how characters are looked up
 - Layout: the drawings in the [demo](https://aminet.net/package/gfx/edit/DrawStudioNON) and in [DS_picts](https://aminet.net/package/pix/eps/DS_picts), and one from [dexvert's samples](https://sembiance.com/fileFormatSamples/image/drawStudio/), read on 23 December 2026
 - Makers and versions: [readme of the demo](https://aminet.net/package/gfx/edit/DrawStudioFPU) and the readme files of the updates [1.1.0](https://aminet.net/package/gfx/edit/ds101110) and [1.1.1](https://aminet.net/package/gfx/edit/ds101111)
 - Import and export: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DrawStudio), CC0
