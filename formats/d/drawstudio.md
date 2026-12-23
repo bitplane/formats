@@ -31,6 +31,8 @@ An [IFF](https://fileformats.archiveteam.org/wiki/IFF) file of the type `DSDR`: 
 | Kind | Extension | What follows `DSDR` |
 |---|---|---|
 | Drawing | `.dsdr` | `PREF` |
+| List of colours | none | `COLL` |
+| List of patterns | none | `PATL` |
 | List of gradients | none | `GRDL` |
 
 ## Versions and variants
@@ -93,7 +95,7 @@ Names are padded with whatever was left in memory, so read them only up to the f
 
     object: OBJH ATTH [pen] [fill] [TXAT] [ENDL] [ENDR] [TRPN] [TRPT] [SCPN] [OBJD] BBOX
 
-**The first object is the one on top, and so is the first layer**, so draw them from last to first. An object of type 1 is a group: its members follow it, up to an empty `GRPE` part. Groups can hold groups. A group can have a pen, a fill, dashes and an angle of its own, but they are ignored. An object without a pen has no outline, and one without a fill is not filled.
+**The first object is the one on top, and so is the first layer**, so draw them from last to first. An object of type 1 is a group: its members follow it, up to an empty `GRPE` part. Groups can hold groups. A group can have a pen, a fill, dashes and an angle of its own, but they are ignored. **A group whose `BBOX` is inside out is not drawn, nor is anything in it.** This happens when a group has an empty group inside: the left and top are then 1e300 and the right and bottom -1e300. One real drawing hides a balloon this way. An object without a pen has no outline, and one without a fill is not filled.
 
 DrawStudio skips parts it does not know. It refuses to open a file that ends too early. In 3 of 159 real files, all copies of one drawing, a text object has a position that is not a number.
 
@@ -169,7 +171,7 @@ The last letter of these parts is `P` for the pen or `F` for the fill:
 | `COLP`, `COLF` | one colour, 4 bytes |
 | `PATP`, `PATF` | 8×8 pattern in 8 bytes, then two colours of 4 bytes. It repeats from the corner of the page, not of the object. DrawStudio draws it at one pixel for each pixel of the picture it exports, whatever the resolution |
 | `GRDP`, `GRDF` | a gradient, below |
-| `BMPP`, `BMPF` | u32 number of a bitmap; u32 0 to stretch it over the box around the object, or 1 to repeat it from the top left corner of that box; then two u32 for its size when repeated, in dots per inch across and down |
+| `BMPP`, `BMPF` | u32 number of a bitmap; u32 0 to stretch it over the box around the object, or 1 to repeat it from the top left corner of that box; then two u32 for its size when repeated, in dots per inch across and down. DrawStudio rounds the repeated size down to a whole number of pixels in the picture it exports |
 | `ENDL`, `ENDR` | 16-byte name of the shape at the start or end of a line, below. Without one the end is flat |
 
 The shapes for the ends of lines are built into the program, so the file only has their names. Each is a filled path whose line points along x, and the numbers were read from its code. Multiply them by half the width of the line, or by 0.667 when the line is thinner than 1.333 points. The tip is at the end of the path, and the line itself is made shorter by the length of the shape. An unknown name gives a flat end.
@@ -227,6 +229,7 @@ In `GRDL` a gradient has the same values in less space: u8 type, u8 0, u16 angle
 | 16 | 4 | number, which objects and fills use to refer to it |
 | 20 | 4 | 0 for one bit a pixel, 1 for 8 bits with a palette, 2 for 24-bit colour |
 | 24 | 8 | width and height |
+| 32 | 4 | always 0 |
 | 36 | 4 | dots per inch |
 | 40 | 4 | 1 if new copies of it start as see-through. Each copy has its own flag in `OBJH` |
 | 44 | 4 | number of colours in the palette, each 3 bytes |
@@ -236,7 +239,8 @@ A bitmap with the see-through flag leaves out colour 0 of its palette, or white 
 ## Open questions and notes
 
 - CU Amiga wrote in 1997 that the converter MetaView would soon support this format. Whether it ever did was not checked.
-- When an object sticks out of the page, DrawStudio Lite seems to shrink the page it exports so that everything fits.
+- When an object sticks out of the page, DrawStudio Lite shrinks the page it exports so that everything fits. It scales both ways by the same amount, and puts the top left corner of everything at the top left of the picture. Objects that cannot be seen count too, such as a space in a huge size.
+- The values in `ATTH`, and in the fill of a placed bitmap, are sometimes left over from memory. This was only seen where they are not used.
 - Its exports have outlines one pixel too wide, starting one pixel too far up and left. This was the same at 72 and 144 DPI, so it is probably rounding.
 - In 8-bit colour, on screen and in exports, DrawStudio draws see-through colours as solid. In greyscale and 24-bit colour it blends them.
 
@@ -245,6 +249,7 @@ A bitmap with the see-through flag leaves out colour 0 of its palette, or white 
 - The meaning of `ATTH`, `LAYR`, flags, ends of lines and doubles in `TRPN`: the code of DrawStudio Lite 2.0.0, disassembled, and 159 drawings on DiscMaster
 - Dates: [CU Amiga 93](https://archive.org/details/cuamiga-magazine-093), November 1997, and the [makers' news page, archived 1999](https://web.archive.org/web/19991114125241/http://www.ajdean.demon.co.uk/studio/dsnews.html)
 - Gradients, blending, bitmap fills, see-through bitmaps, layers, arcs, text sizes and ends of lines: our own test drawings, opened in DrawStudio Lite 2.0.0 and exported as bitmaps on 23 December 2026. So were dashes, patterns, groups, greyed layers and how characters are looked up
+- Groups that are not drawn, pages that shrink and repeated bitmaps: over 200 pages of real drawings exported by DrawStudio Lite 2.0.0 on 23 December 2026, and compared with a reader written from this page
 - Layout: the drawings in the [demo](https://aminet.net/package/gfx/edit/DrawStudioNON) and in [DS_picts](https://aminet.net/package/pix/eps/DS_picts), and one from [dexvert's samples](https://sembiance.com/fileFormatSamples/image/drawStudio/), read on 23 December 2026
 - Makers and versions: [readme of the demo](https://aminet.net/package/gfx/edit/DrawStudioFPU) and the readme files of the updates [1.1.0](https://aminet.net/package/gfx/edit/ds101110) and [1.1.1](https://aminet.net/package/gfx/edit/ds101111)
 - Import and export: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DrawStudio), CC0
