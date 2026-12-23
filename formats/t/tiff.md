@@ -125,7 +125,7 @@ Most multi-format image viewers and editors support TIFF to some extent. Applica
 
 - [AWare Systems TIFF Tag Reference (archived)](https://web.archive.org/web/20240408220931/https://www.awaresystems.be/imaging/tiff/tifftags.html)
 - <http://www.digitizationguidelines.gov/guidelines/TIFF_Metadata_Final.pdf>
-- <http://www.digitalpreservation.gov/formats/content/tiff_tags.shtml>
+- [Tags for TIFF](https://www.loc.gov/preservation/digital/formats/content/tiff_tags.shtml), Library of Congress
 
 - Specification: <https://web.archive.org/web/20240105065600/https://developer.adobe.com/content/dam/udp/en/open/standards/tiff/TIFF6.pdf>
 
@@ -135,7 +135,7 @@ Most multi-format image viewers and editors support TIFF to some extent. Applica
 - [TIFF File Format Summary](https://www.fileformat.info/format/tiff/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
 - [Adobe Developer Resources for TIFF](http://partners.adobe.com/public/developer/tiff/index.html)
 - [Adobe Photoshop File Formats Specification](https://www.adobe.com/devnet-apps/photoshop/fileformatashtml/) from October 2013
-- [JHOVE2 TIFF Module Specification 2.0.0](https://bytebucket.org/jhove2/main/wiki/documents/JHOVE2-TIFF-module-spec-2-0-0.pdf) (useful TIFF information)
+- [JHOVE2 TIFF Module Specification 2.0.0](https://web.archive.org/web/20151027214746/https://bytebucket.org/jhove2/main/wiki/documents/JHOVE2-TIFF-module-spec-2-0-0.pdf) (archived copy) (useful TIFF information)
 - [TIFF chart](https://twitter.com/angealbertini/status/532274856151109632/photo/1)
 - [TIFF Format Preservation Assessment (British Library)](http://wiki.dpconline.org/images/f/f3/TIFF_Assessment_v1.2_external.pdf)
 - [TIFF Analysis 3rd Release](https://github.com/friesey/preservation-tools/releases/tag/v0.3_TiffAnalysis_alpha)
@@ -147,9 +147,9 @@ Most multi-format image viewers and editors support TIFF to some extent. Applica
 
 ## Samples
 
-- <http://www.fileformat.info/format/tiff/sample/index.htm>
+- <https://web.archive.org/web/20121114115347/http://www.fileformat.info/format/tiff/sample/index.htm> (archived copy)
 - [TIFF Test Images](https://libtiff.gitlab.io/libtiff/images.html)
-- <http://people.sc.fsu.edu/~jburkardt/data/tif/tif.html>
+- <http://people.sc.fsu.edu/~jburkardt/data/tif/tif.html> (dead link, no archived copy found)
 - <https://github.com/openplanets/format-corpus/tree/master/tiff-examples>
 - <https://code.google.com/p/imagetestsuite/wiki/TIFFTestSuite>
 - [TIFF with old-style JPEG compression](https://github.com/openpreserve/format-corpus/tree/master/tiff-examples/old-style-jpeg-compression)

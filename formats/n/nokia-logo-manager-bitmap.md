@@ -1,7 +1,7 @@
 ---
 id: nokia-logo-manager-bitmap
 name: "Nokia Logo Manager bitmap"
-also_known_as: []
+also_known_as: ["NLM", "Nokia Logo File"]
 kinds: ["raster"]
 extensions: ["nlm"]
 mime_types: []
@@ -16,19 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["nokiaLogoManager"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions"]
 ---
 
 # Nokia Logo Manager bitmap
 
-Nokia Logo Manager bitmap (NLM) is a raster image format associated with Nokia phones and related software. It is also known by other similar names, such as Nokia Logo File and Nokia Phones LogoManager Bitmap.
-
-The file's header has a field indicating that it can store one of several kinds of logo images: "Operator", "Caller", "Startup", or "Picture".
+Small black and white pictures for Nokia phones, from the program Logo Manager. The file says what the picture is for: the operator's name, a caller, the start of the phone, or a picture message.
 
 ## How to recognise it
 
-Files begin with the ASCII string "`NLM `" (`4E 4C 4D 20`).
+Begins with the text `NLM ` (with a space). The extension is `.nlm`.
 
 Names other tools give it: `Nokia Logo Manager bitmap`, `deark: nlm`, `Nokia Logo File :nlm:`.
 
@@ -40,25 +38,17 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
+| [Gammu](https://wammu.eu/gammu/) (C) | reads and writes; also files with several pictures |
+| deark | decodes the first picture |
 | wuimg | decodes the picture |
-| deark | decodes the picture: two-tone picture after a short header |
-| XnView | named in its format list, depth unknown |
+| IrfanView, [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor), [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer) | listed by the ArchiveTeam wiki |
+| XnView | in its format list |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer)
-- [IrfanView](http://www.irfanview.com/)
-- [Gammu](http://wammu.eu/gammu/)
-
 ## Documentation
 
-None found yet.
+None found from the makers. deark's source says that it was not made from an official description.
 
 ## Samples
 
@@ -72,17 +62,22 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Nokia operator logo](../n/nokia-operator-logo.md), [Nokia group graphic](../n/nokia-group-graphic.md), [Nokia startup logo](../n/nokia-startup-logo.md), [Nokia picture message](../n/nokia-picture-message.md): other files for the same kinds of picture
 
 ## Technical specification
 
-Not written yet.
+From the source of deark and Gammu. The header has 10 bytes:
 
-What the ArchiveTeam wiki says:
+| Byte | Meaning |
+|---|---|
+| 0 | `NLM ` |
+| 4 | 1 |
+| 5 | 0 operator, 1 caller, 2 start of the phone, 3 picture message |
+| 6 | number of pictures, less 1 |
+| 7, 8 | width and height |
+| 9 | not described |
 
-### Format
-
-Files have a 10-byte header.
+The pixels follow, one bit each. Every row begins on a new byte, and a 1 is black.
 
 ## Open questions and notes
 
@@ -95,3 +90,5 @@ None recorded yet.
 - [dexvert: `src/format/image/nokiaLogoManager.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/nokiaLogoManager.js)
 - [deark: `modules/nokia.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/nokia.c)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 299
+- [Gammu: `gsmlogo.c`](https://github.com/gammu/gammu/blob/master/libgammu/service/gsmlogo.c)
+- [wuimg: `FORMATS.txt`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/FORMATS.txt)

@@ -1,7 +1,7 @@
 ---
 id: nokia-startup-logo
 name: "Nokia Startup Logo"
-also_known_as: []
+also_known_as: ["NSL"]
 kinds: ["raster"]
 extensions: ["nsl"]
 mime_types: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["nokiaStartupLogo"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions"]
 ---
 
 # Nokia Startup Logo
 
-Nokia Startup Logo (NSL) is a bi-level raster image format used by some Nokia phones.
+A black and white picture that some Nokia phones show when they are switched on. For the Nokia 6110 it is 84×48 pixels.
 
 ## How to recognise it
 
-Files begin with the ASCII string "`FORM`". They also contain "`NSLD`", and probably "`VERS`" and  "`MODL`".
+Begins with the text `FORM`, and has a block called `NSLD`. The extension is `.nsl`. [IFF](../i/ilbm.md) files also begin with `FORM`, but there the next four bytes are the length, and here only two.
 
 Names other tools give it: `Nokia Startup Logo Editor bitmap`, `deark: nsl`.
 
@@ -38,23 +38,16 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
+| [Gammu](https://wammu.eu/gammu/) (C) | reads and writes pictures of 84×48 |
+| deark | decodes pictures of 84×48 |
 | wuimg | decodes the picture |
-| deark | decodes the picture: its source finds the picture block and saves it |
+| [gnokii](https://www.gnokii.org/) | seems to read it, according to the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Gammu](http://wammu.eu/gammu/) has code to read 84×48 NSL images (libgammu/service/gsmlogo.c), though it's not clear how to make use of it.
-- [gnokii](http://www.gnokii.org/) appears to have code to read NSL images (common/gsm-filetypes.c).
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [deark](https://entropymine.com/deark/)
-
 ## Documentation
 
-None found yet.
+None found from Nokia. deark's source says that it was not made from an official description.
 
 ## Samples
 
@@ -67,19 +60,22 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Nokia Logo Manager bitmap](../n/nokia-logo-manager-bitmap.md): can hold the same picture
 
 ## Technical specification
 
-Not written yet.
+From the source of deark and Gammu. The file is made of blocks. A block has four letters, a 2-byte big-endian length and the data. `FORM` surrounds all the others:
 
-What the ArchiveTeam wiki says:
+| Block | Meaning |
+|---|---|
+| `VERS` | the program that wrote the file |
+| `MODL` | the phone from which the picture came |
+| `COMM` | the computer's port |
+| `NSLD` | the picture, 504 bytes for 84×48 |
 
-### Format
+One byte of the picture is a column of eight pixels, with the top one in the lowest bit. The bytes go from left to right, and then down by eight rows.
 
-NSL appears to use a variant of [IFF](https://fileformats.archiveteam.org/wiki/IFF), with segment lengths stored in 2 bytes instead of 4.
-
-The image dimensions are not stored in the file, but it may be possible to deduce them from the size of the bitmap (the "`NSLD`" chunk). Model 6110 uses a 504-byte bitmap having dimensions of 84×48 pixels. The gnokii software suggests that model 6210 uses a 768-byte bitmap of 96×60 pixels, and models 6510 and 7110 use an 864-byte bitmap of 96×65 pixels.
+The size is not written in the file. According to the wiki, the program gnokii uses 768 bytes for 96×60 pixels on the Nokia 6210.
 
 ## Open questions and notes
 
@@ -91,3 +87,5 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Nokia_Startup_Logo), CC0
 - [dexvert: `src/format/image/nokiaStartupLogo.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/nokiaStartupLogo.js)
 - [deark: `modules/nokia.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/nokia.c)
+- [Gammu: `gsmlogo.c`](https://github.com/gammu/gammu/blob/master/libgammu/service/gsmlogo.c)
+- [wuimg: `FORMATS.txt`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/FORMATS.txt)

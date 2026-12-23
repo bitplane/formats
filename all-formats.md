@@ -1224,6 +1224,7 @@
 | ~1998 | [Nokia Group Graphic](formats/n/nokia-group-graphic.md) | ngg | raster | open tool |
 | ~1998 | [Nokia Logo Manager bitmap](formats/n/nokia-logo-manager-bitmap.md) | nlm | raster | open tool |
 | ~1998 | [Nokia Operator Logo](formats/n/nokia-operator-logo.md) | nol | raster | open tool |
+| ~1998 | [NRRD](formats/n/nrrd.md) | nrrd nhdr | scientific or geospatial | open tool |
 | ~1998 | [Olympus FluoView Image](formats/o/olympus-fluoview-image.md) | oib oif | scientific or geospatial | open tool |
 | ~1998 | [PaintShop Pro Browser Cache](formats/p/paintshop-pro-browser-cache.md) | jbf | raster | open tool |
 | <=1998? | [Pegasus PIC2](formats/p/pegasus-pic2.md) | pic | raster | nothing found |
@@ -1330,9 +1331,8 @@
 | ?2000 | [Maw-Ware textures](formats/m/maw-ware-textures.md) | mtx | texture | PNGCrushCS only |
 | ~2000 | [MonkeyCard](formats/m/monkeycard.md) | pdb | raster | closed program only |
 | ~2000 | [MonkeyLogo](formats/m/monkeylogo.md) | pdb | raster | closed program only |
-| ~2000 | [NRRD](formats/n/nrrd.md) | nrrd nhdr | scientific or geospatial | open tool |
 | 2000 | [OIL (OpenIL)](formats/o/oil-openil.md) | oil | raster | open tool |
-| ~2000 | [Olympus ORF](formats/o/olympus-orf.md) | orf | camera raw | library |
+| <=2000 | [Olympus ORF](formats/o/olympus-orf.md) | orf | camera raw | library |
 | ~2000 | [PGX (JPEG 2000)](formats/p/pgx-jpeg-2000.md) | pgx | raster | library |
 | ~2000 | [PictureGear Pocket](formats/p/picturegear-pocket.md) | prc | raster | PNGCrushCS only |
 | ~2000 | [Piklib / BlooMoo IMG](formats/p/piklib-bloomoo-img.md) | img | game graphics, sprite or bitmap font | open tool |
@@ -1652,7 +1652,7 @@
 | ~2014 | [CRI (Cintel raw)](formats/c/cri-cintel-raw.md) | cri | camera raw | open tool |
 | 2014 | [GeoPackage raster](formats/g/geopackage-raster.md) | gpkg | scientific or geospatial | open tool |
 | ~2014 | [Meta Raster Format (NASA MRF)](formats/m/meta-raster-format.md) | mrf | scientific or geospatial | open tool |
-| ~2014 | [Olympus OIR](formats/o/olympus-oir.md) | oir | scientific or geospatial | open tool |
+| ~2014 | [Olympus OIR](formats/o/olympus-oir.md) | oir poir mpoir | scientific or geospatial | open tool |
 | ~2014 | [Sentinel-1 SAFE](formats/s/sentinel-1-safe.md) | safe | scientific or geospatial | open tool |
 | 2014 | [Sxz](formats/s/sxz.md) |  | raster | open tool |
 | 2014 | [XNG](formats/x/xng.md) | xng | raster | open tool |
@@ -1820,6 +1820,7 @@
 - Apple IIGS multi-palette: see [Apple Preferred](formats/a/apple-preferred.md)
 - Applix Bitmap: see [Applixware Bitmap](formats/a/applixware-bitmap.md)
 - Arabesque Professional bitmap: see [Atari ST Arabesque](formats/a/atari-st-arabesque.md)
+- Art Explosion album: see [Nova AEX](formats/n/nova-aex.md)
 - Artweaver Document: see [AWD (Artweaver)](formats/a/awd-artweaver.md)
 - Atari CAD: see [AtariCAD](formats/a/ataricad.md)
 - Atari Falcon Fuckpaint (PI4, PI7, PI9): see [Extended DEGAS image](formats/e/extended-degas-image.md)
@@ -1999,6 +2000,7 @@
 - FIR: see [ANSI 381](formats/a/ansi-381.md)
 - FN2: see [Atari 8-bit Atari FontMaker FN2](formats/a/atari-8-bit-atari-fontmaker-fn2.md)
 - FNT: see [Atari 8-bit bitmap font (8x8)](formats/a/atari-8-bit-bitmap-font.md)
+- FV1000: see [Olympus FluoView Image](formats/o/olympus-fluoview-image.md)
 - Fax3: see [CCITT Group 3](formats/c/ccitt-group-3.md)
 - Fax4: see [CCITT Group 4](formats/c/ccitt-group-4.md)
 - Finder icons file: see [Apple IIGS icon archive](formats/a/apple-iigs-icon-archive.md)
@@ -2149,23 +2151,35 @@
 - NIfTI: see [NIfTI-1](formats/n/nifti-1.md)
 - NIfTI-2: see [NIfTI-1](formats/n/nifti-1.md)
 - NL3: see [Mapletown Network](formats/m/mapletown-network.md)
+- NLM: see [Nokia Logo Manager bitmap](formats/n/nokia-logo-manager-bitmap.md)
 - NLQ: see [Atari 8-bit Daisy-Dot font](formats/a/atari-8-bit-daisy-dot-font.md)
 - NOAA L1B: see [AVHRR NOAA Level 1b](formats/a/avhrr-noaa-level-1b.md)
+- NOL: see [Nokia Operator Logo](formats/n/nokia-operator-logo.md)
+- NPM: see [Nokia Picture Message](formats/n/nokia-picture-message.md)
 - NSIF: see [National Imagery Transmission Format](formats/n/national-imagery-transmission-format.md)
+- NSL: see [Nokia Startup Logo](formats/n/nokia-startup-logo.md)
 - NTF: see [Knight Online FTN](formats/k/knight-online-ftn.md)
+- Nearly Raw Raster Data: see [NRRD](formats/n/nrrd.md)
+- NetFax: see [OAZ Fax (NetFax)](formats/o/oaz-fax.md)
 - Network Common Data Form: see [netCDF](formats/n/netcdf.md)
 - NewIcon: see [NewIcons](formats/n/newicons.md)
+- Next Layer 2: see [NXI](formats/n/nxi.md)
 - Nikon Electronic Format: see [Nikon NEF](formats/n/nikon-nef.md)
 - Nikon RAW 2: see [Nikon NRW](formats/n/nikon-nrw.md)
 - Nitro Character Graphics: see [Nintendo DS NCGR / NCLR / NSCR](formats/n/nintendo-ds-ncgr-nclr-nscr.md)
 - Nitro Color Palette: see [Nintendo DS NCGR / NCLR / NSCR](formats/n/nintendo-ds-ncgr-nclr-nscr.md)
 - Nitro Screen: see [Nintendo DS NCGR / NCLR / NSCR](formats/n/nintendo-ds-ncgr-nclr-nscr.md)
+- Nokia Logo File: see [Nokia Logo Manager bitmap](formats/n/nokia-logo-manager-bitmap.md)
 - North American Presentation Level Protocol Syntax: see [NAPLPS](formats/n/naplps.md)
 - OCP Art Studio: see [Advanced Art Studio](formats/a/advanced-art-studio.md)
 - OCP Art Studio: see [Art Studio](formats/a/art-studio.md)
 - ODF: see [Atari 8-bit OD Font Editor](formats/a/atari-8-bit-od-font-editor.md)
+- OIB: see [Olympus FluoView Image](formats/o/olympus-fluoview-image.md)
+- OIF: see [Olympus FluoView Image](formats/o/olympus-fluoview-image.md)
 - Object Bank: see [AMOS Sprite Bank](formats/a/amos-sprite-bank.md)
 - OfficeArt: see [Microsoft Office Drawing](formats/m/microsoft-office-drawing.md)
+- Olympus Raw Format: see [Olympus ORF](formats/o/olympus-orf.md)
+- Open Image Library: see [OIL (OpenIL)](formats/o/oil-openil.md)
 - Openlab LIFF: see [LIFF](formats/l/liff.md)
 - PAA: see [ArmA PAA](formats/a/arma-paa.md)
 - PCP: see [Atari ST Grafik](formats/a/atari-st-grafik.md)

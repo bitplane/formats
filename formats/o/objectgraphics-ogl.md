@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["ogl"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["The Whitewater Group"]
 first_released: "~1990"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["actorObjectGraphic"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "original software", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "reverse engineering"]
 ---
 
 # ObjectGraphics OGL
 
-OGL is a proprietary vector graphics format associated with ObjectGraphics. ObjectGraphics is a library for Actor. Actor is a programming language and software development system for Windows 2.x and 3.x, developed by the Whitewater Group.
+Drawings with lines and shapes, saved by ObjectGraphics. This was a set of ready-made parts for programmers who used Actor, a programming language for early versions of Windows by The Whitewater Group.
 
 ## How to recognise it
 
-Files start with ASCII "`OGL_FILE`".
+Begins with the text `OGL_FILE`. The extension is `.ogl`, but programs made with ObjectGraphics use others too: TribalDraw `.tdf`, JurassicCad `.jcf`.
 
 Names other tools give it: `Actor ObjectGraphics`.
 
@@ -36,34 +36,13 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
-
-| Program | What it does |
-|---|---|
-| dexvert | identifies only |
-
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-Software that may support OGL:
-- [TribalDraw](http://cd.textfiles.com/cica/cica9404/WIN3/DESKTOP/TRIBALDR.ZIP) (uses .TDF file extension)
-- [JurassicCad](http://cd.textfiles.com/cream02/WINDOWS/JURRCAD1.ZIP) (uses .JCF file extension)
-
-Related:
-- [Actor 3.x, at WinWorld](https://winworldpc.com/product/actor/3x)
-- [Actor 4.1, at WinWorld](https://winworldpc.com/product/actor/41)
+No program that opens it by itself was found. dexvert only recognises it.
 
 ## Documentation
 
-### More links
-
-- [ObjectGraphics Quick Reference Guide](http://cd.textfiles.com/psl/pslv3nv08/PRGMMING/WIN/PAS_MISC/OGLREF.ZIP) - Mentions OGL format.
-
-- [Actor (programming language)](https://en.wikipedia.org/wiki/Actor_%28programming_language%29)
-- [Whitewater Group](https://en.wikipedia.org/wiki/Whitewater_Group)
+- [ObjectGraphics Quick Reference Guide](http://cd.textfiles.com/psl/pslv3nv08/PRGMMING/WIN/PAS_MISC/OGLREF.ZIP), which mentions the format according to the ArchiveTeam wiki
+- [Wikipedia: Actor](https://en.wikipedia.org/wiki/Actor_%28programming_language%29)
+- [Wikipedia: Whitewater Group](https://en.wikipedia.org/wiki/Whitewater_Group)
 
 ## Samples
 
@@ -75,22 +54,20 @@ Related:
 
 ## Original software
 
-- Actor 3.x and 4.1; Windows 16-bit; full program
-- Where: Actor 3.x and 4.1 at WinWorld (library, not a viewer)
-- Remark: a programming language; whether it carries the ObjectGraphics library was not checked
+- [Actor 3.x](https://winworldpc.com/product/actor/3x) and [Actor 4.1](https://winworldpc.com/product/actor/41), the programming language. Whether ObjectGraphics is included was not checked.
+- [TribalDraw](http://cd.textfiles.com/cica/cica9404/WIN3/DESKTOP/TRIBALDR.ZIP) and [JurassicCad](http://cd.textfiles.com/cream02/WINDOWS/JURRCAD1.ZIP), drawing programs that may use it, according to the wiki
 
 ## Related formats
 
-- [LEONARD's Sketch](../l/leonard-s-sketch.md) - Related to ObjectGraphics
-- Compression: LEONARD's Sketch OGF
+- [LEONARD's Sketch](../l/leonard-s-sketch.md): files from a program that also used ObjectGraphics
 
 ## Technical specification
 
-Not written yet.
+Not known.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #933 (Legacy DOS/Windows/Amiga vector editors (KwikDraw, WinDraw, PWDraw, Professional Draw, Pro)
+- The Whitewater Group existed from 1988 to 1992, and Actor is from 1988. The format is probably from those years.
 
 ## Sources
 
@@ -98,3 +75,5 @@ Not written yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ObjectGraphics_OGL), CC0
 - [dexvert: `src/format/image/actorObjectGraphic.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/actorObjectGraphic.js)
 - <https://winworldpc.com/product/actor/3x>
+- <https://en.wikipedia.org/wiki/Whitewater_Group>
+- <https://en.wikipedia.org/wiki/Actor_%28programming_language%29>

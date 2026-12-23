@@ -1,7 +1,7 @@
 ---
 id: oil-openil
 name: "OIL (OpenIL)"
-also_known_as: []
+also_known_as: ["Open Image Library"]
 kinds: ["raster"]
 extensions: ["oil"]
 mime_types: []
@@ -16,52 +16,44 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # OIL (OpenIL)
 
-.oil is a raster image and animation file format associated with certain old versions of the open source image processing library first named OpenIL, then DevIL (Developer's Image Library).
-
-The OIL format was new in OpenIL 2.1.0b (2000-12-29). The last version of the software to be named OpenIL was 2.1.4b. Around 2001-06 it was renamed DevIL, and the version number was reset to 1.1.1. The last version of DevIL to support the format was 1.1.8; support for it was removed in v1.1.9 (2001-11-02).
+Pictures and short animations from OpenIL, an open source image library that was later renamed DevIL. Only versions from about a year supported the format.
 
 ## How to recognise it
 
-OIL files begin with bytes `4f 49 4c 00 71 3d 69 00`.
+Begins with `4F 49 4C 00 71 3D 69 00` (the text `OIL`, a zero byte and a fixed number). The extension is `.oil`.
 
 ## Versions and variants
 
-None recorded yet.
+There is one version of the format, 1. The library's support changed:
+
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| OpenIL 2.1.0b | 29 December 2000 | First with the format | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/OIL_%28OpenIL%29) |
+| DevIL 1.1.8 | 2001 | Last with the format | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/OIL_%28OpenIL%29) |
+| DevIL 1.1.9 | 2 November 2001 | The format was taken out | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/OIL_%28OpenIL%29) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| DevIL 1.1.8 (C, open source, 2001) | decodes the picture: the last version that supported it; old source, by the wiki |
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: layout from: published spec; from the specification in the DevIL 1.1.8 documentation; no outside check claimed |
-| XnView | named in its format list, depth unknown |
-
-PNGCrushCS says its layout came from: published spec.
+| [DevIL 1.1.8](https://sourceforge.net/projects/openil/files/DevIL/1.1.8/) (C, 2001) | the owner's own library; reads and writes |
+| PNGCrushCS | reads the first picture, but not files packed with LZO |
+| XnView | in its format list |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [DevIL 1.1.8](https://sourceforge.net/projects/openil/files/DevIL/1.1.8/)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) claims to support the format
-
 ## Documentation
 
-- [DevIL Docs 1.1.8](https://sourceforge.net/projects/openil/files/DevIL%20Docs%20and%20Tutorials/1.1.8/) → ImageLib/docs/oil_spec/index.htm
-
-### More links
-
-- [DevIL](https://en.wikipedia.org/wiki/DevIL)
-- [DevIL project at SourceForge](https://sourceforge.net/projects/openil/)
-- [2001 archive of DevIL website](https://web.archive.org/web/20010925214354/http://www.imagelib.org/)
+- [DevIL documentation 1.1.8](https://sourceforge.net/projects/openil/files/DevIL%20Docs%20and%20Tutorials/1.1.8/): the specification is inside the package, at `ImageLib/docs/oil_spec/index.htm`
+- [DevIL at SourceForge](https://sourceforge.net/projects/openil/)
+- [DevIL's website in 2001](https://web.archive.org/web/20010925214354/http://www.imagelib.org/) (archived copy)
+- [Wikipedia: DevIL](https://en.wikipedia.org/wiki/DevIL)
 
 ## Samples
 
@@ -73,15 +65,19 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [TGA](../t/tga.md): the way of packing runs comes from there
 
 ## Technical specification
 
-Not written yet.
+From PNGCrushCS, whose source says that it follows the specification of DevIL 1.1.8. Numbers are little-endian.
+
+The header has the signature, the version, the number of pictures, the place of a list, and a fixed sentence. The list gives a name of up to 255 characters, a place and a length for each picture. Several pictures make an animation.
+
+Each picture has its width, height and depth, the number of channels, the kind (palette, grey, BGR or BGRA), and the packing: 0 none, 1 runs, 2 LZO, 3 zlib.
 
 ## Open questions and notes
 
-None recorded yet.
+- PNGCrushCS's source says that the specification does not state whether rows go from top to bottom. It reads them from the bottom.
 
 ## Sources
 

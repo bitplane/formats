@@ -1,7 +1,7 @@
 ---
 id: nxi
 name: "NXI"
-also_known_as: []
+also_known_as: ["Next Layer 2"]
 kinds: ["raster"]
 extensions: ["nxi"]
 mime_types: []
@@ -16,33 +16,36 @@ registry_ids:
   loc: []
   dexvert: ["zxNXI"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # NXI
 
-NXI is a graphics format for the ZX Spectrum. It stands for "Next Layer 2".
+A picture for the ZX Spectrum Next, a modern computer that follows the ZX Spectrum. It is 256×192 pixels with 256 colours, for the screen mode called Layer 2.
 
 ## How to recognise it
 
-`.nxi` files are exactly 49664 bytes long
+There is no signature. The file is 49,664 bytes long with a palette, or 49,152 without. The extension is `.nxi`.
 
 ## Versions and variants
 
-None recorded yet.
+| Size in bytes | What is inside | Source |
+|---|---|---|
+| 49,664 | palette and pixels | [SpecNext wiki](https://wiki.specnext.dev/File_Formats) |
+| 49,152 | pixels only | [SpecNext wiki](https://wiki.specnext.dev/File_Formats) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: one size, 49,664 bytes, 256 colours |
+| RECOIL | decodes files with a palette (49,664 bytes) |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-None found yet.
+- [File formats](https://wiki.specnext.dev/File_Formats), SpecNext wiki
 
 ## Samples
 
@@ -55,11 +58,12 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- `.sl2`: the same pixels behind a header of 128 bytes, without a palette, according to the SpecNext wiki
+- [ZX Spectrum screen](../s/scr-zx-spectrum.md): pictures of the old computer
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. First come 256 colours of 2 bytes. The first byte has 3 bits for red, 3 for green and 2 for blue. The lowest bit of the second byte is the third bit for blue. Then come the pixels, one byte each, row by row.
 
 ## Open questions and notes
 
@@ -70,3 +74,4 @@ None recorded yet.
 - Date: [recoil: `www/news.xml`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/www/news.xml) (RECOIL 5.1.0, 2020-09-08)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/NXI), CC0
 - [recoil: `recoil.fu` line 7259](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L7259)
+- <https://wiki.specnext.dev/File_Formats>

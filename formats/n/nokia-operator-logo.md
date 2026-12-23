@@ -1,7 +1,7 @@
 ---
 id: nokia-operator-logo
 name: "Nokia Operator Logo"
-also_known_as: []
+also_known_as: ["NOL"]
 kinds: ["raster"]
 extensions: ["nol"]
 mime_types: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["nokiaOperatorLogo"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions"]
 ---
 
 # Nokia Operator Logo
 
-Nokia Operator Logo (NOL) is a bi-level raster image format used by some Nokia phones. NOL images are normally 72×14 or 78×21 pixels, though the format supports other sizes.
+A small black and white picture that some Nokia phones show in place of the name of the phone company. It is normally 72×14 or 78×21 pixels.
 
 ## How to recognise it
 
-File begin with the ASCII string "`NOL`".
+Begins with the text `NOL`, then `00 01 00`. The extension is `.nol`.
 
 Names other tools give it: `Nokia Operator Logo bitmap`, `deark: nol`, `Nokia Operator Logo :nol:`.
 
@@ -38,25 +38,19 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
+| [Gammu](https://wammu.eu/gammu/) (C) | reads and writes |
+| deark | decodes the picture |
 | wuimg | decodes the picture |
-| deark | decodes the picture: two-tone picture after a short header |
-| XnView | named in its format list, depth unknown |
+| Netpbm | `pbmtonokia -fmt NOL` writes it |
+| [Ringtone Tools](http://www.mikekohn.net/file_formats/ringtonetools.php) | reads and writes |
+| XnView | in its format list |
+| [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor) | listed by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [Ringtone Tools](http://www.mikekohn.net/file_formats/ringtonetools.php)
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): pbmtonokia, with "`-fmt NOL`" option (write-only)
-- [deark](https://entropymine.com/deark/)
-
 ## Documentation
 
-None found yet.
+None found from Nokia. deark's source says that it was not made from an official description.
 
 ## Samples
 
@@ -70,17 +64,12 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Nokia group graphic](../n/nokia-group-graphic.md): the same picture data after a shorter header
+- [Nokia Logo Manager bitmap](../n/nokia-logo-manager-bitmap.md): can hold the same picture
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Format
-
-File have a 20-byte header, followed by pixel data in ASCII text format.
+From deark's source. The header has 20 bytes. The width is at byte 10 and the height at byte 12, as 2-byte little-endian numbers. Then every pixel is one character: `0` for white and anything else for black.
 
 ## Open questions and notes
 
@@ -93,3 +82,7 @@ None recorded yet.
 - [dexvert: `src/format/image/nokiaOperatorLogo.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/nokiaOperatorLogo.js)
 - [deark: `modules/nokia.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/nokia.c)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 301
+- [Netpbm: `pbmtonokia.c`](https://sourceforge.net/p/netpbm/code/HEAD/tree/trunk/converter/pbm/pbmtonokia.c)
+- [Gammu: `gsmlogo.c`](https://github.com/gammu/gammu/blob/master/libgammu/service/gsmlogo.c)
+- [wuimg: `FORMATS.txt`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/FORMATS.txt)
+- <http://www.mikekohn.net/file_formats/ringtonetools.php>

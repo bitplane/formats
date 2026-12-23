@@ -1,12 +1,12 @@
 ---
 id: olympus-fluoview-image
 name: "Olympus FluoView Image"
-also_known_as: []
+also_known_as: ["OIF", "OIB", "FV1000"]
 kinds: ["scientific or geospatial"]
 extensions: ["oib", "oif"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Olympus"]
 first_released: "~1998"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,34 +16,41 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # Olympus FluoView Image
 
-Olympus FluoView Images are created for confocal microscopy (source: <https://github.com/cgohlke/oiffile/)>
- (source: <https://docs.openmicroscopy.org/bio-formats/5.8.2/formats/olympus-fluoview-fv1000.html)>
+Pictures from Olympus's FluoView confocal microscopes, such as the FV1000. There are two ways to store the same thing: many files, or all of them in one.
 
 ## How to recognise it
 
-Not recorded yet.
+| Extension | What it is |
+|---|---|
+| `.oif` | a text file with settings, and a folder with TIFF pictures and more settings |
+| `.oib` | one file that holds all of these. It is a Microsoft compound file, with an entry `OibInfo.txt` |
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 1.0 | 2004 | The date is that of a specification that Bio-Formats' authors have | [Bio-Formats](https://bio-formats.readthedocs.io/en/stable/formats/olympus-fluoview-fv1000.html) |
+| 2.0 | 2008 | The date is that of a specification that Bio-Formats' authors have | [Bio-Formats](https://bio-formats.readthedocs.io/en/stable/formats/olympus-fluoview-fv1000.html) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Bio-Formats | decodes the picture: its source reads the pixels |
+| [oiffile](https://github.com/cgohlke/oiffile) (Python) | reads both kinds |
+| Bio-Formats (Java) | reads both kinds |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-None found yet.
+- [Bio-Formats: Olympus FluoView FV1000](https://bio-formats.readthedocs.io/en/stable/formats/olympus-fluoview-fv1000.html). Its authors have specifications but may not pass them on
+- [oiffile documentation](https://www.cgohlke.com/docs/oiffile/)
 
 ## Samples
 
@@ -55,18 +62,13 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Olympus OIR](../o/olympus-oir.md): the format of later FluoView microscopes
+- [TIFF](../t/tiff.md): the pictures inside
+- An older FluoView format is a TIFF file with extra fields. It has a [page of its own at Bio-Formats](https://bio-formats.readthedocs.io/en/stable/formats/olympus-fluoview-tiff.html)
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### File Information
-
-- OIF files or “Original Imaging Format” are settings files for a multi-part format.
-- OIB files or "Olympus Image Binary" are single files in a [Microsoft Compound File](https://fileformats.archiveteam.org/wiki/Microsoft_Compound_File) format. They contain a ASCII text file within the container named "OibInfo.txt"
+Each picture is a TIFF file with a settings file (`.pty`) beside it. The main settings file lists them. The folder may also have `.bmp`, `.txt`, `.roi` (marked areas) and `.lut` (colours) files. In an `.oib` file the entry `OibInfo.txt` gives the real names of the parts.
 
 ## Open questions and notes
 
@@ -76,4 +78,5 @@ None recorded yet.
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Olympus_FluoView_Image), CC0
-- `sources/p3/bf/FV1000Reader.java` (survey file; public link needed) (github.com/ome/bioformats)
+- <https://bio-formats.readthedocs.io/en/stable/formats/olympus-fluoview-fv1000.html>
+- [oiffile: README](https://github.com/cgohlke/oiffile)

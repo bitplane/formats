@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["spr", "img"]
 mime_types: []
-platforms: ["Novastorm, DOS"]
-developers: []
+platforms: ["DOS"]
+developers: ["Psygnosis"]
 first_released: "1994"
-date_basis: "unsourced estimate"
+date_basis: "sourced; the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,17 +16,22 @@ registry_ids:
   loc: []
   dexvert: ["novastormSpriteSheets"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["specification", "samples", "reverse engineering"]
 ---
 
 # Novastorm sprites and pictures
 
-No description yet.
+Sprites and pictures from the DOS game Novastorm by Psygnosis (1994).
 
 ## How to recognise it
 
-Not recorded yet.
+| Extension | Begins with | Also contains |
+|---|---|---|
+| `.spr`, sprites | `SHED` | `SPHS`, `EOFL` |
+| `.img`, pictures | `PHED` | `PICC`, `EOFL` |
+
+The game's videos also begin with `SHED`.
 
 ## Versions and variants
 
@@ -34,11 +39,11 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
+No program that opens it was found.
 
 ## Documentation
 
-None found yet.
+- [Novastorm Media](https://wiki.multimedia.cx/index.php?title=Novastorm_Media), MultimediaWiki: the videos and the general layout of blocks. It does not describe sprites or pictures
 
 ## Samples
 
@@ -46,8 +51,7 @@ None found yet.
 
 ## Original software
 
-- Novastorm (1994); DOS; game; the format owner's own
-- Where: the DOS disc is on archive.org
+- [Novastorm for DOS](https://archive.org/details/Novastorm_1994_Psygnosis), on archive.org. The game only reads the files.
 
 ## Related formats
 
@@ -55,7 +59,9 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From MultimediaWiki. The files are a row of blocks. Each has four letters, the length of its data (4 bytes, little-endian) and the data. `SPAL` is a palette with 6 bits for each colour, and `EOFL` is the end of the file.
+
+What is in the blocks `SPHS`, `PHED` and `PICC` is not known.
 
 ## Open questions and notes
 
@@ -63,6 +69,7 @@ Not written yet.
 
 ## Sources
 
-- Date: no source
 - <https://wiki.multimedia.cx/index.php?title=Novastorm_Media>
 - <https://archive.org/details/Novastorm_1994_Psygnosis>
+- Date: <https://wiki.multimedia.cx/index.php?title=Novastorm_Media>
+- [TrID's definitions](https://mark0.net/soft-trid-deflist.html)

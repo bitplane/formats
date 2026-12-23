@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "documentation", "specification", "samples", "reverse engineering"]
 ---
 
 # Olicom Fax
 
-No description yet.
+Fax pages. The name comes from XnView's format list, and nothing was found about the program that made them.
 
 ## How to recognise it
 
-Not recorded yet.
+Not known. The extension is `.ofx`.
 
 ## Versions and variants
 
@@ -36,13 +36,13 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| XnView | named in its format list, depth unknown |
+| XnView | in its format list |
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+No open program that reads it was found.
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found.
 
 ## Samples
 
@@ -58,12 +58,12 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Not known.
 
 ## Open questions and notes
 
-- PNGCrushCS's OlicomFax entry uses a made-up "OLFX" header
-- not credited
+- PNGCrushCS has an entry called OlicomFax, but it reads an invented header (`OLFX`) and not real files.
+- Looked in TrID's definitions, the ArchiveTeam wiki and Wikipedia.
 
 ## Sources
 

@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["npz"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Edouard Thiel"]
 first_released: "~2005"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,19 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "samples"]
+status: researched
+needs: ["date", "versions", "documentation", "specification", "samples"]
 ---
 
 # NPZ (Npic)
 
-NPZ is a bitmap graphics format associated with Npic, an image processing library developed by Edouard Thiel.
-
-A part of it uses [Gzip](https://fileformats.archiveteam.org/wiki/Gzip) compression.
+Pictures from Npic, an image processing library by Edouard Thiel. A part of the file is packed with gzip.
 
 ## How to recognise it
 
-An NPZ file starts with ASCII "`NPZ-11`".
+Begins with the text `NPZ-11`. The extension is `.npz`. NumPy, a library for Python, uses the same extension for something else.
 
 ## Versions and variants
 
@@ -38,17 +36,14 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| Npic library (open source) | decodes the picture |
+| Npic library (open source) | reads and writes, according to its documentation |
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+No files have been opened to test it.
 
 ## Documentation
 
-- Refer to the doc/npic-ref.html file included with the source code, section named "Image file format NPZ" ([online copy](https://pageperso.lis-lab.fr/~edouard.thiel/npic/doc/npic-ref.html#sec-format-npz)).
-
-### More links
-
-- [Npic website](https://pageperso.lis-lab.fr/~edouard.thiel/npic/index.html)
+- [Npic reference](https://pageperso.lis-lab.fr/~edouard.thiel/npic/doc/npic-ref.html#sec-format-npz), section "Image file format NPZ". The site did not answer in December 2026
+- [Npic website](https://pageperso.lis-lab.fr/~edouard.thiel/npic/index.html), on the same site
 
 ## Samples
 
@@ -64,7 +59,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Not written, because the website with the description did not answer.
 
 ## Open questions and notes
 

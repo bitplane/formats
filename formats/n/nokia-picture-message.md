@@ -1,7 +1,7 @@
 ---
 id: nokia-picture-message
 name: "Nokia Picture Message"
-also_known_as: []
+also_known_as: ["NPM"]
 kinds: ["raster"]
 extensions: ["npm"]
 mime_types: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["nokiaPictureMessage"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions"]
 ---
 
 # Nokia Picture Message
 
-Nokia Picture Message (or Nokia Phone Picture Message, NPM) is a bi-level raster image format used by some Nokia phones. NPM images are 72×28 pixels, though the format supports other sizes up to 255×255.
+A small black and white picture with a line of text, sent from one Nokia phone to another as a message. It is normally 72×28 pixels.
 
 ## How to recognise it
 
-Files begin with the ASCII string "`NPM`".
+Begins with the text `NPM` and a zero byte. The extension is `.npm`.
 
 Names other tools give it: `Nokia Picture Message bitmap`, `deark: npm`.
 
@@ -38,21 +38,16 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
+| deark | decodes the picture and shows the text |
 | wuimg | decodes the picture |
-| deark | decodes the picture: its source saves the black-and-white picture |
+| Netpbm | `pbmtonokia -fmt NPM` writes it |
+| [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor) | listed by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): pbmtonokia, with "`-fmt NPM`" option (write-only)
-- [deark](https://entropymine.com/deark/)
-
 ## Documentation
 
-None found yet.
+None found from Nokia.
 
 ## Samples
 
@@ -65,17 +60,19 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Nokia Logo Manager bitmap](../n/nokia-logo-manager-bitmap.md): can hold the same picture without the text
+- The masks of [NeoPaint](../n/neopaint-mask-stamp-pattern.md) have the same extension, `.npm`
 
 ## Technical specification
 
-Not written yet.
+From deark's source:
 
-What the ArchiveTeam wiki says:
-
-### Format
-
-Files begin with a header of at least 11 bytes. The header size depends on the size of a variable-length "text message" field.
+- `NPM` and a zero byte
+- the length of the text (1 byte), then the text
+- a byte that deark skips
+- the width and the height, 1 byte each
+- three bytes that deark skips
+- the pixels, one bit each. Every row begins on a new byte, and a 1 is black
 
 ## Open questions and notes
 
@@ -87,3 +84,5 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Nokia_Picture_Message), CC0
 - [dexvert: `src/format/image/nokiaPictureMessage.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/nokiaPictureMessage.js)
 - [deark: `modules/nokia.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/nokia.c)
+- [Netpbm: `pbmtonokia.c`](https://sourceforge.net/p/netpbm/code/HEAD/tree/trunk/converter/pbm/pbmtonokia.c)
+- [wuimg: `FORMATS.txt`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/FORMATS.txt)

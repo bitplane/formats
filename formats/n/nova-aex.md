@@ -1,12 +1,12 @@
 ---
 id: nova-aex
 name: "Nova AEX"
-also_known_as: []
+also_known_as: ["Art Explosion album"]
 kinds: ["raster"]
 extensions: ["aex"]
 mime_types: []
-platforms: ["Macintosh"]
-developers: []
+platforms: ["Windows", "Macintosh"]
+developers: ["Nova Development Corporation"]
 first_released: "?1992"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "reverse engineering"]
 ---
 
 # Nova AEX
 
-Nova Development Corporation is a value worldwide developer and publisher of consumer and business software products for Windows and Macintosh computers since 1984.  (source: <https://www.novadevelopment.com/)> (source: <https://web.archive.org/web/19990424025849/http://www.novadevelopment.com/main/about.html)> Many of their "Factory" software titles include graphic clip art contained in an AEX file.
+Albums of clip art that come with programs by Nova Development, such as Art Explosion Greeting Card Factory. A file holds one or more JPEG photos or WMF drawings.
 
 ## How to recognise it
 
-Not recorded yet.
+No fixed signature is known. The text `Copyright Nova Development Corporation` is often near the beginning. The extension is `.aex`.
 
 ## Versions and variants
 
@@ -34,44 +34,35 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
+No program that opens it was found, besides the ones it comes with.
 
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
-None recorded yet.
-
-## Original software
-
-- Where: no copy found by title on archive.org
-
-## Related formats
-
-None recorded yet.
-
-## Technical specification
-
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Format Information
-
-AEX files appear to be albums which contain one or more raster or vector images in [JPG](https://fileformats.archiveteam.org/wiki/JPG) or [WMF](https://fileformats.archiveteam.org/wiki/WMF). Often but not always containing the ASCII, "`Copyright Nova Development Corporation`" near the beginning of the file.
-
-### Samples
+The files are on these program CDs:
 
 - [Art Explosion Greeting Card Factory](https://archive.org/details/ArtExplosionGCFV3/)
 - [Art Explosion Scrapbook Factory Deluxe](https://archive.org/details/Installer_20190224)
 
+## Original software
+
+The CDs above have programs that read `.aex` files. Whether they can write them is not known.
+
+## Related formats
+
+- [JPEG](../j/jpeg.md), [WMF](../w/windows-metafile.md): the pictures inside
+
+## Technical specification
+
+Not known, except that whole JPEG or WMF files are inside.
+
 ## Open questions and notes
 
-- album of JPEG or WMF pictures
+None recorded yet.
 
 ## Sources
 
-- Date: no source
-- Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Nova_AEX), CC0
+- <https://fileformats.archiveteam.org/wiki/Nova_AEX>
