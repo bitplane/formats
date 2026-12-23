@@ -53,6 +53,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [deark: `ilbm.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/ilbm.c), module `wv_brs`
 
+### More links
+
+- [Moby Games: Whale's Voyage](https://www.mobygames.com/game/10545/whales-voyage/) (the site refuses automated readers; not checked)
+
 ## Samples
 
 - [dexvert samples: whalesVoyageGraphic](https://sembiance.com/fileFormatSamples/image/whalesVoyageGraphic/)

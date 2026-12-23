@@ -42,7 +42,7 @@ None found.
 
 ## Samples
 
-None found.
+- [DiscMaster search](https://discmaster.textfiles.com/search?format=signumCDI), from dexvert's list; not checked
 
 ## Original software
 

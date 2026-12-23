@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["zxStellar"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # STL (ZX Spectrum)
@@ -30,25 +30,19 @@ STL (ZX Spectrum) is a graphics format for the ZX Spectrum. STL stands for Stell
 
 ## Versions and variants
 
-None recorded yet.
+Only one version is known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: 3,072 bytes, two frames of 4 by 4 blocks |
+| RECOIL | reads; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-None found yet.
+None found. The layout comes from RECOIL.
 
 ## Samples
 
@@ -61,11 +55,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [ZX Spectrum screen](../s/scr-zx-spectrum.md)
 
 ## Technical specification
 
-Not written yet.
+Two pictures of 64x48 blocks that are shown in turn, so that their colours mix. A block is 4x4 pixels. Each byte gives the colours of two blocks side by side, three bits each, and one bit makes both bright. The bytes of the two pictures take turns, two by two. From [RECOIL's `recoil.fu`, line 6817](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L6817).
 
 ## Open questions and notes
 

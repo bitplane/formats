@@ -46,6 +46,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeC64Multicolor`
 
+### More links
+
+- [CDU-Paint](https://csdb.dk/release/?id=50245) (the site refuses automated readers; not checked)
+
 ## Samples
 
 - [dexvert samples: cdu](https://sembiance.com/fileFormatSamples/image/cdu/)

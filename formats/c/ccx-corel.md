@@ -54,6 +54,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [deark: `corel.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/corel.c), module `corel_ccx`
 
+### More links
+
+- [Corel: file formats of CorelDRAW X8](https://support.corel.com/hc/en-us/articles/115005407707-CorelDRAW-Graphics-Suite-X8-Supported-file-formats) (the site refuses automated readers; not checked)
+
 ## Samples
 
 - [CCX Samples](https://archive.org/details/GALLERYCorelClipart-roverinfo)

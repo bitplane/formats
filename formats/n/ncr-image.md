@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "documentation", "samples"]
 ---
 
 # NCR image
 
-No description yet.
+A scanned page in black and white, packed like a fax. XnView gives it the name NCR Image. Nothing was found about the program that wrote it.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins with `6E 6E 0A 00` ("nn", a line feed and a zero byte), according to PNGCrushCS. The extension is `.ncr`.
 
 ## Versions and variants
 
@@ -45,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found.
 
 ## Samples
 
@@ -57,11 +57,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [CCITT Group 4](https://fileformats.archiveteam.org/wiki/CCITT_Group_4): the packing
 
 ## Technical specification
 
-Not written yet.
+From PNGCrushCS, the only layout found. It was worked out by trying files on XnView, and not from a description. The width is at byte 66, the height at byte 70 and the kind of packing at byte 74. The picture begins at byte 94 and is packed with fax Group 4.
 
 ## Open questions and notes
 

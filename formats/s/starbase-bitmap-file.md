@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: []
-developers: []
+platforms: ["HP-UX"]
+developers: ["Hewlett-Packard"]
 first_released: "~1986"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # Starbase bitmap file
@@ -30,7 +30,7 @@ Files begin with the ASCII signature "`Bitmapfile`".
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
@@ -40,13 +40,6 @@ None recorded yet.
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [SPRtools](https://armclub.org.uk/free/) - sb2spr, spr2sb, sb_info
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) (unconfirmed)
 
 ## Documentation
 
@@ -60,19 +53,19 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+HP-UX itself writes the files: the Starbase calls `bitmap_to_file` and `file_to_bitmap` save and load them, says the reference.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+The header has 256 bytes. It gives the size, the number of planes, how pixels are packed, the number of banks and the number of colours. The palette starts at 256, as three floating-point numbers from 0 to 1 for each colour. The pixels follow, top left first, with no packing. They are stored in one of two ways. In the first, each byte is a pixel, and pictures with more than eight planes have further banks. In the second, each plane is stored on its own with eight pixels in a byte.
 
 ## Open questions and notes
 
-None recorded yet.
+- The format was in HP-UX 7.0 of September 1989. The year it first appeared was not found.
 
 ## Sources
 
@@ -81,3 +74,4 @@ None recorded yet.
 - <https://armclub.org.uk/free/>
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 426
 - <https://archive.org/details/bitsavers_hp9000hpuxtarbaseReference300800Sep89_9669663/page/n283>
+- Starbase Reference, September 1989, pages 273 to 275: [full text](https://archive.org/download/bitsavers_hp9000hpuxtarbaseReference300800Sep89_9669663/98592-90065_Starbase_Reference_300_800_Sep89_djvu.txt)

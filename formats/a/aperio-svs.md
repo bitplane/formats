@@ -48,6 +48,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [OpenSlide: Aperio format](https://openslide.org/formats/aperio/), the best public description
 - [Paul Bourke: SVS image files](https://paulbourke.net/dataformats/svs/)
 
+### More links
+
+- [Aperio Image File Types](http://aperio.typepad.com/files/aperioimagefiletypes.pdf) (the site refuses automated readers; not checked)
+
 ## Samples
 
 - <http://openslide.cs.cmu.edu/download/openslide-testdata/Aperio/>

@@ -48,13 +48,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeCtm`
 
+### More links
+
+- [CharPad](https://subchristsoftware.itch.io/charpad-c64-free) (the site refuses automated readers; not checked)
+
 ## Samples
 
 - [dexvert samples: charPad](https://sembiance.com/fileFormatSamples/image/charPad/)
 
 ## Original software
 
-- CharPad C64 (free) is on itch.io, a site that refuses automated readers, so it was not checked
+- CharPad C64: free, for Windows; see the link above
 
 ## Related formats
 

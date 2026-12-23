@@ -44,6 +44,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [deark: `misc2.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c), module `ripicon`
 
+### More links
+
+- [Turbo Pascal GetImage/PutImage format--a summary](http://www.verycomputer.com/12_66eccb758dc9a4f8_1.htm) - a message with reverse-engineered information about one BGI image format (the site refuses automated readers; not checked)
+
 ## Samples
 
 - <http://cd.textfiles.com/qasports/MINIGOLF/> → HOLE*.BGI

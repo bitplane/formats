@@ -3,10 +3,10 @@ id: nasa-raster-metafile
 name: "NASA Raster Metafile"
 also_known_as: []
 kinds: ["raster"]
-extensions: []
+extensions: ["rm"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["NASA Langley Research Center"]
 first_released: "1989"
 date_basis: "sourced"
 registry_ids:
@@ -16,39 +16,36 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "original software", "reverse engineering"]
+status: researched
+needs: ["samples", "original software"]
 ---
 
 # NASA Raster Metafile
 
-A NASA Raster Metafile is a format devised by NASA as a generic raster image file format, created along with some utilities to manipulate such images. It dates to the late 1980s. Files can have multiple images in them, and one of the areas in which it was used was in the production of videos and animations.
-
-Files have a header with opcodes specifying various attributes of the format, followed by one or more images, which can be in several different formats which include black and white and color images. Color images are done as RGB color separations, with three different bitmap sections for red, green, and blue color intensity.
+A file for one or more raster pictures, made at NASA's Langley Research Center so that its graphics programs could exchange pictures and make films. NASA published the layout in 1989, together with a program that converts to and from other formats.
 
 ## How to recognise it
 
-Not recorded yet.
+Each picture begins with a header of 512 bytes, and the first 16-bit number has the bits `1110` at the top and zeros below them (`E0 00`). The extension `.rm` is used by Tecplot. RealMedia video files have the same extension.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Raster Metafile | September 1989 | The only version found | [NASA TM 102588](https://ntrs.nasa.gov/api/citations/19900008850/downloads/19900008850.pdf) |
 
 ## What opens it
 
-No open reader for the full picture was found.
-
 | Program | What it does |
 |---|---|
-| Tecplot Framer (closed) | another old program: a viewer, last shipped with Tecplot 360 2013 |
+| Tecplot Framer (closed, old) | a viewer; last came with Tecplot 360 2013 |
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+No open program was found.
 
 ## Documentation
 
-### More links
-
-- [Format and software tool description](http://ntrs.nasa.gov/search.jsp?R=19900008850)
+- [Raster Metafile and Raster Metafile Translator](https://ntrs.nasa.gov/api/citations/19900008850/downloads/19900008850.pdf), NASA Technical Memorandum 102588, 1989: appendix A has the full layout
+- [Viewing Raster Metafiles with Framer](https://kb.tecplot.com/2019/06/12/viewing-raster-metafiles-framer/), Tecplot
 
 ## Samples
 
@@ -56,9 +53,8 @@ None recorded yet.
 
 ## Original software
 
-- Tecplot Framer; not stated
-- Best starting point available: nothing found yet
-- Remark: program named, no copy found
+- Raster Metafile Translator (RMT), NASA's own converter: no copy found
+- Framer, by Tecplot: only reads
 
 ## Related formats
 
@@ -66,14 +62,30 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From NASA's report. The file is a row of 16-bit commands. The top four bits say which command it is and the other twelve bits hold its value.
+
+The header is 128 numbers of 32 bits:
+
+| Number | Meaning |
+|---|---|
+| 1 | the header command |
+| 2, 3 | greatest width and height |
+| 4 | 1 = colour table, 0 = brightness values |
+| 5 | 1 = colour, 0 = black and white |
+| 6 | bits for each colour table entry |
+| 7 | number of channels, up to 16 |
+| 8 | bits per pixel, or the length of the colour table |
+| 9 to 24 | background colour for each channel |
+| 25 to 128 | not used |
+
+There are commands for runs of equal pixels, single pixels, brightness, colour numbers, moving to another column or row, colour table entries, the end of a row and the end of a frame. Colour pictures without a table are stored one channel after another.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #732 (NASA Raster Metafile)
+- PNGCrushCS has an open request for this format (issue #732).
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/NASA_Raster_Metafile>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/NASA_Raster_Metafile), CC0
-- <https://kb.tecplot.com/?p=6245>
+- Date: <https://ntrs.nasa.gov/api/citations/19900008850/downloads/19900008850.pdf>
+- <https://kb.tecplot.com/2019/06/12/viewing-raster-metafiles-framer/>

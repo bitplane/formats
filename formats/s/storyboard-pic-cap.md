@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["document, catalogue or container"]
 extensions: ["pic", "cap"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["IBM"]
 first_released: "1985"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["ibmStoryboardPic"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Storyboard PIC/CAP
@@ -51,13 +51,18 @@ Names other tools give it: `IBM Storyboard bitmap`, `IBM Storyboard screen Captu
 
 ## Versions and variants
 
-None recorded yet.
+| Kind | Start | Written by |
+|---|---|---|
+| old | `EP_CAP` | PC Storyboard (1985); Storyboard Plus for text screens |
+| new | `C1` at 2 | Storyboard Plus and Storyboard Live! |
+
+From the wiki and Wikipedia.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture: marked experimental; old and new kinds "mostly supported" |
+| deark | reads most files of both kinds |
 | storyboardLiveShowPic (run by dexvert, dos) | original program |
 | imageAlchemy (run by dexvert, dos) | another old program |
 
@@ -72,8 +77,6 @@ Not all of these have been checked against the table above.
 - [IBM Storyboard Live! 1.0, at Internet Archive](https://archive.org/details/ibm-storyboard-live-1.0-3.5)
 - [IBM Storyboard Live 1.0, at WinWorld](https://winworldpc.com/product/ibm-storyboard/live-10)
 - [IBM Storyboard Live 2.0, at WinWorld](https://winworldpc.com/product/ibm-storyboard/live-20)
-- [Image Alchemy](https://fileformats.archiveteam.org/wiki/Image_Alchemy)
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
@@ -90,11 +93,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Storyboard Text Maker](../s/storyboard-text-maker.md): the same old kind with a text screen
 
 ## Technical specification
 
-Not written yet.
+Low byte first. In the old kind, runs start with a 16-bit number. Below 32768, that many bytes follow as they are. Above it, the next byte is repeated, and the count is the number minus 32768. A zero separates the letters of a text screen from their colours. From [deark: `modules/storyboard.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/storyboard.c).
 
 What the ArchiveTeam wiki says:
 
@@ -116,3 +119,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Storyboard_PIC/CAP), CC0
 - [deark: `modules/storyboard.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/storyboard.c)
 - [dexvert: `src/format/image/ibmStoryboardPic.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/ibmStoryboardPic.js)
+- <https://en.wikipedia.org/wiki/IBM_Storyboard_Plus>

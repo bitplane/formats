@@ -58,6 +58,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 ### More links
 - [Why use a confocal microscope?](http://depts.washington.edu/keck/intro.htm)
 - [Using Object-Image with Confocal Microscope Images](http://depts.washington.edu/rubelab/protocols/ObjectImage&Confocal.html)
+- [Over the rainbow: 25 years of confocal imaging](http://www.biotechniques.com/multimedia/archive/00003/BTN_A_000112798_O_3722a.pdf) (the site refuses automated readers; not checked)
+- [Brochure on BioRad Radiance systems](http://www.mrc-lmb.cam.ac.uk/rlw/text/tutorials/fluorescence_microscopy/Radiance2100Brochure.pdf) (the site refuses automated readers; not checked)
 
 ## Samples
 

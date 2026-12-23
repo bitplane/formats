@@ -58,6 +58,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [deark: `awbm.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/awbm.c), a reader for both versions
 ### More links
 - [Changing the EPA logo in Award BIOS](http://www.drunkardswalk.dk/bios/Bioslogo.html)
+- [Customize your BIOS Logos! (EPACoder 1.52, CBROM, Uniflash)](https://www.vogons.org/viewtopic.php?t=91378) (the site refuses automated readers; not checked)
 
 ## Samples
 

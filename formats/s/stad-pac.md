@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["pac", "seq"]
 mime_types: []
 platforms: ["Atari ST/STE"]
-developers: []
+developers: ["Peter Melzer"]
 first_released: "1986"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["stadPAC"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["original software"]
 ---
 
 # STAD PAC
@@ -32,14 +32,17 @@ Names other tools give it: `STAD hi-res`, `Atari ST STAD bitmap image data`, `St
 
 ## Versions and variants
 
-None recorded yet.
+| Signature | Packed |
+|---|---|
+| `pM85` | line by line |
+| `pM86` | column by column |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | abydosconvert | decodes the picture |
-| RECOIL | decodes the picture: packed by rows or by columns |
+| RECOIL | reads both kinds; no writing |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -50,14 +53,10 @@ Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
 - [ataripac2pbm](http://scara.com/~schirmer/o/ataripac2pbm/)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [abydos](http://snisurset.net/code/abydos/)
 
 ## Documentation
 
-### More links
-
-- [Atari ST Graphics Formats File Format Summary](https://www.fileformat.info/format/atari/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
+- [STAD file format](https://temlib.org/AtariForumWiki/index.php/STAD_file_format)
 
 ## Samples
 
@@ -73,11 +72,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+Black and white, 640x400 pixels. Three bytes follow the signature: a marker, the most common byte in the picture, and a second marker. The first marker and a count repeat the most common byte. The second marker, a byte and a count repeat that byte. The real number of repeats is one more than the count. Every other byte stands for itself. The data starts at 7.
 
 ## Open questions and notes
 
@@ -90,3 +89,4 @@ None recorded yet.
 - [dexvert: `src/format/image/stadPAC.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/stadPAC.js)
 - [recoil: `recoil.fu` line 12513](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L12513)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 424
+- <https://temlib.org/AtariForumWiki/index.php/STAD_file_format>

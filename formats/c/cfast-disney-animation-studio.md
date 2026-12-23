@@ -56,6 +56,7 @@ No open reader for the full picture was found.
 
 - [DASFLICK.ARJ](http://cd.textfiles.com/silvercollection/disc2/GRAPHVEW/DASFLICK.ARJ)
 - [dexvert samples: disneyCFAST](https://sembiance.com/fileFormatSamples/video/disneyCFAST/)
+- [DASFLICK.ZIP](https://www.pcorner.com/list/ANIM/DASFLICK.ZIP/INFO/) - Another copy (the site did not answer; not checked)
 
 ## Original software
 

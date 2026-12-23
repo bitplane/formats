@@ -58,6 +58,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [libzmf](https://wiki.documentfoundation.org/DLP/Libraries/libzmf): src/test/data/bitmap.bmi
 - [dexvert samples: zonerBitmap](https://sembiance.com/fileFormatSamples/image/zonerBitmap/)
+- [Files from LibreOffice/libzmf test set](https://gerrit.libreoffice.org/gitweb?p=libzmf-test.git;a=tree;f=testset/Bitmap;h=dfd3788466d774f3e8be59c58edda16f8c96d28c;hb=HEAD) (the site refuses automated readers; not checked)
 
 ## Original software
 

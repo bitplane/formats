@@ -47,6 +47,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Autodesk: Slide library file format](https://web.archive.org/web/2005/http://www.autodesk.com/techpubs/autocad/acadr14/dxf/slide_library_file_format_al_u05_b.htm), archived copy
 
+### More links
+
+- [Slide Library File Format](https://www.autodesk.com/techpubs/autocad/acadr14/dxf/slide_library_file_format_al_u05_b.htm) (the site refuses automated readers; not checked)
+
 ## Samples
 
 - [dexvert samples: autoCADSlideLibrary](https://sembiance.com/fileFormatSamples/archive/autoCADSlideLibrary/)

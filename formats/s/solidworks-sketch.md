@@ -42,7 +42,7 @@ None found.
 
 ## Samples
 
-None recorded yet.
+- [DiscMaster search](https://discmaster.textfiles.com/search?format=solidWorksSketch), from dexvert's list; not checked
 
 ## Original software
 

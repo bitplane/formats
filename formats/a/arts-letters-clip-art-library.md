@@ -46,6 +46,10 @@ This comes from an independent secondary source. No files have been opened to te
 
 - [Arts & Letters DRAW user's guide](https://web.archive.org/web/20100917165021/http://arts-letters.com/draw/dl/ug_draw.pdf), archived copy: how the program finds and lists `.yal` files, not how they are built
 
+### More links
+
+- [Arts & Letters website](http://www.arts-letters.com/) (the site refuses automated readers; not checked)
+
 ## Samples
 
 - [Warbirds CD](http://cd.textfiles.com/warbirds/) → [draw/instcust/](http://cd.textfiles.com/warbirds/draw/instcust/), etc.

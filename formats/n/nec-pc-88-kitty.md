@@ -1,7 +1,7 @@
 ---
 id: nec-pc-88-kitty
 name: "NEC PC-88 Kitty"
-also_known_as: []
+also_known_as: ["Kitty"]
 kinds: ["raster"]
 extensions: ["kty", "kt4"]
 mime_types: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["kittyNECPC88"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions", "documentation", "original software"]
 ---
 
 # NEC PC-88 Kitty
 
-No description yet.
+Packed pictures for NEC's PC-88 computers. `.kty` files are for the PC-88, with 640×200 pixels and 8 colours. `.kt4` files are for the PC-88 VA, with 640×400 pixels and 8 colours.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The extensions are `.kty` and `.kt4`.
 
 ## Versions and variants
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found. RECOIL's source is the only description.
 
 ## Samples
 
@@ -54,11 +54,13 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [MAKIchan](../m/makichan-graphics.md): another way to pack pictures on the same computers
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The picture is cut into small tiles. A tile of 3 bytes holds 4×2 pixels, with one bit for each of the three colours. In `.kt4` files a tile covers 4×4 pixels, and there are two ways to store it: 6 bytes, or 3 bytes with the two pairs of rows filled from them.
+
+The file gives a tile and then the places where it is used: first rectangles, rows and columns, then single places. The byte `FF` ends each list. The places still empty at the end are filled with tiles in reading order.
 
 ## Open questions and notes
 
@@ -68,3 +70,4 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 9459](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L9459)
+- [RECOIL's list of formats](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/formats.xml)

@@ -1,12 +1,12 @@
 ---
 id: national-imagery-transmission-format
 name: "National Imagery Transmission Format"
-also_known_as: []
+also_known_as: ["NITF", "NITFS", "NSIF", "Joint BIIF Profile"]
 kinds: ["scientific or geospatial"]
-extensions: ["ntf"]
+extensions: ["ntf", "nitf", "nsf"]
 mime_types: ["application/vnd.nitf"]
 platforms: []
-developers: []
+developers: ["United States Department of Defense"]
 first_released: "~1989"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,58 +16,48 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: ["date"]
 ---
 
 # National Imagery Transmission Format
 
-National Imagery Transmission Format (NITFS, or NITF) is a family of standards developed by the U.S. Department of Defense. It's a little difficult to figure out the scope of the standards, unless you are fluent in governmentese. In practice, it seems to be mainly used as a raster graphics file format, apparently for satellite imagery and the like.
-
-This format is not related to [News Industry Text Format](https://fileformats.archiveteam.org/wiki/News_Industry_Text_Format). It is also apparently a different thing from the [National Transfer Format](https://fileformats.archiveteam.org/wiki/National_Transfer_Format) (NTF), though this is also used in the geospatial area.
+A file format of the US Department of Defense for satellite and aerial pictures. One file can hold several pictures, drawings, texts and a lot of data about where and how they were taken. NATO has nearly the same format under the name NSIF.
 
 ## How to recognise it
 
-Files begin with ASCII characters "`NITF`".
+Begins with `NITF` and the version as text, such as `NITF02.10`. The NATO version begins with `NSIF01.00`.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| National Imagery Transmission Format | 1.0 | [fmt/364](https://pronom.nationalarchives.gov.uk/fmt/364) |
-| National Imagery Transmission Format | 2.0 | [fmt/365](https://pronom.nationalarchives.gov.uk/fmt/365) |
-| National Imagery Transmission Format | 2.1 | [fmt/366](https://pronom.nationalarchives.gov.uk/fmt/366) |
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 1.0 | not found | | [PRONOM fmt/364](https://pronom.nationalarchives.gov.uk/fmt/364) |
+| 1.1 | not found | Files begin with `NITF01.10` | [GDAL](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/nitf.rst) |
+| 2.0 | not found | MIL-STD-2500A | [PRONOM fmt/365](https://pronom.nationalarchives.gov.uk/fmt/365), [NTB list](https://web.archive.org/web/20161228001648/http://www.gwg.nga.mil/ntb/baseline/format.html) |
+| 2.1 | not found | MIL-STD-2500B, later MIL-STD-2500C | [PRONOM fmt/366](https://pronom.nationalarchives.gov.uk/fmt/366), [NTB list](https://web.archive.org/web/20161228001648/http://www.gwg.nga.mil/ntb/baseline/format.html) |
+| NSIF 1.0 | not found | The NATO standard STANAG 4545 | [NTB list](https://web.archive.org/web/20161228001648/http://www.gwg.nga.mil/ntb/baseline/format.html) |
+| JBP-2024.1 | 13 June 2023 | Took the place of MIL-STD-2500C in June 2024. It is a profile of ISO/IEC 12087-5 (BIIF) | [Wikipedia](https://en.wikipedia.org/wiki/National_Imagery_Transmission_Format) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GDAL | decodes the picture: NITF 1.1 to 2.1, uncompressed, ARIDPCM, JPEG and VQ; JPEG 2000 needs another driver |
-| XnView | named in its format list, depth unknown |
+| [GDAL](https://gdal.org/) | reads 1.1, 2.0, 2.1 and NSIF 1.0: not packed, ARIDPCM, JPEG and VQ. JPEG 2000 needs another driver. Writes 2.1, and 2.0 in part |
+| XnView | in its format list. The wiki says it reads only pictures that are not packed |
+| [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor) | listed by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [GDAL](http://www.gdal.org/)
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) (uncompressed images only)
-
 ## Documentation
 
-- [Reference Library for NITFS Users: Format](http://www.gwg.nga.mil/ntb/baseline/format.html)
-
-### More links
-
-- [Wikipedia article](https://en.wikipedia.org/wiki/National_Imagery_Transmission_Format)
+- [Wikipedia: National Imagery Transmission Format](https://en.wikipedia.org/wiki/National_Imagery_Transmission_Format), with a list of the standards
+- [Reference library for NITFS users: format](https://web.archive.org/web/20161228001648/http://www.gwg.nga.mil/ntb/baseline/format.html) (archived copy; the old web address is gone)
+- [GDAL's page on NITF](https://gdal.org/en/stable/drivers/raster/nitf.html)
 
 ## Samples
 
-- <http://download.osgeo.org/pub/gdal/data/nitf/>
+- [GDAL's collection](https://download.osgeo.org/gdal/data/nitf/), with folders for 1.1, 2.0, 2.1, CADRG and JPEG 2000
 
 ## Original software
 
@@ -75,15 +65,18 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [JPEG 2000](../j/jpeg-2000-codestream.md) and [JPEG](../j/jpeg.md): used for packing the pictures inside
 
 ## Technical specification
 
-Not written yet.
+The file begins with a header made of text fields of fixed length. It lists the parts that follow, with the length of each part: pictures, drawings, texts and extra data. Every part has its own header. The header of a picture gives its size, its bits per pixel, how it is packed and where on the Earth it lies.
+
+Extra data goes in named fields called tagged record extensions. GDAL reads camera models and exact positions from them.
 
 ## Open questions and notes
 
-None recorded yet.
+- This is not the [News Industry Text Format](https://fileformats.archiveteam.org/wiki/News_Industry_Text_Format), which is also called NITF, or the [National Transfer Format](https://fileformats.archiveteam.org/wiki/National_Transfer_Format), which also uses `.ntf`.
+- The present website of the NITF technical board refused an automatic visit, so the standards themselves were not opened.
 
 ## Sources
 
@@ -91,3 +84,6 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/National_Imagery_Transmission_Format), CC0
 - [gdal: `doc/source/drivers/raster/nitf.rst`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/nitf.rst)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 291
+- <https://en.wikipedia.org/wiki/National_Imagery_Transmission_Format>
+- <https://web.archive.org/web/20161228001648/http://www.gwg.nga.mil/ntb/baseline/format.html>
+- <https://download.osgeo.org/gdal/data/nitf/>

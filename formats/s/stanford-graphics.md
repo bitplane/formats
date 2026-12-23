@@ -6,7 +6,7 @@ kinds: ["vector"]
 extensions: ["sg1", "sgx", "shw", "dat", "sty"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["3-D Visions", "Visual Numerics"]
 first_released: "~1991"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["specification", "samples", "reverse engineering"]
 ---
 
 # Stanford Graphics
@@ -30,11 +30,19 @@ Its name seems to be a play on [Harvard Graphics](../h/harvard-graphics.md), a c
 
 ## How to recognise it
 
-More research is needed, but some of the formats begin with an ASCII identifier that starts with "`3DV`".
+From TrID:
+
+| File | Start of the file |
+|---|---|
+| `.sg1`, version 1 | `3DVCSGPC-PRESENT-V1` |
+| `.sg1`, version 2 | `3DVCSGPC-PRESENT-V2` |
+| `.sgx`, version 3 | `3DVCSGPC-PRESENT-V3` |
+| `.shw`, version 2 | `3DVCSGPC-SLDSHOW-V2` |
+| `.sty`, version 2 | `3DVCSGPC-SMASTER-V2` |
 
 ## Versions and variants
 
-None recorded yet.
+Versions 1 to 3 of the program each mark their files; see above.
 
 ## What opens it
 
@@ -64,12 +72,12 @@ None recorded yet.
 ## Original software
 
 - Stanford Graphics 3.0 and 2.1c; Windows 16-bit; full program
-- Where: no copy found (archive.org title search: "stanford graphics")
+- Where: WinWorld has 3.0 and a German 2.1c; see the software list above
 - Best starting point available: a program that writes it
 
 ## Related formats
 
-None recorded yet.
+- [Harvard Graphics](../h/harvard-graphics.md): a competing program
 
 ## Technical specification
 
@@ -94,4 +102,4 @@ Stanford Graphics file formats include:
 
 - Date: <http://fileformats.archiveteam.org/wiki/Stanford_Graphics>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Stanford_Graphics), CC0
-- `sources/p2/orig.json` (survey file; public link needed)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html)

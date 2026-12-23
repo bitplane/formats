@@ -72,6 +72,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - <http://cd.textfiles.com/darkdomain/artpacks/>
 - [Artpacks.org](https://artpacks.org/)
 - [dexvert samples: ans](https://sembiance.com/fileFormatSamples/image/ans/)
+- [BBS Ninja](http://bbs.ninja/) (the site refuses automated readers; not checked)
 
 ## Original software
 

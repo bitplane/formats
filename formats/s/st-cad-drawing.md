@@ -3,7 +3,7 @@ id: st-cad-drawing
 name: "ST-CAD drawing"
 also_known_as: []
 kinds: ["vector"]
-extensions: ["dvg", "ptp"]
+extensions: ["dvg"]
 mime_types: []
 platforms: ["Atari ST"]
 developers: []
@@ -16,21 +16,26 @@ registry_ids:
   loc: []
   dexvert: ["stCADDrawing"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # ST-CAD drawing
 
-No description yet.
+A drawing from ST-CAD, a program for technical drawings and circuit diagrams on the Atari ST.
 
 ## How to recognise it
 
-Not recorded yet.
+Files start with `STCAD0`. From TrID.
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | What it holds | Signature |
+|---|---|---|
+| `.dvg` | a drawing | `STCAD0` |
+| `.sym` | a symbol | `ST-CAD-SYM0` |
+
+The extension `.ptp` was also listed here before, but no source for it was found.
 
 ## What opens it
 
@@ -38,7 +43,7 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-None found yet.
+- [AtariUpToDate: ST-CAD](https://www.atariuptodate.de/en/591/st-cad): about the program; it names an article in ST-Computer 05/1999
 
 ## Samples
 
@@ -53,7 +58,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 

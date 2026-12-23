@@ -47,6 +47,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Wikipedia: CCSDS 122.0-B-1](https://en.wikipedia.org/wiki/CCSDS_122.0-B-1)
 
+### More links
+
+- <https://public.ccsds.org/Pubs/122x0b2e1.pdf> (the site refuses automated readers; not checked)
+
 ## Samples
 
 None recorded yet.

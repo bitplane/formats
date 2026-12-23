@@ -6,7 +6,7 @@ kinds: ["document, catalogue or container"]
 extensions: ["sdg", "sdv", "thm"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Star Division"]
 first_released: "~1996"
 date_basis: "estimate, with a sourced limit of >=1985"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["starOfficeGallery"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # StarOffice Gallery
@@ -28,19 +28,19 @@ It is usually in the form of three files, with extensions .sdg, .sdv, and .thm. 
 
 ## How to recognise it
 
-Names other tools give it: `Star Office Gallery :sdg:`.
+The `.sdv` file is an OLE2 file and starts with `D0 CF 11 E0 A1 B1 1A E1`.
 
 ## Versions and variants
 
-None recorded yet.
+A gallery has three files that belong together: `.thm`, `.sdg` and `.sdv`.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| LibreOffice (C++, open source) | decodes the picture: its gallery code opens the theme and rebuilds each picture from it |
+| LibreOffice | reads and writes whole galleries |
 | XnView | named in its format list, depth unknown |
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | preview only: layout from: not stated; thumbnails only; no outside check claimed |
+| PNGCrushCS | shows only the small previews; it does not say where its layout comes from |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -49,17 +49,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - <https://archive.apache.org/dist/incubator/ooo/stable/> - Old versions of OpenOffice.org
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) claims to support SDG
 
 ## Documentation
 
-None found yet.
+- [LibreOffice: `galtheme.cxx`](https://github.com/LibreOffice/core/blob/master/svx/source/gallery2/galtheme.cxx)
 
 ## Samples
 
 - [A forum thread with some samples](https://newsgroup.xnview.com/viewtopic.php?f=36&t=39611)
 - [dexvert samples: starOfficeGallery](https://sembiance.com/fileFormatSamples/image/starOfficeGallery/)
-- 3 local .SDG, without their .sdv and .thm partners
 
 ## Original software
 
@@ -67,11 +65,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [StarOffice drawing](../s/sda-staroffice.md)
 
 ## Technical specification
 
-Not written yet.
+Low byte first. The `.thm` file has a version, the name of the theme and the number of items. For each item it gives the kind and where the item starts in the `.sdg` file.
 
 ## Open questions and notes
 
@@ -81,6 +79,7 @@ None recorded yet.
 
 - Date: <https://en.wikipedia.org/wiki/StarOffice>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/StarOffice_Gallery), CC0
-- `sources/p3/galtheme.cxx` (survey file; public link needed)
+- [LibreOffice: `galtheme.cxx`](https://github.com/LibreOffice/core/blob/master/svx/source/gallery2/galtheme.cxx)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 425
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Sdg`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Sdg)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html)

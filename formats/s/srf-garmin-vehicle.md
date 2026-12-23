@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["srf"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Garmin"]
 first_released: "~2005"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["garminVehicleImage"]
 opened_by: "library"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: ["date"]
 ---
 
 # SRF (Garmin vehicle)
@@ -32,24 +32,18 @@ Names other tools give it: `Garmin Bitmap file`, `Garmin vehicle image`.
 
 ## Versions and variants
 
-None recorded yet.
+The version number is in the header: 1.00, 2.00, 2.10 or 2.20. The flat view is 2881x80 pixels in version 2.00 and 2520x70 in 2.10 and 2.20.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | Pillow plugin (third party) | reads, with conditions |
-| netpbm srftopam | decodes the picture |
+| netpbm srftopam | reads all pictures; `pamtosrf` writes |
 | abydosconvert | decodes the picture |
 | srftopam | separate converter |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): srftopam, pamtosrf
 
 ## Documentation
 
@@ -72,15 +66,15 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+Low byte first. The header has the signature, some unknown numbers, the version and a product code. Two pictures follow, each with its own header: the vehicle seen at an angle, and from above. Each shows the vehicle from many directions, side by side. The transparency comes first, one byte for each pixel, where 0 is solid and 128 is clear. The colours follow, 16 bits for each pixel. A last byte makes the sum of all bytes a multiple of 256.
 
 ## Open questions and notes
 
-None recorded yet.
+- Garmin's vehicle page was online by February 2007. No date for the format was found.
 
 ## Sources
 
@@ -88,3 +82,5 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/SRF_(Garmin_vehicle)), CC0
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - [dexvert: `src/format/image/garminVehicleImage.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/garminVehicleImage.js)
+- <http://www.techmods.net/nuvi/>
+- <https://netpbm.sourceforge.net/doc/srftopam.html>

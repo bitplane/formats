@@ -1,7 +1,7 @@
 ---
 id: nec-pc-98-z-s-staff-kid98
 name: "NEC PC-98 Z's Staff Kid98 (ZIM)"
-also_known_as: []
+also_known_as: ["ZIM"]
 kinds: ["raster"]
 extensions: ["zim"]
 mime_types: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["zim"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions", "documentation"]
 ---
 
 # NEC PC-98 Z's Staff Kid98 (ZIM)
 
-No description yet.
+Pictures from Z's Staff Kid98, a paint program for NEC's PC-98 computers. They have 16 colours and are packed.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins with the text `FORMAT-A`. The extension is `.zim`.
 
 ## Versions and variants
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found. RECOIL's source is the only description.
 
 ## Samples
 
@@ -50,7 +50,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+Not looked for beyond a search by title. RECOIL's list names the program only.
 
 ## Related formats
 
@@ -58,7 +58,9 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The header is 512 bytes, and the number at byte 506 says how many 2-byte words follow it before the picture. The picture has its own short header with the width and height, each written as one less. A palette of 16 colours may follow, with 4 bytes for each colour in the order blue, red, green and one byte not used. Without it, RECOIL uses standard colours.
+
+The pixels come in blocks of up to 512 bytes. Three layers of flag bits say which bytes are zero, so that only the others are stored.
 
 ## Open questions and notes
 

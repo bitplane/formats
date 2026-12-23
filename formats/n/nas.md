@@ -16,19 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "original software", "reverse engineering"]
 ---
 
 # NAS
 
-A .NAS file is a compressed paletted image archive format. The format appears to be proprietary and specific to the Bunny Pro. Das2 visual novel software for Windows.
-
-See also [DPK](https://fileformats.archiveteam.org/wiki/DPK).
+An archive of compressed pictures with a palette, used by Das2, a visual novel program for Windows by Bunny Pro. Only the wiki describes it.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins with `4E 41 00 00` ("NA" and two zero bytes). The extension is `.nas`.
 
 ## Versions and variants
 
@@ -36,7 +34,7 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
+No program that opens it was found.
 
 ## Documentation
 
@@ -80,15 +78,22 @@ The format of this chunk is unknown:
 
 ## Related formats
 
-None recorded yet.
+- [DPK](https://fileformats.archiveteam.org/wiki/DPK): the archive in which the files are found
 
 ## Technical specification
 
-Not written yet.
+From the ArchiveTeam wiki:
+
+- the signature, then the size of the data (4 bytes)
+- a palette of 256 colours, 3 bytes each, in the order red, blue, green according to the wiki
+- blocks, each beginning with `NB` or `AD`. Most files have one `NB` block.
+
+An `NB` block has the width, the height, three numbers of unknown meaning (2 bytes each), the length of the data (4 bytes) and the packed picture. How it is packed is not known. An `AD` block has 362 bytes of unknown meaning.
 
 ## Open questions and notes
 
-- a published layout exists, so this is a reader to write and not a puzzle
+- The order red, blue, green in the palette is unusual. It may be a slip on the wiki page. No second source was found to check it.
+- GARbro and PNGCrushCS have no reader for it.
 
 ## Sources
 

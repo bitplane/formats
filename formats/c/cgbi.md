@@ -59,6 +59,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [stb_image](https://github.com/nothings/stb/blob/master/stb_image.h), section "iPhone PNG support"
 
+### More links
+
+- [pngdefry](http://www.jongware.com/pngdefry.html) (C) (the site refuses automated readers; not checked)
+
 ## Samples
 
 - [dexvert samples: iOSOptimizedPNG](https://sembiance.com/fileFormatSamples/image/iOSOptimizedPNG/)

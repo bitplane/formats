@@ -51,6 +51,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [GDAL: BSB](https://gdal.org/drivers/raster/bsb.html)
 ### More links
 - [NOAA Marine Chart Converter](http://www.paddlinglight.com/articles/tutorial/noaa-marine-chart-converter/)
+- [Maptech BSB File Format](https://www.iho.int/iho_pubs/standard/S-64/RNC_Test_Data_Sets/BSB_TDS/BSB_Test_Dataset_Instructions_for_RNC.pdf) (the site refuses automated readers; not checked)
+- [The BSB/KAP File Format](http://opencpn.org/ocpn/kap_format) (the site refuses automated readers; not checked)
+- [BSB Test Data Set](http://www.iho.int/iho_pubs/standard/S-64/RNC_Test_Data_Sets/BSB_TDS/BSB_TDS.htm) (the site refuses automated readers; not checked)
 
 ## Samples
 

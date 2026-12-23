@@ -14,7 +14,7 @@ registry_ids:
   pronom: []
   wikidata: []
   loc: []
-  dexvert: ["unsupported", "fmTownsHEL"]
+  dexvert: ["fmTownsHEL"]
 opened_by: "open tool"
 status: researched
 needs: ["date", "original software"]

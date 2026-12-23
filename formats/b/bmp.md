@@ -115,6 +115,7 @@ BMP is widely supported by graphics software, including web browsers. Software l
 - [BMP file format](https://en.wikipedia.org/wiki/BMP_file_format)
 - [Microsoft Windows Bitmap File Format Summary](https://www.fileformat.info/format/bmp/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
 - [OS/2 Bitmap File Format Summary](https://www.fileformat.info/format/os2bmp/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
+- [Bad Peggy: scans images for problems](http://coptr.digipres.org/Bad_Peggy) (the site did not answer; not checked)
 
 ## Samples
 

@@ -45,6 +45,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeCle`
 
+### More links
+
+- [Centauri Logo Editor v3.1+](https://csdb.dk/release/?id=87045) (the site refuses automated readers; not checked)
+
 ## Samples
 
 - [dexvert samples: centauriLogoEditor](https://sembiance.com/fileFormatSamples/image/centauriLogoEditor/)

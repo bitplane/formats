@@ -284,7 +284,7 @@
 | ~1987 | [Signum! Compressed Image (IMC)](formats/s/signum-compressed-image.md) | imc pac | raster | open tool |
 | 1987 | [Spectrum 512 (SPU, SPC, SPS)](formats/s/spectrum-512.md) | spu spc sps | raster | library |
 | ~1987 | [Stop Press Canvas](formats/s/stop-press-canvas.md) | spc | raster | nothing found |
-| ~1987 | [Storyboard text maker](formats/s/storyboard-text-maker.md) | pic txm | text or character art | AI-written decoder only |
+| ~1987 | [Storyboard text maker](formats/s/storyboard-text-maker.md) | txm pic | text or character art | AI-written decoder only |
 | ~1987 | [Sun TAAC image](formats/s/sun-taac-image.md) | iff suniff taac vff | raster | open tool |
 | ~1987 | [TheDraw Pascal screen image](formats/t/thedraw-pascal-screen-image.md) | pas imm | text or character art | nothing found |
 | <=1987 | [Utah RLE](formats/u/utah-rle.md) | rle | raster | library |
@@ -400,8 +400,8 @@
 | <=1989 | [Mah Jongg -V-G-A- tile set](formats/m/mah-jongg-v-g-a-tile-set.md) | tis til icn cfg | game graphics, sprite or bitmap font | open tool |
 | ~1989 | [MegaPaint vector](formats/m/megapaint-vector.md) | vek vlb | vector | nothing found |
 | ~1989 | [MSX2+ GLA / GLB / GLC / GLS screen](formats/m/msx2-gla-glb-glc-gls-screen.md) | gla glb glc gls sha shb shc | raster | open tool |
-| 1989 | [NASA Raster Metafile](formats/n/nasa-raster-metafile.md) |  | raster | nothing found |
-| ~1989 | [National Imagery Transmission Format](formats/n/national-imagery-transmission-format.md) | ntf | scientific or geospatial | open tool |
+| 1989 | [NASA Raster Metafile](formats/n/nasa-raster-metafile.md) | rm | raster | nothing found |
+| ~1989 | [National Imagery Transmission Format](formats/n/national-imagery-transmission-format.md) | ntf nitf nsf | scientific or geospatial | open tool |
 | ~1989 | [NEC PC-88 Kitty](formats/n/nec-pc-88-kitty.md) | kty kt4 | raster | open tool |
 | 1989 | [P-Screen COM Screen](formats/p/p-screen-com-screen.md) | com | text or character art | open tool |
 | ~1989 | [P4I](formats/p/p4i.md) | p4i | raster | open tool |
@@ -562,9 +562,9 @@
 | ~1990 | [Skantek SKN](formats/s/skantek-skn.md) | skn | fax or scanned page | PNGCrushCS only |
 | 1990 | [SNES tile graphics (4bpp / mode 7)](formats/s/snes-tile-graphics.md) | sfc 4bpp | game graphics, sprite or bitmap font | open tool |
 | ~1990 | [Spectrum 512 Extended](formats/s/spectrum-512-extended.md) | spx | raster | open tool |
-| ~1990 | [ST-CAD drawing](formats/s/st-cad-drawing.md) | dvg ptp | vector | nothing found |
+| ~1990 | [ST-CAD drawing](formats/s/st-cad-drawing.md) | dvg | vector | nothing found |
 | ?1990 | [Standard Graphics 3 (Atari)](formats/s/standard-graphics-3.md) | sg3 | raster | open tool |
-| ~1990 | [Standard Product Format ASRP / USRP](formats/s/standard-product-format-asrp-usrp.md) | gen img | scientific or geospatial | open tool |
+| ~1990 | [Standard Product Format ASRP / USRP](formats/s/standard-product-format-asrp-usrp.md) | gen img thf | scientific or geospatial | open tool |
 | ?1990 | [Super IRG](formats/s/super-irg.md) | irg ir2 | raster | open tool |
 | ?1990 | [TG4 (Image Machines)](formats/t/tg4-image-machines.md) | tg4 | raster | closed program only |
 | 1990 | [Tgif](formats/t/tgif.md) | obj | vector | open tool |
@@ -754,7 +754,7 @@
 | ~1992 | [Second Nature Screensaver Graphic](formats/s/second-nature-screensaver-graphic.md) | snx | raster | nothing found |
 | <=1992 | [Slow-scan television](formats/s/slow-scan-television.md) | hrz | raster | library |
 | ?1992 | [Soft House sprite bitmap](formats/s/soft-house-sprite-bitmap.md) | pic | raster | open tool |
-| ~1992 | [SSI packed library TLB](formats/s/ssi-packed-library-tlb.md) | tlb | game graphics, sprite or bitmap font | nothing found |
+| ~1992 | [SSI packed library TLB](formats/s/ssi-packed-library-tlb.md) | tlb glb | game graphics, sprite or bitmap font | nothing found |
 | ~1992 | [SuperFlow diagram](formats/s/superflow-diagram.md) | sf1 | vector | nothing found |
 | ~1992 | [Teli Fax](formats/t/teli-fax.md) | mh | fax or scanned page | closed program only |
 | ~1992 | [Template Catalog (Spinnaker .TCT)](formats/t/template-catalog.md) | tct | raster | open tool |
@@ -2032,6 +2032,7 @@
 - JPEG Stereo: see [JPS](formats/j/jps.md)
 - JWIC: see [J Wavelet Image Codec](formats/j/j-wavelet-image-codec.md)
 - Johnson-Grace: see [ART (AOL compressed image)](formats/a/art-aol-compressed-image.md)
+- Joint BIIF Profile: see [National Imagery Transmission Format](formats/n/national-imagery-transmission-format.md)
 - KAP: see [BSB](formats/b/bsb.md)
 - KDC: see [Kodak DC40/DC50/DC120 (KDC)](formats/k/kodak-dc40-dc50-dc120.md)
 - KEA: see [KEA image](formats/k/kea-image.md)
@@ -2040,6 +2041,7 @@
 - KRO: see [Kolor Raw](formats/k/kolor-raw.md)
 - KTX 2.0: see [KTX2](formats/k/ktx2.md)
 - Keyhole Markup Language: see [KML ground overlay (KMZ)](formats/k/kml-ground-overlay.md)
+- Kitty: see [NEC PC-88 Kitty](formats/n/nec-pc-88-kitty.md)
 - Koala Paint: see [KoalaPainter](formats/k/koalapainter.md)
 - Kompresor do grafiki z Animatora: see [Kompresor do Animatora](formats/k/kompresor-do-animatora.md)
 - Konica Quality Photo: see [KQP](formats/k/kqp.md)
@@ -2105,9 +2107,12 @@
 - NIA: see [Naïve Image Formats](formats/n/na-ve-image-formats.md)
 - NIE: see [Naïve Image Formats](formats/n/na-ve-image-formats.md)
 - NII: see [Naïve Image Formats](formats/n/na-ve-image-formats.md)
+- NITF: see [National Imagery Transmission Format](formats/n/national-imagery-transmission-format.md)
+- NITFS: see [National Imagery Transmission Format](formats/n/national-imagery-transmission-format.md)
 - NL3: see [Mapletown Network](formats/m/mapletown-network.md)
 - NLQ: see [Atari 8-bit Daisy-Dot font](formats/a/atari-8-bit-daisy-dot-font.md)
 - NOAA L1B: see [AVHRR NOAA Level 1b](formats/a/avhrr-noaa-level-1b.md)
+- NSIF: see [National Imagery Transmission Format](formats/n/national-imagery-transmission-format.md)
 - NTF: see [Knight Online FTN](formats/k/knight-online-ftn.md)
 - North American Presentation Level Protocol Syntax: see [NAPLPS](formats/n/naplps.md)
 - OCP Art Studio: see [Advanced Art Studio](formats/a/advanced-art-studio.md)
@@ -2149,6 +2154,7 @@
 - SGILOG: see [LogLuv TIFF](formats/l/logluv-tiff.md)
 - SGILOG24: see [LogLuv TIFF](formats/l/logluv-tiff.md)
 - SH3: see [Apple IIGS 3200-colour (3201 / SH3)](formats/a/apple-iigs-3200-colour.md)
+- SHPI: see [Need for Speed FAM / QFS](formats/n/need-for-speed-fam-qfs.md)
 - SHR: see [Apple IIGS super hi-res screen dump](formats/a/apple-iigs-super-hi-res-screen-dump.md)
 - SIF: see [Atari 8-bit Super-IRG font](formats/a/atari-8-bit-super-irg-font.md)
 - SIM: see [Aurora SIM](formats/a/aurora-sim.md)
@@ -2201,6 +2207,7 @@
 - XNB: see [Microsoft XNA Compiled Format](formats/m/microsoft-xna-compiled-format.md)
 - Xara Flare: see [Xar (vector graphics)](formats/x/xar-vector-graphics.md)
 - YAL: see [Arts & Letters clip art library](formats/a/arts-letters-clip-art-library.md)
+- ZIM: see [NEC PC-98 Z's Staff Kid98 (ZIM)](formats/n/nec-pc-98-z-s-staff-kid98.md)
 - ZM4: see [Atari 8-bit Zoom-4](formats/a/atari-8-bit-zoom-4.md)
 - ZX Spectrum 3-frame RGB / tricolor: see [Tricolor RGB](formats/t/tricolor-rgb.md)
 - ZX Spectrum attributes: see [ATR (ZX Spectrum)](formats/a/atr-zx-spectrum.md)
@@ -2219,3 +2226,4 @@
 - oANSI: see [AVATAR](formats/a/avatar.md)
 - packed font: see [PK bitmap font (TeX)](formats/p/pk-bitmap-font.md)
 - vollabel: see [Apple volume label image](formats/a/apple-volume-label-image.md)
+- wwww block: see [Need for Speed FAM / QFS](formats/n/need-for-speed-fam-qfs.md)

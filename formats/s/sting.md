@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["stn"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Iterated Systems"]
 first_released: "1998"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["specification", "samples", "reverse engineering"]
 ---
 
 # STiNG
@@ -26,11 +26,11 @@ The STiNG file format was developed by Iterated Systems to provide resolution-on
 
 ## How to recognise it
 
-Not recorded yet.
+Files start with `STNG` (`53 54 4E 47`).
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 

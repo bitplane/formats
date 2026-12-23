@@ -58,6 +58,7 @@ CDView might require some sort of passcode to make it work.
 ## Samples
 
 - [dexvert samples: cdViewEncryptedJPG](https://sembiance.com/fileFormatSamples/image/cdViewEncryptedJPG/)
+- <https://discmaster.textfiles.com/browse/34243/samuko.iso/pc/SAMUKO/IDCODE/MANGA202> - Some JPEG, some GIF (the site refuses automated readers; not checked)
 
 ## Original software
 

@@ -16,41 +16,33 @@ registry_ids:
   loc: []
   dexvert: ["sg3"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # Standard Graphics 3 (Atari)
 
-Standard Graphics 3 (Atari) is a graphics format for the Atari line of computers.
+A screen of the Atari 8-bit computers in graphics mode 3, which has large blocks in four colours.
 
 ## How to recognise it
 
-Not recorded yet.
+No signature. The file is always 240 bytes long.
 
 ## Versions and variants
 
-None recorded yet.
+Only one version is known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: 240 bytes |
+| RECOIL | reads; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [Standard Graphics 3 discussion](https://atariage.com/forums/topic/225305-graphics-3-planner-early-beta-version/)
+None found. The layout comes from RECOIL.
 
 ## Samples
 
@@ -62,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+40x24 blocks with two bits each, top line first. The colours are not in the file, so RECOIL uses the computer's standard ones. From [RECOIL's `recoil.fu`, line 16619](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L16619).
 
 ## Open questions and notes
 

@@ -65,12 +65,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- ISO/IEC 8632:1999, in four parts; ISO gives it away for free on its page of publicly available standards, which refuses automated readers, so there is no direct link here
+- ISO/IEC 8632:1999 is in four parts; ISO gives them away for free, see the links below
 - [WebCGM 2.1](https://www.w3.org/TR/webcgm21/), W3C Recommendation
 - [CGM File Format Summary](https://www.fileformat.info/format/cgm/egff.htm), from the Encyclopedia of Graphics File Formats
 ### More links
 - [Wikipedia article](https://en.wikipedia.org/wiki/Computer_Graphics_Metafile)
 - [Some discussion about what CGM is](http://www.textfiles.com/programming/FORMATS/cgm.txt)
+- [ISO/IEC 8632-1:1999](https://standards.iso.org/ittf/PubliclyAvailableStandards/c032378_ISO_IEC_8632-1_1999(E).zip) (the site refuses automated readers; not checked)
+- [ISO/IEC 8632-3:1999](https://standards.iso.org/ittf/PubliclyAvailableStandards/c032380_ISO_IEC_8632-3_1999(E).zip) (the site refuses automated readers; not checked)
+- [ISO/IEC 8632-4:1999](https://standards.iso.org/ittf/PubliclyAvailableStandards/c032381_ISO_IEC_8632-4_1999(E).zip) (the site refuses automated readers; not checked)
 
 ## Samples
 

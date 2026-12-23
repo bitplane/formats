@@ -53,6 +53,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [wowdev.wiki: BLP](https://wowdev.wiki/BLP), a description by players
 - [Pillow: `BlpImagePlugin.py`](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/BlpImagePlugin.py)
 
+### More links
+
+- [WoW Wiki: BLP file](http://wowwiki.wikia.com/wiki/BLP_file) (the site refuses automated readers; not checked)
+- [Wowpedia: BLP files](https://wow.gamepedia.com/BLP_files) (the site refuses automated readers; not checked)
+
 ## Samples
 
 - [dexvert samples: blizzardPicture](https://sembiance.com/fileFormatSamples/image/blizzardPicture/)

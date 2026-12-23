@@ -16,27 +16,27 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # SriSun SSI
 
-No description yet.
+A picture format known only from XnView, which lists it as "SriSun". Who made it was not found.
 
 ## How to recognise it
 
-Not recorded yet.
+PNGCrushCS expects `srisunim` at the start.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: layout from: XnView's converter; uncompressed rows behind a 256-byte header; own claims: written files checked with XnView |
+| PNGCrushCS | reads and writes; its layout comes from XnView's converter, which opened the files it wrote |
 | XnView | named in its format list, depth unknown |
 
 PNGCrushCS says its layout came from: XnView's converter.
@@ -45,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found. [NConvert's page](https://www.xnview.com/en/nconvert/) only gives the name.
 
 ## Samples
 
@@ -57,11 +57,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+This layout comes only from PNGCrushCS, which worked it out from XnView's converter. The header has 256 bytes. The number of bits for each pixel is at 10: 1, 4, 8, 16 or 24. The width is at 12 and the height at 14, high byte first. The pixels follow with no packing. There is no palette, so up to 8 bits the picture is grey.
 
 ## Open questions and notes
 

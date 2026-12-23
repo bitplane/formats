@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["scrn"]
 mime_types: []
 platforms: ["Macintosh"]
-developers: []
+developers: ["Apple"]
 first_released: "~1985"
 date_basis: "estimate, with a sourced limit of <=1986"
 registry_ids:
@@ -16,39 +16,30 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
+status: researched
+needs: ["date", "samples", "specification", "original software"]
 ---
 
 # StartupScreen
 
-StartupScreen is allegedly a graphic format connected with (some version of) the Macintosh and bearing a .scrn extension. Some sketchy sources also claim that the .scrn file type is associated with the Apple II, as a "Golden Orchard Apple II CD Rom file". Any number of operating systems have had screens that display upon startup, sometimes customizable.
+The picture that an older Macintosh shows while it starts. A file named `StartupScreen` in the System Folder replaces the usual picture.
 
 ## How to recognise it
 
-Not recorded yet.
+The name `StartupScreen` and its place in the System Folder. The `.scrn` extension is on the wiki, but FileInfo and FILExt do not know it.
 
 ## Versions and variants
 
-None recorded yet.
+One kind has the picture as a `PICT` resource. No other kind could be confirmed.
 
 ## What opens it
 
-No open reader for the full picture was found.
-
-| Program | What it does |
-|---|---|
-| StUpCr (Macintosh, 1986) | another old program: turns a startup file back into a paint file |
-
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+Several paint programs can save in this form, says the author of a startup screen from 1998.
 
 ## Documentation
 
-### More links
-
-- [About the screens your Mac displays as it starts up](https://support.apple.com/en-us/HT204156)
-- [All about SCRN files](https://filext.com/file-extension/SCRN)
-- [.scrn file extension](https://dotwhat.net/file/extension/scrn/2603)
+- [68kMLA: Modifying Startup Screens](https://68kmla.org/bb/threads/modifying-startup-screens.46375/), a forum thread
+- [DaVinci Startup Screen](https://www.applefritter.com/node/11511): how one is installed
 
 ## Samples
 
@@ -62,7 +53,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Macintosh PICT](../p/pict.md): the picture inside
 
 ## Technical specification
 
@@ -74,6 +65,7 @@ Not written yet.
 
 ## Sources
 
-- Date: <https://discmaster.textfiles.com/view/6950/carousel.iso/mactosh/util/startups.sit/Instructions>
+- Date: [instructions for StUpCr](https://discmaster.textfiles.com/view/6950/carousel.iso/mactosh/util/startups.sit/Instructions) on DiscMaster; not checked in this pass
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/StartupScreen), CC0
-- <https://discmaster.textfiles.com/view/6950/carousel.iso/mactosh/util/startups.sit/Instructions>
+- <https://68kmla.org/bb/threads/modifying-startup-screens.46375/>
+- <https://www.applefritter.com/node/11511>

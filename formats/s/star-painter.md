@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["starPainter"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # Star Painter
@@ -26,18 +26,21 @@ Star Painter is a graphics program created for the C64.
 
 ## How to recognise it
 
-Not recorded yet.
+A `.gr` or `.cs` file has no signature. Its size must match the width and height in its first two bytes.
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | What it holds |
+|---|---|
+| `.gr`, `.cs` | a picture |
+| `.zs` | a font; always 1026 bytes, starts with `B0 F0` |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | view64 | decodes the picture |
-| RECOIL | decodes the picture: pictures of any size and the font .zs |
+| RECOIL | reads pictures and fonts; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -46,11 +49,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Star Painter](https://csdb.dk/release/?id=173978)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
-None found yet.
+None found. The layout comes from RECOIL.
 
 ## Samples
 
@@ -62,11 +64,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+In a picture, the first byte is the width and the second the height, both in units of 8 pixels. The pixels follow, one bit each, in the C64's order: 8 bytes from top to bottom for each block of 8x8. From [RECOIL's `recoil.fu`, line 10686](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10686). In a font, each letter takes 9 bytes. From [RECOIL's `recoil.fu`, line 10484](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10484).
 
 ## Open questions and notes
 

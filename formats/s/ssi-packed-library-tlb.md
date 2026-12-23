@@ -3,10 +3,10 @@ id: ssi-packed-library-tlb
 name: "SSI packed library TLB"
 also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
-extensions: ["tlb"]
+extensions: ["tlb", "glb"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["Strategic Simulations"]
 first_released: "~1992"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["ssiTLB"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "reverse engineering"]
 ---
 
 # SSI packed library TLB
 
-No description yet.
+A file that holds many pictures for games by Strategic Simulations (SSI).
 
 ## How to recognise it
 
-Names other tools give it: `SSI packed Library format`.
+Files start with `48 4C 49 42` (`HLIB`). From TrID.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
@@ -44,7 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found that could be read. The converter TLB2BMP has [a text file](http://frua.rosedragon.org/pc/misc/tlb2bmp.txt), but its site does not allow automated readers.
 
 ## Samples
 
@@ -58,7 +58,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
@@ -73,3 +73,4 @@ None recorded yet.
 - Date: no source
 - [dexvert: `src/format/image/ssiTLB.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/ssiTLB.js)
 - [dexvert: `dos/TLB2BMP.EXE`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/dos/TLB2BMP.EXE)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html)

@@ -6,7 +6,7 @@ kinds: ["document, catalogue or container"]
 extensions: ["nrx", "nrf", "nrt"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["The Neat Company"]
 first_released: "2004"
 date_basis: "sourced"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # NeatReceipts
 
-NeatReceipts is scanning software/hardware marketed toward home/office document organization. (source: <https://web.archive.org/web/20050302042447/http://www.neatreceipts.com/)> (source: <https://www.neat.com/our-history/)> Replaced later with Neat, NeatWorks, and other software. (source: <https://web.archive.org/web/20101126073044/http://neatco.com/products)>
+Scans of receipts, documents and business cards, saved by the program that came with the NeatReceipts scanner. The company later used the names NeatDesk and NeatWorks, and stopped making scanners in 2016.
 
 ## How to recognise it
 
-Not recorded yet.
+No signature is recorded. The extension says what was scanned: `.nrx` a receipt, `.nrf` a document and `.nrt` a business card.
 
 ## Versions and variants
 
@@ -38,10 +38,9 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-### More links
-
-- [NeatReceipts overview](https://support.neat.com/neatreceipt/neat-receipts-mobile-scanner-overview)
-- [NeatReceipts review](https://www.thebalancesmb.com/neat-receipts-review-1294154)
+- [NeatReceipts overview](https://support.neat.com/neatreceipt/neat-receipts-mobile-scanner-overview), about the scanner
+- [History of the company](https://www.neat.com/our-history)
+- [Review of NeatReceipts](https://www.thebalancesmb.com/neat-receipts-review-1294154)
 
 ## Samples
 
@@ -55,19 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [TIFF](../t/tiff.md), [JPEG](../j/jpeg.md): the pictures inside
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### File Information
-
-NeatReceipts uses .NRX for Receipt scans, .NRF for Document scans, and .NRT for Business Card scans. 
-
-NeatReceipts file formats are proprietary binary formats with standard [TIFF](../t/tiff.md) or [JPG](https://fileformats.archiveteam.org/wiki/JPG) files contained within.
+The wiki says that the files are the maker's own binary format, with ordinary [TIFF](../t/tiff.md) or [JPEG](../j/jpeg.md) files inside. Nothing more was found.
 
 ## Open questions and notes
 
@@ -75,5 +66,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/NeatReceipts>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/NeatReceipts), CC0
+- Date: <https://www.neat.com/our-history>

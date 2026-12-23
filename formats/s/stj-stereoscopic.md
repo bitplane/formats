@@ -16,35 +16,35 @@ registry_ids:
   loc: []
   dexvert: ["stjStereoscopic"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # STJ stereoscopic
 
-No description yet.
+A photograph for viewing in 3D. It holds a picture for each eye in one [JPEG](../j/jpeg.md) file. Who first used the extension was not found.
 
 ## How to recognise it
 
-Names other tools give it: `STJ Stereoscopic bitmap`.
+An ordinary JPEG file, going by the readers listed. Only the extension tells it apart.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | JPEG readers (libjpeg, Pillow and others) | decodes the picture: the sample is an ordinary JPEG holding both views side by side or alike (header read, not tried) |
-| wuimg (C, open source) | decodes the picture: lists stj among its JPEG extensions as "Stereoscopic JPEG" |
+| wuimg | opens it as an ordinary JPEG file |
 | konvertor (run by dexvert, win7) | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found. [wuimg's list](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/comptime.py) calls it "Stereoscopic JPEG".
 
 ## Samples
 
@@ -56,11 +56,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [JPEG](../j/jpeg.md)
 
 ## Technical specification
 
-Not written yet.
+An ordinary JPEG file with the two views next to each other.
 
 ## Open questions and notes
 

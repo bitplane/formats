@@ -52,6 +52,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Autodesk: Slide file format](https://web.archive.org/web/2005/http://www.autodesk.com/techpubs/autocad/acadr14/dxf/slide_file_format_al_u05_b.htm), archived copy with an example
 - [Netpbm: `sldtoppm`](https://netpbm.sourceforge.net/doc/sldtoppm.html)
 
+### More links
+
+- [Overview of slides](http://docs.autodesk.com/ACD/2010/ENU/AutoCAD%202010%20User%20Documentation/index.html?url=WS73099cc142f4875513fb5cd10c4aa30d6b-7fff.htm,topicNumber=d0e396445) (the site refuses automated readers; not checked)
+
 ## Samples
 
 - [dexvert samples: autoCADSlide](https://sembiance.com/fileFormatSamples/image/autoCADSlide/)

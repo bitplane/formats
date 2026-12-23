@@ -3,10 +3,10 @@ id: standard-product-format-asrp-usrp
 name: "Standard Product Format ASRP / USRP"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: ["gen", "img"]
+extensions: ["gen", "img", "thf"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["DGIWG"]
 first_released: "~1990"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,33 +16,36 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # Standard Product Format ASRP / USRP
 
-No description yet.
+Scanned maps in a standard format defined by DGIWG.
 
 ## How to recognise it
 
-Not recorded yet.
+A set of files with the same name: `.gen`, `.img`, `.sou` and `.qal`. A `.thf` file can list several maps.
 
 ## Versions and variants
 
-None recorded yet.
+| Kind | Map grid |
+|---|---|
+| ASRP | degrees of latitude and longitude |
+| USRP | metres (UTM or UPS) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GDAL | decodes the picture: opened through the .img or .thf file |
+| GDAL | reads both kinds through the `.img` or `.thf` file; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://gdal.org/drivers/raster/srp.html>
+- [GDAL: Standard Product Format](https://gdal.org/en/stable/drivers/raster/srp.html)
 
 ## Samples
 
@@ -54,11 +57,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+One picture with a palette and its place on the Earth. The `.img` file holds the pixels. The details of the layout were not looked up in the standard.
 
 ## Open questions and notes
 

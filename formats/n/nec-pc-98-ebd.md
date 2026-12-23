@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["necEBD"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions", "documentation", "original software"]
 ---
 
 # NEC PC-98 EBD
 
-No description yet.
+A plain picture for NEC's PC-98 computers, 640 pixels wide with 16 colours. The program it comes from was not found.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The length of the file is 48 bytes plus 320 bytes for each row. The extension is `.ebd`.
 
 ## Versions and variants
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found. RECOIL's source is the only description.
 
 ## Samples
 
@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The palette comes first: 16 colours of 3 bytes, in the order red, green, blue. Then come the rows. Each row has four planes of 80 bytes, one after another. The height is worked out from the length of the file.
 
 ## Open questions and notes
 

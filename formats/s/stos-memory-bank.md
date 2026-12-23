@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["stosBank"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: ["original software"]
 ---
 
 # STOS memory bank
@@ -32,36 +32,20 @@ Names other tools give it: `STOS Memory Bank`, `STOS data`, `deark: stos (STOS M
 
 ## Versions and variants
 
-None recorded yet.
+Each bank has a kind. deark reads sprites, icons and packed screens. Other kinds hold music or other data without pictures.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | abydosconvert | decodes the picture |
-| deark | decodes the picture: sprite, icon and packed-screen banks; other banks hold no pictures |
+| deark | reads sprite, icon and packed screen banks |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [abydos](http://snisurset.net/code/abydos/)
-- [deark](https://entropymine.com/deark/)
-
 ## Documentation
 
-- [STOS User Guide](https://archive.org/details/STOS_The_Game_Creator_User_Guide_1988) → Appendix F: Structure of memory banks
-- [Atari Forum Wiki: STOS.MBK](https://temlib.org/AtariForumWiki/index.php/STOS.MBK)
-- [Atari Forum Wiki: STOS.MBS](https://temlib.org/AtariForumWiki/index.php/STOS.MBS)
-
-### More links
-
-- [STOS User Guide](https://archive.org/details/STOS_The_Game_Creator_User_Guide_1988)
-- [Atari Forum Wiki: STOS BASIC](https://temlib.org/AtariForumWiki/index.php/STOS_BASIC)
-- [Atari Forum Wiki: STOS.BAS](https://temlib.org/AtariForumWiki/index.php/STOS.BAS)
-- [STOS BASIC](https://en.wikipedia.org/wiki/STOS_BASIC)
+- [STOS Memory Bank file format](https://www.atari-wiki.com/index.php?title=STOS_Memory_Bank_file_format)
 
 ## Samples
 
@@ -80,7 +64,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+High byte first. After `Lionpoubnk` and the bank number comes the data. A sprite bank starts with `19 86 19 87`. Then it says where the sprites for the low, medium and high resolution start and how many there are of each. Each sprite has pixels and a mask, which says where it is see-through.
 
 ## Open questions and notes
 
@@ -92,3 +76,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/STOS_memory_bank), CC0
 - [dexvert: `src/format/image/stosBank.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/stosBank.js)
 - [deark: `modules/mbk.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/mbk.c)
+- <https://www.atari-wiki.com/index.php?title=STOS_Memory_Bank_file_format>

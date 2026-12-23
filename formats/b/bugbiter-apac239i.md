@@ -46,6 +46,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeBgp`
 
+### More links
+
+- <https://atariage.com/forums/topic/216997-apac-256-color-mode-80x240-interlaced-has-this-been-done/> (the site refuses automated readers; not checked)
+
 ## Samples
 
 - [dexvert samples: bgp](https://sembiance.com/fileFormatSamples/image/bgp/)

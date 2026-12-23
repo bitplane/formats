@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["spc"]
 mime_types: []
-platforms: ["Amstrad CPC"]
+platforms: ["Amstrad PCW"]
 developers: []
 first_released: "~1987"
 date_basis: "estimate, with a sourced limit of <=1996"
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # Stop Press Canvas
@@ -26,24 +26,19 @@ Stop Press Canvas (extension .spc) is an uncompressed fixed-size monochrome rast
 
 ## How to recognise it
 
-Not recorded yet.
+No signature. The layout below gives a length of 23,040 bytes.
 
 ## Versions and variants
 
-None recorded yet.
+Only one version is known.
 
 ## What opens it
 
-No open reader for the full picture was found.
+- SPC2BMP by John Elliott, for CP/M and DOS: turns the files into BMP. It is in [SP2BMSEA.COM](https://www.seasip.info/Cpm/software/sp2bmsea.com).
 
 ## Documentation
 
-- Notes: MakeSPC source (writer)
-
-### More links
-
-- [SP2BMSEA.COM](https://www.seasip.info/Cpm/software/sp2bmsea.com), a CP/M / DOS self-extracting archive containing SPC2BMP (compiled programs and source code), which converts this format to [BMP](../b/bmp.md). (Archive can be unpacked with [PMA](https://fileformats.archiveteam.org/wiki/PMA) / [LHA](https://fileformats.archiveteam.org/wiki/LHA) tools.)
-- <http://oliwright.pythonanywhere.com/> - converts other image files to SPC format
+- [MakeSPC](https://github.com/OliWright/MakeSPC): a Python script that writes the files
 
 ## Samples
 
@@ -58,7 +53,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
@@ -86,7 +81,6 @@ SPC files work from top to bottom and left to right.
 
 ## Open questions and notes
 
-- MakeSPC writes these files but nothing found reads them
 - the header is documented by that source
 - writer source (MakeSPC) exists, so the layout can be read from it
 

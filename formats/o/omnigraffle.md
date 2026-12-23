@@ -14,7 +14,7 @@ registry_ids:
   pronom: []
   wikidata: []
   loc: []
-  dexvert: ["unsupported"]
+  dexvert: []
 opened_by: "nothing found"
 status: draft
 needs: ["versions", "specification", "samples", "reverse engineering"]

@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: []
 mime_types: []
 platforms: []
-developers: []
+developers: ["Starlight Xpress"]
 first_released: "~1998"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # Starlight Xpress SX raw
 
-No description yet.
+A raw picture from a Starlight Xpress SX camera, which is made for astronomy. XnView lists it with a size of 500x291 pixels. No other source names it.
 
 ## How to recognise it
 
@@ -30,7 +30,7 @@ Not recorded yet.
 
 ## Versions and variants
 
-None recorded yet.
+Not known.
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found. [NConvert's page](https://www.xnview.com/en/nconvert/) has the only mention. [Starlight Xpress](https://www.sxccd.com/) still makes cameras.
 
 ## Samples
 
@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
@@ -69,3 +69,4 @@ Not written yet.
 - Date: no source
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 428
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/)
+- <https://www.sxccd.com/>

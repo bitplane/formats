@@ -52,6 +52,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Information about CASIO QV-10](http://www.asahi-net.or.jp/~xg2k-hys/index-e.html) by Ken-ichi Hayashi: the program `qvplay` with its source, and links to a description of the format
 - [PRONOM: fmt/1772](https://pronom.nationalarchives.gov.uk/fmt/1772)
 
+### More links
+
+- [TestDisk: `file_cam.c`](https://git.cgsecurity.org/cgit/testdisk/tree/src/file_cam.c) (the site refuses automated readers; not checked)
+
 ## Samples
 
 - [Sample CAM files](https://github.com/thorsted/digicam_corpus/tree/master/Casio)
