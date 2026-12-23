@@ -99,6 +99,7 @@ Other DEGAS formats:
 
 See also:
 - [Atari ST color palette](https://fileformats.archiveteam.org/wiki/Atari_ST_color_palette)
+- [ILBM](../i/ilbm.md): the format of the blocks that DEGAS Elite cuts out of a picture (`.bl1` to `.bl3`)
 
 ## Technical specification
 

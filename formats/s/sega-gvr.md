@@ -1,6 +1,6 @@
 ---
-id: sega-gvr-pvr
-name: "Sega GVR / PVR (Dreamcast to GameCube)"
+id: sega-gvr
+name: "Sega GVR texture"
 also_known_as: []
 kinds: ["texture"]
 extensions: ["gvr"]
@@ -20,7 +20,7 @@ status: researched
 needs: ["samples", "original software"]
 ---
 
-# Sega GVR / PVR (Dreamcast to GameCube)
+# Sega GVR texture
 
 A texture format used in Sega's games for the GameCube and Wii. It follows the Dreamcast's PVR textures, but stores the pixels in the way the GameCube needs.
 

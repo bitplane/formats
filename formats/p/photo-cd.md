@@ -89,7 +89,7 @@ None recorded yet.
 
 ## Related formats
 
-- [KQP](../k/kqp.md): Konica's rival photo-on-disk format
+- [KQP](../p/pegasus-pic.md): Konica's rival photo-on-disk format
 
 ## Technical specification
 

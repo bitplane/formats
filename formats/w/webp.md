@@ -1,8 +1,8 @@
 ---
 id: webp
 name: "WebP"
-also_known_as: []
-kinds: ["raster"]
+also_known_as: ["Animated WebP"]
+kinds: ["raster", "animation"]
 extensions: ["webp"]
 mime_types: ["image/webp"]
 platforms: []
@@ -45,6 +45,12 @@ Names other tools give it: `WebP bitmap`, `RIFF Datei: unbekannter Typ 'WEBP'`, 
 | Lossless | 18 November 2011 | A new way of packing without loss; transparency for both kinds | as above, [fmt/567](https://pronom.nationalarchives.gov.uk/fmt/567) |
 | RFC 9649 | November 2024 | Published as an internet standard document | [RFC 9649](https://www.rfc-editor.org/rfc/rfc9649.html) |
 
+### Animation
+
+Files with several frames, a replacement for animated [GIF](../g/gif.md). The first block is `VP8X` with the animation flag set, followed by an `ANIM` block. The extended format that allows this was announced on 3 October 2011.
+
+Pillow reads and writes animations, image-rs reads them, and ImageMagick reads and writes them with conditions.
+
 ## What opens it
 
 | Program | What it does |
@@ -76,6 +82,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Wikipedia article](https://en.wikipedia.org/wiki/WebP)
 - [Online demonstrator](http://xooyoozoo.github.io/yolo-octo-bugfixes/) - shows quality differences between similarly-sized images in [JPEG](../j/jpeg.md), [JP2](../j/jp2.md), WebP and [BPG](../b/bpg.md) formats
 - [How WebP works (lossly mode)](https://medium.com/@duhroach/how-webp-works-lossly-mode-33bd2b1d0670)
+- [RFC 9649: WebP Image Format](https://www.rfc-editor.org/rfc/rfc9649.txt), section 2.7.1.1 covers animation
 
 ## Samples
 
@@ -88,6 +95,7 @@ None recorded yet.
 ## Related formats
 
 - [WebP 2](../w/webp-2.md): an experiment to improve on it
+- [GIF](../g/gif.md): what it is meant to replace
 
 ## Technical specification
 
@@ -96,6 +104,10 @@ From RFC 9649.
 - The file is a RIFF file: `RIFF`, the size, `WEBP`, and then blocks, each with a name of four letters and a size. The whole file can have at most 4 GiB.
 - Simple pictures have one block: `VP8 ` (with a space) with loss, or `VP8L` without loss.
 - Extended files start with a `VP8X` block, which says what else is there. Then come `ICCP` (colour profile), `ANIM` and `ANMF` (animation), `ALPH` (transparency), the picture, and `EXIF` and `XMP `.
+
+### Animation
+
+From RFC 9649, section 2.7.1.1. The `ANIM` block gives the background colour (4 bytes) and how often to repeat (2 bytes, 0 for without end). Each frame is an `ANMF` block with its place, size, time on screen, and whether it is mixed with the frame before or cleared afterwards. Inside is a normal still picture, lossy (`VP8 `, perhaps with `ALPH`) or lossless (`VP8L`).
 
 ## Open questions and notes
 
@@ -110,3 +122,4 @@ None recorded yet.
 - [oiio](https://github.com/AcademySoftwareFoundation/OpenImageIO)
 - [RFC 9649](https://www.rfc-editor.org/rfc/rfc9649.html)
 - [Wikipedia: WebP](https://en.wikipedia.org/wiki/WebP)
+- Date of Animation: [Wikipedia: WebP](https://en.wikipedia.org/wiki/WebP) (the extended format with animation was announced on 3 October 2011)

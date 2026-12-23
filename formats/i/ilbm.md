@@ -1,11 +1,11 @@
 ---
 id: ilbm
 name: "ILBM"
-also_known_as: []
+also_known_as: ["IFF-ILBM", "LBM", "Interleaved Bitmap", "HAM", "HAM6", "HAM8", "Hold-And-Modify", "Sliced HAM (SHAM)", "Extra Half-Brite (EHB)", "IFF ILBM multi-palette (PCHG, CTBL, Dynamic HiRes)", "Dynamic HAM", "Planar bitmap BBM (PC)", "Atari ST DEGAS Elite block"]
 kinds: ["raster"]
-extensions: ["iff", "lbm", "bbm", "ilbm", "pic"]
+extensions: ["iff", "lbm", "bbm", "ilbm", "pic", "ham", "ham6", "ham8", "sham", "dhr", "mp", "beam", "ehb", "bl1", "bl2", "bl3", "dr"]
 mime_types: []
-platforms: ["Amiga"]
+platforms: ["Amiga", "PC", "Atari ST/STE"]
 developers: ["Electronic Arts"]
 first_released: "1985"
 date_basis: "sourced"
@@ -48,7 +48,30 @@ As PRONOM lists them:
 | ACBM Graphics | not given | [x-fmt/301](https://pronom.nationalarchives.gov.uk/x-fmt/301) |
 | Deluxe Paint bitmap | not given | [x-fmt/424](https://pronom.nationalarchives.gov.uk/x-fmt/424) |
 
-Some kinds have their own pages: [HAM](../i/iff-ilbm-ham-ham6.md), [HAM8](../i/iff-ilbm-ham8.md), [Sliced HAM](../i/iff-ilbm-sham.md), [other colour changes](../i/iff-ilbm-multi-palette.md), [Extra Half-Brite](../i/iff-ilbm-ehb.md), [ACBM](../i/iff-acbm.md), [PBM](../i/iff-pbm.md), [RGB8 and RGBN](../i/iff-rgb8-rgbn.md), [HAM-E](../h/ham-e.md) and [DCTV](../d/dctv-digital-creations.md).
+### Display modes
+
+Pictures for the Amiga's special graphics modes are ordinary ILBM files.
+
+| Mode | How to tell | Extensions | Date | Source |
+|---|---|---|---|---|
+| HAM, or HAM6 (Hold-And-Modify): all 4,096 colours of the Amiga at once | bit 11 of `CAMG` set, 6 bitplanes (rarely 5), 16 colours | `.ham`, `.ham6` | 1985 | [Wikipedia](https://en.wikipedia.org/wiki/Hold-And-Modify), ArchiveTeam wiki |
+| HAM8: 262,144 colours, for the AGA graphics chips | bit 11 of `CAMG` set, 8 bitplanes (rarely 7), 64 colours | `.ham8` | 1992 | [Wikipedia](https://en.wikipedia.org/wiki/Advanced_Graphics_Architecture), ArchiveTeam wiki |
+| Extra Half-Brite: 32 colours, and the same 32 at half brightness | bit 7 of `CAMG` set, 6 bitplanes, 32 colours | `.ehb` | not found | [Wikipedia](https://en.wikipedia.org/wiki/Amiga_Halfbrite_mode), ArchiveTeam wiki |
+| Sliced HAM: 16 new colours for each line | a `SHAM` chunk | `.sham` | not found | [Wikipedia](https://en.wikipedia.org/wiki/Hold-And-Modify), [RECOIL](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L15935) |
+| NewTek Dynamic HAM: new colours for each line | `CTBL` and `DYCP` chunks | see below | not found | ArchiveTeam wiki, TrID |
+| the same layout as `CTBL` | a `BEAM` chunk | see below | not found | [RECOIL](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L15935) |
+| Palette Changes: new colours where they are needed | a `PCHG` chunk | see below | not found | ArchiveTeam wiki, TrID |
+
+For the pictures that change their colours from line to line, RECOIL lists the extensions `.dhr`, `.dr`, `.mp` and `.beam`, without saying which belongs to which chunk. RECOIL reads all of these modes. Other readers show them correctly only if they know the mode.
+
+### Other names
+
+- `.bbm` pictures on the PC are ILBM or PBM files. RECOIL lists them as "Planar bitmap" and reads them with its ordinary IFF decoder.
+- Blocks cut out of a picture in [DEGAS Elite](../d/degas-image.md) for the Atari ST are ILBM files with the parts `BMHD`, `CMAP` and `BODY`: `.bl1` in low, `.bl2` in medium and `.bl3` in high resolution ([Atari Forum Wiki](https://temlib.org/AtariForumWiki/index.php/DEGAS_Elite_Block_file_format)).
+
+### Related kinds with their own pages
+
+[ACBM](../i/iff-acbm.md), [PBM](../i/iff-pbm.md), [RGB8 and RGBN](../i/iff-rgb8-rgbn.md), [HAM-E](../h/ham-e.md) and [DCTV](../d/dctv-digital-creations.md).
 
 ## What opens it
 
@@ -102,6 +125,11 @@ Not all of these have been checked against the table above.
 - [Amiga Halfbrite mode](https://en.wikipedia.org/wiki/Amiga_Halfbrite_mode)
 - [Previously Unknown Warhol Works Discovered on Floppy Disks from 1985](http://studioforcreativeinquiry.org/events/warhol-discovery)
 - [Detailed report on the Warhol graphic recovery (PDF)](http://studioforcreativeinquiry.org/public/warhol_amiga_report_v10.pdf)
+- [Wikipedia: Hold-And-Modify](https://en.wikipedia.org/wiki/Hold-And-Modify)
+- [Wikipedia: Hold-And-Modify](https://en.wikipedia.org/wiki/Hold-And-Modify), about SHAM
+- [Wikipedia: Extra Half Brite](https://en.wikipedia.org/wiki/Amiga_Halfbrite_mode)
+- [RECOIL: list of formats](https://recoil.sourceforge.net/formats.html)
+- [Atari Forum Wiki: DEGAS Elite Block](https://temlib.org/AtariForumWiki/index.php/DEGAS_Elite_Block_file_format)
 
 ## Samples
 
@@ -128,6 +156,7 @@ None recorded yet.
 - [BRS (Whale's Voyage)](../b/brs-whale-s-voyage.md)
 - [Command Simulations ILBM](../c/command-simulations-ilbm.md)
 - [NEOchrome Master](../n/neochrome-master.md)
+- [DEGAS](../d/degas-image.md): whole pictures from the same program
 
 ## Technical specification
 
@@ -228,6 +257,17 @@ DCTV is a format designed to work with particular video hardware from Digital Cr
 
 Uses a `RAST` chunk. Refer to [NEOchrome Master](../n/neochrome-master.md).
 
+### How the display modes work
+
+From Wikipedia and [RECOIL](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L15935).
+
+- HAM6: each pixel has 6 bits. If the top two are 0, the other four choose one of 16 colours. Otherwise they are a new value for red, green or blue, and the rest stays as in the pixel to the left.
+- HAM8: the same, but with 6 bits for the value, so there are 64 colours to choose from.
+- Extra Half-Brite: the first five bits of a pixel choose one of the 32 colours. If the sixth is set, the colour is half as bright.
+- `SHAM`: two zero bytes and then 32 bytes for each line, 16 colours with 2 bytes each. RECOIL knows two kinds: new colours for each line, or for every second line of a picture with twice as many lines.
+- `CTBL`: the same number of colours for every line, with 2 bytes each.
+- `PCHG`: only the changes.
+
 ## Open questions and notes
 
 None recorded yet.
@@ -242,3 +282,12 @@ None recorded yet.
 - [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - [dexvert: `src/format/image/iffILBM.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/iffILBM.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 40
+- Date of IFF ILBM HAM / HAM6: <https://en.wikipedia.org/wiki/Hold-And-Modify>
+- [recoil: `recoil.fu` line 15935](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L15935)
+- [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ILBM)
+- Date of IFF ILBM HAM8: [Wikipedia: Advanced Graphics Architecture](https://en.wikipedia.org/wiki/Advanced_Graphics_Architecture) (the graphics chips that brought the mode)
+- [Wikipedia: Hold-And-Modify](https://en.wikipedia.org/wiki/Hold-And-Modify)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (IFF Sliced HAM bitmap)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (IFF Newtek Dynamic HAM bitmap)
+- [Wikipedia: Amiga Halfbrite mode](https://en.wikipedia.org/wiki/Amiga_Halfbrite_mode)
+- [Atari Forum Wiki: DEGAS Elite Block](https://temlib.org/AtariForumWiki/index.php/DEGAS_Elite_Block_file_format)

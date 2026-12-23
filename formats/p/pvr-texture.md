@@ -1,6 +1,6 @@
 ---
 id: pvr-texture
-name: "PVR Texture"
+name: "PVR Texture (Sega Dreamcast)"
 also_known_as: []
 kinds: ["texture"]
 extensions: ["pvr"]
@@ -20,7 +20,7 @@ status: researched
 needs: ["original software"]
 ---
 
-# PVR Texture
+# PVR Texture (Sega Dreamcast)
 
 PVR Texture is a graphics format associated with Sega and the Sega Dreamcast.
 
@@ -67,7 +67,7 @@ None recorded yet.
 
 ## Related formats
 
-- [Sega GVR](../s/sega-gvr-pvr.md): the GameCube relative
+- [Sega GVR](../s/sega-gvr.md): the GameCube relative
 
 ## Technical specification
 

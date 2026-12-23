@@ -2,7 +2,7 @@
 id: base64-inline-image
 name: "Base64 inline image (data: URI)"
 also_known_as: ["data URI", "data URL"]
-kinds: ["raster"]
+kinds: ["document, catalogue or container"]
 extensions: ["txt"]
 mime_types: []
 platforms: []

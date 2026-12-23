@@ -22,14 +22,13 @@ needs: ["specification"]
 
 # Kodak DC40/DC50/DC120 (KDC)
 
-KDC is the raw picture file of Kodak's early DC40, DC50 and DC120 cameras. The same extension was used again, for a different file, by Kodak's later EasyShare cameras.
+KDC is the raw picture file of Kodak's early DC40, DC50 and DC120 cameras. Kodak's later [EasyShare cameras](../k/kodak-easyshare-kdc.md) used the same extension for a different file.
 
 ## How to recognise it
 
-- DC40, DC50, DC120: big-endian TIFF header, `4D 4D 00 2A`, with the text `Eastman Kodak Company` and `Kodak D...` inside.
-- EasyShare: little-endian TIFF header, `49 49 2A 00`. The ArchiveTeam wiki suggests looking for TIFF tag 64772 in the sub-directory.
+A big-endian TIFF header, `4D 4D 00 2A`, with the text `Eastman Kodak Company` and `Kodak D...` inside. EasyShare files are little-endian (`49 49 2A 00`).
 
-Names other tools give it: `Kodak Digital Camera RAW image (DC serie)`, `Kodak Digital Camera RAW image (EasyShare serie)`, `image/x-kodak-kdc`, `Kodak DC120 Digital Camera :kdc:`.
+Names other tools give it: `Kodak Digital Camera RAW image (DC serie)`, `image/x-kodak-kdc`, `Kodak DC120 Digital Camera :kdc:`.
 
 ## Versions and variants
 
@@ -38,14 +37,13 @@ Names other tools give it: `Kodak Digital Camera RAW image (DC serie)`, `Kodak D
 | DC40 | 1995 | 768 × 512, compressed | [camera-wiki.org](https://camera-wiki.org/wiki/Kodak_DC40), [LibRaw](https://github.com/LibRaw/LibRaw/blob/2dba47617082c23ac149d4840457c468f0f5e632/src/metadata/identify.cpp) |
 | DC50 | not found | Same packing, data starts later in the file | [LibRaw](https://github.com/LibRaw/LibRaw/blob/2dba47617082c23ac149d4840457c468f0f5e632/src/metadata/identify.cpp) |
 | DC120 | 1997 | 848 × 976 pixels that are not square; uncompressed or JPEG | [Wikipedia](https://en.wikipedia.org/wiki/Kodak_DC_Series), [LibRaw](https://github.com/LibRaw/LibRaw/blob/2dba47617082c23ac149d4840457c468f0f5e632/src/metadata/identify.cpp) |
-| EasyShare P and Z series | not found | A different, TIFF-based file | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Kodak) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | XnView | named in its format list, depth unknown |
-| [LibRaw](https://www.libraw.org/) and programs built on it (ImageMagick, darktable) | decodes the raw picture of the DC40, DC50, DC120 and EasyShare cameras |
+| [LibRaw](https://www.libraw.org/) and programs built on it (ImageMagick, darktable) | decodes the raw picture of the DC40, DC50 and DC120 |
 | [kdc2tiff](https://kdc2tiff.sourceforge.net/) (free software for Linux) | DC120 only; makes TIFF or JPEG, correcting for the pixel shape but not the colour |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -66,6 +64,7 @@ None recorded yet.
 
 - [Kodak DC25 (K25)](../k/kodak-dc25.md): another camera of the series
 - [Kodak DCR](../k/kodak-dcr.md): the raw file of Kodak's professional cameras
+- [Kodak EasyShare raw](../k/kodak-easyshare-kdc.md): a later, different format with the same extension
 - [TIFF](../t/tiff.md): the header
 
 ## Technical specification

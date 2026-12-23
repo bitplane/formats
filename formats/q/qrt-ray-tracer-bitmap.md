@@ -1,12 +1,12 @@
 ---
 id: qrt-ray-tracer-bitmap
 name: "QRT Ray Tracer bitmap"
-also_known_as: []
+also_known_as: ["DKB ray tracer (dis)", "DKBTrace dump"]
 kinds: ["raster"]
 extensions: ["raw", "qrt", "dis"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Amiga", "DOS", "Unix"]
+developers: ["David Buck", "Aaron Collins"]
 first_released: "1989"
 date_basis: "sourced"
 registry_ids:
@@ -30,7 +30,9 @@ There is no signature. The extension is `.raw` in QRT itself. Other programs use
 
 ## Versions and variants
 
-Only one is known.
+### DKBTrace dump
+
+The "dump" output of DKBTrace, the ray tracer by David Buck and Aaron Collins that later became POV-Ray, is the same format, usually with the extension `.dis`. DKBTrace could also write a "raw" format (three files, `.red`, `.grn` and `.blu`) and 24-bit Targa.
 
 ## What opens it
 
@@ -38,7 +40,8 @@ Only one is known.
 |---|---|
 | Netpbm | `qrttoppm` decodes the picture |
 | Pillow, with a plugin by others | reads, with conditions |
-| XnView | in its format list |
+| XnView | in its format list, as QRT and as DKB |
+| PNGCrushCS (C#, LGPL-3.0) | reads and writes `.dis` files under the name Vivid; checked by its author against XnView's DKB reader |
 | [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer) | listed by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -48,6 +51,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 None found from the maker.
 
 - [qrttoppm](https://netpbm.sourceforge.net/doc/qrttoppm.html), Netpbm: only how to run it
+- [DKBTrace 2.12 manual](https://github.com/OS2World/APP-GRAPHICS-Dkbtrace/blob/master/dkb212dc/dkb212.doc) (text): `+fd` writes the "dump format (QRT-style)"
+- [TGA2Dump](https://github.com/OS2World/APP-GRAPHICS-Dkbtrace/blob/master/dkb212dc/tga2dump.doc), a converter that came with it
 
 ## Samples
 
@@ -57,6 +62,8 @@ None found from the maker.
 
 - [DKBTrace](http://cd.textfiles.com/graphics16000/GENERAL/RAYTRACE/DKB/), which writes this format
 - [QRT source code](http://www.programmersheaven.com/download/14195/download.aspx) (RAYSRC.ZIP)
+- [DKBTrace 2.12](https://github.com/OS2World/APP-GRAPHICS-Dkbtrace); writes the format
+- [DKBTrace 2.12, AGPL re-release](https://archive.org/details/dkb-trace212agpl) (archive.org)
 
 ## Related formats
 
@@ -68,7 +75,7 @@ From Netpbm's source. The width and the height come first, 2 bytes each and litt
 
 ## Open questions and notes
 
-None recorded yet.
+- When DKBTrace first wrote this format was not found. Version 2.12 still did.
 
 ## Sources
 
@@ -78,3 +85,7 @@ None recorded yet.
 - [dexvert: `src/format/image/qrt.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/qrt.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 379
 - [Netpbm: `qrttoppm.c`](https://sourceforge.net/p/netpbm/code/HEAD/tree/trunk/converter/ppm/qrttoppm.c)
+- `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 110
+- [DKBTrace manual](https://github.com/OS2World/APP-GRAPHICS-Dkbtrace/blob/master/dkb212dc/dkb212.doc)
+- [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/QRT_Ray_Tracer_bitmap)
+- [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Vivid/VividFile.cs`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Vivid/VividFile.cs)

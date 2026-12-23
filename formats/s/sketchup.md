@@ -1,8 +1,8 @@
 ---
-id: sketchup-thumbnail
-name: "SketchUp thumbnail"
-also_known_as: []
-kinds: ["raster"]
+id: sketchup
+name: "SketchUp model (SKP)"
+also_known_as: ["SketchUp thumbnail"]
+kinds: ["3D model or scene"]
 extensions: ["skp"]
 mime_types: []
 platforms: ["Windows", "Macintosh"]
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples"]
+needs: ["samples", "specification"]
 ---
 
-# SketchUp thumbnail
+# SketchUp model (SKP)
 
-The small preview picture inside a SketchUp `.skp` model. SketchUp is a program for 3D models, first released in August 2000 by @Last Software and now owned by Trimble.
+The model files of SketchUp, a program for 3D models, first released in August 2000 by @Last Software and now owned by Trimble. A model holds a small preview picture, which is what picture viewers show. This page describes only the preview so far.
 
 ## How to recognise it
 

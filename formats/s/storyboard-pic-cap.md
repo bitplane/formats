@@ -1,9 +1,9 @@
 ---
 id: storyboard-pic-cap
 name: "Storyboard PIC/CAP"
-also_known_as: []
-kinds: ["document, catalogue or container"]
-extensions: ["pic", "cap"]
+also_known_as: ["Storyboard text maker"]
+kinds: ["raster", "text or character art"]
+extensions: ["pic", "cap", "txm"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["IBM"]
@@ -14,7 +14,7 @@ registry_ids:
   pronom: []
   wikidata: ["Q105850199"]
   loc: []
-  dexvert: ["ibmStoryboardPic"]
+  dexvert: ["ibmStoryboardPic", "ibmStoryboardDocument"]
 opened_by: "open tool"
 status: researched
 needs: []
@@ -58,6 +58,10 @@ Names other tools give it: `IBM Storyboard bitmap`, `IBM Storyboard screen Captu
 
 From the wiki and Wikipedia.
 
+### Text Maker files
+
+A text screen from the Text Maker part of Storyboard, with the extension `.txm` or `.pic`, is a file of the old kind. It starts with `EP_CAP` and a zero byte (`45 50 5F 43 41 50 00`).
+
 ## What opens it
 
 | Program | What it does |
@@ -78,22 +82,32 @@ Not all of these have been checked against the table above.
 - [IBM Storyboard Live 1.0, at WinWorld](https://winworldpc.com/product/ibm-storyboard/live-10)
 - [IBM Storyboard Live 2.0, at WinWorld](https://winworldpc.com/product/ibm-storyboard/live-20)
 
+### Text Maker files
+
+| Program | What it does |
+|---|---|
+| deark | reads the old kind, under the extensions `.pic` and `.cap` |
+| vibeExtract | AI-written decoder in dexvert; reads one text screen of 80x25 characters |
+
 ## Documentation
 
-None found yet.
+- [Notes on the layout](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibeExtract/ibmStoryboardDocument/ibmStoryboardDocument.txt): AI-written, worked out from sample files
+- [deark: `storyboard.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/storyboard.c): reads the same kind
 
 ## Samples
 
 - [The World Of Computer Software](https://archive.org/details/the-world-of-computer-software) → SBL5.ZIP → DEMO*.TEM - New-format files for various screen modes
 - [dexvert samples: ibmStoryboardPic](https://sembiance.com/fileFormatSamples/image/ibmStoryboardPic/)
+- [dexvert samples: ibmStoryboardDocument](https://sembiance.com/fileFormatSamples/image/ibmStoryboardDocument/)
 
 ## Original software
 
-None recorded yet.
+- IBM Storyboard Plus, and Storyboard Live 1.0 and 2.0; DOS; full program
+- IBM Storyboard Plus is on [WinWorld](https://winworldpc.com/product/ibm-storyboard/plus-1x)
 
 ## Related formats
 
-- [Storyboard Text Maker](../s/storyboard-text-maker.md): the same old kind with a text screen
+None recorded yet.
 
 ## Technical specification
 
@@ -109,6 +123,10 @@ An old format file contains either raster or character graphics. New format is a
 
 Storyboard PC uses only old format. Storyboard Plus seems to use old format for text mode CAP files, and new format otherwise. Storyboard Live seems to use only new format.
 
+### Text Maker files
+
+80x25 characters. All the letters come first and then all the colours, packed as in the other files of the old kind. The size of the packed data is at 15.
+
 ## Open questions and notes
 
 None recorded yet.
@@ -120,3 +138,6 @@ None recorded yet.
 - [deark: `modules/storyboard.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/storyboard.c)
 - [dexvert: `src/format/image/ibmStoryboardPic.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/ibmStoryboardPic.js)
 - <https://en.wikipedia.org/wiki/IBM_Storyboard_Plus>
+- [dexvert: `bin/vibeExtract/ibmStoryboardDocument/ibmStoryboardDocument.txt`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibeExtract/ibmStoryboardDocument/ibmStoryboardDocument.txt)
+- <https://winworldpc.com/product/ibm-storyboard/plus-1x>
+- [dexvert: notes on Storyboard Text Maker](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibeExtract/ibmStoryboardDocument/ibmStoryboardDocument.txt) (AI-written)

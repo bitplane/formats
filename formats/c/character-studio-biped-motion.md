@@ -1,8 +1,8 @@
 ---
-id: character-studio-thumbnail
-name: "Character Studio thumbnail"
-also_known_as: ["BIP"]
-kinds: ["raster"]
+id: character-studio-biped-motion
+name: "Character Studio Biped motion (BIP)"
+also_known_as: ["BIP", "Character Studio thumbnail"]
+kinds: ["3D model or scene"]
 extensions: ["bip"]
 mime_types: []
 platforms: ["Windows"]
@@ -15,14 +15,14 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["characterStudioThumbnail"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
-# Character Studio thumbnail
+# Character Studio Biped motion (BIP)
 
-A small preview picture inside `.bip` files. Character Studio, an addition to the 3D program 3D Studio MAX, uses these files for the movements of a figure with two legs.
+`.bip` files hold the movements of a figure with two legs. They come from Character Studio, an addition to the 3D program 3D Studio MAX. A small preview picture is stored inside, which is what picture viewers such as XnView show.
 
 ## How to recognise it
 
@@ -34,13 +34,12 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
+No open reader was found.
 
 | Program | What it does |
 |---|---|
-| XnView | depth unclear |
-
-This comes from an independent secondary source. No files have been opened to test it.
+| XnView | in its format list, as a thumbnail |
+| Character Studio | the original program |
 
 ## Documentation
 
@@ -52,8 +51,7 @@ None found yet.
 
 ## Original software
 
-- Character Studio Release 2 (2000); Windows 32-bit; full program
-- Where: Release 2 on archive.org
+- [Character Studio Release 2](https://archive.org/details/Character_Studio_Discreet_Release_2_13902-014831-0011_2000) (2000), Windows, archive.org
 
 ## Related formats
 
@@ -65,7 +63,6 @@ Not written yet.
 
 ## Open questions and notes
 
-- The picture is only a part of a file with movements, so this may not be an image format of its own.
 - TrID found the text `TRUEVISION-XFILE.` in all 747 files it used. TGA files end with that text, so the preview may be a [TGA](../t/tga.md) picture.
 
 ## Sources

@@ -2,7 +2,7 @@
 id: embroidery-bmc
 name: "Embroidery BMC"
 also_known_as: []
-kinds: ["vector"]
+kinds: ["raster"]
 extensions: ["bmc"]
 mime_types: []
 platforms: []

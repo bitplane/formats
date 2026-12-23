@@ -1,9 +1,9 @@
 ---
 id: amos-picture-bank
 name: "AMOS Picture Bank"
-also_known_as: ["Pac.Pic."]
+also_known_as: ["Pac.Pic.", "AMOS Picture Packer"]
 kinds: ["game graphics, sprite or bitmap font"]
-extensions: ["abk"]
+extensions: ["abk", "bin"]
 mime_types: []
 platforms: ["Amiga"]
 developers: ["François Lionet", "Europress Software"]
@@ -14,7 +14,7 @@ registry_ids:
   pronom: []
   wikidata: []
   loc: []
-  dexvert: ["amosPicture"]
+  dexvert: ["amosPicture", "amosPicturePacker"]
 opened_by: "library"
 status: researched
 needs: []
@@ -38,7 +38,16 @@ Files begin with `AmBk` and have `Pac.Pic.` at offset 12. The extension is `.abk
 |---|---|---|---|
 | Bank with a screen header | 1990 | Holds the colours and the screen mode | [deark](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/abk.c) |
 | Bank without a screen header | 1990 | Only the picture; the colours are missing | [deark](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/abk.c) |
-| Without the bank header | not found | Starts directly with one of the other headers; see [AMOS Picture Packer](../a/amos-picture-packer.md) | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/AMOS_Picture_Bank) |
+| Without the bank header | not found | Starts directly with one of the other headers; see below | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/AMOS_Picture_Bank) |
+
+### Without the bank header
+
+Pictures packed by AMOS's Picture Packer can also be saved without the header that AMOS puts on its data banks. dexvert gives such files the extension `.bin`.
+
+- With a screen header, the file starts `12 03 19 90` and holds the colours.
+- Without one, it starts directly with a picture header, `06 07 19 63`. It has no colours; a program has to guess them or show grey. [STOS packed screens](../s/stos-packed-screen.md) start the same way.
+
+From [deark's source](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/abk.c). deark and abydosconvert both open these files; deark refuses pictures with an odd number of bit planes.
 
 ## What opens it
 
@@ -61,6 +70,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [AMOS Pac.Pic. format](https://www.exotica.org.uk/wiki/AMOS_Pac.Pic._format)
 - [AMOS:Picture Bank format](http://www.amigacoding.com/index.php/AMOS:Picture_Bank_format)
+- [deark: `modules/abk.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/abk.c)
 
 ## Samples
 
@@ -69,6 +79,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [piccy.abk](http://cd.textfiles.com/amospd/076-100/APD082/piccy.abk)
 - [Available_For.Abk](http://cd.textfiles.com/amospd/001-025/APD022/Extra_Bits/Available_For.Abk)
 - [dexvert samples: amosPicture](https://sembiance.com/fileFormatSamples/image/amosPicture/)
+- [dexvert samples: amosPicturePacker](https://sembiance.com/fileFormatSamples/image/amosPicturePacker/)
 
 ## Original software
 
@@ -76,7 +87,6 @@ None recorded yet.
 
 ## Related formats
 
-- [AMOS Picture Packer](../a/amos-picture-packer.md): the same picture data without the bank header
 - [STOS packed screen](../s/stos-packed-screen.md): similar packing on the Atari ST
 - [AMOS Sprite Bank](../a/amos-sprite-bank.md): small pictures, in a different layout
 
@@ -89,6 +99,10 @@ From deark's source. Numbers are big-endian.
 - 24 bytes: picture header, starting `06 07 19 63`. It has the width in bytes at 8, the height at 10 (in blocks), lines per block at 12, bit planes at 14, and two offsets at 16 and 20
 
 The picture is packed into three streams: picture bytes, bits that say when to take a new byte, and bits that say when to take new bits for that. Bytes run down each block before moving right.
+
+### Without the bank header
+
+The same screen and picture headers as above, without the first 20 bytes.
 
 ## Open questions and notes
 
@@ -103,3 +117,5 @@ None recorded yet.
 - [dexvert: `src/format/image/amosPicture.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/amosPicture.js)
 - [deark: `modules/abk.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/abk.c)
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `AMOS Picture Bank`
+- Date of Without the bank header: [Wikipedia: AMOS](https://en.wikipedia.org/wiki/AMOS_(programming_language)) (the year AMOS came out)
+- [dexvert: `src/format/image/amosPicturePacker.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/amosPicturePacker.js)

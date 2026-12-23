@@ -1,7 +1,7 @@
 ---
 id: gst-art
 name: "GST ART"
-also_known_as: []
+also_known_as: ["Greenstreet drawing"]
 kinds: ["vector"]
 extensions: ["art"]
 mime_types: []
@@ -14,10 +14,10 @@ registry_ids:
   pronom: ["fmt/1877", "fmt/1878"]
   wikidata: []
   loc: []
-  dexvert: []
-opened_by: "nothing found"
+  dexvert: ["greenstreetDrawing"]
+opened_by: "closed program only"
 status: researched
-needs: ["specification", "samples", "reverse engineering"]
+needs: ["specification", "reverse engineering"]
 ---
 
 # GST ART
@@ -35,11 +35,15 @@ Drawing software for these titles produce a vector based drawing file format wit
 | 1 | `GST:ART` at offset 16 | [PRONOM fmt/1877](https://pronom.nationalarchives.gov.uk/fmt/1877) |
 | 2 | Microsoft compound file | [PRONOM fmt/1878](https://pronom.nationalarchives.gov.uk/fmt/1878) |
 
-The second kind has its own page: [Greenstreet drawing](../g/greenstreet-drawing.md).
+The second kind belongs to the later programs of GST and Greenstreet Software, such as Draw 3 (2001) and DesignWorks. It begins, like all compound files, with `D0 CF 11 E0`. TrID calls it "Greenstreet Art drawing".
 
 ## What opens it
 
 No open reader for the full picture was found.
+
+| Program | What it does |
+|---|---|
+| dexvert | identifies the second kind only |
 
 ## Documentation
 
@@ -47,17 +51,19 @@ None found yet.
 
 ## Samples
 
-None recorded yet.
+- [dexvert samples: greenstreetDrawing](https://sembiance.com/fileFormatSamples/image/greenstreetDrawing/)
+- dexvert's author found only a handful of different files, all inside compound files
 
 ## Original software
 
 - [Greenstreet Publishing Suite 99](https://archive.org/details/PUBSUITE99), Windows, archive.org
 - [GSP DesignWorks 3.5](https://archive.org/details/GSPVarietyPack), Windows, archive.org
 - [Greenstreet Draw 4](https://archive.org/details/draw-4_202403), Windows, archive.org
+- [Draw 3](https://archive.org/details/draw-3-greenstreet-2001) (2001), Windows, archive.org
 
 ## Related formats
 
-- [Greenstreet drawing](../g/greenstreet-drawing.md): the second kind
+None recorded yet.
 
 ## Technical specification
 
@@ -73,3 +79,9 @@ Not written yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/GST_ART), CC0
 - <https://pronom.nationalarchives.gov.uk/fmt/1877>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Greenstreet Art drawing (old))
+- Date of Greenstreet drawing: <https://archive.org/details/draw-3-greenstreet-2001>
+- [dexvert: `src/format/image/greenstreetDrawing.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/greenstreetDrawing.js)
+- <https://pronom.nationalarchives.gov.uk/fmt/1878>
+- <https://archive.org/details/draw-3-greenstreet-2001>
+- [PRONOM: GST Art File 2](https://pronom.nationalarchives.gov.uk/fmt/1878)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Greenstreet Art drawing)

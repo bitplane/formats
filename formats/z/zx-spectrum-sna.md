@@ -1,9 +1,9 @@
 ---
-id: zx-spectrum-snapshot-sna-hobetta-screen
-name: "ZX Spectrum snapshot SNA / Hobetta screen"
+id: zx-spectrum-sna
+name: "ZX Spectrum snapshot (SNA)"
 also_known_as: []
-kinds: ["raster"]
-extensions: ["sna", "$c", "$s", "!s"]
+kinds: ["document, catalogue or container"]
+extensions: ["sna"]
 mime_types: []
 platforms: ["ZX Spectrum"]
 developers: []
@@ -14,28 +14,30 @@ registry_ids:
   pronom: []
   wikidata: []
   loc: []
-  dexvert: ["zxSpectrumSnapshot", "z80ScreenDumpZXHOB"]
+  dexvert: ["zxSpectrumSnapshot"]
 opened_by: "library"
 status: researched
 needs: ["date"]
 ---
 
-# ZX Spectrum snapshot SNA / Hobetta screen
+# ZX Spectrum snapshot (SNA)
 
-Two formats that are not pictures themselves but can hold a [ZX Spectrum screen](../s/scr-zx-spectrum.md). An SNA file is a copy of the whole memory, made by an emulator. A Hobeta file is a file taken from a TR-DOS disk.
+A copy of the whole memory of a ZX Spectrum, made by an emulator. It is not a picture itself, but the [screen](../s/scr-zx-spectrum.md) is the first thing in it, so picture viewers can show it.
 
 ## How to recognise it
 
 No signature. SNA files have 49179 bytes, or 131103 or 147487 for a Spectrum 128.
 
-Names other tools give it: `ZX Spectrum Snapshot :zxsna:`, `Z80 Screen dump :zxhob:`.
+Names other tools give it: `ZX Spectrum Snapshot :zxsna:`.
 
 ## Versions and variants
 
-| Kind | Extension |
+| Kind | Length |
 |---|---|
-| SNA, 48K and 128K | `.sna` |
-| Hobeta | `.$c`, `.$s`, `.!s` |
+| 48K | 49,179 bytes |
+| 128K | 131,103 bytes, or 147,487 if the paged bank is 5 or 2 |
+
+From [the Sinclair FAQ](https://rk.nvg.ntnu.no/sinclair/faq/fileform.html).
 
 ## What opens it
 
@@ -49,11 +51,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [World of Spectrum: file formats](https://worldofspectrum.org/faq/reference/formats.htm), with the layout of SNA
+- [The Sinclair FAQ: emulator file formats](https://rk.nvg.ntnu.no/sinclair/faq/fileform.html), with both kinds
 
 ## Samples
 
 - [dexvert samples: zxSpectrumSnapshot](https://sembiance.com/fileFormatSamples/image/zxSpectrumSnapshot/)
-- [dexvert samples: z80ScreenDumpZXHOB](https://sembiance.com/fileFormatSamples/image/z80ScreenDumpZXHOB/)
 
 ## Original software
 
@@ -61,11 +63,14 @@ None; many emulators write SNA files.
 
 ## Related formats
 
-- [ZX Spectrum screen](../s/scr-zx-spectrum.md)
+- [ZX Spectrum screen](../s/scr-zx-spectrum.md): the picture inside
+- [Hobeta](../h/hobeta.md): a disk file that can hold a screen
 
 ## Technical specification
 
-An SNA file has 27 bytes for the state of the processor, one of them the border colour (at 26). The memory follows, from address 16384 on. The screen is the first thing in it, so it is at 27 in the file. The layout of Hobeta files was not found.
+An SNA file has 27 bytes for the state of the processor, one of them the border colour (at 26). The memory follows, from address 16384 on. The screen is the first thing in it, so it is at 27 in the file.
+
+The 128K kind adds 4 bytes after the first 49,179, and then the memory banks that are not in the first part.
 
 ## Open questions and notes
 
@@ -76,3 +81,4 @@ None recorded yet.
 - Date: no source
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 499
 - <https://worldofspectrum.org/faq/reference/formats.htm>
+- [The Sinclair FAQ: emulator file formats](https://rk.nvg.ntnu.no/sinclair/faq/fileform.html)

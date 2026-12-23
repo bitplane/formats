@@ -1,12 +1,12 @@
 ---
 id: directdraw-surface
 name: "DirectDraw Surface"
-also_known_as: []
+also_known_as: ["3Dc", "ATI1", "ATI2", "DXN", "BC4", "BC5", "DDS"]
 kinds: ["texture"]
 extensions: ["dds"]
 mime_types: []
 platforms: ["Windows"]
-developers: ["Microsoft"]
+developers: ["Microsoft", "ATI"]
 first_released: "~1999"
 date_basis: "sourced"
 registry_ids:
@@ -39,6 +39,17 @@ Names other tools give it: `DirectX DirectDraw Surface`, `Microsoft DirectDraw S
 | Direct3D 10 | not found | arrays of textures | [Wikipedia: DirectDraw Surface](https://en.wikipedia.org/wiki/DirectDraw_Surface) |
 
 PRONOM: [fmt/1040](https://pronom.nationalarchives.gov.uk/fmt/1040).
+
+### ATI1 and ATI2 (3Dc)
+
+Two ways of packing textures, made by ATI. Such files have `ATI1` or `ATI2` at offset 84 in place of `DXT1` and the like.
+
+| Code | What it holds | Source |
+|---|---|---|
+| `ATI1` | one value per pixel; the same as BC4 | [Pillow](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/DdsImagePlugin.py) |
+| `ATI2` | 3Dc: two values per pixel; the same as BC5. Meant for normal maps, which store the direction of a surface instead of a colour | [Pillow](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/DdsImagePlugin.py), [Wikipedia](https://en.wikipedia.org/wiki/3Dc) |
+
+Pillow and ImageMagick read them.
 
 ## What opens it
 
@@ -78,6 +89,7 @@ Not all of these have been checked against the table above.
 - [Programming Guide for DDS](https://learn.microsoft.com/en-us/windows/win32/direct3ddds/dx-graphics-dds-pguide), Microsoft: file layout and header
 - Older addresses of the same reference: [1](http://msdn.microsoft.com/en-us/library/windows/desktop/bb943992%28v=vs.85%29.aspx), [2](http://msdn.microsoft.com/en-us/library/windows/desktop/bb943990%28v=vs.85%29.aspx)
 - [Wikipedia article](https://en.wikipedia.org/wiki/DirectDraw_Surface)
+- [Wikipedia: 3Dc](https://en.wikipedia.org/wiki/3Dc)
 
 ## Samples
 
@@ -98,6 +110,10 @@ None recorded yet.
 
 Little-endian. From Microsoft's guide: the file starts with `DDS `, then a header that describes the picture and its pixel format, then the pixels, uncompressed or in DXTn blocks. One file can hold a single picture, a picture with smaller copies (mipmaps), a cube map, a volume or, since Direct3D 10, an array of pictures.
 
+### ATI1 and ATI2 (3Dc)
+
+From Wikipedia. The picture is cut into blocks of 4 × 4 pixels. A block of one value has 8 bytes: the two ends of a range, one byte each, and 3 bits for each pixel, which choose one of 8 steps between them. 3Dc stores two such blocks, for two directions, so 16 bytes in all. The third direction is worked out from the other two.
+
 ## Open questions and notes
 
 - ImageMagick's table covers DXT1, DXT3, DXT5, BC5, BC7 and plain pixels
@@ -114,3 +130,5 @@ Little-endian. From Microsoft's guide: the file starts with `DDS `, then a heade
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 119
 - [im: `coders/dds.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/dds.c)
 - [Microsoft: Programming Guide for DDS](https://learn.microsoft.com/en-us/windows/win32/direct3ddds/dx-graphics-dds-pguide)
+- <https://raw.githubusercontent.com/python-pillow/Pillow/main/src/PIL/DdsImagePlugin.py>
+- [Wikipedia: 3Dc](https://en.wikipedia.org/wiki/3Dc)

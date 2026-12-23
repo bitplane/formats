@@ -1,7 +1,7 @@
 ---
 id: qdv-giffer
 name: "QDV (Giffer)"
-also_known_as: []
+also_known_as: ["QDV (Random Dot Software)"]
 kinds: ["raster"]
 extensions: ["qdv"]
 mime_types: []
@@ -32,7 +32,7 @@ Names other tools give it: `deark: qdv`, `Qdv :qdv:`.
 
 ## Versions and variants
 
-Only one is known.
+Only one is known. XnView lists it as "Qdv (Random Dot Software)". PNGCrushCS, whose author checked its reader against XnView's, gives the same layout as deark, so this is one format. Nothing was found about a company called Random Dot Software.
 
 ## What opens it
 
@@ -65,7 +65,7 @@ Giffer for the Macintosh. The wiki names it as software for this format:
 
 ## Related formats
 
-- [QDV (Random Dot Software)](../q/qdv-random-dot-software.md): perhaps the same format under another name
+None recorded yet.
 
 ## Technical specification
 
@@ -79,6 +79,7 @@ From deark's source:
 ## Open questions and notes
 
 - Other programs are also called Giffer: [one by Taber Buhl](https://itunes.apple.com/us/app/giffer-animated-gif-maker-app/id416952536) and [one by Eric Gisin](http://cd.textfiles.com/crawlycrypt2/graphics/giffer/).
+- The ArchiveTeam wiki guesses that the name has to do with random dot stereograms, pictures that seem to have depth. No proof was found.
 
 ## Sources
 
@@ -87,3 +88,7 @@ From deark's source:
 - [dexvert: `src/format/image/gifferQDV.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/gifferQDV.js)
 - [deark: `modules/misc2.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 378
+- Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/QDV_(Random_Dot_Software)), CC0
+- [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt)
+- [NConvert's format list](https://www.xnview.com/en/nconvert/)
+- [PNGCrushCS: `Formats/QdvImage/QdvImageFile.cs`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/QdvImage/QdvImageFile.cs)

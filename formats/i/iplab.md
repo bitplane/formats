@@ -1,7 +1,7 @@
 ---
 id: iplab
 name: "IPLab"
-also_known_as: []
+also_known_as: ["IPL (Scanalytics image sequence)"]
 kinds: ["scientific or geospatial"]
 extensions: ["ipl"]
 mime_types: []
@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "open tool"
+opened_by: "library"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # IPLab
@@ -26,11 +26,11 @@ IPLab is a program for microscope pictures by Scanalytics. A file can hold a ser
 
 ## How to recognise it
 
-Files begin with `iiii` or `mmmm`.
+Files begin with `iiii` or `mmmm` and have `data` at offset 12.
 
 ## Versions and variants
 
-None were found.
+No versions were found. ImageMagick calls the format IPL.
 
 ## What opens it
 
@@ -44,6 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Bio-Formats: IPLab](https://bio-formats.readthedocs.io/en/stable/formats/iplab.html): rates the available information as very good
+- [ImageMagick: formats](https://imagemagick.org/script/formats.php)
 
 ## Samples
 
@@ -51,11 +52,11 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+- [ImageMagick](https://imagemagick.org/), open source; writes the format
 
 ## Related formats
 
-- [IPL (Scanalytics image sequence)](../i/ipl-scanalytics-image-sequence.md): the same format
+None recorded yet.
 
 ## Technical specification
 

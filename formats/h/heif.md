@@ -1,10 +1,10 @@
 ---
 id: heif
 name: "HEIF"
-also_known_as: []
-kinds: ["raster"]
-extensions: ["heic", "heif"]
-mime_types: ["image/heic", "image/heif"]
+also_known_as: ["HEIF image sequence", "HEIC"]
+kinds: ["raster", "animation"]
+extensions: ["heic", "heif", "heics", "heifs"]
+mime_types: ["image/heic", "image/heif", "image/heic-sequence", "image/heif-sequence"]
 platforms: []
 developers: ["MPEG"]
 first_released: "2015"
@@ -39,6 +39,12 @@ As PRONOM lists them:
 | High Efficiency Image File Format | not given | [fmt/1101](https://pronom.nationalarchives.gov.uk/fmt/1101) |
 
 HEIF is a container. The extension says how the picture inside is packed: `.heic` is HEVC. See also [AVIF](../a/avif.md) (AV1), [AVCI](../a/avci-avc-still-in-heif.md) (AVC) and [HEJ2](../h/hej2-jpeg-2000-in-heif.md) (JPEG 2000).
+
+### Image sequences
+
+A HEIF file can hold a series of pictures, such as an animation or a burst of photos, packed together like a film. The extensions are `.heics` and `.heifs`, and the MIME types `image/heic-sequence` and `image/heif-sequence` (Wikipedia).
+
+libheif reads and writes sequences, also with transparency ([notes](https://github.com/strukturag/libheif/wiki/Reading-and-Writing-Sequences)). ImageMagick opens them only as a HEIF file and may ignore the rest.
 
 ## What opens it
 
@@ -79,6 +85,8 @@ Not all of these have been checked against the table above.
 - [Apple HEIC vs. students](https://madfileformatscience.garymcgath.com/2020/05/22/apple-heic-vs-students/)
 
 See also [MPEG-H](https://fileformats.archiveteam.org/wiki/MPEG-H).
+- [libheif: sequences](https://github.com/strukturag/libheif/wiki/Reading-and-Writing-Sequences)
+- [Wikipedia](https://en.wikipedia.org/wiki/High_Efficiency_Image_File_Format)
 
 ## Samples
 
@@ -89,11 +97,11 @@ See also [MPEG-H](https://fileformats.archiveteam.org/wiki/MPEG-H).
 
 ## Original software
 
-None recorded yet.
+- [libheif](https://github.com/strukturag/libheif), open source; writes the format
 
 ## Related formats
 
-- [AVIF](../a/avif.md)
+- [AVIF](../a/avif.md): the same container with AV1, also for sequences
 - [HEVC](https://fileformats.archiveteam.org/wiki/HEVC)
 - [MIAF](../m/miaf.md)
 - [BPG](../b/bpg.md)
@@ -101,6 +109,10 @@ None recorded yet.
 ## Technical specification
 
 A list of boxes, each with a length and a 4-letter name, as in MP4. One box lists the pictures in the file and another tells their size, colours and rotation. Large pictures are often made of square tiles: Apple uses 512 by 512 pixels (Wikipedia).
+
+### Image sequences
+
+The same boxes, with a film track in place of single pictures. A picture can use parts of the one before it, which makes the file smaller (Wikipedia).
 
 ## Open questions and notes
 
@@ -115,3 +127,5 @@ None recorded yet.
 - [oiio](https://github.com/AcademySoftwareFoundation/OpenImageIO)
 - [dexvert: `src/format/image/heic.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/heic.js)
 - [libheif](https://github.com/strukturag/libheif)
+- Date of Image sequences: <https://en.wikipedia.org/wiki/High_Efficiency_Image_File_Format>
+- [Wikipedia: High Efficiency Image File Format](https://en.wikipedia.org/wiki/High_Efficiency_Image_File_Format)

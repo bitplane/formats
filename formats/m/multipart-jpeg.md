@@ -2,7 +2,7 @@
 id: multipart-jpeg
 name: "Multipart JPEG"
 also_known_as: ["MJPEG over HTTP", "mpjpeg"]
-kinds: ["raster"]
+kinds: ["video"]
 extensions: ["jpg"]
 mime_types: []
 platforms: []

@@ -3,7 +3,7 @@ id: printmaster-gold-document
 name: "PrintMaster Gold document"
 also_known_as: []
 kinds: ["document, catalogue or container"]
-extensions: ["car", "ban", "cal", "sig"]
+extensions: ["car", "ban", "cal", "sig", "biz", "bro", "cer", "env", "fax", "lbl", "let", "not", "nws"]
 mime_types: []
 platforms: ["Windows"]
 developers: []
@@ -11,11 +11,11 @@ first_released: "~1995"
 date_basis: "unsourced estimate"
 registry_ids:
   just_solve: ""
-  pronom: []
+  pronom: ["fmt/1300", "fmt/1302"]
   wikidata: []
   loc: []
   dexvert: ["printMasterDocument"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "specification", "reverse engineering"]
 ---
@@ -30,7 +30,12 @@ A Microsoft compound file, beginning `D0 CF 11 E0 A1 B1 1A E1`. Inside, it holds
 
 ## Versions and variants
 
-The [PrintMaster](../p/printmaster.md) page lists the versions. Version 1 files are not compound files; they begin `MLSDOC`. Versions 2 to 18.1 are.
+| Version | How to tell | Source |
+|---|---|---|
+| 1 | begins `MLSDOC`; not a compound file | [PRONOM fmt/1302](https://pronom.nationalarchives.gov.uk/fmt/1302), ArchiveTeam wiki |
+| 2 to 18.1 | a compound file; the Print Shop and American Greetings programs of versions 10 to 23 share it | [PRONOM fmt/1300](https://pronom.nationalarchives.gov.uk/fmt/1300), ArchiveTeam wiki |
+
+The [PrintMaster](../p/printmaster.md) page has a table of the project types and their extensions.
 
 ## What opens it
 
@@ -46,8 +51,7 @@ None found.
 
 ## Original software
 
-- PrintMaster Gold; Windows 32-bit; full program
-- Where: PrintMaster Gold is on archive.org in several versions
+- PrintMaster Gold, a Windows program, is on [archive.org](https://archive.org/search?query=title%3A%28printmaster+gold%29) in several versions
 
 ## Related formats
 
@@ -59,8 +63,7 @@ Not known. Only the outer file, a Microsoft compound file, is understood.
 
 ## Open questions and notes
 
-- an OLE2 file with a Contents stream, so any OLE2 tool can open the wrapper
-- the page itself is unread
+- Any tool for compound files can open the outer file, which has a stream called `Contents`. The page inside has not been worked out.
 - TrID lists 13 extensions: `.biz`, `.ban`, `.bro`, `.cal`, `.car`, `.cer`, `.env`, `.fax`, `.lbl`, `.let`, `.not`, `.nws` and `.sig`. Each is a kind of project.
 
 ## Sources

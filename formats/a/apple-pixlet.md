@@ -1,8 +1,8 @@
 ---
-id: apple-pixlet-still
-name: "Apple Pixlet still"
-also_known_as: ["Pixlet"]
-kinds: ["raster"]
+id: apple-pixlet
+name: "Apple Pixlet"
+also_known_as: ["Pixlet", "Apple Pixlet still"]
+kinds: ["video"]
 extensions: ["mov"]
 mime_types: []
 platforms: ["Mac OS X"]
@@ -20,9 +20,9 @@ status: researched
 needs: ["samples"]
 ---
 
-# Apple Pixlet still
+# Apple Pixlet
 
-Single frames of Pixlet, a wavelet video codec that Apple presented in 2003. It is meant for editing film: every frame is packed on its own, so any of them can be seen as a still picture. It is stored in QuickTime files, not as a file of its own.
+Pixlet is a wavelet video codec that Apple presented in 2003. It is meant for editing film: every frame is packed on its own, so any of them can be seen as a still picture. It is stored in QuickTime files, not as a file of its own.
 
 ## How to recognise it
 

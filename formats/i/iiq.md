@@ -1,9 +1,9 @@
 ---
 id: iiq
 name: "IIQ"
-also_known_as: []
+also_known_as: ["Phase One raw", "Phase One CAP"]
 kinds: ["camera raw"]
-extensions: ["iiq", "tif"]
+extensions: ["iiq", "tif", "cap"]
 mime_types: []
 platforms: []
 developers: ["Phase One"]
@@ -38,6 +38,10 @@ As PRONOM lists them:
 |---|---|---|
 | Phase One IIQ Raw Image | not given | [fmt/1061](https://pronom.nationalarchives.gov.uk/fmt/1061) |
 
+### CAP
+
+`.cap` is a raw picture from older Phase One camera backs. LibRaw reads it with the same code as other Phase One raw files, which begin like TIFF, with Phase One's own marks after the first eight bytes.
+
 ## What opens it
 
 | Program | What it does |
@@ -63,6 +67,7 @@ Not all of these have been checked against the table above.
 - [Phase One .IIQ raw files](http://u88.n24.queensu.ca/exiftool/forum/index.php?topic=3071.0) (thread in ExifTool forum)
 - [IIQ RAW images / generic RAW support](http://www.multipole.org/discourse-server/viewtopic.php?t=26495) (thread in ImageMagick forum)
 - [Phase One Tags](https://sno.phy.queensu.ca/~phil/exiftool/TagNames/PhaseOne.html)
+- [LibRaw: supported cameras](https://www.libraw.org/supported-cameras)
 
 ## Samples
 
@@ -74,7 +79,8 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Enhanced Image Package](../e/enhanced-image-package.md): a ZIP package that holds an IIQ file and its settings
+- [TIFF](../t/tiff.md): the outer form
 
 ## Technical specification
 
@@ -91,3 +97,5 @@ A TIFF file. The real picture is in the camera maker's own field (MakerNote). A 
 - [libraw](https://github.com/LibRaw/LibRaw)
 - <https://pillow.readthedocs.io/en/latest/handbook/third-party-plugins.html>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Intelligent Image Quality - Phase One RAW image)
+- [libraw: `src/metadata/identify.cpp`](https://github.com/LibRaw/LibRaw/blob/2dba47617082c23ac149d4840457c468f0f5e632/src/metadata/identify.cpp)
+- <https://www.libraw.org/supported-cameras>

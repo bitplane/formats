@@ -1,9 +1,9 @@
 ---
 id: interpainter
 name: "InterPainter"
-also_known_as: []
+also_known_as: ["ING 15"]
 kinds: ["raster"]
-extensions: ["inp", "ins"]
+extensions: ["inp", "ins", "ing"]
 mime_types: []
 platforms: ["Atari 8-bit"]
 developers: []
@@ -14,7 +14,7 @@ registry_ids:
   pronom: []
   wikidata: []
   loc: []
-  dexvert: ["interPainter"]
+  dexvert: ["interPainter", "ing"]
 opened_by: "open tool"
 status: researched
 needs: []
@@ -37,6 +37,10 @@ InterPainter is a graphics program for the Atari line of computers.
 | `.inp` | plain | RECOIL |
 | `.ins` | packed | RECOIL |
 
+### ING 15
+
+ING 15 (`.ing`) is a format for Atari computers with an unknown origin. RECOIL reads it with the same code as `.inp`. Its files are 16,052 bytes long, says dexvert.
+
 ## What opens it
 
 | Program | What it does |
@@ -52,6 +56,7 @@ None found yet.
 ## Samples
 
 - [dexvert samples: interPainter](https://sembiance.com/fileFormatSamples/image/interPainter/)
+- [dexvert samples: ing](https://sembiance.com/fileFormatSamples/image/ing/)
 
 ## Original software
 
@@ -74,3 +79,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/InterPainter>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/InterPainter), CC0
 - [recoil: `recoil.fu` line 17493](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L17493)
+- Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ING_15), CC0

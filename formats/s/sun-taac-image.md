@@ -1,8 +1,8 @@
 ---
 id: sun-taac-image
 name: "Sun TAAC image"
-also_known_as: []
-kinds: ["raster"]
+also_known_as: ["VFF", "Visualization File Format", "Sun IFF", "DESR VFF"]
+kinds: ["raster", "scientific or geospatial"]
 extensions: ["iff", "suniff", "taac", "vff"]
 mime_types: []
 platforms: []
@@ -34,13 +34,21 @@ Names other tools give it: `Sun TAAC bitmap`, `Sun TAAC Image :taac:`.
 
 ## Versions and variants
 
-Scans from GE micro-CT machines use the same signature and the same kind of header, for grey slices and volumes. See [DESR VFF](../d/desr-vff.md).
+Scans from GE micro-CT machines use the same signature and the same kind of header.
+
+| Kind | What it holds | Source |
+|---|---|---|
+| Sun TAAC (Visualization File Format) | pictures with a palette, RGB or RGBA | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Sun_TAAC_image) |
+| GE micro-CT | grey 8- or 16-bit slices, or a whole volume in one file | [Bio-Formats: `MicroCTReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/MicroCTReader.java) |
+
+Lists of image formats also name a "DESR VFF", a greyscale bitmap with the extension `.vff`. No document about it was found, and the only `.vff` files that could be traced have the `ncaa` header described here.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | imconv (SDSC) | decodes the picture: "iff: Sun TAAC Image File Format" is on its list of formats |
+| Bio-Formats | decodes the picture: GE micro-CT files, one slice or a volume; read only |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -56,6 +64,7 @@ Not all of these have been checked against the table above.
 ## Documentation
 
 - [Release notes of the SDSC Image Tools](https://mirrors.nic.funet.fi/pub/graphics/packages/imtools/sun4/release2.0.doc), which say that these files are not Amiga IFF pictures
+- [MicroCTReader.java](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/MicroCTReader.java) shows the header fields
 
 ## Samples
 
@@ -67,7 +76,7 @@ None recorded yet.
 
 ## Related formats
 
-- [DESR VFF](../d/desr-vff.md): probably the same format
+None recorded yet.
 
 ## Technical specification
 
@@ -83,9 +92,13 @@ Files have a plain text header in the form of name=value pairs. The end of the h
 
 We have not found any documentation about this format. The SDSC Image Tools software lists "Sun-Taac User Manual, Volume Rendering Package, Sun Microsystems" as a reference.
 
+### GE micro-CT files
+
+From Bio-Formats: `ncaa`, then lines of the form `name=value;`. `rank` gives the number of dimensions, `size` the length of each, `bits` the bits per value and `elementsize` the size of a value in millimetres. Uncompressed signed values follow the header.
+
 ## Open questions and notes
 
-None recorded yet.
+- What "DESR" stands for was not found.
 
 ## Sources
 
@@ -93,3 +106,5 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Sun_TAAC_image), CC0
 - [SDSC Image Tools 2.0, release notes](https://mirrors.nic.funet.fi/pub/graphics/packages/imtools/sun4/release2.0.doc)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 433
+- Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DESR_VFF), CC0
+- [Bio-Formats: `MicroCTReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/MicroCTReader.java)

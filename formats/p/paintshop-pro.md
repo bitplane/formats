@@ -1,17 +1,17 @@
 ---
 id: paintshop-pro
 name: "PaintShop Pro"
-also_known_as: []
+also_known_as: ["Paint Shop Pro", "PSP mask, frame, pattern and texture"]
 kinds: ["raster"]
-extensions: ["psp", "pspimage", "jbr", "pspbrush", "jsl", "pfr", "tub"]
+extensions: ["psp", "pspimage", "jbr", "pspbrush", "jsl", "pfr", "tub", "pspmask", "pspframe", "pat", "tex", "msk"]
 mime_types: []
-platforms: []
-developers: ["Corel, Jasc Software"]
+platforms: ["Windows"]
+developers: ["Corel, Jasc Software", "Jasc Software, later Corel"]
 first_released: "1990"
 date_basis: "sourced"
 registry_ids:
   just_solve: "PaintShop Pro"
-  pronom: ["fmt/349"]
+  pronom: ["fmt/349", "x-fmt/233", "x-fmt/377", "x-fmt/234", "x-fmt/297", "x-fmt/298", "x-fmt/376", "fmt/348"]
   wikidata: ["Q51034765"]
   loc: []
   dexvert: ["paintShopPro"]
@@ -79,6 +79,10 @@ The software and PRONOM numbers are in the table above. Specifications were publ
 | 6.0 | Paint Shop Pro 8 | [specification](https://web.archive.org/web/20220314151644/http://telegraphics.com.au/svn/pspformat/trunk/psp8spec.pdf) |
 | 7.0 | Paint Shop Pro 9.01 | [specification, May 2005](https://ftpmirror.your.org/pub/misc/ftp.corel.com/pub/documentation/PSP/PSP%20File%20Format%20Specification%207.pdf) |
 
+### Masks, frames, patterns and textures
+
+Masks (`.pspmask`, `.msk`), picture frames (`.pspframe`, `.pfr`), patterns (`.pat`) and textures (`.tex`) use the same layout as ordinary pictures and begin with the same text. The extension tells what the file is for, and so does an extra block beside the picture. This comes from [PNGCrushCS: `PspFile.cs`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Psp/PspFile.cs), which does not say where its layout is from.
+
 ## What opens it
 
 | Program | What it does |
@@ -86,6 +90,7 @@ The software and PRONOM numbers are in the table above. Specifications were publ
 | GIMP | reads raster layers; not adjustment or vector layers or layer masks. Its source also has an export routine with a choice of no compression, RLE or LZ77 |
 | XnView | NConvert lists PSP images, brushes, frames, masks, patterns, tubes and textures; how much it reads is not stated |
 | PaintShop Pro | reads and writes; the program the format belongs to |
+| PNGCrushCS (C#, LGPL-3.0) | decodes the picture; refuses version 3 files for want of a sample; its author checked written files with XnView |
 | Canvas | named by the ArchiveTeam wiki and run by dexvert |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -93,6 +98,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 The published specifications are listed under Versions and variants and under Technical specification.
+- [PNGCrushCS: `PspFile.cs`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Psp/PspFile.cs), which explains that these files share one layout
+- The [PaintShop Pro](../p/paintshop-pro.md) page links to the published layout
 
 ## Samples
 
@@ -143,3 +150,6 @@ What the ArchiveTeam wiki says:
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 324
 - [dexvert: `src/format/image/paintShopPro.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/paintShopPro.js)
 - <https://en.wikipedia.org/wiki/PaintShop_Pro>
+- Date of Masks, frames, patterns and textures: <https://en.wikipedia.org/wiki/PaintShop_Pro>
+- [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Psp`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Psp)
+- `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 325

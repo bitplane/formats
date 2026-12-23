@@ -1,12 +1,12 @@
 ---
 id: jpeg-xl
 name: "JPEG XL"
-also_known_as: []
-kinds: ["raster"]
+also_known_as: ["Animated JPEG XL"]
+kinds: ["raster", "animation"]
 extensions: ["jxl"]
 mime_types: ["image/jxl"]
 platforms: []
-developers: ["Joint Photographic Experts Group", "Cloudinary"]
+developers: ["Joint Photographic Experts Group", "Cloudinary", "Google"]
 first_released: "2021"
 date_basis: "sourced"
 registry_ids:
@@ -46,6 +46,12 @@ Names other tools give it: `JPEG XL codestream`, `JPEG XL bitmap`, `JPEG XL cont
 
 Files come in two forms: a bare codestream ([fmt/1484](https://pronom.nationalarchives.gov.uk/fmt/1484)) and a container ([fmt/1485](https://pronom.nationalarchives.gov.uk/fmt/1485)).
 
+### Animation
+
+Files can hold more than one frame, shown one after another. Animation is part of the first version of the standard. There is no separate signature: whether a file is animated is stated in the header.
+
+libjxl's djxl and FFmpeg's `jpegxl_anim` demuxer read animations.
+
 ## What opens it
 
 | Program | What it does |
@@ -81,6 +87,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Benchmarking JPEG XL image compression](https://doi.org/10.1117/12.2556264)
 - [How JPEG XL Compares to Other Image Codecs](https://cloudinary.com/blog/how_jpeg_xl_compares_to_other_image_codecs) (2020-05-26)
 - [Codestream vs Container discussion](https://github.com/exiftool/exiftool/issues/77)
+- [libjxl](https://github.com/libjxl/libjxl), the reference software
 
 ## Samples
 
@@ -120,3 +127,6 @@ None recorded yet.
 - [dexvert: `src/format/image/jpegXL.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/jpegXL.js)
 - [jpeg.org: parts and editions](https://jpeg.org/jpegxl/workplan.html)
 - [libjxl changelog](https://raw.githubusercontent.com/libjxl/libjxl/main/CHANGELOG.md)
+- Date of Animation: [Wikipedia: JPEG XL](https://en.wikipedia.org/wiki/JPEG_XL) (the file format became a standard on 13 October 2021)
+- <https://raw.githubusercontent.com/libjxl/libjxl/main/README.md>
+- <https://raw.githubusercontent.com/FFmpeg/FFmpeg/master/libavformat/jpegxl_anim_dec.c>

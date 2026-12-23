@@ -1,10 +1,10 @@
 ---
 id: avif
 name: "AVIF"
-also_known_as: []
-kinds: ["raster"]
+also_known_as: ["AVIFS", "AVIF image sequence"]
+kinds: ["raster", "animation"]
 extensions: ["avif", "avifs"]
-mime_types: ["image/avif"]
+mime_types: ["image/avif", "image/avif-sequence"]
 platforms: []
 developers: ["Alliance for Open Media"]
 first_released: "2018 (draft)"
@@ -36,6 +36,10 @@ The file has `ftyp` at offset 4, usually followed by `avif`. Animations have `av
 | 1.0 | 19 February 2019 | First final version | [Wikipedia](https://en.wikipedia.org/wiki/AVIF), [fmt/2062](https://pronom.nationalarchives.gov.uk/fmt/2062) |
 | 1.2.0 | 16 October 2025 | The current version | [specification](https://aomediacodec.github.io/av1-avif/) |
 
+### Image sequences
+
+A moving picture: a row of pictures packed with the AV1 video method. The file has `ftypavis` at offset 4, and the extension is `.avif` or `.avifs`. The MIME type is `image/avif-sequence`. Pillow reads and writes sequences.
+
 ## What opens it
 
 | Program | What it does |
@@ -65,6 +69,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [AV1](https://en.wikipedia.org/wiki/AV1)
 - [AVIF Creating a new Image Format in the Open](https://www.youtube.com/watch?v=BUkRlfkv2D8) by Jon Bauman.
+- [AV1 Image File Format](https://aomediacodec.github.io/av1-avif/), sections 3 and 6.3
 
 ## Samples
 
@@ -77,12 +82,15 @@ None recorded yet.
 ## Related formats
 
 - [HEIF](../h/heif.md): the container AVIF is built on
-- [AVIF image sequence](../a/avif-image-sequence.md): moving pictures
 - [AVCI](../a/avci-avc-still-in-heif.md): the same container with an older packing
 
 ## Technical specification
 
 From the specification. An AVIF file is a HEIF file, made of boxes with a length and a four-letter name. A picture is stored as AV1 data with exactly one sequence header. Transparency is a second, grey picture that is linked to the first. Large pictures can be put together from tiles, and one file can hold several pictures or versions of one in rising quality.
+
+### Image sequences
+
+From sections 3 and 6.3 of the AVIF specification. The pictures are stored in a track, as in a video file, whose handler is `pict`. Each picture is one AV1 temporal unit. The brand `avis` marks files with such a track.
 
 ## Open questions and notes
 
@@ -98,3 +106,5 @@ From the specification. An AVIF file is a HEIF file, made of boxes with a length
 - [image-rs: `Cargo.toml`](https://github.com/image-rs/image/blob/76e57184f22772dad1138e96954e57945406b15e/Cargo.toml)
 - [AV1 Image File Format](https://aomediacodec.github.io/av1-avif/)
 - [Wikipedia: AVIF](https://en.wikipedia.org/wiki/AVIF)
+- Date of Image sequences: <https://en.wikipedia.org/wiki/AVIF>
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `AV1 Image File Format Sequence bitmap`

@@ -1,7 +1,7 @@
 ---
 id: openexr
 name: "OpenEXR"
-also_known_as: ["EXR"]
+also_known_as: ["EXR", "OpenEXR deep", "OpenEXR multipart"]
 kinds: ["raster"]
 extensions: ["exr"]
 mime_types: []
@@ -37,10 +37,16 @@ The number in the file is 2 for all of these.
 | Version | Date | What changed | Source |
 |---|---|---|---|
 | First release | 2003 | Pictures in lines or tiles | [Wikipedia](https://en.wikipedia.org/wiki/OpenEXR) |
-| 2.0 | April 2013 | [Deep data and several parts](../o/openexr-deep-multipart.md) | [Wikipedia](https://en.wikipedia.org/wiki/OpenEXR), [PRONOM fmt/1001](https://pronom.nationalarchives.gov.uk/fmt/1001) |
+| 2.0 | April 2013 | Deep data and several parts, see below | [Wikipedia](https://en.wikipedia.org/wiki/OpenEXR), [PRONOM fmt/1001](https://pronom.nationalarchives.gov.uk/fmt/1001) |
 | 2.2 | August 2014 | DWA, a lossy way of packing | [Wikipedia](https://en.wikipedia.org/wiki/OpenEXR) |
 
 The library goes on; version 3.5.5 is from November 2026.
+
+### Deep data and several parts
+
+Version 2.0 of the library added these two in April 2013. "Deep" pictures can have several values at different depths for one pixel, and "multipart" files hold several pictures. Such files begin with `76 2F 31 01`, like every OpenEXR file. The next four bytes are a little-endian number in which bit 11 stands for deep data and bit 12 for several parts.
+
+OpenEXR's own library reads and writes them. OpenImageIO reads deep parts, by line and by tile.
 
 ## What opens it
 
@@ -75,12 +81,15 @@ None recorded yet.
 
 ## Related formats
 
-- [OpenEXR deep and multipart](../o/openexr-deep-multipart.md)
 - [Radiance HDR](../r/radiance-hdr.md): an older format for the same kind of picture
 
 ## Technical specification
 
 The file begins with the number 20000630 and a version field. Next is a header made of named values, such as `compression`, `channels` and `dataWindow` (the area that has pixels). Then come a table of offsets and the blocks of pixels.
+
+### Deep data and several parts
+
+A file with several parts has one header for each, and an empty header after the last. Every block of pixels then begins with the number of its part. In a deep part, each block also has a table that says how many values each pixel has.
 
 ## Open questions and notes
 
@@ -97,3 +106,5 @@ None recorded yet.
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 307
 - <https://openexr.com/en/latest/OpenEXRFileLayout.html>
 - <https://openexr.com/en/latest/news.html>
+- Date of Deep data and several parts: <https://en.wikipedia.org/wiki/OpenEXR>
+- [oiio: `src/openexr.imageio/exrinput.cpp`](https://github.com/AcademySoftwareFoundation/OpenImageIO/blob/3aa2025971b79c644a14ff031d049bf1a44dbd5b/src/openexr.imageio/exrinput.cpp)

@@ -62,7 +62,7 @@ Files that are only pixels, but have a known size or one more small part:
 
 - [Sony Mavica 411](../s/sony-mavica-411.md), [PGF (Portfolio Graphics)](../p/pgf-portfolio-graphics.md): always the same size, so they can be read
 - [BSAVE](../b/bsave-image.md): has a header, but it does not say enough
-- [NV12](../n/nv12.md), [UYVY](../u/uyvy-pal-raw-yuv-4-2-2.md), [YUV](../y/yuv.md): raw video pictures
+- [YUV](../y/yuv.md): raw video pictures
 - Many screens of old home computers are a copy of the computer's memory
 
 ## Technical specification

@@ -1,9 +1,9 @@
 ---
 id: autosketch
 name: "AutoSketch"
-also_known_as: ["SKD", "SKF"]
+also_known_as: ["SKD", "SKF", "QCAD thumbnail", "Autodesk QuickCAD / SKETCH thumbnail", "QuickCAD drawing", "QuickCAD / SKETCH thumbnail"]
 kinds: ["vector"]
-extensions: ["skd", "skf"]
+extensions: ["skd", "skf", "cad"]
 mime_types: []
 platforms: ["DOS", "Windows"]
 developers: ["Autodesk"]
@@ -14,8 +14,8 @@ registry_ids:
   pronom: ["x-fmt/306"]
   wikidata: ["Q48803704", "Q140368155"]
   loc: []
-  dexvert: ["autoSketchDrawing"]
-opened_by: "nothing found"
+  dexvert: ["autoSketchDrawing", "autoDeskSketchThumbnail"]
+opened_by: "closed program only"
 status: researched
 needs: ["date", "specification", "samples", "reverse engineering"]
 ---
@@ -39,6 +39,12 @@ Older drawings (`.skd`) start with the text `AutoSketch drawing database`. Newer
 | `.skf`, bytes `31 32` | not found | Versions 7 and 8 | as above |
 | `.skf`, bytes `31 33` | not found | Versions 9 and 10; version 10 came out on 14 November 2008 | as above, [Wikipedia](https://en.wikipedia.org/wiki/AutoSketch) |
 
+### QuickCAD, and the preview picture
+
+QuickCAD is another simple drawing program by Autodesk for Windows. Its drawings (`.cad`) start `0A 00 00 00 00 0B 03`, like AutoSketch's `.skf` files, and have the text `Build` at offset 15 ([TrID](https://mark0.net/soft-trid-e.html)).
+
+Drawings of both programs hold a small preview picture. XnView reads the preview only, by the name in its format list. How to find it in the file was not found.
+
 ## What opens it
 
 No open reader for the full picture was found.
@@ -46,6 +52,7 @@ No open reader for the full picture was found.
 | Program | What it does |
 |---|---|
 | AutoSketch 2.1fc for Windows (free from Autodesk) and AutoSketch 8 to 10 | original program: 2.1fc exists to convert old .SKD; 8 to 10 save DWG |
+| XnView (closed) | the preview picture only, by the name in its format list |
 | dexvert | identifies only |
 
 This comes from an independent secondary source. No files have been opened to test it.
@@ -60,16 +67,15 @@ This comes from an independent secondary source. No files have been opened to te
 ## Samples
 
 - [dexvert samples: autoSketchDrawing](https://sembiance.com/fileFormatSamples/image/autoSketchDrawing/)
+- [dexvert samples: autoDeskSketchThumbnail](https://sembiance.com/fileFormatSamples/image/autoDeskSketchThumbnail/)
 
 ## Original software
 
-- AutoSketch 10 (2008); Windows 32-bit; full program
-- Where: AutoSketch 9 and AutoSketch 10 on archive.org
-- Exports: AutoSketch 8, 9 and 10 save DWG
+- [AutoSketch 10](https://archive.org/details/autosketch10) (2008), Windows, archive.org, which also has AutoSketch 9. Versions 8, 9 and 10 can save DWG.
+- [QuickCAD 8](https://archive.org/details/quickcad) (2001), Windows, archive.org
 
 ## Related formats
 
-- [QuickCAD / SKETCH thumbnail](../a/autodesk-quickcad-sketch-thumbnail.md): the preview inside newer drawings
 - [AutoSketch icon library](../a/autosketch-icon-library.md)
 - [DWG](../d/dwg-autocad-drawing.md) and [DXF](../d/dxf-drawing-interchange-format.md): later versions can save these, which is a way to convert drawings
 
@@ -89,3 +95,6 @@ Not written yet.
 - <https://archive.org/details/autosketch10>
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `AutoSketch for DOS Drawing`, `AutoSketch for Windows drawing`
 - [dexvert: `autoSketchDrawing.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/autoSketchDrawing.js)
+- `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 57
+- <https://archive.org/details/quickcad>
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `QuickCAD Drawing`, `AutoSketch for Windows drawing`
