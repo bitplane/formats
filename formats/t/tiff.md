@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["tif", "tiff"]
 mime_types: ["image/tiff"]
 platforms: []
-developers: []
+developers: ["Aldus", "Adobe"]
 first_released: "1986"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: ["fdd000022"]
   dexvert: ["tiff"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # TIFF
@@ -56,11 +56,15 @@ Names other tools give it: `Tagged Image File Format`, `TIFF image data`, `TIFF 
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
+| Revision | Date | What changed |
 |---|---|---|
-| Tagged Image File Format | not given | [fmt/353](https://pronom.nationalarchives.gov.uk/fmt/353) |
+| 3.0 | September 1986 | first published version |
+| 4.0 | April 1987 | small changes |
+| 5.0 | 1988 | palettes and LZW packing |
+| 6.0 | June 1992 | JPEG and a basic set that every program should read |
+| 6.0 supplements | September 1995, March 2002 | see the technical notes below |
+
+For revision 5.0, the copies linked below are dated 8 August 1988, while Wikipedia says October 1988. PRONOM has one entry, [fmt/353](https://pronom.nationalarchives.gov.uk/fmt/353).
 
 ## What opens it
 
@@ -101,7 +105,6 @@ Not all of these have been checked against the table above.
 Most multi-format image viewers and editors support TIFF to some extent. Applications listed here have been selected arbitrarily.
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
 - [TIFF.js](https://github.com/GPHemsley/tiff-js)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 - [IrfanView](http://www.irfanview.com/)
 - [fixit_tiff (repairs TIFF files, example: broken datetime, wrong tag order and many more errors, also archeological tools included)](http://andreas-romeyke.de/software.html#_fixit_tiff)
 - [checkit_tiff (validates baseline TIFFs against textual rules, incredible fast and very deep analysis)](http://andreas-romeyke.de/software.html#_checkit_tiff)
@@ -289,3 +292,4 @@ None recorded yet.
 - [oiio](https://github.com/AcademySoftwareFoundation/OpenImageIO)
 - [dexvert: `src/format/image/tiff.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/tiff.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 438
+- <https://en.wikipedia.org/wiki/TIFF>

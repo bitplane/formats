@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["versions", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # TIFF-FX
@@ -32,11 +32,12 @@ Not recorded yet.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
+| Version | Date | Source |
 |---|---|---|
-| Tagged Image File Format for Internet Fax (TIFF-FX) | not given | [fmt/156](https://pronom.nationalarchives.gov.uk/fmt/156) |
+| first | March 1998 | [RFC 2301](https://www.rfc-editor.org/rfc/rfc2301) |
+| revised | February 2005 | [RFC 3949](https://www.rfc-editor.org/rfc/rfc3949) |
+
+The profiles are listed below. PRONOM has one entry, [fmt/156](https://pronom.nationalarchives.gov.uk/fmt/156).
 
 ## What opens it
 
@@ -77,7 +78,9 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [TIFF](../t/tiff.md)
+- [TIFF Class F](../t/tiff-class-f.md): the older fax kind, now one of its profiles
+- [JBIG](../j/jbig.md) and [JBIG2](../j/jbig2.md): ways of packing
 
 ## Technical specification
 
@@ -104,3 +107,4 @@ What the ArchiveTeam wiki says:
 - Date: <http://fileformats.archiveteam.org/wiki/TIFF-FX>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/TIFF-FX), CC0
 - [pillow: `src/PIL/TiffImagePlugin.py`](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/TiffImagePlugin.py)
+- <https://www.rfc-editor.org/rfc/rfc3949.txt>

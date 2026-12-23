@@ -6,9 +6,9 @@ kinds: ["fax or scanned page"]
 extensions: ["tif"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "~1993"
-date_basis: "unsourced estimate"
+developers: ["Joe Campbell (Cygnet Technologies)"]
+first_released: "<=1990"
+date_basis: "sourced limit: revised specification of April 1990"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,21 +16,25 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # TIFF Class F (TIFF-F)
 
-No description yet.
+A set of rules for storing faxes as [TIFF](../t/tiff.md) files. Joe Campbell of Cygnet Technologies led the first version.
 
 ## How to recognise it
 
-Not recorded yet.
+A TIFF file with black and white pages of 1728 pixels or more, packed for fax.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | Source |
+|---|---|---|
+| Class F, revised | April 1990 | [specification](https://cool.culturalheritage.org/bytopic/imaging/std/tiff-f.html) |
+| F profile | March 1998 | [RFC 2306](https://www.rfc-editor.org/rfc/rfc2306) |
+| Profile F of [TIFF-FX](../t/tiff-fx.md) | 2005 | [RFC 3949](https://www.rfc-editor.org/rfc/rfc3949) |
 
 ## What opens it
 
@@ -44,7 +48,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/TIFF>
+- [TIFF Class F specification](https://cool.culturalheritage.org/bytopic/imaging/std/tiff-f.html) (1990)
+- [RFC 2306](https://www.rfc-editor.org/rfc/rfc2306): the first formal description (1998)
 
 ## Samples
 
@@ -56,11 +61,13 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [TIFF](../t/tiff.md)
+- [TIFF-FX](../t/tiff-fx.md): includes these files as one of its kinds
+- [CCITT Group 3](../c/ccitt-group-3.md): the packing inside
 
 ## Technical specification
 
-Not written yet.
+The 1990 rules ask for packing 3 (Group 3 fax in one direction), with each line ending on a full byte. The vertical resolution is 98 or 196 dots per inch. Every page needs a page number, also when there is only one.
 
 ## Open questions and notes
 
@@ -68,4 +75,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: <https://cool.culturalheritage.org/bytopic/imaging/std/tiff-f.html>
+- <https://www.rfc-editor.org/rfc/rfc2306.txt>
+- <https://cool.culturalheritage.org/bytopic/imaging/std/tiff-f.html>

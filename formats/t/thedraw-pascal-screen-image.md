@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["text or character art"]
 extensions: ["pas", "imm"]
 mime_types: []
-platforms: ["TheDraw, DOS"]
+platforms: ["DOS"]
 developers: []
 first_released: "~1987"
 date_basis: "unsourced estimate"
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["theDrawPascalScreenImage"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "samples", "reverse engineering"]
 ---
 
 # TheDraw Pascal screen image
 
-No description yet.
+A text screen written out by TheDraw as source code for the Pascal language, so that a program can show it.
 
 ## How to recognise it
 
-Not recorded yet.
+A text file. It gives the width, the depth and the length of the screen, and then a list of numbers.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
@@ -38,28 +38,26 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
-- TrID's definition was made from 10 files
+None recorded yet.
 
 ## Original software
 
-- TheDraw 4.63 (1995); DOS; full program
+- [TheDraw 4.63](https://archive.org/details/thedraw463r) for DOS, on archive.org
 
 ## Related formats
 
-None recorded yet.
+- [TheDraw Save File](../t/thedraw-save-file.md)
+- [TheDraw COM File](../t/thedraw-com-file.md)
 
 ## Technical specification
 
-Not written yet.
+The list holds the bytes of the screen as Pascal numbers. How the bytes are arranged was not checked.
 
 ## Open questions and notes
-
-- Pascal source text: width, depth, length and an array of screen bytes. Easy
-- it can be read once the numbers are parsed, as the bytes should be ordinary text-mode data
 
 ## Sources
 

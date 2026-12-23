@@ -6,7 +6,7 @@ kinds: ["camera raw"]
 extensions: ["tiff", "tif"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["ISO"]
 first_released: "2001"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: ["fdd000073"]
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["versions", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # TIFF/EP
@@ -30,11 +30,7 @@ TIFF tag 37398 ("TIFF/EPStandardID") is present. However, most files containing 
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| Tagged Image File Format for Electronic Photography (TIFF/EP) | not given | [fmt/154](https://pronom.nationalarchives.gov.uk/fmt/154) |
+There is one published version, ISO 12234-2:2001. A draft came out in 1998. PRONOM has one entry, [fmt/154](https://pronom.nationalarchives.gov.uk/fmt/154).
 
 ## What opens it
 
@@ -48,14 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [ISO 12234-2:2001](http://www.iso.org/iso/iso_catalogue/catalogue_tc/catalogue_detail.htm?csnumber=29377) (not free to download)
-- [ISO 12234-2-2001 Draft](https://cdn.standards.iteh.ai/samples/29377/618c99c88aee4ac59072db49d56a89e0/ISO-12234-2-2001.pdf)
-- [ISO/DIS 12234-2](http://www.barrypearson.co.uk/top2009/downloads.htm) - Working draft specification
-- [ISO/DIS 12234-2 1998-11-24 draft](https://web.archive.org/web/20000816203953/http://www.pima.net:80/standards/iso/standards/documents/N4378.pdf)
-
-### More links
-
-- [Wikipedia](https://en.wikipedia.org/wiki/TIFF/EP)
+- [Library of Congress: TIFF/EP](https://www.loc.gov/preservation/digital/formats/fdd/fdd000073.shtml)
 
 ## Samples
 
@@ -67,11 +56,12 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [TIFF](../t/tiff.md)
+- [DNG](../d/dng.md): based on it
 
 ## Technical specification
 
-Not written yet.
+The file has the same header as TIFF. Tag 37398, which every file must have, gives the number of the standard.
 
 ## Open questions and notes
 
@@ -82,4 +72,5 @@ Not written yet.
 
 - Date: <https://www.wikidata.org/wiki/Q7670377>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/TIFF/EP), CC0
-- ::
+- <https://en.wikipedia.org/wiki/TIFF/EP>
+- <https://www.loc.gov/preservation/digital/formats/fdd/fdd000073.shtml>

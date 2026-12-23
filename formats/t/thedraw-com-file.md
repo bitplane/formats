@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["theDrawCOM"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # TheDraw COM File
@@ -70,7 +70,7 @@ Names other tools give it: `TheDraw COM screen save`, `deark: thedraw_com`.
 
 ## Versions and variants
 
-None recorded yet.
+There are types 0, 1 and 2; see above and below. TheDraw 3.20 of April 1989 had the first. Types 1 and 2 came with version 4.00.
 
 ## What opens it
 
@@ -85,7 +85,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - TheDraw - Refer to [TheDraw Save File](../t/thedraw-save-file.md) (v3.20+)
-- [deark](https://entropymine.com/deark/)
 
 (Or just execute the file in a DOS environment.)
 
@@ -110,7 +109,8 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [TheDraw Save File](../t/thedraw-save-file.md)
+- [P-Screen COM Screen](../p/p-screen-com-screen.md): looks a lot like type 0
 
 ## Technical specification
 

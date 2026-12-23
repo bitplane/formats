@@ -62,7 +62,7 @@ None recorded yet.
 
 ## Related formats
 
-- FITS: another file format for astronomy, which the author compares it to. [Its tile packing](../r/rice-fpack-fits-tile-compression.md) has a page here
+- [FITS](../f/flexible-image-transport-system.md): another file format for astronomy, which the author compares it to
 
 ## Technical specification
 

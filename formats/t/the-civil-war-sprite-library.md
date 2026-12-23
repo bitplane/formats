@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["theCivilWarSpriteLibrary"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # The Civil War sprite library
 
-No description yet.
+A set of pictures from the DOS game The Civil War.
 
 ## How to recognise it
 
-Not recorded yet.
+Files start with `SPRT`, then `09 00 30`. From TrID.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
@@ -38,28 +38,25 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
-- TrID's definition was made from 7 files
+None recorded yet.
 
 ## Original software
 
-- Where: archive.org has a DOS item named Civil War, The - Master Players Edition (1996); not confirmed to be the same game
-- Remark: the archive.org game was not confirmed to be the same one
+None confirmed. archive.org has [Civil War, The - Master Players Edition](https://archive.org/details/msdos_Civil_War_The_-_Master_Players_Edition_1996) (1996), which may be a different game.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
 Not written yet.
 
 ## Open questions and notes
-
-- begins with "SPRT"
 
 ## Sources
 

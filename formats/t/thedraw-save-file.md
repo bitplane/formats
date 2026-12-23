@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["text or character art"]
 extensions: ["td", "tdl"]
 mime_types: []
-platforms: []
+platforms: ["DOS"]
 developers: []
 first_released: "1988"
 date_basis: "sourced"
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["theDraw"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["specification"]
 ---
 
 # TheDraw Save File
@@ -42,7 +42,12 @@ Names other tools give it: `TheDraw design`.
 
 ## Versions and variants
 
-None recorded yet.
+| File | Since | Start of the file |
+|---|---|---|
+| `.td` | TheDraw 3.00 | `TheDraw Save File`, then `3.` or `4.` at 24 |
+| `.tdl` | TheDraw 4.60 | `TheDraw Library File` |
+
+From the wiki and TrID.
 
 ## What opens it
 
@@ -68,7 +73,6 @@ Not all of these have been checked against the table above.
   - [TDRAW451.ZIP](http://cd.textfiles.com/nightowl/nopv07/026A/TDRAW451.ZIP) - v4.51
   - [TDRAW463.ZIP](http://cd.textfiles.com/simtel/simtel9703/disk1/DISC1/SCREEN/TDRAW463.ZIP) - v4.63
   - There is a widely-distributed file ([tdraw500.zip](http://cd.textfiles.com/californiacollect/his029/tdraw500.zip)) that claims to be TheDraw v5.00, but it appears to be a hacked copy of v4.01 or v4.30.
-- [abydos](http://snisurset.net/code/abydos/)
 
 ## Documentation
 
@@ -87,7 +91,9 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [TheDraw COM File](../t/thedraw-com-file.md)
+- [TheDraw Pascal screen image](../t/thedraw-pascal-screen-image.md)
+- [ANSI art](../a/ansi-art.md): the same kind of picture
 
 ## Technical specification
 
@@ -102,3 +108,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/TheDraw_Save_File>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/TheDraw_Save_File), CC0
 - [abydos' format list](http://snisurset.net/code/abydos/)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html)

@@ -6,7 +6,7 @@ kinds: ["document, catalogue or container"]
 extensions: ["dat", "idx", "tud", "tux", "tdb", "td4", "tpdb8"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Cerious Software"]
 first_released: "1993"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["reverse engineering"]
 ---
 
 # ThumbsPlus database
@@ -36,7 +36,11 @@ TUX/IDX files start with `ed 3b be ba`.
 
 ## Versions and variants
 
-None recorded yet.
+| Versions | Files | Format |
+|---|---|---|
+| 1.01 | `.dat`, `.idx` | its own |
+| 1.3 to 2.x | `.tud`, `.tux` | the same as before |
+| 3 and later | `.tdb`, `.td4` and others | a database such as Access |
 
 ## What opens it
 
@@ -44,7 +48,7 @@ No open reader for the full picture was found.
 
 | Program | What it does |
 |---|---|
-| deark (versions 1 and 2) | preview only |
+| deark (versions 1 and 2) | takes the small pictures out of `.tud` files; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -58,7 +62,6 @@ Not all of these have been checked against the table above.
 - [ThumbsPlus v2.0e](http://cd.textfiles.com/swextrav8/swextrav8-6/win3/tp1620e.zip)
 - [ThumbsPlus v3.0-S beta 2](http://cd.textfiles.com/cream11/cream11-01/image/tp30sb2.zip)
 - [ThumbsPlus v4.0.2(?)](http://cd.textfiles.com/imagic3pak2/disk3/Image-Viewers/thmpls40_s.exe)
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
@@ -75,16 +78,15 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-- ThumbsPlus (2002); Windows 32-bit; shareware
-- Where: ThumbsPlus (2002) on archive.org
+- [ThumbsPlus](https://archive.org/details/tucows_281092_ThumbsPlus) (2002), shareware for Windows, on archive.org
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+For versions 1 and 2, low byte first. Each small picture has 96x72 pixels and starts with the date and time of the original, the packed length and its name. A byte below 236 is a pixel. Higher bytes start a run: the byte minus 233 is the count, and the next byte is the pixel. After 255, the count has a byte of its own. The 236 colours are fixed and not in the file. The bottom line comes first. From [deark: `modules/misc2.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c).
 
 What the ArchiveTeam wiki says:
 
@@ -97,8 +99,6 @@ Versions 3.x and higher use third-party database formats such as [Access](https:
 Early versions may put the main database files (e.g. "thumbs.tud") in the user's "windows" directory, or in the ThumbsPlus installation directory.
 
 ## Open questions and notes
-
-- Other work: PNGCrushCS open issue #1078 (Thumbnail cache databases (Thumbs.db, thumbcache_*.db, iThmb, ThumbsPlus, ZoomBrowser, Pho)
 
 ## Sources
 

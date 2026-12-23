@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["nam", "dat", "pnm", "pog"]
 mime_types: []
-platforms: []
+platforms: ["Apple II", "DOS", "Windows", "Macintosh"]
 developers: ["Broderbund"]
 first_released: "1984"
 date_basis: "sourced"
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # The Print Shop
@@ -49,9 +49,10 @@ As PRONOM lists them:
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture: printshop (.DAT) and newprintshop (.POG) modules |
+| deark | reads `.dat` and `.pog` clip art |
 | XnView | named in its format list, depth unknown |
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | partial: one raw 88x52 picture per file |
+| PNGCrushCS | reads one 88x52 picture for each file |
+| CiderPress II | reads the Apple II and Apple IIGS clip art and fonts |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -59,19 +60,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 Not all of these have been checked against the table above.
 
-- [deark](https://entropymine.com/deark/)
 - [PSVU](http://cd.textfiles.com/powerpakgold/GRAPHV_E/PSVU.ZIP) - DOS program that displays New Print Shop .POG/.PNM files.
 
 ## Documentation
 
-- [PM_PS_BS.ZIP](http://cd.textfiles.com/powerpakgold/GRAPHV_E/PM_PS_BS.ZIP) → PM-PS-BS.DOC - Has a description of NAM/DAT format
-
-- Notes: NAM/DAT layout described on the wiki and in PM-PS-BS.DOC
-
-### More links
-
-- [The Print Shop](https://en.wikipedia.org/wiki/The_Print_Shop)
-- [History of The Print Shop and PrintMaster](https://casetext.com/case/broderbund-software-inc-v-unison-world)
+- [CiderPress II: Print Shop graphics](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/PrintShop-notes.md): clip art, borders and fonts of the Apple II and IIGS versions
 
 ## Samples
 
@@ -97,7 +90,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+The program first came out in 1984 for the Apple II. Its clip art has 88x52 pixels in black and white, with the first pixel in the highest bit. A set bit is black. When printed, each pixel becomes twice as wide and three times as high. The Apple IIGS version also has clip art in eight colours, stored as three pictures: yellow, then magenta, then cyan.
 
 What the ArchiveTeam wiki says:
 
@@ -176,3 +169,4 @@ None recorded yet.
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 638
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 369
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/PrintShop`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/PrintShop)
+- <https://raw.githubusercontent.com/fadden/CiderPress2/main/FileConv/Gfx/PrintShop-notes.md>

@@ -6,7 +6,7 @@ kinds: ["icon or cursor"]
 extensions: ["ilg", "til"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Keith Ledbetter"]
 first_released: "1993"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["specification", "samples", "reverse engineering"]
 ---
 
 # The Icon Librarian
@@ -32,7 +32,10 @@ TIL: It seems possible to distinguish TIL from [DIB](../b/bmp.md). The file size
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | What it holds |
+|---|---|
+| `.til` | the icons of one library |
+| `.ilg` | the names of all libraries and other data |
 
 ## What opens it
 
@@ -48,7 +51,7 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
@@ -56,12 +59,12 @@ None recorded yet.
 
 ## Original software
 
-- The Icon Librarian 1.1 (1993); Windows 16-bit; shareware
-- Where: v1.1 (1993) on archive.org
+- [The Icon Librarian 1.1](https://archive.org/details/ILIB_11_ZIP) (1993), shareware for Windows, on archive.org
 
 ## Related formats
 
-None recorded yet.
+- [ICO](../i/ico.md)
+- [BMP](../b/bmp.md): the parts of a `.til` file look like a Windows bitmap without its file header
 
 ## Technical specification
 

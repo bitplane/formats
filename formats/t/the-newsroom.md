@@ -3,10 +3,10 @@ id: the-newsroom
 name: "The Newsroom"
 also_known_as: []
 kinds: ["raster"]
-extensions: ["nsr"]
+extensions: ["nsr", "ph", "bn"]
 mime_types: []
-platforms: ["Atari"]
-developers: []
+platforms: ["Apple II", "Commodore 64"]
+developers: ["Springboard"]
 first_released: "~1984"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,28 +16,33 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # The Newsroom
 
-Newsroom is an Atari raster image. It's monochrome and at offset 23 contains ASCII "NEWSROOM".
-Most files use extension .nsr or no extension at all.
+Black and white pictures from The Newsroom, a program by Springboard for making newsletters.
 
 ## How to recognise it
 
-Not recorded yet.
+Sources disagree. The ArchiveTeam wiki says that the text `NEWSROOM` is at 23. PNGCrushCS expects `00 A0` at the start and `00 FF` at 8.
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | What it holds |
+|---|---|
+| `.nsr` | a panel |
+| `.ph` | a photo |
+| `.bn` | a banner |
+
+From PNGCrushCS.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: layout taken from XnView's reader; 1-bit panels, photos and banners; own claims: written files checked with XnView |
+| PNGCrushCS | reads and writes; its layout comes from XnView's reader |
 | XnView | named in its format list, depth unknown |
 
 PNGCrushCS says its layout came from: XnView's converter.
@@ -49,8 +54,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [Rest7 Online Image Converter](http://imageconverter.rest7.com/)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) (unconfirmed)
+- [Rest7 Online Image Converter](https://web.archive.org/web/20151120235307/http://imageconverter.rest7.com/) (archived copy)
 
 ## Documentation
 
@@ -66,15 +70,15 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+This layout comes only from PNGCrushCS, which worked it out from XnView's reader. The header has 10 bytes. The difference between the bytes at 4 and 5 is the height. The difference between those at 6 and 7, plus one, is the width. Both are rounded up to a multiple of 8. The pixels follow, one bit each. A set bit is white.
 
 ## Open questions and notes
 
-None recorded yet.
+- The wiki calls it an Atari format. PNGCrushCS says that the program was for the Apple II and the Commodore 64.
 
 ## Sources
 

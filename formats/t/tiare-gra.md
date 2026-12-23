@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["gra"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "?1993"
-date_basis: "unsourced estimate"
+developers: ["Tiare", "JAST"]
+first_released: "<=1995"
+date_basis: "sourced limit: GARbro lists games of June and September 1995"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,33 +16,33 @@ registry_ids:
   loc: []
   dexvert: ["tiareGRA"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Tiare GRA
 
-No description yet.
+A picture with 16 colours from Japanese games by Tiare and JAST, both of 1995.
 
 ## How to recognise it
 
-Names other tools give it: `image:Tiare.GraFormat`.
+No signature at the start. A text ends with `1A` in the first 48 bytes, and a zero byte ends the header text after that.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded. A bit in the header says whether the file has a palette.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GARbro | decodes the picture: its source unpacks the pixels |
+| GARbro | reads; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [GARbro: `ImageGRA.cs`](https://github.com/morkt/GARbro/blob/master/Legacy/Tiare/ImageGRA.cs)
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+High byte first. After the text come the flags and some bytes that may be skipped, then the width and the height with 16 bits each. A palette of 16 colours follows, with one byte each for red, green and blue. If there is none, GARbro uses a fixed palette. Each pixel has four bits. GARbro unpacks them in the way of the PC-98 `.gra` format.
 
 ## Open questions and notes
 
@@ -66,5 +66,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
-- `sources/p3/garbro/repo/out/Tiare_ImageGRA.cs` (survey file; public link needed) (github.com/morkt/GARbro)
+- Date: <https://github.com/morkt/GARbro/blob/master/Legacy/Tiare/ImageGRA.cs>
+- [GARbro: `ImageGRA.cs`](https://github.com/morkt/GARbro/blob/master/Legacy/Tiare/ImageGRA.cs)

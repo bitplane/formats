@@ -16,8 +16,8 @@ registry_ids:
   loc: ["fdd000072"]
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["versions", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # TIFF/IT
@@ -30,11 +30,14 @@ Not recorded yet.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
+| Standard | Date | What changed |
 |---|---|---|
-| Tagged Image File Format for Image Technology (TIFF/IT) | not given | [fmt/153](https://pronom.nationalarchives.gov.uk/fmt/153) |
+| ANSI IT8.8 | 1993 | first version |
+| ISO 12639:1998 | 1998 | now an ISO standard |
+| ISO 12639:2004 | 2004 | revised |
+| Amendment 1 | 2007 | [JBIG2](../j/jbig2.md) |
+
+PRONOM has one entry, [fmt/153](https://pronom.nationalarchives.gov.uk/fmt/153).
 
 ## What opens it
 
@@ -48,12 +51,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [ISO 12639:2004](http://www.iso.org/iso/catalogue_detail.htm?csnumber=34342) (not free to download)
-- [ISO 12639:2004/Amd 1:2007](http://www.iso.org/iso/catalogue_detail.htm?csnumber=43356) (not free to download)
-
-### More links
-
-- [TIFF/IT : Wikipedia](http://en.wikipedia.org/wiki/Tagged_Image_File_Format#TIFF.2FIT)
+- [Library of Congress: TIFF/IT](https://www.loc.gov/preservation/digital/formats/fdd/fdd000072.shtml)
 
 ## Samples
 
@@ -65,7 +63,8 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [TIFF](../t/tiff.md)
+- [JBIG2](../j/jbig2.md)
 
 ## Technical specification
 
@@ -100,9 +99,11 @@ The name "IT8MP" for code 32897 comes from libtiff, and appears to be an error.
 ## Open questions and notes
 
 - only the uncompressed kinds can work: neither Pillow's nor the tiff crate's compression table has the TIFF/IT line-work and high-resolution codes
+- The Library of Congress page writes the standard's number as 12369. The ISO catalogue links above have 12639.
 
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/TIFF/IT>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/TIFF/IT), CC0
 - [pillow: `src/PIL/TiffImagePlugin.py`](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/TiffImagePlugin.py)
+- <https://www.loc.gov/preservation/digital/formats/fdd/fdd000072.shtml>
