@@ -57,6 +57,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Developing a signature for thumbs.db](https://groups.google.com/forum/#!topic/droid-list/VMRCnzw71gc)
 - [More discussion on identifying thumbs.db](https://groups.google.com/forum/#!msg/droid-list/VMRCnzw71gc/3CO40cUu2vcJ)
 - [Thumbs.db – what are they for and why should I care?](http://digital-archiving.blogspot.co.uk/2017/03/thumbsdb-what-are-they-for-and-why.html)
+- [Forensics Wiki article](https://forensics.wiki/thumbs.db/) (not checked: the site refuses automated readers)
+- [AccessData: Thumbs DB files forensic issues](https://ad-pdf.s3.amazonaws.com/wp.Thumbs_DB_Files.en_us.pdf) (not checked)
 
 ## Samples
 

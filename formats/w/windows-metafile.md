@@ -81,6 +81,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [[MS-WMF]: Windows Metafile Format](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-wmf/4813e7fd-52d0-4f42-965f-228c8b7488d2) - Current version
 - [Windows Metafile Format (wmf) Specification](https://www.loc.gov/preservation/digital/formats/digformatspecs/WindowsMetafileFormat(wmf)Specification.pdf) - Unknown version, 2007
 - [Microsoft Docs: Windows-Format Metafiles](http://msdn.microsoft.com/en-us/library/dd145202%28v=VS.85%29.aspx)
+- [Microsoft support: Windows Metafile Functions & Aldus Placeable Metafiles](http://support.microsoft.com/kb/66949) (not checked)
 
 ### More links
 
