@@ -106,8 +106,8 @@ Names are padded with whatever was left in memory, so read them only up to the f
 | `GRDL` | u32 count, then 108 bytes for each gradient, below |
 | `BTMP` | a bitmap, below |
 | `BMPL` | a list of bitmap fills |
-| `PAGE` | 16-byte name, width and height as doubles, 2 bytes left over **?** |
-| `LAYR` | 16-byte name, two u32, always 0 and 1 in these files |
+| `PAGE` | 16-byte name, width and height as doubles, a byte that is 1 for landscape, and one left over from memory. The width and height are already swapped for landscape. The program accepts a part of another size, and then writes `Page ` over the start of the name |
+| `LAYR` | 16-byte name, u32 state: 0 shown, 1 greyed, 2 hidden; u32 1 if this is the current layer |
 
 The settings end with an `ATTH` part and the same parts that follow it in an object. These seem to be the choices for the next new object **?**
 
@@ -119,16 +119,16 @@ The settings end with an `ATTH` part and the same parts that follow it in an obj
 |---|---|---|
 | 0 | 16 | name, such as `BEZIER.0` |
 | 16 | 4 | type: 1 group, 2 line, 3 ellipse, 4 curve, 5 text, 6 arc, 7 bitmap, 8 rectangle, 9 rectangle with round corners |
-| 20 | 4 | 1 if the path is closed |
+| 20 | 4 | flags: 1 the path is closed; 2 text that was still being typed when the file was saved, often empty; 4 a bitmap with see-through ticked |
 | 24 | 8 | angle in degrees, clockwise, as a double |
 | 32 | 16 | scale across and down, as doubles |
-| 48 | 4 | left over from memory **?** |
+| 48 | 4 | which of the nine handles the program's window measures from, 0 to 8. It does not affect the picture |
 
 The angle and scale have already been applied to the points of a path and to the size of an ellipse or bitmap. Text, ellipses and bitmaps still need the angle, and text also needs the scale. The name shows how an object began: a rectangle that was bent has the type of a curve.
 
 | Part | What it holds |
 |---|---|
-| `TRPN` | u32 count, then x and y as 4-byte floats for each point |
+| `TRPN` | u32 count, then x and y as 4-byte floats for each point. DrawStudio also reads doubles here, which it knows by the size of the part, but no file with them has been seen |
 | `TRPT` | u32 count, then a byte for each corner, below |
 | `SCPN` | u32 1, then two doubles: the radii of an ellipse or arc, or the width and height of a bitmap. The one point in `TRPN` is the centre |
 | `BBOX` | left, top, right and bottom as doubles |
@@ -137,11 +137,20 @@ The angle and scale have already been applied to the points of a path and to the
 
 Fonts are Adobe Type 1, and are not in the file. Text on a curve is saved as one turned text object for each letter.
 
-Each byte in `TRPT` says what follows a corner: 1 is a straight line, 2 a Bézier curve, 3 the end of one part of the shape, such as the outside of a letter with a hole, and 0 the end of it all. A 2 takes three points: the corner and two handles. The others take one. In 8 of 552 paths there is one point more than this, which can be ignored. Fills are even-odd **?**
+Each byte in `TRPT` says what follows a corner: 1 is a straight line, 2 a Bézier curve, 3 the end of one part of the shape, such as the outside of a letter with a hole, and 0 the end of it all. A 2 takes three points: the corner and two handles. The others take one. In 8 of 552 paths there is one point more than this, which can be ignored. Fills are even-odd.
 
 ### Lines and fills
 
-`ATTH` has 24 bytes. The first double is the width of the line. The second is 72 or 0 and is not understood, and neither is the rest.
+`ATTH` has 24 bytes:
+
+| Byte | Size | Meaning |
+|---|---|---|
+| 0 | 8 | width of the line, as a double |
+| 8 | 8 | length of the dash pattern in points, as a double |
+| 16 | 4 | dash pattern: 16 bits, the highest first, each 1/16 of that length. 1 is drawn, and `FFFF` is a solid line |
+| 20 | 4 | how corners are joined: 0 butt, 1 miter, 2 bevel, 3 round. The program's windows do not offer 0 |
+
+The patterns the program offers are `AAAA`, `EEEE`, `8888` and `FF18`, each 72 or 144 points long.
 
 The last letter of these parts is `P` for the pen or `F` for the fill:
 
@@ -151,7 +160,22 @@ The last letter of these parts is `P` for the pen or `F` for the fill:
 | `PATF` | 8×8 pattern in 8 bytes, then two colours of 4 bytes |
 | `GRDP`, `GRDF` | a gradient, below |
 | `BMPP`, `BMPF` | u32 number of a bitmap, u32 1 or 0, then two u32 for its size in dots per inch **?** |
-| `ENDL`, `ENDR` | name of the shape at the left or right end of a line, such as `Round cap` |
+| `ENDL`, `ENDR` | 16-byte name of the shape at the start or end of a line, below. Without one the end is flat |
+
+The shapes for the ends of lines are built into the program, so the file only has their names. Each is a filled path whose line points along x, and the numbers were read from its code. How they grow with the width of the line is not checked yet **?**
+
+| Name | Length | Path |
+|---|---|---|
+| `Round cap` | 1 | (0,-1) curve (0.5,-1) (1,-0.5) (1,0) curve (1,0.5) (0.5,1) (0,1) |
+| `Standard` | 13.5 | (0,-4.5) (13.5,0) (0,4.5) |
+| `Thin` | 13.5 | (0,-3) (13.5,0) (0,3) |
+| `Large` | 10.5 | (0,-6) (10.5,0) (0,6) |
+| `Rnd standard` | 13.5 | (0,-1.5) curve (0.6,-3) (1.5,-4.5) (1.5,-4.5), (13.5,0) (1.5,4.5) curve (1.5,4.5) (0.6,3) (0,1.5) |
+| `Dimension` | 15 | (0,-4.5) (13.5,0) (13.5,-9) (15,-9) (15,9) (13.5,9) (13.5,0) (0,4.5) (0,0) |
+| `Pointer` | 13.5 | (0,-1.5) (-3,-4.5) (13.5,0) (-3,4.5) (0,1.5) |
+| `Straight side` | 6 | (0,-1.5) (-3,-4.5) (1.5,-4.5) (6,0) (1.5,4.5) (-3,4.5) (0,1.5) |
+| `Double standard` | 27 | (0,-4.5) (13.5,0) (13.5,-4.5) (27,0) (13.5,4.5) (13.5,0) (0,4.5) |
+| `Circle` | 4.5 | a circle around (0,0) with a radius of 4.5 |
 
 A gradient in an object has seven u32, then a colour of 4 bytes for each step:
 
@@ -176,7 +200,7 @@ In `GRDL` a gradient has the same values in less space: u8 type, u8 0, u16 angle
 |---|---|---|
 | 0 | 16 | name |
 | 16 | 4 | number, which objects and fills use to refer to it |
-| 20 | 4 | 1 for a palette, 2 for 24-bit colour |
+| 20 | 4 | 0 for one bit a pixel, 1 for 8 bits with a palette, 2 for 24-bit colour |
 | 24 | 8 | width and height |
 | 36 | 4 | dots per inch |
 | 44 | 4 | number of colours in the palette, each 3 bytes |
@@ -184,10 +208,11 @@ In `GRDL` a gradient has the same values in less space: u8 type, u8 0, u16 angle
 ## Open questions and notes
 
 - The parts marked **?** above could be settled by opening changed files in the demo.
-- Which shapes a line can end in, how lines are dashed and how their corners are joined were not found in the files. Nearly all objects have the same values in the rest of `ATTH`, so it probably holds these.
+- Which colour a see-through bitmap leaves out is not known yet.
 
 ## Sources
 
+- The meaning of `ATTH`, `LAYR`, flags, ends of lines and doubles in `TRPN`: the code of DrawStudio Lite 2.0.0, disassembled, and 159 drawings on DiscMaster
 - Date: [the demo](https://aminet.net/package/gfx/edit/DrawStudioNON) on Aminet; its introduction is dated 11 November 1996
 - Layout: the drawings in the [demo](https://aminet.net/package/gfx/edit/DrawStudioNON) and in [DS_picts](https://aminet.net/package/pix/eps/DS_picts), and one from [dexvert's samples](https://sembiance.com/fileFormatSamples/image/drawStudio/), read on 23 December 2026
 - Makers and versions: [readme of the demo](https://aminet.net/package/gfx/edit/DrawStudioFPU) and the readme files of the updates [1.1.0](https://aminet.net/package/gfx/edit/ds101110) and [1.1.1](https://aminet.net/package/gfx/edit/ds101111)
