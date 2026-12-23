@@ -1,10 +1,13 @@
 # Format encyclopedia
 
+Read it at <https://bitplane.github.io/formats/>.
+
 A page for every file format: what it is, how to recognise it, its versions, what opens it, where the
 documents and samples are, and how it works inside. Image formats come first.
 
-- [INDEX.md](INDEX.md) lists every page, oldest first.
-- Pages are in `formats/`, in folders by first letter. The file name is the format's permanent ID.
+- [All formats](all-formats.md) lists every page, oldest first.
+- Pages are in `formats/`, in folders by first letter. The file name is the format's permanent ID, and its
+  address on the site: `formats/i/ilbm.md` is <https://bitplane.github.io/formats/ilbm/>.
 - The block at the top of each page holds the facts scripts use. `needs` says what the page is still missing.
 - `status: draft` means the page was put together from existing lists and nobody has checked it by hand yet.
 

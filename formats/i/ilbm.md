@@ -103,17 +103,17 @@ Not all of these have been checked against the table above.
 
 ## Samples
 
-- ftp://ftp.back2roots.org/pub/amigascne/Gfx/pics/
-- http://cd.textfiles.com/zoom2/graphics/clipart/ ...
-- http://cd.textfiles.com/megamedia1/ .../*.IFF
-- http://cd.textfiles.com/megamedia2/IMAGES/CARS/IFF24/
-- https://samples.libav.org/image-samples/ASH.LBM - a PBM file
-- https://github.com/mtuomi/SecondReality .../*.LBM - PBM files
-- http://www.fileformat.info/format/iff/sample/index.htm
+- <ftp://ftp.back2roots.org/pub/amigascne/Gfx/pics/>
+- <http://cd.textfiles.com/zoom2/graphics/clipart/> ...
+- <http://cd.textfiles.com/megamedia1/> .../*.IFF
+- <http://cd.textfiles.com/megamedia2/IMAGES/CARS/IFF24/>
+- <https://samples.libav.org/image-samples/ASH.LBM> - a PBM file
+- <https://github.com/mtuomi/SecondReality> .../*.LBM - PBM files
+- <http://www.fileformat.info/format/iff/sample/index.htm>
 - [pl_pix.lha](http://aminet.net/misc/sci/pl_pix.lha) → Plan_pix.lha → *.pic (ACBM)
 - [Hardwired1a.lha](ftp://ftp.cs.tu-berlin.de/pub/aminet/pix/art/Hardwired1a.lha) (Extra-Halfbrite)
 - [neworld.iff](http://cd.textfiles.com/crawlycrypt1/tt/iffloadr/neworld.iff) (VDAT)
-- http://cd.textfiles.com/fishandmore/More/Graphics/Pictures/Sham/ (SHAM)
+- <http://cd.textfiles.com/fishandmore/More/Graphics/Pictures/Sham/> (SHAM)
 - [dexvert samples: iffILBM](https://sembiance.com/fileFormatSamples/image/iffILBM/)
 
 ## Original software

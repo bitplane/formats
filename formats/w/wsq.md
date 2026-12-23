@@ -48,7 +48,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ### More links
 
-- [FBI Fingerprint Format](https://web.archive.org/web/20130528173051/http://oreilly.com/www/centers/gff/formats/fbi/index.htm) (from archive.org)
+- [FBI Fingerprint Format](https://web.archive.org/web/20130528173051/<http://oreilly.com/www/centers/gff/formats/fbi/index.htm)> (from archive.org)
 - [Wikipedia article](https://en.wikipedia.org/wiki/Wavelet_Scalar_Quantization)
 
 ## Samples

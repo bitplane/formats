@@ -1,0 +1,11 @@
+title: Format encyclopedia
+description: A page for every file format
+url: https://bitplane.github.io
+baseurl: /formats
+permalink: pretty
+exclude: [tools]
+
+# formats/i/ilbm.md is published as /formats/ilbm/, so an address never depends on the folder
+defaults:
+  - scope: {path: formats}
+    values: {permalink: "/:basename/"}

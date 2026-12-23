@@ -56,7 +56,7 @@ Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor) (thumbnail only)
 - [XnView](https://fileformats.archiveteam.org/wiki/XnView) can display the thumbnail image inside a .mix file
-- [Microsoft Digital Image Starter 2006](https://web.archive.org/web/20100222220057/http://download.microsoft.com/download/7/c/1/7c156099-eb1e-4046-9c38-b5eef806f0bc/DigitalImageStarter06.exe)
+- [Microsoft Digital Image Starter 2006](https://web.archive.org/web/20100222220057/<http://download.microsoft.com/download/7/c/1/7c156099-eb1e-4046-9c38-b5eef806f0bc/DigitalImageStarter06.exe)>
 
 ## Documentation
 

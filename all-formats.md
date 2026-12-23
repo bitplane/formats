@@ -1,4 +1,4 @@
-# Index
+# All formats
 
 20 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 

@@ -68,7 +68,7 @@ Not all of these have been checked against the table above.
 
 ## Samples
 
-- http://www.zimmers.net/anonftp/pub/cbm/c64/graphics/pictures/PrintFox/
+- <http://www.zimmers.net/anonftp/pub/cbm/c64/graphics/pictures/PrintFox/>
 - [dexvert samples: printfox](https://sembiance.com/fileFormatSamples/image/printfox/)
 
 ## Original software

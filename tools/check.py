@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check every page and rebuild INDEX.md.
+"""Check every page and rebuild all-formats.md.
 
 Reports missing fields, IDs that don't match the file name, and links to pages
 that don't exist. Needs PyYAML.
@@ -28,6 +28,7 @@ for f in sorted((ROOT / "formats").glob("*/*.md")):
     if FIELDS - set(d): problems.append(f"{where}: missing {sorted(FIELDS - set(d))}")
     if str(d.get("id")) != f.stem: problems.append(f"{where}: id is {d.get('id')}")
     if [s for s in SECTIONS if f"\n## {s}\n" not in text]: problems.append(f"{where}: missing section")
+    if re.search(r"\{\{|\{%", text): problems.append(f"{where}: {{{{ or {{% would be run as code by the site builder")
     if re.search(r"^(\{\{|\}\}|\|\w[\w ]*=)", text, re.M): problems.append(f"{where}: leftover wiki markup")
     for link in re.findall(r"\]\((\.\./[^)\s]+\.md)", text):
         if not (f.parent / link).exists(): problems.append(f"{where}: broken link {link}")
@@ -38,13 +39,13 @@ def year(d):
     return int(m[0]) if m else 9999
 
 cell = lambda x: str(x).replace("|", "\\|")
-out = ["# Index", "", f"{len(pages)} formats, oldest first. Built by `tools/check.py`; don't edit by hand.", "",
+out = ["# All formats", "", f"{len(pages)} formats, oldest first. Built by `tools/check.py`; don't edit by hand.", "",
        "| Year | Format | Extensions | Kind | Opened by |", "|---|---|---|---|---|"]
 for d, where in sorted(pages, key=lambda p: (year(p[0]), p[0]["name"].lower())):
     out.append("| " + " | ".join(cell(x) for x in (d["first_released"], f"[{d['name']}]({where})", " ".join(map(str, d["extensions"])), ", ".join(d["kinds"]), d["opened_by"])) + " |")
 other = sorted((a, d["name"], w) for d, w in pages for a in d["also_known_as"])
 if other: out += ["", "## Other names", ""] + [f"- {a}: see [{n}]({w})" for a, n, w in other]
-(ROOT / "INDEX.md").write_text("\n".join(out) + "\n")
+(ROOT / "all-formats.md").write_text("\n".join(out) + "\n")
 
 print(f"{len(pages)} pages, {len(problems)} problems")
 print("needs:", dict(collections.Counter(n for d, _ in pages for n in d["needs"]).most_common()))

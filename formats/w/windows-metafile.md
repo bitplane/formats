@@ -92,12 +92,12 @@ Not all of these have been checked against the table above.
 - [Microsoft Windows Metafile File Format Summary](https://www.fileformat.info/format/wmf/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats).
 - [Microsoft support: Windows Metafile Functions & Aldus Placeable Metafiles](http://support.microsoft.com/kb/66949)
 - [MSDN: WmfPlaceableFileHeader structure](http://msdn.microsoft.com/en-us/library/windows/desktop/ms534075%28v=vs.85%29.aspx)
-- http://wvware.sourceforge.net/caolan/ora-wmf.html
+- <http://wvware.sourceforge.net/caolan/ora-wmf.html>
 
 ## Samples
 
-- http://cd.textfiles.com/10000gp2/COLORWMF/
-- http://cd.textfiles.com/cdreview/cdreview66/MULTIM/MEDI8OR/CLIPART/PICTURES/
+- <http://cd.textfiles.com/10000gp2/COLORWMF/>
+- <http://cd.textfiles.com/cdreview/cdreview66/MULTIM/MEDI8OR/CLIPART/PICTURES/>
 - [dexvert samples: wmf](https://sembiance.com/fileFormatSamples/image/wmf/)
 
 ## Original software
