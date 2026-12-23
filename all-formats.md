@@ -384,6 +384,7 @@
 | <=1989 | [Dali](formats/d/dali.md) | sd0 sd1 sd2 hpk lpk mpk | raster | open tool |
 | 1989 | [DeluxePaint Animation ANM](formats/d/deluxepaint-animation-anm.md) | anm | animation | open tool |
 | 1989 | [Drafix Windows CAD](formats/d/drafix-windows-cad.md) | cad slb | vector | closed program only |
+| <=1989 | [DraftChoice](formats/d/draftchoice.md) | dch dcw sym | vector | AI-written decoder only |
 | 1989 | [FBM image](formats/f/fbm-image.md) | fbm cbm | raster | open tool |
 | ~1989 | [Flexible Line Interpretation](formats/f/flexible-line-interpretation.md) | fli srf | raster | open tool |
 | 1989 | [FLI / FLC (Autodesk Animator)](formats/f/fli-flc.md) | fli flc | animation | library |
@@ -608,7 +609,6 @@
 | <=1991 | [DCT (Crash Barrier)](formats/d/dct-crash-barrier.md) | dct | raster | nothing found |
 | ?1991 | [DeskPic](formats/d/deskpic.md) | gfb | raster | open tool |
 | ~1991 | [DR2D](formats/d/dr2d.md) | dr2d | vector | open tool |
-| <=1991 | [DraftChoice](formats/d/draftchoice.md) | dch | vector | AI-written decoder only |
 | 1991 | [DRAWX Vector Graphics](formats/d/drawx-vector-graphics.md) | vec | vector | open tool |
 | 1991 | [ECI Graphic Editor](formats/e/eci-graphic-editor.md) | eci ecp | raster | open tool |
 | ~1991 | [ExpertDraw drawing](formats/e/expertdraw-drawing.md) |  | vector | nothing found |

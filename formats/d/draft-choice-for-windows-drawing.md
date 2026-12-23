@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Related formats
 
-- [DraftChoice](../d/draftchoice.md): the DOS program's format, which is different
+- [DraftChoice](../d/draftchoice.md): the DOS program's format. **Some `.dcw` files are in that format**, with a Windows font in the settings. They start with `00 00`, not with `0E`
 
 ## Technical specification
 
@@ -58,7 +58,7 @@ Not written yet.
 
 ## Open questions and notes
 
-Not the same as the DOS version's `.dch`.
+The start is built like that of a DOS drawing by program 2.15: a length byte, a name and `1A`. After its name, the DOS file goes on in the layout of the older ones. Whether this format does the same is not known, as no file was looked at.
 
 ## Sources
 
