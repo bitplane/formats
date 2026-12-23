@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["graffle"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["macOS", "iOS"]
+developers: ["The Omni Group"]
 first_released: "2001"
 date_basis: "sourced"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["versions", "specification", "samples", "reverse engineering"]
 ---
 
 # OmniGraffle
 
-No description yet.
+Diagrams and charts from OmniGraffle, a drawing program for the Mac by The Omni Group.
 
 ## How to recognise it
 
@@ -34,17 +34,16 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
-
 | Program | What it does |
 |---|---|
-| graffle2svg (open source, old) | partial: SVG from plain files; does not handle zipped files with images; read from a search listing, since the project page needs JavaScript |
+| OmniGraffle | the owner's own program |
+| graffle2svg (open source, old) | turns plain files into SVG, but not zipped files with pictures |
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+The line about graffle2svg comes from a list of search results, because its page needs JavaScript. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/OmniGraffle>
+None found from the maker.
 
 ## Samples
 
@@ -60,12 +59,11 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Not written. No description was found.
 
 ## Open questions and notes
 
-- the tools found write or repair exports
-- none reads .graffle
+- Looked at The Omni Group's support site and at Wikipedia, and found no description of the file.
 
 ## Sources
 

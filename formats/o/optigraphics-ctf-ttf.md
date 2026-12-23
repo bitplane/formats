@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "documentation", "specification", "samples"]
 ---
 
 # Optigraphics CTF / TTF
 
-No description yet.
+Scanned pages or drawings. The name comes from XnView's format list, which has two kinds: Optigraphics (`.ctf`) and Optigraphics Tiled (`.ttf`). Nothing was found about the maker.
 
 ## How to recognise it
 
-Not recorded yet.
+It is probably a [TIFF](../t/tiff.md) file with another extension, see below. TrueType fonts also use `.ttf`.
 
 ## Versions and variants
 
@@ -36,16 +36,14 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: layout from: XnView's converter; a TIFF under another extension: XnView is reported to use its TIFF reader for .ctf and for the tiled kind, so other TIFF readers should open it too; no real file seen |
-| XnView | named in its format list, depth unknown |
-
-PNGCrushCS says its layout came from: XnView's converter.
+| XnView | in its format list |
+| PNGCrushCS | reads `.ctf` as an ordinary TIFF file |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found.
 
 ## Samples
 
@@ -57,11 +55,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [TIFF](../t/tiff.md): probably the same thing
 
 ## Technical specification
 
-Not written yet.
+PNGCrushCS's source says that XnView uses its TIFF reader for both kinds. If that is right, other TIFF readers can open the files too. No other source was found.
 
 ## Open questions and notes
 

@@ -732,7 +732,7 @@
 | ~1992 | [NIFF (Navy Image File Format)](formats/n/niff-navy-image-file-format.md) | nif ct3 | raster | nothing found |
 | ?1992 | [Nova AEX](formats/n/nova-aex.md) | aex | raster | nothing found |
 | ~1992 | [Olicom Fax](formats/o/olicom-fax.md) | ofx | fax or scanned page | closed program only |
-| ~1992 | [OS/2 2.x BMP (Huffman 1D, RLE24)](formats/o/os-2-2-x-bmp.md) | bmp | raster | open tool |
+| 1992 | [OS/2 2.x BMP (Huffman 1D, RLE24)](formats/o/os-2-2-x-bmp.md) | bmp | raster | open tool |
 | ~1992 | [PabloPaint](formats/p/pablopaint.md) | pa3 ppp | raster | open tool |
 | ~1992 | [Painter paper grain](formats/p/painter-paper-grain.md) | pap | texture | nothing found |
 | <=1992 | [PDL (Trionum)](formats/p/pdl-trionum.md) | pdl | vector | nothing found |
@@ -1446,7 +1446,6 @@
 | ~2003 | [Meteosat Second Generation native](formats/m/meteosat-second-generation-native.md) | nat | scientific or geospatial | open tool |
 | ~2003 | [MMS Composer MCF](formats/m/mms-composer-mcf.md) | mcf | document, catalogue or container | nothing found |
 | 2003 | [NIfTI-1](formats/n/nifti-1.md) | nii nii.gz hdr img | scientific or geospatial | open tool |
-| ~2003 | [OME-XML](formats/o/ome-xml.md) | ome | scientific or geospatial | open tool |
 | 2003 | [OpenEXR](formats/o/openexr.md) | exr | raster | library |
 | 2003 | [Pentax PEF](formats/p/pentax-pef.md) | pef ptx | camera raw | library |
 | 2003 | [PFS (Portable Floatmap Stream)](formats/p/pfs-portable-floatmap-stream.md) |  | raster | open tool |
@@ -1505,6 +1504,7 @@
 | 2005 | [JPEG-HDR](formats/j/jpeg-hdr.md) | jpg jpeg | raster | library |
 | ~2005 | [NPZ (Npic)](formats/n/npz-npic.md) | npz | scientific or geospatial | open tool |
 | 2005 | [OME-TIFF](formats/o/ome-tiff.md) | ome.tiff | scientific or geospatial | library |
+| <=2005 | [OME-XML](formats/o/ome-xml.md) | ome | scientific or geospatial | open tool |
 | 2005 | [OpenDocument Drawing](formats/o/opendocument-drawing.md) | odg fodg otg | vector | library |
 | >=2005 | [PlayStation GIM (PSP / PS3)](formats/p/playstation-gim.md) | gim | texture | open tool |
 | ~2005 | [PNG Plus](formats/p/png-plus.md) | png | raster | nothing found |
@@ -1990,6 +1990,7 @@
 - EOSAT Fast Format: see [Landsat FAST-L7A](formats/l/landsat-fast-l7a.md)
 - EPA: see [Award BIOS logo](formats/a/award-bios-logo.md)
 - ESO8: see [Atari ST Arabesque](formats/a/atari-st-arabesque.md)
+- EXR: see [OpenEXR](formats/o/openexr.md)
 - EnvisionPC map: see [Atari 8-bit EnvisionPC](formats/a/atari-8-bit-envisionpc.md)
 - Escher: see [Microsoft Office Drawing](formats/m/microsoft-office-drawing.md)
 - Esko ArtPro: see [ArtPro](formats/a/artpro.md)
@@ -2162,6 +2163,7 @@
 - Nearly Raw Raster Data: see [NRRD](formats/n/nrrd.md)
 - NetFax: see [OAZ Fax (NetFax)](formats/o/oaz-fax.md)
 - Network Common Data Form: see [netCDF](formats/n/netcdf.md)
+- NewGRF: see [OpenTTD GRF sprites](formats/o/openttd-grf-sprites.md)
 - NewIcon: see [NewIcons](formats/n/newicons.md)
 - Next Layer 2: see [NXI](formats/n/nxi.md)
 - Nikon Electronic Format: see [Nikon NEF](formats/n/nikon-nef.md)
@@ -2176,6 +2178,7 @@
 - ODF: see [Atari 8-bit OD Font Editor](formats/a/atari-8-bit-od-font-editor.md)
 - OIB: see [Olympus FluoView Image](formats/o/olympus-fluoview-image.md)
 - OIF: see [Olympus FluoView Image](formats/o/olympus-fluoview-image.md)
+- ORA: see [OpenRaster](formats/o/openraster.md)
 - Object Bank: see [AMOS Sprite Bank](formats/a/amos-sprite-bank.md)
 - OfficeArt: see [Microsoft Office Drawing](formats/m/microsoft-office-drawing.md)
 - Olympus Raw Format: see [Olympus ORF](formats/o/olympus-orf.md)

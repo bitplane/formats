@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["lgo"]
 mime_types: []
 platforms: ["OS/2"]
-developers: []
+developers: ["IBM"]
 first_released: "1994"
 date_basis: "sourced"
 registry_ids:
@@ -16,47 +16,43 @@ registry_ids:
   loc: []
   dexvert: ["os2BootLogo"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # OS/2 Boot Logo
 
-OS/2 Boot Logo is a compressed raster graphics format used for the logo shown when OS/2 Warp operating systems boot. Images are 640×400 (Warp 3), or 640×480 (Warp 4), with 16 colors.
-
-The file used by the operating system is named "OS2LOGO", with no filename extension. Inactive logo files are conventionally given the extension .lgo.
+The picture that OS/2 Warp shows while it starts. It has 16 colours. The system's own file is called `OS2LOGO` and has no extension.
 
 ## How to recognise it
+
+There is no signature. The extension is `.lgo` for files that are not in use.
 
 Names other tools give it: `deark: os2bootlogo`.
 
 ## Versions and variants
 
-None recorded yet.
+| System | Size | Source |
+|---|---|---|
+| OS/2 Warp 3 | 640×400 | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/OS/2_Boot_Logo) |
+| OS/2 Warp 4 | 640×480 | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/OS/2_Boot_Logo) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture: unpacks each colour plane and writes the picture |
+| deark | decodes the picture |
+| [PMView Pro](https://pmview-pro.en.softonic.com/) | listed by the ArchiveTeam wiki |
+| [PrepLogo](http://cd.textfiles.com/hobbesos29804/disk2/WPSUTIL/PLOGO100.ZIP) (OS/2) | writes only |
+| MAKELOGO (OS/2) | writes only; on IBM's Developer Connection CDs |
+| [GBM](http://heikon.home.tlink.de/) and [BMP2LOGO](http://cd.textfiles.com/hobbesos29804/disk1/GRAPHICS/BMP2LOGO.ZIP) | write only, and need MAKELOGO |
+| [lgoproc](https://kannegieser.net/veit/programm/index_e.htm) | listed by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [PMView Pro](https://pmview-pro.en.softonic.com/)
-- [PrepLogo](http://cd.textfiles.com/hobbesos29804/disk2/WPSUTIL/PLOGO100.ZIP) (OS/2 software; write-only)
-- MAKELOGO - A utility on the IBM OS/2 Developer Connection CDs, which can create a logo file from raw bitmap files
-- [GBM](http://heikon.home.tlink.de/) → GBMLOGO (write-only; requires MAKELOGO)
-- [BMP2LOGO.ZIP](http://cd.textfiles.com/hobbesos29804/disk1/GRAPHICS/BMP2LOGO.ZIP) (OS/2 software; write-only; requires MAKELOGO)
-- <https://kannegieser.net/veit/programm/index_e.htm> → lgoproc
-- [deark](https://entropymine.com/deark/)
-
 ## Documentation
 
-None found yet.
+None found from IBM. The ArchiveTeam wiki has a description.
 
 ## Samples
 
@@ -72,23 +68,13 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [LSS16](../l/lss16.md): the start picture of another boot program, also with 16 colours
 
 ## Technical specification
 
-Not written yet.
+The file begins with eight numbers of 4 bytes: the place and the length of each of the four colour planes. Every plane is packed with EXEPACK2, which OS/2 also uses for programs.
 
-What the ArchiveTeam wiki says:
-
-### Format details
-
-The image data is separated into four bit-planes, each of which is compressed with the [EXEPACK2](https://fileformats.archiveteam.org/wiki/EXEPACK2) scheme.
-
-The file begins with a 32-byte header of 8 four-byte integers: the file offset of plane 0, the length of plane 0, the offset of plane 1, the length of plane 1, and so on.
-
-This is the VGA palette used by GBM:
- #000000,#000080,#008000,#008080,#800000,#800080,#808000,#808080,
- #cccccc,#0000ff,#00ff00,#00ffff,#ff0000,#ff00ff,#ffff00,#ffffff
+There is no palette in the file. The program GBM uses these colours: `000000`, `000080`, `008000`, `008080`, `800000`, `800080`, `808000`, `808080`, `CCCCCC`, `0000FF`, `00FF00`, `00FFFF`, `FF0000`, `FF00FF`, `FFFF00`, `FFFFFF`.
 
 ## Open questions and notes
 

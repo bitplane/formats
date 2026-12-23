@@ -1,7 +1,7 @@
 ---
 id: openraster
 name: "OpenRaster"
-also_known_as: []
+also_known_as: ["ORA"]
 kinds: ["raster"]
 extensions: ["ora"]
 mime_types: ["image/openraster"]
@@ -16,55 +16,39 @@ registry_ids:
   loc: []
   dexvert: ["ora"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # OpenRaster
 
-OpenRaster is a file format for layered raster images. It is designed to be an open alternative to Photoshop's [PSD](../p/psd.md) format, and similar formats used by graphics editors. It uses [ZIP](https://fileformats.archiveteam.org/wiki/ZIP) as a container format.
+Pictures with layers, meant for moving work between painting programs. It was proposed in 2006 by Boudewijn Rempt and Cyrille Berger as an open alternative to Photoshop's [PSD](../p/psd.md).
 
 ## How to recognise it
 
-One of the files in the ZIP container is named "`mimetype`", and its contents are the ASCII string "`image/openraster`". Ideally, that's the first file in the container, and it's stored without compression.
+A ZIP file. The first file inside must be called `mimetype`, unpacked, with the text `image/openraster`. The extension is `.ora`.
 
 Names other tools give it: `OpenRaster Image Format`, `OpenRaster bitmap`, `image/openraster`.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| OpenRaster Image Format | not given | [fmt/998](https://pronom.nationalarchives.gov.uk/fmt/998) |
+The specification on the website is version 0.0.6, dated 2018. PRONOM has one entry without a version, [fmt/998](https://pronom.nationalarchives.gov.uk/fmt/998).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ImageMagick | reads, with conditions |
-| image-extras | reads |
-| deark | decodes the picture |
-| GIMP | separate converter |
+| Krita, GIMP, MyPaint, Scribus | support it, according to the specification's website |
+| ImageMagick | reads the finished picture, not the layers |
+| image-extras | reads the finished picture, not the layers |
+| deark | takes out the pictures inside |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Krita](../k/krita.md)
-- [GIMP](https://fileformats.archiveteam.org/wiki/GIMP)
-
 ## Documentation
 
-- [OpenRaster Specification](https://www.openraster.org/)
-- [Draft OpenRaster Specification](http://www.freedesktop.org/wiki/Specifications/OpenRaster/Draft/)
-
-### More links
-
-- [Wikipedia article](https://en.wikipedia.org/wiki/OpenRaster)
-- <http://www.freedesktop.org/wiki/Specifications/OpenRaster/>
+- [OpenRaster specification](https://www.openraster.org/)
+- [Wikipedia: OpenRaster](https://en.wikipedia.org/wiki/OpenRaster)
 
 ## Samples
 
@@ -77,16 +61,24 @@ None recorded yet.
 
 ## Related formats
 
-- [XML](https://fileformats.archiveteam.org/wiki/XML) - Used by some of the internal files
-- [PNG](../p/png.md) - Used by some of the internal files
+- [PNG](../p/png.md): the layers inside
+- [Krita](../k/krita.md): the format of one of the programs
 
 ## Technical specification
 
-Not written yet.
+The ZIP file has:
+
+| File | What it is |
+|---|---|
+| `mimetype` | the kind of file |
+| `stack.xml` | the list of layers, with their places and how they are mixed |
+| `data/` | the layers, as PNG files |
+| `Thumbnails/thumbnail.png` | a small copy, at most 256×256 |
+| `mergedimage.png` | the finished picture |
 
 ## Open questions and notes
 
-- both read the flattened mergedimage.png inside, not the layers
+None recorded yet.
 
 ## Sources
 
@@ -95,3 +87,5 @@ Not written yet.
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 1309
 - [dexvert: `src/format/image/ora.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/ora.js)
 - [im: `coders/ora.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/ora.c)
+- <https://www.openraster.org/>
+- <https://www.openraster.org/baseline/file-layout-spec.html>

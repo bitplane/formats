@@ -16,50 +16,42 @@ registry_ids:
   loc: []
   dexvert: ["hrs"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Oric HIRES screen
 
-Oric HIRES screen format refers to certain files containing graphics for the Oric 8-bit home computer system. The Oric's HIRES screen mode is 240×200 pixels, 8 colors.
+A full screen from the Oric, a home computer from 1983. It has 240×200 pixels and 8 colours.
 
 ## How to recognise it
 
-Raw files are (usually?) 8000 bytes in size.
-
-TAP graphics files start with a variable number of 0x16 bytes, then 0x24. The next 8 or 9 bytes can probably help identify the format; one possibility is `00 ff 80 00 bf 3f a0 00`.
-
-See also [TAP (Oric)](https://fileformats.archiveteam.org/wiki/TAP_(Oric)).
+The screen itself has 8,000 bytes and no signature. Many files put a tape header first. It begins with three or more bytes `16`, and then `24`. The extensions are `.hrs`, `.hir` and `.tap`.
 
 Names other tools give it: `Oric Tape Image`, `Hires Oric :otap:`.
 
 ## Versions and variants
 
-None recorded yet.
+| Kind | Extension in XnView | Source |
+|---|---|---|
+| only the screen | `.hir` | [NConvert](https://www.xnview.com/en/nconvert/) |
+| with a tape header | `.tap` | [NConvert](https://www.xnview.com/en/nconvert/) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: 8,000-byte screens with a tape header or without |
-| XnView | named in its format list, depth unknown |
+| RECOIL | decodes the picture, with or without a tape header |
+| XnView | in its format list |
+| [libpipi](http://caca.zoy.org/wiki/libpipi/oric) | reads and writes `.tap` |
+| [PictConv](https://osdk.org/index.php?page=documentation&subpage=pictconv) | listed by the ArchiveTeam wiki. The site does not allow automatic visits, so the link was not checked. |
+| [img2oric](http://caca.zoy.org/browser/www/img2oric/img2oric.c?rev=2847) (C) | writes only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) - Supports TAP and raw format. Raw files must have an extension of ".hir".
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL) - Supports raw format (.hrs or .hir). (It's unclear if it supports TAP.)
-- [PictConv](https://osdk.org/index.php?page=documentation&subpage=pictconv)
-- [img2oric](http://caca.zoy.org/browser/www/img2oric/img2oric.c?rev=2847) (write-only)
-- <http://caca.zoy.org/wiki/libpipi/oric>
-
 ## Documentation
 
-None found yet.
+- [Oric graphics in libpipi](http://caca.zoy.org/wiki/libpipi/oric), Caca Labs: how the colours work
 
 ## Samples
 
@@ -74,28 +66,17 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Oric font](../o/oric-font.md)
 
 ## Technical specification
 
-Not written yet.
+Every row has 40 bytes, and a byte is 6 pixels. In a group of six there can be only two colours, the ink and the background. A byte can also change the ink or the background for the rest of the row, and then its own six pixels show only the background. The highest bit turns the colours into their opposites.
 
-What the ArchiveTeam wiki says:
-
-### TAP format
-
-HIRES files may be "raw", with no header, or they may use a profile of Oric's [TAP (tape image)](https://fileformats.archiveteam.org/wiki/TAP_(Oric)) format as a container.
-
-### Format details
-
-Attention is called to this "probable bug" in some versions of img2oric:
-- <http://caca.zoy.org/changeset/2847>
-
-This may have resulted in some bad TAP graphics files in the wild ([example](http://caca.zoy.org/raw-attachment/wiki/libpipi/oric/output.tap)).
+The tape header has a few fixed bytes, the first and last address of the data, and a name that ends with a zero.
 
 ## Open questions and notes
 
-None recorded yet.
+- Some versions of img2oric had a [probable bug](http://caca.zoy.org/changeset/2847), so there may be bad `.tap` files, such as [this one](http://caca.zoy.org/raw-attachment/wiki/libpipi/oric/output.tap).
 
 ## Sources
 
@@ -103,3 +84,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Oric_HIRES_screen), CC0
 - [recoil: `recoil.fu` line 5751](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L5751)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 312
+- <http://caca.zoy.org/wiki/libpipi/oric>

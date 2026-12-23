@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["ome.tiff"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Open Microscopy Environment"]
 first_released: "2005"
 date_basis: "sourced"
 registry_ids:
@@ -16,46 +16,39 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # OME-TIFF
 
-No description yet.
+A TIFF file for microscope pictures, with a description in OME-XML inside. The description says what each picture in the file is: which depth, time and colour, and how it was taken. It comes from the Open Microscopy Environment (OME), a group that makes open tools for microscopy.
 
 ## How to recognise it
 
-The file extension is .ome.tif or .ome.tiff and the MIME Type is xxxxx.
+The usual extensions are `.ome.tif` and `.ome.tiff`. Files in [BigTIFF](../b/bigtiff.md) may also use `.ome.tf2`, `.ome.tf8` or `.ome.btf`. The file is an ordinary TIFF file whose first picture has OME-XML text in the tag ImageDescription (270).
 
 ## Versions and variants
 
-None recorded yet.
+The layout has stayed the same, and the OME-XML inside has versions. See [OME-XML](../o/ome-xml.md).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow | only as a TIFF file; extra data may be ignored |
-| ImageMagick | only as a TIFF file; extra data may be ignored |
-| image-rs | only as a TIFF file; extra data may be ignored |
-| Bio-Formats | decodes the picture |
+| Bio-Formats (Java) | the owner's own library; reads and writes |
+| Pillow, ImageMagick, image-rs | open it as an ordinary TIFF file and may ignore the description |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-The file format can be created, read and manipulated using the [Bio-Formats Library](http://www.openmicroscopy.org/site/products/bio-formats) and the [OMERO Server](http://www.openmicroscopy.org/site/support/omero).
-
 ## Documentation
 
-None found yet.
+- [OME-TIFF specification](https://ome-model.readthedocs.io/en/stable/ome-tiff/specification.html), OME
+- [Bio-Formats format table](https://bio-formats.readthedocs.io/en/stable/supported-formats.html)
 
 ## Samples
 
-Some sample [OME-TIFF files](http://www.openmicroscopy.org/site/support/ome-model/ome-tiff/data.html) are available.
+Some sample [OME-TIFF files](http://www.openmicroscopy.org/site/support/ome-model/ome-tiff/data.html) ([archived copy](https://web.archive.org/web/20170626225745/http://www.openmicroscopy.org/site/support/ome-model/ome-tiff/data.html)) are available.
 
 ## Original software
 
@@ -63,21 +56,13 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [TIFF](../t/tiff.md), [BigTIFF](../b/bigtiff.md): the file itself
+- [OME-XML](../o/ome-xml.md): the description inside
+- [OME-Zarr](../o/ome-zarr-ngff.md): a newer format from the same group
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### General description
-
-This page describes the OME-TIFF file format, created by the Open Microscopy Environment Consortium to combine the strengths of [OME-XML](https://fileformats.archiveteam.org/wiki/OME-XML) and [TIFF](../t/tiff.md). The format is described at the [OME-TIFF page](http://www.openmicroscopy.org/site/support/ome-model/ome-tiff/), where there is also a link to the specification.
-
-### Other information
-
-NA
+The description must be UTF-8 text. Its `TiffData` parts say which picture in the TIFF file belongs to which depth, colour and time. The pixels are stored as in any TIFF file. One set of pictures may be spread over several files.
 
 ## Open questions and notes
 
@@ -88,3 +73,4 @@ None recorded yet.
 - Date: <https://en.wikipedia.org/wiki/Open_Microscopy_Environment>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/OME-TIFF), CC0
 - [Bio-Formats format table](https://bio-formats.readthedocs.io/en/stable/supported-formats.html)
+- <https://ome-model.readthedocs.io/en/stable/ome-tiff/specification.html>

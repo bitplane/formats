@@ -54,7 +54,7 @@ No program that opens it by itself was found. dexvert only recognises it.
 
 ## Original software
 
-- [Actor 3.x](https://winworldpc.com/product/actor/3x) and [Actor 4.1](https://winworldpc.com/product/actor/41), the programming language. Whether ObjectGraphics is included was not checked.
+- [Actor 3.x](https://winworldpc.com/product/actor/3x) and [Actor 4.1](https://winworldpc.com/product/actor/41) ([archived copy](https://web.archive.org/web/20210510081204/https://winworldpc.com/product/actor/41)), the programming language. Whether ObjectGraphics is included was not checked.
 - [TribalDraw](http://cd.textfiles.com/cica/cica9404/WIN3/DESKTOP/TRIBALDR.ZIP) and [JurassicCad](http://cd.textfiles.com/cream02/WINDOWS/JURRCAD1.ZIP), drawing programs that may use it, according to the wiki
 
 ## Related formats

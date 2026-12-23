@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "documentation", "specification", "samples"]
 ---
 
 # Optocat ABS
 
-No description yet.
+Pictures from Optocat, which is scanner software by Breuckmann according to PNGCrushCS.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins with `II` or `MM`, which gives the byte order. The extension is `.abs`.
 
 ## Versions and variants
 
@@ -36,16 +36,14 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: layout from: not stated; uncompressed RGB rows; own claims: written files checked with XnView |
-| XnView | named in its format list, depth unknown |
-
-PNGCrushCS says its layout came from: not stated.
+| XnView | in its format list |
+| PNGCrushCS | reads and writes pictures with red, green and blue; its source says that they were checked with XnView |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found.
 
 ## Samples
 
@@ -61,7 +59,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Only PNGCrushCS describes it. After the byte order come 2-byte numbers, among them the place of the pixels, the number of colours, the width and the height. The pixels are not packed. This was not checked against any other source.
 
 ## Open questions and notes
 

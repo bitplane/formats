@@ -16,13 +16,13 @@ registry_ids:
   loc: ["fdd000436"]
   dexvert: ["odg"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # OpenDocument Drawing
 
-OpenDocument Drawing (also known as ODF Drawing, OpenDocument Graphics, or ODG) is a vector graphics format intended for use with office applications. See [OpenDocument](https://fileformats.archiveteam.org/wiki/OpenDocument) for more information.
+Vector drawings from office programs such as LibreOffice Draw. It is one of the OpenDocument formats, a family of open standards kept by the group OASIS.
 
 ## How to recognise it
 
@@ -32,35 +32,29 @@ Names other tools give it: `ZIP Format`, `ZIP compressed achive`, `Zip archive`,
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| OpenDocument Graphics | 1.0 | [fmt/139](https://pronom.nationalarchives.gov.uk/fmt/139) |
-| OpenDocument Graphics | 1.1 | [fmt/296](https://pronom.nationalarchives.gov.uk/fmt/296) |
-| OpenDocument Graphics | 1.2 | [fmt/297](https://pronom.nationalarchives.gov.uk/fmt/297) |
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 1.0 | 1 May 2005 | First standard; ISO/IEC 26300 in 2006 | [Wikipedia](https://en.wikipedia.org/wiki/OpenDocument_standardization), [PRONOM fmt/139](https://pronom.nationalarchives.gov.uk/fmt/139) |
+| 1.1 | 1 February 2007 | Changes to help people with disabilities | [Wikipedia](https://en.wikipedia.org/wiki/OpenDocument), [PRONOM fmt/296](https://pronom.nationalarchives.gov.uk/fmt/296) |
+| 1.2 | files dated 29 September 2011 | For drawings only small changes, with two new attributes | [Library of Congress](https://www.loc.gov/preservation/digital/formats/fdd/fdd000436.shtml), [OASIS](https://docs.oasis-open.org/office/v1.2/), [PRONOM fmt/297](https://pronom.nationalarchives.gov.uk/fmt/297) |
+| 1.3 | files dated 27 April 2021 | For drawings mainly corrections | [Library of Congress](https://www.loc.gov/preservation/digital/formats/fdd/fdd000436.shtml), [OASIS](https://docs.oasis-open.org/office/OpenDocument/v1.3/) |
+| 1.4 | files dated 6 October 2025 | not looked up | [OASIS](https://docs.oasis-open.org/office/OpenDocument/v1.4/) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ImageMagick | reads, with conditions |
-| soffice | separate converter |
+| LibreOffice | reads and writes; dexvert uses it to convert |
+| ImageMagick | reads, by calling LibreOffice |
+| Others | [Wikipedia has a list](https://en.wikipedia.org/wiki/OpenDocument_software) |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- Refer to [OpenDocument](https://fileformats.archiveteam.org/wiki/OpenDocument)
-- [OpenDocument software](https://en.wikipedia.org/wiki/OpenDocument_software)
-
 ## Documentation
 
-- [Official OpenDocument 1.0 spec](http://www.oasis-open.org/committees/download.php/12572/OpenDocument-v1.0-os.pdf)
-- [Official OpenDocument 1.1 spec](https://www.oasis-open.org/standards#opendocumentv1.1)
-- [Official OpenDocument 1.2 spec](https://www.oasis-open.org/standards#opendocumentv1.2)
+- [OpenDocument 1.4](https://docs.oasis-open.org/office/OpenDocument/v1.4/), [1.3](https://docs.oasis-open.org/office/OpenDocument/v1.3/) and [1.2](https://docs.oasis-open.org/office/v1.2/), OASIS
+- [OpenDocument 1.0](http://www.oasis-open.org/committees/download.php/12572/OpenDocument-v1.0-os.pdf), OASIS
+- [OpenDocument Drawing 1.2](https://www.loc.gov/preservation/digital/formats/fdd/fdd000436.shtml), Library of Congress
 
 ## Samples
 
@@ -72,21 +66,16 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- `.otg` is a template, and `.fodg` is the drawing as one plain XML file
+- OpenDocument Image, `.odi`: another format in the family, for one picture
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Disambiguation
-
-OpenDocument Drawing is distinct from the somewhat-mysterious format named [OpenDocument Image](https://fileformats.archiveteam.org/wiki/OpenDocument_Image).
+A `.odg` file is a ZIP file with XML files and the pictures they use. The main part of the drawing standard is in clause 10 of part 3 of OpenDocument 1.3.
 
 ## Open questions and notes
 
-- ImageMagick only calls LibreOffice as an outside program
+None recorded yet.
 
 ## Sources
 
@@ -94,3 +83,8 @@ OpenDocument Drawing is distinct from the somewhat-mysterious format named [Open
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/OpenDocument_Drawing), CC0
 - [dexvert: `src/format/image/odg.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/odg.js)
 - [im: `config/delegates.xml.in`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/config/delegates.xml.in)
+- <https://en.wikipedia.org/wiki/OpenDocument_standardization>
+- <https://docs.oasis-open.org/office/OpenDocument/v1.4/>
+- <https://docs.oasis-open.org/office/OpenDocument/v1.3/>
+- <https://docs.oasis-open.org/office/v1.2/>
+- <https://www.loc.gov/preservation/digital/formats/fdd/fdd000436.shtml>

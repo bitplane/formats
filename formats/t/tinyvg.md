@@ -55,7 +55,7 @@ Not all of these have been checked against the table above.
 ### More links
 
 - [TinyVG website](https://tinyvg.tech/)
-- [Announcement](https://zig.news/xq/a-challenger-to-the-throne-of-vector-graphics-svg-is-dead-long-live-tinyvg-4on8)
+- [Announcement](https://web.archive.org/web/20211220201218/https://zig.news/xq/a-challenger-to-the-throne-of-vector-graphics-svg-is-dead-long-live-tinyvg-4on8) (archived copy)
 
 ## Samples
 

@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "samples"]
 ---
 
 # Oric font
 
-No description yet.
+A set of letters for the Oric, a home computer from 1983. The letters are black and white, and 8 rows high.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature of its own. The data is 768 or 769 bytes long, after a tape header if there is one. The tape header begins with `16 16 16 24`. The extension is `.chs`.
 
 ## Versions and variants
 
@@ -36,13 +36,13 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: plain 8-row letters, with a tape header or without |
+| RECOIL | decodes the font as a picture of 256×24 |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+None found.
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Oric HIRES screen](../o/oric-hires-screen.md): pictures for the same computer, with the same tape header
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. There are 96 letters of 8 bytes. A byte is one row of a letter.
 
 ## Open questions and notes
 
@@ -68,3 +68,4 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 5735](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L5735)
+- <https://en.wikipedia.org/wiki/Oric_(computer)>

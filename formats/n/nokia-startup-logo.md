@@ -51,7 +51,7 @@ None found from Nokia. deark's source says that it was not made from an official
 
 ## Samples
 
-- [Free Operator Logos](http://www.funsms.net/operator_logos.htm) → [223startuplogos.zip](http://www.funsms.net/software/logo/223startuplogos.zip) includes a few NSL files
+- [Free Operator Logos](http://www.funsms.net/operator_logos.htm) ([archived copy](https://web.archive.org/web/20021017190640/http://www.funsms.net:80/operator_logos.htm)) → [223startuplogos.zip](http://www.funsms.net/software/logo/223startuplogos.zip) includes a few NSL files
 - [dexvert samples: nokiaStartupLogo](https://sembiance.com/fileFormatSamples/image/nokiaStartupLogo/)
 
 ## Original software

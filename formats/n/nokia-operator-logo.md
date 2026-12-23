@@ -54,7 +54,7 @@ None found from Nokia. deark's source says that it was not made from an official
 
 ## Samples
 
-- [Free Operator Logos](http://www.funsms.net/operator_logos.htm) (some of the files and links, such as [136oplogos.zip](http://www.funsms.net/software/logo/136oplogos.zip))
+- [Free Operator Logos](http://www.funsms.net/operator_logos.htm) (some of the files and links, such as [136oplogos.zip](http://www.funsms.net/software/logo/136oplogos.zip) ([archived copy](https://web.archive.org/web/20110203115951/http://funsms.net/software/logo/136oplogos.zip)))
 - [KESSLER Wireless Design - Samples](http://www.kessler-design.com/wireless/samples.html)
 - [dexvert samples: nokiaOperatorLogo](https://sembiance.com/fileFormatSamples/image/nokiaOperatorLogo/)
 

@@ -1,7 +1,7 @@
 ---
 id: openexr
 name: "OpenEXR"
-also_known_as: []
+also_known_as: ["EXR"]
 kinds: ["raster"]
 extensions: ["exr"]
 mime_types: []
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["exr"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # OpenEXR
 
-OpenEXR (also known as EXR or IlmImf) is a raster image file format developed by Industrial Light & Magic. It supports high dynamic range images. It usually uses 16-bit "half precision" floating point samples, though other sample formats are also supported.
+Pictures with a very large range of brightness, used in films and computer graphics. Industrial Light & Magic made it in 1999 and released it to the public in 2003, with an open source library.
 
 ## How to recognise it
 
@@ -32,46 +32,37 @@ Names other tools give it: `OpenEXR High Dynamic-Range bitmap`, `OpenEXR image d
 
 ## Versions and variants
 
-As PRONOM lists them:
+The number in the file is 2 for all of these.
 
-| Name | Version | PRONOM |
-|---|---|---|
-| OpenEXR | 2 | [fmt/1001](https://pronom.nationalarchives.gov.uk/fmt/1001) |
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| First release | 2003 | Pictures in lines or tiles | [Wikipedia](https://en.wikipedia.org/wiki/OpenEXR) |
+| 2.0 | April 2013 | [Deep data and several parts](../o/openexr-deep-multipart.md) | [Wikipedia](https://en.wikipedia.org/wiki/OpenEXR), [PRONOM fmt/1001](https://pronom.nationalarchives.gov.uk/fmt/1001) |
+| 2.2 | August 2014 | DWA, a lossy way of packing | [Wikipedia](https://en.wikipedia.org/wiki/OpenEXR) |
+
+The library goes on; version 3.5.5 is from November 2026.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ImageMagick | reads and writes, with conditions |
+| [OpenEXR](https://openexr.com/) (C, C++) | the owner's own library; reads and writes |
+| ImageMagick | reads and writes, if built with OpenEXR |
 | image-rs | reads and writes |
 | GDAL | decodes the picture |
-| ffmpeg | decodes the picture |
-| OIIO | decodes the picture |
-| abydosconvert | decodes the picture |
-| iconvert | separate converter |
-| GIMP | separate converter |
-| XnView | named in its format list, depth unknown |
-| noesis (run by dexvert, win7) | another old program |
+| FFmpeg | decodes the picture |
+| OpenImageIO | decodes the picture |
+| [abydos](http://snisurset.net/code/abydos/) | decodes the picture |
+| GIMP | used by dexvert to convert |
+| XnView | in its format list |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- The IlmImf Library, a.k.a. The OpenEXR source distribution (C++): [OpenEXR Downloads](http://www.openexr.com/downloads.html) → openexr-x.x.x.tar.gz, ilmbase-x.x.x.tar.gz
-- [abydos](http://snisurset.net/code/abydos/)
-
 ## Documentation
 
-The written documentation is unofficial. The format is defined as "whatever the IlmImf Library reads and writes."
-- [Technical Introduction to OpenEXR](http://www.openexr.com/TechnicalIntroduction.pdf)
-- [OpenEXR File Layout](http://www.openexr.com/openexrfilelayout.pdf)
-
-### More links
-
-- [OpenEXR home page](http://www.openexr.com/)
-- [Wikipedia article](https://en.wikipedia.org/wiki/OpenEXR)
+- [OpenEXR file layout](https://openexr.com/en/latest/OpenEXRFileLayout.html), OpenEXR: the specification
+- [Technical introduction to OpenEXR](https://openexr.com/en/latest/TechnicalIntroduction.html), OpenEXR
+- [Wikipedia: OpenEXR](https://en.wikipedia.org/wiki/OpenEXR)
 
 ## Samples
 
@@ -84,11 +75,12 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [OpenEXR deep and multipart](../o/openexr-deep-multipart.md)
+- [Radiance HDR](../r/radiance-hdr.md): an older format for the same kind of picture
 
 ## Technical specification
 
-Not written yet.
+The file begins with the number 20000630 and a version field. Next is a header made of named values, such as `compression`, `channels` and `dataWindow` (the area that has pixels). Then come a table of offsets and the blocks of pixels.
 
 ## Open questions and notes
 
@@ -103,3 +95,5 @@ None recorded yet.
 - [oiio](https://github.com/AcademySoftwareFoundation/OpenImageIO)
 - [dexvert: `src/format/image/exr.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/exr.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 307
+- <https://openexr.com/en/latest/OpenEXRFileLayout.html>
+- <https://openexr.com/en/latest/news.html>

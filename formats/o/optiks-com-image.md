@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["com"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["Keith P. Graham"]
 first_released: "1988"
 date_basis: "sourced"
 registry_ids:
@@ -16,46 +16,40 @@ registry_ids:
   loc: []
   dexvert: ["optiksCOM"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # OPTIKS COM image
 
-OPTIKS COM image refers to a self-displaying image format created by [OPTIKS](https://fileformats.archiveteam.org/wiki/OPTIKS), a graphics application by Keith P. Graham. It is in the form of a [DOS COM](https://fileformats.archiveteam.org/wiki/DOS_executable_(.com)) file. The format was new in OPTIKS v2.11 (1988-11-01).
-
-OPTIKS usually calls the format Self Scrolling COM file or Self Displaying COM file. The generated files contain the names OPTIKS Quick View and QVIEW.
+A program that shows a picture when it is run under DOS. It was made by OPTIKS, a graphics program by Keith P. Graham, from version 2.11 (1 November 1988). OPTIKS calls it a self scrolling or self displaying COM file.
 
 ## How to recognise it
 
-The first 22 bytes of a file are `0xe9 0x39 0x01 0x0d 0x0a`, followed by ASCII "`OPTIKS Quick View`".
+Begins with `E9 39 01 0D 0A` and the text `OPTIKS Quick View`. The extension is `.com`.
 
 Names other tools give it: `OPTIKS Quick View / Self Scrolling COM`, `deark: optiks_com`.
 
 ## Versions and variants
 
-None recorded yet.
+| Made by OPTIKS | Bytes at offset 316 | Picture begins at | Source |
+|---|---|---|---|
+| 2.11 to 2.15 | `BB 00 10 B4` | 5680 | [deark](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c) |
+| 2.16 to 3.01 | `8D 1E 70 17` | 5744 | [deark](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c) |
+
+The wiki is not sure that 2.16 is the first of the second kind.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture: program versions 2.11 to 3.01 |
+| deark | decodes the picture, for both kinds |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [OPTIKS](https://fileformats.archiveteam.org/wiki/OPTIKS) (some versions; write-only)
-- [deark](https://entropymine.com/deark/)
-
-OPTIKS typically has a free and a commercial version. Some of the free versions refuse to save to COM format. The feature seems to work in at least free version 2.18b+.
-
 ## Documentation
 
-None found yet.
+None found. The ArchiveTeam wiki has the only description.
 
 ## Samples
 
@@ -66,25 +60,20 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+OPTIKS writes this format but does not read it. Some of the free versions refuse to save it; from 2.18b it seems to work.
+
+- [OPTIKS 2.11](http://cd.textfiles.com/carousel344/024/OKF211.ZIP)
+- [OPTIKS 2.18b](http://cd.textfiles.com/swextrav1993/disk1/grprogs/okf218b.zip)
+- [OPTIKS 2.20](http://cd.textfiles.com/simtel/simtel20/MSDOS/GRAPHICS/OKF220.ZIP)
+- [OPTIKS 3.01](http://cd.textfiles.com/somuch/smsharew2/GRAPHICS/OK301.ZIP)
 
 ## Related formats
 
-- [OPTIKS](https://fileformats.archiveteam.org/wiki/OPTIKS)
-- [FMAC2COM](../f/fmac2com.md) - A format with a similar function, by the same author
-- [ICE (executable compression)](https://fileformats.archiveteam.org/wiki/ICE_(executable_compression)), for other formats by the same author
+- [FMAC2COM](../f/fmac2com.md): a similar format by the same author
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Format details
-
-The generated files are highly formulaic. There are at least two, probably only two, slightly different versions:
-- One made by v2.11 to 2.15. Bytes `bb 00 10 b4` appear at offset 316.
-- One made by v2.16(?) to 3.01. Bytes `8d 1e 70 17` appear at offset 316.
+From deark's source. After the program code comes the picture: the number of bytes in a row and the number of rows (2 bytes each, little-endian), then black and white pixels packed with PackBits.
 
 ## Open questions and notes
 
