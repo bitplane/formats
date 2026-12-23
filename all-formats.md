@@ -555,7 +555,7 @@
 | ~1990 | [Princeton Instruments SPE](formats/p/princeton-instruments-spe.md) | spe | scientific or geospatial | open tool |
 | 1990 | [PrintPartner](formats/p/printpartner.md) | gph | raster | open tool |
 | 1990 | [Professional Draw](formats/p/professional-draw.md) | pdraw clips | vector | nothing found |
-| >=1990 | [PSD](formats/p/psd.md) | psd | raster | library |
+| 1990 | [PSD](formats/p/psd.md) | psd | raster | library |
 | ~1990 | [RenderMan zfile](formats/r/renderman-zfile.md) | z zfile | raster | open tool |
 | ?1990 | [RLI](formats/r/rli.md) | rli | raster | nothing found |
 | ~1990 | [SDW (AmiDraw)](formats/s/sdw-amidraw.md) | sdw | vector | nothing found |
@@ -1341,7 +1341,7 @@
 | ?2000 | [PIX (PIcture in teXt)](formats/p/pix-picture-in-text.md) | pix | text or character art | nothing found |
 | 2000 | [Pixia](formats/p/pixia.md) | pxa | raster | PNGCrushCS only |
 | 2000 | [Portable Arbitrary Map](formats/p/portable-arbitrary-map.md) | pam | raster | library |
-| ~2000 | [Pro Pixel image](formats/p/pro-pixel-image.md) | ppg | raster | nothing found |
+| 2000 | [Pro Pixel image](formats/p/pro-pixel-image.md) | ppg | raster | nothing found |
 | ~2000 | [RealLive PDT / G00](formats/r/reallive-pdt-g00.md) | pdt g00 | raster | open tool |
 | ~2000 | [ScreenShot Hack](formats/s/screenshot-hack.md) | pdb | raster | nothing found |
 | ~2000 | [Secret Photos puzzle](formats/s/secret-photos-puzzle.md) | xp0 | game graphics, sprite or bitmap font | PNGCrushCS only |
@@ -1534,6 +1534,7 @@
 | ~2006 | [PerkinElmer Nuance IM3](formats/p/perkinelmer-nuance-im3.md) | im3 | scientific or geospatial | open tool |
 | <=2006 | [PGF (Progressive Graphics File)](formats/p/pgf-progressive-graphics-file.md) | pgf | raster | open tool |
 | 2006 | [PlayStation 3 GTF](formats/p/playstation-3-gtf.md) | gtf | texture | open tool |
+| 2006 | [Ptex](formats/p/ptex.md) | ptx ptex | texture | open tool |
 | 2006 | [Sony ARW](formats/s/sony-arw.md) | arw | camera raw | library |
 | ~2006 | [SymbOS graphic](formats/s/symbos-graphic.md) | sgx | raster | open tool |
 | ?2006 | [TAP (Tencent)](formats/t/tap-tencent.md) | tap | raster | open tool |
@@ -1569,7 +1570,6 @@
 | ~2008 | [PCORAW (PCO recorder)](formats/p/pcoraw.md) | pcoraw rec | scientific or geospatial | library |
 | ~2008 | [PHOTOMOD Raster File](formats/p/photomod-raster-file.md) | prf x-dem | scientific or geospatial | open tool |
 | 2008 | [Pixlr document](formats/p/pixlr-document.md) | pxd | raster | nothing found |
-| ~2008 | [Ptex](formats/p/ptex.md) | ptx ptex | texture | open tool |
 | ~2008 | [R "raster" package grid](formats/r/r-raster-package-grid.md) | grd gri | scientific or geospatial | open tool |
 | ?2008 | [SAMAR Hires Interlace](formats/s/samar-hires-interlace.md) | shc | raster | open tool |
 | ?2008 | [STL (ZX Spectrum)](formats/s/stl-zx-spectrum.md) | stl | raster | open tool |

@@ -60,7 +60,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+No layout of its own was found. If the name is right, see [TIFF](../t/tiff.md).
 
 ## Open questions and notes
 

@@ -61,11 +61,7 @@ None recorded yet.
 
 ## Technical specification
 
-What the ArchiveTeam wiki says:
-
-### Documentation
-
-- [ESC/P reference manual](https://files.support.epson.com/pdf/general/escp2ref.pdf)
+From Epson's manual: pictures are part of the stream of printer commands. `ESC *` selects a bit image, which all kinds of ESC/P printers have. `ESC .` prints raster graphics, and `ESC . 2` starts a compressed mode; these two are only in ESC/P 2. See the manual for each command.
 
 ## Open questions and notes
 
@@ -76,3 +72,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Epson_Printer_Bitmaps), CC0
 - <https://raw.githubusercontent.com/RWAP/PrinterToPDF/master/README.md>
 - Date: [Wikipedia: ESC/P](https://en.wikipedia.org/wiki/ESC/P) (the language; the graphics commands may be later)
+- [ESC/P Reference Manual](https://files.support.epson.com/pdf/general/escp2ref.pdf), Epson

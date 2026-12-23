@@ -67,6 +67,5 @@ None recorded yet.
 ## Sources
 
 - Date: [Wikipedia: Beagle Bros](https://en.wikipedia.org/wiki/Beagle_Bros)
-- <https://sources.debian.org/src/libmwaw/0.3.22-1/src/lib/BeagleWksBMParser.cxx/>
 - [libmwaw: `BeagleWksBMParser.cxx`](https://sourceforge.net/p/libmwaw/libmwaw/ci/master/tree/src/lib/BeagleWksBMParser.cxx)
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `BeagleWorks Painting document`

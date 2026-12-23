@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["ptg"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Ambient Design"]
 first_released: "2004"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["ambientDesignArtRageProject"]
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["specification"]
 ---
 
 # PTG
@@ -32,7 +32,13 @@ Names other tools give it: `Ambient Design ArtRage project`, `Artrage :ptg:`.
 
 ## Versions and variants
 
-None recorded yet.
+| Kind | What differs |
+|---|---|
+| ArtRage 1 | the paper colour and the picture are stored apart |
+| ArtRage 2 | small preview as PNG |
+| ArtRage 2.5 (July 2007) | also has the whole picture as PNG |
+
+From [the developer's post](https://newsgroup.xnview.com/viewtopic.php?p=50329).
 
 ## What opens it
 
@@ -40,16 +46,14 @@ No open reader for the full picture was found.
 
 | Program | What it does |
 |---|---|
-| ArtRage (current, closed) | original program: exports common formats |
-
-This comes from an independent secondary source. No files have been opened to test it.
+| XnView | takes out a preview, says dexvert's author |
+| ArtRage | the original program; reads and writes; can export common formats |
 
 ### Software listed by the ArchiveTeam wiki
 
 Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 
 ## Documentation
 
@@ -59,6 +63,7 @@ Not all of these have been checked against the table above.
 - [Working with ArtRage files](http://www.artrage.com/manuals/working-with-artrage-files/)
 - [Discussion of file conversion](http://forums.artrage.com/showthread.php?13114-Convert-PTG-to-other-image-file)
 - [FILExt page](http://filext.com/file-extension/PTG)
+- [The developer's post with example code](https://newsgroup.xnview.com/viewtopic.php?p=50329), on the XnView forum, July 2007
 
 ## Samples
 
@@ -72,11 +77,11 @@ Not all of these have been checked against the table above.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+After the opening text comes the name of the program, then a series of numbered blocks, each with its length. Two of the blocks are PNG pictures: a small preview, and, from ArtRage 2.5, the whole painting. The layout of the paint itself is not published.
 
 ## Open questions and notes
 

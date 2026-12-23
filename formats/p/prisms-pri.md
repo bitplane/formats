@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # Prisms PRI
 
-No description yet.
+A picture format known only from XnView's list, where it is called "Prisms". There was a 3D program named PRISMS by the makers of Houdini, but no source was found that links it to this format.
 
 ## How to recognise it
 
-Not recorded yet.
+According to PNGCrushCS: begins `EB E8 00 00`, with the text `R8G8B8A8` at offset 134.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
@@ -45,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+- [PNGCrushCS: `PrismsFile.cs`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Prisms/PrismsFile.cs): the only layout found, worked out from XnView's converter
 
 ## Samples
 
@@ -57,18 +57,19 @@ None recorded yet.
 
 ## Related formats
 
-- Lucasfilm picture, Pixar picture
+- [Lucasfilm picture](../l/lucasfilm-picture.md): may be related. That format begins `80 E8`
 
 ## Technical specification
 
-Not written yet.
+The only layout found is from PNGCrushCS, which worked it out from XnView's converter. The height is at offset 460 and the width at 462. A number at 512 says where the picture starts. The picture is a series of commands for plain pixels and runs, from the bottom row up.
 
 ## Open questions and notes
 
-None recorded yet.
+- TrID has no definition for it.
 
 ## Sources
 
 - Date: no source
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Prisms`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Prisms)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 372
+- <https://en.wikipedia.org/wiki/SideFX> (the PRISMS program)

@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["psf"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["ArcSoft"]
 first_released: "~1997"
 date_basis: "estimate, with a sourced limit of >=1994"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["photoStudio"]
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # PSF (PhotoStudio)
@@ -32,22 +32,14 @@ Names other tools give it: `photoStudio bitmap`, `PhotoStudio File :psf:`.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| ArcSoft PhotoStudio File | not given | [fmt/1832](https://pronom.nationalarchives.gov.uk/fmt/1832) |
+None recorded.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | unpacks the pictures inside: layout from: real sample files; steps over a wrapper to an ordinary picture; layers, if any, are not mentioned; own claims: written files checked with IrfanView |
+| PNGCrushCS | reads the JPEG or PNG picture inside |
 | XnView | named in its format list, depth unknown |
-| imageAlchemy (run by dexvert, dos) | another old program |
-| graphicWorkshopProfessional (run by dexvert, win7) | another old program |
-| picturePublisher (run by dexvert, win7) | another old program |
-| tomsViewer (run by dexvert, win7) | another old program |
 
 PNGCrushCS says its layout came from: real sample files.
 
@@ -58,7 +50,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 - [ArcSoft PhotoStudio](http://www.arcsoft.com/photostudio/)
 - [Canon Photo Home Edition](https://archive.org/details/canon-photo-home-edition-win-mac-2000)
 
@@ -68,6 +59,7 @@ Not all of these have been checked against the table above.
 
 - [PhotoStudio FAQ](https://web.archive.org/web/20111118114851/http://www.arcsoft.com/support/photostudio/faqs.html) → "What is a PSF file?"
 - [Trid PSF definition](https://github.com/digipres/digipres.github.io/blob/master/_sources/registries/trid/triddefs_xml/bitmap-psf.trid.xml)
+- [PNGCrushCS: `PhotoStudioFile.cs`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/PhotoStudio/PhotoStudioFile.cs)
 
 ## Samples
 
@@ -80,11 +72,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [PhotoStudio stamp](../p/photostudio-stamp.md)
 
 ## Technical specification
 
-Not written yet.
+After `FSPA` and some details comes an ordinary [JPEG](../j/jpeg.md) or [PNG](../p/png.md) picture. PNGCrushCS worked this out from real files. ArcSoft says the format keeps transparency. How layers are stored was not found.
 
 What the ArchiveTeam wiki says:
 
@@ -105,3 +97,4 @@ None recorded yet.
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/PhotoStudio`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/PhotoStudio)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 338
 - [dexvert: `src/format/image/photoStudio.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/photoStudio.js)
+- <https://web.archive.org/web/20111118114851/http://www.arcsoft.com/support/photostudio/faqs.html>

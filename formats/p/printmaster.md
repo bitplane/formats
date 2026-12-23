@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["printMasterShape"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # PrintMaster
@@ -30,7 +30,7 @@ A related(?) program named NewsMaster also used .SDR and .SHP files, and added a
 
 ## How to recognise it
 
-Names other tools give it: `Printmaster Shape bitmap`, `deark: printmaster (PrintMaster (SHP/SDR))`.
+Clip art files (`.shp`) begin with the byte `0B`, usually `0B 34 58`.
 
 ## Versions and variants
 
@@ -56,7 +56,6 @@ Not all of these have been checked against the table above.
 
 - [PrinterMaster v7 (Windows 95)](https://archive.org/details/PrintMaster_v7.0_-_Win95_Eng)
 - [PrintMaster Gold v1 emulation/download](https://archive.org/details/msdos_PrintMaster_Gold_1.00.04_5.25)
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
@@ -82,7 +81,8 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [The Print Shop](../t/the-print-shop.md): its clip art files are similar
+- [PrintMaster Gold document](../p/printmaster-gold-document.md): the pages made with the Windows program
 
 ## Technical specification
 
@@ -131,3 +131,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PrintMaster), CC0
 - [deark: `modules/printshop.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/printshop.c)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 318
+- [deark: `modules/printshop.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/printshop.c#L14)

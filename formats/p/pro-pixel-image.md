@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["ppg"]
 mime_types: []
-platforms: ["Pro Pixel 2D (Idigicon), Windows"]
-developers: []
-first_released: "~2000"
-date_basis: "unsourced estimate"
+platforms: ["Windows"]
+developers: ["Idigicon"]
+first_released: "2000"
+date_basis: "sourced"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["proPixelImageBitmap"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["versions", "specification", "samples", "reverse engineering"]
 ---
 
 # Pro Pixel image
 
-No description yet.
+The picture format of Pro Pixel 2D, a drawing program for Windows sold by Idigicon in 2000.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins `PPG` and a zero byte (TrID, from 3 files).
 
 ## Versions and variants
 
-None recorded yet.
+None recorded. TrID lists three more kinds of file: palettes (`.ppp`, `SPalS`), palette banks (`.pp2p`, `SPalF`) and a "demo image" (`.pp2d`).
 
 ## What opens it
 
@@ -38,7 +38,7 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
@@ -52,11 +52,11 @@ None found yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+Not known.
 
 ## Open questions and notes
 
@@ -65,6 +65,6 @@ Not written yet.
 
 ## Sources
 
-- Date: no source
+- Date: <https://archive.org/details/pro-pixel-2-d>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Pro Pixel Image bitmap)
 - <https://archive.org/details/pro-pixel-2-d>

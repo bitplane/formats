@@ -6,7 +6,7 @@ kinds: ["vector"]
 extensions: ["psp"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["John Hazard, Hazard Software"]
 first_released: "1991"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["proShapeDrawing"]
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["specification", "reverse engineering"]
 ---
 
 # ProShape
@@ -36,7 +36,13 @@ Names other tools give it: `ProShape drawing`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Text at the start |
+|---|---|
+| 1.0 | `ProShape V1.0 Drawing` |
+| 1.1 | `ProShape V1.x Drawing` |
+| 2.1 | `ProShape Drawing` |
+
+From the ArchiveTeam wiki.
 
 ## What opens it
 
@@ -60,7 +66,7 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
@@ -75,11 +81,11 @@ None found yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+Not known, apart from the text at the start.
 
 ## Open questions and notes
 

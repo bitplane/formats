@@ -69,7 +69,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+A text file. The first line has the version, such as `#FIG 3.2`. For the rest, see the description in the Xfig source code.
 
 ## Open questions and notes
 

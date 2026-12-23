@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["gph"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Acropolis Software"]
 first_released: "1990"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # PrintPartner
@@ -26,11 +26,11 @@ PrintPartner is a desktop publishing program for MS-DOS. It was developed by Acr
 
 ## How to recognise it
 
-GPH files apparently start with some ASCII text that begins "PrintPartner Art".
+TrID gives two beginnings: `PrintPartner Art v` for supplied pictures, and `PrintPartner v` with the text `User created picture file.` for pictures made by users.
 
 ## Versions and variants
 
-None recorded yet.
+The wiki links to program versions 1.1 and 2.0 (August 1992). No differences in the picture format were found.
 
 ## What opens it
 
@@ -48,11 +48,10 @@ Not all of these have been checked against the table above.
   - [PRNTPTNR.ZIP](http://cd.textfiles.com/powerpakgold/GRAPHV_E/PRNTPTNR.ZIP) - v1.1
   - [PP20.ZIP](http://cd.textfiles.com/swheaven1/GRAPHICS/PP20.ZIP) - v2.0-1992-08-03
   - [PP20.ZIP](http://cd.textfiles.com/ibmgopher/PRINTER/PP20.ZIP) - v2.0-1992-08-18
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
-None found yet.
+The layout below is the only description found.
 
 ## Samples
 
@@ -66,7 +65,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [PrintPartner borders](../p/printpartner-borders.md)
 
 ## Technical specification
 
@@ -130,3 +129,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/PrintPartner>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PrintPartner), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt)
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (PrintPartner Graphic bitmaps)

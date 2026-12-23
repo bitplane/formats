@@ -92,7 +92,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found yet.
+The published specifications are listed under Versions and variants and under Technical specification.
 
 ## Samples
 

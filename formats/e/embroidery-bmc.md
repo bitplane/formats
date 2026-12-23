@@ -61,7 +61,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+No layout of its own was found. If PNGCrushCS is right, see [BMP](../b/bmp.md).
 
 ## Open questions and notes
 

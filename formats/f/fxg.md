@@ -69,7 +69,7 @@ None recorded yet.
 
 ## Related formats
 
-- svg: FXG's design is close to it
+- [Scalable Vector Graphics](../s/scalable-vector-graphics.md): FXG's design is close to it
 
 ## Technical specification
 

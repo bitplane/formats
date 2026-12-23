@@ -60,7 +60,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+A stream of printer commands. `ESC .` prints raster graphics, and `ESC . 2` starts a compressed mode. See Epson's manual for each command.
 
 ## Open questions and notes
 

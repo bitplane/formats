@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["icon or cursor"]
 extensions: ["bdr"]
 mime_types: []
-platforms: ["PrintPartner, DOS"]
-developers: []
+platforms: ["DOS"]
+developers: ["Acropolis Software"]
 first_released: "~1992"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["printPartnerBorder"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # PrintPartner borders
 
-No description yet.
+Borders for pages made with PrintPartner, a shareware printing program for DOS by Acropolis Software.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins `PrintPartner Borders v` and a version number, then a line break (TrID, from 4 files).
 
 ## Versions and variants
 
-None recorded yet.
+The version number is written in the file. Which ones exist was not found.
 
 ## What opens it
 
@@ -38,7 +38,7 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
@@ -48,14 +48,15 @@ None found yet.
 
 - Best starting point available: nothing found yet
 - Remark: the archive.org item recorded before is only a scanned booklet
+- The [PrintPartner](../p/printpartner.md) page links to copies of the program. It was not checked whether they include borders.
 
 ## Related formats
 
-None recorded yet.
+- [PrintPartner](../p/printpartner.md): the program's pictures
 
 ## Technical specification
 
-Not written yet.
+Not known, apart from the text at the start.
 
 ## Open questions and notes
 

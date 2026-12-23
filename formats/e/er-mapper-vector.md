@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["date", "samples", "reverse engineering"]
+needs: ["date", "specification", "samples", "reverse engineering"]
 ---
 
 # ER Mapper Vector
@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+The makers' documentation is linked above, but was not read in full.
 
 ## Open questions and notes
 

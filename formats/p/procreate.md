@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["procreate"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["iPadOS, iOS"]
+developers: ["Savage Interactive"]
 first_released: "2011"
 date_basis: "sourced"
 registry_ids:
@@ -16,37 +16,37 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["specification", "versions"]
 ---
 
 # Procreate
 
-No description yet.
+The document format of Procreate, a painting app for the iPad by Savage Interactive. It keeps the layers, and can hold a video of the picture being made.
 
 ## How to recognise it
 
-Not recorded yet.
+A ZIP file, beginning `PK`. It contains `Document.archive` and `QuickLook/Thumbnail.png` (TrID, from 14 files).
 
 ## Versions and variants
 
-None recorded yet.
+The app has had many versions since 2011. No list of changes to the format was found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Silicate (open source, Rust) | decodes the picture |
+| Silicate (open source, Rust) | reads and combines the layers; saves the result as an ordinary picture; Saturation and Hue blending differ slightly from Procreate |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://raw.githubusercontent.com/jaromvogel/ProcreateViewer/master/README.md>
+None from the maker. [Silicate](https://github.com/Axaril/silicate) is open source.
 
 ## Samples
 
-None recorded yet.
+- `reference.procreate`, in the [Silicate repository](https://github.com/Axaril/silicate)
 
 ## Original software
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+A ZIP file. `Document.archive` describes the document. Each layer has a folder with its picture cut into tiles; TrID lists tiles in LZ4 form. `QuickLook/Thumbnail.png` is a small preview, and video parts are in a `segments` folder.
 
 ## Open questions and notes
 
@@ -66,5 +66,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/Procreate_(software)>
-- <https://github.com/Avarel/silicate>
+- Date: [Wikipedia: Procreate](https://en.wikipedia.org/wiki/Procreate_%28software%29)
+- <https://github.com/Axaril/silicate>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Procreate document; Procreate Layer tile data)

@@ -7,7 +7,7 @@ extensions: ["psd"]
 mime_types: ["image/vnd.adobe.photoshop"]
 platforms: []
 developers: ["Adobe"]
-first_released: ">=1990"
+first_released: "1990"
 date_basis: "sourced"
 registry_ids:
   just_solve: "PSD"
@@ -16,8 +16,8 @@ registry_ids:
   loc: ["fdd000523"]
   dexvert: ["psd"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # PSD
@@ -34,11 +34,7 @@ Names other tools give it: `Photoshop Bild`, `image/vnd.adobe.photoshop`, `piped
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| Adobe Photoshop | not given | [x-fmt/92](https://pronom.nationalarchives.gov.uk/x-fmt/92) |
+The version number in the file has always been 1. New Photoshop versions add new blocks instead. Adobe published descriptions for Photoshop 2.5, 3.0.4, 6.0 and later, listed under Documentation. PRONOM lists the format as [x-fmt/92](https://pronom.nationalarchives.gov.uk/x-fmt/92). The larger [PSB](../p/psb.md) has version number 2.
 
 ## What opens it
 
@@ -49,18 +45,9 @@ As PRONOM lists them:
 | ffmpeg | decodes the picture |
 | OIIO | decodes the picture |
 | iio2png | decodes the picture |
-| ImageMagick (via dexvert) | separate converter |
 | GIMP | separate converter |
-| iconvert | separate converter |
 | XnView | named in its format list, depth unknown |
 | deark | stored pictures only |
-| paintDotNet (run by dexvert, win7) | another old program |
-| hiJaakExpress (run by dexvert, win7) | another old program |
-| photoDraw (run by dexvert, win7) | another old program |
-| canvas5 (run by dexvert, win7) | another old program |
-| canvas (run by dexvert, win7) | another old program |
-| tomsViewer (run by dexvert, win7) | another old program |
-| picturePublisher (run by dexvert, win7) | another old program |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -71,9 +58,7 @@ Not all of these have been checked against the table above.
 #### Viewers, editors, and converters
 
 - [Adobe Photoshop](https://fileformats.archiveteam.org/wiki/Adobe_Photoshop)
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick)
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 - [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer)
 
 #### Libraries and tools
@@ -129,7 +114,7 @@ See [Photoshop](https://fileformats.archiveteam.org/wiki/Photoshop) for other re
 
 ## Technical specification
 
-Not written yet.
+High byte first. The file has five parts: a header with the size, channels, bits per channel and colour kind; the palette; a list of settings; the layers; and the finished picture. The finished picture is there so that other programs need not combine the layers. Channels are stored one after another, not mixed.
 
 What the ArchiveTeam wiki says:
 
@@ -149,10 +134,11 @@ None recorded yet.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/PSD>
+- Date: <https://www.loc.gov/preservation/digital/formats/fdd/fdd000523.shtml>, the year of Photoshop 1.0
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PSD), CC0
 - [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - [oiio](https://github.com/AcademySoftwareFoundation/OpenImageIO)
 - [dexvert: `src/format/image/psd.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/psd.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 32
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 651
+- <https://www.adobe.com/devnet-apps/photoshop/fileformatashtml/>

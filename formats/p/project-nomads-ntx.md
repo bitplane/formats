@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["texture"]
 extensions: ["ntx"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Radon Labs"]
 first_released: "2002"
 date_basis: "sourced"
 registry_ids:
@@ -16,33 +16,33 @@ registry_ids:
   loc: []
   dexvert: ["projectNomadsTexture"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["versions"]
 ---
 
 # Project Nomads NTX
 
-No description yet.
+Textures from the 2002 computer game Project Nomads by Radon Labs.
 
 ## How to recognise it
 
-Names other tools give it: `Project Nomads Texture`.
+Begins `1XTN` (TrID, from 3 files).
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| gameextractor | decodes the picture: its source reads 16-bit pixels |
+| gameextractor | reads the largest picture, as 16-bit colour only; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/Project_Nomads>
+- [Game Extractor: `Viewer_NPK_0KPN_NTX_1XTN.java`](https://github.com/wattostudios/GameExtractor/blob/master/src/org/watto/ge/plugin/viewer/Viewer_NPK_0KPN_NTX_1XTN.java)
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+Low byte first. The header holds the number of sizes stored, the width, the height, and where the picture starts and how long it is. The pixels are 16-bit colour (5, 6 and 5 bits), stored from the bottom row up. Four header numbers are not understood.
 
 ## Open questions and notes
 
@@ -67,4 +67,4 @@ None recorded yet.
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Project_Nomads>
-- `sources/p3/ge/NPK_0KPN_NTX_1XTN.java` (survey file; public link needed) (github.com/wattostudios/GameExtractor)
+- [Game Extractor source](https://github.com/wattostudios/GameExtractor/blob/master/src/org/watto/ge/plugin/viewer/Viewer_NPK_0KPN_NTX_1XTN.java)

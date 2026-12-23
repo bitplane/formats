@@ -59,7 +59,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+See the Block kind in [FONTASY graphics](../f/fontasy-graphics.md): width and height, then the plain bitmap.
 
 ## Open questions and notes
 

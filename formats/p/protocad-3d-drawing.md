@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["DOS"]
 developers: []
 first_released: "1993"
-date_basis: "unsourced estimate"
+date_basis: "sourced"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["protoCAD3DDrawing"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["specification", "samples", "reverse engineering"]
 ---
 
 # ProtoCAD 3D drawing
 
-No description yet.
+The drawing format of ProtoCAD 3D, a shareware technical drawing program for DOS. The copy on archive.org is version 1.1, from 1993.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins with the byte `0D` and the text `PC3D DRAWING`.
 
 ## Versions and variants
 
-None recorded yet.
+TrID's definition, from 8 files, is for version 2.00.
 
 ## What opens it
 
@@ -38,7 +38,7 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
@@ -52,11 +52,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+Not known, apart from the text at the start.
 
 ## Open questions and notes
 
@@ -65,6 +65,6 @@ Not written yet.
 
 ## Sources
 
-- Date: no source
+- Date: <https://archive.org/details/PROTO11_ZIP>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (ProtoCAD 3D drawing (v2.00))
 - <https://archive.org/details/PROTO11_ZIP>

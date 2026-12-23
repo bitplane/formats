@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["pspmask", "pspframe", "pat", "tex"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Jasc Software, later Corel"]
 first_released: "~1998"
 date_basis: "estimate, with a sourced limit of >=1992"
 registry_ids:
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # PSP mask / frame / pattern / texture
 
-No description yet.
+Masks, picture frames, patterns and textures saved by Paint Shop Pro, a picture editor for Windows. They use the same layout as its ordinary pictures.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins `Paint Shop Pro Image File`, says PNGCrushCS. The extension tells what the file is for.
 
 ## Versions and variants
 
-None recorded yet.
+The versions are those of [PaintShop Pro](../p/paintshop-pro.md) pictures.
 
 ## What opens it
 
@@ -45,7 +45,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+- [PNGCrushCS: `PspFile.cs`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Psp/PspFile.cs), which explains that these files share one layout
+- The [PaintShop Pro](../p/paintshop-pro.md) page links to the published layout
 
 ## Samples
 
@@ -57,11 +58,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [PaintShop Pro](../p/paintshop-pro.md): the same format
 
 ## Technical specification
 
-Not written yet.
+See [PaintShop Pro](../p/paintshop-pro.md). According to PNGCrushCS, an extra block beside the picture tells what the file is for. It names the older short extensions `.pfr` for frames, `.msk` for masks and `.tex` for textures.
 
 ## Open questions and notes
 

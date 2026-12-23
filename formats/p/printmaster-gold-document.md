@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["printMasterDocument"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "reverse engineering"]
 ---
 
 # PrintMaster Gold document
 
-No description yet.
+A page made with PrintMaster Gold, a Windows program for making cards, signs, banners and calendars.
 
 ## How to recognise it
 
-Not recorded yet.
+A Microsoft compound file, beginning `D0 CF 11 E0 A1 B1 1A E1`. Inside, it holds the text `PrintMaster Gold Document` (TrID, from 230 files; the ArchiveTeam wiki).
 
 ## Versions and variants
 
-None recorded yet.
+The [PrintMaster](../p/printmaster.md) page lists the versions. Version 1 files are not compound files; they begin `MLSDOC`. Versions 2 to 18.1 are.
 
 ## What opens it
 
@@ -38,11 +38,11 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
-None recorded yet.
+- [A card project made with PrintMaster 4](https://web.archive.org/web/19980505093924/http://printmaster.com/images/gallery/freeseas/seastemp/vday4.car)
 
 ## Original software
 
@@ -52,19 +52,21 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [PrintMaster](../p/printmaster.md): the clip art files, and the history of the program
 
 ## Technical specification
 
-Not written yet.
+Not known. Only the outer file, a Microsoft compound file, is understood.
 
 ## Open questions and notes
 
 - an OLE2 file with a Contents stream, so any OLE2 tool can open the wrapper
 - the page itself is unread
+- TrID lists 13 extensions: `.biz`, `.ban`, `.bro`, `.cal`, `.car`, `.cer`, `.env`, `.fax`, `.lbl`, `.let`, `.not`, `.nws` and `.sig`. Each is a kind of project.
 
 ## Sources
 
 - Date: no source
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (PrintMaster Gold document)
 - <https://archive.org/search?query=title%3A%28printmaster+gold%29>
+- <http://fileformats.archiveteam.org/wiki/PrintMaster>

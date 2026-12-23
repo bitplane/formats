@@ -59,7 +59,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+No layout of its own was found. If PNGCrushCS is right, see [JPEG](../j/jpeg.md).
 
 ## Open questions and notes
 

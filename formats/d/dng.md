@@ -110,11 +110,9 @@ Although the DNG specification is freely available, it makes frequent reference 
 
 ## Technical specification
 
-What the ArchiveTeam wiki says:
+From the DNG 1.7 specification: a TIFF file with extra tags. The raw picture is stored either as the sensor saw it, with one colour per pixel (CFA, 32803), or with all colours at each pixel (LinearRaw). Tags such as ColorMatrix1 tell a program how to turn the camera's own colours into standard ones, and every DNG file in colour must have it.
 
-### Disambiguation
-
-The term digital negative is also used generically, to mean any raw image from a digital camera.
+"Digital negative" is also used as a general name for any raw picture from a camera.
 
 ## Open questions and notes
 

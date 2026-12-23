@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["psionPIC"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: ["original software"]
 ---
 
 # Psion PIC
@@ -34,19 +34,15 @@ Names other tools give it: `Psion Serie 3 bitmap`, `deark: psionpic`, `Psion Ser
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| Psion Series 3 Bitmap | not given | [fmt/1744](https://pronom.nationalarchives.gov.uk/fmt/1744) |
+Only one version is known. The version number in the file is always `0`.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture |
+| deark | reads |
 | abydosconvert | decodes the picture |
-| RECOIL | decodes the picture: plain one-colour bitmap; reads the first picture |
+| RECOIL | reads the first picture only; no writing |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -56,9 +52,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 - [PBM2PIC.TGZ](http://cd.textfiles.com/blackphiles/PHILES/PSION/PBM2PIC.TGZ)
-- [deark](https://entropymine.com/deark/)
 - [Tom's Editor Desktop](https://fileformats.archiveteam.org/wiki/Tom%27s_Editor_Desktop)
 
 ## Documentation
@@ -86,7 +80,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Low byte first. An 8-byte header ends with the number of pictures. Each picture then has a 12-byte entry: a checksum, width, height, length, and the distance from the end of the entry to its data. Pixels are one bit each, not compressed, with the lowest bit on the left. Each row fills a whole number of 16-bit words.
 
 ## Open questions and notes
 
@@ -100,3 +94,4 @@ None recorded yet.
 - [dexvert: `src/format/image/psionPIC.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/psionPIC.js)
 - [recoil: `recoil.fu` line 5265](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L5265)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 373
+- <http://www.davros.org/psion/psionics/bitmap.fmt>

@@ -59,7 +59,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+No layout of its own was found. If the name is right, see [PCX](../p/pcx.md).
 
 ## Open questions and notes
 
