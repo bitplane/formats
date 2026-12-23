@@ -3,10 +3,10 @@ id: paint-3d-photos-mix-project
 name: "Paint 3D / Photos MIX project"
 also_known_as: []
 kinds: ["document, catalogue or container"]
-extensions: ["p3d"]
+extensions: []
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows 10"]
+developers: ["Microsoft"]
 first_released: "2017"
 date_basis: "sourced"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # Paint 3D / Photos MIX project
 
-No description yet.
+A saved project from Microsoft Paint 3D, released on 5 April 2017 and withdrawn from the Microsoft Store on 4 November 2024. Projects are kept in the app's own data folder.
 
 ## How to recognise it
 
-Not recorded yet.
+No signature was found. A recovery guide says the folder `AppData\Local\Packages\Microsoft.MSPaint_8wekyb3d8bbwe\LocalState\Projects` holds checkpoint folders and projects ending in `.json`.
 
 ## Versions and variants
 
@@ -59,8 +59,11 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- An earlier version of this page gave the extension `.p3d`. FileInfo lists `.p3d` for four other programs, among them KAUTARUMA Paint 3D Project Manager, but not for Microsoft Paint 3D, so it was removed.
+- The link with "MIX" projects in the Photos app was not confirmed.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Paint_3D>
+- [MiniTool: recovering Paint 3D projects](https://www.minitool.com/news/how-to-recover-paint-3d-projects.html)
+- [FileInfo: .p3d](https://fileinfo.com/extension/p3d)

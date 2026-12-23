@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["dcx"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "~1987"
-date_basis: "unsourced estimate"
+developers: ["Intel", "Digital Communications Associates"]
+first_released: "<=1990"
+date_basis: "sourced"
 registry_ids:
   just_solve: "DCX"
   pronom: ["x-fmt/348"]
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["dcx"]
 opened_by: "library"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: ["date"]
 ---
 
 # DCX
 
-DCX is an image file format based on [PCX](../p/pcx.md). It supports multiple images in a single file, and may be used for fax images.
+DCX is a file that holds several [PCX](../p/pcx.md) pictures. It is described in the Communicating Applications Specification by Intel and DCA, where it is one of the file types a fax board can send, one PCX per page.
 
 ## How to recognise it
 
@@ -32,44 +32,30 @@ Names other tools give it: `Multipage Zsoft Paintbrush Bitmap Graphics`, `DCX mu
 
 ## Versions and variants
 
-As PRONOM lists them:
+No versions of the DCX wrapper are known. The specification that describes it is version 1.2, copyright 1988 to 1990.
 
-| Name | Version | PRONOM |
-|---|---|---|
-| Multipage Zsoft Paintbrush Bitmap Graphics | not given | [x-fmt/348](https://pronom.nationalarchives.gov.uk/x-fmt/348) |
+PRONOM: [x-fmt/348](https://pronom.nationalarchives.gov.uk/x-fmt/348) (Multipage Zsoft Paintbrush Bitmap Graphics)
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow | reads |
+| Pillow | reads: all pages, up to 1,024 |
 | ImageMagick | reads and writes |
 | wuimg | decodes the picture |
 | iio2png | decodes the picture |
 | abydosconvert | decodes the picture |
-| ImageMagick (via dexvert) | separate converter |
 | GIMP | separate converter |
 | XnView | named in its format list, depth unknown |
-| deark | stored pictures only |
-| canvas5 (run by dexvert, win7) | another old program |
-| hiJaakExpress (run by dexvert, win7) | another old program |
-| pv (run by dexvert, dos) | another old program |
+| deark | extracts the PCX files as they are |
+| Canvas 5, HiJaak Express, Pictview (run by dexvert) | other old programs |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick)
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [abydos](http://snisurset.net/code/abydos/)
-
 ## Documentation
 
-- [PCX File Format Summary](https://www.fileformat.info/format/pcx/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats) (includes information about DCX)
-- [DCA/Intel Communicating Applications Specification](http://www.martinreddy.net/gfx/2d/DCX.txt) (page 54)
+- [DCA/Intel Communicating Applications Specification 1.2](http://www.martinreddy.net/gfx/2d/DCX.txt) (pages 53 to 55)
+- [PCX File Format Summary](https://www.fileformat.info/format/pcx/egff.htm), from the Encyclopedia of Graphics File Formats (includes information about DCX)
 
 ## Samples
 
@@ -83,7 +69,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [PCX](../p/pcx.md): stored inside
 
 ## Technical specification
 
@@ -101,12 +87,15 @@ Following that are the individual images, stored as embedded [PCX](../p/pcx.md) 
 
 ## Open questions and notes
 
-None recorded yet.
+1990 is the last copyright year of the specification that describes DCX. Whether it was already in the 1988 first version was not found.
 
 ## Sources
 
-- Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DCX), CC0
 - [dexvert: `src/format/image/dcx.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/dcx.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 506
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 199
+- Date: [CAS 1.2](http://www.martinreddy.net/gfx/2d/DCX.txt), copyright 1988, 1989, 1990
+- [Pillow: `src/PIL/DcxImagePlugin.py`](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/DcxImagePlugin.py)
+- [ImageMagick: `coders/pcx.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/pcx.c)
+- [deark: `modules/pcx.c` line 773](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/pcx.c#L773)

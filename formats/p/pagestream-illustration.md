@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["pageStreamIllustration"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # PageStream illustration (IFF ILUS)
 
-No description yet.
+A vector drawing made for PageStream, a desktop publishing program for the Amiga, Atari ST, Mac, Windows and Linux.
 
 ## How to recognise it
 
-Not recorded yet.
+An IFF file: `FORM` at offset 0 and `ILUS` at offset 8. From TrID, whose definition was made from 8 files.
 
 ## Versions and variants
 
@@ -53,7 +53,7 @@ None found yet.
 
 ## Related formats
 
-None recorded yet.
+- [DR2D](../d/dr2d.md): another IFF vector drawing from the Amiga
 
 ## Technical specification
 
@@ -62,8 +62,11 @@ Not written yet.
 ## Open questions and notes
 
 - an IFF file of type ILUS
+- PageStream dates from 1987, when it was called Publishing Partner. No source says when the ILUS format arrived. A web search found PageStream help files that name it, but on a site that does not allow automated reading.
+- Text strings TrID found in every sample include the colour names MAGENTA, YELLOW, BLACK, GREEN, WHITE and BLUE.
 
 ## Sources
 
 - Date: no source
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (PageStream Illustration (IFF ILUS)) scripts/p3_ia.py
+- <https://en.wikipedia.org/wiki/PageStream>

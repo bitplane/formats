@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["sd0", "sd1", "sd2", "hpk", "lpk", "mpk"]
 mime_types: []
 platforms: ["Atari ST/STE"]
-developers: []
-first_released: "~1987"
-date_basis: "unsourced estimate"
+developers: ["Thierry Decorniquet"]
+first_released: "<=1989"
+date_basis: "sourced"
 registry_ids:
   just_solve: "Dali"
   pronom: []
@@ -16,47 +16,41 @@ registry_ids:
   loc: []
   dexvert: ["dali"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # Dali
 
-Dali is a graphics program for the Atari ST.
-
-`SD0` files are 320x200 with 16 colors
-
-`SD1` files are 640x200 with 4 colors
-
-`SD2` files are 640x400 in mono
+Dali is a paint program for the Atari ST by Thierry Decorniquet, sold in France by Aux Logiciels Merveilleux. It saves whole-screen pictures, plain or packed, with the screen mode given only by the file extension.
 
 ## How to recognise it
 
-`.sc?` files are exactly 32128 bytes long.
-
-`.?pk` files are compressed.
+Plain files (`.sd0`, `.sd1`, `.sd2`) are exactly 32,128 bytes long, and the first four bytes seem always to be 0. Packed files (`.lpk`, `.mpk`, `.hpk`) have a 32-byte palette and then two decimal numbers written as text, each ended by CR LF.
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | Picture | Packed | Source |
+|---|---|---|---|
+| `.sd0` | 320 by 200, 16 colours | no | AtariForumWiki |
+| `.sd1` | 640 by 200, 4 colours | no | AtariForumWiki |
+| `.sd2` | 640 by 400, 2 colours | no | AtariForumWiki |
+| `.lpk` | 320 by 200, 16 colours | yes | AtariForumWiki |
+| `.mpk` | 640 by 200, 4 colours | yes | AtariForumWiki |
+| `.hpk` | 640 by 400, 2 colours | yes | AtariForumWiki |
+
+Atarimania lists program versions 3.1 (1989) and 4 (1990). Which one brought in packing was not found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
+| RECOIL | decodes the picture: plain and packed, all three modes; read only |
+| wuimg | decodes the picture: plain files only, by its own format list |
 | abydosconvert | decodes the picture |
-| wuimg | decodes the picture |
-| RECOIL | decodes the picture: plain .sd0 to .sd2 and packed .lpk, .mpk, .hpk |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
@@ -72,7 +66,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- Dali 3.1 (1989) and 4 (1990), Aux Logiciels Merveilleux, commercial: [Atarimania's page on version 4](https://www.atarimania.com/games/atari-st-utilities-dali-22804), with a disk image
 
 ## Related formats
 
@@ -81,6 +75,8 @@ None recorded yet.
 ## Technical specification
 
 Not written yet.
+
+In short: big-endian, with no header beyond the palette. Plain files hold the raw ST screen from offset 128. Packed files hold a table of repeat counts (bytes) and a table of 4-byte values; each value is repeated down the screen in strips 4 bytes wide, left to right.
 
 What the ArchiveTeam wiki says:
 
@@ -154,12 +150,15 @@ for (i=0; i<=156; i=i+4) {
 
 ## Open questions and notes
 
-None recorded yet.
+1989 is the year Atarimania gives for version 3.1. The year of the first version was not found.
 
 ## Sources
 
-- Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Dali), CC0
 - [dexvert: `src/format/image/dali.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/dali.js)
 - [recoil: `recoil.fu` line 13174](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L13174)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 112
+- Date: [Atarimania: Dali](https://www.atarimania.com/games/atari-st-utilities-dali-22804) (also author, publisher, versions)
+- [AtariForumWiki: Dali file format](https://temlib.org/AtariForumWiki/index.php/Dali_file_format)
+- [RECOIL: `recoil.fu` line 331](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L331) (`DaliStream`) and [RECOIL: `recoil.fu` line 13090](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L13090) (`DecodeSd`)
+- [wuimg: `FORMATS.txt`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/FORMATS.txt)

@@ -1,13 +1,13 @@
 ---
 id: datadiagrammingml
 name: "DataDiagrammingML"
-also_known_as: []
+also_known_as: ["DatadiagramML", "XML for Visio"]
 kinds: ["vector"]
 extensions: ["vdx", "vsx", "vtx"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "2003"
+platforms: ["Windows"]
+developers: ["Microsoft"]
+first_released: "2001"
 date_basis: "sourced"
 registry_ids:
   just_solve: "DataDiagrammingML"
@@ -16,37 +16,32 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # DataDiagrammingML
 
-DataDiagrammingML is an [XML](https://fileformats.archiveteam.org/wiki/XML)-based format which is one of the formats supported by Microsoft's [Visio](../v/visio.md) vector-graphic diagramming program starting in the 2003 version. This format is officially discontinued as of 2013.
-
-The three varieties were:
-
-- .VDX (XML Drawing)
-- .VSX (XML Stencil)
-- .VTX (XML Template)
+DatadiagramML is an XML form of Microsoft [Visio](../v/visio.md) drawings. It holds the same data as Visio's binary files: `.vdx` for drawings, `.vsx` for stencils and `.vtx` for templates. Microsoft first called it "XML for Visio".
 
 ## How to recognise it
 
-Not recorded yet.
+Text starting with an XML declaration, followed shortly by a `<VisioDocument` element.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| Microsoft Visio XML Drawing | 2003-2010 | [fmt/216](https://pronom.nationalarchives.gov.uk/fmt/216) |
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Visio 2002 | 2001 | XML format first supported, as "XML for Visio" | [Microsoft](https://learn.microsoft.com/en-us/previous-versions/office/developer/office-2010/ff768582(v=office.14)) |
+| Visio 2003 to 2010 | 2003 on | called DatadiagramML in documents from Visio 2007 on | Microsoft; PRONOM [fmt/216](https://pronom.nationalarchives.gov.uk/fmt/216) |
+| Visio 2013 | 2013 | discontinued | ArchiveTeam wiki |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| libvisio (.vdx) | decodes the picture |
+| Microsoft Visio 2002 to 2010 | original program: reads and writes |
+| libvisio (`.vdx`) | decodes the picture; a library for reading and converting Visio drawings |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -56,6 +51,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Wikipedia article (Microsoft Office XML formats)](https://en.wikipedia.org/wiki/Microsoft_Office_XML_formats)
 - [XML Reference Schemas (Microsoft download in EXE format)](http://www.microsoft.com/en-us/download/details.aspx?id=101)
+
+- [Overview of DatadiagramML](https://learn.microsoft.com/en-us/previous-versions/office/developer/office-2010/ff768582(v=office.14)) (Microsoft, for Visio 2010)
 
 ## Samples
 
@@ -75,7 +72,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+One XML document whose top element is `VisioDocument`. Element names mostly follow the cells of Visio's ShapeSheet and the properties of its object model, so the ShapeSheet reference also helps to explain the file. Microsoft's schema reference lists the elements.
 
 ## Open questions and notes
 
@@ -83,6 +80,8 @@ None recorded yet.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/DataDiagrammingML>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DataDiagrammingML), CC0
 - <https://raw.githubusercontent.com/LibreOffice/libvisio/master/src/lib/VDXParser.cpp>
+- Date: support began with Visio 2002, [Overview of DatadiagramML](https://learn.microsoft.com/en-us/previous-versions/office/developer/office-2010/ff768582(v=office.14)); add-ons for that version were out by July 2001, [Wikipedia: Microsoft Visio](https://en.wikipedia.org/wiki/Microsoft_Visio)
+- [libvisio README](https://raw.githubusercontent.com/LibreOffice/libvisio/master/README)
+- PRONOM [fmt/216](https://pronom.nationalarchives.gov.uk/fmt/216) (signature)

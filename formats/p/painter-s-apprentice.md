@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["ipa", "scr"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Russell Nelson and Patrick Naughton"]
 first_released: "<=1989"
 date_basis: "sourced"
 registry_ids:
@@ -16,7 +16,7 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["versions", "specification", "samples", "reverse engineering"]
 ---
 
@@ -72,9 +72,11 @@ Not written yet.
 
 - freeware
 - the commercial edition documented the formats
+- A web search found no layout for the pictures. TrID only knows the program's printer files (`.PRI`).
 
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/Painter's_Apprentice>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Painter%27s_Apprentice), CC0
 - <https://archive.org/details/msdos_PA_shareware>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Painter's Apprentice Printer Information)

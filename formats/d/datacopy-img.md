@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # Datacopy IMG
 
-No description yet.
+An image format that XnView's converter names "Datacopy IMG". The name suggests the scanner maker Datacopy, but no document linking the two was found.
 
 ## How to recognise it
 
@@ -62,7 +62,7 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+Searched the web for a Datacopy image format description, and archive.org titles (only Datacopy patents and unrelated reports came up). Nothing found.
 
 ## Sources
 

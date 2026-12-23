@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["pap"]
 mime_types: []
 platforms: ["Fractal Design Painter, Mac and Windows"]
-developers: []
+developers: ["Fractal Design"]
 first_released: "~1992"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["fractalDesignPainterPaperGrain"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # Painter paper grain
 
-No description yet.
+A library of paper textures for Fractal Design Painter. Each texture is a grey tile.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins `00 00 01 00 00` and has `00 00` then `FSPPFS` at offset 80. `FSPG` appears further in. From TrID, whose definition was made from 13 files.
 
 ## Versions and variants
 
@@ -52,7 +52,7 @@ None found yet.
 
 ## Related formats
 
-None recorded yet.
+- [Painter RIFF](../p/painter-riff.md): the same program's picture format
 
 ## Technical specification
 
@@ -62,6 +62,7 @@ Not written yet.
 
 - a saved Mac resource file holding one or more grey tiles (FSPG parts) with their names
 - the tiles are pictures, though used as texture
+- Painter was first published in 1991 ([Wikipedia](https://en.wikipedia.org/wiki/Corel_Painter)); no source dates the paper file itself.
 
 ## Sources
 

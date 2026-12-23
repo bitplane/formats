@@ -6,8 +6,8 @@ kinds: ["raster"]
 extensions: ["rif"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "1990"
+developers: ["Fractal Design, MetaCreations, Corel"]
+first_released: "1991"
 date_basis: "sourced"
 registry_ids:
   just_solve: "Painter RIFF"
@@ -16,17 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["painterRIF"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["versions"]
 ---
 
 # Painter RIFF
 
-Painter is raster based painting software. Originally developed by the Fractal Design Corporation for the Macintosh. Later became part of the MetaCreations product line, then in the year 2000 was bought by Corel Corporation (source: <https://web.archive.org/web/20000510195949/http://www.corel.com/news/2000/april/april_10_2000.htm>) (source: <https://web.archive.org/web/20000815061733/http://www.metacreations.com/press/corel-meta.shtml>). Creator Code `FSX3`
+The native picture format of Painter, a paint program that imitates natural materials. Fractal Design first published it for the Mac in 1991; it passed to MetaCreations and then, in 2000, to Corel ([press release](https://web.archive.org/web/20000815061733/http://www.metacreations.com/press/corel-meta.shtml)). The Mac creator code is `FSX3`.
+
+It has nothing to do with the RIFF container used by WAV and AVI.
 
 ## How to recognise it
 
 Names other tools give it: `Painter Raster Image Format bitmap`, `Painter Classic RIFF`.
+
+Begins `00 02 00 00` or `00 02 20 00`. The second form is marked in libmwaw as coming from Painter 6. Many files have the bytes 00 to FF in order at offset 64.
 
 ## Versions and variants
 
@@ -40,8 +44,8 @@ As PRONOM lists them:
 
 | Program | What it does |
 |---|---|
-| libmwaw (LibreOffice import library) | decodes the picture: "Fractal Design/MetaCreations/Corel Painter (v1-v10)"; bitmaps including the Huffman-style compression, text and spline zones partly |
-| painterClassic (run by dexvert, win7) | original program |
+| libmwaw (LibreOffice import library) | reads: its list says Painter v1 to v10; bitmaps including the Huffman kind, text and spline zones partly; no writing |
+| Painter | reads and writes; the program the format belongs to |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -71,7 +75,9 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Big-endian, going by libmwaw's reader, which was worked out by reverse engineering. A file is a chain of zones: the main picture, then floating layers and shapes. Each zone starts with a 64-byte header holding the size in pixels, flags, the position of the bitmap, the resolution in pixels per inch, the number of Huffman nodes, and the positions of its resources and of the next zone. If flag 2 is set, a 256-byte ordering table follows, then the Huffman tree.
+
+Each bitmap row starts with a type byte: 0 for Huffman-coded, 2 for a run-length scheme. A flag marks zones that are stored uncompressed.
 
 What the ArchiveTeam wiki says:
 
@@ -92,8 +98,9 @@ None recorded yet.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/Painter_RIFF>
+- Date: <https://en.wikipedia.org/wiki/Corel_Painter>; the ArchiveTeam wiki gives 1990
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Painter_RIFF), CC0
 - <https://raw.githubusercontent.com/deepin-community/libmwaw/master/src/lib/README>
 - [dexvert: `src/format/image/painterRIF.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/painterRIF.js)
 - <https://raw.githubusercontent.com/deepin-community/libmwaw/master/src/lib/CorelPainterParser.cxx>
+- <https://en.wikipedia.org/wiki/Corel_Painter>

@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # PackPNM
@@ -32,13 +32,13 @@ Apparently, the header of the file is left unchanged, except that the first byte
 
 ## Versions and variants
 
-None recorded yet.
+The version is stored in the file and must match the program. The published source is version 1.6, which has experimental Radiance HDR support and still accepts files marked 1.4.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| packPNM | separate converter |
+| packPNM | reads and writes files of its own version; turns them back into PNM, BMP or HDR |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -46,7 +46,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 Not all of these have been checked against the table above.
 
-- [packPNM](http://packjpg.encode.ru/?page_id=73)
   - [GitHub repository](https://github.com/packjpg/packPNM)
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
 
@@ -62,15 +61,16 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- packPNM writes the format. Source: <https://github.com/packjpg/packPNM>
 
 ## Related formats
 
-None recorded yet.
+- [packJPG](../p/packjpg.md): sister tool for JPEG
+- [PBM, PGM and PPM](../p/pbm-pgm-ppm.md), [BMP](../b/bmp.md), [Radiance HDR](../r/radiance-hdr.md): what goes in and comes out
 
 ## Technical specification
 
-Not written yet.
+The header of the original file, with its first byte changed to `S`, then one byte for the version (16 means 1.6), then the pixels as one arithmetic-coded stream.
 
 ## Open questions and notes
 
@@ -81,3 +81,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/PackPNM>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PackPNM), CC0
 - <https://raw.githubusercontent.com/packjpg/packPNM/master/README.md>
+- [packPNM: `source/packpnm.cpp`](https://github.com/packjpg/packPNM/blob/master/source/packpnm.cpp)

@@ -6,9 +6,9 @@ kinds: ["icon or cursor"]
 extensions: ["info"]
 mime_types: []
 platforms: ["p.OS"]
-developers: []
-first_released: "1997"
-date_basis: "unsourced estimate"
+developers: ["proDAD"]
+first_released: "~1997"
+date_basis: "estimate, from the date of the pre-release CD"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["pOSWorkbenchIcon"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # p.OS Workbench icon
 
-No description yet.
+The icon file of p.OS, an operating system for the Amiga by proDAD. A pre-release CD is dated August 1997 on archive.org. The files carry the same `.info` extension as ordinary Amiga icons but are built differently.
 
 ## How to recognise it
 
-Not recorded yet.
+An IFF file: `FORM` at offset 0 and `PICNDOBJ` at offset 8. An `AGFX` chunk appears further in. From TrID, whose definition was made from 75 files.
 
 ## Versions and variants
 
@@ -52,7 +52,7 @@ None found yet.
 
 ## Related formats
 
-None recorded yet.
+- [Amiga Workbench icon](../a/amiga-workbench-icon.md): same extension, different layout
 
 ## Technical specification
 
@@ -62,9 +62,10 @@ Not written yet.
 
 - an IFF file of type PICN with an AGFX part, the picture kind p.OS used
 - ordinary Amiga icon readers do not take it
+- A web search and archive.org turned up no description of the icon layout.
 
 ## Sources
 
-- Date: no source
+- Date: [archive.org: p.OS Pre-Release CD](https://archive.org/details/pos-amiga), dated 1997-08-01
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (p.OS-Workbench icon)
 - <https://archive.org/details/pos-amiga>

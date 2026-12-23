@@ -16,37 +16,31 @@ registry_ids:
   loc: []
   dexvert: ["pabxBackground"]
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "reverse engineering"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # PABX background
 
-PABX background is a raster image format.
-
-We have not located any information about its origin, but because [XnView](https://fileformats.archiveteam.org/wiki/XnView) supports writing it, we can deduce some things about it.
+A small text file holding a picture with a palette, one letter per pixel. XnView writes it under the name "PABX background". Who made it, and for which program, is not known.
 
 ## How to recognise it
+
+The file begins with the text `PIX ` followed by the size.
 
 Names other tools give it: `PABX Background bitmap`, `PABX background :pabx:`.
 
 ## Versions and variants
 
-None recorded yet.
+Only one form is known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| XnView | named in its format list, depth unknown |
+| XnView | listed as `pabx` in the NConvert format table; the ArchiveTeam wiki says XnView can write it |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 
 ## Documentation
 
@@ -66,7 +60,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Plain text. The first line is `PIX`, the width, the height and the number of colours. One line per colour follows: a character and a `#` colour with 16 bits per channel in hexadecimal. The rows come last, one character per pixel. The palette in the example has unused entries filled with black. This is read from the one example below, not from a specification.
 
 What the ArchiveTeam wiki says:
 
@@ -101,6 +95,7 @@ Here is an example file:
 ## Open questions and notes
 
 - easy to read, but no open reader found
+- A web search for the name found nothing about where it comes from.
 
 ## Sources
 
@@ -108,3 +103,4 @@ Here is an example file:
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PABX_background), CC0
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 314
 - <http://fileformats.archiveteam.org/wiki/PABX_background> samples/pabxBackground
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (PABX Background bitmap)

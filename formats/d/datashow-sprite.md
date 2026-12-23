@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["spr"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["René Michael Plambek"]
 first_released: "1994"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["dataShowSprite"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # DataShow Sprite
@@ -36,21 +36,16 @@ Names other tools give it: `DataShow Sprite`.
 
 ## Versions and variants
 
-None recorded yet.
+No versions of the format are known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| abydosconvert | decodes the picture: marked "Yes" on its own list |
+| DataShow 5.0A and later, DataShow Pro (DOS) | original program |
+| abydosconvert | decodes the picture: all frames, 256 colours with the first one transparent; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- DataShow [Pro]: Refer to [DataShow GRA](../d/datashow-gra.md).
 
 ## Documentation
 
@@ -63,15 +58,28 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+See [DataShow GRA](../d/datashow-gra.md) for the list of DataShow versions.
 
 ## Related formats
 
-None recorded yet.
+- [DataShow GRA](../d/datashow-gra.md) and [DataShow screen](../d/datashow-screen.md): from the same program
 
 ## Technical specification
 
 Not written yet.
+
+From abydos:
+
+| Offset | Size | Contents |
+|---|---|---|
+| 0 | 13 | length byte and `DataShow Icon` |
+| | 1 | number of frames |
+| | 1 | not explained |
+| | 1 | width minus 1 |
+| | 1 | height minus 1 |
+| | | frames, one byte per pixel, stored column by column |
+
+There is no palette; abydos uses the standard VGA 256-colour one. A few extra bytes of unknown use can follow each frame.
 
 What the ArchiveTeam wiki says:
 
@@ -95,3 +103,5 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/DataShow_Sprite>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DataShow_Sprite), CC0
 - [abydos' format list](http://snisurset.net/code/abydos/)
+- [abydos 0.2.12](http://snisurset.net/code/abydos/files/abydos-0.2.12.tar.xz), `plugins/datashow.c`
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (DataShow Sprite/icon)

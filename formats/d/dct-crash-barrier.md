@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["dct"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Andy Green, Crash Barrier Ltd"]
 first_released: "<=1991"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["specification", "samples", "reverse engineering"]
 ---
 
 # DCT (Crash Barrier)
@@ -32,19 +32,13 @@ DCT files created by DCT Coder 1.2 are observed to start with ASCII "`DcT1.2`", 
 
 ## Versions and variants
 
-None recorded yet.
+Only the files of DCT Coder 1.2 are known.
 
 ## What opens it
 
 No open reader for the full picture was found.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [DCT software v1.2](http://cd.textfiles.com/640swstudio/COMPRESS/DCT1_2.ZIP)
-
-Ed. note: The decoder only displays a DCT image, with no option to convert it to another format. The software seems to be very picky about a number of things. To confirm that it does do something, test it with a GIF87 image no more than 320x200 pixels in size, with a light-colored background.
+The program's own decoder shows a picture on screen but cannot convert it (ArchiveTeam wiki).
 
 ## Documentation
 
@@ -56,8 +50,8 @@ None recorded yet.
 
 ## Original software
 
-- DCT 1.2; DOS; shareware
-- Where: DCT1_2.ZIP (DOS) at textfiles.com
+- [DCT software v1.2](http://cd.textfiles.com/640swstudio/COMPRESS/DCT1_2.ZIP); DOS; shareware; writes the format
+- The ArchiveTeam wiki notes that the program is fussy about its input, and suggests trying a GIF87 picture of at most 320 by 200 pixels with a light background
 - Best starting point available: a program that writes it
 
 ## Related formats
@@ -71,6 +65,7 @@ Not written yet.
 ## Open questions and notes
 
 - Other work: PNGCrushCS open issue #545 (DCT (Crash Barrier))
+- The ArchiveTeam wiki page is the only description found.
 
 ## Sources
 

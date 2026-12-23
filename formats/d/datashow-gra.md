@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["gra"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["René Michael Plambek"]
 first_released: "<=1991"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["dataShowGraphic"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # DataShow GRA
@@ -50,28 +50,16 @@ A GRA file can perhaps be identified using the file size, and the first 3 or 4 b
 
 ## Versions and variants
 
-None recorded yet.
+The file carries no version. It differs by screen mode; the table above lists the eleven modes with their sizes.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| abydosconvert | decodes the picture: marked "Yes" on its own list |
+| DataShow and DataShow Pro (DOS) | original program: reads the format in its Draw Center |
+| abydosconvert | decodes the picture: treats every file as 16 colours in four planes, so the 256-colour and CGA modes are not covered; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [DataShow v1.5B](http://cd.textfiles.com/daytime/003a/show15.zip) (1991-06)
-- [DataShow v2.5A](http://cd.textfiles.com/nightowl/nopv07/013A/SHOW25A.ZIP) (1992-03)
-- [DataShow v4.3A](http://cd.textfiles.com/cream/cream05/screen/show43a.zip) (1994-06)
-- [DataShow v5.0A](http://cd.textfiles.com/cream/cream06/screen/show50a.zip) (1994-11)
-- [DataShow v7.0A](http://cd.textfiles.com/cream/cream09/screen/show70.zip) (1995-08)
-- [DataShow, Pro Version 1.0A](http://cd.textfiles.com/cream/cream11/cream11-02/extra_2/dshow10.zip) (1995-10)
-- [DataShow, Pro Version 1.4A](http://cd.textfiles.com/simtel/simtel9703/disk1/DISC1/MMEDIA/DSHOW14A.ZIP) (1996-03)
-- [abydos](http://snisurset.net/code/abydos/)
 
 ## Documentation
 
@@ -85,15 +73,30 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+René Michael Plambek's DataShow for DOS, from the ArchiveTeam wiki's list:
+
+- [DataShow v1.5B](http://cd.textfiles.com/daytime/003a/show15.zip) (1991-06), [v2.5A](http://cd.textfiles.com/nightowl/nopv07/013A/SHOW25A.ZIP) (1992-03), [v4.3A](http://cd.textfiles.com/cream/cream05/screen/show43a.zip) (1994-06), [v5.0A](http://cd.textfiles.com/cream/cream06/screen/show50a.zip) (1994-11), [v7.0A](http://cd.textfiles.com/cream/cream09/screen/show70.zip) (1995-08)
+- [DataShow Pro 1.0A](http://cd.textfiles.com/cream/cream11/cream11-02/extra_2/dshow10.zip) (1995-10), [Pro 1.4A](http://cd.textfiles.com/simtel/simtel9703/disk1/DISC1/MMEDIA/DSHOW14A.ZIP) (1996-03)
 
 ## Related formats
 
-None recorded yet.
+- [DataShow screen](../d/datashow-screen.md): text screen from the same program
+- [DataShow Sprite](../d/datashow-sprite.md): small animated pictures from the same program
 
 ## Technical specification
 
 Not written yet.
+
+Little-endian, uncompressed. The 16-colour layout, from abydos:
+
+| Offset | Size | Contents |
+|---|---|---|
+| 0 | 2 | width minus 1 |
+| 2 | 2 | height minus 1 |
+| 4 | | pixels: for each row, four bitplanes one after another, highest plane first |
+
+- There is no palette in the file; abydos uses the standard 16 PC colours.
+- In the larger modes the second field is smaller than the real height (for example 201 for 640 by 480), and the files are a few bytes longer than one picture needs. That would fit a picture saved in several strips, each with its own header, but this has not been checked.
 
 What the ArchiveTeam wiki says:
 
@@ -124,3 +127,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/DataShow_GRA>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DataShow_GRA), CC0
 - [abydos' format list](http://snisurset.net/code/abydos/)
+- [abydos 0.2.12](http://snisurset.net/code/abydos/files/abydos-0.2.12.tar.xz), `plugins/datashow.c`

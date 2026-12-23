@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["jbf"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Jasc Software"]
 first_released: "~1998"
 date_basis: "estimate, with a sourced limit of >=1992"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: ["date"]
 ---
 
 # PaintShop Pro Browser Cache
@@ -32,11 +32,13 @@ Files begin with a 15-byte signature: "`JASC BROWS FILE`".
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 1.0, 1.1 | not found | Paint Shop Pro 3 to 5; 8-bit bitmaps with their own run-length coding | [jbfinspect](https://github.com/0x09/jbfinspect/blob/master/jbfinspect.c) |
+| 1.3 | not found | a different run-length code | same |
+| 2.x | not found | Paint Shop Pro 6 and later; thumbnails are JPEG files | same |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| PaintShop Pro Browser Cache File | not given | [fmt/217](https://pronom.nationalarchives.gov.uk/fmt/217) |
+PRONOM has one record for all of them: [fmt/217](https://pronom.nationalarchives.gov.uk/fmt/217).
 
 ## What opens it
 
@@ -44,10 +46,8 @@ As PRONOM lists them:
 |---|---|
 | deark (C, open source) | decodes the picture: takes out the thumbnails |
 | jbfinspect (C, open source) | decodes the picture: parser with the format described in its source |
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: layout from: published spec; built from three other readers, no sample seen; own claims: written files checked with XnView |
 | XnView | named in its format list, depth unknown |
-
-PNGCrushCS says its layout came from: published spec.
+| PNGCrushCS | reads; its layout came from other readers and its author saw no sample |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -55,10 +55,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 Not all of these have been checked against the table above.
 
-- [jbfinspect](http://github.com/0x09/jbfinspect)
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) (Supports version 2.x only?)
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
@@ -74,11 +71,14 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [PaintShop Pro](../p/paintshop-pro.md): the program that wrote it
+- [BMP](../b/bmp.md) and [JPEG](../j/jpeg.md): what the thumbnails are stored as
 
 ## Technical specification
 
-Not written yet.
+Little-endian, except the version. A 1,024-byte header holds the signature, major and minor version, number of pictures, the folder path and the volume label. Entries follow one after another, each with the file name, size in pixels, colour depth, file size and date, then the thumbnail.
+
+Version 1 entries hold a Windows bitmap header and run-length-coded 8-bit pixels; the palette is fixed and not stored. Version 2 entries hold a JPEG with its length in front.
 
 ## Open questions and notes
 
@@ -92,3 +92,4 @@ None recorded yet.
 - <https://github.com/0x09/jbfinspect>
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/PaintShopBrowser`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/PaintShopBrowser)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 321
+- [jbfinspect: `jbfinspect.c`](https://github.com/0x09/jbfinspect/blob/master/jbfinspect.c)

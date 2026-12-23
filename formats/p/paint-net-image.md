@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["pdn"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Rick Brewster, dotPDN LLC"]
 first_released: "2004"
 date_basis: "sourced"
 registry_ids:
@@ -16,7 +16,7 @@ registry_ids:
   loc: []
   dexvert: ["paintDotNetImage"]
 opened_by: "open tool"
-status: draft
+status: researched
 needs: ["versions"]
 ---
 
@@ -32,15 +32,21 @@ Names other tools give it: `Paint.NET Image`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Original | in use by January 2005 | the program's document object, saved with .NET serialisation and packed with gzip | [Rick Brewster's blog](https://web.archive.org/web/20051230140736/http://blogs.msdn.com:80/rickbrew/archive/2005/01/18/355571.aspx) |
+| `PDN3` | not found | a signature and an XML header in front of the serialised data | [pypdn source](https://github.com/addisonElliott/pypdn/blob/master/pypdn/reader.py) |
+| New format | planned for Paint.NET 6.0, 2028 | drops .NET serialisation; public documentation promised | [Paint.NET roadmap](https://paint.net/roadmap.html) |
+
+Wikipedia gives 2027 for version 6.0; the roadmap is the program's own page.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| vibe2png (AI-written decoder in dexvert) | decodes the picture |
-| pypdn | decodes the picture: Python package that reads the layers; written by a person, so the AI-written decoder is no longer the only one |
-| paintDotNet (run by dexvert, win7) | original program |
+| pypdn | reads `PDN3` files only, with every layer, its opacity, visibility and blend mode; can flatten them; no writing. Python |
+| Paint.NET | reads and writes; the program the format belongs to |
+| dexvert (paintDotNetImage) | reads; an AI-written decoder |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -48,10 +54,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 Not all of these have been checked against the table above.
 
-- [Paint.NET official site](http://www.getpaint.net/) (which, confusingly enough, isn't actually at paint.net itself, which belongs to an actual paint company!)
 - [Lazpaint](http://wiki.freepascal.org/LazPaint)
 - [IrfanView](https://www.irfanview.com/)
-- [vibe2png:paintDotNetImage](https://github.com/Sembiance/dexvert/tree/main/bin/vibe2png/paintDotNetImage)
 
 ## Documentation
 
@@ -70,7 +74,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Paint.NET](https://www.getpaint.net/), Windows, still developed
 
 ## Related formats
 
@@ -99,4 +103,6 @@ None recorded yet.
 - Date: <https://en.wikipedia.org/wiki/Paint.NET>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Paint.NET_image), CC0
 - [dexvert: `src/format/image/paintDotNetImage.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/paintDotNetImage.js)
-- `sources/p3/misc/pypdn2.md` (survey file; public link needed) (github.com/addisonElliott/pypdn)
+- [pypdn](https://github.com/addisonElliott/pypdn)
+- [pypdn: `pypdn/reader.py`](https://github.com/addisonElliott/pypdn/blob/master/pypdn/reader.py)
+- <https://paint.net/roadmap.html>

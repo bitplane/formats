@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["pmg"]
 mime_types: []
 platforms: ["Commodore 64"]
-developers: []
+developers: ["Mark Riley"]
 first_released: "1983"
 date_basis: "sourced"
 registry_ids:
@@ -16,38 +16,34 @@ registry_ids:
   loc: []
   dexvert: ["pmg"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Paint Magic
 
-Paint Magic is a graphics program for the Commodore 64.
+A multicolour picture saved by Paint Magic, a joystick-driven paint program for the Commodore 64 by Mark Riley.
 
 ## How to recognise it
 
 Names other tools give it: `Paint Magic :pmg:`.
 
+There is no signature. Readers look for a file of exactly 9,332 bytes.
+
 ## Versions and variants
 
-None recorded yet.
+Only one form is known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | view64 | decodes the picture |
-| wuimg | decodes the picture |
-| RECOIL | decodes the picture: one fixed size of 9,332 bytes |
+| wuimg | reads the 9,332-byte file; no writing |
+| RECOIL | reads the 9,332-byte file; no writing |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
@@ -66,11 +62,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [KoalaPainter](../k/koalapainter.md): same screen mode, with a full colour table
 
 ## Technical specification
 
-Not written yet.
+An uncompressed memory dump, shown at 160x200 in 16 colours. The 8,000-byte bitmap is at offset 0x74, the background colour at 0x1FB4 and the cell colours at 0x2074. Unlike [KoalaPainter](../k/koalapainter.md) there is no colour table: one byte at 0x1FB7 gives the third colour for the whole picture.
 
 ## Open questions and notes
 
@@ -83,3 +79,5 @@ None recorded yet.
 - [dexvert: `src/format/image/pmg.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/pmg.js)
 - [recoil: `recoil.fu` line 10835](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10835)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 320
+- [wuimg: `src/lib/c64.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/c64.c#L383)
+- [My Commodore 64: the "magic" in Paint Magic](http://www.mycommodore64.com/2011/07/22/the-magic-in-paint-magic/)

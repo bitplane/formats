@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["pix"]
 mime_types: []
 platforms: []
-developers: ["MetaCreations"]
-first_released: "1990"
-date_basis: "sourced"
+developers: ["Fractal Design"]
+first_released: ">=1991"
+date_basis: "sourced limit: Painter was first published in 1991"
 registry_ids:
   just_solve: "Painter PIX"
   pronom: []
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["date", "versions"]
 ---
 
 # Painter PIX
 
-Early [Painter](../p/painter-riff.md) software would create a "PREVIEW.PIX" file which contained a thumbnail of every file in the folder. (source: <http://forums.cgsociety.org/t/how-to-preview-painter-files/1017453/3>) This thumbnail would display when opening the file in Painter.
+`PREVIEW.PIX` is a file that early versions of [Painter](../p/painter-riff.md) made in a folder of pictures, holding a thumbnail of each one. Painter showed the thumbnail when opening a file ([CGSociety forum](http://forums.cgsociety.org/t/how-to-preview-painter-files/1017453/3), by way of the ArchiveTeam wiki).
 
 ## How to recognise it
 
@@ -51,11 +51,12 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- Painter wrote these files. Painter 4 is on [archive.org](https://archive.org/details/PAINTER4CD).
 
 ## Related formats
 
-None recorded yet.
+- [Painter RIFF](../p/painter-riff.md): the pictures the thumbnails stand for
+- [PICT](../p/pict.md): how each thumbnail is stored
 
 ## Technical specification
 
@@ -73,6 +74,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/Painter_PIX>
+- Date: <https://en.wikipedia.org/wiki/Corel_Painter>; the ArchiveTeam wiki gives 1990
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Painter_PIX), CC0
 - <https://archive.org/details/PAINTER4CD>

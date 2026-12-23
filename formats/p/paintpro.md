@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["pic"]
 mime_types: []
 platforms: ["Atari ST/STE"]
-developers: []
+developers: ["Bernd Lohr"]
 first_released: "1986"
 date_basis: "sourced"
 registry_ids:
@@ -16,42 +16,36 @@ registry_ids:
   loc: []
   dexvert: ["paintPro"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # PaintPro
 
-PaintPro is a graphics program for the Atari line of computers. Earlier versions were called PlusPaint ST.
+PaintPro is a paint program for the Atari ST, published in 1986 by Abacus Software, and by Data Becker in Germany. Earlier versions were called PlusPaint ST. Its pictures can be one or two screens high.
 
 ## How to recognise it
 
-`.pic` files are exactly 32034 bytes long.
+`.pic` files are 32,034 bytes long, or 64,034 bytes for double-height pictures. The first two bytes give the screen mode. There is no signature.
 
 ## Versions and variants
 
-None recorded yet.
+| Variant | Size | Source |
+|---|---|---|
+| Standard: 320x200, 640x200 or 640x400 | 32,034 bytes | [Atari Forum Wiki](https://temlib.org/AtariForumWiki/index.php/PaintPro_ST/PlusPaint_ST) |
+| Double height: 320x400, 640x400 or 640x800 | 64,034 bytes | same |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: 64,034-byte double-height screen in DecodeStPi, and the .bil screen |
+| RECOIL | reads both sizes; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-### More links
-
-- [PaintPro](http://www.atarimania.com/utility-atari-st-paintpro_28304.html)
-- [Format Info](https://www.atari-forum.com/index.php/PaintPro_ST/PlusPaint_ST)
+- [Atari Forum Wiki: PaintPro ST/PlusPaint ST](https://temlib.org/AtariForumWiki/index.php/PaintPro_ST/PlusPaint_ST)
 
 ## Samples
 
@@ -59,15 +53,15 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- PaintPro 1.21; [Atarimania](https://www.atarimania.com/games/atari-st-utilities-paintpro-28304) has the program and a scanned manual
 
 ## Related formats
 
-None recorded yet.
+- [DEGAS image](../d/degas-image.md): standard files are identical to uncompressed DEGAS pictures
 
 ## Technical specification
 
-Not written yet.
+The same as an uncompressed DEGAS picture: a 16-bit mode word, 16 palette words, then the ST screen bitmap, big-endian. Double-height files just have a bitmap twice as long.
 
 ## Open questions and notes
 
@@ -75,6 +69,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/PaintPro>
+- Date: [Atarimania: PaintPro](https://www.atarimania.com/games/atari-st-utilities-paintpro-28304)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PaintPro), CC0
 - [recoil: `recoil.fu` line 12904](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L12904)

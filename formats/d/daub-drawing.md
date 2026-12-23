@@ -2,13 +2,13 @@
 id: daub-drawing
 name: "DAUB drawing"
 also_known_as: []
-kinds: ["raster"]
+kinds: ["vector"]
 extensions: ["dob"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "?1990"
-date_basis: "estimate, with a sourced limit of <=1993"
+platforms: ["Windows"]
+developers: ["Tim Parish"]
+first_released: "<=1993"
+date_basis: "sourced"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,21 +16,29 @@ registry_ids:
   loc: []
   dexvert: ["daubDrawing"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "reverse engineering"]
 ---
 
 # DAUB drawing
 
-No description yet.
+The drawing file of DAUB, a Windows 3.x shareware program by Tim Parish for calligraphy and brush-like drawing. It is a vector format: strokes keep their path and attributes and can be changed after drawing.
 
 ## How to recognise it
+
+TrID's definition for DAUB 2.x, made from 3 files, looks for the text `DDBB2` at the start.
 
 Names other tools give it: `DAUB drawing`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| DAUB 1.24 | 1993 | not found | [archive.org](https://archive.org/details/DAUB124_ZIP) |
+| DAUB 1.5 | 1994 | not found | [archive.org](https://archive.org/details/DAUB15_ZIP) |
+| DAUB 2.x | not found | file starts with `DDBB2` | TrID |
+
+Whether version 1 files start differently was not found.
 
 ## What opens it
 
@@ -53,8 +61,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-- DAUB 1.5 (1994); Windows 16-bit; shareware
-- Where: DAUB 1.5 on archive.org
+- DAUB 1.24 (1993); Windows 16-bit; shareware; can export EPS: [archive.org](https://archive.org/details/DAUB124_ZIP)
+- DAUB 1.5 (1994); Windows 16-bit; shareware: [archive.org](https://archive.org/details/DAUB15_ZIP)
 - Best starting point available: a program that writes it
 
 ## Related formats
@@ -67,10 +75,11 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+An earlier version of this page called the format raster; both archive.org descriptions of the program say it is vector based.
 
 ## Sources
 
 - Date: <https://archive.org/details/DAUB124_ZIP>
 - [dexvert: `src/format/image/daubDrawing.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/daubDrawing.js)
 - <https://archive.org/details/DAUB15_ZIP>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (DAUB drawing (v2.x))

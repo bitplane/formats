@@ -16,35 +16,29 @@ registry_ids:
   loc: []
   dexvert: ["p3c"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions", "original software"]
 ---
 
 # D-GRAPH
 
-D-GRAPH is a graphics program for the Atari line of computers. Little is known about it.
+D-GRAPH is a graphics program for Atari ST computers. `.p3c` is its compressed picture: two 16-colour screens of 320 by 200 pixels that are shown as one blended picture, which gives up to 136 apparent colours. Who wrote it and when was not found.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.p3c`. There is no signature. The file starts with a decimal number written as text and ended by CR LF, which is the packed size of the first screen.
 
 ## Versions and variants
 
-None recorded yet.
+Only the compressed picture (`.p3c`) is known from readers. RECOIL calls it "D-GRAPH (compressed)", which suggests an uncompressed form, but none was found described.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: packed 16-colour screen |
+| RECOIL | decodes the picture: both screens, blended; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 
 ## Documentation
 
@@ -60,18 +54,31 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Crack Art](../c/crack-art.md): same compression
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's decoder:
+
+| Part | Contents |
+|---|---|
+| text number + CR LF | packed size of the first screen |
+| 32 bytes | ST palette, 16 big-endian words, used for both screens |
+| packed data | first screen |
+| text number + CR LF | packed size of the second screen |
+| packed data | second screen, up to the end of the file |
+
+- Each screen unpacks to 32,000 bytes in the normal ST low-resolution layout (320 by 200, four interleaved bitplanes).
+- RECOIL unpacks it with the same code as Crack Art: a 4-byte start (escape byte, default byte, 16-bit column step), then run-length codes led by the escape byte, written out column by column.
+- The two screens are averaged for display.
 
 ## Open questions and notes
 
-None recorded yet.
+Looked for the program, its author and its date by web search and in RECOIL's release notes; nothing found.
 
 ## Sources
 
-- Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/D-GRAPH), CC0
 - [recoil: `recoil.fu` line 13779](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L13779)
+- [RECOIL: `recoil.fu` line 13776](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L13776) (`DecodeP3c`) and [RECOIL: `recoil.fu` line 1832](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L1832) (`CaStream`, the unpacker)
+- [RECOIL: `formats.xml` line 379](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/formats.xml#L379) (size and colours)

@@ -5,9 +5,9 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["scr"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "~1990"
+platforms: ["DOS"]
+developers: ["René Michael Plambek"]
+first_released: "~1991"
 date_basis: "unsourced estimate"
 registry_ids:
   just_solve: ""
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["dataShowScreen"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions"]
 ---
 
 # DataShow screen
 
-No description yet.
+A text-mode screen saved by DataShow, a DOS presentation program by René Michael Plambek. It stores characters and colour attributes, not pixels.
 
 ## How to recognise it
 
-Not recorded yet.
+Extension `.scr`. dexvert found the bytes `01 01 19 50` at offset 2 in all its samples and says it is not sure that always holds. The last two of those are the size of the screen, 25 rows by 80 columns.
 
 ## Versions and variants
 
@@ -36,7 +36,7 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| abydosconvert | decodes the picture: marked "Yes" on its own list |
+| abydosconvert | decodes the picture: draws the text in an 8 by 16 PC font; read only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -50,21 +50,36 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+See [DataShow GRA](../d/datashow-gra.md) for the list of DataShow versions.
 
 ## Related formats
 
-None recorded yet.
+- [DataShow GRA](../d/datashow-gra.md) and [DataShow Sprite](../d/datashow-sprite.md): picture formats from the same program
 
 ## Technical specification
 
-Not written yet.
+Little-endian, from abydos:
+
+| Offset | Size | Contents |
+|---|---|---|
+| 0 | 2 | size |
+| 2 | 2 | not explained; `01 01` in dexvert's samples |
+| 4 | 1 | rows |
+| 5 | 1 | columns |
+| 6 | 2 | size of the packed text, plus 1 |
+| 8 | 2 | length of the first plain run in the text |
+| 10 | 2 | length of the first plain run in the attributes |
+| 12 | | packed characters, then packed attributes |
+
+Characters and attributes are packed separately with the same scheme: a plain run, then a 5-byte code (length of the next plain run, repeated byte, repeat count), and so on. Every stored byte is inverted (255 minus the value).
 
 ## Open questions and notes
 
-None recorded yet.
+The oldest DataShow version known is 1.5B (June 1991, per the ArchiveTeam wiki). Whether that version already used this screen format was not checked, so the year is still an estimate.
 
 ## Sources
 
-- Date: no source
 - [abydos' format list](http://snisurset.net/code/abydos/)
+- Date: estimate from the list of DataShow versions, [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DataShow_GRA)
+- [abydos 0.2.12](http://snisurset.net/code/abydos/files/abydos-0.2.12.tar.xz), `plugins/datashow.c`
+- [dexvert: `src/format/image/dataShowScreen.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/dataShowScreen.js)

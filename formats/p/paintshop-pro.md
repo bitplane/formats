@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["paintShopPro"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # PaintShop Pro
@@ -69,29 +69,26 @@ Names other tools give it: `Paint Shop Pro Image`, `Corel Paint Shop Pro Bild Da
 
 ## Versions and variants
 
-As PRONOM lists them:
+The software and PRONOM numbers are in the table above. Specifications were published for these file versions:
 
-| Name | Version | PRONOM |
+| File version | Program | Source |
 |---|---|---|
-| Paint Shop Pro Image | 10 | [fmt/349](https://pronom.nationalarchives.gov.uk/fmt/349) |
+| 3.0 | Paint Shop Pro 5 | notice dated 1998, quoted in [GIMP's reader](https://raw.githubusercontent.com/GNOME/gimp/master/plug-ins/common/file-psp.c) |
+| 4.0 | Paint Shop Pro 6 | [specification](https://web.archive.org/web/20220314151636/http://telegraphics.com.au/svn/pspformat/trunk/psp6spec.pdf); adds adjustment layers and composite images |
+| 5.0 | Paint Shop Pro 7 | [specification](https://web.archive.org/web/20050712092409/http://telegraphics.com.au/svn/pspformat/trunk/psp7spec.pdf); adds paper and pattern bitmaps |
+| 6.0 | Paint Shop Pro 8 | [specification](https://web.archive.org/web/20220314151644/http://telegraphics.com.au/svn/pspformat/trunk/psp8spec.pdf) |
+| 7.0 | Paint Shop Pro 9.01 | [specification, May 2005](https://ftpmirror.your.org/pub/misc/ftp.corel.com/pub/documentation/PSP/PSP%20File%20Format%20Specification%207.pdf) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GIMP | decodes the picture: its source reads layers of .psp; adjustment and vector layers and layer masks are not supported |
-| XnView | named in its format list, depth unknown |
-| canvas (run by dexvert, win7) | another old program |
+| GIMP | reads raster layers; not adjustment or vector layers or layer masks. Its source also has an export routine with a choice of no compression, RLE or LZ77 |
+| XnView | NConvert lists PSP images, brushes, frames, masks, patterns, tubes and textures; how much it reads is not stated |
+| PaintShop Pro | reads and writes; the program the format belongs to |
+| Canvas | named by the ArchiveTeam wiki and run by dexvert |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [GIMP](https://fileformats.archiveteam.org/wiki/GIMP)
-- [Canvas](https://fileformats.archiveteam.org/wiki/Canvas)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 
 ## Documentation
 
@@ -108,11 +105,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [PaintShop Pro Browser Cache](../p/paintshop-pro-browser-cache.md): thumbnails made by the same program
 
 ## Technical specification
 
-Not written yet.
+Little-endian. The file starts with a 32-byte signature, `Paint Shop Pro Image File`, then the major and minor version. After that come blocks, each starting with `~BK`, a block type and a length: image attributes, creator data, layers, colour palette, thumbnails and so on. Each layer holds channels, stored raw, with run-length coding or with LZ77 (zlib in GIMP's reader). Composite images and thumbnails can also be JPEG.
 
 What the ArchiveTeam wiki says:
 
@@ -135,12 +132,14 @@ What the ArchiveTeam wiki says:
 
 ## Open questions and notes
 
-None recorded yet.
+- 1990 is the release of Paint Shop 1.0. The `.psp` format is later: its first published specification is version 3.0, for Paint Shop Pro 5.
+- The telegraphics.com.au copies of the specifications are gone; the archived ones still open.
 
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/PaintShop_Pro>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PaintShop_Pro), CC0
-- `sources/p3/gimp/gimp-file-psp.c` (survey file; public link needed)
+- [GIMP: `file-psp.c`](https://raw.githubusercontent.com/GNOME/gimp/master/plug-ins/common/file-psp.c)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 324
 - [dexvert: `src/format/image/paintShopPro.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/paintShopPro.js)
+- <https://en.wikipedia.org/wiki/PaintShop_Pro>

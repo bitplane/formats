@@ -6,7 +6,7 @@ kinds: ["text or character art"]
 extensions: ["com"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Rob W. Smetana, Pro-Formance"]
 first_released: "1989"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # P-Screen COM Screen
@@ -36,13 +36,13 @@ More robust identification is possible, though probably unnecessary. See [TheDra
 
 ## Versions and variants
 
-None recorded yet.
+The format came in with P-Screen v3.1 (ArchiveTeam wiki). No later changes to it are recorded.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture |
+| deark | reads: identifies the file and unpacks the text screen; no writing |
 
 This comes from an independent secondary source. No files have been opened to test it.
 
@@ -52,7 +52,6 @@ Not all of these have been checked against the table above.
 
 - P-Screen v3.1: [Resource For Source BASIC](https://archive.org/details/resource-for-source-basic) → BASIC_01/PSCRN31.ZIP
 - [P-Screen v5.5](http://cd.textfiles.com/nightowl/nopv18/048A/PSCRN55.ZIP)
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
@@ -69,11 +68,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [TheDraw COM File](../t/thedraw-com-file.md): same idea, but the packed data is different
 
 ## Technical specification
 
-Not written yet.
+The file is a small DOS program followed by one screen of text, stored as pairs of a character byte and an attribute byte. deark handles it in the same module as TheDraw COM files, with a separate unpacker for the P-Screen kind. The run-length scheme is described below.
 
 What the ArchiveTeam wiki says:
 
@@ -97,3 +96,4 @@ None recorded yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/P-Screen_COM_Screen>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/P-Screen_COM_Screen), CC0
+- [deark: `modules/bintext.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/bintext.c#L962)

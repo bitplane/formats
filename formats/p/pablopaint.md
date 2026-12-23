@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["pa3", "ppp"]
 mime_types: []
 platforms: ["Atari ST/STE"]
-developers: []
+developers: ["Groupe CDND"]
 first_released: "~1992"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["pabloPaint"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "specification", "original software"]
 ---
 
 # PabloPaint
 
-PabloPaint is a paint program for Atari. Images are raster.
+The packed picture of PabloPaint, a paint program for the Atari ST. The file header names "Groupe CDND".
 
 ## How to recognise it
 
@@ -47,14 +47,19 @@ Names other tools give it: `PabloPaint packed bitmap`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | What changed | Source |
+|---|---|---|
+| `.PPP`, program version 1.1 | ST low resolution | [Atari Forum Wiki](https://temlib.org/AtariForumWiki/index.php/Pablo_Paint_file_format) |
+| `.PA3`, program version 2.5 | ST high resolution | same |
+
+Either kind can be stored plain or compressed.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | abydosconvert | decodes the picture |
-| RECOIL | decodes the picture: uncompressed screen behind a text header; its author marks the compressed kind as still to do |
+| RECOIL | reads uncompressed files of 32,079 bytes; the compressed kind is marked as still to do; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -62,9 +67,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 Not all of these have been checked against the table above.
 
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 - [Tom's Editor](https://fileformats.archiveteam.org/wiki/Tom%27s_Editor)
-- [abydos](http://snisurset.net/code/abydos/)
 
 ## Documentation
 
@@ -87,11 +90,11 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+A text header, then one byte for the resolution, one for compression (0 plain, 29 compressed), the data size as a 16-bit word, 16 palette words and the image. Words are big-endian. Plain images are an ordinary 32,000-byte ST screen dump.
 
 ## Open questions and notes
 
-None recorded yet.
+- The Atari Forum Wiki says nobody has described the compression, and points to 68000 code that unpacks it at `gfa.atari-users.net/gfx/`. That code was not examined.
 
 ## Sources
 
@@ -99,3 +102,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PabloPaint), CC0
 - [dexvert: `src/format/image/pabloPaint.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/pabloPaint.js)
 - [recoil: `recoil.fu` line 13066](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L13066)
+- [Atari Forum Wiki: Pablo Paint file format](https://temlib.org/AtariForumWiki/index.php/Pablo_Paint_file_format)

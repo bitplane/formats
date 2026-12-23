@@ -6,9 +6,9 @@ kinds: ["document, catalogue or container"]
 extensions: ["dcs", "eps", "c", "m", "y", "k"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "~1988"
-date_basis: "unsourced estimate"
+developers: ["Quark"]
+first_released: "<=1993"
+date_basis: "sourced"
 registry_ids:
   just_solve: "DCS"
   pronom: ["x-fmt/149"]
@@ -16,25 +16,26 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # DCS
 
-DCS (Desktop Color Separation) is an image format that is derived from EPS ([Encapsulated PostScript](../e/encapsulated-postscript.md)), and is in fact basically a collection of several EPS files. While EPS is primarily a vector format, DCS is used mostly for raster images (though it is capable of carrying vector data as well). Its use is for holding the color-separated parts of an image for sending to a press for printing. Variants exist that consist of several distinct files (with .eps, .c, .y, .m, and .k extensions, where the .eps file is the main file with a preview image and links to the other files, and the others are color-separated versions for cyan, yellow, magenta, and black), as well as a version that is in one file (containing the five files concatenated together).
+DCS (Desktop Color Separation) is a way of storing a picture already split into printing inks. It was made by Quark for QuarkXPress and is built from [EPS](../e/encapsulated-postscript.md) files: one main file with a preview, and one EPS per ink. It mostly carries raster pictures.
 
 ## How to recognise it
 
-Not recorded yet.
+The main file is an EPS file. What marks it as DCS is a set of comments before `%%EndComments` that point to the plates; in version 2.0 these are `%%PlateFile:` lines. The plates of a version 1 set have the extensions `.c`, `.m`, `.y` and `.k`.
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 1.0 | not found | always five files: main file plus cyan, magenta, yellow and black | [Prepressure](https://www.prepressure.com/library/file-formats/eps-dcs) |
+| 2.0 | June 1993, revised May 1995 | single-file form, spot colours, `%%PlateFile` comment | [DCS 2.0 specification](https://www.printtechnologies.org/standards/files/dcs20spec.pdf) |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| Desktop Color Separation File | not given | [x-fmt/149](https://pronom.nationalarchives.gov.uk/x-fmt/149) |
+PRONOM: [x-fmt/149](https://pronom.nationalarchives.gov.uk/x-fmt/149), an outline entry with no signature.
 
 ## What opens it
 
@@ -46,13 +47,9 @@ This comes from an independent secondary source. No files have been opened to te
 
 ## Documentation
 
-### More links
-
-- [Adobe technical document](http://www.adobe.com/support/techdocs/316726.html)
-- [Prepressure: The DCS File Format](http://www.prepressure.com/library/file-formats/eps-dcs)
-- [PrintWiki article](http://printwiki.org/Desktop_Color_Separation)
-- [Quark DCS documentation](http://www.npes.org/pdf/DCS20Spec.pdf)
-- [Desktop Color Separations](https://en.wikipedia.org/wiki/Desktop_Color_Separations)
+- [DCS 2.0 specification](https://www.printtechnologies.org/standards/files/dcs20spec.pdf) (June 1993, revised May 1995)
+- [Prepressure: The DCS file format](https://www.prepressure.com/library/file-formats/eps-dcs)
+- [PrintWiki: Desktop Color Separation](https://printwiki.org/Desktop_Color_Separation)
 
 ## Samples
 
@@ -64,17 +61,23 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Encapsulated PostScript](../e/encapsulated-postscript.md): the format it is built from
 
 ## Technical specification
 
-Not written yet.
+PostScript text. The main file is a normal EPS with a full composite picture and extra header comments. In version 2.0 each ink has one line:
+
+- several files: `%%PlateFile: (Cyan) EPS Local filename`
+- single file: `%%PlateFile: (Cyan) EPS #offset size`, with the offset from the start of the file and both numbers in decimal
+
+A `#` at the start of the third field is what tells the two forms apart, and they must not be mixed. The plates are EPS files that should have no preview. The bitmap in a plate may be JPEG-compressed (Prepressure).
 
 ## Open questions and notes
 
-None recorded yet.
+The year of DCS 1.0 was not found; 1993 is the date of the 2.0 specification. The NPES link given by the ArchiveTeam wiki is dead; the same file is now at printtechnologies.org.
 
 ## Sources
 
-- Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DCS), CC0
+- Date: [DCS 2.0 specification](https://www.printtechnologies.org/standards/files/dcs20spec.pdf)
+- [Prepressure](https://www.prepressure.com/library/file-formats/eps-dcs)
