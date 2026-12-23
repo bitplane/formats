@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["abk"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Amiga"]
+developers: ["François Lionet", "Europress Software"]
 first_released: "1990"
 date_basis: "sourced"
 registry_ids:
@@ -16,15 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["amosIcons"]
 opened_by: "library"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # AMOS Icon Bank
 
-AMOS Icon Bank is a raster image file format. Refer to [AMOS Sprite Bank](../a/amos-sprite-bank.md) for more information relevant to this format.
-
-Except for the 4-byte signature that begins the file, AMOS Icon Bank is reportedly identical to [AMOS Sprite Bank](../a/amos-sprite-bank.md).
+A set of small pictures for games written in AMOS BASIC on the Amiga. Icons are drawn on the screen as fixed blocks. Except for its first four bytes the format is the same as [AMOS Sprite Bank](../a/amos-sprite-bank.md).
 
 ## How to recognise it
 
@@ -34,7 +32,7 @@ Names other tools give it: `AMOS Icons Bank`, `AMOS Basic icon bank`, `deark: ab
 
 ## Versions and variants
 
-None recorded yet.
+One version is known.
 
 ## What opens it
 
@@ -42,19 +40,13 @@ None recorded yet.
 |---|---|
 | Pillow plugin (third party) | reads |
 | deark | decodes the picture |
+| RECOIL | reads |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [deark](https://entropymine.com/deark/)
-- Refer to [AMOS Sprite Bank](../a/amos-sprite-bank.md).
-
 ## Documentation
 
-None found yet.
+- [AMOS Professional manual: Memory bank structures](https://www.ultimateamiga.com/HostedProjects/AMOSFactory/AMOSProManual/14/1431.html)
 
 ## Samples
 
@@ -68,11 +60,12 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [AMOS Sprite Bank](../a/amos-sprite-bank.md): the same layout with another signature
+- [AMOS Picture Bank](../a/amos-picture-bank.md): whole pictures, in a different layout
 
 ## Technical specification
 
-Not written yet.
+See [AMOS Sprite Bank](../a/amos-sprite-bank.md). The hot spot is stored for icons too.
 
 ## Open questions and notes
 
@@ -83,3 +76,5 @@ None recorded yet.
 - Date: <https://en.wikipedia.org/wiki/AMOS_(programming_language)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/AMOS_Icon_Bank), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 31
+- [AMOS Professional manual: Memory bank structures](https://www.ultimateamiga.com/HostedProjects/AMOSFactory/AMOSProManual/14/1431.html)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeAbk`

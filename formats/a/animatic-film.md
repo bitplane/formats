@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["animation"]
 extensions: ["flm"]
 mime_types: []
-platforms: ["Atari"]
-developers: []
+platforms: ["Atari ST"]
+developers: ["Kinetic Microsystems"]
 first_released: "?1989"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,7 +16,7 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
+status: researched
 needs: ["date", "versions"]
 ---
 
@@ -30,7 +30,7 @@ FLM files have bytes `0x27 0x18 0x28 0x18` at offset 48.
 
 ## Versions and variants
 
-None recorded yet.
+The header has room for a version number; the known description covers versions below 2.
 
 ## What opens it
 
@@ -40,17 +40,14 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [deark](https://entropymine.com/deark/)
 - [Animatic Animation System](http://cd.textfiles.com/geminiatari/FILES/GRAPHICS/UTILITY/ANIMATIC/)
 
 ## Documentation
 
-- [ST Picture Formats](https://temlib.org/AtariForumWiki/index.php/ST_Picture_Formats)
+- [Atari Forum Wiki: Animatic Film](https://temlib.org/AtariForumWiki/index.php/Animatic_Film_file_format)
 
 ## Samples
 
@@ -67,7 +64,20 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From the Atari Forum Wiki. Numbers are 2 bytes, big-endian, unless noted. The format is for the 16-colour low resolution only.
+
+| Offset | Content |
+|---|---|
+| 0 | number of frames |
+| 2 | 16 colours |
+| 34 | speed, 0 to 99; higher is faster |
+| 36 | direction: 0 forwards, 1 backwards |
+| 38 | what to do at the end: 0 wait and repeat, 1 repeat, 2 turn round |
+| 40, 42 | width, height |
+| 44, 46 | version, two parts |
+| 48 | `27 18 28 18` |
+| 52 | 12 bytes, zero |
+| 64 | the frames, one after another, as screen memory, not compressed |
 
 ## Open questions and notes
 
@@ -78,3 +88,5 @@ None recorded yet.
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Animatic_Film), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt)
+- [Atari Forum Wiki: Animatic Film](https://temlib.org/AtariForumWiki/index.php/Animatic_Film_file_format)
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `Animatic Film`, from 14 files

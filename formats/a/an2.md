@@ -1,14 +1,14 @@
 ---
 id: an2
 name: "AN2"
-also_known_as: []
+also_known_as: ["ANSI/2"]
 kinds: ["raster"]
 extensions: ["an2"]
 mime_types: []
-platforms: []
+platforms: ["DOS"]
 developers: []
 first_released: "~1996"
-date_basis: "sourced"
+date_basis: "unsourced estimate"
 registry_ids:
   just_solve: "AN2"
   pronom: []
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "samples", "original software", "reverse engineering"]
+status: researched
+needs: ["date", "samples", "original software"]
 ---
 
 # AN2
@@ -26,13 +26,17 @@ AN2 (short for ANSI/2, though it's unlikely its creators were authorized to use 
 
 AN2 is not backward-compatible with ANSI Art. An ANSI Art viewer lacking AN2 support will probably display a lot of garbage characters when rendering an AN2 file.
 
+It was proposed by the authors of a text art editor called ArtWorx.
+
 ## How to recognise it
 
-Not recorded yet.
+Not found as a signature. The file is text with ANSI codes; codes ending in `P`, `Q`, `T`, `t` or `Z` in the forms below are the new ones. The extension is `.an2`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Draft | not found | The specification calls itself a beta that may change | [ANSI/2 draft](https://github.com/bricas/image-textmode/blob/master/corpus/specs/ansi2.txt) |
 
 ## What opens it
 
@@ -49,15 +53,26 @@ None recorded yet.
 
 ## Original software
 
-- Best starting point available: nothing found yet
+None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [ANSI Art](../a/ansi-art.md): what it extends
+- [Artworx Data Format](../a/artworx-data-format.md): another format that keeps its own font and colours
 
 ## Technical specification
 
-Not written yet.
+From the draft. ESC is the byte `1B`. Each value takes one character with a code from 128 to 255; smaller values are written as the character 1 and then the value plus 128.
+
+| Code | Meaning |
+|---|---|
+| ESC `[V` | asks the terminal which version it supports |
+| ESC `[` x `;` r g b `P` | sets one colour; r, g and b go from 0 to 63 |
+| ESC `[Q;` + 192 bytes | sets all 64 colours |
+| ESC `[T;` + 4,096 bytes | sets the whole font: 256 characters of 16 rows |
+| ESC `[t;` first `;` count `;` + data | sets some characters, 16 bytes each |
+| ESC `[Z` | goes back to the normal colours and font |
+| ESC `[z;` f p i | does so for the font (f) and colours (p) separately, and turns bright backgrounds on or off (i) |
 
 ## Open questions and notes
 
@@ -65,5 +80,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/AN2>
+- Date: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/AN2) (about 1996, no source given there)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/AN2), CC0
+- [ANSI/2 draft](https://github.com/bricas/image-textmode/blob/master/corpus/specs/ansi2.txt)

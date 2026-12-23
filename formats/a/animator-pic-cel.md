@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["pic", "cel"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Autodesk"]
 first_released: "1989"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["animatorPICCEL"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # Animator PIC/CEL
@@ -28,17 +28,16 @@ Note that the successor to Animator, Animator Pro, also used .PIC and .CEL files
 
 ## How to recognise it
 
-Files start with bytes `0x19 0x91`.
-
-Names other tools give it: `deark: animator_pic`.
+Files start with `19 91`. The extension is `.pic` for whole screens and `.cel` for parts.
 
 ## Versions and variants
 
-As PRONOM lists them:
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Autodesk Animator | 1989 | The original program for DOS | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Animator_PIC/CEL) |
+| MSK | 1989 | A mask of 320 × 200 pixels, 1 bit each; 8,000 bytes with no header | [Autodesk's notes](http://www.textfiles.com/programming/FORMATS/autodesk.txt) |
 
-| Name | Version | PRONOM |
-|---|---|---|
-| Autodesk Animator CEL File Format | not given | [x-fmt/223](https://pronom.nationalarchives.gov.uk/x-fmt/223) |
+PRONOM lists the format as [x-fmt/223](https://pronom.nationalarchives.gov.uk/x-fmt/223). Animator Pro replaced it with [another format](../a/animator-pro-pic.md).
 
 ## What opens it
 
@@ -50,9 +49,7 @@ As PRONOM lists them:
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - <https://github.com/AnimatorPro/Animator-Pro/downloads> → AnimatorAKA.zip - Animator A.K.A. v1.02 (DOS software) - At least uses this format for .CEL files.
 - [Open source Animator Pro A.K.A.](https://github.com/AnimatorPro/Animator-Pro) - Seems to support the format in some way; see "pic_header" in [src/V/fli.h](https://github.com/AnimatorPro/Animator-Pro/blob/master/src/V/fli.h).
@@ -83,7 +80,13 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From Autodesk's own notes. Numbers are little-endian.
+
+- 32-byte header: `19 91`, width, height, left and top position (2 bytes each), bits per pixel (1 byte, always 8), compression (1 byte, always 0), length of the picture data (4 bytes)
+- 768 bytes: 256 colours as red, green and blue, each from 0 to 63
+- the pixels, one byte each, from the top left
+
+A `.pic` file is always 320 × 200. A `.cel` file can have any size.
 
 ## Open questions and notes
 
@@ -95,3 +98,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Animator_PIC/CEL), CC0
 - [dexvert: `src/format/image/animatorPICCEL.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/animatorPICCEL.js)
 - [deark: `modules/misc2.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c)
+- [Animator Pro file formats](http://www.textfiles.com/programming/FORMATS/autodesk.txt), Autodesk

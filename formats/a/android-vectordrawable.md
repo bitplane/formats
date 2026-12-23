@@ -1,12 +1,12 @@
 ---
 id: android-vectordrawable
 name: "Android VectorDrawable"
-also_known_as: []
+also_known_as: ["VectorDrawable"]
 kinds: ["vector"]
 extensions: ["xml"]
 mime_types: []
 platforms: ["Android"]
-developers: []
+developers: ["Google"]
 first_released: "2014"
 date_basis: "sourced"
 registry_ids:
@@ -16,33 +16,38 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # Android VectorDrawable
 
-No description yet.
+An XML format for drawings in Android apps. It works much like SVG, with a smaller set of features and its own names. Android Studio can turn SVG files into it.
 
 ## How to recognise it
 
-Not recorded yet.
+An XML file whose first element is `<vector>` with the namespace `http://schemas.android.com/apk/res/android`. Inside a finished app the XML is stored in a binary form, which starts `03 00 08 00`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Android 5.0 (API 21) | 2014 | First version | [Android documentation](https://developer.android.com/develop/ui/views/graphics/vector-drawable-resources) |
+| Android 7.0 (API 24) | not found | Adds `fillType` and other features; a support library brings them to older versions | as above |
+| AnimatedVectorDrawable | 2014 | A separate file that animates parts of a drawing | as above |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| vd2svg | separate converter |
+| Android and Android Studio | the original programs |
+| vd2svg | turns the files into SVG |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://developer.android.com/develop/ui/views/graphics/vector-drawable-resources>
+- [Android: Vector drawables overview](https://developer.android.com/develop/ui/views/graphics/vector-drawable-resources)
 
 ## Samples
 
@@ -54,11 +59,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- SVG: what the format is modelled on
 
 ## Technical specification
 
-Not written yet.
+From Android's documentation. A drawing is a tree. `<vector>` gives the real size and the size of the coordinate system. `<group>` moves, turns or scales what is inside it. `<path>` holds a shape in `pathData`, written as in SVG, with fill and line colours. `<clip-path>` limits what is visible.
 
 ## Open questions and notes
 

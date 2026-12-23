@@ -1,12 +1,12 @@
 ---
 id: amos-sprite-bank
 name: "AMOS Sprite Bank"
-also_known_as: []
+also_known_as: ["Object Bank", "Bob Bank"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["abk"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Amiga"]
+developers: ["François Lionet", "Europress Software"]
 first_released: "1990"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # AMOS Sprite Bank
@@ -28,13 +28,18 @@ AMOS Sprite Bank is a raster image file format associated with AMOS. See [AMOS B
 
 Note that other types of AMOS files also use .abk filename extension.
 
+The pictures are used as moving objects in games written in AMOS BASIC.
+
 ## How to recognise it
 
 Files begin with ASCII characters "`AmSp`".
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Before AMOS 1.21 | 1990 | The hot spot uses all 16 bits | [AMOS Professional manual](https://www.ultimateamiga.com/HostedProjects/AMOSFactory/AMOSProManual/14/1431.html) |
+| From AMOS 1.21 | not found | The two top bits of the horizontal hot spot say that the picture is turned left to right or upside down | as above |
 
 ## What opens it
 
@@ -44,9 +49,7 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [amosbank](https://github.com/dschwen/amosbank)
 - [amostools](https://github.com/kyz/amostools)
@@ -78,7 +81,8 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [AMOS Icon Bank](../a/amos-icon-bank.md): the same layout with another signature
+- [AMOS Picture Bank](../a/amos-picture-bank.md): whole pictures, in a different layout
 
 ## Technical specification
 
@@ -99,9 +103,11 @@ A sprite bank and an icon bank share very similar attributes. They define graphi
 
 ## Open questions and notes
 
-None recorded yet.
+- The wiki gives 1 to 5 bit planes; the AMOS manual and deark allow 6.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/AMOS_(programming_language)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/AMOS_Sprite_Bank), CC0
+- [AMOS Professional manual: Memory bank structures](https://www.ultimateamiga.com/HostedProjects/AMOSFactory/AMOSProManual/14/1431.html)
+- [deark: `modules/abk.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/abk.c)

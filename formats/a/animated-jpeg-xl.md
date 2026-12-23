@@ -6,9 +6,9 @@ kinds: ["animation"]
 extensions: ["jxl"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "~2021"
-date_basis: "unsourced estimate"
+developers: ["Joint Photographic Experts Group", "Google", "Cloudinary"]
+first_released: "2021"
+date_basis: "estimate, with a sourced limit of <=2021"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # Animated JPEG XL
 
-No description yet.
+[JPEG XL](../j/jpeg-xl.md) files that hold more than one frame, shown one after another. The file type is the same as for still pictures.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no separate signature. JPEG XL files start with `FF 0A`, or with `00 00 00 0C 4A 58 4C 20 0D 0A 87 0A` when they use the box form. Whether a file is animated is stated in the header that follows.
 
 ## Versions and variants
 
-None recorded yet.
+Animation is part of the first version of the standard, ISO/IEC 18181.
 
 ## What opens it
 
@@ -43,7 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://imagemagick.org/script/formats.php>
+- [libjxl](https://github.com/libjxl/libjxl), the reference software
 
 ## Samples
 
@@ -55,11 +55,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [JPEG XL](../j/jpeg-xl.md): the format itself, described there
 
 ## Technical specification
 
-Not written yet.
+See [JPEG XL](../j/jpeg-xl.md).
 
 ## Open questions and notes
 
@@ -67,6 +67,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Wikipedia: JPEG XL](https://en.wikipedia.org/wiki/JPEG_XL) (the file format became a standard on 13 October 2021)
 - <https://raw.githubusercontent.com/libjxl/libjxl/main/README.md>
 - <https://raw.githubusercontent.com/FFmpeg/FFmpeg/master/libavformat/jpegxl_anim_dec.c>

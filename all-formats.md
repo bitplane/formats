@@ -100,7 +100,6 @@
 | 1984 | [Micro Illustrator](formats/m/micro-illustrator.md) | mil | raster | open tool |
 | 1984 | [PCL raster / Printer Command Language](formats/p/pcl-raster-printer-command-language.md) | pcl prn | raster and vector | library |
 | 1984 | [PCPaint BSAVE](formats/p/pcpaint-bsave.md) | pic | raster | open tool |
-| ~1984 | [PCX](formats/p/pcx.md) | pcx pcc | raster | library |
 | 1984 | [Picasso 64](formats/p/picasso-64.md) | p64 | raster | open tool |
 | 1984 | [PICT](formats/p/pict.md) | pict pct pic | raster and vector | library |
 | 1984 | [PostScript](formats/p/postscript.md) | ps | vector | library |
@@ -157,6 +156,7 @@
 | 1985 | [NEOchrome](formats/n/neochrome.md) | neo | raster | library |
 | ~1985 | [PCPaint CLP](formats/p/pcpaint-clp.md) | clp | raster | open tool |
 | 1985 | [PCPaint PIC](formats/p/pcpaint-pic.md) | pic clp | raster | open tool |
+| 1985 | [PCX](formats/p/pcx.md) | pcx pcc | raster | library |
 | ~1985 | [PK bitmap font (TeX)](formats/p/pk-bitmap-font.md) | pk | game graphics, sprite or bitmap font | open tool |
 | 1985 | [RAMbrandt](formats/r/rambrandt.md) | rm0 rm1 rm2 rm3 rm4 | raster | open tool |
 | ~1985 | [StartupScreen](formats/s/startupscreen.md) | scrn | raster | nothing found |
@@ -277,7 +277,7 @@
 | ~1987 | [MSX2 Dynamic Publisher (stamp, screen, font)](formats/m/msx2-dynamic-publisher.md) | stp pct fnt pap | raster | open tool |
 | ~1987 | [NEC PC-98 Z's Staff Kid98 (ZIM)](formats/n/nec-pc-98-z-s-staff-kid98.md) | zim | raster | open tool |
 | ~1987 | [PC Handy Scanner / Image 72 font](formats/p/pc-handy-scanner-image-72-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
-| <=1987 | [PCR image](formats/p/pcr-image.md) | pcr | text or character art | nothing found |
+| <=1987 | [PCR image](formats/p/pcr-image.md) | pcr | raster | nothing found |
 | ~1987 | [PDS](formats/p/pds.md) | img imq lbl pds | scientific or geospatial | open tool |
 | 1987 | [PixelPaint (SuperMac)](formats/p/pixelpaint.md) |  | raster | open tool |
 | ~1987 | [Print Magic card / graphic](formats/p/print-magic-card-graphic.md) | pmc pmg ico | raster | open tool |
@@ -300,7 +300,7 @@
 | ~1987 | [ZX Spectrum snapshot SNA / Hobetta screen](formats/z/zx-spectrum-snapshot-sna-hobetta-screen.md) | sna $c | raster | library |
 | ~1988 | [Acorn Draw](formats/a/acorn-draw.md) |  | vector | open tool |
 | ?1988 | [Amstrad CPC HinterGrundBild](formats/a/amstrad-cpc-hintergrundbild.md) | hgb | raster | open tool |
-| 1988 | [AnimBrush](formats/a/animbrush.md) | anmb | animation | open tool |
+| 1988 | [AnimBrush](formats/a/animbrush.md) | anmb anbr | animation | open tool |
 | ~1988 | [Apple IIgs Object Oriented Graphic](formats/a/apple-iigs-object-oriented-graphic.md) |  | vector | nothing found |
 | ~1988 | [Arts & Letters clip art library](formats/a/arts-letters-clip-art-library.md) | yal | vector | nothing found |
 | ~1988 | [Arts & Letters graphics file](formats/a/arts-letters-graphics-file.md) | ged | vector | nothing found |
@@ -543,6 +543,7 @@
 | ~1990 | [ObjectGraphics OGL](formats/o/objectgraphics-ogl.md) | ogl | vector | nothing found |
 | ~1990 | [Optigraphics CTF / TTF](formats/o/optigraphics-ctf-ttf.md) | ctf ttf | fax or scanned page | PNGCrushCS only |
 | 1990 | [PaintShop Pro](formats/p/paintshop-pro.md) | psp pspimage jbr pspbrush jsl pfr tub | raster | open tool |
+| 1990 | [Perfect Forms](formats/p/perfect-forms.md) | frm | vector | AI-written decoder only |
 | ~1990 | [Photoshop brush](formats/p/photoshop-brush.md) | abr | raster | open tool |
 | ~1990 | [Pi (image format)](formats/p/pi-image-format.md) | pi | raster | open tool |
 | 1990 | [Picture Publisher](formats/p/picture-publisher.md) | pp4 pp5 ppf | raster | PNGCrushCS only |
@@ -738,7 +739,6 @@
 | ~1992 | [PabloPaint](formats/p/pablopaint.md) | pa3 ppp | raster | open tool |
 | ~1992 | [Painter paper grain](formats/p/painter-paper-grain.md) | pap | texture | nothing found |
 | <=1992 | [PDL (Trionum)](formats/p/pdl-trionum.md) | pdl | vector | nothing found |
-| ~1992 | [Perfect Forms](formats/p/perfect-forms.md) | frm | vector | AI-written decoder only |
 | 1992 | [Photo CD](formats/p/photo-cd.md) | pcd | raster | library |
 | ~1992 | [PhotoChrome](formats/p/photochrome.md) | pcs | raster | open tool |
 | ~1992 | [PIC2](formats/p/pic2.md) | p2 | raster | open tool |
@@ -1307,6 +1307,7 @@
 | 2000 | [Ability Photopaint APX](formats/a/ability-photopaint-apx.md) | apx | raster | PNGCrushCS only |
 | ?2000 | [AFS WE00](formats/a/afs-we00.md) |  | texture | open tool |
 | ?2000 | [Amstrad CPC mode 5 (CM5 + GFX)](formats/a/amstrad-cpc-mode-5.md) | cm5 gfx | raster | open tool |
+| 2000 | [Anime 4ever slideshow](formats/a/anime-4ever-slideshow.md) | a4r | raster | open tool |
 | ?2000 | [Arcsoft Album/Slide Show](formats/a/arcsoft-album-slide-show.md) | abm sld | document, catalogue or container | nothing found |
 | ?2000 | [Atari 8-bit Texture Editor by Mikey](formats/a/atari-8-bit-texture-editor-by-mikey.md) | txe | texture | open tool |
 | ~2000 | [Becker & Hickl SDT FLIM](formats/b/becker-hickl-sdt-flim.md) | sdt | scientific or geospatial | open tool |
@@ -1426,7 +1427,6 @@
 | ~2002 | [Wiz Solitaire](formats/w/wiz-solitaire.md) | deck | raster | open tool |
 | ~2002 | [Xcursor](formats/x/xcursor.md) |  | icon or cursor | open tool |
 | 2003 | [Alicona AL3D](formats/a/alicona-al3d.md) | al3d | scientific or geospatial | open tool |
-| ?2003 | [Anime 4ever slideshow](formats/a/anime-4ever-slideshow.md) | a4r | raster | open tool |
 | ~2003 | [Aperio SVS](formats/a/aperio-svs.md) | svs | scientific or geospatial | library |
 | 2003 | [Apple Pixlet still](formats/a/apple-pixlet-still.md) |  | raster | open tool |
 | ~2003 | [Bitplane Imaris IMS](formats/b/bitplane-imaris-ims.md) | ims | scientific or geospatial | open tool |
@@ -1606,6 +1606,7 @@
 | ~2010 | [Unirast](formats/u/unirast.md) |  | raster | open tool |
 | 2010 | [WebP](formats/w/webp.md) | webp | raster | library |
 | ~2010 | [ZXpaintyONE](formats/z/zxpaintyone.md) | zp1 | raster | open tool |
+| 2011 | [Animated WebP](formats/a/animated-webp.md) | webp | animation | library |
 | ~2011 | [Atari 8-bit RastaConverter](formats/a/atari-8-bit-rastaconverter.md) | mic pmg rp | raster | open tool |
 | ~2011 | [CRN (crunch)](formats/c/crn-crunch.md) | crn res | texture | open tool |
 | ~2011 | [E57 image blob](formats/e/e57-image-blob.md) | e57 | scientific or geospatial | open tool |
@@ -1636,14 +1637,13 @@
 | <=2012 | [SPIF](formats/s/spif.md) | spif | raster | open tool |
 | ~2012 | [SXG (ZX Spectrum)](formats/s/sxg-zx-spectrum.md) | sxg | raster | open tool |
 | ~2012 | [Ugoira](formats/u/ugoira.md) | ugoira | animation | open tool |
-| ~2013 | [Animated WebP](formats/a/animated-webp.md) | webp | animation | library |
 | 2013? | [DM4](formats/d/dm4.md) | dm4 | scientific or geospatial | open tool |
 | 2013 | [KEA image](formats/k/kea-image.md) | kea | scientific or geospatial | open tool |
 | <=2013 | [Kolor Raw](formats/k/kolor-raw.md) | kro | raster | open tool |
 | ~2013 | [MagicaVoxel VOX](formats/m/magicavoxel-vox.md) | vox | game graphics, sprite or bitmap font | open tool |
 | ~2013 | [Nitrogen Fingers Text](formats/n/nitrogen-fingers-text.md) | nft | text or character art | open tool |
 | 2013 | [OpenEXR deep / multipart (v2)](formats/o/openexr-deep-multipart.md) | exr | raster | open tool |
-| 2013 | [PDS4](formats/p/pds4.md) |  | scientific or geospatial | open tool |
+| 2013 | [PDS4](formats/p/pds4.md) | xml | scientific or geospatial | open tool |
 | ~2013 | [Piskel canvas](formats/p/piskel-canvas.md) | piskel | animation | open tool |
 | 2013 | [PlayStation 4 GNF](formats/p/playstation-4-gnf.md) | gnf | texture | PNGCrushCS only |
 | ~2013 | [Rasterlite2 / SpatiaLite coverage](formats/r/rasterlite2-spatialite-coverage.md) | sqlite | scientific or geospatial | open tool |
@@ -1716,7 +1716,7 @@
 | ~2020 | [Rive](formats/r/rive.md) | riv | vector | open tool |
 | 2020 | [Separations output format](formats/s/separations-output-format.md) |  | raster | open tool |
 | 2020 | [TeXnicard image mask](formats/t/texnicard-image-mask.md) |  | raster | open tool |
-| ~2021 | [Animated JPEG XL](formats/a/animated-jpeg-xl.md) | jxl | animation | open tool |
+| 2021 | [Animated JPEG XL](formats/a/animated-jpeg-xl.md) | jxl | animation | open tool |
 | ~2021 | [eLeMeNt ZX (HGFX / HiResColor)](formats/e/element-zx.md) | hgl hgh shr hrc 546 skl xkl hrx | raster | open tool |
 | <=2021 | [HEJ2 / JPEG 2000 in HEIF](formats/h/hej2-jpeg-2000-in-heif.md) | hej2 | raster | open tool |
 | <=2021 | [IconVG](formats/i/iconvg.md) | ivg | vector | open tool |
@@ -1758,6 +1758,9 @@
 - AIX: see [Adobe Illustrator Exchange](formats/a/adobe-illustrator-exchange.md)
 - AMF: see [Amiga Metafile](formats/a/amiga-metafile.md)
 - AMFF: see [Amiga Metafile](formats/a/amiga-metafile.md)
+- ANBR: see [AnimBrush](formats/a/animbrush.md)
+- ANIM brush: see [AnimBrush](formats/a/animbrush.md)
+- ANSI/2: see [AN2](formats/a/an2.md)
 - APD: see [AIPD](formats/a/aipd.md)
 - APT: see [Adaptive Prediction Trees](formats/a/adaptive-prediction-trees.md)
 - APX: see [Ability Office PhotoPaint](formats/a/ability-office-photopaint.md)
@@ -1771,13 +1774,16 @@
 - Amiga colour font: see [Amiga bitmap font (strike)](formats/a/amiga-bitmap-font.md)
 - AmigaMetaFile: see [Amiga Metafile](formats/a/amiga-metafile.md)
 - AmiraMesh: see [Amira Mesh](formats/a/amira-mesh.md)
+- AnalyzeAVW: see [Analyze AVW](formats/a/analyze-avw.md)
 - Apple IIGS multi-palette (32K): see [Apple Preferred](formats/a/apple-preferred.md)
 - Atari Falcon Fuckpaint (PI4, PI7, PI9): see [Extended DEGAS image](formats/e/extended-degas-image.md)
 - Avizo: see [Amira Mesh](formats/a/amira-mesh.md)
 - BRIK/HEAD: see [AFNI BRIK / HEAD](formats/a/afni-brik-head.md)
+- Bob Bank: see [AMOS Sprite Bank](formats/a/amos-sprite-bank.md)
 - C64 GCD / MON hires: see [Giga Cad](formats/g/giga-cad.md)
 - C64 Pagefox: see [Printfox bitmap](formats/p/printfox-bitmap.md)
 - CALS Raster Type 4: see [JEDMICS C4](formats/j/jedmics-c4.md)
+- CSF: see [PCRaster map](formats/p/pcraster-map.md)
 - Composite File Management System: see [Kai's Power Tools](formats/k/kai-s-power-tools.md)
 - Corel pattern preview: see [CorelDRAW](formats/c/coreldraw.md)
 - CorelFlow preview: see [Corel Gallery](formats/c/corel-gallery.md)
@@ -1792,6 +1798,7 @@
 - Dune AAI: see [AAI](formats/a/aai.md)
 - EDMICS C4: see [JEDMICS C4](formats/j/jedmics-c4.md)
 - HD Photo: see [JPEG XR](formats/j/jpeg-xr.md)
+- HGB: see [Amstrad CPC HinterGrundBild](formats/a/amstrad-cpc-hintergrundbild.md)
 - IMG: see [KONTRON](formats/k/kontron.md)
 - ISO/IEC 11544: see [JBIG](formats/j/jbig.md)
 - ISO/IEC 14492: see [JBIG2](formats/j/jbig2.md)
@@ -1830,20 +1837,26 @@
 - Micro Illustrator: see [Koala MicroIllustrator](formats/k/koala-microillustrator.md)
 - Micrografx FlowCharter: see [ABC FlowCharter chart](formats/a/abc-flowcharter-chart.md)
 - Microsoft Digital Image MIC (OLE FPX): see [Microsoft Image Composer](formats/m/microsoft-image-composer.md)
+- Mode 5: see [Amstrad CPC mode 5 (CM5 + GFX)](formats/a/amstrad-cpc-mode-5.md)
 - Molecular Dynamics GEL: see [Amersham Biosciences Gel](formats/a/amersham-biosciences-gel.md)
 - NEC PC-88 VA PIC: see [PIC (Yanagisawa)](formats/p/pic-yanagisawa.md)
 - NTF: see [Knight Online FTN](formats/k/knight-online-ftn.md)
 - OCP Art Studio: see [Advanced Art Studio](formats/a/advanced-art-studio.md)
+- Object Bank: see [AMOS Sprite Bank](formats/a/amos-sprite-bank.md)
+- PDS3: see [PDS](formats/p/pds.md)
 - PNM: see [PBM / PGM / PPM (Netpbm)](formats/p/pbm-pgm-ppm.md)
+- Pac.Pic.: see [AMOS Picture Bank](formats/a/amos-picture-bank.md)
 - Pro Evolution Soccer textures: see [AFS WE00](formats/a/afs-we00.md)
 - RISC OS Sprite: see [Acorn Sprite](formats/a/acorn-sprite.md)
 - RTS3: see [Age of Empires III DDT](formats/a/age-of-empires-iii-ddt.md)
 - Ricoh J6I: see [J6I](formats/j/j6i.md)
+- SCR: see [Amstrad CPC screen dump](formats/a/amstrad-cpc-screen-dump.md)
 - SLDY: see [3i SlideBook](formats/0-9/3i-slidebook.md)
 - SLP: see [Age of Empires Graphics File](formats/a/age-of-empires-graphics-file.md)
 - SlideBook SLD: see [3i SlideBook](formats/0-9/3i-slidebook.md)
 - T.82: see [JBIG](formats/j/jbig.md)
 - T.88: see [JBIG2](formats/j/jbig2.md)
+- VectorDrawable: see [Android VectorDrawable](formats/a/android-vectordrawable.md)
 - Virtual Reality Studio: see [3D Construction Kit graphics](formats/0-9/3d-construction-kit-graphics.md)
 - Vivid IMG: see [Alias PIX](formats/a/alias-pix.md)
 - Windows Media Photo: see [JPEG XR](formats/j/jpeg-xr.md)

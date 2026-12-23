@@ -1,7 +1,7 @@
 ---
 id: amstrad-cpc-mode-5
 name: "Amstrad CPC mode 5 (CM5 + GFX)"
-also_known_as: []
+also_known_as: ["Mode 5"]
 kinds: ["raster"]
 extensions: ["cm5", "gfx"]
 mime_types: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["amstradMode5"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions", "original software"]
 ---
 
 # Amstrad CPC mode 5 (CM5 + GFX)
 
-No description yet.
+A picture for the Amstrad CPC that uses a programmed display trick, called mode 5, to show more colours than the computer's normal modes. It is two files, one for the colours and one for the picture. The program that made them was not found.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The `.cm5` file is 2,049 bytes long and the `.gfx` file 18,432. Both are needed.
 
 ## Versions and variants
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeCm5`
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Amstrad CPC screen dump](../a/amstrad-cpc-screen-dump.md): pictures in the computer's normal modes
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The picture is 288 × 256 pixels in four colours, two bits per pixel, 72 bytes per row. The first colour is the same everywhere and is the first byte of the `.cm5` file. After it come 8 bytes for each row: two colours for the whole row and six for strips of 48 pixels, one after another across the row. Each colour is a number from 40 to 5F (hexadecimal).
 
 ## Open questions and notes
 
@@ -68,3 +68,4 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 6253](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L6253)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeCm5`

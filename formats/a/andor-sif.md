@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["sif"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Andor Technology"]
 first_released: "~1995"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "samples"]
 ---
 
 # Andor SIF
 
-No description yet.
+Pictures and measurements from the scientific cameras of Andor Technology.
 
 ## How to recognise it
 
-Not recorded yet.
+The file starts with the text `Andor Technology`.
 
 ## Versions and variants
 
@@ -36,14 +36,15 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| Bio-Formats | decodes the picture: its source reads the pixels |
+| Bio-Formats (Java, GPL) | reads the pixels, rated "good" by its developers; no writing |
 | Gwyddion | partial: importer marked unfinished |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://bio-formats.readthedocs.io/en/stable/supported-formats.html>
+- [Bio-Formats: Andor SIF](https://bio-formats.readthedocs.io/en/stable/formats/andor-sif.html). Its developers have a specification from the maker, which is not linked
+- [Bio-Formats: `SIFReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/SIFReader.java)
 
 ## Samples
 
@@ -59,7 +60,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From Bio-Formats' source. The file starts with lines of text that hold the settings of the camera. A line that begins `Pixel number` gives the numbers of channels, columns, rows, slices and time points. The next line gives the used area of the sensor and how pixels were grouped. One line per picture with its time follows. The pixels come after that as 32-bit decimal numbers, little-endian, and the file ends with a short closing part.
 
 ## Open questions and notes
 
@@ -68,5 +69,7 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- `sources/p3/bf/SIFReader.java` (survey file; public link needed) (github.com/ome/bioformats)
-- `sources/p3/gwy/formats.html` (survey file; public link needed) (gwyddion.net/documentation/user-guide-en/file-formats.html)
+- [Bio-Formats: Andor SIF](https://bio-formats.readthedocs.io/en/stable/formats/andor-sif.html)
+- [Bio-Formats: `SIFReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/SIFReader.java)
+- [Gwyddion: file formats](https://gwyddion.net/documentation/user-guide-en/file-formats.html)
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `ANDOR SIF`, from 4 files

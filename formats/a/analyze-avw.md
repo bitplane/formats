@@ -1,12 +1,12 @@
 ---
 id: analyze-avw
 name: "Analyze AVW"
-also_known_as: []
+also_known_as: ["AnalyzeAVW"]
 kinds: ["scientific or geospatial"]
 extensions: ["avw"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["AnalyzeDirect"]
 first_released: "~1995"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "samples"]
 ---
 
 # Analyze AVW
@@ -26,11 +26,14 @@ Analyze AVW (or AnalyzeAVW) is a medical image format associated with the Analyz
 
 ## How to recognise it
 
-Not recorded yet.
+The file starts with the text `AVW_ImageFile` or `AVW_VolumeFile`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| `AVW_ImageFile` | not found | Holds the picture data itself | [AnalyzeDirect](https://analyzedirect.com/documents/AD_AnalyzeAVW_File_Format.pdf) |
+| `AVW_VolumeFile` | not found | A text file that lists other files, or describes one binary file, so that they can be read as one volume | as above |
 
 ## What opens it
 
@@ -40,21 +43,18 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
+### From the ArchiveTeam wiki
 
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
 - [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 
 ## Documentation
 
+- [The AnalyzeAVW Image File Format](https://analyzedirect.com/documents/AD_AnalyzeAVW_File_Format.pdf), the maker's own description
 - [The AnalyzeAVW Image File Format](http://www.analyzedirect.com/support/11.0Documents/AD-AnalyzeAVW-File-Format.pdf)
 
 ### More links
 
 - [AnalyzeDirect web site](http://www.analyzedirect.com/)
-- [AnalyzeAVW description](http://rocfy.com/Protocol/Amira/doc/hximio/HxFileFormat_AnalyzeAVW.html)
 
 ## Samples
 
@@ -66,11 +66,14 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Analyze 7.5 (IMG/HDR)](../i/img-hdr.md): the format it replaced
+- DICOM: volume files often list DICOM files
 
 ## Technical specification
 
-Not written yet.
+From AnalyzeDirect's document. A volume file is text. After the first line, lines that start with `#` are settings such as `#VoxelWidth=0.937500`, and the other lines are names of files, one per slice. A block between `#RawDataDescriptionStart` and `#RawDataDescriptionEnd` describes binary files of any other kind: offset, width, height, depth, number type and byte order.
+
+The document also gives the layout of the image file, which was not summarised here.
 
 ## Open questions and notes
 
@@ -80,4 +83,5 @@ None recorded yet.
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Analyze_AVW), CC0
-- `sources/p2/konvertor.json` (survey file; public link needed)
+- [The AnalyzeAVW Image File Format](https://analyzedirect.com/documents/AD_AnalyzeAVW_File_Format.pdf)
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `Analyze AVW image`, `Analyze AVW volume`

@@ -1,7 +1,7 @@
 ---
 id: amstrad-cpc-hintergrundbild
 name: "Amstrad CPC HinterGrundBild"
-also_known_as: []
+also_known_as: ["HGB"]
 kinds: ["raster"]
 extensions: ["hgb"]
 mime_types: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["hgb"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions", "original software"]
 ---
 
 # Amstrad CPC HinterGrundBild
 
-No description yet.
+A two-colour background picture for the Amstrad CPC. The name is German for "background picture". Which program used it was not found.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The file is 16,384 bytes long, or 128 more with the computer's disk header. The extension is `.hgb`.
 
 ## Versions and variants
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeHgb`
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Amstrad CPC screen dump](../a/amstrad-cpc-screen-dump.md): the same way of storing pixels, in another size
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source: 512 × 256 pixels, one bit per pixel, in the same order as the computer's screen memory. The colours are not stored; RECOIL uses black and white.
 
 ## Open questions and notes
 
@@ -68,3 +68,4 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 5835](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L5835)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeHgb`

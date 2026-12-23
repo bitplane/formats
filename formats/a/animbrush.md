@@ -1,12 +1,12 @@
 ---
 id: animbrush
 name: "AnimBrush"
-also_known_as: []
+also_known_as: ["ANIM brush", "ANBR"]
 kinds: ["animation"]
-extensions: ["anmb"]
+extensions: ["anmb", "anbr"]
 mime_types: []
 platforms: ["Amiga"]
-developers: []
+developers: ["Electronic Arts"]
 first_released: "1988"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # AnimBrush
@@ -28,11 +28,11 @@ The format was also commonly used by the ToolManager application (at least ToolM
 
 ## How to recognise it
 
-Not recorded yet.
+An IFF file: `FORM` at 0 and `ANIM` at 8, as for all ANIM files. TrID also looks for the first picture (`ILBM`) at 20. What sets a brush apart is the `ANHD` chunk of its second picture, which gives a distance of 1 between frames.
 
 ## Versions and variants
 
-None recorded yet.
+One version is known, from Deluxe Paint III. Deluxe Paint IV also uses it.
 
 ## What opens it
 
@@ -42,13 +42,13 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 See [ANIM](https://fileformats.archiveteam.org/wiki/ANIM).
 
 ## Documentation
+
+- [AmigaOS documentation: ANIM.brush](https://wiki.amigaos.net/wiki/ANIM_IFF_CEL_Animations#ANIM.brush), the text by Dan Silva, the author of Deluxe Paint
 
 ### More links
 
@@ -68,21 +68,12 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [IFF ILBM](../i/ilbm.md): the form of the first frame
+- ANIM: the animation format this is a special case of
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Format details
-
-An AnimBrush file is an ANIM-5 [ANIM](https://fileformats.archiveteam.org/wiki/ANIM) file, but with characteristics that are otherwise rarely, if ever, seen:
-- ANIM-5 XOR mode
-- Non-interleaved (interleave=1)
-- Initial frame is uncompressed (instead of [PackBits](https://fileformats.archiveteam.org/wiki/PackBits))
-- Transparency
+From Dan Silva's text. The file is a `FORM ANIM` that holds one ILBM picture and then further `ILBM` parts with only two chunks: `ANHD`, the animation header, and `DLTA`, the changes. The changes are packed as in ANIM type 5, column by column. Unlike normal animations, each frame is built from the one just before it, and the changes are combined with exclusive or, so the animation can also run backwards. A small `DPAN` chunk in the first picture gives the number of frames.
 
 ## Open questions and notes
 
@@ -93,3 +84,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/AnimBrush>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/AnimBrush), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 36
+- [AmigaOS documentation: ANIM IFF CEL Animations](https://wiki.amigaos.net/wiki/ANIM_IFF_CEL_Animations)

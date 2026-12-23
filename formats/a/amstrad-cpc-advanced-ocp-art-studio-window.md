@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["win"]
 mime_types: []
 platforms: ["Amstrad CPC"]
-developers: []
+developers: ["Oxford Computer Publishing"]
 first_released: "~1986"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # Amstrad CPC Advanced OCP Art Studio window
 
-No description yet.
+Part of a picture cut out in the Advanced OCP Art Studio, a drawing program for the Amstrad CPC. The colours are in a second file.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The extension is `.win`, and the colours are in a `.pal` file with the same name. The last five bytes hold the size. A file may start with the 128-byte header that the computer's disk system adds.
 
 ## Versions and variants
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeWin`
 
 ## Samples
 
@@ -54,17 +54,23 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Advanced Art Studio](../a/advanced-art-studio.md): the program and its other formats
+- [Amstrad CPC screen dump](../a/amstrad-cpc-screen-dump.md): whole screens from the same computer
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The picture comes first, one row after another, packed or not. The last five bytes hold the width in the finest pixels (2 bytes, up to 640), the height (up to 200) and one more byte. Each row takes the width divided by 8 bytes.
+
+The palette file is 239 bytes long without its disk header. It has the screen mode in its first byte and one colour in every twelfth byte after offset 3, as a number from 40 to 5F (hexadecimal).
 
 ## Open questions and notes
 
-None recorded yet.
+- RECOIL reads windows only for screen mode 0, with 16 colours. The program also works in other modes, by RECOIL's own remark.
+- The date of about 1986 has no source. Wikipedia dates the Amstrad version of the plain Art Studio to 1986 and the Advanced one to 1987.
 
 ## Sources
 
 - Date: no source
 - [recoil: `recoil.fu` line 6224](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L6224)
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeWin` and `ReadAmstradPaletteFile`
+- [Wikipedia: OCP Art Studio](https://en.wikipedia.org/wiki/OCP_Art_Studio)
