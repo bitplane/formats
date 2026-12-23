@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["sld"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS", "Windows", "Macintosh"]
+developers: ["Autodesk"]
 first_released: "~1983"
 date_basis: "estimate, with a sourced limit of >=1982"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["autoCADSlide"]
 opened_by: "library"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # AutoCAD Slide
@@ -28,15 +28,14 @@ See also [AutoCAD Slide Library](../a/autocad-slide-library.md).
 
 ## How to recognise it
 
-A Slide file begins with ASCII "`AutoCAD Slide`", followed by `0x0d 0x0a 0x1a 0x00`.
+The file starts with the text `AutoCAD Slide` and the bytes `0D 0A 1A 00`. The extension is `.sld`.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| AutoCAD Slide | not given | [x-fmt/105](https://pronom.nationalarchives.gov.uk/x-fmt/105) |
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Before Release 9 | not found | An older header; not described by Autodesk's page | [Autodesk](https://web.archive.org/web/2005/http://www.autodesk.com/techpubs/autocad/acadr14/dxf/slide_file_format_al_u05_b.htm) |
+| Release 9 and later | not found | The form below, level 2, which works on all computers | as above, [x-fmt/105](https://pronom.nationalarchives.gov.uk/x-fmt/105) |
 
 ## What opens it
 
@@ -48,17 +47,10 @@ As PRONOM lists them:
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): ppmtoacad, sldtoppm
-
 ## Documentation
 
-### More links
-
-- [Overview of slides](http://docs.autodesk.com/ACD/2010/ENU/AutoCAD%202010%20User%20Documentation/index.html?url=WS73099cc142f4875513fb5cd10c4aa30d6b-7fff.htm,topicNumber=d0e396445)
+- [Autodesk: Slide file format](https://web.archive.org/web/2005/http://www.autodesk.com/techpubs/autocad/acadr14/dxf/slide_file_format_al_u05_b.htm), archived copy with an example
+- [Netpbm: `sldtoppm`](https://netpbm.sourceforge.net/doc/sldtoppm.html)
 
 ## Samples
 
@@ -70,21 +62,39 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [AutoCAD Slide Library](../a/autocad-slide-library.md): many slides in one file
+- [DWG](../d/dwg-autocad-drawing.md): the drawings that slides show
 
 ## Technical specification
 
-Not written yet.
+From Autodesk's description. The header has 31 bytes.
 
-What the ArchiveTeam wiki says:
+| Offset | Size | Content |
+|---|---|---|
+| 0 | 17 | `AutoCAD Slide`, `0D 0A 1A 00` |
+| 17 | 1 | type, 86 (`56`) |
+| 18 | 1 | level, 2 |
+| 19 | 4 | width and height, less one |
+| 23 | 4 | shape of the screen: width divided by height, times 10,000,000 |
+| 27 | 2 | 0 or 2, not important |
+| 29 | 2 | the number `1234`, which shows the byte order of the others |
 
-### Format info
+Records follow. Each starts with a 2-byte number whose high byte is the kind.
 
-- [Slide file format](http://www.autodesk.com/techpubs/autocad/acadr14/dxf/slide_file_format_al_u05_b.htm)
+| Kind | Content |
+|---|---|
+| `00` to `7F` | a line, with both ends in full |
+| `FB` | a line, with both ends as small distances from the last point |
+| `FC` | end of the file |
+| `FD` | one corner of a filled shape |
+| `FE` | a line from the last point |
+| `FF` | a new colour |
+
+The point 0,0 is at the bottom left.
 
 ## Open questions and notes
 
-None recorded yet.
+- Autodesk's table calls the type byte "56 (decimal)", but its example has `56` in hexadecimal, which is 86.
 
 ## Sources
 
@@ -92,3 +102,5 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/AutoCAD_Slide), CC0
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - [dexvert: `src/format/image/autoCADSlide.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/autoCADSlide.js)
+- [Autodesk: Slide file format](https://web.archive.org/web/2005/http://www.autodesk.com/techpubs/autocad/acadr14/dxf/slide_file_format_al_u05_b.htm), archived copy
+- [Netpbm: `sldtoppm`](https://netpbm.sourceforge.net/doc/sldtoppm.html)

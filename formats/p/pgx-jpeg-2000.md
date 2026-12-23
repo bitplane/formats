@@ -53,11 +53,11 @@ Not all of these have been checked against the table above.
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
 - [OpenJPEG](http://www.openjpeg.org/) - `opj_compress` can convert PGX to [JP2](../j/jp2.md)
 - [JasPer](http://www.ece.uvic.ca/~frodo/jasper/)
-- [Rest7 Online Image Converter](http://imageconverter.rest7.com/)
+- [Rest7 Online Image Converter](https://web.archive.org/web/20151120235307/http://imageconverter.rest7.com/) (archived copy)
 
 ## Documentation
 
-- [ITU-T Rec. T.803](http://www.openjpeg.org/conformance/T.803e.pdf), §B.2.6: Reference components file format
+- [ITU-T Rec. T.803](http://www.openjpeg.org/conformance/T.803e.pdf) (dead link, no archived copy found), §B.2.6: Reference components file format
 
 ## Samples
 
@@ -84,5 +84,5 @@ One line of text and then plain samples. The line holds `PG`, the byte order, a 
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PGX_(JPEG_2000)), CC0
-- ffmpeg decoder/demuxer list
+- [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - [dexvert: `src/format/image/jpeg2000PGX.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/jpeg2000PGX.js)

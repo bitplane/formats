@@ -89,6 +89,6 @@ None recorded yet.
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/BIN_(Binary_Text)), CC0
-- ffmpeg decoder/demuxer list
+- [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - [dexvert: `src/format/image/binaryText.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/binaryText.js)
 - [deark: `modules/bintext.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/bintext.c)

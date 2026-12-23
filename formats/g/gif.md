@@ -268,7 +268,8 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/GIF), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 1166
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
-- [gdal: `doc/source/drivers`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers) ffmpeg decoder/demuxer list
+- [gdal: `doc/source/drivers`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers)
+- [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - [oiio](https://github.com/AcademySoftwareFoundation/OpenImageIO)
 - [dexvert: `src/format/image/gif.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/gif.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 95

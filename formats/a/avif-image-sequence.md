@@ -1,12 +1,12 @@
 ---
 id: avif-image-sequence
 name: "AVIF image sequence"
-also_known_as: []
+also_known_as: ["AVIFS"]
 kinds: ["animation"]
 extensions: ["avifs"]
-mime_types: []
+mime_types: ["image/avif-sequence"]
 platforms: []
-developers: []
+developers: ["Alliance for Open Media"]
 first_released: "2019"
 date_basis: "sourced"
 registry_ids:
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # AVIF image sequence
 
-No description yet.
+A moving picture in the AVIF format: a row of pictures packed with the AV1 video method.
 
 ## How to recognise it
 
-Not recorded yet.
+The file has `ftypavis` at offset 4. The extension is `.avif` or `.avifs`.
 
 ## Versions and variants
 
-None recorded yet.
+See [AVIF](../a/avif.md), which has the same versions.
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://pillow.readthedocs.io/en/stable/handbook/image-file-formats.html>
+- [AV1 Image File Format](https://aomediacodec.github.io/av1-avif/), sections 3 and 6.3
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [AVIF](../a/avif.md): the same format for still pictures
 
 ## Technical specification
 
-Not written yet.
+From the AVIF specification. The pictures are stored in a track, as in a video file, whose handler is `pict`. Each picture is one AV1 temporal unit. The brand `avis` marks files with such a track.
 
 ## Open questions and notes
 
@@ -67,3 +67,5 @@ None recorded yet.
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/AVIF>
+- [AV1 Image File Format](https://aomediacodec.github.io/av1-avif/)
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `AV1 Image File Format Sequence bitmap`

@@ -1,12 +1,12 @@
 ---
 id: avci-avc-still-in-heif
 name: "AVCI (AVC still in HEIF)"
-also_known_as: []
+also_known_as: ["AVCI", "AVCS"]
 kinds: ["raster"]
-extensions: ["avci"]
-mime_types: []
+extensions: ["avci", "avcs"]
+mime_types: ["image/avci", "image/avcs"]
 platforms: []
-developers: []
+developers: ["MPEG"]
 first_released: "~2015"
 date_basis: "estimate, with a sourced limit of >=2015"
 registry_ids:
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # AVCI (AVC still in HEIF)
 
-No description yet.
+A still picture packed with the H.264 video method (AVC) in the HEIF container. It is a rare relative of the HEIC files that Apple's phones make.
 
 ## How to recognise it
 
-Not recorded yet.
+Not checked separately; see [HEIF](../h/heif.md). The extensions are `.avci` for one picture and `.avcs` for a sequence.
 
 ## Versions and variants
 
-None recorded yet.
+There is one kind for still pictures and one for sequences.
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://imagemagick.org/script/formats.php>
+- [Wikipedia: HEIF, section on AVCI](https://en.wikipedia.org/wiki/High_Efficiency_Image_File_Format)
 
 ## Samples
 
@@ -54,16 +54,19 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [HEIF](../h/heif.md): the container
+- [AVIF](../a/avif.md): the same container with AV1
 
 ## Technical specification
 
-Not written yet.
+The format is defined in an annex of ISO/IEC 23008-12, the HEIF standard, which was finished in the middle of 2015. The coding is that of H.264.
 
 ## Open questions and notes
 
-None recorded yet.
+- Apple's systems open `.avci` and `.avcs` files but make only `.heic`, says Wikipedia.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/High_Efficiency_Image_File_Format>
+- [Wikipedia: HEIF](https://en.wikipedia.org/wiki/High_Efficiency_Image_File_Format)
+- [ImageMagick: `heic.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/heic.c), which lists AVCI

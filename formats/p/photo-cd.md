@@ -169,7 +169,8 @@ The [pcd2html](http://fam-tille.de/debian/pcd2html.html) tool may also be useful
 
 - Date: <http://fileformats.archiveteam.org/wiki/Photo_CD>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Photo_CD), CC0
-- [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html) ffmpeg decoder/demuxer list
+- [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
+- [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - [dexvert: `src/format/image/pcd.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/pcd.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 242
 - [pillow: `src/PIL/PcdImagePlugin.py`](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/PcdImagePlugin.py)

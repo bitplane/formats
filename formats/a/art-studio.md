@@ -1,13 +1,13 @@
 ---
 id: art-studio
 name: "Art Studio"
-also_known_as: []
+also_known_as: ["OCP Art Studio"]
 kinds: ["raster"]
 extensions: ["art", "aas"]
 mime_types: []
 platforms: ["Commodore 64"]
-developers: []
-first_released: "1985"
+developers: ["Oxford Computer Publishing", "James Hutchby"]
+first_released: "1986"
 date_basis: "sourced"
 registry_ids:
   just_solve: "Art Studio"
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["artStudio"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Art Studio
@@ -34,7 +34,7 @@ Names other tools give it: `C64 Hires bitmap`, `Art Studio :ocp:`.
 
 ## Versions and variants
 
-None recorded yet.
+One layout is known. Some files have one or seven unused bytes at the end.
 
 ## What opens it
 
@@ -47,16 +47,14 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
+### From the ArchiveTeam wiki
 
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 - [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer)
 
 ## Documentation
 
-None found yet.
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeIph`
+- [Wikipedia: OCP Art Studio](https://en.wikipedia.org/wiki/OCP_Art_Studio)
 
 ## Samples
 
@@ -68,11 +66,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Advanced Art Studio](../a/advanced-art-studio.md): the later program, with a multicolour format
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's source. The first two bytes are the load address, `00 20`. The picture of 320 × 200 pixels follows, one bit per pixel, 8,000 bytes, in squares of 8 × 8 pixels as in the computer's memory. Then come 1,000 bytes with the two colours of each square, 4 bits each.
 
 ## Open questions and notes
 
@@ -80,8 +78,10 @@ None recorded yet.
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/OCP_Art_Studio>
+- Date: [Wikipedia: OCP Art Studio](https://en.wikipedia.org/wiki/OCP_Art_Studio) (the Commodore 64 version; the first version, for the ZX Spectrum, is from 1985)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Art_Studio), CC0
 - [dexvert: `src/format/image/artStudio.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/artStudio.js)
 - [recoil: `recoil.fu` line 10710](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10710)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 33
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeIph`
+- [Wikipedia: OCP Art Studio](https://en.wikipedia.org/wiki/OCP_Art_Studio)

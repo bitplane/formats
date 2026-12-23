@@ -4,9 +4,9 @@ name: "AVIF"
 also_known_as: []
 kinds: ["raster"]
 extensions: ["avif", "avifs"]
-mime_types: ["image/avif", "image/avif-sequence"]
+mime_types: ["image/avif"]
 platforms: []
-developers: []
+developers: ["Alliance for Open Media"]
 first_released: "2018 (draft)"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["avif"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: ["samples"]
 ---
 
 # AVIF
@@ -26,17 +26,15 @@ AVIF (AV1 Image File Format) is an image and animation file format, an extension
 
 ## How to recognise it
 
-The [brands](https://fileformats.archiveteam.org/wiki/Boxes/atoms_format) "`avif`" and either "`MA1B`" or "`MA1A`" are present.
-
-Names other tools give it: `AV1 Image File Format bitmap`, `ISO Media, AVIF Image`, `image/avif`.
+The file has `ftyp` at offset 4, usually followed by `avif`. Animations have `avis`.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| AV1 Image File Format | not given | [fmt/2062](https://pronom.nationalarchives.gov.uk/fmt/2062) |
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| First sample pictures | 14 December 2018 | Published by Netflix before the format was final | [Wikipedia](https://en.wikipedia.org/wiki/AVIF) |
+| 1.0 | 19 February 2019 | First final version | [Wikipedia](https://en.wikipedia.org/wiki/AVIF), [fmt/2062](https://pronom.nationalarchives.gov.uk/fmt/2062) |
+| 1.2.0 | 16 October 2025 | The current version | [specification](https://aomediacodec.github.io/av1-avif/) |
 
 ## What opens it
 
@@ -53,11 +51,8 @@ As PRONOM lists them:
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
+### From the ArchiveTeam wiki
 
-Not all of these have been checked against the table above.
-
-- [abydos](http://snisurset.net/code/abydos/)
 - [avif2png](https://github.com/Xelitan/avif2png) - simple command line converter
 - [AVIF/HEIC converter](https://xelitan.com/convert-avif-heic-to-jpg) - free, on-line converter for AVIF and HEIC images, no ads, no registration
 
@@ -81,19 +76,13 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [HEIF](../h/heif.md): the container AVIF is built on
+- [AVIF image sequence](../a/avif-image-sequence.md): moving pictures
+- [AVCI](../a/avci-avc-still-in-heif.md): the same container with an older packing
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Libraries
-
-- [libavif](https://github.com/AOMediaCodec/libavif)
-- [libheif](https://github.com/strukturag/libheif) - supports HEIC and AVIF
-- [Unit for Delphi/Free Pascal/Lazarus](https://github.com/Xelitan/AVIF-and-HEIC-for-Delphi-Lazarus) - reads and writes AVIF and HEIC images
+From the specification. An AVIF file is a HEIF file, made of boxes with a length and a four-letter name. A picture is stored as AV1 data with exactly one sequence header. Transparency is a second, grey picture that is linked to the first. Large pictures can be put together from tiles, and one file can hold several pictures or versions of one in rising quality.
 
 ## Open questions and notes
 
@@ -103,6 +92,9 @@ What the ArchiveTeam wiki says:
 
 - Date: <http://fileformats.archiveteam.org/wiki/AVIF>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/AVIF), CC0
-- [gdal: `doc/source/drivers`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers) ffmpeg decoder/demuxer list
+- [gdal: `doc/source/drivers`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers)
+- [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - [dexvert: `src/format/image/avif.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/avif.js)
 - [image-rs: `Cargo.toml`](https://github.com/image-rs/image/blob/76e57184f22772dad1138e96954e57945406b15e/Cargo.toml)
+- [AV1 Image File Format](https://aomediacodec.github.io/av1-avif/)
+- [Wikipedia: AVIF](https://en.wikipedia.org/wiki/AVIF)

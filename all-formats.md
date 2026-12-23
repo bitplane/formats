@@ -122,7 +122,6 @@
 | 1985 | [Amiga Workbench icon](formats/a/amiga-workbench-icon.md) | info | icon or cursor | library |
 | ~1985 | [ANSI Art](formats/a/ansi-art.md) | ans | text or character art | open tool |
 | ~1985 | [Apollo HDRU](formats/a/apollo-hdru.md) | hdru hdr gn | raster | PNGCrushCS only |
-| 1985 | [Art Studio](formats/a/art-studio.md) | art aas | raster | open tool |
 | ?1985 | [AtariCAD](formats/a/ataricad.md) | drg | raster | open tool |
 | ~1985 | [Aurora SIM](formats/a/aurora-sim.md) | sim | raster | closed program only |
 | ~1985 | [AutoCAD Slide Library](formats/a/autocad-slide-library.md) | slb | vector | open tool |
@@ -174,6 +173,7 @@
 | 1986 | [Apple IIGS super hi-res screen dump](formats/a/apple-iigs-super-hi-res-screen-dump.md) | shr pic pnt | raster | open tool |
 | <=1986 | [ART (PFS: First Publisher)](formats/a/art-pfs-first-publisher.md) | art | raster | library |
 | 1986 | [Art Director](formats/a/art-director.md) | art | raster | open tool |
+| 1986 | [Art Studio](formats/a/art-studio.md) | art aas | raster | open tool |
 | ?1986 | [ArtMaster88](formats/a/artmaster88.md) | img arv | raster | open tool |
 | ~1986 | [Atari ST DEGAS Elite block](formats/a/atari-st-degas-elite-block.md) | bl1 bl2 bl3 | raster | open tool |
 | ~1986 | [Atari ST GDOS font](formats/a/atari-st-gdos-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
@@ -306,7 +306,7 @@
 | ~1988 | [Arts & Letters graphics file](formats/a/arts-letters-graphics-file.md) | ged | vector | nothing found |
 | ?1988 | [Atari ST ColorSTar / MonoSTar](formats/a/atari-st-colorstar-monostar.md) | bil obj | raster | open tool |
 | ~1988 | [Atari ST GFA Raytrace](formats/a/atari-st-gfa-raytrace.md) | sul scl suh sch sal sah | raster | open tool |
-| ~1988 | [AVATAR](formats/a/avatar.md) | avt | text or character art | open tool |
+| 1988 | [AVATAR](formats/a/avatar.md) | avt | text or character art | open tool |
 | ~1988 | [AVS X image](formats/a/avs-x-image.md) | x avs mbfavs | raster | library |
 | 1988 | [BUFR](formats/b/bufr.md) | bufr | scientific or geospatial | open tool |
 | ~1988 | [Canvas (Atari)](formats/c/canvas-atari.md) | cpt ful cnv img pal hbl | raster | open tool |
@@ -868,7 +868,6 @@
 | 1994 | [AFNI BRIK / HEAD](formats/a/afni-brik-head.md) | BRIK HEAD | scientific or geospatial | open tool |
 | 1994 | [Apple QuickTake raw](formats/a/apple-quicktake-raw.md) | qtk | camera raw | open tool |
 | ~1994 | [ART (AOL compressed image)](formats/a/art-aol-compressed-image.md) | art | raster | open tool |
-| ~1994 | [AutoFX PhotoGraphic Edges AFX](formats/a/autofx-photographic-edges-afx.md) | afx | raster | PNGCrushCS only |
 | ~1994 | [Brother / Embrid PES](formats/b/brother-embrid-pes.md) | pes | vector | library |
 | ~1994 | [BSB](formats/b/bsb.md) | bsb kap cap bsb.txt kap.txt | scientific or geospatial | open tool |
 | ~1994 | [C64 Hireslace Editor](formats/c/c64-hireslace-editor.md) | hle | raster | open tool |
@@ -1050,6 +1049,7 @@
 | 1996 | [ART (Duke Nukem 3D)](formats/a/art-duke-nukem-3d.md) | art | game graphics, sprite or bitmap font | open tool |
 | 1996 | [ArtWorx Data Format](formats/a/artworx-data-format.md) | adf | text or character art | open tool |
 | ?1996 | [Atari Falcon Music Compile 2 (RAGC)](formats/a/atari-falcon-music-compile-2.md) | ragc | raster | open tool |
+| ~1996 | [AutoFX PhotoGraphic Edges AFX](formats/a/autofx-photographic-edges-afx.md) | afx | raster | PNGCrushCS only |
 | 1996 | [Bethesda BSI texture](formats/b/bethesda-bsi-texture.md) | bsi | texture | open tool |
 | 1996 | [BinVU](formats/b/binvu.md) |  | text or character art | nothing found |
 | ?1996 | [BMI (Zoner)](formats/b/bmi-zoner.md) | bmi | raster | open tool |
@@ -1662,7 +1662,7 @@
 | ~2014 | [Zoomify ZIF](formats/z/zoomify-zif.md) | zif | scientific or geospatial | library |
 | 2015 | [Affinity Photo](formats/a/affinity-photo.md) | afphoto aftemplate af | raster | open tool |
 | ~2015 | [Atari ST UIMG](formats/a/atari-st-uimg.md) | bp1 bp2 bp4 bp6 bp8 c01 c16 c24 c02 c04 c06 c08 c32 | raster | open tool |
-| ~2015 | [AVCI (AVC still in HEIF)](formats/a/avci-avc-still-in-heif.md) | avci | raster | library |
+| ~2015 | [AVCI (AVC still in HEIF)](formats/a/avci-avc-still-in-heif.md) | avci avcs | raster | library |
 | 2015 | [HEIF image sequence](formats/h/heif-image-sequence.md) | heics | animation | library |
 | 2015 | [JPEG XT](formats/j/jpeg-xt.md) | jpg jpeg | raster | library |
 | 2015 | [Keller Lab Block (KLB)](formats/k/keller-lab-block.md) | klb | scientific or geospatial | open tool |
@@ -1757,6 +1757,7 @@
 - ADEX ChromaGraph: see [ADEX IMG](formats/a/adex-img.md)
 - ADF: see [ArtWorx Data Format](formats/a/artworx-data-format.md)
 - AFLI: see [AFLI-Editor](formats/a/afli-editor.md)
+- AFX: see [AutoFX PhotoGraphic Edges AFX](formats/a/autofx-photographic-edges-afx.md)
 - AGP: see [AtariTools-800](formats/a/ataritools-800.md)
 - AGS: see [Atari Graphics Studio](formats/a/atari-graphics-studio.md)
 - AIM: see [Atari ST Atari Image Manager](formats/a/atari-st-atari-image-manager.md)
@@ -1789,6 +1790,14 @@
 - ASTC: see [ASTC file](formats/a/astc-file.md)
 - ATI1: see [ATI TC / 3Dc in DDS](formats/a/ati-tc-3dc-in-dds.md)
 - ATI2: see [ATI TC / 3Dc in DDS](formats/a/ati-tc-3dc-in-dds.md)
+- AVCI: see [AVCI (AVC still in HEIF)](formats/a/avci-avc-still-in-heif.md)
+- AVCS: see [AVCI (AVC still in HEIF)](formats/a/avci-avc-still-in-heif.md)
+- AVIFS: see [AVIF image sequence](formats/a/avif-image-sequence.md)
+- AVS: see [AVS X image](formats/a/avs-x-image.md)
+- AVT: see [AVATAR](formats/a/avatar.md)
+- AVT/0: see [AVATAR](formats/a/avatar.md)
+- AWBM: see [Award BIOS logo](formats/a/award-bios-logo.md)
+- AXSSP: see [Axialis ScreenSaver Producer](formats/a/axialis-screensaver-producer.md)
 - Abyss Engine Image: see [Abyss Engine AEI](formats/a/abyss-engine-aei.md)
 - Advanced Bitonal Compression: see [ABC (LEADTOOLS)](formats/a/abc-leadtools.md)
 - Advanced OCP Art Studio: see [Advanced Art Studio](formats/a/advanced-art-studio.md)
@@ -1808,8 +1817,10 @@
 - Apple IIGS multi-palette: see [Apple Preferred](formats/a/apple-preferred.md)
 - Applix Bitmap: see [Applixware Bitmap](formats/a/applixware-bitmap.md)
 - Arabesque Professional bitmap: see [Atari ST Arabesque](formats/a/atari-st-arabesque.md)
+- Artweaver Document: see [AWD (Artweaver)](formats/a/awd-artweaver.md)
 - Atari CAD: see [AtariCAD](formats/a/ataricad.md)
 - Atari Falcon Fuckpaint (PI4, PI7, PI9): see [Extended DEGAS image](formats/e/extended-degas-image.md)
+- AutoSketch ICN: see [AutoSketch icon library](formats/a/autosketch-icon-library.md)
 - Avizo: see [Amira Mesh](formats/a/amira-mesh.md)
 - BC4: see [ATI TC / 3Dc in DDS](formats/a/ati-tc-3dc-in-dds.md)
 - BC5: see [ATI TC / 3Dc in DDS](formats/a/ati-tc-3dc-in-dds.md)
@@ -1855,6 +1866,7 @@
 - Dune AAI: see [AAI](formats/a/aai.md)
 - EDMICS C4: see [JEDMICS C4](formats/j/jedmics-c4.md)
 - EOSAT Fast Format: see [Landsat FAST-L7A](formats/l/landsat-fast-l7a.md)
+- EPA: see [Award BIOS logo](formats/a/award-bios-logo.md)
 - ESO8: see [Atari ST Arabesque](formats/a/atari-st-arabesque.md)
 - EnvisionPC map: see [Atari 8-bit EnvisionPC](formats/a/atari-8-bit-envisionpc.md)
 - Esko ArtPro: see [ArtPro](formats/a/artpro.md)
@@ -1873,6 +1885,7 @@
 - GEM font: see [Atari ST GDOS font](formats/a/atari-st-gdos-font.md)
 - GFA Raytrace: see [Atari ST GFA Raytrace](formats/a/atari-st-gfa-raytrace.md)
 - GFT: see [Atari ST GDOS font](formats/a/atari-st-gdos-font.md)
+- GM: see [Autologic GM / GM2 / GM4](formats/a/autologic-gm-gm2-gm4.md)
 - GRXP: see [Atari ST Grafix GRX](formats/a/atari-st-grafix-grx.md)
 - Graphics 10: see [Atari 8-bit ANTIC / GTIA screen dump](formats/a/atari-8-bit-antic-gtia-screen-dump.md)
 - Graphics 11: see [Atari 8-bit ANTIC / GTIA screen dump](formats/a/atari-8-bit-antic-gtia-screen-dump.md)
@@ -1942,13 +1955,16 @@
 - Micro Illustrator: see [Koala MicroIllustrator](formats/k/koala-microillustrator.md)
 - Micrografx FlowCharter: see [ABC FlowCharter chart](formats/a/abc-flowcharter-chart.md)
 - Microsoft Digital Image MIC (OLE FPX): see [Microsoft Image Composer](formats/m/microsoft-image-composer.md)
+- Microsoft Fax: see [AWD (At Work Document)](formats/a/awd-at-work-document.md)
 - Mode 5: see [Amstrad CPC mode 5 (CM5 + GFX)](formats/a/amstrad-cpc-mode-5.md)
 - Molecular Dynamics GEL: see [Amersham Biosciences Gel](formats/a/amersham-biosciences-gel.md)
 - MonoSTar OBJ: see [Atari ST ColorSTar / MonoSTar](formats/a/atari-st-colorstar-monostar.md)
 - NEC PC-88 VA PIC: see [PIC (Yanagisawa)](formats/p/pic-yanagisawa.md)
 - NLQ: see [Atari 8-bit Daisy-Dot font](formats/a/atari-8-bit-daisy-dot-font.md)
+- NOAA L1B: see [AVHRR NOAA Level 1b](formats/a/avhrr-noaa-level-1b.md)
 - NTF: see [Knight Online FTN](formats/k/knight-online-ftn.md)
 - OCP Art Studio: see [Advanced Art Studio](formats/a/advanced-art-studio.md)
+- OCP Art Studio: see [Art Studio](formats/a/art-studio.md)
 - ODF: see [Atari 8-bit OD Font Editor](formats/a/atari-8-bit-od-font-editor.md)
 - Object Bank: see [AMOS Sprite Bank](formats/a/amos-sprite-bank.md)
 - Openlab LIFF: see [LIFF](formats/l/liff.md)
@@ -1956,6 +1972,7 @@
 - PCP: see [Atari ST Grafik](formats/a/atari-st-grafik.md)
 - PDS3: see [PDS](formats/p/pds.md)
 - PF4: see [Augmented PFM](formats/a/augmented-pfm.md)
+- PFS First Publisher clip art: see [ART (PFS: First Publisher)](formats/a/art-pfs-first-publisher.md)
 - PIC: see [Lotus 1-2-3 Chart](formats/l/lotus-1-2-3-chart.md)
 - PLS: see [Atari 8-bit Plama 256](formats/a/atari-8-bit-plama-256.md)
 - PNM: see [PBM / PGM / PPM (Netpbm)](formats/p/pbm-pgm-ppm.md)
@@ -1967,6 +1984,7 @@
 - Plasma 256: see [AP*](formats/a/ap.md)
 - Plasma Graphics: see [Picroma Plasma](formats/p/picroma-plasma.md)
 - Pro Evolution Soccer textures: see [AFS WE00](formats/a/afs-we00.md)
+- QCAD thumbnail: see [Autodesk QuickCAD / SKETCH thumbnail](formats/a/autodesk-quickcad-sketch-thumbnail.md)
 - RAGC: see [Atari Falcon Music Compile 2 (RAGC)](formats/a/atari-falcon-music-compile-2.md)
 - RISC OS Sprite: see [Acorn Sprite](formats/a/acorn-sprite.md)
 - RP: see [Atari 8-bit RastaConverter](formats/a/atari-8-bit-rastaconverter.md)
@@ -1979,13 +1997,18 @@
 - SHR: see [Apple IIGS super hi-res screen dump](formats/a/apple-iigs-super-hi-res-screen-dump.md)
 - SIF: see [Atari 8-bit Super-IRG font](formats/a/atari-8-bit-super-irg-font.md)
 - SIM: see [Aurora SIM](formats/a/aurora-sim.md)
+- SKD: see [AutoSketch](formats/a/autosketch.md)
+- SKF: see [AutoSketch](formats/a/autosketch.md)
 - SLDY: see [3i SlideBook](formats/0-9/3i-slidebook.md)
 - SLP: see [Age of Empires Graphics File](formats/a/age-of-empires-graphics-file.md)
 - SPR: see [Atari 8-bit SprEd](formats/a/atari-8-bit-spred.md)
+- SSP: see [Axialis ScreenSaver Producer](formats/a/axialis-screensaver-producer.md)
+- SST: see [AVHRR SST image](formats/a/avhrr-sst-image.md)
 - SS_SIF: see [ArtMaster88](formats/a/artmaster88.md)
 - SVS: see [Aperio SVS](formats/a/aperio-svs.md)
 - SXS: see [Atari 8-bit 16x16 font (SXS)](formats/a/atari-8-bit-16x16-font.md)
 - SlideBook SLD: see [3i SlideBook](formats/0-9/3i-slidebook.md)
+- Stardent AVS X: see [AVS X image](formats/a/avs-x-image.md)
 - SvPic: see [LdPic](formats/l/ldpic.md)
 - T.82: see [JBIG](formats/j/jbig.md)
 - T.88: see [JBIG2](formats/j/jbig2.md)
@@ -2007,4 +2030,5 @@
 - Zeiss LSM: see [LSM](formats/l/lsm.md)
 - disk label: see [Apple volume label image](formats/a/apple-volume-label-image.md)
 - iGrafx FlowCharter: see [ABC FlowCharter chart](formats/a/abc-flowcharter-chart.md)
+- oANSI: see [AVATAR](formats/a/avatar.md)
 - vollabel: see [Apple volume label image](formats/a/apple-volume-label-image.md)

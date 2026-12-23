@@ -104,6 +104,7 @@ None recorded yet.
 - Date: <https://en.wikipedia.org/wiki/Microsoft_Paint>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/MSP_(Microsoft_Paint)), CC0
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu) (decoder source; formats.xml entry)
-- [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 494 ffmpeg decoder/demuxer list
+- [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 494
+- [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 278
 - [dexvert: `src/format/image/msp.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/msp.js)

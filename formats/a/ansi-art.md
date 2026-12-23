@@ -127,7 +127,7 @@ For information about the escape codes used in ANSI Art files, see [ANSI escape 
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ANSI_Art), CC0
-- ffmpeg decoder/demuxer list
+- [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - [dexvert: `src/format/image/ans.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/ans.js)
 - [deark: `modules/ansiart.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/ansiart.c)
 - [Wikipedia: ANSI art](https://en.wikipedia.org/wiki/ANSI_art)

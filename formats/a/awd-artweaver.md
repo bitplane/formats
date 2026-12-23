@@ -1,12 +1,12 @@
 ---
 id: awd-artweaver
 name: "AWD (Artweaver)"
-also_known_as: []
+also_known_as: ["Artweaver Document"]
 kinds: ["raster"]
 extensions: ["awd"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Boris Eyrich"]
 first_released: "~2006"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,7 +16,7 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
@@ -26,7 +26,7 @@ AWD is the native layered raster graphics format of the Artweaver paint program.
 
 ## How to recognise it
 
-Files apparently begin with ASCII "`AWD`". Note that this is not sufficient to distinguish them from [Away3D AWD](https://fileformats.archiveteam.org/wiki/AWD_(Away3D)).
+The file starts with the letters `AWD`. Another format, from Away3D, does too.
 
 ## Versions and variants
 
@@ -41,14 +41,9 @@ No open reader for the full picture was found.
 | XnView AWD plug-in by Artweaver's maker (closed, Windows) | needs a closed or Windows-only part |
 | Artweaver (closed, Windows) | original program |
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
 ## Documentation
 
-### More links
-
-- [Artweaver web site](http://www.artweaver.de/en)
-- [Artweaver](https://en.wikipedia.org/wiki/Artweaver)
+None found yet.
 
 ## Samples
 
@@ -58,11 +53,10 @@ None recorded yet.
 
 - Artweaver; Windows 32-bit; not stated
 - Where: Artweaver on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 
-None recorded yet.
+- [AWD (At Work Document)](../a/awd-at-work-document.md): a fax format with the same extension
 
 ## Technical specification
 
@@ -70,7 +64,7 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- Wikipedia dates version 1.0 of the program to 30 September 2009; there were earlier versions.
 
 ## Sources
 
@@ -79,3 +73,5 @@ None recorded yet.
 - <https://artweaver.de/en/help/158>
 - <http://www.artweaver.de/en>
 - <https://archive.org/details/Artweaver>
+- [Wikipedia: Artweaver](https://en.wikipedia.org/wiki/Artweaver)
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `Artweaver Document`

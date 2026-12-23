@@ -173,7 +173,8 @@ Once converted, the image can then be added to a HFS disk image using [hfsutils]
 - Date: <http://fileformats.archiveteam.org/wiki/PICT>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PICT), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 1166
-- [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html) ffmpeg decoder/demuxer list
+- [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
+- [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - [dexvert: `src/format/image/pict.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/pict.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 263
 - [im: `coders/pict.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/pict.c)

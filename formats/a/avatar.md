@@ -1,14 +1,14 @@
 ---
 id: avatar
 name: "AVATAR"
-also_known_as: []
+also_known_as: ["AVT", "AVT/0", "oANSI"]
 kinds: ["text or character art"]
 extensions: ["avt"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "~1988"
-date_basis: "unsourced estimate"
+developers: ["George A. Stanislav", "Wynn Wagner III"]
+first_released: "1988"
+date_basis: "sourced"
 registry_ids:
   just_solve: "AVATAR"
   pronom: []
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["avatar"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["original software"]
 ---
 
 # AVATAR
@@ -26,13 +26,18 @@ AVATAR (Advanced Video Attribute Terminal Assembler and Recreator) is a set of c
 
 Files sometimes were stored with .avt extensions, but could be found in other extensions (including .bbs) when used in conjunction with a BBS.
 
+Wynn Wagner III, the author of Opus-CBCS, devised the codes, and George A. Stanislav named and extended them.
+
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. dexvert looks for the byte `16` followed by `01`, `05`, `06` or `08` near the start of the file. The extension is `.avt`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Basic AVATAR | 23 August 1988 | Colours, moving the cursor, clearing, repeated characters | [FSC-0025](http://ftsc.org/docs/fsc-0025.001) |
+| AVT/0 | 1 May 1989, revised 25 November 1989 | Adds scrolling, filled areas, insert mode and repeated groups | [FSC-0037](http://ftsc.org/docs/fsc-0037.001) |
 
 ## What opens it
 
@@ -45,9 +50,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-### More links
-
-- [Wikipedia article](https://en.wikipedia.org/wiki/Advanced_Video_Attribute_Terminal_Assembler_and_Recreator)
+- [FSC-0025: AVATAR](http://ftsc.org/docs/fsc-0025.001), 1988
+- [FSC-0037: extensions, AVT/0](http://ftsc.org/docs/fsc-0037.001), 1989
 
 ## Samples
 
@@ -59,18 +63,21 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [ANSI Art](../a/ansi-art.md): does the same with longer codes
 
 ## Technical specification
 
-Not written yet.
+From FSC-0025. Everything that is not a command is text to show. The commands are:
 
-What the ArchiveTeam wiki says:
-
-### Standards
-
-- [FSC-0025: AVATAR standard](http://www.ftsc.org/docs/fsc-0025.001)
-- [FSC-0037: Extensions to AVATAR standard (AVT/0)](http://www.ftsc.org/docs/fsc-0037.001)
+| Bytes | Meaning |
+|---|---|
+| `0C` | clear the screen and go back to the normal colour |
+| `19`, character, count | show the character so many times |
+| `16 01`, colour | set the colour, as in the text mode of the PC |
+| `16 02` | blink |
+| `16 03` to `16 06` | move the cursor up, down, left, right |
+| `16 07` | clear the rest of the line |
+| `16 08`, row, column | move the cursor to a place |
 
 ## Open questions and notes
 
@@ -78,7 +85,9 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [FSC-0025](http://ftsc.org/docs/fsc-0025.001) (23 August 1988)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/AVATAR), CC0
 - [abydos' format list](http://snisurset.net/code/abydos/)
 - [dexvert: `src/format/image/avatar.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/avatar.js)
+- [FSC-0025](http://ftsc.org/docs/fsc-0025.001), [FSC-0037](http://ftsc.org/docs/fsc-0037.001)
+- [dexvert: `avatar.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/avatar.js)

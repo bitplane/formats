@@ -113,7 +113,8 @@ Pixels follow from the top row down as runs that never cross the end of a row. A
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Alias_PIX), CC0
-- [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 15 ffmpeg decoder/demuxer list
+- [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 15
+- [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - [dexvert: `src/format/image/aliasPIX.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/aliasPIX.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 36
 - [Autodesk: Alias Pix image file](https://download.autodesk.com/us/alias/2012help/files/GUID-FD35BBF5-820E-43C8-81DC-4BA6E1F9D86-1476.htm) and [Matte file](https://download.autodesk.com/us/alias/2012help/files/GUID-3F9E1BF1-F8A0-4374-BA2A-5A2D5DEFC79-1477.htm)

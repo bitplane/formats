@@ -134,6 +134,7 @@ None recorded yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/XPM>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/XPM), CC0
-- [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html) ffmpeg decoder/demuxer list
+- [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
+- [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - [dexvert: `src/format/image/xpm.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/xpm.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 488

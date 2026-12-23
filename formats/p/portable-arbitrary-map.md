@@ -104,5 +104,5 @@ None recorded yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/Portable_Arbitrary_Map>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Portable_Arbitrary_Map), CC0
-- ffmpeg decoder/demuxer list
+- [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - [dexvert: `src/format/image/pam.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/pam.js)

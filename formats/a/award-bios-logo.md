@@ -1,12 +1,12 @@
 ---
 id: award-bios-logo
 name: "Award BIOS logo"
-also_known_as: []
+also_known_as: ["EPA", "AWBM"]
 kinds: ["raster"]
 extensions: ["epa", "bmp"]
 mime_types: []
 platforms: ["PC"]
-developers: []
+developers: ["Award Software"]
 first_released: "~1995"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["epa"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: ["date"]
 ---
 
 # Award BIOS logo
@@ -26,11 +26,15 @@ Award BIOS logo (also known as EPA or AWBM) is a family of image formats associa
 
 ## How to recognise it
 
-Names other tools give it: `Award Bios Logo :epa:`.
+Version 2 starts with `AWBM`. Version 1 has no signature; its first two bytes are its width and height in squares, most often `11 06` or `11 09`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 1 | not found | Made of squares of 8 × 14 pixels with two colours each | [D. Dawson](https://web.archive.org/web/2005/http://www.icehouse.net/ddawson/awardepa.html) |
+| 2, 16 colours | not found | Any size, in bit planes | [deark](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/awbm.c) |
+| 2, 256 colours | not found | Any size, one byte per pixel | [deark](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/awbm.c) |
 
 ## What opens it
 
@@ -42,31 +46,22 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-- [AWBMTools](http://www.blackfiveservices.co.uk/awbmtools.shtml) - Has source code to read and write (some) v2 files
 - [Deark](http://entropymine.com/deark/)
 - [Tom's Editor](https://fileformats.archiveteam.org/wiki/Tom%27s_Editor)
-- [EPACoder 1.52](https://web.archive.org/web/20080203033307/http://www.biosmods.com/download.php)
 
 ## Documentation
 
-- [Award BIOS logo format (v1)](http://www.icehouse.net/ddawson/awardepa.html)
-
+- [Award BIOS logo format (v1)](https://web.archive.org/web/2005/http://www.icehouse.net/ddawson/awardepa.html), archived copy
+- [deark: `awbm.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/awbm.c), a reader for both versions
 ### More links
-
 - [Changing the EPA logo in Award BIOS](http://www.drunkardswalk.dk/bios/Bioslogo.html)
-- [Customize your BIOS Logos! (EPACoder 1.52, CBROM, Uniflash)](https://www.vogons.org/viewtopic.php?t=91378)
 
 ## Samples
 
 - [EPA Download](http://www.juggernaut.de/seiten/pcfun/bios/epadownload.htm)
-- <http://whatis.rest7.com/how-to-open-epa-file>
 - [dexvert samples: epa](https://sembiance.com/fileFormatSamples/image/epa/)
 
 ## Original software
@@ -79,23 +74,20 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Version 1, from Dawson's description:
 
-What the ArchiveTeam wiki says:
+| Offset | Size | Content |
+|---|---|---|
+| 0 | 2 | width and height in squares, one byte each |
+| 2 | width × height | colours of each square, foreground in the low 4 bits |
+| | width × height × 14 | the squares, 14 bytes each, one bit per pixel |
+| | 70 | a second, small picture: the Award logo |
 
-### Format
-
-There are at least two main versions of the format, sometimes called "version 1" and "version 2". Additionally, different versions of the BIOS have different restrictions on the size of the image, etc. There is evidence that different BIOS versions may even render the same file differently.
-
-#### Version 1
-
-Version 1 images are rendered in text mode, by customizing the character graphics. Consequently, each 8×14 cell of pixels can only use two different colors.
-
-There is no identifying signature, but most files begin with `11 06` or `11 09`, based on the usual dimensions of the image in cells.
+Version 2, from RECOIL's and deark's source: `AWBM`, width and height (2 bytes each, little-endian), the pixels, then `RGB ` and the palette. Palette values go from 0 to 63. In deark's notes, files with 16 colours usually have them in the order blue, green, red.
 
 ## Open questions and notes
 
-None recorded yet.
+- Inside a BIOS the logo is packed as an LHA archive.
 
 ## Sources
 
@@ -104,3 +96,6 @@ None recorded yet.
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 85
 - [recoil: `recoil.fu` line 20743](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L20743)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 61
+- [Award BIOS logo format (v1)](https://web.archive.org/web/2005/http://www.icehouse.net/ddawson/awardepa.html), archived copy
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeEpa`, `DecodeAwbm`
+- [deark: `awbm.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/awbm.c)

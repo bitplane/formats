@@ -1,12 +1,12 @@
 ---
 id: awd-at-work-document
 name: "AWD (At Work Document)"
-also_known_as: []
+also_known_as: ["Microsoft Fax"]
 kinds: ["fax or scanned page"]
 extensions: ["awd"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Microsoft"]
 first_released: "1993"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["versions", "specification", "samples", "original software"]
 ---
 
 # AWD (At Work Document)
@@ -28,7 +28,7 @@ It is difficult to find any technical information about it, but it reportedly us
 
 ## How to recognise it
 
-Not recorded yet.
+The file starts `D0 CF 11 E0 A1 B1 1A E1`, the mark of Microsoft's compound files, which many other formats share. The names inside, `Persistent Information` and `Document Information`, tell it apart. The extension is `.awd`.
 
 ## Versions and variants
 
@@ -45,10 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-### More links
-
-- [Microsoft at Work](https://en.wikipedia.org/wiki/Microsoft_at_Work)
-- [Windows Messaging](https://en.wikipedia.org/wiki/Windows_Messaging)
+- [dbrant/imageformats](https://github.com/dbrant/imageformats), a reader with source; it was not read for this page
 
 ## Samples
 
@@ -60,7 +57,8 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [CCITT Group 4](../c/ccitt-group-4.md): how the pages are said to be packed
+- [AWD (Artweaver)](../a/awd-artweaver.md): another format with the same extension
 
 ## Technical specification
 
@@ -68,7 +66,7 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- The date is that of Microsoft at Work, the effort the format belongs to, which was presented on 9 June 1993.
 
 ## Sources
 
@@ -76,3 +74,5 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/AWD_(At_Work_Document)), CC0
 - <https://raw.githubusercontent.com/dbrant/imageformats/master/README.md>
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 24
+- [Wikipedia: Microsoft at Work](https://en.wikipedia.org/wiki/Microsoft_at_Work)
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `Microsoft At Work Fax document`

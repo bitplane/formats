@@ -151,7 +151,7 @@ None recorded yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/PSD>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PSD), CC0
-- ffmpeg decoder/demuxer list
+- [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - [oiio](https://github.com/AcademySoftwareFoundation/OpenImageIO)
 - [dexvert: `src/format/image/psd.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/psd.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 32

@@ -97,6 +97,7 @@ Three lines of text and then plain pixels. The first line is `PF` for colour or 
 
 - Date: <https://en.wikipedia.org/wiki/Netpbm>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PFM_(Portable_Float_Map)), CC0
-- [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html) ffmpeg decoder/demuxer list
+- [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
+- [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - [dexvert: `src/format/image/pfm.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/pfm.js)
 - <https://netpbm.sourceforge.net/doc/pfm.html>

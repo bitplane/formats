@@ -69,5 +69,5 @@ None recorded yet.
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/FLIC_(file_format)>
-- ffmpeg decoder/demuxer list
+- [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 56

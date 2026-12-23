@@ -1,7 +1,7 @@
 ---
 id: avhrr-sst-image
 name: "AVHRR SST image"
-also_known_as: []
+also_known_as: ["SST"]
 kinds: ["scientific or geospatial"]
 extensions: ["sst"]
 mime_types: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # AVHRR SST image
 
-No description yet.
+A picture made from AVHRR, an instrument on weather satellites. By its extension it shows the temperature of the sea's surface (sea surface temperature). Which program made it was not found.
 
 ## How to recognise it
 
-Not recorded yet.
+The file starts `D5 C8 00 01 00 03 00 01` and eight zero bytes, in the 30 files TrID used. The extension is `.sst`.
 
 ## Versions and variants
 
@@ -36,13 +36,13 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| XnView | named in its format list, depth unknown |
+| XnView (closed) | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found yet.
 
 ## Samples
 
@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [AVHRR NOAA Level 1b](../a/avhrr-noaa-level-1b.md): the instrument's raw data
 
 ## Technical specification
 
@@ -62,11 +62,11 @@ Not written yet.
 
 ## Open questions and notes
 
-- PNGCrushCS has an AvhrrImage entry with a made-up "AVHR" header
-- not credited
+- PNGCrushCS has an entry with this name that expects the letters `AVHR`. It gives no source, and TrID's files start differently, so it is not used here.
 
 ## Sources
 
 - Date: no source
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 23
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/AvhrrImage`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/AvhrrImage)
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `AVHRR satellite bitmap`

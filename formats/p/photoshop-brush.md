@@ -69,7 +69,7 @@ Not all of these have been checked against the table above.
 
 - There are many websites offering Photoshop brushes for download. Some examples:
   - <http://fbrushes.com/>
-  - <http://www.libertiny.com/brushportfolio/>
+  - <https://web.archive.org/web/20121228162418/http://www.libertiny.com/brushportfolio/> (archived copy)
 - [dexvert samples: adobeBrush](https://sembiance.com/fileFormatSamples/image/adobeBrush/)
 
 ## Original software

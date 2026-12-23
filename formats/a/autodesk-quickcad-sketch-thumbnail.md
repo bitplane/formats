@@ -1,12 +1,12 @@
 ---
 id: autodesk-quickcad-sketch-thumbnail
 name: "Autodesk QuickCAD / SKETCH thumbnail"
-also_known_as: []
+also_known_as: ["QCAD thumbnail"]
 kinds: ["raster"]
 extensions: ["cad", "skf"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Autodesk"]
 first_released: "~1999"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["autoDeskSketchThumbnail"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # Autodesk QuickCAD / SKETCH thumbnail
 
-No description yet.
+The small preview picture inside drawings of QuickCAD and AutoSketch, two simple drawing programs by Autodesk for Windows.
 
 ## How to recognise it
 
-Not recorded yet.
+QuickCAD drawings start `0A 00 00 00 00 0B 03` and have the text `Build` at offset 15. AutoSketch's `.skf` files start with the same seven bytes. How to find the preview inside was not found.
 
 ## Versions and variants
 
@@ -34,17 +34,13 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
-
 | Program | What it does |
 |---|---|
-| XnView | preview only |
-
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+| XnView (closed) | reads the preview only, by the name in its format list |
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found yet.
 
 ## Samples
 
@@ -54,11 +50,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - QuickCAD 8 (2001); Windows 32-bit; full program
 - Where: QuickCAD 8 (2001) on archive.org
-- Best starting point available: a program that writes it
 
 ## Related formats
 
-None recorded yet.
+- [AutoSketch](../a/autosketch.md): the drawings in `.skf` files
 
 ## Technical specification
 
@@ -73,3 +68,4 @@ None recorded yet.
 - Date: no source
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 57
 - <https://archive.org/details/quickcad>
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `QuickCAD Drawing`, `AutoSketch for Windows drawing`

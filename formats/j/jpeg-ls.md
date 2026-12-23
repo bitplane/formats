@@ -100,7 +100,7 @@ The terms "JPEG-LS" and "Lossless JPEG" do not have the same meaning(s). See [Lo
 
 - Date: <http://fileformats.archiveteam.org/wiki/JPEG-LS>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/JPEG-LS), CC0
-- ffmpeg decoder/demuxer list
+- [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - [dexvert: `src/format/image/jpegLS.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/jpegLS.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 227
 - [CharLS README](https://raw.githubusercontent.com/team-charls/charls/main/README.md)

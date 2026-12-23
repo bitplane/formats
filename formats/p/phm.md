@@ -76,6 +76,6 @@ None recorded yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/PHM>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PHM), CC0
-- ffmpeg decoder/demuxer list
+- [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - <https://github.com/syoyo/libphm>
 - [FFmpeg: `libavcodec/pnmdec.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/pnmdec.c#L506)

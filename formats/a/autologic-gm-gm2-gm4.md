@@ -1,12 +1,12 @@
 ---
 id: autologic-gm-gm2-gm4
 name: "Autologic GM / GM2 / GM4"
-also_known_as: []
+also_known_as: ["GM"]
 kinds: ["raster"]
 extensions: ["gm", "gm2", "gm4"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Autologic"]
 first_released: "~1985"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "samples", "original software"]
 ---
 
 # Autologic GM / GM2 / GM4
 
-No description yet.
+Pictures for the phototypesetters of Autologic, machines that set text and pictures on film for printing.
 
 ## How to recognise it
 
-Not recorded yet.
+The file starts `FF 04 00 07`. The extensions are `.gm`, `.gm2` and `.gm4`.
 
 ## Versions and variants
 
@@ -45,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+- [PNGCrushCS: Autologic](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Autologic/AutologicFile.cs), notes on the layout
 
 ## Samples
 
@@ -61,7 +61,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From PNGCrushCS, which worked it out from XnView's behaviour; there is no other source except TrID for the first four bytes. Numbers are big-endian, and lengths count 2-byte units. The first record is `FF04`, its length (7), the width, the height, nine bytes of unknown use, and the number of grey levels. Other records hold the picture. If the last byte of the first record is 255, there is one byte per pixel. Otherwise a byte below 128 is a pixel, and a higher one says how often to repeat it, less one, once 128 is taken away.
 
 ## Open questions and notes
 
@@ -72,3 +72,5 @@ None recorded yet.
 - Date: no source
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Autologic`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Autologic)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 60
+- [PNGCrushCS: Autologic](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Autologic/AutologicFile.cs)
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `Autologic bitmap`, from 12 files

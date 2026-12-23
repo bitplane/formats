@@ -91,7 +91,7 @@ None recorded yet.
 
 - Date: SMPTE 268M-1994, <https://en.wikipedia.org/wiki/Digital_Picture_Exchange>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DPX), CC0
-- ffmpeg decoder/demuxer list
+- [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - [oiio](https://github.com/AcademySoftwareFoundation/OpenImageIO)
 - [dexvert: `src/format/image/dpx.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/dpx.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 111

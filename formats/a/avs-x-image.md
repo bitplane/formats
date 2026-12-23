@@ -1,12 +1,12 @@
 ---
 id: avs-x-image
 name: "AVS X image"
-also_known_as: []
+also_known_as: ["AVS", "Stardent AVS X"]
 kinds: ["raster"]
 extensions: ["x", "avs", "mbfavs"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Stardent"]
 first_released: "~1988"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["avsx"]
 opened_by: "library"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # AVS X image
 
-AVS X image (or Stardent AVS X image) is a simple raster image file format. It stores uncompressed RGBA images. AVS undoubtedly stands for Application Visualization System.
+A simple file for one colour picture with transparency, not packed. It comes from AVS (Application Visualization System), a program for showing scientific data.
 
 ## How to recognise it
 
-Names other tools give it: `Stardent AVS X image :avs:`.
+There is no signature. The size of the file is width × height × 4 + 8. The usual extension is `.x`; `.avs` is also used.
 
 ## Versions and variants
 
-None recorded yet.
+One version is known.
 
 ## What opens it
 
@@ -48,22 +48,15 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
+### From the ArchiveTeam wiki
 
-Not all of these have been checked against the table above.
-
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick) (format named "AVS")
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm) (starting with version 10.50): pamtoavs, avstopam
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 - [Tom's Editor](https://fileformats.archiveteam.org/wiki/Tom%27s_Editor)
 - [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer)
 
 ## Documentation
 
-### More links
-
-- [AVS Image Format](http://paulbourke.net/dataformats/avs_x/)
+- [Paul Bourke: AVS image format](https://paulbourke.net/dataformats/avs_x/), 2001, with code in C
 
 ## Samples
 
@@ -80,19 +73,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Format
-
-Files have an 8-byte header containing the width and height, followed by the pixel data.
-
-### Editors' notes
-
-The coding of the alpha samples is unknown to us. In the mandrill.x.gz sample file, the alpha samples are all 0, implying that 0 means opaque. But the applications we've looked at all think that 0 means transparent.
-
-There might be some information buried in [these documents](http://bitsavers.informatik.uni-stuttgart.de/pdf/stardent/).
+From Paul Bourke's page. The width and the height come first, 4 bytes each, big-endian. Then come the pixels from the top left: transparency, red, green and blue, one byte each.
 
 ## Open questions and notes
 
@@ -105,3 +86,4 @@ None recorded yet.
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - [dexvert: `src/format/image/avsx.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/avsx.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 427
+- [Paul Bourke: AVS image format](https://paulbourke.net/dataformats/avs_x/)

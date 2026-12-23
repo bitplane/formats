@@ -1,12 +1,12 @@
 ---
 id: autosketch-icon-library
 name: "AutoSketch icon library"
-also_known_as: []
+also_known_as: ["AutoSketch ICN"]
 kinds: ["icon or cursor"]
 extensions: ["icn"]
 mime_types: []
-platforms: ["AutoSketch, DOS"]
-developers: []
+platforms: ["DOS"]
+developers: ["Autodesk"]
 first_released: "~1990"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["autoSketchIconLibrary"]
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # AutoSketch icon library
 
-No description yet.
+A file with icons for AutoSketch, a simple drawing program by Autodesk.
 
 ## How to recognise it
 
-Not recorded yet.
+The file starts with the text `AutoSketch Icon Library 1.0`, in the 3 files TrID used. The extension is `.icn`.
 
 ## Versions and variants
 
@@ -42,17 +42,15 @@ None found yet.
 
 ## Samples
 
-- TrID's definition was made from 3 files
+None recorded yet.
 
 ## Original software
 
 - AutoSketch 10 (2008); Windows 32-bit; full program
-- Best starting point available: a program that writes it
-- Remark: whether it still writes the early file was not checked
 
 ## Related formats
 
-- AutoSketch drawings, already a hard row
+- [AutoSketch](../a/autosketch.md): drawings from the same program
 
 ## Technical specification
 
@@ -60,7 +58,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- begins with the text "AutoSketch Icon Library 1.0"
+- AutoSketch 10 is on archive.org, but whether it still writes this file is not known.
 
 ## Sources
 

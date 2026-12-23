@@ -63,7 +63,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - [Ulead PhotoImpact 4.2](https://archive.org/details/Ulead_PhotoImpact_4.2_-_Windows95-NT_UleadENG-FRE-DE) (CD image from archive.org) → ISO IMAGE → Samples/Samples/.../*.ufo
-- Random .ufo files found on the web: <http://www.saumingps.edu.hk/plprw/>, <http://www.vitaled.com.tw/images/products/>, <http://sabera.persiangig.com/image/Post/Religion/>
+- Random .ufo files found on the web: <https://web.archive.org/web/20191223093708/http://www.saumingps.edu.hk/plprw/> (archived copy), <http://www.vitaled.com.tw/images/products/>, <http://sabera.persiangig.com/image/Post/Religion/> (dead link, no archived copy found)
 - PhotoImpact 4.2 CD image (Samples folder)
 
 ## Original software

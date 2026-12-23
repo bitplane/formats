@@ -1,14 +1,14 @@
 ---
 id: autofx-photographic-edges-afx
 name: "AutoFX PhotoGraphic Edges AFX"
-also_known_as: []
+also_known_as: ["AFX"]
 kinds: ["raster"]
 extensions: ["afx"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "~1994"
-date_basis: "unsourced estimate"
+platforms: ["Windows", "Macintosh"]
+developers: ["Auto F/X"]
+first_released: "~1996"
+date_basis: "estimate, with a sourced limit of <=1996"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["autoFX"]
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions", "original software"]
 ---
 
 # AutoFX PhotoGraphic Edges AFX
 
-No description yet.
+A picture for Photo/Graphic Edges by Auto F/X, a program that gives photos decorated edges.
 
 ## How to recognise it
 
-Names other tools give it: `Auto/FX Image`, `Auto F/X :afx:`.
+The file starts `88 40 47 59 0C 0B 1B 0B` in the 50 files TrID used, and `89 41 46 58 0D 0A 1A 0A` in the 12 that PNGCrushCS used. The extension is `.afx`.
 
 ## Versions and variants
 
@@ -45,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [PNGCrushCS: AutoFx](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/AutoFx/AutoFxFile.cs), notes on the layout
 
 ## Samples
 
@@ -61,14 +61,16 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From PNGCrushCS, which worked it out from 12 files; there is no other source. Numbers are big-endian. The place of the picture is at offset 284 and its length at 288, 4 bytes each. The picture is an ordinary JPEG file that runs to the end of the file. Up to three more JPEG pictures can come before it: two that belong to the program and are the same in every file, and a small preview. Where the settings for the edges are stored is not known.
 
 ## Open questions and notes
 
-None recorded yet.
+- PNGCrushCS says that the first eight bytes are those of PNG with the letters `AFX` in it, that is `89 41 46 58 0D 0A 1A 0A`. TrID's bytes are the same with the lowest bit of each one flipped, so there may be two kinds.
 
 ## Sources
 
-- Date: no source
+- Date: [PNGCrushCS: AutoFx](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/AutoFx/AutoFxFile.cs) (says one sample carries a notice "© 1996 Auto F/X Corporation")
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/AutoFx`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/AutoFx)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 52
+- [PNGCrushCS: AutoFx](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/AutoFx/AutoFxFile.cs)
+- [TrID definitions](https://mark0.net/soft-trid-e.html): `Auto FX PhotoGraphic Edges image`

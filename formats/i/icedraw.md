@@ -86,7 +86,7 @@ None recorded yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/ICEDraw>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ICEDraw), CC0
-- ffmpeg decoder/demuxer list
+- [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - [abydos' format list](http://snisurset.net/code/abydos/)
 - `sources/p3/misc/ansilove.md` (survey file; public link needed) (github.com/ansilove/ansilove)
 - [dexvert: `src/format/image/iCEDraw.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/iCEDraw.js)

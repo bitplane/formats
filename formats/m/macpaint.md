@@ -65,7 +65,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-- <http://www.fileformat.info/format/macpaint/sample/index.htm>
+- <http://www.fileformat.info/format/macpaint/sample/index.htm> ([archived copy](https://web.archive.org/web/20080907215350/http://www.fileformat.info/format/macpaint/sample/index.htm))
 - <http://cd.textfiles.com/vgaspectrum/mac/>
 - <http://cd.textfiles.com/carousel344/PIC/>
 - <http://cd.textfiles.com/clipart1996/GRAPHICS/OTHER/>

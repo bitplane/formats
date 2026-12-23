@@ -1,12 +1,12 @@
 ---
 id: art-pfs-first-publisher
 name: "ART (PFS: First Publisher)"
-also_known_as: []
+also_known_as: ["PFS First Publisher clip art"]
 kinds: ["raster"]
 extensions: ["art"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["T/Maker", "Software Publishing Corporation"]
 first_released: "<=1986"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["pfsFirstPublisher"]
 opened_by: "library"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # ART (PFS: First Publisher)
@@ -28,11 +28,14 @@ There is a well-known "standard resolution" ART format, and a rarer "high resolu
 
 ## How to recognise it
 
-Names other tools give it: `Pfs First Publisher :pfs:`.
+The usual kind has no signature; the first two bytes are almost always zero, and so are bytes 4 and 5. The high-resolution kind starts `FF FF`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Standard resolution | by 1986 | Not packed | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ART_(PFS:_First_Publisher)) |
+| High resolution | not found | Resolution in the header, rows packed; most pictures in First Publisher 3.0 use it | as above |
 
 ## What opens it
 
@@ -45,32 +48,26 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 Official software:
 - [ClickArt Personal Publisher (at WinWorld)](https://winworldpc.com/product/clickart-personal-publisher/1x)
 - [PFS:First Publisher (at WinWorld)](https://winworldpc.com/product/first-publisher/30)
-- PFS:First Publisher v1.00: <https://discmaster.textfiles.com/browse/29986/wbiz0020-0029/wbiz0024.tar/wbiz0024> → FPDISK*.ZIP (other FP*.ZIP files may be related)
-- PFS:First Publisher v2.00: <https://discmaster.textfiles.com/browse/29984/wbiz0000-0009/wbiz0008.tar/wbiz0008> → 1STPUB-*.ARC
 - [Logitech Publisher v1.0 @ archive.org](https://archive.org/details/logipub-10/)
 - [Easy Working Desktop Publisher (at WinWorld)](https://winworldpc.com/product/easy-working-desktop-publisher/10)
 - Snapshot/Snap2Art - A screen capture utility usually included with the software (write-only)
 
 Other software (Most third-party software likely only supports the standard resolution format.)
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick)
 - [Image Alchemy](https://fileformats.archiveteam.org/wiki/Image_Alchemy)
 - ART2WP - A conversion utility for DOS, by William J. Hinkle
   - v2.1: [art2wp21.zip](http://cd.textfiles.com/californiacollect/his029/art2wp21.zip)
-  - v2.2, Spinnaker licensed: <https://discmaster.textfiles.com/browse/33975/PCPRO_1295.ISO/pfs/utils.lib>
 - [ARTCON v1.4](http://cd.textfiles.com/psl/pslv2nv11/WORDS/DOS/GR_TOOLS/ARTCON.ZIP) - A conversion utility for DOS, by Robert Onda
 - [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer)
 - [abydos](http://snisurset.net/code/abydos/)
-- [deark](https://entropymine.com/deark/)
-- [OPTIKS](https://discmaster.textfiles.com/view/21317/Hot%20Sound%20&%20Vision.img/hotsv/vision/progs/optics.zip/OPTIKS.DOC)
 
 ## Documentation
+
+- [ImageMagick: `art.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/art.c), a reader for the standard kind
 
 ### More links
 
@@ -81,8 +78,6 @@ Other software (Most third-party software likely only supports the standard reso
 
 - <http://cd.textfiles.com/fantaziasampler/CLIPART/ART/>
 - <http://cd.textfiles.com/swinnund/disk3/CLIPART/> → 1STPUB3.EXE, ARTFILE?.EXE, ART_FPUB.EXE ([Self-extracting ZIP](https://fileformats.archiveteam.org/wiki/Self-extracting_ZIP) format)
-- <https://discmaster.textfiles.com/browse/35431/Select%20Demos%20from%20Computer%20Library%20-%201991%20-%20Premiere%20Issue.BIN/pc/sof10000/trial> → *.art (champgn.art and computer.art are hi-res)
-- Examples whose coordinates are not (0, 0): [PORSCHE.ART](https://discmaster.textfiles.com/view/29984/wbiz0000-0009/wbiz0005.tar/wbiz0005/CLCKART1.ARC/PORSCHE.ART), [FLOWER.ART](https://discmaster.textfiles.com/view/29984/wbiz0000-0009/wbiz0008.tar/wbiz0008/1STPUB-4.ARC/FLOWER.ART)
 - [dexvert samples: pfsFirstPublisher](https://sembiance.com/fileFormatSamples/image/pfsFirstPublisher/)
 
 ## Original software
@@ -91,7 +86,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [AOL ART](../a/art-aol-compressed-image.md): another format with the same extension
 
 ## Technical specification
 
@@ -139,7 +134,7 @@ After decompression, each row ends with 0, 1, or 2 padding bytes. The number dif
 
 ## Open questions and notes
 
-None recorded yet.
+- ImageMagick reads the first and third numbers but ignores them, so a picture whose left or top edge is not 0 comes out with the wrong size.
 
 ## Sources
 
@@ -148,3 +143,4 @@ None recorded yet.
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 71
 - [dexvert: `src/format/image/pfsFirstPublisher.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/pfsFirstPublisher.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 334
+- [ImageMagick: `art.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/art.c)

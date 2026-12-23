@@ -101,5 +101,5 @@ None recorded yet.
 
 - Date: <https://en.wikipedia.org/wiki/APNG>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/APNG), CC0
-- ffmpeg decoder/demuxer list
+- [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - [Wikipedia: APNG](https://en.wikipedia.org/wiki/APNG)

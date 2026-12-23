@@ -260,5 +260,5 @@ None recorded yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/X-Face>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/X-Face), CC0
-- ffmpeg decoder/demuxer list
+- [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - [deark: `modules/xface.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/xface.c)
