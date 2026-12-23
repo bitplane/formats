@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["img", "vgr"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["Ventura Software"]
 first_released: "1986"
-date_basis: "sourced"
+date_basis: "estimate, with a sourced limit of >=1986"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: ["venturaPublisher"]
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "specification", "reverse engineering"]
 ---
 
 # Ventura Publisher GEM / VGR
 
-No description yet.
+Drawings of boxes, circles and lines from Ventura Publisher, a page layout program that ran on GEM, a graphical desktop by Digital Research. Xerox sold it.
 
 ## How to recognise it
 
@@ -34,13 +34,9 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
-
 | Program | What it does |
 |---|---|
-| dexvert | identifies only |
-
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+| dexvert | only tells what the file is |
 
 ## Documentation
 
@@ -52,12 +48,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-- Ventura Publisher 2.0; DOS; full program
-- Where: Ventura Publisher 2.0 on archive.org
+- [Ventura Publisher 2.0](https://archive.org/details/venturapublisher-2.0)
 
 ## Related formats
 
-None recorded yet.
+- [GEM metafile](../g/gem-vdi-metafile.md): the drawing format of GEM itself
 
 ## Technical specification
 
@@ -65,9 +60,8 @@ Not written yet.
 
 ## Open questions and notes
 
-- nothing beyond Ventura itself found
-- dexvert's author wrote a converter and shelved it: "just boxes and circles and lines", no text
-- the code itself is not in the clone
+- dexvert's author tried two later programs, Ventura Publisher 4.1 and CorelDRAW 5. Neither opened the samples.
+- The date is a limit: the first version of Ventura Publisher came out late in 1986.
 
 ## Sources
 

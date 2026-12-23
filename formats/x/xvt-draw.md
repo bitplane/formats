@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["vtd"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows", "Macintosh"]
+developers: ["Marc J. Rochkind", "Advanced Programming Institute"]
 first_released: "<=1990"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["specification", "samples", "reverse engineering"]
 ---
 
 # XVT-Draw
@@ -34,7 +34,7 @@ VTD files start with bytes `0x31 0xd4` (decimal 54321).
 
 ## Versions and variants
 
-None recorded yet.
+The Windows and Macintosh versions have different formats. Only the Windows one has a known extension.
 
 ## What opens it
 
@@ -49,11 +49,7 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-### More links
-
-- For what it's worth, the Internet Archive has this: [XVT-Draw Registrants](https://archive.org/details/hypercard_xvt-draw-registrants) (example [HyperCard](https://fileformats.archiveteam.org/wiki/HyperCard_stack))
-
-- [XVT](https://en.wikipedia.org/wiki/XVT)
+None found.
 
 ## Samples
 
@@ -61,20 +57,17 @@ None recorded yet.
 
 ## Original software
 
-- XVT-Draw 1.5 (1990); DOS or Windows, not stated which; full program
-- Where: XVT-Draw 1.5 (1990) on archive.org
+- [XVT-Draw 1.5](https://archive.org/details/XVTDRAW_ZIP) (1990) for Windows, on archive.org
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
 Not written yet.
 
 ## Open questions and notes
-
-- Other work: PNGCrushCS open issue #933 (Legacy DOS/Windows/Amiga vector editors (KwikDraw, WinDraw, PWDraw, Professional Draw, Pro)
 
 ## Sources
 

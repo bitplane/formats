@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["com"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
-first_released: "~1996"
-date_basis: "sourced"
+developers: ["Avery Lee"]
+first_released: "1996"
+date_basis: "estimate, with a sourced limit of <=1998"
 registry_ids:
   just_solve: "VGAPaint 386 COM Program"
   pronom: []
@@ -16,15 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "samples", "reverse engineering"]
 ---
 
 # VGAPaint 386 COM Program
 
-VGAPaint 386 COM Program is a hybrid graphics/executable file created by VGAPaint 386, an image and animation editor for DOS. For more information about VGAPaint 386, refer to [VGAPaint 386 Animation](https://fileformats.archiveteam.org/wiki/VGAPaint_386_Animation).
-
-The file is a [DOS COM](https://fileformats.archiveteam.org/wiki/DOS_executable_(.com)) program with an embedded 320×200-pixel image. When executed in a DOS environment, it displays the image.
+A picture that shows itself: a small DOS program with a picture of 320 × 200 pixels inside. VGAPaint 386, a DOS paint program by Avery Lee modelled on Deluxe Paint IV, could save them.
 
 ## How to recognise it
 
@@ -36,13 +34,9 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- VGAPaint 386 - Refer to [VGAPaint 386 Animation](https://fileformats.archiveteam.org/wiki/VGAPaint_386_Animation)
+| Program | What it does |
+|---|---|
+| DOS | shows the picture when the file is run |
 
 ## Documentation
 
@@ -54,13 +48,11 @@ None recorded yet.
 
 ## Original software
 
-- VGA Paint, VGAP11; DOS; shareware
-- Where: VGA Paint shareware on archive.org; whether it is this program was not checked
-- Remark: not confirmed that this is VGAPaint 386
+- [VGAPaint 386](https://www.bttr-software.de/products/vp386/): program and source code, under the GPL version 2
 
 ## Related formats
 
-None recorded yet.
+- [VGAPaint 386 PCX Self-Extracting Picture](../v/vgapaint-386-pcx-self-extracting-picture.md): from the same program
 
 ## Technical specification
 
@@ -68,12 +60,12 @@ Not written yet.
 
 ## Open questions and notes
 
-- the source of VGAPaint 386 1.3 is a public download under GPL version 2, so the writer's code can be read
-- Other work: PNGCrushCS open issue #877 (VGAPaint 386 animation (VAN) and self-displaying COM/PCX programs)
+- The last version, 1.4, came out on 5 July 1998 or 7 May 1998; the page writes "07/05/98". The author's copyright runs from 1995 to 1997.
+- The source code of the program is public, so the format can be read from it. That was not done for this page.
 
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/VGAPaint_386_COM_Program>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/VGAPaint_386_COM_Program), CC0
-- <https://archive.org/details/msdos_VGAP11_shareware>
 - <https://bttr-software.de/products/vp386>
+- [BTTR Software: VGAPaint 386](https://www.bttr-software.de/products/vp386/)

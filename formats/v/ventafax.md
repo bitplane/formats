@@ -6,7 +6,7 @@ kinds: ["fax or scanned page"]
 extensions: ["vfx"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Venta"]
 first_released: "~1993"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,19 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["ventaFax"]
 opened_by: "closed program only"
-status: draft
+status: researched
 needs: ["date", "versions", "specification", "reverse engineering"]
 ---
 
 # VentaFax
 
-VentaFax is fax and answering machine software for Windows. At least some versions have a native .VFX graphics format.
+Fax pages from VentaFax, a fax and answering machine program for Windows.
 
 ## How to recognise it
 
-VFX files apparently start with ASCII "`VENTA/FAX`".
-
-Names other tools give it: `VentaFax graphics`, `Venta Fax :vfx:`.
+Files start with the text `VENTA/FAX`.
 
 ## Versions and variants
 
@@ -38,15 +36,9 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| XnView | named in its format list, depth unknown |
+| XnView | in its list of formats; how much it reads was not found |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 
 ## Documentation
 
@@ -73,11 +65,12 @@ Not written yet.
 
 ## Open questions and notes
 
-- files start with "VENTA/FAX"
-- PNGCrushCS's VentaFax entry expects a made-up "VFAX" instead, so it is not credited
+- The maker's website did not answer.
+- A fax page called "VFAX" in some programs belongs to another product.
 
 ## Sources
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/VentaFax), CC0
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 457
+- [TrID definitions](https://mark0.net/soft-trid-e.html)

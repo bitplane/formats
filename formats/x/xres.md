@@ -3,10 +3,10 @@ id: xres
 name: "XRes"
 also_known_as: []
 kinds: ["raster"]
-extensions: ["lrg"]
+extensions: ["lrg", "mmi"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Macintosh", "Windows"]
+developers: ["Fauve Software", "Macromedia"]
 first_released: "~1995"
 date_basis: "estimate, with a sourced limit of <=1996"
 registry_ids:
@@ -16,21 +16,26 @@ registry_ids:
   loc: []
   dexvert: ["xRes"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "reverse engineering"]
 ---
 
 # XRes
 
-xRes was raster editing software developed by Macromedia (source: <https://en.wikipedia.org/wiki/Macromedia_xRes>). Discontinued in 1998. (source: <https://web.archive.org/web/19981206161847/http://www.macromedia.com/software/xres/>)
+A very large picture from xRes, a paint program by Fauve Software and later Macromedia. It could work on pictures that did not fit in memory. It ended with version 3.0.
 
 ## How to recognise it
+
+The text `XRES LARGE FORMAT` at the start.
 
 Names other tools give it: `xRes multi-resolution bitmap`.
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | What it holds |
+|---|---|
+| `.lrg` | one picture, cut into tiles |
+| `.mmi` | a composition; can point to several `.lrg` files |
 
 ## What opens it
 
@@ -44,7 +49,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found yet.
+- [Macromedia: Managing xRes files](https://web.archive.org/web/19961027191939/http://www.macromedia.com/support/technotes/xres/tn3804.html), about the use of the two formats, not their layout
 
 ## Samples
 
@@ -53,13 +58,12 @@ None found yet.
 
 ## Original software
 
-- xRes 3.0; classic Mac; full program
-- Where: Macromedia xRes v2.0 Demo on archive.org
-- Remark: a Windows demo of 2.0 is on archive.org; whether it saves is not stated
+- [xRes 2.0 demo](https://archive.org/details/XRES_zip_20) (1996) for Windows, on archive.org
+- [xRes 3.0](https://www.macintoshrepository.org/502-xres-3-0) for the Macintosh
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
@@ -77,9 +81,7 @@ LRG files begin with the ASCII `XRES LARGE FORMAT`
 
 ## Open questions and notes
 
-- a 1990s xRes 2.0 SE disc shipped stock photos in LRG, so samples exist
-- dexvert also runs xRes 3 to write PNG
-- Other work: PNGCrushCS open issue #1086 (xRes LRG)
+- A disc with xRes 2.0 SE has stock photos in this format, as its [read-me file](https://discmaster.textfiles.com/view/21414/macformat_xres.iso/xRes%202.0%20SE/Image%20Partners/Read%20Me) says (not checked).
 
 ## Sources
 
@@ -87,5 +89,6 @@ LRG files begin with the ASCII `XRES LARGE FORMAT`
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/XRes), CC0
 - [dexvert: `src/format/image/xRes.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/xRes.js)
 - <https://archive.org/details/XRES_zip_20>
-- <https://discmaster.textfiles.com/view/21414/macformat_xres.iso/xRes> 2.0 SE/Image Partners/Read Me
 - <https://www.macintoshrepository.org/502-xres-3-0>
+- <https://web.archive.org/web/19961027191939/http://www.macromedia.com/support/technotes/xres/tn3804.html>
+- <https://en.wikipedia.org/wiki/Macromedia_xRes>

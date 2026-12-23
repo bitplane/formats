@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["vif"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Verity"]
 first_released: ">=1988"
 date_basis: "sourced"
 registry_ids:
@@ -16,21 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
+status: researched
 needs: ["versions", "specification", "samples", "reverse engineering"]
 ---
 
 # Verity Image
 
-Verity Image Format (VIF) is a bi-level raster graphics format associated with a search-related product called Topic, developed by [Verity, Inc](https://fileformats.archiveteam.org/wiki/Verity).
-
-It reportedly uses [CCITT Group 4](../c/ccitt-group-4.md) compression. It appears to have a header consisting of ASCII-encoded decimal digits.
-
-See [Verity](https://fileformats.archiveteam.org/wiki/Verity) for related formats.
+Pictures from Topic, a program by Verity for searching large collections of documents.
 
 ## How to recognise it
 
-Not recorded yet.
+TrID knows the files by the text `3145100` at the start.
 
 ## Versions and variants
 
@@ -44,11 +40,8 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
+### From the ArchiveTeam wiki
 
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 - [Image Alchemy](https://fileformats.archiveteam.org/wiki/Image_Alchemy)
 
 ## Documentation
@@ -73,10 +66,11 @@ Not written yet.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS issue #971 (open)
+- The pictures are said to be packed as fax pages (CCITT Group 4). No description of the file around them was found.
 
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/Verity_Image>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Verity_Image), CC0
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 458
+- [TrID definitions](https://mark0.net/soft-trid-e.html)

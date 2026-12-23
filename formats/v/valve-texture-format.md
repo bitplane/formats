@@ -1,14 +1,14 @@
 ---
 id: valve-texture-format
 name: "Valve Texture Format"
-also_known_as: []
+also_known_as: ["VTF"]
 kinds: ["texture"]
 extensions: ["vtf"]
 mime_types: ["image/vnd.valve.source.texture"]
 platforms: []
-developers: []
+developers: ["Valve"]
 first_released: "2004"
-date_basis: "sourced"
+date_basis: "estimate, with a sourced limit of <=2004"
 registry_ids:
   just_solve: "Valve Texture Format"
   pronom: ["fmt/985"]
@@ -16,25 +16,25 @@ registry_ids:
   loc: []
   dexvert: ["vtf"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # Valve Texture Format
 
-Valve Texture Format (VTF) is a texture format associated with video games from Valve Corporation. VTF files are often referenced by [VMT](https://fileformats.archiveteam.org/wiki/Valve_Material_Type) files, instead of being used directly.
+Textures for the Source engine by Valve, used in Half-Life 2 and later games.
 
 ## How to recognise it
 
-Names other tools give it: `Valve Texture Format`, `Format: Valve Texture`.
+Files start with `VTF` and a zero byte (`56 54 46 00`). The main version number, 7, follows as 4 bytes.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| Valve Texture Format | not given | [fmt/985](https://pronom.nationalarchives.gov.uk/fmt/985) |
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 7.2 and older | not found | Header without a list of resources | [GameExtractor](https://github.com/wattostudios/GameExtractor/blob/master/src/org/watto/ge/plugin/viewer/Viewer_VTF_VTF.java) |
+| 7.3 and newer | not found | The header may be followed by a list of extra resources | as above |
+| Any | not given | [fmt/985](https://pronom.nationalarchives.gov.uk/fmt/985) | PRONOM |
 
 ## What opens it
 
@@ -46,15 +46,14 @@ As PRONOM lists them:
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [VTFLib](http://nemesis.thewavelength.net/index.php?p=40)
 - [VTFEdit](http://nemesis.thewavelength.net/index.php?p=41)
-- [abydos](http://snisurset.net/code/abydos/)
 
 ## Documentation
+
+- [Valve Developer Community: Valve Texture Format](https://developer.valvesoftware.com/wiki/Valve_Texture_Format) (not checked; the site refuses automated readers)
 
 ### More links
 
@@ -70,20 +69,26 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [DDS](../d/directdraw-surface.md): Microsoft's texture format, with the same DXT packing
 
 ## Technical specification
 
-Not written yet.
+From GameExtractor's reader; numbers have the low byte first.
+
+- After the signature and the two version numbers come the header size, width and height (2 bytes each), flags, the number of frames, the pixel format and the number of mipmaps.
+- A small preview picture, packed as DXT1, can come first.
+- The picture itself is stored as mipmaps from the smallest to the largest. Each of them holds every frame, every face and every slice.
+- The pixel formats include 32-, 24- and 16-bit colour, 8-bit grey, palettes, DXT1, DXT3, DXT5, and 16 bits per channel, whole or floating-point.
 
 ## Open questions and notes
 
-None recorded yet.
+- The date is a limit: Half-Life 2 came out on 16 November 2004.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Half-Life_2>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Valve_Texture_Format), CC0
-- `sources/p3/ge/VTF_VTF.java` (survey file; public link needed) (github.com/wattostudios/GameExtractor)
 - [abydos' format list](http://snisurset.net/code/abydos/)
 - [dexvert: `src/format/image/vtf.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/vtf.js)
+- [GameExtractor: `Viewer_VTF_VTF.java`](https://github.com/wattostudios/GameExtractor/blob/master/src/org/watto/ge/plugin/viewer/Viewer_VTF_VTF.java)
+- [TrID definitions](https://mark0.net/soft-trid-e.html)

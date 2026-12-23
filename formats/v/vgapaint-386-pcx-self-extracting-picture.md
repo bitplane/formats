@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["pcx"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Avery Lee"]
 first_released: "1996"
-date_basis: "sourced"
+date_basis: "estimate, with a sourced limit of <=1998"
 registry_ids:
   just_solve: "VGAPaint 386 PCX Self-Extracting Picture"
   pronom: []
@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # VGAPaint 386 PCX Self-Extracting Picture
 
-VGAPaint 386 PCX Self-Extracting Picture (referred to here as PCX-SFX) is an unusual raster graphics file created by VGAPaint 386, an image and animation editor for DOS. For more information about VGAPaint 386, refer to [VGAPaint 386 Animation](https://fileformats.archiveteam.org/wiki/VGAPaint_386_Animation).
+A [PCX](../p/pcx.md) picture with a small piece of program code in its header. Another program could load the file and call that code to unpack the picture. VGAPaint 386, a DOS paint program by Avery Lee, could save them.
 
 ## How to recognise it
 
@@ -37,9 +37,7 @@ None recorded yet.
 
 No open reader for the full picture was found.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - VGAPaint 386 - Refer to [VGAPaint 386 Animation](https://fileformats.archiveteam.org/wiki/VGAPaint_386_Animation)
 
@@ -55,12 +53,12 @@ None recorded yet.
 
 ## Original software
 
-- VGA Paint, VGAP11; DOS; shareware
-- Remark: not confirmed that this is VGAPaint 386
+- [VGAPaint 386](https://www.bttr-software.de/products/vp386/): program and source code, under the GPL version 2
 
 ## Related formats
 
-None recorded yet.
+- [PCX](../p/pcx.md): the same file, but for the first two bytes and the code
+- [VGAPaint 386 COM Program](../v/vgapaint-386-com-program.md): from the same program
 
 ## Technical specification
 
@@ -78,13 +76,11 @@ The documentation says that this feature "Saves the current picture in a special
 
 ## Open questions and notes
 
-- a PCX file with its first two bytes changed
-- the source of VGAPaint 386 1.3 is a public download under GPL version 2, so the writer's code can be read
-- Other work: PNGCrushCS open issue #877 (VGAPaint 386 animation (VAN) and self-displaying COM/PCX programs)
+- The source code of the program is public, so more can be learnt from it. That was not done for this page.
 
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/VGAPaint_386_PCX_Self-Extracting_Picture>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/VGAPaint_386_PCX_Self-Extracting_Picture), CC0
 - <https://bttr-software.de/products/vp386>
-- <https://archive.org/details/msdos_VGAP11_shareware>
+- [BTTR Software: VGAPaint 386](https://www.bttr-software.de/products/vp386/)

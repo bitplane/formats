@@ -6,7 +6,7 @@ kinds: ["fax or scanned page"]
 extensions: ["smp"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Xionics"]
 first_released: "~1990"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,27 +16,35 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "PNGCrushCS only"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # Xionics SMP
 
-No description yet.
+A scanned page in black and white, from the document scanning equipment made by Xionics.
 
 ## How to recognise it
 
-Not recorded yet.
+`00 00`, then the text `Xionics ` and `46 1B 7F 00` (hex). From PNGCrushCS.
 
 ## Versions and variants
 
-None recorded yet.
+| Number at 28 | Packing |
+|---|---|
+| 0 | none |
+| 1 | fax Group 3, one direction |
+| 2 | fax Group 3, two directions |
+| 3 | fax Group 4 |
+| 4 and higher | a method of its own |
+
+From PNGCrushCS.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: layout taken from XnView's converter; own claims: written files checked with XnView |
+| PNGCrushCS | reads and writes kinds 0, 1 and 3; its layout comes from XnView's converter |
 | XnView | named in its format list, depth unknown |
 
 PNGCrushCS says its layout came from: XnView's converter.
@@ -45,7 +53,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found.
 
 ## Samples
 
@@ -57,11 +65,12 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [CCITT Group 3](../c/ccitt-group-3.md)
+- [CCITT Group 4](../c/ccitt-group-4.md)
 
 ## Technical specification
 
-Not written yet.
+This layout comes only from PNGCrushCS, which worked it out from XnView's converter. Low byte first. The header has 70 bytes, with the packing at 28, the bytes in a line at 31 and the height at 33. The width is always a multiple of 8. In packed files the lowest bit of each byte comes first.
 
 ## Open questions and notes
 
@@ -72,3 +81,4 @@ None recorded yet.
 - Date: no source
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/XionicsSmp`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/XionicsSmp)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 493
+- [PNGCrushCS: `XionicsSmpFile.cs`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/XionicsSmp/XionicsSmpFile.cs)

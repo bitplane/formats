@@ -3,7 +3,7 @@ id: yuv
 name: "YUV"
 also_known_as: []
 kinds: ["raster"]
-extensions: []
+extensions: ["yuv", "qtl", "uyvy"]
 mime_types: []
 platforms: []
 developers: []
@@ -16,38 +16,42 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # YUV
 
-YUV is a color space in which the Y component indicates the brightness, and the U and V components make up the "chroma", which indicates the hue. Removing the U and V components leaves a gray-scale image, so it was handy for use in television formats to keep color TV pictures compatible with black-and-white TVs.
+Pixels stored as brightness and two colour values, instead of red, green and blue. Files have only the pixels, without a header, and mostly come from video work.
 
 ## How to recognise it
 
-Not recorded yet.
+No signature. A program must be told the size and the kind.
 
 ## Versions and variants
 
-None recorded yet.
+| Kind | Colour values |
+|---|---|
+| 4:4:4 | one pair for each pixel |
+| 4:2:2 | one pair for two pixels side by side |
+| 4:2:0 | one pair for each block of 2x2 pixels |
+| 4:1:1 | one pair for four pixels side by side |
+
+The values can be mixed pixel by pixel, or stored as three pictures one after another.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ImageMagick | reads and writes |
+| ImageMagick | reads and writes; the size must be given |
 | netpbm vidtoppm | decodes the picture |
-| XnView | named in its format list, depth unknown |
+| XnView | lists the kinds 4:1:1, 4:2:2 and 4:4:4 |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-### More links
-
-- [Wikipedia article](https://en.wikipedia.org/wiki/YUV)
-- [An explanation of YUV color space](http://softpixel.com/~cwright/programming/colorspace/yuv/)
+- [ImageMagick: `yuv.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/yuv.c)
 
 ## Samples
 
@@ -55,19 +59,17 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None; many programs and devices write such files.
 
 ## Related formats
 
-None recorded yet.
+- [Raw bitmap](../r/raw-bitmap.md): the same idea with other colours
 
 ## Technical specification
 
-Not written yet.
+The first value of each pixel is the brightness. The eye sees fine detail in brightness better than in colour, so most kinds keep fewer colour values.
 
 ## Open questions and notes
-
-- the size must be given by the user
 
 ## Sources
 
@@ -76,3 +78,4 @@ Not written yet.
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 495
 - [im: `coders/yuv.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/yuv.c)
+- <https://en.wikipedia.org/wiki/YUV>

@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["xim"]
 mime_types: []
 platforms: ["Unix/X11"]
-developers: []
+developers: ["Philip R. Thompson"]
 first_released: "~1989"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # Xim
@@ -26,18 +26,21 @@ Xim is a raster image file format associated with the Xim (X Image Manipulator) 
 
 ## How to recognise it
 
-Not recorded yet.
+No fixed signature. The file starts with numbers written as text; the second one is the size of the header, which is 1024.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Header |
+|---|---|
+| 3 | fixed size of 1024 bytes |
+| 4 | planned, with a header of any length |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | Pillow plugin (third party) | reads, with conditions |
-| netpbm ximtoppm | decodes the picture |
+| netpbm ximtoppm | reads; no writing |
 | XnView | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -47,14 +50,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): ximtoppm
 - [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) (Seems to misleadingly call this format "Ximage" or "X image".)
 - Xim: <http://ftp.x.org/pub/X11R4/tape-2/> → contrib/clients/xim/
 
 ## Documentation
 
-- <http://ftp.x.org/pub/X11R4/tape-2/> → contrib/clients/xim/xim.man (refers to definitions in XimHeader.h, also available as xim.h in the [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm) distribution)
+- [netpbm: `xim.h`](https://sourceforge.net/p/netpbm/code/HEAD/tree/trunk/converter/ppm/xim.h), the header file with the layout
 
 ## Samples
 
@@ -66,11 +67,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [XWD](../x/xwd.md): another picture format for the X Window System
 
 ## Technical specification
 
-Not written yet.
+The header holds text fields: version, header size, width, height, number of colours, number of channels, bytes in a line, number of pictures, bits for each channel, and whether there is transparency and packing. Then come the author, the date, the program and a comment. A palette of 256 colours fills the rest. The pixels follow, either as numbers of colours or as three separate pictures for red, green and blue. They can be packed as runs.
 
 ## Open questions and notes
 
@@ -82,3 +83,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Xim), CC0
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 492
+- [netpbm: `xim.h`](https://sourceforge.net/p/netpbm/code/HEAD/tree/trunk/converter/ppm/xim.h)

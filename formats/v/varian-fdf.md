@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["fdf"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Varian"]
 first_released: "~1995"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -15,18 +15,18 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+opened_by: "library"
+status: researched
+needs: ["date", "versions", "samples"]
 ---
 
 # Varian FDF
 
-No description yet.
+Scientific scans, made of slices and echoes, from instruments by Varian. The format now belongs to Agilent Technologies.
 
 ## How to recognise it
 
-Not recorded yet.
+The file starts with lines of text that look like C code, such as `int bits = 32;`. A form feed (`0C`) ends the text.
 
 ## Versions and variants
 
@@ -36,13 +36,13 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| Bio-Formats | decodes the picture: its source reads the pixels |
+| Bio-Formats | reads 8-, 16- and 32-bit whole numbers and 32-bit floating-point; puts files of one series together; does not write |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://bio-formats.readthedocs.io/en/stable/supported-formats.html>
+- [Bio-Formats: Varian FDF](https://bio-formats.readthedocs.io/en/stable/formats/varian-fdf.html)
 
 ## Samples
 
@@ -58,13 +58,20 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From the source of Bio-Formats.
+
+- Each line of the text part gives a type, a name and a value. Lines that start with `#` are comments.
+- `matrix[]` gives width, height and sometimes depth. `bits` gives the bits per value, and `*storage` says whether they are floating-point.
+- `span[]` and `origin[]` give the real size and place of the scan.
+- `slices` and `echoes` say that the series is spread over several files.
+- The pixels follow the text without packing.
 
 ## Open questions and notes
 
-None recorded yet.
+- Bio-Formats has read the format since version 4.2.1 (November 2010). No date for the format itself was found.
 
 ## Sources
 
 - Date: no source
-- `sources/p3/bf/VarianFDFReader.java` (survey file; public link needed) (github.com/ome/bioformats)
+- [Bio-Formats: `VarianFDFReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/VarianFDFReader.java)
+- [Bio-Formats: version history](https://bio-formats.readthedocs.io/en/stable/about/whats-new.html)

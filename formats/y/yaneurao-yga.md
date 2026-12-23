@@ -3,7 +3,7 @@ id: yaneurao-yga
 name: "Yaneurao YGA"
 also_known_as: []
 kinds: ["raster"]
-extensions: ["yga"]
+extensions: ["yga", "epf"]
 mime_types: []
 platforms: []
 developers: []
@@ -16,33 +16,35 @@ registry_ids:
   loc: []
   dexvert: ["yaneuraoImage"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # Yaneurao YGA
 
-No description yet.
+A picture with transparency from Japanese games. GARbro, which reads it, files it under the name Yaneurao.
 
 ## How to recognise it
+
+The text `yga` or `epf` and a zero byte at the start.
 
 Names other tools give it: `image:Yaneurao.YgaFormat`.
 
 ## Versions and variants
 
-None recorded yet.
+Files are packed or not packed; a number at 12 says which.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GARbro | decodes the picture: its source unpacks the pixels |
+| GARbro | reads; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [GARbro: `ImageYGA.cs`](https://github.com/morkt/GARbro/blob/master/Legacy/Yaneurao/ImageYGA.cs)
 
 ## Samples
 
@@ -54,11 +56,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+Low byte first. The header has 24 bytes: the signature, the width, the height, the packing (0 or 1) and the size of the unpacked pixels. Each pixel has four bytes: blue, green, red and transparency. The packing is LZSS.
 
 ## Open questions and notes
 
@@ -67,4 +69,4 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- `sources/p3/garbro/repo/out/Yaneurao_ImageYGA.cs` (survey file; public link needed) (github.com/morkt/GARbro)
+- [GARbro: `ImageYGA.cs`](https://github.com/morkt/GARbro/blob/master/Legacy/Yaneurao/ImageYGA.cs)

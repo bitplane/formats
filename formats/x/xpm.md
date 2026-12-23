@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["xpm"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # XPM
@@ -35,26 +35,25 @@ When trying to edit them, they are then usually opened with an image editor.
 
 ## How to recognise it
 
-X PixMap should start with 9 byte c-comment `/* XPM */`.
-All start with a c-comment, but in some non-standard examples the magic comment appears several hundred bytes later, as in the examples `mozicon16.xpm` or `mozicon50.xpm`.
-Or this comment is even completely missing as in the example `logo.xpm`.
-Most programs cannot handle these variants, but some software like ImageMagick or IrfanView can.
-Therefore, one should also check the part defined as C program code.
-This begins with the two consecutive words static char, which are separated by white space.
-This can be combinations of spaces and tabulation characters, but usually one space is used.
-This string is often found a few thousand bytes after the beginning as in the example `mh-logo.xpm`.
-The character array is defined without explicit length specification.
-This can be recognized by the 2 byte sequence of square brackets `[]`.
+| Version | Start of the file |
+|---|---|
+| 1 | `#define name_format 1` |
+| 2 | `! XPM2` |
+| 3 | `/* XPM */`, then a line with `static char *` |
 
-Names other tools give it: `X PixMap bitmap`, `X-Windows Pixmap Image`, `X pixmap image`, `image/x-xpixmap`, `piped xpm sequence (xpm_pipe)`.
+In some files other comments come first, or the `/* XPM */` line is missing. The names of the variable and the file do not matter.
+
+Names other tools give it: `X PixMap bitmap`, `X-Windows Pixmap Image`, `X pixmap image`, `image/x-xpixmap`.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
+| Version | Date | What changed |
 |---|---|---|
-| X-Windows Pixmap Image | X10 | [x-fmt/208](https://pronom.nationalarchives.gov.uk/x-fmt/208) |
+| 1 | 1989 | C source code, close to XBM |
+| 2 | 1990 | plain text without C; starts with `! XPM2` |
+| 3 | 1991 | C source code again; starts with `/* XPM */` |
+
+PRONOM has one entry, [x-fmt/208](https://pronom.nationalarchives.gov.uk/x-fmt/208).
 
 ## What opens it
 
@@ -79,17 +78,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Farbfeld Utilities](https://fileformats.archiveteam.org/wiki/Farbfeld_Utilities) (format 1, 2 (except Lisp mode), and 3)
-- [FFmpeg](https://fileformats.archiveteam.org/wiki/FFmpeg)
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick) (format 3 only)
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): ppmtoxpm, xpmtoppm (format 1 and 3)
 - libXpm:
   - <https://gitlab.freedesktop.org/xorg/lib/libxpm>
   - <http://www.x.org/releases/individual/lib/> → libXpm-3.5.14.tar.gz
 - [abydos](http://snisurset.net/code/abydos/)
-- [GIMP](https://fileformats.archiveteam.org/wiki/GIMP)
 - [IrfanView](http://www.irfanview.com/)
 - [LibreOffice Draw](https://www.libreoffice.org/)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 
 ## Documentation
 
@@ -120,11 +114,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [XBM](../x/xbm.md): the black and white format it grew out of
 
 ## Technical specification
 
-Not written yet.
+Version 3 is a list of text strings in C. The first gives the width, the height, the number of colours and the number of characters for each pixel. Then there is one string for each colour, with its characters and the colour itself, such as `#A8A8A8` or a name. Then there is one string for each line of the picture.
 
 ## Open questions and notes
 
@@ -138,3 +132,5 @@ None recorded yet.
 - [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - [dexvert: `src/format/image/xpm.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/xpm.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 488
+- <https://en.wikipedia.org/wiki/X_PixMap>
+- <https://web.archive.org/web/20181114053701/http://www.w3.org/People/danield/xpm_story.html>

@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["dat"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Infocom"]
 first_released: "~1988"
 date_basis: "estimate, with a sourced limit of >=1979"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "specification"]
 ---
 
 # Z-machine XZIP Picture Library
@@ -36,7 +36,7 @@ Not recorded yet.
 
 ## Versions and variants
 
-None recorded yet.
+There are two kinds: pictures with DOS file names, and fonts without names. No file of the second kind is known.
 
 ## What opens it
 
@@ -46,32 +46,25 @@ None recorded yet.
 
 This comes from an independent secondary source. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Farbfeld Utilities](https://fileformats.archiveteam.org/wiki/Farbfeld_Utilities)
-(No other implementation is known to exist.)
-
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
-None recorded yet.
+The only known file is `FONT2.DAT`, in a collection of Infocom source code. No link was found.
 
 ## Original software
 
-None recorded yet.
+None found.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+A header gives the number of the first picture. The pictures are black and white, with one bit for each pixel, and each line is filled up to two bytes. This comes from the wiki.
 
 ## Open questions and notes
 

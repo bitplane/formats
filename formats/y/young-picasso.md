@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["yp"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Scarborough Digital"]
 first_released: "<=1993"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["youngPicasso"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Young Picasso
@@ -32,7 +32,7 @@ Names other tools give it: `Young Picasso`, `deark: young_picasso`.
 
 ## Versions and variants
 
-None recorded yet.
+Versions 1.3 to 1.5 of the program write `.yp` files. Version 3.0 uses PCX and BMP instead.
 
 ## What opens it
 
@@ -52,14 +52,11 @@ Not all of these have been checked against the table above.
   - [v1.5](http://cd.textfiles.com/cream/cream02/GAMES/YP150.ZIP)
   - [v1.5 at Internet Archive](https://archive.org/details/YoungPicasso_1020)
   - [v3.0](http://cd.textfiles.com/cream/cream04/educate/yp30.zip) - Does not support YP format. Supports [PCX](../p/pcx.md) and [BMP](../b/bmp.md) instead.
-- [deark](https://entropymine.com/deark/)
 - With difficulty, [Fastgraph software](../f/fastgraph-pixel-run-format.md) could be used.
 
 ## Documentation
 
-### More links
-
-- [YouTube video by petsasjim1](https://www.youtube.com/watch?v=6euKGxqYEOs)
+The layout comes from the wiki and deark.
 
 ## Samples
 
@@ -67,15 +64,15 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Young Picasso 1.5](https://archive.org/details/YoungPicasso_1020) for DOS, on archive.org
 
 ## Related formats
 
-None recorded yet.
+- [Fastgraph pixel run](../f/fastgraph-pixel-run-format.md): the same packing
 
 ## Technical specification
 
-Not written yet.
+The width is in the bytes at 9 (high) and 12 (low), and the height in those at 15 and 18. The pixels are packed as runs, start at 24 and begin with the bottom line. Each has one of the 16 standard PC colours, which are not in the file. From [deark: `modules/misc2.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c).
 
 What the ArchiveTeam wiki says:
 

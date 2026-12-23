@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["fax or scanned page"]
 extensions: ["xif"]
 mime_types: ["image/vnd.xiff"]
-platforms: []
+platforms: ["Windows"]
 developers: ["Xerox"]
 first_released: "<=1997"
 date_basis: "sourced"
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["reverse engineering"]
 ---
 
 # XIFF
@@ -36,12 +36,10 @@ XIFF 3.0 Header begins with the standard [TIFF](../t/tiff.md) header, at offset 
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
+| Version | What changed | PRONOM |
 |---|---|---|
-| XIFF (Xerox Image File Format) | 2 | [fmt/1479](https://pronom.nationalarchives.gov.uk/fmt/1479) |
-| XIFF (Xerox Image File Format) | 3 | [fmt/1480](https://pronom.nationalarchives.gov.uk/fmt/1480) |
+| 2.0 | a page can have a text picture with other pictures on top; the file has `XEROX DIFF` at 8 | [fmt/1479](https://pronom.nationalarchives.gov.uk/fmt/1479) |
+| 3.0 (1997) | a page is a stack of layers, with background and foreground pictures; the file has ` eXtended ` at 8 | [fmt/1480](https://pronom.nationalarchives.gov.uk/fmt/1480) |
 
 ## What opens it
 
@@ -61,7 +59,6 @@ Not all of these have been checked against the table above.
 
 - [Pagis Pro 97 Software](https://archive.org/details/xerox-pagis-pro-97-1997)
 - [Pagis viewer software and Sample XIF file (archived)](https://web.archive.org/web/19970513184002/http://www.xerox.com/xis/pagis/pagisviewer.htm)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) (unconfirmed)
 - Imaging for Windows (at least the version that came with Windows 98)
 - Some versions of various ScanSoft software such as Pagis Pro, Pagis Viewer, TextBridge, [PaperPort](https://fileformats.archiveteam.org/wiki/PaperPort_(MAX)), [OmniPage](https://fileformats.archiveteam.org/wiki/OmniPage) Pro, XIFF Reader
 - [Possible XIF code](https://archive.org/download/2014.01.ftp.parc.xerox.com/2014.01.ftp.parc.xerox.com.zip/ftp.parc.xerox.com%2Fpub%2Fmkrocken%2Fdigipaper.tar.gz)
@@ -69,32 +66,27 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-- Notes: XIFF 3.0 specification (Word file)
-
-### More links
-
-- [scantips.com: XIF File Format (archived)](https://web.archive.org/web/20070227114625/http://www.scantips.com/pagis1.html)
-- [scantips.com: Access existing XIF Files from Windows XP (archived)](https://web.archive.org/web/20070309181800/http://www.scantips.com/pagis_xp.html)
-- [Nuance Communications](https://en.wikipedia.org/wiki/Nuance_Communications)
-- RFC 2301: File Format for Internet Fax specifications
+- [XIFF 3.0 specification](https://github.com/thorsted/pronom-research-week/blob/master/XIFF/Xiff3_0.doc), a Word file of September 1997
+- [Xerox: XIFF](https://web.archive.org/web/19990224033629/http://www.xerox.com/scansoft/xiff/index.htm), an archived page about version 2.0
 
 ## Samples
 
-- a sample .xif is on the archived Pagis viewer page
+- the archived [Pagis viewer page](https://web.archive.org/web/19970513184002/http://www.xerox.com/xis/pagis/pagisviewer.htm) has a sample `.xif` file
 
 ## Original software
 
-- Xerox Pagis Pro 97; Windows 32-bit; full program
-- Where: Pagis Pro 97
+- [Pagis Pro 97](https://archive.org/details/xerox-pagis-pro-97-1997) for Windows, on archive.org
 
 ## Related formats
 
-- TIFF-FX, JBIG2 (same idea: a dictionary of letter shapes)
-- Compression: Xerox token-based page coding (Digipaper) inside TIFF
+- [TIFF](../t/tiff.md): XIFF adds to it
+- [TIFF-FX](../t/tiff-fx.md): the fax format with the same kind of layers
+- [JBIG2](../j/jbig2.md): stores repeated letters once, as XIFF does
+- [JPM](../j/jpm.md): a later format with layers
 
 ## Technical specification
 
-Not written yet.
+The file starts as a normal TIFF file. From 8 on there is an extra header, which gives the version and a list of further data: tables of pages, a store of letter shapes, notes, small previews and author data. Layers with an even number are black and white and work as stencils for the colour layer above them. Black and white layers are packed with CCITT Group 4 or with Xerox's own ways. Two of those store each repeated letter only once (TIFF numbers 34667 and 34673), and one is for dotted pictures (34672). Colour layers are packed with JPEG or with a wavelet method (34668).
 
 What the ArchiveTeam wiki says:
 
@@ -114,8 +106,7 @@ See also the [XIF](https://fileformats.archiveteam.org/wiki/XIF) disambiguation 
 
 ## Open questions and notes
 
-- the wiki lists two Xerox PARC source archives, silx.tar.gz and digipaper.tar.gz ("possible XIF code")
-- not opened, so their contents and licence are unknown
+- The wiki lists two source code archives from Xerox PARC, `silx.tar.gz` and `digipaper.tar.gz`, that may deal with XIFF. They were not opened for this page.
 
 ## Sources
 
@@ -125,3 +116,4 @@ See also the [XIF](https://fileformats.archiveteam.org/wiki/XIF) disambiguation 
 - <https://github.com/thorsted/pronom-research-week/blob/master/XIFF/Xiff3_0.doc>
 - <https://web.archive.org/web/19970513184002/http://www.xerox.com/xis/pagis/pagisviewer.htm>
 - <https://archive.org/details/xerox-pagis-pro-97-1997>
+- [XIFF 3.0 specification](https://github.com/thorsted/pronom-research-week/blob/master/XIFF/Xiff3_0.doc)

@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "samples", "original software"]
 ---
 
 # Vector-06C sprite
 
-No description yet.
+Full-screen pictures of 256 × 256 pixels in 16 colours for the Vector-06C, a Soviet home computer.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The first 16 bytes are the palette.
 
 ## Versions and variants
 
@@ -36,13 +36,13 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: packed 256 by 256 screen in 16 colours |
+| RECOIL | reads the picture; since version 6.3.0 (August 2022) |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://recoil.sourceforge.net/formats.html>
+None found yet.
 
 ## Samples
 
@@ -58,13 +58,19 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From RECOIL's decoder.
+
+- 16 bytes of palette: 3 bits for red, 3 for green and 2 for blue, with red in the lowest bits.
+- The picture is packed and is read backwards, from the end of the file.
+- Unpacked, it is four bit layers of 8,192 bytes each. They are stored in columns of 8 pixels.
 
 ## Open questions and notes
 
-None recorded yet.
+- Several other formats use the extension `.spr`; RECOIL tells them apart by their content.
+- The date is an estimate. No source for it was found.
 
 ## Sources
 
 - Date: no source
 - [recoil: `recoil.fu` line 20850](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L20850)
+- [RECOIL news](https://recoil.sourceforge.net/news.html)

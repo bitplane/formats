@@ -6,9 +6,9 @@ kinds: ["animation"]
 extensions: ["xnf"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "?2000"
-date_basis: "unsourced estimate"
+developers: ["XnView"]
+first_released: ">=2014"
+date_basis: "sourced limit: first proposed in March 2014"
 registry_ids:
   just_solve: "XnView Frame"
   pronom: []
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # XnView Frame
@@ -28,29 +28,24 @@ An XNF file can be created by playing a video file in XnView MP, pausing it, rig
 
 ## How to recognise it
 
-Not recorded yet.
+A JPEG file with the extension `.xnf`. The text inside has the address `http://ns.xnview.com/xnf/1.0/`.
 
 ## Versions and variants
 
-None recorded yet.
+The proposal of March 2014 had a format of its own, which starts with `XNF`. The files that XnView MP writes are JPEG files.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| any JPEG reader | decodes the picture: "a standard JFIF/JPEG file" |
+| any JPEG reader | shows the still picture |
+| XnView MP | reads and writes |
 
 This comes from an independent secondary source. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- XnView MP: Refer to [XnView](https://fileformats.archiveteam.org/wiki/XnView).
-
 ## Documentation
 
-None found yet.
+- [Proposal on the XnView forum](https://newsgroup.xnview.com/viewtopic.php?t=29541) (2014); the final format is different
 
 ## Samples
 
@@ -58,11 +53,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [XnView MP](https://www.xnview.com/en/xnviewmp/), free for private use
 
 ## Related formats
 
-None recorded yet.
+- [JPEG](../j/jpeg.md)
 
 ## Technical specification
 
@@ -83,5 +78,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: <https://newsgroup.xnview.com/viewtopic.php?t=29541>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/XnView_Frame), CC0
+- <https://newsgroup.xnview.com/viewtopic.php?t=29541>

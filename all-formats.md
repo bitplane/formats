@@ -159,7 +159,7 @@
 | <=1985 | [Sun icon](formats/s/sun-icon.md) | ico icon pr cursor | icon or cursor | library |
 | ~1985 | [Tajima DST embroidery](formats/t/tajima-dst-embroidery.md) | dst | vector | open tool |
 | <=1985 | [TRS-80 Color Computer CLP / MAX / P11](formats/t/trs-80-color-computer-clp-max-p11.md) | clp max p41 pix p11 grf | raster | open tool |
-| ~1985 | [Vectorworks and MiniCAD drawing](formats/v/vectorworks-and-minicad-drawing.md) | vwx mcd sta | vector | nothing found |
+| ~1985 | [Vectorworks and MiniCAD drawing](formats/v/vectorworks-and-minicad-drawing.md) | vwx mcd sta | vector | closed program only |
 | <=1985 | [Vidcom 64](formats/v/vidcom-64.md) | vid | raster | open tool |
 | 1985 | [Windows 1.0 Cursor](formats/w/windows-1-0-cursor.md) | cur | icon or cursor | open tool |
 | 1985 | [Windows 1.0 Icon](formats/w/windows-1-0-icon.md) | ico | icon or cursor | open tool |
@@ -353,6 +353,7 @@
 | 1988 | [STOS packed screen](formats/s/stos-packed-screen.md) | pac mbk | raster | open tool |
 | <=1988 | [TelePaint/Splash graphics](formats/t/telepaint-splash-graphics.md) | ss st | raster | nothing found |
 | 1988 | [TheDraw Save File](formats/t/thedraw-save-file.md) | td tdl | text or character art | open tool |
+| ~1988 | [VariCAD drawing](formats/v/varicad-drawing.md) | dwb bkb | vector | closed program only |
 | >=1988 | [Verity Image](formats/v/verity-image.md) | vif | raster | closed program only |
 | <=1988 | [X-CAD (Amiga)](formats/x/x-cad.md) | xdr sym sft | vector | nothing found |
 | ~1988 | [Xerox EDMICS-MMR](formats/x/xerox-edmics-mmr.md) | mmr ed | raster | nothing found |
@@ -923,7 +924,6 @@
 | 1994 | [SmartDraw](formats/s/smartdraw.md) | sdr sdt | vector | nothing found |
 | ~1994 | [TCW (TurboCAD Windows)](formats/t/tcw-turbocad-windows.md) | tcw | vector | AI-written decoder only |
 | 1994 | [TIM (PlayStation graphics)](formats/t/tim-playstation-graphics.md) | tim | texture | library |
-| ~1994 | [VariCAD drawing](formats/v/varicad-drawing.md) | dwb bkb | vector | nothing found |
 | ~1994 | [Visual CADD drawing and symbol](formats/v/visual-cadd-drawing-and-symbol.md) | vcd vcs | vector | nothing found |
 | 1994 | [VRML / X3D textures and scenes](formats/v/vrml-x3d-textures-and-scenes.md) | wrl | vector | open tool |
 | ~1994 | [Winzle Puzzle](formats/w/winzle-puzzle.md) | wzl | raster | open tool |
@@ -1033,10 +1033,10 @@
 | ~1995 | [Ulead pattern](formats/u/ulead-pattern.md) | pst | texture | closed program only |
 | ~1995 | [Unisoku STM](formats/u/unisoku-stm.md) | dat hdr | scientific or geospatial | open tool |
 | ~1995 | [Vaisala IRIS weather radar](formats/v/vaisala-iris-weather-radar.md) | ppi | scientific or geospatial | open tool |
-| ~1995 | [Varian FDF](formats/v/varian-fdf.md) | fdf | scientific or geospatial | open tool |
+| ~1995 | [Varian FDF](formats/v/varian-fdf.md) | fdf | scientific or geospatial | library |
 | <=1995 | [VBM (VDC BitMap)](formats/v/vbm-vdc-bitmap.md) | vbm bm | raster | open tool |
 | ~1995 | [Vertical Mapper NWT grid](formats/v/vertical-mapper-nwt-grid.md) | grd grc | scientific or geospatial | open tool |
-| ~1995 | [Vexcel MFF / MFF2](formats/v/vexcel-mff-mff2.md) | hdr hkv | scientific or geospatial | open tool |
+| ~1995 | [Vexcel MFF / MFF2](formats/v/vexcel-mff-mff2.md) | hdr hkv | scientific or geospatial | library |
 | 1995 | [Windows Fax cover page (CPE)](formats/w/windows-fax-cover-page.md) | cpe | fax or scanned page | AI-written decoder only |
 | ~1995 | [XRes](formats/x/xres.md) | lrg | raster | nothing found |
 | 1995 | [Zoop IMX](formats/z/zoop-imx.md) | imx | game graphics, sprite or bitmap font | closed program only |
@@ -1116,7 +1116,7 @@
 | ~1996 | [Taquart Interlace Picture](formats/t/taquart-interlace-picture.md) | tip | raster | open tool |
 | ~1996 | [TechnoBrain IPF](formats/t/technobrain-ipf.md) | ipf | raster | open tool |
 | ~1996 | [TopDesign thumbnail](formats/t/topdesign-thumbnail.md) | b3d b2d | raster | nothing found |
-| ~1996 | [VGAPaint 386 COM Program](formats/v/vgapaint-386-com-program.md) | com | raster | nothing found |
+| 1996 | [VGAPaint 386 COM Program](formats/v/vgapaint-386-com-program.md) | com | raster | nothing found |
 | 1996 | [VGAPaint 386 PCX Self-Extracting Picture](formats/v/vgapaint-386-pcx-self-extracting-picture.md) | pcx | raster | nothing found |
 | 1996 | [XBIN](formats/x/xbin.md) | xb | text or character art | open tool |
 | ~1996 | [ZMF (Zoner)](formats/z/zmf-zoner.md) | zmf | vector | open tool |
@@ -1838,6 +1838,7 @@
 - BEF: see [BEF](formats/b/bef.md)
 - BFX: see [BitFax](formats/b/bitfax.md)
 - BGP: see [Bugbiter APAC239i](formats/b/bugbiter-apac239i.md)
+- BIF: see [Ventana BIF slide](formats/v/ventana-bif-slide.md)
 - BIG: see [Cartes Michelin](formats/c/cartes-michelin.md)
 - BIN: see [BIN (Binary Text)](formats/b/bin-binary-text.md)
 - BIP: see [Character Studio thumbnail](formats/c/character-studio-thumbnail.md)
@@ -2027,6 +2028,7 @@
 - HD Photo: see [JPEG XR](formats/j/jpeg-xr.md)
 - HGB: see [Amstrad CPC HinterGrundBild](formats/a/amstrad-cpc-hintergrundbild.md)
 - HGR: see [Apple II lo-res / hi-res screen dump](formats/a/apple-ii-lo-res-hi-res-screen-dump.md)
+- HKV: see [Vexcel MFF / MFF2](formats/v/vexcel-mff-mff2.md)
 - HRM: see [Atari ST Highres Medium](formats/a/atari-st-highres-medium.md)
 - ICC: see [ArtIcons icon collection](formats/a/articons-icon-collection.md)
 - ICE: see [Atari 8-bit Interlace Character Editor](formats/a/atari-8-bit-interlace-character-editor.md)
@@ -2038,6 +2040,7 @@
 - IMS: see [Bitplane Imaris IMS](formats/b/bitplane-imaris-ims.md)
 - INCITS 379: see [ANSI 379](formats/a/ansi-379.md)
 - INCITS 381: see [ANSI 381](formats/a/ansi-381.md)
+- IRIS: see [Vaisala IRIS weather radar](formats/v/vaisala-iris-weather-radar.md)
 - ISO 8632: see [CGM](formats/c/cgm.md)
 - ISO/IEC 11544: see [JBIG](formats/j/jbig.md)
 - ISO/IEC 14492: see [JBIG2](formats/j/jbig2.md)
@@ -2115,6 +2118,7 @@
 - Machine Independent File Format: see [MIFF](formats/m/miff.md)
 - Magick Image File Format: see [MIFF](formats/m/miff.md)
 - Magick Vector Graphics: see [MVG](formats/m/mvg.md)
+- MapInfo Grid: see [Vertical Mapper NWT grid](formats/v/vertical-mapper-nwt-grid.md)
 - MaxonCAD 2: see [MaxonCAD (Amiga)](formats/m/maxoncad.md)
 - Medical Imaging NetCDF: see [MINC MRI](formats/m/minc-mri.md)
 - MegaTIFF: see [PHOTOMOD Raster File](formats/p/photomod-raster-file.md)
@@ -2135,6 +2139,7 @@
 - Molecular Dynamics GEL: see [Amersham Biosciences Gel](formats/a/amersham-biosciences-gel.md)
 - MonoSTar OBJ: see [Atari ST ColorSTar / MonoSTar](formats/a/atari-st-colorstar-monostar.md)
 - Motion JPEG 2000: see [MJ2](formats/m/mj2.md)
+- Multi-File Format: see [Vexcel MFF / MFF2](formats/v/vexcel-mff-mff2.md)
 - Multi-Image Application Format: see [MIAF](formats/m/miaf.md)
 - Multi-Picture Object: see [Multi-Picture Format](formats/m/multi-picture-format.md)
 - Multiresolution Seamless Image Database: see [MrSID](formats/m/mrsid.md)
@@ -2174,6 +2179,7 @@
 - Nitro Screen: see [Nintendo DS NCGR / NCLR / NSCR](formats/n/nintendo-ds-ncgr-nclr-nscr.md)
 - Nokia Logo File: see [Nokia Logo Manager bitmap](formats/n/nokia-logo-manager-bitmap.md)
 - North American Presentation Level Protocol Syntax: see [NAPLPS](formats/n/naplps.md)
+- Northwood Grid: see [Vertical Mapper NWT grid](formats/v/vertical-mapper-nwt-grid.md)
 - OCP Art Studio: see [Advanced Art Studio](formats/a/advanced-art-studio.md)
 - OCP Art Studio: see [Art Studio](formats/a/art-studio.md)
 - ODF: see [Atari 8-bit OD Font Editor](formats/a/atari-8-bit-od-font-editor.md)
@@ -2269,7 +2275,10 @@
 - Unified Color BEF: see [BEF](formats/b/bef.md)
 - VLM: see [Ashlar-Vellum drawing](formats/a/ashlar-vellum-drawing.md)
 - VT100 animation: see [ANSIMation](formats/a/ansimation.md)
+- VTF: see [Valve Texture Format](formats/v/valve-texture-format.md)
+- VZI: see [VertiZontal Interlacing](formats/v/vertizontal-interlacing.md)
 - VectorDrawable: see [Android VectorDrawable](formats/a/android-vectordrawable.md)
+- VersaCAD: see [VersaCAD 2D](formats/v/versacad-2d.md)
 - Virtual Reality Studio: see [3D Construction Kit graphics](formats/0-9/3d-construction-kit-graphics.md)
 - Visible Human Project CT and MRI images: see [Male MRI / Male Normal CT slices (XnView names)](formats/m/male-mri-male-normal-ct-slices.md)
 - Visible Man: see [Male MRI / Male Normal CT slices (XnView names)](formats/m/male-mri-male-normal-ct-slices.md)

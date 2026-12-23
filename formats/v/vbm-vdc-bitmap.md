@@ -6,33 +6,35 @@ kinds: ["raster"]
 extensions: ["vbm", "bm"]
 mime_types: []
 platforms: ["Commodore 128"]
-developers: []
+developers: ["Craig Bruce"]
 first_released: "<=1995"
 date_basis: "sourced"
 registry_ids:
   just_solve: "VBM (VDC BitMap)"
-  pronom: []
+  pronom: ["fmt/1906"]
   wikidata: []
   loc: []
   dexvert: ["vbm"]
 opened_by: "open tool"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # VBM (VDC BitMap)
 
-VBM (VDC BitMap) is a bi-level raster image format associated with the ACE operating system for Commodore 64 and 128 computers. It was developed by Craig Bruce.
+One-colour pictures for the Commodore 128 and the Commodore 64, made by Craig Bruce for the ACE operating system. The name comes from the VDC, the chip that makes the 80-column picture of the C128.
 
 ## How to recognise it
 
-VBM files begin with a signature of `'B' 'M' 0xCB`, followed by a 1-byte version number that is probably always either `0x02` or `0x03`. Note the similarity to the unrelated [Windows BMP](../b/bmp.md) format.
-
-Names other tools give it: `VDC BitMap`, `deark: vbm`.
+Files start with `42 4D CB` (`BM` and `CB`), followed by the version, 2 or 3.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| 2 | not found | No packing; a set bit is black | [Craig Bruce](http://csbruce.com/cbm/postings/csc19950906-1.txt) |
+| 3 | 1995 | Optional run-length packing and a comment; a set bit is white | as above |
+| Any | not given | [fmt/1906](https://pronom.nationalarchives.gov.uk/fmt/1906) | PRONOM |
 
 ## What opens it
 
@@ -44,17 +46,12 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
+### From the ArchiveTeam wiki
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
 - [pbmtovbm](http://csbruce.com/cbm/ftp/unix/pbmtovbm.c)
 - [viewers](https://www.zimmers.net/anonftp/pub/cbm/c128/graphics/viewers/vbm/index.html)
-- [Rest7 Online Image Converter](http://imageconverter.rest7.com/)
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 - [Tom's Editor](https://fileformats.archiveteam.org/wiki/Tom%27s_Editor)
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
@@ -62,13 +59,12 @@ Not all of these have been checked against the table above.
 
 ### More links
 
-- [GoDot: VBM loader](http://www.godot64.de/english/l_vbm.htm)
+- [GoDot: VBM loader](https://web.archive.org/web/20151028181652/http://www.godot64.de/english/l_vbm.htm)
 - [ACE](http://csbruce.com/cbm/ace/)
 
 ## Samples
 
 - <http://csbruce.com/cbm/ftp/images/vbm/>
-- <http://www.commodore.ca/manuals/funet/cbm/c128/graphics/viewers/vbm/index-t.html>
 - [dexvert samples: vbm](https://sembiance.com/fileFormatSamples/image/vbm/)
 
 ## Original software
@@ -81,11 +77,16 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+From the description by the format's author.
+
+- After the 4 bytes of signature and version come the width and height, 2 bytes each, high byte first.
+- In version 2 the pixels follow at once.
+- In version 3, byte 8 says whether the pixels are packed. Bytes 9 to 13 are five marker codes chosen for the file: for any run, for a run of zeros, for a run of `FF`, for two zeros and for two `FF`. The length of the comment is at 16, and the comment, in the Commodore's own character set, starts at 18.
+- Rows go from top to bottom, 8 pixels to a byte, the highest bit on the left.
 
 ## Open questions and notes
 
-None recorded yet.
+- The author calls the change of black and white between the versions an "unfortunate blunder".
 
 ## Sources
 
@@ -94,3 +95,4 @@ None recorded yet.
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 803
 - [dexvert: `src/format/image/vbm.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/vbm.js)
 - [recoil: `recoil.fu` line 10221](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10221)
+- [Craig Bruce: the VBM file format](http://csbruce.com/cbm/postings/csc19950906-1.txt), 6 September 1995

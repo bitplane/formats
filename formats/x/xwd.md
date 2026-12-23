@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["xwd"]
 mime_types: []
 platforms: ["Unix/X11"]
-developers: []
-first_released: "~1985"
-date_basis: "estimate, with a sourced limit of >=1984"
+developers: ["X Consortium"]
+first_released: "1985"
+date_basis: "sourced"
 registry_ids:
   just_solve: "XWD"
   pronom: ["fmt/401", "x-fmt/300"]
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["xwd"]
 opened_by: "library"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: []
 ---
 
 # XWD
@@ -36,12 +36,10 @@ Names other tools give it: `X-Windows screen dump`, `X-Window screen dump image 
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| X-Windows Screen Dump File | X10 | [x-fmt/300](https://pronom.nationalarchives.gov.uk/x-fmt/300) |
-| X-Windows Screen Dump | X11 | [fmt/401](https://pronom.nationalarchives.gov.uk/fmt/401) |
+| Version | Date | Number in the file | PRONOM |
+|---|---|---|---|
+| X10 | 1985 | 6 | [x-fmt/300](https://pronom.nationalarchives.gov.uk/x-fmt/300) |
+| X11 | September 1987 | 7 | [fmt/401](https://pronom.nationalarchives.gov.uk/fmt/401) |
 
 ## What opens it
 
@@ -67,10 +65,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 Not all of these have been checked against the table above.
 
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick)
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 - xwd (X Window Dump): [git repo](http://cgit.freedesktop.org/xorg/app/xwd/), [tarball releases](http://www.x.org/releases/individual/app/)
 - xwud (X Window Un-Dump): [git repo](http://cgit.freedesktop.org/xorg/app/xwud/), [tarball releases](http://www.x.org/releases/individual/app/)
 
@@ -92,15 +87,15 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [xwd and xwud](https://www.x.org/releases/individual/app/), source code of the original tools
 
 ## Related formats
 
-None recorded yet.
+- [XBM](../x/xbm.md) and [XPM](../x/xpm.md): other formats of the X Window System
 
 ## Technical specification
 
-Not written yet.
+Both byte orders are used. The header starts with its own size and the version, each with 32 bits. The X10 header has 40 bytes. The X11 header is longer: it also says how pixels and bits are arranged and which bits hold each colour. The name of the window follows, then the palette and the pixels. The pixels are not packed.
 
 ## Open questions and notes
 
@@ -108,10 +103,11 @@ None recorded yet.
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/X_Window_System>
+- Date: <https://en.wikipedia.org/wiki/Xwd>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/XWD), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 846
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - [dexvert: `src/format/image/xwd.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/xwd.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 486
+- <https://www.fileformat.info/format/xwd/egff.htm>

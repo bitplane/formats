@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["bm"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Bennet Yee"]
 first_released: "<=1989"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["ybm"]
 opened_by: "library"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # YBM
@@ -34,16 +34,15 @@ Names other tools give it: `Bennet Yee's face format bitmap`, `deark: ybm`.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | Pillow plugin (third party) | reads, with conditions |
-| deark | decodes the picture |
-| netpbm ybmtopbm | decodes the picture |
-| ybmtopbm | separate converter |
+| deark | reads; no writing |
+| netpbm ybmtopbm | reads; `pbmtoybm` writes |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -52,14 +51,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): pbmtoybm, ybmtopbm
 - [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer)
 - [fbm-1.2.tgz](http://ibiblio.org/pub/linux/apps/graphics/convert/fbm-1.2.tgz) - Fuzzy Pixmap Manipulation Library (see also [FBM image](../f/fbm-image.md))
-- [deark](https://entropymine.com/deark/)
 
 ## Documentation
 
-None found yet.
+None found. The layout comes from deark.
 
 ## Samples
 
@@ -71,11 +68,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [FaceSaver](../f/facesaver.md): a different format that has sometimes been given the same name
 
 ## Technical specification
 
-Not written yet.
+High byte first. After the signature come the width and the height, 16 bits each. The pixels follow, one bit each, in groups of 16. In each group the first pixel is the lowest bit. A set bit is black. From [deark: `modules/misc2.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c).
 
 What the ArchiveTeam wiki says:
 

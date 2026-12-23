@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["p7"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "~1993"
-date_basis: "sourced"
+platforms: ["Unix/X11"]
+developers: ["John Bradley"]
+first_released: "1992"
+date_basis: "sourced: example with a date in the source of XV"
 registry_ids:
   just_solve: "XV thumbnail"
   pronom: ["fmt/1497"]
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["xvThumbnail"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # XV thumbnail
@@ -36,11 +36,7 @@ Names other tools give it: `XV thumbnail image data`, `Xv's Visual Schnauzer bit
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
-|---|---|---|
-| XV Thumbnail | not given | [fmt/1497](https://pronom.nationalarchives.gov.uk/fmt/1497) |
+There are two kinds: with a small picture, and with only the name of a built-in icon. PRONOM has one entry, [fmt/1497](https://pronom.nationalarchives.gov.uk/fmt/1497).
 
 ## What opens it
 
@@ -60,21 +56,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): pamtoxvmini, xvminitoppm
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 - [Tom's Viewer](https://fileformats.archiveteam.org/wiki/Tom%27s_Viewer)
 - [XV](http://www.trilon.com/xv/)
-- [wuimg](https://codeberg.org/kaleido/wuimg)
 
 ## Documentation
 
-The format is described in a "THUMBNAIL FILE FORMAT" comment in the xvbrowse.c file from the XV source distribution (v3.10a, at least). (source: <https://github.com/ingowald/updated-xv/blob/master/xvbrowse.c#L4034>)
-
-- Specification: <https://github.com/ingowald/updated-xv/blob/master/xvbrowse.c#L4034</ref>>
-
-### More links
-
-- [Documentation for XV's Visual Schnauzer feature](http://www.trilon.com/xv/manual/xv-3.10a/visual-schnauzer-1.html)
+- [XV: `xvbrowse.c`, line 4034](https://github.com/ingowald/updated-xv/blob/master/xvbrowse.c#L4034), the author's own description
 
 ## Samples
 
@@ -86,11 +73,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [PBM, PGM and PPM](../p/pbm-pgm-ppm.md): the text header looks much the same
 
 ## Technical specification
 
-Not written yet.
+The header is text. After `P7 332` come lines that start with `#`: the version of XV, the size and kind of the full picture, and `#END_OF_COMMENTS`. Then come the width, the height and the highest value, usually 255. The pixels follow, one byte each: three bits of red, three of green and two of blue.
 
 ## Open questions and notes
 
@@ -98,7 +85,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/XV_thumbnail>
+- Date: <https://github.com/ingowald/updated-xv/blob/master/xvbrowse.c#L4034>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/XV_thumbnail), CC0
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - [dexvert: `src/format/image/xvThumbnail.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/xvThumbnail.js)

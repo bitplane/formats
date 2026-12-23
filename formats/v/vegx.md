@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["vgx", "egx"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["Dwain Goforth"]
 first_released: "1990"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "original software", "reverse engineering"]
+status: researched
+needs: ["versions", "original software", "specification"]
 ---
 
 # VEGX
@@ -26,7 +26,7 @@ VEGX is an obscure raster image format designed to be used by QuickBASIC program
 
 ## How to recognise it
 
-Not recorded yet.
+No signature is recorded. Files are known only by their extensions, `.vgx` and `.egx`.
 
 ## Versions and variants
 
@@ -38,7 +38,7 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-- [vegx20.zip](http://cd.textfiles.com/astra/ts/01a/vegx20.zip) → VGXSPECS.DOC
+- [vegx20.zip](http://cd.textfiles.com/astra/ts/01a/vegx20.zip) → VGXSPECS.DOC, the author's description
 
 ## Samples
 
@@ -58,7 +58,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- Other work: PNGCrushCS open issue #876 (VEGX)
+- The description of the format is inside the archive linked above, which was not opened for this page. A summary of it can still be written.
 
 ## Sources
 

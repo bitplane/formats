@@ -6,39 +6,42 @@ kinds: ["vector"]
 extensions: ["vwx", "mcd", "sta"]
 mime_types: []
 platforms: ["Mac and Windows"]
-developers: []
+developers: ["Graphsoft", "Vectorworks"]
 first_released: "~1985"
-date_basis: "unsourced estimate"
+date_basis: "estimate, with a sourced limit of >=1985"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: ["vectorWorksDrawing"]
-opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+opened_by: "closed program only"
+status: researched
+needs: ["date", "specification", "samples", "reverse engineering"]
 ---
 
 # Vectorworks and MiniCAD drawing
 
-No description yet.
+Drawings from Vectorworks, a CAD program for architects and designers, and from MiniCAD, its older name. MiniCAD was made for the Macintosh by Graphsoft, a company that Richard Diehl founded in 1985.
 
 ## How to recognise it
 
-Not recorded yet.
+TrID looks for the text `VectorWorks` at byte 57 in Vectorworks files, and for `20 00 00 00 00 41` at byte 12 in MiniCAD files.
 
 ## Versions and variants
 
-None recorded yet.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| MiniCAD | after 1985 | The first program, for the Macintosh | [Wikipedia: Vectorworks](https://en.wikipedia.org/wiki/Vectorworks) |
+| MiniCAD Plus 2.0 | 1989 | Next large version | as above |
+| Vectorworks | late 1990s | New name; also for Windows | as above |
 
 ## What opens it
 
-No open reader for the full picture was found.
-
 | Program | What it does |
 |---|---|
-| Vectorworks Viewer (free, closed) | original program: the maker's free viewer |
+| Vectorworks | the original program |
+| Vectorworks Viewer (Windows, macOS; free, closed) | the maker's own viewer; shows and prints |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -53,8 +56,6 @@ None recorded yet.
 ## Original software
 
 - Vectorworks Viewer; Windows, macOS; viewer, free; the format owner's own
-- Where: the free viewer is on the maker's site; it views and prints
-- Remark: it views and prints; whether it exports is not stated
 
 ## Related formats
 
@@ -66,7 +67,7 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- The date is a limit, the year the company was founded.
 
 ## Sources
 
@@ -74,3 +75,4 @@ None recorded yet.
 - ::
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (VectorWorks Drawing (generic))
 - <https://app-help.vectorworks.net/2022/eng/VW2022_Guide/UsingHelp/Vectorworks_Viewer.htm>
+- [Wikipedia: Vectorworks](https://en.wikipedia.org/wiki/Vectorworks)

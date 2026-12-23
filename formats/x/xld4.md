@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["q4"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # XLD4
@@ -34,19 +34,17 @@ Names other tools give it: `XLD4 bitmap`, `XLD4(Q4) picture`.
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
+| File | What it holds | PRONOM |
 |---|---|---|
-| XLD4 (Bitmap Image) | not given | [fmt/1447](https://pronom.nationalarchives.gov.uk/fmt/1447) |
-| XLD4 (Graphic Data Document) | not given | [fmt/1448](https://pronom.nationalarchives.gov.uk/fmt/1448) |
+| `.q4` | the picture | [fmt/1447](https://pronom.nationalarchives.gov.uk/fmt/1447) |
+| `.q4d` | a text about the picture | [fmt/1448](https://pronom.nationalarchives.gov.uk/fmt/1448) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| wuimg | decodes the picture |
-| RECOIL | decodes the picture: header MAJYO, packed 16 colours; only .q4 is listed, not .q4d |
+| wuimg | reads `.q4`; no writing |
+| RECOIL | reads `.q4`; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -54,14 +52,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 Not all of these have been checked against the table above.
 
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
 - [q4toppm](https://sourceforge.net/p/recoil/bugs/14/attachment/q4toppm.zip)
 
 ## Documentation
 
-### More links
-
-- <https://sourceforge.net/p/recoil/bugs/14/>
+The layout comes from RECOIL.
 
 ## Samples
 
@@ -71,15 +66,15 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+None found.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+Low byte first. The size of the file is at 8, and the packed data starts at 16. It comes in blocks: first the palette, then the pixels. The blocks are packed with LZW, with codes that grow from three bits, and then as runs. The picture has 640x400 pixels in 16 colours. From [RECOIL's `recoil.fu`, line 9891](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L9891).
 
 ## Open questions and notes
 
