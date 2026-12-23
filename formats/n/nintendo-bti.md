@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["texture"]
 extensions: ["bti"]
 mime_types: []
-platforms: ["Nintendo"]
-developers: []
+platforms: ["Nintendo GameCube", "Nintendo Wii"]
+developers: ["Nintendo"]
 first_released: "2001"
 date_basis: "sourced"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["versions", "samples"]
 ---
 
 # Nintendo BTI (GameCube / Wii)
 
-No description yet.
+A picture for games on the Nintendo GameCube and Wii. It has the same pixels as a [TPL](../n/nintendo-wii-tpl.md) file, with another header.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. Programs check whether the numbers in the 32-byte header make sense. The extension is `.bti`. Mario Kart Wii also uses `.btiEnv` and `.btiMat`.
 
 ## Versions and variants
 
@@ -36,13 +36,13 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| gclib | separate converter |
+| [gclib](https://github.com/LagoLunatic/gclib) (Python) | reads, changes and makes files |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://wiki.tockdom.com/wiki/BTI_(File_Format)>
+- [BTI (File Format)](https://wiki.tockdom.com/wiki/BTI_%28File_Format%29), Custom Mario Kart wiki
 
 ## Samples
 
@@ -54,17 +54,30 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Nintendo Wii TPL](../n/nintendo-wii-tpl.md): the same pixel formats in a container
 
 ## Technical specification
 
-Not written yet.
+From the Custom Mario Kart wiki. All numbers are big-endian. The header has 32 bytes:
+
+| Byte | Meaning |
+|---|---|
+| 0 | format of the pixels |
+| 2, 4 | width and height |
+| 6, 7 | what happens past the edges |
+| 8, 10, 12 | format, number and place of the palette colours |
+| 20, 21 | how the picture is made larger or smaller |
+| 24 | number of pictures, counting the smaller copies |
+| 28 | place of the pixels |
+
+The pixels are stored in small tiles, as in TPL files.
 
 ## Open questions and notes
 
-None recorded yet.
+- The date is the year in which the GameCube came out.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/GameCube>
 - <https://raw.githubusercontent.com/LagoLunatic/gclib/master/README.md>
+- <https://wiki.tockdom.com/wiki/BTI_%28File_Format%29>

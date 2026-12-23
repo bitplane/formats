@@ -10,7 +10,7 @@
 | 1972 | [McIDAS area file](formats/m/mcidas-area-file.md) | area | scientific or geospatial | library |
 | 1972 | [PLOT-10](formats/p/plot-10.md) |  | vector | open tool |
 | ~1975 | [UNIX Plot Format](formats/u/unix-plot-format.md) |  | vector | open tool |
-| 1976 | [Teletext (raw page / T42 packets)](formats/t/teletext.md) | bin t42 tti ep1 | text or character art | open tool |
+| 1976 | [Teletext (raw page / T42 packets)](formats/t/teletext.md) | bin t42 tti ep1 ttx | text or character art | open tool |
 | 1977 | [Apple II lo-res / hi-res screen dump](formats/a/apple-ii-lo-res-hi-res-screen-dump.md) | hgr | raster | open tool |
 | 1977 | [HP-GL](formats/h/hp-gl.md) | hpgl hpg hgl plt | vector | library |
 | 1977 | [PETSCII screen dump](formats/p/petscii-screen-dump.md) | seq c | text or character art | open tool |
@@ -568,7 +568,7 @@
 | ?1990 | [Super IRG](formats/s/super-irg.md) | irg ir2 | raster | open tool |
 | <=1990 | [Synthetic Arts](formats/s/synthetic-arts.md) | srt | vector | open tool |
 | ?1990 | [TG4 (Image Machines)](formats/t/tg4-image-machines.md) | tg4 | raster | closed program only |
-| 1990 | [Tgif](formats/t/tgif.md) | obj | vector | open tool |
+| 1990 | [Tgif](formats/t/tgif.md) | obj sym | vector | open tool |
 | ~1990 | [TI calculator picture](formats/t/ti-calculator-picture.md) | 73i 82i 83i 85i 86i 89i 92i 8xi 8ci 8ca 9xi v2i | raster | open tool |
 | ~1990 | [UYVY / PAL raw YUV 4:2:2](formats/u/uyvy-pal-raw-yuv-4-2-2.md) | uyvy pal | raster | library |
 | 1990 | [VEGX](formats/v/vegx.md) | vgx egx | raster | nothing found |

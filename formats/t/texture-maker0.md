@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["tx0"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "original software"]
 ---
 
 # Texture Maker0
@@ -26,29 +26,23 @@ Texture Maker0 is a graphics format for the Atari line of computers. Little is k
 
 ## How to recognise it
 
-Not recorded yet.
+No signature. The file is always 257 bytes long.
 
 ## Versions and variants
 
-None recorded yet.
+Only one version is known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: 257 bytes |
+| RECOIL | reads; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [RECOIL](https://fileformats.archiveteam.org/wiki/RECOIL)
-
 ## Documentation
 
-None found yet.
+None found. The layout comes from RECOIL.
 
 ## Samples
 
@@ -60,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+A pattern of 16x16 blocks. Each byte is a brightness from 0 to 15, and the last byte gives the colour for the whole picture. From [RECOIL's `recoil.fu`, line 16769](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L16769).
 
 ## Open questions and notes
 

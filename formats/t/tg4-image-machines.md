@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["tg4"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Image Machines Corporation"]
 first_released: "?1990"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "samples"]
 ---
 
 # TG4 (Image Machines)
@@ -32,7 +32,7 @@ More research needed. Some files begin with (hex) `80 00 00 00`, like [JEDMICS C
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
@@ -44,9 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [TG4 File Format](https://hwiegman.home.xs4all.nl/fileformats/tg4/tg4.doc) - Apparently an excerpt from IMageCenter User's Guide (MS Word format)
-
-- Notes: TG4 File Format, an extract from the IMageCenter User's Guide (Word file)
+- [TG4 File Format](http://web.archive.org/web/20221211212122/http://hwiegman.home.xs4all.nl/fileformats/tg4/tg4.doc): from the IMageCenter User's Guide (Word file, archived)
 
 ## Samples
 
@@ -58,17 +56,17 @@ None recorded yet.
 
 ## Related formats
 
-- JEDMICS C4
-- Compression: tiled CCITT Group 4; close to JEDMICS C4
+- [JEDMICS C4](../j/jedmics-c4.md): from the same company; TG4 files need only a new header and index to become one, says the guide
+- [CCITT Group 4](../c/ccitt-group-4.md): the packing inside
+- [TIFF](../t/tiff.md): tiled TIFF 6.0 files can hold the same tiles
 
 ## Technical specification
 
-Not written yet.
+Low byte first. The picture is cut into tiles of 512x512 pixels. Each tile is packed with CCITT Group 4, or stored as 32,768 plain bytes when packing would make it larger. The header has 128 bytes, with the place of the index, the height, the width in bytes and the resolution. The index has four bytes for each tile: its number and its size. A smaller copy of the picture may follow, with its own header.
 
 ## Open questions and notes
 
-- PNGCrushCS's Tg4 entry uses a made-up "TG4" header
-- not credited
+- PNGCrushCS has a "Tg4" format too, with a header that starts with `TG4`. The guide's header has no such letters.
 
 ## Sources
 
@@ -77,3 +75,4 @@ Not written yet.
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 436
 - <https://hwiegman.home.xs4all.nl/fileformats/tg4/tg4.doc>
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Tg4`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Tg4)
+- TG4 File Format, IMageCenter User's Guide: <http://web.archive.org/web/20221211212122/http://hwiegman.home.xs4all.nl/fileformats/tg4/tg4.doc>

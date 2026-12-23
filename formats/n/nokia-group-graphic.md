@@ -1,12 +1,12 @@
 ---
 id: nokia-group-graphic
 name: "Nokia Group Graphic"
-also_known_as: []
+also_known_as: ["NGG"]
 kinds: ["raster"]
 extensions: ["ngg"]
 mime_types: []
 platforms: ["Nokia phones"]
-developers: []
+developers: ["Nokia"]
 first_released: "~1998"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["nokiaGroupGraphics"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date", "versions"]
 ---
 
 # Nokia Group Graphic
 
-Nokia Group Graphic (or Nokia Group Graphics, Nokia Phone Group Graphics, NGG) is a bi-level raster image format used by some Nokia phones. It is identical to [Nokia Operator Logo](../n/nokia-operator-logo.md), except that it has a somewhat different header format.
+A small black and white picture that is shown on some Nokia phones for a group of callers. It is nearly the same as [Nokia operator logo](../n/nokia-operator-logo.md).
 
 ## How to recognise it
 
-Files begin with the ASCII string "`NGG`".
+Begins with the text `NGG`. The extension is `.ngg`.
 
 Names other tools give it: `Nokia Group Graphics bitmap`, `deark: ngg`, `Nokia Group Graphics :ngg:`.
 
@@ -38,23 +38,17 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| deark | decodes the picture: two-tone picture after a short header |
-| XnView | named in its format list, depth unknown |
+| deark | decodes the picture |
+| Netpbm | `pbmtonokia -fmt NGG` writes it |
+| [Ringtone Tools](http://www.mikekohn.net/file_formats/ringtonetools.php) | reads and writes |
+| XnView | in its format list |
+| [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor) | listed by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [Ringtone Tools](http://www.mikekohn.net/file_formats/ringtonetools.php)
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): pbmtonokia, with "`-fmt NGG`" option (write-only)
-
 ## Documentation
 
-None found yet.
+None found from Nokia. deark's source says that it was not made from an official description.
 
 ## Samples
 
@@ -67,17 +61,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Nokia operator logo](../n/nokia-operator-logo.md): the same picture data with another header
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Format
-
-Files have a 16-byte header, followed by pixel data in ASCII text format.
+From deark's source. The header has 16 bytes. The width is at byte 6 and the height at byte 8, as 2-byte little-endian numbers. Then every pixel is one character: `0` for white and anything else for black.
 
 ## Open questions and notes
 
@@ -89,3 +77,5 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Nokia_Group_Graphic), CC0
 - [deark: `modules/nokia.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/nokia.c)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 298
+- [Netpbm: `pbmtonokia.c`](https://sourceforge.net/p/netpbm/code/HEAD/tree/trunk/converter/pbm/pbmtonokia.c)
+- <http://www.mikekohn.net/file_formats/ringtonetools.php>

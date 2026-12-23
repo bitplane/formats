@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["pdb"]
 mime_types: []
 platforms: ["Palm OS"]
-developers: []
+developers: ["TealPoint Software"]
 first_released: "~1997"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "specification", "samples"]
 ---
 
 # TealPaint
@@ -30,7 +30,7 @@ ASCII characters `DataTlPt` appear at byte position 60.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded. Version 7 of the program has layers, animation and 16-bit colour, but how it stores them was not found.
 
 ## What opens it
 
@@ -47,15 +47,10 @@ Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
 - [TealPoint Software Developer Info](http://www.tealpoint.com/developr.htm) → [TealPaint Utility Source Code](http://www.tealpoint.com/download/dev/paintdev.zip)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 
 ## Documentation
 
-- Notes: included with PicUtil (paintdev.zip)
-
-### More links
-
-- [TealPaint](http://www.tealpoint.com/softpnt.htm)
+- [TealPoint developer page](http://www.tealpoint.com/developr.htm): has the source of PicUtil, a program that reads and writes the files
 
 ## Samples
 
@@ -63,11 +58,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [TealPaint](http://www.tealpoint.com/softpnt.htm) for Palm OS
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
@@ -83,3 +78,5 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/TealPaint), CC0
 - <http://web.archive.org/web/2005/http://www.tealpoint.com/developr.htm>
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 441
+- <http://www.tealpoint.com/developr.htm>
+- <http://www.tealpoint.com/softpnt.htm>

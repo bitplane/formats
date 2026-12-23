@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["texture"]
 extensions: ["bntx"]
 mime_types: []
-platforms: ["Nintendo"]
-developers: []
+platforms: ["Nintendo Switch"]
+developers: ["Nintendo"]
 first_released: "2017"
 date_basis: "sourced"
 registry_ids:
@@ -16,33 +16,33 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["versions", "samples"]
 ---
 
 # Nintendo Switch BNTX
 
-No description yet.
+A container for textures in games for the Nintendo Switch. One file can hold many textures.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins with `BNTX` and four zero bytes. The extension is `.bntx`.
 
 ## Versions and variants
 
-None recorded yet.
+The description below is for version 4.1.0 of Nintendo's library. Others were not found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| BNTX-Extractor | decodes the picture |
+| [BNTX-Extractor](https://github.com/aboood40091/BNTX-Extractor) (Python) | takes the textures out |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://epd.zeldamods.org/wiki/Bntx>
+- [Bntx](https://epd.zeldamods.org/wiki/Bntx), EPD Wiki
 
 ## Samples
 
@@ -54,17 +54,21 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Nintendo 3DS CTPK, BFLIM and BCLIM](../n/nintendo-3ds-ctpk-bflim-bclim.md): textures on an older console
+- [DDS](../d/directdraw-surface.md): textures on PCs
 
 ## Technical specification
 
-Not written yet.
+From the EPD Wiki, for version 4.1.0. A header of 32 bytes comes first. Then a block marked `NX  ` gives the number of textures, a list of where each one is described, and a table of their names.
+
+Each texture is described in a block marked `BRTI`. It has the size, the format, the number of smaller copies and the place of the pixels. The pixels are in the order that the console's graphics chip uses, and must be put in rows before they can be shown.
 
 ## Open questions and notes
 
-None recorded yet.
+- The date is the year in which the console came out.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Nintendo_Switch>
 - <https://github.com/aboood40091/BNTX-Extractor>
+- <https://epd.zeldamods.org/wiki/Bntx>

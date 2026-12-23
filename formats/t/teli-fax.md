@@ -16,13 +16,13 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "samples", "reverse engineering"]
 ---
 
 # Teli Fax
 
-No description yet.
+A fax format known only from XnView, which lists it as "Teli Fax". The extension suggests modified Huffman packing, but this was not confirmed.
 
 ## How to recognise it
 
@@ -30,7 +30,7 @@ Not recorded yet.
 
 ## Versions and variants
 
-None recorded yet.
+Not known.
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://www.xnview.com/en/nconvert/>
+None found. [NConvert's page](https://www.xnview.com/en/nconvert/) only gives the name.
 
 ## Samples
 
@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
@@ -62,8 +62,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- PNGCrushCS's TeliFax entry uses a made-up "TF" header
-- not credited
+- PNGCrushCS has a "TeliFax" format too, with a header that starts with `TF`. No other source has this header.
 
 ## Sources
 

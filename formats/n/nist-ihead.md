@@ -1,13 +1,13 @@
 ---
 id: nist-ihead
 name: "NIST IHead"
-also_known_as: []
+also_known_as: ["IHDR"]
 kinds: ["raster"]
 extensions: ["pct"]
 mime_types: []
 platforms: []
 developers: ["National Institute of Standards and Technology"]
-first_released: "<=1991"
+first_released: "1990"
 date_basis: "sourced"
 registry_ids:
   just_solve: "NIST IHead"
@@ -16,56 +16,38 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # NIST IHead
 
-NIST IHead format (sometimes called IHDR) is a raster graphics format associated with some image databases published by NIST (National Institute of Standards and Technology). The databases are not generally available for free, but some sample files are.
-
-IHead is not a very complex format, and it seems to be adequately documented. But it is still confusing, because every NIST database uses a different variant of it, and because everything associated with these databases seems to have multiple names.
-
-The image may uncompressed, or use one of many compression algorithms. Compression code 0 means uncompressed, 2 is [CCITT Group 4](../c/ccitt-group-4.md), and 6 is modified [Lossless JPEG](../l/lossless-jpeg.md).
+Scanned pages and fingerprints in the databases of the American National Institute of Standards and Technology (NIST). It was made at NIST for sending such pictures between different computers.
 
 ## How to recognise it
 
-Some or all files begin with ASCII "`288`", followed by five `0x00` bytes. This is a decimal representation of the header size.
+Begins with the text `288` and five zero bytes. This is the length of the header, written as text. The wiki gives the extension `.pct`.
 
 ## Versions and variants
 
-None recorded yet.
+There are no version numbers. According to the ArchiveTeam wiki, each NIST database uses the format in a slightly different way.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| NIST NBIS image library (C, public domain) | decodes the picture: ReadBinaryRaster and ReadIheadRaster load an IHead file into memory |
-| XnView | named in its format list, depth unknown |
+| [NBIS](https://github.com/lessandro/nbis) (C, NIST) | the owner's own library; reads and writes |
+| XnView | in its format list |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- The NIST databases and samples may include software (C source code) to read the format used in that database. For example, [prints4.tar.Z](ftp://sequoyah.ncsl.nist.gov/pub/databases/data/prints4.tar.Z) includes an ihdr2sun.c file to convert to [Sun Raster](../s/sun-raster.md) format.
+PNGCrushCS has an entry with this name, but it reads an invented header and not real files.
 
 ## Documentation
 
-- Notes: Users' guide to NIST Special Database 2, section 2.2
-
-### More links
-
-- [NIST Special Database 4](http://www.nist.gov/srd/nistsd4.cfm)
-  - [prints4.txt](ftp://sequoyah.ncsl.nist.gov/pub/databases/data/prints4.txt) - Information about NIST Special Database 4 - Fingerprint Samples
-- [NIST Special Database 14](http://www.nist.gov/srd/nistsd14.cfm)
-  - [prints14.txt](ftp://sequoyah.ncsl.nist.gov/pub/databases/data/prints14.txt) - Information about Image Samples from NIST Special Database 14
-- [NIST Imaging Database 2 - Structured Forms Database Users' Guide (NIST Special Database 2)](http://www.nist.gov/srd/upload/nistsp2.pdf), §2.2: Image File Format
-- [NIST Imaging Database 4 - Fingerprint Database (NIST Special Database 4)](http://www.nist.gov/srd/upload/Spec-db-4-2.pdf)
-- [NIST Imaging Database 2 - Structured Forms Database Users' Guide (NIST Special Database 6)](http://www.nist.gov/srd/upload/Spec-db-6.pdf)
+- [Users' guide to NIST Special Database 2](https://www.nist.gov/system/files/documents/srd/nistsp2.pdf): section 2.2 has the layout
+- [ihead.h](https://raw.githubusercontent.com/lessandro/nbis/master/imgtools/include/ihead.h), in NIST's own source code
+- [NIST Special Database 4](https://www.nist.gov/srd/nist-special-database-4), fingerprints
 
 ## Samples
 
@@ -77,22 +59,37 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [CCITT Group 4](../c/ccitt-group-4.md), [Lossless JPEG](../l/lossless-jpeg.md): used for packing
+- [Sun raster](../s/sun-raster.md): NIST's samples come with a program that converts to it
 
 ## Technical specification
 
-Not written yet.
+The file begins with 8 bytes for the length of the header (288). The header has only text, in fields of fixed length:
+
+| Field | Length |
+|---|---|
+| name or remark | 80 |
+| date | 26 |
+| width, height, bits per pixel, dots per inch | 8 each |
+| kind of packing, packed length | 8 each |
+| row length is a multiple of, unit size | 8 each |
+| order of bits, order of bytes | 1 each |
+| first column, value of white | 8 each |
+| signed or not, by rows or columns, from top or bottom, from left or right | 1 each |
+| file from which it was cut | 80 |
+| place in that file | 8 and 8 |
+
+The kinds of packing are 0 none, 1 fax Group 3, 2 fax Group 4, 5 run lengths, 6 lossless JPEG and 7 WSQ, a method for fingerprints.
 
 ## Open questions and notes
 
-- PNGCrushCS's NistIHead entry uses a made-up "NIST" header
-- not credited
+- NIST's old FTP server (`sequoyah.ncsl.nist.gov`) has the samples that the wiki names. FTP links were not checked.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/NIST_IHead>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/NIST_IHead), CC0
 - <https://raw.githubusercontent.com/lessandro/nbis/master/imgtools/src/lib/image/readihdr.c>
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 290
 - <http://www.nist.gov/srd/upload/nistsp2.pdf>
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/NistIHead`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/NistIHead)
+- Date: <https://raw.githubusercontent.com/lessandro/nbis/master/imgtools/include/ihead.h> (the file is dated 8 February 1990)

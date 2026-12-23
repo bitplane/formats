@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["specification", "samples"]
 ---
 
 # TeXnicard image mask
@@ -30,13 +30,13 @@ Not recorded yet.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| farbfeldutil / TeXnicard | separate converter |
+| farbfeldutil / TeXnicard | the original programs; not looked into |
 
 This comes from an independent secondary source. No files have been opened to test it.
 
@@ -49,7 +49,7 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-None found yet.
+None found that could be read. The project's own site (zzo38computer.org) did not answer.
 
 ## Samples
 
@@ -61,7 +61,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 

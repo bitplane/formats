@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["ipf"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["TechnoBrain"]
 first_released: "~1996"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,33 +16,33 @@ registry_ids:
   loc: []
   dexvert: ["technoBrainIPF"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # TechnoBrain IPF
 
-No description yet.
+A picture format used in games by TechnoBrain. GARbro gives its name as "Inteligent Picture Format".
 
 ## How to recognise it
 
-Names other tools give it: `image:TechnoBrain.IpfFormat`.
+Files start with `RIFF` and have `IPF fmt ` at 8.
 
 ## Versions and variants
 
-None recorded yet.
+Pictures can be packed or not, and may have a palette.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| GARbro | decodes the picture: its source unpacks the pixels |
+| GARbro | reads; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [GARbro: `ImageIPF.cs`](https://github.com/morkt/GARbro/blob/master/ArcFormats/TechnoBrain/ImageIPF.cs)
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+Low byte first. The parts are `fmt `, `pal ` and `bmp `. The `bmp ` part has the width, the height, a position and a byte that says whether the pixels are packed. Each pixel has one byte. Packed data has three kinds of command: repeat a byte, copy earlier pixels, or a single pixel stored as its value plus 16. The palette leaves out colours that are not used.
 
 ## Open questions and notes
 
@@ -67,4 +67,4 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- `sources/p3/garbro/repo/out/TechnoBrain_ImageIPF.cs` (survey file; public link needed) (github.com/morkt/GARbro)
+- [GARbro: `ImageIPF.cs`](https://github.com/morkt/GARbro/blob/master/ArcFormats/TechnoBrain/ImageIPF.cs)

@@ -6,7 +6,7 @@ kinds: ["vector"]
 extensions: ["tcw"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["IMSI"]
 first_released: "~1994"
 date_basis: "estimate, with a sourced limit of >=1986"
 registry_ids:
@@ -16,21 +16,26 @@ registry_ids:
   loc: []
   dexvert: ["turboCADDrawing"]
 opened_by: "AI-written decoder only"
-status: draft
-needs: ["date", "versions", "specification", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "reverse engineering"]
 ---
 
 # TCW (TurboCAD Windows)
 
-No description yet.
+A drawing from TurboCAD for Windows, a program for technical drawings.
 
 ## How to recognise it
 
-Names other tools give it: `TurboCAD drawing`, `KeyCAD Deluxe for Windows drawing`, `KeyCAD Deluxe for Windows symbol`.
+| Version | Start of the file |
+|---|---|
+| 1 | `TurboCAD` |
+| 3 | `D0 CF 11 E0 A1 B1 1A E1` (an OLE2 file) |
+
+From TrID.
 
 ## Versions and variants
 
-None recorded yet.
+The layout changed between versions 1 and 3; see above. KeyCAD Deluxe for Windows uses the same kind of OLE2 file, with the extension `.kcw`.
 
 ## What opens it
 
@@ -42,7 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+None found.
 
 ## Samples
 
@@ -50,13 +55,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-- TurboCAD Designer 1.0 (1994); Windows 16-bit; full program
-- Where: TurboCAD Designer 1.0 is on archive.org; the program is still sold
-- Exports: DXF and DWG, also in batches
+- [TurboCAD Designer 1.0](https://archive.org/details/tcw-1-designr) (1994) for Windows, on archive.org
+
+TurboCAD is still sold. It saves drawings as DXF and DWG, [also many at a time](https://help.imsidesign.com/?p=63715).
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
@@ -72,3 +77,4 @@ None recorded yet.
 - [dexvert: `bin/vibe2svg/turboCADDrawing/turboCADDrawing.py`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2svg/turboCADDrawing/turboCADDrawing.py)
 - <https://archive.org/details/tcw-1-designr>
 - <https://help.imsidesign.com/?p=63715>
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html)

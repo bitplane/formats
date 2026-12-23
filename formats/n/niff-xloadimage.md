@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["niff"]
 mime_types: []
-platforms: ["Windows"]
-developers: []
+platforms: ["Unix", "X Window System"]
+developers: ["Jim Frost"]
 first_released: "<=1991"
 date_basis: "sourced"
 registry_ids:
@@ -16,41 +16,33 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
+status: researched
 needs: ["versions", "specification", "samples"]
 ---
 
 # NIFF (xloadimage)
 
-NIFF (Native Image File Format) is the native image format of the xloadimage image viewer and toolkit for X-Windows.
+The own format of xloadimage, a program for Unix by Jim Frost that shows pictures in the X Window System. Its name means Native Image File Format.
 
 ## How to recognise it
 
-Files begin with the ASCII signature "`NIFF`".
+Begins with the text `NIFF`.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded. Version 4.1 of xloadimage is in the archive below.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| xloadimage (open source) | decodes the picture: the format is its own; the wiki gives the command to make a PBM |
+| xloadimage (open source) | reads and writes. `xloadimage example.niff -dump pbm example.pnm` makes a PBM file; it may need a running X display |
 
-This comes from an independent secondary source. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [xloadimage.4.1.tgz](http://ibiblio.org/pub/linux/apps/graphics/viewers/X/xloadimage.4.1.tgz)
+This comes from the program's own website and the ArchiveTeam wiki. No files have been opened to test it.
 
 ## Documentation
 
-### More links
-
-- [2008 archive of xloadimage website](https://web.archive.org/web/20081120124546/http://www.frostbytes.com/~jimf/xloadimage.html)
+- [xloadimage's website](https://web.archive.org/web/20081120124546/http://www.frostbytes.com/~jimf/xloadimage.html) (archived copy)
 
 ## Samples
 
@@ -58,23 +50,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [xloadimage.4.1.tgz](http://ibiblio.org/pub/linux/apps/graphics/viewers/X/xloadimage.4.1.tgz), the program with its source code
 
 ## Related formats
 
-None recorded yet.
+- Not related to [NIFF of the US Navy](../n/niff-navy-image-file-format.md)
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Examples
-
-To convert a NIFF image:
- xloadimage example.niff -dump pbm example.pnm
-Note that xloadimage may refuse to run if an X display is not available.
+Not written. The layout is in xloadimage's source code. No copy of that code was found that can be read without downloading the package.
 
 ## Open questions and notes
 
@@ -84,3 +68,4 @@ None recorded yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/NIFF_(xloadimage)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/NIFF_(xloadimage)), CC0
+- <https://web.archive.org/web/20081120124546/http://www.frostbytes.com/~jimf/xloadimage.html>

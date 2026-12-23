@@ -16,33 +16,33 @@ registry_ids:
   loc: []
   dexvert: ["tandyvisionImage"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # Tandyvision image
 
-No description yet.
+A picture with 256 colours in the same layout as Tandyvision video files.
 
 ## How to recognise it
 
-Names other tools give it: `Tandyvisionn Image`.
+Files start with `56 AA`, the same as Tandyvision video (`.vid`).
 
 ## Versions and variants
 
-None recorded yet.
+The video files have the same header and hold many pictures instead of one.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| na_eofdec | decodes the picture: its source reads the palette and plain 8-bit pixels |
+| na_eofdec | reads the video files; dexvert uses it for the pictures too |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [MultimediaWiki: Tandyvision video](https://wiki.multimedia.cx/index.php/Tandyvision_video): the layout
 
 ## Samples
 
@@ -54,11 +54,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+Low byte first. The width is at 12 and the height at 14. The palette starts at 18 with 256 colours of three bytes each. The pixels follow, one byte each, with no packing.
 
 ## Open questions and notes
 
@@ -67,4 +67,5 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- `sources/p3/nihav/na_eofdec-0.1.5/src/input/decoders/tandyvid.rs` (survey file; public link needed)
+- [na_eofdec 0.1.5](https://nihav.org/eofdec.html), file `src/input/decoders/tandyvid.rs`
+- <https://wiki.multimedia.cx/index.php/Tandyvision_video>

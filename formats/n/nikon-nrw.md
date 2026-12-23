@@ -1,12 +1,12 @@
 ---
 id: nikon-nrw
 name: "Nikon NRW"
-also_known_as: []
+also_known_as: ["Nikon RAW 2"]
 kinds: ["camera raw"]
 extensions: ["nrw"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Nikon"]
 first_released: "2008"
 date_basis: "sourced"
 registry_ids:
@@ -16,34 +16,39 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "library"
-status: draft
-needs: ["versions", "specification", "samples"]
+status: researched
+needs: ["samples"]
 ---
 
 # Nikon NRW
 
-No description yet.
+Raw photos from some of Nikon's compact cameras, beginning with the Coolpix P6000 in 2008.
 
 ## How to recognise it
 
-Not recorded yet.
+It is a TIFF file, like [NEF](../n/nikon-nef.md). The extension is `.nrw`. LibRaw looks for the text `NRW ` in Nikon's own notes inside the file.
 
 ## Versions and variants
 
-None recorded yet.
+None are recorded. LibRaw names the Coolpix P6000, P7000, P7100, B700 and P1000 as cameras that write it.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| ImageMagick | reads, with conditions |
-| LibRaw | decodes the picture |
+| LibRaw | decodes the pictures |
+| ImageMagick | reads, with LibRaw or another program |
+| ExifTool | reads and changes the notes, not the pixels |
+| Windows, Mac OS X | with an extra package from the time of the P6000, according to Wikipedia |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/Nikon_Coolpix_P6000>
+None found from Nikon.
+
+- [Nikon tags](https://exiftool.org/TagNames/Nikon.html), ExifTool
+- [Wikipedia: Nikon Coolpix P6000](https://en.wikipedia.org/wiki/Nikon_Coolpix_P6000)
 
 ## Samples
 
@@ -55,11 +60,12 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Nikon NEF](../n/nikon-nef.md): the format of the larger cameras
+- [TIFF](../t/tiff.md): the file around it
 
 ## Technical specification
 
-Not written yet.
+A TIFF file with the raw data and Nikon's own notes. LibRaw reads the colour balance from a place of its own in these files, which differs between the P6000 and later cameras.
 
 ## Open questions and notes
 
@@ -70,3 +76,5 @@ Not written yet.
 - Date: <https://en.wikipedia.org/wiki/Nikon_Coolpix_P6000>
 - [libraw](https://github.com/LibRaw/LibRaw)
 - <https://pillow.readthedocs.io/en/latest/handbook/third-party-plugins.html>
+- [LibRaw: `nikon.cpp`](https://github.com/LibRaw/LibRaw/blob/2dba47617082c23ac149d4840457c468f0f5e632/src/metadata/nikon.cpp)
+- [ExifTool](https://exiftool.org/)

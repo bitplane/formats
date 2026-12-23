@@ -16,8 +16,8 @@ registry_ids:
   loc: ["fdd000179", "fdd000180"]
   dexvert: ["tga"]
 opened_by: "library"
-status: draft
-needs: ["versions"]
+status: researched
+needs: []
 ---
 
 # TGA
@@ -38,12 +38,12 @@ Names other tools give it: `Truevision TGA`, `Targa image data`, `image/x-tga`, 
 
 ## Versions and variants
 
-As PRONOM lists them:
-
-| Name | Version | PRONOM |
+| Version | Date | What changed |
 |---|---|---|
-| Truevision TGA Bitmap | 1.0 | [x-fmt/367](https://pronom.nationalarchives.gov.uk/x-fmt/367) |
-| Truevision TGA Bitmap | 2.0 | [fmt/402](https://pronom.nationalarchives.gov.uk/fmt/402) |
+| 1.0 | 1984 | first version: [x-fmt/367](https://pronom.nationalarchives.gov.uk/x-fmt/367) |
+| 2.0 | September 1989 | extra data and a signature at the end: [fmt/402](https://pronom.nationalarchives.gov.uk/fmt/402) |
+
+The kinds `.icb`, `.vda` and `.vst` are described below.
 
 ## What opens it
 
@@ -53,8 +53,8 @@ As PRONOM lists them:
 | ImageMagick | reads and writes |
 | image-rs | reads and writes |
 | deark | decodes the picture |
-| netpbm tgatoppm | decodes the picture |
-| GDAL | decodes the picture |
+| netpbm tgatoppm | reads; `pamtotga` writes |
+| GDAL | reads |
 | ffmpeg | decodes the picture |
 | OIIO | decodes the picture |
 | wuimg | decodes the picture |
@@ -84,14 +84,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 TGA is widely supported. Software listed here has been semi-arbitrarily selected.
-- [Netpbm](https://fileformats.archiveteam.org/wiki/Netpbm): pamtotga, tgatoppm
-- [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick)
-- [FFmpeg](https://fileformats.archiveteam.org/wiki/FFmpeg)
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
 - [Libtga](http://tgalib.sourceforge.net/)
-- [deark](https://entropymine.com/deark/)
 - [abydos](http://snisurset.net/code/abydos/)
-- [GIMP](https://fileformats.archiveteam.org/wiki/GIMP)
 
 ## Documentation
 
@@ -122,7 +116,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Lumena PIX/BPX](../l/lumena-pix-bpx.md): a variant
 
 ## Technical specification
 

@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["gra"]
 mime_types: []
-platforms: ["DOS games (Primal Rage, Pocahontas)"]
-developers: []
+platforms: ["DOS"]
+developers: ["Teeny Weeny Games"]
 first_released: "~1995"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,21 +16,21 @@ registry_ids:
   loc: []
   dexvert: ["teenyWeenyGamesGraphic"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "specification", "samples", "reverse engineering"]
 ---
 
 # Teeny Weeny Games graphics
 
-No description yet.
+Pictures from games by Teeny Weeny Games, such as Pocahontas and Primal Rage.
 
 ## How to recognise it
 
-Not recorded yet.
+Files start with `02 00 34 33`. From TrID.
 
 ## Versions and variants
 
-None recorded yet.
+None recorded.
 
 ## What opens it
 
@@ -44,29 +44,25 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
-- TrID's definition was made from 128 files
+None recorded yet.
 
 ## Original software
 
-- Pocahontas (1995); DOS; game; the format owner's own
-- Where: the DOS game Pocahontas is on archive.org
+- [Pocahontas](https://archive.org/details/pocahontas-dos) (1995), a DOS game on archive.org
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
 Not written yet.
 
 ## Open questions and notes
-
-- begins 02 00 "43"
-- used in Pocahontas and Primal Rage
 
 ## Sources
 

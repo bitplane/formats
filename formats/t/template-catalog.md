@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["tct"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Spinnaker"]
 first_released: "~1992"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Template Catalog (Spinnaker .TCT)
@@ -32,7 +32,7 @@ Files begin with ASCII "`CAT `", and have "`TPLTFORM`" at offset 8.
 
 ## Versions and variants
 
-None recorded yet.
+Only one version is known. [Picture Catalog](../p/picture-catalog.md) is nearly the same format for clip art.
 
 ## What opens it
 
@@ -42,15 +42,9 @@ None recorded yet.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [deark](https://entropymine.com/deark/)
-
 ## Documentation
 
-None found yet.
+The layout comes from deark.
 
 ## Samples
 
@@ -65,11 +59,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Picture Catalog](../p/picture-catalog.md): the same layout
 
 ## Technical specification
 
-Not written yet.
+The file is built like an IFF file, but with the low byte first. Each small picture has its own group of parts: `INFO`, `PATH`, `FNAM` with the file name, and `DIB `, which is a Windows bitmap without the file header. From [deark: `modules/iff.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/iff.c).
 
 ## Open questions and notes
 

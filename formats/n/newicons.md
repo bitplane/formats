@@ -1,12 +1,12 @@
 ---
 id: newicons
 name: "NewIcons"
-also_known_as: []
+also_known_as: ["NewIcon"]
 kinds: ["icon or cursor"]
 extensions: ["info"]
 mime_types: []
 platforms: ["Amiga"]
-developers: []
+developers: ["Eric Sauvageau", "Phil Vedovatti"]
 first_released: "~1996"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,57 +16,37 @@ registry_ids:
   loc: []
   dexvert: ["newIcon"]
 opened_by: "library"
-status: draft
-needs: ["date", "versions"]
+status: researched
+needs: ["date"]
 ---
 
 # NewIcons
 
-NewIcons (or NewIcon) is an icon file format associated with the NewIcons software for Amiga computers. NewIcons is a popular third-party utility that adds support for higher-quality icons.
-
-The standard size for NewIcons images is 36×40 pixels, though other sizes are common. They can have up to about 255 colors. Unlike the original icon format, the colors are not determined by the user's chosen color scheme.
-
-See [Amiga Workbench icon](../a/amiga-workbench-icon.md) for more information about Amiga icons.
+Icons for Amiga computers with more colours than the system's own. They come with the program NewIcons by Eric Sauvageau and Phil Vedovatti. The picture is hidden as text in an ordinary [Amiga icon](../a/amiga-workbench-icon.md).
 
 ## How to recognise it
 
-As with all the Amiga Workbench icon formats, files begin with bytes `0xE3 0x10`.
-
-The ASCII string "`*** DON'T EDIT THE FOLLOWING LINES!! ***`" appears somewhere in the file.
-
-Make sure the file is not actually in [GlowIcons](../g/glowicons.md) format.
+Begins with `E3 10`, like every Amiga icon. Somewhere in the file there is the text `*** DON'T EDIT THE FOLLOWING LINES!! ***`. A file may also have newer parts of the [GlowIcons](../g/glowicons.md) kind.
 
 Names other tools give it: `Amiga NewIcon`, `deark: amigaicon (Amiga Workbench Icon, NewIcons)`.
 
 ## Versions and variants
 
-None recorded yet.
+No versions of the format itself were found. The program is mentioned in a magazine in May 1995, and version 4 in 1997. Version 4.6 is from June 1999.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
+| deark | decodes the icons |
 | Pillow plugin (third party) | reads |
-| deark | decodes the picture |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [NewIcons46.lha](http://aminet.net/package/util/wb/NewIcons46): The NewIcons software
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) - Supports some but not all NewIcons files
-- [deark](https://entropymine.com/deark/)
-
 ## Documentation
 
-- <http://www.evillabs.net/index.php/Amiga_Icon_Formats>
-
-### More links
-
-- [Wikipedia article](https://en.wikipedia.org/wiki/NewIcons)
+- [Amiga Icon Formats](http://www.evillabs.net/index.php/Amiga_Icon_Formats), by Dirk Stöcker, 2002: the layout
+- [Wikipedia: NewIcons](https://en.wikipedia.org/wiki/NewIcons)
 
 ## Samples
 
@@ -76,32 +56,34 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [NewIcons 4.6](https://aminet.net/package/util/wb/NewIcons46), on Aminet
 
 ## Related formats
 
-None recorded yet.
+- [Amiga Workbench icon](../a/amiga-workbench-icon.md): the file around it
+- [GlowIcons](../g/glowicons.md): the later format of AmigaOS 3.5
 
 ## Technical specification
 
-Not written yet.
+The file is an ordinary icon, often with a small empty picture. Amiga icons can carry lines of text called tool types, and NewIcons uses them for the real picture. One line has a single space, the next has the warning text, and then come lines that begin with `IM1=` for the first picture and `IM2=` for the second.
 
-What the ArchiveTeam wiki says:
+The first line has, after `IM1=`:
 
-### Format
+- `B` for a see-through background or `C` for none
+- the width and the height, each plus 33 and written as one character, so 93 is the most
+- the number of colours, in two characters
 
-A NewIcons file is (more or less) a valid [original format](https://fileformats.archiveteam.org/wiki/Amiga_Workbench_icon) icon file. It contains an icon (or a pair of icons) in the old format, which will be displayed by applications that don't support NewIcons format. For some reason, in practice this icon is often a blank 5×5 8-color image.
-
-Icon files can contain a table of strings called "ToolTypes". NewIcons abuses this data structure by storing the actual image data in it. Locating the ToolTypes table is nontrivial.
-
-In a NewIcons file, one of the strings in the table (usually the first one) is a single space: "` `". The next string is the message "`*** DON'T EDIT THE FOLLOWING LINES!! ***`". Later strings contain the NewIcons data, which includes the image dimensions, and the palette and pixel data.
+Then the palette follows, 8 bits each for red, green and blue. The next lines have the pixels, with as many bits as the number of colours needs. A character holds 7 bits. The bytes `D1` to `FF` stand for 1 to 47 groups of seven zero bits. Every line is packed by itself and has at most 127 characters.
 
 ## Open questions and notes
 
-None recorded yet.
+- The first date is not certain. Wikipedia lists an article about NewIcons in the French magazine AmigaNews of May 1995, so the format is probably from 1995 or before.
 
 ## Sources
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/NewIcons), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 21
+- <http://www.evillabs.net/index.php/Amiga_Icon_Formats>
+- <https://en.wikipedia.org/wiki/NewIcons>
+- <https://aminet.net/package/util/wb/NewIcons46>

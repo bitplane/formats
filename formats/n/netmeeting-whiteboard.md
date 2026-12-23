@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["document, catalogue or container"]
 extensions: ["nmw"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Microsoft"]
 first_released: "2001?"
 date_basis: "sourced"
 registry_ids:
@@ -16,19 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["versions", "specification", "samples", "reverse engineering"]
 ---
 
 # NetMeeting Whiteboard
 
-NetMeeting Whiteboard is Microsoft's own "new" whiteboard format.
-
-It's a hybrid between vector and raster graphics and document formats (a specific feature is you could create such a file with multiple pages)
+Drawings from the shared whiteboard in Microsoft NetMeeting, a Windows program for video calls. A file can have several pages, with both drawn shapes and pictures.
 
 ## How to recognise it
 
-NMW files start with `Microsoft NetMeeting Whiteboard`
+Begins with the text `Microsoft NetMeeting Whiteboard`. The extension is `.nmw`.
 
 ## Versions and variants
 
@@ -36,23 +34,15 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
-
 | Program | What it does |
 |---|---|
-| NetMeeting (wb32.exe) | original program |
+| Microsoft NetMeeting | the original program (`wb32.exe`) |
 
-This comes from an independent secondary source. No files have been opened to test it.
-
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- Microsoft NetMeeting 3.01 (on XP, based on the EXE's metadata)
+No other program that opens it was found.
 
 ## Documentation
 
-- Notes: ITU-T T.126 covers the protocol; the file layout was not found
+None found for the file. [ITU-T T.126](https://www.itu.int/rec/T-REC-T.126) describes how whiteboards talk to each other during a call. It does not describe the file.
 
 ## Samples
 
@@ -60,8 +50,7 @@ None recorded yet.
 
 ## Original software
 
-- NetMeeting 2.0 beta; Windows 32-bit; beta
-- Where: Microsoft Netmeeting 2.0 (A few betas) on archive.org
+- [NetMeeting 2.0, several beta versions](https://archive.org/details/MSNetmeeting2Betas), on archive.org. Whether these save `.nmw` files is not known, since the wiki names version 3.01.
 
 ## Related formats
 
@@ -69,11 +58,11 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Not known.
 
 ## Open questions and notes
 
-None recorded yet.
+- NetMeeting came out in 1996. The wiki gives 2001 as the likely date of this file format.
 
 ## Sources
 

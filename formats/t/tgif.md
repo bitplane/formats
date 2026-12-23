@@ -3,10 +3,10 @@ id: tgif
 name: "Tgif"
 also_known_as: []
 kinds: ["vector"]
-extensions: ["obj"]
+extensions: ["obj", "sym"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Unix"]
+developers: ["William Chia-Wei Cheng"]
 first_released: "1990"
 date_basis: "sourced"
 registry_ids:
@@ -16,21 +16,26 @@ registry_ids:
   loc: []
   dexvert: ["tgif"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Tgif
 
-No description yet.
+A drawing from tgif, a free drawing program for Unix.
 
 ## How to recognise it
 
-Names other tools give it: `application/x-tgif`.
+A text file. The first line starts with `%TGIF` and the version of the program. The next line starts with `state(`.
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | What it holds |
+|---|---|
+| `.obj` | a drawing |
+| `.sym` | a symbol for use in drawings |
+
+The second value on the `state` line is the version of the file.
 
 ## What opens it
 
@@ -42,7 +47,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/Tgif_(program)>
+- [Tgif File Format](http://bourbon.usc.edu/tgif/faq/format.html): by the author
+- The file `tgif.pl` in the program's source is the full description
 
 ## Samples
 
@@ -50,15 +56,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [tgif](http://bourbon.usc.edu/tgif/), still available with its source
 
 ## Related formats
 
-None recorded yet.
+None known.
 
 ## Technical specification
 
-Not written yet.
+The file is written in the notation of the Prolog language. Each object is a name with values in brackets and ends with a full stop. Examples are `page(…)` and `text(…)`.
 
 ## Open questions and notes
 
@@ -67,4 +73,4 @@ None recorded yet.
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Tgif_(program)>
-- `sources/p3/misc/tgif.html` (survey file; public link needed)
+- <http://bourbon.usc.edu/tgif/faq/format.html>

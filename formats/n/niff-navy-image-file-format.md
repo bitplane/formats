@@ -1,12 +1,12 @@
 ---
 id: niff-navy-image-file-format
 name: "NIFF (Navy Image File Format)"
-also_known_as: []
+also_known_as: ["CALS Raster Type 3"]
 kinds: ["raster"]
 extensions: ["nif", "ct3"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["United States Navy"]
 first_released: "~1992"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,19 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "nothing found"
-status: draft
+status: researched
 needs: ["date", "versions", "samples", "original software", "reverse engineering"]
 ---
 
 # NIFF (Navy Image File Format)
 
-NIFF (Navy Image File Format) is a raster image file format. It is incorporated into the [CALS raster](../c/cals-raster.md) standard as CALS Raster Type 3.
-
-NIFF images are uncompressed, or use [CCITT Group 4](../c/ccitt-group-4.md) compression. As of version 1, only bi-level images are supported.
+A format of the US Navy for scanned drawings and pages in black and white. It is a changed form of [TIFF](../t/tiff.md), and the American CALS standard for technical documents uses it as its raster type 3.
 
 ## How to recognise it
 
-Files begin with signature bytes `49 49 4E 31` (ASCII "`IIN1`").
+Begins with `49 49 4E 31` (the text `IIN1`). The wiki gives the extensions `.nif` and `.ct3`.
 
 ## Versions and variants
 
@@ -36,13 +34,11 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
+No program that opens it was found.
 
 ## Documentation
 
-- [MIL-PRF-28002C](http://www.navsea.navy.mil/nswc/carderock/tecinfsys/cal-std/doc/28002c.pdf) Appendix A
-
-- Notes: TIFF-like, uncompressed or Group 4; CALS raster type 3
+- MIL-PRF-28002C, appendix A. The [copy on the Navy's website](https://www.navsea.navy.mil/Portals/103/Documents/NSWC_Carderock/28002c.pdf) could not be read, because the site refuses automatic visits
 
 ## Samples
 
@@ -54,30 +50,18 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [TIFF](../t/tiff.md): nearly the same layout, with another header
+- [CALS raster](../c/cals-raster.md): the other kinds of the standard
+- [CCITT Group 4](../c/ccitt-group-4.md): the packing
 
 ## Technical specification
 
-Not written yet.
-
-What the ArchiveTeam wiki says:
-
-### Disambiguation
-
-Not to be confused with [Notation Interchange File Format](https://fileformats.archiveteam.org/wiki/Notation_Interchange_File_Format), a more common format named NIFF.
-
-### Format
-
-NIFF is a [TIFF](../t/tiff.md)-like format, but it has a different file header, and other differences.
+According to the wiki, the layout is like TIFF with a different file header and some other differences. The picture has one bit per pixel. It is not packed, or packed with fax Group 4. The standard itself was not read.
 
 ## Open questions and notes
 
-- the search listing for MIL-PRF-28002C says it covers NIFF as Type 3 raster data, appendix A
-- the page refused access, so this is not confirmed
-- Other work: PNGCrushCS open issue #941 (NIFF (Navy Image File Format, CALS Type 3))
+- Not the Notation Interchange File Format for music, which is also called NIFF.
 
 ## Sources
 
-- Date: no source
-- Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/NIFF_(Navy_Image_File_Format)), CC0
-- <https://www.navsea.navy.mil/Portals/103/Documents/NSWC_Carderock/28002c.pdf>
+- <https://fileformats.archiveteam.org/wiki/NIFF_%28Navy_Image_File_Format%29>

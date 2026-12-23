@@ -1,11 +1,11 @@
 ---
 id: nitrogen-fingers-paint
 name: "Nitrogen Fingers Paint"
-also_known_as: []
+also_known_as: ["NFP", "Paintutils image"]
 kinds: ["raster"]
 extensions: ["nfp"]
-mime_types: []
-platforms: []
+mime_types: ["image/paint"]
+platforms: ["ComputerCraft"]
 developers: []
 first_released: "~2012"
 date_basis: "unsourced estimate"
@@ -16,23 +16,21 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "samples"]
 ---
 
 # Nitrogen Fingers Paint
 
-Nitrogen Fingers Paint (NFP) is a simple [text](https://fileformats.archiveteam.org/wiki/text) file format used by [ComputerCraft](https://computercraft.cc) to store images.
-
-CraftOS's `paint` program allows for easy editing of these files with a GUI.
+Small pictures written as text, for the computers inside ComputerCraft, an addition to the game Minecraft. Each letter or digit is one pixel. ComputerCraft's own program `paint` makes them.
 
 ## How to recognise it
 
-Not recorded yet.
+A text file with the digits `0` to `9`, the small letters `a` to `f`, and spaces. There is no signature. The extension is `.nfp`.
 
 ## Versions and variants
 
-None recorded yet.
+None. The CraftOS standard describes it as version 1.0.0.
 
 ## What opens it
 
@@ -44,12 +42,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-### More links
-
-- [ComputerCraft:Tweaked's CraftOS paintutils Implementation (lua)](https://github.com/SquidDev-CC/CC-Tweaked/blob/66e42e0817484702d3be7ab880e60246097f7ecb/src/main/resources/data/computercraft/lua/rom/apis/paintutils.lua#L50)
-  - Note: Lua lists start at 1 so `2x-1` is used when generating the lookup table.
-- [ComputerCraft:Tweaked Wiki's Colour table](https://tweaked.cc/module/colors.html) (Paint/Blit column)
-- [CraftOS-Standards](https://github.com/oeed/CraftOS-Standards/blob/master/standards/4-paint.md) (Poorly documented)
+- [COS 4: Paintutils image](https://github.com/oeed/CraftOS-Standards/blob/master/standards/4-paint.md), CraftOS Standards
+- [paintutils](https://tweaked.cc/module/paintutils.html), CC: Tweaked
+- [colors](https://tweaked.cc/module/colors.html), CC: Tweaked: the colour table
 
 ## Samples
 
@@ -61,54 +56,24 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Nitrogen Fingers Text](../n/nitrogen-fingers-text.md): the same idea with letters and two colours for each place
 
 ## Technical specification
 
-Not written yet.
+Each character is a pixel and each line is a row. Lines may have different lengths. Any other character, mostly a space, is a see-through pixel.
 
-What the ArchiveTeam wiki says:
+| Code | Colour | Code | Colour |
+|---|---|---|---|
+| 0 | white | 8 | light grey |
+| 1 | orange | 9 | cyan |
+| 2 | magenta | a | purple |
+| 3 | light blue | b | blue |
+| 4 | yellow | c | brown |
+| 5 | lime | d | green |
+| 6 | pink | e | red |
+| 7 | grey | f | black |
 
-### Format
-
-An NFP file consists of a text file containing a [hex](https://en.wikipedia.org/wiki/hexadecimal) character for each pixel.
-
-Each pixel's character must be in the range <abbr title="0123456789abcdef">`0-f`</abbr> and be lowercase,
-any other characters (including capital <abbr title="ABCDEF">`A-F`</abbr>) are treated as fully transparent pixels.
-
-The newline (`\n`) character moves to the beginning of the next row.
-Due to the nature of this, it is possible to have rows of different length and therefore means that nonsquare images can be created.
-
-Whilst any unrecognised character is treated as a transparent pixel, it is recommended that a space be used.
-CraftOS's `paint` program automatically converts all transparent pixels to a space when saved.
-
-#### Colours
-
-To calculate a colour for a given value do `2x` and then treat it as a 24-bit RGB value (8 bits for each of red, green and blue).
-
-It is recommended that a lookup table be generated for performance.
-
-#### Pixel aspect ratio
-
-CraftOS's `paintutils` library (and therefore `paint`) uses character mode for displaying images, meaning one image "pixel" is a character cell.
-Character cells are at a 2:3 aspect ratio, 12×18 real pixels in size.
-
-### Example
-
-```
-        c␤
-   eeeeec␤
-  eeeeeee␤
- eeeeeeeee␤
-  ccccccc␤
-  c33cc5c␤
-  ccccc5c␤
-fffffffffff␤
-```
-
-| NFP | PNG | PNG (nonsquare) |
-|---|---|---|
-| ` ` `` | \|  | \|  |
+A pixel is drawn as one character of the screen, which is higher than it is wide (2:3).
 
 ## Open questions and notes
 
@@ -119,3 +84,4 @@ None recorded yet.
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Nitrogen_Fingers_Paint), CC0
 - <https://tweaked.cc/module/paintutils.html>
+- <https://github.com/oeed/CraftOS-Standards/blob/master/standards/4-paint.md>

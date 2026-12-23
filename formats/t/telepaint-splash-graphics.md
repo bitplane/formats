@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["ss", "st"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["LCS/Telegraphics"]
 first_released: "<=1988"
 date_basis: "sourced"
 registry_ids:
@@ -16,8 +16,8 @@ registry_ids:
   loc: []
   dexvert: ["telepaint"]
 opened_by: "nothing found"
-status: draft
-needs: ["versions", "specification", "reverse engineering"]
+status: researched
+needs: ["specification", "reverse engineering"]
 ---
 
 # TelePaint/Splash graphics
@@ -36,7 +36,12 @@ Names other tools give it: `Telepaint canvas/stamp bitmap`.
 
 ## Versions and variants
 
-None recorded yet.
+| Extension | What it holds |
+|---|---|
+| `.ss` | a whole picture |
+| `.st` | a stamp |
+
+TelePaint 3.0 and Splash use these. Earlier versions of TelePaint seem to have used other formats.
 
 ## What opens it
 
@@ -73,14 +78,13 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-- TelePaint 3.0 (1989); DOS; full program
-- Where: the converter TPCONVRT.EXE is also in dexvert's repository; TelePaint Version 3.0 on archive.org
-- Exports: TPCONVRT.EXE, included with TelePaint 3.0, converts to PCX
-- Remark: its own converter to PCX is there too
+- [TelePaint 3.0](https://archive.org/details/telepaint30) (1989) for DOS, on archive.org
+
+It comes with TPCONVRT.EXE, which turns the files into [PCX](../p/pcx.md).
 
 ## Related formats
 
-None recorded yet.
+- [PCX](../p/pcx.md): TelePaint's converter writes it
 
 ## Technical specification
 
@@ -93,8 +97,6 @@ What the ArchiveTeam wiki says:
 Not related to the video game Telepaint<http://telepaint.com/> by Acid Nerve.
 
 ## Open questions and notes
-
-- Other work: PNGCrushCS open issue #872 (TelePaint / Splash graphics (.ss, .st))
 
 ## Sources
 
