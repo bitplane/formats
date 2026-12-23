@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["planeMinimizingBitmap"]
 opened_by: "closed program only"
 status: researched
-needs: ["versions", "specification", "samples", "original software", "reverse engineering"]
+needs: ["versions", "specification", "samples", "reverse engineering"]
 ---
 
 # Plane Minimizing Bitmap (PMBC)
@@ -50,7 +50,7 @@ No open reader was found.
 
 ## Original software
 
-- [Imagemaster 1.60](https://aminet.net/package/gfx/edit/ImageMaster), the full program on seven disk images, from Aminet. Black Belt Systems made it free to use and pass on. Whether these disks include the PMBC module was not checked.
+- [Imagemaster 1.60](https://aminet.net/package/gfx/edit/ImageMaster), the full program on seven disk images, from Aminet. Black Belt Systems made it free to use and pass on. The PMBC module is on them: `rdpmbc` reads, `wrpmbc` writes, and the ARexx script `pmbc.rexx` (Ben Williams, revision 1.06, 27 February 1993) runs them from the program. They are inside `piarc.lzh`, which is cut in two: join `piarc.lzh.parta` from disk 6 and `piarc.lzh.partb` from disk 7
 - [More modules for it](https://aminet.net/package/gfx/edit/ImageMaster_Modules), by others, on the same terms
 
 ## Related formats
@@ -68,11 +68,13 @@ Not published. In December 1991 the maker called it proprietary, and not yet fin
 
 ## Open questions and notes
 
-None recorded yet.
+- `rdpmbc` and `wrpmbc` are small command-line programs of about 26 KB each. They pass the picture to and from Imagemaster through a pointer to a structure in memory (`-j`), so a test program could call them without the whole Imagemaster.
+- The program's own list of modules calls the format "PMBC exact file".
 
 ## Sources
 
 - Date: [AmigaOS wiki: PMBC](https://wiki.amigaos.net/wiki/PMBC_IFF_High-color_Image_Format), notice of 1 December 1991 says it is available now
 - <https://wiki.amigaos.net/wiki/PMBC_IFF_High-color_Image_Format>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Plane Minimizing Bitmap Compression bitmap)
+- The module and its script: `piarc.lzh` on the disks of Imagemaster 1.60, looked at 2026-12-23
 - Free release: [readme on Aminet](https://aminet.net/package/gfx/edit/ImageMaster), 2008
