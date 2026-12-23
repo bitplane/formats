@@ -57,6 +57,7 @@ None recorded yet.
 ## Related formats
 
 - [MacPaint](../m/macpaint.md): another black-and-white format from the early Macintosh
+- [HyperCard stack](../h/hypercard-stack.md): the file that the pictures come from
 
 ## Technical specification
 

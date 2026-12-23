@@ -52,6 +52,7 @@ None recorded yet.
 
 - [Harvard Graphics](../h/harvard-graphics.md): the main program
 - [Harvard Montage album](../h/harvard-montage-album.md): by the same makers
+- [Harvard Draw](../h/harvard-draw.md): the drawing program of the same makers
 
 ## Technical specification
 

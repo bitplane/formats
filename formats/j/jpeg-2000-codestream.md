@@ -4,7 +4,7 @@ name: "JPEG 2000 codestream"
 also_known_as: ["J2K", "J2C"]
 kinds: ["raster"]
 extensions: ["j2k", "j2c", "jpc"]
-mime_types: []
+mime_types: ["image/j2c"]
 platforms: []
 developers: []
 first_released: "2000"
@@ -118,3 +118,4 @@ A JPEG 2000 codestream uses a variant of [JPEG](../j/jpeg.md) format, with a nea
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 225
 - [ITU-T T.800 edition list](https://www.itu.int/rec/T-REC-T.800/en)
 - [OpenJPEG README](https://raw.githubusercontent.com/uclouvain/openjpeg/master/README.md)
+- [IANA: image/j2c](https://www.iana.org/assignments/media-types/image/j2c)

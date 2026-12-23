@@ -60,6 +60,7 @@ None recorded yet.
 
 - [Nintendo BTI](../n/nintendo-bti.md): one picture with the same pixels and another header
 - [Tex0](https://fileformats.archiveteam.org/wiki/Tex0), [BRRES](https://fileformats.archiveteam.org/wiki/Nintendo_Wii_BRRES): other Wii files with the same pixels
+- [Nintendo Wii BRRES and TEX0](../n/nintendo-wii-brres.md): textures inside resource files
 
 ## Technical specification
 

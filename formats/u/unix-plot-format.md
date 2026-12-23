@@ -64,6 +64,8 @@ None recorded yet.
 ## Related formats
 
 - [Plot 10](../p/plot-10.md): for screens by Tektronix, which `plot` could draw on
+- [GNU plotutils metafile](../g/gnu-plotutils-metafile.md): the format of the GNU programs
+- [Plan 9 plot](../p/plan-9-plot.md): the text form in Plan 9
 
 ## Technical specification
 

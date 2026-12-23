@@ -56,7 +56,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Ninell NAF](../n/ninell-naf-animation.md): the same for animations
 
 ## Technical specification
 

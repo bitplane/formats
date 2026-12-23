@@ -63,7 +63,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Pixelmator Pro document](../p/pixelmator-pro.md): another format with the extension `.pxd`
 
 ## Technical specification
 

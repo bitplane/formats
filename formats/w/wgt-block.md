@@ -57,6 +57,7 @@ None recorded yet.
 ## Related formats
 
 - [WGT Sprite](../w/wgt-sprite.md): the other picture format of the same library
+- [WGT Font](../w/wgt-font.md): from the same library
 
 ## Technical specification
 

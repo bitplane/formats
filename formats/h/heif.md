@@ -105,6 +105,7 @@ See also [MPEG-H](https://fileformats.archiveteam.org/wiki/MPEG-H).
 - [HEVC](https://fileformats.archiveteam.org/wiki/HEVC)
 - [MIAF](../m/miaf.md)
 - [BPG](../b/bpg.md)
+- [JPEG AI](../j/jpeg-ai.md): can use the same container
 
 ## Technical specification
 

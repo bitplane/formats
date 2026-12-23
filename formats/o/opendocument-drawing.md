@@ -68,6 +68,7 @@ None recorded yet.
 
 - `.otg` is a template, and `.fodg` is the drawing as one plain XML file
 - OpenDocument Image, `.odi`: another format in the family, for one picture
+- [OpenDocument Image](../o/opendocument-image.md): the member of the family for single pictures
 
 ## Technical specification
 

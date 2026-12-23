@@ -61,6 +61,7 @@ None recorded yet.
 ## Related formats
 
 - [Quake 2D graphic](../q/quake-2d-graphic.md), [Quake sprite](../q/quake-sprite.md): pictures from the same maker's games
+- [Daikatana WAL](../d/daikatana-wal.md): the form in Daikatana, with a palette in each file
 
 ## Technical specification
 

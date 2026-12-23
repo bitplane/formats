@@ -193,6 +193,7 @@ See also [Category:TIFF](https://fileformats.archiveteam.org/wiki/Category:TIFF)
 - Tag 50933 (ExtraCameraProfiles) points to [DNG camera profiles](https://fileformats.archiveteam.org/wiki/DNG_camera_profile).
 - [Raw camera formats](https://fileformats.archiveteam.org/wiki/Cameras_and_Digital_Image_Sensors) are often based on TIFF.
 - [IslandDraw](../i/islanddraw.md): a drawing program by the same makers
+- [BTIF bank image](../b/btif-bank-image.md): an extension for bank cheques
 
 ## Technical specification
 

@@ -3,8 +3,8 @@ id: jpeg-xr
 name: "JPEG XR"
 also_known_as: ["HD Photo", "Windows Media Photo"]
 kinds: ["raster"]
-extensions: ["jxr", "hdp", "wdp"]
-mime_types: ["image/vnd.ms-photo"]
+extensions: ["jxr", "hdp", "wdp", "jxra", "jxrs"]
+mime_types: ["image/vnd.ms-photo", "image/jxrA", "image/jxrS"]
 platforms: []
 developers: ["Microsoft", "Joint Photographic Experts Group"]
 first_released: "2006"
@@ -96,3 +96,5 @@ Not written yet.
 - [im: `config/delegates.xml.in`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/config/delegates.xml.in)
 - Date: <https://en.wikipedia.org/wiki/JPEG_XR>
 - [ITU-T T.832 edition list](https://www.itu.int/rec/T-REC-T.832/en)
+- [IANA: image/jxrA](https://www.iana.org/assignments/media-types/image/jxrA)
+- [IANA: image/jxrS](https://www.iana.org/assignments/media-types/image/jxrS)

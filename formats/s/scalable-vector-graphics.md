@@ -102,6 +102,7 @@ None recorded yet.
 ## Related formats
 
 - [PGML](../p/precision-graphics-markup-language.md): an earlier proposal to the W3C
+- [SVGB](../s/svgb.md): a binary form for Symbian phones
 
 ## Technical specification
 

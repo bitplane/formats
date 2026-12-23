@@ -62,6 +62,7 @@ None recorded yet.
 ## Related formats
 
 - [Apple IIGS 3200-colour](../a/apple-iigs-3200-colour.md) and [Apple Preferred](../a/apple-preferred.md): other formats for the same screen
+- [Paintworks animation](../p/paintworks-animation.md): starts with such a screen
 
 ## Technical specification
 

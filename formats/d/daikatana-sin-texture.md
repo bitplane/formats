@@ -60,6 +60,7 @@ None recorded yet.
 ## Related formats
 
 - [Quake 2 Texture](../q/quake-2-texture.md): the same kind of file for Quake II, with an outside palette
+- [Daikatana WAL](../d/daikatana-wal.md): the format of the game Daikatana
 
 ## Technical specification
 

@@ -66,6 +66,7 @@ None recorded yet.
 ## Related formats
 
 - [QTIF](../q/qtif.md): one still picture from QuickTime
+- [QuickTime VR object movie](../q/quicktime-vr-object.md): the other kind of QuickTime VR film
 
 ## Technical specification
 

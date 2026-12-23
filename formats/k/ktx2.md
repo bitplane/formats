@@ -4,7 +4,7 @@ name: "KTX2"
 also_known_as: ["KTX 2.0"]
 kinds: ["texture"]
 extensions: ["ktx2"]
-mime_types: []
+mime_types: ["image/ktx2"]
 platforms: []
 developers: ["Khronos Group"]
 first_released: "2021"
@@ -94,3 +94,4 @@ None recorded yet.
 - Date: <https://www.khronos.org/news/press/khronos-ktx-2-0-textures-enable-compact-visually-rich-gltf-3d-assets>
 - [gdal: `doc/source/drivers/raster/ktx2.rst`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/ktx2.rst)
 - [KTX 2.0 specification](https://registry.khronos.org/KTX/specs/2.0/ktxspec.v2.html)
+- [IANA: image/ktx2](https://www.iana.org/assignments/media-types/image/ktx2)

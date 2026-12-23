@@ -66,6 +66,8 @@ None found on archive.org by name.
 
 - [MSX BASIC graphics](../m/msx-basic-graphics.md): the same screen, not packed
 - Page-Maker, by the Brazilian company Nemesis, uses many of the same formats
+- [Page-Maker page (Nemesis)](../p/page-maker-nemesis.md): uses its files
+- [Aquarela sprites, fonts and patterns](../a/aquarela-sprite-font-pattern.md): another Brazilian drawing program
 
 ## Technical specification
 

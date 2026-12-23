@@ -56,7 +56,7 @@ The miftool notes name a theme that has such a file.
 
 ## Related formats
 
-None known.
+- [SVGB](../s/svgb.md): the icons inside
 
 ## Technical specification
 

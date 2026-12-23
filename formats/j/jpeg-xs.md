@@ -3,8 +3,8 @@ id: jpeg-xs
 name: "JPEG XS"
 also_known_as: ["ISO/IEC 21122"]
 kinds: ["raster"]
-extensions: ["jxs"]
-mime_types: []
+extensions: ["jxs", "jxsc", "jxsi", "jxss"]
+mime_types: ["image/jxs", "image/jxsc", "image/jxsi", "image/jxss"]
 platforms: []
 developers: ["Joint Photographic Experts Group"]
 first_released: "2019"
@@ -98,3 +98,7 @@ From the standard's table of contents, we surmise that there is a still image fi
 - <https://ffmpeg.org/general.html>
 - <https://jpeg.org/jpegxs/workplan.html>
 - <https://en.wikipedia.org/wiki/JPEG_XS>
+- [IANA: image/jxs](https://www.iana.org/assignments/media-types/image/jxs)
+- [IANA: image/jxsc](https://www.iana.org/assignments/media-types/image/jxsc)
+- [IANA: image/jxsi](https://www.iana.org/assignments/media-types/image/jxsi)
+- [IANA: image/jxss](https://www.iana.org/assignments/media-types/image/jxss)

@@ -55,7 +55,7 @@ No program that opens it was found.
 
 ## Related formats
 
-None recorded yet.
+- [Novastorm Media](../n/novastorm-media.md): the films and sounds of the game
 
 ## Technical specification
 

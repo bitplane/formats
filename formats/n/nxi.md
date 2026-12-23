@@ -60,6 +60,7 @@ None recorded yet.
 
 - `.sl2`: the same pixels behind a header of 128 bytes, without a palette, according to the SpecNext wiki
 - [ZX Spectrum screen](../s/scr-zx-spectrum.md): pictures of the old computer
+- [ZX Spectrum Next screenshot](../z/zx-spectrum-next-screenshot.md): the screens that the computer saves
 
 ## Technical specification
 

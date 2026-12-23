@@ -4,7 +4,7 @@ name: "DWG (AutoCAD Drawing)"
 also_known_as: []
 kinds: ["vector"]
 extensions: ["dwg", "dwt"]
-mime_types: []
+mime_types: ["image/vnd.dwg"]
 platforms: ["DOS", "Windows", "macOS", "Unix"]
 developers: ["Mike Riddle", "Autodesk"]
 first_released: "1982"
@@ -94,3 +94,4 @@ None recorded yet.
 - [Wikipedia: .dwg](https://en.wikipedia.org/wiki/.dwg)
 - [GNU LibreDWG](https://www.gnu.org/software/libredwg/)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (AutoCAD R1.0 Drawing)
+- [IANA: image/vnd.dwg](https://www.iana.org/assignments/media-types/image/vnd.dwg)

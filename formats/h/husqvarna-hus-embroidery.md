@@ -61,6 +61,7 @@ None found yet.
 ## Related formats
 
 - [Brother / Embrid PES](../b/brother-embrid-pes.md) and [Tajima DST embroidery](../t/tajima-dst-embroidery.md): embroidery formats of other makers
+- [VIP embroidery](../v/vip-embroidery.md): the format after it
 
 ## Technical specification
 

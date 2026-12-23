@@ -75,6 +75,7 @@ None recorded yet.
 Other WGT formats include:
 - [WGT Block](../w/wgt-block.md) (.blk)
 - [WGT Font](https://fileformats.archiveteam.org/wiki/WGT_Font) (.wfn)
+- [WGT Font](../w/wgt-font.md): from the same library
 
 ## Technical specification
 

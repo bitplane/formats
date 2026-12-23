@@ -88,6 +88,7 @@ Many programs write CGM. No single original program was found.
 ## Related formats
 
 - [SVG](../s/scalable-vector-graphics.md) and [DXF](../d/dxf-drawing-interchange-format.md): the formats that have mostly replaced it
+- [GKS metafile](../g/gks-metafile.md): from the standard before it
 
 ## Technical specification
 

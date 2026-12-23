@@ -10,9 +10,9 @@ developers: ["Web3D Consortium"]
 first_released: "2001"
 date_basis: "sourced"
 registry_ids:
-  just_solve: ""
-  pronom: []
-  wikidata: []
+  just_solve: "X3D"
+  pronom: ["fmt/579", "fmt/580", "fmt/581", "fmt/582"]
+  wikidata: ["Q930428"]
   loc: []
   dexvert: []
 opened_by: "open tool"
@@ -37,6 +37,8 @@ Files in the VRML-like form start with `#X3D V`. The XML form is an XML file; it
 | binary | `.x3db`, packed `.x3dbz` | `model/x3d+binary` |
 
 X3D followed VRML in 2001. Version 4.0 is from 2023. From [Wikipedia](https://en.wikipedia.org/wiki/X3D).
+
+PRONOM has a number for each version: fmt/579 (3.0), fmt/580 (3.1), fmt/581 (3.2) and fmt/582 (3.3).
 
 ## What opens it
 

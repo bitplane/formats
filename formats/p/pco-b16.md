@@ -4,7 +4,7 @@ name: "PCO B16"
 also_known_as: []
 kinds: ["scientific or geospatial"]
 extensions: ["b16"]
-mime_types: []
+mime_types: ["image/vnd.pco.b16"]
 platforms: []
 developers: ["PCO"]
 first_released: "~1995"
@@ -84,3 +84,4 @@ After the four characters `PCO-` come 32-bit integers: file size, header length,
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 317
 - <http://www.pco.de/fileadmin/user_upload/db/download/MA_CWDCOPIE_0412b.pdf>
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Pco16Bit`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Pco16Bit)
+- [IANA: image/vnd.pco.b16](https://www.iana.org/assignments/media-types/image/vnd.pco.b16)

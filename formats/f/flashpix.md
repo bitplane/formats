@@ -4,7 +4,7 @@ name: "FlashPix"
 also_known_as: []
 kinds: ["raster"]
 extensions: ["fpx"]
-mime_types: ["image/vnd.fpx"]
+mime_types: ["image/vnd.fpx", "image/vnd.net-fpx"]
 platforms: []
 developers: ["Eastman Kodak", "Hewlett-Packard", "Live Picture", "Microsoft"]
 first_released: "1996"
@@ -100,3 +100,4 @@ A Microsoft compound file, which is like a small disk with folders. It holds the
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 159
 - [pillow: `src/PIL/FpxImagePlugin.py`](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/FpxImagePlugin.py)
 - [Wikipedia: FlashPix](https://en.wikipedia.org/wiki/FlashPix)
+- [IANA: image/vnd.net-fpx](https://www.iana.org/assignments/media-types/image/vnd.net-fpx)

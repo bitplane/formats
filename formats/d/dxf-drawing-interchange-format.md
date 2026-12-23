@@ -4,7 +4,7 @@ name: "DXF (Drawing Interchange Format)"
 also_known_as: []
 kinds: ["vector"]
 extensions: ["dxf"]
-mime_types: []
+mime_types: ["image/vnd.dxf"]
 platforms: ["DOS", "Windows", "macOS", "Unix"]
 developers: ["Autodesk"]
 first_released: "1982"
@@ -85,3 +85,4 @@ None recorded yet.
 - [Encyclopedia of Graphics File Formats: DXF](https://www.fileformat.info/format/dxf/egff.htm)
 - [ezdxf](https://ezdxf.readthedocs.io/en/stable/introduction.html)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (AutoCAD Drawing eXchange Format)
+- [IANA: image/vnd.dxf](https://www.iana.org/assignments/media-types/image/vnd.dxf)

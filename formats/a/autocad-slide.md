@@ -4,7 +4,7 @@ name: "AutoCAD Slide"
 also_known_as: []
 kinds: ["vector"]
 extensions: ["sld"]
-mime_types: []
+mime_types: ["image/vnd.sld"]
 platforms: ["DOS", "Windows", "Macintosh"]
 developers: ["Autodesk"]
 first_released: "~1983"
@@ -108,3 +108,4 @@ The point 0,0 is at the bottom left.
 - [dexvert: `src/format/image/autoCADSlide.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/autoCADSlide.js)
 - [Autodesk: Slide file format](https://web.archive.org/web/2005/http://www.autodesk.com/techpubs/autocad/acadr14/dxf/slide_file_format_al_u05_b.htm), archived copy
 - [Netpbm: `sldtoppm`](https://netpbm.sourceforge.net/doc/sldtoppm.html)
+- [IANA: image/vnd.sld](https://www.iana.org/assignments/media-types/image/vnd.sld)

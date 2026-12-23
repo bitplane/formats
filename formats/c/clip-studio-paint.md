@@ -4,7 +4,7 @@ name: "Clip Studio Paint (CLIP)"
 also_known_as: []
 kinds: ["raster"]
 extensions: ["clip"]
-mime_types: []
+mime_types: ["image/vnd.clip"]
 platforms: []
 developers: ["Celsys"]
 first_released: "2016"
@@ -69,3 +69,4 @@ None recorded yet.
 - Date: [Wikipedia: Clip Studio Paint](https://en.wikipedia.org/wiki/Clip_Studio_Paint) (the extension came with version 1.5.4; the program is from 2012)
 - <https://github.com/dobrokot/clip_to_psd>
 - [TrID definitions](https://mark0.net/soft-trid-e.html)
+- [IANA: image/vnd.clip](https://www.iana.org/assignments/media-types/image/vnd.clip)

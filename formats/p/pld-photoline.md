@@ -78,6 +78,7 @@ Not all of these have been checked against the table above.
 ## Related formats
 
 - PhotoLine's folder index, `.plb`, begins `Photo Line Browsefile` (TrID); it has no page here.
+- [PhotoLine browse index](../p/photoline-browse-index.md): another file of the program
 
 ## Technical specification
 

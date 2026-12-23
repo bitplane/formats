@@ -53,6 +53,8 @@ None recorded yet.
 
 Pixelmator Pro's `.pxd` is a different format, a ZIP file.
 
+- [Pixelmator Pro document](../p/pixelmator-pro.md): the file of the later program
+
 ## Technical specification
 
 Not known. Files that begin `PXMT_DOC` contain the names `HEADER` and `METADATA` (TrID).

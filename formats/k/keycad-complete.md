@@ -62,6 +62,8 @@ None found.
 ## Related formats
 
 - [KeyCAD](https://fileformats.archiveteam.org/wiki/KeyCAD): the wiki's page on the wider family
+- [KeyCAD drawing](../k/keycad-drawing.md): the first versions
+- [KeyCAD Deluxe](../k/keycad-deluxe.md): version 3
 
 ## Technical specification
 

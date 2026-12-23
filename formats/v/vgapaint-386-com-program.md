@@ -53,6 +53,7 @@ None recorded yet.
 ## Related formats
 
 - [VGAPaint 386 PCX Self-Extracting Picture](../v/vgapaint-386-pcx-self-extracting-picture.md): from the same program
+- [VGAPaint 386 animation](../v/vgapaint-386-animation.md): animations of the same program
 
 ## Technical specification
 

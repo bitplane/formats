@@ -64,6 +64,7 @@ None recorded yet.
 ## Related formats
 
 - [Skencil SK](../s/skencil-sk.md): the format it grew out of
+- [SK2](../s/sk2.md): the format after it
 
 ## Technical specification
 

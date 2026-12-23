@@ -3,8 +3,8 @@ id: htj2k
 name: "HTJ2K"
 also_known_as: []
 kinds: ["raster"]
-extensions: ["jph"]
-mime_types: ["image/jph"]
+extensions: ["jph", "jhc"]
+mime_types: ["image/jph", "image/jphc"]
 platforms: []
 developers: ["Joint Photographic Experts Group"]
 first_released: "2019"
@@ -26,7 +26,7 @@ High throughput JPEG 2000 (HTJ2K) (source: <https://htj2k.com/)> (source: <https
 
 ## How to recognise it
 
-Extension `.jph`; MIME type `image/jph`. The file begins like a [JP2](../j/jp2.md) file.
+The extension is `.jph` and the MIME type `image/jph`. The file begins like a [JP2](../j/jp2.md) file. The bare codestream has the extension `.jhc`, the type `image/jphc` and begins with `FF 4F FF 51`, like other [JPEG 2000 codestreams](../j/jpeg-2000-codestream.md).
 
 ## Versions and variants
 
@@ -79,3 +79,4 @@ None recorded yet.
 - <https://github.com/aous72/OpenJPH>
 - <https://github.com/osamu620/OpenHTJ2K>
 - [Library of Congress: JPH](https://www.loc.gov/preservation/digital/formats/fdd/fdd000566.shtml)
+- [IANA: image/jphc](https://www.iana.org/assignments/media-types/image/jphc)

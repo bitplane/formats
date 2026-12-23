@@ -79,6 +79,7 @@ None recorded yet.
 - [CCITT Group 4](../c/ccitt-group-4.md): the next method, which drops the one-dimensional lines
 - [TIFF](../t/tiff.md): compression codes 2, 3 and 32771 are kinds of this packing
 - [SPIFF](../s/spiff.md) and PDF can also hold it
+- [T.38 fax stream](../t/t-38-fax.md): fax calls over the internet
 
 ## Technical specification
 

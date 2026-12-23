@@ -2,12 +2,12 @@
 id: hej2-jpeg-2000-in-heif
 name: "HEJ2 / JPEG 2000 in HEIF"
 also_known_as: []
-kinds: ["raster"]
-extensions: ["hej2"]
-mime_types: []
+kinds: ["raster", "animation"]
+extensions: ["hej2", "hsj2"]
+mime_types: ["image/hej2k", "image/hsj2"]
 platforms: []
-developers: []
-first_released: "<=2021"
+developers: ["Joint Photographic Experts Group"]
+first_released: "2019"
 date_basis: "sourced"
 registry_ids:
   just_solve: ""
@@ -30,7 +30,10 @@ Extension `.hej2`. See [HEIF](../h/heif.md) for the signature.
 
 ## Versions and variants
 
-None were found.
+| Kind | Extension | MIME type |
+|---|---|---|
+| one picture | `.hej2` | `image/hej2k` |
+| a sequence | `.hsj2` | `image/hsj2`, now marked obsolete |
 
 ## What opens it
 
@@ -67,6 +70,9 @@ None recorded yet.
 
 ## Sources
 
-- Date: <https://www.itu.int/dms_pubrec/itu-t/rec/t/T-REC-T.815-202106-S!!SUM-HTM-E.htm>
+- Date: <https://www.iana.org/assignments/media-types/image/hsj2> (names ITU-T T.815 of June 2019 and ISO/IEC 15444-16:2019)
+- <https://www.itu.int/dms_pubrec/itu-t/rec/t/T-REC-T.815-202106-S!!SUM-HTM-E.htm>
 - <https://raw.githubusercontent.com/strukturag/libheif/master/README.md>
 - [libheif](https://github.com/strukturag/libheif)
+- [IANA: image/hej2k](https://www.iana.org/assignments/media-types/image/hej2k)
+- [IANA: image/hsj2](https://www.iana.org/assignments/media-types/image/hsj2)

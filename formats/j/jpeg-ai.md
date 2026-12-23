@@ -1,10 +1,10 @@
 ---
 id: jpeg-ai
 name: "JPEG AI"
-also_known_as: ["ISO/IEC 6048", "ITU-T T.840"]
-kinds: ["raster"]
-extensions: ["jai"]
-mime_types: []
+also_known_as: ["ISO/IEC 6048", "ITU-T T.840", "JAII", "JAIS"]
+kinds: ["raster", "animation"]
+extensions: ["jaii", "jais", "jai"]
+mime_types: ["image/jaii", "image/jais"]
 platforms: []
 developers: ["Joint Photographic Experts Group"]
 first_released: "2025"
@@ -26,7 +26,7 @@ JPEG AI is a still-picture standard in which neural networks trained on sample p
 
 ## How to recognise it
 
-Not recorded yet.
+A file uses the [HEIF](../h/heif.md) container. The extensions are `.jaii` for one picture, whose item in the container has the type `jaii`, and `.jais` for a sequence. The registrations ([image/jaii](https://www.iana.org/assignments/media-types/image/jaii), [image/jais](https://www.iana.org/assignments/media-types/image/jais), both of 1 January 2025) give no fixed beginning.
 
 ## Versions and variants
 
@@ -58,11 +58,14 @@ None recorded yet.
 
 ## Related formats
 
+- [HEIF](../h/heif.md): the container
 - [JPEG XL](../j/jpeg-xl.md) and [JPEG](../j/jpeg.md): other picture standards from the same committee
 
 ## Technical specification
 
 From [jpeg.org](https://jpeg.org/jpegai/): brightness and colour are coded separately, parts of a picture can be decoded on their own, and the stream can be used for recognition tasks without decoding the pixels. The byte layout is in the standard, which was not opened.
+
+The file form is part 5 of the standard, ISO/IEC 6048-5.
 
 ## Open questions and notes
 
@@ -73,3 +76,5 @@ From [jpeg.org](https://jpeg.org/jpegai/): brightness and colour are coded separ
 
 - Date: <https://jpeg.org/jpegai/>, also the description
 - [Reference software README](https://gitlab.com/wg1/jpeg-ai/jpeg-ai-reference-software/-/raw/main/README.md)
+- <https://www.iana.org/assignments/media-types/image/jaii>
+- <https://www.iana.org/assignments/media-types/image/jais>

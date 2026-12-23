@@ -68,6 +68,7 @@ None recorded yet.
 ## Related formats
 
 - [Sega GVR](../s/sega-gvr.md): the GameCube relative
+- [PowerVR texture](../p/powervr-texture.md): another format with the same extension, by the maker of the chip
 
 ## Technical specification
 
