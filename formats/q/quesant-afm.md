@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["afm"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Quesant Instrument"]
 first_released: "~1995"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification", "samples"]
+status: researched
+needs: ["date", "versions", "documentation", "samples"]
 ---
 
 # Quesant AFM
 
-No description yet.
+Measurements of very small surfaces from Quesant's atomic force microscopes.
 
 ## How to recognise it
 
-Not recorded yet.
+No signature is given by the readers. The file begins with a list of four-letter names, such as `SDES`, `DATE` and `IMAG`. The extension is `.afm`.
 
 ## Versions and variants
 
@@ -36,14 +36,14 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| Gwyddion | decodes the picture: listed as Quesant AFM |
-| Bio-Formats | decodes the picture: its source reads the pixels |
+| Gwyddion | reads |
+| Bio-Formats (Java) | reads the pixels |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://bio-formats.readthedocs.io/en/stable/supported-formats.html>
+None found.
 
 ## Samples
 
@@ -55,11 +55,20 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [RHK Technology SPM](../r/rhk-technology-spm.md): files from another maker's microscopes
 
 ## Technical specification
 
-Not written yet.
+From Bio-Formats' source. Numbers are little-endian. Each name in the list is followed by a place in the file (4 bytes):
+
+| Name | What is there |
+|---|---|
+| `SDES`, `DESC` | notes |
+| `DATE` | the date |
+| `HARD` | the size of the area and the settings |
+| `IMAG` | the picture |
+
+The picture begins with its width (2 bytes). It is always square. The heights follow, 2 bytes each.
 
 ## Open questions and notes
 
@@ -68,5 +77,5 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- `sources/p3/gwy/formats.html` (survey file; public link needed)
-- `sources/p3/bf/QuesantReader.java` (survey file; public link needed) (github.com/ome/bioformats)
+- [Gwyddion: file formats](http://gwyddion.net/documentation/user-guide-en/file-formats.html)
+- [Bio-Formats: `QuesantReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/QuesantReader.java)

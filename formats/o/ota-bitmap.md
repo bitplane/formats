@@ -83,4 +83,4 @@ None recorded yet.
 - [dexvert: `src/format/image/otaBitmap.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/otaBitmap.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 300
 - <https://en.wikipedia.org/wiki/OTA_bitmap>
-- [image-extras: `src/otb.rs`](https://github.com/ImageMagick/Website/blob/a4aba5a65b1aa7d9e671813181b1acaea0008930/src/otb.rs)
+- [image-extras: `src/otb.rs`](https://github.com/image-rs/image-extras/blob/5bd13ba53dc17e0e24af991cca849161427f863a/src/otb.rs)

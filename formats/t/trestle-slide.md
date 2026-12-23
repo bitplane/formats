@@ -51,7 +51,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-- [OpenSlide test data: Trestle](https://openslide.cs.cmu.edu/download/openslide-testdata/Trestle/)
+- [OpenSlide test data: Trestle](https://web.archive.org/web/20220609011312/https://openslide.cs.cmu.edu/download/openslide-testdata/Trestle/) (archived copy)
 
 ## Original software
 

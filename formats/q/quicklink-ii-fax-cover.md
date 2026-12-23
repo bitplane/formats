@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["fax or scanned page"]
 extensions: ["cvr"]
 mime_types: []
-platforms: ["QuickLink II, Windows"]
-developers: []
+platforms: ["Windows"]
+developers: ["Smith Micro Software"]
 first_released: "~1993"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: ["quickLinkFaxCover"]
 opened_by: "nothing found"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "documentation", "specification", "samples", "reverse engineering"]
 ---
 
 # QuickLink II fax cover
 
-No description yet.
+Cover pages for faxes, made with QuickLink II Fax, a program by Smith Micro Software.
 
 ## How to recognise it
 
-Not recorded yet.
+Begins with the text `SMSICVR`. The extension is `.cvr`.
 
 ## Versions and variants
 
@@ -34,37 +34,34 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
+No program that opens it was found, besides QuickLink II Fax.
 
 ## Documentation
 
-None found yet.
+None found.
 
 ## Samples
 
-- TrID's definition was made from 2 files
+None recorded yet.
 
 ## Original software
 
-- QuickLink II Fax (1993); Windows 16-bit; full program
-- Where: QuickLink II Fax is on archive.org in several versions
-- Exports: the program can fax or save pages in its own .qfx format, which deark and others read
+- [QuickLink II Fax](https://archive.org/details/smith-micro-software-quicklink-ii-fax), on archive.org: Windows, 1993, the full program. It can turn a cover page into a fax in the [`.qfx` format](../q/quicklink-ii.md), which other programs can read.
 
 ## Related formats
 
-None recorded yet.
+- [QuickLink II](../q/quicklink-ii.md): the same program's fax pages
 
 ## Technical specification
 
-Not written yet.
+Not known.
 
 ## Open questions and notes
 
-- begins with "SMSICVR"
+None recorded yet.
 
 ## Sources
 
 - Date: no source
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (QuickLink Fax Cover)
 - <https://archive.org/details/smith-micro-software-quicklink-ii-fax>
-- <https://data.phys.ucalgary.ca/sort_by_project/other/poca/eu9363/001/QL2FAXW/QLREADME.TXT>

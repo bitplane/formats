@@ -54,7 +54,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - [abydos testsuite](http://snisurset.net/download.php?d=abydos) → *.qtif
-- Various QTIF files found on the web: <https://github.com/daeken/QtChaos/tree/master/Harnesses/Quicktime>, <http://www.digitalblast.net/N6307L/060506/old/>, <http://www.woodstove.com/pages/wssvr/palladianvr/>, <http://homepages.spa.umn.edu/~vainshte/Marinov/Photo/>
+- Various QTIF files found on the web: <https://github.com/daeken/QtChaos/tree/master/Harnesses/Quicktime>, <http://www.digitalblast.net/N6307L/060506/old/>, <http://www.woodstove.com/pages/wssvr/palladianvr/> ([archived copy](https://web.archive.org/web/20151028211532/http://www.woodstove.com/pages/wssvr/palladianvr/)), <http://homepages.spa.umn.edu/~vainshte/Marinov/Photo/>
 - [dexvert samples: qtif](https://sembiance.com/fileFormatSamples/image/qtif/)
 
 ## Original software

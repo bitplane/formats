@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "documentation", "specification", "samples", "reverse engineering"]
 ---
 
 # Quantel VPB image
 
-Quantel is a manufacturer of laser devices including ones used in medical imaging. The VPB image format (a bitmap/raster format) is used by some of their devices. It is one of the formats supported by [xnView](https://fileformats.archiveteam.org/wiki/xnView).
+Colour pictures with the extension `.vpb`, which XnView's format list calls "Quantel VPB". They probably come from the British company Quantel, which made graphics machines for television, such as the Paintbox of 1981. This was not proved.
 
 ## How to recognise it
 
-Not recorded yet.
+Not known. The extension is `.vpb`.
 
 ## Versions and variants
 
@@ -36,17 +36,16 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| XnView | named in its format list, depth unknown |
+| XnView | in its format list |
+| reQuest | a paid plugin for conversion, named by the ArchiveTeam wiki. Its website is gone |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-### More links
+None found.
 
-- [Quantel Laser](http://www.quantel-laser.com/)
-- [Quantel Medical](http://www.quantel-medical.com/)
-- [reQuest: commercial plug-in for file conversion](http://videodesignsoftware.com/Products/reQuest.aspx)
+- [Wikipedia: Quantel](https://en.wikipedia.org/wiki/Quantel): the company for television graphics
 
 ## Samples
 
@@ -62,12 +61,12 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Not known.
 
 ## Open questions and notes
 
-- PNGCrushCS's QuantelVpb entry uses a made-up "QVPB" header
-- not credited
+- The ArchiveTeam wiki says that the format belongs to Quantel, a maker of lasers. That is a different company, and no source was found for it. The plugin that the wiki names was sold on a site about video design, which fits the television company better.
+- PNGCrushCS has an entry called QuantelVpb, but it reads an invented header (`QVPB`) and not real files.
 
 ## Sources
 
@@ -75,3 +74,4 @@ Not written yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Quantel_VPB_image), CC0
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 381
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/QuantelVpb`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/QuantelVpb)
+- <https://en.wikipedia.org/wiki/Quantel>

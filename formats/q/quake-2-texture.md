@@ -1,12 +1,12 @@
 ---
 id: quake-2-texture
 name: "Quake 2 Texture"
-also_known_as: []
+also_known_as: ["WAL"]
 kinds: ["texture"]
 extensions: ["wal"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["id Software"]
 first_released: "1997"
 date_basis: "sourced"
 registry_ids:
@@ -16,45 +16,39 @@ registry_ids:
   loc: []
   dexvert: ["quakeTexture"]
 opened_by: "library"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Quake 2 Texture
 
-Quake 2 Texture (.wal), or Quake Texture, is a raster graphics texture format associated with Quake 2, and related video games.
+Pictures for walls and floors in the game Quake II by id Software (1997), and in other games made with its engine. They have 256 colours.
 
 ## How to recognise it
+
+There is no signature. The extension is `.wal`.
 
 Names other tools give it: `Quake Texture :wal:`.
 
 ## Versions and variants
 
-None recorded yet.
+Only one is known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Pillow | reads, with conditions |
-| XnView | named in its format list, depth unknown |
-| noesis (run by dexvert, win7) | another old program |
-| irfanView (run by dexvert, win7) | another old program |
+| Pillow | reads, but only if a program calls the reader directly, because the format cannot be recognised |
+| XnView | in its format list |
+| Noesis, IrfanView | used by dexvert to convert |
+| [Wally](https://web.archive.org/web/20000817085545/http://www.telefragged.com/wally/) | an old editor for these files (archived copy) |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView)
-- [A C file in the Quake 2 source containing a function "R_LoadWal", which presumably reads .wal files](https://github.com/id-Software/Quake-2/blob/master/ref_soft/r_image.c)
-- ["Wally", a program apparently capable of reading from and writing to .wal files, among other things](https://web.archive.org/web/20000817085545/http://www.telefragged.com/wally/)
-- [<https://www.moddb.com/mods/berserkerquake2/downloads/berserkerquake2-138-full> A [ZIP](https://fileformats.archiveteam.org/wiki/ZIP) file that includes a program (with source) called "Wal2TGA" that purportedly reads .wal files]
-
 ## Documentation
 
-None found yet.
+- [`qfiles.h`](https://github.com/id-Software/Quake-2/blob/master/qcommon/qfiles.h), id Software: the header, in the game's own source
+- [Quake 2 BSP file format](https://www.flipcode.com/archives/Quake_2_BSP_File_Format.shtml), flipcode: has a section on WAL
 
 ## Samples
 
@@ -66,23 +60,25 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Quake 2D graphic](../q/quake-2d-graphic.md), [Quake sprite](../q/quake-sprite.md): pictures from the same maker's games
 
 ## Technical specification
 
-Not written yet.
+From the game's source. The header has 100 bytes, and numbers are little-endian:
 
-What the ArchiveTeam wiki says:
+| Byte | Size | Meaning |
+|---|---|---|
+| 0 | 32 | name |
+| 32 | 8 | width and height |
+| 40 | 16 | places of four copies: full size, half, quarter and eighth |
+| 56 | 32 | name of the next picture, for moving textures |
+| 88 | 12 | how the game treats the surface |
 
-### Format details
-
-Although references to the format, and sample files, are easily found on the web, we have not identified any technical information about it.
-
-It evidently contains multiple copies of the same image at different sizes. The dimensions of the primary image appear at offset 32.
+The pixels are one byte each. The palette is not in the file, but is fixed by the game.
 
 ## Open questions and notes
 
-- opened only by calling the class directly
+None recorded yet.
 
 ## Sources
 
@@ -91,3 +87,5 @@ It evidently contains multiple copies of the same image at different sizes. The 
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 380
 - [dexvert: `src/format/image/quakeTexture.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/quakeTexture.js)
 - [pillow: `src/PIL/WalImageFile.py`](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/WalImageFile.py)
+- <https://github.com/id-Software/Quake-2/blob/master/qcommon/qfiles.h>
+- <https://www.flipcode.com/archives/Quake_2_BSP_File_Format.shtml>

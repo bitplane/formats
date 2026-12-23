@@ -50,7 +50,7 @@ The layout comes from RECOIL.
 
 ## Samples
 
-- [zxart.ee](https://zxart.ee/eng/graphics/database/pictureType:tricolor/sortParameter:date/sortOrder:desc/resultsType:zxitem/)
+- [zxart.ee](https://web.archive.org/web/20210116034901/https://zxart.ee/eng/graphics/database/pictureType:tricolor/sortParameter:date/sortOrder:desc/resultsType:zxitem/) (archived copy)
 - [dexvert samples: zx3](https://sembiance.com/fileFormatSamples/image/zx3/)
 
 ## Original software

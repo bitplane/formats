@@ -914,6 +914,7 @@
 | 1994 | [OS/2 Boot Logo](formats/o/os-2-boot-logo.md) | lgo | raster | open tool |
 | ~1994 | [PhoneTools DGR](formats/p/phonetools-dgr.md) | dgr | fax or scanned page | nothing found |
 | ?1994 | [Punk Productions Picture](formats/p/punk-productions-picture.md) | ppp | raster | closed program only |
+| <=1994 | [Quickstart icon](formats/q/quickstart-icon.md) | icn | icon or cursor | open tool |
 | 1994 | [RAG-D](formats/r/rag-d.md) | rag | raster | open tool |
 | ~1994 | [REKO Cardset](formats/r/reko-cardset.md) | reko rkp | game graphics, sprite or bitmap font | open tool |
 | 1994 | [Reunion graphic](formats/r/reunion-graphic.md) | pic | game graphics, sprite or bitmap font | open tool |
@@ -1288,7 +1289,6 @@
 | ~1999 | [Nokia Startup Logo](formats/n/nokia-startup-logo.md) | nsl | raster | open tool |
 | ~1999 | [PAX (Pick Ax)](formats/p/pax-pick-ax.md) | pax | raster | PNGCrushCS only |
 | ~1999 | [PhotoFrame FRM](formats/p/photoframe-frm.md) | frm | raster | PNGCrushCS only |
-| ?1999 | [Quickstart icon](formats/q/quickstart-icon.md) | icn | icon or cursor | open tool |
 | <=1999 | [RK Image](formats/r/rk-image.md) | rki | raster | nothing found |
 | 1999 | [RollerCoaster Tycoon TP4](formats/r/rollercoaster-tycoon-tp4.md) | tp4 | game graphics, sprite or bitmap font | nothing found |
 | 1999 | [Serif PhotoPlus](formats/s/serif-photoplus.md) | spp | raster | nothing found |
@@ -2083,6 +2083,7 @@
 - LDOG: see [Laughing Dog Screen Maker](formats/l/laughing-dog-screen-maker.md)
 - LEAD CMP: see [CMP](formats/c/cmp.md)
 - LI-FLIM: see [Lambert Instruments FLIM](formats/l/lambert-instruments-flim.md)
+- LMP: see [Quake 2D graphic (LMP)](formats/q/quake-2d-graphic.md)
 - LWI: see [LightWork Image](formats/l/lightwork-image.md)
 - LZP: see [LazPaint](formats/l/lazpaint.md)
 - Layered Image File Format: see [LIFF](formats/l/liff.md)
@@ -2179,12 +2180,17 @@
 - OIB: see [Olympus FluoView Image](formats/o/olympus-fluoview-image.md)
 - OIF: see [Olympus FluoView Image](formats/o/olympus-fluoview-image.md)
 - ORA: see [OpenRaster](formats/o/openraster.md)
+- OTB: see [OTA bitmap](formats/o/ota-bitmap.md)
+- OZF2: see [OziExplorer map / OZF](formats/o/oziexplorer-map-ozf.md)
+- OZFX3: see [OziExplorer map / OZF](formats/o/oziexplorer-map-ozf.md)
 - Object Bank: see [AMOS Sprite Bank](formats/a/amos-sprite-bank.md)
 - OfficeArt: see [Microsoft Office Drawing](formats/m/microsoft-office-drawing.md)
 - Olympus Raw Format: see [Olympus ORF](formats/o/olympus-orf.md)
 - Open Image Library: see [OIL (OpenIL)](formats/o/oil-openil.md)
 - Openlab LIFF: see [LIFF](formats/l/liff.md)
+- Over the Air Bitmap: see [OTA bitmap](formats/o/ota-bitmap.md)
 - PAA: see [ArmA PAA](formats/a/arma-paa.md)
+- PBX: see [QuantumPaint](formats/q/quantumpaint.md)
 - PCP: see [Atari ST Grafik](formats/a/atari-st-grafik.md)
 - PDS3: see [PDS](formats/p/pds.md)
 - PES: see [Brother / Embrid PES](formats/b/brother-embrid-pes.md)
@@ -2208,6 +2214,7 @@
 - Pro Evolution Soccer textures: see [AFS WE00](formats/a/afs-we00.md)
 - Program Embroidery Stitch: see [Brother / Embrid PES](formats/b/brother-embrid-pes.md)
 - QCAD thumbnail: see [Autodesk QuickCAD / SKETCH thumbnail](formats/a/autodesk-quickcad-sketch-thumbnail.md)
+- QuickTime Image: see [QTIF](formats/q/qtif.md)
 - RAGC: see [Atari Falcon Music Compile 2 (RAGC)](formats/a/atari-falcon-music-compile-2.md)
 - RISC OS Sprite: see [Acorn Sprite](formats/a/acorn-sprite.md)
 - RIX: see [ColoRIX](formats/c/colorix.md)
@@ -2268,6 +2275,7 @@
 - Visible Man: see [Male MRI / Male Normal CT slices (XnView names)](formats/m/male-mri-male-normal-ct-slices.md)
 - Visualizer PIC: see [Atari 8-bit Visualizer](formats/a/atari-8-bit-visualizer.md)
 - Vivid IMG: see [Alias PIX](formats/a/alias-pix.md)
+- WAL: see [Quake 2 Texture](formats/q/quake-2-texture.md)
 - WI: see [Corel Wavelet](formats/c/corel-wavelet.md)
 - WVL: see [Corel Wavelet](formats/c/corel-wavelet.md)
 - WebCGM: see [CGM](formats/c/cgm.md)

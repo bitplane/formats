@@ -26,7 +26,7 @@ Maps for OziExplorer, a program for navigation with GPS. The `.map` file is text
 
 ## How to recognise it
 
-A `.map` file begins with the text `OziExplorer Map Data File Version`. An `.ozf3` file begins with `80 77`.
+A `.map` file begins with the text `OziExplorer Map Data File Version`. An `.ozf2` file begins with `78 77`, and an `.ozf3` file with `80 77`.
 
 ## Versions and variants
 

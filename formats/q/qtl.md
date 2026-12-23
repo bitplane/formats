@@ -16,17 +16,17 @@ registry_ids:
   loc: []
   dexvert: []
 opened_by: "closed program only"
-status: draft
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+status: researched
+needs: ["date", "versions", "documentation", "specification", "samples", "reverse engineering"]
 ---
 
 # QTL
 
-QTL is apparently a still image format used to hold [PAL](https://fileformats.archiveteam.org/wiki/PAL) or [SECAM](https://fileformats.archiveteam.org/wiki/SECAM) video images with a [YUV](../y/yuv.md) color space. It's mentioned in various sites that itemize known file formats, but there is little to be found in the way of documentation of it.
+Raw video pictures with the extension `.qtl`. Format lists name it, but nothing was found about where it comes from.
 
 ## How to recognise it
 
-Not recorded yet.
+It cannot be recognised. XnView lists `.qtl` as another extension for its raw YUV kinds.
 
 ## Versions and variants
 
@@ -36,21 +36,14 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| XnView (raw YUV import) | named in its format list, depth unknown: the wiki maps QTL to XnView's YUV readers |
+| XnView | reads raw YUV pictures, if the size and the kind are given |
+| [reaConverter](https://www.reaconverter.com/convert/qtl.html) | has a page about converting it |
 
 This comes from an independent secondary source. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [XnView](https://fileformats.archiveteam.org/wiki/XnView) (as various "YUV" formats)
-
 ## Documentation
 
-### More links
-
-- [reaConverter page about QTL](https://www.reaconverter.com/convert/qtl.html)
+None found.
 
 ## Samples
 
@@ -62,11 +55,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [YUV](../y/yuv.md), [UYVY](../u/uyvy-pal-raw-yuv-4-2-2.md): raw video pictures with other extensions
 
 ## Technical specification
 
-Not written yet.
+Not known. XnView's list allows these kinds for it: 16 bits, 16 bits interleaved, 4:1:1, 4:2:2 and 4:4:4.
 
 ## Open questions and notes
 
@@ -76,3 +69,4 @@ None recorded yet.
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/QTL), CC0
+- <https://www.reaconverter.com/convert/qtl.html>

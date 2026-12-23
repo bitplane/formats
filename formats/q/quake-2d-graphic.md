@@ -1,12 +1,12 @@
 ---
 id: quake-2d-graphic
 name: "Quake 2D graphic (LMP)"
-also_known_as: []
+also_known_as: ["LMP"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["lmp"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["id Software"]
 first_released: "1996"
 date_basis: "sourced"
 registry_ids:
@@ -16,35 +16,36 @@ registry_ids:
   loc: []
   dexvert: ["quakeGFXLMP"]
 opened_by: "open tool"
-status: draft
-needs: ["versions", "specification"]
+status: researched
+needs: []
 ---
 
 # Quake 2D graphic (LMP)
 
-No description yet.
+Pictures for menus and the status bar in the game Quake by id Software (1996). They have 256 colours.
 
 ## How to recognise it
 
-Not recorded yet.
+There is no signature. The extension is `.lmp`. The first eight bytes are the width and height, and the file is that many pixels longer. Two files with this extension are not pictures: `palette.lmp` has the game's 256 colours, and `colormap.lmp` has tables for light.
 
 ## Versions and variants
 
-None recorded yet.
+Only one is known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| wuimg | decodes the picture: raw picture with a size header |
-| lmp2ppm | separate converter |
-| noesis (run by dexvert, win7) | another old program |
+| wuimg | decodes the picture |
+| lmp2ppm | used by dexvert to convert |
+| Noesis | used by dexvert to convert |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Description: <https://en.wikipedia.org/wiki/Quake_(video_game)>
+- [LMP](https://quakewiki.org/wiki/.lmp), Quake Wiki
+- [`wad.h`](https://github.com/id-Software/Quake/blob/master/WinQuake/wad.h), id Software: the structure `qpic_t` in the game's own source
 
 ## Samples
 
@@ -56,11 +57,11 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Quake sprite](../q/quake-sprite.md), [Quake 2 texture](../q/quake-2-texture.md)
 
 ## Technical specification
 
-Not written yet.
+The width and the height come first, 4 bytes each and little-endian. Then come the pixels, one byte each, row by row from the top. The colours are in `palette.lmp`, which has 768 bytes.
 
 ## Open questions and notes
 
@@ -71,3 +72,5 @@ None recorded yet.
 - Date: <https://en.wikipedia.org/wiki/Quake_(video_game)>
 - [wuimg: `src/lib/quake.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/quake.c)
 - [dexvert: `src/format/image/quakeGFXLMP.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/quakeGFXLMP.js)
+- <https://quakewiki.org/wiki/.lmp>
+- <https://github.com/id-Software/Quake/blob/master/WinQuake/wad.h>

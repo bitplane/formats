@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["fax or scanned page"]
 extensions: ["qfx"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS", "Windows", "Macintosh"]
+developers: ["Smith Micro Software"]
 first_released: "~1991"
 date_basis: "estimate, with a sourced limit of <=1994"
 registry_ids:
@@ -16,44 +16,42 @@ registry_ids:
   loc: []
   dexvert: ["quickLinkII"]
 opened_by: "open tool"
-status: draft
-needs: ["date", "versions", "specification"]
+status: researched
+needs: ["date"]
 ---
 
 # QuickLink II
 
-QuickLink software was early telecommunications software developed by Smith Micro. QuickLink II was a popular fax/data and voice communication software for DOS, Windows & Macintosh. Its native format was graphics format with the extension QFX, based on [TIFF](../t/tiff.md).
+Fax pages from QuickLink II, a program for modems and faxes by Smith Micro Software.
 
 ## How to recognise it
+
+Older files begin with the text `QLIIFAX`. Newer ones are [TIFF](../t/tiff.md) files with such a name at offset 8. The sources give it differently: `QL2FAXW` in the ArchiveTeam wiki and `QLIIFAX` in TrID's definitions. The extension is `.qfx`, and TrID also has `.rec`.
 
 Names other tools give it: `QuickLink II Fax bitmap`.
 
 ## Versions and variants
 
-None recorded yet.
+| Kind | Begins with | Source |
+|---|---|---|
+| older | `QLIIFAX` | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/QuickLink_II) |
+| newer | a TIFF header | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/QuickLink_II) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| wuimg | decodes the picture: all pages |
+| wuimg | decodes all pages of the older kind |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
-### Software listed by the ArchiveTeam wiki
-
-Not all of these have been checked against the table above.
-
-- [wuimg](https://codeberg.org/kaleido/wuimg)
-
 ## Documentation
 
-### More links
+None found on the file.
 
-- [Smith Micro Software](https://en.wikipedia.org/wiki/Smith_Micro_Software)
-- [QuickLink II Windows & DOS software](https://archive.org/details/QuickLinkIIFaxWindowsDOSClass1Class21995)]
-- [PC Mag 1995 article on QucikLink MessageCenter software](https://books.google.com/books?id=zzURbSGI6q4C&lpg=PA164&ots=m-zp02Lrtf&dq=%22QuickLink%22%20fax&pg=PA164#v=onepage&q=%22QuickLink%22%20fax&f=false)
-- [QuickLink II Users guide (1994)](https://archive.org/details/quicklinkiifaxwi00smit)
+- [QuickLink II Fax user's guide](https://archive.org/details/quicklinkiifaxwi00smit), 1994, on archive.org
+- [Article on QuickLink MessageCenter](https://books.google.com/books?id=zzURbSGI6q4C&pg=PA164), PC Magazine, 1995
+- [Wikipedia: Smith Micro Software](https://en.wikipedia.org/wiki/Smith_Micro_Software)
 
 ## Samples
 
@@ -61,21 +59,28 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [QuickLink II Fax](https://archive.org/details/smith-micro-software-quicklink-ii-fax), 1993, on archive.org
+- [QuickLink II Fax for Windows and DOS](https://archive.org/details/QuickLinkIIFaxWindowsDOSClass1Class21995), 1995, on archive.org
 
 ## Related formats
 
-None recorded yet.
+- [QuickLink II fax cover](../q/quicklink-ii-fax-cover.md): cover pages from the same program
+- [CCITT Group 3](../c/ccitt-group-3.md): how the pages are packed
 
 ## Technical specification
 
-Not written yet.
+From wuimg's source, for the older kind. Numbers are little-endian.
 
-What the ArchiveTeam wiki says:
+| Byte | Size | Meaning |
+|---|---|---|
+| 0 | 8 | `QLIIFAX` and a space |
+| 8 | 2 | number of pages, up to 375 |
+| 10 | 2 | rows on the last page |
+| 12 | 2 | rows on the other pages |
+| 16, 18 | 2 each | scale across and down |
+| 32 | 4 each | where each page begins, and where the last one ends |
 
-### Format Identification
-
-QFX files are based on [TIFF](../t/tiff.md), early versions begin with "`51 4C 49 49 46 41 58`" or "QLIIFAX" in ASCII. Later versions are TIFF's with the ascii "QL2FAXW" at byte 8.
+The pages are packed as in a fax (Group 3, one-dimensional), with the lowest bit first.
 
 ## Open questions and notes
 
