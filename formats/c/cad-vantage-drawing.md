@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["cadVantageDrawing"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
-needs: ["versions", "specification", "samples", "reverse engineering"]
+needs: ["versions"]
 ---
 
 # CAD Vantage drawing
@@ -30,18 +30,23 @@ The file starts with the text `CAD Vantage `. A version number follows. The exte
 
 ## Versions and variants
 
-None recorded yet.
+The only version seen writes `CAD Vantage 1.00c`.
 
 ## What opens it
 
-No open reader for the full picture was found.
+| Program | What it does |
+|---|---|
+| CAD Vantage 1.00 (Windows 3.x) | makes and opens them |
+
+No open reader was found.
 
 ## Documentation
 
-None found yet.
+- `MANUAL.TXT`, the manual that comes with the program, prints the records for its clipboard format under "Clipboard Format". Lines, arcs, circles, points, texts and fonts are the same in the file. The head and the section starts aren't in it
 
 ## Samples
 
+- `SAMPLE.DWG` comes with the program
 - TrID's definition was made from 4 files
 
 ## Original software
@@ -55,11 +60,47 @@ None found yet.
 
 ## Technical specification
 
-Not written yet.
+From the program's manual, and from the program's own sample and 25 drawings made for this in the program, with known contents. A reader written from this description reads all 26 to the last byte, and gives the 294 records of the 25 drawings as they were listed when they were made.
+
+Numbers have the low byte first, with nothing between them. An int has 2 bytes, a real number 8.
+
+### Head, 102 bytes
+
+| Offset | Contents |
+|---|---|
+| 0 | `CAD Vantage 1.00c`, filled with spaces to 30 bytes |
+| 30 | plot scale: drawing units to an inch of paper |
+| 38 | the view: left, bottom, right, top |
+| 70 | 32 bytes, 0 in all files |
+
+Then comes int 4, `MAIN`, 0, 0, `l`, and the objects in the order that they were drawn, with no count. Int 5, `FONT`, 0, 0, `l` ends them, and the fonts follow to the end of the file.
+
+### Objects
+
+Each begins with int kind, int 0, a 4-byte colour (red in the lowest byte), x and y.
+
+| Kind | Object | Then |
+|---|---|---|
+| 1 | line | int line type, width, x and y of the other end |
+| 2 | arc | int line type, width, start angle, end angle, radius |
+| 6 | circle | int line type, width, radius |
+| 7 | point | int shape (1 plus, 2 x, 3 circle, 4 box), size |
+| 8 | text | int font, height, angle, angle of the letters, int position, int length with the 0 at its end, text |
+
+Angles are in radians, counter-clockwise from the right. An arc with two equal angles is a full circle. Widths are in drawing units, and 0 is the thinnest line. Line types are 0 solid, 1 dash, 2 dot, 3 dash-dot and 4 dash-dot-dot.
+
+The height of a text is in inches on paper; times the plot scale it is in drawing units. It is Windows' cell height, which is more than the size of the letters. The position is 0 left, 6 centre or 2 right, plus 0 top, 24 baseline or 8 bottom. Font -1 means that none was chosen.
+
+### Fonts, 54 bytes each
+
+Int 13, int number, then a 16-bit Windows LOGFONT. Its name ends with 0; what follows the name is left over.
+
+There are no layers, groups, dimensions or fills.
 
 ## Open questions and notes
 
-None recorded yet.
+- What the 32 empty bytes in the head are for.
+- Kinds 3 to 5 and 9 to 12 were never seen, and the manual doesn't list them.
 
 ## Sources
 

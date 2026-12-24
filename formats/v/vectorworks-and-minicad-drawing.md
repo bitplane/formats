@@ -34,6 +34,8 @@ In MiniCAD 6 and 7 and VectorWorks 8 files, bytes 12 to 17 are `00 20 00 00 00 4
 | `00 00 08 22` | MiniCAD 7 | [fmt/1137](https://pronom.nationalarchives.gov.uk/fmt/1137) |
 | `00 00 09 4E` | VectorWorks 8 | [fmt/1138](https://pronom.nationalarchives.gov.uk/fmt/1138) |
 
+BluePrint 2.1, a program for flat drawings by the same maker, writes an older form of it: it begins with `00 00 08 18`, and bytes 12 to 17 are `00 20 00 00 00 01`.
+
 For other Vectorworks files TrID looks for the text `VectorWorks` at byte 57.
 
 ## Versions and variants
@@ -61,6 +63,7 @@ This comes from the tool's own documentation. No files have been opened in it to
 ## Samples
 
 - At least 200 files on [DiscMaster](https://discmaster.textfiles.com/search?format=miniCAD), dated 1996 to 1999; its search stops at 200
+- 8 drawings with BluePrint 2.1 on [a Macintosh collection](https://discmaster.textfiles.com/browse/21171)
 
 ## Original software
 
@@ -187,10 +190,25 @@ The zero in a sweep is probably the start angle or the pitch, which the manual a
 
 MiniCAD can also save a whole drawing as text, in its **Text Format**. That is a program in MiniPascal which draws everything again when it is run. Its commands are in the [manual](https://archive.org/details/mini-pascal-language-manual).
 
+### BluePrint 2.1
+
+Worked out from the 8 drawings that come with it. Their 5,649 records fill each file to the last byte, all 647 polygons fit their boxes, and all 8 were drawn and look right. The records, types, numbers and matrices are the same as in version 7, with these differences:
+
+- In the header, steps per unit are at 0x1C6, units in an inch at 0x1CC and the name of the unit at 0x1D6.
+- Bytes 4 to 7 of most records are `05 79 2C A4`.
+- A layer has its name at 54 and its scale at 104.
+- A record of type 16 has the symbol's name at 52. Its picture for the menu follows.
+- Text has its length at 58 and its number of lines at 70, as in version 7, but the characters come after the record and aren't in its size. They are filled up to an even length.
+- An arc has only its box, the arrows at 42, the start angle at 44 and the sweep at 48.
+- A placed symbol has no scale of its own. The size of the record is 98.
+- The end of a container is a record of 22 bytes with type 0, but its last four bytes don't lead to the record that it closes.
+
+Three types aren't in the tables above. Type 8 is a line drawn by hand, laid out as a polygon. Type 12 was drawn as a line; its last two bytes are 1 or 4. Type 14 is a strip of a black and white picture: its box on the picture as four i16 at 42, u16 bytes in a row at 54, the strip's own box at 56, and the rows from 66, not packed, with 1 for black. A scanned map in the samples has 81 such strips.
+
 ## Open questions and notes
 
 - The date is a limit, the year the company was founded.
-- Not known: files older than version 6 and newer than version 8, how worksheets and record formats are laid out, what record types 48, 58, 60, 61, 71 and 81 to 88 hold, and most flag bits.
+- Not known: MiniCAD files older than version 6 and files newer than version 8, how worksheets and record formats are laid out, what record types 48, 58, 60, 61, 71 and 81 to 88 hold, and most flag bits.
 - Some layers have `FF FF` at offset 100. They may be hidden layers: a "3D Model" layer under a finished 2D drawing has it. In 9 files the current layer has it too, so this is not certain.
 
 ## Sources

@@ -36,7 +36,7 @@ Files of version 3, 5 and 6 were seen, by byte 7. CadStd Lite 3.7.9 writes 6. Th
 
 | Program | What it does |
 |---|---|
-| CadStd Lite and Pro (closed, Windows) | original program; the free Lite edition reads all drawings and writes DXF, the Pro edition also writes SVG and HPGL |
+| CadStd Lite and Pro (closed, Windows) | original program; the free Lite edition reads all drawings. Lite 3.7.9 writes DXF, HPGL and SVG |
 
 ## Documentation
 
@@ -96,7 +96,7 @@ An object is one or more records with data, then one that says what they were.
 | 17 | dimension of a radius or diameter | centre, point on the circle, place of the number |
 | 19 | dimension of an angle | four points |
 
-One sample has a 07 without points; skip it.
+Two samples have a 07 without points; skip it.
 
 | Byte of the end record | Meaning |
 |---|---|
@@ -129,7 +129,7 @@ A dimension has no number in the file; it follows from the points, the unit and 
 | 634 | 32 bytes | a bit for each layer, 1 if it is shown |
 | 65E | byte | angles: 0 minutes and seconds, 1 decimal |
 | 668 | byte | Windows character set |
-| 7B1 | 11 bytes | `EndOfHead` in most files, with one or two bytes before it. In others something else, the same in each. Not part of the drawing |
+| 7B1 | 11 bytes | `EndOfHead` in most files, with one or two bytes before it. In four samples `F7 01 00 F2 A7 09 00 E4 00 06 00` instead. Not part of the drawing |
 
 The rest of the header holds what was chosen last, the grid, the size of the paper and saved views.
 

@@ -139,8 +139,9 @@ Type 12 wasn't seen.
 |---|---|
 | 2 | type |
 | 2, 2 | i16 x, y of the first point |
-| 2 | u16 number of points |
-| 4 | looks like an address in memory; ignore it |
+| 4 | looks like an address in memory; ignore it. It always begins with 4 |
+| 1 | 0 |
+| 1 | number of points |
 | 2 | 0 |
 | 2, 2 | line style, line width |
 | 4 each | i16 x, y of the points, the first one included |
@@ -153,20 +154,48 @@ A dimension has no text. The program works out the number from the length, the s
 |---|---|---|
 | 2 | type | type |
 | 2, 2 | i16 x, y | i16 x, y |
-| 1, 2, 1 | length; turn in degrees; 4 or 8, not known | |
-| 2, 2 | | length; 8, not known |
-| 4 | looks like an address in memory; ignore it | the same |
+| 1, 2 | length; turn in degrees | |
+| 2 | | length |
+| 4 | looks like an address in memory; ignore it. It begins with 4 or 8 | the same |
+| 1 | 0 | 2 bytes, 0 |
 | 2 | size: 1000 is about 20 units for each letter | the same |
-| 2 | 1 | the same |
+| 2 | line width | the same |
 | | the letters, without a zero | the same |
 
+The place of a text is the middle of its first letter, on the line the letters stand on. The drawing doesn't say which font it uses.
+
 Which program version wrote a file isn't in it. The change came between June 1989 and March 1990, and version 3.00 brought turned text.
+
+### How the shapes look
+
+These come from plots that the program made of test drawings.
+
+**Double line.** Each side is half the distance away from the line between the two points. At an end with 0, both sides end level with the point. With 1, the side on the right of someone who walks from the first point to the second ends short by half the distance, and the other runs over by as much. With 2 it is the other way round, and with 3 both end short. The first end is in bits 0 and 1, the second in bits 2 and 3. On upright lines 1 and 2 change places.
+
+**Bent curve.** A conic from end to end. With the pulling point P it is `(A(1-t)² + 2wPt(1-t) + Bt²) / ((1-t)² + 2wt(1-t) + t²)`, and w is 0.7071. This was fitted to the plot.
+
+**Smooth curve.** It passes through its points. A cubic spline over the distance between them, with the first two pieces as one cubic and the last two as well, fits within 1.3 units.
+
+### Other files
+
+**Library** (`.LIB`): u16 number of objects, then the objects as in a drawing. After saving a smaller library over a larger one, old bytes can follow the last object.
+
+**Text form** (`.CAV`): the drawing as text, and `^` at the end. It loses the points of joined lines and smooth curves.
+
+| Item | Meaning |
+|---|---|
+| `~name;scale;` | drawing. The scale is left out if it is 0.0625 |
+| `!name;` | layer |
+| `@object;size;turn;x,y;` | an object that is placed. Something empty is the same as before; it begins with size 1 and turn 0 |
+| `#name;` | the elements of this object follow |
+| `"half;`, `=style;`, `\|width;` | for all elements that follow: half the distance of double lines, line style, line width |
+| `$type;` | an element. The type is left out if it is the same as before. Then come the four numbers and the extra ones of the type |
+
+**Font** (`.FON`): u16 number of letters, 95 in all five, and four zero bytes. Then for each letter, from the space on, u16 the step to the next letter, and pairs of signed bytes x, y. The pair 0, 64 lifts the pen and 0, 0 ends the letter.
 
 ## Open questions and notes
 
 - Two old files have an object with an element of type 2 that isn't a double line, followed by 18 bytes with the text `House Plan`. It looks like text from a still older version, and later versions dropped it
-- How the ends 0 to 3 of a double line look was not worked out
-- Libraries of objects (`.LIB`) were not looked at
 
 ## Sources
 
