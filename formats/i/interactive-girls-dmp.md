@@ -77,7 +77,7 @@ Nothing is compressed.
 
 ## Open questions and notes
 
-- The same games keep packed pictures (GX2) inside archives (`.slb`, `.m3`). Engie File Converter reads those too.
+- The same games keep packed pictures ([GX2](../g/gx2.md)) inside archives (`.slb`, `.m3`). Engie File Converter reads those too.
 
 ## Sources
 

@@ -7,7 +7,7 @@ extensions: ["pdi", "pdt"]
 mime_types: []
 platforms: ["Playdate"]
 developers: ["Panic"]
-first_released: "<=2022"
+first_released: ">=2022"
 date_basis: "sourced limit: the year the console came out"
 registry_ids:
   just_solve: ""

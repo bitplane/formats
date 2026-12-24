@@ -30,7 +30,7 @@ pyembroidery notes that the file should start with `#PHB0003`.
 
 ## Versions and variants
 
-Brother's `.phc` goes with it: Embird calls both "Brother ULT". pyembroidery has a separate reader for it, and its header is different. It has no page yet.
+Brother's `.phc` goes with it: Embird calls both "Brother ULT". pyembroidery has a separate reader for it, and its header is different. See [Brother PHC embroidery](../b/brother-phc-embroidery.md).
 
 ## What opens it
 

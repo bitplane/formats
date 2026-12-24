@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "original software"]
 ---
 
 # The Sims sprite
@@ -52,7 +52,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-No document with the byte layout was read. The source of three readers was:
+Two of Maxis's own documents, in archived copies:
+
+- [Technical Notes on Object IFF File Format](https://web.archive.org/web/2023/https://linkedbyair.net/bin/The%20Sims%20Design%20Documents/117492995-The-Sims-Object-IFF-File-Format.pdf) (19 August 1999): the start of both kinds, the `SPR2` frame, its flags and codes, the palette, and part of the game's drawing code
+- [Generating sprite graphics in The Sims](https://web.archive.org/web/2023/https://linkedbyair.net/bin/The%20Sims%20Design%20Documents/117493049-The-Sims-Sprite-Generation.pdf): how the artists' pictures become sprites
+
+The source of three readers:
 
 - [FreeSO: `SPR.cs`](https://github.com/riperiperi/FreeSO/blob/2cf94cc76082d5fac47082ed22a06284601e1a67/TSOClient/tso.files/Formats/IFF/Chunks/SPR.cs) and [`SPR2.cs`](https://github.com/riperiperi/FreeSO/blob/2cf94cc76082d5fac47082ed22a06284601e1a67/TSOClient/tso.files/Formats/IFF/Chunks/SPR2.cs): both kinds, all versions
 - [Niotso: `spr.c`](https://github.com/fatbag/niotso/blob/66ce47351427fa37c683f61003e0d3aa6b84e4f7/Libraries/FileHandler/iff/spr.c) and [`spr2.c`](https://github.com/fatbag/niotso/blob/66ce47351427fa37c683f61003e0d3aa6b84e4f7/Libraries/FileHandler/iff/spr2.c): the same, with checks for bad files
@@ -73,7 +78,7 @@ None known. The `.iff` archive has only its name in common with the Amiga's IFF.
 
 ## Technical specification
 
-`SPR2` is little-endian. `SPR#` may be big-endian: then the first two bytes are zero, since no version needs more than two bytes.
+`SPR2` is little-endian. Maxis's notes say that `SPR#` is always big-endian. The two remakes take either order: if the first two bytes are zero, it is big-endian, since no version needs more than two bytes.
 
 ### Start of the resource, versions 502 to 505 and 1000
 
@@ -131,7 +136,7 @@ What is left of the row after the last run is transparent.
 | 14 | 2 | horizontal place |
 | 16 | | rows |
 
-Rows and runs start with one 16-bit number: the top 3 bits are the code, the other 13 the count. Row code 4 means *count* transparent rows, and 5 the end. Row code 0 means a row with pixels, and the count is its length in bytes with these two included. The runs are:
+Rows and runs start with one 16-bit number: the top 3 bits are the code, the other 13 the count. Row code 4 means *count* transparent rows, never 0 or 1 of them by Maxis's notes, and 5 the end. Row code 0 means a row with pixels, and the count is its length in bytes with these two included. The runs are:
 
 | Code | Each pixel holds |
 |---|---|
@@ -140,15 +145,18 @@ Rows and runs start with one 16-bit number: the top 3 bits are the code, the oth
 | 3 | nothing: *count* transparent pixels |
 | 6 | a palette number; one more byte at the end if the count is odd |
 
-Alpha goes from 0 to 31, where 31 is opaque, according to FreeSO. Niotso and Game Extractor do not say so. Pixels without a depth get 255 where they are transparent and 0 where they are not.
+A pixel is drawn if its depth is the same as or lower than what is already there. Alpha goes from 0 to 31, where 31 is opaque, according to FreeSO. Niotso and Game Extractor do not say so. Pixels without a depth get 255 where they are transparent and 0 where they are not.
 
 ## Open questions and notes
 
+- Maxis's notes give the numbering: versions below 1000 are `SPR#`, and 1000 is the first `SPR2`. They say that by 1999 `SPR#` was only used for special things such as walls and floors, and that the transparent palette number of an `SPR2` frame is probably never used for a stored pixel. They don't have version 1001.
+- Beside the sprites, the archive has `DGRP` resources: lists that say which sprites make up an object for each of 4 directions and 3 sizes. They are not described here; Maxis's notes have the code that reads them.
 - Game Extractor takes the start marker of an `SPR#` frame for two unknown bytes, reads only versions 502 to 505 and 1000, and accepts at most 50 frames. The two remakes have no such limit.
 - Niotso notes that some frames have impossible sizes, among them the third frame of every `SPR#` in the game's `sprites.iff`. Its reader skips them.
 
 ## Sources
 
+- [Maxis: Technical Notes on Object IFF File Format](https://web.archive.org/web/2023/https://linkedbyair.net/bin/The%20Sims%20Design%20Documents/117492995-The-Sims-Object-IFF-File-Format.pdf) and [Generating sprite graphics in The Sims](https://web.archive.org/web/2023/https://linkedbyair.net/bin/The%20Sims%20Design%20Documents/117493049-The-Sims-Sprite-Generation.pdf)
 - Date: [Wikipedia: The Sims](https://en.wikipedia.org/wiki/The_Sims_(video_game)) (4 February 2000, the game's release)
 - [Game Extractor: `Viewer_IFF_SPR.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_IFF_SPR.java)
 - [FreeSO: `SPR.cs`](https://github.com/riperiperi/FreeSO/blob/2cf94cc76082d5fac47082ed22a06284601e1a67/TSOClient/tso.files/Formats/IFF/Chunks/SPR.cs) and [`SPR2.cs`](https://github.com/riperiperi/FreeSO/blob/2cf94cc76082d5fac47082ed22a06284601e1a67/TSOClient/tso.files/Formats/IFF/Chunks/SPR2.cs)
