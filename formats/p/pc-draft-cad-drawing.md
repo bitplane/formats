@@ -61,7 +61,7 @@ None recorded yet.
 
 ## Technical specification
 
-No description was found. This was worked out from seven files, dated 1988 to 1991; the program was neither run nor taken apart. The names of things come from its [description](https://discmaster.textfiles.com/view/761/HallofFameCDROM.cdr/graphic1/pcdcad30.doc) and [help](https://discmaster.textfiles.com/view/761/HallofFameCDROM.cdr/graphic1/pcdcad1.exe/DRAFT3.HLP). All seven can be read to the end, and look right when drawn: a house plan in four versions, a foundation, a computer, and a sheet of line ends.
+No description was found. This was worked out from seven files, dated 1988 to 1991, and then checked with drawings made for the purpose in version 3.06g of the program, which was run but not taken apart. The names of things come from its [description](https://discmaster.textfiles.com/view/761/HallofFameCDROM.cdr/graphic1/pcdcad30.doc) and [help](https://discmaster.textfiles.com/view/761/HallofFameCDROM.cdr/graphic1/pcdcad1.exe/DRAFT3.HLP). All seven can be read to the end, and look right when drawn: a house plan in four versions, a foundation, a computer, and a sheet of line ends.
 
 A drawing has layers. A layer places objects, which are made of elements. There are no groups within groups.
 
@@ -74,9 +74,10 @@ Numbers have the low byte first. Positions are signed 16-bit integers, and **y p
 | 0 | 9 | name of the drawing, often empty |
 | 9 | 2 | number of layers |
 | 11 | 2 | number of objects |
-| 13 | 2 | not known; perhaps the current layer |
-| 15 | 4 | float: inches in one unit. 0.0625 in all samples, the value the program starts with |
-| 19 | 168 | not known; probably the ten views that Shift and a function key bring back |
+| 13 | 2 | the view on the screen, 0 to 9 |
+| 15 | 4 | float: inches in one unit. 0.0625 in all seven samples, the value the program starts with |
+| 19 | 160 | ten views of 16 bytes, which Shift and a function key bring back: i16 width, height, left, right, top, bottom, and x and y of the point distances are measured from |
+| 179 | 8 | i16 x1, y1, x2, y2: the extents. They only grow and can be set by hand, so they don't give the size of the drawing |
 | 187 | | the layers, then the objects |
 
 One file has 24 bytes after the last object. They are the end of an older, longer version of itself.
@@ -117,15 +118,34 @@ The same object can be placed many times. The ten doors of the house are two obj
 
 | Type | Element | What is different |
 |---|---|---|
-| 0 | nothing | all zeros but the last two fields |
+| 0 | point | at x1, y1. An object that is started with New begins with one at 0, 0 |
 | 1 | line | |
 | 2 | double line | the 4 bytes are u16 half the distance between the lines, and u16 the ends: two bits for each end, 0 to 3 |
 | 3 | box | opposite corners |
-| 5 | arc | x1, y1 is the centre and x2, y2 the start. The 4 bytes are a float: how far it goes, in radians |
-| 6 | ellipse | opposite corners of its box. Seen once |
+| 4 | circle | x1, y1 is the centre and x2, y2 a point on it |
+| 5 | arc | x1, y1 is the centre and x2, y2 the start. The 4 bytes are a float: how far it goes, in radians, clockwise on the screen |
+| 6 | ellipse | opposite corners of its box |
 | 7 | text | below |
 | 8, 9 | horizontal and vertical dimension | the two measured points. The last two fields are the size of the text, and an i16 with the y (8) or x (9) of the dimension line |
-| 11 | pattern | opposite corners of the area. The next u16 is the number of the object to fill it with |
+| 10 | bent curve | both ends. The 4 bytes are i16 x and y of the point that pulls it |
+| 11 | pattern | opposite corners of the area. The next u16 is the number of the object to fill it with, counted from 1 |
+| 13, 14 | joined line, smooth curve | below |
+
+Type 12 wasn't seen.
+
+**Joined line and smooth curve** (types 13 and 14) also have 18 bytes, with the points after them:
+
+| Size | Meaning |
+|---|---|
+| 2 | type |
+| 2, 2 | i16 x, y of the first point |
+| 2 | u16 number of points |
+| 4 | looks like an address in memory; ignore it |
+| 2 | 0 |
+| 2, 2 | line style, line width |
+| 4 each | i16 x, y of the points, the first one included |
+
+A dimension has no text. The program works out the number from the length, the scale of the drawing and a setting for units, and that setting is in its own file `DRAFT3.CFG` and not in the drawing.
 
 **Text** (type 7) has the same 18 bytes, with the letters after them:
 
@@ -144,7 +164,6 @@ Which program version wrote a file isn't in it. The change came between June 198
 
 ## Open questions and notes
 
-- Types 4 and 10 were not seen. The program also draws circles and conic curves, which are likely to be these
 - Two old files have an object with an element of type 2 that isn't a double line, followed by 18 bytes with the text `House Plan`. It looks like text from a still older version, and later versions dropped it
 - How the ends 0 to 3 of a double line look was not worked out
 - Libraries of objects (`.LIB`) were not looked at
@@ -153,6 +172,7 @@ Which program version wrote a file isn't in it. The change came between June 198
 
 - Date: <https://archive.org/details/PCD306G1_ZIP>
 - <https://discmaster.textfiles.com/file/761/HallofFameCDROM.cdr/graphic1/pcdcad30.doc>
+- Own test drawings from version 3.06g, December 2026
 - [dexvert: `src/format/image/pcDraftCAD.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/pcDraftCAD.js)
 - <https://archive.org/details/PCD306G1_ZIP>
 - <https://discmaster.textfiles.com/view/9297/Cream> of the Crop 1.iso/CAD/PCDCAD1.EXE/DRAFT3.HLP
