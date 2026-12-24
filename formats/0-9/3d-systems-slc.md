@@ -37,6 +37,7 @@ The description is for version 2.0. No other version was found.
 | Program | What it does |
 |---|---|
 | [Rhino 8](https://docs.mcneel.com/rhino/8/help/en-us/fileio/slice_slc_import_export.htm) | imports and exports |
+| [B9Creator](https://github.com/B9Creations/B9Creator/blob/107599731025a9d8c90086754c1bfdc6ca9e6e02/Root/B9Creator/b9layout/SlcExporter.cpp) | writes |
 | [Asiga Sleece](https://www.asiga.com/?p=1600) (free) | shows the slices, checks them, turns them into STL or PNG |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -68,7 +69,7 @@ Text of up to 2,048 bytes, ended by `0D 0A 1A`. Each entry is a word with a minu
 | Entry | Meaning |
 |---|---|
 | `-SLCVER` | version of the format |
-| `-UNIT` | `INCH` or `MM` |
+| `-UNIT` | `INCH` or `MM`. B9Creator writes `-UNITS MM` instead, so a reader should accept both. |
 | `-TYPE` | `PART`, `SUPPORT` or `WEB`. Outlines may be left open in `WEB` only |
 | `-PACKAGE` | program that made the file, up to 32 bytes |
 | `-EXTENTS` | smallest and largest x, y and z |
@@ -100,4 +101,5 @@ None recorded yet.
 
 - Date: [Paul Bourke: SLC file format](https://paulbourke.net/dataformats/slc/) ("around 1994")
 - [Rhino 8: Slice import and export](https://docs.mcneel.com/rhino/8/help/en-us/fileio/slice_slc_import_export.htm)
+- [B9Creator: writer for SLC](https://github.com/B9Creations/B9Creator/blob/107599731025a9d8c90086754c1bfdc6ca9e6e02/Root/B9Creator/b9layout/SlcExporter.cpp)
 - [Asiga: Sleece](https://www.asiga.com/?p=1600)
