@@ -97,6 +97,7 @@ Not documented. Versions 1 and 2 are text-like files, versions 3 to X2 are Micro
 ## Open questions and notes
 
 - PNGCrushCS has a request for this format: [issue 957](https://github.com/Hawkynt/PNGCrushCS/issues/957)
+- `.smf` is also a module file of [Stoll's knitting programs](../s/stoll-create-files.md).
 
 ## Sources
 

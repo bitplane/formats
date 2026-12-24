@@ -88,6 +88,7 @@ For libembroidery every byte with bit 1 clear is a cut, and any other a stitch. 
 ## Open questions and notes
 
 - libembroidery's name, Barudan, does not fit what pyembroidery and Embird say. pyembroidery reads both kinds and tells them apart.
+- `.dat` is also a [knitting program for Shima Seiki machines](../s/shima-seiki-dat.md).
 
 ## Sources
 

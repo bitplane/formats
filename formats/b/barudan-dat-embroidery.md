@@ -77,6 +77,7 @@ Moves count from the last position, in tenths of a millimetre. Bit 5 of the cont
 ## Open questions and notes
 
 - With one reader and no header, there is nothing to check the layout against.
+- `.dat` is also a [knitting program for Shima Seiki machines](../s/shima-seiki-dat.md).
 
 ## Sources
 

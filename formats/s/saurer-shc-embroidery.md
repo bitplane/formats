@@ -67,7 +67,7 @@ No description of the layout was found.
 
 ## Open questions and notes
 
-None recorded yet.
+- `.pat` is the ending of many formats. Two more for needlework are [Jane Greenoff's program](../j/jane-greenoff-cross-stitch.md) and [Innova quilting machines](../i/innova-autopilot-pat.md).
 
 ## Sources
 

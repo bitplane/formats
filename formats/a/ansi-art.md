@@ -152,6 +152,7 @@ The file holds no timing. The speed is that of the modem line or a number of byt
 ## Open questions and notes
 
 - The date of about 1985 has no source. TheDraw, the best-known early editor, came out in 1986.
+- `.ans` is also [Art and Stitch](../a/art-and-stitch-ans.md), an embroidery and quilting design.
 
 ## Sources
 

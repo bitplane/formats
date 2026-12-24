@@ -82,6 +82,7 @@ How the layers are stored was not found in any document. Krita's own source is t
 ## Open questions and notes
 
 - Krita's history page says the first public release came with KOffice 1.4 in 2004. Wikipedia gives 21 June 2005.
+- `.krz` is also [mySewnet Cross Stitcher](../m/mysewnet-cross-stitcher-krz.md), a cross stitch chart.
 
 ## Sources
 

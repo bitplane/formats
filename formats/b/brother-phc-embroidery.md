@@ -60,6 +60,7 @@ None recorded yet.
 ## Related formats
 
 - [Brother PHB embroidery](../b/brother-phb-embroidery.md): the other "ULT" format
+- [Brother PHX embroidery](../b/brother-phx-embroidery.md): a close relative, with its colours as red, green and blue
 - [Brother / Embrid PES](../b/brother-embrid-pes.md): Brother's main format, with the same stitch code
 
 ## Technical specification

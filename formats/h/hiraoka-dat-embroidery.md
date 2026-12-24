@@ -68,7 +68,7 @@ No description of the layout was found.
 
 ## Open questions and notes
 
-None recorded yet.
+- `.dat` is also a [knitting program for Shima Seiki machines](../s/shima-seiki-dat.md).
 
 ## Sources
 

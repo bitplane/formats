@@ -1,7 +1,7 @@
 ---
 id: pfaff-pc-designer-embroidery
 name: "Pfaff PC-Designer embroidery"
-also_known_as: ["PCD", "PCQ", "PCS", "PCM"]
+also_known_as: ["PCD", "PCD2", "PCQ", "PCS", "PCM"]
 kinds: ["vector"]
 extensions: ["pcd", "pcq", "pcs"]
 mime_types: []
@@ -26,7 +26,7 @@ A pattern for a Pfaff home embroidery machine, with the colours of the threads a
 
 ## How to recognise it
 
-There is no signature. The second byte says which kind it is, and it should fit the extension.
+In all but `.pcm`, the first byte is the character `2`. The second byte says which kind it is, and it should fit the extension.
 
 ## Versions and variants
 
@@ -38,6 +38,8 @@ There is no signature. The second byte says which kind it is, and it should fit 
 | 3 | `.pcs` | large, 115 × 120 mm |
 
 Wilcom's manual lists a fourth Pfaff extension, `.pcm`. pyembroidery has a separate reader for it.
+
+An older `.pcd`, from Pfaff's earlier design programs, is plain text. The kinds in the table came after it and are also called PCD2. No layout of the text kind was found. One of its columns is called "Quer", which is German for "across". A free DOS program by Kenneth Porter, [PCD2TEXT](http://web.archive.org/web/20061105111119/http://www.sewingwitch.com/sewing/bin/pcd2text.html) of June 1996, turned the newer kind into the older one, without the colours.
 
 ## What opens it
 
@@ -53,8 +55,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-One search found no layout from Pfaff. The source of three readers is used here:
+One search found no layout from Pfaff. A user's description and the source of three readers are used here:
 
+- [Kenneth Porter: Pfaff PCD2 file format](http://web.archive.org/web/20061105111135/http://www.sewingwitch.com/sewing/bin/pcd2fmt.html) (June 1999, archived)
 - [pyembroidery: `PcdReader.py`](https://github.com/EmbroidePy/pyembroidery/blob/c16d1b46390a1632ee36ff98eb8b3ec01934a8e9/pyembroidery/PcdReader.py)
 - [libembroidery: `format-pcd.c`](https://github.com/Embroidermodder/libembroidery/blob/b6ce12cbd199f71fe0b5c6e2645a6e2b9901acc8/format-pcd.c), [`format-pcq.c`](https://github.com/Embroidermodder/libembroidery/blob/b6ce12cbd199f71fe0b5c6e2645a6e2b9901acc8/format-pcq.c) and [`format-pcs.c`](https://github.com/Embroidermodder/libembroidery/blob/b6ce12cbd199f71fe0b5c6e2645a6e2b9901acc8/format-pcs.c)
 - [ThrEd4: `PCS.cpp`](https://github.com/dgswilkins/ThrEd4/blob/fc20babc9afc209de97807bc35aab8fe088111be/ThrEd4/PCS.cpp)
@@ -77,11 +80,11 @@ Numbers have their low byte first in `.pcd`, `.pcq` and `.pcs`.
 
 | Offset | Size | Meaning |
 |---|---|---|
-| 0 | 1 | version; ThrEd4 takes only `32` (the digit 2) |
+| 0 | 1 | version, always the character `2` (byte 0x32) |
 | 1 | 1 | kind and hoop, as above |
-| 2 | 2 | number of colours; ThrEd4 takes only 16 |
-| 4 | 4 each | colours: red, green, blue and a byte that isn't used |
-| after the colours | 2 | number of stitches |
+| 2 | 2 | number of colours: 16 in `.pcs`; 0 in `.pcd` and `.pcq` by Porter's description. ThrEd4 takes only 16 |
+| 4 | 4 each | colours: red, green, blue and a byte that isn't used. Porter has blue first and red third |
+| after the colours | 2 | number of stitches; by Porter, changes of colour aren't counted |
 | then | 9 each | stitch records |
 
 | Byte of a record | Size | Meaning |
@@ -97,10 +100,11 @@ The fractions come from ThrEd4; the other two readers skip these bytes. The posi
 | Command | Meaning |
 |---|---|
 | 0 | stitch |
+| 2 | stitch; Porter saw this only after an area was filled |
 | bit 0 set | change of thread. ThrEd4 has 3 here, and the first byte of the record is then the number of the colour |
 | bit 2 set | move without a stitch; a cut for libembroidery |
 
-ThrEd4 has 14 more bytes after the last record: the file name of a picture, or zeros.
+After the last record come 13 bytes with the file name of a BMP picture, then remarks that end in a zero byte. ThrEd4 has 14 bytes here, which fits a file with no remarks.
 
 If all the colours in the file are black, libembroidery looks for them in a separate file next to the pattern.
 
@@ -109,10 +113,16 @@ If all the colours in the file are black, libembroidery looks for them in a sepa
 ## Open questions and notes
 
 - The readers don't agree on the size of a step. ThrEd4 and pyembroidery, which were written apart from each other, both have 1/6 mm.
+- Nor do they agree with Porter on the order of the colours.
+- `.pcd` is also [Kodak Photo CD](../p/photo-cd.md), a picture.
 
 ## Sources
 
 - Date: no source
+- [Kenneth Porter: Pfaff PCD2 file format](http://web.archive.org/web/20061105111135/http://www.sewingwitch.com/sewing/bin/pcd2fmt.html)
+- [Kenneth Porter: PCD2TEXT](http://web.archive.org/web/20061105111119/http://www.sewingwitch.com/sewing/bin/pcd2text.html)
+- [Kenneth Porter: links about Pfaff](http://web.archive.org/web/20061105110740/http://www.sewingwitch.com/sewing/sewpfaff.html): "the older PCD text format"
+- [KXStitch: a request for Pfaff's format](https://sourceforge.net/p/kxstitch/feature-requests/5/): PCD2 follows an older kind in plain text
 - [Embird: file formats](https://www.embird.net/sw/embird/formats.htm)
 - [Wilcom EmbroideryStudio: supported machine file formats](https://docs.wilcom.com/embroiderystudio/27/en/OnlineHelp/Management/formats/formats-7.htm)
 - [pyembroidery: `PcmReader.py`](https://github.com/EmbroidePy/pyembroidery/blob/c16d1b46390a1632ee36ff98eb8b3ec01934a8e9/pyembroidery/PcmReader.py)

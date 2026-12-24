@@ -66,7 +66,7 @@ From GIMP's description: a header with its own size, the version, width, height,
 
 ## Open questions and notes
 
-None recorded yet.
+- Needlework programs have other `.pat` files, among them [Jane Greenoff's program](../j/jane-greenoff-cross-stitch.md), [Innova quilting machines](../i/innova-autopilot-pat.md) and [Saurer SHC](../s/saurer-shc-embroidery.md).
 
 ## Sources
 

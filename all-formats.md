@@ -1,6 +1,6 @@
 # All formats
 
-2039 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+2054 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -1942,6 +1942,7 @@
 |  | [Brother PEN stitch data](formats/b/brother-pen-embroidery.md) | pen | vector | open tool |
 |  | [Brother PHB embroidery](formats/b/brother-phb-embroidery.md) | phb | vector | open tool |
 |  | [Brother PHC embroidery](formats/b/brother-phc-embroidery.md) | phc | vector | open tool |
+|  | [Brother PHX embroidery](formats/b/brother-phx-embroidery.md) | phx | vector | open tool |
 |  | [Cadlogic Instinct drawing](formats/c/cadlogic-instinct-drawing.md) | dp | vector | nothing found |
 |  | [CHP!](formats/c/chp-kita.md) |  | raster | nothing found |
 |  | [Cross Stitch Paradise chart (DIZE)](formats/c/cross-stitch-paradise-dize.md) | dize | vector | closed program only |
@@ -1953,6 +1954,7 @@
 |  | [Dahao DHE embroidery](formats/d/dahao-dhe-embroidery.md) | dhe | vector | closed program only |
 |  | [Data Stitch STX embroidery](formats/d/data-stitch-stx-embroidery.md) | stx | vector | open tool |
 |  | [DataCAD AEC](formats/d/datacad-aec.md) | aec | vector | closed program only |
+|  | [DQP quilting file](formats/q/quilting-dqp.md) | dqp | vector | closed program only |
 |  | [DSZ embroidery](formats/d/dsz-embroidery.md) | dsz | vector | open tool |
 |  | [Eltac EXY embroidery](formats/e/eltac-exy-embroidery.md) | exy e01 | vector | open tool |
 |  | [Embrilliance BE design](formats/e/embrilliance-be-design.md) | be | vector | closed program only |
@@ -1963,6 +1965,7 @@
 |  | [FXG bitmap ("FXG01")](formats/f/fxg-bitmap.md) | fxg | game graphics, sprite or bitmap font | nothing found |
 |  | [GNU plotutils metafile](formats/g/gnu-plotutils-metafile.md) |  | vector | open tool |
 |  | [Gold Thread embroidery](formats/g/gold-thread-gt-embroidery.md) | gt | vector | open tool |
+|  | [Grace Pattern File (GPF)](formats/g/grace-pattern-file.md) | gpf | vector | closed program only |
 |  | [Happy TAP embroidery](formats/h/happy-tap-embroidery.md) | tap mon hp1 | vector | open tool |
 |  | [Harlequin page buffer](formats/h/harlequin-page-buffer.md) | pgb | raster | closed program only |
 |  | [Hiraoka DAT embroidery](formats/h/hiraoka-dat-embroidery.md) | dat | vector | closed program only |
@@ -1979,9 +1982,11 @@
 |  | [Juki AMS stitch data (M1, M2, M3)](formats/j/juki-ams-embroidery.md) | m1 m2 m3 | vector | closed program only |
 |  | [KeyCAD Deluxe](formats/k/keycad-deluxe.md) | kcw mdl | vector, 3D model or scene | closed program only |
 |  | [KinuPix KWS file](formats/k/kinupix-presentation.md) | kws | document, catalogue or container | nothing found |
+|  | [Kniterate machine file (KC)](formats/k/kniterate-kc.md) | kc | vector | open tool |
 |  | [KOMPAS-3D model](formats/k/kompas-3d-model.md) | m3d a3d | 3D model or scene | open tool |
 |  | [KrisCards card or template](formats/k/kriscards-card.md) | krs | raster | nothing found |
 |  | [Laesser MST embroidery](formats/l/laesser-mst-embroidery.md) | mst | vector | closed program only |
+|  | [LDF quilting file](formats/q/quilting-ldf.md) | ldf | vector | closed program only |
 |  | [Lightning Strike Video](formats/l/lightning-strike-video.md) |  | video | nothing found |
 |  | [MegaPaint bitmap (Amiga)](formats/m/megapaint-bitmap-amiga.md) | mpb | raster | nothing found |
 |  | [Melco OFM project](formats/m/melco-ofm-embroidery.md) | ofm | vector | open tool |
@@ -2007,6 +2012,8 @@
 |  | [Pixelmator Pro document](formats/p/pixelmator-pro.md) | pxd | raster and vector | library |
 |  | [Plan 9 plot](formats/p/plan-9-plot.md) |  | vector | open tool |
 |  | [PowerVR texture](formats/p/powervr-texture.md) | pvr | texture | open tool |
+|  | [Pro-Stitcher HQW quilting file](formats/p/pro-stitcher-hqw.md) | hqw | vector | closed program only |
+|  | [QDATA quilting file](formats/q/qdata-quilting-file.md) | qdata | vector | closed program only |
 |  | [qdEngine animation (QDA)](formats/q/qd-engine-qda.md) | qda | raster, animation, game graphics, sprite or bitmap font | open tool |
 |  | [QuiltDesign Creator outline (4QB)](formats/q/quiltdesign-creator-4qb.md) | 4qb | vector | closed program only |
 |  | [QuiltDesign Creator project (ECQ)](formats/q/quiltdesign-creator-ecq.md) | ecq | vector | closed program only |
@@ -2014,13 +2021,20 @@
 |  | [Saurer SLC embroidery (SAS, PLS)](formats/s/saurer-slc-embroidery.md) | sas pls | vector | closed program only |
 |  | [SEF embroidery](formats/s/sef-embroidery.md) | sef | vector | closed program only |
 |  | [Shadow Warrior 1993 beta graphics](formats/s/shadow-warrior-1993-beta-graphics.md) |  | raster, game graphics, sprite or bitmap font | open tool |
+|  | [Shima Knit Program (SKNP)](formats/s/shima-knit-program-sknp.md) | sknp | vector | nothing found |
+|  | [Shima Seiki knitting program (DAT)](formats/s/shima-seiki-dat.md) | dat | raster | open tool |
 |  | [Sierra Expanded embroidery (EYS, old DAT)](formats/s/sierra-expanded-embroidery.md) | eys dat | vector | closed program only |
 |  | [Singer CSD embroidery](formats/s/singer-csd-embroidery.md) | csd | vector | open tool |
 |  | [SK2](formats/s/sk2.md) | sk2 | vector | open tool |
+|  | [SLT quilting file](formats/q/quilting-slt.md) | slt | vector | closed program only |
 |  | [Sprint-Layout circuit board](formats/s/sprint-layout.md) | lay lay6 lmk | vector | open tool |
 |  | [Sprite Artist sprite](formats/s/sprite-artist-sprite.md) | spr | game graphics, sprite or bitmap font | nothing found |
 |  | [StarView Metafile](formats/s/starview-metafile.md) | svm | raster and vector | library |
 |  | [STICH embroidery file](formats/s/stich-embroidery.md) | stich | vector | nothing found |
+|  | [Stitch mesh (SMOBJ)](formats/s/smobj-stitch-mesh.md) | smobj sf | 3D model or scene | open tool |
+|  | [Stoll CREATE files (SDPF, SPF and others)](formats/s/stoll-create-files.md) | sdpf spef smf sii sgsf slsf spf spfm1 pal | vector | closed program only |
+|  | [Stoll M1plus pattern (MDV)](formats/s/stoll-m1plus-mdv.md) | mdv | vector | closed program only |
+|  | [Stoll machine program (SIN, JAC, SET, SETX)](formats/s/stoll-machine-program.md) | sin jac set setx | vector | closed program only |
 |  | [Sunstar DAT embroidery](formats/s/sunstar-dat-embroidery.md) | dat | vector | open tool |
 |  | [Sunstar SST embroidery](formats/s/sunstar-sst-embroidery.md) | sst | vector | open tool |
 |  | [SVGB](formats/s/svgb.md) | svgb | vector, icon or cursor | open tool |
@@ -2040,6 +2054,7 @@
 |  | [Wilcom T09 embroidery](formats/w/wilcom-t09-embroidery.md) | t09 | vector | open tool |
 |  | [XSPro thread palette (RNG)](formats/x/xspro-thread-palette.md) | rng | document, catalogue or container | open tool |
 |  | [XY quilting path](formats/x/xy-quilting-path.md) | xy | vector | closed program only |
+|  | [Yarn curves (YARNS)](formats/y/yarns-yarn-curves.md) | yarns | 3D model or scene | open tool |
 |  | [Yongnam YNG rhinestone design](formats/y/yongnam-yng-rhinestone.md) | yng | vector | closed program only |
 |  | [ZSK TC embroidery](formats/z/zsk-tc-embroidery.md) | zxy z00 z01 z02 z03 z36 | vector | open tool |
 |  | [ZSK USA embroidery](formats/z/zsk-usa-embroidery.md) | zsk | vector | open tool |
@@ -2372,6 +2387,7 @@
 - DAISY-DOT: see [Atari 8-bit Daisy-Dot font](formats/a/atari-8-bit-daisy-dot-font.md)
 - DAT: see [Hiraoka DAT embroidery](formats/h/hiraoka-dat-embroidery.md)
 - DAT: see [Prince of Persia pictures (DAT)](formats/p/prince-of-persia-graphics.md)
+- DAT: see [Shima Seiki knitting program (DAT)](formats/s/shima-seiki-dat.md)
 - DATA.DAT (The Lost Vikings): see [The Lost Vikings and Blackthorne graphics](formats/l/lost-vikings-graphics.md)
 - DAW: see [Desktop Adventures tiles](formats/d/desktop-adventures-tiles.md)
 - DC2: see [DesignCAD](formats/d/designcad.md)
@@ -2402,6 +2418,7 @@
 - DLX: see [Pushover graphics](formats/p/pushover-graphics.md)
 - DM/PL: see [DMPL](formats/d/dmpl.md)
 - DM2: see [Gatan Digital Micrograph 2](formats/g/gatan-digital-micrograph-2.md)
+- DQP: see [DQP quilting file](formats/q/quilting-dqp.md)
 - DRG: see [AllyCAD drawing](formats/a/allycad-drawing.md)
 - DRG: see [AtariCAD](formats/a/ataricad.md)
 - DSN: see [Nova DSN embroidery](formats/n/nova-dsn-embroidery.md)
@@ -2517,6 +2534,7 @@
 - GM: see [Autologic GM / GM2 / GM4](formats/a/autologic-gm-gm2-gm4.md)
 - GNU graphics metafile: see [GNU plotutils metafile](formats/g/gnu-plotutils-metafile.md)
 - GPC: see [Adv98 GPC](formats/a/adv98-gpc.md)
+- GPF: see [Grace Pattern File (GPF)](formats/g/grace-pattern-file.md)
 - GR2_: see [AdvSys GR2](formats/a/advsys-gr2.md)
 - GRXP: see [Atari ST Grafix GRX](formats/a/atari-st-grafix-grx.md)
 - GT: see [Gold Thread embroidery](formats/g/gold-thread-gt-embroidery.md)
@@ -2548,6 +2566,7 @@
 - HGB: see [Amstrad CPC HinterGrundBild](formats/a/amstrad-cpc-hintergrundbild.md)
 - HGR: see [Apple II lo-res / hi-res screen dump](formats/a/apple-ii-lo-res-hi-res-screen-dump.md)
 - HKV: see [Vexcel MFF / MFF2](formats/v/vexcel-mff-mff2.md)
+- HQW: see [Pro-Stitcher HQW quilting file](formats/p/pro-stitcher-hqw.md)
 - HRES resource file: see [SAGA2 engine graphics](formats/s/saga2-engine-graphics.md)
 - HRM: see [Atari ST Highres Medium](formats/a/atari-st-highres-medium.md)
 - HUF: see [Magic Pockets graphics](formats/m/magic-pockets-graphics.md)
@@ -2617,6 +2636,7 @@
 - J2C: see [JPEG 2000 codestream](formats/j/jpeg-2000-codestream.md)
 - J2K: see [JPEG 2000 codestream](formats/j/jpeg-2000-codestream.md)
 - J2T: see [Jazz Jackrabbit 2 tile set (.j2t)](formats/j/jazz-jackrabbit-2-tiles.md)
+- JAC: see [Stoll machine program (SIN, JAC, SET, SETX)](formats/s/stoll-machine-program.md)
 - JAII: see [JPEG AI](formats/j/jpeg-ai.md)
 - JAIS: see [JPEG AI](formats/j/jpeg-ai.md)
 - JBIG1: see [JBIG](formats/j/jbig.md)
@@ -2639,6 +2659,7 @@
 - Joint BIIF Profile: see [National Imagery Transmission Format](formats/n/national-imagery-transmission-format.md)
 - Juki EMS: see [Juki AMS stitch data (M1, M2, M3)](formats/j/juki-ams-embroidery.md)
 - KAP: see [BSB](formats/b/bsb.md)
+- KC: see [Kniterate machine file (KC)](formats/k/kniterate-kc.md)
 - KCW: see [KeyCAD Deluxe](formats/k/keycad-deluxe.md)
 - KDC: see [Kodak DC40/DC50/DC120 (KDC)](formats/k/kodak-dc40-dc50-dc120.md)
 - KDREAMS.EGA: see [id Software graphics file (EGAGRAPH)](formats/e/egagraph.md)
@@ -2677,6 +2698,7 @@
 - LAY6: see [Sprint-Layout circuit board](formats/s/sprint-layout.md)
 - LBM: see [ILBM](formats/i/ilbm.md)
 - LBV: see [Mythos Visage (VGS, VDA, VDX)](formats/m/mythos-visage.md)
+- LDF: see [LDF quilting file](formats/q/quilting-ldf.md)
 - LDOG: see [Laughing Dog Screen Maker](formats/l/laughing-dog-screen-maker.md)
 - LEAD CMP: see [CMP](formats/c/cmp.md)
 - LFN: see [Little Big Adventure graphics](formats/l/little-big-adventure-graphics.md)
@@ -2717,6 +2739,7 @@
 - MCM: see [Atari 8-bit Multi Color Map (MCM)](formats/a/atari-8-bit-multi-color-map.md)
 - MD GEL: see [Amersham Biosciences Gel](formats/a/amersham-biosciences-gel.md)
 - MDP: see [MDA](formats/m/mda.md)
+- MDV: see [Stoll M1plus pattern (MDV)](formats/s/stoll-m1plus-mdv.md)
 - MEDUSA sheet: see [Medusa 2D drawing](formats/m/medusa-2d-drawing.md)
 - MENU.000: see [Jazz Jackrabbit menu and panel](formats/j/jazz-jackrabbit-screens.md)
 - MFG: see [Realms of Chaos graphics](formats/r/realms-of-chaos-graphics.md)
@@ -2876,6 +2899,7 @@
 - PBX: see [QuantumPaint](formats/q/quantumpaint.md)
 - PC98 GPCFILE: see [Adv98 GPC](formats/a/adv98-gpc.md)
 - PCD: see [Pfaff PC-Designer embroidery](formats/p/pfaff-pc-designer-embroidery.md)
+- PCD2: see [Pfaff PC-Designer embroidery](formats/p/pfaff-pc-designer-embroidery.md)
 - PCM: see [Pfaff PC-Designer embroidery](formats/p/pfaff-pc-designer-embroidery.md)
 - PCP: see [Atari ST Grafik](formats/a/atari-st-grafik.md)
 - PCQ: see [Pfaff PC-Designer embroidery](formats/p/pfaff-pc-designer-embroidery.md)
@@ -2895,6 +2919,7 @@
 - PGB: see [Harlequin page buffer](formats/h/harlequin-page-buffer.md)
 - PHB: see [Brother PHB embroidery](formats/b/brother-phb-embroidery.md)
 - PHC: see [Brother PHC embroidery](formats/b/brother-phc-embroidery.md)
+- PHX: see [Brother PHX embroidery](formats/b/brother-phx-embroidery.md)
 - PI1: see [Cinématique pictures (Future Wars, Operation Stealth)](formats/c/cinematique-graphics.md)
 - PIC: see [Lotus 1-2-3 Chart](formats/l/lotus-1-2-3-chart.md)
 - PIC: see [SeXoniX PIC](formats/s/sexonix-pic.md)
@@ -2954,6 +2979,7 @@
 - QCAD thumbnail: see [AutoSketch](formats/a/autosketch.md)
 - QD Engine sprite: see [qdEngine animation (QDA)](formats/q/qd-engine-qda.md)
 - QDA: see [qdEngine animation (QDA)](formats/q/qd-engine-qda.md)
+- QDATA: see [QDATA quilting file](formats/q/qdata-quilting-file.md)
 - QDV (Random Dot Software): see [QDV (Giffer)](formats/q/qdv-giffer.md)
 - QFS: see [FSH (EA Sports)](formats/f/fsh-ea-sports.md)
 - QGF: see [QMK Quantum Graphics Format](formats/q/qmk-qgf.md)
@@ -3002,13 +3028,17 @@
 - SAM: see [Flight of the Amazon Queen sprites (BBK, ACT, SAM)](formats/a/amazon-queen-sprites.md)
 - SAS: see [Saurer SLC embroidery (SAS, PLS)](formats/s/saurer-slc-embroidery.md)
 - SCR: see [Amstrad CPC screen dump](formats/a/amstrad-cpc-screen-dump.md)
+- SDPF: see [Stoll CREATE files (SDPF, SPF and others)](formats/s/stoll-create-files.md)
 - SDT: see [Becker & Hickl SDT FLIM](formats/b/becker-hickl-sdt-flim.md)
 - SEF xp: see [SEF embroidery](formats/s/sef-embroidery.md)
 - SEQ: see [The Last Express pictures](formats/l/last-express-graphics.md)
 - SET: see [Cinématique pictures (Future Wars, Operation Stealth)](formats/c/cinematique-graphics.md)
+- SET: see [Stoll machine program (SIN, JAC, SET, SETX)](formats/s/stoll-machine-program.md)
+- SETX: see [Stoll machine program (SIN, JAC, SET, SETX)](formats/s/stoll-machine-program.md)
 - SEW: see [Brother BAS sewing data](formats/b/brother-bas-sew.md)
 - SGILOG: see [LogLuv TIFF](formats/l/logluv-tiff.md)
 - SGILOG24: see [LogLuv TIFF](formats/l/logluv-tiff.md)
+- SGSF: see [Stoll CREATE files (SDPF, SPF and others)](formats/s/stoll-create-files.md)
 - SH3: see [Apple IIGS 3200-colour (3201 / SH3)](formats/a/apple-iigs-3200-colour.md)
 - SHA: see [SHA (Jill of the Jungle, Xargon)](formats/j/jill-sha.md)
 - SHAP: see [Prince of Persia pictures (DAT)](formats/p/prince-of-persia-graphics.md)
@@ -3020,18 +3050,28 @@
 - SHR (Timex): see [ZX Spectrum Next screenshot](formats/z/zx-spectrum-next-screenshot.md)
 - SHV: see [Husqvarna Viking SHV embroidery](formats/h/husqvarna-viking-shv-embroidery.md)
 - SIF: see [Atari 8-bit Super-IRG font](formats/a/atari-8-bit-super-irg-font.md)
+- SII: see [Stoll CREATE files (SDPF, SPF and others)](formats/s/stoll-create-files.md)
 - SIM: see [Aurora SIM](formats/a/aurora-sim.md)
+- SIN: see [Stoll machine program (SIN, JAC, SET, SETX)](formats/s/stoll-machine-program.md)
 - SKD: see [AutoSketch](formats/a/autosketch.md)
 - SKF: see [AutoSketch](formats/a/autosketch.md)
+- SKNP: see [Shima Knit Program (SKNP)](formats/s/shima-knit-program-sknp.md)
 - SL2: see [ZX Spectrum Next screenshot](formats/z/zx-spectrum-next-screenshot.md)
 - SLC: see [3D Systems SLC](formats/0-9/3d-systems-slc.md)
 - SLC: see [Saurer SLC embroidery (SAS, PLS)](formats/s/saurer-slc-embroidery.md)
 - SLDY: see [3i SlideBook](formats/0-9/3i-slidebook.md)
 - SLP: see [Age of Empires Graphics File](formats/a/age-of-empires-graphics-file.md)
 - SLR: see [ZX Spectrum Next screenshot](formats/z/zx-spectrum-next-screenshot.md)
+- SLSF: see [Stoll CREATE files (SDPF, SPF and others)](formats/s/stoll-create-files.md)
+- SLT: see [SLT quilting file](formats/q/quilting-slt.md)
 - SLX picture: see [SLUDGE engine graphics](formats/s/sludge-engine-graphics.md)
+- SMF: see [Stoll CREATE files (SDPF, SPF and others)](formats/s/stoll-create-files.md)
+- SMOBJ: see [Stitch mesh (SMOBJ)](formats/s/smobj-stitch-mesh.md)
 - SP: see [Mystic Towers sprites](formats/m/mystic-towers-sprites.md)
 - SPCImage: see [Becker & Hickl SDT FLIM](formats/b/becker-hickl-sdt-flim.md)
+- SPEF: see [Stoll CREATE files (SDPF, SPF and others)](formats/s/stoll-create-files.md)
+- SPF: see [Stoll CREATE files (SDPF, SPF and others)](formats/s/stoll-create-files.md)
+- SPFM1: see [Stoll CREATE files (SDPF, SPF and others)](formats/s/stoll-create-files.md)
 - SPK: see [StarCraft star background](formats/s/starcraft-star-background.md)
 - SPL: see [Cinématique pictures (Future Wars, Operation Stealth)](formats/c/cinematique-graphics.md)
 - SPR: see [Atari 8-bit SprEd](formats/a/atari-8-bit-spred.md)
@@ -3077,6 +3117,7 @@
 - Sierra Expanded: see [Sierra Expanded embroidery (EYS, old DAT)](formats/s/sierra-expanded-embroidery.md)
 - Simple Vector Field: see [OOMMF vector field](formats/o/oommf-ovf.md)
 - Singer EU: see [Singer CSD embroidery](formats/s/singer-csd-embroidery.md)
+- Sintral: see [Stoll machine program (SIN, JAC, SET, SETX)](formats/s/stoll-machine-program.md)
 - SketchUp thumbnail: see [SketchUp model (SKP)](formats/s/sketchup.md)
 - Sliced HAM (SHAM): see [ILBM](formats/i/ilbm.md)
 - SlideBook SLD: see [3i SlideBook](formats/0-9/3i-slidebook.md)
@@ -3242,6 +3283,7 @@
 - Xeen sprite: see [World of Xeen pictures (Might and Magic IV and V)](formats/x/xeen-graphics.md)
 - Y422: see [YUV](formats/y/yuv.md)
 - YAL: see [Arts & Letters clip art library](formats/a/arts-letters-clip-art-library.md)
+- YARNS: see [Yarn curves (YARNS)](formats/y/yarns-yarn-curves.md)
 - YCbCr 4:2:2: see [YUV](formats/y/yuv.md)
 - YNG: see [Yongnam YNG rhinestone design](formats/y/yongnam-yng-rhinestone.md)
 - YODADEMO.DTA: see [Desktop Adventures tiles](formats/d/desktop-adventures-tiles.md)
@@ -3267,6 +3309,7 @@
 - Zoner Bitmap: see [BMI (Zoner)](formats/b/bmi-zoner.md)
 - Zork Nemesis TGA: see [Z-Vision TGZ picture](formats/z/z-vision-tgz.md)
 - Zork: Grand Inquisitor TGZ: see [Z-Vision TGZ picture](formats/z/z-vision-tgz.md)
+- augmented stitch mesh: see [Stitch mesh (SMOBJ)](formats/s/smobj-stitch-mesh.md)
 - basisu: see [Basis Universal](formats/b/basis-universal.md)
 - bh_expl.dat: see [Solar Winds sprites](formats/s/solar-winds-sprites.md)
 - bob bank: see [Flight of the Amazon Queen sprites (BBK, ACT, SAM)](formats/a/amazon-queen-sprites.md)
@@ -3283,6 +3326,7 @@
 - iView Media Pro: see [Media Pro](formats/m/media-pro.md)
 - icon set: see [Command & Conquer tileset](formats/c/command-and-conquer-tileset.md)
 - image/t38: see [T.38 fax stream](formats/t/t-38-fax.md)
+- k-code: see [Kniterate machine file (KC)](formats/k/kniterate-kc.md)
 - libplot metafile: see [GNU plotutils metafile](formats/g/gnu-plotutils-metafile.md)
 - libvips image: see [VIPS](formats/v/vips.md)
 - mdipack: see [MDP (FireAlpaca)](formats/m/mdp-firealpaca.md)

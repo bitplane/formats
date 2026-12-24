@@ -164,6 +164,7 @@ The [pcd2html](https://web.archive.org/web/20121130071319/http://fam-tille.de/de
 - Pillow reads only the 768 by 512 base picture
 - ImageMagick reads the larger sizes
 - Kodak never published the format; the encyclopedia says it threatened people who tried to work it out. Open readers go back to the program hpcdtoppm.
+- `.pcd` is also a [Pfaff embroidery pattern](../p/pfaff-pc-designer-embroidery.md).
 
 ## Sources
 

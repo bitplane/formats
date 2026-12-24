@@ -74,6 +74,7 @@ Copies of NeoPaint are listed in Wikipedia's references. According to dexvert, t
 ## Open questions and notes
 
 - No open program was found that reads the pattern files.
+- Needlework programs have other `.pat` files, among them [Jane Greenoff's program](../j/jane-greenoff-cross-stitch.md), [Innova quilting machines](../i/innova-autopilot-pat.md) and [Saurer SHC](../s/saurer-shc-embroidery.md).
 
 ## Sources
 

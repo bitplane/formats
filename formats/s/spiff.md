@@ -97,6 +97,7 @@ SPIFF files contain a JPEG APP8 segment, with an identifier of "SPIFF".
 - a published standard (ITU-T T.84)
 - most files hold ordinary JPEG
 - PNGCrushCS's Spiff entry hands the packed data back as grey pixels without decoding it, so it is not counted as a reader
+- `.spf` is also a pattern of [Stoll's knitting programs](../s/stoll-create-files.md).
 
 ## Sources
 

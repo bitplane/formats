@@ -78,6 +78,7 @@ For each pixel the mask chooses between foreground and background.
 ## Open questions and notes
 
 - The author of the notes found no LuraDocument file made by any program other than IrfanView's plug-in.
+- `.ldf` is also a [quilting file](../q/quilting-ldf.md).
 
 ## Sources
 
