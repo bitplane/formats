@@ -98,6 +98,7 @@ The licence does not allow taking the program apart.
 
 ## Related formats
 
+- [KeyCAD Complete](../k/keycad-complete.md) drawings have this layout after another start. One of version 157 also has an object 39, a polygon, described there
 - [Draft Choice for Windows drawing](../d/draft-choice-for-windows-drawing.md), by the same maker. TrID's pattern for it is a length byte, a name and `1A`, just like the start of a drawing by 2.15. Nothing more is known about how they relate. The `.dcw` files described here are not in that format: they have the DOS layout, with a Windows font in the settings
 
 ## Technical specification
