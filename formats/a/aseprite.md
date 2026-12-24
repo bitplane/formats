@@ -60,6 +60,7 @@ None recorded yet.
 ## Related formats
 
 - [FLI/FLC](../f/fli-flc.md): the header and the division into frames and parts come from this format
+- [Adobe Swatch Exchange](../a/adobe-swatch-exchange.md): palettes with the same ending `.ase`
 
 ## Technical specification
 

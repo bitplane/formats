@@ -113,6 +113,7 @@ None recorded yet.
 ## Related formats
 
 - [PaintShop Pro Browser Cache](../p/paintshop-pro-browser-cache.md): thumbnails made by the same program
+- [JASC palette](../j/jasc-palette.md): the palettes of the program
 
 ## Technical specification
 

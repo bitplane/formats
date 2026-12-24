@@ -64,7 +64,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Related formats
 
-None known.
+- [Scribus colour swatches](../s/scribus-color-swatches.md): the palettes of the program
 
 ## Technical specification
 

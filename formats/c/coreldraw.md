@@ -144,6 +144,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [CMX](../c/cmx.md)
 - [CorelChart](../c/corelchart.md)
 - [CorelMOSAIC library](../c/corelmosaic-library.md)
+- [Corel palette](../c/corel-palette.md) and [Corel XML palette](../c/corel-xml-palette.md)
 - [CorelMOVE](https://fileformats.archiveteam.org/wiki/CorelMOVE)
 - [Corel R.A.V.E.](https://fileformats.archiveteam.org/wiki/Corel_R.A.V.E.)
 - [SHW (Corel)](https://fileformats.archiveteam.org/wiki/SHW_(Corel))

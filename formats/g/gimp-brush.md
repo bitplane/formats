@@ -66,6 +66,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Related formats
 
 - [GIMP Animated Brush](../g/gimp-animated-brush.md)
+- [GIMP palette](../g/gimp-palette.md) and [GIMP gradient](../g/gimp-gradient.md): other sets for the program
 - [GIMP](https://fileformats.archiveteam.org/wiki/GIMP)
 There is a third kind of GIMP brush file, GIMP Parametric Brush (.vbr), but it is probably of little interest to applications other than GIMP.
 

@@ -59,6 +59,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Related formats
 
 - [GIMP Brush](../g/gimp-brush.md): almost the same layout
+- [GIMP palette](../g/gimp-palette.md) and [GIMP gradient](../g/gimp-gradient.md): other sets for the program
 
 ## Technical specification
 

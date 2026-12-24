@@ -55,6 +55,7 @@ None recorded yet.
 ## Related formats
 
 - [BIF (Image Alchemy)](../b/bif-image-alchemy.md): a picture format of the same program.
+- [JASC palette](../j/jasc-palette.md) and [Microsoft RIFF Palette](../m/microsoft-riff-palette.md): other palettes with the ending `.pal`
 
 ## Technical specification
 

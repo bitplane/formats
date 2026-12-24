@@ -75,6 +75,7 @@ None recorded yet.
 ## Related formats
 
 - [SVG](../s/scalable-vector-graphics.md): the open web format with the same aim
+- [Xara palette](../x/xara-palette.md): the colour books of the program
 
 ## Technical specification
 

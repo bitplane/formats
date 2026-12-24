@@ -69,6 +69,7 @@ None recorded yet.
 ## Related formats
 
 - [JPEG](../j/jpeg.md): pictures of this kind can be stored inside
+- [Flash Color Set](../f/flash-color-set.md): the palettes of the program Flash
 
 ## Technical specification
 

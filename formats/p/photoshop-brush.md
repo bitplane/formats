@@ -80,6 +80,7 @@ None recorded yet.
 
 - [GIMP brush](../g/gimp-brush.md): another program's brush format
 - [PSD](../p/psd.md): the new kind uses the same tagged blocks
+- [Photoshop Color Swatches](../p/photoshop-color-swatches.md) and [Photoshop Gradient](../p/photoshop-gradient.md): other sets for the program
 
 ## Technical specification
 

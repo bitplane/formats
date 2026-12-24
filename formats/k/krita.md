@@ -69,6 +69,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Related formats
 
 - [OpenRaster](../o/openraster.md): a similar format shared between programs
+- [Krita palette](../k/krita-palette.md): the palettes of the program
 
 ## Technical specification
 

@@ -65,6 +65,7 @@ None recorded yet.
 
 - [Skencil SK](../s/skencil-sk.md): the format it grew out of
 - [SK2](../s/sk2.md): the format after it
+- [sK1 palette](../s/sk1-palette.md): the palettes of the program
 
 ## Technical specification
 

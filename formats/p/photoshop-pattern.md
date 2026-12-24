@@ -70,6 +70,7 @@ Adobe Photoshop.
 
 - [PSD](../p/psd.md): can contain the same pattern records
 - [Photoshop brush](../p/photoshop-brush.md) and [Photoshop custom shapes (CSH)](../p/photoshop-custom-shape-csh.md): other libraries of the same program
+- [Photoshop Color Swatches](../p/photoshop-color-swatches.md) and [Photoshop Gradient](../p/photoshop-gradient.md): its colours and blends
 
 ## Technical specification
 

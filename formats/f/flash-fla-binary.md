@@ -81,6 +81,7 @@ FutureSplash Animator (FutureWave), Macromedia Flash 1 to 8, Adobe Flash CS3 and
 ## Related formats
 
 - [SWF](../s/swf.md), the finished film that Flash makes from this file.
+- [Flash Color Set](../f/flash-color-set.md), the palettes of the program.
 - [Flash and Animate document, XML (XFL, ZIP FLA)](../f/flash-xfl.md), the format that took its place in 2010.
 - [AniCraft project](../a/anicraft.md), a new program that opens both.
 

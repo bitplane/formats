@@ -110,6 +110,7 @@ None recorded yet.
 - [Encapsulated PostScript](../e/encapsulated-postscript.md): the older files are a form of it
 - PDF: wraps the files since version 9
 - [Adobe Illustrator Exchange](../a/adobe-illustrator-exchange.md): a different format by Esri, in spite of the name
+- [Adobe Swatch Exchange](../a/adobe-swatch-exchange.md): palettes shared with other programs of Adobe
 
 ## Technical specification
 

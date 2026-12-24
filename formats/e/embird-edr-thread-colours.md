@@ -45,6 +45,7 @@ The `.inf` list is on the page of [Melco EXP](../m/melco-exp-embroidery.md).
 | [Embird](https://www.embird.net/manual/0300formats.htm) | reads and writes `.edr` and `.col` |
 | [pystitch](https://github.com/inkstitch/pystitch) and pyembroidery (Python) | read and write `.edr` and `.col` when asked to; they don't look for them beside a design |
 | [libembroidery](https://github.com/Embroidermodder/libembroidery) | reads and writes `.edr` and `.rgb` |
+| [UniConvertor](https://github.com/sk1-project/uniconvertor/blob/973d5b6f8fccce7e7bf9bc88e91bc80f9f9d9472/src/uc2/formats/edr_pal/edr_model.py) (Python) | reads and writes `.edr` |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
