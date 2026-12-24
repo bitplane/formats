@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["fastCAD", "easyCADDrawing", "fastCADForWindowsDrawing"]
 opened_by: "closed program only"
 status: researched
-needs: ["date", "specification", "reverse engineering"]
+needs: ["date", "reverse engineering"]
 ---
 
 # EasyCAD / FastCAD
@@ -96,7 +96,7 @@ From the help texts of the DOS programs, which list the same things:
 
 ### FCW
 
-The header is from the article on FCW. The rest was worked out from five samples of versions 5.06 to 6.03, and the chain of blocks runs to the last byte in all of them.
+The header is from the article on FCW. The rest was worked out from samples of versions 5.06 to 6.03, first five and later 14 more. In all of them the chain of blocks runs to the last byte. Of the 14, one has no objects and the other 13 are maps from Campaign Cartographer; drawn from this description they look right, with all 1,712 symbols in place.
 
 | Offset | Size | Contents |
 |---|---|---|
@@ -110,22 +110,48 @@ The header is from the article on FCW. The rest was worked out from five samples
 
 The compression is the "implode" method of PKWARE's Data Compression Library, in one piece.
 
-After the header the file is a chain of blocks. Each starts with its length as a 32-bit number, counting those four bytes, and the byte after it is its kind. Settings come first, then lists such as line styles and fonts, then the drawing. Numbers have the low byte first, and coordinates are 4-byte floating-point numbers.
+After the header the file is a chain of blocks. Each starts with its length as a u32, counting those four bytes, and the byte after it is its kind. Numbers have the low byte first, and coordinates are f32.
 
-Kinds of block in the drawing, judged from their contents:
+Blocks of kind 0 that are longer than 5 bytes are settings and tables, and the byte at 5 says which. In a table every entry starts with its own length as a u32:
 
-| Kind | Length | Object |
+| Byte at 5 | Table | First entry | Number of an entry | Name in an entry |
+|---|---|---|---|---|
+| 3 | layers | 16 | u16 at 4 | 10 |
+| 6 | line styles | 18 | u16 at 4 | 18 |
+| 7 | fills | 16 | u16 at 6 | 9; for a pattern, 8 bytes with 8 × 8 dots follow the name |
+
+The objects come next. Every one starts with:
+
+| Offset | Contents |
+|---|---|
+| 7 | u8 colour |
+| 8 | u8 second colour, mostly the same |
+| 12 | u16 layer |
+| 14 | u16 line style |
+| 18 | u16 fill |
+| 20 | f32 width of the line |
+| 24 | u32 number of the object |
+
+| Kind | Object | Data from offset 28 |
 |---|---|---|
-| 2 | 44 | line: two points at offset 28 |
-| 3 | varies | path or polygon |
-| 5 | varies | text |
-| 6 | 40 | circle: centre and radius at offset 28 |
-| 7 | 48 | arc: centre, radius and two angles at offset 28 |
-| 9 | 56 | ellipse or part of one |
-| 28 | 88 | something with a name and the corners of a box |
-| 29 | 136 | a symbol put into the drawing, with its name |
+| 1 | point | x, y |
+| 2 | line | two points |
+| 3 | path or polygon | u8 0 for straight, 1 or 2 for smooth; u8; f32 start and f32 end; u16 number of points; u8 with 0x80 set when closed; u8; the points |
+| 5 | text | two bytes; x, y; height; width compared with normal; angle in degrees; 10 more bytes; the text from 60 |
+| 6 | circle | centre, radius |
+| 7 | arc | centre, radius, start angle, angle covered |
+| 8 | ellipse | centre, long radius, short radius as a part of the long one, angle |
+| 9 | part of an ellipse | the same, then start angle and angle covered |
+| 10 | area to click on | two corners, then other numbers; from 68 a command, such as one to open another map |
+| 17 | group | objects follow |
+| 18 | one shape from several paths | paths follow |
+| 28 | definition of a symbol | two corners with three numbers each; name from 56; its objects follow |
+| 29 | placed symbol | two corners with three numbers each; name from 52, 32 bytes; u32; from 88 a matrix of 3 rows with 4 numbers, the last of each row being the shift |
+| 129 | notes | a name, and text from 62 |
 
-A block of 5 bytes ends a list.
+Angles are in radians unless the table says degrees. Objects that follow a group, shape or definition stand between a block of kind 0 and one of kind 1, both 5 bytes long.
+
+Start and end of a path count its points: from 0 to the number of points, or one less when it is open. In 128 of about 21,000 paths they are different, and then only that part of the path is probably meant to be seen. Kind 1 was drawn as a cubic B-spline, which looks right but wasn't compared with the program. Some paths have a few bytes too many at the end, which look like points that were removed.
 
 ### FCD and EC
 
@@ -137,9 +163,9 @@ Only what the small C program writes is known. The first line is a file name. Ea
 
 ## Open questions and notes
 
-- Campaign Cartographer, a map drawing program, is based on FastCAD and uses `.fcw` files. Two of the samples are its maps
+- Campaign Cartographer, a map drawing program, is based on FastCAD and uses `.fcw` files. Two of the first five samples and 13 of the later 14 are its maps
 - An archive.org search for either name found nothing
-- The meaning of the first 28 bytes of each object in FCW, such as its colour and layer, was not worked out
+- In FCW, the u16 at 16 of each object, the colour table and the difference between the two kinds of smooth path were not worked out
 - People [write add-ons for Campaign Cartographer in C++ or C#](https://forum.profantasy.com/discussion/comment/5095/); whether the documents for that describe the file was not checked
 
 ## Sources
