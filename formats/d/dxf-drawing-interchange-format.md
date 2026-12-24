@@ -45,7 +45,7 @@ The contents follow the AutoCAD versions; see [DWG (AutoCAD Drawing)](../d/dwg-a
 | `AC1018`, `AC1021` | R2004, R2007 | reads and writes | yes; R2007 unless told otherwise |
 | `AC1024`, `AC1027`, `AC1032` | R2010, R2013, R2018 | reads and writes | yes |
 
-From [ezdxf](https://ezdxf.readthedocs.io/en/stable/introduction.html) and [LibreCAD](https://raw.githubusercontent.com/LibreCAD/LibreCAD/master/README.md). The free edition of QCAD reads and writes R2000 only ([QCAD](https://qcad.ch/documentation/features)).
+From [ezdxf](https://ezdxf.readthedocs.io/en/stable/introduction.html) and [LibreCAD](https://raw.githubusercontent.com/LibreCAD/LibreCAD/master/README.md). The free edition of QCAD reads and writes R2000 only ([QCAD](https://www.qcad.org/en/features/)).
 
 ## What opens it
 
