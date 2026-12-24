@@ -87,11 +87,11 @@ Entry 0 is often empty, with all fields 0, and other entries can be too. There i
 | Value | Meaning |
 |---|---|
 | 0 to 127 | repeat the next byte (value + 1) times |
-| -1 to -127 | copy that many bytes as they are |
+| -1 to -128 | copy that many bytes as they are |
 
-Runs can go on from one column to the next. Pictures wider or higher than the screen are cut into strips of 8 pixels, and start with a 4-byte offset for each strip; every strip is packed by itself.
+Runs can go on from one column to the next. Pictures wider than the screen are cut into upright strips 8 pixels wide, and higher ones into strips of 8 rows. They start with a 4-byte offset for each strip, which counts from the place where that offset itself stands. Every strip is packed by itself with the same runs, but here a byte is always one pixel: upright strips go down their 8 columns in turn, flat ones along their 8 rows.
 
-**Bit planes** (Amiga, Atari ST): not packed, each group of 16 pixels has one 2-byte word for each plane, high bit left, plane 0 first. In Simon with 16 colours the planes are stored whole, one after another. Packed pictures begin with a 4-byte offset for each plane; the planes are packed by themselves, with runs counted in 2-byte words.
+**Bit planes** (Amiga, Atari ST): not packed, each group of 16 pixels has one 2-byte word for each plane, high bit left, plane 0 first. In Simon with 16 colours the planes are stored whole, one after another. Packed pictures begin with a 4-byte offset for each plane, from the start of the picture. The planes are packed by themselves, with the same runs but of 2-byte words. Unpacked, the words go down each column of 16 pixels in turn, starting at the left, and not along the rows.
 
 **Colours** are in the other file of the pair:
 

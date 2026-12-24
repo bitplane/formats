@@ -84,7 +84,7 @@ Numbers have their low byte first.
 |---|---|
 | `INF:` | number of pictures (2 bytes), then all widths (2 each), then all heights (2 each) |
 | `BIN:`, `VGA:`, `MA8:`, `SCN:` or `VQT:` | pixels |
-| `OFF:` | start of each picture in the `SCN:` or `VQT:` data, 4 bytes each |
+| `OFF:` | start of each picture, counted from the start of the data of the `SCN:` or `VQT:` block, 4 bytes each |
 | `MTX:` | only in some: width and height of a map (2 each), then the number of the picture for every square, column by column (2 each) |
 
 **Screen:** one `SCR:` block with the pixel blocks. The picture is 320x200, unless a `DIM:` block gives width and height (2 bytes each).
@@ -92,8 +92,8 @@ Numbers have their low byte first.
 **Compression.** The data of `BIN:`, `VGA:` and `MA8:` starts with the method (1 byte) and the unpacked size (4 bytes):
 
 - 0: none.
-- 1: runs. A byte from 0 to 127 means: copy that many bytes. From 128 up, take 128 away and repeat the next byte that many times.
-- 2: LZW with codes of 9 to 12 bits, low bits first. Code 256 empties the table; the first free code is 257. Codes are read in groups of eight, and the rest of a group is skipped at a reset.
+- 1: runs. A byte from 0 to 127 means: copy that many bytes. From 129 up, take 128 away and repeat the next byte that many times. ScummVM skips a 128 by itself, with no byte after it.
+- 2: LZW with codes of 9 to 12 bits, low bits first. Code 256 empties the table; the first free code is 257. The first code after a reset adds no entry, every later one does. As soon as entry 511, 1,023 or 2,047 has been added, the next code has one bit more. A full table (4,096) stays as it is until a reset. Codes come in groups of eight, and the rest of a group is skipped at a reset. The wiki counts the groups from the start. ScummVM and Engie count from the last new entry, so they skip seven codes if the table wasn't full yet.
 - 3: the `lh1` method of LHA, says the wiki. Engie has a decoder for it under the name LZSS.
 
 **Pixels.** All pictures of a file follow one another, in rows from the top.
@@ -111,7 +111,7 @@ Numbers have their low byte first.
 | 10 | repeat the next byte as a pixel N times |
 | 11 | N pixels follow, 4 bits each, high half first; an odd one leaves the last half byte empty |
 
-**`VQT:`** A stream of bits, low bits first. The picture is cut into four quarters: top left, top right, bottom left, bottom right. Four bits say, highest bit first, whether each quarter is cut again (1) or is a finished block (0). For odd sizes the right and the lower parts get the extra pixel.
+**`VQT:`** A stream of bits, low bits first. The picture is cut into four quarters: top left, top right, bottom left, bottom right. Four bits say, highest bit first, whether each quarter is cut again (1) or is a finished block (0). The whole picture is always cut at least once. For odd sizes the right and the lower parts get the extra pixel; a block without width or height takes no bits.
 
 A finished block of 1x1 is just 8 bits. Any other starts with the number of its colours less one, in as many bits as the number of pixels less one needs, at most 8. Then:
 

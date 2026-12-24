@@ -146,7 +146,7 @@ Numbers have their low byte first.
 | 16 | 4 | clipboard data of the border |
 | 20 | 2 | number of satin guides |
 | 22 | 2 | a setting that depends on the kind of fill |
-| 24 | 16 | rectangle around the shape, 4 floating-point numbers |
+| 24 | 16 | rectangle around the shape: left, top, right, bottom, 4 floating-point numbers |
 | 40 | 1 | kind of fill |
 | 41 | 1 | kind of border |
 | 42 | 4 | space between the lines of the fill |

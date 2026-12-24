@@ -66,7 +66,7 @@ Remedy gave the Windows version away for free in 2009, says [Wikipedia](https://
 
 - Codes start at 9 bits and grow to 12. Low bits of a byte are used first.
 - Codes 0 to 255 are bytes. Code 256 is the end. Code 257 empties the table and goes back to 9 bits; every file starts with it.
-- New entries start at 258. When the table has 4096 entries, nothing is added until the next reset.
+- New entries start at 258. The first code after a reset adds none, every later one does. As soon as entry 511, 1023 or 2047 has been added, the next code has one bit more. When the table has 4096 entries, nothing is added until the next reset.
 - **Every byte that comes out must be turned right by 3 bits**: the low three bits become the high three.
 
 There may be more bytes after the end code; their meaning isn't known.

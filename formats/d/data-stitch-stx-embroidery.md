@@ -109,6 +109,7 @@ libembroidery knows `80 01`, `80 02` and `80 A2`, and passes over the last one w
 
 ## Open questions and notes
 
+- The readers don't agree on the vertical move: up is positive in pyembroidery, down in libembroidery.
 - The order red, blue, green would be unusual. libembroidery reads the three values but then doesn't use them, so a mistake there wouldn't have shown.
 
 ## Sources

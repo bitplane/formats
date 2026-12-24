@@ -93,14 +93,14 @@ From 8192 on there are 3-byte records: the horizontal move, the vertical move an
 | bit 5 (`20`) in pyembroidery, bit 4 (`10`) in libembroidery | the vertical move is negative |
 | lowest 4 bits 0 | stitch |
 | lowest 4 bits 1 | change of thread |
-| lowest 4 bits 2 | move without a stitch |
-| `04` | end |
+| lowest 4 bits 2 | move without a stitch in pyembroidery, cut the thread in libembroidery |
+| `04` | end in pyembroidery; libembroidery reads on to the end of the file |
 
 libembroidery looks for the thread colours in a separate file next to the pattern.
 
 ## Open questions and notes
 
-- The readers don't agree on the bit for the sign of the vertical move.
+- The readers don't agree on the vertical move. In pyembroidery it goes up, and down if bit 5 is set. In libembroidery it goes down, and up if bit 4 is set. Both would be right if one of the two bits were always set.
 - The header names the size of a picture. Neither reader says where the picture is.
 
 ## Sources

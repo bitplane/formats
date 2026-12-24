@@ -93,9 +93,18 @@ Then for each colour:
 | 1 and text | name, 2 bytes for each character |
 | 2 | not known |
 
-After the colours come the name of the main thread library (`FF FE FF`, a length byte and the characters), a 2-byte number of further libraries and their names in the same form. Then 276 bytes are skipped.
+After the colours come 2 unknown bytes, the name of the main thread library (`FF FE FF`, a length byte and the characters, 2 bytes each), a 2-byte number of further libraries and their names in the same form. Then 276 bytes are skipped. After them come a class name (a 2-byte length and the characters) and 2 unknown bytes. Then the blocks start.
 
-**Stitches** come in blocks of the class `CExpStitch`, with blocks of the class `CColorChange` between them. `FF FF` in front of a block means that a class name follows; `FE FF` means the end. A block of stitches has a header of 13 bytes, a name, ten 4-byte numbers and 2 more bytes, none of them known. Then come a 4-byte number of stitches and 5 bytes for each:
+**Stitches** come in blocks of the class `CExpStitch`, with blocks of the class `CColorChange` between them. A 2-byte number stands in front of each block:
+
+| Number | Meaning |
+|---|---|
+| `FFFF` | the first block of its class: 2 unknown bytes, a 2-byte length and the class name follow, then the block. The first block is always one of these |
+| `809C` | another block of stitches |
+| `FEFF` | the end |
+| any other | another change of colour |
+
+After the first block, the reader takes each `FFFF` as a change of colour, whatever the name is. Every block starts with 13 bytes, a name (a length byte and the characters, 2 bytes each), ten 4-byte numbers and 2 more bytes, none of them known. A change of colour has nothing more. In a block of stitches then come a 4-byte number of stitches and 5 bytes for each:
 
 | Byte | Size | Meaning |
 |---|---|---|
@@ -103,7 +112,7 @@ After the colours come the name of the main thread library (`FF FE FF`, a length
 | 1 | 2 | horizontal position, signed, high byte first |
 | 3 | 2 | vertical position, signed, high byte first |
 
-Positions are in tenths of a millimetre.
+Positions are in tenths of a millimetre. The reader turns both axes over at the end.
 
 ## Open questions and notes
 

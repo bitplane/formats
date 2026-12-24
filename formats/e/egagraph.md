@@ -97,7 +97,9 @@ Most pieces start with a 4-byte unpacked length. Tiles don't: their length is fi
 | then | 16x16 tiles, 16x16 with a mask, 32x32, 32x32 with a mask, one piece each |
 | last | texts, recorded games, other data |
 
-**Pixels.** Each picture has its planes one after another, each plane for the whole picture. Rows are width / 8 bytes, left pixel in the high bit.
+**Pixels.** Each picture has its planes one after another, each plane for the whole picture. Rows are width / 8 bytes, left pixel in the high bit. A set bit in a mask means that the background stays.
+
+**A font** starts with the height of a letter (2 bytes), then for each of 256 letters where its bits start, from the start of the piece (2 bytes each), then 256 widths in pixels (1 byte each). The bits follow at 770: one bit per pixel, each row filled up to whole bytes.
 
 | | EGA | CGA |
 |---|---|---|

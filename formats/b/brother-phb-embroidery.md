@@ -81,14 +81,14 @@ The place of the stitches has to be worked out in steps:
 
 What the parts passed over hold isn't known. The colours count from 1 to 64 in the list of threads that all PEC files share.
 
-The stitches are in PEC code. Each has a horizontal and a vertical move, in tenths of a millimetre:
+The stitches are in PEC code. Each has a horizontal and a vertical move, in tenths of a millimetre; down is positive:
 
 | Bytes | Meaning |
 |---|---|
 | top bit clear | a move in one byte: 7 bits, signed |
 | top bit set | a move in two bytes, high byte first: the lowest 12 bits, signed. `10` in the first byte is a move without a stitch, `20` a move with a cut |
 | `FE B0` and one byte | change of thread |
-| `FF` | end |
+| `FF 00` | end |
 
 ## Open questions and notes
 

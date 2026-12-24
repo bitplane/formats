@@ -92,7 +92,7 @@ No header. Each tile is 128 bytes: its own four planes of 16 rows x 2 bytes, one
 
 ### Figures
 
-Unpacked, a file has the size of one plane in 2 bytes, then five planes: the four colours and a mask, in which 0 means solid. In each plane all figures of the file follow one another, each with its rows from the top. Their sizes are not in the file but in a table in the program.
+Unpacked, a file has the size of one plane in 2 bytes, then five planes: the four colours and a mask, in which 0 means solid. In each plane all figures of the file follow one another, each with its rows from the top. Their sizes are not in the file but in a table in the program. It has four records of 32 bytes for each figure, one for each shifted copy. In the first of them are the width divided by 8 (2 bytes) and the height (2 bytes), and at offset 8 a name of 10 letters. From these sizes comes the place of each figure in its file; the file holds each figure once.
 
 ## Open questions and notes
 

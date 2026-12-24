@@ -91,7 +91,8 @@ The tile sheets are cut into squares of 16x16, 20 in a row.
 |---|---|
 | Window at the start | filled with spaces (`20`), first write at 4,036 |
 | Codes | 314: 0 to 255 are bytes, 256 to 313 are matches of 3 to 60 bytes |
-| Distance | upper 6 bits from LZHUF's fixed table, then 6 plain bits |
+| Distance | upper 6 bits from LZHUF's fixed table, then 6 plain bits; 0 is the byte just before |
+| The fixed table | the values 0 to 63 have codes of 3 bits (1 value), 4 (3), 5 (8), 6 (12), 7 (24) and 8 bits (16), given out in rising order from 0 |
 | Bits | high bit first |
 | The code tree is rebuilt | when its total reaches 32,768 |
 

@@ -39,7 +39,7 @@ Files begin with ASCII characters "`AmSp`".
 | Version | Date | What changed | Source |
 |---|---|---|---|
 | Before AMOS 1.21 | 1990 | The hot spot uses all 16 bits | [AMOS Professional manual](https://www.ultimateamiga.com/HostedProjects/AMOSFactory/AMOSProManual/14/1431.html) |
-| From AMOS 1.21 | not found | The two top bits of the horizontal hot spot say that the picture is turned left to right or upside down | as above |
+| From AMOS 1.21 | not found | The two top bits of the horizontal hot spot say that the picture is turned left to right (bit 15) or upside down (bit 14); the other 14 bits are the number, with a sign | as above |
 
 ## What opens it
 

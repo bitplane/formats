@@ -96,7 +96,7 @@ Numbers have their low byte first in `.pcd`, `.pcq` and `.pcs`.
 | 5 | 3 | vertical position, signed |
 | 8 | 1 | command |
 
-The fractions come from ThrEd4; the other two readers skip these bytes. The positions are measured from a corner of the hoop, not from the last stitch. A step is 1/6 mm in pyembroidery and ThrEd4; libembroidery takes it as 0.1 mm.
+The fractions come from ThrEd4; the other two readers skip these bytes. The positions are measured from the lower left corner of the hoop, not from the last stitch. A step is 1/6 mm in pyembroidery and ThrEd4; libembroidery takes it as 0.1 mm.
 
 | Command | Meaning |
 |---|---|

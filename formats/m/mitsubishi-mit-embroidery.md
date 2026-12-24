@@ -80,7 +80,7 @@ Bits 5 and 6 of the first byte are the high half of the command and those of the
 | 8 | change of thread, if the record before it had command 7 |
 | 12 | move without a stitch |
 
-It takes any other command as a stitch. The moves count from the last position. In pyembroidery one step is 0.2 mm, in libembroidery 0.1 mm. libembroidery doesn't look at the commands and takes everything as a stitch.
+It takes any other command as a stitch. The moves count from the last position, and up is positive. In pyembroidery one step is 0.2 mm, in libembroidery 0.1 mm. libembroidery doesn't look at the commands and takes everything as a stitch. It leaves bits 5 and 6 in a move that isn't negative, which looks like a slip.
 
 ## Open questions and notes
 

@@ -100,6 +100,7 @@ For a byte at place p in the file:
 ## Open questions and notes
 
 - libembroidery takes a file as type II only if both byte 0 and byte 2 differ from type I. A type II file with one of them the same would be read wrongly.
+- For the first change of colour the reader takes the entry before the first one in the order, for the second change the first one, and so on. That looks like a slip.
 - Where the small picture in type II is stored isn't known.
 - In the source, the place p is the position after the byte has been read, less one. This holds only if the program reads the byte before it asks for the position, and the C language leaves that order open.
 

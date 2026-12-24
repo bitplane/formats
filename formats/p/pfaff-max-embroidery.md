@@ -78,11 +78,12 @@ Numbers have their low byte first.
 | 4 | 3 | vertical position, signed |
 | 7 | 1 | not known |
 
-These are positions, not moves from the last stitch. libembroidery takes them as tenths of a millimetre; pyembroidery multiplies them by 1.235 first. All records are stitches for both readers, so where the thread is changed or cut isn't known.
+These are positions, not moves from the last stitch. Down is positive. libembroidery takes them as tenths of a millimetre; pyembroidery multiplies them by 1.235 first. All records are stitches for both readers, so where the thread is changed or cut isn't known.
 
 ## Open questions and notes
 
 - The size of a step differs between the readers, and no reason is given for the 1.235.
+- libembroidery's writer doesn't fit its reader: it leaves out the number of stitches and puts the unknown byte in front of each position. Its reader also gets negative positions wrong by 2 steps. Both look like slips.
 
 ## Sources
 

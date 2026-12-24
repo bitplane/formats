@@ -71,7 +71,7 @@ The file is a list of 3-byte records from its first byte. A move is a sum of 1, 
 
 | Bit | Byte 0 | Byte 1 | Byte 2 |
 |---|---|---|---|
-| `80` | up 1 | up 3 | move without a stitch |
+| `80` | up 1 | up 3 | move without a stitch; the reader takes it as a cut |
 | `40` | down 1 | down 3 | with `80`: change of thread or stop |
 | `20` | up 9 | up 27 | up 81 |
 | `10` | down 9 | down 27 | down 81 |
