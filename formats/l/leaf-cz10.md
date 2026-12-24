@@ -82,7 +82,7 @@ A packed row has a u16 with its size, **high byte first**, and then a zlib strea
 
 ## Open questions and notes
 
-
+None recorded yet.
 
 ## Sources
 

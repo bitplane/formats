@@ -39,7 +39,7 @@ No signature. Programs go by the length of the file, as in the table above.
 
 ## Versions and variants
 
-The table above lists the kinds. RECOIL also reads `.scr` files from other computers, such as the Amstrad CPC, which are different formats.
+The table above lists the kinds. There is also a hardware change called "Flash color". Its pictures are normal files of 6,912 bytes, but where the flash bit is set, the pixels that are 1 show a mix of the block's two colours and the others are black (zx-image). RECOIL also reads `.scr` files from other computers, such as the Amstrad CPC, which are different formats.
 
 ## What opens it
 
@@ -50,6 +50,7 @@ The table above lists the kinds. RECOIL also reads `.scr` files from other compu
 | RECOIL | reads the kinds in the table above; no writing |
 | abydosconvert | decodes the picture |
 | XnView | named in its format list, depth unknown |
+| [zx-image](https://github.com/moroz1999/zx-image) | turns the picture into PNG or GIF; also the "Flash color" kind |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -73,6 +74,7 @@ Not all of these have been checked against the table above.
 - [Speccy Emulator File Formats](https://web.archive.org/web/20120330020033/http://www.nvg.ntnu.no/sinclair/faq/fileform.html#SCR) (from archive.org)
 - [ZX Spectrum computers from the 1980s to be made again in Beeston](https://web.archive.org/web/20150226211106/http://www.nottinghampost.com/Retro-consoles-1980s-Beeston/story-25853247-detail/story.html) (archived copy)
 - [ZX Spectrum graphic modes (WikiPedia)](https://en.wikipedia.org/wiki/ZX_Spectrum_graphic_modes)
+- [zx-image: flash.md](https://github.com/moroz1999/zx-image/blob/0cc993f84272e0e79fb839ce004ce1cf86b07217/docs/formats/flash.md): the "Flash color" kind; the repository has files for AI tools (`AGENTS.md`, `CLAUDE.md`)
 
 ## Samples
 
@@ -123,3 +125,4 @@ None recorded yet.
 - [dexvert: `src/format/image/timexHiColor.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/timexHiColor.js)
 - [RECOIL's `recoil.fu`, line 20933](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L20933)
 - <https://en.wikipedia.org/wiki/ZX_Spectrum_graphic_modes>
+- [zx-image: flash.md](https://github.com/moroz1999/zx-image/blob/0cc993f84272e0e79fb839ce004ce1cf86b07217/docs/formats/flash.md)

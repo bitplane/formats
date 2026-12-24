@@ -42,11 +42,11 @@ The NESdev Wiki links to a forum thread with unpackers in C and Python; the thre
 
 ## Samples
 
-
+None recorded yet.
 
 ## Original software
 
-
+None recorded yet.
 
 ## Related formats
 

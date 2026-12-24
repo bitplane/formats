@@ -41,6 +41,7 @@ Wikipedia lists levels, each with all of the one before:
 | Program | What it does |
 |---|---|
 | IBM printers of this family, and others that copy them | print the data |
+| Ghostscript, devices `ibmpro` (8 dots high) and `bj10e` (24 or 48 dots high) | write |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -48,6 +49,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [IBM: List of IBM PPDS and Epson ESC/P control codes](https://www.ibm.com/support/pages/node/635833): the commands and the bitmaps
 - [Wikipedia: Personal Printer Data Stream](https://en.wikipedia.org/wiki/Personal_Printer_Data_Stream): history and levels
+- [Undocumented Printing: ProPrinter](http://web.archive.org/web/2015/http://www.undocprint.org/formats/page_description_languages/proprinter) (archived page; the site is gone): a list of commands, also those that only the models with 24 needles have
+- Ghostscript, [`gdevbj10.c`](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/devices/gdevbj10.c): writes the high resolution graphics; `gdevepsn.c` beside it writes the simple ones
 
 ## Samples
 
@@ -77,11 +80,24 @@ A bitmap is a strip 8 dots high: 1B (hex), a letter, n1, n2, then n1 + 256 × n2
 
 All have 72 dots per inch down. To put strips right below each other, the paper is moved by 24/216 inch: `1B 4A 18` moves once, and `1B 33 18` sets it as the distance between lines.
 
+**High resolution:** models with 24 needles, and printers that copy them such as Canon's BJ-10e, also have `1B 5B 67` ("ESC [ g"). Two bytes with a length follow, low byte first, then a byte with the mode, then the data. The length counts the mode byte too. Columns run from left to right. Each is three bytes high (24 dots) at 180 dots per inch down and six bytes (48 dots) at 360, with the top dot in the highest bit. Ghostscript uses these modes:
+
+| Mode | Dots per inch across | down |
+|---|---|---|
+| 11 | 180 | 180 |
+| 12 | 360 | 180 |
+| 14 | 180 | 360 |
+| 16 | 360 | 360 |
+
+On these models the unit for moving the paper is 1/180 inch instead of 1/216.
+
 ## Open questions and notes
 
 None recorded yet.
 
 ## Sources
 
+- [Undocumented Printing: ProPrinter](http://web.archive.org/web/2015/http://www.undocprint.org/formats/page_description_languages/proprinter) (archived page)
+- Ghostscript, [`gdevbj10.c`](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/devices/gdevbj10.c)
 - [IBM: List of IBM PPDS and Epson ESC/P control codes](https://www.ibm.com/support/pages/node/635833)
 - [Wikipedia: Personal Printer Data Stream](https://en.wikipedia.org/wiki/Personal_Printer_Data_Stream)

@@ -3,11 +3,11 @@ id: atari-8-bit-antic-gtia-screen-dump
 name: "Atari 8-bit ANTIC / GTIA screen dump"
 also_known_as: ["Graphics 7", "Graphics 8", "Graphics 9", "Graphics 10", "Graphics 11"]
 kinds: ["raster"]
-extensions: ["gr7", "gr8", "gr9", "g10", "g11", "pic"]
+extensions: ["gr7", "gr8", "gr9", "g09", "bg9", "pi9", "g10", "g11", "pic"]
 mime_types: []
 platforms: ["Atari 8-bit"]
 developers: []
-first_released: "1979"
+first_released: ">=1979"
 date_basis: "sourced limit: the year the computer came out"
 registry_ids:
   just_solve: ""
@@ -35,6 +35,8 @@ There is no signature. The length is a multiple of 40 bytes, plus the colours in
 | `.gr7` | not found | up to 160 × 120, 4 colours; 4 colour bytes at the end | [RECOIL](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu) |
 | `.gr8`, `.pic` | not found | up to 320 × 240, 2 colours | as above |
 | `.gr9` | not found | up to 80 × 240, 16 shades | as above |
+| `.g09`, `.bg9` | not found | 160 × 192, 16 shades: two Graphics 9 screens side by side, 15,360 bytes. With 7,680 bytes it is one screen, 80 × 192 | as above, `DecodeG09` |
+| `.pi9` | not found | 80 × 192, 16 shades: 7,680 bytes and 4, 128 or 256 more, which RECOIL leaves out. With 7,720 bytes it is an APAC picture (see below) | as above, `DecodePi9` |
 | `.g10` | not found | up to 80 × 240, 9 colours; 9 colour bytes at the end | as above |
 | `.g11` | not found | up to 80 × 240, 16 colours | as above |
 
@@ -49,6 +51,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeGr7` to `DecodeGr9`, `DecodeG10`, `DecodeG11`
+- [retro-image: gaps-corpus-other.md](https://github.com/emoon/retro-image/blob/b6fa515f35c55508a1593f64953b8b8807c6d462/docs/research/gaps-corpus-other.md): section 1 on a `.bg9` file; found by looking at the file and RECOIL's output
 
 ## Samples
 
@@ -60,11 +63,18 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [GR*](../g/gr.md): the same files under the name of another list, with a few more endings
+- [Atari 8-bit screen picture (MIC, PIC, PI8)](../a/atari-8-bit-pic-mic-pi8.md): Graphics 15 and Graphics 8 with other endings
+- [APAC3 (APP)](../a/apac3-app.md): rows of brightness and colour in turn, with two pictures
+- [Extended DEGAS image](../e/extended-degas-image.md): another format with the ending `.pi9`
 
 ## Technical specification
 
-From RECOIL's source. Every row has 40 bytes, from the top left. Graphics 8 uses one bit per pixel, Graphics 7 two bits and Graphics 9, 10 and 11 four bits.
+From RECOIL's source. Every row has 40 bytes, from the top left. Graphics 8 uses one bit per pixel, Graphics 7 two bits and Graphics 9, 10 and 11 four bits. The upper half of a byte is the left pixel. In Graphics 9 the value is the brightness, from 0 (black) to 15.
+
+**`.g09` and `.bg9` with 15,360 bytes.** The first 7,680 bytes are the left half of the picture, the other 7,680 the right half. Each half has 192 rows of 40 bytes with 80 pixels. retro-image's notes describe a `.bg9` file with the same layout.
+
+**`.pi9` with 7,720 bytes.** Rows with colour and rows with brightness take turns, 40 bytes each, starting with colour. There are 96 pairs. The 40 bytes left at the end aren't used. Files of the same ending with 65,024 bytes or more belong to the Atari Falcon, see [Extended DEGAS image](../e/extended-degas-image.md).
 
 ## Open questions and notes
 
@@ -75,3 +85,4 @@ From RECOIL's source. Every row has 40 bytes, from the top left. Graphics 8 uses
 - Date: <https://en.wikipedia.org/wiki/Atari_8-bit_computers>
 - [recoil: `recoil.fu` line 16528](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L16528)
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)
+- [retro-image: gaps-corpus-other.md](https://github.com/emoon/retro-image/blob/b6fa515f35c55508a1593f64953b8b8807c6d462/docs/research/gaps-corpus-other.md)

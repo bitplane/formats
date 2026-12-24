@@ -77,7 +77,7 @@ The pixels are packed as in [Leaf LF2 picture](../l/leaf-lf2.md). Each is blue, 
 
 ## Open questions and notes
 
-
+None recorded yet.
 
 ## Sources
 

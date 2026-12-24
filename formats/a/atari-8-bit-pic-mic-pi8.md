@@ -1,14 +1,14 @@
 ---
 id: atari-8-bit-pic-mic-pi8
 name: "Atari 8-bit screen picture (MIC, PIC, PI8)"
-also_known_as: ["Graphics 15 picture", "Graphics 8 picture", "PIC v2"]
-kinds: []
-extensions: [".mic", ".pic", ".pi8"]
+also_known_as: ["Micro-Painter picture", "Micropainter", "Graphics 15 picture", "Graphics 8 picture", "PIC v2"]
+kinds: ["raster"]
+extensions: ["mic", "pic", "pi8"]
 mime_types: []
 platforms: ["Atari 8-bit"]
 developers: []
-first_released: "unknown"
-date_basis: "no source"
+first_released: "<=1983"
+date_basis: "sourced limit: the date of the oldest description"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation", "developer", "second reader"]
+needs: ["date", "samples", "original software"]
 ---
 
 # Atari 8-bit screen picture (MIC, PIC, PI8)
 
-The plain screen memory of an Atari 8-bit computer in one of two screen modes: Graphics 15 with 4 colours, or Graphics 8 with 2. A few bytes with the colours may follow. Many programs used such files. The mode is not stored, so it has to be guessed from the ending and the size.
+The plain screen memory of an Atari 8-bit computer in one of two screen modes: Graphics 15 with 4 colours, or Graphics 8 with 2. A few bytes with the colours may follow. Many programs used such files. Micro-Painter, a paint program from Datasoft, is one of them. The mode is not stored, so it has to be guessed from the ending and the size.
 
 ## How to recognise it
 
@@ -54,6 +54,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [recoil.fu, `DecodeMic`, `DecodePi8` and `DecodeGr8`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu): RECOIL's reader, with remarks on files its author met
 - [RECOIL's list of formats](https://recoil.sourceforge.net/formats.html)
+- [ANALOG Computing 12: Micro-Painter files](https://www.atarimagazines.com/analog/issue12/micropainter.php): the layout of a Micro-Painter file, and a loader in BASIC and assembler
 
 ## Samples
 
@@ -72,7 +73,7 @@ None recorded yet.
 
 ## Technical specification
 
-From RECOIL's source. No second reader was found.
+From RECOIL's source. The article in ANALOG Computing agrees for Micro-Painter: 192 lines of 40 bytes, then four colours, 7,684 bytes in all. It calls the mode Graphics 7+.
 
 The picture begins at offset 0, with 40 bytes per line, from top to bottom. The leftmost pixel is in the highest bits.
 
@@ -96,6 +97,7 @@ With 5 bytes the author was not sure whether the fourth or the fifth is the back
 
 ## Sources
 
-- Date: no source
+- Date: <https://www.atarimagazines.com/analog/issue12/micropainter.php> (July/August 1983)
 - [recoil.fu, `DecodeMic`, `DecodePi8` and `DecodeGr8`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)
 - [RECOIL's list of formats](https://recoil.sourceforge.net/formats.html)
+- [ANALOG Computing 12: Micro-Painter files](https://www.atarimagazines.com/analog/issue12/micropainter.php)

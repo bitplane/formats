@@ -46,11 +46,11 @@ No program that reads these files on a computer was found. Popslide, a library f
 
 ## Samples
 
-
+None recorded yet.
 
 ## Original software
 
-
+None recorded yet.
 
 ## Related formats
 

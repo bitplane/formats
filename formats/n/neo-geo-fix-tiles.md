@@ -46,11 +46,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-
+None recorded yet.
 
 ## Original software
 
-
+None recorded yet.
 
 ## Related formats
 
@@ -71,7 +71,7 @@ Pixels are counted from 0 at the left; in each group of eight bytes the rows go 
 
 ## Open questions and notes
 
-
+None recorded yet.
 
 ## Sources
 

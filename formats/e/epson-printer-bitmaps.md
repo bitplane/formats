@@ -43,6 +43,7 @@ A newer form of ESC/P, with better graphics commands. Pictures are sent with the
 | PrinterToPDF | turns printer data into a PDF |
 | Netpbm `escp2topbm` | converts black-and-white ESC/P2 pictures, plain or run-length packed; made mainly for testing, and expects only one picture |
 | Netpbm `pbmtoepson`, `pbmtoescp2` | write |
+| Ghostscript, devices `epson`, `lq850`, `necp6` and others | write |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -51,6 +52,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [ESC/P Reference Manual](https://files.support.epson.com/pdf/general/escp2ref.pdf), Epson
 - [Question about writing a bitmap to an Epson TM88IV](http://stackoverflow.com/questions/13715950/writing-a-bitmap-to-epson-tm88iv-through-esc-p-commands-write-to-nvram)
 - [Netpbm: escp2topbm](https://netpbm.sourceforge.net/doc/escp2topbm.html)
+- Ghostscript, [`gdevdm24.c`](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/devices/gdevdm24.c): writes strips for printers with 24 needles
 
 ## Samples
 
@@ -68,12 +70,17 @@ None recorded yet.
 
 From Epson's manual: pictures are part of the stream of printer commands. `ESC *` selects a bit image, which all kinds of ESC/P printers have. `ESC .` prints raster graphics, and `ESC . 2` starts a compressed mode; these two are only in ESC/P 2. See the manual for each command.
 
+**Strips for 24 needles**, as Ghostscript writes them: `1B 2A` ("ESC *"), a byte with the mode, two bytes with the number of columns (low byte first), then three bytes for each column from left to right. The highest bit of the first byte is the top dot, and a set bit is a dot. Mode 39 has 180 dots per inch across and mode 40 has 360. At 360 the printer can't print two dots next to each other, so the driver leaves dots out. For 360 lines per inch down, the lines are sent in two passes: first the lines 1, 3, 5 and so on, then the others.
+
+NEC's Pinwriter P6 takes the same strips. Ghostscript only adds the command `1C 33 01` at the start for it.
+
 ## Open questions and notes
 
 None recorded yet.
 
 ## Sources
 
+- Ghostscript, [`gdevdm24.c`](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/devices/gdevdm24.c)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Epson_Printer_Bitmaps), CC0
 - <https://raw.githubusercontent.com/RWAP/PrinterToPDF/master/README.md>
 - Date: [Wikipedia: ESC/P](https://en.wikipedia.org/wiki/ESC/P) (the language; the graphics commands may be later)

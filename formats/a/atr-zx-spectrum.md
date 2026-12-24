@@ -37,12 +37,14 @@ None recorded yet.
 | Program | What it does |
 |---|---|
 | RECOIL | decodes the picture: 768 bytes of colours over a chequer pattern |
+| [zx-image](https://github.com/moroz1999/zx-image) | turns the picture into PNG or GIF |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeAtr`
+- [zx-image: attributes.md](https://github.com/moroz1999/zx-image/blob/0cc993f84272e0e79fb839ce004ce1cf86b07217/docs/formats/attributes.md): the layout and the pattern; the repository has files for AI tools (`AGENTS.md`, `CLAUDE.md`)
 
 ## Samples
 
@@ -58,7 +60,7 @@ None recorded yet.
 
 ## Technical specification
 
-From RECOIL's source. There is one byte for each of the 32 × 24 squares, row by row. The byte is the same as in the computer's screen memory. RECOIL draws a chequer pattern in every square, so that both colours can be seen.
+From RECOIL's source. There is one byte for each of the 32 × 24 squares, row by row. The byte is the same as in the computer's screen memory. RECOIL draws a chequer pattern in every square, so that both colours can be seen. zx-image does the same: a pixel shows the first colour if the sum of its column and row is odd. zx-image's notes speak of up to 53 colours that seem to appear this way.
 
 ## Open questions and notes
 
@@ -70,3 +72,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ATR_(ZX_Spectrum)), CC0
 - [recoil: `recoil.fu` line 6796](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L6796)
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeAtr`
+- [zx-image: attributes.md](https://github.com/moroz1999/zx-image/blob/0cc993f84272e0e79fb839ce004ce1cf86b07217/docs/formats/attributes.md)
