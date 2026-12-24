@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["DOS"]
 developers: ["Natural Software"]
 first_released: "~1988"
-date_basis: "estimate, with a sourced limit of <=1993"
+date_basis: "estimate, with a sourced limit of <=1988"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["pcDraftCAD"]
 opened_by: "closed program only"
 status: researched
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+needs: ["date", "versions", "specification", "reverse engineering"]
 ---
 
 # PC-Draft-CAD drawing
@@ -42,12 +42,12 @@ dexvert can identify the files but not open them.
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
-- [DRAFT3.HLP](https://discmaster.textfiles.com/view/9297/Cream%20of%20the%20Crop%201.iso/CAD/PCDCAD1.EXE/DRAFT3.HLP) on DiscMaster, from the ArchiveTeam wiki; not checked
+- [`DRAFT3.HLP`](https://discmaster.textfiles.com/view/761/HallofFameCDROM.cdr/graphic1/pcdcad1.exe/DRAFT3.HLP), the program's help: the commands, not the file
+- [Description of version 3.00](https://discmaster.textfiles.com/view/761/HallofFameCDROM.cdr/graphic1/pcdcad30.doc) (1990)
 
 ## Samples
 
-- 7 on DiscMaster
+- 7 files on [DiscMaster](https://discmaster.textfiles.com/search?format=pcDraftCAD), dated 1988 to 1991
 
 ## Original software
 
@@ -61,7 +61,17 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+The layout is not known. The maker's [description](https://discmaster.textfiles.com/view/761/HallofFameCDROM.cdr/graphic1/pcdcad30.doc) and [help](https://discmaster.textfiles.com/view/761/HallofFameCDROM.cdr/graphic1/pcdcad1.exe/DRAFT3.HLP) say:
+
+- A drawing is made of layers with names, a layer of objects with names, and an object of elements
+- Elements are lines, boxes, circles, ellipses, arcs, curves, text and filled rectangles. 2D only
+- Objects can be turned, and text can be turned on its own as well
+- Dimensions are drawn as lines and text
+- Letters come from font files (`.FON`) and are drawn as strokes
+- The program can work with drawings of up to 32 MB
+- It exports GEM and WPG. DXF is not mentioned
+
+So a drawing has two fixed levels of grouping, not nested symbols.
 
 ## Open questions and notes
 

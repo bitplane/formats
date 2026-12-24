@@ -6,7 +6,7 @@ kinds: ["vector"]
 extensions: ["vwf", "bin"]
 mime_types: []
 platforms: ["DOS and Windows"]
-developers: ["F I T Inc."]
+developers: ["ISICAD", "F I T Inc."]
 first_released: "~1986"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["cadvanceDrawing"]
 opened_by: "nothing found"
 status: researched
-needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
+needs: ["date", "versions", "specification", "original software", "reverse engineering"]
 ---
 
 # CADVANCE drawing
@@ -30,18 +30,24 @@ The file starts with the text `F I T, Inc.` and spaces, and the text `.VWF` come
 
 ## Versions and variants
 
-None recorded yet.
+None were found for the file. Version 5.0 of the program, for Windows, was shown in June 1992.
 
 ## What opens it
 
 No open reader for the full picture was found.
 
+| Program | What it does |
+|---|---|
+| CADVANCE 5.0 (Windows, closed) | the original program. Reads and writes AutoCAD's DWG directly, and has a translator for DXF ([announcement](https://discmaster.textfiles.com/view/19845/2012.11.24.garbo.uwasa.fi.zip/garbo.uwasa.fi/pub/pc/garbo/pc/baker/bnew9206.zip/CADVANCE.TXT)) |
+
 ## Documentation
 
-None found yet.
+- [Announcement of version 5.0](https://discmaster.textfiles.com/view/19845/2012.11.24.garbo.uwasa.fi.zip/garbo.uwasa.fi/pub/pc/garbo/pc/baker/bnew9206.zip/CADVANCE.TXT) (1992)
+- [CADVANCE User's Guide, volume 1](https://archive.org/details/bwb_S0-CCM-255) (1992), on archive.org; can be searched there, not read
 
 ## Samples
 
+- 39 files on [DiscMaster](https://discmaster.textfiles.com/search?format=cadvanceDrawing), all from one disc and dated 2002
 - TrID's definition was made from 33 files
 
 ## Original software
@@ -52,11 +58,11 @@ None found yet.
 
 ## Related formats
 
-None found yet.
+- [DWG](../d/dwg-autocad-drawing.md) and [DXF](../d/dxf-drawing-interchange-format.md): the ways in and out
 
 ## Technical specification
 
-Not written yet.
+Not known. The announcement says that scanned pictures (BMP, RLC, TIFF) can be put into a drawing, turned and scaled, and saved with it.
 
 ## Open questions and notes
 
@@ -68,3 +74,4 @@ None recorded yet.
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (CADVANCE drawing)
 - <https://www.file-extensions.org/extension/vwf>
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `CADVANCE drawing`
+- [Announcement of version 5.0](https://discmaster.textfiles.com/view/19845/2012.11.24.garbo.uwasa.fi.zip/garbo.uwasa.fi/pub/pc/garbo/pc/baker/bnew9206.zip/CADVANCE.TXT)

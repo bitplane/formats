@@ -1,6 +1,6 @@
 # All formats
 
-1918 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+1922 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -126,6 +126,7 @@
 | ~1985 | [AutoCAD Slide Library](formats/a/autocad-slide-library.md) | slb | vector | open tool |
 | ~1985 | [Autologic GM / GM2 / GM4](formats/a/autologic-gm-gm2-gm4.md) | gm gm2 gm4 | raster | PNGCrushCS only |
 | 1985 | [C.O.L.R. Object Editor](formats/c/c-o-l-r-object-editor.md) | mur pal | game graphics, sprite or bitmap font | open tool |
+| ~1985 | [CADKEY](formats/c/cadkey.md) | ckd prt cdl | vector | closed program only |
 | ~1985 | [Condensed embroidery CND (Melco)](formats/c/condensed-embroidery-cnd.md) | cnd | vector | closed program only |
 | 1985 | [DEGAS image](formats/d/degas-image.md) | pi1 pi2 pi3 suh pc1 pc2 pc3 | raster | library |
 | <=1985 | [DGN (MicroStation / Intergraph)](formats/d/dgn-microstation-intergraph.md) | dgn cel dgnlib | vector | open tool |
@@ -136,7 +137,7 @@
 | 1985 | [Fig](formats/f/fig.md) | fig | vector | open tool |
 | 1985 | [GEM Raster](formats/g/gem-raster.md) | img ximg timg | raster | library |
 | 1985 | [GEM VDI Metafile](formats/g/gem-vdi-metafile.md) | gem gdi | vector | AI-written decoder only |
-| ~1985 | [Generic CADD](formats/g/generic-cadd.md) | gcd | vector | closed program only |
+| ~1985 | [Generic CADD](formats/g/generic-cadd.md) | gcd dwg | vector | closed program only |
 | 1985 | [GKS metafile](formats/g/gks-metafile.md) |  | vector | nothing found |
 | ~1985 | [Golden Software Surfer grid](formats/g/golden-software-surfer-grid.md) | grd | scientific or geospatial | open tool |
 | ?1985 | [Graph](formats/g/graph.md) | all | raster | open tool |
@@ -193,6 +194,7 @@
 | 1986 | [DEGAS Elite brush](formats/d/degas-elite-brush.md) | bru | raster | open tool |
 | 1986 | [DEGAS Elite fill pattern](formats/d/degas-elite-fill-pattern.md) | fil fi1 fi2 | raster | nothing found |
 | 1986 | [DEGAS Elite icon](formats/d/degas-elite-icon.md) | icn | icon or cursor | open tool |
+| ~1986 | [DesignCAD](formats/d/designcad.md) | dc2 dw2 dc3 dw3 dc dcd | vector | closed program only |
 | 1986 | [DeskMate Paint](formats/d/deskmate-paint.md) | pnt | raster | open tool |
 | 1986 | [DGI (Digi-Pic)](formats/d/dgi-digi-pic.md) | dgi | raster | open tool |
 | ~1986 | [EasyCAD / FastCAD](formats/e/easycad-fastcad.md) | fcd fcw fct ec ecw fc7 exf | vector | closed program only |
@@ -267,6 +269,7 @@
 | 1987 | [Encapsulated PostScript](formats/e/encapsulated-postscript.md) | eps epsf epsi epi ept | vector | library |
 | 1987 | [FaceSaver](formats/f/facesaver.md) | face fac fs txt | raster | library |
 | 1987 | [GFA Artist](formats/g/gfa-artist.md) | art | raster | open tool |
+| ~1987 | [GFA Draft](formats/g/gfa-draft.md) | 000 sym | vector | closed program only |
 | 1987 | [GIF](formats/g/gif.md) | gif | raster | library |
 | 1987 | [GRABBER](formats/g/grabber.md) | com exe | raster | open tool |
 | 1987 | [HyperCard stack](formats/h/hypercard-stack.md) |  | document, catalogue or container | open tool |
@@ -394,6 +397,7 @@
 | 1989 | [DeluxePaint Animation ANM](formats/d/deluxepaint-animation-anm.md) | anm | animation | open tool |
 | 1989 | [Drafix Windows CAD](formats/d/drafix-windows-cad.md) | cad slb hom por | vector | closed program only |
 | <=1989 | [DraftChoice](formats/d/draftchoice.md) | dch dcw sym | vector | AI-written decoder only |
+| ~1989 | [DynaCADD](formats/d/dynacadd.md) | dpt prt def fnt | vector | closed program only |
 | <=1989 | [Dynamix pictures (BMP, SCR)](formats/d/dynamix-bmp.md) | bmp scr blk map | raster, game graphics, sprite or bitmap font | open tool |
 | 1989 | [FBM image](formats/f/fbm-image.md) | fbm cbm | raster | open tool |
 | ~1989 | [Flexible Line Interpretation](formats/f/flexible-line-interpretation.md) | fli srf | raster | open tool |
@@ -436,6 +440,7 @@
 | ~1989 | [Tandyvision image](formats/t/tandyvision-image.md) | vga | raster | open tool |
 | 1989 | [TheDraw COM File](formats/t/thedraw-com-file.md) | com | text or character art | open tool |
 | 1989 | [TypeStyler](formats/t/typestyler.md) |  | vector | closed program only |
+| ~1989 | [UltraDesign drawing](formats/u/ultradesign-drawing.md) | uvw ulb | vector | nothing found |
 | 1989 | [Word for DOS screen capture](formats/w/word-for-dos-screen-capture.md) | scr | raster | open tool |
 | 1989 | [XBM](formats/x/xbm.md) | xbm bm | raster | library |
 | ~1989 | [Xim](formats/x/xim.md) | xim | raster | library |
@@ -580,7 +585,6 @@
 | ~1990 | [Skantek SKN](formats/s/skantek-skn.md) | skn | fax or scanned page | PNGCrushCS only |
 | 1990 | [SNES tile graphics (4bpp / mode 7)](formats/s/snes-tile-graphics.md) | sfc 4bpp | game graphics, sprite or bitmap font | open tool |
 | ~1990 | [Spectrum 512 Extended](formats/s/spectrum-512-extended.md) | spx | raster | open tool |
-| ~1990 | [ST-CAD drawing](formats/s/st-cad-drawing.md) | dvg | vector | nothing found |
 | ?1990 | [Standard Graphics 3 (Atari)](formats/s/standard-graphics-3.md) | sg3 | raster | open tool |
 | ~1990 | [Standard Product Format ASRP / USRP](formats/s/standard-product-format-asrp-usrp.md) | gen img thf | scientific or geospatial | open tool |
 | ?1990 | [Super IRG](formats/s/super-irg.md) | irg ir2 | raster | open tool |
@@ -694,7 +698,6 @@
 | <=1991 | [Titus SQZ picture](formats/t/titus-sqz-picture.md) | sqz | raster, game graphics, sprite or bitmap font | open tool |
 | 1991 | [Tobias Richter Fullscreen Slideshow](formats/t/tobias-richter-fullscreen-slideshow.md) | pci | raster | open tool |
 | ~1991 | [ToyBox icon](formats/t/toybox-icon.md) | icn tbi | icon or cursor | open tool |
-| ~1991 | [UltraDesign drawing](formats/u/ultradesign-drawing.md) | uvw ulb | vector | nothing found |
 | <=1991 | [UPB8 brush](formats/u/upb8.md) | br8 | raster | library |
 | ~1991 | [Video Master Film](formats/v/video-master-film.md) | flm vid vsq | animation | open tool |
 | 1991 | [Westwood CPS](formats/w/westwood-cps.md) | cps cmp | raster, game graphics, sprite or bitmap font | open tool |
@@ -745,13 +748,14 @@
 | ?1992 | [ISS image](formats/i/iss-image.md) | iss | raster | PNGCrushCS only |
 | <=1992 | [JAM (compressed image)](formats/j/jam-compressed-image.md) | jam | raster | nothing found |
 | 1992 | [JPEG](formats/j/jpeg.md) | jpg jpeg jpe jif mph | raster | library |
+| 1992 | [KeyCAD Complete](formats/k/keycad-complete.md) | kcf lib | vector | nothing found |
 | 1992 | [KwikDraw](formats/k/kwikdraw.md) | kwk | vector | nothing found |
 | 1992 | [KYG](formats/k/kyg.md) | kyg | raster | open tool |
 | 1992 | [Laughing Dog Screen Maker](formats/l/laughing-dog-screen-maker.md) | dog | text or character art | nothing found |
 | 1992 | [Laughing Dog Screen Maker COM file](formats/l/laughing-dog-screen-maker-com-file.md) | com | text or character art | open tool |
 | ~1992 | [LightWork Image](formats/l/lightwork-image.md) | lwi | raster | open tool |
 | 1992 | [Lossless JPEG (original)](formats/l/lossless-jpeg.md) | jpg ljpg ljpeg | raster | open tool |
-| ~1992 | [MaxonCAD (Amiga)](formats/m/maxoncad.md) | mc2 | vector | nothing found |
+| ~1992 | [MaxonCAD (Amiga)](formats/m/maxoncad.md) | mc2 mcdraw mca | vector | nothing found |
 | <=1992 | [MDA](formats/m/mda.md) | mda mdp | raster | library |
 | 1992 | [MDraw (S. Mike Dierken)](formats/m/mdraw.md) | mmf | vector | nothing found |
 | ~1992 | [Micrografx Icon](formats/m/micrografx-icon.md) | icn | icon or cursor | open tool |
@@ -777,6 +781,7 @@
 | ~1992 | [Print Shop Deluxe library](formats/p/print-shop-deluxe-library.md) | psg pbk pbr pcg prg | vector | nothing found |
 | ~1992 | [Print-Technik](formats/p/print-technik.md) | hir pir | raster | open tool |
 | ~1992 | [PrintPartner borders](formats/p/printpartner-borders.md) | bdr | icon or cursor | nothing found |
+| 1992 | [ProtoCAD 3D drawing](formats/p/protocad-3d-drawing.md) | pcf | vector | nothing found |
 | 1992 | [Public Painter](formats/p/public-painter.md) | cmp | raster | open tool |
 | <=1992 | [Pushover graphics](formats/p/pushover-graphics.md) | plx bcx pix dlx spx anx flx | raster, game graphics, sprite or bitmap font, animation | AI-written decoder only |
 | ~1992 | [Quattro Pro clip art](formats/q/quattro-pro-clip-art.md) | clp | vector | nothing found |
@@ -883,7 +888,6 @@
 | <=1993 | [PixArt](formats/p/pixart.md) | pix | raster | open tool |
 | 1993-04-17 | [PKI (ImgFun)](formats/p/pki-imgfun.md) | pki | raster | nothing found |
 | ~1993 | [Prism Paint](formats/p/prism-paint.md) | pnt tpi | raster | open tool |
-| 1993 | [ProtoCAD 3D drawing](formats/p/protocad-3d-drawing.md) | pcf | vector | nothing found |
 | ~1993 | [QuickLink II fax cover](formats/q/quicklink-ii-fax-cover.md) | cvr | fax or scanned page | nothing found |
 | <=1993 | [Raster Master RAW](formats/r/raster-master-raw.md) | raw | raster | nothing found |
 | 1993 | [Rembrandt](formats/r/rembrandt.md) | tcp | raster and vector | open tool |
@@ -969,7 +973,6 @@
 | <=1994 | [Jazz Jackrabbit planet picture](formats/j/jazz-jackrabbit-planet.md) |  | raster, game graphics, sprite or bitmap font | open tool |
 | <=1994 | [Jazz Jackrabbit sprites](formats/j/jazz-jackrabbit-sprites.md) | 000 | raster, game graphics, sprite or bitmap font | open tool |
 | <=1994 | [Jazz Jackrabbit tiles](formats/j/jazz-jackrabbit-tiles.md) | 000 | raster, game graphics, sprite or bitmap font | open tool |
-| 1994 | [KeyCAD Complete](formats/k/keycad-complete.md) | kcf | vector | nothing found |
 | <=1994 | [King Arthur's K.O.R.T. graphics](formats/k/kort-graphics.md) | 000 001 002 003 004 005 006 007 008 009 010 011 012 013 014 015 016 017 bmp fnt | raster, game graphics, sprite or bitmap font | open tool |
 | ~1994 | [Liberty IM](formats/l/liberty-im.md) | im | raster | nothing found |
 | 1994 | [Ludek Maker](formats/l/ludek-maker.md) | ldm | vector | open tool |
@@ -1101,6 +1104,7 @@
 | ~1995 | [SolidWorks sketch](formats/s/solidworks-sketch.md) | ske | vector | nothing found |
 | <=1995 | [Spooky Sprites](formats/s/spooky-sprites.md) | trs trp tre tru | game graphics, sprite or bitmap font | open tool |
 | ?1995 | [SriSun SSI](formats/s/srisun-ssi.md) | ssi | raster | PNGCrushCS only |
+| ~1995 | [ST-CAD drawing](formats/s/st-cad-drawing.md) | dvg ptp sym | vector | nothing found |
 | <=1995 | [Super Street Fighter II Turbo SPR](formats/s/super-street-fighter-2-turbo-spr.md) | spr | raster, game graphics, sprite or bitmap font | nothing found |
 | ~1995 | [Swedish Grid Maps RIK](formats/s/swedish-grid-maps-rik.md) | rik | scientific or geospatial | open tool |
 | ~1995 | [Teeny Weeny Games graphics](formats/t/teeny-weeny-games-graphics.md) | gra | game graphics, sprite or bitmap font | nothing found |
@@ -2125,6 +2129,7 @@
 - C64 Pagefox: see [Printfox bitmap](formats/p/printfox-bitmap.md)
 - CAD/DRAW: see [CAD/DRAW](formats/c/cad-draw.md)
 - CADC: see [AutoCAD CAD-camera IMG](formats/a/autocad-cad-camera-img.md)
+- CADL: see [CADKEY](formats/c/cadkey.md)
 - CAL: see [CALS raster](formats/c/cals-raster.md)
 - CALS: see [CALS raster](formats/c/cals-raster.md)
 - CALS Raster Type 3: see [NIFF (Navy Image File Format)](formats/n/niff-navy-image-file-format.md)
@@ -2215,10 +2220,13 @@
 - Crystal Caves tileset: see [ProGraphx Toolbox tiles](formats/p/prographx-toolbox-tiles.md)
 - DA1: see [CsWare GDT](formats/c/csware-gdt.md)
 - DAISY-DOT: see [Atari 8-bit Daisy-Dot font](formats/a/atari-8-bit-daisy-dot-font.md)
+- DC2: see [DesignCAD](formats/d/designcad.md)
+- DC3: see [DesignCAD](formats/d/designcad.md)
 - DDS: see [DirectDraw Surface](formats/d/directdraw-surface.md)
 - DDT: see [Age of Empires III DDT](formats/a/age-of-empires-iii-ddt.md)
 - DDiCI graphics: see [Dangerous Dave in Copyright Infringement graphics (EGAPICS.DD2)](formats/d/dangerous-dave-egapics.md)
 - DEC LN03 sixel raster: see [Sixel](formats/s/sixel.md)
+- DEF: see [DynaCADD](formats/d/dynacadd.md)
 - DEL: see [Nomad graphics](formats/n/nomad-graphics.md)
 - DES: see [Corel Designer](formats/c/corel-designer.md)
 - DESIGNER: see [Corel Designer](formats/c/corel-designer.md)
@@ -2237,6 +2245,8 @@
 - DRG: see [AllyCAD drawing](formats/a/allycad-drawing.md)
 - DRG: see [AtariCAD](formats/a/ataricad.md)
 - DSZ: see [DSZ embroidery](formats/d/dsz-embroidery.md)
+- DW2: see [DesignCAD](formats/d/designcad.md)
+- DW3: see [DesignCAD](formats/d/designcad.md)
 - DXN: see [DirectDraw Surface](formats/d/directdraw-surface.md)
 - DaisyField pictures: see [SeXoniX PIC](formats/s/sexonix-pic.md)
 - Dark Ages tileset: see [ProGraphx Toolbox tiles](formats/p/prographx-toolbox-tiles.md)
@@ -2259,6 +2269,7 @@
 - Duke Nukem tileset: see [ProGraphx Toolbox tiles](formats/p/prographx-toolbox-tiles.md)
 - Dune AAI: see [AAI](formats/a/aai.md)
 - Dungeon Keeper picture table: see [Bullfrog sprites (.dat and .tab)](formats/b/bullfrog-tab-sprites.md)
+- DynaCADD part: see [DynaCADD](formats/d/dynacadd.md)
 - Dynamic HAM: see [ILBM](formats/i/ilbm.md)
 - Dynamix BMP: see [Dynamix pictures (BMP, SCR)](formats/d/dynamix-bmp.md)
 - Dynamix SCR: see [Dynamix pictures (BMP, SCR)](formats/d/dynamix-bmp.md)
@@ -2317,6 +2328,7 @@
 - GED: see [Arts & Letters graphics file](formats/a/arts-letters-graphics-file.md)
 - GEM font: see [Atari ST GDOS font](formats/a/atari-st-gdos-font.md)
 - GFA Raytrace: see [Atari ST GFA Raytrace](formats/a/atari-st-gfa-raytrace.md)
+- GFA-DRAFT plus: see [GFA Draft](formats/g/gfa-draft.md)
 - GFT: see [Atari ST GDOS font](formats/a/atari-st-gdos-font.md)
 - GFX Data File: see [Caiman graphics](formats/c/caiman-graphics.md)
 - GFX1.GFX: see [Micro Machines graphics](formats/m/micro-machines-graphics.md)

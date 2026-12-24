@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples"]
+needs: []
 ---
 
 # DXF (Drawing Interchange Format)
@@ -35,7 +35,17 @@ Extension `.dxf`. Text files usually start with a line containing `0`, then `SEC
 | text | December 1982 | came with AutoCAD 1.0 | [Wikipedia: AutoCAD DXF](https://en.wikipedia.org/wiki/AutoCAD_DXF) |
 | binary | October 1988 | added in AutoCAD release 10; 20 to 30% smaller | [Wikipedia: AutoCAD DXF](https://en.wikipedia.org/wiki/AutoCAD_DXF), Encyclopedia of Graphics File Formats |
 
-The contents follow the AutoCAD versions; see [DWG (AutoCAD Drawing)](../d/dwg-autocad-drawing.md).
+The contents follow the AutoCAD versions; see [DWG (AutoCAD Drawing)](../d/dwg-autocad-drawing.md). The variable `$ACADVER` at the start of the file tells which one it is.
+
+| `$ACADVER` | AutoCAD | ezdxf | LibreCAD writes |
+|---|---|---|---|
+| `AC1009` | R12 | reads and writes; older ones become R12 | yes |
+| `AC1012`, `AC1014` | R13, R14 | reads, and turns them into R2000 | R14 |
+| `AC1015` | R2000 | reads and writes | yes |
+| `AC1018`, `AC1021` | R2004, R2007 | reads and writes | yes; R2007 unless told otherwise |
+| `AC1024`, `AC1027`, `AC1032` | R2010, R2013, R2018 | reads and writes | yes |
+
+From [ezdxf](https://ezdxf.readthedocs.io/en/stable/introduction.html) and [LibreCAD](https://raw.githubusercontent.com/LibreCAD/LibreCAD/master/README.md). The free edition of QCAD reads and writes R2000 only ([QCAD](https://www.qcad.org/en/features/)).
 
 ## What opens it
 
@@ -45,6 +55,9 @@ The contents follow the AutoCAD versions; see [DWG (AutoCAD Drawing)](../d/dwg-a
 | GNU LibreDWG | converts to and from DWG |
 | GDAL DXF vector driver | reads and writes |
 | LibreCAD | reads and writes |
+| QCAD (Community Edition) | reads and writes R2000 only |
+| FreeCAD | reads and writes, 2D shapes only ([wiki](https://wiki.freecad.org/Import_Export)) |
+| Inkscape | writes ([feature list](https://inkscape.org/about/features/)) |
 | XnView | needs a closed or Windows-only part |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -53,10 +66,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Wikipedia: AutoCAD DXF](https://en.wikipedia.org/wiki/AutoCAD_DXF), with links to Autodesk's reference for each version
 - [AutoCAD DXF File Format Summary](https://www.fileformat.info/format/dxf/egff.htm), Encyclopedia of Graphics File Formats
+- What old programs did with it: the manuals or notes of [CADKEY](https://discmaster.textfiles.com/view/30131/13.iso/p/p069/4.img/DXF.LIF/ALCADMY.DOC) (1992), [DynaCADD](https://archive.org/details/DynaCADD_1992_Ditek_International) (1992) and [GFA Draft](https://archive.org/details/gfa-draft-plus-manual-3.13-1990) (1990) say which objects they kept, changed or dropped
 
 ## Samples
 
-None recorded yet.
+- [DiscMaster](https://discmaster.textfiles.com/search?extension=.dxf): at least 200 files; its search stops there
 
 ## Original software
 
@@ -73,7 +87,16 @@ A list of pairs: a number called the group code, which says what kind of value f
 
 ## Open questions and notes
 
-None recorded yet.
+What old programs could read, from a [translator made for CADKEY](https://discmaster.textfiles.com/view/30131/13.iso/p/p069/4.img/DXF.LIF/ALCADMY.DOC) in 1992:
+
+| DXF for | What changed for other programs |
+|---|---|
+| before AutoCAD 2.5 | 2D only, and no polylines |
+| AutoCAD 2.5 | polylines |
+| AutoCAD 2.6 and 9 | dimensions as objects, 3D lines and faces |
+| AutoCAD 10 and 11 | 3D polylines, and objects in any plane |
+
+The same document warns that most programs of the time stop at a third coordinate.
 
 ## Sources
 

@@ -42,6 +42,7 @@ No open reader for the full picture was found.
 
 ## Samples
 
+- 2 files on [DiscMaster](https://discmaster.textfiles.com/search?format=desiIIIDrawing)
 - TrID's definition was made from 7 files
 
 ## Original software
