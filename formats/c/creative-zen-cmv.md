@@ -1,0 +1,90 @@
+---
+id: creative-zen-cmv
+name: "Creative ZEN CMV"
+also_known_as: ["CMV", "Creative Media Video", "Creative Video Format"]
+kinds: ["video"]
+extensions: ["cmv"]
+mime_types: []
+platforms: ["portable media player"]
+developers: ["Creative Technology"]
+first_released: ""
+date_basis: "no source"
+registry_ids:
+  just_solve: ""
+  pronom: []
+  wikidata: []
+  loc: []
+  dexvert: []
+opened_by: "none known"
+status: researched
+needs: ["date", "samples", "original software", "official document"]
+---
+
+# Creative ZEN CMV
+
+A film for the player ZEN MX by Creative. A WAV sound file comes first, and the pictures after it. Several pictures lie one below the other in each JPEG.
+
+## How to recognise it
+
+A WAV file (`RIFF`, `WAVE`), followed by the text `CMV001000`.
+
+## Versions and variants
+
+- [SigmaTel Motion Video](../s/sigmatel-smv.md) is built nearly the same way
+- [Electronic Arts CMV](../e/electronic-arts-cmv.md) and [Dwarf Fortress CMV](../d/dwarf-fortress-cmv.md) are other formats with this ending
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| PNGCrushCS | its library reads the file |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+## Documentation
+
+- PNGCrushCS, [`SPEC.md`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Video/Formats/CreativeCmv/SPEC.md): description
+
+## Samples
+
+None recorded yet.
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+- [SigmaTel Motion Video](../s/sigmatel-smv.md)
+- [Electronic Arts CMV](../e/electronic-arts-cmv.md)
+- [Dwarf Fortress CMV](../d/dwarf-fortress-cmv.md)
+
+## Technical specification
+
+The WAV file has the usual layout, with IMA ADPCM, two channels and 24,000 samples in a second. The head for the pictures starts where it ends. Its numbers have 3 bytes, low byte first.
+
+| Offset | Size | Meaning |
+| --- | --- | --- |
+| 0 | 9 | `CMV001000` |
+| 9 | 3 | width |
+| 12 | 3 | height |
+| 15 | 3 | the stored width is a multiple of this |
+| 18 | 3 | the stored height is a multiple of this |
+| 21 | 3 | size of a block |
+| 24 | 3 | pictures in a block |
+| 27 | 3 | number of pictures |
+| 30 | 6 | unknown, 1 and 0 |
+| 36 | 3 | pictures in a second |
+| 39 | 12 | bytes 1 |
+| 51 | | blocks |
+
+**Block:** size of the JPEG (3), the JPEG, filling. In the JPEG the pictures lie one below the other, each with the stored height. Only the upper left part with width × height is shown. The last block can have unused places.
+
+## Open questions and notes
+
+- This rests on one description, which says that some of the fields are guesses. No real file was available to its writer.
+
+## Sources
+
+- Date: no source
+- [`SPEC.md`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Video/Formats/CreativeCmv/SPEC.md)
