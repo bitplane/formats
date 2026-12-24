@@ -1,6 +1,6 @@
 # All formats
 
-3533 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+3534 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -3182,6 +3182,7 @@
 |  | [NXL video (The Lawnmower Man)](formats/l/lawnmower-man-nxl.md) | nxl | animation | open tool |
 |  | [NxLib DCG picture](formats/n/nxlib-dcg.md) | dcg | raster | open tool |
 |  | [NXTCH texture (Level-5)](formats/l/level-5-nxtch.md) | nxtch | texture | open tool |
+|  | [OCAD map](formats/o/ocad-map.md) | ocd | vector, scientific or geospatial | open tool |
 |  | [Ocarina RED picture](formats/o/ocarina-red.md) | red | raster | open tool |
 |  | [OHRRPGCE font (FNT, OHF)](formats/o/ohrrpgce-font.md) | fnt ohf | game graphics, sprite or bitmap font | open tool |
 |  | [Oklahoma Embroidery OEF](formats/o/oklahoma-oef-embroidery.md) | oef | vector | closed program only |
@@ -5438,6 +5439,7 @@
 - Northwood Grid: see [Vertical Mapper NWT grid](formats/v/vertical-mapper-nwt-grid.md)
 - NvFD: see [XTX (Nintendo Switch)](formats/s/switch-xtx.md)
 - OBJECTS: see [God of Thunder tiles](formats/g/god-of-thunder-tiles.md)
+- OCD: see [OCAD map](formats/o/ocad-map.md)
 - OCP Art Studio: see [Advanced Art Studio](formats/a/advanced-art-studio.md)
 - OCP Art Studio: see [Art Studio](formats/a/art-studio.md)
 - ODF: see [Atari 8-bit OD Font Editor](formats/a/atari-8-bit-od-font-editor.md)
