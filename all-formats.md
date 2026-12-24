@@ -1,6 +1,6 @@
 # All formats
 
-3095 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+3096 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -729,6 +729,7 @@
 | ~1991 | [FM Towns TK4 graphic](formats/f/fm-towns-tk4-graphic.md) | tk4 | raster | nothing found |
 | ~1991 | [FM Towns TownsPaint II](formats/f/fm-towns-townspaint-ii.md) | pii | raster | nothing found |
 | 1991 | [Font Mania font](formats/f/font-mania-font.md) | com | game graphics, sprite or bitmap font | open tool |
+| 1991 | [form·Z project](formats/f/form-z-project.md) |  | 3D model or scene | closed program only |
 | ~1991 | [Fremont / Frecom Fax96](formats/f/fremont-frecom-fax96.md) | f96 | fax or scanned page | closed program only |
 | 1991 | [GIFEXE](formats/g/gifexe.md) | exe | raster | open tool |
 | 1991 | [GoDot](formats/g/godot.md) | 4bt clp | raster | open tool |
@@ -5621,6 +5622,8 @@
 - fonT: see [Westwood BitFont](formats/w/westwood-bitfont.md)
 - font library: see [emTeX font library (FLI)](formats/e/emtex-font-library.md)
 - font.obj: see [TasPrint font](formats/t/tasprint-font.md)
+- form-Z: see [form·Z project](formats/f/form-z-project.md)
+- formZ: see [form·Z project](formats/f/form-z-project.md)
 - hires RAW: see [Ecstatica II packed background](formats/e/ecstatica-2-background.md)
 - hzk16s: see [HZK16 Chinese bitmap font](formats/h/hzk16.md)
 - iGrafx FlowCharter: see [ABC FlowCharter chart](formats/a/abc-flowcharter-chart.md)
