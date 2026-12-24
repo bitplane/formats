@@ -1,6 +1,6 @@
 # All formats
 
-2556 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+2557 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -2197,6 +2197,7 @@
 |  | [Data Stitch STX embroidery](formats/d/data-stitch-stx-embroidery.md) | stx | vector | open tool |
 |  | [DataCAD AEC](formats/d/datacad-aec.md) | aec | vector | closed program only |
 |  | [Design Creator outline (CAN)](formats/d/design-creator-can-embroidery.md) | can | vector | closed program only |
+|  | [Design Your Own Home plan](formats/d/design-your-own-home-plan.md) |  | vector | nothing found |
 |  | [DesignaKnit stitch pattern (STP, PAT)](formats/d/designaknit-stitch-pattern.md) | stp pat | raster | open tool |
 |  | [DigiStitch pattern (PTN)](formats/d/digistitch-pattern.md) | ptn | vector | closed program only |
 |  | [Digital Works TX texture](formats/d/digital-works-tx.md) | tx tmx | raster, texture | open tool |
@@ -3118,6 +3119,8 @@
 - DW2: see [DesignCAD](formats/d/designcad.md)
 - DW3: see [DesignCAD](formats/d/designcad.md)
 - DXN: see [DirectDraw Surface](formats/d/directdraw-surface.md)
+- DYOH Architecture plan: see [Design Your Own Home plan](formats/d/design-your-own-home-plan.md)
+- DYOH Landscape plan: see [Design Your Own Home plan](formats/d/design-your-own-home-plan.md)
 - DZP: see [Force DZP picture](formats/f/force-dzp.md)
 - DaisyField pictures: see [SeXoniX PIC](formats/s/sexonix-pic.md)
 - Dark Ages tileset: see [ProGraphx Toolbox tiles](formats/p/prographx-toolbox-tiles.md)
