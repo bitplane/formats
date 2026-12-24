@@ -60,6 +60,7 @@ None recorded yet.
 ## Related formats
 
 - [OASIS (chip layout)](../o/oasis-chip-layout.md), a later format for whole chip layouts.
+- [GDSII stream](../g/gdsii-stream.md), the usual format for whole chip layouts.
 
 ## Technical specification
 

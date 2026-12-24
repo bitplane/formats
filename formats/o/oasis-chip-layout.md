@@ -22,7 +22,7 @@ needs: ["samples"]
 
 # OASIS (chip layout)
 
-A standard for the drawings from which the masks of computer chips are made, meant as a smaller follower of GDSII. A file holds cells with shapes on numbered layers; cells can be placed in other cells. Most numbers take only as many bytes as they need, and a shape leaves out everything it shares with the one before it.
+A standard for the drawings from which the masks of computer chips are made, meant as a smaller follower of [GDSII](../g/gdsii-stream.md). A file holds cells with shapes on numbered layers; cells can be placed in other cells. Most numbers take only as many bytes as they need, and a shape leaves out everything it shares with the one before it.
 
 ## How to recognise it
 
@@ -62,6 +62,7 @@ None recorded yet.
 
 ## Related formats
 
+- [GDSII stream](../g/gdsii-stream.md), the older format that OASIS was made to follow.
 - [Electromask / Mann pattern generator (PAT)](../e/electromask-pat.md), an older format for making masks.
 
 ## Technical specification
@@ -155,7 +156,7 @@ In a polygon with type 0 or 1 the last corner is left out and has to be worked o
 
 ## Open questions and notes
 
-- GDSII, the older format, has no page in this collection yet.
+None recorded yet.
 
 ## Sources
 
