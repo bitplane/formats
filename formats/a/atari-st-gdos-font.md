@@ -30,7 +30,10 @@ There is no real signature. The highest bytes of some numbers, at offsets 1 and 
 
 ## Versions and variants
 
-None recorded yet.
+Autodesk Animator, a paint program for DOS, uses the same layout with the low byte first for its own fonts. It reads the three parts one after another, right behind the header, and ignores the numbers at offset 68. Two numbers in the first field have a meaning there:
+
+- 9000h: the font comes from the Macintosh. A third table with 2 bytes for each character follows the picture. Both FFh mean that the character is missing. Otherwise they say how far to move before and after drawing it.
+- B000h: all characters have the width of the widest cell.
 
 ## What opens it
 
@@ -44,6 +47,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Atari Forum Wiki: GDOS font](https://temlib.org/AtariForumWiki/index.php/GDOS_Font_file_format), with the full header
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)
+
+- [Files of Autodesk Animator](https://github.com/AnimatorPro/docs/blob/8c6c59c41c4a33601e02a59c34dc0609ca2ff09b/text/pro/FILES.DOC), a text by the makers of that program, section on fonts
+- [`stfont.c`](https://github.com/AnimatorPro/Animator-Pro-C/blob/b38e313891cebd43dfcab1bc72d05c587cfd4104/src/PJ/font/stfont.c): the part of Animator Pro that reads such fonts
 
 ## Samples
 
@@ -84,4 +90,6 @@ None recorded yet.
 - Date: no source
 - [recoil: `recoil.fu` line 12684](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L12684)
 - [Atari Forum Wiki: GDOS font](https://temlib.org/AtariForumWiki/index.php/GDOS_Font_file_format)
+- [Files of Autodesk Animator](https://github.com/AnimatorPro/docs/blob/8c6c59c41c4a33601e02a59c34dc0609ca2ff09b/text/pro/FILES.DOC)
+- [Animator Pro, stfont.c](https://github.com/AnimatorPro/Animator-Pro-C/blob/b38e313891cebd43dfcab1bc72d05c587cfd4104/src/PJ/font/stfont.c)
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `GEM GDOS font`

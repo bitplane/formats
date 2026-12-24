@@ -22,7 +22,7 @@ needs: ["date", "samples", "documentation", "original software"]
 
 # Artdink AGI
 
-A file with one or more pictures and their palettes, from PlayStation 2 games by Artdink. The pixels are in the forms that the console's graphics chip uses.
+A file with one or more pictures and their palettes, from PlayStation 2 games by Artdink. The PlayStation 2 versions of Arcana Heart, Suggoi! Arcana Heart 2 and Utau * Tumbling Dice use the same layout. The pixels are in the forms that the console's graphics chip uses.
 
 ## How to recognise it
 
@@ -30,7 +30,7 @@ No signature. The number of pictures is at offset 4 and the first entry of the l
 
 ## Versions and variants
 
-None recorded.
+In the games of the Arcana Heart series a file can also be packed as a whole. It then has the ending `.cmp` and begins with the text `COMPRESSED`. Several files can lie in a container with the ending `.arx`.
 
 ## What opens it
 
@@ -38,6 +38,7 @@ None recorded.
 |---|---|
 | [GARbro](https://github.com/crskycode/GARbro) | shows the first picture |
 | [Verviewer](https://github.com/icey9527/Verviewer) | shows the first picture |
+| [PS2 Visual Novel Tool](https://github.com/punk7890/PS2-Visual-Novel-Tool/blob/e27f4f940af07f46ae1dbed7cdefd9e4be5cf667/src/scenes/ecole.gd) (GDScript) | unpacks `.arx` and `.cmp` files and converts the first picture to PNG |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -45,6 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [GARbro, `ImageAGI.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/Artdink/ImageAGI.cs)
 - [Verviewer, `Artdink AGI.cs`](https://github.com/icey9527/Verviewer/blob/19946ffdfbf590e9447adc985e6341fbd3928df5/Images/Artdink%20AGI.cs): reads it the same way. Its README says that GPT-5 wrote it in imitation of GARbro.
+- [PS2 Visual Novel Tool, `ecole.gd`](https://github.com/punk7890/PS2-Visual-Novel-Tool/blob/e27f4f940af07f46ae1dbed7cdefd9e4be5cf667/src/scenes/ecole.gd): the variant of the Arcana Heart games
 
 ## Samples
 
@@ -92,12 +94,18 @@ Rows go from top to bottom.
 
 **Palette:** 4 bytes a colour: red, green, blue, transparency from 0 to 128, where 128 is solid. In palettes of 256 colours the entries 8 to 15 and 16 to 23 of every 32 have changed places.
 
+**`.cmp`.** The text `COMPRESSED`, the unpacked size (4 bytes), then steps of 5 bytes: a count and 4 bytes that are repeated that many times.
+
+**`.arx`.** The number of files is at 0x20 and the start of the data at 0x24. The entries start at 0x28 and take 40 bytes: name (32 bytes), size, start counted from the start of the data. In the first entry the start is at 0x1C instead, inside the field of the name.
+
 ## Open questions and notes
 
-- Both readers show only the first picture and pair it with the first palette. How further pictures find their palettes isn't said.
+- The reader for the Arcana Heart games doesn't look at the kind of pixel. If the pixels don't start at 48, it takes them as 32 bits without a palette. That kind isn't in the list above.
+- The readers show only the first picture and pair it with the first palette. How further pictures find their palettes isn't said.
 
 ## Sources
 
 - Date: no source
+- [PS2 Visual Novel Tool, `ecole.gd`](https://github.com/punk7890/PS2-Visual-Novel-Tool/blob/e27f4f940af07f46ae1dbed7cdefd9e4be5cf667/src/scenes/ecole.gd)
 - [GARbro, `ImageAGI.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/Artdink/ImageAGI.cs)
 - [Verviewer, `Artdink AGI.cs`](https://github.com/icey9527/Verviewer/blob/19946ffdfbf590e9447adc985e6341fbd3928df5/Images/Artdink%20AGI.cs)
