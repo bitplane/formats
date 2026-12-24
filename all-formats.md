@@ -1,6 +1,6 @@
 # All formats
 
-3534 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+3535 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -2860,6 +2860,7 @@
 |  | [EasyGrapher chart (EGX)](formats/e/easygrapher-pattern.md) | egx bkx | vector | closed program only |
 |  | [Ecstatica II packed background](formats/e/ecstatica-2-background.md) | raw | raster, game graphics, sprite or bitmap font | open tool |
 |  | [EGN packed bitmap](formats/e/egn-bitmap.md) | egn | raster | open tool |
+|  | [Electric Quilt project (DOS)](formats/e/electric-quilt-project.md) | prj | vector | closed program only |
 |  | [Electronic Arts font (FFN, SFN, XFN, MFN)](formats/e/electronic-arts-font.md) | ffn sfn xfn mfn | game graphics, sprite or bitmap font, texture | open tool |
 |  | [elf AI5WIN GPX](formats/e/elf-gpx.md) | gpx | raster | open tool |
 |  | [elf AI5WIN mask (MSK)](formats/e/elf-msk.md) | msk | raster | open tool |
@@ -4442,6 +4443,7 @@
 - EPF: see [EPF image (Nexus: The Kingdom of the Winds, Dark Ages)](formats/n/nexustk-epf.md)
 - EPL1: see [EPL (Eltron Programming Language)](formats/e/epl-eltron-programming-language.md)
 - EPL2: see [EPL (Eltron Programming Language)](formats/e/epl-eltron-programming-language.md)
+- EQ project: see [Electric Quilt project (DOS)](formats/e/electric-quilt-project.md)
 - ERP: see [Studio B-Room ERP picture](formats/s/studio-b-room-erp.md)
 - ESA: see [Wilcom ESA embroidery font](formats/w/wilcom-esa-embroidery-font.md)
 - ESC/P2 raster: see [Epson Printer Bitmaps](formats/e/epson-printer-bitmaps.md)
