@@ -129,7 +129,9 @@ From 12 on, most are the settings at the time of saving, for new objects. An emp
 
 **Text** has its number of characters in byte 2. The first record has the start and end of the bottom line, and the second those of the top line. The first four bytes of the second and third record are the width of a character and the height, with the top bit of the mantissa set. After them come the characters, that go on into the first four bytes of the records that follow.
 
-**Dimensions** have the number of their arrow in byte 2. In three places a narrow gap is measured from outside, with one line on each side of it. There the byte is 10 or 20 higher: 10 for an arrow at the start only, 20 for one at the end only. One of the three has a number, and it is the size of the gap, not of the line. The value is kept as text only. In 82 of 87 with a number it's the length of the line times the scale, within the rounding.
+**Dimensions** have the number of their arrow in byte 2, and 0 means no arrows. The program draws the line alone then. Between lines that are too close for the arrows it puts them outside, and the number stays the same. The file has no pen for arrows. When it opens a drawing the program seems to give them the pen that is set at that moment, which fits the two cases seen and wasn't tested by itself.
+
+In three places in the samples a narrow gap is measured from outside, with one line on each side of it. There the byte is 10 or 20 higher: 10 for an arrow at the start only, 20 for one at the end only. One of the three has a number, and it is the size of the gap, not of the line. The value is kept as text only. In 82 of 87 with a number it's the length of the line times the scale, within the rounding.
 
 ### Symbol files
 
@@ -143,7 +145,7 @@ Text in records of 78 bytes. After a first one for the folder there is one for e
 
 - 16 and 89 in byte 2 of lines, and number 37 of the head
 - The width of thick lines. The shareware version can't draw any, so it was not tried
-- That 10 and 20 in byte 2 of a dimension mean one arrow only was worked out from three pairs in the samples, and not tried in the program
+- That 10 and 20 more in byte 2 of a dimension mean one arrow only was worked out from three pairs in the samples. Version 2.3 SS can't set such numbers in its menus, so it couldn't be tried
 
 ## Sources
 
