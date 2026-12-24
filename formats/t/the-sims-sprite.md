@@ -3,7 +3,7 @@ id: the-sims-sprite
 name: "The Sims sprite"
 also_known_as: ["SPR#", "SPR2"]
 kinds: ["raster", "game graphics, sprite or bitmap font"]
-extensions: ["spr#", "spr2"]
+extensions: ["spr#", "spr2", "flr", "wll"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Maxis"]
@@ -27,6 +27,8 @@ The pictures of furniture and other objects in the first The Sims game and in Th
 ## How to recognise it
 
 There is no fixed text at the start. The first number (4 bytes) is a version: 502 to 505 or 1001 for `SPR#`, 1000 or 1001 for `SPR2`. The `.iff` archive around it starts with `IFF FILE 2.5:TYPE FOLLOWED BY SIZE`. The extensions `.spr#` and `.spr2` are the resource names, which Game Extractor uses when it unpacks them.
+
+Loose `.flr` (floor) and `.wll` (wall) files are `.iff` archives under other names, with the same text at the start.
 
 ## Versions and variants
 
@@ -63,6 +65,7 @@ The source of three readers:
 - [Niotso: `spr.c`](https://github.com/fatbag/niotso/blob/66ce47351427fa37c683f61003e0d3aa6b84e4f7/Libraries/FileHandler/iff/spr.c) and [`spr2.c`](https://github.com/fatbag/niotso/blob/66ce47351427fa37c683f61003e0d3aa6b84e4f7/Libraries/FileHandler/iff/spr2.c): the same, with checks for bad files
 - [Game Extractor: `Viewer_IFF_SPR.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_IFF_SPR.java)
 - [The Sims Legacy Collection: file reference](https://cyndersanity.github.io/sims-legacy-mod-guide/file-reference.html): what the sprites are for and how an object uses them, no layout
+- [FreeSO: `WorldFloorProvider.cs`](https://github.com/riperiperi/FreeSO/blob/2cf94cc76082d5fac47082ed22a06284601e1a67/TSOClient/tso.content/WorldFloorProvider.cs) and [`WorldWallProvider.cs`](https://github.com/riperiperi/FreeSO/blob/2cf94cc76082d5fac47082ed22a06284601e1a67/TSOClient/tso.content/WorldWallProvider.cs): the files with floors and walls
 
 ## Samples
 
@@ -147,6 +150,17 @@ Rows and runs start with one 16-bit number: the top 3 bits are the code, the oth
 
 A pixel is drawn if its depth is the same as or lower than what is already there. Alpha goes from 0 to 31, where 31 is opaque, according to FreeSO. Niotso and Game Extractor do not say so. Pixels without a depth get 255 where they are transparent and 0 where they are not. If a pixel stored with code 1 or 6 has the number that counts as transparent, Niotso makes it clear and FreeSO draws it.
 
+### Floors and walls
+
+A `.flr` file holds one floor and a `.wll` file one wall, each in three sizes. FreeSO finds the sizes by the numbers of the resources:
+
+| File | Kind | Far | Medium | Near |
+|---|---|---|---|---|
+| `.flr` | `SPR2` | 1 | 257 | 513 |
+| `.wll` | `SPR#` | 1 | 1793 | 2049 |
+
+The text resource with the number 0 has the name, the price and the description of a floor. FreeSO takes the hardness of a floor from the first letter of the name of the far sprite: H, M or S. No second reader was compared for these numbers.
+
 ## Open questions and notes
 
 - Maxis's notes give the numbering: versions below 1000 are `SPR#`, and 1000 is the first `SPR2`. They say that by 1999 `SPR#` was only used for special things such as walls and floors, and that the transparent palette number of an `SPR2` frame is probably never used for a stored pixel. They don't have version 1001.
@@ -163,3 +177,5 @@ A pixel is drawn if its depth is the same as or lower than what is already there
 - [Niotso: `spr.c`](https://github.com/fatbag/niotso/blob/66ce47351427fa37c683f61003e0d3aa6b84e4f7/Libraries/FileHandler/iff/spr.c) and [`spr2.c`](https://github.com/fatbag/niotso/blob/66ce47351427fa37c683f61003e0d3aa6b84e4f7/Libraries/FileHandler/iff/spr2.c)
 - [The Sims Legacy Collection: file reference](https://cyndersanity.github.io/sims-legacy-mod-guide/file-reference.html)
 - [Game Extractor: `Plugin_IFF.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_IFF.java), the archive
+- [FreeSO: `WorldFloorProvider.cs`](https://github.com/riperiperi/FreeSO/blob/2cf94cc76082d5fac47082ed22a06284601e1a67/TSOClient/tso.content/WorldFloorProvider.cs)
+- [`WorldWallProvider.cs`](https://github.com/riperiperi/FreeSO/blob/2cf94cc76082d5fac47082ed22a06284601e1a67/TSOClient/tso.content/WorldWallProvider.cs)

@@ -3,7 +3,7 @@ id: tiff-class-f
 name: "TIFF Class F (TIFF-F)"
 also_known_as: []
 kinds: ["fax or scanned page"]
-extensions: ["tif"]
+extensions: ["tif", "g3f", "g3n"]
 mime_types: []
 platforms: []
 developers: ["Joe Campbell (Cygnet Technologies)"]
@@ -36,6 +36,8 @@ A TIFF file with black and white pages of 1728 pixels or more, packed for fax.
 | F profile | March 1998 | [RFC 2306](https://www.rfc-editor.org/rfc/rfc2306) |
 | Profile F of [TIFF-FX](../t/tiff-fx.md) | 2005 | [RFC 3949](https://www.rfc-editor.org/rfc/rfc3949) |
 
+The fax program Zetafax by Equisys keeps its faxes as such files, with its own endings. `.g3f` is the fine kind (204x196 dots per inch), `.g3n` the normal one (204x98). Pages are 1728 pixels wide. Older systems wrote 200x200 and 200x100 in the header. One list also names `.g3s`, but no description of it was found.
+
 ## What opens it
 
 | Program | What it does |
@@ -50,6 +52,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [TIFF Class F specification](https://cool.culturalheritage.org/bytopic/imaging/std/tiff-f.html) (1990)
 - [RFC 2306](https://www.rfc-editor.org/rfc/rfc2306): the first formal description (1998)
+- [Zetafax technical note ZTN1004](https://equisys.com/Support/technotes/info-group-3-fax-image-format) (2000) and [Zetafax API: file formats](https://equisys.com/support/Help_and_Resource/Zetafax/Help/API/format.htm): the fax files of Zetafax
 
 ## Samples
 
@@ -69,6 +72,8 @@ None recorded yet.
 
 The 1990 rules ask for packing 3 (Group 3 fax in one direction), with each line ending on a full byte. The vertical resolution is 98 or 196 dots per inch. Every page needs a page number, also when there is only one.
 
+Zetafax files have one strip per page, packed in one direction (Modified Huffman). Versions up to 6.00f took every page to be 1728 pixels wide without looking at the header. Version 6.01 and later convert files with another width.
+
 ## Open questions and notes
 
 None recorded yet.
@@ -78,3 +83,5 @@ None recorded yet.
 - Date: <https://cool.culturalheritage.org/bytopic/imaging/std/tiff-f.html>
 - <https://www.rfc-editor.org/rfc/rfc2306.txt>
 - <https://cool.culturalheritage.org/bytopic/imaging/std/tiff-f.html>
+- [Zetafax technical note ZTN1004](https://equisys.com/Support/technotes/info-group-3-fax-image-format)
+- [Zetafax API: file formats](https://equisys.com/support/Help_and_Resource/Zetafax/Help/API/format.htm)

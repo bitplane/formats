@@ -3,7 +3,7 @@ id: hp-paintjet
 name: "HP Paintjet"
 also_known_as: []
 kinds: ["raster"]
-extensions: ["pjxl"]
+extensions: ["pjxl", "pj"]
 mime_types: []
 platforms: []
 developers: ["Hewlett-Packard"]

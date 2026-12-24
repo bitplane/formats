@@ -1,9 +1,9 @@
 ---
 id: image-systems-rlc2
 name: "Image Systems RLC2"
-also_known_as: []
+also_known_as: ["Image Systems Group 4", "Image Systems Gray Scale"]
 kinds: ["fax or scanned page"]
-extensions: ["rlc"]
+extensions: ["rlc", "ig4", "igs"]
 mime_types: []
 platforms: []
 developers: []
@@ -22,7 +22,7 @@ needs: ["date", "versions", "specification", "samples", "original software", "re
 
 # Image Systems RLC2
 
-A picture format that XnView lists as "Image Systems" RLC2. Nothing else was found about it.
+A format for scanned drawings: run-length coded black and white pixels behind a header. AutoCAD Raster Design reads it, and XnView lists it as "Image Systems" RLC2. The layout of the header is not known.
 
 ## How to recognise it
 
@@ -30,7 +30,15 @@ Extension `.rlc`. No signature was found.
 
 ## Versions and variants
 
-None were found.
+Autodesk's manual for AutoCAD Raster Design 2012 names three files with "IST headers":
+
+| Name | What it holds |
+|---|---|
+| RLC2 | run-length coded black and white pixels, the same as RLC1 with a header; RLC1 has no header |
+| IG4 | Group 4 fax data with a header |
+| IGS | "Image Systems Gray Scale" |
+
+It also says that RLC, IG4 and IGS files can keep the place, the angle and the scale of the picture in a drawing. The header itself is not described.
 
 ## What opens it
 
@@ -39,10 +47,11 @@ No open reader was found.
 | Program | What it does |
 |---|---|
 | XnView | named in its format list, depth unknown |
+| [AutoCAD Raster Design](https://download.autodesk.com/us/support/files/autocad_raster_design_2012_user_s_guide.pdf) | has RLC1, RLC2, IG4 and IGS among its formats (closed) |
 
 ## Documentation
 
-None found yet.
+- [AutoCAD Raster Design 2012 user's guide](https://download.autodesk.com/us/support/files/autocad_raster_design_2012_user_s_guide.pdf), glossary and the table of formats: names only, no layout
 
 ## Samples
 
@@ -69,3 +78,4 @@ PNGCrushCS has a reader with this name. No source was found for the header it ex
 - Date: no source
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 207
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Rlc2`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Rlc2)
+- [AutoCAD Raster Design 2012 user's guide](https://download.autodesk.com/us/support/files/autocad_raster_design_2012_user_s_guide.pdf)

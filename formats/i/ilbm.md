@@ -73,6 +73,10 @@ For the pictures that change their colours from line to line, RECOIL lists the e
 
 [ACBM](../i/iff-acbm.md), [PBM](../i/iff-pbm.md), [RGB8 and RGBN](../i/iff-rgb8-rgbn.md), [HAM-E](../h/ham-e.md) and [DCTV](../d/dctv-digital-creations.md).
 
+### Dynablaster
+
+The DOS game Dynablaster has its sprites and opening pictures in ILBM files with the ending `.img`. In most of them the first 16 bytes are scrambled. They become normal files again if these bytes are replaced by `FORM`, the size of the file less 8 (4 bytes, high byte first), `ILBM` and `BMHD` ([ModdingWiki](https://moddingwiki.shikadi.net/wiki/Dynablaster)).
+
 ## What opens it
 
 | Program | What it does |
@@ -365,3 +369,4 @@ None recorded yet.
 - [Previously Unknown Warhol Works Discovered on Floppy Disks from 1985](http://studioforcreativeinquiry.org/events/warhol-discovery)
 - [Detailed report on the Warhol graphic recovery (PDF)](http://studioforcreativeinquiry.org/public/warhol_amiga_report_v10.pdf)
 - [RECOIL: list of formats](https://recoil.sourceforge.net/formats.html)
+- [ModdingWiki, Dynablaster](https://moddingwiki.shikadi.net/wiki/Dynablaster)

@@ -42,6 +42,8 @@ Names other tools give it: `PCX bitmap`, `piped pcx sequence (pcx_pipe)`, `Zsoft
 
 From [ZSoft's manual](https://www.martinreddy.net/gfx/2d/PCX.txt) of 1988, with version 4 and 24-bit colour from [Wikipedia](https://en.wikipedia.org/wiki/PCX). [DCX](../d/dcx.md) is a container for several PCX pictures.
 
+The Apogee game Secret Agent keeps its full-screen pictures (320x200, 16 colours) as PCX files with the endings `.apo`, `.crd`, `.end` and `.ttl`. Crystal Caves does the same with `.apg`, `.cdt`, `.end` and `.ttl`.
+
 ## What opens it
 
 | Program | What it does |
@@ -202,3 +204,4 @@ None recorded yet.
 - [dexvert: `src/format/image/pcx.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/pcx.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 507
 - <https://www.martinreddy.net/gfx/2d/PCX.txt>
+- [Secret Agent](https://moddingwiki.shikadi.net/wiki/Secret_Agent) and [Crystal Caves](https://moddingwiki.shikadi.net/wiki/Crystal_Caves), ModdingWiki.

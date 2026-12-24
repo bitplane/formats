@@ -72,6 +72,7 @@ None recorded yet.
 ## Related formats
 
 - [Westwood SHP](../w/westwood-shp.md), [Westwood CPS](../w/westwood-cps.md) and [Westwood WSA](../w/westwood-wsa.md): other pictures of the same games
+- [Westwood isometric tileset](../w/westwood-isometric-tileset.md) is the tile set of the later isometric games, Tiberian Sun and Red Alert 2.
 
 ## Technical specification
 

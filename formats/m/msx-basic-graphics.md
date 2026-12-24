@@ -3,7 +3,7 @@ id: msx-basic-graphics
 name: "MSX BASIC graphics"
 also_known_as: ["MSX screen dump", "BSAVE", "MSX2 interlaced Screen 5-8", "MSX2+ Screen 10 / 12 (YJK)"]
 kinds: ["raster"]
-extensions: ["grp", "sc2", "sc5", "sc6", "sc7", "sc8", "scc", "s15", "s16", "s17", "s18", "sca", "scb", "sra", "srs", "yjk", "s1a", "s1c"]
+extensions: ["grp", "sc2", "sc5", "sc6", "sc7", "sc8", "scc", "s15", "s16", "s17", "s18", "sca", "scb", "sra", "srs", "yjk", "s1a", "s1c", "pt", "ct", "nt", "pt1", "pt2", "pt3", "ct1", "ct2", "ct3", "nt1", "nt2", "nt3"]
 mime_types: []
 platforms: ["MSX", "MSX2", "MSX2+"]
 developers: []
@@ -62,6 +62,8 @@ How to recognise it: Plain files begin with `FE 00 00`. The extensions `.sca`, `
 
 Date: ~1988 (unsourced estimate).
 
+The three tables of screen 2 also come as files of their own, `.pt`, `.ct` and `.nt`, and cut into three parts, `.pt1` to `.nt3`.
+
 ## What opens it
 
 | Program | What it does |
@@ -85,9 +87,11 @@ Date: ~1988 (unsourced estimate).
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
+[gimp-msx-plugins](https://gitlab.com/thecker/gimp-msx-plugins) saves the separate tables of screen 2 from GIMP.
+
 ## Documentation
 
-None found by the makers. RECOIL's source is the best description.
+- [MSX GM2 exporter](https://gimp-msx-plugins.readthedocs.io/en/stable/user_guide/msx_gm2_exporter.html), the guide of a plug-in for GIMP, and [its source](https://gitlab.com/thecker/gimp-msx-plugins/-/blob/f77ad5eaa3ae687395492252b896d57e49e1c607/src/msx_gm2_export.c).
 
 ## Samples
 
@@ -130,6 +134,20 @@ From RECOIL's source. After a header of seven bytes comes one byte per pixel, wi
 
 In screen 10 the lowest brightness bit is a switch: when it is set, the pixel takes one of 16 fixed colours. These may be in a file with the same name and `.pla`.
 
+### Separate tables of screen 2 (`.pt`, `.ct`, `.nt`)
+
+The GIMP plug-in saves a picture of 256 x 192 pixels as the three tables that the video chip works with. The screen has three parts of 64 rows, one below the other, and each part has 256 blocks of 8 x 8 pixels.
+
+| File | Size | Content |
+|---|---|---|
+| `.nt` | 768 | names: 1 byte for each place on the screen, the number of the block to show there |
+| `.pt` | 6,144 | patterns: 8 bytes for each block, one for each row; the highest bit is the pixel on the left |
+| `.ct` | 6,144 | colours: 8 bytes for each block, one for each row of the pattern |
+
+In a colour byte the high half is the colour of the pixels that are 1, and the low half that of the pixels that are 0. Colour 0 is transparent.
+
+Each table can also be cut into three files, one for each part of the screen: 256 bytes of names, 2,048 of patterns and 2,048 of colours. These can be shortened to the blocks that are in use. All files can have the seven-byte header shown above, or none. RECOIL reads the same three tables from a screen 2 file: the patterns at the start, the names at offset 6,144 and the colours at 8,192, counted after the header.
+
 ## Open questions and notes
 
 - `.scc` is also a chart of the cross stitch program [StitchCraft](../s/stitchcraft-scc-pattern.md).
@@ -143,3 +161,5 @@ In screen 10 the lowest brightness bit is a switch: when it is set, the pixel ta
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 286
 - [recoil: `recoil.fu` line 7832](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L7832)
 - [recoil: `recoil.fu` line 8184](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L8184)
+- [MSX GM2 exporter](https://gimp-msx-plugins.readthedocs.io/en/stable/user_guide/msx_gm2_exporter.html)
+- [its source](https://gitlab.com/thecker/gimp-msx-plugins/-/blob/f77ad5eaa3ae687395492252b896d57e49e1c607/src/msx_gm2_export.c)
