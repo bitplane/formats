@@ -1,6 +1,6 @@
 # All formats
 
-3098 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+3099 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -2476,6 +2476,7 @@
 |  | [Carriere CGD](formats/c/carriere-cgd.md) | cgd | raster | open tool |
 |  | [CatSystem2 for Unity ATX](formats/c/catsystem-atx.md) | atx | raster, texture | open tool |
 |  | [CatSystem2 HG-2](formats/c/catsystem-hg2.md) | hg2 | raster | open tool |
+|  | [CC-SURVeyor coordinates](formats/c/cc-surveyor-coordinates.md) | ccc lay net tic | vector, scientific or geospatial | closed program only |
 |  | [CCIR 601 picture (Acorn, type &601)](formats/a/acorn-ccir601.md) |  | raster, video | closed program only |
 |  | [CEL picture (Ready for Math with Pooh)](formats/p/pooh-cel.md) | cel pal | raster, game graphics, sprite or bitmap font | open tool |
 |  | [CGFX graphics container (Nintendo 3DS)](formats/n/nintendo-3ds-cgfx.md) | bcres cgfx bcmdl bctex | texture, 3D model or scene | open tool |
@@ -3527,6 +3528,7 @@
 - CBM: see [KeroQ CBM picture](formats/k/keroq-cbm.md)
 - CBM: see [Mink CBM picture](formats/m/mink-cbm.md)
 - CC archive: see [World of Xeen pictures (Might and Magic IV and V)](formats/x/xeen-graphics.md)
+- CC-COGO: see [CC-SURVeyor coordinates](formats/c/cc-surveyor-coordinates.md)
 - CCH: see [CorelChart](formats/c/corelchart.md)
 - CCI: see [Champions' Interlace](formats/c/champions-interlace.md)
 - CCIR601: see [CCIR 601 picture (Acorn, type &601)](formats/a/acorn-ccir601.md)
@@ -3575,6 +3577,7 @@
 - CIP: see [Cisco IP Phone image](formats/c/cisco-ip-phone-image.md)
 - CIPA DC-007: see [Multi-Picture Format](formats/m/multi-picture-format.md)
 - CIS/COD: see [Lightning Strike](formats/l/lightning-strike.md)
+- CIVILcomp COGO: see [CC-SURVeyor coordinates](formats/c/cc-surveyor-coordinates.md)
 - CL2: see [Diablo CL2 graphics](formats/d/diablo-cl2.md)
 - CLAN: see [Nintendo layout animation (BRLAN, BCLAN, BFLAN)](formats/n/nintendo-bflan.md)
 - CLB: see [CorelMOSAIC library](formats/c/corelmosaic-library.md)
