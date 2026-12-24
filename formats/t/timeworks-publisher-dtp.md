@@ -1,0 +1,76 @@
+---
+id: timeworks-publisher-dtp
+name: "Timeworks Publisher and Publish-It document"
+also_known_as: ["DTPI", "PressWorks document"]
+kinds: ["document, catalogue or container"]
+extensions: [".dtp .tpl"]
+mime_types: []
+platforms: ["DOS", "Windows", "Atari ST"]
+developers: ["GST Software"]
+first_released: "1987"
+date_basis: "release of Timeworks Publisher"
+registry_ids:
+  just_solve: ""
+  pronom: ["fmt/1415 fmt/1416"]
+  wikidata: []
+  loc: []
+  dexvert: []
+opened_by: "closed program only"
+status: researched
+needs: ["specification", "samples", "software that opens it"]
+---
+
+# Timeworks Publisher and Publish-It document
+
+Pages of a layout program from the British company GST Software. Other firms sold it under many names, such as Timeworks Publisher, Publish-It, PressWorks, 1st Press, Key Publisher, CompuWorks Publisher and Greenstreet Publisher. All of them use the same file format.
+
+## How to recognise it
+
+| Form | Start |
+|---|---|
+| older | ASCII `DTPI`; the file ends with `EODF` |
+| later | the same data in a stream `Contents` or `CONTENTS` of a Microsoft Compound File |
+
+Templates end in `.tpl`.
+
+## Versions and variants
+
+None recorded.
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| Timeworks Publisher and its other names | make and open the files |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+## Documentation
+
+- [Tyler Thorsted: Greenstreet](https://preservation.tylerthorsted.com/2023/05/12/greenstreet/), with a list of the names
+- [TrID's list](https://mark0.net/soft-trid-deflist-d.html), with first bytes from sample files
+
+## Samples
+
+None recorded yet.
+
+## Original software
+
+- [Wikipedia: Timeworks Publisher](https://en.wikipedia.org/wiki/Timeworks_Publisher)
+
+## Related formats
+
+- [GST ART](../g/gst-art.md): drawings of the program sold with it. A document can have them inside.
+
+## Technical specification
+
+No layout was found. TrID's samples have the names `FTAB`, `FKEY`, `PAGE`, `POFS`, `PSTY` and `TEXT` in the file, which look like the names of its parts.
+
+## Open questions and notes
+
+None recorded yet.
+
+## Sources
+
+- [Tyler Thorsted: Greenstreet](https://preservation.tylerthorsted.com/2023/05/12/greenstreet/)
+- [TrID's list](https://mark0.net/soft-trid-deflist-d.html)
