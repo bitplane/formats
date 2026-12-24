@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Related formats
 
-- AVS UCD (unstructured cell data): the same system's format for irregular meshes
+- [AVS UCD (unstructured cell data)](../a/avs-ucd.md): the same system's format for irregular meshes
 - [AVS X image](../a/avs-x-image.md): its picture format
 
 ## Technical specification
