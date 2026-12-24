@@ -87,6 +87,8 @@ The colours are chosen by the program. The viewer uses these for pixel values 0 
 | EGA | 0, 1, 4, 7 | 0, 3, 4, 15 | 0, 3, 4, 14 |
 | CGA | 0, 11, 12, 15 | 0, 11, 12, 15 | 0, 10, 12, 14 |
 
+The trucks (`TRUCKS`) have the colours of the screens. The sprites seen while driving, such as `HIGHLSPR`, have those of Baja.
+
 ## Open questions and notes
 
 - The width of every sprite is not known. The author of the viewer says that his list is incomplete.
