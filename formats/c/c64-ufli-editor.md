@@ -43,6 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeUfl`
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03), an archived copy: the memory layout, with the parts that RECOIL doesn't use
 
 ## Samples
 
@@ -59,14 +60,38 @@ None recorded yet.
 
 ## Technical specification
 
-From RECOIL's source. After the load address (2 bytes) come the sprites, at 4,098 four tables with two colours per group of 8 pixels, and at 8,194 the pixels, 288 × 200 with one bit each. A byte at 4,081 tells whether the sprites share one colour or have one each. Packed files have a mark in the third byte.
+A plain file has 16,194 bytes: the load address and the memory from `$4000` to `$7F3F`. The C64 format list calls the load address unknown; it follows from RECOIL's offsets.
+
+| Offset | Memory | Content |
+|---|---|---|
+| 2 | `$4000` | 60 sprites of 64 bytes |
+| 3,842 | `$4F00` | a sprite that covers the first 24 pixels |
+| 3,906 | `$4F40` | an empty sprite |
+| 4,081 | `$4FEF` | 1 if each sprite column has its own colour |
+| 4,082 | `$4FF0` | the colour of all sprites, if the byte before isn't 1 |
+| 4,083 | `$4FF1` | colour of the border |
+| 4,084 | `$4FF2` | the six colours of the sprite columns, if the byte at 4,081 is 1 |
+| 4,098 | `$5000` | four sets of colours, 1,024 bytes apart |
+| 8,194 | `$6000` | bitmap, 8,000 bytes |
+
+The bitmap has one bit for each pixel and is stored square by square, 8 bytes each. Set n of the colours is for lines 2n and 2n + 1 of each row of squares. Where a bit of the bitmap is set, the pixel has the high half of the colour byte. Where it is clear, a set bit of the sprite gives the sprite's colour, and otherwise the pixel has the low half of the colour byte.
+
+The sprites are twice as wide as normal. In RECOIL, for line y of the picture and column c (counted in groups of 8 pixels, without the first three):
+
+- sprite number = (y ÷ 40, rounded down) × 12 + 6, if bit 1 of y is set, + c ÷ 6, rounded down
+- row in the sprite = ((y + 1) ÷ 2, rounded down) modulo 21
+
+The first three squares of each row can't get new colours in time. RECOIL leaves them out, so 288 × 200 pixels remain.
+
+In a packed file the third byte is the mark. The data after it is read forwards: the mark is followed by a count, where 0 means 256, and the byte to repeat; other bytes stand for themselves. The result is a plain file from offset 2 on.
 
 ## Open questions and notes
 
-None recorded yet.
+- The C64 format list also names a routine that shows the picture, at `$1000` to `$12C7`. RECOIL's files don't have it.
 
 ## Sources
 
 - Date: no source that could be opened; the first survey named <https://csdb.dk/release/?id=12670>, a site that refuses automated readers
 - [recoil: `recoil.fu` line 12205](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L12205)
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03)

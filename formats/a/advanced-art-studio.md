@@ -48,6 +48,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03), an archived copy: the memory layout on the Commodore 64
+- [GoDot: Advanced OCP Art Studio loader](https://www.godot64.de/german/l_ocp.htm): the parts of the Commodore 64 file (in German)
+
 ### More links
 
 - [Advanced Art Studio v1.3](https://csdb.dk/release/?id=132468)
@@ -76,6 +79,7 @@ From RECOIL's source.
 | 0 | load address, 2 bytes |
 | 2 | bitmap, 8,000 bytes |
 | 8002 | screen colours, 1,000 bytes |
+| 9002 | border colour, 1 byte |
 | 9003 | background colour, 1 byte |
 | 9018 | colour memory, 1,000 bytes |
 
@@ -99,3 +103,6 @@ None recorded yet.
 - [recoil: `recoil.fu` line 6224](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L6224)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 33
 - [Wikipedia: OCP Art Studio](https://en.wikipedia.org/wiki/OCP_Art_Studio)
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03)
+- [GoDot: Advanced OCP Art Studio loader](https://www.godot64.de/german/l_ocp.htm)
+- [Advanced Art Studio v1.3](https://csdb.dk/release/?id=132468)

@@ -50,6 +50,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Plus/4 World encyclopedia: graphics file formats](https://plus4world.powweb.com/plus4encyclopedia/500289): layouts of the bitmap and text screen files of the computer
+- [Plus/4 World: Multi Botticelli](http://plus4world.powweb.com/software/Multi_Botticelli): the program and the memory layout of its pictures
+- [GoDot: Botticelli loader](https://www.godot64.de/german/l_botticelli.htm): the parts of the file and its names on disk (in German)
 
 ## Samples
 
@@ -69,9 +71,12 @@ No header beyond two bytes at the start. In the 10,050-byte kinds the brightness
 
 The Plus/4 World encyclopedia gives these details. The two bytes at the start are the load address: $1800 for a standard bitmap, $7800 for Botticelli. The brightness and colour maps have 1,000 bytes each, one for each cell. In a two-colour picture the brightness of clear pixels is in the high half of the byte and that of set pixels in the low half; in the colour map it is the other way round. In a multicolour picture, 0x400 holds the colour for the pixel value 11 and 0x401 that for 00. Both bytes have their halves swapped when compared with the registers of the video chip. In Multi Botticelli files `MULT` stands in the unused bytes just before them. The standard bitmap has no background colour.
 
+In a multicolour picture, the pixel value 01 has its brightness in the low half of the first map and its colour in the high half of the second; for 10 it is the other way round. The bitmap of a logo is stored in strips 8 bits wide, from left to right, with 64 bytes each (RECOIL).
+
 ## Open questions and notes
 
-None recorded yet.
+- Plus/4 World dates Multi Botticelli to 1988, but marks the year as not confirmed.
+- GoDot's page says that multicolour names start with `M.` and two-colour ones with `G.`, and that such files can also have the load address $1800.
 
 ## Sources
 
@@ -80,3 +85,5 @@ None recorded yet.
 - [recoil: `recoil.fu` line 10420](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10420)
 - [RECOIL format list](https://recoil.sourceforge.net/formats.html), under Commodore 16/116/Plus4
 - [Plus/4 World encyclopedia: graphics file formats](https://plus4world.powweb.com/plus4encyclopedia/500289)
+- [Plus/4 World: Multi Botticelli](http://plus4world.powweb.com/software/Multi_Botticelli)
+- [GoDot: Botticelli loader](https://www.godot64.de/german/l_botticelli.htm)

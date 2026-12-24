@@ -44,6 +44,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03), an archived copy: the memory layout
+- [GoDot: Artist 64 loader](https://www.godot64.de/german/l_artist.htm): the parts of the file, its name on disk and how it differs from Blazing Paddles (in German)
+
 ### More links
 
 - [Wigmore Artist 64](http://csdb.dk/release/?id=17037), from the C-64 Scene Database
@@ -74,9 +77,11 @@ From RECOIL's decoder. The picture uses the C64's multicolour mode: 160 × 200 p
 
 The numbers count from the start of the file.
 
+The file goes to `$4000` to `$67FF` in memory and takes 41 blocks on disk; its name there starts with `P-`. The layout is that of [Blazing Paddles](../b/blazing-paddles.md) with another load address and another place for the background.
+
 ## Open questions and notes
 
-None recorded yet.
+- GoDot's page says that the background is the last byte of the screen memory or of the colour memory. The C64 format list and RECOIL only name the last byte of the file.
 
 ## Sources
 
@@ -86,3 +91,6 @@ None recorded yet.
 - [recoil: `recoil.fu` line 10778](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10778)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 48
 - [RECOIL news](https://recoil.sourceforge.net/news.html)
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03)
+- [GoDot: Artist 64 loader](https://www.godot64.de/german/l_artist.htm)
+- [Wigmore Artist 64](http://csdb.dk/release/?id=17037)

@@ -68,6 +68,7 @@
 | 1982 | [SCR (ZX Spectrum)](formats/s/scr-zx-spectrum.md) | scr hrg | raster | library |
 | 1982 | [Starlink NDF and HDS](formats/s/starlink-ndf.md) | sdf | scientific or geospatial | open tool |
 | <=1982 | [TeX font metric (TFM)](formats/t/tex-font-metric.md) | tfm | vector | open tool |
+| 1982 | [The Graphics Magician Picture Painter](formats/t/the-graphics-magician-picture-painter.md) | spc | vector | open tool |
 | 1982 | [XES (Xerox Escape Sequence)](formats/x/xerox-escape-sequence.md) |  | document, catalogue or container | nothing found |
 | ~1982 | [ZX Spectrum bitmap fonts (CH4 / CH6 / CH8)](formats/z/zx-spectrum-bitmap-fonts.md) | ch4 ch6 ch8 chx | game graphics, sprite or bitmap font | open tool |
 | >=1983 | [Agat FIL picture](formats/a/agat-fil-picture.md) | fil | raster, text or character art | open tool |
@@ -77,7 +78,7 @@
 | ~1983 | [BBN BitGraph graphics](formats/b/bbn-bitgraph-graphics.md) | bg | raster | nothing found |
 | ~1983 | [Commodore VIC-20 Picasso](formats/c/commodore-vic-20-picasso.md) | pic0 pic1 | raster | open tool |
 | 1983 | [DEC soft font (DRCS)](formats/d/dec-drcs-font.md) |  | game graphics, sprite or bitmap font | open tool |
-| 1983 | [Doodle! (C64)](formats/d/doodle-c64.md) | dd jj | raster | open tool |
+| 1983 | [Doodle! (C64)](formats/d/doodle-c64.md) | dd ddl jj | raster | open tool |
 | 1983 | [DR Draw drawing](formats/d/dr-draw-drawing.md) | pix | vector | nothing found |
 | ~1983 | [DXB (Drawing Interchange Binary)](formats/d/dxb-drawing-interchange-binary.md) | dxb | vector | nothing found |
 | ~1983 | [ERDAS LAN/GIS](formats/e/erdas-lan-gis.md) | gis lan | scientific or geospatial | open tool |
@@ -96,7 +97,6 @@
 | ~1983 | [PCBoard display file](formats/p/pcboard-display-file.md) | pcb | text or character art | open tool |
 | 1983 | [Sixel](formats/s/sixel.md) | six sixel ln03 | raster | library |
 | >=1983, <=1987 | [TasPrint font](formats/t/tasprint-font.md) |  | game graphics, sprite or bitmap font | open tool |
-| 1983 | [The Graphics Magician Picture Painter](formats/t/the-graphics-magician-picture-painter.md) | spc | vector | open tool |
 | 1983 | [Timex 2048 / 2068 hi-colour and hi-res SCR](formats/t/timex-2048-2068-hi-colour-and-hi-res-scr.md) | scr thc thr hrg | raster | open tool |
 | <=1983 | [Ultima III graphics](formats/u/ultima-3-graphics.md) | ult ibm ega vga | raster, game graphics, sprite or bitmap font | open tool |
 | <=1983 | [USGS ASCII DEM](formats/u/usgs-ascii-dem.md) | dem | scientific or geospatial | open tool |
@@ -131,7 +131,7 @@
 | 1984 | [Magic Painter](formats/m/magic-painter.md) | mgp | raster | open tool |
 | 1984 | [METAFONT generic font (GF)](formats/m/metafont-gf.md) | gf | game graphics, sprite or bitmap font | open tool |
 | ~1984 | [MGR bitmap](formats/m/mgr-bitmap.md) | mgr | raster | library |
-| 1984 | [Micro Illustrator](formats/m/micro-illustrator.md) | mil | raster | open tool |
+| 1984 | [Micro Illustrator](formats/m/micro-illustrator.md) | mil mic | raster | open tool |
 | 1984 | [Overhead Express presentation](formats/o/overhead-express.md) | pre | document, catalogue or container | closed program only |
 | 1984 | [PCL raster / Printer Command Language](formats/p/pcl-raster-printer-command-language.md) | pcl prn | raster and vector | library |
 | 1984 | [PCPaint BSAVE](formats/p/pcpaint-bsave.md) | pic | raster | open tool |
@@ -228,7 +228,7 @@
 | 1986 | [Apple IIGS super hi-res screen dump](formats/a/apple-iigs-super-hi-res-screen-dump.md) | shr pic pnt | raster | open tool |
 | <=1986 | [ART (PFS: First Publisher)](formats/a/art-pfs-first-publisher.md) | art | raster | library |
 | 1986 | [Art Director](formats/a/art-director.md) | art | raster | open tool |
-| 1986 | [Art Studio](formats/a/art-studio.md) | art aas | raster | open tool |
+| 1986 | [Art Studio](formats/a/art-studio.md) | art aas hpi | raster | open tool |
 | ?1986 | [ArtMaster88](formats/a/artmaster88.md) | img arv | raster | open tool |
 | ~1986 | [Atari ST GDOS font](formats/a/atari-st-gdos-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
 | ~1986 | [AutoCAD CAD-camera IMG](formats/a/autocad-cad-camera-img.md) | img | raster | closed program only |
@@ -324,7 +324,7 @@
 | ~1987 | [Calamus Raster Graphic](formats/c/calamus-raster-graphic.md) | crg | raster | open tool |
 | >=1987 | [Calamus Vector Graphic](formats/c/calamus-vector-graphic.md) | cvg | vector | open tool |
 | 1987 | [Canvas (Deneba)](formats/c/canvas-deneba.md) | cvs cnv cv5 cvx cvi | vector | open tool |
-| <=1987 | [CoCo Max III picture](formats/c/cocomax-3-picture.md) | cm3 |  | open tool |
+| <=1987 | [CoCo Max III picture](formats/c/cocomax-3-picture.md) | cm3 | raster | open tool |
 | <=1987 | [Color Max 3 picture (MGE)](formats/c/color-max-3-mge.md) | mge |  | open tool |
 | <=1987 | [Color RLE](formats/c/color-rle.md) | rle | raster | open tool |
 | ~1987 | [Commodore 128 I Paint](formats/c/commodore-128-i-paint.md) | ip | raster | open tool |
@@ -622,7 +622,8 @@
 | ~1990 | [AutoSketch icon library](formats/a/autosketch-icon-library.md) | icn | icon or cursor | nothing found |
 | ?1990 | [BIN (Binary Text)](formats/b/bin-binary-text.md) | bin | text or character art | open tool |
 | ?1990 | [Brooktrout](formats/b/brooktrout.md) | 301 302 300 brk brt | fax or scanned page | PNGCrushCS only |
-| ~1990 | [C64 FLI Designer 2](formats/c/c64-fli-designer-2.md) | fd2 | raster | open tool |
+| 1990 | [C64 EMC-editor](formats/c/c64-emc-editor.md) | emc | raster | open tool |
+| ~1990 | [C64 FLI Designer 2](formats/c/c64-fli-designer-2.md) | fd2 fli | raster | open tool |
 | ~1990 | [C64 FLI raw screen](formats/c/c64-fli-raw-screen.md) | fli | raster | open tool |
 | ~1990 | [C64 VIC raw](formats/c/c64-vic-raw.md) | vic | raster | open tool |
 | ~1990 | [C64 Zoomatic](formats/c/c64-zoomatic.md) | zom | raster | open tool |
@@ -642,7 +643,7 @@
 | <=1990 | [CPI (ColorLab)](formats/c/cpi-colorlab.md) | cpi | raster | closed program only |
 | 1990 | [CUR](formats/c/cur.md) | cur | icon or cursor | library |
 | ?1990 | [D-GRAPH](formats/d/d-graph.md) | p3c | raster | open tool |
-| 1990 | [Daisy-Dot III font](formats/d/daisy-dot-iii-font.md) | nlq | game graphics, sprite or bitmap font | closed program only |
+| 1990 | [Daisy-Dot III font](formats/d/daisy-dot-iii-font.md) | nlq nl2 nl3 nl4 | game graphics, sprite or bitmap font | open tool |
 | ~1990 | [Dangerous Dave tileset](formats/d/dangerous-dave-tileset.md) | dav | game graphics, sprite or bitmap font | open tool |
 | <=1990 | [DBW_uRay scene](formats/d/dbw-uray-scene.md) |  | 3D model or scene | open tool |
 | ~1990 | [DCTV (Digital Creations)](formats/d/dctv-digital-creations.md) | dct dctv | raster | open tool |
@@ -1087,7 +1088,6 @@
 | <=1993 | [Bullfrog sprites (.dat and .tab)](formats/b/bullfrog-tab-sprites.md) | dat tab | raster, game graphics, sprite or bitmap font | open tool |
 | ~1993 | [BYU SIR scatterometer image](formats/b/byu-sir-scatterometer-image.md) | sir | scientific or geospatial | open tool |
 | >=1993 | [BZFlag world (BZW)](formats/b/bzflag-world-bzw.md) | bzw | 3D model or scene | open tool |
-| ~1993 | [C64 EMC-editor](formats/c/c64-emc-editor.md) | emc | raster | open tool |
 | ~1993 | [C64 Flimatic](formats/c/c64-flimatic.md) | flm | raster | open tool |
 | ~1993 | [C64 Fuckpaint](formats/c/c64-fuckpaint.md) | fp | raster | open tool |
 | ~1993 | [C64 HCB-editor](formats/c/c64-hcb-editor.md) | hcb | raster | open tool |
@@ -1251,7 +1251,7 @@
 | ~1994 | [BSB](formats/b/bsb.md) | bsb kap cap bsb.txt kap.txt | scientific or geospatial | open tool |
 | <=1994 | [BYON film (Castles II)](formats/c/castles-2-byon.md) |  | animation | open tool |
 | <=1994 | [C13 film (Hammer of the Gods)](formats/h/hammer-of-the-gods-c13.md) | c13 | animation | open tool |
-| ~1994 | [C64 Hireslace Editor](formats/c/c64-hireslace-editor.md) | hle | raster | open tool |
+| ~1994 | [C64 Hireslace Editor](formats/c/c64-hireslace-editor.md) | hle hil | raster | open tool |
 | ~1994 | [C64 Interlace-Super-Hires Painter](formats/c/c64-interlace-super-hires-painter.md) | ish | raster | open tool |
 | ~1994 | [C64 Super Hires Interlace Editor](formats/c/c64-super-hires-interlace-editor.md) | shi | raster | open tool |
 | 1994 | [CADRG](formats/c/cadrg.md) | toc | scientific or geospatial | open tool |
@@ -1771,7 +1771,7 @@
 | <=1997 | [Blue Byte VISN image](formats/b/blue-byte-visn.md) | lib visn | raster, texture, game graphics, sprite or bitmap font | open tool |
 | <=1997 | [Bruker SFRM](formats/b/bruker-sfrm.md) | sfrm | scientific or geospatial | open tool |
 | ~1997 | [BTPC](formats/b/btpc.md) | btpc | raster | open tool |
-| ~1997 | [C64 UIFLI-editor](formats/c/c64-uifli-editor.md) | uif | raster | open tool |
+| ~1997 | [C64 UIFLI-editor](formats/c/c64-uifli-editor.md) | uif ufi uf2 | raster | open tool |
 | ~1997 | [C64 Vertical Hires Interlace Editor](formats/c/c64-vertical-hires-interlace-editor.md) | vhi | raster | open tool |
 | ~1997 | [Cartesian Perceptual Compression](formats/c/cartesian-perceptual-compression.md) | cpi cpc | raster | closed program only |
 | 1997 | [CIFF / CRW (Canon)](formats/c/ciff-crw.md) | crw | camera raw | library |
@@ -3252,7 +3252,7 @@
 | <=2016 | [KSLT texture atlas (Koei Tecmo)](formats/k/koei-tecmo-kslt.md) | kslt | texture | open tool |
 | <=2016 | [Leica LOF / XLEF](formats/l/leica-lof-xlef.md) | lof xlef | scientific or geospatial | open tool |
 | 2016 | [Lepton](formats/l/lepton.md) | lep ujg | raster | library |
-| 2016 | [Mad Studio](formats/m/mad-studio.md) | gr0 gr1 gr2 gr3 an2 an4 an5 tl4 mpl msl | raster | open tool |
+| 2016 | [Mad Studio](formats/m/mad-studio.md) | gr0 gr1 gr2 gr3 an2 an4 an5 tl4 spr mpl msl | raster | open tool |
 | <=2016 | [MagicaVoxel VOX](formats/m/magicavoxel-vox.md) | vox | 3D model or scene | open tool |
 | 2016 | [Mi Band 2 font (HMZK)](formats/m/mi-band-2-font.md) | hmzk ft | game graphics, sprite or bitmap font | open tool |
 | <=2016 | [MRCZ](formats/m/mrcz.md) | mrcz | scientific or geospatial | open tool |
@@ -3718,7 +3718,7 @@
 |  | [Coktel Vision film (IMD)](formats/c/coktel-imd.md) | imd | video, animation | open tool |
 |  | [Collage Maker collage](formats/c/collage-maker-clg.md) | clg | document, catalogue or container | closed program only |
 | unknown | [Color Computer 3 HRS picture](formats/c/coco-3-hrs.md) | hrs |  | open tool |
-| unknown | [Color Computer PIX picture](formats/c/coco-pix-digitised-picture.md) | pix |  | open tool |
+| unknown | [Color Computer PIX picture](formats/c/coco-pix-digitised-picture.md) | pix | raster | open tool |
 | unknown | [ColorBurst II picture](formats/c/colorburst-ii-bst.md) | bst | raster image | nothing found |
 |  | [Comfy pictures and animation (PICFILE.DAT, ANMFILE.DAT)](formats/c/comfy-engine-graphics.md) | dat | animation, game graphics, sprite or bitmap font | open tool |
 |  | [Comic book archive (CBZ, CBR, CB7, CBT, CBA)](formats/c/comic-book-archive.md) | cbz cbr cb7 cbt cba | raster, catalogue or container | open tool |

@@ -54,6 +54,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [C64-Wiki: Hi-Eddi](https://www.c64-wiki.de/wiki/Hi-Eddi) (in German), with the file format
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03), an archived copy: the memory layout
+- [GoDot: Hi-Eddi loader](https://www.godot64.de/german/l_hieddi.htm): the parts of the file, and the magazine that printed the program (in German)
 
 ## Samples
 
@@ -71,6 +73,8 @@ None recorded yet.
 
 From RECOIL: two bytes of load address, 8,000 bytes of pixels, and the colours from offset 8,194.
 
+The load address is `$2000`. The bitmap lies at `$2000` and the colours at `$4000` to `$43E7`, one byte for each square of 8 × 8 pixels: the high half is the colour of the set bits, the low half that of the clear bits. The file has 37 blocks on disk. For pictures without colours GoDot takes black for the set bits and light green for the clear ones, as Hi-Eddi does. Nothing is packed.
+
 ## Open questions and notes
 
 None recorded yet.
@@ -82,3 +86,5 @@ None recorded yet.
 - [dexvert: `src/format/image/hiEddi.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/hiEddi.js)
 - [recoil: `recoil.fu` line 10722](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10722)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 192
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03)
+- [GoDot: Hi-Eddi loader](https://www.godot64.de/german/l_hieddi.htm)

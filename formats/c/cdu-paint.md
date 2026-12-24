@@ -46,6 +46,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeC64Multicolor`
 
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03), an archived copy: the memory layout
+- [GoDot: CDU Paint loader](https://www.godot64.de/german/l_cdupnt.htm): the parts of the file (in German)
+
 ### More links
 
 - [CDU-Paint](https://csdb.dk/release/?id=50245) (the site refuses automated readers; not checked)
@@ -64,11 +67,22 @@ None recorded yet.
 
 ## Technical specification
 
-From RECOIL's source. The picture has 160 × 200 pixels with 16 colours. The first 275 bytes are not used by the reader; they may be a small program that shows the picture. The pixels follow, 2 bits each, 8,000 bytes. At 8,275 is a table with two colours for each square of 8 × 8 pixels, at 9,275 one with a third colour, and at 10,275 the background.
+The file has 10,277 bytes and isn't packed.
+
+| Offset | Memory | Content |
+|---|---|---|
+| 0 | | load address `EF 7E` |
+| 2 | `$7EEF` | a program of 273 bytes that shows the picture |
+| 275 | `$8000` | bitmap, 8,000 bytes |
+| 8,275 | `$9F40` | screen memory, 1,000 bytes |
+| 9,275 | `$A328` | colour memory, 1,000 bytes |
+| 10,275 | `$A710` | background |
+
+From the bitmap on this is the layout of a [KoalaPainter](../k/koalapainter.md) picture: 160 × 200 pixels, where 00 is the background, 01 the high half of the byte in the screen memory, 10 its low half and 11 the colour memory.
 
 ## Open questions and notes
 
-None recorded yet.
+- The C64 format list gives `$7FEF` for the start of the program, but `$7EEF` for that of the file. GoDot's 273 bytes fit `$7EEF`.
 
 ## Sources
 
@@ -77,3 +91,6 @@ None recorded yet.
 - [dexvert: `src/format/image/cdu.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/cdu.js)
 - [recoil: `recoil.fu` line 10778](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10778)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 79
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03)
+- [GoDot: CDU Paint loader](https://www.godot64.de/german/l_cdupnt.htm)
+- [CDU-Paint](https://csdb.dk/release/?id=50245)

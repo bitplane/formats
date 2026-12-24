@@ -43,6 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeAtari8Fnt`
+- [Graph2Font manual](https://g2f.atari8.info/instrukcja_eng.html): `.fnt` files with one or more sets of 1,024 bytes, with or without the 6-byte header of Atari program files
 
 ## Samples
 
@@ -70,3 +71,4 @@ None recorded yet.
 - Date: no source
 - [recoil: `recoil.fu` line 18414](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L18414)
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeAtari8Fnt`
+- [Graph2Font manual](https://g2f.atari8.info/instrukcja_eng.html)

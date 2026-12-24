@@ -3,7 +3,7 @@ id: c64-uifli-editor
 name: "C64 UIFLI-editor"
 also_known_as: []
 kinds: ["raster"]
-extensions: ["uif"]
+extensions: ["uif", "ufi", "uf2"]
 mime_types: []
 platforms: ["Commodore 64"]
 developers: []
@@ -43,6 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeUif`
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03), an archived copy: the memory layout of both pictures
 
 ## Samples
 
@@ -58,14 +59,30 @@ None recorded yet.
 
 ## Technical specification
 
-From RECOIL's source. The file is packed and is read from the end to the start, with a mark in the third byte. Unpacked, each picture takes 16,384 bytes: the sprites, then the colours at 4,096, then the pixels at 8,192. Each has 288 × 200 pixels.
+The file is packed. After the load address, the third byte is the mark. The data is read from the end of the file towards the start, and the picture is written from its end as well: the mark is followed by a count, where 0 means 256, and the byte to repeat. So in the file the byte comes first, then the count, then the mark. Other bytes stand for themselves.
+
+Unpacked there are 32,576 bytes, two pictures of 16,384 bytes each, the second one cut off after its bitmap:
+
+| Place in a picture | Memory (first, second) | Content |
+|---|---|---|
+| 0 | `$4000`, `$C000` | four sets of colours, 1,024 bytes apart |
+| 4,096 | `$5000`, `$D000` | 60 sprites of 64 bytes |
+| 7,936 | `$5F00`, `$DF00` | a sprite that covers the first 24 pixels |
+| 8,000 | `$5F40`, `$DF40` | an empty sprite |
+| 8,176 | `$5FF0`, `$DFF0` | colour of the sprites |
+| 8,177 | `$5FF1`, `$DFF1` | colour of the border |
+| 8,192 | `$6000`, `$E000` | bitmap, 8,000 bytes |
+
+Colours, sprites and bitmap work together as in a [UFLI picture](../c/c64-ufli-editor.md). Each picture shows 288 × 200 pixels, and RECOIL mixes the colours of the two.
 
 ## Open questions and notes
 
-None recorded yet.
+- The colour of the sprites: the C64 format list has it at 8,176 of each picture. RECOIL reads the byte at 4,080 of the first picture for both.
+- The list gives the extensions `.ufi` and `.uf2`, RECOIL reads `.uif`. The list calls the load address unknown.
 
 ## Sources
 
 - Date: no source
 - [recoil: `recoil.fu` line 12217](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L12217)
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03)

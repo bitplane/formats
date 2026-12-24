@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found yet.
+- [RECOIL's reader](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L19179): `DecodeAtari8Ice`, mode 3
 
 ## Samples
 
@@ -54,11 +54,23 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Interlace Character Editor](../a/atari-8-bit-interlace-character-editor.md): fonts for this mode and others
+- [Super IRG](../s/super-irg.md) and [ICE (Atari)](../i/ice-atari.md): pictures built in the same way
 
 ## Technical specification
 
-From RECOIL: a type byte (3), six colour bytes, 16,384 bytes of character shapes and a 960-byte screen of 40 by 24 characters used by both frames. No compression.
+From RECOIL's source. There is no packing.
+
+| Offset | Size | Content |
+|---|---|---|
+| 0 | 1 | the number 3 |
+| 1 | 6 | colours |
+| 7 | 16,384 | character shapes |
+| 16,391 | 960 | screen of 40×24 characters, one byte each, row by row, used by both frames |
+
+The six colours are, by their places in the computer's memory: 710 for the fine frame, which is also the background (712) of the other one; 709 for the fine frame; and 708, 709, 710 and 711 for the four-colour frame.
+
+The shapes are in eight blocks of 2,048 bytes, one for every three rows of the screen. The first 1,024 bytes of a block are 128 characters for the fine frame, one bit per pixel. The other 1,024 are those for the four-colour frame, two bits per pixel. The highest bit of a screen byte doesn't choose a character: in the four-colour frame it exchanges colour 710 for 711.
 
 ## Open questions and notes
 

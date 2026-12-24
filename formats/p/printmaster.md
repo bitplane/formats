@@ -61,6 +61,8 @@ Not all of these have been checked against the table above.
 
 - [PM_PS_BS.ZIP](http://cd.textfiles.com/powerpakgold/GRAPHV_E/PM_PS_BS.ZIP) → PM-PS-BS.DOC - Has a description of SDR/SHP format
 
+- [GoDot: PrintMaster loader](https://www.godot64.de/german/l_pmaster.htm): the single pictures of PrintMaster and The Print Shop on the C64 (in German)
+
 ### More links
 
 - [PrintMaster](https://en.wikipedia.org/wiki/PrintMaster)
@@ -119,6 +121,18 @@ Project File Types:
 
 An SHP file consists of a sequence of image segments. Each segment consists of a 4-byte header that includes the height and width, followed by the image data, followed by a 1-byte trailer. The first byte is `0B`, the second the height and the third the width. In deark a row has (width + 7) ÷ 8 bytes, the leftmost pixel is in the highest bit, and 1 is black.
 
+#### Single pictures on the C64
+
+From GoDot's description. The files have no load address and aren't packed. On disk their names end with `.gra`.
+
+| Offset | Content |
+|---|---|
+| 0 | `pW` or `pG` for PrintMaster, `00 A0` or `00 58` for the two kinds of [The Print Shop](../t/the-print-shop.md) |
+| 2 | `58 00`; the meaning isn't known |
+| 4 | height, 2 bytes: 52, or 45 for the second kind of The Print Shop |
+| 6 | width: 88, or 48 for the second kind |
+| 7 | rows of pixels, one bit each; in PrintMaster files each row starts with the byte `8B` |
+
 ## Open questions and notes
 
 None recorded yet.
@@ -130,3 +144,7 @@ None recorded yet.
 - [deark: `modules/printshop.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/printshop.c)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 318
 - [deark: `modules/printshop.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/printshop.c#L14)
+- [PM_PS_BS.ZIP](http://cd.textfiles.com/powerpakgold/GRAPHV_E/PM_PS_BS.ZIP)
+- [GoDot: PrintMaster loader](https://www.godot64.de/german/l_pmaster.htm)
+- [PrintMaster](https://en.wikipedia.org/wiki/PrintMaster)
+- [Project File version compatibility](http://forums.encoreusa.com/tm.asp?m=37111)

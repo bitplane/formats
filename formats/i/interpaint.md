@@ -52,7 +52,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found yet.
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03), an archived copy: the memory layout of both kinds
 
 ## Samples
 
@@ -68,11 +68,20 @@ None recorded yet.
 
 ## Technical specification
 
-From RECOIL, for `.iph`: two bytes of load address, 8,000 bytes of pixels, and the colours from offset 8,002.
+Both kinds start with a load address of two bytes, `$4000`. The offsets count from the start of the file.
+
+| Offset | `.iph` (9,002 bytes) | `.ipt` (10,003 bytes) |
+|---|---|---|
+| 2 | bitmap, 8,000 bytes | bitmap, 8,000 bytes |
+| 8,002 (`$5F40`) | two colours for each square, 1,000 bytes | two colours for each square, 1,000 bytes |
+| 9,002 (`$6328`) | | colour memory, 1,000 bytes |
+| 10,002 (`$6710`) | | background colour |
+
+The `.ipt` kind has the same parts as a [KoalaPainter](../k/koalapainter.md) picture, only with another load address. In `.iph` a set bit takes the high half of the square's byte and a clear bit the low half. In `.ipt` two bits are a pixel: 00 the background, 01 the high half, 10 the low half, 11 the colour memory. Nothing is packed.
 
 ## Open questions and notes
 
-None recorded yet.
+- The C64 format list gives the ending of the hires kind as `.ip64h`.
 
 ## Sources
 
@@ -81,3 +90,4 @@ None recorded yet.
 - [dexvert: `src/format/image/interpaint.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/interpaint.js)
 - [recoil: `recoil.fu` line 10710](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10710)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 213
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03)

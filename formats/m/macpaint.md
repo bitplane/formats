@@ -64,6 +64,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [MacPaint file format](http://preserve.mactech.com/articles/mactech/Vol.01/01.07/MacPaintfiles/index.html), Keith McGreggor, MacTutor volume 1, number 7: the header, the version number, and a C program that writes a file
 - [Macintosh Paint](https://www.fileformat.info/format/macpaint/egff.htm) in the Encyclopedia of Graphics File Formats
 - [Picture format notes](http://www.textfiles.com/programming/FORMATS/pix_fmt.txt), for several formats
+- [Technical Note TN1023: Understanding PackBits](http://web.archive.org/web/20080705155158/http://developer.apple.com/technotes/tn/tn1023.html) (archived copy), Apple, 1 February 1996: the packing used for each row
 
 ## Samples
 
@@ -100,6 +101,16 @@ Add 128 to each offset if there is a MacBinary header. The picture is 720 rows o
 
 The picture is in the file's data fork; the resource fork can be ignored. At 72 pixels to an inch it is 8 by 10 inches. If the version is 0, a reader uses its default patterns and skips the rest of the header. A program that writes the format can fill all 512 bytes with zeros. All 720 rows are always there, blank or not.
 
+**PackBits.** Each group starts with a byte that is read as a number with a sign, here called n:
+
+| n | What follows |
+|---|---|
+| 0 to 127 | n + 1 plain bytes |
+| −1 to −127 | one byte, to be written −n + 1 times |
+| −128 | nothing; the byte is skipped. Apple's own routine never writes it, but other programs do |
+
+Apple's routine packs only runs of three or more equal bytes. Nothing marks the end, so a reader has to stop after 72 bytes of a row. A row that can't be packed grows by one byte.
+
 ## Open questions and notes
 
 The two copies of Technical Note PT24 have different dates: one says 1983, revised June 1989, the other 1 October 1988.
@@ -121,3 +132,4 @@ The two copies of Technical Note PT24 have different dates: one says 1983, revis
 - [MacPaint file format](http://preserve.mactech.com/articles/mactech/Vol.01/01.07/MacPaintfiles/index.html)
 - [Macintosh Paint](https://www.fileformat.info/format/macpaint/egff.htm)
 - [Picture format notes](http://www.textfiles.com/programming/FORMATS/pix_fmt.txt)
+- [Technical Note TN1023: Understanding PackBits](http://web.archive.org/web/20080705155158/http://developer.apple.com/technotes/tn/tn1023.html)

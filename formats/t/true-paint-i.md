@@ -37,6 +37,8 @@ There also exists 'packed' versions of `.mci` files which share the same extensi
 | plain | 19434 bytes |
 | packed | smaller; the same extension, or `.mcp` |
 
+RECOIL finds both kinds only under `.mci`. It takes a `.mcp` file for a [McPainter](../m/mcpainter.md) picture from an 8-bit Atari, which is another format of 16,008 bytes.
+
 ## What opens it
 
 | Program | What it does |
@@ -49,6 +51,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 The layout below is from the wiki; RECOIL reads the same places in the file.
+
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03), an archived copy: the memory layout
+- [GoDot: TruePaint loader](https://www.godot64.de/german/l_trupnt.htm): the parts of the file, and what the packed kind is like (in German)
 
 ## Samples
 
@@ -92,6 +97,8 @@ $4400 - $47E8:  Screen-RAM 2
 $4800 - $4BE8:  Color-RAM
 ```
 
+The load address is `$9C00`; GoDot's page also names `$1C00`. The C64 format list and GoDot's page have the same layout as above. In both pictures two bits are a pixel: 00 the background, 01 the high half of the screen colour, 10 its low half, 11 the colour memory, which both pictures share. On disk, the name has 16 characters with `MCI` at the end, and a plain file takes 77 blocks. A packed file is a program that shows the picture by itself.
+
 ## Open questions and notes
 
 None recorded yet.
@@ -103,3 +110,5 @@ None recorded yet.
 - [dexvert: `src/format/image/truePaint.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/truePaint.js)
 - [recoil: `recoil.fu` line 11066](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L11066)
 - [RECOIL's `recoil.fu`, line 11053](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L11053)
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03)
+- [GoDot: TruePaint loader](https://www.godot64.de/german/l_trupnt.htm)

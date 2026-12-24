@@ -22,11 +22,11 @@ needs: ["date", "samples"]
 
 # Atari 8-bit Super-IRG font
 
-A set of letters for Atari 8-bit computers with nearly twice the usual number of colours. Two fonts are shown in turn, so fast that their colours mix. The likely source is SIFE, Bill Kendrick's Super IRG Font Editor.
+A set of letters for Atari 8-bit computers with nearly twice the usual number of colours. Two fonts are shown in turn, so fast that their colours mix. The files come from SIFE, Bill Kendrick's Super IRG Font Editor.
 
 ## How to recognise it
 
-There is no signature. The file has 2,048 bytes. The extension is `.sif`.
+There is no signature. The file has 2,048 bytes, or 2,052 with colours. The extension is `.sif`.
 
 ## Versions and variants
 
@@ -44,6 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [New Breed Software: SIFE](https://newbreedsoftware.com/atari/), what the editor does
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeAtari8Sif`
+- [SIFE.TXT](http://ftp.pigwa.net/stuff/collections/atari_forever/Tools%20-%20atr/Super%20IRG%20Font%20Editor/SIFE.TXT), Bill Kendrick, November 1997: the manual of the editor, with the size of its files
 
 ## Samples
 
@@ -59,11 +60,13 @@ None recorded yet.
 
 ## Technical specification
 
-From RECOIL's source. Two fonts of 1,024 bytes follow each other. Each has 128 characters of 8 bytes, with two bits per pixel, so letters are 4 pixels wide. Colours are not stored; RECOIL uses red, green and blue.
+From RECOIL's source. Two fonts of 1,024 bytes follow each other. Each has 128 characters of 8 bytes, with two bits per pixel, so letters are 4 pixels wide. Showing the two in turn gives up to ten colours.
+
+By the manual, four bytes with colours follow the letters. RECOIL takes only files of exactly 2,048 bytes and uses red, green and blue. When the editor loads a plain font of 1,024 bytes, it uses it for both halves.
 
 ## Open questions and notes
 
-- That SIFE writes `.sif` files is a guess from the names; no source says so.
+- The manual and RECOIL disagree about the size: 2,048 bytes and four colours, or 2,048 bytes alone. Which versions of the editor write the shorter file isn't known.
 
 ## Sources
 
@@ -71,3 +74,4 @@ From RECOIL's source. Two fonts of 1,024 bytes follow each other. Each has 128 c
 - [recoil: `recoil.fu` line 18575](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L18575)
 - [New Breed Software](https://newbreedsoftware.com/atari/)
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeAtari8Sif`
+- [SIFE.TXT](http://ftp.pigwa.net/stuff/collections/atari_forever/Tools%20-%20atr/Super%20IRG%20Font%20Editor/SIFE.TXT)

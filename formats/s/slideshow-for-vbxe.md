@@ -49,6 +49,7 @@ Not all of these have been checked against the table above.
 ## Documentation
 
 - [Atariki: VBXE](https://atariki.krap.pl/index.php/VBXE) (Polish), about the board
+- [VBXE FX core manual](https://www.mathyvannisselroy.nl/VBXE/VBXE%20fx_en.pdf): the board's screen modes, among them 320 pixels of one byte each, and its four palettes of 256 colours. It doesn't describe `.dap` files
 
 ## Samples
 
@@ -76,3 +77,4 @@ None known.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/SlideShow_for_VBXE), CC0
 - [recoil: `recoil.fu` line 20594](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L20594)
 - <https://atariki.krap.pl/index.php/VBXE>
+- [VBXE FX core manual](https://www.mathyvannisselroy.nl/VBXE/VBXE%20fx_en.pdf)

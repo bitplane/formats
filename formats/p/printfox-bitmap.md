@@ -65,6 +65,8 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
+- [GoDot: Printfox and Pagefox loader](https://www.godot64.de/german/l_pfoxs.htm): the parts of the three kinds and the packing (in German)
+
 ### More links
 
 - [German Wikipedia: Printfox](http://de.wikipedia.org/wiki/Printfox)
@@ -87,7 +89,15 @@ None recorded yet.
 
 ## Technical specification
 
-The first byte tells the kind. A Pagefox file then gives its height and width in blocks of 8x8 pixels, and a text that ends with a zero byte. The black and white picture is stored block by block. In packed data the byte `9B` marks a run and is followed by the count: two bytes, low byte first, in full pictures.
+The files have no load address. The first byte tells the kind.
+
+- `B`: the picture follows at once, 40 × 25 squares of 8 × 8 pixels.
+- `G`: the picture follows at once, 80 × 50 squares.
+- `P`: the second byte is the height and the third the width, both in squares. Then comes a part that ends with a zero byte. GoDot says that it starts with `K` and holds the outline of the layout; its details aren't described. The picture follows after the zero.
+
+The picture is stored square by square, 8 bytes from top to bottom for each, one bit for each pixel. A set bit is black, unlike in most C64 bitmaps.
+
+It is packed: the byte `9B` is followed by a count and the byte to repeat. Other bytes stand for themselves. In `B` and `G` files the count has two bytes, low byte first. In `P` files it has one byte, and 0 means 256.
 
 ## Open questions and notes
 
@@ -102,3 +112,7 @@ None recorded yet.
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 370
 - <https://www.c64-wiki.de/wiki/Printfox>
 - <https://de.wikipedia.org/wiki/Printfox>
+- [GoDot: Printfox and Pagefox loader](https://www.godot64.de/german/l_pfoxs.htm)
+- [German Wikipedia: Printfox](http://de.wikipedia.org/wiki/Printfox)
+- [German Wikipedia: Pagefox](http://de.wikipedia.org/wiki/Pagefox)
+- [C64-Wiki (German): Printfox](http://www.c64-wiki.de/index.php/Printfox)

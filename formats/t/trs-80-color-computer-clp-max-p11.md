@@ -50,6 +50,7 @@ From RECOIL.
 |---|---|
 | RECOIL | reads all of these; no writing |
 | wuimg | reads `.clp`, and has an entry for `.max` |
+| [coco-tools](https://github.com/jamieleecho/coco-tools/blob/19a7c0c5144fa7abcbad5597e19a7f2ad5572e8b/coco/maxtoppm.py) `maxtoppm` | converts `.max` to PPM, in black and white or with the false colours of a television; some later commits in its repository are marked as written with an AI assistant |
 | [CoCo Image Viewer](https://github.com/jamieleecho/coco-image-viewer/blob/e1e15399921f4b5d4a0f47c288878ecc94c211fe/README.md) | shows `.max` and the pictures in `.clp` files; part of its code was written with an AI assistant |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -59,6 +60,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [CoCo Max manual](https://colorcomputerarchive.com/repo/Documents/Manuals/Applications/CoCo%20Max%20%28Colorware%29.pdf), a scan
 - [Structure of a CLP file](https://github.com/jamieleecho/coco-image-viewer/blob/e1e15399921f4b5d4a0f47c288878ecc94c211fe/documentation/CLP%20File.txt), taken from the Max-10 Technical Reference Guide by Dave Stampe, 1988
 - [CoCo picture formats](https://github.com/jamieleecho/coco-image-viewer/blob/e1e15399921f4b5d4a0f47c288878ecc94c211fe/documentation/COCO-PICS-FORMATS.md), with a hex dump of a clip art file
+- [Color Computer 1/2/3 Hardware Programming](https://www.lomont.org/software/misc/coco/Lomont_CoCoHardware.pdf), Chris Lomont: the screen modes that these files copy, not the files
 
 ## Samples
 
@@ -84,7 +86,7 @@ Then come paragraphs, each with a tag byte: 0 text, 1 picture, 2 page break, 32 
 
 ## Open questions and notes
 
-None recorded yet.
+- coco-tools works out the number of rows from the length in the header, so it also takes pictures that aren't 192 rows high.
 
 ## Sources
 
@@ -93,3 +95,5 @@ None recorded yet.
 - [wuimg: `src/auto.c` line 719](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/auto.c#L719)
 - [Structure of a CLP file](https://github.com/jamieleecho/coco-image-viewer/blob/e1e15399921f4b5d4a0f47c288878ecc94c211fe/documentation/CLP%20File.txt)
 - [CoCo picture formats](https://github.com/jamieleecho/coco-image-viewer/blob/e1e15399921f4b5d4a0f47c288878ecc94c211fe/documentation/COCO-PICS-FORMATS.md)
+- [CoCo Max manual](https://colorcomputerarchive.com/repo/Documents/Manuals/Applications/CoCo%20Max%20%28Colorware%29.pdf)
+- [Color Computer 1/2/3 Hardware Programming](https://www.lomont.org/software/misc/coco/Lomont_CoCoHardware.pdf)

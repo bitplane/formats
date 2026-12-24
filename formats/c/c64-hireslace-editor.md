@@ -3,10 +3,10 @@ id: c64-hireslace-editor
 name: "C64 Hireslace Editor"
 also_known_as: []
 kinds: ["raster"]
-extensions: ["hle"]
+extensions: ["hle", "hil"]
 mime_types: []
 platforms: ["Commodore 64"]
-developers: []
+developers: ["Oswald"]
 first_released: "~1994"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -43,6 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeHle`
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03), an archived copy: the memory layout, for version 1.5
 
 ## Samples
 
@@ -58,14 +59,23 @@ None recorded yet.
 
 ## Technical specification
 
-From RECOIL's source. The pixels of the two images start at 2 and 24,578, and their tables with two colours per square at 8,194 and 16,386. Each has 320 × 200 pixels.
+| Offset | Memory | Content |
+|---|---|---|
+| 0 | | load address `00 40` |
+| 2 | `$4000` | first picture: bitmap, 8,000 bytes |
+| 8,194 | `$6000` | first picture: colours, 1,000 bytes |
+| 16,386 | `$8000` | second picture: colours |
+| 24,578 | `$A000` | second picture: bitmap |
+
+Each picture has 320 × 200 pixels with one bit each. The bitmap is stored in squares of 8 × 8 pixels, 8 bytes each. Each square has one byte with two colours: the high half for the set bits, the low half for the clear ones.
 
 ## Open questions and notes
 
-None recorded yet.
+- The C64 format list gives the extension `.hil` and `$BF3F` as the last address. That makes 32,578 bytes with the load address. RECOIL reads `.hle` files of 32,770 bytes, up to `$BFFF`.
 
 ## Sources
 
 - Date: no source
 - [recoil: `recoil.fu` line 11041](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L11041)
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03)

@@ -53,7 +53,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found on the files.
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03), an archived copy: the memory layout of `.rpm`
 
 - [RUN, issue 63](https://archive.org/details/run-magazine-63), March 1989, on archive.org
 
@@ -82,6 +82,8 @@ From RECOIL's source. All begin with 2 bytes that say where the file goes in mem
 
 A `.rph` has the cell colours at byte 2 and the bitmap at byte 1,026. A `.rpo` has only the bitmap.
 
+The C64 format list agrees on `.rpm`. The file is loaded to `$6000`, like one of [KoalaPainter](../k/koalapainter.md). The addresses in the list make 10,003 bytes, while RECOIL expects 10,006; what the last three hold isn't known. In `.rpm` two bits are a pixel: 00 the background, 01 the high half, 10 the low half, 11 the second set of colours. A `.rph` file has 9,026 bytes; the high half of a colour byte is for the set bits, the low half for the clear ones. A `.rpo` file has 8,002. In a `.rpo` picture RECOIL shows set bits black and clear bits white.
+
 ## Open questions and notes
 
 None recorded yet.
@@ -93,3 +95,5 @@ None recorded yet.
 - [dexvert: `src/format/image/runPaint.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/runPaint.js)
 - [recoil: `recoil.fu` line 10838](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10838)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 393
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03)
+- [RUN, issue 63](https://archive.org/details/run-magazine-63)

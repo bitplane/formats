@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["emc"]
 mime_types: []
 platforms: ["Commodore 64"]
-developers: []
-first_released: "~1993"
-date_basis: "unsourced estimate"
+developers: ["Magic Disk"]
+first_released: "1990"
+date_basis: "sourced"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["samples", "original software"]
 ---
 
 # C64 EMC-editor
 
-A picture for the Commodore 64 from the EMC-editor. Each line has its own colours.
+A picture for the Commodore 64 from the EMC-editor, which the German disk magazine Magic Disk brought out in 1990. Each line has its own colours.
 
 ## How to recognise it
 
@@ -43,6 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeEmc`
+- [GoDot: Magic Disk EMC loader](https://www.godot64.de/german/l_mdisk.htm): the parts of the file, the maker and the year (in German)
 
 ## Samples
 
@@ -59,14 +60,24 @@ None recorded yet.
 
 ## Technical specification
 
-From RECOIL's source. After the load address (2 bytes) come eight tables of colours of 1,024 bytes each, one for each line of a square, then the pixels at 8,194 and a further table of colours at 16,386. The background is at 17,411. The picture shows 148 × 192 pixels, 2 bits each.
+| Offset | Memory | Content |
+|---|---|---|
+| 0 | | load address `00 40` |
+| 2 | `$4000` | eight sets of screen colours, 1,024 bytes apart; set n is for the lines whose number modulo 8 is n |
+| 8,194 | `$6000` | bitmap, 8,000 bytes |
+| 16,386 | `$8000` | colour memory, 1,000 bytes |
+| 17,411 | `$8401` | background, in RECOIL |
+
+The picture is in the multicolour mode, 2 bits for each pixel: 00 is the background, 01 the high half of the byte in the screen colours, 10 its low half, 11 the colour memory. RECOIL leaves out the first four and the last four lines and the first three squares of each row, and shows 148 × 192 pixels. The file isn't packed.
 
 ## Open questions and notes
 
-None recorded yet.
+- GoDot always takes black for the background and doesn't name the byte at 17,411.
+- The C64 format list names a program EMC with files `.emc` by Master Design Group, and says that their format isn't described. No source says whether it is the same program.
 
 ## Sources
 
 - Date: no source
 - [recoil: `recoil.fu` line 11217](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L11217)
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)
+- [GoDot: Magic Disk EMC loader](https://www.godot64.de/german/l_mdisk.htm)

@@ -42,7 +42,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found yet.
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeAll`: a reader, with the layout in a comment
+- [Graph2Font manual](https://g2f.atari8.info/instrukcja_eng.html): describes the other kind of `.all` file, not this one
 
 ## Samples
 
@@ -54,11 +55,20 @@ None found yet.
 
 ## Related formats
 
-None recorded yet.
+- [Graph2Font](../g/graph2font.md): also writes files with the extension `.all`, which join its character sets, screen and table. They have 30 rows, and this format has 24
 
 ## Technical specification
 
-From RECOIL: 24 bytes that say which character set each line uses, one to eight character sets of 1,024 bytes, 960 bytes with the characters on the screen, and 5 colours.
+From RECOIL. A file has these parts:
+
+| Size | Content |
+|---|---|
+| 24 | for each row of characters, the number of its character set, 0 to 7 |
+| 1,024 for each | one to eight character sets of 128 characters, 8 bytes each |
+| 960 | the characters on the screen, 40 to a row, 24 rows |
+| 5 | colours: the four of the playing field (PF0 to PF3), then the background |
+
+The screen is of the kind that ANTIC, the video chip, calls mode 4: a character is 4 pixels wide and 8 high, with two bits for each pixel, the highest bits left. The picture has 160×192 pixels. The value 0 is the background, 1 is PF0 and 2 is PF1. The value 3 is PF2, or PF3 if bit 7 of the character is set.
 
 ## Open questions and notes
 
@@ -69,3 +79,4 @@ None recorded yet.
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Graph), CC0
 - [recoil: `recoil.fu` line 18755](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L18755)
+- [Graph2Font manual](https://g2f.atari8.info/instrukcja_eng.html)

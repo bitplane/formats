@@ -43,6 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- [GoDot: VC20 MiniPaint loader](https://www.godot64.de/german/l_minipaint.htm): the parts of the file, and the BASIC extension that they come from (in German)
 
 ## Samples
 
@@ -60,6 +61,27 @@ None recorded yet.
 
 From RECOIL's source. Bytes 15 and 16 have the colours that the whole picture shares. The pixels start at 17, kept in columns of 8. From 3,857 on, half a byte gives the colour of each square of 8 × 16 pixels. If that number is 8 or more, the square has four colours and pixels of double width; if not, it has two.
 
+In the computer's memory the file starts at `$10F1`:
+
+| Offset | Content |
+|---|---|
+| 0 | load address `F1 10` |
+| 2 | the line of BASIC, 13 bytes; the last three are 0 |
+| 15 | value for the video chip's register `$900E`; its high half is a colour |
+| 16 | value for the register `$900F`: background and border |
+| 17 | pixels, 3,840 bytes, in upright strips 8 pixels wide |
+| 3,857 | colours, 120 bytes, row by row |
+| 3,977 | a routine that shows the picture, 120 bytes |
+
+Nothing is packed. GoDot's page names Minigrafik by Michael Kircher, an extension for the computer's BASIC, as the origin of the format.
+
+How RECOIL finds the colour of a pixel:
+
+- The strips are 192 bytes long, one after the other from left to right.
+- The byte for the colours of two squares has the left one in its low half and the right one in its high half. A row of 20 squares takes 10 bytes.
+- In a square with four colours, 0 is the high half of byte 16, 1 its low three bits, 2 the colour of the square minus 8, and 3 the high half of byte 15.
+- In a square with two colours, a set bit has the colour of the square and a clear one the high half of byte 16. If bit 3 of byte 16 is 0, the two are exchanged.
+
 ## Open questions and notes
 
 None recorded yet.
@@ -68,3 +90,4 @@ None recorded yet.
 
 - Date: [RECOIL news](https://recoil.sourceforge.net/news.html) (read since version 6.4.5, 27 October 2024)
 - [recoil: `recoil.fu` line 10386](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10386)
+- [GoDot: VC20 MiniPaint loader](https://www.godot64.de/german/l_minipaint.htm)

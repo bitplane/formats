@@ -3,7 +3,7 @@ id: daisy-dot-iii-font
 name: "Daisy-Dot III font"
 also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
-extensions: ["nlq"]
+extensions: ["nlq", "nl2", "nl3", "nl4"]
 mime_types: []
 platforms: ["Atari 8-bit"]
 developers: ["Roy Goldman"]
@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "open tool"
 status: researched
-needs: ["samples", "original software", "documentation", "specification", "reverse engineering"]
+needs: ["samples", "original software"]
 ---
 
 # Daisy-Dot III font
@@ -26,24 +26,32 @@ Letters for Daisy-Dot III, a program by Roy Goldman that printed text in good qu
 
 ## How to recognise it
 
-Begins `33 9B`: the digit `3` and the end-of-line byte of Atari computers. The extension is `.nlq`.
+Begins `33 9B`: the digit `3` and the end-of-line byte of Atari computers. Files of a magnified font begin `42 9B`, with a `B`. The extension is `.nlq`; the later parts of a magnified font have `.nl2`, `.nl3` and `.nl4`.
 
 ## Versions and variants
 
-Only one is known. PRONOM gives the older fonts a number of their own, [fmt/1546](https://pronom.nationalarchives.gov.uk/fmt/1546).
+| Kind | First bytes | Height | Files |
+|---|---|---|---|
+| standard | `33 9B` | up to 32 rows | one |
+| magnified | `42 9B` | up to 128 rows | up to four, with 32 rows each |
+
+The magnified kind comes from the DD3 Magnifier, one of the program's font tools. If the result has no more than 32 rows, it is saved as a standard font.
+
+PRONOM gives the older fonts a number of their own, [fmt/1546](https://pronom.nationalarchives.gov.uk/fmt/1546).
 
 ## What opens it
 
-No open reader was found. RECOIL reads only the older fonts.
-
 | Program | What it does |
 |---|---|
+| [monobit](https://github.com/robhagemans/monobit) | reads standard and magnified fonts |
 | Daisy-Dot III | the original program; its font tools could also change Atari screen fonts into this format |
+
+RECOIL reads only the older fonts. No files have been opened to test this.
 
 ## Documentation
 
-None found.
-
+- [Manual of Daisy-Dot III](https://archive.org/stream/daisydotiiii/Daisy%20Dot%20III_djvu.txt), Roy Goldman, part IV: the author's description of all three font formats. The text was read by a machine and has errors
+- [monobit: `daisydot.py`](https://github.com/robhagemans/monobit/blob/806eb16420ab541cd10ea76045e25b43cce14eef/monobit/storage/fontformats/apps/daisydot.py): a reader
 - [Antic, April/May 1990](https://www.atarimagazines.com/v9n1/newproducts.php): what was new in the program
 
 ## Samples
@@ -60,14 +68,41 @@ None found yet.
 
 ## Technical specification
 
-Letters can have up to 32 × 32 dots, instead of 19 × 16 in the older format (Antic). The layout was not found.
+From the manual and monobit's source. All numbers are single bytes.
+
+After the two bytes at the start come 90 letters: the ASCII characters 33 to 95, 97 to 122 and 124. Each one has:
+
+| Size | Meaning |
+|---|---|
+| 1 | width w, 1 to 32 dots; plus 64 if the letter has four passes |
+| w | first pass |
+| w | second pass |
+| w | third pass, only with the 64 |
+| w | fourth pass, only with the 64 |
+
+A byte of a pass is a column of 8 dots. The highest bit is the top one. The first pass holds rows 0, 2, 4 and so on of the upper 16 rows, the second rows 1, 3, 5. The third and fourth do the same for the lower 16 rows. Unlike in the older format, no `9B` stands after a letter.
+
+Three more bytes end the file:
+
+| Meaning | Standard | Magnified |
+|---|---|---|
+| height, less one | 1 to 31 | 1 to 127 in the first file, 31 in the others |
+| row of the underline | 1 to 31 | 1 to 127, the same in every file |
+| width of the space | 1 to 32 | 1 to 32, the same in every file |
+
+The space has no dots in the file. A magnified font has (height + 1) / 32 files, rounded up. Each has the same layout as a standard font and holds the next 32 rows down.
+
+The values 13 and 155 must not occur in the dots; the program doesn't check for them.
 
 ## Open questions and notes
 
-None recorded yet.
+- The machine-read manual says that 64 is added for letters of more than 18 rows. Its next paragraph says that two passes are enough for 16, so 18 is probably a reading error.
+- PRONOM's text for [fmt/1547](https://pronom.nationalarchives.gov.uk/fmt/1547) says that the digit 3 and `9B` mark versions I and II. The entry itself is named after version III, and the manual agrees with that.
 
 ## Sources
 
 - Date: [Antic, April/May 1990](https://www.atarimagazines.com/v9n1/newproducts.php)
 - [PRONOM fmt/1547](https://pronom.nationalarchives.gov.uk/fmt/1547.xml)
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L18484) (`DecodeNlq` asks for the older signature)
+- [Manual of Daisy-Dot III](https://archive.org/stream/daisydotiiii/Daisy%20Dot%20III_djvu.txt)
+- [monobit: `daisydot.py`](https://github.com/robhagemans/monobit/blob/806eb16420ab541cd10ea76045e25b43cce14eef/monobit/storage/fontformats/apps/daisydot.py)

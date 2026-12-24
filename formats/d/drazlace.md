@@ -45,7 +45,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found yet.
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03), an archived copy: the memory layout and the packing
+- [GoDot: DrazPaint and DrazLace loader](https://www.godot64.de/german/l_draz.htm): the parts of the file, and what the second bitmap is for (in German)
 
 ## Samples
 
@@ -61,11 +62,25 @@ None found yet.
 
 ## Technical specification
 
-From RECOIL: a 2-byte load address. In a packed file, 13 characters of signature and an escape byte follow; in the data, the escape byte is followed by a count and a value. Unpacked, the file has 18,242 bytes: 1,000 bytes of colours, 1,000 of screen colours, a bitmap of 8,000 bytes for each frame, the background colour, and a byte that says whether the second frame is shifted (0 or 1).
+A plain file has 18,242 bytes:
+
+| Offset | Memory | Content |
+|---|---|---|
+| 0 | | load address `00 58` |
+| 2 | `$5800` | colour memory, 1,000 bytes |
+| 1,026 | `$5C00` | screen memory, 1,000 bytes |
+| 2,050 | `$6000` | first bitmap, 8,000 bytes |
+| 10,050 | `$7F40` | background |
+| 10,052 | `$7F42` | 1 if the second picture is moved to the right by half of a wide pixel, otherwise 0 |
+| 10,242 | `$8000` | second bitmap, 8,000 bytes |
+
+Both pictures are in the multicolour mode and share the colours: 00 is the background, 01 the high half of the byte in the screen memory, 10 its low half and 11 the colour memory.
+
+A packed file has the 13 characters `DRAZLACE! 1.0` at offset 2, a mark at 15 and the data from 16 on: the mark is followed by a count and the byte to repeat, other bytes stand for themselves. The result is a plain file from offset 2 on.
 
 ## Open questions and notes
 
-None recorded yet.
+- The C64 format list knows the byte at `$7F42`, but asks which bit does what. RECOIL accepts only 0 and 1.
 
 ## Sources
 
@@ -74,3 +89,5 @@ None recorded yet.
 - [dexvert: `src/format/image/drazlace.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/drazlace.js)
 - [recoil: `recoil.fu` line 11085](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L11085)
 - [RECOIL: `recoil.fu` line 1093](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L1093) (packing)
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03)
+- [GoDot: DrazPaint and DrazLace loader](https://www.godot64.de/german/l_draz.htm)

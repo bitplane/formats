@@ -90,9 +90,11 @@ Then these blocks repeat:
 | 2 | the new red |
 | 3 | the new green |
 
+The colour kept for the red, green and blue changes starts as black at the top left. This reader carries it on from the end of one row to the start of the next. Readers of [ILBM](../i/ilbm.md) start each row from colour 0 of the palette instead, so the left edge can come out differently.
+
 ## Open questions and notes
 
-- This rests on one reader. No search for a second one was made.
+- This rests on one reader. One web search for others found none.
 
 ## Sources
 

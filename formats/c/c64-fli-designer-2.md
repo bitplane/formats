@@ -3,10 +3,10 @@ id: c64-fli-designer-2
 name: "C64 FLI Designer 2"
 also_known_as: []
 kinds: ["raster"]
-extensions: ["fd2"]
+extensions: ["fd2", "fli"]
 mime_types: []
 platforms: ["Commodore 64"]
-developers: []
+developers: ["FBI Crew"]
 first_released: "~1990"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -26,11 +26,16 @@ A picture from FLI Designer 2, a drawing program for the Commodore 64. It shows 
 
 ## How to recognise it
 
-There is no signature. The file has exactly 17,218 bytes. The extension is `.fd2`.
+There is no signature. The file has exactly 17,218 bytes (`.fd2`) or 17,409 bytes (`.fli`).
 
 ## Versions and variants
 
-One version is known.
+| Extension | Load address | Length in RECOIL | Program, in the C64 format list |
+|---|---|---|---|
+| `.fd2` | `$3C00` | 17,218 bytes | FLI Designer 1.1 and 2.0 |
+| `.fli` | `$3FF0` | 17,409 bytes | FLI Designer 2 |
+
+GoDot's page gives `$3C00` to FLI Designer 1 and `$3FF0` to FLI Designer 2.
 
 ## What opens it
 
@@ -43,6 +48,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeFli`
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03), an archived copy: the memory layout of `.fd2` and `.fli` files
+- [GoDot: FLI Designer loader](https://www.godot64.de/german/l_flidesgn.htm): the parts of the file and both load addresses (in German)
 
 ## Samples
 
@@ -59,7 +66,16 @@ None recorded yet.
 
 ## Technical specification
 
-From RECOIL's source. After the load address (2 bytes) come 1,000 bytes with a colour for each square, at 1,026 eight tables of 1,024 bytes with two more colours for each line of a square, and at 9,218 the pixels, 2 bits each. The picture shows 148 × 200 pixels. The background is black.
+Both kinds have the same layout, only at another place in memory:
+
+| Offset | Memory, `.fd2` | Memory, `.fli` | Content |
+|---|---|---|---|
+| 0 | | | load address |
+| 2 | `$3C00` | `$3FF0` | colour memory, 1,000 bytes |
+| 1,026 | `$4000` | `$43F0` | eight sets of screen colours, 1,024 bytes apart; set n is for the lines whose number modulo 8 is n |
+| 9,218 | `$6000` | `$63F0` | bitmap, 8,000 bytes |
+
+The picture is in the multicolour mode, 2 bits for each pixel: 00 is black, 01 the high half of the byte in the screen colours, 10 its low half, 11 the colour memory. The first three squares of each row can't get new colours in time, so RECOIL leaves them out and shows 148 × 200 pixels.
 
 ## Open questions and notes
 
@@ -70,3 +86,5 @@ None recorded yet.
 - Date: no source that could be opened; the first survey named <https://csdb.dk/release/?id=98073>, a site that refuses automated readers
 - [recoil: `recoil.fu` line 11179](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L11179)
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03)
+- [GoDot: FLI Designer loader](https://www.godot64.de/german/l_flidesgn.htm)

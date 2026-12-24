@@ -47,6 +47,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03), an archived copy: the memory layout with the display program
+- [GoDot: Paint Magic loader](https://www.godot64.de/german/l_pmagic.htm): the parts of the file (in German)
+
 ### More links
 
 - [Paint Magic](https://commodore.software/downloads/download/43-hi-res-graphics-editors/11542-paint-magic)
@@ -68,6 +71,18 @@ None recorded yet.
 
 An uncompressed memory dump, shown at 160x200 in 16 colours. The 8,000-byte bitmap is at offset 0x74, the background colour at 0x1FB4 and the cell colours at 0x2074. Unlike [KoalaPainter](../k/koalapainter.md) there is no colour table: one byte at 0x1FB7 gives the third colour for the whole picture.
 
+| Offset | Memory | Content |
+|---|---|---|
+| 0 | | load address `8E 3F` |
+| 2 | `$3F8E` | a program of 114 bytes that shows the picture |
+| 116 | `$4000` | bitmap, 8,000 bytes |
+| 8,116 | `$5F40` | background colour |
+| 8,119 | `$5F43` | the one colour that stands for the whole colour memory |
+| 8,120 | `$5F44` | border colour |
+| 8,308 | `$6000` | screen colours, 1,000 bytes |
+
+A file has 9,332 bytes, or 37 blocks on disk. GoDot's page counts from `$4000` and calls the first 114 bytes a header with which the picture starts by itself. Two bits are a pixel: 00 the background, 01 the high half of the screen colour, 10 its low half, 11 the one colour. So only two colours can be chosen freely in each square.
+
 ## Open questions and notes
 
 None recorded yet.
@@ -81,3 +96,6 @@ None recorded yet.
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 320
 - [wuimg: `src/lib/c64.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/c64.c#L383)
 - [My Commodore 64: the "magic" in Paint Magic](http://www.mycommodore64.com/2011/07/22/the-magic-in-paint-magic/)
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03)
+- [GoDot: Paint Magic loader](https://www.godot64.de/german/l_pmagic.htm)
+- [Paint Magic](https://commodore.software/downloads/download/43-hi-res-graphics-editors/11542-paint-magic)

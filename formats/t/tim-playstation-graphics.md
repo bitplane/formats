@@ -36,6 +36,14 @@ Names other tools give it: `TIM image`, `PSX TIM`, `deark: tim`, `TIM PSX :tim:`
 
 ## Versions and variants
 
+| Extension | What it holds |
+|---|---|
+| `.tim` | pixels, with or without a palette |
+| `.pxl` | only the pixels |
+| `.clt` | only the palette, always kind 2 (16 bits) |
+
+By Sony's own document a `.pxl` file starts with the byte `11` and a `.clt` file with `12`. Existing games do it the other way round, says Martin Korth, so a reader should look at the rest of the file.
+
 There are pictures with 4, 8, 16 and 24 bits for each pixel. The newer [TIM2](../t/tim2.md) is a different format.
 
 ## What opens it
@@ -65,7 +73,9 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-The [source of wuimg](https://codeberg.org/kaleido/wuimg) also describes the header.
+- [TIM/PXL/CLT](https://problemkaputt.de/psxspx-cdrom-file-video-texture-image-tim-pxl-clt-sony.htm) in Martin Korth's PlayStation notes: the header bit by bit, the two sister formats and faults in known files
+- [TIM (PlayStation graphics)](http://justsolve.archiveteam.org/wiki/TIM_(PlayStation_graphics)) on the ArchiveTeam wiki: the header and the pixels
+- The [source of wuimg](https://codeberg.org/kaleido/wuimg) also describes the header
 
 ## Samples
 
@@ -137,6 +147,14 @@ typedef struct {
 - 24 bits images: Each pixel has three bytes: red, green, blue. The width is again in 16-bit words, so it is 3/2 of the width in pixels.
 - 16 bits images: Each pixel is in [A1B5G5R5](https://fileformats.archiveteam.org/wiki/A1B5G5R5) format.
 
+### More from Martin Korth's notes
+
+- The first four bytes are the mark `10`, the version 0, and two bytes that are normally 0. A 1 or 2 in them means a packed TIM, a change made by some games.
+- Kind 4 in the lowest three bits is "mixed". The kind is only a hint for a viewer. The console just copies the data to its video memory, and the game says how to read them.
+- Positions and widths count units of 16 bits in the video memory.
+- Sections are normally a multiple of 4 bytes long, but some games have other sizes.
+- Known faults: a section size that is wrong by 2 bytes, pictures of 0×0, and headers with the wrong kind.
+
 ## Open questions and notes
 
 - For 4-bit pictures the wiki says that the high half of a byte is the first pixel. RECOIL and wuimg both take the low half first.
@@ -151,3 +169,5 @@ typedef struct {
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 796
 - [RECOIL's `recoil.fu`, line 5505](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L5505)
 - [wuimg: `src/lib/tim.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/tim.c)
+- [TIM/PXL/CLT](https://problemkaputt.de/psxspx-cdrom-file-video-texture-image-tim-pxl-clt-sony.htm)
+- [TIM (PlayStation graphics)](http://justsolve.archiveteam.org/wiki/TIM_(PlayStation_graphics))

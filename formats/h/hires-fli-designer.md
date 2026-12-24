@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found yet.
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03), an archived copy: the memory layout, under "Hires FLI (by Crest)"
 
 ## Samples
 
@@ -58,7 +58,14 @@ None found yet.
 
 ## Technical specification
 
-From RECOIL: two bytes of load address, the pixels, and at offset 8,194 the colours, with new colours for every line. The picture is 296 by 112 pixels.
+Two bytes of load address (`$4000`), then:
+
+| Offset | Memory | Content |
+|---|---|---|
+| 2 | `$4000` | bitmap, 1 bit for each pixel, 8 bytes for each square from top to bottom |
+| 8,194 | `$6000` | eight sets of colours, 1,024 bytes apart, one for each line of a square |
+
+The file has 16,386 bytes. A set bit takes the high half of the colour byte, a clear bit the low half. The C64 format list gives this layout, and RECOIL reads the same places. RECOIL leaves out the first three squares of each row, where the video chip can't show new colours, and shows only 112 lines, so its picture has 296 by 112 pixels.
 
 ## Open questions and notes
 
@@ -69,3 +76,4 @@ None recorded yet.
 - Date: <https://csdb.dk/release/?id=178628>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Hires_FLI_Designer), CC0
 - [recoil: `recoil.fu` line 10817](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10817)
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03)

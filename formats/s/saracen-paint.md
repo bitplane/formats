@@ -47,8 +47,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-The layout comes from RECOIL.
-
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03), an archived copy: the memory layout
+- [GoDot: Saracen Paint loader](https://www.godot64.de/german/l_saracenp.htm): the parts of the file (in German)
 - <https://commodore.software/downloads/download/43-hi-res-graphics-editors/11549-saracen-paint>
 - <https://csdb.dk/release/?id=188199>
 
@@ -68,6 +68,8 @@ KoalaPainter: Saracen Paint can also use its files.
 
 160x200 in the C64's multicolour mode. Two address bytes come first. The first colour table is at 2, the background colour at 1010, the picture at 1026 and the second colour table at 9218. Nothing is compressed. From [RECOIL's `recoil.fu`, line 22583](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L22583).
 
+The file is loaded to `$7800` to `$9FE7`; the C64 format list has the same places. Two bits are a pixel: 00 the background, 01 the high half of the byte in the first table, 10 its low half, 11 the second table. On disk the name has 16 characters and starts with `JWWK`, which looks like a pair of glasses in the character set with graphics. GoDot's page names Idea as the publisher.
+
 ## Open questions and notes
 
 None recorded yet.
@@ -80,3 +82,5 @@ None recorded yet.
 - [recoil: `recoil.fu` line 10778](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10778)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 398
 - <https://commodore.software/downloads/download/43-hi-res-graphics-editors/11549-saracen-paint>
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03)
+- [GoDot: Saracen Paint loader](https://www.godot64.de/german/l_saracenp.htm)

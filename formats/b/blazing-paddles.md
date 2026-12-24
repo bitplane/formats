@@ -51,6 +51,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03), an archived copy: the memory layout on the Commodore 64
+- [GoDot: Blazing Paddles loader](https://www.godot64.de/german/l_blpad.htm): the parts of the Commodore 64 file (in German)
+
 ### More links
 
 - [C64 Blazing Paddles Manual](https://archive.org/details/BlazingPaddles/page/n27/mode/2up)
@@ -75,6 +78,8 @@ From RECOIL's source. The `.pi` file has a load address (2 bytes), then the pixe
 
 The `.wnd` file has the width in pixels less one, then the height in lines, one byte each. The pixels follow, 2 bits each. The colours are not stored; RECOIL uses the program's usual ones.
 
+The C64 format list and GoDot's page have the same layout for the Commodore 64 file. It is loaded to `$A000` to `$C7FF`, its name on disk starts with `PI.`, and it takes 41 blocks. Nothing is packed. Except for the load address and the place of the background colour it is the same as the file of [Wigmore Artist 64](../w/wigmore-artist-64.md).
+
 ## Open questions and notes
 
 None recorded yet.
@@ -87,3 +92,6 @@ None recorded yet.
 - [recoil: `recoil.fu` line 10789](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10789)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 72
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeBpl`, `DecodeWnd`
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03)
+- [GoDot: Blazing Paddles loader](https://www.godot64.de/german/l_blpad.htm)
+- [C64 Blazing Paddles Manual](https://archive.org/details/BlazingPaddles/page/n27/mode/2up)

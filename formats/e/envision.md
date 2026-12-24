@@ -30,13 +30,13 @@ Extension `.map`. There is no signature.
 
 ## Versions and variants
 
-RECOIL also reads a kind from a PC version of the program, with 2-byte sizes.
+[EnvisionPC](../a/atari-8-bit-envisionpc.md), a later program for PCs, uses the same extension for files with another layout.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: Atari and PC files, with their fonts; read only |
+| RECOIL | decodes the picture, with its fonts; it also reads the files of EnvisionPC |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -54,11 +54,25 @@ None found yet.
 
 ## Related formats
 
-None recorded yet.
+- [Atari 8-bit EnvisionPC](../a/atari-8-bit-envisionpc.md): files of the PC program
 
 ## Technical specification
 
-From RECOIL: the first byte gives the screen mode, the next two the width and height in characters, less one. The characters start at offset 8. Colours follow, then one or more fonts of 1,024 bytes, each with a number.
+From RECOIL's source (`DecodeEnvision`). Sizes are single bytes.
+
+| Offset | Size | Content |
+|---|---|---|
+| 0 | 1 | screen mode of the Atari (ANTIC), 2 to 7, in the lower 7 bits |
+| 1 | 1 | columns, less one |
+| 2 | 1 | rows, less one; at most 204 rows |
+| 3 | 5 | colours: PF0, PF1, PF2, PF3, background |
+| 8 | columns × rows | the map, one character per byte, row by row |
+| | 256 | skipped by RECOIL |
+| | 204 | for each row, the number of its font |
+| | 3 | the last one is the number of fonts; the other two are skipped |
+| | 1,033 for each | fonts: number (1), skipped (8), letters (1,024) |
+
+A font has 128 characters of 8 bytes. What the skipped bytes mean isn't known. How large a character is drawn in each mode is on the page of [EnvisionPC](../a/atari-8-bit-envisionpc.md).
 
 ## Open questions and notes
 
@@ -69,3 +83,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/Envision>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Envision), CC0
 - [recoil: `recoil.fu` line 18881](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L18881)
+- [Envision Website](http://www.user.dccnet.com/dschebek/envision.htm)

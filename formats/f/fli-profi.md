@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["fpr"]
 mime_types: []
 platforms: ["Commodore 64"]
-developers: []
+developers: ["Crest"]
 first_released: "1993"
 date_basis: "sourced"
 registry_ids:
@@ -43,7 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found yet.
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03), an archived copy: the memory layout, with the sprites
 
 ## Samples
 
@@ -59,11 +59,30 @@ None found yet.
 
 ## Technical specification
 
-From RECOIL: 320 by 200 pixels in pairs. Eight sets of screen colours start at offset 2,178 and the bitmap at offset 10,370. In the first 24 columns the colours cannot be changed, so RECOIL uses a fixed colour there.
+| Offset | Memory | Content |
+|---|---|---|
+| 0 | | load address `80 37` |
+| 2 | `$3780` | first sprite, 63 bytes |
+| 66 | `$37C0` | second sprite |
+| 322 | `$38C0` | third sprite |
+| 386 | `$3900` | fourth sprite |
+| 642 | `$3A00` | for each line, the sprite colour for the value 01 |
+| 898 | `$3B00` | for each line, the colour for the value 11 of the bitmap in the first 24 columns, in the high half |
+| 1,098 | `$3BC8` | sprite colour for the value 10 |
+| 1,099 | `$3BC9` | sprite colour for the value 11 |
+| 1,154 | `$3C00` | colour memory, 1,000 bytes |
+| 2,178 | `$4000` | eight sets of screen colours, 1,024 bytes apart |
+| 10,370 | `$6000` | bitmap, 8,000 bytes |
+
+The rows from 642 to 1,099 come only from RECOIL's code; the C64 format list doesn't have them.
+
+The picture has 160 × 200 pixels with 2 bits each: 00 is black, 01 the high half of the byte in the screen colours, 10 its low half, 11 the colour memory. Set n of the screen colours is for the lines whose number modulo 8 is n.
+
+In the first 24 columns the screen colours can't be changed in time. There the bitmap has light grey for 01 and 10 and a colour for each line for 11, and sprites lie above it. In RECOIL the sprite for line y starts at offset 2 + 64 × s, where s is y ÷ 42, rounded down, and 5 more if bit 1 of y + 1 is set. The row in the sprite is y ÷ 2, rounded down, modulo 21. A row has 3 bytes with 2 bits for each pixel; the value 00 lets the bitmap show.
 
 ## Open questions and notes
 
-None recorded yet.
+- By this rule RECOIL reads places for more than the four sprites that the C64 format list names: s runs from 0 to 9.
 
 ## Sources
 
@@ -71,3 +90,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/FLI_Profi), CC0
 - [recoil: `recoil.fu` line 11696](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L11696)
 - [dexvert: `src/format/image/fpr.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/fpr.js)
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03)

@@ -46,6 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeAtari8Pix`
+- [Koala picture files](http://ftp.pigwa.net/stuff/collections/atari_forever/Tools%20-%20atr/KOALA%20PICTURE%20FILES.txt), Jiri Bernasek: every byte of the header, the packing, and faults of the original program
 
 ## Samples
 
@@ -70,8 +71,13 @@ Offsets as RECOIL uses them:
 | 6 | 1 |
 | 7 | packing: 0 none, 1 in columns, 2 in rows |
 | 8 and 20 | together choose the screen mode: byte 20 is 0 and byte 8 is `02` for text or `0E` for four colours; 1 and `0F` for sixteen shades |
-| 12 | number of rows |
-| 13–17 | five Atari colour registers |
+| 9 | first column of the picture, in bytes; normally 0 |
+| 10 | column after the last; normally `28` |
+| 11 | first row; normally 0 |
+| 12 | row after the last; normally `C0`. RECOIL takes it as the number of rows |
+| 13–17 | five Atari colour registers, those of the memory places `2C4` to `2C8` |
+| 18 | length of the file less one, 2 bytes, low byte first |
+| 20–26 | always `00 00 9B 9B 9B 9B A2` in files of the original program |
 | after the header | pixels, 40 bytes per row; the first byte is at the header's length plus 1 |
 
 Packed data is a list of runs. A byte below 128 is a count, followed by the value to repeat. From 128 up, the low seven bits count bytes to copy. If the count is zero, the next two bytes hold a bigger count, high byte first. Nothing is added to the counts.
@@ -82,7 +88,8 @@ A `.pix` file can hold the same picture behind 4 more bytes: `1B 4D`, then the l
 
 ## Open questions and notes
 
-None recorded yet.
+- Jiri Bernasek says that byte 8 is always `0E`. RECOIL also knows `02` and `0F`, and takes byte 20 as part of the screen mode.
+- He also found faults in the original program: it skips one byte too many after a longer header, and with packing 0 it writes rubbish in front of the picture. The program always saves the whole screen, but its format allows a part of it.
 
 ## Sources
 
@@ -91,3 +98,4 @@ None recorded yet.
 - [dexvert: `src/format/image/koalaMicroillustrator.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/koalaMicroillustrator.js)
 - [recoil: `recoil.fu` line 17065](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L17065)
 - <https://en.wikipedia.org/wiki/KoalaPad>
+- [Koala picture files](http://ftp.pigwa.net/stuff/collections/atari_forever/Tools%20-%20atr/KOALA%20PICTURE%20FILES.txt)

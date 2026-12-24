@@ -45,6 +45,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03), an archived copy: the memory layout
+- [GoDot: Vidcom loader](https://www.godot64.de/german/l_vidcom.htm): the parts of the file and its name on disk (in German)
+
 ### More links
 
 - <https://csdb.dk/release/?id=21555>
@@ -75,9 +78,12 @@ From RECOIL's decoder. The picture uses the C64's multicolour mode: 160 × 200 p
 
 The numbers count from the start of the file.
 
+The file goes to `$5800` to `$7F3F` in memory and has 10,050 bytes, 40 blocks on disk. Of the four values of a pixel, 00 is the background, 01 the high half of the byte in the screen memory, 10 its low half and 11 the colour memory. On disk the names start with `B.`.
+
 ## Open questions and notes
 
 - The date could not be checked. It comes from csdb.dk, which refuses automated readers.
+- The C64 format list names OMEGA as the maker, GoDot's page an English company Alpha. GoDot adds that the program also makes high-resolution pictures; their layout isn't described.
 
 ## Sources
 
@@ -86,3 +92,5 @@ The numbers count from the start of the file.
 - [dexvert: `src/format/image/vidcom64.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/vidcom64.js)
 - [recoil: `recoil.fu` line 10876](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10876)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 460
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03)
+- [GoDot: Vidcom loader](https://www.godot64.de/german/l_vidcom.htm)

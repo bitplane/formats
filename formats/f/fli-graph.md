@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["bml", "fli"]
 mime_types: []
 platforms: ["Commodore 64"]
-developers: []
+developers: ["Blackmail"]
 first_released: "1989"
 date_basis: "sourced"
 registry_ids:
@@ -26,9 +26,9 @@ FLI Graph is a paint program for the Commodore 64. It uses [Flexible Line Interp
 
 ## How to recognise it
 
-`.bml` files are exactly 17474 bytes long
+A plain `.bml` file is exactly 17,474 bytes long. Packed ones can have any size.
 
-`.fli` files are exactly 17409 bytes long
+A `.fli` file of 17,409 bytes has the layout of [FLI Designer 2](../c/c64-fli-designer-2.md) instead.
 
 Names other tools give it: `FLI :bfli:`.
 
@@ -36,9 +36,10 @@ Names other tools give it: `FLI :bfli:`.
 
 | Extension | Difference | Source |
 |---|---|---|
-| `.fli` | plain, 17,409 bytes | RECOIL |
-| `.bml` | plain, 17,474 bytes, with a background colour for each line | RECOIL |
-| `.bml` | packed | RECOIL |
+| `.bml` | plain, 17,474 bytes, with a background colour for each line; GoDot calls these files `.fli` | RECOIL, GoDot |
+| `.bml` | packed | RECOIL, GoDot |
+| `.vic` | plain, 17,665 or 17,666 bytes, the same layout with more bytes at the end | RECOIL |
+| `.fli` | plain, 17,409 bytes, without background colours; this is the layout of [FLI Designer 2](../c/c64-fli-designer-2.md) | RECOIL, C64 format list |
 
 ## What opens it
 
@@ -52,7 +53,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found yet.
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03), an archived copy: the memory layout and the packing, for version 2.2
+- [GoDot: FLI Graph loader](https://www.godot64.de/german/l_funetfli.htm): the parts of plain and packed files (in German)
 
 ## Samples
 
@@ -69,7 +71,29 @@ None found yet.
 
 ## Technical specification
 
-From RECOIL, for `.fli`: a 2-byte load address, 1,000 bytes of colours at offset 2, eight sets of screen colours from offset 1,026, and the bitmap from offset 9,218. `.bml` files have 256 more bytes near the start, for the background colours. Packed files are unpacked from the end backwards.
+### Plain
+
+| Offset | Memory | Content |
+|---|---|---|
+| 0 | | load address `00 3B` |
+| 2 | `$3B00` | background colours, one for each of the 200 lines |
+| 258 | `$3C00` | colour memory, 1,000 bytes |
+| 1,282 | `$4000` | eight sets of screen colours, 1,024 bytes apart; set n is for the lines whose number modulo 8 is n |
+| 9,474 | `$6000` | bitmap, 8,000 bytes |
+
+The picture is in the multicolour mode, 2 bits for each pixel: 00 is the background of the line, 01 the high half of the byte in the screen colours, 10 its low half, 11 the colour memory. The first three squares of each row can't get new colours in time, so RECOIL leaves them out and shows 148 × 200 pixels.
+
+### Packed
+
+| Offset | Memory | Content |
+|---|---|---|
+| 0 | | load address `F0 38` |
+| 2 | `$38F0` | mark |
+| 3 | `$38F1` | end address of the packed data |
+| 5 | `$38F3` | end address of the unpacked data, `$7F3F` |
+| 7 | `$38F5` | 11 bytes `FF` |
+
+The data is read from the end of the file towards the start, and the picture is written from its end as well. In the file a run is the byte to repeat, the count (0 means 256) and the mark. Other bytes stand for themselves. The result starts with the background colours.
 
 ## Open questions and notes
 
@@ -82,3 +106,5 @@ None recorded yet.
 - [dexvert: `src/format/image/fliGraph.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/fliGraph.js)
 - [recoil: `recoil.fu` line 11200](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L11200)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 64
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03)
+- [GoDot: FLI Graph loader](https://www.godot64.de/german/l_funetfli.htm)

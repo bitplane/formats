@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["het"]
 mime_types: []
 platforms: ["Commodore 64"]
-developers: []
+developers: ["Topaz Beerline"]
 first_released: "~1991"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -62,7 +62,7 @@ From RECOIL's source. After the load address (2 bytes) come 1,000 bytes with two
 
 ## Open questions and notes
 
-None recorded yet.
+- The C64 format list names Topaz Beerline as the maker, but doesn't describe the format.
 
 ## Sources
 

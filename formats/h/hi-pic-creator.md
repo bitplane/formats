@@ -64,7 +64,7 @@ From RECOIL: two bytes of load address, 8,000 bytes of pixels, and the colours f
 
 ## Open questions and notes
 
-None recorded yet.
+- The [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03), an archived list, name Oxyron as the maker and say that the format is undocumented.
 
 ## Sources
 

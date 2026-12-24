@@ -47,7 +47,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found yet.
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03), an archived copy: the memory layout and the lengths that two versions save
+- [GoDot: DrazPaint and DrazLace loader](https://www.godot64.de/german/l_draz.htm): the parts of the file (in German)
 
 ## Samples
 
@@ -63,11 +64,21 @@ None found yet.
 
 ## Technical specification
 
-From RECOIL: a 2-byte load address. In a packed file, 13 characters of signature and an escape byte follow; in the data, the escape byte is followed by a count and a value. Unpacked: 1,000 bytes of colours at offset 2, 1,000 of screen colours at 1,026, 8,000 bytes of bitmap at 2,050 and the background colour at 10,050.
+| Offset | Memory | Content |
+|---|---|---|
+| 0 | | load address `00 58` |
+| 2 | `$5800` | colour memory, 1,000 bytes |
+| 1,026 | `$5C00` | screen memory, 1,000 bytes |
+| 2,050 | `$6000` | bitmap, 8,000 bytes |
+| 10,050 | `$7F40` | background |
+
+The picture has 160 × 200 pixels with 2 bits each: 00 is the background, 01 the high half of the byte in the screen memory, 10 its low half and 11 the colour memory. Version 1.3 saves the memory from `$5800` to `$7FFE`, version 2.0 to `$7F40`. Files of version 2.0 have 10,051 bytes, the length that RECOIL reads.
+
+A packed file has the 13 characters `DRAZPAINT 1.4` at offset 2, a mark at 15 and the data from 16 on: the mark is followed by a count and the byte to repeat, other bytes stand for themselves. The result is a plain file from offset 2 on.
 
 ## Open questions and notes
 
-None recorded yet.
+- The C64 format list names the files of versions 1.5 and 2.0 with the extension `.drp`, packed and plain, among those that nobody has described.
 
 ## Sources
 
@@ -77,3 +88,5 @@ None recorded yet.
 - [recoil: `recoil.fu` line 11077](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L11077)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 127
 - [RECOIL: `recoil.fu` line 1093](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L1093) (packing)
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03)
+- [GoDot: DrazPaint and DrazLace loader](https://www.godot64.de/german/l_draz.htm)

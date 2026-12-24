@@ -30,7 +30,7 @@ Extension `.hlf`. Files begin with `00 20`, the load address, and are 24,578 byt
 
 ## Versions and variants
 
-RECOIL also reads two similar files with other sizes, `.hle` and `.vhi`.
+RECOIL also reads two similar files with other sizes: `.hle` from the [Hireslace Editor](../c/c64-hireslace-editor.md) and `.vhi` from the [Vertical Hires Interlace Editor](../c/c64-vertical-hires-interlace-editor.md).
 
 ## What opens it
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found yet.
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03), an archived copy: the memory layout, under "Hires-Interlace v1.0 (by Feniks)"
 
 ## Samples
 
@@ -58,14 +58,24 @@ None recorded yet.
 
 ## Technical specification
 
-From RECOIL: two pictures of 320 by 200 pixels that are shown in turn. The first picture's pixels start at offset 2 and its colours at offset 10,242. The second one's are at 16,386 and 9,218.
+A file has 24,578 bytes: two bytes of load address (`$2000`) and two pictures of 320 by 200 pixels that are shown in turn, one bit for each pixel.
+
+| Offset | Memory | Content |
+|---|---|---|
+| 2 | `$2000` | bitmap of the first picture |
+| 9,218 | `$4400` | colours, 1,000 bytes; for the second picture in RECOIL |
+| 10,242 | `$4800` | colours, 1,000 bytes; for the first picture in RECOIL |
+| 16,386 | `$6000` | bitmap of the second picture |
+
+Each byte of colours is for one square of 8 × 8 pixels: the high half for the set bits, the low half for the clear bits.
 
 ## Open questions and notes
 
-None recorded yet.
+- The C64 format list gives the colours at `$4400` to the first picture and those at `$4800` to the second, the other way round than RECOIL. It also says that the load address is `$4000`, which doesn't fit its own table.
 
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/Hires_Interlace>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Hires_Interlace), CC0
 - [recoil: `recoil.fu` line 11039](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L11039)
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03)

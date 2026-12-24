@@ -58,7 +58,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- The old "C64 Graphics File Format Specs" page on codebase64.org is gone, and that address now leads to an unrelated site. There is an [archived copy](http://web.archive.org/web/2022/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03).
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03), an archived copy: where each part lies in memory, for this and many other Commodore 64 formats. The page on codebase64.org is gone, and that address now leads to an unrelated site
+- [GoDot: Koala loader](https://www.godot64.de/german/l_koala.htm): the parts of the file, its name on disk and the packed form (in German)
 
 ### More links
 
@@ -98,6 +99,10 @@ In the bitmap, two bits are a pixel, the highest on the left: 00 is the backgrou
 
 The packed form keeps the load address and packs the other 10,001 bytes as one stream: `FE`, value, count stands for a run, and any other byte stands for itself. Nothing is added to the count.
 
+The file goes to `$6000` to `$8710` in memory. On disk its name starts with the character 129 and `PIC `, and is filled up to 15 characters; the file takes 40 blocks, says GoDot's page. The names of packed files start with `GG`. The program itself only saves plain files.
+
+Other programs use the same layout with another load address or a few more bytes: [Interpaint](../i/interpaint.md), [Create with Garfield](../c/c64-create-with-garfield.md) and [Run Paint](../r/run-paint.md).
+
 ## Open questions and notes
 
 None recorded yet.
@@ -111,3 +116,6 @@ None recorded yet.
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 238
 - [GrafX2's format table](https://gitlab.com/GrafX2/grafX2/-/raw/90d4d149424a8f96a9ce9ad371d6400b66974db7/src/loadsave.c)
 - <https://en.wikipedia.org/wiki/KoalaPad>
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03)
+- [GoDot: Koala loader](https://www.godot64.de/german/l_koala.htm)
+- [The 8-Bit Guy: The KoalaPad - How we used to create graphics](https://www.youtube.com/watch?v=0JXi1WSSfHw)

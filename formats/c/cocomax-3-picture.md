@@ -2,7 +2,7 @@
 id: cocomax-3-picture
 name: "CoCo Max III picture"
 also_known_as: ["CM3", "CoCoMax 3"]
-kinds: []
+kinds: ["raster"]
 extensions: ["cm3"]
 mime_types: []
 platforms: ["TRS-80 Color Computer"]
@@ -36,7 +36,7 @@ Bit 7 of the first byte clear: 320x192, one page. Bit 7 set: 320x384, two pages.
 
 | Program | What it does |
 |---|---|
-| [coco-tools](https://github.com/jamieleecho/coco-tools/blob/19a7c0c5144fa7abcbad5597e19a7f2ad5572e8b/coco/cm3toppm.py) | converts to PPM, with source |
+| [coco-tools](https://github.com/jamieleecho/coco-tools/blob/19a7c0c5144fa7abcbad5597e19a7f2ad5572e8b/coco/cm3toppm.py) | converts to PPM, with source; some later commits in its repository are marked as written with an AI assistant |
 | [CoCo Image Viewer](https://github.com/jamieleecho/coco-image-viewer/blob/e1e15399921f4b5d4a0f47c288878ecc94c211fe/coco_image_formats/cm3_format.py) | shows and converts to PNG; part of its code was written with an AI assistant |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -46,6 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [cm3toppm.py](https://github.com/jamieleecho/coco-tools/blob/19a7c0c5144fa7abcbad5597e19a7f2ad5572e8b/coco/cm3toppm.py) by Mathieu Bouchard and Jamie Cho, a converter
 - [CoCo picture formats](https://github.com/jamieleecho/coco-image-viewer/blob/e1e15399921f4b5d4a0f47c288878ecc94c211fe/documentation/COCO-PICS-FORMATS.md), notes of the CoCo Image Viewer, partly written with an AI assistant
 - [Displaying Picture Files, part 3](https://archive.org/stream/rainbowmagazine-1990-12/The_Rainbow_Magazine_12_1990_djvu.txt) by Tim Kientzle in The Rainbow, December 1990: describes the packing, not the header
+- [Color Computer 1/2/3 Hardware Programming](https://www.lomont.org/software/misc/coco/Lomont_CoCoHardware.pdf), Chris Lomont: the palette registers and screen modes of the Color Computer 3, not the file
 
 ## Samples
 
@@ -93,3 +94,4 @@ None recorded yet.
 - [cm3toppm.py](https://github.com/jamieleecho/coco-tools/blob/19a7c0c5144fa7abcbad5597e19a7f2ad5572e8b/coco/cm3toppm.py)
 - [CoCo picture formats](https://github.com/jamieleecho/coco-image-viewer/blob/e1e15399921f4b5d4a0f47c288878ecc94c211fe/documentation/COCO-PICS-FORMATS.md)
 - [Displaying Picture Files, part 3](https://archive.org/stream/rainbowmagazine-1990-12/The_Rainbow_Magazine_12_1990_djvu.txt)
+- [Color Computer 1/2/3 Hardware Programming](https://www.lomont.org/software/misc/coco/Lomont_CoCoHardware.pdf)

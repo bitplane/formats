@@ -3,7 +3,7 @@ id: art-studio
 name: "Art Studio"
 also_known_as: ["OCP Art Studio"]
 kinds: ["raster"]
-extensions: ["art", "aas"]
+extensions: ["art", "aas", "hpi"]
 mime_types: []
 platforms: ["Commodore 64"]
 developers: ["Oxford Computer Publishing", "James Hutchby"]
@@ -28,7 +28,7 @@ This is an uncompressed format. On platforms that use filename extensions, uncom
 
 ## How to recognise it
 
-Uncompressed files begin with `00 20`. Size is usually 9002, 9003 or 9009 bytes.
+Uncompressed files begin with `00 20`. They have 9,002 or 9,009 bytes. RECOIL also reads 9,003 bytes with the same layout, for `.hpc` files.
 
 Names other tools give it: `C64 Hires bitmap`, `Art Studio :ocp:`.
 
@@ -55,6 +55,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeIph`
 - [Wikipedia: OCP Art Studio](https://en.wikipedia.org/wiki/OCP_Art_Studio)
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03), an archived copy: the memory layout, for versions 1.0 and 1.1
+- [GoDot: OCP Art Studio loader](https://www.godot64.de/german/l_ocp.htm): the parts of the file and its name on disk (in German)
 
 ## Samples
 
@@ -70,7 +72,16 @@ None recorded yet.
 
 ## Technical specification
 
-From RECOIL's source. The first two bytes are the load address, `00 20`. The picture of 320 × 200 pixels follows, one bit per pixel, 8,000 bytes, in squares of 8 × 8 pixels as in the computer's memory. Then come 1,000 bytes with the two colours of each square, 4 bits each.
+| Offset | Memory | Content |
+|---|---|---|
+| 0 | | load address `00 20` |
+| 2 | `$2000` | bitmap, 8,000 bytes |
+| 8,002 | `$3F40` | colours, 1,000 bytes |
+| 9,002 | `$4328` | not in all files; perhaps the colour of the border |
+
+The picture has 320 × 200 pixels with one bit each. The bitmap is stored in squares of 8 × 8 pixels, 8 bytes each, row by row. Each square has one byte with two colours: the high half for the set bits, the low half for the clear ones.
+
+Files have 9,002 or 9,009 bytes. On disk they take 36 blocks, and their names are filled up to 16 characters and end with `PIC`. Pictures from [Advanced Art Studio](../a/advanced-art-studio.md) end with `MPIC`.
 
 ## Open questions and notes
 
@@ -85,3 +96,5 @@ None recorded yet.
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 33
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeIph`
 - [Wikipedia: OCP Art Studio](https://en.wikipedia.org/wiki/OCP_Art_Studio)
+- [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03)
+- [GoDot: OCP Art Studio loader](https://www.godot64.de/german/l_ocp.htm)
