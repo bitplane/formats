@@ -68,7 +68,7 @@ The first byte, with every bit inverted:
 
 With the short header, bytes 1 to 3 are the unpacked size, inverted too, high byte first, and the packed data start at 4. With the long header the size is in bytes 4 to 7, not inverted, high byte first, and the data start at 8.
 
-Packing kind 0 is an LZ77 kind. A flag byte, read from the top bit, says for eight items whether each is a plain byte (1) or a copy (0). A copy is two bytes, high byte first. Its low bits are the distance back from the current place, its high bits plus a fixed number are the length. The row says how:
+Packing kind 0 is an LZ77 kind. A flag byte, read from the top bit, says for eight items whether each is a plain byte (1) or a copy (0). A copy is two bytes, high byte first. Its low bits are the distance back from the current place in the output (1 is the byte just before), its high bits plus a fixed number are the length. The row says how:
 
 | Row | Bits for the distance | Added to the length |
 |---|---|---|

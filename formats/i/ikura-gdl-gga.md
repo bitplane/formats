@@ -89,7 +89,7 @@ A pixel has four bytes: blue, green, red, alpha, top row first. If bit 0 of the 
 |---|---|---|
 | 0 | count | repeat the last pixel |
 | 1 | count in 2 bytes | the same |
-| 2 | distance | copy one pixel from so many back |
+| 2 | distance | copy one pixel from so many back (1 is the pixel just before) |
 | 3 | distance in 2 bytes | the same |
 | 4 | distance, count | copy a run |
 | 5 | distance, count in 2 bytes | the same |

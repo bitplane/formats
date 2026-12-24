@@ -26,7 +26,7 @@ The colour picture of ADVWin32, the engine of the Japanese maker F&C. Three vers
 
 ## How to recognise it
 
-The file starts with `MCG `, then the version as text: `1.00`, `1.01` or `2.00`. Another format with the ending `.mcg` belongs to the maker Mebius.
+The file starts with `MCG `, then the version as text: `1.00`, `1.01` or `2.00`. Another format with the ending `.mcg` belongs to the maker Mebius; see [Mebius MCG picture](../m/mebius-mcg.md).
 
 ## Versions and variants
 

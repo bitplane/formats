@@ -77,7 +77,7 @@ The packing works in whole pixels. n stands for the low bits of the code:
 |---|---|---|
 | 00 to 3F | (n + 1) pixels | plain pixels |
 | 40 to 7F | | repeat the last pixel n + 1 times |
-| 80 to 9F | distance | copy n + 1 pixels from so many back |
+| 80 to 9F | distance | copy n + 1 pixels from so many back (1 is the pixel just before) |
 | A0 to BF | distance in 2 bytes | the same |
 | C0 to FF | | not used |
 

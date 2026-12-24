@@ -78,7 +78,7 @@ Pixels are blue, green, red, bottom row first. Bits are read from the highest.
 | `l` | LZSS |
 | `p` | runs and lines |
 
-**`l`:** a bit 1 is followed by a plain byte. A bit 0 is followed by 16 bits of place and 4 bits with the length less 3: a copy from a window of 65,536 bytes. Writing starts at place 1 of the window.
+**`l`:** a bit 1 is followed by a plain byte. A bit 0 is followed by 16 bits of place and 4 bits with the length less 3: a copy from a window of 65,536 bytes. The window starts out full of zeroes, and writing starts at place 1. Bits are read from the top bit of each byte.
 
 **`p`:** the picture is first filled with FF. Then this repeats:
 

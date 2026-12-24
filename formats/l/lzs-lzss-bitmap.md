@@ -71,7 +71,7 @@ Numbers have the low byte first.
 | 0x0C | 4 | if any of the lowest three bits is set, the data are packed |
 | 0x10 | | data |
 
-A flag byte, read from the top bit, says for eight items whether each is a plain byte (1) or a number of two bytes (0). The low four bits of the number are n, the high twelve bits are the distance.
+A flag byte, read from the top bit, says for eight items whether each is a plain byte (1) or a number of two bytes (0). The low four bits of the number are n, the high twelve bits are the distance. Distance 1 is the byte just before; there is no window apart from the output.
 
 - **Distance not 0:** copy n + 3 bytes from so far back. If n is 15, one more byte follows, and the length is that byte plus 18.
 - **Distance 0:** n + 16 plain bytes follow. If n is 15, one more byte comes first, and the count is that byte plus 31.

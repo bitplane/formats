@@ -91,7 +91,7 @@ Then comes the number of bytes that are left in the file (4 bytes), and after it
 | 0 | the size (4 bytes) and a plain [AP](../k/kaguya-ap.md) file |
 | 1 | the packed size and the unpacked size (4 bytes each), then an AP file packed with LZSS |
 
-The LZSS data are read as bits from the top bit. A 1 bit is followed by a plain byte. A 0 bit is followed by a 12-bit place in the window and a 4-bit length, to which 2 is added. The window has 4,096 bytes and is written from place 1 on. Place 0 ends the data.
+The LZSS data are read as bits from the top bit. A 1 bit is followed by a plain byte. A 0 bit is followed by a 12-bit place in the window and a 4-bit length, to which 2 is added. The window has 4,096 bytes, is filled with zeroes at the start, and is written from place 1 on. The place counts from the start of the window; place 0 ends the data.
 
 ## Open questions and notes
 

@@ -73,7 +73,7 @@ The data are read as bits, highest first. The first bit is skipped. Then come co
 |---|---|
 | 0 | end |
 | 1 to 127 | that many plain bytes follow, 8 bits each |
-| 128 to 255 | 10 bits with a distance follow: copy code less 128 bytes |
+| 128 to 255 | 10 bits with a distance follow: copy code less 128 bytes of the output; distance 1 is the byte just before |
 
 The result is a [BMP](../b/bmp.md). If it starts with `BD B2`, the first 100 bytes have all their bits turned over.
 

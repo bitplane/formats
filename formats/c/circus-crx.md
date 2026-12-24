@@ -90,9 +90,9 @@ Numbers are little-endian.
 
 The palette before the rectangles is GARbro's order; msg-tool only reads palettes in version 1, which has no rectangles. With 0x102 colours a palette entry has four bytes. GARbro turns the colour FF 00 FF into white. In msg-tool a rectangle is a 32-bit number, then the width and height of the picture and x, y, width and height of the part, 16 bits each.
 
-**Version 1.** LZSS with a window of 65,536 bytes. Flags are read from the lowest bit: 1 is a plain byte, 0 a copy that starts with a control byte *c*. Rows are filled up to 4 bytes.
+**Version 1.** LZSS with a window of 65,536 bytes. The window starts out full of zeroes and writing starts at place 0. Flags are read from the lowest bit: 1 is a plain byte, 0 a copy that starts with a control byte *c*. A copy names its place in the window, counted from the start of the window, not a distance back. Rows are filled up to 4 bytes.
 
-| *c* | Distance or place | Length |
+| *c* | Place in the window | Length |
 |---|---|---|
 | C0 to FF | the low 2 bits of *c* times 256, plus the next byte | 4 + (bits 2 to 5 of *c*) |
 | 80 to BF | the low 5 bits of *c*; if 0, the next byte | 2 + (bits 5 and 6 of *c*) |

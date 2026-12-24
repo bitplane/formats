@@ -85,13 +85,13 @@ The rows go from the top down. A row starts with an i16:
 
 **Packed, no table (flag 2 not set).** u16 values *c*:
 
-- highest bit set: copy (*c* and 63) + 1 pixels; the distance in pixels is the value with its sign, shifted right by 6;
+- highest bit set: copy (*c* and 63) + 1 pixels; the distance in pixels is the value with its sign, shifted right by 6. It is negative, and -1 is the pixel just before;
 - highest bit not set: the number of pixels is *c* and 1FFF (hex). With bit 14 set, one colour follows and is repeated; otherwise that many colours follow.
 
 **Table with up to 256 colours** (by the largest number at 4). There is one table, before the first row: a byte with the number of colours less 1, then the colours. In a packed row:
 
 - a byte that is not 0 is a number of pixels, and the index of their colour follows;
-- 0 is followed by a byte *v*. Below 128, *v* + 2 indexes follow as they are. Otherwise *v* and the next byte are one number with the high byte first: the lower 6 bits + 4 are the number of pixels to copy, the rest is the distance.
+- 0 is followed by a byte *v*. Below 128, *v* + 2 indexes follow as they are. Otherwise *v* and the next byte are one number with the high byte first: the lower 6 bits + 4 are the number of pixels to copy, the rest is the distance, negative as above.
 
 **Table with more colours.** The rows come in groups, each with a table of its own. A group starts with a u16, the number of colours less 1, then the colours, then a u16 with the number of the row after its last one. If a group has 256 colours or fewer, its rows are packed as above. Otherwise a row works as without a table, but holds indexes. Bit 13 of *c* says that an index is one byte and not two, and a copy has (*c* and 63) + 2 pixels.
 

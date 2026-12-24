@@ -72,7 +72,7 @@ A pixel is the number of its colour, top row first. The first picture starts fro
 | Code | Then follow | Meaning |
 |---|---|---|
 | 0 | count, value | repeat the value |
-| 1 | count, distance | copy from so many bytes back |
+| 1 | count, distance | copy from so many bytes back (1 is the byte just before) |
 | 2 | count, distance in 2 bytes | the same |
 | 3 | count | skip: these pixels stay as they were |
 | 4 | count in 2 bytes | the same |

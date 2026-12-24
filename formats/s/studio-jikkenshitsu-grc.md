@@ -1,0 +1,97 @@
+---
+id: studio-jikkenshitsu-grc
+name: "Studio Jikkenshitsu GRC picture"
+also_known_as: []
+kinds: ["raster"]
+extensions: ["grc"]
+mime_types: []
+platforms: ["Windows"]
+developers: ["Studio Jikkenshitsu"]
+first_released: ""
+date_basis: "no source"
+registry_ids:
+  just_solve: ""
+  pronom: []
+  wikidata: []
+  loc: []
+  dexvert: []
+opened_by: "open tool"
+status: researched
+needs: ["date", "samples", "documentation", "original software"]
+---
+
+# Studio Jikkenshitsu GRC picture
+
+A packed picture with 256 colours from games of the Japanese maker Studio Jikkenshitsu. Pixels that are the same as a neighbour take only two bits.
+
+## How to recognise it
+
+There is no signature. The ending is `.grc`, and the first four bytes are 08 00 00 00, or 08 80 00 00 if the file is encrypted.
+
+## Versions and variants
+
+None recorded.
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| [GARbro](https://github.com/crskycode/GARbro) | shows it without its alpha channel; for encrypted files it asks for the game's key |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+## Documentation
+
+- [GARbro, `ImageGRC.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/StudioJikkenshitsu/ImageGRC.cs)
+- [GARbro, `SjTransform.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/StudioJikkenshitsu/SjTransform.cs): the encryption
+
+## Samples
+
+None recorded yet.
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+- [Studio Jikkenshitsu DAT picture](../s/studio-jikkenshitsu-dat.md) and [Studio Jikkenshitsu GRD picture](../s/studio-jikkenshitsu-grd.md): other pictures of the same maker; the encryption is described with the first
+
+## Technical specification
+
+Numbers have the low byte first.
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0x00 | 1 | bits per pixel: 8 |
+| 0x01 | 1 | 0x80 = everything after the header is encrypted |
+| 0x02 | 2 | 0 |
+| 0x04 | 2 | width |
+| 0x06 | 2 | height |
+| 0x08 | 4 + 4 | place and length of the control bits |
+| 0x10 | 4 + 4 | place and length of the pixel bytes |
+| 0x18 | 4 + 4 | place and length of the alpha channel |
+| 0x20 | 1,024 | palette: blue, green, red, unused |
+| 0x420 | 1 per row | the kind of each row: 0 to 3 |
+
+The control bits have two bits for each pixel, the highest bits of a byte first. 0 means that the next pixel byte is taken. 1 to 3 mean a copy of a neighbour, which depends on the kind of the row:
+
+| Kind | 1 | 2 | 3 |
+|---|---|---|---|
+| 0 | left | before | before and left |
+| 1 | left | 2 to the left | 3 to the left |
+| 2 | before | 2 rows before | 3 rows before |
+| 3 | before and left | before | before and right |
+
+"Before" is the row that was stored before this one. The bottom row comes first, so in the picture it is the one below.
+
+## Open questions and notes
+
+- GARbro reads the place and length of the alpha channel but doesn't use them, so its layout isn't known.
+- A search of public code found only ports of this reader.
+
+## Sources
+
+- Date: no source
+- [GARbro, `ImageGRC.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/StudioJikkenshitsu/ImageGRC.cs)
+- [GARbro, `SjTransform.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/StudioJikkenshitsu/SjTransform.cs)

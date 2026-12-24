@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-After the two letters `CP` the packed data begin. A flag byte, read from the highest bit, says for eight items whether each is a plain byte (1) or a copy (0). A copy is two bytes with the high byte first: 12 bits of place in the window, then 4 bits with the length less 2. The window has 4,096 bytes, and writing starts at place 1. The result is a whole BMP file.
+After the two letters `CP` the packed data begin. A flag byte, read from the highest bit, says for eight items whether each is a plain byte (1) or a copy (0). A copy is two bytes with the high byte first: 12 bits of place in the window, then 4 bits with the length less 2. The window has 4,096 bytes, starts out full of zeroes, and writing starts at place 1. The result is a whole BMP file.
 
 ## Open questions and notes
 

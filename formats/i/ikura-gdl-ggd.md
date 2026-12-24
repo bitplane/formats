@@ -79,7 +79,7 @@ All numbers have the low byte first.
 | Code | Then follow | Meaning |
 |---|---|---|
 | 0 | count | repeat the last three bytes |
-| 1 | count, distance | copy from so many steps back |
+| 1 | count, distance | copy from so many steps back (1 is the step just before) |
 | 2 | count, distance in 2 bytes | the same |
 | 3 | distance | copy one step |
 | 4 | distance in 2 bytes | the same |

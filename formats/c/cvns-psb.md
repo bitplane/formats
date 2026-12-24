@@ -74,7 +74,7 @@ Numbers are little-endian. Bytes 4 to 0x13 are scrambled with the last 19 bytes 
 
 **Method 3.** Each channel is cut into blocks of 8 × 8 pixels; blocks of a single value are stored as one byte, the others are packed.
 
-The packing is LZSS with a window of 4,096 bytes, with writing started at 0xFEE, and with the flags apart from the data. Flags are read from the highest bit; 1 is a copy, a 16-bit number with the place in the upper 12 bits and the length less 3 in the lower 4.
+The packing is LZSS with a window of 4,096 bytes, filled with zeroes, with writing started at 0xFEE, and with the flags apart from the data. Flags are read from the highest bit; 1 is a copy, a 16-bit number with the place in the upper 12 bits and the length less 3 in the lower 4.
 
 ## Open questions and notes
 
