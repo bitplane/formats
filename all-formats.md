@@ -3848,7 +3848,7 @@
 |  | [Carriere CGD](formats/c/carriere-cgd.md) | cgd | raster | open tool |
 |  | [CatSystem2 for Unity ATX](formats/c/catsystem-atx.md) | atx | raster, texture | open tool |
 |  | [CatSystem2 HG-2](formats/c/catsystem-hg2.md) | hg2 | raster | open tool |
-|  | [CC-SURVeyor coordinates](formats/c/cc-surveyor-coordinates.md) | ccc lay net tic | vector, scientific or geospatial | closed program only |
+|  | [CC-SURVeyor coordinates](formats/c/cc-surveyor-coordinates.md) | ccc ccx lay net set tic | vector, scientific or geospatial | closed program only |
 |  | [CCIR 601 picture (Acorn, type &601)](formats/a/acorn-ccir601.md) |  | raster, video | closed program only |
 |  | [CCTV DAT by LUO](formats/l/luo-cctv-dat.md) | dat | video | open tool |
 |  | [CDA film (Pray for Death)](formats/p/pray-for-death-cda.md) | cda | animation | open tool |

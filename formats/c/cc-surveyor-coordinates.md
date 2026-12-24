@@ -3,7 +3,7 @@ id: cc-surveyor-coordinates
 name: "CC-SURVeyor coordinates"
 also_known_as: ["CIVILcomp COGO", "CC-COGO"]
 kinds: ["vector", "scientific or geospatial"]
-extensions: ["ccc", "lay", "net", "tic"]
+extensions: ["ccc", "ccx", "lay", "net", "set", "tic"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["CIVILcomp"]
@@ -46,17 +46,17 @@ CC-SURVeyor. No open reader was found. The program can also write DXF.
 
 ## Original software
 
-- CC-SURVeyor 4, shareware version, in the same archives. It allows 99 points in a file
+- CC-SURVeyor 4, shareware version, in the same archives. It allows 99 points in a file, the full version 4000
 
 ## Related formats
 
-- The program's `.ccx` files are lists of points for exchange with other survey programs
+- [DXF](../d/dxf-drawing-interchange-format.md), which the program writes
 
 ## Technical specification
 
-From the manual, and checked with both samples: every point that is named exists, the two ends of all nine curves are equally far from their centre, and the plan was drawn and looks right.
+From the manual, and checked with both samples and with 17 surveys that were made in the program for this page, with known contents. For those the program's own DXF files and plots were compared too: all 195 points, 58 lines and 24 curves agree, apart from one curve of exactly 180 degrees that the program itself draws in two ways (see below).
 
-Coordinates are north first and then east.
+Coordinates are **north first and then east**, except in `.tic` files. Bearings are only typed and printed, and no file holds one.
 
 ### Points and lines, `.ccc`
 
@@ -65,12 +65,18 @@ Coordinates are north first and then east.
 | Start | `4,0,0` |
 | Points | number, north, east |
 | | `0 0 0` |
-| Heights and descriptions | number, height, description of up to 12 characters without spaces. A 0 stands for no height or no description. Only points that have one are listed |
+| Heights and descriptions | number, height, description of up to 12 characters without spaces. A 0 stands for no height or no description. Only points that have at least one of them are listed |
 | | `0 -1 0` |
-| Lines | one point number on each line. `-1` ends a line and `-999` ends the part |
+| Lines | one point number on each line. `-1` ends a line and `-999` ends the part. All lines seen have two points, also when several were drawn in one go |
 | Curves | three point numbers: start, centre, end |
 
-A curve doesn't say which way it goes round. The short way fits all nine. A byte 1A can stand at the end.
+**A height of 0 can't be told from no height.** The program writes `0.000` for both, and takes both as no height: its DXF has no height text for such a point. A reader should do the same.
+
+**A curve doesn't say which way it goes round.** The program and its manual take the short way, and a reader should too. That is right for curves below 180 degrees, and the program's own command for a turning circle makes two curves of what would be more. But a longer curve can be typed, and then the points are right and the curve is on the wrong side: one of 200 degrees comes back as 160 on the other side, on the screen, in the plot and in the DXF. At exactly 180 degrees both sides are equally long. There the DXF had the side that was typed, and the screen and the plot had the other.
+
+So a reader should give a warning for a curve of 180 degrees, within a small tolerance. A longer one can't be recognised from the curve alone. A hint is a line that touches the curve at its end: if the curve turns sharply back there, the long way was probably meant. In all the files seen, 21 curves have such a line, and none turns back.
+
+A byte 1A can stand at the end. Of the files seen, only the sample in the newer archive has it.
 
 Descriptions are short codes that say what the point is, such as `PC` and `EC` for the ends of a curve and `RP` for its centre.
 
@@ -80,7 +86,9 @@ Descriptions are short codes that say what the point is, such as `PC` and `EC` f
 |---|---|
 | 1, 2 | `NET` and `CONTOUR`, each with a line type number |
 | 3 to 9 | seven named layers, each with a line type number. They count from 1 |
-| the rest | first point, last point, layer |
+| the rest | first point, last point, layer. Gaps in the numbers begin a new range |
+
+Line types are 1 continuous, 2 dashed, 3 hidden, 4 center, 5 phantom and 6 dot.
 
 Layers belong to points. A line or curve is on the layer of its first point, and moves with it.
 
@@ -88,13 +96,35 @@ Layers belong to points. A line or curve is on the layer of its first point, and
 
 A `.net` file has two point numbers on each line, for the net between which heights are worked out.
 
-A `.tic` file starts with points on the contours: **east, north**, height. After `-1,-1,-1` come the contour lines, as pairs of these points. The manual says that they count from 1, but in the samples they count from 0: that way all 38 pairs join two points of the same height, and the other way only 10.
+A `.tic` file starts with points on the contours: **east, north**, height. In the samples all 45 lie on a line of the net, at the height that belongs there. Read the other way round, none do.
+
+After `-1,-1,-1` come the contour lines, as pairs of these points. The manual says that they count from 1, but **they count from 0**: that way all 38 pairs in the samples join two points of the same height, and the other way only 10. The program reads them so too. It was given a small file written by hand with pairs from 0, and its DXF joins the right points. The part of the program that writes these files isn't in the shareware version.
+
+### Plot settings, `.set`
+
+Written when a plan is plotted. One setting on each line, with commas:
+
+| Lines | Contents |
+|---|---|
+| `CROSS`, `PTNO`, `ELEV`, `DESC`, `LINE` | what is plotted: marks, numbers, heights, descriptions, lines. Then `-1` for on, and 0 |
+| the seven layers by name, then `NET`, `CONTIC`, `CONTOUR` | `-1` for on, and the number of the pen |
+| `PenOption` | 2 in all files, for a plotter with several pens |
+| `Scale` | feet on the ground for an inch on paper |
+| `PenTextHt` | height of the text, in inches |
+| `PlotSize` | 1 for an A sheet |
+| `PrTextHt` | height of the text on a printer, `-1` in all files |
+
+### Points for exchange, `.ccx`
+
+One point on each line: number, north, east, height, description, with commas. The manual says that -999999 stands for no height. Lines and curves aren't in it.
 
 ## Open questions and notes
 
-- The list of line type numbers is in the manual and wasn't copied here
-- Plot settings, `.set`, weren't seen
+- The value for a setting that is off in `.set` files. It is probably 0
+- Other values of `PenOption`, `PlotSize` and `PrTextHt`
+- Files with more than 99 points weren't seen
 
 ## Sources
 
 - `CC-COGO.TXT` and `CC-PLOT.TXT` of CC-SURVeyor 4, January 1991
+- Surveys made in the shareware version for this page, December 2026
