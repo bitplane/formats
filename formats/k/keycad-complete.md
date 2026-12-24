@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["keyCADCompleteDrawing"]
 opened_by: "nothing found"
 status: researched
-needs: ["specification", "reverse engineering"]
+needs: ["versions"]
 ---
 
 # KeyCAD Complete
@@ -38,13 +38,13 @@ Other KeyCAD programs use other formats: KeyCAD 1 (`.key`) and KeyCAD Deluxe for
 
 ## What opens it
 
-No open reader for the full picture was found.
+No open reader was found. The layout is that of [DraftChoice](../d/draftchoice.md) after the first 16 bytes, so a reader for that format needs only a small change.
 
 | Program | What it does |
 |---|---|
 | dexvert | identifies only |
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+This comes from the tool's own source. It has not been run.
 
 ## Documentation
 
@@ -67,13 +67,37 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Technical specification
 
-The layout is not known. A symbol library (`.lib`) starts with the same text as a drawing, and the names of its symbols follow.
+**The file is a [DraftChoice](../d/draftchoice.md) drawing with another start.** Worked out from files; the program was neither run nor taken apart.
+
+| Bytes | Meaning |
+|---|---|
+| 16 | `0F`, `KeyCad Drawing`, `1A` |
+| 2 | 0 |
+| 2 | version, as in DraftChoice: 201 in five drawings, 157 in one |
+| the rest | DraftChoice's records, from byte 20 |
+
+The numbers, records, settings and objects are the ones on [DraftChoice's page](../d/draftchoice.md#technical-specification), including the wrong length of record 9 in version 157. Six drawings were read this way, and in each the last record ends on the last byte of the file. They and a few symbol libraries were then drawn with the objects 17, 19, 22 to 25, 30 and 33 and the symbols, and the pictures look right. Text, dimensions and the other objects were read past but not drawn.
+
+### Object 39: polygon with short steps
+
+DraftChoice's page doesn't have this one. It is in one drawing of version 157, 45 times. After the 14 common bytes:
+
+| Size | Meaning |
+|---|---|
+| 6, 6 | reals x, y: the first corner |
+| 2 | u16 0 |
+| 2 | u16 number of steps |
+| 6, 6 | reals: the scale of the steps across and up |
+| 4 each | signed 16-bit steps across and up to the next corner. Multiply by the scale |
+
+The steps lead back to the first corner, give or take rounding. All 45 fit the size of their record, and their corners meet the lines drawn around them. The fill is 0 in all of them, and how the program shows it is not known.
 
 The [help](https://discmaster.textfiles.com/view/17144/TestDrive%20Windows%201993%20Fall.iso/cad/keycad.hlp) names what a drawing can hold: layers, called pens, with a colour each; fill patterns; splines; dimensions; symbols kept in the drawing or in a library; and text in one of two fonts, which are files of their own. The program can also use DXF.
 
 ## Open questions and notes
 
-- No open reader was found.
+- Who made the program is not known. The shared layout suggests that it comes from DraftChoice's maker, Trius, but nothing found says so.
+- Whether the Windows version writes the same layout was not tested.
 
 ## Sources
 
