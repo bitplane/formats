@@ -7,7 +7,7 @@ extensions: ["pdi", "pdt"]
 mime_types: []
 platforms: ["Playdate"]
 developers: ["Panic"]
-first_released: "2022"
+first_released: "<=2022"
 date_basis: "sourced limit: the year the console came out"
 registry_ids:
   just_solve: ""
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["date", "samples", "original software"]
 ---
 
 # Playdate compiled image

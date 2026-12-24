@@ -30,7 +30,7 @@ Nothing marks the file. The extension is `.100` and the length is a multiple of 
 
 ## Versions and variants
 
-None found. Toyota's `.10o` files have a layout of their own, with 3 bytes per stitch.
+None found. Toyota's [`.10o` files](../t/toyota-10o-embroidery.md) have a layout of their own, with 3 bytes per stitch.
 
 ## What opens it
 
@@ -43,7 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found. The source of [libembroidery](https://github.com/Embroidermodder/libembroidery/blob/b6ce12cbd199f71fe0b5c6e2645a6e2b9901acc8/format-100.c) and [pyembroidery](https://github.com/EmbroidePy/pyembroidery/blob/c16d1b46390a1632ee36ff98eb8b3ec01934a8e9/pyembroidery/A100Reader.py) is the only description.
+None found. The source of [libembroidery](https://github.com/Embroidermodder/libembroidery/blob/b6ce12cbd199f71fe0b5c6e2645a6e2b9901acc8/format-100.c) and [pyembroidery](https://github.com/EmbroidePy/pyembroidery/blob/c16d1b46390a1632ee36ff98eb8b3ec01934a8e9/pyembroidery/A100Reader.py) is used here. One search found no maker's description and no other open reader.
 
 ## Samples
 
@@ -55,6 +55,7 @@ None recorded yet.
 
 ## Related formats
 
+- [Toyota 10o embroidery](../t/toyota-10o-embroidery.md): Toyota's other stitch file
 - [Tajima DST embroidery](../t/tajima-dst-embroidery.md): another stitch file without colours
 
 ## Technical specification

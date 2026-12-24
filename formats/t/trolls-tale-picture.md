@@ -7,7 +7,7 @@ extensions: []
 mime_types: []
 platforms: ["DOS"]
 developers: ["Sierra On-Line"]
-first_released: "1984"
+first_released: "<=1984"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["date", "samples", "documentation", "original software"]
 ---
 
 # Troll's Tale picture
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found. [ScummVM's source](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/agi/preagi/picture_troll.cpp) is the only description.
+None found. [ScummVM's source](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/agi/preagi/picture_troll.cpp) is used here. One search found no other description or reader.
 
 ## Samples
 

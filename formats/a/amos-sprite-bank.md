@@ -2,12 +2,12 @@
 id: amos-sprite-bank
 name: "AMOS Sprite Bank"
 also_known_as: ["Object Bank", "Bob Bank"]
-kinds: ["game graphics, sprite or bitmap font"]
+kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["abk"]
 mime_types: []
 platforms: ["Amiga"]
 developers: ["François Lionet", "Europress Software"]
-first_released: "1990"
+first_released: "<=1990"
 date_basis: "sourced limit: the year of the first version of the program"
 registry_ids:
   just_solve: "AMOS Sprite Bank"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["specification"]
+needs: ["date"]
 ---
 
 # AMOS Sprite Bank
@@ -61,6 +61,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
+- [AMOS file formats](http://alvyn.sourceforge.net/amos_file_formats.html): the layout of sprite and icon banks, and of the other banks
 - [AMOS Sprite and Icon bank formats](https://www.exotica.org.uk/wiki/AMOS_file_formats#AMOS_Sprite_and_Icon_bank_formats)
 - [AMOS Pro User Guide](http://www.ultimateamiga.co.uk/HostedProjects/AMOSFactory/AMOSProManual/) → [Memory Bank Structures](http://www.ultimateamiga.co.uk/HostedProjects/AMOSFactory/AMOSProManual/14/1431.html)
 
@@ -86,18 +87,33 @@ None recorded yet.
 
 ## Technical specification
 
-What the ArchiveTeam wiki says:
+Numbers are big-endian. Sprite and icon banks have the same layout.
 
-### AMOS Sprite/Icon Bank format
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 4 | `AmSp` for sprites, `AmIc` for icons |
+| 4 | 2 | number of pictures |
+| 6 | | the pictures, one after the other |
+| after them | 64 | palette |
 
-A sprite bank and an icon bank share very similar attributes. They define graphic data which can be drawn onscreen. They have this format:
+A program always has its sprites in bank 1 and its icons in bank 2.
 
-| Field | Length |
-|---|---|
-| Bank identifier: <samp>AmSp</samp> for sprites (bank 1) or <samp>AmIc</samp> for icons (bank 2) | 4 bytes |
-| Count of sprites/icons to follow | 2 bytes |
-| Sprites/Icons. Each sprite or icon has this format: * 2 bytes: <var>width</var>, in 16-bit words (multiply by 16 to get width in pixels) * 2 bytes: <var>height</var>, in raster lines (pixels) * 2 bytes: <var>depth</var>, in bitplanes (1 to 5) * 2 bytes: hot-spot X co-ordinate * 2 bytes: hot-spot Y co-ordinate * <var>width</var> * <var>height</var> * <var>depth</var> * 2 bytes: Amiga planar graphic data |  |
-| Color palette: 32 16-bit colors in 0x0RGB form, the Amiga COLORx hardware register format | 64 bytes |
+### Picture
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 2 | width in words of 16 pixels |
+| 2 | 2 | height in pixels |
+| 4 | 2 | number of bit planes, 1 to 5, or 6 for half-bright colours |
+| 6 | 2 | hot spot, horizontal |
+| 8 | 2 | hot spot, vertical |
+| 10 | width × height × planes × 2 | the bit planes, each whole, one after the other |
+
+The hot spot is the point of the picture that is put at the given place on the screen.
+
+### Palette
+
+32 colours of 2 bytes, as in the Amiga's own colour registers: 4 bits each for red, green and blue, with the top 4 bits zero. Colour 0 is transparent. With 6 planes, colours 32 to 63 are the first 32 at half brightness.
 
 ## Open questions and notes
 
@@ -108,4 +124,5 @@ A sprite bank and an icon bank share very similar attributes. They define graphi
 - Date: <https://en.wikipedia.org/wiki/AMOS_(programming_language)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/AMOS_Sprite_Bank), CC0
 - [AMOS Professional manual: Memory bank structures](https://www.ultimateamiga.com/HostedProjects/AMOSFactory/AMOSProManual/14/1431.html)
+- [AMOS file formats](http://alvyn.sourceforge.net/amos_file_formats.html)
 - [deark: `modules/abk.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/abk.c)

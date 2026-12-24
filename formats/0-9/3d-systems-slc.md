@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["original software"]
 ---
@@ -34,7 +34,12 @@ The description is for version 2.0. No other version was found.
 
 ## What opens it
 
-Nothing found yet.
+| Program | What it does |
+|---|---|
+| [Rhino 8](https://docs.mcneel.com/rhino/8/help/en-us/fileio/slice_slc_import_export.htm) | imports and exports |
+| [Asiga Sleece](https://www.asiga.com/?p=1600) (free) | shows the slices, checks them, turns them into STL or PNG |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
@@ -94,3 +99,5 @@ None recorded yet.
 ## Sources
 
 - Date: [Paul Bourke: SLC file format](https://paulbourke.net/dataformats/slc/) ("around 1994")
+- [Rhino 8: Slice import and export](https://docs.mcneel.com/rhino/8/help/en-us/fileio/slice_slc_import_export.htm)
+- [Asiga: Sleece](https://www.asiga.com/?p=1600)

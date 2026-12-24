@@ -7,7 +7,7 @@ extensions: ["ega"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Michael Denio"]
-first_released: "1988"
+first_released: "<=1988"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["date", "samples", "original software"]
 ---
 
 # Captain Comic image

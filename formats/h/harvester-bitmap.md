@@ -7,7 +7,7 @@ extensions: ["bm", "abm"]
 mime_types: []
 platforms: ["DOS", "Windows"]
 developers: ["DigiFX Interactive"]
-first_released: "1996"
+first_released: "<=1996"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "documentation", "original software"]
+needs: ["date", "samples", "original software"]
 ---
 
 # Harvester bitmap
@@ -40,12 +40,16 @@ There is no signature. A `.bm` file is 12 bytes longer than its width times its 
 | Program | What it does |
 |---|---|
 | [ScummVM](https://www.scummvm.org/) (open source) | shows them while it runs the game; support is marked as being tested |
+| [HarvesterHarvester](https://github.com/icepanorama/harvesterharvester) (open source) | takes the files out of the game's `.dat` files |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-None found. [ScummVM's source](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/harvester/bitmap.cpp) is the only description.
+None from the maker found. The author of ScummVM's code wrote down what he found, and the code itself can be read:
+
+- [Alex Bevilacqua: Reverse Engineering Harvester, part 3](https://alexbevi.com/blog/2026/03/23/reverse-engineering-harvester-with-ghidra-and-codex-part-3-file-formats/): layouts of `.bm`, `.abm` and `.pal`, checked against the game's program and files
+- [ScummVM: `bitmap.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/harvester/bitmap.cpp)
 
 ## Samples
 
@@ -69,12 +73,12 @@ All numbers are little-endian. Pixels are one byte each, a number in the palette
 |---|---|---|
 | 0 | 4 | width |
 | 4 | 4 | height |
-| 8 | 4 | not used by ScummVM, meaning not known |
+| 8 | 4 | not used by the game or by ScummVM, meaning not known; zero in a file its author looked at |
 | 12 | | pixels |
 
 ### Series, `.abm`
 
-The file starts with the number of pictures (4 bytes) and 4 bytes whose meaning is not known. Each picture then has:
+The file starts with the number of pictures (4 bytes) and a size (4 bytes) from which the game works out how much memory it needs to unpack a picture. Each picture then has:
 
 | Offset | Size | Meaning |
 |---|---|---|
@@ -95,9 +99,11 @@ In compressed data a byte below 128 means: copy that many bytes. From 128 up, ta
 
 ## Open questions and notes
 
-None recorded yet.
+- The article leaves out the 4 bytes at 21 and puts the data at 21. ScummVM's code, by the same author, skips them, and is followed here.
 
 ## Sources
 
 - Date: [Wikipedia: Harvester](https://en.wikipedia.org/wiki/Harvester_(video_game)) (year of the game, maker, systems)
+- [Alex Bevilacqua: Reverse Engineering Harvester, part 3](https://alexbevi.com/blog/2026/03/23/reverse-engineering-harvester-with-ghidra-and-codex-part-3-file-formats/)
+- [HarvesterHarvester](https://github.com/icepanorama/harvesterharvester)
 - [ScummVM: `bitmap.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/harvester/bitmap.cpp), [`art.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/harvester/art.cpp), [`palette_utils.h`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/harvester/palette_utils.h)

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation"]
+needs: ["date", "documentation"]
 ---
 
 # Sprint-Layout circuit board
@@ -43,6 +43,8 @@ The first byte is the version, from 0 to 6, and the next three are `33 AA FF`. B
 | Program | What it does |
 |---|---|
 | [KiCad](https://www.kicad.org/) (development source) | imports boards and macros |
+| [xlay](https://github.com/sergey-raevskiy/xlay) (open source) | reads version 6 boards; a page in the project shows them in a browser |
+| [lay6-viewer](https://github.com/musawirali/lay6-viewer) and [lay6.js](https://github.com/MVRer/lay6.js) (open source) | show version 6 boards in a browser |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -53,10 +55,11 @@ None from ABACOM found. KiCad has a machine-readable description for version 5 a
 - [KiCad: `sprint_layout.ksy`](https://github.com/KiCad/kicad-source-mirror/blob/a4429efdb062ab35b4b6c2e3b5d64e8c45832588/pcbnew/pcb_io/sprint_layout/sprint_layout.ksy): boards
 - [KiCad: `sprint_layout_lmk.ksy`](https://github.com/KiCad/kicad-source-mirror/blob/a4429efdb062ab35b4b6c2e3b5d64e8c45832588/pcbnew/pcb_io/sprint_layout/sprint_layout_lmk.ksy): macros
 - [KiCad: `sprint_layout_parser.cpp`](https://github.com/KiCad/kicad-source-mirror/blob/a4429efdb062ab35b4b6c2e3b5d64e8c45832588/pcbnew/pcb_io/sprint_layout/sprint_layout_parser.cpp): the reader, which also covers the older versions
+- [xlay: `lay6.h`](https://github.com/sergey-raevskiy/xlay/blob/3a47985238afcf6662558365790fa89500bc6e1e/xlay/lay6.h): an independent and earlier reading of version 6
 
 ## Samples
 
-None recorded yet.
+- [xlay](https://github.com/sergey-raevskiy/xlay/tree/3a47985238afcf6662558365790fa89500bc6e1e/js): two version 6 boards, `test1.lay6` and `test2.lay6`
 
 ## Original software
 
@@ -150,13 +153,14 @@ From version 4 on, the file ends with the number of the active board (4 bytes), 
 
 ## Open questions and notes
 
-- The KiCad authors name two other projects as the source of their knowledge, `xlay` and OpenBoardView. Those were not read for this page.
+- The KiCad authors name two other projects as the source of their knowledge, `xlay` and OpenBoardView. The layout in `xlay` was compared with KiCad's for version 6: the sizes and places agree. It reads the byte after the ground distance's 5 unknown bytes as the setting for heat relief around a pad, where KiCad has mirroring sideways. OpenBoardView no longer has a reader for these files.
 - Angles of arcs in version 6 are in degrees or in thousandths of a degree, and nothing in the file says which. KiCad takes values above 1,000 to be thousandths.
 - Many fields are not known, most of all in versions 3 and 4.
 
 ## Sources
 
 - Date: no source
+- [xlay: `lay6.h`](https://github.com/sergey-raevskiy/xlay/blob/3a47985238afcf6662558365790fa89500bc6e1e/xlay/lay6.h)
 - [KiCad: `sprint_layout_parser.cpp`](https://github.com/KiCad/kicad-source-mirror/blob/a4429efdb062ab35b4b6c2e3b5d64e8c45832588/pcbnew/pcb_io/sprint_layout/sprint_layout_parser.cpp) and [`sprint_layout_parser.h`](https://github.com/KiCad/kicad-source-mirror/blob/a4429efdb062ab35b4b6c2e3b5d64e8c45832588/pcbnew/pcb_io/sprint_layout/sprint_layout_parser.h)
 - [KiCad: `sprint_layout.ksy`](https://github.com/KiCad/kicad-source-mirror/blob/a4429efdb062ab35b4b6c2e3b5d64e8c45832588/pcbnew/pcb_io/sprint_layout/sprint_layout.ksy)
 - [ABACOM: Sprint-Layout 6.0](https://www.electronic-software-shop.com/lng/en/electronic-software/sprint-layout-60.html)

@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found. [GARbro's source](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/Legacy/Adv98/ImageGPC.cs) is the only description.
+None found. [GARbro's source](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/Legacy/Adv98/ImageGPC.cs) is used here. One search found no other description or reader.
 
 ## Samples
 

@@ -61,7 +61,7 @@ None known.
 
 ## Technical specification
 
-The header has 512 bytes of text: the name, the number of stitches, the number of colour changes and the size in tenths of a millimetre. Each stitch then takes three bytes. Their bits add or subtract 1, 3, 9, 27 and 81 tenths of a millimetre in each direction, so one stitch can move up to 12.1 mm. Other bits mark a jump, a colour change and the end. The colours themselves are not in the header.
+The header has 512 bytes of text: the name, the number of stitches, the number of colour changes and the size in tenths of a millimetre. Each stitch then takes three bytes. Their bits add or subtract 1, 3, 9, 27 and 81 tenths of a millimetre in each direction, so one stitch can move up to 12.1 mm. Other bits mark a jump, a colour change and the end. The colours themselves are not in the header. The [T01 page](../w/wilcom-t01-embroidery.md#technical-specification) has a table of all the bits; the records are the same.
 
 ## Open questions and notes
 
