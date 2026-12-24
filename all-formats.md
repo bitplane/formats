@@ -1,6 +1,6 @@
 # All formats
 
-3821 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+3822 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -3532,6 +3532,7 @@
 |  | [Pulse PXF embroidery](formats/p/pulse-pxf-embroidery.md) | pxf pof ped kwk psf | vector | closed program only |
 |  | [Punto PDC embroidery](formats/p/punto-pdc-embroidery.md) | pdc | vector | closed program only |
 |  | [Puntotek pattern (PTK)](formats/p/puntotek-pattern.md) | ptk | vector | closed program only |
+|  | [PV Elite vessel (DOS)](formats/p/pv-elite-vessel.md) | pvi | 3D model or scene, scientific or geospatial | closed program only |
 |  | [PVM and GVM texture archives](formats/s/sega-pvm-gvm.md) | pvm gvm | catalogue or container, texture | open tool |
 |  | [Q video (Legend Entertainment)](formats/l/legend-entertainment-q.md) | q | animation | open tool |
 |  | [QCad font (CXF)](formats/q/qcad-cxf.md) | cxf | vector | open tool |
@@ -6213,6 +6214,7 @@
 - PUM: see [Proel PUM, PMU and ARC embroidery](formats/p/proel-embroidery.md)
 - PUPA Font Format 2: see [GRUB PF2 font](formats/g/grub-pf2-font.md)
 - PVA: see [TechnoTrend PVA](formats/t/technotrend-pva.md)
+- PVElite input file: see [PV Elite vessel (DOS)](formats/p/pv-elite-vessel.md)
 - PVL: see [PrintPower Pro data file](formats/p/printpower-pro.md)
 - PVMH: see [PVM and GVM texture archives](formats/s/sega-pvm-gvm.md)
 - PVR: see [PowerVR texture](formats/p/powervr-texture.md)
