@@ -31,6 +31,7 @@ The drawing files of DesignCAD, a cheap line of 2D and 3D CAD programs by Americ
 | Old 2D drawing | `.dc2` | text: five numbers on the first line, and `21 1 0 0 0` on the second, in the samples |
 | Newer 2D drawing | `.dw2` | `E8 03`, then two 16-bit numbers |
 | Drawing from the Windows version | `.dc` | an OLE2 file; its stream `Contents` starts `88 13 11 00` and `DesignCAD Drawing` |
+| The same, in later versions | `.dcd` | an OLE2 file; its stream `Contents` starts `88 13 12 00` and `DesignCAD Document` |
 
 Other programs use `.dc2` as well.
 
@@ -71,26 +72,36 @@ No open reader was found.
 
 ## Technical specification
 
-No description was found. This was worked out from samples: 28 of `.dc2`, 37 of `.dw2` and 10 of `.dc`. All of them read to the end, and the drawings look right. The 3D files `.dc3` and `.dw3` were not looked at.
+No description was found. This was worked out from samples: 28 of `.dc2`, 37 of `.dw2` and 10 of `.dc`. All of them read to the end, and the drawings look right. `.dw3` was not looked at. `.dcd` and the newer objects of `.dc` were checked with 37 drawings of known contents, made with DesignCAD 3D MAX 12 and saved in four versions. What is said below about how curves, solids and `.dc3` work comes from the notes on those drawings.
 
 The three kinds share their objects, and so do the numbers for them:
 
 | Kind | Object | Points |
 |---|---|---|
 | 0 | a mark, not drawn; two points | 2 |
-| 1 | line through all the points | any number |
-| 2 | ellipse or part of one | centre, ends of the two axes, two corners of the box around it; then, for a part, start and end |
-| 3 | text | 4 corners of the box it fills: bottom left, bottom right, top left, top right |
+| 1 | line through all the points, closed if the last is the first | any number |
+| 2 | ellipse, or part of one in older files | centre, ends of the two axes, two corners of the box around it; then, for a part, start and end. New files have the centre, the ends of the axes, two points 0,0 and the ends of the axes again |
+| 3, 13 | text; 13 in `.dc`, `.dcd` and `.dc3` | 4 corners of the box it fills: bottom left, bottom right, top left, top right |
 | 4 | curve through the points | any number |
-| 5, 7 | arc of a circle | as 16, then two more points on the circle, not worked out |
-| 15 | note, in `.dc` | 1, and a text |
-| 16 | circle or arc | centre, start, end, and two corners of the box around it, which `.dc` can leave out; runs anticlockwise, and is a whole circle when start and end are the same |
-| 17 | hatching, in `.dc` | the outline and one more point; the name of the pattern is its text |
-| 31 | face in 3D, in `.dc` | its corners |
-| 32 | seems to begin a solid, in `.dc` | none; faces and edges follow |
-| 33 | edge in 3D, in `.dc` | any number |
-| 75 | dimension, in `.dc` | 8 |
-| 92 | seems to be an arrow, in `.dc` | 2 |
+| 5 | arc of a circle | as 16, then two more points on the circle, not worked out |
+| 7 | part of an ellipse | centre, start, end, two points that can be 0,0, and the ends of the two axes. It runs anticlockwise |
+| 12 | Bézier curve | in pairs: a point on the curve and its control point |
+| 15 | attribute, a text that is only shown when attributes are switched on | 1 |
+| 16 | circle or arc | centre, start and end. Then two corners of the box around it in older files, and in new ones the point a quarter of the way along. It runs anticlockwise, and is a whole circle when start and end are the same |
+| 17 | hatching | the outlines, each closed, then the first point again, and a point one unit from it that gives the angle. The name of the pattern is its text |
+| 22 | text on an arc | 7 |
+| 24 | arrow | its line, then two points for the size of the head |
+| 26 | symbol | 7: three corners of its box, the handle, the three corners again |
+| 31 | flat face in 3D | its corners |
+| 32 | mesh | none. Tag 6022 has the number of rows, and as many objects of kind 33 follow |
+| 33 | a row of points in the mesh before it; the faces lie between the rows | any number |
+| 70 | point mark | 3 |
+| 74 to 81 | dimensions: angle, length, diameter or radius, arc, two progressive kinds, chamfer, coordinate | 6 to 12 |
+| 92 | double line, for walls | its middle line |
+
+The curve of kind 4 is a natural cubic spline, with the straight distance between two points as its step. In a Bézier curve, the first control point of a piece is used as it is, and the second is mirrored through its own point.
+
+A dimension has no measured value in the file. It has to be worked out from the points. In kind 75 these are the two points measured, both extension lines, the two parts of the dimension line and the place of the text.
 
 Text fills its box, so it can be stretched and turned by moving corners.
 
@@ -100,7 +111,7 @@ Text fills its box, so it can be stretched and turned by moving corners.
 
 An object has its kind as u16, then the u16 length of its head. With length 0 it has as many points as the object before it. Otherwise the head is a u16 number of points and up to 20 more bytes, not worked out. After the head come all the x values and then all the y values. Text follows with a u16 length.
 
-**`.dc`** is an OLE2 file. The drawing is in the stream `Contents`; others hold small pictures and, in newer files, layers, materials, hatch patterns and lights. `Contents` is a list of tags. Each is a u16, and its thousands say what follows, much as in DXF:
+**`.dc`** and **`.dcd`** are OLE2 files. The drawing is in the stream `Contents`; others hold small pictures and, in newer files, layers, materials, hatch patterns and lights. `Contents` is a list of tags. Each is a u16, and its thousands say what follows, much as in DXF:
 
 | Tag | What follows |
 |---|---|
@@ -121,22 +132,32 @@ An object has its kind as u16, then the u16 length of its head. With length 0 it
 | 104, 105 | its points begin, end |
 | 120, 121 | a material begins, ends |
 | 999 | end of the drawing |
-| 1003 | scale |
+| 1003 | scale of the line type or hatching, or angle of a text |
+| 1004 | width of the line, or the gap of a double line |
 | 3600 | points |
-| 5000 | `DesignCAD Drawing`, at the start |
-| 5001 | text of the object |
+| 5000 | at the start: `DesignCAD Drawing` in `.dc`, `DesignCAD Document` in `.dcd` |
+| 5001 | text of the object. In texts a byte 0x14 follows, then the style, such as `4000001034Arial` |
 | 5007 | name of the material, such as `Brass` |
-| 6003 | layer |
+| 5025 | name of the line type, such as `DCAD_Dashed`; not there for a plain line |
+| 6001 | number of the group |
+| 6003 | layer, in `.dc` |
 | 6022 | number of points |
 | 6023 | kind of the object |
+| 6024 | layer, in `.dcd` |
+| 6028 | number of the solid; faces and meshes with the same number make up one |
 | 6029 | material of a face or edge, counted from 0 |
-| 7000 | colour in three bytes, and a fourth |
+| 7000 | colour: red, green, blue, and a fourth byte |
+| 8003 | number of the object |
 
-A material also has eight numbers of one byte (tags 4024 to 4031), and its colour in tag 7010. In the table of layers, 6024 is the number of the layer and 5003 its name; layers 2001 and 2003 are called `Paper Space` and `Animation`. In 3D files y points up.
+A material also has eight numbers of one byte (tags 4024 to 4031), and its colour in tag 7010. In the table of layers, 6024 is the number of the layer and 5003 its name; layers 2001 and 2003 are called `Paper Space` and `Animation`. Tag 6026 has its flags: 2 for visible, 4 if it can be changed. 6025 is the current layer.
+
+In all the known drawings, coordinates and widths are the drawing's units times 8, the number in tag 1000. Older samples have other numbers there, such as 16, and it was not checked what they do.
+
+In 3D files y points up.
 
 ## Open questions and notes
 
-- The files `.dc3`, `.dw3` and `.dcd` are not described
+- `.dw3` is not described, and `.dc3` only so far: it is text like `.dc2`, with z
 - The maker's leaflet for the Macintosh gives 256 layers
 
 ## Sources
