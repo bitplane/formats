@@ -3,7 +3,7 @@ id: hp-pcl-soft-font
 name: "HP PCL soft font"
 also_known_as: ["LaserJet soft font", "PCL bitmap font"]
 kinds: ["game graphics, sprite or bitmap font", "vector"]
-extensions: ["sfp", "sfl", "sft", "pjf"]
+extensions: ["sfp", "sfl", "sft", "pjf", "m8", "pcl"]
 mime_types: []
 platforms: []
 developers: ["Hewlett-Packard"]
@@ -30,6 +30,8 @@ Fonts that a computer sends to a LaserJet printer or one that understands the sa
 
 ## Versions and variants
 
+The painting program Deluxe Paint II Enhanced for DOS also uses such files for its fonts, with the extensions `.m8` and `.pcl`. They are of the plain LaserJet kind, with a description of 64 bytes.
+
 | Number | Kind of font |
 |---|---|
 | 0 | LaserJet, dots |
@@ -54,6 +56,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [monobit: `pcl.py`](https://github.com/robhagemans/monobit/blob/806eb16420ab541cd10ea76045e25b43cce14eef/monobit/storage/fontformats/pcl.py), source of a reader and writer, with quotes from HP's guide for makers of printers
+
+- BitmapFontEditor, [`DPFont.pas`](https://github.com/RetroNick2020/BitmapFontEditor/blob/a80dddc970e45e356ad82cbe035a4c8338eac47d/DPFont.pas), reader and writer for the fonts of Deluxe Paint
 
 ## Samples
 

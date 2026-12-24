@@ -48,7 +48,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- ScummVM: [`image.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/saga/image.cpp), [`sprite.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/saga/sprite.cpp), [`animation.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/saga/animation.cpp), [`font.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/saga/font.cpp), [`isomap.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/saga/isomap.cpp) and [`resource_rsc.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/saga/resource_rsc.cpp)
+- ScummVM: [`image.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/saga/image.cpp), [`sprite.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/saga/sprite.cpp), [`animation.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/saga/animation.cpp), [`font.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/saga/font.cpp), [`isomap.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/saga/isomap.cpp), [`palanim.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/saga/palanim.cpp) and [`resource_rsc.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/saga/resource_rsc.cpp)
 - ScummVM wiki: [the resource files](https://wiki.scummvm.org/index.php/SAGA/RSC), [pictures](https://wiki.scummvm.org/index.php/SAGA/Datafiles/Background_%26_Interface_Image), [their packing](https://wiki.scummvm.org/index.php/SAGA/Datafiles/SAGA_RLE1), [sprite lists](https://wiki.scummvm.org/index.php/SAGA/Datafiles/Sprite_List), [their packing](https://wiki.scummvm.org/index.php/SAGA/Datafiles/SAGA_RLE2), [animations](https://wiki.scummvm.org/index.php/SAGA/Datafiles/Animation) and [fonts](https://wiki.scummvm.org/index.php/SAGA/Datafiles/Bitmap_Font)
 - scummvm-tools: [`unpack_saga.cpp`](https://github.com/scummvm/scummvm-tools/blob/bb4c90c16c7ae7b081f5acdc11f7ff00819ff9ce/engines/saga/unpack_saga.cpp)
 
@@ -163,6 +163,19 @@ On the Amiga this header is little-endian too. The codes work on rows of single 
 | 1030 | 256 | how far to move on after each character |
 | 1286 | | the bits, one strip with all characters side by side, one bit a pixel |
 
+### Palette animation
+
+Inherit the Earth lets some colours of a scene run in a circle. The list starts with its number of entries (2 bytes). Each entry is:
+
+| Size | Meaning |
+|---|---|
+| 2 | number of colours |
+| 2 | number of palette places |
+| 1 each | the palette places |
+| 3 each | the colours: red, green, blue |
+
+In step *s*, both counted from 0, place number *j* gets colour number (*s* + *j*), and after the last colour the first comes again. The 2-byte numbers have the byte order of the version. ScummVM doesn't use these lists in I Have No Mouth.
+
 ### Isometric tiles
 
 Inherit the Earth draws its maps from tiles 32 pixels wide. A list gives the height, attributes, offset and terrain bits of each, 8 bytes an entry, or 10 on the Amiga where the offset has 4 bytes. The first offset divided by the size of an entry is the number of tiles. A row is a clear count, a plain count and the plain pixels, again and again. It ends with the clear count that reaches 32, which is there even if it is 0; no plain count follows it. In ScummVM tiles of up to 8 rows and of more than 64 are not drawn. The Amiga stores plain bit planes.
@@ -182,6 +195,7 @@ Inherit the Earth draws its maps from tiles 32 pixels wide. A list gives the hei
 - [`font.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/saga/font.cpp)
 - [`isomap.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/saga/isomap.cpp)
 - [`resource_rsc.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/saga/resource_rsc.cpp)
+- [`palanim.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/saga/palanim.cpp)
 - [the resource files](https://wiki.scummvm.org/index.php/SAGA/RSC)
 - [pictures](https://wiki.scummvm.org/index.php/SAGA/Datafiles/Background_%26_Interface_Image)
 - [their packing](https://wiki.scummvm.org/index.php/SAGA/Datafiles/SAGA_RLE1)

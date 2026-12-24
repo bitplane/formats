@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- ScummVM: [`sprite.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/draci/sprite.cpp), [`barchive.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/draci/barchive.cpp) with a description of both archives, and [`font.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/draci/font.cpp) with one of the fonts
+- ScummVM: [`sprite.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/draci/sprite.cpp), [`barchive.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/draci/barchive.cpp) with a description of both archives, [`font.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/draci/font.cpp) with one of the fonts, and [`animation.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/draci/animation.cpp) for the animations
 - One search for another description found none.
 
 ## Samples
@@ -77,6 +77,27 @@ Each entry has 6 bytes before its data: packed length and original length (16 bi
 
 **Font (`Small.fon`, `Big.fon`):** a byte for the greatest width and one for the height, 138 bytes with the width of each character, then the characters one after another, height × greatest width bytes each, by rows. The first character is the space.
 
+**Animation:** a list of sprites with their places and times. It starts with 5 bytes:
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 1 | number of frames |
+| 1 | 2 | not used by the reader |
+| 3 | 1 | not 0: the animation starts again at its end |
+| 4 | 1 | not 0: each place counts from the one before |
+
+Then come 19 bytes for each frame:
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 2 | number of the sprite, counted from 1 |
+| 2 | 4 | x and y, signed |
+| 6 | 4 | width and height to scale to; 0 means the size of the sprite |
+| 10 | 1 | not 0: mirrored |
+| 11 | 2 | number of a sound, counted from 1; 0 means none |
+| 13 | 2 | frequency of the sound |
+| 15 | 2 | time the frame stays, in hundredths of a second |
+
 ## Open questions and notes
 
 None recorded yet.
@@ -87,3 +108,4 @@ None recorded yet.
 - [`sprite.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/draci/sprite.cpp)
 - [`barchive.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/draci/barchive.cpp)
 - [`font.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/draci/font.cpp)
+- [`animation.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/draci/animation.cpp)

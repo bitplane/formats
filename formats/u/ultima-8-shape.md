@@ -48,7 +48,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-ScummVM's source: [`convert_shape.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/ultima/ultima8/convert/convert_shape.cpp), [`convert_shape_u8.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/ultima/ultima8/convert/u8/convert_shape_u8.cpp), [`convert_shape_crusader.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/ultima/ultima8/convert/crusader/convert_shape_crusader.cpp), [`flex_file.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/ultima/ultima8/filesys/flex_file.cpp) and [`game_data.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/ultima/ultima8/games/game_data.cpp).
+ScummVM's source: [`convert_shape.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/ultima/ultima8/convert/convert_shape.cpp), [`convert_shape_u8.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/ultima/ultima8/convert/u8/convert_shape_u8.cpp), [`convert_shape_crusader.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/ultima/ultima8/convert/crusader/convert_shape_crusader.cpp), [`flex_file.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/ultima/ultima8/filesys/flex_file.cpp) and [`game_data.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/ultima/ultima8/games/game_data.cpp). For the animations: [`anim_dat.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/ultima/ultima8/gfx/anim_dat.cpp) and [`anim_action.h`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/ultima/ultima8/world/actors/anim_action.h).
 
 - [Ultima VIII internal formats](https://wiki.ultimacodex.com/wiki/Ultima_VIII_internal_formats) (not checked: the site refuses automated readers)
 
@@ -102,6 +102,30 @@ The number of members is in 4 bytes at 84. From 128 on each has an offset and a 
 
 `U8PAL.PAL` has 4 bytes in front, then 256 colours with 3 bytes of 6 bits each. The palettes of Crusader, such as `GAMEPAL.PAL`, start at once.
 
+### Animation (`anim.dat`)
+
+The shapes don't say how their frames make a movement. For the people and creatures this is in `anim.dat`. It starts with 2,048 offsets of 4 bytes, one for each shape, and 0 means that the shape has no animation. An offset leads to a list of actions, 64 in Ultima VIII and 256 in Crusader, again with 4 bytes each: the offset of the action, or 0. All offsets count from the start of the file.
+
+| Offset in an action | Size | Meaning |
+|---|---|---|
+| 0 | 1 | number of frames |
+| 1 | 1 | flags; 4 means that the action repeats |
+| 2 | 1 | the low 4 bits say how often each frame is repeated; Crusader stores one more. Crusader uses 0x10 as a flag too |
+| 3 | 1 | flags; 0x40 in Crusader means 16 directions |
+| 4 | | the frames for the first direction, then those for the next, and so on: 8 directions, or 16 |
+
+A frame has 6 bytes, and 8 in Crusader:
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 1 | low 8 bits of the frame number in the shape |
+| 1 | 1 | upper bits of the frame number: the low 3 bits here, in Crusader the low 4; the rest are flags |
+| 2 | 1 | step up or down, signed |
+| 3 | 1 | sound |
+| 4 | 1 | step along the direction, signed |
+| 5 | 1 | flags; 2 means on the ground, 0x20 means mirrored |
+| 6 | 2 | more flags, only in Crusader |
+
 ## Open questions and notes
 
 None recorded yet.
@@ -114,4 +138,6 @@ None recorded yet.
 - [`convert_shape_crusader.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/ultima/ultima8/convert/crusader/convert_shape_crusader.cpp)
 - [`flex_file.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/ultima/ultima8/filesys/flex_file.cpp)
 - [`game_data.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/ultima/ultima8/games/game_data.cpp)
+- [`anim_dat.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/ultima/ultima8/gfx/anim_dat.cpp)
+- [`anim_action.h`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/ultima/ultima8/world/actors/anim_action.h)
 - [Ultima VIII internal formats](https://wiki.ultimacodex.com/wiki/Ultima_VIII_internal_formats)
