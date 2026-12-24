@@ -71,7 +71,7 @@ None recorded yet.
 
 ## Related formats
 
-[Dark Forces BM](../d/dark-forces-bm.md) and [Dark Forces WAX sprite](../d/dark-forces-wax.md) are the textures and sprites of the 3D world in Dark Forces.
+[Dark Forces BM](../d/dark-forces-bm.md) and [Dark Forces WAX sprite](../d/dark-forces-wax.md) are the textures and sprites of the 3D world in Dark Forces. The later X-Wing games keep backdrops and explosions as [ACT images](../x/x-wing-act.md), in files of their own or as the part `XACT`.
 
 ## Technical specification
 

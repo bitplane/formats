@@ -113,7 +113,7 @@ Most pieces start with a 4-byte unpacked length. Tiles don't: their length is fi
 
 - The wiki gives 128 and 512 bytes as the size of a plane in the larger tiles. In the game's source these are the sizes of all four planes together.
 - The opening of Keen 4 to 6 has two one-colour pictures in a form of their own: height, width, a place for each row, then turns of black and white lengths, each 2 bytes, with `FFFF` at the end of a row.
-- `VGAGRAPH`, in id Software's Wolfenstein 3-D, was made from the same idea for 256 colours. It isn't covered here.
+- `VGAGRAPH`, in id Software's Wolfenstein 3-D, was made from the same idea for 256 colours. See [its own page](../v/vgagraph.md).
 
 ## Sources
 

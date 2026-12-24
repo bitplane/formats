@@ -8,7 +8,7 @@ mime_types: []
 platforms: []
 developers: ["Protein Data Bank"]
 first_released: "1972"
-date_basis: "sourced: [Wikipedia]({w}/Protein_Data_Bank_(file_format)) gives the year of the invention"
+date_basis: "sourced: [Wikipedia](https://en.wikipedia.org/wiki/Protein_Data_Bank_(file_format)) gives the year of the invention"
 registry_ids:
   just_solve: ""
   pronom: []

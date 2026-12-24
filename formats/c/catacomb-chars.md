@@ -76,7 +76,7 @@ There is no palette; the usual CGA and EGA colours are meant.
 
 ## Open questions and notes
 
-- Pictures of any size, and the letters for the menus, are in other files, `CGAPICS` and `EGAPICS`. These have a header and are not covered here.
+- Pictures of any size, and the letters for the menus, are in other files, `CGAPICS` and `EGAPICS`. See [EGAPICS and CGAPICS graphics](../d/dangerous-dave-egapics.md).
 
 ## Sources
 

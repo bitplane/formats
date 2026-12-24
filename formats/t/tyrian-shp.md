@@ -95,7 +95,7 @@ Nothing is added to either number. Larger ships are put together from four such 
 ## Open questions and notes
 
 - The colour numbers are often changed while drawing: the game replaces the upper half of a pixel to show one sprite in several colours.
-- The ground pieces, in files such as `shapesz.dat`, are stored in another way and aren't covered here.
+- The ground pieces, in files such as `shapesz.dat`, are stored in another way. See [Tyrian map tiles](../t/tyrian-map-tiles.md).
 
 ## Sources
 
