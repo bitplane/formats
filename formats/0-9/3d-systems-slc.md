@@ -1,0 +1,96 @@
+---
+id: 3d-systems-slc
+name: "3D Systems SLC"
+also_known_as: ["SLC", "StereoLithography Contour"]
+kinds: ["vector"]
+extensions: ["slc"]
+mime_types: []
+platforms: []
+developers: ["3D Systems"]
+first_released: "~1994"
+date_basis: "sourced"
+registry_ids:
+  just_solve: ""
+  pronom: []
+  wikidata: []
+  loc: []
+  dexvert: []
+opened_by: "nothing found"
+status: researched
+needs: ["original software"]
+---
+
+# 3D Systems SLC
+
+A solid object cut into thin flat slices, for stereolithography machines. These build an object layer by layer, and each slice is the outline of one layer, drawn in straight lines.
+
+## How to recognise it
+
+The file starts with a header in plain text, with words such as `-SLCVER 2.0` and `-UNIT MM`. It ends with the bytes `0D 0A 1A`. The rest of the file is binary.
+
+## Versions and variants
+
+The description is for version 2.0. No other version was found.
+
+## What opens it
+
+Nothing found yet.
+
+## Documentation
+
+- [Paul Bourke: SLC file format](https://paulbourke.net/dataformats/slc/): the full specification of version 2.0
+
+## Samples
+
+- [Paul Bourke: SLC file format](https://paulbourke.net/dataformats/slc/) links an example, a sliced box
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+STL, the usual format for such machines, describes the surface of the object in triangles. SLC describes it in slices.
+
+## Technical specification
+
+The file has four parts: the header, a reserved part of 256 bytes, a table of layer thicknesses and the slices. Numbers are little-endian; whole numbers and floats have 4 bytes.
+
+### Header
+
+Text of up to 2,048 bytes, ended by `0D 0A 1A`. Each entry is a word with a minus sign in front, and its value.
+
+| Entry | Meaning |
+|---|---|
+| `-SLCVER` | version of the format |
+| `-UNIT` | `INCH` or `MM` |
+| `-TYPE` | `PART`, `SUPPORT` or `WEB`. Outlines may be left open in `WEB` only |
+| `-PACKAGE` | program that made the file, up to 32 bytes |
+| `-EXTENTS` | smallest and largest x, y and z |
+| `-CHORDDEV`, `-ARCRES`, `-SURFTOL` | how closely the lines follow the real curves |
+| `-GAPTOL`, `-MAXGAPFOUND` | largest gap allowed in an outline, and the largest found |
+| `-EXTLWC` | whether the outlines were already moved to allow for the width of the laser's line |
+
+### Table of thicknesses
+
+One byte gives the number of entries. Each has four floats: the height from which it counts, the thickness of the layers, the amount allowed for the width of the line, and a reserved one.
+
+### Slices
+
+| Size | Meaning |
+|---|---|
+| 4 | height of the slice, a float |
+| 4 | number of outlines |
+| | outlines |
+
+An outline is the number of points (4 bytes), the number of gaps (4 bytes) and the points, each with x and y as floats. The last point is the same as the first. The outer edge of the solid runs counter-clockwise and the edge of a hole clockwise. Two equal points one after the other mark a gap.
+
+A slice stands for the object from its own height up to the next slice. The last one is only the height of the top, with `FFFFFFFF` in place of the number of outlines.
+
+## Open questions and notes
+
+None recorded yet.
+
+## Sources
+
+- Date: [Paul Bourke: SLC file format](https://paulbourke.net/dataformats/slc/) ("around 1994")

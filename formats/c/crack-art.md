@@ -58,6 +58,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
+- [CrackArt file format](https://temlib.org/AtariForumWiki/index.php/CrackArt_file_format), AtariForumWiki: the header and every code of the packing
+
 ### More links
 
 - [MultimediaWiki article](http://wiki.multimedia.cx/index.php?title=Crack_Art)
@@ -78,13 +80,36 @@ None recorded yet.
 
 ## Technical specification
 
-From MultimediaWiki and RECOIL. After `CA` come a byte that says if the file is packed (0 or 1) and a byte for the size (0, 1 or 2). Then come 16, 4 or no colours, 2 bytes each, high byte first. In a plain file the 32,000 bytes of the screen follow.
+From the AtariForumWiki's description, checked against RECOIL's source. Numbers of two bytes have the high byte first.
 
-A packed file goes on with a marker byte, a byte that the whole screen is filled with first, and a step of 2 bytes. Runs of the same byte are shortened with the marker. The bytes are not written one after another but a step apart, and start again at the first free place when the end is reached.
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 2 | `CA` |
+| 2 | 1 | 0 not packed, 1 packed |
+| 3 | 1 | screen mode: 0 low, 1 medium, 2 high |
+| 4 | 32, 8 or 0 | 16, 4 or no colours, 2 bytes each |
+| | | the picture |
+
+In a plain file, the 32,000 bytes of the screen follow.
+
+A packed picture starts with 4 bytes: a marker, a fill byte, and a step of 2 bytes. The whole screen is first set to the fill byte. If the step is 0, that is the picture and nothing follows. Otherwise the bytes are not written one after another but a step apart. When the end of the screen is passed, writing goes on at the first place that has not been reached.
+
+A byte that is not the marker stands for itself. After the marker comes a code:
+
+| Code | What follows | Meaning |
+|---|---|---|
+| 0 | count (1 byte), value | the value, count + 1 times |
+| 1 | count (2 bytes), value | the value, count + 1 times |
+| 2 | 0 | end of the picture |
+| 2 | count (2 bytes, the first not 0) | the fill byte, count + 1 times |
+| the marker | nothing | one byte equal to the marker |
+| anything else | value | the value repeated; the code is the count (see below) |
+
+The picture ends at code 2 followed by 0, or when all 32,000 bytes are written.
 
 ## Open questions and notes
 
-None recorded yet.
+The sources differ on the last code in the table. The AtariForumWiki says the value is repeated as many times as the code says. RECOIL repeats it once more than that.
 
 ## Sources
 
@@ -92,3 +117,5 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Crack_Art), CC0
 - [dexvert: `src/format/image/crackArt.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/crackArt.js)
 - [recoil: `recoil.fu` line 13258](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L13258)
+- [recoil: `recoil.fu` line 1833](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L1833), the unpacking
+- [CrackArt file format](https://temlib.org/AtariForumWiki/index.php/CrackArt_file_format), AtariForumWiki

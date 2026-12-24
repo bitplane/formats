@@ -59,6 +59,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Technical Note PT 24: MacPaint Document Format](https://web.archive.org/web/20170323225713/http://idea2ic.com/File_Formats/macpaint.pdf) (archived copy): Apple's description, 1983, revised June 1989
+- [Technical Note PT24](https://leopard-adc.pepas.com/technotes/pt/pt_24.html), dated 1 October 1988, in a copy of Apple's developer library: the header, the packing and the largest possible size, with Pascal examples that read and write a file
 - [CiderPress II notes](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/MacPaint-notes.md)
 - [Macintosh Paint](https://www.fileformat.info/format/macpaint/egff.htm) in the Encyclopedia of Graphics File Formats
 - [Picture format notes](http://www.textfiles.com/programming/FORMATS/pix_fmt.txt), for several formats
@@ -94,11 +95,13 @@ Big-endian.
 | 308 | 204 | not used |
 | 512 | | picture |
 
-Add 128 to each offset if there is a MacBinary header. The picture is 720 rows of 72 bytes, each packed on its own with PackBits. The highest bit is the leftmost pixel, and 1 is black. A file can be at most 53,072 bytes long.
+Add 128 to each offset if there is a MacBinary header. The picture is 720 rows of 72 bytes, each packed on its own with PackBits. The highest bit is the leftmost pixel, and 1 is black. A file can be at most 53,072 bytes long; unpacked, the picture takes 51,840.
+
+The picture is in the file's data fork; the resource fork can be ignored. At 72 pixels to an inch it is 8 by 10 inches. If the version is 0, a reader uses its default patterns and skips the rest of the header. A program that writes the format can fill all 512 bytes with zeros. All 720 rows are always there, blank or not.
 
 ## Open questions and notes
 
-None recorded yet.
+The two copies of Technical Note PT24 have different dates: one says 1983, revised June 1989, the other 1 October 1988.
 
 ## Sources
 
@@ -110,6 +113,7 @@ None recorded yet.
 - [dexvert: `src/format/image/macPaint.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/macPaint.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 261
 - [Technical Note PT 24](https://web.archive.org/web/20170323225713/http://idea2ic.com/File_Formats/macpaint.pdf)
+- [Technical Note PT24](https://leopard-adc.pepas.com/technotes/pt/pt_24.html), copy dated 1 October 1988
 - [CiderPress II: MacPaint notes](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/MacPaint-notes.md)
 - <https://en.wikipedia.org/wiki/MacPaint>
 - [libmwaw: `MWAWDocument.hxx`](https://github.com/deepin-community/libmwaw/blob/master/inc/libmwaw/MWAWDocument.hxx)
