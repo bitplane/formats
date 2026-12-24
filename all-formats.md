@@ -942,7 +942,7 @@
 | <=1993 | [The Lost Vikings and Blackthorne graphics](formats/l/lost-vikings-graphics.md) | dat | raster, game graphics, sprite or bitmap font, catalogue or container | open tool |
 | 1993 | [ThumbsPlus database](formats/t/thumbsplus-database.md) | dat idx tud tux tdb td4 tpdb8 | document, catalogue or container | open tool |
 | 1993 | [TIFF/IT](formats/t/tiff-it.md) | tiff tif | raster | library |
-| 1993 | [Top Draw](formats/t/top-draw.md) | tdr tds | vector | nothing found |
+| 1993 | [Top Draw](formats/t/top-draw.md) | tdr tds | vector | closed program only |
 | <=1993 | [TRIM (Imagemaster)](formats/t/trim-imagemaster.md) | trm | raster | library |
 | 1993 | [Trzmiel](formats/t/trzmiel.md) | cpr | raster | open tool |
 | <=1993 | [TsAGE graphics](formats/t/tsage-graphics.md) | rlb | raster, animation, game graphics, sprite or bitmap font | open tool |
