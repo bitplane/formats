@@ -60,6 +60,7 @@ None recorded yet.
 
 ## Related formats
 
+- [Punto PDC](../p/punto-pdc-embroidery.md): the same ending, an embroidery program's file
 - [SVG](../s/scalable-vector-graphics.md): what the files are made from
 
 ## Technical specification

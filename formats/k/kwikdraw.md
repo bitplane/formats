@@ -64,7 +64,7 @@ KwikDraw itself; it writes the format.
 
 ## Related formats
 
-None known.
+- [Pulse PXF](../p/pulse-pxf-embroidery.md): an embroidery format that also has the ending `.kwk`; not related
 
 ## Technical specification
 

@@ -59,6 +59,7 @@ None recorded yet.
 
 ## Related formats
 
+- [GiS BasePac](../g/gis-basepac-embroidery.md): an embroidery format with the ending `.gis`; not related
 - [ERDAS Imagine IMG](../e/erdas-imagine-img.md): seems to have replaced it
 
 ## Technical specification

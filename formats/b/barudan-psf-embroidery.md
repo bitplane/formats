@@ -26,7 +26,7 @@ A pattern for a Barudan embroidery machine. Embird's list of formats is the only
 
 ## How to recognise it
 
-Only the ending is known, and it is shared. A [Spanish table of formats](https://mibordadora.blogspot.com/2021/04/formatos-de-archivo-para-maquinas-de.html) gives `.psf` to Pulse's Tajima DG/ML instead, for stitches only.
+Only the ending is known, and it is shared. A [Spanish table of formats](https://mibordadora.blogspot.com/2021/04/formatos-de-archivo-para-maquinas-de.html) gives `.psf` to Pulse's [Tajima DG/ML](../p/pulse-pxf-embroidery.md) instead, for stitches only.
 
 ## Versions and variants
 

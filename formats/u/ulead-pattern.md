@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Modaris pattern symbol](../m/modaris-pattern-symbol.md): the same ending, not related
 
 ## Technical specification
 

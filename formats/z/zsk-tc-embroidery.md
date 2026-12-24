@@ -65,6 +65,7 @@ None recorded yet.
 
 ## Related formats
 
+- [GiS BasePac](../g/gis-basepac-embroidery.md): the design that ZSK's program makes this file from
 - [ZSK USA embroidery](../z/zsk-usa-embroidery.md): another ZSK file, with the same bits in its records
 
 ## Technical specification

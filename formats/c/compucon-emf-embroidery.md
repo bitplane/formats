@@ -56,6 +56,7 @@ None recorded yet.
 
 ## Related formats
 
+- Compucon REF: a [Spanish table](https://mibordadora.blogspot.com/2021/04/formatos-de-archivo-para-maquinas-de.html) lists `.ref` as another working file of Compucon's embroidery system. Nothing else was found about it.
 - [Enhanced Metafile](../e/enhanced-metafile.md): the same ending, another format.
 
 ## Technical specification

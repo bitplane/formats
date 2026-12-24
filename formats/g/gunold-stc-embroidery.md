@@ -56,6 +56,7 @@ None found.
 
 ## Related formats
 
+- [APS-Ethos ISI and STC](../a/aps-ethos-isi-embroidery.md): the same ending, another program
 - [Gunold PCH](../g/gunold-pch-embroidery.md): the design file, with outlines instead of stitches
 
 ## Technical specification

@@ -1,6 +1,6 @@
 # All formats
 
-2202 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+2211 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -1970,6 +1970,7 @@
 |  | [Anime Game System CG](formats/a/anime-game-system-cg.md) | cg | raster, animation | open tool |
 |  | [Ankh GPD and MSK](formats/a/ankh-gpd.md) | gpd msk | raster | open tool |
 |  | [Aoi AGF](formats/a/aoi-agf.md) | agf | raster | open tool |
+|  | [APS-Ethos ISI and STC embroidery](formats/a/aps-ethos-isi-embroidery.md) | isi stc | vector | closed program only |
 |  | [Art and Stitch design (ANS)](formats/a/art-and-stitch-ans.md) | ans | vector | closed program only |
 |  | [Artdink AGI](formats/a/artdink-agi.md) | agi | raster | open tool |
 |  | [Artdink FAC](formats/a/artdink-fac.md) | fac | raster | open tool |
@@ -2063,6 +2064,8 @@
 |  | [FVQC](formats/f/fvqc.md) |  | raster | nothing found |
 |  | [FXG bitmap ("FXG01")](formats/f/fxg-bitmap.md) | fxg | game graphics, sprite or bitmap font | nothing found |
 |  | [Garudan SSP sewing pattern](formats/g/garudan-ssp-sewing.md) | ssp | vector | closed program only |
+|  | [GiS BasePac embroidery](formats/g/gis-basepac-embroidery.md) | gis | vector | closed program only |
+|  | [GMI ELA embroidery](formats/g/gmi-ela-embroidery.md) | ela | vector | closed program only |
 |  | [GNU plotutils metafile](formats/g/gnu-plotutils-metafile.md) |  | vector | open tool |
 |  | [Gold Thread embroidery](formats/g/gold-thread-gt-embroidery.md) | gt | vector | open tool |
 |  | [Grace Pattern File (GPF)](formats/g/grace-pattern-file.md) | gpf | vector | closed program only |
@@ -2098,6 +2101,7 @@
 |  | [Kniterate machine file (KC)](formats/k/kniterate-kc.md) | kc | vector | open tool |
 |  | [Knitout (K)](formats/k/knitout.md) | k | vector | open tool |
 |  | [KOMPAS-3D model](formats/k/kompas-3d-model.md) | m3d a3d | 3D model or scene | open tool |
+|  | [Komtekst CEM embroidery](formats/k/komtekst-cem-embroidery.md) | cem | vector | closed program only |
 |  | [KrisCards card or template](formats/k/kriscards-card.md) | krs | raster | nothing found |
 |  | [Laesser MST embroidery](formats/l/laesser-mst-embroidery.md) | mst | vector | closed program only |
 |  | [LBG picture (PlayStation 2)](formats/p/playstation-2-lbg.md) | lbg spc | raster | open tool |
@@ -2107,7 +2111,9 @@
 |  | [MegaPaint bitmap (Amiga)](formats/m/megapaint-bitmap-amiga.md) | mpb | raster | nothing found |
 |  | [Melco EXP embroidery](formats/m/melco-exp-embroidery.md) | exp | vector | open tool |
 |  | [Melco OFM project](formats/m/melco-ofm-embroidery.md) | ofm | vector | open tool |
+|  | [Microsoft ICE stitch project](formats/m/microsoft-ice-spj.md) | spj | document, catalogue or container | closed program only |
 |  | [Mitsubishi MIT embroidery](formats/m/mitsubishi-mit-embroidery.md) | mit | vector | open tool |
+|  | [Modaris pattern symbol](formats/m/modaris-pattern-symbol.md) | pst | vector | closed program only |
 |  | [mySewnet Cross Stitcher design (KRZ)](formats/m/mysewnet-cross-stitcher-krz.md) | krz | vector | closed program only |
 |  | [mySewnet Digitizing EDO design](formats/m/mysewnet-edo-embroidery.md) | edo | vector, raster | closed program only |
 |  | [NekoNyan sliced PNG](formats/n/nekonyan-png.md) | png | raster | open tool |
@@ -2141,6 +2147,8 @@
 |  | [Pro-Stitcher quilting files (HQF, HQV, HQA)](formats/p/pro-stitcher-hqf.md) | hqf hqv hqa | vector | closed program only |
 |  | [Proel PUM, PMU and ARC embroidery](formats/p/proel-embroidery.md) | pum pmu arc | vector | closed program only |
 |  | [ProWeave draft (WRK)](formats/p/proweave-draft.md) | wrk | vector | open tool |
+|  | [Pulse PXF embroidery](formats/p/pulse-pxf-embroidery.md) | pxf pof ped kwk psf | vector | closed program only |
+|  | [Punto PDC embroidery](formats/p/punto-pdc-embroidery.md) | pdc | vector | closed program only |
 |  | [QDATA quilting file](formats/q/qdata-quilting-file.md) | qdata | vector | closed program only |
 |  | [qdEngine animation (QDA)](formats/q/qd-engine-qda.md) | qda | raster, animation, game graphics, sprite or bitmap font | open tool |
 |  | [QuiltDesign Creator outline (4QB)](formats/q/quiltdesign-creator-4qb.md) | 4qb | vector | closed program only |
@@ -2198,6 +2206,7 @@
 |  | [Wilcom T01 embroidery](formats/w/wilcom-t01-embroidery.md) | t01 | vector | open tool |
 |  | [Wilcom T09 embroidery](formats/w/wilcom-t09-embroidery.md) | t09 | vector | open tool |
 |  | [Wilcom tape codes (T03, T04, T05, T10, T15)](formats/w/wilcom-tape-codes.md) | t03 t04 t05 t10 t15 | vector | closed program only |
+|  | [Wings NGS and MLS embroidery](formats/w/wings-ngs-mls-embroidery.md) | ngs mls | vector | closed program only |
 |  | [XSPro thread palette (RNG)](formats/x/xspro-thread-palette.md) | rng | document, catalogue or container | open tool |
 |  | [XY quilting path](formats/x/xy-quilting-path.md) | xy | vector | closed program only |
 |  | [Yarn curves (YARNS)](formats/y/yarns-yarn-curves.md) | yarns | 3D model or scene | open tool |
@@ -2484,6 +2493,7 @@
 - CDU: see [CDU-Paint](formats/c/cdu-paint.md)
 - CEG: see [Continuous Edge Graphic (CEG)](formats/c/continuous-edge-graphic.md)
 - CEL: see [Hades Challenge pictures (POD, CEL)](formats/h/hades-challenge-pod.md)
+- CEM: see [Komtekst CEM embroidery](formats/k/komtekst-cem-embroidery.md)
 - CFLI: see [C64 CFLI Designer](formats/c/c64-cfli-designer.md)
 - CFT: see [CFAST Disney Animation Studio](formats/c/cfast-disney-animation-studio.md)
 - CG1: see [Infocom picture file (MG1, EG1, CG1)](formats/i/infocom-mg1.md)
@@ -2675,6 +2685,7 @@
 - EGA Paint: see [ColoRIX](formats/c/colorix.md)
 - EGA graphics library: see [id Software graphics file (EGAGRAPH)](formats/e/egagraph.md)
 - EGATILES.DD2: see [Dangerous Dave 2 graphics (.DD2)](formats/d/dangerous-dave-2-graphics.md)
+- ELA: see [GMI ELA embroidery](formats/g/gmi-ela-embroidery.md)
 - EMB: see [Wilcom EMB embroidery](formats/w/wilcom-emb-embroidery.md)
 - EMBPAL: see [Embroiderly project (EMBPROJ, EMBPAL)](formats/e/embroiderly-project.md)
 - EMBPROJ: see [Embroiderly project (EMBPROJ, EMBPAL)](formats/e/embroiderly-project.md)
@@ -2759,6 +2770,7 @@
 - GFX Data File: see [Caiman graphics](formats/c/caiman-graphics.md)
 - GFX1.GFX: see [Micro Machines graphics](formats/m/micro-machines-graphics.md)
 - GFX_PIC: see [Raptor pictures](formats/r/raptor-pic.md)
+- GIS: see [GiS BasePac embroidery](formats/g/gis-basepac-embroidery.md)
 - GKSM: see [GKS metafile](formats/g/gks-metafile.md)
 - GL3: see [Alice Soft GL3 and GM3](formats/a/alice-soft-gl3.md)
 - GM: see [Autologic GM / GM2 / GM4](formats/a/autologic-gm-gm2-gm4.md)
@@ -2782,6 +2794,7 @@
 - GWD: see [AdvSys3 GWD](formats/a/advsys3-gwd.md)
 - Game Adaptation Language picture: see [Sierra GAL picture](formats/s/sierra-gal-picture.md)
 - GemMaster: see [Yongnam YNG rhinestone design](formats/y/yongnam-yng-rhinestone.md)
+- GiS Daten: see [GiS BasePac embroidery](formats/g/gis-basepac-embroidery.md)
 - Gods sprite sheets: see [Gods pictures (packed PI1)](formats/g/gods-pi1.md)
 - Gods tile sheets: see [Gods pictures (packed PI1)](formats/g/gods-pi1.md)
 - Goovie: see [Kai's Power Goo](formats/k/kai-s-power-goo.md)
@@ -2869,6 +2882,7 @@
 - IQP: see [IntelliQuilter quilting path (IQP)](formats/i/intelliquilter-iqp.md)
 - IRIS: see [Vaisala IRIS weather radar](formats/v/vaisala-iris-weather-radar.md)
 - IRIS PIC: see [WinMiPS](formats/w/winmips.md)
+- ISI: see [APS-Ethos ISI and STC embroidery](formats/a/aps-ethos-isi-embroidery.md)
 - ISO 8632: see [CGM](formats/c/cgm.md)
 - ISO/IEC 11544: see [JBIG](formats/j/jbig.md)
 - ISO/IEC 14492: see [JBIG2](formats/j/jbig2.md)
@@ -2886,6 +2900,7 @@
 - ITU-T T.840: see [JPEG AI](formats/j/jpeg-ai.md)
 - ITU-T T.87: see [JPEG-LS](formats/j/jpeg-ls.md)
 - IconCache.db: see [Windows IconCache DB](formats/w/windows-iconcache-db.md)
+- Image Composite Editor project: see [Microsoft ICE stitch project](formats/m/microsoft-ice-spj.md)
 - Image Exchange Format: see [TIFF](formats/t/tiff.md)
 - Imagemaster catalog: see [Imagemaster catalogue entry](formats/i/imagemaster-catalogue.md)
 - Imaris: see [Bitplane Imaris IMS](formats/b/bitplane-imaris-ims.md)
@@ -2953,6 +2968,7 @@
 - KRZ: see [mySewnet Cross Stitcher design (KRZ)](formats/m/mysewnet-cross-stitcher-krz.md)
 - KSM: see [Pfaff KSM embroidery](formats/p/pfaff-ksm-embroidery.md)
 - KTX 2.0: see [KTX2](formats/k/ktx2.md)
+- KWK: see [Pulse PXF embroidery](formats/p/pulse-pxf-embroidery.md)
 - Kai's Power Tools: see [MetaTools composite file (CCmF)](formats/m/metatools-composite-file.md)
 - KevinAguilar animation: see [Toonstruck graphics](formats/t/toonstruck-graphics.md)
 - Keyhole Markup Language: see [KML ground overlay (KMZ)](formats/k/kml-ground-overlay.md)
@@ -3033,6 +3049,7 @@
 - MJD: see [Time & Space MJD embroidery](formats/t/time-and-space-mjd-embroidery.md)
 - MJPEG over HTTP: see [Multipart JPEG](formats/m/multipart-jpeg.md)
 - ML1: see [Mapletown Network](formats/m/mapletown-network.md)
+- MLS: see [Wings NGS and MLS embroidery](formats/w/wings-ngs-mls-embroidery.md)
 - MMO: see [elf AI5WIN MMO](formats/e/elf-mmo.md)
 - MMR: see [CCITT Group 4](formats/c/ccitt-group-4.md)
 - MPAL resource: see [Tony Tough graphics](formats/t/tony-tough-graphics.md)
@@ -3107,6 +3124,7 @@
 - NFT: see [Nitrogen Fingers Text](formats/n/nitrogen-fingers-text.md)
 - NGF: see [Ninell graphic](formats/n/ninell-graphic.md)
 - NGG: see [Nokia Group Graphic](formats/n/nokia-group-graphic.md)
+- NGS: see [Wings NGS and MLS embroidery](formats/w/wings-ngs-mls-embroidery.md)
 - NIA: see [Naïve Image Formats](formats/n/na-ve-image-formats.md)
 - NIE: see [Naïve Image Formats](formats/n/na-ve-image-formats.md)
 - NII: see [Naïve Image Formats](formats/n/na-ve-image-formats.md)
@@ -3205,13 +3223,16 @@
 - PCS: see [Pfaff PC-Designer embroidery](formats/p/pfaff-pc-designer-embroidery.md)
 - PCStitch PAT: see [PCStitch pattern (PAT)](formats/p/pcstitch-pattern.md)
 - PDC: see [Pebble Draw Command](formats/p/pebble-draw-command.md)
+- PDC: see [Punto PDC embroidery](formats/p/punto-pdc-embroidery.md)
 - PDCI: see [Pebble Draw Command](formats/p/pebble-draw-command.md)
 - PDCS: see [Pebble Draw Command](formats/p/pebble-draw-command.md)
 - PDI: see [Playdate compiled image](formats/p/playdate-compiled-image.md)
+- PDOC: see [Punto PDC embroidery](formats/p/punto-pdc-embroidery.md)
 - PDS3: see [PDS](formats/p/pds.md)
 - PDT: see [Playdate compiled image](formats/p/playdate-compiled-image.md)
 - PDT/5: see [UK2 engine image](formats/u/uk2-engine-image.md)
 - PE2: see [Hopkins FBI graphics](formats/h/hopkins-fbi-graphics.md)
+- PED: see [Pulse PXF embroidery](formats/p/pulse-pxf-embroidery.md)
 - PEF: see [Brother BFN and PEF embroidery fonts](formats/b/brother-bfn-embroidery-font.md)
 - PEL: see [Brother PEL and PEM Design Center files](formats/b/brother-pel-pem-design-center.md)
 - PEM: see [Brother PEL and PEM Design Center files](formats/b/brother-pel-pem-design-center.md)
@@ -3252,6 +3273,7 @@
 - PNM: see [PBM / PGM / PPM (Netpbm)](formats/p/pbm-pgm-ppm.md)
 - POD: see [Hades Challenge pictures (POD, CEL)](formats/h/hades-challenge-pod.md)
 - POEM: see [Singer CSD embroidery](formats/s/singer-csd-embroidery.md)
+- POF: see [Pulse PXF embroidery](formats/p/pulse-pxf-embroidery.md)
 - PPIC: see [MacVenture graphics (PPIC)](formats/m/macventure-graphics.md)
 - PPP: see [Paintpro (DOS)](formats/p/paintpro-dos.md)
 - PRC: see [Cinématique pictures (Future Wars, Operation Stealth)](formats/c/cinematique-graphics.md)
@@ -3262,6 +3284,7 @@
 - PSF: see [Barudan PSF embroidery](formats/b/barudan-psf-embroidery.md)
 - PSFB: see [Populous: The Beginning sprite bank (PSFB)](formats/p/populous-beginning-psfb.md)
 - PSP mask, frame, pattern and texture: see [PaintShop Pro](formats/p/paintshop-pro.md)
+- PST: see [Modaris pattern symbol](formats/m/modaris-pattern-symbol.md)
 - PTN: see [Janome PTN embroidery](formats/j/janome-ptn-embroidery.md)
 - PUM: see [Proel PUM, PMU and ARC embroidery](formats/p/proel-embroidery.md)
 - PVR: see [PowerVR texture](formats/p/powervr-texture.md)
@@ -3269,6 +3292,7 @@
 - PXAN: see [Beam Software SIFF image](formats/b/beam-software-siff-image.md)
 - PXD: see [Pixelmator Pro document](formats/p/pixelmator-pro.md)
 - PXD: see [Pixlr document](formats/p/pixlr-document.md)
+- PXF: see [Pulse PXF embroidery](formats/p/pulse-pxf-embroidery.md)
 - PXTRA: see [Gods pictures (packed PI1)](formats/g/gods-pi1.md)
 - PXZ: see [Pixlr document](formats/p/pixlr-document.md)
 - Pac.Pic.: see [AMOS Picture Bank](formats/a/amos-picture-bank.md)
@@ -3405,6 +3429,7 @@
 - SPEF: see [Stoll CREATE files (SDPF, SPF and others)](formats/s/stoll-create-files.md)
 - SPF: see [Stoll CREATE files (SDPF, SPF and others)](formats/s/stoll-create-files.md)
 - SPFM1: see [Stoll CREATE files (SDPF, SPF and others)](formats/s/stoll-create-files.md)
+- SPJ: see [Microsoft ICE stitch project](formats/m/microsoft-ice-spj.md)
 - SPK: see [StarCraft star background](formats/s/starcraft-star-background.md)
 - SPL: see [Cinématique pictures (Future Wars, Operation Stealth)](formats/c/cinematique-graphics.md)
 - SPR: see [Atari 8-bit SprEd](formats/a/atari-8-bit-spred.md)
@@ -3428,6 +3453,7 @@
 - SST: see [AVHRR SST image](formats/a/avhrr-sst-image.md)
 - SS_SIF: see [ArtMaster88](formats/a/artmaster88.md)
 - STATUS: see [God of Thunder tiles](formats/g/god-of-thunder-tiles.md)
+- STC: see [APS-Ethos ISI and STC embroidery](formats/a/aps-ethos-isi-embroidery.md)
 - STC: see [Gunold STC embroidery](formats/g/gunold-stc-embroidery.md)
 - STICH: see [STICH embroidery file](formats/s/stich-embroidery.md)
 - STK: see [MetaMorph Stack](formats/m/metamorph-stack.md)
@@ -3510,6 +3536,7 @@
 - TZF: see [tarz-text embroidery font (TZF)](formats/t/tarz-text-embroidery-font.md)
 - Tajima (Barudan): see [Barudan DSB embroidery](formats/b/barudan-dsb-embroidery.md)
 - Tajima Binary Format: see [Tajima TBF embroidery](formats/t/tajima-tbf-embroidery.md)
+- Tajima DG/ML design: see [Pulse PXF embroidery](formats/p/pulse-pxf-embroidery.md)
 - Tajima DSZ: see [DSZ embroidery](formats/d/dsz-embroidery.md)
 - Teen Agent graphics: see [Teenagent graphics](formats/t/teenagent-graphics.md)
 - Texture Dictionary: see [RenderWare TXD](formats/r/renderware-txd.md)
@@ -3618,6 +3645,8 @@
 - Windows Draw Drawing: see [Micrografx Draw](formats/m/micrografx-draw.md)
 - Windows Media Photo: see [JPEG XR](formats/j/jpeg-xr.md)
 - Windows cursor: see [CUR](formats/c/cur.md)
+- Wings 2000 design: see [Wings NGS and MLS embroidery](formats/w/wings-ngs-mls-embroidery.md)
+- Wings XP design: see [Wings NGS and MLS embroidery](formats/w/wings-ngs-mls-embroidery.md)
 - Wireless Bitmap: see [WBMP](formats/w/wbmp.md)
 - Worlds of Ultima graphics: see [Ultima VI graphics](formats/u/ultima-6-graphics.md)
 - Wrath of Bill Atkinson: see [WOBA](formats/w/woba.md)
