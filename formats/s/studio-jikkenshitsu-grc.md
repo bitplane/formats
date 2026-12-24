@@ -64,7 +64,7 @@ Numbers have the low byte first.
 | Offset | Size | Meaning |
 |---|---|---|
 | 0x00 | 1 | bits per pixel: 8 |
-| 0x01 | 1 | 0x80 = everything after the header is encrypted |
+| 0x01 | 1 | 0x80 = everything from 0x20 on is encrypted, in the way of [DAT](../s/studio-jikkenshitsu-dat.md) |
 | 0x02 | 2 | 0 |
 | 0x04 | 2 | width |
 | 0x06 | 2 | height |
@@ -74,7 +74,7 @@ Numbers have the low byte first.
 | 0x20 | 1,024 | palette: blue, green, red, unused |
 | 0x420 | 1 per row | the kind of each row: 0 to 3 |
 
-The control bits have two bits for each pixel, the highest bits of a byte first. 0 means that the next pixel byte is taken. 1 to 3 mean a copy of a neighbour, which depends on the kind of the row:
+The control bits have two bits for each pixel, the highest bits of a byte first. A row has width / 4 bytes of them; GARbro's reader works only for widths that are a multiple of 4. 0 means that the next pixel byte is taken. 1 to 3 mean a copy of a neighbour, which depends on the kind of the row:
 
 | Kind | 1 | 2 | 3 |
 |---|---|---|---|

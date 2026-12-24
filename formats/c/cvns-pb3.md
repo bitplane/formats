@@ -92,20 +92,22 @@ Numbers are little-endian. Bytes 8 to 0x33 are scrambled. The key is the last 47
 | 0x1E | 2 | width |
 | 0x20 | 2 | height |
 | 0x22 | 2 | bits per pixel, 24 or 32 |
-| 0x2C | 4 | place of the first part (flags, or alpha) |
-| 0x30 | 4 | place of the second part (data) |
+| 0x2C | 4 | place of the first part (flags, or alpha); types 6 and 8: length of the flags |
+| 0x30 | 4 | place of the second part (data); types 6 and 8: length of the data |
+
+Places count from the start of the file. In types 6 and 8 the data stand right behind the flags.
 
 The packing is the LZSS of [PB2](../c/cvns-pb2.md): a window of 2,048 bytes, with flags and data in separate parts.
 
-**Type 1.** Like type 2 of PB2, with blocks of 16 × 16 pixels.
+**Type 1.** Like type 2 of PB2, with blocks of 16 × 16 pixels. The channels stand in the order blue, green, red, alpha. At the first place stands the length of the part of each channel (4 bytes each), then the parts. A part has the length of a mask, the length of a list of single values and the length of the pixels after unpacking (4 bytes each), then the mask, the list and the flags. At the second place stand the lengths of the packed data of each channel (4 bytes each), then the data. The mask has one bit for each block, the highest bit of a byte first: 1 = one byte from the list fills the block, 0 = the pixels come from the unpacked data, row by row inside the block. Blocks at the right and bottom edge are cut off. Each channel starts with a fresh window.
 
 **Types 2 and 3.** A JBP1 picture starts at 0x34. With 32 bits, alpha stands at the first place: a byte of alpha, and after 0 and 255 a byte with the number of pixels.
 
 **Type 5.** At 0x34 are four pairs of places, for flags and data of blue, green, red and alpha, counted from 0x54. Every byte is the difference from the one before, through the whole plane.
 
-**Type 7.** One packed stream of blue, green, red, alpha.
+**Type 7.** One packed stream of blue, green, red, alpha. In CrySirror the places of flags and data stand at 0x34 and 0x38, counted from 0x3C.
 
-**Types 6 and 8.** At 0x34 stands the name of the other picture without ending, 32 bytes, XORed with 16 bytes that are the same in all files (they stand in the source). The unpacked stream has a mask with one bit for each block of 8 × 8 pixels, then the pixels of the blocks whose bit is 0. The other blocks come from the other picture.
+**Types 6 and 8.** At 0x34 stands the name of the other picture without ending, 32 bytes, XORed with 16 bytes that are the same in all files (they stand in the source). The unpacked stream has the length of a mask and the length of the pixels (4 bytes each), the mask with one bit for each block of 8 × 8 pixels, the highest bit of a byte first, then the pixels (blue, green, red, alpha) of the blocks whose bit is 0, block by block. Blocks at the edges are cut off. The other blocks come from the other picture.
 
 **JBP1.**
 
@@ -119,7 +121,23 @@ The packing is the LZSS of [PB2](../c/cvns-pb2.md): a window of 2,048 bytes, wit
 | 0x1C | 4 | size of the coded DC values |
 | 0x20 | 4 | size of the coded AC values |
 
-At the place of the tables stand 16 frequencies of 32 bits for the DC values, 16 for the AC values, and 16 bytes used to read the runs. The Huffman codes are built from the frequencies. Then come two quantisation tables of 64 bytes, for brightness and colour, and the two streams of bits, read from the lowest bit. As in JPEG, blocks of 8 × 8 go through a cosine transform, and colour is stored at half the size.
+At the place of the tables stand 16 frequencies of 32 bits for the DC values, 16 for the AC values, and 16 bytes used to read the runs. Then come two quantisation tables of 64 bytes, for brightness and colour, and the two streams of bits, read from the lowest bit.
+
+*Huffman codes.* There are 16 symbols, 0 to 15. Again and again the two smallest frequencies are joined; of equal ones the one that stands first in the list is taken first. The smallest becomes branch 0, the second branch 1. The sum goes to the end of the list as a new entry. The last entry is the root.
+
+*Blocks.* The readers fill the size up to a multiple of 8 × 8, 16 × 16 or 32 × 16 for the layouts 0, 1 and 2, but decode all of them as groups of 16 × 16. CrySirror has only met layout 1. For each group of 16 × 16 pixels there are six blocks of 8 × 8: four for brightness (left and right above, left and right below), then Cb and Cr at half the size.
+
+*Numbers.* A number with *n* bits has its highest bit first. If it is below 2^(n-1), 2^n - 1 is taken away from it, as in JPEG.
+
+*DC values.* They stand first, for all blocks of the picture. A symbol gives the number of bits, and the number is the difference from the DC value just before. There is only one such chain for brightness and colour together.
+
+*AC values.* Block by block, starting after the DC value and going in the zigzag order of JPEG:
+
+- Symbol 15 ends the block.
+- Symbol 0 skips places: the 1 bits up to the next 0 bit are counted, and the byte with this number in the table of 16 bytes, plus 1, says how many.
+- Any other symbol is the number of bits of the next value.
+
+The quantisation tables stand row by row, not in zigzag order. After multiplying comes the inverse cosine transform of JPEG; then 128 is added to brightness, and the usual colours of JPEG are made. The top row comes first.
 
 ## Open questions and notes
 

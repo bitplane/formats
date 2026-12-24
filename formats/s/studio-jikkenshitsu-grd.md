@@ -65,7 +65,7 @@ Numbers have the low byte first.
 |---|---|---|
 | 0x00 | 4 | `GRD ` |
 | 0x04 | 1 | bits per pixel: 8 or 24 |
-| 0x05 | 1 | 0x80 = the pixels are encrypted; a key is needed |
+| 0x05 | 1 | 0x80 = the packed pixels are encrypted, in the way of [DAT](../s/studio-jikkenshitsu-dat.md); a key is needed |
 | 0x06 | 2 | width |
 | 0x08 | 2 | height |
 | 0x0A | 2 | not known |

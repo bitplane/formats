@@ -83,8 +83,11 @@ A row is a list of pairs, until it is full:
 2. One byte: the number of pixels that follow. 0 means that the number follows in 2 bytes.
 3. The pixels, one byte each. Add 0x57 to each, and keep the lower 8 bits.
 
+If the skipped pixels fill the row, no second number follows.
+
 ## Open questions and notes
 
+- The reader doesn't move its place in the picture on when it skips clear pixels, only its count of the pixels left. Pixels after a gap then land too far left. This looks like a slip in the reader.
 - Nothing in the source says why 0x57 is added, or whether the values are grey or alpha.
 - A search of public code found only ports of this reader.
 

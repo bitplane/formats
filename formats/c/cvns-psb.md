@@ -70,9 +70,22 @@ Numbers are little-endian. Bytes 4 to 0x13 are scrambled with the last 19 bytes 
 | 16 | 2 | height |
 | 18 | 2 | bits per pixel, 24 or 32 |
 
-**Method 2.** Each channel is a packed plane in which every byte is the difference from the one before.
+The channels stand in the order blue, green, red, alpha, each with its top row first. Every channel starts with a fresh window.
 
-**Method 3.** Each channel is cut into blocks of 8 × 8 pixels; blocks of a single value are stored as one byte, the others are packed.
+**Method 2.** Each channel is a packed plane in which every byte is the difference from the one before, through the whole plane; the first one starts from 0. At the place of the tables stand the lengths of the flags of each channel (4 bytes each), then the flags. Right behind them come the lengths of the data of each channel (4 bytes each), then the data. The reader doesn't use the place of the data here.
+
+**Method 3.** Each channel is cut into blocks of 8 × 8 pixels, row by row; at the right and bottom edge they are cut off. At the place of the tables stands the length of the part of each channel (4 bytes each), then the parts:
+
+| Size | Meaning |
+|---|---|
+| 4 | length of the mask |
+| 4 | length of the list of single values |
+| 4 | length of the pixels after unpacking |
+| | the mask: one bit for each block, the highest bit of a byte first |
+| | the list |
+| | the flags of the packing |
+
+At the place of the data stand the lengths of the packed data of each channel (4 bytes each), then the data. A mask bit of 1 means that one byte of the list fills the block. With 0 the pixels of the block come from the unpacked data, row by row inside the block.
 
 The packing is LZSS with a window of 4,096 bytes, filled with zeroes, with writing started at 0xFEE, and with the flags apart from the data. Flags are read from the highest bit; 1 is a copy, a 16-bit number with the place in the upper 12 bits and the length less 3 in the lower 4.
 

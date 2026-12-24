@@ -104,7 +104,7 @@ Packed data hold one channel after the other, in the order given above.
 
 **Runs:** each channel starts with its packed size (4 bytes). Then comes a signed byte n. If n is 0 or more, n + 1 plain bytes follow. If n is below 0, the next byte is repeated 1 - n times.
 
-**LZ:** each channel starts with a marker byte and a size (4 bytes) that counts these five bytes too. Any byte that isn't the marker is plain. The marker twice is one plain byte with the value of the marker. Else the marker is followed by a distance, from which 1 is taken if it is larger than the marker, and by a length: a copy from the channel itself. Distance 1 is the byte just before. At the end each byte is added to the one before it in the channel.
+**LZ:** each channel starts with a marker byte and a size (4 bytes) that counts these five bytes too. Any byte that isn't the marker is plain. The marker twice is one plain byte with the value of the marker. Else the marker is followed by a distance (1 byte), from which 1 is taken if it is larger than the marker, and by a length (1 byte): a copy of so many bytes from the channel itself. Distance 1 is the byte just before. At the end each byte is added to the one before it in the channel.
 
 **`BSS-Composition`:** a header of 32 bytes, with the number of pictures at 0x11, the unpacked size at 0x12, the width at 0x16 and the height at 0x18. Then the pictures follow, each a complete file with its own header, whose places count from its own start.
 

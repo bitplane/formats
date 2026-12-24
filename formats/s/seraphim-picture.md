@@ -97,7 +97,7 @@ Colour data is packed as a list of commands. The first byte, seen as bits:
 | `1110dddd` | low byte of d, 1 byte n | copy n + 1 bytes from d + 1 bytes back |
 | `1111....` | | not allowed |
 
-CB and the alpha channel of CT use the same list with two changes. `110ssnnn` writes a group of 2, 4, 8 or 16 bytes and repeats it n + 1 times; and both `1110` and the rest of `111` copy n + 1 bytes from d + 1 bytes back. No separate window is used: distances count back from the place being written.
+CB and the alpha channel of CT use the same list with two changes. `110ssnnn` writes a group of 2, 4, 8 or 16 bytes and repeats it n + 1 times; and `1110` copies n + 1 bytes from d + 1 bytes back, as above. `1111` isn't allowed here either. No separate window is used: distances count back from the place being written.
 
 In CT the alpha data starts at 0x14 plus the length at 0x0C; the four bytes before it aren't explained. Its values go from 0 to 100, where 0 is solid and 100 is clear: alpha = 255 - value x 255 / 100.
 

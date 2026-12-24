@@ -44,7 +44,7 @@ The file starts with `BM`, like a [BMP](../b/bmp.md) file. It is ABM if the sign
 | Program | What it does |
 |---|---|
 | [GARbro](https://github.com/crskycode/GARbro) | shows all kinds; the frames of kinds 1 and 2 are read as an archive |
-| [arc_unpacker](https://github.com/vn-tools/arc_unpacker) | turns the kinds into PNG |
+| [arc_unpacker](https://github.com/vn-tools/arc_unpacker) | turns the kinds -8 and 32 into PNG |
 | [abm2bmp](https://web.archive.org/web/2012id_/http://asmodean.reverse.net/pages/exaos.html) by asmodean | turns 32-bit files into BMP; came with its source, December 2006 |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -93,7 +93,7 @@ The 8-bit kinds have 256 colours at 0x36, four bytes each: blue, green, red, unu
 
 The count is in bytes of colour, not in pixels: a run of 30 is ten pixels. There is no window and no copying from earlier data, except in the frames of kind 1.
 
-Alpha isn't stored as a fourth byte. It comes from the control byte: a skipped pixel has 0, a pixel from a plain run has 255, and for a single byte the control byte is the alpha value. In 32-bit files the same value therefore stands three times, before blue, before green and before red. With 24 bits GARbro doesn't use the control byte as alpha. With -8 it does, and arc_unpacker doesn't.
+Alpha isn't stored as a fourth byte. It comes from the control byte: a skipped pixel has 0, a pixel from a plain run has 255, and for a single byte the control byte is the alpha value. In 32-bit files the same value therefore stands three times, before blue, before green and before red. GARbro takes the one before red. With 24 bits GARbro doesn't use the control byte as alpha. With -8 it does, and arc_unpacker doesn't.
 
 **Frames.** Kinds 1 and 2 have the number of frames at 0x3A (2 bytes) and a list of their starts from 0x42 on (4 bytes each).
 

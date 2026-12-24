@@ -71,7 +71,7 @@ Numbers have the low byte first.
 - **Bit 0:** one byte of the file. The next byte is combined with the last byte made in this way by exclusive or. The first time it is combined with 0x7F.
 - **Bit 1:** a copy. A number of two bytes is read, and the lower 16 bits of what is left of the control word (after the bit was shifted out) are added to it; anything above 16 bits is dropped. The upper four bits are the length and the lower twelve the distance. The length has 2 added, and the distance 1, so 0 is the byte just before.
 
-If the four bits of the length are 0, a further byte is read. The value of the plain byte before the last one is added to it, keeping 8 bits. If the sum is 0, the data ends. If not, the length is this sum plus 15, plus the usual 2.
+If the four bits of the length are 0, a further byte is read. The value of the plain byte before the last one is added to it, keeping 8 bits (0x7F if there was only one plain byte so far, 0 if there was none). If the sum is 0, the data ends. If not, the length is this sum plus 15, plus the usual 2.
 
 There is no window with a start value.
 

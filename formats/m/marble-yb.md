@@ -99,6 +99,7 @@ The pixels are blue, green, red and, with four bytes, alpha. The top row comes f
 
 ## Open questions and notes
 
+- **Units of 3 and 4 bytes:** in the second packing, Crass's code doesn't repeat the whole unit for these two sizes. For 3 bytes it reads only the first byte, for 4 it repeats another variable. It still moves on by 3 or 4 bytes, so this looks like a slip.
 - **The third byte:** arc_unpacker takes any value but 0 as "differences"; GARbro and Crass test the bit 0x80.
 - **Alpha:** if all alpha values are the same and not 255, GARbro doesn't use them.
 

@@ -86,7 +86,7 @@ In `.cgd` files without an animation block, the first field leaves out the 16 by
 | C0–FE | code − 0xBF plain pixels follow; the last one becomes the current colour |
 | FF | end |
 
-In OverflowADV2 the three differences are joined into one number and added to the colour as a whole. A difference below 0 can then borrow from the next colour. The code for MainSystem adds each byte by itself.
+In the first three engines the three differences are joined into one number and added to the colour as a whole. A difference below 0 can then borrow from the next colour. Only MainSystem adds each byte by itself.
 
 In the archives of OverflowADV2 and OverflowADV3 the file is packed once more with LZSS: a window of 4,096 bytes filled with zeroes, writing from place 0xFEE, flags read from the highest bit, 1 = copy. A copy is a 2-byte number, the low byte first: the upper 12 bits are the place in the window, and the lower 4 bits plus 3 the length.
 

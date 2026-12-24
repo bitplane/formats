@@ -90,13 +90,13 @@ Numbers are little-endian.
 
 The palette before the rectangles is GARbro's order; msg-tool only reads palettes in version 1, which has no rectangles. With 0x102 colours a palette entry has four bytes. GARbro turns the colour FF 00 FF into white. In msg-tool a rectangle is a 32-bit number, then the width and height of the picture and x, y, width and height of the part, 16 bits each.
 
-**Version 1.** LZSS with a window of 65,536 bytes. The window starts out full of zeroes and writing starts at place 0. Flags are read from the lowest bit: 1 is a plain byte, 0 a copy that starts with a control byte *c*. A copy names its place in the window, counted from the start of the window, not a distance back. Rows are filled up to 4 bytes.
+**Version 1.** LZSS with a window of 65,536 bytes. The window starts out full of zeroes and writing starts at place 0. Flags are read from the lowest bit: 1 is a plain byte, 0 a copy that starts with a control byte *c*. A copy names a distance back: 1 is the byte just before. The window goes round, so a distance can reach back over its start. Rows are filled up to 4 bytes.
 
-| *c* | Place in the window | Length |
+| *c* | Distance | Length |
 |---|---|---|
 | C0 to FF | the low 2 bits of *c* times 256, plus the next byte | 4 + (bits 2 to 5 of *c*) |
 | 80 to BF | the low 5 bits of *c*; if 0, the next byte | 2 + (bits 5 and 6 of *c*) |
-| 7F | 16 bits, after the length | 2 + a 16-bit number |
+| 7F | 16 bits, after the 16 bits of the length | 2 + a 16-bit number |
 | 00 to 7E | 16 bits | 4 + *c* |
 
 **Versions 2 and 3.** One zlib stream. With 8 bits it holds plain rows. With 24 or 32 bits each row starts with a filter byte:
@@ -107,7 +107,9 @@ The palette before the rectangles is GARbro's order; msg-tool only reads palette
 | 1 | difference from the pixel above |
 | 2 | difference from the pixel above and to the left |
 | 3 | difference from the pixel above and to the right |
-| 4 | each channel on its own in runs: a byte, and if the next byte is the same, a third byte that says how often it goes on |
+| 4 | each channel on its own in runs: a byte, and if the next byte is the same, a third byte that says how many more pixels get it. The two equal bytes are one pixel. After the run a new byte is read |
+
+The differences are taken byte by byte. The first pixel of a row with filter 0 or 2, and the last one with filter 3, stand as they are. The rows aren't filled up here.
 
 A 24-bit pixel is blue, green, red. A 32-bit pixel is alpha, blue, green, red, with alpha turned round (0 is opaque). If the field at 18 is 1, the order is blue, green, red, alpha instead; if it is 2, alpha isn't turned round, which is used for pictures of differences.
 

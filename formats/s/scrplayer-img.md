@@ -73,9 +73,11 @@ Numbers have the low byte first.
 | 0x10 | 2 | bits per pixel: 24 or 32 |
 | 0x12 | | not known, up to the data |
 
-The data is a bit stream, read from the lowest bit of each byte. The top row comes first.
+The data is a bit stream. The newer kind reads each byte from its lowest bit, the older kind from its highest. The top row comes first.
 
-All codes have different lengths and are looked up in tables that are part of the program, not of the file. The next 13 bits give a control value. If it is the escape value, a second table gives the real one (with 11 bits in the older kind).
+All codes have different lengths and are looked up in tables that are part of the program, not of the file. To read a code, the next bits are taken as a number, the first bit read being the lowest one. This number is the place in the table. An entry has two bytes: the length of the code, which says how many bits are used up, and the value.
+
+The first 13 bits give a control value. If it is the escape value, a second code follows (13 bits in the newer kind, 11 in the older), and its value is added to the escape value.
 
 Each pixel is made from a pixel that is already there. A list holds eleven places, as steps to the right and up:
 
@@ -84,10 +86,13 @@ Each pixel is made from a pixel that is already there. A list holds eleven place
 | Right | -1 | 0 | 1 | -1 | 2 | -2 | -2 | 0 | 1 | -1 | -3 |
 | Up | 0 | 1 | 1 | 1 | 1 | 1 | 0 | 2 | 2 | 2 | 0 |
 
-A position code picks a place from the list. After use, a place other than the first changes places with the one before it, so places that are used often move to the front. Pixels above the picture count as 0, with an alpha of 0xFF.
+A position code picks a place from the list. It comes after the control value in every case, also before a run. With 24 bits it is looked up with 6 bits (newer kind) or 5 (older). With 32 bits it has a table of its own (9 bits in the newer kind, 13 in the older), whose value *v* also says what happens to alpha: *v* mod 11 is the place, and *v* div 11 is the number of the alpha change, see below. After use, a place other than the first changes places with the one before it, so places that are used often move to the front. Pixels above the picture count as 0, with an alpha of 0xFF.
 
 - Control value of 0xD8 or more: copy that value minus 0xD6 pixels from the chosen place.
-- Smaller values: one pixel. The value stands for one of 216 combinations, 6 for each of blue, green and red: value = blue + 6 x green + 36 x red. The six stand for "a code with the difference follows", -2, -1, 0, 1 and 2. The difference is taken away from the chosen pixel. Extra codes follow in the order red, green, blue. In a 32-bit picture the table also says whether alpha changes.
+- Smaller values: one pixel. The value stands for one of 216 combinations, 6 for each of blue, green and red: value = blue + 6 x green + 36 x red. The six stand for "a code with the difference follows", -2, -1, 0, 1 and 2. The difference is taken away from the chosen pixel. Extra codes follow in the order red, green, blue, and then alpha.
+- Alpha, only with 32 bits and with a single pixel: in the newer kind, the number 0 means no change and 1 that a code with the difference follows. In the older kind the numbers 0 to 5 mean 0, a code follows, -1, 1, -2 and 2. The difference is taken away here too.
+
+A code for a difference is looked up with 10 bits in the newer kind; at the escape value 0x41 a second code of 10 bits is added. In the older kind it is 8 bits, the escape value 0x2B and 13 bits. The result, from 0, stands for the difference 3, -3, 4, -4, 5, -5 and so on. For alpha in the newer kind it stands for 1, -1, 2, -2 and so on.
 
 ## Open questions and notes
 

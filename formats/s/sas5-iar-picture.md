@@ -107,7 +107,7 @@ The place is that of the picture's origin, so its sign is the opposite of what o
 
 A palette of 1,024 bytes has blue, green, red and an unused byte for each colour.
 
-**Packing.** Control bits come from two-byte words, lowest bit first. A new word is read when the last one is used up. Bytes are read in between, from the same stream.
+**Packing.** Control bits come from two-byte words, lowest bit first. Bytes are read in between, from the same stream, so it matters when a new word is read: only when the next bit is needed, not at once after the sixteenth bit.
 
 - Bit 1: one plain byte.
 - Bits 0, 1: a long copy. First comes the distance. One bit starts a number *t*; the bits after it give the base and can add more bits (*x*) to the lower end of *t*:

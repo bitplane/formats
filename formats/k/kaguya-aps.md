@@ -45,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [GARbro, `ImageAPS.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/Kaguya/ImageAPS.cs); its unpacker is `LzReader` in [`ArcLINK.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/Kaguya/ArcLINK.cs)
+- [GARbro, `ImageAPS.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/Kaguya/ImageAPS.cs); its unpacker is `LzReader` in [`ArcKaguya.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/Kaguya/ArcKaguya.cs)
 - [arc_unpacker, `aps3_image_decoder.cc`](https://github.com/vn-tools/arc_unpacker/blob/215154430ec138e7228b138c57940538017520a0/src/dec/kaguya/aps3_image_decoder.cc)
 - [Crass, `KaGuYa.cpp`](https://github.com/shangjiaxuan/Crass-source/blob/4aff113b98fc39fb85f64501ab47c580df779a3d/cui/KaGuYa/KaGuYa.cpp): dated January 2008
 
@@ -100,6 +100,6 @@ The LZSS data are read as bits from the top bit. A 1 bit is followed by a plain 
 ## Sources
 
 - [GARbro, `ImageAPS.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/Kaguya/ImageAPS.cs)
-- [`ArcLINK.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/Kaguya/ArcLINK.cs)
+- [`ArcKaguya.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/Kaguya/ArcKaguya.cs)
 - [arc_unpacker, `aps3_image_decoder.cc`](https://github.com/vn-tools/arc_unpacker/blob/215154430ec138e7228b138c57940538017520a0/src/dec/kaguya/aps3_image_decoder.cc)
 - [Crass, `KaGuYa.cpp`](https://github.com/shangjiaxuan/Crass-source/blob/4aff113b98fc39fb85f64501ab47c580df779a3d/cui/KaGuYa/KaGuYa.cpp)

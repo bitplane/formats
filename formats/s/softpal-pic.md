@@ -74,7 +74,7 @@ Numbers have the low byte first.
 | 0x08 | 1 each | a control byte for every block |
 | | | data of the blocks |
 
-The control bytes start with the top row of blocks, but the data starts with the bottom row of blocks. Inside a block the bottom row of pixels comes first too. Both go from left to right.
+The control bytes start with the top row of blocks, but the data starts with the bottom row of blocks. Inside a block the bottom row of pixels comes first too. Both go from left to right. If the height isn't a multiple of 8, the surplus rows are at the bottom of the picture.
 
 A control byte of 0x80 is a block of zeroes without data (1 and 3 bytes per pixel). With 1 byte per pixel, 0x81 is a block of 0xFF. Any other block starts with one start value for each channel, in the order blue, green, red, or alpha, blue, green, red. Then come 64 differences for the first channel, 64 for the next, and so on. How they are stored is given by the control byte, two bits for each channel, the lowest first. With 1 byte per pixel, the whole byte is this number.
 

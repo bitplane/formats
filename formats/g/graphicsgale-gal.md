@@ -163,11 +163,11 @@ If the width and height of a block aren't 0, the (unpacked) data start with a ta
 | -2 | copy the block of this layer whose number is the second number |
 | 0 or more | copy the same place from this frame; the second number is its layer |
 
-After the table come the pixels of all blocks marked -1.
+After the table come the pixels of all blocks marked -1, each block row by row. Blocks at the right and bottom edge are cut off. JPEG data have no blocks.
 
 ### Shuffled files
 
-A paid version of LiveMaker can shuffle pictures. The entries of the block table, or the rows if there are no blocks, then stand in an order that comes from a number generator. Its start value is a key that belongs to the game. GARbro reads such files with the key; pylivemaker and livemaker_player don't.
+A paid version of LiveMaker can shuffle pictures. The entries of the block table, or the rows if there are no blocks, then stand in an order that comes from a number generator. Its start value is a key that belongs to the game: 4 characters, the first in the lowest byte of a 32-bit number. The generator starts from 0; for each number it takes the last one times 5 plus the key, and keeps 32 bits. There is a list of all places, 0, 1, 2 and so on. For each stored entry or row the next number, divided by the count of places left in the list, leaves a rest. This rest says which place of the list (from 0) the entry belongs to, and that place is taken out of the list. GARbro reads such files with the key; pylivemaker and livemaker_player don't.
 
 ## Open questions and notes
 

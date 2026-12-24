@@ -109,7 +109,8 @@ The start of a file is described at [rUGP CRip picture](../r/rugp-crip.md). All 
 
 - The first is added to all three colours; the other two are added to blue and red on top. If green has more bits than the others, its change is shifted down for them.
 - Each colour has its own number of bits, mostly 6 or 7. The result is shifted up to 8 bits. GARbro fills the low bits with ones, the other readers with zeroes.
-- The change for blue and red is held so that these colours don't leave their range, if flag 1 is set.
+- If flag 1 is set, the change that blue and red take over from green is held so that these colours don't leave their range. This happens before their own numbers are added.
+- In pictures with transparency, "the pixel above" is the last colour stored in that column; clear pixels leave it as it was. In VisualNoveltools clear pixels set it to black if flag 8 is set. GARbro doesn't do that.
 - If flag 2 isn't set, the blue and red numbers go through a step table first.
 - If flag 4 is set, the change of green is added to the change of the pixel before, as far as this stays in range. After a pixel taken from above and after a repeat it starts again from 0.
 - Flag 8 means that the bits are read from the lowest one of each byte.
@@ -126,6 +127,8 @@ The opacity in 8 bits is the value × 8, or 255 for solid pixels. The colours of
 
 ## Open questions and notes
 
+- **Link in `CRip007`:** GARbro reads 2 bytes at 0x1B. VisualNoveltools reads 3, a byte of 4 or 5 and a 2-byte 0, so the length stands one byte later there.
+- **Size:** GARbro unpacks solid pictures at the size of the canvas and those with transparency at the size of the packed part. VisualNoveltools always takes the size of the part.
 - The readers don't agree on the place of the bit counts for blue and red in the header. It makes no difference as long as both are the same.
 - rugptools and chinesize take red before blue in `Cr6Ti`. afhook, which writes pictures for the original program, puts blue first, and so do the readers of `CRip007`.
 

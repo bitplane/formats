@@ -85,7 +85,7 @@ One byte is one pixel, and the bottom row comes first. The alpha channel has 4 b
 
 Packing: bytes are copied until two equal ones follow each other. The next byte is then the length of the whole run, with these two. After it, the search for equal bytes starts anew.
 
-Encrypted files have the packed pixels and the packed alpha channel in blocks of 8 bytes, scrambled with a key that differs from game to game. The key is a text of up to 16 characters, of which only the lower 4 bits count. A key is needed to read them; see the source above for the method.
+Encrypted files have the packed pixels and the packed alpha channel scrambled with a key that differs from game to game. The method is plain [DES](https://en.wikipedia.org/wiki/Data_Encryption_Standard), each block of 8 bytes by itself (ECB); reading means decrypting. The rest at the end, if it is shorter than 8 bytes, isn't encrypted. The key is a text of up to 16 characters, of which only the lower 4 bits count. These make the 8 bytes of the DES key: the first character is the upper half of the first byte, the second the lower half, and so on. Missing characters count as 0.
 
 ## Open questions and notes
 
