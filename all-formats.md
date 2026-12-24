@@ -1,6 +1,6 @@
 # All formats
 
-3757 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+3758 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -2887,6 +2887,7 @@
 |  | [Cadath KGF](formats/c/cadath-kgf.md) | kgf | raster | open tool |
 |  | [CADintosh drawing](formats/c/cadintosh-drawing.md) |  | vector | closed program only |
 |  | [Cadlogic Instinct drawing](formats/c/cadlogic-instinct-drawing.md) | dp | vector | nothing found |
+|  | [CADRE structural model](formats/c/cadre-model.md) | fem | 3D model or scene, scientific or geospatial | closed program only |
 |  | [Campus CAD drawing](formats/c/campus-cad-drawing.md) | cad sym | vector | closed program only |
 |  | [Candy Soft BMPRLE picture](formats/c/candy-soft-bmprle.md) | bmp | raster | open tool |
 |  | [Candy Soft EPF picture](formats/c/candy-soft-epf.md) | epf | raster | open tool |
@@ -4290,6 +4291,7 @@
 - CAD/DRAW: see [CAD/DRAW](formats/c/cad-draw.md)
 - CADC: see [AutoCAD CAD-camera IMG](formats/a/autocad-cad-camera-img.md)
 - CADL: see [CADKEY](formats/c/cadkey.md)
+- CADRE FEM file: see [CADRE structural model](formats/c/cadre-model.md)
 - CADet drawing: see [ProCAD+ drawing](formats/p/procad-plus-drawing.md)
 - CAL: see [CALS raster](formats/c/cals-raster.md)
 - CALS: see [CALS raster](formats/c/cals-raster.md)
