@@ -45,6 +45,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 The layout comes from RECOIL.
 
+- [Atari-Forum Wiki: Overscan Interlaced](https://temlib.org/AtariForumWiki/index.php/Overscan_Interlaced_file_format): the sizes of the parts
+
 ## Samples
 
 - [dexvert samples: tobiasRichterSlideshow](https://sembiance.com/fileFormatSamples/image/tobiasRichterSlideshow/)
@@ -61,6 +63,8 @@ None recorded yet.
 
 Two pictures of 352x278 pixels are shown in turn, so that the eye mixes them. Each picture has its four bit planes one after another. After both pictures come the palettes: 16 colours for every line of each picture. From [RECOIL's `recoil.fu`, line 14120](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L14120).
 
+By the Atari-Forum Wiki, the files are packed as a whole with the Ice packer. Unpacked they have 115,648 bytes: 48,928 for the first picture, 48,928 for the second, and 8,896 for the colours of each.
+
 ## Open questions and notes
 
 None recorded yet.
@@ -71,3 +75,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Tobias_Richter_Fullscreen_Slideshow), CC0
 - [dexvert: `src/format/image/tobiasRichterSlideshow.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/tobiasRichterSlideshow.js)
 - [recoil: `recoil.fu` line 14120](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L14120)
+- [Atari-Forum Wiki: Overscan Interlaced](https://temlib.org/AtariForumWiki/index.php/Overscan_Interlaced_file_format)

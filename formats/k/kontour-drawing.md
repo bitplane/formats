@@ -95,7 +95,7 @@ None recorded yet.
 | `strokecolor`, `fillcolor` | `#rrggbb` |
 | `strokestyle` | 0 none, 1 solid, 2 dashes, 3 dots, 4 dash and dot, 5 dash and two dots |
 | `linewidth` | in points |
-| `fillstyle` | 0 none, 1 solid, 2 pattern, 3 gradient |
+| `fillstyle` | 0 none, 1 solid, 2 pattern, 3 gradient (the DTD also allows 4, without saying what it is) |
 | `fillpattern` | 0 to 15 |
 | `gradstyle` | 0 linear, 1 radial, 2 rectangular, with `gradcolor1` and `gradcolor2` |
 

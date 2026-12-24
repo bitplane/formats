@@ -64,7 +64,7 @@ None recorded yet.
 
 ## Technical specification
 
-**File name.** It has 11 characters: the code of the town (4), section (1), sheet (4), annex (1) and a letter for a detail map (1).
+**File name.** It has 11 characters: the code of the town (4), section (1), sheet (4), annex (1) and a letter or 0 for a detail map (1).
 
 **Head.** Three lines: the kind of map, its name, and the scale number of the original map. The two readers disagree about `QUADRO D'UNIONE`: catasto-ingest expects the name there too, CXF_in only the scale.
 

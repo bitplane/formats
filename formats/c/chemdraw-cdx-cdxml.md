@@ -112,11 +112,12 @@ From the maker's documents. In CDX all numbers have the low byte first.
 | 0x0604, 0x0605 | Nodes at the start and end of a bond |
 | 0x0A00 | Kind of graphic: 1 line, 2 arc, 3 rectangle, 4 oval, 5 orbital, 6 bracket, 7 symbol |
 | 0x0A01–0x0A07 | Kind of line, arrow, rectangle, oval, orbital, bracket, symbol |
-| 0x0A08 | Kind of curve, bits: 1 closed, 2 dashed, 4 bold, 8 and 16 arrow at end and start, 32 and 64 half arrow at end and start, 128 filled, 256 shaded |
+| 0x0A08 | Kind of curve, bits: 1 closed, 2 dashed, 4 bold, 8 and 16 arrow at end and start, 32 and 64 half arrow at end and start, 128 filled, 256 shaded, 512 doubled |
 | 0x0A20 | Size of the arrow head |
 | 0x0A21 | Angle of an arc, degrees × 10 |
 | 0x0A23 | Points of a curve |
 | 0x0A62–0x0A65 | Embedded picture: PICT, WMF, OLE object, EMF |
+| 0x0A6E–0x0A72 | Embedded picture: GIF, TIFF, PNG, JPEG, BMP |
 
 **Data**
 
@@ -127,11 +128,11 @@ From the maker's documents. In CDX all numbers have the low byte first.
 | Rectangle | top, left, bottom, right | left, top, right, bottom |
 | Curve | number of points (2 bytes), then points, as a Bézier curve | list of numbers |
 | Colour table | number of colours (2 bytes), then red, green, blue as 16-bit numbers | elements `color` with `r`, `g`, `b` from 0 to 1 |
-| Text | number of styles (2 bytes); for each its first character (2 bytes), font, face, size in 1/20 point and colour (2 bytes each); then the characters | elements `t` and `s` |
+| Text | number of styles (2 bytes); for each its first character (2 bytes), font, face, size in 1/20 point and colour (2 bytes each); then the characters. With no styles the text is ISO Latin 1 | elements `t` and `s` |
 
 The origin is at the top left; x grows to the right and y downwards. Colours 0 and 1 are black and white and are not in the table. The first two entries of the table are 2 and 3, the document's background and foreground.
 
-The rectangle of a graphic is in truth a pair of points: the ends of a line, the middle and end of an arc, two corners of a rectangle, the middle and one end of an oval.
+The rectangle of a graphic is in truth a pair of points: the ends of a line, the middle and end of an arc, two corners of a rectangle, the middle and one end of an oval, the middle and end of an orbital, the two ends of a bracket, the middle of a symbol and a point that gives its size.
 
 **Template.** A template grid object gives rows, columns and the size of a cell. The document has exactly rows × columns pages, one for each cell.
 

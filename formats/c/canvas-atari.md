@@ -51,6 +51,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Canvas v1.17 manual](http://cd.textfiles.com/crawlycrypt1/graphics/canvas17/manual.txt), section "File Formats"
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeCpt` and `DecodeFul`
+- [Atari-Forum Wiki: Canvas](https://temlib.org/AtariForumWiki/index.php/Canvas_file_format): the plain `.cnv` and the packed `.cpt`
 
 ## Samples
 
@@ -72,6 +73,8 @@ From the manual and RECOIL's source. A `.cpt` file starts with 16 colours (2 byt
 
 The `.hbl` file starts with a table of 50 numbers of 2 bytes, one for every four lines. `FFFF` means no new colours. For every other entry there is a set of 16 colours, 3 bytes each (red, green, blue, 3 bits used). The sets begin at offset 896 and stand in reverse order: the one for the top of the screen is the last.
 
+A plain `.cnv` file, by the Atari-Forum Wiki, has 16 colours of 3 bytes (red, green, blue, each 0 to 7) and then 32,000 bytes of screen memory. Its colours are in the order of the Atari's VDI graphics library, not in that of the hardware. It doesn't say which screen mode it is for.
+
 ## Open questions and notes
 
 None recorded yet.
@@ -82,3 +85,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Canvas_(Atari)), CC0
 - [recoil: `recoil.fu` line 13496](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L13496)
 - [Canvas v1.17 manual](http://cd.textfiles.com/crawlycrypt1/graphics/canvas17/manual.txt)
+- [Atari-Forum Wiki: Canvas](https://temlib.org/AtariForumWiki/index.php/Canvas_file_format)

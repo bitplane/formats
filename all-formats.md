@@ -1,6 +1,6 @@
 # All formats
 
-4816 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+4818 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -266,7 +266,7 @@
 | ~1986 | [Graphics Processor](formats/g/graphics-processor.md) | pg1 pg2 pg3 | raster | open tool |
 | ~1986 | [GRASP GL](formats/g/grasp-gl.md) | gl | animation | open tool |
 | 1986 | [Harvard Graphics](formats/h/harvard-graphics.md) | cht ch3 shw sh3 pr4 sym sy3 | vector | closed program only |
-| ~1986 | [IFF ACBM (continuous bitmap)](formats/i/iff-acbm.md) | acbm iff | raster | open tool |
+| 1986 | [IFF ACBM (continuous bitmap)](formats/i/iff-acbm.md) | acbm iff | raster | open tool |
 | 1986 | [Image System](formats/i/image-system.md) | ish ism | raster | open tool |
 | ~1986 | [Imaging Technology IMG](formats/i/imaging-technology-img.md) | img | scientific or geospatial | closed program only |
 | 1986 | [In-A-Vision](formats/i/in-a-vision.md) | pic | vector | closed program only |
@@ -502,7 +502,6 @@
 | <=1989 | [All Dogs Go To Heaven graphics archive (DB0 to DB6)](formats/a/all-dogs-go-to-heaven-db.md) | db0 db1 db2 db3 db4 db5 db6 | raster, game graphics, sprite or bitmap font, catalogue or container | open tool |
 | ?1989 | [Animatic Film](formats/a/animatic-film.md) | flm | animation | open tool |
 | 1989 | [Animator PIC/CEL](formats/a/animator-pic-cel.md) | pic cel | raster | open tool |
-| ~1989 | [Apple IIGS 3200-colour (3201 / SH3)](formats/a/apple-iigs-3200-colour.md) | 3201 sh3 3200 | raster | open tool |
 | 1989 | [Aquarela sprites, fonts and patterns](formats/a/aquarela-sprite-font-pattern.md) | spr fnt prd | game graphics, sprite or bitmap font | open tool |
 | ~1989 | [Ashlar-Vellum drawing](formats/a/ashlar-vellum-drawing.md) | vlm | vector | nothing found |
 | ~1989 | [AT&T Group 4](formats/a/at-t-group-4.md) | att | fax or scanned page | closed program only |
@@ -593,6 +592,7 @@
 | 1990 | [AMOS Icon Bank](formats/a/amos-icon-bank.md) | abk | game graphics, sprite or bitmap font | library |
 | 1990 | [AMOS Picture Bank](formats/a/amos-picture-bank.md) | abk bin | game graphics, sprite or bitmap font | library |
 | >=1990 | [AMOS Sprite Bank](formats/a/amos-sprite-bank.md) | abk | raster, game graphics, sprite or bitmap font | library |
+| <=1990 | [Apple IIGS 3200-colour (3201 / SH3)](formats/a/apple-iigs-3200-colour.md) | 3201 sh3 3200 | raster | open tool |
 | ~1990 | [Arabesque Professional vector drawing](formats/a/arabesque-professional-vector-drawing.md) | aob | vector | nothing found |
 | 1990 | [Artline font (AF4)](formats/a/artline-af4-font.md) | af4 | vector | closed program only |
 | ?1990 | [Ascii-Art Editor](formats/a/ascii-art-editor.md) | art | text or character art | open tool |
@@ -3090,6 +3090,7 @@
 | 2014 | [BPG](formats/b/bpg.md) | bpg | raster | library |
 | ~2014 | [C64 PETSCII Editor / PetDraw64 / PETSCII BOT](formats/c/c64-petscii-editor-petdraw64-petscii-bot.md) | pet pdr pbot scr col | text or character art | open tool |
 | ~2014 | [CRI (Cintel raw)](formats/c/cri-cintel-raw.md) | cri | camera raw | open tool |
+| <=2014 | [DHR (Double Hi-Res Raster)](formats/d/dhr-double-hi-res-raster.md) | dhr dhm | raster, game graphics, sprite or bitmap font | open tool |
 | <=2014 | [EM4SYS NX II](formats/e/em4sys-nx-ii.md) | bmp | scientific or geospatial | open tool |
 | <=2014 | [Eugen Systems texture (.tgv)](formats/e/eugen-tgv.md) | tgv | raster, texture | open tool |
 | <=2014 | [FABTEX texture (Pokémon Art Academy)](formats/h/headstrong-fabtex.md) | fabtex | texture | open tool |
@@ -3101,6 +3102,7 @@
 | >=2014 | [Nintendo Badge Arcade badge (PRBS, CABS)](formats/n/nintendo-badge-arcade.md) | prb cab | raster, icon or cursor | open tool |
 | ~2014 | [Olympus OIR](formats/o/olympus-oir.md) | oir poir mpoir | scientific or geospatial | open tool |
 | <=2014 | [Project Diva model (OSD)](formats/p/project-diva-osd.md) | osd bin | 3D model or scene | open tool |
+| <=2014 | [RAG (Apple II hi-res image fragment)](formats/r/rag-apple-ii-hi-res-fragment.md) | rag bot top | raster, game graphics, sprite or bitmap font | open tool |
 | <=2014 | [Renishaw WiRE data file (WDF)](formats/r/renishaw-wdf.md) | wdf | scientific or geospatial | open tool |
 | 2014 | [SculptGL scene](formats/s/sculptgl-sgl.md) | sgl | 3D model or scene | open tool |
 | ~2014 | [Sentinel-1 SAFE](formats/s/sentinel-1-safe.md) | safe | scientific or geospatial | open tool |
@@ -3323,7 +3325,7 @@
 | 2025 | [A2Z embroidery font (A2Z)](formats/o/oesd-a2z-font.md) | a2z | vector | closed program only |
 | <=2025 | [Dectris Arina HDF5](formats/d/dectris-arina.md) | h5 | scientific or geospatial | open tool |
 | 2025 | [eBraille](formats/e/ebraille.md) | ebrl | document, catalogue or container | documentation only |
-| 2025 | [FACTI](formats/f/facti-blockfact.md) | facti | raster, document, catalogue or container | nothing found |
+| 2025 | [FACTI](formats/f/facti-blockfact.md) | facti | raster, document, catalogue or container | closed program only |
 | 2025 | [JPEG AI](formats/j/jpeg-ai.md) | jaii jais jai | raster, animation | open tool |
 | 2025 | [PEP (Prediction-Encoded Pixels)](formats/p/pep-prediction-encoded-pixels.md) | pep | raster | open tool |
 | 2025 | [Screen Animation Format (SCA)](formats/s/screen-animation-format-sca.md) | sca | animation | open tool |
@@ -5207,6 +5209,7 @@
 - Alps Micro Dry printer data: see [Alps MD printer raster](formats/a/alps-md.md)
 - Altimeter Corrected Elevations 2: see [ACE2 height grid](formats/a/ace2-height-grid.md)
 - Amiga BASIC object: see [Amiga BASIC shape](formats/a/amiga-basic-shape.md)
+- Amiga Contiguous BitMap: see [IFF ACBM (continuous bitmap)](formats/i/iff-acbm.md)
 - Amiga colour font: see [Amiga bitmap font (strike)](formats/a/amiga-bitmap-font.md)
 - AmigaMetaFile: see [Amiga Metafile](formats/a/amiga-metafile.md)
 - AmiraMesh: see [Amira Mesh](formats/a/amira-mesh.md)
@@ -5514,6 +5517,7 @@
 - Blocek Unicode Font: see [Bloček Unicode font (FU)](formats/b/blocek-fu-font.md)
 - BlockFact image: see [FACTI](formats/f/facti-blockfact.md)
 - BloodRayne TEX: see [Terminal Reality TEX texture](formats/t/terminal-reality-tex.md)
+- Bmp2DHR sprite: see [DHR (Double Hi-Res Raster)](formats/d/dhr-double-hi-res-raster.md)
 - Bob Bank: see [AMOS Sprite Bank](formats/a/amos-sprite-bank.md)
 - Bodymovin: see [Lottie](formats/l/lottie.md)
 - BootSkin theme: see [Stardock BootSkin](formats/s/stardock-bootskin.md)
@@ -5965,6 +5969,8 @@
 - DHB: see [Die Hard Trilogy 2 DHB picture](formats/d/die-hard-trilogy-2-dhb.md)
 - DHE: see [Dahao DHE embroidery](formats/d/dahao-dhe-embroidery.md)
 - DHGR: see [Apple II double hi-res screen dump](formats/a/apple-ii-double-hi-res-screen-dump.md)
+- DHGR image fragment: see [DHR (Double Hi-Res Raster)](formats/d/dhr-double-hi-res-raster.md)
+- DHM: see [DHR (Double Hi-Res Raster)](formats/d/dhr-double-hi-res-raster.md)
 - DHR: see [Apple II double hi-res screen dump](formats/a/apple-ii-double-hi-res-screen-dump.md)
 - DHV: see [Husqvarna DHV embroidery](formats/h/husqvarna-dhv-embroidery.md)
 - DHW: see [ACECAD DigiMemo page](formats/a/acecad-digimemo-dhw.md)

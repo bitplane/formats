@@ -64,11 +64,52 @@ None recorded yet.
 
 ## Technical specification
 
-From the AtariForumWiki: big-endian. `IMDC`, the resolution, 16 colours, a date and time, the name of another picture, the length, and a byte that is 1 if the data is packed. The packing uses a special byte before runs. A picture can also take parts from the other picture that it names.
+Numbers have the high byte first. The header, by the Atari-Forum Wiki:
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 4 | `IMDC` |
+| 4 | 2 | screen mode: 0 low, 1 medium, 2 high |
+| 6 | 32 | 16 colours |
+| 38 | 2 | date, as the Atari's system stores it |
+| 40 | 2 | time |
+| 42 | 8 | name of the picture that this one builds on, or zeros |
+| 50 | 2 | length of the data (the wiki isn't sure) |
+| 52 | 4 | registration number |
+| 56 | 8 | reserved |
+| 64 | 1 | 0 not packed, 1 packed |
+| 65 | 1 | only in packed files: −1 if the picture stands alone, else it builds on the other one |
+| 66 | 1 | not known |
+| 67 | 1 | the special byte |
+
+The data follows at offset 65, or at 68 if packed.
+
+**Packing by the wiki.** Every byte that isn't the special byte stands for itself. After the special byte comes a number n:
+
+| n | Meaning |
+|---|---|
+| 0 | end of the picture (only if it builds on another one) |
+| 1 | a long run: count the further bytes of 1 (o), take the next other byte (k) and then the byte d; d is used 256 × o + k times. The first 1 counts too |
+| 2 | in a picture that stands alone: the next byte is used twice. In one that builds on another: another number n follows, and n bytes are taken from the other picture; if it is 1, a long number follows as above |
+| 3 or more | the next byte is used n times |
+
+**Packing by RECOIL.** It differs. The program accepts only files with `C8 02` at offset 64, takes the byte at 66 for the special byte, and starts to unpack at 67. The unpacked bytes go down the screen: first the first byte of all 200 rows, then the second, up to the 160th. After the special byte:
+
+| Next bytes | Meaning |
+|---|---|
+| the special byte again | that byte once |
+| 0, n, d | d is used n + 1 times |
+| 1, more bytes of 1 (o), a byte that isn't looked at, n, d | d is used 257 + 256 × o + n times |
+| 2, 0 | the rest is 0 |
+| 2, 1 … | a long number as above, for a run of 0 |
+| 2, 2, bytes up to a 0 | skipped |
+| 2, n | n + 1 times 0 |
+| n (3 or more), d | d is used n + 1 times |
 
 ## Open questions and notes
 
-None recorded yet.
+- The two descriptions of the packing can't both be right for the same file. Either there are two kinds, or one is wrong; no file was opened to find out.
+- The value `C8` at offset 64 is 200, the number of rows, so RECOIL's files may have a different header there.
 
 ## Sources
 

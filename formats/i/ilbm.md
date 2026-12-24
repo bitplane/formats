@@ -130,6 +130,8 @@ Not all of these have been checked against the table above.
 - [Wikipedia: Extra Half Brite](https://en.wikipedia.org/wiki/Amiga_Halfbrite_mode)
 - [RECOIL: list of formats](https://recoil.sourceforge.net/formats.html)
 - [Atari Forum Wiki: DEGAS Elite Block](https://temlib.org/AtariForumWiki/index.php/DEGAS_Elite_Block_file_format)
+- [Ernie Wright's copy of the ILBM description](http://www.etwright.org/lwsdk/docs/filefmts/ilbm.html): the text of Electronic Arts with remarks about later use: all chunks, the packing, Hold-and-Modify, and pictures with 21, 24 and 32 planes
+- [EA IFF 85 Standard for Interchange Format Files](https://wiki.amigaos.net/wiki/EA_IFF_85_Standard_for_Interchange_Format_Files): the container: chunks, padding, byte order, `FORM`, `LIST`, `CAT ` and `PROP`
 
 ## Samples
 
@@ -257,12 +259,66 @@ DCTV is a format designed to work with particular video hardware from Digital Cr
 
 Uses a `RAST` chunk. Refer to [NEOchrome Master](../n/neochrome-master.md).
 
+### Layout
+
+This is from Electronic Arts' own description, with the additions of 1988 and Ernie Wright's remarks.
+
+An ILBM is an IFF file. All numbers are big-endian. The file is `FORM`, a 4-byte size, `ILBM`, and then chunks. A chunk is a 4-letter name, a 4-byte size and its data. If the size is odd, a zero byte follows that isn't counted. `BMHD` is needed, and has to come before `BODY`, as do `CMAP`, `GRAB`, `DEST`, `SPRT` and `CAMG`. Pictures can also stand in an IFF `LIST`, where a `PROP` part gives chunks that all of them share.
+
+| Chunk | Contents |
+|---|---|
+| `BMHD` | the header, see below |
+| `CMAP` | the colours, 3 bytes each: red, green, blue. Old programs stored values of 4 bits in the upper half of each byte; if all lower halves are 0, copy the upper half into the lower one |
+| `GRAB` | the hot spot of a cursor or brush: x and y, 2 bytes each |
+| `DEST` | how to put the planes into a picture with more planes: number of planes (1 byte), a zero byte, then three 2-byte masks: which planes get data from the file, what the others are filled with, and which may be written at all |
+| `SPRT` | the picture is a sprite; 2 bytes, its place from front to back, 0 in front |
+| `CAMG` | the Amiga's display mode, 4 bytes. `0x800` is Hold-and-Modify and `0x80` is Extra Half-Brite |
+| `CRNG` | a range of colours to cycle: 2 bytes unused, speed (2 bytes, 16384 is 60 steps a second), flags (2 bytes, bit 0 is on, bit 1 is backwards), first and last colour (1 byte each). Deluxe Paint normally writes four |
+| `CCRT` | the same from Commodore's Graphicraft: direction (2 bytes: 0 is off, 1 is forwards, -1 is backwards), first and last colour (1 byte each), seconds and microseconds between steps (4 bytes each), 2 bytes unused |
+| `BODY` | the picture |
+
+`BMHD` has 20 bytes:
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 2 | width in pixels |
+| 2 | 2 | height |
+| 4 | 2 | x position of the picture, with a sign |
+| 6 | 2 | y position, with a sign |
+| 8 | 1 | number of bit planes, without the mask. 0 with no `BODY` is a file that only has colours |
+| 9 | 1 | mask: 0 is none, 1 is a mask plane in the file, 2 is one transparent colour, 3 is "lasso": the transparent colour counts only where it can be reached from outside the picture |
+| 10 | 1 | packing: 0 is none, 1 is ByteRun1 |
+| 11 | 1 | not used, 0 |
+| 12 | 2 | the transparent colour |
+| 14 | 1 | shape of a pixel, width part |
+| 15 | 1 | shape of a pixel, height part. 10 and 11 are usual for 320 × 200 on an Amiga |
+| 16 | 2 | width of the page the picture comes from |
+| 18 | 2 | height of the page |
+
+`BODY` holds the rows from top to bottom. Each row has one line of every plane, plane 0 first, and then one line of the mask if the header says so. Plane 0 is the lowest bit of the colour number. The highest bit of a byte is the leftmost pixel. Each line of a plane is filled up to a whole number of 2-byte words. In a mask, 1 is a pixel to draw and 0 is transparent.
+
+With ByteRun1, each line of each plane is packed for itself. Read one byte, n:
+
+- 0 to 127: copy the next n + 1 bytes.
+- 129 to 255: repeat the next byte 257 − n times.
+- 128: do nothing. Wright notes that some versions of Photoshop use it as a repeat, and that reading it that way is safe.
+
+Pictures without a colour table:
+
+- 24 planes: eight planes of red, then green, then blue, each with the lowest bit first.
+- 32 planes: the same, and then eight planes of opacity.
+- 8 planes and no `CMAP`: shades of grey, lowest bit first.
+- 21 planes from NewTek's Digi-View: the highest bits of red, green and blue first, then the next lower ones, and so on. These files have a `DGVW` chunk.
+
+Old programs left bits in `CAMG` that don't belong there; `0x7102` should be cleared if the upper half is zero. A program for AmigaOS 2.0 or later stores the full 32-bit number of the display mode. Some brushes have junk in the upper half. That can be seen when the upper half isn't zero and bit `0x1000` isn't set.
+
 ### How the display modes work
 
 From Wikipedia and [RECOIL](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L15935).
 
 - HAM6: each pixel has 6 bits. If the top two are 0, the other four choose one of 16 colours. Otherwise they are a new value for red, green or blue, and the rest stays as in the pixel to the left.
 - HAM8: the same, but with 6 bits for the value, so there are 64 colours to choose from.
+- In both, the top two bits are 0 for a colour from the table, 1 for blue, 2 for red and 3 for green. Every row starts from colour 0 of the table: that is what the first pixel changes if it isn't a colour from the table itself. With 5 or 7 planes there is only one such bit, so that only blue can change.
 - Extra Half-Brite: the first five bits of a pixel choose one of the 32 colours. If the sixth is set, the colour is half as bright.
 - `SHAM`: two zero bytes and then 32 bytes for each line, 16 colours with 2 bytes each. RECOIL knows two kinds: new colours for each line, or for every second line of a picture with twice as many lines.
 - `CTBL`: the same number of colours for every line, with 2 bytes each.
@@ -291,3 +347,21 @@ None recorded yet.
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (IFF Newtek Dynamic HAM bitmap)
 - [Wikipedia: Amiga Halfbrite mode](https://en.wikipedia.org/wiki/Amiga_Halfbrite_mode)
 - [Atari Forum Wiki: DEGAS Elite Block](https://temlib.org/AtariForumWiki/index.php/DEGAS_Elite_Block_file_format)
+- [Ernie Wright's copy of the ILBM description](http://www.etwright.org/lwsdk/docs/filefmts/ilbm.html)
+- [EA IFF 85 Standard for Interchange Format Files](https://wiki.amigaos.net/wiki/EA_IFF_85_Standard_for_Interchange_Format_Files)
+- ["ILBM" IFF Interleaved Bitmap](https://1fish2.github.io/IFF/IFF%20docs%20with%20Commodore%20revisions/ILBM.pdf)
+- ["ILBM" IFF Interleaved Bitmap](http://wiki.amigaos.net/wiki/ILBM_IFF_Interleaved_Bitmap)
+- ["ILBM" IFF Interleaved Bitmap](http://www.textfiles.com/programming/FORMATS/ilbm)
+- [ModdingWiki: LBM Format](http://www.shikadi.net/moddingwiki/LBM_Format)
+- [ST Picture Formats](https://temlib.org/AtariForumWiki/index.php/ST_Picture_Formats)
+- [Picture format docs (of a number of formats including DeluxePaint LBM/IFF)](http://www.textfiles.com/programming/FORMATS/pix_fmt.txt)
+- [IFF File Format Summary](https://www.fileformat.info/format/iff/egff.htm)
+- [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
+- [FORM RGBN and FORM RGB8](http://www.fileformat.info/format/tddd/spec/dcee369361fe4eea875223dd04ab339d/view.htm)
+- [libilbm / doc](https://github.com/svanderburg/libilbm/tree/master/doc)
+- [ILBM64](http://aminet.net/package/docs/misc/ILBM64)
+- [ILBM](https://en.wikipedia.org/wiki/ILBM)
+- [Intro to Amiga IFF ILBM Files and Amiga Viewmodes](http://www.textfiles.com/programming/AMIGA/iff.txt)
+- [Previously Unknown Warhol Works Discovered on Floppy Disks from 1985](http://studioforcreativeinquiry.org/events/warhol-discovery)
+- [Detailed report on the Warhol graphic recovery (PDF)](http://studioforcreativeinquiry.org/public/warhol_amiga_report_v10.pdf)
+- [RECOIL: list of formats](https://recoil.sourceforge.net/formats.html)

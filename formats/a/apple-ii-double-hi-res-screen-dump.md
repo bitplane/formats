@@ -48,6 +48,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [CiderPress II: Double hi-res notes](https://github.com/fadden/CiderPress2/blob/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/DoubleHiRes-notes.md)
 
+- [Apple II File Type Note $08, extra types 0000 to 3FFF](https://prodos8.com/docs/technote/ftn/08/): Apple's note of 1988: the two halves and the byte at 120 that names the mode
+
 ## Samples
 
 - [dexvert samples: a2eDoubleHighRes](https://sembiance.com/fileFormatSamples/image/a2eDoubleHighRes/)
@@ -59,6 +61,7 @@ None recorded yet.
 ## Related formats
 
 - [Apple II lo-res / hi-res screen dump](../a/apple-ii-lo-res-hi-res-screen-dump.md): the older mode with the same order of lines
+- [DHR](../d/dhr-double-hi-res-raster.md): whole screens and sprites with a short header and the rows in order
 
 ## Technical specification
 
@@ -75,3 +78,4 @@ None recorded yet.
 - Date: <https://en.wikipedia.org/wiki/Apple_IIe>
 - [recoil: `recoil.fu` line 8672](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L8672)
 - [CiderPress II: Double hi-res notes](https://github.com/fadden/CiderPress2/blob/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/DoubleHiRes-notes.md)
+- [Apple II File Type Note $08, extra types 0000 to 3FFF](https://prodos8.com/docs/technote/ftn/08/)

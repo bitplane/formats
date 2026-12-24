@@ -61,6 +61,7 @@ Not all of these have been checked against the table above.
 
 - [SPOOKY.TXT](http://cd.textfiles.com/atarilibrary/atari_cd07/GRAPHICS/PAINT/SPOOKY4/SPOOKY.TXT)
 - [spooky5.zip](http://no-fragments.atari.org/no_fragments_04/archive/work/gfx/spooky5.zip) → doc/*
+- [Atari-Forum Wiki: Spooky Sprites](https://temlib.org/AtariForumWiki/index.php/Spooky_Sprites_file_format): TRP and TRE
 
 ## Samples
 
@@ -115,3 +116,5 @@ None recorded yet.
 - [dexvert: `src/format/image/rleTRE.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/rleTRE.js)
 - [recoil: `recoil.fu` line 14837](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L14837)
 - <http://cd.textfiles.com/atarilibrary/atari_cd07/GRAPHICS/PAINT/SPOOKY4/SPOOKY.TXT>
+- [spooky5.zip](http://no-fragments.atari.org/no_fragments_04/archive/work/gfx/spooky5.zip)
+- [Atari-Forum Wiki: Spooky Sprites](https://temlib.org/AtariForumWiki/index.php/Spooky_Sprites_file_format)

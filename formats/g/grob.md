@@ -53,7 +53,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None recorded yet.
+- [HP 48 FAQ, part 8](https://www.hpcalc.org/hp48/docs/faq/48faq-8.html): question 8.18 explains the text form and the binary form, with two worked examples
 
 ## Samples
 
@@ -85,7 +85,7 @@ Binary format has an 18-byte header, followed by the pixel data.
 
 Although the format only really supports bi-level images, some images are intended to be interpreted as grayscale with 2 bits/pixel (or perhaps more). The physical image consists of the bit-planes stacked vertically. Unfortunately, there does not seem to be any way to detect whether this is the case.
 
-From RECOIL: a binary HP 48 file has the `HPHP48-` line, `1E 2B` at offset 8, and then the length, height and width in numbers of 5 half-bytes. The length begins in the high half of byte 10, and the low half-byte always comes first. The pixels start at offset 18, one bit each: the lowest bit is the leftmost pixel, 1 is black, and a row is filled up to a whole byte. In the text form, `GROB`, the width and the height are followed by the pixels as hexadecimal digits. Each digit is 4 pixels, again with the lowest bit leftmost.
+From RECOIL: a binary HP 48 file has the `HPHP48-` line, `1E 2B` at offset 8, and then the length, height and width in numbers of 5 half-bytes. The length begins in the high half of byte 10, and the low half-byte always comes first. The pixels start at offset 18, one bit each: the lowest bit is the leftmost pixel, 1 is black, and a row is filled up to a whole byte. In the text form, `GROB`, the width and the height are followed by the pixels as hexadecimal digits. Each digit is 4 pixels, again with the lowest bit leftmost. A row in the text form is also filled up to an even number of digits. By the HP 48 FAQ, the first number of 5 half-bytes is `02B1E`, the mark of the object type; the length counts itself, the height, the width and the pixels, so it is the number of half-bytes of the pixels plus 15.
 
 ## Open questions and notes
 
@@ -100,3 +100,4 @@ None recorded yet.
 - [recoil: `recoil.fu` line 5296](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L5296)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 182
 - Date: [Wikipedia: HP 48 series](https://en.wikipedia.org/wiki/HP_48_series) (first calculator of the series)
+- [HP 48 FAQ, part 8](https://www.hpcalc.org/hp48/docs/faq/48faq-8.html)

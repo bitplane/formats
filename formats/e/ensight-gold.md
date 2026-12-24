@@ -72,8 +72,9 @@ None recorded yet.
 | `VARIABLE` | one line for each quantity: its kind, a description of up to 19 characters, the file |
 | `TIME` | steps of time |
 | `FILE` | several steps in one file |
+| `MATERIAL` | which materials the cells consist of |
 
-Kinds are constant, scalar, vector, symmetric tensor, asymmetric tensor and complex, each for the points (`per node`) or for the cells (`per element`). `*` in a file name stands for the number of the time step.
+Constants hold for the whole case (`per case`). Scalars, vectors, symmetric and asymmetric tensors, and complex scalars and vectors are given for the points (`per node`) or for the cells (`per element`). `*` in a file name stands for the number of the time step.
 
 **Geometry, Gold, binary.** Every text has exactly 80 bytes, whole numbers and floating point numbers have 4. The order:
 
@@ -82,17 +83,17 @@ Kinds are constant, scalar, vector, symmetric tensor, asymmetric tensor and comp
 3. Perhaps `extents` and six numbers: lowest and highest x, then y, then z.
 4. The parts. Each has `part`, its number, a description, and then points and cells or a block.
 
-Points and cells: `coordinates`, the number of points, their ids if given, then all x, all y, all z. After that, for each kind of cell: its name, the number of cells, their ids if given, and the numbers of the points of each cell. Points count from 1 in every part.
+Points and cells: `coordinates`, the number of points, their ids, then all x, all y, all z. After that, for each kind of cell: its name, the number of cells, their ids, and the numbers of the points of each cell. The ids are there if the line at the top says `given` or `ignore`. They are only labels: a cell names its points by their place in the part, counted from 1.
 
-The names of the kinds are `point`, `bar2`, `bar3`, `tria3`, `tria6`, `quad4`, `quad8`, `tetra4`, `tetra10`, `pyramid5`, `pyramid13`, `penta6`, `penta15`, `hexa8`, `hexa20`, `nsided` and `nfaced`. The number is the number of points. `g_` before a name marks ghost cells, which help with calculations and aren't shown.
+The names of the kinds are `point`, `bar2`, `bar3`, `tria3`, `tria6`, `quad4`, `quad8`, `tetra4`, `tetra10`, `pyramid5`, `pyramid13`, `penta6`, `penta15`, `hexa8`, `hexa20`, `nsided` and `nfaced`. The number is the number of points. For `nsided` (polygons) a list with the number of points of each cell comes before the points. For `nfaced` (bodies with any faces) there are two such lists: the faces of each cell, and the points of each face. `g_` before a name marks ghost cells, which help with calculations and aren't shown.
 
-Block: `block`, perhaps with `rectilinear` or `uniform`, `iblanked`, `with_ghost` or `range`, then the three sizes i, j, k. A curved block lists all x, y and z. A rectilinear one has three lists, one for each direction. A uniform one has a start and a step, three numbers each. i runs fastest, then j, then k.
+Block: `block`, perhaps with `rectilinear` or `uniform`, `iblanked`, `with_ghost` or `range`, then the three sizes i, j, k. With `range`, six more numbers follow: the first and last i, j and k that the file really holds, counted from 1. A curved block lists all x, y and z. A rectilinear one has three lists, one for each direction. A uniform one has a start and a step, three numbers each. After that, `iblanked` adds one whole number for each point (0 outside the model, 1 inside, anything else on an edge), and `with_ghost` one for each cell (0 for a normal cell). i runs fastest, then j, then k.
 
 **Text and Fortran forms.** The text form has the same order, with whole numbers 10 characters wide and other numbers as 12.5 with an exponent. In the Fortran form every record has its length before and after it.
 
-**Quantities.** One line of description, then for each part: `part`, its number, `coordinates`, `block` or the name of a kind of cell, and the numbers. A vector lists all x, then all y, then all z. The six parts of a symmetric tensor come as 11, 22, 33, 12, 13, 23.
+**Quantities.** One line of description, then for each part: `part`, its number, `coordinates`, `block` or the name of a kind of cell, and the numbers. A vector lists all x, then all y, then all z. The six parts of a symmetric tensor come as 11, 22, 33, 12, 13, 23, the nine of an asymmetric one row by row.
 
-**EnSight6.** After the two descriptions and the two id lines comes `coordinates` with one list of all points, each as x, y, z. The parts follow, with numbers of that list. In the text form whole numbers are 8 characters wide.
+**EnSight6.** After the two descriptions and the two id lines comes `coordinates` with one list of all points, each as x, y, z, in the text form after its id. The parts follow. Their cells name the points by id if ids are given, else by place in the list. In the text form whole numbers are 8 characters wide.
 
 **Byte order.** The file doesn't state it. VTK looks at the first part number, which makes sense only one way round, and in Fortran files at the length 80 of the first record.
 

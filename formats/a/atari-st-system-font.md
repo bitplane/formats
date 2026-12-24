@@ -74,3 +74,5 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)
+- [DEGAS Elite font](https://temlib.org/AtariForumWiki/index.php?title=DEGAS_Elite_Font_file_format&action=raw)
+- [Warp9 font](https://temlib.org/AtariForumWiki/index.php?title=Warp9_Font_file_format&action=raw)

@@ -95,7 +95,7 @@ What follows is the later form, as gnuplot and Ghostscript write it. Numbers of 
 
 **Bitmap (235).** One byte says how the dots combine with the page (7 = add black). Then come two bytes: how many squares lie side by side, and how many one below the other. Each square has 32 × 32 dots in 128 bytes: 32 rows of 4 bytes, from the top down. The highest bit is the left dot, and 1 is black. The squares follow row by row. The bitmap lies at the current position, and with enlargement 1 or 2 it has 150 or 75 dots to the inch.
 
-**Quoting.** On a serial line some bytes have another use. Ghostscript replaces 02, 04, 11 and 13 (hexadecimal) by 02 and two hexadecimal digits, and ends the stream with 04.
+**Quoting.** On a parallel connection some bytes have another use. If it is built for that, Ghostscript replaces 02, 04, 11 and 13 (hexadecimal) by 02 and two hexadecimal digits, and ends the stream with 04.
 
 ## Open questions and notes
 

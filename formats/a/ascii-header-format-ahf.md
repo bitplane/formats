@@ -64,11 +64,11 @@ None known.
 
 | Key | Meaning | If missing |
 | --- | --- | --- |
-| `pixels per line` | width | required |
-| `lines` | height | required |
+| `pixels` | pixels in a line | required |
+| `lines` | lines in a picture | required |
 | `bits` | bits in a value | 8 |
 | `format` | `unsigned`, `signed` or `float` | unsigned for 8 bits, signed for 16 and 32 |
-| `values per pixel` | 1 for grey, 3 for red, green and blue; more are allowed | 1 |
+| `values` | values in a pixel: 1 for grey, 3 for red, green and blue; more are allowed | 1 |
 | `frames` | number of pictures | 1 |
 
 Any other entry is allowed, for example a title or a date.

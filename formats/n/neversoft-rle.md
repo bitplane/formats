@@ -26,7 +26,7 @@ Full-screen pictures of the games Neversoft made around 2000, such as Apocalypse
 
 ## How to recognise it
 
-RLE starts with the eight characters `_RLE_16_`. BMR has no signature. ZLB is a gzip file. None of them stores the width.
+RLE starts with the eight characters `_RLE_16_`. BMR has no signature. ZLB is a gzip file. None of them stores the width, except the Dreamcast form, which has it in the BMP file inside. There the first pixel, at offset 14, is `BM`.
 
 ## Versions and variants
 
@@ -73,7 +73,7 @@ Numbers have the low byte first.
 | Offset | Bytes | Meaning |
 | --- | --- | --- |
 | 0 | 8 | `_RLE_16_` |
-| 8 | 4 | unpacked size plus 8 |
+| 8 | 4 | unpacked size plus 8; both readers subtract 8, but the plug-in's own writer adds 10 |
 | 12 | | packed data |
 
 The packed data is a series of 16-bit commands. The lowest 15 bits are a number of pixels, with nothing added. If the top bit is 0, that many 16-bit pixels follow. If it is 1, one pixel follows and is repeated. Runs may go on into the next row.

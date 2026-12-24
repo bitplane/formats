@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["samples", "specification", "original software"]
 ---
@@ -36,7 +36,7 @@ Both documents give the first bytes as `0xFA I1 01 00`. "I1" isn't a hexadecimal
 
 ## What opens it
 
-No program that reads these files was found.
+The registration names two programs of the maker, the BlockFact Verification Tool and the BlockFact Creation Tool. No public program that reads these files was found.
 
 ## Documentation
 
@@ -61,7 +61,7 @@ From the maker's description. No sizes and no byte order are given.
 
 1. First bytes, see above
 2. Parameters: version, and if wanted the method of encryption and whether data are compressed
-3. Block of metadata: a length, then type of the picture, number of the blockchain record, checksum and encryption key; author, date, place, keywords and description if wanted. This block may be encrypted
+3. Block of metadata: a length, then type of the picture, number of the blockchain record, checksum and encryption key; author, date, place, keywords and description if wanted. This block may be encrypted. The description also says that the metadata are usually kept in the blockchain and that the copy in the file is optional; the copy in the blockchain counts
 4. The JPEG or PNG file
 
 The registration gives `FACTI` as the file type on a Macintosh.

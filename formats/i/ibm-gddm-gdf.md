@@ -77,12 +77,13 @@ None recorded yet.
 | C3, 83 | text, in EBCDIC |
 | C5, 85 | curve (fillet) along a list of points |
 | C6, 86 | arc through three points |
-| C7, 87 | full circle or ellipse: centre and size |
+| C7, 87 | full circle or ellipse: centre, and a factor for its size with 8 bits before and 8 bits after the point |
 | D1, 91 | bitmap, start |
 | 92 | bitmap, one row |
 | 93 | bitmap, end |
 | E1, A1 | lines given by steps, one signed byte for x and one for y |
-| 68, 60 | start and end of a filled area |
+| 68 | start of a filled area: 80 without, C0 with its outline; 00 ends it |
+| 60 | end of a filled area, as GDDM itself writes it |
 
 **Attribute orders** set how things look. The main codes are:
 
@@ -110,11 +111,12 @@ With the bit 40 the old value is saved first, and `3F` brings it back. The patte
 
 **Bitmap.** Order 91 has a format (0), the width and the height in dots, two bytes each, and perhaps the size to draw it in coordinates. D1 has the place before that. Each 92 is one row with one bit for each dot, and 1 is drawn. For example, a bitmap of 9 × 4 dots starts with `91 06 0000 0009 0004`, and its first row is `92 02 FF80`.
 
-**Start of the list.** By habit the first order is a comment with the kind of coordinates (2 = whole numbers of 2 bytes, 4 = floating point) and the lowest and highest x and y. Control orders (02) then give the edge of the picture and the starting values.
+**Start of the list.** By habit the first order is a comment. It holds the kind of coordinates in two bytes (2 or 4, the length of a number), then the lowest x, highest x, lowest y and highest y. Control orders (02) then give the edge of the picture and the starting values.
 
 ## Open questions and notes
 
-- The tables leave out the control orders and the details of segments, which the manual has in full.
+- The tables leave out the control orders, the details of segments and a few attributes, which the manual has in full.
+- For the kind of coordinates 4 the manual's table says "4-byte integer", while its text knows only floating point numbers of that length.
 - Programs got the orders from GDDM and stored them in files of their own. Such files don't have the `ADMGDF` records.
 - A search of public code found no reader for GDF. One reader for the related PIF exists.
 

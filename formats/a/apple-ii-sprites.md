@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [DHR](../d/dhr-double-hi-res-raster.md): binary sprites for the double hi-res mode
 
 ## Technical specification
 

@@ -22,7 +22,7 @@ needs: ["date", "samples", "documentation", "original software"]
 
 # TIPS (PlayStation 2)
 
-Pictures of characters in a PlayStation 2 game. One large picture holds square pieces; lists of rectangles say how to put a body, eyes and mouths together from them.
+Pictures of characters in a PlayStation 2 game. One large picture holds small blocks; lists of rectangles say how to put a body, eyes and mouths together from them.
 
 ## How to recognise it
 

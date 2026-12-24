@@ -78,7 +78,7 @@ All fields have 4 bytes unless the table says otherwise. The byte order is that 
 | 160 to 171 | type of data, type of lens and two unknown numbers, 2 bytes each; one unknown number of 4 bytes |
 | 172 to 188 | tilt, five floating point numbers |
 | 192 | numerical aperture, floating point |
-| 196 to 204 | wavelengths |
+| 196 to 204 | three wavelengths, whole numbers; COSMOS uses the first |
 | 208 to 216 | origin x, y and z, floating point |
 | 220 | number of text lines in use |
 | 224 | ten text lines of 80 characters |

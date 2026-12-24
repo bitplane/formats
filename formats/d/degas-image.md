@@ -62,6 +62,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [ST Picture Formats](https://temlib.org/AtariForumWiki/index.php/ST_Picture_Formats)
 - [MultimediaWiki article](http://wiki.multimedia.cx/index.php?title=Degas)
+- [Atari-Forum Wiki: DEGAS Elite Compressed](https://temlib.org/AtariForumWiki/index.php/DEGAS_Elite_Compressed_file_format): the packing and the 32 bytes at the end
 
 ## Samples
 
@@ -129,6 +130,10 @@ From the Atari Forum Wiki, for the plain files: big-endian. A 2-byte resolution,
 
 In a packed file, the packed screen starts at byte 34. It holds one row after another, and in a row first all bytes of the lowest bit plane, then the next plane (40 bytes each in low resolution, 80 in the others). To get screen memory, put the planes back into 2-byte words that take turns. A byte n below 128 means that n + 1 plain bytes follow; above 128, the next byte is repeated 257 - n times. PackBits normally ignores 128; RECOIL takes it as 129 times.
 
+The 32 bytes at the end describe four moving ranges of colours, by the Atari-Forum Wiki. All are 2-byte numbers: 4 first colours, 4 last colours, 4 directions (0 left, 1 off, 2 right) and 4 delays. A delay is stored as 128 less the time in sixtieths of a second.
+
+Each row is packed by itself. DEGAS Elite unpacks into a buffer of 40 bytes and crashes if a code goes past its end, so a writer must end a code at every 40 bytes.
+
 ## Open questions and notes
 
 None recorded yet.
@@ -146,3 +151,6 @@ None recorded yet.
 - [pillow-degas](https://pypi.org/project/pillow-degas/)
 - [archive.org: Degas Elite v1.1](https://archive.org/details/degas-elite-v1.1) (catalogue entry)
 - [Atari Forum Wiki: DEGAS](https://temlib.org/AtariForumWiki/index.php/DEGAS_file_format) and [DEGAS Elite](https://temlib.org/AtariForumWiki/index.php/DEGAS_Elite_file_format) file formats
+- [ST Picture Formats](https://temlib.org/AtariForumWiki/index.php/ST_Picture_Formats)
+- [MultimediaWiki article](http://wiki.multimedia.cx/index.php?title=Degas)
+- [Atari-Forum Wiki: DEGAS Elite Compressed](https://temlib.org/AtariForumWiki/index.php/DEGAS_Elite_Compressed_file_format)

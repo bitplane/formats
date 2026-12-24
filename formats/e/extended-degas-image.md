@@ -53,6 +53,8 @@ This comes from the tool's own source, documentation or format list. No files ha
   - [viewttst.txt](http://cd.textfiles.com/crawlycrypt1/graphics/view132/viewttst.txt) - Defines PI4, PI5. (Also refers to "PI0" format, but that might be a clerical error that should be "PI1".)
 - [Fuckpaint](http://cd.textfiles.com/suzybatari1/falcon/fpaint/)
 - [The Atari A to Z format list](http://cd.textfiles.com/atarilibrary/atari_cd10/DISKS/AC10DISK/ATOZBOOK/APPEND_D.TXT) - Confirms that PI5, PI7, PI8 exist.
+- [Atari-Forum Wiki: DEGAS](https://temlib.org/AtariForumWiki/index.php/DEGAS_file_format): the TT kinds in the words of their author
+- [Atari-Forum Wiki: FuckPaint](https://temlib.org/AtariForumWiki/index.php/FuckPaint_file_format): the Falcon kinds PI4 and PI9
 
 ## Samples
 
@@ -102,6 +104,10 @@ The origin of the other formats, and the total number of formats, is unknown.
 
 No internal data compression is known to be used for any of the formats (the logical .PC4 through .PC9 file extensions have not been observed). But sometimes the entire file is compressed, for example with [Pack-Ice](https://fileformats.archiveteam.org/wiki/Pack-Ice).
 
+#### Where the kinds come from
+
+By the Atari-Forum Wiki, Conny Pettersson of Unit Seventeen proposed the TT kinds in a text that came with View ST. `00 07` (PI4) has 256 colours and `00 04` (PI5) has 16; the bitmap has 153,600 bytes in both. He used the ending PI0 for the ordinary low resolution. The wiki gives the Falcon kind 77,824 bytes for both PI4 and PI9.
+
 ## Open questions and notes
 
 None recorded yet.
@@ -112,3 +118,10 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Extended_DEGAS_image), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 594
 - [recoil: `recoil.fu` line 14663](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L14663)
+- [ST Picture Formats](https://temlib.org/AtariForumWiki/index.php/ST_Picture_Formats)
+- [View ST/TT](http://cd.textfiles.com/crawlycrypt1/graphics/view132/)
+- [viewttst.txt](http://cd.textfiles.com/crawlycrypt1/graphics/view132/viewttst.txt)
+- [Fuckpaint](http://cd.textfiles.com/suzybatari1/falcon/fpaint/)
+- [The Atari A to Z format list](http://cd.textfiles.com/atarilibrary/atari_cd10/DISKS/AC10DISK/ATOZBOOK/APPEND_D.TXT)
+- [Atari-Forum Wiki: DEGAS](https://temlib.org/AtariForumWiki/index.php/DEGAS_file_format)
+- [Atari-Forum Wiki: FuckPaint](https://temlib.org/AtariForumWiki/index.php/FuckPaint_file_format)

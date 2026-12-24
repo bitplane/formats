@@ -30,7 +30,7 @@ No sign for recognising it is known. The file begins with a File Descriptor, who
 
 ## Versions and variants
 
-The manual calls a smaller set of orders "Base PIF". All programs that exchange pictures should understand it.
+The manual calls a smaller set of orders "Base PIF". GDDM can read all files of this kind. To get one, it advises to leave out bitmaps, areas with holes, loaded sets of patterns and markers, and special ways of mixing colours.
 
 ## What opens it
 
@@ -73,9 +73,9 @@ The parts come in this order:
 6. Definitions of character sets.
 7. Definitions of line types.
 
-Comments may stand anywhere except inside the definitions. The drawing orders are those of GDF, with these differences: 60 always ends an area, and 11, 41, 53, 71, 72 and 73 have no effect on the personal computer.
+Comments may stand anywhere except inside the definitions. The drawing orders are those of GDF with whole numbers, with these differences on the personal computer: only `6000` ends an area, as `6800` would start one, and 11, 41, 53, 71, 72 and 73 have no effect.
 
-On a personal computer PIF is a normal DOS file. On a mainframe it is kept in records of 80 bytes, and IBM's programs ADMUPCT and ADMUPCV convert it.
+On a personal computer PIF is a normal DOS file. On a mainframe it is kept in records, usually of 400 bytes, and an order can go on in the next record. IBM's programs ADMUPCT and ADMUPCV convert between PIF and GDF there.
 
 ## Open questions and notes
 

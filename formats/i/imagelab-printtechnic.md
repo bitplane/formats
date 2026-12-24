@@ -49,6 +49,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ### More links
 
 - [Manual: Using Image Lab™ Software with the Gel Doc™ EZ System](http://www.bio-rad.com/webroot/web/pdf/lsr/literature/Bulletin_10019683.pdf)
+- [Atari-Forum Wiki: ImageLab](https://temlib.org/AtariForumWiki/index.php/ImageLab_file_format): the header; says that the endings `.B&W` and `.B_W` mean the same
 
 ## Samples
 
@@ -77,3 +78,5 @@ RECOIL lists it as an Atari Falcon format. The ArchiveTeam wiki links it to labo
 - [recoil: `recoil.fu` line 14555](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L14555)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 208
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (ImageLab bitmap)
+- [Manual: Using Image Lab™ Software with the Gel Doc™ EZ System](http://www.bio-rad.com/webroot/web/pdf/lsr/literature/Bulletin_10019683.pdf)
+- [Atari-Forum Wiki: ImageLab](https://temlib.org/AtariForumWiki/index.php/ImageLab_file_format)

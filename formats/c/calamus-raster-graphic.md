@@ -53,6 +53,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [deark: `misc2.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c), module `crg`
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeCrg`
+- [Atari-Forum Wiki: Calamus Raster Graphic](https://temlib.org/AtariForumWiki/index.php/Calamus_Raster_Graphic_file_format): the same header, and the two bytes at the end
 
 ## Samples
 
@@ -108,6 +109,8 @@ The compressed data consists of a code byte, followed by one or more data bytes,
 
 After decompression, pixels are in left-to-right, top-to-bottom order. The format is 8 pixels per byte, most significant bit first, white is 0. Rows are padded to the next byte boundary.
 
+By the Atari-Forum Wiki, two more bytes follow the packed pixels. Their meaning isn't known; `FF FF` was seen, and `0D 0A` in files by EC-Paint. It also takes the `00 80` at offset 18 for a code for the page size.
+
 ## Open questions and notes
 
 None recorded yet.
@@ -121,3 +124,5 @@ None recorded yet.
 - [recoil: `recoil.fu` line 12500](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L12500)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 84
 - [Wikipedia: Calamus](https://en.wikipedia.org/wiki/Calamus_%28software%29)
+- [deark: `misc2.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c)
+- [Atari-Forum Wiki: Calamus Raster Graphic](https://temlib.org/AtariForumWiki/index.php/Calamus_Raster_Graphic_file_format)

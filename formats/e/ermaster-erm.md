@@ -44,7 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [ERMaster manual](https://ermaster.sourceforge.net/content/manual/en/index.html): the program, and that an `.erm` file is XML.
-- [PersistentXmlImpl.java](https://github.com/roundrop/ermasterr/blob/3814220ebf821feb18a0ca981742314a17f7a066/src/org/insightech/er/editor/persistent/impl/PersistentXmlImpl.java) of ERMasterR: writes every element of the file. [XMLLoader.java](https://github.com/roundrop/ermasterr/blob/3814220ebf821feb18a0ca981742314a17f7a066/src/org/insightech/er/editor/persistent/impl/XMLLoader.java) is the matching reader (not read for this page).
+- [PersistentXmlImpl.java](https://github.com/roundrop/ermasterr/blob/3814220ebf821feb18a0ca981742314a17f7a066/src/org/insightech/er/editor/persistent/impl/PersistentXmlImpl.java) of ERMasterR: writes every element of the file. [XMLLoader.java](https://github.com/roundrop/ermasterr/blob/3814220ebf821feb18a0ca981742314a17f7a066/src/org/insightech/er/editor/persistent/impl/XMLLoader.java)is the matching reader.
 
 ## Samples
 
@@ -72,11 +72,11 @@ Inside `<diagram>` come, among others:
 | `dictionary` | words: names and types that columns refer to |
 | `contents` | everything on the drawing |
 | `column_groups` | groups of columns used in several tables |
-| `test_data_list`, `sequence_set`, `trigger_set`, `change_tracking_list` | data for the database, not drawn |
+| `tablespace_set`, `test_data_list`, `sequence_set`, `trigger_set`, `change_tracking_list` | data for the database, not drawn |
 
-**On the drawing** there are `table`, `view`, `note` and `image`. Each has `id`, `height`, `width`, `font_name`, `font_size`, `x`, `y`, `color` and `connections`. A table has its names and `columns`. A note has `text`. An image has its picture data as text, with hue, saturation, brightness and transparency.
+**On the drawing** there are `table`, `view`, `note` and `image`. Each has `id`, `height`, `width`, `font_name`, `font_size`, `x`, `y`, `color` and `connections`. A table has its names and `columns`. A note has `text`. An image has its picture data in Base64, with hue, saturation, brightness and transparency.
 
-**Lines** are stored under `connections`: `relation` between tables, `comment_connection` for notes. Both have an `id`, `source` and `target` (ids of the two objects), the places where the line meets them (`source_xp`, `source_yp`, `target_xp`, `target_yp`), and corners as `bendpoint` with `relative`, `x` and `y`. A relation also has the numbers at its ends, `parent_cardinality` and `child_cardinality`.
+**Lines** are stored under `connections` of the object where they end: `relation` between tables, `comment_connection` for notes. Both have an `id`, `source` and `target` (ids of the two objects), the places where the line meets them (`source_xp`, `source_yp`, `target_xp`, `target_yp`), and corners as `bendpoint` with `relative`, `x` and `y`. A relation also has the numbers at its ends, `parent_cardinality` and `child_cardinality`.
 
 ## Open questions and notes
 

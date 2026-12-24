@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["MS-DOS"]
 developers: ["Peter Moor"]
 first_released: "<=2001"
-date_basis: "sourced limit: the date of the first data"
+date_basis: "sourced limit: the release of the oldest known files"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -83,7 +83,7 @@ A position is two lines: x, then y. The screen modes are those of QuickBasic, su
 
 **Shift** in QCF3 adds to all positions: `@` 10, `!` 50, `A` 100, `U` 150. Anything else adds nothing.
 
-**Colour changes** in QCF3 are single characters on a line between positions: `a` to `p` for colours 0 to 15, `!` the next colour, `?` the one before, `@` a random one.
+**Colour changes** in QCF3 are single characters on a line between positions: `a` to `p` for colours 0 to 15, `!` the next colour, `?` the one before, `@` a random one. With a 9 on line 10 they have no effect.
 
 ## Open questions and notes
 

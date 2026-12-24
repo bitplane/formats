@@ -45,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 The layout below comes from RECOIL.
 
 - <https://www.atariuptodate.de/en/567/public-painter>
+- [Atari-Forum Wiki: Public Painter](https://temlib.org/AtariForumWiki/index.php/Public_Painter_file_format): the header and a short unpacker by Lonny Pursell
 
 ## Samples
 
@@ -72,3 +73,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Public_Painter), CC0
 - [recoil: `recoil.fu` line 12467](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L12467)
 - <https://www.atariuptodate.de/en/567/public-painter>
+- [Atari-Forum Wiki: Public Painter](https://temlib.org/AtariForumWiki/index.php/Public_Painter_file_format)

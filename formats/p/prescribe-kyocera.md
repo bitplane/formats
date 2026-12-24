@@ -60,9 +60,9 @@ After `!R!` comes a space or a new line. Commands may be written in upper or low
 
 **Drawing.** `MAP`, `MRP` and `MZP` move the position. `MAP` counts from the top and left margins, `MRP` from the current place, `MZP` from the edges of the paper. `DAP`, `DRP` and `DZP` draw lines in the same three ways. `BOX`, `BLK` (filled), `CIR`, `ARC` and `PIE` draw shapes. `SPD` sets the line width, `DPAT` the dashes. Paths are built from commands such as `PMZP`, `PDZP`, `PCZP` and `PARC`, then closed, outlined or filled (`CLSP`, `STRK`, `FILL`). `FPAT` defines a fill pattern of 8 × 8 dots by eight numbers, one for each row, with 128 for the left dot.
 
-**Bitmaps as text.** `STR` sets the resolution: 75 (at the start), 100, 150, 200, 300, 600 or 1200 dots to the inch. `RVRD;` begins the bitmap. Each line then gives a number from 1 to 511, how many groups of 8 dots the row has, and after it the groups as decimal numbers from 0 to 255, separated by commas. In a group 128 is the left dot, and 1 is black. An empty place means 0, and zeros at the end may be left out. `;` ends the row, `ENDR;` the bitmap. A wrong row isn't printed, and neither are the rows after it.
+**Bitmaps as text.** `STR` sets the resolution: 75 (at the start), 100, 150, 200, 300, 600 or 1200 dots to the inch. `RVRD;` begins the bitmap. Each line then gives a number from 1 to 511, how many groups of 8 dots the row has, and after it the groups as decimal numbers from 0 to 255, separated by commas. In a group 128 is the left dot, and 1 is black. An empty place means 0, and zeros at the end may be left out. `;` ends the row, `ENDR;` the bitmap. After it the position lies 1/300 inch lower. `SRO` says whether rows follow the paper or the direction of the page, and can cut the bitmap to a width and height in dots. A wrong row isn't printed, and neither are the rows after it.
 
-**Bitmaps as bytes.** `RVCD` *mode*`;` is followed by a length, a comma and the bytes of one row:
+**Bitmaps as bytes.** `RVCD` *mode*`;` is followed by a length, a comma and that many bytes. The manual does not say that they make up one row. The highest bit is the left dot. Without a mode, 0 holds:
 
 | Mode | Packing |
 | --- | --- |
@@ -70,7 +70,7 @@ After `!R!` comes a space or a new line. Commands may be written in upper or low
 | 1 | pairs: a number from 0 to 255, then the byte to repeat |
 | 2 | PackBits: 0 to 127 = bytes to copy (one more than the number), 129 to 255 = repeat the next byte (257 minus the number), 128 = nothing |
 
-`RVCL` does the same for colour, with three bytes for a pixel, red, green and blue. `CMOD 1;` turns colour on, `CID` sets the kind of colours, and `ACLI` gives a colour of the palette.
+`RVCL` does the same for colour, with three bytes for a pixel, red, green and blue. `CMOD 1;` turns colour on (it is on at the start), `CID` sets the kind of colours, and `ACLI` gives a colour of the palette.
 
 ## Open questions and notes
 

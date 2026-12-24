@@ -49,6 +49,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Program manual](http://cd.textfiles.com/crawlycrypt2/falcon/graphics/delmpain/delmanua.txt) (text): says `.del` uses the Crack Art packer
 - [DelmPaint v4.0 on Delta Labs disk DL 151](https://www.deltalabs.biz/atari-pd-serie-dl-151.htm)
+- [Atari-Forum Wiki: DelmPaint](https://temlib.org/AtariForumWiki/index.php/DelmPaint_file_format): both kinds, packed and unpacked
 
 ## Samples
 
@@ -71,9 +72,11 @@ Big-endian. From RECOIL:
 - `.del`: three blocks; the size of the third is not stored, it runs to the end of the file. They unpack to a 256-colour Falcon palette of 1,024 bytes and eight bitplanes.
 - `.dph`: ten blocks. After the palette come four 320 by 240 quarters: top left, top right, bottom left, bottom right.
 
+By the Atari-Forum Wiki, a `.del` file starts with the packed lengths of the first two blocks, 4 bytes each. The colours have 4 bytes: red, green, 0, blue. A `.del` picture can be 320 × 200 or 320 × 240, and a `.dph` picture 640 × 400 or 640 × 480; nothing in the file says which, so the bigger size is assumed.
+
 ## Open questions and notes
 
-None recorded yet.
+- The wiki says once that a `.dph` file has 11 blocks. RECOIL reads 10, and the size of the unpacked picture (308,224 bytes) also needs 10.
 
 ## Sources
 
@@ -81,3 +84,5 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DelmPaint), CC0
 - [DelmPaint manual](http://cd.textfiles.com/crawlycrypt2/falcon/graphics/delmpain/delmanua.txt)
 - [RECOIL: `recoil.fu` line 14745](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L14745) (`DecodeDel`, `DecodeDph`) and [RECOIL: `recoil.fu` line 1908](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L1908) (`UnpackDel`)
+- [DelmPaint v4.0 on Delta Labs disk DL 151](https://www.deltalabs.biz/atari-pd-serie-dl-151.htm)
+- [Atari-Forum Wiki: DelmPaint](https://temlib.org/AtariForumWiki/index.php/DelmPaint_file_format)

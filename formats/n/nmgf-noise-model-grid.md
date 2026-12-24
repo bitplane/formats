@@ -74,7 +74,7 @@ A file is a list of sections. Each has a name of four letters, fixed values, and
 
 **Binary form.** The name is followed by a 4-byte length. It counts groups of 4 bytes and includes the sections inside, but not the name and the length. Numbers have 4 bytes, low byte first. A string is its number of characters and then the characters, filled with spaces to a multiple of 4. A fixed word has 4 characters.
 
-**Text form.** The same with braces and spaces, for example `{TITL Grid Vers 2 3}`.
+**Text form.** The same with braces and spaces, for example `{TITL Grid Vers 2 3}`. Strings stand in double quotes, and coordinates in round brackets with a comma. In a string, a quote or a brace stands between two more braces, as in `{"}`; `{n}` and `{r}` for the ends of lines, and `{1B}` for any character by its number.
 
 **Coordinates** are longitude and latitude in degrees on WGS-84, with east and north positive. `CART` changes to metres or feet from a given point, and `UTMC` to a UTM zone.
 

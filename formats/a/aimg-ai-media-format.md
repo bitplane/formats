@@ -77,9 +77,9 @@ The chunk `aiMg` holds a length (4 bytes, high byte first) and then a record in 
 | `metadata` | See below |
 | `hash` | 32 bytes, SHA-256 |
 
-`metadata` has the name and version of the model, the time in seconds since 1970, width, height, a checksum of the prompt, fields for sound and video, and free fields of the user. If the file is signed, the Ed25519 signature and the public key are here too.
+`metadata` has a mark that the content is made by AI, the name and version of the model, an SHA-256 checksum of the prompt (32 bytes, optional), the kind of content (`image`, `audio` or `video`), the layout of the data (such as `rgb8`), width, height, sample rate, sound channels, frames per second and the time in seconds since 1970. If the file is signed, the Ed25519 signature and the public key are here too.
 
-The checksum covers the metadata fields one after the other and then the picture data.
+The checksum covers the mark, the model's name and version, the prompt's checksum, the kind of content, the layout, the record's `encoding`, width, height, sample rate, channels, frames per second and the time, one after the other with numbers low byte first and missing values left out, and then the picture data. The signature covers the record without the signature and the key.
 
 ## Open questions and notes
 

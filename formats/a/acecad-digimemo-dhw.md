@@ -76,7 +76,7 @@ From the maker's description. Numbers in the head have the low byte first.
 | 32 | 1 | version, 1 |
 | 33 | 2 | width of the page in steps |
 | 35 | 2 | height of the page in steps |
-| 37 | 1 | paper: 0 to 5 are A5, A4, A3, A2, A1, A0; 6 to 9 are B7, B6, B5, B4 |
+| 37 | 1 | paper: 0 to 5 are A5, A4, A3, A2, A1, A0; 6 to 9 are B7, B6, B5, B4 (the description names only 0, 1, 8 and 9; the others are from inkpad's reader) |
 | 38 | 2 | zero |
 
 The example has 5,944 by 8,464 steps.
@@ -86,7 +86,7 @@ The example has 5,944 by 8,464 steps.
 | Bytes | Meaning |
 | --- | --- |
 | 80 to 87 | pen. Bit 0 is 1 when it touches the paper and 0 when it is lifted. Bits 1 and 2 are the colour: 0 black, 1 red, 2 blue, 3 green |
-| 88, then 1 byte | time since the last stroke, in steps of 20 ms |
+| 88, then 1 byte | time since the last stroke, in steps of 20 ms; stands before every stroke but the first of a layer |
 | 90, then 1 byte | number of the layer, written at its end |
 
 **A point** has 4 bytes with 7 bits each: x low, x high, y low, y high. x and y run from 0 to 16,383. The origin is at the lower left corner.

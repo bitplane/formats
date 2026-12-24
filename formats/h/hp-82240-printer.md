@@ -77,7 +77,9 @@ Byte 27 starts a control code. The next byte says what it is:
 | 250, 251 | underline off, on |
 | 252, 253 | double width off, on |
 | 254 | self-test |
-| 255 | reset |
+| 255 | reset: Roman8, normal width, no underline, empty buffer |
+
+After it is switched on, an HP 82240B uses ECMA 94, not Roman8. Double width prints every column twice, and underline fills the bottom row. By tinue's notes both also change graphics.
 
 **Graphics.** One byte is one column of 8 dots. The lowest bit is the top dot, and 1 is black. The next byte is the next column to the right. Graphics and text can share a line. Dots beyond the right edge are lost, while text goes on in the next line. Two lines of graphics touch each other, so a higher picture is sent as strips of 8 rows.
 

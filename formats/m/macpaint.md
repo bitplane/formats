@@ -61,6 +61,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Technical Note PT 24: MacPaint Document Format](https://web.archive.org/web/20170323225713/http://idea2ic.com/File_Formats/macpaint.pdf) (archived copy): Apple's description, 1983, revised June 1989
 - [Technical Note PT24](https://leopard-adc.pepas.com/technotes/pt/pt_24.html), dated 1 October 1988, in a copy of Apple's developer library: the header, the packing and the largest possible size, with Pascal examples that read and write a file
 - [CiderPress II notes](https://github.com/fadden/CiderPress2/blob/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/MacPaint-notes.md)
+- [MacPaint file format](http://preserve.mactech.com/articles/mactech/Vol.01/01.07/MacPaintfiles/index.html), Keith McGreggor, MacTutor volume 1, number 7: the header, the version number, and a C program that writes a file
 - [Macintosh Paint](https://www.fileformat.info/format/macpaint/egff.htm) in the Encyclopedia of Graphics File Formats
 - [Picture format notes](http://www.textfiles.com/programming/FORMATS/pix_fmt.txt), for several formats
 
@@ -90,7 +91,7 @@ Big-endian.
 
 | Offset | Size | Meaning |
 |---|---|---|
-| 0 | 4 | version |
+| 0 | 4 | version: 0 for the default patterns, 2 (any other number, by MacTutor) for the patterns that follow |
 | 4 | 304 | 38 patterns of 8 bytes |
 | 308 | 204 | not used |
 | 512 | | picture |
@@ -117,3 +118,6 @@ The two copies of Technical Note PT24 have different dates: one says 1983, revis
 - [CiderPress II: MacPaint notes](https://github.com/fadden/CiderPress2/blob/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/MacPaint-notes.md)
 - <https://en.wikipedia.org/wiki/MacPaint>
 - [libmwaw: `MWAWDocument.hxx`](https://github.com/deepin-community/libmwaw/blob/9a9790d3d7b5280de5fd03b4f31f7bdb1be3b3b9/inc/libmwaw/MWAWDocument.hxx)
+- [MacPaint file format](http://preserve.mactech.com/articles/mactech/Vol.01/01.07/MacPaintfiles/index.html)
+- [Macintosh Paint](https://www.fileformat.info/format/macpaint/egff.htm)
+- [Picture format notes](http://www.textfiles.com/programming/FORMATS/pix_fmt.txt)

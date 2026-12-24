@@ -45,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [RAG format](http://cd.textfiles.com/atarilibrary/atari_cd07/GRAPHICS/PAINT/RAGDEE/ENGLISH/FORMAT.TXT), Tobias Bonnke: the author's description
+- [Atari-Forum Wiki: Rag-D](https://temlib.org/AtariForumWiki/index.php/Rag-D_file_format): the same description
 
 ## Samples
 
@@ -77,6 +78,8 @@ Numbers are big-endian.
 
 A flag says that 370 bytes of text about the picture follow. Another says that the date and the seconds of work follow.
 
+The flags are four numbers of 2 bytes, and only the first is used: bit 0 for the text, bit 1 for the date. The date has 8 bytes: day (1), month (1), year (2) and seconds of work (4). A palette of 32 bytes is in the form of the Atari ST's hardware, one of 1,024 bytes in that of the Falcon's. Bitplanes take turns every 2 bytes, as in screen memory; pictures with 16 bits per pixel have one 2-byte number for each pixel.
+
 ## Open questions and notes
 
 - The author warns that the length in the file is wrong by one row. RECOIL adds 1 to the height for the same reason.
@@ -88,3 +91,4 @@ A flag says that 370 bytes of text about the picture follow. Another says that t
 - [recoil: `recoil.fu` line 14860](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L14860)
 - <http://cd.textfiles.com/atarilibrary/atari_cd07/GRAPHICS/PAINT/RAGDEE/ENGLISH/FORMAT.TXT>
 - <http://www.pouet.net/prod.php?which=26567>
+- [Atari-Forum Wiki: Rag-D](https://temlib.org/AtariForumWiki/index.php/Rag-D_file_format)

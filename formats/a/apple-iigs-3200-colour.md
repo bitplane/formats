@@ -7,8 +7,8 @@ extensions: ["3201", "sh3", "3200"]
 mime_types: []
 platforms: ["Apple IIGS"]
 developers: ["John Brooks"]
-first_released: "~1989"
-date_basis: "unsourced estimate"
+first_released: "<=1990"
+date_basis: "sourced limit: the date of the oldest description"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -32,9 +32,10 @@ The plain kind has no signature and is 38,400 bytes long. The packed `.3201` kin
 
 | Version | Date | What changed | Source |
 |---|---|---|---|
-| Brooks format (`.sh3`, `.3200`) | not found | Not packed; named after its designer, John Brooks; file type `PIC`, extra type 0002 | [CiderPress II](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/SuperHiRes-notes.md) |
+| Brooks format (`.sh3`, `.3200`) | not found | Not packed; named after its designer, John Brooks; file type `PIC`, extra type 0002 | [CiderPress II](https://github.com/fadden/CiderPress2/blob/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/SuperHiRes-notes.md) |
 | `.3201` | not found | Rows packed with PackBytes | [RECOIL](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu) |
-| [Apple Preferred](../a/apple-preferred.md) | not found | The colours are in a `MULTIPAL` block | [CiderPress II](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/SuperHiRes-notes.md) |
+| [Apple Preferred](../a/apple-preferred.md) | not found | The colours are in a `MULTIPAL` block | [CiderPress II](https://github.com/fadden/CiderPress2/blob/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/SuperHiRes-notes.md) |
+| `NRL` | not found | Rare: starts `CE D2 CC 00`, laid out like `.3201`, with a run-length packing in half-bytes | as above |
 | DreamGrafix | not found | The program's own packed and plain kinds; extra types 8005 and 8003 | as above |
 
 ## What opens it
@@ -48,7 +49,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [CiderPress II: Super hi-res notes](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/SuperHiRes-notes.md)
+- [CiderPress II: Super hi-res notes](https://github.com/fadden/CiderPress2/blob/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/SuperHiRes-notes.md)
+
+- [Apple II File Type Note $C1, extra type 0002](https://appleoldies.ca/graphics/shr/ft_c1.0002_3200_color.pdf): Matt Deatherage, Apple, September 1990: the plain kind, named "Brooks format" after its designer
 
 ## Samples
 
@@ -77,7 +80,8 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date (a limit): Apple file type note $C1, extra type 0002, September 1990
 - [recoil: `recoil.fu` line 8836](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L8836)
-- [CiderPress II: Super hi-res notes](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/SuperHiRes-notes.md)
+- [CiderPress II: Super hi-res notes](https://github.com/fadden/CiderPress2/blob/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/SuperHiRes-notes.md)
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `Decode3201` and `DecodeSh3`
+- [Apple II File Type Note $C1, extra type 0002](https://appleoldies.ca/graphics/shr/ft_c1.0002_3200_color.pdf)

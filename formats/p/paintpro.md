@@ -63,6 +63,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 The same as an uncompressed DEGAS picture: a 16-bit mode word, 16 palette words, then the ST screen bitmap, big-endian. Double-height files just have a bitmap twice as long.
 
+The Atari-Forum Wiki gives two file sizes: 32,034 bytes, and 64,034 with double height (320 × 400, 640 × 400 or 640 × 800 pixels).
+
 ## Open questions and notes
 
 None recorded yet.
@@ -72,3 +74,4 @@ None recorded yet.
 - Date: [Atarimania: PaintPro](https://www.atarimania.com/games/atari-st-utilities-paintpro-28304)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PaintPro), CC0
 - [recoil: `recoil.fu` line 12904](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L12904)
+- [Atari Forum Wiki: PaintPro ST/PlusPaint ST](https://temlib.org/AtariForumWiki/index.php/PaintPro_ST/PlusPaint_ST)

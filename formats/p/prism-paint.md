@@ -56,6 +56,7 @@ Not all of these have been checked against the table above.
 ## Documentation
 
 - [AtariForumWiki: TruePaint/Prism Paint file format](https://temlib.org/AtariForumWiki/index.php/TruePaint/Prism_Paint_file_format)
+- [RECOIL: `DecodeFalconPnt`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L15085): the checks of a reader
 
 ## Samples
 
@@ -75,7 +76,28 @@ None recorded yet.
 
 ## Technical specification
 
-High byte first. A 128-byte header gives the number of colours, width, height, bits per pixel and compression (0 none, 1 PackBits). The palette follows, three 16-bit numbers from 0 to 1000 per colour, in the order used by the Atari's VDI graphics library. Up to 8 bits per pixel the picture is stored in planes. 16 and 24-bit pixels are stored whole.
+Numbers have the high byte first.
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 4 | `PNT` and a byte 0 |
+| 4 | 2 | version, 0x0100 |
+| 6 | 2 | number of colours in the palette; there may be some with 16 or 24 bits per pixel too. RECOIL refuses more than 256 |
+| 8 | 2 | width in pixels |
+| 10 | 2 | height in pixels |
+| 12 | 2 | bits per pixel |
+| 14 | 2 | 0 plain, 1 packed |
+| 16 | 4 | size of the picture data in bytes before packing, with the width rounded up to a multiple of 16 |
+| 20 | 108 | 0 |
+| 128 | 6 per colour | palette: red, green and blue, 2 bytes each from 0 to 1000, in the order of VDI, the Atari's graphics library |
+
+Then comes the picture, from the top row down. Every row is filled up to a multiple of 16 pixels.
+
+- Up to 8 bits per pixel: for each 16 pixels one number of 2 bytes for each bit layer, the lowest layer first.
+- 16 bits: a number of 2 bytes for each pixel, with red in the 5 highest bits, then 6 bits of green and 5 of blue.
+- 24 bits: a byte each for red, green and blue.
+
+Packed data is PackBits: a control byte from 0 to 127 is followed by that many bytes plus 1 to take as they are, and one from 129 to 255 repeats the next byte 257 less the control byte times. Each bit layer of a row is packed on its own, its bytes in a line. Pictures with 16 or 24 bits are packed as if they had 16 or 24 bit layers: first every 16th (or 24th) unit of 2 bytes of the row beginning with the first, then those beginning with the second, and so on.
 
 ## Open questions and notes
 
@@ -89,3 +111,4 @@ None recorded yet.
 - [dexvert: `src/format/image/prismPaint.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/prismPaint.js)
 - [recoil: `recoil.fu` line 15084](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L15084)
 - <https://temlib.org/AtariForumWiki/index.php/TruePaint/Prism_Paint_file_format>
+- [RECOIL: `DecodeFalconPnt`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L15085)
