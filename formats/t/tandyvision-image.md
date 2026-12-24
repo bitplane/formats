@@ -30,7 +30,7 @@ Files start with `56 AA`, the same as Tandyvision video (`.vid`).
 
 ## Versions and variants
 
-The video files have the same header and hold many pictures instead of one.
+The video files (Tandyvision Video, `.vid`) have the same head and palette. Many pictures follow one another in them, up to the end of the file.
 
 ## What opens it
 
@@ -58,7 +58,19 @@ None known.
 
 ## Technical specification
 
-Low byte first. The width is at 12 and the height at 14. The palette starts at 18 with 256 colours of three bytes each. The pixels follow, one byte each, with no packing.
+Numbers have the low byte first.
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 2 | `56 AA` |
+| 2 | 10 | unknown |
+| 12 | 2 | width |
+| 14 | 2 | height |
+| 16 | 2 | unknown |
+| 18 | 768 | palette: red, green, blue for each of 256 colours, 0 to 63 |
+| 786 | | pixels, one byte each, the top row first, not packed |
+
+In a film the next picture follows without a gap. All pictures use the same palette. na_eofdec shows 15 pictures in a second; the file isn't known to tell the speed.
 
 ## Open questions and notes
 
