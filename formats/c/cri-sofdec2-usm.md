@@ -67,7 +67,7 @@ Numbers have the high byte first.
 
 | Offset | Size | Meaning |
 | --- | --- | --- |
-| 0 | 4 | `CRID` list, `@SFV` pictures, `@SFA` sound, `@SBT` subtitles, `@ALP` pictures with how opaque the film is |
+| 0 | 4 | `CRID` list, `@SFV` pictures, `@SFA` sound, `@SBT` subtitles, `@ALP` pictures with how opaque the film is, `@CUE` marks |
 | 4 | 4 | size b without these 8 bytes |
 | 8 | 1 | 0 |
 | 9 | 1 | start h of the data, counted from offset 8, usually 24 |
@@ -107,12 +107,12 @@ The places count from offset 8 of the table. A column has a byte and the place o
 
 The first chunk has the table `CRIUSF_DIR_STREAM` with a row for the file and one for each stream (`filename`, `filesize`, `stmid`, `chno`, …). The table `VIDEO_HDRINFO` has `width`, `height`, `total_frames`, `framerate_n`, `framerate_d`, `mpeg_codec` and others.
 
-`mpeg_codec` is 1 for MPEG-1, 5 for H.264 and 9 for VP9. In the table for sound `audio_codec` is 2 for ADX and 4 for HCA, beside `sampling_rate`, `num_channels` and `total_samples`. MPEG-1 can have an addition by Sofdec: the first number of a square then has 11 bits.
+`mpeg_codec` is 1 for MPEG-1 (PNGCrushCS: also for MPEG-2), 5 for H.264 and 9 for VP9. In the table for sound `audio_codec` is 2 for ADX and 4 for HCA, beside `sampling_rate`, `num_channels` and `total_samples`. MPEG-1 can have an addition by Sofdec: the first number of a square then has 11 bits.
 
 ## Open questions and notes
 
 - The tables aren't in a fixed order, so a reader has to look for the names.
-- FFmpeg and the description of dexvert agree on the chunks and tables.
+- FFmpeg and the descriptions of dexvert and PNGCrushCS agree on the chunks and tables. `@CUE` is only in PNGCrushCS.
 
 ## Sources
 

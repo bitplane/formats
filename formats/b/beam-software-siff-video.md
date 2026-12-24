@@ -1,9 +1,9 @@
 ---
 id: beam-software-siff-video
 name: "SIFF video (Beam Software)"
-also_known_as: ["VBV1", "FCPK", "Beam Video"]
+also_known_as: ["VBV1", "FCPK", "Beam Video", "VBC"]
 kinds: ["animation"]
-extensions: []
+extensions: ["vbc"]
 mime_types: []
 platforms: ["DOS", "Windows"]
 developers: ["Beam Software"]
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "extension", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # SIFF video (Beam Software)
@@ -44,6 +44,7 @@ The file starts with `SIFF`. `VBV1` or `FCPK` stands at offset 8.
 |---|---|
 | [FFmpeg](https://ffmpeg.org/) | shows and converts `VBV1` of version 1 |
 | [NihAV Game Tool](https://nihav.org/game_tool.html) | converts all of them |
+| [OpenKrush](https://github.com/IceReaper/OpenKrush) | plays them in a remake of the KKnD games |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -52,6 +53,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [FFmpeg, `vb.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/vb.c): a reader for the pictures
 - [FFmpeg, `siff.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/siff.c): the parts of the file
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2), file `src/input/decoders/siff.rs`: another reader
+- [OpenKrush, `Vbc.cs`](https://github.com/IceReaper/OpenKrush/blob/297af4c4bc113bcd89b3f62babbe1fd427e041e6/OpenRA.Mods.OpenKrush/Assets/FileFormats/Vbc.cs) and [`VbcFrame.cs`](https://github.com/IceReaper/OpenKrush/blob/297af4c4bc113bcd89b3f62babbe1fd427e041e6/OpenRA.Mods.OpenKrush/Assets/FileFormats/VbcFrame.cs): a reader for the films of the KKnD games
 
 ## Samples
 
@@ -59,7 +61,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The games KKnD: Krush, Kill 'n' Destroy and KKnD2: Krossfire, with films named `.vbc`.
 
 ## Related formats
 
@@ -93,6 +95,7 @@ The file starts with `SIFF`, the size of the rest (4 bytes) and the kind. Then c
 | 8 | picture: size with these 4 bytes (4), data |
 | 0x10 | palette: size with these 4 bytes (4), first colour (1), number of colours (1, 0 = 256), red, green, blue up to 255. In version 2 the size is followed by colours of 2 bytes |
 | 0x20 | time of the frame in thousandths of a second (2). Without it the tool takes 80 |
+| 0x40 | text (subtitles): size with these 4 bytes (4), letters |
 
 **`FCHD`,** the head of `FCPK`: flags (2), width (2), height (2), number of frames (2), 8 unknown bytes. Each frame has: size with these 2 bytes (2), size of the sound (2), time (2), number of colours (2); if this isn't 0, the first colour (2) and the colours, red, green, blue up to 255; the sound, 8 bits without a sign, 22,050 samples in a second; if the flag 0x2000 is set in the head, a general move (2 and 2); the picture. The tool shows 12.5 frames in a second.
 
@@ -127,6 +130,7 @@ In version 2 a frame with a palette of its own has pixels of 1 byte, numbers in 
 
 - FFmpeg shows 12 frames in a second. The NihAV tool works out the rate from the times of the first 16 frames.
 - Where a copy would leave the picture, FFmpeg takes the colour 0, and the NihAV tool stops with an error.
+- OpenKrush shows films of 640 × 240 pixels with each row twice. In later releases of the KKnD games the sound and the text of a film stand in a second file, one for each language, with the same number of frames.
 - The films often stand in `.gob` archives.
 
 ## Sources
@@ -135,3 +139,5 @@ In version 2 a frame with a palette of its own has pixels of 1 byte, numbers in 
 - [FFmpeg, `vb.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/vb.c)
 - [FFmpeg, `siff.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/siff.c)
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)
+- [OpenKrush, `Vbc.cs`](https://github.com/IceReaper/OpenKrush/blob/297af4c4bc113bcd89b3f62babbe1fd427e041e6/OpenRA.Mods.OpenKrush/Assets/FileFormats/Vbc.cs)
+- [OpenKrush, `VbcFrame.cs`](https://github.com/IceReaper/OpenKrush/blob/297af4c4bc113bcd89b3f62babbe1fd427e041e6/OpenRA.Mods.OpenKrush/Assets/FileFormats/VbcFrame.cs)

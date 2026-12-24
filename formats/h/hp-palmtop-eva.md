@@ -31,7 +31,7 @@ The letters `EVA3` or `EVA5` at the start.
 ## Versions and variants
 
 - EVA3: without sound and packing
-- EVA4: between the two, not described
+- EVA4: the head of EVA3 with packed pictures, without sound
 - EVA5: with sound and packing
 - [EVA](../e/eva.md) is another format with the same name
 
@@ -46,7 +46,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - dexvert, [`evaVideo.txt`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2avi/evaVideo/evaVideo.txt): description, with a reader beside it whose file says it was written by an AI program
-- PNGCrushCS, [`eva-format.md`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Video/Formats/Eva/eva-format.md): description
+- MultimediaWiki, [EVA](https://wiki.multimedia.cx/index.php?title=EVA): description of all three versions
+- PNGCrushCS, [`eva-format.md`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Video/Formats/Eva/eva-format.md): description made from that of MultimediaWiki
 
 ## Samples
 
@@ -66,6 +67,8 @@ Numbers have the low byte first. After the 4 letters comes a comment of any leng
 
 **Head of EVA3:** number of pictures (2), pictures in a second (1), 0 (1). Then come the pictures with 2208 bytes each.
 
+**EVA4** has the same head. Each picture is its packed size (2) and the packed data, as in EVA5 (MultimediaWiki).
+
 **Head of EVA5:**
 
 | Offset | Size | Meaning |
@@ -74,7 +77,7 @@ Numbers have the low byte first. After the 4 letters comes a comment of any leng
 | 2 | 2 | width, 96 |
 | 4 | 2 | height, 92 |
 | 6 | 1 | bits of a pixel, 2 |
-| 7 | 1 | width to height as shown × 16, 0x18 for 3 to 2 |
+| 7 | 1 | width to height as shown × 16, 0x18 for 3 to 2 (dexvert). Pictures in a second (MultimediaWiki) |
 | 8 | 1 | kind of sound k |
 | 9 | 2 | samples in a second r |
 | 11 | 2 | bytes of sound at each picture a |
@@ -86,23 +89,24 @@ Then come the pictures, each with a bytes of sound, the size of the packed pictu
 
 **Sound.** The samples have no sign and one channel. k = 0: 8 bits. k = 1: 4 bits, high half first. k = 2: 2 bits, highest first. They are the upper bits of a sample with 8 bits.
 
-**Packing of EVA5.** It works on the 2208 bytes of the picture, which starts as a copy of the last one. The place starts at 0. The upper 2 bits of a byte tell what to do:
+**Packing of EVA4 and EVA5.** It works on the 2208 bytes of the picture, which starts as a copy of the last one. The place starts at 0. The upper 2 bits of a byte tell what to do:
 
 | Bits | Meaning |
 | --- | --- |
 | `00aaabbb` | go on by a bytes, then copy b bytes that follow |
 | `01aaaaaa` | go on by a bytes |
 | `10bbbbbb` | copy b bytes that follow |
-| `11aaaccc` | go on by a bytes, then write the byte before the new place c times |
+| `11aaaccc` | go on by a bytes, then write one byte c times: the one before the new place (dexvert), or the next one of the packed data (MultimediaWiki) |
 
-All numbers count from 0, nothing is added. The byte before the place can be one from the last picture. After the last command the place is 2208.
+All numbers count from 0, nothing is added. In the first reading the byte before the place can be one from the last picture. After the last command the place is 2208.
 
 ## Open questions and notes
 
-- Written from the description in dexvert. The one in PNGCrushCS wasn't compared.
+- The descriptions disagree on the command `11aaaccc` and on the byte at offset 7. That of dexvert says that it rests on the maker's own description and code, and on the original player. No file was opened to decide it.
 
 ## Sources
 
 - Date: no source
 - [`evaVideo.txt`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2avi/evaVideo/evaVideo.txt)
+- [EVA](https://wiki.multimedia.cx/index.php?title=EVA)
 - [`eva-format.md`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Video/Formats/Eva/eva-format.md)
