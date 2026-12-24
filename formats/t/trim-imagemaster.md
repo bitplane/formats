@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "library"
 status: researched
 needs: []
 ---
@@ -41,10 +41,9 @@ TRIM is in every version of Imagemaster R/t that was looked at: 1.00 (August 199
 
 ## What opens it
 
-No open reader was found.
-
 | Program | What it does |
 |---|---|
+| [pillow-imagemaster](https://github.com/bitplane/pillow-imagemaster) (Pillow plugin) | load and save. It mends the masks that Imagemaster spoils |
 | Imagemaster R/t (closed, Amiga) | load and save |
 
 ## Documentation

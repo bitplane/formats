@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "library"
 status: researched
 needs: ["samples"]
 ---
@@ -39,10 +39,9 @@ Both kinds can have 4 or 8 planes, for 16 or 256 colours. 8 planes are for compu
 
 ## What opens it
 
-No open reader was found.
-
 | Program | What it does |
 |---|---|
+| [pillow-imagemaster](https://github.com/bitplane/pillow-imagemaster) (Pillow plugin) | load |
 | Imagemaster (closed, Amiga) | load and save |
 
 ## Documentation

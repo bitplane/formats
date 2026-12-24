@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "library"
 status: researched
 needs: ["samples"]
 ---
@@ -40,10 +40,9 @@ One layout is known. A number in the header says how the see-through parts are s
 
 ## What opens it
 
-No open reader was found.
-
 | Program | What it does |
 |---|---|
+| [pillow-imagemaster](https://github.com/bitplane/pillow-imagemaster) (Pillow plugin) | load and save |
 | REG-Paint V2.R23 (closed, Amiga) | load and save |
 | Imagemaster 1.60 and other Black Belt image programs (closed, Amiga) | load only, with the module `upb8rd`, which drops the see-through parts. The module is the same in every version from 1992 to 1995 |
 

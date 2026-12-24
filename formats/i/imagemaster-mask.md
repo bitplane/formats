@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "library"
 status: researched
 needs: ["date", "samples"]
 ---
@@ -39,10 +39,9 @@ One layout is known. The program saves two kinds of mask in it, and nothing in t
 
 ## What opens it
 
-No open reader was found.
-
 | Program | What it does |
 |---|---|
+| [pillow-imagemaster](https://github.com/bitplane/pillow-imagemaster) (Pillow plugin) | load and save |
 | Imagemaster R/t (closed, Amiga) | load and save |
 
 ## Documentation
