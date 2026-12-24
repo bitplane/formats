@@ -41,12 +41,14 @@ There are no marks. The files are `screen0` to `screen9`, without an ending, `mo
 | Program | What it does |
 |---|---|
 | [ScummVM](https://www.scummvm.org/) | shows them in the game |
+| [might-and-magic-1-graphics-tools](https://github.com/lagdotcom/might-and-magic-1-graphics-tools) | turns the pictures into PNG and puts changed ones back |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
 - ScummVM: [`screen_decoder.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/mm/mm1/gfx/screen_decoder.cpp) for the pixels, [`dta.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/mm/mm1/gfx/dta.cpp) for the collections, [`maps.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/mm/mm1/maps/maps.cpp) for the walls, [`monsters.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/mm/mm1/data/monsters.cpp) and [`title.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/mm/mm1/views/title.cpp)
+- might-and-magic-1-graphics-tools: [`dump.py`](https://github.com/lagdotcom/might-and-magic-1-graphics-tools/blob/91f63bccac73a867509b5112d1713d4040a4a853/dump.py), [`common.py`](https://github.com/lagdotcom/might-and-magic-1-graphics-tools/blob/91f63bccac73a867509b5112d1713d4040a4a853/common.py) and [`recombine.py`](https://github.com/lagdotcom/might-and-magic-1-graphics-tools/blob/91f63bccac73a867509b5112d1713d4040a4a853/recombine.py) read and write all three kinds of file
 - ModdingWiki: [the files of the game](https://moddingwiki.shikadi.net/wiki/Might_and_Magic_Book_One:_The_Secret_of_the_Inner_Sanctum). The page on the pictures that it links to isn't written.
 
 ## Samples
@@ -67,7 +69,7 @@ All numbers are little-endian.
 
 ### Collection (`.dta`)
 
-A 16-bit size of the list, then the list: a 32-bit place for each entry, counted from the end of the list. An entry starts with 2 bytes that are skipped. A `screen` file starts with 2 such bytes as well.
+A 16-bit size of the list, then the list: a 32-bit place for each entry, counted from the end of the list. An entry starts with the size of its packed data in 2 bytes. A `screen` file starts with such a size as well. ScummVM skips it; the graphics tools use it.
 
 ### Packing
 
@@ -81,11 +83,13 @@ The byte 7B hex starts a run: the next byte plus one is the length, and the byte
 
 They follow each other in one packed stream:
 
-| Pieces | Sizes |
-|---|---|
-| 1 to 4 | 32×128, 40×96, 24×64, 16×32 |
-| 5 to 8 | the same again |
-| 9 to 12 | 176×96, 96×64, 48×32, 16×16 |
+| Pieces | Side | Sizes |
+|---|---|---|
+| 1 to 4 | left | 32×128, 40×96, 24×64, 16×32 |
+| 5 to 8 | right | the same again |
+| 9 to 12 | middle | 176×96, 96×64, 48×32, 16×16 |
+
+The graphics tools take 18 sets of walls from the file.
 
 ### Colours
 
@@ -93,11 +97,14 @@ The files have no palette. The program picks 4 of the 16 EGA colours: 0, 2, 4 an
 
 ## Open questions and notes
 
-- One search found no other description of the layout.
+- The graphics tools show everything in one CGA palette. The real colours are only in the program.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Might_and_Magic_Book_One:_The_Secret_of_the_Inner_Sanctum> (Apple II 1986, other computers 1987 and 1988)
+- [`dump.py`](https://github.com/lagdotcom/might-and-magic-1-graphics-tools/blob/91f63bccac73a867509b5112d1713d4040a4a853/dump.py)
+- [`common.py`](https://github.com/lagdotcom/might-and-magic-1-graphics-tools/blob/91f63bccac73a867509b5112d1713d4040a4a853/common.py)
+- [`recombine.py`](https://github.com/lagdotcom/might-and-magic-1-graphics-tools/blob/91f63bccac73a867509b5112d1713d4040a4a853/recombine.py)
 - [`screen_decoder.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/mm/mm1/gfx/screen_decoder.cpp)
 - [`dta.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/mm/mm1/gfx/dta.cpp)
 - [`maps.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/mm/mm1/maps/maps.cpp)

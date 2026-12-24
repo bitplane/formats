@@ -22,11 +22,11 @@ needs: ["date", "original software"]
 
 # IDES GPC
 
-A picture format from computer games for the Japanese PC-98 computers. IDES is the name of a game maker.
+A picture format from computer games for the Japanese PC-98 computers. IDES is the name of a game maker. It is the same format as [PC-98 GPC](../a/adv98-gpc.md); that page has the full description.
 
 ## How to recognise it
 
-Files begin with `PC98` (GARbro).
+Files begin with `PC98)GPCFILE`, three spaces and a zero byte.
 
 Names other tools give it: `IDES GPC Image`.
 
@@ -45,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found yet.
+See [PC-98 GPC](../a/adv98-gpc.md).
 
 ## Samples
 
@@ -57,11 +57,11 @@ None found yet.
 
 ## Related formats
 
-None recorded yet.
+- [PC-98 GPC (GPC, GPA)](../a/adv98-gpc.md): the same format, with its animations
 
 ## Technical specification
 
-From GARbro: little-endian. The header has the line order at offset 16 and the places of the colours and the picture at offsets 20 and 24. There are 16 colours in four bitplanes, packed with bit masks that mark which bytes are stored.
+From GARbro: little-endian. The header has the line order at offset 16 and the places of the colours and the picture at offsets 20 and 24. There are 16 colours in four bitplanes, packed with bit masks that mark which bytes are stored. The steps are on the page [PC-98 GPC](../a/adv98-gpc.md).
 
 ## Open questions and notes
 

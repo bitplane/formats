@@ -56,7 +56,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Elf GP4](elf-gp4.md): from Elf's games for the PC-98 computer
 
 ## Technical specification
 

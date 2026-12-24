@@ -51,7 +51,7 @@ None recorded yet.
 ## Related formats
 
 - [id Software graphics file (EGAGRAPH)](../e/egagraph.md): how id Software stored its 16-colour graphics one step later
-- [Dangerous Dave 2 graphics (INTRO.DD2, TILES.DD2)](../d/dangerous-dave-2-graphics.md): the files of the next Dave game
+- [Dangerous Dave 2 graphics (.DD2)](../d/dangerous-dave-2-graphics.md): the files of the next Dave game
 
 ## Technical specification
 

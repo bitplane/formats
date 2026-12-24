@@ -37,12 +37,14 @@ Some files are cut short on purpose. The pictures of the beaches say that they a
 | Program | What it does |
 |---|---|
 | [Engie File Converter](https://github.com/Nyerguds/EngieFileConverter) | reads and writes. Lines that are missing become black |
+| [kotbpak.py](https://github.com/vs-sr-dev/pc-themepark-doc/blob/c581fb9d36767b0ef318f3937d2f73abe9938d1b/tools/kotbpak.py) | reads. The commits of its repository are marked as written with Claude, an AI tool |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
 - [ModdingWiki: Kings of the Beach PAK Format](https://moddingwiki.shikadi.net/wiki/Kings_of_the_Beach_PAK_Format)
+- [`kotbpak.py`](https://github.com/vs-sr-dev/pc-themepark-doc/blob/c581fb9d36767b0ef318f3937d2f73abe9938d1b/tools/kotbpak.py): a second reader, worked out from the 36 pictures of the game alone, without the wiki page. It agrees on the packing, the size at the end and the order of the planes, and counts four pictures of courts with 85 lines
 - Source: Engie File Converter's [`FileImgKotBPak.cs`](https://github.com/Nyerguds/EngieFileConverter/blob/215f3779028c653f50221e5cd0da04ecee76d054/EngieFileConverter/Domain/FileTypes/EA/FileImgKotBPak.cs)
 
 ## Samples
@@ -73,10 +75,11 @@ Each row has four parts of width/8 bytes, one for each bit of the colour number,
 
 ## Open questions and notes
 
-- The wiki page and the converter come from the same person; a search found no other reader.
+- The wiki page and the converter come from the same person. The third source was written with an AI tool, but it was checked against all pictures of the game.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Kings_of_the_Beach>
+- [`kotbpak.py`](https://github.com/vs-sr-dev/pc-themepark-doc/blob/c581fb9d36767b0ef318f3937d2f73abe9938d1b/tools/kotbpak.py)
 - [ModdingWiki: Kings of the Beach PAK Format](https://moddingwiki.shikadi.net/wiki/Kings_of_the_Beach_PAK_Format)
 - [`FileImgKotBPak.cs`](https://github.com/Nyerguds/EngieFileConverter/blob/215f3779028c653f50221e5cd0da04ecee76d054/EngieFileConverter/Domain/FileTypes/EA/FileImgKotBPak.cs)

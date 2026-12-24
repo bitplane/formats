@@ -1,9 +1,9 @@
 ---
 id: adv98-gpc
-name: "Adv98 GPC"
-also_known_as: ["GPC", "PC98 GPCFILE"]
-kinds: ["raster"]
-extensions: ["gpc"]
+name: "PC-98 GPC (GPC, GPA)"
+also_known_as: ["Adv98 GPC", "IDES GPC", "PC98 GPCFILE", "PC98 GPAFILE"]
+kinds: ["raster", "animation"]
+extensions: ["gpc", "gpa"]
 mime_types: []
 platforms: ["NEC PC-98"]
 developers: []
@@ -14,39 +14,47 @@ registry_ids:
   pronom: []
   wikidata: []
   loc: []
-  dexvert: []
+  dexvert: ["idesGPC"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "original software"]
 ---
 
-# Adv98 GPC
+# PC-98 GPC (GPC, GPA)
 
-A picture in 16 colours for games on the Japanese NEC PC-98 computer. GARbro, the program that reads it, calls the engine behind these games Adv98.
+Pictures (GPC) and animations (GPA) in 16 colours for games on the Japanese NEC PC-98 computer. Most PC-98 games by FairyTale use them. Tools name the format in different ways: GARbro calls the engine Adv98, and dexvert calls the pictures IDES GPC.
 
 ## How to recognise it
 
-The file starts with `PC98)GPCFILE`, three spaces and a zero byte. The extension is `.gpc`.
+The file starts with `PC98)GPCFILE` or `PC98)GPAFILE`, three spaces and a zero byte.
 
 ## Versions and variants
 
-None found.
+| Extension | Signature | Holds |
+|---|---|---|
+| `.gpc` | `PC98)GPCFILE` | one picture |
+| `.gpa` | `PC98)GPAFILE` | the frames of an animation, each with its own size and place |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| [GARbro](https://github.com/crskycode/GARbro) (open source, Windows) | reads |
+| [GARbro](https://github.com/crskycode/GARbro) (open source, Windows) | reads GPC |
+| [lime-juice](https://github.com/FuzionCD/lime-juice) (open source) | turns GPC into PNG and GPA into GIF, and back |
+| [gpc2bmp](https://github.com/HolografixFinn/gpc2bmp) (open source) | turns GPC into BMP |
+| [wuimg](https://codeberg.org/kaleido/wuimg) (open source) | reads GPC; its author notes one game file that comes out wrong |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-None found. [GARbro's source](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/Legacy/Adv98/ImageGPC.cs) is used here. One search found no other description or reader.
+- [lime-juice, `gpc-gpa.md`](https://github.com/FuzionCD/lime-juice/blob/1b862f087e3b9b985f17af3ee744aca2607c72be/doc/gpc-gpa.md): a full description of both files, copied from the SuperSakura project
+- [GARbro, `ImageGPC.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/Legacy/Adv98/ImageGPC.cs): a reader for GPC
+- [lime-juice, `gpa_decode.cpp`](https://github.com/FuzionCD/lime-juice/blob/1b862f087e3b9b985f17af3ee744aca2607c72be/src/codec/gpa/gpa_decode.cpp): a reader for GPA
 
 ## Samples
 
-None recorded yet.
+- [dexvert samples: idesGPC](https://sembiance.com/fileFormatSamples/image/idesGPC/)
 
 ## Original software
 
@@ -54,7 +62,8 @@ None recorded yet.
 
 ## Related formats
 
-[IDES GPC](../i/ides-gpc.md) uses the same extension and is a different format.
+- [IDES GPC](../i/ides-gpc.md): the same format under the name that dexvert uses
+- [PC-98 CSR mouse cursors](adv98-csr.md): from the same games; they borrow the colours of a GPC
 
 ## Technical specification
 
@@ -62,16 +71,28 @@ All numbers are little-endian.
 
 | Offset | Size | Meaning |
 |---|---|---|
-| 0 | 16 | `PC98)GPCFILE`, three spaces, zero |
-| 16 | 2 | step between rows, see below |
-| 20 | 4 | place of the palette |
-| 24 | 4 | place of the picture |
+| 0 | 16 | signature |
+| 16 | 4 | GPC: step between rows, see below (0 and 1 = none). GPA: number of frames |
+| 20 | 4 | place of the palette, 0 if there is none |
+| 24 | 4 | place of the picture. In GPA, one such number for each frame |
 
-GARbro reads nothing from offset 18 to 19, and nothing after 28.
+The palette starts with the number of colours (16) and the size of one colour (2), 2 bytes each. In each colour, bits 0 to 3 are blue, 4 to 7 red and 8 to 11 green. Animations often have no palette and use that of the picture they belong to.
 
-The palette starts with the number of colours and the size of one colour, 2 bytes each. The size has to be 2. In each colour, bits 0 to 3 are blue, 4 to 7 red and 8 to 11 green.
+In a GPC, 16 bytes stand at the place of the picture, 2 for each number:
 
-At the place of the picture there are 16 bytes: width and height (2 bytes each), then at 10 and 12 the horizontal and vertical place on the screen. The meaning of the others is not known. The packed pixels follow.
+| Offset | Meaning |
+|---|---|
+| 0 | width |
+| 2 | height |
+| 4 | size of the packed data, in some files with these 16 bytes |
+| 6 | 0 |
+| 8 | 4, probably the bits of a pixel |
+| 10, 12 | place on the screen, across and down |
+| 14 | 0 |
+
+In a GPA, each frame starts with five numbers of 2 bytes: step between rows, place across, place down, width, height. The places can be negative.
+
+The packed pixels follow at once.
 
 ### Unpacking
 
@@ -94,8 +115,14 @@ The rows are not stored from top to bottom. With a step of 2, all even rows come
 ## Open questions and notes
 
 - The maker of the engine is not known.
+- The colour that is clear isn't marked. SuperSakura's description says that it is usually colour 0.
+- This format has two pages here, this one and [IDES GPC](../i/ides-gpc.md), because it was first found under two names.
 
 ## Sources
 
 - Date: no source
+- [lime-juice: `gpc-gpa.md`](https://github.com/FuzionCD/lime-juice/blob/1b862f087e3b9b985f17af3ee744aca2607c72be/doc/gpc-gpa.md)
+- [lime-juice: `gpa_decode.cpp`](https://github.com/FuzionCD/lime-juice/blob/1b862f087e3b9b985f17af3ee744aca2607c72be/src/codec/gpa/gpa_decode.cpp)
+- [gpc2bmp: `README.md`](https://github.com/HolografixFinn/gpc2bmp/blob/99767f01f0f2e8076eaab1fdd976c797cb925322/README.md) (games by FairyTale)
+- [wuimg: `src/lib/pc98.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/pc98.c) (taken over from the page on IDES GPC; not checked again, the site refuses automated readers)
 - [GARbro: `ImageGPC.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/Legacy/Adv98/ImageGPC.cs)
