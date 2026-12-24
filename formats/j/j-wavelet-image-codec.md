@@ -70,7 +70,7 @@ None recorded yet.
 
 From PNGCrushCS's reader, whose notes say it follows the JWICTranslator sources; not checked against those sources here.
 
-- 32-byte little-endian header: 4-byte signature, version, width, height, resolution, colour model (0 grey, 2 colour), wavelet used, padded matrix size and number of pyramid levels.
+- 32-byte little-endian header: signature (4 bytes), version (2) at 4, width and height (2 each) at 6, resolution (2) at 10, scale of the colour channels (4) at 12, colour model (1; 0 grey, 1 deep grey, 2 colour) at 16, wavelet used (1) at 17, size of the padded matrix (2 each) at 18, number of pyramid levels for brightness and for colour (1 each) at 22, number of bits (4) at 24, and number of top planes (4) at 28.
 - The picture is a wavelet pyramid coded by zerotree, one bit plane at a time, through the JBIG QM arithmetic coder.
 - Colour pictures are stored as YIQ with the colour channels halved horizontally. The two versions put the channels in a different order.
 
@@ -83,7 +83,7 @@ From PNGCrushCS's reader, whose notes say it follows the JWICTranslator sources;
 
 - Date: <http://fileformats.archiveteam.org/wiki/J_Wavelet_Image_Codec>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/J_Wavelet_Image_Codec), CC0
-- <https://github.com/Hawkynt/PNGCrushCS/tree/main/Hawkynt.FileFormats.Images/Formats/Wic>
+- <https://github.com/Hawkynt/PNGCrushCS/tree/95988469ad164b7bfe605b84417f8775986d2513/Hawkynt.FileFormats.Images/Formats/Wic>
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 219
 - <https://fileinfo.com/extension/wic>
 - Date and software: <https://wavlet.chat.ru/beos.html>

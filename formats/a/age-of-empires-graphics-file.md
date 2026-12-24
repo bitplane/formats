@@ -32,7 +32,7 @@ The first four bytes give the version as text: `2.0N`, `3.0`, `4.0X`, `4.1X` or 
 
 | Version | Date | What changed | Source |
 |---|---|---|---|
-| `2.0N` | 1997 | Age of Empires, Age of Empires II, Star Wars: Galactic Battlegrounds and Age of Empires II: HD | [openage](https://github.com/SFTtech/openage/blob/master/doc/media/slp-files.md) |
+| `2.0N` | 1997 | Age of Empires, Age of Empires II, Star Wars: Galactic Battlegrounds and Age of Empires II: HD | [openage](https://github.com/SFTtech/openage/blob/600a29efc622c575f92668ac98b6e09b2ef1843c/doc/media/slp-files.md) |
 | `3.0` | not found | Age of Empires: Definitive Edition; close to 2.0N | as above |
 | `4.0X` | not found | Definitive Edition; more header fields, several layers per frame | as above |
 | `4.1X` | not found | Definitive Edition, added by a patch; extra data for single pixels | as above |
@@ -49,7 +49,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [openage: SLP files](https://github.com/SFTtech/openage/blob/master/doc/media/slp-files.md), the fullest description, covering all five versions
+- [openage: SLP files](https://github.com/SFTtech/openage/blob/600a29efc622c575f92668ac98b6e09b2ef1843c/doc/media/slp-files.md), the fullest description, covering all five versions
 
 ## Samples
 
@@ -119,7 +119,7 @@ Following are an array of longs, specifying the offset for the commands (see bel
 
 After the array is the command data itself. Each command is a single-byte integer followed by command-specific data. To make the data very compact, the command byte sometimes also contains the command-specific data. For example, the Color List command (0x00) only uses the least-significant bits to specify the command type and the rest of the byte is the number of palette indices to follow.
 
-The following are the known commands:
+The lowest 4 bits of the byte give the command. Commands `0x00` and `0x01` have only 2 bits, so a byte that ends in 0, 4, 8 or C (hexadecimal) is a color list and one that ends in 1, 5, 9 or D is a skip. In version 4.1X each pixel of a list takes two bytes, how long it is shown and then the palette index, and in 32-bit files four: blue, green, red and one more. The following are the known commands:
 
 | Value | Command name | Pixel count | Description |
 |---|---|---|---|
@@ -131,7 +131,7 @@ The following are the known commands:
 | `0x07` | Fill | `>>4 or next` | Fills the specified number of pixels with the following palette index. |
 | `0x0A` | Player color fill | `>>4 or next` | Same as above, but using the player color formula (see Player color list). |
 | `0x0B` | Shadow transparent | `>>4 or next` | Specifies the shadow for a unit, but most SLPs do not use this. |
-| `0x0E` | Shadow player | `next` | Unknown. |
+| `0x0E` | Shadow player | `next` | Unknown. openage describes it in another way: draw the next command only if the picture isn't mirrored; no pixels. `0x1E` is the same for a mirrored picture. |
 | `0x0F` | End of row | `0` | Specifies the end of commands for this row. |
 | `0x4E` | Outline | `1` | When normally drawing a unit, this single pixel acts normally. When the unit is behind something, this pixel is replaced with the player color. |
 | `0x5E` | Outline span | `next` | Same function as above, but supports multiple pixels. |
@@ -155,6 +155,6 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/Age_of_Empires_Graphics_File>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Age_of_Empires_Graphics_File), CC0
 - [dexvert: `src/format/image/slpImage.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/slpImage.js)
-- [openage: SLP files](https://github.com/SFTtech/openage/blob/master/doc/media/slp-files.md)
+- [openage: SLP files](https://github.com/SFTtech/openage/blob/600a29efc622c575f92668ac98b6e09b2ef1843c/doc/media/slp-files.md)
 - [Wikipedia: Age of Empires](https://en.wikipedia.org/wiki/Age_of_Empires)
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `Age of Empires Graphics`

@@ -86,7 +86,11 @@ From deark's source. The Amiga kind is big-endian:
 | 20 | 1 | bits per pixel |
 | 21 | 1 | number of cards |
 
-Then come the palette and the cards, one after another and not packed. The PC kinds are little-endian and have the width before the height.
+Then come the palette and the cards, one after another and not packed. The palette has 2 to the power of the bits per pixel colours, or a quarter of that in HAM mode, with 3 bytes each: red, green, blue. HAM mode is bit 11 of the screen mode. Each row of a card holds one bit plane after another, the lowest bit first, and width / 8 bytes per plane. If the width says 89 to 96, deark takes 88, except for a file with 96 and 4 bits.
+
+RKP 8 and RKP 16 are little-endian: signature (8), length of what follows (4), length of one card (4), width (2), height (2), bits per pixel (1), number of cards (1). Each card begins with its width − 1 and its height − 1 (2 bytes each), which the length of a card doesn't count. In RKP 8 a palette of 256 colours follows (2 bytes each, also not counted), then one byte per pixel. In RKP 16 a pixel has 2 bytes. Both have 5 bits for each colour, with red in the highest.
+
+RKP 24 has numbers of 4 bytes, low byte first, from offset 8 on: length of one card, length of what follows, width, height, bits per pixel, number of cards. The cards start at 1,104. If the length of a card is 0, each is a JPEG file with its length in front (4 bytes).
 
 ## Open questions and notes
 

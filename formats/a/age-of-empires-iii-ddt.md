@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [Game Extractor: `Viewer_BAR_ESPN_DDT_RTS3.java`](https://github.com/wattostudios/GameExtractor/blob/master/src/org/watto/ge/plugin/viewer/Viewer_BAR_ESPN_DDT_RTS3.java), the source this layout comes from
+- [Game Extractor: `Viewer_BAR_ESPN_DDT_RTS3.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_BAR_ESPN_DDT_RTS3.java), the source this layout comes from
 
 ## Samples
 
@@ -70,7 +70,9 @@ From Game Extractor's source. Numbers are little-endian.
 | 8 | 4 | width |
 | 12 | 4 | height |
 
-Indexed pictures then have the number of colours, 16 skipped bytes and the palette's offset. In every kind the offset and length of the largest picture follow. Palette colours take 16 bits: 5-6-5 for kind 0, 5-5-5 for kind 1 and 4-4-4-4 for kind 4.
+Indexed pictures then have the number of colours (4), 16 skipped bytes and the palette's offset (4). In every kind the offset and length of the largest picture follow (4 each). Palette colours take 16 bits: 5-6-5 for kind 0, 5-5-5 for kind 1 and 4-4-4-4 for kind 4.
+
+If the value at 5 isn't 0, extra bits for transparency are mixed in. In indexed pictures with a 4, two bytes stand before every four pixels, with 4 bits of transparency for each, the high half first. In kinds 5 and 6 they stand before each block: with 5, two bytes and then a DXT1 block of 8 bytes; with 6, four bytes and then a DXT3 block of 16. The author of Game Extractor marks these last two as "not quite right yet".
 
 ## Open questions and notes
 
@@ -79,4 +81,4 @@ None recorded yet.
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Age_of_Empires_III>
-- [Game Extractor: `Viewer_BAR_ESPN_DDT_RTS3.java`](https://github.com/wattostudios/GameExtractor/blob/master/src/org/watto/ge/plugin/viewer/Viewer_BAR_ESPN_DDT_RTS3.java)
+- [Game Extractor: `Viewer_BAR_ESPN_DDT_RTS3.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_BAR_ESPN_DDT_RTS3.java)

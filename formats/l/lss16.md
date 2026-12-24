@@ -36,13 +36,13 @@ Only one layout is known.
 
 | Version | Date | What changed | Source |
 |---|---|---|---|
-| Syslinux 1.60 | 10 April 2001 | First version that could show start-up pictures | [list of changes](https://github.com/geneC/syslinux/blob/master/NEWS), [release note](https://mirrors.edge.kernel.org/pub/linux/utils/boot/syslinux/1.xx/syslinux-1.60.lsm) |
+| Syslinux 1.60 | 10 April 2001 | First version that could show start-up pictures | [list of changes](https://github.com/geneC/syslinux/blob/5e426532210bb830d2d7426eb8d8c154d9dfcba6/NEWS), [release note](https://mirrors.edge.kernel.org/pub/linux/utils/boot/syslinux/1.xx/syslinux-1.60.lsm) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| [`ppmtolss16`](https://github.com/geneC/syslinux/blob/master/utils/ppmtolss16) and `lss16toppm` (Syslinux, Perl) | the owner's own scripts: turn a PPM into this format and back |
+| [`ppmtolss16`](https://github.com/geneC/syslinux/blob/5e426532210bb830d2d7426eb8d8c154d9dfcba6/utils/ppmtolss16) and `lss16toppm` (Syslinux, Perl) | the owner's own scripts: turn a PPM into this format and back |
 | [deark](https://entropymine.com/deark/) | decodes the picture |
 | Konvertor | listed by the ArchiveTeam wiki |
 | XnView | named in its format list, depth unknown |
@@ -51,8 +51,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [`ppmtolss16`](https://github.com/geneC/syslinux/blob/master/utils/ppmtolss16): the notes at the top of the script are the specification
-- [SYSLINUX manual](https://github.com/geneC/syslinux/blob/master/doc/syslinux.txt): how the pictures are shown
+- [`ppmtolss16`](https://github.com/geneC/syslinux/blob/5e426532210bb830d2d7426eb8d8c154d9dfcba6/utils/ppmtolss16): the notes at the top of the script are the specification
+- [SYSLINUX manual](https://github.com/geneC/syslinux/blob/5e426532210bb830d2d7426eb8d8c154d9dfcba6/doc/syslinux.txt): how the pictures are shown
 
 ## Samples
 
@@ -75,10 +75,10 @@ Little-endian.
 | 0 | 4 | `0x1413F33D` |
 | 4 | 2 | width |
 | 6 | 2 | height |
-| 8 | 48 | 16 colours, three bytes each, 0 to 63 |
+| 8 | 48 | 16 colours, red, green and blue, one byte each, 0 to 63 |
 | 56 | | pixels |
 
-The pixels are half-bytes. A value different from the pixel before it is one pixel of that colour. The same value again starts a run, and the next half-byte is the length. If that is 0, the next two half-bytes, low one first, give the length minus 16. Each row starts afresh with 0 as "the pixel before", and is filled up to a whole byte.
+The pixels are half-bytes. A value different from the pixel before it is one pixel of that colour. The same value again starts a run, and the next half-byte is the length. If that is 0, the next two half-bytes, low one first, give a number, and the length is that number plus 16. In each byte the low half comes first. Each row starts afresh with 0 as "the pixel before", and is filled up to a whole byte.
 
 ## Open questions and notes
 
@@ -89,7 +89,7 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/LSS16), CC0
 - [deark: `modules/misc2.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 246
-- [`ppmtolss16`](https://github.com/geneC/syslinux/blob/master/utils/ppmtolss16)
-- [SYSLINUX manual](https://github.com/geneC/syslinux/blob/master/doc/syslinux.txt)
+- [`ppmtolss16`](https://github.com/geneC/syslinux/blob/5e426532210bb830d2d7426eb8d8c154d9dfcba6/utils/ppmtolss16)
+- [SYSLINUX manual](https://github.com/geneC/syslinux/blob/5e426532210bb830d2d7426eb8d8c154d9dfcba6/doc/syslinux.txt)
 - Date: [Syslinux 1.60 release note](https://mirrors.edge.kernel.org/pub/linux/utils/boot/syslinux/1.xx/syslinux-1.60.lsm)
-- [Syslinux list of changes](https://github.com/geneC/syslinux/blob/master/NEWS)
+- [Syslinux list of changes](https://github.com/geneC/syslinux/blob/5e426532210bb830d2d7426eb8d8c154d9dfcba6/NEWS)

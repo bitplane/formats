@@ -71,7 +71,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 | 12 | 1 | always 0 |
 | 13 | | packed pixels, to the end of the file |
 
-The picture is cut into squares of 64×64. For each square, a 1 bit means "all one colour" and the next bit gives it: 0 black, 1 white. A 0 bit means that the square is cut into four, and each quarter is treated the same way. Single pixels have only the colour bit.
+The picture is cut into squares of 64×64. For each square, a 1 bit means "all one colour" and the next bit gives it: 0 black, 1 white. A 0 bit means that the square is cut into four, and each quarter is treated the same way. The order is top left, top right, bottom left, bottom right. Single pixels have only the colour bit. The squares go from left to right and from top to bottom, and the bits of a byte are used from the highest down. Where the picture doesn't fill the last squares, the extra pixels are thrown away.
 
 ## Open questions and notes
 

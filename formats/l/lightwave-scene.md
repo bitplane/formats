@@ -48,7 +48,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Scene files](https://documentation.help/LightWave/lwsc.html), from LightWave's own documentation, dated 9 November 2001. It covers version 3 and calls itself an incomplete rough draft.
-- [assimp: LWSLoader.cpp](https://github.com/assimp/assimp/blob/master/code/AssetLib/LWS/LWSLoader.cpp) shows how versions 1 to 4 differ
+- [assimp: LWSLoader.cpp](https://github.com/assimp/assimp/blob/b4af70c194cb7a8d35a3f32e8fe464c28e9a6809/code/AssetLib/LWS/LWSLoader.cpp) shows how versions 1 to 4 differ
 - [LightWave Scene File Format](http://www.martinreddy.net/gfx/3d/LWSC.txt), by NewTek, June 1995, for LightWave 4.0: a full guide to version 1, with every keyword and examples
 
 ## Samples
@@ -109,4 +109,4 @@ None recorded yet.
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `LightWave 3D Scene` (224 files)
 - <https://documentation.help/LightWave/lwsc.html>
 - <http://www.martinreddy.net/gfx/3d/LWSC.txt>
-- <https://github.com/assimp/assimp/blob/master/code/AssetLib/LWS/LWSLoader.cpp>
+- <https://github.com/assimp/assimp/blob/b4af70c194cb7a8d35a3f32e8fe464c28e9a6809/code/AssetLib/LWS/LWSLoader.cpp>

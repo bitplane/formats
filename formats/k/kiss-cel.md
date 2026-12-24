@@ -120,5 +120,5 @@ None recorded yet.
 - [dexvert: `src/format/image/kissCel.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/kissCel.js)
 - [abydos' format list](http://snisurset.net/code/abydos/)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 236
-- [GIMP: `file-cel.c`](https://github.com/GNOME/gimp/blob/master/plug-ins/common/file-cel.c)
-- [GrafX2: `loadsave.c`](https://gitlab.com/GrafX2/grafX2/-/raw/master/src/loadsave.c)
+- [GIMP: `file-cel.c`](https://github.com/GNOME/gimp/blob/233bea6bac344e16e7d70f4cee4d2356c072d529/plug-ins/common/file-cel.c)
+- [GrafX2: `loadsave.c`](https://gitlab.com/GrafX2/grafX2/-/raw/90d4d149424a8f96a9ce9ad371d6400b66974db7/src/loadsave.c)

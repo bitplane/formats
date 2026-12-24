@@ -95,6 +95,8 @@ Many programs write CGM. No single original program was found.
 
 From the Encyclopedia of Graphics File Formats. A file is a list of commands that draw the picture, starting with "begin metafile". There are three ways to write the same commands: as short codes made of letters, in binary, and as readable text. A file can hold several pictures. Pictures made of dots are stored as cells, which can be packed with run lengths or fax codes. Programs may add commands of their own, and many read only part of the standard.
 
+**Commands in the binary form:** each begins at an even offset with a 16-bit word, high byte first. The highest 4 bits are the class, the next 7 the number of the element, and the lowest 5 the length of its data in bytes. Length 31 means that the length is in a second word. Data of odd length is followed by one filling byte. This is how Scribus's reader, `importcgm.cpp`, takes them. It has nothing for data that comes in several parts, so the standard is needed for those.
+
 ## Open questions and notes
 
 None recorded yet.
@@ -103,7 +105,7 @@ None recorded yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/CGM>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/CGM), CC0
-- <https://raw.githubusercontent.com/LibreOffice/core/master/filter/source/config/fragments/filters/CGM___Computer_Graphics_Metafile.xcu>
-- <https://raw.githubusercontent.com/scribusproject/scribus/master/scribus/plugins/import/cgm/importcgm.cpp>
+- <https://raw.githubusercontent.com/LibreOffice/core/3a7f6466a5e0a78109ae5b55555a121eb7477c9f/filter/source/config/fragments/filters/CGM___Computer_Graphics_Metafile.xcu>
+- <https://raw.githubusercontent.com/scribusproject/scribus/5aa8e710903e396cca7e3d6bd8326fe35d36c850/scribus/plugins/import/cgm/importcgm.cpp>
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 80
 - [dexvert: `src/format/image/cgm.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/cgm.js)

@@ -46,7 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Bio-Formats: Amersham Biosciences GEL](https://bio-formats.readthedocs.io/en/stable/formats/amersham-biosciences-gel.html). Its developers have the specification but may not pass it on
-- [Bio-Formats: `GelReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/GelReader.java)
+- [Bio-Formats: `GelReader.java`](https://github.com/ome/bioformats/blob/06a96f3988b0c99b3846853006e34b5617c2b92b/components/formats-gpl/src/loci/formats/in/GelReader.java)
 - [AWare Systems: Molecular Dynamics GEL](https://web.archive.org/web/20220118045154/https://www.awaresystems.be/imaging/tiff/tifftags/docs/gel.html), archived copy; the best public description
 
 ## Samples
@@ -84,5 +84,5 @@ None recorded yet.
 
 - Date: no source
 - [Bio-Formats: Amersham Biosciences GEL](https://bio-formats.readthedocs.io/en/stable/formats/amersham-biosciences-gel.html)
-- [Bio-Formats: `GelReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/GelReader.java)
+- [Bio-Formats: `GelReader.java`](https://github.com/ome/bioformats/blob/06a96f3988b0c99b3846853006e34b5617c2b92b/components/formats-gpl/src/loci/formats/in/GelReader.java)
 - [AWare Systems: Molecular Dynamics GEL](https://web.archive.org/web/20220118045154/https://www.awaresystems.be/imaging/tiff/tifftags/docs/gel.html)

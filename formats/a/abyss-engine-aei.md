@@ -78,8 +78,8 @@ From AEPi's source. Numbers are little-endian.
 - 2 bytes each: width, height, number of textures
 - for each texture: x, y, width, height, 2 bytes each
 - for compressed files, 4 bytes: length of the picture data
-- the picture data
-- 2 bytes: number of fonts; for each, its letters in UTF-16 and a rectangle for each letter
+- the picture data; for files that aren't compressed, 4 × width × height bytes
+- 2 bytes: number of fonts; for each, the number of letters (2 bytes), then all the letters (UTF-16, 2 bytes each), then a rectangle for each letter (x, y, width, height)
 - 1 byte, which may be missing: compression quality
 
 ## Open questions and notes
@@ -91,5 +91,5 @@ From AEPi's source. Numbers are little-endian.
 
 - Date: no source
 - [wuimg: `src/auto.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/auto.c)
-- [AEPi: `constants.py`](https://raw.githubusercontent.com/Trimatix/AEPi/main/src/AEPi/constants.py) and [`AEI.py`](https://raw.githubusercontent.com/Trimatix/AEPi/main/src/AEPi/image/AEI.py)
+- [AEPi: `constants.py`](https://raw.githubusercontent.com/Trimatix/AEPi/7acecbf2d495bb1781fac5a8da18e9ddaf3d416c/src/AEPi/constants.py) and [`AEI.py`](https://raw.githubusercontent.com/Trimatix/AEPi/7acecbf2d495bb1781fac5a8da18e9ddaf3d416c/src/AEPi/image/AEI.py)
 - [Wikipedia: Fishlabs](https://en.wikipedia.org/wiki/Fishlabs)

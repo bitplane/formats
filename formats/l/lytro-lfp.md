@@ -35,7 +35,7 @@ Names other tools give it: `Lytro Light Field Picture web format`, `Lytro Raw im
 | Version | Date | What changed | Source |
 |---|---|---|---|
 | Lytro software, version 1 | 2012 | Sets of JPEG pictures and a 20×20 depth map | [LYTRO meltdown](http://optics.miloush.net/lytro/TheFileFormat.aspx), [lfptools](https://github.com/nrpatel/lfptools) |
-| Lytro software, version 2 | December 2012 | Sets of pictures as H.264 video, a 330×330 depth map, and a separate depth file | [lfptools](https://github.com/nrpatel/lfptools/blob/master/README_V2) |
+| Lytro software, version 2 | December 2012 | Sets of pictures as H.264 video, a 330×330 depth map, and a separate depth file | [lfptools](https://github.com/nrpatel/lfptools/blob/1204b0c840d6b96c4d600d3ce747efb926f70d46/README_V2) |
 
 ## What opens it
 
@@ -50,7 +50,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [LYTRO meltdown: the file format](http://optics.miloush.net/lytro/TheFileFormat.aspx): a detailed description by an outsider
-- [lfptools README](https://github.com/nrpatel/lfptools), and [its notes on version 2](https://github.com/nrpatel/lfptools/blob/master/README_V2)
+- [lfptools README](https://github.com/nrpatel/lfptools), and [its notes on version 2](https://github.com/nrpatel/lfptools/blob/1204b0c840d6b96c4d600d3ce747efb926f70d46/README_V2)
 
 ## Samples
 
@@ -86,7 +86,7 @@ None recorded yet.
 
 - Date: <https://en.wikipedia.org/wiki/Lytro>
 - <https://github.com/nrpatel/lfptools>
-- <https://raw.githubusercontent.com/dbrant/imageformats/master/README.md>
+- <https://raw.githubusercontent.com/dbrant/imageformats/768bce3dd427587327acb04690f4fe2c331df5aa/README.md>
 - <http://optics.miloush.net/lytro/TheFileFormat.aspx>
-- <https://github.com/nrpatel/lfptools/blob/master/README_V2>
+- <https://github.com/nrpatel/lfptools/blob/1204b0c840d6b96c4d600d3ce747efb926f70d46/README_V2>
 - [TrID definitions](https://mark0.net/soft-trid-deflist.html)

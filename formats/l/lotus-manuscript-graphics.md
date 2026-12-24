@@ -80,7 +80,7 @@ Files have a 9-byte header. Byte order is little-endian.
  7       2     Width in bytes. Multiply by 8 to get width in pixels.
  9       var.  Image data
 
-RLE image data uses a simple pixel-oriented format. Each byte encodes a run of white or black pixels. The high bit is the color. The low 7 bits are the number of pixels, with an encoded value of 0 meaning 128.
+RLE image data uses a simple pixel-oriented format. Each byte encodes a run of white or black pixels. The high bit is the color: 1 is black. The low 7 bits are the number of pixels, with an encoded value of 0 meaning 128. Runs go on from one row to the next. In BIT data each byte holds 8 pixels, the highest bit first, and 1 is black too.
 
 ## Open questions and notes
 

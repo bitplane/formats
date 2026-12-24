@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [CiderPress II: Paintworks Animation](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/PaintworksAnim-notes.md), after work by Antoine Vignau
+- [CiderPress II: Paintworks Animation](https://github.com/fadden/CiderPress2/blob/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/PaintworksAnim-notes.md), after work by Antoine Vignau
 
 ## Samples
 
@@ -77,5 +77,5 @@ Some newer programs write 4 as the length of the block. The length of the file h
 
 ## Sources
 
-- <https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/PaintworksAnim-notes.md>
+- <https://github.com/fadden/CiderPress2/blob/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/PaintworksAnim-notes.md>
 - Date: no source

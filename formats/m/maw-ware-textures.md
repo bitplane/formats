@@ -36,7 +36,7 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| [PNGCrushCS](https://github.com/Hawkynt/PNGCrushCS/tree/main/Hawkynt.FileFormats.Images/Formats/MawWareTexture) (C#) | has a reader and a writer |
+| [PNGCrushCS](https://github.com/Hawkynt/PNGCrushCS/tree/95988469ad164b7bfe605b84417f8775986d2513/Hawkynt.FileFormats.Images/Formats/MawWareTexture) (C#) | has a reader and a writer |
 | XnView | reads it, according to PNGCrushCS |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.

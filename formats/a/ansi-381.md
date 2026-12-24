@@ -32,7 +32,7 @@ The file starts with `FIR` and a zero byte (`46 49 52 00`), then the version `01
 
 | Version | Date | What changed | Source |
 |---|---|---|---|
-| INCITS 381-2004 | 2004 | First edition; version text `010` | [BiomDI](https://github.com/usnistgov/biomdi/blob/master/fingerimage/src/include/fir.h) |
+| INCITS 381-2004 | 2004 | First edition; version text `010` | [BiomDI](https://github.com/usnistgov/biomdi/blob/acf76a030b0193faafb55fb469b27741b6aa8874/fingerimage/src/include/fir.h) |
 | ISO/IEC 19794-4 | 2004 | The international version, with a header of 32 bytes in place of 36 | as above |
 
 ## What opens it
@@ -78,7 +78,7 @@ None recorded yet.
 From NIST's BiomDI source, which is in the public domain. The file has a 36-byte header:
 
 - `FIR` + 0 and `010` + 0 (4 bytes each), length of the whole record (6)
-- maker and type of the software, scanner, compliance, quality level of the scan (2 each)
+- maker and type of the software (2 each), the number of the scanner together with a few high bits for its compliance (2), quality level of the scan (2)
 - number of pictures (1), unit of the resolution: 1 inch, 2 centimetre (1)
 - resolution of the scan and of the picture, across and down (2 each)
 - bits per pixel (1), kind of compression (1), reserved (2)
@@ -94,4 +94,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/ANSI_381>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ANSI_381), CC0
 - <https://www.nist.gov/services-resources/software/biomdi-software-tools-supporting-standard-biometric-data-interchange>
-- [BiomDI: `fir.h`](https://github.com/usnistgov/biomdi/blob/master/fingerimage/src/include/fir.h)
+- [BiomDI: `fir.h`](https://github.com/usnistgov/biomdi/blob/acf76a030b0193faafb55fb469b27741b6aa8874/fingerimage/src/include/fir.h)

@@ -74,7 +74,7 @@ Zebra for Windows, for Windows 3.1. No copy was found on archive.org.
 
 ## Technical specification
 
-Low byte first, not packed. The file starts with the number 029A (hex), the version and a comment of 100 bytes. A preview of 100x100 pixels in 16 colours follows, with its palette first. Then come settings of the program, a palette of 256 colours, and the objects: lines, ellipses, rectangles, polygons, stars, texts, tables, bitmaps and WMF pictures. How the objects are stored was not published.
+Low byte first, not packed. The file starts with the number 029A (hex), the version and a comment of 100 bytes. A preview of 100x100 pixels in 16 colours follows, with its palette first: at 104 the 16 colours with 4 bytes each (blue, green, red, unused), and at 168 the pixels, two in a byte with the left one in the high half. A row has 52 bytes, and the bottom row comes first. Then come settings of the program, a palette of 256 colours, and the objects: lines, ellipses, rectangles, polygons, stars, texts, tables, bitmaps and WMF pictures. How the objects are stored was not published.
 
 What the ArchiveTeam wiki says:
 
@@ -91,6 +91,6 @@ Each file also contains a 100×100 pixel "preview" bitmap image.
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 855
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 505
 - <https://www.fileformat.info/format/zbr/egff.htm>
-- <https://github.com/Hawkynt/PNGCrushCS/tree/main/Hawkynt.FileFormats.Images/Formats/ZonerBrush>
+- <https://github.com/Hawkynt/PNGCrushCS/tree/95988469ad164b7bfe605b84417f8775986d2513/Hawkynt.FileFormats.Images/Formats/ZonerBrush>
 - <https://web.archive.org/web/19970606135058/http://www.zoner.com:80/us/zbr_ff.htm>
 - <https://web.archive.org/web/19970606135424/http://www.zoner.com:80/us/Zebrawin.htm>

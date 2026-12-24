@@ -91,7 +91,7 @@ None recorded yet.
 
 - Date: <https://en.wikipedia.org/wiki/Microsoft_Office_97>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Microsoft_Office_Drawing), CC0
-- [LibreOffice: `msdffimp.cxx`](https://github.com/LibreOffice/core/blob/master/filter/source/msfilter/msdffimp.cxx)
+- [LibreOffice: `msdffimp.cxx`](https://github.com/LibreOffice/core/blob/3a7f6466a5e0a78109ae5b55555a121eb7477c9f/filter/source/msfilter/msdffimp.cxx)
 - <https://learn.microsoft.com/en-us/openspecs/office_file_formats/ms-odraw/>
 - <https://chicago.sourceforge.net/devel/docs/escher/index.html>
 - [shared-mime-info](https://gitlab.freedesktop.org/xdg/shared-mime-info): `image/x-msod`

@@ -36,7 +36,7 @@ Not found as a signature. The file is text with ANSI codes; codes ending in `P`,
 
 | Version | Date | What changed | Source |
 |---|---|---|---|
-| Draft | not found | The specification calls itself a beta that may change | [ANSI/2 draft](https://github.com/bricas/image-textmode/blob/master/corpus/specs/ansi2.txt) |
+| Draft | not found | The specification calls itself a beta that may change | [ANSI/2 draft](https://github.com/bricas/image-textmode/blob/20759f45684102a195c8cadf762e6bd741e1e77c/corpus/specs/ansi2.txt) |
 
 ## What opens it
 
@@ -45,7 +45,7 @@ No open reader for the full picture was found.
 ## Documentation
 
 - [artx091a.zip](http://ftp.icm.edu.pl/packages/demos/resources/graphics/artx091a.zip) → ARTWORX.TXT - Contains a draft specification
-  - [ansi2.txt](https://github.com/bricas/image-textmode/blob/master/corpus/specs/ansi2.txt) - Excerpted from the above document
+  - [ansi2.txt](https://github.com/bricas/image-textmode/blob/20759f45684102a195c8cadf762e6bd741e1e77c/corpus/specs/ansi2.txt) - Excerpted from the above document
 
 ## Samples
 
@@ -82,4 +82,4 @@ None recorded yet.
 
 - Date: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/AN2) (about 1996, no source given there)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/AN2), CC0
-- [ANSI/2 draft](https://github.com/bricas/image-textmode/blob/master/corpus/specs/ansi2.txt)
+- [ANSI/2 draft](https://github.com/bricas/image-textmode/blob/20759f45684102a195c8cadf762e6bd741e1e77c/corpus/specs/ansi2.txt)

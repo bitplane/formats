@@ -69,9 +69,13 @@ None recorded yet.
 
 ## Technical specification
 
-Low byte first. The header has 88 bytes, with the number of pictures at 12. Next come 5120 bytes of palettes, the place of each picture, the size of each picture, and a header of 16 bytes for each picture. The pictures follow.
+Low byte first. The header has 88 bytes, 22 numbers of 4 bytes, with the number of pictures at 12, the kind at 20 and the size of all picture data at 80. Next come 5120 bytes of palettes (10 of 256 colours, 2 bytes each), the places of all pictures (4 bytes each), the sizes of all pictures (4 each), and a header of 16 bytes for each picture. The pictures follow, and the places count from the start of the first one.
 
-A packed picture is a list of short commands. The top three bits of a command byte say what to do: copy pixels, skip see-through pixels, repeat a pixel, or start a new line. The other five bits give the number of pixels, minus one. A pixel has 16 bits, five for each colour and one for transparency. In kind 2 it is one byte that points into a palette.
+The header of a picture has the width and height (2 bytes each), its position (2 + 2), the number of the part and the number of parts in a building (1 each), how far the picture above a tile is moved down (2), then one byte each for the side, a shift to the right, the width of the part and a flag for the colours.
+
+A packed picture is a list of short commands. The top three bits of a command byte say what to do: 0 copy pixels, 1 skip see-through pixels, 2 repeat a pixel, 4 start a new line. The other five bits give the number of pixels, minus one. A pixel has 16 bits: the top one for transparency, then five each for red, green and blue. In kind 2 it is one byte that points into a palette.
+
+In kind 3 each part begins with a tile of 512 bytes, 256 plain pixels in the shape of a diamond: 16 rows with 2, 6, 10, 14, 18, 22, 26, 30, 30, 26, 22, 18, 14, 10, 6 and 2 pixels, each in the middle of 30. A packed picture for the space above the tile can follow.
 
 ## Open questions and notes
 

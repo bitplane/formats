@@ -34,7 +34,7 @@ Names other tools give it: `Progressive Graphics image data`.
 
 | Codec version | What changed | Source |
 |---|---|---|
-| 2 | changed header | [`PGFtypes.h`](https://github.com/KDE/digikam/blob/master/core/libs/pgfutils/libpgf/PGFtypes.h) in digiKam's copy of libPGF |
+| 2 | changed header | [`PGFtypes.h`](https://github.com/KDE/digikam/blob/33d0457e20adda97c003f3dee652a1749406ff9f/core/libs/pgfutils/libpgf/PGFtypes.h) in digiKam's copy of libPGF |
 | 4 | 32-bit values, for up to 31 bits per sample | same |
 | 5 | parts of a picture can be decoded alone | same |
 | 6 | header length stored in 32 bits | same |
@@ -85,7 +85,23 @@ What the ArchiveTeam wiki says:
 
 ### Format
 
-PGF files (version 6, at least) begin with a 24-byte fixed header.
+PGF files (version 6, at least) begin with a 24-byte fixed header. Low byte first:
+
+| Offset | Size | Field |
+| ---: | ---: | --- |
+| 0 | 3 | `PGF` |
+| 3 | 1 | version and flags |
+| 4 | 4 | size of the rest of the header: 16 bytes, colour table and user data |
+| 8 | 4 + 4 | width, height |
+| 16 | 1 | number of levels |
+| 17 | 1 | quality: 0 without loss, higher is worse |
+| 18 | 1 | bits per pixel |
+| 19 | 1 | number of channels |
+| 20 | 1 | kind of colours, with the same numbers as in Photoshop |
+| 21 | 1 | used bits per channel |
+| 22 | 2 | version number, from version 7 on |
+
+Indexed pictures then have a table of 256 colours, 4 bytes each.
 
 ## Open questions and notes
 
@@ -97,4 +113,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PGF_(Progressive_Graphics_File)), CC0
 - <https://www.libpgf.org/>
 - <https://en.wikipedia.org/wiki/Progressive_Graphics_File>
-- <https://github.com/KDE/digikam/blob/master/core/libs/pgfutils/libpgf/PGFtypes.h>
+- <https://github.com/KDE/digikam/blob/33d0457e20adda97c003f3dee652a1749406ff9f/core/libs/pgfutils/libpgf/PGFtypes.h>

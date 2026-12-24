@@ -37,7 +37,7 @@ None recorded yet.
 | Program | What it does |
 |---|---|
 | FFmpeg | reads five kinds of pixels |
-| [PNGCrushCS](https://github.com/Hawkynt/PNGCrushCS/tree/main/Hawkynt.FileFormats.Images/Formats/MegaluxFrame) (C#) | reads and writes kind 4 only |
+| [PNGCrushCS](https://github.com/Hawkynt/PNGCrushCS/tree/95988469ad164b7bfe605b84417f8775986d2513/Hawkynt.FileFormats.Images/Formats/MegaluxFrame) (C#) | reads and writes kind 4 only |
 | XnView | reads kind 4 only, according to PNGCrushCS |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -72,11 +72,11 @@ From FFmpeg's source. Little-endian.
 
 | Kind | Pixels |
 |---|---|
-| 1 | 16 bits, five for each colour |
+| 1 | 16 bits, low byte first, five for each colour, with red in the highest |
 | 2 | red, green, blue, unused |
 | 3 | red, green, blue |
 | 4 | blue, green, red, unused |
-| 5 | blue, green, red, transparency (stored the wrong way round) |
+| 5 | blue, green, red, transparency (0 is solid; 255 minus the value gives the usual form) |
 
 ## Open questions and notes
 

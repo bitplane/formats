@@ -108,4 +108,4 @@ None recorded yet.
 - [PPPL: CGM supplement](https://w3.pppl.gov/ngdoc/ng/supplements/cgm_supp/cgm_supp.html), for annex E
 - <https://www.rfc-editor.org/rfc/rfc965.txt>
 - DEC GKS Reference Manual, volume I, chapter 10 (linked above)
-- `file`: [its magic file for images](https://github.com/file/file/blob/master/magic/Magdir/images), for `GKSM` and `SunGKS`
+- `file`: [its magic file for images](https://github.com/file/file/blob/30349adcf563d00c361ead15fd93b336565d2ae8/magic/Magdir/images), for `GKSM` and `SunGKS`

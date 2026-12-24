@@ -87,7 +87,13 @@ None recorded yet.
 
 ## Technical specification
 
-An SFW94A file is a JPEG with some of its marker bytes changed and its standard Huffman tables left out. A program can turn it back into an ordinary JPEG by putting them right.
+An SFW94A file is a JPEG with some of its marker bytes changed and its standard Huffman tables left out. A program can turn it back into an ordinary JPEG by putting them right. ImageMagick does it like this:
+
+1. Look for `FF C8 FF D0`. The JPEG starts there.
+2. Change the second byte of each marker: `C8` to `D8`, `D0` to `E0`, `CB` to `DB`, `A0` to `C0`, `A4` to `C4`, `CA` to `DA` and `C9` to `D9`.
+3. Write `JFIF`, 0, 1, 0 over the 7 bytes after the length of the first `FF E0` block.
+4. Put the standard Huffman tables of the JPEG standard in front of the start of the scan, `FF DA`.
+5. After that only the end marker, `FF C9`, has to be changed; the coded data stays as it is.
 
 What the ArchiveTeam wiki says:
 

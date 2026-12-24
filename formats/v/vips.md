@@ -26,7 +26,7 @@ The own format of libvips, a library for very large pictures. The library grew o
 
 ## How to recognise it
 
-Files start with `08 F2 A6 B6` when the pixels have the low byte first, or `B6 A6 F2 08` when they have the high byte first.
+Files start with `B6 A6 F2 08` if numbers have the low byte first, as on a PC, or with `08 F2 A6 B6` if they have the high byte first.
 
 ## Versions and variants
 
@@ -65,9 +65,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 From the description by libvips.
 
-- A header of 64 bytes, always with the low byte first, gives width, height, number of bands, kind of number, packing, colour model and resolution.
+- **Byte order:** `B6 A6 F2 08` means the low byte first, `08 F2 A6 B6` the high byte first, for the header and the pixels alike. This is how [the program](https://github.com/libvips/libvips/blob/f9e434e05e10520c27eb8f65263aac6cb7547675/libvips/iofuncs/vips.c) writes and reads its files, with the two values from [`image.h`](https://github.com/libvips/libvips/blob/f9e434e05e10520c27eb8f65263aac6cb7547675/libvips/include/vips/image.h). Its description says the opposite, and that the header always has the low byte first.
+- The header has 64 bytes, with 4 bytes for each field: width at 4, height at 8, number of bands at 12, kind of number at 20, packing at 24, colour model at 28, resolution at 32 and 36 (pixels per millimetre, floating-point), position at 48 and 52.
+- Kinds of number: 0 and 1 for 1 byte, 2 and 3 for 2, 4 and 5 for 4 (without and with sign), 6 floating-point with 4 bytes, 7 two of these, 8 floating-point with 8 bytes, 9 two of these.
+- Packing: 0 none, 2 L\*a\*b\* in 4 bytes, 6 as in Radiance HDR.
 - The pixels follow, line by line from the top, with the bands mixed and no padding.
-- A pixel can also be packed in 4 bytes, either as L\*a\*b\* colour or as in [Radiance HDR](../r/radiance-hdr.md).
+- A pixel can also be packed in 4 bytes, either as L\*a\*b\* colour (10, 11 and 11 bits: the highest 8 of each in three bytes, the rest as 2, 3 and 3 bits in the fourth) or as in [Radiance HDR](../r/radiance-hdr.md).
 - After the pixels can come a block of XML with other data, such as a colour profile or EXIF.
 
 ## Open questions and notes

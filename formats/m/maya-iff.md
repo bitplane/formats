@@ -76,6 +76,19 @@ From OpenImageIO's source. Big-endian blocks, each with a four-letter name and a
 | `RGBA` | one tile: its four edges, then the colours |
 | `ZBUF` | the same for depth |
 
+A block is filled up to a multiple of 4 bytes, which the length doesn't count.
+
+**`TBHD`:** width and height (4 bytes each), shape of a pixel (2 + 2), flags (4), 0 for 8 bits or 1 for 16 bits per value (2), number of tiles (2), packing (4), and in files with a longer `TBHD` the position (4 + 4). Flags: 1 colours, 2 transparency, 4 depth.
+
+**A tile:** left, top, right and bottom edge (2 bytes each). Both edges belong to the tile, so its width is right − left + 1. Then the pixels:
+
+- If the length of the block is less than 8 + the full size of the tile, the tile is packed. Otherwise it is plain, even if `TBHD` says 1.
+- Plain pixels have their channels in reverse order: blue, green, red, or transparency, blue, green, red.
+- In a packed tile each channel is packed by itself for the whole tile, in the order (transparency), blue, green, red. With 16 bits per value the low bytes of all channels come first and then all high bytes, in the same order.
+- Packing: the lower 7 bits of a byte plus 1 are a count. If the top bit is set, the next byte is repeated so many times. If not, so many plain bytes follow.
+
+OpenImageIO puts row 0 of the tiles at the start of its picture and doesn't turn it.
+
 ## Open questions and notes
 
 None recorded yet.

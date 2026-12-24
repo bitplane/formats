@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-No published description was found. pillow-mbm's [source](https://github.com/drewcassidy/pillow-mbm/blob/main/pillow_mbm/__init__.py) is short and shows the header.
+No published description was found. pillow-mbm's [source](https://github.com/drewcassidy/pillow-mbm/blob/1ed015c003cc3e6e9c8f83be10b92d730b855f59/pillow_mbm/__init__.py) is short and shows the header.
 
 ## Samples
 
@@ -69,7 +69,7 @@ Little-endian:
 | 16 | 4 | bits per pixel: 24 or 32 |
 | 20 | | raw pixels, red, green, blue and, for 32 bits, alpha |
 
-There is no compression. pillow-mbm can flip the result, which suggests the rows run from bottom to top.
+There is no compression. pillow-mbm takes the first row in the file as the top one. Its command can flip the result, which suggests that the rows really run from bottom to top.
 
 ## Open questions and notes
 
@@ -78,5 +78,5 @@ There is no compression. pillow-mbm can flip the result, which suggests the rows
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Kerbal_Space_Program>
-- [pillow-mbm source](https://github.com/drewcassidy/pillow-mbm/blob/main/pillow_mbm/__init__.py)
+- [pillow-mbm source](https://github.com/drewcassidy/pillow-mbm/blob/1ed015c003cc3e6e9c8f83be10b92d730b855f59/pillow_mbm/__init__.py)
 - <https://pypi.org/project/pillow-mbm/>

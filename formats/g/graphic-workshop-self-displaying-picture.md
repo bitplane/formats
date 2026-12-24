@@ -101,6 +101,19 @@ To decompress: Read a byte (N), follow the instructions for the corresponding ta
 
 The compression scheme is probably given by the 2-byte integer at offset 531: 1=uncompressed, 2=RLE.
 
+deark reads the DOS kind like this. Offsets count from the start of the program code, which is at 512 in the files above. Numbers have the low byte first.
+
+| Offset | Size | Field |
+| ---: | ---: | --- |
+| 9 | 2 | place of the pixels, rounded up to a multiple of 16; deark calls this its best guess |
+| 11 | 2 + 2 | width, height |
+| 15 | 2 | bytes per row of one plane |
+| 17 | 2 | bits per pixel, 1 to 8 |
+| 19 | 2 | packing |
+| 54 | | palette: 2 to the power of the bits per pixel colours, red, green and blue |
+
+With up to 4 bits each row holds one bit plane after another, the lowest bit first. With 5 to 8 bits there is one byte per pixel. Runs can go on from row to row.
+
 ## Open questions and notes
 
 None recorded yet.

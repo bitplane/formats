@@ -32,7 +32,7 @@ Files start with `VTF` and a zero byte (`56 54 46 00`). The main version number,
 
 | Version | Date | What changed | Source |
 |---|---|---|---|
-| 7.2 and older | not found | Header without a list of resources | [GameExtractor](https://github.com/wattostudios/GameExtractor/blob/master/src/org/watto/ge/plugin/viewer/Viewer_VTF_VTF.java) |
+| 7.2 and older | not found | Header without a list of resources | [GameExtractor](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_VTF_VTF.java) |
 | 7.3 and newer | not found | The header may be followed by a list of extra resources | as above |
 | Any | not given | [fmt/985](https://pronom.nationalarchives.gov.uk/fmt/985) | PRONOM |
 
@@ -75,10 +75,23 @@ None recorded yet.
 
 From GameExtractor's reader; numbers have the low byte first.
 
-- After the signature and the two version numbers come the header size, width and height (2 bytes each), flags, the number of frames, the pixel format and the number of mipmaps.
-- A small preview picture, packed as DXT1, can come first.
+
+| Offset | Size | Field |
+| ---: | ---: | --- |
+| 4, 8 | 4 each | version, 7 and the second number |
+| 12 | 4 | size of the header; the pictures start there |
+| 16, 18 | 2 each | width, height |
+| 20 | 4 | flags; `4000` (hexadecimal) for the six faces of a cube |
+| 24 | 2 | number of frames |
+| 26 | 26 | skipped by the reader |
+| 52 | 4 | pixel format |
+| 56 | 1 | number of mipmaps |
+| 57 | 4 | pixel format of the preview |
+| 61, 62 | 1 each | width and height of the preview |
+
+- A small preview picture, packed as DXT1 (format 13), can come first.
 - The picture itself is stored as mipmaps from the smallest to the largest. Each of them holds every frame, every face and every slice.
-- The pixel formats include 32-, 24- and 16-bit colour, 8-bit grey, palettes, DXT1, DXT3, DXT5, and 16 bits per channel, whole or floating-point.
+- The pixel formats include 32-, 24- and 16-bit colour, 8-bit grey, palettes, DXT1, DXT3, DXT5, and 16 bits per channel, whole or floating-point. The numbers are 0 RGBA, 2 RGB, 3 BGR, 4 5-6-5, 5 grey, 6 grey with transparency, 7 palette, 8 only transparency, 11 ARGB, 12 BGRA, 13 DXT1, 14 DXT3, 15 DXT5, 20 DXT1 with transparency, 24 floating-point and 25 whole numbers with 16 bits. Not all of these can be opened by this reader.
 
 ## Open questions and notes
 
@@ -90,5 +103,5 @@ From GameExtractor's reader; numbers have the low byte first.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Valve_Texture_Format), CC0
 - [abydos' format list](http://snisurset.net/code/abydos/)
 - [dexvert: `src/format/image/vtf.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/vtf.js)
-- [GameExtractor: `Viewer_VTF_VTF.java`](https://github.com/wattostudios/GameExtractor/blob/master/src/org/watto/ge/plugin/viewer/Viewer_VTF_VTF.java)
+- [GameExtractor: `Viewer_VTF_VTF.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_VTF_VTF.java)
 - [TrID definitions](https://mark0.net/soft-trid-e.html)
