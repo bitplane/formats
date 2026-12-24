@@ -1,6 +1,6 @@
 # All formats
 
-2308 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+2309 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -759,6 +759,7 @@
 | 1992 | [Flashback sprite](formats/f/flashback-sprite.md) | spr | game graphics, sprite or bitmap font | open tool |
 | ~1992 | [Fractal Image Format](formats/f/fractal-image-format.md) | fif | raster | AI-written decoder and PNGCrushCS only |
 | <=1992 | [Funpaint](formats/f/funpaint.md) | fp2 fun | raster | open tool |
+| ~1992 | [GammaCAD drawing and symbol](formats/g/gammacad.md) | gc1 sym | vector | nothing found |
 | ~1992 | [Gatan Digital Micrograph 2](formats/g/gatan-digital-micrograph-2.md) | dm2 | scientific or geospatial | open tool |
 | ~1992 | [GEM-View Dither](formats/g/gem-view-dither.md) | dit | raster | open tool |
 | 1992 | [GIFBLAST](formats/g/gifblast.md) | gfb | raster | closed program only |
