@@ -1,6 +1,6 @@
 # All formats
 
-2212 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+2249 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -1613,6 +1613,7 @@
 | 2003 | [CebraText](formats/c/cebratext.md) | ttx | text or character art | open tool |
 | ~2003 | [CharPad](formats/c/charpad.md) | ctm | game graphics, sprite or bitmap font | open tool |
 | 2003 | [Corel Designer](formats/c/corel-designer.md) | des | vector | nothing found |
+| <=2003 | [ExHIBIT GYU picture](formats/e/exhibit-gyu.md) | gyu lvg | raster | open tool |
 | ~2003 | [Fenix / BennuGD map](formats/f/fenix-bennugd-map.md) | map fpg | game graphics, sprite or bitmap font | open tool |
 | ~2003 | [GeoJP2](formats/g/geojp2.md) | jp2 | scientific or geospatial | library |
 | ~2003 | [Graph2Font](formats/g/graph2font.md) | g2f mch | raster | open tool |
@@ -1680,6 +1681,7 @@
 | 2005 | [CCSDS 122 image compression](formats/c/ccsds-122.md) | ccsds | scientific or geospatial | nothing found |
 | ~2005 | [DVDFab change graphic picture](formats/d/dvdfab-change-graphic-picture.md) | cgp | raster | nothing found |
 | ?2005 | [Encore Classic Puzzle TEX](formats/e/encore-classic-puzzle-tex.md) | tex | texture | open tool |
+| <=2005 | [Eushully AGF picture](formats/e/eushully-agf.md) | agf | raster | open tool |
 | ?2005 | [FL32 (FilmLight)](formats/f/fl32-filmlight.md) | fl32 | raster | library |
 | ~2005 | [Hamamatsu NDPI](formats/h/hamamatsu-ndpi.md) | ndpi | scientific or geospatial | library |
 | ~2005 | [HTC splashscreen](formats/h/htc-splashscreen.md) | nb img | raster | open tool |
@@ -1781,7 +1783,12 @@
 | 2009 | [BEF](formats/b/bef.md) | bef | raster | nothing found |
 | <=2009 | [DAC DGC picture](formats/d/dac-dgc.md) | dgc | raster | open tool |
 | 2009 | [Enhanced Image Package (EIP)](formats/e/enhanced-image-package.md) | eip | camera raw | open tool |
+| <=2009 | [Foster C24 and C25 pictures](formats/f/foster-c24-c25.md) | c24 c25 | raster | open tool |
 | <=2009 | [Lambert Instruments FLIM](formats/l/lambert-instruments-flim.md) | fli | scientific or geospatial | open tool |
+| <=2009 | [Leaf BJR picture](formats/l/leaf-bjr.md) | bjr | raster | open tool |
+| <=2009 | [Leaf LGF picture](formats/l/leaf-lgf.md) | lgf | raster | open tool |
+| <=2009 | [Leaf PX picture](formats/l/leaf-px.md) | px | raster | open tool |
+| <=2009 | [Leaf YANI animation](formats/l/leaf-yani.md) | ani | animation, raster | open tool |
 | 2009 | [Multi-Picture Format](formats/m/multi-picture-format.md) | mpo jpg | raster | library |
 | ~2009 | [SlideShow for VBXE](formats/s/slideshow-for-vbxe.md) | dap | raster | open tool |
 | ?2010 | [Atari 8-bit Multi Color Map (MCM)](formats/a/atari-8-bit-multi-color-map.md) | mcm | raster | open tool |
@@ -1827,6 +1834,7 @@
 | 2012 | [ASTC file](formats/a/astc-file.md) | astc | texture | open tool |
 | ~2012 | [BigDataViewer XML + HDF5](formats/b/bigdataviewer-xml-hdf5.md) | xml h5 | scientific or geospatial | open tool |
 | 2012 | [CCSDS 123 image compression](formats/c/ccsds-123.md) | ccsds | scientific or geospatial | open tool |
+| <=2012 | [Favorite HZC picture](formats/f/favorite-hzc.md) | hzc nvsg | raster | open tool |
 | ~2012 | [Hamamatsu DCIMG](formats/h/hamamatsu-dcimg.md) | dcimg | scientific or geospatial | open tool |
 | ~2012 | [IHO S-102 bathymetric surface](formats/i/iho-s-102-bathymetric-surface.md) | h5 | scientific or geospatial | open tool |
 | ~2012 | [ImageZero](formats/i/imagezero.md) |  | raster | open tool |
@@ -1959,6 +1967,7 @@
 |  | [ADVRUN PIZ](formats/a/advrun-piz.md) | piz | raster | open tool |
 |  | [AdvSys GR2](formats/a/advsys-gr2.md) | gr2 | raster | open tool |
 |  | [AdvSys3 GWD](formats/a/advsys3-gwd.md) | gwd | raster | open tool |
+|  | [AGSI TIL tiled picture](formats/a/agsi-til.md) | til | raster | open tool |
 |  | [Alice Soft AJP](formats/a/alice-soft-ajp.md) | ajp | raster | open tool |
 |  | [Alice Soft DCF](formats/a/alice-soft-dcf.md) | dcf pcf | raster | open tool |
 |  | [Alice Soft GL3 and GM3](formats/a/alice-soft-gl3.md) |  | raster | open tool |
@@ -1993,6 +2002,7 @@
 |  | [BERNINA Q-matic quilting path (BQM)](formats/b/bernina-q-matic-bqm.md) | bqm | vector | closed program only |
 |  | [BERNINA Quilter ARQ](formats/b/bernina-arq-quilt.md) | arq | vector | closed program only |
 |  | [Bernina WCN thumbnail](formats/b/bernina-wcn-thumbnail.md) | wcn | raster | closed program only |
+|  | [BF_Movie frame sequence](formats/e/ethornell-bf-movie.md) | bm | animation | open tool |
 |  | [Bishop GSA](formats/b/bishop-gsa.md) | gsa g01 g02 g03 g04 g05 g06 g07 g08 g09 g10 g11 g12 gs1 gs2 gs3 gs4 gs5 gs6 gs7 gs8 gs9 | raster | open tool |
 |  | [Bits & Volts embroidery](formats/b/bits-and-volts-bro-embroidery.md) | bro | vector | open tool |
 |  | [Black Cyc DWQ](formats/b/black-cyc-dwq.md) | dwq | raster | open tool |
@@ -2019,6 +2029,8 @@
 |  | [CatSystem2 HG-2](formats/c/catsystem-hg2.md) | hg2 | raster | open tool |
 |  | [Cherry Soft GRP picture](formats/c/cherry-soft-grp.md) | grp | raster | open tool |
 |  | [CHP!](formats/c/chp-kita.md) |  | raster | nothing found |
+|  | [Cocktail Soft WMK mask](formats/c/cocktail-soft-wmk.md) | wmk | raster | open tool |
+|  | [CompressedBG picture](formats/e/ethornell-compressedbg.md) |  | raster | open tool |
 |  | [CompuQuilter quilting paths (CQP, CMD)](formats/c/compuquilter-cqp.md) | cqp cmd | vector | closed program only |
 |  | [CRI XTX texture](formats/c/cri-xtx.md) | xtx spc | raster, texture | open tool |
 |  | [Cross Stitch Paradise chart (DIZE)](formats/c/cross-stitch-paradise-dize.md) | dize | vector | closed program only |
@@ -2058,12 +2070,24 @@
 |  | [Embroiderly project (EMBPROJ, EMBPAL)](formats/e/embroiderly-project.md) | embproj embpal | vector | open tool |
 |  | [Emic MWP picture](formats/e/emic-mwp.md) | mwp | raster | open tool |
 |  | [Eternity SGF picture](formats/e/eternity-sgf.md) | sgf | raster | open tool |
+|  | [Ethornell BGI raw picture](formats/e/ethornell-bgi.md) | bgi bg _bg | raster | open tool |
+|  | [Eushully GP picture](formats/e/eushully-gp.md) |  | raster | open tool |
+|  | [F&C ACD picture](formats/f/f-and-c-acd.md) | acd | raster | open tool |
+|  | [F&C CLM picture](formats/f/f-and-c-clm.md) | clm | raster | open tool |
+|  | [F&C MCA pictures](formats/f/f-and-c-mca.md) | mca | raster, animation | open tool |
+|  | [F&C MCG picture](formats/f/f-and-c-mcg.md) | mcg | raster | open tool |
+|  | [F&C WM2 mask](formats/f/f-and-c-wm2.md) | wm2 | raster | open tool |
+|  | [FFA System PT1 picture](formats/f/ffa-system-pt1.md) | pt1 | raster | open tool |
 |  | [Fiberworks draft (DTX)](formats/f/fiberworks-dtx.md) | dtx | vector | open tool |
 |  | [FlossCross pattern (FCJSON)](formats/f/flosscross-fcjson.md) | fcjson | vector | closed program only |
 |  | [Fontrix font](formats/f/fontrix-font.md) |  | game graphics, sprite or bitmap font | open tool |
 |  | [Fortron FXY embroidery](formats/f/fortron-fxy-embroidery.md) | fxy f01 | vector | open tool |
+|  | [Frontier Works EXT picture](formats/f/frontier-works-ext.md) | ext | raster | open tool |
+|  | [FrontWing FG picture](formats/f/frontwing-fg.md) | fg fge | raster | open tool |
 |  | [FVQC](formats/f/fvqc.md) |  | raster | nothing found |
 |  | [FXG bitmap ("FXG01")](formats/f/fxg-bitmap.md) | fxg | game graphics, sprite or bitmap font | nothing found |
+|  | [G2 BGRA picture](formats/g/g2-bgra.md) | argb arg | raster | open tool |
+|  | [Game System pictures](formats/g/game-system-pictures.md) | alp bgd cgd crgb chr texb | raster, game graphics, sprite or bitmap font | open tool |
 |  | [Garudan SSP sewing pattern](formats/g/garudan-ssp-sewing.md) | ssp | vector | closed program only |
 |  | [GiS BasePac embroidery](formats/g/gis-basepac-embroidery.md) | gis | vector | closed program only |
 |  | [GMI ELA embroidery](formats/g/gmi-ela-embroidery.md) | ela | vector | closed program only |
@@ -2107,6 +2131,19 @@
 |  | [Laesser MST embroidery](formats/l/laesser-mst-embroidery.md) | mst | vector | closed program only |
 |  | [LBG picture (PlayStation 2)](formats/p/playstation-2-lbg.md) | lbg spc | raster | open tool |
 |  | [LDF quilting file](formats/q/quilting-ldf.md) | ldf | vector | closed program only |
+|  | [Leaf BBM picture](formats/l/leaf-bbm.md) | bbm | raster | open tool |
+|  | [Leaf BMP with alpha plane](formats/l/leaf-bmp-alpha.md) | bmp | raster | open tool |
+|  | [Leaf CZ10 picture](formats/l/leaf-cz10.md) |  | raster | open tool |
+|  | [Leaf GRP, C16 and MSK picture](formats/l/leaf-grp-c16.md) | grp c16 msk | raster | open tool |
+|  | [Leaf LC3 picture](formats/l/leaf-lc3.md) | lc3 | raster | open tool |
+|  | [Leaf LCF picture](formats/l/leaf-lcf.md) | lcf | raster | open tool |
+|  | [Leaf LF2 picture](formats/l/leaf-lf2.md) | lf2 | raster | open tool |
+|  | [Leaf LF3 picture](formats/l/leaf-lf3.md) | lf3 tb1 | raster | open tool |
+|  | [Leaf LFB picture](formats/l/leaf-lfb.md) | lfb | raster | open tool |
+|  | [Leaf LFF picture](formats/l/leaf-lff.md) | lff | raster | open tool |
+|  | [Leaf LFG picture](formats/l/leaf-lfg.md) | lfg | raster | open tool |
+|  | [Leaf PAK2 sprites](formats/l/leaf-pak2-sprite.md) |  | raster | open tool |
+|  | [Leaf PAK2 textures](formats/l/leaf-pak2-texture.md) |  | raster | open tool |
 |  | [Lightning Strike Video](formats/l/lightning-strike-video.md) |  | video | nothing found |
 |  | [Machine Quilting Robot path (MQR)](formats/m/machine-quilting-robot-mqr.md) | mqr | vector | closed program only |
 |  | [MegaPaint bitmap (Amiga)](formats/m/megapaint-bitmap-amiga.md) | mpb | raster | nothing found |
@@ -2240,8 +2277,10 @@
 - ABD TIFF: see [Olympus FluoView TIFF](formats/o/olympus-fluoview-tiff.md)
 - ABM: see [Harvester bitmap](formats/h/harvester-bitmap.md)
 - ABM Innova PAT: see [Innova AutoPilot quilting path (PAT)](formats/i/innova-autopilot-pat.md)
+- ACD: see [F&C ACD picture](formats/f/f-and-c-acd.md)
 - ACDSee Photo Document: see [ACDSee Image](formats/a/acdsee-image.md)
 - ACE: see [Aces200](formats/a/aces200.md)
+- ACGF: see [Eushully AGF picture](formats/e/eushully-agf.md)
 - ACR/NEMA 300: see [ACR-NEMA 1.0 / 2.0](formats/a/acr-nema-1-0-2-0.md)
 - ACT: see [Flight of the Amazon Queen sprites (BBK, ACT, SAM)](formats/a/amazon-queen-sprites.md)
 - ADEX ChromaGraph: see [ADEX IMG](formats/a/adex-img.md)
@@ -2264,6 +2303,7 @@
 - ALIB: see [Jazz Jackrabbit 2 sprites (.j2a)](formats/j/jazz-jackrabbit-2-sprites.md)
 - ALLHTDS: see [Wasteland graphics](formats/w/wasteland-graphics.md)
 - ALLPICS: see [Wasteland graphics](formats/w/wasteland-graphics.md)
+- ALP: see [Game System pictures](formats/g/game-system-pictures.md)
 - ALP1 mask: see [Abel CBF](formats/a/abel-cbf.md)
 - AMF: see [Amiga Metafile](formats/a/amiga-metafile.md)
 - AMFF: see [Amiga Metafile](formats/a/amiga-metafile.md)
@@ -2273,6 +2313,7 @@
 - AMT42: see [Wilcom embroidery templates (EMT, AMT, JMT)](formats/w/wilcom-embroidery-templates.md)
 - ANBR: see [AnimBrush](formats/a/animbrush.md)
 - ANI: see [Cinématique pictures (Future Wars, Operation Stealth)](formats/c/cinematique-graphics.md)
+- ANI: see [Leaf YANI animation](formats/l/leaf-yani.md)
 - ANI: see [Windows Animated Cursor](formats/w/windows-animated-cursor.md)
 - ANIM brush: see [AnimBrush](formats/a/animbrush.md)
 - ANM: see [Hopkins FBI graphics](formats/h/hopkins-fbi-graphics.md)
@@ -2296,6 +2337,7 @@
 - ARC Digitized Raster Graphics: see [ADRG](formats/a/adrg.md)
 - ARC/INFO GRID: see [Arc/Info Binary Grid](formats/a/arc-info-binary-grid.md)
 - ARF: see [ARF (Axon Raw Format)](formats/a/arf-axon-raw-format.md)
+- ARGB: see [G2 BGRA picture](formats/g/g2-bgra.md)
 - ARI: see [ARRIRAW](formats/a/arriraw.md)
 - ARN: see [ARN (Astronomical Research Network)](formats/a/arn-astronomical-research-network.md)
 - ARQ: see [BERNINA Quilter ARQ](formats/b/bernina-arq-quilt.md)
@@ -2372,6 +2414,7 @@
 - BAY: see [Casio BAY raw](formats/c/casio-bay-raw.md)
 - BBC Micro screen dump: see [BBC Micro mode image](formats/b/bbc-micro-mode-image.md)
 - BBK: see [Flight of the Amazon Queen sprites (BBK, ACT, SAM)](formats/a/amazon-queen-sprites.md)
+- BBM: see [Leaf BBM picture](formats/l/leaf-bbm.md)
 - BC4: see [DirectDraw Surface](formats/d/directdraw-surface.md)
 - BC5: see [DirectDraw Surface](formats/d/directdraw-surface.md)
 - BCX: see [Pushover graphics](formats/p/pushover-graphics.md)
@@ -2381,15 +2424,20 @@
 - BEF: see [BEF](formats/b/bef.md)
 - BFN: see [Brother BFN and PEF embroidery fonts](formats/b/brother-bfn-embroidery-font.md)
 - BFX: see [BitFax](formats/b/bitfax.md)
+- BF_Movie: see [BF_Movie frame sequence](formats/e/ethornell-bf-movie.md)
 - BG: see [Realms of Chaos graphics](formats/r/realms-of-chaos-graphics.md)
 - BG: see [The Last Express pictures](formats/l/last-express-graphics.md)
+- BGD: see [Game System pictures](formats/g/game-system-pictures.md)
+- BGI/Ethornell picture: see [Ethornell BGI raw picture](formats/e/ethornell-bgi.md)
 - BGP: see [Bugbiter APAC239i](formats/b/bugbiter-apac239i.md)
+- BGRA: see [G2 BGRA picture](formats/g/g2-bgra.md)
 - BIF: see [Ventana BIF slide](formats/v/ventana-bif-slide.md)
 - BIG: see [Cartes Michelin](formats/c/cartes-michelin.md)
 - BIN: see [BIN (Binary Text)](formats/b/bin-binary-text.md)
 - BIP: see [Character Studio Biped motion (BIP)](formats/c/character-studio-biped-motion.md)
 - BIP: see [KID BIP picture](formats/k/kid-bip.md)
 - BITSFILE.PH0: see [Micro Machines graphics](formats/m/micro-machines-graphics.md)
+- BJR: see [Leaf BJR picture](formats/l/leaf-bjr.md)
 - BLK: see [Z tiles (BLK)](formats/z/z-blk-tiles.md)
 - BLOAD: see [BSAVE Image](formats/b/bsave-image.md)
 - BLOCKS.xxx: see [Jazz Jackrabbit tiles](formats/j/jazz-jackrabbit-tiles.md)
@@ -2466,7 +2514,11 @@
 - Brunsli: see [Brunsli](formats/b/brunsli.md)
 - Build engine tiles: see [ART (Duke Nukem 3D)](formats/a/art-duke-nukem-3d.md)
 - Bullfrog DAT/TAB: see [Bullfrog sprites (.dat and .tab)](formats/b/bullfrog-tab-sprites.md)
+- Buriko General Interpreter picture: see [Ethornell BGI raw picture](formats/e/ethornell-bgi.md)
 - Burleigh IMG: see [Burleigh SPM](formats/b/burleigh-spm.md)
+- C16: see [Leaf GRP, C16 and MSK picture](formats/l/leaf-grp-c16.md)
+- C24: see [Foster C24 and C25 pictures](formats/f/foster-c24-c25.md)
+- C25: see [Foster C24 and C25 pictures](formats/f/foster-c24-c25.md)
 - C64 GCD / MON hires: see [Giga Cad](formats/g/giga-cad.md)
 - C64 Pagefox: see [Printfox bitmap](formats/p/printfox-bitmap.md)
 - CAD/DRAW: see [CAD/DRAW](formats/c/cad-draw.md)
@@ -2481,6 +2533,7 @@
 - CBF1: see [Abel CBF](formats/a/abel-cbf.md)
 - CBF2: see [Abel CBF](formats/a/abel-cbf.md)
 - CBF3: see [Abel CBF](formats/a/abel-cbf.md)
+- CBG: see [CompressedBG picture](formats/e/ethornell-compressedbg.md)
 - CC archive: see [World of Xeen pictures (Might and Magic IV and V)](formats/x/xeen-graphics.md)
 - CCH: see [CorelChart](formats/c/corelchart.md)
 - CCI: see [Champions' Interlace](formats/c/champions-interlace.md)
@@ -2499,9 +2552,11 @@
 - CFT: see [CFAST Disney Animation Studio](formats/c/cfast-disney-animation-studio.md)
 - CG1: see [Infocom picture file (MG1, EG1, CG1)](formats/i/infocom-mg1.md)
 - CGAGRAPH: see [id Software graphics file (EGAGRAPH)](formats/e/egagraph.md)
+- CGD: see [Game System pictures](formats/g/game-system-pictures.md)
 - CGD/CARRIERE: see [Carriere CGD](formats/c/carriere-cgd.md)
 - CH compressor for Picture!: see [CHP!](formats/c/chp-kita.md)
 - CHR: see [Baron Baldric graphics](formats/b/baron-baldric-graphics.md)
+- CHR: see [Game System pictures](formats/g/game-system-pictures.md)
 - CHR ROM: see [NES CHR](formats/n/nes-chr.md)
 - CHR$: see [CH$](formats/c/ch.md)
 - CIFF: see [CIFF / CRW (Canon)](formats/c/ciff-crw.md)
@@ -2515,6 +2570,7 @@
 - CLF: see [Janome CLF embroidery layout](formats/j/janome-clf-embroidery.md)
 - CLH: see [CorelMOSAIC library](formats/c/corelmosaic-library.md)
 - CLIM: see [Nintendo BCLIM / BFLIM](formats/n/nintendo-bclim-bflim.md)
+- CLM: see [F&C CLM picture](formats/f/f-and-c-clm.md)
 - CLP: see [Windows clipboard](formats/w/windows-clipboard.md)
 - CLU: see [Broken Sword sprites and screens](formats/b/broken-sword-graphics.md)
 - CLUT2: see [TIM2](formats/t/tim2.md)
@@ -2537,6 +2593,7 @@
 - CR2: see [Canon RAW 2](formats/c/canon-raw-2.md)
 - CR3: see [Canon CR3](formats/c/canon-cr3.md)
 - CRG: see [Calamus Raster Graphic](formats/c/calamus-raster-graphic.md)
+- CRGB: see [Game System pictures](formats/g/game-system-pictures.md)
 - CRW: see [CIFF / CRW (Canon)](formats/c/ciff-crw.md)
 - CRX: see [Circus CRX picture](formats/c/circus-crx.md)
 - CRXD: see [Circus CRX picture](formats/c/circus-crx.md)
@@ -2559,6 +2616,7 @@
 - CWG: see [C64 Create with Garfield](formats/c/c64-create-with-garfield.md)
 - CWL: see [Crowd CWD and CWL picture](formats/c/crowd-cwd.md)
 - CWP: see [Crowd CWP picture](formats/c/crowd-cwp.md)
+- CZ10: see [Leaf CZ10 picture](formats/l/leaf-cz10.md)
 - CadStd: see [CadStd drawing](formats/c/cadstd-drawing.md)
 - Canon RAW 1.0: see [CIFF / CRW (Canon)](formats/c/ciff-crw.md)
 - Canon Raw v2: see [Canon RAW 2](formats/c/canon-raw-2.md)
@@ -2577,6 +2635,8 @@
 - CompW: see [WLM](formats/w/wlm.md)
 - Composite File Management System: see [MetaTools composite file (CCmF)](formats/m/metatools-composite-file.md)
 - Compressed ARC Digitized Raster Graphics: see [CADRG](formats/c/cadrg.md)
+- CompressedBG: see [CompressedBG picture](formats/e/ethornell-compressedbg.md)
+- CompressedBG_MT: see [CompressedBG picture](formats/e/ethornell-compressedbg.md)
 - CompuLog Catalog: see [CompuLog](formats/c/compulog.md)
 - Compucon/Singer PSW Embroidery Design File: see [Singer XXX embroidery](formats/s/singer-xxx-embroidery.md)
 - Computer Graphics Metafile: see [CGM](formats/c/cgm.md)
@@ -2707,6 +2767,8 @@
 - EXF: see [EasyCAD / FastCAD](formats/e/easycad-fastcad.md)
 - EXP: see [Melco EXP embroidery](formats/m/melco-exp-embroidery.md)
 - EXR: see [OpenEXR](formats/o/openexr.md)
+- EXT: see [Frontier Works EXT picture](formats/f/frontier-works-ext.md)
+- EXT0: see [Frontier Works EXT picture](formats/f/frontier-works-ext.md)
 - EXY: see [Eltac EXY embroidery](formats/e/eltac-exy-embroidery.md)
 - EYS: see [Sierra Expanded embroidery (EYS, old DAT)](formats/s/sierra-expanded-embroidery.md)
 - Elna Embroidery Design: see [Elna EMD embroidery](formats/e/elna-emd-embroidery.md)
@@ -2730,6 +2792,7 @@
 - FBI Fingerprint Format: see [WSQ](formats/w/wsq.md)
 - FCB1: see [Caramel BOX FCB (fcb1)](formats/c/caramel-box-fcb.md)
 - FDR: see [Barudan FDR and FMC disk](formats/b/barudan-fdr-fmc-disk.md)
+- FG: see [FrontWing FG picture](formats/f/frontwing-fg.md)
 - FGB: see [FlatGeobuf](formats/f/flatgeobuf.md)
 - FIR: see [ANSI 381](formats/a/ansi-381.md)
 - FITS: see [Flexible Image Transport System](formats/f/flexible-image-transport-system.md)
@@ -2742,6 +2805,8 @@
 - FONTS.000: see [Jazz Jackrabbit fonts (.0fn)](formats/j/jazz-jackrabbit-fonts.md)
 - FRAW: see [FabriRAW](formats/f/fabriraw.md)
 - FV1000: see [Olympus FluoView Image](formats/o/olympus-fluoview-image.md)
+- FWEI: see [FrontWing FG picture](formats/f/frontwing-fg.md)
+- FWGI: see [FrontWing FG picture](formats/f/frontwing-fg.md)
 - FXY: see [Fortron FXY embroidery](formats/f/fortron-fxy-embroidery.md)
 - Fax3: see [CCITT Group 3](formats/c/ccitt-group-3.md)
 - Fax4: see [CCITT Group 4](formats/c/ccitt-group-4.md)
@@ -2778,9 +2843,11 @@
 - GM3: see [Alice Soft GL3 and GM3](formats/a/alice-soft-gl3.md)
 - GNC: see [Great Notions GNC embroidery](formats/g/great-notions-gnc-embroidery.md)
 - GNU graphics metafile: see [GNU plotutils metafile](formats/g/gnu-plotutils-metafile.md)
+- GP: see [Eushully GP picture](formats/e/eushully-gp.md)
 - GP2: see [ADVEngine GPS](formats/a/advengine-gps.md)
 - GP4: see [Elf GP4 (GP4, ADA)](formats/e/elf-gp4.md)
 - GP8: see [elf AI5WIN picture with palette (GP8)](formats/e/elf-gp8.md)
+- GPC: see [Eushully GP picture](formats/e/eushully-gp.md)
 - GPD: see [An*tique GPD](formats/a/antique-gpd.md)
 - GPD: see [Ankh GPD and MSK](formats/a/ankh-gpd.md)
 - GPF: see [Grace Pattern File (GPF)](formats/g/grace-pattern-file.md)
@@ -2790,9 +2857,11 @@
 - GR2_: see [AdvSys GR2](formats/a/advsys-gr2.md)
 - GRD: see [Silky's GRD (CMP_)](formats/s/silkys-grd.md)
 - GRP: see [Cherry Soft GRP picture](formats/c/cherry-soft-grp.md)
+- GRP: see [Leaf GRP, C16 and MSK picture](formats/l/leaf-grp-c16.md)
 - GRXP: see [Atari ST Grafix GRX](formats/a/atari-st-grafix-grx.md)
 - GT: see [Gold Thread embroidery](formats/g/gold-thread-gt-embroidery.md)
 - GWD: see [AdvSys3 GWD](formats/a/advsys3-gwd.md)
+- GYU: see [ExHIBIT GYU picture](formats/e/exhibit-gyu.md)
 - Game Adaptation Language picture: see [Sierra GAL picture](formats/s/sierra-gal-picture.md)
 - GemMaster: see [Yongnam YNG rhinestone design](formats/y/yongnam-yng-rhinestone.md)
 - GiS Daten: see [GiS BasePac embroidery](formats/g/gis-basepac-embroidery.md)
@@ -2836,6 +2905,8 @@
 - HRES resource file: see [SAGA2 engine graphics](formats/s/saga2-engine-graphics.md)
 - HRM: see [Atari ST Highres Medium](formats/a/atari-st-highres-medium.md)
 - HUF: see [Magic Pockets graphics](formats/m/magic-pockets-graphics.md)
+- HZC: see [Favorite HZC picture](formats/f/favorite-hzc.md)
+- HZC1: see [Favorite HZC picture](formats/f/favorite-hzc.md)
 - Handi Quilter File: see [Pro-Stitcher quilting files (HQF, HQV, HQA)](formats/p/pro-stitcher-hqf.md)
 - Hobetta: see [Hobeta](formats/h/hobeta.md)
 - Hocus Pocus image: see [Hocus Pocus graphics](formats/h/hocus-pocus-graphics.md)
@@ -2992,10 +3063,24 @@
 - LBG: see [LBG picture (PlayStation 2)](formats/p/playstation-2-lbg.md)
 - LBM: see [ILBM](formats/i/ilbm.md)
 - LBV: see [Mythos Visage (VGS, VDA, VDX)](formats/m/mythos-visage.md)
+- LC3: see [Leaf LC3 picture](formats/l/leaf-lc3.md)
+- LCF: see [Leaf LCF picture](formats/l/leaf-lcf.md)
 - LDF: see [LDF quilting file](formats/q/quilting-ldf.md)
 - LDOG: see [Laughing Dog Screen Maker](formats/l/laughing-dog-screen-maker.md)
 - LEAD CMP: see [CMP](formats/c/cmp.md)
+- LEAF256: see [Leaf LF2 picture](formats/l/leaf-lf2.md)
+- LEAF64K: see [Leaf LF3 picture](formats/l/leaf-lf3.md)
+- LEAFC64: see [Leaf LC3 picture](formats/l/leaf-lc3.md)
+- LEAFCFL: see [Leaf LCF picture](formats/l/leaf-lcf.md)
+- LEAFCODE: see [Leaf LFG picture](formats/l/leaf-lfg.md)
+- LEAFFUL: see [Leaf LFF picture](formats/l/leaf-lff.md)
+- LF2: see [Leaf LF2 picture](formats/l/leaf-lf2.md)
+- LF3: see [Leaf LF3 picture](formats/l/leaf-lf3.md)
+- LFB: see [Leaf LFB picture](formats/l/leaf-lfb.md)
+- LFF: see [Leaf LFF picture](formats/l/leaf-lff.md)
+- LFG: see [Leaf LFG picture](formats/l/leaf-lfg.md)
 - LFN: see [Little Big Adventure graphics](formats/l/little-big-adventure-graphics.md)
+- LGF: see [Leaf LGF picture](formats/l/leaf-lgf.md)
 - LI-FLIM: see [Lambert Instruments FLIM](formats/l/lambert-instruments-flim.md)
 - LIBN: see [Fury of the Furries picture (IMM)](formats/f/fury-of-the-furries-imm.md)
 - LIM: see [Little Big Adventure graphics](formats/l/little-big-adventure-graphics.md)
@@ -3029,7 +3114,9 @@
 - MAX: see [Pfaff MAX embroidery](formats/p/pfaff-max-embroidery.md)
 - MBG: see [Realms of Chaos graphics](formats/r/realms-of-chaos-graphics.md)
 - MC: see [PC-98 CSR mouse cursors](formats/a/adv98-csr.md)
+- MCA: see [F&C MCA pictures](formats/f/f-and-c-mca.md)
 - MCC: see [The Legacy: Realm of Terror graphics (MCC)](formats/l/legacy-realm-of-terror-graphics.md)
+- MCG: see [F&C MCG picture](formats/f/f-and-c-mcg.md)
 - MCH: see [The Lion King MCH](formats/l/lion-king-mch.md)
 - MCM: see [Atari 8-bit Multi Color Map (MCM)](formats/a/atari-8-bit-multi-color-map.md)
 - MD GEL: see [Amersham Biosciences Gel](formats/a/amersham-biosciences-gel.md)
@@ -3066,6 +3153,7 @@
 - MSD: see [Hyperspace Delivery Boy! graphics (MPC)](formats/h/hyperspace-delivery-boy-graphics.md)
 - MSK: see [Ankh GPD and MSK](formats/a/ankh-gpd.md)
 - MSK: see [Cinématique pictures (Future Wars, Operation Stealth)](formats/c/cinematique-graphics.md)
+- MSK: see [Leaf GRP, C16 and MSK picture](formats/l/leaf-grp-c16.md)
 - MSK/AI5: see [elf AI5WIN mask (MSK)](formats/e/elf-msk.md)
 - MSK/G16: see [elf AI5WIN mask (MSK)](formats/e/elf-msk.md)
 - MSK0: see [Cvns engine mask (MSK0)](formats/c/cvns-msk0.md)
@@ -3152,6 +3240,7 @@
 - NUP: see [nuru image](formats/n/nuru-image.md)
 - NV12: see [YUV](formats/y/yuv.md)
 - NVG: see [Symbian NVG](formats/s/symbian-nvg.md)
+- NVSG: see [Favorite HZC picture](formats/f/favorite-hzc.md)
 - Natural Resources Canada BYN: see [BYN geoid grid](formats/b/byn-geoid-grid.md)
 - Nearly Raw Raster Data: see [NRRD](formats/n/nrrd.md)
 - NetFax: see [OAZ Fax (NetFax)](formats/o/oaz-fax.md)
@@ -3286,10 +3375,12 @@
 - PSFB: see [Populous: The Beginning sprite bank (PSFB)](formats/p/populous-beginning-psfb.md)
 - PSP mask, frame, pattern and texture: see [PaintShop Pro](formats/p/paintshop-pro.md)
 - PST: see [Modaris pattern symbol](formats/m/modaris-pattern-symbol.md)
+- PT1: see [FFA System PT1 picture](formats/f/ffa-system-pt1.md)
 - PTN: see [Janome PTN embroidery](formats/j/janome-ptn-embroidery.md)
 - PUM: see [Proel PUM, PMU and ARC embroidery](formats/p/proel-embroidery.md)
 - PVR: see [PowerVR texture](formats/p/powervr-texture.md)
 - PVR3: see [PowerVR texture](formats/p/powervr-texture.md)
+- PX: see [Leaf PX picture](formats/l/leaf-px.md)
 - PXAN: see [Beam Software SIFF image](formats/b/beam-software-siff-image.md)
 - PXD: see [Pixelmator Pro document](formats/p/pixelmator-pro.md)
 - PXD: see [Pixlr document](formats/p/pixlr-document.md)
@@ -3517,13 +3608,16 @@
 - T3G: see [CAD/DRAW](formats/c/cad-draw.md)
 - T4G: see [CAD/DRAW](formats/c/cad-draw.md)
 - TAP: see [Happy TAP embroidery](formats/h/happy-tap-embroidery.md)
+- TB1: see [Leaf LF3 picture](formats/l/leaf-lf3.md)
 - TBF: see [Tajima TBF embroidery](formats/t/tajima-tbf-embroidery.md)
 - TBM: see [The Last Express pictures](formats/l/last-express-graphics.md)
 - TDFI: see [Calera / Toshiba tagged fax](formats/c/calera-toshiba-tagged-fax.md)
 - TEX0: see [Nintendo Wii BRRES and TEX0](formats/n/nintendo-wii-brres.md)
+- TEXB: see [Game System pictures](formats/g/game-system-pictures.md)
 - TEYL: see [Emic MWP picture](formats/e/emic-mwp.md)
 - TG1: see [COKE (Atari Falcon)](formats/c/coke-atari-falcon.md)
 - THR: see [ThrEd THR embroidery](formats/t/thred-thr-embroidery.md)
+- TIL: see [AGSI TIL tiled picture](formats/a/agsi-til.md)
 - TIL0: see [Escape from Monkey Island background (TIL)](formats/m/monkey-island-4-til.md)
 - TMP: see [Command & Conquer tileset](formats/c/command-and-conquer-tileset.md)
 - TOI: see [Trezor Optimized Image Format](formats/t/trezor-toif.md)
@@ -3629,7 +3723,9 @@
 - WIF 2: see [Weaving Information File (WIF)](formats/w/weaving-information-file.md)
 - WIFW: see [Weaving Information File (WIF)](formats/w/weaving-information-file.md)
 - WLF: see [Wasteland graphics](formats/w/wasteland-graphics.md)
+- WM2: see [F&C WM2 mask](formats/f/f-and-c-wm2.md)
 - WMF: see [Windows Metafile](formats/w/windows-metafile.md)
+- WMK: see [Cocktail Soft WMK mask](formats/c/cocktail-soft-wmk.md)
 - WP2: see [WebP 2](formats/w/webp-2.md)
 - WPG: see [WordPerfect Graphics](formats/w/wordperfect-graphics.md)
 - WTD: see [RAGE texture dictionary](formats/r/rage-texture-dictionary.md)
@@ -3665,6 +3761,7 @@
 - Xeen sprite: see [World of Xeen pictures (Might and Magic IV and V)](formats/x/xeen-graphics.md)
 - Y422: see [YUV](formats/y/yuv.md)
 - YAL: see [Arts & Letters clip art library](formats/a/arts-letters-clip-art-library.md)
+- YANI: see [Leaf YANI animation](formats/l/leaf-yani.md)
 - YARNS: see [Yarn curves (YARNS)](formats/y/yarns-yarn-curves.md)
 - YCbCr 4:2:2: see [YUV](formats/y/yuv.md)
 - YNG: see [Yongnam YNG rhinestone design](formats/y/yongnam-yng-rhinestone.md)

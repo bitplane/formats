@@ -1,0 +1,136 @@
+---
+id: ethornell-compressedbg
+name: "CompressedBG picture"
+also_known_as: ["CBG", "CompressedBG", "CompressedBG_MT"]
+kinds: ["raster"]
+extensions: []
+mime_types: []
+platforms: ["Windows"]
+developers: ["Buriko"]
+first_released: ""
+date_basis: "no source"
+registry_ids:
+  just_solve: ""
+  pronom: []
+  wikidata: []
+  loc: []
+  dexvert: []
+opened_by: "open tool"
+status: researched
+needs: ["date", "samples", "original software"]
+---
+
+# CompressedBG picture
+
+The packed picture of Ethornell (Buriko General Interpreter), a Japanese engine for visual novels. There is a kind without loss and a later one that works much like JPEG. The files usually have no ending and sit in the engine's archives.
+
+## How to recognise it
+
+Starts with the 15 characters `CompressedBG___` and a zero byte. One variant starts with `CompressedBG_MT` and a zero byte.
+
+## Versions and variants
+
+| Variant | How it is packed |
+|---|---|
+| version 1 (GARbro also takes 0) | without loss: differences, runs of zeroes, Huffman codes |
+| version 2 | with loss: cosine transform like JPEG, with an extra alpha part without loss |
+| `CompressedBG_MT` | the packing of version 1 in separate strips |
+
+OpenBGI's notes tie them to versions of the engine: version 1 from engine 1.64, version 2 from 1.573.
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| [GARbro](https://github.com/crskycode/GARbro) | shows versions 0 to 2 |
+| [arc_unpacker](https://github.com/vn-tools/arc_unpacker) | shows versions 1 and 2 |
+| [msg-tool](https://github.com/lifegpc/msg-tool) | reads the picture |
+| [OpenBGI](https://github.com/Cytlan/openbgi) | a rebuild of the engine; writes PNG files, and packs pictures again as version 1 |
+| [ethornell-rs](https://github.com/xmoezzz/ethornell-rs) | a rebuild of the engine, which also reads `CompressedBG_MT`. Some of its commits are marked as written with Claude |
+| [Crass](https://github.com/shangjiaxuan/Crass-source) | unpacks archives and turns the picture into a BMP |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+## Documentation
+
+- [OpenBGI, `pictures.md`](https://github.com/Cytlan/openbgi/blob/e6e9e24790d72ed3c4162092062f7425e82223ab/docs/dev/formats/pictures.md): describes versions 1 and 2, with the checks and the tables
+- [OpenBGI, `archives.md`](https://github.com/Cytlan/openbgi/blob/e6e9e24790d72ed3c4162092062f7425e82223ab/docs/dev/formats/archives.md): the number generator of the key
+- [GARbro, `ImageCBG.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/Ethornell/ImageCBG.cs)
+- [arc_unpacker, folder `cbg`](https://github.com/vn-tools/arc_unpacker/tree/215154430ec138e7228b138c57940538017520a0/src/dec/bgi/cbg)
+- [msg-tool, `cbg.rs`](https://github.com/lifegpc/msg-tool/blob/a0e131cf0d9642fdd5d59c9edc4cd013a4b842a0/src/scripts/bgi/image/cbg.rs)
+- [ethornell-rs, `cbg.rs`](https://github.com/xmoezzz/ethornell-rs/blob/28c5294b80d554e6c7e6d49f6d16d9994b6bc66d/crates/ethornell-image/src/cbg.rs) and [`mt.rs`](https://github.com/xmoezzz/ethornell-rs/blob/28c5294b80d554e6c7e6d49f6d16d9994b6bc66d/crates/ethornell-image/src/cbg/mt.rs): the second is for `CompressedBG_MT`
+
+## Samples
+
+None recorded yet.
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+- [Ethornell BGI raw picture](../e/ethornell-bgi.md): the raw picture of the engine
+- [BF_Movie frame sequence](../e/ethornell-bf-movie.md): moving pictures with the same packing as version 2
+- [JPEG](../j/jpeg.md): works on the same idea as version 2
+
+## Technical specification
+
+All numbers have the low byte first.
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0x00 | 16 | `CompressedBG___` and a zero byte |
+| 0x10 | 2 | width |
+| 0x12 | 2 | height |
+| 0x14 | 4 | bits per pixel: 8, 16, 24 or 32 |
+| 0x18 | 8 | two numbers that OpenBGI copies to the raw picture |
+| 0x20 | 4 | size of the data after the Huffman step (version 1) |
+| 0x24 | 4 | key |
+| 0x28 | 4 | length of the scrambled part |
+| 0x2C | 1 | check: sum of the bytes of that part, once in clear |
+| 0x2D | 1 | check: all its bytes joined by XOR |
+| 0x2E | 2 | version |
+| 0x30 | | the scrambled part, then the rest |
+
+**The scrambled part.** From each byte the next output of a number generator is taken away. The generator starts with the key from the header. For each step: `lo = 20021 * (key & FFFF)`, `hi = (20021 * (key >> 16) + 346 * key + (lo >> 16)) & FFFF`, the new key is `(hi << 16) + (lo & FFFF) + 1`, and the output is the low byte of `hi`.
+
+**Whole numbers of variable length** have seven bits in each byte, lowest group first; the top bit says that another byte follows.
+
+**Version 1.**
+
+1. The scrambled part has 256 such numbers: how often each byte value occurs. A Huffman tree is made from them by joining the two lightest nodes again and again; the first one gets the bit 0.
+2. The rest of the file is the Huffman data, read from the top bit of each byte.
+3. The result is a list of runs: a number and that many plain bytes, then a number and that many zeroes, and so on in turn.
+4. Each byte is the difference to the mean, rounded down, of the same channel in the pixel to the left and the pixel above. In the first row and column only the one that exists is used.
+
+Rows go from top to bottom without filling. Pixels are grey, 16 bits with 5 for red, 6 for green and 5 for blue (blue lowest), or blue, green, red and alpha.
+
+**Version 2.**
+
+1. The scrambled part has two tables of 64 bytes with the divisors, the first for brightness, the second for colour. They are multiplied by the usual factors of the fast cosine transform.
+2. Then come, in clear, 16 and 176 numbers of variable length for two Huffman trees: one for the first value of a block, one for the others.
+3. Then a table with four bytes for each band of eight rows, and one more for the alpha part. The places count from the start of the Huffman numbers.
+4. A band starts with one bit for each block, filled up to whole bytes, and the count of its values as a number of variable length. All first values follow, as differences to the one before; then, from the next whole byte on, the other values. Their symbols have the count of zeroes to skip in the low four bits and the count of value bits in the high four; 0 ends the block and 0F skips sixteen. The order is the zigzag of JPEG.
+5. In a band all blocks of Y come first, then Cb, then Cr. The colour parts have the full size. A picture with 8 bits has only Y.
+6. With 32 bits, the last place in the table points to the alpha values. They start with the number 1 in four bytes. Then a flag byte, read from the lowest bit, says for eight items whether a plain byte (0) or a copy (1) follows. A copy has 16 bits: 6 bits with sign for the way to the side, 3 bits for the rows up, 7 bits for the length less 3.
+
+Width and height are rounded up to a multiple of 8 for this.
+
+**CompressedBG_MT**, as ethornell-rs reads it: width, height, rows in a strip and bits per pixel as four numbers of four bytes from 0x10; from 0x30 a table with the place of each strip in the file. A strip has the size of its data after the Huffman step in four bytes, the 256 numbers in clear, and the Huffman data. The bits are read from the lowest here. The rest is as in version 1, for each strip by itself.
+
+## Open questions and notes
+
+- The 16-bit kind is in GARbro and ethornell-rs; OpenBGI's list has only 8, 24 and 32 bits.
+- `CompressedBG_MT` was found in only one reader.
+
+## Sources
+
+- Date: no source
+- [OpenBGI, `pictures.md`](https://github.com/Cytlan/openbgi/blob/e6e9e24790d72ed3c4162092062f7425e82223ab/docs/dev/formats/pictures.md)
+- [OpenBGI, `archives.md`](https://github.com/Cytlan/openbgi/blob/e6e9e24790d72ed3c4162092062f7425e82223ab/docs/dev/formats/archives.md)
+- [GARbro, `ImageCBG.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/Ethornell/ImageCBG.cs)
+- [arc_unpacker, folder `cbg`](https://github.com/vn-tools/arc_unpacker/tree/215154430ec138e7228b138c57940538017520a0/src/dec/bgi/cbg)
+- [msg-tool, `cbg.rs`](https://github.com/lifegpc/msg-tool/blob/a0e131cf0d9642fdd5d59c9edc4cd013a4b842a0/src/scripts/bgi/image/cbg.rs)
+- [ethornell-rs, `cbg.rs`](https://github.com/xmoezzz/ethornell-rs/blob/28c5294b80d554e6c7e6d49f6d16d9994b6bc66d/crates/ethornell-image/src/cbg.rs)
+- [`mt.rs`](https://github.com/xmoezzz/ethornell-rs/blob/28c5294b80d554e6c7e6d49f6d16d9994b6bc66d/crates/ethornell-image/src/cbg/mt.rs)
