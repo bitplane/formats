@@ -1,0 +1,89 @@
+---
+id: objectaid-ucls
+name: "ObjectAid UML Explorer diagram"
+also_known_as: []
+kinds: ["vector"]
+extensions: ["ucls", "useq"]
+mime_types: []
+platforms: ["Java"]
+developers: ["ObjectAid"]
+first_released: "unknown"
+date_basis: "no source"
+registry_ids:
+  just_solve: ""
+  pronom: []
+  wikidata: []
+  loc: []
+  dexvert: []
+opened_by: "closed program only"
+status: researched
+needs: ["date", "samples", "second reader"]
+---
+
+# ObjectAid UML Explorer diagram
+
+Diagram of ObjectAid UML Explorer, an addition to Eclipse that draws classes of a Java program. The file names the classes and says where they stand; the program takes the fields and methods from the source code.
+
+## How to recognise it
+
+XML with the root element `class-diagram`, which has a `version` and attributes such as `icons` and `automaticImage`.
+
+## Versions and variants
+
+- `.ucls` is a class diagram.
+- `.useq` is a sequence diagram, which needed a licence. Its layout was not seen.
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| ObjectAid UML Explorer | the original program, an addition to Eclipse |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+## Documentation
+
+- [ObjectAid](https://github.com/iblasquez/tuto_ModelisationUML/blob/358d6b51a7a640896f3da75e319ebeac985c9dc9/ObjectAid/README.md), a tutorial in French for students, which shows both kinds of diagram.
+- [filesystem-class-diagram.ucls](https://github.com/OpenSoftwareSolutions/Teamshare/blob/108d5673ec9419a1bd5e9f2d376dc2390d3f4128/DomainModel/src/filesystem/filesystem-class-diagram.ucls), a class diagram. The section below was read from it.
+
+## Samples
+
+- [Teamshare](https://github.com/OpenSoftwareSolutions/Teamshare/blob/108d5673ec9419a1bd5e9f2d376dc2390d3f4128/DomainModel/src/filesystem/filesystem-class-diagram.ucls), one class diagram.
+
+## Original software
+
+ObjectAid UML Explorer.
+
+## Related formats
+
+None known.
+
+## Technical specification
+
+The attributes of the root say what the program adds by itself: `generalizations`, `realizations`, `associations`, `dependencies` and `nesting-relationships`. `automaticImage="PNG"` stands for a picture that is saved along with the diagram.
+
+A `class`:
+
+| | |
+|---|---|
+| `id` | number in the diagram |
+| `language`, `name` | `java`, and the full name such as `filesystem.File` |
+| `project`, `file`, `binary` | where the source code is |
+| `corner` | name of the corner style |
+| `position` | `x`, `y`, `width`, `height`. A width or height of -1 leaves the size to the program |
+| `display` | what is shown: `stereotype`, `package`, `initial-value`, `signature`, `visibility`, and inside it `attributes` and `operations`, each with `public`, `package`, `protected` and `private` |
+
+An `association` has two `end` elements with `type` `SOURCE` and `TARGET`. `refId` is the number of the class. Inside stand `attribute` with its name and `multiplicity` with `minimum` and `maximum`; 2147483647 means "many". A `dependency` has two ends without these.
+
+At the end `classifier-display` and `association-display` hold the settings for new classes and lines.
+
+## Open questions and notes
+
+- The names of fields and methods are not in the file, except for the fields behind the associations. Without the source code only empty boxes can be drawn
+- The layout was read from one file. The site of the maker does not allow automatic reading and was not opened
+
+## Sources
+
+- Date: no source
+- [ObjectAid](https://github.com/iblasquez/tuto_ModelisationUML/blob/358d6b51a7a640896f3da75e319ebeac985c9dc9/ObjectAid/README.md)
+- [filesystem-class-diagram.ucls](https://github.com/OpenSoftwareSolutions/Teamshare/blob/108d5673ec9419a1bd5e9f2d376dc2390d3f4128/DomainModel/src/filesystem/filesystem-class-diagram.ucls)

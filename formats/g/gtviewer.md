@@ -39,7 +39,7 @@ The map format of GTViewer and its sister programs by Graphic Technologies. A ma
 
 | Program | What it does |
 |---|---|
-| [FME](https://docs.safe.com/fme/2019.1/html/FME_Desktop_Documentation/FME_ReadersWriters/gti_gtviewer/gti_gtviewer.htm) | commercial converter, reads GTG, writes GTM and GTG |
+| [FME](https://docs.safe.com/fme/2019.1/html/FME_Desktop_Documentation/FME_ReadersWriters/gti_gtviewer/gti_gtviewer.htm) | commercial converter, reads GTG and part of GTX, writes GTM and GTG |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 

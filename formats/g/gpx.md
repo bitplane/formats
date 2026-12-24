@@ -61,6 +61,7 @@ None recorded yet.
 ## Related formats
 
 - [GeoJSON](../g/geojson.md): a general format for points and lines
+- [Garmin MapSource GDB and MPS](../g/garmin-mapsource.md), the older binary files of Garmin's own program.
 
 ## Technical specification
 

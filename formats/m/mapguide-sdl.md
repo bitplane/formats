@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [Spatial Data File (Autodesk MapGuide SDF)](../m/mapguide-sdf.md), the later map file of MapGuide.
 
 ## Technical specification
 

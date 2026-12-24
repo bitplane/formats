@@ -71,6 +71,7 @@ None recorded yet.
 
 - [GeoRSS](../g/georss.md): uses GML shapes in news feeds
 - [GMLJP2](../g/gmljp2.md): GML inside a JPEG 2000 picture
+- [Aeronautical Information Exchange Model](../a/aixm.md), aviation data, based on GML from version 5.0 on.
 
 ## Technical specification
 

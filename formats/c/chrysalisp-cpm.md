@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [ChrysaLisp Whiteboard drawing](../c/chrysalisp-whiteboard.md), drawings of the same system.
 
 ## Technical specification
 

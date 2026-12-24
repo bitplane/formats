@@ -56,6 +56,7 @@ None found.
 ## Related formats
 
 - [Surfer grid](../g/golden-software-surfer-grid.md): another format for grids of heights
+- [Z-MAP Plus vector data](../z/zmap-plus-vector.md), contours, faults and points of the same program.
 
 ## Technical specification
 

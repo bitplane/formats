@@ -52,10 +52,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Digital Line Graphs from 1:24,000-Scale Maps](https://homepages.uc.edu/~nashdb/courses/GIS%20in%20Geology/dlg%20users%20guide.PDF), Data Users Guide 1, US Geological Survey, 1990. Describes both forms byte for byte
 - [dlg.c](https://github.com/cxbrooks/drawmap/blob/58d93af47a1a0ddd7e8d1633881f8482573355c2/dlg.c), drawmap's reader of the optional form
+- [DLG_FORMAT.RNO](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_DOC/CONVERT/REFERENCE/DLG_FORMAT.RNO), Laser-Scan's description of the files its program I2DLG writes, in the standard form
+- [IFF_HEADER.F](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/CONVERT/I2DLG/SRC/IFF_HEADER.F), [IFF_NODES.F](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/CONVERT/I2DLG/SRC/IFF_NODES.F) and [IFF_LINES.F](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/CONVERT/I2DLG/SRC/IFF_LINES.F), its source
 
 ## Samples
 
-Appendix G of the users guide prints the start of a file.
+Appendixes F and G of the users guide print the start of a file in each form.
 
 ## Original software
 
@@ -146,17 +148,64 @@ After each node, area or line that has some: pairs of numbers of 6 columns each,
 
 ### Standard form
 
-Records of 144 bytes, marked A to H by their content: A head, B projection and corners, C categories, D nodes, areas and lines, E coordinates, F attributes. G (text) and H (accuracy) weren't used. Coordinates are whole numbers from −32768 to 32767 in thousandths of an inch on the map. Four numbers from the head give the place on the ground:
+Records of 144 bytes, filled up with blanks. The guide calls them A to H by their content, but the letters aren't in the file: a reader goes by the order and the counts. Whole numbers take 6 columns, unless the table says otherwise. Real numbers take 24 columns with 15 decimals and `D` for the exponent. On tape, the records stand in blocks of up to 5760 bytes.
+
+**Head**
+
+| Record | Columns | |
+|---|---|---|
+| A.1 | 1–40 | name of the map sheet |
+| | 42–51, 52 | date of the map, and a letter for the kind of its last revision (P, I or L) |
+| | 53–60 | scale, such as 24000 |
+| | 64–66 | number of the sheet, for use inside the survey |
+| | 114–122 | largest contour intervals: land in 4 columns, a comma, sea floor in 4 columns. The last digit of each is the unit, 1 for feet and 2 for metres |
+| | 124–132 | smallest contour intervals, the same way |
+| | 133–136 | flags |
+| | 137–144 | two characters each for the west, north, east and south edge: does it fit the next sheet, and why not |
+| A.2 | 1–18 | level (3), coordinate system (1 = UTM), zone |
+| | 19–138 | map projection, parameters 1–5 |
+| A.3 | 1–144 | parameters 6–11 |
+| A.4 | 1–96 | parameters 12–15 |
+| | 97–102 | unit on the ground, 2 = metres |
+| | 103–126 | size on the ground of 0.001 inch on the map |
+| | 127–138 | accuracy (0 = not known), number of corners (4) |
+| A.5, A.6 | 1–144, 1–48 | longitude and latitude in degrees of the corners SW, NW, NE, SE |
+| B.1 | 1–96 | the four numbers A1 to A4 |
+| | 97–102 | number of corners (4) |
+| B.2 | 1–56 | the corners again: 2 letters, x and y in file coordinates |
+| C.1 | 1–6 | number of categories |
+| C.2 on | 1–56, 57–112 | two categories to a record: name in 20 columns, then for nodes, areas and lines the highest number allowed and the number in the file |
+
+Coordinates are whole numbers from −32768 to 32767 in thousandths of an inch on the map. The four numbers of record B.1 give the place on the ground:
 
 `X = A1·x + A2·y + A3`
 `Y = A1·y − A2·x + A4`
 
+**Data.** For each category come all nodes, then all areas, then all lines.
+
+| Columns | Node or area | Line |
+|---|---|---|
+| 1–2 | `N` or `A`, and a blank | `L` and a blank |
+| 3–8 | own number | own number |
+| 9–14 | x | start node |
+| 15–20 | y | end node |
+| 21–26 | count of attributes | area on the left |
+| 27–32 | count of text pairs, 0 | area on the right |
+| 33–38 | | count of points, 2 to 3000 |
+| 39–44 | | count of attributes |
+| 45–50 | | count of text pairs, 0 |
+
+After a line come its points, x and y, 12 pairs to a record. Then, for nodes, areas and lines alike, the attributes, also 12 pairs to a record. Only the lines tell how things hang together: nodes and areas have no list of lines here.
+
+Laser-Scan's program I2DLG writes the outside of the sheet as area 1, with the one attribute 0, 0. It writes a point as a line with two equal points and the same node at both ends.
+
 ## Open questions and notes
 
-- The users guide and drawmap agree on the order and place of the fields of node, area and line records. The standard form comes from the guide alone
+- The users guide and drawmap agree on the order and place of the fields of node, area and line records. For the standard form, the guide and the source of Laser-Scan's writer I2DLG agree. That writer was made after an earlier edition of the same guide, so it isn't independent
 - The guide describes the sheets of 1:24,000. The survey has other guides for 1:100,000 and 1:2,000,000
 
 ## Sources
 
 - [Digital Line Graphs from 1:24,000-Scale Maps](https://homepages.uc.edu/~nashdb/courses/GIS%20in%20Geology/dlg%20users%20guide.PDF)
 - [dlg.c](https://github.com/cxbrooks/drawmap/blob/58d93af47a1a0ddd7e8d1633881f8482573355c2/dlg.c)
+- [Laser-Scan's LAMPS programs](https://github.com/1SpatialGroupLtd/VMSLAMPS/tree/d5584c9e082eac7c45e2629aea2cc191ea32c97a)

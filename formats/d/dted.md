@@ -62,7 +62,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [DFAD](../d/dfad.md), the matching data on the surface: what stands and grows on the terrain.
 
 ## Technical specification
 

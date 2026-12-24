@@ -55,6 +55,7 @@ ArcPad.
 ## Related formats
 
 - [Shapefile](../s/shapefile.md), also by Esri
+- [ArcPad graphics layer](../a/arcpad-graphics-layer.md), drawings of the same program.
 
 ## Technical specification
 

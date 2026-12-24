@@ -44,6 +44,7 @@ Which features, codes and tiles a map has is set by the product: DCW, VMap level
 |---|---|
 | [OGDI](https://github.com/libogdi/ogdi) | free library, reads it |
 | [FME](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/vpf/vpf.htm) | commercial converter, reads and writes it |
+| DCW2I in [VMSLAMPS](https://github.com/1SpatialGroupLtd/VMSLAMPS) | old converter for VMS from Laser-Scan's Digital Chart of the World to its own format; free source |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -52,6 +53,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [MIL-STD-2407, Interface Standard for Vector Product Format](https://www.download-telecharger.services.geo.ca/pub/nrcan_rncan/vector/vmap1/doc/2407_VPF.pdf), US Department of Defense, 28 June 1996
 - [The same with its later notices](https://everyspec.com/MIL-STD/MIL-STD-2000-2999/MIL-STD-2407_6900/)
 - OGDI's table reader: [vpftable.c](https://github.com/libogdi/ogdi/blob/d0e236973bb03ad1d63d10f530903041520cf8cc/vpflib/vpftable.c), [vpfread.c](https://github.com/libogdi/ogdi/blob/d0e236973bb03ad1d63d10f530903041520cf8cc/vpflib/vpfread.c) and [vpftable.h](https://github.com/libogdi/ogdi/blob/d0e236973bb03ad1d63d10f530903041520cf8cc/vpflib/vpftable.h)
+- Laser-Scan's [description of the Digital Chart of the World](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_DOC/CONVERT/REFERENCE/DCW_FORMAT.RNO) and its reader: [VPF_GENERAL.C](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/CONVERT/DCW2I/SRC/VPF_GENERAL.C), [VPF_READ_TABLE.C](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/CONVERT/DCW2I/SRC/VPF_READ_TABLE.C) and [VPF_TABLE.H](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/CONVERT/DCW2I/SRC/VPF_TABLE.H)
 
 ## Samples
 
@@ -102,7 +104,7 @@ Every column is
 `name=type,count,key,description,value table,index,remarks file,:`
 
 - The count is the number of values, for text the number of characters. `*` means that it varies
-- The key is `P` (main key), `U` (unique) or `N`
+- The key is `P` (main key), `U` (unique) or `N`. The older reader for the DCW also names `F` (key of another table)
 - `-` stands for nothing. Empty parts at the end may be left out
 - The first column is always `ID`, the number of the row
 
@@ -126,7 +128,7 @@ The rows start at offset 4 + length. They have no gaps.
 | K | 1–13 | reference across tiles, see below |
 | X | 0 | nothing |
 
-A column with `*` has a count of 4 bytes in front of its data: characters for text, points for coordinates. "No value" is the lowest negative number for S and I and NaN for F and R.
+A column with `*` has a count of 4 bytes in front of its data: characters for text, points for coordinates. "No value" is NaN for F and R. For S and I the standard sets only the highest bit, the lowest negative number (−32768, −2147483648). Both readers use the number after it (−32767, −2147483647), so a program should know both.
 
 Type K has a first byte with four fields of 2 bits, the highest first. They give the size of the numbers that follow: 0 none, 1 one byte, 2 two bytes, 3 four bytes. The numbers are the row in this tile, the number of the other tile, and the row in the other tile. The fourth field isn't used.
 
@@ -162,9 +164,38 @@ If a table has a column with `*` or K, a second file gives the place of each row
 
 The things on the map: `.pft` points, `.lft` lines, `.aft` areas, `.tft` texts, `.cft` groups. A row has the attributes and the number of its shape (`EDG_ID`, `FAC_ID`, `END_ID`, `CND_ID`, `TXT_ID`), with `TILE_ID` if there are tiles. If a feature has several shapes, a join table (`.ljt`, `.ajt`, …) stands between them.
 
-`fcs` has a row for each step: FEATURE_CLASS, TABLE1, TABLE1_KEY, TABLE2, TABLE2_KEY.
+`fcs` has a row for each step: FEATURE_CLASS, TABLE1, TABLE1_KEY, TABLE2, TABLE2_KEY. In the Digital Chart of the World the two keys are called FOREIGN_KEY and PRIMARY_KEY.
 
 The meaning of codes in the columns is in `int.vdt` (numbers) and `char.vdt` (texts).
+
+### Digital Chart of the World
+
+The rules for this product are in the document MIL-D-89009. There are four CD-ROMs, each with one library at 1:1,000,000: `EURNASIA`, `NOAMER`, `SASAUS` and `SOAMAFR`. Each disc also has `BROWSE`, an overview at 1:31,000,000 without tiles.
+
+A coverage has a name of two letters:
+
+| Name | |
+|---|---|
+| AE | air traffic |
+| CL | landmarks |
+| DQ | quality of the data |
+| DN, DS | rivers and lakes, supplement |
+| HY, HS | heights, supplement |
+| LC | land cover |
+| OF | things in the sea |
+| PH | natural forms of the land |
+| PO | states and oceans |
+| PP | towns |
+| RD, RR | roads, railways |
+| TS | structures for traffic |
+| UT | utilities |
+| VG | plants, only in NOAMER |
+
+The feature tables have the name of the coverage and the kind: `POAREA.AFT`, `POLINE.LFT`, `POPOINT.PFT`, `POTEXT.TFT`.
+
+A tile is 5 × 5 degrees. Its name comes from GEOREF: two letters for a square of 15 degrees, then two digits for the place in that square. First letter: `A` to `Z` without I and O from 180° west to the east. Second letter: `A` to `M` without I from the south pole to the north. First digit 1–3 from west to east, second 1–3 from south to north. `AA11` has its south-west corner at 180° west and 90° south, `NG11` at 0°, 0°. Each letter and digit is a folder of its own, but the digits stand together: `DCW/SASAUS/PO/W/F/33/EDG`.
+
+Laser-Scan met two things in real data. Some lines have the same area on both sides. And a hole can also be part of the outer ring, so that a careless program draws it twice.
 
 ### Files that only speed things up
 
@@ -175,6 +206,8 @@ The meaning of codes in the columns is in `int.vdt` (numbers) and `char.vdt` (te
 ## Open questions and notes
 
 - The standard and OGDI's reader agree on the head, the order of bytes, the types, the K type and the index file. OGDI's table reader doesn't know the text types N and M
+- Laser-Scan's text says that the first letter of a tile is the latitude. Its own examples show that it is the longitude
+- The reader of Laser-Scan isn't a separate witness: its library was written by ESRI, which according to Laser-Scan designed the format, and OGDI's has the same functions
 - In the scan of the standard, some tables are hard to read. The build of the K type was read from the picture of the page
 - The search trees and lists aren't described in full here. The standard gives their layout
 
@@ -185,3 +218,7 @@ The meaning of codes in the columns is in `int.vdt` (numbers) and `char.vdt` (te
 - [vpftable.c](https://github.com/libogdi/ogdi/blob/d0e236973bb03ad1d63d10f530903041520cf8cc/vpflib/vpftable.c)
 - [vpfread.c](https://github.com/libogdi/ogdi/blob/d0e236973bb03ad1d63d10f530903041520cf8cc/vpflib/vpfread.c)
 - [vpftable.h](https://github.com/libogdi/ogdi/blob/d0e236973bb03ad1d63d10f530903041520cf8cc/vpflib/vpftable.h)
+- [DCW_FORMAT.RNO](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_DOC/CONVERT/REFERENCE/DCW_FORMAT.RNO)
+- [VPF_GENERAL.C](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/CONVERT/DCW2I/SRC/VPF_GENERAL.C)
+- [VPF_READ_TABLE.C](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/CONVERT/DCW2I/SRC/VPF_READ_TABLE.C)
+- [VPF_TABLE.H](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/CONVERT/DCW2I/SRC/VPF_TABLE.H)

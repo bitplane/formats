@@ -65,6 +65,7 @@ None recorded yet.
 
 - [Excalidraw drawing](../e/excalidraw.md), another web program that hides its drawing in exported pictures.
 - [PNG](../p/png.md) and [Scalable Vector Graphics](../s/scalable-vector-graphics.md), which can carry a diagram.
+- [Gliffy diagram](../g/gliffy.md), diagrams that draw.io can import.
 
 ## Technical specification
 
