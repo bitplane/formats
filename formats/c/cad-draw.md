@@ -128,7 +128,9 @@ The header has more: `OBJ_DARCLENGTH`, `OBJ_DCOORDINATE`, `OBJ_DAREA` and `OBJ_D
 
 A text has its letters in record 110 and its font, properties and matrix in 235. The matrix has four numbers for size and direction, then x and y.
 
-A dimension keeps the points it measures, five texts (110) of which the second is the number, and the settings in record 225. The last value of 225 is the number of a coordinate system, counted from 1. Its scale turns millimetres on paper into the number: with a scale of 0.2, a line of 20 mm is shown as 100. This fits 148 of the 177 plain distances in the samples; the others were not looked into. So one sheet can have details at 1:5 and 1:2.
+A dimension keeps the points it measures, five texts (110) of which the second is the number, and the settings in record 225. The last value of 225 is the number of a coordinate system, counted from 1. Its scale turns millimetres on paper into the number: with a scale of 0.2, a line of 20 mm is shown as 100. So one sheet can have details at 1:5 and 1:2.
+
+The number isn't always worked out again. After the two sizes of the text, 225 has the accuracy and then a 1 when the number follows the drawing. With a 1, the scale gives the rounded number in 163 of 166 plain distances; the other three are in one file, are all 1.29 times too big, and were probably made before a scale was changed. With a 0 the number stays as it was: in the samples these are texts such as `2x45°`, and numbers from before a part was made larger or smaller. So always show the text that is stored.
 
 A symbol starts with `|BLK|`, has a name and a box in its head, and ends at the next `|BLK|` or at `|END|`. Names can have folders in them, separated by backslashes, and names that begin with `#` are internal; groups are stored this way. `|INS|` places one: its head has the library (`*` for the drawing itself), the name and a matrix. Symbols can hold others. Attributes, with numbers from 300 to 499, are in the header but not in the samples.
 
