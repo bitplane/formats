@@ -110,8 +110,8 @@ Then come the number of tanks, one line for each tank, and one more line. Each b
 
 ## Open questions and notes
 
-- All 20 samples were read to the end and drawn, and look like the boats they are named for. So do hulls with known sizes made with version 3.28. The curve above agrees with the program's own points for nine of those to 0.0002 at 413 points, and the stem with its plots `DRUM.HUD` is a round drum of radius 1, and its curves have a radius of 1.0000 to 1.0007
-- The volume below the waterline was worked out and compared with the displacement in the first line. It is 119.8 tons in one Baltimore clipper and 119.5 in the other, and 119.6 is stated. The dinghy has 243.9 kg and 242.8 stated. Others differ by a lot, as the displacement can be typed in. The stem changes most of these volumes by less than 1%
+- All 20 samples were read to the end and drawn, and look like the boats they are named for. So do hulls with known sizes made with version 3.28. The curve above agrees with the program's own points for nine of those to 0.0002 at 413 points, and the stem with the two plots that were compared, of a dinghy and a catamaran. `DRUM.HUD` is a round drum of radius 1, and its curves have a radius of 1.0000 to 1.0007
+- The volume below the waterline was worked out and compared with the displacement in the first line. It is 119.8 tons in one Baltimore clipper and 119.5 in the other, and 119.6 is stated. The dinghy has 243.9 kg and 242.8 stated. Others differ by a lot, as the displacement can be typed in. Whether the first section is read as the stem or not changes these volumes by less than 1%
 - For two of the known hulls, the volume is 1 to 2% off the program's, and for a catamaran by more
 - The number in front of the two records after the last section, where a section has its position. It is mostly 0
 - Where the radius of a sloping transom is stored
