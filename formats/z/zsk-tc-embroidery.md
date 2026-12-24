@@ -1,9 +1,9 @@
 ---
 id: zsk-tc-embroidery
 name: "ZSK TC embroidery"
-also_known_as: ["ZXY", "Z??", "ZSK Transport Code"]
+also_known_as: ["ZXY", "Z??", "ZSK Transport Code", "Z00"]
 kinds: ["vector"]
-extensions: ["zxy", "z01", "z02", "z03", "z36"]
+extensions: ["zxy", "z00", "z01", "z02", "z03", "z36"]
 mime_types: []
 platforms: []
 developers: ["ZSK"]
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation", "original software"]
 ---
 
 # ZSK TC embroidery
@@ -32,6 +32,8 @@ There is no signature. Bytes 1 and 2 give the distance to the stitches.
 
 The extension is `.zxy`, or `.z` and the number of the design on the disk, from `01` to `36`. Wilcom's manual says that these files belong to "Transport Code Disks".
 
+ZSK's own programs use the ending `.z00` today. ZSK doesn't say whether the layout is still the same.
+
 ## What opens it
 
 | Program | What it does |
@@ -39,6 +41,8 @@ The extension is `.zxy`, or `.z` and the number of the design on the disk, from 
 | [pyembroidery](https://github.com/EmbroidePy/pyembroidery) (Python) | reads |
 | [Embird](https://www.embird.net/sw/embird/formats.htm) | in its list of formats |
 | [Wilcom EmbroideryStudio](https://docs.wilcom.com/embroiderystudio/27/en/OnlineHelp/Management/formats/formats-7.htm) | in its list, to read and to write |
+| [ZSK TERMINAL](https://www.zsk.de/en/software/faq/) | takes `.z00` files, says ZSK |
+| [DRAWings 8 PRO](https://drawstitch.com/index.php/Products/DRAWings_8/FAQ) | writes, as "ZSK TC" |
 
 libembroidery has no reader for it.
 
@@ -49,10 +53,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 One search found no layout from ZSK. One reader is used here:
 
 - [pyembroidery: `ZxyReader.py`](https://github.com/EmbroidePy/pyembroidery/blob/c16d1b46390a1632ee36ff98eb8b3ec01934a8e9/pyembroidery/ZxyReader.py)
+- [ZSK: questions about its software](https://www.zsk.de/en/software/faq/): the ending `.z00`
 
 ## Samples
 
-None recorded yet.
+- [EmbroidePy sample set](https://github.com/EmbroidePy/samples/tree/6e65f1ae8599b1e04d3e082aae1b86abed52ec9e) (MIT licence): ten `.z01` files, 1,209 to 2,385 bytes, made with Wilcom and Wings My Editor. The same designs are there in many other formats. Not opened here.
 
 ## Original software
 
@@ -84,7 +89,8 @@ With none of `02` and `20` set the record is a stitch. The reader turns the vert
 
 ## Open questions and notes
 
-None recorded yet.
+- What the bytes before the stitches mean is not known.
+- Whether a `.z00` file differs from the others is not known.
 
 ## Sources
 
@@ -92,3 +98,6 @@ None recorded yet.
 - [Embird: file formats](https://www.embird.net/sw/embird/formats.htm)
 - [Wilcom EmbroideryStudio: supported machine file formats](https://docs.wilcom.com/embroiderystudio/27/en/OnlineHelp/Management/formats/formats-7.htm)
 - [pyembroidery: `ZxyReader.py`](https://github.com/EmbroidePy/pyembroidery/blob/c16d1b46390a1632ee36ff98eb8b3ec01934a8e9/pyembroidery/ZxyReader.py)
+- [ZSK: questions about its software](https://www.zsk.de/en/software/faq/)
+- [EmbroidePy sample set](https://github.com/EmbroidePy/samples/tree/6e65f1ae8599b1e04d3e082aae1b86abed52ec9e)
+- [DRAWings 8 questions and answers](https://drawstitch.com/index.php/Products/DRAWings_8/FAQ)

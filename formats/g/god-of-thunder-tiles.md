@@ -37,6 +37,7 @@ None recorded.
 | Program | What it does |
 |---|---|
 | [Camoto / libgamegraphics](https://github.com/Malvineous/libgamegraphics) | reads and writes the pictures |
+| [ScummVM](https://www.scummvm.org/) | plays the game from its original files |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -44,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [ModdingWiki: God of Thunder Tileset Format](https://moddingwiki.shikadi.net/wiki/God_of_Thunder_Tileset_Format)
 - Source: the game's own drawing code in [`G_ASM.ASM`](https://github.com/SheridanR/god-of-thunder/blob/b653d06cfb665aa93f9d82ed5df74be6c02dbaa5/src/G_ASM.ASM), and Camoto's [`tls-got.cpp`](https://github.com/Malvineous/libgamegraphics/blob/8f9e0ef96e9a1731798db5651bc8daf76bd33f0c/src/tls-got.cpp)
+- ScummVM, which also plays the game: [`gfx_pics.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/got/gfx/gfx_pics.cpp)
 
 ## Samples
 

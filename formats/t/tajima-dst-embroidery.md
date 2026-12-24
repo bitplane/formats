@@ -30,7 +30,7 @@ The file starts with `LA:` and the name of the pattern. `ST:` follows at 20 and 
 
 ## Versions and variants
 
-None recorded.
+None recorded. Wilcom's [Web API](https://wilcom.com/web-api/developers/guide) gives more files beside a `.dst`: `.dgt`, a small picture of the design, `.lt0`, with information for [TBF](../t/tajima-tbf-embroidery.md), and a `.bmp` with extra data for Tajima's chenille machines. The first two are described with TBF.
 
 ## What opens it
 
@@ -75,3 +75,4 @@ None recorded yet.
 - [dexvert: `src/format/image/tajimaStich.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/tajimaStich.js)
 - <https://community.kde.org/Projects/Liberty/File_Formats/Tajima_Ternary>
 - <https://raw.githubusercontent.com/EmbroidePy/pyembroidery/main/pyembroidery/DstReader.py>
+- [Wilcom Embroidery Web API guide](https://wilcom.com/web-api/developers/guide)

@@ -1,0 +1,72 @@
+---
+id: compucon-emf-embroidery
+name: "Compucon EMF embroidery"
+also_known_as: ["EMF", "unified embroidery format"]
+kinds: ["vector", "raster"]
+extensions: ["emf"]
+mime_types: []
+platforms: []
+developers: ["Compucon"]
+first_released: "<=2007"
+date_basis: "sourced limit: the date of the oldest program that has it"
+registry_ids:
+  just_solve: ""
+  pronom: []
+  wikidata: []
+  loc: []
+  dexvert: []
+opened_by: "closed program only"
+status: researched
+needs: ["date", "specification", "documentation", "samples", "original software", "reverse engineering"]
+---
+
+# Compucon EMF embroidery
+
+The "unified" design file of Compucon's EOS 3 (Embroidery Operating System). One file holds the outlines, the stitches and the picture. It has nothing to do with the Windows format that has the same ending.
+
+## How to recognise it
+
+Only the ending is known. A file with the ending `.emf` is far more likely to be a Windows [Enhanced Metafile](../e/enhanced-metafile.md). Those start with a header record whose type is 1 and have the text ` EMF` at byte 40, so a reader that checks for it won't mix them up.
+
+## Versions and variants
+
+None recorded.
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| Compucon EOS 3 | writes, and so reads, the format, as told in a trade magazine |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+## Documentation
+
+- [Screen Printing: digitizing software](https://screenprintingmag.com/digitizing-software/amp/) (April 2007): what one file holds
+
+One search found no layout, no open reader and no page by the maker about it.
+
+## Samples
+
+None recorded yet.
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+- [Enhanced Metafile](../e/enhanced-metafile.md): the same ending, another format.
+
+## Technical specification
+
+No description of the layout was found.
+
+## Open questions and notes
+
+None recorded yet.
+
+## Sources
+
+- Date: <https://screenprintingmag.com/digitizing-software/amp/> (April 2007)
+- [Screen Printing: digitizing software](https://screenprintingmag.com/digitizing-software/amp/)

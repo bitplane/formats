@@ -3,7 +3,7 @@ id: husqvarna-viking-shv-embroidery
 name: "Husqvarna Viking SHV embroidery"
 also_known_as: ["SHV", "Designer I"]
 kinds: ["vector"]
-extensions: ["shv"]
+extensions: ["shv", "mhv", "phv"]
 mime_types: []
 platforms: []
 developers: ["Husqvarna Viking"]
@@ -11,13 +11,13 @@ first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""
-  pronom: []
+  pronom: ["fmt/2004"]
   wikidata: []
   loc: []
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "original software"]
 ---
 
 # Husqvarna Viking SHV embroidery
@@ -26,7 +26,7 @@ A pattern for the Husqvarna Viking Designer I embroidery machine. It holds a nam
 
 ## How to recognise it
 
-The file starts with the 86-byte text `Embroidery disk created using software licensed from Viking Sewing Machines AB, Sweden`.
+The file starts with the 86-byte text `Embroidery disk created using software licensed from Viking Sewing Machines AB, Sweden`. PRONOM has the same text as the mark of `.mhv` and `.phv` files.
 
 ## Versions and variants
 
@@ -50,10 +50,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [KDE community: Husqvarna Viking SHV](https://community.kde.org/Projects/Liberty/File_Formats/Husqvarna_Viking_SHV): the whole layout, worked out for the Liberty project
 - [libembroidery: `format-shv.c`](https://github.com/Embroidermodder/libembroidery/blob/b6ce12cbd199f71fe0b5c6e2645a6e2b9901acc8/format-shv.c)
 - [pyembroidery: `ShvReader.py`](https://github.com/EmbroidePy/pyembroidery/blob/c16d1b46390a1632ee36ff98eb8b3ec01934a8e9/pyembroidery/ShvReader.py) and [`EmbThreadShv.py`](https://github.com/EmbroidePy/pyembroidery/blob/c16d1b46390a1632ee36ff98eb8b3ec01934a8e9/pyembroidery/EmbThreadShv.py)
+- [embroidery-ksy: `husqvarna_shv`](https://github.com/broideryfab/embroidery-ksy/blob/6e7c33ec64c71575284d012bc65e203f6a67ff7e/formats/husqvarna_shv/README.md): the layout, compared with samples of two programs. Its files and commits have no marks of AI tools
+- [PRONOM fmt/2004](https://pronom.nationalarchives.gov.uk/fmt/2004): the mark at the start and the three endings
 
 ## Samples
 
-None recorded yet.
+- [EmbroidePy sample set](https://github.com/EmbroidePy/samples/tree/6e65f1ae8599b1e04d3e082aae1b86abed52ec9e) (MIT licence): ten `.shv` files, 1,270 to 7,095 bytes, made with Wilcom and Wings My Editor. There are no menu files. Not opened here.
 
 ## Original software
 
@@ -63,6 +65,7 @@ None recorded yet.
 
 - [Husqvarna HUS embroidery](../h/husqvarna-hus-embroidery.md): the older Husqvarna format; the thread numbers seem to be the same
 - [VP3 embroidery](../v/vp3-embroidery.md): a newer one
+- [Husqvarna DHV embroidery](../h/husqvarna-dhv-embroidery.md): named beside this one in mySewnet Digitizing
 
 ## Technical specification
 
@@ -127,6 +130,26 @@ The numbers from 0 to 42 that are not in the table are black there too. Its sour
 
 A change of thread has no command. It comes when the number of stitches for the colour is used up. Every command counts as one stitch there, and `80 01` as three.
 
+### Menu files
+
+These come from the KDE page, which is not sure of all of it.
+
+`MENU_SEL.PHV` has, in this order:
+
+- the 86-byte text
+- the name of the pattern, 16 times
+- the labels of the four menus, 16 times each, perhaps once for each language
+- a table of four rows, which looks like a weight for each bit: 120, 82, 44 and 6
+- a picture: one byte for the height, one for the width, then 4 bits for each pixel, every line filled up to a whole byte
+
+`MENU_01.MHV` and the other three have:
+
+- the 86-byte text
+- the label of the menu, 16 times
+- some values that are not known: 119, 251 and 6
+- a list of 36 bytes, not known
+- a picture with 4 bits for each pixel
+
 ## Open questions and notes
 
 - Both readers go back 2 bytes after the last colour, so for them the last colour record is 12 bytes long. The KDE page doesn't say this.
@@ -140,3 +163,6 @@ A change of thread has no command. It comes when the number of stitches for the 
 - [libembroidery: `format-shv.c`](https://github.com/Embroidermodder/libembroidery/blob/b6ce12cbd199f71fe0b5c6e2645a6e2b9901acc8/format-shv.c)
 - [pyembroidery: `ShvReader.py`](https://github.com/EmbroidePy/pyembroidery/blob/c16d1b46390a1632ee36ff98eb8b3ec01934a8e9/pyembroidery/ShvReader.py)
 - [`EmbThreadShv.py`](https://github.com/EmbroidePy/pyembroidery/blob/c16d1b46390a1632ee36ff98eb8b3ec01934a8e9/pyembroidery/EmbThreadShv.py)
+- [embroidery-ksy: `husqvarna_shv`](https://github.com/broideryfab/embroidery-ksy/blob/6e7c33ec64c71575284d012bc65e203f6a67ff7e/formats/husqvarna_shv/README.md)
+- [PRONOM fmt/2004](https://pronom.nationalarchives.gov.uk/fmt/2004)
+- [EmbroidePy sample set](https://github.com/EmbroidePy/samples/tree/6e65f1ae8599b1e04d3e082aae1b86abed52ec9e)

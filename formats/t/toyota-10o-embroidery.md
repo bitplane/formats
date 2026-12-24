@@ -3,7 +3,7 @@ id: toyota-10o-embroidery
 name: "Toyota 10o embroidery"
 also_known_as: ["10O", "Toyota Embroidery Format"]
 kinds: ["vector"]
-extensions: ["10o"]
+extensions: ["10o", "00o"]
 mime_types: []
 platforms: []
 developers: ["Toyota"]
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation", "original software"]
 ---
 
 # Toyota 10o embroidery
@@ -26,11 +26,13 @@ A pattern for a Toyota embroidery machine, stored stitch by stitch, with 3 bytes
 
 ## How to recognise it
 
-Nothing fixed is known. The extension is `.10o`, with the letter o at the end. A first record with the control byte `8A` is a start marker, according to one reader.
+Nothing fixed is known. The extension is `.10o`, with the letter o at the end. Most files begin with the start record `8A 00 00`, but those of the program Premier+ don't. The last record is `87 00 00`.
 
 ## Versions and variants
 
-None found. Toyota's [`.100` files](../t/toyota-100-embroidery.md) have a layout of their own, with 4 bytes per stitch.
+A `.10o` file can come with a second file of the same name and the ending `.00o`. Wilcom calls it "header data" and writes both together. The layout isn't known: the samples are 257, 558 or 816 bytes long, mostly zeros, with some blocks of spaces.
+
+Toyota's [`.100` files](../t/toyota-100-embroidery.md) have a layout of their own, with 4 bytes per stitch.
 
 ## What opens it
 
@@ -39,6 +41,8 @@ None found. Toyota's [`.100` files](../t/toyota-100-embroidery.md) have a layout
 | [libembroidery](https://github.com/Embroidermodder/libembroidery) (used by Embroidermodder) | reads; its writer is not finished |
 | [pyembroidery](https://github.com/EmbroidePy/pyembroidery) (Python) | reads |
 | [Embird](https://www.embird.net/sw/embird/formats.htm) | in its list of formats |
+| [Wilcom EmbroideryStudio](https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Management/formats/formats-7.htm) and [Web API](https://wilcom.com/web-api/developers/guide) | read and write; the Web API also gives the `.00o` file |
+| [DRAWings 8 PRO](https://drawstitch.com/index.php/Products/DRAWings_8/FAQ) | writes |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -48,10 +52,12 @@ One search found nothing from Toyota. The source of two readers is used here:
 
 - [pyembroidery: `A10oReader.py`](https://github.com/EmbroidePy/pyembroidery/blob/c16d1b46390a1632ee36ff98eb8b3ec01934a8e9/pyembroidery/A10oReader.py)
 - [libembroidery: `format-10o.c`](https://github.com/Embroidermodder/libembroidery/blob/b6ce12cbd199f71fe0b5c6e2645a6e2b9901acc8/format-10o.c)
+- [embroidery-ksy: `toyota_10o`](https://github.com/broideryfab/embroidery-ksy/blob/6e7c33ec64c71575284d012bc65e203f6a67ff7e/formats/toyota_10o/README.md): the records, compared with samples of three programs. Its files and commits have no marks of AI tools
+- [Wilcom Embroidery Web API guide](https://wilcom.com/web-api/developers/guide): the `.00o` file
 
 ## Samples
 
-None recorded yet.
+- [EmbroidePy sample set](https://github.com/EmbroidePy/samples/tree/6e65f1ae8599b1e04d3e082aae1b86abed52ec9e) (MIT licence): `.10o` files made with Wilcom, Wings My Editor and Premier+, and `.00o` files. The same designs are there in many other formats. Not opened here.
 
 ## Original software
 
@@ -93,7 +99,8 @@ libembroidery looks for the thread colours in a separate file next to the patter
 
 ## Open questions and notes
 
-- pyembroidery names more of the control bytes. Which reader is right has not been checked with real files.
+- embroidery-ksy compared the records with real files. They fit pyembroidery's table: `8A` is the start, `85` the change of thread and the lowest 5 bits `10` a move, while `82` was in none of them. Bit 7 of the control byte is always set there, and its meaning is not known.
+- The layout of the `.00o` file is not known.
 
 ## Sources
 
@@ -101,3 +108,8 @@ libembroidery looks for the thread colours in a separate file next to the patter
 - [pyembroidery: `A10oReader.py`](https://github.com/EmbroidePy/pyembroidery/blob/c16d1b46390a1632ee36ff98eb8b3ec01934a8e9/pyembroidery/A10oReader.py)
 - [libembroidery: `format-10o.c`](https://github.com/Embroidermodder/libembroidery/blob/b6ce12cbd199f71fe0b5c6e2645a6e2b9901acc8/format-10o.c)
 - [Embird: file formats](https://www.embird.net/sw/embird/formats.htm)
+- [embroidery-ksy: `toyota_10o`](https://github.com/broideryfab/embroidery-ksy/blob/6e7c33ec64c71575284d012bc65e203f6a67ff7e/formats/toyota_10o/README.md)
+- [EmbroidePy sample set](https://github.com/EmbroidePy/samples/tree/6e65f1ae8599b1e04d3e082aae1b86abed52ec9e)
+- [Wilcom Embroidery Web API guide](https://wilcom.com/web-api/developers/guide)
+- [Wilcom: supported machine files](https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Management/formats/formats-7.htm)
+- [DRAWings 8 questions and answers](https://drawstitch.com/index.php/Products/DRAWings_8/FAQ)

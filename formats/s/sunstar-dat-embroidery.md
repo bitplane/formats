@@ -30,7 +30,7 @@ The stitches start at byte 256, and bytes 2 and 3 hold their number. The first s
 
 ## Versions and variants
 
-None found. The [Barudan DAT](../b/barudan-dat-embroidery.md) has the same extension and is a different format.
+None found. The [Barudan DAT](../b/barudan-dat-embroidery.md) has the same extension and is a different format, and so do the ones listed under related formats.
 
 ## What opens it
 
@@ -59,7 +59,7 @@ None recorded yet.
 
 ## Related formats
 
-- [Barudan DAT embroidery](../b/barudan-dat-embroidery.md): the other `.dat`
+- [Barudan DAT embroidery](../b/barudan-dat-embroidery.md), [Hiraoka DAT embroidery](../h/hiraoka-dat-embroidery.md) and the old form of [Sierra Expanded](../s/sierra-expanded-embroidery.md): other formats with the ending `.dat`
 - [Sunstar SST embroidery](../s/sunstar-sst-embroidery.md): another Sunstar file
 
 ## Technical specification

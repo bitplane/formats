@@ -60,6 +60,7 @@ None recorded yet.
 ## Related formats
 
 - [Sunstar DAT embroidery](../s/sunstar-dat-embroidery.md): another Sunstar file
+- [SWF EBD embroidery](../s/swf-ebd-embroidery.md): another format for SWF machines
 
 ## Technical specification
 

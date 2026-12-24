@@ -30,7 +30,7 @@ There is no header. pyembroidery reads through the file 3 bytes at a time; if bi
 
 ## Versions and variants
 
-None found. The [Sunstar DAT](../s/sunstar-dat-embroidery.md) has the same extension and is a different format.
+None found. The [Sunstar DAT](../s/sunstar-dat-embroidery.md) has the same extension and is a different format, and so do the ones listed under related formats.
 
 ## What opens it
 
@@ -60,7 +60,7 @@ None recorded yet.
 ## Related formats
 
 - [Barudan U01 embroidery](../b/barudan-u01-embroidery.md) and [Barudan DSB embroidery](../b/barudan-dsb-embroidery.md): the same records after a header
-- [Sunstar DAT embroidery](../s/sunstar-dat-embroidery.md): the other `.dat`
+- [Sunstar DAT embroidery](../s/sunstar-dat-embroidery.md), [Hiraoka DAT embroidery](../h/hiraoka-dat-embroidery.md) and the old form of [Sierra Expanded](../s/sierra-expanded-embroidery.md): other formats with the ending `.dat`
 
 ## Technical specification
 

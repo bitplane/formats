@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found. RECOIL's source is the only description.
+None found. The layout here comes from RECOIL's source.
 
 ## Samples
 
@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [SWF EBD embroidery](../s/swf-ebd-embroidery.md): a stitch file for embroidery machines with the same ending, not related
 
 ## Technical specification
 

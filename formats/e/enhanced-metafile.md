@@ -70,6 +70,7 @@ None recorded yet.
 ## Related formats
 
 - [Windows Metafile](../w/windows-metafile.md): the older 16-bit format; similar idea, different records
+- [Compucon EMF embroidery](../c/compucon-emf-embroidery.md): a design file for embroidery with the same ending, not related
 
 ## Technical specification
 

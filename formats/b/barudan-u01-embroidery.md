@@ -1,7 +1,7 @@
 ---
 id: barudan-u01-embroidery
 name: "Barudan U01 embroidery"
-also_known_as: ["U??", "Barudan FDR"]
+also_known_as: ["U??", "Barudan FDR", "Barudan FDR-3"]
 kinds: ["vector"]
 extensions: ["u01", "u02", "u03", "u36", "uxy"]
 mime_types: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation", "original software"]
 ---
 
 # Barudan U01 embroidery
@@ -26,7 +26,7 @@ A pattern for a Barudan embroidery machine, stored stitch by stitch, with 3 byte
 
 ## How to recognise it
 
-Nothing fixed is known in the header. The stitches start at byte 256. The extension is `.u` and a number from `01` to `36`, or `.uxy`.
+In the samples the first 128 bytes are all the digit `0` (`30`). The stitches start at byte 256. The extension is `.u` and a number from `01` to `36`, or `.uxy`.
 
 ## Versions and variants
 
@@ -42,6 +42,7 @@ Barudan's [`.dat`](../b/barudan-dat-embroidery.md) and [`.dsb`](../b/barudan-dsb
 | [pyembroidery](https://github.com/EmbroidePy/pyembroidery) (Python) | reads and writes |
 | [Embird](https://www.embird.net/sw/embird/formats.htm) | in its list of formats |
 | [Wilcom EmbroideryStudio](https://docs.wilcom.com/embroiderystudio/27/en/OnlineHelp/Management/formats/formats-7.htm) | in its list, to read and to write |
+| [DRAWings 8 PRO](https://drawstitch.com/index.php/Products/DRAWings_8/FAQ) | writes, as "Barudan FDR" |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -52,10 +53,11 @@ One search found no layout from Barudan. The source of two readers is used here:
 - [pyembroidery: `U01Reader.py`](https://github.com/EmbroidePy/pyembroidery/blob/c16d1b46390a1632ee36ff98eb8b3ec01934a8e9/pyembroidery/U01Reader.py)
 - [libembroidery: `format-u01.c`](https://github.com/Embroidermodder/libembroidery/blob/b6ce12cbd199f71fe0b5c6e2645a6e2b9901acc8/format-u01.c)
 - [Wilcom: supported machine types](https://docs.wilcom.com/embroiderystudio/27/en/OnlineHelp/Management/formats/formats-2.htm): which Barudan machines use it
+- [embroidery-ksy: `barudan_u01`](https://github.com/broideryfab/embroidery-ksy/blob/6e7c33ec64c71575284d012bc65e203f6a67ff7e/formats/barudan_u01/README.md): the header and the records, compared with samples of three programs. Its files and commits have no marks of AI tools
 
 ## Samples
 
-None recorded yet.
+- [EmbroidePy sample set](https://github.com/EmbroidePy/samples/tree/6e65f1ae8599b1e04d3e082aae1b86abed52ec9e) (MIT licence): fifteen `.u01` files, 547 to 1,150 bytes, made with Wilcom, Wings My Editor and pyembroidery. None is an FDR-3 file with colours. Not opened here.
 
 ## Original software
 
@@ -69,8 +71,15 @@ None recorded yet.
 
 | Offset | Size | Meaning |
 |---|---|---|
-| 0 | 256 | header; both readers skip it, so the meaning is not known |
+| 0 | 128 | the digit `0` in every byte |
+| 128 | 8 | smallest x, smallest y, largest x, largest y, 2 bytes each, signed, in tenths of a millimetre |
+| 136 | 4 | 0 in all samples |
+| 140 | 4 | number of records, with the end record |
+| 144 | 4 | last position, x and y, 2 bytes each |
+| 148 | 108 | zeros |
 | 256 | 3 each | stitch records |
+
+Numbers in the header have their low byte first. The two readers skip the header; its layout is from embroidery-ksy, which worked it out from the samples.
 
 One record:
 
@@ -102,7 +111,8 @@ libembroidery knows less: 0 in the lowest 4 bits is a stitch, 1 in the lowest 5 
 
 ## Open questions and notes
 
-- The colours in FDR-3 files are not read by either reader.
+- The colours in FDR-3 files are not read by either reader, and where they are stored is not known.
+- Wings My Editor writes other values than Wilcom for the last position.
 
 ## Sources
 
@@ -112,3 +122,6 @@ libembroidery knows less: 0 in the lowest 4 bits is a stitch, 1 in the lowest 5 
 - [pyembroidery: `U01Reader.py`](https://github.com/EmbroidePy/pyembroidery/blob/c16d1b46390a1632ee36ff98eb8b3ec01934a8e9/pyembroidery/U01Reader.py)
 - [libembroidery: `format-u01.c`](https://github.com/Embroidermodder/libembroidery/blob/b6ce12cbd199f71fe0b5c6e2645a6e2b9901acc8/format-u01.c)
 - [Wilcom: supported machine types](https://docs.wilcom.com/embroiderystudio/27/en/OnlineHelp/Management/formats/formats-2.htm)
+- [embroidery-ksy: `barudan_u01`](https://github.com/broideryfab/embroidery-ksy/blob/6e7c33ec64c71575284d012bc65e203f6a67ff7e/formats/barudan_u01/README.md)
+- [EmbroidePy sample set](https://github.com/EmbroidePy/samples/tree/6e65f1ae8599b1e04d3e082aae1b86abed52ec9e)
+- [DRAWings 8 questions and answers](https://drawstitch.com/index.php/Products/DRAWings_8/FAQ)
