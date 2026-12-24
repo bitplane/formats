@@ -69,6 +69,5 @@ None recorded yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/IconVG>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/IconVG), CC0
-- <https://github.com/google/iconvg>
 - [IconVG](https://github.com/google/iconvg)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (IconVG vector graphics)

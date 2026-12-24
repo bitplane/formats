@@ -87,7 +87,6 @@ The colours are in other files, `.hpa`, which begin with `HomeBrew Palette File`
 ## Sources
 
 - [dexvert: `src/format/image/homeBrewIcon.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/homeBrewIcon.js)
-- <https://archive.org/details/gateworld-the-home-planet>
 - Date: [archive.org: GateWorld](https://archive.org/details/gateworld-the-home-planet)
 - [ModdingWiki: Gateworld](https://moddingwiki.shikadi.net/wiki/Gateworld)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (HomeBrew Icon)

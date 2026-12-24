@@ -78,5 +78,4 @@ None recorded yet.
 
 - Date: <https://en.wikipedia.org/wiki/IPod>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/IThmb), CC0
-- <https://github.com/cyianor/ithmbrdr>
 - [ithmbrdr](https://github.com/cyianor/ithmbrdr)

@@ -127,5 +127,4 @@ Two places in GARbro's code look like slips. After D0 and D1 it doesn't move on,
 ## Sources
 
 - Date: no source
-- <https://github.com/morkt/GARbro/blob/b09ee4570ccb1daf6ac56710ee8934dc0b8baeb0/ArcFormats/CsWare/ImageGDT.cs>
 - [GARbro: `CsWare/ImageGDT.cs`](https://github.com/morkt/GARbro/blob/b09ee4570ccb1daf6ac56710ee8934dc0b8baeb0/ArcFormats/CsWare/ImageGDT.cs)

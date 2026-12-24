@@ -68,5 +68,4 @@ None recorded yet.
 - Date: [Aminet: bsdemo.readme](https://aminet.net/gfx/edit/bsdemo.readme) (notice from 1999)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Blue Scan drawing)
 - <https://aminet.net/package/gfx/edit/bsdemo>
-- <https://aminet.net/gfx/edit/bsdemo.readme>
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `Blue Scan drawing`

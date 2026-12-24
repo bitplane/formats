@@ -92,5 +92,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Intergraph_Raster), CC0
 - [gdal: `NEWS.md` line 10405](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/NEWS.md#L10405)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 215
-- <https://web.archive.org/web/20140903185431/http://oreilly.com/www/centers/gff/formats/ingr/index.htm>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Intergraph Raster bitmap)

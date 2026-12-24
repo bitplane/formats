@@ -187,5 +187,4 @@ The program has 256 layers. Components, its name for symbols, can carry attribut
 - Date limit: a sample from August 1988 on [DiscMaster](https://discmaster.textfiles.com/search?format=genericCADD)
 - [`READ.ME` of version 6.1](https://discmaster.textfiles.com/view/33128/prog64_69.zip/prog64_69/PROG_67/GC2D61-2.ZIP/MISC.EXE/READ.ME)
 - <https://www.file-extensions.org/extension/gcd>
-- <https://archive.org/details/CADD6>
 - [archive.org: Generic CADD 6](https://archive.org/details/CADD6) (catalogue entry)

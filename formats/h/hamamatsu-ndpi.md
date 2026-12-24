@@ -71,5 +71,4 @@ libtiff, which many programs use, cannot read the headers of these files, accord
 
 - Date: no source
 - [Bio-Formats format table](https://bio-formats.readthedocs.io/en/stable/supported-formats.html)
-- <https://openslide.org/formats/hamamatsu/>
 - [OpenSlide: Hamamatsu format](https://openslide.org/formats/hamamatsu/)

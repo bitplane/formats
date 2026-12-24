@@ -68,5 +68,4 @@ None recorded yet.
 
 - Date: [WinWorld](https://winworldpc.com/product/crayola-art-studio/10) (Crayola Art Studio 1.0 is from 1994)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 106
-- <https://winworldpc.com/product/crayola-art-studio/10>
 - [TrID definitions](https://mark0.net/soft-trid-e.html)

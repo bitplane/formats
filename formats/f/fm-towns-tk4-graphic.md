@@ -68,4 +68,3 @@ After the signature: a mode, the width, the height and a 4-byte number smaller t
 - Date: no source
 - <https://archive.org/details/fm-towns-free-software-collection-4-disc-1>
 - [dexvert: `src/format/unsupported.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/unsupported.js)
-- <https://archive.org/details/fm-towns-free-software-collection-4-disc-1>

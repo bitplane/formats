@@ -72,5 +72,4 @@ From the outside author's notes: a file starts with `#`, the length of a name an
 - Date: <http://fileformats.archiveteam.org/wiki/EVA>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/EVA), CC0
 - <https://difc.sourceforge.io/eva/index.htm>
-- <https://difc.sourceforge.io/eva/struct.htm>
 - [EVA file structure](https://difc.sourceforge.io/eva/struct.htm)

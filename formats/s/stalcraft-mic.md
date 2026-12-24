@@ -56,7 +56,7 @@ None recorded yet.
 ## Related formats
 
 - [PNG](../p/png.md): what it is underneath
-- STALCRAFT texture (OL): the textures of the same game
+- [STALCRAFT texture (OL)](../s/stalcraft-ol.md): the textures of the same game
 
 ## Technical specification
 

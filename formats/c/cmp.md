@@ -94,5 +94,4 @@ Two types of CMP Files.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/CMP), CC0
 - <https://pronom.nationalarchives.gov.uk/fmt/1336>
 - [dexvert: `src/format/image/cmp.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/cmp.js)
-- <https://archive.org/details/JPEG35_ZIP>
 - [dexvert: `dos/LEADTOOL`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/dos/LEADTOOL)

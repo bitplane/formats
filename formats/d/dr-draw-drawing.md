@@ -63,5 +63,4 @@ None recorded yet.
 ## Sources
 
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (DR Draw drawing)
-- <https://winworldpc.com/product/dr-draw>
 - Date: [WinWorld: DR Draw](https://winworldpc.com/product/dr-draw)

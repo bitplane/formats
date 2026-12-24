@@ -74,4 +74,3 @@ None recorded yet.
 
 - Date: [BTPC Version 5](http://www.intuac.com/userport/john/btpc5/) (it names a paper from April 1997); the wiki says mid 1990s
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/BTPC), CC0
-- <http://www.intuac.com/userport/john/btpc5/>

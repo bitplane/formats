@@ -72,4 +72,3 @@ Not written yet.
 
 - Date: [archived BCIF site](https://web.archive.org/web/2010/http://www.researchandtechnology.net/bcif/) (18 December 2010, version 1.0 beta)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/BCIF), CC0
-- <https://web.archive.org/web/2010/http://www.researchandtechnology.net/bcif/>

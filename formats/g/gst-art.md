@@ -81,7 +81,6 @@ Not written yet.
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Greenstreet Art drawing (old))
 - Date of Greenstreet drawing: <https://archive.org/details/draw-3-greenstreet-2001>
 - [dexvert: `src/format/image/greenstreetDrawing.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/greenstreetDrawing.js)
-- <https://pronom.nationalarchives.gov.uk/fmt/1878>
 - <https://archive.org/details/draw-3-greenstreet-2001>
 - [PRONOM: GST Art File 2](https://pronom.nationalarchives.gov.uk/fmt/1878)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Greenstreet Art drawing)

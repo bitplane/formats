@@ -94,5 +94,4 @@ The outer block `GDAW` holds `VERS` (version), `PREF` (settings, such as the siz
 ## Sources
 
 - Date: no source
-- Date: no source
 - [MultimediaWiki: Gold Disk Animation](https://wiki.multimedia.cx/index.php/Gold_Disk_Animation)

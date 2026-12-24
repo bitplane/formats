@@ -91,7 +91,6 @@ The document leaves the coding of the pixels to the CD-i standard, the "Green Bo
 - Date: <http://fileformats.archiveteam.org/wiki/CD-I_IFF_IMAG>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/CD-I_IFF_IMAG), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 156
-- <http://www.icdia.co.uk/authoring/IFF.docs.pdf>
 - <https://cdibits.blogspot.com/2025/05/preparing-for-cd-i-audiovideo-decoder.html>
 - [OS-9/IFF Support Library](http://www.icdia.co.uk/authoring/IFF.docs.pdf)
 - [deark: `cdiimage.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/cdiimage.c)

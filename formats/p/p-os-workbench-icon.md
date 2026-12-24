@@ -67,4 +67,3 @@ Not written yet.
 
 - Date: [archive.org: p.OS Pre-Release CD](https://archive.org/details/pos-amiga), dated 1997-08-01
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (p.OS-Workbench icon)
-- <https://archive.org/details/pos-amiga>

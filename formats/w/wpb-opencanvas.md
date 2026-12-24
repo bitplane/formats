@@ -74,7 +74,6 @@ Not written yet.
 
 - Date: <https://en.wikipedia.org/wiki/OpenCanvas>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/WPB_(openCanvas)), CC0
-- <https://newsgroup.xnview.com/viewtopic.php?p=43529>
 - <https://archive.org/details/opencanvaswinbuilds>
 - [XnView forum](https://newsgroup.xnview.com/viewtopic.php?p=43529)
 - [TrID definitions](https://mark0.net/soft-trid-e.html)

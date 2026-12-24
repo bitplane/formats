@@ -79,5 +79,4 @@ Not written yet.
 - Date: [Wikipedia](https://en.wikipedia.org/wiki/Cartesian_Perceptual_Compression) (JSTOR changed its archive to it in 1997)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Cartesian_Perceptual_Compression), CC0
 - <https://www.cartesianinc.com/Help/CPCTool-Doc.html>
-- <https://en.wikipedia.org/wiki/Cartesian_Perceptual_Compression>
 - <https://cartesianinc.com/Products/CPCTool>

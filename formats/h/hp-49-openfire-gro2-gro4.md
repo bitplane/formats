@@ -68,5 +68,4 @@ PNGCrushCS calls its layout "this library's own", so it is not counted.
 
 - Date: no source
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 183
-- <https://www.hpcalc.org/details/6155>
 - Date limit: [hpcalc.org: Open Fire Image Converter](https://www.hpcalc.org/details/6155) (added in October 2004)

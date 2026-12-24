@@ -69,5 +69,4 @@ Not written yet.
 
 - Date: [a copy of the program from 1997](https://archive.org/details/MB_SuperJPG) on archive.org
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/SuperJPG_thumbnail_cache), CC0
-- <https://archive.org/details/MB_SuperJPG>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html)

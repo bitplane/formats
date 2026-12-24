@@ -96,7 +96,6 @@ Layers with an even number are black and white and work as stencils for the colo
 - Date: <http://fileformats.archiveteam.org/wiki/XIFF>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/XIFF), CC0
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Tiff/TiffFile.cs`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Tiff/TiffFile.cs)
-- <https://github.com/thorsted/pronom-research-week/blob/fe8c1b4d785744833ed45f98ef28ffd7c3d66957/XIFF/Xiff3_0.doc>
 - <https://web.archive.org/web/19970513184002/http://www.xerox.com/xis/pagis/pagisviewer.htm>
 - <https://archive.org/details/xerox-pagis-pro-97-1997>
 - [XIFF 3.0 specification](https://github.com/thorsted/pronom-research-week/blob/fe8c1b4d785744833ed45f98ef28ffd7c3d66957/XIFF/Xiff3_0.doc)

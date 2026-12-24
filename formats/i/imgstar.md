@@ -80,4 +80,3 @@ None recorded yet.
 
 - Date: [ImgStar README](https://mirrors.nic.funet.fi/pub/graphics/packages/imgstar/imgstar.README) (version 1.0, October 1994)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ImgStar), CC0
-- <https://mirrors.nic.funet.fi/pub/graphics/packages/imgstar/imgstar.README>

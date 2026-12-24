@@ -203,7 +203,6 @@ NHL 2002 for the PlayStation 2 has `.cmb` files in its BIG archives. They start 
 
 - Date: <https://en.wikipedia.org/wiki/The_Need_for_Speed>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/FSH_(EA_Sports)), CC0
-- <https://github.com/bartlomiejduda/EA-Graphics-Manager>
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Fsh`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Fsh)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 128
 - [EA Graphics Manager](https://github.com/bartlomiejduda/EA-Graphics-Manager)

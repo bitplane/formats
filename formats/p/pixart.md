@@ -112,4 +112,3 @@ None recorded yet.
 - Date: an article on PixArt appeared in TOS 06/1993, listed by [Atari Up To Date](https://www.atariuptodate.de/en/564/pixart)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PixArt), CC0
 - [recoil: `recoil.fu` line 14987](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L14987)
-- <https://www.atariuptodate.de/en/564/pixart>

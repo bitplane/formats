@@ -70,5 +70,4 @@ None recorded yet.
 
 - Date: [AtariUpToDate: Graph](https://atariuptodate.de/en/11312/graph) (version 1.4 is dated 4 February 1995)
 - [dexvert: `src/format/image/atariGraphDiagram.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/atariGraphDiagram.js)
-- <https://atariuptodate.de/en/11312/graph>
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `Graph Diagram`, from 6 files

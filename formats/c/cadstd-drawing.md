@@ -142,6 +142,5 @@ The rest of the header holds what was chosen last, the grid, the size of the pap
 
 - Date: [CadStd Lite v3.1a](https://archive.org/details/cslte31a_zip) on archive.org gives 2000 for the program
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (CadStd drawing)
-- <https://archive.org/details/cslte31a_zip>
 - [CadStd](https://www.cadstd.com/)
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `CadStd drawing`

@@ -106,5 +106,4 @@ There are no layers, groups, dimensions or fills.
 
 - Date: [CAD VANTAGE v1.00](https://archive.org/details/CADV100_ZIP) on archive.org gives 1992 for the program
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (CAD Vantage drawing)
-- <https://archive.org/details/CADV100_ZIP>
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `CAD Vantage drawing`

@@ -69,4 +69,3 @@ None recorded yet.
 
 - Date: [TUGboat 6:3, "Packed (PK) Font File Format"](https://tug.org/TUGboat/tb06-3/tb13pk.pdf)
 - <https://netpbm.sourceforge.net/doc/pktopbm.html>
-- <https://tug.org/TUGboat/tb06-3/tb13pk.pdf>

@@ -71,7 +71,6 @@ Since the layout is published, a reader should be easy to write. Only the compre
 - Date: <https://raw.githubusercontent.com/sezero/glide/master/swlibs/texus2/lib/read.c>
 - [dexvert: `src/format/image/glide3DFXTexture.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/glide3DFXTexture.js)
 - <https://raw.githubusercontent.com/sezero/glide/master/swlibs/texus2/lib/read.c>
-- <https://users.cg.tuwien.ac.at/wimmer/view3dx/TEXUS.html>
 - [dexvert: `src/program/image/texus.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/program/image/texus.js)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (3DFX texture format (v1.x))
 - [TexUS manual](https://users.cg.tuwien.ac.at/wimmer/view3dx/TEXUS.html)

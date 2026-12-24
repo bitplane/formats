@@ -63,6 +63,5 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- <https://archive.org/details/harvard-montage-v-1.0-spc-software-1995>
 - Date limit: [archive.org: Harvard Montage 1.0](https://archive.org/details/harvard-montage-v-1.0-spc-software-1995)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Harvard Montage Album)

@@ -92,5 +92,4 @@ DVI files come in a number of different extensions depending on their contents.
 
 - Date: <https://www.wikidata.org/wiki/Q4037356>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DVI), CC0
-- <https://www.fileformat.info/format/dvi/egff.htm>
 - [Encyclopedia of Graphics File Formats: Intel DVI](https://www.fileformat.info/format/dvi/egff.htm)

@@ -93,7 +93,6 @@ An empty line ends the frame.
 ## Sources
 
 - Date: no source
-- Date: no source
 - [Graal Bible: Gani FAQ](https://graalonline.net/Creation/Dev/Gani)
 - [`gani-edit.js`](https://github.com/wijnen/gani-edit/blob/759c97200169ac751cff7c19fddde4bdf58c844c/gani-edit.js)
 - [`gani.go`](https://github.com/heckin-dev/gani/blob/11147e1ebddf0a5b7cf9d44dbf46e4bc30bbad40/gani.go)

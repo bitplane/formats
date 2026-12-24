@@ -108,4 +108,3 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PIC_(Yanagisawa)), CC0
 - [dexvert: `src/format/image/yanagisawaPIC.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/yanagisawaPIC.js)
 - [recoil: `recoil.fu` line 9245](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L9245)
-- <https://mooncore.eu//bunny/txt/pi-pic.htm>

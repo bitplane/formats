@@ -347,5 +347,4 @@ None recorded yet.
 - <https://en.wikipedia.org/wiki/TIFF>
 - Date of Image Exchange Format: [RFC 1314](https://www.rfc-editor.org/rfc/rfc1314) (April 1992)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Image_Exchange_Format), CC0
-- <https://www.rfc-editor.org/rfc/rfc1314>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Island_Graphics_TIFF), CC0

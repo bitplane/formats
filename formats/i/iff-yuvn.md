@@ -70,6 +70,5 @@ From the AmigaOS wiki: a header `YCHD` with the width, height and mode. The brig
 
 - Date: no source
 - [dexvert: `SUPPORTED.md`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/SUPPORTED.md)
-- <https://wiki.amigaos.net/wiki/YUVN_IFF_YUV_Image_Data>
 - [AmigaOS wiki: YUVN](https://wiki.amigaos.net/wiki/YUVN_IFF_YUV_Image_Data)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (IFF YUVN bitmap)
