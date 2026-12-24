@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["planeMinimizingBitmap"]
-opened_by: "closed program only"
+opened_by: "library"
 status: researched
 needs: []
 ---
@@ -39,10 +39,9 @@ There is no version number in the file. The maker said in 1991 that the format c
 
 ## What opens it
 
-No open reader was found.
-
 | Program | What it does |
 |---|---|
+| [pillow-imagemaster](https://github.com/bitplane/pillow-imagemaster) (Pillow plugin) | load and save |
 | Imagemaster, Image Professional (closed, Amiga) | load and save, with a module by the maker |
 
 ## Documentation

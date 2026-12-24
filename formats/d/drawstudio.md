@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["drawStudio"]
-opened_by: "closed program only"
+opened_by: "library"
 status: researched
 needs: []
 ---
@@ -51,10 +51,9 @@ These are versions of the program, from its [update files on Aminet](https://ami
 
 | Program | What it does |
 |---|---|
+| [pillow-drawstudio](https://pypi.org/project/pillow-drawstudio/) (Pillow plugin) | draws every page. It needs the fonts to draw the text as it was, and does not write the format |
 | DrawStudio (Amiga, closed) | the original program; also saves PostScript and bitmaps |
 | dexvert | identifies only |
-
-No open reader was found. The layout below should be enough to write one.
 
 ## Documentation
 

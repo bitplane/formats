@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "library"
 status: researched
 needs: ["samples"]
 ---
@@ -36,10 +36,9 @@ One layout.
 
 ## What opens it
 
-No open reader was found.
-
 | Program | What it does |
 |---|---|
+| [pillow-imagemaster](https://github.com/bitplane/pillow-imagemaster) (Pillow plugin) | load. Only tried with strips made for the test |
 | WinImages:morph (closed, Windows) | load and save |
 | Imagemaster (closed, Amiga) | loads one frame, with the module `MFLM` |
 

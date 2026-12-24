@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "library"
 status: researched
 needs: ["samples"]
 ---
@@ -36,10 +36,9 @@ The catalogue's title is in the same folder, in a file called `CAT.TITLE`. It be
 
 ## What opens it
 
-No open reader was found.
-
 | Program | What it does |
 |---|---|
+| [pillow-imagemaster](https://github.com/bitplane/pillow-imagemaster) (Pillow plugin) | load |
 | Imagemaster R/t (closed, Amiga) | load and save |
 
 ## Documentation
