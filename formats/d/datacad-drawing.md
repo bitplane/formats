@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["dataCADDrawing"]
 opened_by: "nothing found"
 status: researched
-needs: ["specification", "samples", "reverse engineering"]
+needs: ["specification", "reverse engineering"]
 ---
 
 # DataCAD drawing
@@ -38,12 +38,17 @@ From TrID's definition, made from 13 files: four bytes `FF FF FF FF` at the star
 
 No open reader for the full picture was found.
 
+| Program | What it does |
+|---|---|
+| DataCAD 5 | the original program; its menu also reads and writes DXF ([manual](https://archive.org/details/data-cad-version-5)) |
+
 ## Documentation
 
-- [DataCAD Version 5 manuals](https://archive.org/details/data-cad-version-5) (1993), for the program; not checked for a file layout
+- [DataCAD Version 5 manuals](https://archive.org/details/data-cad-version-5) (1993): Getting Started and Tutorial describe the program, not the file
 
 ## Samples
 
+- 38 files on [DiscMaster](https://discmaster.textfiles.com/search?format=dataCADDrawing), dated 1996 to 1999
 - TrID's definition was made from 13 files
 
 ## Original software
@@ -57,7 +62,12 @@ No open reader for the full picture was found.
 
 ## Technical specification
 
-Not written yet.
+The layout is not known. The manual for version 5 says this about the drawings:
+
+- Up to 1,000 layers in a file, and single layers can be saved and loaded on their own
+- Objects are lines, circles, ellipses, arcs, B-splines, Bézier curves and lines of text, which can be linked into groups
+- Symbols are files of their own, collected in templates
+- Dimensions can follow what they measure. They have to be turned into plain objects before saving DXF, or they are lost
 
 ## Open questions and notes
 
