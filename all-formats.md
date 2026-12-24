@@ -1,6 +1,6 @@
 # All formats
 
-2022 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+2039 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -1265,6 +1265,7 @@
 | 1996 | [VGAPaint 386 COM Program](formats/v/vgapaint-386-com-program.md) | com | raster | closed program only |
 | <=1996 | [VGAPaint 386 font](formats/v/vgapaint-386-font.md) | vfn | game graphics, sprite or bitmap font | open tool |
 | 1996 | [VGAPaint 386 PCX Self-Extracting Picture](formats/v/vgapaint-386-pcx-self-extracting-picture.md) | pcx | raster | open tool |
+| 1996 | [Weaving Information File (WIF)](formats/w/weaving-information-file.md) | wif wifw wif2 | vector | open tool |
 | 1996 | [XBIN](formats/x/xbin.md) | xb | text or character art | open tool |
 | <=1996 | [Z tiles (BLK)](formats/z/z-blk-tiles.md) | blk | raster, game graphics, sprite or bitmap font | nothing found |
 | <=1996 | [Z-Vision TGZ picture](formats/z/z-vision-tgz.md) | tga tgz | raster, game graphics, sprite or bitmap font | open tool |
@@ -1931,6 +1932,7 @@
 |  | [AdvSys GR2](formats/a/advsys-gr2.md) | gr2 | raster | open tool |
 |  | [AllyCAD drawing](formats/a/allycad-drawing.md) | drg | vector | closed program only |
 |  | [Ameco NEW embroidery](formats/a/ameco-new-embroidery.md) | new | vector | open tool |
+|  | [Art and Stitch design (ANS)](formats/a/art-and-stitch-ans.md) | ans | vector | closed program only |
 |  | [Barudan DAT embroidery](formats/b/barudan-dat-embroidery.md) | dat | vector | open tool |
 |  | [Barudan DSB embroidery](formats/b/barudan-dsb-embroidery.md) | dsb t03 | vector | open tool |
 |  | [Barudan U01 embroidery](formats/b/barudan-u01-embroidery.md) | u01 u02 u03 u36 uxy | vector | open tool |
@@ -1942,6 +1944,10 @@
 |  | [Brother PHC embroidery](formats/b/brother-phc-embroidery.md) | phc | vector | open tool |
 |  | [Cadlogic Instinct drawing](formats/c/cadlogic-instinct-drawing.md) | dp | vector | nothing found |
 |  | [CHP!](formats/c/chp-kita.md) |  | raster | nothing found |
+|  | [Cross Stitch Paradise chart (DIZE)](formats/c/cross-stitch-paradise-dize.md) | dize | vector | closed program only |
+|  | [Cross Stitch Professional pattern (XSP, XSM)](formats/c/cross-stitch-professional.md) | xsp xsm | vector | closed program only |
+|  | [Cross Stitch Saga pattern (SAGA)](formats/c/cross-stitch-saga-pattern.md) | saga css sp xpub | vector | closed program only |
+|  | [Crosstela project](formats/c/crosstela-pattern.md) | crosstela | vector | closed program only |
 |  | [CsWare GDT](formats/c/csware-gdt.md) | gdt da1 | game graphics, sprite or bitmap font | open tool |
 |  | [CytoVision images](formats/c/cytovision.md) |  | raster, scientific or geospatial | nothing found |
 |  | [Dahao DHE embroidery](formats/d/dahao-dhe-embroidery.md) | dhe | vector | closed program only |
@@ -1950,6 +1956,7 @@
 |  | [DSZ embroidery](formats/d/dsz-embroidery.md) | dsz | vector | open tool |
 |  | [Eltac EXY embroidery](formats/e/eltac-exy-embroidery.md) | exy e01 | vector | open tool |
 |  | [Embrilliance BE design](formats/e/embrilliance-be-design.md) | be | vector | closed program only |
+|  | [Embroiderly project (EMBPROJ, EMBPAL)](formats/e/embroiderly-project.md) | embproj embpal | vector | open tool |
 |  | [Fontrix font](formats/f/fontrix-font.md) |  | game graphics, sprite or bitmap font | open tool |
 |  | [Fortron FXY embroidery](formats/f/fortron-fxy-embroidery.md) | fxy f01 | vector | open tool |
 |  | [FVQC](formats/f/fvqc.md) |  | raster | nothing found |
@@ -1964,6 +1971,8 @@
 |  | [Husqvarna Viking SHV embroidery](formats/h/husqvarna-viking-shv-embroidery.md) | shv mhv phv | vector | open tool |
 |  | [Imspector DBL](formats/i/imspector-dbl.md) | dbl | raster, scientific or geospatial | library |
 |  | [Inbro embroidery](formats/i/inbro-inb-embroidery.md) | inb | vector | open tool |
+|  | [Innova AutoPilot quilting path (PAT)](formats/i/innova-autopilot-pat.md) | pat | vector | open tool |
+|  | [Jane Greenoff's Cross Stitch Designer pattern (PAT)](formats/j/jane-greenoff-cross-stitch.md) | pat jgm jgg | vector | open tool |
 |  | [Janome CLF embroidery layout](formats/j/janome-clf-embroidery.md) | clf | vector | closed program only |
 |  | [Janome PTN embroidery](formats/j/janome-ptn-embroidery.md) | ptn | vector | closed program only |
 |  | [JPEG DNA](formats/j/jpeg-dna.md) |  | raster | nothing found |
@@ -1977,6 +1986,7 @@
 |  | [MegaPaint bitmap (Amiga)](formats/m/megapaint-bitmap-amiga.md) | mpb | raster | nothing found |
 |  | [Melco OFM project](formats/m/melco-ofm-embroidery.md) | ofm | vector | open tool |
 |  | [Mitsubishi MIT embroidery](formats/m/mitsubishi-mit-embroidery.md) | mit | vector | open tool |
+|  | [mySewnet Cross Stitcher design (KRZ)](formats/m/mysewnet-cross-stitcher-krz.md) | krz | vector | closed program only |
 |  | [mySewnet Digitizing EDO design](formats/m/mysewnet-edo-embroidery.md) | edo | vector, raster | closed program only |
 |  | [Nikon Elements TIFF](formats/n/nikon-elements-tiff.md) | tif tiff | raster, scientific or geospatial | open tool |
 |  | [Nikon EZ-C1 TIFF](formats/n/nikon-ez-c1-tiff.md) | tif tiff | raster, scientific or geospatial | open tool |
@@ -1986,7 +1996,9 @@
 |  | [OOMMF vector field](formats/o/oommf-ovf.md) | ovf svf | scientific or geospatial | open tool |
 |  | [Page-Maker page (Nemesis)](formats/p/page-maker-nemesis.md) |  | raster | open tool |
 |  | [Paintworks animation](formats/p/paintworks-animation.md) |  | animation | open tool |
+|  | [Pattern Maker thread palette](formats/p/pattern-maker-palette.md) | master user | document, catalogue or container | open tool |
 |  | [PBMP palette image](formats/p/pbmp-palette-image.md) | bmp | raster | nothing found |
+|  | [PC Quilter path (TXT)](formats/p/pc-quilter-path.md) | txt | vector | closed program only |
 |  | [Pebble Draw Command](formats/p/pebble-draw-command.md) | pdc | vector, animation | open tool |
 |  | [Pfaff KSM embroidery](formats/p/pfaff-ksm-embroidery.md) | ksm | vector | open tool |
 |  | [Pfaff MAX embroidery](formats/p/pfaff-max-embroidery.md) | max | vector | open tool |
@@ -1996,6 +2008,8 @@
 |  | [Plan 9 plot](formats/p/plan-9-plot.md) |  | vector | open tool |
 |  | [PowerVR texture](formats/p/powervr-texture.md) | pvr | texture | open tool |
 |  | [qdEngine animation (QDA)](formats/q/qd-engine-qda.md) | qda | raster, animation, game graphics, sprite or bitmap font | open tool |
+|  | [QuiltDesign Creator outline (4QB)](formats/q/quiltdesign-creator-4qb.md) | 4qb | vector | closed program only |
+|  | [QuiltDesign Creator project (ECQ)](formats/q/quiltdesign-creator-ecq.md) | ecq | vector | closed program only |
 |  | [Saurer SHC embroidery](formats/s/saurer-shc-embroidery.md) | pat | vector | closed program only |
 |  | [Saurer SLC embroidery (SAS, PLS)](formats/s/saurer-slc-embroidery.md) | sas pls | vector | closed program only |
 |  | [SEF embroidery](formats/s/sef-embroidery.md) | sef | vector | closed program only |
@@ -2018,11 +2032,14 @@
 |  | [Toyota 10o embroidery](formats/t/toyota-10o-embroidery.md) | 10o 00o | vector | open tool |
 |  | [Trezor Optimized Image Format](formats/t/trezor-toif.md) | toif | raster, icon or cursor | open tool |
 |  | [Ultima II graphics](formats/u/ultima-2-graphics.md) | ega idx | raster, game graphics, sprite or bitmap font | open tool |
+|  | [Ursa thread palette (THREADS)](formats/u/ursa-thread-palette.md) | threads | document, catalogue or container | open tool |
 |  | [VP3 embroidery](formats/v/vp3-embroidery.md) | vp3 | vector | library |
 |  | [Wilcom embroidery templates (EMT, AMT, JMT)](formats/w/wilcom-embroidery-templates.md) | emt amt amt42 jmt | vector | closed program only |
 |  | [Wilcom ESA embroidery font](formats/w/wilcom-esa-embroidery-font.md) | esa | vector | closed program only |
 |  | [Wilcom T01 embroidery](formats/w/wilcom-t01-embroidery.md) | t01 | vector | open tool |
 |  | [Wilcom T09 embroidery](formats/w/wilcom-t09-embroidery.md) | t09 | vector | open tool |
+|  | [XSPro thread palette (RNG)](formats/x/xspro-thread-palette.md) | rng | document, catalogue or container | open tool |
+|  | [XY quilting path](formats/x/xy-quilting-path.md) | xy | vector | closed program only |
 |  | [Yongnam YNG rhinestone design](formats/y/yongnam-yng-rhinestone.md) | yng | vector | closed program only |
 |  | [ZSK TC embroidery](formats/z/zsk-tc-embroidery.md) | zxy z00 z01 z02 z03 z36 | vector | open tool |
 |  | [ZSK USA embroidery](formats/z/zsk-usa-embroidery.md) | zsk | vector | open tool |
@@ -2039,12 +2056,14 @@
 - 3DA: see [Sherlock Holmes 3DO graphics (3DA, 3DX)](formats/s/sherlock-holmes-3do.md)
 - 3DX: see [Sherlock Holmes 3DO graphics (3DA, 3DX)](formats/s/sherlock-holmes-3do.md)
 - 3Dc: see [DirectDraw Surface](formats/d/directdraw-surface.md)
+- 4QB: see [QuiltDesign Creator outline (4QB)](formats/q/quiltdesign-creator-4qb.md)
 - 64C: see [C64 bitmap font (8x8)](formats/c/c64-bitmap-font.md)
 - AAIGrid: see [Arc/Info ASCII Grid](formats/a/arc-info-ascii-grid.md)
 - AB2I: see [AmiBlitz2 bitmap](formats/a/amiblitz2-bitmap.md)
 - ABC SnapGraphix: see [ABC SnapGraphics graph](formats/a/abc-snapgraphics-graph.md)
 - ABD TIFF: see [Olympus FluoView TIFF](formats/o/olympus-fluoview-tiff.md)
 - ABM: see [Harvester bitmap](formats/h/harvester-bitmap.md)
+- ABM Innova PAT: see [Innova AutoPilot quilting path (PAT)](formats/i/innova-autopilot-pat.md)
 - ACDSee Photo Document: see [ACDSee Image](formats/a/acdsee-image.md)
 - ACE: see [Aces200](formats/a/aces200.md)
 - ACR/NEMA 300: see [ACR-NEMA 1.0 / 2.0](formats/a/acr-nema-1-0-2-0.md)
@@ -2075,6 +2094,7 @@
 - ANI: see [Windows Animated Cursor](formats/w/windows-animated-cursor.md)
 - ANIM brush: see [AnimBrush](formats/a/animbrush.md)
 - ANM: see [Hopkins FBI graphics](formats/h/hopkins-fbi-graphics.md)
+- ANS: see [Art and Stitch design (ANS)](formats/a/art-and-stitch-ans.md)
 - ANSI animation: see [ANSI Art](formats/a/ansi-art.md)
 - ANSI graphics: see [ANSI Art](formats/a/ansi-art.md)
 - ANSI/2: see [AN2](formats/a/an2.md)
@@ -2375,6 +2395,7 @@
 - DIA: see [Atari ST Graph Diagram](formats/a/atari-st-graph-diagram.md)
 - DIB: see [BMP](formats/b/bmp.md)
 - DIFF: see [The Labyrinth of Time pictures](formats/l/labyrinth-of-time-graphics.md)
+- DIZE: see [Cross Stitch Paradise chart (DIZE)](formats/c/cross-stitch-paradise-dize.md)
 - DJ-1: see [Mitsubishi DJ-1000 raw](formats/m/mitsubishi-dj-1000-raw.md)
 - DKB ray tracer (dis): see [QRT Ray Tracer bitmap](formats/q/qrt-ray-tracer-bitmap.md)
 - DKBTrace dump: see [QRT Ray Tracer bitmap](formats/q/qrt-ray-tracer-bitmap.md)
@@ -2423,11 +2444,14 @@
 - EBD: see [SWF EBD embroidery](formats/s/swf-ebd-embroidery.md)
 - ECB: see [Westwood VCN](formats/w/westwood-vcn.md)
 - ECN: see [Westwood VCN](formats/w/westwood-vcn.md)
+- ECQ: see [QuiltDesign Creator project (ECQ)](formats/q/quiltdesign-creator-ecq.md)
 - EDMICS C4: see [JEDMICS C4](formats/j/jedmics-c4.md)
 - EDO: see [mySewnet Digitizing EDO design](formats/m/mysewnet-edo-embroidery.md)
 - EG1: see [Infocom picture file (MG1, EG1, CG1)](formats/i/infocom-mg1.md)
 - EGA Paint: see [ColoRIX](formats/c/colorix.md)
 - EGA graphics library: see [id Software graphics file (EGAGRAPH)](formats/e/egagraph.md)
+- EMBPAL: see [Embroiderly project (EMBPROJ, EMBPAL)](formats/e/embroiderly-project.md)
+- EMBPROJ: see [Embroiderly project (EMBPROJ, EMBPAL)](formats/e/embroiderly-project.md)
 - EMF: see [Compucon EMF embroidery](formats/c/compucon-emf-embroidery.md)
 - EMT: see [Wilcom embroidery templates (EMT, AMT, JMT)](formats/w/wilcom-embroidery-templates.md)
 - END.CPA: see [Wasteland graphics](formats/w/wasteland-graphics.md)
@@ -2597,6 +2621,8 @@
 - JAIS: see [JPEG AI](formats/j/jpeg-ai.md)
 - JBIG1: see [JBIG](formats/j/jbig.md)
 - JGF5: see [Blood & Lace compressed TGA](formats/b/blood-lace-compressed-tga.md)
+- JGG: see [Jane Greenoff's Cross Stitch Designer pattern (PAT)](formats/j/jane-greenoff-cross-stitch.md)
+- JGM: see [Jane Greenoff's Cross Stitch Designer pattern (PAT)](formats/j/jane-greenoff-cross-stitch.md)
 - JIF: see [JPEG](formats/j/jpeg.md)
 - JIF: see [Jeff's Image Format](formats/j/jeff-s-image-format.md)
 - JMT: see [Wilcom embroidery templates (EMT, AMT, JMT)](formats/w/wilcom-embroidery-templates.md)
@@ -2627,6 +2653,7 @@
 - KPT: see [MetaTools composite file (CCmF)](formats/m/metatools-composite-file.md)
 - KQP: see [Pegasus PIC](formats/p/pegasus-pic.md)
 - KRO: see [Kolor Raw](formats/k/kolor-raw.md)
+- KRZ: see [mySewnet Cross Stitcher design (KRZ)](formats/m/mysewnet-cross-stitcher-krz.md)
 - KSM: see [Pfaff KSM embroidery](formats/p/pfaff-ksm-embroidery.md)
 - KTX 2.0: see [KTX2](formats/k/ktx2.md)
 - Kai's Power Tools: see [MetaTools composite file (CCmF)](formats/m/metatools-composite-file.md)
@@ -2907,6 +2934,7 @@
 - Paintpro: see [Paintpro (DOS)](formats/p/paintpro-dos.md)
 - Paintutils image: see [Nitrogen Fingers Paint](formats/n/nitrogen-fingers-paint.md)
 - Papyrus stamp image: see [STP and ROL (Papyrus stamps)](formats/s/stp-stamp-image.md)
+- Pattern Creator 1: see [Jane Greenoff's Cross Stitch Designer pattern (PAT)](formats/j/jane-greenoff-cross-stitch.md)
 - Penguin Software adventure picture: see [Comprehend picture file](formats/c/comprehend-picture.md)
 - Pentagram shape: see [Ultima VIII shape](formats/u/ultima-8-shape.md)
 - Phase One CAP: see [IIQ](formats/i/iiq.md)
@@ -2945,6 +2973,7 @@
 - RIPterm Image: see [RIPscrip Icon](formats/r/ripscrip-icon.md)
 - RISC OS Sprite: see [Acorn Sprite](formats/a/acorn-sprite.md)
 - RIX: see [ColoRIX](formats/c/colorix.md)
+- RNG: see [XSPro thread palette (RNG)](formats/x/xspro-thread-palette.md)
 - ROUND CT: see [Micro Machines graphics](formats/m/micro-machines-graphics.md)
 - ROUND PR0: see [Micro Machines graphics](formats/m/micro-machines-graphics.md)
 - ROUND VH0: see [Micro Machines graphics](formats/m/micro-machines-graphics.md)
@@ -2966,6 +2995,7 @@
 - Ringworld graphics: see [TsAGE graphics](formats/t/tsage-graphics.md)
 - RoastedMoths engine LOC, LOX: see [Tony Tough graphics](formats/t/tony-tough-graphics.md)
 - Run Length Encoded: see [Utah RLE](formats/u/utah-rle.md)
+- SAGA: see [Cross Stitch Saga pattern (SAGA)](formats/c/cross-stitch-saga-pattern.md)
 - SAGA picture: see [SAGA engine graphics](formats/s/saga-engine-graphics.md)
 - SAGA sprite: see [SAGA engine graphics](formats/s/saga-engine-graphics.md)
 - SAGA2 sprite set: see [SAGA2 engine graphics](formats/s/saga2-engine-graphics.md)
@@ -3177,6 +3207,9 @@
 - WAP Bitmap: see [WBMP](formats/w/wbmp.md)
 - WDIB: see [Mohawk bitmap (tBMP, BMAP, WDIB)](formats/m/mohawk-bitmap.md)
 - WI: see [Corel Wavelet](formats/c/corel-wavelet.md)
+- WIF: see [Weaving Information File (WIF)](formats/w/weaving-information-file.md)
+- WIF 2: see [Weaving Information File (WIF)](formats/w/weaving-information-file.md)
+- WIFW: see [Weaving Information File (WIF)](formats/w/weaving-information-file.md)
 - WLF: see [Wasteland graphics](formats/w/wasteland-graphics.md)
 - WMF: see [Windows Metafile](formats/w/windows-metafile.md)
 - WP2: see [WebP 2](formats/w/webp-2.md)
@@ -3200,6 +3233,10 @@
 - Wrath of Bill Atkinson: see [WOBA](formats/w/woba.md)
 - XML for Visio: see [DataDiagrammingML](formats/d/datadiagrammingml.md)
 - XNB: see [Microsoft XNA Compiled Format](formats/m/microsoft-xna-compiled-format.md)
+- XPUB: see [Cross Stitch Saga pattern (SAGA)](formats/c/cross-stitch-saga-pattern.md)
+- XSM: see [Cross Stitch Professional pattern (XSP, XSM)](formats/c/cross-stitch-professional.md)
+- XSP: see [Cross Stitch Professional pattern (XSP, XSM)](formats/c/cross-stitch-professional.md)
+- XSPro: see [Cross Stitch Professional pattern (XSP, XSM)](formats/c/cross-stitch-professional.md)
 - XTD: see [RAGE texture dictionary](formats/r/rage-texture-dictionary.md)
 - Xara Flare: see [Xar (vector graphics)](formats/x/xar-vector-graphics.md)
 - Xeen sprite: see [World of Xeen pictures (Might and Magic IV and V)](formats/x/xeen-graphics.md)

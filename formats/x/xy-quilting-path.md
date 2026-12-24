@@ -1,0 +1,73 @@
+---
+id: xy-quilting-path
+name: "XY quilting path"
+also_known_as: []
+kinds: ["vector"]
+extensions: ["xy"]
+mime_types: []
+platforms: []
+developers: []
+first_released: ""
+date_basis: "no source"
+registry_ids:
+  just_solve: ""
+  pronom: []
+  wikidata: []
+  loc: []
+  dexvert: []
+opened_by: "closed program only"
+status: researched
+needs: ["date", "specification", "samples", "original software", "reverse engineering"]
+---
+
+# XY quilting path
+
+A quilting format that is only known by its ending. Embird puts it among the formats for quilting machines and names no maker. The software of the Grace Company takes it in as well.
+
+## How to recognise it
+
+Only the ending is known.
+
+## Versions and variants
+
+None recorded.
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| [Embird](https://www.embird.net/machine-embroidery-formats/) | in its list of quilting formats |
+| [Grace quilting software](https://graceframe.com/uploads/assets/8d749403eb015d6d6d4e3d75fbb77bd9.pdf) | in its list of formats to import |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+## Documentation
+
+Two searches found no layout, no maker and no open reader.
+
+## Samples
+
+None recorded yet.
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+- Grace Pattern File: what Grace's software makes of it
+- [Innova AutoPilot path](../i/innova-autopilot-pat.md) and [PC Quilter path](../p/pc-quilter-path.md): paths for other machines
+
+## Technical specification
+
+No description of the layout was found.
+
+## Open questions and notes
+
+None recorded yet.
+
+## Sources
+
+- Date: no source
+- [Embird: machine embroidery formats](https://www.embird.net/machine-embroidery-formats/)
+- [Grace Company: importing patterns](https://graceframe.com/uploads/assets/8d749403eb015d6d6d4e3d75fbb77bd9.pdf)
