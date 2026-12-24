@@ -1,6 +1,6 @@
 # All formats
 
-2882 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+2883 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -2661,6 +2661,7 @@
 |  | [PCStitch pattern (PAT)](formats/p/pcstitch-pattern.md) | pat | vector | open tool |
 |  | [PCStitch Pattern Viewer file (PVF)](formats/p/pcstitch-pattern-viewer.md) | pvf | vector | open tool |
 |  | [Pebble Draw Command](formats/p/pebble-draw-command.md) | pdc | vector, animation | open tool |
+|  | [PEGASYS drawing](formats/p/pegasys-drawing.md) |  | vector | nothing found |
 |  | [Pfaff 9MM and SPX decorative stitch](formats/p/pfaff-9mm-spx-stitch.md) | 9mm spx | vector | open tool |
 |  | [Pfaff KSM embroidery](formats/p/pfaff-ksm-embroidery.md) | ksm | vector | open tool |
 |  | [Pfaff MAX embroidery](formats/p/pfaff-max-embroidery.md) | max | vector | open tool |
