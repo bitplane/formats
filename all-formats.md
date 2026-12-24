@@ -1,6 +1,6 @@
 # All formats
 
-2880 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+2881 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -2251,6 +2251,7 @@
 |  | [Aquarium CP2 picture](formats/a/aquarium-cp2.md) | cp2 | raster | open tool |
 |  | [ArchiCAD library part](formats/a/archicad-library-part.md) | gsm | vector, 3D model or scene | closed program only |
 |  | [ArchiCAD project](formats/a/archicad-project.md) | pln tpl pla | vector, 3D model or scene | closed program only |
+|  | [Architrion library](formats/a/architrion-library.md) |  | vector, 3D model or scene | nothing found |
 |  | [ArCon project](formats/a/arcon-project.md) | acp | vector, 3D model or scene | nothing found |
 |  | [Ares online texture](formats/a/ares-dxt.md) | dxt | texture | open tool |
 |  | [Armed and Dangerous TXTR texture](formats/a/armed-and-dangerous-txtr.md) | txtr | raster, texture | open tool |
@@ -3102,6 +3103,7 @@
 - Avizo: see [Amira Mesh](formats/a/amira-mesh.md)
 - B3D: see [BodyPaint 3D](formats/b/bodypaint-3d.md)
 - B5: see [C's ware B5 picture](formats/c/csware-b5.md)
+- BACC: see [Architrion library](formats/a/architrion-library.md)
 - BACKG: see [Broken Sword: The Director's Cut graphics](formats/b/broken-sword-directors-cut-graphics.md)
 - BAG: see [BAG (Bathymetry Attributed Grid)](formats/b/bag-bathymetry-attributed-grid.md)
 - BAMC: see [BAM](formats/b/bam.md)
@@ -3134,6 +3136,7 @@
 - BGI/Ethornell picture: see [Ethornell BGI raw picture](formats/e/ethornell-bgi.md)
 - BGP: see [Bugbiter APAC239i](formats/b/bugbiter-apac239i.md)
 - BGRA: see [G2 BGRA picture](formats/g/g2-bgra.md)
+- BHUI: see [Architrion library](formats/a/architrion-library.md)
 - BIF: see [Ventana BIF slide](formats/v/ventana-bif-slide.md)
 - BIG: see [Cartes Michelin](formats/c/cartes-michelin.md)
 - BIM: see [id Tech binary image](formats/i/id-bimage.md)
@@ -3216,6 +3219,7 @@
 - Bathymetric Attributed Grid: see [BAG (Bathymetry Attributed Grid)](formats/b/bag-bathymetry-attributed-grid.md)
 - Bernina EXP: see [Melco EXP embroidery](formats/m/melco-exp-embroidery.md)
 - Better Portable Graphics: see [BPG](formats/b/bpg.md)
+- BibA: see [Architrion library](formats/a/architrion-library.md)
 - Big FLI: see [BFLI](formats/b/bfli.md)
 - BinText: see [BIN (Binary Text)](formats/b/bin-binary-text.md)
 - BinVU: see [BinVU](formats/b/binvu.md)
@@ -4253,6 +4257,7 @@
 - MWI: see [C64 Art Studio window](formats/c/c64-art-studio-window.md)
 - MWP: see [Emic MWP picture](formats/e/emic-mwp.md)
 - MXPaint: see [Ability Photopaint APX](formats/a/ability-photopaint-apx.md)
+- Mac Architrion library: see [Architrion library](formats/a/architrion-library.md)
 - Machine Independent File Format: see [MIFF](formats/m/miff.md)
 - Magic Pockets PAK: see [Magic Pockets graphics](formats/m/magic-pockets-graphics.md)
 - Magick Image File Format: see [MIFF](formats/m/miff.md)
