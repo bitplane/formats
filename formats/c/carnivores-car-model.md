@@ -30,7 +30,7 @@ There is no signature. Game Extractor takes the file for a name of 24 letters an
 
 ## Versions and variants
 
-The same mesh, without animations and sounds, is stored for the objects of a landscape. It has its own header: number of points, number of faces, a third number n, size of the texture (4 bytes each). Then come the faces, the points, n records of 48 bytes that the reader skips, and the texture.
+The same mesh is stored for the objects of a landscape, after 64 bytes about the object. It has its own header: number of points, number of faces, a third number n, size of the texture (4 bytes each). Then come the faces, the points, n records of 48 bytes that the reader skips, and the texture. If the object moves, an animation follows: an unknown number, the number of points, the frames in a second and the number of frames less 1 (4 bytes each), then the places as described below.
 
 ## What opens it
 

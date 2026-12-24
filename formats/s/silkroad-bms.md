@@ -26,7 +26,7 @@ The meshes of the online game Silkroad Online (2005). Each file has one mesh wit
 
 ## How to recognise it
 
-The file starts with the 12 letters `JMXVBMS 0110`.
+The file starts with the 12 letters `JMXVBMS 0110`. One reader also takes `JMXVBMS 0109`.
 
 ## Versions and variants
 
@@ -37,6 +37,7 @@ None recorded.
 | Program | What it does |
 |---|---|
 | Noesis with the [plugin by finale00](https://github.com/mrpostiga/noesis-plugins-official/blob/249d6ed953de3caf40376c8113e2bcd2b7a43a2d/finale00/fmt_silkroad_bms.py) | reads the mesh and the texture |
+| [sr_formats](https://github.com/Veykril/sr_formats/blob/51796b5d8f568a7c4f953198906f1e8438ab4c7c/src/jmxvbms.rs) | a Rust library that reads all parts of the file |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -44,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [SilkroadDoc, JMXVBMS](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/wiki/JMXVBMS): a description of the whole file
 - [Noesis plugin `fmt_silkroad_bms.py`](https://github.com/mrpostiga/noesis-plugins-official/blob/249d6ed953de3caf40376c8113e2bcd2b7a43a2d/finale00/fmt_silkroad_bms.py): a reader of the mesh
+- [sr_formats, `jmxvbms.rs`](https://github.com/Veykril/sr_formats/blob/51796b5d8f568a7c4f953198906f1e8438ab4c7c/src/jmxvbms.rs): a second reader, of all parts
 
 ## Samples
 
@@ -74,7 +76,7 @@ Numbers have the low byte first, and 4 bytes if nothing else is said. Coordinate
 | 40 | offset of the walking mesh |
 | 44, 48 | offsets of two parts that no known file uses |
 | 52 | unknown |
-| 56 | kind of the walking mesh: 0 none, 1 edges, 2 cells, 4 events |
+| 56 | flags of the walking mesh, see there |
 | 60 | number of parts, 1 |
 | 64 | flags of the points |
 | 68 | 0 |
@@ -88,22 +90,31 @@ All offsets count from the start of the file.
 
 **Triangles:** their number, then three point numbers for each.
 
-**Cloth points:** their number (0 or the same as that of the points), then for each how far it can move and whether it is held fast. **Cloth edges:** their number, then for each two point numbers (4 bytes each) and how far it can stretch; after that the numbers of the edges and nine settings for the movement.
+**Cloth points:** their number (0 or the same as that of the points), then for each how far it can move (floating point) and whether it is held fast (4 bytes, 0 or not). **Cloth edges:** their number, then for each two point numbers (4 bytes each) and how far it can stretch; after that as many whole numbers as there are edges, and nine settings for the movement: a whole number, seven floating point numbers, a whole number. If there are no edges, nothing follows their number.
 
 **Box:** 6 floating point numbers.
 
-**Hiding part:** 1 if there is one, then a name, points (12 bytes each) and triangles.
+**Hiding part:** how many there are, 0 or 1 in known files, then for each a name, points (12 bytes each) and triangles.
 
-The walking mesh is described in the first document.
+**Walking mesh**, only if its offset isn't 0. These lists follow one another, each with its number of entries in front:
+
+1. points: place (12) and one byte
+2. cells: three point numbers and an unknown number (2 bytes), and one more byte if flag 2 is set
+3. outer edges: two point numbers, two numbers of the cells on both sides (2 bytes each, 0xFFFF for none), flags (1 byte), and one more byte if flag 1 is set
+4. inner edges, built in the same way
+5. names of events (texts), only if flag 4 is set
+6. two floating point numbers and two whole numbers of unknown use, without a number in front
+7. a list of lists of 2-byte numbers, each list with its own number of entries in front
 
 The material name is looked up in another file of the game. The plugin takes a `.ddj` texture with the same name as the mesh instead. That is a DDS picture after 20 bytes.
 
 ## Open questions and notes
 
-None recorded yet.
+- The Rust reader doesn't know what flag 0x800 of the points means and doesn't look for the 36 bytes that the description gives.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Silkroad_Online>
 - [SilkroadDoc, JMXVBMS](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/wiki/JMXVBMS)
 - [Noesis plugin `fmt_silkroad_bms.py`](https://github.com/mrpostiga/noesis-plugins-official/blob/249d6ed953de3caf40376c8113e2bcd2b7a43a2d/finale00/fmt_silkroad_bms.py)
+- [sr_formats, `jmxvbms.rs`](https://github.com/Veykril/sr_formats/blob/51796b5d8f568a7c4f953198906f1e8438ab4c7c/src/jmxvbms.rs)
