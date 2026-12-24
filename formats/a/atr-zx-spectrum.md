@@ -37,6 +37,7 @@ None recorded yet.
 | Program | What it does |
 |---|---|
 | RECOIL | decodes the picture: 768 bytes of colours over a chequer pattern |
+| [SpectraLab](https://github.com/Bedazzle/SpectraLab) | viewer and editor in the browser, with a choice of patterns |
 | [zx-image](https://github.com/moroz1999/zx-image) | turns the picture into PNG or GIF |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -45,6 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeAtr`
 - [zx-image: attributes.md](https://github.com/moroz1999/zx-image/blob/0cc993f84272e0e79fb839ce004ce1cf86b07217/docs/formats/attributes.md): the layout and the pattern; the repository has files for AI tools (`AGENTS.md`, `CLAUDE.md`)
+- [SpectraLab: ZX Spectrum Graphics Format Reference](https://github.com/Bedazzle/SpectraLab/blob/12f1e017d8d941bcce4652d90f09a60ed0d9dde6/ZX_SPECTRUM_GRAPHICS_GUIDE.md): the layout and three patterns
 
 ## Samples
 
@@ -64,7 +66,7 @@ From RECOIL's source. There is one byte for each of the 32 × 24 squares, row by
 
 ## Open questions and notes
 
-None recorded yet.
+- The pattern isn't in the file. SpectraLab can draw the chequer (`AA 55`), stripes of two pixels (`CC 33`) or a pattern in which one pixel of four has the other colour (`DD 77`). Its guide says that the chequer gives 53 colours, which explains the ending `.53c`.
 
 ## Sources
 
@@ -73,3 +75,4 @@ None recorded yet.
 - [recoil: `recoil.fu` line 6796](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L6796)
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeAtr`
 - [zx-image: attributes.md](https://github.com/moroz1999/zx-image/blob/0cc993f84272e0e79fb839ce004ce1cf86b07217/docs/formats/attributes.md)
+- [SpectraLab: ZX Spectrum Graphics Format Reference](https://github.com/Bedazzle/SpectraLab/blob/12f1e017d8d941bcce4652d90f09a60ed0d9dde6/ZX_SPECTRUM_GRAPHICS_GUIDE.md)

@@ -43,7 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Game Extractor, `Viewer_MFS_WIM_WIMG.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_MFS_WIM_WIMG.java): the header and the list of widths
-- [XeNTaX wiki backup, page "Made Man WIM"](https://github.com/XeNTaXBackup/XentaxBackup/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/XentaxWiki-20230130220202.xml): the same layout and the rule for the width
+- [XeNTaX wiki backup, page "Made Man WIM"](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/XentaxWiki-20230130220202.xml): the same layout and the rule for the width
 
 ## Samples
 
@@ -93,4 +93,4 @@ With any other value at offset 44 the pixels have 4 bytes: blue, green, red and 
 
 - Date: no source
 - [Game Extractor, `Viewer_MFS_WIM_WIMG.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_MFS_WIM_WIMG.java)
-- [XeNTaX wiki backup, page "Made Man WIM"](https://github.com/XeNTaXBackup/XentaxBackup/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/XentaxWiki-20230130220202.xml)
+- [XeNTaX wiki backup, page "Made Man WIM"](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/XentaxWiki-20230130220202.xml)

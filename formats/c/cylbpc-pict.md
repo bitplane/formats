@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [XeNTaX forum backup, "Help with a .pict File for playboy game"](https://github.com/XeNTaXBackup/XentaxBackup/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Help%20with%20a%20.pict%20File%20for%20playboy%20game_1369.md): two members worked out the kind with 256 colours, and one wrote a converter for it
+- [XeNTaX forum backup, "Help with a .pict File for playboy game"](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Help%20with%20a%20.pict%20File%20for%20playboy%20game_1369.md): two members worked out the kind with 256 colours, and one wrote a converter for it
 - [Game Extractor, `Viewer_CAM_CYLBPC_3_4_PICT.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_CAM_CYLBPC_3_4_PICT.java): a reader for the same kind, with a note that other kinds exist
 
 ## Samples
@@ -84,5 +84,5 @@ Game Extractor fills the picture from its last pixel to its first, so the bottom
 ## Sources
 
 - Date: no source
-- [XeNTaX forum backup, "Help with a .pict File for playboy game"](https://github.com/XeNTaXBackup/XentaxBackup/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Help%20with%20a%20.pict%20File%20for%20playboy%20game_1369.md)
+- [XeNTaX forum backup, "Help with a .pict File for playboy game"](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Help%20with%20a%20.pict%20File%20for%20playboy%20game_1369.md)
 - [Game Extractor, `Viewer_CAM_CYLBPC_3_4_PICT.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_CAM_CYLBPC_3_4_PICT.java)

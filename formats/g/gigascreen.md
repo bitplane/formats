@@ -39,6 +39,7 @@ A file of the same size and layout can also be meant for an interlaced display o
 | Program | What it does |
 |---|---|
 | RECOIL | decodes the picture; read only |
+| [SpectraLab](https://github.com/Bedazzle/SpectraLab) | viewer and editor in the browser: reads files of 13,824 bytes |
 | [zx-image](https://github.com/moroz1999/zx-image) | turns the picture into PNG or GIF; also the interlaced kind |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -47,6 +48,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Wikipedia: GigaScreen](https://en.wikipedia.org/wiki/ZX_Spectrum_graphic_modes#GigaScreen)
 - [zx-image: lce.md](https://github.com/moroz1999/zx-image/blob/0cc993f84272e0e79fb839ce004ce1cf86b07217/docs/formats/lce.md): the interlaced kind; the repository has files for AI tools (`AGENTS.md`, `CLAUDE.md`)
+- [SpectraLab: ZX Spectrum Graphics Format Reference](https://github.com/Bedazzle/SpectraLab/blob/12f1e017d8d941bcce4652d90f09a60ed0d9dde6/ZX_SPECTRUM_GRAPHICS_GUIDE.md): the layout, and how the two colours look together on a real screen
+- [zx-image: gigascreen.md](https://github.com/moroz1999/zx-image/blob/0cc993f84272e0e79fb839ce004ce1cf86b07217/docs/formats/gigascreen.md): the layout
 
 ## Samples
 
@@ -59,7 +62,7 @@ None found yet.
 
 ## Related formats
 
-None recorded yet.
+- [Gigaattr (ZX Spectrum)](../g/gigaattr-zx-spectrum.md) and [HLR](../h/hlr.md): two pictures shown in turn that differ only in their colours
 
 ## Technical specification
 
@@ -67,7 +70,7 @@ From RECOIL: two plain ZX Spectrum screens, one after the other. Each has 6,144 
 
 ## Open questions and notes
 
-None recorded yet.
+- The colour that the eye sees isn't the plain average of the two values. SpectraLab's guide quotes measurements by Jari Komppa from a real television: red and yellow together looked like 188, 85, 10, where the average is 205, 103, 0.
 
 ## Sources
 
@@ -75,3 +78,6 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Gigascreen), CC0
 - [recoil: `recoil.fu` line 6741](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L6741)
 - [zx-image: lce.md](https://github.com/moroz1999/zx-image/blob/0cc993f84272e0e79fb839ce004ce1cf86b07217/docs/formats/lce.md)
+- [Wikipedia: GigaScreen](https://en.wikipedia.org/wiki/ZX_Spectrum_graphic_modes#GigaScreen)
+- [SpectraLab: ZX Spectrum Graphics Format Reference](https://github.com/Bedazzle/SpectraLab/blob/12f1e017d8d941bcce4652d90f09a60ed0d9dde6/ZX_SPECTRUM_GRAPHICS_GUIDE.md)
+- [zx-image: gigascreen.md](https://github.com/moroz1999/zx-image/blob/0cc993f84272e0e79fb839ce004ce1cf86b07217/docs/formats/gigascreen.md)

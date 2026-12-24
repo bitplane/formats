@@ -82,7 +82,7 @@ Pixels are in blocks of 8×8, as the 3DS uses them. The finished picture has to 
 ## Open questions and notes
 
 - The author of the reader marks format 4 as not checked. The palette is read as 5 bits each with red lowest and opacity highest, with a question mark in the source.
-- In a [forum question from 2021](https://github.com/XeNTaXBackup/XentaxBackup/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/DMPBM%20Image%20Files%20%28Devil%20Survivor%20Games%20on%203ds%29_24429.md) people say that some of these files are packed with LZ77 and that Scarlet doesn't read every file. No description of that packing was found.
+- In a [forum question from 2021](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/DMPBM%20Image%20Files%20%28Devil%20Survivor%20Games%20on%203ds%29_24429.md) people say that some of these files are packed with LZ77 and that Scarlet doesn't read every file. No description of that packing was found.
 
 ## Sources
 

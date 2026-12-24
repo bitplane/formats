@@ -37,7 +37,7 @@ None recorded.
 
 | Program | What it does |
 |---|---|
-| [MM2](https://github.com/Vairn/MM2/blob/e67409c4cd8a34858e2b25e6b41600092c238c0f/EXTRACTED/tools/decode_anm.py) (Python) | a study of the game with a script for the monsters. The repository has a `CLAUDE.md`, and many of its commits are marked as written with Claude, an AI tool |
+| [MM2](https://github.com/Vairn/MM2/blob/e67409c4cd8a34858e2b25e6b41600092c238c0f/tools/decode_anm.py) (Python) | a study of the game with a script for the monsters. The repository has a `CLAUDE.md`, and many of its commits are marked as written with Claude, an AI tool |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 

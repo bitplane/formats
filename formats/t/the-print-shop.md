@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["nam", "dat", "pnm", "pog"]
 mime_types: []
-platforms: ["Apple II", "DOS", "Windows", "Macintosh"]
+platforms: ["Apple II", "Commodore 64", "DOS", "Windows", "Macintosh"]
 developers: ["Broderbund"]
 first_released: "1984"
 date_basis: "sourced"
@@ -22,17 +22,20 @@ needs: []
 
 # The Print Shop
 
-The Print Shop is a desktop publishing application from Broderbund. Released with names "The Print Shop", The Print Shop Deluxe", The Print Shop Professional", "The Print Shop Ensemble", "The Print Shop Premier", along with others.
+Clip art and projects of The Print Shop, Broderbund's program for printing cards, signs, banners and letterheads at home. It was sold for many computers and under many names, among them The New Print Shop, Deluxe, Ensemble, Professional and Premier.
 
-Early versions of it stored clip art libraries in a pair of files whose names begin with "GR", and which apparently use extensions ".NAM" and ".DAT". The .NAM file contains names, and the .DAT file contains graphics.
+The DOS version keeps its clip art in two files whose names begin with `GR`: the names in a `.nam` file and the pictures in a `.dat` file. The New Print Shop has `.pnm` and `.pog` files instead.
 
-A version of it named The New Print Shop used a variant format with filename extensions ".PNM" and ".POG".
-
-There are many other file extensions, for different graphics formats, format versions, border graphics, fonts, etc. These include .PNG, .CNG, .PBG, .PBD, .POB, .PFN, .PNF, and probably many others. More research is needed here.
+There are many other endings for borders, fonts and coloured pictures, among them `.png`, `.cng`, `.pbg`, `.pbd`, `.pob`, `.pfn` and `.pnf`. They are not described here.
 
 ## How to recognise it
 
-Not recorded yet.
+The old clip art files have no mark of their own. What deark goes by:
+
+- `.dat` (DOS): the name begins with `GR`, and the length is a multiple of 572 bytes
+- `.pog` (The New Print Shop): the length is a multiple of 572 bytes, plus 10
+
+The projects of the later Windows programs can be told by their first bytes, given with each version below.
 
 ## Versions and variants
 
@@ -53,6 +56,7 @@ As PRONOM lists them:
 | XnView | named in its format list, depth unknown |
 | PNGCrushCS | reads one 88x52 picture for each file |
 | CiderPress II | reads the Apple II and Apple IIGS clip art and fonts |
+| GoDot | loads the single pictures of the C64, on a C64 |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -65,6 +69,9 @@ Not all of these have been checked against the table above.
 ## Documentation
 
 - [CiderPress II: Print Shop graphics](https://github.com/fadden/CiderPress2/blob/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/PrintShop-notes.md): clip art, borders and fonts of the Apple II and IIGS versions
+- [PM_PS_BS.ZIP](http://cd.textfiles.com/powerpakgold/GRAPHV_E/PM_PS_BS.ZIP): `PM-PS-BS.DOC` by John Paul Michalski (1987) describes `.nam` and `.dat` and how they differ from PrintMaster's files
+- [deark: `modules/printshop.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/printshop.c): a reader for `.dat`, `.pog` and the clip art of PrintMaster
+- [GoDot: `loaders/l_PrintMaster.a`](https://github.com/godot64/GoDot/blob/d08cc20e79235b5d9b0e6bc75cb73772e9ce5a80/loaders/l_PrintMaster.a): the source of a loader for the single pictures on the C64
 
 ## Samples
 
@@ -115,9 +122,11 @@ The Print Shop versions 20-23.1 can open files from the following (source: <http
 
 #### Click Art
 
-A DAT file consists of a 572-byte [raw bitmap](../r/raw-bitmap.md) segment for each (bi-level, 88×52) image. It is usually a multiple of 572 bytes in size.
+A `.dat` file has one picture of 572 bytes after the other, without a header: 52 rows of 11 bytes, the leftmost pixel in the highest bit, 1 for black. The names are in the `.nam` file, 16 bytes of ASCII for each picture, filled up with 0 bytes.
 
-POG files are apparently the same as DAT files, except that they begin with a 10-byte header.
+A `.pog` file is the same after a header of 10 bytes, with its names in a `.pnm` file. The last 2 bytes of the header are the number of pictures, low byte first. deark doesn't read the other 8.
+
+On the C64 a picture is a file of its own. It has a load address of 2 bytes and then the rows, not packed. `00 A0` stands before pictures of 88 × 52 pixels (574 bytes), `00 58` before those of 48 × 45 (272 bytes). This is from the source of GoDot's loader.
 
 #### The Print Shop versions 1-4
 
@@ -172,9 +181,12 @@ None recorded yet.
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/The_Print_Shop>
-- Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/The_Print_Shop), CC0
+- Project types and versions: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/The_Print_Shop)
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 638
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 369
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/PrintShop`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/PrintShop)
 - <https://raw.githubusercontent.com/fadden/CiderPress2/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/PrintShop-notes.md>
 - [CiderPress II: PrintShop-notes.md](https://github.com/fadden/CiderPress2/blob/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/PrintShop-notes.md)
+- [PM_PS_BS.ZIP](http://cd.textfiles.com/powerpakgold/GRAPHV_E/PM_PS_BS.ZIP)
+- [deark: `modules/printshop.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/printshop.c)
+- [GoDot: `loaders/l_PrintMaster.a`](https://github.com/godot64/GoDot/blob/d08cc20e79235b5d9b0e6bc75cb73772e9ce5a80/loaders/l_PrintMaster.a)

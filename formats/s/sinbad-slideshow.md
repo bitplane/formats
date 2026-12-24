@@ -40,9 +40,11 @@ None recorded.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
+A decoder in [bitplane/datatypes](https://github.com/bitplane/datatypes/blob/a9aebd50abb6149a4df771b0d15ed7701d3a28a6/formats/stscreen/decode.c), a set of picture readers for the Amiga, reads it too. Its repository has files for Claude (`CLAUDE.md`), and some commits are marked as written with it.
+
 ## Documentation
 
-None found. The layout comes from RECOIL.
+- [The Atari ST screen decoder of bitplane/datatypes](https://github.com/bitplane/datatypes/blob/a9aebd50abb6149a4df771b0d15ed7701d3a28a6/formats/stscreen/decode.c): the same layout as in RECOIL, with which it was compared.
 
 ## Samples
 
@@ -58,7 +60,15 @@ None recorded yet.
 
 ## Technical specification
 
-A plain Atari ST screen of 320x200 pixels in 16 colours, 32,000 bytes. The palette of 16 colours follows at 32,000. The use of the last 736 bytes is not known. From [RECOIL's `recoil.fu`, line 12997](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L12997).
+From [RECOIL's `recoil.fu`, line 12997](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L12997).
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 32,000 | a copy of the Atari ST's screen memory: 320 × 200 pixels in 16 colours |
+| 32,000 | 32 | 16 colours of 2 bytes, big-endian: `0000 0RRR 0GGG 0BBB` |
+| 32,032 | 736 | not used, meaning not known |
+
+Each row takes 160 bytes. Every 16 pixels take four 2-byte words, one for each bit of the colour number, the lowest bit first.
 
 ## Open questions and notes
 
@@ -70,3 +80,4 @@ A plain Atari ST screen of 320x200 pixels in 16 colours, 32,000 bytes. The palet
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Sinbad_Slideshow), CC0
 - [recoil: `recoil.fu` line 12997](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L12997)
 - <https://temlib.org/AtariForumWiki/index.php/ST_Picture_Formats>
+- [The Atari ST screen decoder of bitplane/datatypes](https://github.com/bitplane/datatypes/blob/a9aebd50abb6149a4df771b0d15ed7701d3a28a6/formats/stscreen/decode.c)

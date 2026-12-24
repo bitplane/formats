@@ -39,7 +39,16 @@ No signature. Programs go by the length of the file, as in the table above.
 
 ## Versions and variants
 
-The table above lists the kinds. There is also a hardware change called "Flash color". Its pictures are normal files of 6,912 bytes, but where the flash bit is set, the pixels that are 1 show a mix of the block's two colours and the others are black (zx-image). RECOIL also reads `.scr` files from other computers, such as the Amstrad CPC, which are different formats.
+The table above lists the main kinds. Tools know a few more sizes:
+
+| Size | What it is | Source |
+|---|---|---|
+| 7,040 | a normal screen after the 128-byte header of the +3 disk system | SpecNext wiki |
+| 6,913 | a normal screen with one more byte, the colour of the border | RECOIL, which doesn't use the byte |
+| 4,096 and 2,048 | two thirds or one third of the screen without colours | SpectraLab, SevenuP |
+| 4,608 and 2,304 | two thirds or one third with colours | SevenuP |
+
+There is also a hardware change called "Flash color". Its pictures are normal files of 6,912 bytes, but where the flash bit is set, the pixels that are 1 show a mix of the block's two colours and the others are black (zx-image). RECOIL also reads `.scr` files from other computers, such as the Amstrad CPC, which are different formats.
 
 ## What opens it
 
@@ -48,6 +57,8 @@ The table above lists the kinds. There is also a hardware change called "Flash c
 | [pillow-zx-spectrum](https://pypi.org/project/pillow-zx-spectrum/) (Pillow plugin) | reads |
 | ImageMagick | reads |
 | RECOIL | reads the kinds in the table above; no writing |
+| [SpectraLab](https://github.com/Bedazzle/SpectraLab) | viewer and editor in the browser |
+| [SevenuP](https://github.com/pvmm/SevenuP) | reads and writes; see [its own format](../z/zx-spectrum-sevenup.md) |
 | abydosconvert | decodes the picture |
 | XnView | named in its format list, depth unknown |
 | [zx-image](https://github.com/moroz1999/zx-image) | turns the picture into PNG or GIF; also the "Flash color" kind |
@@ -65,8 +76,10 @@ Not all of these have been checked against the table above.
 ## Documentation
 
 - [SCR screen format (archived)](https://web.archive.org/web/20180424204026/http://www.zx-modules.de/fileformats/scrformat.html)
-
-- Specification: <https://web.archive.org/web/20180424204026/http://www.zx-modules.de/fileformats/scrformat.html>
+- [SpectraLab: ZX Spectrum Graphics Format Reference](https://github.com/Bedazzle/SpectraLab/blob/12f1e017d8d941bcce4652d90f09a60ed0d9dde6/ZX_SPECTRUM_GRAPHICS_GUIDE.md): the order of the rows, the colours, and the shorter kinds
+- [zx-image: standard.md](https://github.com/moroz1999/zx-image/blob/0cc993f84272e0e79fb839ce004ce1cf86b07217/docs/formats/standard.md): the normal kind; the repository has files for AI tools (`AGENTS.md`, `CLAUDE.md`)
+- [SpecNext wiki: file formats](https://wiki.specnext.dev/File_Formats): the kind with a disk header
+- [BASin's manual: SCR format](https://documentation.help/BASin/format_scr.html): the normal kind
 
 ### More links
 
@@ -126,3 +139,10 @@ None recorded yet.
 - [RECOIL's `recoil.fu`, line 20933](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L20933)
 - <https://en.wikipedia.org/wiki/ZX_Spectrum_graphic_modes>
 - [zx-image: flash.md](https://github.com/moroz1999/zx-image/blob/0cc993f84272e0e79fb839ce004ce1cf86b07217/docs/formats/flash.md)
+- [SCR screen format (archived)](https://web.archive.org/web/20180424204026/http://www.zx-modules.de/fileformats/scrformat.html)
+- [SpectraLab: ZX Spectrum Graphics Format Reference](https://github.com/Bedazzle/SpectraLab/blob/12f1e017d8d941bcce4652d90f09a60ed0d9dde6/ZX_SPECTRUM_GRAPHICS_GUIDE.md)
+- [zx-image: standard.md](https://github.com/moroz1999/zx-image/blob/0cc993f84272e0e79fb839ce004ce1cf86b07217/docs/formats/standard.md)
+- [SpecNext wiki: file formats](https://wiki.specnext.dev/File_Formats)
+- [BASin's manual: SCR format](https://documentation.help/BASin/format_scr.html)
+- [Speccy Emulator File Formats](https://web.archive.org/web/20120330020033/http://www.nvg.ntnu.no/sinclair/faq/fileform.html#SCR)
+- [ZX Spectrum computers from the 1980s to be made again in Beeston](https://web.archive.org/web/20150226211106/http://www.nottinghampost.com/Retro-consoles-1980s-Beeston/story-25853247-detail/story.html)

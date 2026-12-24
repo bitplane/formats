@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [XeNTaX wiki backup, page "Project Eden EDI"](https://github.com/XeNTaXBackup/XentaxBackup/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/XentaxWiki-20230130220202.xml): a table of the header
+- [XeNTaX wiki backup, page "Project Eden EDI"](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/XentaxWiki-20230130220202.xml): a table of the header
 - [Game Extractor, `Viewer_EDI.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_EDI.java): the same layout in a reader
 
 ## Samples
@@ -86,5 +86,5 @@ A pixel has blue in bits 0 to 4, green in 5 to 9, red in 10 to 14 and the opacit
 ## Sources
 
 - Date: no source
-- [XeNTaX wiki backup, page "Project Eden EDI"](https://github.com/XeNTaXBackup/XentaxBackup/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/XentaxWiki-20230130220202.xml)
+- [XeNTaX wiki backup, page "Project Eden EDI"](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/XentaxWiki-20230130220202.xml)
 - [Game Extractor, `Viewer_EDI.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_EDI.java)

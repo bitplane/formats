@@ -52,6 +52,7 @@ Pictures for later Atari machines are on [Extended DEGAS image](../e/extended-de
 | deark | decodes the picture |
 | abydosconvert | decodes the picture |
 | XnView | named in its format list, depth unknown; dexvert's notes say it gets some files wrong |
+| [Canvas](../c/canvas-atari.md) | paint program for the Atari ST; loads and saves the plain kinds |
 | [pillow-netpbm](https://pypi.org/project/pillow-netpbm/) (Pillow plugin) | reads `.pi1`, `.pi3` and `.pc1`, if Netpbm's converters are installed |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.

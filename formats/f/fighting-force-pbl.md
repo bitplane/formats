@@ -43,7 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Game Extractor, `Viewer_WAD_5_PBL.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_WAD_5_PBL.java): the whole layout
-- [XeNTaX wiki backup, page "Fighting Force WAD"](https://github.com/XeNTaXBackup/XentaxBackup/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/XentaxWiki-20230130220202.xml): the archive the files come from; it says nothing about PBL
+- [XeNTaX wiki backup, page "Fighting Force WAD"](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/XentaxWiki-20230130220202.xml): the archive the files come from; it says nothing about PBL
 
 ## Samples
 
@@ -76,4 +76,4 @@ The file doesn't give the size. The width is 256, and the height is what is left
 
 - Date: no source
 - [Game Extractor, `Viewer_WAD_5_PBL.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_WAD_5_PBL.java)
-- [XeNTaX wiki backup, page "Fighting Force WAD"](https://github.com/XeNTaXBackup/XentaxBackup/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/XentaxWiki-20230130220202.xml)
+- [XeNTaX wiki backup, page "Fighting Force WAD"](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/XentaxWiki-20230130220202.xml)

@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found. The layout comes from RECOIL.
+- [RECOIL's `recoil.fu`, line 6868](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L6868): a reader
 
 ## Samples
 
@@ -55,6 +55,7 @@ None found.
 ## Related formats
 
 - [ZX Spectrum screen](../s/scr-zx-spectrum.md)
+- [SpecSCII text stream](../s/specscii-text-stream.md): a different format with the same name; it is the text that BASIC's `PRINT` shows, with its colour codes
 
 ## Technical specification
 

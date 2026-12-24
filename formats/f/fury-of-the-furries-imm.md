@@ -54,7 +54,7 @@ Nothing from the maker was found. The first two pages and the source code are by
 
 ## Samples
 
-FuryUtils has small test files of its own, made from BMP pictures: [testassets](https://github.com/david-c14/FuryUtils/tree/ddff9bbba67c078f87b35f009513859a912a0cf0/FuryUtils/testassets).
+FuryUtils has small test files of its own, made from BMP pictures: [testassets](https://github.com/david-c14/FuryUtils/tree/ddff9bbba67c078f87b35f009513859a912a0cf0/testassets).
 
 ## Original software
 

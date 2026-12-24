@@ -3,7 +3,7 @@ id: msx-basic-graphics
 name: "MSX BASIC graphics"
 also_known_as: ["MSX screen dump", "BSAVE", "MSX2 interlaced Screen 5-8", "MSX2+ Screen 10 / 12 (YJK)"]
 kinds: ["raster"]
-extensions: ["grp", "sc2", "sc5", "sc6", "sc7", "sc8", "scc", "s15", "s16", "s17", "s18", "sca", "scb", "sra", "srs", "yjk", "s1a", "s1c", "pt", "ct", "nt", "pt1", "pt2", "pt3", "ct1", "ct2", "ct3", "nt1", "nt2", "nt3"]
+extensions: ["grp", "sc2", "sc3", "sc4", "sc5", "sc6", "sc7", "sc8", "scc", "ge5", "ge7", "ge8", "pic", "s10", "s12", "scs", "s15", "s16", "s17", "s18", "sca", "scb", "sra", "srs", "yjk", "s1a", "s1c", "pt", "ct", "nt", "pt1", "pt2", "pt3", "ct1", "ct2", "ct3", "nt1", "nt2", "nt3"]
 mime_types: []
 platforms: ["MSX", "MSX2", "MSX2+"]
 developers: []
@@ -89,9 +89,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 [gimp-msx-plugins](https://gitlab.com/thecker/gimp-msx-plugins) saves the separate tables of screen 2 from GIMP.
 
+[MSX Graphics Viewer](https://github.com/uniskie/MSX_MISC_TOOLS/tree/c4e2fa61e5df0e1c2895ce2f19e8b0e8cd19b6c9/GSRLE), an open viewer for the browser by uniskie, shows files of screens 0 to 12.
+
 ## Documentation
 
 - [MSX GM2 exporter](https://gimp-msx-plugins.readthedocs.io/en/stable/user_guide/msx_gm2_exporter.html), the guide of a plug-in for GIMP, and [its source](https://gitlab.com/thecker/gimp-msx-plugins/-/blob/f77ad5eaa3ae687395492252b896d57e49e1c607/src/msx_gm2_export.c).
+- [The BSAVE format and its extensions](https://github.com/uniskie/MSX_MISC_TOOLS/blob/c4e2fa61e5df0e1c2895ce2f19e8b0e8cd19b6c9/GSRLE/html/readMe.md), in the manual of MSX Graphics Viewer (Japanese).
+- [MSX screen 5 format](https://www.msx.org/forum/msx-talk/development/msx-screen-5-format), a forum thread: the header, and where the picture, the colours and the sprites are in memory.
+- [MSX2 Technical Handbook, chapter 4a](https://konamiman.github.io/MSX2-Technical-Handbook/md/Chapter4a.html): the screen modes of the video chip, and how two pages are shown in turn for twice as many rows.
+- [The MSX part of the program "file"](https://web.mit.edu/freebsd/head/contrib/file/magic/Magdir/msx): which last address belongs to which screen mode.
 
 ## Samples
 
@@ -117,12 +123,25 @@ An MSX computer writes such files itself, from BASIC.
 | Offset | Size | Meaning |
 |---|---|---|
 | 0 | 1 | `FE` |
-| 1 | 2 | 0 |
-| 3 | 2 | last address |
-| 5 | 2 | 0 |
+| 1 | 2 | first address, nearly always 0 |
+| 3 | 2 | last address; this byte is included, so the length of the data is last − first + 1 |
+| 5 | 2 | start address for programs, not used for pictures |
 | 7 | | the video memory |
 
-Colours, when they are saved, are at the place where the video chip's memory keeps them: offset 7,047 for screen 2 and 30,343 for screen 5. If they are missing, the standard colours are used.
+Numbers are little-endian. A file can hold only a part of a screen, or more than the picture: the whole memory of the mode, with colours and sprites.
+
+Colours, when they are saved, are at the place where the video chip's memory keeps them: offset 7,047 for screens 2 and 4, 8,231 for screen 3, 30,343 for screens 5 and 6, and 64,135 for screens 7 and 8 (RECOIL). Each takes two bytes, `0RRR0BBB` and `00000GGG`. If they are missing, the standard colours are used.
+
+### Screens 5 to 8
+
+From RECOIL's source. The rows run from top to bottom without gaps, and the highest bits of a byte are the pixel on the left. Screens 5 and 6 can have fewer rows than 212: RECOIL works out the number from the last address.
+
+| Screen | Bytes in a row | Pixels |
+|---|---|---|
+| 5 | 128 | 4 bits each |
+| 6 | 128 | 2 bits each |
+| 7 | 256 | 4 bits each |
+| 8 | 256 | 1 byte each: `GGGRRRBB`, no list of colours |
 
 ### Second halves (`.s15` to `.s18`)
 
@@ -163,3 +182,7 @@ Each table can also be cut into three files, one for each part of the screen: 25
 - [recoil: `recoil.fu` line 8184](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L8184)
 - [MSX GM2 exporter](https://gimp-msx-plugins.readthedocs.io/en/stable/user_guide/msx_gm2_exporter.html)
 - [its source](https://gitlab.com/thecker/gimp-msx-plugins/-/blob/f77ad5eaa3ae687395492252b896d57e49e1c607/src/msx_gm2_export.c)
+- [The BSAVE format and its extensions](https://github.com/uniskie/MSX_MISC_TOOLS/blob/c4e2fa61e5df0e1c2895ce2f19e8b0e8cd19b6c9/GSRLE/html/readMe.md)
+- [MSX screen 5 format](https://www.msx.org/forum/msx-talk/development/msx-screen-5-format)
+- [MSX2 Technical Handbook, chapter 4a](https://konamiman.github.io/MSX2-Technical-Handbook/md/Chapter4a.html)
+- [The MSX part of the program "file"](https://web.mit.edu/freebsd/head/contrib/file/magic/Magdir/msx)

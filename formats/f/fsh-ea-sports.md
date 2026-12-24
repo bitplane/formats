@@ -53,7 +53,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [EA SSH FSH Image, type 1](https://rewiki.miraheze.org/wiki/EA_SSH_FSH_Image_(Type_1)) and [type 2](https://rewiki.miraheze.org/wiki/EA_SSH_FSH_Image_(Type_2)), Reverse Engineering Wiki: the layout
 - [TailsLab: FSH and QFS](https://andygura.github.io/tailslab/tnfs-se/shpiblock/)
-- [EA SSH FSH Image](https://github.com/XeNTaXBackup/XentaxBackup/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/XentaxWiki-20230130220202.xml), page of the XeNTaX wiki in its backup: header, list, blocks and a table of kinds with games
+- [EA SSH FSH Image](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/XentaxWiki-20230130220202.xml), page of the XeNTaX wiki in its backup: header, list, blocks and a table of kinds with games
 - EA Graphics Manager's source: [`dir_entry.py`](https://github.com/bartlomiejduda/EA-Graphics-Manager/blob/2f8100f771c0db0b4e08f25886c0a44da13d8f8a/src/EA_Image/dir_entry.py) (kinds and picture headers), [`ea_image_main.py`](https://github.com/bartlomiejduda/EA-Graphics-Manager/blob/2f8100f771c0db0b4e08f25886c0a44da13d8f8a/src/EA_Image/ea_image_main.py) (file header and list), [`ea_image_decoder.py`](https://github.com/bartlomiejduda/EA-Graphics-Manager/blob/2f8100f771c0db0b4e08f25886c0a44da13d8f8a/src/EA_Image/ea_image_decoder.py) (pixels)
 - Game Extractor's source: [`Viewer_BIG_BIGF_CMB.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_BIG_BIGF_CMB.java), the `SHPS` pictures of NHL 2002
 - The NBA Live wiki's page on FSH no longer exists

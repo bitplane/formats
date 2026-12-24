@@ -46,7 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Traveler's Toolkit, `texture.cpp`](https://github.com/Open-Travelers/travelers-toolkit/blob/c22ef369c1c7d29b010d7c6096958639547167c2/src/nu/texture.cpp): all pixel formats of a `TXM0` block
 - [Traveler's Toolkit, `scene.cpp`](https://github.com/Open-Travelers/travelers-toolkit/blob/c22ef369c1c7d29b010d7c6096958639547167c2/src/nu/scene.cpp): the blocks around it
 - [Game Extractor, `Viewer_HGO_HGOF_TXM0_TXM0.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_HGO_HGOF_TXM0_TXM0.java): the block, and the kind without a name
-- [XeNTaX forum backup, "HGO 3d file model help"](https://github.com/XeNTaXBackup/XentaxBackup/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/HGO%203d%20file%20model%20help_24751.md): notes on the GameCube files by users of the forum
+- [XeNTaX forum backup, "HGO 3d file model help"](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/HGO%203d%20file%20model%20help_24751.md): notes on the GameCube files by users of the forum
 
 ## Samples
 
@@ -116,4 +116,4 @@ The opacity in the palette is a signed byte. The reader doubles it, so that 127 
 - [Traveler's Toolkit, `texture.cpp`](https://github.com/Open-Travelers/travelers-toolkit/blob/c22ef369c1c7d29b010d7c6096958639547167c2/src/nu/texture.cpp)
 - [Traveler's Toolkit, `scene.cpp`](https://github.com/Open-Travelers/travelers-toolkit/blob/c22ef369c1c7d29b010d7c6096958639547167c2/src/nu/scene.cpp)
 - [Game Extractor, `Viewer_HGO_HGOF_TXM0_TXM0.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_HGO_HGOF_TXM0_TXM0.java)
-- [XeNTaX forum backup, "HGO 3d file model help"](https://github.com/XeNTaXBackup/XentaxBackup/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/HGO%203d%20file%20model%20help_24751.md)
+- [XeNTaX forum backup, "HGO 3d file model help"](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/HGO%203d%20file%20model%20help_24751.md)

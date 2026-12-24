@@ -53,7 +53,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [monobit: `plus3dos.py`](https://github.com/robhagemans/monobit/blob/806eb16420ab541cd10ea76045e25b43cce14eef/monobit/storage/fontformats/raw/plus3dos.py), source of a reader for the font file of the Spectrum +3
 
-For the others none was found. Their layout comes from RECOIL.
+- [SpectraLab: ZX Spectrum Graphics Format Reference](https://github.com/Bedazzle/SpectraLab/blob/12f1e017d8d941bcce4652d90f09a60ed0d9dde6/ZX_SPECTRUM_GRAPHICS_GUIDE.md): the font in the computer's ROM, `.ch8` files, and the letters a program can define
+- [RECOIL's `recoil.fu`, line 6912](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L6912): a reader of the four extensions
 
 ## Samples
 
@@ -69,7 +70,9 @@ None recorded yet.
 
 ## Technical specification
 
-In `.ch8` files each letter has eight bytes, one for each line, and a set bit is drawn. In `.chx` files a list of 256 places follows the mark. A letter starts with a byte for "no colours", its width and its height, both in squares of 8x8 pixels. From [RECOIL's `recoil.fu`, line 6912](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L6912).
+**`.ch8`.** Each letter has eight bytes, one for each line from the top. A set bit is drawn, and the highest bit is the left pixel. The file has mostly 768 bytes: 96 letters from the space (32) to 127, like the font in the computer's ROM. That font differs from ASCII in three places: 94 is an arrow up, 96 a pound sign and 127 a copyright sign (SpectraLab). RECOIL takes any number of letters.
+
+**`.chx`.** A list of 256 places in the file, two bytes each, starts at 5; 0 means there is no such letter. A letter starts with a byte that is 1 if it has no colours, else 0. Then come its width and its height, both in squares of 8x8 pixels. The squares follow row by row: eight bytes of pixels each, and a colour byte if the letter has colours. From [RECOIL's `recoil.fu`, line 6912](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L6912).
 
 **Font file of the Spectrum +3.** 896 bytes. Numbers have the low byte first.
 
@@ -96,3 +99,4 @@ None recorded yet.
 - Date: no source
 - [recoil: `recoil.fu` line 6912](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L6912)
 - [monobit: `plus3dos.py`](https://github.com/robhagemans/monobit/blob/806eb16420ab541cd10ea76045e25b43cce14eef/monobit/storage/fontformats/raw/plus3dos.py)
+- [SpectraLab: ZX Spectrum Graphics Format Reference](https://github.com/Bedazzle/SpectraLab/blob/12f1e017d8d941bcce4652d90f09a60ed0d9dde6/ZX_SPECTRUM_GRAPHICS_GUIDE.md)

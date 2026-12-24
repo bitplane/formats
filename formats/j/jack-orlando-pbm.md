@@ -42,7 +42,7 @@ There is no signature. The file starts with width and height, two bytes each. A 
 |---|---|
 | jack-orlando-re | reads all three forms |
 | Jack Orlando PBM Tool | converts PM and PBM |
-| OpenJack | reads the 16-bit form |
+| OpenJack | reads the 16-bit form (its repository is gone) |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -51,8 +51,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [BM](https://github.com/nprocakprocak/jack-orlando-re/blob/d57f8080fa278ccde653555149fe0e68b3ce923c/docs/dev/formats/bm.md) and [PBM](https://github.com/nprocakprocak/jack-orlando-re/blob/d57f8080fa278ccde653555149fe0e68b3ce923c/docs/dev/formats/pbm.md), notes of the project jack-orlando-re: the layout, checked by the author on all files of the game, with the exceptions. The repository has instruction files for coding assistants; no commit is marked as written with one.
 - [The reader for BM](https://github.com/nprocakprocak/jack-orlando-re/blob/d57f8080fa278ccde653555149fe0e68b3ce923c/packages/engine/src/formats/bm.ts) of the same project.
 - [Jack Orlando PBM Tool](https://github.com/bartlomiejduda/Tools/blob/7f7ce0095177186f61635c70153d746dac9f23d5/NEW%20Tools/Jack%20Orlando/Jack_Orlando_PBM_Tool.py): a second reader, which agrees.
-- [OpenJack's reader](https://github.com/lenny892/OpenJack/blob/a7cdca0d5ca5706ef34f045fc430e68c25b42f67/src/graphics/media.cpp): the 16-bit form.
-- [A thread of the XeNTaX forum](https://github.com/XeNTaXBackup/XentaxBackup/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Jack%20Orlando%20graphics%20PMPBM%20format_23840.md) about PM and PBM.
+- OpenJack's reader (`src/graphics/media.cpp`): the 16-bit form. Its repository (`lenny892/OpenJack` on GitHub) was read for this page and has since been taken down.
+- [A thread of the XeNTaX forum](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Jack%20Orlando%20graphics%20PMPBM%20format_23840.md) about PM and PBM.
 - [The RE wiki's page](https://rewiki.miraheze.org/wiki/Jack_Orlando_PM_PBM) (not checked: the site refuses automated readers).
 
 ## Samples
@@ -103,6 +103,6 @@ Unpacking ends after width × height pixels. Runs may go on into the next row.
 - [PBM](https://github.com/nprocakprocak/jack-orlando-re/blob/d57f8080fa278ccde653555149fe0e68b3ce923c/docs/dev/formats/pbm.md)
 - [The reader for BM](https://github.com/nprocakprocak/jack-orlando-re/blob/d57f8080fa278ccde653555149fe0e68b3ce923c/packages/engine/src/formats/bm.ts)
 - [Jack Orlando PBM Tool](https://github.com/bartlomiejduda/Tools/blob/7f7ce0095177186f61635c70153d746dac9f23d5/NEW%20Tools/Jack%20Orlando/Jack_Orlando_PBM_Tool.py)
-- [OpenJack's reader](https://github.com/lenny892/OpenJack/blob/a7cdca0d5ca5706ef34f045fc430e68c25b42f67/src/graphics/media.cpp)
-- [A thread of the XeNTaX forum](https://github.com/XeNTaXBackup/XentaxBackup/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Jack%20Orlando%20graphics%20PMPBM%20format_23840.md)
+- OpenJack's reader, `src/graphics/media.cpp` in `lenny892/OpenJack` (read in December 2026; the repository is gone)
+- [A thread of the XeNTaX forum](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Jack%20Orlando%20graphics%20PMPBM%20format_23840.md)
 - [The RE wiki's page](https://rewiki.miraheze.org/wiki/Jack_Orlando_PM_PBM)

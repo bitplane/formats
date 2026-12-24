@@ -43,7 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Game Extractor, `Viewer_GLI_GLIB_IMG.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_GLI_GLIB_IMG.java): the header of a picture
-- [XeNTaX wiki backup, page "GRAF:Airline Tycoon"](https://github.com/XeNTaXBackup/XentaxBackup/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/XentaxWiki-20230130220202.xml): the library around the pictures, not the pictures
+- [XeNTaX wiki backup, page "GRAF:Airline Tycoon"](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/XentaxWiki-20230130220202.xml): the library around the pictures, not the pictures
 
 ## Samples
 
@@ -88,4 +88,4 @@ A pixel has 5 bits of blue in the lowest bits, then 6 of green and 5 of red.
 
 - Date: no source
 - [Game Extractor, `Viewer_GLI_GLIB_IMG.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_GLI_GLIB_IMG.java)
-- [XeNTaX wiki backup, page "GRAF:Airline Tycoon"](https://github.com/XeNTaXBackup/XentaxBackup/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/XentaxWiki-20230130220202.xml)
+- [XeNTaX wiki backup, page "GRAF:Airline Tycoon"](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/XentaxWiki-20230130220202.xml)

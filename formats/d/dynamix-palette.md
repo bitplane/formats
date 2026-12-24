@@ -64,7 +64,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [earthsiege-cpp, `artwork.cpp`](https://github.com/Lost-Engines/earthsiege-cpp/blob/01e22c5cd7e590ff3de255a61c4ebfba35a844c4/src/resources/artwork.cpp): DPL with the shade tables
 - [herc-works-mdk, `DynamixPaletteTransformer.java`](https://github.com/Subject9x/herc-works-mdk/blob/1f66699118d4c0032259e8db708b5bfed50f44c7/ES2Core/src/main/java/org/hercworks/core/io/transform/common/DynamixPaletteTransformer.java): the colours of DPL
 - [Game Extractor, `Viewer_VOL_VOL_SPL_PPAL.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_VOL_VOL_SPL_PPAL.java): `PPAL` as a picture
-- [XeNTaX wiki backup, page "Red Baron 3D SPL"](https://github.com/XeNTaXBackup/XentaxBackup/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/XentaxWiki-20230130220202.xml): the parts of a `PPAL` file, also described as a picture
+- [XeNTaX wiki backup, page "Red Baron 3D SPL"](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/XentaxWiki-20230130220202.xml): the parts of a `PPAL` file, also described as a picture
 
 ## Samples
 
@@ -146,4 +146,4 @@ The file ends with a byte that says whether weights follow (256 floating-point n
 - [earthsiege-cpp, `artwork.cpp`](https://github.com/Lost-Engines/earthsiege-cpp/blob/01e22c5cd7e590ff3de255a61c4ebfba35a844c4/src/resources/artwork.cpp)
 - [herc-works-mdk, `DynamixPaletteTransformer.java`](https://github.com/Subject9x/herc-works-mdk/blob/1f66699118d4c0032259e8db708b5bfed50f44c7/ES2Core/src/main/java/org/hercworks/core/io/transform/common/DynamixPaletteTransformer.java)
 - [Game Extractor, `Viewer_VOL_VOL_SPL_PPAL.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_VOL_VOL_SPL_PPAL.java)
-- [XeNTaX wiki backup, page "Red Baron 3D SPL"](https://github.com/XeNTaXBackup/XentaxBackup/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/XentaxWiki-20230130220202.xml)
+- [XeNTaX wiki backup, page "Red Baron 3D SPL"](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/XentaxWiki-20230130220202.xml)

@@ -43,11 +43,12 @@ Names other tools give it: `GEM bitmap`, `GEM HYPERPAINT Image data`, `GEM Image
 | Kind | How to tell | Source |
 |---|---|---|
 | standard | header of 8 words, 1 bit per pixel | Atari Forum Wiki |
-| NOSIG | palette in the header, after `00 80` | Atari Forum Wiki |
-| HyperPaint | palette in the header | Atari Forum Wiki |
-| XIMG | `XIMG` in the header | Atari Forum Wiki |
-| STTT | `STTT` in the header | Atari Forum Wiki |
-| TIMG | true colour | ArchiveTeam wiki |
+| NOSIG | header of 24 words, 4 planes, 16 colours straight after the first 8 words | Atari Forum Wiki |
+| HyperPaint | header of 25 words, 4 planes, `00 80` before the 16 colours | Atari Forum Wiki, RECOIL |
+| XIMG | `XIMG` at offset 16, `00 00` at 20; version 2 in the wiki's example | Atari Forum Wiki, RECOIL |
+| STTT | `STTT` at offset 16, then the number of colours; header of 27 words with 16 colours | Atari Forum Wiki, RECOIL |
+| TIMG | header of 14 words, `TIMG` at offset 16; true colour | RECOIL, ArchiveTeam wiki |
+| Ventura Publisher true colour | header of 9 words, `00 03` at offset 16 | RECOIL |
 
 PRONOM: [x-fmt/159](https://pronom.nationalarchives.gov.uk/x-fmt/159).
 
@@ -78,6 +79,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [GEM Raster File Format Summary](https://www.fileformat.info/format/gemraster/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
 - [Atari-Forum Wiki: GEM Bit Image](https://temlib.org/AtariForumWiki/index.php/GEM_Bit_Image_file_format): the header and the packing
+- [The Atari Compendium, appendix C](http://cd.textfiles.com/ataricompendium/BOOK/HTML/APPENDC.HTM): the header, the packing, and the colours of XIMG files.
 
 ## Samples
 
@@ -115,7 +117,7 @@ The header, by the Atari-Forum Wiki. All fields have 2 bytes, high byte first.
 | 12 | width in pixels |
 | 14 | height in rows |
 
-A row is filled up to a whole byte. In a colour file each row has its planes one after another, beginning with plane 0. The packing begins again for every plane of a row:
+A row is filled up to a whole byte. The packing begins again for every plane of a row:
 
 | First byte | Meaning |
 |---|---|
@@ -127,9 +129,36 @@ A row is filled up to a whole byte. In a colour file each row has its planes one
 
 RECOIL also knows 0, 0, n with n not `FF` inside a row: the next n + 1 bytes keep the value of the row above.
 
+### Colour files
+
+What follows the 8 words:
+
+| Kind | Offset 16 | Colours |
+|---|---|---|
+| NOSIG | the colours | 16, 2 bytes each, as the Atari ST's hardware has them |
+| HyperPaint | `00 80` | from offset 18, 16 of 2 bytes, as above |
+| XIMG | `XIMG`, then a word for the kind of colours, nearly always 0 (red, green and blue) | from offset 22, three words from 0 to 1000 for each |
+| STTT | `STTT`, then the number of colours | from offset 22, 2 bytes each, as above |
+| TIMG | `TIMG`, a word of 3, then the bits for red, green and blue: 5, 5, 5 or 5, 6, 5 or 8, 8, 8 | none; 15, 16 or 24 planes |
+
+There are two ways to store the planes. Either each row has its planes one after another, or the whole picture comes once for each plane. The sources don't agree on which kind uses which:
+
+| Kind | Atari Forum Wiki (a text from 1992) | RECOIL |
+|---|---|---|
+| NOSIG | whole planes | row by row, and it takes the ST's standard colours instead of those in the file |
+| HyperPaint | row by row, the highest plane first | row by row, plane 0 first |
+| XIMG | whole planes | row by row, plane 0 first |
+| STTT | whole planes | whole planes, plane 0 first |
+
+With 15, 16 or 24 planes there is no palette. In a TIMG file the planes hold the bits of red, then green, then blue; the Atari Compendium says the same of XIMG files. Without the `TIMG` header, RECOIL takes 16, 24 and 32 planes as whole pixels one after another: the Falcon's 16 bits, or red, green and blue with a byte in front in the case of 32. A row of 24 bits is then filled up so that a plane would have an even number of bytes.
+
+RECOIL shows pictures of 8 planes without colours as shades of grey. 0 is white and 255 is black. In an XIMG file whose header ends right after the word at offset 20, the grey is 255 less the number. In all others the 8 bits of the number are first put in the opposite order.
+
+In the true colour files of Ventura Publisher every group of pixels begins with `80` and a count, and 3 bytes for each pixel follow, blue first. The groups may run past the end of a row.
+
 ## Open questions and notes
 
-- the plugin accepts only headers of exactly 8 words, so XIMG and STTT files with longer headers are not taken by content
+- The text on the Atari Forum Wiki is by "Dr. Bob", dated 27 September 1992. It gives `00 80` as a weak mark, because a NOSIG file could have it as its first colour.
 
 ## Sources
 
@@ -147,3 +176,4 @@ RECOIL also knows 0, 0, n with n not `FF` inside a row: the next n + 1 bytes kee
 - [GEM Raster File Format Summary](https://www.fileformat.info/format/gemraster/egff.htm)
 - [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
 - [Atari-Forum Wiki: GEM Bit Image](https://temlib.org/AtariForumWiki/index.php/GEM_Bit_Image_file_format)
+- [The Atari Compendium, appendix C](http://cd.textfiles.com/ataricompendium/BOOK/HTML/APPENDC.HTM)

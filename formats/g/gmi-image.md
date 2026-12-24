@@ -45,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [Jetboat Superchamps IMG](https://github.com/XeNTaXBackup/XentaxBackup/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/XentaxWiki-20230130220202.xml), page of the XeNTaX wiki in its backup: the header and the two games. It names Game Extractor as the only program
+- [Jetboat Superchamps IMG](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/XentaxWiki-20230130220202.xml), page of the XeNTaX wiki in its backup: the header and the two games. It names Game Extractor as the only program
 - [Game Extractor's source: `Viewer_IMG_GMI.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_IMG_GMI.java)
 
 ## Samples

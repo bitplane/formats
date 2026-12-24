@@ -62,7 +62,8 @@ None recorded yet.
 
 ## Related formats
 
-- [C64 PETSCII Editor / PetDraw64 / PETSCII BOT](../c/c64-petscii-editor-petdraw64-petscii-bot.md): other files with the ending `.pet`
+- [Petmate workspace and PET picture](../p/petmate.md) and [C64 PETSCII Editor screen](../c/c64-petscii-editor.md): other files with the ending `.pet`
+- [PETSCII BOT](../p/petscii-bot.md): small figures for the same viewer
 - [C64 Commodore Grafix](../c/c64-commodore-grafix.md): the picture container of the same system
 - [PETSCII screen dump](../p/petscii-screen-dump.md): a copy of the text screen without a header
 

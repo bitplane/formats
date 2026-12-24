@@ -44,7 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [XeNTaX wiki backup, page "Deadly Premonition XPC"](https://github.com/XeNTaXBackup/XentaxBackup/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/XentaxWiki-20230130220202.xml): header and list
+- [XeNTaX wiki backup, page "Deadly Premonition XPC"](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/XentaxWiki-20230130220202.xml): header and list
 - [Script for QuickBMS by Bartlomiej Duda](https://github.com/bartlomiejduda/Tools/blob/7f7ce0095177186f61635c70153d746dac9f23d5/NEW%20Tools/Deadly%20Premonition/Deadly_Premonition_XPC_script.bms): the same layout, by the author of the wiki page
 - [all_for_one2, `mes_xpc2_DEADLY-PREMO.py`](https://github.com/TicoDoido/all_for_one2/blob/06c1f18c44d25c916cca5cd8fe63d5e790477352/plugins/mes_xpc2_DEADLY-PREMO.py): reading and writing
 - [Game Extractor, `Viewer_001_5_XPC_XPC2.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_001_5_XPC_XPC2.java): the first picture
@@ -98,7 +98,7 @@ The list ends where the data starts. The script for QuickBMS counts the entries 
 ## Sources
 
 - Date: no source
-- [XeNTaX wiki backup, page "Deadly Premonition XPC"](https://github.com/XeNTaXBackup/XentaxBackup/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/XentaxWiki-20230130220202.xml)
+- [XeNTaX wiki backup, page "Deadly Premonition XPC"](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/XentaxWiki-20230130220202.xml)
 - [Script for QuickBMS by Bartlomiej Duda](https://github.com/bartlomiejduda/Tools/blob/7f7ce0095177186f61635c70153d746dac9f23d5/NEW%20Tools/Deadly%20Premonition/Deadly_Premonition_XPC_script.bms)
 - [all_for_one2, `mes_xpc2_DEADLY-PREMO.py`](https://github.com/TicoDoido/all_for_one2/blob/06c1f18c44d25c916cca5cd8fe63d5e790477352/plugins/mes_xpc2_DEADLY-PREMO.py)
 - [Game Extractor, `Viewer_001_5_XPC_XPC2.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_001_5_XPC_XPC2.java)

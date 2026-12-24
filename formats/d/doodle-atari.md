@@ -22,7 +22,7 @@ needs: ["date", "original software"]
 
 # Doodle (Atari)
 
-Doodle is a raster image format used on Atari ST computers. It is apparently the native format of a paint program named Dr. Doodle.
+Black-and-white pictures of the whole screen of an Atari ST. They are thought to come from a paint program called Dr. Doodle ([ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Doodle_(Atari))).
 
 ## How to recognise it
 
@@ -50,12 +50,13 @@ All are 32,000 bytes, and nothing in the file tells them apart ([MultimediaWiki]
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
+A decoder in [bitplane/datatypes](https://github.com/bitplane/datatypes/blob/a9aebd50abb6149a4df771b0d15ed7701d3a28a6/formats/stscreen/decode.c), a set of picture readers for the Amiga, also reads the 640 by 400 kind only. Its repository has files for Claude (`CLAUDE.md`), and some commits are marked as written with it.
+
 ## Documentation
 
-### More links
-
-- [MultimediaWiki article](http://wiki.multimedia.cx/index.php?title=Doodle)
-- [ST Picture Formats](https://temlib.org/AtariForumWiki/index.php/ST_Picture_Formats)
+- [Doodle file format](https://temlib.org/AtariForumWiki/index.php/Doodle_file_format), in the Atari Forum wiki's [list of picture formats](https://temlib.org/AtariForumWiki/index.php/ST_Picture_Formats): the size, and that the format is for high resolution only.
+- [Doodle in the MultimediaWiki](https://wiki.multimedia.cx/index.php?title=Doodle): the size, and that other programs also saved the two colour resolutions.
+- [The Atari ST screen decoder of bitplane/datatypes](https://github.com/bitplane/datatypes/blob/a9aebd50abb6149a4df771b0d15ed7701d3a28a6/formats/stscreen/decode.c): reads the black and white kind.
 
 ## Samples
 
@@ -82,13 +83,11 @@ None recorded yet.
 
 ## Technical specification
 
-What the ArchiveTeam wiki says:
+The file is a copy of the Atari ST's screen memory and nothing else: no header, no colours and no packing.
 
-### Format details
+In the original kind a picture has 640 × 400 pixels and one bit for each. A row takes 80 bytes, the top row comes first, the highest bit of a byte is the pixel on the left, and a 1 is black.
 
-Files are exactly 32000 bytes in size, and are essentially just a dump of video memory.
-
-Doodle is supposed to be a high resolution (640×400) bi-level format, but in practice some .doo files contain a medium resolution (640×200) or low resolution (320×200) image instead. It is not possible to determine the resolution just by looking at the file, and presumably only high resolution format is portable.
+The colour kinds also have 32,000 bytes, with rows of 160 bytes. The pixels are stored in groups of 16. At 320 × 200 a group takes four 2-byte words, at 640 × 200 two, each with one bit of the colour numbers, the lowest bit first. The colours themselves aren't in the file, and nothing in it tells which of the three kinds it is.
 
 ## Open questions and notes
 
@@ -103,3 +102,6 @@ None recorded yet.
 - [recoil: `recoil.fu` line 12455](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L12455)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 123
 - [MultimediaWiki: Doodle](https://wiki.multimedia.cx/index.php?title=Doodle)
+- [Doodle file format](https://temlib.org/AtariForumWiki/index.php/Doodle_file_format)
+- [list of picture formats](https://temlib.org/AtariForumWiki/index.php/ST_Picture_Formats)
+- [The Atari ST screen decoder of bitplane/datatypes](https://github.com/bitplane/datatypes/blob/a9aebd50abb6149a4df771b0d15ed7701d3a28a6/formats/stscreen/decode.c)

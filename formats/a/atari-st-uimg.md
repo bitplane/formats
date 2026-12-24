@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["bp1", "bp2", "bp4", "bp6", "bp8", "c01", "c16", "c24", "c02", "c04", "c06", "c08", "c32"]
 mime_types: []
 platforms: ["Atari ST, Falcon"]
-developers: []
-first_released: "~2015"
-date_basis: "unsourced estimate"
+developers: ["mikrosk"]
+first_released: ">=2022"
+date_basis: "sourced limit: the year of the first version of the program"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -22,11 +22,11 @@ needs: ["date", "samples", "original software"]
 
 # Atari ST UIMG
 
-A family of simple pictures for the Atari ST, TT and Falcon, with 1 to 32 bits per pixel. The extension says how the pixels are stored. Which program made them was not found.
+A family of simple pictures for the Atari ST, TT and Falcon, with 1 to 32 bits per pixel. The extension says how the pixels are stored. It is the own format of uConvert, an open converter for the command line by mikrosk.
 
 ## How to recognise it
 
-The file starts with the letters `UIMG` and the byte 1.
+The file starts with the letters `UIMG`. In the example of the manual the bytes `01 00` for the version follow.
 
 ## Versions and variants
 
@@ -42,11 +42,13 @@ The file starts with the letters `UIMG` and the byte 1.
 | Program | What it does |
 |---|---|
 | RECOIL | decodes the picture: header with palette kind, depth and chunk kind |
+| [uConvert](https://github.com/mikrosk/uconvert) | open converter for the command line that the format belongs to; writes these files from other pictures and reads them |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
+- [uConvert's manual](https://github.com/mikrosk/uconvert/blob/f2f61e960aaf0d4eedd4ece4214d2b0766db77f6/README.md), by mikrosk, its maker: the whole header and the kinds of palettes.
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeUimg`
 
 ## Samples
@@ -55,7 +57,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+[uConvert](https://github.com/mikrosk/uconvert), with its source; the viewer `ushow` for the Atari is in the same repository.
 
 ## Related formats
 
@@ -63,19 +65,30 @@ None recorded yet.
 
 ## Technical specification
 
-From RECOIL's source. Numbers are big-endian.
+From uConvert's manual and RECOIL's source. Numbers are big-endian.
 
 | Offset | Size | Content |
 |---|---|---|
 | 0 | 4 | `UIMG` |
-| 4 | 3 | byte 1, and 0 at offset 6 |
-| 7 | 1 | kind of palette: 0 none, 1 for the ST, 2 for the TT (2 bytes per colour each), 3 for the Falcon (4), 4 for GEM (three numbers from 0 to 1000, 6 bytes) |
-| 8 | 1 | bits per pixel |
-| 9 | 1 | how pixels are stored: 0 bit planes, 1 bytes, 2 16-bit, 3 24-bit, 4 32-bit, 255 several pixels per byte |
-| 10 | 4 | width and height |
-| 14 | | the palette, with 2 to the power of the bits per pixel colours, then the pixels |
+| 4 | 2 | version: one byte before the point and one after it, `01 00` in the manual's example. RECOIL doesn't look at it |
+| 6 | 2 | the lowest 3 bits are the kind of palette, see below |
+| 8 | 1 | bits per pixel: 1, 2, 4, 6, 8, 16, 24 or 32 |
+| 9 | 1 | bytes per pixel: 1 to 4. 0 means bit planes, and −1 (`FF`) several pixels in a byte |
+| 10 | 2 | width |
+| 12 | 2 | height |
+| 14 | | the palette, if there is one, with 2 to the power of the bits per pixel colours; then the pixels |
 
-With bit planes the width has to be a multiple of 16. Groups of 16 pixels hold one word for each plane. Several pixels in a byte start with the highest bits. Nothing is packed.
+Width and height are 0 in a file that holds only a palette.
+
+| Palette | Size of a colour | Bits of a colour |
+|---|---|---|
+| 0 | | no palette |
+| 1, ST and STE | 2 | `0000 rRRR gGGG bBBB`; on the STE the small letter is the lowest bit |
+| 2, TT | 2 | `0000 RRRR GGGG BBBB` |
+| 3, Falcon | 4 | `RRRRRRrr GGGGGGgg 00000000 BBBBBBbb` |
+| 4, VDI | 6 | three numbers from 0 to 1000 for red, green and blue. The colours are in the order of GEM's pens |
+
+With bit planes the width has to be a multiple of 16. Groups of 16 pixels hold one word for each plane. Several pixels in a byte start with the highest bits. 16 bits per pixel are red 5, green 6 and blue 5, the highest first. Nothing is packed.
 
 ## Open questions and notes
 
@@ -87,3 +100,5 @@ None recorded yet.
 - [recoil: `recoil.fu` line 15116](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L15116)
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeUimg`
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `UIMG Atari Falcon bitmap`, from 23 files
+- [uConvert's manual](https://github.com/mikrosk/uconvert/blob/f2f61e960aaf0d4eedd4ece4214d2b0766db77f6/README.md)
+- Date: the [first commits of uConvert's repository](https://github.com/mikrosk/uconvert/commits/master/) are from May 2022

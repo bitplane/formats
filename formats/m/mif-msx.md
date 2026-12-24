@@ -5,7 +5,7 @@ also_known_as: ["MSX Interchange Format"]
 kinds: ["raster"]
 extensions: ["mif"]
 mime_types: []
-platforms: ["MSX2"]
+platforms: ["MSX2", "MSX2+"]
 developers: []
 first_released: "<=1996"
 date_basis: "sourced"
@@ -43,7 +43,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found. RECOIL's source is the only description.
+- [An answer about .MIF](https://www.faq.msxnet.org/suffix.html) in the MSX FAQ's list of file extensions: what the package is and does, but no layout.
+
+RECOIL's source is the only description of the layout that was found.
 
 ## Samples
 
@@ -54,6 +56,8 @@ None found. RECOIL's source is the only description.
 
 - [MIF package 2.1](http://www.msx.org/downloads/mif-package-v21). The site does not allow automatic visits, so this link was not checked. The ArchiveTeam wiki thinks that it only writes the format.
 - [MIF2BMP.EXE](http://www.geocities.ws/SiliconValley/Vista/2653/mif2bmp.zip) ([archived copy](https://web.archive.org/web/20151028190326/http://www.geocities.ws/SiliconValley/Vista/2653/mif2bmp.zip)) for DOS: only reads
+
+According to the [MSX FAQ](https://www.faq.msxnet.org/suffix.html) the package has a converter for MSX-DOS and viewers with their source code. The converter also reads `.sc?` and `.sr?` files with their colours. The package was sold, but the viewers and MIF2BMP.EXE could be copied freely.
 
 ## Related formats
 
@@ -67,7 +71,7 @@ From RECOIL's source.
 |---|---|---|
 | 0 | 1 | screen mode: 0 = screen 5, 1 = 6, 2 = 7, 3 = 8, 4 = 10, 5 = 12, 8 = 2, 9 = 3. 16 to 21 are 0 to 5 interlaced: two pictures, one after the other |
 | 1 | 1 | not used by RECOIL |
-| 2 | 32 | 16 colours; left out in modes 3 and 5 |
+| 2 | 32 | 16 colours; left out in modes 3 and 5, and in 19 and 21 |
 | 34, or 2 | | packed pixels |
 
 The packing is a kind of LZW. Bits are read from the highest down.
@@ -82,10 +86,11 @@ The unpacked size is 27,136 bytes for screens 5 and 6, 54,272 for 7, 8, 10 and 1
 
 ## Open questions and notes
 
-None recorded yet.
+- The MSX FAQ says that the format also covers the screen modes of the GFX9000, a video card for the MSX. RECOIL has no numbers for these.
 
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/MIF_(MSX)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/MIF_(MSX)), CC0
 - [recoil: `recoil.fu` line 8425](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L8425)
+- [An answer about .MIF](https://www.faq.msxnet.org/suffix.html)

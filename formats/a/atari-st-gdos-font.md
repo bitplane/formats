@@ -50,6 +50,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Files of Autodesk Animator](https://github.com/AnimatorPro/docs/blob/8c6c59c41c4a33601e02a59c34dc0609ca2ff09b/text/pro/FILES.DOC), a text by the makers of that program, section on fonts
 - [`stfont.c`](https://github.com/AnimatorPro/Animator-Pro-C/blob/b38e313891cebd43dfcab1bc72d05c587cfd4104/src/PJ/font/stfont.c): the part of Animator Pro that reads such fonts
+- [The Atari Compendium, appendix C](http://cd.textfiles.com/ataricompendium/BOOK/HTML/APPENDC.HTM): the header with the meaning of each field, the picture and the two tables.
 
 ## Samples
 
@@ -73,11 +74,15 @@ From the Atari Forum Wiki. Numbers are little-endian unless bit 2 of the flags i
 | 2 | 2 | size in points |
 | 4 | 32 | name |
 | 36 | 4 | first and last character |
-| 40 | 10 | distances of the top, ascent, half, descent and bottom lines |
+| 40 | 10 | distances of the top, ascent, half, descent and bottom lines from the line the letters stand on, 2 bytes each |
 | 50 | 4 | widest character and widest cell |
+| 54 | 4 | left and right offset |
+| 58 | 4 | how much bold letters get wider, and height of the underline, in pixels |
+| 62 | 4 | two masks, for grey and for slanted letters; usually `5555` |
 | 66 | 2 | flags: system font, table of offsets, byte order, fixed width |
 | 68 | 12 | where to find the table of offsets, the table of characters and the picture |
 | 80 | 4 | width of the picture in bytes, and its height |
+| 84 | 4 | place of the next font; only used in memory |
 
 All letters stand side by side in one picture, one bit per pixel. The leftmost pixel is in the highest bit, and 1 is black. The table of characters gives the left edge of each letter in pixels, 2 bytes each. It has one entry more than there are letters, which is where the last one ends. RECOIL doesn't look at the flags: it takes the order of the bytes from which half of the size at offset 2 is zero.
 
@@ -93,3 +98,4 @@ None recorded yet.
 - [Files of Autodesk Animator](https://github.com/AnimatorPro/docs/blob/8c6c59c41c4a33601e02a59c34dc0609ca2ff09b/text/pro/FILES.DOC)
 - [Animator Pro, stfont.c](https://github.com/AnimatorPro/Animator-Pro-C/blob/b38e313891cebd43dfcab1bc72d05c587cfd4104/src/PJ/font/stfont.c)
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `GEM GDOS font`
+- [The Atari Compendium, appendix C](http://cd.textfiles.com/ataricompendium/BOOK/HTML/APPENDC.HTM)

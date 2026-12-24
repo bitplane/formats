@@ -3,7 +3,7 @@ id: ch
 name: "CH$"
 also_known_as: ["CHR$"]
 kinds: ["raster"]
-extensions: ["ch$"]
+extensions: ["ch$", "chr$", "ch-"]
 mime_types: []
 platforms: ["ZX Spectrum"]
 developers: []
@@ -37,12 +37,16 @@ The byte at offset 6 is 9 for one picture and 18 for two.
 | Program | What it does |
 |---|---|
 | RECOIL | decodes the picture: header chr$, cells of 9 or 18 bytes, one or two frames |
+| [SpectraLab](https://github.com/Bedazzle/SpectraLab) | viewer and editor in the browser: reads both kinds |
+| [zx-image](https://github.com/moroz1999/zx-image) | turns the picture into PNG or GIF |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeChrd`
+- [SpectraLab: ZX Spectrum Graphics Format Reference](https://github.com/Bedazzle/SpectraLab/blob/12f1e017d8d941bcce4652d90f09a60ed0d9dde6/ZX_SPECTRUM_GRAPHICS_GUIDE.md): the header and the order of the squares
+- [zx-image: chrd.md](https://github.com/moroz1999/zx-image/blob/0cc993f84272e0e79fb839ce004ce1cf86b07217/docs/formats/chrd.md): the same, with a kind without colours; the repository has files for AI tools (`AGENTS.md`, `CLAUDE.md`)
 
 ## Samples
 
@@ -58,14 +62,26 @@ None recorded yet.
 
 ## Technical specification
 
-From RECOIL's source. The header has 7 bytes: the four letters, the width and the height in squares, and the bytes per square. Each square follows with 8 bytes of pixels, one bit each, and one byte with its two colours. If there are two pictures, the square of the second comes right after that of the first.
+RECOIL and SpectraLab agree on this.
+
+| Offset | Size | Content |
+| --- | --- | --- |
+| 0 | 4 | `chr$` |
+| 4 | 1 | width in squares of 8 × 8 pixels |
+| 5 | 1 | height in squares |
+| 6 | 1 | bytes for each square: 9 or 18 |
+| 7 | | the squares, row by row from the upper left |
+
+Each square has 8 bytes of pixels from top to bottom, one bit each with the highest bit on the left. A byte with its two colours follows, as on a [normal screen](../s/scr-zx-spectrum.md). If there are two pictures, the square of the second comes right after that of the first.
 
 ## Open questions and notes
 
-None recorded yet.
+- zx-image also reads squares of 8 bytes, which have no colours.
 
 ## Sources
 
 - Date: [RECOIL news](https://recoil.sourceforge.net/news.html) (reads it since version 4.2.0, 20 February 2018)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/CH%24), CC0
 - [recoil: `recoil.fu` line 7121](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L7121)
+- [SpectraLab: ZX Spectrum Graphics Format Reference](https://github.com/Bedazzle/SpectraLab/blob/12f1e017d8d941bcce4652d90f09a60ed0d9dde6/ZX_SPECTRUM_GRAPHICS_GUIDE.md)
+- [zx-image: chrd.md](https://github.com/moroz1999/zx-image/blob/0cc993f84272e0e79fb839ce004ce1cf86b07217/docs/formats/chrd.md)

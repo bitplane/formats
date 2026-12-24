@@ -30,19 +30,21 @@ The size is always 30848 bytes, and the file starts with `00 02 F0 00 04 00 80 0
 
 ## Versions and variants
 
-None recorded.
+Only one kind is described: 512x240 pixels with 16 colours. zx-image's notes name other modes that the format has room for (Profi-mono, Profi-color, CGA and VGA), but neither zx-image nor RECOIL reads them. No source for their layout was found.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | reads; no writing |
+| RECOIL | reads the 512x240 kind; no writing |
+| [zx-image](https://github.com/moroz1999/zx-image) | turns the picture into PNG |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-None found. The layout comes from RECOIL.
+- [zx-image: grf.md](https://github.com/moroz1999/zx-image/blob/0cc993f84272e0e79fb839ce004ce1cf86b07217/docs/formats/grf.md): the header; the repository has files for AI tools (`AGENTS.md`, `CLAUDE.md`)
+- [RECOIL's `recoil.fu`, line 7274](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L7274): a reader
 
 ## Samples
 
@@ -58,14 +60,31 @@ None found.
 
 ## Technical specification
 
-The picture has 512x240 pixels. The palette of 16 colours is at 10, one byte each, and the pixels start at 128. Each group of eight pixels has two bytes: one says which pixels are set, and one gives the two colours. From [RECOIL's `recoil.fu`, line 7274](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L7274).
+The header has 128 bytes. Numbers have the low byte first. The names of the fields are from zx-image, the values from RECOIL, which accepts no others.
+
+| Offset | Size | Meaning | Value |
+|---|---|---|---|
+| 0 | 2 | width in pixels | 512 |
+| 2 | 2 | height in rows | 240 |
+| 4 | 1 | bits per pixel | 4 |
+| 5 | 1 | how colours are stored: 0 is pixel and colour bytes in turn, 1 a colour for each pixel | 0 |
+| 6 | 2 | bytes per row | 128 |
+| 8 | 1 | length of the header, in units of 128 bytes | 1 |
+| 9 | 1 | `13` (hex) if a palette follows | `13` (hex) |
+| 10 | 16 | palette, one byte for each colour: bits 5 to 7 green, 2 to 4 red, 0 and 1 blue | |
+| 26 | 102 | reserved | |
+
+The rows follow from the top. Every 8 pixels have two bytes. The first says which pixels are set, the highest bit for the left one. The second gives the two colours: bits 0 to 2 and bit 6 (as the highest bit) are the colour of the set pixels, bits 3 to 5 and bit 7 (as the highest bit) that of the others.
+
+Each row is shown twice as high as a pixel is wide, about: RECOIL draws it twice, zx-image stretches the picture by 1.6384.
 
 ## Open questions and notes
 
-None recorded yet.
+- zx-image's notes call the kind it reads "AMOD=1", but by their own table that would be a colour for each pixel. RECOIL reads only files with 0 there, which fits the table and the way both tools read the pixels.
 
 ## Sources
 
 - Date: no source
 - [recoil: `recoil.fu` line 7274](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L7274)
 - <https://en.wikipedia.org/wiki/List_of_ZX_Spectrum_clones>
+- [zx-image: grf.md](https://github.com/moroz1999/zx-image/blob/0cc993f84272e0e79fb839ce004ce1cf86b07217/docs/formats/grf.md)
