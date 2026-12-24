@@ -79,7 +79,7 @@ The packed data are bits, the highest bit of each byte first. The bottom row com
 | 000 | the pixel to the left |
 | 001 | the pixel to the left in the row before |
 
-A pixel outside the data counts as 0, 0, 0. Then three differences follow, for blue, green and red. They are always there and are added to the first colour, modulo 256.
+The rows follow each other without a break: to the left of the first pixel of a row stands the last pixel of the row before. A pixel before the start of the data counts as 0, 0, 0. Then three differences follow, for blue, green and red. They are always there and are added to the first colour, modulo 256.
 
 **A difference** is written like this: n bits 1, one bit 0, then n + 1 more bits. Put a 1 in front of these last bits and read them as a number m. With v = m ÷ 2 (rounded down) − 1, the difference is v if m is even, and −v − 1 if m is odd.
 

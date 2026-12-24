@@ -70,7 +70,7 @@ All numbers have the low byte first.
 | 4 | 4 | unpacked length |
 | 8 | | zlib stream |
 
-The unpacked data are a bitmap without the first 14 bytes of a BMP file: the header (length in the first 4 bytes, width at 4, height at 8, bits per pixel at 0x0E), then the pixels. The bottom row comes first. GARbro reads 24 and 32 bits per pixel.
+The unpacked data are a bitmap without the first 14 bytes of a BMP file: the header (length in the first 4 bytes, width at 4, height at 8, bits per pixel at 0x0E), then the pixels. The bottom row comes first. GARbro reads 24 and 32 bits per pixel, and takes the rows without padding.
 
 ## Open questions and notes
 

@@ -83,11 +83,12 @@ After the header comes the table with the place of each tile. In files for conso
 
 - 24 bits: blue, green, red.
 - 32 bits: blue, green, red, opacity, in this order of bytes also where numbers have the high byte first.
-- 16 bits: red in bits 11 to 15, green in 6 to 10, blue in 1 to 5.
+- 16 bits: red in bits 11 to 15, green in 6 to 10. For blue, GARbro takes bits 0 to 4 and the Chinese description bits 1 to 5.
 
 ## Open questions and notes
 
-- The Chinese description places the opacity of 16-bit pictures in bit 15, though it gives this bit to red as well. GARbro reads no opacity. Bit 0 is free, so its meaning is open.
+- The Chinese description places the opacity of 16-bit pictures in bit 15, though it gives this bit to red as well. GARbro reads no opacity.
+- The two readers don't agree on blue in 16-bit pictures. In GARbro bit 5 is left over, in the description bit 0. If GARbro is right, the layout may be the usual 5, 6 and 5 bits, and bit 5 the lowest bit of green.
 
 ## Sources
 

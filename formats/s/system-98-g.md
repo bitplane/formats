@@ -56,6 +56,7 @@ None recorded yet.
 
 - [Pi (image format)](../p/pi-image-format.md): the same packing with a full header
 - [DES98 picture](../d/des98-picture.md), [Desire DPC picture](../d/desire-dpc.md), [Tiare GRA](../t/tiare-gra.md): the same packing with other headers
+- [HyperWorks G picture](../h/hyperworks-g.md): another format with this ending
 
 ## Technical specification
 

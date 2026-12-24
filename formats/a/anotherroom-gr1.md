@@ -1,7 +1,7 @@
 ---
 id: anotherroom-gr1
 name: "AnotherRoom GR1 picture"
-also_known_as: ["GR1", "LUVLATIO"]
+also_known_as: ["GR1", "LUVLLATIO"]
 kinds: ["raster"]
 extensions: ["gr1"]
 mime_types: []
@@ -26,7 +26,7 @@ A picture with 15 bits per pixel, packed with LZSS, from the visual novel maker 
 
 ## How to recognise it
 
-The file starts with `LUVLATIO`.
+The file starts with `LUVLLATIO`.
 
 ## Versions and variants
 
@@ -62,8 +62,8 @@ All numbers have the low byte first.
 
 | Offset | Size | Meaning |
 |---|---|---|
-| 0x00 | 8 | `LUVLATIO` |
-| 0x08 | 20 | not known |
+| 0x00 | 9 | `LUVLLATIO` |
+| 0x09 | 19 | not known |
 | 0x1C | 4 | width |
 | 0x20 | 4 | height |
 | 0x24 | | packed pixels |

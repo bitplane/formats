@@ -55,6 +55,7 @@ None recorded yet.
 ## Related formats
 
 - [DEGAS](../d/degas-image.md): the two pictures inside
+- [Pearl Soft PL4 picture](pearl-soft-pl4.md): another format with this ending
 
 ## Technical specification
 
