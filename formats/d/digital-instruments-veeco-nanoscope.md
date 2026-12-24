@@ -1,7 +1,7 @@
 ---
 id: digital-instruments-veeco-nanoscope
 name: "Digital Instruments / Veeco NanoScope"
-also_known_as: []
+also_known_as: ["Veeco Dimension 3100D"]
 kinds: ["scientific or geospatial"]
 extensions: ["000", "spm"]
 mime_types: []
@@ -41,6 +41,8 @@ Extension `.spm`, or a number such as `.000`, `.001`, `.002`. From TrID:
 | NanoScope III, "version 3 or newer", binary or text | Gwyddion |
 | software versions 5.12 to 10.00 | range covered by Bruker's own Python package |
 
+The Dimension 3100D writes files of its own kind. Gwyddion has a separate module for them, which its author calls unfinished.
+
 ## What opens it
 
 | Program | What it does |
@@ -54,6 +56,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Gwyddion's list of formats](https://gwyddion.net/documentation/user-guide-en/file-formats.html)
 - [nanoscope on PyPI](https://pypi.org/project/nanoscope/)
+- [dimensionfile.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/dimensionfile.c), Gwyddion's reader for the Dimension 3100D, in a copy of its source on GitHub
 
 ## Samples
 
@@ -71,6 +74,15 @@ None recorded yet.
 
 NanoScope III files start with a text header, beginning with the line `\*File list`; there is a binary and a text kind. The layout was not studied further.
 
+Files of the Dimension 3100D are different. They also have the extensions `.001`, `.002` and so on, but start with the bytes `5C 26 14 00`. From Gwyddion's source, with numbers in little-endian order:
+
+| Offset (hex) | Size | Contents |
+|---|---|---|
+| 9DF | 4 | size of the scan, 32-bit float, then its unit as text |
+| A90 | 2 | width |
+| AA8 | 2 | height; perhaps these two are the other way round |
+| A000 | 2 × width × height | the values, signed 16-bit numbers |
+
 ## Open questions and notes
 
 None recorded yet.
@@ -82,3 +94,4 @@ None recorded yet.
 - [Gwyddion module list](http://gwyddion.net/module-list.en.php)
 - [Gwyddion: file formats](https://gwyddion.net/documentation/user-guide-en/file-formats.html)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Veeco Nanoscope III SPM data)
+- [dimensionfile.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/dimensionfile.c)

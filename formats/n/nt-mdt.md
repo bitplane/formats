@@ -3,7 +3,7 @@ id: nt-mdt
 name: "NT-MDT data (MDT)"
 also_known_as: ["MDT"]
 kinds: ["scientific or geospatial"]
-extensions: [".mdt"]
+extensions: [".mdt", ".sxml"]
 mime_types: []
 platforms: []
 developers: ["NT-MDT"]
@@ -32,6 +32,8 @@ The file starts with the bytes `01 B0 93 FF`. The extension is `.mdt`.
 
 Pictures are stored as scanned frames (type 0) or as frames with several dimensions (type 106).
 
+There is also an older pair of files, `.sxml` and `.dat`. The `.sxml` file is XML with the root `MDAList` and describes the axes. The `.dat` file next to it has the values as signed 32-bit numbers with the low byte first. Gwyddion reads such pairs as spectra over an area.
+
 ## What opens it
 
 | Program | What it does |
@@ -47,6 +49,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [nt-mdt.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/nt-mdt.c), Gwyddion's reader, in a copy of its source on GitHub
 - [MDT.py](https://github.com/ContactEngineering/SurfaceTopography/blob/893f322c7539f19dafd3c945a9ffc853fc05a83a/SurfaceTopography/IO/MDT.py), the layout as used by SurfaceTopography
+- [oldmda.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/oldmda.c), Gwyddion's reader for the older pair, in a copy of its source on GitHub
 
 ## Samples
 
@@ -100,3 +103,4 @@ The width of the area is not computed in the same way for the two kinds of pictu
 - Date: [nt-mdt.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/nt-mdt.c)
 - [Gwyddion's list of formats](https://gwyddion.net/documentation/user-guide-en/file-formats.html)
 - [MDT.py](https://github.com/ContactEngineering/SurfaceTopography/blob/893f322c7539f19dafd3c945a9ffc853fc05a83a/SurfaceTopography/IO/MDT.py)
+- [oldmda.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/oldmda.c)
