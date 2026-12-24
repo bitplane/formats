@@ -165,6 +165,8 @@ The width in the header is the number of pictures. After the header each has a 3
 
 Six 16-bit numbers in the byte order of the computer: format, bytes per row, width, height, x and y. Bits 4 to 7 of the format are the packing of the whole and bits 8 to 11 that of the rows, the other way round than above. With LZ (20 hex) the unpacked and the packed size follow in 32 bits each, then the 16-bit numbers 10 and 6. With run-length rows (100 hex) the sizes of the rows are little-endian only in Windows files without LZ. 8 bits per pixel, no palette.
 
+Game Extractor has a reader for Green Eggs and Ham (switched off in its source) that takes the six numbers as big-endian and always expects run-length rows. Each row starts with its size in 16 bits. Then come control bytes: the low 7 bits plus 1 are the length. With the top bit set, the next byte is repeated that often; otherwise that many bytes follow.
+
 ### `WDIB`
 
 A little-endian 32-bit unpacked size, then a BMP file packed with the LZ above. With a size of 0 the BMP file is plain.
@@ -182,6 +184,7 @@ A little-endian 32-bit unpacked size, then a BMP file packed with the LZ above. 
 - [Mohawk Bitmaps](https://web.archive.org/web/2023/https://insidethelink.ortiche.net/wiki/index.php/Mohawk_Bitmaps)
 - [Riven tBMP resources](https://web.archive.org/web/2023/https://insidethelink.ortiche.net/wiki/index.php/Riven_tBMP_resources)
 - [`bitmap.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/mohawk/bitmap.cpp)
+- [Game Extractor: `Viewer_MHK_MHWK_BMP.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_MHK_MHWK_BMP.java)
 - [`bitmap.h`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/mohawk/bitmap.h)
 - [`myst_graphics.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/mohawk/myst_graphics.cpp)
 - [`parse_tBMP.php`](https://github.com/MidnightLightning/php-mohawk/blob/854282d6dd13d0d423721eb8699aa6a162fa5211/parse_tBMP.php)

@@ -158,7 +158,7 @@ The term DIB can mean several different things:
 - A synonym for BMP file format.
 - An in-memory DIB object, with no file header. The header data and the bitmap data do not have to be stored contiguously. Some Win32 API functions use this format.
 - A "packed DIB" memory object or file component, with no file header. The header data and the bitmap data are stored contiguously. This is a standard [clipboard format](../w/windows-clipboard.md), for example.
-- A "packed DIB" stored in a file by itself.
+- A "packed DIB" stored in a file by itself. The `.pict` pictures in the `.rsr` archives of the game Imperialism 2 are an example: a 40-byte info header, 256 colours of 4 bytes and 8-bit rows, bottom row first ([Game Extractor's reader](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_RSR_RSRC_PICT.java); page "Imperialism 2 PICT" of the [XeNTaX wiki backup](https://github.com/XeNTaXBackup/XentaxBackup/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/XentaxWiki-20230130220202.xml)). Both take the colours as red, green, blue, though a DIB normally has blue first.
 
 A number of Windows-centric formats contain some nonstandard modified or compressed form of BMP/DIB, intended to be reconstructed as a DIB at runtime.
 

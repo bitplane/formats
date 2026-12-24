@@ -50,6 +50,7 @@ Numbers are big-endian on the Amiga, little-endian elsewhere.
 | [ScummVM](https://www.scummvm.org/) | shows the pictures while the game runs |
 | [BMP2BMP](https://github.com/mattseabrook/BMP2BMP) | turns the pictures into Windows bitmaps and back |
 | [st25a](https://github.com/discully/st25a) | Python tools that take the files out of the game and convert pictures and animations |
+| [Game Extractor](https://github.com/wattostudios/GameExtractor) | opens the archive and shows the pictures, with `PALETTE.PAL` if there is no palette of the same name |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -59,6 +60,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - st25a: [`Image.py`](https://github.com/discully/st25a/blob/175ced3f8b6752c95506443f02cd7142f856085c/ST25A/Image.py), [`Animation.py`](https://github.com/discully/st25a/blob/175ced3f8b6752c95506443f02cd7142f856085c/ST25A/Animation.py), [`LZSS.py`](https://github.com/discully/st25a/blob/175ced3f8b6752c95506443f02cd7142f856085c/ST25A/LZSS.py) and [`Index.py`](https://github.com/discully/st25a/blob/175ced3f8b6752c95506443f02cd7142f856085c/ST25A/Index.py)
 - ScummVM: [`bitmap.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/startrek/bitmap.cpp), [`actors.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/startrek/actors.cpp), [`resource.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/startrek/resource.cpp), [`lzss.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/startrek/lzss.cpp) and [`font.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/startrek/font.cpp)
 - [startrek25_rtools](https://github.com/Stewmath/startrek25_rtools/tree/50d78392a80a9609c65dc421ccd4d101fc2ce3b7): more scripts for the files of the game
+- [Game Extractor, `Viewer_001_2_BMP.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_001_2_BMP.java): the pictures and the palette
 
 ## Samples
 
@@ -136,3 +138,4 @@ None recorded yet.
 - [`lzss.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/startrek/lzss.cpp)
 - [`font.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/startrek/font.cpp)
 - [startrek25_rtools](https://github.com/Stewmath/startrek25_rtools/tree/50d78392a80a9609c65dc421ccd4d101fc2ce3b7)
+- [Game Extractor, `Viewer_001_2_BMP.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_001_2_BMP.java)
