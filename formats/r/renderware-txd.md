@@ -36,14 +36,15 @@ There is no fixed signature. RenderWare files are made of blocks, and a number i
 | 3.3 to 3.5 | Vice City, by system | [GTAMods wiki](https://gtamods.com/wiki/RenderWare) |
 | 3.6 | San Andreas | [GTAMods wiki](https://gtamods.com/wiki/RenderWare) |
 
-Inside, each picture has a version for its system. FFmpeg reads 8 and 9.
+Inside, each picture has a number for its system. FFmpeg reads 8 and 9, which are Windows with Direct3D 8 and 9. 6 is the GameCube.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | FFmpeg | decodes one picture: DXT1, DXT3, 256 colours and 32 bits. Other kinds are refused |
-| Game Extractor | used by dexvert to convert |
+| Game Extractor | shows the textures of Sonic Heroes and Shrek Smash n' Crash Racing, among others |
+| [Magic.TXD](https://github.com/FrannDzs/Magic.TXD) | shows and changes the textures of all systems |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -51,6 +52,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [RenderWare](https://gtamods.com/wiki/RenderWare), GTAMods wiki: how blocks and versions work
 - [Texture archive](https://gtamods.com/wiki/Texture_archive), GTAMods wiki
+- [Magic.TXD: `txdread.gc.hxx`](https://github.com/FrannDzs/Magic.TXD/blob/e035c5415b5b0e766b2472ebdfb4a51f7ba79f22/vendor/rwlib/src/txdread.gc.hxx): the GameCube textures
+- [Game Extractor, `Viewer_TEX_7_TEXTEX.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_TEX_7_TEXTEX.java) and [Game Extractor, `Viewer_TXD_TEX.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_TXD_TEX.java)
 
 ## Samples
 
@@ -81,9 +84,30 @@ From FFmpeg's source, for one picture of version 8 or 9. Numbers are little-endi
 
 With 8 bits, 256 colours of 4 bytes follow: red, green, blue, alpha. Then come 4 bytes and the pixels. With 32 bits, FFmpeg takes the pixels straight after byte 88, without the 4 bytes, and as red, green, blue, alpha. The numbers 21 and 22 that it accepts stand for blue first in Direct3D, so this looks like a slip. For DXT pictures the number of bits is 16.
 
+**GameCube.** The number for the system is 6, as in Shrek Smash n' Crash Racing. All numbers of the picture have the high byte first:
+
+| Byte | Size | Meaning |
+|---|---|---|
+| 0 | 4 | 6 |
+| 4 | 4 | filter and edges |
+| 8 | 16 | not known |
+| 24 | 32 | name |
+| 56 | 32 | name of the picture with the opacity |
+| 88 | 4 | flags of RenderWare |
+| 92 | 4 | width and height |
+| 96 | 1 | bits per pixel |
+| 97 | 1 | number of sizes |
+| 98 | 1 | kind of pixels: 5 RGB5A3, 8 with 16 colours, 9 with 256 colours, 14 CMPR and others |
+| 99 | 1 | kind of palette: 1 RGB565, 2 RGB5A3 |
+| 100 | 4 | with opacity or not |
+| 104 | | palette, if there is one, then the length of the pixels and the pixels |
+
+The pixels lie in small tiles, as in [Nintendo's own textures](../n/nintendo-wii-tpl.md). Versions of RenderWare up to 3.3.0.2 have another header.
+
 ## Open questions and notes
 
-None recorded yet.
+- For Sonic Heroes, Game Extractor reads the palette of a picture with 8 bits as blue, green, red, opacity; FFmpeg has red first.
+- Game Extractor takes the kind of a GameCube picture from the flags at 88 and not from the byte at 98.
 
 ## Sources
 
@@ -92,3 +116,6 @@ None recorded yet.
 - [dexvert: `src/format/image/renderwareTexture.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/renderwareTexture.js)
 - <https://gtamods.com/wiki/RenderWare>
 - <https://gtamods.com/wiki/Texture_archive>
+- [Magic.TXD: `txdread.gc.hxx`](https://github.com/FrannDzs/Magic.TXD/blob/e035c5415b5b0e766b2472ebdfb4a51f7ba79f22/vendor/rwlib/src/txdread.gc.hxx)
+- [Game Extractor, `Viewer_TEX_7_TEXTEX.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_TEX_7_TEXTEX.java)
+- [Game Extractor, `Viewer_TXD_TEX.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_TXD_TEX.java)

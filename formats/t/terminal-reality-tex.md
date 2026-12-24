@@ -22,11 +22,11 @@ needs: ["date", "samples", "original software", "specification"]
 
 # Terminal Reality TEX texture
 
-Textures from later games of Terminal Reality. Two layouts are known: one from the Windows version of BloodRayne (archives of the kind POD3) and one from Ghostbusters: The Video Game Remastered (POD6).
+Textures from later games of Terminal Reality. Two layouts are known: one from the Windows version of BloodRayne (archives of the kind POD3) and one from Ghostbusters: The Video Game Remastered (POD6). Silent Hill: Book of Memories for the PlayStation Vita, a game by another company with archives of the kind POD5, has nearly the same as Ghostbusters.
 
 ## How to recognise it
 
-There is no signature. The first number is 2 in BloodRayne and 7 in Ghostbusters.
+There is no signature. The first number is 2 in BloodRayne, 7 in Ghostbusters and 8 in Silent Hill: Book of Memories.
 
 ## Versions and variants
 
@@ -43,6 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - Game Extractor: [`Viewer_POD_POD3_TEX`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_POD_POD3_TEX.java) and [`Viewer_POD_POD6_TEX`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_POD_POD6_TEX.java)
+- [Game Extractor, `Viewer_POD_POD5_TEX.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_POD_POD5_TEX.java): Silent Hill: Book of Memories
 
 ## Samples
 
@@ -83,7 +84,7 @@ In kind 2 the reader counts from the end of the file: it adds up the lengths of 
 
 | Offset | Meaning |
 |---|---|
-| 0 | 7 |
+| 0 | 7; 8 in Silent Hill |
 | 4 | not known, 16 bytes |
 | 20 | 0 |
 | 24 | kind of pixels |
@@ -99,10 +100,13 @@ In kind 2 the reader counts from the end of the file: it adds up the lengths of 
 | 43 | DXT1 |
 | 47 | red and green only |
 | 50 | DXT5 |
+| 67 | PVRTC, 4 bits per pixel (Silent Hill) |
+| 72 | DXT5, the blocks in Z order (Silent Hill) |
+| 88 | blue, green, red, opacity, in Z order (Silent Hill) |
 
 ## Open questions and notes
 
-- The remarks in the reader also name kind 72, DXT5 in another order, but the code has nothing for it.
+- The reader for Ghostbusters names kind 72 only in a remark; the one for Silent Hill can read it.
 - This rests on one reader.
 
 ## Sources
@@ -110,3 +114,4 @@ In kind 2 the reader counts from the end of the file: it adds up the lengths of 
 - Date: <https://en.wikipedia.org/wiki/BloodRayne_(video_game)>
 - [`Viewer_POD_POD3_TEX`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_POD_POD3_TEX.java)
 - [`Viewer_POD_POD6_TEX`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_POD_POD6_TEX.java)
+- [Game Extractor, `Viewer_POD_POD5_TEX.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_POD_POD5_TEX.java)

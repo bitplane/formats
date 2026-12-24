@@ -52,6 +52,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 None found from Epic on the bytes in the file.
 
+- [Game Extractor, `Viewer_UCAS_TEXTURE2D.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_UCAS_TEXTURE2D.java): a picture from a `.ucas` archive
+
 ## Samples
 
 - [dexvert samples: ueTexture2D](https://sembiance.com/fileFormatSamples/image/ueTexture2D/)
@@ -69,6 +71,10 @@ None recorded yet.
 
 From Game Extractor's source for Unreal Engine 4. The `.uasset` file has lists of names and objects. The object `Texture2D` has the kind of pixel as a name, such as `PF_DXT1` or `PF_B8G8R8A8`, the width and height, and the picture in several sizes. The larger sizes can be in other files with the same name, `.uexp` and `.ubulk`.
 
+Newer games keep these objects in `.ucas` archives, without the usual start of a package. In one game, Sapphire Safari, Game Extractor finds the picture like this: the number at 48 (4 bytes, the low byte first) leads to the data. After some fields that it only skips come the width, the height, an unknown number and the length of a name, 4 bytes each. The name is the kind of pixel, ended by a zero. After 12 more bytes come the pixels.
+
+Games made with Unreal Engine 3 can keep the larger sizes in `.tfc` files. These hold only pixels, packed in blocks, without width, height or kind. Game Extractor can show them only by guessing: if the length fits a square of DXT5 or DXT1 blocks, it takes that.
+
 ## Open questions and notes
 
 None recorded yet.
@@ -79,3 +85,5 @@ None recorded yet.
 - [Game Extractor: `Viewer_UE4_Texture2D_7.java`](https://github.com/wattostudios/GameExtractor/blob/master/src/org/watto/ge/plugin/viewer/Viewer_UE4_Texture2D_7.java)
 - <https://en.wikipedia.org/wiki/Unreal_Engine>
 - <https://github.com/gildor2/UEViewer>
+- [Game Extractor, `Viewer_UCAS_TEXTURE2D.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_UCAS_TEXTURE2D.java)
+- [Game Extractor, `Viewer_TFC_TFCTEX.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_TFC_TFCTEX.java)

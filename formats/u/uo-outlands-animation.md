@@ -43,6 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Game Extractor, `Viewer_UOO_2_UOOANIM.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_UOO_2_UOOANIM.java): the frames
+- [Game Extractor, `Viewer_UOO_UOOTEX.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_UOO_UOOTEX.java) and [Game Extractor, `Plugin_UOO.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_UOO.java): the single pictures
 
 ## Samples
 
@@ -71,6 +72,8 @@ Numbers have the low byte first. The frames follow each other until the end of t
 
 A pixel is a 16-bit number: red in bits 10 to 14, green in bits 5 to 9, blue in bits 0 to 4.
 
+**Single pictures.** Other `.uoo` files hold pictures that don't move, with the same kind of pixels. The file starts with 109, 171, 127, 30 and the number 1 (4 bytes). Then come the pictures: an unknown number, the length of what follows (4 bytes each), the width and the height (2 bytes each), 8 unknown bytes, the length of the packed pixels (4 bytes), and the pixels, packed with Deflate.
+
 ## Open questions and notes
 
 - A search of public code found no other reader.
@@ -79,3 +82,4 @@ A pixel is a 16-bit number: red in bits 10 to 14, green in bits 5 to 9, blue in 
 
 - Date: no source
 - [Game Extractor, `Viewer_UOO_2_UOOANIM.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_UOO_2_UOOANIM.java)
+- [Game Extractor, `Viewer_UOO_UOOTEX.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_UOO_UOOTEX.java)
