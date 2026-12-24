@@ -1,6 +1,6 @@
 # All formats
 
-2557 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+2558 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -2230,6 +2230,7 @@
 |  | [Eternity SGF picture](formats/e/eternity-sgf.md) | sgf | raster | open tool |
 |  | [Ethornell BGI raw picture](formats/e/ethornell-bgi.md) | bgi bg _bg | raster | open tool |
 |  | [Eushully GP picture](formats/e/eushully-gp.md) |  | raster | open tool |
+|  | [Expert Home Design plan](formats/e/expert-home-design-plan.md) |  | vector | nothing found |
 |  | [Eye CSF bitmap](formats/e/eye-csf.md) | csf | raster | open tool |
 |  | [F&C ACD picture](formats/f/f-and-c-acd.md) | acd | raster | open tool |
 |  | [F&C CLM picture](formats/f/f-and-c-clm.md) | clm | raster | open tool |
@@ -3218,6 +3219,7 @@
 - Executioners RLE: see [Executioners sprites and pictures (VOL)](formats/e/executioners-sprite.md)
 - Exodus IBM picture: see [Ultima III graphics](formats/u/ultima-3-graphics.md)
 - Expanded embroidery format: see [Melco EXP embroidery](formats/m/melco-exp-embroidery.md)
+- Expert Landscape Design plan: see [Expert Home Design plan](formats/e/expert-home-design-plan.md)
 - Extensible 3D: see [X3D](formats/x/x3d.md)
 - Extra Half-Brite (EHB): see [ILBM](formats/i/ilbm.md)
 - Eye of the Beholder VCN: see [Westwood VCN](formats/w/westwood-vcn.md)
