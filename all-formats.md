@@ -1,6 +1,6 @@
 # All formats
 
-2480 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+2481 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -2192,6 +2192,7 @@
 |  | [F&C WM2 mask](formats/f/f-and-c-wm2.md) | wm2 | raster | open tool |
 |  | [FFA System PT1 picture](formats/f/ffa-system-pt1.md) | pt1 | raster | open tool |
 |  | [Fiberworks draft (DTX)](formats/f/fiberworks-dtx.md) | dtx | vector | open tool |
+|  | [FloorPlan 3D plan](formats/f/floorplan-3d-plan.md) | bmf | vector, 3D model or scene | nothing found |
 |  | [FlossCross pattern (FCJSON)](formats/f/flosscross-fcjson.md) | fcjson | vector | closed program only |
 |  | [Fontrix font](formats/f/fontrix-font.md) |  | game graphics, sprite or bitmap font | open tool |
 |  | [Forest CHD mask](formats/f/forest-chd.md) | chd | raster | open tool |
@@ -3140,6 +3141,7 @@
 - Fax4: see [CCITT Group 4](formats/c/ccitt-group-4.md)
 - Finder icons file: see [Apple IIGS icon archive](formats/a/apple-iigs-icon-archive.md)
 - Finder.Icons: see [Apple IIGS icon archive](formats/a/apple-iigs-icon-archive.md)
+- FloorPlan 3D design: see [FloorPlan 3D plan](formats/f/floorplan-3d-plan.md)
 - FloorPlan Plus 3D: see [FloorPlan Plus/3D drawing](formats/f/floorplan-plus-3d-drawing.md)
 - Fontasy BSG: see [FONTASY graphics](formats/f/fontasy-graphics.md)
 - Fortron DSZ: see [DSZ embroidery](formats/d/dsz-embroidery.md)
