@@ -173,6 +173,7 @@ None recorded yet.
 
 ## Related formats
 
+- [Build engine palette (PALETTE.DAT, LOOKUP.DAT)](../b/build-engine-palette.md): the colours
 - [Build engine games](https://moddingwiki.shikadi.net/wiki/ART_Format_(Build)) that use it: Blood, Duke Nukem 3D, Redneck Rampage, Shadow Warrior, Witchaven and Witchaven II
 
 ## Technical specification

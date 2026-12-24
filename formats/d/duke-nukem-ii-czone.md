@@ -58,6 +58,7 @@ None recorded yet.
 ## Related formats
 
 - [Apogee EGA tiles (Cosmo, Major Stryker, Duke Nukem II)](../a/apogee-ega-tiles.md): the same kind of pixels, in Apogee's other files
+- [Duke Nukem II graphics](../d/duke-nukem-ii-graphics.md): full screens, palettes and the list of the figures
 
 ## Technical specification
 

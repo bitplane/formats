@@ -60,6 +60,7 @@ IceWM, free software.
 
 ## Related formats
 
+- Themes of other window managers: [Fluxbox](../f/fluxbox-style.md), [Openbox](../o/openbox-theme.md), [Xfwm4](../x/xfwm4-theme.md), [Metacity](../m/metacity-theme.md), [Emerald](../e/emerald-theme.md) and [Aurorae](../a/aurorae-theme.md).
 - [XPM](../x/xpm.md) and [PNG](../p/png.md) for the pictures.
 - [LiteStep Theme](../l/litestep-theme.md) and [WindowBlinds skin (UIS)](../w/windowblinds-skin.md) do the same for Windows.
 

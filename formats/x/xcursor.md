@@ -71,6 +71,7 @@ None recorded yet.
 
 ## Related formats
 
+- [freedesktop.org icon theme](../f/freedesktop-icon-theme.md): the icons of the same desktops
 - [CUR](../c/cur.md) and [animated cursor](../w/windows-animated-cursor.md): the Windows cursor formats
 - [XBM](../x/xbm.md): the older way to store cursors
 

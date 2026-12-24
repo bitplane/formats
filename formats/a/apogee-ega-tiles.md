@@ -82,6 +82,7 @@ RGB Classic Games has Apogee's shareware versions: [Cosmo's Cosmic Adventure](ht
 
 ## Related formats
 
+- [Duke Nukem II graphics](../d/duke-nukem-ii-graphics.md): full screens, palettes and the list of the figures
 - [ProGraphx Toolbox tiles](../p/prographx-toolbox-tiles.md): the format of earlier games by Apogee, with three header bytes and the opposite sense of the mask
 
 ## Technical specification

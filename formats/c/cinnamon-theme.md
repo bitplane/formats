@@ -57,6 +57,8 @@ Cinnamon.
 - [SVG](../s/scalable-vector-graphics.md)
 - [PNG](../p/png.md)
 - [IceWM theme](../i/icewm-theme.md)
+- [Metacity theme](../m/metacity-theme.md), window frames of a related desktop
+- [freedesktop.org icon theme](../f/freedesktop-icon-theme.md)
 
 ## Technical specification
 

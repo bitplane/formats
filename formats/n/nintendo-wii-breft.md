@@ -57,6 +57,7 @@ None recorded yet.
 
 ## Related formats
 
+- [Nintendo Wii BREFF](../n/nintendo-wii-breff.md): the effects that use these textures
 - [Nintendo Wii BRRES and TEX0](../n/nintendo-wii-brres.md): the archive for the textures of models
 - [Nintendo Wii TPL](../n/nintendo-wii-tpl.md): has the same kinds of pixels
 

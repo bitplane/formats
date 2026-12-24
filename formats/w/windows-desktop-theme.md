@@ -60,6 +60,7 @@ None recorded yet.
 ## Related formats
 
 - [ICO](../i/ico.md), [Windows Animated Cursor](../w/windows-animated-cursor.md): formats of the icons and pointers.
+- [Windows visual style (MSSTYLES)](../w/windows-visual-style.md): the pictures of windows and buttons
 - [Pocket PC Theme](../p/pocket-pc-theme.md)
 
 ## Technical specification

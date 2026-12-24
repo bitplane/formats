@@ -59,6 +59,7 @@ Firefox, and before it the Mozilla browser.
 
 ## Related formats
 
+- [Browser theme (extension)](../b/browser-extension-theme.md): the simpler kind that Firefox takes today
 - [PNG](../p/png.md)
 - [GIF](../g/gif.md)
 

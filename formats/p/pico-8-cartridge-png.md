@@ -61,6 +61,7 @@ None recorded yet.
 ## Related formats
 
 - [PNG](../p/png.md)
+- [PICO-8 cartridge (text)](../p/pico-8-cartridge-text.md)
 
 ## Technical specification
 

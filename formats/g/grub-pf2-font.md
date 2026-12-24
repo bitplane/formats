@@ -59,7 +59,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [GRUB theme](../g/grub-theme.md), which names these fonts
 
 ## Technical specification
 
