@@ -64,7 +64,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Related formats
 
-- `.oxs`: the open exchange format for cross stitch, which older projects hold
+- [Open Cross Stitch (OXS)](../o/open-cross-stitch.md): the open exchange format for cross stitch, which older projects hold
 - [Pattern Maker thread palette](../p/pattern-maker-palette.md), [Ursa thread palette](../u/ursa-thread-palette.md) and [XSPro thread palette](../x/xspro-thread-palette.md): lists of threads the program can take in
 
 ## Technical specification

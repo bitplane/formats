@@ -60,7 +60,7 @@ None recorded yet.
 ## Related formats
 
 - [PC Quilter path](../p/pc-quilter-path.md) and [XY quilting path](../x/xy-quilting-path.md): paths for other machines
-- `.qli`: the path of Statler machines, which can also hold arcs
+- [Statler QLI](../s/statler-qli.md): the path of Statler machines, which can also hold arcs
 
 ## Technical specification
 
@@ -82,7 +82,7 @@ pat-tools writes three digits after the point and cuts a curve into lines of at 
 ## Open questions and notes
 
 - Art and Stitch's list of changes says that this format can hold arcs, and that the program writes them. pat-tools knows no arcs, and no description of them was found. In G-code they are `G02` and `G03`; whether that is so here isn't known. A reader that skips lines it doesn't know would lose parts of the drawing.
-- PCStitch, [Saurer SHC](../s/saurer-shc-embroidery.md), DesignaKnit and [Jane Greenoff's program](../j/jane-greenoff-cross-stitch.md) have other `.pat` files, and so do [GIMP](../g/gimp-pattern.md), [CorelDRAW](../c/coreldraw.md) and [Paint Shop Pro](../p/paintshop-pro.md).
+- [PCStitch](../p/pcstitch-pattern.md), [Saurer SHC](../s/saurer-shc-embroidery.md), [DesignaKnit](../d/designaknit-stitch-pattern.md) and [Jane Greenoff's program](../j/jane-greenoff-cross-stitch.md) have other `.pat` files, and so do [GIMP](../g/gimp-pattern.md), [CorelDRAW](../c/coreldraw.md) and [Paint Shop Pro](../p/paintshop-pro.md).
 
 ## Sources
 

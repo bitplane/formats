@@ -57,7 +57,7 @@ None recorded yet.
 
 ## Related formats
 
-Grace's guide says the program can take in CMD, CQP, CSV, DXF, HQF, QDATA, QLI, SSD, TAP, TXT and XY.
+Grace's guide says the program can take in [CMD and CQP](../c/compuquilter-cqp.md), CSV, DXF, [HQF](../p/pro-stitcher-hqf.md), QDATA, [QLI](../s/statler-qli.md), [SSD](../s/side-saddle-ssd.md), TAP, TXT and XY.
 
 - [QDATA quilting file](../q/qdata-quilting-file.md)
 - [XY quilting path](../x/xy-quilting-path.md)

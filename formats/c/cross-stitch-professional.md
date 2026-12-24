@@ -63,6 +63,7 @@ None recorded yet.
 
 ## Related formats
 
+- [Open Cross Stitch (OXS)](../o/open-cross-stitch.md): the Platinum version writes it
 - [XSPro thread palette](../x/xspro-thread-palette.md): the lists of threads of the same program
 
 ## Technical specification

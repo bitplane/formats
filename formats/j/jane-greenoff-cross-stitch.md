@@ -96,7 +96,7 @@ XPat doesn't trust the place of the names, and searches for them after the chart
 
 ## Open questions and notes
 
-- PCStitch, [Saurer SHC](../s/saurer-shc-embroidery.md), Innova quilting machines and DesignaKnit have other `.pat` files, and so do [GIMP](../g/gimp-pattern.md) and [Paint Shop Pro](../p/paintshop-pro.md). The text at offset 4 sets this one apart.
+- [PCStitch](../p/pcstitch-pattern.md), [Saurer SHC](../s/saurer-shc-embroidery.md), [Innova quilting machines](../i/innova-autopilot-pat.md) and [DesignaKnit](../d/designaknit-stitch-pattern.md) have other `.pat` files, and so do [GIMP](../g/gimp-pattern.md) and [Paint Shop Pro](../p/paintshop-pro.md). The text at offset 4 sets this one apart.
 - When XPat makes a new file it puts its own mark, `XPat1`, at offset 256, and the place of the chart at 262 and 264. The old program doesn't write this.
 
 ## Sources

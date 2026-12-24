@@ -62,7 +62,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Statler QLI](../s/statler-qli.md), [IntelliQuilter](../i/intelliquilter-iqp.md) and [Pro-Stitcher HQF](../p/pro-stitcher-hqf.md): paths for machines that the program saves
 
 ## Technical specification
 

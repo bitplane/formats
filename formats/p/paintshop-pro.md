@@ -141,7 +141,7 @@ What the ArchiveTeam wiki says:
 
 - 1990 is the release of Paint Shop 1.0. The `.psp` format is later: its first published specification is version 3.0, for Paint Shop Pro 5.
 - The telegraphics.com.au copies of the specifications are gone; the archived ones still open.
-- Needlework programs have other `.pat` files, among them [Jane Greenoff's program](../j/jane-greenoff-cross-stitch.md), [Innova quilting machines](../i/innova-autopilot-pat.md) and [Saurer SHC](../s/saurer-shc-embroidery.md).
+- Needlework programs have other `.pat` files, among them [PCStitch](../p/pcstitch-pattern.md), [DesignaKnit](../d/designaknit-stitch-pattern.md), [Jane Greenoff's program](../j/jane-greenoff-cross-stitch.md), [Innova quilting machines](../i/innova-autopilot-pat.md) and [Saurer SHC](../s/saurer-shc-embroidery.md).
 
 ## Sources
 

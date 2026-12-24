@@ -56,7 +56,7 @@ None recorded yet.
 ## Related formats
 
 - [Grace Pattern File](../g/grace-pattern-file.md): what Grace's software makes of it
-- [Innova AutoPilot path](../i/innova-autopilot-pat.md) and [PC Quilter path](../p/pc-quilter-path.md): paths for other machines
+- [Statler QLI](../s/statler-qli.md), [Innova AutoPilot path](../i/innova-autopilot-pat.md) and [PC Quilter path](../p/pc-quilter-path.md): paths for other machines
 
 ## Technical specification
 

@@ -67,7 +67,7 @@ No description of the layout was found.
 
 ## Open questions and notes
 
-- `.pat` is the ending of many formats. Two more for needlework are [Jane Greenoff's program](../j/jane-greenoff-cross-stitch.md) and [Innova quilting machines](../i/innova-autopilot-pat.md).
+- `.pat` is the ending of many formats. Others for needlework are [PCStitch](../p/pcstitch-pattern.md), [DesignaKnit](../d/designaknit-stitch-pattern.md), [Jane Greenoff's program](../j/jane-greenoff-cross-stitch.md) and [Innova quilting machines](../i/innova-autopilot-pat.md).
 
 ## Sources
 

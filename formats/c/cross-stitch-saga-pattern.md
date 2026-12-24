@@ -63,7 +63,7 @@ None recorded yet.
 
 ## Related formats
 
-- `.oxs` and `.xsd`: charts of other programs that the app also reads
+- [Open Cross Stitch](../o/open-cross-stitch.md) and [Pattern Maker](../p/pattern-maker-xsd.md): charts of other programs that the app also reads
 - [Cross Stitch Paradise chart](../c/cross-stitch-paradise-dize.md): another one it reads
 
 ## Technical specification

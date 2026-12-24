@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Related formats
 
-- `.hqf`, `.hqv` and `.hqa`: others with a like name from the same programs. No pages here yet
+- [HQF, HQV and HQA](../p/pro-stitcher-hqf.md): others with a like name from the same programs
 
 ## Technical specification
 

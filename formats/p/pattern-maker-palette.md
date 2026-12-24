@@ -62,7 +62,7 @@ None recorded yet.
 
 ## Related formats
 
-- `.xsd`: the patterns of the same program. They hold their threads in the same records.
+- [Pattern Maker pattern](../p/pattern-maker-xsd.md): the charts of the same program. They hold their threads in the same records.
 - [XSPro thread palette](../x/xspro-thread-palette.md) and [Ursa thread palette](../u/ursa-thread-palette.md): the same kind of list for other programs
 
 ## Technical specification

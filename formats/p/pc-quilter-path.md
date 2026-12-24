@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Related formats
 
-- [Innova AutoPilot path](../i/innova-autopilot-pat.md) and [XY quilting path](../x/xy-quilting-path.md): paths for other machines
+- [Statler QLI](../s/statler-qli.md), [Innova AutoPilot path](../i/innova-autopilot-pat.md) and [XY quilting path](../x/xy-quilting-path.md): paths for other machines
 
 ## Technical specification
 

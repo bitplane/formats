@@ -170,7 +170,7 @@ Compressed formats, .CPX & .CDX are open/import only filters in versions of Core
 
 - Corel has not published the format, by [Wikipedia](https://en.wikipedia.org/wiki/CorelDRAW).
 - Pattern files (`.pat`) are CorelDRAW files too. For those only the preview was found to open.
-- Needlework programs have other `.pat` files, among them [Jane Greenoff's program](../j/jane-greenoff-cross-stitch.md), [Innova quilting machines](../i/innova-autopilot-pat.md) and [Saurer SHC](../s/saurer-shc-embroidery.md).
+- Needlework programs have other `.pat` files, among them [PCStitch](../p/pcstitch-pattern.md), [DesignaKnit](../d/designaknit-stitch-pattern.md), [Jane Greenoff's program](../j/jane-greenoff-cross-stitch.md), [Innova quilting machines](../i/innova-autopilot-pat.md) and [Saurer SHC](../s/saurer-shc-embroidery.md).
 
 ## Sources
 

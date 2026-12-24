@@ -62,7 +62,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [YARNS yarn curves](../y/yarns-yarn-curves.md)
 - Wavefront OBJ: where the way of writing comes from. No page here yet
-- [Knitout](https://textiles-lab.github.io/knitout/knitout.html): the open language it can be made from. No page here yet
+- [Knitout](../k/knitout.md): the open language it can be made from
 
 ## Technical specification
 

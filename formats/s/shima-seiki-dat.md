@@ -59,7 +59,7 @@ None recorded yet.
 
 ## Related formats
 
-- [Knitout](https://textiles-lab.github.io/knitout/knitout.html): the open language the tool works with. No page here yet
+- [Knitout](../k/knitout.md): the open language the tool works with
 - [Shima Knit Program (SKNP)](../s/shima-knit-program-sknp.md): another file with the maker's name
 
 ## Technical specification

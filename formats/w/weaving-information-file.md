@@ -47,8 +47,9 @@ The two drafts are proposals. The group behind them says nothing is decided and 
 
 | Program | What it does |
 |---|---|
-| [dtx_to_wif](https://github.com/r-owen/dtx_to_wif) (Python, MIT) | reads and writes WIF; reads DTX, TWA, WPO and WRK drafts |
+| [dtx_to_wif](https://github.com/r-owen/dtx_to_wif) (Python, MIT) | reads and writes WIF; reads [DTX](../f/fiberworks-dtx.md), [TWA](../t/tempoweave-draft.md), [WPO](../w/weavepoint-draft.md) and [WRK](../p/proweave-draft.md) drafts |
 | [PyWeaving](https://github.com/storborg/pyweaving) (Python) | reads and writes. No spacing or thickness, and it refuses a file with both a lift plan and a treadling |
+| [DrawBoy](https://github.com/MtnViewJohn/DrawBoy) (C++, BSD-2-Clause) | reads it and drives a loom |
 | [WeaveIt](https://www.weaveit.com/products.aspx) | its page says it supports WIF |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -70,7 +71,9 @@ None recorded yet.
 
 ## Related formats
 
-- DTX, WPO and WRK are drafts of other weaving programs. TempoWeave's `.twa` is a ZIP file with a WIF inside.
+- [Fiberworks DTX](../f/fiberworks-dtx.md), [WeavePoint WPO](../w/weavepoint-draft.md) and [ProWeave WRK](../p/proweave-draft.md) are drafts of other weaving programs.
+- [TempoWeave's TWA](../t/tempoweave-draft.md) is a ZIP file with a WIF inside.
+- [JC5](../j/jacquard-card-jc5.md) is for jacquard looms, which have no shafts.
 
 ## Technical specification
 

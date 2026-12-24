@@ -57,7 +57,8 @@ None recorded yet.
 
 ## Related formats
 
-`.arx` is the file of the sister program BERNINA Cross Stitch.
+- `.arx`: the file of the sister program BERNINA Cross Stitch
+- [Q-matic BQM](../b/bernina-q-matic-bqm.md): the path for BERNINA's quilting machines
 
 ## Technical specification
 

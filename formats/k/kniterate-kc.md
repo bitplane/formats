@@ -63,7 +63,7 @@ None recorded yet.
 
 ## Related formats
 
-- [Knitout](https://textiles-lab.github.io/knitout/knitout.html): the open language it can be made from. No page here yet
+- [Knitout](../k/knitout.md): the open language it can be made from
 
 ## Technical specification
 
