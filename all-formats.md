@@ -1,6 +1,6 @@
 # All formats
 
-2320 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+2321 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -294,7 +294,7 @@
 | 1987 | [MSX2 Dynamic Publisher (stamp, screen, font)](formats/m/msx2-dynamic-publisher.md) | stp pct fnt pap | raster | open tool |
 | ~1987 | [NEC PC-98 Z's Staff Kid98 (ZIM)](formats/n/nec-pc-98-z-s-staff-kid98.md) | zim | raster | open tool |
 | ~1987 | [NewTek DigiPaint data](formats/n/newtek-digipaint-data.md) | ntpd | document, catalogue or container | nothing found |
-| 1987-1991 | [NorthCAD-3D drawing](formats/n/northcad-3d-drawing.md) | n3d | vector, 3d | nothing found |
+| 1987-1991 | [NorthCAD-3D drawing](formats/n/northcad-3d-drawing.md) | n3d | 3D model or scene | nothing found |
 | ~1987 | [PC Handy Scanner / Image 72 font](formats/p/pc-handy-scanner-image-72-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
 | <=1987 | [PCR image](formats/p/pcr-image.md) | pcr | raster | nothing found |
 | ~1987 | [PDS](formats/p/pds.md) | img imq lbl pds | scientific or geospatial | open tool |
@@ -1291,6 +1291,7 @@
 | >=1997 | [Cloé picture](formats/c/clo-picture.md) | clo cloe | raster | closed program only |
 | ~1997 | [Corel Photo House](formats/c/corel-photo-house.md) | cps | raster | closed program only |
 | ~1997 | [Corel Wavelet](formats/c/corel-wavelet.md) | wi wvl | raster | closed program only |
+| <=1997 | [EAGLE schematic, board and library (binary)](formats/e/eagle-schematic-board-library.md) | sch brd lbr | vector | open tool |
 | <=1997 | [Ecchi image](formats/e/ecchi-image.md) | ecc | raster | closed program only |
 | ~1997 | [Elf GPH](formats/e/elf-gph.md) | gph | raster | open tool |
 | 1997 | [Empty Picture](formats/e/empty-picture.md) |  | raster | open tool |
@@ -2487,6 +2488,7 @@
 - Atari ST DEGAS Elite block: see [ILBM](formats/i/ilbm.md)
 - Auto Send Design: see [Melco Auto Send Design (ASD)](formats/m/melco-asd-embroidery.md)
 - AutoSketch ICN: see [AutoSketch icon library](formats/a/autosketch-icon-library.md)
+- Autodesk EAGLE: see [EAGLE schematic, board and library (binary)](formats/e/eagle-schematic-board-library.md)
 - Autodesk QuickCAD / SKETCH thumbnail: see [AutoSketch](formats/a/autosketch.md)
 - Avizo: see [Amira Mesh](formats/a/amira-mesh.md)
 - B3D: see [BodyPaint 3D](formats/b/bodypaint-3d.md)
@@ -2714,6 +2716,7 @@
 - CZ2: see [LucaSystem CZ picture](formats/p/prototype-cz.md)
 - CZ3: see [LucaSystem CZ picture](formats/p/prototype-cz.md)
 - CZ4: see [LucaSystem CZ picture](formats/p/prototype-cz.md)
+- CadSoft EAGLE: see [EAGLE schematic, board and library (binary)](formats/e/eagle-schematic-board-library.md)
 - CadStd: see [CadStd drawing](formats/c/cadstd-drawing.md)
 - Canon RAW 1.0: see [CIFF / CRW (Canon)](formats/c/ciff-crw.md)
 - Canon Raw v2: see [Canon RAW 2](formats/c/canon-raw-2.md)

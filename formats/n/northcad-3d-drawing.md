@@ -2,7 +2,7 @@
 id: northcad-3d-drawing
 name: "NorthCAD-3D drawing"
 also_known_as: []
-kinds: ["vector", "3d"]
+kinds: ["3D model or scene"]
 extensions: ["n3d"]
 mime_types: []
 platforms: ["DOS"]
