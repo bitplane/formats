@@ -49,6 +49,7 @@ A text form exists too: see [TTDDD (Textual Three-Dimensional Data Description)]
 | Program | What it does |
 |---|---|
 | Imagine-T3D-Importer | import script for Blender by wizardgsz. It reads names, positions, points, edges, faces, colours and a few surface values, and skips the rest. |
+| RayStorm | a ray tracer that began on the Amiga. Its module for these files, from 1996, reads the objects of Imagine 3.0 and 4.0. |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -58,6 +59,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [FORM TDDD, Imagine 3.0 object file format, by S. Kirvan, Impulse, May 1994](http://www.textfiles.com/programming/FORMATS/t3d_doc1.txt)
 - [The Turbo Silver text on Paul Bourke's site](https://paulbourke.net/dataformats/tddd/)
 - [Import script for Blender](https://github.com/wizardgsz/Imagine-T3D-Importer/blob/35c7917b1603040fb8bc827f8608d8f10ffd17ff/io_import_scene_tddd.py)
+- [RayStorm's reader, by Andreas Heumann and Mike Hesser](https://github.com/privatosan/RayStorm/blob/17e27259a8a1d6b2fcfa16886c6e4cdd81be8cfa/src/modules/tddd/tddd.cpp)
 - [Just Solve the File Format Problem: TDDD](http://fileformats.archiveteam.org/wiki/TDDD) and [Imagine Object File](http://fileformats.archiveteam.org/wiki/Imagine_Object_File)
 
 ## Samples
@@ -103,7 +105,7 @@ Points, edges and faces are counted from 0. A triangle names its edges, so a rea
 
 ## Open questions and notes
 
-- The Turbo Silver text gives 4 + 4 n bytes for `EDGE`, but describes a count of 2 bytes. The Imagine text says 2 + 4 n, and the importer reads it that way.
+- The Turbo Silver text gives 4 + 4 n bytes for `EDGE`, but describes a count of 2 bytes. The Imagine text says 2 + 4 n, and both readers take it that way.
 - The importer reads point numbers as signed. The documents have them as unsigned.
 - Objects from Imagine's "Forms" editor have no `PNTS` block. The document gives the control points in `FOR2` and calls the calculation proprietary.
 - The Turbo Silver text calls shape 3 illegal.
@@ -115,5 +117,6 @@ Points, edges and faces are counted from 0. A triangle names its edges, so a rea
 - [FORM TDDD, Imagine 3.0 object file format, by S. Kirvan, Impulse, May 1994](http://www.textfiles.com/programming/FORMATS/t3d_doc1.txt)
 - [The Turbo Silver text on Paul Bourke's site](https://paulbourke.net/dataformats/tddd/)
 - [Import script for Blender](https://github.com/wizardgsz/Imagine-T3D-Importer/blob/35c7917b1603040fb8bc827f8608d8f10ffd17ff/io_import_scene_tddd.py)
+- [RayStorm's reader, by Andreas Heumann and Mike Hesser](https://github.com/privatosan/RayStorm/blob/17e27259a8a1d6b2fcfa16886c6e4cdd81be8cfa/src/modules/tddd/tddd.cpp)
 - [Just Solve the File Format Problem: TDDD](http://fileformats.archiveteam.org/wiki/TDDD)
 - [Imagine Object File](http://fileformats.archiveteam.org/wiki/Imagine_Object_File)

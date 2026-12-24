@@ -53,6 +53,7 @@ There is no fixed signature, and the polygon list `OFF` is used far beyond Geomv
 | Program | What it does |
 |---|---|
 | Geomview | the original viewer, free, with source code |
+| jReality | free Java library for 3D pictures. Its reader takes `OFF`, `MESH`, `VECT`, `SPHERE`, `INST`, `LIST` and `TLIST` in text form. |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -61,6 +62,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [OOGL file formats, from the Geomview manual, October 1996](https://paulbourke.net/dataformats/oogl/)
 - [Geomview's readers for grids](https://github.com/geomview/geomview/blob/1d6759ec9771fbc6bdc71ec79b7a5a28711cd9fd/src/lib/gprim/mesh/meshload.c), [lines](https://github.com/geomview/geomview/blob/1d6759ec9771fbc6bdc71ec79b7a5a28711cd9fd/src/lib/gprim/vect/vectload.c), [Bezier patches](https://github.com/geomview/geomview/blob/1d6759ec9771fbc6bdc71ec79b7a5a28711cd9fd/src/lib/gprim/bezier/bezload.c), [quads](https://github.com/geomview/geomview/blob/1d6759ec9771fbc6bdc71ec79b7a5a28711cd9fd/src/lib/gprim/quad/quadload.c) and [skeletons](https://github.com/geomview/geomview/blob/1d6759ec9771fbc6bdc71ec79b7a5a28711cd9fd/src/lib/gprim/skel/skelload.c)
 - [Geomview's routines for numbers](https://github.com/geomview/geomview/blob/1d6759ec9771fbc6bdc71ec79b7a5a28711cd9fd/src/lib/oogl/util/futil.c)
+- [jReality's reader](https://github.com/sechel/jreality/blob/ed498d417804447c15398dc1f75b6bfc108804be/src-io/de/jreality/reader/ReaderOOGL.java)
 
 ## Samples
 
@@ -115,3 +117,4 @@ In `VECT`, a negative number of points marks a closed line. A line with 0 colour
 - [quads](https://github.com/geomview/geomview/blob/1d6759ec9771fbc6bdc71ec79b7a5a28711cd9fd/src/lib/gprim/quad/quadload.c)
 - [skeletons](https://github.com/geomview/geomview/blob/1d6759ec9771fbc6bdc71ec79b7a5a28711cd9fd/src/lib/gprim/skel/skelload.c)
 - [Geomview's routines for numbers](https://github.com/geomview/geomview/blob/1d6759ec9771fbc6bdc71ec79b7a5a28711cd9fd/src/lib/oogl/util/futil.c)
+- [jReality's reader](https://github.com/sechel/jreality/blob/ed498d417804447c15398dc1f75b6bfc108804be/src-io/de/jreality/reader/ReaderOOGL.java)

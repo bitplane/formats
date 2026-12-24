@@ -38,6 +38,7 @@ None recorded.
 |---|---|
 | AC3D | the program itself |
 | Assimp | open library |
+| Blender 2.49 | the script `ac3d_import.py` reads the files |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -46,6 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Inivis: AC3D file format, March 2003](https://www.inivis.com/ac3d/man/ac3dfileformat.html)
 - [The same text on Paul Bourke's site](https://paulbourke.net/dataformats/ac3d/)
 - [Assimp: reader, ACLoader.cpp](https://github.com/assimp/assimp/blob/b4af70c194cb7a8d35a3f32e8fe464c28e9a6809/code/AssetLib/AC/ACLoader.cpp)
+- [Blender 2.49: import script](https://github.com/blender/blender/blob/00f3356d5f4c1705829a959961e4812d7c9a7821/release/scripts/ac3d_import.py)
 - [Wikipedia: AC3D](https://en.wikipedia.org/wiki/AC3D)
 
 ## Samples
@@ -95,4 +97,5 @@ The lower four bits of the flags give the kind: 0 a polygon, 1 a closed line, 2 
 - [Inivis: AC3D file format, March 2003](https://www.inivis.com/ac3d/man/ac3dfileformat.html)
 - [The same text on Paul Bourke's site](https://paulbourke.net/dataformats/ac3d/)
 - [Assimp: reader, ACLoader.cpp](https://github.com/assimp/assimp/blob/b4af70c194cb7a8d35a3f32e8fe464c28e9a6809/code/AssetLib/AC/ACLoader.cpp)
+- [Blender 2.49: import script](https://github.com/blender/blender/blob/00f3356d5f4c1705829a959961e4812d7c9a7821/release/scripts/ac3d_import.py)
 - [Wikipedia: AC3D](https://en.wikipedia.org/wiki/AC3D)

@@ -1,0 +1,110 @@
+---
+id: common-layer-interface
+name: "Common Layer Interface (CLI)"
+also_known_as: ["CLI", "Common Layer Interface"]
+kinds: ["3D model or scene"]
+extensions: ["cli"]
+mime_types: []
+platforms: []
+developers: []
+first_released: ""
+date_basis: ""
+registry_ids:
+  just_solve: ""
+  pronom: []
+  wikidata: []
+  loc: []
+  dexvert: []
+opened_by: "closed program only"
+status: researched
+needs: ["developer", "samples", "first released"]
+---
+
+# Common Layer Interface (CLI)
+
+A format for 3D printing machines. A solid object is stored as a stack of flat layers, each with its outlines and the lines that fill them. European companies and institutes agreed on it in a research project on rapid prototyping, among them BIBA, BMW, Fiat, EOS and Mercedes-Benz.
+
+## How to recognise it
+
+Every file starts with a header in text, also when the rest is binary. The header begins with `$$HEADERSTART` and ends with `$$HEADEREND`. It contains `$$ASCII` or `$$BINARY`.
+
+## Versions and variants
+
+None recorded.
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| 3D Converter | the author of this closed program lists the format |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+## Documentation
+
+- [Common Layer Interface (CLI), version 2.0, a copy of the description](http://www.hmilch.net/downloads/cli_format.html)
+- [3D Converter: list of formats](http://3dconverter.synology.me/3doc/formats-f.htm)
+
+## Samples
+
+None recorded yet.
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+- [3D Systems SLC](../0-9/3d-systems-slc.md): layers for the machines of 3D Systems
+
+## Technical specification
+
+**Header.** A command starts with `$$`; its values follow after `/`, with commas between them.
+
+| Command | Meaning |
+|---|---|
+| `$$HEADERSTART` | start |
+| `$$BINARY` or `$$ASCII` | how the layers are stored |
+| `$$UNITS/u` | length of one unit in millimetres |
+| `$$VERSION/v` | version times 100: 200 is 2.00 |
+| `$$DATE/d` | day, month and year, two digits each |
+| `$$DIMENSION/x1,y1,z1,x2,y2,z2` | the box around the part |
+| `$$LAYERS/n` | number of layers |
+| `$$ALIGN` | binary data starts at multiples of 32 bits |
+| `$$LABEL/id,text` | name of the part with this number |
+| `$$USERDATA/uid,len,data` | anything a program wants to add |
+| `$$HEADEREND` | end |
+
+Comments stand between two `//`.
+
+**Layers as text.** The part stands between `$$GEOMETRYSTART` and `$$GEOMETRYEND`.
+
+| Command | Meaning |
+|---|---|
+| `$$LAYER/z` | a new layer; z is its upper side |
+| `$$POLYLINE/id,dir,n,x1,y1,...` | an outline with n points |
+| `$$HATCHES/id,n,x1,y1,x2,y2,...` | n separate lines, each with start and end |
+
+`dir` is 0 for a clockwise outline, which goes round a hole, 1 for a counter-clockwise one round the outside, and 2 for an open line. Layers follow each other upwards.
+
+**Layers in binary.** The data starts right after `$$HEADEREND`. Each command is a 16-bit number and the lowest byte comes first.
+
+| Number | Command | Values |
+|---|---|---|
+| 127 | layer, long | z as a float |
+| 128 | layer, short | z as a 16-bit whole number |
+| 129 | outline, short | id, dir, n and points, all 16 bits |
+| 130 | outline, long | id, dir and n as 32-bit whole numbers, points as floats |
+| 131 | hatches, short | id, n and points, all 16 bits |
+| 132 | hatches, long | id and n as 32-bit whole numbers, points as floats |
+
+All coordinates have to be multiplied by the units.
+
+## Open questions and notes
+
+The example in the description has the date 7 April 1993. The page itself has been on the web since September 1994. When the format was agreed isn't known.
+
+## Sources
+
+- [Common Layer Interface (CLI), version 2.0, a copy of the description](http://www.hmilch.net/downloads/cli_format.html)
+- [3D Converter: list of formats](http://3dconverter.synology.me/3doc/formats-f.htm)
