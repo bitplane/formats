@@ -1,7 +1,7 @@
 ---
 id: sinclair-ql-screen
 name: "Sinclair QL screen"
-also_known_as: []
+also_known_as: ["Eye-Q screen"]
 kinds: ["raster"]
 extensions: []
 mime_types: []
@@ -35,6 +35,10 @@ No signature. A full screen is 32,768 bytes long.
 | 4 | 512x256 | 4: black, red, green, white |
 | 8 | 256x256 | 8, and flashing |
 
+**Other sizes**: later screens and emulators have more pixels, and their copies are just as bare. Dilwyn Jones lists 512x384, 640x350, 640x480, 768x280, 768x384, 768x576, 800x600, 1024x512 and 1024x768 for mode 4. A line normally takes the width divided by 4 in bytes.
+
+**Eye-Q**, a drawing program sold by Digital Precision, saves full screens in the same way. It has two more kinds of file. Its compressed screens are not described anywhere we looked. A saved part of the screen keeps its size and place in the QL's own file header, not in the file: width, height, x and y as four words from offset 6 of that header. A copy on another system loses them.
+
 ## What opens it
 
 | Program | What it does |
@@ -48,6 +52,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Notes on the layout](https://github.com/javguerra/sinclair-ql-scr-viewer), in the viewer's README
+- [graphics.txt, in graphics.zip](https://www.sinclairql.net/djw/docs/formats/graphics.zip): QL screens, Eye-Q files and the files of other QL programs, by Dilwyn Jones
 
 ## Samples
 
@@ -59,7 +64,9 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [QL Image Processor compressed picture](../q/ql-image-processor.md): packed QL screens
+- [QL Page Designer page](../q/ql-page-designer.md): pages with the same pixels
+- [SMSQ/E sprite](../s/smsqe-sprite.md): pointers and icons
 
 ## Technical specification
 
@@ -74,7 +81,7 @@ What the ArchiveTeam wiki says:
 
 ## Open questions and notes
 
-None recorded yet.
+In mode 8, a set flash bit does not make its own pixel flash: it turns flashing on or off from that point to the end of the line.
 
 ## Sources
 
@@ -82,3 +89,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Sinclair_QL_screen), CC0
 - <https://github.com/javguerra/sinclair-ql-scr-viewer>
 - <https://soulsphere.org/hacks/ql/scripts/convert-image>
+- [graphics.txt, in graphics.zip](https://www.sinclairql.net/djw/docs/formats/graphics.zip)

@@ -1,9 +1,9 @@
 ---
 id: apac3-app
 name: "Apac3 APP"
-also_known_as: ["Any Point Any Color", "APAC"]
+also_known_as: ["Any Point Any Color", "APAC", "APACVIEW picture"]
 kinds: ["raster"]
-extensions: ["app", "aps"]
+extensions: ["app", "aps", "ils"]
 mime_types: []
 platforms: ["Atari 8-bit"]
 developers: []
@@ -46,6 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeApp`, `DecodeAps` and `SfdnStream`
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeIls`
 
 ## Samples
 
@@ -67,6 +68,8 @@ Unpacked, a row has 40 bytes with 80 values of 4 bits, the upper half first. Som
 
 - `.aps`: rows of colour and of brightness take turns, starting with colour.
 - `.app`: the first 7,680 bytes are 192 rows of brightness and 7,680 bytes from 8,192 on are 192 rows of colour. The first picture shows the even rows of brightness (from 0) on even lines, with the odd rows of colour on odd lines. The second shows the even rows of colour on even lines, with the odd rows of brightness on odd lines.
+
+`.ils` files are packed in the same way. RECOIL's list connects them with a program called APACVIEW. Unpacked they have 15,360 bytes and are read like `.app`, but the 192 rows of colour begin at 7,680 instead of 8,192.
 
 ## Open questions and notes
 

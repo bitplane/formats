@@ -1,7 +1,7 @@
 ---
 id: psion-pic
 name: "Psion PIC"
-also_known_as: []
+also_known_as: ["PocketBook PIC"]
 kinds: ["raster"]
 extensions: ["pic"]
 mime_types: []
@@ -35,6 +35,8 @@ Names other tools give it: `Psion Serie 3 bitmap`, `deark: psionpic`, `Psion Ser
 ## Versions and variants
 
 Only one version is known. The version number in the file is always `0`.
+
+- **PocketBook PIC.** [ChangeFSI](https://4corn.co.uk/archive/acornftp/riscos3/36/36DiscImage/Utilities/!ChangeFSI/ChangeFSI) for RISC OS reads files of Acorn's Pocket Book with the same layout. It takes a file with one bitmap as black and white from the first Pocket Book. A file with two bitmaps is from the Pocket Book II: both together give four shades. No bit set is white, only the bit of the first bitmap is light grey, only that of the second is dark grey, and both are black.
 
 ## What opens it
 

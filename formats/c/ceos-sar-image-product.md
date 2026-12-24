@@ -1,7 +1,7 @@
 ---
 id: ceos-sar-image-product
 name: "CEOS SAR / image product"
-also_known_as: []
+also_known_as: ["LGSOWG"]
 kinds: ["scientific or geospatial"]
 extensions: ["dat"]
 mime_types: []
@@ -30,7 +30,12 @@ Not found. A product is a set of files; the picture is in one of them, and the o
 
 ## Versions and variants
 
-No list of versions was found. Each agency has its own variant.
+On compact discs the files of a product keep the parts of the older tapes: volume directory, leader, image, trailer and null volume. The names differ between agencies. These come from [CATALYST's help](https://catalyst.earth/catalyst-system-files/professional-help/references/gdb_r/gdb3N234.html), which calls the tape format LGSOWG:
+- Spot Image and Radarsat: `VOLD_01.DAT`, `LEAD_01.DAT`, `IMAG_01.DAT`, `TRAI_01.DAT`, `NULL_01.DAT`
+- ESA: `lea_01.001`, `dat_01.001`, `tra_01.001`, with one set for each band
+- Canada Centre for Remote Sensing: one name with the endings `.vol`, `.ldr`, `.img`, `.trl` and `.nul`
+
+ORBIMAGE sold SeaWiFS pictures of the ocean in a [changed CEOS form](https://catalyst.earth/catalyst-system-files/professional-help/references/gdb_r/gdb3N276.html): the files `annotation`, `image`, `leader`, `null_dvf` and `vdf`, with 8 or 9 bands of 16-bit unsigned numbers.
 
 ## What opens it
 
@@ -38,6 +43,7 @@ No list of versions was found. Each agency has its own variant.
 |---|---|
 | GDAL, driver CEOS | reads pictures from Spot Image with 8 bits; no position data |
 | GDAL, driver SAR_CEOS | reads radar pictures from Radarsat, JERS-1, ERS and PALSAR, with position data; other products may fail |
+| [CATALYST and PCI Geomatica](https://catalyst.earth/catalyst-system-files/professional-help/references/gdb_r/gdb3N234.html) | read the picture on LGSOWG discs, and [SeaWiFS](https://catalyst.earth/catalyst-system-files/professional-help/references/gdb_r/gdb3N276.html) products of levels 1B and 2A |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 

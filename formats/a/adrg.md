@@ -63,6 +63,7 @@ None recorded yet.
 ## Related formats
 
 - [CADRG](../c/cadrg.md): the compressed format that replaced it
+- ADRI (Arc Digitized Raster Image) is a related product of the Defense Mapping Agency that holds pictures instead of scanned maps. [CATALYST's help](https://catalyst.earth/catalyst-system-files/professional-help/references/gdb_r/gdb3N130.html) describes a set of three files, for example `n32e049_ir.info` (the header, as text), `.ovr` (a small overview) and `.pan` (the full picture). There is one band, not compressed, on a grid of latitude and longitude. The help assumes the datum WGS84, because the header does not name one. No layout of the header was found. The Library of Congress names the specification [MIL-A-89027](https://www.loc.gov/preservation/digital/formats/fdd/fdd000298.shtml).
 
 ## Technical specification
 

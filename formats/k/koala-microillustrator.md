@@ -3,7 +3,7 @@ id: koala-microillustrator
 name: "Koala MicroIllustrator"
 also_known_as: ["Micro Illustrator"]
 kinds: ["raster"]
-extensions: ["pic"]
+extensions: ["pic", "pix"]
 mime_types: []
 platforms: ["Atari 8-bit"]
 developers: ["Koala Technologies", "Island Graphics"]
@@ -45,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-No document was found. The layout comes from RECOIL's source.
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeAtari8Pix`
 
 ## Samples
 
@@ -77,6 +77,8 @@ Offsets as RECOIL uses them:
 Packed data is a list of runs. A byte below 128 is a count, followed by the value to repeat. From 128 up, the low seven bits count bytes to copy. If the count is zero, the next two bytes hold a bigger count, high byte first. Nothing is added to the counts.
 
 With packing 1 the bytes go down the 40 columns one by one. In each column first come rows 0, 2, 4 and so on, then rows 1, 3, 5. With packing 2 they go along the rows.
+
+A `.pix` file can hold the same picture behind 4 more bytes: `1B 4D`, then the length of the rest of the file as 2 bytes, low byte first. The Koala picture, with its own signature, starts at offset 4. RECOIL reads such files; the program they come from is not known.
 
 ## Open questions and notes
 

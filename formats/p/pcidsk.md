@@ -57,6 +57,7 @@ None recorded yet.
 ## Related formats
 
 - [PCI .aux labelled raw](../p/pci-aux-labelled-raw.md): the same company's label for plain raster files
+- UNIDSK is the format that PCIDSK replaced. A variant, UNIDSK-VMS (`.uni`), was used by the Canada Centre for Remote Sensing. It holds 8 or 16 bits per pixel, line by line or band by band. CATALYST still [reads and updates it](https://catalyst.earth/catalyst-system-files/professional-help/references/gdb_r/gdb3N293.html). Its layout was not found.
 
 ## Technical specification
 
