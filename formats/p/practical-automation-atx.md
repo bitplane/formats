@@ -1,0 +1,84 @@
+---
+id: practical-automation-atx
+name: "Practical Automation ATX and ITK printer raster"
+also_known_as: ["ATX-23", "ATX-24", "ATX-38", "ITK-24i", "ITK-38"]
+kinds: ["raster image"]
+extensions: []
+mime_types: []
+platforms: ["Practical Automation ticket and label printers"]
+developers: ["Practical Automation"]
+first_released: "unknown"
+date_basis: "no source"
+registry_ids:
+  just_solve: ""
+  pronom: []
+  wikidata: []
+  loc: []
+  dexvert: []
+opened_by: "nothing found"
+status: researched
+needs: ["date", "samples", "documentation", "software that opens it", "second reader"]
+---
+
+# Practical Automation ATX and ITK printer raster
+
+Print data of the ATX label printers and ITK kiosk printers from Practical Automation. The file is the list of commands that the printer gets: rows of black and white dots, plain or packed.
+
+## How to recognise it
+
+There is no fixed signature. `ESC f` with 2 bytes, the length of the page, is the first command.
+
+## Versions and variants
+
+| Printer | Dots per inch | Dots in a row |
+|---|---|---|
+| ATX-23, ITK-24i | 203 | 576 |
+| ATX-24 | 203 | 832 |
+| ATX-38, ITK-38 | 300 | 2,400 |
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| No program that shows the data was found. [Ghostscript](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/devices/gdevatx.c) | writes it (devices `atx23`, `atx24`, `atx38`, `itk24i` and `itk38`) |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+## Documentation
+
+- [gdevatx.c](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/devices/gdevatx.c): the driver
+
+## Samples
+
+None recorded yet.
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+- [CoStar and Dymo LabelWriter raster](../c/costar-labelwriter.md): another label printer
+
+## Technical specification
+
+From Ghostscript's driver. No second reader was found. Numbers of 2 bytes have the low byte first.
+
+| Command | Meaning |
+|---|---|
+| `ESC f` + 2 bytes | page length in 1/100 inch, at least 300 |
+| `ESC L` + 2 bytes | go down; the number is the count of empty rows plus 1 |
+| `ESC d` + 2 bytes | one plain row; the number of bytes, then the bytes |
+| `ESC x` + 1 byte | one packed row; the number of 2-byte words, then the data |
+| `ESC e` | end of the page |
+
+**Packed rows** have two kinds of code. A byte of 81 to FF (hex) is 80 plus *n*, and the next byte stands 2 × *n* times. A byte of 7F is followed by a byte *n* and 2 × *n* bytes that are copied. The highest bit of a byte is the left dot.
+
+## Open questions and notes
+
+None recorded yet.
+
+## Sources
+
+- Date: no source
+- [gdevatx.c](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/devices/gdevatx.c)

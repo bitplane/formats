@@ -40,6 +40,8 @@ Many files begin with the printer reset, `1B 45` (Escape, E). Others begin with 
 | 5c | 1992 | colour | same |
 | 6 | about 1995 | LaserJet 5; includes a separate language, see [PCL XL](../p/pcl-xl-raster.md) | same |
 
+The Océ 9050, a wide printer with 400 dpi, gets PCL rows inside an [HP-GL/2](../h/hp-gl.md) plot: `ESC %1B`, `BPIN;`, `ESC %1A`, then the rows, and at the end `ESC %1B` and `PUSP0PG;`. By a note in Ghostscript's driver it knows compression 2 but not the commands that skip empty rows, so each empty row is sent as `ESC *bW`.
+
 ## What opens it
 
 | Program | What it does |
@@ -55,6 +57,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - Description: <https://en.wikipedia.org/wiki/Printer_Command_Language>
 - [PCL 5 Printer Language Technical Reference Manual](https://developers.hp.com/sites/default/files/PCL_5_Printer_Language_Technical_Reference_Manual.pdf), Hewlett-Packard; raster graphics are in chapter 15
 - [Netpbm: `pbmtolj.c`](https://github.com/jwilk-mirrors/netpbm/blob/d19b6511bec0b9f714f0397350cfecb8df115135/converter/pbm/pbmtolj.c): a small writer of PCL pictures, in an unofficial mirror of Netpbm
+- [gdevdjet.c](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/devices/gdevdjet.c): Ghostscript's PCL drivers, with the device `oce9050`
 
 ## Samples
 
@@ -99,3 +102,4 @@ None recorded yet.
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (HP Printer Command Language)
 - [ImageMagick: `config/delegates.xml.in`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/config/delegates.xml.in#L92)
 - [Netpbm: `pbmtolj.c`](https://github.com/jwilk-mirrors/netpbm/blob/d19b6511bec0b9f714f0397350cfecb8df115135/converter/pbm/pbmtolj.c)
+- [gdevdjet.c](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/devices/gdevdjet.c)

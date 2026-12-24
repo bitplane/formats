@@ -38,12 +38,15 @@ A stream for LIPS II or later made by Ghostscript starts a job with the byte 90 
 
 These years and printers are from the site Undocumented Printing.
 
+The LBP-310 and LBP-320 have an "image mode" that Ghostscript uses to print at 600 dpi. Its notes say that LIPS III does not reach this resolution on them.
+
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | Canon printers of that time | print the data |
 | [Ghostscript](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/contrib/lips4/gdevl4r.c) (C) | writes it (devices `lbp8`, `lips3`, `lips2p`, `lips4` and others); does not read it |
+| [Ghostscript](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/contrib/japanese/gdevlbp3.c) (C) | writes it for the LBP-310 and LBP-320 (devices `lbp310` and `lbp320`) |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -56,6 +59,7 @@ None found from Canon. Undocumented Printing names Japanese reference manuals on
 - [Ghostscript](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/contrib/lips4/gdevl4r.c): `contrib/lips4/gdevl4r.c`, source of a writer
 - [Ghostscript](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/contrib/lips4/gdevlips.c): `contrib/lips4/gdevlips.c`, the ways to pack a bitmap
 - [Ghostscript](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/devices/gdevlbp8.c): `devices/gdevlbp8.c`, a writer for the LBP-8II and LIPS III
+- [gdevlbp3.c](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/contrib/japanese/gdevlbp3.c): `contrib/japanese/gdevlbp3.c`, a writer for the image mode of the LBP-310 and LBP-320; notes in Japanese in [gdevlbp3.txt](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/contrib/japanese/doc/gdevlbp3.txt)
 
 ## Samples
 
@@ -96,6 +100,8 @@ A command starts with CSI, which is the byte 9B (hex) or the two bytes 1B 5B (`E
 
 **LIPS IVc**: `CSI bytes;width;dpi;12;height;;bits;colour;;1.r`. *Width* is the number of dots, *bits* the bits for each colour, and *colour* is 0 for one colour and 10 for three. Each row is stored as its difference from the row above it; the first row is compared with zeros. A row starts with the length of its data: bytes are added up until one is less than 255. A length of 0 means the same row again. The byte 01 starts a row of zeros and is followed by a count of more such rows. The data has groups of a command byte and new bytes. The top 3 bits of the command are the number of new bytes minus 1, and the low 5 bits are the bytes to skip. When the low bits are 31, more skip bytes follow until one is less than 255.
 
+**Image mode of the LBP-310 and LBP-320.** The page is one bitmap in the form `CSI 1;width;dpi;11;height;.r`, with `.&r` instead of `.r` on the LBP-320. *Width* is in units of 16 dots. Method 11, PackBits, runs over the whole bitmap, and the bits of every byte are in reverse order here. Behind the command the driver writes the byte 80 (hex), the size of the data in digits and four bytes 80 before the form feed.
+
 ## Open questions and notes
 
 - The driver writes the count after 01 one lower than the rows it stands for once there are two or more, so its exact meaning should be checked with Canon's manual.
@@ -108,3 +114,5 @@ A command starts with CSI, which is the byte 9B (hex) or the two bytes 1B 5B (`E
 - [Ghostscript](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/contrib/lips4/gdevl4r.c)
 - [Ghostscript](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/contrib/lips4/gdevlips.c)
 - [Ghostscript](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/devices/gdevlbp8.c)
+- [gdevlbp3.c](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/contrib/japanese/gdevlbp3.c)
+- [gdevlbp3.txt](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/contrib/japanese/doc/gdevlbp3.txt)

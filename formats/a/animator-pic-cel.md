@@ -77,6 +77,7 @@ None recorded yet.
 
 - [Animator Pro PIC](../a/animator-pro-pic.md) - Successor
 - [FLIC](https://fileformats.archiveteam.org/wiki/FLIC) - The main format used by Animator
+- [Chasm: The Rift sprites and floor tiles](../c/chasm-the-rift.md): a game whose `.cel` pictures have this layout. Its colour 255 is transparent
 
 ## Technical specification
 
