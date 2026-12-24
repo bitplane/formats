@@ -45,7 +45,7 @@ There is no signature. Go by the names of the files and by the unpacked sizes be
 
 | Program | What it does |
 |---|---|
-| [re-micro-machines](https://github.com/VorticonCmdr/re-micro-machines) (a remake for the browser, made with the help of AI) | reads the files; its viewer and editor show them |
+| [re-micro-machines](https://github.com/VorticonCmdr/re-micro-machines) (a remake for the browser, made with the help of AI: its commits name Claude as co-author) | reads the files; its viewer and editor show them |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 

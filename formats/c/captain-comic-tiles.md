@@ -44,7 +44,7 @@ The `.shp` files have nothing to do with those of [Westwood's games](../w/westwo
 | Program | What it does |
 |---|---|
 | [libgamegraphics](https://github.com/Malvineous/libgamegraphics) (open source; used by Camoto) | reads and writes the tiles of both games and the sprites of the first |
-| [CaptainComic](https://github.com/dwolp/CaptainComic) (open source, Windows) | a new version of the first game; reads its tiles and sprites |
+| [CaptainComic](https://github.com/dwolp/CaptainComic) (open source, Windows, made with the help of AI: its commits name Claude as co-author) | a new version of the first game; reads its tiles and sprites |
 
 The first game itself was shareware that could be played to the end.
 

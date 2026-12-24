@@ -42,7 +42,7 @@ There is no signature. Unpacked with PKWARE's method, a picture is 32,034 bytes 
 
 | Program | What it does |
 |---|---|
-| [re-gods](https://github.com/VorticonCmdr/re-gods) (a remake for the browser, made with the help of AI) | shows the pictures and saves them as PNG |
+| [re-gods](https://github.com/VorticonCmdr/re-gods) (a remake for the browser, made with the help of AI: its commits name Claude as co-author) | shows the pictures and saves them as PNG |
 
 After PKWARE's packing is taken off, any program that opens [DEGAS](../d/degas-image.md) pictures should do.
 

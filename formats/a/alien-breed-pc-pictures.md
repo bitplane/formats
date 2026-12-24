@@ -48,7 +48,7 @@ The Amiga game uses other formats.
 |---|---|
 | [re-alienbreed](https://github.com/VorticonCmdr/re-alienbreed) (open source, runs in a web browser) | shows and exports the pictures, and plays the game; needs the files of the original |
 
-The project has a file of instructions for an AI coding tool, so some or all of it was probably written by one. Its author's notes say that all 47 picture files of the game were read with it.
+The tool was made with the help of AI: its commits name Claude as co-author. Its author's notes say that all 47 picture files of the game were read with it.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 

@@ -37,7 +37,7 @@ None found.
 | Program | What it does |
 |---|---|
 | [Game Extractor](https://github.com/wattostudios/GameExtractor) (open source) | shows them, if it finds the palette in the same archive |
-| [rrt2-decomp](https://github.com/pedryvo/rrt2-decomp) (open source) | a remake of the game that reads its pictures; has a tool, `rt2-sprite`, for them |
+| [rrt2-decomp](https://github.com/pedryvo/rrt2-decomp) (open source, made with the help of AI: its commits name Claude as co-author) | a remake of the game that reads its pictures; has a tool, `rt2-sprite`, for them |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 

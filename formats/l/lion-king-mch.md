@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "open tool"
+opened_by: "AI-written decoder only"
 status: researched
 needs: ["date", "samples"]
 ---
@@ -36,7 +36,7 @@ None recorded.
 
 | Program | What it does |
 |---|---|
-| [LionKing](https://github.com/recone83/LionKing) (a new engine that plays the first levels) | loads and draws all pictures of the files |
+| [LionKing](https://github.com/recone83/LionKing) (a new engine that plays the first levels, made with the help of AI: its commits name Copilot as co-author) | loads and draws all pictures of the files |
 
 The ModdingWiki lists Camoto for this format, but says that it can neither view nor change the files.
 

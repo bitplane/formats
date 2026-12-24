@@ -44,7 +44,7 @@ The first byte is the version, from 0 to 6, and the next three are `33 AA FF`. B
 |---|---|
 | [KiCad](https://www.kicad.org/) (development source) | imports boards and macros |
 | [xlay](https://github.com/sergey-raevskiy/xlay) (open source) | reads version 6 boards; a page in the project shows them in a browser |
-| [lay6-viewer](https://github.com/musawirali/lay6-viewer) and [lay6.js](https://github.com/MVRer/lay6.js) (open source) | show version 6 boards in a browser |
+| [lay6-viewer](https://github.com/musawirali/lay6-viewer) (one of its three commits names Claude as co-author) and [lay6.js](https://github.com/MVRer/lay6.js) (open source) | show version 6 boards in a browser |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 

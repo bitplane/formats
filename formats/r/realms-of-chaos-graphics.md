@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "open tool"
+opened_by: "AI-written decoder only"
 status: researched
 needs: ["date", "samples"]
 ---
@@ -42,7 +42,7 @@ No signature. A `.spr` file starts with its own name. The size of a `.bg` file i
 
 | Program | What it does |
 |---|---|
-| [realms-of-chaos-sdl](https://github.com/musicman3569/realms-of-chaos-sdl) (the game rebuilt for today's systems) | draws all of them. Its script `extract_gfx.py` saves them as PNG |
+| [realms-of-chaos-sdl](https://github.com/musicman3569/realms-of-chaos-sdl) (the game rebuilt for today's systems, made with the help of AI: its commits name Claude as co-author) | draws all of them. Its script `extract_gfx.py` saves them as PNG |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 

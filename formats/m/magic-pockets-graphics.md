@@ -46,7 +46,7 @@ The graphics of the DOS version of Magic Pockets, a platform game by The Bitmap 
 
 | Program | What it does |
 |---|---|
-| [re-magicpockets](https://github.com/VorticonCmdr/re-magicpockets) (a remake for the browser, made with the help of AI) | reads all of these except the last two |
+| [re-magicpockets](https://github.com/VorticonCmdr/re-magicpockets) (a remake for the browser, made with the help of AI: its commits name Claude as co-author) | reads all of these except the last two |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 

@@ -48,7 +48,7 @@ Deathtrack also has ten `.map` files, one for each city, with the skyline behind
 |---|---|
 | [ScummVM](https://www.scummvm.org/) (open source) | shows the pictures of the games it can play, every kind above except Deathtrack's skylines. It names the screens of the Amiga versions but doesn't read them yet |
 | [Engie File Converter](https://github.com/Nyerguds/EngieFileConverter) (open source, Windows) | reads both kinds, except `VQT:`; writes several of them |
-| [re-deathtrack](https://github.com/VorticonCmdr/re-deathtrack) (open source, browser) | reads Deathtrack's bitmaps, screens and skylines. Its history shows that an AI program helped to write it |
+| [re-deathtrack](https://github.com/VorticonCmdr/re-deathtrack) (open source, browser) | reads Deathtrack's bitmaps, screens and skylines. It was made with the help of AI: its commits name Claude as co-author |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 

@@ -46,7 +46,7 @@ No signature. The names are fixed: `CASTLE.4`, `CASTLE.16`, `NIF.BIN`, and for t
 | Program | What it does |
 |---|---|
 | [ScummVM](https://www.scummvm.org/) | draws the CGA and EGA files when it runs the game |
-| [u1-cht](https://github.com/wicanr2/u1-cht) | has a script that turns the Tandy tiles into PNG |
+| [u1-cht](https://github.com/wicanr2/u1-cht) (open source, made with the help of AI: its commits name Claude as co-author) | has a script that turns the Tandy tiles into PNG |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
