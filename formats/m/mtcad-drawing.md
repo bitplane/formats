@@ -1,0 +1,142 @@
+---
+id: mtcad-drawing
+name: "MTcad drawing"
+also_known_as: []
+kinds: ["vector"]
+extensions: ["dra", "par"]
+mime_types: []
+platforms: ["Windows"]
+developers: []
+first_released: ""
+date_basis: ""
+registry_ids:
+  just_solve: ""
+  pronom: []
+  wikidata: []
+  loc: []
+  dexvert: []
+opened_by: "closed program only"
+status: researched
+needs: ["date", "developer"]
+---
+
+# MTcad drawing
+
+Flat drawings from MTcad, a Japanese shareware CAD program for Windows. `.DRA` is a drawing and `.PAR` a part to place in other drawings. Both have the same layout: a header, then records of 27 bytes.
+
+## How to recognise it
+
+The first byte is 5, the version of the format. The second is 0 to 3 and says which blocks come before the records:
+
+| Second byte | Small picture | Layer names | Records begin at |
+|---|---|---|---|
+| 0 | no | no | 0x400 |
+| 1 | no | yes | 0x1D80 |
+| 2 | yes | no | 0x1786 |
+| 3 | yes | yes | 0x3106 |
+
+From there to the end, the size of the file is a multiple of 27.
+
+## Versions and variants
+
+Files from before MTcad 2.1 begin with 4. The manual gives their header, but not their records. No sample was seen.
+
+## What opens it
+
+MTcad. No open reader was found.
+
+## Documentation
+
+The manual that comes with MTcad (`MTCW.TXT`, in Japanese) lists the C structures of the file in its fifth appendix.
+
+## Samples
+
+- 85 drawings that illustrate the manual, and 24 more examples and parts, in [MTcad 2.22](https://discmaster.textfiles.com/search?q=mtcw222) on DiscMaster
+
+## Original software
+
+- [MTcad 2.22](https://discmaster.textfiles.com/search?q=mtcw222) on DiscMaster
+- The history in the manual begins with Xcad 0.70 for the PC-98 in August 1992. It became MTcad 1.0 for Windows 3.1 in October 1995. The format of Xcad was not seen. That Xcad has nothing to do with X-CAD for the Amiga.
+
+## Related formats
+
+None known.
+
+## Technical specification
+
+The names of the fields are from the manual, and the layout was checked against the samples: all 109 files divide into whole records, 36,619 objects in all, and the eight that were drawn look right. The program was not run or taken apart.
+
+Numbers are little-endian. Coordinates are i32, with y going up. Text is Shift JIS.
+
+### Header
+
+| Offset | Type | Contents |
+|---|---|---|
+| 0 | u8 | version, 5 |
+| 1 | u8 | bit 0: layer names follow, bit 1: a small picture follows |
+| 2 | 40 bytes | comment |
+| 42 | 3 u8, u16 | colour, line type, layer and group for new objects |
+| 47 | 32 bytes | one bit for each of the 256 layers: shown |
+| 79 | 32 bytes | the same: locked |
+| 111 | 32 bytes | the same: points on it can be picked |
+| 143 | 4 i32 | part of the drawing on the screen: smallest x and y, largest x and y |
+| 159 | i32 | scale, the 100 of 1:100 |
+| 163 | u8 | unit: mm, cm or m |
+| 164 | u8 | precision, the size of one step of the coordinates |
+| 165 | u8 | size of the drawing in bits 0 to 3 and of the print in bits 4 to 6: 0 to 4 for A0 to A4, 5 for B4, 6 for B5. Bit 7: upright |
+| 166 | 15 bytes | settings for dimensions |
+| 181 | 8 × 29 bytes | drawings to show under this one: 19 bytes of name, u8 shown, u8 can be picked, 2 i32 offset |
+
+The rest up to 0x400 is free. Unused parts of a name can hold scraps of an older one.
+
+The small picture is a whole BMP file of 112 × 84 pixels in 16 colours, in a block of 4,998 bytes.
+
+The layer block has 6,528 bytes: 256 names of 19 bytes; 32 bytes that say which groups of layers are in use; for each of 32 groups, 32 bytes with a bit for each layer; and 32 names of 19 bytes for the groups. So a layer can be in several groups.
+
+### Records
+
+| Offset | Type | Contents |
+|---|---|---|
+| 0 | u8 | kind: 0 line, 1 circle or arc, 2 text and others, 3 goes with the record before |
+| 1 | 5 i32 | depends on the kind |
+| 21 | u8 | colour |
+| 22 | u8 | line type: 0 solid, 1 dotted, 2 dashed, 3 chain, 4 chain with two dots. In texts it can be a scrap with no meaning |
+| 23 | u8 | layer |
+| 24 | u16 | group |
+| 26 | u8 | 1 if deleted. It is 0 in all samples |
+
+- A line has x1, y1, x2, y2. The last number is not used.
+- A circle or arc has the centre, the radius, and the start and end in millionths of a degree. A full circle goes from 0 to 360,000,000.
+- Curves, ellipses, hatching and dimensions are stored as lines, arcs and texts.
+
+A record of kind 2 has x, y, two sizes and the angle. In text, the first size is the width of a letter and the second the height. At least two records of kind 3 follow. The first says what the object is:
+
+| Offset | Type | Contents |
+|---|---|---|
+| 1 | i32 | space between letters |
+| 5 | u16 | number of characters |
+| 7 | u8 | bits 0 to 3: which point of the box is at x and y, from 0 to 8, in the order bottom, middle, top, first at the left, then in the middle, then at the right. Bits 4 and 5: 1 for text that runs downwards |
+| 8 | u8 | font |
+| 9 | u8 | 0 text, 1 copy of a group, 2 linked drawing, 3 linked text file, 4 bitmap |
+| 10 | 2 i32 | width and height of the whole object |
+| 18 | u16 | number of lines |
+
+**Text** follows as u16, 13 in each record, up to the number of characters. A Japanese character has its first byte in the high half. The text `%TSTMP%` stands for the time of printing.
+
+**A copy** shows a group of the same drawing in another place. Its second record holds the u16 number of the group, an i32 with the number of the group's first record, and two i32 with the distance from the original. In all 199 copies in the samples, the group is there, its first record has that number, and its box moved by that distance has its corner at x and y. A copy follows the original when that is changed.
+
+**A linked drawing** has the name of the file as its text, without `.DRA`, and the angle from the record of kind 2. The drawing is found and shown again each time. Linked drawings can hold linked drawings, down to the second level. In the samples the width and height are those of the linked drawing itself, so none of them is scaled.
+
+**A linked text file** has one more record of kind 3 before the name: an i32 distance between lines, a u16 number of letters in a line, and a u8 width of a tab. The number of lines is the most it will show.
+
+No bitmap is in the samples.
+
+## Open questions and notes
+
+- How a linked drawing holds its scale. It could be the width and height
+- The colours that belong to the numbers
+
+## Sources
+
+- Manual of MTcad 2.22, 1997, on DiscMaster
+- Layout: checked for this page against the samples on DiscMaster, December 2026
