@@ -36,14 +36,14 @@ The versions for Amiga, Macintosh and other machines use other formats, compared
 
 | Program | What it does |
 |---|---|
-| [ScummVM](https://www.scummvm.org/) | plays the DOS version from its original files; reads `PIC`, `NSP`, `OBT` and `PAL` |
+| [ScummVM](https://www.scummvm.org/) | plays the DOS version from its original files; reads all these kinds |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
 - [Dark Seed platform comparison](https://gribbet.neocities.org/darkseed/platforms/index.html): a study of the files in all versions of the game, with the DOS formats and the changes between versions
-- ScummVM: [`pic.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/darkseed/pic.cpp), [`nsp.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/darkseed/nsp.cpp) and [`pal.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/darkseed/pal.cpp)
+- ScummVM: [`pic.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/darkseed/pic.cpp), [`nsp.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/darkseed/nsp.cpp), [`img.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/darkseed/img.cpp), [`anm.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/darkseed/anm.cpp) and [`pal.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/darkseed/pal.cpp)
 
 ## Samples
 
@@ -68,17 +68,35 @@ None known.
 
 Runs go on over the end of a row. ScummVM takes the high half of each byte first. The platform comparison says that the low half comes first. ScummVM draws the game with its reading.
 
-**NSP.** 96 pairs of bytes, width and height. Then the 96 pictures, 4 bits a pixel, high half first, not packed. A row has an even number of pixels, so an odd width is followed by one unused pixel. An empty picture is 1 × 1 and takes one byte, 0xFF.
+**NSP.** 96 pairs of bytes, width and height. Then the 96 pictures, 4 bits a pixel, high half first, not packed. A row has an even number of pixels, so an odd width is followed by one unused pixel. An empty picture is 1 × 1 and takes one byte, 0xFF. Colour 15 is clear.
 
-**OBT.** Goes with the `NSP` of the same name and holds 20 animations: a byte for the number of steps, then 20 steps of 8 bytes. A step has 3 bytes for the movement in x (one for the direction, two for the distance), 3 bytes for y in the same way, a byte for the picture and one for the time. Four files are shorter.
+**OBT.** Goes with the `NSP` of the same name and holds 20 animations: a byte for the number of steps, then 20 steps of 8 bytes. A step has 3 bytes for the movement in x (one for the direction, where anything but 0 means a negative one, and two for the distance, little-endian, in hundredths of a pixel), 3 bytes for y in the same way, a byte for the picture and one for the time. Four files are shorter.
 
 **PAL.** Red, green and blue, one byte each with values from 0 to 63. 16 colours in the game; a few files with 256 aren't used.
 
-**IMG.** Only partly described: a 16-bit size of the unpacked data, little-endian, then data packed in runs of bytes. After unpacking, height and bytes a row (16 bits each) and a byte for the mode come first. The rules of the packing and the order of the pixels aren't given.
+**IMG.** A 16-bit size of the unpacked data, then runs. For each byte b:
+
+- b below 128: b + 1 plain bytes follow.
+- b from 128: the next byte is repeated (b & 127) + 1 times.
+
+The unpacked data, all numbers little-endian:
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 2 | x |
+| 2 | 2 | y |
+| 4 | 2 | height |
+| 6 | 2 | bytes a row in one plane, the width ÷ 8 |
+| 8 | 1 | mode, not used by ScummVM |
+| 9 | | pixels |
+
+Each row has four planes one after another, the highest bit of the colour number first, the leftmost pixel in the highest bit. Some pictures have no x and y and start with the height. The program knows which.
+
+**ANM.** Many pictures in one file: their number (16 bits), a file number (16 bits), then a 16-bit offset for each picture. An offset counts units of 16 bytes from the end of this list. For `valves.anm` the program first takes 9,340 from each offset. Each picture is packed on its own, like an `IMG`.
 
 ## Open questions and notes
 
-- The description of `IMG` and of its animations, `ANM`, isn't finished in the source.
+- The platform comparison has only part of `IMG` and `ANM`. The layout here is from ScummVM.
 
 ## Sources
 
@@ -86,4 +104,6 @@ Runs go on over the end of a row. ScummVM takes the high half of each byte first
 - [Dark Seed platform comparison](https://gribbet.neocities.org/darkseed/platforms/index.html)
 - [`pic.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/darkseed/pic.cpp)
 - [`nsp.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/darkseed/nsp.cpp)
+- [`img.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/darkseed/img.cpp)
+- [`anm.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/darkseed/anm.cpp)
 - [`pal.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/darkseed/pal.cpp)

@@ -61,9 +61,9 @@ None known.
 
 All numbers are 16 bits, little-endian.
 
-**Packing.** The file starts with a 16-bit size. In the data after it, the byte 0xC3 is special: if 0 follows, it stands for itself; otherwise the next byte is a count and the one after it the byte to repeat. All other bytes are copied.
+**Packing.** The file starts with a 16-bit size, the number of packed bytes that follow. In the data after it, the byte 0xC3 is special: if 0 follows, it stands for itself; otherwise the next byte is a count and the one after it the byte to repeat. All other bytes are copied.
 
-**After unpacking** the pictures follow one another, and a 0 where the next one would start ends the list:
+**After unpacking** the pictures follow one another, and a 0 where the next one would start, or the end of the data, ends the list:
 
 | Offset | Size | Meaning |
 |---|---|---|

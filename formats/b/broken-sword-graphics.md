@@ -90,7 +90,7 @@ One byte a pixel, 0 is clear. ScummVM looks only at single letters of the packin
 
 **Palette:** three bytes for each colour, 0 to 63. ScummVM makes colour 0 black.
 
-**PlayStation sprite:** the same header with the full height, but the pixels have half the rows, and every row is drawn twice. They are packed with HIF, whatever the letters say.
+**PlayStation sprite:** the same header with the full height, but the pixels have half the rows, and every row is drawn twice. They are packed with HIF, whatever the letters say. Some sprites also have only half or a third of the width, and each pixel is drawn 2 or 3 times across. The program knows which.
 
 **HIF:** a control byte, highest bit first, followed by what its eight bits ask for. A bit of 0 is a plain byte. A bit of 1 is a 16-bit number, big-endian: 0xFFFF ends the data; otherwise the top 4 bits plus 3 are the count, and the low 12 bits plus 1 the distance to copy from.
 
@@ -98,7 +98,7 @@ One byte a pixel, 0 is clear. ScummVM looks only at single letters of the packin
 
 Smaller screens draw each pixel twice across as well, so a tile covers 32 × 32. Only their last row of tiles is in full width, with 16 or 8 rows a tile.
 
-**PlayStation parallax layer:** the number of tiles across and down is at offsets 10 and 12 (16 bits each), the number of tiles at 14. From 16 on there are two bytes for each tile, its column and row, then a 32-bit offset for each tile, counted from the end of these offsets, then the tiles, packed with HIF. A tile covers 16 × 32 pixels here too.
+**PlayStation parallax layer:** the number of tiles across and down is at offsets 10 and 12 (16 bits each), the number of tiles at 14. From 16 on there are two bytes for each tile, its column and row, then a 32-bit offset for each tile, counted from the end of these offsets, then the tiles, packed with HIF. A tile covers 16 × 32 pixels here too. ScummVM stops one tile before the number at 14.
 
 ## Open questions and notes
 

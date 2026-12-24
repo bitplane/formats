@@ -93,7 +93,7 @@ Each of the three streams gives one 5-bit value per pixel. For each byte c:
 
 ### Sequence (`.seq`)
 
-A 32-bit number of frames and 32 bits that are not used. Then 68 bytes for each frame:
+A 32-bit number of frames and 32 bits that are not used. Then 68 bytes for each frame. Places count from the start of the file:
 
 | Offset | Size | Meaning |
 |---|---|---|
@@ -107,7 +107,11 @@ A 32-bit number of frames and 32 bits that are not used. Then 68 bytes for each 
 | 45 | 1 | second kind byte |
 | 46 | 22 | for the game: ticks, sound delay, sound action, position, distances and unknown bytes |
 
-The palette holds 16-bit colours. The pixels run on over rows of 640: the end of one row of the frame is followed by a skip to the start of the next. The kinds:
+The palette holds 16-bit colours. Drawing begins at the first place on the screen and stops at the last one. Kind 255 is different in ScummVM: it begins at the upper left corner and stops at the end of the screen, while the reader of 2009 treats it like the others. That reader also leaves out colour 0.
+
+The data to erase a frame are pairs of 16-bit numbers up to the end of the screen: restore 4 × the first bytes, then skip 4 × the second.
+
+The pixels run on over rows of 640: the end of one row of the frame is followed by a skip to the start of the next. The kinds:
 
 | Kind | Colours |
 |---|---|
@@ -148,7 +152,7 @@ In the tables below, d is the next byte, and "next row, n" means a skip of 640 �
 | 0xE0–0xEF | repeat d, (c & 15) + 1 times |
 | 0xF0–0xFF | skip (c & 15) × 256 + d places |
 
-**Short run of n:** covers n + 2 places. In ScummVM's present reader it is one pixel of colour 1, n clear places and one more pixel of colour 1, which gives the outline of the drawing. The reader of 2009 skips all n + 2 places.
+**Short run of n:** covers n + 2 places. In ScummVM's present reader it is one pixel of colour 1, n clear places and one more pixel of colour 1, which gives the outline of the drawing. The reader of 2009 skips all n + 2 places. "Next row" does the same: in ScummVM its first and last places are pixels of colour 1.
 
 ### Cursors (`CURSORS.TBM`)
 
@@ -159,13 +163,18 @@ In the tables below, d is the next byte, and "next row, n" means a skip of 640 �
 | Offset | Size | Meaning |
 |---|---|---|
 | 0 | 32 | palette of 16 colours |
-| 32 | 512 | table from character to glyph |
+| 32 | 256 | table from character to glyph, one byte each |
+| 288 | 256 | width of each character; the next one starts 1 pixel further |
 | 544 | 2 | number of glyphs |
 | 546 | 144 each | glyphs: 16 × 18 pixels, 4 bits each, high half first |
 
+The colour 0x001F, pure blue, is clear in the reader of 2009. It takes the 512 bytes as one table and measures the widths itself.
+
 ### Film scene (`.nis`)
 
-A 32-bit number of chunks, then for each a 16-bit type, a 16-bit time and a 32-bit size. The chunks follow in that order. Types 0x0A and 0x0C are backgrounds, 0x14 is a frame drawn over them, 0x0B and 0x0D choose which background to show, and 0x03 is about the sound.
+A 32-bit number of chunks, then for each a 16-bit type, a 16-bit time and a 32-bit size. The chunks follow in that order. Types 0x0A and 0x0C are backgrounds, 0x14 is a frame drawn over them, 0x0B and 0x0D choose which background to show, 0x03 is about the sound and 0x20 holds sound. ScummVM draws at 0x15 and 0x16. Only 0x0A, 0x0C, 0x14 and 0x20 have data; in others the size can mean something else.
+
+A picture in a film scene starts with the first 36 bytes of the table above, up to the last place on the screen. The packing kind is the byte at 292. Places count from the start of the chunk.
 
 ## Open questions and notes
 

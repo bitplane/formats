@@ -86,7 +86,7 @@ One record is a control byte, the horizontal move and the vertical move. Moves a
 | `02` | move without a stitch |
 | `20` | command: `FF` in the second byte is the end; otherwise the third byte is the number of the needle to use |
 
-With none of `02` and `20` set the record is a stitch. The reader turns the vertical axis over.
+With none of the other six bits set the record is a stitch. pyembroidery looks at `02` first, then `20`, and passes over records that have neither but another bit. The reader turns the vertical axis over.
 
 ## Open questions and notes
 

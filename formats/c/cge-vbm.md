@@ -68,7 +68,7 @@ All numbers are 16 bits, little-endian.
 | 2 | 2 | size of the picture data, n |
 | 4 | 2 | width |
 | 6 | 2 | height |
-| 8 | 768 or 0 | palette: 256 × red, green, blue |
+| 8 | 768 or 0 | palette: 256 × red, green, blue, 8 bits each; the game uses the upper 6 |
 | | n | picture data |
 
 **Picture data:** four planes, one after the other. Plane 0 has the pixels in columns 0, 4, 8 and so on, plane 1 those in columns 1, 5, 9, and likewise for planes 2 and 3. Each plane is a row of commands. A command is a 16-bit number; the top two bits are the kind, the other 14 a count of bytes:
@@ -84,7 +84,12 @@ Places run on over the whole screen: a plane has 80 bytes a row, so to get from 
 
 **Hide table:** the last height × 4 bytes of the picture data are not commands. They hold two numbers for each row, `skip` and `hide`, which tell the game which part of the screen under the sprite to restore.
 
-**In the archive** every byte of both files is changed by XOR with 0xA5. `VOL.CAT` is a tree of pages with the names, places and sizes.
+**In the archive** every byte of both files is changed by XOR with 0xA5. `VOL.CAT` is a tree of pages of 1,024 bytes. A page starts with the number of its entries and a page number, 2 bytes each:
+
+- If the page number is 0xFFFF, the page lists files. An entry has 19 bytes: the name (13 bytes, ends with a zero), the place in `VOL.DAT` (4) and the size (2).
+- If not, it lists other pages. An entry has 15 bytes: a name (13 bytes) and a page number (2). That page has the names from this one on. The page number at the start of the page is for the names before the first entry.
+
+Page 0 is the root, and its entries lead to the pages with files.
 
 ## Open questions and notes
 

@@ -61,7 +61,7 @@ None known.
 
 All numbers are little-endian. One byte a pixel. Palettes have 768 bytes, red, green and blue from 0 to 63.
 
-**File:** 32-bit offsets of all parts, then their 32-bit sizes. The number of parts is fixed in the program, not in the file. What a part holds is known only to the program too.
+**File:** 32-bit offsets of all parts, then their 32-bit sizes. The number of parts is fixed in the program, not in the file. What a part holds is known only to the program too. `RESOURCE.000` has one byte in front of the two tables, and 100 parts.
 
 **Plain picture:** pixels by rows, without a size.
 
@@ -79,6 +79,8 @@ All numbers are little-endian. One byte a pixel. Palettes have 768 bytes, red, g
 | 12 | 2 | number of pieces |
 
 A piece is x and y (16 bits each), a byte with the length, and that many pixels in one row. What no piece covers is clear.
+
+**Font:** part 44 of `RESOURCE.000` has the pixels, one byte each by rows, and part 45, right behind it, 5 bytes for each letter: offset in the pixels (16 bits), rows to leave above it, height, width. A pixel of 1 is the letter, 2 or 3 its shadow, anything else is clear. The next letter starts 2 pixels less than the width to the right. Which letter belongs to which character is in the program.
 
 **Translated pictures of ScummVM:** an index file `monsters.` + language + `.idx` starts with `HMTI` and the version 1. It names the parts to change. For each there is a [BMP](../b/bmp.md) file with 256 colours, and a `.mask` file with one byte for each pixel: 1 where the translated picture is used, 0 where the original stays.
 

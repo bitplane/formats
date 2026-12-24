@@ -83,7 +83,7 @@ Blocks follow up to the end. Each has a 32-bit type, a 32-bit size and that many
 
 | Type | Data |
 |---|---|
-| 8 | palette, 256 × 3 bytes |
+| 8 | palette, 256 × red, green, blue, from 0 to 63 |
 | 10 | plain pixels |
 | 11 | pixels, packed by rows |
 | 12 | pixels, packed by columns |
@@ -112,7 +112,7 @@ ScummVM skips other types. A picture is cut into parts of 65,536 bytes, and each
 | 4 | 4 | skipped; meaning not known |
 | 8 | width × height | pixels, one byte each, padded to an even number |
 
-Colour 0 is clear when the piece is drawn as a mask. The palette is the one of the screen.
+When the piece is drawn as a mask, colour 0 is clear, and all others stand for the colour one lower. The palette is the one of the screen.
 
 ### Font
 
@@ -124,6 +124,8 @@ Colour 0 is clear when the piece is drawn as a mask. The palette is the one of t
 | 262 | 512 | 256 × 16-bit place of each letter in the data |
 | 774 | 4 | skipped; meaning not known |
 | 778 | | the letters |
+
+A letter is one byte with the number of bytes in a row, then its rows, one bit a pixel, the leftmost in the highest bit. A letter with a width of 0 has no picture.
 
 ## Open questions and notes
 

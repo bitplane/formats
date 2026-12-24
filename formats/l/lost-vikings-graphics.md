@@ -71,7 +71,7 @@ None known.
 
 All numbers are little-endian.
 
-**Archive.** A list of 32-bit offsets, one for each piece. A piece ends where the next one starts. For Blackthorne, only the lower 30 bits of an offset count.
+**Archive.** A list of 32-bit offsets, counted from the start of the file. A piece ends where the next one starts. In The Lost Vikings the first offset is for piece 0 and the last one is the end of the file, so the number of pieces is the first offset ÷ 4 − 1. In Blackthorne the first 32-bit number is the number of pieces, in the place of piece 0. The tools clear the bit 0x40000000 of its offsets.
 
 **Packing.** Nearly all pieces are packed. In The Lost Vikings, the pieces 0, 1, 380, 384, 529, 530, 531 and 534 aren't, and nothing in the file says so. A packed piece starts with the size after unpacking, 2 bytes in The Lost Vikings and 4 in Blackthorne. Then:
 
@@ -99,7 +99,15 @@ Every byte that comes out is also written to the window, which starts at positio
 | masked | for each 8 pixels of a plane, one byte that tells which are drawn, highest bit first, then all 8 pixel bytes |
 | packed, always 32 × 32 | for each row of a plane, one byte that tells which of the 8 pixels are drawn, then 4 bits for each drawn pixel, high half first, filled up to a whole byte |
 
-A base colour is added to the pixels, so one sprite can use any part of the palette. Large sprites are made of parts of 16 × 16 and 32 × 32: for example, 48 × 48 has one part of 32 × 32 and five of 16 × 16.
+A base colour is added to the pixels, so one sprite can use any part of the palette. Large sprites are made of parts of 16 × 16 and 32 × 32, stored one after another in this order (x, y of the upper left corner):
+
+| Size | Parts |
+|---|---|
+| 16 × 48 | three of 16 × 16, from top to bottom |
+| 32 × 48 | 16 × 16 at 0, 0 and 16, 0; 32 × 32 at 0, 16 |
+| 48 × 48 | 16 × 16 at 0, 0; 16, 0 and 32, 0; 32 × 32 at 0, 16; 16 × 16 at 32, 16 and 32, 32 |
+| 48 × 64 | 32 × 32 at 0, 0; 16 × 16 at 32, 0 and 32, 16; 32 × 32 at 0, 32; 16 × 16 at 32, 32 and 32, 48 |
+| 64 × 64 | four of 32 × 32, by rows |
 
 ## Open questions and notes
 

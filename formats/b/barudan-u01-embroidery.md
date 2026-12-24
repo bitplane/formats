@@ -92,7 +92,7 @@ One record:
 
 Moves count from the last position, in tenths of a millimetre. Bit 5 of the control byte (`20`) makes the horizontal move negative, bit 6 (`40`) the vertical one. pyembroidery turns the vertical axis over.
 
-The lowest 5 bits of the control byte say what to do. This is pyembroidery's table:
+The lowest 5 bits of the control byte say what to do. A move that is not 0 is made in each case. This is pyembroidery's table:
 
 | Value | Meaning |
 |---|---|
@@ -106,7 +106,7 @@ The lowest 5 bits of the control byte say what to do. This is pyembroidery's tab
 | 9 to `17` | use needle 1 to 15 |
 | `18` | end |
 
-If the whole control byte is `2B`, pyembroidery stops: it says that this is data a machine sometimes adds at the end.
+A comment in pyembroidery says that a machine sometimes adds data at the end that starts with the whole control byte `2B`, and that it should not be read. But its test for it comes too late: `2B` has the value `0B` in the lowest 5 bits, so it is taken as needle 3 before. That looks like a slip.
 
 libembroidery knows less: 0 in the lowest 4 bits is a stitch, 1 in the lowest 5 a move, `F8`, `87` or `91` as the whole byte the end, and everything else a stop.
 

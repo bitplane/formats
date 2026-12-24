@@ -86,7 +86,7 @@ The top two bits of the third byte are the command:
 |---|---|
 | `03` | stitch |
 | `83` | move without a stitch |
-| `43` | sequin mode (pyembroidery only) |
+| `43` | sequin mode on or off (pyembroidery only). While it is on, `83` places a sequin |
 | `C3` | change of thread |
 | `F3` | end |
 

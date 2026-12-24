@@ -87,7 +87,7 @@ The pixels are stored like a low resolution screen of the Atari ST: four 16-bit 
 | 14 | 2 | number of frames |
 | 16 | 6 | not known |
 
-A frame takes width × height bytes. In `ANI` files it holds 4 bits a pixel in the word order of the backgrounds, so it is 2 × width pixels wide. In `MSK` files it holds 1 bit a pixel, 8 × width pixels wide, and a bit of 0 is a set pixel. The clear colour of an `ANI` file isn't in the file. ScummVM has a list by file name.
+A frame takes width × height bytes. In `ANI` files it holds 4 bits a pixel in the word order of the backgrounds, so it is 2 × width pixels wide. In `MSK` files it holds 1 bit a pixel, 8 × width pixels wide, the leftmost pixel in the highest bit. A bit of 1 is a pixel that is drawn or filled. The clear colour of an `ANI` file isn't in the file. ScummVM has a list by file name.
 
 **SPL:** plain bytes without a header.
 
@@ -101,11 +101,11 @@ A frame takes width × height bytes. In `ANI` files it holds 4 bits a pixel in t
 | 8 | 2 | kind |
 | 10 | 6 | not known |
 
-Kind 1 is a mask, kind 4 a sprite with 16 colours, both as above. Kind 5 starts with a table of 16 bytes that turns the 4-bit pixels into numbers of the 256-colour palette. All others have 8 planes and any of 256 colours.
+Kind 1 is a mask, kind 4 a sprite with 16 colours, both as above. Kind 5 starts with a table of 16 bytes that turns the 4-bit pixels into numbers of the 256-colour palette; its pixels are plain, two in a byte, high half first, not in the word order. All others have 8 planes and any of 256 colours: eight 16-bit words for each 16 pixels, the lowest bit first, the leftmost pixel in the highest bit, so the width in bytes is also the width in pixels.
 
 ## Open questions and notes
 
-- The place where the offsets of a `SET` count from was read from ScummVM's loader, not tried on a file.
+- The place where the offsets of a `SET` count from is taken from ScummVM's loader and wasn't tried on a file.
 
 ## Sources
 

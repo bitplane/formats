@@ -96,7 +96,7 @@ ScummVM doesn't use the fields for red, green and blue, since they are wrong in 
 |---|---|
 | 1 | one plain byte |
 | 0, 0 and two more bits | the two bits, high one first, plus 3 are the length; one byte gives the distance back, 256 − byte |
-| 0, 1 | two bytes: the first and the upper half of the second form a 12-bit number, and the distance is 4096 minus that; the lower half of the second plus 3 is the length. If that half is 0, one more byte plus 1 is the length, and if that byte is 0 the data end |
+| 0, 1 | two bytes: the first has the low 8 bits of a 12-bit number and the upper half of the second its high 4 bits, and the distance is 4096 minus that; the lower half of the second plus 3 is the length. If that half is 0, one more byte plus 1 is the length, and if that byte is 0 the data end |
 
 ## Open questions and notes
 

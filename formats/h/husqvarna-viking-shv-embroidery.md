@@ -119,7 +119,7 @@ The thread colours are fixed. libembroidery's list:
 
 The numbers from 0 to 42 that are not in the table are black there too. Its source has the red, green and blue values.
 
-**Stitches.** Each is two signed bytes, the horizontal and the vertical move, in tenths of a millimetre from the last position. A first byte of `80` is a command:
+**Stitches.** Each is two signed bytes, the horizontal and the vertical move, in tenths of a millimetre from the last position. Down is positive. A first byte of `80` is a command:
 
 | Bytes | Meaning |
 |---|---|
@@ -152,7 +152,7 @@ These come from the KDE page, which is not sure of all of it.
 
 ## Open questions and notes
 
-- Both readers go back 2 bytes after the last colour, so for them the last colour record is 12 bytes long. The KDE page doesn't say this.
+- Both readers go back 2 bytes after the last colour, so for them the last colour record is 12 bytes long. That makes them read the last 2 bytes of the record as a stitch. The KDE page doesn't say this, and embroidery-ksy found that in all its samples the stitches start right after the full record of 14 bytes.
 
 ## Sources
 

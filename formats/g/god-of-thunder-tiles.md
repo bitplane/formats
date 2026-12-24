@@ -61,7 +61,7 @@ None recorded yet.
 
 ## Technical specification
 
-Numbers are little-endian. The pictures follow each other without a list or a count. In `gotres.dat` they are packed with a kind of LZSS; this is the layout after unpacking.
+Numbers are little-endian. The pictures follow each other without a list or a count. In `gotres.dat` they are packed; this is the layout after unpacking.
 
 | Offset | Size | Meaning |
 |---|---|---|
@@ -76,9 +76,22 @@ One routine of the game, for the pieces of the landscape, passes over the 6 byte
 
 The colours are in `gotres.dat` too, in the entry `palette`.
 
+**`gotres.dat`** starts with 256 entries of 23 bytes. Each of these 5,888 bytes is changed by XOR with a key that is 128 for the first byte and goes up by 1 with every byte, from 255 on to 0:
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 9 | name |
+| 9 | 4 | offset in the file |
+| 13 | 4 | size in the file |
+| 17 | 4 | size after unpacking |
+| 21 | 2 | 0 if the data is not packed |
+
+Packed data starts with the unpacked size and the number 1 (16 bits each). Then a control byte tells what the next eight pieces are, lowest bit first: 1 for a plain byte, 0 for a 16-bit number whose upper 4 bits plus 2 are the count and whose lower 12 bits are the distance back.
+
 ## Open questions and notes
 
 - The year is from the text that the author published with the source.
+- The layout of `gotres.dat` is from ScummVM's [`res_archive.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/got/utils/res_archive.cpp) and [`compression.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/got/utils/compression.cpp).
 
 ## Sources
 

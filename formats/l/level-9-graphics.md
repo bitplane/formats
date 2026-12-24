@@ -87,7 +87,7 @@ Knight Orc, Gnome Ranger, Lancelot, Ingrid's Back, Time and Magik, Scapeghost.
 | 6 | 16 | palette: 16 EGA colour numbers from 0 to 63 |
 | 23 | | pixels, 4 bits each, high half first, rows from the top |
 
-The comments say that the header is 22 bytes, but both readers take the pixels from byte 23. Known sizes are 320 × 135, 224 × 116 and 225 × 118.
+The comments say that the header is 22 bytes, but both readers take the pixels from byte 23. With an odd width they start row y at half byte y × width, rounded down to a whole byte, so a row can start with the last pixel of the one before. That looks like a slip. Known sizes are 320 × 135, 224 × 116 and 225 × 118.
 
 ### DOS and Atari ST, second version
 
@@ -140,7 +140,7 @@ Numbers are big-endian.
 | 0 | 64 | palette: 32 × 0x0RGB |
 | 64 | 4 | width |
 | 68 | 4 | height |
-| 72 | | five planes, one after the other, lowest bit first |
+| 72 | | five planes, one after the other, lowest bit first; a row has width ÷ 8 bytes, rounded down |
 
 ### Macintosh
 
@@ -157,14 +157,14 @@ Multicolour pictures of 160 × 200 (title) or 160 × 136. Both start with the by
 | colour memory | 9018 | 6122, two cells to a byte, high half first |
 | background colour | 9003 | 6463 |
 
-A pair of bits is 0 for the background, 1 for the high half of the screen colour, 2 for its low half and 3 for the colour memory.
+The bitmap is in cells of 8 bytes, one for each of 8 rows, 40 cells to a line of the picture. A byte has four pixels, the leftmost in the highest bits. The colours have one entry for each cell. A pair of bits is 0 for the background (the low half of the byte), 1 for the high half of the screen colour, 2 for its low half and 3 for the colour memory.
 
 ### BBC Micro, Amstrad CPC and Spectrum +3
 
 These games keep the Commodore 64 picture and turn it into their own colours when it is shown.
 
-- **BBC Micro:** no header or one of 10 bytes, and 32 bytes at the end that give a 2 × 2 pattern of the 8 BBC colours for each of the 16 Commodore colours. Sizes are 10,048 or 10,058 bytes for a title, 6,494 or 6,504 for a picture.
-- **Amstrad CPC and Spectrum +3:** the title and picture 1 have the 128-byte header of the CPC's disk system. `allpics.pic` has pictures 2 to 29 without a header, as blocks of 6,462 bytes.
+- **BBC Micro:** no header or one of 10 bytes, and 32 bytes at the end that give a 2 × 2 pattern of the 8 BBC colours for each of the 16 Commodore colours: 16 bytes for the even rows, then 16 for the odd ones. In a byte, bits 7, 5, 3, 1 are the colour in even columns and bits 6, 4, 2, 0 the one in odd columns. The readers' code swaps rows and columns when it uses the pattern. Sizes are 10,048 or 10,058 bytes for a title, 6,494 or 6,504 for a picture.
+- **Amstrad CPC and Spectrum +3:** the title and picture 1 have the 128-byte header of the CPC's disk system. `allpics.pic` has pictures 2 to 29 without a header, as blocks of 6,462 bytes. The parts lie like those of the Commodore 64 without its first two bytes, but the background colour is one byte earlier: at 9,000 in the title and 6,460 in a picture.
 
 ## Open questions and notes
 

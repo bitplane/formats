@@ -91,7 +91,7 @@ VGA: 3 bytes per colour, red, green, blue, 0 to 63. EGA: 16 or 17 bytes, one of 
 | Offset | Size | Meaning |
 |---|---|---|
 | 0 | 1024 | for each of the 256 colours, the four colours most likely to follow it |
-| 1024 | 4 | place of the byte stream |
+| 1024 | 4 | place of the byte stream, from the start of the entry |
 | 1028 | | bit stream, highest bit first |
 
 The first pixel is the next byte of the byte stream. After that the bits say, with c as the last colour:
@@ -103,7 +103,7 @@ The first pixel is the next byte of the byte stream. After that the bits say, wi
 | 101 | third |
 | 110 | fourth |
 | 111 | a new colour, from the byte stream |
-| 01 | repeat c; the count is the next byte. If it is 0, one more byte follows, and if that is 0 too the picture ends |
+| 01 | repeat c; the count is the next byte. If it is 0, one more byte follows, and if that is 0 too the picture ends; if not, nothing is written |
 
 ### Room pictures, EGA
 
@@ -121,26 +121,26 @@ The first pixel is the next byte of the byte stream. After that the bits say, wi
 | 110 | fourth |
 | 111 + 5 bits | if the 5 bits are none of the four likely colours, they are a new colour. If they are one of them, they mean a repeat |
 
-For a repeat, the four likely colours stand for counts of 16, 8, 6 and 5 bits, first to fourth. The count follows. A 16-bit count of 0 ends the picture. ScummVM repeats c for the last three, and for the 16-bit count the first likely colour of c.
+For a repeat, the four likely colours stand for counts of 16, 8, 6 and 5 bits, first to fourth. The count follows. A 16-bit count of 0 ends the picture. ScummVM repeats c for the last three, and for the 16-bit count the first likely colour of c. After a repeat, c is the same as before.
 
 ### Figures
 
 | Offset | Size | Meaning |
 |---|---|---|
 | 0 | 2 | number of frames, n |
-| 2 | 2 × n | pixels in each frame |
+| 2 | 2 × n | pixels in each frame; for some figures the frames start at the places these numbers give, not where the picture before ends |
 | 2 + 2n | 6 | skipped; meaning not known |
 | 8 + 2n | 32 | table: for each of the 16 colours the four most likely next ones, 4 bits each |
 | 40 + 2n | | bits |
 
-The codes are those of the EGA rooms with 4 bits per colour, and the first pixel is 4 bits. The result has two pixels to a byte, high half first, and the frames follow one another. The width and height of a figure are not here but in the game's own tables, as is the number to add to each pixel to reach its part of the palette.
+The codes are those of the EGA rooms with 4 bits per colour, and the first pixel is 4 bits. But here ScummVM repeats c for all four counts, also the one of 16 bits. The result has two pixels to a byte, high half first, and the frames follow one another. The width and height of a figure are not here but in the game's own tables, as is the number to add to each pixel to reach its part of the palette.
 
 ### Films
 
 One entry, packed like a VGA room even in the EGA version.
 
 - **VGA:** the first 64,000 bytes are the opening screen, and changed pixels follow. The entry with the next ID holds lengths, in turn how many pixels to copy and how many to leave. A length is one byte, or a 16-bit number after a 0 byte. A frame ends when 64,000 places are done.
-- **EGA:** the opening screen, then for each frame a count and that many bytes that list the changed blocks, then in turn one byte of places to skip and one byte of bytes to copy. Four bytes hold 8 pixels, one byte per plane.
+- **EGA:** the opening screen of 192 rows, for the part below the menu line (30,720 bytes), then for each frame a count and that many bytes that list the changed blocks, then in turn one byte of places to skip and one byte of bytes to copy. Four bytes hold 8 pixels, one byte per plane, lowest bit first. The places count such bytes, from the first row below the menu line.
 
 ### Cursors and font
 

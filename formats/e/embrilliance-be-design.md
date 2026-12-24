@@ -63,7 +63,7 @@ None recorded yet.
 
 ## Technical specification
 
-No description of the layout was found. The writer of pyembroidery expects BE to be coded in the same general way as BX, but hadn't worked out either. In BX he saw a readable header with the letters and the copyright, a thin table, something like a picture, a long part that looks packed or encrypted, and a table with entries named `Grp`. He found no zlib or gzip data in it.
+No description of the layout was found. The writer of pyembroidery expects BE to be coded in the same general way as BX, but hadn't worked out either. In BX the writer saw a readable header with the letters and the copyright, a thin table, something like a picture, a long part that looks packed or encrypted, and a table with entries named `Grp`. No zlib or gzip data was found in it.
 
 ## Open questions and notes
 

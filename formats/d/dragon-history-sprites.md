@@ -71,9 +71,9 @@ All numbers are little-endian.
 | 4 | 2 | number of entries |
 | 6 | 4 | offset of the table at the end |
 
-Each entry has 6 bytes before its data: packed length and original length (16 bits each), kind of packing, and a check byte, which is all bytes of the data combined with XOR. The table at the end lists the offsets of all entries (32 bits each) and then its own offset. ScummVM reads the data as they are, without any unpacking.
+Each entry has 6 bytes before its data: packed length and original length (16 bits each), kind of packing, and a check byte, which is all bytes of the data combined with XOR. The table at the end lists the offsets of all entries (32 bits each), counted from the start of the file to the 6 bytes, and then its own offset. ScummVM reads the data as they are, without any unpacking.
 
-**Archive with `BS`:** number of entries, size of the table (16 bits each) and `BS`. The table has 6 bytes for each entry: packed size (16 bits) and offset (32 bits). An entry starts with its unpacked size, its packed size and a marker byte. In the data after that, the marker byte is followed by a count and a byte to repeat; all other bytes stand for themselves.
+**Archive with `BS`:** number of entries, size of the table (16 bits each) and `BS`. The table has 6 bytes for each entry: packed size (16 bits) and offset (32 bits). An entry starts with its unpacked size, its packed size (16 bits each) and a marker byte. The packed size in the table is 3 larger, because it includes the second size and the marker. In the data after that, the marker byte is followed by a count and a byte to repeat; all other bytes stand for themselves.
 
 **Font (`Small.fon`, `Big.fon`):** a byte for the greatest width and one for the height, 138 bytes with the width of each character, then the characters one after another, height × greatest width bytes each, by rows. The first character is the space.
 
