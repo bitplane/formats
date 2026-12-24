@@ -7,8 +7,8 @@ extensions: ["nat"]
 mime_types: []
 platforms: []
 developers: ["EUMETSAT"]
-first_released: "<=2005"
-date_basis: "copyright year of GDAL's reader"
+first_released: "~2003"
+date_basis: "sourced; the satellites came into service in 2003 or 2004"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["samples", "original software"]
 ---
 
 # Meteosat Second Generation native archive format
@@ -38,13 +38,16 @@ None recorded.
 
 | Program | What it does |
 |---|---|
-| [GDAL](https://gdal.org/) | Reads the pictures, also as radiance (driver MSGN) |
+| [GDAL](https://gdal.org/) | Reads the pictures (driver MSGN). `HRV:` in front of the file name gives the sharp band, `RAD:` gives radiance. Its own page warns that map positions may not be exact |
 | [Satpy](https://github.com/pytroll/satpy) | Reads and calibrates all channels (Python). Many of its latest changes are marked as written with an AI |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
+No public description by EUMETSAT was found. GDAL's source names a document called "MSG native format 1.5".
+
+- [GDAL: MSGN](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/msgn.rst), the page of the driver
 - [msgndataset.cpp](https://github.com/OSGeo/gdal/blob/eccd3e61da9b54e1767c127cef9cbcf8da9a760f/frmts/msgn/msgndataset.cpp) and [msg_reader_core.cpp](https://github.com/OSGeo/gdal/blob/eccd3e61da9b54e1767c127cef9cbcf8da9a760f/frmts/msgn/msg_reader_core.cpp), GDAL's reader
 - [seviri_l1b_native.py](https://github.com/pytroll/satpy/blob/86fdd6660b20739529e9e01660464eb294d65eb7/satpy/readers/seviri_l1b_native.py) and [seviri_l1b_native_hdr.py](https://github.com/pytroll/satpy/blob/86fdd6660b20739529e9e01660464eb294d65eb7/satpy/readers/seviri_l1b_native_hdr.py), Satpy's reader with all header fields
 
@@ -100,7 +103,9 @@ Radiance = slope × pixel value + offset, with the numbers of the channel from t
 
 ## Sources
 
-- Date: [msgndataset.cpp](https://github.com/OSGeo/gdal/blob/eccd3e61da9b54e1767c127cef9cbcf8da9a760f/frmts/msgn/msgndataset.cpp)
+- Date: <https://en.wikipedia.org/wiki/Meteosat>
+- [gdal: `doc/source/drivers/raster/msgn.rst`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/msgn.rst)
+- [msgndataset.cpp](https://github.com/OSGeo/gdal/blob/eccd3e61da9b54e1767c127cef9cbcf8da9a760f/frmts/msgn/msgndataset.cpp)
 - [msg_reader_core.cpp](https://github.com/OSGeo/gdal/blob/eccd3e61da9b54e1767c127cef9cbcf8da9a760f/frmts/msgn/msg_reader_core.cpp)
 - [seviri_l1b_native.py](https://github.com/pytroll/satpy/blob/86fdd6660b20739529e9e01660464eb294d65eb7/satpy/readers/seviri_l1b_native.py)
 - [seviri_l1b_native_hdr.py](https://github.com/pytroll/satpy/blob/86fdd6660b20739529e9e01660464eb294d65eb7/satpy/readers/seviri_l1b_native_hdr.py)

@@ -1,6 +1,6 @@
 # All formats
 
-4696 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+4694 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -2310,7 +2310,7 @@
 | 2002 | [BLP](formats/b/blp.md) | blp | texture | library |
 | <=2002 | [BOM GRP picture](formats/b/bom-grp.md) | grp | raster | open tool |
 | ~2002 | [Bootsplash graphics (Linux)](formats/b/bootsplash-graphics.md) |  | raster | closed program only |
-| <=2002 | [Dirt to Daytona IGM texture](formats/d/dirt-to-daytona-igm.md) | tex | texture | open tool |
+| <=2002 | [Dirt to Daytona textures](formats/d/dirt-to-daytona-textures.md) | img tex | raster, texture | open tool |
 | <=2002 | [Drome Racers model (MD2)](formats/d/drome-racers-md2.md) | md2 | 3D model or scene | open tool |
 | <=2002 | [Drome Racers PCTEXTURE](formats/d/drome-racers-pctexture.md) | pctexture xbxtexture | texture | open tool |
 | 2002 | [Dungeon Siege raw](formats/d/dungeon-siege-raw.md) | raw | texture | open tool |
@@ -2397,7 +2397,7 @@
 | <=2003 | [Matrix Orbital LCD bitmap](formats/m/matrix-orbital-lcd-bitmap.md) |  | raster | nothing found |
 | <=2003 | [MDI](formats/m/mdi.md) | mdi | document, catalogue or container | closed program only |
 | <=2003 | [Mermaid GP1 picture](formats/m/mermaid-gp1.md) | gp1 | raster | open tool |
-| ~2003 | [Meteosat Second Generation native](formats/m/meteosat-second-generation-native.md) | nat | scientific or geospatial | open tool |
+| ~2003 | [Meteosat Second Generation native archive format](formats/m/meteosat-msg-native.md) | nat | scientific or geospatial | open tool |
 | <=2003 | [Mink packed bitmap](formats/m/mink-packed-bmp.md) | dat bmp | raster | open tool |
 | ~2003 | [MMS Composer MCF](formats/m/mms-composer-mcf.md) | mcf | document, catalogue or container | nothing found |
 | 2003 | [NIfTI](formats/n/nifti.md) | nii nii.gz hdr img | scientific or geospatial | open tool |
@@ -2536,7 +2536,6 @@
 | 2005 | [JPEG-HDR](formats/j/jpeg-hdr.md) | jpg jpeg | raster | library |
 | 2005 | [Kodak EasyShare raw (KDC)](formats/k/kodak-easyshare-kdc.md) | kdc | camera raw | library |
 | <=2005 | [Lugaru model (SOLID)](formats/l/lugaru-solid.md) | solid | 3D model or scene | open tool |
-| <=2005 | [Meteosat Second Generation native archive format](formats/m/meteosat-msg-native.md) | nat | scientific or geospatial | open tool |
 | <=2005 | [Molecular Imaging MI (PicoScan)](formats/m/molecular-imaging-mi.md) | mi | raster, scientific or geospatial | open tool |
 | <=2005 | [Molecular Imaging STP](formats/m/molecular-imaging-stp.md) | stp | scientific or geospatial | open tool |
 | <=2005 | [Nanosurf NID and EZD](formats/n/nanosurf-nid.md) | nid ezd | scientific or geospatial | open tool |
@@ -3613,7 +3612,6 @@
 |  | [Dirac and VC-2](formats/d/dirac-vc2.md) | drc vc2 | video | open tool |
 |  | [Directory Opus icon set](formats/d/directory-opus-icon-set.md) | dis | icon or cursor, catalogue or container | closed program only |
 |  | [DirectX Tool Kit SpriteFont](formats/d/directxtk-spritefont.md) | spritefont | game graphics, sprite or bitmap font | open tool; library |
-|  | [Dirt to Daytona textures](formats/d/dirt-to-daytona-textures.md) | img tex | raster, texture | open tool |
 |  | [Discovery PR1 and AN1 picture](formats/d/discovery-pr1.md) | pr1 an1 | raster, animation | open tool |
 |  | [Discus CD label](formats/d/discus-cd-label.md) | cdl cd4 | document, catalogue or container, raster and vector | closed program only |
 |  | [Discworld Japanese font (MULTIBYT.FNT)](formats/d/discworld-psx-japanese-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
@@ -4703,7 +4701,6 @@
 
 ## Other names
 
-- !IGM: see [Dirt to Daytona IGM texture](formats/d/dirt-to-daytona-igm.md)
 - !IGM: see [Dirt to Daytona textures](formats/d/dirt-to-daytona-textures.md)
 - !WAR: see [Crystal Dynamics !WAR picture](formats/c/crystal-dynamics-war.md)
 - %PSF2: see [PSF Tools font text](formats/p/psftools-font-text.md)
