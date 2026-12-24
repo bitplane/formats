@@ -347,7 +347,7 @@
 | 1987 | [Idrisi raster](formats/i/idrisi-raster.md) | rst img | scientific or geospatial | open tool |
 | ~1987 | [IFF RGB8 / RGBN (Turbo Silver)](formats/i/iff-rgb8-rgbn.md) | rgb8 rgbn | raster | open tool |
 | >=1987 | [Intellifont](formats/i/intellifont.md) | type lib typ | vector | closed program only |
-| 1987 | [IntroCAD (Amiga)](formats/i/introcad.md) | cad | vector | AI-written decoder only |
+| 1987 | [IntroCAD (Amiga)](formats/i/introcad.md) | cad | vector | original software |
 | ~1987 | [IOCA / IBM MO:DCA image](formats/i/ioca-ibm-mo-dca-image.md) | ica ioca mod ioc | fax or scanned page | PNGCrushCS only |
 | ~1987 | [Iris Graphics image](formats/i/iris-graphics-image.md) | iris | raster | closed program only |
 | 1987 | [LETAFONT and UDG fonts](formats/l/letafont-font.md) | com udg | game graphics, sprite or bitmap font | open tool |
