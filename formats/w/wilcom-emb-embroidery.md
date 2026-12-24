@@ -34,7 +34,18 @@ It is an OLE2 compound file (`D0 CF 11 E0 A1 B1 1A E1`), as many other formats a
 
 ## Versions and variants
 
-Newer programs can also save files for older ones; the Web API goes back to version e2. The names of the sample files end in e1, e15, e18, e2 and e2006, which may be versions. All have the same streams in the same order, and no number was found that tells them apart.
+Newer programs can also save files for older ones; the Web API goes back to version e2. The names of some sample files end in e1, e15, e18, e2 and e2006. All have the same streams in the same order.
+
+The number at byte 5 of `AUX_INFO` tells them apart. This is our own reading, from the 15 [EmbroidePy samples](https://github.com/EmbroidePy/samples/tree/6e65f1ae8599b1e04d3e082aae1b86abed52ec9e): files of one kind all have the same number, and it rises from the oldest to the newest.
+
+| End of the file name | Number at byte 5 | First number | `AUX_INFO` | `Contents`, unpacked |
+|---|---|---|---|---|
+| e2006 | 58275260 | 3 | 9 bytes | 11,578 |
+| e1 | 58275370 | 3 | 9 bytes | 21,112 |
+| e15 | 58275476 | 3 | 9 bytes | 21,513 |
+| e18 | 58275594 | 3 | 9 bytes | 22,141 |
+| e2 | 58275695 | 1 | 17 bytes | 48,309 |
+| none | 58275972 | 1 | 17 bytes | 51,019 |
 
 ## What opens it
 
@@ -48,7 +59,7 @@ Newer programs can also save files for older ones; the Web API goes back to vers
 | [Embird](https://www.embird.net/sw/embird/formats.htm) | lists "Wilcom version 6" |
 | [emb-viewer](https://github.com/pgTech123/emb-viewer/blob/b2366838c7f48c0cf39e3bb374e15cf2348d632a/emb.js) (JavaScript, AI-written) | shows the pictures, the thread list and the title; no shapes or stitches |
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+This comes from the tool's own source, documentation or format list. Whether the programs work hasn't been tested.
 
 ## Documentation
 
@@ -79,9 +90,9 @@ An OLE2 file of version 3 with sectors of 512 bytes. The samples have these entr
 | Name | Content |
 |---|---|
 | `Root Entry` | |
-| `AUX_INFO` | 9 or 17 bytes, the first number is 1; not known |
-| `Contents` | size and zlib data; 9 to 51 KB when unpacked. Not known |
-| `DesignDocument` | 3.8 to 10 KB that look random and aren't zlib. Not known |
+| `AUX_INFO` | 9 or 17 bytes, see below |
+| `Contents` | size and zlib data; 11 to 51 KB when unpacked. Mostly settings, see below |
+| `DesignDocument` | 3.8 to 10 KB that look random and aren't zlib. Probably the design, see below |
 | `\5SummaryInformation` | the usual OLE properties, with the name of the design as title |
 | `\5WilcomDesignInformationDDD` | OLE properties of Wilcom's own, see below |
 | `DESIGN_ICON` | size and zlib data: a BMP of 100 × 100 pixels in 256 colours |
@@ -90,6 +101,22 @@ An OLE2 file of version 3 with sectors of 512 bytes. The samples have these entr
 "Size" is a 4-byte number, low byte first: the length of the data when unpacked.
 
 emb-viewer also looks for a stream `CorelDocument`, a ZIP file with the picture `previews/thumbnail.png` in it.
+
+### AUX_INFO, Contents and DesignDocument
+
+Our own reading of the 15 samples. Numbers have their low byte first.
+
+| Offset in `AUX_INFO` | Size | Meaning |
+|---|---|---|
+| 0 | 4 | 1 or 3, see the versions above |
+| 4 | 1 | 0 |
+| 5 | 4 | number that goes with the version |
+| 9 | 4 | only in the longer kind: 3 |
+| 13 | 4 | only in the longer kind: differs from file to file. Not known |
+
+`Contents` is nearly the same in all files of one version: designs that look nothing alike differ there in 5 to 10 bytes. So it can't hold the shapes or stitches. It has names such as "Colorway 1" and "Pure Cotton" in 16-bit text, which fits settings.
+
+That leaves `DesignDocument` as the likely place of the design. Its bytes are spread as evenly as in encrypted or packed data, and two files have almost no bytes in common, not even at the start. The way [Bernina ART](../b/bernina-art-embroidery.md) hides its zlib data (XOR with one value, then a turn of the bits) was tried with every value and every turn, and none gave zlib data.
 
 ### Design information
 
@@ -142,8 +169,9 @@ emb-viewer finds the threads as text inside the design information, one line for
 
 ## Open questions and notes
 
-- Where the shapes and stitches are. `Contents` can be unpacked, `DesignDocument` can't.
-- Whether property 25 or 28 gives the version.
+- How `DesignDocument` is packed or encrypted.
+- What the last number of `AUX_INFO` is for.
+- Properties 25 and 28, "intended version" and "actual creator version", start the same in all 15 samples, so they don't tell for which version a file was saved.
 - Large designs may have more sectors than the samples; a reader should follow the OLE2 chains and look streams up by name, not by place.
 
 ## Sources
