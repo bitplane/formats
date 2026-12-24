@@ -1,6 +1,6 @@
 # All formats
 
-3452 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+3453 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -3332,6 +3332,7 @@
 |  | [Swivel 3D model](formats/s/swivel-3d-model.md) |  | 3D model or scene | closed program only |
 |  | [Syphon Filter BIN textures](formats/s/syphon-filter-bin.md) | bin | raster, texture | open tool |
 |  | [SYSD DBM picture](formats/s/sysd-dbm.md) | dbm | raster | open tool |
+|  | [T-Square drawing](formats/t/t-square-drawing.md) | drw seg | vector | closed program only |
 |  | [Tactics TGF packed bitmap](formats/t/tactics-tgf.md) | tgf | raster | open tool |
 |  | [Tail CFP picture](formats/t/tail-cfp.md) | cfp | raster | open tool |
 |  | [Tajima TBF embroidery](formats/t/tajima-tbf-embroidery.md) | tbf ct0 dgf lt0 | vector | open tool |
@@ -6073,6 +6074,7 @@
 - TST0: see [Crash Bandicoot: The Wrath of Cortex texture](formats/w/wrath-of-cortex-txm0.md)
 - TSTO RGB: see [The Simpsons: Tapped Out picture (.rgb)](formats/s/simpsons-tapped-out-rgb.md)
 - TSZ: see [Ponytail Soft NMI picture](formats/p/ponytail-nmi.md)
+- TSquare: see [T-Square drawing](formats/t/t-square-drawing.md)
 - TTC: see [OpenType and TrueType font](formats/o/opentype-font.md)
 - TTF: see [OpenType and TrueType font](formats/o/opentype-font.md)
 - TTV: see [CebraText](formats/c/cebratext.md)
