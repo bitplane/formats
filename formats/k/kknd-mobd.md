@@ -1,0 +1,90 @@
+---
+id: kknd-mobd
+name: "MOBD sprite (KKnD)"
+also_known_as: []
+kinds: ["animation", "game graphics, sprite or bitmap font"]
+extensions: ["mobd"]
+mime_types: []
+platforms: ["DOS", "Windows"]
+developers: []
+first_released: "<=1997"
+date_basis: "sourced limit: the year of the game"
+registry_ids:
+  just_solve: ""
+  pronom: []
+  wikidata: []
+  loc: []
+  dexvert: []
+opened_by: "open tool"
+status: researched
+needs: ["date", "developer", "samples", "original software"]
+---
+
+# MOBD sprite (KKnD)
+
+The sprites of the strategy games KKnD (Krush, Kill 'n' Destroy) and KKND2: Krossfire. A file is a net of lists that point to animations, frames, picture headers and pixels. The two games pack the pixels in different ways.
+
+## How to recognise it
+
+There is no signature at the start. The header of a picture begins with `SPRT` in the first game, and with `SPNS` or `SPRC` in the second, with the letters in reverse order.
+
+## Versions and variants
+
+None recorded.
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| [OpenKrush](https://github.com/IceReaper/OpenKrush) | a new engine for both games, loads the sprites |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+## Documentation
+
+- OpenKrush, [`Mobd.cs`](https://github.com/IceReaper/OpenKrush/blob/297af4c4bc113bcd89b3f62babbe1fd427e041e6/OpenRA.Mods.OpenKrush/Assets/FileFormats/Mobd.cs), [`MobdAnimation.cs`](https://github.com/IceReaper/OpenKrush/blob/297af4c4bc113bcd89b3f62babbe1fd427e041e6/OpenRA.Mods.OpenKrush/Assets/FileFormats/MobdAnimation.cs), [`MobdFrame.cs`](https://github.com/IceReaper/OpenKrush/blob/297af4c4bc113bcd89b3f62babbe1fd427e041e6/OpenRA.Mods.OpenKrush/Assets/FileFormats/MobdFrame.cs), [`MobdRenderFlags.cs`](https://github.com/IceReaper/OpenKrush/blob/297af4c4bc113bcd89b3f62babbe1fd427e041e6/OpenRA.Mods.OpenKrush/Assets/FileFormats/MobdRenderFlags.cs) and [`MobdImage.cs`](https://github.com/IceReaper/OpenKrush/blob/297af4c4bc113bcd89b3f62babbe1fd427e041e6/OpenRA.Mods.OpenKrush/Assets/FileFormats/MobdImage.cs): the only reader opened
+
+## Samples
+
+None recorded yet.
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+None known.
+
+## Technical specification
+
+Numbers have 4 bytes, low byte first.
+
+**Animation**: a number that may be the speed, then the places of the frames, up to a 0 or −1. The file begins with animations, and after them comes a list with the places of those that show an object from all sides.
+
+**Frame**: shift in x and y, a number not known, place of the picture header, place of a list of boxes, a number not known, place of a list of points or 0. A point has its number, x and y (in 1/256 pixel) and a number not known, and the list ends with −1.
+
+**Picture header**: kind (4 letters in reverse), flags, in the second game the place of the palette, place of the picture.
+
+**Palette**: 12 bytes not known, number of colours (2 bytes), and 2 bytes for each colour: 5 bits each of red, green and blue, with red in the highest place and the top bit unused. There can be a row of 256 colours for each player.
+
+**Picture**: width, height, then the data. The pixels are numbers of colours, and what is skipped is clear.
+
+The first game has no palette in the file.
+
+*First game.* One byte comes first, and 2 means packed. A packed row begins with its size in bytes, this byte included. Then come lengths by turns: so many pixels to skip, so many pixels that follow. The rest of the row is clear. If bit 0 of the flags is set, the picture is mirrored.
+
+*Second game.* The flags say how: bit 31 mirrored, bit 27 packed, bit 26 set for 256 colours and not set for 16. A packed row begins with its size (2 bytes for 256 colours, 1 byte for 16), without this number. 0 is an empty row. In the row, a byte below 0x80 skips so many pixels. From 0x80 on, (value − 128) pixels follow. With 16 colours two pixels share a byte, the upper 4 bits first, and each piece begins with a new byte. If the size of a row with 16 colours is above 0x80, the row isn't split into pieces: (value − 128) bytes with two pixels each follow.
+
+## Open questions and notes
+
+- This page rests on one reader. No second one was opened.
+
+## Sources
+
+- Date: <https://en.wikipedia.org/wiki/KKnD_(video_game)>
+- [`Mobd.cs`](https://github.com/IceReaper/OpenKrush/blob/297af4c4bc113bcd89b3f62babbe1fd427e041e6/OpenRA.Mods.OpenKrush/Assets/FileFormats/Mobd.cs)
+- [`MobdAnimation.cs`](https://github.com/IceReaper/OpenKrush/blob/297af4c4bc113bcd89b3f62babbe1fd427e041e6/OpenRA.Mods.OpenKrush/Assets/FileFormats/MobdAnimation.cs)
+- [`MobdFrame.cs`](https://github.com/IceReaper/OpenKrush/blob/297af4c4bc113bcd89b3f62babbe1fd427e041e6/OpenRA.Mods.OpenKrush/Assets/FileFormats/MobdFrame.cs)
+- [`MobdRenderFlags.cs`](https://github.com/IceReaper/OpenKrush/blob/297af4c4bc113bcd89b3f62babbe1fd427e041e6/OpenRA.Mods.OpenKrush/Assets/FileFormats/MobdRenderFlags.cs)
+- [`MobdImage.cs`](https://github.com/IceReaper/OpenKrush/blob/297af4c4bc113bcd89b3f62babbe1fd427e041e6/OpenRA.Mods.OpenKrush/Assets/FileFormats/MobdImage.cs)
