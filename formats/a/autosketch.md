@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["autoSketchDrawing", "autoDeskSketchThumbnail"]
 opened_by: "closed program only"
 status: researched
-needs: ["date", "reverse engineering"]
+needs: ["date"]
 ---
 
 # AutoSketch
@@ -38,7 +38,7 @@ It has native .skd and .skf file formats. Both are proprietary binary formats. .
 | `.skd` | by October 1986 | DOS versions 1 to 3 and Windows version 2 | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/AutoSketch), [x-fmt/306](https://pronom.nationalarchives.gov.uk/x-fmt/306), date of a sample on [DiscMaster](https://discmaster.textfiles.com/search?format=autoSketchDrawing) |
 | `.skf` 401 | 1997 | Version 5 for Windows; a new format | samples |
 | `.skf` 402 | 1998 | Version 6; the program's version and date are in the file | samples, [TrID](https://mark0.net/soft-trid-e.html) |
-| `.skf` 412 | not found | Versions 7 and 8 | [TrID](https://mark0.net/soft-trid-e.html) |
+| `.skf` 412 | 1999 to 2001 | Versions 7 and 8 | [TrID](https://mark0.net/soft-trid-e.html) |
 | `.skf` 413 | not found | Versions 9 and 10; version 10 came out on 14 November 2008 | as above, [Wikipedia](https://en.wikipedia.org/wiki/AutoSketch) |
 
 The `.skf` files start like those of [Drafix](../d/drafix-windows-cad.md), whose versions go from 100 to 300. Autodesk [bought the company that owned Drafix](https://mergr.com/autodesk-acquires-softdesk) in 1997.
@@ -51,7 +51,7 @@ Drawings of both programs hold a preview picture; see below for where it is. XnV
 
 ## What opens it
 
-No open reader was found. `.skd` is worked out below, `.skf` is not.
+No open reader was found. Both `.skd` and `.skf` are worked out below.
 
 | Program | What it does |
 |---|---|
@@ -179,17 +179,119 @@ Some text holds AutoCAD's codes, such as `%%O` for a line over it and `%%d` for 
 
 ### `.skf`
 
-In versions 401 and 402 the header is byte `0A`, a 32-bit zero, and byte `0B` with a string of three digits. Version 402 adds strings for the program's version, build and date. Blocks follow, each with a 32-bit tag and a 32-bit length:
+Worked out from 22 files of versions 401, 402 and 412. Numbers have the low byte first; "string" means a length in one byte and then the characters. Coordinates are doubles, angles are in radians, anticlockwise, and y goes up. Version 413 (AutoSketch 9 and 10) was not seen.
 
-| Tag | Length | Contents |
-|---|---|---|
-| 1 | 56 | the corners of the drawing, as 8-byte floating-point numbers |
-| 2 | 24,196 | the preview: starts with a complete [BMP](../b/bmp.md) of 256 by 188 pixels in 16 colours |
+#### Header
 
-What comes after those was not looked at.
+| Bytes | Contents |
+|---|---|
+| `0A 00 00 00 00 0B` | start |
+| string | version of the format, `401` for example |
+| three strings | from version 402: version of the program, build, and date |
+
+Then blocks of a 32-bit tag, a 32-bit length and the contents, until a tag of 0:
+
+| Tag | Contents |
+|---|---|
+| 1 | six doubles: the smallest x, y, z and the largest x, y, z of the drawing |
+| 2 | a preview picture, a whole Windows BMP file of 256 × 188 pixels in 16 colours |
+
+The rest of the file is a row of tables, then four bytes. A table is a 32-bit length, its name as a string, and its contents; the length does not count itself. In version 401 the contents start with a 16-bit version of the table.
+
+| Table | Contents |
+|---|---|
+| `Drawing Variables` | settings by number: 32-bit number, a type, a value |
+| `Layer` | for each layer: name, description, then four 32-bit numbers: shown or not, colour, line style, line width. A zero byte ends the list |
+| `Field` | the attributes that symbols can have |
+| `Scene` | named views: name, 32 bits, two corners as four doubles, 32 bits |
+| `Color Palette` | a 32-bit count (240), then red, green, blue, a zero byte and a name for each |
+| `Light Sources` | version 412 only |
+| `Symbol Definitions` | see below |
+| `Entity List` | the drawing |
+| `Report`, `Image` | version 412 has both |
+
+Colour numbers 0 to 15 are fixed: black, red, blue, yellow, green, cyan, (6 was not seen), white, gray, dark red, dark blue, dark yellow, dark green, dark cyan, dark magenta, dark gray. Number 16 is the first in the palette.
+
+#### Objects in versions 401 and 402
+
+`Entity List` is the string `Main`, 32 bits of zero, a 32-bit count, and the objects. Each object is the name of its class as a string, a 32-bit length, and that many bytes, so unknown classes can be stepped over. In 401 a second list, `Static`, follows with the grid.
+
+Every object starts with:
+
+1. Eight zero bytes
+2. The name of its layer
+3. Colour, 32 bits signed. If it is not -1: the colour's name, then red, green, blue and a zero byte. -1 means the layer's own
+4. Line style, 32 bits, its name, and its scale as a double
+5. Line width and another 32-bit number
+6. The kind, 32 bits: for polygons and dimensions, see below
+7. A 32-bit flag; if it is 1, the name of the fill colour, then red, green, blue and a zero byte. Tables of version 3 don't have this item
+8. A 32-bit count of attributes
+9. The object's number, 32 bits
+10. A link, as a string: the name of a file or a web address
+11. 32 bits; the attributes, each a name, a type byte, a 16-bit width, 12 bytes and the value as a string; 32 bits
+
+| Class | What follows |
+|---|---|
+| `SxDbLine` | two points, a direction, a double, 8 bytes |
+| `SxDbCircle` | centre, radius, a direction, a double, 32 bits |
+| `SxDbArc` | centre, radius, start angle, end angle, a direction, a double, 32 bits |
+| `SxDbPoly` | a direction, a double, eight 32-bit numbers (the second is the kind, the third 1 if closed, the fourth the count of points), the points, and the sides if kind `20` is set |
+| `SxDbText` | position, letter width, letter height, angle, two doubles, font, text, 32 bits for the alignment |
+| `SxDbMarker` | position, scale in x, y and z, angle, a direction, 32 bits for the kind of marker |
+| `SxDbInsert` | a placed symbol: position, scale in x, y and z, angle, a direction, name of the symbol |
+| `SxDbGroup` | a 32-bit count, that many objects with class and length as above, and 5 bytes |
+| `SxDbDimLin`, `SxDbDimDia` | dimensions: letter width, letter height, angle, two doubles, font, 8 bytes, seven doubles for arrows and lines, 32 bits, the text with `<>` for the measured length, the points, and one or two doubles |
+| `SxDbContainer` | an embedded document from another program: position, width, height, and an OLE file after the header |
+
+Points are x, y, z with z always 0, and the direction is always 0, 0, 1.
+
+The kind of a polygon is made of bits: `01` filled or closed area, `20` it has sides, `0800` it has holes, `0400` not known. Each side has 32 bytes and starts at the point with the same place in the list:
+
+| Offset | Field |
+|---|---|
+| 0, 8 | thickness of a wall to the left and right of the line, doubles |
+| 16 | bulge, a double: the tangent of a quarter of the angle the side turns through, above zero for anticlockwise. DXF uses the same |
+| 24 | 32 bits: 1 for an opening in a wall, 4 for a side that isn't drawn because it only joins the outline to a hole |
+| 28 | not known, often leftovers |
+
+A symbol in `Symbol Definitions` is its name, a 32-bit length, items 2 to 11 above, a 32-bit count, its objects, 8 bytes, and three strings: name, description and keyword. A zero byte ends the list.
+
+#### Objects in version 412
+
+The same objects without the parts that never change. The class is a 32-bit number instead of a name, then comes the 32-bit length. A 32-bit mask says what is there; the layer's name follows, and then:
+
+| Bit | Item |
+|---|---|
+| `02` | colour, 32 bits; from 16 up its name, red, green, blue and a zero byte follow |
+| `04`, `08` | line style, line width, 32 bits each |
+| `40` | kind |
+| `0100` | count of attributes |
+
+An item that is left out is 0. The object's number and the attributes come next, without the link, and then the shape, with points of only x and y and no direction:
+
+| Class | Shape |
+|---|---|
+| 1 | line: two points, 8 bytes |
+| 2, 3 | arc and circle, as before |
+| 4, 6 | polygon: seven 32-bit numbers (kind, closed, count, and four more), points, sides. 4 was seen for walls and 6 for the rest |
+| 9 | text: position, angle, a double, alignment, text, letter height, a double, font, and more |
+| 10, 12 | dimensions: letter width, letter height, two doubles, 2 bytes, and on from the font as before |
+| 14 | placed symbol: position, three scales, angle, name |
+| 15 | embedded document |
+
+Other mask bits and classes surely exist; these are from two drawings.
+
+#### How this was checked
+
+All 12,718 objects in the drawings of 18 files of versions 401 and 402, and 5,268 more in their 280 symbols, end exactly on their stated length, every placed symbol has a definition, and every layer name is in the table. The drawings were laid beside the preview pictures that AutoSketch itself put in the files, and they agree, apart from embedded documents, which were not drawn. The box in the header equals the box of the lines in 8 of the 18 files, and is larger in 8, where text sticks out. In the other 2 it goes by the middle line of the walls.
+
+The end angle of 1,333 of 2,350 arcs lands on the end of a line; read as an angle swept it would be 341. Where curved sides meet on a smooth outline the middle kink is 9 degrees when the bulge is read as in DXF, and 60 or more for other readings.
+
+Two drawings exist in both an older version and 412. All 371 objects of the newer files read to their last byte, and the 370 that aren't embedded documents have the same coordinates, layers and attributes as the older ones.
 
 ## Open questions and notes
 
+- `.skf`: the settings in `Drawing Variables`, the kinds of marker, reports and light sources, version 413, and QuickCAD's own drawings, which were not looked at.
 - `.skd`: the settings, the 1990 files with 4-byte numbers, and dimensions outside version 9 are not worked out. Nothing was compared with the program's own screen or its DXF export.
 - The author of dexvert started a converter for `.skd` and stopped because of the many versions.
 
