@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["variCADDrawing"]
 opened_by: "closed program only"
 status: researched
-needs: ["date", "versions", "specification"]
+needs: ["date", "versions"]
 ---
 
 # VariCAD drawing

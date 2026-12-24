@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["protoCAD3DDrawing"]
 opened_by: "nothing found"
 status: researched
-needs: ["versions", "reverse engineering"]
+needs: ["versions"]
 ---
 
 # ProtoCAD 3D drawing

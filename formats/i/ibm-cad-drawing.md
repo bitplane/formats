@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["ibmCAD3XDrawing"]
 opened_by: "nothing found"
 status: researched
-needs: ["date", "specification"]
+needs: ["date"]
 ---
 
 # IBM CAD drawing

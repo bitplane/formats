@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["vectorWorksDrawing"]
 opened_by: "closed program only"
 status: researched
-needs: ["date", "reverse engineering"]
+needs: ["date"]
 ---
 
 # Vectorworks and MiniCAD drawing

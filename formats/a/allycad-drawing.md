@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["allyCADDrawing"]
 opened_by: "closed program only"
 status: researched
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+needs: ["date", "versions"]
 ---
 
 # AllyCAD drawing

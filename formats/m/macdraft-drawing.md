@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["macDraftDrawing"]
 opened_by: "open tool"
 status: researched
-needs: ["specification", "samples"]
+needs: []
 ---
 
 # MacDraft drawing

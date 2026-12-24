@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["megaCADProject"]
 opened_by: "nothing found"
 status: researched
-needs: ["date", "specification"]
+needs: ["date"]
 ---
 
 # MegaCAD drawing

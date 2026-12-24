@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["drafixWindowsCADDrawing"]
 opened_by: "closed program only"
 status: researched
-needs: ["specification"]
+needs: []
 ---
 
 # Drafix Windows CAD

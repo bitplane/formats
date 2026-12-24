@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["medusa2DCADDrawing"]
 opened_by: "closed program only"
 status: researched
-needs: ["versions", "specification"]
+needs: ["versions"]
 ---
 
 # Medusa 2D drawing
