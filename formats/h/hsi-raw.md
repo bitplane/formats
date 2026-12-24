@@ -45,12 +45,14 @@ Files have a version number at offset 6. deark knows version 4, and warns about 
 | deark | decodes the picture: 256 colours and full colour; refuses packed files and transparency |
 | XnView | named in its format list, depth unknown |
 | Image Alchemy | original program: reads and writes |
+| [Game Extractor](https://github.com/wattostudios/GameExtractor) | shows pictures with 256 colours and some usual widths |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
 Refer to the [Image Alchemy documentation](https://fileformats.archiveteam.org/wiki/Image_Alchemy), Appendix F.
+- [Game Extractor, `Viewer_RAW_MHWANH.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_RAW_MHWANH.java): the same files in the game Ecstatica II, not recognised as HSI Raw
 
 ## Samples
 
@@ -76,11 +78,31 @@ The .hst file extension is used by Image Alchemy when it generates a (picture of
 
 [MPlayer bitmap font](https://fileformats.archiveteam.org/wiki/MPlayer_bitmap_font) format uses an extension of HSI Raw, to support images wider than 65535 pixels. The origin of this extension is unknown.
 
-From deark: big-endian. `mhwanh`, the version (2 bytes), width, height, number of colours, two resolutions, gamma, packing and transparency (2 bytes each). The data starts at offset 32, with the colours first if there are any.
+### Layout
+
+From deark's source. Numbers have the high byte first.
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 6 | `mhwanh` |
+| 6 | 2 | version; deark knows 4 |
+| 8 | 2 | width; 0 in MPlayer's extension, where the width is in 4 bytes at 28 |
+| 10 | 2 | height |
+| 12 | 2 | number of colours in the palette; 0 for full colour |
+| 14 | 2 | resolution across |
+| 16 | 2 | resolution down |
+| 18 | 2 | gamma |
+| 20 | 2 | packing; 0 for none |
+| 22 | 2 | opacity; 0 for none |
+| 24 | 8 | not known |
+| 32 | | palette with 3 bytes for each colour: red, green, blue; then the pixels |
+
+The pixels go from top to bottom without filling: one byte each with a palette, otherwise red, green and blue.
 
 ## Open questions and notes
 
-None recorded yet.
+- How packed files and files with opacity are laid out isn't described here; deark refuses them.
+- The game Ecstatica II has its full-screen pictures in this format, see [Ecstatica II background](../e/ecstatica-2-background.md). Game Extractor takes the high byte of the width for a kind of picture and calculates the width from the low byte, which only fits some widths. It also takes the first byte of a colour for blue.
 
 ## Sources
 
@@ -89,3 +111,4 @@ None recorded yet.
 - [deark: `modules/misc2.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 186
 - [dexvert: `src/format/image/hsiRaw.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/hsiRaw.js)
+- [Game Extractor, `Viewer_RAW_MHWANH.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_RAW_MHWANH.java)

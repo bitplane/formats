@@ -39,6 +39,7 @@ Only one is known.
 | wuimg | decodes the picture |
 | lmp2ppm | used by dexvert to convert |
 | Noesis | used by dexvert to convert |
+| [Game Extractor](https://github.com/wattostudios/GameExtractor) | shows the picture in grey |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -46,6 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [LMP](https://quakewiki.org/wiki/.lmp), Quake Wiki
 - [`wad.h`](https://github.com/id-Software/Quake/blob/master/WinQuake/wad.h), id Software: the structure `qpic_t` in the game's own source
+- [Game Extractor, `Viewer_WAD_WAD2_LMP.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_WAD_WAD2_LMP.java): the same layout, in the game Eternal War: Shadows of Light
 
 ## Samples
 
@@ -74,3 +76,4 @@ None recorded yet.
 - [dexvert: `src/format/image/quakeGFXLMP.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/quakeGFXLMP.js)
 - <https://quakewiki.org/wiki/.lmp>
 - <https://github.com/id-Software/Quake/blob/master/WinQuake/wad.h>
+- [Game Extractor, `Viewer_WAD_WAD2_LMP.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_WAD_WAD2_LMP.java)

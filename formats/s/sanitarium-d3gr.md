@@ -38,6 +38,7 @@ None recorded.
 |---|---|
 | [ScummVM](https://www.scummvm.org/) | plays the game |
 | [scummvm-tools](https://github.com/scummvm/scummvm-tools) | `extract_asylum` takes the resources out of a pack |
+| [Game Extractor](https://github.com/wattostudios/GameExtractor) | shows the picture |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -45,6 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - ScummVM: [`graphics.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/asylum/system/graphics.cpp) for frames, [`screen.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/asylum/system/screen.cpp) for palettes, [`text.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/asylum/system/text.cpp) for fonts and [`respack.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/asylum/respack.cpp) for the packs
 - scummvm-tools: [`extract_asylum.cpp`](https://github.com/scummvm/scummvm-tools/blob/bb4c90c16c7ae7b081f5acdc11f7ff00819ff9ce/engines/asylum/extract_asylum.cpp)
+- [Game Extractor, `Viewer_000_2_D3GR.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_000_2_D3GR.java): frames and palettes
 
 ## Samples
 
@@ -73,7 +75,8 @@ A 32-bit count, then a 32-bit offset for each resource. A resource ends where th
 | 0 | 4 | `D3GR` |
 | 4 | 4 | flags. 0x20 in the second byte marks a palette. |
 | 8 | 4 | where the frames start |
-| 12 | 12 | meaning not known |
+| 12 | 4 | where the palette starts, if there is one |
+| 16 | 8 | meaning not known. Game Extractor says that a list of numbers may start at the place given at offset 16. |
 | 24 | 2 | number of frames |
 | 26 | 2 | width of the widest frame |
 | 28 | 4 each | offset of each frame, counted from where the frames start |
@@ -94,11 +97,11 @@ There is no packing. Note that the height comes before the width. A font has a f
 
 ### Palette
 
-At the place given at offset 8: the number of colours (2 bytes), the first colour (1 byte) and a byte that is not used. Then red, green and blue for each colour, 0 to 63.
+At the place given at offset 12: the number of colours (2 bytes), the first colour (1 byte) and a byte that is not used. Then red, green and blue for each colour, 0 to 63.
 
 ## Open questions and notes
 
-- One search for a description outside ScummVM found none.
+- Game Extractor's reader has the same layout for frames and palettes. It takes the two bytes after the number of colours for the same number again, and adds 50 to each colour to make the picture brighter.
 
 ## Sources
 
@@ -108,3 +111,4 @@ At the place given at offset 8: the number of colours (2 bytes), the first colou
 - [`text.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/asylum/system/text.cpp)
 - [`respack.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/asylum/respack.cpp)
 - [`extract_asylum.cpp`](https://github.com/scummvm/scummvm-tools/blob/bb4c90c16c7ae7b081f5acdc11f7ff00819ff9ce/engines/asylum/extract_asylum.cpp)
+- [Game Extractor, `Viewer_000_2_D3GR.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_000_2_D3GR.java)
