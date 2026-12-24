@@ -1,12 +1,12 @@
 ---
 id: procad-plus-drawing
 name: "ProCAD+ drawing"
-also_known_as: []
+also_known_as: ["CADet drawing", "ProCAD drawing"]
 kinds: ["vector"]
 extensions: []
 mime_types: []
 platforms: ["Acorn RISC OS"]
-developers: []
+developers: ["Minerva Software"]
 first_released: ""
 date_basis: "unknown"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "developer"]
+needs: ["date"]
 ---
 
 # ProCAD+ drawing
@@ -27,17 +27,21 @@ Drawings and symbol libraries from ProCAD+, a 2D drawing program for Acorn compu
 ## How to recognise it
 
 - Begins with `PCAD`, then the number 6 as a 32-bit integer, low byte first.
+- Older drawings, from CADet and ProCAD, begin with `MCAD` and the number 1.
 - On the disc the files have RISC OS file type C33.
 
 ## Versions and variants
 
-All files seen have the number 6. A symbol library has the same layout as a drawing, with symbols and no objects.
+All ProCAD+ files seen have the number 6. A symbol library has the same layout as a drawing, with symbols and no objects.
+
+CADet and ProCAD from Minerva Software came before ProCAD+, and their files begin with `MCAD`. The records are the same, but the head is different, and angles are in 1/32 degree. See below.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | ProCAD+ (RISC OS) | makes and opens them; not tried |
+| CADet, ProCAD (RISC OS) | make and open the older ones; not tried |
 
 ## Documentation
 
@@ -46,6 +50,7 @@ None found for the file. The demo has a list of the program's functions.
 ## Samples
 
 - 8 drawings, 10 symbol libraries and 2 empty map sheets with symbols, with the demo on [Risc World 2](https://discmaster.textfiles.com/browse/11282)
+- A drawing and a library of 49 map symbols from CADet, with its demo, in item [20936](https://discmaster.textfiles.com/browse/20936) on DiscMaster
 
 ## Original software
 
@@ -112,9 +117,27 @@ A dimension is a group of lines with arrowheads and a text.
 
 Checks on the 8 drawings: all 150 placed symbols lead to a symbol with the same name, all 20 areas of hatching have an even number of points and lie in their box, and every circle, arc and ellipse fits its box.
 
+### Older files, `MCAD`
+
+The two files from CADet were read to the last byte with the records above. The drawing, a map, and all 49 symbols were drawn and look right. No placed symbols, groups or dimensions were in them.
+
+| Offset | Contents |
+|---|---|
+| 0 | `MCAD` |
+| 4 | 1 |
+| 8, 12, 16 | as in ProCAD+: symbols, objects, end of the objects |
+| 24, 28 | width and height of the sheet |
+| 0x9C | colours, 4 bytes each: 0, red, green, blue. Colour 0 is white and 1 black |
+| 0xDC | 8 windows, 32 bytes each, with a name from the 16th byte |
+| 0x1DC | names of 32 layers, 24 bytes each |
+| 0x4DC | names of 32 text classes, 24 bytes each |
+| 0x7DC | symbols and objects |
+
+In a text, offset 56 has a number from 0 to 3, probably the font, and the text begins at 60. The byte for the layer is 0 in every record.
+
 ## Open questions and notes
 
-- The date, and who made the program.
+- The date. Minerva Software made CADet and ProCAD, and probably ProCAD+.
 - The flags in the kind of a record, and the exact meaning of alignment and class in texts.
 - Parallel lines, which the program has as an object, are not in the samples.
 
