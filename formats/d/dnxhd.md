@@ -56,6 +56,7 @@ None recorded yet.
 ## Related formats
 
 - [Material eXchange Format (MXF)](../m/material-exchange-format.md) and [QuickTime movie (MOV)](../q/quicktime-movie.md) are the usual files around it
+- [Apple ProRes](../p/prores-video.md), a code for the same purpose
 
 ## Technical specification
 

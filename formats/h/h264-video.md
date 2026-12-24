@@ -60,6 +60,7 @@ None recorded yet.
 ## Related formats
 
 - [H.265 / HEVC video](../h/h265-video.md), its follower
+- [Sorenson Video 3](../s/sorenson-video-3.md), built on an early draft
 - [MP4 and the ISO base media format](../m/mp4-iso-media.md) tells how the units stand in MP4
 
 ## Technical specification

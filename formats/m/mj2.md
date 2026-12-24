@@ -65,6 +65,7 @@ None recorded yet.
 
 - [JPEG 2000 codestream](../j/jpeg-2000-codestream.md): how each picture is packed
 - [JP2](../j/jp2.md): the format for single pictures
+- [Motion JPEG](../m/mjpeg-video.md): the same idea with JPEG
 
 ## Technical specification
 

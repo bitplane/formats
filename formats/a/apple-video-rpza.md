@@ -56,7 +56,8 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [QuickTime Animation](../q/quicktime-animation.md), another early code of QuickTime
+- [Microsoft Video 1](../m/microsoft-video-1.md), a similar plan with blocks of 4 × 4 pixels
 
 ## Technical specification
 

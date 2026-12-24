@@ -24,7 +24,7 @@ needs: []
 
 WebP is an image file format developed by Google, primarily intended for use on web pages. WebP files can be either static images or animations with no sound.
 
-It can use either lossy or lossless compression. Its lossy compression is based on portions of the [VP8](https://fileformats.archiveteam.org/wiki/VP8) video compression format.
+It can use either lossy or lossless compression. Its lossy compression is based on portions of the [VP8](../v/vp8-video.md) video compression format.
 
 It uses the [RIFF](https://fileformats.archiveteam.org/wiki/RIFF) container format.
 
@@ -95,6 +95,7 @@ None recorded yet.
 ## Related formats
 
 - [WebP 2](../w/webp-2.md): an experiment to improve on it
+- [VP8](../v/vp8-video.md): the video code used with loss
 - [GIF](../g/gif.md): what it is meant to replace
 
 ## Technical specification

@@ -57,6 +57,7 @@ None recorded yet.
 ## Related formats
 
 - [MPEG program stream](../m/mpeg-program-stream.md) and [MPEG transport stream](../m/mpeg-transport-stream.md): containers for films
+- [MPEG-2 video](../m/mpeg-2-video.md): the code of the picture
 - [DVB subtitles](../d/dvb-subtitle.md), [Portable Font Resource (PFR)](../p/portable-font-resource.md): other files of the same receivers
 
 ## Technical specification

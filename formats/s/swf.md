@@ -70,6 +70,7 @@ None recorded yet.
 
 - [JPEG](../j/jpeg.md): pictures of this kind can be stored inside
 - [Flash Color Set](../f/flash-color-set.md): the palettes of the program Flash
+- [Sorenson Spark](../s/sorenson-spark.md) and [On2 VP6](../v/vp6-video.md): codes of the films inside
 
 ## Technical specification
 

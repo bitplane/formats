@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [Motion JPEG](../m/mjpeg-video.md), the code of the pictures
 
 ## Technical specification
 

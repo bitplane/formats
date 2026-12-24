@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [On2 VP3](../v/vp3-video.md), the code of the pictures
 
 ## Technical specification
 

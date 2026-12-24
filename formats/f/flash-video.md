@@ -60,6 +60,7 @@ None recorded yet.
 ## Related formats
 
 - [SWF](../s/swf.md) can hold the same pictures
+- [Sorenson Spark](../s/sorenson-spark.md), [On2 VP6](../v/vp6-video.md) and [H.264](../h/h264-video.md), codes of the pictures
 
 ## Technical specification
 

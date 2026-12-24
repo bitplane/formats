@@ -56,7 +56,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [MPEG-2 video](../m/mpeg-2-video.md), whose codes it uses
 
 ## Technical specification
 

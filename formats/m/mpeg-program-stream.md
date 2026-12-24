@@ -64,6 +64,7 @@ None recorded yet.
 ## Related formats
 
 - [MPEG transport stream](../m/mpeg-transport-stream.md)
+- [MPEG-1 video](../m/mpeg-1-video.md) and [MPEG-2 video](../m/mpeg-2-video.md), the codes of the pictures
 - [CRI Sofdec2 USM](../c/cri-sofdec2-usm.md), the follower of Sofdec
 
 ## Technical specification

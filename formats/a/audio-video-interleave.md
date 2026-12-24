@@ -58,6 +58,10 @@ None recorded yet.
 ## Related formats
 
 - [Imagination Pilots Matte Animation](../i/imagination-pilots-matte.md) and [Karl Morton's Video Codec](../k/karl-morton-video.md) are packings that are found in this format.
+- Codes of Microsoft: [Microsoft Video 1](../m/microsoft-video-1.md), [Microsoft RLE](../m/microsoft-rle-video.md), [Microsoft MPEG-4 and Windows Media Video 7 and 8](../m/ms-mpeg4-video.md)
+- Codes of Intel: Indeo [2](../i/indeo-2.md), [3](../i/indeo-3.md), [4](../i/indeo-4.md), [5](../i/indeo-5.md)
+- Codes without loss: [Huffyuv](../h/huffyuv.md), [Lagarith](../l/lagarith.md), [Ut Video](../u/ut-video.md), [MagicYUV](../m/magicyuv.md), [FFV1](../f/ffv1.md), [TechSmith Screen Codec](../t/techsmith-screen-codec.md)
+- Others: [Cinepak](../c/cinepak.md), [Motion JPEG](../m/mjpeg-video.md), [MPEG-4 Visual](../m/mpeg-4-visual.md), [On2 VP3](../v/vp3-video.md), [On2 VP6](../v/vp6-video.md), [On2 VP7](../v/vp7-video.md)
 
 ## Technical specification
 

@@ -1,7 +1,7 @@
 ---
 id: ogg-video
 name: "Ogg video"
-also_known_as: ["Ogg", "OGV", "OGM", "Theora", "Ogg Media"]
+also_known_as: ["Ogg", "OGV", "OGM", "Ogg Media"]
 kinds: ["video"]
 extensions: ["ogv", "ogg", "ogm", "ogx"]
 mime_types: ["video/ogg"]
@@ -57,7 +57,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [Theora](../t/theora-video.md), the usual code of the pictures
 
 ## Technical specification
 

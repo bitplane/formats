@@ -56,6 +56,7 @@ None recorded yet.
 ## Related formats
 
 - [QuickTime movie (MOV)](../q/quicktime-movie.md) is the file around it
+- [Apple ProRes](../p/prores-video.md), the code for finished pictures
 
 ## Technical specification
 

@@ -55,6 +55,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Related formats
 
 - [Audio Video Interleave (AVI)](../a/audio-video-interleave.md) is the file around it
+- [Huffyuv](../h/huffyuv.md) and [Lagarith](../l/lagarith.md), other codes without loss
 - [MSU Screen Capture Lossless (SCLS)](../m/msu-screen-capture.md), by the same makers
 
 ## Technical specification

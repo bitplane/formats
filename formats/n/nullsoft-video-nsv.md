@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [On2 VP3](../v/vp3-video.md), [On2 VP6](../v/vp6-video.md) (with VP5) and [VP8](../v/vp8-video.md), codes of the pictures
 
 ## Technical specification
 

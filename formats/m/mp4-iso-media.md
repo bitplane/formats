@@ -59,6 +59,7 @@ None recorded yet.
 ## Related formats
 
 - [QuickTime movie (MOV)](../q/quicktime-movie.md), from which it was made
+- [MPEG-4 Visual](../m/mpeg-4-visual.md), [H.263](../h/h263-video.md), [H.264](../h/h264-video.md), [H.265](../h/h265-video.md) and [AV1](../a/av1-video.md), codes of the pictures
 
 ## Technical specification
 

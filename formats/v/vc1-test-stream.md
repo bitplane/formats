@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [VC-1 and Windows Media Video 9](../v/vc1-video.md), the code of the pictures
 
 ## Technical specification
 

@@ -55,7 +55,8 @@ None recorded yet.
 
 ## Related formats
 
-- [MPEG program stream](../m/mpeg-program-stream.md), for its followers MPEG-1 and MPEG-2
+- [MPEG-1 video](../m/mpeg-1-video.md) and [H.263](../h/h263-video.md), its followers
+- [MPEG program stream](../m/mpeg-program-stream.md), a file around MPEG-1 and MPEG-2
 
 ## Technical specification
 

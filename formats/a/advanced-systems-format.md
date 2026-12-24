@@ -60,6 +60,8 @@ None recorded yet.
 ## Related formats
 
 - [Windows Recorded TV Show (WTV)](../w/windows-recorded-tv.md), the follower of DVR-MS
+- [Microsoft MPEG-4 and Windows Media Video 7 and 8](../m/ms-mpeg4-video.md) and [VC-1 and Windows Media Video 9](../v/vc1-video.md), the usual codes of the pictures
+- [MPEG-2 video](../m/mpeg-2-video.md), the code in DVR-MS files
 
 ## Technical specification
 

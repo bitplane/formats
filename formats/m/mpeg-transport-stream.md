@@ -59,6 +59,7 @@ None recorded yet.
 ## Related formats
 
 - [MPEG program stream](../m/mpeg-program-stream.md) has the same pieces of tracks (PES)
+- [MPEG-2 video](../m/mpeg-2-video.md), [H.264](../h/h264-video.md), [H.265](../h/h265-video.md) and [VC-1 and Windows Media Video 9](../v/vc1-video.md), codes of the pictures
 
 ## Technical specification
 

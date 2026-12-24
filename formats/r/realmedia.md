@@ -1,7 +1,7 @@
 ---
 id: realmedia
 name: "RealMedia and RealVideo"
-also_known_as: ["RM", "RMVB", "RealVideo", "IVR", "Internet Video Recording"]
+also_known_as: ["RM", "RMVB", "IVR", "Internet Video Recording"]
 kinds: ["video"]
 extensions: ["rm", "rmvb", "rv", "ivr", "rmf"]
 mime_types: []
@@ -57,7 +57,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [RealVideo](../r/realvideo.md), the codes of the pictures
 
 ## Technical specification
 
@@ -95,7 +95,7 @@ A recording: `.REC`, 0, number of facts (4). A fact: kind (1), size of the name 
 
 ## Open questions and notes
 
-- How RealVideo itself is packed isn't described here. RV30 and RV40 are close to H.264, the older ones to H.263.
+- How the pictures are packed is on the page [RealVideo](../r/realvideo.md). RV30 and RV40 are close to H.264, the older ones to H.263.
 - In version 2 the place of `INDX` in `PROP` and the places in `INDX` have 8 bytes, `INDX` has 4 more bytes before its entries, and `DATA` has 12 more bytes before the place of the next `DATA`.
 - FFmpeg names only some of the fields that it skips. Their meaning is from its remarks.
 

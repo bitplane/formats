@@ -59,6 +59,7 @@ None recorded yet.
 ## Related formats
 
 - [Sega FILM (CPK)](../s/sega-film.md): films with this packing on the Sega Saturn
+- [Intel Indeo 3](../i/indeo-3.md): a rival of the time
 
 ## Technical specification
 
