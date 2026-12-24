@@ -1,6 +1,6 @@
 # All formats
 
-2882 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+2883 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -2325,6 +2325,7 @@
 |  | [CAD-3D object file](formats/c/cad-3d-object.md) | 3d2 3d | 3D model or scene | closed program only |
 |  | [Cadath CGF](formats/c/cadath-cgf.md) | cgf | raster | open tool |
 |  | [Cadath KGF](formats/c/cadath-kgf.md) | kgf | raster | open tool |
+|  | [CADintosh drawing](formats/c/cadintosh-drawing.md) |  | vector | closed program only |
 |  | [Cadlogic Instinct drawing](formats/c/cadlogic-instinct-drawing.md) | dp | vector | nothing found |
 |  | [Campus CAD drawing](formats/c/campus-cad-drawing.md) | cad sym | vector | closed program only |
 |  | [Candy Soft BMPRLE picture](formats/c/candy-soft-bmprle.md) | bmp | raster | open tool |
