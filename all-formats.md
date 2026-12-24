@@ -1,6 +1,6 @@
 # All formats
 
-2211 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+2212 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -596,6 +596,7 @@
 | ~1990 | [PrintPartner font](formats/p/printpartner-font.md) | fon | game graphics, sprite or bitmap font | nothing found |
 | 1990 | [Professional Draw](formats/p/professional-draw.md) | pdraw page clips pdfont | vector | library |
 | 1990 | [PSD](formats/p/psd.md) | psd | raster | library |
+| 1990 | [Rad CAD drawing](formats/r/rad-cad-drawing.md) | cad | vector, 3d | nothing found |
 | ~1990 | [RenderMan zfile](formats/r/renderman-zfile.md) | z zfile | raster | open tool |
 | ?1990 | [RLI](formats/r/rli.md) | rli | raster | closed program only |
 | ~1990 | [SDW (AmiDraw)](formats/s/sdw-amidraw.md) | sdw | vector | closed program only |
