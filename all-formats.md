@@ -1,6 +1,6 @@
 # All formats
 
-3901 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+3902 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -3750,6 +3750,7 @@
 |  | [Superbike World Championship MTT textures](formats/s/superbike-mtt.md) | mtt | raster, texture, catalogue or container | open tool |
 |  | [SuperPrint spool file (IMF)](formats/s/superprint-imf.md) |  | document, catalogue or container | closed program only |
 |  | [SuperTux font](formats/s/supertux-font.md) | stf | game graphics, sprite or bitmap font | open tool |
+|  | [SURFCAM part](formats/s/surfcam-part.md) | dsn | 3D model or scene, vector | closed program only |
 |  | [SVGB](formats/s/svgb.md) | svgb | vector, icon or cursor | open tool |
 |  | [SVIU GBP picture](formats/s/sviu-gbp.md) | gbp | raster | open tool |
 |  | [SVIU KBP picture](formats/s/sviu-kbp.md) | kbp | raster | open tool |
@@ -6863,6 +6864,7 @@
 - STX: see [Data Stitch STX embroidery](formats/d/data-stitch-stx-embroidery.md)
 - STX: see [SRD texture container (Danganronpa)](formats/s/spike-chunsoft-srd.md)
 - SURF: see [Digital Surf SUR and PRO](formats/d/digital-surf-sur.md)
+- SURFCAM design file: see [SURFCAM part](formats/s/surfcam-part.md)
 - SVC: see [H.264 / AVC video](formats/h/h264-video.md)
 - SVF: see [OOMMF vector field](formats/o/oommf-ovf.md)
 - SVM: see [StarView Metafile](formats/s/starview-metafile.md)
