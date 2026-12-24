@@ -3,7 +3,7 @@ id: fit2d-spreadsheet
 name: "Fit2D spreadsheet"
 also_known_as: ["Fit2D .spr"]
 kinds: ["scientific or geospatial"]
-extensions: [".spr"]
+extensions: ["spr"]
 mime_types: []
 platforms: []
 developers: ["European Synchrotron Radiation Facility (ESRF)"]

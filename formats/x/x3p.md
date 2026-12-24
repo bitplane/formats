@@ -3,7 +3,7 @@ id: x3p
 name: "X3P (ISO 5436-2, ISO 25178-72)"
 also_known_as: ["OpenGPS X3P", "XML 3-D Surface Profile"]
 kinds: ["scientific or geospatial"]
-extensions: [".x3p"]
+extensions: ["x3p"]
 mime_types: []
 platforms: []
 developers: ["OpenGPS"]

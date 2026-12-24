@@ -3,7 +3,7 @@ id: femtoscan
 name: "FemtoScan SPM and text"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".spm", ".txt"]
+extensions: ["spm", "txt"]
 mime_types: []
 platforms: []
 developers: []

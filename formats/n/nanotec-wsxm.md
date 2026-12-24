@@ -3,7 +3,7 @@ id: nanotec-wsxm
 name: "WSxM data"
 also_known_as: ["Nanotec WSxM", "WSxM curves"]
 kinds: ["scientific or geospatial"]
-extensions: [".stp", ".top", ".tom", ".cur"]
+extensions: ["stp", "top", "tom", "cur"]
 mime_types: ["application/x-wsxm-spm", "application/x-wsxm-curve"]
 platforms: []
 developers: ["Nanotec Electronica", "WSxM solutions"]

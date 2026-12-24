@@ -3,7 +3,7 @@ id: silkroad-ddj
 name: "DDJ texture (Silkroad Online)"
 also_known_as: ["JMXVDDJ"]
 kinds: ["texture"]
-extensions: [".ddj"]
+extensions: ["ddj"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Joymax"]

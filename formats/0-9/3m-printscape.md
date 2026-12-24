@@ -3,7 +3,7 @@ id: 3m-printscape
 name: "3M Printscape document"
 also_known_as: ["PSC", "STD"]
 kinds: ["document, catalogue or container"]
-extensions: [".psc .std"]
+extensions: ["psc", "std"]
 mime_types: []
 platforms: ["Windows", "Mac OS"]
 developers: ["3M", "SureThing"]

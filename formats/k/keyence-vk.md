@@ -3,7 +3,7 @@ id: keyence-vk
 name: "Keyence VK"
 also_known_as: ["VK3", "VK4", "VK6", "VK7"]
 kinds: ["scientific or geospatial"]
-extensions: [".vk3", ".vk4", ".vk6", ".vk7"]
+extensions: ["vk3", "vk4", "vk6", "vk7"]
 mime_types: []
 platforms: []
 developers: ["Keyence"]

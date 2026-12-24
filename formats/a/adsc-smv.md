@@ -3,7 +3,7 @@ id: adsc-smv
 name: "ADSC and d*TREK image (SMV)"
 also_known_as: ["SMV", "ADSC Quantum", "d*TREK image"]
 kinds: ["scientific or geospatial"]
-extensions: [".img"]
+extensions: ["img"]
 mime_types: []
 platforms: []
 developers: ["Area Detector Systems Corporation (ADSC)", "Molecular Structure Corporation (later Rigaku)"]

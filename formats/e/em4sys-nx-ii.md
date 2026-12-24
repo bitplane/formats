@@ -3,7 +3,7 @@ id: em4sys-nx-ii
 name: "EM4SYS NX II"
 also_known_as: ["NX II"]
 kinds: ["scientific or geospatial"]
-extensions: [".bmp"]
+extensions: ["bmp"]
 mime_types: []
 platforms: []
 developers: ["EM4SYS"]

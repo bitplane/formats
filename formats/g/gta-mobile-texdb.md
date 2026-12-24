@@ -3,7 +3,7 @@ id: gta-mobile-texdb
 name: "Texture database (GTA mobile versions)"
 also_known_as: ["TexDB"]
 kinds: ["texture", "document, catalogue or container"]
-extensions: [".txt", ".dat", ".toc", ".tmb", ".sz"]
+extensions: ["txt", "dat", "toc", "tmb", "sz"]
 mime_types: []
 platforms: ["Android", "iOS", "PlayStation 3"]
 developers: []

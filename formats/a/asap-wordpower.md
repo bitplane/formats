@@ -3,7 +3,7 @@ id: asap-wordpower
 name: "ASAP WordPower presentation"
 also_known_as: ["ASP", "SPC ASAP"]
 kinds: ["document, catalogue or container"]
-extensions: [".asp"]
+extensions: ["asp"]
 mime_types: ["application/x-asap"]
 platforms: ["Windows"]
 developers: ["Software Publishing Corporation"]

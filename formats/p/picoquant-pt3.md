@@ -3,7 +3,7 @@ id: picoquant-pt3
 name: "PicoQuant PicoHarp T3 data (PT3)"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".pt3"]
+extensions: ["pt3"]
 mime_types: []
 platforms: []
 developers: ["PicoQuant"]

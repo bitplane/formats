@@ -3,7 +3,7 @@ id: company-logo-designer
 name: "Company Logo Designer project"
 also_known_as: []
 kinds: ["document, catalogue or container", "vector"]
-extensions: [".companylogo"]
+extensions: ["companylogo"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["IT-Services Thomas Holz"]

@@ -3,7 +3,7 @@ id: ipod-game-pix
 name: "iPod game pictures (PIX, LCD5)"
 also_known_as: ["LCD5"]
 kinds: ["texture", "raster"]
-extensions: [".pix", ".lcd5"]
+extensions: ["pix", "lcd5"]
 mime_types: []
 platforms: ["iPod"]
 developers: []

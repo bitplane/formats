@@ -3,7 +3,7 @@ id: mapsheets-map
 name: "ERDAS MapSheets map"
 also_known_as: ["MMP"]
 kinds: ["document, catalogue or container"]
-extensions: [".mmp"]
+extensions: ["mmp"]
 mime_types: []
 platforms: []
 developers: ["ERDAS"]

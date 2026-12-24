@@ -3,7 +3,7 @@ id: descent-pig
 name: "PIG and POG textures (Descent)"
 also_known_as: ["POG", "PPIG", "DPOG"]
 kinds: ["texture", "game graphics, sprite or bitmap font"]
-extensions: [".pig", ".pog"]
+extensions: ["pig", "pog"]
 mime_types: []
 platforms: ["MS-DOS", "Mac OS"]
 developers: ["Parallax Software"]

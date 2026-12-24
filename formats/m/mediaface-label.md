@@ -3,7 +3,7 @@ id: mediaface-label
 name: "Neato MediaFACE label"
 also_known_as: ["NTF", "MFP", "NTP", "NTT"]
 kinds: ["document, catalogue or container"]
-extensions: [".ntf .mfp .ntp .ntt"]
+extensions: ["ntf", "mfp", "ntp", "ntt"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Neato", "Fellowes"]

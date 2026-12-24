@@ -3,7 +3,7 @@ id: openoffice-impress-sxi
 name: "OpenOffice.org Impress presentation"
 also_known_as: ["SXI", "StarOffice Impress presentation"]
 kinds: ["document, catalogue or container", "vector"]
-extensions: [".sxi .sti"]
+extensions: ["sxi", "sti"]
 mime_types: ["application/vnd.sun.xml.impress", "application/vnd.sun.xml.impress.template"]
 platforms: []
 developers: ["Sun Microsystems"]

@@ -3,7 +3,7 @@ id: gwyddion-gwy
 name: "Gwyddion native data (GWY)"
 also_known_as: ["GWY"]
 kinds: ["scientific or geospatial"]
-extensions: [".gwy"]
+extensions: ["gwy"]
 mime_types: ["application/x-gwyddion-spm"]
 platforms: []
 developers: ["David Nečas and Petr Klapetek"]

@@ -3,7 +3,7 @@ id: shadowkey-ztx
 name: "ZTX textures (Shadowkey)"
 also_known_as: []
 kinds: ["texture"]
-extensions: [".ztx"]
+extensions: ["ztx"]
 mime_types: []
 platforms: ["Nokia N-Gage"]
 developers: ["Vir2L Studios"]

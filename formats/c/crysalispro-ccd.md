@@ -3,7 +3,7 @@ id: crysalispro-ccd
 name: "CrysAlisPro CCD characteristics"
 also_known_as: ["CrysAlisPro mask"]
 kinds: ["scientific or geospatial"]
-extensions: [".ccd"]
+extensions: ["ccd"]
 mime_types: []
 platforms: []
 developers: ["Oxford Diffraction (later Rigaku Oxford Diffraction)"]

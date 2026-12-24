@@ -3,7 +3,7 @@ id: graph-in-the-box
 name: "Graph-in-the-Box presentation"
 also_known_as: ["GIW"]
 kinds: ["document, catalogue or container", "vector"]
-extensions: [".giw .mas"]
+extensions: ["giw", "mas"]
 mime_types: []
 platforms: ["Windows"]
 developers: []

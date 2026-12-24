@@ -3,7 +3,7 @@ id: igor-binary-wave
 name: "Igor binary wave and packed experiment"
 also_known_as: ["IBW", "PXP", "Asylum Research MFP-3D"]
 kinds: ["scientific or geospatial"]
-extensions: [".ibw", ".pxp"]
+extensions: ["ibw", "pxp"]
 mime_types: []
 platforms: []
 developers: ["WaveMetrics"]

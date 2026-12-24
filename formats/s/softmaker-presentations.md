@@ -3,7 +3,7 @@ id: softmaker-presentations
 name: "SoftMaker Presentations document"
 also_known_as: ["PRDX", "PRD"]
 kinds: ["document, catalogue or container"]
-extensions: [".prdx .prd"]
+extensions: ["prdx", "prd"]
 mime_types: []
 platforms: ["Windows", "macOS", "Linux"]
 developers: ["SoftMaker"]

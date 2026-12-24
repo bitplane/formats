@@ -3,7 +3,7 @@ id: fit2d-binary
 name: "Fit2D binary data"
 also_known_as: ["Fit2D .f2d"]
 kinds: ["scientific or geospatial"]
-extensions: [".f2d"]
+extensions: ["f2d"]
 mime_types: []
 platforms: []
 developers: ["European Synchrotron Radiation Facility (ESRF)"]

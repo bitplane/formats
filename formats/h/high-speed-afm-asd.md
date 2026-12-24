@@ -3,7 +3,7 @@ id: high-speed-afm-asd
 name: "ASD (high-speed atomic force microscope)"
 also_known_as: ["ASD"]
 kinds: ["scientific or geospatial"]
-extensions: [".asd"]
+extensions: ["asd"]
 mime_types: []
 platforms: []
 developers: []

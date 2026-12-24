@@ -3,7 +3,7 @@ id: uniform-office-format
 name: "Uniform Office Format (UOF)"
 also_known_as: ["UOF", "Unified Office Format", "标文通"]
 kinds: ["document, catalogue or container", "vector"]
-extensions: [".uop .uof"]
+extensions: ["uop", "uof"]
 mime_types: []
 platforms: []
 developers: []

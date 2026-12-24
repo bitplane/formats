@@ -3,7 +3,7 @@ id: prezi-pez
 name: "Prezi presentation"
 also_known_as: ["PEZ"]
 kinds: ["document, catalogue or container"]
-extensions: [".pez"]
+extensions: ["pez"]
 mime_types: []
 platforms: ["Windows", "macOS"]
 developers: ["Prezi"]

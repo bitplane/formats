@@ -3,7 +3,7 @@ id: waltex
 name: "WALTEX (Where's My Water?)"
 also_known_as: ["Walaber texture"]
 kinds: ["texture"]
-extensions: [".waltex"]
+extensions: ["waltex"]
 mime_types: []
 platforms: []
 developers: ["Walaber"]

@@ -3,7 +3,7 @@ id: atlus-gap
 name: "GAP animation (Atlus)"
 also_known_as: ["GFS0", "GMD animation"]
 kinds: ["animation"]
-extensions: [".gap"]
+extensions: ["gap"]
 mime_types: []
 platforms: []
 developers: ["Atlus"]

@@ -3,7 +3,7 @@ id: kpresenter-kpr
 name: "KPresenter presentation"
 also_known_as: ["KPR", "KPT"]
 kinds: ["document, catalogue or container", "vector"]
-extensions: [".kpr .kpt"]
+extensions: ["kpr", "kpt"]
 mime_types: ["application/x-kpresenter"]
 platforms: ["Unix", "Linux"]
 developers: ["KDE"]

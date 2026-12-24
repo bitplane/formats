@@ -3,7 +3,7 @@ id: artemis-presents
 name: "Artemis Presents! document"
 also_known_as: ["MTRA"]
 kinds: ["vector", "document, catalogue or container"]
-extensions: [".apr"]
+extensions: ["apr"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Micro Synergy", "Lucas Management Systems"]

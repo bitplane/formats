@@ -3,7 +3,7 @@ id: kid-pix-slide-show
 name: "Kid Pix slide show"
 also_known_as: ["KPP"]
 kinds: ["animation", "document, catalogue or container"]
-extensions: [".kpp"]
+extensions: ["kpp"]
 mime_types: []
 platforms: ["Windows", "Mac OS"]
 developers: ["Software MacKiev", "Broderbund"]

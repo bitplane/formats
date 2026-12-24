@@ -3,7 +3,7 @@ id: forever-artisan-project
 name: "FOREVER Artisan project"
 also_known_as: ["A6PROJ"]
 kinds: ["document, catalogue or container"]
-extensions: [".a6proj"]
+extensions: ["a6proj"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Panstoria", "FOREVER"]

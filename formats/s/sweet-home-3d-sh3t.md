@@ -3,7 +3,7 @@ id: sweet-home-3d-sh3t
 name: "SH3T texture library (Sweet Home 3D)"
 also_known_as: []
 kinds: ["texture", "document, catalogue or container"]
-extensions: [".sh3t"]
+extensions: ["sh3t"]
 mime_types: []
 platforms: ["Windows", "Mac OS X", "Linux"]
 developers: ["eTeks"]

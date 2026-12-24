@@ -3,7 +3,7 @@ id: nt-mdt
 name: "NT-MDT data (MDT)"
 also_known_as: ["MDT"]
 kinds: ["scientific or geospatial"]
-extensions: [".mdt", ".sxml"]
+extensions: ["mdt", "sxml"]
 mime_types: []
 platforms: []
 developers: ["NT-MDT"]

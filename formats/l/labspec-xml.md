@@ -3,7 +3,7 @@ id: labspec-xml
 name: "LabSpec XML"
 also_known_as: ["Horiba Jobin Yvon XML"]
 kinds: ["scientific or geospatial"]
-extensions: [".xml"]
+extensions: ["xml"]
 mime_types: []
 platforms: []
 developers: ["Horiba Jobin Yvon"]

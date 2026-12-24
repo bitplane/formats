@@ -3,7 +3,7 @@ id: project-zomboid-pack
 name: "Project Zomboid texture pack"
 also_known_as: ["PZPK"]
 kinds: ["texture", "document, catalogue or container"]
-extensions: [".pack"]
+extensions: ["pack"]
 mime_types: []
 platforms: []
 developers: ["The Indie Stone"]

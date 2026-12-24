@@ -3,7 +3,7 @@ id: surfstand-sdf
 name: "Surface Data File (SDF)"
 also_known_as: ["BCR SDF", "ISO 25178-71 SDF", "Micromap SDFA"]
 kinds: ["scientific or geospatial"]
-extensions: [".sdf", ".sdfa"]
+extensions: ["sdf", "sdfa"]
 mime_types: []
 platforms: []
 developers: []

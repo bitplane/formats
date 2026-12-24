@@ -3,7 +3,7 @@ id: nanoobserver-nao
 name: "NanoObserver NAO"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".nao"]
+extensions: ["nao"]
 mime_types: []
 platforms: []
 developers: []

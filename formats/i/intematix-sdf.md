@@ -3,7 +3,7 @@ id: intematix-sdf
 name: "Intematix SDF"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".sdf"]
+extensions: ["sdf"]
 mime_types: []
 platforms: []
 developers: ["Intematix"]

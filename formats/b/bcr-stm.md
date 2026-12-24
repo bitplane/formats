@@ -3,7 +3,7 @@ id: bcr-stm
 name: "BCR-STM and BCRF"
 also_known_as: ["Image Metrology BCR", "BCRF"]
 kinds: ["scientific or geospatial"]
-extensions: [".bcr", ".bcrf"]
+extensions: ["bcr", "bcrf"]
 mime_types: ["application/x-bcr-spm", "application/x-bcrf-spm"]
 platforms: []
 developers: ["Image Metrology"]

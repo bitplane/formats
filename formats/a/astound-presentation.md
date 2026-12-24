@@ -3,7 +3,7 @@ id: astound-presentation
 name: "Astound presentation"
 also_known_as: ["AWND", "AMAC"]
 kinds: ["document, catalogue or container", "animation"]
-extensions: [".asd .smp .asv .asn .ast"]
+extensions: ["asd", "smp", "asv", "asn", "ast"]
 mime_types: ["application/astound"]
 platforms: ["Mac OS", "Windows"]
 developers: ["Gold Disk", "Astound"]

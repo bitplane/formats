@@ -3,7 +3,7 @@ id: topspin-app5
 name: "TopSpin APP5"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".app5"]
+extensions: ["app5"]
 mime_types: []
 platforms: []
 developers: ["NanoMEGAS"]

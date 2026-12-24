@@ -3,7 +3,7 @@ id: s94-stm
 name: "S94"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".s94"]
+extensions: ["s94"]
 mime_types: []
 platforms: []
 developers: []

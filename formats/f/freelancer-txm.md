@@ -3,7 +3,7 @@ id: freelancer-txm
 name: "TXM texture library (Freelancer)"
 also_known_as: ["UTF"]
 kinds: ["texture", "document, catalogue or container"]
-extensions: [".txm", ".mat"]
+extensions: ["txm", "mat"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Digital Anvil"]

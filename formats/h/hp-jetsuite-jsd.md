@@ -3,7 +3,7 @@ id: hp-jetsuite-jsd
 name: "HP JetSuite document"
 also_known_as: ["JSD"]
 kinds: ["document, catalogue or container"]
-extensions: [".jsd"]
+extensions: ["jsd"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Hewlett-Packard"]

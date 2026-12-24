@@ -3,7 +3,7 @@ id: frt-microprof
 name: "FRT MicroProf"
 also_known_as: ["MicroProf FRT", "MicroProf TXT"]
 kinds: ["scientific or geospatial"]
-extensions: [".frt", ".txt"]
+extensions: ["frt", "txt"]
 mime_types: []
 platforms: []
 developers: ["Fries Research & Technology"]

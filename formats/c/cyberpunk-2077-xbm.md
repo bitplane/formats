@@ -3,7 +3,7 @@ id: cyberpunk-2077-xbm
 name: "XBM texture (Cyberpunk 2077)"
 also_known_as: ["CR2W", "CBitmapTexture"]
 kinds: ["texture"]
-extensions: [".xbm"]
+extensions: ["xbm"]
 mime_types: []
 platforms: []
 developers: ["CD Projekt Red"]

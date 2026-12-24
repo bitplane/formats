@@ -3,7 +3,7 @@ id: exient-xgt
 name: "XGT texture (Exient XGS)"
 also_known_as: ["XGST"]
 kinds: ["texture"]
-extensions: [".xgt"]
+extensions: ["xgt"]
 mime_types: []
 platforms: []
 developers: ["Exient"]

@@ -3,7 +3,7 @@ id: nanosurf-nid
 name: "Nanosurf NID and EZD"
 also_known_as: ["Nanosurf easyScan data"]
 kinds: ["scientific or geospatial"]
-extensions: [".nid", ".ezd"]
+extensions: ["nid", "ezd"]
 mime_types: []
 platforms: []
 developers: ["Nanosurf"]

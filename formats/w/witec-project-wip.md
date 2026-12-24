@@ -3,7 +3,7 @@ id: witec-project-wip
 name: "WITec Project"
 also_known_as: ["WIP", "WID"]
 kinds: ["scientific or geospatial"]
-extensions: [".wip", ".wid"]
+extensions: ["wip", "wid"]
 mime_types: []
 platforms: []
 developers: ["WITec"]

@@ -3,7 +3,7 @@ id: propresenter-presentation
 name: "ProPresenter presentation"
 also_known_as: ["PRO4", "PRO5", "PRO6", "PRO7"]
 kinds: ["document, catalogue or container", "raster and vector"]
-extensions: [".pro4 .pro5 .pro6 .pro"]
+extensions: ["pro4", "pro5", "pro6", "pro"]
 mime_types: []
 platforms: ["macOS", "Windows"]
 developers: ["Renewed Vision"]

@@ -3,7 +3,7 @@ id: bruker-bcf
 name: "Bruker composite file"
 also_known_as: ["BCF", "Esprit hypermap"]
 kinds: ["scientific or geospatial"]
-extensions: [".bcf"]
+extensions: ["bcf"]
 mime_types: []
 platforms: []
 developers: ["Bruker"]

@@ -3,7 +3,7 @@ id: genamap-map
 name: "GenaMap map"
 also_known_as: ["Genasys GenaMap"]
 kinds: ["vector"]
-extensions: [".fh, .ff, .fl, .fe, .fn, .fc, .ft, .tg, .ts"]
+extensions: ["fh", "ff", "fl", "fe", "fn", "fc", "ft", "tg", "ts"]
 mime_types: []
 platforms: []
 developers: ["Genasys"]

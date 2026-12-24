@@ -3,7 +3,7 @@ id: kla-zeta-zmg
 name: "KLA Zeta ZMG"
 also_known_as: ["Zeta Instruments ZMG"]
 kinds: ["scientific or geospatial"]
-extensions: [".zmg"]
+extensions: ["zmg"]
 mime_types: []
 platforms: []
 developers: ["Zeta Instruments"]

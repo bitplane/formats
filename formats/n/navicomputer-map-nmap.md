@@ -3,7 +3,7 @@ id: navicomputer-map-nmap
 name: "NaviComputer map"
 also_known_as: ["NMAP"]
 kinds: ["raster", "document, catalogue or container"]
-extensions: [".nmap"]
+extensions: ["nmap"]
 mime_types: []
 platforms: []
 developers: []

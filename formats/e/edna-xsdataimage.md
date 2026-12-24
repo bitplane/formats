@@ -3,7 +3,7 @@ id: edna-xsdataimage
 name: "EDNA XSDataImage XML"
 also_known_as: ["XSDataImage", "EDNA XML"]
 kinds: ["scientific or geospatial"]
-extensions: [".xml"]
+extensions: ["xml"]
 mime_types: []
 platforms: []
 developers: []

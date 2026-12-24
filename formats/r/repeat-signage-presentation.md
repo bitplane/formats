@@ -3,7 +3,7 @@ id: repeat-signage-presentation
 name: "Repeat Signage presentation"
 also_known_as: ["RSP"]
 kinds: ["document, catalogue or container", "animation"]
-extensions: [".rsp"]
+extensions: ["rsp"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Repeat Software"]

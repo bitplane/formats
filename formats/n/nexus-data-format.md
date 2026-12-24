@@ -3,7 +3,7 @@ id: nexus-data-format
 name: "NeXus"
 also_known_as: ["NXS"]
 kinds: ["scientific or geospatial"]
-extensions: [".nxs", ".nx5", ".h5", ".hdf"]
+extensions: ["nxs", "nx5", "h5", "hdf"]
 mime_types: []
 platforms: []
 developers: ["NeXus International Advisory Committee"]

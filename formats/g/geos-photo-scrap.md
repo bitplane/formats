@@ -3,7 +3,7 @@ id: geos-photo-scrap
 name: "GEOS photo scrap and photo album"
 also_known_as: ["Photo Scrap", "Photo Album"]
 kinds: []
-extensions: [".cvt"]
+extensions: ["cvt"]
 mime_types: []
 platforms: ["Commodore 64"]
 developers: []

@@ -3,7 +3,7 @@ id: nanoeducator
 name: "Nanoeducator"
 also_known_as: ["NT-MDT Nanoeducator"]
 kinds: ["scientific or geospatial"]
-extensions: [".mspm", ".spm", ".stm"]
+extensions: ["mspm", "spm", "stm"]
 mime_types: []
 platforms: []
 developers: []

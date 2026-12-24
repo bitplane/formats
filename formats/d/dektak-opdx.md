@@ -3,7 +3,7 @@ id: dektak-opdx
 name: "Dektak OPDx"
 also_known_as: ["OPDx", "VCA DATA"]
 kinds: ["scientific or geospatial"]
-extensions: [".opdx", ".xml"]
+extensions: ["opdx", "xml"]
 mime_types: []
 platforms: []
 developers: []

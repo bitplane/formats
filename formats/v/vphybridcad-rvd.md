@@ -3,7 +3,7 @@ id: vphybridcad-rvd
 name: "VPHybridCAD drawing"
 also_known_as: ["RVD"]
 kinds: ["raster and vector"]
-extensions: [".rvd"]
+extensions: ["rvd"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Softelec"]

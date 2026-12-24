@@ -3,7 +3,7 @@ id: digital-surf-sur
 name: "Digital Surf SUR and PRO"
 also_known_as: ["SURF", "MountainsMap surface"]
 kinds: ["scientific or geospatial"]
-extensions: [".sur", ".pro"]
+extensions: ["sur", "pro"]
 mime_types: ["application/x-surf-spm"]
 platforms: []
 developers: ["Digital Surf"]

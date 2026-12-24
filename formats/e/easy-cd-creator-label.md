@@ -3,7 +3,7 @@ id: easy-cd-creator-label
 name: "Easy CD Creator label"
 also_known_as: ["JWL"]
 kinds: ["document, catalogue or container"]
-extensions: [".jwl"]
+extensions: ["jwl"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Adaptec", "Roxio"]

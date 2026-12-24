@@ -3,7 +3,7 @@ id: macromedia-action
 name: "Macromedia Action! presentation"
 also_known_as: ["ACP"]
 kinds: ["document, catalogue or container", "animation"]
-extensions: [".acp .act .sta .tpl"]
+extensions: ["acp", "act", "sta", "tpl"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["MacroMind", "Macromedia"]

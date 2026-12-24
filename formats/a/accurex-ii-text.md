@@ -3,7 +3,7 @@ id: accurex-ii-text
 name: "Accurex II text data"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".txt"]
+extensions: ["txt"]
 mime_types: []
 platforms: []
 developers: []

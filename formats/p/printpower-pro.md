@@ -3,7 +3,7 @@ id: printpower-pro
 name: "PrintPower Pro data file"
 also_known_as: ["PVL"]
 kinds: ["document, catalogue or container"]
-extensions: [".pvl"]
+extensions: ["pvl"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Hi-Tech Expressions"]

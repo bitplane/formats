@@ -3,7 +3,7 @@ id: corning-tropel
 name: "Corning Tropel UltraSort"
 also_known_as: ["TTF"]
 kinds: ["scientific or geospatial"]
-extensions: [".ttf", ".csv"]
+extensions: ["ttf", "csv"]
 mime_types: []
 platforms: []
 developers: ["Corning Tropel"]

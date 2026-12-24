@@ -3,7 +3,7 @@ id: truemap-tmd
 name: "TrueMap TMD"
 also_known_as: ["RMI TMD"]
 kinds: ["scientific or geospatial"]
-extensions: [".tmd"]
+extensions: ["tmd"]
 mime_types: []
 platforms: []
 developers: []

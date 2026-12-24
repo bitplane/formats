@@ -3,7 +3,7 @@ id: pacific-nanotechnology-pni
 name: "Pacific Nanotechnology PNI"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".pni"]
+extensions: ["pni"]
 mime_types: []
 platforms: []
 developers: ["Pacific Nanotechnology"]

@@ -3,7 +3,7 @@ id: sensofar-plu
 name: "Sensofar PLu"
 also_known_as: ["APX"]
 kinds: ["scientific or geospatial"]
-extensions: [".plu", ".apx"]
+extensions: ["plu", "apx"]
 mime_types: []
 platforms: []
 developers: ["Sensofar"]

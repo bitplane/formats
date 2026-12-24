@@ -3,7 +3,7 @@ id: atari-lynx-packed-sprite
 name: "Atari Lynx packed sprite"
 also_known_as: ["sprpck sprite"]
 kinds: []
-extensions: [".spr"]
+extensions: ["spr"]
 mime_types: []
 platforms: ["Atari Lynx"]
 developers: []

@@ -3,7 +3,7 @@ id: aarhus-mul
 name: "MUL (Aarhus STM)"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".mul"]
+extensions: ["mul"]
 mime_types: []
 platforms: []
 developers: []

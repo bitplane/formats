@@ -3,7 +3,7 @@ id: harvard-spotlight
 name: "Harvard Spotlight presentation"
 also_known_as: ["PLY"]
 kinds: ["document, catalogue or container"]
-extensions: [".ply .dtp"]
+extensions: ["ply", "dtp"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Software Publishing Corporation"]

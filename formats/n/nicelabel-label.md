@@ -3,7 +3,7 @@ id: nicelabel-label
 name: "NiceLabel label"
 also_known_as: ["LBL"]
 kinds: ["document, catalogue or container"]
-extensions: [".lbl"]
+extensions: ["lbl"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["NiceLabel", "Loftware"]

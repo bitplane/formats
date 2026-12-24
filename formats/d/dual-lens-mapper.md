@@ -3,7 +3,7 @@ id: dual-lens-mapper
 name: "Dual Lens Mapper (Automation and Robotics)"
 also_known_as: ["MCR", "MCT", "MCE"]
 kinds: ["scientific or geospatial"]
-extensions: [".mcr", ".mct", ".mce"]
+extensions: ["mcr", "mct", "mce"]
 mime_types: []
 platforms: []
 developers: ["Automation and Robotics"]

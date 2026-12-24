@@ -3,7 +3,7 @@ id: raylab-scene
 name: "RayLab scene and texture"
 also_known_as: ["RLT", "RL"]
 kinds: ["3D model or scene", "texture"]
-extensions: [".rl", ".rlt"]
+extensions: ["rl", "rlt"]
 mime_types: []
 platforms: ["Amiga"]
 developers: ["Marcus Geelnard"]

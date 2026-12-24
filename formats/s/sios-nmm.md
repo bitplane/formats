@@ -3,7 +3,7 @@ id: sios-nmm
 name: "SIOS nanomeasuring machine profiles"
 also_known_as: ["NMM XYZ"]
 kinds: ["scientific or geospatial"]
-extensions: [".dsc", ".dat"]
+extensions: ["dsc", "dat"]
 mime_types: []
 platforms: []
 developers: ["SIOS"]

@@ -3,7 +3,7 @@ id: ambios-amb
 name: "Ambios AMB"
 also_known_as: ["TrueMap data"]
 kinds: ["scientific or geospatial"]
-extensions: [".amb"]
+extensions: ["amb"]
 mime_types: []
 platforms: []
 developers: ["Ambios Technology"]

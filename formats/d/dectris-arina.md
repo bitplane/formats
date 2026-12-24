@@ -3,7 +3,7 @@ id: dectris-arina
 name: "Dectris Arina HDF5"
 also_known_as: ["Arina master file"]
 kinds: ["scientific or geospatial"]
-extensions: [".h5"]
+extensions: ["h5"]
 mime_types: []
 platforms: []
 developers: ["Dectris"]

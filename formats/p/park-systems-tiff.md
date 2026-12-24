@@ -3,7 +3,7 @@ id: park-systems-tiff
 name: "Park Systems TIFF"
 also_known_as: ["PSIA", "XE", "SmartScan"]
 kinds: ["scientific or geospatial"]
-extensions: [".tiff", ".tif"]
+extensions: ["tiff", "tif"]
 mime_types: []
 platforms: []
 developers: ["PSIA", "Park Systems"]

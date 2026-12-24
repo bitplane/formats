@@ -3,7 +3,7 @@ id: velox-emd
 name: "Velox EMD"
 also_known_as: ["Thermo Fisher EMD", "FEI EMD"]
 kinds: ["scientific or geospatial"]
-extensions: [".emd"]
+extensions: ["emd"]
 mime_types: []
 platforms: []
 developers: ["FEI", "Thermo Fisher Scientific"]

@@ -3,7 +3,7 @@ id: nanosystem-spm
 name: "NanoSystem profilometry"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".spm"]
+extensions: ["spm"]
 mime_types: []
 platforms: []
 developers: ["NanoSystem"]

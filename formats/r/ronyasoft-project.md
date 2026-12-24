@@ -3,7 +3,7 @@ id: ronyasoft-project
 name: "RonyaSoft label and poster project"
 also_known_as: ["RDL", "RPD"]
 kinds: ["document, catalogue or container"]
-extensions: [".rdl .rpd"]
+extensions: ["rdl", "rpd"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["RonyaSoft"]

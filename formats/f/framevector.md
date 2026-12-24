@@ -3,7 +3,7 @@ id: framevector
 name: "FrameVector (FrameMaker)"
 also_known_as: ["FMV", "MakerVector"]
 kinds: ["vector"]
-extensions: [".fmv"]
+extensions: ["fmv"]
 mime_types: []
 platforms: ["Windows", "Mac OS", "Unix"]
 developers: ["Frame Technology", "Adobe"]

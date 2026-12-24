@@ -3,7 +3,7 @@ id: parsons-announcements
 name: "Announcements card and banner"
 also_known_as: []
 kinds: ["document, catalogue or container"]
-extensions: [".ltr .ban .env .bus .cer"]
+extensions: ["ltr", "ban", "env", "bus", "cer"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Parsons Technology"]

@@ -3,7 +3,7 @@ id: spml
 name: "SPML (Scanning Probe Microscopy Markup Language)"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".xml", ".spml"]
+extensions: ["xml", "spml"]
 mime_types: []
 platforms: []
 developers: []

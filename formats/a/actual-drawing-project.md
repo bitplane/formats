@@ -3,7 +3,7 @@ id: actual-drawing-project
 name: "Actual Drawing project"
 also_known_as: ["ADF", "Ad Designer"]
 kinds: ["document, catalogue or container"]
-extensions: [".adf"]
+extensions: ["adf"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["PY Software"]

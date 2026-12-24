@@ -3,7 +3,7 @@ id: ffxiv-tex
 name: "TEX and ATEX textures (Final Fantasy XIV)"
 also_known_as: ["ATEX"]
 kinds: ["texture"]
-extensions: [".tex", ".atex"]
+extensions: ["tex", "atex"]
 mime_types: []
 platforms: []
 developers: ["Square Enix"]

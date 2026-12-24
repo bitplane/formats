@@ -3,7 +3,7 @@ id: bobart-bbas
 name: "BobART surface (BBAS)"
 also_known_as: []
 kinds: ["texture", "3D model or scene"]
-extensions: [".bbas"]
+extensions: ["bbas"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["BobCAD-CAM"]

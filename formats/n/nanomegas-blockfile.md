@@ -3,7 +3,7 @@ id: nanomegas-blockfile
 name: "NanoMEGAS blockfile"
 also_known_as: ["BLO", "ASTAR block file"]
 kinds: ["scientific or geospatial"]
-extensions: [".blo"]
+extensions: ["blo"]
 mime_types: []
 platforms: []
 developers: ["NanoMEGAS"]

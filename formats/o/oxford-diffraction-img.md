@@ -3,7 +3,7 @@ id: oxford-diffraction-img
 name: "Oxford Diffraction image (CrysAlis)"
 also_known_as: ["OXD", "OD Sapphire", "CrysAlis image", "ROD"]
 kinds: ["scientific or geospatial"]
-extensions: [".img"]
+extensions: ["img"]
 mime_types: []
 platforms: []
 developers: ["Oxford Diffraction (later Rigaku Oxford Diffraction)"]

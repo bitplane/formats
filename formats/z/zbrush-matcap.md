@@ -3,7 +3,7 @@ id: zbrush-matcap
 name: "ZBrush MatCap material (ZMT)"
 also_known_as: ["ZMT"]
 kinds: ["texture"]
-extensions: [".zmt"]
+extensions: ["zmt"]
 mime_types: []
 platforms: []
 developers: ["Pixologic", "Maxon"]

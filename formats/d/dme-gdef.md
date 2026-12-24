@@ -3,7 +3,7 @@ id: dme-gdef
 name: "DME GDEF"
 also_known_as: ["General Data Exchange Format"]
 kinds: ["scientific or geospatial"]
-extensions: [".gdf"]
+extensions: ["gdf"]
 mime_types: []
 platforms: []
 developers: ["Danish Micro Engineering"]

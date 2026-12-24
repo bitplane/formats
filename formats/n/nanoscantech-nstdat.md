@@ -3,7 +3,7 @@ id: nanoscantech-nstdat
 name: "NanoScanTech NSTDAT"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".nstdat"]
+extensions: ["nstdat"]
 mime_types: []
 platforms: []
 developers: ["NanoScanTech"]

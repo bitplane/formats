@@ -3,7 +3,7 @@ id: spip-ascii
 name: "SPIP ASCII"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".asc"]
+extensions: ["asc"]
 mime_types: []
 platforms: []
 developers: []

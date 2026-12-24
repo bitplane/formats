@@ -3,7 +3,7 @@ id: mpa-multiwire
 name: "MPA multi-wire detector data"
 also_known_as: ["MPA"]
 kinds: ["scientific or geospatial"]
-extensions: [".mpa"]
+extensions: ["mpa"]
 mime_types: []
 platforms: []
 developers: []

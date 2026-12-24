@@ -3,7 +3,7 @@ id: anfatec
 name: "Anfatec microscope data"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".txt", ".par", ".int"]
+extensions: ["txt", "par", "int"]
 mime_types: []
 platforms: []
 developers: ["Anfatec"]

@@ -3,7 +3,7 @@ id: vef-os-9-picture
 name: "VEF picture (OS-9)"
 also_known_as: ["VEF", "VDG Enhanced"]
 kinds: []
-extensions: [".vef"]
+extensions: ["vef"]
 mime_types: []
 platforms: ["TRS-80 Color Computer"]
 developers: []

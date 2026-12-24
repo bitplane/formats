@@ -3,7 +3,7 @@ id: hamamatsu-hipic
 name: "Hamamatsu HiPic image (ITEX)"
 also_known_as: ["HiPic", "ITEX", "IMG"]
 kinds: ["scientific or geospatial"]
-extensions: [".img", ".tif"]
+extensions: ["img", "tif"]
 mime_types: []
 platforms: []
 developers: ["Hamamatsu"]

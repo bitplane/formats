@@ -3,7 +3,7 @@ id: stardock-tiles-skin
 name: "Stardock Tiles skin"
 also_known_as: ["TileSkin"]
 kinds: ["texture", "document, catalogue or container"]
-extensions: [".tileskinzip", ".tileskin"]
+extensions: ["tileskinzip", "tileskin"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Stardock"]

@@ -3,7 +3,7 @@ id: assing-afm
 name: "Assing AFM"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".afm"]
+extensions: ["afm"]
 mime_types: []
 platforms: []
 developers: []

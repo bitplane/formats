@@ -3,7 +3,7 @@ id: sdts-spatial-data-transfer-standard
 name: "SDTS (Spatial Data Transfer Standard)"
 also_known_as: ["SDTS", "Spatial Data Transfer Standard"]
 kinds: ["vector", "raster"]
-extensions: [".ddf"]
+extensions: ["ddf"]
 mime_types: []
 platforms: []
 developers: ["United States Geological Survey"]

@@ -3,7 +3,7 @@ id: rigaku-r-axis
 name: "Rigaku R-AXIS"
 also_known_as: ["RAXIS", "R-Axis IV", "R-Axis II"]
 kinds: ["scientific or geospatial"]
-extensions: [".img"]
+extensions: ["img"]
 mime_types: []
 platforms: []
 developers: ["Rigaku"]

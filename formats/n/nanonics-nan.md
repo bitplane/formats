@@ -3,7 +3,7 @@ id: nanonics-nan
 name: "Nanonics NAN"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".nan"]
+extensions: ["nan"]
 mime_types: []
 platforms: []
 developers: ["Nanonics"]

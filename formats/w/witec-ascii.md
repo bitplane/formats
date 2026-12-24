@@ -3,7 +3,7 @@ id: witec-ascii
 name: "WITec ASCII export"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".dat"]
+extensions: ["dat"]
 mime_types: []
 platforms: []
 developers: ["WITec"]

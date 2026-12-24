@@ -3,7 +3,7 @@ id: digital-almanac-map
 name: "Digital Almanac surface map"
 also_known_as: ["MAP24"]
 kinds: ["texture"]
-extensions: [".map", ".map24"]
+extensions: ["map", "map24"]
 mime_types: []
 platforms: ["Amiga"]
 developers: ["Achim Stegemann"]

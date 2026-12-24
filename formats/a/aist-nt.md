@@ -3,7 +3,7 @@ id: aist-nt
 name: "AIST-NT"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".aist"]
+extensions: ["aist"]
 mime_types: []
 platforms: []
 developers: ["AIST-NT"]

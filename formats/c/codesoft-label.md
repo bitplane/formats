@@ -3,7 +3,7 @@ id: codesoft-label
 name: "Teklynx CODESOFT label"
 also_known_as: ["LAB"]
 kinds: ["document, catalogue or container"]
-extensions: [".lab"]
+extensions: ["lab"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Teklynx"]

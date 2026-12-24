@@ -3,7 +3,7 @@ id: nib-coco-3-picture
 name: "NIB picture (Color Computer 3)"
 also_known_as: ["Nibble"]
 kinds: []
-extensions: [".nib"]
+extensions: ["nib"]
 mime_types: []
 platforms: ["TRS-80 Color Computer"]
 developers: []

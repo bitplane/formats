@@ -3,7 +3,7 @@ id: corel-presentations
 name: "Corel Presentations slide show"
 also_known_as: ["SHW", "WordPerfect Presentations"]
 kinds: ["document, catalogue or container", "vector"]
-extensions: [".shw .mst .prt"]
+extensions: ["shw", "mst", "prt"]
 mime_types: []
 platforms: ["DOS", "Windows"]
 developers: ["WordPerfect Corporation", "Corel"]

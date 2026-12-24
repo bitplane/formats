@@ -3,7 +3,7 @@ id: zwift-tgax
 name: "TGAX and ZTX textures (Zwift)"
 also_known_as: ["ZTX"]
 kinds: ["texture"]
-extensions: [".tgax", ".ztx"]
+extensions: ["tgax", "ztx"]
 mime_types: []
 platforms: []
 developers: ["Zwift"]

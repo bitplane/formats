@@ -3,7 +3,7 @@ id: berkeley-emd
 name: "Electron Microscopy Dataset (EMD)"
 also_known_as: ["Berkeley EMD", "NCEM EMD", "DE5"]
 kinds: ["scientific or geospatial"]
-extensions: [".emd", ".de5", ".h5"]
+extensions: ["emd", "de5", "h5"]
 mime_types: []
 platforms: []
 developers: ["National Center for Electron Microscopy, Lawrence Berkeley National Laboratory"]

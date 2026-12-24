@@ -3,7 +3,7 @@ id: interleaf-printerleaf
 name: "Interleaf Printerleaf document"
 also_known_as: ["PL", "WorldView document"]
 kinds: ["document, catalogue or container"]
-extensions: [".pl"]
+extensions: ["pl"]
 mime_types: []
 platforms: ["Unix", "Windows"]
 developers: ["Interleaf", "BroadVision"]

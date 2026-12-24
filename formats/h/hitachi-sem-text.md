@@ -3,7 +3,7 @@ id: hitachi-sem-text
 name: "Hitachi SEM image text file"
 also_known_as: ["Hitachi S-3700 and S-4800 SEM data"]
 kinds: ["scientific or geospatial"]
-extensions: [".txt"]
+extensions: ["txt"]
 mime_types: []
 platforms: []
 developers: []

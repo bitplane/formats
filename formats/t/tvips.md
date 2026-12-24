@@ -3,7 +3,7 @@ id: tvips
 name: "TVIPS image stream"
 also_known_as: ["EM-MENU stream"]
 kinds: ["scientific or geospatial"]
-extensions: [".tvips"]
+extensions: ["tvips"]
 mime_types: []
 platforms: []
 developers: ["TVIPS"]

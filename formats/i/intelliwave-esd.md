@@ -3,7 +3,7 @@ id: intelliwave-esd
 name: "IntelliWave ESD"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".esd"]
+extensions: ["esd"]
 mime_types: []
 platforms: []
 developers: []

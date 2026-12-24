@@ -3,7 +3,7 @@ id: mapguide-map-window-file
 name: "MapGuide Map Window File"
 also_known_as: ["MWF", "MWX"]
 kinds: ["vector"]
-extensions: [".mwf, .mwx"]
+extensions: ["mwf", "mwx"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Autodesk"]

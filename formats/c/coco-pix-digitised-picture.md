@@ -3,7 +3,7 @@ id: coco-pix-digitised-picture
 name: "Color Computer PIX picture"
 also_known_as: ["PIX"]
 kinds: []
-extensions: [".pix"]
+extensions: ["pix"]
 mime_types: []
 platforms: ["TRS-80 Color Computer"]
 developers: []

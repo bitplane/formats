@@ -3,7 +3,7 @@ id: pageperfect-document
 name: "PagePerfect document"
 also_known_as: ["BWDB", "IMSI Publisher document", "Beyond Words Composer document"]
 kinds: ["document, catalogue or container"]
-extensions: [".doc .sty .tbl"]
+extensions: ["doc", "sty", "tbl"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Beyond Words"]

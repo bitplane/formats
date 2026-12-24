@@ -3,7 +3,7 @@ id: crystallographic-binary-file
 name: "Crystallographic Binary File (CBF) and imgCIF"
 also_known_as: ["CBF", "imgCIF", "miniCBF", "image-supporting Crystallographic Information File", "CIF"]
 kinds: ["scientific or geospatial"]
-extensions: [".cbf", ".cif"]
+extensions: ["cbf", "cif"]
 mime_types: ["chemical/x-cif"]
 platforms: []
 developers: ["International Union of Crystallography", "Andy Hammersley", "Paul Ellis", "Herbert Bernstein"]

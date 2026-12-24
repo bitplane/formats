@@ -3,7 +3,7 @@ id: ape-research-dax
 name: "A.P.E. Research DAX and APDT"
 also_known_as: ["DAX", "APDT"]
 kinds: ["scientific or geospatial"]
-extensions: [".dax", ".apdt"]
+extensions: ["dax", "apdt"]
 mime_types: []
 platforms: []
 developers: ["A.P.E. Research"]

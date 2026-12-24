@@ -3,7 +3,7 @@ id: fox-engine-ftex
 name: "FTEX (Fox Engine)"
 also_known_as: ["FTEXS"]
 kinds: ["texture"]
-extensions: [".ftex", ".ftexs"]
+extensions: ["ftex", "ftexs"]
 mime_types: []
 platforms: []
 developers: ["Konami", "Kojima Productions"]

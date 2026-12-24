@@ -3,7 +3,7 @@ id: code-v-int
 name: "Code V INT"
 also_known_as: ["Code V interferogram data", "Code V grid data"]
 kinds: ["scientific or geospatial"]
-extensions: [".int"]
+extensions: ["int"]
 mime_types: []
 platforms: []
 developers: []

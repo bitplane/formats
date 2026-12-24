@@ -3,7 +3,7 @@ id: nanonis-sxm
 name: "Nanonis SXM"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".sxm", ".dat"]
+extensions: ["sxm", "dat"]
 mime_types: []
 platforms: []
 developers: ["Nanonis"]

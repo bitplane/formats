@@ -3,7 +3,7 @@ id: color-max-3-mge
 name: "Color Max 3 picture (MGE)"
 also_known_as: ["MGE", "ColorMax 3"]
 kinds: []
-extensions: [".mge"]
+extensions: ["mge"]
 mime_types: []
 platforms: ["TRS-80 Color Computer"]
 developers: ["Greg Miller", "Erik Gavriluk"]

@@ -3,7 +3,7 @@ id: ape-research-dat
 name: "A.P.E. Research DAT"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".dat"]
+extensions: ["dat"]
 mime_types: []
 platforms: []
 developers: ["A.P.E. Research"]

@@ -3,7 +3,7 @@ id: zinio-magazine
 name: "Zinio magazine"
 also_known_as: ["ZNO"]
 kinds: ["document, catalogue or container"]
-extensions: [".zno"]
+extensions: ["zno"]
 mime_types: []
 platforms: ["Windows", "Mac OS"]
 developers: ["Zinio"]

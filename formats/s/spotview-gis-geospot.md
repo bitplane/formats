@@ -3,7 +3,7 @@ id: spotview-gis-geospot
 name: "SPOTView GIS-GEOSPOT"
 also_known_as: ["SPOTView", "GIS-Geospot"]
 kinds: ["scientific or geospatial"]
-extensions: [".bil", ".hdr", ".rep", ".clr", ".blw", ".flt", ".spv"]
+extensions: ["bil", "hdr", "rep", "clr", "blw", "flt", "spv"]
 mime_types: []
 platforms: []
 developers: ["Spot Image"]

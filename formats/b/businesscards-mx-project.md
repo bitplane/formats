@@ -3,7 +3,7 @@ id: businesscards-mx-project
 name: "BusinessCards MX project"
 also_known_as: ["BCW"]
 kinds: ["document, catalogue or container"]
-extensions: [".bcw"]
+extensions: ["bcw"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Mojosoft"]

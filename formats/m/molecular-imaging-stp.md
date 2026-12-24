@@ -3,7 +3,7 @@ id: molecular-imaging-stp
 name: "Molecular Imaging STP"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".stp"]
+extensions: ["stp"]
 mime_types: []
 platforms: []
 developers: ["Molecular Imaging"]

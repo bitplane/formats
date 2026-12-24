@@ -3,7 +3,7 @@ id: twisted-metal-tms
 name: "TMS textures (Twisted Metal)"
 also_known_as: ["TXSP"]
 kinds: ["texture"]
-extensions: [".tms"]
+extensions: ["tms"]
 mime_types: []
 platforms: ["PlayStation", "Windows"]
 developers: ["SingleTrac"]

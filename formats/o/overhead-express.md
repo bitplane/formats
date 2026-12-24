@@ -3,7 +3,7 @@ id: overhead-express
 name: "Overhead Express presentation"
 also_known_as: []
 kinds: ["document, catalogue or container"]
-extensions: [".pre"]
+extensions: ["pre"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Business & Professional Software"]

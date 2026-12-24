@@ -3,7 +3,7 @@ id: atari-8-bit-hr
 name: "Atari 8-bit HR picture"
 also_known_as: []
 kinds: []
-extensions: [".hr"]
+extensions: ["hr"]
 mime_types: []
 platforms: ["Atari 8-bit"]
 developers: []

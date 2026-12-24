@@ -3,7 +3,7 @@ id: asymetrix-compel
 name: "Asymetrix Compel presentation"
 also_known_as: ["CPL"]
 kinds: ["document, catalogue or container"]
-extensions: [".cpl .tpl .art"]
+extensions: ["cpl", "tpl", "art"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Asymetrix"]

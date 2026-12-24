@@ -3,7 +3,7 @@ id: debugmode-wink
 name: "Debugmode Wink tutorial"
 also_known_as: ["WNK"]
 kinds: ["animation", "document, catalogue or container"]
-extensions: [".wnk .wtp .wfc"]
+extensions: ["wnk", "wtp", "wfc"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Debugmode (Satish Sampath)"]

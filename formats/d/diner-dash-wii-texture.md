@@ -3,7 +3,7 @@ id: diner-dash-wii-texture
 name: "Diner Dash texture (Wii)"
 also_known_as: ["SG28"]
 kinds: ["texture"]
-extensions: [".texture_wii"]
+extensions: ["texture_wii"]
 mime_types: []
 platforms: ["Wii"]
 developers: []

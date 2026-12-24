@@ -3,7 +3,7 @@ id: dme-mif
 name: "DME MIF"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".mif"]
+extensions: ["mif"]
 mime_types: []
 platforms: []
 developers: ["Danish Micro Engineering"]

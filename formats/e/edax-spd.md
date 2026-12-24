@@ -3,7 +3,7 @@ id: edax-spd
 name: "EDAX SPD and SPC"
 also_known_as: ["EDAX spectral map", "Genesis map"]
 kinds: ["scientific or geospatial"]
-extensions: [".spd", ".ipr", ".lsd", ".spc"]
+extensions: ["spd", "ipr", "lsd", "spc"]
 mime_types: []
 platforms: []
 developers: ["EDAX"]

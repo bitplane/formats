@@ -3,7 +3,7 @@ id: sensofar-plux
 name: "Sensofar PLUx"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".plux"]
+extensions: ["plux"]
 mime_types: []
 platforms: []
 developers: ["Sensofar"]

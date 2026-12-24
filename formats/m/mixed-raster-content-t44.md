@@ -3,7 +3,7 @@ id: mixed-raster-content-t44
 name: "Mixed Raster Content (ITU-T T.44)"
 also_known_as: ["MRC", "ISO/IEC 16485", "LEAD MRC"]
 kinds: ["raster"]
-extensions: [".mrc"]
+extensions: ["mrc"]
 mime_types: ["image/mrc"]
 platforms: []
 developers: ["ITU-T", "ISO/IEC"]

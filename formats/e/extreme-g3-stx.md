@@ -3,7 +3,7 @@ id: extreme-g3-stx
 name: "STX texture (Extreme G3 Racing)"
 also_known_as: ["RBF"]
 kinds: ["texture"]
-extensions: [".stx"]
+extensions: ["stx"]
 mime_types: []
 platforms: ["PlayStation 2"]
 developers: []

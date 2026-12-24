@@ -3,7 +3,7 @@ id: asylum-research-ardf
 name: "Asylum Research ARDF"
 also_known_as: ["ARDF"]
 kinds: ["scientific or geospatial"]
-extensions: [".ardf"]
+extensions: ["ardf"]
 mime_types: []
 platforms: []
 developers: ["Asylum Research"]

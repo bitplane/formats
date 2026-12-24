@@ -3,7 +3,7 @@ id: voyager-cd-rom-image
 name: "Voyager and Viking CD-ROM image (IMQ, IBG)"
 also_known_as: ["PDS compressed image", "NASA IMQ", "Voyager browse image"]
 kinds: ["scientific or geospatial"]
-extensions: [".imq", ".ibg"]
+extensions: ["imq", "ibg"]
 mime_types: []
 platforms: []
 developers: ["NASA", "Jet Propulsion Laboratory"]

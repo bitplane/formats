@@ -3,7 +3,7 @@ id: nonius-kappaccd
 name: "Nonius KappaCCD image"
 also_known_as: ["KCD"]
 kinds: ["scientific or geospatial"]
-extensions: [".kcd", ".kccd"]
+extensions: ["kcd", "kccd"]
 mime_types: []
 platforms: []
 developers: ["Nonius"]

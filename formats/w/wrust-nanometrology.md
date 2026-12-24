@@ -3,7 +3,7 @@ id: wrust-nanometrology
 name: "WRUST Department of Nanometrology"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".dat"]
+extensions: ["dat"]
 mime_types: []
 platforms: []
 developers: []

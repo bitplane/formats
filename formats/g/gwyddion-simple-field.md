@@ -3,7 +3,7 @@ id: gwyddion-simple-field
 name: "Gwyddion Simple Field (GSF)"
 also_known_as: ["GSF"]
 kinds: ["scientific or geospatial"]
-extensions: [".gsf"]
+extensions: ["gsf"]
 mime_types: []
 platforms: []
 developers: ["David Nečas"]

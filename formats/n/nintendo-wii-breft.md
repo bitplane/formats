@@ -3,7 +3,7 @@ id: nintendo-wii-breft
 name: "BREFT effect textures (Wii)"
 also_known_as: ["REFT"]
 kinds: ["texture"]
-extensions: [".breft"]
+extensions: ["breft"]
 mime_types: []
 platforms: ["Wii"]
 developers: ["Nintendo"]

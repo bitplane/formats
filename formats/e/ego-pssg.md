@@ -3,7 +3,7 @@ id: ego-pssg
 name: "PSSG (EGO engine)"
 also_known_as: []
 kinds: ["texture", "3D model or scene"]
-extensions: [".pssg"]
+extensions: ["pssg"]
 mime_types: []
 platforms: []
 developers: ["Codemasters"]

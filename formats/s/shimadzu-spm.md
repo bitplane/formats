@@ -3,7 +3,7 @@ id: shimadzu-spm
 name: "Shimadzu SPM"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".sph", ".spp", ".001", ".txt"]
+extensions: ["sph", "spp", "001", "txt"]
 mime_types: []
 platforms: []
 developers: ["Shimadzu"]

@@ -3,7 +3,7 @@ id: chemview-animation
 name: "CHEMVIEW molecule animation"
 also_known_as: []
 kinds: ["animation", "3D model or scene"]
-extensions: [".d"]
+extensions: ["d"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Larry Puhl"]

@@ -3,7 +3,7 @@ id: timeworks-publisher-dtp
 name: "Timeworks Publisher and Publish-It document"
 also_known_as: ["DTPI", "PressWorks document"]
 kinds: ["document, catalogue or container"]
-extensions: [".dtp .tpl"]
+extensions: ["dtp", "tpl"]
 mime_types: []
 platforms: ["DOS", "Windows", "Atari ST"]
 developers: ["GST Software"]

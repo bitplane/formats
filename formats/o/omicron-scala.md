@@ -3,7 +3,7 @@ id: omicron-scala
 name: "Omicron SCALA"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".par", ".tf0", ".tb0", ".sf0", ".sb0"]
+extensions: ["par", "tf0", "tb0", "sf0", "sb0"]
 mime_types: []
 platforms: []
 developers: ["Omicron"]

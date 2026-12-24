@@ -3,7 +3,7 @@ id: winstm
 name: "WinSTM"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".stm"]
+extensions: ["stm"]
 mime_types: []
 platforms: []
 developers: []

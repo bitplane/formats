@@ -3,7 +3,7 @@ id: rascan-digitised-picture
 name: "Rascan digitised picture"
 also_known_as: ["Digiscan IMG", "Rascan HR"]
 kinds: []
-extensions: [".img", ".hr0", ".hr1", ".hr2", ".hr3"]
+extensions: ["img", "hr0", "hr1", "hr2", "hr3"]
 mime_types: []
 platforms: ["TRS-80 Color Computer"]
 developers: []

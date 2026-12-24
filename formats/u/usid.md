@@ -3,7 +3,7 @@ id: usid
 name: "Universal Spectroscopic and Imaging Data"
 also_known_as: ["USID", "h5USID"]
 kinds: ["scientific or geospatial"]
-extensions: [".h5", ".hdf5"]
+extensions: ["h5", "hdf5"]
 mime_types: []
 platforms: []
 developers: ["Suhas Somnath", "Chris R. Smith"]

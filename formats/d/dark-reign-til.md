@@ -3,7 +3,7 @@ id: dark-reign-til
 name: "TIL ground tiles (Dark Reign)"
 also_known_as: []
 kinds: ["game graphics, sprite or bitmap font", "texture"]
-extensions: [".til"]
+extensions: ["til"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Auran"]

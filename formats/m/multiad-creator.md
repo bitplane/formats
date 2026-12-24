@@ -3,7 +3,7 @@ id: multiad-creator
 name: "MultiAd Creator document"
 also_known_as: ["Ctr6", "Multi-Ad Creator"]
 kinds: ["document, catalogue or container"]
-extensions: [".crtr"]
+extensions: ["crtr"]
 mime_types: ["application/vnd.multiad.creator"]
 platforms: ["Mac OS"]
 developers: ["Multi-Ad"]

@@ -3,7 +3,7 @@ id: cocomax-3-picture
 name: "CoCo Max III picture"
 also_known_as: ["CM3", "CoCoMax 3"]
 kinds: []
-extensions: [".cm3"]
+extensions: ["cm3"]
 mime_types: []
 platforms: ["TRS-80 Color Computer"]
 developers: ["Colorware"]

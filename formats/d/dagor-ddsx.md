@@ -3,7 +3,7 @@ id: dagor-ddsx
 name: "DDSx (Dagor Engine)"
 also_known_as: ["DDSX"]
 kinds: ["texture"]
-extensions: [".ddsx"]
+extensions: ["ddsx"]
 mime_types: []
 platforms: []
 developers: ["Gaijin Entertainment"]

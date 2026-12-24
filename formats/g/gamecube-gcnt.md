@@ -3,7 +3,7 @@ id: gamecube-gcnt
 name: "GCT texture (GCNT, GameCube)"
 also_known_as: ["GCNT"]
 kinds: ["texture"]
-extensions: [".gct"]
+extensions: ["gct"]
 mime_types: []
 platforms: ["GameCube"]
 developers: []

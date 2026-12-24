@@ -3,7 +3,7 @@ id: mapvue
 name: "MapVue"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".map"]
+extensions: ["map"]
 mime_types: []
 platforms: []
 developers: []

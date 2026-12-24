@@ -3,7 +3,7 @@ id: esrf-data-format
 name: "ESRF data format (EDF)"
 also_known_as: ["EDF", "EHF"]
 kinds: ["scientific or geospatial"]
-extensions: [".edf"]
+extensions: ["edf"]
 mime_types: []
 platforms: []
 developers: ["European Synchrotron Radiation Facility (ESRF)"]

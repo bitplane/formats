@@ -3,7 +3,7 @@ id: avery-label-design
 name: "Avery Label Pro and DesignPro"
 also_known_as: ["LPD", "ZDP", "ZDL"]
 kinds: ["document, catalogue or container"]
-extensions: [".lpd .zdp .zdl .avery"]
+extensions: ["lpd", "zdp", "zdl", "avery"]
 mime_types: []
 platforms: ["DOS", "Windows", "Mac OS"]
 developers: ["Avery Dennison"]

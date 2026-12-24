@@ -3,7 +3,7 @@ id: afm-workshop-wsf
 name: "AFM Workshop WSF"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".wsf", ".csv"]
+extensions: ["wsf", "csv"]
 mime_types: []
 platforms: []
 developers: ["AFMWorkshop"]

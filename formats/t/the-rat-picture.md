@@ -3,7 +3,7 @@ id: the-rat-picture
 name: "The Rat picture"
 also_known_as: ["RAT"]
 kinds: []
-extensions: [".rat"]
+extensions: ["rat"]
 mime_types: []
 platforms: ["TRS-80 Color Computer"]
 developers: []

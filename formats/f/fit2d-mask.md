@@ -3,7 +3,7 @@ id: fit2d-mask
 name: "Fit2D mask"
 also_known_as: ["Fit2D .msk"]
 kinds: ["scientific or geospatial"]
-extensions: [".msk"]
+extensions: ["msk"]
 mime_types: []
 platforms: []
 developers: ["European Synchrotron Radiation Facility (ESRF)"]

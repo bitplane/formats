@@ -3,7 +3,7 @@ id: trivista-tvf
 name: "TriVista TVF"
 also_known_as: ["VistaControl XML"]
 kinds: ["scientific or geospatial"]
-extensions: [".tvf"]
+extensions: ["tvf"]
 mime_types: []
 platforms: []
 developers: ["Teledyne Princeton Instruments"]

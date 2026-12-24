@@ -3,7 +3,7 @@ id: jeol-jspm
 name: "JEOL WinSPM (JSPM)"
 also_known_as: ["JEOL JSPM"]
 kinds: ["scientific or geospatial"]
-extensions: [".tif"]
+extensions: ["tif"]
 mime_types: []
 platforms: []
 developers: ["JEOL"]

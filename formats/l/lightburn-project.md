@@ -3,7 +3,7 @@ id: lightburn-project
 name: "LightBurn project"
 also_known_as: ["LBRN", "LBRN2"]
 kinds: ["vector", "raster"]
-extensions: [".lbrn, .lbrn2"]
+extensions: ["lbrn", "lbrn2"]
 mime_types: []
 platforms: []
 developers: ["LightBurn Software"]

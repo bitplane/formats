@@ -3,7 +3,7 @@ id: iso-28600-spm
 name: "SPM data transfer format (ISO 28600)"
 also_known_as: ["ISO 28600:2011"]
 kinds: ["scientific or geospatial"]
-extensions: [".spm"]
+extensions: ["spm"]
 mime_types: []
 platforms: []
 developers: []

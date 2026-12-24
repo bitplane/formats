@@ -3,7 +3,7 @@ id: ibispaint-ipv
 name: "ibisPaint artwork"
 also_known_as: ["IPV"]
 kinds: ["raster"]
-extensions: [".ipv"]
+extensions: ["ipv"]
 mime_types: []
 platforms: ["iOS", "Android", "Windows", "macOS"]
 developers: ["ibis inc."]

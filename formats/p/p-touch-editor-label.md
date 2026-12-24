@@ -3,7 +3,7 @@ id: p-touch-editor-label
 name: "Brother P-touch Editor label"
 also_known_as: ["LBX", "LBT"]
 kinds: ["document, catalogue or container", "raster and vector"]
-extensions: [".lbx .lbt"]
+extensions: ["lbx", "lbt"]
 mime_types: []
 platforms: ["Windows", "macOS"]
 developers: ["Brother"]

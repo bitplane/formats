@@ -3,7 +3,7 @@ id: qnami-proteusq
 name: "Qnami ProteusQ"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".dat"]
+extensions: ["dat"]
 mime_types: []
 platforms: []
 developers: ["Qnami"]

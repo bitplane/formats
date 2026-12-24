@@ -3,7 +3,7 @@ id: hyperspy-hspy
 name: "HyperSpy HSPY and ZSPY"
 also_known_as: ["HSpy", "ZSpy"]
 kinds: ["scientific or geospatial"]
-extensions: [".hspy", ".zspy", ".hdf5"]
+extensions: ["hspy", "zspy", "hdf5"]
 mime_types: []
 platforms: []
 developers: ["HyperSpy developers"]

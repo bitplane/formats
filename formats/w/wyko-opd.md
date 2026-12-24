@@ -3,7 +3,7 @@ id: wyko-opd
 name: "Wyko OPD"
 also_known_as: ["Veeco Vision OPD", "Wyko ASCII"]
 kinds: ["scientific or geospatial"]
-extensions: [".opd", ".asc"]
+extensions: ["opd", "asc"]
 mime_types: []
 platforms: []
 developers: ["Wyko", "Veeco"]

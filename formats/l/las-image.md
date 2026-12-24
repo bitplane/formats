@@ -3,7 +3,7 @@ id: las-image
 name: "LAS image (Land Analysis System)"
 also_known_as: ["LAS 5.0 image", "DDR"]
 kinds: ["scientific or geospatial"]
-extensions: [".ddr", ".img"]
+extensions: ["ddr", "img"]
 mime_types: []
 platforms: []
 developers: []

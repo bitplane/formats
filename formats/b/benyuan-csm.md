@@ -3,7 +3,7 @@ id: benyuan-csm
 name: "Benyuan CSM"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".csm"]
+extensions: ["csm"]
 mime_types: []
 platforms: []
 developers: ["Benyuan"]

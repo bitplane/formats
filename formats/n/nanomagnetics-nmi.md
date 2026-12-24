@@ -3,7 +3,7 @@ id: nanomagnetics-nmi
 name: "NanoMagnetics NMI"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".nmi"]
+extensions: ["nmi"]
 mime_types: []
 platforms: []
 developers: ["NanoMagnetics"]

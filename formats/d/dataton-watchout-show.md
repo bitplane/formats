@@ -3,7 +3,7 @@ id: dataton-watchout-show
 name: "Dataton WATCHOUT show"
 also_known_as: ["WATCH"]
 kinds: ["document, catalogue or container", "animation"]
-extensions: [".watch"]
+extensions: ["watch"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Dataton"]

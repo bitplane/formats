@@ -3,7 +3,7 @@ id: konami-nkt
 name: "NKT texture (Konami)"
 also_known_as: ["NKP"]
 kinds: ["texture"]
-extensions: [".nkt", ".nkp"]
+extensions: ["nkt", "nkp"]
 mime_types: []
 platforms: ["PlayStation 2"]
 developers: ["Konami"]

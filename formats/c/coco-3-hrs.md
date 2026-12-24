@@ -3,7 +3,7 @@ id: coco-3-hrs
 name: "Color Computer 3 HRS picture"
 also_known_as: ["HRS"]
 kinds: []
-extensions: [".hrs"]
+extensions: ["hrs"]
 mime_types: []
 platforms: ["TRS-80 Color Computer"]
 developers: []

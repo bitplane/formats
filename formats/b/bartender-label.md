@@ -3,7 +3,7 @@ id: bartender-label
 name: "BarTender document"
 also_known_as: ["BTW"]
 kinds: ["document, catalogue or container"]
-extensions: [".btw"]
+extensions: ["btw"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Seagull Scientific"]

@@ -3,7 +3,7 @@ id: merlin-mib
 name: "Merlin MIB"
 also_known_as: ["Quantum Detectors MIB", "Medipix image binary"]
 kinds: ["scientific or geospatial"]
-extensions: [".mib"]
+extensions: ["mib"]
 mime_types: []
 platforms: []
 developers: ["Quantum Detectors"]

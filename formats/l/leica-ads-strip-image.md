@@ -3,7 +3,7 @@ id: leica-ads-strip-image
 name: "Leica ADS strip image"
 also_known_as: ["ADS40", "ADS80", "ADS100"]
 kinds: ["raster"]
-extensions: [".sup, .ads, .odf"]
+extensions: ["sup", "ads", "odf"]
 mime_types: []
 platforms: []
 developers: ["Leica"]

@@ -3,7 +3,7 @@ id: nti-jewelcase-maker
 name: "NTI JewelCase Maker label set"
 also_known_as: ["JWC"]
 kinds: ["document, catalogue or container"]
-extensions: [".jwc"]
+extensions: ["jwc"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["NewTech Infosystems"]

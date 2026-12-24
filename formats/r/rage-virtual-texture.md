@@ -3,7 +3,7 @@ id: rage-virtual-texture
 name: "Virtual textures of Rage (.pages)"
 also_known_as: ["megatexture", "id Tech 5 pages"]
 kinds: ["texture"]
-extensions: [".pages", ".page", ".vmtr"]
+extensions: ["pages", "page", "vmtr"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["id Software"]

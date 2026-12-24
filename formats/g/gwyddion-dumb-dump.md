@@ -3,7 +3,7 @@ id: gwyddion-dumb-dump
 name: "Gwyddion dumb dump"
 also_known_as: ["Dumb dump data"]
 kinds: ["scientific or geospatial"]
-extensions: [".dump"]
+extensions: ["dump"]
 mime_types: []
 platforms: []
 developers: []

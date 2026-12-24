@@ -3,7 +3,7 @@ id: sis-siscan
 name: "Surface Imaging Systems (SIScan)"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".sis"]
+extensions: ["sis"]
 mime_types: []
 platforms: []
 developers: ["Surface Imaging Systems"]

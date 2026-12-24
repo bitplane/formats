@@ -3,7 +3,7 @@ id: alien-trilogy-bnd
 name: "Alien Trilogy graphics"
 also_known_as: ["BND", "B16"]
 kinds: ["texture", "game graphics, sprite or bitmap font"]
-extensions: [".bnd", ".b16", ".16", ".bin"]
+extensions: ["bnd", "b16", "16", "bin"]
 mime_types: []
 platforms: ["MS-DOS", "PlayStation", "Sega Saturn"]
 developers: ["Probe Entertainment"]

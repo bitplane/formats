@@ -3,7 +3,7 @@ id: tescan-sem
 name: "Tescan SEM images"
 also_known_as: ["TESCAN MIRA", "TESCAN LYRA"]
 kinds: ["scientific or geospatial"]
-extensions: [".tif", ".hdr"]
+extensions: ["tif", "hdr"]
 mime_types: []
 platforms: []
 developers: ["Tescan"]

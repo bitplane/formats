@@ -3,7 +3,7 @@ id: hallmark-card-studio
 name: "Hallmark Card Studio project"
 also_known_as: ["HMK", "HCS"]
 kinds: ["document, catalogue or container"]
-extensions: [".hmk .hcs .csf .ccf .pa"]
+extensions: ["hmk", "hcs", "csf", "ccf", "pa"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Hallmark"]

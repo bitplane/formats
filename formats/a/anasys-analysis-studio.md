@@ -3,7 +3,7 @@ id: anasys-analysis-studio
 name: "Anasys Analysis Studio (AXD, AXZ)"
 also_known_as: ["AXD", "AXZ"]
 kinds: ["scientific or geospatial"]
-extensions: [".axd", ".axz"]
+extensions: ["axd", "axz"]
 mime_types: []
 platforms: []
 developers: ["Anasys Instruments"]

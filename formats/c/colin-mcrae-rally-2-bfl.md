@@ -3,7 +3,7 @@ id: colin-mcrae-rally-2-bfl
 name: "BFL car file (Colin McRae Rally 2)"
 also_known_as: []
 kinds: ["texture", "document, catalogue or container"]
-extensions: [".bfl"]
+extensions: ["bfl"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Codemasters"]

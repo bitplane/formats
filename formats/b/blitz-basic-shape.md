@@ -3,7 +3,7 @@ id: blitz-basic-shape
 name: "Blitz Basic shape"
 also_known_as: ["Blitz 2 shape"]
 kinds: ["game graphics, sprite or bitmap font"]
-extensions: [".shp"]
+extensions: ["shp"]
 mime_types: []
 platforms: ["Amiga"]
 developers: []

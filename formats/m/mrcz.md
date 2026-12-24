@@ -3,7 +3,7 @@ id: mrcz
 name: "MRCZ"
 also_known_as: ["Compressed MRC"]
 kinds: ["scientific or geospatial"]
-extensions: [".mrcz"]
+extensions: ["mrcz"]
 mime_types: []
 platforms: []
 developers: []

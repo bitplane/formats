@@ -3,7 +3,7 @@ id: atc-spmx
 name: "SPMx (ATC)"
 also_known_as: ["SPMxFormat"]
 kinds: ["scientific or geospatial"]
-extensions: [".spm"]
+extensions: ["spm"]
 mime_types: []
 platforms: []
 developers: []

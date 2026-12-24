@@ -3,7 +3,7 @@ id: zeiss-sem-tiff
 name: "Zeiss SEM images"
 also_known_as: ["CZ_SEM"]
 kinds: ["scientific or geospatial"]
-extensions: [".tif"]
+extensions: ["tif"]
 mime_types: []
 platforms: []
 developers: ["Zeiss"]

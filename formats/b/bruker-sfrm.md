@@ -3,7 +3,7 @@ id: bruker-sfrm
 name: "Bruker SFRM"
 also_known_as: ["Bruker frame", "SAXI frame"]
 kinds: ["scientific or geospatial"]
-extensions: [".sfrm"]
+extensions: ["sfrm"]
 mime_types: []
 platforms: []
 developers: ["Bruker"]

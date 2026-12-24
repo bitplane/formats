@@ -3,7 +3,7 @@ id: olympus-lext-ols
 name: "Olympus LEXT OLS3000"
 also_known_as: ["OLS"]
 kinds: ["scientific or geospatial"]
-extensions: [".ols"]
+extensions: ["ols"]
 mime_types: []
 platforms: []
 developers: ["Olympus"]

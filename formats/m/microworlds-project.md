@@ -3,7 +3,7 @@ id: microworlds-project
 name: "MicroWorlds project"
 also_known_as: ["MW2"]
 kinds: ["document, catalogue or container", "animation"]
-extensions: [".mw2"]
+extensions: ["mw2"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["LCSI"]

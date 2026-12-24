@@ -3,7 +3,7 @@ id: pocket-slideshow-pss
 name: "Pocket SlideShow file"
 also_known_as: ["PSS"]
 kinds: ["document, catalogue or container"]
-extensions: [".pss"]
+extensions: ["pss"]
 mime_types: []
 platforms: ["Windows Mobile"]
 developers: ["CNetX"]

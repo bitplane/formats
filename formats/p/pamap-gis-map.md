@@ -3,7 +3,7 @@ id: pamap-gis-map
 name: "PAMAP GIS map"
 also_known_as: ["GDA"]
 kinds: ["raster and vector"]
-extensions: [".hdr, .rfl, .vfl, .dfl"]
+extensions: ["hdr", "rfl", "vfl", "dfl"]
 mime_types: []
 platforms: []
 developers: []

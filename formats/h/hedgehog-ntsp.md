@@ -3,7 +3,7 @@ id: hedgehog-ntsp
 name: "NTSP and NTSI textures (Hedgehog Engine 2)"
 also_known_as: ["NTSI", "Needle texture streaming"]
 kinds: ["texture", "document, catalogue or container"]
-extensions: [".ntsp", ".dds"]
+extensions: ["ntsp", "dds"]
 mime_types: []
 platforms: []
 developers: ["Sonic Team"]

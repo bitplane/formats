@@ -3,7 +3,7 @@ id: fei-magellan-tiff
 name: "FEI SEM images"
 also_known_as: ["FEI Magellan", "FEI Helios", "FEI SFEG"]
 kinds: ["scientific or geospatial"]
-extensions: [".tif"]
+extensions: ["tif"]
 mime_types: []
 platforms: []
 developers: ["FEI"]

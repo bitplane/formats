@@ -3,7 +3,7 @@ id: simcity-4-atc
 name: "ATC and AVP animations (SimCity 4)"
 also_known_as: ["Animated Texture Collection", "Animation View Position"]
 kinds: ["texture", "animation"]
-extensions: [".atc", ".avp"]
+extensions: ["atc", "avp"]
 mime_types: []
 platforms: ["Windows", "Mac OS X"]
 developers: ["Maxis"]

@@ -3,7 +3,7 @@ id: high-resolution-elevation
 name: "High Resolution Elevation (HRE)"
 also_known_as: ["HRE", "HREGP", "HRE80", "HRE40", "HRE20", "HRE10", "HRE05", "HRE02", "HRE01"]
 kinds: ["scientific or geospatial"]
-extensions: [".hr1", ".hr2", ".hr3", ".hr4", ".hr5", ".hr6", ".hr7", ".hr8", ".hrz"]
+extensions: ["hr1", "hr2", "hr3", "hr4", "hr5", "hr6", "hr7", "hr8", "hrz"]
 mime_types: []
 platforms: []
 developers: ["National Geospatial-Intelligence Agency"]

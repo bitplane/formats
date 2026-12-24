@@ -3,7 +3,7 @@ id: cyberpunk-2077-inkatlas
 name: "INKATLAS texture atlas (Cyberpunk 2077)"
 also_known_as: ["inkTextureAtlas"]
 kinds: ["texture"]
-extensions: [".inkatlas"]
+extensions: ["inkatlas"]
 mime_types: []
 platforms: []
 developers: ["CD Projekt Red"]

@@ -3,7 +3,7 @@ id: renishaw-wdf
 name: "Renishaw WiRE data file (WDF)"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".wdf"]
+extensions: ["wdf"]
 mime_types: []
 platforms: []
 developers: ["Renishaw"]

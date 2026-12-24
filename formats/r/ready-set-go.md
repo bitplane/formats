@@ -3,7 +3,7 @@ id: ready-set-go
 name: "Ready,Set,Go! and DesignStudio document"
 also_known_as: ["RSG"]
 kinds: ["document, catalogue or container", "raster and vector"]
-extensions: [".rsg"]
+extensions: ["rsg"]
 mime_types: []
 platforms: ["Mac OS"]
 developers: ["Manhattan Graphics", "Letraset", "Diwan"]

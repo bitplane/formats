@@ -3,7 +3,7 @@ id: discus-cd-label
 name: "Discus CD label"
 also_known_as: ["CDL", "CD4", "Discus RE"]
 kinds: ["document, catalogue or container", "raster and vector"]
-extensions: [".cdl .cd4"]
+extensions: ["cdl", "cd4"]
 mime_types: []
 platforms: ["Mac OS", "Windows"]
 developers: ["Magic Mouse Productions"]

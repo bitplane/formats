@@ -3,7 +3,7 @@ id: panta-rhei-prz
 name: "Panta Rhei PRZ"
 also_known_as: ["PRZ"]
 kinds: ["scientific or geospatial"]
-extensions: [".prz"]
+extensions: ["prz"]
 mime_types: []
 platforms: []
 developers: ["CEOS"]

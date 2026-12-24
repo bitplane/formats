@@ -3,7 +3,7 @@ id: zygo-metropro-dat
 name: "Zygo MetroPro DAT"
 also_known_as: ["MetroPro binary data"]
 kinds: ["scientific or geospatial"]
-extensions: [".dat"]
+extensions: ["dat"]
 mime_types: []
 platforms: []
 developers: ["Zygo"]

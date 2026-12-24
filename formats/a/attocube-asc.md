@@ -3,7 +3,7 @@ id: attocube-asc
 name: "Attocube ASC"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".asc"]
+extensions: ["asc"]
 mime_types: []
 platforms: []
 developers: ["Attocube Systems"]

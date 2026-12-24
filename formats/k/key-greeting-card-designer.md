@@ -3,7 +3,7 @@ id: key-greeting-card-designer
 name: "Key Greeting Card Designer card"
 also_known_as: ["IGC"]
 kinds: ["document, catalogue or container"]
-extensions: [".crd .dsn"]
+extensions: ["crd", "dsn"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["SoftKey"]

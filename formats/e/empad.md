@@ -3,7 +3,7 @@ id: empad
 name: "EMPAD"
 also_known_as: ["Electron Microscope Pixel Array Detector file"]
 kinds: ["scientific or geospatial"]
-extensions: [".raw", ".xml"]
+extensions: ["raw", "xml"]
 mime_types: []
 platforms: []
 developers: []

@@ -3,7 +3,7 @@ id: park-ps-ppt
 name: "PS-PPT"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".ps-ppt"]
+extensions: ["ps-ppt"]
 mime_types: []
 platforms: []
 developers: ["Park Systems"]

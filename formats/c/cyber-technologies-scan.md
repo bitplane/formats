@@ -3,7 +3,7 @@ id: cyber-technologies-scan
 name: "Cyber Technologies SCAN and SCNX"
 also_known_as: ["SCAN", "SCNX"]
 kinds: ["scientific or geospatial"]
-extensions: [".scan", ".scnx"]
+extensions: ["scan", "scnx"]
 mime_types: []
 platforms: []
 developers: ["Cyber Technologies"]

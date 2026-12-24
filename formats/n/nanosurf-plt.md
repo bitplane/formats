@@ -3,7 +3,7 @@ id: nanosurf-plt
 name: "Nanosurf PLT"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".plt"]
+extensions: ["plt"]
 mime_types: []
 platforms: []
 developers: ["Nanosurf"]

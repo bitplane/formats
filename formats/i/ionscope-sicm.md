@@ -3,7 +3,7 @@ id: ionscope-sicm
 name: "IonScope SICM"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".img"]
+extensions: ["img"]
 mime_types: []
 platforms: []
 developers: ["IonScope"]

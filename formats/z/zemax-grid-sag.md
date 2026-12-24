@@ -3,7 +3,7 @@ id: zemax-grid-sag
 name: "Zemax grid sag"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".dat"]
+extensions: ["dat"]
 mime_types: []
 platforms: []
 developers: ["Zemax"]

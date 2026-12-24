@@ -3,7 +3,7 @@ id: apple-atx
 name: "ATX texture (Apple iOS)"
 also_known_as: ["AAPL texture"]
 kinds: ["texture"]
-extensions: [".atx"]
+extensions: ["atx"]
 mime_types: []
 platforms: ["iOS"]
 developers: ["Apple"]

@@ -3,7 +3,7 @@ id: keyence-zon
 name: "Keyence ZON"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".zon"]
+extensions: ["zon"]
 mime_types: []
 platforms: []
 developers: ["Keyence"]

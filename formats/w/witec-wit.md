@@ -3,7 +3,7 @@ id: witec-wit
 name: "WITec WIT"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".wit"]
+extensions: ["wit"]
 mime_types: []
 platforms: []
 developers: ["WITec"]

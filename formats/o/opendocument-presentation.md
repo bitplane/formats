@@ -3,7 +3,7 @@ id: opendocument-presentation
 name: "OpenDocument Presentation"
 also_known_as: ["ODP"]
 kinds: ["document, catalogue or container", "vector"]
-extensions: [".odp .fodp .otp"]
+extensions: ["odp", "fodp", "otp"]
 mime_types: ["application/vnd.oasis.opendocument.presentation", "application/vnd.oasis.opendocument.presentation-template"]
 platforms: []
 developers: ["OASIS"]

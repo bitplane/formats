@@ -3,7 +3,7 @@ id: v-ray-vismat
 name: "V-Ray material (VISMAT)"
 also_known_as: ["VRMAT"]
 kinds: ["texture"]
-extensions: [".vismat", ".vrmat", ".vismatzip"]
+extensions: ["vismat", "vrmat", "vismatzip"]
 mime_types: []
 platforms: []
 developers: ["ASGVIS", "Chaos"]

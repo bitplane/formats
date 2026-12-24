@@ -3,7 +3,7 @@ id: doom-3-megatexture
 name: "MegaTexture (.mega)"
 also_known_as: ["MEGA"]
 kinds: ["texture"]
-extensions: [".mega"]
+extensions: ["mega"]
 mime_types: []
 platforms: []
 developers: ["id Software", "Splash Damage"]
