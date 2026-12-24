@@ -6,7 +6,7 @@ kinds: ["video"]
 extensions: ["mtv", "amv"]
 mime_types: []
 platforms: ["portable media player"]
-developers: ["| unknown"]
+developers: []
 first_released: ""
 date_basis: "no source"
 registry_ids:

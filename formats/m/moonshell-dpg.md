@@ -6,7 +6,7 @@ kinds: ["video"]
 extensions: ["dpg"]
 mime_types: []
 platforms: ["Nintendo DS"]
-developers: ["| unknown"]
+developers: []
 first_released: ""
 date_basis: "no source"
 registry_ids:

@@ -6,7 +6,7 @@ kinds: ["animation", "video"]
 extensions: ["mov"]
 mime_types: []
 platforms: ["FM Towns"]
-developers: ["| unknown"]
+developers: []
 first_released: ""
 date_basis: "no source"
 registry_ids:

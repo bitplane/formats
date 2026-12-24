@@ -31,6 +31,7 @@ No fixed signature. The first part is mostly `SHDR`, `FILM`, `SNDS` or `CTRL`, h
 ## Versions and variants
 
 - Way of the Warrior names its files `.film`. They start with `SHDR`
+- Shockwave names its files `.stream`. Their Cinepak pictures have 8 more bytes after the number of strips, whose meaning isn't known, and the sound is stored as signed numbers of 16 bits
 
 ## What opens it
 
@@ -42,6 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
+- MultimediaWiki, [Shockwave Stream](https://wiki.multimedia.cx/index.php?title=Shockwave_Stream): the files of Shockwave
 - ScummVM, [`3do_decoder.cpp`](https://github.com/scummvm/scummvm/blob/64ce4b065f92c5f1c326e9bbf7f793c559a44383/video/3do_decoder.cpp): reader
 - Reverse Engineering Wiki, [Way of the Warrior FILM](https://rewiki.miraheze.org/wiki/Way_of_the_Warrior_FILM): names of the parts
 
@@ -90,5 +92,6 @@ None recorded yet.
 ## Sources
 
 - Date: no source
+- [Shockwave Stream](https://wiki.multimedia.cx/index.php?title=Shockwave_Stream)
 - [`3do_decoder.cpp`](https://github.com/scummvm/scummvm/blob/64ce4b065f92c5f1c326e9bbf7f793c559a44383/video/3do_decoder.cpp)
 - [Way of the Warrior FILM](https://rewiki.miraheze.org/wiki/Way_of_the_Warrior_FILM)

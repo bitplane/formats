@@ -6,7 +6,7 @@ kinds: ["video"]
 extensions: ["vp3"]
 mime_types: []
 platforms: ["GameCube"]
-developers: ["| unknown"]
+developers: []
 first_released: ""
 date_basis: "no source"
 registry_ids:

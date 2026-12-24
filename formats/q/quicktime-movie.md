@@ -33,6 +33,7 @@ No fixed signature. The letters at offset 4 are the name of the first box: `ftyp
 - The description can be packed without loss: `moov` then holds only `cmov`, with the name of the packing in `dcom` (zlib) and in `cmvd` the full size (4) and the packed boxes
 - [QuickTime VR panorama](../q/quicktime-vr-panorama.md) and [QuickTime VR object movie](../q/quicktime-vr-object.md) are special films
 - MP4 is close to it, see [MP4 and the ISO base media format](../m/mp4-iso-media.md)
+- The films of Grandia for the Sega Saturn (1997) name a packing that isn't theirs: `cvid` for Cinepak and 320 × 240 pixels, but the pictures have 352 × 144 pixels in squares of 8 × 8 of an unknown kind. The boxes don't mention the sound, which is CRI ADX
 
 ## What opens it
 
@@ -44,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
+- MultimediaWiki, [Apple Grandia Data](https://wiki.multimedia.cx/index.php?title=Apple_Grandia_Data): the films of Grandia
 - Apple, [QuickTime File Format](https://developer.apple.com/documentation/quicktime-file-format), with the parts on [atoms](https://developer.apple.com/documentation/quicktime-file-format/atoms), [samples](https://developer.apple.com/documentation/quicktime-file-format/sample_atoms) and [picture data](https://developer.apple.com/documentation/quicktime-file-format/video_sample_data): official description
 - FFmpeg, [`mov.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/mov.c) and [`qtpalette.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/qtpalette.c): reader
 
@@ -104,6 +106,7 @@ The packing `raw ` has rows from the top, each filled to an even number of bytes
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/QuickTime>
+- [Apple Grandia Data](https://wiki.multimedia.cx/index.php?title=Apple_Grandia_Data)
 - [QuickTime File Format](https://developer.apple.com/documentation/quicktime-file-format)
 - [atoms](https://developer.apple.com/documentation/quicktime-file-format/atoms)
 - [samples](https://developer.apple.com/documentation/quicktime-file-format/sample_atoms)

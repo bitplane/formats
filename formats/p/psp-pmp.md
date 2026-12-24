@@ -6,7 +6,7 @@ kinds: ["video"]
 extensions: ["pmp"]
 mime_types: []
 platforms: ["PlayStation Portable"]
-developers: ["| unknown"]
+developers: []
 first_released: ""
 date_basis: "no source"
 registry_ids:

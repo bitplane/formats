@@ -6,7 +6,7 @@ kinds: ["video"]
 extensions: ["y4m"]
 mime_types: ["video/x-yuv4mpeg"]
 platforms: ["Linux", "other"]
-developers: ["| unknown"]
+developers: []
 first_released: ""
 date_basis: "no source"
 registry_ids:

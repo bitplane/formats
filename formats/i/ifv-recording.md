@@ -6,7 +6,7 @@ kinds: ["video"]
 extensions: ["ifv"]
 mime_types: []
 platforms: ["security camera recorder"]
-developers: ["| unknown"]
+developers: []
 first_released: ""
 date_basis: "no source"
 registry_ids:

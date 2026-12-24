@@ -6,7 +6,7 @@ kinds: ["video", "camera raw"]
 extensions: ["avi"]
 mime_types: []
 platforms: ["Windows"]
-developers: ["| unknown"]
+developers: []
 first_released: ""
 date_basis: "no source"
 registry_ids:
