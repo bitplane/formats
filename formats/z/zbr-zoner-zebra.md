@@ -84,6 +84,8 @@ Each file also contains a 100×100 pixel "preview" bitmap image.
 
 ## Open questions and notes
 
+None recorded yet.
+
 ## Sources
 
 - Date: <https://www.zoner.com/en/about-us>

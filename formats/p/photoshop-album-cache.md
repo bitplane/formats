@@ -42,7 +42,7 @@ Nothing found. Programs that search a file for JPEG pictures can take them out.
 
 ## Samples
 
-
+None recorded yet.
 
 ## Original software
 

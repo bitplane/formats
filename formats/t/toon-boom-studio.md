@@ -69,6 +69,8 @@ This comes only from the AI-written notes in dexvert. Low byte first. After the 
 
 ## Open questions and notes
 
+None recorded yet.
+
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Toon_Boom_Animation>

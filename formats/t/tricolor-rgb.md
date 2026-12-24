@@ -67,6 +67,8 @@ Three times 6144 bytes, one bit for each of 256x192 pixels, with the lines in th
 
 ## Open questions and notes
 
+None recorded yet.
+
 ## Sources
 
 - Date: no source

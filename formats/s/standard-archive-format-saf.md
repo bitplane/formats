@@ -57,15 +57,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-
+None recorded yet.
 
 ## Original software
 
-
+None recorded yet.
 
 ## Related formats
 
-
+None recorded yet.
 
 ## Technical specification
 
