@@ -26,7 +26,7 @@ A library of drawings for The Print Shop Deluxe, a program by Broderbund for mak
 
 ## How to recognise it
 
-Begins `PSDeluxe.PSG` (TrID, from 6 files). Other Print Shop Deluxe files begin the same way with another extension, such as `PSDeluxe.pdg` for greeting cards.
+Begins `PSDeluxe.PSG` (TrID, from 6 files). Other Print Shop Deluxe files begin the same way with another extension, such as `PSDeluxe.pdg` for greeting cards or `PSDELUXE.FNT` for fonts.
 
 ## Versions and variants
 

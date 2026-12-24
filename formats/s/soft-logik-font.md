@@ -1,0 +1,78 @@
+---
+id: soft-logik-font
+name: "Soft-Logik font (PageStream)"
+also_known_as: ["DMF", "PageStream font"]
+kinds: ["vector", "game graphics, sprite or bitmap font"]
+extensions: ["dmf", "fm"]
+mime_types: []
+platforms: ["Amiga", "Atari ST"]
+developers: ["Soft-Logik"]
+first_released: ""
+date_basis: "no source"
+registry_ids:
+  just_solve: ""
+  pronom: []
+  wikidata: []
+  loc: []
+  dexvert: []
+opened_by: "closed program only"
+status: researched
+needs: ["date", "specification", "samples", "software that opens it"]
+---
+
+# Soft-Logik font (PageStream)
+
+The first font system of PageStream, a page layout program. A font has three kinds of files: outlines, spaces, and dot fonts for the screen.
+
+## How to recognise it
+
+TrID gives `00 14 0E 06` for the outlines and `23 69 00` (`#i` and a zero byte) for the dot fonts.
+
+## Versions and variants
+
+- **`.DMF`:** outlines
+- **`.FM`:** widths and spaces
+- **`.##I` and `.##H`:** dot fonts for the screen, where `##` stands for the size
+
+The maker's manual calls the older files `.PS` and `.PSF` obsolete.
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| PageStream (older versions) | the program itself; the manual says that the fonts are no longer supported |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+## Documentation
+
+None found from the maker beyond the page of the manual below.
+
+- [PageStream manual: Installing fonts](https://pagestream.org/?action=Documents&id=1043)
+
+## Samples
+
+None recorded yet.
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+- [PageStream illustration (IFF ILUS)](../p/pagestream-illustration.md): pictures of the same program
+- [Intellifont](../i/intellifont.md): another kind of font it could use
+
+## Technical specification
+
+None found.
+
+## Open questions and notes
+
+None recorded yet.
+
+## Sources
+
+- Date: no source
+- [TrID's list](https://mark0.net/soft-trid-deflist.html): the marks
+- [PageStream manual: Installing fonts](https://pagestream.org/?action=Documents&id=1043)

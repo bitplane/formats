@@ -3,7 +3,7 @@ id: figlet-font
 name: "FIGlet font"
 also_known_as: ["FLF", "FIGfont"]
 kinds: ["text or character art"]
-extensions: ["flf"]
+extensions: ["flf", "flc"]
 mime_types: []
 platforms: ["Any"]
 developers: ["Glenn Chappell", "Ian Chai", "John Cowan", "Paul Burton"]
@@ -33,6 +33,8 @@ The text starts with `flf2a`. The next character, without a space, is the "hardb
 The program FIGlet also reads the fonts of the program TOIlet, which start with `tlf2a`.
 
 The file may be the only member of a ZIP archive and still have the ending `.flf`.
+
+A **control file** (`.flc`) has no letters. It tells the program which letter to use for which character of the text. It often starts with `flc2a`, which versions before 2.1 required.
 
 ## What opens it
 
@@ -104,6 +106,19 @@ Letters with a code tag follow. Before each one there is a line with its number 
 | 16384 | smushing downwards |
 
 Without any rule, smushing lets the later letter cover the earlier one. The old layout is −1 for no moving, 0 for fitting, or the sum of the rules 1 to 6.
+
+**Control file.** It is a text file with one command on each line. Lines that begin with `#` are remarks.
+
+| Command | Meaning |
+|---|---|
+| `t a b` | print the letter *b* for the character *a* |
+| `t a-c d-f` | the same for a range; both must have the same length |
+| two numbers | the same as the first, with character codes |
+| `f` | end of a stage; the next lines work on its result |
+| `h`, `j`, `b`, `u` | how to read the text: HZ, Shift-JIS, two-byte codes, UTF-8 |
+| `g` and a choice | the character sets of a text in ISO 2022 |
+
+A character is itself, or its code after a backslash, such as `\65` or `\0x41`. Within a stage only the first line that fits a character is used. From [`figfont.txt`](https://github.com/cmatsuoka/figlet/blob/202a0a8110650a943f1125f536b3bb455cf72ee1/figfont.txt).
 
 ## Open questions and notes
 

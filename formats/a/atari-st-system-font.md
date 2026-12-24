@@ -1,0 +1,72 @@
+---
+id: atari-st-system-font
+name: "Atari ST system font (FNT)"
+also_known_as: ["Atari ST 8x16 font"]
+kinds: ["game graphics, sprite or bitmap font"]
+extensions: ["fnt"]
+mime_types: []
+platforms: ["Atari ST"]
+developers: []
+first_released: ""
+date_basis: "no source"
+registry_ids:
+  just_solve: ""
+  pronom: []
+  wikidata: []
+  loc: []
+  dexvert: []
+opened_by: "open tool"
+status: researched
+needs: ["date", "developer", "samples", "original software", "documentation"]
+---
+
+# Atari ST system font (FNT)
+
+A plain list of 128 or 256 letters of 8 × 16 pixels for the text screen of the Atari ST. The files have no header.
+
+## How to recognise it
+
+Only the length tells: 4096 or 4098 bytes, or 2050 bytes for 128 letters. The extension is `.fnt`, which other Atari fonts have too.
+
+## Versions and variants
+
+None recorded.
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| RECOIL | shows all letters as one picture |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+## Documentation
+
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeStFnt`
+
+## Samples
+
+None recorded yet.
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+- [Atari ST GDOS font](../a/atari-st-gdos-font.md): fonts of any size, with a header
+
+## Technical specification
+
+From the source of RECOIL. Each letter has 16 bytes, one for each row from the top. The highest bit is the left pixel.
+
+A file with 2050 or 4098 bytes has two more bytes at the end. They are a number, high byte first: 1 if the font also looks good at half its height, 0 if not.
+
+## Open questions and notes
+
+None recorded yet.
+
+## Sources
+
+- Date: no source
+- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)

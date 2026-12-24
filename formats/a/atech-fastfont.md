@@ -1,0 +1,72 @@
+---
+id: atech-fastfont
+name: "Atech FastFont (FFI)"
+also_known_as: []
+kinds: ["vector"]
+extensions: ["ffi"]
+mime_types: []
+platforms: ["DOS", "Windows"]
+developers: ["Atech Software"]
+first_released: ""
+date_basis: "no source"
+registry_ids:
+  just_solve: ""
+  pronom: []
+  wikidata: []
+  loc: []
+  dexvert: []
+opened_by: "closed program only"
+status: researched
+needs: ["date", "specification", "samples", "software that opens it"]
+---
+
+# Atech FastFont (FFI)
+
+Outline fonts by Atech Software. The maker's program AllType turned them into Type 1, TrueType, Nimbus-Q and other kinds of fonts, and back.
+
+## How to recognise it
+
+No mark was found.
+
+## Versions and variants
+
+None recorded.
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| AllType (DOS) | changes them into other kinds of fonts, and back |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+## Documentation
+
+None found from the maker.
+
+- [NewDeal documentation: fonts](https://geos-infobase.de/ND_DOCS/220.HTM): names the format, the maker and the program
+
+## Samples
+
+None recorded yet.
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+None known.
+
+## Technical specification
+
+None found.
+
+## Open questions and notes
+
+None recorded yet.
+
+## Sources
+
+- Date: no source
+- [NewDeal documentation: fonts](https://geos-infobase.de/ND_DOCS/220.HTM)

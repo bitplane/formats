@@ -1,0 +1,70 @@
+---
+id: powerbullet-animation
+name: "PowerBullet animation (FVANIM)"
+also_known_as: []
+kinds: ["animation"]
+extensions: ["fvanim"]
+mime_types: []
+platforms: ["Windows"]
+developers: []
+first_released: ""
+date_basis: "no source"
+registry_ids:
+  just_solve: ""
+  pronom: []
+  wikidata: []
+  loc: []
+  dexvert: []
+opened_by: "closed program only"
+status: researched
+needs: ["date", "developer", "samples", "specification"]
+---
+
+# PowerBullet animation (FVANIM)
+
+Ready-made movements for PowerBullet Presenter, a program for presentations. A file says how a text or a picture comes in, blinks or jumps.
+
+## How to recognise it
+
+The extension `.fvanim`. The files lie in the folder `keyframes` of the program.
+
+## Versions and variants
+
+None recorded.
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| PowerBullet Presenter (Windows) | uses the files |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+## Documentation
+
+- [List of animations for PowerBullet Presenter](http://www.ingenieriasimple.com/powerbullet/index.html) (Spanish), by a user: files to download and how to add them
+
+## Samples
+
+- [Ingeniería Simple](http://www.ingenieriasimple.com/powerbullet/index.html): many files
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+None known.
+
+## Technical specification
+
+None found.
+
+## Open questions and notes
+
+None recorded yet.
+
+## Sources
+
+- Date: no source
+- [List of animations for PowerBullet Presenter](http://www.ingenieriasimple.com/powerbullet/index.html)

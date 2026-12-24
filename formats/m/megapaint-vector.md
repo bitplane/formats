@@ -62,7 +62,7 @@ Not written yet.
 ## Open questions and notes
 
 - TrID's description was made from two files.
-- Other files of the program, such as fonts and printer drivers, begin in the same way, with other letters.
+- Other files of the program begin in the same way, with other letters. Fonts (`.fnt`) begin with the byte `07` and `FNT `.
 
 ## Sources
 

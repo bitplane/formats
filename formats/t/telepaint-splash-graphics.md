@@ -43,6 +43,8 @@ Names other tools give it: `Telepaint canvas/stamp bitmap`.
 
 TelePaint 3.0 and Splash use these. Earlier versions of TelePaint seem to have used other formats.
 
+Fonts for TelePaint (`.fnt`) also start with `P2`, and have `FN` at offset 4, according to [TrID](https://mark0.net/soft-trid-deflist-f.html).
+
 ## What opens it
 
 No open reader for the full picture was found.
