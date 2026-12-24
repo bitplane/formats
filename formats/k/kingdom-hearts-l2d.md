@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "no known tool"
+opened_by: "open tool"
 status: researched
-needs: ["date", "software that opens it", "samples", "original software"]
+needs: ["date", "samples", "original software"]
 ---
 
 # L2D menu layout (Kingdom Hearts)
@@ -34,11 +34,15 @@ None recorded.
 
 ## What opens it
 
-None known.
+| Program | What it does |
+|---|---|
+| [BBS.LayoutEditor](https://github.com/MiguelQueiroz010/BBS.LayoutEditor) | shows and changes the layouts |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- [OpenKh: L2D Format](https://openkh.dev/bbs/file/type/l2d.html): the only source
+- [OpenKh: L2D Format](https://openkh.dev/bbs/file/type/l2d.html)
 
 ## Samples
 
@@ -55,9 +59,9 @@ None recorded yet.
 
 ## Technical specification
 
-Numbers have 4 bytes if nothing else is said. The byte order isn't given.
+Numbers have 4 bytes if nothing else is said. The low byte comes first. BBS.LayoutEditor can also read files with the high byte first.
 
-**`L2D@`** (64 bytes): signature, version, date (8 letters), name (4 letters), 12 unused bytes. At 0x20 number and place of the sprite packs, at 0x28 the place of the layout, at 0x2C the size of the file.
+**`L2D@`** (64 bytes): signature, version, date (8 letters), name (4 letters), 12 unused bytes. At 0x20 the number of sprite packs, at 0x24 the place of a list with the place of each, at 0x28 the place of the layout, at 0x2C the size of the file.
 
 **`SQ2P`**, a sprite pack: at 0x10 the places of the sprites (`SP2@`), of the movements (`SQ2@`) and of the pictures (TIM2).
 
@@ -76,13 +80,15 @@ Numbers have 4 bytes if nothing else is said. The byte order isn't given.
 
 A key can move the base, the shift, rotation, scale or colour.
 
-**The layout** has the lists of layouts, controls, nodes, letters and texts. A node (32 bytes) puts a sequence at an x and y, and can have a parent whose movement and colour it follows.
+**`LY2@`**, the layout, has the lists of layouts, controls, nodes, letters and texts. A node (32 bytes) puts a sequence at an x and y, and can have a parent whose movement and colour it follows.
 
 ## Open questions and notes
 
-- The document gives `SQ2P` as the signature of the layout as well. That may be a mistake.
+- OpenKh's document gives `SQ2P` as the signature of the layout as well. BBS.LayoutEditor looks for `LY2@`.
+- The two sources agree on the lists and on the sizes of their entries.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Kingdom_Hearts_Birth_by_Sleep>
+- [`L2D.cs`](https://github.com/MiguelQueiroz010/BBS.LayoutEditor/blob/360ab44d07f67fc88b5f2c36aed793e16db797db/BBS.LayoutEditor/Classes/L2D.cs)
 - [OpenKh: L2D Format](https://openkh.dev/bbs/file/type/l2d.html)

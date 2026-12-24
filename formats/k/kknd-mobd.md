@@ -37,12 +37,15 @@ None recorded.
 | Program | What it does |
 |---|---|
 | [OpenKrush](https://github.com/IceReaper/OpenKrush) | a new engine for both games, loads the sprites |
+| [Kknd2Extractor](https://github.com/bri1234/Kknd2Extractor) | Python scripts that show and export the sprites of the second game |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- OpenKrush, [`Mobd.cs`](https://github.com/IceReaper/OpenKrush/blob/297af4c4bc113bcd89b3f62babbe1fd427e041e6/OpenRA.Mods.OpenKrush/Assets/FileFormats/Mobd.cs), [`MobdAnimation.cs`](https://github.com/IceReaper/OpenKrush/blob/297af4c4bc113bcd89b3f62babbe1fd427e041e6/OpenRA.Mods.OpenKrush/Assets/FileFormats/MobdAnimation.cs), [`MobdFrame.cs`](https://github.com/IceReaper/OpenKrush/blob/297af4c4bc113bcd89b3f62babbe1fd427e041e6/OpenRA.Mods.OpenKrush/Assets/FileFormats/MobdFrame.cs), [`MobdRenderFlags.cs`](https://github.com/IceReaper/OpenKrush/blob/297af4c4bc113bcd89b3f62babbe1fd427e041e6/OpenRA.Mods.OpenKrush/Assets/FileFormats/MobdRenderFlags.cs) and [`MobdImage.cs`](https://github.com/IceReaper/OpenKrush/blob/297af4c4bc113bcd89b3f62babbe1fd427e041e6/OpenRA.Mods.OpenKrush/Assets/FileFormats/MobdImage.cs): the only reader opened
+- Kknd2Extractor, [`KkndFileMobd.py`](https://github.com/bri1234/Kknd2Extractor/blob/8f49e0bafe9d472aa93c736b7ccd86fbb234451e/Kknd2Reader/KkndFileMobd.py), for the second game
+- [KKND decompilation notes](https://github.com/Wyrelade/KKND-Decomp/blob/4dfd5b100755421bac28ab9dab452b1db7a9c81f/KKND_NOTES.md), a few lines on the first game
+- OpenKrush, [`Mobd.cs`](https://github.com/IceReaper/OpenKrush/blob/297af4c4bc113bcd89b3f62babbe1fd427e041e6/OpenRA.Mods.OpenKrush/Assets/FileFormats/Mobd.cs), [`MobdAnimation.cs`](https://github.com/IceReaper/OpenKrush/blob/297af4c4bc113bcd89b3f62babbe1fd427e041e6/OpenRA.Mods.OpenKrush/Assets/FileFormats/MobdAnimation.cs), [`MobdFrame.cs`](https://github.com/IceReaper/OpenKrush/blob/297af4c4bc113bcd89b3f62babbe1fd427e041e6/OpenRA.Mods.OpenKrush/Assets/FileFormats/MobdFrame.cs), [`MobdRenderFlags.cs`](https://github.com/IceReaper/OpenKrush/blob/297af4c4bc113bcd89b3f62babbe1fd427e041e6/OpenRA.Mods.OpenKrush/Assets/FileFormats/MobdRenderFlags.cs) and [`MobdImage.cs`](https://github.com/IceReaper/OpenKrush/blob/297af4c4bc113bcd89b3f62babbe1fd427e041e6/OpenRA.Mods.OpenKrush/Assets/FileFormats/MobdImage.cs)
 
 ## Samples
 
@@ -58,9 +61,9 @@ None known.
 
 ## Technical specification
 
-Numbers have 4 bytes, low byte first.
+Numbers have 4 bytes, low byte first. **All places are counted from the start of the container** that the file is kept in, not from the start of the MOBD file. To use a file on its own, a reader must know where it was and take that off.
 
-**Animation**: a number that may be the speed, then the places of the frames, up to a 0 or −1. The file begins with animations, and after them comes a list with the places of those that show an object from all sides.
+**Animation**: a number that may be the speed, then the places of the frames, up to a 0 or −1. (Kknd2Extractor takes −1 to mean that it runs once, and 0 that it repeats, but isn't sure.) The file begins with animations, and after them comes a list with the places of those that show an object from all sides.
 
 **Frame**: shift in x and y, a number not known, place of the picture header, place of a list of boxes, a number not known, place of a list of points or 0. A point has its number, x and y (in 1/256 pixel) and a number not known, and the list ends with −1.
 
@@ -78,11 +81,13 @@ The first game has no palette in the file.
 
 ## Open questions and notes
 
-- This page rests on one reader. No second one was opened.
+- For the second game the two readers agree. For the first, the packing of the rows rests on OpenKrush alone; the decompilation notes only confirm the headers and bit 0 of the flags.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/KKnD_(video_game)>
+- [`KkndFileMobd.py`](https://github.com/bri1234/Kknd2Extractor/blob/8f49e0bafe9d472aa93c736b7ccd86fbb234451e/Kknd2Reader/KkndFileMobd.py)
+- [KKND decompilation notes](https://github.com/Wyrelade/KKND-Decomp/blob/4dfd5b100755421bac28ab9dab452b1db7a9c81f/KKND_NOTES.md)
 - [`Mobd.cs`](https://github.com/IceReaper/OpenKrush/blob/297af4c4bc113bcd89b3f62babbe1fd427e041e6/OpenRA.Mods.OpenKrush/Assets/FileFormats/Mobd.cs)
 - [`MobdAnimation.cs`](https://github.com/IceReaper/OpenKrush/blob/297af4c4bc113bcd89b3f62babbe1fd427e041e6/OpenRA.Mods.OpenKrush/Assets/FileFormats/MobdAnimation.cs)
 - [`MobdFrame.cs`](https://github.com/IceReaper/OpenKrush/blob/297af4c4bc113bcd89b3f62babbe1fd427e041e6/OpenRA.Mods.OpenKrush/Assets/FileFormats/MobdFrame.cs)

@@ -3,7 +3,7 @@ id: level-5-gtxt
 name: "GTXT texture (Professor Layton, Nintendo DS)"
 also_known_as: ["GPLT", "LT", "LP"]
 kinds: ["texture"]
-extensions: ["lt lp"]
+extensions: ["lt", "lp"]
 mime_types: []
 platforms: ["Nintendo DS"]
 developers: ["Level-5"]

@@ -3,7 +3,7 @@ id: nintendo-bflan
 name: "Nintendo layout animation (BRLAN, BCLAN, BFLAN)"
 also_known_as: ["RLAN", "CLAN", "FLAN"]
 kinds: ["animation"]
-extensions: ["bflan bclan brlan"]
+extensions: ["bflan", "bclan", "brlan"]
 mime_types: []
 platforms: ["Wii", "Nintendo 3DS", "Wii U", "Nintendo Switch"]
 developers: ["Nintendo"]

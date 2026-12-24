@@ -3,7 +3,7 @@ id: kingdom-hearts-2-imgd
 name: "IMGD picture (Kingdom Hearts II)"
 also_known_as: ["IMGZ", "FAC"]
 kinds: ["texture"]
-extensions: ["imd imz fac"]
+extensions: ["imd", "imz", "fac"]
 mime_types: []
 platforms: ["PlayStation 2"]
 developers: ["Square Enix"]
@@ -36,12 +36,14 @@ None recorded.
 
 | Program | What it does |
 |---|---|
+| [khkh_xldM](https://github.com/krokettenkoal/khkh_xldM) | shows the files of the game |
 | [OpenKh](https://github.com/OpenKH/OpenKh) (Windows) | shows and converts the pictures |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
+- khkh_xldM, [`ParseIMGD.cs`](https://github.com/krokettenkoal/khkh_xldM/blob/e545017f81fe0e928dc5b6e2ff0ce910205104a7/khiiMapv/ParseIMGD.cs)
 - [OpenKh: Kingdom Hearts II, Image](https://openkh.dev/kh2/file/type/image.html)
 - OpenKh, [`Imgd.cs`](https://github.com/OpenKH/OpenKh/blob/8623094673ff9bd1c685c34f1a6afd495f099326/OpenKh.Kh2/Imgd.cs) and [`Imgz.cs`](https://github.com/OpenKH/OpenKh/blob/8623094673ff9bd1c685c34f1a6afd495f099326/OpenKh.Kh2/Imgz.cs): the reader
 
@@ -94,11 +96,12 @@ With mixed order, the pixels were sent to the chip as 32 bits and are read as 8 
 
 ## Open questions and notes
 
-- The document and the reader are by the same project. No other reader was opened.
+- The document and the first reader are by the same project. khkh_xldM is an older reader of its own and agrees about the places, the formats, the palette, the mixed order (it looks for the value 7 at 0x3C) and `IMGZ`.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Kingdom_Hearts_II>
+- [`ParseIMGD.cs`](https://github.com/krokettenkoal/khkh_xldM/blob/e545017f81fe0e928dc5b6e2ff0ce910205104a7/khiiMapv/ParseIMGD.cs)
 - [OpenKh: Kingdom Hearts II, Image](https://openkh.dev/kh2/file/type/image.html)
 - [`Imgd.cs`](https://github.com/OpenKH/OpenKh/blob/8623094673ff9bd1c685c34f1a6afd495f099326/OpenKh.Kh2/Imgd.cs)
 - [`Imgz.cs`](https://github.com/OpenKH/OpenKh/blob/8623094673ff9bd1c685c34f1a6afd495f099326/OpenKh.Kh2/Imgz.cs)

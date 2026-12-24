@@ -3,7 +3,7 @@ id: ultima-underworld-cutscene
 name: "Ultima Underworld cutscene"
 also_known_as: []
 kinds: ["animation"]
-extensions: ["n00 n01"]
+extensions: ["n00", "n01"]
 mime_types: []
 platforms: ["DOS"]
 developers: []

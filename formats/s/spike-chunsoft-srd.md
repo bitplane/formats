@@ -3,7 +3,7 @@ id: spike-chunsoft-srd
 name: "SRD texture container (Danganronpa)"
 also_known_as: ["SRDV", "SRDI", "STX", "SpFt"]
 kinds: ["texture", "game graphics, sprite or bitmap font"]
-extensions: ["srd srdv srdi stx"]
+extensions: ["srd", "srdv", "srdi", "stx"]
 mime_types: []
 platforms: ["PlayStation Vita", "PlayStation 4", "Windows"]
 developers: ["Spike Chunsoft"]

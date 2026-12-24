@@ -33,6 +33,7 @@ No signature. A file has no header, so its kind has to be known.
 | Kind | Colours | Bytes for each tile |
 |---|---|---|
 | 2bpp | 4 | 16 |
+| 3bpp | 8 | 24 |
 | 4bpp | 16 | 32 |
 | 8bpp | 256 | 64 |
 | Mode 7 | 256 | 64 |
@@ -48,6 +49,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - Description: <https://snes.nesdev.org/wiki/Tiles>
+- [Console Graphics Document](https://mrclick.zophar.net/TilEd/download/consolegfx.txt), chapters 4 to 8: the kinds in the table, with 3bpp
 
 ## Samples
 
@@ -59,11 +61,14 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [Game Boy tile data (2bpp)](../g/game-boy-tile-data.md): the same as 2bpp
+- [PC Engine sprite](../p/pc-engine-sprite.md): the backgrounds of that console use the 4bpp layout
 
 ## Technical specification
 
-A tile is 8x8 pixels. In the first three kinds, the bits of a pixel are spread over several places. Each pair of bytes holds two bits for each of the 8 pixels in a row. The first 16 bytes hold bits 0 and 1 for all rows, the next 16 bytes hold bits 2 and 3, and so on. In Mode 7, each pixel is one byte. The palette is not in the file.
+A tile is 8x8 pixels. In all kinds except Mode 7, the bits of a pixel are spread over several places. Each pair of bytes holds two bits for each of the 8 pixels in a row. The first 16 bytes hold bits 0 and 1 for all rows, the next 16 bytes hold bits 2 and 3, and so on. In every byte the highest bit is the pixel on the left. In Mode 7, each pixel is one byte, row by row. The palette is not in the file.
+
+The console itself has no 3bpp mode. Some games store their tiles this way to save space, and add the fourth bit when they load them. The first 16 bytes hold bits 0 and 1 as above, and the last 8 bytes hold bit 2, one byte for each row.
 
 ## Open questions and notes
 
@@ -74,3 +79,5 @@ None recorded yet.
 - Date: <https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System>
 - <https://raw.githubusercontent.com/Optiroc/SuperFamiconv/master/README.md>
 - <https://snes.nesdev.org/wiki/Tiles>
+- <https://mrclick.zophar.net/TilEd/download/consolegfx.txt>
+- [`tile.rs`](https://github.com/Optiroc/SuperFamiconv/blob/54f10893432f14c4fa81d7d8b8e5826f929b5f7f/src/mode/tile.rs)

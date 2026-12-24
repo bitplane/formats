@@ -37,12 +37,14 @@ None recorded.
 | Program | What it does |
 |---|---|
 | [1oom](https://github.com/1oom-fork/1oom) | a new engine for the game, with tools that look into `.lbx` files |
+| [LbxTools](https://github.com/pgrudzien12/LbxTools) (C#) | turns the pictures into BMP files |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
 - [1oom: MOO1 .lbx file format](https://github.com/1oom-fork/1oom/blob/2ed6f4a9172ef691dfbebd24eabece98605e1719/doc/format_lbx.txt) and the reader [`lbxgfx.c`](https://github.com/1oom-fork/1oom/blob/2ed6f4a9172ef691dfbebd24eabece98605e1719/src/lbxgfx.c)
+- LbxTools, [`RunLengthDecoder.cs`](https://github.com/pgrudzien12/LbxTools/blob/4b9cc58de7697654cf45b53670dc18d1a307c788/gfx/RunLengthDecoder.cs) and [`GfxHeader.cs`](https://github.com/pgrudzien12/LbxTools/blob/4b9cc58de7697654cf45b53670dc18d1a307c788/gfx/Structures/GfxHeader.cs): a second reader of the pictures
 
 ## Samples
 
@@ -75,7 +77,7 @@ Numbers have 2 bytes and the low byte first, if nothing else is said.
 | 0x0E | 2 | place of the palette, or 0 |
 | 0x10 | 1 | 1 if each frame stands alone. If 0, all frames before it must be drawn first |
 | 0x11 | 1 | kind of the pixels, 0 or 1 |
-| 0x12 | 4 each | places of the frames |
+| 0x12 | 4 each | places of the frames, and one more for the end of the last frame |
 
 Places count from the start of the picture.
 
@@ -108,7 +110,8 @@ The first letter is the space (character 0x20). Letters are stored in columns to
 
 ## Open questions and notes
 
-- The document and the reader are by the same project, which was made from the game's program. No other reader was opened.
+- The document and the first reader are by the same project, which was made from the game's program. LbxTools agrees on the pictures, except for one thing: with a palette in the picture, it takes high bytes for runs in columns that begin with 0x00 too, from the first number after the palette's colours.
+- The fonts rest on 1oom alone.
 - The document doesn't cover the `.lbx` files of other games.
 
 ## Sources
@@ -116,3 +119,5 @@ The first letter is the space (character 0x20). Letters are stored in columns to
 - Date: <https://en.wikipedia.org/wiki/Master_of_Orion>
 - [1oom: MOO1 .lbx file format](https://github.com/1oom-fork/1oom/blob/2ed6f4a9172ef691dfbebd24eabece98605e1719/doc/format_lbx.txt)
 - [`lbxgfx.c`](https://github.com/1oom-fork/1oom/blob/2ed6f4a9172ef691dfbebd24eabece98605e1719/src/lbxgfx.c)
+- [`RunLengthDecoder.cs`](https://github.com/pgrudzien12/LbxTools/blob/4b9cc58de7697654cf45b53670dc18d1a307c788/gfx/RunLengthDecoder.cs)
+- [`GfxHeader.cs`](https://github.com/pgrudzien12/LbxTools/blob/4b9cc58de7697654cf45b53670dc18d1a307c788/gfx/Structures/GfxHeader.cs)

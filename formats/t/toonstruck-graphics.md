@@ -109,6 +109,22 @@ What is at 48 and 52 is not known. If the packed size is smaller than the unpack
 
 A frame starts with the number `12345678` (hexadecimal), then the number of an older frame to use instead, or −1, the packed size, the unpacked size and a rectangle. The pixels follow after the size given at 16, packed with LZSS on their own if the packed size is smaller. 0 is clear. Fonts are animations too, with a frame for each letter.
 
+### Font of the demo
+
+The demo has another kind of font file. The numbers have 2 bytes here, and places count from the start of the file.
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 2 | size of the file |
+| 2 | 2 | not used by ScummVM |
+| 4 | 2 | place of the general data: 3 bytes not used, number of letters, greatest width, height of the font (1 byte each) |
+| 6 | 2 | place of a table with the place of each letter (2 bytes each) |
+| 8 | 2 | place of the widths, 1 byte for each letter |
+| 10 | 2 | place of the pixels of the first letter |
+| 12 | 2 | place of the heights, 2 bytes for each letter: empty rows at the top, then rows of pixels |
+
+A pixel has 4 bits, the lower half of a byte first, and each row begins with a new byte. 0 is clear. ScummVM draws only the values 1 to 3 and picks their colours itself.
+
 ### Archive (PAK)
 
 For each file a 4-byte offset and the name, ended by a 0 byte. An empty name ends the list.

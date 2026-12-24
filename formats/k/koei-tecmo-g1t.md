@@ -3,7 +3,7 @@ id: koei-tecmo-g1t
 name: "G1T texture (Koei Tecmo)"
 also_known_as: ["GT1G", "G1TG"]
 kinds: ["texture"]
-extensions: ["g1t gt1"]
+extensions: ["g1t", "gt1"]
 mime_types: []
 platforms: ["PlayStation 3", "Xbox 360", "Wii U", "Nintendo 3DS", "PlayStation Vita", "PlayStation 4", "Windows", "Nintendo Switch"]
 developers: ["Koei Tecmo", "Gust"]

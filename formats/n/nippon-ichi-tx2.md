@@ -3,7 +3,7 @@ id: nippon-ichi-tx2
 name: "TX2 and TXP textures (Nippon Ichi Software)"
 also_known_as: ["TX2", "TXP"]
 kinds: ["texture"]
-extensions: ["tx2 txp"]
+extensions: ["tx2", "txp"]
 mime_types: []
 platforms: ["PlayStation 2", "PlayStation Portable", "Windows"]
 developers: ["Nippon Ichi Software"]

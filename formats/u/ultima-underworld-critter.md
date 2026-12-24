@@ -37,6 +37,7 @@ None recorded.
 | Program | What it does |
 |---|---|
 | [Underworld Adventures](https://github.com/vividos/UnderworldAdventures) | a new engine for the games, loads the creatures of both |
+| [UWXtract](https://github.com/Draxinusom/UWXtract) | takes the pictures out of both games; writes the frames as TGA |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -44,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Ultima Underworld formats](https://github.com/vividos/UnderworldAdventures/blob/3a59bbcfeb0b4daf92b4987a861a715477ef2490/uwadv/docs/uw-formats.txt), chapters 3.2.2, 3.6.1 and 3.6.2
 - Underworld Adventures, [`CrittersLoader.cpp`](https://github.com/vividos/UnderworldAdventures/blob/3a59bbcfeb0b4daf92b4987a861a715477ef2490/uwadv/source/import/CrittersLoader.cpp) and [`ImageLoader.cpp`](https://github.com/vividos/UnderworldAdventures/blob/3a59bbcfeb0b4daf92b4987a861a715477ef2490/uwadv/source/import/ImageLoader.cpp): the reader
+- UWXtract, [`CRITXtract.cpp`](https://github.com/Draxinusom/UWXtract/blob/603d0e921fcc5d8eda175706b2b27e3f6b84b96f/UWXtract/CRITXtract.cpp)
 
 ## Samples
 
@@ -70,11 +72,13 @@ Numbers have the low byte first.
 
 `assoc.anm` has 32 names of 8 bytes, and then 2 bytes for each of 64 kinds of creature: the animation and the palette.
 
-**Second game.** Each file has 4 palettes of 32 bytes, then at 0x80 the places of the frames (2 bytes each), and the frames from 0x280 on. Three more files hold the lists:
+The segments and frames of each file are counted from 0. A reader adds the numbers of the files before it.
+
+**Second game.** Each file has 4 palettes of 32 bytes, then from 0x80 to 0x27F a table with the places of the frames (2 bytes each, from the start of the file), and the frames from 0x280 on. The table has one slot for each frame of the creature, whichever file it is in: the first slot used in a file comes right after the last one used in the file before it. So frame n always has its place at 0x80 + 2 × n. Three more files hold the lists:
 
 - `cr.an`: 512 bytes for each of 32 creatures, with 8 actions of 8 directions. Each has 7 frame numbers and a byte with how many of them count
-- `as.an`: creature file and palette for each of 64 kinds, 1 byte each
-- `pg.mp`: 8 bytes for each creature, with the number of the last frame in each of its files
+- `as.an`: creature file and palette for each of 64 kinds, 1 byte each; 0xFF if unused
+- `pg.mp`: 8 bytes for each creature, with the number of the last frame in each of its files, counted from the first file on; 0xFF if there is no such file
 
 **Frame** in both games: width, height, x and y of the fixed point, method (1 byte each), length of the packed data in words (2 bytes), then the data.
 
@@ -90,7 +94,7 @@ The same packing with 4 bits is used in the `.gr` picture files of these games.
 
 ## Open questions and notes
 
-- The document and the reader are by the same project. No other reader was opened.
+- The document and the first reader are by the same project, and UWXtract says that it grew out of that project's code. A reader made on its own was searched for on GitHub; the others found are partly written by an AI and weren't used.
 
 ## Sources
 
@@ -98,3 +102,4 @@ The same packing with 4 bits is used in the `.gr` picture files of these games.
 - [Ultima Underworld formats](https://github.com/vividos/UnderworldAdventures/blob/3a59bbcfeb0b4daf92b4987a861a715477ef2490/uwadv/docs/uw-formats.txt)
 - [`CrittersLoader.cpp`](https://github.com/vividos/UnderworldAdventures/blob/3a59bbcfeb0b4daf92b4987a861a715477ef2490/uwadv/source/import/CrittersLoader.cpp)
 - [`ImageLoader.cpp`](https://github.com/vividos/UnderworldAdventures/blob/3a59bbcfeb0b4daf92b4987a861a715477ef2490/uwadv/source/import/ImageLoader.cpp)
+- [`CRITXtract.cpp`](https://github.com/Draxinusom/UWXtract/blob/603d0e921fcc5d8eda175706b2b27e3f6b84b96f/UWXtract/CRITXtract.cpp)

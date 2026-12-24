@@ -3,7 +3,7 @@ id: inti-creates-osb
 name: "OSB texture (Inti Creates)"
 also_known_as: ["OSBCTR"]
 kinds: ["texture"]
-extensions: ["osb osbctr"]
+extensions: ["osb", "osbctr"]
 mime_types: []
 platforms: ["Nintendo 3DS", "Windows"]
 developers: ["Inti Creates"]

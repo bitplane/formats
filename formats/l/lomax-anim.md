@@ -37,12 +37,14 @@ None recorded.
 | Program | What it does |
 |---|---|
 | [Mr. Crowbar](https://github.com/moralrecordings/mrcrowbar) (Python) | a toolkit for old game files, reads the chunks |
+| [lomax-modern](https://github.com/szymon-sicinski/lomax-modern) (Python) | reads the files of the Windows version and shows sprites |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- Mr. Crowbar, [`lomax.py`](https://github.com/moralrecordings/mrcrowbar/blob/e09f767b137d385ac00928f07214b0f11eac72f0/mrcrowbar/lib/games/lomax.py): the only reader found
+- Mr. Crowbar, [`lomax.py`](https://github.com/moralrecordings/mrcrowbar/blob/e09f767b137d385ac00928f07214b0f11eac72f0/mrcrowbar/lib/games/lomax.py)
+- lomax-modern, [file formats](https://github.com/szymon-sicinski/lomax-modern/blob/9f4aa928296fb88928f5884736db3936cdb16058/docs/file-formats.md), chapters 2.3 and 2.6: worked out from the game's program
 
 ## Samples
 
@@ -60,7 +62,7 @@ None known.
 
 Apart from the length of a chunk, numbers have the low byte first.
 
-**`HEAD`**: 8 bytes not known, ten palettes of 512 bytes, and 112 bytes not known. A colour has 2 bytes: 5 bits each of red, green and blue, with red in the highest place and the top bit unused.
+**`HEAD`**, 5,240 bytes: width and height of a layer of the level (4 bytes each, high byte first, counted in units of 8 pixels), ten palettes of 512 bytes, 80 bytes from the editor, and 32 bytes whose bits stand for the `ANIM` chunks. A colour has 2 bytes: 5 bits each of red, green and blue, with red in the highest place and the top bit unused.
 
 **`ANIM`**:
 
@@ -70,16 +72,19 @@ Apart from the length of a chunk, numbers have the low byte first.
 | 0x04 | 2 | number of frames |
 | 0x06 | 1 | number of the palette |
 | 0x07 | 1 | top bit: 4 bits for a pixel instead of 8 |
-| 0x08 | 4 | not known |
+| 0x08 | 2 | number of the sprite, from 0; other chunks use this number + 1 |
+| 0x0A | 2 | not used |
 | 0x0C | | the frames, each at a multiple of 4 |
 
-**Frame**: width (2 bytes), height (2), 4 bytes not known, then the pixels, row by row. With 4 bits the lower half of a byte comes first.
+**Frame**: width (2 bytes), height (2), 4 bytes not known, then the pixels, row by row. With 4 bits the lower half of a byte comes first. Colour 0 is clear.
 
 ## Open questions and notes
 
-None recorded yet.
+- Both readers agree. lomax-modern was written with AI helpers allowed; its notes say that the layout fits all 566 `ANIM` chunks of the game.
+- For an odd width with 4 bits a pixel, lomax-modern gives each row (width ÷ 2, rounded down) bytes, so the last pixel of a row is missing. The other reader doesn't treat this case.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/The_Adventures_of_Lomax>
 - [`lomax.py`](https://github.com/moralrecordings/mrcrowbar/blob/e09f767b137d385ac00928f07214b0f11eac72f0/mrcrowbar/lib/games/lomax.py)
+- [file formats](https://github.com/szymon-sicinski/lomax-modern/blob/9f4aa928296fb88928f5884736db3936cdb16058/docs/file-formats.md)

@@ -3,7 +3,7 @@ id: nns-ctgd
 name: "CTGD texture (Memory Tales: Time Travel)"
 also_known_as: ["TGD"]
 kinds: ["texture"]
-extensions: ["tgd ctgd"]
+extensions: ["tgd", "ctgd"]
 mime_types: []
 platforms: ["Nintendo DS"]
 developers: ["Most Wanted Entertainment"]

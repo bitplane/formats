@@ -3,7 +3,7 @@ id: luigis-mansion-2-powe
 name: "Texture of Luigi's Mansion: Dark Moon"
 also_known_as: ["POWE"]
 kinds: ["texture"]
-extensions: ["dict data"]
+extensions: ["dict", "data"]
 mime_types: []
 platforms: ["Nintendo 3DS"]
 developers: []
@@ -85,7 +85,7 @@ The pixels are in the tiles of the 3DS, with the bottom row first.
 
 ## Open questions and notes
 
-- This page rests on one reader. No second one was opened.
+- This page rests on one reader. A code search on GitHub in December 2026 showed no other among its first results.
 - The program shows only the full picture and none of the mipmaps.
 
 ## Sources

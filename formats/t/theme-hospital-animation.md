@@ -3,7 +3,7 @@ id: theme-hospital-animation
 name: "Theme Hospital animation"
 also_known_as: []
 kinds: ["animation"]
-extensions: ["dat tab"]
+extensions: ["dat", "tab"]
 mime_types: []
 platforms: ["DOS", "Windows"]
 developers: []
@@ -38,13 +38,15 @@ None recorded.
 |---|---|
 | [AnimView, part of CorsixTH](https://github.com/CorsixTH/CorsixTH) (Windows) | shows and exports the animations |
 | [CorsixTH](https://github.com/CorsixTH/CorsixTH) | a new engine for the game |
+| [THViewer](https://github.com/alexandergitter/THViewer) (Java) | an older viewer for the game's files |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
 - [Theme Hospital format specification](https://github.com/CorsixTH/theme-hospital-spec/blob/35176b3ac8c51e886f1c5167c82fafa23c6d42f7/format-specification.md)
-- CorsixTH, [`th_gfx.cpp`](https://github.com/CorsixTH/CorsixTH/blob/00795b7a4b0448e1b906479fc1615869ae1890f8/CorsixTH/Src/th_gfx.cpp): the reader
+- CorsixTH, [`th_gfx.cpp`](https://github.com/CorsixTH/CorsixTH/blob/00795b7a4b0448e1b906479fc1615869ae1890f8/CorsixTH/Src/th_gfx.cpp)
+- THViewer, [`FramesReader.java`](https://github.com/alexandergitter/THViewer/blob/2116ef8c9bc7a531a8e1043fce60372a4e318db4/src/main/java/thv/th/reader/FramesReader.java) and [`SpriteElementReader.java`](https://github.com/alexandergitter/THViewer/blob/2116ef8c9bc7a531a8e1043fce60372a4e318db4/src/main/java/thv/th/reader/SpriteElementReader.java)
 
 ## Samples
 
@@ -82,7 +84,7 @@ Numbers have the low byte first.
 | 0x00 | 2 | place of the sprite's entry in the table file, in bytes |
 | 0x02 | 1 | x |
 | 0x03 | 1 | y |
-| 0x04 | 1 | upper 4 bits: layer, 0 to 12. Lower 4 bits: 1 and 2 mirror the sprite, 4 and 8 make it see-through |
+| 0x04 | 1 | upper 4 bits: layer, 0 to 12. Lower 4 bits: 1 turns the sprite upside down, 2 swaps left and right, 4 and 8 draw it with an alpha of 50% and 75% |
 | 0x05 | 1 | choice in this layer |
 
 5. the table and the pixels of the sprites, see the page above
@@ -91,6 +93,7 @@ An element is always drawn if its choice is 0. If not, it is drawn only when the
 
 ## Open questions and notes
 
+- THViewer agrees on the frames, lists and elements.
 - The document says that elements with the choice 1 are always drawn too. CorsixTH does this only for 0.
 
 ## Sources
@@ -98,3 +101,5 @@ An element is always drawn if its choice is 0. If not, it is drawn only when the
 - Date: <https://en.wikipedia.org/wiki/Theme_Hospital>
 - [Theme Hospital format specification](https://github.com/CorsixTH/theme-hospital-spec/blob/35176b3ac8c51e886f1c5167c82fafa23c6d42f7/format-specification.md)
 - [`th_gfx.cpp`](https://github.com/CorsixTH/CorsixTH/blob/00795b7a4b0448e1b906479fc1615869ae1890f8/CorsixTH/Src/th_gfx.cpp)
+- [`FramesReader.java`](https://github.com/alexandergitter/THViewer/blob/2116ef8c9bc7a531a8e1043fce60372a4e318db4/src/main/java/thv/th/reader/FramesReader.java)
+- [`SpriteElementReader.java`](https://github.com/alexandergitter/THViewer/blob/2116ef8c9bc7a531a8e1043fce60372a4e318db4/src/main/java/thv/th/reader/SpriteElementReader.java)

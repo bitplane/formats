@@ -3,7 +3,7 @@ id: project-diva-txd
 name: "TXP texture set (Hatsune Miku: Project Diva)"
 also_known_as: ["TXD", "MTXD", "TXI"]
 kinds: ["texture"]
-extensions: ["txd txi bin"]
+extensions: ["txd", "txi", "bin"]
 mime_types: []
 platforms: ["PlayStation 3", "PlayStation Vita", "PlayStation 4", "Windows"]
 developers: ["Sega"]

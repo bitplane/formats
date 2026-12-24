@@ -73,7 +73,7 @@ None known.
 
 ## Open questions and notes
 
-- This page rests on one reader, which was written with the help of an AI. Nothing else confirms it.
+- This page rests on one reader, which was written with the help of an AI. Nothing else confirms it: a code search on GitHub in December 2026 for the name `DUCKS.EGG` found nothing.
 
 ## Sources
 

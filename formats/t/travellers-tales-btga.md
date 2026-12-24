@@ -3,7 +3,7 @@ id: travellers-tales-btga
 name: "BTGA texture (Lego games)"
 also_known_as: ["LGA"]
 kinds: ["texture"]
-extensions: ["btga lga"]
+extensions: ["btga", "lga"]
 mime_types: []
 platforms: ["Nintendo 3DS"]
 developers: []

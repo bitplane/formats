@@ -3,7 +3,7 @@ id: shade-shtx
 name: "SHTX texture (Shade, Danganronpa)"
 also_known_as: ["SHTXFS", "SHTXFF", "SHTXF4"]
 kinds: ["texture"]
-extensions: ["shtx btx"]
+extensions: ["shtx", "btx"]
 mime_types: []
 platforms: ["Wii", "PlayStation Vita"]
 developers: ["Shade"]

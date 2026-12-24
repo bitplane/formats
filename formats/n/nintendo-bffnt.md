@@ -3,7 +3,7 @@ id: nintendo-bffnt
 name: "Nintendo console font (BRFNT, BCFNT, BFFNT)"
 also_known_as: ["RFNT", "CFNT", "FFNT", "BRFNA"]
 kinds: ["game graphics, sprite or bitmap font"]
-extensions: ["bffnt bcfnt brfnt brfna"]
+extensions: ["bffnt", "bcfnt", "brfnt", "brfna"]
 mime_types: []
 platforms: ["Wii", "Nintendo 3DS", "Wii U", "Nintendo Switch"]
 developers: ["Nintendo"]

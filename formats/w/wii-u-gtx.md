@@ -3,7 +3,7 @@ id: wii-u-gtx
 name: "GTX (Wii U)"
 also_known_as: ["Gfx2", "GSH"]
 kinds: ["texture"]
-extensions: ["gtx gsh"]
+extensions: ["gtx", "gsh"]
 mime_types: []
 platforms: ["Wii U"]
 developers: ["Nintendo"]

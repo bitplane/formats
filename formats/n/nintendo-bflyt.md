@@ -3,7 +3,7 @@ id: nintendo-bflyt
 name: "Nintendo screen layout (BRLYT, BCLYT, BFLYT)"
 also_known_as: ["RLYT", "CLYT", "FLYT"]
 kinds: ["document, catalogue or container", "vector"]
-extensions: ["bflyt bclyt brlyt"]
+extensions: ["bflyt", "bclyt", "brlyt"]
 mime_types: []
 platforms: ["Wii", "Nintendo 3DS", "Wii U", "Nintendo Switch"]
 developers: ["Nintendo"]

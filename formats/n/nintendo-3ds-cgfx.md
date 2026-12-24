@@ -3,7 +3,7 @@ id: nintendo-3ds-cgfx
 name: "CGFX graphics container (Nintendo 3DS)"
 also_known_as: ["BCRES", "BCMDL", "BCTEX"]
 kinds: ["texture", "3D model or scene"]
-extensions: ["bcres cgfx bcmdl bctex"]
+extensions: ["bcres", "cgfx", "bcmdl", "bctex"]
 mime_types: []
 platforms: ["Nintendo 3DS"]
 developers: ["Nintendo"]

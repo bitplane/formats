@@ -3,7 +3,7 @@ id: simcity-2000-sprites
 name: "SimCity 2000 sprites"
 also_known_as: ["MIFF", "SCURK"]
 kinds: ["game graphics, sprite or bitmap font"]
-extensions: ["dat hed mif"]
+extensions: ["dat", "hed", "mif"]
 mime_types: []
 platforms: ["Windows", "DOS"]
 developers: ["Maxis"]
@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "no known tool"
+opened_by: "open tool"
 status: researched
-needs: ["date", "software that opens it", "samples", "original software"]
+needs: ["date", "samples", "original software"]
 ---
 
 # SimCity 2000 sprites
@@ -34,11 +34,18 @@ None recorded.
 
 ## What opens it
 
-None known.
+| Program | What it does |
+|---|---|
+| [simcity-2000-stuff](https://github.com/CahootsMalone/simcity-2000-stuff) | turns the sprites of the Windows version into PNG |
+| [OpenCity2k](https://github.com/OpenCity2k/OpenCity2k) | turns the sprites of the Windows version into PNG, and moving colours into GIF |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- [SC2k-docs: Sprite File Specification](https://github.com/dfloer/SC2k-docs/blob/1062334f8cc63b2bd297bb8ebffaefadc6b5b4f8/sprite%20data%20spec.md): the only source
+- [SC2k-docs: Sprite File Specification](https://github.com/dfloer/SC2k-docs/blob/1062334f8cc63b2bd297bb8ebffaefadc6b5b4f8/sprite%20data%20spec.md): the only source for the DOS version and `.mif`
+- simcity-2000-stuff: [SimCity 2000 Sprite Format](https://github.com/CahootsMalone/simcity-2000-stuff/blob/fe246a4bc4fae1e49b56724c64866776cb1746ce/docs/simcity-2000-sprite-format.md) and [`sc2k-extract-sprites.py`](https://github.com/CahootsMalone/simcity-2000-stuff/blob/fe246a4bc4fae1e49b56724c64866776cb1746ce/scripts/sc2k-extract-sprites.py)
+- OpenCity2k, [`image_parse.py`](https://github.com/OpenCity2k/OpenCity2k/blob/938d7c74af54c3121e23b34d45a982bf8e32960f/image_parse.py)
 
 ## Samples
 
@@ -54,14 +61,14 @@ None known.
 
 ## Technical specification
 
-**Windows, list.** Number of sprites (2 bytes), then 10 bytes for each: number of the building (2), place in the file (4), height (2), width (2). A number that comes twice counts only the first time.
+**Windows, list.** Number of sprites (2 bytes), then 10 bytes for each: number of the building (2), place in the file (4), height (2), width (2). These numbers have the high byte first. The place counts from the start of the file.
 
 **Windows, pixels.** The data is a row of pieces. Each begins with a count and a kind (1 byte each):
 
 | Kind | Meaning |
 |---|---|
 | 0 | nothing, filler |
-| 1 | a new row begins. The count is the number of bytes to the next one |
+| 1 | a new row begins. The count is the number of bytes that follow, up to the next row |
 | 2 | end of the sprite |
 | 3 | skip so many pixels |
 | 4 | so many pixels follow, and a zero byte if the number is odd |
@@ -72,14 +79,19 @@ None known.
 
 **DOS, pixels**: a row begins with 0x10 and its length in bytes, with this byte included. Its pieces begin with their kind. 0x04 is followed by the number of pixels and the pixels. 0x0C is followed by the number of pixels to skip, a byte not known, the number of pixels, and the pixels. A byte 0 in the place of 0x10 ends the sprite.
 
-The colours are in the palettes of the game, such as `PAL_MSTR.BMP`. Some of them move to make the picture live.
+The colours are in the palettes of the game, such as `PAL_MSTR.BMP`. Some of them move to make the picture live. According to OpenCity2k these groups of colours go round: 171-178, 179-186, 187-194, 195-198, 200-211 and 212-219. The pairs 224-225, 226-227, 228-229 and 230-231 flash.
 
 ## Open questions and notes
 
 - The tables for `NAME` and `SHAP` in the document don't add up, so they aren't repeated here.
-- The document doesn't give the byte order of the list for Windows.
+- The number of a building can come twice in the list. The document says that the first one counts. OpenCity2k, partly by the same author, takes the second one. simcity-2000-stuff keeps both.
+- simcity-2000-stuff is independent of the document. It confirms the Windows version, and the byte order comes from it and from OpenCity2k.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/SimCity_2000>
+- [`utils.py`](https://github.com/OpenCity2k/OpenCity2k/blob/938d7c74af54c3121e23b34d45a982bf8e32960f/utils.py), for the byte order
 - [SC2k-docs: Sprite File Specification](https://github.com/dfloer/SC2k-docs/blob/1062334f8cc63b2bd297bb8ebffaefadc6b5b4f8/sprite%20data%20spec.md)
+- [SimCity 2000 Sprite Format](https://github.com/CahootsMalone/simcity-2000-stuff/blob/fe246a4bc4fae1e49b56724c64866776cb1746ce/docs/simcity-2000-sprite-format.md)
+- [`sc2k-extract-sprites.py`](https://github.com/CahootsMalone/simcity-2000-stuff/blob/fe246a4bc4fae1e49b56724c64866776cb1746ce/scripts/sc2k-extract-sprites.py)
+- [`image_parse.py`](https://github.com/OpenCity2k/OpenCity2k/blob/938d7c74af54c3121e23b34d45a982bf8e32960f/image_parse.py)

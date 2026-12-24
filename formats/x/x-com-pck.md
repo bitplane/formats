@@ -3,7 +3,7 @@ id: x-com-pck
 name: "PCK sprites (UFO: Enemy Unknown)"
 also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
-extensions: ["pck tab"]
+extensions: ["pck", "tab"]
 mime_types: []
 platforms: ["DOS"]
 developers: []
@@ -37,12 +37,14 @@ None recorded.
 | Program | What it does |
 |---|---|
 | [OpenXcom](https://github.com/OpenXcom/OpenXcom) | a new engine for the games, loads the sprites |
+| [PckView, part of OpenXCOM.Tools](https://github.com/kevL/OpenXCOM.Tools) (Windows) | shows, changes and saves the sprites |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
 - OpenXcom, [`SurfaceSet.cpp`](https://github.com/OpenXcom/OpenXcom/blob/4a4bae5fa2e5a09282928e84943fc84b093e34ff/src/Engine/SurfaceSet.cpp): the reader, and [`Mod.cpp`](https://github.com/OpenXcom/OpenXcom/blob/4a4bae5fa2e5a09282928e84943fc84b093e34ff/src/Mod/Mod.cpp) for the sizes
+- OpenXCOM.Tools, [`PckSprite.cs`](https://github.com/kevL/OpenXCOM.Tools/blob/7858bcb452dfe1632d00437eaba353d48f1868a2/XCom/Sprites/Types/PckSprite.cs) and [`Spriteset.cs`](https://github.com/kevL/OpenXCOM.Tools/blob/7858bcb452dfe1632d00437eaba353d48f1868a2/XCom/Sprites/Spriteset.cs): a second reader, which also writes the files
 - [UFOpaedia: Image Formats](https://www.ufopaedia.org/index.php/Image_Formats) (not checked: the site refuses automated readers)
 
 ## Samples
@@ -70,11 +72,14 @@ The runs of clear pixels go on over the end of a row. What comes after 0xFF is c
 
 ## Open questions and notes
 
-- The layout rests on one reader. The wiki that also describes it refuses automated readers and was not opened.
+- The two readers agree on the packing. PckView does use the places in the `.tab` file, and expects 0xFF as the last byte before the next place.
+- The wiki that also describes the format refuses automated readers and was not opened.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/UFO:_Enemy_Unknown>
 - [`SurfaceSet.cpp`](https://github.com/OpenXcom/OpenXcom/blob/4a4bae5fa2e5a09282928e84943fc84b093e34ff/src/Engine/SurfaceSet.cpp)
 - [`Mod.cpp`](https://github.com/OpenXcom/OpenXcom/blob/4a4bae5fa2e5a09282928e84943fc84b093e34ff/src/Mod/Mod.cpp)
+- [`PckSprite.cs`](https://github.com/kevL/OpenXCOM.Tools/blob/7858bcb452dfe1632d00437eaba353d48f1868a2/XCom/Sprites/Types/PckSprite.cs)
+- [`Spriteset.cs`](https://github.com/kevL/OpenXCOM.Tools/blob/7858bcb452dfe1632d00437eaba353d48f1868a2/XCom/Sprites/Spriteset.cs)
 - [UFOpaedia: Image Formats](https://www.ufopaedia.org/index.php/Image_Formats)

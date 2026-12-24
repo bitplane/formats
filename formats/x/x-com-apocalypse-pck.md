@@ -3,7 +3,7 @@ id: x-com-apocalypse-pck
 name: "PCK sprites (X-COM: Apocalypse)"
 also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
-extensions: ["pck tab"]
+extensions: ["pck", "tab"]
 mime_types: []
 platforms: ["DOS", "Windows"]
 developers: []
@@ -82,7 +82,7 @@ All pixel places count in a picture of 640 pixels in a row, so place 1283 is col
 
 ## Open questions and notes
 
-- The layout rests on one reader. The wiki that also describes it refuses automated readers and was not opened.
+- The layout rests on one reader. The wiki that also describes it refuses automated readers and was not opened. A code search and a repository search on GitHub in December 2026 found no other reader with a different origin.
 
 ## Sources
 

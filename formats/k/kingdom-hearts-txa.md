@@ -84,7 +84,7 @@ The pixels have the format and the palette of the texture, so the model is neede
 
 ## Open questions and notes
 
-- The document and the reader are by the same project. No other reader was opened.
+- The document and the reader are by the same project. A code search on GitHub in December 2026 found no other reader.
 - The document has the height before the width. The table follows the reader.
 - For the blocks, neither source is sure whether they go with square pictures or with those of the mouth.
 
