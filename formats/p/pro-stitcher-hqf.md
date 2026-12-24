@@ -26,7 +26,7 @@ Files of Pro-Stitcher, the computer that drives Handi Quilter's quilting machine
 
 ## How to recognise it
 
-Only the endings are known.
+An open HQF looks like plain text with four numbers in each line. No fixed start is known.
 
 ## Versions and variants
 
@@ -50,7 +50,7 @@ Only the endings are known.
 | [QuiltDesign Creator](https://softwarehelp.mysewnet.com/ECQ/help/win/10/Topics/File_Formats.htm) (mySewnet) | writes HQF |
 | [Embird](https://www.embird.net/sw/embird/formats.htm) | lists all three |
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+This comes from the tool's own source, documentation or format list. Whether the programs work hasn't been tested.
 
 ## Documentation
 
@@ -74,10 +74,18 @@ None recorded yet.
 
 ## Technical specification
 
-No description of the layout was found.
+No description of the layout was found. **What follows is our own reading**, from the first 12 lines of one HQF, `random1-me.hqf`, which Wings My Editor wrote:
+
+- It looks like text, with four numbers in each line, parted by spaces. Lines end with CR LF.
+- The four look like x and y of two points: the two ends of a straight piece.
+- Numbers have a sign and three decimals. They fit inches: the design is 94.7 mm wide, and the points run from -1.862 to 1.867 across.
+- A line doesn't always begin where the last one ended, so the needle must move there without sewing.
+
+Which way is up, and how a curve or a change of thread would look, isn't known. Nothing is known of the inside of HQV and HQA.
 
 ## Open questions and notes
 
+- The reading of HQF rests on a small part of one file. HQF from Pro-Stitcher itself may have other lines too.
 - An HQF can begin with a jump from the origin to the first stitch; Art and Stitch has a setting for that, "Initial Jump".
 
 ## Sources
@@ -85,3 +93,4 @@ No description of the layout was found.
 - Date: <https://www.sewingmachinesplus.com/media/products/handi_quilter/HQ_Pro-Stitcher_User_Manual-04-27-11-WEB.pdf> (the manual of April 2011 has HQF, which is a limit)
 - [Pro-Stitcher Premium: reference manual](https://www.sewingmachinesplus.com/media/products/handi_quilter/pro-stitcher-premium/Pro-Stitcher_PREMIUM_Reference_Manual.pdf) (PDF)
 - [Art and Stitch: list of changes](https://cdn.sewingmachinesplus.com/media/products/handi_quilter/hq-qm20807-artnstitch-software/moreinfo/artandstitch_versionhistory.pdf) (PDF)
+- [EmbroidePy samples: random1-me.hqf](https://github.com/EmbroidePy/samples/blob/6e65f1ae8599b1e04d3e082aae1b86abed52ec9e/random1-me.hqf), for the lines

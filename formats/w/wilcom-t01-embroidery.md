@@ -63,6 +63,7 @@ None recorded yet.
 - [Tajima DST embroidery](../t/tajima-dst-embroidery.md): the same stitches after a header
 - [Happy TAP embroidery](../h/happy-tap-embroidery.md): the same stitches, also without a header
 - [Wilcom T09 embroidery](../w/wilcom-t09-embroidery.md): the same kind of file for Pfaff machines
+- [Wilcom tape codes](../w/wilcom-tape-codes.md): the same for Barudan, Zangs, ZSK, Plauen and Saurer
 
 ## Technical specification
 

@@ -97,6 +97,7 @@ There must be a story behind why the JPX filename extension is .jpf instead of .
 ## Open questions and notes
 
 - The old jpeg.org copies of Annexes M and N were not checked one by one; the matching JP2 file is gone (404).
+- `.jpx` is also a design for Janome's embroidery machines: [Janome JPX](../j/janome-jpx-embroidery.md)
 
 ## Sources
 

@@ -1,7 +1,7 @@
 ---
 id: mitsubishi-mit-embroidery
 name: "Mitsubishi MIT embroidery"
-also_known_as: ["MIT"]
+also_known_as: ["MIT", "PLK"]
 kinds: ["vector"]
 extensions: ["mit"]
 mime_types: []
@@ -30,7 +30,7 @@ Nothing fixed is known. The file has no header and an even length.
 
 ## Versions and variants
 
-None recorded.
+Embird's list has it as "Mitsubishi PLK". PLK is the name of Mitsubishi's series of sewing machines. No sign of a file with the ending `.plk` was found.
 
 ## What opens it
 
@@ -85,6 +85,7 @@ It takes any other command as a stitch. The moves count from the last position. 
 ## Open questions and notes
 
 - The readers don't agree on the size of a step.
+- Embird gives these [limits](https://www.embird.net/manual/0300formats.htm): one thread, 80 × 40 mm. It keeps the colours in an `.edr` file.
 
 ## Sources
 

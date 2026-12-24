@@ -26,7 +26,7 @@ A design for Q-matic, the computer that drives BERNINA's quilting machines on a 
 
 ## How to recognise it
 
-Only the ending is known.
+It looks like a text of numbered lines, like `N10G00X0.0000Y-0.0000`. [Innova's PAT](../i/innova-autopilot-pat.md) and other files for machine tools have such lines too, so go by the ending.
 
 ## Versions and variants
 
@@ -43,7 +43,7 @@ Only the ending is known.
 | [Pro-Stitcher Designer](https://prostitcher.com/prostitcher-designer/) | reads and writes |
 | [Embird](https://www.embird.net/sw/embird/formats.htm) | lists it |
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+This comes from the tool's own source, documentation or format list. Whether the programs work hasn't been tested.
 
 ## Documentation
 
@@ -67,14 +67,24 @@ None recorded yet.
 
 ## Technical specification
 
-No description of the layout was found.
+No description of the layout was found. **What follows is our own reading**, from the first 18 lines of one file of Stitchables:
+
+| Part | What it looks like |
+|---|---|
+| `N10` | number of the line. The file starts at 10 and goes up by 1 |
+| `G00` | move to a point without sewing. Only the first line has it |
+| `G01` | sew a straight line to a point |
+| `X`, `Y` | the point, with four decimals. All are counted from the same origin |
+
+These are codes that machine tools use. The numbers fit inches: each of them is a whole number of tenths of a millimetre. Lines end with LF.
 
 ## Open questions and notes
 
-None recorded yet.
+- The reading rests on the start of one file. How a file ends, and whether arcs, needle stops or pauses occur, isn't known.
 
 ## Sources
 
 - Date: not found
 - [BERNINA: Q-matic manual](https://www.bernina.com/BERNINA/media/Support/Software/Q-Matic/Documents/EN/01-1018305_10A_04_print_manual_Q-maticSW_EN.pdf) (PDF)
 - [WeAllSew: a design in BQM](https://weallsew.com/bernina-bqm-stars/)
+- [Stitchables: Empire symbol](https://github.com/kohai-ut/Stitchables/tree/e4e56a2d6f1c26fdfbaf8b65d705926d95fcc5ea/blocks/empire-symbol), for the lines

@@ -66,7 +66,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [Singer XXX](../s/singer-xxx-embroidery.md): for Singer's larger machines
 
 ## Technical specification
 

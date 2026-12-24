@@ -56,7 +56,7 @@ None recorded yet.
 
 ## Related formats
 
-Janome's `.sew` files, also listed for Elna, New Home and Kenmore, have the same ending and are another format.
+[Janome's `.sew` files](../j/janome-sew-embroidery.md), also listed for Elna, New Home and Kenmore, have the same ending and are another format.
 
 ## Technical specification
 

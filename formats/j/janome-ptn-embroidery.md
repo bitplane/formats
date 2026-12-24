@@ -56,6 +56,8 @@ None recorded yet.
 
 ## Related formats
 
+- [Janome JEF](../j/janome-jef-embroidery.md): the machines' usual format
+
 DigiStitch, a cross stitch program, is said to use `.ptn` too. That would be another format.
 
 ## Technical specification

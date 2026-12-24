@@ -63,6 +63,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Related formats
 
 - [Condensed embroidery CND (Melco)](../c/condensed-embroidery-cnd.md): Melco's condensed format
+- [Melco EXP](../m/melco-exp-embroidery.md): Melco's file with every stitch written out
 
 ## Technical specification
 

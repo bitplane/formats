@@ -73,6 +73,7 @@ None recorded yet.
 
 - [Pfaff KSM embroidery](../p/pfaff-ksm-embroidery.md)
 - [Wilcom T01 embroidery](../w/wilcom-t01-embroidery.md): the same kind of file for Tajima machines
+- [Wilcom tape codes](../w/wilcom-tape-codes.md): the same for Barudan, Zangs, ZSK, Plauen and Saurer
 
 ## Technical specification
 

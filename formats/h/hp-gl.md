@@ -92,6 +92,7 @@ A text file with short commands of two letters and numbers. `PU50,50;` lifts the
 ## Open questions and notes
 
 - ImageMagick only calls the outside program hp2xx
+- `.plt` is also listed for sewing patterns by [Siruba](../s/siruba-plt-sewing.md)
 
 ## Sources
 

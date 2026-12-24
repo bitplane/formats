@@ -56,7 +56,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [Janome JEF](../j/janome-jef-embroidery.md): Janome's embroidery patterns
 
 ## Technical specification
 

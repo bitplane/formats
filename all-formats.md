@@ -1,6 +1,6 @@
 # All formats
 
-2122 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+2139 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -1964,7 +1964,9 @@
 |  | [AZSystem CPB](formats/a/az-system-cpb.md) | cpb | raster | open tool |
 |  | [Barudan DAT embroidery](formats/b/barudan-dat-embroidery.md) | dat | vector | open tool |
 |  | [Barudan DSB embroidery](formats/b/barudan-dsb-embroidery.md) | dsb t03 | vector | open tool |
-|  | [Barudan U01 embroidery](formats/b/barudan-u01-embroidery.md) | u01 u02 u03 u36 uxy | vector | open tool |
+|  | [Barudan FDR and FMC disk](formats/b/barudan-fdr-fmc-disk.md) | fdr fmc | vector | closed program only |
+|  | [Barudan PSF embroidery](formats/b/barudan-psf-embroidery.md) | psf | vector | closed program only |
+|  | [Barudan U01 embroidery](formats/b/barudan-u01-embroidery.md) | u00 u01 u02 u03 u36 uxy | vector | open tool |
 |  | [BasiL BCF](formats/b/basil-bcf.md) | bcf | raster | open tool |
 |  | [BasiL NG3](formats/b/basil-ng3.md) | ng3 | raster | open tool |
 |  | [BeF ALO](formats/b/bef-alo.md) | alo | raster | open tool |
@@ -1983,6 +1985,7 @@
 |  | [Brother PHB embroidery](formats/b/brother-phb-embroidery.md) | phb | vector | open tool |
 |  | [Brother PHC embroidery](formats/b/brother-phc-embroidery.md) | phc | vector | open tool |
 |  | [Brother PHX embroidery](formats/b/brother-phx-embroidery.md) | phx | vector | open tool |
+|  | [Brother PMV decorative stitch](formats/b/brother-pmv-stitch.md) | pmv | vector | open tool |
 |  | [C4 engine GD](formats/c/c4-engine-gd.md) | gd | raster | open tool |
 |  | [Cadlogic Instinct drawing](formats/c/cadlogic-instinct-drawing.md) | dp | vector | nothing found |
 |  | [CHP!](formats/c/chp-kita.md) |  | raster | nothing found |
@@ -1999,6 +2002,7 @@
 |  | [DesignaKnit stitch pattern (STP, PAT)](formats/d/designaknit-stitch-pattern.md) | stp pat | raster | open tool |
 |  | [DQP quilting file](formats/q/quilting-dqp.md) | dqp | vector | closed program only |
 |  | [DSZ embroidery](formats/d/dsz-embroidery.md) | dsz | vector | open tool |
+|  | [Elna EMD embroidery](formats/e/elna-emd-embroidery.md) | emd | vector | open tool |
 |  | [Eltac EXY embroidery](formats/e/eltac-exy-embroidery.md) | exy e01 | vector | open tool |
 |  | [Embrilliance BE design](formats/e/embrilliance-be-design.md) | be | vector | closed program only |
 |  | [Embroiderly project (EMBPROJ, EMBPAL)](formats/e/embroiderly-project.md) | embproj embpal | vector | open tool |
@@ -2008,9 +2012,11 @@
 |  | [Fortron FXY embroidery](formats/f/fortron-fxy-embroidery.md) | fxy f01 | vector | open tool |
 |  | [FVQC](formats/f/fvqc.md) |  | raster | nothing found |
 |  | [FXG bitmap ("FXG01")](formats/f/fxg-bitmap.md) | fxg | game graphics, sprite or bitmap font | nothing found |
+|  | [Garudan SSP sewing pattern](formats/g/garudan-ssp-sewing.md) | ssp | vector | closed program only |
 |  | [GNU plotutils metafile](formats/g/gnu-plotutils-metafile.md) |  | vector | open tool |
 |  | [Gold Thread embroidery](formats/g/gold-thread-gt-embroidery.md) | gt | vector | open tool |
 |  | [Grace Pattern File (GPF)](formats/g/grace-pattern-file.md) | gpf | vector | closed program only |
+|  | [Gunold STC embroidery](formats/g/gunold-stc-embroidery.md) | stc | vector | open tool |
 |  | [HaftiX cross stitch pattern (HFT)](formats/h/haftix-pattern.md) | hft | vector | closed program only |
 |  | [Happy TAP embroidery](formats/h/happy-tap-embroidery.md) | tap mon hp1 | vector | open tool |
 |  | [Harlequin page buffer](formats/h/harlequin-page-buffer.md) | pgb | raster | closed program only |
@@ -2025,7 +2031,10 @@
 |  | [Jacquard card file (JC5)](formats/j/jacquard-card-jc5.md) | jc5 zc5 jc4 jc3 | raster | closed program only |
 |  | [Jane Greenoff's Cross Stitch Designer pattern (PAT)](formats/j/jane-greenoff-cross-stitch.md) | pat jgm jgg | vector | open tool |
 |  | [Janome CLF embroidery layout](formats/j/janome-clf-embroidery.md) | clf | vector | closed program only |
+|  | [Janome JEF and JEF+ embroidery](formats/j/janome-jef-embroidery.md) | jef jef+ | vector | open tool |
+|  | [Janome JPX design](formats/j/janome-jpx-embroidery.md) | jpx | vector, raster | open tool |
 |  | [Janome PTN embroidery](formats/j/janome-ptn-embroidery.md) | ptn | vector | closed program only |
+|  | [Janome SEW embroidery](formats/j/janome-sew-embroidery.md) | sew | vector | open tool |
 |  | [JPEG DNA](formats/j/jpeg-dna.md) |  | raster | nothing found |
 |  | [Juki AMS stitch data (M1, M2, M3)](formats/j/juki-ams-embroidery.md) | m1 m2 m3 | vector | closed program only |
 |  | [KeyCAD Deluxe](formats/k/keycad-deluxe.md) | kcw mdl | vector, 3D model or scene | closed program only |
@@ -2039,6 +2048,7 @@
 |  | [Lightning Strike Video](formats/l/lightning-strike-video.md) |  | video | nothing found |
 |  | [Machine Quilting Robot path (MQR)](formats/m/machine-quilting-robot-mqr.md) | mqr | vector | closed program only |
 |  | [MegaPaint bitmap (Amiga)](formats/m/megapaint-bitmap-amiga.md) | mpb | raster | nothing found |
+|  | [Melco EXP embroidery](formats/m/melco-exp-embroidery.md) | exp | vector | open tool |
 |  | [Melco OFM project](formats/m/melco-ofm-embroidery.md) | ofm | vector | open tool |
 |  | [Mitsubishi MIT embroidery](formats/m/mitsubishi-mit-embroidery.md) | mit | vector | open tool |
 |  | [mySewnet Cross Stitcher design (KRZ)](formats/m/mysewnet-cross-stitcher-krz.md) | krz | vector | closed program only |
@@ -2062,15 +2072,17 @@
 |  | [PCStitch pattern (PAT)](formats/p/pcstitch-pattern.md) | pat | vector | open tool |
 |  | [PCStitch Pattern Viewer file (PVF)](formats/p/pcstitch-pattern-viewer.md) | pvf | vector | open tool |
 |  | [Pebble Draw Command](formats/p/pebble-draw-command.md) | pdc | vector, animation | open tool |
+|  | [Pfaff 9MM and SPX decorative stitch](formats/p/pfaff-9mm-spx-stitch.md) | 9mm spx | vector | open tool |
 |  | [Pfaff KSM embroidery](formats/p/pfaff-ksm-embroidery.md) | ksm | vector | open tool |
 |  | [Pfaff MAX embroidery](formats/p/pfaff-max-embroidery.md) | max | vector | open tool |
-|  | [Pfaff PC-Designer embroidery](formats/p/pfaff-pc-designer-embroidery.md) | pcd pcq pcs | vector | open tool |
+|  | [Pfaff PC-Designer embroidery](formats/p/pfaff-pc-designer-embroidery.md) | pcd pcq pcs pcm | vector | open tool |
 |  | [PhotoLine browse index](formats/p/photoline-browse-index.md) | plb | document, catalogue or container | closed program only |
 |  | [Pixelmator Pro document](formats/p/pixelmator-pro.md) | pxd | raster and vector | library |
 |  | [Plan 9 plot](formats/p/plan-9-plot.md) |  | vector | open tool |
 |  | [PowerVR texture](formats/p/powervr-texture.md) | pvr | texture | open tool |
 |  | [Pro-Stitcher HQW quilting file](formats/p/pro-stitcher-hqw.md) | hqw | vector | closed program only |
 |  | [Pro-Stitcher quilting files (HQF, HQV, HQA)](formats/p/pro-stitcher-hqf.md) | hqf hqv hqa | vector | closed program only |
+|  | [Proel PUM, PMU and ARC embroidery](formats/p/proel-embroidery.md) | pum pmu arc | vector | closed program only |
 |  | [ProWeave draft (WRK)](formats/p/proweave-draft.md) | wrk | vector | open tool |
 |  | [QDATA quilting file](formats/q/qdata-quilting-file.md) | qdata | vector | closed program only |
 |  | [qdEngine animation (QDA)](formats/q/qd-engine-qda.md) | qda | raster, animation, game graphics, sprite or bitmap font | open tool |
@@ -2086,8 +2098,11 @@
 |  | [Side Saddle quilting path (SSD)](formats/s/side-saddle-ssd.md) | ssd | vector | closed program only |
 |  | [Sierra Expanded embroidery (EYS, old DAT)](formats/s/sierra-expanded-embroidery.md) | eys dat | vector | closed program only |
 |  | [Singer CSD embroidery](formats/s/singer-csd-embroidery.md) | csd | vector | open tool |
+|  | [Singer XXX embroidery](formats/s/singer-xxx-embroidery.md) | xxx | vector | open tool |
+|  | [Siruba PLT sewing pattern](formats/s/siruba-plt-sewing.md) | plt | vector | closed program only |
 |  | [SK2](formats/s/sk2.md) | sk2 | vector | open tool |
 |  | [SLT quilting file](formats/q/quilting-slt.md) | slt | vector | closed program only |
+|  | [Smarteer Sew Style SSS pattern](formats/s/smarteer-sss-sewing.md) | sss | vector | closed program only |
 |  | [Sprint-Layout circuit board](formats/s/sprint-layout.md) | lay lay6 lmk | vector | open tool |
 |  | [Sprite Artist sprite](formats/s/sprite-artist-sprite.md) | spr | game graphics, sprite or bitmap font | nothing found |
 |  | [StarView Metafile](formats/s/starview-metafile.md) | svm | raster and vector | library |
@@ -2119,11 +2134,13 @@
 |  | [Wilcom ESA embroidery font](formats/w/wilcom-esa-embroidery-font.md) | esa | vector | closed program only |
 |  | [Wilcom T01 embroidery](formats/w/wilcom-t01-embroidery.md) | t01 | vector | open tool |
 |  | [Wilcom T09 embroidery](formats/w/wilcom-t09-embroidery.md) | t09 | vector | open tool |
+|  | [Wilcom tape codes (T03, T04, T05, T10, T15)](formats/w/wilcom-tape-codes.md) | t03 t04 t05 t10 t15 | vector | closed program only |
 |  | [XSPro thread palette (RNG)](formats/x/xspro-thread-palette.md) | rng | document, catalogue or container | open tool |
 |  | [XY quilting path](formats/x/xy-quilting-path.md) | xy | vector | closed program only |
 |  | [Yarn curves (YARNS)](formats/y/yarns-yarn-curves.md) | yarns | 3D model or scene | open tool |
 |  | [Yellow Pig GEC](formats/y/yellow-pig-gec.md) | gec | raster | open tool |
 |  | [Yongnam YNG rhinestone design](formats/y/yongnam-yng-rhinestone.md) | yng | vector | closed program only |
+|  | [Zeng Hsing ZHS embroidery](formats/z/zeng-hsing-zhs-embroidery.md) | zhs | vector | open tool |
 |  | [ZSK TC embroidery](formats/z/zsk-tc-embroidery.md) | zxy z00 z01 z02 z03 z36 | vector | open tool |
 |  | [ZSK USA embroidery](formats/z/zsk-usa-embroidery.md) | zsk | vector | open tool |
 
@@ -2142,6 +2159,7 @@
 - 3Dc: see [DirectDraw Surface](formats/d/directdraw-surface.md)
 - 4QB: see [QuiltDesign Creator outline (4QB)](formats/q/quiltdesign-creator-4qb.md)
 - 64C: see [C64 bitmap font (8x8)](formats/c/c64-bitmap-font.md)
+- 9MM: see [Pfaff 9MM and SPX decorative stitch](formats/p/pfaff-9mm-spx-stitch.md)
 - AAIGrid: see [Arc/Info ASCII Grid](formats/a/arc-info-ascii-grid.md)
 - AB2I: see [AmiBlitz2 bitmap](formats/a/amiblitz2-bitmap.md)
 - ABC SnapGraphix: see [ABC SnapGraphics graph](formats/a/abc-snapgraphics-graph.md)
@@ -2197,6 +2215,7 @@
 - APL: see [Atari Player Editor](formats/a/atari-player-editor.md)
 - APT: see [Adaptive Prediction Trees](formats/a/adaptive-prediction-trees.md)
 - APX: see [Ability Office PhotoPaint](formats/a/ability-office-photopaint.md)
+- ARC: see [Proel PUM, PMU and ARC embroidery](formats/p/proel-embroidery.md)
 - ARC Digitized Raster Graphics: see [ADRG](formats/a/adrg.md)
 - ARC/INFO GRID: see [Arc/Info Binary Grid](formats/a/arc-info-binary-grid.md)
 - ARF: see [ARF (Axon Raw Format)](formats/a/arf-axon-raw-format.md)
@@ -2328,6 +2347,7 @@
 - Barudan FDR: see [Barudan U01 embroidery](formats/b/barudan-u01-embroidery.md)
 - Barudan FDR-3: see [Barudan U01 embroidery](formats/b/barudan-u01-embroidery.md)
 - Bathymetric Attributed Grid: see [BAG (Bathymetry Attributed Grid)](formats/b/bag-bathymetry-attributed-grid.md)
+- Bernina EXP: see [Melco EXP embroidery](formats/m/melco-exp-embroidery.md)
 - Better Portable Graphics: see [BPG](formats/b/bpg.md)
 - Big FLI: see [BFLI](formats/b/bfli.md)
 - BinText: see [BIN (Binary Text)](formats/b/bin-binary-text.md)
@@ -2461,6 +2481,7 @@
 - Composite File Management System: see [MetaTools composite file (CCmF)](formats/m/metatools-composite-file.md)
 - Compressed ARC Digitized Raster Graphics: see [CADRG](formats/c/cadrg.md)
 - CompuLog Catalog: see [CompuLog](formats/c/compulog.md)
+- Compucon/Singer PSW Embroidery Design File: see [Singer XXX embroidery](formats/s/singer-xxx-embroidery.md)
 - Computer Graphics Metafile: see [CGM](formats/c/cgm.md)
 - Corel Clipart: see [CCX (Corel)](formats/c/ccx-corel.md)
 - Corel Metafile Exchange: see [CMX](formats/c/cmx.md)
@@ -2564,6 +2585,7 @@
 - EGATILES.DD2: see [Dangerous Dave 2 graphics (.DD2)](formats/d/dangerous-dave-2-graphics.md)
 - EMBPAL: see [Embroiderly project (EMBPROJ, EMBPAL)](formats/e/embroiderly-project.md)
 - EMBPROJ: see [Embroiderly project (EMBPROJ, EMBPAL)](formats/e/embroiderly-project.md)
+- EMD: see [Elna EMD embroidery](formats/e/elna-emd-embroidery.md)
 - EMF: see [Compucon EMF embroidery](formats/c/compucon-emf-embroidery.md)
 - EMT: see [Wilcom embroidery templates (EMT, AMT, JMT)](formats/w/wilcom-embroidery-templates.md)
 - END.CPA: see [Wasteland graphics](formats/w/wasteland-graphics.md)
@@ -2573,9 +2595,11 @@
 - ESC/P2 raster: see [Epson Printer Bitmaps](formats/e/epson-printer-bitmaps.md)
 - ESO8: see [Atari ST Arabesque](formats/a/atari-st-arabesque.md)
 - EXF: see [EasyCAD / FastCAD](formats/e/easycad-fastcad.md)
+- EXP: see [Melco EXP embroidery](formats/m/melco-exp-embroidery.md)
 - EXR: see [OpenEXR](formats/o/openexr.md)
 - EXY: see [Eltac EXY embroidery](formats/e/eltac-exy-embroidery.md)
 - EYS: see [Sierra Expanded embroidery (EYS, old DAT)](formats/s/sierra-expanded-embroidery.md)
+- Elna Embroidery Design: see [Elna EMD embroidery](formats/e/elna-emd-embroidery.md)
 - EnvisionPC map: see [Atari 8-bit EnvisionPC](formats/a/atari-8-bit-envisionpc.md)
 - Epson ESC/P2 raster: see [Epson Printer Bitmaps](formats/e/epson-printer-bitmaps.md)
 - Escher: see [Microsoft Office Drawing](formats/m/microsoft-office-drawing.md)
@@ -2584,6 +2608,7 @@
 - Esri grid: see [Arc/Info Binary Grid](formats/a/arc-info-binary-grid.md)
 - Executioners RLE: see [Executioners sprites and pictures (VOL)](formats/e/executioners-sprite.md)
 - Exodus IBM picture: see [Ultima III graphics](formats/u/ultima-3-graphics.md)
+- Expanded embroidery format: see [Melco EXP embroidery](formats/m/melco-exp-embroidery.md)
 - Extensible 3D: see [X3D](formats/x/x3d.md)
 - Extra Half-Brite (EHB): see [ILBM](formats/i/ilbm.md)
 - Eye of the Beholder VCN: see [Westwood VCN](formats/w/westwood-vcn.md)
@@ -2592,11 +2617,13 @@
 - FACE: see [God of Thunder tiles](formats/g/god-of-thunder-tiles.md)
 - FAST: see [Landsat FAST-L7A](formats/l/landsat-fast-l7a.md)
 - FBI Fingerprint Format: see [WSQ](formats/w/wsq.md)
+- FDR: see [Barudan FDR and FMC disk](formats/b/barudan-fdr-fmc-disk.md)
 - FGB: see [FlatGeobuf](formats/f/flatgeobuf.md)
 - FIR: see [ANSI 381](formats/a/ansi-381.md)
 - FITS: see [Flexible Image Transport System](formats/f/flexible-image-transport-system.md)
 - FLEX: see [MADE engine graphics](formats/m/made-engine-graphics.md)
 - FLIM: see [Nintendo BCLIM / BFLIM](formats/n/nintendo-bclim-bflim.md)
+- FMC: see [Barudan FDR and FMC disk](formats/b/barudan-fdr-fmc-disk.md)
 - FN2: see [Atari 8-bit Atari FontMaker FN2](formats/a/atari-8-bit-atari-fontmaker-fn2.md)
 - FNT: see [Atari 8-bit bitmap font (8x8)](formats/a/atari-8-bit-bitmap-font.md)
 - FON: see [Dragon History sprites and fonts](formats/d/dragon-history-sprites.md)
@@ -2655,6 +2682,7 @@
 - Graphics Texture Format: see [PlayStation 3 GTF](formats/p/playstation-3-gtf.md)
 - Greenstreet drawing: see [GST ART](formats/g/gst-art.md)
 - Grim Fandango BM: see [Sith engine bitmap (BM)](formats/s/sith-engine-bm.md)
+- Gunold APS: see [Gunold STC embroidery](formats/g/gunold-stc-embroidery.md)
 - HAG: see [M4 engine graphics (M4SS)](formats/m/m4-engine-graphics.md)
 - HAG: see [MADS engine graphics (MADSPACK)](formats/m/mads-engine-graphics.md)
 - HAM: see [ILBM](formats/i/ilbm.md)
@@ -2755,6 +2783,8 @@
 - JC4: see [Jacquard card file (JC5)](formats/j/jacquard-card-jc5.md)
 - JC6: see [Jacquard card file (JC5)](formats/j/jacquard-card-jc5.md)
 - JC7: see [Jacquard card file (JC5)](formats/j/jacquard-card-jc5.md)
+- JEF: see [Janome JEF and JEF+ embroidery](formats/j/janome-jef-embroidery.md)
+- JEF+: see [Janome JEF and JEF+ embroidery](formats/j/janome-jef-embroidery.md)
 - JGF5: see [Blood & Lace compressed TGA](formats/b/blood-lace-compressed-tga.md)
 - JGG: see [Jane Greenoff's Cross Stitch Designer pattern (PAT)](formats/j/jane-greenoff-cross-stitch.md)
 - JGM: see [Jane Greenoff's Cross Stitch Designer pattern (PAT)](formats/j/jane-greenoff-cross-stitch.md)
@@ -2766,9 +2796,12 @@
 - JPEG 2000 compound image: see [JPM](formats/j/jpm.md)
 - JPEG Stereo: see [JPS](formats/j/jps.md)
 - JPEG with gain map: see [Ultra HDR / gain-map JPEG (ISO 21496-1)](formats/u/ultra-hdr-gain-map-jpeg.md)
+- JPX: see [Janome JPX design](formats/j/janome-jpx-embroidery.md)
 - JWIC: see [J Wavelet Image Codec](formats/j/j-wavelet-image-codec.md)
 - JYA1: see [Origin flic codec (JYV1, RRV1, RRV2)](formats/o/origin-flic-codec.md)
 - JYV1: see [Origin flic codec (JYV1, RRV1, RRV2)](formats/o/origin-flic-codec.md)
+- Janome (New Home) Sewing Machine stitch: see [Janome SEW embroidery](formats/j/janome-sew-embroidery.md)
+- Janome NH10000 Sewing Machine Stitch: see [Janome JEF and JEF+ embroidery](formats/j/janome-jef-embroidery.md)
 - Jill of the Jungle tileset: see [SHA (Jill of the Jungle, Xargon)](formats/j/jill-sha.md)
 - Johnson-Grace: see [ART (AOL compressed image)](formats/a/art-aol-compressed-image.md)
 - Joint BIIF Profile: see [National Imagery Transmission Format](formats/n/national-imagery-transmission-format.md)
@@ -2932,6 +2965,7 @@
 - Multi-Picture Object: see [Multi-Picture Format](formats/m/multi-picture-format.md)
 - Multimedia Applications Development Environment: see [MADE engine graphics](formats/m/made-engine-graphics.md)
 - Multiresolution Seamless Image Database: see [MrSID](formats/m/mrsid.md)
+- My Custom Stitch: see [Brother PMV decorative stitch](formats/b/brother-pmv-stitch.md)
 - NEC PC-88 VA PIC: see [PIC (Yanagisawa)](formats/p/pic-yanagisawa.md)
 - NES pattern table: see [NES CHR](formats/n/nes-chr.md)
 - NFP: see [Nitrogen Fingers Paint](formats/n/nitrogen-fingers-paint.md)
@@ -3058,15 +3092,19 @@
 - PIZ: see [ADVRUN PIZ](formats/a/advrun-piz.md)
 - PLANET.xxx: see [Jazz Jackrabbit planet picture](formats/j/jazz-jackrabbit-planet.md)
 - PLEVEL: see [Gods pictures (packed PI1)](formats/g/gods-pi1.md)
+- PLK: see [Mitsubishi MIT embroidery](formats/m/mitsubishi-mit-embroidery.md)
 - PLN: see [Nomad graphics](formats/n/nomad-graphics.md)
 - PLS: see [Atari 8-bit Plama 256](formats/a/atari-8-bit-plama-256.md)
 - PLS: see [Saurer SLC embroidery (SAS, PLS)](formats/s/saurer-slc-embroidery.md)
+- PLT: see [Siruba PLT sewing pattern](formats/s/siruba-plt-sewing.md)
 - PLT0: see [Nintendo Wii BRRES and TEX0](formats/n/nintendo-wii-brres.md)
 - PLX: see [Pushover graphics](formats/p/pushover-graphics.md)
 - PM Stitch Creator: see [STOIK Stitch Creator pattern (CSE)](formats/s/stoik-stitch-creator.md)
 - PMS: see [Alice Soft PMS](formats/a/alice-soft-pms.md)
 - PMS16: see [Alice Soft PMS](formats/a/alice-soft-pms.md)
 - PMS8: see [Alice Soft PMS](formats/a/alice-soft-pms.md)
+- PMU: see [Proel PUM, PMU and ARC embroidery](formats/p/proel-embroidery.md)
+- PMV: see [Brother PMV decorative stitch](formats/b/brother-pmv-stitch.md)
 - PMV: see [Zork PMV film](formats/z/zork-pmv.md)
 - PNM: see [PBM / PGM / PPM (Netpbm)](formats/p/pbm-pgm-ppm.md)
 - POD: see [Hades Challenge pictures (POD, CEL)](formats/h/hades-challenge-pod.md)
@@ -3075,9 +3113,11 @@
 - PPP: see [Paintpro (DOS)](formats/p/paintpro-dos.md)
 - PRC: see [Cinématique pictures (Future Wars, Operation Stealth)](formats/c/cinematique-graphics.md)
 - PSF: see [Atari 8-bit Print Shop PSF](formats/a/atari-8-bit-print-shop-psf.md)
+- PSF: see [Barudan PSF embroidery](formats/b/barudan-psf-embroidery.md)
 - PSFB: see [Populous: The Beginning sprite bank (PSFB)](formats/p/populous-beginning-psfb.md)
 - PSP mask, frame, pattern and texture: see [PaintShop Pro](formats/p/paintshop-pro.md)
 - PTN: see [Janome PTN embroidery](formats/j/janome-ptn-embroidery.md)
+- PUM: see [Proel PUM, PMU and ARC embroidery](formats/p/proel-embroidery.md)
 - PVR: see [PowerVR texture](formats/p/powervr-texture.md)
 - PVR3: see [PowerVR texture](formats/p/powervr-texture.md)
 - PXAN: see [Beam Software SIFF image](formats/b/beam-software-siff-image.md)
@@ -3107,6 +3147,8 @@
 - Polarware picture: see [Comprehend picture file](formats/c/comprehend-picture.md)
 - PreAGI picture: see [Winnie the Pooh and Mickey's Space Adventure picture](formats/w/winnie-the-pooh-picture.md)
 - Pro Evolution Soccer textures: see [AFS WE00](formats/a/afs-we00.md)
+- ProFlex: see [Proel PUM, PMU and ARC embroidery](formats/p/proel-embroidery.md)
+- ProWin: see [Proel PUM, PMU and ARC embroidery](formats/p/proel-embroidery.md)
 - Program Embroidery Stitch: see [Brother / Embrid PES](formats/b/brother-embrid-pes.md)
 - QCAD thumbnail: see [AutoSketch](formats/a/autosketch.md)
 - QD Engine sprite: see [qdEngine animation (QDA)](formats/q/qd-engine-qda.md)
@@ -3155,6 +3197,7 @@
 - Ringworld graphics: see [TsAGE graphics](formats/t/tsage-graphics.md)
 - RoastedMoths engine LOC, LOX: see [Tony Tough graphics](formats/t/tony-tough-graphics.md)
 - Run Length Encoded: see [Utah RLE](formats/u/utah-rle.md)
+- S-FMC: see [Barudan FDR and FMC disk](formats/b/barudan-fdr-fmc-disk.md)
 - SAGA: see [Cross Stitch Saga pattern (SAGA)](formats/c/cross-stitch-saga-pattern.md)
 - SAGA picture: see [SAGA engine graphics](formats/s/saga-engine-graphics.md)
 - SAGA sprite: see [SAGA engine graphics](formats/s/saga-engine-graphics.md)
@@ -3171,6 +3214,7 @@
 - SET: see [Stoll machine program (SIN, JAC, SET, SETX)](formats/s/stoll-machine-program.md)
 - SETX: see [Stoll machine program (SIN, JAC, SET, SETX)](formats/s/stoll-machine-program.md)
 - SEW: see [Brother BAS sewing data](formats/b/brother-bas-sew.md)
+- SEW: see [Janome SEW embroidery](formats/j/janome-sew-embroidery.md)
 - SGILOG: see [LogLuv TIFF](formats/l/logluv-tiff.md)
 - SGILOG24: see [LogLuv TIFF](formats/l/logluv-tiff.md)
 - SGSF: see [Stoll CREATE files (SDPF, SPF and others)](formats/s/stoll-create-files.md)
@@ -3218,15 +3262,19 @@
 - SPR2: see [The Sims sprite](formats/t/the-sims-sprite.md)
 - SPRI: see [Cryo Omni3D sprites (SPR)](formats/c/cryo-omni3d-spr.md)
 - SPRITES.xxx: see [Jazz Jackrabbit sprites](formats/j/jazz-jackrabbit-sprites.md)
+- SPX: see [Pfaff 9MM and SPX decorative stitch](formats/p/pfaff-9mm-spx-stitch.md)
 - SPX: see [Pushover graphics](formats/p/pushover-graphics.md)
 - SQU: see [Level 9 pictures](formats/l/level-9-graphics.md)
 - SQV: see [The Blues Brothers graphics](formats/b/blues-brothers-sprites.md)
 - SQZ: see [Titus SQZ picture](formats/t/titus-sqz-picture.md)
 - SSD: see [Side Saddle quilting path (SSD)](formats/s/side-saddle-ssd.md)
 - SSP: see [Axialis ScreenSaver Producer](formats/a/axialis-screensaver-producer.md)
+- SSP: see [Garudan SSP sewing pattern](formats/g/garudan-ssp-sewing.md)
+- SSS: see [Smarteer Sew Style SSS pattern](formats/s/smarteer-sss-sewing.md)
 - SST: see [AVHRR SST image](formats/a/avhrr-sst-image.md)
 - SS_SIF: see [ArtMaster88](formats/a/artmaster88.md)
 - STATUS: see [God of Thunder tiles](formats/g/god-of-thunder-tiles.md)
+- STC: see [Gunold STC embroidery](formats/g/gunold-stc-embroidery.md)
 - STICH: see [STICH embroidery file](formats/s/stich-embroidery.md)
 - STK: see [MetaMorph Stack](formats/m/metamorph-stack.md)
 - STORYPIC: see [God of Thunder tiles](formats/g/god-of-thunder-tiles.md)
@@ -3278,7 +3326,12 @@
 - T.6: see [CCITT Group 4](formats/c/ccitt-group-4.md)
 - T.82: see [JBIG](formats/j/jbig.md)
 - T.88: see [JBIG2](formats/j/jbig2.md)
+- T03: see [Wilcom tape codes (T03, T04, T05, T10, T15)](formats/w/wilcom-tape-codes.md)
+- T04: see [Wilcom tape codes (T03, T04, T05, T10, T15)](formats/w/wilcom-tape-codes.md)
+- T05: see [Wilcom tape codes (T03, T04, T05, T10, T15)](formats/w/wilcom-tape-codes.md)
 - T09: see [Pfaff KSM embroidery](formats/p/pfaff-ksm-embroidery.md)
+- T10: see [Wilcom tape codes (T03, T04, T05, T10, T15)](formats/w/wilcom-tape-codes.md)
+- T15: see [Wilcom tape codes (T03, T04, T05, T10, T15)](formats/w/wilcom-tape-codes.md)
 - T2G: see [CAD/DRAW](formats/c/cad-draw.md)
 - T3G: see [CAD/DRAW](formats/c/cad-draw.md)
 - T4G: see [CAD/DRAW](formats/c/cad-draw.md)
@@ -3419,6 +3472,7 @@
 - XSP: see [Cross Stitch Professional pattern (XSP, XSM)](formats/c/cross-stitch-professional.md)
 - XSPro: see [Cross Stitch Professional pattern (XSP, XSM)](formats/c/cross-stitch-professional.md)
 - XTD: see [RAGE texture dictionary](formats/r/rage-texture-dictionary.md)
+- XXX: see [Singer XXX embroidery](formats/s/singer-xxx-embroidery.md)
 - Xara Flare: see [Xar (vector graphics)](formats/x/xar-vector-graphics.md)
 - Xeen sprite: see [World of Xeen pictures (Might and Magic IV and V)](formats/x/xeen-graphics.md)
 - Y422: see [YUV](formats/y/yuv.md)
@@ -3436,6 +3490,7 @@
 - Z??: see [ZSK TC embroidery](formats/z/zsk-tc-embroidery.md)
 - ZBM: see [Sith engine bitmap (BM)](formats/s/sith-engine-bm.md)
 - ZBU z-buffer: see [SLUDGE engine graphics](formats/s/sludge-engine-graphics.md)
+- ZHS: see [Zeng Hsing ZHS embroidery](formats/z/zeng-hsing-zhs-embroidery.md)
 - ZIM: see [NEC PC-98 Z's Staff Kid98 (ZIM)](formats/n/nec-pc-98-z-s-staff-kid98.md)
 - ZLC3: see [BMZ (ZLC3)](formats/b/bmz-zlc3.md)
 - ZM4: see [Atari 8-bit Zoom-4](formats/a/atari-8-bit-zoom-4.md)

@@ -3,7 +3,7 @@ id: barudan-u01-embroidery
 name: "Barudan U01 embroidery"
 also_known_as: ["U??", "Barudan FDR", "Barudan FDR-3"]
 kinds: ["vector"]
-extensions: ["u01", "u02", "u03", "u36", "uxy"]
+extensions: ["u00", "u01", "u02", "u03", "u36", "uxy"]
 mime_types: []
 platforms: []
 developers: ["Barudan"]
@@ -30,7 +30,7 @@ In the samples the first 128 bytes are all the digit `0` (`30`). The stitches st
 
 ## Versions and variants
 
-The number in the extension is the number of the design on the disk, so `.u01` to `.u36` are the same format. Wilcom's manual also lists newer Barudan machines (FDR-II and FDR-3) that use it; it says that FDR-3 files (`.U03`) can hold the real colours of the threads. Where these are stored isn't described there.
+The number in the extension is the number of the design on the disk, so `.u01` to `.u36` are the same format. [pystitch](https://github.com/inkstitch/pystitch/blob/0593ccd8271fa565548ed38774ea9a27d598b9f3/src/pystitch/__init__.py) also takes `.u00`. Wilcom's manual also lists newer Barudan machines (FDR-II and FDR-3) that use it; it says that FDR-3 files (`.U03`) can hold the real colours of the threads. Where these are stored isn't described there.
 
 Barudan's [`.dat`](../b/barudan-dat-embroidery.md) and [`.dsb`](../b/barudan-dsb-embroidery.md) files use the same stitch records with another header.
 
@@ -66,6 +66,7 @@ None recorded yet.
 ## Related formats
 
 - [Barudan DSB embroidery](../b/barudan-dsb-embroidery.md) and [Barudan DAT embroidery](../b/barudan-dat-embroidery.md): the same stitch records
+- [Barudan FDR and FMC disk](../b/barudan-fdr-fmc-disk.md): the machines' own floppy disks
 
 ## Technical specification
 
@@ -120,6 +121,7 @@ libembroidery knows less: 0 in the lowest 4 bits is a stitch, 1 in the lowest 5 
 - [Embird: file formats](https://www.embird.net/sw/embird/formats.htm)
 - [Wilcom EmbroideryStudio: supported machine file formats](https://docs.wilcom.com/embroiderystudio/27/en/OnlineHelp/Management/formats/formats-7.htm)
 - [pyembroidery: `U01Reader.py`](https://github.com/EmbroidePy/pyembroidery/blob/c16d1b46390a1632ee36ff98eb8b3ec01934a8e9/pyembroidery/U01Reader.py)
+- [pystitch: `__init__.py`](https://github.com/inkstitch/pystitch/blob/0593ccd8271fa565548ed38774ea9a27d598b9f3/src/pystitch/__init__.py): the list of endings
 - [libembroidery: `format-u01.c`](https://github.com/Embroidermodder/libembroidery/blob/b6ce12cbd199f71fe0b5c6e2645a6e2b9901acc8/format-u01.c)
 - [Wilcom: supported machine types](https://docs.wilcom.com/embroiderystudio/27/en/OnlineHelp/Management/formats/formats-2.htm)
 - [embroidery-ksy: `barudan_u01`](https://github.com/broideryfab/embroidery-ksy/blob/6e7c33ec64c71575284d012bc65e203f6a67ff7e/formats/barudan_u01/README.md)

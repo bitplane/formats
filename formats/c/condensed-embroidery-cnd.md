@@ -56,6 +56,7 @@ None found. Wilcom EmbroideryStudio, a program by another maker, reads the files
 ## Related formats
 
 - [Brother PES](../b/brother-embrid-pes.md): another embroidery format
+- [Melco EXP](../m/melco-exp-embroidery.md): Melco's file with every stitch written out
 
 ## Technical specification
 
