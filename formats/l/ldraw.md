@@ -60,7 +60,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [Mecabricks model (ZMBX)](../m/mecabricks-zmbx.md): another format for building bricks
 
 ## Technical specification
 

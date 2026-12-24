@@ -59,6 +59,7 @@ None recorded yet.
 ## Related formats
 
 - [Houdini Random Access Texture](../h/houdini-rat.md): Houdini's format for textures
+- [Houdini geometry (geo, bgeo)](../h/houdini-geometry.md): the models of the same program
 
 ## Technical specification
 

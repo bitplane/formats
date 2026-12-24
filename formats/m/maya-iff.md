@@ -62,6 +62,7 @@ None recorded yet.
 
 - [ILBM](../i/ilbm.md): the Amiga picture format, which uses the same extension
 - [Maya icons / swatches](../m/maya-icons-swatches.md)
+- [Maya scene](../m/maya-scene.md): the scenes of the same program; the binary form is built of similar blocks
 
 ## Technical specification
 

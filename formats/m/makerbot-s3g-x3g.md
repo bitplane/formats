@@ -64,6 +64,8 @@ None recorded yet.
 
 - [SparkMaker print file](../s/sparkmaker-wow.md): a print file of a resin printer, with images
 - [STL (stereolithography)](../s/stl-stereolithography.md): the usual form of the part before it is sliced
+- [MakerBot instruction file](../m/makerbot-instruction-file.md): the later format of the same maker
+- [G-code (3D printing)](../g/g-code-3d-printing.md): the usual text form
 
 ## Technical specification
 

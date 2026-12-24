@@ -58,6 +58,7 @@ None recorded yet.
 ## Related formats
 
 - [Character Studio Biped motion (BIP)](../c/character-studio-biped-motion.md): movements in 3D Studio MAX
+- [Acclaim skeleton and motion (ASF, AMC)](../a/acclaim-asf-amc.md): another text format for motion capture, in two files
 
 ## Technical specification
 

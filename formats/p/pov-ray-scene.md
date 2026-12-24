@@ -85,7 +85,7 @@ A place or direction is written `<x, y, z>`. By default x points right, y up and
 
 ## Open questions and notes
 
-- POV-Ray grew out of DKBTrace by David Kirk Buck and Aaron A. Collins.
+- POV-Ray grew out of [DKBTrace](../d/dkbtrace-scene.md) by David Kirk Buck and Aaron A. Collins.
 - A program that wants to read any scene has to run the whole language. Other programs mostly only write the format. No independent complete reader was found or searched for.
 - The RAW triangle files of the helper program RAW2POV are a different format.
 

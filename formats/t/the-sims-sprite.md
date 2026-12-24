@@ -77,7 +77,8 @@ None recorded yet.
 
 ## Related formats
 
-None known. The `.iff` archive has only its name in common with the Amiga's IFF.
+- [The Sims skin mesh (SKN, BMF)](../t/the-sims-skn-bmf.md): the bodies of the people in the same game
+- The `.iff` archive has only its name in common with the Amiga's IFF.
 
 ## Technical specification
 

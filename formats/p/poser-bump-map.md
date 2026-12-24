@@ -70,6 +70,7 @@ None recorded yet.
 ## Related formats
 
 - [BMP](../b/bmp.md): the same format
+- [Poser files](../p/poser-files.md): figures, poses and scenes of the same program
 
 ## Technical specification
 

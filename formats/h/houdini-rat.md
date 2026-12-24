@@ -57,6 +57,7 @@ None recorded yet.
 
 - [OpenEXR](../o/openexr.md): `dsmconvert`, a tool of Houdini, turns RAT files with depth into OpenEXR
 - [Houdini picture](houdini-pic.md): Houdini's format for whole pictures
+- [Houdini geometry (geo, bgeo)](../h/houdini-geometry.md): the models of the same program
 
 ## Technical specification
 

@@ -47,7 +47,7 @@ The ending names the printer. The files differ in the version and in the packing
 | `.pm5`, `.pm5s`, `.m5sp` | Photon Mono M5, M5s, M5s Pro |
 | `.pwc` | a machine of the user's own |
 
-The later `.pwsz` is a ZIP archive and a format of its own.
+The later `.pwsz` is a ZIP archive and a format of its own, [Anycubic PWSZ](../a/anycubic-pwsz.md).
 
 ## What opens it
 

@@ -62,6 +62,7 @@ None recorded yet.
 
 - [Quake and Half-Life map (BSP 29 and 30)](../q/quake-bsp.md): the maps of the same game
 - [Half-Life / Quake WAD texture (MIP)](../h/half-life-quake-wad-texture.md): textures of the maps
+- [Valve Data Model Exchange (DMX)](../v/valve-dmx-data-model-exchange.md): its successor for the Source engine
 
 ## Technical specification
 

@@ -57,7 +57,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [Sweet Home 3D home (SH3D)](../s/sweet-home-3d-sh3d.md): the homes drawn with the same program
 
 ## Technical specification
 
