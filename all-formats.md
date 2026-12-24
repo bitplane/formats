@@ -1,6 +1,6 @@
 # All formats
 
-3096 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+3097 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -2989,6 +2989,7 @@
 |  | [Succubus GH picture](formats/s/succubus-gh.md) | gh | raster | open tool |
 |  | [Sunstar DAT embroidery](formats/s/sunstar-dat-embroidery.md) | dat | vector | open tool |
 |  | [Sunstar SST embroidery](formats/s/sunstar-sst-embroidery.md) | sst | vector | open tool |
+|  | [Super 3D drawing](formats/s/super-3d-drawing.md) |  | 3D model or scene | closed program only |
 |  | [Super Bubsy BMP pictures](formats/s/super-bubsy-bmp.md) | bmp | raster, game graphics, sprite or bitmap font | open tool |
 |  | [Super Street Fighter II Turbo FMV](formats/s/ssf2t-fmv.md) | fmv | animation | open tool |
 |  | [Superbike World Championship MTT textures](formats/s/superbike-mtt.md) | mtt | raster, texture, catalogue or container | open tool |
@@ -3291,6 +3292,7 @@
 - Affinity Publisher: see [Affinity documents](formats/a/affinity.md)
 - Ainos CG: see [Anime Game System CG](formats/a/anime-game-system-cg.md)
 - Aldus Persuasion: see [Persuasion presentation](formats/p/persuasion-presentation.md)
+- Aldus Super 3D: see [Super 3D drawing](formats/s/super-3d-drawing.md)
 - Alias Matte: see [Alias PIX](formats/a/alias-pix.md)
 - Alien Carnage graphics: see [Halloween Harry tiles and sprites (CHR, HSB, ICO)](formats/h/halloween-harry-graphics.md)
 - Allegro Sprite Editor: see [Aseprite](formats/a/aseprite.md)
