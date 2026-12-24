@@ -1,6 +1,6 @@
 # All formats
 
-3654 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+3655 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -3073,6 +3073,7 @@
 |  | [HP JetSuite document](formats/h/hp-jetsuite-jsd.md) | .jsd | document, catalogue or container | closed program only |
 |  | [HPLAN house plan](formats/h/hplan-house-plan.md) | pln ptn | vector, 3D model or scene | closed program only |
 |  | [HsMovie (NEC)](formats/n/nec-hsmovie.md) | mov | video | open tool |
+|  | [Hullform hull](formats/h/hullform-hull.md) | hud | 3D model or scene | closed program only |
 |  | [Husqvarna DHV embroidery](formats/h/husqvarna-dhv-embroidery.md) | dhv | vector | closed program only |
 |  | [Husqvarna Viking SHV embroidery](formats/h/husqvarna-viking-shv-embroidery.md) | shv mhv phv | vector | open tool |
 |  | [HXVS](formats/h/hxvs-ip-camera.md) | 264 265 | video | open tool |
