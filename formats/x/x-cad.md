@@ -6,7 +6,7 @@ kinds: ["vector"]
 extensions: ["xdr", "sym", "sft"]
 mime_types: []
 platforms: ["Amiga"]
-developers: []
+developers: ["Cadvision International"]
 first_released: "<=1988"
 date_basis: "sourced limit: sold in a magazine of December 1988"
 registry_ids:
@@ -62,7 +62,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None confirmed. archive.org has items called X-CAD Pro for the Amiga.
+By Cadvision International. Neither copy has been tried yet.
+
+- [X-CAD Designer 1.0](https://archive.org/details/X-CAD_Designer_v1.0_1989_Cadvision) (1989), one disk
+- [X-CAD Professional](https://archive.org/details/x-cad-pro) (1990), which the item says includes the manual and two disks
 
 ## Related formats
 
@@ -83,3 +86,4 @@ Not written yet.
 - [dexvert: `src/format/image/xCADDrawing.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/xCADDrawing.js)
 - <https://discmaster.textfiles.com/view/6987/CAM_CD_1.iso/files/213b.lha/XCad_DBase_Format/XCAD_DBFORMAT>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html)
+- Maker and copies: [archive.org: X-CAD Pro](https://archive.org/details/x-cad-pro)
