@@ -137,6 +137,7 @@ A machine knits two colours in a row, so a picture has one bit for each stitch. 
 - knittington's author marks KH-930 as beta, and part of its code as not tried on a machine.
 - `brother.py` calls the older KH-930 way of finding patterns limited. It worked their places out by adding sizes. Its newer way follows the place in the list.
 - What the machines do with the 12-byte label of a sector isn't told here. [`PDDemulate.py`](https://github.com/sconklin/knitting_machine/blob/cedbe2644feccca0f3e7120dc8fd8fa3c3821758/PDDemulate.py) has the details.
+- [myriaCross](https://web.archive.org/web/20161225020521/http://myriacross.com/ChangesEdt-en.pdf) can load "Brother .bpt knitting files". No other source for that ending was found, and nothing says how it relates to these disks.
 
 ## Sources
 

@@ -58,7 +58,7 @@ None recorded yet.
 ## Related formats
 
 - [VP4 embroidery](../v/vp4-embroidery.md): the format it saves stitches in.
-- `.can`: outline files of the program 5D Design Creator. mySewnet Digitizing can take them in, without their picture.
+- [`.can`](../d/design-creator-can-embroidery.md): outline files of the program 5D Design Creator. mySewnet Digitizing can take them in, without their picture.
 
 ## Technical specification
 

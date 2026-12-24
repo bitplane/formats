@@ -22,7 +22,7 @@ needs: ["date", "specification", "samples", "original software", "reverse engine
 
 # LDF quilting file
 
-A file that the Pro-Stitcher programs can write for another machine or program. It isn't known who made the format or what takes it.
+A file that the Pro-Stitcher programs can write for another machine or program. OESD's embroidery programs read and write it too, and list it with embroidery files and not with quilting. It isn't known who made the format.
 
 ## How to recognise it
 
@@ -38,6 +38,7 @@ None recorded.
 |---|---|
 | [Pro-Stitcher Designer](https://prostitcher.com/prostitcher-designer/) | writes; it isn't in the list of what it opens |
 | [Pro-Stitcher Premium](https://montavilla-sewing.files.svdcdn.com/production/product-pdfs/ProStitcherSpec.pdf) | the same |
+| [Embroidery programs by OESD](https://support.oesd.com/article/152-formats-supported) | read and write |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -69,4 +70,5 @@ No description of the layout was found.
 
 - Date: no source
 - [Pro-Stitcher Designer: what it can do](https://prostitcher.com/prostitcher-designer/)
+- [OESD: formats supported](https://support.oesd.com/article/152-formats-supported)
 - [Baby Lock Pro-Stitcher Premium: specifications](https://montavilla-sewing.files.svdcdn.com/production/product-pdfs/ProStitcherSpec.pdf) (PDF)

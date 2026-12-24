@@ -34,7 +34,7 @@ The text `Pattern Creator 1` and a zero byte at offset 4.
 |---|---|
 | `.pat` | a chart, described below |
 | `.jgm` | the motifs, letters and borders that come on the program's CD. No description found |
-| `.jgg` | Ursa Software lists it as a "Jane Greenhoff" file, and says it can convert some of them |
+| `.jgg` | a pattern of the later Cross Stitch Designer Gold. [myriaCross](https://web.archive.org/web/20100906202824/http://www.myriacross.com:80/history-qv-en.html) reads it, and Ursa Software says it can convert some of them |
 
 ## What opens it
 
@@ -61,7 +61,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [X-Stitch Designer and Stitch R-XP pattern](../s/stitch-rxp-pattern.md): later programs that myriaCross groups with this one. The `.jgg` files are on that page
 
 ## Technical specification
 

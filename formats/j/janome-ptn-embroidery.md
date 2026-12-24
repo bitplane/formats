@@ -67,6 +67,7 @@ No description of the layout was found.
 ## Open questions and notes
 
 - Which Janome machine or program writes `.ptn` is not known.
+- [DigiStitch](../d/digistitch-pattern.md), a cross stitch program, has its own `.ptn`.
 
 ## Sources
 

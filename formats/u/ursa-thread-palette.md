@@ -56,7 +56,7 @@ None recorded yet.
 
 ## Related formats
 
-- `.chart`: the patterns of WinStitch and MacStitch
+- [`.chart`](../u/ursa-chart-motif.md): the patterns of WinStitch and MacStitch
 - [Pattern Maker thread palette](../p/pattern-maker-palette.md) and [XSPro thread palette](../x/xspro-thread-palette.md): the same kind of list for other programs
 
 ## Technical specification
