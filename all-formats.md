@@ -1,6 +1,6 @@
 # All formats
 
-3756 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+3757 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -3310,6 +3310,7 @@
 |  | [Melco EXP embroidery](formats/m/melco-exp-embroidery.md) | exp | vector | open tool |
 |  | [Melco OFM project](formats/m/melco-ofm-embroidery.md) | ofm | vector | open tool |
 |  | [Metal Gear Solid: The Twin Snakes film](formats/m/metal-gear-solid-vp3.md) | vp3 | video | open tool |
+|  | [MetalMan part](formats/m/metalman-part.md) | mmo | 3D model or scene, vector | closed program only |
 |  | [MGUI font (MFN)](formats/m/mgui-font.md) | mfn | game graphics, sprite or bitmap font | open tool |
 |  | [Microsoft ICE stitch project](formats/m/microsoft-ice-spj.md) | spj | document, catalogue or container | closed program only |
 |  | [MicroVision GPC picture](formats/m/microvision-gpc.md) | gtx | raster | open tool |
@@ -5711,6 +5712,7 @@
 - Memory-Map chart: see [Quick Chart map (QCT, QC3)](formats/q/quick-chart-qct.md)
 - Metagraphics font: see [MetaWINDOW font (FNT)](formats/m/metawindow-font.md)
 - Metal Gear Solid VP3: see [Metal Gear Solid: The Twin Snakes film](formats/m/metal-gear-solid-vp3.md)
+- MetalMan operations file: see [MetalMan part](formats/m/metalman-part.md)
 - Metasequoia model: see [Metasequoia document (MQO)](formats/m/metasequoia-mqo.md)
 - Metro 2033 texture: see [4A Engine texture (Metro 512, 1024 and 2048)](formats/m/metro-4a-texture.md)
 - Metropolis RES: see [Teenagent graphics](formats/t/teenagent-graphics.md)
