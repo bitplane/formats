@@ -1,6 +1,6 @@
 # All formats
 
-2264 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+2265 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -294,6 +294,7 @@
 | 1987 | [MSX2 Dynamic Publisher (stamp, screen, font)](formats/m/msx2-dynamic-publisher.md) | stp pct fnt pap | raster | open tool |
 | ~1987 | [NEC PC-98 Z's Staff Kid98 (ZIM)](formats/n/nec-pc-98-z-s-staff-kid98.md) | zim | raster | open tool |
 | ~1987 | [NewTek DigiPaint data](formats/n/newtek-digipaint-data.md) | ntpd | document, catalogue or container | nothing found |
+| 1987-1991 | [NorthCAD-3D drawing](formats/n/northcad-3d-drawing.md) | n3d | vector, 3d | nothing found |
 | ~1987 | [PC Handy Scanner / Image 72 font](formats/p/pc-handy-scanner-image-72-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
 | <=1987 | [PCR image](formats/p/pcr-image.md) | pcr | raster | nothing found |
 | ~1987 | [PDS](formats/p/pds.md) | img imq lbl pds | scientific or geospatial | open tool |
