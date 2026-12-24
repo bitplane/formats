@@ -101,7 +101,14 @@ Y goes down.
 | 58 | | depends on the kind |
 | 322 | byte | number of points from 58 on |
 
-In old objects the two colours are small numbers instead, nearly always 4 for the line and 15 for the fill. They are probably places in a list of 16 colours. Which list is not known.
+In old objects the two colours are small numbers instead, nearly always 4 for the line and 15 for the fill. The lists were found by opening such objects in version 5.2.19, and lines and fills have different ones:
+
+| Number | Line, at 25 | Fill, at 49 |
+|---|---|---|
+| 0 to 7 | black, maroon, green, olive, navy, purple, teal, grey | the same |
+| 8 to 15 | silver, red, lime, yellow, blue, fuchsia, aqua, white | red, lime, yellow, blue, aqua, white, black, black |
+
+Saving a copy does not change these numbers into colours.
 
 A layer is only the name in its objects. Whether it is switched off is not saved.
 
@@ -180,7 +187,6 @@ One unit in its DXF files is one pixel of the screen, at the zoom of the moment.
 ## Open questions and notes
 
 - Kind 11 was in none of the drawings
-- The list of colours for old objects
 - Which numbers the pages of figures have. 1 furniture, 2 kitchen, 4 bath, 8 utilities, 9 plumbing and 18 windows are known
 
 ## Sources
