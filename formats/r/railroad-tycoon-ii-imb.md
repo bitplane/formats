@@ -104,7 +104,7 @@ Each row is packed by itself. It starts with its length in bytes, which includes
 
 Skipped pixels stay transparent.
 
-For 128 to 191, rrt2-decomp copies that many bytes, like the smaller values. It also found that the game's own code for drawing text darkens the background for 128 to 159 and draws a run with transparency for 160 to 191. Game Extractor skips pixels for 128 to 159 and copies bytes for 160 to 191, with a count in the lowest bits or in the next byte.
+For 128 to 191, rrt2-decomp copies that many bytes, like the smaller values. It also found that the game's own code for drawing text darkens the background for 128 to 159 and draws a run with transparency for 160 to 191. Game Extractor skips pixels for 128 to 159, with the count in the lowest 3 bits, and copies bytes for 160 to 191, with the count in the lowest 5 bits. If those bits are 0, the count is the next byte. It also ends the picture at the byte 192.
 
 ### Palette file
 

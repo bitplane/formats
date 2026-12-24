@@ -70,17 +70,17 @@ The order is: one type 0, one type 1, then for each frame a type 2, a type 3 if 
 | 1, places | for each frame, the place of its type 2 block from the start of the file (4 bytes). A frame may be listed more than once |
 | 2, frame | pixel format (1), flags (1), compression (1), transparent palette number (1), time in milliseconds (2) |
 | 3, palette | three bytes per colour: hue, saturation, value, each from 0 to 255 |
-| 4, part | left, top, right, bottom (2 bytes each) |
+| 4, part | left, top, right, bottom (2 bytes each); the right column and the bottom row still belong to the part |
 | 5, pixels | the pixel data |
 
 | Pixel format | Meaning |
 |---|---|
 | 0 to 3 | grey, 1, 2, 4 or 8 bits per pixel, 0 is black |
 | 4 to 7 | palette, 1, 2, 4 or 8 bits per pixel |
-| 8 | RGB565, in the order the screen takes it |
-| 9 | RGB888, the same |
+| 8 | RGB565, in the order the screen takes it; QMK's tool writes the high byte first, with red on top |
+| 9 | RGB888, in the order the screen takes it; the tool writes red, green, blue |
 
-Formats 8 and 9 are in the code but not in the document. Where a byte holds several pixels, the first is in the lowest bits.
+Formats 8 and 9 are in the code but not in the document. Where a byte holds several pixels, the first is in the lowest bits. Rows run from the top and are not filled up: the next row goes on in the same byte.
 
 In the flags, bit 0 means that the transparent palette number is valid and bit 1 that the frame covers only a part of the picture. The document says that transparency is not implemented yet, and QMK's own tool never sets that flag.
 

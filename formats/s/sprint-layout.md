@@ -86,7 +86,7 @@ They are 16-bit whole numbers before version 3, 32-bit whole numbers in 3 and 4,
 | 1 + 30 | name |
 | 4 | not known |
 | 4, 4 | width and height |
-| 7 | for each layer, whether it has a ground plane |
+| 7 | for each layer in the order below, whether it has a ground plane |
 | 8, 8 | grid and zoom, as doubles |
 | 4, 4 | place of the view |
 | 4 | active layer, with padding |
@@ -98,11 +98,11 @@ They are 16-bit whole numbers before version 3, 32-bit whole numbers in 3 and 4,
 | 4, 4 | centre |
 | 1 | whether the board has inner layers |
 
-Older versions have less. Up to version 2 there are only width and height. Version 3 and 4 have the name, the size and the ground planes, but much of what follows is not understood.
+Older versions have less. Up to version 2 there are only width and height, 4 bytes each. Versions 3 and 4 have the same fields up to the ground planes; there KiCad takes the first byte for the top and the second for the bottom. Then come 19 bytes not known, the active layer (4), whether each layer is shown (7), and 433 bytes not known. Version 4 ends with the centre (4, 4).
 
 ### Objects
 
-Each begins with a type:
+The number of objects has 4 bytes from version 3 on and 2 bytes before. Counts of points and of groups have the same size. Each object begins with a type:
 
 | Type | Object |
 |---|---|
@@ -115,7 +115,19 @@ Each begins with a type:
 | 7 | text in strokes |
 | 8 | pad without a hole |
 
-Then come the place (x, y), an outer and an inner size, a line width, one unused byte, the layer and a shape. In a circle the line width holds the end angle, and the line is as wide as the outer size minus the inner. In a type 1 line the two sizes are the x and y of its other end. Layers are 1 top copper, 2 top print, 3 bottom copper, 4 bottom print, 5 and 6 inner copper, 7 outline. In versions 0 to 2 the two copper sides change places. Pad shapes are 1 round, 2 octagon, 3 square, 4 to 6 the same three stretched sideways, 7 to 9 stretched upwards.
+Then come the place (x, y), an outer and an inner size, a line width, one unused byte, the layer (1 byte) and a shape (1 byte). Place and sizes are coordinates. The line width is always a whole number, of 4 bytes from version 3 on and 2 before, in the same unit.
+
+The two sizes are:
+
+| Object | Outer and inner size |
+|---|---|
+| pad with a hole | radius of the pad, radius of the hole |
+| pad without a hole | half the width, half the height |
+| circle or arc | outer and inner radius |
+| text | height, stroke width |
+| line of type 1 | x and y of its other end |
+
+In a circle the line width holds the end angle, and the line is as wide as the outer size minus the inner. Layers are 1 top copper, 2 top print, 3 bottom copper, 4 bottom print, 5 and 6 inner copper, 7 outline. In versions 0 to 2 the two copper sides change places. Up to version 3, layers 5 and 6 occur in macros and stand for bottom copper and top print. Pad shapes are 1 round, 2 octagon, 3 square, 4 to 6 the same three stretched sideways, 7 to 9 stretched upwards. A stretched pad is twice as long as it is wide.
 
 Versions 5 and 6 go on with:
 
@@ -124,26 +136,36 @@ Versions 5 and 6 go on with:
 | 4 | not known |
 | 2 | number of the part it belongs to |
 | 1 | selected |
-| 4 | start angle |
+| 4 | start angle; in a pad, 4 bytes with the directions of the bridges to the ground plane |
 | 5 | not known |
 | 1 | filled |
 | 4 | distance kept to the ground plane |
 | 5 | not known |
 | 1, 1 | mirrored sideways, mirrored upwards |
 | 1 | keep-out area |
-| 4 | rotation |
+| 4 | rotation; in a pad, the width of the bridges to the ground plane |
 | 1 | hole is plated |
 | 1 | opening in the solder mask |
 | 18 | not known |
 | 4 + n, 4 + n | text and name, each with its length |
 
-The strokes of a text are objects of their own, without those last two texts. Version 4 has a shorter form of this part, version 3 has 50 bytes and versions 0 to 2 have 35, mostly not understood.
+The strokes of a text are objects of their own, without those last two texts and without the list of groups.
+
+The older versions have other fields in place of this table:
+
+| Version | Fields, with their sizes |
+|---|---|
+| 4 | not known (7), start angle (4), not known (5), filled (1), distance to the ground plane (4), not known (9), mirrored sideways and upwards (1, 1), keep-out area (1), not known (18), text (4 + n; not in strokes of a text) |
+| 3, text in outlines | text (1 + 15), not known (7), rotation (2), not known (25) |
+| 3, others | not known (23), start angle (4), not known (3), mirrored sideways and upwards (1, 1), not known (1), distance to the ground plane (4), not known (13) |
+| 0 to 2, text in outlines | text (1 + 15), not known (7), rotation (2), not known (10) |
+| 0 to 2, others | not known (35) |
 
 After that part every version from 2 on has a list of groups. Then:
 
-- Polygons and lines have a number of points and the points. From version 5 on pads have them too.
-- Text in strokes has a number of objects and the objects.
-- In version 6, a text with shape 1 carries data of the part: offset, how its centre is found, rotation, package, comment and whether it is to be placed.
+- Polygons and lines have a number of points and the points. From version 5 on pads have them too: the corners of the pad, from which KiCad also takes its angle. In versions 3 and 4 a pad with a hole has 4 more bytes here, usually all `FF`.
+- Text in strokes has a number of objects (always 4 bytes) and the objects.
+- In version 6, a text with shape 1 carries data of the part: offset (x and y as coordinates), how its centre is found (1 byte), rotation (a double), package and comment (4 + n each) and whether it is to be placed (1 byte).
 
 ### Connections and end
 

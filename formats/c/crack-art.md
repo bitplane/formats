@@ -87,10 +87,10 @@ From the AtariForumWiki's description, checked against RECOIL's source. Numbers 
 | 0 | 2 | `CA` |
 | 2 | 1 | 0 not packed, 1 packed |
 | 3 | 1 | screen mode: 0 low, 1 medium, 2 high |
-| 4 | 32, 8 or 0 | 16, 4 or no colours, 2 bytes each |
+| 4 | 32, 8 or 0 | 16, 4 or no colours, 2 bytes each, as in [NEOchrome](../n/neochrome.md) |
 | | | the picture |
 
-In a plain file, the 32,000 bytes of the screen follow.
+In a plain file, the 32,000 bytes of the screen follow, as they lie in the Atari's memory.
 
 A packed picture starts with 4 bytes: a marker, a fill byte, and a step of 2 bytes. The whole screen is first set to the fill byte. If the step is 0, that is the picture and nothing follows. Otherwise the bytes are not written one after another but a step apart. When the end of the screen is passed, writing goes on at the first place that has not been reached.
 

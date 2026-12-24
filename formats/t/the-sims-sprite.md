@@ -130,7 +130,7 @@ What is left of the row after the last run is transparent.
 | 0 | 2 | width |
 | 2 | 2 | height |
 | 4 | 4 | what the frame has: bit 0 colours, bit 1 depth, bit 2 transparency. Niotso takes only 1, 3 and 7 |
-| 8 | 2 | number of the palette. In version 1001, 0 or `A3A3` means the one given at the start |
+| 8 | 2 | number of the palette. In version 1001, 0 or `A3A3` means the one given at the start. In version 1000 FreeSO always takes the one at the start |
 | 10 | 2 | palette number that counts as transparent |
 | 12 | 2 | vertical place |
 | 14 | 2 | horizontal place |
@@ -145,7 +145,7 @@ Rows and runs start with one 16-bit number: the top 3 bits are the code, the oth
 | 3 | nothing: *count* transparent pixels |
 | 6 | a palette number; one more byte at the end if the count is odd |
 
-A pixel is drawn if its depth is the same as or lower than what is already there. Alpha goes from 0 to 31, where 31 is opaque, according to FreeSO. Niotso and Game Extractor do not say so. Pixels without a depth get 255 where they are transparent and 0 where they are not.
+A pixel is drawn if its depth is the same as or lower than what is already there. Alpha goes from 0 to 31, where 31 is opaque, according to FreeSO. Niotso and Game Extractor do not say so. Pixels without a depth get 255 where they are transparent and 0 where they are not. If a pixel stored with code 1 or 6 has the number that counts as transparent, Niotso makes it clear and FreeSO draws it.
 
 ## Open questions and notes
 

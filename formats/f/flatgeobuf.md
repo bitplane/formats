@@ -87,13 +87,17 @@ The kinds of shape use the numbers of the WKB standard. 0 is unknown, 1 point, 2
 
 ### Index
 
-The index is a packed Hilbert R-tree. The shapes are first sorted along a Hilbert curve, so that neighbours on the map are near each other in the file. Each node has 40 bytes: smallest x, smallest y, largest x and largest y as doubles, and an 8-byte offset. The top node comes first and the lowest level last. The offsets in the lowest level point to the shapes.
+The index is a packed Hilbert R-tree. The shapes are first sorted along a Hilbert curve, so that neighbours on the map are near each other in the file. Each node has 40 bytes: smallest x, smallest y, largest x and largest y as doubles, and an 8-byte offset. The top node comes first and the lowest level last.
+
+The lowest level has one node for each shape. Each level above has one node for every group of nodes below, as many as the node size; the last group may be smaller. This goes on until a level has one node, and there is always at least one level above the lowest. The index takes 40 bytes times the number of all nodes.
+
+In the lowest level the offset counts bytes from the start of the shapes part. In the levels above it is the number of the node's first child, counted from the top node as 0.
 
 ### Shapes
 
-A shape has a list of coordinates, x and y in turn, as doubles. Values for z, m and time stand in lists of their own. `ends` says where each ring or line ends in the list. Shapes made of other shapes hold them as parts.
+A shape has a list of coordinates, x and y in turn, as doubles. Values for z, m and time (`t` and `tm`) stand in lists of their own. `ends` says where each ring or line ends in the list, counted in points from the start of the shape; it may be missing if there is only one. Shapes made of other shapes hold them as parts.
 
-The facts are one run of bytes: a column number (2 bytes), then the value. The type of the column says how long the value is. Text and other data of no fixed size start with a 4-byte length.
+The facts are one run of bytes: a column number (2 bytes), then the value. The type of the column says how long the value is: 0 signed byte, 1 unsigned byte, 2 yes or no (1 byte), 3 and 4 signed and unsigned 2 bytes, 5 and 6 the same with 4 bytes, 7 and 8 with 8 bytes, 9 float, 10 double, 11 text, 12 JSON, 13 date and time as text, 14 other data. Text and other data of no fixed size start with a 4-byte length.
 
 ## Open questions and notes
 
