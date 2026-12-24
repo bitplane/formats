@@ -1,6 +1,6 @@
 # All formats
 
-2518 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+2519 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -2340,6 +2340,7 @@
 |  | [Mixwill PB picture](formats/m/mixwill-pb.md) | pb | raster | open tool |
 |  | [Modaris pattern symbol](formats/m/modaris-pattern-symbol.md) | pst | vector | closed program only |
 |  | [ModelShop model](formats/m/modelshop-model.md) |  | 3D model or scene | closed program only |
+|  | [myHouse floor plan](formats/m/myhouse-floor-plan.md) | 0 1 2 3 prj myh | vector, 3D model or scene | nothing found |
 |  | [mySewnet Cross Stitcher design (KRZ)](formats/m/mysewnet-cross-stitcher-krz.md) | krz | vector | closed program only |
 |  | [mySewnet Digitizing EDO design](formats/m/mysewnet-edo-embroidery.md) | edo | vector, raster | closed program only |
 |  | [mySewnet machine font (VF3)](formats/m/mysewnet-vf3-font.md) | vf3 | vector | closed program only |
@@ -3701,6 +3702,8 @@
 - Multimedia Applications Development Environment: see [MADE engine graphics](formats/m/made-engine-graphics.md)
 - Multiresolution Seamless Image Database: see [MrSID](formats/m/mrsid.md)
 - My Custom Stitch: see [Brother PMV decorative stitch](formats/b/brother-pmv-stitch.md)
+- My House floor data: see [myHouse floor plan](formats/m/myhouse-floor-plan.md)
+- My House project: see [myHouse floor plan](formats/m/myhouse-floor-plan.md)
 - NCG: see [Nekotaro NCG picture](formats/n/nekotaro-ncg.md)
 - NEC PC-88 VA PIC: see [PIC (Yanagisawa)](formats/p/pic-yanagisawa.md)
 - NES pattern table: see [NES CHR](formats/n/nes-chr.md)
