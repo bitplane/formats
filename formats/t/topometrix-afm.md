@@ -1,8 +1,8 @@
 ---
 id: topometrix-afm
 name: "Topometrix AFM"
-also_known_as: []
-kinds: ["scientific or geospatial"]
+also_known_as: ["Thermicroscopes SPMLab"]
+kinds: ["raster", "scientific or geospatial"]
 extensions: ["tfr", "ffr", "zfr", "zfp", "2fl", "flt"]
 mime_types: []
 platforms: []
@@ -39,6 +39,7 @@ Gwyddion reads SPMLab R4 to R7. Bio-Formats treats version 5 apart from the othe
 | Gwyddion | reads R4 to R7; no writing |
 | Bio-Formats | reads; no writing |
 | [Gwyddion](https://gwyddion.net/documentation/user-guide-en/file-formats.html) | also reads the `.flt` files |
+| FiberApp (MATLAB) | reads `.flt` files that hold heights; public source |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -51,6 +52,7 @@ Bio-Formats says that it has no official description. Its reader follows code fr
 
 - [spmlab.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/spmlab.c), Gwyddion's reader for R3 to R7, in a copy of its source on GitHub
 - [spmlabf.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/spmlabf.c), its reader for `.flt`
+- [FiberApp: `readFltImage.m`](https://github.com/ivan-usov/FiberApp/blob/576f0ac7f0ed0a9676cbf0a990f8e1435d0ab0b6/%2Butility/readFltImage.m): a second reader for `.flt`, with the units of the lengths
 
 ## Samples
 
@@ -83,6 +85,8 @@ The ranges are 32-bit floats up to R4 and 64-bit floats from R5 on. The points a
 
 A `.flt` file starts with lines `name=value`: `ResolutionX`, `ResolutionY`, `ScanRangeX`, `ScanRangeY`, `XYUnit`, `ZUnit`, `ZTransferCoefficient` and `DataOffset`, among others. The points are 32-bit floats with the low byte first, bottom row first.
 
+FiberApp takes only files with the line `DataName=Height`. It reads `ScanRangeX` and `ScanRangeY` as micrometres. The height is the number × `ZTransferCoefficient`, also in micrometres.
+
 ## Open questions and notes
 
 None recorded yet.
@@ -93,5 +97,6 @@ None recorded yet.
 - [Gwyddion: supported file formats](https://gwyddion.net/documentation/user-guide-en/file-formats.html)
 - [Bio-Formats: `TopometrixReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/TopometrixReader.java)
 - <https://bio-formats.readthedocs.io/en/stable/formats/topometrix.html>
+- [FiberApp: `readFltImage.m`](https://github.com/ivan-usov/FiberApp/blob/576f0ac7f0ed0a9676cbf0a990f8e1435d0ab0b6/%2Butility/readFltImage.m)
 - [spmlab.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/spmlab.c)
 - [spmlabf.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/spmlabf.c)

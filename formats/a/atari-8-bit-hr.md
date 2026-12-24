@@ -56,7 +56,7 @@ None recorded yet.
 ## Related formats
 
 - [Hard Interlace Picture](../h/hard-interlace-picture.md): also two pictures in turn, with shades of grey
-- [GR*](../g/gr.md): single screens of the same computers
+- [Atari 8-bit ANTIC / GTIA screen dump](../a/atari-8-bit-antic-gtia-screen-dump.md): single screens of the same computers
 
 ## Technical specification
 

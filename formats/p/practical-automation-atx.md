@@ -32,8 +32,8 @@ There is no fixed signature. `ESC f` with 2 bytes, the length of the page, is th
 
 | Printer | Dots per inch | Dots in a row |
 |---|---|---|
-| ATX-23, ITK-24i | 203 | 576 |
-| ATX-24 | 203 | 832 |
+| ATX-23 | 203 | 576 |
+| ATX-24, ITK-24i | 203 | 832 |
 | ATX-38, ITK-38 | 300 | 2,400 |
 
 ## What opens it
@@ -73,6 +73,8 @@ From Ghostscript's driver. No second reader was found. Numbers of 2 bytes have t
 | `ESC e` | end of the page |
 
 **Packed rows** have two kinds of code. A byte of 81 to FF (hex) is 80 plus *n*, and the next byte stands 2 × *n* times. A byte of 7F is followed by a byte *n* and 2 × *n* bytes that are copied. The highest bit of a byte is the left dot.
+
+A set bit is black. A row has an even number of bytes, and pairs of zero bytes at its end are left out. A packed row has at most 510 bytes.
 
 ## Open questions and notes
 
