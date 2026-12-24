@@ -37,13 +37,13 @@ An `.acs` file of version 2 starts with the bytes C3 AB CD AB (hexadecimal), an 
 | `.acf` with `.aaf`, version 1.5 | C2 AB CD AB for the `.acf` | the same, older |
 | `.acs`, version 1.5 | D0 CF 11 E0 A1 B1 1A E1 | an OLE compound file with the parts `char.acf` (starts with C1 AB CD AB), `anim1.aaf`, `anim2.aaf` and so on |
 
-The assistants of Microsoft Bob and Office 97 (`.act`) are another, older format. The text files of the program that made the figures end in `.acd`.
+The assistants of Microsoft Bob and Office 97 (`.act`) are another, older format: [Microsoft Actor](../m/microsoft-actor.md). The text files of the program that made the figures end in `.acd`.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| [bentwire](https://github.com/mschabhuettl/bentwire) | shows the figures of all these files on Linux and changes them to its own form |
+| [bentwire](https://github.com/mschabhuettl/bentwire) | shows the figures of all these files on Linux and changes them to its own form; its description says that it was built with the help of AI |
 | [bonzi](https://github.com/Ell/bonzi) | shows `.acs` files of version 2 in a web page; its description says that it was made with the help of AI |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -65,7 +65,7 @@ None recorded yet.
 
 ## Related formats
 
-- `.act` files of Microsoft Bob and Office 97: the format before this one
+- [Microsoft Actor](../m/microsoft-actor.md), the `.act` files of Microsoft Bob and Office 97: the format before this one, with the same packing
 
 ## Technical specification
 

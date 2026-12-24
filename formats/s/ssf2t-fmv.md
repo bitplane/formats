@@ -1,7 +1,7 @@
 ---
 id: ssf2t-fmv
 name: "Super Street Fighter II Turbo FMV"
-also_known_as: ["AFMV", "Machine Hunter FMV"]
+also_known_as: ["AFMV", "Machine Hunter FMV", "Eurocom FMV"]
 kinds: ["animation"]
 extensions: ["fmv"]
 mime_types: []
@@ -45,6 +45,7 @@ This comes from the tool's own source. No files have been opened to test it. For
 
 - [ModdingWiki, Super Street Fighter II TURBO Movie Format](https://moddingwiki.shikadi.net/wiki/Super_Street_Fighter_II_TURBO_Movie_Format): a reader
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2), file `src/input/decoders/mh_fmv.rs`: the films of Machine Hunter
+- MultimediaWiki, [Eurocom FMV](https://wiki.multimedia.cx/index.php/Eurocom_FMV): a description of the films of Machine Hunter
 
 ## Samples
 
@@ -98,7 +99,7 @@ A group starts with four bytes a, b, c and d, each counting 4 pixels. Leave a ×
 
 ## Open questions and notes
 
-- The part about Super Street Fighter II Turbo rests on the code in the wiki alone. A search of public code found no second reader. The part about Machine Hunter rests on NihAV Game Tool.
+- The part about Super Street Fighter II Turbo rests on the code in the wiki alone. A search of public code found no second reader. The part about Machine Hunter rests on NihAV Game Tool and on MultimediaWiki, which agree. The wiki gives Eurocom Developments as the maker.
 - NihAV Game Tool plays Machine Hunter with 15 frames in a second. The file doesn't say.
 
 ## Sources

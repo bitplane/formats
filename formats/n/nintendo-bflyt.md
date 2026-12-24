@@ -46,6 +46,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 - Switch Toolbox, [`Header.cs`](https://github.com/KillzXGaming/Switch-Toolbox/blob/70aae263da606733e720c97c7dd0e0ae24131594/File_Format_Library/FileFormats/Layout/CAFE/Header.cs), [`PAN1.cs`](https://github.com/KillzXGaming/Switch-Toolbox/blob/70aae263da606733e720c97c7dd0e0ae24131594/File_Format_Library/FileFormats/Layout/CAFE/Panes/PAN1.cs), [`PIC1.cs`](https://github.com/KillzXGaming/Switch-Toolbox/blob/70aae263da606733e720c97c7dd0e0ae24131594/File_Format_Library/FileFormats/Layout/CAFE/Panes/PIC1.cs), [`TXT1.cs`](https://github.com/KillzXGaming/Switch-Toolbox/blob/70aae263da606733e720c97c7dd0e0ae24131594/File_Format_Library/FileFormats/Layout/CAFE/Panes/TXT1.cs), [`GRP1.cs`](https://github.com/KillzXGaming/Switch-Toolbox/blob/70aae263da606733e720c97c7dd0e0ae24131594/File_Format_Library/FileFormats/Layout/CAFE/GRP1.cs), [`MAT1.cs`](https://github.com/KillzXGaming/Switch-Toolbox/blob/70aae263da606733e720c97c7dd0e0ae24131594/File_Format_Library/FileFormats/Layout/CAFE/MAT1.cs) and, for the Wii, [`BRLYT.cs`](https://github.com/KillzXGaming/Switch-Toolbox/blob/70aae263da606733e720c97c7dd0e0ae24131594/File_Format_Library/FileFormats/Layout/Rev/BRLYT.cs)
 - [Kaitai description](https://github.com/quatric/Wii-Kaitai/blob/9d31c7f8fc7ddc7d778cd903cead1658cb349041/nw4c/bflyt.ksy)
 
+- 3dbrew: [CLYT format](https://www.3dbrew.org/wiki/CLYT_format)
+
 ## Samples
 
 None recorded yet.
@@ -108,12 +110,20 @@ The panes stand in the order of the tree, and there are no pointers. Text and nu
 
 **`grp1`**: name (24 bytes, or 34 from version 5 on), number of panes (2 bytes; with the name of 24 bytes 2 unused bytes follow), then the names of the panes, 24 bytes each.
 
+**In `CLYT`** (3DS) some parts are smaller, says 3dbrew:
+
+- A pane has 76 bytes. The name has 16 bytes, not 24, so everything behind it comes 8 bytes earlier: user data at 0x1C, position at 0x24, rotation at 0x30, scale at 0x3C, width and height at 0x44.
+- In `mat1` stand the number of materials (4 bytes, at 0x08) and the places of the materials, from the start of the section.
+- A material has a name (20 bytes), a colour (4), six more colours for mixing (24) and a number with bits (4). From the lowest bit on the bits are: number of textures (2 bits), of texture movements (2), of ways to make texture places (2), of mixing steps (3), and whether there is an alpha test, a blend mode, and only a texture (1 bit each).
+- For each texture follow 4 bytes: its number (2), and for across and down a byte each with the repeat (0 stop at the edge, 1 repeat, 2 mirror) in the lowest two bits and the filter (0 nearest, 1 smooth) in the next two. Each movement has shift x, y, rotation, and scale x, y (20 bytes).
+
 ## Open questions and notes
 
 - The Kaitai description says that the first length in `txt1` is the largest one and the second the one in use. In Switch Toolbox it is the other way round.
 - The Kaitai description reads the origin with a division by 3. The other two use pairs of bits, which this page follows.
 - The document and Switch Toolbox don't agree on how the frame data of `wnd1` begins: four numbers in floating point or eight of 2 bytes. Both make 16 bytes.
-- How the materials of `CLYT` and `RLYT` differ isn't described here.
+- How the materials of `RLYT` differ isn't described here. The description of `CLYT` stops before the steps that mix the textures.
+- 3dbrew has other numbers for the origin of a pane in `CLYT`: 1 middle, 2 right, 3 left.
 
 ## Sources
 
