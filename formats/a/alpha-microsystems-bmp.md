@@ -80,7 +80,7 @@ From Appendix C of the AMIGOS manual. Byte order is little-endian, by deark's so
 - palette, if bit 0 of the flags is set: the number of colours minus one (2 bytes), then 3 bytes for each colour as red, green, blue. If bit 1 is set, each is 6 bytes as hue, lightness, saturation
 - the picture, from the top row down
 
-With packing 1, each row starts with its length in bytes (2 bytes) and is packed in the PackBits way: a count from 0 to 127 means that many plus one bytes to copy; a negative count means one byte to repeat.
+With packing 1, each row starts with its length in bytes (2 bytes) and is packed in the PackBits way: a count from 0 to 127 means that many plus one bytes to copy; a negative count n means one byte to repeat 1 − n times. The length doesn't count its own 2 bytes. Rows are filled up to a whole byte. With 24 bits a pixel is red, green, blue.
 
 ## Open questions and notes
 

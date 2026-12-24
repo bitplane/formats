@@ -37,9 +37,9 @@ The version of the data is not the same as the version of the library, which is 
 
 | Version | Date | What changed | Source |
 |---|---|---|---|
-| Lerc1 | not found | First kind | [Esri README](https://github.com/Esri/lerc/blob/master/README.md) |
-| Lerc2 v1 to v5 | not found | New layout; v4 (2.4) added several values per pixel | [Esri README](https://github.com/Esri/lerc/blob/master/README.md) |
-| Lerc2 v6 | not found | A "no data" value for mixed pixels | [Specification](https://github.com/Esri/lerc/blob/master/doc/Lerc_ByteStream_Specification.pdf) |
+| Lerc1 | not found | First kind | [Esri README](https://github.com/Esri/lerc/blob/3a8f131ac61cda2d3a0050f23525c7f910833ace/README.md) |
+| Lerc2 v1 to v5 | not found | New layout; v4 (2.4) added several values per pixel | [Esri README](https://github.com/Esri/lerc/blob/3a8f131ac61cda2d3a0050f23525c7f910833ace/README.md) |
+| Lerc2 v6 | not found | A "no data" value for mixed pixels | [Specification](https://github.com/Esri/lerc/blob/3a8f131ac61cda2d3a0050f23525c7f910833ace/doc/Lerc_ByteStream_Specification.pdf) |
 
 ## What opens it
 
@@ -53,8 +53,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [LERC Byte Stream Specification](https://github.com/Esri/lerc/blob/master/doc/Lerc_ByteStream_Specification.pdf)
-- [Esri README](https://github.com/Esri/lerc/blob/master/README.md)
+- [LERC Byte Stream Specification](https://github.com/Esri/lerc/blob/3a8f131ac61cda2d3a0050f23525c7f910833ace/doc/Lerc_ByteStream_Specification.pdf)
+- [Esri README](https://github.com/Esri/lerc/blob/3a8f131ac61cda2d3a0050f23525c7f910833ace/README.md)
 
 ### More links
 
@@ -102,5 +102,5 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/LERC), CC0
 - [dexvert: `src/format/image/lercImage.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/lercImage.js)
 - [gdal: `doc/source/drivers/raster/lerc.rst`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/lerc.rst)
-- [LERC byte stream specification](https://github.com/Esri/lerc/blob/master/doc/Lerc_ByteStream_Specification.pdf)
-- [Esri README](https://github.com/Esri/lerc/blob/master/README.md)
+- [LERC byte stream specification](https://github.com/Esri/lerc/blob/3a8f131ac61cda2d3a0050f23525c7f910833ace/doc/Lerc_ByteStream_Specification.pdf)
+- [Esri README](https://github.com/Esri/lerc/blob/3a8f131ac61cda2d3a0050f23525c7f910833ace/README.md)

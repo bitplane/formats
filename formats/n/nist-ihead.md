@@ -46,7 +46,7 @@ PNGCrushCS has a reader with this name. No source was found for the header it ex
 ## Documentation
 
 - [Users' guide to NIST Special Database 2](https://www.nist.gov/system/files/documents/srd/nistsp2.pdf): section 2.2 has the layout
-- [ihead.h](https://raw.githubusercontent.com/lessandro/nbis/master/imgtools/include/ihead.h), in NIST's own source code
+- [ihead.h](https://raw.githubusercontent.com/lessandro/nbis/3d3b05f0144b706bed56407957bc00779baf2fa5/imgtools/include/ihead.h), in NIST's own source code
 - [NIST Special Database 4](https://www.nist.gov/srd/nist-special-database-4), fingerprints
 
 ## Samples
@@ -73,13 +73,15 @@ The file begins with 8 bytes for the length of the header (288). The header has 
 | width, height, bits per pixel, dots per inch | 8 each |
 | kind of packing, packed length | 8 each |
 | row length is a multiple of, unit size | 8 each |
-| order of bits, order of bytes | 1 each |
+| order of bits (0: highest bit first, 1: lowest first), order of bytes (0: high byte first, 1: low byte first) | 1 each |
 | first column, value of white | 8 each |
-| signed or not, by rows or columns, from top or bottom, from left or right | 1 each |
+| signed (0 no, 1 yes), order (0 by rows, 1 by columns), start (0 top, 1 bottom), direction (0 from the left, 1 from the right) | 1 each |
 | file from which it was cut | 80 |
 | place in that file | 8 and 8 |
 
 The kinds of packing are 0 none, 1 fax Group 3, 2 fax Group 4, 5 run lengths, 6 lossless JPEG and 7 WSQ, a method for fingerprints.
+
+The picture follows at offset 296. In run lengths ([rl.c](https://github.com/lessandro/nbis/blob/3d3b05f0144b706bed56407957bc00779baf2fa5/imgtools/src/lib/image/rl.c)) a byte stands for itself, except `90`. The byte after it is a count: 0 means one byte `90`, and any other number n means that the byte before is there n times in all, so it is repeated n − 1 times more. Runs go on from one row to the next.
 
 ## Open questions and notes
 
@@ -88,8 +90,8 @@ The kinds of packing are 0 none, 1 fax Group 3, 2 fax Group 4, 5 run lengths, 6 
 ## Sources
 
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/NIST_IHead), CC0
-- <https://raw.githubusercontent.com/lessandro/nbis/master/imgtools/src/lib/image/readihdr.c>
+- <https://raw.githubusercontent.com/lessandro/nbis/3d3b05f0144b706bed56407957bc00779baf2fa5/imgtools/src/lib/image/readihdr.c>
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 290
 - <http://www.nist.gov/srd/upload/nistsp2.pdf>
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/NistIHead`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/NistIHead)
-- Date: <https://raw.githubusercontent.com/lessandro/nbis/master/imgtools/include/ihead.h> (the file is dated 8 February 1990)
+- Date: <https://raw.githubusercontent.com/lessandro/nbis/3d3b05f0144b706bed56407957bc00779baf2fa5/imgtools/include/ihead.h> (the file is dated 8 February 1990)

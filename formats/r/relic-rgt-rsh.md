@@ -58,15 +58,17 @@ None recorded yet.
 
 ## Technical specification
 
-From Game Extractor's source. Numbers are little-endian. After 36 bytes of header come blocks. Each begins with `DATA` or `FOLD` (a block with others inside), four letters, a version, a length and a name:
+From Game Extractor's source. Numbers are little-endian. After 36 bytes of header come blocks. Each begins with `DATA` or `FOLD` (a block with others inside), four letters, a version, the length of the data, the length of a name (4 bytes each), 8 bytes that the reader skips, and the name:
 
 | Block | What is there |
 |---|---|
-| `TFMT` | width, height and kind of pixel |
-| `TMAN` | for each copy: its full and its packed length |
+| `TFMT` | width and height (4 bytes each), 8 skipped bytes, kind of pixel (4) |
+| `TMAN` | the number of copies, then for each copy its full and its packed length, 4 bytes each |
 | `TDAT` | the pixels, from the smallest copy to the largest |
 
-If the two lengths are different, the copy is packed with zlib.
+If the two lengths are different, the copy is packed with zlib. The unpacked data then begins with 16 more bytes, which the reader skips. In a copy that isn't packed it skips nothing.
+
+The kinds of pixel that the reader can open are 0 (red, green), 1 and 20 (red, green, blue), 2 and 21 (with alpha), 13 and 22 (DXT1), 14 and 23 (DXT3), 15 and 24 (DXT5). The bottom row comes first.
 
 ## Open questions and notes
 
@@ -75,4 +77,4 @@ None recorded yet.
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Warhammer_40,000:_Dawn_of_War>
-- [Game Extractor: `Viewer_RGT_RELIC.java`](https://github.com/wattostudios/GameExtractor/blob/master/src/org/watto/ge/plugin/viewer/Viewer_RGT_RELIC.java)
+- [Game Extractor: `Viewer_RGT_RELIC.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_RGT_RELIC.java)

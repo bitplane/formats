@@ -70,9 +70,9 @@ None recorded yet.
 
 ## Technical specification
 
-From deark's source; its author says that it is not based on a specification. Numbers are little-endian, 2 bytes each unless noted. After the 9 bytes at the start come width, height, palette (0 or 1), bits per pixel, an unknown number and the number of table entries. A palette follows if there is one, 4 bytes for each colour. The table has a kind (2 bytes) and a place (4 bytes) for each entry: 1 is a picture, 3 a comment.
+From deark's source; its author says that it is not based on a specification. Numbers are little-endian, 2 bytes each unless noted. After the 9 bytes at the start come width, height, palette (0 or 1), bits per pixel, an unknown number and the number of table entries. A palette follows if there is one: 2 to the power of the bits per pixel colours, 4 bytes each: blue, green, red and one more. The table has a kind (2 bytes) and a place (4 bytes) for each entry: 1 is a picture, 3 a comment.
 
-A picture has its own width, height, bits per pixel (1, 4, 8 or 24) and palette. Its pixels are cut into blocks, and each block is packed with zlib by itself. Before each block stand its length and one more byte. Rows are filled up to 4 bytes.
+The place counts from the start of the file. A picture has its own width, height, bits per pixel (1, 4, 8 or 24) and palette (0 or 1; without one the palette at the start is used), 2 unknown bytes, the unpacked size of all pixels (4 bytes) and the largest unpacked size of a block (2 bytes). Then come its palette, if there is one, and the pixels. They are cut into blocks, and each block is packed with zlib by itself. Before each block stand its packed length (2 bytes) and one more byte, which the length doesn't count. The blocks are joined until the unpacked size is reached. Rows are filled up to 4 bytes, the top one is first, and with 24 bits a pixel is blue, green, red.
 
 ## Open questions and notes
 

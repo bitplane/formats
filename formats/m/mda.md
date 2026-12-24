@@ -67,7 +67,7 @@ None recorded yet.
 
 ## Technical specification
 
-Little-endian. The first 128 bytes are a "stamp" of text: `.MDA` or `.MDP`, `MicroDesignPCW`, the version, and the user's serial number. In a page, byte 34 gives the resolution (240 or 300 dots per inch) and byte 35 the paper size (A4 or A5, upright or sideways).
+Little-endian. The first 128 bytes are a "stamp" of text: `.MDA` or `.MDP`, `MicroDesignPCW`, the version, and the user's serial number. In a page, byte 34 gives the resolution (0 = 240, 1 = 360, 2 = 300 dots per inch) and byte 35 the paper size (0 = A5 upright, 1 = A5 sideways, 2 = A4 upright, 3 = A4 sideways, 4 and 5 = A5 upright and sideways in high resolution).
 
 | Offset | Size | Meaning |
 |---|---|---|
@@ -75,7 +75,9 @@ Little-endian. The first 128 bytes are a "stamp" of text: `.MDA` or `.MDP`, `Mic
 | 130 | 2 | width in bytes |
 | 132 | | rows of pixels, the leftmost in the highest bit; 1 is white |
 
-In the old kind, a `00` or `FF` byte is followed by a count, where 0 means 256. In the new kind, each row begins with a byte: 0 = one value for the whole row, 1 = run lengths, 2 = run lengths of the difference from the row above.
+The top row comes first. In the old kind, a `00` or `FF` byte is followed by a count of these bytes, itself included, where 0 means 256. Such a run can go on into the next rows.
+
+In the new kind, each row begins with a byte: 0 = one value for the whole row, 1 = run lengths, 2 = run lengths of the difference (XOR) from the row above. In the run lengths, a byte N from 0 to 127 is followed by N + 1 plain bytes. From 129 to 255 the next byte is repeated 257 − N times. The document says nothing about 128.
 
 ## Open questions and notes
 

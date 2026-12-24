@@ -86,7 +86,7 @@ None known.
 
 ## Technical specification
 
-For versions 1 and 2, low byte first. Each small picture has 96x72 pixels and starts with the date and time of the original, the packed length and its name. A byte below 236 is a pixel. Higher bytes start a run: the byte minus 233 is the count, and the next byte is the pixel. After 255, the count has a byte of its own. The 236 colours are fixed and not in the file. The bottom line comes first. From [deark: `modules/misc2.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c).
+For versions 1 and 2, low byte first. The `.dat` or `.tud` file has the number of pictures at 4 and the size of the file at 8, 4 bytes each. The first picture is at 16, and the others follow at once. Each has 96x72 pixels. It starts with 2 unknown bytes, the date and time of the original in the form of MS-DOS, the packed length (2 bytes each), 12 unknown bytes and its name, which ends with a zero. A byte below 236 is a pixel. Higher bytes start a run: the byte minus 233 is the count, and the next byte is the pixel. After 255 come the count, in a byte of its own, and the pixel. The 236 colours are fixed and not in the file; deark's source has them as `tppal`. The bottom line comes first. From [deark: `modules/misc2.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c).
 
 What the ArchiveTeam wiki says:
 

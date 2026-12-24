@@ -71,9 +71,21 @@ None recorded yet.
 
 From PNGCrushCS, whose source says that it follows the specification of DevIL 1.1.8. Numbers are little-endian.
 
-The header has the signature, the version, the number of pictures, the place of a list, and a fixed sentence. The list gives a name of up to 255 characters, a place and a length for each picture. Several pictures make an animation.
+| Offset | Size | Field |
+| ---: | ---: | --- |
+| 0 | 4 | `OIL`, 0 |
+| 4 | 4 | `71 3D 69 00` |
+| 8 | 2 | version, 1 |
+| 10 | 4 | number of pictures |
+| 14 | 4 | place of the list |
+| 18 | 4 | not used by PNGCrushCS |
+| 22 | 83 | "This is a graphics file based on the Open Image Library file format specification." and a zero |
 
-Each picture has its width, height and depth, the number of channels, the kind (palette, grey, BGR or BGRA), and the packing: 0 none, 1 runs, 2 LZO, 3 zlib.
+The list has 263 bytes for each picture: its name (255), its place (4) and its length (4). Several pictures make an animation.
+
+A picture starts with 25 bytes: width, height and depth (4 bytes each), number of channels, bytes per channel, kind (1 palette, 2 grey, 3 BGR, 4 BGRA) and packing (1 byte each), 5 bytes that PNGCrushCS doesn't use, and the length of the pixels (4). With kind 1 a palette follows: its length in bytes (4), then 4 bytes per colour: blue, green, red and one more. Then come the pixels.
+
+The packing is 0 none, 1 runs, 2 LZO or 3 zlib. In runs, as in [TGA](../t/tga.md), the lower 7 bits of a control byte plus 1 are a number of pixels. If the top bit is set, one pixel follows and is repeated that many times. If not, that many pixels follow.
 
 ## Open questions and notes
 

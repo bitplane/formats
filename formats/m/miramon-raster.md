@@ -67,7 +67,17 @@ None recorded yet.
 
 **The `.img` file** has nothing but the values, row by row. They can be bits, bytes, 16- or 32-bit whole numbers, or floating-point numbers of 32 or 64 bits. Every band has a file of its own.
 
-Packed files use run lengths within each row. A stronger kind also marks stretches that are not packed. A list at the end of the file can tell where every row begins.
+Packed files use run lengths within each row: a count of 1 byte, then the value, in as many bytes as the kind of numbers has. A stronger kind also marks stretches that are not packed. There the count is 0, and the next byte says how many plain values follow. A run never goes on into the next row. Single bits are never packed.
+
+A list at the end of the file can tell where every row begins:
+
+| Part | Size | Content |
+|---|---|---|
+| Start | 32 | `IMG 1.0` and a zero byte; the number 2; the size of an entry (1, 2, 4 or 8); 8 reserved bytes; 8 bytes for the place of another part, or 0 |
+| List | one entry for each row | place of the row, from the start of the file |
+| End | 32 | 16 zero bytes; `IMG 1.0` and a zero byte; the place of the start part, 8 bytes |
+
+The numbers 2 and the size of an entry have 4 bytes each.
 
 ## Open questions and notes
 
@@ -77,4 +87,5 @@ None recorded yet.
 
 - Date: no source
 - [gdal: `doc/source/drivers/raster/miramon.rst`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/miramon.rst)
+- [gdal: `frmts/miramon/miramon_band.cpp`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/frmts/miramon/miramon_band.cpp)
 - [MiraMon raster file format](https://www.miramon.cat/new_note/eng/notes/MiraMon_raster_file_format.pdf)

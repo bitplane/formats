@@ -69,7 +69,14 @@ None found yet.
 
 ## Technical specification
 
-From libbsb's description. First comes text, one item per line, with a name of three letters and a slash: `VER` is the version, `BSB` holds name, number and size (`RA=width,height`), `KNP` the scale and the map projection, `RGB` a colour with its number, `REF` points with known position, and `PLY` the edge of the map. After `1A 00` comes one byte with the bits per pixel, 1 to 7. Each row starts with its number, 7 bits per byte. Runs follow: the upper bits of a byte are the colour, the lower ones the length, and the top bit says that the length goes on in the next byte. A zero byte ends the row. A table with the place of each row ends the file.
+From libbsb's description. First comes text, one item per line, with a name of three letters and a slash: `VER` is the version, `BSB` holds name, number and size (`RA=width,height`), `KNP` the scale and the map projection, `RGB` a colour with its number, `REF` points with known position, and `PLY` the edge of the map. After `1A 00` comes one byte with the bits per pixel, 1 to 7.
+
+- **Number of the row:** counted from 1, with 7 bits per byte, the highest first. The top bit is set in every byte but the last.
+- **Runs:** in the first byte the top bit says that the length goes on in the next byte. Below it are the bits of the colour, as many as the bits per pixel, and the rest is the start of the length. Each further byte adds 7 bits at the lower end. The colour is repeated length + 1 times.
+- **End:** a zero byte ends the row. GDAL has seen rows that are one pixel short and fills them with 0.
+- **Table:** at the end of the file, the place of each row in 4 bytes, high byte first. The last 4 bytes of the file are the place of this table.
+
+In the older NO1 files, 9 has been added to every byte. Taking it off gives a normal file with `NOS/`.
 
 ## Open questions and notes
 

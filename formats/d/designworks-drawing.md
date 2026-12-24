@@ -34,8 +34,8 @@ Names other tools give it: `DesignWorks drawing`.
 
 | Version | Date | What changed | Source |
 |---|---|---|---|
-| 1.0 | copyright 1990 | the layout below | [DRAW.h](https://gitlab.com/amigasourcecodepreservation/designworks/-/blob/master/v1.0/iff/DRAW.h) |
-| 2.0 | after 1994 | a longer header file; differences not compared | [DRAW.h](https://gitlab.com/amigasourcecodepreservation/designworks/-/blob/master/v2.0_WIP/include/IFF/DRAW.h) |
+| 1.0 | copyright 1990 | the layout below | [DRAW.h](https://gitlab.com/amigasourcecodepreservation/designworks/-/blob/3e4e89efa618d53dad5d7a18ca328032be86cf9e/v1.0/iff/DRAW.h) |
+| 2.0 | after 1994 | a longer header file; differences not compared | [DRAW.h](https://gitlab.com/amigasourcecodepreservation/designworks/-/blob/3e4e89efa618d53dad5d7a18ca328032be86cf9e/v2.0_WIP/include/IFF/DRAW.h) |
 
 ## What opens it
 
@@ -50,7 +50,7 @@ No stand-alone reader was found.
 
 ## Documentation
 
-- [DRAW.h](https://gitlab.com/amigasourcecodepreservation/designworks/-/blob/master/v1.0/iff/DRAW.h): New Horizons' own definition of the format, free to use in any program
+- [DRAW.h](https://gitlab.com/amigasourcecodepreservation/designworks/-/blob/3e4e89efa618d53dad5d7a18ca328032be86cf9e/v1.0/iff/DRAW.h): New Horizons' own definition of the format, free to use in any program
 - [DesignWorks source and manuals](https://gitlab.com/amigasourcecodepreservation/designworks)
 
 ## Samples
@@ -84,7 +84,9 @@ Big-endian IFF. Chunks, from DRAW.h:
 | `STXT` | text with font, size, style, alignment and frame |
 | `BMAP` | bitmap of 16-bit pixels, plain or packed in runs of words |
 
-Colours have 4 bits each for red, green and blue. Positions are fixed-point numbers; polygon points are relative to the object's frame.
+`BMAP` starts with 36 bytes: flags (4 bytes), bitmap flags (2), unused (4), frame (left, top, right, bottom; 16), rotation in degrees clockwise (4), packing (1; 0 none, 1 runs), unused (1), width and height in pixels (2 each). Then come the pixels, row by row. In runs of words, a signed 16-bit number n of 0 or more is followed by n + 1 plain pixels. If n is negative, the next pixel is repeated 1 − n times. Each row is packed by itself ([Load.c](https://gitlab.com/amigasourcecodepreservation/designworks/-/blob/3e4e89efa618d53dad5d7a18ca328032be86cf9e/v1.0/src/Load.c)).
+
+Colours have 4 bits each for red, green and blue, in the lower 12 bits of the word. Positions are fixed-point numbers; polygon points are relative to the object's frame.
 
 ## Open questions and notes
 
@@ -93,6 +95,6 @@ GST's Designworks for Windows (1992) is another program. 1990 is the copyright y
 ## Sources
 
 - [dexvert: `src/format/image/designWorks.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/designWorks.js)
-- Date: copyright line in [DRAW.h](https://gitlab.com/amigasourcecodepreservation/designworks/-/blob/master/v1.0/iff/DRAW.h)
+- Date: copyright line in [DRAW.h](https://gitlab.com/amigasourcecodepreservation/designworks/-/blob/3e4e89efa618d53dad5d7a18ca328032be86cf9e/v1.0/iff/DRAW.h)
 - [Aminet: designworks_src.readme](https://aminet.net/gfx/edit/designworks_src.readme) (history)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (DesignWorks drawing)

@@ -83,7 +83,11 @@ Big-endian. A file is a row of blocks. Each has a name of four bytes (the first 
 | `RIF` | the user's settings for sharpness and colour |
 | `PAD` | zeros |
 
-At offset 16 of `PRD` are the bits stored and used per pixel, then `52` for plain pixels or `59` for packed ones.
+The length of a block doesn't count its name and length. So the pixels begin at the length of `MRM` plus 8.
+
+In the data of `PRD`, the version of the camera is at offset 0 (8 bytes). The height and width of the sensor are at 8 and 10, and those of the finished picture at 12 and 14, 2 bytes each. At offset 16 are the bits stored and used per pixel, 1 byte each, then `52` for plain pixels or `59` for packed ones (hexadecimal). At 22 the order of the colours is 1 for RG, GB and 4 for GB, RG (A200).
+
+Rows have the width of the sensor. In packed files two pixels `123` and `456` are stored as `12 34 56`.
 
 ## Open questions and notes
 

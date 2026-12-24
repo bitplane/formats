@@ -45,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [ExifTool: Rawzor.pm](https://github.com/exiftool/exiftool/blob/master/lib/Image/ExifTool/Rawzor.pm): the header and the packed facts
+- [ExifTool: Rawzor.pm](https://github.com/exiftool/exiftool/blob/e326221318b6a720bc2009e9594a32975968f3da/lib/Image/ExifTool/Rawzor.pm): the header and the packed facts
 - The makers gave away a [developer kit](http://web.archive.org/web/20091221140215/http://www.rawzor.com/developers/) for Windows, Mac OS X and Linux (archived page)
 
 ## Samples
@@ -85,7 +85,7 @@ None recorded yet.
 ## Sources
 
 - Date, from the copyright line of the [archived home page](https://web.archive.org/web/20091017072124/http://www.rawzor.com/)
-- <https://github.com/exiftool/exiftool/blob/master/lib/Image/ExifTool/Rawzor.pm>
+- <https://github.com/exiftool/exiftool/blob/e326221318b6a720bc2009e9594a32975968f3da/lib/Image/ExifTool/Rawzor.pm>
 - <https://en.wikipedia.org/wiki/Rawzor>
 - Checked against the [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Rawzor)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Rawzor compressed raw image)

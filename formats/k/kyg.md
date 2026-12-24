@@ -77,7 +77,12 @@ Numbers are little-endian:
 
 The author's source calls the header 128 bytes, but the compiler added gaps, so it is 132.
 
-A pixel has 5 bits each of green, red and blue, in that order, below one spare bit. Packed data mixes new pixels with copies from the line above, up to a few pixels to the side. Each can have a repeat count.
+A pixel has 5 bits each of green, red and blue, in that order, below one spare bit. In packed data a control byte has two halves:
+
+- **Lower 4 bits**: if they are not 0, first copy one pixel. The lowest 3 of them, called k, tell from where: width + 4 − k pixels back, so from the row above, between 4 pixels to the left (k = 0) and 3 to the right (k = 7). Before the start of the picture the value is 0. If the fourth bit is set, the pixel is used once. If not, the next byte says how often.
+- **Upper 4 bits**: the number of new pixels that follow. Each has 2 bytes. If the spare bit is set, it is used once. If not, the next byte says how often.
+
+Nothing is added to the counts. A control byte of 0 isn't expected.
 
 ## Open questions and notes
 

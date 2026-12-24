@@ -77,7 +77,28 @@ None recorded yet.
 
 Big-endian, going by libmwaw's reader, which was worked out by reverse engineering. A file is a chain of zones: the main picture, then floating layers and shapes. Each zone starts with a 64-byte header holding the size in pixels, flags, the position of the bitmap, the resolution in pixels per inch, the number of Huffman nodes, and the positions of its resources and of the next zone. If flag 2 is set, a 256-byte ordering table follows, then the Huffman tree.
 
-Each bitmap row starts with a type byte: 0 for Huffman-coded, 2 for a run-length scheme. A flag marks zones that are stored uncompressed.
+| Offset in the zone | Size | Meaning |
+|---|---|---|
+| 0 | 2 | 2 |
+| 2 | 2 | flags |
+| 4 | 2 | height |
+| 6 | 2 | width |
+| 8 | 2 | more flags: 1 not packed, 2 ordering table present |
+| 14 | 4 | position of the bitmap |
+| 30 | 2 | pixels per inch |
+| 34 | 2 | number of Huffman nodes |
+| 52 | 4 | position of the resources, or 0 |
+| 56 | 4 | position of the next zone, or 0 |
+
+All positions count from the start of the zone.
+
+**Not packed** (the reader goes by a node number of 0): 4 bytes for each pixel: opacity, red, green, blue.
+
+**Tree**: each node has 4 bytes, 2 for the branch of a 0 bit and 2 for that of a 1 bit. With the highest bit set, the low byte is a value. Otherwise the number is that of the next node, times 4. Node 0 is the root.
+
+**Packed rows** begin with 4 bytes: the kind (0 Huffman, 2 runs), the first value, and the size of the row with these 4 bytes. Then come the other 4 × width − 1 values. In a Huffman row the highest bit of a byte is read first. In a row of runs, a 0 byte is followed by a count and count + 1 plain values, and a 1 byte by a count and one value, repeated count + 1 times.
+
+The values are differences. Each is added to the sum of all values before it in the row, across all four planes, and the result is added to the same place in the row above, all modulo 256. The row above the first is zero. A finished row has four planes, each as long as the width: transparency, red, green and blue. In a packed row, transparency 0 means solid; libmwaw turns it round with 255 − value.
 
 What the ArchiveTeam wiki says:
 
@@ -100,7 +121,7 @@ None recorded yet.
 
 - Date: <https://en.wikipedia.org/wiki/Corel_Painter>; the ArchiveTeam wiki gives 1990
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Painter_RIFF), CC0
-- <https://raw.githubusercontent.com/deepin-community/libmwaw/master/src/lib/README>
+- <https://raw.githubusercontent.com/deepin-community/libmwaw/9a9790d3d7b5280de5fd03b4f31f7bdb1be3b3b9/src/lib/README>
 - [dexvert: `src/format/image/painterRIF.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/painterRIF.js)
-- <https://raw.githubusercontent.com/deepin-community/libmwaw/master/src/lib/CorelPainterParser.cxx>
+- <https://raw.githubusercontent.com/deepin-community/libmwaw/9a9790d3d7b5280de5fd03b4f31f7bdb1be3b3b9/src/lib/CorelPainterParser.cxx>
 - <https://en.wikipedia.org/wiki/Corel_Painter>

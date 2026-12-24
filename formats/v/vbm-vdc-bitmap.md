@@ -81,7 +81,7 @@ From the description by the format's author.
 
 - After the 4 bytes of signature and version come the width and height, 2 bytes each, high byte first.
 - In version 2 the pixels follow at once.
-- In version 3, byte 8 says whether the pixels are packed. Bytes 9 to 13 are five marker codes chosen for the file: for any run, for a run of zeros, for a run of `FF`, for two zeros and for two `FF`. The length of the comment is at 16, and the comment, in the Commodore's own character set, starts at 18.
+- In version 3, byte 8 says whether the pixels are packed. Bytes 9 to 13 are five marker codes chosen for the file: for any run, for a run of zeros, for a run of `FF`, for two zeros and for two `FF`. The first marker is followed by the byte to repeat and a count, the second and the third by a count alone, and the last two by nothing. Nothing is added to the count. All other bytes stand for themselves. The length of the comment, 2 bytes with the high byte first, is at 16, and the comment, in the Commodore's own character set, starts at 18.
 - Rows go from top to bottom, 8 pixels to a byte, the highest bit on the left.
 
 ## Open questions and notes

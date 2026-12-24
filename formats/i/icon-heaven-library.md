@@ -77,14 +77,14 @@ What the ArchiveTeam wiki says:
 
 #### File structure
 
-A FIM file consists of a 140-byte header, followed by a sequence of icon segments. The two-byte integer at offset 8 is the number of icons.
+A FIM file consists of a 140-byte header, followed by a sequence of icon segments. The two-byte integer at offset 8 is the number of icons. All numbers have the low byte first.
 
 An icon segment consists of:
 - ASCII "`ci`"
-- Compressed size
-- Original size
-- Unknown 2-byte field
-- Name length
+- Compressed size, 2 bytes
+- Original size, 2 bytes
+- Unknown 2-byte field. deark unpacks only icons where it is 1
+- Name length, 2 bytes
 - Name
 - Compressed data
 
@@ -94,17 +94,37 @@ An icon decompresses to a complete file, in [OS/2 Icon](../o/os-2-icon.md) or [B
 
 The compression scheme is a kind of [LZW](https://fileformats.archiveteam.org/wiki/LZW). Technical information follows. 
 
-All codes are 9 bits, msb-first. The code table is cleared after every 256 nonspecial codes. The only known special codes are if the very first code is 510 or 511.
+All codes are 9 bits, msb-first. Codes 0 to 255 are single bytes and 256 is the first free one. There are no codes for clearing or for the end: the original size tells when to stop. The code table is cleared after every 256 nonspecial codes. The only known special codes are if the very first code is 510 or 511.
 
-Special code 510 decodes to a particular 88-byte sequence that is common in files whose decompressed size is 3498 bytes. 
+Special code 510 decodes to a particular 88-byte sequence that is common in files whose decompressed size is 3498 bytes:
 
-Special code 511 decodes to a particular 75-byte sequence that is common in files whose decompressed size is 888 bytes.
+```
+42 41 28 00 00 00 78 00 00 00 00 00 00 00 43 49
+1a 00 00 00 10 00 10 00 da 01 00 00 0c 00 00 00
+20 00 40 00 01 00 01 00 00 00 00 ff ff ff 43 49
+1a 00 00 00 10 00 10 00 da 02 00 00 0c 00 00 00
+20 00 20 00 01 00 04 00 00 00 00 3f 3f 3f 80 80
+80 c0 c0 c0 ff ff ff 00
+```
+
+
+Special code 511 decodes to a particular 75-byte sequence that is common in files whose decompressed size is 888 bytes:
+
+```
+42 41 28 00 00 00 00 00 00 00 00 00 00 00 43 49
+1a 00 00 00 00 00 00 00 78 00 00 00 0c 00 00 00
+20 00 40 00 01 00 01 00 00 00 00 ff ff ff 43 49
+1a 00 00 00 00 00 00 00 78 01 00 00 0c 00 00 00
+20 00 20 00 01 00 04 00 00 00 00
+```
 
 ## Open questions and notes
 
 None recorded yet.
 
 ## Sources
+
+- [deark: `src/fmtutil-lzw.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/src/fmtutil-lzw.c) and [`modules/misc3.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc3.c)
 
 - Date: <http://fileformats.archiveteam.org/wiki/Icon_Heaven_library>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Icon_Heaven_library), CC0

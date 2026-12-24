@@ -59,7 +59,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Grand Theft Wiki: texture archive](https://www.grandtheftwiki.com/Texture_archive), an overview without a layout
-- [SparkIV: source of the texture reader](https://github.com/ahmed605/SparkIV/blob/master/SRC/RageLib/Textures/Resource/TextureInfo.cs), for `.wtd`
+- [SparkIV: source of the texture reader](https://github.com/ahmed605/SparkIV/blob/1d06c6dd4b54ac321f0fa9f8a7151b7d1ce599d5/SRC/RageLib/Textures/Resource/TextureInfo.cs), for `.wtd`
 - [rage-rpf: ytd.rs](https://docs.rs/crate/rage-rpf/0.5.1/source/src/ytd.rs), for `.ytd`
 
 ## Samples
@@ -86,7 +86,7 @@ A file is a short header and then packed data. Unpacked, the data has two parts.
 | 0 | `RSC`, 5 | `RSC7` |
 | 4 | 8, the kind of file | a version, not used by the reader |
 | 8 | sizes of both parts, as bit fields | size of the first part, as bit fields |
-| 12 | the packed data, which begins `78 DA` (zlib) | size of the second part |
+| 12 | the packed data, which begins `78 DA` (zlib) | size of the second part, as bit fields |
 | 16 | | the packed data (deflate) |
 
 The first part begins with the dictionary, and each texture has a record:
@@ -103,6 +103,15 @@ The first part begins with the dictionary, and each texture has a record:
 | number of sizes | 39 | 93 |
 | pointer to the pixels | 72 | 112 |
 
+In `.ytd` the number of textures is at 56. For `.wtd`, SparkIV takes the number of hashes for it. The hashes have 4 bytes each. The list of textures is a list of pointers, with 4 bytes in `.wtd` and 8 in `.ytd`.
+
+The sizes of the parts, from the bit fields:
+
+- `.wtd`: the first part has (bits 0 to 10) shifted left by (bits 11 to 14) + 8. The second has (bits 15 to 25) shifted left by (bits 26 to 29) + 8.
+- `.ytd`: both numbers are read alike. The unit is 512 shifted left by bits 0 to 3. The size in units is bit 27 + 2 × bit 26 + 4 × bit 25 + 8 × bit 24 + 16 × (bits 17 to 23) + 32 × (bits 11 to 16) + 64 × (bits 7 to 10) + 128 × (bits 5 and 6) + 256 × bit 4.
+
+"Bytes in a row" times the height is the size of the full picture, also for the packed formats. Each smaller size has a quarter of the one before.
+
 The pixel format is a code of Direct3D, such as `DXT1`, `DXT3`, `DXT5`, 21 for 32-bit colour or 50 for grey. `.ytd` also has `ATI1`, `ATI2` and `BC7`. The smaller sizes follow the full picture.
 
 ## Open questions and notes
@@ -115,5 +124,5 @@ The files for the consoles are not covered by these readers, except that SparkIV
 - <https://www.grandtheftwiki.com/Texture_archive>
 - <https://docs.rs/crate/rage-rpf/0.5.1/source/src/ytd.rs>
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `Grand Theft Auto 5 Texture Dictionary` (23 files)
-- <https://github.com/ahmed605/SparkIV/blob/master/SRC/RageLib/Textures/Resource/TextureInfo.cs> and [Header.cs](https://github.com/ahmed605/SparkIV/blob/master/SRC/RageLib/Textures/Resource/Header.cs)
-- [SparkIV: ResourceHeader.cs](https://github.com/ahmed605/SparkIV/blob/master/SRC/RageLib/Common/Resources/ResourceHeader.cs)
+- <https://github.com/ahmed605/SparkIV/blob/1d06c6dd4b54ac321f0fa9f8a7151b7d1ce599d5/SRC/RageLib/Textures/Resource/TextureInfo.cs> and [Header.cs](https://github.com/ahmed605/SparkIV/blob/1d06c6dd4b54ac321f0fa9f8a7151b7d1ce599d5/SRC/RageLib/Textures/Resource/Header.cs)
+- [SparkIV: ResourceHeader.cs](https://github.com/ahmed605/SparkIV/blob/1d06c6dd4b54ac321f0fa9f8a7151b7d1ce599d5/SRC/RageLib/Common/Resources/ResourceHeader.cs)

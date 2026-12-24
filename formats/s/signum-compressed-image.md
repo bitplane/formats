@@ -48,7 +48,7 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-- [The Signum! image format (IMC)](https://github.com/Xiphoseer/sdo-tool/blob/main/docs/formats/bimc.md), worked out by the sdo-tool project
+- [The Signum! image format (IMC)](https://github.com/Xiphoseer/sdo-tool/blob/47826eb3ee9c99182f249431654131b37d0988c5/docs/formats/bimc.md), worked out by the sdo-tool project
 
 ## Samples
 
@@ -64,7 +64,31 @@ None recorded yet.
 
 ## Technical specification
 
-Black and white, 1 for black. The header has the packed size, the width and height, the number of blocks and the lengths of two data streams. The picture is cut into blocks of 16x16 pixels. A stream of bits says which blocks are empty and how each other one is stored. A stream of bytes holds the pixels. Some blocks store only the difference from the rows above. A last step can mix a pattern into the whole picture.
+Black and white, 1 for black. Numbers have the high byte first.
+
+| Offset | Size | Field |
+| ---: | ---: | --- |
+| 0 | 8 | `bimc0002` |
+| 8 | 4 | packed size, without the signature |
+| 12 | 2 + 2 | width, height |
+| 16 | 2 + 2 | blocks across, blocks down |
+| 20 | 4 | length of the stream of bits, in bytes |
+| 24 | 4 | length of the stream of bytes |
+| 28 | 2 | pattern for the last step |
+| 30 | 10 | not known |
+| 40 | | the stream of bits, then the stream of bytes |
+
+The picture is cut into blocks of 16 × 16 pixels, from left to right and top to bottom. Bits are read from the highest down.
+
+1. For each row of blocks, one bit: 0 means the whole row is empty.
+2. If it is 1, one bit for each block in the row: 0 means the block is empty.
+3. For each block that isn't empty, 2 bits with its kind, 0 to 3.
+
+**Kind 3:** 32 plain bytes, two for each row of the block.
+
+**Kinds 0 to 2:** four more bits say which quarters of 8 × 8 pixels are stored: top left, top right, bottom left, bottom right. The others are 0. A stored quarter begins with a byte, whose bits tell from the highest down which of its 8 rows are not 0. One byte follows for each of these rows. In kind 1 every row of the block, from the second on, is then combined (XOR) with the finished row above it. In kind 2 it is the row two above, from the third row on.
+
+At the end every byte of the picture is combined (XOR) with the pattern: the even rows, counted from 0, with its first byte and the odd ones with the second.
 
 ## Open questions and notes
 

@@ -75,7 +75,26 @@ None recorded yet.
 
 Version 1, from the Encyclopedia of Graphics File Formats.
 
-- The header holds the file type, the byte order (byte 4), a comment of 512 bytes, the size, the number of pictures and bands, the kind of number, the packing, the colour map and the colour model.
+- The header holds the file type (byte 1), the byte order (byte 4), a comment of 512 bytes at offset 8, and then numbers of 4 bytes:
+
+| Offset | Field |
+| ---: | --- |
+| 520, 524 | width, height |
+| 528 | width of a part of the picture |
+| 532, 536 | position |
+| 540, 544 | size of a pixel (floating-point) |
+| 548, 552 | how places of pixels are given: 1 for a normal picture; number of dimensions |
+| 556, 560 | number of pictures, number of bands |
+| 564 | kind of number: 0 bits, 1 one byte, 2 two bytes, 4 four bytes, 5 floating-point with 4 bytes, 9 with 8 bytes |
+| 568 | packing, 0 for none |
+| 572 | use of the colour map: 0 none, 1 one for each band, 3 shared |
+| 576 | kind of number in the map: 0 none, 1, 2 and 4 bytes, 5 floating-point, 7 with 8 bytes |
+| 580, 584, 588 | map: values per entry, number of entries, number of maps |
+| 592, 596 | map in use, maps per cycle |
+| 600 | colour model |
+
+- ImageMagick takes the low byte first if byte 4 is 4 or 8, and the high byte first otherwise.
+- The bands are stored one after the other, each a whole picture. The map is stored the same way: all red values, then green, then blue. With bits, the lowest bit is the left pixel, a row is filled up to a whole byte, and ImageMagick shows 1 as black.
 - The kind of number can be single bits, 8, 16 or 32 bits, or floating-point, also as complex numbers.
 - The format names five ways of packing. Khoros 1.0 itself supported only one of them, ALZ, and unpacked data.
 - The book puts the colour map after the picture. ImageMagick reads the map first.

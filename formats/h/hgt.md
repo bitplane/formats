@@ -70,7 +70,7 @@ What the ArchiveTeam wiki says:
 
 Each file consists of a sequence of 16-bit signed values stored in big-endian [byte order](https://fileformats.archiveteam.org/wiki/Endianness), arranged in row major order, meaning that the samples for each row are stored consecutively. The total number of values depends on the dimensions of the dataset held by each file. For 1 arc-second resolution data, each file will contain 3601 * 3601 values; for 3 arc-second resolution data, each file will contain 1201 * 1201 values.
 
-Each value corresponds to the elevation measured in meters referenced to the WGS84 geoid.
+Each value corresponds to the elevation measured in meters referenced to the WGS84 geoid. A value of −32768 means that no height is known. GDAL also reads files of 1801 values by 3601 rows, and of 7201 by 7201.
 
 The order of rows runs from north to south and the order of values in each row runs from west to east. This means that the first value in the last row in each file corresponds to the position specified by the name of the file. Each tile described by the data overlaps adjacent tiles to the north and south by a single row in each direction, and to the west and east by a single column in each direction. In other words, the first row of values in a file is the same as the last row of values in the file that describes the tile immediately to the north of it. Similarly, the last column of values will be the same as the first column of values in the file that describes the tile immediately to the east of it.
 

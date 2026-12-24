@@ -61,7 +61,8 @@ None recorded yet.
 Everything outside the pixels is plain ILBM. From RECOIL's decoder:
 
 - Each pixel's palette colour is reduced to four on/off signals (the lowest blue bit and the top red, blue and green bits).
-- Two pixels next to each other make one 8-bit sample. Samples 64 to 224 cover black to white.
+- In a pixel's value the lowest blue bit has the weight 64, the top red bit 16, the top blue bit 4 and the top green bit 1.
+- Two pixels next to each other make one 8-bit sample: twice the value of the left one plus that of the right one. In even rows the pairs start at the first pixel, in odd rows at the second. If the picture is interlaced, the rows count in pairs. Samples 64 to 224 cover black to white.
 - Brightness is the average of neighbouring samples; colour is the difference between them, with its sign alternating along the line.
 - The signature line or lines are not part of the picture.
 

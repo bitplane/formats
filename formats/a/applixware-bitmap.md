@@ -69,6 +69,11 @@ None recorded yet.
 
 From Applix's description of its drawing format, which defines pictures for all of its files. A picture is text. It has a width, height and depth: 1 bit per pixel, or 8 bits with a table of colours. Each row is a line of characters that ends with a full stop, and rows can be cut short, with zeros assumed for the rest. Bytes are written as pairs of hexadecimal digits, or six bits to a character using `0` to `o`. They may first be packed by run-length or LZW coding.
 
+- `0` to `o` are the 64 characters from code 48 to 111. Of the 6 bits, the highest come first.
+- Spaces and line ends inside the rows are skipped. The left pixel is in the highest bit, and the top row comes first.
+- Run lengths: a byte N below 128 is followed by N + 1 plain bytes. A higher one is a negative number N, and the next byte is repeated 1 − N times.
+- A row has an even number of bytes. How the LZW codes are written is not said.
+
 The header of `.im` files themselves was not found described.
 
 ## Open questions and notes

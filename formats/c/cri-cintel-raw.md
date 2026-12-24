@@ -59,7 +59,20 @@ None recorded yet.
 
 ## Technical specification
 
-From ffmpeg's source. Each part has a number and a length, 4 bytes each, with the low byte first. Part 100 has the width, the height and the kind of pixels; part 102 has the name `cintel_craw`; part 103 has the pixels. Parts 105 and 106 say if the picture is mirrored, 107 has the speed of the film, and 119 the lengths of four tiles for a packed picture. Pixels have 10, 12 or 16 bits, one colour each, in the pattern of the sensor. The tiles of a packed picture are JPEG pictures.
+From ffmpeg's source. Each part has a number and a length, 4 bytes each, with the low byte first. The length doesn't count these 8 bytes. Part 100 has the width, the height, the kind of pixels and the number 1, 4 bytes each; part 102 has the name `cintel_craw` if the picture is packed; part 103 has the pixels. Parts 105 and 106 say if the picture is mirrored, 107 has the speed of the film, and 119 the lengths of four tiles for a packed picture, 8 bytes each.
+
+Pixels have one colour each, in the pattern of the sensor:
+
+| Kind | First two rows of the pattern |
+| --- | --- |
+| 76, 88 | BG, GR |
+| 77, 89 | GB, RG |
+| 78, 90 | RG, GB |
+| 45, 79, 91 | GR, BG |
+
+- **76 to 79** have 12 bits and **88 to 91** have 16, with the highest bit first and no space between rows.
+- **45** is called 10 bits, but ffmpeg takes 9 pixels of 12 bits from every 16 bytes. These are four numbers of 4 bytes, low byte first. Each has three fields of 10 bits, beginning at bits 0, 10 and 20, of which the lowest 9 bits are used. The twelve pieces, lowest first, make 108 bits: 9 pixels, each with its lowest bits first.
+- **A packed picture** has four tiles one after the other, each a JPEG picture with one 16-bit value per pixel, half as wide and half as high as the whole. A tile is a strip of the full height and a quarter of the width, from left to right. Each of its rows holds two rows of the strip: the left half is the upper one, the right half the one below.
 
 ## Open questions and notes
 

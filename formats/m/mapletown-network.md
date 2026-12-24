@@ -71,9 +71,33 @@ None recorded yet.
 
 From RECOIL's source.
 
-**ML1** is a stream of bits: the four bytes above, position and size, then a mode, the palette and the pixels. Colours come from a set of 729 (nine steps for each of red, green and blue). The pixels are stored as chains, as in [PIC](../p/pic-yanagisawa.md) pictures: how far to the next colour change, the new colour, and how that edge runs down through the rows below.
+Colours come from a set of 729: the number is 81 × red + 9 × green + blue, each from 0 to 8, where 8 is the brightest.
 
-**NL3** has 64 colours of two bytes, then 160×100 pixels as run lengths, stored column by column.
+**ML1** is a stream of bits, highest first. Numbers have the high bit first.
+
+| Offset | Size | Field |
+| ---: | ---: | --- |
+| 0 | 4 | `100`, `1A` |
+| 4 | 6 | skipped |
+| 10 | 8 | left, top, right and bottom, 2 bytes each; the last column and row are part of the picture, so the width is right − left + 1 |
+| 18 | 78 | skipped |
+| 96 | | from here on, bits |
+
+- **Mode**: 2 bits. Modes 1 and 2 are followed by 7 bits with the number of the last colour. In mode 0 it is 127.
+- **Colours**: one for each number from 0 to the last. In modes 1 and 2 an entry starts with 7 bits, then come 10 bits for the colour. In mode 1 the 7 bits are the number that the colour gets. In mode 2 RECOIL ignores them and numbers the colours in order.
+- **Lengths**: n bits of 1 and a 0, then a number v of n + 1 bits. The length is v + 2^(n+1) − 1, so at least 1.
+
+The pixels are stored as chains, as in [PIC](../p/pic-yanagisawa.md) pictures. At the first pixel, and then at each colour change, there is:
+
+1. a length: the distance to the next change, counted in pixels from this one, row by row
+2. the new colour: 7 bits, or in mode 2 a length minus 1
+3. a bit: 1 if the edge runs on through the rows below. Then for every row: `0` straight down, `100` one to the right, `101` one to the left, `1110` two to the right, `1111` two to the left, `110` end. The pixel reached gets the colour.
+
+Pixels between two changes take the colour of the pixel before them. Where a chain from above has left a colour, that colour takes over. After the last pixel comes one more length: the number of pixels plus 1.
+
+**MX1** starts each picture after a line that begins with `@@@ ` and ends with `lines) @@@`. The ML1 data follows as text with 7 bits per character, highest first. The values 0 to 127 are the characters from `!` to `~` without `"`, `'`, `,`, `@`, `\` and `` ` ``, then the bytes A1 to C8. Line ends and spaces are skipped. The bytes from A0 up can also be written as half-width katakana in UTF-8. RECOIL joins 4 or 16 pictures of the same size to a square, and puts others below each other.
+
+**NL3** is text too. The characters `20` to `7E` stand for 0 to 94, and A0 to DF for 95 to 158. RECOIL also takes FD as 159 and FE as 160, but says this wasn't tested. Line ends are skipped, spaces are not. First come 64 colours of two characters, the first plus 128 times the second. Then come 160×100 pixels, column by column, each column from top to bottom. A value below 64 is one pixel. A value from 64 to 127 is a run: the colour is the value minus 64, and the next value plus 2 is the count.
 
 ## Open questions and notes
 

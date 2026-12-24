@@ -63,18 +63,23 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Technical specification
 
-From OptImage's document. Numbers are big-endian. The parts come in this order: `IHDR` (header), `IPAR` (optional details), `PLTE` (palette), `YUVS` (optional start values) and `IDAT` (the picture). The header has the width, the bytes per line, the height, the way of coding and the bits per pixel, 2 bytes each. The palette part has the first number, the count, then the colours with 3 bytes each.
+From OptImage's document. Numbers are big-endian. The parts come in this order: `IHDR` (header), `IPAR` (optional details), `PLTE` (palette), `YUVS` (optional start values) and `IDAT` (the picture). The header has the width, the bytes per line, the height, the way of coding and the bits per pixel, 2 bytes each. The palette part has the first number and the count, 2 bytes each, then the colours with 3 bytes each.
 
 | Code | Pixels |
 |---|---|
 | 1 | red, green, blue; 24 bits |
-| 2 | 15 bits; the upper and lower halves are stored apart |
+| 2 | 15 bits; first the upper bytes of all pixels, then all lower bytes, each with its own rows of "bytes per line" |
 | 3 | DYUV: differences from the pixel before |
 | 4 to 7 | palette with 8, 7, 4 or 3 bits |
 | 8, 9 | palette with 7 or 3 bits, packed as runs |
 | 10 | only a palette |
 
-For code 3 the header also gives the start value of the lines, or says that each line has its own.
+Except for code 1, rows are filled up to a multiple of 4 bytes. For code 3 the header has at byte 10 a 0 if all lines have one start value, which follows as Y, U and V, and a 1 if each line has its own. Those are in `YUVS`, 3 bytes for each line.
+
+The document leaves the coding of the pixels to the CD-i standard, the "Green Book". It is as follows in deark:
+
+- **DYUV**: two bytes for two pixels. The first has U in the upper 4 bits and the Y of the left pixel in the lower. The second has V and the Y of the right pixel. Each number picks a step from 0, 1, 4, 9, 16, 27, 44, 79, 128, 177, 212, 229, 240, 247, 252, 255, and the step is added to the last value, modulo 256. The first pixel already adds its step to the start value. Red is Y + 1.371 × (V − 128) and blue is Y + 1.733 × (U − 128).
+- **Runs of 7 bits**: a byte below 128 is one pixel. In other bytes the lower 7 bits are the colour, and the next byte is the count, with nothing added. A count of 0 fills the rest of the row, and every row ends this way. deark doesn't read the runs of 3 bits.
 
 ## Open questions and notes
 

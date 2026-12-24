@@ -79,6 +79,24 @@ Independent of the container format, there are at least six different image form
 
 Internally, packed screen format is very similar to [AMOS Picture Bank](../a/amos-picture-bank.md), just with different rules for how many planes there can be, etc. The compression is a kind of [RLE](https://fileformats.archiveteam.org/wiki/Run-length_encoding), applied twice.
 
+The header in deark's source, big-endian, 2 bytes each if nothing else is said:
+
+| Offset | Meaning |
+|---|---|
+| 0 | `06 07 19 63` |
+| 4 | resolution code |
+| 10 | width in units of 16 pixels |
+| 12 | height in slices |
+| 16 | rows in a slice |
+| 20 | place of the bit list R, 4 bytes |
+| 24 | place of the bit list P, 4 bytes |
+| 38 | 16 colours of the Atari ST |
+| 70 | picture bytes |
+
+All places count from byte 0 of this header. To unpack, take the first byte of the picture and the first of R. For each byte of the output, take a bit of R, highest first. If it is 1, take the next picture byte. Then write the current picture byte. Before each 8 bits of R, take a bit of P. If it is 1, take the next byte of R; if not, use the last 8 bits of R again. So the very first byte of the picture or of R is skipped if the first bit is a 1.
+
+The output has one plane after the other, the lowest bit first. In a plane come the slices from top to bottom. In a slice the bytes run down a column of 8 pixels, and the columns go from left to right.
+
 ### Formats
 
 | Format | Res. code | Planes | Colors | Remarks |
@@ -97,6 +115,8 @@ The "resolution code", which implies the number of planes, is stored in the file
 None recorded yet.
 
 ## Sources
+
+- [deark: `modules/mbk.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/mbk.c) and [`src/fmtutil-rle.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/src/fmtutil-rle.c)
 
 - Date: <https://en.wikipedia.org/wiki/STOS_BASIC>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/STOS_packed_screen), CC0

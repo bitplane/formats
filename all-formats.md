@@ -1,6 +1,6 @@
 # All formats
 
-2883 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+2882 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -607,7 +607,6 @@
 | ~1990 | [Monu-CAD](formats/m/monu-cad.md) | mcd mcc mtn fnt | vector | nothing found |
 | ~1990 | [Motif UIL icon](formats/m/motif-uil-icon.md) | uil | icon or cursor | nothing found |
 | ?1990 | [NAS](formats/n/nas.md) | nas | raster | nothing found |
-| ~1990 | [NEC PC-98 ARTV](formats/n/nec-pc-98-artv.md) | arv | raster | open tool |
 | ~1990 | [NEC PC-98 EBD](formats/n/nec-pc-98-ebd.md) | ebd | raster | open tool |
 | 1990 | [netCDF](formats/n/netcdf.md) | nc cdf | scientific or geospatial | open tool |
 | 1990 | [NIST IHead](formats/n/nist-ihead.md) | pct | raster | open tool |
@@ -3030,6 +3029,7 @@
 - ART: see [Bernina ART and ARX embroidery](formats/b/bernina-art-embroidery.md)
 - ART (Build): see [ART (Duke Nukem 3D)](formats/a/art-duke-nukem-3d.md)
 - ART42: see [Bernina ART and ARX embroidery](formats/b/bernina-art-embroidery.md)
+- ARTV: see [ArtMaster88](formats/a/artmaster88.md)
 - ARX: see [Bernina ART and ARX embroidery](formats/b/bernina-art-embroidery.md)
 - ASCII font format: see [GRX font](formats/g/grx-font.md)
 - ASD: see [Melco Auto Send Design (ASD)](formats/m/melco-asd-embroidery.md)

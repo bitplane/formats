@@ -65,11 +65,20 @@ From RECOIL's source.
 
 | Offset | Size | Meaning |
 |---|---|---|
-| 0 | 1 | screen mode: 0 = screen 5, 1 = 6, 2 = 7, 3 = 8, 4 = 10, 5 = 12, 9 = 3. 16 and up are interlaced |
+| 0 | 1 | screen mode: 0 = screen 5, 1 = 6, 2 = 7, 3 = 8, 4 = 10, 5 = 12, 8 = 2, 9 = 3. 16 to 21 are 0 to 5 interlaced: two pictures, one after the other |
+| 1 | 1 | not used by RECOIL |
 | 2 | 32 | 16 colours; left out in modes 3 and 5 |
 | 34, or 2 | | packed pixels |
 
-The packing is a kind of LZW. A 0 bit is followed by the number of an earlier piece of the picture, which is repeated with one byte more. A 1 bit is followed by a plain byte. The numbers start with 2 bits and grow.
+The packing is a kind of LZW. Bits are read from the highest down.
+
+- Every step gets a number, counted from 0. For each one the reader keeps the place where its output starts.
+- A 1 bit is followed by a plain byte (8 bits).
+- A 0 bit is followed by the number of an earlier step. Its output is repeated, together with one more byte: the first one of the step after it. If that byte is only just being written, it is the first byte of the copy.
+- The number has 2 bits at first. It gets one bit more as soon as the count of steps, the present one included, reaches 4, 8, 16 and so on.
+- If the number is that of the present step, there is no output. All numbers are forgotten, the next step is 0 again, and numbers have 2 bits.
+
+The unpacked size is 27,136 bytes for screens 5 and 6, 54,272 for 7, 8, 10 and 12, 14,336 for 2 and 1,536 for 3, and twice as much if interlaced. After the picture come a 0 bit and a number above the count of steps.
 
 ## Open questions and notes
 

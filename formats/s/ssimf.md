@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [README with the layout](https://github.com/ahmadathania/ssimf-imgformats) and [ssimf.c](https://github.com/ahmadathania/ssimf-imgformats/blob/main/ssimf.c), which is the reference
+- [README with the layout](https://github.com/ahmadathania/ssimf-imgformats) and [ssimf.c](https://github.com/ahmadathania/ssimf-imgformats/blob/4e28fdfaebe3db9de9a103a0729e9069cf24bf46/ssimf.c), which is the reference
 
 ## Samples
 
@@ -67,7 +67,7 @@ Numbers have the high byte first. After `SSIMF` and the version come width (32 b
 | `STRP` | required: rows in a strip, then the packed size of each strip |
 | `DATA` | required, last: the strips |
 
-For each pixel the packer asks four questions in turn: does a copy of earlier pixels start here, is it the same as a neighbour, is it one of the last 32 new colours, and if not, which colour is it. The answers go through a range coder.
+For each pixel the packer asks four questions in turn: does a copy of earlier pixels start here, is it the same as a neighbour, is it one of the last 32 new colours, and if not, which colour is it. The neighbours are tried in the order left, above, above right, above left. The answers go through a range coder. Its chances depend on the pixels around and are learned on the way. These rules are only in the source, `ssimf.c`, and too long to give here.
 
 ## Open questions and notes
 
@@ -76,4 +76,4 @@ None recorded yet.
 ## Sources
 
 - Date: <https://www.iana.org/assignments/media-types/image/vnd.imgformats.ssimf> (registered on 4 November 2026)
-- <https://github.com/ahmadathania/ssimf-imgformats/blob/main/ssimf.c>
+- <https://github.com/ahmadathania/ssimf-imgformats/blob/4e28fdfaebe3db9de9a103a0729e9069cf24bf46/ssimf.c>

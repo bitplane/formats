@@ -64,9 +64,9 @@ None recorded yet.
 
 From RECOIL's source. The unpacked data has 10,001 bytes, the same as a KoalaPainter picture without its load address: 160 × 200 pixels with 16 colours.
 
-- Oldest: the data starts at offset 2. `FF` starts a run of up to 256 equal bytes, `FE` a longer stretch of plain bytes.
-- Second: the mark is at offset 8 and the data starts at 10. After a mark come the length and the value.
-- 5.00: the marks are at offsets 10 and 11 and the data starts at 12. The second mark has a length of 2 bytes.
+- Oldest: the data starts at offset 2. `FF` is followed by a count (1 byte, 0 means 256) and the byte to repeat. `FE` is followed by a count of 2 bytes, low byte first, and that many plain bytes. RECOIL accepts nothing else.
+- Second: the mark is at offset 8 and the data starts at 10. After a mark come the count (1 byte, 0 means 256) and the value. All other bytes stand for themselves.
+- 5.00: the marks are at offsets 10 and 11 and the data starts at 12. Both are followed by a count and the value to repeat. The first has a count of 1 byte (0 means 256), the second one of 2 bytes, low byte first. All other bytes stand for themselves.
 
 ## Open questions and notes
 

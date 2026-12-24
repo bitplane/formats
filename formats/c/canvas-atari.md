@@ -68,9 +68,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Technical specification
 
-From the manual and RECOIL's source. A `.cpt` file starts with 16 colours (2 bytes each) and the screen mode (2 bytes): 0 has 16 colours, 1 has 4, 2 has 2. The packed screen follows. It is made of groups of 16 pixels, which take 8, 4 or 2 bytes. First come runs: a count, the place of the first group, and its data. A count of −1 ends the list. The groups that are still missing follow one after the other.
+From the manual and RECOIL's source. A `.cpt` file starts with 16 colours (2 bytes each) and the screen mode (2 bytes): 0 has 16 colours, 1 has 4, 2 has 2. The packed screen follows. It is made of groups of 16 pixels, which take 8, 4 or 2 bytes. Numbers have the high byte first. First come runs: a count (2 bytes), the place of the first group (2 bytes, counted in groups), and the data of one group, which is used count + 1 times. A count of −1 ends the list. This last entry has the full size as well, with a place and data that mean nothing. The groups that are still missing follow one after the other.
 
-The `.hbl` file starts with a table of 50 numbers, one for every four lines, that tells where new colours start.
+The `.hbl` file starts with a table of 50 numbers of 2 bytes, one for every four lines. `FFFF` means no new colours. For every other entry there is a set of 16 colours, 3 bytes each (red, green, blue, 3 bits used). The sets begin at offset 896 and stand in reverse order: the one for the top of the screen is the last.
 
 ## Open questions and notes
 

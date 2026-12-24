@@ -115,6 +115,27 @@ Low byte first. In the old kind, runs start with a 16-bit number. Below 32768, t
 
 What the ArchiveTeam wiki says:
 
+The header of the old kind: a zero at 6, the screen mode at 7 (3 text, 4 four colours, 6 two colours), the bytes in a row at 11, the height at 13 and the size of the packed data at 15, 2 bytes each. The packed data starts at 17. The left pixel is in the highest bits. A text screen has 80 × 25 characters: all letters, the zero, and then all colours, with the background in the upper 4 bits.
+
+In the new kind the width is at 5 and the height at 7. What most of the first 2048 bytes mean is not known. deark reads it like this and calls its support "highly experimental":
+
+| Kind | Palette | Packed pixels from |
+|---|---|---|
+| 4 colours | background at 14 | 2048 |
+| 16 colours | EGA numbers from 0 to 63 at 13 to 28 | 2048 |
+| 320 × 200, 256 colours | at 128: 256 red, 256 green and 256 blue values from 0 to 63 | 1856 |
+| 640 × 480, 256 colours | the same | 2816 |
+
+| Code | Meaning |
+|---|---|
+| 00 | all the rest of the file is plain |
+| 01 to 7F | so many plain bytes follow |
+| 81 to FF | the next byte is repeated (code − 80) times |
+
+The codes are hexadecimal. In the last kind some of them differ: 7F has a 2-byte count of plain bytes, FD a 2-byte and FE a 1-byte count of bytes to copy from the row above, and FF a 2-byte count and a byte to repeat.
+
+Pictures with 4 or 16 colours are stored plane by plane, the lowest bit first. In a plane the bytes run down a column of 8 pixels, and the columns go from left to right. The numbers of the pixels don't fit the order of the palette. deark uses a table for each case that it found by trying.
+
 ### Format details
 
 Whether there's any important distinction between PIC and CAP isn't clear, but there are definitely two distinct PIC/CAP file formats: An "old" format that starts with "`EP_CAP`", and a "new" format that has byte `0xc1` at offset 2.

@@ -64,7 +64,20 @@ None known.
 
 ## Technical specification
 
-The file starts with a two-byte memory address, which the table below leaves out. It has two pictures in the many-colour mode of the Commodore 64. They are shown in turn, with one moved sideways by one pixel, so that the eye sees more colours and finer detail. Packed files are unpacked from the end to the start.
+The file starts with a two-byte memory address, which the table below leaves out. It has two pictures in the many-colour mode of the Commodore 64. They are shown in turn, with the second one moved sideways by one pixel, so that the eye sees more colours and finer detail.
+
+### Packed files
+
+From RECOIL's source. The file is read from its last byte towards its start, and the picture is also written from its end to its start. A table of up to nine marks stands at offsets 129 to 137, counted from the start of the file with the memory address. The kind of mark number n is at 120 + n. RECOIL looks for a byte in the table from the last mark to the first. A byte that isn't a mark stands for itself.
+
+| Kind | Meaning |
+| --- | --- |
+| `00` | the byte at offset 133 + n, twice |
+| `07` | next byte: a count; the byte at offset 79, count + 2 times |
+| `0B` | the byte at offset 79, three times |
+| `11` | next byte: a count, then a byte that is repeated count + 2 times |
+| `17` | the next byte, three times |
+| `19` | the next byte stands for itself |
 
 What the ArchiveTeam wiki says:
 

@@ -59,9 +59,9 @@ None recorded yet.
 
 ## Technical specification
 
-From RECOIL: 200 rows of 80 groups, each group being 8 pixels held as three bytes, one per colour plane. The groups are run-length packed, row by row, across the whole picture:
+From RECOIL: 200 rows of 80 groups, each group being 8 pixels held as three bytes, one per colour plane: blue, red, green. The highest bit is the left pixel. The groups are run-length packed, row by row, across the whole picture:
 
-- a count byte below 128 means that many groups follow as they are
+- a count byte below 128 means that many groups follow as they are, with nothing added
 - a count byte of 128 or more means the next group is repeated (count minus 128) times
 
 The rest of the last 256 bytes is ignored. Pixels are twice as tall as they are wide.

@@ -155,6 +155,22 @@ The numbers of the list are little-endian only in `ShpM` and `ShpA`. The numbers
 
 With 8-bit pixels and an odd width Game Extractor skips one byte after each row. Packed pixels normally start with the bytes 10 FB hex and use RefPack, the packing of QFS files. EA Graphics Manager also names packed data that start with 18, 1A or 20 FB ("DXT") and `MG` or `GM` ("IDEC"), but doesn't read them.
 
+### RefPack
+
+As [nfs-resources-converter](https://github.com/AndyGura/nfs-resources-converter/blob/79a5bd32a3/resources/eac/compressions/ref_pack.py) reads it. The first byte holds flags and the second is `FB` hex. If the lowest bit of the first is set, the packed size comes next, 3 bytes. Then comes the unpacked size, 3 bytes, high byte first. The reader has a note that the highest flag makes both sizes 4 bytes long, but it doesn't act on it.
+
+Then come codes. Each can bring a few plain bytes, which stand after the code, and then a copy from the output made so far:
+
+| Bits of the code | Plain bytes | Distance back | Length |
+|---|---|---|---|
+| `0DDLLLPP DDDDDDDD` | P | D + 1 | L + 3 |
+| `10LLLLLL PPDDDDDD DDDDDDDD` | P | D + 1 | L + 4 |
+| `110DLLPP DDDDDDDD DDDDDDDD LLLLLLLL` | P | D + 1 | L + 5 |
+| `111NNNNN`, N up to 27 | (N + 1) × 4 | no copy | |
+| `111111PP` | P, and the data ends | no copy | |
+
+The bits further left are the higher ones. At a distance of 1 the last byte is repeated.
+
 ### Blocks after the picture
 
 | Kind | Block |
@@ -193,4 +209,4 @@ NHL 2002 for the PlayStation 2 has `.cmb` files in its BIG archives. They start 
 - [EA Graphics Manager](https://github.com/bartlomiejduda/EA-Graphics-Manager)
 - [Reverse Engineering Wiki: EA SSH FSH Image (Type 1)](https://rewiki.miraheze.org/wiki/EA_SSH_FSH_Image_(Type_1)) and [(Type 2)](https://rewiki.miraheze.org/wiki/EA_SSH_FSH_Image_(Type_2))
 - <https://andygura.github.io/tailslab/tnfs-se/shpiblock/>
-- <https://raw.githubusercontent.com/AndyGura/nfs-resources-converter/main/README.md>
+- <https://raw.githubusercontent.com/AndyGura/nfs-resources-converter/79a5bd32a3bc9a7dd85447ad4911eab9b26238ea/README.md>

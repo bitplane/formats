@@ -50,7 +50,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Atari Forum Wiki: GFA Raytrace](https://temlib.org/AtariForumWiki/index.php/GFA_Raytrace_file_format)
-- [zView: `gfartimg.c`](https://github.com/th-otto/zview/blob/master/zview/plugins/gfartimg/gfartimg.c), a reader for the Atari with the code to unpack
+- [zView: `gfartimg.c`](https://github.com/th-otto/zview/blob/1cf03620ec3517f9a9a88e0d4f56cdabdf186ee7/zview/plugins/gfartimg/gfartimg.c), a reader for the Atari with the code to unpack
 - [wuimg: `atari.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/atari.c), a reader
 
 ## Samples
@@ -71,10 +71,23 @@ From the Atari Forum Wiki and wuimg's source, for single pictures.
 
 - the three letters and a line end
 - a digit and a line end: 1, 2, 4 or 8, by which the height is divided
-- the colours, 18,400 bytes divided by the digit; the first row is always black and has none
-- the picture, 32,000 bytes divided by the digit, as in the Atari's screen memory
+- in `.scl` files the colours and then the packed picture; in `.sul` files the picture and then the colours
 
-In packed files the colours and the picture are packed. The page says that the packing is not described, but zView and wuimg have code for it. Animations have a longer header, with the number of pictures and their offsets.
+The colours take 18,400 bytes divided by the digit and are never packed. The picture unpacks to 32,000 bytes divided by the digit, as in the Atari's screen memory. The wiki gives the colours first for both kinds, but zView and wuimg read `.sul` the other way round.
+
+The wiki says that the packing is not described, but zView and wuimg have code for it. Bits are read from the highest down and give the picture in 16-bit words:
+
+- `0`: a word of 0
+- `10`: a word of `FFFF`
+- `11`: the next 16 bits are the word
+
+**Colours** (low resolution): there are 46 of 2 bytes for each row. Which one a pixel uses depends on its number c (0 to 15) and its column x (from 0). From wuimg's source:
+
+1. If c is 0, k is 1. If c is 15 and x is 0, k is 0.
+2. Otherwise let h be half of c, rounded down, times 20, and let l be the lowest bit of c. k is c + 1. Add 15 if x is more than h + 4 × l + 40, and 15 more if x is more than h + 16 × l + 188.
+3. The colour is number 46 × y + k − 63 in the file, with the rows y counted from 0. In an animation it is 46 × y + k − 47. If the number is below 0, the colour is black.
+
+Animations have a longer header: at offset 5 the number of pictures less 1 and at 9 the divisor, 4 bytes each with the high byte first. The two sources differ on the rest. wuimg takes 10 packed lengths of 4 bytes at offset 13, and the pictures from 53 on. The wiki gives one size at 13 and 10 offsets after it. Each picture has its own colours in front, except in `.sah` files.
 
 ## Open questions and notes
 

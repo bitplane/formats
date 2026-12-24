@@ -170,7 +170,7 @@ Several different compression schemes are used for the image data in generated f
 | Versions | Modes | Compression scheme |
 |---|---|---|
 | All known COM-based formats | all | Uncompressed. |
-| v3.60 | CGA | Compression involves converting the data to a stream of compression "units". Each unit is either a literal byte, or a run of identical bytes encoded in two bytes: one for the length, then one for the value. Before every set of 8 units is a "flags" byte whose bits tell the unit types (like in [LZSS](https://fileformats.archiveteam.org/wiki/LZSS_(Haruhiko_Okumura))). If the number of units is a multiple of 8, an extra flags byte appears at the end of data. |
+| v3.60 | CGA | Compression involves converting the data to a stream of compression "units". Each unit is either a literal byte, or a run of identical bytes encoded in two bytes: one for the length, then one for the value. Before every set of 8 units is a "flags" byte whose bits tell the unit types, lowest bit first, where 1 is a run (like in [LZSS](https://fileformats.archiveteam.org/wiki/LZSS_(Haruhiko_Okumura))). If the number of units is a multiple of 8, an extra flags byte appears at the end of data. |
 | v3.60, 6.01-6.20 | text | Same underlying scheme as v3.60-CGA. The foreground and attributes are compressed independently, in that order. Between them is an uncompressed 6-byte marker: `0x00 0x00 'R' 'G' 0x00 0x00`. |
 | 3.70-3.xx, 5.50-5.xx, 6.30-6.xx | CGA, text | [PCX](../p/pcx.md)-style compression. |
 | 3.70-3.xx, 5.50-5.xx, 6.30-6.xx | EGA/VGA | [PCPaint](../p/pcpaint-pic.md)-style compression. |
@@ -191,7 +191,7 @@ Some guesses about the descriptor format:
 
 | Offset | Size | Description |
 |---|---|---|
-| 0 | 2 | Two bytes that seem to identify the video mode |
+| 0 | 2 | Two bytes that seem to identify the video mode. The first is (hex) 11 for CGA, 33 for text, 44 for EGA/VGA with 2 or 16 colors in planes and 55 for 256 colors; the second is the BIOS mode (deark) |
 | 2 | 16 | Palette information -- depends on the video mode. For 16-color EGA/VGA, this is an indirect palette referring to the palette contained later in the file, or (rarely?) to the default palette. |
 | 19 | 2 | Width, in pixels or characters |
 | 21 | 2 | Height |

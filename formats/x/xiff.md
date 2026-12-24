@@ -62,7 +62,7 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-- [XIFF 3.0 specification](https://github.com/thorsted/pronom-research-week/blob/master/XIFF/Xiff3_0.doc), a Word file of September 1997
+- [XIFF 3.0 specification](https://github.com/thorsted/pronom-research-week/blob/fe8c1b4d785744833ed45f98ef28ffd7c3d66957/XIFF/Xiff3_0.doc), a Word file of September 1997
 - [Xerox: XIFF](https://web.archive.org/web/19990224033629/http://www.xerox.com/scansoft/xiff/index.htm), an archived page about version 2.0
 
 ## Samples
@@ -96,8 +96,8 @@ Layers with an even number are black and white and work as stencils for the colo
 - Date: <http://fileformats.archiveteam.org/wiki/XIFF>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/XIFF), CC0
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Tiff/TiffFile.cs`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Tiff/TiffFile.cs)
-- <https://github.com/thorsted/pronom-research-week/blob/master/XIFF/Xiff3_0.doc>
+- <https://github.com/thorsted/pronom-research-week/blob/fe8c1b4d785744833ed45f98ef28ffd7c3d66957/XIFF/Xiff3_0.doc>
 - <https://web.archive.org/web/19970513184002/http://www.xerox.com/xis/pagis/pagisviewer.htm>
 - <https://archive.org/details/xerox-pagis-pro-97-1997>
-- [XIFF 3.0 specification](https://github.com/thorsted/pronom-research-week/blob/master/XIFF/Xiff3_0.doc)
+- [XIFF 3.0 specification](https://github.com/thorsted/pronom-research-week/blob/fe8c1b4d785744833ed45f98ef28ffd7c3d66957/XIFF/Xiff3_0.doc)
 - <https://web.archive.org/web/20000512013555/http://www.callwave.com/faxviewers.html>

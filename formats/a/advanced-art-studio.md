@@ -79,7 +79,13 @@ From RECOIL's source.
 | 9003 | background colour, 1 byte |
 | 9018 | colour memory, 1,000 bytes |
 
-**Amstrad window (`.win`)**: the picture rows first, then 5 bytes at the end. The first two of the last four bytes give the width in the finest pixels (up to 640) and the next one the height (up to 200). The rows may be packed. Colours are in the `.pal` file.
+**Amstrad window (`.win`)**: the picture rows first, then 5 bytes at the end. The first two of the last four bytes give the width in the finest pixels (up to 640) and the next one the height (up to 200). The rows may be packed. Each row has (width + 7) ÷ 8 bytes. RECOIL shows only windows in mode 0, where a byte has two pixels. The left one has its bits 0 to 3 at bits 7, 3, 5 and 1 of the byte, the right one at 6, 2, 4 and 0.
+
+**Packed files** consist of blocks. A block begins with `MJH` and its unpacked size, 2 bytes, low byte first. A byte 1 is followed by a count, where 0 means 256, and the byte to repeat. All other bytes stand for themselves.
+
+**Amstrad palette (`.pal`)**: 239 bytes. The first is the screen mode. The value of colour i is at 3 + 12 × i, a number from 40 to 5F (hex) of the CPC's video chip.
+
+Any of the Amstrad files can have the 128-byte header of the AMSDOS system in front.
 
 ## Open questions and notes
 

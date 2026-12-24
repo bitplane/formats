@@ -1,11 +1,11 @@
 ---
 id: artmaster88
 name: "ArtMaster88"
-also_known_as: ["SS_SIF"]
+also_known_as: ["SS_SIF", "ARTV"]
 kinds: ["raster"]
 extensions: ["img", "arv"]
 mime_types: []
-platforms: ["NEC PC-88"]
+platforms: ["NEC PC-88", "NEC PC-98"]
 developers: []
 first_released: "?1986"
 date_basis: "unsourced estimate"
@@ -22,7 +22,7 @@ needs: ["date", "samples"]
 
 # ArtMaster88
 
-ArtMaster88 is a graphics program for the NEC-88 computer system.
+ArtMaster88 is a graphics program for the NEC-88 computer system. Pictures of the same layout from the PC-98 have the extension `.arv`; RECOIL calls them ARTV.
 
 ## How to recognise it
 
@@ -66,7 +66,11 @@ None recorded yet.
 
 ## Technical specification
 
-From RECOIL's source. Numbers are little-endian. The header has 40 bytes. Letters at offsets 16 to 18 say which extra blocks come before the picture; `R` at 17 stands for a palette. `BRG` follows at offset 19. The width is at 24 and the height at 26. The parts follow, and each colour plane is packed by itself.
+From RECOIL's source. Numbers are little-endian. Letters at bytes 16 to 18 say which parts are there: `I` at 16 and `B` at 18 for two extra blocks that RECOIL skips, and `R` at 17 for a palette. The letters `BRG` at byte 19 give the order of the colour planes: blue, red, green. The width is at byte 24 and the height at 26, 2 bytes each. The parts start at byte 40, in the order `I`, palette, `B`, picture. Each part but the picture starts with its length (2 bytes, which count themselves). RECOIL accepts only a width of 640.
+
+The palette has 8 or 16 entries of 6 bytes: red, green and blue, each a value of 0 to 15 followed by a 0. Its length, 50 or 98, tells how many there are. With 8 colours there are three planes, with 16 four. The first plane is the lowest bit of the colour number.
+
+The planes follow, one after the other, each with 80 bytes per row and the left pixel in the highest bit. They are packed in one stream of runs. A byte stands for itself. If the same byte comes twice in a row, the byte after the second one is the count of the whole run, 0 meaning 256; so 2 means just the two. After a count the search for pairs starts afresh.
 
 ## Open questions and notes
 

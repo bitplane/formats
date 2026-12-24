@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-From RECOIL's source. A plain file has a table with a colour for each square, at 1,026 eight tables of 1,024 bytes with two more colours for each line, and at 9,218 the pixels. The background is at 17,281. A packed file is read from its end to its start: the last byte is a mark, and a marked place holds a length and a value. If the first 1,000 bytes are all zero after unpacking, RECOIL shows 296 × 200 pixels with two colours per group of 8, else 148 × 200 with 2 bits each.
+From RECOIL's source. A plain file has a table with a colour for each square at 2, after the load address, at 1,026 eight tables of 1,024 bytes with two more colours for each line, and at 9,218 the pixels. The background is at 17,281. A packed file is read from its end to its start: the last byte is a mark. When the mark comes up, the next two bytes are a length (0 means 256) and the value to repeat. All other bytes stand for themselves. The picture is also written from its end to its start, 17,280 bytes without the load address, so all places in it are 2 less. Reading stops before the first two bytes of the file. If the first 1,000 bytes are all zero after unpacking, RECOIL shows 296 × 200 pixels with two colours per group of 8, else 148 × 200 with 2 bits each.
 
 ## Open questions and notes
 

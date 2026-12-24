@@ -71,7 +71,16 @@ None found yet.
 
 ## Technical specification
 
-From PNGCrushCS, which worked it out from ten files; there is no other source except PRONOM for the first eight bytes. Numbers are big-endian. After `AC4DBody` the file is a chain of records without lengths, so a reader must go through all of them. A record starts with the tag 1 and a name of four letters, and ends with the tag 2. `BdTx` holds the size, `BdLy` describes a layer, and `BdVx` holds pixels. The pixels are stored line by line, for each line red, green and blue one after the other, each packed with PackBits. With layers, the finished picture comes first.
+From PNGCrushCS, which worked it out from ten files; there is no other source except PRONOM for the first eight bytes. Numbers are big-endian. After `AC4DBody` the file is a chain of records without lengths, so a reader must go through all of them. A record starts with the tag 1, a name of four letters and a second number (4 bytes), and ends with the tag 2. Every value in between has a tag of one byte (hexadecimal):
+
+| Tag | Value |
+| --- | --- |
+| `0F`, `13` | whole or decimal number, 4 bytes |
+| `15` | 1 byte |
+| `80`, `82` | bytes or a text: the length in bytes (4 bytes), then the data |
+| `0C` | a line of pixels: 1 for PackBits, then a value with the tag `80` |
+
+`BdTx` holds the width, the height and a number for the kind of colours. `BdLy` describes a layer. `BdVx` holds pixels: left, top, right and bottom edge, the number of channels (1 or 3), then the lines. For each row there are red, green and blue one after the other, each packed with PackBits: a byte n below 128 is followed by n + 1 plain bytes, and above 128 the next byte is repeated 257 − n times; 128 is skipped. With layers, the finished picture comes first.
 
 ## Open questions and notes
 
@@ -81,6 +90,6 @@ From PNGCrushCS, which worked it out from ten files; there is no other source ex
 
 - Date: <https://en.wikipedia.org/wiki/Cinema_4D>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/BodyPaint_3D), CC0
-- <https://github.com/Hawkynt/PNGCrushCS/tree/main/Hawkynt.FileFormats.Images/Formats/BodyPaint3D>
+- <https://github.com/Hawkynt/PNGCrushCS/tree/95988469ad164b7bfe605b84417f8775986d2513/Hawkynt.FileFormats.Images/Formats/BodyPaint3D>
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 63
 - [fmt/1181](https://pronom.nationalarchives.gov.uk/fmt/1181)

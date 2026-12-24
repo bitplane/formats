@@ -66,7 +66,15 @@ None recorded yet.
 
 From JPL's document. The file is a row of records, all of the same length. The first ones are headers written as text, in fields of 50 characters: a name on the left and the value on the right. The first header has 20 fields, among them the record length, the number of header records, the size of the picture, and the offsets of the data and the other headers.
 
-The polarimetric data takes 10 bytes per pixel. They hold a packed form of the Stokes matrix, a 4 × 4 table of numbers that is the same on both sides of its diagonal.
+The polarimetric data takes 10 bytes per pixel. They hold a packed form of the Stokes matrix, a 4 × 4 table of numbers that is the same on both sides of its diagonal. A record is one row. From GDAL's source, with b1 to b10 as signed bytes and "signed square" for a number times its size without the sign:
+
+| Value | Formula |
+| --- | --- |
+| M11 | (b2 / 254 + 1.5) × 2^b1 |
+| M12 | M11 × b3 / 127 |
+| M13, M14, M23, M24 | M11 × the signed square of b4, b5, b6 or b7 / 127² |
+| M33, M34, M44 | M11 × b8, b9 or b10 / 127 |
+| M22 | M11 − M33 − M44 |
 
 ## Open questions and notes
 

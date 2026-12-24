@@ -66,7 +66,21 @@ None recorded yet.
 
 ## Technical specification
 
-From MultimediaWiki. Numbers are big-endian. Each frame has a header of 32 bytes, a palette, the picture and the sound. The header has the kind, a byte with the way of coding, the size of this frame and of the one before, the frame's number, width, height, bit planes, and the sizes of palette and sound. A colour has 2 bytes with 4 bits each for red, green and blue. The coding can be palette colours, HAM (a trick of the Amiga for more colours), YUV or DCTV. The sound is plain, 8 bits.
+From MultimediaWiki. Numbers are big-endian. Each frame has a header of 32 bytes, a palette, the picture and the sound. | Offset | Size | Field |
+| ---: | ---: | --- |
+| 0 | 1 | kind |
+| 1 | 1 | way of coding, see below |
+| 2 | 4 | size of this frame, with the header |
+| 6 | 4 | size of the frame before; 0 in the first |
+| 10 | 4 | number of the frame, from 1 |
+| 14 | 2 + 2 | width, height |
+| 19 | 1 | bit planes |
+| 20 | 2 | size of the palette in bytes |
+| 22 | 2 | size of the sound in bytes, for one channel |
+| 24 | 2 | samples per second, used by ffmpeg |
+
+In the byte at 1, the lowest 3 bits are the coding: 0 palette colours, 1 HAM. Bit 4 means stereo sound. The highest 3 bits are the order of the data (hexadecimal): `00` one whole plane after the other, `80` for each row all its planes, `20` whole pixels. ffmpeg doesn't read `40` and `C0`, which have planes of bytes. Each row of a plane is filled up to a multiple of 16 pixels. The first plane is the lowest bit. In HAM with 6 planes the upper 2 bits mean: 0 a palette colour, 1 new blue, 2 new red, 3 new green, with the lower 4 bits as the value. With 8 planes there are 6 bits, which replace the upper 6 of the colour. Each row starts with colour 0.
+ A colour has 2 bytes with 4 bits each for red, green and blue. In files of kind 0 ffmpeg takes 3 bytes per colour. The coding can be palette colours, HAM (a trick of the Amiga for more colours), YUV or DCTV. The sound is plain, 8 bits.
 
 ## Open questions and notes
 

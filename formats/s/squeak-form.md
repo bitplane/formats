@@ -75,7 +75,7 @@ From Pharo's source. The high byte comes first.
 
 Then come the pixels, as 32-bit words. If the next byte is 128, they are packed. If not, a 32-bit number gives the count of words, which follow as they are. A count of zero or less means an older packing.
 
-Packed pixels begin with the length of the packed data and the number of words after unpacking. Then come pairs: a number, and the data for it. The number is four times the run length, plus a code:
+Packed pixels begin with the length of the packed data and the number of words after unpacking. Then come pairs: a number, and the data for it. The run length counts words. The number is four times the run length, plus a code:
 
 | Code | Data |
 |---|---|
@@ -84,7 +84,9 @@ Packed pixels begin with the length of the packed data and the number of words a
 | 2 | one word, repeated |
 | 3 | the words themselves |
 
-Numbers from 0 to 223 take one byte. A first byte from 224 to 254 means (byte − 224) × 256 plus the next byte. A first byte of 255 means that the number is in the next four bytes.
+Numbers from 0 to 223 take one byte. A first byte from 224 to 254 means (byte − 224) × 256 plus the next byte. A first byte of 255 means that the number is in the next four bytes. The length of the packed data and the number of words are written in the same way.
+
+Rows go from top to bottom, and each is filled up to whole words. The highest bits of a word are the left pixel.
 
 ## Open questions and notes
 

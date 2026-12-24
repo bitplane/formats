@@ -67,7 +67,13 @@ From RECOIL's source.
 | 2 | 1 | number of rows at the top that are stored as they are |
 | 3 | | packed pixels |
 
-Zero bytes are left out, and flag bits tell where they were. The flags are packed in the same way, twice. After the first rows, each row holds only the difference (XOR) from the row above.
+Zero bytes are left out, and flag bits tell where they were. The flags are packed in the same way. The data comes in groups for 64 bytes of the picture, which run on from one row to the next. A group is:
+
+1. One byte, which says which of the next 8 flag bytes are in the file.
+2. Those flag bytes. A missing one is 0. Together they have 64 bits, one for each byte of the picture.
+3. The bytes of the picture whose bit is 1. The others are 0.
+
+In all flags the highest bit comes first, and 1 means that the byte is in the file. After the first rows, each row holds only the difference (XOR) from the row above. The upper 4 bits of a byte are the left pixel.
 
 ## Open questions and notes
 

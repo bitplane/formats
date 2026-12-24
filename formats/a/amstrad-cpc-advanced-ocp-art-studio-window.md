@@ -59,9 +59,11 @@ None recorded yet.
 
 ## Technical specification
 
-From RECOIL's source. The picture comes first, one row after another, packed or not. The last five bytes hold the width in the finest pixels (2 bytes, up to 640), the height (up to 200) and one more byte. Each row takes the width divided by 8 bytes.
+From RECOIL's source. The picture comes first, one row after another, packed or not. The last five bytes hold one unknown byte, the width in the finest pixels (2 bytes, low byte first, up to 640), the height (1 byte, up to 200) and one more byte. Each row takes the width divided by 8 bytes, rounded up.
 
-The palette file is 239 bytes long without its disk header. It has the screen mode in its first byte and one colour in every twelfth byte after offset 3, as a number from 40 to 5F (hexadecimal).
+A packed picture is a chain of blocks. Each begins with `MJH` and the number of unpacked bytes in it (2 bytes, low byte first). In a block, `01` is followed by a count (0 means 256) and the byte to repeat. Every other byte stands for itself.
+
+The palette file is 239 bytes long without its disk header. It has the screen mode in its first byte and one colour in every twelfth byte from offset 3 on, as a number from 40 to 5F (hexadecimal).
 
 ## Open questions and notes
 

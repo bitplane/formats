@@ -81,6 +81,26 @@ Not all of these have been checked against the table above.
 
 After width, height, a byte for the number of screens and a byte for 50 or 60 Hz come the packed screen and the packed palettes, and then the same again if there is a second screen. The second screen may be stored as its difference from the first. The four bitplanes are stored whole, one after another. There are three palettes of 16 colours for each line.
 
+In byte 4, 0 means one screen, and any other value two. With two screens, the pixels of the second are stored as an XOR with those of the first if bit 0 of that byte is 0, and its palettes if bit 1 is 0.
+
+Each packed block, first the pixels and then the palettes, begins with the number of codes, 2 bytes. A code is one byte:
+
+| Code | Meaning |
+|---|---|
+| 0 | a 2-byte count, then a value to repeat |
+| 1 | a 2-byte count, then that many plain values |
+| 2 to 127 | the next value, repeated that many times |
+| 128 to 255 | 256 − code plain values |
+
+Nothing is added to a count. A value has 1 byte in the pixels and 2 bytes in the palettes. The pixels unpack to 32,000 bytes, four planes of 200 rows with 40 bytes. The palettes unpack to 199 × 3 + 1 sets of 16 colours, 96 bytes for each line. The first set belongs to row 1 of the picture, as row 0 isn't used.
+
+The set to use depends on the place x in the line and on the number c of the colour (RECOIL):
+
+| Colours | First set | Second | Third | First set of the next line |
+|---|---|---|---|---|
+| 0 to 13 | x below 4c | from 4c | from 4c + 76 | from 176 + 10c, or 6 less if c is odd |
+| 14, 15 | x below 4c | from 4c | from 4c + 92 | |
+
 What the ArchiveTeam wiki says:
 
 ### Format

@@ -65,13 +65,18 @@ Offsets as RECOIL uses them:
 
 | Offset | Field |
 |---|---|
-| 0 | signature `FF 80 C9 C7 1A` |
-| 8 and 20 | together choose the screen mode |
+| 0 | signature `FF 80 C9 C7` |
+| 4 | length of the header, 2 bytes, low byte first; normally 26 (`1A 00`) |
+| 6 | 1 |
+| 7 | packing: 0 none, 1 in columns, 2 in rows |
+| 8 and 20 | together choose the screen mode: byte 20 is 0 and byte 8 is `02` for text or `0E` for four colours; 1 and `0F` for sixteen shades |
 | 12 | number of rows |
 | 13–17 | five Atari colour registers |
-| after the header | pixels, 40 bytes per row |
+| after the header | pixels, 40 bytes per row; the first byte is at the header's length plus 1 |
 
-Packed data is a list of runs. A byte below 128 is a count, followed by the value to repeat. From 128 up, the low seven bits count bytes to copy. If the count is zero, the next two bytes hold a bigger count, high byte first.
+Packed data is a list of runs. A byte below 128 is a count, followed by the value to repeat. From 128 up, the low seven bits count bytes to copy. If the count is zero, the next two bytes hold a bigger count, high byte first. Nothing is added to the counts.
+
+With packing 1 the bytes go down the 40 columns one by one. In each column first come rows 0, 2, 4 and so on, then rows 1, 3, 5. With packing 2 they go along the rows.
 
 ## Open questions and notes
 

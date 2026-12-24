@@ -133,6 +133,22 @@ The old kind has no header: 16 bytes of palette, then the pixels from byte 16 on
 
 The maker did not publish the packing, calling it "extremely complicated". The author of deark worked it out: the picture is cut into pieces, equal bytes in a row are shortened, and the result is written with a Huffman code. The table of that code is stored in front of the first piece.
 
+### Packed pixels
+
+From deark's source. Numbers have 2 bytes, low byte first.
+
+- **Table**: the number of items, then the items, which form a tree. An item from 1000 to 10FF (hex) is a leaf, and its lower byte is the value. An even item from 2 to 0FFE is a fork. The branch for a 1 bit begins with the next item, and the branch for a 0 bit begins that many bytes after the end of the fork.
+- **Pieces**: each has its packed length and then the codes, highest bit first. Each piece starts afresh.
+- **Runs**: in the values that come out, 00 and FF are followed by a count, and stand for count + 1 equal bytes. All others stand for themselves.
+- **256 colours only**: each byte is then combined by XOR with the byte before it. The byte before the first of a piece is 0.
+- The last code of a piece can give a few bytes too many. deark keeps only as many as belong to the piece.
+
+### Order of the pixels
+
+If there is an extra block, it stands between the header and the palette, with its length in 2 bytes. The colours of the palette go from 0 to 63. The low 4 bits of the byte for the pixels are 0 for 256 colours, one byte each, and 4 for 16 colours. Those have four planes in each row, the lowest bit first, and the width is filled up to a multiple of 8.
+
+The old kind is 640 × 350. Its palette has the numbers of 16 EGA colours, from 0 to 63. The four planes stand one after another, in the order 0, 2, 1, 3, and in a packed file each plane is one piece.
+
 ## Open questions and notes
 
 None recorded yet.

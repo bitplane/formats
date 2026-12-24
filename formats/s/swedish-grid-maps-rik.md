@@ -61,7 +61,37 @@ None known.
 
 ## Technical specification
 
-Low byte first. The map name comes first, then the header, the palette, the places of the blocks and the blocks. The header gives the edges of the map, its scale and the size and number of blocks. A block can be stored in four ways: as it is, as runs (length minus one, then the colour), with LZW as in GIF but with codes of up to 13 bits, or with zlib. In the last two, the bottom line comes first.
+Low byte first. The order is: `RIK3` in version 3, the map's name, the header, the palette, the places of the blocks and the blocks. A text has its length in front (2 bytes).
+
+| Header of versions 1 and 2 | Size |
+| --- | ---: |
+| not known | 2 |
+| south, west, north, east | 8 each (decimal numbers) |
+| scale | 4 |
+| metres per pixel | 4 (decimal number) |
+| only version 1: divisor for the metres per pixel | 4 |
+| width and height of a block | 4 each |
+| blocks across | 4 |
+| only version 2: blocks down | 4 |
+| bits per pixel, 8 | 1 |
+| packing | 1 |
+
+GDAL takes a file as version 1 if the south edge is below 4,000,000, and then adds fixed amounts to the edges. There, or if the number is 0, the blocks down follow from north minus south, rounded up.
+
+In version 3 the header has four texts: two that GDAL doesn't use, north and west. Then come scale, metres per pixel, width and height of a block, blocks across and down (4 bytes each), bits per pixel, an unknown byte and the packing (1 each).
+
+The palette has 256 colours of 3 bytes: red, green, blue. Then come the places of the blocks, 4 bytes each, row by row. In version 3 each is followed by a size of 4 bytes. A place of 0 means an empty block. With packing `00` there is no list, and the blocks follow one after the other.
+
+| Packing | Block |
+| --- | --- |
+| `00`, `40` | plain, one byte per pixel |
+| `01`, `41` | runs: a count minus 1, then the colour |
+| `0B` | LZW |
+| `0D` | zlib |
+
+In the last two the bottom line comes first.
+
+**LZW:** the first four bytes of a block are not used by GDAL. The lower 5 bits of the fifth are the most bits a code can have (up to 13), and its top bit says that there is a clear code, 256. Codes start at byte 5 with 9 bits, the lowest bits first. The first free code is 257, or 256 without a clear code. The codes get one bit longer when the last code added is 2 to the power of their length, minus 1. Codes are stored in groups of eight. When the length grows and after a clear code, the rest of the group is skipped. When the table is full, nothing more is added. There is no end code. Rows are filled up to a multiple of 4 pixels.
 
 ## Open questions and notes
 

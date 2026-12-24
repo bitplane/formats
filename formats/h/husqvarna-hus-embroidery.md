@@ -65,7 +65,7 @@ None found yet.
 
 ## Technical specification
 
-From pyembroidery: little-endian. The signature, the numbers of stitches and colours, the size of the design, and three offsets. The colours are numbers from a fixed list. The commands, the x moves and the y moves are kept apart, and each part is packed.
+From pyembroidery: little-endian. The signature, the numbers of stitches and colours, the size of the design, and three offsets. The colours are numbers from a fixed list. The commands, the x moves and the y moves are kept apart, and each part is packed. How is described under [VIP](../v/vip-embroidery.md#packing), which uses the same packing.
 
 ## Open questions and notes
 

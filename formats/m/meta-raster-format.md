@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [MRF User Guide](https://github.com/nasa-gibs/mrf/blob/master/doc/MUG.md)
+- [MRF User Guide](https://github.com/nasa-gibs/mrf/blob/bc288babdd11a0a75dbcbb9e9f7fb9fcde8d010b/doc/MUG.md)
 - [GDAL: MRF](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/marfa.rst)
 
 ## Samples
@@ -60,7 +60,7 @@ None recorded yet.
 ## Technical specification
 
 - **Description:** XML with the size of the map, the size of the tiles, the kind of numbers and the packing.
-- **Index:** one record per tile, with its place and length in the tile file. The records are in order, row by row.
+- **Index:** one record of 16 bytes per tile, with its place and length in the tile file, 8 bytes each, high byte first. The records are in order, row by row from the top left. If the bands of a picture are kept in tiles of their own, the tiles of one place come one after another. The records of the smaller copies follow, the largest copy first.
 - **Tiles:** packed one by one, in any order. New tiles are only ever added at the end.
 
 Tiles can be plain or packed with PNG, JPEG, DEFLATE, ZSTD, TIFF, LERC or QB3. Smaller copies of the map for zooming out are kept in the same files.
@@ -73,5 +73,5 @@ Tiles can be plain or packed with PNG, JPEG, DEFLATE, ZSTD, TIFF, LERC or QB3. S
 
 - Date: <https://github.com/nasa-gibs/mrf>
 - [gdal: `doc/source/drivers/raster/marfa.rst`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/marfa.rst)
-- [MRF User Guide](https://github.com/nasa-gibs/mrf/blob/master/doc/MUG.md)
-- [GDAL: `marfa.h`](https://github.com/OSGeo/gdal/blob/master/frmts/mrf/marfa.h)
+- [MRF User Guide](https://github.com/nasa-gibs/mrf/blob/bc288babdd11a0a75dbcbb9e9f7fb9fcde8d010b/doc/MUG.md)
+- [GDAL: `marfa.h`](https://github.com/OSGeo/gdal/blob/a1e278996dbbbde68a10b6aaf9443b329c95d91c/frmts/mrf/marfa.h)

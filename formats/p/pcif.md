@@ -65,6 +65,18 @@ None recorded yet.
 
 After the 57-byte signature come two version bytes, the 54-byte header of the original BMP file, a 4-byte check value and the filter settings, then the picture data. Only 24-bit pictures are supported.
 
+| Offset | Size | Meaning |
+|---|---|---|
+| 57 | 1 + 1 | version, both 1 |
+| 59 | 54 | header of the BMP file |
+| 113 | 4 | check value |
+| 117 | 1 + 1 | number of filters and of colour filters |
+| 119 | 1 | how many points were tried for the choice of filters |
+| 120 | 1 + 1 | width of a zone for the filters and for the colour filters, in pixels |
+| 122 | | the filter of each zone, the colour filter of each zone, both filled up to whole bytes, and a table of 256 bytes that maps the values |
+
+Then come the 24 layers, highest bit first, and for each bit blue, green and red. The lowest bit of a byte is read first. The specification has the filters and the coding of the shapes in full.
+
 The picture is first filtered so that each sample becomes a difference from a guess based on its neighbours. It is then split into 24 layers of single bits, and each layer is stored in one of three ways: as polyominoes (shapes made of joined squares), run-length and Huffman coded, or plain.
 
 ## Open questions and notes

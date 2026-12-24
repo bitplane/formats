@@ -32,7 +32,7 @@ The fifth byte is 4, followed by the text `MAIN`, when the picture block comes f
 
 | Version | Date | What changed | Source |
 |---|---|---|---|
-| With a `MAIN` block | not found | Up to 256 colours | [CiderPress II](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/SuperHiRes-notes.md) |
+| With a `MAIN` block | not found | Up to 256 colours | [CiderPress II](https://github.com/fadden/CiderPress2/blob/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/SuperHiRes-notes.md) |
 | With a `MULTIPAL` block as well | not found | 200 sets of colours, one for each line | as above |
 
 ## What opens it
@@ -46,7 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [CiderPress II: Super hi-res notes](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/SuperHiRes-notes.md), which names Apple's File Type Note $C0/0002 as its source
+- [CiderPress II: Super hi-res notes](https://github.com/fadden/CiderPress2/blob/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/SuperHiRes-notes.md), which names Apple's File Type Note $C0/0002 as its source
 
 ## Samples
 
@@ -65,7 +65,30 @@ None recorded yet.
 
 From CiderPress II's notes. Numbers are little-endian. Every block has its length (4 bytes, counting itself), its name with a length byte in front, and its data. Apple's note names `MAIN`, `PATS`, `SCIB`, `PALETTES`, `MASK` and `MULTIPAL`.
 
-`MAIN` holds a mode, the pixels per row, the number of sets of colours, the sets (16 colours of 2 bytes each), the number of rows, and for each row its packed length and mode. The rows follow, each packed on its own with PackBytes.
+`MAIN`, with offsets from the start of the block:
+
+| Offset | Size | Field |
+| ---: | ---: | --- |
+| 0 | 4 | length of the block |
+| 4 | 5 | 4, `MAIN` |
+| 9 | 2 | mode |
+| 11 | 2 | pixels per row |
+| 13 | 2 | number of sets of colours, n |
+| 15 | 32 × n | the sets, 16 colours of 2 bytes each: `0RGB`, 4 bits per part |
+| | 2 | number of rows |
+| | 4 per row | packed length of the row, then its mode, 2 bytes each |
+| | | the rows, each packed on its own |
+
+In a mode, bit 7 means 640 mode, with 2 bits per pixel. Without it a pixel has 4 bits. The left pixel is in the highest bits. The lowest 4 bits of a row's mode are the number of its set of colours. In 640 mode the four pixels of a byte use different colours of the set: 8 to 11, 12 to 15, 0 to 3 and 4 to 7.
+
+**PackBytes**: the lowest 6 bits of a control byte, plus 1, are a count. The highest 2 bits say what follows:
+
+- 00: that many plain bytes
+- 01: one byte, repeated that many times
+- 10: four bytes, repeated as a group that many times
+- 11: one byte, repeated 4 times the count
+
+`MULTIPAL` holds the number of sets (2 bytes, usually 200), then one set for each row, in the normal order of colours. They are used instead of the sets in `MAIN`.
 
 ## Open questions and notes
 
@@ -74,5 +97,5 @@ From CiderPress II's notes. Numbers are little-endian. Every block has its lengt
 ## Sources
 
 - Date: no source
-- [CiderPress II: Super hi-res notes](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/SuperHiRes-notes.md)
+- [CiderPress II: Super hi-res notes](https://github.com/fadden/CiderPress2/blob/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/SuperHiRes-notes.md)
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeApfShr`

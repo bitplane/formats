@@ -68,11 +68,14 @@ From RECOIL's source. Numbers are big-endian.
 | Offset | Size | Content |
 |---|---|---|
 | 0 | 4 | `UIMG` |
-| 7 | 1 | kind of palette: 0 for none, 1 to 4 for 2, 2, 4 or 6 bytes per colour |
+| 4 | 3 | byte 1, and 0 at offset 6 |
+| 7 | 1 | kind of palette: 0 none, 1 for the ST, 2 for the TT (2 bytes per colour each), 3 for the Falcon (4), 4 for GEM (three numbers from 0 to 1000, 6 bytes) |
 | 8 | 1 | bits per pixel |
 | 9 | 1 | how pixels are stored: 0 bit planes, 1 bytes, 2 16-bit, 3 24-bit, 4 32-bit, 255 several pixels per byte |
 | 10 | 4 | width and height |
-| 14 | | the palette, then the pixels |
+| 14 | | the palette, with 2 to the power of the bits per pixel colours, then the pixels |
+
+With bit planes the width has to be a multiple of 16. Groups of 16 pixels hold one word for each plane. Several pixels in a byte start with the highest bits. Nothing is packed.
 
 ## Open questions and notes
 
