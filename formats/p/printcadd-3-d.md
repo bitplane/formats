@@ -127,6 +127,7 @@ The same header. At 898 are the room for each letter in words of 2 bytes as u16,
 - All 21 drawings were read to the end code. Every start and end in them is right, and the pictures are easy to recognise
 - Lines with the dimensions 2'5" and 2'2" are 29 and 26 long, so the unit is an inch
 - The manual says that open surfaces end with 33 and that curves have their number of points once more before the points. The samples differ, and are described above
+- The rule for the view was tested on the five drawings with a turned view. The house fits its window only with the perspective, and four of them look right. In the fifth, `DOWNTOWN.GVF`, the city lies on its side and doesn't fit the window, so something is missing there
 - In one part, `ARC16.SRF`, the second letter is empty
 - One drawing uses a layer 2 that its `.lyr` doesn't have
 
