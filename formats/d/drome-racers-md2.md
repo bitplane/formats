@@ -79,7 +79,7 @@ A pointer is an address in the memory of the original program; it only matters w
 
 ## Open questions and notes
 
-- A search on GitHub found no other reader. The discussion was read only in part.
+- In the discussion a fan wrote in 2017 that he could read all models and was working on a tool. The tool was not found. A web search and a search of the repositories on GitHub in December 2026 found no other description or reader.
 
 ## Sources
 

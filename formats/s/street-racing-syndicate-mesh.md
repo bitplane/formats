@@ -74,7 +74,7 @@ Each corner point has the position (3 floating-point numbers), 4 unknown bytes a
 
 ## Open questions and notes
 
-- No second reader was looked for.
+- A web search and a search of the repositories on GitHub in December 2026 found no other description or reader.
 
 ## Sources
 

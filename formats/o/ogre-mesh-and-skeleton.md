@@ -39,6 +39,7 @@ Mesh files have the versions 1.10, 1.20, 1.30, 1.40, 1.41, 1.8 and 1.100. The en
 | OGRE | reads and writes them; the tools OgreXMLConverter and OgreMeshUpgrader belong to it |
 | assimp | reads version 1.8 of the mesh, both versions of the skeleton, and the XML form |
 | Irrlicht | reads meshes of the versions 1.30, 1.40 and 1.41, with their skeletons |
+| Noesis | shows meshes of the games Torchlight (version 1.40) and Dragon Oath with plug-ins |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -49,6 +50,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [OgreHardwareVertexBuffer.h](https://github.com/OGRECave/ogre/blob/537f1d94699b3f61e896cb2f7dbaed75a12d0f74/OgreMain/include/OgreHardwareVertexBuffer.h): the types and meanings of vertex data
 - [ogremeshxml.dtd](https://github.com/OGRECave/ogre/blob/537f1d94699b3f61e896cb2f7dbaed75a12d0f74/Tools/XMLConverter/docs/ogremeshxml.dtd): the XML form of the mesh
 - [OgreBinarySerializer.cpp](https://github.com/assimp/assimp/blob/b4af70c194cb7a8d35a3f32e8fe464c28e9a6809/code/AssetLib/Ogre/OgreBinarySerializer.cpp) of assimp: a second reader
+- Plug-ins for Noesis: [`fmt_DragonOath_mesh.py`](https://github.com/mrpostiga/noesis-plugins-official/blob/249d6ed953de3caf40376c8113e2bcd2b7a43a2d/finale00/fmt_DragonOath_mesh.py) for the online game Dragon Oath, whose names are Chinese text in GB 18030, and [`fmt_TL_mesh.py`](https://github.com/mrpostiga/noesis-plugins-official/blob/249d6ed953de3caf40376c8113e2bcd2b7a43a2d/demonsangel/fmt_TL_mesh.py) for Torchlight
 
 ## Samples
 
@@ -120,3 +122,5 @@ A quaternion is stored in the order x, y, z, w.
 - [OgreHardwareVertexBuffer.h](https://github.com/OGRECave/ogre/blob/537f1d94699b3f61e896cb2f7dbaed75a12d0f74/OgreMain/include/OgreHardwareVertexBuffer.h)
 - [ogremeshxml.dtd](https://github.com/OGRECave/ogre/blob/537f1d94699b3f61e896cb2f7dbaed75a12d0f74/Tools/XMLConverter/docs/ogremeshxml.dtd)
 - [OgreBinarySerializer.cpp](https://github.com/assimp/assimp/blob/b4af70c194cb7a8d35a3f32e8fe464c28e9a6809/code/AssetLib/Ogre/OgreBinarySerializer.cpp)
+- [`fmt_DragonOath_mesh.py`](https://github.com/mrpostiga/noesis-plugins-official/blob/249d6ed953de3caf40376c8113e2bcd2b7a43a2d/finale00/fmt_DragonOath_mesh.py)
+- [`fmt_TL_mesh.py`](https://github.com/mrpostiga/noesis-plugins-official/blob/249d6ed953de3caf40376c8113e2bcd2b7a43a2d/demonsangel/fmt_TL_mesh.py)

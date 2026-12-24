@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "samples", "original software", "date", "developer"]
+needs: ["developer", "samples", "original software", "date"]
 ---
 
 # GMS TIN (triangulated ground surface)

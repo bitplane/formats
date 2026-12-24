@@ -26,7 +26,7 @@ SFF is the scene format of RTrace, a ray tracer by António Costa. It is a text 
 
 ## How to recognise it
 
-Text with no signature. The first line is a comment for the camera section, and the next lines hold plain numbers. The sections always come in the same order.
+Text with no signature. The first line is a comment for the camera section, in the author's examples `view`, and the next lines hold plain numbers. The sections always come in the same order.
 
 ## Versions and variants
 
@@ -38,6 +38,7 @@ No program that opens these files today was found.
 
 ## Documentation
 
+- [The author's own text, "The SFF ray-tracing format, Version 8", 1993](http://web.archive.org/web/2015id_/http://www.fileformat.info/format/rtrace/spec/ab5e40bcbf8c4be992f00d957cff9f13/text.txt), an archive copy
 - [Description in the Encyclopedia of Graphics File Formats, after the author's text "The SFF Ray-Tracing Format, Version 8"](https://www.fileformat.info/format/rtrace/egff.htm)
 
 ## Samples
@@ -60,7 +61,7 @@ None recorded yet.
 | Colours | a comment line, the background colour, the surrounding light |
 | Lights | a comment line, one line per light, an empty line |
 | Surfaces | a comment line, one line per surface, an empty line |
-| Objects | one line per object or change of position, and more lines for some of them |
+| Objects | a comment line, one line per object or change of position, more lines for some of them, an empty line |
 
 Lights begin with a code: 1 for a point with place and colour; 2 for a directed light, which adds a direction, an angle and a factor; 3 for a light with a size, which adds a radius and a number of samples. A light with a negative brightness does not get weaker with distance.
 
@@ -72,18 +73,26 @@ Objects begin with a code, the number of the surface (the first is 1) and an ind
 |---|---|
 | 1 | sphere: centre and radius |
 | 2 | box: centre and half of each size |
-| 3 | patches: shift, three scales and a file name, or `-` for data in the lines below; 12 points per patch |
-| 4 | cone or cylinder without lids: centre and radius at one end, centre and radius at the other |
+| 3 | patches: shift, three scales and a file name, or `-` for data in the lines below: lines with 12 numbers of points (from 1), an empty line, the list of points |
+| 4 | cone or cylinder without lids: centre and radius at the top, centre and radius at the bottom; the top may not be the wider end |
 | 5 | polygons: shift, scales, file name or `-`; lines with a count and the numbers of the corners (from 1), an empty line, the list of points, an empty line; corners run counter-clockwise |
-| 6 | triangles with a normal at each corner, counter-clockwise |
-| 7 | text with depth |
+| 6 | triangles, counter-clockwise: shift, scales, file name or `-`; then one line per triangle with point and normal for each corner |
+| 7 | text with depth: name of a file or lines with the words `spacing`, `orientation`, `encoding`, `font`, `scale` and `at` |
 | 64 | texture for an object: kind of texture, object number, matrix and own data |
+| 65 | change of an object: object number and matrix |
+| 66 | solids: 0 begins the first part and gives surface, refraction and the operation (0 union, 1 subtraction, 2 intersection), 1 begins the second part, 2 ends it |
+| 67 | group: 0 begins it, 1 ends it |
 
-More codes change the position, size and rotation of what follows.
+For the codes 64 and 65 the object number 0 stands for the object just before, and 1 for the first one in the file. The matrix has 16 numbers, column by column. The last four are mostly 0 0 0 1; in the author's example the shift stands at the places 4, 8 and 12.
+
+There are 21 textures, numbered from 0. Among them are 1 checker, 4 marble, 7 wood, 14 agate, 16 granite and 18 a picture. In older files the textures stand in a section of their own after the objects, without the code 64.
+
+The fonts for code 7 are text files too (PPF). A line `/name` begins a character, then comes the number of its closed outlines, for each outline the number of its pieces, and for each piece a line `l x y` (straight) or `c` with three points (curve). A second kind of file (PPE) gives each number of a character its name.
 
 ## Open questions and notes
 
-The numbers of the codes for changes of position were not copied here. The author's own document was not found, and the program itself was not looked at.
+- By the author, SFF is awkward to write by hand. He made the format SCN to replace it, and a converter SCN2SFF.
+- The program itself was not looked at. A search in December 2026 found no copy of its source at a place that could be opened.
 
 ## Sources
 

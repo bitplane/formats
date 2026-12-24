@@ -17,16 +17,16 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "appendix C of the IRIS Showcase user's guide", "release date"]
+needs: ["samples", "release date"]
 ---
 
 # Showcase 3D object (SGO)
 
-SGO is a simple binary format for coloured surfaces with normals. Silicon Graphics used it for 3D objects in its presentation program IRIS Showcase.
+SGO (Silicon Graphics Object) is a simple binary format for coloured surfaces with normals. Silicon Graphics used it for 3D objects in its presentation program IRIS Showcase.
 
 ## How to recognise it
 
-The first two bytes are `54 24` (hexadecimal). All numbers have the most significant byte first.
+The first four bytes are `00 00 54 24` (hexadecimal): the number 5424 as a 32-bit word with the most significant byte first.
 
 ## Versions and variants
 
@@ -39,7 +39,7 @@ No program that opens these files today was found.
 ## Documentation
 
 - [Description in the Encyclopedia of Graphics File Formats](https://www.fileformat.info/format/sgo/egff.htm)
-- The original description is appendix C of Silicon Graphics' "IRIS Showcase User's Guide"; not opened for this page
+- [Silicon Graphics' own description, 1993](http://web.archive.org/web/2015id_/http://www.fileformat.info/format/sgo/spec/9063472f54e9479289184c8f356785c7/text.txt), an archive copy; it ends with a small program in C that writes a file. By the encyclopedia the text is also appendix C of the "IRIS Showcase User's Guide"
 
 ## Samples
 
@@ -55,18 +55,18 @@ None recorded yet.
 
 ## Technical specification
 
-After the two bytes of the signature come the parts of the object, one after another. Each begins with a 32-bit code.
+The file is a list of 32-bit words. After the first word come the parts of the object, one after another. Each begins with a code.
 
 | Code | Part |
 |---|---|
 | 1 | list of quadrilaterals |
 | 2 | list of triangles |
 | 3 | triangle mesh |
-| 4 | end; only the code, and nothing after it |
+| 4 | end of the file; nothing comes after it |
 
-A list goes on with a 32-bit count of the 32-bit words of its data, which does not include the code and the count itself. The data are the corners, each with nine 32-bit floats: the normal (x, y, z), the colour (red, green, blue) and the position (x, y, z). Four corners make a quadrilateral, three a triangle.
+**Lists.** The second word is the number of words in the data; the code and this word don't count. The data are the corners. Each has nine 32-bit floating-point numbers, thus 36 bytes: the normal (x, y, z), the colour (red, green, blue, from 0 to 1) and the position (x, y, z). Four corners make a quadrilateral, three a triangle.
 
-A mesh goes on with the size of its data, the size of the corners in words and the corners themselves, as above. After them come the instructions for the mesh: a 32-bit code, a count, and so many numbers of corners.
+**Mesh.** The second word is again the number of words in the data. The next one is the number of words that the corners take, nine for each. The corners follow as above, and then the instructions. An instruction has a code, a count, and as many references to corners. A reference is the position of a corner in bytes, counted from the first corner; the third corner has the number 72.
 
 | Instruction | Meaning |
 |---|---|
@@ -75,9 +75,13 @@ A mesh goes on with the size of its data, the size of the corners in words and t
 | 3 | end the strip and begin a new one |
 | 4 | end of the mesh |
 
+The instruction 4 has no count after it in the examples of the description.
+
 ## Open questions and notes
 
-The description contradicts itself in two places. It calls the record of a corner 18 bytes long, but nine floats of 32 bits take 36 bytes. And it gives the size of the mesh data in words in one place and in bytes in another. A real file would settle both. No second reader is known.
+- The two descriptions differ. The encyclopedia gives a mark of two bytes, 18 bytes for a corner, and numbers of corners instead of positions in bytes. This page follows Silicon Graphics' text and the example program in it.
+- One example in Silicon Graphics' text gives a number of words that doesn't fit its own sum.
+- No source code of a reader was found in a search in December 2026.
 
 ## Sources
 

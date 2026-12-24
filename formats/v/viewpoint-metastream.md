@@ -30,9 +30,8 @@ The `.mtx` file is text and starts with `<MTSScene Version="`.
 
 ## Versions and variants
 
-| Size | Meaning |
-|---|---|
 | Ending | Contents |
+|---|---|
 | `.mtx` | the scene as XML |
 | `.mtz` | the same, compressed |
 | `.mts` | compressed geometry and textures |

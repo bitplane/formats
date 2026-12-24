@@ -78,7 +78,8 @@ Numbers have the low byte first. Coordinates are floating-point numbers of 4 byt
 
 ## Open questions and notes
 
-- No second reader was looked for. Where materials and textures are named is not known.
+- The program [JadeView](https://github.com/karozero/jadeview) for Windows shows the models of the PC version and saves them as GLB. Its reader is not among the published source, so it could not be compared.
+- Where materials and textures are named is not known.
 
 ## Sources
 

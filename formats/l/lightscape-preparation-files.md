@@ -30,9 +30,8 @@ Not known. No description of the contents was found, only the endings.
 
 ## Versions and variants
 
-| Size | Meaning |
-|---|---|
 | Ending | Contents |
+|---|---|
 | `.lp` | preparation file: the whole model before the calculation; the main format |
 | `.ls` | solution file: the result |
 | `.blk` | block file: materials, lights and geometry that can be loaded in parts |

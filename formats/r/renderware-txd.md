@@ -68,6 +68,7 @@ None recorded yet.
 - [DDS](../d/directdraw-surface.md): also keeps DXT pictures
 - Later Grand Theft Auto games use other files: `.wtd`, `.xtd`, `.ctd`, `.ytd`
 - [RAGE texture dictionary](../r/rage-texture-dictionary.md): textures of the later Grand Theft Auto games
+- [RenderWare DFF](../r/renderware-dff.md): the models that use these textures
 
 ## Technical specification
 

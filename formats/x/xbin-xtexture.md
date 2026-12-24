@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [XGEOM and XSKIN](../x/xbin-xgeom-xskin.md): models kept in the same kind of file
 
 ## Technical specification
 

@@ -37,12 +37,14 @@ None recorded.
 | Program | What it does |
 |---|---|
 | Game Extractor | takes SBF files apart and shows the meshes of the PC version |
+| QuickBMS with the script `sega_rally_2007.bms` | unpacks SBF files and saves the data of each block |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
 - Description of the container, in Japanese, by a third party who writes tools for the game: [SBF_format.md](https://github.com/chmcl95/SEGA_Rally_REVO/blob/ec6d1857f8d3829df3ca21d55dd9e150d1f85e26/Document/SBF_format.md). The repository says that AI tools helped with it.
+- [Script for QuickBMS](http://aluigi.org/bms/sega_rally_2007.bms) by Luigi Auriemma, for the container
 - Game Extractor, reader for the meshes: [Viewer_SBF_SBZ1_MESH.java](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_SBF_SBZ1_MESH.java)
 
 ## Samples

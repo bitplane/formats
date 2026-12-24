@@ -74,7 +74,7 @@ A corner point begins with its position, 3 floating-point numbers. Three indices
 ## Open questions and notes
 
 - The sizes stand behind the data they describe, so a reader has to skip forward first.
-- No second reader was looked for.
+- A web search and a search of the repositories on GitHub in December 2026 found no other description or reader.
 
 ## Sources
 

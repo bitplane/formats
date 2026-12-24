@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["developer", "developer", "samples", "first released"]
+needs: ["developer", "samples", "first released"]
 ---
 
 # Live for Speed car model (CMX)

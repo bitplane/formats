@@ -70,7 +70,7 @@ Near the end stand two blocks that are understood, each with its length:
 ## Open questions and notes
 
 - The comments in the reader say often that something is a guess. A page with the full layout would need another source.
-- A search on GitHub found no other reader.
+- A web search and a search of the repositories on GitHub in December 2026 found no other description or reader.
 
 ## Sources
 

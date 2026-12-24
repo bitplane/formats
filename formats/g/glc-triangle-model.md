@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["developer", "developer", "samples", "original software"]
+needs: ["developer", "samples", "original software"]
 ---
 
 # GLC triangle model

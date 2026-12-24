@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "documentation only"
 status: researched
-needs: ["developer", "samples", "original software", "developer"]
+needs: ["developer", "samples", "original software"]
 ---
 
 # BMF0 foot scan (FleetFeet, Volumental)

@@ -73,7 +73,7 @@ A corner point begins with its position, 3 floating-point numbers.
 
 ## Open questions and notes
 
-- A search on GitHub found no other reader.
+- A web search and a search of the repositories on GitHub in December 2026 found no other description or reader.
 
 ## Sources
 

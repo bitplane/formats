@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "documentation only"
 status: researched
-needs: ["developer", "samples", "developer"]
+needs: ["developer", "samples"]
 ---
 
 # VEF (vertices, edges, faces)

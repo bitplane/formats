@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "developer", "samples", "original software"]
+needs: ["date", "developer", "samples", "original software"]
 ---
 
 # MDD point cache

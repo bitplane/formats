@@ -66,6 +66,7 @@ None recorded yet.
 
 - [Fiberworks draft (DTX)](../f/fiberworks-dtx.md): a weaving format with the same ending
 - [DirectDraw Surface](../d/directdraw-surface.md): uses the same DXT blocks
+- [LithTech ABC](../l/lithtech-abc.md) and [LTB](../l/lithtech-ltb.md): the models, and [DAT](../l/lithtech-dat.md): the maps of the engine
 
 ## Technical specification
 

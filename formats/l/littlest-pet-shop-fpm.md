@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "developer"]
+needs: ["date", "developer", "samples", "original software"]
 ---
 
 # Littlest Pet Shop model (FPM)
 
-Models of the game Littlest Pet Shop for Windows. A file holds groups, a group holds parts, and each part has its own corner points and a triangle strip. The game of the same name for Android has the format [Littlest Pet Shop model (RK)](../l/littlest-pet-shop-rk.md).
+Models of the game Littlest Pet Shop for Windows. A file holds groups, a group holds parts, and each part has its own corner points and a triangle strip. The game of the same name for Android has the format [Gameloft model (RK)](../l/littlest-pet-shop-rk.md).
 
 ## How to recognise it
 
@@ -87,7 +87,7 @@ After some fields of 2 bytes come the number of indices, the bytes per corner po
 
 ## Open questions and notes
 
-- A search on GitHub found no other reader.
+- A web search and a search of the repositories on GitHub in December 2026 found no other description or reader.
 
 ## Sources
 

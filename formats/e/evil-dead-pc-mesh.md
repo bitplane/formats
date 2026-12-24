@@ -75,7 +75,8 @@ Three lists follow:
 
 ## Open questions and notes
 
-- A search on GitHub found no other reader.
+- A web search and a search of the repositories on GitHub in December 2026 found no other description or reader.
+- By [a discussion of 2019](https://www.zenhax.com/viewtopic.php@t=12869.html) the archives of Evil Dead: Regeneration for the PC hold files of the library RenderWare. That makes this game an unlikely source of the format.
 
 ## Sources
 

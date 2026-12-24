@@ -70,7 +70,7 @@ Numbers have the low byte first. Every block has a name of 32 bytes, a count (4 
 ## Open questions and notes
 
 - Which game it is exactly, who made it and when is not known. The archives of the game begin with the word `AGAMEENGINE`, according to the name of the reader.
-- A search on GitHub for the names of the blocks found only this reader.
+- A web search and a search on GitHub for the game and the names of the blocks in December 2026 found only this reader.
 
 ## Sources
 

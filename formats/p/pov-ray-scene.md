@@ -30,9 +30,8 @@ A text file. There is no signature. Typical words are `camera {`, `light_source 
 
 ## Versions and variants
 
-| Size | Meaning |
-|---|---|
 | Ending | Use |
+|---|---|
 | `.pov` | the scene |
 | `.inc` | parts for other scenes: colours, textures, shapes, commands |
 

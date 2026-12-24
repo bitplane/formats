@@ -46,7 +46,7 @@ None recorded yet.
 
 ## Original software
 
-The Ray Tracing News of 1990 and 1991 lists the program among ray tracers that were free at the time. No copy was looked for.
+The Ray Tracing News of 1990 and 1991 lists the program among ray tracers that were free at the time. A search in December 2026 found no source code at a place that could be opened.
 
 ## Related formats
 

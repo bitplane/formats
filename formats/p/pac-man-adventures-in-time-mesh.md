@@ -72,7 +72,8 @@ Chunks named `ANIM` and `KMSH` can follow. The reader doesn't use them.
 
 ## Open questions and notes
 
-- A search on GitHub found no other reader.
+- A web search and a search of the repositories on GitHub in December 2026 found no other description or reader.
+- The files of the game have the ending `tod`. Game Extractor takes them apart and gives the ending `mesh` to the pieces described here.
 
 ## Sources
 

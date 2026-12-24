@@ -82,7 +82,7 @@ The record named in field 7 has three unknown numbers and the position of the da
 
 ## Open questions and notes
 
-- A search on GitHub found no other reader.
+- A web search and a search of the repositories on GitHub in December 2026 found no other description or reader.
 
 ## Sources
 

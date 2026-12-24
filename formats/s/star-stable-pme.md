@@ -81,7 +81,7 @@ Numbers have the low byte first. A text has its length in front (4 bytes).
 ## Open questions and notes
 
 - The kinds look like the flags with which Direct3D 9 describes corner points (2 for the position, 16 for the normal, 64 for a colour, 256 or 512 for one or two pairs of texture coordinates). The sizes fit this. It is a conclusion of this page; the reader doesn't say so.
-- No second reader was looked for.
+- A web search and a search of the repositories on GitHub in December 2026 found no other description or reader.
 
 ## Sources
 
