@@ -65,6 +65,7 @@ None recorded yet.
 
 - [Nintendo DS NCGR / NCLR / NSCR](../n/nintendo-ds-ncgr-nclr-nscr.md): the tiles and colours
 - [Nintendo DS font (NFTR)](../n/nintendo-nitro-font.md): fonts for the same console
+- [NITRO-CHARACTER files (NCG, NCL, NSC, NCE)](../n/nintendo-ds-nccg.md): the same graphics in the development system
 
 ## Technical specification
 

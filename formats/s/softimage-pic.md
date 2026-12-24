@@ -76,7 +76,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [Nintendo DS texture in TGA or PIC (NNS_Tga, NNS_Pic)](../n/nintendo-ds-nns-tga.md): this picture with a texture of the console behind it
 
 ## Technical specification
 

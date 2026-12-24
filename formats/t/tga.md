@@ -117,6 +117,7 @@ None recorded yet.
 ## Related formats
 
 - [Lumena PIX/BPX](../l/lumena-pix-bpx.md): a variant
+- [Nintendo DS texture in TGA or PIC (NNS_Tga, NNS_Pic)](../n/nintendo-ds-nns-tga.md): a TGA file with the texture of the console behind the picture
 
 ## Technical specification
 

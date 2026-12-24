@@ -59,6 +59,7 @@ Might and Magic II: Gates to Another World, for MS-DOS.
 
 ## Related formats
 
+- [Might and Magic II pictures for the Amiga](../m/might-and-magic-2-amiga-graphics.md): the same game on another computer
 - [King's Bounty graphics](../k/kings-bounty-graphics.md), with the same sets of pictures
 - [Might and Magic I pictures (DTA, SCREEN)](../m/might-and-magic-1-graphics.md) and [World of Xeen pictures (Might and Magic IV and V)](../x/xeen-graphics.md)
 

@@ -1,6 +1,6 @@
 # All formats
 
-4731 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+4770 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -698,6 +698,7 @@
 | ~1990 | [Micro Dynamics MARS](formats/m/micro-dynamics-mars.md) | pbt | fax or scanned page | PNGCrushCS only |
 | 1990 | [MIFF](formats/m/miff.md) | miff mif | raster | library |
 | <=1990 | [Might and Magic II pictures (.16, .4)](formats/m/might-and-magic-2-graphics.md) | 16 4 | raster, game graphics, sprite or bitmap font, animation, catalogue or container | open tool |
+| <=1990 | [Might and Magic II pictures for the Amiga (.32, .anm)](formats/m/might-and-magic-2-amiga-graphics.md) | 32 anm | animation, game graphics, sprite or bitmap font | AI-written decoder only |
 | ~1990 | [Monu-CAD](formats/m/monu-cad.md) | mcd mcc mtn fnt | vector | nothing found |
 | ~1990 | [Motif UIL icon](formats/m/motif-uil-icon.md) | uil | icon or cursor | nothing found |
 | ?1990 | [NAS](formats/n/nas.md) | nas | raster | nothing found |
@@ -2495,7 +2496,7 @@
 | ~2004 | [Nikon LIM](formats/n/nikon-lim.md) | lim | scientific or geospatial | open tool |
 | >=2004 | [Nintendo DS banner](formats/n/nintendo-ds-banner.md) | bnr bin sav | raster, icon or cursor, animation | open tool |
 | 2004 | [Nintendo DS cells and cell animations (NCER, NANR)](formats/n/nintendo-ds-ncer-nanr.md) | ncer nanr nmcr nmar | animation, game graphics, sprite or bitmap font | open tool |
-| 2004 | [Nintendo DS NCGR / NCLR / NSCR](formats/n/nintendo-ds-ncgr-nclr-nscr.md) | ncgr nclr nscr | game graphics, sprite or bitmap font | open tool |
+| 2004 | [Nintendo DS NCGR / NCLR / NSCR](formats/n/nintendo-ds-ncgr-nclr-nscr.md) | ncgr ncbr nclr ncpr nscr | game graphics, sprite or bitmap font | open tool |
 | <=2004 | [Nintendo DS textures (NSBTX)](formats/n/nintendo-ds-nsbtx.md) | nsbtx | texture | open tool |
 | <=2004 | [NT-MDT data (MDT)](formats/n/nt-mdt.md) | mdt sxml | scientific or geospatial | open tool |
 | 2004 | [OASIS (chip layout)](formats/o/oasis-chip-layout.md) | oas oasis | vector | open tool |
@@ -2555,6 +2556,7 @@
 | <=2005 | [Lugaru model (SOLID)](formats/l/lugaru-solid.md) | solid | 3D model or scene | open tool |
 | <=2005 | [Molecular Imaging MI (PicoScan)](formats/m/molecular-imaging-mi.md) | mi | raster, scientific or geospatial | open tool |
 | <=2005 | [Molecular Imaging STP](formats/m/molecular-imaging-stp.md) | stp | scientific or geospatial | open tool |
+| <=2005 | [Nanostray texture (TEX.)](formats/n/nanostray-tex.md) | tex | texture | documentation only |
 | <=2005 | [Nanosurf NID and EZD](formats/n/nanosurf-nid.md) | nid ezd | scientific or geospatial | open tool |
 | ~2005 | [NPZ (Npic)](formats/n/npz-npic.md) | npz | scientific or geospatial | open tool |
 | <=2005 | [OGRE mesh and skeleton](formats/o/ogre-mesh-and-skeleton.md) | mesh skeleton | 3D model or scene, animation | open tool |
@@ -2567,6 +2569,8 @@
 | >=2005 | [Playground SDK font (MVEC)](formats/p/playground-mvec-font.md) | mvec | vector | closed program only |
 | >=2005 | [PlayStation GIM (PSP / PS3)](formats/p/playstation-gim.md) | gim | texture | open tool |
 | ~2005 | [PNG Plus](formats/p/png-plus.md) | png | raster | nothing found |
+| <=2005 | [Sonic Rush background (BBG)](formats/s/sonic-rush-bbg.md) | bbg | game graphics, sprite or bitmap font | open tool |
+| <=2005 | [Sonic Rush sprite (BAC)](formats/s/sonic-rush-bac.md) | bac | animation, game graphics, sprite or bitmap font | open tool |
 | 2005 | [Sony SR2](formats/s/sony-sr2.md) | sr2 | camera raw | library |
 | ~2005 | [SRF (Garmin vehicle)](formats/s/srf-garmin-vehicle.md) | srf | raster | library |
 | 2005 | [StuffIt Image Format](formats/s/stuffit-image-format.md) | sif | document, catalogue or container | nothing found |
@@ -2607,6 +2611,8 @@
 | <=2006 | [INTERLIS 2 transfer file](formats/i/interlis-2-xtf.md) | xtf xml | vector, scientific or geospatial | library |
 | 2006 | [Irrlicht scene (IRR)](formats/i/irrlicht-scene.md) | irr | 3D model or scene | open tool |
 | 2006 | [JPEG XR](formats/j/jpeg-xr.md) | jxr hdp wdp jxra jxrs | raster | library |
+| <=2006 | [Jump Ultimate Stars picture (DSIG)](formats/j/jump-ultimate-stars-dig.md) | dig | raster, game graphics, sprite or bitmap font | open tool |
+| <=2006 | [Kirby: Squeak Squad picture (BIN)](formats/k/kirby-squeak-squad-bin.md) | bin | game graphics, sprite or bitmap font | open tool |
 | <=2006 | [Leica LIF](formats/l/leica-lif.md) | lif | scientific or geospatial | open tool |
 | <=2006 | [LiLiM ABM picture](formats/l/lilim-abm.md) | abm | raster, animation | open tool |
 | 2006 | [Microsoft XNA Compiled Format](formats/m/microsoft-xna-compiled-format.md) | xnb | texture | open tool |
@@ -2639,7 +2645,9 @@
 | <=2006 | [SPML (Scanning Probe Microscopy Markup Language)](formats/s/spml.md) | xml spml | scientific or geospatial | open tool |
 | <=2006 | [Spring map and map tiles (SMF, SMT)](formats/s/spring-map.md) | smf smt | texture, game graphics, sprite or bitmap font | open tool |
 | ~2006 | [SymbOS graphic](formats/s/symbos-graphic.md) | sgx | raster | open tool |
+| <=2006 | [Tales of the Tempest graphics (NBM, ANA, APA, ASC)](formats/t/tales-of-the-tempest-nbm.md) | nbm ana apa asc | raster, game graphics, sprite or bitmap font | open tool |
 | ?2006 | [TAP (Tencent)](formats/t/tap-tencent.md) | tap | raster | open tool |
+| <=2006 | [Tetris DS graphics](formats/t/tetris-ds-graphics.md) | cz bdz blz clz chr plz slz objs | game graphics, sprite or bitmap font | open tool |
 | <=2006 | [Titan Quest TEX texture](formats/t/titan-quest-tex.md) | tex | texture, animation | open tool |
 | <=2006 | [TUNDRA](formats/t/tundra.md) | tnd | text or character art | open tool |
 | ~2006 | [Unreal Engine Texture2D](formats/u/unreal-engine-texture2d.md) | uasset texture2d | texture | open tool |
@@ -2647,11 +2655,13 @@
 | 2006 | [V.Flash PTX](formats/v/v-flash-ptx.md) | ptx | raster | open tool |
 | ~2006 | [Weresc CADE drawing](formats/w/weresc-cade-drawing.md) | dtc | vector | closed program only |
 | >=2006 | [Wii save banner (WIBN)](formats/n/nintendo-wii-save-banner.md) | bin | raster, icon or cursor, animation | open tool |
+| <=2006 | [Wild Magic image (WMIF)](formats/w/wild-magic-wmif.md) | wmif wmpf | texture | library |
 | <=2006 | [Windows CE Emulator skin](formats/w/windows-ce-emulator-skin.md) | xml bmp png | raster, document, catalogue or container | closed program only |
 | 2006 | [XPS / OpenXPS](formats/x/xps-openxps.md) | xps oxps | vector | library |
 | <=2006 | [Zygo MetroPro DAT](formats/z/zygo-metropro-dat.md) | dat | scientific or geospatial | open tool |
 | <=2007 | [Bishop BSG](formats/b/bishop-bsg.md) | bsg | raster | open tool |
 | <=2007 | [BMZ (ZLC3)](formats/b/bmz-zlc3.md) | bmz | raster | open tool |
+| <=2007 | [Bomberman Land Touch! 2 graphics (BLDT)](formats/b/bomberman-land-touch-2-bldt.md) |  | game graphics, sprite or bitmap font | open tool |
 | ~2007 | [C64 MUIFLI Editor](formats/c/c64-muifli-editor.md) | mui | raster | open tool |
 | <=2007 | [Caramel BOX FCB (fcb1)](formats/c/caramel-box-fcb.md) | fcb | raster | open tool |
 | 2007 | [CgBI](formats/c/cgbi.md) | png | raster | open tool |
@@ -2678,6 +2688,8 @@
 | 2007 | [Paint-by-number puzzle XML (webpbn)](formats/w/webpbn-xml-puzzle.md) | xml | raster, vector | open tool |
 | 2007 | [Pixel Perfect](formats/p/pixel-perfect.md) | pp ppp | raster | open tool |
 | <=2007 | [Pocket Tunes skin](formats/p/pocket-tunes-skin.md) | pdb xml | catalogue or container | closed program only |
+| <=2007 | [Professor Layton animation (.arc, .arj)](formats/l/layton-animation.md) | arc arj | animation, game graphics, sprite or bitmap font | open tool |
+| <=2007 | [Professor Layton background (.arc, .bgx, .arb)](formats/l/layton-background.md) | arc bgx arb | raster | open tool |
 | <=2007 | [Propeller MGR picture](formats/p/propeller-mgr.md) | mgr | raster, animation | open tool |
 | 2007 | [PXM (Pixelmator)](formats/p/pxm-pixelmator.md) | pxm | raster | nothing found |
 | <=2007 | [QLIE ABMP picture set](formats/q/qlie-abmp.md) | b | raster, animation, catalogue or container | open tool |
@@ -2695,6 +2707,7 @@
 | <=2007 | [Spider-Man 3 APK texture](formats/s/spider-man-3-apk-texture.md) | apk | texture | open tool |
 | <=2007 | [Supreme Commander model and animation (SCM, SCA)](formats/s/supreme-commander-scm.md) | scm sca | 3D model or scene, animation | open tool |
 | 2007 | [TerraSAR-X / COSAR](formats/t/terrasar-x-cosar.md) | cos | scientific or geospatial | open tool |
+| <=2007 | [Time Ace background](formats/t/time-ace-background.md) |  | raster | open tool |
 | <=2007 | [Two Worlds and Two Worlds II model (VDF)](formats/t/two-worlds-2-vdf.md) | vdf mtr | 3D model or scene | open tool |
 | 2007 | [Uniform Office Format (UOF)](formats/u/uniform-office-format.md) | uop uof | document, catalogue or container, vector | open tool |
 | <=2007 | [WALTOP Digital Ink Pad page](formats/w/waltop-digital-ink-top.md) | top | vector | open tool |
@@ -2759,10 +2772,12 @@
 | <=2008 | [TopCat SPD picture](formats/t/topcat-spd.md) | spd | raster | open tool |
 | <=2008 | [Valkyria ODN picture](formats/v/valkyria-odn-picture.md) |  | raster | open tool |
 | ~2008 | [Vizrt Binary Image (VBN)](formats/v/vizrt-binary-image.md) | vbn | raster | library |
+| <=2008 | [Walk with Me texture (NTF, XTF)](formats/w/walk-with-me-ntf.md) | ntf xtf | texture, catalogue or container | documentation only |
 | <=2008 | [World of Warcraft model view (SKIN)](formats/w/world-of-warcraft-skin.md) | skin | 3D model or scene | open tool |
 | <=2008 | [Wyko OPD](formats/w/wyko-opd.md) | opd asc | scientific or geospatial | open tool |
 | ~2008 | [X3P (ISO 5436-2, ISO 25178-72)](formats/x/x3p.md) | x3p | scientific or geospatial | open tool |
 | ~2008 | [ZX Spectrum SpecSCII](formats/z/zx-spectrum-specscii.md) | zxs | text or character art | open tool |
+| <=2009 | [999 sprites (SIR0, AT6P)](formats/0-9/999-sir0.md) |  | game graphics, sprite or bitmap font | open tool |
 | <=2009 | [A.P.E. Research DAT](formats/a/ape-research-dat.md) | dat | scientific or geospatial | open tool |
 | ~2009 | [Abyss Engine AEI](formats/a/abyss-engine-aei.md) | aei | texture | open tool |
 | <=2009 | [ACE2 height grid](formats/a/ace2-height-grid.md) | ace2 | scientific or geospatial | library |
@@ -2812,6 +2827,7 @@
 | <=2009 | [Sensolytics](formats/s/sensolytics-dat.md) | dat | scientific or geospatial | open tool |
 | <=2009 | [ShiinaRio MI4 picture](formats/s/shiinario-mi4.md) | mi4 | raster | open tool |
 | <=2009 | [ShiinaRio S25 picture](formats/s/shiinario-s25.md) | s25 | raster | open tool |
+| <=2009 | [Shining Force Feather graphics (CG4, CG8, SC4, SC8, CGT)](formats/s/shining-force-feather-cg4.md) | pac | game graphics, sprite or bitmap font, texture, catalogue or container | open tool |
 | <=2009 | [SKN and SKL model (League of Legends)](formats/l/league-of-legends-skn.md) | skn skl | 3D model or scene | open tool |
 | ~2009 | [SlideShow for VBXE](formats/s/slideshow-for-vbxe.md) | dap | raster | open tool |
 | <=2009 | [SPIP ASCII](formats/s/spip-ascii.md) | asc | scientific or geospatial | open tool |
@@ -2839,6 +2855,7 @@
 | <=2010 | [GameMaker data file (data.win)](formats/g/gamemaker-data-win.md) | win | texture, game graphics, sprite or bitmap font, catalogue or container | open tool |
 | ~2010 | [Garmin JNX tile map](formats/g/garmin-jnx-tile-map.md) | jnx | scientific or geospatial | library |
 | ~2010 | [Generic Tagged Arrays (GTA)](formats/g/generic-tagged-arrays.md) | gta | scientific or geospatial | open tool |
+| <=2010 | [Ghost Trick graphics](formats/g/ghost-trick-graphics.md) |  | game graphics, sprite or bitmap font, texture, animation | open tool |
 | <=2010 | [Glopus Map File (GMF)](formats/g/glopus-map-file.md) | gmf | scientific or geospatial, catalogue or container | open tool |
 | <=2010 | [Gwyddion Simple Field (GSF)](formats/g/gwyddion-simple-field.md) | gsf | scientific or geospatial | open tool |
 | <=2010 | [Heidelberg Spectralis raw export (VOL)](formats/h/heidelberg-vol.md) | vol | scientific or geospatial | library |
@@ -2858,6 +2875,7 @@
 | <=2010 | [Michael Jackson: The Experience BIN textures](formats/m/michael-jackson-the-experience-bin.md) | bin | texture | open tool |
 | <=2010 | [MSH mesh (Dragon Nest)](formats/d/dragon-nest-msh.md) | msh | 3D model or scene | open tool |
 | 2010 | [NES Screen Tool files](formats/n/nes-screen-tool.md) | nam map atr pal rle nss | game graphics, sprite or bitmap font | open tool |
+| <=2010 | [Ni no Kuni map picture (TMAP)](formats/n/ni-no-kuni-tmap.md) |  | raster, catalogue or container | open tool |
 | ~2010 | [Olympus cellSens VSI](formats/o/olympus-cellsens-vsi.md) | vsi ets | scientific or geospatial | open tool |
 | <=2010 | [Olympus LEXT](formats/o/olympus-lext.md) | lext | scientific or geospatial | open tool |
 | <=2010 | [OruxMaps map (OTRK2.XML)](formats/o/oruxmaps-map.md) | xml db omc2 | scientific or geospatial, catalogue or container | open tool |
@@ -2930,6 +2948,7 @@
 | ~2011 | [Ventana BIF slide](formats/v/ventana-bif-slide.md) | bif | scientific or geospatial | library |
 | <=2011 | [Virtual textures of Rage (.pages)](formats/r/rage-virtual-texture.md) | pages page vmtr | texture | closed program only |
 | <=2011 | [WALTEX (Where's My Water?)](formats/w/waltex.md) | waltex | texture | library; open tool |
+| <=2011 | [Wild Magic texture (WMTF)](formats/w/wild-magic-wmtf.md) | wmtf | texture | library |
 | <=2011 | [WITec ASCII export](formats/w/witec-ascii.md) | dat | scientific or geospatial | open tool |
 | <=2011 | [WITec Project](formats/w/witec-project-wip.md) | wip wid | scientific or geospatial | open tool |
 | <=2011 | [Zeiss SEM images](formats/z/zeiss-sem-tiff.md) | tif | scientific or geospatial | open tool |
@@ -2963,6 +2982,7 @@
 | <=2012 | [NanoScanTech NSTDAT](formats/n/nanoscantech-nstdat.md) | nstdat | scientific or geospatial | open tool |
 | ~2012 | [Nitrogen Fingers Paint](formats/n/nitrogen-fingers-paint.md) | nfp | raster | open tool |
 | 2012 | [OpenVDB volume image](formats/o/openvdb-volume-image.md) | vdb | scientific or geospatial | open tool |
+| <=2012 | [Pokémon Conquest graphics (GBCS, STL, LINK)](formats/p/pokemon-conquest-graphics.md) | g2dr all | raster, game graphics, sprite or bitmap font, catalogue or container | open tool |
 | 2012 | [PWG Raster](formats/p/pwg-raster.md) |  | raster | open tool |
 | ~2012 | [Pyxel Edit](formats/p/pyxel-edit.md) | pyxel | animation | open tool |
 | <=2012 | [QLIE DPNG picture](formats/q/qlie-dpng.md) | png | raster | open tool |
@@ -3317,6 +3337,7 @@
 |  | [AdvSys3 GWD](formats/a/advsys3-gwd.md) | gwd | raster | open tool |
 |  | [Aegis icon pack](formats/a/aegis-icon-pack.md) | zip | icon or cursor, document, catalogue or container | open tool |
 |  | [AGSI TIL tiled picture](formats/a/agsi-til.md) | til | raster | open tool |
+|  | [AI Igo DS graphics (ANCL, ANCG, ANSC, ATEX, BIN)](formats/a/ai-igo-ds-graphics.md) | ancl ancg ansc atex bin r00 | game graphics, sprite or bitmap font, texture | open tool |
 |  | [AIF texture (Little Battlers Experience)](formats/l/level-5-aif.md) | aif | texture | open tool |
 |  | [Aika Online texture (JIT)](formats/a/aika-online-jit.md) | jit | texture | open tool |
 |  | [AIMP skin project (ACSJ)](formats/a/aimp-skin-project.md) | acs5proj | raster, catalogue or container | AI-written decoder only |
@@ -3564,6 +3585,7 @@
 |  | [Consoleet glyph (CLT)](formats/c/consoleet-glyph.md) | txt | game graphics, sprite or bitmap font, text or character art | open tool |
 |  | [Continent of the Ninth models (R3M, R3CM)](formats/c/continent-of-the-ninth-r3m-r3cm.md) | r3m r3cm | 3D model or scene | open tool |
 |  | [ConvImgCpc screen (SCR, CMP)](formats/c/convimgcpc-screen.md) | scr cmp | raster | open tool |
+|  | [Cooking Coach picture (PMB, TTLP)](formats/c/cooking-coach-pmb.md) |  | raster | documentation only |
 | unknown | [CoStar and Dymo LabelWriter raster](formats/c/costar-labelwriter.md) |  | raster image | nothing found |
 |  | [CPix photo formats (EJPG, DualPhoto, PL, EPL, EMPO)](formats/c/cpix-photolist-encrypted-jpeg.md) | ejpg empo epl pl | raster, document, catalogue or container | closed program only |
 |  | [Crash Bandicoot: The Wrath of Cortex texture](formats/w/wrath-of-cortex-txm0.md) | hgo gsc nus | raster, texture | open tool |
@@ -3852,6 +3874,7 @@
 |  | [Greebles GSIF picture](formats/g/greebles-gsif.md) | rsrc | game graphics, sprite or bitmap font, raster | open tool |
 | unknown | [Greenfish Icon Editor Pro document](formats/g/greenfish-icon-editor.md) | gfi gfie | icon or cursor, raster image | open tool |
 |  | [Gremlin Digital Video (GDV)](formats/g/gremlin-gdv.md) | gdv | video | open tool |
+|  | [GRF graphics file of grit and BlocksDS](formats/n/nds-homebrew-grf.md) | grf | game graphics, sprite or bitmap font, texture | open tool |
 |  | [GSC Geogrid](formats/g/gsc-geogrid.md) |  | scientific or geospatial | library |
 |  | [GsPack picture](formats/g/gspack-pic.md) | pic grp | raster | open tool |
 |  | [GSX K2 bitmap](formats/g/gsx-k2.md) | k2 | raster | open tool |
@@ -3894,6 +3917,7 @@
 |  | [HsMovie (NEC)](formats/n/nec-hsmovie.md) | mov | video | open tool |
 |  | [Huawei and Honor Phone Theme](formats/h/huawei-theme.md) | hwt hnt | raster, catalogue or container | open tool |
 |  | [Huawei Watch Face](formats/h/huawei-watchface.md) | hwt | raster, catalogue or container | open tool |
+|  | [Hudson graphics for the Nintendo DS](formats/h/hudson-nintendo-ds-graphics.md) |  | game graphics, sprite or bitmap font | open tool |
 |  | [Hudson HVQM2](formats/h/hudson-hvqm2.md) | hvqm | video | open tool |
 |  | [Hudson HVQM4 (H4M)](formats/h/hudson-hvqm4.md) | h4m | video | open tool |
 |  | [Hullform hull](formats/h/hullform-hull.md) | hud | 3D model or scene | closed program only |
@@ -3935,6 +3959,7 @@
 |  | [Innova AutoPilot quilting path (PAT)](formats/i/innova-autopilot-pat.md) | pat | vector | open tool |
 | unknown | [Insta360 INSP photo](formats/i/insta360-insp.md) | insp | raster image | open tool |
 |  | [Intel DVI AVSS](formats/i/intel-avss-dvi.md) | avs | video | open tool |
+|  | [Intelligent Systems graphics (ICG, ICL, ISC, ACG, ACL, ASC, AOB)](formats/i/intelligent-systems-icg-isc.md) | icg icl isc acg acl asc aob | game graphics, sprite or bitmap font | open tool |
 |  | [IntelliQuilter quilting path (IQP)](formats/i/intelliquilter-iqp.md) | iqp | vector | open tool |
 |  | [Interheart HMP hover map](formats/i/interheart-hmp.md) | hmp | raster | open tool |
 |  | [Interleaf Printerleaf document](formats/i/interleaf-printerleaf.md) | pl | document, catalogue or container | closed program only |
@@ -4155,6 +4180,7 @@
 |  | [NAGS NGP picture](formats/n/nags-ngp.md) | ngp | raster | open tool |
 |  | [NanoFocus NMS height map](formats/n/nanofocus-nms.md) | nms | scientific or geospatial | library |
 | unknown | [Nanosurf NHF](formats/n/nanosurf-nhf.md) | nhf | scientific or geospatial | open tool |
+|  | [Naruto graphics for the Nintendo DS (ACL, ACG, ASC)](formats/n/naruto-nintendo-ds-graphics.md) | acl acg asc | game graphics, sprite or bitmap font | open tool |
 |  | [NaviComputer map](formats/n/navicomputer-map-nmap.md) | nmap | raster, document, catalogue or container | open tool |
 |  | [NCH Software project (LSDF)](formats/n/nch-software-project.md) | ppp drp ccd ddp 3dp wpp cdo voxal mpdp deproj ecf | document, catalogue or container, raster and vector | closed program only |
 |  | [Neato MediaFACE label](formats/m/mediaface-label.md) | ntf mfp ntp ntt | document, catalogue or container | closed program only |
@@ -4177,10 +4203,18 @@
 |  | [Nintendo 3DS HOME Menu theme](formats/n/nintendo-3ds-home-menu-theme.md) | bin | texture, catalogue or container | open tool |
 |  | [Nintendo Anime Channel texture (3DST)](formats/n/nintendo-anime-channel-3dst.md) | 3dst | texture | open tool |
 |  | [Nintendo console font (BRFNT, BCFNT, BFFNT)](formats/n/nintendo-bffnt.md) | bffnt bcfnt brfnt brfna | game graphics, sprite or bitmap font | open tool |
+|  | [Nintendo DS bare graphics files (NTFT, NBFC, NBFS)](formats/n/nintendo-ds-ntft.md) | ntft ntfp nbfc nbfp nbfs plt char | texture, game graphics, sprite or bitmap font | open tool |
 |  | [Nintendo DS font (NFTR)](formats/n/nintendo-nitro-font.md) | nftr | game graphics, sprite or bitmap font | open tool |
+|  | [Nintendo DS layout files of JNLIB (BNCD, BNLL, BNCL, BNBL)](formats/n/nintendo-ds-jnlib-layout.md) | bncd bnll bncl bnbl | game graphics, sprite or bitmap font, document, catalogue or container | open tool |
+|  | [Nintendo DS picture with the mark STD](formats/n/nintendo-ds-std-picture.md) |  | raster | open tool |
+|  | [Nintendo DS screen file MBB](formats/n/nintendo-ds-mbb.md) | mbb | raster | open tool |
+|  | [Nintendo DS texture in TGA or PIC (NNS_Tga, NNS_Pic)](formats/n/nintendo-ds-nns-tga.md) | tga pic | texture, raster | open tool |
+|  | [Nintendo DS texture NTGA](formats/n/nintendo-ds-ntga.md) |  | texture | open tool |
+|  | [Nintendo DS texture SPT ( TPS)](formats/n/nintendo-ds-spt.md) | spt | texture | open tool |
 |  | [Nintendo eShop thumbnail (BIMG)](formats/n/nintendo-3ds-bimg.md) | bimg | raster, texture | open tool |
 |  | [Nintendo layout animation (BRLAN, BCLAN, BFLAN)](formats/n/nintendo-bflan.md) | bflan bclan brlan | animation | open tool |
 |  | [Nintendo screen layout (BRLYT, BCLYT, BFLYT)](formats/n/nintendo-bflyt.md) | bflyt bclyt brlyt | document, catalogue or container, vector | open tool |
+|  | [Nintendo Spot picture (NTFA)](formats/n/nintendo-spot-ntfa.md) |  | raster | documentation only |
 |  | [Nintendo stripe image](formats/n/nintendo-stripe-image.md) |  | raster, game graphics, sprite or bitmap font | nothing found |
 |  | [Nintendo Switch theme (nxtheme)](formats/n/nintendo-switch-nxtheme.md) | nxtheme | raster, catalogue or container | open tool |
 |  | [Nintendo THP film](formats/n/nintendo-thp.md) | thp | video | open tool |
@@ -4189,6 +4223,7 @@
 |  | [Nippon Ichi NLTX texture](formats/n/nippon-ichi-nltx.md) | nltx | texture | open tool |
 |  | [Nippon Ichi NMT texture](formats/n/nippon-ichi-nmt.md) | nmt | raster, texture | open tool |
 | unknown | [NIRVANA tiles (ZX Spectrum)](formats/n/nirvana-tiles-zx-spectrum.md) | btile wtile | game graphics, sprite or bitmap font | open tool |
+|  | [NITRO-CHARACTER files (NCG, NCL, NSC, NCE)](formats/n/nintendo-ds-nccg.md) | ncg ncl nsc nce | game graphics, sprite or bitmap font | open tool |
 |  | [NKT texture (Konami)](formats/k/konami-nkt.md) | nkt nkp | texture | nothing found |
 |  | [NLAPS Data Format (NDF)](formats/n/nlaps-ndf.md) | h1 hd i1 i2 i3 i4 i5 i6 i7 | raster, scientific or geospatial | library |
 |  | [Noesis cube map](formats/n/noesis-cubemap.md) | noecube | texture | open tool |
@@ -4225,6 +4260,7 @@
 |  | [Opera Skin](formats/o/opera-skin.md) | zip | raster, icon or cursor, catalogue or container | closed program only |
 |  | [OPlus splash image](formats/o/oplus-splash-image.md) | img | raster, catalogue or container | open tool |
 | unknown | [Optovue OCT raw file](formats/o/optovue-oct.md) | oct | scientific or geospatial | library |
+|  | [OPTPiX iMageStudio files for the Nintendo DS (5BG, 5TX, 5PL, 5PC)](formats/o/optpix-5bg-5tx.md) | 5bg 5tx 5pl 5pc | game graphics, sprite or bitmap font, texture | open tool |
 |  | [Origin Xan film packing (Xxan)](formats/o/origin-xan.md) | avi | video | open tool |
 | unknown | [OS-9 image (Color Computer 3)](formats/o/os-9-coco-image.md) |  | raster image | open tool |
 |  | [OS/2 bitmap font](formats/o/os2-gpi-font.md) | fnt fon dll | game graphics, sprite or bitmap font | open tool |
@@ -4431,6 +4467,7 @@
 |  | [Sense8 NFF (WorldToolKit)](formats/s/sense8-nff.md) | nff | 3D model or scene | open tool |
 |  | [SER](formats/s/ser-astronomy-video.md) | ser | video, scientific or geospatial | open tool |
 |  | [SerenityOS font](formats/s/serenityos-font.md) | font | game graphics, sprite or bitmap font | open tool |
+|  | [Setosa graphics (RSRC) for the Nintendo DS](formats/s/setosa-rsrc.md) |  | game graphics, sprite or bitmap font, catalogue or container | open tool |
 |  | [SH3T texture library (Sweet Home 3D)](formats/s/sweet-home-3d-sh3t.md) | sh3t | texture, document, catalogue or container | open tool |
 |  | [Shadow of Rome OIM3 pictures](formats/s/shadow-of-rome-oim.md) | oim | raster, texture, catalogue or container | open tool |
 |  | [Shadow Warrior 1993 beta graphics](formats/s/shadow-warrior-1993-beta-graphics.md) |  | raster, game graphics, sprite or bitmap font | open tool |
@@ -4587,7 +4624,9 @@
 |  | [Tmr-Hiro GRD picture](formats/t/tmr-hiro-grd.md) | grd | raster | open tool |
 |  | [TMS textures (Twisted Metal)](formats/t/twisted-metal-tms.md) | tms | texture | open tool |
 |  | [TMX texture (Atlus)](formats/a/atlus-tmx.md) | tmx | texture | open tool |
+|  | [To Love-Ru texture (tex)](formats/t/to-love-ru-tex.md) |  | texture | open tool |
 |  | [TopoJSON](formats/t/topojson.md) | topojson json | vector, scientific or geospatial | library |
+|  | [Tose graphics for the Nintendo DS (NCG, NCL, NSC)](formats/t/tose-nintendo-ds-graphics.md) |  | game graphics, sprite or bitmap font | open tool |
 |  | [Total Annihilation font (FNT)](formats/t/total-annihilation-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
 |  | [TOTX texture (Dragon Ball Heroes)](formats/d/dragon-ball-heroes-totx.md) | ttx | texture | open tool |
 |  | [Toyota 100 embroidery](formats/t/toyota-100-embroidery.md) | 100 101 | vector | open tool |
@@ -5029,6 +5068,7 @@
 - ASTAR block file: see [NanoMEGAS blockfile](formats/n/nanomegas-blockfile.md)
 - ASTC: see [ASTC file](formats/a/astc-file.md)
 - ASZ: see [AltDesk skin](formats/a/altdesk-skin.md)
+- AT6P: see [999 sprites (SIR0, AT6P)](formats/0-9/999-sir0.md)
 - ATEX: see [TEX and ATEX textures (Final Fantasy XIV)](formats/f/ffxiv-tex.md)
 - ATF: see [Adobe Texture Format](formats/a/adobe-texture-format.md)
 - ATI1: see [DirectDraw Surface](formats/d/directdraw-surface.md)
@@ -5185,6 +5225,7 @@
 - B3D: see [OpenBVE B3D object](formats/o/openbve-b3d-object.md)
 - B5: see [C's ware B5 picture](formats/c/csware-b5.md)
 - B84: see [HYPACK border file](formats/h/hypack-border.md)
+- BAC: see [Sonic Rush sprite (BAC)](formats/s/sonic-rush-bac.md)
 - BAC: see [Trickster Online sprite (NORI)](formats/t/trickster-online-nori.md)
 - BACC: see [Architrion library](formats/a/architrion-library.md)
 - BACKG: see [Broken Sword: The Director's Cut graphics](formats/b/broken-sword-directors-cut-graphics.md)
@@ -5199,6 +5240,7 @@
 - BB3D: see [Blitz3D model (B3D)](formats/b/blitz3d-model.md)
 - BBC Micro screen dump: see [BBC Micro mode image](formats/b/bbc-micro-mode-image.md)
 - BBCFont: see [BBC Micro soft font](formats/b/bbc-micro-soft-font.md)
+- BBG: see [Sonic Rush background (BBG)](formats/s/sonic-rush-bbg.md)
 - BBK: see [Flight of the Amazon Queen sprites (BBK, ACT, SAM)](formats/a/amazon-queen-sprites.md)
 - BBM: see [Leaf BBM picture](formats/l/leaf-bbm.md)
 - BB_BITMAP: see [BitBank Group5 image](formats/b/bitbank-group5.md)
@@ -5867,6 +5909,7 @@
 - DIFF: see [Magic Lantern DIFF animation](formats/m/magic-lantern-diff.md)
 - DIFF: see [The Labyrinth of Time pictures](formats/l/labyrinth-of-time-graphics.md)
 - DIG: see [Engauge Digitizer document](formats/e/engauge-digitizer-document.md)
+- DIG: see [Jump Ultimate Stars picture (DSIG)](formats/j/jump-ultimate-stars-dig.md)
 - DIZE: see [Cross Stitch Paradise chart (DIZE)](formats/c/cross-stitch-paradise-dize.md)
 - DJ-1: see [Mitsubishi DJ-1000 raw](formats/m/mitsubishi-dj-1000-raw.md)
 - DJC compressed screen: see [QL Image Processor compressed picture](formats/q/ql-image-processor.md)
@@ -5897,6 +5940,7 @@
 - DS cartridge icon: see [Nintendo DS banner](formats/n/nintendo-ds-banner.md)
 - DSF: see [DosStart font](formats/d/dosstart-font.md)
 - DSG: see [Sierra DSG embroidery design](formats/s/sierra-dsg-embroidery.md)
+- DSIG: see [Jump Ultimate Stars picture (DSIG)](formats/j/jump-ultimate-stars-dig.md)
 - DSM: see [DirectShow Media (DSM)](formats/d/directshow-media.md)
 - DSN: see [Nova DSN embroidery](formats/n/nova-dsn-embroidery.md)
 - DST2: see [Figaro DST](formats/f/figaro-dst.md)
@@ -6369,6 +6413,7 @@
 - GAlaxy Surface Photometry image: see [GASP image](formats/g/gasp-image.md)
 - GB/T 20090.2: see [AVS video (AVS1, AVS2, AVS3)](formats/a/avs-video.md)
 - GB2312 dot matrix font: see [HZK16 Chinese bitmap font](formats/h/hzk16.md)
+- GBCS: see [Pokémon Conquest graphics (GBCS, STL, LINK)](formats/p/pokemon-conquest-graphics.md)
 - GBMB map: see [Game Boy Map Builder map (GBM)](formats/g/game-boy-map-builder-gbm.md)
 - GBTD tile set: see [Game Boy Tile Designer tile set (GBR)](formats/g/game-boy-tile-designer-gbr.md)
 - GCA/Mann 3000: see [Electromask / Mann pattern generator (PAT)](formats/e/electromask-pat.md)
@@ -6588,6 +6633,7 @@
 - Grid Shift Binary: see [NTv2 grid shift file (GSB)](formats/n/ntv2-grid-shift.md)
 - Grim Fandango BM: see [Sith engine bitmap (BM)](formats/s/sith-engine-bm.md)
 - GrimE font: see [Grim Fandango font (LAF)](formats/g/grim-fandango-laf.md)
+- Grit RIFF: see [GRF graphics file of grit and BlocksDS](formats/n/nds-homebrew-grf.md)
 - Group5: see [BitBank Group5 image](formats/b/bitbank-group5.md)
 - GsPIC: see [GsPack picture](formats/g/gspack-pic.md)
 - Gunold APS: see [Gunold STC embroidery](formats/g/gunold-stc-embroidery.md)
@@ -6835,6 +6881,10 @@
 - IRIX desktop icon: see [SGI file type icon](formats/s/sgi-fti-icon.md)
 - IRIX movie: see [Silicon Graphics movie (MV)](formats/s/sgi-movie.md)
 - IS&C: see [Fuji BAS image plate scan (IMG and INF)](formats/f/fuji-bas-img-inf.md)
+- IS-ACG: see [Intelligent Systems graphics (ICG, ICL, ISC, ACG, ACL, ASC, AOB)](formats/i/intelligent-systems-icg-isc.md)
+- IS-ASC: see [Intelligent Systems graphics (ICG, ICL, ISC, ACG, ACL, ASC, AOB)](formats/i/intelligent-systems-icg-isc.md)
+- IS-ICG: see [Intelligent Systems graphics (ICG, ICL, ISC, ACG, ACL, ASC, AOB)](formats/i/intelligent-systems-icg-isc.md)
+- IS-ISC: see [Intelligent Systems graphics (ICG, ICL, ISC, ACG, ACL, ASC, AOB)](formats/i/intelligent-systems-icg-isc.md)
 - ISAC: see [Fuji BAS image plate scan (IMG and INF)](formats/f/fuji-bas-img-inf.md)
 - ISG: see [ISM engine ISG picture](formats/i/ism-isg.md)
 - ISG ASCII format: see [ISG geoid grid](formats/i/isg-geoid-grid.md)
@@ -6963,6 +7013,10 @@
 - JMXVBMS: see [BMS mesh (Silkroad Online)](formats/s/silkroad-bms.md)
 - JMXVDDJ: see [DDJ texture (Silkroad Online)](formats/s/silkroad-ddj.md)
 - JMesh: see [JMesh](formats/j/jmesh.md)
+- JNBL: see [Nintendo DS layout files of JNLIB (BNCD, BNLL, BNCL, BNBL)](formats/n/nintendo-ds-jnlib-layout.md)
+- JNCD: see [Nintendo DS layout files of JNLIB (BNCD, BNLL, BNCL, BNBL)](formats/n/nintendo-ds-jnlib-layout.md)
+- JNCL: see [Nintendo DS layout files of JNLIB (BNCD, BNLL, BNCL, BNBL)](formats/n/nintendo-ds-jnlib-layout.md)
+- JNLL: see [Nintendo DS layout files of JNLIB (BNCD, BNLL, BNCL, BNBL)](formats/n/nintendo-ds-jnlib-layout.md)
 - JOE: see [VDrift car model (JOE)](formats/v/vdrift-joe.md)
 - JOE model: see [VDrift car model (JOE)](formats/v/vdrift-joe.md)
 - JPEG 1: see [JPEG](formats/j/jpeg.md)
@@ -7077,6 +7131,7 @@
 - King's Bounty 16: see [King's Bounty graphics](formats/k/kings-bounty-graphics.md)
 - King's Bounty 256: see [King's Bounty graphics](formats/k/kings-bounty-graphics.md)
 - King's Bounty 4: see [King's Bounty graphics](formats/k/kings-bounty-graphics.md)
+- Kirby: Mouse Attack picture: see [Kirby: Squeak Squad picture (BIN)](formats/k/kirby-squeak-squad-bin.md)
 - Kitty: see [NEC PC-88 Kitty](formats/n/nec-pc-88-kitty.md)
 - Klik & Play IMG: see [Klik & Play picture bank](formats/k/klik-and-play-img.md)
 - Klondike Moon FMV: see [VID film (Klondike Moon)](formats/k/klondike-moon-vid.md)
@@ -7599,11 +7654,15 @@
 - NASA IMQ: see [Voyager and Viking CD-ROM image (IMQ, IBG)](formats/v/voyager-cd-rom-image.md)
 - NASTRAN input file: see [Nastran bulk data](formats/n/nastran-bulk-data.md)
 - NBMP: see [West Gate NBMP picture](formats/w/west-gate-nbmp.md)
+- NCCG: see [NITRO-CHARACTER files (NCG, NCL, NSC, NCE)](formats/n/nintendo-ds-nccg.md)
+- NCCL: see [NITRO-CHARACTER files (NCG, NCL, NSC, NCE)](formats/n/nintendo-ds-nccg.md)
 - NCEM EMD: see [Electron Microscopy Dataset (EMD)](formats/b/berkeley-emd.md)
 - NCG: see [Nekotaro NCG picture](formats/n/nekotaro-ncg.md)
 - NCL: see [Powerd NCL picture](formats/p/powerd-ncl.md)
 - NCL: see [Uran NCL picture](formats/u/uran-ncl.md)
 - NCL/URAN: see [Uran NCL picture](formats/u/uran-ncl.md)
+- NCOB: see [NITRO-CHARACTER files (NCG, NCL, NSC, NCE)](formats/n/nintendo-ds-nccg.md)
+- NCSC: see [NITRO-CHARACTER files (NCG, NCL, NSC, NCE)](formats/n/nintendo-ds-nccg.md)
 - NDO: see [Nendo model](formats/n/nendo-model.md)
 - NEC PC-88 VA PIC: see [PIC (Yanagisawa)](formats/p/pic-yanagisawa.md)
 - NEC Printer Description Language: see [NPDL (NEC)](formats/n/npdl-nec-printer-description-language.md)
@@ -7633,6 +7692,7 @@
 - NIS-Elements TIFF: see [Nikon Elements TIFF](formats/n/nikon-elements-tiff.md)
 - NITF: see [National Imagery Transmission Format](formats/n/national-imagery-transmission-format.md)
 - NITFS: see [National Imagery Transmission Format](formats/n/national-imagery-transmission-format.md)
+- NITRO texture image: see [Nintendo DS texture in TGA or PIC (NNS_Tga, NNS_Pic)](formats/n/nintendo-ds-nns-tga.md)
 - NIfTI-1: see [NIfTI](formats/n/nifti.md)
 - NIfTI-2: see [NIfTI](formats/n/nifti.md)
 - NKP: see [NKT texture (Konami)](formats/k/konami-nkt.md)
@@ -7648,6 +7708,8 @@
 - NMI: see [Ponytail Soft NMI picture](formats/p/ponytail-nmi.md)
 - NMM XYZ: see [SIOS nanomeasuring machine profiles](formats/s/sios-nmm.md)
 - NMPLTEX1: see [Nippon Ichi NLTX texture](formats/n/nippon-ichi-nltx.md)
+- NNS PIC: see [Nintendo DS texture in TGA or PIC (NNS_Tga, NNS_Pic)](formats/n/nintendo-ds-nns-tga.md)
+- NNS TGA: see [Nintendo DS texture in TGA or PIC (NNS_Tga, NNS_Pic)](formats/n/nintendo-ds-nns-tga.md)
 - NOAA L1B: see [AVHRR NOAA Level 1b](formats/a/avhrr-noaa-level-1b.md)
 - NOFF: see [Object File Format (Geomview OFF)](formats/o/object-file-format-off.md)
 - NOHRSC GIS/RS raster file: see [SNODAS snow grid](formats/s/snodas-snow-grid.md)
@@ -7668,13 +7730,18 @@
 - NSTP: see [Bandai Namco TXP texture package (NSTP, VTXP)](formats/b/bandai-namco-txp.md)
 - NSV: see [Nullsoft Streaming Video (NSV)](formats/n/nullsoft-video-nsv.md)
 - NT-MDT Nanoeducator: see [Nanoeducator](formats/n/nanoeducator.md)
+- NTBG: see [OPTPiX iMageStudio files for the Nintendo DS (5BG, 5TX, 5PL, 5PC)](formats/o/optpix-5bg-5tx.md)
 - NTF: see [Knight Online FTN](formats/k/knight-online-ftn.md)
 - NTF: see [Neato MediaFACE label](formats/m/mediaface-label.md)
 - NTF: see [Two Worlds and Two Worlds II model (VDF)](formats/t/two-worlds-2-vdf.md)
+- NTFA0000: see [Nintendo Spot picture (NTFA)](formats/n/nintendo-spot-ntfa.md)
 - NTH: see [Nokia Series 40 theme (NTH)](formats/n/nokia-series-40-theme.md)
 - NTP: see [Neato MediaFACE label](formats/m/mediaface-label.md)
+- NTPC: see [OPTPiX iMageStudio files for the Nintendo DS (5BG, 5TX, 5PL, 5PC)](formats/o/optpix-5bg-5tx.md)
+- NTPL: see [OPTPiX iMageStudio files for the Nintendo DS (5BG, 5TX, 5PL, 5PC)](formats/o/optpix-5bg-5tx.md)
 - NTSI: see [NTSP and NTSI textures (Hedgehog Engine 2)](formats/h/hedgehog-ntsp.md)
 - NTT: see [Neato MediaFACE label](formats/m/mediaface-label.md)
+- NTTX: see [OPTPiX iMageStudio files for the Nintendo DS (5BG, 5TX, 5PL, 5PC)](formats/o/optpix-5bg-5tx.md)
 - NUI: see [nuru image](formats/n/nuru-image.md)
 - NUP: see [nuru image](formats/n/nuru-image.md)
 - NUTEXB: see [NUTEXB texture](formats/n/nutexb.md)
@@ -7719,11 +7786,16 @@
 - NewTek RTV: see [RTV video (Video Toaster)](formats/v/video-toaster-rtv.md)
 - Newton bitmap frame: see [Newton bitmap](formats/n/newton-bitmap.md)
 - Next Layer 2: see [NXI](formats/n/nxi.md)
+- NiTro File Palette: see [Nintendo DS bare graphics files (NTFT, NBFC, NBFS)](formats/n/nintendo-ds-ntft.md)
+- NiTro File Tiles: see [Nintendo DS bare graphics files (NTFT, NBFC, NBFS)](formats/n/nintendo-ds-ntft.md)
 - Nibble: see [NIB picture (Color Computer 3)](formats/n/nib-coco-3-picture.md)
 - Nightlong FMV2: see [FMV film (Nightlong, Amiga)](formats/n/nightlong-fmv.md)
 - Nikon Electronic Format: see [Nikon NEF](formats/n/nikon-nef.md)
 - Nikon RAW 2: see [Nikon NRW](formats/n/nikon-nrw.md)
 - Nitro Animation Resource: see [Nintendo DS cells and cell animations (NCER, NANR)](formats/n/nintendo-ds-ncer-nanr.md)
+- Nitro Basic File Character: see [Nintendo DS bare graphics files (NTFT, NBFC, NBFS)](formats/n/nintendo-ds-ntft.md)
+- Nitro Basic File Palette: see [Nintendo DS bare graphics files (NTFT, NBFC, NBFS)](formats/n/nintendo-ds-ntft.md)
+- Nitro Basic File Screen: see [Nintendo DS bare graphics files (NTFT, NBFC, NBFS)](formats/n/nintendo-ds-ntft.md)
 - Nitro Cell Resource: see [Nintendo DS cells and cell animations (NCER, NANR)](formats/n/nintendo-ds-ncer-nanr.md)
 - Nitro Character Graphics: see [Nintendo DS NCGR / NCLR / NSCR](formats/n/nintendo-ds-ncgr-nclr-nscr.md)
 - Nitro Color Palette: see [Nintendo DS NCGR / NCLR / NSCR](formats/n/nintendo-ds-ncgr-nclr-nscr.md)
@@ -8492,6 +8564,7 @@
 - SC3D: see [Supercell model (SCW)](formats/s/supercell-scw.md)
 - SCA: see [Supreme Commander model and animation (SCM, SCA)](formats/s/supreme-commander-scm.md)
 - SCAN: see [Cyber Technologies SCAN and SCNX](formats/c/cyber-technologies-scan.md)
+- SCBG: see [Pokémon Conquest graphics (GBCS, STL, LINK)](formats/p/pokemon-conquest-graphics.md)
 - SCC: see [StitchCraft chart (SCC)](formats/s/stitchcraft-scc-pattern.md)
 - SCENE: see [SCENE (Paul Bourke)](formats/s/scene-paul-bourke.md)
 - SCI Robot: see [Robot animation (Sierra SCI32)](formats/s/sierra-robot.md)
@@ -8593,6 +8666,7 @@
 - SIM: see [Aurora SIM](formats/a/aurora-sim.md)
 - SIMISA shape: see [Microsoft Train Simulator shape](formats/m/microsoft-train-simulator-shape.md)
 - SIN: see [Stoll machine program (SIN, JAC, SET, SETX)](formats/s/stoll-machine-program.md)
+- SIR0: see [999 sprites (SIR0, AT6P)](formats/0-9/999-sir0.md)
 - SJ1: see [Scenario-Kun SJ1 picture](formats/s/scenario-kun-sj1.md)
 - SKD: see [AutoSketch](formats/a/autosketch.md)
 - SKF: see [AutoSketch](formats/a/autosketch.md)
@@ -8723,6 +8797,7 @@
 - STI: see [Sir-Tech's Crazy Image (STCI)](formats/s/sir-tech-crazy-image.md)
 - STICH: see [STICH embroidery file](formats/s/stich-embroidery.md)
 - STK: see [MetaMorph Stack](formats/m/metamorph-stack.md)
+- STL: see [Pokémon Conquest graphics (GBCS, STL, LINK)](formats/p/pokemon-conquest-graphics.md)
 - STLA: see [STL (stereolithography)](formats/s/stl-stereolithography.md)
 - STLB: see [STL (stereolithography)](formats/s/stl-stereolithography.md)
 - STM: see [Pro Motion tile map](formats/p/pro-motion-tile-map.md)
@@ -8936,6 +9011,7 @@
 - TCZ: see [Ponytail Soft NMI picture](formats/p/ponytail-nmi.md)
 - TDDD: see [TDDD (Turbo Silver and Imagine objects)](formats/t/turbo-silver-tddd.md)
 - TDFI: see [Calera / Toshiba tagged fax](formats/c/calera-toshiba-tagged-fax.md)
+- TDS: see [Ghost Trick graphics](formats/g/ghost-trick-graphics.md)
 - TDU: see [Riot Engine texture (The Suffering)](formats/r/riot-engine-texture.md)
 - TESCAN LYRA: see [Tescan SEM images](formats/t/tescan-sem.md)
 - TESCAN MIRA: see [Tescan SEM images](formats/t/tescan-sem.md)
@@ -8985,6 +9061,7 @@
 - TLSK1100: see [KSLT texture atlas (Koei Tecmo)](formats/k/koei-tecmo-kslt.md)
 - TM: see [A.I.M. 2 TM texture](formats/a/aim2-tm.md)
 - TM: see [LONI triangle model](formats/l/loni-triangle-model.md)
+- TMAP: see [Ni no Kuni map picture (TMAP)](formats/n/ni-no-kuni-tmap.md)
 - TMD: see [PlayStation TMD model](formats/p/playstation-tmd.md)
 - TMF: see [TiVo recording (TY)](formats/t/tivo-ty.md)
 - TMM Fractal Video: see [TMM-Frac video (Total Multimedia)](formats/t/tmm-fractal-video.md)
@@ -9382,8 +9459,11 @@
 - WLZ: see [Woolz object file](formats/w/woolz.md)
 - WM2: see [F&C WM2 mask](formats/f/f-and-c-wm2.md)
 - WMF: see [Windows Metafile](formats/w/windows-metafile.md)
+- WMIF: see [Wild Magic image (WMIF)](formats/w/wild-magic-wmif.md)
 - WMK: see [Cocktail Soft WMK mask](formats/c/cocktail-soft-wmk.md)
+- WMPF: see [Wild Magic image (WMIF)](formats/w/wild-magic-wmif.md)
 - WMS: see [Windows Media Player skin](formats/w/windows-media-player-skin.md)
+- WMTF: see [Wild Magic texture (WMTF)](formats/w/wild-magic-wmtf.md)
 - WMV: see [Windows Media Video (ASF)](formats/a/advanced-systems-format.md)
 - WMZ skin: see [Windows Media Player skin](formats/w/windows-media-player-skin.md)
 - WNK: see [Debugmode Wink tutorial](formats/d/debugmode-wink.md)
@@ -9432,6 +9512,8 @@
 - Wilcom KSM: see [Wilcom T09 embroidery](formats/w/wilcom-t09-embroidery.md)
 - Wilcom Pfaff: see [Wilcom T09 embroidery](formats/w/wilcom-t09-embroidery.md)
 - Wilcom Tajima: see [Wilcom T01 embroidery](formats/w/wilcom-t01-embroidery.md)
+- Wild Magic Image File: see [Wild Magic image (WMIF)](formats/w/wild-magic-wmif.md)
+- Wild Magic Texture File: see [Wild Magic texture (WMTF)](formats/w/wild-magic-wmtf.md)
 - WillPlus Image Pack: see [WillPlus WIP picture](formats/w/willplus-wip.md)
 - WinD: see [Video in the DAT files of Wing Nuts](formats/w/wing-nuts-video.md)
 - WinForms skin: see [DevExpress skin](formats/d/devexpress-skin.md)

@@ -64,6 +64,7 @@ None recorded yet.
 ## Related formats
 
 - [Nintendo DS NCGR / NCLR / NSCR](../n/nintendo-ds-ncgr-nclr-nscr.md): flat graphics of the same console
+- [Nintendo DS bare graphics files (NTFT, NBFC, NBFS)](../n/nintendo-ds-ntft.md): the same pixel forms without a head
 
 ## Technical specification
 
