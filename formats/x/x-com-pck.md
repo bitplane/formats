@@ -58,6 +58,8 @@ None recorded yet.
 ## Related formats
 
 - [PCK sprites (X-COM: Apocalypse)](../x/x-com-apocalypse-pck.md): another format with the same endings
+- [SPK pictures](../x/x-com-spk.md): full pictures of the same games; some of them have the ending `.pck` too
+- [SCR and DAT](../x/x-com-scr.md) and [BDY](../x/x-com-bdy.md): the other pictures of the same games
 
 ## Technical specification
 

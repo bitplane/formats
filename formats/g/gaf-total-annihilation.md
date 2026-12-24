@@ -60,7 +60,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Related formats
 
-None recorded yet.
+- [Total Annihilation maps](../t/total-annihilation-tnt.md) and [map sections](../t/total-annihilation-sct.md): the ground of the same games
 
 ## Technical specification
 

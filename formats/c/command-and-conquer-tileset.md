@@ -104,7 +104,7 @@ Numbers are low byte first. The places are counted from the start of the file.
 ## Open questions and notes
 
 - ModdingWiki says that the unused value at offset 24 of a Red Alert file is always `0D1AFFFF`, as in the first game. OpenRA tests for `2C73` in its upper half, and Engie File Converter's source says `2C730F` and a changing last byte.
-- Dune II, an earlier game, has an older kind of icon set, with 16 colours and tables to change them.
+- Dune II, an earlier game, has [an older kind of icon set](../w/westwood-icn.md), with 16 colours and tables to change them.
 
 ## Sources
 
