@@ -136,7 +136,7 @@
 | 1985 | [Fig](formats/f/fig.md) | fig | vector | open tool |
 | 1985 | [GEM Raster](formats/g/gem-raster.md) | img ximg timg | raster | library |
 | 1985 | [GEM VDI Metafile](formats/g/gem-vdi-metafile.md) | gem gdi | vector | AI-written decoder only |
-| ~1985 | [Generic CADD](formats/g/generic-cadd.md) | gcd | vector | closed program only |
+| ~1985 | [Generic CADD](formats/g/generic-cadd.md) | gcd dwg | vector | closed program only |
 | 1985 | [GKS metafile](formats/g/gks-metafile.md) |  | vector | nothing found |
 | ~1985 | [Golden Software Surfer grid](formats/g/golden-software-surfer-grid.md) | grd | scientific or geospatial | open tool |
 | ?1985 | [Graph](formats/g/graph.md) | all | raster | open tool |
@@ -432,6 +432,7 @@
 | ~1989 | [Tandyvision image](formats/t/tandyvision-image.md) | vga | raster | open tool |
 | 1989 | [TheDraw COM File](formats/t/thedraw-com-file.md) | com | text or character art | open tool |
 | 1989 | [TypeStyler](formats/t/typestyler.md) |  | vector | closed program only |
+| ~1989 | [UltraDesign drawing](formats/u/ultradesign-drawing.md) | uvw ulb | vector | nothing found |
 | 1989 | [Word for DOS screen capture](formats/w/word-for-dos-screen-capture.md) | scr | raster | open tool |
 | 1989 | [XBM](formats/x/xbm.md) | xbm bm | raster | library |
 | ~1989 | [Xim](formats/x/xim.md) | xim | raster | library |
@@ -575,7 +576,6 @@
 | ~1990 | [Skantek SKN](formats/s/skantek-skn.md) | skn | fax or scanned page | PNGCrushCS only |
 | 1990 | [SNES tile graphics (4bpp / mode 7)](formats/s/snes-tile-graphics.md) | sfc 4bpp | game graphics, sprite or bitmap font | open tool |
 | ~1990 | [Spectrum 512 Extended](formats/s/spectrum-512-extended.md) | spx | raster | open tool |
-| ~1990 | [ST-CAD drawing](formats/s/st-cad-drawing.md) | dvg | vector | nothing found |
 | ?1990 | [Standard Graphics 3 (Atari)](formats/s/standard-graphics-3.md) | sg3 | raster | open tool |
 | ~1990 | [Standard Product Format ASRP / USRP](formats/s/standard-product-format-asrp-usrp.md) | gen img thf | scientific or geospatial | open tool |
 | ?1990 | [Super IRG](formats/s/super-irg.md) | irg ir2 | raster | open tool |
@@ -683,7 +683,6 @@
 | <=1991 | [Title-Maker](formats/t/title-maker.md) |  | raster | open tool |
 | 1991 | [Tobias Richter Fullscreen Slideshow](formats/t/tobias-richter-fullscreen-slideshow.md) | pci | raster | open tool |
 | ~1991 | [ToyBox icon](formats/t/toybox-icon.md) | icn tbi | icon or cursor | open tool |
-| ~1991 | [UltraDesign drawing](formats/u/ultradesign-drawing.md) | uvw ulb | vector | nothing found |
 | <=1991 | [UPB8 brush](formats/u/upb8.md) | br8 | raster | library |
 | ~1991 | [Video Master Film](formats/v/video-master-film.md) | flm vid vsq | animation | open tool |
 | 1991 | [Westwood CPS](formats/w/westwood-cps.md) | cps cmp | game graphics, sprite or bitmap font | nothing found |
@@ -732,13 +731,14 @@
 | ?1992 | [ISS image](formats/i/iss-image.md) | iss | raster | PNGCrushCS only |
 | <=1992 | [JAM (compressed image)](formats/j/jam-compressed-image.md) | jam | raster | nothing found |
 | 1992 | [JPEG](formats/j/jpeg.md) | jpg jpeg jpe jif mph | raster | library |
+| 1992 | [KeyCAD Complete](formats/k/keycad-complete.md) | kcf lib | vector | nothing found |
 | 1992 | [KwikDraw](formats/k/kwikdraw.md) | kwk | vector | nothing found |
 | 1992 | [KYG](formats/k/kyg.md) | kyg | raster | open tool |
 | 1992 | [Laughing Dog Screen Maker](formats/l/laughing-dog-screen-maker.md) | dog | text or character art | nothing found |
 | 1992 | [Laughing Dog Screen Maker COM file](formats/l/laughing-dog-screen-maker-com-file.md) | com | text or character art | open tool |
 | ~1992 | [LightWork Image](formats/l/lightwork-image.md) | lwi | raster | open tool |
 | 1992 | [Lossless JPEG (original)](formats/l/lossless-jpeg.md) | jpg ljpg ljpeg | raster | open tool |
-| ~1992 | [MaxonCAD (Amiga)](formats/m/maxoncad.md) | mc2 | vector | nothing found |
+| ~1992 | [MaxonCAD (Amiga)](formats/m/maxoncad.md) | mc2 mcdraw mca | vector | nothing found |
 | <=1992 | [MDA](formats/m/mda.md) | mda mdp | raster | library |
 | 1992 | [MDraw (S. Mike Dierken)](formats/m/mdraw.md) | mmf | vector | nothing found |
 | ~1992 | [Micrografx Icon](formats/m/micrografx-icon.md) | icn | icon or cursor | open tool |
@@ -764,6 +764,7 @@
 | ~1992 | [Print Shop Deluxe library](formats/p/print-shop-deluxe-library.md) | psg pbk pbr pcg prg | vector | nothing found |
 | ~1992 | [Print-Technik](formats/p/print-technik.md) | hir pir | raster | open tool |
 | ~1992 | [PrintPartner borders](formats/p/printpartner-borders.md) | bdr | icon or cursor | nothing found |
+| 1992 | [ProtoCAD 3D drawing](formats/p/protocad-3d-drawing.md) | pcf | vector | nothing found |
 | 1992 | [Public Painter](formats/p/public-painter.md) | cmp | raster | open tool |
 | ~1992 | [Quattro Pro clip art](formats/q/quattro-pro-clip-art.md) | clp | vector | nothing found |
 | ~1992 | [RHK Technology SPM](formats/r/rhk-technology-spm.md) | sm2 sm3 sm4 | scientific or geospatial | open tool |
@@ -865,7 +866,6 @@
 | <=1993 | [PixArt](formats/p/pixart.md) | pix | raster | open tool |
 | 1993-04-17 | [PKI (ImgFun)](formats/p/pki-imgfun.md) | pki | raster | nothing found |
 | ~1993 | [Prism Paint](formats/p/prism-paint.md) | pnt tpi | raster | open tool |
-| 1993 | [ProtoCAD 3D drawing](formats/p/protocad-3d-drawing.md) | pcf | vector | nothing found |
 | ~1993 | [QuickLink II fax cover](formats/q/quicklink-ii-fax-cover.md) | cvr | fax or scanned page | nothing found |
 | <=1993 | [Raster Master RAW](formats/r/raster-master-raw.md) | raw | raster | nothing found |
 | 1993 | [Rembrandt](formats/r/rembrandt.md) | tcp | raster and vector | open tool |
@@ -939,7 +939,6 @@
 | 1994 | [ImgStar](formats/i/imgstar.md) | flt cpx | raster | open tool |
 | <=1994 | [InShape IIM](formats/i/inshape-iim.md) | iim | raster | open tool |
 | <=1994 | [Interleaf image](formats/i/interleaf-image.md) | iimg img | raster | library |
-| 1994 | [KeyCAD Complete](formats/k/keycad-complete.md) | kcf | vector | nothing found |
 | ~1994 | [Liberty IM](formats/l/liberty-im.md) | im | raster | nothing found |
 | 1994 | [Ludek Maker](formats/l/ludek-maker.md) | ldm | vector | open tool |
 | ~1994 | [MZM](formats/m/mzm.md) | mzm | text or character art | open tool |
@@ -1061,6 +1060,7 @@
 | ~1995 | [SolidWorks sketch](formats/s/solidworks-sketch.md) | ske | vector | nothing found |
 | <=1995 | [Spooky Sprites](formats/s/spooky-sprites.md) | trs trp tre tru | game graphics, sprite or bitmap font | open tool |
 | ?1995 | [SriSun SSI](formats/s/srisun-ssi.md) | ssi | raster | PNGCrushCS only |
+| ~1995 | [ST-CAD drawing](formats/s/st-cad-drawing.md) | dvg ptp sym | vector | nothing found |
 | ~1995 | [Swedish Grid Maps RIK](formats/s/swedish-grid-maps-rik.md) | rik | scientific or geospatial | open tool |
 | ~1995 | [Teeny Weeny Games graphics](formats/t/teeny-weeny-games-graphics.md) | gra | game graphics, sprite or bitmap font | nothing found |
 | ~1995 | [The Civil War sprite library](formats/t/the-civil-war-sprite-library.md) | spr | game graphics, sprite or bitmap font | nothing found |
