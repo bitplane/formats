@@ -46,7 +46,7 @@ None was found for the file. The help file and `README.WRI` explain the terms.
 
 ## Original software
 
-- Version 2.0, a beta, is in the same package
+- A demo of a version 2 beta from 1996, for 32-bit Windows, is in the same package. It can't save or export
 
 ## Related formats
 
@@ -89,7 +89,7 @@ In version 2 the size can follow an operation, so that the sheet grows when a be
 | 8 | sort (32 bits) |
 | 48 | name |
 | about 88 | size as text, such as `.281" x 1.000"` |
-| 124, 128 | size in 1/10,000 inch (32 bits). For bends the first is twice the radius |
+| 124, 128, 132 | sizes in 1/10,000 inch (32 bits). For bends 124 is twice the inside radius. For the offset bend that is at 132, and 124 is the offset plus twice the radius (one sample) |
 
 Sorts seen: 20202 drill, 20207 tap, 20300 round punch, 20301 square, 20302 oval, 20303 rectangular, 20304 D-shaped, 20306 hexagon, 20307 connector shell, 20308 radius punch, 20400 bend, 20404 offset bend, 20405 sharp bend.
 
@@ -105,10 +105,10 @@ Sorts seen: 20202 drill, 20207 tap, 20300 round punch, 20301 square, 20302 oval,
 | 28 | 32 | what the start point is measured from (16 bits) |
 | 32 | 36 | number of the operation it is measured from (32 bits) |
 | 40 | 44 | distance from there, x, y and z |
-| 64 | 68 | bend allowance, added to the distance |
+| 64 | 68 | correction in x for distances measured from a bend, below. y follows |
 | 212 | 224 | start point, x, y and z |
 | 236 | 248 | end point |
-| 260 | 272 | direction, up or down |
+| 260 | 272 | direction, x, y and z. For bends its length holds the angle |
 | 284 | 296 | turn of the tool, in degrees |
 | 296 | 308 | counts across and along (2 × 16 bits) |
 | 300 | 312 | steps between strikes, x and y |
@@ -121,17 +121,29 @@ The start and end points are finished positions on the flat sheet, so a reader d
 
 **Grids** (4) lie evenly around the middle between start and end point. The steps are in the turned frame of the tool. Along a line, only the first count is used, and both steps belong together.
 
-**Bends** run from the start to the end point. The direction says to which side.
+**Bends** run from the start to the end point, which is their middle line on the flat sheet. Only z of the direction is used, at 276 or in version 2 at 288. The angle is 90° × |z|. Below 0 the bend goes up, above 0 down.
+
+**Folding.** With the angle A in radians, the inside radius r, the thickness t and a factor K for the material:
+
+- bend allowance = A × (r + K × t). This is the width of the strip that becomes the round part, half of it on each side of the line
+- bend deduction = 2 × (r + t) × tan(A / 2) − bend allowance
+
+K was not found in the file. The program shows 0.40 for all samples but one, and 0.31 for that one, which is stainless steel.
+
+**Corrections.** When a distance is measured from the outside or inside of a bend and not from its middle line, the numbers at 64 and 72 (68 and 76 in version 2) make up for it in x and y. Each is a sum of up to two of these, with either sign: half the deduction, or half the allowance minus r × tan(A / 2). Which one applies when isn't known. The finished points already include them.
 
 ## Open questions and notes
 
 - All 36 samples were read to the last byte, and the check sum is right in all 663 records. The flat sheets of 16 were drawn: holes, notches and bend lines fall in sensible places
 - 230 of the 299 start points with a reference follow from it in both x and y. 53 more fit in x only, so the rule for y is not complete, above all where 64 is set
-- The angle of a bend was not found. Notes in many of the parts say that all bends are 90°. The folded shape was therefore not built
+- The angle, side, allowance and deduction of all 65 bends agree with what the program shows. 20 of the bends are not 90°
+- Five parts were folded by the rules above, and their outer sizes are those that the program gives. Bends that slant across the sheet were not tried
+- All 23 corrections that aren't 0 are such sums
+- How a hem, an angle over 90° or a K of one's own is stored. No sample has one
 - In one part the steps match MetalMan's own report of the punch positions
 - Record 10, the second set of references for the end point, and the rest of the head
 
 ## Sources
 
 - `README.WRI` and the reports in the package named above
-- Layout: worked out for this page from the samples on DiscMaster, December 2026
+- Layout: worked out for this page from the samples on DiscMaster, December 2026. The bends were compared with what the demo shows
