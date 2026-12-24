@@ -36,6 +36,7 @@ There is no signature for the plain kind. Files are usually 16,384 bytes long, p
 | Small screen, 15,872 bytes | not found | 256 × 192 pixels | as above |
 | Large screen, 31,936 bytes | not found | 384 × 272 pixels, filling the border | as above |
 | Packed screens | not found | The same three sizes, packed, with a four-letter mark in front; they come from [ConvImgCpc](../c/convimgcpc-screen.md) | as above |
+
 ## What opens it
 
 | Program | What it does |
@@ -44,6 +45,7 @@ There is no signature for the plain kind. Files are usually 16,384 bytes long, p
 | XnView | named in its format list, depth unknown |
 | [ConvImgCpc](https://github.com/IMPact-Scene/ConvImgCpc) | reads and writes screens, with or without packing |
 | [GrafX2](https://github.com/miniupnp/grafx2/blob/94b1babf194ad681c9b7ae8e4965bcdbb25ce981/src/cpcformats.c) | reads screens with their colours, also from the display programs that some tools hide in the file |
+
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
