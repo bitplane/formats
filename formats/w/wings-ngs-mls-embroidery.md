@@ -65,7 +65,7 @@ The packing has an open description in code: [blast](https://github.com/madler/z
 
 ## Original software
 
-- [my editor](https://www.drawstitch.com/index.php/Downloads/my_editor): free, from the makers
+- [my editor](https://www.drawstitch.com/Downloads/my_editor/): free, from the makers. The [form](https://wingsxp.com/index.php/my_editor/Registration) asks for a name, a country and an email address; the link comes by email. It is an editor for stitches: the makers' list of features names no tool for drawing filled shapes
 
 ## Related formats
 
