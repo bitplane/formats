@@ -89,6 +89,8 @@ Numbers are big-endian. Text ends with a 0, and the rest of its space is whateve
 | 640 | 4 | where the 16-colour copy is |
 | 644 | 4 | where the 16-grey copy is |
 
+**Dates after 28 February 2000 are a day ahead.** All four versions leave out the leap day of 2000. The example above was written on 23 December.
+
 The program only has room for 10 letters of the type. If the type is longer and the bits are -1, two bytes of `FF` follow the letters.
 
 The reader checks the first four bytes, and that the header is whole. It ignores the length. It follows the four places, so the copies can be in any order. The program always writes all four, one after the other from byte 648.
