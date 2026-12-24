@@ -79,6 +79,8 @@ From the description by Robert Deen of JPL.
 - System entries come first, then properties of the picture, then the history: one entry for every program that worked on it.
 - `NL` and `NS` give the number of lines and of pixels in a line, `NB` the number of bands, and `ORG` how the bands are mixed.
 - `FORMAT` gives the kind of number: `BYTE`, `HALF` (16 bits), `FULL` (32 bits), `REAL`, `DOUB` or `COMP`. `INTFMT` and `REALFMT` say how the computer that made the file stored them.
+- `RECSIZE` is the size of a record in bytes. `NLB` records with other data can come before the pixels, and `NBB` bytes at the start of each record are not pixels. So the first pixel is at `LBLSIZE` + `NLB` × `RECSIZE` + `NBB`.
+- With `ORG` = `BSQ` whole bands follow each other, with `BIL` the rows of all bands take turns, with `BIP` the pixels.
 - The pixels follow in records of one fixed size. If the label outgrew its place, the rest of it is at the end of the file (`EOL=1`).
 
 ## Open questions and notes

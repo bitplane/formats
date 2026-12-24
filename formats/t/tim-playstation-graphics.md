@@ -108,7 +108,8 @@ typedef struct {
   - `0x08` for 4 bits paletted images
   - `0x09` for 8 bits paletted images
   - `0x02` for 16 bits true-colour images.
-- `offset` is an offset to start of image data.
+- `offset` counts from byte 8, where it stands itself. The image header starts at 8 + `offset`. Without a palette, everything from `offset` on is left out, and the image header starts at 8.
+- The lowest three bits of `type` are the kind of picture: 0 for 4 bits, 1 for 8, 2 for 16, 3 for 24. Bit 3 (value 8) says that there is a palette.
 - `nb_palettes` is the number of palettes stored in the file, each palette having `palette_colors` colors.
 
 #### Palettes
@@ -117,10 +118,13 @@ In the case of paletted images, palettes are following the header in the file. E
 
 #### Image header
 
-After the optionnal palettes, come the image header. The width is in 16bit words, it means the real width in pixel is `width*4` for 4-bits paletted images, `width*2`  for 8-bits paletted images and `width` for 16-bits paletted images.
+After the optional palettes comes the image header. The width is in 16-bit words, it means the real width in pixel is `width*4` for 4-bits paletted images, `width*2`  for 8-bits paletted images and `width` for 16-bits paletted images.
 
 ```
 typedef struct {
+	unsigned long	size;	/* Size of this header and the pixels */
+	unsigned short	Image Org X;
+	unsigned short	Image Org Y;
 	unsigned short	width;	/* Width of image in 16-bits words */
 	unsigned short	height; /* Height of image in pixels */
 } tim_size_t;
@@ -130,6 +134,7 @@ typedef struct {
 
 - 4 bits images: Each pixel is stored in 4 bits (so 2 pixels per byte), bits 3-0 for the first pixel, and bits 7-4 for the second. The value is an index in a palette stored in the beginning of the file.
 - 8 bits images: Each pixel is stored in a byte, which is an index in a palette stored in the beginning of the file.
+- 24 bits images: Each pixel has three bytes: red, green, blue. The width is again in 16-bit words, so it is 3/2 of the width in pixels.
 - 16 bits images: Each pixel is in [A1B5G5R5](https://fileformats.archiveteam.org/wiki/A1B5G5R5) format.
 
 ## Open questions and notes

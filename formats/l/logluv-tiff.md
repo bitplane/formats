@@ -70,9 +70,12 @@ From the author's page. The 32-bit kind has:
 - 16 bits: a sign and the logarithm of the brightness, in steps of 0.3%, covering 38 powers of ten
 - 8 bits each: two colour values, CIE u' and v'
 
-The four bytes of the pixels are split into four streams, and each is packed with run lengths.
+In each row, the four bytes of the pixels are split into four streams, the highest byte first, and each is packed with run lengths. A byte n of 128 or more means that the next byte is repeated n - 126 times. A smaller n means that n plain bytes follow; 0 does nothing. The grey kind has two streams.
 
-The 24-bit kind covers about 5 powers of ten in steps of 1.1%, with the colour as one number that points into a map of visible colours.
+With L for the lower 15 bits of the brightness, the light is 2^((L + 0.5) / 256 - 64); L = 0 is black. The colour is u' = (byte + 0.5) / 410, and v' in the same way ([LibTIFF](https://gitlab.com/libtiff/libtiff/-/blob/4457860e35410489e0081fa97c5e819badd577a9/libtiff/tif_luv.c)).
+
+
+The 24-bit kind covers about 5 powers of ten in steps of 1.1%, with the colour as one number that points into a map of visible colours. The upper 10 bits are the brightness, 2^((L + 0.5) / 64 - 12), and the lower 14 the colour. Its map is in LibTIFF's `uvcode.h`.
 
 ## Open questions and notes
 
@@ -81,5 +84,5 @@ None recorded yet.
 ## Sources
 
 - Date: <http://www.anyhere.com/gward/pixformat/tiffluv.html>
-- <https://github.com/image-rs/image-tiff/blob/main/CHANGES.md>
+- <https://github.com/image-rs/image-tiff/blob/3302936b08e2260d4c66f40f51170efbb1fded4c/CHANGES.md>
 - [LibTIFF: TIFF coverage](https://libtiff.gitlab.io/libtiff/specification/coverage.html)

@@ -83,6 +83,8 @@ This is followed by a 12-byte header describing the icon bitmap:
 
 Two bitmaps come after the header, each `csHeight` * `csWidthBytes` bytes long. The first bitmap is ANDed with the screen pattern; then the second is [XORed](https://fileformats.archiveteam.org/wiki/Exclusive_Or) on top of it.
 
+Both have 1 bit per pixel, the top row first and the highest bit of a byte on the left. The first bitmap has 1 where the screen shows through, the second 0 for black and 1 for white; 1 in both inverts the screen. A row is filled up to a multiple of 2 bytes, and the header has the number of bytes. The first header starts at byte 2 of the file ([deark](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/ico.c)).
+
 A file in 'device independent' format is stored at double its eventual size (so a 32×32 icon would be saved as a 64×64 bitmap). A file in 'Both formats' format contains the header and bitmaps for the 'device-independent' version of the bitmap, followed by the header and bitmaps for the 'device-dependent' version.
 
 ## Open questions and notes

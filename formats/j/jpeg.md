@@ -137,7 +137,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Improving JPEG image encoding](http://andreasgal.com/2014/07/15/improving-jpeg-image-encoding/)
 - [We don’t need new image formats: Mozilla works to build a better JPEG](http://arstechnica.com/information-technology/2014/07/we-dont-need-new-image-formats-mozilla-works-to-build-a-better-jpeg/)
 - [Explanation of JPEG compression algorithm](http://www.ams.org/samplings/feature-column/fcarc-image-compression)
-- [Lossless JPEG decompression](https://github.com/lclevy/libcraw2/blob/master/docs/cr2_lossless.pdf)
+- [Lossless JPEG decompression](https://github.com/lclevy/libcraw2/blob/54caceb6aa3ec8aff1ae3102a498cb5438a75d74/docs/cr2_lossless.pdf)
 - [Online demonstrator](http://xooyoozoo.github.io/yolo-octo-bugfixes/)- shows quality differences between similarly-sized images in JPEG, [JP2](../j/jp2.md), [WebP](../w/webp.md) and [BPG](../b/bpg.md) formats
 - [Method to improve JPEG compression that was the subject of a now-expired patent](https://github.com/mozilla/mozjpeg/issues/182)
 - [How JPG Works](https://medium.freecodecamp.com/how-jpg-works-a4dbd2316f35)
@@ -210,9 +210,19 @@ In practice, a portable JPEG file is pretty much "whatever the libjpeg software 
 
 A JPEG file consists largely of a sequence of tagged segments. Each segment begins with a two-byte "marker". (The term "marker" is often used to refer to the entire segment.) The first byte of a marker is 0xff. The second may have any value except 0x00 or 0xff, and indicates the type of data stored in the segment. Segment types are assigned names; for example, 0xd8 is "SOI", and 0xe1 is "APP1".
 
-Segment types 0x01, and 0xd0 through 0xd9, consist entirely of the two-byte marker. All other markers are followed by a two-byte integer indicating the size of the segment, followed by the payload data contained in the segment.
+Segment types 0x01, and 0xd0 through 0xd9, consist entirely of the two-byte marker. All other markers are followed by a two-byte integer, high byte first, with the size of the segment, then the data. The size counts its own two bytes but not the marker, so size - 2 bytes of data follow. Any number of extra 0xff bytes may stand before a marker.
 
 The image data is the exception to this segmented format. It appears following an "SOS" (0xda) segment, but there is no prefix to indicate its size. Instead, any 0xff bytes in the image data are escaped as 0xff 0x00, so that they won't be mistaken for markers. (Note that some JPEG-like formats, such as [JPEG-LS](../j/jpeg-ls.md) and [JPEG 2000 codestream](../j/jpeg-2000-codestream.md), use different rules for escaping 0xff bytes.)
+
+#### From the data to the pixels
+
+A short account of baseline JPEG; the details are in [T.81](https://www.w3.org/Graphics/JPEG/itu-t81.pdf), sections A, B, C, F and K.
+
+- Huffman codes are read from the highest bit of each byte down. The restart markers 0xd0 to 0xd7 can stand between pieces of the data; the prediction of the DC values starts again from 0 after each.
+- The picture is cut into blocks of 8x8. A block has one DC value, stored as the difference from the DC value of the block before of the same component, and 63 AC values in zigzag order, with runs of zeros packed.
+- Each value is multiplied by its number in the quantization table, which is stored in zigzag order as well. The inverse DCT gives the samples, 128 is added, and the results are limited to 0 to 255.
+- Components with fewer samples than others are enlarged. Then the colours are changed to RGB.
+- CMYK files from Adobe programs hold inverted values (0 is full ink). [Pillow](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/JpegImagePlugin.py) treats all CMYK files so.
 
 #### Application segments
 

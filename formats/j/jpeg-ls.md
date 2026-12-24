@@ -102,5 +102,5 @@ The terms "JPEG-LS" and "Lossless JPEG" do not have the same meaning(s). See [Lo
 - [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers
 - [dexvert: `src/format/image/jpegLS.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/jpegLS.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 227
-- [CharLS README](https://raw.githubusercontent.com/team-charls/charls/main/README.md)
+- [CharLS README](https://raw.githubusercontent.com/team-charls/charls/9c0a42b0d89432dbc4880b1e574711c9559198d8/README.md)
 - [jpeg.org: JPEG LS parts](https://jpeg.org/jpegls/workplan.html)

@@ -98,7 +98,7 @@ See also [Photoshop](https://fileformats.archiveteam.org/wiki/Photoshop).
   - [PsdKing](http://www.psdking.eu/)
   - [psdGraphics](http://www.psdgraphics.com/)
   - [Freepik → PSD](http://www.freepik.com/free-psd)
-- [tombexcavator samples](https://github.com/devbrain/tombexcavator/tree/master/data/PSD) (dead link, no archived copy found)
+- [tombexcavator samples](https://github.com/devbrain/tombexcavator/tree/243a63a918283b781e5cf03893d4582259a6013f/data/PSD) (dead link, no archived copy found)
 - [dexvert samples: psd](https://sembiance.com/fileFormatSamples/image/psd/)
 
 ## Original software
@@ -115,6 +115,25 @@ See [Photoshop](https://fileformats.archiveteam.org/wiki/Photoshop) for other re
 ## Technical specification
 
 High byte first. The file has five parts: a header with the size, channels, bits per channel and colour kind; the palette; a list of settings; the layers; and the finished picture. The finished picture is there so that other programs need not combine the layers. Channels are stored one after another, not mixed.
+
+From Adobe's description and [Pillow](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/PsdImagePlugin.py):
+
+| Byte | Size | Meaning |
+|---|---|---|
+| 0 | 4 | `8BPS` |
+| 4 | 2 | version, 1 |
+| 6 | 6 | empty |
+| 12 | 2 | number of channels, with those for transparency |
+| 14 | 4 | height |
+| 18 | 4 | width |
+| 22 | 2 | bits per channel: 1, 8, 16 or 32 |
+| 24 | 2 | colour kind: 0 black and white, 1 grey, 2 palette, 3 RGB, 4 CMYK, 7 several channels, 8 two colours, 9 Lab |
+
+- Then come the palette, the settings and the layers, each with its length in front (4 bytes, not counting itself). A palette has 768 bytes: all reds, then all greens, then all blues. For a finished picture without layers, a reader can skip the other two.
+- The finished picture starts with 2 bytes for the packing: 0 none, 1 PackBits, 2 zip, 3 zip with differences.
+- With PackBits, a table comes first: the packed length of each row, 2 bytes each, for all rows of the first channel, then the second and so on. The rows follow in the same order, each packed on its own.
+- CMYK values are stored inverted: 0 is full ink.
+- In the layers, every channel of a layer has its own 2 bytes for the packing and its own table of row lengths.
 
 What the ArchiveTeam wiki says:
 

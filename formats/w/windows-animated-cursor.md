@@ -75,8 +75,8 @@ None recorded yet.
 
 From Wikipedia and gdk-pixbuf's source. The file is a RIFF file, made of named blocks:
 
-- `anih` is the header, 36 bytes long: number of frames, number of steps, and how long each step is shown, in 60ths of a second.
-- `rate`, which can be missing, gives a time for each step. `seq ` can show the frames in another order.
+- `anih` is the header, nine numbers of 4 bytes, low byte first: its own length (36), number of frames, number of steps, four numbers that aren't used (width, height, bits per pixel, planes), how long each step is shown in 60ths of a second, and flags. Bit 0 of the flags says that the frames are complete cursor files and must be set; bit 1 that there is a `seq ` block.
+- `rate`, which can be missing, gives a time for each step, 4 bytes each. `seq ` has the number of the frame for each step, 4 bytes each, counted from 0. Without it the frames are shown in the order of the file.
 - `LIST` `fram` holds the frames as blocks named `icon`. Each is a complete [CUR](../c/cur.md) or [ICO](../i/ico.md) file.
 - `LIST` `INFO` can give a title and an author.
 

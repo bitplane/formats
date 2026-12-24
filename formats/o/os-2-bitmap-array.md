@@ -73,11 +73,11 @@ Numbers are little-endian. Every picture has a header of 14 bytes in front of it
 |---|---|---|
 | 0 | 2 | `BA` |
 | 2 | 4 | size of the headers; often 0 |
-| 6 | 4 | place of the next such header, or 0 for the last |
+| 6 | 4 | place of the next such header, from the start of the file, or 0 for the last |
 | 10 | 2 | width of the screen that the picture is for |
 | 12 | 2 | height of that screen |
 
-A picture for any screen should come first.
+A picture for any screen should come first. The place of the pixels in the headers of a picture also counts from the start of the whole file, not from the picture ([deark](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/os2bmp.c)).
 
 ## Open questions and notes
 

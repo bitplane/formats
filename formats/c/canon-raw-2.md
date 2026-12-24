@@ -75,7 +75,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 From Clévy's study. The file is a TIFF file with four parts, called IFD0 to IFD3. After the usual TIFF header of 8 bytes come the letters `CR`, the version (2 and 0) and the place of IFD3, 4 bytes. IFD0 has a JPEG picture and leads to the camera settings, IFD1 has a small preview, IFD2 a small picture without packing, and IFD3 the values of the sensor with 12 or 14 bits.
 
-These values are packed with the old [Lossless JPEG](../l/lossless-jpeg.md) method, not with JPEG-LS. The picture is cut into upright strips, stored from left to right. Tag `C640` in IFD3 has three numbers for this: the number of strips less one, their width, and the width of the last strip. The small kinds are stored as brightness and two colour values instead.
+These values are packed with the old [Lossless JPEG](../l/lossless-jpeg.md) method, not with JPEG-LS. The picture is cut into upright strips, stored from left to right. Tag `C640` in IFD3 has three numbers for this: the number of strips less one, their width, and the width of the last strip. The unpacked values fill the first strip row by row over its full height, then the next strip. Without this tag there is only one strip. The JPEG data has 2 or 4 components, but these are neighbouring pixels of the sensor's row, not colours: its width × its components is the width of the sensor. The small kinds have 3 components of 15 bits, brightness and two colour values with a sign, and two or more brightness values share the colours.
 
 ## Open questions and notes
 

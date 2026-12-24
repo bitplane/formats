@@ -54,7 +54,7 @@ Not all of these have been checked against the table above.
 - [Spooky Sprites 4](http://cd.textfiles.com/atarilibrary/atari_cd07/GRAPHICS/PAINT/SPOOKY4/)
 - [spooky5.zip](http://no-fragments.atari.org/no_fragments_04/archive/work/gfx/spooky5.zip) - Spooky Sprites 5
 - [TRS_extraction](https://github.com/ArguablyUseful/TRS_extraction)
-- [dump-trs-data](https://github.com/dominions-tools/dominions-tools/blob/master/dump-trs-data)
+- [dump-trs-data](https://github.com/dominions-tools/dominions-tools/blob/63dfdaabdb7a9caa0ba392161d61b840c973dbbf/dump-trs-data)
 - [abydos](http://snisurset.net/code/abydos/)
 
 ## Documentation
@@ -82,7 +82,7 @@ None recorded yet.
 
 ## Technical specification
 
-High byte first. A pixel has 16 bits, as on the Atari Falcon. In TRP and TRE files, the width and height follow the signature. A TRE file then has the number of runs. Runs of new pixels and counts that repeat the last pixel take turns. A TRS file has the number of sprites, a version and a table with each sprite's size and place. Each sprite is stored plain, packed or both. The packed kind leaves out black pixels. From the program's manual, dated 11 August 1995.
+High byte first. A pixel has 16 bits, as on the Atari Falcon. In TRP and TRE files, the width and height follow the signature. A TRE file then has the number of runs (4 bytes). Runs of new pixels and counts that repeat the last pixel take turns, starting with new pixels. Each has a count of 1 byte; if it is 255, a 2-byte number follows and the count is that number + 255. A TRS file has the number of sprites, a version and the width of the screen that the packed sprites were made for (2 bytes each). A table follows with 10 bytes for each sprite: width and height (1 byte each), and the places of its plain and its packed pixels (4 bytes each, from the start of the file, 0 if there are none). The packed kind leaves out black pixels. It has the number of pieces (2 bytes), and for each piece the distance to add to the place on the screen, the number of pixels - 1 (2 bytes each) and the pixels. From the program's manual, dated 11 August 1995.
 
 What the ArchiveTeam wiki says:
 

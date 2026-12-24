@@ -61,9 +61,12 @@ None recorded yet.
 
 ## Technical specification
 
-From RECOIL's source. After the 6 bytes above come 16 bytes with a table of differences, then from offset 22 a stream of bits. The data is unpacked four bits at a time: each code picks a table entry, which is subtracted from the last value. Frequent differences have short codes.
+From RECOIL's source. After the 6 bytes above come 16 bytes with a table of differences, then from offset 22 a stream of bits. The bits are taken from the highest down. The first 4 bits are the first value. Each code then picks a table entry, which is subtracted from the last value, and the lower 4 bits of the result are the next value. A code is a number of bits 1 (up to 7), a 0, and one more bit; the entry is 2 × that number + the last bit. The first of two values is the upper half of a byte.
 
-Unpacked, one half of the data holds 16 brightness levels and the other 16 colours. The computer shows them on alternate lines, so the eye mixes them into 256 colours.
+Unpacked, a row has 40 bytes with 80 values of 4 bits, the upper half first. Some rows hold 16 brightness levels and others 16 colours. The computer shows them on alternate lines, so the eye mixes them into 256 colours.
+
+- `.aps`: rows of colour and of brightness take turns, starting with colour.
+- `.app`: the first 7,680 bytes are 192 rows of brightness and 7,680 bytes from 8,192 on are 192 rows of colour. The first picture shows the even rows of brightness (from 0) on even lines, with the odd rows of colour on odd lines. The second shows the even rows of colour on even lines, with the odd rows of brightness on odd lines.
 
 ## Open questions and notes
 

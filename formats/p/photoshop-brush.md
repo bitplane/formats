@@ -35,7 +35,7 @@ There is no fixed signature in the old kind. The first two bytes are the version
 | 1, 2 | computed brushes (only settings) and sampled ones (a grey picture) | ArchiveTeam wiki |
 | 6 (sub-versions 1, 2) | tagged blocks: brush pictures, patterns, settings | same |
 | 7 | the same | same |
-| 10 | GIMP's source treats it like version 6 | [GIMP: `gimpbrush-load.c`](https://github.com/GNOME/gimp/blob/master/app/core/gimpbrush-load.c) |
+| 10 | GIMP's source treats it like version 6 | [GIMP: `gimpbrush-load.c`](https://github.com/GNOME/gimp/blob/233bea6bac344e16e7d70f4cee4d2356c072d529/app/core/gimpbrush-load.c) |
 
 ## What opens it
 
@@ -95,6 +95,8 @@ Known major version numbers: 1, 2
 
 This format is documented in old versions of the Photoshop file formats specification.
 
+As GIMP reads it, high byte first: the version and the number of brushes (2 bytes each). Each brush has a kind (2 bytes: 1 computed, 2 sampled) and its length (4). A sampled brush goes on with an unknown number (4), the spacing (2), in version 2 a name (its length in 4 bytes, then 2 bytes for each character), smoothing (1), a rectangle in 2-byte numbers and again in 4-byte numbers (top, left, bottom, right), the bits per pixel (2), the packing (1) and the pixels. With packing 1, the packed length of each row comes first (2 bytes each), then the rows, packed with PackBits.
+
 #### New format
 
 Known major version numbers: 6, 7
@@ -135,6 +137,7 @@ v6.2 item:
 | bytes |  | 0 to 3 padding bytes, to make the item size a multiple of 4 |
 
 ## Open questions and notes
+- GIMP skips 47 bytes after the length of a v6.1 item and 301 bytes after that of a v6.2 item, and then reads the rectangle, the depth, the packing and the pixels as in v6.1. It reads 16-bit pixels with the low byte first, though all other numbers have the high byte first. That may be a slip.
 
 - The date is that of Photoshop 1.0. No source was found for the first version that saved brushes to a file.
 
@@ -142,5 +145,5 @@ v6.2 item:
 
 - Date: <https://en.wikipedia.org/wiki/Adobe_Photoshop>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Photoshop_brush), CC0
-- <https://raw.githubusercontent.com/GNOME/gimp/master/app/core/gimpbrush-load.c>
-- <https://github.com/GNOME/gimp/blob/master/app/core/gimpbrush-load.c>
+- <https://raw.githubusercontent.com/GNOME/gimp/233bea6bac344e16e7d70f4cee4d2356c072d529/app/core/gimpbrush-load.c>
+- <https://github.com/GNOME/gimp/blob/233bea6bac344e16e7d70f4cee4d2356c072d529/app/core/gimpbrush-load.c>

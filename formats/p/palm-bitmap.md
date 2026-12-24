@@ -74,6 +74,16 @@ None recorded yet.
 
 What the ArchiveTeam wiki says:
 
+### Packing
+
+From [ImageMagick](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/palm.c) and [deark](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/palmbitmap.c). In a packed picture, the packed size stands before the pixels: 2 bytes, or 4 in version 3. Neither reader relies on it. Rows have `rowBytes` bytes, from top to bottom, and the highest bits of a byte are the left pixel. In 1, 2 and 4 bits without a colour table, 0 is white.
+
+- ScanLine: for each 8 bytes of a row there is a byte of flags, highest bit first. 1 means that the byte follows, 0 that it is the same as in the row above. ImageMagick reads all bytes of the first row, whatever its flags say.
+- RLE: pairs of a count and a value. Nothing is added to the count.
+- PackBits: as in TIFF, but with 16 bits per pixel the units are 2 bytes. Only deark reads it.
+
+The flags at offset 6 are `8000` packed, `4000` colour table, `2000` transparency and `0400` direct colour (hex). An entry of the colour table has 4 bytes: its number, red, green, blue. Pixels of 16 bits have 5 bits of red on top, 6 of green and 5 of blue. In version 2 they are preceded by 8 bytes: the number of bits of red, green and blue, an empty byte, and the transparent colour (an empty byte, red, green, blue).
+
 ### Format details
 
 There can be multiple images in a file. Each image begins with a header. In some cases the header is followed by a color table, or a "DirectInfoType" structure. The pixel data follows.

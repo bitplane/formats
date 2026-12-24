@@ -67,7 +67,19 @@ Little-endian. From MultimediaWiki:
 
 - A header of 2,816 bytes: `LPF `, page and record counts, `ANIM`, width, height, flags, frame count and frames per second (128 bytes); 128 bytes of colour cycling; a palette of 256 four-byte entries; a table of 256 six-byte page entries.
 - Then "large pages" of 64 KB, which can be out of order. Each has its first record number, record count, byte count, and a list of record lengths.
+- A large page starts at 2,816 + 65,536 × its number, with first record, record count, byte count and an empty number, 2 bytes each. The lengths of the records follow, 2 bytes each, then the records.
 - One record is one frame, stored as its difference from the frame before, packed with a run, skip and dump scheme. An extra last record can lead from the last frame back to the first.
+
+A record starts with `42 00` and two bytes that FFmpeg skips. Then these codes follow. Skips and runs can go on into the next row.
+
+| Code | Meaning |
+|---|---|
+| `01` to `7F` | that many plain pixels follow |
+| `81` to `FF` | skip that many pixels (lower 7 bits); they stay as in the frame before |
+| `00` | count (1 byte) and value: a run |
+| `80` | a 2-byte number follows, see below |
+
+The upper 2 bits of that number give the kind, the lower 14 a count. The whole number 0 is the end. Kinds 0 and 1: skip count or count + 16,384 pixels. Kind 2: count plain pixels follow. Kind 3: a value follows, a run of count pixels. Nothing else is added to the counts. ([FFmpeg](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/anm.c))
 
 ## Open questions and notes
 

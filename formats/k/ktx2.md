@@ -85,6 +85,8 @@ After the 12-byte signature:
 | offset and length of shared compression data | 8 each |
 | for each size: offset, stored length, unpacked length | 8 each |
 
+This list starts with the largest size, though the data of the smallest comes first in the file. Offsets count from the start of the file. Rows of plain pixels are not filled up.
+
 ## Open questions and notes
 
 None recorded yet.

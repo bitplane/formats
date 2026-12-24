@@ -83,9 +83,14 @@ Starting at the position where a file in the original format would be expected t
 
 The GlowIcons data is in [IFF](https://fileformats.archiveteam.org/wiki/IFF) format, and so begins with the ASCII string "`FORM`".
 
+The block starts with `FORM`, its size without these 8 bytes (4 bytes, high byte first), and `ICON`. Chunks with a name, a size and data follow; an odd size is followed by a byte of filling.
+
+- `FACE`: width - 1, height - 1, flags (bit 0: no frame), aspect ratio (upper 4 bits x, lower 4 bits y), 1 byte each, then the size of the largest palette in bytes - 1 (2 bytes).
+- `IMAG`, one for each image: number of the clear colour, number of colours - 1, flags (bit 0: there is a clear colour, bit 1: there is a palette), packing of the image and of the palette (0 plain, 1 packed), bits per pixel, 1 byte each. Then the size of the image data - 1 and of the palette data - 1, 2 bytes each, then the image and the palette (red, green, blue). The second image may leave out its palette and use that of the first.
+
 The icon usually consists of two images. By convention, the second image is outlined with a yellow "glowing" effect.
 
-Each image or palette may be compressed, using a variant of [PackBits](https://fileformats.archiveteam.org/wiki/PackBits) compression.
+Each image or palette may be compressed, using a variant of [PackBits](https://fileformats.archiveteam.org/wiki/PackBits) compression. It is a stream of bits, highest first: a control value always has 8 bits, but a pixel only as many as the image has bits per pixel (8 for the palette). 0 to 127: the next value + 1 pixels are plain. 128: nothing. 129 to 255: the next pixel, 257 - value times. In a plain image each pixel has a whole byte. From [Stöcker's description](http://www.evillabs.net/index.php/Amiga_Icon_Formats).
 
 ## Open questions and notes
 

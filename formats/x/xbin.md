@@ -85,7 +85,16 @@ None recorded yet.
 
 ## Technical specification
 
-Low byte first. The header has 11 bytes: the signature, the width and the height in characters, the height of a character in pixels, and flags. The flags say whether a palette, a font and packing are used, whether characters can blink, and whether the font has 512 characters. A palette of 48 bytes and the font follow, if they are there. The picture has two bytes for each cell: the character and its colours.
+Low byte first. The header has 11 bytes: the signature (5 bytes), the width and the height in characters (2 bytes each), the height of a character in pixels (1), and flags (1): bit 0 there is a palette, bit 1 a font, bit 2 the picture is packed, bit 3 characters don't blink and have 16 background colours, bit 4 the font has 512 characters. A palette of 48 bytes (red, green, blue, 0 to 63) and the font (1 byte for each row of a character, the highest bit on the left) follow, if they are there. The picture has two bytes for each cell: the character and its colours.
+
+In a packed picture, the top two bits of a byte give the kind of run and the other six the number of cells - 1 ([deark](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/bintext.c)):
+
+- 0: plain pairs of character and colours follow.
+- 1: one character, then the colours for each cell.
+- 2: the colours, then a character for each cell.
+- 3: one character and one byte of colours, repeated.
+
+A run doesn't go on into the next row.
 
 What the ArchiveTeam wiki says:
 

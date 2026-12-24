@@ -105,7 +105,7 @@ This variety is only relevant to the Macintosh platform. It contains a [PICT](..
 
 #### TIFF/WMF preview
 
-This is a wrapper format containing an embedded [TIFF](../t/tiff.md) or [WMF](../w/windows-metafile.md) file, and an embedded plain EPS file. It is sometimes called DOS EPS Binary. It begins with a 30-byte or a 32-byte binary header. In most cases then the EPS text comes and finally the preview image. For the variant with the TIFF preview image sometimes the file extension `ept` is used.
+This is a wrapper format containing an embedded [TIFF](../t/tiff.md) or [WMF](../w/windows-metafile.md) file, and an embedded plain EPS file. It is sometimes called DOS EPS Binary. It begins with a 30-byte or a 32-byte binary header: the 4 bytes of the signature, then, 4 bytes each and little-endian, the place and length of the PostScript text, of the WMF and of the TIFF, and 2 bytes for a checksum (FFFF if there is none). Places count from the start of the file; a part that isn't there has 0. ([deark](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/eps.c)) In most cases then the EPS text comes and finally the preview image. For the variant with the TIFF preview image sometimes the file extension `ept` is used.
 
 ## Open questions and notes
 

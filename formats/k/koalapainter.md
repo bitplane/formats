@@ -94,7 +94,9 @@ A 320 × 200 screen in the C64's multicolour mode, so 160 × 200 double-width pi
 | 9,002 | 1,000 | colour memory: a third colour per cell |
 | 10,002 | 1 | background colour |
 
-The packed form keeps the load address and packs the rest: `FE`, value, count stands for a run, and any other byte stands for itself.
+In the bitmap, two bits are a pixel, the highest on the left: 00 is the background colour, 01 the upper half of the byte in screen memory, 10 its lower half, 11 the lower half of the byte in colour memory. A cell's 8 bytes are its rows from top to bottom, and cells go from left to right.
+
+The packed form keeps the load address and packs the other 10,001 bytes as one stream: `FE`, value, count stands for a run, and any other byte stands for itself. Nothing is added to the count.
 
 ## Open questions and notes
 
@@ -107,5 +109,5 @@ None recorded yet.
 - [dexvert: `src/format/image/koalaPaint.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/koalaPaint.js)
 - [recoil: `recoil.fu` line 10838](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10838)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 238
-- [GrafX2's format table](https://gitlab.com/GrafX2/grafX2/-/raw/master/src/loadsave.c)
+- [GrafX2's format table](https://gitlab.com/GrafX2/grafX2/-/raw/90d4d149424a8f96a9ce9ad371d6400b66974db7/src/loadsave.c)
 - <https://en.wikipedia.org/wiki/KoalaPad>

@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- Description: <https://github.com/Sembiance/dexvert/blob/9bf9cc42f2bd7f02c18d07bf0de8919cda49c876/SUPPORTED.md>
 
 ## Samples
 
@@ -71,7 +71,9 @@ Little-endian, from abydos:
 | 10 | 2 | length of the first plain run in the attributes |
 | 12 | | packed characters, then packed attributes |
 
-Characters and attributes are packed separately with the same scheme: a plain run, then a 5-byte code (length of the next plain run, repeated byte, repeat count), and so on. Every stored byte is inverted (255 minus the value).
+Characters and attributes are packed separately with the same scheme: a plain run, then a 5-byte code, and so on. The code is the length of the next plain run (2 bytes), a byte to repeat, and how often (2 bytes). The repeated bytes come first, then the plain run. Nothing is added to the counts. Every stored byte of a character or an attribute is inverted (255 minus the value).
+
+The packed attributes start at 12 + the size at offset 6 - 1. Cells go from left to right and from top to bottom. The upper four bits of an attribute are the background colour, the lower four the text colour.
 
 ## Open questions and notes
 

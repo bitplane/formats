@@ -26,7 +26,7 @@ FITS is the standard format of astronomy, for pictures from telescopes, tables a
 
 ## How to recognise it
 
-Valid FITS files start with the sequence of characters `SIMPLE=T  `.
+Valid FITS files start with `SIMPLE`, two spaces, `=`, 20 spaces and `T`; the `T` is the 30th character.
 
 The common FITS file extensions are `.fits` and (less often) `.fts`.
 
@@ -86,6 +86,13 @@ None recorded yet.
 ## Technical specification
 
 A file is made of blocks of 2,880 bytes. The header is text, in lines of 80 characters without line breaks. The numbers after it are big-endian whole or floating-point numbers.
+
+- A header line has the keyword in its first 8 characters, then `= ` and the value; a `/` starts a comment. The line `END` ends the header, which is filled up with spaces to a full block. The data starts with the next block and is filled up too.
+- `BITPIX` tells the kind of number: 8 is a byte without sign, 16, 32 and 64 whole numbers with sign, -32 and -64 floating point. `NAXIS` is the number of dimensions, `NAXIS1` the width, `NAXIS2` the height.
+- The first row is usually shown at the bottom.
+- The true value is `BZERO` + `BSCALE` × the stored one; without these keywords nothing changes. Numbers of 16 bits without sign are stored so, with `BZERO` = 32768.
+
+From the [FITS standard](https://fits.gsfc.nasa.gov/fits_standard.html) and [Pillow](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/FitsImagePlugin.py), which leaves out `BZERO` and `BSCALE`.
 
 What the ArchiveTeam wiki says:
 

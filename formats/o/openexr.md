@@ -87,6 +87,16 @@ None recorded yet.
 
 The file begins with the number 20000630 and a version field. Next is a header made of named values, such as `compression`, `channels` and `dataWindow` (the area that has pixels). Then come a table of offsets and the blocks of pixels.
 
+From the [file layout document](https://openexr.com/en/latest/OpenEXRFileLayout.html); numbers are little-endian:
+
+- A named value is its name and its type, each ended by a 0, then the size of the value (4 bytes) and the value. A single 0 ends the header.
+- Bit 9 of the version field stands for tiles.
+- The table has one place for each block, 8 bytes, from the start of the file.
+- A block has the number of its top row (4 bytes, with a sign, counted as in `dataWindow`), the length of its data (4) and the data. In tiled files it has the x and y of the tile and two numbers for its size level instead of the row.
+- In a block the rows run from top to bottom. Each row holds all its channels one after another, in the order of their names in the alphabet (so B, G, R). `dataWindow` has the first and last column and row, both part of the picture, so the width is last - first + 1.
+- Rows per block: 1 for no packing, RLE and ZIPS; 16 for ZIP and PXR24; 32 for PIZ, B44 and DWAA; 256 for DWAB.
+- If packing doesn't make a block smaller, it is stored plain. So a block whose length is that of the plain pixels isn't packed. The document doesn't describe the packings; the library's source does.
+
 ### Deep data and several parts
 
 A file with several parts has one header for each, and an empty header after the last. Every block of pixels then begins with the number of its part. In a deep part, each block also has a table that says how many values each pixel has.

@@ -101,13 +101,16 @@ None recorded yet.
 
 From RFC 9649.
 
-- The file is a RIFF file: `RIFF`, the size, `WEBP`, and then blocks, each with a name of four letters and a size. The whole file can have at most 4 GiB.
+- The file is a RIFF file: `RIFF`, a size, `WEBP`, and then blocks. Numbers are little-endian. The size counts everything after itself, so it is the length of the file minus 8. The whole file can have at most 4 GiB.
+- A block is a name of four letters, a size of 4 bytes and the data. The size counts only the data. After data of odd length comes one byte of filling that isn't counted.
 - Simple pictures have one block: `VP8 ` (with a space) with loss, or `VP8L` without loss.
-- Extended files start with a `VP8X` block, which says what else is there. Then come `ICCP` (colour profile), `ANIM` and `ANMF` (animation), `ALPH` (transparency), the picture, and `EXIF` and `XMP `.
+- `VP8 ` data is described in [RFC 6386](https://www.rfc-editor.org/rfc/rfc6386.html), `VP8L` data in section 3 of RFC 9649.
+- An `ALPH` block starts with a byte: bits 1-0 tell the packing (0 none, 1 like `VP8L` without its header, transparency in the green values), bits 3-2 the filter (0 none, 1 from the left, 2 from above, 3 left + above - above left, limited to 0 to 255). The value found is added to the filter's guess, modulo 256. The first pixel's guess is 0; the rest of the first row takes the pixel to the left and the rest of the first column the pixel above.
+- Extended files start with a `VP8X` block, 10 bytes long, which says what else is there: a byte with bit 5 for a colour profile, 4 transparency, 3 Exif, 2 XMP and 1 animation, 3 empty bytes, then width - 1 and height - 1 of the whole picture, 3 bytes each. Then come `ICCP` (colour profile), `ANIM` and `ANMF` (animation), `ALPH` (transparency), the picture, and `EXIF` and `XMP `.
 
 ### Animation
 
-From RFC 9649, section 2.7.1.1. The `ANIM` block gives the background colour (4 bytes) and how often to repeat (2 bytes, 0 for without end). Each frame is an `ANMF` block with its place, size, time on screen, and whether it is mixed with the frame before or cleared afterwards. Inside is a normal still picture, lossy (`VP8 `, perhaps with `ALPH`) or lossless (`VP8L`).
+From RFC 9649, section 2.7.1.1. The `ANIM` block gives the background colour (4 bytes) and how often to repeat (2 bytes, 0 for without end). Its colour is stored as blue, green, red, alpha. Each frame is an `ANMF` block that starts with five numbers of 3 bytes: x / 2, y / 2, width - 1, height - 1 and the time on screen in milliseconds. The next byte has bit 1 set if the frame replaces what is below (otherwise it is mixed with it by its transparency), and bit 0 if its place is cleared to the background afterwards. Inside is a normal still picture, lossy (`VP8 `, perhaps with `ALPH`) or lossless (`VP8L`).
 
 ## Open questions and notes
 

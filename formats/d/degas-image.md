@@ -125,7 +125,9 @@ There are nine main DEGAS image formats:
 
 For formats with extensions .PI4 through .PI9, see [Extended DEGAS image](../e/extended-degas-image.md).
 
-From the Atari Forum Wiki, for the plain files: big-endian. A 2-byte resolution, a palette of 16 colours (32 bytes) and 32,000 bytes of screen memory. DEGAS Elite adds 32 bytes at the end, for animation by changing colours.
+From the Atari Forum Wiki, for the plain files: big-endian. A 2-byte resolution, a palette of 16 colours (32 bytes) and 32,000 bytes of screen memory. DEGAS Elite adds 32 bytes at the end, for animation by changing colours. In high resolution, the lowest bit of the first colour tells what the bits mean: with 1, set pixels are black on white, with 0 white on black.
+
+In a packed file, the packed screen starts at byte 34. It holds one row after another, and in a row first all bytes of the lowest bit plane, then the next plane (40 bytes each in low resolution, 80 in the others). To get screen memory, put the planes back into 2-byte words that take turns. A byte n below 128 means that n + 1 plain bytes follow; above 128, the next byte is repeated 257 - n times. PackBits normally ignores 128; RECOIL takes it as 129 times.
 
 ## Open questions and notes
 

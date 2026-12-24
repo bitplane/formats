@@ -91,11 +91,13 @@ From the documents listed above. Numbers are little-endian, 4 bytes unless noted
 - then a palette, if there is one: two colours per entry, for flashing
 - then the picture, uncompressed, and a mask if its offset differs from the picture's
 
+All offsets in a sprite count from its own start. The width in pixels comes from the row: (width in words × 32 - first bit - (31 - last bit)) / bits per pixel. The lowest bits of a byte are the left pixel, and the top row comes first. The palette starts at byte 44 and ends where the picture starts. An entry has 8 bytes: an unused byte, red, green, blue, and the same again for the second colour. In an old mask each pixel has as many bits as in the picture, and 0 is clear. In the new kind it has 1 bit, or 8 bits of transparency if bit 31 of the mode is set, and its rows are filled up to 4 bytes. ([deark](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/rosprite.c))
+
 In the new kind, the mode word has bit 0 set, the resolution in bits 1 to 13 and 14 to 26, and the type in bits 27 to 31: 1 to 4 for 1, 2, 4 and 8 bits per pixel, 5 for 16, 6 for 32 and 7 for CMYK. 16-bit pixels hold red in the lowest five bits, then green, then blue.
 
 ## Open questions and notes
 
-- The two documents disagree on the height field: one says it is the number of rows, the other the number minus 1.
+- The two documents disagree on the height field: one says it is the number of rows, the other the number minus 1. deark adds 1.
 
 ## Sources
 

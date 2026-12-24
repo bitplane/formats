@@ -70,7 +70,7 @@ None recorded yet.
 
 ## Technical specification
 
-A small header gives the file size, the picture size and position, and codes for the number of bits and planes. The pixels follow, either plain or as one run-length block of the same kind as in PCPaint PIC.
+The header has numbers of 2 bytes, low byte first: the file size, the width, the height, and the x and y position. Byte 10 is the code for bits and planes, and plain pixels follow at 11. If byte 10 is `FF`, the pixels are packed: byte 11 is the code, byte 12 the marker of the runs, and the packed bytes start at 13, without the 5 bytes that start a block in a PIC file. The code, the runs and the order of rows are the same as in [PCPaint PIC](../p/pcpaint-pic.md).
 
 What the ArchiveTeam wiki says:
 

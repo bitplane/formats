@@ -71,9 +71,9 @@ The first line has, after `IM1=`:
 
 - `B` for a see-through background or `C` for none
 - the width and the height, each plus 33 and written as one character, so 93 is the most
-- the number of colours, in two characters
+- the number of colours, in two characters: (first - 33) × 64 + (second - 33)
 
-Then the palette follows, 8 bits each for red, green and blue. The next lines have the pixels, with as many bits as the number of colours needs. A character holds 7 bits. The bytes `D1` to `FF` stand for 1 to 47 groups of seven zero bits. Every line is packed by itself and has at most 127 characters.
+Then the palette follows, 8 bits each for red, green and blue. The next lines have the pixels, with as many bits as the number of colours needs. The bytes `20` to `6F` stand for the 7-bit values 0 to 79, and `A1` to `D0` for 80 to 127. The bytes `D1` to `FF` stand for 1 to 47 groups of seven zero bits. The highest bit comes first. Every line is packed by itself and has at most 127 characters: bits left over at its end are thrown away. The palette can take more than one line, and the pixels start with a new line. With a see-through background, colour 0 is the clear one; [deark](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/amigaicon.c) calls this an educated guess.
 
 ## Open questions and notes
 

@@ -74,9 +74,37 @@ None recorded yet.
 
 ## Technical specification
 
-Low byte first. The document header has 20 bytes: the signature, the version, the number of pages, and where the first page, the last page and the document end. Each page starts with a byte of 254 and gives its resolution, its width in pixels and its number of lines. The usual width is 1728.
+Low byte first. The document header has 20 bytes:
 
-A line starts with a byte. Values from 1 to 216 give the number of bytes in the line. Zero means that a 16-bit length follows. Values from 217 to 253 stand for 1 to 37 empty lines. The pixels are packed with modified Huffman codes, lowest bit first.
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 4 | `Sfff` |
+| 4 | 1 | version, 1 |
+| 5 | 1 | empty |
+| 6 | 2 | free for the maker of the device |
+| 8 | 2 | number of pages, or 0 if not known |
+| 10 | 2 | place of the first page |
+| 12 | 4 | place of the last page, or 0 |
+| 16 | 4 | end of the document, or 0 |
+
+A page header has 18 bytes:
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 1 | 254 |
+| 1 | 1 | length of the rest, normally 16; 0 is the end of the document |
+| 2 | 1 | 0 for 98 lines per inch, 1 for 196 |
+| 3 | 1 | 0 for 203 pixels per inch |
+| 4 | 1 | packing, always 0 |
+| 5 | 1 | empty |
+| 6 | 2 | width in pixels, usually 1728 |
+| 8 | 2 | number of lines, or 0 if not known |
+| 10 | 4 | place of the page before; 1 for the first page |
+| 14 | 4 | place of the next page; 1 for the last page |
+
+The lines start at byte 2 of the page header + the length.
+
+A line starts with a byte. Values from 1 to 216 give the number of bytes in the line. Zero means that a 16-bit length follows. Values from 217 to 253 stand for 1 to 37 empty lines. A byte of 254 is the next page header. 255 followed by 0 is a damaged line, and 255 followed by another number is that many bytes for other use. The pixels are packed with modified Huffman codes, lowest bit first, without end-of-line codes. Each line starts with white.
 
 ## Open questions and notes
 

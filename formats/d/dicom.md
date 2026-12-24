@@ -118,6 +118,13 @@ Explicit VR means that each attribute has its data type stored in the file.
 
 Implicit VR means that the attribute types are not stored in the file. The decoder will have to use a data dictionary of its own to figure them out.
 
+From [part 5 of the standard, section 7](https://dicom.nema.org/medical/dicom/current/output/chtml/part05/chapter_7.html), an attribute is stored so:
+
+- Group and element number, 2 bytes each.
+- Explicit VR: two letters for the type. For `AE AS AT CS DA DS DT FL FD IS LO LT PN SH SL SS ST TM UI UL US` the length follows in 2 bytes; for all other types 2 empty bytes and then the length in 4 bytes.
+- Implicit VR: the length in 4 bytes, no letters.
+- The value. The length counts only the value and is always even. A length of FFFFFFFF means that the end is marked by a closing element (group FFFE).
+
 #### With header vs. Without header
 
 When stored on disk, DICOM files are supposed to begin with a header, though not all of them do. Files with a header are sometimes called Part 10 files.
@@ -129,6 +136,14 @@ Files without a header usually use Implicit VR, little-endian format.
 #### Modality
 
 One of the most important attributes in a DICOM file is Modality (0008,0060). It indicates the type of data stored in the file, and often corresponds to the type of machine that created the file. For example, a modality of "MR" means MRI, and "US" means ultrasound. Different modalities have different required attributes, and may have different conventions for how to display images contained in the file, etc.
+
+### Pixels
+
+The pixels are attribute (7FE0,0010). Others tell how to read them: (0028,0010) rows, (0028,0011) columns, (0028,0002) samples per pixel, (0028,0004) colour kind, (0028,0006) whether colours are mixed (0) or in planes (1), (0028,0100) to (0028,0103) bits allocated, bits stored, highest bit, and whether numbers have a sign.
+
+Packed pixels have the length FFFFFFFF. Inside is a list of items, each FFFE,E000 with a length of 4 bytes: first a table of the places of the pictures, which can be empty, then the pieces of packed data, and at the end FFFE,E0DD ([section A.4](https://dicom.nema.org/medical/dicom/current/output/chtml/part05/sect_A.4.html)).
+
+In [run-length files](https://dicom.nema.org/medical/dicom/current/output/chtml/part05/chapter_G.html) a picture starts with 16 numbers of 4 bytes: the number of segments and the place of each, counted from the first of these numbers. A segment holds one byte of every pixel: one colour, and with 16 bits the high bytes and the low bytes apart, high bytes first. The packing is PackBits: 0 to 127 is followed by that number + 1 plain bytes; -1 to -127 repeats the next byte 1 - number times.
 
 ### Image formats
 

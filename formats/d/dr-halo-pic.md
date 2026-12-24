@@ -139,6 +139,12 @@ To decompress, read a byte (N), follow the instructions below, repeat.
 | N = 128 | End of block: Seek to the next multiple of 512 bytes. |
 | N ≥ 129 | Emit the next byte N−128 times. |
 
+Rows go from top to bottom, with these exceptions, from [deark](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/drhalo.c):
+
+- CGA modes, and the first two modes of card 0x3c: the even rows come first, and the odd rows start at byte 8,192 of the unpacked data. A row has 80 bytes.
+- Hercules: rows 0, 4, 8 and so on come first, then rows 1, 5, 9 from byte 8,192, rows 2, 6, 10 from 16,384, and rows 3, 7, 11 from 24,576. A row has 90 bytes.
+- 4-plane modes: the plane with the lowest bit comes first. The 16 colours are the standard ones, unless there is a .PAL file; its layout is on the page about [CUT](../d/dr-halo-cut.md).
+
 ## Open questions and notes
 
 None recorded yet.

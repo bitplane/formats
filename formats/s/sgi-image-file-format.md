@@ -109,6 +109,24 @@ SGI image files start with a 512-byte fixed header, most of which is unused. If 
 
 The pixel data is stored bottom-up.
 
+From deark's [`sgiimage.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/sgiimage.c); numbers have the high byte first:
+
+| Byte | Size | Meaning |
+|---|---|---|
+| 0 | 2 | `01 DA` |
+| 2 | 1 | 0 plain, 1 packed |
+| 3 | 1 | bytes per value, 1 or 2 |
+| 4 | 2 | 1 for a single row, 2 for one channel, 3 for several |
+| 6 | 6 | width, height, number of channels, 2 bytes each |
+| 12 | 8 | smallest and largest value, 4 bytes each |
+| 20 | 4 | empty |
+| 24 | 80 | name |
+| 104 | 4 | 0 normal; 1, 2 and 3 are the obsolete kinds below |
+
+- Channels are stored one after another: all rows of red, then green, blue and alpha.
+- In packed files two tables start at byte 512: the places of all rows from the start of the file, then the packed lengths of all rows, 4 bytes for each. The order is the same: all rows of the first channel, bottom row first, then those of the next.
+- The lower 7 bits of a count tell how many values follow; nothing is added. If bit 7 is set, they are plain; if not, the next value is repeated. A count of 0 ends the row. With 2 bytes per value the counts have 2 bytes too, and only the low byte is used.
+
 #### Image types
 
 The following image types are supported:

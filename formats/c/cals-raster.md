@@ -82,7 +82,7 @@ There are two main formats (Type 1 and Type 2), and two more that have also been
 
 - Filename extension: .ct1 (MIL-PRF-28002C), .cal (MIL-PRF-28002B)
 
-Type 1 files have a 2048-byte ASCII header, consisting of up to 16 128-byte header fields.
+Type 1 files have a 2048-byte ASCII header, consisting of up to 16 128-byte header fields. The rest is filled with spaces. Those needed to read the picture are `rtype:` (1), `rpelcnt:` (width and height, with a comma between them), `rdensty:` (pixels per inch) and `rorient:` (two angles: the direction of the pixels in a row, and that of the rows; `000,270` is the usual one, from left to right and from top to bottom).
 
 Bi-level image data follows, which always uses [CCITT Group 4](../c/ccitt-group-4.md) compression.
 

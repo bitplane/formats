@@ -69,7 +69,7 @@ From RECOIL's decoder:
 | packed data | second screen, up to the end of the file |
 
 - Each screen unpacks to 32,000 bytes in the normal ST low-resolution layout (320 by 200, four interleaved bitplanes).
-- RECOIL unpacks it with the same code as Crack Art: a 4-byte start (escape byte, default byte, 16-bit column step), then run-length codes led by the escape byte, written out column by column.
+- RECOIL unpacks it with the same code as [Crack Art](../c/crack-art.md), whose page has the table of codes: a 4-byte start (marker, fill byte, 16-bit step), then run lengths led by the marker, written a step apart. The packed sizes count these 4 bytes.
 - The two screens are averaged for display.
 
 ## Open questions and notes

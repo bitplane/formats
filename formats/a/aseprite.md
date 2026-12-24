@@ -47,7 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [Aseprite: file format specification](https://github.com/aseprite/aseprite/blob/main/docs/ase-file-specs.md), kept up to date by the makers
+- [Aseprite: file format specification](https://github.com/aseprite/aseprite/blob/a42748c7b79641a45c4356285678be1a73c21e68/docs/ase-file-specs.md), kept up to date by the makers
 
 ## Samples
 
@@ -74,9 +74,11 @@ From the makers' specification. Numbers are little-endian.
 | 12 | 2 | bits per pixel: 32 for colour with transparency, 16 for grey with transparency, 8 for a palette |
 | 14 | 4 | flags |
 | 28 | 1 | the transparent palette colour |
-| 32 | 2 | number of colours |
+| 32 | 2 | number of colours; 0 means 256 |
 
-Each frame has a 16-byte header with its length, `F1FA`, its duration in milliseconds and the number of parts. A part has a length (4 bytes) and a type (2 bytes). There are types for layers, for the pictures in them (packed with zlib), palettes, tags and other things.
+Each frame has a 16-byte header: its length with the header (4 bytes), `F1FA` (2), the number of parts in old files (2), its duration in milliseconds (2), two empty bytes, and the number of parts (4; if this is 0, the old one counts). A part has a length (4 bytes, counting these 6 bytes too) and a type (2 bytes). There are types for layers, for the pictures in them (packed with zlib), palettes, tags and other things.
+
+A picture is a part of type `2005` (hex): number of the layer (2 bytes), x and y (2 each, with a sign), opacity (1), kind (2: 0 plain, 1 the same as in another frame, 2 packed, 3 packed tiles), order (2), 5 empty bytes. Kinds 0 and 2 go on with width and height (2 each) and the pixels, from the top row down without filling: red, green, blue, alpha, or grey value and alpha, or a palette number.
 
 ## Open questions and notes
 
@@ -87,4 +89,4 @@ None recorded yet.
 - Date: <https://en.wikipedia.org/wiki/Aseprite>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Aseprite), CC0
 - [dexvert: `src/format/image/aseprite.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/aseprite.js)
-- [Aseprite: file format specification](https://github.com/aseprite/aseprite/blob/main/docs/ase-file-specs.md)
+- [Aseprite: file format specification](https://github.com/aseprite/aseprite/blob/a42748c7b79641a45c4356285678be1a73c21e68/docs/ase-file-specs.md)

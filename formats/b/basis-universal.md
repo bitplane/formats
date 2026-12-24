@@ -60,7 +60,15 @@ None recorded yet.
 
 ## Technical specification
 
-From the library's own header file. Numbers are little-endian. After the signature come the version (2 bytes), the size of the header (2), a check sum (2), the size of the data (4), its check sum (2), the number of slices and of pictures (3 each) and the kind of texture (1). Each slice is one picture at one size; a list gives its width, height and place in the file. The usual kind stores two shared tables, of colours and of patterns, that all slices refer to.
+From the library's own header file. Numbers are little-endian. After the signature come the version (2 bytes), the size of the header (2), a check sum (2), the size of the data (4), its check sum (2), the number of slices and of pictures (3 each) and the kind of texture data (1: 0 for ETC1S, 1 for UASTC, higher numbers for newer kinds). Then come:
+
+- flags (2 bytes): 1 ETC1S, 2 upside down, 4 with slices for transparency, 8 tables are in another file, 16 sRGB
+- use of the pictures (1), time for a film frame in microseconds (3), three numbers for other use (4 each)
+- the shared colours: how many (2), place (4) and size (3); the shared patterns: the same
+- the Huffman tables: place and size (4 each)
+- the place of the list of slices (4), and the place and size of extra data (4 each)
+
+Places count from the start of the file. Each slice is one picture at one size, or only its transparency. The list has 23 bytes for each: number of the picture (3), number of the size (1, 0 is the largest), flags (1), width and height in pixels (2 each), width and height in blocks (2 each), place and size of the data (4 each) and a check sum (2). The usual kind, ETC1S, stores two shared tables, of colours and of patterns, that all slices refer to. How the blocks are packed isn't described here.
 
 ## Open questions and notes
 
@@ -70,5 +78,5 @@ None recorded yet.
 
 - Date: [Google Open Source Blog](https://opensource.googleblog.com/2019/05/google-and-binomial-partner-to-open.html) (22 May 2019)
 - [gdal: `doc/source/drivers/raster/basisu.rst`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/basisu.rst)
-- [Basis Universal: `basisu_file_headers.h`](https://raw.githubusercontent.com/BinomialLLC/basis_universal/master/transcoder/basisu_file_headers.h)
+- [Basis Universal: `basisu_file_headers.h`](https://raw.githubusercontent.com/BinomialLLC/basis_universal/c9891ef68870d5e9e46b4ba73a9d7be960e2a019/transcoder/basisu_file_headers.h)
 - [Google Open Source Blog](https://opensource.googleblog.com/2019/05/google-and-binomial-partner-to-open.html)

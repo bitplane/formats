@@ -26,8 +26,8 @@ JPEG XL is a compressed picture format from the JPEG committee, meant to replace
 
 ## How to recognise it
 
-- Based on the [reference implementation](https://gitlab.com/wg1/jpeg-xl/-/blob/master/lib/jxl/decode.cc), JPEG XL codestreams start with bytes `ff 0a`.
-- Codestreams may also be wrapped in an ISOBMFF-based file format ([implementation](https://gitlab.com/wg1/jpeg-xl/-/blob/master/tools/box/box.cc)). See [format overview](https://gitlab.com/wg1/jpeg-xl/-/blob/main/doc/format_overview.md):
+- Based on the [reference implementation](https://gitlab.com/wg1/jpeg-xl/-/blob/bdde644b94c125a15e532b2572b96306371a7d4e/lib/jxl/decode.cc), JPEG XL codestreams start with bytes `ff 0a`.
+- Codestreams may also be wrapped in an ISOBMFF-based file format ([implementation](https://gitlab.com/wg1/jpeg-xl/-/blob/bdde644b94c125a15e532b2572b96306371a7d4e/tools/box/box.cc)). See [format overview](https://gitlab.com/wg1/jpeg-xl/-/blob/191cf7e134add38459a460624ddb5fe7a16a176c/doc/format_overview.md):
   - the first 4 bytes would be the size of the box (`00 00 00 0C`, meaning 12 bytes long),
   - the box ID would be `4A 58 4C 20` (in ASCII `JXL `) and
   - the box content would be the overall signature `0D 0A 87 0A`.
@@ -73,7 +73,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Committee Draft of JPEG XL](https://arxiv.org/abs/1908.03565) (2019-08)
 - [ISO/IEC 18181](https://www.iso.org/standard/77977.html)
-- [libjxl format overview](https://github.com/libjxl/libjxl/blob/main/doc/format_overview.md): a readable description of the container and codestream
+- [libjxl format overview](https://github.com/libjxl/libjxl/blob/191cf7e134add38459a460624ddb5fe7a16a176c/doc/format_overview.md): a readable description of the container and codestream
 
 ### More links
 
@@ -105,9 +105,9 @@ None recorded yet.
 
 ## Technical specification
 
-From the [libjxl format overview](https://github.com/libjxl/libjxl/blob/main/doc/format_overview.md):
+From the [libjxl format overview](https://github.com/libjxl/libjxl/blob/191cf7e134add38459a460624ddb5fe7a16a176c/doc/format_overview.md):
 
-- A bare codestream starts `FF 0A` and holds the picture only. The container is made of boxes, like MP4: a `jxlc` box holds the codestream, and others can hold Exif and similar data.
+- A bare codestream starts `FF 0A` and holds the picture only. The container is made of boxes, like MP4: a `jxlc` box holds the codestream, or several `jxlp` boxes hold it in pieces, each with a number of 4 bytes in front. Others can hold Exif and similar data, and `jbrd` what is needed to give back an original JPEG file.
 - Everything needed to show the picture properly, including colour space and rotation, is in the codestream. Any rotation in the Exif data must be ignored.
 - Pixels are stored either in a stated colour space (needed for lossless) or in XYB, a colour space the decoder converts from.
 - The colour space is given by number or by a compressed ICC profile.
@@ -127,7 +127,7 @@ None recorded yet.
 - [oiio](https://github.com/AcademySoftwareFoundation/OpenImageIO)
 - [dexvert: `src/format/image/jpegXL.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/jpegXL.js)
 - [jpeg.org: parts and editions](https://jpeg.org/jpegxl/workplan.html)
-- [libjxl changelog](https://raw.githubusercontent.com/libjxl/libjxl/main/CHANGELOG.md)
+- [libjxl changelog](https://raw.githubusercontent.com/libjxl/libjxl/191cf7e134add38459a460624ddb5fe7a16a176c/CHANGELOG.md)
 - Date of Animation: [Wikipedia: JPEG XL](https://en.wikipedia.org/wiki/JPEG_XL) (the file format became a standard on 13 October 2021)
-- <https://raw.githubusercontent.com/libjxl/libjxl/main/README.md>
-- <https://raw.githubusercontent.com/FFmpeg/FFmpeg/master/libavformat/jpegxl_anim_dec.c>
+- <https://raw.githubusercontent.com/libjxl/libjxl/191cf7e134add38459a460624ddb5fe7a16a176c/README.md>
+- <https://raw.githubusercontent.com/FFmpeg/FFmpeg/2e805fa820716a8576a967d7dd919cbc56bd5345/libavformat/jpegxl_anim_dec.c>

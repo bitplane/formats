@@ -95,7 +95,7 @@ None known.
 
 ## Technical specification
 
-Text, made to be sent to a terminal or printer. It starts with `ESC P`, up to three numbers and the letter `q`. Each character from `?` to `~` then holds six pixels, one above the other. `!` and a number repeat a character, `#` picks or defines a colour, `$` goes back to the start of the line and `-` starts the next one. Colours are given as RGB in percent or as hue, lightness and saturation. The data ends with `ESC \`.
+Text, made to be sent to a terminal or printer. It starts with `ESC P`, up to three numbers and the letter `q`. Each character from `?` to `~` then holds six pixels, one above the other: its code - 63 is a number of 6 bits, and the lowest bit is the top pixel. `!`, a number and a character draw that character as often as the number says, `#` picks or defines a colour, `$` goes back to the start of the line and `-` starts the next one, six pixels lower. Colours are given as RGB in percent or as hue, lightness and saturation. The data ends with `ESC \`.
 
 ### DEC LN03 printer files
 

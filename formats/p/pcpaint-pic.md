@@ -113,7 +113,28 @@ None recorded yet.
 
 ## Technical specification
 
-Little-endian. The 17-byte header holds the mark 0x1234, the size and position, the number of bits and planes, a letter for the video mode, and the kind and length of the palette. The palette comes next, then the number of packed blocks, or 0 if the pixels are plain. Each block has its own length, unpacked length and marker byte; the marker introduces a run. Rows are stored from the bottom up, and planes one after another.
+Little-endian.
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 2 | 0x1234 |
+| 2 | 2 | width |
+| 4 | 2 | height |
+| 6 | 2 | x position |
+| 8 | 2 | y position |
+| 10 | 1 | lower 4 bits: bits per pixel in one plane; upper 4: planes - 1 |
+| 11 | 1 | `FF` |
+| 12 | 1 | a letter for the video mode |
+| 13 | 2 | kind of palette |
+| 15 | 2 | length of the palette |
+| 17 | | the palette |
+| | 2 | number of packed blocks, or 0 if the pixels are plain |
+
+Kinds of palette: 0 none, 1 number and border colour of a CGA palette, 2 numbers of the 16 standard colours, 3 numbers of the 64 EGA colours, 4 and 5 red, green and blue from 0 to 63.
+
+A packed block starts with its length including these 5 bytes (2 bytes), its unpacked length (2) and its marker (1). A byte that isn't the marker stands for itself. After the marker come a count and the value to repeat. If the count is 0, a 2-byte count follows it, then the value. Nothing is added to the counts.
+
+Rows are stored from the bottom up, each filled up to whole bytes, and planes one after another, the lowest first. ([deark](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/pcpaint.c))
 
 What the ArchiveTeam wiki says:
 

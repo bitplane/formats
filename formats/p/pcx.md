@@ -121,7 +121,28 @@ None recorded yet.
 
 ## Technical specification
 
-Little-endian. A 128-byte header, then the pixels, then sometimes a palette. Each row holds its colour planes one after another, with an even number of bytes each. A byte with its top two bits set is a run: the other six bits are the count, and the next byte is repeated. Any other byte stands for itself. A 256-colour palette is the last 769 bytes of the file, beginning with the value 12.
+From ZSoft's manual and deark's source. Little-endian. A 128-byte header, then the pixels from the top row down, then sometimes a palette.
+
+| Byte | Size | Meaning |
+|---|---|---|
+| 0 | 1 | 10 |
+| 1 | 1 | version |
+| 2 | 1 | 1 for packed pixels, 0 for plain ones |
+| 3 | 1 | bits per pixel in each plane |
+| 4 | 8 | four numbers of 2 bytes: left, top, right and bottom. The right and bottom edges belong to the picture, so the width is right - left + 1 and the height is bottom - top + 1 |
+| 12 | 4 | horizontal and vertical resolution, not reliable |
+| 16 | 48 | 16 colours of 3 bytes each: red, green, blue, from 0 to 255 |
+| 64 | 1 | not used |
+| 65 | 1 | number of planes |
+| 66 | 2 | bytes in a row of one plane, always even |
+| 68 | 2 | 1 for colour or black and white, 2 for grey |
+| 70 | 58 | empty; in version 5 it can start with the width and height of the screen, 2 bytes each |
+
+- **Rows.** Each row holds its planes one after another: with three or four planes of 8 bits red, green, blue and then alpha; with planes of 1 bit the first plane is the lowest bit of the colour number (value 1). The highest bit of a byte is the leftmost pixel. Bytes to the right of the picture's width are ignored.
+- **Packing.** A byte with its top two bits set is a run: the other six bits are the count (nothing is added to it), and the next byte is repeated that many times. Any other byte stands for itself, so a single value of 192 or more is written as a run of 1. A run can go on from one plane into the next, but by the manual not from one row into the next.
+- **256 colours.** The palette is the last 769 bytes of the file: the value 12, then 256 colours of 3 bytes, red, green, blue, from 0 to 255. It is only there in version 5.
+- **4 colours (CGA).** The first 4 bits of byte 16 are the background colour, 0 to 15. The first 3 bits of byte 19 choose the other three colours; from the highest bit down they are colour burst (1 for monochrome), palette (0 yellow, 1 white) and brightness (1 for bright).
+- **Version 3** has no palette of its own; the 16 usual colours of the PC are used.
 
 What the ArchiveTeam wiki says:
 

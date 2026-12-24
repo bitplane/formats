@@ -122,6 +122,19 @@ None recorded yet.
 
 High byte first. After the optional 512-byte header come the size in bytes, the frame rectangle and the version, and then a list of drawing commands with their data, ending with an end command. In version 2 commands start on even bytes. Bitmaps are one of the commands; many are packed with PackBits.
 
+#### Bitmaps
+
+From ImageMagick's [`pict.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/pict.c). The commands are 90 and 91 (hex; meant for plain rows), 98 and 99 (packed), 9A and 9B (true colour). The odd ones also have a region. After the command come:
+
+1. The number of bytes in a row (2 bytes). If its highest bit is set, there is a palette and more than 1 bit per pixel; the bit doesn't belong to the number. 9A and 9B have three 2-byte numbers here that are skipped.
+2. The frame of the bitmap: top, left, bottom and right, 2 bytes each. The size is bottom - top and right - left.
+3. For pictures with a palette and for 9A and 9B: a record of 36 bytes: version (2 bytes), kind of packing (2), packed size (4), resolution across and down (4 each), pixel type (2), bits per pixel (2), number of components (2), bits per component (2), and 12 more.
+4. For pictures with a palette: 4 bytes to skip, 2 bytes of flags and the number of colours - 1 (2 bytes). Each colour has its number and red, green and blue, 2 bytes each. If the highest bit of the flags is set, the numbers are ignored and the colours simply count up.
+5. The source and target rectangles (8 bytes each) and the way of drawing (2 bytes). For odd commands the region follows; its first 2 bytes are its length, and count themselves.
+6. The rows, from the top. Each starts with its packed length: 1 byte, or 2 bytes if a row has more than 250 bytes unpacked. If a row has less than 8 bytes, the rows are plain and have no length. [deark](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/pict.c) also takes them as plain if the kind of packing is 1.
+
+In the packed rows a byte from 0 to 127 is followed by that number + 1 plain values, and a byte *n* above 128 by one value that is repeated 257 - *n* times. A value is a byte, but 2 bytes in pictures with 16 bits per pixel (kind of packing 3). Those are 5 bits each of red, green and blue, below an unused highest bit. With 32 bits per pixel each row holds all its reds, then all greens, then all blues; if there are four components, a row of transparency comes first. In bitmaps without a palette, 1 is black.
+
 What the ArchiveTeam wiki says:
 
 ### Format details

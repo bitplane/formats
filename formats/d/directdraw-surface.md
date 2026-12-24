@@ -110,9 +110,34 @@ None recorded yet.
 
 Little-endian. From Microsoft's guide: the file starts with `DDS `, then a header that describes the picture and its pixel format, then the pixels, uncompressed or in DXTn blocks. One file can hold a single picture, a picture with smaller copies (mipmaps), a cube map, a volume or, since Direct3D 10, an array of pictures.
 
+| Byte | Size | Meaning |
+|---|---|---|
+| 4 | 4 | 124, the size of the header without `DDS ` |
+| 8 | 4 | flags |
+| 12 | 4 | height |
+| 16 | 4 | width |
+| 20 | 4 | bytes in a row, or in the whole picture if packed; not reliable |
+| 24 | 4 | depth of a volume |
+| 28 | 4 | number of sizes (mipmaps), with the full one |
+| 32 | 44 | empty |
+| 76 | 4 | 32, the size of the pixel format |
+| 80 | 4 | flags: 1 alpha, 4 a code at byte 84, 40 (hex) RGB, 20000 (hex) grey |
+| 84 | 4 | code such as `DXT1` or `DX10` |
+| 88 | 4 | bits per pixel |
+| 92 | 16 | bits that hold red, green, blue and alpha |
+| 108 | 20 | more flags: cube map, volume |
+
+The pixels start at byte 128. With the code `DX10` there are 20 more bytes first: the number of the pixel format, the dimension, flags, the length of the array and more flags. The top row comes first. The full size is stored first, then the smaller ones, each half as wide and high, but at least 1.
+
+Packed pictures are cut into blocks of 4 × 4 pixels, from left to right and top to bottom; pictures whose sides aren't a multiple of 4 are filled up.
+
+- **DXT1** (BC1), 8 bytes: two colours of 16 bits (5 red, 6 green, 5 blue, from the highest bit), then 2 bits per pixel, starting with the lowest bits for the first pixel. 0 and 1 are the two colours. If the first, taken as a number, is larger than the second, 2 is (2 × first + second) / 3 and 3 is (first + 2 × second) / 3. If not, 2 is the middle and 3 is black and clear.
+- **DXT3** (BC2), 16 bytes: 4 bits of alpha per pixel, then a block as in DXT1, always with four colours.
+- **DXT5** (BC3), 16 bytes: a block of alpha as in ATI1 below, then the colours as in DXT3.
+
 ### ATI1 and ATI2 (3Dc)
 
-From Wikipedia. The picture is cut into blocks of 4 × 4 pixels. A block of one value has 8 bytes: the two ends of a range, one byte each, and 3 bits for each pixel, which choose one of 8 steps between them. 3Dc stores two such blocks, for two directions, so 16 bytes in all. The third direction is worked out from the other two.
+From Wikipedia. The picture is cut into blocks of 4 × 4 pixels. A block of one value has 8 bytes: the two ends of a range, one byte each, and 3 bits for each pixel, which choose one of 8 steps between them, starting with the lowest bits. 0 and 1 are the two ends. If the first is larger than the second, 2 to 7 are six steps from the first to the second; if not, 2 to 5 are four steps, 6 is 0 and 7 is 255. 3Dc stores two such blocks, for two directions, so 16 bytes in all. The third direction is worked out from the other two.
 
 ## Open questions and notes
 
@@ -130,5 +155,5 @@ From Wikipedia. The picture is cut into blocks of 4 × 4 pixels. A block of one 
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 119
 - [im: `coders/dds.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/dds.c)
 - [Microsoft: Programming Guide for DDS](https://learn.microsoft.com/en-us/windows/win32/direct3ddds/dx-graphics-dds-pguide)
-- <https://raw.githubusercontent.com/python-pillow/Pillow/main/src/PIL/DdsImagePlugin.py>
+- <https://raw.githubusercontent.com/python-pillow/Pillow/bae84201e5887786e93671b28bba807e5362787a/src/PIL/DdsImagePlugin.py>
 - [Wikipedia: 3Dc](https://en.wikipedia.org/wiki/3Dc)

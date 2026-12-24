@@ -100,9 +100,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-- [Jp2k test corpus](https://github.com/openpreserve/format-corpus/tree/master/jp2k-test) - annotated set of images, primarily intended to demonstrate specific preservation risks
+- [Jp2k test corpus](https://github.com/openpreserve/format-corpus/tree/be8d9e968cf857859ef2da032baaaa37252bd977/jp2k-test) - annotated set of images, primarily intended to demonstrate specific preservation risks
 - [Jpylyzer test files](https://github.com/openpreserve/jpylyzer-test-files) - annotated set of images, primarily intended as test dataset in support of jpylyzer development. Includes many (deliberately) corrupted files.
-- [JPEG 2000 sample images](https://github.com/openpreserve/format-corpus/tree/master/jp2k-formats) - sample files for each format in the JPEG 2000 format family
+- [JPEG 2000 sample images](https://github.com/openpreserve/format-corpus/tree/be8d9e968cf857859ef2da032baaaa37252bd977/jp2k-formats) - sample files for each format in the JPEG 2000 format family
 - [openjpeg-data](https://github.com/uclouvain/openjpeg-data) - all files required to run the openjpeg test suite, includes many badly corrupted files
 - [dexvert samples: jpeg2000](https://sembiance.com/fileFormatSamples/image/jpeg2000/)
 
@@ -120,7 +120,7 @@ None recorded yet.
 
 From the [Library of Congress](https://www.loc.gov/preservation/digital/formats/fdd/fdd000143.shtml):
 
-- The file is a list of boxes, each with a length and a four-letter type, big-endian. The first box is the 12-byte signature.
+- The file is a list of boxes, each with a length and a four-letter type, 4 bytes each, big-endian. The length counts these 8 bytes too. A length of 1 means that the real length follows the type in 8 bytes, 0 that the box goes to the end of the file. The first box is the 12-byte signature.
 - A JP2 Header box gives the size, number of channels and bit depth, and a colour box. Colour is sRGB, sYCC or grey by number, or an embedded ICC profile. A palette box and a component mapping box are used for indexed pictures.
 - The picture is one [codestream](../j/jpeg-2000-codestream.md).
 - Optional boxes hold XML, UUID data and resolution.
@@ -141,5 +141,5 @@ From the [Library of Congress](https://www.loc.gov/preservation/digital/formats/
 - [dexvert: `src/format/image/jpeg2000.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/jpeg2000.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 226
 - [ITU-T T.800 edition list](https://www.itu.int/rec/T-REC-T.800/en)
-- [OpenJPEG README](https://raw.githubusercontent.com/uclouvain/openjpeg/master/README.md) and [news](https://raw.githubusercontent.com/uclouvain/openjpeg/master/NEWS.md)
+- [OpenJPEG README](https://raw.githubusercontent.com/uclouvain/openjpeg/8314119b067c0fc77834731168daaebd379fdb12/README.md) and [news](https://raw.githubusercontent.com/uclouvain/openjpeg/8314119b067c0fc77834731168daaebd379fdb12/NEWS.md)
 - <https://jpylyzer.openpreservation.org/>

@@ -89,7 +89,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - <http://zapatopi.net/icon/> - in the .lha files
 - [cd.textfiles.com](http://cd.textfiles.com/directory.html) - the Amiga CDs have lots of .info files
 - [most of the .info files](https://github.com/bitplane/amiga-info-test-files)
-- [test data for each type](https://github.com/bitplane/amigainfo/tree/master/tests/test-icons)
+- [test data for each type](https://github.com/bitplane/amigainfo/tree/300102bfaf85279346c0992a270bb8e5a0e768fb/tests/test-icons)
 - [dexvert samples: info](https://sembiance.com/fileFormatSamples/image/info/)
 
 ## Original software
@@ -105,9 +105,14 @@ None recorded yet.
 From Dirk Stöcker's description of 2002. Numbers are big-endian. The file is mostly a copy of the system's structures in memory, so many fields mean nothing.
 
 - 78-byte header: `E3 10`, version 1, the size of the icon, its type (1 disk, 2 drawer, 3 program, 4 project, 5 trashcan), its place on the screen, the memory a program needs, and marks that say which of the following parts are there
-- window data, for disks and drawers
-- the first picture and, if there is one, the picture for the selected state, as bit planes
-- texts: the program that opens the file, and the list of tool types. Each text has its length in front.
+- window data (56 bytes), for disks and drawers, if the mark at 66 is not 0
+- the first picture and, if the mark at 26 is not 0, the picture for the selected state
+- texts: the program that opens the file (if the mark at 50 is not 0), and the list of tool types (mark at 54). Each text has its length in front, 4 bytes, which counts the zero byte at its end. The list starts with 4 bytes that hold (number of texts + 1) × 4.
+- 6 more bytes of window data, if there is window data and the lowest byte of the 4 at 44 is 1
+
+The marks have 4 bytes. In the header, the width and height of the icon are at 12 and 14, the type is at 48, the place at 58 and 62 (4 bytes each), and the memory at 74.
+
+A picture has 20 bytes in front: left and top (2 bytes each), width, height and number of bit planes (2 each), a mark (4), two numbers for the colours (1 each) and an unused mark (4). The bit planes follow one after another, not mixed by row. Each row is filled up to 16 pixels, with the highest bit on the left.
 
 ## Open questions and notes
 

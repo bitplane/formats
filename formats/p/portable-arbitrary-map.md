@@ -84,7 +84,9 @@ None recorded yet.
 
 ## Technical specification
 
-The header is lines of text: `P7`, then the width, height, depth (values per pixel) and highest value, then optionally the kind of picture, and `ENDHDR`. The values follow as plain numbers, not compressed: one byte each, or two with the high byte first when the highest value is over 255. A file can hold several pictures, one after another.
+The header is lines of text: `P7`, then one line for each of `WIDTH`, `HEIGHT`, `DEPTH` (values per pixel) and `MAXVAL` (the highest value) with its number, in any order, optionally `TUPLTYPE` with the kind of picture, and at the end `ENDHDR`. Lines that start with `#` are comments, and empty lines are allowed. The values follow, from the top row down and with all values of a pixel together, as plain numbers, not compressed: one byte each, or two with the high byte first when the highest value is over 255. A file can hold several pictures, one after another.
+
+In `BLACKANDWHITE` pictures 1 is white, not black as in PBM.
 
 ### Disambiguation
 

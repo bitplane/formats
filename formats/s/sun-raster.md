@@ -104,7 +104,9 @@ None recorded yet.
 
 High byte first. The header has eight 32-bit numbers: signature, width, height, bits per pixel, length of the data, type, kind of palette and length of the palette. Pixels have 1, 8, 24 or 32 bits. Lines are filled up to a multiple of 16 bits. 24-bit colours are stored blue first, except in type 3. The palette has all reds, then all greens, then all blues.
 
-In packed files, a byte of 80 (hex) starts a run: the next byte is the count and the one after it the value.
+In packed files, a byte of 80 (hex) starts a run: the next byte is the count - 1 and the one after it the value. `80 00` is only 2 bytes long and stands for a single byte of 80. All other bytes stand for themselves. Runs can go on from one row into the next.
+
+The top row comes first, and the highest bit of a byte is on the left. In pixels of 32 bits an unused byte comes first, then the colours. The first palette kind is 0 for none and 1 for red, green, blue. Without a palette, 8-bit pictures are grey, and in pictures of 1 bit a 1 is black for [deark](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/sunras.c) and [Pillow](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/SunImagePlugin.py); the Encyclopedia of Graphics File Formats says the opposite.
 
 What the ArchiveTeam wiki says:
 

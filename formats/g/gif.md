@@ -54,7 +54,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 | [gif.js](https://github.com/jnordberg/gif.js) (JavaScript) | only writes |
 | [Microsoft GIF Animator](https://archive.org/download/MicrosoftGifAnimator/GIFAnimator.zip) (1996, Windows) | makes animations |
 | [CompuShow 2000! 2.04a](http://cd.textfiles.com/simtel/stmsdos9709/disk1/DISC1/GRAPHICS/2SHOW204.ZIP) (DOS) | descendant of one of the first GIF viewers |
-| [Animated GIF player](https://github.com/nategri/apple2/tree/master/animation_2color) (Apple II) | converts and plays |
+| [Animated GIF player](https://github.com/nategri/apple2/tree/200ede4020ec826ab40a7be79ca29e4dcccc5b0d/animation_2color) (Apple II) | converts and plays |
 | XnView, Tom's Editor | listed by the ArchiveTeam wiki |
 
 ## Documentation
@@ -95,7 +95,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Library of Congress Digital Preservation page on GIF](https://www.loc.gov/preservation/digital/formats/fdd/fdd000133.shtml)
 - [High quality GIF with FFmpeg](http://blog.pkh.me/p/21-high-quality-gif-with-ffmpeg.html)
 - [Are GIFs fine art? Ello and the Boulder Museum of Contemporary Art think so](http://theknow.denverpost.com/2017/05/11/gif-exhibit-boulder-museum-of-contemporary-art-ello-2017/143862/)
-- [Graphic documenting format](https://github.com/corkami/pics/blob/master/binary/GIF.png)
+- [Graphic documenting format](https://github.com/corkami/pics/blob/669facbb0b6a977f959ae6473b8346e98cf23f53/binary/GIF.png)
 - [The Fastest GIF Does Not Exist](https://www.biphelps.com/blog/The-Fastest-GIF-Does-Not-Exist)
 
 ## Samples
@@ -124,6 +124,37 @@ None recorded yet.
 - [Title-Maker](../t/title-maker.md)
 
 ## Technical specification
+
+### The layout in short
+
+From the [GIF89a specification](https://www.w3.org/Graphics/GIF/spec-gif89a.txt). Numbers are little-endian. After the 6 bytes of the signature comes the screen descriptor:
+
+| Byte | Size | Meaning |
+|---|---|---|
+| 6 | 2 | width of the whole picture |
+| 8 | 2 | height |
+| 10 | 1 | bit 7: a global palette follows; bits 6-4: bits per colour of the original, minus 1; bit 3: palette is sorted; bits 2-0: size of the palette, 2 to the power of (value + 1) colours |
+| 11 | 1 | number of the background colour |
+| 12 | 1 | shape of a pixel: width / height = (value + 15) / 64; 0 if not given |
+
+A palette has 3 bytes for each colour: red, green, blue. Then come blocks, each with a first byte that names its kind:
+
+- `2C`, a picture: left, top, width and height (2 bytes each), and a byte with bit 7 for a palette of its own, bit 6 for interlaced rows, bit 5 for a sorted palette and bits 2-0 for the palette's size as above. The palette follows if there is one, then one byte with the LZW code size, then the packed pixels in sub-blocks.
+- `21`, an extension: one byte for its type (see below), then sub-blocks.
+- `3B`, the end of the file.
+
+A sub-block is a byte with its length (1 to 255) and that many bytes. A sub-block of length 0 ends the row of sub-blocks.
+
+The **graphic control extension** (`21 F9 04`) belongs to the next picture: a byte with bits 4-2 for what happens to the picture before the next one is drawn (0 not given, 1 leave it, 2 clear to the background, 3 put back what was there), bit 1 to wait for the user and bit 0 for a clear colour; the time to wait in hundredths of a second (2 bytes); the number of the clear colour; and a 0.
+
+**LZW.** The sub-blocks are joined to one stream of bits, taken from the lowest bit of each byte up. With code size *n*:
+
+- Codes below 2^*n* are colour numbers. 2^*n* clears the table, 2^*n* + 1 is the end, and the first free code is 2^*n* + 2. Pictures with two colours use *n* = 2.
+- Codes start with *n* + 1 bits. As soon as the reader has filled the last entry that fits into the present width, the next code has one bit more, up to 12 bits.
+- The table is full at code 4095. The width then stays at 12 bits and nothing is added until a clear code comes; that needn't be at once.
+- After a clear code, the first code is a plain colour and adds nothing to the table.
+
+**Interlaced** rows come in four passes: every 8th row from row 0, every 8th from row 4, every 4th from row 2, and every 2nd from row 1.
 
 What the ArchiveTeam wiki says:
 

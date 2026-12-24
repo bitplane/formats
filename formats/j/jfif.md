@@ -75,7 +75,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Wikipedia article](https://en.wikipedia.org/wiki/JPEG_File_Interchange_Format)
 - [JPEG File Interchange Format File Format Summary](https://www.fileformat.info/format/jpeg/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
-- [JFIF poster](https://github.com/corkami/pics/blob/master/binary/JPG.png)
+- [JFIF poster](https://github.com/corkami/pics/blob/669facbb0b6a977f959ae6473b8346e98cf23f53/binary/JPG.png)
 
 ## Samples
 
@@ -98,13 +98,13 @@ JFIF is a JPEG whose first segment, right after the start marker, is this one (b
 | Size | Field |
 |---|---|
 | 2 | marker `FF E0` (APP0) |
-| 2 | segment length |
+| 2 | segment length, 16 + 3 × n: it counts its own two bytes but not the marker |
 | 5 | `JFIF` and a zero byte |
 | 2 | version, `01 02` for 1.02 |
 | 1 | units: 0 none (the next two give the pixel shape), 1 dots per inch, 2 dots per cm |
 | 2 + 2 | horizontal and vertical density |
 | 1 + 1 | thumbnail width and height |
-| 3 × n | thumbnail pixels, 24-bit RGB |
+| 3 × n | thumbnail pixels, 24-bit RGB; n is thumbnail width × height, often 0 |
 
 A second APP0 segment marked `JFXX` may follow from version 1.02 on. Pictures have one component (grey) or three (YCbCr, with the conversion given in the specification).
 

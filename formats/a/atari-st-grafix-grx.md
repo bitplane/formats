@@ -64,14 +64,20 @@ From RECOIL's source. Numbers are big-endian.
 |---|---|---|
 | 0 | 6 | `GRXP`, 1, 1 |
 | 28 | 2 | 1 if packed, 0 if not |
-| 30 | 4 | width and height |
+| 30 | 2 | width |
+| 32 | 2 | height |
 | 34 | 2 | number of colours: 2, 4, 16 or 256 |
-| 36 | | palette |
-| 1,574 | 4 | size of the picture in memory |
-| 1,578 | 8 | sizes of the two packed halves |
+| 36 | | palette: red, green, blue, 2 bytes each, from 0 to 1,000 |
+| 1,574 | 4 | size of the unpacked picture |
+| 1,578 | 4 | size of the first packed half |
+| 1,582 | 4 | size of the second packed half |
 | 1,586 | | the picture, in bit planes |
 
-A packed picture is packed in two halves.
+Rows go from top to bottom. In each group of 16 pixels, there is one 2-byte word for each bit plane, the lowest first. Rows are filled up to 16 pixels.
+
+The palette has the order of the Atari's VDI, not that of the pixels. With 16 colours, entries 0 to 15 belong to the pixel values 0, 15, 1, 2, 4, 6, 3, 5, 7, 8, 9, 10, 12, 14, 11, 13. With 4 colours it is 0, 3, 1, 2. With 256, the first 16 are as above but entry 1 belongs to value 255, and entry 255 to value 15.
+
+A packed picture is packed in two halves of the same unpacked size, each on its own, with LZW. Codes start with 9 bits, the lowest bit first. Code 256 makes the codes 10 bits wide; they don't get wider by themselves. Code 257 clears the table and goes back to 9 bits. The first free code is 258, and the table ends at 1,023.
 
 ## Open questions and notes
 

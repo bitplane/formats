@@ -92,10 +92,27 @@ None recorded yet.
 From the Encyclopedia of Graphics File Formats, for version 1.
 
 - A header of 16 bytes: the signature, the place of the first record, the kind of file, the version, and a number for a password that is never used.
-- Records follow. Each has its kind, its length and its data. The length takes 1, 2 or 4 bytes; `FF` in front of it marks the longer ones.
+- Records follow. Each has its kind (1 byte), its length and its data. The length is 1 byte. If that is `FF`, 2 bytes follow, the low byte first; if their top bit is set, the other 15 bits are the upper half of the length, and 2 more bytes are the lower half.
 - The records are drawing commands, the colour map, bitmaps, or pieces of PostScript. Up to 256 colours can be used.
 
-The book says that numbers have the high byte first. The ArchiveTeam wiki says this is wrong and that nearly all have the low byte first.
+The book says that numbers have the high byte first. The ArchiveTeam wiki says this is wrong and that nearly all have the low byte first. ImageMagick reads them so.
+
+From [ImageMagick](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/wpg.c), for version 1; numbers have 2 bytes:
+
+- Record `0B`: a bitmap with width, height, bits per pixel (1, 2, 4, 8) and two resolutions, then the packed pixels.
+- Record `14`: the same, but five numbers come before the width: rotation and the two corners of the place on the page.
+- Record `0E`: the colour map, with its first number, the number after its last one, and red, green and blue for each, 1 byte each.
+
+Rows go from top to bottom and are filled up to whole bytes. The packed bytes are:
+
+| Byte | Meaning |
+|---|---|
+| `81` to `FF` | the next byte, as often as the lower 7 bits say |
+| `80` | a count follows; that many bytes `FF` |
+| `01` to `7F` | that many plain bytes follow |
+| `00` | a count follows; the last row is repeated that many times |
+
+A run can go on into the next row. In version 2 the bitmaps are packed in another way: there counts are stored minus 1, and more codes exist.
 
 ## Open questions and notes
 

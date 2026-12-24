@@ -107,7 +107,7 @@ TGA is widely supported. Software listed here has been semi-arbitrarily selected
 - <https://web.archive.org/web/20151028094223/http://samples.libav.org/image-samples/TGA/> (archived copy)
 - <http://links.uwaterloo.ca/Repository/TGA/>
 - <http://downloads.oldschoolbg.com/cstrike/gfx/env/> (dead link, no archived copy found)
-- <https://github.com/timfel/tombexcavator/tree/master/data/TGA>
+- <https://github.com/timfel/tombexcavator/tree/00fef5ed73a33009e497adfb85c271ac385676a4/data/TGA>
 - [dexvert samples: tga](https://sembiance.com/fileFormatSamples/image/tga/)
 
 ## Original software
@@ -125,6 +125,26 @@ What the ArchiveTeam wiki says:
 ### Format details
 
 Files begin with an 18-byte fixed header, sometimes followed by other segments, followed by the pixel data. After the pixel data, there may be additional data elements referred to by an optional 26-byte file footer.
+
+From the [notes on the Truevision guide](http://www.martinreddy.net/gfx/2d/TGA.txt) and [deark](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/tga.c). Numbers are little-endian.
+
+| Byte | Size | Meaning |
+|---|---|---|
+| 0 | 1 | length of the text after the header, 0 to 255 |
+| 1 | 1 | 1 if there is a palette |
+| 2 | 1 | kind: 0 no picture, 1 palette, 2 true colour, 3 grey; 9, 10 and 11 the same with run lengths; 32 and 33 palette with Huffman packing (rare) |
+| 3 | 2 | number of the first colour in the stored palette |
+| 5 | 2 | number of colours in it |
+| 7 | 1 | bits per colour: 15, 16, 24 or 32 |
+| 8 | 4 | x and y of the lower left corner |
+| 12 | 4 | width and height |
+| 16 | 1 | bits per pixel |
+| 17 | 1 | bits 3-0: alpha bits in each pixel; bit 4: rows run from right to left; bit 5: the top row is first (0: the bottom row); bits 7-6: rows are interleaved, 1 two-way (even rows, then odd), 2 four-way |
+
+- The text, the palette and the pixels follow in this order. The palette can be there for true colour as well and must then be skipped.
+- Colours are stored as blue, green, red and alpha. With 15 or 16 bits they are one number: `ARRRRRGG GGGBBBBB`, low byte first.
+- **Run lengths** count pixels, not bytes. A byte with bit 7 set is followed by one pixel, repeated (lower 7 bits) + 1 times. Without bit 7, that many + 1 plain pixels follow. Runs can go on from one row into the next.
+- The footer has the place of the extension area and that of the developer area (4 bytes each, 0 if missing), then the 18 bytes of the signature.
 
 ### Variant formats
 

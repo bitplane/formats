@@ -77,7 +77,13 @@ None recorded yet.
 
 ## Technical specification
 
-High byte first. The picture has 320x199 pixels. The Atari's first line cannot be used and is left empty. An uncompressed file has the screen in the first 32,000 bytes. Three sets of 16 colours for each line follow. Which set counts depends on the colour number and on how far along the line the pixel is. In the compressed kinds, the sizes of the packed pixels and colours are at 4 and 8. The pixels are ordered by bitplane before packing. Colours that are not used are left out.
+High byte first. The picture has 320x199 pixels. The Atari's first line cannot be used and is left empty. An uncompressed file has the screen in the first 32,000 bytes. Three sets of 16 colours for each of the 199 lines follow, 96 bytes for a line. Which set counts depends on the colour number c and on how far along the line the pixel is. The change is at x1 = 10 × c + 1 for even c, and at 10 × c - 5 for odd c. The first set counts for x < x1, the second from x1 on, the third from x1 + 160 on.
+
+In the compressed kinds, the sizes of the packed pixels and colours are at 4 and 8, 4 bytes each. The pixels start at 12 and the colours right after them.
+
+`.spc`: a byte below 128 says that byte + 1 plain bytes follow. From 128 on, the next byte is repeated 258 - byte times. The unpacked data has 31,840 bytes: all 199 lines of the lowest bit plane, then the next plane, and so on. Then come the 597 sets of colours. Each has a 2-byte number, in which the lowest bit stands for colour 0 and bit 14 for colour 14, and 2 bytes for each colour whose bit is set. The others are black. Some files have bit 15 set though no colour follows.
+
+`.sps`: a byte below 128 says that the next byte is repeated byte + 3 times. From 128 on, byte - 127 plain bytes follow. If the lowest bit of the last byte of the file is 1, the data has the same order as in `.spc`. If it is 0, each plane is stored in columns, one byte wide and 199 lines high, from left to right. The colours are a stream of bits, highest first: for each set 14 bits for colours 1 to 14, the highest for colour 1, and 9 bits (3 each for red, green, blue) for each colour whose bit is set.
 
 ## Open questions and notes
 

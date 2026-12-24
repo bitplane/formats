@@ -78,7 +78,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Technical specification
 
-From the Encyclopedia of Graphics File Formats: little-endian. A 6-byte header: width, height and a zero. Each line starts with its packed length (2 bytes) and is packed separately. A control byte with the top bit set repeats the next byte; without it, that many bytes follow as they are; the low 7 bits are the count, and a count of 0 ends the line.
+From the Encyclopedia of Graphics File Formats: little-endian. A 6-byte header: width, height and a zero. Each line starts with its packed length (2 bytes) and is packed separately. A control byte with the top bit set repeats the next byte; without it, that many bytes follow as they are; the low 7 bits are the count, and a count of 0 ends the line. The length counts that last byte too, but not its own two. Rows go from top to bottom.
+
+ImageMagick also takes files with 1 or 4 bits per pixel: it adds up the counts of the first line and compares them with the width. In deark a pixel always has 8 bits.
+
+The `.pal` file: `AH`, version, size (2 bytes each), kind `0A` and a second kind (1 byte each, 0 for a palette that isn't tied to a card), card, mode, highest colour number, highest red, green and blue (2 bytes each), a name (20 bytes), and from byte 40 red, green and blue for each colour, 2 bytes each. A colour never crosses a border of 512 bytes; it starts behind it instead. The values go from 0 to 255 unless the header gives a larger highest value ([deark](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/drhalo.c)).
 
 What the ArchiveTeam wiki says:
 

@@ -90,6 +90,13 @@ The file has three parts:
 
 Each row is packed on its own. A pixel has four bytes: one for each of three colours, and an exponent for all of them. The error is about 1%.
 
+From ImageMagick's [`hdr.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/hdr.c):
+
+- The value of a colour is its byte times 2 to the power of (exponent - 136). If the exponent is 0, the pixel is black.
+- `-Y` 480 `+X` 640 is the usual order: the top row first, each from left to right. `+Y` means the bottom row first, `-X` from right to left. If X comes first, the picture is turned and the "rows" are columns ([file formats of Radiance](https://radsite.lbl.gov/radiance/refer/filefmts.pdf)).
+- **Newer packing**, for rows of 8 to 32767 pixels: a row starts with the bytes 2 and 2 and its width in 2 bytes, high byte first. Then come all reds, all greens, all blues and all exponents, each packed for itself. A count above 128 means that the next byte is repeated count - 128 times; a count from 1 to 128 is followed by that many plain bytes.
+- A row that doesn't start so has plain pixels of 4 bytes each, or the **older packing**: a pixel of 1, 1, 1 and *n* repeats the pixel before it *n* times; if several of these follow each other, they hold the higher bytes of the count, the lowest first. ImageMagick does not read this one.
+
 ## Open questions and notes
 
 None recorded yet.

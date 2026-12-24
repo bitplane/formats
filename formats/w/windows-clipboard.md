@@ -37,7 +37,7 @@ Names other tools give it: `Windows Clipboard`, `deark: clp`.
 
 | Version | Date | What changed | Source |
 |---|---|---|---|
-| Windows 3.1 | not found | Starts with `50 C3`; names of the forms in 8-bit letters | [ReactOS](https://github.com/reactos/reactos/blob/master/base/applications/clipbrd/fileutils.h) |
+| Windows 3.1 | not found | Starts with `50 C3`; names of the forms in 8-bit letters | [ReactOS](https://github.com/reactos/reactos/blob/774f0d695e9ead67b47e749a698947e59402b3cf/base/applications/clipbrd/fileutils.h) |
 | Windows NT | not found | Starts with `51 C3`; names in 16-bit letters | as above |
 | "BK" | not found | Starts with `52 C3`; built like the NT files | as above |
 
@@ -54,7 +54,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [ReactOS: `fileutils.h`](https://github.com/reactos/reactos/blob/master/base/applications/clipbrd/fileutils.h) and [`fileutils.c`](https://github.com/reactos/reactos/blob/master/base/applications/clipbrd/fileutils.c), the clearest description found
+- [ReactOS: `fileutils.h`](https://github.com/reactos/reactos/blob/774f0d695e9ead67b47e749a698947e59402b3cf/base/applications/clipbrd/fileutils.h) and [`fileutils.c`](https://github.com/reactos/reactos/blob/774f0d695e9ead67b47e749a698947e59402b3cf/base/applications/clipbrd/fileutils.c), the clearest description found
 - [Microsoft: Standard clipboard formats](https://learn.microsoft.com/en-us/windows/win32/dataxchg/standard-clipboard-formats), the numbers of the forms
 - [Getting an image out of the clipboard without losing the alpha channel](https://stackoverflow.com/questions/998655/how-can-i-get-an-image-out-of-the-clipboard-without-losing-the-alpha-channel-in) (not checked: the site refuses automated readers)
 - [Reading a JPEG or PNG from the Windows clipboard in Python](https://stackoverflow.com/questions/7045264/how-do-i-read-a-jpg-or-png-from-the-windows-clipboard-in-python-and-vice-versa) (not checked: the site refuses automated readers)
@@ -77,8 +77,8 @@ None recorded yet.
 From the source of ReactOS and deark. Numbers have the low byte first.
 
 - Two bytes of signature and the number of forms, 2 bytes.
-- A list with one entry for each form: its number, the length and place of its data, and its name (79 letters). An entry has 89 bytes in Windows 3.1 files and 172 in the others.
-- The data of each form. Pictures are a device-dependent bitmap, a DIB (a [BMP](../b/bmp.md) without its file header) or a [metafile](../w/windows-metafile.md).
+- A list with one entry for each form: its number (2 bytes in Windows 3.1 files, 4 in the others), the length of its data and its place from the start of the file (4 bytes each), and its name (79 letters, ended by a zero). An entry has 89 bytes in Windows 3.1 files and 172 in the others; there the last 2 bytes are filling.
+- The data of each form. Pictures are a [device-dependent bitmap](windows-ddb.md) (form 2; it starts at the 14-byte structure, without the file type before it), a DIB (8 or 17; a [BMP](../b/bmp.md) without its file header) or a [metafile](windows-metafile.md) (3; 8 bytes stand before it, which deark skips). A palette (9) has 4 bytes in front and then 4 for each colour: red, green, blue and one more. deark uses it for the device-dependent bitmaps.
 
 ## Open questions and notes
 

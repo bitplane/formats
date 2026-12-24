@@ -157,8 +157,8 @@ Most multi-format image viewers and editors support TIFF to some extent. Applica
 - [TIFF Analysis 3rd Release](https://github.com/friesey/preservation-tools/releases/tag/v0.3_TiffAnalysis_alpha)
 - [TI/A Standard Initiative](http://ti-a.org/)
 - [Using EXIFTool to address “Tag out of sequence” errors in images (and a 101 level dive into tags)](http://openpreservation.org/blog/2017/04/09/using-exiftool-to-address-tag-out-of-sequence-errors-in-images-and-a-101-level-dive-into-tags/)
-- [Graphic documenting format (LE)](https://github.com/corkami/pics/blob/master/binary/TIFF_LE.png)
-- [Graphic documenting format (BE)](https://github.com/corkami/pics/blob/master/binary/TIFF_BE.png)
+- [Graphic documenting format (LE)](https://github.com/corkami/pics/blob/669facbb0b6a977f959ae6473b8346e98cf23f53/binary/TIFF_LE.png)
+- [Graphic documenting format (BE)](https://github.com/corkami/pics/blob/669facbb0b6a977f959ae6473b8346e98cf23f53/binary/TIFF_BE.png)
 - [Mr TIFF](https://inventingthefuture.ghost.io/mr-tiff/)
 - [RFC 1314](https://www.rfc-editor.org/rfc/rfc1314): the standard
 - [Header file noting the Island Graphics tag values](http://cran.r-project.org/bin/windows/extsoft/3.2/include/tiff.h)
@@ -168,9 +168,9 @@ Most multi-format image viewers and editors support TIFF to some extent. Applica
 - <https://web.archive.org/web/20121114115347/http://www.fileformat.info/format/tiff/sample/index.htm> (archived copy)
 - [TIFF Test Images](https://libtiff.gitlab.io/libtiff/images.html)
 - <http://people.sc.fsu.edu/~jburkardt/data/tif/tif.html> (dead link, no archived copy found)
-- <https://github.com/openplanets/format-corpus/tree/master/tiff-examples>
+- <https://github.com/openplanets/format-corpus/tree/be8d9e968cf857859ef2da032baaaa37252bd977/tiff-examples>
 - <https://code.google.com/p/imagetestsuite/wiki/TIFFTestSuite>
-- [TIFF with old-style JPEG compression](https://github.com/openpreserve/format-corpus/tree/master/tiff-examples/old-style-jpeg-compression)
+- [TIFF with old-style JPEG compression](https://github.com/openpreserve/format-corpus/tree/be8d9e968cf857859ef2da032baaaa37252bd977/tiff-examples/old-style-jpeg-compression)
 - [dexvert samples: tiff](https://sembiance.com/fileFormatSamples/image/tiff/)
 
 ## Original software
@@ -199,6 +199,20 @@ See also [Category:TIFF](https://fileformats.archiveteam.org/wiki/Category:TIFF)
 - [Nikon EZ-C1 TIFF](../n/nikon-ez-c1-tiff.md): microscope pictures
 
 ## Technical specification
+
+### The layout in short
+
+From the [TIFF 6.0 specification](https://www.itu.int/itudoc/itu-t/com16/tiff-fx/docs/tiff6.pdf).
+
+- **Header**, 8 bytes: the byte order (`II` low byte first, `MM` high byte first), the number 42, and the place of the first directory (4 bytes). All places are counted in bytes from the start of the file.
+- **Directory:** the number of entries (2 bytes), the entries, 12 bytes each and sorted by tag, then the place of the next directory (4 bytes), or 0.
+- **Entry:** tag (2 bytes), type (2), number of values (4), and the values themselves or their place (4). If all values together fit into 4 bytes, they stand there, from the first byte on. Common types: 1 a byte, 2 text, 3 two bytes, 4 four bytes, 5 a fraction of two 4-byte numbers.
+- **Pixels** are in strips. Tag 273 has the places of the strips, 279 their lengths in bytes when packed, 278 the rows in each (the last can have fewer). Tiles use 322 to 325 instead. Other needed tags: 256 width, 257 height, 258 bits for each sample, 277 samples for each pixel, 259 and 262 (see below).
+- Rows are filled up to whole bytes. The first pixel is in the highest bits, unless tag 266 is 2. Tag 284 tells whether the samples of a pixel are together (1) or each colour has strips of its own (2).
+- A **palette** (tag 320) has numbers of 16 bits: first all reds, then all greens, then all blues.
+- **PackBits** (32773): a count from 0 to 127 is followed by count + 1 plain bytes; -1 to -127 means that the next byte is repeated 1 - count times; -128 does nothing. Each row is packed on its own.
+- **LZW** (5): codes run from the highest bit down. 256 clears the table, 257 ends the strip, 258 is the first free code. Codes start with 9 bits, and the width grows one code earlier than in [GIF](../g/gif.md): the reader goes to 10 bits as soon as entry 510 is stored, to 11 after 1022 and to 12 after 2046. The writer clears the table after entry 4094. Every strip starts afresh.
+- **Tag 317** = 2: each sample is stored as the difference from the same sample of the pixel to its left; the first pixel of a row is stored as it is.
 
 What the ArchiveTeam wiki says:
 

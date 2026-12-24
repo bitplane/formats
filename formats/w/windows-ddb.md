@@ -51,7 +51,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - BITMAP16:
   - Refer to the [WMF specification](https://fileformats.archiveteam.org/wiki/WMF), "Bitmap16" structure
-  - [As defined by Wine](https://github.com/wine-mirror/wine/blob/master/include/wine/wingdi16.h)
+  - [As defined by Wine](https://github.com/wine-mirror/wine/blob/8233e7e4bd1561efabb57705300cf413f03c2f64/include/wine/wingdi16.h)
 
 ### More links
 
@@ -110,6 +110,13 @@ Files begin with a 16-byte header, the last 14 bytes of which correspond to the 
 | 0x0002 | BITMAP16 | Refer to BITMAP16, above.bmType: Always 0x0000 for main memory bitmapbmBits: Always zero in disk file |
 
 This is followed by the bitmap, in top-to-bottom order, with bmWidthBytes bytes per line.
+
+There is no palette in the file. How [deark](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/bmp.c) reads the pixels:
+
+- 1 plane of 1 bit: 0 is black, 1 white, the highest bit on the left.
+- 4 planes of 1 bit: each row holds its four planes one after another, bmWidthBytes bytes each. The first is the lowest bit of the colour number, and the colours are the 16 of Windows. A comment there says that another order has been seen too, and that nothing in the file tells which it is.
+- 1 plane of 8 bits: only the first 8 and last 8 colours, which Windows keeps for itself, are known.
+- 1 plane of 32 bits: blue, green, red and an unused byte.
 
 ## Open questions and notes
 

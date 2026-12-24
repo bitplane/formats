@@ -84,7 +84,9 @@ Little-endian, two bytes per number. The header has 32 bytes:
 
 One bit is one pixel, and 1 is white. In version 1 the rows follow the header.
 
-In version 2 a list with the length of each packed row comes first. In a row, a zero byte is followed by a count and a value to repeat. Any other byte is the number of plain bytes that follow.
+Rows go from top to bottom and are filled up to whole bytes, with the highest bit on the left.
+
+In version 2 a list with the length of each packed row comes first, 2 bytes for each, starting at byte 32. The packed rows follow one another without gaps. In a row, a zero byte is followed by a count and a value to repeat. Any other byte is the number of plain bytes that follow. Nothing is added to the counts ([deark](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/msp.c)).
 
 ## Open questions and notes
 

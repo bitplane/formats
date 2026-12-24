@@ -83,7 +83,20 @@ Numbers are little-endian. The header has 15 bytes:
 | 13 | 1 | channels in the palette |
 | 14 | 1 | size of the palette, as a power of two |
 
-Then come the background colour, the palette (2 bytes per value) and comments. The picture is a list of steps, from the lowest row to the highest: go to another row, choose a channel, skip pixels, copy pixels, or repeat one pixel. A step has a long form for numbers above 255.
+Then come the background colour, the palette (2 bytes per value) and comments. The background has one byte per channel, and one more if their number is even; with flag 2 there is only one empty byte. The palette has all values of its first channel, then those of the next; the true value is in the high byte. Comments start with their length (2 bytes), and an odd length is followed by a byte of filling.
+
+The picture is a list of steps, from the lowest row to the highest. A step is a byte for its kind and a byte for a number. If 40 (hex) is added to the kind, that second byte is ignored and the number follows in 2 bytes.
+
+| Kind | Meaning |
+|---|---|
+| 1 | go up by that many rows, back to the left edge |
+| 2 | choose a channel (0 red, 1 green, 2 blue, 255 alpha), back to the left edge |
+| 3 | skip that many pixels |
+| 5 | number + 1 plain values follow; a byte of filling follows if that is odd |
+| 6 | the next byte is repeated number + 1 times; a byte of filling follows it |
+| 7 | the end |
+
+The "+ 1" is in [ImageMagick's reader](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/rle.c); the description only speaks of the length.
 
 ## Open questions and notes
 

@@ -79,7 +79,7 @@ The header is text made of `key=value` pairs, separated by spaces or new lines. 
 | `depth` | bits per colour value: 8, 16 or 32 |
 | `colorspace`, `compression`, `matte` | colours, packing, transparency |
 
-After it come any colour profile, the colour table and the pixels. Several pictures can follow one another in one file.
+After it come any colour profile, the colour table and the pixels. Key and value pairs can come in any order, and comments in curly brackets can stand between them. A colour in the table has red, green and blue, each of 1 byte or, with a depth of 16, of 2. Numbers have the high byte first. The top row comes first. With `RLE` as compression, each pixel is followed by a byte with the number of equal pixels - 1. Several pictures can follow one another in one file.
 
 ## Open questions and notes
 

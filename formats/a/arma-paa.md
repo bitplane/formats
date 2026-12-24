@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [Game Extractor: `Viewer_PBO_SREV_PAA.java`](https://github.com/wattostudios/GameExtractor/blob/master/src/org/watto/ge/plugin/viewer/Viewer_PBO_SREV_PAA.java), the source this layout comes from
+- [Game Extractor: `Viewer_PBO_SREV_PAA.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_PBO_SREV_PAA.java), the source this layout comes from
 
 ## Samples
 
@@ -65,7 +65,9 @@ From Game Extractor's source. Numbers are little-endian.
 - number of palette colours (2 bytes) and the palette, 3 bytes per colour
 - for each size: width and height (2 bytes each), length (3 bytes) and the pixels
 
-If the top bit of the width is set, DXT data is packed with LZO. The other kinds are always packed with LZSS.
+If the top bit of the width is set, DXT data is packed with LZO, and the real width is without that bit. The other kinds are always packed with LZSS. Unpacked, `4444` has two bytes for a pixel: red (upper half) and green, then blue and alpha. `1555` is a number with blue in its lowest bits and alpha on top. `8888` has red, green, blue, alpha, and `8080` grey, alpha.
+
+LZSS, as [Game Extractor](https://github.com/wattostudios/GameExtractor/blob/1d3201e2ff/src/org/watto/io/stream/LZSSInputStream.java) reads it: a window of 4,096 bytes filled with 0, writing starts at 4,078. A byte of flags, lowest bit first, stands before each 8 items; 1 is a plain byte. Otherwise two bytes follow: the lower 8 bits of a place in the window, then the upper 4 bits of the place (upper half) and the length - 3 (lower half). No second reader was compared.
 
 ## Open questions and notes
 
@@ -74,4 +76,4 @@ If the top bit of the width is set, DXT data is packed with LZO. The other kinds
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Operation_Flashpoint:_Cold_War_Crisis>
-- [Game Extractor: `Viewer_PBO_SREV_PAA.java`](https://github.com/wattostudios/GameExtractor/blob/master/src/org/watto/ge/plugin/viewer/Viewer_PBO_SREV_PAA.java)
+- [Game Extractor: `Viewer_PBO_SREV_PAA.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_PBO_SREV_PAA.java)

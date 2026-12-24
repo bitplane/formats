@@ -38,7 +38,7 @@ Numbers may be little-endian or big-endian. One file has the extension `.nii`; t
 
 | Version | Date | What changed | Source |
 |---|---|---|---|
-| NIfTI-1 | 2 September 2003 | The first version | [Wikipedia](https://en.wikipedia.org/wiki/Neuroimaging_Informatics_Technology_Initiative), [nifti1.h](https://raw.githubusercontent.com/NIFTI-Imaging/nifti_clib/master/niftilib/nifti1.h) |
+| NIfTI-1 | 2 September 2003 | The first version | [Wikipedia](https://en.wikipedia.org/wiki/Neuroimaging_Informatics_Technology_Initiative), [nifti1.h](https://raw.githubusercontent.com/NIFTI-Imaging/nifti_clib/8f72d1165aa62320cc6982d6ddd71a7f6b9924c5/niftilib/nifti1.h) |
 | NIfTI-1.1 | early 2005 | A layout for extra data behind the header, and small changes | [NIfTI](https://nifti.nimh.nih.gov/nifti-1/) |
 | NIfTI-2 | not found | A longer header with larger numbers | [NIfTI](https://nifti.nimh.nih.gov/nifti-2/) |
 
@@ -55,7 +55,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [NIfTI-1 data format](https://nifti.nimh.nih.gov/nifti-1/): the owner's page, with an introduction, diagrams and a list of fields
-- [nifti1.h](https://raw.githubusercontent.com/NIFTI-Imaging/nifti_clib/master/niftilib/nifti1.h): the specification itself, written as notes in a C file
+- [nifti1.h](https://raw.githubusercontent.com/NIFTI-Imaging/nifti_clib/8f72d1165aa62320cc6982d6ddd71a7f6b9924c5/niftilib/nifti1.h): the specification itself, written as notes in a C file
 - [NIfTI-2 data format](https://nifti.nimh.nih.gov/nifti-2/)
 
 ## Samples
@@ -73,7 +73,21 @@ None recorded yet.
 
 ## Technical specification
 
-The NIfTI-1 header has 348 bytes. It gives the number of dimensions and the size of each, the kind of number (8 to 128 bits), the distance between points, and how to turn a position in the file into a place in the head. In a single file the measurements begin at byte 352 or later. With two files they begin at the start of the `.img` file.
+The NIfTI-1 header has 348 bytes. It gives the number of dimensions and the size of each, the kind of number (8 to 128 bits), the distance between points, and how to turn a position in the file into a place in the head. The most important fields:
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 40 | 8 × 2 | number of dimensions, then the size of each (x, y, z, time, ...) |
+| 70 | 2 | kind of number: 2 for 8 bits without sign, 4 and 8 for 16 and 32 bits with sign, 16 and 64 for 32 and 64 bits floating point, 128 for red, green, blue |
+| 72 | 2 | bits for each point |
+| 76 | 8 × 4 | distances between points, from the second number on |
+| 108 | 4 | where the measurements start, a floating-point number |
+| 112 | 4 | slope |
+| 116 | 4 | offset |
+
+The first dimension changes fastest. If the slope isn't 0, the true value is slope × stored value + offset.
+
+In a single file the measurements begin at byte 352 or later. With two files they begin at the start of the `.img` file.
 
 A program that does not find the mark at byte 344 should read the header as Analyze 7.5.
 
@@ -87,7 +101,7 @@ None recorded yet.
 - <https://nipy.org/nibabel/>
 - <https://nifti.nimh.nih.gov/nifti-1/>
 - <https://nifti.nimh.nih.gov/nifti-2/>
-- <https://raw.githubusercontent.com/NIFTI-Imaging/nifti_clib/master/niftilib/nifti1.h>
+- <https://raw.githubusercontent.com/NIFTI-Imaging/nifti_clib/8f72d1165aa62320cc6982d6ddd71a7f6b9924c5/niftilib/nifti1.h>
 - [Bio-Formats: NIfTI](https://bio-formats.readthedocs.io/en/stable/formats/nifti.html)
-- [Bio-Formats: `NiftiReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/NiftiReader.java)
+- [Bio-Formats: `NiftiReader.java`](https://github.com/ome/bioformats/blob/06a96f3988b0c99b3846853006e34b5617c2b92b/components/formats-gpl/src/loci/formats/in/NiftiReader.java)
 - [TrID's definitions](https://mark0.net/soft-trid-deflist.html)
