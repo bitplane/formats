@@ -1,6 +1,6 @@
 # All formats
 
-1800 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+1802 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -820,6 +820,7 @@
 | 1993 | [HomeBrew / Gateworld picture](formats/h/homebrew-gateworld-picture.md) | hpi | game graphics, sprite or bitmap font | nothing found |
 | 1993 | [HomeBrew / Gateworld sprite](formats/h/homebrew-gateworld-sprite.md) | hsk | game graphics, sprite or bitmap font | nothing found |
 | ~1993 | [HP 100LX/200LX icon](formats/h/hp-100lx-200lx-icon.md) | icn xbg | icon or cursor | open tool |
+| <=1993 | [Imagemaster catalogue entry](formats/i/imagemaster-catalogue.md) | icat | raster | closed program only |
 | ~1993 | [IMG Scan](formats/i/img-scan.md) | rwl raw rwh | raster | open tool |
 | ~1993 | [IMPACJ](formats/i/impacj.md) | imj | raster | closed program only |
 | ~1993 | [IMT (IM Tools)](formats/i/imt-im-tools.md) | imt | raster | library |
@@ -866,6 +867,7 @@
 | ~1993 | [Vista data file](formats/v/vista-data-file.md) | v vp | raster | library |
 | <=1993 | [WGT Font](formats/w/wgt-font.md) | wfn | game graphics, sprite or bitmap font | open tool |
 | 1993 | [Windows Animated Cursor](formats/w/windows-animated-cursor.md) | ani | icon or cursor | library |
+| <=1993-02 | [WinImages:morph film strip](formats/w/winimages-morph-film-strip.md) | flm mflm | raster, animation | closed program only |
 | ?1993 | [WinMiPS](formats/w/winmips.md) | pic | scientific or geospatial | open tool |
 | ~1993 | [WSQ](formats/w/wsq.md) | wsq | raster | library |
 | <=1993 | [XGA (Falcon)](formats/x/xga-falcon.md) | xga | raster | open tool |
@@ -2160,6 +2162,7 @@
 - Hobetta: see [Hobeta](formats/h/hobeta.md)
 - Hold-And-Modify: see [ILBM](formats/i/ilbm.md)
 - Husqvarna / Pfaff embroidery stitch file: see [VIP embroidery](formats/v/vip-embroidery.md)
+- ICAT: see [Imagemaster catalogue entry](formats/i/imagemaster-catalogue.md)
 - ICC: see [ArtIcons icon collection](formats/a/articons-icon-collection.md)
 - ICE: see [Atari 8-bit Interlace Character Editor](formats/a/atari-8-bit-interlace-character-editor.md)
 - IDTF: see [ILDA image data transfer format](formats/i/ilda-image-data-transfer-format.md)
@@ -2199,6 +2202,7 @@
 - ITU-T T.87: see [JPEG-LS](formats/j/jpeg-ls.md)
 - IconCache.db: see [Windows IconCache DB](formats/w/windows-iconcache-db.md)
 - Image Exchange Format: see [TIFF](formats/t/tiff.md)
+- Imagemaster catalog: see [Imagemaster catalogue entry](formats/i/imagemaster-catalogue.md)
 - Imaris: see [Bitplane Imaris IMS](formats/b/bitplane-imaris-ims.md)
 - Interleaved Bitmap: see [ILBM](formats/i/ilbm.md)
 - Island Graphics TIFF: see [TIFF](formats/t/tiff.md)
@@ -2264,6 +2268,7 @@
 - MD GEL: see [Amersham Biosciences Gel](formats/a/amersham-biosciences-gel.md)
 - MDP: see [MDA](formats/m/mda.md)
 - MEDUSA sheet: see [Medusa 2D drawing](formats/m/medusa-2d-drawing.md)
+- MFLM: see [WinImages:morph film strip](formats/w/winimages-morph-film-strip.md)
 - MGA: see [Atari MGA](formats/a/atari-mga.md)
 - MGF: see [Atari ST GEMView MGF](formats/a/atari-st-gemview-mgf.md)
 - MIL-R-28002: see [CALS raster](formats/c/cals-raster.md)
@@ -2311,6 +2316,7 @@
 - Mode 5: see [Amstrad CPC mode 5 (CM5 + GFX)](formats/a/amstrad-cpc-mode-5.md)
 - Molecular Dynamics GEL: see [Amersham Biosciences Gel](formats/a/amersham-biosciences-gel.md)
 - MonoSTar OBJ: see [Atari ST ColorSTar / MonoSTar](formats/a/atari-st-colorstar-monostar.md)
+- Morph film strip: see [WinImages:morph film strip](formats/w/winimages-morph-film-strip.md)
 - Motion JPEG 2000: see [MJ2](formats/m/mj2.md)
 - Multi-File Format: see [Vexcel MFF / MFF2](formats/v/vexcel-mff-mff2.md)
 - Multi-Image Application Format: see [MIAF](formats/m/miaf.md)

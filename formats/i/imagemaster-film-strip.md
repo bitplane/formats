@@ -31,7 +31,7 @@ A row of small pictures from the Amiga program Imagemaster. The program can add 
 | `IMFM` | greys |
 | `IMCF` | colour |
 
-The program saves it with the extension `.FLM`.
+The program saves it with the extension `.FLM`. [WinImages:morph](../w/winimages-morph-film-strip.md) uses the same one for another layout, which begins with `MFLM`.
 
 ## Versions and variants
 
@@ -59,6 +59,8 @@ None from a real user was found.
 
 ## Related formats
 
+- [WinImages:morph film strip](../w/winimages-morph-film-strip.md): the same idea in 24-bit colour, from the same company
+- [Imagemaster catalogue entry](../i/imagemaster-catalogue.md): small pictures of the same size, with other colours
 - [Imagemaster mask](../i/imagemaster-mask.md), [TRIM](../t/trim-imagemaster.md) and [PMBC](../p/plane-minimizing-bitmap.md): the other formats of the same program
 
 ## Technical specification
