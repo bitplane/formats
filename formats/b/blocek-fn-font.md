@@ -56,6 +56,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Related formats
 
 - [Bloček Unicode font (FU)](../b/blocek-fu-font.md): the same editor's fonts for Unicode
+- [Wokna32 font collections (WFN, WFV)](../w/wokna32-font-collection.md): several of these fonts in one file
+- [V8FONT (V8F)](../v/v8font.md)
 
 ## Technical specification
 

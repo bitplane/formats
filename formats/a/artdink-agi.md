@@ -57,6 +57,7 @@ None recorded yet.
 ## Related formats
 
 - [Artdink TEX](artdink-tex.md), [TAG](artdink-tag.md), [FAC](artdink-fac.md) and [TXF](artdink-txf.md): other pictures by the same maker
+- [Artdink 2DC](artdink-2dc.md): pictures of people put together from parts
 - [TIM2](../t/tim2.md): Sony's own picture format for the console
 
 ## Technical specification

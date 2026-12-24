@@ -1,12 +1,12 @@
 ---
 id: master-of-orion-lbx
-name: "LBX graphics and fonts (Master of Orion)"
+name: "LBX graphics and fonts (Master of Orion, Master of Magic)"
 also_known_as: []
 kinds: ["animation", "game graphics, sprite or bitmap font", "catalogue or container"]
 extensions: ["lbx"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Simtex"]
 first_released: "<=1993"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["samples"]
 ---
 
-# LBX graphics and fonts (Master of Orion)
+# LBX graphics and fonts (Master of Orion, Master of Magic)
 
-The package of the first Master of Orion. A `.lbx` file holds pictures, sounds, fonts or tables. A picture has one or more frames that are stored column by column.
+The package of the first Master of Orion and of Master of Magic. A `.lbx` file holds pictures, sounds, fonts or tables. A picture has one or more frames that are stored column by column.
 
 ## How to recognise it
 
@@ -30,7 +30,8 @@ The bytes AD FE 00 00 stand at offset 2.
 
 ## Versions and variants
 
-None recorded.
+- **Master of Orion** (1993)
+- **Master of Magic** (1994): the same frames, but a picture can also be stored without packing. See below
 
 ## What opens it
 
@@ -38,6 +39,7 @@ None recorded.
 |---|---|
 | [1oom](https://github.com/1oom-fork/1oom) | a new engine for the game, with tools that look into `.lbx` files |
 | [LbxTools](https://github.com/pgrudzien12/LbxTools) (C#) | turns the pictures into BMP files |
+| [MoM-RTGT](https://github.com/jbalcomb/MoM-RTGT/blob/9fd2a2eeda78375cb6d9c6ac7a349b74049a6a17/QMoMCommon/QMoMLbx.cpp) | tools for Master of Magic; read and write the pictures of that game |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -45,6 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [1oom: MOO1 .lbx file format](https://github.com/1oom-fork/1oom/blob/2ed6f4a9172ef691dfbebd24eabece98605e1719/doc/format_lbx.txt) and the reader [`lbxgfx.c`](https://github.com/1oom-fork/1oom/blob/2ed6f4a9172ef691dfbebd24eabece98605e1719/src/lbxgfx.c)
 - LbxTools, [`RunLengthDecoder.cs`](https://github.com/pgrudzien12/LbxTools/blob/4b9cc58de7697654cf45b53670dc18d1a307c788/gfx/RunLengthDecoder.cs) and [`GfxHeader.cs`](https://github.com/pgrudzien12/LbxTools/blob/4b9cc58de7697654cf45b53670dc18d1a307c788/gfx/Structures/GfxHeader.cs): a second reader of the pictures
+- MoM-RTGT, [`QMoMLbx.cpp`](https://github.com/jbalcomb/MoM-RTGT/blob/9fd2a2eeda78375cb6d9c6ac7a349b74049a6a17/QMoMCommon/QMoMLbx.cpp): reader and writer for Master of Magic
 
 ## Samples
 
@@ -52,11 +55,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The two games, both made by Simtex and sold by MicroProse.
 
 ## Related formats
 
-None known.
+- [LBX of Master of Orion II](../m/master-of-orion-2-lbx.md): the same package with another kind of picture
 
 ## Technical specification
 
@@ -108,14 +111,19 @@ Items 2 to 12 of `fonts.lbx` hold the palettes, each with 256 colours of the sam
 
 The first letter is the space (character 0x20). Letters are stored in columns too. In a byte below 0x80 the upper 4 bits are a number of pixels and the lower 4 bits one of 16 colours. 0x80 means the next column, and a higher one skips (value − 128) pixels.
 
+**Master of Magic.** Its reader follows the same head, frames, columns and palettes. It tells one more case: if the number of frames is 0, there is a single picture that isn't packed. Its pixels start 16 bytes after the start of the picture, width × height bytes, column by column from the left, each from the top down.
+
 ## Open questions and notes
 
+- The author of the reader for Master of Magic marks the pictures that aren't packed as a guess. A comment in the source says that the number at 0x04 is then 0xDE0A.
+- The same source describes the tables of the fonts in Master of Magic in a comment: 0x120 bytes for the places of each font and the letters from 0xA9A on. This doesn't fit the numbers of 1oom above. Whether the games differ here isn't known.
 - The document and the first reader are by the same project, which was made from the game's program. LbxTools agrees on the pictures, except for one thing: with a palette in the picture, it takes high bytes for runs in columns that begin with 0x00 too, from the first number after the palette's colours.
 - The fonts rest on 1oom alone.
-- The document doesn't cover the `.lbx` files of other games.
 
 ## Sources
 
+- Year of Master of Magic: <https://en.wikipedia.org/wiki/Master_of_Magic>
+- [`QMoMLbx.cpp`](https://github.com/jbalcomb/MoM-RTGT/blob/9fd2a2eeda78375cb6d9c6ac7a349b74049a6a17/QMoMCommon/QMoMLbx.cpp)
 - Date: <https://en.wikipedia.org/wiki/Master_of_Orion>
 - [1oom: MOO1 .lbx file format](https://github.com/1oom-fork/1oom/blob/2ed6f4a9172ef691dfbebd24eabece98605e1719/doc/format_lbx.txt)
 - [`lbxgfx.c`](https://github.com/1oom-fork/1oom/blob/2ed6f4a9172ef691dfbebd24eabece98605e1719/src/lbxgfx.c)

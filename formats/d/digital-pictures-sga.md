@@ -46,6 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - FFmpeg, [`sga.c` of libavformat](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/sga.c) and [`sga.c` of libavcodec](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/sga.c): reader
 - PNGCrushCS, [notes on SGA](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Video/Formats/Sga/SPEC.md): description of the pieces and sectors
+- [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2), file `src/input/archives/fcat.rs`: a reader of the archive
 
 ## Samples
 
@@ -62,6 +63,8 @@ None known.
 ## Technical specification
 
 Numbers have the high byte first.
+
+**Archive.** Films can also lie together in a file that begins with `FCAT`. Here numbers have the **low** byte first: number of files (4), then for each file its name (14, filled up with 0), its place (4) and its end (4).
 
 **Sectors.** Each sector of 2048 bytes can start with a number (2):
 
@@ -125,11 +128,13 @@ Read 16 flags (2 bytes), highest first:
 
 ## Open questions and notes
 
+- The tool only names the archive "Digital Pictures FCAT". That the files in it are of this format is likely, but its source doesn't say so.
 - FFmpeg shifts each 3-bit part of a colour to the top of a byte and fills the rest with a copy of its upper bits.
 - PNGCrushCS describes a second way to use sectors: the upper 4 bits of the number at the start are the number of a piece, so that several pieces can overlap.
 
 ## Sources
 
+- [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)
 - Date: no source
 - [`sga.c` of libavformat](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/sga.c)
 - [`sga.c` of libavcodec](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/sga.c)

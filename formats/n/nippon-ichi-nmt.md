@@ -1,11 +1,11 @@
 ---
 id: nippon-ichi-nmt
-name: "NMT texture (nismultitexform)"
-also_known_as: []
-kinds: ["texture"]
+name: "Nippon Ichi NMT texture"
+also_known_as: ["nismultitexform"]
+kinds: ["raster", "texture"]
 extensions: ["nmt"]
 mime_types: []
-platforms: ["PlayStation Vita", "Windows"]
+platforms: ["PlayStation Vita", "PlayStation 3", "Windows"]
 developers: ["Nippon Ichi Software"]
 first_released: ""
 date_basis: "no source"
@@ -20,7 +20,7 @@ status: researched
 needs: ["date", "samples", "original software"]
 ---
 
-# NMT texture (nismultitexform)
+# Nippon Ichi NMT texture
 
 A texture of Nippon Ichi Software from Disgaea 4 on the PlayStation Vita. It can hold several palettes for one picture, which the game uses for effects.
 
@@ -45,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Scarlet, `NMT.cs`](https://github.com/xdanieldzd/Scarlet/blob/8d9e9cd34f6563da4a0f9b8797c3a1dd35542a4c/Scarlet.IO.ImageFormats/NMT.cs): all the kinds
 - [GARbro, `ImageNMT.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/NipponIchi/ImageNMT.cs): a second reader, for 32 bits only
+- [Disgaea Modding Knowledge, `textures.md`](https://github.com/Sean13128/Disgaea-Modding-Knowledge/blob/548c51d9b5fa8af1ec1996642382bc55fa0f5f8e/formats/textures.md): a written description of this and other textures of the maker. Most of the commits of this repository are marked as written with Claude
 
 ## Samples
 
@@ -88,10 +89,11 @@ A colour of a palette has 4 bytes: blue, green, red, alpha. After the pixels com
 
 ## Open questions and notes
 
-None recorded yet.
+- The order of the two pixels in a byte of the 4-bit kind should be checked against a file.
 
 ## Sources
 
 - Date: no source
+- [Disgaea Modding Knowledge, `textures.md`](https://github.com/Sean13128/Disgaea-Modding-Knowledge/blob/548c51d9b5fa8af1ec1996642382bc55fa0f5f8e/formats/textures.md)
 - [Scarlet, `NMT.cs`](https://github.com/xdanieldzd/Scarlet/blob/8d9e9cd34f6563da4a0f9b8797c3a1dd35542a4c/Scarlet.IO.ImageFormats/NMT.cs)
 - [GARbro, `ImageNMT.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/NipponIchi/ImageNMT.cs)

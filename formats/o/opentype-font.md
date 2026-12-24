@@ -75,6 +75,7 @@ None recorded yet.
 - [Compact Font Format (CFF)](../c/compact-font-format.md): the other kind of outline
 - [Web Open Font Format (WOFF)](../w/web-open-font-format.md) and [Web Open Font Format 2 (WOFF2)](../w/web-open-font-format-2.md): the same tables, packed for the web
 - [Embedded OpenType (EOT)](../e/embedded-opentype.md): an older way to do so
+- [Type 42 font](../t/type-42-font.md): the same file packed into PostScript
 
 ## Technical specification
 

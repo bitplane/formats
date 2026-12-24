@@ -28,7 +28,7 @@ PCR image refers to a raster graphics format associated with the [OPTIKS](https:
 
 PCR image files apparently start with bytes `'K' 'P' 'G' ?? ?? 0x10`.
 
-Compare to [PCR font](https://fileformats.archiveteam.org/wiki/PCR_font).
+The [fonts of the same program](../o/optiks-pcr-font.md) have the same ending, but 0x20 in place of 0x10.
 
 Names other tools give it: `PCR Image`.
 
@@ -71,6 +71,7 @@ None found yet.
 
 ## Related formats
 
+- [OPTIKS PCR font](../o/optiks-pcr-font.md): fonts of the same program, with the same ending
 - [OPTIKS COM image](../o/optiks-com-image.md): a self-displaying picture made by the same program
 - [OPTIKS](https://fileformats.archiveteam.org/wiki/OPTIKS), at the ArchiveTeam wiki
 

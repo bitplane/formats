@@ -57,7 +57,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [MAGIX MXV](../m/magix-video-mxv.md): another film format with the same ending
 
 ## Technical specification
 

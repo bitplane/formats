@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [HotHouse EGG](../h/hothouse-egg.md): another format with the same ending and the same first letters
 
 ## Technical specification
 

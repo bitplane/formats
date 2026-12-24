@@ -37,6 +37,7 @@ None recorded.
 | Program | What it does |
 |---|---|
 | CHDK | firmware for Canon cameras, draws its text with these fonts |
+| [rbfEditor](https://rbfeditor.sourceforge.net/) (Python) | font editor; reads and writes them |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -44,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [The eBook: format of the Rocket's font files](https://web.archive.org/web/20040402101802/http://www.the-ebook.org/news/font/index.html) (in Russian), near the end of the page
 - CHDK, [`rbf_font.c`](https://github.com/mattkime/CHDK/blob/6884d63c6077bc137543f6a9b07f2f42ba3cf2fd/lib/font/rbf_font.c)
+- [rbfEditor 0.2, source](https://sourceforge.net/projects/rbfeditor/files/rbfeditor/version%200.2/rbfeditor-0.2.tar.bz2/download): `rebUtils.py`, a reader and writer
 
 ## Samples
 
@@ -71,7 +73,7 @@ Numbers have 4 bytes, low byte first. Places count from the start of the file.
 | 84 | 4 | greatest width |
 | 88 | 4 | first character |
 | 92 | 4 | last character |
-| 96 | 4 | not known |
+| 96 | 4 | not known; rbfEditor writes 32 |
 | 100 | 4 | place of the widths |
 | 104 | 4 | place of the pictures |
 | 108 | 4 | descent |
@@ -83,7 +85,8 @@ All pictures have the same size: the bytes per character divided by the height g
 
 ## Open questions and notes
 
-- The Russian page did not know the fields at 84 to 96, 108 and 112. Their meaning comes from CHDK, which reads the last two but uses neither.
+- The two menu fonts inside the device are in a file `menufont.resource`, which is an archive like the books of the Rocket eBook.
+- The Russian page did not know the fields at 84 to 96, 108 and 112. Their meaning comes from CHDK, which reads the last two but uses neither. rbfEditor gives them the same names.
 - CHDK takes the characters to be in a Windows code, and has a table that turns the DOS code for Cyrillic into it.
 
 ## Sources
@@ -91,3 +94,4 @@ All pictures have the same size: the bytes per character divided by the height g
 - Date: no source
 - [The eBook: format of the Rocket's font files](https://web.archive.org/web/20040402101802/http://www.the-ebook.org/news/font/index.html)
 - CHDK, [`rbf_font.c`](https://github.com/mattkime/CHDK/blob/6884d63c6077bc137543f6a9b07f2f42ba3cf2fd/lib/font/rbf_font.c)
+- [rbfEditor 0.2, source](https://sourceforge.net/projects/rbfeditor/files/rbfeditor/version%200.2/rbfeditor-0.2.tar.bz2/download)

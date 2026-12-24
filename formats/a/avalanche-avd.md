@@ -30,6 +30,8 @@ The picture files of the DOS adventure game Lord Avalot d'Argent (1994-1995), ca
 |---|---|
 | `sprite0.avd` and so on | `Sprite*.AVD  ...  data file for Trippancy Five`, and 30 01 75 B1 (hexadecimal) at offset 177 |
 | `chunk1.avd` and so on | `Chunk-type AVD file, for an Avvy game.`, then 1A B1 30 01 75 B1 |
+| `spooky.avd` | `Spooky file! Nearly a Chunk... (c) MT.`, then 1A B1 30 01 75 B1 |
+| `nim.avd` | `Datafile for Avalot, copyright (c) 1992.`, then 1A |
 | the others | known by their names and sizes |
 
 ## Versions and variants
@@ -41,6 +43,9 @@ The picture files of the DOS adventure game Lord Avalot d'Argent (1994-1995), ca
 | `chunk*.avd` | parts of a room that change |
 | `digit.avd`, `mice.avd`, `thinks.avd`, `folk.avd`, `useful.avd`, `buttons.avd`, `notts.avd` | pictures of the "BGI" kind at fixed places |
 | `mainmenu.avd`, `finale.avd`, `shoot1.avd` | whole pictures of the "EGA" kind, without a header: 640 × 59, 640 × 200 and 320 × 200 pixels |
+| `ttmenu.avd` | one whole picture like that of a `place*.avd` |
+| `menu.avd`, `nim.avd`, `nimstone.avd` | pictures of the main menu and of the game Nim inside the game |
+| `spooky.avd` | parts of the scene with the ghost |
 | `also*.avd` | no picture: lines and fields of a room |
 
 ## What opens it
@@ -53,7 +58,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Source code of the game by its authors: [`trip5.pas`](https://github.com/marnanel/avalot/blob/0e047b0ec2b97a8423e13f2b114a198f645bb00f/avalot/trip5.pas) (reads figures), [`newsprit.pas`](https://github.com/marnanel/avalot/blob/0e047b0ec2b97a8423e13f2b114a198f645bb00f/avalot/newsprit.pas) (writes them), [`celer.pas`](https://github.com/marnanel/avalot/blob/0e047b0ec2b97a8423e13f2b114a198f645bb00f/avalot/celer.pas) (reads chunks), [`chunkxf2.pas`](https://github.com/marnanel/avalot/blob/0e047b0ec2b97a8423e13f2b114a198f645bb00f/avalot/chunkxf2.pas) (writes them), [`lucerna.pas`](https://github.com/marnanel/avalot/blob/0e047b0ec2b97a8423e13f2b114a198f645bb00f/avalot/lucerna.pas) (backgrounds and small pictures)
+- Source code of the game by its authors: [`trip5.pas`](https://github.com/marnanel/avalot/blob/0e047b0ec2b97a8423e13f2b114a198f645bb00f/avalot/trip5.pas) (reads figures), [`newsprit.pas`](https://github.com/marnanel/avalot/blob/0e047b0ec2b97a8423e13f2b114a198f645bb00f/avalot/newsprit.pas) (writes them), [`celer.pas`](https://github.com/marnanel/avalot/blob/0e047b0ec2b97a8423e13f2b114a198f645bb00f/avalot/celer.pas) (reads chunks), [`chunkxf2.pas`](https://github.com/marnanel/avalot/blob/0e047b0ec2b97a8423e13f2b114a198f645bb00f/avalot/chunkxf2.pas) (writes them), [`lucerna.pas`](https://github.com/marnanel/avalot/blob/0e047b0ec2b97a8423e13f2b114a198f645bb00f/avalot/lucerna.pas) (backgrounds and small pictures), [`nim.pas`](https://github.com/marnanel/avalot/blob/0e047b0ec2b97a8423e13f2b114a198f645bb00f/avalot/nim.pas), [`avmenu.pas`](https://github.com/marnanel/avalot/blob/0e047b0ec2b97a8423e13f2b114a198f645bb00f/avalot/avmenu.pas) and [`xfghost.pas`](https://github.com/marnanel/avalot/blob/0e047b0ec2b97a8423e13f2b114a198f645bb00f/avalot/xfghost.pas) (the last pictures below)
 - ScummVM: [`animation.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/avalanche/animation.cpp), [`background.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/avalanche/background.cpp), [`graphics.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/avalanche/graphics.cpp)
 
 ## Samples
@@ -125,6 +130,22 @@ The steps for walking up come first, then right, down and left.
 | `buttons.avd` | 930 bytes each |
 | `notts.avd` | 99 pictures, each with its size in 2 bytes in front |
 
+**`spooky.avd`:** after a header of 44 bytes the parts follow each other, without a table. Each has the first 13 bytes of a chunk's head and then its picture. The first byte may have three more values:
+
+| Value | Picture |
+|---|---|
+| 2 | none; the part is taken from the background |
+| 3 | as EGA, but only the planes with value 4 and 8 |
+| 4 | as EGA, but only the plane with value 8 |
+
+In this file x and the width are in pixels. The size at 9 is only filled in for BGI pictures.
+
+**`nim.avd`:** from offset 41 there are four pictures of 56 × 23 pixels and one of 240 × 37. Each row has four planes, one after the other, but in the order 1, 2, 4, 8.
+
+**`menu.avd`:** no header. For each plane, in the order 1, 2, 4, 8, there are 197 rows of 72 pixels (9 bytes) and then 33 rows of 8 pixels (1 byte). The game draws the second picture six times, one below the other.
+
+**`nimstone.avd`:** a BGI picture of 640 × 76 pixels at 85. **`ttmenu.avd`:** an EGA picture of 640 × 151 pixels at 177.
+
 **Fonts:** `avalot.fnt` and `avitalic.fnt` have no header. They are 256 letters of 16 bytes, one byte for a row of 8 pixels.
 
 ## Open questions and notes
@@ -142,6 +163,7 @@ The steps for walking up come first, then right, down and left.
 - [`celer.pas`](https://github.com/marnanel/avalot/blob/0e047b0ec2b97a8423e13f2b114a198f645bb00f/avalot/celer.pas)
 - [`chunkxf2.pas`](https://github.com/marnanel/avalot/blob/0e047b0ec2b97a8423e13f2b114a198f645bb00f/avalot/chunkxf2.pas)
 - [`lucerna.pas`](https://github.com/marnanel/avalot/blob/0e047b0ec2b97a8423e13f2b114a198f645bb00f/avalot/lucerna.pas)
+- [`nim.pas`](https://github.com/marnanel/avalot/blob/0e047b0ec2b97a8423e13f2b114a198f645bb00f/avalot/nim.pas), [`nimdraw.pas`](https://github.com/marnanel/avalot/blob/0e047b0ec2b97a8423e13f2b114a198f645bb00f/avalot/nimdraw.pas), [`avmenu.pas`](https://github.com/marnanel/avalot/blob/0e047b0ec2b97a8423e13f2b114a198f645bb00f/avalot/avmenu.pas), [`xfghost.pas`](https://github.com/marnanel/avalot/blob/0e047b0ec2b97a8423e13f2b114a198f645bb00f/avalot/xfghost.pas), [`ttmenuxf.pas`](https://github.com/marnanel/avalot/blob/0e047b0ec2b97a8423e13f2b114a198f645bb00f/avalot/ttmenuxf.pas)
 - [`animation.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/avalanche/animation.cpp)
 - [`background.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/avalanche/background.cpp)
 - [`graphics.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/avalanche/graphics.cpp)

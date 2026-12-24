@@ -63,6 +63,8 @@ None recorded yet.
 
 - [Macintosh Type 1 font (LWFN)](../m/mac-type-1-font.md): the same on the Macintosh
 - [Compact Font Format (CFF)](../c/compact-font-format.md): a later and smaller form of the same outlines
+- [Type 42 font](../t/type-42-font.md): a TrueType font packed into PostScript
+- [Open CASCADE vector font (MFT)](../o/open-cascade-mft-font.md): the same drawing commands as plain numbers
 
 ## Technical specification
 

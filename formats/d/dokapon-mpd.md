@@ -56,6 +56,7 @@ None recorded yet.
 
 - [TEX texture (Sting Entertainment)](../s/sting-tex.md): the texture inside, and the packing
 - [SPRANM sprite animation (Dokapon! Sword of Fury)](../d/dokapon-spranm.md): the animations of the game
+- [Dokapon font (FNT)](../d/dokapon-fnt.md): the letters of the game
 
 ## Technical specification
 

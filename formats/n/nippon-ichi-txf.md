@@ -56,6 +56,7 @@ None recorded yet.
 ## Related formats
 
 - [TX2 and TXP textures (Nippon Ichi Software)](../n/nippon-ichi-tx2.md) and [NMT texture (nismultitexform)](../n/nippon-ichi-nmt.md): other textures by the same maker
+- [NLTX texture](nippon-ichi-nltx.md): the later format of the maker
 
 ## Technical specification
 

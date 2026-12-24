@@ -59,7 +59,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [SymbOS font](../s/symbos-font.md): the letters of the same system
 
 ## Technical specification
 

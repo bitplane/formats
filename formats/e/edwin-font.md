@@ -55,6 +55,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Related formats
 
 - [Hershey font](../h/hershey-font.md): letters made of lines
+- [GIMMS vector font](../g/gimms-font.md): another font that EDWIN's routines draw
 
 ## Technical specification
 

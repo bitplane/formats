@@ -3,7 +3,7 @@ id: knowledge-adventure-lzh2
 name: "MOV and IMG (Knowledge Adventure, LzH2)"
 also_known_as: ["Knowledge Adventure MoVie", "MOVv2", "LzH2"]
 kinds: ["animation", "raster"]
-extensions: ["mov", "img", "im0", "mv0"]
+extensions: ["mov", "img", "im0", "mv0", "mvi"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Knowledge Adventure"]
@@ -30,7 +30,8 @@ The file starts with the letters `LzH2`.
 
 ## Versions and variants
 
-None recorded.
+- `LzH2`: described below
+- `LzH3` (`.mvi`): not one film but an archive with several streams. Numbers have the low byte first: `LzH3`, 0 (4), 1 (4), number of streams n, up to 8 (4), 48 + 8 × n bytes that the reader skips, then n file names, each ending with 0. After them come pieces: number of the stream (1), size − 1 (2), unknown (2), data. The numbers count from the last name backwards. A size field of 0 ends the file. What the streams hold isn't said
 
 ## What opens it
 
@@ -42,7 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2), file `src/input/decoders/kamov2.rs`: a reader
+- [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2), file `src/input/decoders/kamov2.rs`: a reader; `src/input/archives/lzh3.rs`: a reader of `LzH3`
 
 ## Samples
 

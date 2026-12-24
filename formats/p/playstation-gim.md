@@ -62,7 +62,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [Artdink 2DC](../a/artdink-2dc.md): holds GIM pictures and says where each stands on the screen
 
 ## Technical specification
 

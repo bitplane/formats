@@ -1,9 +1,9 @@
 ---
 id: figlet-font
 name: "FIGlet font"
-also_known_as: ["FLF", "FIGfont"]
+also_known_as: ["FLF", "FIGfont", "TOIlet font"]
 kinds: ["text or character art"]
-extensions: ["flf", "flc"]
+extensions: ["flf", "flc", "tlf"]
 mime_types: []
 platforms: ["Any"]
 developers: ["Glenn Chappell", "Ian Chai", "John Cowan", "Paul Burton"]
@@ -26,11 +26,11 @@ A font whose big letters are built from ordinary characters. The program FIGlet 
 
 ## How to recognise it
 
-The text starts with `flf2a`. The next character, without a space, is the "hardblank", often `$`.
+The text starts with `flf2a`, or with `tlf2a` in a font of TOIlet. The next character, without a space, is the "hardblank", often `$`.
 
 ## Versions and variants
 
-The program FIGlet also reads the fonts of the program TOIlet, which start with `tlf2a`.
+**TOIlet font** (`.tlf`): the program TOIlet has its own variant. It starts with `tlf2a` and has the same first line and the same order of letters. Its text is UTF-8, so letters can be made of block and line characters, and it may have ANSI codes for colours. TOIlet's library libcaca reads the numbers of letters with a code tag as decimal or with `0x`, but not octal, and leaves out letters with a negative number. FIGlet reads this kind too, if it was built for it. It doesn't mind which character follows `tlf2`.
 
 The file may be the only member of a ZIP archive and still have the ending `.flf`.
 
@@ -41,6 +41,7 @@ A **control file** (`.flc`) has no letters. It tells the program which letter to
 | Program | What it does |
 |---|---|
 | [FIGlet](https://github.com/cmatsuoka/figlet/blob/202a0a8110650a943f1125f536b3bb455cf72ee1/figlet.c) | prints text with the font |
+| [TOIlet](https://github.com/cacalabs/toilet) (C, with the library libcaca) | prints text with both kinds of font |
 | [monobit](https://github.com/robhagemans/monobit/blob/806eb16420ab541cd10ea76045e25b43cce14eef/monobit/storage/fontformats/text/figlet.py) | reads and writes the format as a bitmap font, for fonts that use only one character as ink |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -50,10 +51,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [`figfont.txt`](https://github.com/cmatsuoka/figlet/blob/202a0a8110650a943f1125f536b3bb455cf72ee1/figfont.txt): the FIGfont Version 2 standard
 - [FIGlet, `figlet.c`](https://github.com/cmatsuoka/figlet/blob/202a0a8110650a943f1125f536b3bb455cf72ee1/figlet.c): the reader
 - [monobit, `figlet.py`](https://github.com/robhagemans/monobit/blob/806eb16420ab541cd10ea76045e25b43cce14eef/monobit/storage/fontformats/text/figlet.py): a second reader
+- [libcaca, `figfont.c`](https://github.com/cacalabs/libcaca/blob/de48e1a0888caabdc6276afdea46e9096d0adb05/caca/figfont.c): the reader of TOIlet
 
 ## Samples
 
-None recorded yet.
+[Fonts of TOIlet](https://github.com/cacalabs/toilet/tree/3eb9d58037afb0a1baec6dca82caa045fb2217c0/fonts), such as `future.tlf`
 
 ## Original software
 
@@ -129,3 +131,4 @@ A character is itself, or its code after a backslash, such as `\65` or `\0x41`. 
 - Date: [`figfont.txt`](https://github.com/cmatsuoka/figlet/blob/202a0a8110650a943f1125f536b3bb455cf72ee1/figfont.txt): its copyright notice gives 1991, 1993 and 1994 for the first parts by Glenn Chappell and Ian Chai, and 1996 and 1997 for the standard by John Cowan and Paul Burton
 - [FIGlet, `figlet.c`](https://github.com/cmatsuoka/figlet/blob/202a0a8110650a943f1125f536b3bb455cf72ee1/figlet.c)
 - [monobit, `figlet.py`](https://github.com/robhagemans/monobit/blob/806eb16420ab541cd10ea76045e25b43cce14eef/monobit/storage/fontformats/text/figlet.py)
+- [libcaca, `figfont.c`](https://github.com/cacalabs/libcaca/blob/de48e1a0888caabdc6276afdea46e9096d0adb05/caca/figfont.c), and [TOIlet's `future.tlf`](https://github.com/cacalabs/toilet/blob/3eb9d58037afb0a1baec6dca82caa045fb2217c0/fonts/future.tlf)
