@@ -1,6 +1,6 @@
 # All formats
 
-3000 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+3001 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -2688,6 +2688,7 @@
 |  | [Macintosh Type 1 font (LWFN)](formats/m/mac-type-1-font.md) |  | vector | library |
 |  | [MacStitch and WinStitch chart (CHART, MOTIF)](formats/u/ursa-chart-motif.md) | chart motif | vector | closed program only |
 |  | [Made Man WIM texture](formats/m/made-man-wim.md) | wim | raster, texture | open tool |
+|  | [Madori Windows floor plan](formats/m/madori-windows-plan.md) | mdw | vector | closed program only |
 |  | [MAGES. plain console picture](formats/m/mages-console-picture.md) |  | raster, texture | open tool |
 |  | [Majiro RCT and RC8 pictures](formats/m/majiro-image.md) | rct rc8 | raster | open tool |
 |  | [Malie DZI picture list](formats/m/malie-dzi.md) | dzi | raster, catalogue or container | open tool |
@@ -5467,3 +5468,4 @@
 - x90y45: see [Acorn RISC OS font](formats/r/risc-os-font.md)
 - xGACHARS: see [Catacomb tiles (CGACHARS, EGACHARS)](formats/c/catacomb-chars.md)
 - xvimage: see [VIFF](formats/v/viff.md)
+- まどり Windows: see [Madori Windows floor plan](formats/m/madori-windows-plan.md)
