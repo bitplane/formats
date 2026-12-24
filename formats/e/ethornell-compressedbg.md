@@ -34,7 +34,7 @@ Starts with the 15 characters `CompressedBG___` and a zero byte. One variant sta
 |---|---|
 | version 1 (GARbro also takes 0) | without loss: differences, runs of zeroes, Huffman codes |
 | version 2 | with loss: cosine transform like JPEG, with an extra alpha part without loss |
-| `CompressedBG_MT` | the packing of version 1 in separate strips |
+| `CompressedBG_MT` | the packing of version 1 in separate strips, without scrambling; used by HuneX in the Steam release of Witch on the Holy Night |
 
 OpenBGI's notes tie them to versions of the engine: version 1 from engine 1.64, version 2 from 1.573.
 
@@ -42,12 +42,14 @@ OpenBGI's notes tie them to versions of the engine: version 1 from engine 1.64, 
 
 | Program | What it does |
 |---|---|
-| [GARbro](https://github.com/crskycode/GARbro) | shows versions 0 to 2 |
+| [GARbro](https://github.com/crskycode/GARbro) | shows versions 0 to 2 and `CompressedBG_MT` |
 | [arc_unpacker](https://github.com/vn-tools/arc_unpacker) | shows versions 1 and 2 |
 | [msg-tool](https://github.com/lifegpc/msg-tool) | reads the picture |
 | [OpenBGI](https://github.com/Cytlan/openbgi) | a rebuild of the engine; writes PNG files, and packs pictures again as version 1 |
 | [ethornell-rs](https://github.com/xmoezzz/ethornell-rs) | a rebuild of the engine, which also reads `CompressedBG_MT`. Some of its commits are marked as written with Claude |
 | [Crass](https://github.com/shangjiaxuan/Crass-source) | unpacks archives and turns the picture into a BMP |
+| [hunex-tools](https://github.com/aaronbamblett/hunex-tools) | reads and writes `CompressedBG_MT` |
+| [mahoyo_tools](https://github.com/loicfrance/mahoyo_tools) | reads and writes `CompressedBG_MT` |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -59,6 +61,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [arc_unpacker, folder `cbg`](https://github.com/vn-tools/arc_unpacker/tree/215154430ec138e7228b138c57940538017520a0/src/dec/bgi/cbg)
 - [msg-tool, `cbg.rs`](https://github.com/lifegpc/msg-tool/blob/a0e131cf0d9642fdd5d59c9edc4cd013a4b842a0/src/scripts/bgi/image/cbg.rs)
 - [ethornell-rs, `cbg.rs`](https://github.com/xmoezzz/ethornell-rs/blob/28c5294b80d554e6c7e6d49f6d16d9994b6bc66d/crates/ethornell-image/src/cbg.rs) and [`mt.rs`](https://github.com/xmoezzz/ethornell-rs/blob/28c5294b80d554e6c7e6d49f6d16d9994b6bc66d/crates/ethornell-image/src/cbg/mt.rs): the second is for `CompressedBG_MT`
+- [hunex-tools, `cbg-format.md`](https://github.com/aaronbamblett/hunex-tools/blob/83ee9510acfd50c0d6e94710507d2bd0ecc474aa/docs/formats/cbg-format.md): written description of `CompressedBG_MT`, checked on 537 files
+- [mahoyo_tools, `cbg.py`](https://github.com/loicfrance/mahoyo_tools/blob/2d3f47c8cc3c31ad1f5d4c62b1726ce460331ae2/cbg.py): the same variant
+- [GARbro, `HuneX/ImageCBG.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/HuneX/ImageCBG.cs): the same variant
 
 ## Samples
 
@@ -117,12 +122,30 @@ Rows go from top to bottom without filling. Pixels are grey, 16 bits with 5 for 
 
 Width and height are rounded up to a multiple of 8 for this.
 
-**CompressedBG_MT**, as ethornell-rs reads it: width, height, rows in a strip and bits per pixel as four numbers of four bytes from 0x10; from 0x30 a table with the place of each strip in the file. A strip has the size of its data after the Huffman step in four bytes, the 256 numbers in clear, and the Huffman data. The bits are read from the lowest here. The rest is as in version 1, for each strip by itself.
+**CompressedBG_MT.** Four readers agree on this layout. All numbers have the low byte first.
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0x00 | 16 | `CompressedBG_MT` and a zero byte |
+| 0x10 | 4 | width |
+| 0x14 | 4 | height |
+| 0x18 | 4 | rows in a strip; 60 in all 537 files that the author of hunex-tools has read |
+| 0x1C | 4 | bits per pixel: 8, 24 or 32 |
+| 0x20 | 16 | zeroes |
+| 0x30 | 4 for each strip | place of the strip in the file |
+
+The last strip has the rows that are left. Each strip stands by itself and has three parts:
+
+1. The count of bytes after the Huffman step, in four bytes.
+2. 256 numbers of variable length, one for each byte value: seven bits in a byte, lowest first, with the top bit set if more follow. They aren't scrambled.
+3. The Huffman data, read from the lowest bit of each byte. The code comes from the 256 numbers: again and again, the two entries with the smallest numbers are joined, and the smaller one gets the bit 0. On a tie the earlier one goes first. Values with the number 0 aren't in the code.
+
+The result is a list of runs. Plain bytes and zeroes take turns, plain bytes first, and each run starts with its length as a number of variable length. The bytes are differences: to each one is added the average, rounded down, of the same channel in the pixel to the left and the pixel above. In the first row of a strip only the left pixel counts, in the first column only the one above. Pixels are blue, green, red and alpha; with 8 bits there is one grey value.
 
 ## Open questions and notes
 
 - The 16-bit kind is in GARbro and ethornell-rs; OpenBGI's list has only 8, 24 and 32 bits.
-- `CompressedBG_MT` was found in only one reader.
+- `CompressedBG_MT` is known from files of a game by HuneX, and GARbro files it under "HUNEX General Game Engine". ethornell-rs reads it too, but says nothing about where it occurs in Ethornell games.
 
 ## Sources
 
@@ -134,3 +157,6 @@ Width and height are rounded up to a multiple of 8 for this.
 - [msg-tool, `cbg.rs`](https://github.com/lifegpc/msg-tool/blob/a0e131cf0d9642fdd5d59c9edc4cd013a4b842a0/src/scripts/bgi/image/cbg.rs)
 - [ethornell-rs, `cbg.rs`](https://github.com/xmoezzz/ethornell-rs/blob/28c5294b80d554e6c7e6d49f6d16d9994b6bc66d/crates/ethornell-image/src/cbg.rs)
 - [`mt.rs`](https://github.com/xmoezzz/ethornell-rs/blob/28c5294b80d554e6c7e6d49f6d16d9994b6bc66d/crates/ethornell-image/src/cbg/mt.rs)
+- [hunex-tools, `cbg-format.md`](https://github.com/aaronbamblett/hunex-tools/blob/83ee9510acfd50c0d6e94710507d2bd0ecc474aa/docs/formats/cbg-format.md)
+- [mahoyo_tools, `cbg.py`](https://github.com/loicfrance/mahoyo_tools/blob/2d3f47c8cc3c31ad1f5d4c62b1726ce460331ae2/cbg.py)
+- [GARbro, `HuneX/ImageCBG.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/HuneX/ImageCBG.cs)

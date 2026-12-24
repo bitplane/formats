@@ -1,9 +1,9 @@
 ---
 id: cherry-soft-grp
 name: "Cherry Soft GRP picture"
-also_known_as: ["GRP"]
+also_known_as: ["GRP", "GSWIN2"]
 kinds: ["raster"]
-extensions: ["grp"]
+extensions: ["grp", "pic"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Cherry Soft"]
@@ -34,7 +34,7 @@ There is no signature. In the older header the bits per pixel (8 or 24) stand at
 |---|---|---|
 | 1 | 24 bytes; the field at 0x14 is the place of the pixels (0x418 for 8 bits, 0x18 for 24 bits) | palette not packed; each packed byte XORed with the low byte of its own position; bottom row first |
 | 2 | 24 bytes; the field at 0x14 is 0x0F0F0F0F | palette and pixels packed together, or both plain if the packed size is 0; bottom row first |
-| 3 | 40 bytes | palette and pixels packed together; top row first; also 32 bits |
+| 3 (GSWIN2) | 40 bytes | palette and pixels packed together, or both plain if the packed size is 0; top row first; also 32 bits |
 | Scrambled | 24 bytes, three fields scrambled | as kind 2, with the packed data scrambled |
 
 ## What opens it
@@ -43,6 +43,7 @@ There is no signature. In the older header the bits per pixel (8 or 24) stand at
 |---|---|
 | [GARbro](https://github.com/crskycode/GARbro) | shows all four kinds |
 | [arc_unpacker](https://github.com/vn-tools/arc_unpacker) | turns the pictures into PNG |
+| [Verviewer](https://github.com/icey9527/Verviewer) | shows kind 3. Its README says that GPT-5 wrote it in imitation of GARbro |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -50,6 +51,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [GARbro, `ImageGRP.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/Cherry/ImageGRP.cs): all four kinds
 - [arc_unpacker, `grp_image_decoder.cc`](https://github.com/vn-tools/arc_unpacker/blob/215154430ec138e7228b138c57940538017520a0/src/dec/cronus/grp_image_decoder.cc): the same formats, filed under the name Cronus. It knows more scrambled games than GARbro
+- [GARbro, `GsPack/ImageGS.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/GsPack/ImageGS.cs): kind 3 under the name GSWIN2, "GswSys 2.0 image format", with the ending `.pic`
+- [Verviewer, `GSWIN2 GRP.cs`](https://github.com/icey9527/Verviewer/blob/19946ffdfbf590e9447adc985e6341fbd3928df5/Images/GSWIN2%20GRP.cs): kind 3
 
 ## Samples
 
@@ -90,7 +93,7 @@ All numbers are 32-bit and little-endian.
 | 0x24 | not 0: the fourth byte of a pixel is alpha |
 | 0x28 | data |
 
-The palette is 256 colours of blue, green, red and an unused byte. Pixels are blue, green, red (and alpha). The unpacked size counts the palette when it is packed too.
+The palette is 256 colours of blue, green, red and an unused byte. For kind 3, GARbro's GSWIN2 reader and Verviewer don't look at the field at 0x24: they use the fourth byte of the palette or the pixels as alpha when it isn't 0 everywhere. Pixels are blue, green, red (and alpha). The unpacked size counts the palette when it is packed too.
 
 LZSS uses a window of 4,096 bytes, filled with zeroes, with writing started at 0xFEE. A flag byte, read from the lowest bit, says for eight items whether each is a plain byte (1) or a copy (0). A copy is two bytes: the low 8 bits of the place in the window, then the high 4 bits of the place (upper half) and the length less 3 (lower half).
 
@@ -105,3 +108,5 @@ None recorded yet.
 - Date: no source
 - [GARbro, `ImageGRP.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/Cherry/ImageGRP.cs)
 - [arc_unpacker, `grp_image_decoder.cc`](https://github.com/vn-tools/arc_unpacker/blob/215154430ec138e7228b138c57940538017520a0/src/dec/cronus/grp_image_decoder.cc)
+- [GARbro, `GsPack/ImageGS.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/GsPack/ImageGS.cs)
+- [Verviewer, `GSWIN2 GRP.cs`](https://github.com/icey9527/Verviewer/blob/19946ffdfbf590e9447adc985e6341fbd3928df5/Images/GSWIN2%20GRP.cs)
