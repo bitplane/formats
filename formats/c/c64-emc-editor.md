@@ -54,6 +54,7 @@ None recorded yet.
 
 ## Related formats
 
+- [Wilcom EMC](../w/wilcom-esd-inp-embroidery.md): embroidery clip art with the same ending
 - [FLI](../f/flexible-line-interpretation.md): the trick that it uses, new colours for each line
 
 ## Technical specification

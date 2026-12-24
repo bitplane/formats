@@ -1,0 +1,83 @@
+---
+id: gunold-pch-embroidery
+name: "Gunold PCH embroidery"
+also_known_as: ["PCH", "Punch and Stitch"]
+kinds: ["vector"]
+extensions: ["pch"]
+mime_types: []
+platforms: []
+developers: ["Gunold"]
+first_released: ""
+date_basis: "no source"
+registry_ids:
+  just_solve: ""
+  pronom: []
+  wikidata: []
+  loc: []
+  dexvert: []
+opened_by: "closed program only"
+status: researched
+needs: ["date", "specification", "samples", "original software", "reverse engineering"]
+---
+
+# Gunold PCH embroidery
+
+"Punch and Stitch", the design file of Gunold's embroidery design software. It holds shapes and the settings for their stitches.
+
+## How to recognise it
+
+Only the ending is known.
+
+## Versions and variants
+
+None recorded.
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| [Wilcom EmbroideryStudio](https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Management/formats/formats-13.htm) | reads it, as "Gunold APS design format" |
+| Wings XP and Wings2000 | read it, by a [Spanish table of formats](https://mibordadora.blogspot.com/2021/04/formatos-de-archivo-para-maquinas-de.html) |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+## Documentation
+
+- [Wilcom: Gunold PCH format](https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Management/formats/formats-13.htm): what each feature becomes in EMB
+
+Two searches found no layout and no open reader.
+
+## Samples
+
+None recorded yet.
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+- [Gunold STC](../g/gunold-stc-embroidery.md): the finished stitches
+- [Wilcom EMB](../w/wilcom-emb-embroidery.md)
+
+## Technical specification
+
+No description of the bytes was found. By Wilcom's help a design can hold:
+
+| Kind | What there is |
+|---|---|
+| Outlines | parallel, serial, block, run, incline, manual |
+| Stitches | satin, ceding, random ceding, step, piping, OBI, zigzag, cross, photo |
+| Underlay | none, single, edge, zigzag, cross, the edge ones with zigzag or cross, netting, double and triple zigzag |
+| Areas | holes; filling with a form, a vector or a block |
+| Settings | pitch, length, angle, compensation, corners, short and long stitches, random edges, branches, styles, patterns |
+
+## Open questions and notes
+
+None recorded yet.
+
+## Sources
+
+- Date: not found
+- [Wilcom: Gunold PCH format](https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Management/formats/formats-13.htm) and [design files](https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Management/formats/formats-6.htm)
+- [Mi Bordadora: table of formats](https://mibordadora.blogspot.com/2021/04/formatos-de-archivo-para-maquinas-de.html) (Spanish)

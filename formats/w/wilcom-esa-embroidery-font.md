@@ -67,6 +67,7 @@ None recorded yet.
 
 ## Related formats
 
+- [Wilcom EMB](../w/wilcom-emb-embroidery.md): the design file of the same program.
 - [Wilcom embroidery templates (EMT, AMT, JMT)](../w/wilcom-embroidery-templates.md): templates for the same program.
 - [tarz-text embroidery font (TZF)](../t/tarz-text-embroidery-font.md), [Open Embroidery Format (OED, OEF)](../o/open-embroidery-format.md): embroidery fonts with a public layout.
 

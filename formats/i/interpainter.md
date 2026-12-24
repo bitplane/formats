@@ -64,7 +64,7 @@ None found yet.
 
 ## Related formats
 
-None recorded yet.
+- [Wilcom INP](../w/wilcom-esd-inp-embroidery.md): an embroidery design with the same ending
 
 ## Technical specification
 

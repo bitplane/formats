@@ -24,7 +24,7 @@ needs: ["date", "specification", "samples", "reverse engineering"]
 
 Templates of embroidery programs made by Wilcom: a file with the settings, and perhaps some objects, that a new design starts from. EmbroideryStudio also keeps its styles and its "program splits" in `.emt` files. The other endings belong to programs that Wilcom made for Bernina and Janome.
 
-They are said to be the same as the program's design files with another ending: `.emt` like `.emb`, `.amt` like `.art`, `.jmt` like `.jan`. We found nobody who shows it. We have no pages for those three design formats yet.
+They are said to be the same as the program's design files with another ending: `.emt` like [`.emb`](../w/wilcom-emb-embroidery.md), `.amt` like [`.art`](../b/bernina-art-embroidery.md), `.jmt` like [`.jan`](../j/janome-jan-embroidery.md). We found nobody who shows it.
 
 ## How to recognise it
 

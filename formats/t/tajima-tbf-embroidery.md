@@ -41,7 +41,7 @@ Wilcom's Web API gives more files beside the pattern:
 | `.lt0` | [DST](../t/tajima-dst-embroidery.md) | supporting information for TBF | always 1,697 bytes |
 | `.dgt` | DST | design icon bitmap | always 9,358 bytes |
 
-The layouts of these files aren't described there.
+The layouts of these files aren't described there. The two pictures have [a page of their own](../w/wilcom-dgt-icon.md).
 
 ## What opens it
 

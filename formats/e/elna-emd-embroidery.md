@@ -22,7 +22,7 @@ needs: ["date", "documentation", "original software"]
 
 # Elna EMD embroidery
 
-A pattern for Elna's embroidery machines, among them the Xquisite. The file has a short header and the stitches. The colours aren't in it: Embird keeps them in a `.col` file next to it.
+A pattern for Elna's embroidery machines, among them the Xquisite. The file has a short header and the stitches. The colours aren't in it: Embird keeps them in a [`.col` file](../e/embird-edr-thread-colours.md) next to it.
 
 ## How to recognise it
 

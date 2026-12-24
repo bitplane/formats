@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Related formats
 
-- `.bx`: Embrilliance's file for installing things in the program, mostly fonts.
+- [Embrilliance BX](../e/embrilliance-bx-font.md): Embrilliance's file for installing things in the program, mostly fonts.
 - `.bf` and `.lf`: its licensed files, such as fonts.
 
 ## Technical specification

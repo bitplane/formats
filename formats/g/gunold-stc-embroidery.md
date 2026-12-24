@@ -56,7 +56,7 @@ None found.
 
 ## Related formats
 
-None recorded.
+- [Gunold PCH](../g/gunold-pch-embroidery.md): the design file, with outlines instead of stitches
 
 ## Technical specification
 

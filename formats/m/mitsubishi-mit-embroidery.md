@@ -85,7 +85,7 @@ It takes any other command as a stitch. The moves count from the last position. 
 ## Open questions and notes
 
 - The readers don't agree on the size of a step.
-- Embird gives these [limits](https://www.embird.net/manual/0300formats.htm): one thread, 80 × 40 mm. It keeps the colours in an `.edr` file.
+- Embird gives these [limits](https://www.embird.net/manual/0300formats.htm): one thread, 80 × 40 mm. It keeps the colours in an [`.edr` file](../e/embird-edr-thread-colours.md).
 
 ## Sources
 

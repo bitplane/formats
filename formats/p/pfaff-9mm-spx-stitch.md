@@ -62,6 +62,7 @@ None recorded yet.
 
 ## Related formats
 
+- [Embird EDR](../e/embird-edr-thread-colours.md): the thread colours
 - [Pfaff PC-Designer](../p/pfaff-pc-designer-embroidery.md) and [Pfaff MAX](../p/pfaff-max-embroidery.md)
 
 ## Technical specification
