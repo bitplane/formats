@@ -50,7 +50,7 @@ From five files of each, all written by Wilcom:
 | [Wilcom EmbroideryStudio](https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Management/formats/formats-7.htm) | reads both, writes `.pmu` |
 | [Embird](https://www.embird.net/sw/embird/formats.htm) | lists `.pum` |
 
-This comes from the makers' own lists, and was not tried. The sample files show that a Wilcom program has written `.pum` too, although the list gives it as read only.
+This comes from the makers' own lists, and was not tried. The sample set has `.pum` files named after Wilcom, although the list gives it as read only.
 
 ## Documentation
 
@@ -141,7 +141,7 @@ The colour numbers point into the palette of the picture, which is the same in a
 
 All five files of each were compared with the DST and EXP files that Wilcom wrote for the same designs. The rules were worked out on two designs; the headers and records of the other three had been looked at, but weren't used for the rules.
 
-- `.pum`: all 335 stitches of the EXP files are there, in the same order as the stops, with no difference in place. The box, the last point and both counts in the header are right.
+- `.pum`: all 345 stitches of the EXP files are there, in the same order as the stops, with no difference in place. The box, the last point and both counts in the header are right.
 - `.pmu`: the same for all but the last stitch of each design. Both counts are right, and the picture uses exactly the colours that the records name.
 - Every byte was read, or held to the one value that it has in all five files.
 
