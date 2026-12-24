@@ -71,7 +71,7 @@ X-CAD was sold with a dongle, a part that plugs into the computer. Without it th
 ## Original software
 
 - X-CAD 2000 3.1, both parts, given away on cover disk 144 of CU Amiga, November 1996. The same program is on the magazine's [Super CD-ROM 6](https://discmaster.textfiles.com/browse/1105/CU%20Amiga%20Magazine%27s%20Super%20CD-ROM%2006%20(1996)(EMAP%20Images)(GB)(Track%201%20of%204)%5B!%5D%5Bissue%201997-01%5D.iso/cucd/magazine/installxcad)
-- X-CAD Designer, given away with CU Amiga of December 1994. This copy was not looked for
+- X-CAD Designer, the older program with only the flat part, given away on [cover disk 96 of CU Amiga](https://discmaster.textfiles.com/browse/29176/CU%20Amiga%20Cover%20Disks%20(ADFs%20Raw%20with%20TIFF%20Disk%20Scans).rar/56%20CU%20Amiga%20December%201994/CU%20Amiga%20Disk%2096%20December%201994.adf), December 1994 (not opened)
 - [X-CAD 3000](https://discmaster.textfiles.com/browse/13174/globalamigaexperience.iso/graphic/cad/xcad3000), a demo that cannot save or plot
 
 ## Related formats
@@ -93,7 +93,7 @@ The 3D model has a different layout. It was only looked at.
 
 ## Sources
 
-- Cover disks: [CU Amiga 81](https://archive.org/details/cuamiga-magazine-081), November 1996, which also names the issue with X-CAD Designer
+- Cover disks: CU Amiga [58](https://archive.org/details/cuamiga-magazine-058), December 1994, and [81](https://archive.org/details/cuamiga-magazine-081), November 1996
 - Parts, versions and the demo: the `info` file of X-CAD 3000 below, 1995
 - The dongle: `pmods/savedraw.ld` in both programs. They differ in 5 bytes, 3 of which switch off the check
 - Date: <https://archive.org/stream/Ahoys_AmigaUser_Issue_4_1988-12_Ion_International_US/Ahoys_AmigaUser_Issue_4_1988-12_Ion_International_US_djvu.txt>
