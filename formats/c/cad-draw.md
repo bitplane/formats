@@ -54,7 +54,7 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-- [`tosoapi4.h`](https://discmaster.textfiles.com/view/10269/CICA%2032%20For%20Windows%20CD-ROM%20%28Walnut%20Creek%29%20%28March%202000%29%20%28Disc%204%29.iso/disc4/cad/t425l1d.zip/T425L1D.EXE/_001410_/tosoapi4.h), the maker's C header for writing add-ons to version 4. It lists the kinds of object; whether it explains the file was not checked
+- [`tosoapi4.h`](https://discmaster.textfiles.com/view/10269/CICA%2032%20For%20Windows%20CD-ROM%20%28Walnut%20Creek%29%20%28March%202000%29%20%28Disc%204%29.iso/disc4/cad/t425l1d.zip/T425L1D.EXE/_001410_/tosoapi4.h), the maker's C header for writing add-ons to version 4. It lists the kinds of object, the kinds of point and the settings, and its numbers are the ones in the files
 
 ## Samples
 
@@ -74,28 +74,79 @@ None found yet.
 
 ## Technical specification
 
-Versions 2 to 4 start with the text `TommySoftware TVG`. **Version 4 is a text file**, seen in 12 samples. After the first line, `TommySoftware TVG 4.00;`, it is made of sections. Each starts with its name between equals signs, such as `=PEN=;`, and ends with `=END=;`; the last one is `=EXIT=;`. Inside, values are separated by commas and records end with a semicolon. An empty value stands for a default.
+Version 4 was worked out from 29 text files and the maker's header [`tosoapi4.h`](https://discmaster.textfiles.com/view/10269/CICA%2032%20For%20Windows%20CD-ROM%20%28Walnut%20Creek%29%20%28March%202000%29%20%28Disc%204%29.iso/disc4/cad/t425l1d.zip/T425L1D.EXE/_001410_/tosoapi4.h), which has the numbers and names used in them. All 29 read to the end, all 549 symbols they place are defined in the same file, and the drawings look right. Versions 2 and 3 were worked out from 12 and 6 files, which are binary but hold the same objects with the same numbers; their objects read to the last byte and look right too. Version 1 was only looked at briefly.
+
+Sizes and positions are in millimetres on the paper, y points up, and angles are in radians.
+
+### Version 4
+
+A text file in the Windows character set. After the first line, `TommySoftware TVG 4.00;`, it is made of sections. Each starts with its name, such as `=PEN=;`, and ends with `=END=;`; the last line is `=EXIT=;`. Values are separated by commas and a record ends with a semicolon, not at the end of the line. An empty value is 0. Text is in double quotes, with a backslash before a quote or another backslash. A colour is red, green and blue from 0 to 1, so `//` is black and `1//` is red.
 
 | Section | Contents |
 |---|---|
-| `DRAWING` | the name |
-| `PAGE` | page number and size in millimetres |
-| `DEFAULT`, `SYSTEM`, `WINDOW` | settings |
-| `COLOR` | colours |
-| `PEN` | for each pen, a name, colours, a width in millimetres and the number of a line style |
-| `LINE` | line styles: a name, and the lengths of dashes and gaps |
-| `HATCH` | hatch patterns |
-| `LAYER` | layers, with a name and number |
+| `DRAWING` | the title; in some files also a theme, authors and dates |
+| `PAGE` | kind of page, direction, width and height |
+| `SYSTEM` | named coordinate systems, each with an angle, a scale, an origin, units and a grid |
+| `COLOR` | named colours |
+| `LINE` | line styles: a name, a number and the lengths of dashes and gaps |
+| `PEN` | name, number, and two sets of fill, colours, width and line style: one for inside the program and one for outside |
+| `MULTILINE` | settings for several lines at once |
+| `LAYER` | name, number, two sets of properties, and a mode: 1 shown, 2 printed, 4 frozen, 8 idle, 16 grey, added up |
+| `HATCH` | patterns: up to two sets of lines, or a symbol that is repeated |
+| `BLOCK` | symbols |
 | `OBJECT` | the drawing |
+| `DEFAULT`, `WINDOW` | settings |
 
-Each object starts with its kind, such as `|OBJ Line|`. The kinds in the samples are `Line`, `Circle`, `CircArc`, `Ellipse`, `Curve`, `Spline`, `Surface` (a filled area), `Hatch`, `StdText`, `Mark`, `DimDist`, `DimRad`, `DimDia` and `DimAngle` (dimensions), and `GeoLine` and `GeoCircle` (construction lines). After the kind come the object's own colour and line, or a layer's, and a list of numbered points. Text is written with the name of a Windows font.
+An object is `|OBJ Line|` or another kind, a head, its data, and the end `,999,,;`. The head has 11 values: a flag, 0, a mask of properties, pen, fill mode, fill colour, line colour, line width, line style, layer and the number of the kind. The mask has a bit for each property (1 pen, 2 fill mode, 4 fill colour, 8 line colour, 16 width, 32 line style, 64 layer); the values of the object are always written out, and what a set bit does was not worked out. Fill mode 0 is an outline, 1 filled, 2 both, 3 an eraser that covers what is under it, 4 an eraser with an outline.
 
-Version 1, and version 2 after its first line, are binary.
+Data records have a flag, a number that says what the record is, a type and a count, then the values. Points have type 3:
+
+| Number | Point |
+|---|---|
+| 1, 2 | start and end of a line. In an outline, 1 starts a new ring and 2 is the next corner |
+| 3, 4 | centre, a point on the circle |
+| 5 | start and end of an arc |
+| 6 | ends of the two half axes of an ellipse; they need not be at right angles |
+| 7, 8 | the two control points of a cubic Bézier curve that ends at the next point 2 |
+| 9 | end of an arc in an outline; the record 102 after it has a direction and the angle in half turns, such as -0.5 for a quarter turn clockwise |
+| 10 | a mark |
+| 0 | any other point |
+
+Record 101 has the direction of an arc: 1 anticlockwise, -1 clockwise. In all 708 arcs in the samples both ends are on the circle.
+
+| Kinds in the samples | What they are |
+|---|---|
+| `Line`, `Circle`, `CircArc`, `Ellipse`, `ElliArc`, `Spline` | plain shapes |
+| `Curve`, `Surface` | open and closed outlines of lines, arcs and Bézier curves; a surface can have several rings |
+| `Hatch` | finished lines, as pairs of points 1 and 2 |
+| `StdText`, `FrameText`, `RefText` | text with a matrix, text in a frame, text with an arrow |
+| `DimDist`, `DimRad`, `DimDia`, `DimAngle` | dimensions |
+| `LineStr`, `LineCurved` | straight and curved line with arrows |
+| `Mark`, `GeoLine`, `GeoCircle` | marks and construction lines |
+
+The header has more: `OBJ_DARCLENGTH`, `OBJ_DCOORDINATE`, `OBJ_DAREA` and `OBJ_DPERIMETER` (dimensions of the length of an arc, a position, an area and its outline), `OBJ_COMMENT`, `OBJ_BITMAPREF` (a picture from another file) and `OBJ_CLIPSURFACE` (an outline that shows a symbol cut to its shape).
+
+A text has its letters in record 110 and its font, properties and matrix in 235. The matrix has four numbers for size and direction, then x and y.
+
+A dimension keeps the points it measures, five texts (110) of which the second is the number, and the settings in record 225. The last value of 225 is the number of a coordinate system, counted from 1. Its scale turns millimetres on paper into the number: with a scale of 0.2, a line of 20 mm is shown as 100. This fits 148 of the 177 plain distances in the samples; the others were not looked into. So one sheet can have details at 1:5 and 1:2.
+
+A symbol starts with `|BLK|`, has a name and a box in its head, and ends at the next `|BLK|` or at `|END|`. Names can have folders in them, separated by backslashes, and names that begin with `#` are internal; groups are stored this way. `|INS|` places one: its head has the library (`*` for the drawing itself), the name and a matrix. Symbols can hold others. Attributes, with numbers from 300 to 499, are in the header but not in the samples.
+
+### Versions 2 and 3
+
+Binary, low byte first. The file starts with 22 letters, `TommySoftware TVG 2.01` or `3.00`, and a number. The title is at 0x1A, then come theme, author, date, second author and second date, 64 bytes each, and a comment of 256 bytes. The page starts at 0x29A. The bytes after a text can be leftovers from memory.
+
+After the tables come the symbols and then the objects, as records: u16 size of the whole record, u16 number, data. The numbers are those of version 4. A point has 20 bytes, with x and y as f64. A head has the number 0 and 32 bytes: u16 0, mask, pen and fill mode, two colours of 4 bytes, f64 width, and u16 line style, layer and kind. `04 00 E7 03` (999) ends each object, and one more ends the list. The tables between the header and the first object were not worked out.
+
+### Version 1
+
+Starts with `TommySoftware MPG 1.00`. It has the same numbers for points, as u16 before two f64, but no sizes. The rest was not worked out.
 
 ## Open questions and notes
 
 - The original tools `MPG_T2G`, `T2G_T3G` and `T3G_T4G` convert each version to the next.
-- Blocks were not in the samples, so how symbols are stored is open.
+- The tables of versions 2 and 3, most of version 1, and what the mask of properties does are open.
+- Files of version 4.2 and 4.5 begin with `TommySoftware TVG 4.20` and `Malz++Kassner TVG 4.50`, by the maker's header. None were seen.
 - `.mpg` here has nothing to do with MPEG video.
 
 ## Sources
