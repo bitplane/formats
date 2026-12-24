@@ -60,10 +60,11 @@ None known.
 ## Technical specification
 
 - `theme.rc` is a text file with one setting on each line: a name, then its value. `ThemeName`, `ThemeAuthor` and `ThemeVersion` say what it is.
-- `OTSMajorVersion` and `OTSMinorVersion` give the version of the Open Theme Standard, a set of rules for the folders of a theme.
+- `OtsMajorVersion` and `OtsMinorVersion` give the version of the Open Theme Standard, a set of rules for the folders of a theme.
 - Lines that start with `*NetLoadModule` name program parts that the theme needs.
 - `preview.png` or `preview.bmp` beside `theme.rc` is a picture of the whole desktop.
 - The other pictures are in the folder that the setting `LSImageFolder` names.
+- The colour red 255, green 0, blue 255 counts as transparent. The manual says that some modules need a setting for this.
 
 ## Open questions and notes
 

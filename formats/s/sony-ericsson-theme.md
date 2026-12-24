@@ -30,13 +30,14 @@ A tar archive with an XML file whose root element is `Sony_Ericsson_theme`.
 
 ## Versions and variants
 
-The attribute `version` of the root element belongs to a family of phones. A list by a collector of themes gives those from 2.0 on; 1.0 comes from the program retroTheme:
+The attribute `version` of the root element belongs to a family of phones. Most of the table comes from a list by a collector of themes; 1.0, 3.1 and 3.2 come from the other two sources:
 
 | Version | Phones, for example |
 |---|---|
 | 1.0 | T68i, T300, T310, T230 |
 | 2.0 | T610, T630, J210i |
 | 3.0 | K500i, K700i, S700i |
+| 3.1, 3.2 | V800 |
 | 4.0, 4.1 | K600i, K750i, V600, K310i |
 | 4.5 | K550i, K610i, K790i, K800i, T650i |
 | 4.6 | K630i, K660i, K850i |
@@ -44,7 +45,7 @@ The attribute `version` of the root element belongs to a family of phones. A lis
 | 4.8 | C903, C510, Jalou |
 | 4.9 | Aino, Elm, Hazel |
 
-The themes of the P900, P910 and P990 are something else, says the description below.
+The P900, P910 and P990 have a theme of another kind, [UIQ](../u/uiq-theme.md).
 
 ## What opens it
 

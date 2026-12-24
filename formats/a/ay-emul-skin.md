@@ -72,7 +72,7 @@ After unpacking there are:
 2. a comment, ending with a zero byte
 3. a BMP file
 
-The top left part of the picture, 358 × 123 pixels, is the window with everything switched off. The rest holds the pressed buttons and lit lamps. The program copies them from fixed places:
+The top left part of the picture, 358 × 123 pixels, is the window with everything switched off. The pressed buttons and lit lamps are around it, and a few in corners of the window part that the window itself does not show. The program copies them from fixed places:
 
 | Part | Size | In the window | Pressed or lit |
 |---|---|---|---|
@@ -84,11 +84,18 @@ The top left part of the picture, 358 × 123 pixels, is the window with everythi
 | Open | | 275, 96 | |
 | Loop | 21 × 21 | 52, 100 | 337, 103 |
 | Mixer | 26 × 26 | 318, 21 | 52, 124 |
+| List | 26 × 26 | 310, 77 | 26, 124 |
+| Tools | 26 × 26 | 322, 50 | 0, 124 |
+| Minimise | 16 × 16 | 282, 6 | 0, 0 |
+| Close | 16 × 16 | 304, 6 | 342, 0 |
+| About | 49 × 8 | 258, 84 | 0, 115 |
 | Lamp AY | 45 × 7 | 99, 26 | 312, 142 |
 | Lamp YM | 46 × 7 | 144, 26 | 311, 134 |
 | Lamp Stereo | 44 × 7 | 190, 26 | 313, 126 |
 
-The positions are the left and the top edge. The buttons in the row from Previous to Open all have their pressed picture at row 122.
+The positions are the left and the top edge. The buttons in the row from Previous to Open are all 35 × 27 pixels and have their pressed picture at row 122.
+
+The handle of the volume slider is 18 × 11 pixels at 317, 113, and that of the progress slider 20 × 10 at 0, 103. In both, the colour of the top left pixel is transparent.
 
 ## Open questions and notes
 

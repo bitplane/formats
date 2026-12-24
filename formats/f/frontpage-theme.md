@@ -67,7 +67,7 @@ The start is text, one item on each line:
 
 Then the files follow in the same order. Before each stand the 14 bytes `<==MS-Theme==>`. There is no packing and no checksum.
 
-The files are CSS style sheets and GIF pictures; the program also allows for JPEG and PNG. The style sheets have a block `.mstheme` with the names of the pictures for lines, buttons and headings. A separate `.inf` file beside the theme gives the name to show.
+The files are CSS style sheets and GIF pictures; the program also allows for JPEG and PNG. A style sheet stands between `<style>` and `</style>`, which the program takes off. The style sheets have a block `.mstheme` with the names of the pictures for lines, buttons and headings. A separate `.inf` file beside the theme gives the name to show.
 
 ## Open questions and notes
 

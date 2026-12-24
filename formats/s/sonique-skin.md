@@ -69,7 +69,9 @@ The help calls the file an archive much like a ZIP file. It doesn't say how it i
 | Region files | the outlines of the windows and buttons |
 
 - A region is made from a BMP picture with 16 colours, by filling an area or by picking one colour.
-- `[sonique colors]` in `skin.ini` gives colours as 8 hexadecimal digits. Black with 0 in front counts as transparent.
+- `[sonique colors]` in `skin.ini` gives colours as 6 or 8 hexadecimal digits. Black with 0 in front counts as transparent.
+- `[skin]` has a `version`: 100, or 105 for the additions of Sonique 1.05.
+- Skinmaker names the parts like files in folders, for example `/jpeg/navigator`, `/jpeg/misc`, `/jpeg/volumeknob` and `/rgn/nav/play`. The small picture for the list of skins is `/jpeg/skinthumb`.
 - `[misc locations]` gives the top left corner of each part, as `NAME_x` and `NAME_y`.
 - `[misc values]` gives counts, such as 37 pictures for the volume knob and 13 for the shuttle.
 

@@ -31,7 +31,7 @@ A ZIP archive with a folder named after the theme and in it a `.json` file of th
 ## Versions and variants
 
 - Now the description is JSON.
-- Up to version 2.4 it was XML. The program still reads that and turns it into JSON.
+- Up to version 2.4 it was XML. The program still reads that, from version 2.0 of the theme on, and turns it into JSON.
 
 ## What opens it
 

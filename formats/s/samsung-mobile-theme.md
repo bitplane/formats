@@ -26,7 +26,7 @@ The look and sounds of some Samsung phones from before the smartphones, such as 
 
 ## How to recognise it
 
-A ZIP archive with a file `theme.xml`. Newer themes for Nokia's Series 40 also have a file of that name. Only here is there an element `info` with a `profile`.
+A ZIP archive with a file `theme.xml`. Newer themes for Nokia's Series 40 also have a file of that name. Samsung's has an element `info` with a `profile`.
 
 ## Versions and variants
 

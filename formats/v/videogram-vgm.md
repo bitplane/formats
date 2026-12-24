@@ -46,6 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - PNGCrushCS, [notes on VGM](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Video/Formats/Vgm/SPEC.md): description of both forms, made from the maker's own players
+- MultimediaWiki, [VGM](https://wiki.multimedia.cx/index.php?title=VGM): older description of both forms
 - MultimediaWiki, [VGM Video](https://wiki.multimedia.cx/index.php?title=VGM_Video): the packings of the pictures
 
 ## Samples
@@ -134,10 +135,13 @@ The wiki gives the order of the fields of a picture for all but VT. It gives no 
 
 ## Open questions and notes
 
-- The outer layer rests on one description, the packings on another. No reader for the pictures was found in repositories or with a web search.
+- Both descriptions of the outer layer agree on the order of the fields. They differ on two kinds of stream in the second form. For the wiki, 6 probably holds the list of places to start from, and values above 128 are filling. The table follows the newer description, which was tried on eleven files.
+- The wiki gives the numbers of the packings: 0x010001 VT, 0x010002 Domen, 0x010006 V2K, 0x010007 V2K-II, 0x010027, 0x110027 and 0x210027 XVD.
+- The packings of the pictures rest on one description. No reader for the pictures was found in repositories or with a web search.
 
 ## Sources
 
 - Date: no source
 - [notes on VGM](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Video/Formats/Vgm/SPEC.md)
+- [VGM](https://wiki.multimedia.cx/index.php?title=VGM)
 - [VGM Video](https://wiki.multimedia.cx/index.php?title=VGM_Video)

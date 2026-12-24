@@ -58,7 +58,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Technical specification
 
-The root element has the attributes `name`, `category`, `author`, `authorURL` and `version`. The version is 1 or 2. It has three parts:
+The root element has the attributes `name`, `category`, `author`, `authorURL` and `version`. The version is a whole number; Surge XT takes only 2 and refuses the older 1. The root element has three parts:
 
 | Element | Contents |
 |---|---|
@@ -67,7 +67,7 @@ The root element has the attributes `name`, `category`, `author`, `authorURL` an
 | `controls` | `control` moves or changes one part of the window by its name, `group` moves several together |
 
 - The program has a full look built in. A skin only says what is different, so an empty one is valid.
-- Built-in pictures are called `bmp` and five digits, for instance `bmp00113.svg`. A file of that name in the folder of `defaultimage` takes its place. In spite of the name they are SVG.
+- Built-in pictures are called `bmp` and five digits, for instance `bmp00113.svg`. A file of that name in the folder of `defaultimage` takes its place. In spite of the name they are SVG. The program also takes PNG files of that name, though the lessons say it doesn't.
 - A control with several states has them one below the other in one picture. There can be more pictures for the mouse above it.
 - Colours are written `#RRGGBB` or as the name of another colour.
 - Pictures can be PNG as well; one of the lessons shows how.
@@ -79,4 +79,5 @@ None recorded yet.
 ## Sources
 
 - Date: no source
+- [Surge XT, SkinSupport.cpp](https://github.com/surge-synthesizer/surge/blob/d6ee07b9349ec8daa393afb79bfa502af3abc951/src/surge-xt/gui/SkinSupport.cpp)
 - [Surge Synth Team, Developing Surge XT Skins](https://surge-synth-team.org/surge-xt/skins/authoring/)

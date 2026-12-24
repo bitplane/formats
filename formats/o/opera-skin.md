@@ -22,7 +22,7 @@ needs: ["date", "samples"]
 
 # Opera Skin
 
-A skin for the web browser Opera, versions 7 to 12: a ZIP archive with a settings file and the pictures of all buttons, frames and backgrounds.
+A skin for older versions of the web browser Opera: a ZIP archive with a settings file and the pictures of all buttons, frames and backgrounds.
 
 ## How to recognise it
 
@@ -31,14 +31,14 @@ A ZIP archive with a file `skin.ini` at the top level. Its first section is `[In
 ## Versions and variants
 
 - `Version=2` up to Opera 9.2, `Version=3` from Opera 9.5 on. The number is that of the settings file.
-- A native skin has `Native Skin = 1` in the section `[Options]`. The browser then draws most parts in the style of the system.
+- A native skin has `Native Skin = 1` in the section `[Options]`. The values `Windows`, `Mac` and `Qt` also exist, but work only on their own system. The browser then draws most parts in the style of the system.
 - From Opera 12 on there is a simpler kind of theme, which these articles don't describe.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Opera, 7 to 12 | uses them |
+| Opera, 9.5 and others | uses them. The articles describe version 9.5 |
 | Any ZIP program | unpacks them |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.

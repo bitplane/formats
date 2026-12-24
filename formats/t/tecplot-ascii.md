@@ -62,7 +62,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Related formats
 
-
+None recorded yet.
 
 ## Technical specification
 
@@ -82,7 +82,7 @@ A line that starts with `#` is a remark. A `\` in front of a quotation mark keep
 | `C=` | colour: `WHITE`, `BLACK`, `RED`, `GREEN`, `BLUE`, `CYAN`, `YELLOW`, `PURPLE`, `CUST1` to `CUST8` |
 | `D=(…)` | values that are taken over from the zone before |
 | `DT=(…)` | type of each value: `SINGLE`, `DOUBLE`, `LONGINT`, `SHORTINT`, `BYTE`, `BIT` |
-| `NV=` | value that holds the number of the point |
+| `NV=` | “variable for node value” in Bourke's list. meshio takes it as a count: so many values belong to the points, those after them to the elements |
 
 Newer files write some of these in another way:
 

@@ -61,7 +61,7 @@ None recorded yet.
 | Name in the package | Contents |
 |---|---|
 | `stylesheet.qss` | style sheet in the language of Qt, much like CSS |
-| `config.json` | an object `colors`. Names such as `Palette.Window`, `Log.Warning` or `TransferList.Uploading`, values `#rrggbb` or colour names of SVG |
+| `config.json` | an object `colors`. Names such as `Palette.Window`, `Log.Warning` or `TransferList.Uploading`, values `#rrggbb` or colour names of SVG. Since 4.3.0 |
 | `icons/…` | pictures that take the place of the program's own icons of the same name, since 4.3.0 |
 | anything else | pictures for the style sheet, called from there with `url(:/uitheme/name.svg)` |
 

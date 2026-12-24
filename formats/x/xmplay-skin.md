@@ -60,7 +60,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Technical specification
 
-- Pictures are BMP or PNG files. `panel_main.bmp` shows the main window, `button_pause.bmp` the button for pause and `slider_horiz.bmp` the level sliders. Names with `mini` belong to the small window.
+- Pictures are BMP or PNG files. `panel_main.bmp` shows the main window, `button_pause.bmp` the button for pause and `slider_horiz.bmp` the horizontal sliders, for instance for the volume. Names with `mini` belong to the small window.
 - `mask_main.bmp` is as large as the main window and has a palette of 256 colours. The number of the colour, not the colour itself, tells what lies there: 2 is the place of the title, other numbers are buttons and sliders. The list is in a text file that comes with the maker's skinning kit.
 - `skinconfig.txt` has lines `name = value`. A `;` starts a remark. Entries that start with `pos_` give places, `font_…size` the sizes of the letters. `color_seethru` is the colour that is transparent, six hexadecimal digits.
 - Fonts can be in the archive too (`fon`, `ttf`, `otf`).

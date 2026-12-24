@@ -53,7 +53,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-
+None recorded yet.
 
 ## Original software
 
@@ -61,7 +61,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Related formats
 
-
+None recorded yet.
 
 ## Technical specification
 
@@ -84,7 +84,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Open questions and notes
 
 - Paul Bourke writes that a positive number of cells means Bohr and a negative one ångström. In the document by Gaussian the sign has a meaning only in the input for cubegen, and there it is the other way round: a negative first number means Bohr. Its output is always in Bohr. The description of h5cube also has all lengths in Bohr.
-- Open Babel takes a negative number of cells as Bohr and a positive one as ångström for the steps, but reads the places of the atoms always as Bohr. It writes Bohr with positive numbers.
+- Open Babel reads the starting point, the steps and the places of the atoms always as Bohr, whatever the sign. The sign only sets the unit that it notes with the grid: Bohr for a negative number, ångström for a positive one. It writes Bohr with positive numbers.
 
 ## Sources
 

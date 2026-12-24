@@ -85,7 +85,7 @@ The WAV file has the usual layout, with IMA ADPCM, two channels and 24,000 sampl
 
 - Both descriptions agree. The one on the wiki is older and marks the two sizes at 15 and 18 as guesses. It gives 16 as the usual value.
 - The writer of PNGCrushCS had no real file.
-- At 24, 27 and 36 the wiki isn't sure which number is which, because they are mostly close to each other.
+- At 24 and 36 the wiki isn't sure which number is which, because they are mostly equal.
 
 ## Sources
 
