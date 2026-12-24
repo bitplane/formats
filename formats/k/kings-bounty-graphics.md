@@ -60,7 +60,7 @@ King's Bounty by New World Computing.
 
 ## Related formats
 
-None known.
+- [Might and Magic II pictures](../m/might-and-magic-2-graphics.md), with the same sets of pictures
 
 ## Technical specification
 

@@ -66,7 +66,7 @@ Ultima I: The First Age of Darkness, the DOS edition by Origin Systems.
 
 ## Related formats
 
-None known.
+- [Ultima II graphics](ultima-2-graphics.md): the next game, with the same screen layout for its four-colour pictures
 
 ## Technical specification
 

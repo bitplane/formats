@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Winnie the Pooh and Mickey's Space Adventure picture](../w/winnie-the-pooh-picture.md), [Sierra GAL picture](../s/sierra-gal-picture.md) and [Sierra AGI picture](../s/sierra-agi-picture.md): pictures made of drawing commands in other games of Sierra
 
 ## Technical specification
 

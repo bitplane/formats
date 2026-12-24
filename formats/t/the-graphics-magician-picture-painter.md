@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [Comprehend picture file](../c/comprehend-picture.md): the pictures in adventure games of the same publisher, with much the same commands
 
 ## Technical specification
 
