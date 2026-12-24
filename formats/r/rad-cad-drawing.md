@@ -26,11 +26,11 @@ Drawings from Rad CAD, a free drawing program for DOS from 1990. It was written 
 
 ## How to recognise it
 
-There is no fixed start. The first two numbers are the size of the screen less one, so files made on a VGA screen begin with `7F 02 DF 01`. Many game pictures begin with the same four bytes. A real drawing can be told by its third number, 1 to a few dozen, and by the fact that its objects end exactly at the end of the file.
+There is no fixed start. The first two numbers are the size of the screen less one, so files made on a VGA screen begin with `7F 02 DF 01`. Many game pictures begin with the same four bytes. A real drawing can be told by its third number, 1 to a few dozen, and by objects that can be read one after another up to that number. Nearly always they end exactly at the end of the file.
 
 ## Versions and variants
 
-None known.
+Only files from revision 1.01 (1990) are known.
 
 ## What opens it
 
@@ -58,45 +58,76 @@ None known.
 
 ## Technical specification
 
-This was worked out from 7 files, with the help of the manual; the program was neither run nor taken apart. All 7 can be read object by object to the last byte. They look as the manual describes them: a dog in a room with a window, a butterfly, a dozen 3D shapes.
+This was worked out from the 7 files on DiscMaster and the manual, and then checked with 26 test drawings with known contents, made in the program. All 33 can be read object by object. The test drawings were drawn from the file and laid over the program's own pictures of them. In all 26 the lines agree to within one dot, except for 5 dots in one of them.
 
-Numbers have the low byte first. Coordinates are 4-byte floats in screen points, and y points down.
+Numbers have the low byte first. Coordinates are 4-byte floats in dots of the screen, from its top left corner. x points right and y down.
 
 | Offset | Meaning |
 |---|---|
 | 0 | u16 width of the screen less 1 |
 | 2 | u16 height of the screen less 1 |
-| 4 | u16 number of objects, not counting undo copies |
+| 4 | u16 number of objects, not counting second states |
 | 6 | the objects |
 
-In one file of the 7 the number of objects is one too low, so it is better to read to the end of the file.
+The size is 639 by 479 for VGA, 639 by 349 for EGA and 639 by 199 for CGA.
+
+**Stop at the number of objects.** One of the 7 files has a 13th object and says 12. The program shows 12 and writes 12 when it saves the file again. Where the extra one comes from isn't known.
 
 An object has 74 bytes, then its points:
 
 | Offset | Meaning |
 |---|---|
-| 0 | u16 kind: 1 line, 2 open or closed polygon, 3 3D shape. Single points exist in the program but were not seen |
-| 2 | u16 last thing done to it, 0 to 7; 0 is probably nothing, 1 moved, 4 turned |
+| 0 | u16 kind: 0 one point or a group of points, 1 line, 2 open or closed polygon, 3 3D shape |
+| 2 | u16 last change: 0 none, 1 moved, 2 turned about X, 3 about Y, 4 about Z, 6 scaled, 7 spun. 5 was never seen |
 | 4 | u16 number of points |
 | 6 | u16 for a 3D shape, points in one copy of the outline; else 0 |
-| 8 | u16 left, top, right and bottom of its box on the screen |
+| 8 | u16 left, top, right and bottom of its box, cut off to whole numbers. A level or upright line has 2 more on each side of it, and a single point has 2 more all round |
 | 16 | x, y, z, w of its centre; w is often junk |
-| 32 | 40 bytes, for a 3D shape among them the axis that it was spun around |
-| 72 | u16 1 if its undo copy follows |
+| 32 | four u16 and eight floats, for the axis of a 3D shape, see below. In other objects all are 0 but the last float, which is 1 |
+| 72 | u16 1 if a second state follows |
 | 74 | the points, each x, y, z, w, with w always 1 |
 
-A closed polygon repeats its first point.
+A closed polygon repeats its first point. Circles, boxes and freehand lines are polygons too, and nothing tells them apart. A copied object has 0 for its last change.
 
-A 3D shape is a net. Its points are the outline, repeated at each step around the axis. Join the points within one copy, and join each point to the same point in the next copy.
+The view is straight on: x and y are the place on the screen, and z isn't used. z is 0 until an object is turned about X or Y, or spun.
 
-An undo copy is an object like any other, and shows the one before it as it was before the last change. Don't draw it. The program's animation switches between the two, so the pair is also a film of two frames.
+### 3D shapes
 
-There are no colours, layers or texts.
+A 3D shape is a net. Its points are the outline, repeated at each step around the axis, and the first copy is the outline as it was drawn. Join the points within one copy, and join each point to the same point in the next copy. The last copy joins up with the first. There are 36, 20, 18, 15, 12, 10, 5 or 4 copies, evenly spaced, so the step is 360 degrees divided by their number.
+
+The axis is there twice:
+
+| Offset | Meaning |
+|---|---|
+| 32 | u16 x1, y1, x2, y2 as they were clicked. After a later change: x and y of the second end, then 0, 0 |
+| 40 | floats x, y, z, 0 of the first end, then x, y, z, 1 of the second end |
+
+The axis is right only while the last change is 7. After that the second end goes with the shape, but the first doesn't. It stays behind when the shape is moved. When the shape is turned, it is turned about the corner of the screen and not about the centre that was picked. This looks like a mistake in the program. The points of the shape are right, so the axis isn't needed for drawing.
+
+### The second state
+
+A changed object is followed by a second one with its own 74 bytes and points: the same object before its last change. A shape that was just spun has its flat outline there. **Don't draw the second one.** The first is always the one on the screen. After Undo the two have changed places, so then the second is the later state.
+
+Each object has one second state at most, and a second state never has one itself. The program's Animate command swaps the two of every pair, and has no other data: no list of steps and no speed. So a drawing with movement is a film of two pictures, one with the first of each pair and one with the second. An object that was changed only once while drawing also moves then, until the program's command for removing the second states is used.
+
+### Turning
+
+With the angle a, and dx and dy measured from the centre of turning, an object with z 0 turns like this:
+
+| About | New place |
+|---|---|
+| X | y = cy + dy cos a, z = -dy sin a |
+| Y | x = cx + dx cos a, z = dx sin a |
+| Z | x = cx + dx cos a + dy sin a, y = cy - dx sin a + dy cos a |
+
+When a VGA drawing is loaded on an EGA screen, the program multiplies every y by 349/479 and leaves x and z alone, so tilted shapes come out slightly wrong.
+
+There are no colours, line types, layers, texts, units or names.
 
 ## Open questions and notes
 
-- Which number stands for which change was not worked out in full.
-- The manual says that a file from another screen size is scaled when it is loaded.
+- What change 5 is. No command of the program wrote it.
+- That the program stops at the number of objects, and what each change number stands for, was seen in the program and isn't visible in the files alone.
 
 ## Sources
 
