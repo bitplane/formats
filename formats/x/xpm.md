@@ -46,6 +46,8 @@ Names other tools give it: `X PixMap bitmap`, `X-Windows Pixmap Image`, `X pixma
 | 2 | 1990 | plain text without C; starts with `! XPM2` |
 | 3 | 1991 | C source code again; starts with `/* XPM */` |
 
+ImageMagick also has the name `PICON` ("personal icon"). It writes an ordinary XPM 3 file, but first makes the picture small enough to fit in 48×48 pixels ([`xpm.c`](https://github.com/ImageMagick/ImageMagick/blob/6d39f39749511086df74c76f3190b106399f8ea1/coders/xpm.c)).
+
 PRONOM has one entry, [x-fmt/208](https://pronom.nationalarchives.gov.uk/x-fmt/208).
 
 ## What opens it

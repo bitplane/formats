@@ -46,6 +46,7 @@ No manual from Mitsubishi was found. Netpbm's source shows all the commands it u
 
 - [Netpbm: `mitsu.h`](https://sourceforge.net/p/netpbm/code/HEAD/tree/trunk/converter/ppm/mitsu.h), the list of commands
 - [Manual of `ppmtomitsu`](https://netpbm.sourceforge.net/doc/ppmtomitsu.html)
+- [Netpbm: `ppmtomitsu.c`](https://github.com/jwilk-mirrors/netpbm/blob/d19b6511bec0b9f714f0397350cfecb8df115135/converter/ppm/ppmtomitsu.c): which commands are sent in which order, in an unofficial mirror of Netpbm
 
 ## Samples
 
@@ -74,6 +75,18 @@ From Netpbm's source. Most commands are the byte `1B` (escape) and one or two ch
 | `ESC O` | the pixels begin |
 | `0C` | print |
 
+More commands that `mitsu.h` names: `ESC & P` and `ESC & Q` (make the picture 1 to 3 times larger across and down; a byte 1 follows the number), `ESC & W` (reverse the colours), `ESC # C` (number of copies), `ESC & S` and `ESC & T` (shift in inches), `ESC & C` (put in the centre), `ESC & J` and `ESC & K` (shift in pixels, two bytes), `ESC # E` (sharpness), `ESC # R` (turn the picture), and the byte `13` for "off line".
+
+Netpbm sends the pixels in one of three ways. `ESC & A` says which, with a digit as text:
+
+| `ESC & A` | When | Data |
+|---|---|---|
+| `3` | up to 255 colours | `ESC & L`, then for each colour `$`, its number, red, green and blue; `04` ends the table. After `ESC O` comes one byte for each pixel |
+| `0` | more colours | the whole picture three times: `ESC C 1`, `ESC O` and all red values, then the same with `2` for green and `3` for blue |
+| `1` | option `-tiny`, which needs little memory | one `ESC O`; then for each row all red, all green and all blue values |
+
+There is no packing: a value is one byte, from 0 to 255. Rows go from top to bottom. Netpbm always chooses red-green-blue.
+
 The largest A4 picture is 1184×1452 pixels.
 
 ## Open questions and notes
@@ -86,3 +99,4 @@ The largest A4 picture is 1184×1452 pixels.
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - [Netpbm: `mitsu.h`](https://sourceforge.net/p/netpbm/code/HEAD/tree/trunk/converter/ppm/mitsu.h)
 - [Manual of `ppmtomitsu`](https://netpbm.sourceforge.net/doc/ppmtomitsu.html)
+- [Netpbm: `ppmtomitsu.c`](https://github.com/jwilk-mirrors/netpbm/blob/d19b6511bec0b9f714f0397350cfecb8df115135/converter/ppm/ppmtomitsu.c)

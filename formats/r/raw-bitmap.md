@@ -3,7 +3,7 @@ id: raw-bitmap
 name: "Raw bitmap"
 also_known_as: []
 kinds: ["raster"]
-extensions: ["raw", "rgb", "yuv"]
+extensions: ["raw", "rgb", "yuv", "mono", "cmyk", "cmyka", "ycbcr", "ycbcra"]
 mime_types: []
 platforms: []
 developers: []
@@ -30,7 +30,20 @@ It cannot be recognised. Sometimes the size of the file helps: width × height �
 
 ## Versions and variants
 
-None. PRONOM has an entry [x-fmt/185](https://pronom.nationalarchives.gov.uk/x-fmt/185), "Raw Bitmap", without a version.
+Kinds that ImageMagick keeps apart by a name of their own (the file itself does not say which it is):
+
+| Name | What is in the file | Source |
+|---|---|---|
+| `MONO` | 1 bit per pixel, 1 is white. The **lowest** bit is the leftmost pixel. Rows fill whole bytes. With `-endian LSB` 1 is black | [`mono.c`](https://github.com/ImageMagick/ImageMagick/blob/6d39f39749511086df74c76f3190b106399f8ea1/coders/mono.c) |
+| `CMYK`, `CMYKA` | cyan, magenta, yellow and black, and in the second one opacity | [`cmyk.c`](https://github.com/ImageMagick/ImageMagick/blob/6d39f39749511086df74c76f3190b106399f8ea1/coders/cmyk.c) |
+| `YCbCr`, `YCbCrA` | brightness and two colour differences for each pixel, all at full size, and in the second one opacity | [`ycbcr.c`](https://github.com/ImageMagick/ImageMagick/blob/6d39f39749511086df74c76f3190b106399f8ea1/coders/ycbcr.c) |
+
+The last two kinds can be stored in four ways, chosen with `-interlace`: all values of one pixel together (`none`), row by row with one colour after the other (`line`), one whole colour after the other (`plane`), or each colour in a file of its own (`partition`), with the endings `.C`, `.M`, `.Y`, `.K`, or `.Y`, `.Cb`, `.Cr`, and `.A` for the opacity.
+
+More kinds of file without a header:
+
+- **"R4" picture.** A row of 32-bit floating point numbers, as SAOimage reads it. The Amiga program [sao2pgm](https://aminet.net/gfx/conv/sao2pgm.readme) by Stefano Agostinelli changes it into PGM; the size must be given.
+- **Kodak `/RGB`.** 24 bits per pixel, red first. [ChangeFSI](https://4corn.co.uk/archive/acornftp/riscos3/36/36DiscImage/Utilities/!ChangeFSI/ChangeFSI) for RISC OS takes the size from the first digit after the first `_` in the name of the file: 5 is 768 × 512, 1 is 1536 × 1024 and 2 is 3072 × 2048.
 
 ## What opens it
 
