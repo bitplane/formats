@@ -1,6 +1,6 @@
 # All formats
 
-3097 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+3098 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -2561,6 +2561,7 @@
 |  | [Earthsiege DBM, DBA and DCI bitmaps](formats/e/earthsiege-dbm.md) | dbm dba db0 db1 db2 dci | raster, game graphics, sprite or bitmap font, icon or cursor | open tool |
 |  | [Earthsiege DFN font](formats/e/earthsiege-dfn.md) | dfn | game graphics, sprite or bitmap font | open tool |
 |  | [Easy Cross chart](formats/e/easy-cross-pattern.md) | wxs xst | vector | closed program only |
+|  | [Easy Draft drawing](formats/e/easy-draft-drawing.md) |  | vector | closed program only |
 |  | [EasyGrapher chart (EGX)](formats/e/easygrapher-pattern.md) | egx bkx | vector | closed program only |
 |  | [Ecstatica II packed background](formats/e/ecstatica-2-background.md) | raw | raster, game graphics, sprite or bitmap font | open tool |
 |  | [EGN packed bitmap](formats/e/egn-bitmap.md) | egn | raster | open tool |
@@ -3834,6 +3835,8 @@
 - EDMICS C4: see [JEDMICS C4](formats/j/jedmics-c4.md)
 - EDO: see [mySewnet Digitizing EDO design](formats/m/mysewnet-edo-embroidery.md)
 - EDR: see [Embird EDR, COL and RGB thread colours](formats/e/embird-edr-thread-colours.md)
+- EDRAFT: see [Easy Draft drawing](formats/e/easy-draft-drawing.md)
+- EDRAFTM: see [Easy Draft drawing](formats/e/easy-draft-drawing.md)
 - EDT: see [Active Soft EDT](formats/a/active-soft-edt.md)
 - EENC: see [Bruns EENC](formats/b/bruns-eenc.md)
 - EENZ: see [Bruns EENC](formats/b/bruns-eenc.md)
