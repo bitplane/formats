@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["vectorWorksDrawing"]
 opened_by: "closed program only"
 status: researched
-needs: ["date", "specification", "samples", "reverse engineering"]
+needs: ["date", "specification", "reverse engineering"]
 ---
 
 # Vectorworks and MiniCAD drawing
@@ -47,11 +47,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found yet.
+- [MiniPascal manual](https://archive.org/details/mini-pascal-language-manual), archive.org: the program's own language, which is also its text format
+- [Leaflet for MiniCad+ 3.0](https://archive.org/details/TNM_MiniCad_30_software_1990_20170827_0348) (1990), archive.org
 
 ## Samples
 
-None recorded yet.
+- At least 200 files on [DiscMaster](https://discmaster.textfiles.com/search?format=miniCAD), dated 1996 to 1999; its search stops at 200
 
 ## Original software
 
@@ -59,11 +60,20 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [DXF](../d/dxf-drawing-interchange-format.md), [PICT](../p/pict.md): MiniCad+ 3.0 imports and exports both
 
 ## Technical specification
 
-Not written yet.
+The layout of the drawing files is not known. MiniCAD can also save a whole drawing as text, in its **Text Format**. That is a program in MiniPascal which draws everything again when it is run, and its commands are in the [manual](https://archive.org/details/mini-pascal-language-manual).
+
+From that manual and the program's guide, a drawing can hold:
+
+- 2D: line, rectangle, rounded rectangle, oval, polygon, arc, quarter arc, freehand line, text, point. Polygons can be smoothed as Bézier or cubic curves
+- 3D: extruded and swept shapes, 3D polygon, mesh
+- symbols, with their definitions in the file; groups; worksheets
+- layers, with names up to 20 characters. Each layer has its own scale
+- classes, which are a second way to sort objects. Dimensions go into a class of their own
+- for each object, a pen and a fill with a pattern and colours, or a line style
 
 ## Open questions and notes
 
@@ -72,7 +82,8 @@ Not written yet.
 ## Sources
 
 - Date: no source
-- ::
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (VectorWorks Drawing (generic))
 - <https://app-help.vectorworks.net/2022/eng/VW2022_Guide/UsingHelp/Vectorworks_Viewer.htm>
 - [Wikipedia: Vectorworks](https://en.wikipedia.org/wiki/Vectorworks)
+- [MiniPascal manual](https://archive.org/details/mini-pascal-language-manual)
+- Samples on [DiscMaster](https://discmaster.textfiles.com/search?format=miniCAD)

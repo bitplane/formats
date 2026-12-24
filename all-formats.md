@@ -1,6 +1,6 @@
 # All formats
 
-1866 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+1870 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -126,6 +126,7 @@
 | ~1985 | [AutoCAD Slide Library](formats/a/autocad-slide-library.md) | slb | vector | open tool |
 | ~1985 | [Autologic GM / GM2 / GM4](formats/a/autologic-gm-gm2-gm4.md) | gm gm2 gm4 | raster | PNGCrushCS only |
 | 1985 | [C.O.L.R. Object Editor](formats/c/c-o-l-r-object-editor.md) | mur pal | game graphics, sprite or bitmap font | open tool |
+| ~1985 | [CADKEY](formats/c/cadkey.md) | ckd prt cdl | vector | closed program only |
 | ~1985 | [Condensed embroidery CND (Melco)](formats/c/condensed-embroidery-cnd.md) | cnd | vector | closed program only |
 | 1985 | [DEGAS image](formats/d/degas-image.md) | pi1 pi2 pi3 suh pc1 pc2 pc3 | raster | library |
 | <=1985 | [DGN (MicroStation / Intergraph)](formats/d/dgn-microstation-intergraph.md) | dgn cel dgnlib | vector | open tool |
@@ -193,6 +194,7 @@
 | 1986 | [DEGAS Elite brush](formats/d/degas-elite-brush.md) | bru | raster | open tool |
 | 1986 | [DEGAS Elite fill pattern](formats/d/degas-elite-fill-pattern.md) | fil fi1 fi2 | raster | nothing found |
 | 1986 | [DEGAS Elite icon](formats/d/degas-elite-icon.md) | icn | icon or cursor | open tool |
+| ~1986 | [DesignCAD](formats/d/designcad.md) | dc2 dw2 dc3 dw3 dc dcd | vector | closed program only |
 | 1986 | [DeskMate Paint](formats/d/deskmate-paint.md) | pnt | raster | open tool |
 | 1986 | [DGI (Digi-Pic)](formats/d/dgi-digi-pic.md) | dgi | raster | open tool |
 | ~1986 | [EasyCAD / FastCAD](formats/e/easycad-fastcad.md) | fcd fcw fct ec ecw fc7 exf | vector | closed program only |
@@ -266,6 +268,7 @@
 | 1987 | [Encapsulated PostScript](formats/e/encapsulated-postscript.md) | eps epsf epsi epi ept | vector | library |
 | 1987 | [FaceSaver](formats/f/facesaver.md) | face fac fs txt | raster | library |
 | 1987 | [GFA Artist](formats/g/gfa-artist.md) | art | raster | open tool |
+| ~1987 | [GFA Draft](formats/g/gfa-draft.md) | 000 sym | vector | closed program only |
 | 1987 | [GIF](formats/g/gif.md) | gif | raster | library |
 | 1987 | [GRABBER](formats/g/grabber.md) | com exe | raster | open tool |
 | 1987 | [HyperCard stack](formats/h/hypercard-stack.md) |  | document, catalogue or container | open tool |
@@ -390,6 +393,7 @@
 | 1989 | [DeluxePaint Animation ANM](formats/d/deluxepaint-animation-anm.md) | anm | animation | open tool |
 | 1989 | [Drafix Windows CAD](formats/d/drafix-windows-cad.md) | cad slb hom por | vector | closed program only |
 | <=1989 | [DraftChoice](formats/d/draftchoice.md) | dch dcw sym | vector | AI-written decoder only |
+| ~1989 | [DynaCADD](formats/d/dynacadd.md) | dpt prt def fnt | vector | closed program only |
 | <=1989 | [Dynamix pictures (BMP, SCR)](formats/d/dynamix-bmp.md) | bmp scr blk map | raster, game graphics, sprite or bitmap font | open tool |
 | 1989 | [FBM image](formats/f/fbm-image.md) | fbm cbm | raster | open tool |
 | ~1989 | [Flexible Line Interpretation](formats/f/flexible-line-interpretation.md) | fli srf | raster | open tool |
@@ -2055,6 +2059,7 @@
 - C64 Pagefox: see [Printfox bitmap](formats/p/printfox-bitmap.md)
 - CAD/DRAW: see [CAD/DRAW](formats/c/cad-draw.md)
 - CADC: see [AutoCAD CAD-camera IMG](formats/a/autocad-cad-camera-img.md)
+- CADL: see [CADKEY](formats/c/cadkey.md)
 - CAL: see [CALS raster](formats/c/cals-raster.md)
 - CALS: see [CALS raster](formats/c/cals-raster.md)
 - CALS Raster Type 3: see [NIFF (Navy Image File Format)](formats/n/niff-navy-image-file-format.md)
@@ -2139,10 +2144,13 @@
 - Crayola Art Studio: see [Crayola ART](formats/c/crayola-art.md)
 - DA1: see [CsWare GDT](formats/c/csware-gdt.md)
 - DAISY-DOT: see [Atari 8-bit Daisy-Dot font](formats/a/atari-8-bit-daisy-dot-font.md)
+- DC2: see [DesignCAD](formats/d/designcad.md)
+- DC3: see [DesignCAD](formats/d/designcad.md)
 - DDS: see [DirectDraw Surface](formats/d/directdraw-surface.md)
 - DDT: see [Age of Empires III DDT](formats/a/age-of-empires-iii-ddt.md)
 - DDiCI graphics: see [Dangerous Dave in Copyright Infringement graphics (EGAPICS.DD2)](formats/d/dangerous-dave-egapics.md)
 - DEC LN03 sixel raster: see [Sixel](formats/s/sixel.md)
+- DEF: see [DynaCADD](formats/d/dynacadd.md)
 - DES: see [Corel Designer](formats/c/corel-designer.md)
 - DESIGNER: see [Corel Designer](formats/c/corel-designer.md)
 - DESR VFF: see [Sun TAAC image](formats/s/sun-taac-image.md)
@@ -2158,6 +2166,8 @@
 - DM2: see [Gatan Digital Micrograph 2](formats/g/gatan-digital-micrograph-2.md)
 - DRG: see [AllyCAD drawing](formats/a/allycad-drawing.md)
 - DRG: see [AtariCAD](formats/a/ataricad.md)
+- DW2: see [DesignCAD](formats/d/designcad.md)
+- DW3: see [DesignCAD](formats/d/designcad.md)
 - DXN: see [DirectDraw Surface](formats/d/directdraw-surface.md)
 - DatadiagramML: see [DataDiagrammingML](formats/d/datadiagrammingml.md)
 - Datastitch: see [Data Stitch STX embroidery](formats/d/data-stitch-stx-embroidery.md)
@@ -2176,6 +2186,7 @@
 - Dot Designer's Club: see [MSX2 DD-Graph](formats/m/msx2-dd-graph.md)
 - Drawing Web Format: see [DWF](formats/d/dwf.md)
 - Dune AAI: see [AAI](formats/a/aai.md)
+- DynaCADD part: see [DynaCADD](formats/d/dynacadd.md)
 - Dynamic HAM: see [ILBM](formats/i/ilbm.md)
 - Dynamix BMP: see [Dynamix pictures (BMP, SCR)](formats/d/dynamix-bmp.md)
 - Dynamix SCR: see [Dynamix pictures (BMP, SCR)](formats/d/dynamix-bmp.md)
@@ -2223,6 +2234,7 @@
 - GED: see [Arts & Letters graphics file](formats/a/arts-letters-graphics-file.md)
 - GEM font: see [Atari ST GDOS font](formats/a/atari-st-gdos-font.md)
 - GFA Raytrace: see [Atari ST GFA Raytrace](formats/a/atari-st-gfa-raytrace.md)
+- GFA-DRAFT plus: see [GFA Draft](formats/g/gfa-draft.md)
 - GFT: see [Atari ST GDOS font](formats/a/atari-st-gdos-font.md)
 - GFX Data File: see [Caiman graphics](formats/c/caiman-graphics.md)
 - GKSM: see [GKS metafile](formats/g/gks-metafile.md)

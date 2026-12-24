@@ -57,7 +57,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [DiscMaster](https://discmaster.textfiles.com/search?format=bentleyMicroStationCAD): the search gives 200 files, though only 46 of them have the extension `.dgn`; the oldest is from 1989
 
 ## Original software
 
@@ -70,6 +70,20 @@ None recorded yet.
 ## Technical specification
 
 V7 is a sequence of binary elements of varying length. The first three hold the file's settings and drawing begins with the fourth. Each element has a type number: 3 for a line, 4 for a line string, 6 for a shape, 15 for an ellipse, 16 for an arc, 17 for text, 2 for a cell, 21 to 28 for B-splines, 87 and 88 for raster pictures. The layout of each is given in the ISFF document.
+
+The limits of V7, from the same document:
+
+| What | Limit |
+|---|---|
+| Coordinates | 32-bit whole numbers, in 2D or 3D; the file's settings say how many make a real unit |
+| Levels | 64, numbered 0 to 63 |
+| Colours | a table of 256 |
+| Length of an element | 768 words of 16 bits |
+| Points in a line string or shape | 101; longer ones are chained together |
+| Points in a curve | 97, plus two extra ones at each end that set its direction |
+| Poles of a B-spline | 101 |
+
+Cells, its name for symbols, can hold other cells, and libraries of them are files of their own. A drawing can also show other drawings as reference files. The strokes of letters are not in the file.
 
 V8 has no public layout that was found.
 
