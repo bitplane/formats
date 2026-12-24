@@ -3,7 +3,7 @@ id: home-plan-pro-drawing
 name: "Home Plan Pro drawing"
 also_known_as: ["HomePro"]
 kinds: ["vector"]
-extensions: ["pln"]
+extensions: ["pln", "clp"]
 mime_types: []
 platforms: ["Windows"]
 developers: []
@@ -22,15 +22,18 @@ needs: ["date", "developer"]
 
 # Home Plan Pro drawing
 
-Flat house plans from Home Plan Pro, a drawing program for Windows. Walls and windows are plain shapes, and all objects have the same size in the file.
+Flat house plans from Home Plan Pro, a drawing program for Windows. All objects have the same size in the file.
 
 ## How to recognise it
 
-Begins with `10 40 42 0F 00 80 84 1E 00`. At offset 37 stands `HomePro` or `HPP v4.5`, with its length in the byte before it. The extension is `.pln`.
+A drawing begins with `10 40 42 0F 00 80 84 1E 00`, a clip file with `10 80 84 1E 00 40 42 0F 00`. At offset 37 stands the length of a text, and then the text: `HomePro`, `HPP v4.5`, or `HP Clip` in a clip file. The extension is `.pln`, or `.clp` for a clip file.
 
 ## Versions and variants
 
-Version 5 of the program came with these samples, but they say `HPP v4.x` or `HPP v4.5` inside.
+- `HomePro`: older drawings. The examples that came with version 5 are of this kind
+- `HPP v4.5`: written by version 5.2.19
+
+Objects from the older program stay as they are when the newer one saves the drawing, so one drawing can have both. Byte 57 is 0 in the old objects and 1 in the new ones, except that texts always have 0. The differences are given below.
 
 ## What opens it
 
@@ -58,49 +61,130 @@ None recorded yet.
 
 ## Technical specification
 
-No description was found. This was worked out from seven different samples with 2,599 objects. All of them were read, and the pictures look right. The program was not run or taken apart.
+This was worked out from two sets of drawings. One is seven older samples with 2,599 objects. The other is 21 drawings with 230 objects, made in version 5.2.19 with known contents, and compared with what was drawn. The program was run for them, but not taken apart.
 
-Numbers are little-endian i32. A text has its length in the byte before it. The file is a row of records of 323 bytes. The first is the header, and each of the others is an object. There is no list of layers and nothing at the end.
+Numbers are little-endian i32. A text is a byte with its length, then the letters, and the offsets here are those of the length. The file is a row of records of 323 bytes. The first is the header, and each of the others is an object. There is nothing at the end. An empty drawing is only the header.
+
+### Header
+
+| Offset | Meaning |
+|---|---|
+| 0 | byte 16, then 1000000 and 2000000. The other way round in a clip file |
+| 9 | 1, or 2 in a clip file |
+| 13 | day it was saved, counted from 30 December 1899 |
+| 33 | 1 if the program was set to metric when it saved, otherwise 0 |
+| 37 | text, see above |
+| 58 | units to a pixel of the screen when it was saved. 0 in most older drawings |
+
+### Units
+
+A drawing made in inches has 32 units to the inch. A metric one has 1 to the millimetre. The mark at 33 is the only sign of which it is, and **it can be wrong**. The program doesn't look at it when it opens a drawing. A metric drawing opened in inch mode keeps its numbers, and is saved with 0 at 33. A reader should say that the unit is uncertain.
+
+Y goes down.
 
 ### Object
 
 | Offset | Type | Meaning |
 |---|---|---|
 | 0 | byte | kind |
-| 1 | 4 numbers | x and y, then a second x and y. Y goes down |
-| 17 | byte | probably the line width |
-| 25 | 4 bytes | not known, 4 as a rule |
-| 37 | text | name of the layer, such as `Base Layer` |
-| 50 | 4 bytes | colour, not sure |
+| 1 | 4 numbers | x and y, then a second x and y |
+| 17 | number | line width: 1, 3 or 5. Older objects have 0, 1, 2, 4 and 7 |
+| 21 | byte | line style: 0 solid, 1 dashes, 2 dots, 3 dash and dot, 4 dash and two dots |
+| 22 | byte | 4 in all |
+| 25 | 4 bytes | line colour: red, green, blue, 0 |
+| 29 | number | in a filled polygon, 244 hides the outline. In a scaled pattern, 1 is level and 2 upright |
+| 33 | number | 1 in all |
+| 37 | text | name of the layer, up to 10 letters |
+| 49 | 4 bytes | fill colour: red, green, blue, 0. Not in texts |
+| 53 | number | fill pattern, -1 for none |
+| 57 | byte | 0 in old objects and in texts, 1 in the others |
 | 58 | | depends on the kind |
+| 322 | byte | number of points from 58 on |
 
-The unit is not written down. Doors and windows of usual sizes fit 32 to an inch.
+In old objects the two colours are small numbers instead, nearly always 4 for the line and 15 for the fill. They are probably places in a list of 16 colours. Which list is not known.
+
+A layer is only the name in its objects. Whether it is switched off is not saved.
+
+All points from offset 58 on count from the first point of the object.
 
 | Kind | Object | From offset 58 |
 |---|---|---|
 | 0 | line, between the two points | |
-| 1 | dimension between the two points. No text is stored | |
-| 2 | circle around the first point | radius, twice |
+| 1 | dimension between the two points. No text is stored | at 186: 0 for arrows, 1 for slanted ends |
+| 2 | ellipse around the first point | radius across, radius down, angle in degrees, clockwise |
 | 3 | rectangle | 4 corners |
-| 5 | text | font at 58, size at 90, angle in tenths of a degree at 94, the text at 102 |
-| 6 | door with its swing | hinge, end of the open door, end of the closed door |
-| 7 | arc | 3 points, not sure which |
-| 9 | outline | up to 10 points. Their number is the last byte, 322 |
-| 12 | crossed rectangle or opening, not sure | 4 corners |
-| 13 | window | 4 corners |
-| 14 | ready-made figure | two numbers that say which, scale in percent across and down, angle in degrees |
+| 4 | rectangle with a scaled pattern | 4 corners. At 90 and 94 the sizes of the pattern in inches |
+| 5 | text | see below |
+| 6 | door with its swing | hinge, end of the closed door, end of the open door |
+| 7 | arc | start, end, a point on the arc between them |
+| 8 | polygon | up to 32 points |
+| 9 | filled polygon | up to 32 points |
+| 10 | wall | see below |
+| 12 | white rectangle that hides what is under it | 4 corners |
+| 13 | window | 4 corners of the pane. In new objects then 4 corners of a box 5 times as wide |
+| 14 | ready-made figure | page, place on the page, scale in percent across and down, angle in degrees |
+| 34 | picture | at 102 the path of the file. The first two points are its corners |
+| 35 | Bezier curve | start, end, handle of the start, handle of the end |
+| 36 | polygon with a scaled pattern | points. At 314 and 318 the sizes of the pattern |
 
-All points from offset 58 on count from the first point of the object. The figures themselves are in the program, not in the drawing.
+The figures are in the program and the pictures in files of their own, not in the drawing.
 
-The texts `PrintScale`, `CurrentDate` and `CurrentTime` stand in the samples where a plan would have those things. The program probably fills them in.
+### Fill patterns
+
+| Number | Pattern |
+|---|---|
+| -1 | none |
+| 0 | solid, in the fill colour |
+| 1 | solid white |
+| 15 to 92 | hatching: 15 + 13 x kind + colour. The kinds are falling, rising, squares, crossed at an angle, level, upright. The colours are black, maroon, green, olive, navy, purple, teal, grey, red, lime, yellow, blue, aqua |
+| 93 to 131 | 39 small patterns, in the line colour on the fill colour |
+
+Six of the 78 hatchings were checked. Kinds 4 and 36 have numbers of their own: 13 bricks, 14 blocks, 15 siding, 16 tiles, 17 shingles, 18 framing.
+
+### Wall
+
+The line from the first point to the second is one side of the wall. The wall lies to the right of it, seen on the way from the first to the second, or to the left if the thickness is negative.
+
+| Offset | Meaning |
+|---|---|
+| 53 | 1 solid, 2 and 3 hatched to the right and left, 4 framing, 5 crossed, 6 cavity, 7 insulation, 8 its length as a dimension |
+| 58 | 4 corners. The last two are wrong |
+| 90, 94 | spacing and thickness of the framing, in inches |
+| 98 | thickness in whole inches |
+| 102 | thickness, in 1/32 inch |
+
+Work out the last two corners from the thickness at 102. As stored, they are 32 times too far away, or lie on the first two. In the one metric wall they were 25 times too far, 102 had 192 and 98 had 7, so 102 is probably in millimetres there.
+
+Older drawings have no walls of this kind, only plain lines.
+
+### Text
+
+The first point is where the text starts. The second is as far away as the text is wide and high.
+
+| Offset | Meaning |
+|---|---|
+| 49 | height in pixels at 96 to the inch, negative. Not in `HomePro` drawings |
+| 58 | text, name of the font |
+| 82, 86 | colour, twice. `08 00 00 80` is the standard colour |
+| 90 | size in points |
+| 94 | angle in tenths of a degree, anticlockwise. Level text has 0 or 3600 |
+| 98, 99, 100 | bold, slanted, underlined |
+| 102 | text, the words |
+
+Each line of a text is an object of its own. `PrintScale`, `CurrentDate` and `CurrentTime` stand in the file as they are. The program probably fills them in.
+
+### DXF from the program
+
+One unit in its DXF files is one pixel of the screen, at the zoom of the moment. It is not an inch or a millimetre, so the size of the plan is lost.
 
 ## Open questions and notes
 
-- Kinds 4, 8, 10 and 11 were not in the samples
-- Where the colour and the line style are, as nearly all objects are black
-- Pictures of the figures
+- Kind 11 was in none of the drawings
+- The list of colours for old objects
+- Which numbers the pages of figures have. 1 furniture, 2 kitchen, 4 bath, 8 utilities, 9 plumbing and 18 windows are known
 
 ## Sources
 
 - <https://discmaster.textfiles.com/search?format=homePlanPro5Plan>
 - [dexvert](https://github.com/Sembiance/dexvert), which names the format `homePlanPro5Plan`
+- 21 drawings with known contents, made in Home Plan Pro 5.2.19 for this purpose, December 2026
