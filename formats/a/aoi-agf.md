@@ -85,7 +85,7 @@ Pixels are blue, green, red and alpha, with the top row first. They are packed i
 | 2 | one pixel follows, repeated n times |
 | 3 | a group of (n / 256) pixels follows, repeated (n mod 256) times |
 | 4 | copy: the low 12 bits of n say how many pixels back, the others how many pixels |
-| 5 | skips part of the data and leaves (n / 256) mod 256 pixels empty; only in GARbro |
+| 5 | with m = (n / 256) mod 256: skips (m - m / 4) × 4 bytes of the data, with m / 4 rounded down, and leaves m pixels empty; only in GARbro |
 
 **Base picture:** its name is written in UTF-16 with a zero at the end. Pixels that are 0 in all four bytes are taken from it.
 

@@ -49,7 +49,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 Nothing from the maker was found. The first two pages and the source code are by the same person:
 
 - [ModdingWiki: IMM Format](https://moddingwiki.shikadi.net/wiki/IMM_Format_(Fury_of_the_Furries))
-- [FuryUtils: `Imm.cpp`](https://github.com/david-c14/FuryUtils/blob/ddff9bbba67c078f87b35f009513859a912a0cf0/FuryUtils/src/Imm.cpp)
+- [FuryUtils: `Imm.cpp`](https://github.com/david-c14/FuryUtils/blob/ddff9bbba67c078f87b35f009513859a912a0cf0/src/Imm.cpp)
 - [ModdingWiki: BLK Format](https://moddingwiki.shikadi.net/wiki/BLK_Format_(Fury_of_the_Furries))
 
 ## Samples
@@ -90,5 +90,5 @@ None recorded yet.
 
 - [ModdingWiki: Fury of the Furries](https://moddingwiki.shikadi.net/wiki/Fury_of_the_Furries) (year and maker)
 - [ModdingWiki: IMM Format](https://moddingwiki.shikadi.net/wiki/IMM_Format_(Fury_of_the_Furries))
-- [FuryUtils: `Imm.cpp`](https://github.com/david-c14/FuryUtils/blob/ddff9bbba67c078f87b35f009513859a912a0cf0/FuryUtils/src/Imm.cpp)
+- [FuryUtils: `Imm.cpp`](https://github.com/david-c14/FuryUtils/blob/ddff9bbba67c078f87b35f009513859a912a0cf0/src/Imm.cpp)
 - [ModdingWiki: BLK Format](https://moddingwiki.shikadi.net/wiki/BLK_Format_(Fury_of_the_Furries))

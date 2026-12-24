@@ -98,7 +98,7 @@ Crass reads a version 1 that differs: byte 6 is 0 and byte 7 is the version, and
 | 8 | 2 | height |
 | 10 | 4 | largest packed size |
 | 14 | 16 | packed sizes: red, green, blue, transparency |
-| 30 | | palette of 1,024 bytes if there is one, then the data |
+| 30 | | palette of 1,024 bytes if there is one (blue, green, red and an unused byte for each colour), then the data |
 
 The pieces stand in the order transparency, blue, green, red. With 8 bits there is one piece. GARbro also knows files without the four sizes: if the size at 10, the palette and 14 bytes together make up the whole file, one stream follows right after them.
 

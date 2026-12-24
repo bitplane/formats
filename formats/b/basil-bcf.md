@@ -73,7 +73,7 @@ Little-endian.
 | 24 | 4 | place of the mask data; 0 if there is no mask |
 | 28 | 4 | place of its flags |
 
-Pixels are blue, green, red, bottom row first. Flags are read from the lowest bit. 0 is a plain byte. 1 is a copy of 2 bytes: the low n bits are the length less 3 and the rest is the distance less 1. The split value 0, 1, 2, 3 or 4 makes n 3, 4, 5, 6 or 7.
+Pixels are blue, green, red, bottom row first. The mask has one byte a pixel, also with the bottom row first, in rows that aren't filled up. Flags are read from the lowest bit. 0 is a plain byte. 1 is a copy of 2 bytes: the low n bits are the length less 3 and the rest is the distance less 1. The split value 0, 1, 2, 3 or 4 makes n 3, 4, 5, 6 or 7.
 
 ## Open questions and notes
 

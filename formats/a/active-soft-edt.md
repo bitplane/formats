@@ -76,7 +76,7 @@ Little-endian.
 
 **Extra block:** `.EDT_DIFF` and a zero, a colour of 3 bytes (blue, green, red), one more byte, and the name of another picture. The file then holds only what differs from that picture, and pixels of the given colour are clear. Only arc_unpacker reads this block; GARbro takes no notice of the field at 22.
 
-Pixels are blue, green, red, with the top row first and no padding. The first pixel is the first plain colour. From then on, bits are read from the lowest bit of each byte:
+Pixels are blue, green, red, with the top row first and no padding. The first pixel is the first plain colour. From then on, bits are read from the lowest bit of each byte. A number made of several bits has its highest bit first:
 
 - `0`: take the next plain colour
 - `1 0`: 5 bits choose a pixel nearby, then a length follows; copy that many pixels from there

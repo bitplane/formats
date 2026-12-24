@@ -81,9 +81,9 @@ Little-endian, 4 bytes each.
 | 32 | its size, 0 if there is none |
 | 36 | size of the unpacked mask, only if the version is above 0 |
 
-The first 16 bytes of the JPEG and of the mask are combined with a fixed row of 16 bytes by exclusive or. The row is the same in all files; it is in each of the three sources. All other bytes are plain.
+The first 16 bytes of the JPEG and of the mask are combined with a fixed row of 16 bytes by exclusive or. The row is the same in all files, in hex: 5D 91 AE 87 4A 56 41 CD 83 EC 4C 92 B5 CB 16 34. All other bytes are plain.
 
-**Mask:** one byte a pixel, 255 is solid. It comes in one of three forms:
+**Mask:** one byte a pixel, 255 is solid. It comes in one of three forms. libsys4 tells them apart by their first bytes after the exclusive or: `PM`, `RIFF`, or 78 hex for zlib. GARbro takes zlib if the number at 36 isn't 0, and a PMS if it is.
 
 - a [PMS](alice-soft-pms.md) picture with 8 bits. GARbro uses the average of red, green and blue in the palette as the strength.
 - a zlib stream of plain bytes, the top row first

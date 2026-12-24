@@ -68,7 +68,7 @@ All numbers are little-endian.
 
 ### Blocks
 
-A file is one packed block, or a table of 32-bit places followed by the blocks. A place of 0 is an empty block. A block has its unpacked size in 32 bits, then LZW data with codes of 9 to 12 bits, lowest bit first. Code 100 hex clears the table and 101 hex ends the data.
+A file is one packed block, or a table of 32-bit places followed by the blocks. A place of 0 is an empty block. A block has its unpacked size in 32 bits, then LZW data with codes of 9 to 12 bits, lowest bit first. Code 100 hex clears the table and 101 hex ends the data; the first free code is 102 hex. The codes get one bit longer as soon as the next free code is 200, 400 and 800 hex. The first code after a clear is a plain byte and adds nothing to the table.
 
 ### Sets of pictures
 
@@ -91,9 +91,9 @@ The table has 75 places. Where one is 0, the next that isn't is used. An unpacke
 |---|---|
 | 2 | number of frames |
 | 2 for each | place of the frame |
-| up to the first frame | steps of the animation: pairs of a frame number and a delay. FF ends a row of steps, FF FF ends them all |
+| up to the first frame | steps of the animation: pairs of a frame number and a delay. FF ends a row of steps, FF FF ends them all. In EGA one byte is left over before the first frame |
 
-A frame has one byte each for x, y, width and height, then the pixels as runs: the high half of a byte plus one is the length, the low half the colour. Frame 0 is the whole monster, and the others are drawn on top of it. The clear colour is 5 in EGA. In CGA all colours from 4 up are clear, and 0 to 3 are black, cyan, magenta and white. The game puts a monster together on an area of 96×96 pixels.
+A frame has one byte each for x, y, width and height, then the pixels as runs: the high half of a byte plus one is the length, the low half the colour. Frame 0 is the whole monster, and the others are drawn on top of it. The clear colour is 5 in EGA. In CGA all colours from 4 up are clear, and 0 to 3 are black, cyan, magenta and white. The game puts a monster together on an area of 96×96 pixels, and there the frames don't lie exactly at x and y: ScummVM adds 7 to y. In CGA it adds 3 to x. In EGA it makes x even, by dropping its lowest bit, and adds 4, or 5 if the width is odd.
 
 The colours of the EGA monsters go through a table in the program: 0, 1, 2, 9, 6, 8, 10, 3, 4, 5, 7, 11, 12, 13, 14, 15.
 

@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- ScummVM: [`image/hlz.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/image/hlz.cpp) for the file and [`image/codecs/hlz.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/image/codecs/hlz.cpp) for the packing
+- ScummVM: [`engines/cryomni3d/image/hlz.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/cryomni3d/image/hlz.cpp) for the file and [`image/codecs/hlz.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/image/codecs/hlz.cpp) for the packing
 - One search for another description or viewer found none.
 
 ## Samples
@@ -85,5 +85,5 @@ None recorded yet.
 ## Sources
 
 - <https://wiki.scummvm.org/index.php/Versailles_1685>
-- [`image/hlz.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/image/hlz.cpp)
+- [`engines/cryomni3d/image/hlz.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/cryomni3d/image/hlz.cpp)
 - [`image/codecs/hlz.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/image/codecs/hlz.cpp)
