@@ -1,6 +1,6 @@
 # All formats
 
-3327 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+3328 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -3217,6 +3217,7 @@
 |  | [SVIU GBP picture](formats/s/sviu-gbp.md) | gbp | raster | open tool |
 |  | [SVIU KBP picture](formats/s/sviu-kbp.md) | kbp | raster | open tool |
 |  | [SWF EBD embroidery](formats/s/swf-ebd-embroidery.md) | ebd | vector | closed program only |
+|  | [Swivel 3D model](formats/s/swivel-3d-model.md) |  | 3D model or scene | closed program only |
 |  | [Syphon Filter BIN textures](formats/s/syphon-filter-bin.md) | bin | raster, texture | open tool |
 |  | [SYSD DBM picture](formats/s/sysd-dbm.md) | dbm | raster | open tool |
 |  | [Tactics TGF packed bitmap](formats/t/tactics-tgf.md) | tgf | raster | open tool |
@@ -5602,6 +5603,7 @@
 - SLSF: see [Stoll CREATE files (SDPF, SPF and others)](formats/s/stoll-create-files.md)
 - SLT: see [SLT quilting file](formats/q/quilting-slt.md)
 - SLX picture: see [SLUDGE engine graphics](formats/s/sludge-engine-graphics.md)
+- SMDL: see [Swivel 3D model](formats/s/swivel-3d-model.md)
 - SMF: see [Stoll CREATE files (SDPF, SPF and others)](formats/s/stoll-create-files.md)
 - SMM: see [Stitch & Motif Maker knitting chart (SMM)](formats/s/stitch-motif-maker-smm.md)
 - SMOBJ: see [Stitch mesh (SMOBJ)](formats/s/smobj-stitch-mesh.md)
@@ -5744,6 +5746,7 @@
 - Super Street Fighter II TURBO sprite: see [Super Street Fighter II Turbo SPR](formats/s/super-street-fighter-2-turbo-spr.md)
 - Surface Tension video: see [VID video (Soul Hunt)](formats/s/soul-hunt-vid.md)
 - SvPic: see [LdPic](formats/l/ldpic.md)
+- Swivel 3D Professional: see [Swivel 3D model](formats/s/swivel-3d-model.md)
 - Swords of Glass graphic: see [Swords of Glass shapes](formats/s/swords-of-glass-shapes.md)
 - Syndicate sprites: see [Bullfrog sprites (.dat and .tab)](formats/b/bullfrog-tab-sprites.md)
 - SysAdv PGA: see [Palette PGA picture](formats/p/palette-pga.md)
