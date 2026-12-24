@@ -36,6 +36,8 @@ A pair of files: `.bil`, `.bip` or `.bsq` for the pixels, and `.hdr` for the des
 | `.bip` | pixel by pixel, all bands of a pixel together | Esri |
 | `.bsq` | one whole band after another | Esri |
 
+The height map of the whole world GTOPO30, from the US Geological Survey, comes in the same layout with other endings: `.dem` for the heights and `.hdr` for the header. Its `.src` file, a map of the data sources, has a header with the ending `.sch`. GDAL opens both with its `EHdr` driver. A Matlab function for GTOPO30 always reads the heights with the high byte first.
+
 ## What opens it
 
 | Program | What it does |
@@ -72,6 +74,8 @@ None recorded yet.
 
 ## Sources
 
+- [ehdrdataset.cpp](https://github.com/OSGeo/gdal/blob/eccd3e61da9b54e1767c127cef9cbcf8da9a760f/frmts/raw/ehdrdataset.cpp), GDAL
+- [gtopo30.m](https://github.com/AquaticEcoDynamics/Hawkesbury_Plotting/blob/02298f6ff982c6d0f2f9f2f7d67fd7ea3c9b78b2/tuflowfv/map/mapformats/gtopo30.m), a Matlab reader for GTOPO30
 - Date: <https://en.wikipedia.org/wiki/ArcInfo>
 - [gdal: `doc/source/drivers/raster/ehdr.rst`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/ehdr.rst)
 - [Esri: BIL, BIP, and BSQ raster files](https://desktop.arcgis.com/en/arcmap/latest/manage-data/raster-and-images/bil-bip-and-bsq-raster-files.htm)
