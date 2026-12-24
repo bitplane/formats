@@ -61,11 +61,11 @@ No open reader for the full picture was found.
 
 ## Technical specification
 
-Worked out from nine version 2.00 drawings, without the program or its code. **Checked:** all 33,300 coordinates of one drawing are the same in its owner's own [DXF copy](https://discmaster.textfiles.com/view/12525/PCMania%20CD65_1.iso/pcmania/render65/foro/eduardo/guerrero.dxf). In all nine, the records end on the last byte, the groups close exactly, and the limits stored in record 17 are those of the points found.
+Worked out from nine version 2.00 drawings, without the program's code. Then it was checked with 13 drawings made in version 2.0 for this purpose, where every typed number is known, and over 100 practice drawings from the same work. In all of them the records end on the last byte and the groups close exactly. Lines, outlines, meshes and texts have the typed positions, layers and sizes. In the first nine, the limits stored in record 17 are those of the points found, and all 33,300 coordinates of one drawing fit its owner's own [DXF copy](https://discmaster.textfiles.com/view/12525/PCMania%20CD65_1.iso/pcmania/render65/foro/eduardo/guerrero.dxf).
 
 ### Numbers
 
-The low byte comes first. A **position** is three signed 32-bit integers, x, y and z, in ten-thousandths of a unit. y points up. A **real** has 6 bytes, as in Turbo Pascal; the [DraftChoice](../d/draftchoice.md) page explains it. Angles are in radians. Text is a length byte and that many bytes.
+The low byte comes first. A **position** is three signed 32-bit integers, x, y and z, in thousandths of the number that the program shows. Heights and other lengths are the same. The unit chosen in the program changes nothing in them. x points right, y up, and z away from the viewer in the front view. A **real** has 6 bytes, as in Turbo Pascal; the [DraftChoice](../d/draftchoice.md) page explains it. Angles are in radians. Text is a length byte and that many bytes.
 
 ### File
 
@@ -81,14 +81,32 @@ The first record has type 0 and holds the version as a u16: 200 for 2.00. Settin
 | Type | Length | What it holds |
 |---|---|---|
 | 0 | 2 | version × 100 |
-| 16 | 58 | not known; the first of the two groups that hold 10000 and 5000 |
-| 17 | 70 | i32 values, in ten-thousandths: three of 10000, three of 5000, which look like grid and snap for each axis; the largest x, y and z; the smallest x, y and z; the rest is not known |
-| 32 | 8 | switches, not known |
-| 48 | 16 | 8 u16, not known. Missing in some drawings |
+| 16 | 58 | the view and the units, see below |
+| 17 | 70 | 15 i32 and more, see below |
+| 32 | 8 | switches of one byte: 0 ortho, 1 snap, 3 grid, 5 attach. 4 and 7 were always 1, 2 and 6 always 0 |
+| 48 | 16 | 8 u16, not known. Missing in most drawings |
 | 64 | 20 | not known |
-| 80 | 12 | nine of these, numbered from 0: a u16 number, two i16 and a real. They look like views, with the real as the scale |
-| 97 | 23 | a layer: u16 number, name (length byte 12, padded with spaces), then red, green and blue as u16 from 0 to 255, and two switches of one byte. They are probably "shown" and "protected", the two options the announcement names. There are 32 layers |
-| 112 | 23 | the first byte is a layer number. The rest is not known |
+| 80 | 12 | nine of these, one for each view: u16 number of the view, two i16, probably the place of 0,0 on the screen, and a real, the zoom |
+| 97 | 23 | a layer: u16 number, name (length byte 12, padded with spaces), then red, green and blue as u16 from 0 to 255, and two switches of one byte: shown, and protected. There are 32 layers |
+| 112 | 23 | u8 current layer, `FF 00`, then for new texts: i32 height, i32 width, a real of 1.2, perhaps the spacing of letters, and a real with the angle |
+
+Record 16:
+
+| Offset | Meaning |
+|---|---|
+| 0 | three i16: up angle, yaw and tilt of the view, in tenths of a degree |
+| 6 | u16, mostly 100, not known |
+| 8 | u16 unit: 1 mm, 2 m, 3 inch, 4 feet |
+| 10 | u16 number of decimals shown |
+| 12 | three i16: x, y, z of the light |
+| 18 | not known, 18 bytes. Some change by themselves |
+| 36 | four i32: grid x and y, snap x and y |
+| 52 | two i16, the same as in record 80 for the current view |
+| 56 | u16 current view: 0 iso, 2 front, 5 perspective |
+
+The units 2 and 4 and the views 0 and 5 come from the notes made with the program; the others are also in the test drawings.
+
+Record 17 has i32 values for x, y and z each: the grid, the snap, the largest and the smallest position in the drawing, and probably the last place of the cursor. After those 60 bytes come a real, the angle of the lens in degrees, and an i32, the distance of the viewer in thousandths.
 
 ### Objects
 
@@ -97,25 +115,36 @@ Except for groups, each starts with one byte for its layer. The colour comes fro
 | Type | After the layer | What it is |
 |---|---|---|
 | 1 | 2 positions | line |
-| 2 | positions to the end of the record | line through several points |
-| 14 | positions to the end | flat face. The first point is often repeated at the end, but not always |
-| 24 | u16 a, u16 b, then a × b positions | mesh. The first number counts fastest: point (i, j) is number i + j × a. Six meshes in one drawing had sizes but no points at all, and its DXF copy has them empty too |
-| 27 | position, two i32, three reals, text | text. The integers look like its height and width, in ten-thousandths, and the reals like three angles. Only one was seen |
+| 2 | positions to the end of the record | outline. Boxes and polyhedra are made of it. Filled when closed |
+| 4 | 3 positions | Bézier curve with one control point: end, control point, end |
+| 14 | positions to the end | outline, from joined lines, circles, arcs and polygons. Filled when closed |
+| 17 | positions to the end | curve by control points. It touches only the first and the last |
+| 24 | u16 a, u16 b, then a × b positions | mesh. The first number counts fastest: point (i, j) is number i + j × a. Round solids have their first row once more at the end. Six meshes in one drawing had sizes but no points at all, and its DXF copy has them empty too |
+| 27 | position, i32 height, i32 width, three reals, text | text. The third real is the angle, counter-clockwise; the first two were always 0 |
 | 29 | u16, 3 positions | triangle. The u16 was always 0 |
 
 | Type | Contents | What it is |
 |---|---|---|
-| 23 | u16 count | group: the next *count* objects belong to it. A group inside it counts as one, whatever it holds, and groups were seen three deep |
-| 25 | u16 count | the next *count* parts are one object. Mostly faces of type 14: an outline and its holes, in either order. Four held only lines |
+| 23 | u16 count | group: the next *count* objects belong to it. A group inside it counts as one, whatever it holds, and groups were seen three deep. One has 290 objects |
+| 25 | u16 count | the next *count* parts are one object. Mostly an outline and its holes, in any order, of type 2 or 14. Four held only lines |
+| 26 | u16 count | patch: a surface between the next *count* objects, which are its edges. The surface itself isn't stored. The count is 4; one test drawing had 3, with a side missing |
 
-Circles were only seen as faces and lines with many points.
+**Types 2 and 14** differ only in the command that made them. An outline is closed if its first point comes again at the end. In the program's shaded pictures the closed ones are filled, and by the notes made with it the open ones don't show. Its POV files are no guide here: they fill open outlines too, and leave out two that are tilted. An outline doesn't have to be flat, and it can have a single point: pulling a shape to a cap with nothing in it leaves one of those.
+
+**The curve of type 17** is a quadratic B-spline with even steps, with the first and the last point used twice. The program's own HPGL plots of two such curves are never further from it than a quarter of a unit in 160. The curve of type 4 fits a quadratic Bézier as well as the plot's rounding allows.
+
+Circles and arcs are stored as outlines with many points; a full circle has 37.
+
+### What the program writes to DXF
+
+This matters to anyone who compares the two. The numbers in the DXF are a tenth of those the program shows. Texts and both kinds of curve are left out without a warning. Everything is on layer 0, and the number of the layer is given as the colour. Objects of type 25 become triangles without any colour. Hidden layers are written too.
 
 ## Open questions and notes
 
 - begins with the text "PC3D DRAWING"
 - a 3D drawing rather than a picture
 - Version 1.1 drawings haven't been seen, and may differ
-- The program's other settings, and any kind of object that the nine drawings don't use, are still to be found
+- Some settings aren't known, and there may be more kinds of object
 
 ## Sources
 
@@ -123,4 +152,4 @@ Circles were only seen as faces and lines with many points.
 - <https://archive.org/details/PROTO11_ZIP>
 - Date: samples on [DiscMaster](https://discmaster.textfiles.com/search?format=protoCAD3DDrawing)
 - [Announcement of version 2.0](https://discmaster.textfiles.com/view/10841/Simtel-MSDOS-May1995-CD2.iso/disc2/bakernws/news9405.zip/PROTOCAD.TXT)
-- Layout: worked out for this page from samples on DiscMaster, December 2026
+- Layout: worked out for this page from samples on DiscMaster and from drawings made with the program, December 2026
