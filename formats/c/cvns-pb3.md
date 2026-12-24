@@ -3,7 +3,7 @@ id: cvns-pb3
 name: "CMVS engine picture PB3"
 also_known_as: ["PB3", "PB3B", "JBP1"]
 kinds: ["raster"]
-extensions: ["pb3"]
+extensions: ["pb3", "jbp"]
 mime_types: []
 platforms: ["Windows"]
 developers: []
@@ -26,7 +26,7 @@ Pictures from the visual novel engine CMVS, which the Japanese maker Purple Soft
 
 ## How to recognise it
 
-Starts with `PB3B`. The rest of the header is scrambled with bytes from the end of the file.
+Starts with `PB3B`. The rest of the header is scrambled with bytes from the end of the file. A JBP1 picture can also be a file of its own, which starts with `JBP1`.
 
 ## Versions and variants
 
@@ -39,11 +39,13 @@ Starts with `PB3B`. The rest of the header is scrambled with bytes from the end 
 | 6, 8 | blocks that replace those of another picture |
 | 7 | one packed stream of whole pixels |
 
+JBP1 also stands on its own, with the ending `.jbp`, in a visual novel engine that GARbro calls SVIU System.
+
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| [GARbro](https://github.com/crskycode/GARbro) | shows types 1 to 3, 5, 6 and 8; for the last two it needs the other picture |
+| [GARbro](https://github.com/crskycode/GARbro) | shows types 1 to 3, 5, 6 and 8; for the last two it needs the other picture. It also shows JBP1 files |
 | [arc_unpacker](https://github.com/vn-tools/arc_unpacker) | turns the pictures into PNG |
 | [ExtractData](https://github.com/lioncash/ExtractData) | unpacks the archives and turns the picture into a BMP |
 | [CrySirror](https://github.com/xmoezzz/CrySirror) | plays the games again; shows types 1 to 3 and 5 to 8 and writes type 1 |
@@ -54,6 +56,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [GARbro, `ImagePB3.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/Cmvs/ImagePB3.cs)
+- [GARbro, `ImageJBP.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/Sviu/ImageJBP.cs): JBP1 as a file of its own
 - [arc_unpacker, `pb3_image_decoder.cc`](https://github.com/vn-tools/arc_unpacker/blob/215154430ec138e7228b138c57940538017520a0/src/dec/purple_software/pb3_image_decoder.cc) and [`jbp1.cc`](https://github.com/vn-tools/arc_unpacker/blob/215154430ec138e7228b138c57940538017520a0/src/dec/purple_software/jbp1.cc)
 - [CMVS-Engine, `PB3B.cpp`](https://github.com/xmoezzz/CMVS-Engine/blob/a6bc9501d82264e228943f894af1b969ab98bee5/Pb3Decoder/Pb3Decoder/PB3B.cpp) and [`JBP1.cpp`](https://github.com/xmoezzz/CMVS-Engine/blob/a6bc9501d82264e228943f894af1b969ab98bee5/Pb3Decoder/Pb3Decoder/JBP1.cpp): from a rebuild of the engine
 - [ExtractData, `PB3B.cpp`](https://github.com/lioncash/ExtractData/blob/e42dde4e96f00be68ac36f1b5b09b4a3211bd10a/Extract/cpz/PB3B.cpp) and [`JBP1.cpp`](https://github.com/lioncash/ExtractData/blob/e42dde4e96f00be68ac36f1b5b09b4a3211bd10a/Extract/cpz/JBP1.cpp)
@@ -71,6 +74,7 @@ None recorded yet.
 ## Related formats
 
 - [CVNS engine picture PB2](../c/cvns-pb2.md): the format before it
+- [SVIU GBP](../s/sviu-gbp.md) and [SVIU KBP](../s/sviu-kbp.md): other pictures of the engine that uses JBP1 files
 - [CVNS engine picture PSB](../c/cvns-psb.md): another picture format of the engine
 - [Cvns engine mask (MSK0)](../c/cvns-msk0.md): masks
 
@@ -132,3 +136,4 @@ At the place of the tables stand 16 frequencies of 32 bits for the DC values, 16
 - [`JBP1.cpp`](https://github.com/lioncash/ExtractData/blob/e42dde4e96f00be68ac36f1b5b09b4a3211bd10a/Extract/cpz/JBP1.cpp)
 - [CrySirror, `pb3.rs`](https://github.com/xmoezzz/CrySirror/blob/fa82e8bacf09db898fb776bca1ec2e3f7bfbde54/crates/crysirror-cmvs-native/src/format/pb3.rs)
 - [Crass, `cmvs.cpp`](https://github.com/shangjiaxuan/Crass-source/blob/4aff113b98fc39fb85f64501ab47c580df779a3d/cui/cmvs/cmvs.cpp)
+- [GARbro, `ImageJBP.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/Sviu/ImageJBP.cs)
