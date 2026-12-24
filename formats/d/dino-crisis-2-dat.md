@@ -3,7 +3,7 @@ id: dino-crisis-2-dat
 name: "Dino Crisis 2 DAT and DBS graphics"
 also_known_as: ["DAT", "DBS", "ITEM.DAT", "MAP.DAT", "FILE.DAT"]
 kinds: ["raster", "game graphics, sprite or bitmap font", "texture", "catalogue or container"]
-extensions: ["dat", "dbs"]
+extensions: ["dat", "dbs", "tex"]
 mime_types: []
 platforms: ["Windows"]
 developers: []
@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "AI-written decoder only"
+opened_by: "open tool"
 status: researched
 needs: ["date", "samples", "documentation", "original software"]
 ---
@@ -33,6 +33,7 @@ There is no signature. The first 2,048 bytes are a table with entries of 32 byte
 | Files | Layout |
 |---|---|
 | `CORE*.DAT`, `DOOR*.DAT`, `E*.DAT`, `ST*.DAT` and others | a table and its parts |
+| `.tex` | the same table, with pairs of a plain picture and its palette; an entry that starts with `dumm` ends the list |
 | `ST*.DBS` | several of these one after the other, one for each view of the camera |
 | `FILE.DAT`, `ITEM.DAT`, `MAP.DAT` | pictures of a fixed size, no table |
 
@@ -40,6 +41,7 @@ There is no signature. The first 2,048 bytes are a table with entries of 32 byte
 
 | Program | What it does |
 |---|---|
+| [Game Extractor](https://github.com/wattostudios/GameExtractor) | shows the pictures of the `.tex` files |
 | [dino-crisis2-pc-recomp](https://github.com/andruxaster/dino-crisis2-pc-recomp) | its script `dc2dat.py` takes the parts out and writes the pictures as PNG files. Most commits of this repository are marked as written with Claude |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -48,6 +50,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [`dc2dat.py`](https://github.com/andruxaster/dino-crisis2-pc-recomp/blob/ef8ec9ef45f89ebfff65f7e34979396c4247f555/tools/dc2dat.py): the table, the kinds of parts and the fixed files
 - [`dc2lzss.py`](https://github.com/andruxaster/dino-crisis2-pc-recomp/blob/ef8ec9ef45f89ebfff65f7e34979396c4247f555/tools/dc2lzss.py): the packing
+- [Game Extractor, `Plugin_TEX_5.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_TEX_5.java): the table in the `.tex` files
+- [Game Extractor, `Viewer_TEX_5_PXL.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_TEX_5_PXL.java): their pictures
 
 ## Samples
 
@@ -85,7 +89,7 @@ Numbers have the low byte first. A colour has 2 bytes: red in bits 0 to 4, green
 
 The graphics memory has 1,024 × 512 cells of 2 bytes, and the width counts cells. A cell holds two pixels of 8 bits or four of 4 bits, the low bits first. The part doesn't say which of the two it is, or which palette belongs to it. The script takes the textures of the rooms (kind 6 in `ST*.DAT`) as 4 bits and the backgrounds in `DBS` files as 8 bits.
 
-In kind 6 the unpacked picture is a series of tiles of 32 × 32 cells, 2,048 bytes each, from left to right and then from top to bottom.
+In kind 6 the unpacked picture is a series of tiles of 32 × 32 cells, 2,048 bytes each, from left to right and then from top to bottom. In the `.tex` files the plain pictures (kind 1) have the same tiles: 64 × 32 pixels of 8 bits. There the palette with 256 colours is the next part.
 
 **Packing.** This is LZSS. A byte holds eight marks, the lowest bit first. Mark 1: one plain byte follows. Mark 0: two bytes follow. The first and the low 4 bits of the second are the distance; the second byte has its upper bits. The high 4 bits of the second byte plus 2 are the length. The distance is counted back from the end of the output, so 1 is the last byte written. What lies before the start of the output is read as 0. There is no mark for the end.
 
@@ -104,5 +108,7 @@ In kind 6 the unpacked picture is a series of tiles of 32 × 32 cells, 2,048 byt
 ## Sources
 
 - Date: no source
+- [Game Extractor, `Plugin_TEX_5.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_TEX_5.java)
+- [Game Extractor, `Viewer_TEX_5_PXL.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_TEX_5_PXL.java)
 - [`dc2dat.py`](https://github.com/andruxaster/dino-crisis2-pc-recomp/blob/ef8ec9ef45f89ebfff65f7e34979396c4247f555/tools/dc2dat.py)
 - [`dc2lzss.py`](https://github.com/andruxaster/dino-crisis2-pc-recomp/blob/ef8ec9ef45f89ebfff65f7e34979396c4247f555/tools/dc2lzss.py)

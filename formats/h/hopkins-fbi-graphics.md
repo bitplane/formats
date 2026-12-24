@@ -99,10 +99,10 @@ In some sprites the reader also takes the numbers at 12 and 14 as a second pair 
 
 | Offset | Size | Meaning |
 |---|---|---|
-| 0 | 6 | skipped |
+| 0 | 6 | `MPANIM` |
 | 6 | 768 | 256 colours: red, green, blue |
 | 774 | 32 | rest of the palette block, not used |
-| 806 | 4 | skipped |
+| 806 | 4 | `NORM` |
 | 810 | 4 | size of the first frame |
 | 814 | 14 | skipped |
 | 828 | | first frame, 640 × 480 plain pixels |
@@ -134,7 +134,7 @@ The `.cat` file is a list with 23 bytes for each file; it ends at the name `FINI
 
 ## Open questions and notes
 
-- One search found no other tool that reads these files.
+- One search found no other tool that reads these files. The two words `MPANIM` and `NORM` are from MultimediaWiki, whose [description of the animations](https://wiki.multimedia.cx/index.php?title=MP_Entertainment_animation) agrees with the rest. ScummVM passes over them.
 
 ## Sources
 

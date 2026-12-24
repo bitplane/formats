@@ -38,6 +38,7 @@ The entries have no marks, so the archive and the number of the entry tell what 
 | Raw sprite, not packed | `.lsr` | 2 | not named by the source |
 | Brick, a piece of the map | `.brk` | 1 and 2 | `LBA_BRK.HQR` in the first game |
 | Full screen or texture | `.lim` | 1 and 2 | `RESS.HQR` and others |
+| Texture with a palette | none | 2 | an entry of 131,884 bytes |
 | Font | `.lfn` | 1 and 2 | second entry of `RESS.HQR` |
 | Shape, a line drawing | `.lsh` | 2 | 47th entry of `RESS.HQR` |
 
@@ -48,6 +49,7 @@ The entries have no marks, so the archive and the number of the entry tell what 
 | [ScummVM](https://www.scummvm.org/) | plays the first game from its original files |
 | [TwinEngine](https://github.com/LBALab/twin-e) | open engine for the first game; ScummVM's comes from it |
 | [scummvm-tools](https://github.com/scummvm/scummvm-tools) | `detwine` takes the entries out of the archives; it doesn't convert them |
+| [Game Extractor](https://github.com/wattostudios/GameExtractor) | shows full screens and textures of the second game |
 | LBA Image Creator, LBA Screen Viewer | closed tools for sprites and screens, listed on the [LBA File Information](https://lbafileinfo.kaziq.net/index.php/Main_Page) site |
 | LBArchitect | shows bricks, listed on the same site |
 
@@ -58,6 +60,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 - The first game's original source, published by its makers: [`GRAPH_A.ASM`](https://github.com/2point21/lba1-classic/blob/f73f457317f0b75975e6009f2d0bd89c18c9e3ce/LIB386/LIB_SVGA/GRAPH_A.ASM) draws sprites and bricks
 - ScummVM: [`sprite.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/twine/parser/sprite.cpp)
 - LBA File Information, a wiki by players: [sprite](https://lbafileinfo.kaziq.net/index.php/Sprite_image), [raw sprite](https://lbafileinfo.kaziq.net/index.php/LBA2:Raw_sprite_image), [brick](https://lbafileinfo.kaziq.net/index.php/Brick), [font](https://lbafileinfo.kaziq.net/index.php/In-game_font), [full screen](https://lbafileinfo.kaziq.net/index.php/LBA_image), [shape](https://lbafileinfo.kaziq.net/index.php/LBA2:Shape_file), [archive](https://lbafileinfo.kaziq.net/index.php/High_quality_resource) and its [packing](https://lbafileinfo.kaziq.net/index.php/HQR_compression)
+
+- [Game Extractor, `Viewer_HQR_HQRTEXPAL.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_HQR_HQRTEXPAL.java): the texture with a palette
 
 ## Samples
 
@@ -115,6 +119,8 @@ One frame as above, without the table.
 
 A full screen is 640 × 480 bytes, a texture 256 × 256 bytes, both without a header. The wiki says that raw sprites aren't packed, but gives no layout.
 
+The second game also has a texture with its own palette. The header has 44 bytes; at offset 12 is the place of the pixels, 812. The palette of 256 colours follows at 44, with red, green and blue in one byte each. Then come 256 × 512 pixels, one byte each. This rests on Game Extractor alone.
+
 ### Font
 
 256 × 32-bit places, one for each character, then the characters:
@@ -145,6 +151,7 @@ A table of 32-bit places; the last is the size of the file. Each shape has:
 
 - <https://en.wikipedia.org/wiki/Little_Big_Adventure>
 - <https://en.wikipedia.org/wiki/Little_Big_Adventure_2>
+- [Game Extractor, `Viewer_HQR_HQRTEXPAL.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_HQR_HQRTEXPAL.java)
 - [`GRAPH_A.ASM`](https://github.com/2point21/lba1-classic/blob/f73f457317f0b75975e6009f2d0bd89c18c9e3ce/LIB386/LIB_SVGA/GRAPH_A.ASM)
 - [`sprite.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/twine/parser/sprite.cpp)
 - [sprite](https://lbafileinfo.kaziq.net/index.php/Sprite_image)

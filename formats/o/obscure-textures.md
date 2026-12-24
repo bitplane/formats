@@ -124,12 +124,13 @@ On the Xbox 360 the pixels are at 0x84, in the mixed order of its graphics chip,
 
 ## Open questions and notes
 
-- Obscure-Explorer took much of its code from the editor and from an older tool of its author, so the two are not independent.
+- Obscure-Explorer took much of its code from the editor and from an older tool of its author, so the two are not independent. [zwoBlender](https://github.com/Al-Hydra/zwoBlender/blob/c93c3f7a031e97c1faa4d4e08442b61102394284/zwoLib/texDict.py) is a third reader, for the `.dic` and `.dip` files of Windows only. It agrees about them.
 - For `.hvi` the two disagree. The editor has a palette of red, green, blue and opacity in the order the PlayStation 2 stores palettes, and mixed pixels. Obscure-Explorer has blue first and plain rows.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/ObsCure>
+- [`texDict.py` of zwoBlender](https://github.com/Al-Hydra/zwoBlender/blob/c93c3f7a031e97c1faa4d4e08442b61102394284/zwoLib/texDict.py)
 - [`dic.rs`](https://github.com/Kapie77/Obscure-Explorer/blob/e9d88293a1a3e3ebe9fcf3a427c359745059d9c9/crates/textures/src/dic.rs)
 - [`xbox.rs`](https://github.com/Kapie77/Obscure-Explorer/blob/e9d88293a1a3e3ebe9fcf3a427c359745059d9c9/crates/textures/src/xbox.rs)
 - [`psp.rs`](https://github.com/Kapie77/Obscure-Explorer/blob/e9d88293a1a3e3ebe9fcf3a427c359745059d9c9/crates/textures/src/psp.rs)

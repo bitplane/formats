@@ -3,7 +3,7 @@ id: espn-nhl-hockey-txtr
 name: "ESPN NHL Hockey texture"
 also_known_as: ["TXTR"]
 kinds: ["raster", "texture"]
-extensions: ["iff"]
+extensions: ["iff", "dat"]
 mime_types: []
 platforms: ["PlayStation 2", "Xbox"]
 developers: []
@@ -30,19 +30,22 @@ The file is a chain of blocks with a name of 4 letters and a length. This isn't 
 
 ## Versions and variants
 
-None recorded.
+- `TXTR`: a block in an `.iff` file, with its size in the header.
+- `.dat`: plain pictures of 128 × 128 pixels. The `.iff` file of the same name has the list of them and starts with `DIRh`.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| [Game Extractor](https://github.com/wattostudios/GameExtractor) | shows all textures of a file |
+| [Game Extractor](https://github.com/wattostudios/GameExtractor) | shows the textures of both kinds |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
 - [Game Extractor, `Viewer_DAT_DAT_IFF_TXTR.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_DAT_DAT_IFF_TXTR.java): the blocks and the texture
+- [Game Extractor, `Plugin_DAT_96.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_DAT_96.java): the list for the `.dat` files
+- [Game Extractor, `Viewer_DAT_96_DATTEX.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_DAT_96_DATTEX.java): their pictures
 
 ## Samples
 
@@ -74,6 +77,8 @@ Numbers have the low byte first. All places are counted from the start of the bl
 
 The palette is in the last 1,024 bytes of the block: 256 colours of red, green, blue and opacity. It is in the order that the PlayStation 2 uses: in each group of 32 colours, colours 8 to 15 and 16 to 23 have changed places. The opacity goes to 128; the reader doubles it.
 
+**Pictures in a `.dat` file.** The `.iff` file starts with `DIRh` and has the same name again at offset 28. At 48 is a description, ended by a zero and filled up to a multiple of 4. Then come 8 bytes for each entry: the place in the `.dat` file and the length. A picture has 25,600 bytes. First come 1,024 bytes of palette, ordered as above and with the same opacity, then 128 × 128 pixels, one byte each. What the 8,192 bytes after them hold isn't known.
+
 ## Open questions and notes
 
 - A search of public code found no other reader.
@@ -81,4 +86,6 @@ The palette is in the last 1,024 bytes of the block: 256 colours of red, green, 
 ## Sources
 
 - Date: no source
+- [Game Extractor, `Plugin_DAT_96.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_DAT_96.java)
+- [Game Extractor, `Viewer_DAT_96_DATTEX.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_DAT_96_DATTEX.java)
 - [Game Extractor, `Viewer_DAT_DAT_IFF_TXTR.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_DAT_DAT_IFF_TXTR.java)
