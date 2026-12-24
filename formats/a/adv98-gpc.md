@@ -62,7 +62,6 @@ None recorded yet.
 
 ## Related formats
 
-- [IDES GPC](../i/ides-gpc.md): the same format under the name that dexvert uses
 - [PC-98 CSR mouse cursors](adv98-csr.md): from the same games; they borrow the colours of a GPC
 
 ## Technical specification
@@ -116,7 +115,6 @@ The rows are not stored from top to bottom. With a step of 2, all even rows come
 
 - The maker of the engine is not known.
 - The colour that is clear isn't marked. SuperSakura's description says that it is usually colour 0.
-- This format has two pages here, this one and [IDES GPC](../i/ides-gpc.md), because it was first found under two names.
 
 ## Sources
 
@@ -124,5 +122,5 @@ The rows are not stored from top to bottom. With a step of 2, all even rows come
 - [lime-juice: `gpc-gpa.md`](https://github.com/FuzionCD/lime-juice/blob/1b862f087e3b9b985f17af3ee744aca2607c72be/doc/gpc-gpa.md)
 - [lime-juice: `gpa_decode.cpp`](https://github.com/FuzionCD/lime-juice/blob/1b862f087e3b9b985f17af3ee744aca2607c72be/src/codec/gpa/gpa_decode.cpp)
 - [gpc2bmp: `README.md`](https://github.com/HolografixFinn/gpc2bmp/blob/99767f01f0f2e8076eaab1fdd976c797cb925322/README.md) (games by FairyTale)
-- [wuimg: `src/lib/pc98.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/pc98.c) (taken over from the page on IDES GPC; not checked again, the site refuses automated readers)
+- [wuimg: `src/lib/pc98.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/pc98.c) (not checked again: the site refuses automated readers)
 - [GARbro: `ImageGPC.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/Legacy/Adv98/ImageGPC.cs)

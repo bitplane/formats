@@ -34,7 +34,7 @@ for f in sorted((ROOT / "formats").glob("*/*.md")):
     if [s for s in SECTIONS if f"\n## {s}\n" not in text]: problems.append(f"{where}: missing section")
     if re.search(r"\{\{|\{%", text): problems.append(f"{where}: {{{{ or {{% would be run as code by the site builder")
     if re.search(r"^(\{\{|\}\}|\|\w[\w ]*=)", text, re.M): problems.append(f"{where}: leftover wiki markup")
-    for link in re.findall(r"\]\((\.\./[^)\s]+\.md)", text):
+    for link in re.findall(r"\]\((?![a-z]+:|/)([^)\s#]+\.md)[)#]", text):
         if not (f.parent / link).exists(): problems.append(f"{where}: broken link {link}")
     pages.append((d, where))
 

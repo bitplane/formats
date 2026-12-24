@@ -1,6 +1,6 @@
 # All formats
 
-2098 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+2097 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -1296,7 +1296,6 @@
 | ~1997 | [GIMP Pattern](formats/g/gimp-pattern.md) | pat | raster | open tool |
 | <=1997 | [Hollywood Monsters pictures](formats/h/hollywood-monsters-graphics.md) |  | raster, game graphics, sprite or bitmap font | open tool |
 | ~1997 | [ICNS](formats/i/icns.md) | icns | icon or cursor | library |
-| ~1997 | [IDES GPC](formats/i/ides-gpc.md) | gpc | raster | open tool |
 | ~1997 | [Ignition PIC](formats/i/ignition-pic.md) | pic | game graphics, sprite or bitmap font | open tool |
 | 1997 | [Interlace Logo Designer](formats/i/interlace-logo-designer.md) | ild | raster | open tool |
 | <=1997 | [JEDMICS C4](formats/j/jedmics-c4.md) | c4 ct4 | raster | closed program only |
