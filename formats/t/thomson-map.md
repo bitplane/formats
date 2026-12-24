@@ -32,7 +32,7 @@ It is a binary file of the computer's disk system: a byte 0, a data length of 2 
 
 | Version | What changed | Source |
 |---|---|---|
-| Plain MAP | made by `SAVEP`; no colours | [article on Thomson picture files](http://web.archive.org/web/20251005163132/http://collection.thomson.free.fr/code/articles/prehisto_bulletin/page.php?XI=0&XJ=13) |
+| Plain MAP | made by `SAVEP`; no colours | [article on Thomson picture files](https://thomson.ghislain.fr/cours-phehisto/bulletin/bulletin-13) |
 | TO-SNAP | 40 bytes at the end: screen mode, border and 16 colours | as above |
 | PPM | 36 bytes at the end: 16 colours and the screen mode | as above |
 | Graffiti | the ending tells the mode: `.map`, `.m16`, `.m04`, `.m02`; the colours are in a text file `.dst`, `.d16`, `.d04`, `.d02` | [retro-image notes](https://github.com/emoon/retro-image/blob/b6fa515f35c55508a1593f64953b8b8807c6d462/docs/research/thomson.md) |
@@ -49,7 +49,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [Les fichiers graphiques Thomson](http://web.archive.org/web/20251005163132/http://collection.thomson.free.fr/code/articles/prehisto_bulletin/page.php?XI=0&XJ=13) (French, archived page): the whole layout, the packing with an unpacker for the 6809, and the two colour blocks
+- [Les fichiers graphiques Thomson](https://thomson.ghislain.fr/cours-phehisto/bulletin/bulletin-13) (French): the whole layout, the packing with an unpacker for the 6809, and the two colour blocks
 - [retro-image: `thomson.md`](https://github.com/emoon/retro-image/blob/b6fa515f35c55508a1593f64953b8b8807c6d462/docs/research/thomson.md): notes on all kinds, with the points that are not certain
 - [GrafX2: `motoformats.c`](https://github.com/miniupnp/grafx2/blob/94b1babf194ad681c9b7ae8e4965bcdbb25ce981/src/motoformats.c) and [`oldies.c`](https://github.com/miniupnp/grafx2/blob/94b1babf194ad681c9b7ae8e4965bcdbb25ce981/src/oldies.c): a second reader and the only writer read here
 
@@ -119,7 +119,7 @@ A colour has 4 bits each: blue in bits 8 to 11, green in bits 4 to 7, red in bit
 ## Sources
 
 - Date: no source
-- [Les fichiers graphiques Thomson](http://web.archive.org/web/20251005163132/http://collection.thomson.free.fr/code/articles/prehisto_bulletin/page.php?XI=0&XJ=13)
+- [Les fichiers graphiques Thomson](https://thomson.ghislain.fr/cours-phehisto/bulletin/bulletin-13)
 - [retro-image: `thomson.md`](https://github.com/emoon/retro-image/blob/b6fa515f35c55508a1593f64953b8b8807c6d462/docs/research/thomson.md)
 - [GrafX2: `motoformats.c`](https://github.com/miniupnp/grafx2/blob/94b1babf194ad681c9b7ae8e4965bcdbb25ce981/src/motoformats.c)
 - [`oldies.c`](https://github.com/miniupnp/grafx2/blob/94b1babf194ad681c9b7ae8e4965bcdbb25ce981/src/oldies.c)

@@ -26,7 +26,7 @@ Pictures from the Windows versions of learning games by The Learning Company, su
 
 ## How to recognise it
 
-The file is an NE program file: `MZ` at the start and `NE` where the number at offset 60 points. The pictures are resources of type FF01h. A single picture has `RUND` at offset 4 of the resource.
+The file is an NE program file: `MZ` at the start and `NE` where the number at offset 60 points. In the DLLs and in `SORTER.RSC` the pictures are resources of type FF01h. The labyrinth and reader files use type numbers of 7900h and up. A single picture has `RUND` at offset 4 of the resource.
 
 ## Versions and variants
 
@@ -102,7 +102,7 @@ The rows are packed one by one:
 
 No width or height was found in the set. The height can be had by counting the row ends. The reader guesses the width.
 
-**Full screens** have a head of 42 bytes, with the width (640) at offset 38 and the height (480) at 40. The packing is the same but without row ends.
+**Full screens** have a head of 42 bytes, with the width (640) at offset 38 and the height (480) at 40. The packing is the same but without row ends, so runs and single pixels go on from one row to the next.
 
 **Palette.** The pictures have none.
 
@@ -115,6 +115,7 @@ Colour 0 is clear.
 
 - In the palettes with two bytes for each value, the notes say that the first byte is 0 and the second counts. The program takes the first and says that both are the same. Nobody has compared this with a file for this page.
 - The notes give the general layout for the other games by the same company, but their authors could not decode the pictures of OutNumbered! that way.
+- In the packing with `FF`, both notes and the script for the sets add 1 to the count. The older C++ code in the same repository doesn't: it repeats the value exactly count times, and once for 0. The notes are followed here.
 - Both descriptions are by the same author. No second reader was found in a short search.
 
 ## Sources

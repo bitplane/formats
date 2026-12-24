@@ -3,7 +3,7 @@ id: laser-scan-iff
 name: "Laser-Scan IFF"
 also_known_as: ["Internal Feature Format", "LSLIFF", "IFF text"]
 kinds: ["vector", "scientific or geospatial"]
-extensions: ["iff"]
+extensions: ["iff", "prim"]
 mime_types: []
 platforms: ["VAX/VMS"]
 developers: ["Laser-Scan"]
@@ -37,6 +37,8 @@ An Amiga file with the same ending begins with `FORM`.
 - **Output level 0 and 1.** At level 0 coordinates stand in `ST` and `ZS`, at level 1 in `CB`, which came in 1988. One file never has both.
 - **Text form.** The program ITOTEXT turned a binary file into text and IFROMTEXT turned it back. New Zealand's land information office LINZ gave out its topographic maps in this form.
 
+- **Plot file.** For printing, the program FPPPRIM turned a map and its [table of symbols](../l/laser-scan-frt.md) into an IFF file with the ending `.PRIM`, which has only straight lines and solid areas. PRIM2RASTER made pixels of it. Its `MH` entry begins with `PRIM` and a version number.
+
 ## What opens it
 
 | Program | What it does |
@@ -51,6 +53,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [IFF User Guide](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_DOC/MAPPING/GUIDE/IFF_USER_GUIDE/IFF_USER_GUIDE.MEM), the maker's description of every entry
 - [IFFLIB reference](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_DOC/MAPPING/REFERENCE/IFFLIB.RNO), the manual of the library for programmers
 - The maker's library itself: [IFFDCL.MAR](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/MAPPING/IFFLIB/SRC/IFFDCL.MAR) (start of the file), [IFFFT.MAR](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/MAPPING/IFFLIB/SRC/IFFFT.MAR), [IFFPVT.SRC](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/MAPPING/IFFLIB/SRC/IFFPVT.SRC) (head of an entry), [IFFPUB.SRC](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/MAPPING/IFFLIB/SRC/IFFPUB.SRC) (entries), [IFFCB.CMN](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/MAPPING/IFFLIB/SRC/IFFCB.CMN) (coordinate block), [IFFPAR.PAR](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/MAPPING/IFFLIB/SRC/IFFPAR.PAR) (junctions)
+- [IFFPRIM](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_DOC/PLOTTING/GUIDE/IFFPRIM.RNO), the maker's description of the plot file
 - [LSLIFF data format and sample](https://docs.topo.linz.govt.nz/data-dictionary/document/lsliff-data-format.pdf), LINZ, one page about the text form with a complete small file
 - [Feature representation](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/iff/Feature_Representation.htm), what FME takes from each entry
 - [LaserScan IFF text](https://catalyst.earth/catalyst-system-files/professional-help/references/gdb_r/gdb3N233.html), the same for PCI's reader
@@ -67,6 +70,8 @@ LAMPS (Laser-Scan Automated Map Production System) for VAX/VMS. Its successor co
 ## Related formats
 
 - [IFF ILBM](../i/ilbm.md) is the picture format of the Amiga with the same ending.
+- [Laser-Scan FRT](../l/laser-scan-frt.md) is the table that tells how each feature code is drawn.
+- [Laser-Scan DTI](../l/laser-scan-dti.md) is the same maker's format for grids of heights and pictures.
 
 ## Technical specification
 
@@ -157,6 +162,8 @@ RO     0.000000
 EF
 ```
 
+**Plot file.** Every feature has a `TH` entry with the thickness of its line in thousandths of a millimetre; 0 is the thinnest line. The first word of `FS` is 100 for a solid area. For a line it is ten times the kind of corner (0 pointed, 1 round, 2 cut off) plus the kind of end (0 straight, 1 round, 2 longer by half the thickness). The third word of `FS` is the number of the colour.
+
 ## Open questions and notes
 
 - FME says "the last two bits" of the process code tell the kind of feature. The guide says the top two bits, and the 16384 in the example fits that.
@@ -172,6 +179,7 @@ EF
 - [IFFPVT.SRC](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/MAPPING/IFFLIB/SRC/IFFPVT.SRC)
 - [IFFPUB.SRC](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/MAPPING/IFFLIB/SRC/IFFPUB.SRC)
 - [IFFCB.CMN](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/MAPPING/IFFLIB/SRC/IFFCB.CMN)
+- [IFFPRIM](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_DOC/PLOTTING/GUIDE/IFFPRIM.RNO)
 - [LSLIFF data format and sample](https://docs.topo.linz.govt.nz/data-dictionary/document/lsliff-data-format.pdf)
 - [Feature representation](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/iff/Feature_Representation.htm)
 - [LaserScan IFF text](https://catalyst.earth/catalyst-system-files/professional-help/references/gdb_r/gdb3N233.html)

@@ -31,7 +31,7 @@ A text file. Each element begins with a line such as `ETYP=LI.STU=1.ENUM=17.EB=3
 ## Versions and variants
 
 - A large export can be split into several files, `name.sqd.001`, `name.sqd.002` and so on.
-- Coordinates can be decimal numbers or hexadecimal numbers that begin with `Z`. PCI's reader only takes the decimal form, which SICAD writes with the option `GVA=T`.
+- Coordinates can be decimal numbers or hexadecimal numbers that begin with `Z`, or both on one line, the hexadecimal one first. The hexadecimal one is there because it loses nothing. PCI's reader only takes the decimal form, which SICAD writes with the option `GVA=T`.
 - Bavaria used the format from 1993 for its digital property map. Its rules fix the layers, line styles and symbols.
 
 ## What opens it
@@ -39,12 +39,14 @@ A text file. Each element begins with a line such as `ETYP=LI.STU=1.ENUM=17.EB=3
 | Program | What it does |
 |---|---|
 | [PCI Geomatica / Catalyst](https://catalyst.earth/catalyst-system-files/professional-help/references/gdb_r/gdb3N278.html) | commercial, reads points, lines, polylines, arcs and circles; symbols and texts become points, areas are skipped |
+| [I2GDB](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/CONVERT/I2GDB/SRC/I2GDB.C) (C, VAX/VMS) | writes it from Laser-Scan's own format |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
 - [Datenaustausch von digitalen Flurkarten](https://www.gesetze-bayern.de/Content/Resource?path=resources%2fBayVwV151542_BayVV2192-F-234-A003.PDF), part 3 of the Bavarian rules for the exchange of map data (1993, German). Chapter 2 describes the format with examples.
+- [SICAD/GDB format description](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_DOC/CONVERT/REFERENCE/GDB_FORMAT.RNO) by Laser-Scan, with the elements that its program I2GDB writes
 - [Siemens SICAD (SQD)](https://catalyst.earth/catalyst-system-files/professional-help/references/gdb_r/gdb3N278.html), which parts PCI's reader understands.
 
 ## Samples
@@ -57,11 +59,11 @@ SICAD, later SICAD/open (Siemens, from 1979). It ran on Unix, Linux and Windows.
 
 ## Related formats
 
-None recorded yet.
+- [Laser-Scan IFF](../l/laser-scan-iff.md) is the format that I2GDB starts from.
 
 ## Technical specification
 
-This follows the Bavarian rules. They describe only the elements that a property map needs.
+This follows the Bavarian rules. They describe only the elements that a property map needs. The second table is from Laser-Scan's description.
 
 **Element.** A head line and then one line for each value. In the printed examples a full stop stands where the text of the rules speaks of blanks:
 
@@ -102,15 +104,31 @@ Angles are in degrees and lengths in metres. In the Bavarian maps, X is the east
 
 **Records.** A `POINTER` line ties an element to a data record. The record stands at the end of the element, begins with a line `SATZTYP` and has one line for each field, with the name on the left.
 
-PCI's page also names `LY` (polyline), `KR` (circle), `SN` (spline) and `TA` (variable text), but not their values.
+**More elements and values,** from Laser-Scan's description:
+
+| Element | Values |
+|---|---|
+| `LY` polyline | `NAM` name; `FLD` the points between the first and the last, x and y on a line each. The first and the last point follow as two `PG`. If they are equal, all points stand in `FLD` |
+| `SN` smooth curve | `ZSP` kind: `FREI` free, `SCHL` closed, `STAN` direction fixed at the start, `STAE` direction fixed at both ends; `XMI`, `YMI`, `XMA`, `YMA` box around it; `LEN` length; `FRE`, not explained; `WAN`, `WEN` angles at the start and the end; `FLD` and `PG` as in `LY` |
+| `KR` circle | `X`, `Y` centre; `R` radius |
+| `PG`, also `LI`, `LY` | `HGEL` height |
+| `PG` | `PKZ` as one letter: `Z` no symbol, `S` small dot, `V` thick dot, `T` circle of 1.15 mm with a dot, `U` circle of 0.4 mm, `W` circle of 0.6 mm (all radius), `X` cross of 5 mm, `Y` triangle of 2 mm |
+| `SY` | `S` is 0 for none, 1 for mirrored about the x axis, 2 about the y axis |
+| `TX` | `N` number of characters; `M` is 0.81 if not given |
+| `FR` | `NDX`, `NDY` distance of the label from its place |
+
+This description also says that an element needs to be written out only once. Where it is used again, its number on one line is enough. I2GDB writes `/00000000` after the number and only decimal coordinates.
+
+PCI's page also names `TA` (variable text), but not its values.
 
 ## Open questions and notes
 
-- The rules call this the interface format of the SICAD-GDB, the data base of SICAD. PCI calls the exported files SQD. That both are the same format is concluded from the equal names of the elements and commands, not from a file.
+- The rules call this the interface format of the SICAD-GDB, the data base of SICAD. PCI calls the exported files SQD. That both are the same format is concluded from the equal names of the elements and commands, not from a file. Laser-Scan calls it the ASCII disc file format of SICAD/GDB.
 - SICAD also has a language for procedures. The editor Vim [colours it](https://github.com/vim/vim/blob/41c2ab31138b282c8bc31e6162e6d088e797ae35/runtime/syntax/sicad.vim). It is something else.
 
 ## Sources
 
+- [SICAD/GDB format description](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_DOC/CONVERT/REFERENCE/GDB_FORMAT.RNO)
 - History: [SICAD/open](https://de.wikipedia.org/wiki/SICAD/open), German Wikipedia
 - [Datenaustausch von digitalen Flurkarten](https://www.gesetze-bayern.de/Content/Resource?path=resources%2fBayVwV151542_BayVV2192-F-234-A003.PDF)
 - [Siemens SICAD (SQD)](https://catalyst.earth/catalyst-system-files/professional-help/references/gdb_r/gdb3N278.html)

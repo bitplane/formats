@@ -58,6 +58,7 @@ None recorded yet.
 ## Related formats
 
 - [ADRG](../a/adrg.md), pictures of maps by the same agency
+- [IHO CEDD format](../i/iho-cedd.md), sea charts in the same frame of blocks and groups
 
 ## Technical specification
 

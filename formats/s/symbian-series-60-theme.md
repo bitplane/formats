@@ -100,7 +100,7 @@ All numbers have the low byte first. Text is UTF-16, and lengths of text count c
 | 8 | moving picture | time between frames (2), way of playing (1: 0 once, 1 in a circle, 2 back and forth, 255 animated SVG), flash (1), count (1). Each frame has a major and minor number (4 + 4), a time, x and y (2 each). Then an attribute block |
 | 12 | text, such as the name of a sound file | length (2) and the text |
 | 16 | picture made by effects | see below |
-| 19 | animation made by effects | layers, shortest time between frames, and lists of effects, values and timing |
+| 19 | animation made by effects | see below |
 
 **Block 7, attributes.** Version 2.
 
@@ -119,14 +119,14 @@ All numbers have the low byte first. Text is UTF-16, and lengths of text count c
 |---|---|
 | 1 | name of the theme: language (2), length (2), text |
 | 2 | name of a picture file: number (4), length (2), text. Number 0 is the MBM file and 1 the MIF file |
-| 3 | class: 0 normal or 1 icons of programs (1), number of blocks (4), blocks |
+| 3 | class: 0 normal or 1 icons of programs (1), number of blocks (4), and the blocks for the pictures. The phone's reader looks for those blocks only here |
 | 9 | the theme changes another one for a language: type (1), number of the other theme (4 + 4) |
-| 10 | background: 0 for the idle screen (1), length (2), name of the MBM file, number of the picture in it |
+| 10 | background, only in themes that aren't scalable: kind (1), length (2), name of the MBM file, number of the picture in it. The compiler writes kinds 0 and 1 for the idle screen and 2 for the pinboard. The phone's reader uses only 0 |
 | 11 | when and by whom it was made: time (4 + 4, higher half first, in steps of 100 ns), version of the compiler (4), 0 (4), author, copyright, release of the system (1 + 1), name of the tool. Each text has its length (2) in front |
-| 13 | only for release 2.6: 1, 1, number of blocks (4), blocks |
+| 13 | only for release 2.6: the bytes 2 and 6, number of blocks (4), blocks |
 | 14 | the phone it was made for, as text |
 | 15 | only for some languages: 1 = left to right or 2 = right to left (2), language (2), number of blocks (4), blocks |
-| 18 | only for one release: major and minor (1 + 1), reserved (8), number of blocks (4), blocks |
+| 18 | for one release and all later ones: major and minor (1 + 1), reserved (8), number of blocks (4), blocks |
 
 **Pictures made by effects.** Block 16 has the picture's own number, a second number it can refer to, the input and output layer, and a count at offset 32. From offset 34 on follow blocks of type 17, one for each effect. An effect has the number of its plug-in (4), two inputs and an output (a layer and a mode each), a count (2) and the parameters from offset 20 on. A parameter has:
 
@@ -136,7 +136,22 @@ All numbers have the low byte first. Text is UTF-16, and lengths of text count c
 | 1 | reserved |
 | 1 | kind: 0 number, 1 text or data, 2 picture, 3 name of a changing value |
 | 2 | length of the name |
-| | the name and the value. For a picture the value is the number of the picture, of the mask and of the file (4 each) |
+| | the name and the value. A number or the name of a changing value takes 4 bytes. Text or data has a count (2) in front and 2 bytes for each unit. For a picture the value is the number of the picture, of the mask and of the file (4 each) |
+
+The length of a parameter counts from its own first byte.
+
+**Animations.** Block 19 has these parts after the picture's number:
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 16 | 1 | 1 = changes slowly from one look to another |
+| 17 | 7 | reserved |
+| 24 | 4 | input layer and its mode, output layer and its mode |
+| 28 | 4 | shortest time between two frames |
+| 32 | 2 | number of effects that are done once, before the animation |
+| 34 | | those effects, then four lists. Each has its count (2) in front: effects for every frame, changing values, timing, values that depend on the size |
+
+The effects are blocks of type 17. The other three lists hold blocks of type 20, with two numbers at 8 and 12 (4 each), a count of parameters at 16 (2) and the parameters from 18 on.
 
 **Text source.** One command on a line, for example `SKINTYPE`, `PID`, `NAME`, `AUTHOR`, `BITMAP`, `COLORTABLE`, `FRAME`, `BMPANIM`, `APPICON`, `SCALABLEITEM`, `ANIMATION` and `RESTRICTION`. The compiler takes ASCII and UTF-16. It writes the `.skn` file, a list for the program that makes the MBM or MIF file, and the description of the installer package.
 
@@ -146,6 +161,7 @@ In the package of release 3 and later the pictures go to `\resource\skins\<numbe
 
 - The compiler and the phone's reader use the same header file for the offsets, so their agreement says little about older or damaged files.
 - The phone reads the picture number of a background as one byte, the compiler writes four.
+- The phone counts the picture files of several themes on from each other: it adds the number of files that it has already loaded to the file number in the theme.
 - What the picture numbers mean is a long list in the system's source. It is not copied here.
 - No program for the PC that shows such a theme was found. The search was short.
 
