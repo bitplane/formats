@@ -75,6 +75,7 @@ Minecraft
 ## Related formats
 
 - [Minecraft 3DS texture (3DST)](../m/minecraft-3ds-3dst.md): textures of the game on the Nintendo 3DS
+- [Minecraft world](../m/minecraft-world.md): the blocks of the world
 
 ## Technical specification
 

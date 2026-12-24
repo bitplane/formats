@@ -74,6 +74,7 @@ None recorded yet.
 - [ONI GR2 picture](../o/oni-gr2.md) has the same ending and is something else.
 - [COLLADA](../c/collada.md) is what the files are often converted to.
 - [Ragnarok Online model (RSM)](../r/ragnarok-rsm.md) is the usual model of Ragnarok Online.
+- [Granny 1 model](../g/granny-grn.md): the older format of the same family
 
 ## Technical specification
 

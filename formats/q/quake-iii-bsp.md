@@ -64,6 +64,7 @@ None recorded yet.
 - [Quake II map (BSP 38)](../q/quake-ii-bsp.md): the layout before it
 - [Quake III MD3](../q/quake-3-md3.md): the models of the same game
 - [Return to Castle Wolfenstein MDC](../r/return-to-castle-wolfenstein-mdc.md)
+- [Quake MAP](../q/quake-map.md): the text file that a level is compiled from
 
 ## Technical specification
 

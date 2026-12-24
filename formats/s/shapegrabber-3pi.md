@@ -1,0 +1,84 @@
+---
+id: shapegrabber-3pi
+name: "ShapeGrabber 3PI points"
+also_known_as: ["3PI"]
+kinds: ["3D model or scene", "scientific or geospatial"]
+extensions: ["3pi"]
+mime_types: []
+platforms: []
+developers: ["ShapeGrabber"]
+first_released: ""
+date_basis: "no source"
+registry_ids:
+  just_solve: ""
+  pronom: []
+  wikidata: []
+  loc: []
+  dexvert: []
+opened_by: "closed program only"
+status: researched
+needs: ["date", "samples", "original software"]
+---
+
+# ShapeGrabber 3PI points
+
+Points measured by the laser scanners of ShapeGrabber, as plain text. The points are measured in profiles, one after the other, and each point carries its number within its profile.
+
+## How to recognise it
+
+By the ending and by lines with five numbers. No mark at the start is given in the sources we opened.
+
+## Versions and variants
+
+None recorded.
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| Cyclone 3DR (Leica Geosystems) | reads the points, with an option for files that come with a transformation |
+| PolyTrans, NuGraf (Okino) | read the points |
+
+Because the file is text, most programs for point clouds that let the user choose the columns should also be able to read it. This was not tested.
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+## Documentation
+
+- [Leica Geosystems: import into Cyclone 3DR](https://rcdocs.leica-geosystems.com/cyclone-3dr/2026.1/ImportC): the five values
+- [Okino: 3D points file import](https://okino.com/conv/imp_point_files.htm): names it the native format of ShapeGrabber's software
+
+## Samples
+
+None recorded yet.
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+None known.
+
+## Technical specification
+
+Text. Each point has five values:
+
+| Value | Meaning |
+|---|---|
+| x, y, z | position |
+| i | strength of the light that came back: low for dark, high for bright surfaces. Usual values are 1200 to 14000. |
+| n | number of the point within its profile. Cyclone 3DR ignores it. |
+
+What stands between the values, whether the numbering starts at 0 or 1, the unit of the positions, and how a transformation is written in the files that have one, is not said.
+
+## Open questions and notes
+
+- Both sources describe programs that read the format. A description by ShapeGrabber was not found.
+- Since n counts within a profile, a new profile should begin where n becomes smaller. That is our conclusion; no source says it.
+
+## Sources
+
+- Date: no source
+- [Leica Geosystems: import into Cyclone 3DR](https://rcdocs.leica-geosystems.com/cyclone-3dr/2026.1/ImportC)
+- [Okino: 3D points file import](https://okino.com/conv/imp_point_files.htm)

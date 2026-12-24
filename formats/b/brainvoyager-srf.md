@@ -60,6 +60,7 @@ None recorded yet.
 
 - [BrainVoyager volume (VMR and V16)](../b/brainvoyager-vmr.md): the volume of the same program
 - [FreeSurfer surface, curvature and paint files](../f/freesurfer-surface.md), [GIFTI surface](../g/gifti.md): other brain surfaces
+- [SURFMODL surface](../s/surfmodl-srf.md): another format with the ending srf
 
 ## Technical specification
 

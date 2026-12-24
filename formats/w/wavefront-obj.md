@@ -62,7 +62,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [X3D viewer object](../x/x3d-viewer-obj.md): another format with the ending obj
 
 ## Technical specification
 

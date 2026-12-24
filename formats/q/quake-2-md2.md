@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [Quake PAK](../q/quake-pak.md): the archive that holds the models
 
 ## Technical specification
 

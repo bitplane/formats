@@ -37,6 +37,8 @@ Programs may pad the line with blanks. It has at most 80 characters.
 
 Coin knows the versions 1.0, 2.0, 2.1, 2.4 and 2.5, each as text and binary. It also opens files packed with gzip.
 
+VOIV, "VoxelGeo OpenInventor", is a reduced kind of the text form for the program VoxelGeo. It has only simple shapes, no tables of values and no real groups, but texts can be written into the scene. Its files usually end in iv too. This comes from the description of [FME's writer for it](https://docs.safe.com/fme/2019.1/html/FME_Desktop_Documentation/FME_ReadersWriters/voiv/voiv.htm), which was still a preview in 2019.
+
 ## What opens it
 
 | Program | What it does |
@@ -107,6 +109,7 @@ The value of a list starts with the number of its items.
 ## Sources
 
 - Date: no source
+- [Safe Software: VOIV (VoxelGeo OpenInventor) writer](https://docs.safe.com/fme/2019.1/html/FME_Desktop_Documentation/FME_ReadersWriters/voiv/voiv.htm)
 - [How to write an IRIS Inventor file translator, release 1.0, by Silicon Graphics](https://paulbourke.net/dataformats/inventor/)
 - [Coin's list of headers](https://github.com/coin3d/coin/blob/4aed145f7c3b1b5d1b39fb625695b53e3dfa9720/src/misc/SoDB.cpp)
 - [Coin's reader for nodes](https://github.com/coin3d/coin/blob/4aed145f7c3b1b5d1b39fb625695b53e3dfa9720/src/misc/SoBase.cpp)

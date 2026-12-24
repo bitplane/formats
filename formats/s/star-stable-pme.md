@@ -30,13 +30,14 @@ There is no mark. The file begins with the numbers 19 and 14, 4 bytes each, low 
 
 ## Versions and variants
 
-None recorded.
+Starshine Legacy games also have models with the ending pme. 3D Object Converter got two separate readers in version 10.403 (August 2023): one for Starshine Legacy, one for files of Star Stable Online from before 2016. Whether the layouts of the two agree with each other, or with the description below, is not known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | Game Extractor | shows the meshes |
+| 3D Object Converter (closed) | reads Starshine Legacy files and Star Stable Online files from before 2016 |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -54,7 +55,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [Star Stable Online PTE textures](../s/star-stable-pte.md): the pictures for these models
 
 ## Technical specification
 
@@ -85,4 +86,5 @@ Numbers have the low byte first. A text has its length in front (4 bytes).
 
 ## Sources
 
+- [XeNTaX forum: Starshine Legacy PME, new readers in 3D Object Converter](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Starshine%20Legacy%20.PME%20load%20module%20released_27125.md)
 - [Viewer_CSA_PME.java](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_CSA_PME.java)

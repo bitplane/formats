@@ -61,6 +61,7 @@ None recorded yet.
 - [MD2 model (Quake II)](../q/quake-2-md2.md): the format of the next game
 - [3D GameStudio MDL](../0-9/3d-gamestudio-mdl.md): grew out of this one
 - [Quake sprite (SPR / SP2)](../q/quake-sprite.md): the flat pictures of the same game
+- [Quake PAK](../q/quake-pak.md): the archive that holds the models
 
 ## Technical specification
 

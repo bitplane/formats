@@ -68,6 +68,7 @@ None recorded yet.
 
 - [Geomview OOGL file](../g/geomview-oogl.md): the family that this format is part of
 - [DEC Object File Format (OFF)](../d/dec-object-file-format.md): the older format with the same name
+- [Edgebreaker OVTable](../e/edgebreaker-ovtable.md): another plain list of corners and triangles
 
 ## Technical specification
 

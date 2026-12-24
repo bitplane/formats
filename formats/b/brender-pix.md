@@ -74,6 +74,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Related formats
 
 None found yet.
+- [BRender model, material and actor files](../b/brender-dat.md): the 3D side of the same library
 
 ## Technical specification
 

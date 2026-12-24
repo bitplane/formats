@@ -68,6 +68,8 @@ None recorded yet.
 
 - [Point Cloud Data (PCD)](../p/point-cloud-data-pcd.md): the point clouds of PCL
 - [DTED](../d/dted.md): heights on a grid
+- [TerraScan binary](../t/terrascan-binary.md): another format for laser-scanned points
+- [RIEGL laser scan database](../r/riegl-rdb.md): the point clouds of one maker of scanners
 
 ## Technical specification
 

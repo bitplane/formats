@@ -66,6 +66,7 @@ None recorded yet.
 
 - [3D Systems SLC](../0-9/3d-systems-slc.md): slices for the same machines
 - [STL (ZX Spectrum)](../s/stl-zx-spectrum.md): an unrelated format with the same ending
+- [ViewSTL scene](../v/viewstl-scene.md): a scene with several STL models
 
 ## Technical specification
 

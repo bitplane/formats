@@ -56,7 +56,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [Google O3D scene](../g/google-o3d.md): another format with O3D in its name
 
 ## Technical specification
 

@@ -69,6 +69,7 @@ None recorded yet.
 ## Related formats
 
 - [Quake and Half-Life map (BSP 29 and 30)](../q/quake-bsp.md): the compiled form of the map
+- [Worldcraft RMF](../w/worldcraft-rmf.md): the map file of an older editor for the same games
 
 ## Technical specification
 

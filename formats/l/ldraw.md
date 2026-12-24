@@ -61,6 +61,7 @@ None recorded yet.
 ## Related formats
 
 - [Mecabricks model (ZMBX)](../m/mecabricks-zmbx.md): another format for building bricks
+- [BrickLink Studio model](../b/bricklink-studio-io.md): a ZIP archive with an LDraw model in it
 
 ## Technical specification
 

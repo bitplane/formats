@@ -66,6 +66,8 @@ None recorded yet.
 - [Quake II map (BSP 38)](../q/quake-ii-bsp.md), [Quake III Arena map (BSP 46 and 47)](../q/quake-iii-bsp.md): later layouts
 - [Half-Life / Quake WAD texture (MIP)](../h/half-life-quake-wad-texture.md): the same texture structure in a WAD file
 - [Quake MDL](../q/quake-mdl.md): the models of Quake
+- [Quake MAP](../q/quake-map.md): the text file that a level is compiled from
+- [Quake PAK](../q/quake-pak.md): the archive that holds the levels
 
 ## Technical specification
 

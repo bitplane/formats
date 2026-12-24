@@ -57,7 +57,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Worldcraft RMF](../w/worldcraft-rmf.md): another format with the ending rmf
 
 ## Technical specification
 

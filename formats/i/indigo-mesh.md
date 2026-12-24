@@ -60,7 +60,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [Indigo scene](../i/indigo-scene-igs.md): the scene that names the meshes
 
 ## Technical specification
 
