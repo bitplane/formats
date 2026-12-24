@@ -58,7 +58,7 @@ None found.
 
 ## Technical specification
 
-No description was found. This was worked out from 26 samples, dated 1996 to 2005. In all of them the length and the sum of every section fit. The walls and the doors and windows were read; the other sections only in part. The program was not run or taken apart.
+No description was found. This was worked out from 26 samples, dated 1996 to 2005, and 16 test drawings made in ArCon+ 5.04 with known sizes. In all 42 the sums fit, every storey was read to its last byte (102 storeys), and all 1,244 doors and windows lie on a wall. The settings of stairs, roofs and dormers agree with the numbers typed for the test drawings. They come from version 5.04 and older versions differ. The program wasn't taken apart.
 
 Numbers are little-endian. Lengths are in metres as f32. Settings of windows, stairs and roofs are f64 in centimetres and degrees.
 
@@ -69,9 +69,9 @@ Numbers are little-endian. Lengths are in metres as f32. Settings of windows, st
 | 18 | u16 | 1 |
 | 20 | u32 | length of the file |
 | 24 | u32 | not known |
-| 28 | u32 | number of places in the table |
-| 32 | u32 | not known |
-| 36 | | the table, 16 bytes for each place |
+| 28 | u32 | number of places in the table, without the last four |
+| 32 | u32 | the sum of all bytes of the table |
+| 36 | | the table, 16 bytes for each place. Four more places follow the number at 28 |
 
 | In a place | Type | Meaning |
 |---|---|---|
@@ -81,33 +81,55 @@ Numbers are little-endian. Lengths are in metres as f32. Settings of windows, st
 | 8 | u32 | length |
 | 12 | u32 | the sum of all bytes of the section |
 
-Some parts of the file aren't in the table. The storeys with their walls are the most important of them, and they stand in the first long gap after the section of kind 2. Further buildings have theirs in later gaps.
+Kind 4 lists the storeys of one building, so there is one for each building: u32 number of storeys, then for each one u32 its index from 0, u32 offset, u32 length and u32 the sum of its bytes. The storeys follow right after the list. They have no place in the table.
 
 | Kind | Content |
 |---|---|
 | 3 | placed 3D objects, with the names of their `.aco` files |
-| 6 | drawn lines |
+| 4 | list of storeys |
+| 6 | guidelines |
+| 8 | dimensions, without the figure |
+| 9 | texts |
 | 10 | names of the texture pictures |
 | 16 | stairs |
 | 17 | roofs |
+| 18, 19 | supports, chimneys |
 | 20 | doors and windows |
+| 22, 23 | cutouts in ceilings, in walls |
+| 25 | skylights |
+| 26, 28, 29 | names of rooms, buildings, apartments |
+| 32 | plot and high points |
+| 36 | sections |
+| 40 | beams |
 | 41 | dormers |
+| 46 | windows of dormers |
+| 53 | blocks |
+
+Kinds 8, 9, 18, 19, 22 to 29, 32, 36, 40, 46 and 53 were named from one or two objects each in the test drawings.
 
 Most sections begin with a head of 12 bytes: u32 12, u32 0, u32 number of records. A section of 12 bytes is empty. Each record starts with its own length, which counts itself.
 
 ### Storeys and walls
 
-These records follow each other:
+A storey holds these records in order:
 
-1. a storey, 624, 692, 696 or 700 bytes
-2. a head with the number of walls, 12 bytes and in later files 20 or 24
-3. the walls, 107, 147 or 159 bytes, each followed by its sides, 193, 209, 241 or 245 bytes. A wall has two sides, or more where another wall meets it
+1. the storey, 525, 619, 624, 692, 696 or 700 bytes
+2. the head of the walls: u32 its own length, u32 0, u32 number of walls. A head of 20 bytes goes on with u32 length of all walls and u32 length of the virtual walls. One of 24 bytes has also u32 length of a last part
+3. the walls, 103, 107, 147, 159 or 210 bytes, each followed by its sides, 189 to 271 bytes
+4. the virtual walls, which divide rooms and have no body: u32 12, u32 length of this part, u32 number. Each has 68 bytes, with 68 at 0, its whole length at 4 and the two ends at 12, and then a wall and sides as above
+5. the last part, 154 bytes in the five storeys that have it. It holds a font
+
+A wall that stands alone has four sides, as its ends count. Between two other walls it has two. A round wall is saved as straight pieces, and nothing was found that says it was round.
 
 | In a storey | Type | Meaning |
 |---|---|---|
+| 9 | u8 | number of the storey, which other records name. It isn't the order: here 1 is the ground floor, 2 the first floor and 3 the cellar |
 | 10 | f32 | height of the floor's lower face, counted from the ground |
 | 14 | f32 | the same for the storey above |
-| 18 | f32 | thickness of the floor |
+| 18 | f32 | thickness of the layers on top of the slab |
+| 22 | f32 | thickness of the ceiling |
+| 26 | f32 | depth of a suspended ceiling |
+| 30 | f32 | from the floor's lower face up to the walking height |
 | 34 | f32 | height of the storey |
 | 424 | text | name, such as `Ground floor`. Old English files have `Er` in front, as in `ErGround story` |
 
@@ -116,27 +138,77 @@ These records follow each other:
 | 8 | 4 × f32 | the two ends of its middle line, x and y |
 | 32 | f32 | thickness |
 
-A side has its two end points, the numbers of the corners and its own surface: a colour and a texture.
+A wall has no height of its own, only that of its storey. A side has its two end points, the numbers of the corners and its own surface: a colour and a texture.
 
 ### Doors and windows
 
-Each has a head of 12 bytes, u32 12, 0 and a number that is 3 for windows and 2 for doors. Then:
+Each has a head of 12 bytes, u32 12, 0 and a number that is 3 for windows and 2 for doors. A door's record follows at once. A window has 28 more bytes before its record. The names of library shapes stand after the record. Lengths vary with the version, but in all files the place is the **middle** of the opening, on the middle line of the wall.
 
-- **Window, old:** a record of 122 bytes at 28 after the head. In it x and y are at 8, width, height and height above the floor as f32 at 44, and the name of an `.aco` file at 60 with its length before it
-- **Window, new:** the record is much longer, has the text `Fenster-V00.99` and the settings of the window as f64
-- **Door:** a record with x and y at 12
+| In a door | Type | Meaning |
+|---|---|---|
+| 0 | u32 | length: 86, 90, 142, 394 or 470 |
+| 12 | 2 × f32 | x and y |
 
-The place is a point on the middle line of the wall. The number of records fits the head in 24 of the 26 files. In the 14 files with both walls and openings, 1,166 of 1,198 points lie on a wall that was read, all of them in the older files. The others are probably on walls that the reader missed in the newest layout.
+In a record of 394 bytes there is also the number of the storey at 8, width and height as f32 at 72, and the height above the floor as f32 at 142.
 
-### Roofs and stairs
+| In a window | Type | Meaning |
+|---|---|---|
+| 0 | u32 | length, from 122 to 2,237 |
+| 4 | u32 | number of the storey |
+| 8 | 2 × f32 | x and y |
 
-A roof is an outline, the text `Dach-V05.00` or another version, and a long list of settings, probably with a slope for each side of the outline: values such as 50, 38 and 90 degrees come back at even distances. Finished faces aren't in that section. Stairs are an outline with settings such as width and height.
+In a window with a library shape, a record of about 481 bytes has width, height and height above the floor as f32 at 56, and the name of the `.aco` file at 72 with its length before it. In the oldest record, 122 bytes, the three sizes are at 44 and the name at 60. A window from the window designer has the text `Fenster-V00.99` and its settings as f64. One project can have both kinds.
+
+The height above the floor counts from the walking height. The program's own window counts from the lower face of the floor, so it shows more, by the value at 30 of the storey.
+
+### Stairs
+
+The records have u32 161 at 0, the storey at 8, number of points at 12, length of the outline at 16, the kind at 24 and the outline as f32 at 28. The settings follow. Offsets here count from the end of the outline, and all are f64 in centimetres or degrees.
+
+| Kind | Height | Width | Steps | Tread | Others |
+|---|---|---|---|---|---|
+| 0, 1 straight, wood or concrete | 325 | 373 | 381 | 389 | length 333, rise 405 |
+| 2 L with landing | 325 | 389 | 397 and 405 | 413 | |
+| 4 U with landing | 325 | 389 | 397 and 405 | 413 | landing 453 |
+| 6 L with winding steps | 333 | 389 | 405 | 413 | lengths 341 and 349, rise 461 |
+| 8 curved | 333 | 373 | 389 | 397 | radius 413, angle 421 |
+| 12 spiral | 333 | 405 | 413 | 421 | angle 341, start angle 349, rise 437, newel 533 |
+| 13 ramp | 437 | 365 | | | depth 341, covering 349, length 357 |
+
+This rests on one stair of each kind.
+
+### Roofs and dormers
+
+A roof has an outline as f32, and right after it the text `Dach-V05.00` with the settings. Older files have `Dach-V01.00` or `Dach-V02.00`, and their settings weren't compared. The kind is a u32 72 bytes before the outline: 0 gable, 1 pent, 2 hipped, 3 part-hipped, 4 mansard gable, 5 mansard hipped, 6 barrel, 7 free outline.
+
+| From the text | Type | Meaning |
+|---|---|---|
+| 756 | 12 × f64 | overhang, pitch and height at the wall, for the two sides and the two ends. A mansard or barrel roof has its upper slope in place of the second side. All 0 for a free outline |
+| 1236 | | the sides of the outline, 208 bytes each, and 152 more for each further slope |
+
+In a side, the overhang is an f64 at 0, the start corner 2 × f64 at 16 and the pitch an f64 at 104. A pitch of 90 is a gable end.
+
+A dormer has the storey at 8, its front line as 4 × f32 at 28 and the text `GAUBEN-V01.00`. From the text on:
+
+| Offset | Type | Meaning |
+|---|---|---|
+| 14 | u32 | 1 flat, 2 pitched, 3 triangular, 4 trapezium, 5 hipped, 6 barrel, 7 bat, 8 terrace |
+| 166 | f64 | pitch |
+| 174 | f64 | height |
+| 190, 206 | f64 | overhang at the front, thickness of the walls |
+| 310 | f64 | width |
+| 326, 342, 358 | 2 × f64 | for the two sides: overhang, pitch, height of the eaves |
+| 382, 390 | f64 | height of the arch, width of the wings |
+| 526 | 3 × f64 | window: width, height, height above the floor |
+
+**The finished faces of a roof aren't in the file.** The test drawing with eight roofs has no room for them outside the settings, and the height of a ridge isn't in it as a number. A reader has to work them out from the outline, pitch and overhang. Stairs and dormers were found only as settings too.
 
 ## Open questions and notes
 
-- The meaning of most settings of roofs, stairs and windows
-- The head before the walls in later files, and round walls
-- Sections 1, 2, 4, 9 and 11 to 57
+- The other settings of roofs, stairs and dormers, and the settings of designed windows
+- Settings in versions before 5.04
+- u32 at 24, which grows with the drawing
+- Sections 1, 2, 11, 12, 24, 30, 31, 35, 43, 44, 54, 55 and 56
 
 ## Sources
 

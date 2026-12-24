@@ -54,7 +54,7 @@ None known.
 
 ## Technical specification
 
-No description was found. This was worked out from the samples. All 21 solids and 18 drawings were read to the last byte, and eight drawings were drawn and look right. The direction stored with each face agrees with its corners in 3,189 faces of 3,190. The program was not run or taken apart.
+No description was found. This was worked out from the samples. All 21 solids and 18 drawings were read to the last byte, and eight drawings were drawn and look right. The direction stored with each face agrees with its corners in 3,189 faces of 3,190; another 40 faces have no area and were left out. The program was not run or taken apart.
 
 Numbers have the high byte first. Coordinates are 80-bit floats of 10 bytes, with sign and exponent in 2 bytes and then 8 bytes with the leading 1 written out.
 
