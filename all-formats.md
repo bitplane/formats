@@ -511,7 +511,7 @@
 | <=1990 | [Dangerous Dave in Copyright Infringement graphics (EGAPICS.DD2)](formats/d/dangerous-dave-egapics.md) | dd2 | raster, game graphics, sprite or bitmap font | nothing found |
 | ~1990 | [DCTV (Digital Creations)](formats/d/dctv-digital-creations.md) | dct dctv | raster | open tool |
 | <=1990 | [DCX](formats/d/dcx.md) | dcx | raster | library |
-| ~1990 | [DESI-III drawing](formats/d/desi-iii-drawing.md) | din bin | vector | nothing found |
+| ~1990 | [DESI-III drawing](formats/d/desi-iii-drawing.md) | din bin asc | vector | nothing found |
 | ~1990 | [DesignWorks drawing](formats/d/designworks-drawing.md) |  | vector | open tool |
 | ~1990 | [Digi Paint](formats/d/digi-paint.md) | ap3 apv dgi dgp ilc esc pzm | raster | open tool |
 | ~1990 | [Digital F/X TDIM](formats/d/digital-f-x-tdim.md) | tdim | raster | PNGCrushCS only |
