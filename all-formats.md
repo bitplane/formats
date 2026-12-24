@@ -1,6 +1,6 @@
 # All formats
 
-3413 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+3414 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -2625,6 +2625,7 @@
 |  | [BlueGale ZBM](formats/b/bluegale-zbm.md) | zbm | raster | open tool |
 |  | [BMP with other first letters](formats/m/mb-bitmap.md) | bmp gra xxx | raster | open tool |
 |  | [BMX picture (Travia 2)](formats/t/travia-2-bmx.md) | bmx | texture | open tool |
+|  | [BobCAD-CAM drawing](formats/b/bobcad-cam-drawing.md) | cad | vector, 3D model or scene | closed program only |
 |  | [BOLT library and RTF animation](formats/b/bolt-engine-graphics.md) | blt rtf | catalogue or container, raster, animation, game graphics, sprite or bitmap font | open tool |
 |  | [Broken Sword 2 VIM picture](formats/b/broken-sword-2-vim.md) | vim | raster, game graphics, sprite or bitmap font | open tool |
 |  | [Broken Sword 5 SDW shadow](formats/b/broken-sword-5-sdw.md) | sdw | raster, game graphics, sprite or bitmap font | open tool |
