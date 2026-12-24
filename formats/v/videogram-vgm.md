@@ -15,14 +15,14 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "none known"
+opened_by: "PNGCrushCS only"
 status: researched
 needs: ["date", "samples", "original software"]
 ---
 
 # VideoGram (VGM, VG2)
 
-A video format for short clips on the web and in mail. Two forms of the file are known. The packing of the pictures isn't described here, only how the parts are found.
+A video format for short clips on the web and in mail. Two forms of the file are known. This page describes how the parts are found, and the packing of the pictures only in outline.
 
 ## How to recognise it
 
@@ -46,6 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - PNGCrushCS, [notes on VGM](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Video/Formats/Vgm/SPEC.md): description of both forms, made from the maker's own players
+- MultimediaWiki, [VGM Video](https://wiki.multimedia.cx/index.php?title=VGM_Video): the packings of the pictures
 
 ## Samples
 
@@ -117,12 +118,26 @@ The own head has 8 bytes first. Then come width (2) and height (2) for pictures,
 | 2 or 4 | only for pictures: another number, 0 in all known files |
 | | data |
 
+### Packings of the pictures
+
+All use blocks of 8 × 8 pixels and a cosine transform. From Domen on, blocks can also be moved over from the picture before.
+
+| Packing | How it works |
+| --- | --- |
+| VT | the oldest: codes for the kind of block, then blocks or plain differences |
+| Domen | fixed code tables. Marks for blocks are stored as lengths of runs of equal bits |
+| V2K | arithmetic coding with a fixed model for each kind of value |
+| V2K-II | arithmetic coding, where the neighbours choose the model, or code tables. Whole pictures can use wavelets instead |
+| XVD | the last: cosine transform only, with binary or arithmetic coding |
+
+The wiki gives the order of the fields of a picture for all but VT. It gives no code tables.
+
 ## Open questions and notes
 
-- This rests on one description. No search for a second one was made.
-- The packings of the pictures are secret. No reader for them was found in the sources used here.
+- The outer layer rests on one description, the packings on another. No reader for the pictures was found in repositories or with a web search.
 
 ## Sources
 
 - Date: no source
 - [notes on VGM](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Video/Formats/Vgm/SPEC.md)
+- [VGM Video](https://wiki.multimedia.cx/index.php?title=VGM_Video)

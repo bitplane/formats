@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "none known"
+opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "software that opens it"]
+needs: ["date", "samples"]
 ---
 
 # Daggerfall palettes (PAL, COL)
@@ -33,15 +33,20 @@ Only the length: 768 or 776 bytes.
 | Length | Kind |
 | --- | --- |
 | 768 | only the colours |
-| 776 | 8 bytes in front of the colours |
+| 776 | 8 bytes in front of the colours. This is the palette file of the paint program Autodesk Animator Pro |
 
 ## What opens it
 
-None known. Daggerfall Unity, a new program for the game, uses them.
+| Program | What it does |
+|---|---|
+| [Daggerfall Unity](https://github.com/Interkarma/daggerfall-unity) (C#) | a new program for the game, reads both lengths to draw the pictures |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
 - Daggerfall Unity, [DFPalette.cs](https://github.com/Interkarma/daggerfall-unity/blob/509126a07fef1810df23238afc29442627b01064/Assets/Scripts/API/DFPalette.cs): code of a reader
+- openscrolls, [COL files](https://github.com/tamentis/openscrolls/blob/d26036e7947982d39c5143cc5096f15c45adea55/doc/andux/col.html), a description by Andux
 
 ## Samples
 
@@ -58,16 +63,16 @@ None known. Daggerfall Unity, a new program for the game, uses them.
 
 ## Technical specification
 
-- With a length of 776 the colours begin at 8, otherwise at 0. The reader skips the 8 bytes.
+- With a length of 776 the colours begin at 8, otherwise at 0. The 8 bytes are the length of the file (4), the number 0xB123 (2) and a version (2), which is 0, all with the low byte first.
 - 256 colours follow, 3 bytes each: red, green, blue, 0 to 255.
 - In the file `MAP.PAL` the values go only to 63. They are multiplied by 4.
 
 ## Open questions and notes
 
-- The reader doesn't tell what the first 8 bytes are. In [Redguard palette (COL)](../r/redguard-col.md) they are the length of the file and a signature.
-- This rests on one reader. No search for a second one was made.
+- The head is from the description by Andux; the reader skips it. In the colours both agree. `MAP.PAL` is only in the reader.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/The_Elder_Scrolls_II:_Daggerfall>
+- [COL files](https://github.com/tamentis/openscrolls/blob/d26036e7947982d39c5143cc5096f15c45adea55/doc/andux/col.html)
 - [DFPalette.cs](https://github.com/Interkarma/daggerfall-unity/blob/509126a07fef1810df23238afc29442627b01064/Assets/Scripts/API/DFPalette.cs)

@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "none known"
+opened_by: "nothing found"
 status: researched
 needs: ["date", "platform", "software that opens it", "reverse engineering"]
 ---
@@ -35,11 +35,12 @@ Films without sound on the disc of Space Adventure, a program for children. Only
 
 ## What opens it
 
-None known.
+Nothing found besides the program itself.
 
 ## Documentation
 
 - MultimediaWiki, [Space Adventure MOV](https://wiki.multimedia.cx/index.php?title=Space_Adventure_MOV): description of the head
+- Breaking Eggs And Making Omelettes, [Space Adventure CD-ROM](https://multimedia.cx/eggs/?p=3586)
 
 ## Samples
 
@@ -72,9 +73,10 @@ Numbers have the low byte first.
 
 ## Open questions and notes
 
-- The sound is probably in separate files: the disc has sound files (Creative Voice) with similar names.
-- This rests on one description. na_game_tool reads the later films only.
+- The sound is in separate files: a folder of the disc has sound files (Creative Voice) named like the films.
+- This rests on one description. na_game_tool reads the later films only, and no other reader was found in repositories or with a web search.
 
 ## Sources
 
 - [Space Adventure MOV](https://wiki.multimedia.cx/index.php?title=Space_Adventure_MOV)
+- [Space Adventure CD-ROM](https://multimedia.cx/eggs/?p=3586)

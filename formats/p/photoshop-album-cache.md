@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "none known"
+opened_by: "nothing found"
 status: researched
 needs: ["date", "samples", "reverse engineering", "software that opens it"]
 ---
@@ -34,7 +34,7 @@ The name `tn.4.cache`, in a folder beside the catalogue (`My Catalog.psa`). No s
 
 ## What opens it
 
-None known. Programs that search a file for JPEG pictures can take them out.
+Nothing found. Programs that search a file for JPEG pictures can take them out.
 
 ## Documentation
 
@@ -64,7 +64,7 @@ None known. Programs that search a file for JPEG pictures can take them out.
 ## Open questions and notes
 
 - How an entry of the catalogue points to its preview isn't known.
-- This rests on one description. No search for a reader was made.
+- This rests on one description. No reader was found in repositories or with a web search.
 
 ## Sources
 

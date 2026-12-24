@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "none known"
+opened_by: "nothing found"
 status: researched
 needs: ["date", "samples", "developer", "extension", "software that opens it", "reverse engineering"]
 ---
@@ -89,7 +89,7 @@ A command for a square can also stand for several squares. How the number is giv
 
 - For 0xC4 the description gives the movement (4, −4). With the upper half as x and signed half bytes it would be (−4, 4). So either y is in the upper half, or the example is a slip.
 - It isn't stated whether copies come from this picture or the last one, or the order of the 16 pixels.
-- This rests on one description. No reader was found in na_game_tool, FFmpeg, ScummVM, dexvert or PNGCrushCS.
+- This rests on one description. No reader was found in na_game_tool, FFmpeg, ScummVM, dexvert or PNGCrushCS, nor in other repositories or with a web search.
 
 ## Sources
 

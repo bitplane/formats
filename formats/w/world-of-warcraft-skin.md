@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "none known"
+opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "software that opens it"]
+needs: ["date", "samples"]
 ---
 
 # World of Warcraft model view (SKIN)
@@ -35,7 +35,12 @@ The triangles of a model in World of Warcraft. The points are in the `.m2` file 
 
 ## What opens it
 
-None known.
+| Program | What it does |
+|---|---|
+| [WebWowViewerCpp](https://github.com/Deamon87/WebWowViewerCpp/blob/1a8cccbeffc46231c6497e6b3f5bfbf3507d8071/wowViewerLib/src/engine/persistance/header/skinFileHeader.h) (C++) | shows the models of the game |
+| [wow.export](https://github.com/Kruithne/wow.export/blob/81cc25e4c500d2153c503b381eba82a906f52ba8/src/js/3D/Skin.js) (JavaScript) | shows models and saves them in other formats |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
@@ -66,11 +71,11 @@ Numbers have the low byte first. A list is stored in the head as two numbers of 
 | 28 | 8 | list of parts |
 | 36 | 8 | list of texture settings |
 | 44 | 4 | greatest number of bones for a drawing step, for example 256, 64, 53, 21 |
-| 48 | 8 | list for shadows, only in newer versions |
+| 48 | 8 | list for shadows, since the expansion Cataclysm. An entry has 12 bytes |
 
 - **Points:** 2 bytes each, the number of a point in the `.m2` file.
 - **Corners:** 2 bytes each, a place in the list of points. Three make a triangle, right-handed.
-- **Bones:** 4 bytes for each point, four numbers of bones.
+- **Bones:** 4 bytes for each point, four numbers of bones, a byte each.
 
 **A part**, 48 bytes:
 
@@ -112,9 +117,11 @@ Numbers have the low byte first. A list is stored in the head as two numbers of 
 
 - The description isn't sure whether the numbers of the bones count in the list of bones or in the bone table of the part.
 - The `.m2` file isn't described here.
-- This rests on one description. No search for a reader was made.
+- The description was compared with the two readers above. The head, the parts and the texture settings are the same in all three. The first reader has the shadow list as a remark only and doesn't use it.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/World_of_Warcraft:_Wrath_of_the_Lich_King>
+- WebWowViewerCpp, [skinFileHeader.h](https://github.com/Deamon87/WebWowViewerCpp/blob/1a8cccbeffc46231c6497e6b3f5bfbf3507d8071/wowViewerLib/src/engine/persistance/header/skinFileHeader.h)
+- wow.export, [Skin.js](https://github.com/Kruithne/wow.export/blob/81cc25e4c500d2153c503b381eba82a906f52ba8/src/js/3D/Skin.js)
 - [M2/.skin](https://wowdev.wiki/M2/.skin)

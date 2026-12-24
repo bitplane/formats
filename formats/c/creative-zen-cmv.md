@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "none known"
+opened_by: "PNGCrushCS only"
 status: researched
 needs: ["date", "samples", "original software", "official document"]
 ---
@@ -44,6 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - PNGCrushCS, [`SPEC.md`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Video/Formats/CreativeCmv/SPEC.md): description
+- MultimediaWiki, [CMV](https://wiki.multimedia.cx/index.php?title=CMV): older description
 
 ## Samples
 
@@ -82,9 +83,12 @@ The WAV file has the usual layout, with IMA ADPCM, two channels and 24,000 sampl
 
 ## Open questions and notes
 
-- This rests on one description, which says that some of the fields are guesses. No real file was available to its writer.
+- Both descriptions agree. The one on the wiki is older and marks the two sizes at 15 and 18 as guesses. It gives 16 as the usual value.
+- The writer of PNGCrushCS had no real file.
+- At 24, 27 and 36 the wiki isn't sure which number is which, because they are mostly close to each other.
 
 ## Sources
 
 - Date: no source
+- [CMV](https://wiki.multimedia.cx/index.php?title=CMV)
 - [`SPEC.md`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Video/Formats/CreativeCmv/SPEC.md)

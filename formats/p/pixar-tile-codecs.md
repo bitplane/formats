@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "none known"
+opened_by: "nothing found"
 status: researched
 needs: ["date", "samples", "platform", "software that opens it", "reverse engineering"]
 ---
@@ -42,11 +42,12 @@ The packing `pix0` to `pix7` or `pixA` in a QuickTime file.
 
 ## What opens it
 
-None known.
+Nothing found besides the game itself.
 
 ## Documentation
 
 - MultimediaWiki, [Pixar codecs](https://wiki.multimedia.cx/index.php?title=Pixar_codecs): description
+- Kostya's Boring Codec World, [A quick glance at another bunch of codecs](https://codecs.multimedia.cx/?p=3454)
 
 ## Samples
 
@@ -83,11 +84,13 @@ The background isn't in the file: the game gives it from somewhere else.
 
 ## Open questions and notes
 
+- The game has readers for `pix0` to `pix7` and `pixA`. Its own films seem to use only `pix0`, `pix3`, `pix4`, `pix5`, `pix7` and `pixA`.
 - For `pix5` the description leaves open which of the two values is meant by "that value".
 - It doesn't state the order of the squares and of the pixels in a square, or the byte order of the places and commands. Only for the number of squares it says high byte first.
-- This rests on one description. No reader was found in na_game_tool, FFmpeg, ScummVM, dexvert or PNGCrushCS.
+- This rests on one description and a blog post by its writer. No reader was found in na_game_tool, FFmpeg, ScummVM, dexvert or PNGCrushCS, nor in other repositories or with a web search.
 
 ## Sources
 
 - Date: no source
 - [Pixar codecs](https://wiki.multimedia.cx/index.php?title=Pixar_codecs)
+- [A quick glance at another bunch of codecs](https://codecs.multimedia.cx/?p=3454)

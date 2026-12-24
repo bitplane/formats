@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "none known"
+opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "software that opens it"]
+needs: ["date", "samples"]
 ---
 
 # Westwood voxel light table (VPL)
@@ -34,7 +34,12 @@ None recorded yet.
 
 ## What opens it
 
-None known.
+| Program | What it does |
+|---|---|
+| [CNCMaps Renderer](https://github.com/zzattack/ccmaps-net/blob/56712d7c9c5048afbfe9bddb01c0ec43f6fc008a/CNCMaps.FileFormats/VplFile.cs) (C#) | draws maps of the games as pictures and lights the voxel models with this file |
+| [World-Altering Editor](https://github.com/Rampastring/WorldAlteringEditor/blob/36209485b8bc389bb6aaa08dd09e54eca3d8765b/src/TSMapEditor/CCEngine/VplFile.cs) (C#) | map editor, does the same; its reader is taken from CNCMaps Renderer |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
@@ -54,6 +59,8 @@ None known.
 
 ## Technical specification
 
+Numbers have the low byte first.
+
 | Offset | Size | Meaning |
 | --- | --- | --- |
 | 0 | 4 | first colour number of the player's colours |
@@ -69,11 +76,13 @@ None known.
 
 ## Open questions and notes
 
-- The description doesn't tell the byte order of the numbers or the range of the colour values.
+- The sources don't tell the range of the colour values. Nobody uses them.
 - The voxel models themselves (VXL, HVA) aren't described here.
-- This rests on one description. Another program that reads the file was seen in a search but not compared.
+- The description was compared with the reader of CNCMaps Renderer. Both have the same layout; the reader doesn't know what the number at 12 is.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Command_%26_Conquer:_Red_Alert_2>
+- CNCMaps Renderer, [VplFile.cs](https://github.com/zzattack/ccmaps-net/blob/56712d7c9c5048afbfe9bddb01c0ec43f6fc008a/CNCMaps.FileFormats/VplFile.cs)
+- World-Altering Editor, [VplFile.cs](https://github.com/Rampastring/WorldAlteringEditor/blob/36209485b8bc389bb6aaa08dd09e54eca3d8765b/src/TSMapEditor/CCEngine/VplFile.cs)
 - [voxel-render.md](https://github.com/omarelarab/ra2-engine/blob/a8cfdccfef8592c13a6517c3fb76d834b1534027/docs/re/voxel-render.md)

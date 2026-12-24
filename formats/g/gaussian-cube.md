@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "none known"
+opened_by: "open tool"
 status: researched
-needs: ["date", "platform", "samples", "official document", "software that opens it"]
+needs: ["date", "platform", "samples"]
 ---
 
 # Gaussian cube file
@@ -30,15 +30,26 @@ No signature. A text file with two lines for a title, then a line with a whole n
 
 ## Versions and variants
 
+- Density or potential: one value for each point
+- Density with its gradient: four values for each point
+- Orbitals: one value for each orbital at each point, and a negative number of atoms
+- Gaussian can leave out the lines before the values
 - The numbers can be separated by any spaces. The first programs wrote whole numbers 5 wide and floats 12 wide with 6 decimals
 
 ## What opens it
 
-None known.
+| Program | What it does |
+|---|---|
+| [Open Babel](https://openbabel.org/) | reads and writes it |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
+- Gaussian, [cubegen](https://gaussian.com/cubegen/): the program that writes these files, with a section on the format
+- h5cube, [Gaussian CUBE File Format](https://h5cube-spec.readthedocs.io/en/latest/cubeformat.html): detailed description by others
 - Paul Bourke, [Gaussian Cube File Format](https://paulbourke.net/dataformats/cube/), with an example
+- Open Babel, [`gausscubeformat.cpp`](https://github.com/openbabel/openbabel/blob/9be528bcdb31a219637ae3d1699170a8aaa5be6d/src/formats/gausscubeformat.cpp): reader and writer
 
 ## Samples
 
@@ -57,23 +68,28 @@ None known.
 | Line | Content |
 | --- | --- |
 | 1, 2 | title, any text |
-| 3 | number of atoms, then x, y, z of the starting point of the block |
+| 3 | number of atoms, then x, y, z of the starting point of the block. The number of values for each point can follow, 1 if missing |
 | 4 | number of cells along the first axis, then the vector of one step |
 | 5 | the same for the second axis |
 | 6 | the same for the third axis |
 | next | a line for each atom: number of the element, charge, x, y, z |
+| next | only with a negative number of atoms: how many orbitals, then their numbers, 10 in a line |
 | rest | the values |
 
 - The axes needn't stand at right angles or run along x, y and z.
-- If the number of cells is positive, the lengths are in Bohr, if negative in ångström.
+- Gaussian writes all lengths in Bohr. About a negative number of cells the sources disagree, see below.
+- If there are several values for a point, they stand together, before those of the next point.
 - The values are given with the third axis running fastest, then the second, then the first. The usual files have 6 values in a line and begin a new line after each run of the third axis.
 
 ## Open questions and notes
 
-- Some files have a negative number of atoms and an extra line behind the atoms, when they hold several orbitals. The description that was opened doesn't mention this.
-- This rests on one description. No search for a reader was made.
+- Paul Bourke writes that a positive number of cells means Bohr and a negative one ångström. In the document by Gaussian the sign has a meaning only in the input for cubegen, and there it is the other way round: a negative first number means Bohr. Its output is always in Bohr. The description of h5cube also has all lengths in Bohr.
+- Open Babel takes a negative number of cells as Bohr and a positive one as ångström for the steps, but reads the places of the atoms always as Bohr. It writes Bohr with positive numbers.
 
 ## Sources
 
 - Date: no source
 - [Gaussian Cube File Format](https://paulbourke.net/dataformats/cube/)
+- [cubegen](https://gaussian.com/cubegen/)
+- [Gaussian CUBE File Format](https://h5cube-spec.readthedocs.io/en/latest/cubeformat.html)
+- [`gausscubeformat.cpp`](https://github.com/openbabel/openbabel/blob/9be528bcdb31a219637ae3d1699170a8aaa5be6d/src/formats/gausscubeformat.cpp)

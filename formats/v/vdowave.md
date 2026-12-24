@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "none known"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "official document", "reverse engineering"]
 ---
@@ -66,7 +66,7 @@ How the pictures in the parts are packed isn't known.
 
 ## Open questions and notes
 
-None recorded yet.
+- This rests on one description. No open reader was found in repositories or with a web search.
 
 ## Sources
 

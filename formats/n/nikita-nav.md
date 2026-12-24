@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "none known"
+opened_by: "nothing found"
 status: researched
 needs: ["date", "samples", "software that opens it"]
 ---
@@ -34,7 +34,7 @@ None recorded.
 
 ## What opens it
 
-None known.
+Nothing found besides the game itself.
 
 ## Documentation
 
@@ -88,7 +88,7 @@ The time of a picture isn't stored. It follows from the size of a block of sound
 ## Open questions and notes
 
 - The description doesn't say what the places in the table count from, nor the number of colours in the palette.
-- This rests on one description. No reader was found in na_game_tool, FFmpeg, ScummVM, dexvert or PNGCrushCS.
+- This rests on one description. No reader was found in na_game_tool, FFmpeg, ScummVM, dexvert or PNGCrushCS, nor in other repositories or with a web search.
 
 ## Sources
 
