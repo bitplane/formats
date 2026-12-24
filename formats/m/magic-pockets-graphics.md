@@ -78,7 +78,7 @@ Magic Pockets by The Bitmap Brothers.
 
 **`.PIP`, unpacked.** 32,066 bytes: 2 bytes for the kind of screen, 16 colours of 2 bytes, 32,000 bytes of pixels and 32 bytes about moving colours, as in DEGAS Elite.
 
-**`LOGO1.HUF`.** The first 4 bytes are the unpacked size, little-endian. The rest is packed with LZHUF, the well-known mix of LZSS and Huffman codes that change as the file goes on, with a window of 4,096 bytes filled with spaces. Unpacked it has 32,000 bytes: for each of the 200 rows, 40 bytes for bit 0 of the colour number, then 40 bytes each for bits 1, 2 and 3.
+**`LOGO1.HUF`.** The first 4 bytes are the unpacked size, little-endian. The rest is packed with LZHUF, the well-known mix of LZSS and Huffman codes that change as the file goes on, with a window of 4,096 bytes filled with spaces, written from place 4,036 on. The longest copy has 60 bytes: a symbol from 256 on stands for a length of the symbol − 253. The distance in the file is one less than the real one, and its high part uses the fixed table of LZHUF. Unpacked it has 32,000 bytes: for each of the 200 rows, 40 bytes for bit 0 of the colour number, then 40 bytes each for bits 1, 2 and 3.
 
 **Palettes.** The `.PAK` files and the logo have none. Each of the game's four worlds has 16 colours inside the program, and the logo has its own there.
 

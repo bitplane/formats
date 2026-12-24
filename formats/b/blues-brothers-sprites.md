@@ -88,7 +88,7 @@ The tree has 2-byte words. If the highest bit of a word is set, the low byte is 
 | 2 | width, a multiple of 8 |
 | width × height / 2 | the pixels |
 
-The pixels are four whole planes, the lowest bit of the colour first. The highest bit of a byte is the left pixel. Colour 0 is clear. The palette isn't in the file.
+The pixels are four whole planes. In the DOS files the first plane is the highest bit of the colour, in the Amiga files the lowest. The highest bit of a byte is the left pixel. Colour 0 is clear. The palette isn't in the file.
 
 ## Open questions and notes
 

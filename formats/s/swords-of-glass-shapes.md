@@ -72,7 +72,7 @@ A pixel has 2 bits, and the left one is in the highest bits. Each row is filled 
 
 **Shapes made of blocks.** A record has 60 bytes that say which blocks are used, 1 for drawn and 0 for clear. Then 60 pictures of 5 × 5 pixels follow, 26 bytes for each. The blocks fill a grid of 6 across and 10 down, one column after the other, each from top to bottom. The full shape is 30 × 50 pixels.
 
-The colours are black, cyan, magenta and white.
+The colours of the numbers 0 to 3 are black, green, red and brown, the other palette of the CGA card (number 0).
 
 ## Open questions and notes
 

@@ -66,7 +66,7 @@ King's Bounty by New World Computing.
 
 Numbers are little-endian.
 
-**In the archive.** The file starts with its unpacked size (4 bytes). LZW codes of 9 to 12 bits follow, lowest bit first. Code 100 (hex) clears the table and 101 is the end.
+**In the archive.** The file starts with its unpacked size (4 bytes). LZW codes of 9 to 12 bits follow, lowest bit first. Code 100 (hex) clears the table and 101 is the end, so the first new entry has the number 102. The codes grow by one bit as soon as the table has 200, 400 and 800 (hex) entries. With 1000 entries the table is full and stays as it is until it is cleared. After a clear the codes have 9 bits again, and the first code only gives its byte and makes no entry.
 
 **Unpacked file**
 

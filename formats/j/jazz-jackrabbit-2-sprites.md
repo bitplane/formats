@@ -107,10 +107,10 @@ Numbers are little-endian.
 | Code | Meaning |
 |---|---|
 | 0 to 127 | leave out that many pixels |
-| 128 | go to the next row |
+| 128 | end of the row. The pixels left in it are clear. It also follows a row that is already full, and then no row is left out |
 | 129 to 255 | copy code − 128 pixels |
 
-The mask has one bit for each pixel. The palette comes from the level.
+The mask has one bit for each pixel. The order of its bits isn't certain: Jazz² Resurrection only has code for it that is switched off, with the highest bit first. The palette comes from the level.
 
 **Block 4** has the sounds.
 

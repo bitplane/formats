@@ -58,7 +58,7 @@ Numbers are little-endian. A picture starts with its width and its height, 2 byt
 
 | Code | Meaning |
 |---|---|
-| 0 | the row ends |
+| 0 | the row ends. The reader only counts these and doesn't move to a new row, so the codes before it have to fill the whole width |
 | 1 to 127 | that many pixels are clear |
 | 128 to 255 | code - 128 plain pixels follow |
 

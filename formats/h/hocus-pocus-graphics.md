@@ -98,21 +98,23 @@ The file starts with the blocks of 220 bytes. The offset in the first one, divid
 | 50 | 2 | vertical place of the shot |
 | 52 | 2 | picture of the shot |
 | 54 | 2 | not known |
-| 56 | 2 | where the pixels start |
+| 56 | 2 | where the pixels start, counted from the data of this figure |
 | 58 | 2 | size of the pixels |
-| 60 | 40 | 20 numbers: where the codes of each picture start, looking right |
+| 60 | 40 | 20 numbers: where the codes of each picture start, looking right, counted from the data of this figure |
 | 100 | 40 | the same, looking left |
-| 140 | 40 | 20 numbers: where the pixels of each picture start, looking right. Multiply by 4 |
+| 140 | 40 | 20 numbers: where the pixels of each picture start, looking right. Multiply by 4 and count from the start of the pixels |
 | 180 | 40 | the same, looking left |
 
-The codes draw on a screen 320 pixels wide, 4 pixels at a time:
+The codes draw on a screen 320 pixels wide, 4 pixels at a time. The picture is the part of it at the top left with the figure's width and height.
 
 | Code | Meaning |
 |---|---|
-| 0 | the next byte is a mask for the next group of 4: bit 0 is the left pixel, and a set bit is a pixel that is drawn |
-| 1 | the next 2 bytes give the number of groups to pass over |
-| 2 | draw a whole group of 4 |
+| 0 | go back to the top left corner. The next byte is the mask for all groups up to the next code 0: bit 0 is the left pixel, and a set bit is a pixel that is drawn |
+| 1 | the next 2 bytes give the number of groups to pass over; they run on into the next row of 80 groups |
+| 2 | take 4 bytes from the pixels and go on to the next group. Those with a set bit in the mask are drawn |
 | 3 | end of the picture |
+
+So a picture is drawn in several passes, one for each mask that it needs. The unused places in the lists of 20 are 0; openpocus stops at the first number that lies behind the codes or the pixels.
 
 ## Open questions and notes
 

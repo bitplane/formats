@@ -70,9 +70,9 @@ A tile is 64x48 pixels: two pieces across and three down, each 32x16. Tiles can 
 | 0 | 6144 | for each of 256 tiles, six offsets of 4 bytes |
 | 6144 | 320 each | the pieces; 986 of them by the libsyndicate manual |
 
-An offset counts from the start of the file. If it is below 6144, the piece is blank. The order of the six is: left column from bottom to top, then right column from bottom to top.
+An offset counts from the start of the file. If it is below 6144, the piece is blank. The order of the six is: left column, then right column. The sources disagree on the direction: FreeSynd's page on file formats says from bottom to top, but its later source, which plays the game, draws the first piece of a column at the top.
 
-**A piece** has 16 rows of 20 bytes, the bottom row first. A row is five groups of 4 bytes. The first group marks the clear pixels with 1; the others hold bits 0, 1, 2 and 3 of the colours. In each group the highest bit of the first byte is the pixel on the left.
+**A piece** has 16 rows of 20 bytes. The first row is the bottom one by FreeSynd's page, and the top one in its source. A row is five groups of 4 bytes. The first group marks the clear pixels with 1; the others hold bits 0, 1, 2 and 3 of the colours. In each group the highest bit of the first byte is the pixel on the left.
 
 The palette is in another file, `HPAL01.DAT` to `HPAL05.DAT`: 16 colours count, with red, green and blue from 0 to 63.
 

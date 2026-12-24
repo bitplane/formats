@@ -77,7 +77,7 @@ Les Aventures de Moktar, Titus the Fox and Prehistorik 2, by Titus.
 | 1 | 1 | 10 hexadecimal is LZW, 0 is a Huffman tree with runs |
 | 2 | 2 | the low part of the unpacked size, little-endian |
 
-**LZW.** Codes of 9 bits at first and 12 at most, from the highest bit of each byte. 256 clears the table and 257 ends the data. The codes grow by a bit when the table is full for their size.
+**LZW.** Codes of 9 bits at first and 12 at most, from the highest bit of each byte. 256 clears the table and 257 ends the data, so the first new entry is 258. The codes grow by a bit as soon as the table has 512, 1,024 and 2,048 entries. With 4,096 entries it stays as it is until it is cleared. After a clear the codes have 9 bits again, and the first code makes no entry.
 
 **Huffman.** At offset 4 is the size of the tree in 2 bytes, and at 6 the tree, in 2-byte little-endian words. If the highest bit is set, the rest is a finished value. If not, the word is the position, in bytes, of the word for a 0 bit, and the word for a 1 bit stands after it. Then the data follows, from the highest bit. The values mean:
 

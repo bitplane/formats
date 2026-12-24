@@ -120,7 +120,7 @@ Nothing in the file says which of the two ways it uses.
 
 **Blocks of 8 pixels (Syndicate).** A row is made of blocks of 5 bytes, and its width is rounded up to a multiple of 8. In each byte the highest bit is the pixel on the left. The first byte marks the clear pixels with 1. The next four hold bits 0, 1, 2 and 3 of the colours.
 
-**Order of the rows.** In Syndicate and Syndicate Wars the first row stored is the bottom one. In Theme Hospital it is the top one. The Dungeon Keeper page doesn't say.
+**Order of the rows.** In Theme Hospital the first row stored is the top one. For Syndicate the sources disagree: FreeSynd's page on file formats says that the first row is the bottom one, there and in Syndicate Wars, but its later source, which plays Syndicate, takes it as the top one. The Dungeon Keeper page doesn't say.
 
 **Palette.** A separate file has 256 colours of 3 bytes: red, green, blue, each 0 to 63. In Syndicate only 16 of them count for the graphics with 16 colours.
 
@@ -130,7 +130,7 @@ Dungeon Keeper, animations, 16 bytes for each frame: place (4 bytes), width (1),
 
 Hi-Octane, `TMAPS.TAB`, 10 bytes: size when unpacked (4), place (4), a number that may be a type (2). There is one entry more than there are pictures. An unpacked picture starts with 2 unknown bytes, its width (1) and its height (1).
 
-**How sprites make up a figure.** In Syndicate and Theme Hospital a frame is a list of sprites, each with an offset and marks for mirroring. The lists are in other files: `HSTA-0.ANI`, `HFRA-0.ANI` and `HELE-0.ANI` in Syndicate. The two documents above describe them.
+**How sprites make up a figure.** In Syndicate and Theme Hospital a frame is a list of sprites, each with an offset and marks for mirroring. The lists are in other files: `HSTA-0.ANI`, `HFRA-0.ANI` and `HELE-0.ANI` in Syndicate. The two documents above describe them. In `HELE-0.ANI` FreeSynd's source divides the number of the sprite by 6, since it is a place in the table and not a number, as the manual says.
 
 ## Open questions and notes
 

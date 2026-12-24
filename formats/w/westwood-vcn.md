@@ -100,13 +100,13 @@ In the first game, entry *i* takes the place of colour *i* + 1 in the palette fr
 |---|---|
 | 2 | number of pieces, *n* |
 | *n* | for each piece, which of 8 groups of colours it uses |
-| 128 | the 8 groups, 16 colours each |
-| 384 | palette: 128 colours, a byte each for red, green and blue |
+| 128 | the 8 groups, 16 colours each: for each of the 16 values, the colour in the palette |
+| 384 | palette: 128 colours, a byte each for red, green and blue, 0 to 63 |
 | 32 each | pieces, as in the DOS files above |
 
 **Placing the pieces**
 
-Each entry of the `.VMP` file is 2 bytes with the number of a piece. Bit 4000 (hex) means that the piece is mirrored from left to right.
+The `.VMP` file starts with the number of its entries (2 bytes). Each entry is 2 bytes with the number of a piece in its low 14 bits. Bit 4000 (hex) means that the piece is mirrored from left to right.
 
 ## Open questions and notes
 

@@ -72,7 +72,7 @@ The header is 512 bytes, as in a `.dst` file. The stitches follow, 3 bytes each,
 | 1 | horizontal move, 0 to 255 |
 | 2 | command |
 
-Moves are in tenths of a millimetre. Bit 6 (`40`) of the command turns the horizontal move round, and bit 5 (`20`) the vertical one.
+Moves are in tenths of a millimetre, up and to the right. With bit 6 (`40`) of the command the horizontal move goes to the left, and with bit 5 (`20`) the vertical one goes down.
 
 | Command | pyembroidery | libembroidery |
 |---|---|---|

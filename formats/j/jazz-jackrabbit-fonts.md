@@ -79,7 +79,7 @@ Numbers are little-endian. A font has no palette: its pixels are numbers of colo
 
 Each letter starts with its size after unpacking (2 bytes). If that is 0, there is no letter and the next one follows. Otherwise there is a packed block, which gives the width (2 bytes), the height (2 bytes) and width × height pixels, a byte each, row by row from the top. Colour 0 is clear.
 
-Most fonts have the letters A to Z, a to z, the figures, some brackets, letters with accents and punctuation, in that order and not in the order of ASCII. The ModdingWiki has the full table. A font can have up to 127 letters.
+Most fonts have the letters A to Z, a to z, the figures, some brackets, letters with accents and punctuation, in that order and not in the order of ASCII. OpenJazz takes a to z first and then A to Z. The ModdingWiki has the full table. A font can have up to 127 letters.
 
 **A packed block** starts with its length without these 2 bytes. Codes follow:
 
@@ -99,7 +99,7 @@ Most fonts have the letters A to Z, a to z, the figures, some brackets, letters 
 | 6 | 2 | 0 |
 | 8 | | four pictures: columns 0, 4, 8 and so on, then 1, 5, 9, then 2, 6, 10, then 3, 7, 11 |
 
-The letters aren't packed, and colour 254 is clear by Engie File Converter.
+The order is A to Z, 0 to 9 and a dollar sign, 37 in all. The letters aren't packed, and colour 254 is clear by Engie File Converter.
 
 ## Open questions and notes
 

@@ -90,7 +90,7 @@ Each group of 16 pixels has four 2-byte words, one for each bit of the colour nu
 
 Colour 0 is clear.
 
-**Pieces of the levels.** A sheet has 12 rows of 10 pieces; the 8 lowest lines are empty. Take the palette from the `PLEVEL` picture with the same number and the letter B, and set colour 0 to hex 000 and colour 1 to hex 247. The numbers of pieces are inside the game's program: 110 (level 1A), 126 (1B), 133 (2A), 118 (2B), 124 (3A), 110 (3B), 118 (4A) and 123 (4B).
+**Pieces of the levels.** A sheet has 12 rows of 10 pieces, numbered from 0 along the rows; the 8 lowest lines are empty. Pieces from 120 on are the first ones of the `PXTRA` picture with the same number and letter. Take the palette from the `PLEVEL` picture with the same number and the letter B, and set colour 0 to hex 000 and colour 1 to hex 247. How many pieces each level has is inside the game's program: 110 (level 1A), 126 (1B), 133 (2A), 118 (2B), 124 (3A), 110 (3B), 118 (4A) and 123 (4B).
 
 ## Open questions and notes
 

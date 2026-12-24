@@ -63,7 +63,7 @@ Numbers are little-endian. Pixels are bytes, stored column by column. The palett
 
 **Start of the file, I.M. Meen**
 
-The first number (2 bytes) says where the list of offsets starts. The numbers behind it count, in this order, plain wall pictures, switches, pictures with clear parts, and switches again. If the first number is 1, only one count follows and there are no pictures with clear parts. The offsets have 4 bytes each, and a picture ends where the next one starts.
+The first number (2 bytes) says where the list of offsets starts: at 2 + 2 × the number. The numbers behind it (2 bytes each) count, in this order, plain wall pictures, switches, pictures with clear parts, and switches again. If the first number is 1, only one count follows and there are no pictures with clear parts. The offsets have 4 bytes each, and a picture ends where the next one starts.
 
 A plain picture is 64 × 64 bytes.
 
@@ -75,7 +75,7 @@ A plain picture is 64 × 64 bytes.
 | 2 | 2 | last column that has pixels |
 | 4 | 2 each | for each of these columns, where its runs start, counted from the start of the picture |
 
-A run has three numbers of 2 bytes: the row after its last, its first row, and where its pixels are. A first number of 0 ends the column. The last two numbers can be negative.
+A run has three numbers of 2 bytes: the row after its last, its first row, and where its pixels are, counted from the start of the picture. The picture is 64 × 64. A first number of 0 ends the column. The last two numbers can be negative.
 
 **Chill Manor**
 
@@ -104,7 +104,7 @@ A line that starts with hex FF is empty. Otherwise it consists of codes:
 | 01 to 7F | that many pixels follow |
 | 00 | at the start of a line 128 pixels follow; later on, the rest of the line |
 
-The lines are columns of the picture, so the result has to be turned.
+The lines are columns of the picture. After all lines are laid out as rows, the reader turns the result a quarter to the right, so the first line becomes the rightmost column, and the height in the header becomes the width.
 
 ## Open questions and notes
 

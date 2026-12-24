@@ -88,7 +88,9 @@ From the ModdingWiki, checked against Engie File Converter. Numbers have the low
 
 **Palette.** On the PC it has 768 bytes: 256 colours of three bytes, 0 to 63. On the Amiga a palette has 64 bytes: 32 colours of 2 bytes, high byte first, as 0RGB with 4 bits for each part. An Amiga file can have up to four. In most of these files each quarter of the picture, 160 × 96, has its own palette. Without a palette in the file, the colours come from another file of the game.
 
-**Packing 3, run lengths.** A code of 1 to 127 is followed by that many plain bytes. For a code of 129 to 255 the next byte is repeated 256 - code times. After a code of 0 come a 2-byte count and the byte to repeat. This count has the high byte first on the PC and the low byte first on the Amiga.
+**Packing 1 and 2, LZW.** All codes have the same size, 12 or 14 bits, from the highest bit of each byte. 0 to 255 are plain bytes and the first new entry is 256; there is no code that clears the table. Each code after the first adds an entry: the bytes of the code before, and the first byte of this one. The readers differ at the end of the table: Engie File Converter stops adding just below the largest code, ScummVM earlier. Engie takes the code with all bits set as the end, ScummVM stops at the unpacked size.
+
+**Packing 3, run lengths.** A code of 1 to 127 is followed by that many plain bytes. For a code of 128 to 255 the next byte is repeated 256 - code times. After a code of 0 come a 2-byte count and the byte to repeat. This count has the high byte first on the PC and the low byte first on the Amiga.
 
 **Packing 4, LCW.** Copies are taken from the output made so far.
 
@@ -103,7 +105,7 @@ From the ModdingWiki, checked against Engie File Converter. Numbers have the low
 
 The codes are hexadecimal, and the numbers have the low byte first. Positions count from the start of the output. In later games a zero byte before the first code means that they count back from the present place.
 
-**`.cmp`, the older kind.** The header is the size of the file, 2 bytes, and a type, 1 byte. For types 3 and 6 the unpacked size, 2 bytes, comes next.
+**`.cmp`, the older kind.** The header is the size, 2 bytes, and a type, 1 byte. The size is two less than that of the file, and three less for type 4. For types 3 and 6 the unpacked size, 2 bytes, comes next.
 
 | Type | Colours | Packing |
 |---|---|---|

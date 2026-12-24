@@ -78,14 +78,16 @@ Numbers are little-endian. A pixel is one byte, stored row by row. Colour 0 is c
 | 0F, *b* | the same with *b* + 30 bytes. If *b* is FF, the length follows as 2 bytes |
 | 10–1E | repeat the last byte, code − 14 (decimal) times |
 | 1F, *b* | repeat the last byte *b* + 17 times |
-| 20–5F, with 1 to 3 more bytes | copy from earlier output, with a longer distance or length |
-| 60–6F, *b* | copy code − 93 (decimal) bytes backwards, from *b* + 1 bytes before the end |
+| 20–4F, *b* | copy (low 4 bits of the code) + 3 bytes from *d* + 2 bytes before the end. *d* is *b* plus 256 × bits 4 and 5 of (code − 20 hex) |
+| 50–5E, *b*, *c* | copy *c* + 4 bytes from *d* + 1 bytes before the end. *d* is *b* plus 256 × the low 4 bits of the code |
+| 5F, *a*, *b*, *c* | the same, with *a* in place of the low 4 bits |
+| 60–6F, *b* | copy code − 93 (decimal) bytes backwards, from *b* + 1 bytes before the end: each next byte comes from one place earlier |
 | 70–7E | go on counting up from the last byte, code − 110 (decimal) times |
 | 7F, *b* | the same, *b* + 2 times |
-| 80–FE | short copy |
+| 80–FE | copy *n* = bits 5 and 6 + 2 bytes, from (low 5 bits + *n*) bytes before the end |
 | FF | end |
 
-The exact bits of the copies are on the wiki's page. Files that belong together (`.PI0` to `.PI6`, `.PR0` to `.PR2`) are unpacked one by one and joined; all but the last give 49,152 bytes.
+A distance of 1 is the last byte written, and a copy can run into the bytes that it makes. Files that belong together (`.PI0` to `.PI6`, `.PR0` to `.PR2`) are unpacked one by one and joined; all but the last give 49,152 bytes.
 
 **Menus.** Joined they have 335,872 bytes. All pictures of a set follow each other.
 
@@ -125,7 +127,7 @@ The exact bits of the copies are on the wiki's page. Files that belong together 
 | 3300 | 5 of 8 × 8: shots |
 | 3440 | 6 of 88 × 24: banners |
 
-**Tracks.** The joined `.PR` files are a list of pieces of 256 bytes. In a `.CT` file each block is 72 bytes: 6 rows of 6 numbers, 2 bytes each, of pieces.
+**Tracks.** The joined `.PR` files are a list of pieces of 16 × 16 pixels, 256 bytes each. In a `.CT` file each block is 72 bytes: 6 rows of 6 numbers, 2 bytes each, of pieces.
 
 **Cars.** In rounds 1 to 8, 9 pictures of 24 × 24 show a car from facing up to facing right; the game mirrors them for the other directions. 12 more of the same size show crashes and falls. In round 8 the first 5,120 bytes of that second part are also 5 rotors of 32 × 32. In round 9 there are 9 and 5 pictures of 40 × 40.
 
