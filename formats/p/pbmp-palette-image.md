@@ -3,7 +3,7 @@ id: pbmp-palette-image
 name: "PBMP palette image"
 also_known_as: ["Phoenix BMP", "Dynamix PBMP bitmap"]
 kinds: ["raster", "texture", "game graphics, sprite or bitmap font"]
-extensions: ["bmp", "pba"]
+extensions: ["bmp", "pba", "pbm"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Dynamix"]
@@ -36,6 +36,8 @@ The file starts with the letters `PBMP`. A list of several pictures (`.pba`) sta
 
 Bitmaps of Dynamix's earlier games are other formats: [`BMP:`](../d/dynamix-bmp.md) and the [DBM of the Earthsiege games](../e/earthsiege-dbm.md).
 
+- **King's Quest: Mask of Eternity** (the eighth King's Quest) uses PBMP too, in files that end in `.pbm` or, inside its archives, `.bmp`. They have 8 or 24 bits per pixel. The size after the letters `PBMP` doesn't describe the data in these files, so a reader has to go on with the first part right after it.
+
 ## What opens it
 
 An open tool can read it.
@@ -44,6 +46,7 @@ An open tool can read it.
 |---|---|
 | [Siege Studio](https://github.com/open-siege/siege-studio) | shows and converts PBMP and PBMA, and writes PBMP |
 | [TribesViewer](https://github.com/jamesu/TribesViewer) | reads it as textures of the models it shows |
+| [KQ8R](https://github.com/Eric-lz/KQ8R) | reads the pictures of King's Quest: Mask of Eternity; written with AI tools, as its README says |
 
 dexvert's source also has an AI-written decoder, `pbmp2png`, that is not in use and says it has no palette support.
 
@@ -52,6 +55,7 @@ dexvert's source also has an AI-written decoder, `pbmp2png`, that is not in use 
 - [Siege Studio, `BMP.md`](https://github.com/open-siege/siege-studio/blob/4dc5e31441fc33cfdcdac68f18f6e7fc5541ed3e/siege-modules/content/siege-content-3space/src/bmp/BMP.md): the parts of the file and what they are for
 - [Siege Studio, `bitmap.cpp`](https://github.com/open-siege/siege-studio/blob/4dc5e31441fc33cfdcdac68f18f6e7fc5541ed3e/siege-modules/content/siege-content-3space/src/bmp/bitmap.cpp): code that reads and writes PBMP and reads PBMA
 - [TribesViewer, `CommonData.cpp`](https://github.com/jamesu/TribesViewer/blob/f18bb91ca1398929685b6fec12499f477531729b/TribesViewer/CommonData.cpp) and [`CommonData.h`](https://github.com/jamesu/TribesViewer/blob/f18bb91ca1398929685b6fec12499f477531729b/TribesViewer/CommonData.h): code that reads PBMP, with the meaning of the flags and of the version number
+- [KQ8R, `bitmap.rs`](https://github.com/Eric-lz/KQ8R/blob/0a4ab04b3b6a7f66df9f2a35cea419f1bbc2fe98/crates/kq8-data/src/bitmap.rs): AI-written code that reads PBMP as King's Quest: Mask of Eternity uses it
 
 ## Samples
 
@@ -96,6 +100,8 @@ The file starts with `PBMP` and the size of the rest (4 bytes). Parts follow, ea
 
 **PBMA:** `PBMA` and a 4-byte size, then one part with a name and a 4-byte size. In that part the number of pictures stands twice, 4 bytes each. The PBMP pictures follow one after the other.
 
+**In King's Quest: Mask of Eternity** (after KQ8R): with 24 bits, a pixel is blue, green, red. Rows are filled up to a multiple of 4 bytes only in files with a single size; with smaller copies, rows stand without filling and each copy follows the one before. There are at most 9 sizes. A part `PPAL` with a palette can follow, which the game skips. KQ8R calls the flag 2 "dither", where Siege Studio says "fuzzy".
+
 ## Open questions and notes
 
 - Siege Studio's authors aren't sure that both numbers in PBMA are the number of pictures. They have not seen a file where they differ.
@@ -110,3 +116,4 @@ The file starts with `PBMP` and the size of the rest (4 bytes). Parts follow, ea
 - [Siege Studio, `bitmap.cpp`](https://github.com/open-siege/siege-studio/blob/4dc5e31441fc33cfdcdac68f18f6e7fc5541ed3e/siege-modules/content/siege-content-3space/src/bmp/bitmap.cpp)
 - [TribesViewer, `CommonData.cpp`](https://github.com/jamesu/TribesViewer/blob/f18bb91ca1398929685b6fec12499f477531729b/TribesViewer/CommonData.cpp)
 - [TribesViewer, `CommonData.h`](https://github.com/jamesu/TribesViewer/blob/f18bb91ca1398929685b6fec12499f477531729b/TribesViewer/CommonData.h)
+- [KQ8R, `bitmap.rs`](https://github.com/Eric-lz/KQ8R/blob/0a4ab04b3b6a7f66df9f2a35cea419f1bbc2fe98/crates/kq8-data/src/bitmap.rs)

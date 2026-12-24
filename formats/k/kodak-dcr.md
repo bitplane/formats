@@ -66,6 +66,7 @@ None recorded yet.
 
 - [Kodak DC40/DC50/DC120 (KDC)](../k/kodak-dc40-dc50-dc120.md): Kodak's consumer cameras
 - [TIFF](../t/tiff.md): the file structure
+- [Kodak DCS 200 (KC2)](../k/kodak-dcs-200-kc2.md): the raw file of an earlier DCS camera, without a TIFF structure
 
 ## Technical specification
 

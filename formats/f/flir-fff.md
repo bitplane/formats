@@ -3,7 +3,7 @@ id: flir-fff
 name: "FLIR FFF"
 also_known_as: ["FLIR File Format", "FLIR SEQ"]
 kinds: ["raster", "scientific or geospatial"]
-extensions: ["fff", "seq", "fcf"]
+extensions: ["fff", "seq", "fcf", "csq"]
 mime_types: []
 platforms: ["thermal cameras"]
 developers: ["FLIR Systems"]
@@ -39,6 +39,8 @@ In a JPEG file the data is in APP1 segments that start with `FLIR`.
 | `.fcf` | also a film; Thermimage searches it for frames in the same way | [Thermimage](https://github.com/gtatters/Thermimage/blob/cb244dac8fffaac50b1ba8bbbf58b7d37b5d96e1/R/frameLocates.R) |
 | inside JPEG | the same block, cut into APP1 segments; there the numbers have the high byte first | [ExifTool](https://github.com/exiftool/exiftool/blob/e326221318b6a720bc2009e9594a32975968f3da/lib/Image/ExifTool/FLIR.pm) |
 
+`.csq` is a further kind of film, which Thermimage calls the compressed video format. Each frame is an FFF block whose raw picture is packed as JPEG-LS.
+
 ## What opens it
 
 | Program | What it does |
@@ -54,6 +56,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [ExifTool: `FLIR.pm`](https://github.com/exiftool/exiftool/blob/e326221318b6a720bc2009e9594a32975968f3da/lib/Image/ExifTool/FLIR.pm): the same as source, with notes on where the facts come from
 - [Thermimage: `frameLocates.R`](https://github.com/gtatters/Thermimage/blob/cb244dac8fffaac50b1ba8bbbf58b7d37b5d96e1/R/frameLocates.R): how to find the frames of a film
 - [FLIR i7: some analysis](http://www.nuage.ch/site/flir-i7-some-analysis/): how one owner found the raw picture in the JPEG files of his camera
+- [Thermimage: `split.pl`](https://github.com/gtatters/Thermimage/blob/cb244dac8fffaac50b1ba8bbbf58b7d37b5d96e1/inst/perl/split.pl): the byte patterns at which films are cut into frames
 
 ## Samples
 
@@ -107,6 +110,8 @@ From ExifTool's source. ExifTool finds the byte order with the version number at
 
 The camera record (20) has the numbers for the change into temperatures, for example the emissivity, the distance, and the constants that ExifTool calls Planck R1, R2, B, F and O.
 
+**Finding the frames of a film.** Thermimage cuts a film at the start of each FFF block. It looks for `46 46 46 00` and the next letters, which are the start of the text at byte 04: `RTP` in `.csq` files, `CAM` in `.seq` files recorded with a camera at a computer, and `CAP` in the older `.fcf` files. The JPEG-LS pictures in `.csq` files start with `FF D8 FF F7`.
+
 ## Open questions and notes
 
 - ExifTool knows two more endings for files with parts of this data: `.gan` (record 05) and `.crs` (record 06).
@@ -120,3 +125,4 @@ The camera record (20) has the numbers for the change into temperatures, for exa
 - [ExifTool: `FLIR.pm`](https://github.com/exiftool/exiftool/blob/e326221318b6a720bc2009e9594a32975968f3da/lib/Image/ExifTool/FLIR.pm)
 - [Thermimage: `frameLocates.R`](https://github.com/gtatters/Thermimage/blob/cb244dac8fffaac50b1ba8bbbf58b7d37b5d96e1/R/frameLocates.R)
 - [FLIR i7: some analysis](http://www.nuage.ch/site/flir-i7-some-analysis/)
+- [Thermimage: `split.pl`](https://github.com/gtatters/Thermimage/blob/cb244dac8fffaac50b1ba8bbbf58b7d37b5d96e1/inst/perl/split.pl)

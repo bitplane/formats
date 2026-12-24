@@ -54,7 +54,7 @@ Not looked for beyond a search by title. RECOIL's list names the program only.
 
 ## Related formats
 
-None recorded yet.
+- Unpacked pictures of the same computers have no page of their own, because only outlines are known. Z's Staff Kid also wrote each colour plane to a file of its own, with the endings `.B1`, `.R1`, `.G1` and `.E1`. `.BLK` files, screen saves of Alice Soft's games among other things, are copies of the screen memory: 640 x 400 pixels, 4 bits each. `.FRM` files, from the paint program Esquisse among others, have the same size and take their colours from a `.PAL` file next to them. The order of the planes is not given for either.
 
 ## Technical specification
 
@@ -74,3 +74,5 @@ The packed data begin with one byte. Its 8 bits, highest first, say which of 8 f
 
 - Date: no source
 - [recoil: `recoil.fu` line 9807](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L9807)
+- [BIN2IMG](https://www.vector.co.jp/soft/dos/art/se007627.html): `.B1`, `.R1`, `.G1` and `.E1`
+- [Picture Fan's list of formats](https://iooiau.net/picturefan/help/formats.html): `.BLK` and `.FRM`
