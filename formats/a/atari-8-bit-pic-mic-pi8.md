@@ -66,7 +66,7 @@ None recorded yet.
 
 ## Related formats
 
-- [GR*](../g/gr.md): the same screens with other endings
+- [Atari 8-bit ANTIC / GTIA screen dump](../a/atari-8-bit-antic-gtia-screen-dump.md): the same screens with other endings
 - [AtariGraphics](../a/atarigraphics.md): a Graphics 15 screen with a second copy for filling
 - [Koala MicroIllustrator](../k/koala-microillustrator.md): also `.pic`, with a header and packing
 - [Atari 8-bit RastaConverter](../a/atari-8-bit-rastaconverter.md): a `.mic` screen with more files next to it that change the colours from line to line

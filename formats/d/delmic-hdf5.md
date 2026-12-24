@@ -3,7 +3,7 @@ id: delmic-hdf5
 name: "Delmic HDF5"
 also_known_as: ["Odemis HDF5"]
 kinds: ["scientific or geospatial"]
-extensions: [".h5"]
+extensions: ["h5"]
 mime_types: []
 platforms: []
 developers: ["Delmic"]
@@ -63,7 +63,7 @@ From RosettaSciIO's source. No second reader was found.
 | Item in an `Acquisition` group | Contents |
 |---|---|
 | `PhysicalData` | text and settings, such as `Title` and `ChannelDescription` |
-| `ImageData/Image` | the numbers, with five dimensions: channel, time, z, y, x |
+| `ImageData/Image` | the numbers, with five dimensions: channel, time (or angle), z, y, x |
 | other sets in `ImageData` | offset and step of each dimension |
 | `SVIData` | hints for showing the picture |
 

@@ -3,7 +3,7 @@ id: phenom-elid
 name: "Phenom ELID"
 also_known_as: ["Element Identification project"]
 kinds: ["scientific or geospatial"]
-extensions: [".elid"]
+extensions: ["elid"]
 mime_types: []
 platforms: []
 developers: ["Thermo Fisher Scientific"]
@@ -66,7 +66,7 @@ From RosettaSciIO's source. No second reader was found. After unpacking, all num
 | text | length (4 bytes), then UTF-8 |
 | picture | length (4 bytes), then a whole [TIFF](../t/tiff.md) file with the settings of the microscope as XML in a tag |
 | spectrum | energy of the first channel and width of a channel (64-bit floats), number of channels (4 bytes), then the counts |
-| map | width, height and number of channels (4 bytes each), then the counts |
+| map | width, height and number of channels (4 bytes each), energy of the first channel and width of a channel (64-bit floats), settings of the detector, then the counts, row after row |
 
 A count takes as many bytes as it needs: 7 bits in each, the lowest first, and the highest bit is set when more follow. Around a picture come the analyses made on it: spots, lines, areas and maps, each with its place on the picture.
 

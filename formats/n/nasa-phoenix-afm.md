@@ -3,7 +3,7 @@ id: nasa-phoenix-afm
 name: "NASA Phoenix AFM data"
 also_known_as: []
 kinds: ["scientific or geospatial"]
-extensions: [".dat", ".lbl", ".tab"]
+extensions: ["dat", "lbl", "tab"]
 mime_types: []
 platforms: []
 developers: ["NASA"]
@@ -75,7 +75,7 @@ The rows follow. Each row has 8 bytes of its own and then one signed byte per po
 | 6 | 1 | gain G for the heights |
 | 7 | 1 | not used |
 
-Channel 1 is the error signal, channel 2 the height. A height in micrometres is value × 13.6 / 255 / 2^G + Z × 13.6 / 65535. A comment in Gwyddion's source says that this and the sign of the bytes differ from the published description, which must be wrong there. Gwyddion turns the forward rows round, left to right.
+Channel 1 is the error signal, channel 2 the height. A height in micrometres is value × 13.6 / 255 / 2^G + Z × 13.6 / 65535. For the error signal the value in volts is value × 20 / 255 - 0.05, and the zero depends on a setting that is not in the file. Comments in Gwyddion's source disagree with two published statements: that Z has a range of 0 to 255, and, in the header, that the bytes have no sign. Gwyddion turns the forward rows round, left to right.
 
 ## Open questions and notes
 

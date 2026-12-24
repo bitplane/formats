@@ -3,7 +3,7 @@ id: nanosurf-nhf
 name: "Nanosurf NHF"
 also_known_as: ["Nanosurf Studio"]
 kinds: ["scientific or geospatial"]
-extensions: [".nhf"]
+extensions: ["nhf"]
 mime_types: []
 platforms: []
 developers: ["Nanosurf"]
@@ -77,7 +77,7 @@ The top level has one group per measurement, and in version 2 also groups of the
 
 Values are whole numbers. A line between the two calibration values turns them into real ones. In version 2 one extreme value of the number type is kept for "no data", and longer chains of conversions are possible: each is a dataset in the calibration group with a kind (linear, exponential or logarithmic) and its factors.
 
-Row 0 is the bottom line of the picture.
+In a scan that ran upwards, row 0 is the bottom line of the picture.
 
 ## Open questions and notes
 

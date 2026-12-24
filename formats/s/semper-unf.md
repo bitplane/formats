@@ -3,7 +3,7 @@ id: semper-unf
 name: "Semper unformatted file"
 also_known_as: ["SEMPER UNF"]
 kinds: ["scientific or geospatial"]
-extensions: [".unf"]
+extensions: ["unf"]
 mime_types: []
 platforms: []
 developers: []
@@ -87,7 +87,9 @@ From RosettaSciIO's source. No second reader was found. Numbers are little-endia
 | 19 | class |
 | 20 | kind of pixels |
 | 22 to 27 | year less 1900, month, day, hour, minute, second |
-| 28 to 55 | smallest and largest value as text |
+| 28 | length of the next item, or 255 |
+| 29 to 55 | smallest and largest value: text, or two 32-bit floats if number 28 is 255 |
+| 57 to 62 | a third, still higher byte for each of the numbers 7 to 18 |
 | 76 to 99 | step and offset for z, y and x as 32-bit floats |
 | 100 | length of the title |
 | 101 to 244 | title |
