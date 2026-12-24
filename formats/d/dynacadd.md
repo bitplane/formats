@@ -2,7 +2,7 @@
 id: dynacadd
 name: "DynaCADD"
 also_known_as: ["DynaCADD part", "DEF"]
-kinds: ["vector"]
+kinds: ["vector", "3D model or scene"]
 extensions: ["dpt", "prt", "def", "fnt"]
 mime_types: []
 platforms: ["Atari ST", "Amiga", "DOS"]
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["dynaCADDPart", "dynaCADDVectorFont"]
 opened_by: "closed program only"
 status: researched
-needs: ["date", "specification", "reverse engineering"]
+needs: ["date"]
 ---
 
 # DynaCADD
@@ -100,21 +100,60 @@ There is nothing for dimensions, hatching or symbols. The manual says that hatch
 
 ### Parts
 
-Seen in five samples; no description was found. Numbers have the high byte first. After a short header the file is a chain of records. Each starts with 22 bytes: a 16-bit kind, two 32-bit numbers that link it to the records before and after (they are memory addresses, saved as they were), and 12 bytes for its properties. Its floating-point numbers follow: 8 bytes each in version 2.0, 10 bytes in version 1.5.
+No description was found. This was worked out from the 54 samples on DiscMaster, 48 of version 2.0 and 6 of version 1.5. All were read to the last byte, 67,000 objects in all. Nine of the 2D parts and both of the parts with 3D objects were drawn, and they look right. The program was not run.
 
-| Kind | Object | Numbers |
+Numbers have the high byte first. A float has 8 bytes in version 2.0, and in version 1.5 it has 10, the 80-bit kind: sign and exponent in 2 bytes, then 8 bytes with the leading 1 written out. Below, "float" means the kind of the version.
+
+The records begin at 35 in version 2.0 and at 42 in version 1.5. They follow each other without gaps, at odd addresses too, until a kind of `FFFF`.
+
+| In a record | Size | Contents |
+|---|---|---|
+| kind | 2 | see below |
+| length | 2 | only in texts: the number of characters, with a zero at the end |
+| links | 8 | two addresses from the memory of the program. Skip them |
+| properties | 12 | see the next table |
+| numbers | | by kind |
+
+| Property | Meaning |
+|---|---|
+| 0 | the kind again |
+| 1 | layer |
+| 2 | colour, 1 to 15 |
+| 3 | line style, 0 to 63 |
+| 4 | weight, 0 to 2 |
+| 5 to 7 | 80, then a u16: 1 in 2D objects, 2 or 30 in 3D objects |
+| 8, 9 | junk |
+| 10 | u16, number of the group, 0 for none |
+
+Which of the bytes 1, 3 and 4 is the layer, the style and the weight comes from their ranges in the DEF format, and wasn't seen on a screen.
+
+| Kind | Object | Floats |
 |---|---|---|
 | 1 | point | 2 |
-| 2 | line | x and y of both ends |
-| 3, 4 | circle, arc | centre, radius in x and y, turn, start and end angle in radians |
-| 6 to 10, 12 | probably text and dimensions; they hold a position, a size and a font name | |
-| 11 | filled area | 4 points |
+| 2 | line | 4: both ends |
+| 3, 4 | circle, arc | 7: centre, radius along x and y, turn, start and end angle |
+| 6, 7 | ellipse, part of an ellipse | the same |
+| 8 | text | see below |
+| 11 | filled area | 8: four corners |
+| 102 | 3D line | 6 for both ends, then 4 for each of four views |
+| 103, 104 | 3D circle, arc | 11: centre, two radii, turn, start and end angle, three angles of its plane. Then 7 for each of four views |
+| 108 | 3D text | see below |
 
-The samples were all 2D.
+Angles are in radians, anticlockwise.
+
+A **text** has 6 floats: place, width and height of a letter, slant, turn. Then u16 0 or 1, one float, u16 0, and 10 bytes for the name of the font, such as `LEROY_R`. Then 8 floats for the corners of its box, the length again as u16, the characters, and as many bytes of junk. In all 678 texts the box has the height and the turn that the numbers say. A 3D text has 200 bytes in version 2.0 between the properties and the characters: 9 floats that begin with the place, 12 bytes, the font and the box, and ends in the same way.
+
+**Four views.** A 3D object also keeps its picture as it looks in each of four views, as a flat object in the coordinates of the screen. For the lines of `TUTOR3D.PRT` one simple rule for each view turns the 3D ends into the flat ones without any difference: from above, from the front, from the side, and at an angle. A view that isn't used holds junk, as in `3D_SHOW.PRT`. A reader needs only the 3D numbers.
+
+**Dimensions** are a group of lines, two filled areas for the arrows and a text, or the same without a group. Hatching is lines.
+
+A 3D part is a `.prt` file, and has a folder with the same name for its drawings, which are `.dpt` files.
 
 ## Open questions and notes
 
-- The meaning of the 12 bytes of properties, and the kinds for text, dimensions and 3D objects, were not worked out
+- B-splines and Bézier curves, which DEF has, aren't in the samples. Kinds 5, 9, 10 and 12 were not seen
+- The float after the first numbers of a text, 0 or 1/720
+- `.dwg` drawings, which lie beside many of the parts on DiscMaster, were not looked at
 - Many of the parts are dated 19 November 1985, which looks like an unset clock
 
 ## Sources
