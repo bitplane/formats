@@ -43,11 +43,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [NVG-Decoder: nvg2svg.js](https://github.com/WunderWungiel/NVG-Decoder/blob/main/web/nvg2svg.js): the comment at the top describes the whole layout
+- [NVG-Decoder: nvg2svg.js](https://github.com/WunderWungiel/NVG-Decoder/blob/88202132662d8a37c72acfef0227228fc1dee74a/web/nvg2svg.js): the comment at the top describes the whole layout
 
 ## Samples
 
-- [NVG-Decoder: examples](https://github.com/WunderWungiel/NVG-Decoder/tree/main/examples) (not opened)
+- [NVG-Decoder: examples](https://github.com/WunderWungiel/NVG-Decoder/tree/88202132662d8a37c72acfef0227228fc1dee74a/examples) (not opened)
 
 ## Original software
 
@@ -82,7 +82,7 @@ After the header come the number of data blocks and the position of each (16 bit
 | 8 | move, turn or scale what follows |
 | 9, 10, 11 | width, corners and ends, and corner limit of lines |
 
-A data block is a path or a paint. A path has the number of steps, one byte for each step and the values. A paint begins with its kind: 1 one colour, 2 straight gradient, 3 round gradient, 4 list of gradient colours.
+A data block is a path or a paint. A path has the number of steps (16 bits), one byte for each step, filler up to a multiple of 4 and the values. In the byte of a step the lowest bit says that its points count from the last one, and the other bits are the OpenVG number of the step. A paint begins with its kind: 1 one colour, 2 straight gradient, 3 round gradient, 4 list of gradient colours.
 
 ## Open questions and notes
 
@@ -91,5 +91,5 @@ The author of NVG-Decoder studied the encoder `svgtbinencode.exe`. Paths, areas,
 ## Sources
 
 - <https://github.com/WunderWungiel/NVG-Decoder>
-- <https://github.com/WunderWungiel/NVG-Decoder/blob/main/web/nvg2svg.js>
+- <https://github.com/WunderWungiel/NVG-Decoder/blob/88202132662d8a37c72acfef0227228fc1dee74a/web/nvg2svg.js>
 - Date: <https://en.wikipedia.org/wiki/Symbian> (Symbian^3 is from 2010)

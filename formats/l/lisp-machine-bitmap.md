@@ -70,8 +70,9 @@ From Netpbm's source; numbers are little-endian:
 | 23 | 2 | height |
 | 25 | 2 | width rounded up to a multiple of 32 |
 | 27 | 1 | bits per pixel |
+| 28 | 9 | not used |
 
-The pixels follow. Colour pictures lose their colours, because the colour table is not in the file. Some files are a few bits too short because of a bug in the Lisp code.
+The pixels follow at 37, row by row, with the width from offset 25. They are in 4-byte numbers, low byte first, and the first pixel is in the lowest bits. All bits are inverted. A pixel takes 1, 2, 4, 8, 16 or 32 bits: a depth in between is stored in the next larger size. Colour pictures lose their colours, because the colour table is not in the file. Some files are a few bits too short because of a bug in the Lisp code.
 
 ## Open questions and notes
 

@@ -70,7 +70,7 @@ From RECOIL:
 | 11 | tile numbers, 1 byte each, frame by frame, row by row |
 | after those | tile pictures, 8 bytes each |
 
-A tile is 4 × 8 pixels with 2 bits per pixel. There can be 256 different tiles.
+A tile is 4 × 8 pixels with 2 bits per pixel, one byte per row, the leftmost pixel in the highest bits. There can be 256 different tiles.
 
 ## Open questions and notes
 

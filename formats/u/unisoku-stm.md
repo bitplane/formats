@@ -71,4 +71,4 @@ None recorded yet.
 
 - Date: no source
 - [Gwyddion: file formats](http://gwyddion.net/documentation/user-guide-en/file-formats.html)
-- [Bio-Formats: `UnisokuReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/UnisokuReader.java)
+- [Bio-Formats: `UnisokuReader.java`](https://github.com/ome/bioformats/blob/06a96f3988b0c99b3846853006e34b5617c2b92b/components/formats-gpl/src/loci/formats/in/UnisokuReader.java)

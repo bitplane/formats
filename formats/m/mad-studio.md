@@ -76,7 +76,8 @@ From RECOIL's source.
 - `.gr0`, `.gr1` and `.gr2` hold one byte per character; the last two can have five colours at the end.
 - `.gr3` holds 240 bytes of pixels and four colours.
 - `.an2` starts with the number of columns minus 1 and rows minus 1, then the characters.
-- `.tl4` starts with columns and rows. Each character has eight bytes of shape and one byte that switches a colour.
+- `.an4` and `.an5` have the same two numbers, five colours and the characters. Without them, 960 or 480 bytes are a full screen of 40 columns.
+- `.tl4` starts with columns and rows. Each character has eight bytes of shape, 2 bits per pixel, and one byte: if it isn't 0, the value 3 has another colour.
 - `.mpl` starts with the height, four positions and four colours. The shapes of the four players come last, one after another. A newer form has a longer header.
 - `.msl` starts with the height and one colour, then one byte per row with two pixels.
 

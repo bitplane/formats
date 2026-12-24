@@ -93,4 +93,4 @@ The full-resolution image is in one of the subIFDs (the second of two?) of the f
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Samsung_SRW), CC0
 - [libraw](https://github.com/LibRaw/LibRaw)
 - <https://pillow.readthedocs.io/en/latest/handbook/third-party-plugins.html>
-- [LibRaw: `tiff.cpp`](https://github.com/LibRaw/LibRaw/blob/master/src/metadata/tiff.cpp)
+- [LibRaw: `tiff.cpp`](https://github.com/LibRaw/LibRaw/blob/a8f6488f4403ea3bd8d7ec6b16e904b2e82b89b3/src/metadata/tiff.cpp)

@@ -90,5 +90,5 @@ None recorded yet.
 - [dexvert: `src/format/image/nokiaLogoManager.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/nokiaLogoManager.js)
 - [deark: `modules/nokia.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/nokia.c)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 299
-- [Gammu: `gsmlogo.c`](https://github.com/gammu/gammu/blob/master/libgammu/service/gsmlogo.c)
+- [Gammu: `gsmlogo.c`](https://github.com/gammu/gammu/blob/631ec47b1af85c8d15810fe978962fc1d5c14594/libgammu/service/gsmlogo.c)
 - [wuimg: `FORMATS.txt`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/FORMATS.txt)

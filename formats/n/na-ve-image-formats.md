@@ -49,8 +49,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [Naïve Image Formats](https://github.com/google/wuffs/blob/main/doc/spec/nie-spec.md), the full specification
-- [Related work](https://github.com/google/wuffs/blob/main/doc/spec/nie-related-work.md): how the formats compare with others
+- [Naïve Image Formats](https://github.com/google/wuffs/blob/f2828ab7f9c1df8ae4a0494ca623e69e0d99ef1e/doc/spec/nie-spec.md), the full specification
+- [Related work](https://github.com/google/wuffs/blob/f2828ab7f9c1df8ae4a0494ca623e69e0d99ef1e/doc/spec/nie-related-work.md): how the formats compare with others
 
 ## Samples
 
@@ -80,7 +80,7 @@ A NIE file has 16 bytes of header and then the pixels. Little-endian.
 | 8 | 4 | width |
 | 12 | 4 | height |
 
-NIA holds a list of times, each with a whole NIE picture. NII holds only the times, and the pictures are elsewhere. Times are counted in 1/705,600,000 of a second.
+NIA has the same header with `A`. Then come the pictures, each as a time (8 bytes) and a whole NIE file with its header. With 4 bytes per pixel and an odd width and height, 4 zero bytes fill it up. NII holds only the times, and the pictures are elsewhere; bytes 4 to 7 of its header are `FF`. A time says when the picture ends, counted from the start of the animation. Both end with 8 bytes whose highest bit is set: the number of times to play, 0 for ever. Times are counted in 1/705,600,000 of a second.
 
 ## Open questions and notes
 
@@ -92,4 +92,4 @@ None recorded yet.
 - [deark: `modules/nie.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/nie.c)
 - [abydos' format list](http://snisurset.net/code/abydos/)
 - Date: <https://fileformats.archiveteam.org/wiki/Na%C3%AFve_Image_Formats>
-- [Naïve Image Formats](https://github.com/google/wuffs/blob/main/doc/spec/nie-spec.md)
+- [Naïve Image Formats](https://github.com/google/wuffs/blob/f2828ab7f9c1df8ae4a0494ca623e69e0d99ef1e/doc/spec/nie-spec.md)

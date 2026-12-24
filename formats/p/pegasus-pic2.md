@@ -55,7 +55,7 @@ Not all of these have been checked against the table above.
 
 - Konica PC PictureShow v4 ([pcps4.exe, archived](https://web.archive.org/web/20040213073356/http://www.konica.com:80/downloads/files/pcps4.exe)) reportedly supports the format
 - PICPress probably supports it <https://discmaster.textfiles.com/browse/29931/ibm3150-3159/ibm3157.tar/ibm3157/LXTPP383.ZIP>
-- Possible decompression code: [elsdec.c from FFmpeg](https://github.com/FFmpeg/FFmpeg/blob/master/libavcodec/elsdec.c)
+- Possible decompression code: [elsdec.c from FFmpeg](https://github.com/FFmpeg/FFmpeg/blob/2e805fa820716a8576a967d7dd919cbc56bd5345/libavcodec/elsdec.c)
 
 (More research needed, to figure out what can decode PIC2.)
 

@@ -47,7 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [`qfiles.h`](https://github.com/id-Software/Quake-2/blob/master/qcommon/qfiles.h), id Software: the header, in the game's own source
+- [`qfiles.h`](https://github.com/id-Software/Quake-2/blob/372afde46e7defc9dd2d719a1732b8ace1fa096e/qcommon/qfiles.h), id Software: the header, in the game's own source
 - [Quake 2 BSP file format](https://www.flipcode.com/archives/Quake_2_BSP_File_Format.shtml), flipcode: has a section on WAL
 
 ## Samples
@@ -88,5 +88,5 @@ None recorded yet.
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 380
 - [dexvert: `src/format/image/quakeTexture.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/quakeTexture.js)
 - [pillow: `src/PIL/WalImageFile.py`](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/WalImageFile.py)
-- <https://github.com/id-Software/Quake-2/blob/master/qcommon/qfiles.h>
+- <https://github.com/id-Software/Quake-2/blob/372afde46e7defc9dd2d719a1732b8ace1fa096e/qcommon/qfiles.h>
 - <https://www.flipcode.com/archives/Quake_2_BSP_File_Format.shtml>

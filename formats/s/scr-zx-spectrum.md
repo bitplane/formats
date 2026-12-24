@@ -97,7 +97,11 @@ None recorded yet.
 
 ## Technical specification
 
-The first 6,144 bytes are the picture, one bit per pixel. The rows are not in order: the screen has three parts, and in each part the first row of every line of letters comes first, then the second, and so on. The last 768 bytes give each 8x8 block two colours, a brightness and a flash setting.
+The first 6,144 bytes are the picture, one bit per pixel. The rows are not in order: the screen has three parts, and in each part the first row of every line of letters comes first, then the second, and so on. Counted from 0, row y begins at (y ÷ 64) × 2,048 + (y mod 8) × 256 + (y ÷ 8 mod 8) × 32, with whole divisions. The leftmost pixel is in the highest bit.
+
+The last 768 bytes give each 8x8 block two colours, a brightness and a flash setting. Bits 0 to 2 are the colour of the pixels that are 1, bits 3 to 5 that of the others, bit 6 makes both bright, and bit 7 lets them flash. In a colour, 1 is blue, 2 red and 4 green.
+
+ULA+ files have 64 more bytes, the colours, with 3 bits for green, 3 for red and 2 for blue from the top down. Bits 6 and 7 of a block then choose one of four sets of 16: 8 for the pixels that are 1 and then 8 for the others. In Hi-Color files the second 6,144 bytes give two colours to every 8 pixels of a row, in the same order of rows. In Hi-Res files the columns of 8 pixels come from the first and the second 6,144 bytes in turn, and bits 3 to 5 of the last byte are the colour of the pixels that are 1; the others have the opposite colour. The picture has 512 × 192 pixels, and each row is shown twice.
 
 What the ArchiveTeam wiki says:
 

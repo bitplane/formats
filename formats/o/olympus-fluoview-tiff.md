@@ -44,7 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Bio-Formats: Olympus FluoView TIFF](https://bio-formats.readthedocs.io/en/stable/formats/olympus-fluoview-tiff.html)
-- [Bio-Formats: FluoviewReader.java](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/FluoviewReader.java), with the layout of the tag
+- [Bio-Formats: FluoviewReader.java](https://github.com/ome/bioformats/blob/06a96f3988b0c99b3846853006e34b5617c2b92b/components/formats-gpl/src/loci/formats/in/FluoviewReader.java), with the layout of the tag
 - Olympus's own specification, dated 14 November 2002, is held by the Bio-Formats team. They say that they can't pass it on.
 
 ## Samples
@@ -86,4 +86,4 @@ None recorded yet.
 ## Sources
 
 - Date, the date of the maker's specification: <https://bio-formats.readthedocs.io/en/stable/formats/olympus-fluoview-tiff.html>
-- [Bio-Formats: FluoviewReader.java](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/FluoviewReader.java)
+- [Bio-Formats: FluoviewReader.java](https://github.com/ome/bioformats/blob/06a96f3988b0c99b3846853006e34b5617c2b92b/components/formats-gpl/src/loci/formats/in/FluoviewReader.java)

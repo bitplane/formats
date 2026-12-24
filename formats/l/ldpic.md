@@ -68,7 +68,7 @@ The file is a stream of bits, not bytes, and the bits of each number are in reve
 | 8 | step between bytes in screen memory |
 | 8 | bits per repeat count |
 
-Then, over and over: a 1 bit, a count and a value, or a 0 bit and a single value. Bytes are not stored in order. They are written a "step" apart, going back to the top when the end is reached.
+The first bit read is the lowest of its number. Then, over and over: a 1 bit, a count and a value, or a 0 bit and a single value. The count is the whole number of copies. Bytes are not stored in order. The first goes to place step − 1, and each next one a step further. When the end is reached, it goes on at step − 2, and so on down to 0. The screen has 20,480 bytes in modes 0 to 2 and 10,240 in modes 4 and 5.
 
 ## Open questions and notes
 

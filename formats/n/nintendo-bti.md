@@ -79,5 +79,5 @@ The pixels are stored in small tiles, as in TPL files.
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/GameCube>
-- <https://raw.githubusercontent.com/LagoLunatic/gclib/master/README.md>
+- <https://raw.githubusercontent.com/LagoLunatic/gclib/dff7278b54d4b7c94ddb4dfbe3251203f098b3cb/README.md>
 - <https://wiki.tockdom.com/wiki/BTI_%28File_Format%29>

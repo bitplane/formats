@@ -77,12 +77,14 @@ From RECOIL's source.
 | 7 | 1 | kind of picture |
 | 9 | 1 | way of packing; 0 is none |
 | 11 | 2 | length of the header, little-endian |
-| 13 | 1 | bytes in a row |
+| 13 | 1 | bytes in a row of both pictures together; one picture has half of it |
 | 15 | 1 | rows |
 | 17 | 1 | length of the title |
 | 18 | 2 | `T:`, and then the title |
 
-After the title come `09`, `CM:` and nine colours. The pixels begin where the header ends.
+After the title come `09`, `CM:` and nine colours. The pixels begin where the header ends, first those of one picture, then of the other. Kind `30` has 8 bytes of colours for every two rows after them. Kind `10` uses the first eight colours as two sets of four, background first: rows 0, 2, 4 and so on of the first picture take the second set and the rows between them the first set. In the second picture it is the other way round.
+
+Packed data begin with 16 bytes, the first of them `PCK`. Then come the lengths of codes, 4 bits each with the high half first: 64 for lengths, 256 for distances and 256 for bytes. The codes are given out from the shortest to the longest, starting with 0, and by value where the lengths are equal; length 0 means that the value isn't used. In the stream of bits, highest first, 0 is followed by the code of a byte. 1 is followed by the code of a distance and then that of a length. Both are stored less 2, and a distance of 1 is the last byte written.
 
 ## Open questions and notes
 

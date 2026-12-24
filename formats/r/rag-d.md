@@ -69,7 +69,7 @@ Numbers are big-endian.
 | 6 | 2 | packing; only 0 (none) is used |
 | 8 | 4 | length of the pixels, for one row too few |
 | 12 | 2 | width, which divides by 16 |
-| 14 | 2 | height |
+| 14 | 2 | height, less 1 |
 | 16 | 2 | bits per pixel |
 | 18 | 4 | length of the palette, 32 or 1024 |
 | 22 | 8 | flags |

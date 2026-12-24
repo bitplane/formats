@@ -67,7 +67,7 @@ None recorded yet.
 
 ## Technical specification
 
-A header of 1,024 bytes, an optional extended header, and then the values.
+A header of 1,024 bytes, an optional extended header, and then the values, slice by slice. In each slice the lowest row comes first.
 
 | Offset | Size | Meaning |
 |---|---|---|
@@ -101,4 +101,4 @@ None recorded yet.
 - Date: <https://www.ccpem.ac.uk/mrc-format/>
 - [MRC2014](https://www.ccpem.ac.uk/mrc-format/mrc2014/)
 - <https://bio3d.colorado.edu/imod/doc/mrc_format.txt>
-- [Bio-Formats: `MRCReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/MRCReader.java)
+- [Bio-Formats: `MRCReader.java`](https://github.com/ome/bioformats/blob/06a96f3988b0c99b3846853006e34b5617c2b92b/components/formats-gpl/src/loci/formats/in/MRCReader.java)

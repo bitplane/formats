@@ -86,7 +86,7 @@ A 128-byte header, a tile index, the tiles, then optionally a preview index and 
 | 38 | 2, big | dots per inch; 0 or above 400 means 200 |
 | 41 | 80 | text from the aperture card |
 
-Each index entry is 4 bytes: tile number, a flag set when the tile is stored uncompressed, and the tile's size (little-endian). Tiles are 512 × 512 pixels, numbered left to right and top to bottom. Each is compressed on its own with Group 4, or stored raw as 32,768 bytes when that would be smaller.
+Each index entry is 4 bytes: tile number, a flag set when the tile is stored uncompressed, and the tile's size (little-endian). Tiles are 512 × 512 pixels, numbered left to right and top to bottom. Each is compressed on its own with Group 4, or stored raw as 32,768 bytes when that would be smaller. A 1 is black, and the leftmost pixel is in the highest bit. With more than 252 tiles the tile numbers are all 0, and the entries are in the order of the tiles.
 
 ## Open questions and notes
 

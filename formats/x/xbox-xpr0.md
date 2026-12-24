@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-Low byte first. After the signature come the size of the file and the size of the header. Then there is a list of resources, which ends with `FFFFFFFF` (hex). Each has its kind, such as a texture, and the place of its data. For a texture, the same numbers that go to the graphics chip give the format, the width, the height and the number of smaller copies. The header is filled up with `AD` to a multiple of 2048 bytes.
+Low byte first. After the signature come the size of the file and the size of the header. Then there is a list of resources, which ends with `FFFFFFFF` (hex). Each has its kind, such as a texture, and the place of its data. A resource has its kind (bits 16 to 18 of the first 4 bytes; 4 is a texture), the place of its data (4) and 4 zero bytes. A texture has 8 more bytes. In the first 4, from the lowest bit: 4 bits not explained, 4 for the number of dimensions, 8 for the format, 4 for the number of sizes, and 4 each for width, height and depth, as powers of 2. If those three are 0, the other 4 bytes give the size: 12 bits for the width less 1, 12 for the height less 1, 8 for the depth less 1. The header is filled up with `AD` to a multiple of 2048 bytes.
 
 ## Open questions and notes
 

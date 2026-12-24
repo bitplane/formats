@@ -51,7 +51,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [NVG-Decoder: nvg2svg.js](https://github.com/WunderWungiel/NVG-Decoder/blob/main/web/nvg2svg.js): the comment at the top describes the whole layout. It was worked out from the encoder in the Symbian^3 developer kit and from an older converter.
+- [NVG-Decoder: nvg2svg.js](https://github.com/WunderWungiel/NVG-Decoder/blob/88202132662d8a37c72acfef0227228fc1dee74a/web/nvg2svg.js): the comment at the top describes the whole layout. It was worked out from the encoder in the Symbian^3 developer kit and from an older converter.
 
 ## Samples
 
@@ -94,6 +94,6 @@ The page of NvgConvSymbian thanks Wunder Wungiel for the decoder it is based on,
 
 - <https://sourceforge.net/projects/svgb2svg/>
 - <https://github.com/zaiood999/NvgConvSymbian>
-- <https://github.com/WunderWungiel/NVG-Decoder/blob/main/web/nvg2svg.js>
-- [svgb_decoder.cpp](https://github.com/huellif/svgb2svg/blob/master/svgb_decoder.cpp), a copy of svgb2svg's source; it has the same four signatures and codes
+- <https://github.com/WunderWungiel/NVG-Decoder/blob/88202132662d8a37c72acfef0227228fc1dee74a/web/nvg2svg.js>
+- [svgb_decoder.cpp](https://github.com/huellif/svgb2svg/blob/97e1895b410292677876a2c56608a1306a85fd15/svgb_decoder.cpp), a copy of svgb2svg's source; it has the same four signatures and codes
 - Date: no source

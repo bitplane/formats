@@ -46,7 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 None found from Apple.
 
-- [Partial decoding of file format](https://github.com/AlanQuatermain/unirast/blob/master/partial_decode.txt), Alan Quatermain
+- [Partial decoding of file format](https://github.com/AlanQuatermain/unirast/blob/f13000e7f9068e3d13cad22f1264365b2a001260/partial_decode.txt), Alan Quatermain
 - [Grammar file](https://www.synalysis.net/Grammars/urf.grammar) for the program Synalyze It!
 
 ## Samples
@@ -77,7 +77,7 @@ Numbers are big-endian. The file header has 12 bytes: the signature and the numb
 | 16 | 4 | height |
 | 20 | 4 | dots per inch |
 
-A row begins with a byte that says how often the whole row is repeated. Then come codes. From 0 to 127, the next pixel is repeated that number plus 1 times. From 129 to 255, that many different pixels follow, counted as 257 less the code. 128 fills the rest of the row.
+A row begins with a byte that says how often the whole row is repeated; 0 means that it stands once. Then come codes. From 0 to 127, the next pixel is repeated that number plus 1 times. From 129 to 255, that many different pixels follow, counted as 257 less the code. 128 fills the rest of the row with white.
 
 ## Open questions and notes
 
@@ -87,9 +87,9 @@ None recorded yet.
 
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Unirast), CC0
 - <https://raw.githubusercontent.com/OpenPrinting/cups-filters/1.28.17/filter/urftopdf.cpp>
-- <https://github.com/AlanQuatermain/unirast/blob/master/partial_decode.txt>
+- <https://github.com/AlanQuatermain/unirast/blob/f13000e7f9068e3d13cad22f1264365b2a001260/partial_decode.txt>
 - Date: <https://raw.githubusercontent.com/OpenPrinting/cups-filters/1.28.17/filter/urftopdf.cpp>
-- [CUPS: `cups/raster-stream.c`](https://github.com/OpenPrinting/cups/blob/master/cups/raster-stream.c)
+- [CUPS: `cups/raster-stream.c`](https://github.com/OpenPrinting/cups/blob/c65997923d90a2b79220d39440f80e842c335927/cups/raster-stream.c)
 - <https://www.msweet.org/rasterview/>
 - <https://en.wikipedia.org/wiki/AirPrint>
 - <https://www.synalysis.net/Grammars/urf.grammar>

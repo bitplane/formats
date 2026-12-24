@@ -70,7 +70,9 @@ None known.
 
 ## Technical specification
 
-Low byte first. The header has the signature, some unknown numbers, the version and a product code. Two pictures follow, each with its own header: the vehicle seen at an angle, and from above. Each shows the vehicle from many directions, side by side. The transparency comes first, one byte for each pixel, where 0 is solid and 128 is clear. The colours follow, 16 bits for each pixel. A last byte makes the sum of all bytes a multiple of 256.
+Low byte first. The header has the signature, some unknown numbers, the version and a product code. Two pictures follow, each with its own header: the vehicle seen at an angle, and from above. Each shows the vehicle from many directions, side by side. The transparency comes first, one byte for each pixel, where 0 is solid and 128 is clear. The colours follow, 16 bits for each pixel.
+
+In Netpbm the header is: the signature (16), two numbers, the number of pictures, another number, a text, a number, the version as a text, a number, and the product code as a text. Numbers have 4 bytes, and a text has its length in front as such a number. The header of a picture has 12 unknown bytes, the height (2), the width (2), 2 unknown bytes, the bytes per row (2) and 4 zero bytes. The transparency and the colours each begin with a kind and a length, 4 bytes each. In a colour, bits 11 to 15 are red, 6 to 10 green and 0 to 4 blue; bit 5 is not used. A last byte makes the sum of all bytes a multiple of 256.
 
 ## Open questions and notes
 

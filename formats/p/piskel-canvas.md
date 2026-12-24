@@ -36,7 +36,7 @@ A JSON text file with the keys `modelVersion` and `piskel`.
 | 1 | has `modelVersion` 1; no name, description or speed |
 | current | adds name, description and frames per second; layers can be cut into several PNG pieces; frames can be marked hidden |
 
-From [Piskel's source](https://github.com/piskelapp/piskel/tree/master/src/js/utils/serialization).
+From [Piskel's source](https://github.com/piskelapp/piskel/tree/2c7bf4d8d7532fc6767b96331c4ee68796fdd81b/src/js/utils/serialization).
 
 ## What opens it
 
@@ -48,7 +48,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [Piskel: `Serializer.ts` and `Deserializer.ts`](https://github.com/piskelapp/piskel/tree/master/src/js/utils/serialization)
+- [Piskel: `Serializer.ts` and `Deserializer.ts`](https://github.com/piskelapp/piskel/tree/2c7bf4d8d7532fc6767b96331c4ee68796fdd81b/src/js/utils/serialization)
 - <https://piskelapp.com>
 
 ## Samples
@@ -104,4 +104,4 @@ None recorded yet.
 - Date: <https://github.com/piskelapp/piskel>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Piskel_canvas), CC0
 - <https://github.com/piskelapp/piskel>
-- <https://github.com/piskelapp/piskel/tree/master/src/js/utils/serialization>
+- <https://github.com/piskelapp/piskel/tree/2c7bf4d8d7532fc6767b96331c4ee68796fdd81b/src/js/utils/serialization>

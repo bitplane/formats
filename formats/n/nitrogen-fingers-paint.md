@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [COS 4: Paintutils image](https://github.com/oeed/CraftOS-Standards/blob/master/standards/4-paint.md), CraftOS Standards
+- [COS 4: Paintutils image](https://github.com/oeed/CraftOS-Standards/blob/6821bc6019a9d306da08a33ecaf4759131c3e52b/standards/4-paint.md), CraftOS Standards
 - [paintutils](https://tweaked.cc/module/paintutils.html), CC: Tweaked
 - [colors](https://tweaked.cc/module/colors.html), CC: Tweaked: the colour table
 
@@ -84,4 +84,4 @@ None recorded yet.
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Nitrogen_Fingers_Paint), CC0
 - <https://tweaked.cc/module/paintutils.html>
-- <https://github.com/oeed/CraftOS-Standards/blob/master/standards/4-paint.md>
+- <https://github.com/oeed/CraftOS-Standards/blob/6821bc6019a9d306da08a33ecaf4759131c3e52b/standards/4-paint.md>

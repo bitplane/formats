@@ -84,6 +84,10 @@ From RECOIL's source.
 
 Then come the colours of every row and the pixels. The pixels are stored in the usual way of the Atari ST.
 
+The lower 2 bits at offset 4 are 0 for 9 bits, 1 for 12 and 3 for 15; bit 2 says that there are two pictures, one after the other. The colours are one stream of bits, highest bit first, filled up to 2 bytes at its end.
+
+A row starts with colours 1 to 15 from the stream (6 to 15 in mode 3, where the first six stay from the row before). In the other modes colour 0 is black. Then colours are replaced one at a time, again from 0, while the row is drawn: the first change is before pixel 33, 9, 4 or 69 in modes 0 to 3. The next is 4 pixels later in modes 0 and 3, 4 and 16 in turn in mode 1, and 8 in mode 2. In modes 0 and 3 there are longer steps after change 15 (88 or 112 pixels), 31 (12) and 37 (100), counted from 0. In modes 0, 1 and 2, change 32, 16 or 32 is black and not in the file.
+
 ## Open questions and notes
 
 None recorded yet.

@@ -83,7 +83,7 @@ None recorded yet.
 
 ## Sources
 
-- <https://raw.githubusercontent.com/ome/bio-formats-documentation/master/sphinx/about/whats-new.rst>
+- <https://raw.githubusercontent.com/ome/bio-formats-documentation/f6ce28626b8f709ee1b07c2711c77b12ec2e7f21/sphinx/about/whats-new.rst>
 - [Bio-Formats format table](https://bio-formats.readthedocs.io/en/stable/supported-formats.html)
 - Date: [journal record](https://doi.org/10.1038/nprot.2015.111), October 2015
 - <https://raw.githubusercontent.com/JaneliaSciComp/keller-lab-block-filetype/master/README.md>

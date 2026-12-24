@@ -70,7 +70,7 @@ From LibRaw's source. The file begins with lines of text, each a name, `=` and a
 | `HDR` | where the preview begins |
 | `ORI` | how the camera was held |
 
-The preview has 2 bytes per pixel. The picture follows it, with 10 bits per pixel. Eight pixels take 10 bytes, but the last three of them belong to a place in the second part of the picture.
+The preview has 2 bytes per pixel. The picture follows it, with 10 bits per pixel. Eight pixels take 10 bytes, but the last three of them belong to a place in the second part of the picture. The 10 bytes are five numbers of 2 bytes, high byte first. The lowest 10 bits of each are the next pixel of the first part. The highest 6 bits of all five together are 30 bits, which are the next three pixels of the second part, the first in the highest bits. The second part begins at pixel width × height × 5 ÷ 8.
 
 ## Open questions and notes
 

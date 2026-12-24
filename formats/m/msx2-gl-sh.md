@@ -71,7 +71,7 @@ From RECOIL's source. Little-endian.
 |---|---|---|
 | 0 | 2 | width |
 | 2 | 2 | height |
-| 4 | | pixels, without gaps between the rows |
+| 4 | | pixels, without gaps between the rows; the leftmost pixel is in the highest bits |
 
 | Kind | Pixels |
 |---|---|
@@ -81,9 +81,9 @@ From RECOIL's source. Little-endian.
 
 ### MSX2+ kinds (`.gla`, `.glb`, `.glc`, `.gls`)
 
-From RECOIL's source. Little-endian: two bytes for the width, two for the height, then one byte per pixel. Four pixels in a row share their colour ("YJK") and differ in brightness.
+From RECOIL's source. Little-endian: two bytes for the width, two for the height, then one byte per pixel. Four pixels in a row share their colour ("YJK") and differ in brightness. The brightness Y is in the highest 5 bits of each byte. The lowest 3 bits of the first and second byte are the low and the high half of K, those of the third and fourth of J; both are signed numbers of 6 bits. Red is Y + J, green Y + K, and blue (5 × Y − 2 × J − K + 2) ÷ 4, each kept between 0 and 31.
 
-`.gla`, `.glb`, `.sha` and `.shb` files are for screen 10, where single pixels can have one of 16 colours instead. These colours may be in a file with the same name and `.pla`. The others are for screen 12.
+`.gla`, `.glb`, `.sha` and `.shb` files are for screen 10, where single pixels can have one of 16 colours instead: if bit 3 is set, the highest 4 bits are its number. These colours may be in a file with the same name and `.pla`. The others are for screen 12.
 
 ## Open questions and notes
 

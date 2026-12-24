@@ -79,7 +79,16 @@ None known.
 
 ## Technical specification
 
-High byte first. The header has the kind, the colour animation (only in kinds 3 to 5), 16 colours and the length of the two parts that follow. The first part has codes: repeat the next word, or copy a number of words. The second part has the words. The words go down each column of the screen, not across. Four sets of columns follow each other.
+High byte first. The header has the kind, the colour animation (only in kinds 3 to 5), 16 colours and the length of the two parts that follow. The first part has codes of one byte:
+
+| Code | Meaning |
+| ---: | --- |
+| 0 | the next two bytes of this part are a count; repeat the next word that often |
+| 1 | the next two bytes of this part are a count; copy so many words |
+| 2 to 127 | repeat the next word that often |
+| 128 to 255 | copy 256 less the code words |
+
+The second part has the words. The length of the first part is in bytes, that of the second in words. The words go down each column of the screen, not across. The first set has the first word of every four in a row of the screen, so columns 0, 4, 8 and so on; then come the columns 1, 5, 9, and the third and fourth set.
 
 What the ArchiveTeam wiki says:
 

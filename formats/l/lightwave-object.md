@@ -85,7 +85,7 @@ The main blocks of `LWOB` are fewer:
 |---|---|
 | `PNTS` | points: x, y, z as 4-byte floats, usually in metres; y is up and z is forward |
 | `SRFS` | names of the surfaces, each ending in a zero and padded to an even length |
-| `POLS` | for each face: number of points, the points by number, and the surface, all in 2 bytes. Points go clockwise as seen from outside. A negative surface means that smaller faces drawn on top follow: their count in 2 bytes, then the faces |
+| `POLS` | for each face: number of points, the points by number, and the surface, all in 2 bytes. Points count from 0, surfaces from 1. Points go clockwise as seen from outside. A negative surface means that smaller faces drawn on top follow: their count in 2 bytes, then the faces |
 | `CRVS` | curves, stored in the same way with 2 bytes of flags at the end |
 | `SURF` | one surface: its name, then smaller blocks whose lengths have only 2 bytes, such as `COLR` (red, green, blue, 0), `FLAG`, `DIFF`, `SPEC` and `TRAN` (256 is 100%) and `RIMG` (name of a picture that it reflects) |
 

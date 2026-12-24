@@ -60,7 +60,11 @@ None recorded yet.
 
 From RECOIL's source. The header is 512 bytes, and the number at byte 506 says how many 2-byte words follow it before the picture. The picture has its own short header with the width and height, each written as one less. A palette of 16 colours may follow, with 4 bytes for each colour in the order blue, red, green and one byte not used. Without it, RECOIL uses standard colours.
 
-The pixels come in blocks of up to 512 bytes. Three layers of flag bits say which bytes are zero, so that only the others are stored.
+The width is at offset 4 of the picture's header, the height at 6. The palette follows at 24 if the 2 bytes before it are not zero. Then come a number of 2-byte words to skip (2 bytes), and the blocks.
+
+A block has the number of pixels (0 ends the picture), x, y, the length of the packed data and the number of unpacked bytes, 2 bytes each, low byte first. The length counts from after its own two bytes. The pixels go straight on from x, y, over the ends of rows. Parts without a block have colour 0.
+
+The packed data begin with one byte. Its 8 bits, highest first, say which of 8 further bytes are stored; the others are 0. The bits of those 8 say the same for 64 bytes, and the bits of those for the unpacked bytes. Then every byte is combined by exclusive or with the one before it as already worked out, from the second on, and after that once more with the byte two places before, from the third on. The result is four planes one after the other, the first for the highest bit of the colour, with the leftmost pixel in the highest bit.
 
 ## Open questions and notes
 

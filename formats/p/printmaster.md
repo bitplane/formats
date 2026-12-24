@@ -117,7 +117,7 @@ Project File Types:
 
 #### Click Art
 
-An SHP file consists of a sequence of image segments. Each segment consists of a 4-byte header that includes the height and width, followed by the image data, followed by a 1-byte trailer.
+An SHP file consists of a sequence of image segments. Each segment consists of a 4-byte header that includes the height and width, followed by the image data, followed by a 1-byte trailer. The first byte is `0B`, the second the height and the third the width. In deark a row has (width + 7) ÷ 8 bytes, the leftmost pixel is in the highest bit, and 1 is black.
 
 ## Open questions and notes
 

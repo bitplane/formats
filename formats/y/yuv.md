@@ -121,7 +121,7 @@ None recorded yet.
 - <https://fourcc.org/pixel-format/yuv-uyvy/>
 - <https://wiki.multimedia.cx/index.php/UYVY>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/NV12), CC0
-- <https://raw.githubusercontent.com/FFmpeg/FFmpeg/master/libavutil/pixdesc.c>
+- <https://raw.githubusercontent.com/FFmpeg/FFmpeg/2e805fa820716a8576a967d7dd919cbc56bd5345/libavutil/pixdesc.c>
 - <https://fourcc.org/pixel-format/yuv-nv12/>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/QTL), CC0
 - <https://www.reaconverter.com/convert/qtl.html>

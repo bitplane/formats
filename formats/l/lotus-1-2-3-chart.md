@@ -68,7 +68,7 @@ None recorded yet.
 
 ## Technical specification
 
-After the header, numbers are 16 bits, high byte first, and 0,0 is the lower left corner. Charts are 3,200 wide and 2,311 high.
+After the header, numbers are 16 bits with a sign, high byte first, and 0,0 is the lower left corner. Charts are 3,200 wide and 2,311 high.
 
 | Byte | Command | Data |
 |---|---|---|
@@ -81,6 +81,8 @@ After the header, numbers are 16 bits, high byte first, and 0,0 is the lower lef
 | `A7` | font | 0 or 1 |
 | `A8` | text | one byte for position and turning, then the text and a zero |
 | `60`–`6F` | end | |
+
+In the byte of a text, the high half is the turning: 0 level, 1 upwards, 2 upside down, 3 downwards. The low half says which point of the text stands at the current place: 0 the centre, 1 the middle of the left edge, 2 of the top, 3 of the right, 4 of the bottom, 5 top left, 6 top right, 7 bottom left, 8 bottom right. The encyclopedia doesn't say how many bytes the number of points takes.
 
 This joins two accounts that agree: Jim Kyle's notes from March 1984 and the Encyclopedia of Graphics File Formats.
 

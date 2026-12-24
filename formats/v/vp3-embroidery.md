@@ -66,6 +66,8 @@ From Jason Weiler's description. Sizes are in thousandths of a millimetre.
 3. The stitches: `78 78 55 55 01 00`, another text, and the number of colours.
 4. For each colour, the distance to the next one, a position and the stitches.
 
+Numbers have the high byte first. A stitch is two signed bytes, the step across and the step down, as pyembroidery reads them. If the first is `80`, the second is a code: 1 means that the two steps follow with 2 bytes each, and after them 2 more bytes (`80 02`); 3 means that the thread is cut.
+
 ## Open questions and notes
 
 None recorded yet.

@@ -69,7 +69,7 @@ Tile Maker, the editor that writes these files, usually comes with both games.
 
 ## Technical specification
 
-The file is a row of tiles, normally 42. Each has 40×40 pixels in 16 colours and takes 800 bytes. The colours are fixed and are not in the file.
+The file is a row of tiles, normally 42. Each has 40×40 pixels in 16 colours and takes 800 bytes: two pixels per byte, the left one in the high half, 20 bytes per row. The colours are fixed and are not in the file. They are nearly those of the PC, but deark has 2 as `005500`, 8 as `555555`, 10 as `00AA00`, 9 as `5555FF`, and 11 to 15 without any `55`.
 
 The first 21 or 22 bytes can hold a name instead of pixels. This seems to be so when the first byte is not 0, but some files break the rule. The programs then draw the replaced pixels as 0. The editor and Tile Match count 21 bytes, while Mah Jongg counts 22 and ignores the last.
 

@@ -79,7 +79,7 @@ From FFmpeg's source, for one picture of version 8 or 9. Numbers are little-endi
 | 84 | 1 | bits per pixel: 8, 16 or 32 |
 | 87 | 1 | flags |
 
-With 8 bits, 256 colours of 4 bytes follow. Then come 4 bytes and the pixels. For DXT pictures the number of bits is 16.
+With 8 bits, 256 colours of 4 bytes follow: red, green, blue, alpha. Then come 4 bytes and the pixels. With 32 bits, FFmpeg takes the pixels straight after byte 88, without the 4 bytes, and as red, green, blue, alpha. The numbers 21 and 22 that it accepts stand for blue first in Direct3D, so this looks like a slip. For DXT pictures the number of bits is 16.
 
 ## Open questions and notes
 

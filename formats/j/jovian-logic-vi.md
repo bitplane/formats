@@ -86,7 +86,7 @@ Multi-byte integers are little-endian. Offsets are in bytes, from the beginning 
 | 12 | 2 | pal_offset | Offset of the palette data |
 | 14 | 2 | image_offset | Offset of the image data |
 | pal_offset | pal_length×3 | palette_data | Only present for paletted images. |
-| image_offset |  | image_data | Pixels are in left-to-right, top-to-bottom order. Rows are padded to the next byte boundary. |
+| image_offset |  | image_data | Pixels are in left-to-right, top-to-bottom order. Rows are padded to the next byte boundary. In deark, 6-bit grey takes one byte per pixel, 24-bit pixels are red, green, blue, and 16-bit pixels have the low byte first and red in the highest bits. |
 
 ## Open questions and notes
 

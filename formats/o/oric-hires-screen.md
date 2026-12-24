@@ -72,6 +72,8 @@ None recorded yet.
 
 Every row has 40 bytes, and a byte is 6 pixels. In a group of six there can be only two colours, the ink and the background. A byte can also change the ink or the background for the rest of the row, and then its own six pixels show only the background. The highest bit turns the colours into their opposites.
 
+If bits 5 and 6 of a byte are both 0, it is such a change: 0 to 7 set the ink, 16 to 23 the background, and other values only show the background. Else the lowest 6 bits are the pixels, the leftmost in bit 5, and 1 is ink. Every row starts with white ink (7) on black (0). The colours are 1 red, 2 green, 4 blue and their sums.
+
 The tape header has a few fixed bytes, the first and last address of the data, and a name that ends with a zero.
 
 ## Open questions and notes

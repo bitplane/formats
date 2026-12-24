@@ -32,7 +32,7 @@ PaintShop is a black-and-white paint program for the Atari ST, written between 1
 
 | Variant | What it is | Source |
 |---|---|---|
-| `.psc` | compressed, any size; PaintShop itself stops at 640x400 | [author's description](https://github.com/thmuch/tosgem-image-reader/blob/main/docs/PaintShopCompressed.md) |
+| `.psc` | compressed, any size; PaintShop itself stops at 640x400 | [author's description](https://github.com/thmuch/tosgem-image-reader/blob/510aeed2e3ca3df8330f7a95a849899ef7f0df78/docs/PaintShopCompressed.md) |
 | `.da4` | plain 640x800 bitmap | [RECOIL's `recoil.fu`, line 12461](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L12461) |
 
 PRONOM: [fmt/1733](https://pronom.nationalarchives.gov.uk/fmt/1733), PaintShop Plus Compressed Format.
@@ -48,7 +48,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [PaintShop Compressed (PSC)](https://github.com/thmuch/tosgem-image-reader/blob/main/docs/PaintShopCompressed.md), by the program's author, from the manual's appendix
+- [PaintShop Compressed (PSC)](https://github.com/thmuch/tosgem-image-reader/blob/510aeed2e3ca3df8330f7a95a849899ef7f0df78/docs/PaintShopCompressed.md), by the program's author, from the manual's appendix
 
 ## Samples
 
@@ -66,7 +66,7 @@ None recorded yet.
 
 Big-endian, one bit per pixel. The header is 14 bytes: `tm89`, four bytes for the program, a byte that is always 2, a header length, then width minus 1 and height minus 1 as 16-bit words.
 
-The rest works a line at a time, each with a control byte: 0 is a white line, 200 a black one, 10 and 12 repeat the last line, 100 and 102 fill a line with a repeated byte or word, 110 is followed by a plain line, and 255 ends the file. Control byte 99 right after the header means the whole picture is uncompressed.
+The rest works a line at a time, each with a control byte: 0 is a white line, 200 a black one, 10 and 12 repeat the last line (the next byte plus 1, or plus 257, times), 100 and 102 fill a line with a repeated byte or word, 110 is followed by a plain line, and 255 ends the file. Control byte 99 right after the header means the whole picture is uncompressed. A row is filled up to a whole byte, the leftmost pixel is in the highest bit, and 1 is black.
 
 ## Open questions and notes
 
@@ -74,7 +74,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: the author's [format description](https://github.com/thmuch/tosgem-image-reader/blob/main/docs/PaintShopCompressed.md); version 2.03 is dated [10 November 1992](http://www.atariuptodate.de/en/675/paintshop-plus)
+- Date: the author's [format description](https://github.com/thmuch/tosgem-image-reader/blob/510aeed2e3ca3df8330f7a95a849899ef7f0df78/docs/PaintShopCompressed.md); version 2.03 is dated [10 November 1992](http://www.atariuptodate.de/en/675/paintshop-plus)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PaintShop_(Atari_ST)), CC0
 - [dexvert: `src/format/image/paintShop.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/paintShop.js)
 - [recoil: `recoil.fu` line 12552](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L12552)

@@ -85,7 +85,9 @@ None known.
 
 Low byte first. The header has the model, three fixed bytes, a comment of 42 characters and the length of the data. Then comes the item: its kind, its name and its data. For the TI-83+ and similar models the data is a length and the pixels, eight in a byte, top line first. For the TI-92 the height and the width come before the pixels, high byte first. A set bit is black. The file ends with a checksum, which is the sum of the data bytes.
 
-In `.8ca` files each pixel has 16 bits, and the bottom line comes first. From the guide and [deark: `modules/tivariable.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/tivariable.c).
+The length of the data is at 53 and the first item at 55. In an item, bytes 2 and 3 are the length of the data and byte 4 is the kind. The data begin 15 bytes into the item, or 17 for `**TI83F*`.
+
+In `.8ca` files each pixel has 16 bits, 5-6-5 with red highest and the low byte first, and the bottom line comes first. A line is filled up to 4 bytes, and the pixels begin 3 bytes into the data, not 2. From the guide and [deark: `modules/tivariable.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/tivariable.c).
 
 ## Open questions and notes
 

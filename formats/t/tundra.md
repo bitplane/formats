@@ -79,13 +79,13 @@ Most numbers are 32-bit unsigned [big-endian](https://fileformats.archiveteam.or
 
 Characters 1, 2, 4, and 6 (corresponding to Ctrl-A, Ctrl-B, Ctrl-D, and Ctrl-F) are the recognized control codes.
 
-Character 1 is followed by two integers (32-bit) setting the new x and y cursor positions. 32 bits are rather overkill since these are setting positions on an 80 x 25 screen.
+Character 1 is followed by two integers (32-bit) setting the new cursor position. The ArchiveTeam wiki has x first and then y, but ansilove's source reads the row first and then the column. 32 bits are rather overkill since these are setting positions on an 80 x 25 screen.
 
-Character 2 is followed by a 24-bit RGB array to set the foreground color.
+Character 2 is followed by the character to show and then the foreground color. In ansilove's source every color here takes 4 bytes: one that is skipped, then red, green, blue.
 
-Character 4 is followed by a 24-bit RGB array to set the background color.
+Character 4 is followed by the character to show and the background color.
 
-Character 6 is followed by two 24-bit RGB arrays to set both the foreground and background color.
+Character 6 is followed by the character to show, the foreground color and the background color.
 
 ## Open questions and notes
 

@@ -62,7 +62,7 @@ From the manual. The file is text. After the first line, each line has a tag and
 
 | Tag | Meaning |
 |---|---|
-| `filename` | the file with the pixels; three times for red, green and blue in separate files |
+| `filename` | the file with the pixels; three times for the colours in separate files. The manual's list has them as red, blue, green, but its example as red, green, blue |
 | `width`, `height` | size in pixels; one of them can often be left out |
 | `planes` | 1 grey, 2 grey with transparency, 3 RGB, 4 RGB with transparency |
 | `header` | number of bytes to skip at the start |
@@ -71,8 +71,13 @@ From the manual. The file is text. After the first line, each line has a tag and
 | `interleave` | 0 by pixel, 1 by line, 2 by plane |
 | `upsidedown` | the lowest line comes first |
 | `format` | `ascii`, `group3` or `group4` |
-| `bitspersample` | 1, 8 or 16 |
-| `bitorder`, `byteorder`, `signed`, `faxoptions` | details of the numbers |
+| `bitspersample` | 1, 8 or 16; 8 if left out |
+| `bitorder` | `msblsb` (used if left out) or `lsbmsb`, for 1 bit |
+| `byteorder` | `motorola` (high byte first; used if left out) or `intel`, for 16 bits |
+| `signed` | the values can be negative |
+| `faxoptions` | `bitreversal`, for Group 4 |
+
+Some of the manual's examples have a tag `channels` where the list has `planes`.
 
 ## Open questions and notes
 

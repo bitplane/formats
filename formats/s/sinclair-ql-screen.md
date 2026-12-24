@@ -63,7 +63,7 @@ None known.
 
 ## Technical specification
 
-A copy of the screen memory, top line first. In mode 4, two bytes hold eight pixels: first the green bits, then the red bits. Green and red together give white. In mode 8, two bytes hold four pixels. The first byte has green and flash bits in turn, the second red and blue. Nothing in the file says which mode it is.
+A copy of the screen memory, top line first. In mode 4, two bytes hold eight pixels: first the green bits, then the red bits. Green and red together give white. In mode 8, two bytes hold four pixels. The first byte has green and flash bits in turn, the second red and blue. The leftmost pixel is in the highest bits: green before flash, red before blue. Nothing in the file says which mode it is.
 
 What the ArchiveTeam wiki says:
 

@@ -82,6 +82,8 @@ None recorded yet.
 
 **MAKI**, big-endian: the 8-byte signature, 4 letters for the computer, 20 bytes of text, sizes, position, width and height, then 16 colours (green, red, blue) at offset 48. From offset 96 come 1000 bytes of flags, more flags, and the pixels. The flags say which pixel pairs differ from the pair two rows (kind A) or four rows (kind B) above. Pictures are always 640×400.
 
+Each of the 8,000 bits at 96 stands for a block of 4 bytes by 4 rows (a byte is two pixels), row of blocks by row of blocks, highest bit first. If it is 1, the next 2 bytes from offset 1,096 on hold a bit for each byte of the block, else all 16 are 0. The pixel data begin where these flags end. Where a flag is 1, the next byte is combined by exclusive or with the byte two or four rows above; where it is 0, that byte is taken as it is. Above the picture everything is 0.
+
 **MAG**, little-endian: the signature, 4 letters for the computer, a text that ends with `1A`, and then a header:
 
 | Offset | Size | Meaning |
@@ -96,7 +98,16 @@ None recorded yet.
 | 24 | 4 + 4 | where the colours of the pixels begin, and their size |
 | 32 | | palette, green, red, blue |
 
-The flags tell which groups of pixels are copies of earlier ones. In some screen modes, pixels are twice as high as wide.
+All places count from the byte after `1A`.
+
+The flags tell which groups of pixels are copies of earlier ones. A row takes one bit of flags A for every 4 bytes, highest bit first. If it is 1, the next byte of flags B is combined by exclusive or with the flag byte at the same place in the row above; if it is 0, that byte stays. It starts as 0. The high half of the flag byte is for the first 2 bytes of pixels, the low half for the next 2:
+
+| Half | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | A | B | C | D | E | F |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| bytes to the left | new | 2 | 4 | 8 | 0 | 2 | 0 | 2 | 4 | 0 | 2 | 4 | 0 | 2 | 4 | 0 |
+| rows up | | 0 | 0 | 0 | 1 | 1 | 2 | 2 | 2 | 4 | 4 | 4 | 8 | 8 | 8 | 16 |
+
+0 takes the next 2 bytes from the colours. The width is right − left + 1, with left rounded down to a multiple of 8 pixels (4 with 256 colours). With 16 colours the left pixel is in the high half of a byte. In some screen modes, pixels are twice as high as wide.
 
 ## Open questions and notes
 

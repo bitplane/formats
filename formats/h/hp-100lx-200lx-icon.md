@@ -82,7 +82,7 @@ Multi-byte integers are little-endian.
 
 | Offset | Length | Field | Observed values | Details |
 |---|---|---|---|---|
-| 0 | 4 | ? | hex: 10 00 10 00 |  |
+| 0 | 4 | ? | hex: 01 00 01 00 |  |
 | 4 | 2 | width | usually 44 | Image width in pixels |
 | 6 | 2 | height | usually 32 | Image height in pixels |
 | 8 |  | image_data |  | Pixels are in left-to-right, top-to-bottom order. 8 pixels per byte, most significant bit first, white is 0. Rows are padded to the next byte boundary. |

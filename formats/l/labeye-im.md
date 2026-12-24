@@ -46,7 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Pillow: IM](https://pillow.readthedocs.io/en/stable/handbook/image-file-formats.html#im)
-- [Pillow's reader](https://github.com/python-pillow/Pillow/blob/main/src/PIL/ImImagePlugin.py), the only description of the layout that was found
+- [Pillow's reader](https://github.com/python-pillow/Pillow/blob/bae84201e5887786e93671b28bba807e5362787a/src/PIL/ImImagePlugin.py), the only description of the layout that was found
 
 ## Samples
 
@@ -70,7 +70,7 @@ From Pillow. The header is lines of `Name: value`:
 - `Lut`: a colour table follows
 - `Name`, `Date`, `Comment`, `Scale (x,y)`, `Digitalization equipment`
 
-The byte `1A` ends the header, and the uncompressed pixels follow. Pillow fills the header up to 512 bytes when it writes one.
+The byte `1A` ends the header. With a `Lut` line, 768 bytes follow: all reds, all greens, all blues. Then come the uncompressed pixels, the lowest row first. In `RGB image` files each row has all its red values, then the green, then the blue ones. In the old `RGB3 image` files the whole green picture comes first, then red, then blue. Pillow fills the header up to 512 bytes when it writes one.
 
 ## Open questions and notes
 
@@ -80,4 +80,4 @@ The byte `1A` ends the header, and the uncompressed pixels follow. Pillow fills 
 
 - Date: no source
 - [dexvert: `src/format/image/labEye.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/labEye.js)
-- [Pillow: `ImImagePlugin.py`](https://github.com/python-pillow/Pillow/blob/main/src/PIL/ImImagePlugin.py)
+- [Pillow: `ImImagePlugin.py`](https://github.com/python-pillow/Pillow/blob/bae84201e5887786e93671b28bba807e5362787a/src/PIL/ImImagePlugin.py)

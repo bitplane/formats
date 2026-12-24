@@ -95,7 +95,7 @@ From the [Library of Congress](https://www.loc.gov/preservation/digital/formats/
 
 - Date: <https://en.wikipedia.org/wiki/JPEG_2000>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/JPM), CC0
-- <https://github.com/uclouvain/openjpeg/blob/master/src/lib/openjp2/jp2.c> line 2868
+- <https://github.com/uclouvain/openjpeg/blob/8314119b067c0fc77834731168daaebd379fdb12/src/lib/openjp2/jp2.c> line 2868
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 253
 - [deark: `modules/bmff.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/bmff.c)
 - <https://www.loc.gov/preservation/digital/formats/fdd/fdd000144.shtml>

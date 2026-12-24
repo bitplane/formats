@@ -64,7 +64,7 @@ From the source of Bio-Formats.
 - `matrix[]` gives width, height and sometimes depth. `bits` gives the bits per value, and `*storage` says whether they are floating-point.
 - `span[]` and `origin[]` give the real size and place of the scan.
 - `slices` and `echoes` say that the series is spread over several files.
-- The pixels follow the text without packing.
+- The pixels follow the text without packing. `bigendian` is 0 if their low byte comes first.
 
 ## Open questions and notes
 
@@ -73,5 +73,5 @@ From the source of Bio-Formats.
 ## Sources
 
 - Date: no source
-- [Bio-Formats: `VarianFDFReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/VarianFDFReader.java)
+- [Bio-Formats: `VarianFDFReader.java`](https://github.com/ome/bioformats/blob/06a96f3988b0c99b3846853006e34b5617c2b92b/components/formats-gpl/src/loci/formats/in/VarianFDFReader.java)
 - [Bio-Formats: version history](https://bio-formats.readthedocs.io/en/stable/about/whats-new.html)

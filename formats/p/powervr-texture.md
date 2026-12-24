@@ -49,7 +49,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [PVR File Format Specification](https://docs.imgtec.com/specifications/pvr-file-format-specification/html/index.html), version 3.0.0, by the maker
-- [Header layouts of the older versions](https://github.com/powervr-graphics/Native_SDK/blob/master/framework/PVRCore/textureio/FileDefinesPVR.h), in the maker's source
+- [Header layouts of the older versions](https://github.com/powervr-graphics/Native_SDK/blob/eadb2b7a7a5fc2432ead5ee64c6155e11764370c/framework/PVRCore/textureio/FileDefinesPVR.h), in the maker's source
 
 ## Samples
 
@@ -68,6 +68,8 @@ None found yet.
 
 Version 3 has these fields after the version number: flags (2 means that the colours are already multiplied by the alpha value), pixel format (64 bits), colour space, channel type, height, width, depth, number of surfaces, number of faces, number of picture sizes, and size of the extra data. All but the pixel format are 32-bit numbers. Extra data follows the header, then the texture.
 
+Versions 1 and 2 have only 32-bit numbers: size of the header, height, width, number of smaller copies, pixel format (lowest 8 bits) with flags, size of the data, bits per pixel, and the masks for red, green, blue and alpha. Version 2 goes on with `PVR!` and the number of surfaces.
+
 If the upper half of the pixel format is 0, the lower half is a number from a list: PVRTC (0 to 3), PVRTC-II, ETC1, DXT/BC, ETC2, EAC, ASTC, Basis Universal and others.
 
 ## Open questions and notes
@@ -77,6 +79,6 @@ None recorded yet.
 ## Sources
 
 - <https://docs.imgtec.com/specifications/pvr-file-format-specification/html/topics/pvr-header-format.html>
-- <https://github.com/powervr-graphics/Native_SDK/blob/master/framework/PVRCore/textureio/FileDefinesPVR.h>
+- <https://github.com/powervr-graphics/Native_SDK/blob/eadb2b7a7a5fc2432ead5ee64c6155e11764370c/framework/PVRCore/textureio/FileDefinesPVR.h>
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `PowerVR PVR texture format (old)`, `(v2.x)` (this one begins `PVR` and the byte 3, which the maker calls version 3)
 - Date: no source

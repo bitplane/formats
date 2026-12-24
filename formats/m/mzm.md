@@ -32,9 +32,9 @@ Begins with `MZM3`, `MZM2` or `MZMX`. The extension is `.mzm`.
 
 | Version | Date | What changed | Source |
 |---|---|---|---|
-| `MZMX` | not found; came with MZX 2.68 | The first kind. At most 255×255 characters, pieces of a board only; its header differs from the table below | [MegaZeux](https://github.com/AliceLR/megazeux/blob/master/docs/fileform.html) |
-| `MZM2` | not found; came with MegaZeux 2.80 | Larger sizes, robots and layers | [MegaZeux](https://github.com/AliceLR/megazeux/blob/master/docs/fileform.html), https://fileformats.archiveteam.org/wiki/MZM |
-| `MZM3` | not found; came with MegaZeux 2.84 | Adds the version of MegaZeux to the header | [MegaZeux](https://github.com/AliceLR/megazeux/blob/master/docs/fileform.html) |
+| `MZMX` | not found; came with MZX 2.68 | The first kind. At most 255×255 characters, pieces of a board only; its header differs from the table below | [MegaZeux](https://github.com/AliceLR/megazeux/blob/4693f33154554fb8d925086ea60a6fd7ca180e9e/docs/fileform.html) |
+| `MZM2` | not found; came with MegaZeux 2.80 | Larger sizes, robots and layers | [MegaZeux](https://github.com/AliceLR/megazeux/blob/4693f33154554fb8d925086ea60a6fd7ca180e9e/docs/fileform.html), https://fileformats.archiveteam.org/wiki/MZM |
+| `MZM3` | not found; came with MegaZeux 2.84 | Adds the version of MegaZeux to the header | [MegaZeux](https://github.com/AliceLR/megazeux/blob/4693f33154554fb8d925086ea60a6fd7ca180e9e/docs/fileform.html) |
 
 ## What opens it
 
@@ -47,7 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [MegaZeux file formats](https://github.com/AliceLR/megazeux/blob/master/docs/fileform.html), by the project, under "Image File (.MZM)"
+- [MegaZeux file formats](https://github.com/AliceLR/megazeux/blob/4693f33154554fb8d925086ea60a6fd7ca180e9e/docs/fileform.html), by the project, under "Image File (.MZM)"
 - [MZM](https://fileformats.archiveteam.org/wiki/MZM) on the ArchiveTeam wiki: a short description, in the public domain
 
 ## Samples
@@ -77,7 +77,7 @@ Little-endian.
 | 15 | 2 | version (`MZM3` only) |
 | 16 or 20 | | the characters |
 
-A layer has two bytes for each place: the character and its colour, as in the PC's text mode. A board has more, since each place is a thing in the game. Letters and colours can be changed by the game and are not in the file.
+A layer has two bytes for each place: the character and its colour, as in the PC's text mode. A board has 6 bytes for each place, since each is a thing in the game: its number, a setting, its colour, and the same three for what lies under it. Letters and colours can be changed by the game and are not in the file.
 
 ## Open questions and notes
 
@@ -87,5 +87,5 @@ None recorded yet.
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/MZM), CC0
-- [MegaZeux file formats](https://github.com/AliceLR/megazeux/blob/master/docs/fileform.html)
+- [MegaZeux file formats](https://github.com/AliceLR/megazeux/blob/4693f33154554fb8d925086ea60a6fd7ca180e9e/docs/fileform.html)
 - <https://github.com/AliceLR/megazeux>

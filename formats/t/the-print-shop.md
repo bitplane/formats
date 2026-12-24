@@ -64,7 +64,7 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-- [CiderPress II: Print Shop graphics](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/PrintShop-notes.md): clip art, borders and fonts of the Apple II and IIGS versions
+- [CiderPress II: Print Shop graphics](https://github.com/fadden/CiderPress2/blob/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/PrintShop-notes.md): clip art, borders and fonts of the Apple II and IIGS versions
 
 ## Samples
 
@@ -97,7 +97,7 @@ The Apple II version also has:
 - Borders of 12×12 pixels, in files of 144 or 148 bytes.
 - Fonts with 59 characters, from the space to Z. `@` stands for the chosen picture. The file has 59 widths, 59 heights, the low bytes of 59 addresses, the high bytes, and then the pixels, one bit each, with the lowest bit first. The addresses count from `6000`, where the program loads the file. Fonts made with the Print Shop Companion have 12 more bytes in front.
 
-This is from [CiderPress II's notes](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/PrintShop-notes.md).
+This is from [CiderPress II's notes](https://github.com/fadden/CiderPress2/blob/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/PrintShop-notes.md).
 
 What the ArchiveTeam wiki says:
 
@@ -176,5 +176,5 @@ None recorded yet.
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 638
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 369
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/PrintShop`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/PrintShop)
-- <https://raw.githubusercontent.com/fadden/CiderPress2/main/FileConv/Gfx/PrintShop-notes.md>
-- [CiderPress II: PrintShop-notes.md](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/PrintShop-notes.md)
+- <https://raw.githubusercontent.com/fadden/CiderPress2/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/PrintShop-notes.md>
+- [CiderPress II: PrintShop-notes.md](https://github.com/fadden/CiderPress2/blob/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/PrintShop-notes.md)

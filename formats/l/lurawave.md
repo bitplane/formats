@@ -34,8 +34,8 @@ Names other tools give it: `LuraWave Format bitmap`.
 
 | Version | Date | What changed | Source |
 |---|---|---|---|
-| Older form | by 1998 | Not divided into chunks | [PNGCrushCS notes](https://github.com/Hawkynt/PNGCrushCS/blob/main/Hawkynt.FileFormats.Images/Formats/LuraWave/SPEC.md) |
-| Version 2 | by 2002 | Divided into named chunks | [PNGCrushCS notes](https://github.com/Hawkynt/PNGCrushCS/blob/main/Hawkynt.FileFormats.Images/Formats/LuraWave/SPEC.md) |
+| Older form | by 1998 | Not divided into chunks | [PNGCrushCS notes](https://github.com/Hawkynt/PNGCrushCS/blob/95988469ad164b7bfe605b84417f8775986d2513/Hawkynt.FileFormats.Images/Formats/LuraWave/SPEC.md) |
+| Version 2 | by 2002 | Divided into named chunks | [PNGCrushCS notes](https://github.com/Hawkynt/PNGCrushCS/blob/95988469ad164b7bfe605b84417f8775986d2513/Hawkynt.FileFormats.Images/Formats/LuraWave/SPEC.md) |
 
 ## What opens it
 
@@ -43,7 +43,7 @@ Names other tools give it: `LuraWave Format bitmap`.
 |---|---|
 | LuraWave browser plug-in and SmartCompress | LuraTech's own programs |
 | [MBF plug-ins for ImageJ](https://imagej.net/imagej-wiki-static/LuraWave) | include LuraTech's closed decoder, under a licence bought by McMaster University |
-| [PNGCrushCS](https://github.com/Hawkynt/PNGCrushCS/tree/main/Hawkynt.FileFormats.Images/Formats/LuraWave) (C#) | has a reader and a writer for version 2, checked by its author against LuraTech's decoder |
+| [PNGCrushCS](https://github.com/Hawkynt/PNGCrushCS/tree/95988469ad164b7bfe605b84417f8775986d2513/Hawkynt.FileFormats.Images/Formats/LuraWave) (C#) | has a reader and a writer for version 2, checked by its author against LuraTech's decoder |
 | Konvertor | listed by the ArchiveTeam wiki |
 | XnView | in its format list, but needs a closed or Windows-only part |
 
@@ -51,7 +51,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [PNGCrushCS: LuraWave notes](https://github.com/Hawkynt/PNGCrushCS/blob/main/Hawkynt.FileFormats.Images/Formats/LuraWave/SPEC.md): LuraTech never published the format. These notes were worked out by taking LuraTech's programs apart, and are the only description found.
+- [PNGCrushCS: LuraWave notes](https://github.com/Hawkynt/PNGCrushCS/blob/95988469ad164b7bfe605b84417f8775986d2513/Hawkynt.FileFormats.Images/Formats/LuraWave/SPEC.md): LuraTech never published the format. These notes were worked out by taking LuraTech's programs apart, and are the only description found.
 - [LuraTech website, 2002](http://web.archive.org/web/20020124111936/http://www.luratech.com/) (archived copy)
 
 ## Samples
@@ -74,7 +74,7 @@ For version 2, from the PNGCrushCS notes. Big-endian. After the four-byte start 
 
 | Chunk | Meaning |
 |---|---|
-| `GE` | width, height, colour mode |
+| `GE` | width, height (4 bytes each), colour mode (1), flags (1) |
 | `CB` | size of the coded area, height of a stripe, number of wavelet levels |
 | `QU` | quality |
 | `ST` | length of each stripe |
@@ -85,7 +85,7 @@ For version 2, from the PNGCrushCS notes. Big-endian. After the four-byte start 
 | `PR` | other data |
 | `DT` | last chunk; the picture data follows |
 
-The picture is split with the reversible 5/3 wavelet, which works in whole numbers.
+The picture is split with the reversible 5/3 wavelet, which works in whole numbers. The notes also describe how the numbers are packed and the 13 colour modes. A reader needs both, and they are too long for this page.
 
 ## Open questions and notes
 
@@ -96,10 +96,10 @@ The picture is split with the reversible 5/3 wavelet, which works in whole numbe
 
 - Date: <http://fileformats.archiveteam.org/wiki/LuraWave>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/LuraWave), CC0
-- <https://github.com/Hawkynt/PNGCrushCS/tree/main/Hawkynt.FileFormats.Images/Formats/LuraWave>
+- <https://github.com/Hawkynt/PNGCrushCS/tree/95988469ad164b7bfe605b84417f8775986d2513/Hawkynt.FileFormats.Images/Formats/LuraWave>
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 254
 - <https://imagej.net/imagej-wiki-static/LuraWave>
 - [dexvert: `src/format/image/luraWave.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/luraWave.js)
 - <https://archive.org/details/tucows_59712_LuraWave_Browser_Plug-In>
-- [PNGCrushCS: LuraWave notes](https://github.com/Hawkynt/PNGCrushCS/blob/main/Hawkynt.FileFormats.Images/Formats/LuraWave/SPEC.md)
+- [PNGCrushCS: LuraWave notes](https://github.com/Hawkynt/PNGCrushCS/blob/95988469ad164b7bfe605b84417f8775986d2513/Hawkynt.FileFormats.Images/Formats/LuraWave/SPEC.md)
 - [TrID definitions](https://mark0.net/soft-trid-deflist.html)

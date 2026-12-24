@@ -67,7 +67,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [General information on MAX files and the MAX to PDF Converter utility](http://nuance.custhelp.com/app/answers/detail/a_id/6327/~/general-information-on-max-files-and-the-max-to-pdf-converter-utility)
 - [Converting MAX to PDF (instructional video)](https://www.youtube.com/watch?v=e9Q05nxV_8Y)
 - [PaperPort User Guides](http://support.nuance.com/usersguides/default.asp?UsersGuidesProduct=paperport) (dead link, no archived copy found)
-- [Paperman: `filemax.cpp`](https://github.com/sjg20/paperman/blob/master/filemax.cpp): the layout is written out in comments at the top
+- [Paperman: `filemax.cpp`](https://github.com/sjg20/paperman/blob/4c9dee679e459f9e1cbdcadcc5f2098b28a55b31/filemax.cpp): the layout is written out in comments at the top
 
 ## Samples
 
@@ -95,7 +95,7 @@ None recorded yet.
 
 - Date: <https://en.wikipedia.org/wiki/PaperPort>, first released 30 May 1995
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PaperPort_(MAX)), CC0
-- <https://raw.githubusercontent.com/sjg20/paperman/master/README.md>
+- <https://raw.githubusercontent.com/sjg20/paperman/4c9dee679e459f9e1cbdcadcc5f2098b28a55b31/README.md>
 - <https://sourceforge.net/projects/maxview/>
 - [dexvert: `src/format/image/paperPortMAX.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/paperPortMAX.js)
-- [Paperman: `filemax.cpp`](https://github.com/sjg20/paperman/blob/master/filemax.cpp)
+- [Paperman: `filemax.cpp`](https://github.com/sjg20/paperman/blob/4c9dee679e459f9e1cbdcadcc5f2098b28a55b31/filemax.cpp)

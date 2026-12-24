@@ -62,6 +62,10 @@ From RECOIL's source. The picture is cut into small tiles. A tile of 3 bytes hol
 
 The file gives a tile and then the places where it is used: first rectangles, rows and columns, then single places. The byte `FF` ends each list. The places still empty at the end are filled with tiles in reading order.
 
+The screen has 160 × 100 tiles. The three bytes of a tile are blue, red and green; in each, the high half is the upper row and the leftmost pixel is the highest bit. A tile of 4 × 4 pixels has 3 bytes for the upper two rows and 3 for the lower.
+
+A group begins with a byte: 0 or 1 for a tile of 3 bytes (1 in `.kt4`, where it stands twice, one above the other), 2 for a tile of 6 bytes. After the tile come the areas. The first two bytes are, high byte first, two bits for the kind and 14 bits for the place, which is row × 160 + column. Kind 0: right column and bottom row follow; 1: only the right column; 2 or 3: only the bottom row. After `FF` come single places, column and row, until the next `FF`. `FF` in place of a group begins the last part, with one tile for each empty place.
+
 ## Open questions and notes
 
 None recorded yet.

@@ -86,5 +86,5 @@ The pictures follow one another after the first, all with the same size, and the
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/MetaMorph_Stack), CC0
 - [Bio-Formats format table](https://bio-formats.readthedocs.io/en/stable/supported-formats.html)
 - <https://bio-formats.readthedocs.io/en/stable/formats/metamorph-stack-stk.html>
-- [Bio-Formats: `MetamorphReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/MetamorphReader.java)
-- [tifffile](https://github.com/cgohlke/tifffile/blob/master/tifffile/tifffile.py)
+- [Bio-Formats: `MetamorphReader.java`](https://github.com/ome/bioformats/blob/06a96f3988b0c99b3846853006e34b5617c2b92b/components/formats-gpl/src/loci/formats/in/MetamorphReader.java)
+- [tifffile](https://github.com/cgohlke/tifffile/blob/dd50937018a11e07a42a8ed966932153947eb9bd/tifffile/tifffile.py)

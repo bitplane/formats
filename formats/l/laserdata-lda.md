@@ -61,7 +61,7 @@ None known.
 
 ## Technical specification
 
-The only description found is the source of PNGCrushCS, a recent program that says it checked its files against XnView. A 512-byte header, little-endian:
+The layout is from the source of PNGCrushCS, a recent program that says it checked its files against XnView. A 512-byte header, little-endian:
 
 | Offset | Size | Field |
 |---|---|---|
@@ -71,7 +71,7 @@ The only description found is the source of PNGCrushCS, a recent program that sa
 | 12 | 1 | compression: 0 none, 2 Group 3, 5 Group 4 |
 | 13 | 1 | bit order; not 0 means the highest bit comes first |
 | 16 | 2 + 2 | vertical and horizontal resolution |
-| 512 | | pixels |
+| 512 | | pixels; rows are filled up to a whole byte |
 
 In uncompressed files a set bit is white.
 

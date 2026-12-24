@@ -70,7 +70,7 @@ Within each block, eight lines are stored, interleaved. The top line is in bytes
 
 SPC files work from top to bottom and left to right.
 
-(This is essentially the [in-memory format of the PCW screen](https://github.com/Zigazou/amstrad-pcw-technical-info/blob/master/video-memory/README.md).)
+(This is essentially the [in-memory format of the PCW screen](https://github.com/Zigazou/amstrad-pcw-technical-info/blob/f92262676b32ce6bcf66fd029b4cc2e7f2948121/video-memory/README.md).)
 
 ### Examples
 

@@ -61,18 +61,18 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-- [TIM2 file format specification, version 4](https://github.com/GirianSeed/tim2/blob/trunk/webtech/tim2v4b_e/tim2.txt), web technology Corp., 2 December 1999, in English
-- [CLUT2 format specification, version 4](https://github.com/GirianSeed/tim2/blob/trunk/webtech/tim2v4b_e/clut2.txt), 18 November 1999
-- [The maker's sample programs in C](https://github.com/GirianSeed/tim2/tree/trunk/webtech/tim2sample_e), among them one that checks files
-- [Sony's changed version of that code](https://github.com/GirianSeed/tim2/tree/trunk/sample), from its development kit
-- [PlayStation 2 GS User's Manual](https://github.com/DarrenRainey/PS2-Programming-Docs/blob/master/GS_Users_Manual.pdf), which the specification refers to for the graphics chip's registers
+- [TIM2 file format specification, version 4](https://github.com/GirianSeed/tim2/blob/47ee95bfe12131df21dfb9830eec0a4a436a7350/webtech/tim2v4b_e/tim2.txt), web technology Corp., 2 December 1999, in English
+- [CLUT2 format specification, version 4](https://github.com/GirianSeed/tim2/blob/47ee95bfe12131df21dfb9830eec0a4a436a7350/webtech/tim2v4b_e/clut2.txt), 18 November 1999
+- [The maker's sample programs in C](https://github.com/GirianSeed/tim2/tree/47ee95bfe12131df21dfb9830eec0a4a436a7350/webtech/tim2sample_e), among them one that checks files
+- [Sony's changed version of that code](https://github.com/GirianSeed/tim2/tree/47ee95bfe12131df21dfb9830eec0a4a436a7350/sample), from its development kit
+- [PlayStation 2 GS User's Manual](https://github.com/DarrenRainey/PS2-Programming-Docs/blob/b13fb347ceebd3f71a0ce978adb15b60c64ed6ec/GS_Users_Manual.pdf), which the specification refers to for the graphics chip's registers
 - The [source of wuimg](https://codeberg.org/kaleido/wuimg) also describes the layout
 
 ## Samples
 
 - [dexvert samples: tim2](https://sembiance.com/fileFormatSamples/image/tim2/)
 - [dexvert samples: tim2TXC](https://sembiance.com/fileFormatSamples/image/tim2TXC/)
-- [The maker's 11 test pictures](https://github.com/GirianSeed/tim2/tree/trunk/webtech/tim2img_e): one for each kind of pixel and palette, one with 128-byte alignment and one with the second palette order
+- [The maker's 11 test pictures](https://github.com/GirianSeed/tim2/tree/47ee95bfe12131df21dfb9830eec0a4a436a7350/webtech/tim2img_e): one for each kind of pixel and palette, one with 128-byte alignment and one with the second palette order
 
 ## Original software
 
@@ -118,7 +118,7 @@ Each picture starts at a multiple of the alignment, and so do its pixels and its
 
 **User space.** What is left of the header is free for the program. It may begin with an extended header of 16 bytes: `eXt` and a zero byte, the size of the used space with this header, the size of the user's data, and 4 zero bytes. A comment in ASCII that ends with a zero byte can follow the user's data.
 
-**Pixels.** The kind is 1 for 16 bits, 2 for 24 bits, 3 for 32 bits, 4 for 4 bits with a palette and 5 for 8 bits with a palette. Colours are red, green, blue, alpha from the lowest bits up. In 16 bits, the colours have 5 bits each and alpha has 1. In 4 bits, the low half of a byte is the first pixel. Each smaller copy starts at a multiple of 16 bytes.
+**Pixels.** The kind is 1 for 16 bits, 2 for 24 bits, 3 for 32 bits, 4 for 4 bits with a palette and 5 for 8 bits with a palette. Colours are red, green, blue, alpha from the lowest bits up. In 16 bits, the colours have 5 bits each and alpha has 1. In 32 bits, an alpha of 128 is fully opaque. In 4 bits, the low half of a byte is the first pixel. Each smaller copy starts at a multiple of 16 bytes.
 
 **Palette.** The low 6 bits of the kind are 0 for none, or 1, 2 or 3 for 16, 24 or 32 bits a colour. Bit 7 is the storage mode (0 for CSM1, 1 for CSM2), and bit 6 marks mixed order for pictures of 16 colours. The palette can hold several sets of 16 or 256 colours.
 
@@ -136,5 +136,5 @@ None recorded yet.
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 418
 - <https://openkh.dev/common/tm2.html>
 - [wuimg: `src/lib/tim2.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/tim2.c)
-- Date, layout and maker: [TIM2 specification, version 4](https://github.com/GirianSeed/tim2/blob/trunk/webtech/tim2v4b_e/tim2.txt), read 2026-12-23
+- Date, layout and maker: [TIM2 specification, version 4](https://github.com/GirianSeed/tim2/blob/47ee95bfe12131df21dfb9830eec0a4a436a7350/webtech/tim2v4b_e/tim2.txt), read 2026-12-23
 - [GirianSeed's archive of web technology's files](https://github.com/GirianSeed/tim2)

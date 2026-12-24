@@ -39,7 +39,7 @@ Scans from GE micro-CT machines use the same signature and the same kind of head
 | Kind | What it holds | Source |
 |---|---|---|
 | Sun TAAC (Visualization File Format) | pictures with a palette, RGB or RGBA | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Sun_TAAC_image) |
-| GE micro-CT | grey 8- or 16-bit slices, or a whole volume in one file | [Bio-Formats: `MicroCTReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/MicroCTReader.java) |
+| GE micro-CT | grey 8- or 16-bit slices, or a whole volume in one file | [Bio-Formats: `MicroCTReader.java`](https://github.com/ome/bioformats/blob/06a96f3988b0c99b3846853006e34b5617c2b92b/components/formats-gpl/src/loci/formats/in/MicroCTReader.java) |
 
 Lists of image formats also name a "DESR VFF", a greyscale bitmap with the extension `.vff`. No document about it was found, and the only `.vff` files that could be traced have the `ncaa` header described here.
 
@@ -64,7 +64,7 @@ Not all of these have been checked against the table above.
 ## Documentation
 
 - [Release notes of the SDSC Image Tools](https://mirrors.nic.funet.fi/pub/graphics/packages/imtools/sun4/release2.0.doc), which say that these files are not Amiga IFF pictures
-- [MicroCTReader.java](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/MicroCTReader.java) shows the header fields
+- [MicroCTReader.java](https://github.com/ome/bioformats/blob/06a96f3988b0c99b3846853006e34b5617c2b92b/components/formats-gpl/src/loci/formats/in/MicroCTReader.java) shows the header fields
 
 ## Samples
 
@@ -105,4 +105,4 @@ From Bio-Formats: `ncaa`, then lines of the form `name=value;`. `rank` gives the
 - [SDSC Image Tools 2.0, release notes](https://mirrors.nic.funet.fi/pub/graphics/packages/imtools/sun4/release2.0.doc)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 433
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DESR_VFF), CC0
-- [Bio-Formats: `MicroCTReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/MicroCTReader.java)
+- [Bio-Formats: `MicroCTReader.java`](https://github.com/ome/bioformats/blob/06a96f3988b0c99b3846853006e34b5617c2b92b/components/formats-gpl/src/loci/formats/in/MicroCTReader.java)

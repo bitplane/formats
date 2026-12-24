@@ -79,7 +79,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Technical specification
 
-From the specification. After the signature come the kind of colour (3 bits) and transparency (1 bit), the bit depth less 8 (4 bits), the colour space (4 bits) and four flags, among them one for animation. The width, the height and the length of the data follow as numbers of varying size: 7 bits per byte, and the top bit says that more follows. Then come optional extra parts (EXIF, colour profile, XMP, settings for an animation) and the HEVC data, whose headers are shortened. A component can have 8 to 14 bits. The loss-free kind uses the same layout.
+From the specification. After the signature come the kind of colour (3 bits) and transparency (1 bit), the bit depth less 8 (4 bits), the colour space (4 bits) and four flags, among them one for animation. The flags are, from the highest bit: extra parts, second bit for transparency, smaller range of values, animation. The kind of colour is 0 grey, 1 and 4 4:2:0, 2 and 5 4:2:2, 3 4:4:4. With the first transparency bit there is an alpha picture; if only the second is set, the fourth picture is the black of CMYK, inverted. The width, the height and the length of the data follow as numbers of varying size: 7 bits per byte, the highest bits first, and the top bit says that more follows. Then come optional extra parts (EXIF, colour profile, XMP, settings for an animation) and the HEVC data, whose headers are shortened. A component can have 8 to 14 bits. The loss-free kind uses the same layout.
 
 ## Open questions and notes
 

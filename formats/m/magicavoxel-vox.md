@@ -32,8 +32,8 @@ Begins with `VOX ` (with a space), then a version number, which is 150 in the pu
 
 | Version | Date | What changed | Source |
 |---|---|---|---|
-| Basic | by 18 October 2016 | Models and a palette | [ephtracy](https://github.com/ephtracy/voxel-model/blob/master/MagicaVoxel-file-format-vox.txt) |
-| Extended | not found | Adds scenes, layers, materials, cameras and colour names. The palette is always stored | [ephtracy](https://github.com/ephtracy/voxel-model/blob/master/MagicaVoxel-file-format-vox-extension.txt) |
+| Basic | by 18 October 2016 | Models and a palette | [ephtracy](https://github.com/ephtracy/voxel-model/blob/3bff8feaa7d94a6237f2c07dc4ca3c3d268ef06c/MagicaVoxel-file-format-vox.txt) |
+| Extended | not found | Adds scenes, layers, materials, cameras and colour names. The palette is always stored | [ephtracy](https://github.com/ephtracy/voxel-model/blob/3bff8feaa7d94a6237f2c07dc4ca3c3d268ef06c/MagicaVoxel-file-format-vox-extension.txt) |
 
 ## What opens it
 
@@ -47,8 +47,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [MagicaVoxel .vox file format](https://github.com/ephtracy/voxel-model/blob/master/MagicaVoxel-file-format-vox.txt), by the program's author
-- [Its extension](https://github.com/ephtracy/voxel-model/blob/master/MagicaVoxel-file-format-vox-extension.txt)
+- [MagicaVoxel .vox file format](https://github.com/ephtracy/voxel-model/blob/3bff8feaa7d94a6237f2c07dc4ca3c3d268ef06c/MagicaVoxel-file-format-vox.txt), by the program's author
+- [Its extension](https://github.com/ephtracy/voxel-model/blob/3bff8feaa7d94a6237f2c07dc4ca3c3d268ef06c/MagicaVoxel-file-format-vox-extension.txt)
 
 ## Samples
 
@@ -71,7 +71,7 @@ Little-endian. After `VOX ` and the version comes one chunk called `MAIN`, which
 | `PACK` | number of models, if there are several (old files) |
 | `SIZE` | size of a model in three directions; the third is up |
 | `XYZI` | number of cubes, then four bytes for each: position and colour number |
-| `RGBA` | palette of 256 colours, where the first entry is colour 1, not 0 |
+| `RGBA` | palette of 256 colours of 4 bytes (red, green, blue, alpha), where the first entry is colour 1, not 0 |
 | `nTRN`, `nGRP`, `nSHP` | how the models are placed in a scene |
 | `MATL` | materials, such as metal or glass |
 | `LAYR`, `rOBJ`, `rCAM`, `NOTE`, `IMAP` | layers, drawing settings, cameras, colour names, order of the palette |
@@ -83,6 +83,6 @@ Little-endian. After `VOX ` and the version comes one chunk called `MAIN`, which
 ## Sources
 
 - <https://github.com/dust-engine/dot_vox>
-- Date: [MagicaVoxel .vox file format](https://github.com/ephtracy/voxel-model/blob/master/MagicaVoxel-file-format-vox.txt)
-- [Its extension](https://github.com/ephtracy/voxel-model/blob/master/MagicaVoxel-file-format-vox-extension.txt)
+- Date: [MagicaVoxel .vox file format](https://github.com/ephtracy/voxel-model/blob/3bff8feaa7d94a6237f2c07dc4ca3c3d268ef06c/MagicaVoxel-file-format-vox.txt)
+- [Its extension](https://github.com/ephtracy/voxel-model/blob/3bff8feaa7d94a6237f2c07dc4ca3c3d268ef06c/MagicaVoxel-file-format-vox-extension.txt)
 - <https://github.com/jpaver/opengametools>
