@@ -1,6 +1,6 @@
 # All formats
 
-2881 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+2882 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -2399,6 +2399,7 @@
 |  | [Dogenzaka Lab A picture](formats/d/dogenzaka-lab-a.md) | a | raster | open tool |
 |  | [DQP quilting file](formats/q/quilting-dqp.md) | dqp | vector | closed program only |
 |  | [Dragon Ball texture bundle (PlayStation 2)](formats/d/dragon-ball-texture-bin.md) | bin | texture | open tool |
+|  | [Dreams drawing](formats/d/dreams-drawing.md) |  | vector | nothing found |
 |  | [DREF layered picture](formats/e/emote-dref.md) | dref | raster, catalogue or container | open tool |
 |  | [DSZ embroidery](formats/d/dsz-embroidery.md) | dsz | vector | open tool |
 |  | [Dynamix palettes (PAL, DPL, PPAL, PL98)](formats/d/dynamix-palette.md) | pal dpl spl ppl ipl | raster, game graphics, sprite or bitmap font | open tool |
