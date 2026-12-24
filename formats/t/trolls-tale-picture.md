@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found. [ScummVM's source](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/agi/preagi/picture_troll.cpp) is used here. One search found no other description or reader.
+None found. [ScummVM's source](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/agi/preagi/picture_troll.cpp) is used here. A search of public code found only copies of ScummVM, and no other description turned up.
 
 ## Samples
 
