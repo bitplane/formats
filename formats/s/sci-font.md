@@ -28,6 +28,8 @@ The bitmap font of Sierra's adventure games with the SCI engine. Each character 
 
 There is no signature. In the games the fonts are resources of the kind "font" inside the resource files. The first number is 0 and the second is the number of characters.
 
+The loose `.FON` files of Space Quest V begin with `87 20`.
+
 ## Versions and variants
 
 The Macintosh versions of the 32-bit engine have the high byte first in the numbers.
@@ -46,6 +48,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [ScummVM wiki, Font resource](https://wiki.scummvm.org/index.php/SCI/Specifications/Graphics/Font_resource): the format
 - [ScummVM, `scifont.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/sci/graphics/scifont.cpp): the reader, with notes on faulty fonts
 - [FreeSCI, `sci_font.c`](https://github.com/wjp/freesci-archive/blob/08218c16ae43f90fbc49ef13f240bb75c17e8e15/src/gfx/resource/sci_font.c): a second reader
+- [ModdingWiki, Space Quest V Font](https://moddingwiki.shikadi.net/wiki/Space_Quest_V_Font): the loose files
 
 ## Samples
 
@@ -80,6 +83,8 @@ At each offset there is a character:
 
 Each row is filled up to whole bytes: (width + 7) / 8, rounded down. The highest bit is the leftmost pixel, and 1 is ink. The height of a line only says how far down the next line is. A character can be higher or lower.
 
+**Loose files.** The `.FON` files of Space Quest V have 34 bytes before this: `87`, then `20` (32), the number of bytes to skip, and those 32 bytes. They mostly repeat the start of the font. Offsets still count from the start of the font, after these bytes.
+
 For greyed text ScummVM leaves out every second pixel, in the way of a chessboard.
 
 ## Open questions and notes
@@ -93,3 +98,4 @@ For greyed text ScummVM leaves out every second pixel, in the way of a chessboar
 - [ScummVM wiki, Font resource](https://wiki.scummvm.org/index.php/SCI/Specifications/Graphics/Font_resource)
 - [ScummVM, `scifont.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/sci/graphics/scifont.cpp)
 - [FreeSCI, `sci_font.c`](https://github.com/wjp/freesci-archive/blob/08218c16ae43f90fbc49ef13f240bb75c17e8e15/src/gfx/resource/sci_font.c)
+- [ModdingWiki, Space Quest V Font](https://moddingwiki.shikadi.net/wiki/Space_Quest_V_Font): loose files

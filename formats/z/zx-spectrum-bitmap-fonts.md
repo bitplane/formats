@@ -30,6 +30,7 @@ Letter shapes for the ZX Spectrum. The number in the extension is the width of a
 |---|---|
 | `.ch8`, `.ch6`, `.ch4` | none |
 | `.chx` | `CHX` and two zero bytes at the start |
+| font file of the Spectrum +3 | `PLUS3DOS`, `1A 01 00 80 03 00 00 03 00 03` at the start |
 
 ## Versions and variants
 
@@ -37,18 +38,22 @@ Letter shapes for the ZX Spectrum. The number in the extension is the width of a
 |---|---|
 | `.ch8`, `.ch6`, `.ch4` | black and white letters, 8 lines high |
 | `.chx` | up to 256 large letters, which can have colours |
+| font file of the Spectrum +3 | 96 letters, 8 × 8 pixels, after a header of the disk system +3DOS |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | reads all of these; no writing |
+| RECOIL | reads `.ch8`, `.ch6`, `.ch4` and `.chx`; no writing |
+| [monobit](https://github.com/robhagemans/monobit/blob/806eb16420ab541cd10ea76045e25b43cce14eef/monobit/storage/fontformats/raw/plus3dos.py) (Python) | reads and writes the font file of the Spectrum +3 |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-None found. The layout comes from RECOIL.
+- [monobit: `plus3dos.py`](https://github.com/robhagemans/monobit/blob/806eb16420ab541cd10ea76045e25b43cce14eef/monobit/storage/fontformats/raw/plus3dos.py), source of a reader for the font file of the Spectrum +3
+
+For the others none was found. Their layout comes from RECOIL.
 
 ## Samples
 
@@ -66,6 +71,22 @@ None recorded yet.
 
 In `.ch8` files each letter has eight bytes, one for each line, and a set bit is drawn. In `.chx` files a list of 256 places follows the mark. A letter starts with a byte for "no colours", its width and its height, both in squares of 8x8 pixels. From [RECOIL's `recoil.fu`, line 6912](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L6912).
 
+**Font file of the Spectrum +3.** 896 bytes. Numbers have the low byte first.
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 9 | `PLUS3DOS` and `1A` |
+| 9 | 2 | 1 and 0, the version of the header |
+| 11 | 4 | length of the file, 896 |
+| 15 | 1 | 3, a block of bytes |
+| 16 | 2 | length of the data, 768 |
+| 18 | 2 | place in memory where it is loaded |
+| 20 | 107 | not used here |
+| 127 | 1 | checksum: the sum of the 127 bytes before it, without the high part |
+| 128 | 768 | 96 letters from the space (32) on, 8 bytes each, rows from the top. The highest bit is the left pixel |
+
+From the source of monobit.
+
 ## Open questions and notes
 
 None recorded yet.
@@ -74,3 +95,4 @@ None recorded yet.
 
 - Date: no source
 - [recoil: `recoil.fu` line 6912](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L6912)
+- [monobit: `plus3dos.py`](https://github.com/robhagemans/monobit/blob/806eb16420ab541cd10ea76045e25b43cce14eef/monobit/storage/fontformats/raw/plus3dos.py)
