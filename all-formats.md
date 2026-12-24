@@ -154,7 +154,7 @@
 | ~1985 | [AutoCAD Slide Library](formats/a/autocad-slide-library.md) | slb | vector | open tool |
 | ~1985 | [Autologic GM / GM2 / GM4](formats/a/autologic-gm-gm2-gm4.md) | gm gm2 gm4 | raster | PNGCrushCS only |
 | 1985 | [C.O.L.R. Object Editor](formats/c/c-o-l-r-object-editor.md) | mur pal | game graphics, sprite or bitmap font | open tool |
-| ~1985 | [CADKEY](formats/c/cadkey.md) | ckd prt cdl | vector | closed program only |
+| ~1985 | [CADKEY](formats/c/cadkey.md) | prt ptn ckd cdl | vector | closed program only |
 | <=1985 | [Comprehend picture file](formats/c/comprehend-picture.md) | ms1 | vector, game graphics, sprite or bitmap font | open tool |
 | ~1985 | [Condensed embroidery CND (Melco)](formats/c/condensed-embroidery-cnd.md) | cnd | vector | closed program only |
 | 1985 | [DEGAS image](formats/d/degas-image.md) | pi1 pi2 pi3 suh pc1 pc2 pc3 | raster | library |

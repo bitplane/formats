@@ -42,7 +42,7 @@ None found.
 
 ## Samples
 
-- 8 plans on [Eagles Nest Mac Collection, disc 2](https://discmaster.textfiles.com/browse/21171/), in `CAD & Drafting/ExpertHome` and `ExpertLandsc`
+- 8 plans, and 12 libraries of trees, hedges, pools and garden furniture, on [Eagles Nest Mac Collection, disc 2](https://discmaster.textfiles.com/browse/21171/), in `CAD & Drafting/ExpertHome` and `ExpertLandsc`
 
 ## Original software
 
@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Technical specification
 
-No description was found. This was worked out from the eight samples, which hold 7,959 objects. All were read to the last byte, and the pictures look right. The programs were not run or taken apart.
+No description was found. This was worked out from the eight plans, which hold 7,959 objects. All were read to the last byte, and the pictures look right. The 12 libraries came later and were read to the last byte in the same way, another 4,075 objects. They weren't drawn. The programs were not run or taken apart.
 
 Numbers are big-endian. Coordinates are i16, x before y, with y going down. They are in 1/720 inch on the paper.
 
@@ -71,6 +71,8 @@ Numbers are big-endian. Coordinates are i16, x before y, with y going down. They
 A block is a u16 4, the length as u32, the lower half of the length again as u16, and the data. An empty one is only the 4 and the length 0.
 
 Block 4 has 98 bytes for each layer. They begin with the name, with its length before it. The names are often followed by leftovers.
+
+In four of the libraries block 7 is a list and not a plain block: the 4, the number of blocks as u32, here 1, and then a block of 1,152 bytes, which are 144 patterns of 8 by 8.
 
 Block 9 begins with the scale of the drawing. At offset 24 is the length on paper in inches, and at 28 the real length in feet, both 16.16. 0.25 and 1 mean a quarter of an inch to the foot. The room sizes written in the drawings agree with it, for two of the plans.
 
