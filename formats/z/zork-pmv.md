@@ -94,12 +94,12 @@ Places are counted from the mark `MFRM`; 0 means the frame has no such part.
 | 4 | 4 | not explained |
 | 8 | 2 | width |
 | 10 | 2 | height |
-| 12 | 2 + 2 | place of the commands, and 1 if packed |
+| 12 | 2 + 2 | place of the commands, counted from the start of the picture, and 1 if packed |
 | 16 | 2 + 2 | the same for the pixels |
 | 20 | 2 + 2 | the same for the masks |
 | 24 | 2 | bytes of commands for a row of blocks |
 
-Commands have 2 bits for each block, lowest bits first:
+The picture is cut into blocks of 4×4 pixels, from the left and from the top. Commands are 16-bit numbers with 2 bits for each block, lowest bits first; each row of blocks starts a new number:
 
 | Command | Block |
 |---|---|
@@ -108,7 +108,9 @@ Commands have 2 bits for each block, lowest bits first:
 | 2 | 4 colours, and 2 bits for each pixel |
 | 3 | stays as it was |
 
-**Packing:** a byte n below 128 means that n + 1 plain bytes follow. Otherwise the next byte is repeated 257 − n times.
+In a block the pixels go row by row from the top left. The masks start with the lowest bit, 16 bits in 2 bytes or 32 bits in 4 bytes, and give the place of the colour among those just read.
+
+**Packing:** each of the three parts is unpacked as a whole. It ends where the next one starts, and the masks end 4 bytes and the size after the start of the picture. A byte n below 128 means that n + 1 plain bytes follow. Otherwise the next byte is repeated 257 − n times.
 
 ### Palette
 

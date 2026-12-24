@@ -153,6 +153,10 @@ The other small commands copy a longer piece. The low 2 bits and the next byte a
 
 After FC two bytes follow. The low 2 bits of the first and the whole second are the distance. The top 5 bits of the first plus one are a number of pairs to copy. One more pixel is copied, and then a last one: copied too if bit 2 of the first byte is set, else a plain pixel.
 
+### Pictures without a name (Carmen Sandiego for MS-DOS)
+
+The header and the packings are those of [Prince of Persia pictures (DAT)](../p/prince-of-persia-graphics.md), but 4 bits per pixel are stored in another way. Each row has four planes, one after another, width ÷ 8 bytes each. The first plane is the lowest bit of the colour, and the high bit of a byte is the left pixel. ScummVM reads only packings 0 and 3 here, and refuses files with the top bit of the format byte set.
+
 ### Several pictures in one (`tBMH`)
 
 The width in the header is the number of pictures. After the header each has a 32-bit place, counted from the start of the header. Each is a whole `tBMP`.

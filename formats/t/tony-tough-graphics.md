@@ -69,21 +69,23 @@ All numbers are little-endian, 4 bytes long unless noted. A name is a length byt
 
 `LOX` file: signature and version, name, number of the location, x, y, width, height, pixels of 16 bits, number of items, items.
 
-Pixels of 16 bits have 5 bits each for red, green and blue.
+Pixels of 16 bits have 5 bits each for red, green and blue, from high to low.
 
 ### Item
 
-1. code, name, depth, a point (x, y), a point for the hot spot, a rectangle
+1. code, name, depth, a point (x, y), a point for the hot spot, a rectangle (left, top, right, bottom)
 2. number of sprites, of sounds and of patterns
-3. a byte for the colour mode, and a byte that says whether it has its own palette; if so, 1,024 bytes of palette
+3. a byte for the colour mode, and a byte that says whether it has its own palette; if so, and if it has 256 colours, 1,024 bytes of palette: red, green, blue and an unused byte for each colour
 4. only in `LOC`: 20 bytes, skipped
-5. a byte for an effect and one for its value
+5. a byte for an effect and one for its value. With effect 1 the value is a colour that is drawn half clear. With effect 2 the whole picture is
 6. only in `LOC`: 106 bytes, skipped
 7. the sprites, then the sounds, then the patterns, which say when each sprite is shown
 
-A sprite is a name (only in `LOC`), width, height, a rectangle, 32 skipped bytes (only in `LOC`), then the pixels. In `LOX`, sprites with 256 colours are packed, with the packed size in front.
+A sprite is a name (only in `LOC`), width, height, a rectangle, 32 skipped bytes (only in `LOC`), then the pixels. In `LOX`, sprites with 256 colours are packed, with the packed size in front, except those with effect 2. Where a sprite is not packed, colour 0 is clear.
 
-**Packing:** each row starts with its length in 2 bytes, counting these. Then three things repeat: a number of clear pixels, a number of half clear pixels, and a number of plain pixels with their bytes. The numbers are one byte if the picture is at most 255 wide, and `FF` ends the row. In wider pictures they have 2 bytes, and `FFFF` ends the row.
+A sound is a name, a size and the data. A pattern is a name (only in `LOC`), the speed, a point, a flag for repeating and the number of its slots. A slot has a byte for the kind (2 sprite, 3 sound), its number, a point and a byte for a flag.
+
+**Packing:** each row starts with its length in 2 bytes, counting these. Then three things repeat: a number of clear pixels, a number of half clear pixels, and a number of plain pixels with their bytes. Half clear pixels have no bytes: they take the colour given by the value of effect 1. The numbers are one byte if the picture is at most 255 wide, and `FF` ends the row. In wider pictures they have 2 bytes, and `FFFF` ends the row.
 
 ### Archive (MPR)
 

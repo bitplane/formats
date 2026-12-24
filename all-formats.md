@@ -1415,7 +1415,7 @@
 | ~1998 | [Hemera Photo-Object](formats/h/hemera-photo-object.md) | hpi | raster | open tool |
 | 1998 | [Heretic II MipMap (M8 / M32)](formats/h/heretic-ii-mipmap.md) | m8 m32 | texture | open tool |
 | ?1998 | [HLR](formats/h/hlr.md) | hlr | raster | open tool |
-| <=1998 | [Hopkins FBI graphics](formats/h/hopkins-fbi-graphics.md) | spr anm pe2 res cat | raster, animation, game graphics, sprite or bitmap font | open tool |
+| <=1998 | [Hopkins FBI graphics](formats/h/hopkins-fbi-graphics.md) | spr anm seq pe2 res cat | raster, animation, game graphics, sprite or bitmap font | open tool |
 | 1998 | [House of the Dead textures](formats/h/house-of-the-dead-textures.md) | vmc vram | texture | open tool |
 | ?1998 | [ICE (Atari)](formats/i/ice-atari.md) | icn imn ipc ip2 | raster | open tool |
 | 1998 | [Infinity Engine MOS](formats/i/infinity-engine-mos.md) | mos | game graphics, sprite or bitmap font | open tool |

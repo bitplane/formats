@@ -82,12 +82,12 @@ All numbers are little-endian.
 **Animation** (`LAN_…`):
 
 1. 2 bytes: length of the list that follows, counting these two
-2. the order of the frames, 3 bytes for each step
+2. the order of the frames, 3 bytes for each step: the number of the frame, counted from 1, then its place as y × 320 + x in 2 bytes. A place of 0 keeps the one before.
 3. a byte with the number of frames
-4. 2 bytes for the size of each frame
+4. 2 bytes for each frame. ScummVM skips them and calls them sizes. The notes linked above call them offsets, counted from the byte with the number of frames, so that the first is the number of frames × 2 + 1.
 5. the frames: sprites without the 2 bytes for the place
 
-**Animation of an item:** a byte with the number of steps, two bytes for each step, of which the second is the number of a frame, then the frames as sprites. The meaning of the first byte of a step is not known.
+**Animation of an item:** a byte with the number of steps, two bytes for each step, of which the second is the number of a frame, counted from 1 (ScummVM takes 0 as 1 too), then the frames as sprites. The meaning of the first byte of a step is not known.
 
 **Hero** (in `VARIA.RES`): a byte with the number of frames, 2-byte offsets, then the frames.
 

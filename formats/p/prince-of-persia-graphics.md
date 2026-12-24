@@ -78,7 +78,7 @@ First game: the index has a 16-bit number of entries, then for each a 16-bit num
 
 Second game: the index has a 16-bit number of groups, then for each a name of 4 letters in reverse order and a 16-bit place, counted from the start of the index. There the group has a 16-bit number of entries, and each entry has 11 bytes: the same 8 as above and 3 bytes of flags.
 
-In front of each entry is one more byte, which the size doesn't count. It is chosen so that the sum of all bytes ends in FF hex.
+At the place of each entry is one more byte in front of the data, which the size doesn't count. It is chosen so that the sum of all bytes ends in FF hex.
 
 ### Picture
 

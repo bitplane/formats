@@ -113,7 +113,7 @@ Block 1 is the header, 152 bytes:
 | 40 | 104 | data for a figure that walks |
 | 148 | 4 | size of the pixels |
 
-Block 2 has 16 bytes for each sprite: 32-bit place, 32-bit size, then x, y, width and height, 16 bits each. Block 3 is the palette and block 4 the pixels.
+Block 2 has 16 bytes for each sprite: 32-bit place in block 4, 32-bit size, then x, y, width and height, 16 bits each. Block 3 is the palette and block 4 the pixels.
 
 **Palette:** a 16-bit number of colours, then 6 bytes for each: red, green, blue, and three bytes that aren't part of the colour. Colonization has 256 × 3 bytes instead.
 
@@ -138,9 +138,9 @@ One block: height, greatest width, 128 widths of 1 byte, 128 places of 16 bits c
 
 **`.pik`:** block 1 has the height and then the width, 16 bits each, and two numbers that aren't explained. Block 2 has the pixels, block 3 the palette of 256 × 3 bytes.
 
-**`.tt`:** block 1 starts with the number of tiles, their width and height, and the packing, 16 bits each. Block 2 has the 32-bit place of each tile, block 3 the palette, block 4 the colours that move. Each tile is packed by itself.
+**`.tt`:** block 1 starts with the number of tiles, their width and height, and the packing, 16 bits each. Block 2 has the 32-bit place of each tile, block 3 the palette, block 4 the colours that move. The tiles follow after the blocks, each packed by itself; their places are counted from the end of the last block.
 
-**`.mm`:** a header with the number of tiles across and down and the size of a tile, then a 16-bit number for each tile.
+**`.mm`:** block 1 is a header of 52 bytes, with 16-bit numbers for the tiles across at 4, the tiles down at 6, and the width and height of a tile at 8 and 10. Block 2 has a 16-bit number for each tile, row by row; the first tile is 0.
 
 ### Archive (`.hag`)
 

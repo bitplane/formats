@@ -77,16 +77,16 @@ The parts are lists of values. Each has a 16-bit type in front:
 | 06, 10 | 16 bits with sign |
 | 04, 07 | 32 bits |
 | 09, 11 | floating point, 8 bytes |
-| 0A, 12 | file name, text |
-| 0D | box |
-| 0E, 0F | two numbers: a size or a place |
-| 1B | name of a part |
+| 0A, 12 | file name, text: the length as a value of its own, then the letters |
+| 0D | box: a place and a size, each a value of its own |
+| 0E, 0F | two numbers, a size or a place: two values of type 10, across first |
+| 1B | name of a part, 4 letters |
 | 1D | polygon |
 | 5AA | palette |
 
 ### Header of a picture
 
-Four such values: size of the header, size of the picture (width, height), packing, and bytes per row. The frame of a sprite has its number and its box as well; a picture in a set has its number in front; a letter of a font has its character code and two numbers that aren't explained.
+Four such values: where the pixels start, counted from the start of the part; size of the picture (width, height), packing, and bytes per row. The frame of a sprite has its number and its box as well; a picture in a set has its number in front; a letter of a font has its character code and two numbers that aren't explained.
 
 ### Run-length (1)
 
@@ -96,9 +96,11 @@ Two zero bytes may come first and are skipped. Then a count and a colour follow 
 |---|---|
 | 0 | end of the row |
 | 1 | end of the picture |
-| 2 | a clear part starts, which shows the key frame |
+| 2 | two bytes follow, x and y: copy x pixels from the same place of the key frame, on this row and the next y, then move right by x and down by y |
 | 3 | move right and down by the next two bytes |
 | 4 and more | this many plain pixels, filled up to an even number of bytes |
+
+MediaStation reads command 2 without the two bytes: the next run, which is then x pixels of colour 0, shows the key frame. With y = 0 that comes to the same.
 
 ### Blocks (5)
 

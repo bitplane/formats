@@ -90,7 +90,7 @@ Colour 0 is clear in sprites. Oezmen notes that the high bits of the offsets are
 
 A palette is 256 × 3 bytes of 6 bits each; on the Amiga they are 8 bits. The picture doesn't name its palette. According to Oezmen it is `PALETTE.PAL` for all but `BRIDGE.BMP`, which uses `BRIDGE.PAL`, and `GOLDLOGO.BMP`, which uses `GOLD.PAL`.
 
-A priority map has 4 bits for each pixel of the 320 × 200 screen, 32,000 bytes.
+A priority map has 4 bits for each pixel of the 320 × 200 screen, 32,000 bytes, high half first.
 
 ### Animations (ANM, BAN)
 
@@ -114,9 +114,9 @@ Many poses of the crew are stored only for McCoy. For the others the game shifts
 
 ### Archive
 
-`DATA.DIR` has entries of 14 bytes: 8 for the name, 3 for the ending, 3 for the offset in `DATA.001`. If the top bit of the offset is set, it stands for several files with names that count up: the low 16 bits are a place in `DATA.RUN` and the 7 bits above are the number of files.
+`DATA.DIR` has entries of 14 bytes: 8 for the name, 3 for the ending, 3 for the offset in `DATA.001`. If the top bit of the offset is set, it stands for several files with names that count up: the low 16 bits are a place in `DATA.RUN` and the 7 bits above are the number of files. At that place are 3 bytes with the offset of the first file in `DATA.001`, then 2 bytes for each further file, to be added to the offset before. The last character of the name counts up. On the Amiga the offsets are big-endian and the file is called `data.000`, on the Macintosh `Star Trek Data`.
 
-A file in `DATA.001` starts with its size and its packed size, 2 bytes each. The packing is LZSS with a window of 4,096 bytes: a byte holds 8 flags, low bit first. 1 stands for a plain byte. 0 stands for a 2-byte number: the low 4 bits plus 3 are the length, and the high 12 bits say how far back to copy from. The DOS demo has entries of 20 bytes and does not pack.
+A file in `DATA.001` starts with its size and its packed size, 2 bytes each. The packing is LZSS with a window of 4,096 bytes: a byte holds 8 flags, low bit first. 1 stands for a plain byte. 0 stands for a 2-byte number, little-endian on the Amiga too: the low 4 bits plus 3 are the length, and the high 12 bits say how far back to copy from. The DOS demo has entries of 20 bytes and does not pack.
 
 ## Open questions and notes
 

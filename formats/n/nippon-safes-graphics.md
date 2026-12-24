@@ -78,7 +78,7 @@ Nippon Safes Inc., for MS-DOS and Amiga.
 
 One byte each for the number of frames, the width (a multiple of 8) and the height. On MS-DOS one byte per pixel follows. The data is plain when its size fits, and else packed by runs.
 
-On the Amiga each frame has 5 bitplanes one after another. A frame can also start with `DLTA` and a 32-bit size. It then holds only the difference to the first frame, plane by plane, applied by exclusive or on words of 16 bits.
+On the Amiga each frame has 5 bitplanes one after another. A frame can also start with `DLTA` and a 32-bit size, which doesn't count these 8 bytes. It then holds only the difference to the first frame. All numbers in it are big-endian. After the size come eight 32-bit places of data and eight 32-bit places of lists, of which the first five of each are used, one for each plane. The places are counted in words of 16 bits from right after the size. A list has pairs of 16-bit numbers and ends with FFFF hex: the first is a place in the plane, counted in words, the second is a number of words. That many words are taken from the data of the plane and combined by exclusive or with the plane, going down one row with each word.
 
 ### Backgrounds (`.dyn`, `.slide`)
 

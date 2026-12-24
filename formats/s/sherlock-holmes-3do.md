@@ -90,7 +90,7 @@ This is the packing of the 3DO's cel hardware. Each row starts with its length i
 
 ### Room pictures
 
-A header of 8 bytes: 4 bytes not known, the size of the data (2 bytes), x and y (1 byte each). The 3DO's control block for a cel follows, 68 bytes, and then the pixels.
+A header of 8 bytes: 4 bytes not known, the size of the data (2 bytes), x and y (1 byte each). The 3DO's control block for a cel follows, 68 bytes, and then the pixels. The size counts the control block too. In the block, the flags are 4 bytes at 0 (bit 0x200: packed). The 4 bytes at 52 have the bits of a pixel in their low 3 bits (1 to 6 stand for 1, 2, 4, 6, 8 and 16), width and height are 4 bytes each at 60 and 64. Rows that are not packed are filled up to 4 bytes. Blocks follow one another until the end of the file.
 
 ### Font
 
@@ -104,7 +104,7 @@ A header of 8 bytes: 4 bytes not known, the size of the data (2 bytes), x and y 
 | 20 | 4 | bytes in a row |
 | 24 | 4 | number of the last character |
 
-Pixels have 4 bits, high half first.
+The letters start with number 0, each with height × bytes in a row. Pixels have 4 bits, high half first. 0 is clear. For others ScummVM uses a grey of 20 less the value, out of 31.
 
 ## Open questions and notes
 

@@ -77,9 +77,9 @@ None recorded yet.
 
 All numbers are little-endian, 2 bytes long unless noted. Pixels have one byte.
 
-**Packing:** the unpacked size in 4 bytes, then LZW with codes of 9 to 12 bits, low bits first. 256 starts again, 257 ends.
+**Packing:** the unpacked size in 4 bytes, then LZW with codes of 9 to 12 bits, low bits first, that grow as in GIF. 256 starts again, 257 ends. The first code is always 256. If it isn't, or the fourth byte of the file is not 0, Nuvie takes the file as not packed and starts reading at 8.
 
-**Libraries:** many files hold several parts. They start with a list of offsets, 2 or 4 bytes each, in some files after the size of the file in 4 bytes. The first offset gives the length of the list.
+**Libraries:** many files hold several parts. They start with a list of offsets, 2 or 4 bytes each, in some files after the size of the file in 4 bytes. The first offset gives the length of the list. It counts from the start of the file, with the size if there is one. An offset can be 0; there is no part then.
 
 ### Tiles
 
@@ -91,11 +91,11 @@ All numbers are little-endian, 2 bytes long unless noted. Pixels have one byte.
 | 5 | 256 bytes, `FF` is clear |
 | `0A` | blocks of pixels, see below |
 
-Kind `0A` starts with a byte, the length counted in 16 bytes. Then each block is 2 bytes for the distance from the last pixel, counted on a grid 176 pixels wide, a byte for the number of pixels, and the pixels. The number 0 ends the tile.
+Kind `0A` starts with a byte, the length counted in 16 bytes. Then each block is 2 bytes for the distance, counted on a grid 176 pixels wide, from the top left pixel or from the one after the last pixel of the block before, a byte for the number of pixels, and the pixels. The number 0 ends the tile.
 
 ### Shape
 
-Four numbers: how far the picture goes to the right, left, up and down from its hot spot. The width is right + left + 1. Then come blocks:
+Four numbers: how far the picture goes to the right, left, up and down from its hot spot. The width is right + left + 1, the height up + down + 1. Then come blocks:
 
 1. the number of pixels times 2, plus 1 if the block is packed; 0 ends the shape
 2. x and y of the first pixel, signed, counted from the hot spot
@@ -108,10 +108,10 @@ In a packed block a byte *n* comes first. If it is odd, the next byte is repeate
 - `.BMP`: packed; width, height, then plain pixels
 - portraits: a library with 4-byte offsets of packed parts, each 56 × 64 plain pixels
 - `U6MCGA.PTR`: packed; a library of ten shapes
-- `U6.CH`: 256 letters of 8 bytes, one bit a pixel
-- `ANIMMASK.VGA`: 32 masks of 64 bytes for the animated tiles
+- `U6.CH`: 256 letters of 8 bytes, one bit a pixel, high bit left
+- `ANIMMASK.VGA`: packed; 32 masks of 64 bytes for the tiles 16 to 47, which lie over an animated tile. A mask is a number of clear pixels, then pairs of bytes: how many pixels stay and how many are clear. A 0 in a pair ends it.
 - `U6PAL`: 256 colours with 3 bytes of 6 bits each, then 256 bytes of unknown meaning
-- `PALETTES.INT`: 8 palettes of 576 bytes, with the 6-bit values packed without gaps
+- `PALETTES.INT`: 8 palettes of 576 bytes, with the 6-bit values packed without gaps, low bits first
 
 ## Open questions and notes
 

@@ -100,13 +100,13 @@ The file starts with records of 8 bytes: 2 for the offset of a list of frames, 2
 | 6 | 2 | height |
 | 8 | | rows |
 
-Each row starts with 2 bytes for the start, in bytes from the start of the row before, signed, and 2 bytes for the number of bytes. The pixels are 4 bits each, high half first. 0 is clear. In `FONT.SPR` the number of the frame is the character code.
+Each row starts with 2 bytes for the start, signed, and 2 bytes for the number of bytes. The start is counted in bytes of two pixels, from the place in this row that is right below the end of the pixels of the row before. For the first row it is counted from the left edge. The pixels are 4 bits each, high half first. 0 is clear. In `FONT.SPR` the number of the frame is the character code.
 
 ### Screens and tiles
 
 `WINDOWS.BM` is 320 × 200 pixels of 4 bits, high half first.
 
-A `.UNV` file has at offset `20` (hexadecimal) half the width, the height, and a flag for animation, 2 bytes each. The packed data starts at `26`, or later if the flag is set. Unpacked, it starts with the map, 2 bytes for each cell with the number of a tile. The map has width ÷ 64 by height ÷ 32 cells. Then come the tiles: 64 × 32 pixels, 1,024 bytes each, row by row.
+A `.UNV` file has at offset `20` (hexadecimal) half the width, the height, and a flag for animation, 2 bytes each. The packed data starts at `26`. If the flag is set, the 2-byte number at `2C` is added to that. It has no header of 12 bytes as above and goes to the end of the file. Unpacked, it starts with the map, 2 bytes for each cell with the number of a tile. The map has width ÷ 64 by height ÷ 32 cells. Then come the tiles: 64 × 32 pixels, 1,024 bytes each, row by row.
 
 The palettes are not in these files but in the program: four with 16 colours each, 2 bytes for a colour with 4 bits each for red, green and blue.
 

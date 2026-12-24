@@ -70,7 +70,7 @@ Numbers are little-endian. A pixel is 2 bytes with 5 bits each for red, green an
 Left, top, width and height in 2 bytes each, then the pixels. After the background come the pieces for the things in the room. Their number and kind are in another file of the game. There are two kinds:
 
 - **a full rectangle:** the same four numbers, then the pixels
-- **a shape:** the four numbers, 4 bytes for the number of pixels, the pixels, 4 bytes for the size of the mask, and the mask. For each row the mask has bytes that say in turn how many pixels to skip and how many to draw, starting with skip.
+- **a shape:** the four numbers, 4 bytes for the number of pixels, the pixels, 4 bytes for the size of the mask, and the mask. For each row the mask has bytes that say in turn how many pixels to skip and how many to draw, starting with skip. A row ends when the width is reached.
 
 ### Packing
 
@@ -80,7 +80,7 @@ Left, top, width and height in 2 bytes each, then the pixels. After the backgrou
 | 4 | 4 | unpacked size |
 | 8 | | data |
 
-Plain bytes are read from the front of the data. Everything else is read from its end, backwards, in numbers of 2 bytes. The first holds 16 flags, high bit first. A 0 takes the next plain byte. A 1 takes the next number from the end: the high 12 bits say how far back to copy from, and the length is 18 less the low 4 bits. When 16 flags are used up, the next number from the end holds new ones.
+If the data is not shorter than the unpacked size, it is not packed. Otherwise plain bytes are read from the front of the data. Everything else is read from its end, backwards, in numbers of 2 bytes. The first holds 16 flags, high bit first. A 0 takes the next plain byte. A 1 takes the next number from the end: the high 12 bits say how far back to copy from, and the length is 18 less the low 4 bits. When 16 flags are used up, the next number from the end holds new ones.
 
 ### Files without a header
 
@@ -92,7 +92,7 @@ Plain bytes are read from the front of the data. Everything else is read from it
 
 ### Archive
 
-The number of files in 4 bytes, then for each a name of 12 bytes and an offset of 4 bytes. On the Amiga these numbers are big-endian.
+The number of files in 4 bytes, then for each a name of 12 bytes and an offset of 4 bytes. A file ends where the next one starts. On the Amiga these numbers are big-endian.
 
 ## Open questions and notes
 

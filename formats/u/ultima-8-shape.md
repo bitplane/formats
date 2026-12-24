@@ -84,7 +84,7 @@ A frame is:
 | 16 | 2 | y offset, signed |
 | 18 | 2 each | offset of each row, counted from the place where it is stored |
 
-A row is a list of pieces: a byte with the number of clear pixels, a byte with a length, then pixels. If runs are used, the lowest bit of the length means that one pixel is repeated, and the rest of it, divided by 2, is the length. The row ends when the width is reached.
+A row is a list of pieces: a byte with the number of clear pixels, a byte with a length, then pixels. If runs are used, the lowest bit of the length means that one pixel is repeated, and the rest of it, divided by 2, is the length. The row ends when the width is reached. If the clear pixels reach it, no length follows.
 
 ### Crusader
 
@@ -92,7 +92,7 @@ An entry in the list of frames has 8 bytes: the offset (3 bytes), a byte of unkn
 
 ### Packed shapes (CMP)
 
-5 special bytes, 4 bytes of unknown meaning, the number of frames, then 6 bytes for each frame: an offset of 4 bytes, counted from the byte 5, and 2 of unknown meaning. The frames have no unknown bytes in front and no offsets of rows. In the pixels, a byte that is the special byte number *i* (counted from 0) copies *i* + 2 pixels from the frame before. `FF` and a length copy that many.
+5 special bytes, 4 bytes of unknown meaning, the number of frames, then 6 bytes for each frame: an offset of 4 bytes, counted from the byte 5, and 2 of unknown meaning. The frames have no unknown bytes in front and no offsets of rows. In the pixels, a byte that is the special byte number *i* (counted from 0) copies *i* + 2 pixels from the frame before. `FF` and a length copy that many. This works from the second frame on. The pixels come from the same place, counted from the x and y offset of each frame. The length of a piece counts the bytes in the file here: 1 for a special byte, 2 for `FF` and its length. A row can also end before the width is reached: with a length of 0 or 1, or with a number of clear pixels that goes past the width. That byte is then the first of the next row.
 
 ### File (FLX)
 

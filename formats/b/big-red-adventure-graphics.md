@@ -81,7 +81,7 @@ This is the layout of an 8-bit [Sun Raster](../s/sun-raster.md) file with a pale
 
 ### Sprites
 
-A 16-bit number of frames. Each frame has five 16-bit numbers: size of the data, x, y, width and height. On the Amiga the height is stored one too high. In the data the low half of a byte is the colour and the high half the number of pixels. If the number is 0, the next byte is the number. If that is 0 too, the rest of the row is filled.
+All numbers are little-endian on MS-DOS and big-endian on the Amiga. A 16-bit number of frames. Each frame has five 16-bit numbers: size of the data, x, y, width and height. On the Amiga the height is stored one too high. In the data the low half of a byte is the colour and the high half the number of pixels. If the number is 0, the next byte is the number. If that is 0 too, the rest of the row is filled.
 
 ### Layers and walkable parts (MS-DOS)
 

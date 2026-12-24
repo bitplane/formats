@@ -79,9 +79,27 @@ Parameters are bytes below the lowest command, and go on until the next command.
 | `F9` + size | `E6` + size | a filled circle at each point, with this radius, at most 12 |
 | `FF` | `FF` | end |
 
-The first colour is 15 on DOS and the Amiga, 0 elsewhere.
+The first colour is 15 on DOS and the Amiga, 0 elsewhere. The picture is colour 15 all over at the start. A fill takes the pixels next to each other that still have colour 15, looks left, right, up and down, and does nothing if its own colour is 15. Lines are those of [Sierra AGI pictures](../s/sierra-agi-picture.md).
 
-In Winnie the Pooh the header of a room gives the place of the picture in two bytes at offset 2. For an object it is the last field of the header. Both are counted from the address the file is loaded to, which differs between computers. The numbers are big-endian on the Amiga and little-endian on DOS.
+A circle is made of columns. Each reaches as far up as down from the middle row. This is how far, from the outermost column to the middle one, for each radius; the other side is the same:
+
+| Radius | Reach of the columns |
+|---|---|
+| 0 | 0 |
+| 1 | 1, 1 |
+| 2 | 1, 2, 2 |
+| 3 | 1, 2, 3, 3 |
+| 4 | 2, 3, 4, 4, 4 |
+| 5 | 2, 3, 4, 5, 5, 5 |
+| 6 | 2, 4, 5, 5, 6, 6, 6 |
+| 7 | 2, 4, 5, 6, 6, 7, 7, 7 |
+| 8 | 2, 4, 6, 6, 7, 7, 8, 8, 8 |
+| 9 | 3, 5, 6, 7, 8, 8, 8, 9, 9, 9 |
+| 10 | 4, 5, 6, 7, 8, 9, 9, 10, 10, 10, 10 |
+| 11 | 3, 5, 7, 8, 9, 9, 10, 10, 11, 11, 11, 11 |
+| 12 | 3, 6, 7, 8, 9, 10, 10, 11, 11, 12, 12, 12, 12 |
+
+In Winnie the Pooh the header of a room gives the place of the picture in two bytes at offset 2. For an object it is the last field of the header. Both are counted from the address the file is loaded to. In ScummVM it is `5400` for rooms and `0800` for objects (hexadecimal) on DOS, and 0 on the Amiga and the CoCo. The numbers are big-endian on the Amiga and little-endian on DOS.
 
 The crystals of Mickey's Space Adventure move by drawing one more command of the same picture each time, until all 14 are shown.
 

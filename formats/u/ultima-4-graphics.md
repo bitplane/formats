@@ -84,10 +84,10 @@ Two ways of packing are used for screens:
 The LZW is unusual. Codes always have 12 bits, high bits first. A new string, the code *c* followed by the byte *b*, does not get the next number but a place found by a rule:
 
 1. (*b* × 16 xor *c*), the low 12 bits
-2. if that is taken, a place found by squaring (*b* × 2 + *c*) with the bit `800` set
+2. if that is taken, take *x* = (*b* × 2 + *c*) with the bit `800` set, and of *x* × *x* the bits 6 to 17
 3. if that is taken too, add `1FD` (hexadecimal) again and again until a place is free
 
-Places below 256 are never used. After more than `CCC` (hexadecimal) new codes the table starts empty again. The exact steps are in the readers linked above.
+Places below 256 are never used. After more than `CCC` (hexadecimal) new codes the table starts empty again. A place that holds the same pair already counts as free. After the table is emptied the next code is a plain byte and adds nothing.
 
 The upgrade has one byte a pixel, and a palette of 768 bytes with 6 bits for each colour.
 
@@ -102,7 +102,7 @@ The upgrade has one byte a pixel, and a palette of 768 bytes with 6 bits for eac
 
 ### FM Towns
 
-Pictures have either 4 bits a pixel, or 16 bits, little-endian, with 5 bits each for red, green and blue and a top bit that is 0 where the picture is solid. Offsets and sizes are not in the files. ScummVM has a list of them.
+Pictures have either 4 bits a pixel, or 16 bits, little-endian, with 5 bits each for green, red and blue, from high to low, and a top bit that is 0 where the picture is solid. Offsets and sizes are not in the files. ScummVM has a list of them.
 
 ### Apple II
 

@@ -80,17 +80,17 @@ A step is a byte. The high 4 bits are the command and the low 4 bits a parameter
 | 6 | 1 byte | fill colour, a number in a table of the program |
 | 7 | | end |
 | 8 | point | move the pen |
-| 9 | point | box from the pen to the point |
-| A | point | line from the pen to the point |
-| B | 1 byte | circle around the pen, with this size |
+| 9 | point | box from the pen to the point; the pen stays |
+| A | point | line from the pen to the point, which is the new place of the pen |
+| B | 1 byte | circle around the pen, with this radius |
 | C | point | draw the brush |
 | D | 1 byte | wait |
-| E | point | flood fill |
+| E | point | flood fill. ScummVM replaces white, Re-Comprehend the colour at the point |
 | F | 1 byte | start again; ScummVM passes over it |
 
 The drawing area in ScummVM is 280 × 160. Rooms are drawn on white with a black pen. Fill colours are partly dither patterns in the original, kept in the program and not in the file.
 
-Letters come from `charset.gda`: two bytes `00 11`, two more bytes, then 96 characters of 8 bytes each from code 32 on. In Talisman they are inside `novel.exe`.
+Letters come from `charset.gda`: two bytes `00 11`, two more bytes, then 96 characters of 8 bytes each from code 32 on. The lowest bit is the left pixel. In Talisman they are inside `novel.exe`.
 
 ## Open questions and notes
 

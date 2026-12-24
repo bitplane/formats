@@ -79,6 +79,8 @@ A command is a byte from `F0` up, and its parameters are lower bytes that go on 
 | `FE` | set the colour, then fill the visible screen |
 | `FF` | end |
 
+Both screens are empty at the start: colour 15, priority 1. A fill takes the pixels next to each other that still have colour 15, looks left, right, up and down, and does nothing if its own colour is 15. `FC` goes by the colour alone. `FD` takes the pixels of priority 4 in ScummVM. That looks like a slip, because the priority screen starts with 1.
+
 Before each room picture the game draws a black frame around the whole area, with colour and priority 0. Fills need it to stop at the edge. In AGI pictures the frame became part of each picture.
 
 Lines: take the longer of the two directions and go along it pixel by pixel. For step *i* the other direction moves by *i* × short ÷ long, rounded up when twice the remainder is more than the long side. Fills depend on this rounding.

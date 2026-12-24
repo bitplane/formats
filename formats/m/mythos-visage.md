@@ -78,7 +78,7 @@ Numbers are little-endian. Pictures follow one another until the end of the file
 |---|---|---|
 | 0 | 2 | width − 1 |
 | 2 | 2 | height − 1 |
-| 4 | 1 | usually 0. Not 0: two pixels in a byte, low half first, and this number is added to each colour (ScummVM). |
+| 4 | 1 | usually 0. Not 0: two pixels in a byte, low half first (ScummVM). ScummVM calls the number a base for the palette, but doesn't use it for more. |
 | 5 | 1 | 1 = packed |
 | 6 | 1 | x to add to the position |
 | 7 | 1 | y to add to the position |
@@ -95,7 +95,7 @@ A picture of 390×2 that is not packed. Its 780 bytes are `VGA palette`, the byt
 Packed pixels start with the size of the whole picture with its headers (2 bytes) and a marker byte. The packed data is that size minus 11 bytes long.
 
 - **Marker:** the marker is followed by a colour and a count. Any other byte is a plain pixel. A pixel with the same value as the marker has to be written as a run.
-- **Clear pixels (Rose Tattoo):** each row is pairs of counts: a number of clear pixels, a number of plain ones, and the plain ones. The marker is there but not used.
+- **Clear pixels (Rose Tattoo):** each row is pairs of counts: a number of clear pixels, a number of plain ones, and the plain ones. If the clear pixels reach the end of the row, no second count follows. The marker is there but not used.
 
 ### Animation
 
@@ -124,7 +124,7 @@ An animation can go on from the last frame of another file. It then has no full 
 
 ## Open questions and notes
 
-- For the byte at offset 4 of a VDA piece, ModdingWiki and Engie File Converter agree on the packing flag 2, seen in Bodyworks Voyager. ScummVM reads the same byte as the number to add to colours, as in VGS. The files of Serrated Scalpel are not packed, so both work there.
+- For the byte at offset 4 of a VDA piece, ModdingWiki and Engie File Converter agree on the packing flag 2, seen in Bodyworks Voyager. ScummVM reads the same byte as in VGS: if it is not 0, it takes the piece as two pixels in a byte. The files of Serrated Scalpel are not packed, so both work there.
 - Bodyworks Voyager also has separate `.pal` files. ModdingWiki found that the game does not seem to use them.
 
 ## Sources

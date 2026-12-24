@@ -136,7 +136,7 @@ A count byte is signed. If it is above zero, the next pixel is repeated that oft
 A tile is 16×16 pixels of 32 bits.
 
 - **Run lengths:** a 32-bit number. If 0x200 is set, the rest of it is a count of pixels that follow as they are. If not, it is how often the next pixel is repeated. The tile ends after 256 pixels.
-- **LZ77:** the packed length in bytes and the unpacked length, 4 bytes each. Then a byte of flags for every eight items, lowest bit first. Flag 0 is a plain byte. Flag 1 is a 16-bit number: its low bits are the length, the other bits are the distance minus one. The length has 16 bits at first. Each time the output passes 1, 2, 4, 8 and so on bytes it loses one, until 4 are left.
+- **LZ77:** the packed length in bytes, which counts the next 4 bytes too, and the unpacked length, 4 bytes each. Then a byte of flags for every eight items, lowest bit first. Flag 0 is a plain byte. Flag 1 is a 16-bit number: its low bits are the length, the other bits are the distance minus one. The length has 16 bits at first. Before each flag it is set again: it loses one bit when the output has reached 1 byte, another at 2, then at 4, 8 and so on, until 4 are left.
 
 ## Open questions and notes
 

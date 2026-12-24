@@ -97,7 +97,7 @@ A table with a 32-bit place and a 32-bit size for each object. At that place are
 
 A table of entries with a 16-bit size and a 32-bit place: three fonts, then a PCX picture with parts of the interface.
 
-**Font:** 2 bytes for height and width, then characters 1 to 127. Each has a byte for its height, a byte for its width, and rows of (width + 7) / 8 bytes, one bit per pixel. ScummVM turns the bits of each byte around when it loads them.
+**Font:** 2 bytes for height and width, then characters 1 to 127. Each has a byte for its height, a byte for its width, and rows of (width + 7) / 8 bytes, one bit per pixel. The left pixel is the highest bit; ScummVM turns the bits of each byte around when it loads them.
 
 ## Open questions and notes
 

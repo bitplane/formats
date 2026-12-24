@@ -78,7 +78,7 @@ The list starts with a 32-bit count. Each file then has:
 
 | Offset | Size | Meaning |
 |---|---|---|
-| 0 | 64 | name |
+| 0 | 64 | name; an underscore stands in place of the dot |
 | 64 | 4 | place |
 | 68 | 4 | size |
 | 72 | 4 | size after unpacking |
@@ -100,11 +100,11 @@ Rows run from the top down. In the Pocket PC version the pixels go by columns, f
 
 ### Tile and icon
 
-32 bits of flags, a name of 64 bytes, 32 bits that are skipped, then 32 × 32 pixels in the same order as in a picture.
+32 bits of flags, a name of 64 bytes, 32 bits that are skipped, then 32 × 32 pixels in the same order as in a picture. In the Pocket PC version the 32 bits to skip are missing here too.
 
 ### Font
 
-Five 32-bit numbers: type (0 fixed width, 1 proportional), number of characters, height, space between characters, space between lines. For each character follow a 32-bit width and a 32-bit place, counted from the end of the header. The letters are 16-bit pixels.
+Five 32-bit numbers: type (0 fixed width, 1 proportional), number of characters, height, space between characters, space between lines. For each character follow a 32-bit width and a 32-bit place, counted from the end of the header. The letters are 16-bit pixels, in the same order as in a picture.
 
 Magenta (red 255, green 0, blue 255) is clear.
 

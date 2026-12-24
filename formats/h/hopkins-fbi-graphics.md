@@ -3,7 +3,7 @@ id: hopkins-fbi-graphics
 name: "Hopkins FBI graphics"
 also_known_as: ["SPR", "ANM", "PE2"]
 kinds: ["raster", "animation", "game graphics, sprite or bitmap font"]
-extensions: ["spr", "anm", "pe2", "res", "cat"]
+extensions: ["spr", "anm", "seq", "pe2", "res", "cat"]
 mime_types: []
 platforms: ["BeOS", "Linux", "OS/2", "Windows"]
 developers: ["MP Entertainment"]
@@ -34,6 +34,7 @@ A sprite file has 3 bytes in front, and the first tells the kind: `N` (78) for p
 |---|---|
 | `.spr` | sprites and letters |
 | `.anm` | an animation of the whole screen |
+| `.seq` | the same, with fewer codes |
 | `.pcx`, `.pe2` | [PCX](../p/pcx.md) pictures, 640 × 480 or wider, loose or in an archive |
 | `.cat` with `.res` | list and data of an archive |
 
@@ -94,7 +95,7 @@ In some sprites the reader also takes the numbers at 12 and 14 as a second pair 
 
 **Letters:** a plain sprite file such as `FONTE3.SPR`, with one frame for each character, starting with the space (32). Pixel 252 takes the colour of the text.
 
-### Animation (`.anm`)
+### Animation (`.anm`, `.seq`)
 
 | Offset | Size | Meaning |
 |---|---|---|
@@ -119,6 +120,8 @@ Then each frame has a header of 16 bytes: `IMAGE=` at 0 and the 32-bit size of t
 | 254 | skip; the length is the next 16-bit number |
 | 251, 255 | skip; the length is the next 32-bit number |
 
+In a `.seq` file there are no runs: every byte below 252 is a pixel of that colour. 252 to 255 are as above, and the byte after a skip is always a pixel.
+
 ### Archive (`.cat` and `.res`)
 
 The `.cat` file is a list with 23 bytes for each file; it ends at the name `FINIS`.
@@ -131,7 +134,6 @@ The `.cat` file is a list with 23 bytes for each file; it ends at the name `FINI
 
 ## Open questions and notes
 
-- ScummVM has a second way to unpack changes in which every byte below 252 is a pixel.
 - One search found no other tool that reads these files.
 
 ## Sources

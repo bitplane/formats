@@ -78,7 +78,7 @@ The file is a row of blocks. A block is `TMI-`, a byte for its kind, a byte for 
 
 Entry 0 of the first block is an index of all blocks: the number of the block, then 2 bytes with the kind in the low 5 bits and bits 16–26 of the offset above them, then the low 16 bits of the offset. Three numbers `FFFF` end it.
 
-The packing is LZW with codes of 9 to 12 bits, low bits first. 256 starts again, 257 ends.
+The packing is LZW with codes of 9 to 12 bits, low bits first. The width grows as in GIF. 256 starts again, 257 ends, the first new code is 258.
 
 Kinds with pictures are 2 image, 3 palette, 4 visage, 7 font, 8 pointer and 14 bitmap.
 
@@ -95,7 +95,7 @@ Kinds with pictures are 2 image, 3 palette, 4 visage, 7 font, 8 pointer and 14 b
 
 Packed pixels, by the first byte: below `80`, that many plain pixels follow. `80`–`BF`: the low 6 bits say how many to leave clear. `C0`–`FF`: the next byte is repeated as often as the low 6 bits say.
 
-A visage has the number of its frames, a 4-byte offset for each, then the pictures. Entry 9999, where there is one, has a number and then 4 bytes for each visage in the block: the low byte is the visage to use, bit 30 flips it left to right, bit 31 top to bottom.
+A visage has the number of its frames, a 4-byte offset for each, then the pictures. Entry 9999, where there is one, has a number and then 4 bytes for each visage in the block: the low byte is the visage to use, bit 30 flips it left to right, bit 31 top to bottom. If neither bit is set, the visage itself is used. Visages count from 1 here.
 
 ### Background
 
@@ -109,7 +109,7 @@ The first colour, the number of colours, 2 bytes of unknown meaning, then red, g
 
 | Offset | Size | Meaning |
 |---|---|---|
-| 0 | 2 | number of letters |
+| 0 | 2 | number of letters. It is not always right; ScummVM takes the first offset, less 12, divided by 4. |
 | 6 | 2 | height |
 | 8 | 2 | width |
 | 10 | 2 | bits a pixel, 1 or 2 |

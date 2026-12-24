@@ -100,7 +100,7 @@ Entries are numbered from 1. At its place each has 62 bytes in front of its data
 | 16 | 2 | height |
 | 18 | | palette, up to the commands: red, green, blue for each colour |
 
-The commands are 16-bit numbers with 2 bits for each block, lowest bits first:
+The picture is cut into blocks of 4×4 pixels, from the left and from the top. The commands are 16-bit numbers with 2 bits for each block, lowest bits first. Each row of blocks starts a new number:
 
 | Command | From the pixels | From the masks |
 |---|---|---|
@@ -108,6 +108,8 @@ The commands are 16-bit numbers with 2 bits for each block, lowest bits first:
 | 1 | 2 colours | 1 bit for each pixel |
 | 2 | 4 colours | 2 bits for each pixel |
 | 3 | nothing | 16 pixels; in a frame that changes the one before: nothing, the block stays as it was |
+
+In a block the pixels go row by row from the top left, and the bits in the masks start with the lowest: 16 bits in 2 bytes for command 1, 32 bits in 4 bytes for command 2. They give the place of the colour among those just read. What lies outside the picture is dropped.
 
 If flag 2 is set, that part is stored with 4 bits for each byte, low half first.
 
@@ -133,7 +135,19 @@ If flag 2 is set, that part is stored with 4 bits for each byte, low half first.
 | 20 | 2 | number of frames |
 | 26 | 4 each | place of each frame |
 
-A frame has commands, pixels and masks as in a picture.
+Each frame has a header of its own, and its places are counted from the start of the frame:
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 8 | not explained |
+| 8 | 2 | width |
+| 10 | 2 | height |
+| 12 | 2 + 2 | place of the commands, then 2 bytes that are skipped |
+| 16 | 2 + 2 | the same for the pixels |
+| 20 | 2 + 2 | the same for the masks |
+| 24 | 2 | bytes of commands for a row of blocks |
+
+Commands, pixels and masks are as in a picture, without the flags. In a frame that changes the one before, all pixels that come out as 0 leave the old pixel as it was.
 
 ### Font
 

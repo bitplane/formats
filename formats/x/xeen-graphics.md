@@ -112,7 +112,7 @@ A 16-bit number of files, then 8 bytes for each file. These are scrambled: rotat
 | 5 | 2 | size |
 | 7 | 1 | 0 |
 
-The code starts with the first letter of the name in capitals. For each further letter it is rotated right by 7 bits and the letter is added. The data of a file is combined with 35 hex by exclusive or.
+The code starts with the first letter of the name in capitals. For each further letter it is rotated right by 7 bits and the letter is added. A name of four hexadecimal digits is its own code. The data of a file is combined with 35 hex by exclusive or.
 
 ## Open questions and notes
 

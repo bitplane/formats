@@ -93,7 +93,7 @@ Width, height and a packing flag, 2 bytes each, then the pixels. A packed pictur
 
 ### Tiles
 
-A tile set has a 32-bit count and records of 28 bytes. A record starts with the offset of the picture and has the height of the picture. A tile picture is 64 pixels wide. Each row is pairs of clear and plain counts until 64 pixels are done.
+A tile set has a 32-bit count and records of 28 bytes. A record starts with the offset of the picture in 4 bytes; the byte at 5 is its height. A tile picture is 64 pixels wide. Each row is a clear count, a plain count and the plain pixels, again and again. It ends with the clear count that reaches 64, which is there even if it is 0; no plain count follows it.
 
 ### Palette
 
