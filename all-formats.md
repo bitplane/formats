@@ -1,6 +1,6 @@
 # All formats
 
-3414 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+3452 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -1330,6 +1330,7 @@
 | 1995 | [PCX2EXE (F. del Pozo)](formats/p/pcx2exe-f-del-pozo.md) | exe | raster | closed program only |
 | <=1995 | [Pegasus PIC](formats/p/pegasus-pic.md) | pic kqp | raster | open tool |
 | ~1995 | [PIC Editor (Andrei Romanov)](formats/p/pic-editor.md) | pic | raster | nothing found |
+| <=1995 | [PIG and POG textures (Descent)](formats/d/descent-pig.md) | .pig .pog | texture, game graphics, sprite or bitmap font | open tool |
 | ?1995 | [Playback Bitmap Sequence](formats/p/playback-bitmap-sequence.md) | bms | animation | PNGCrushCS only |
 | ?1995 | [PMG Designer](formats/p/pmg-designer.md) | pmd | game graphics, sprite or bitmap font | open tool |
 | 1995 | [Portable Bitmap Format](formats/p/portable-bitmap-format.md) | pbf | raster | nothing found |
@@ -1389,6 +1390,7 @@
 | <=1996 | [3 Skulls of the Toltecs graphics](formats/0-9/3-skulls-of-the-toltecs-graphics.md) |  | raster, animation, game graphics, sprite or bitmap font | open tool |
 | 1996 | [3DS Max thumbnail](formats/0-9/3ds-max-thumbnail.md) | max | raster | nothing found |
 | <=1996 | [Abuse SPEC file](formats/a/abuse-spe.md) | spe lvl | raster, game graphics, sprite or bitmap font, catalogue or container | open tool |
+| <=1996 | [Alien Trilogy graphics](formats/a/alien-trilogy-bnd.md) | .bnd .b16 .16 .bin | texture, game graphics, sprite or bitmap font | open tool |
 | ~1996 | [AN2](formats/a/an2.md) | an2 | raster | nothing found |
 | <=1996 | [ANIM sprites (The Adventures of Lomax)](formats/l/lomax-anim.md) |  | animation, game graphics, sprite or bitmap font | open tool |
 | ?1996 | [Apac3 APP](formats/a/apac3-app.md) | app aps | raster | open tool |
@@ -1492,6 +1494,7 @@
 | ~1996 | [QTIF](formats/q/qtif.md) | qif qtif | raster | open tool |
 | 1996 | [Quake 2D graphic (LMP)](formats/q/quake-2d-graphic.md) | lmp | game graphics, sprite or bitmap font | open tool |
 | 1996 | [Quake sprite (SPR / SP2)](formats/q/quake-sprite.md) | spr spr32 | game graphics, sprite or bitmap font | open tool |
+| <=1996 | [RayLab scene and texture](formats/r/raylab-scene.md) | .rl .rlt | 3D model or scene, texture | open tool |
 | <=1996 | [RLF animation (Zork Nemesis, Zork: Grand Inquisitor)](formats/z/zork-rlf.md) | rlf | animation, game graphics, sprite or bitmap font | open tool |
 | ~1996 | [Rocky Interlace Picture](formats/r/rocky-interlace-picture.md) | rip | raster | open tool |
 | <=1996 | [Screamer 2 and Screamer Rally BKK pictures](formats/s/screamer-2-bkk.md) | bkk | raster, game graphics, sprite or bitmap font | open tool |
@@ -1613,6 +1616,7 @@
 | 1997 | [TexFont (TXF)](formats/t/texfont.md) | txf | game graphics, sprite or bitmap font, texture | open tool |
 | <=1997 | [The Last Express pictures](formats/l/last-express-graphics.md) | bg seq nis tbm dat | raster, animation, game graphics, sprite or bitmap font | open tool |
 | <=1997 | [Theme Hospital animation](formats/t/theme-hospital-animation.md) | dat tab | animation | open tool |
+| <=1997 | [TIL ground tiles (Dark Reign)](formats/d/dark-reign-til.md) | .til | game graphics, sprite or bitmap font, texture | open tool |
 | <=1997 | [Total Annihilation SCT map section](formats/t/total-annihilation-sct.md) | sct | game graphics, sprite or bitmap font | open tool |
 | <=1997 | [Total Annihilation TNT map](formats/t/total-annihilation-tnt.md) | tnt | game graphics, sprite or bitmap font | open tool |
 | <=1997 | [Uran DAR picture](formats/u/uran-dar.md) | dar | raster | open tool |
@@ -2020,6 +2024,7 @@
 | 2003 | [Apple Pixlet](formats/a/apple-pixlet.md) | mov | video | open tool |
 | <=2003 | [Ark CMP picture](formats/a/ark-cmp.md) | cmp | raster | open tool |
 | ~2003 | [Atari 8-bit Atari FontMaker FN2](formats/a/atari-8-bit-atari-fontmaker-fn2.md) | fn2 | game graphics, sprite or bitmap font | open tool |
+| <=2003 | [ATC and AVP animations (SimCity 4)](formats/s/simcity-4-atc.md) | .atc .avp | texture, animation | nothing found |
 | 2003 | [CebraText](formats/c/cebratext.md) | ttx | text or character art | open tool |
 | ~2003 | [CharPad](formats/c/charpad.md) | ctm | game graphics, sprite or bitmap font | open tool |
 | 2003 | [Corel Designer](formats/c/corel-designer.md) | des | vector | nothing found |
@@ -2068,6 +2073,7 @@
 | <=2003 | [Tenchu texture (K2Tx)](formats/t/tenchu-k2tx.md) | bin | texture | no known tool |
 | ~2003 | [TLG (KiriKiri)](formats/t/tlg-kirikiri.md) | tlg | raster | open tool |
 | ~2003 | [Trestle slide](formats/t/trestle-slide.md) | tif | scientific or geospatial | library |
+| <=2003 | [TXM texture library (Freelancer)](formats/f/freelancer-txm.md) | .txm .mat | texture, document, catalogue or container | open tool |
 | ~2003 | [Volocity](formats/v/volocity.md) | mvd2 acff | scientific or geospatial | library |
 | <=2003 | [Wing GEM picture](formats/w/wing-gem.md) | gem | raster | open tool |
 | ~2003 | [ZX-Paintbrush](formats/z/zx-paintbrush.md) | zxp | raster | open tool |
@@ -2109,6 +2115,7 @@
 | <=2004 | [TX2 and TXP textures (Nippon Ichi Software)](formats/n/nippon-ichi-tx2.md) | tx2 txp | texture | open tool |
 | 2004 | [Unified Font Object (UFO)](formats/u/unified-font-object.md) | ufo ufoz glif | vector, document, catalogue or container | open tool; library |
 | 2004 | [Valve Texture Format](formats/v/valve-texture-format.md) | vtf | texture | open tool |
+| <=2004 | [ZTX textures (Shadowkey)](formats/s/shadowkey-ztx.md) | .ztx | texture | open tool |
 | 2005 | [Age of Empires III DDT](formats/a/age-of-empires-iii-ddt.md) | ddt | texture | open tool |
 | ~2005 | [ARRIRAW](formats/a/arriraw.md) | ari mxf | camera raw | open tool |
 | ?2005 | [Atari Graphics Studio](formats/a/atari-graphics-studio.md) | ags | raster | open tool |
@@ -2116,6 +2123,7 @@
 | <=2005 | [BMS mesh (Silkroad Online)](formats/s/silkroad-bms.md) | bms | 3D model or scene | open tool |
 | <=2005 | [CatSystem2 HG-3](formats/c/catsystem-hg3.md) | hg3 | raster | open tool |
 | 2005 | [CCSDS 122 image compression](formats/c/ccsds-122.md) | ccsds | scientific or geospatial | nothing found |
+| <=2005 | [DDJ texture (Silkroad Online)](formats/s/silkroad-ddj.md) | .ddj | texture | open tool |
 | ~2005 | [DVDFab change graphic picture](formats/d/dvdfab-change-graphic-picture.md) | cgp | raster | nothing found |
 | ?2005 | [Encore Classic Puzzle TEX](formats/e/encore-classic-puzzle-tex.md) | tex | texture | open tool |
 | <=2005 | [Eushully AGF picture](formats/e/eushully-agf.md) | agf | raster | open tool |
@@ -2211,6 +2219,7 @@
 | ~2008 | [AAI](formats/a/aai.md) | aai | raster | library |
 | <=2008 | [Adobe SING glyphlet (GAI)](formats/a/adobe-sing-glyphlet.md) | gai | vector | closed program only |
 | ~2008 | [Atari 8-bit SprEd](formats/a/atari-8-bit-spred.md) | spr | game graphics, sprite or bitmap font | open tool |
+| <=2008 | [BREFT effect textures (Wii)](formats/n/nintendo-wii-breft.md) | .breft | texture | open tool |
 | ?2008 | [Bugbiter APAC239i](formats/b/bugbiter-apac239i.md) | bgp | raster | open tool |
 | ~2008 | [Chrome SpecForce TEX](formats/c/chrome-specforce-tex.md) | tex | texture | open tool |
 | ~2008 | [Cinema 4D catalog](formats/c/cinema-4d-catalog.md) | cat | document, catalogue or container | open tool |
@@ -2320,7 +2329,10 @@
 | 2011 | [Picroma Plasma](formats/p/picroma-plasma.md) | plx | vector | closed program only |
 | 2011 | [PlayStation GXT (Vita)](formats/p/playstation-gxt.md) | gxt | texture | open tool |
 | 2011 | [Procreate](formats/p/procreate.md) | procreate | raster | open tool |
+| 2011 | [Stardock Tiles skin](formats/s/stardock-tiles-skin.md) | .tileskinzip .tileskin | texture, document, catalogue or container | closed program only |
 | ~2011 | [Ventana BIF slide](formats/v/ventana-bif-slide.md) | bif | scientific or geospatial | library |
+| <=2011 | [Virtual textures of Rage (.pages)](formats/r/rage-virtual-texture.md) | .pages .page .vmtr | texture | closed program only |
+| <=2011 | [WALTEX (Where's My Water?)](formats/w/waltex.md) | .waltex | texture | library; open tool |
 | <=2011 | [ZX Spectrum ULAplus](formats/z/zx-spectrum-ulaplus.md) | scr tcu | raster | open tool |
 | <=2012 | [AirZip Accelerator image](formats/a/airzip-accelerator-azv.md) | azv | raster | nothing found |
 | 2012 | [ASTC file](formats/a/astc-file.md) | astc | texture | open tool |
@@ -2353,6 +2365,7 @@
 | 2013? | [DM4](formats/d/dm4.md) | dm4 | scientific or geospatial | open tool |
 | <=2013 | [F3XT texture (Metal Max 4)](formats/m/metal-max-f3xt.md) | tex | texture | open tool |
 | 2013 | [Flipnote Studio 3D (KWZ)](formats/f/flipnote-studio-3d-kwz.md) | kwz kwc | animation | open tool |
+| <=2013 | [FTEX (Fox Engine)](formats/f/fox-engine-ftex.md) | .ftex .ftexs | texture | open tool |
 | 2013 | [FZX font](formats/f/fzx-font.md) | fzx | game graphics, sprite or bitmap font | open tool; library |
 | <=2013 | [jIMG texture (Ganbarion)](formats/g/ganbarion-jtex.md) | jtex | texture | open tool |
 | 2013 | [KEA image](formats/k/kea-image.md) | kea | scientific or geospatial | open tool |
@@ -2361,10 +2374,13 @@
 | 2013 | [PDS4](formats/p/pds4.md) | xml | scientific or geospatial | open tool |
 | ~2013 | [Piskel canvas](formats/p/piskel-canvas.md) | piskel | animation | open tool |
 | 2013 | [PlayStation 4 GNF](formats/p/playstation-4-gnf.md) | gnf | texture | open tool |
+| <=2013 | [Project Zomboid texture pack](formats/p/project-zomboid-pack.md) | .pack | texture, document, catalogue or container | open tool |
 | ~2013 | [Rasterlite2 / SpatiaLite coverage](formats/r/rasterlite2-spatialite-coverage.md) | sqlite | scientific or geospatial | open tool |
 | 2013 | [RGF (LEGO Mindstorms EV3)](formats/r/rgf-lego-mindstorms-ev3.md) | rgf | raster | library |
+| <=2013 | [TEX and ATEX textures (Final Fantasy XIV)](formats/f/ffxiv-tex.md) | .tex .atex | texture | open tool; library |
 | <=2013 | [TEX texture (Sting Entertainment)](formats/s/sting-tex.md) | tex | texture | open tool |
 | <=2013 | [Texture of Luigi's Mansion: Dark Moon](formats/l/luigis-mansion-2-powe.md) | dict data | texture | open tool |
+| <=2013 | [XGT texture (Exient XGS)](formats/e/exient-xgt.md) | .xgt | texture | AI-written decoder only |
 | 2014 | [Affinity documents](formats/a/affinity.md) | af afdesign afphoto afpub aftemplate | raster and vector | open tool |
 | 2014 | [Android VectorDrawable](formats/a/android-vectordrawable.md) | xml | vector | open tool |
 | 2014 | [BPG](formats/b/bpg.md) | bpg | raster | library |
@@ -2377,6 +2393,7 @@
 | ~2014 | [Olympus OIR](formats/o/olympus-oir.md) | oir poir mpoir | scientific or geospatial | open tool |
 | ~2014 | [Sentinel-1 SAFE](formats/s/sentinel-1-safe.md) | safe | scientific or geospatial | open tool |
 | 2014 | [Sxz](formats/s/sxz.md) |  | raster | open tool |
+| >=2014 | [TGAX and ZTX textures (Zwift)](formats/z/zwift-tgax.md) | .tgax .ztx | texture | open tool |
 | 2014 | [The Binding of Isaac animation (ANM2)](formats/b/binding-of-isaac-anm2.md) | anm2 | animation | open tool |
 | <=2014 | [TXTR (Donkey Kong Country: Tropical Freeze)](formats/d/dkc-tropical-freeze-txtr.md) | txtr | texture | open tool |
 | <=2014 | [Ugoira](formats/u/ugoira.md) | ugoira | animation | open tool |
@@ -2459,6 +2476,7 @@
 | 2019 | [yaff](formats/y/yaff-font.md) | yaff | game graphics, sprite or bitmap font | open tool |
 | 2020 | [Adobe Illustrator Exchange](formats/a/adobe-illustrator-exchange.md) | aix | raster and vector | closed program only |
 | 2020 | [dotLottie](formats/d/dotlottie.md) | lottie | vector | open tool |
+| <=2020 | [INKATLAS texture atlas (Cyberpunk 2077)](formats/c/cyberpunk-2077-inkatlas.md) | .inkatlas | texture | open tool |
 | 2020 | [JPEG Pleno](formats/j/jpeg-pleno.md) |  | raster | open tool |
 | 2020 | [nuru image](formats/n/nuru-image.md) | nui nup | text or character art | open tool |
 | ~2020 | [OME-Zarr / NGFF](formats/o/ome-zarr-ngff.md) | zarr | scientific or geospatial | open tool |
@@ -2466,6 +2484,7 @@
 | 2020 | [Separations output format](formats/s/separations-output-format.md) |  | raster | open tool |
 | 2020 | [TeXnicard image mask](formats/t/texnicard-image-mask.md) |  | raster | open tool |
 | ~2020 | [WebP 2](formats/w/webp-2.md) | wp2 | raster | open tool |
+| <=2020 | [XBM texture (Cyberpunk 2077)](formats/c/cyberpunk-2077-xbm.md) | .xbm | texture | open tool |
 | ~2021 | [eLeMeNt ZX (HGFX / HiResColor)](formats/e/element-zx.md) | hgl hgh shr hrc 546 skl xkl hrx | raster | open tool |
 | <=2021 | [IconVG](formats/i/iconvg.md) | ivg | vector | open tool |
 | 2021 | [JPEG XL](formats/j/jpeg-xl.md) | jxl | raster, animation | library |
@@ -2477,6 +2496,7 @@
 | 2021 (draft) | [TinyVG](formats/t/tinyvg.md) | tvg tvgt | vector | open tool |
 | 2021 | [Tldraw](formats/t/tldraw.md) | tldr | vector | open tool |
 | <=2022 | [Bits'N'Picas font (KBITS, KBITX)](formats/b/bits-n-picas-font.md) | kbits kbitx | game graphics, sprite or bitmap font | open tool |
+| <=2022 | [NTSP and NTSI textures (Hedgehog Engine 2)](formats/h/hedgehog-ntsp.md) | .ntsp .dds | texture, document, catalogue or container | open tool; library |
 | ~2022 | [PIF (Portable Image Format)](formats/p/pif-portable-image-format.md) | pif | raster | open tool |
 | >=2022 | [Playdate compiled image](formats/p/playdate-compiled-image.md) | pdi pdt | raster, game graphics, sprite or bitmap font, animation | open tool |
 | 2022 | [QOIR](formats/q/qoir.md) | qoir | raster | open tool |
@@ -2583,6 +2603,7 @@
 |  | [Atari ST system font (FNT)](formats/a/atari-st-system-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
 |  | [Atech FastFont (FFI)](formats/a/atech-fastfont.md) | ffi | vector | closed program only |
 |  | [ATOK user characters](formats/a/atok-user-characters.md) | ufo | game graphics, sprite or bitmap font | closed program only |
+|  | [ATX texture (Apple iOS)](formats/a/apple-atx.md) | .atx | texture | open tool; library |
 |  | [AV film (The Lord of the Rings)](formats/l/lord-of-the-rings-av.md) | av | animation | open tool |
 |  | [AV_VO picture (.pic)](formats/a/av-vo-pic.md) | pic | raster | closed program only |
 |  | [Avery Label Pro and DesignPro](formats/a/avery-label-design.md) | .lpd .zdp .zdl .avery | document, catalogue or container | closed program only |
@@ -2612,6 +2633,7 @@
 |  | [BERNINA Quilter ARQ](formats/b/bernina-arq-quilt.md) | arq | vector | closed program only |
 |  | [Bernina WCN thumbnail](formats/b/bernina-wcn-thumbnail.md) | wcn | raster | closed program only |
 |  | [BF_Movie frame sequence](formats/e/ethornell-bf-movie.md) | bm | animation | open tool |
+|  | [BFL car file (Colin McRae Rally 2)](formats/c/colin-mcrae-rally-2-bfl.md) | .bfl | texture, document, catalogue or container | closed program only |
 |  | [BFRES textures (FTEX)](formats/n/nintendo-bfres.md) | bfres | texture, 3D model or scene, catalogue or container | open tool |
 |  | [BioWare TPC textures](formats/b/bioware-tpc.md) | tpc | raster, texture, animation | open tool |
 |  | [BioWare TXB textures](formats/b/bioware-txb.md) | txb | raster, texture | open tool |
@@ -2625,6 +2647,7 @@
 |  | [BlueGale ZBM](formats/b/bluegale-zbm.md) | zbm | raster | open tool |
 |  | [BMP with other first letters](formats/m/mb-bitmap.md) | bmp gra xxx | raster | open tool |
 |  | [BMX picture (Travia 2)](formats/t/travia-2-bmx.md) | bmx | texture | open tool |
+|  | [BobART surface (BBAS)](formats/b/bobart-bbas.md) | .bbas | texture, 3D model or scene | closed program only |
 |  | [BobCAD-CAM drawing](formats/b/bobcad-cam-drawing.md) | cad | vector, 3D model or scene | closed program only |
 |  | [BOLT library and RTF animation](formats/b/bolt-engine-graphics.md) | blt rtf | catalogue or container, raster, animation, game graphics, sprite or bitmap font | open tool |
 |  | [Broken Sword 2 VIM picture](formats/b/broken-sword-2-vim.md) | vim | raster, game graphics, sprite or bitmap font | open tool |
@@ -2728,6 +2751,7 @@
 |  | [DataCAD AEC](formats/d/datacad-aec.md) | aec | vector | closed program only |
 |  | [Dataton WATCHOUT show](formats/d/dataton-watchout-show.md) | .watch | document, catalogue or container, animation | closed program only |
 |  | [DC2 texture (Paris Chase)](formats/p/paris-chase-dc2.md) | dct | raster, texture | open tool |
+|  | [DDSx (Dagor Engine)](formats/d/dagor-ddsx.md) | .ddsx | texture | open tool |
 |  | [Deadly Premonition XPC textures](formats/d/deadly-premonition-xpc.md) | xpc | raster, texture, catalogue or container | open tool |
 |  | [Descent font (FNT)](formats/d/descent-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
 |  | [Design Creator outline (CAN)](formats/d/design-creator-can-embroidery.md) | can | vector | closed program only |
@@ -2736,7 +2760,9 @@
 |  | [DesignWorkshop model](formats/d/designworkshop-model.md) | dw | 3D model or scene | closed program only |
 |  | [Die Hard Trilogy 2 DHB picture](formats/d/die-hard-trilogy-2-dhb.md) | dhb | raster, game graphics, sprite or bitmap font | open tool |
 |  | [DigiStitch pattern (PTN)](formats/d/digistitch-pattern.md) | ptn | vector | closed program only |
+|  | [Digital Almanac surface map](formats/d/digital-almanac-map.md) | .map .map24 | texture | closed program only |
 |  | [Digital Works TX texture](formats/d/digital-works-tx.md) | tx tmx | raster, texture | open tool |
+|  | [Diner Dash texture (Wii)](formats/d/diner-dash-wii-texture.md) | .texture_wii | texture | nothing found |
 |  | [Dino Crisis 2 DAT and DBS graphics](formats/d/dino-crisis-2-dat.md) | dat dbs | raster, game graphics, sprite or bitmap font, texture, catalogue or container | AI-written decoder only |
 |  | [Dino Crisis 2 PXL picture](formats/d/dino-crisis-2-pxl.md) | pxl | raster, game graphics, sprite or bitmap font | open tool |
 |  | [DirectX Tool Kit SpriteFont](formats/d/directxtk-spritefont.md) | spritefont | game graphics, sprite or bitmap font | open tool; library |
@@ -2842,8 +2868,10 @@
 |  | [Gafu animation (画譜)](formats/g/gafu-animation.md) |  | animation | closed program only |
 |  | [Gaia hidden JPEG](formats/g/gaia-hidden-jpeg.md) | jpg | raster | open tool |
 |  | [Game System pictures](formats/g/game-system-pictures.md) | alp bgd cgd crgb chr texb | raster, game graphics, sprite or bitmap font | open tool |
+|  | [GAP animation (Atlus)](formats/a/atlus-gap.md) | .gap | animation | open tool |
 |  | [Garudan SSP sewing pattern](formats/g/garudan-ssp-sewing.md) | ssp | vector | closed program only |
 |  | [GAV film (GTE Vantage)](formats/g/gte-vantage-gav.md) |  | animation | open tool |
+|  | [GCT texture (GCNT, GameCube)](formats/g/gamecube-gcnt.md) | .gct | texture | open tool |
 |  | [GEM/vnengine ZAW picture](formats/v/vnengine-zaw.md) | zaw | raster | open tool |
 |  | [GenaMap map](formats/g/genamap-map.md) | .fh, .ff, .fl, .fe, .fn, .fc, .ft, .tg, .ts | vector | closed program only |
 |  | [Generations GEN embroidery](formats/g/generations-gen-embroidery.md) | gen | vector | closed program only |
@@ -2913,6 +2941,7 @@
 |  | [Interleaf Printerleaf document](formats/i/interleaf-printerleaf.md) | .pl | document, catalogue or container | closed program only |
 |  | [IPAC IES picture](formats/i/ipac-ies.md) | ies | raster | open tool |
 |  | [IPDS (Intelligent Printer Data Stream)](formats/i/ipds-intelligent-printer-data-stream.md) |  | document, catalogue or container | closed program only |
+|  | [iPod game pictures (PIX, LCD5)](formats/i/ipod-game-pix.md) | .pix .lcd5 | texture, raster | closed program only |
 |  | [Irlam scanner picture](formats/i/irlam-scanner.md) |  | raster | closed program only |
 |  | [Irlam YUV 411 picture](formats/i/irlam-yuv411.md) |  | raster | closed program only |
 |  | [ISM engine ISG picture](formats/i/ism-isg.md) | isg | raster | open tool |
@@ -3018,6 +3047,7 @@
 |  | [Mebius MCG picture](formats/m/mebius-mcg.md) | mcg msk | raster | open tool |
 |  | [MediaTek logo.bin](formats/m/mediatek-logo-bin.md) | bin | catalogue or container, raster | open tool |
 |  | [MegaPaint bitmap (Amiga)](formats/m/megapaint-bitmap-amiga.md) | mpb | raster | nothing found |
+|  | [MegaTexture (.mega)](formats/d/doom-3-megatexture.md) | .mega | texture | nothing found |
 |  | [Melco EXP embroidery](formats/m/melco-exp-embroidery.md) | exp | vector | open tool |
 |  | [Melco OFM project](formats/m/melco-ofm-embroidery.md) | ofm | vector | open tool |
 |  | [MGUI font (MFN)](formats/m/mgui-font.md) | mfn | game graphics, sprite or bitmap font | open tool |
@@ -3069,6 +3099,7 @@
 |  | [Nintendo screen layout (BRLYT, BCLYT, BFLYT)](formats/n/nintendo-bflyt.md) | bflyt bclyt brlyt | document, catalogue or container, vector | open tool |
 |  | [Nintendo Wii font (BRFNT)](formats/n/nintendo-revolution-font.md) | brfnt | game graphics, sprite or bitmap font | open tool |
 |  | [Nippon Ichi NMT texture](formats/n/nis-nmt.md) | nmt | raster, texture | open tool |
+|  | [NKT texture (Konami)](formats/k/konami-nkt.md) | .nkt .nkp | texture | nothing found |
 |  | [NMT texture (nismultitexform)](formats/n/nippon-ichi-nmt.md) | nmt | texture | open tool |
 |  | [Noesis cube map](formats/n/noesis-cubemap.md) | noecube | texture | open tool |
 |  | [Nova DSN embroidery](formats/n/nova-dsn-embroidery.md) | dsn | vector | closed program only |
@@ -3154,6 +3185,7 @@
 |  | [PSF Tools font text](formats/p/psftools-font-text.md) | txt | game graphics, sprite or bitmap font, text or character art | open tool |
 |  | [PSF2AMS font](formats/p/psf2ams-font.md) | com | game graphics, sprite or bitmap font | open tool |
 |  | [PSM picture](formats/p/psm-png.md) | psm | raster | open tool |
+|  | [PSSG (EGO engine)](formats/e/ego-pssg.md) | .pssg | texture, 3D model or scene | open tool |
 |  | [Psychonauts texture](formats/p/psychonauts-texture.md) | 1tx ppf | raster, texture, animation | open tool |
 |  | [PTI bitmap](formats/p/pti-bitmap.md) | pti | raster | open tool |
 |  | [Pulse PXF embroidery](formats/p/pulse-pxf-embroidery.md) | pxf pof ped kwk psf | vector | closed program only |
@@ -3220,6 +3252,7 @@
 |  | [SEF embroidery](formats/s/sef-embroidery.md) | sef | vector | closed program only |
 |  | [Sega CD film of The Amazing Spider-Man vs. The Kingpin](formats/s/spider-man-kingpin-film.md) | bin | animation | open tool |
 |  | [SerenityOS font](formats/s/serenityos-font.md) | font | game graphics, sprite or bitmap font | open tool |
+|  | [SH3T texture library (Sweet Home 3D)](formats/s/sweet-home-3d-sh3t.md) | .sh3t | texture, document, catalogue or container | open tool |
 |  | [Shadow of Rome OIM3 pictures](formats/s/shadow-of-rome-oim.md) | oim | raster, texture, catalogue or container | open tool |
 |  | [Shadow Warrior 1993 beta graphics](formats/s/shadow-warrior-1993-beta-graphics.md) |  | raster, game graphics, sprite or bitmap font | open tool |
 |  | [Shaiya models (3DO, 3DC, SMOD)](formats/s/shaiya-3do-3dc-smod.md) | 3do 3dc smod | 3D model or scene | open tool |
@@ -3282,6 +3315,7 @@
 |  | [Studio Jikkenshitsu GRD picture](formats/s/studio-jikkenshitsu-grd.md) | grd | raster | open tool |
 |  | [Studio Nabe YPF picture](formats/s/studio-nabe-ypf.md) | ypf | raster | open tool |
 |  | [Studio Nekopunch PBM picture](formats/n/nekopunch-pbm.md) | pbm | raster | open tool |
+|  | [STX texture (Extreme G3 Racing)](formats/e/extreme-g3-stx.md) | .stx | texture | nothing found |
 |  | [Succubus GH picture](formats/s/succubus-gh.md) | gh | raster | open tool |
 |  | [Sunstar DAT embroidery](formats/s/sunstar-dat-embroidery.md) | dat | vector | open tool |
 |  | [Sunstar SST embroidery](formats/s/sunstar-sst-embroidery.md) | sst | vector | open tool |
@@ -3312,6 +3346,7 @@
 |  | [Test Drive: Off-Road sprite (.spr)](formats/t/test-drive-off-road-spr.md) | spr | raster, game graphics, sprite or bitmap font | open tool |
 |  | [TeX PXL font](formats/t/tex-pxl-font.md) | pxl | game graphics, sprite or bitmap font | open tool |
 |  | [TexMod package (TPF)](formats/t/texmod-tpf.md) | tpf | catalogue or container, texture | open tool |
+|  | [Texture database (GTA mobile versions)](formats/g/gta-mobile-texdb.md) | .txt .dat .toc .tmb .sz | texture, document, catalogue or container | open tool |
 |  | [The Club texture (ResPack .pct)](formats/t/the-club-pct.md) | pct | raster, texture | open tool |
 |  | [The Settlers II font](formats/s/settlers-2-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
 |  | [Thomson MAP picture (SAVEP, TO-SNAP, PPM, Graffiti)](formats/t/thomson-map.md) | map m16 m04 m02 pho dst d16 d04 d02 | raster | open tool |
@@ -3327,6 +3362,7 @@
 |  | [TimeStep satellite picture](formats/t/timestep-satellite.md) |  | raster, scientific or geospatial | closed program only |
 |  | [TMM-Frac video (Total Multimedia)](formats/t/tmm-fractal-video.md) | xxx | video | open tool |
 |  | [Tmr-Hiro GRD picture](formats/t/tmr-hiro-grd.md) | grd | raster | open tool |
+|  | [TMS textures (Twisted Metal)](formats/t/twisted-metal-tms.md) | .tms | texture | open tool |
 |  | [TMX texture (Atlus)](formats/a/atlus-tmx.md) | tmx | texture | open tool |
 |  | [Total Annihilation font (FNT)](formats/t/total-annihilation-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
 |  | [TOTX texture (Dragon Ball Heroes)](formats/d/dragon-ball-heroes-totx.md) | ttx | texture | open tool |
@@ -3350,6 +3386,7 @@
 |  | [Universal Bitmap Format (UBF)](formats/u/universal-bitmap-format-ubf.md) | ubf | game graphics, sprite or bitmap font | open tool |
 |  | [Ursa thread palette (THREADS)](formats/u/ursa-thread-palette.md) | threads | document, catalogue or container | open tool |
 |  | [Utage encrypted image](formats/u/utage-encrypted-image.md) |  | raster | open tool |
+|  | [V-Ray material (VISMAT)](formats/v/v-ray-vismat.md) | .vismat .vrmat .vismatzip | texture | closed program only |
 |  | [Valkyria MAL mask](formats/v/valkyria-mal.md) | mal | raster | open tool |
 |  | [Valkyria MG2 picture](formats/v/valkyria-mg2.md) | mg2 | raster | open tool |
 |  | [VDA-FS](formats/v/vda-fs.md) | vda | 3D model or scene | closed program only |
@@ -3407,6 +3444,7 @@
 |  | [YU-RIS YCG picture](formats/y/yu-ris-ycg.md) | ycg png | raster | open tool |
 |  | [YU-RIS YDG picture](formats/y/yu-ris-ydg.md) | ydg | raster | open tool |
 |  | [Yuka YKG picture](formats/y/yuka-ykg.md) | ykg | raster | open tool |
+|  | [ZBrush MatCap material (ZMT)](formats/z/zbrush-matcap.md) | .zmt | texture | closed program only |
 |  | [Zeng Hsing ZHS embroidery](formats/z/zeng-hsing-zhs-embroidery.md) | zhs | vector | open tool |
 |  | [ZenGL font (ZFI)](formats/z/zengl-font.md) | zfi | game graphics, sprite or bitmap font, texture | open tool |
 |  | [Zenos PNX picture](formats/z/zenos-pnx.md) | pnx | raster | open tool |
@@ -3459,6 +3497,7 @@
 - A8: see [elf AI5WIN animation (S4, A)](formats/e/elf-ai5-animation.md)
 - AAF: see [Fallout AAF font](formats/f/fallout-aaf.md)
 - AAIGrid: see [Arc/Info ASCII Grid](formats/a/arc-info-ascii-grid.md)
+- AAPL texture: see [ATX texture (Apple iOS)](formats/a/apple-atx.md)
 - AB2I: see [AmiBlitz2 bitmap](formats/a/amiblitz2-bitmap.md)
 - ABC: see [Sarang ABC picture](formats/s/sarang-abc.md)
 - ABC SnapGraphix: see [ABC SnapGraphics graph](formats/a/abc-snapgraphics-graph.md)
@@ -3600,6 +3639,7 @@
 - ASP: see [ASAP WordPower presentation](formats/a/asap-wordpower.md)
 - ASSET map data: see [ENTERPRISE map data (Aircom)](formats/a/aircom-enterprise-map-data.md)
 - ASTC: see [ASTC file](formats/a/astc-file.md)
+- ATEX: see [TEX and ATEX textures (Final Fantasy XIV)](formats/f/ffxiv-tex.md)
 - ATF: see [Adobe Texture Format](formats/a/adobe-texture-format.md)
 - ATI1: see [DirectDraw Surface](formats/d/directdraw-surface.md)
 - ATI2: see [DirectDraw Surface](formats/d/directdraw-surface.md)
@@ -3656,7 +3696,9 @@
 - Ani ST: see [AniST](formats/a/anist.md)
 - Animated JPEG XL: see [JPEG XL](formats/j/jpeg-xl.md)
 - Animated Portable Network Graphics: see [APNG](formats/a/apng.md)
+- Animated Texture Collection: see [ATC and AVP animations (SimCity 4)](formats/s/simcity-4-atc.md)
 - Animated WebP: see [WebP](formats/w/webp.md)
+- Animation View Position: see [ATC and AVP animations (SimCity 4)](formats/s/simcity-4-atc.md)
 - Anims.j2a: see [Jazz Jackrabbit 2 sprites (.j2a)](formats/j/jazz-jackrabbit-2-sprites.md)
 - Another Image Manager: see [Archimedes Image Manager picture (AIM)](formats/a/archimedes-image-manager.md)
 - Any Point Any Color: see [AP*](formats/a/ap.md)
@@ -3688,6 +3730,7 @@
 - Autodesk QuickCAD / SKETCH thumbnail: see [AutoSketch](formats/a/autosketch.md)
 - Avizo: see [Amira Mesh](formats/a/amira-mesh.md)
 - B.A.T. II animation: see [AND animation (The Koshan Conspiracy)](formats/k/koshan-conspiracy-and.md)
+- B16: see [Alien Trilogy graphics](formats/a/alien-trilogy-bnd.md)
 - B3D: see [BodyPaint 3D](formats/b/bodypaint-3d.md)
 - B5: see [C's ware B5 picture](formats/c/csware-b5.md)
 - BACC: see [Architrion library](formats/a/architrion-library.md)
@@ -3774,6 +3817,7 @@
 - BMX: see [Lionel Traintown BMX sprites](formats/l/lionel-traintown-bmx.md)
 - BMX: see [Saiki JPX and BMX picture](formats/s/saiki-jpx.md)
 - BM_: see [Zone BM_ picture](formats/z/zone-bm.md)
+- BND: see [Alien Trilogy graphics](formats/a/alien-trilogy-bnd.md)
 - BNR: see [Nintendo 3DS banner (CBMD)](formats/n/nintendo-3ds-banner-cbmd.md)
 - BOB: see [Bob ray tracer bitmap](formats/b/bob-ray-tracer-bitmap.md)
 - BOLT: see [BOLT library and RTF animation](formats/b/bolt-engine-graphics.md)
@@ -3901,6 +3945,7 @@
 - CBG: see [TXG, XGTL and CBG textures (PlayStation Portable)](formats/p/psp-txg.md)
 - CBM: see [KeroQ CBM picture](formats/k/keroq-cbm.md)
 - CBM: see [Mink CBM picture](formats/m/mink-cbm.md)
+- CBitmapTexture: see [XBM texture (Cyberpunk 2077)](formats/c/cyberpunk-2077-xbm.md)
 - CC archive: see [World of Xeen pictures (Might and Magic IV and V)](formats/x/xeen-graphics.md)
 - CC-COGO: see [CC-SURVeyor coordinates](formats/c/cc-surveyor-coordinates.md)
 - CCH: see [CorelChart](formats/c/corelchart.md)
@@ -4003,6 +4048,7 @@
 - CQP: see [CompuQuilter quilting paths (CQP, CMD)](formats/c/compuquilter-cqp.md)
 - CR: see [Ultima Underworld GR picture file](formats/u/ultima-underworld-gr.md)
 - CR2: see [Canon RAW 2](formats/c/canon-raw-2.md)
+- CR2W: see [XBM texture (Cyberpunk 2077)](formats/c/cyberpunk-2077-xbm.md)
 - CR3: see [Canon CR3](formats/c/canon-cr3.md)
 - CRG: see [Calamus Raster Graphic](formats/c/calamus-raster-graphic.md)
 - CRGB: see [Game System pictures](formats/g/game-system-pictures.md)
@@ -4122,6 +4168,7 @@
 - DCG: see [NxLib DCG picture](formats/n/nxlib-dcg.md)
 - DCT: see [DC2 texture (Paris Chase)](formats/p/paris-chase-dc2.md)
 - DDS: see [DirectDraw Surface](formats/d/directdraw-surface.md)
+- DDSX: see [DDSx (Dagor Engine)](formats/d/dagor-ddsx.md)
 - DDT: see [Age of Empires III DDT](formats/a/age-of-empires-iii-ddt.md)
 - DDiCI graphics: see [Dangerous Dave in Copyright Infringement graphics (EGAPICS.DD2)](formats/d/dangerous-dave-egapics.md)
 - DEC LN03 sixel raster: see [Sixel](formats/s/sixel.md)
@@ -4166,6 +4213,7 @@
 - DP: see [Common Ground Digital Paper](formats/c/common-ground.md)
 - DPC: see [Desire DPC picture](formats/d/desire-dpc.md)
 - DPO: see [Jam Creation DPO divided picture](formats/j/jam-creation-dpo.md)
+- DPOG: see [PIG and POG textures (Descent)](formats/d/descent-pig.md)
 - DQP: see [DQP quilting file](formats/q/quilting-dqp.md)
 - DREF: see [DREF layered picture](formats/e/emote-dref.md)
 - DRFONT: see [DOS code page fonts (CPI)](formats/d/dos-code-page-information.md)
@@ -4423,6 +4471,7 @@
 - FSIfile: see [Pineapple digitiser picture](formats/p/pineapple-digitiser.md)
 - FST2: see [FST film (FutureVision, Harvester)](formats/f/futurevision-fst.md)
 - FTEX: see [BFRES textures (FTEX)](formats/n/nintendo-bfres.md)
+- FTEXS: see [FTEX (Fox Engine)](formats/f/fox-engine-ftex.md)
 - FU font: see [Bloček Unicode font (FU)](formats/b/blocek-fu-font.md)
 - FV1000: see [Olympus FluoView Image](formats/o/olympus-fluoview-image.md)
 - FVD: see [VID video (Interactive Pictures)](formats/i/interactive-pictures-vid.md)
@@ -4468,6 +4517,7 @@
 - GB2312 dot matrix font: see [HZK16 Chinese bitmap font](formats/h/hzk16.md)
 - GCC: see [elf GCC (G24n, G24m, R24n, R24m)](formats/e/elf-gcc.md)
 - GCGK: see [Interheart KG picture](formats/i/interheart-kg.md)
+- GCNT: see [GCT texture (GCNT, GameCube)](formats/g/gamecube-gcnt.md)
 - GCT: see [TimeSplitters texture (.gct, .raw)](formats/t/timesplitters-gct.md)
 - GCmp: see [Nekotaro GCmp picture](formats/n/nekotaro-gcmp.md)
 - GD2: see [C4 engine GD](formats/c/c4-engine-gd.md)
@@ -4485,6 +4535,7 @@
 - GFA Raytrace: see [Atari ST GFA Raytrace](formats/a/atari-st-gfa-raytrace.md)
 - GFA-DRAFT plus: see [GFA Draft](formats/g/gfa-draft.md)
 - GFB: see [GPK2 GFB picture](formats/g/gpk2-gfb.md)
+- GFS0: see [GAP animation (Atlus)](formats/a/atlus-gap.md)
 - GFT: see [Atari ST GDOS font](formats/a/atari-st-gdos-font.md)
 - GFX Data File: see [Caiman graphics](formats/c/caiman-graphics.md)
 - GFX1.GFX: see [Micro Machines graphics](formats/m/micro-machines-graphics.md)
@@ -4515,6 +4566,7 @@
 - GLIF: see [Unified Font Object (UFO)](formats/u/unified-font-object.md)
 - GM: see [Autologic GM / GM2 / GM4](formats/a/autologic-gm-gm2-gm4.md)
 - GM3: see [Alice Soft GL3 and GM3](formats/a/alice-soft-gl3.md)
+- GMD animation: see [GAP animation (Atlus)](formats/a/atlus-gap.md)
 - GNC: see [Great Notions GNC embroidery](formats/g/great-notions-gnc-embroidery.md)
 - GNOME slideshow wallpaper: see [GNOME timed wallpaper](formats/g/gnome-timed-wallpaper.md)
 - GNU graphics metafile: see [GNU plotutils metafile](formats/g/gnu-plotutils-metafile.md)
@@ -4798,6 +4850,7 @@
 - JMG: see [JAMES JMG picture](formats/j/james-jmg.md)
 - JMT: see [Wilcom embroidery templates (EMT, AMT, JMT)](formats/w/wilcom-embroidery-templates.md)
 - JMXVBMS: see [BMS mesh (Silkroad Online)](formats/s/silkroad-bms.md)
+- JMXVDDJ: see [DDJ texture (Silkroad Online)](formats/s/silkroad-ddj.md)
 - JPEG 1: see [JPEG](formats/j/jpeg.md)
 - JPEG 2000 Part 2: see [JPX](formats/j/jpx.md)
 - JPEG 2000 compound image: see [JPM](formats/j/jpm.md)
@@ -4908,6 +4961,7 @@
 - LBV: see [Mythos Visage (VGS, VDA, VDX)](formats/m/mythos-visage.md)
 - LBX: see [Brother P-touch Editor label](formats/p/p-touch-editor-label.md)
 - LC3: see [Leaf LC3 picture](formats/l/leaf-lc3.md)
+- LCD5: see [iPod game pictures (PIX, LCD5)](formats/i/ipod-game-pix.md)
 - LCF: see [Leaf LCF picture](formats/l/leaf-lcf.md)
 - LDF: see [LDF quilting file](formats/q/quilting-ldf.md)
 - LDOG: see [Laughing Dog Screen Maker](formats/l/laughing-dog-screen-maker.md)
@@ -5003,6 +5057,7 @@
 - MAI4: see [ShiinaRio MI4 picture](formats/s/shiinario-mi4.md)
 - MAINCHAR.000: see [Jazz Jackrabbit sprites](formats/j/jazz-jackrabbit-sprites.md)
 - MAP.DAT: see [Dino Crisis 2 DAT and DBS graphics](formats/d/dino-crisis-2-dat.md)
+- MAP24: see [Digital Almanac surface map](formats/d/digital-almanac-map.md)
 - MAS: see [M no Violet GRA picture](formats/m/m-no-violet-gra.md)
 - MAT-file: see [MATLAB MAT-file image](formats/m/matlab-mat-file-image.md)
 - MAX: see [Pfaff MAX embroidery](formats/p/pfaff-max-embroidery.md)
@@ -5021,6 +5076,7 @@
 - MDP: see [MDA](formats/m/mda.md)
 - MDV: see [Stoll M1plus pattern (MDV)](formats/s/stoll-m1plus-mdv.md)
 - MEDUSA sheet: see [Medusa 2D drawing](formats/m/medusa-2d-drawing.md)
+- MEGA: see [MegaTexture (.mega)](formats/d/doom-3-megatexture.md)
 - MENU.000: see [Jazz Jackrabbit menu and panel](formats/j/jazz-jackrabbit-screens.md)
 - MESH08: see [MSH model (RF Online)](formats/r/rf-online-msh.md)
 - METAL: see [ZyX MTL picture](formats/z/zyx-mtl.md)
@@ -5207,6 +5263,7 @@
 - NITFS: see [National Imagery Transmission Format](formats/n/national-imagery-transmission-format.md)
 - NIfTI-1: see [NIfTI](formats/n/nifti.md)
 - NIfTI-2: see [NIfTI](formats/n/nifti.md)
+- NKP: see [NKT texture (Konami)](formats/k/konami-nkt.md)
 - NL3: see [Mapletown Network](formats/m/mapletown-network.md)
 - NLAP: see [Glacier engine texture (Hitman: Codename 47)](formats/g/glacier-texture.md)
 - NLM: see [Nokia Logo Manager bitmap](formats/n/nokia-logo-manager-bitmap.md)
@@ -5228,6 +5285,7 @@
 - NTF: see [Knight Online FTN](formats/k/knight-online-ftn.md)
 - NTF: see [Neato MediaFACE label](formats/m/mediaface-label.md)
 - NTP: see [Neato MediaFACE label](formats/m/mediaface-label.md)
+- NTSI: see [NTSP and NTSI textures (Hedgehog Engine 2)](formats/h/hedgehog-ntsp.md)
 - NTT: see [Neato MediaFACE label](formats/m/mediaface-label.md)
 - NUI: see [nuru image](formats/n/nuru-image.md)
 - NUP: see [nuru image](formats/n/nuru-image.md)
@@ -5240,6 +5298,7 @@
 - Namco texture for the Nintendo Switch: see [NUTEXB texture](formats/n/nutexb.md)
 - Natural Resources Canada BYN: see [BYN geoid grid](formats/b/byn-geoid-grid.md)
 - Nearly Raw Raster Data: see [NRRD](formats/n/nrrd.md)
+- Needle texture streaming: see [NTSP and NTSI textures (Hedgehog Engine 2)](formats/h/hedgehog-ntsp.md)
 - NetFax: see [OAZ Fax (NetFax)](formats/o/oaz-fax.md)
 - Network Common Data Form: see [netCDF](formats/n/netcdf.md)
 - NewDeal font: see [PC/GEOS bitmap font](formats/p/pc-geos-font.md)
@@ -5440,8 +5499,10 @@
 - POD2 RAW: see [Terminal Reality RAW texture](formats/t/terminal-reality-raw.md)
 - POEM: see [Singer CSD embroidery](formats/s/singer-csd-embroidery.md)
 - POF: see [Pulse PXF embroidery](formats/p/pulse-pxf-embroidery.md)
+- POG: see [PIG and POG textures (Descent)](formats/d/descent-pig.md)
 - POWE: see [Texture of Luigi's Mansion: Dark Moon](formats/l/luigis-mansion-2-powe.md)
 - PPIC: see [MacVenture graphics (PPIC)](formats/m/macventure-graphics.md)
+- PPIG: see [PIG and POG textures (Descent)](formats/d/descent-pig.md)
 - PPM: see [Thomson MAP picture (SAVEP, TO-SNAP, PPM, Graffiti)](formats/t/thomson-map.md)
 - PPP: see [Paintpro (DOS)](formats/p/paintpro-dos.md)
 - PPP font: see [Cover Girl Strip Poker font](formats/c/cover-girl-strip-poker-font.md)
@@ -5503,6 +5564,7 @@
 - PXMT: see [PMM video (Psygnosis)](formats/p/psygnosis-pmm.md)
 - PXTRA: see [Gods pictures (packed PI1)](formats/g/gods-pi1.md)
 - PXZ: see [Pixlr document](formats/p/pixlr-document.md)
+- PZPK: see [Project Zomboid texture pack](formats/p/project-zomboid-pack.md)
 - Pac.Pic.: see [AMOS Picture Bank](formats/a/amos-picture-bank.md)
 - PageStream font: see [Soft-Logik font (PageStream)](formats/s/soft-logik-font.md)
 - Paint Shop Pro: see [PaintShop Pro](formats/p/paintshop-pro.md)
@@ -5586,6 +5648,7 @@
 - RB11: see [Rockbox font](formats/r/rockbox-font.md)
 - RB12: see [Rockbox font](formats/r/rockbox-font.md)
 - RBASIC screen 5: see [Robotron A 5105 screen](formats/r/robotron-a5105-screen.md)
+- RBF: see [STX texture (Extreme G3 Racing)](formats/e/extreme-g3-stx.md)
 - RBM: see [Mutation RBM picture](formats/m/mutation-rbm.md)
 - RBP: see [DiceSystem RBP picture](formats/d/dicesystem-rbp.md)
 - RBP1: see [DiceSystem RBP picture](formats/d/dicesystem-rbp.md)
@@ -5603,6 +5666,7 @@
 - REB2: see [Tail CFP picture](formats/t/tail-cfp.md)
 - RED: see [Ocarina RED picture](formats/o/ocarina-red.md)
 - REDCODE RAW: see [RED R3D](formats/r/red-r3d.md)
+- REFT: see [BREFT effect textures (Wii)](formats/n/nintendo-wii-breft.md)
 - RESOURCE: see [Hollywood Monsters pictures](formats/h/hollywood-monsters-graphics.md)
 - REV: see [MetaCard and LiveCode stack](formats/m/metacard-livecode-stack.md)
 - RF3D: see [V3C and V3M model (Red Faction)](formats/r/red-faction-v3c-v3m.md)
@@ -5622,10 +5686,12 @@
 - RIPterm Image: see [RIPscrip Icon](formats/r/ripscrip-icon.md)
 - RISC OS Sprite: see [Acorn Sprite](formats/a/acorn-sprite.md)
 - RIX: see [ColoRIX](formats/c/colorix.md)
+- RL: see [RayLab scene and texture](formats/r/raylab-scene.md)
 - RL7: see [BOLT library and RTF animation](formats/b/bolt-engine-graphics.md)
 - RLAN: see [Nintendo layout animation (BRLAN, BCLAN, BFLAN)](formats/n/nintendo-bflan.md)
 - RLE shape: see [Wing Commander shape](formats/w/wing-commander-shape.md)
 - RLF: see [RLF animation (Zork Nemesis, Zork: Grand Inquisitor)](formats/z/zork-rlf.md)
+- RLT: see [RayLab scene and texture](formats/r/raylab-scene.md)
 - RLYT: see [Nintendo screen layout (BRLYT, BCLYT, BFLYT)](formats/n/nintendo-bflyt.md)
 - RMSK: see [Silky's mask (Rmsk)](formats/s/silkys-rmsk.md)
 - RMT: see [elf AI6WIN RMT](formats/e/elf-rmt.md)
@@ -5726,6 +5792,7 @@
 - SFT: see [ChiWriter font](formats/c/chiwriter-font.md)
 - SG: see [Ivory SG picture](formats/i/ivory-sg.md)
 - SG2: see [City-building games graphics (SG2, SG3 and 555)](formats/c/city-building-sg.md)
+- SG28: see [Diner Dash texture (Wii)](formats/d/diner-dash-wii-texture.md)
 - SG3: see [City-building games graphics (SG2, SG3 and 555)](formats/c/city-building-sg.md)
 - SGF: see [Eternity SGF picture](formats/e/eternity-sgf.md)
 - SGILOG: see [LogLuv TIFF](formats/l/logluv-tiff.md)
@@ -6023,6 +6090,7 @@
 - TXI: see [TXP texture set (Hatsune Miku: Project Diva)](formats/p/project-diva-txd.md)
 - TXM0: see [Crash Bandicoot: The Wrath of Cortex texture](formats/w/wrath-of-cortex-txm0.md)
 - TXP: see [TX2 and TXP textures (Nippon Ichi Software)](formats/n/nippon-ichi-tx2.md)
+- TXSP: see [TMS textures (Twisted Metal)](formats/t/twisted-metal-tms.md)
 - TXTR: see [Armed and Dangerous TXTR texture](formats/a/armed-and-dangerous-txtr.md)
 - TXTR: see [ESPN NHL Hockey texture](formats/e/espn-nhl-hockey-txtr.md)
 - TXX: see [Captain Blood TXX texture](formats/c/captain-blood-txx.md)
@@ -6034,6 +6102,7 @@
 - Tajima DSZ: see [DSZ embroidery](formats/d/dsz-embroidery.md)
 - Talisman ANI: see [Talisman animation](formats/t/talisman-animation.md)
 - Teen Agent graphics: see [Teenagent graphics](formats/t/teenagent-graphics.md)
+- TexDB: see [Texture database (GTA mobile versions)](formats/g/gta-mobile-texdb.md)
 - TexMod Package File: see [TexMod package (TPF)](formats/t/texmod-tpf.md)
 - Texture Dictionary: see [RenderWare TXD](formats/r/renderware-txd.md)
 - Texture Palette Library: see [Nintendo Wii TPL](formats/n/nintendo-wii-tpl.md)
@@ -6045,6 +6114,7 @@
 - Thred: see [ThrEd THR embroidery](formats/t/thred-thr-embroidery.md)
 - Thumbs.db: see [Windows thumbnail cache](formats/w/windows-thumbnail-cache.md)
 - Tibia.spr: see [Tibia sprite file](formats/t/tibia-spr.md)
+- TileSkin: see [Stardock Tiles skin](formats/s/stardock-tiles-skin.md)
 - Time Commando film: see [XCF film (Adeline)](formats/a/adeline-xcf.md)
 - TimeStep: see [TimeStep satellite picture](formats/t/timestep-satellite.md)
 - Tinsel PlayStation font: see [Discworld Japanese font (MULTIBYT.FNT)](formats/d/discworld-psx-japanese-font.md)
@@ -6094,6 +6164,7 @@
 - URT RLE: see [Utah RLE](formats/u/utah-rle.md)
 - USGS DEM: see [USGS ASCII DEM](formats/u/usgs-ascii-dem.md)
 - UTAGE: see [Utage encrypted image](formats/u/utage-encrypted-image.md)
+- UTF: see [TXM texture library (Freelancer)](formats/f/freelancer-txm.md)
 - UTF-8 for Microcomputers: see [U8/M font](formats/u/u8m-font.md)
 - UYNV: see [YUV](formats/y/yuv.md)
 - UYVY / PAL raw YUV 4:2:2: see [YUV](formats/y/yuv.md)
@@ -6152,6 +6223,7 @@
 - VPX1 video package: see [VPX1 video (BIING!)](formats/v/vpx1-biing.md)
 - VRM: see [Crystal Dynamics PlayStation texture file (.crm, .vrm)](formats/c/crystal-dynamics-psx-textures.md)
 - VRM: see [Soul Reaver 2 texture file (.vrm)](formats/s/soul-reaver-2-vrm.md)
+- VRMAT: see [V-Ray material (VISMAT)](formats/v/v-ray-vismat.md)
 - VRS: see [D.O. VRS picture](formats/d/d-o-vrs.md)
 - VSP: see [Alice Soft VSP](formats/a/alice-soft-vsp.md)
 - VSP200l: see [Alice Soft VSP](formats/a/alice-soft-vsp.md)
@@ -6214,6 +6286,7 @@
 - WVL: see [Corel Wavelet](formats/c/corel-wavelet.md)
 - WVQA: see [Westwood VQA](formats/w/westwood-vqa.md)
 - WXS: see [Easy Cross chart](formats/e/easy-cross-pattern.md)
+- Walaber texture: see [WALTEX (Where's My Water?)](formats/w/waltex.md)
 - Warcraft II GFX and GFU: see [Blizzard sprite (GRP)](formats/b/blizzard-grp.md)
 - Warcraft II tileset: see [Warcraft II archive (WAR)](formats/w/warcraft-2-war.md)
 - Warp9 font: see [Atari ST system font (FNT)](formats/a/atari-st-system-font.md)
@@ -6256,6 +6329,7 @@
 - XET: see [MT Framework texture (Capcom)](formats/c/capcom-mt-framework-tex.md)
 - XETM: see [MTEX texture (Tales of the Abyss 3D)](formats/t/tales-of-the-abyss-mtex.md)
 - XFN: see [Electronic Arts font (FFN, SFN, XFN, MFN)](formats/e/electronic-arts-font.md)
+- XGST: see [XGT texture (Exient XGS)](formats/e/exient-xgt.md)
 - XGTL: see [TXG, XGTL and CBG textures (PlayStation Portable)](formats/p/psp-txg.md)
 - XH font: see [Xerox XGP font (XH and CU)](formats/x/xerox-xgp-font.md)
 - XImage: see [Team17 XOM picture (XImage)](formats/t/team17-xom-image.md)
@@ -6310,12 +6384,14 @@
 - ZIT: see [Silky's ZIT](formats/s/silkys-zit.md)
 - ZLC3: see [BMZ (ZLC3)](formats/b/bmz-zlc3.md)
 - ZM4: see [Atari 8-bit Zoom-4](formats/a/atari-8-bit-zoom-4.md)
+- ZMT: see [ZBrush MatCap material (ZMT)](formats/z/zbrush-matcap.md)
 - ZNO: see [Zinio magazine](formats/z/zinio-magazine.md)
 - ZRUF: see [Zap font](formats/z/zap-font.md)
 - ZSK: see [ZSK USA embroidery](formats/z/zsk-usa-embroidery.md)
 - ZSK Transport Code: see [ZSK TC embroidery](formats/z/zsk-tc-embroidery.md)
 - ZT: see [Silky's ZIT](formats/s/silkys-zit.md)
 - ZTEX: see [Gothic ZTEX texture](formats/g/gothic-ztex.md)
+- ZTX: see [TGAX and ZTX textures (Zwift)](formats/z/zwift-tgax.md)
 - ZX Spectrum 3-frame RGB / tricolor: see [Tricolor RGB](formats/t/tricolor-rgb.md)
 - ZX Spectrum Hobeta screen: see [Hobeta](formats/h/hobeta.md)
 - ZX Spectrum animation: see [Screen Animation Format (SCA)](formats/s/screen-animation-format-sca.md)
@@ -6382,9 +6458,11 @@
 - iView Media Pro: see [Media Pro](formats/m/media-pro.md)
 - icon set: see [Command & Conquer tileset](formats/c/command-and-conquer-tileset.md)
 - id RoQ: see [RoQ video (id Software, Trilobyte)](formats/i/id-roq.md)
+- id Tech 5 pages: see [Virtual textures of Rage (.pages)](formats/r/rage-virtual-texture.md)
 - image/t38: see [T.38 fax stream](formats/t/t-38-fax.md)
 - imp animation: see [IMP animation (Amstrad CPC)](formats/c/cpc-imp-animation.md)
 - imp tiles: see [IMP animation (Amstrad CPC)](formats/c/cpc-imp-animation.md)
+- inkTextureAtlas: see [INKATLAS texture atlas (Cyberpunk 2077)](formats/c/cyberpunk-2077-inkatlas.md)
 - k-code: see [Kniterate machine file (KC)](formats/k/kniterate-kc.md)
 - ktool210: see [KTool CGD picture](formats/k/ktool-cgd.md)
 - laser font: see [Macintosh Type 1 font (LWFN)](formats/m/mac-type-1-font.md)
@@ -6393,6 +6471,7 @@
 - libvips image: see [VIPS](formats/v/vips.md)
 - maindat.war: see [Warcraft II archive (WAR)](formats/w/warcraft-2-war.md)
 - mdipack: see [MDP (FireAlpaca)](formats/m/mdp-firealpaca.md)
+- megatexture: see [Virtual textures of Rage (.pages)](formats/r/rage-virtual-texture.md)
 - monobit-yaff: see [yaff](formats/y/yaff-font.md)
 - mov_data: see [BIN graphics and films (7th Level)](formats/0-9/7th-level-bin.md)
 - mov_toc: see [BIN graphics and films (7th Level)](formats/0-9/7th-level-bin.md)

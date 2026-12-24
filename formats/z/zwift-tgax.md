@@ -1,0 +1,95 @@
+---
+id: zwift-tgax
+name: "TGAX and ZTX textures (Zwift)"
+also_known_as: ["ZTX"]
+kinds: ["texture"]
+extensions: [".tgax", ".ztx"]
+mime_types: []
+platforms: []
+developers: ["Zwift"]
+first_released: ">=2014"
+date_basis: "sourced limit: the year in which the company was founded"
+registry_ids:
+  just_solve: ""
+  pronom: []
+  wikidata: []
+  loc: []
+  dexvert: []
+opened_by: "open tool"
+status: researched
+needs: ["date", "samples", "platform", "original software", "versions"]
+---
+
+# TGAX and ZTX textures (Zwift)
+
+Textures in Zwift, a program for cycling at home. A TGAX file has the header of a [TGA](../t/tga.md) picture, but its pixels are in DXT blocks. ZTX is the same, packed with zlib.
+
+## How to recognise it
+
+ZTX files start with `ZHR` and the byte 1. TGAX files have no signature.
+
+## Versions and variants
+
+None recorded.
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| [tgax.cpp](https://github.com/ursoft/zwift-offline/blob/35086211e8ecff52fe25c7546d7cfcd1c3588521/scripts/textures/tgax/tgax.cpp) | changes both kinds to DDS; made for zwift-offline, a server for the game |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+## Documentation
+
+- [`tgax.cpp`](https://github.com/ursoft/zwift-offline/blob/35086211e8ecff52fe25c7546d7cfcd1c3588521/scripts/textures/tgax/tgax.cpp) and [`tgax.h`](https://github.com/ursoft/zwift-offline/blob/35086211e8ecff52fe25c7546d7cfcd1c3588521/scripts/textures/tgax/tgax.h), zwift-offline
+- [Edit ZTX](https://forums.zwift.com/t/edit-ztx-zwift-graphic-files/13933), Zwift's forum
+
+## Samples
+
+None recorded yet.
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+- [TGA](../t/tga.md): the header comes from this format
+- [DirectDraw Surface](../d/directdraw-surface.md): has the same blocks
+
+## Technical specification
+
+From tgax.cpp. Numbers are little-endian.
+
+**ZTX**
+
+| Offset | Size | Contents |
+|---|---|---|
+| 0 | 4 | `ZHR` and the byte 1 |
+| 4 | 8 | length of the TGAX file |
+| 12 | 4 | not used by the reader |
+| 16 | | zlib stream with the TGAX file |
+
+**TGAX**
+
+| Offset | Size | Contents |
+|---|---|---|
+| 0 | 12 | the first bytes of a TGA header; the byte at 2 is 2 |
+| 12 | 2 | width |
+| 14 | 2 | height |
+| 16 | 2 | kind: 18 (hex) for DXT1, anything else for DXT5 |
+| 18 | | the pixels |
+
+All sizes of the picture follow each other, the largest first. Each is half as wide and high as the one before. Halve the width until it is 4 or less; the number of steps is the number of sizes. DXT1 has 8 bytes for 4×4 pixels, DXT5 has 16.
+
+## Open questions and notes
+
+None recorded yet.
+
+## Sources
+
+- Date: [Wikipedia](https://en.wikipedia.org/wiki/Zwift)
+- [`tgax.cpp`](https://github.com/ursoft/zwift-offline/blob/35086211e8ecff52fe25c7546d7cfcd1c3588521/scripts/textures/tgax/tgax.cpp)
+- [`tgax.h`](https://github.com/ursoft/zwift-offline/blob/35086211e8ecff52fe25c7546d7cfcd1c3588521/scripts/textures/tgax/tgax.h)
+- [Edit ZTX](https://forums.zwift.com/t/edit-ztx-zwift-graphic-files/13933)
