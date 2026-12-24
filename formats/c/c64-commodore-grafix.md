@@ -1,13 +1,13 @@
 ---
 id: c64-commodore-grafix
 name: "C64 Commodore Grafix"
-also_known_as: []
-kinds: ["raster"]
+also_known_as: ["CGFX"]
+kinds: ["raster", "animation"]
 extensions: ["cgx"]
 mime_types: []
 platforms: ["Commodore 64"]
 developers: []
-first_released: "<=2023"
+first_released: "2023"
 date_basis: "sourced"
 registry_ids:
   just_solve: ""
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["original software"]
 ---
 
 # C64 Commodore Grafix
 
-A set of one or more pictures for the Commodore 64 from the program Commodore Grafix, stored in a RIFF file.
+A container for one or more pictures of the Commodore 64, made for C64 OS and stored as a RIFF file. The pictures can be a still, an animation, a panorama or views of an object from many sides.
 
 ## How to recognise it
 
@@ -30,23 +30,29 @@ The file starts with `RIFF`, with `CGFX` at offset 8. The extension is `.cgx`.
 
 ## Versions and variants
 
-One version is known.
+| Version | What changed | Source |
+|---|---|---|
+| CGFX | the format told here, new in C64 OS 1.04 | [C64 OS weblog](https://www.c64os.com/post/imageformats) |
+| `.cgh` | only the headers, as the tool CGFX Creator writes them; the frames are joined on afterwards | as above |
+| 3D Koala | an earlier format of the same maker with 5 rows of 8 views in multicolour mode; its layout is not told | as above |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| RECOIL | decodes the picture: RIFF file of type CGFX with frames |
+| Image Viewer in C64 OS, from version 1.04 | shows it, moves through the frames and plays animations |
+| RECOIL | decodes stills and sets of frames in multicolour mode, as one picture |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
+- [C64 OS weblog: Image File Formats](https://www.c64os.com/post/imageformats): the maker's description of the whole format
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeCgx`
 
 ## Samples
 
-None recorded yet.
+- [C64 OS weblog](https://www.c64os.com/post/imageformats): six pictures by the maker (panoramas, animations and an object)
 
 ## Original software
 
@@ -54,18 +60,58 @@ None recorded yet.
 
 ## Related formats
 
-- [KoalaPainter](../k/koalapainter.md): the same mode of the computer, without the trick
+- [KoalaPainter](../k/koalapainter.md): the layout that a frame in multicolour mode follows
+- [C64 OS PETSCII picture (.pet)](../c/c64-os-petscii-image.md): the screenshots of the same system
 
 ## Technical specification
 
-From RECOIL's source. The file is made of RIFF parts. `META` is skipped. `FRMT` has 12 bytes: how many frames there are down (at 0) and across (1), the number of frames (4), the height (8) and width (9) of a frame in squares of 8 × 8 pixels, and the mode (10). `DATA` holds the frames. Each has 8 bytes of pixels per square, then one byte with two colours per square, one more colour per square, one byte that RECOIL doesn't use, and last the background. RECOIL reads only mode 4, the multicolour mode, and joins the frames to one picture.
+A RIFF file: a name of 4 letters, a size of 4 bytes with the low byte first, then the data. Inside `RIFF` and `CGFX` come `FRMT` and later `DATA`. `META` may stand before `DATA`. A part `SPRT` for sprites is planned, but not defined.
+
+`META` has 128 bytes: four texts of 32 bytes for artist, source, year or release, and title. Each ends with a byte 0.
+
+`FRMT` has 12 bytes:
+
+| Offset | Meaning |
+|---|---|
+| 0 | rows of frames, 1 to 128 |
+| 1 | columns of frames, 1 to 128 |
+| 2 | row of the frame shown first |
+| 3 | column of the frame shown first |
+| 4 | number of frames, 1 to 255; rows × columns |
+| 5 | time between two frames in tenths of a second; 0 for no animation |
+| 6 | how many times the animation plays; 0 for without end |
+| 7 | 0 still, 1 animation from the start again, 2 animation to and fro, 3 set of views that closes horizontally, 4 one that closes vertically, 5 one that doesn't close |
+| 8 | height of a frame in squares of 8 × 8 pixels, 1 to 255 |
+| 9 | width of a frame in squares, 1 to 255 |
+| 10 | video mode |
+| 11 | flags: bit 0 eight colour maps for each picture (FLI), bit 1 four of them, bit 2 frames in pairs that are shown in turn (interlaced), bit 3 the second of a pair is shifted 1 pixel to the right, bit 4 an own background for each line |
+
+`DATA` holds the frames without gaps, all with the same size. Nothing is packed. A frame has these parts in this order; a part that the mode doesn't need is left out:
+
+1. Bitmap: 8 bytes for each square, square by square (modes 3 and 4).
+2. Character set: 2,048 bytes in modes 0 and 1, 512 bytes in mode 2.
+3. Character map: 1 byte for each square. In modes 0 to 2 it is the number of the character, in modes 3 and 4 two colours. With flag bit 0 there are eight maps, with bit 1 four.
+4. Colour map: 1 byte for each square, of which the low half counts (all modes but 3).
+5. Border colour, 1 byte, in every mode.
+6. Background colours, see the table. With flag bit 4 the first of them becomes a list with one for each line of pixels.
+
+| Mode | Name | Background colours |
+|---|---|---|
+| 0 | characters | 1 |
+| 1 | multicolour characters | 3 |
+| 2 | characters with extended background | 4 |
+| 3 | bitmap | 0 |
+| 4 | multicolour bitmap | 1 |
+
+A full screen of 25 × 40 squares in mode 4 has 8,000 + 1,000 + 1,000 + 1 + 1 = 10,002 bytes.
 
 ## Open questions and notes
 
-None recorded yet.
+- RECOIL only reads mode 4 without any flag, and refuses a file with a part other than `FRMT`, `META` and `DATA`.
+- An interlaced file must have an even number of frames.
 
 ## Sources
 
-- Date: [RECOIL news](https://recoil.sourceforge.net/news.html) (reads it since version 6.4.0, 30 October 2023)
+- Date: [C64 OS weblog](https://www.c64os.com/post/imageformats) (version 1.04 came out in June 2023)
 - [recoil: `recoil.fu` line 11643](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L11643)
-- [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)
+- [RECOIL news](https://recoil.sourceforge.net/news.html) (reads it since version 6.4.0, 30 October 2023)

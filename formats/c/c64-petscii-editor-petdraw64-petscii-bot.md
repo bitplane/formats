@@ -33,7 +33,7 @@ There is no signature, except in C64 OS files of version 2, which start with `D0
 | Extension | Program | Size in bytes | Screen |
 |---|---|---|---|
 | `.pet` | PETSCII Editor | 2,026 | 40 × 25 signs |
-| `.pet` | C64 OS, screenshot version 2 | 4,105 | 40 × 25 signs, with its own characters |
+| `.pet` | C64 OS, screenshot version 2 ([own page](../c/c64-os-petscii-image.md)) | 4,105 | 40 × 25 signs, with its own characters |
 | `.scr` and `.col` | PETSCII Editor | 1,002 each | 40 × 25 signs |
 | `.pdr` | PetDraw64 | 2,029 | 40 × 25 signs |
 | `.pbot` | PETSCII BOT | 70 or 384 | 5 × 7 or 12 × 16 signs |
@@ -50,6 +50,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodePet`, `DecodeScrCol`, `DecodePdr` and `DecodePbot`
 - [PETSCII Editor](https://petscii.krissz.hu/), an editor that runs in a web browser
+- [C64 OS weblog: Image File Formats](https://www.c64os.com/post/imageformats): the `.pbot` and `.pet` files of C64 OS
 ### More links
 - [PETSCII](https://en.wikipedia.org/wiki/PETSCII), the set of characters
 
@@ -73,7 +74,7 @@ From RECOIL's source. Each kind has one byte per place for the sign and one for 
 - PETSCII Editor, one file: signs at 2, background at 1,003, colours at 1,026.
 - PETSCII Editor, two files: after a load address (2 bytes) `.scr` has the signs and `.col` the colours.
 - PetDraw64: background at 3, signs at 5, colours at 1,029.
-- PETSCII BOT: colours first, then signs.
+- PETSCII BOT: colours first, then signs, both from left to right and top to bottom, with the computer's built-in characters. The file has no header; C64 OS tells the two sizes apart by the length.
 - C64 OS: signs at 55, colours at 1,055, background at 2,056, then the shapes of the characters.
 
 ## Open questions and notes
