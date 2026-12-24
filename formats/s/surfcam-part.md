@@ -119,11 +119,13 @@ On a NURBS surface u and v are in the range of the knots, u in the first directi
 | 0x10 | 0x400 | where a closed loop closes: on its first and its last curve |
 | 0x20 | 0x800 | **side that is kept: right of the curve if set, left if not** |
 
-Left and right are for somebody who walks along the entries as they are stored, with u to the right and v up. 0x04 doesn't change that. In a loop of several curves all have the same bit, although some run backwards. It is meant for the first one.
+Left and right are for somebody who walks along the entries as they are stored, with u to the right and v up. 0x04 doesn't change that. In a loop of several curves the bit of the first one counts for all of it. In files all curves of a loop have the same, although some run backwards.
 
 0x1000 is always set. With 0x8000 the curve is an edge of surface A and doesn't cut it, and the u and v of A are not filled in.
 
 So for each surface: follow its curves, begin a new loop after each last one, and turn the curves that run backwards. A closed loop keeps its inside or its outside. If several keep their inside, they are separate pieces, and all of them are kept. Then take away the holes.
+
+The converter from IGES changes a flat surface with an outline. The kept one becomes a surface of patches, cut down to a box a little larger than the outline, by 0.1 on each side in the known files, and u and v run from 0 to 1 over that box. The whole surface stays in the file, marked as hidden.
 
 ## Open questions and notes
 
@@ -131,7 +133,8 @@ So for each surface: follow its curves, begin a new loop after each last one, an
 - All were drawn except the double, and are easy to recognise
 - Ten more files with known contents, made from IGES by the converter, were read too. In the five with cut surfaces the area that is kept is right to 0.3%
 - The points given by u and v lie on the curves, within 1.3% of their size on NURBS surfaces and 4.3% on patches. All 88 joins in closed loops meet
-- The side was seen in the program for single curves. For loops of several it was worked out, and the two telephones, `PHONE1` and `PHONE2`, and `BOTTLE` come out whole
+- The side was seen in the program for single curves and for loops of several. The bit was changed in copies of a known file: on the first curve alone the kept side changes, on any of the others nothing does. The two telephones, `PHONE1` and `PHONE2`, and `BOTTLE` come out whole
+- Two known files have 7 loops of 3 to 6 curves, outlines and holes, both ways round. The right side is kept in all of them, the flat areas are right to 0.2%, the joins meet, and 0x10 and 0x02 are where the table above says
 - The two numbers at 18 of the table, and flag 0x1000
 - How dimensions and texts are stored. No sample has any
 - 16 of the objects are on a layer that has no record
