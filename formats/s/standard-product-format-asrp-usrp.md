@@ -65,7 +65,7 @@ One picture with a palette and its place on the Earth. The `.img` file holds the
 
 ## Open questions and notes
 
-None recorded yet.
+- `.gen` is also a design of the [Generations](../g/generations-gen-embroidery.md) embroidery program.
 
 ## Sources
 

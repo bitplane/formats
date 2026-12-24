@@ -57,7 +57,7 @@ None recorded yet.
 
 ## Related formats
 
-The same maker had Easy Cross, a cross stitch program for hand work, since 1992. Its charts have no page here yet.
+- [Easy Cross chart](../e/easy-cross-pattern.md): cross stitch for hand work, by the same maker since 1992
 
 ## Technical specification
 

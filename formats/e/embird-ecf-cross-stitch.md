@@ -54,6 +54,7 @@ None recorded yet.
 
 ## Related formats
 
+- [Embird Studio project (EOF)](../e/embird-eof-embroidery.md): outlines of the same program
 - [Embird EDR and COL](../e/embird-edr-thread-colours.md): thread colours by the same program
 
 ## Technical specification

@@ -22,7 +22,7 @@ needs: ["date", "specification", "samples", "original software"]
 
 # Stitch Craft Gold design (SCW)
 
-A cross stitch chart. BuzzXplore, a browser for needlework files, lists the ending among the charts it shows. Lists of endings name the program Stitch Craft Gold; no better source for that was found, and the maker isn't known. StitchCraft by Crafted Software is a program of nearly the same name with other files, and no source links the two.
+A cross stitch chart. BuzzXplore, a browser for needlework files, lists the ending among the charts it shows. Lists of endings name the program Stitch Craft Gold; no better source for that was found, and the maker isn't known. [StitchCraft](../s/stitchcraft-scc-pattern.md) by Crafted Software is a program of nearly the same name with other files, and no source links the two.
 
 ## How to recognise it
 

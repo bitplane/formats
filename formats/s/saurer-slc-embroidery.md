@@ -71,7 +71,7 @@ None recorded yet.
 
 - [Saurer SHC embroidery](../s/saurer-shc-embroidery.md): Saurer's High Level Code.
 - [Laesser MST embroidery](../l/laesser-mst-embroidery.md), [Hiraoka DAT embroidery](../h/hiraoka-dat-embroidery.md): files of other Schiffli machines.
-- Orchida's embroidery program is said to use `.sas` too. That would be another format.
+- Lists of endings give `.sas` to the Orchida embroidery system as well. They also give it the endings of Tajima, Eltac and Fortron files, so it may only be a program that opens this format.
 
 ## Technical specification
 

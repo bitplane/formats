@@ -58,6 +58,7 @@ None recorded yet.
 
 ## Related formats
 
+- [QuiltEZ quilting path (QCC)](../q/quiltez-qcc.md)
 - [QuiltDesign Creator project](../q/quiltdesign-creator-ecq.md): the working file of the later program
 
 ## Technical specification

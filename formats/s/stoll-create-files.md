@@ -75,7 +75,7 @@ No description of the layout was found.
 ## Open questions and notes
 
 - `.sii` is a picture and `.pal` a palette. Whether they are kinds in common use under another name isn't known.
-- `.smf` is also [Serif DrawPlus](../d/drawplus.md), and `.spf` is also [SPIFF](../s/spiff.md), a kind of JPEG file.
+- `.smf` is also [Serif DrawPlus](../d/drawplus.md), and `.spf` is also [SPIFF](../s/spiff.md), a kind of JPEG file, and a [cross stitch pattern](../s/stitch-spf-pattern.md).
 
 ## Sources
 

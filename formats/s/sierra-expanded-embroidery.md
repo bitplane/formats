@@ -65,6 +65,7 @@ None recorded yet.
 
 ## Related formats
 
+- [Sierra DSG](../s/sierra-dsg-embroidery.md): the working file of the same programs
 - [Barudan DAT embroidery](../b/barudan-dat-embroidery.md), [Sunstar DAT embroidery](../s/sunstar-dat-embroidery.md) and [Hiraoka DAT embroidery](../h/hiraoka-dat-embroidery.md) use `.dat` too and are other formats.
 
 ## Technical specification

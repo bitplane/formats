@@ -59,6 +59,7 @@ None recorded yet.
 ## Related formats
 
 - [Melco CND](../c/condensed-embroidery-cnd.md): the condensed format of Melco
+- [Generations GEN](../g/generations-gen-embroidery.md): the maker of Generations gives `.gnc` as an ending of its own program. Whether it is the same file isn't known
 
 ## Technical specification
 

@@ -59,7 +59,7 @@ Melco EDS III and EDS EZ, for Windows 3.x and 95.
 ## Related formats
 
 - [Melco OFM project](../m/melco-ofm-embroidery.md): the design file of Melco's DesignShop and of EDS IV.
-- A program called Origins is said to use `.asd` for its designs. That would be another format.
+- Lists of endings give `.asd` to a program called Origins as well. A [table of embroidery formats](https://mibordadora.blogspot.com/2021/04/formatos-de-archivo-para-maquinas-de.html) (Spanish) gives it to "Autodigitizing" and names `.pxp` for Origins. Whether these are other formats isn't known.
 
 ## Technical specification
 

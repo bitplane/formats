@@ -132,7 +132,7 @@ In screen 10 the lowest brightness bit is a switch: when it is set, the pixel ta
 
 ## Open questions and notes
 
-None recorded yet.
+- `.scc` is also a chart of the cross stitch program [StitchCraft](../s/stitchcraft-scc-pattern.md).
 
 ## Sources
 

@@ -70,7 +70,7 @@ From the Library of Congress and GDAL. Each file has a text description of its f
 
 ## Open questions and notes
 
-None recorded yet.
+- `.gen` is also a design of the [Generations](../g/generations-gen-embroidery.md) embroidery program.
 
 ## Sources
 

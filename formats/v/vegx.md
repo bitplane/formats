@@ -59,6 +59,7 @@ Not written yet.
 ## Open questions and notes
 
 - The description of the format is inside the archive linked above, which was not opened for this page. A summary of it can still be written.
+- `.egx` is also a chart of the cross stitch program [EasyGrapher](../e/easygrapher-pattern.md).
 
 ## Sources
 
