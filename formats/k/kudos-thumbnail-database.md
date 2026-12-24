@@ -67,7 +67,7 @@ The offsets start at the beginning of the file itself. In a MacBinary file 128 b
 | 14,420 | up to 256 | name. It ends at the first byte that isn't a letter, digit or sign |
 | | | unknown, up to 16,010 |
 
-The colours are the usual 256 of the Macintosh, in which 0 is white and 255 black.
+The colours are the [usual 256 of the Macintosh](../m/mac-icon-resources.md), in which 0 is white and 255 black.
 
 ## Open questions and notes
 

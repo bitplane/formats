@@ -65,6 +65,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Introduction to the Icon Utilities](https://developer.apple.com/library/archive/documentation/mac/MoreToolbox/MoreToolbox-270.html), in Apple's *Inside Macintosh: More Macintosh Toolbox*.
 - [ResourceFile.cc](https://github.com/fuzziqersoftware/resource_dasm/blob/fc793422dd3cb5740aca4a7a81307de028c888f7/src/ResourceFile.cc) and [ResourceFormats.hh](https://github.com/fuzziqersoftware/resource_dasm/blob/fc793422dd3cb5740aca4a7a81307de028c888f7/src/ResourceFormats.hh), the reader of resource_dasm.
 - [QuickDrawDefaultColorTables.cc](https://github.com/fuzziqersoftware/resource_dasm/blob/fc793422dd3cb5740aca4a7a81307de028c888f7/src/QuickDrawDefaultColorTables.cc), the fixed colours of the 4-bit and 8-bit icons.
+- [default_ctab_values.c](https://github.com/ctm/executor/blob/50045ca1e3e92384f892fe87ebf380e8b253187f/src/default_ctab_values.c), the default colour tables for 1, 2, 4 and 8 bits in the emulator Executor (1994).
+- [graphics-data.h](https://github.com/scummvm/scummvm/blob/38b68a118dce2b247cfb0811f91748a509b61abb/engines/director/graphics-data.h), the Macintosh palettes that ScummVM found in Director 4 for Windows.
 - [HCResource.java](https://github.com/pgostation/HyperZebra/blob/d63f7eaacf8bcfc9238ce81adba51d17897ebfc8/HCResource.java), a reader from 2017 in HyperZebra, a player for HyperCard stacks.
 
 ## Samples
@@ -85,20 +87,41 @@ Apple's ResEdit was the usual editor. Rez made resources from a text, and DeRez 
 
 All numbers are big endian. Rows run from the top down. The highest bits of a byte are the pixel on the left. In a picture with 1 bit a pixel, 1 is black and 0 is white. In a mask, 1 means that the pixel is drawn.
 
-**Fixed sizes.** All types except `cicn` are bare pixels without a header. An `ICN#`, `ics#` or `icm#` normally has two pictures, first the icon and then its mask. The colour types hold no colour table: the numbers point into the fixed table of the system. resource_dasm uses these 16 colours for 4-bit icons:
+**Fixed sizes.** All types except `cicn` are bare pixels without a header. An `ICN#`, `ics#` or `icm#` normally has two pictures, first the icon and then its mask. The colour types hold no colour table: the numbers point into the fixed table of the system.
 
-| Number | Colour | Number | Colour |
-|---|---|---|---|
-| 0 | `FFFFFF` | 8 | `00BB00` |
-| 1 | `FFFF00` | 9 | `006600` |
-| 2 | `FF6600` | 10 | `663300` |
-| 3 | `DD0000` | 11 | `996633` |
-| 4 | `FF0099` | 12 | `CCCCCC` |
-| 5 | `330099` | 13 | `888888` |
-| 6 | `0000DD` | 14 | `444444` |
-| 7 | `0099FF` | 15 | `000000` |
+**The system's 16 colours.** Two unrelated sources agree on the values in the second column: the default table of the Macintosh emulator Executor, and a table that the ScummVM project found in the resources of Director 4 for Windows. Executor has 16 bits for each part of a colour, and only the upper 8 are given here. resource_dasm draws 4-bit icons with other, rounder values (third column).
 
-Its table for 8 bits also begins with white and ends with black.
+| Number | Executor and Director | resource_dasm |
+|---|---|---|
+| 0 | `FFFFFF` | `FFFFFF` |
+| 1 | `FCF305` | `FFFF00` |
+| 2 | `FF6402` | `FF6600` |
+| 3 | `DD0806` | `DD0000` |
+| 4 | `F20884` | `FF0099` |
+| 5 | `4600A5` | `330099` |
+| 6 | `0000D4` | `0000DD` |
+| 7 | `02ABEA` | `0099FF` |
+| 8 | `1FB714` | `00BB00` |
+| 9 | `006411` | `006600` |
+| 10 | `562C05` | `663300` |
+| 11 | `90713A` | `996633` |
+| 12 | `C0C0C0` | `CCCCCC` |
+| 13 | `808080` | `888888` |
+| 14 | `404040` | `444444` |
+| 15 | `000000` | `000000` |
+
+**The system's 256 colours.** Here Executor, Director and resource_dasm agree in every value. The table follows a rule:
+
+| Numbers | Colours |
+|---|---|
+| 0–214 | all mixtures of the levels `FF`, `CC`, `99`, `66`, `33`, `00`, without black. Blue changes fastest, then green, then red |
+| 215–224 | red `EE`, `DD`, `BB`, `AA`, `88`, `77`, `55`, `44`, `22`, `11` |
+| 225–234 | the same levels in green |
+| 235–244 | the same levels in blue |
+| 245–254 | the same levels in grey |
+| 255 | black |
+
+So a mixture has the number 36*r* + 6*g* + *b*, where each part counts from 0 for `FF` to 5 for `00`.
 
 **Colour icon (`cicn`)**
 
@@ -148,7 +171,8 @@ The colours need not be in order: a pixel value is looked up by the number in th
 
 ## Open questions and notes
 
-- The 16 colours come from resource_dasm alone. Whether the table of the system has exactly these values was not checked.
+- The 16 colours of Executor and Director were not compared with a System file itself. Why resource_dasm uses other values for icons is not known.
+- ScummVM keeps the 16 colours only as a comment. Director's own 4-bit pictures need another table, which the project took from pictures of the screen.
 - HyperZebra looks for the 4 unused bytes at offset 78 only after the two bitmaps. Apple's list of the parts and resource_dasm both have them before the mask, and this page follows them. HyperZebra then begins to read the mask 4 bytes too early.
 - HyperZebra can also unpack a `cicn` whose field for packing isn't 0. resource_dasm doesn't look at that field. Whether such icons exist is not known.
 - resource_dasm draws a pixel with the highest possible number as black when the colour table has no entry for it. Its author isn't sure whether that is right.
@@ -163,4 +187,6 @@ The colours need not be in order: a pixel value is looked up by the number in th
 - [ResourceFile.cc](https://github.com/fuzziqersoftware/resource_dasm/blob/fc793422dd3cb5740aca4a7a81307de028c888f7/src/ResourceFile.cc)
 - [ResourceFormats.hh](https://github.com/fuzziqersoftware/resource_dasm/blob/fc793422dd3cb5740aca4a7a81307de028c888f7/src/ResourceFormats.hh)
 - [QuickDrawDefaultColorTables.cc](https://github.com/fuzziqersoftware/resource_dasm/blob/fc793422dd3cb5740aca4a7a81307de028c888f7/src/QuickDrawDefaultColorTables.cc)
+- [default_ctab_values.c](https://github.com/ctm/executor/blob/50045ca1e3e92384f892fe87ebf380e8b253187f/src/default_ctab_values.c)
+- [graphics-data.h](https://github.com/scummvm/scummvm/blob/38b68a118dce2b247cfb0811f91748a509b61abb/engines/director/graphics-data.h)
 - [HCResource.java](https://github.com/pgostation/HyperZebra/blob/d63f7eaacf8bcfc9238ce81adba51d17897ebfc8/HCResource.java)

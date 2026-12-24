@@ -104,7 +104,7 @@ The height isn't stored. It is 1 plus the number of commands of kind 3.
 
 ## Open questions and notes
 
-- According to the README of resource_dasm, Harry the Handsome Executive has no colour table of its own and uses the 256-colour one of the System file.
+- According to the README of resource_dasm, Harry the Handsome Executive has no colour table of its own and uses the [256-colour one of the System file](../m/mac-icon-resources.md).
 - A rebuilt Bubble Trouble exists that was made from the disassembled game. It wasn't used for this page.
 - The first two games were published by Ambrosia Software. Whether Bonkheads was, isn't checked.
 

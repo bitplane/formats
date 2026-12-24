@@ -78,7 +78,7 @@ The pixels follow, row by row from the top. The highest bit of a byte is the lef
 
 ## Open questions and notes
 
-- According to the README of resource_dasm, the game has no colour table and uses the 256-colour one of the System file.
+- According to the README of resource_dasm, the game has no colour table and uses the [256-colour one of the System file](../m/mac-icon-resources.md).
 - Two rebuilt versions, `ucosty/blobbo` and `deifemu/Blobbopy`, don't seem to read these resources, going by their lists of files.
 
 ## Sources

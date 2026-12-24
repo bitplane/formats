@@ -76,11 +76,11 @@ From rEFIt's page. Numbers are big-endian.
 | 3 | 2 | height, always 12 |
 | 5 | | pixels, one byte each, from the top left |
 
-Pixels are numbers in the standard Macintosh palette of 256 colours. Intel Macs show only the 16 greys. From white to black these are `00 F6 F7 2A F8 F9 55 FA FB 80 FC FD AB FE FF D6`.
+According to rEFIt, pixels are numbers in the standard Macintosh palette of 256 colours. Intel Macs show only the 16 greys. From white to black these are `00 F6 F7 2A F8 F9 55 FA FB 80 FC FD AB FE FF D6`.
 
 ## Open questions and notes
 
-None recorded yet.
+- The 16 numbers don't fit the [usual 256 colours of the Macintosh](../m/mac-icon-resources.md). There the greys have the numbers `00 F5 F6 2B F7 F8 56 F9 FA 81 FB FC AC FD FE FF`, so most of them are off by one. rEFIt doesn't explain this. deark gives the numbers of the label the grey levels `FF EE DD CC BB AA 99 88 77 66 55 44 33 22 11 00`, and says in its source that these may not be quite right.
 
 ## Sources
 

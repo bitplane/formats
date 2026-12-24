@@ -68,7 +68,7 @@ The file starts with a line of text that ends with a line feed (0x0A). It has fi
 
 Then follow the frames up to the end of the file. Each has width × height bytes, the top row first.
 
-There is no palette. The tool takes the usual 256 colours of the Macintosh, in which 0 is white. It shows the value 0 as colour 255, which is black there.
+There is no palette. The tool takes the [usual 256 colours of the Macintosh](../m/mac-icon-resources.md), in which 0 is white. It shows the value 0 as colour 255, which is black there.
 
 ## Open questions and notes
 
