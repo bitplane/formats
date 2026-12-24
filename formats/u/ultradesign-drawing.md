@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["ultraDesignDrawing"]
 opened_by: "nothing found"
 status: researched
-needs: ["date", "specification", "original software", "reverse engineering"]
+needs: ["date", "samples", "specification", "original software"]
 ---
 
 # UltraDesign drawing
@@ -60,22 +60,36 @@ None found.
 
 ## Technical specification
 
-No description was found. This is from five samples.
+No description was found. This was worked out from the five samples. Four of them have objects, 1,661 in all. All of these read to the end, every group, layer, pen and text style they name is in the tables, and the pictures look right. None of the samples has a dimension or a filled or hatched area stored as such, so how those are kept isn't known.
 
-It is an IFF file of type `2DOF` with these chunks:
+It is an IFF file of type `2DOF`, with the high byte first. Numbers with a fraction take 6 bytes: an i16 exponent, then an i32 that is divided by 2³¹ and multiplied by 2 to the power of the exponent. So `00 09 69 00 00 00` is 420. An exponent of -64 or less with a small value stands for zero.
 
 | Chunk | Contents |
 |---|---|
-| `LIMS` | limits of the page, 178 bytes |
-| `PALE` | palette, 144 bytes |
-| `DIME` | dimension settings, 74 bytes |
-| `FORM` `ATTR` | lists: `GRPI` groups, `LYER` layers, `PENS` pens, `TXST` text styles |
-| `FORM` `OBJE` | the drawing: `VECT` lines, `CIRC` circles and ellipses, `TEXT`, and others |
-| `BMEM` | not known |
+| `LIMS` | limits and settings, 178 bytes |
+| `PALE` | palette, 144 bytes; colours as three u16 (red, green, blue) from about offset 50 |
+| `DIME` | settings for dimensions, 74 bytes |
+| `BMEM` | not known, in one sample |
+| `FORM` `ATTR` | tables: a `GRPI` chunk for each group, `LYER` for each layer, `PENS` for each pen, `TXST` for each text style |
+| `FORM` `OBJE` | the objects |
 
-A text style names a font such as `simplex1`; the shapes of the letters are not in the file. The way coordinates are stored was not worked out.
+In all four tables the number of the entry is a u16 at 2, and the name is at 4, up to 20 letters. After the end of a name there can be leftovers of other names. Groups, layers and pens end with a longer description, for example the maker of a part.
 
-The maker's texts say that every object belongs to a group, a layer and a pen, and can be coloured by any of them. Objects are lines, ellipses and circles, text, dimensions, and hatching or filling. The program came with 18 fonts and over 40 kinds of hatching.
+Groups form a tree. A `GRPI` has u16 fields for the colour at 36, the depth at 40, the group it is in at 42, the next and the previous group beside it at 44 and 46, and the first group inside it at 48. A symbol library (`.ulb`) is a drawing with a group for each symbol, all drawn at the same place.
+
+Objects are stored in three kinds of chunk, and a chunk can hold many. `VECT` and `CIRC` start with a u32 number of objects.
+
+| Chunk | Size of one | Fields |
+|---|---|---|
+| `VECT` line | 32 | two bytes, not known; u16 group, layer, pen; x and y of both ends |
+| `CIRC` circle, ellipse or arc | 50 | u16, not known; u16 group, layer, pen; centre x and y; two radii; start, end and turn |
+| `TEXT` | 32 and the text | u32 (always 2); x, y, angle; u16 text style, group, layer, pen, and number of letters |
+
+The three angles are in radians and run anticlockwise. The turn is the direction of the first radius. Start and end are measured on the page and not from the first radius, so the turn has to be taken off them first. Equal start and end, or 0 and 2π, mean the whole circle. This was checked on the curved edges of a bolt head, which meet its corners.
+
+A text style names a font such as `simplex1`; the shapes of the letters are not in the file.
+
+The maker's texts say that every object belongs to a group, a layer and a pen, and can be coloured by any of them. They also list dimensions, hatching and filling. The program came with 18 fonts and over 40 kinds of hatching; the sample `Hatch_Lib_One` is a library of 42 patterns, each a group of lines.
 
 ## Open questions and notes
 
