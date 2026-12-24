@@ -69,7 +69,7 @@ Low byte first.
 | 14 | 2 | bits for each pixel: 1, 8 or 24 |
 | 40 | | palette, for 1 and 8 bits: 2 or 256 entries of B, G, R and an unused byte |
 
-GARbro does not read the other fields. The pixels follow, with the bottom row first.
+GARbro does not read the other fields. The pixels follow, with the bottom row first. The rows aren't filled up.
 
 - **1 bit**: not packed.
 - **8 bits**: a u32 with the packed size, then a marker byte, and if the marker is F5 (hex) a second byte. In the data that follow, the marker and then a number repeat the byte that stands before the marker. If the marker is F5, it only counts as one when the second byte comes after it; the number follows that.

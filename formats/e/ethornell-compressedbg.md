@@ -104,21 +104,21 @@ All numbers have the low byte first.
 
 **Version 1.**
 
-1. The scrambled part has 256 such numbers: how often each byte value occurs. A Huffman tree is made from them by joining the two lightest nodes again and again; the first one gets the bit 0.
+1. The scrambled part has 256 such numbers: how often each byte value occurs. A Huffman tree is made from them by joining the two lightest nodes again and again; the lighter one gets the bit 0. On a tie the earlier one goes first, and a new node stands behind all others. Values that never occur aren't in the tree.
 2. The rest of the file is the Huffman data, read from the top bit of each byte.
 3. The result is a list of runs: a number and that many plain bytes, then a number and that many zeroes, and so on in turn.
-4. Each byte is the difference to the mean, rounded down, of the same channel in the pixel to the left and the pixel above. In the first row and column only the one that exists is used.
+4. Each byte is the difference to the mean, rounded down, of the same channel in the pixel to the left and the pixel above. In the first row and column only the one that exists is used. With 16 bits this is done for each of the two bytes by itself.
 
 Rows go from top to bottom without filling. Pixels are grey, 16 bits with 5 for red, 6 for green and 5 for blue (blue lowest), or blue, green, red and alpha.
 
 **Version 2.**
 
-1. The scrambled part has two tables of 64 bytes with the divisors, the first for brightness, the second for colour. They are multiplied by the usual factors of the fast cosine transform.
-2. Then come, in clear, 16 and 176 numbers of variable length for two Huffman trees: one for the first value of a block, one for the others.
+1. The scrambled part has two tables of 64 bytes with the divisors, the first for brightness, the second for colour. They stand row by row, not in zigzag order. They are multiplied by the usual factors of the fast cosine transform.
+2. Then come, in clear, 16 and 176 numbers of variable length for two Huffman trees: one for the first value of a block, one for the others. The trees are made as in version 1.
 3. Then a table with four bytes for each band of eight rows, and one more for the alpha part. The places count from the start of the Huffman numbers.
-4. A band starts with one bit for each block, filled up to whole bytes, and the count of its values as a number of variable length. All first values follow, as differences to the one before; then, from the next whole byte on, the other values. Their symbols have the count of zeroes to skip in the low four bits and the count of value bits in the high four; 0 ends the block and 0F skips sixteen. The order is the zigzag of JPEG.
-5. In a band all blocks of Y come first, then Cb, then Cr. The colour parts have the full size. A picture with 8 bits has only Y.
-6. With 32 bits, the last place in the table points to the alpha values. They start with the number 1 in four bytes. Then a flag byte, read from the lowest bit, says for eight items whether a plain byte (0) or a copy (1) follows. A copy has 16 bits: 6 bits with sign for the way to the side, 3 bits for the rows up, 7 bits for the length less 3.
+4. A band starts with one bit for each block, filled up to whole bytes, and the count of its values as a number of variable length. Then come bits, read from the top bit of each byte. All first values follow: a symbol gives the count of bits, and these bits the difference to the one before, written as in JPEG. One chain of differences runs through the whole band, over Y, Cb and Cr. Then, from the next whole byte on, the other values. Their symbols have the count of zeroes to skip in the low four bits and the count of value bits in the high four; 0 ends the block and 0F skips sixteen. The order is the zigzag of JPEG.
+5. In a band all blocks of Y come first, then Cb, then Cr. The colour parts have the full size. A picture with 8 bits has only Y. After the cosine transform, with its division by 8, 128 is added to all three, and the colours are worked out as in JPEG.
+6. With 32 bits, the last place in the table points to the alpha values. They start with the number 1 in four bytes. Then a flag byte, read from the lowest bit, says for eight items whether a plain byte (0) or a copy (1) follows. A copy has 16 bits: the lowest 6 bits, with sign, are the way to the side; the next 3 bits are 0 for the same row, else 8 minus the number of rows up (7 is one row up); the highest 7 bits are the length less 3.
 
 Width and height are rounded up to a multiple of 8 for this.
 

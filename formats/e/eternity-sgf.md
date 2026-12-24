@@ -58,7 +58,7 @@ None known.
 
 ## Technical specification
 
-Low byte first.
+Low byte first. The top row of the colours comes first.
 
 | Offset | Size | Meaning |
 |---|---|---|
@@ -71,11 +71,11 @@ Low byte first.
 | 20 | 4 | place of the colours |
 | 28 | 4 | place of the alpha part |
 
-The rows are packed in blocks, each with the number of rows given at 12. A block starts with a u32, its length, and then the values to start from: B, G, R and one more byte.
+The rows are packed in blocks, each with the number of rows given at 12. A block starts with a u32, the distance from here to the next block, and then the values to start from: B, G, R and one more byte that isn't used.
 
-Every other value is made from the one before: the same colour in the pixel to the left, or, at the start of a row, in the row above. One bit tells if the value stays the same (1). If not, a second bit tells if the difference is small (1): then a sign bit and 4 bits follow, and the difference is that number + 1. If it is not small, a new byte follows. The bits, the signs, the 4-bit numbers and the bytes are taken from words of 32 bits, each kind from a word of its own; when one is used up, the next word of the block takes its place.
+Every other value is made from the one before: the same colour in the pixel to the left, or, at the start of a row, in the row above. One bit tells if the value stays the same (1). If not, a second bit tells if the difference is small (1): then a sign bit (1 = minus) and 4 bits follow, and the difference is that number + 1. If it is not small, a new byte follows. The bits, the signs, the 4-bit numbers and the bytes are taken from words of 32 bits, each of the five kinds from a word of its own and from its lowest bits up. A word is read from the block only at the moment when the first bit of it is needed: in the order first bit, second bit, sign, number, or first bit, second bit, byte. At the start of a block all five are empty.
 
-**Alpha part.** It starts with `A` and a space, has the number of rows in a block at 8 (u16) and the place of the data at 16 (u32), and is packed in the same way with one value for each pixel; its bottom row comes first. The part can also start with `BM`, for a [bitmap](../b/bmp.md). GARbro does not read that.
+**Alpha part.** It starts with `A` and a space, has the number of rows in a block at 8 (u16) and the place of the data at 16 (u32), counted from the start of the part, and is packed in the same way with one value for each pixel, where a u32 at the start of a block gives the value to start from; its bottom row comes first. The part can also start with `BM`, for a [bitmap](../b/bmp.md). GARbro does not read that.
 
 ## Open questions and notes
 

@@ -77,7 +77,7 @@ Numbers are little-endian.
 
 A channel starts with 4 bytes that give the length of what follows. Then come 4 bytes and the packed data. Unpacked, a channel has one byte a pixel, with the top row first.
 
-- **Method 1:** a zlib stream that is scrambled, together with the 4 bytes before it. For each 4 bytes a key is turned left by 3 bits and the start value of the key is added; the result is laid over the data with XOR. The start value is the same for all files and stands in both sources.
+- **Method 1:** a zlib stream that is scrambled, together with the 4 bytes before it. A key begins with a start value. For each 4 bytes, taken as a little-endian number, the key is first turned left by 3 bits, then laid over the data with XOR; after that the start value is added to it, for the next 4 bytes. The start value is 3977141B (hex) in all files.
 - **Method 2:** plain bytes. When a byte equals the one before it, the next byte says how many more of them follow. The byte before the first is taken as 0.
 - **Method 3:** a zlib stream. Each unpacked byte is joined with the byte before it by XOR.
 

@@ -73,7 +73,7 @@ The headers are those of a 24-bit [BMP](../b/bmp.md), with the height positive a
 - *S*: the sum of the bytes
 - *K*: the bytes joined with XOR
 
-**Rows.** Take *K* modulo the height as the start. For each row of the picture add 7 to it, again modulo the height; the result is the number of the stored row to take.
+**Rows.** Take *K* modulo the height as the start. For each row of the picture add 7 to it, again modulo the height; the result is the number of the stored row to take. GARbro, Crass and asmodean count both rows as in a BMP file, from the bottom.
 
 **Bytes.** In each row, counted from 0:
 
@@ -85,6 +85,7 @@ Both are kept to 8 bits.
 ## Open questions and notes
 
 - In the maker's published source the line key *K* is made with OR and not with XOR. All the other readers use XOR. The maker says in a note that the published source of the older games can differ from the programs that were sold.
+- In the maker's published source the first row made this way is the top row of the picture, although the height is positive. That would give a picture upside down against the other readers. arc_unpacker counts the rows of the picture and of the file from the top, which gives rows shifted against the others.
 - When the height can be divided by 7, the steps of 7 don't reach every row. Nothing in the sources says what happens then.
 
 ## Sources

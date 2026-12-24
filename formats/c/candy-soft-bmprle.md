@@ -61,7 +61,7 @@ None recorded yet.
 
 After the eight letters come the headers of a BMP file, not packed. They are the bytes that the unpacked file starts with, up to the place where its pixels begin. That place is given in the headers as usual, and so is the size of the whole unpacked file.
 
-Then come the packed pixels. In `BMP24RLE` a pixel has three bytes: red, green, blue. In the unpacked file they are blue, green, red. When two pixels in a row are the same, a count in two bytes follows, low byte first, and the pixel is repeated that many more times.
+Then come the packed pixels. In `BMP24RLE` a pixel has three bytes: red, green, blue. In the unpacked file they are blue, green, red. When two pixels in a row are the same, a count in two bytes follows, low byte first, and the pixel is repeated that many more times. After a run the comparison starts anew with the next pixel.
 
 ## Open questions and notes
 

@@ -36,7 +36,7 @@ Begins `GXT`.
 | 0x10000002 | 2.01 |
 | 0x10000003 | 3.01 |
 
-The description of each texture differs between them. From [Scarlet](https://github.com/xdanieldzd/Scarlet/blob/master/Scarlet.IO.ImageFormats/GXT.cs).
+The description of each texture differs between them. From [Scarlet](https://github.com/xdanieldzd/Scarlet/blob/8d9e9cd34f6563da4a0f9b8797c3a1dd35542a4c/Scarlet.IO.ImageFormats/GXT.cs).
 
 ## What opens it
 
@@ -50,7 +50,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [Scarlet: `GXT.cs`](https://github.com/xdanieldzd/Scarlet/blob/master/Scarlet.IO.ImageFormats/GXT.cs)
+- [Scarlet: `GXT.cs`](https://github.com/xdanieldzd/Scarlet/blob/8d9e9cd34f6563da4a0f9b8797c3a1dd35542a4c/Scarlet.IO.ImageFormats/GXT.cs)
 - [GXTConvert](https://github.com/xdanieldzd/GXTConvert), with a list of games that use the format
 - [GARbro, `Cri/ImageGXT.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/Cri/ImageGXT.cs): reads version 0x10000003 with DXT5 only
 - [GXTConvert, `FileFormat`](https://github.com/xdanieldzd/GXTConvert/tree/85821e7b9e5b1d0464404eec78d320c3a0e87deb/GXTConvert/FileFormat): the header, the textures and the BUV block
@@ -100,7 +100,7 @@ All numbers have the low byte first. From the source of GXTConvert, Scarlet and 
 | 26 | 2 | height |
 | 28 | 4 | not known |
 
-In the two older versions the last 16 bytes are four u32 with other contents. In the second, bits 16 to 19 are the power of two of the width, bits 0 to 3 that of the height, and bits 24 to 27 the pixel format; the third is the order of the pixels. GXTConvert's author marks this part as not checked.
+In the two older versions the last 16 bytes are four u32 with other contents. In the second, bits 16 to 19 are the power of two of the width, bits 0 to 3 that of the height, and bits 24 to 27 the pixel format, to which 80000000 hex is added in the table below; the third is the order of the pixels. GXTConvert's author marks this part as not checked.
 
 | Order | Meaning |
 |---|---|
@@ -127,7 +127,7 @@ In the two older versions the last 16 bytes are four u32 with other contents. In
 
 The list is shortened. Scarlet's `PSVita.cs` names all 46.
 
-**Swizzled textures.** The pixels, or the 4 x 4 blocks of the DXT kinds, are stored in Z order in squares. The side of a square is the shorter side of the texture. The squares follow each other along the longer side. The sides are rounded up to powers of two.
+**Swizzled textures.** The pixels, or the 4 x 4 blocks of the DXT kinds, are stored in Z order in squares. The lowest bit of the running number belongs to the row, the next one to the column, and so on. The side of a square is the shorter side of the texture. The squares follow each other along the longer side. The sides are rounded up to powers of two.
 
 **Palettes.** They are the last part of the texture data: first all palettes of 16 colours, then all of 256 colours, with four bytes for each colour.
 

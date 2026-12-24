@@ -75,10 +75,10 @@ Then the data of the pictures, one after the other. A picture is stored row by r
 |---|---|
 | 0 | plain bytes |
 | 1 | packed |
-| 2 | packed; each byte is the byte before it less the stored value |
-| 3 | packed; each byte is the byte in the row above less the stored value |
+| 2 | packed; each byte is the byte before it less the stored value. The first byte is plain |
+| 3 | packed; each byte is the byte in the row above less the stored value. Above the first row are zeroes |
 
-A packed row has a u16 with its size, **high byte first**, and then a zlib stream. The bytes of a row are sorted by channel: first all values of blue, then green, red and alpha.
+A packed row has a u16 with its size, **high byte first**, and then a zlib stream. The bytes of a row are sorted by channel: first all values of blue, then green, red and alpha. In kind 2 the byte before the first green value is the last blue one, and so on.
 
 ## Open questions and notes
 

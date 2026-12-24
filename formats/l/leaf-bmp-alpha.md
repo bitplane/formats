@@ -72,7 +72,7 @@ The file is a [BMP](../b/bmp.md) without compression. These fields differ, when 
 
 In an ordinary BMP the bytes from 38 to 45 are the pixels for each metre. The maker's program takes the values 0 and 2,834 across as that, and doesn't use the place then.
 
-With 8 bits for each pixel a second plane follows the pixels, with the same size and the same row length. It holds one alpha value for each pixel.
+With 8 bits for each pixel a second plane follows the pixels, with the same size and the same row length. It holds one alpha value for each pixel. In the maker's program its rows have the same order as those of the colours. leaflegacy takes its top row first in every case.
 
 ## Open questions and notes
 

@@ -102,7 +102,7 @@ GARbro's writer sorts the table so that the most common values come first and ge
 
 ## Open questions and notes
 
-- **Where a table counts as big:** GARbro says from 0x1002 values on, arc_unpacker from 0x1000, LiarsoftTool from 0x1001, after a look into a game's program.
+- **Where a table counts as big:** GARbro says from 0x1002 values on (0x1001 in its reader for LIM), arc_unpacker from 0x1000, LiarsoftTool from 0x1001, after a look into a game's program.
 - arc_unpacker also asks for certain bits of the flags (0x40 set, 0x80 and 0x100 not set).
 
 ## Sources

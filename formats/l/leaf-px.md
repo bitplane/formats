@@ -78,7 +78,9 @@ All numbers have the low byte first.
 | 12 | 4 | top edge |
 | 16 | 2 | kind |
 | 18 | 2 | bits |
-| 20 | 12 | not known |
+| 20 | 4 | width of the whole picture, in the layouts 1, 4 and 7 |
+| 24 | 4 | its height |
+| 28 | 4 | not known |
 
 | Kind | What follows |
 |---|---|
@@ -93,7 +95,7 @@ With 8, 32 or 48 as the bits, each run is
 
 | Size | Meaning |
 |---|---|
-| 4 | how far to go before the run, in units of 4 for each pixel; -1 ends the picture |
+| 4 | how far to go before the run, in units of 4 for each pixel; -1 ends the picture; any other number above FFFFFF hex is passed over |
 | 4 | not known |
 | 4 | number of pixels |
 | 1, 4 or 6 each | the pixels: the number of a colour; four bytes; or four bytes and two more that aren't used |
@@ -114,7 +116,8 @@ The value -1 ends the picture. While alpha is on, each pixel is an alpha byte (0
 | Offset | Size | Meaning |
 |---|---|---|
 | 0 | 2 | number of pictures |
-| 4 | 4 | size of a tile, with its edge |
+| 2 | 2 | when it isn't 0, each picture has one more number in front of its tile numbers (asmodean; GARbro doesn't know this) |
+| 4 | 4 | size of a tile, without its edge |
 | 16 | 2 | 0C hex |
 | 18 | 2 | bits for each pixel: 32 |
 | 20 | 2 | width |
@@ -123,13 +126,13 @@ The value -1 ends the picture. While alpha is on, each pixel is an alpha byte (0
 | 30 | 2 | tiles down; the same |
 | 32 | 2 each | for each picture and each place the number of the tile plus 1; 0 = empty |
 
-The tiles follow. Each has one byte for its width and one for its height, and then rows of four bytes for each pixel. Around the tile there is an edge one pixel wide, which isn't shown.
+The tiles follow. Each has one byte for its width and one for its height, both with the edge, and then rows of four bytes for each pixel. The edge is the last two pixels of each row and the last two rows; it isn't shown. Every tile takes the same room in the file: 2 bytes and (size + 2) x (size + 2) x 4 bytes.
 
 **List (90 hex).** The number of pictures is the u32 at offset 4, and the first picture starts at 32. Each has a header of 32 bytes, with the width and height as u32, 0A hex as the u16 at 16 and the bits for each pixel at 18, and then plain pixels.
 
 **Several pictures (40 and 44 hex).** The number of pictures is at offset 0, the width at 20 and the height at 24. From 32 on there is a u32 for each picture, with its place counted from the end of this table. Each place holds blocks.
 
-**Alpha.** In many files the values go only to 128. GARbro doubles them.
+**Alpha.** In blocks the values go only to 128. GARbro and arc_unpacker make 2 x alpha - 1 of them. They take 0 as solid, but with 48 bits as empty. Where they do this on whole pixels they also add the top bit of red, which looks like a slip. In the layouts 0C and 90 GARbro takes the values as they are.
 
 ## Open questions and notes
 

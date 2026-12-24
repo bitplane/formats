@@ -83,16 +83,24 @@ All numbers have the low byte first.
 
 After the header comes a palette of 256 colours with four bytes each (blue, green, red, one more) for 8 bits. With 16 and 24 bits the colour masks stand there, four bytes each. A mask of 0x7E0 means 16-bit pixels with 5, 6 and 5 bits; otherwise they have 5 bits for each colour. The pixels follow.
 
-**The key.** It is one byte, the same for all pictures of a game. GARbro finds it by trying all 256.
+**The key.** It is one byte, the same for all pictures of a game. GARbro finds the key of version 2.00 by trying all 256. With the key 0 nothing is scrambled, and the turning is left out too.
 
-**Versions 1.00 and 1.01.** Each packed byte but the last one is turned left by one bit and combined with the key by exclusive or. After each byte the number of bytes that are left is added to the key. Then the LZSS from [F&C ACD picture](../f/f-and-c-acd.md) gives the rows, top row first, each filled up to a multiple of four bytes.
+**Versions 1.00 and 1.01.** Each packed byte but the last one is turned left by one bit and combined with the key by exclusive or. After each byte the number of bytes that are left, with the last one, is added to the key; the first number added is the length less 1. Then the LZSS from [F&C ACD picture](../f/f-and-c-acd.md) gives the rows, top row first, each filled up to a multiple of four bytes.
 
 **Version 2.00.** Three planes follow each other: green, blue, red. Each one has:
 
 1. A table of 256 bytes with the frequency of each value. It is scrambled: every byte is turned left by one bit and combined with the key, which falls by the number of the entry.
-2. The data of a range coder that uses this table.
+2. The data of a range coder that uses this table. The next plane starts where its reading ended.
 
-The planes hold differences. The first row and the first column are plain. Every other value is added to a guess, less 128. The guess is made from the left, the upper and the upper left neighbour, much as with the Paeth filter of PNG. At the end the planes are turned into colours: 128 is taken from the blue and the red value, a quarter of their sum is taken from the green one, and then green is added to both.
+**Range coder.** All numbers have 32 bits and wrap around. *total* is the sum of the table and *scale* is 65536 / *total*, rounded down. *mask* is FF hex, made longer by one bit for each bit that (*total* less 1) / 256 needs. *low* starts as 0, *range* as FFFFFFFF hex, and *code* as the first four bytes, high byte first. For each byte of the plane:
+
+1. *range* = (((*range* >> 8) × *scale*) >> 8), and *n* = (*code* less *low*) / *range*.
+2. The value is the one in whose part of the table *n* lies: the parts follow each other from value 0 on, each as long as its frequency.
+3. The start of this part × *range* is added to *low*, and *range* is multiplied by the frequency.
+4. While *low* and *low* + *range* have the same top byte, *code*, *low* and *range* move up by 8 bits, and the next byte comes in at the bottom of *code*.
+5. While *range* isn't above *mask*, *range* becomes (*mask* less the bits of *low* under *mask*) × 256, and *code* and *low* move up by 8 bits as in step 4.
+
+**Filter.** The planes hold differences. The first row and the first column are plain. Every other value is added to a guess, less 128. The guess is that of the Paeth filter of PNG, from the left, the upper and the upper left neighbour. At the end the planes are turned into colours: 128 is taken from the blue and the red value, a quarter of their sum, with sign and rounded down, is taken from the green one, and then green is added to both.
 
 ## Open questions and notes
 

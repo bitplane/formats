@@ -73,7 +73,7 @@ None recorded yet.
 
 Numbers are little-endian. The colours in the file have the numbers 10 to 245. The ones below and above aren't in the file.
 
-The data is a stream of bits. A picture stored by rows starts at the top left and goes row by row. Each step starts with one bit:
+The data is a stream of bits, read from the highest bit of each byte. A picture stored by rows starts at the top left and goes row by row. Each step starts with one bit:
 
 - **1:** 8 bits follow, the number of one pixel's colour
 - **0:** a copy; a distance and a length follow

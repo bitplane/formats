@@ -77,7 +77,7 @@ All numbers have the low byte first. The file is a row of records. Each has four
 
 **Mask:** 28 more bytes that aren't known, and then one byte for each pixel, from offset 36. 255 is solid.
 
-In both the bottom row is first. An 8-bit pixel is shown as grey. A 16-bit pixel is a u16 with blue in the lowest five bits, then green and red with five bits each; when the top bit is set the pixel is empty.
+In the picture the bottom row is first, in the mask the top row. An 8-bit pixel is shown as grey. A 16-bit pixel is a u16 with blue in the lowest five bits, then green and red with five bits each; when the top bit is set the pixel is empty.
 
 ## Open questions and notes
 

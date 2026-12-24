@@ -82,7 +82,7 @@ All numbers have the low byte first.
 | 0x20 | 4 | number of colours in the palette |
 | 0x24 | | palette (blue, green, red, unused), pixels, alpha part |
 
-**Key.** The key starts a Mersenne Twister. Ten times two numbers are drawn from it, each reduced to the size of the packed pixels, and the bytes at these two places change places. The key FFFFFFFF means that nothing was swapped. When the key is 0, it was taken out of the file and is kept elsewhere in the game; GARbro needs a list for these games.
+**Key.** The key starts a Mersenne Twister (MT19937) with the first way of filling its table, from before 2002: for each of the 624 entries the upper 16 bits come from the seed, then the seed becomes 69069 × seed + 1, the lower 16 bits are the upper 16 of the new seed, and the seed is changed in the same way once more. Ten times two numbers are drawn from it, each reduced to the size of the packed pixels, and the bytes at these two places change places. The key FFFFFFFF means that nothing was swapped. When the key is 0, it was taken out of the file and is kept elsewhere in the game; GARbro needs a list for these games.
 
 **LZSS.** LZSS uses a window of 4,096 bytes, filled with zeroes, with writing started at 0xFEE. A flag byte, read from the lowest bit, says for eight items whether each is a plain byte (1) or a copy (0). A copy is two bytes: the low 8 bits of the place in the window, then the high 4 bits of the place (upper half) and the length less 3 (lower half).
 
@@ -91,10 +91,10 @@ All numbers have the low byte first.
 | Bits | Meaning |
 |---|---|
 | `1` | a plain byte |
-| `01` | two bytes, high one first: the top 13 bits are the way back (less 8192), the low three a length. When these are not 0, length + 2 bytes are copied. When they are 0, a further byte has the length less 1; a 0 there ends the data |
-| `00` | two bits with the length less 2, then a byte with the way back (less 256) |
+| `01` | two bytes, high one first: 8192 less the top 13 bits is the way back, the low three bits are a length. When these are not 0, length + 2 bytes are copied. When they are 0, a further byte has the length less 1; a 0 there ends the data |
+| `00` | two bits with the length less 2, then a byte; 256 less this byte is the way back |
 
-**Pixels.** The bottom row comes first, and each row is filled up to a multiple of four bytes. The colours are blue, green, red.
+**Pixels.** The bottom row comes first, and each row is filled up to a multiple of four bytes. The colours are blue, green, red, with a fourth, unused byte at 32 bits.
 
 **Alpha.** One byte for each pixel with the same order and filling, plain when the size fits, otherwise LZSS. Without the flag 3 the values go from 0 to 16 and are multiplied by 16, with 255 as the limit.
 

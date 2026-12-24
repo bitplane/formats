@@ -72,9 +72,9 @@ All numbers have four bytes, low byte first.
 | 0x414 | 384 places, one for each picture, counted from 0xA14 |
 | 0xA14 | pictures |
 
-Each picture starts with its width, its height and its packed size. Then follow the packed pixels, top row first. A pixel is the number of its colour and, with 32 bits, an alpha value.
+Each picture starts with its width, its height and its packed size. Then follow the packed pixels, top row first. A pixel has the number of its colour and, with 32 bits, an alpha value.
 
-**Packing.** A byte of 0 is followed by a count of pixels to skip; they stay 0. Any other byte is the number of a colour; with 32 bits the alpha value of the pixel follows it.
+**Packing.** A byte of 0 is followed by a count of pixels to skip; they stay 0. Any other byte is a pixel. With 24 it is the number of the colour. With 32 it is the alpha value, from 1 to 255, and the next byte is the number of the colour. (A comment in lpc2bmp calls the second byte alpha, but the program uses it as the colour.)
 
 ## Open questions and notes
 

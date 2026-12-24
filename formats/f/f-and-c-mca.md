@@ -82,7 +82,7 @@ At the place of the table stands a palette of 256 colours with four bytes each w
 | 0x14 | packed size |
 | 0x18 | unpacked size |
 
-The data are scrambled with a key of one byte in the same way as [F&C MCG picture](../f/f-and-c-mcg.md) 1.01, but here the last byte is scrambled too. After that a packed picture is unpacked with the LZSS from [F&C ACD picture](../f/f-and-c-acd.md). The rows are filled up to a multiple of four bytes. Without palette the colours are blue, green, red.
+The data are scrambled with a key of one byte in the same way as [F&C MCG picture](../f/f-and-c-mcg.md) 1.01, but here the last byte is scrambled too, so the first number added to the key is the full length. After that a packed picture is unpacked with the LZSS from [F&C ACD picture](../f/f-and-c-acd.md). The rows are filled up to a multiple of four bytes. Without palette the colours are blue, green, red.
 
 ## Open questions and notes
 

@@ -32,7 +32,7 @@ Starts with `fcb1`.
 
 | Method | Second packing |
 |---|---|
-| 0 | the maker's own, marked `tz` |
+| 0 | the maker's own, marked `tZ` |
 | 1 | zlib |
 
 ## What opens it
@@ -48,7 +48,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [GARbro, `ImageFCB.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/CaramelBox/ImageFCB.cs): header and pixels
-- [GARbro, `ArcARC4.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/CaramelBox/ArcARC4.cs): the `tz` packing
+- [GARbro, `ArcARC4.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/CaramelBox/ArcARC4.cs): the `tZ` packing
 - [Crass, `CaramelBox.cpp`](https://github.com/shangjiaxuan/Crass-source/blob/4aff113b98fc39fb85f64501ab47c580df779a3d/cui/CaramelBox/CaramelBox.cpp): a second reader for both
 - [exarc4 by asmodean](https://web.archive.org/web/2012id_/http://asmodean.reverse.net/pages/exarc4.html): a page with a list of games and their release dates. It gives F&C as the maker of the picture format
 
@@ -74,7 +74,7 @@ Numbers are little-endian, 4 bytes each, if nothing else is said.
 | 4 | width |
 | 8 | height |
 | 12 | method |
-| 16 | method 0: the `tz` data |
+| 16 | method 0: the `tZ` data |
 | 20 | method 1: unpacked size, big-endian |
 | 28 | method 1: the zlib stream |
 
@@ -94,9 +94,9 @@ A code has up to four numbers a, b, c and d. Green grows by a, blue by a + b, re
 | the byte FE | 4 | 8 bits - 128 | 8 bits - 128 | 8 bits - 128 | |
 | any other `11111` | 5 | 8 bits - 128 | 8 bits - 128 | 8 bits - 128 | 8 bits - 128 |
 
-### The `tz` packing
+### The `tZ` packing
 
-`tz` and the unpacked size (4 bytes) are followed by blocks. A block has four numbers of 2 bytes: its kind (`St` plain, `Zt` packed), its packed size, its unpacked size and the start value of a key. The data of a block is scrambled in words of 2 bytes. For each word the key is multiplied and added to with two fixed numbers, and its upper half is taken away from the word. The numbers stand in the source.
+`tZ` and the unpacked size (4 bytes) are followed by blocks. A block has four numbers of 2 bytes: its kind (`St` plain, `Zt` packed), its packed size, its unpacked size and the start value of a key. The data of a block is scrambled in words of 2 bytes. The key is a number of 32 bits. For each word it first becomes key × 1336793 + 4021, and then its upper half is taken away from the word. The start value is also a checksum of the unpacked block (from Crass).
 
 In a packed block the first byte of each item says what it is:
 

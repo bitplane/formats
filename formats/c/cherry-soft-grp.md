@@ -97,7 +97,7 @@ The palette is 256 colours of blue, green, red and an unused byte. For kind 3, G
 
 LZSS uses a window of 4,096 bytes, filled with zeroes, with writing started at 0xFEE. A flag byte, read from the lowest bit, says for eight items whether each is a plain byte (1) or a copy (0). A copy is two bytes: the low 8 bits of the place in the window, then the high 4 bits of the place (upper half) and the length less 3 (lower half).
 
-**Scrambled files.** Width, height and unpacked size are each XORed with a 32-bit number. The two bytes of every pair in the packed data are swapped and XORed. The numbers aren't in the file; GARbro has one set and arc_unpacker has that and a second one, in which a further number depends on the picture. They stand in the sources.
+**Scrambled files.** Width, height and unpacked size are each XORed with a 32-bit number. The two bytes of every pair in the packed data are swapped and XORed. The numbers aren't in the file; GARbro has one set and arc_unpacker has that and a second one. They stand in the sources. With the second set the data aren't swapped: each byte is XORed with the low byte of a running number. It starts as the sum of all characters of the file name, and after each byte the start number mod 32 is added to it.
 
 ## Open questions and notes
 

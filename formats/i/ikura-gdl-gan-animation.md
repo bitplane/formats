@@ -75,7 +75,7 @@ An entry of the list has four numbers of four bytes: the number of the picture, 
 
 A pixel is blue, green, red. A **full picture** is a row of pixels. When a pixel is the same as the one before it, a count follows, and the pixel is repeated count - 2 more times. The count is one byte if that is below 0x80. Else it has two bytes, high byte first, without the top bit; if the result is 0x7FFF, the count is in the next four bytes.
 
-A **picture that builds on another** starts with the size of a list in four bytes. The list has lengths, written like the counts above. They take turns: so many new pixels, so many pixels kept from the other picture, and so on. Behind the list come the new pixels, packed as in a full picture.
+A **picture that builds on another** starts with the size of a list in four bytes; the size counts these four bytes too. The list has lengths, written like the counts above. They take turns: so many new pixels, so many pixels kept from the other picture, and so on. Behind the list come the new pixels, packed as in a full picture. A run can go on after a gap, and the comparison with the pixel before does so too: it uses the last new pixel, not the kept ones.
 
 ## Open questions and notes
 

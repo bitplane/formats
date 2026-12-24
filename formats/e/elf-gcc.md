@@ -87,7 +87,7 @@ Pixels are blue, green, red without filled rows. The bottom row comes first.
 
 **G24** is packed with LZSS. LZSS uses a window of 4,096 bytes, filled with zeroes, with writing started at 0xFEE. A flag byte, read from the lowest bit, says for eight items whether each is a plain byte (1) or a copy (0). A copy is two bytes: the low 8 bits of the place in the window, then the high 4 bits of the place (upper half) and the length less 3 (lower half).
 
-**The mask** has flags at its start and bytes further on. Flags are read from the lowest bit. 0: one byte is taken. 1: a count follows in the flags and one byte is taken and repeated. The mask is as large as the whole screen, not the picture. The part that belongs to the picture lies at the place in the header. If the mask is too small for that, readers leave it out.
+**The mask** has flags at its start and bytes further on. Flags are read from the lowest bit. 0: one byte is taken. 1: a count follows in the flags and one byte is taken and repeated. The bottom row comes first here too. The mask is as large as the whole screen, not the picture. The part that belongs to the picture lies at the place in the header. If the mask is too small for that, readers leave it out.
 
 **A count** is an Elias gamma code: the 0 bits up to the next 1 are counted, and as many bits follow below a leading 1.
 
@@ -96,9 +96,9 @@ Pixels are blue, green, red without filled rows. The bottom row comes first.
 Here too, flags stand at the start of the data and bytes at a distance. The picture is cut into pieces of 65,535 bytes. Each starts with a flag.
 
 - **0:** the piece is made of whole pixels. 0 and three bytes are one pixel; 1, a count and three bytes are a repeated pixel.
-- **1:** the piece is sorted with a Burrows-Wheeler transform. Its unpacked form has a place (2 bytes) and then the sorted bytes. To undo it, all bytes are sorted by value in their order, and the chain that starts at the place is followed.
+- **1:** the piece is sorted with a Burrows-Wheeler transform. Its unpacked form has a place (2 bytes) and then the sorted bytes. To undo it, a list of the places of all bytes is made, sorted by the value of the byte and, for equal values, by place. With *p* = list[place], the byte at *p* is written, then *p* becomes list[*p*], and so on until the piece is full.
 
-The sorted bytes are packed with two lists of the 16 values used last, one for runs and one for single bytes. Each step starts with a flag:
+The unpacked form, with its 2 bytes for the place, is packed with two lists of the 16 values used last, one for runs and one for single bytes. At the start of each piece both lists hold 0 to 15 in this order. Places in a list are counted from 0. Each step starts with a flag:
 
 | Flags | Meaning |
 |---|---|
@@ -108,7 +108,7 @@ The sorted bytes are packed with two lists of the 16 values used last, one for r
 | `1`, count, `0`, `1`, count n | a run of the byte at place n of that list |
 | `1`, count, `0`, `0`, then a value | a run of another byte |
 
-A value is `0` and a byte of the file, or `1`, a count and a flag: the byte before plus the count, or minus it if the flag is 1. A byte that was used moves to the front of its list, and also in the list for single bytes after a run.
+A value is `0` and a byte of the file, or `1`, a count and a flag: the byte before plus the count, or minus it if the flag is 1. The byte before the first is taken as 255. A byte that was used moves to the front of its list, and after a run also to the front of the list for single bytes. A byte that wasn't in a list comes to the front, and the last one drops out.
 
 ## Open questions and notes
 

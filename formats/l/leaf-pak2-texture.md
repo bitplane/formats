@@ -81,7 +81,7 @@ Then 36 bytes for each rectangle:
 | 24 | 4 | place of the pixels |
 | 28 | 8 | not known |
 
-After the last rectangle there are 36 more bytes, and the places are counted from there. Each rectangle is stored for itself, with the bottom row first. A pixel is a u16 with blue in the lowest five bits, then green and red with five bits each; when the top bit is set the pixel is empty.
+After the last rectangle there are 36 more bytes, and the places are counted from their end. Each rectangle is stored for itself, with the bottom row first. A pixel is a u16 with blue in the lowest five bits, then green and red with five bits each; when the top bit is set the pixel is empty.
 
 ## Open questions and notes
 

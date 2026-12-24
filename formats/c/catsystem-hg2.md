@@ -51,7 +51,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [GARbro, `ImageHG2.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/CatSystem/ImageHG2.cs): header, versions and unpacking
-- [TriggersTools, `Hg2Image.Structs.cs`](https://github.com/trigger-segfault/TriggersTools.CatSystem2/blob/47fdcb605c16a5d93a97cb2894684326f21885c8/src/TriggersTools.CatSystem2/Structs/Hg2Image.Structs.cs): the header with names for nearly all fields
+- [TriggersTools, `Hg2Image.Structs.cs`](https://github.com/trigger-segfault/TriggersTools.CatSystem2/blob/47fdcb605c16a5d93a97cb2894684326f21885c8/src/TriggersTools.CatSystem2.Shared/Extract/Structs/Hg2Image.Structs.cs): the header with names for nearly all fields
 - [Crass, `CatSystem2.cpp`](https://github.com/shangjiaxuan/Crass-source/blob/4aff113b98fc39fb85f64501ab47c580df779a3d/cui/CatSystem2/CatSystem2.cpp): a further reader
 
 ## Samples
@@ -102,7 +102,7 @@ Versions 20 and 25 (hex) go on:
 
 The data and the control bits are two zlib streams, one after the other. How they are joined to pixels is described at [CatSystem2 HG-3](../c/catsystem-hg3.md). Pixels are blue, green, red and, with 32 bits, alpha.
 
-In version 10 (hex) a channel may use only 1 to 7 bits. The values are then stretched to 0 to 255. Alpha is turned round there: 0 is solid.
+In version 10 (hex) a channel may use only 1 to 7 bits. The three colours are then stretched to 0 to 255. Alpha isn't stretched, but it is turned round there: 0 is solid.
 
 ## Open questions and notes
 
@@ -112,5 +112,5 @@ None recorded yet.
 
 - Date: no source
 - [GARbro, `ImageHG2.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/CatSystem/ImageHG2.cs)
-- [TriggersTools, `Hg2Image.Structs.cs`](https://github.com/trigger-segfault/TriggersTools.CatSystem2/blob/47fdcb605c16a5d93a97cb2894684326f21885c8/src/TriggersTools.CatSystem2/Structs/Hg2Image.Structs.cs)
+- [TriggersTools, `Hg2Image.Structs.cs`](https://github.com/trigger-segfault/TriggersTools.CatSystem2/blob/47fdcb605c16a5d93a97cb2894684326f21885c8/src/TriggersTools.CatSystem2.Shared/Extract/Structs/Hg2Image.Structs.cs)
 - [Crass, `CatSystem2.cpp`](https://github.com/shangjiaxuan/Crass-source/blob/4aff113b98fc39fb85f64501ab47c580df779a3d/cui/CatSystem2/CatSystem2.cpp)

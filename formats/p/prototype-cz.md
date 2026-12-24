@@ -94,7 +94,7 @@ Numbers have the low byte first.
 
 **Packed data (`CZ1` to `CZ4`):** a number of parts (4 bytes), then for each part its packed size and its unpacked size (4 bytes each), then the parts. In `CZ1`, `CZ3` and `CZ4` the packed size counts 16-bit codes. In `CZ2` it counts bytes.
 
-Each part is packed with LZW and starts with a fresh table. Codes 0 to 255 are the plain bytes, and there are no codes to clear the table or to end. The numbers of new entries are one higher than in ordinary LZW: the entry made from the first two codes is 257, not 256. Number 256 is used up when the first code is read. LuckSystem puts the first byte there, twice (in `CZ2` a zero and the first byte); GARbro has no use for it. The codes have 16 bits. In `CZ2`, after LuckSystem, a bit says whether a code of 15 bits (0) or of 18 bits (1) follows.
+Each part is packed with LZW and starts with a fresh table. Codes 0 to 255 are the plain bytes, and there are no codes to clear the table or to end. The numbers of new entries are one higher than in ordinary LZW: the entry made from the first two codes is 257, not 256. Number 256 is used up when the first code is read. LuckSystem puts the first byte there, twice (in `CZ2` a zero and the first byte); GARbro has no use for it. The codes have 16 bits. In `CZ2`, after LuckSystem, a bit says whether a code of 15 bits (0) or of 18 bits (1) follows. Bits are read from the lowest bit of each byte, and the lowest bit of a code comes first.
 
 **Rows (`CZ3` and `CZ4`):** the picture is cut into three bands of (height + 2) / 3 rows. The first row of a band is plain. In every other row each byte is the difference to the byte above.
 

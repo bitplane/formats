@@ -46,9 +46,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [TriggersTools, `Hg3Image.Structs.cs`](https://github.com/trigger-segfault/TriggersTools.CatSystem2/blob/47fdcb605c16a5d93a97cb2894684326f21885c8/src/TriggersTools.CatSystem2/Structs/Hg3Image.Structs.cs): the blocks and their fields, with names
+- [TriggersTools, `Hg3Image.Structs.cs`](https://github.com/trigger-segfault/TriggersTools.CatSystem2/blob/47fdcb605c16a5d93a97cb2894684326f21885c8/src/TriggersTools.CatSystem2.Shared/Extract/Structs/Hg3Image.Structs.cs): the blocks and their fields, with names
 - [GARbro, `ImageHG3.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/CatSystem/ImageHG3.cs): the blocks and the unpacking
-- [arc_unpacker, `hg3_image_decoder.cc`](https://github.com/vn-tools/arc_unpacker/blob/215154430ec138e7228b138c57940538017520a0/src/dec/cat_system/hg3_image_decoder.cc): a second reader
+- [arc_unpacker, `hg3_image_archive_decoder.cc`](https://github.com/vn-tools/arc_unpacker/blob/215154430ec138e7228b138c57940538017520a0/src/dec/cat_system/hg3_image_archive_decoder.cc): a second reader
 - [msg-tool, `hg3.rs`](https://github.com/lifegpc/msg-tool/blob/a0e131cf0d9642fdd5d59c9edc4cd013a4b842a0/src/scripts/cat_system/image/hg3.rs): a reader and writer
 - [exkifint by asmodean](https://web.archive.org/web/2012id_/http://asmodean.reverse.net/pages/exkifint.html): a page with a list of games and their release dates, the oldest from 2005
 
@@ -109,17 +109,17 @@ A picture starts with the distance to the next one (0 for the last) and its numb
 
 **From bits to bytes.** The output has four equal parts. The first holds the upper two bits of every byte of the picture, the last the lowest two. One byte of a part serves four bytes in a row, with its lowest pair of bits for the first of them. From each byte v that comes out, the difference is v / 2, with all bits turned round if v was odd.
 
-**Differences.** In the first row each pixel is added to the one on its left. In all other rows it is added to the pixel in the row before. The bottom row comes first. Pixels are blue, green, red and, with 32 bits, alpha.
+**Differences.** In the first row each pixel is added to the one on its left. In all other rows it is added to the pixel in the row before. The bottom row comes first. Pixels are blue, green, red and, with 32 bits, alpha. Rows aren't filled up in GARbro, msg-tool, arc_unpacker and hgx2bmp; TriggersTools takes them as filled up to a multiple of 4 bytes, which makes a difference only with 24 bits.
 
 ## Open questions and notes
 
 - GARbro takes the size of the canvas from the last two numbers of `stdinfo`. The four other readers agree on the order given here.
-- What `imgmode` and `cptype` stand for isn't clear. GARbro swaps red and blue when the block `imgmode` is there and the file comes from an archive of an Android version.
+- What `imgmode` and `cptype` stand for isn't clear. GARbro swaps red and blue of a JPEG when the block `imgmode` is there and the file comes from an archive of an Android version; msg-tool swaps them whenever the block is there.
 
 ## Sources
 
-- [TriggersTools, `Hg3Image.Structs.cs`](https://github.com/trigger-segfault/TriggersTools.CatSystem2/blob/47fdcb605c16a5d93a97cb2894684326f21885c8/src/TriggersTools.CatSystem2/Structs/Hg3Image.Structs.cs)
+- [TriggersTools, `Hg3Image.Structs.cs`](https://github.com/trigger-segfault/TriggersTools.CatSystem2/blob/47fdcb605c16a5d93a97cb2894684326f21885c8/src/TriggersTools.CatSystem2.Shared/Extract/Structs/Hg3Image.Structs.cs)
 - [GARbro, `ImageHG3.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/CatSystem/ImageHG3.cs)
-- [arc_unpacker, `hg3_image_decoder.cc`](https://github.com/vn-tools/arc_unpacker/blob/215154430ec138e7228b138c57940538017520a0/src/dec/cat_system/hg3_image_decoder.cc)
+- [arc_unpacker, `hg3_image_archive_decoder.cc`](https://github.com/vn-tools/arc_unpacker/blob/215154430ec138e7228b138c57940538017520a0/src/dec/cat_system/hg3_image_archive_decoder.cc)
 - [msg-tool, `hg3.rs`](https://github.com/lifegpc/msg-tool/blob/a0e131cf0d9642fdd5d59c9edc4cd013a4b842a0/src/scripts/cat_system/image/hg3.rs)
 - [exkifint by asmodean](https://web.archive.org/web/2012id_/http://asmodean.reverse.net/pages/exkifint.html)

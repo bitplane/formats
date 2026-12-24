@@ -89,13 +89,32 @@ Numbers are little-endian. Bytes 8 to 31 are scrambled. The key is the last 27 b
 
 **Type 1.** One stream with all of blue, then green, red and alpha, each in blocks of 8 × 8 pixels from left to right and top to bottom.
 
-**Type 2.** The parts of each channel are found through tables of sizes at the two places. A mask has one bit for each block of 8 × 8. Blocks of a single value take one byte from a list; the others come from the packed stream.
+**Type 2.** At each of the two places there is first one u32 for each channel, the length of its part, and then the parts, one channel after the other (blue, green, red, alpha). The part at the place of the data is packed data. The part at the place of the flags is:
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 4 | length *m* of the mask |
+| 4 | 4 | length *n* of the list |
+| 8 | 4 | unpacked size |
+| 12 | *m* | mask, one bit for each block of 8 × 8, from the highest bit |
+| 12 + *m* | *n* | list of single values |
+| 12 + *m* + *n* | | flags for the packed data |
+
+A block with the bit 1 has a single value, the next byte of the list. The others take their pixels, row by row, from the unpacked data. The blocks go from left to right and top to bottom, and the bits go on from one row of blocks to the next without a gap.
 
 **Types 3 and 4.** A JBP1 picture starts at 32. With 32 bits, alpha stands at the place of the flags: a byte of alpha, and after 0 and 255 a byte with the number of pixels.
 
-**Type 5.** At 32 are four pairs of places, for flags and data of four planes, counted from 64. With the four unpacked bytes *a*, *b*, *c*, *d* of a pixel, the last one is alpha; red is *c* XOR *d*, green is *b* XOR red, blue is *a* XOR green. Each further frame has its own packed stream: a mask of the 8 × 8 blocks that change (bit 0), then their pixels.
+**Type 5.** At 32 are four pairs of places, for flags and data of four planes, counted from 64. With the four unpacked bytes *a*, *b*, *c*, *d* of a pixel, the last one is alpha; red is *c* XOR *d*, green is *b* XOR red, blue is *a* XOR green. Each further frame changes the first picture, not the frame before it. The first of them stands at the place of the differences, and each starts with a u32, its length, which leads to the next. Then:
 
-**Type 6.** Each part has a name and its own packed stream. The first is stored like the first picture of type 5; the others replace blocks of 8 × 8 with pixels of four bytes.
+| Offset | Size | Meaning |
+|---|---|---|
+| 4 | 4 | length of the flags; the packed data follow them |
+| 12 | 4 | unpacked size |
+| 16 | | flags |
+
+Unpacked, a frame has a u32 with the length of its mask, 4 more bytes, the mask, and then pixels. A block of 8 × 8 with the bit 0 is replaced by the next pixels: blue, green, red, with alpha 255. CrySirror leaves out blocks at the edge that aren't whole, ExtractData takes them too.
+
+**Type 6.** The parts stand one after another from 32 on. Each starts with a u32, its length, and a name that ends with a zero byte and is filled up with zeroes to a multiple of 4 bytes, the ending zero counted. The first part then has four pairs of places like the first picture of type 5, counted from the end of these 32 bytes. The others then have the length of the flags (u32), 4 bytes, the unpacked size (u32), 4 bytes and the flags, with the packed data after them. Unpacked they are like a frame of type 5, but a pixel has four bytes: blue, green, red, alpha.
 
 ## Open questions and notes
 

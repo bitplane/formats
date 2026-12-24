@@ -44,7 +44,7 @@ The Switch texture with the ending `.xtx` is another format.
 
 | Program | What it does |
 |---|---|
-| [GARbro](https://github.com/crskycode/GARbro) | shows all three kinds, packed or not |
+| [GARbro](https://github.com/crskycode/GARbro) | shows kinds 0 and 2, packed or not; it stops at kind 1 |
 | [arc_unpacker](https://github.com/vn-tools/arc_unpacker) | converts all three kinds |
 | [GalgameReverse](https://github.com/YuriSizuku/GalgameReverse), `xtx_font.py` | takes the letters out of a font and puts new ones in |
 
@@ -90,7 +90,21 @@ None recorded yet.
 
 If the text `xtx` is not at the start, the first u32 (low byte first, less than 4,096) is its place.
 
-**Order.** The pixels cover the stored width and height; what lies outside the picture's own size is dropped. They are not in rows: the texture is cut into blocks of 32 x 32 pixels, and inside a block the bits of the column and row are mixed, with a further change that depends on the row of blocks. The rule depends on the size of a pixel (2, 4 or, for a DXT5 block, 16 bytes) and stands as two short formulas in both sources. For DXT5 it is used on blocks of 4 x 4 pixels instead of pixels.
+**Order.** The pixels cover the stored width and height; what lies outside the picture's own size is dropped. They are not in rows: the texture is cut into blocks of 32 x 32 pixels, and inside a block the bits of the column and row are mixed, with a further change that depends on the row of blocks. The rule depends on the size *n* of a pixel in bytes: 4 in kind 0, 2 in kind 1. In kind 2 it is used on DXT5 blocks of 4 x 4 pixels instead of pixels, with *n* = 16 and the width counted in blocks. For the pixel with the number *i* in the file, counted from 0, and the stored width *w*, the place is (whole numbers, `/` rounds down, `%` is the rest):
+
+```
+s = 1, 2 or 4 for n = 2, 4 or 16
+W = (w + 31) / 32
+o = i << s
+t = (o & 0x3F) + ((o >> 2) & 0x1C0) + ((o >> 3) & 0x1FFFFE00)
+b = t >> (s + 7)
+
+x = (((8*n - 1) & ((t >> 1) ^ ((t ^ (t >> 1)) & 15))) >> s)
+    + 8 * ((((o >> 6) + ((t >> (s + 5)) & 2)) & 3) + 4 * (b % W))
+y = ((t >> 4) & 1)
+    + ((((t & (64*n - 32)) + ((o & 15) << 1)) >> (s + 3)) & ~1)
+    + 8 * (((o >> 10) & 2) + ((t >> (s + 6)) & 1) + 4 * (b / W))
+```
 
 **Pixels.** In kinds 1 and 2 the two bytes of every 16 bits are exchanged from what a PC uses.
 

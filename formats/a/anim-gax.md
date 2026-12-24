@@ -65,7 +65,20 @@ None recorded yet.
 | 4 | 16 | key |
 | 20 | | the PNG file, encrypted |
 
-The data are taken in blocks of 16 bytes, and each byte is XORed with the key byte at the same place in the block. After every block the key changes: the lowest three bits of the last-but-one decrypted byte of the block choose one of eight small steps, in which four key bytes (eight in one case) are made anew, mostly as sums of two others. The steps stand in both sources and are the same in both.
+The data are taken in blocks of 16 bytes, and each byte is XORed with the key byte at the same place in the block. After every block the key changes: the lowest three bits of the last-but-one decrypted byte of the block choose one of eight small steps, in which four key bytes (eight in one case) are made anew, mostly as sums of two others. The key bytes are k0 to k15, m is that last-but-one byte, and all sums are cut to one byte. The parts of a step are done one after the other, so a later one uses the new values:
+
+| m, lowest 3 bits | Step (numbers in decimal) |
+|---|---|
+| 0 | k0 = k0 + m; k3 = k3 + m + 2; k4 = k2 + m + 11; k8 = k6 + 7 |
+| 1 | k2 = k9 + k10; k6 = k7 + k15; k8 = k8 + k1; k15 = k3 + k5 |
+| 2 | k1 = k1 + k2; k5 = k5 + k6; k7 = k7 + k8; k10 = k10 + k11 |
+| 3 | k9 = k1 + k2; k11 = k5 + k6; k12 = k7 + k8; k13 = k10 + k11 |
+| 4 | k0 = k1 + 111; k3 = k4 + 71; k4 = k5 + 17; k14 = k15 + 64 |
+| 5 | k2 = k2 + k10; k4 = k5 + k12; k6 = k8 + k14; k8 = k0 + k11 |
+| 6 | k9 = k1 + k11; k11 = k3 + k13; k13 = k5 + k15; k15 = k7 + k9; then also step 7 |
+| 7 | k1 = k5 + k9; k2 = k6 + k10; k3 = k7 + k11; k4 = k8 + k12 |
+
+The steps are the same in both sources.
 
 ## Open questions and notes
 

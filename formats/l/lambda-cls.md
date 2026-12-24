@@ -98,6 +98,7 @@ The meaning of the other bytes isn't known. Palette colours are blue, green, red
 
 ## Open questions and notes
 
+- **First frame:** GARbro takes the first entry of the frame list as the first frame. MyVisualNovelTransTools takes the place at 0x18 as the first frame and the first entry of the list as the second one.
 - GARbro doesn't use the size of the frame header; the name of the field follows MyVisualNovelTransTools.
 - In PackBits 0x80 means "do nothing". Both readers take it as 129 plain bytes here.
 

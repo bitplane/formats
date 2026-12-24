@@ -76,7 +76,7 @@ Rows go from top to bottom.
 
 - **Method 0:** three bytes for each pixel: red, green, blue. No palette is read.
 - **Method 1:** the palette with red, green and blue for each colour, then the numbers of the colours. They come in groups: the bytes of a group make one number, and the first pixel has the lowest bits. A row starts with a new group.
-- **Method 2:** the palette, then the numbers of two background colours and the size of the data, four bytes each. When the second colour number is negative, it counts from the end of the palette. After that each row is made of pairs: two bytes with the length of a background run and two bytes with the count of pixels after it. The top bit of the first says that the run has the second background colour. The pixels are groups as in method 1.
+- **Method 2:** the palette, then the numbers of two background colours and the size of the data, four bytes each. When the second colour number is negative, it counts from the end of the palette. After that each row is made of pairs: two bytes with the length of a background run and two bytes with the count of pixels after it. The top bit of the first says that the run has the second background colour. The pixels are groups as in method 1, and each run starts with a new group.
 
 **Alpha part:** width and height again, four bytes each, then pairs of an alpha value and a count until the picture is full.
 

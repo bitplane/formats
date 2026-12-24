@@ -82,7 +82,7 @@ The second part follows directly: three numbers as at 0x0C, then its data. A par
 
 **First part.** It is the header of a BMP file with two filling bytes before the info header, so that this one starts at 0x10. The width is at 0x14, the height at 0x18 and the bits per pixel, a number of two bytes, at 0x1E. With 8 bits or fewer the palette starts at 0x38, with blue, green, red and an unused byte for each colour.
 
-**Second part.** The pixels as in a BMP: the bottom row first, each row filled up to a multiple of four bytes, 4 or 8 bits with palette or blue, green, red.
+**Second part.** The pixels as in a BMP: the bottom row first, each row filled up to a multiple of four bytes, 4 or 8 bits with palette, or blue, green, red (with 32 bits a fourth byte that isn't used).
 
 **Alpha part**, only with type 2:
 

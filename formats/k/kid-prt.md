@@ -120,7 +120,7 @@ The packed data are a row of commands. The first byte *b* says what to do:
 ## Open questions and notes
 
 - GARbro, arc_unpacker and Crass treat 32 bits; kidfile and CrySirror refuse it, and CrySirror says that the game's program does so too.
-- What bit 1 of the value at 10 in a CPS file means is not known. Crass has an empty place for it.
+- Bit 1 of the value at 10 in a CPS file stands for a second packing. GARbro calls it Lnd16, but neither GARbro nor Crass can unpack it.
 
 ## Sources
 

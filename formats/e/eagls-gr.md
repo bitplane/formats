@@ -62,7 +62,7 @@ None recorded yet.
 
 ## Technical specification
 
-**Encryption.** The first 5,963 bytes (174B hex) of the file are encrypted, and the last byte of the file belongs to the key. A random number generator (the one by Park and Miller) starts from that byte, combined with a fixed number; each number that it gives picks a character of a fixed text, and the byte is XORed with that character. arc_unpacker says, after Crass, that the length of the encrypted part, the text and the generator differ between games.
+**Encryption.** The first 5,963 bytes (174B hex) of the file are encrypted, and the last byte of the file belongs to the key. A random number generator (the one by Park and Miller) starts from that byte XOR 123459876. For each byte of the file, from the first on, the state becomes state × 48271 modulo 2147483647; the state / 2147483647 × 256, rounded down, is the number. The number modulo the length of a fixed text picks a character of it, and the byte is XORed with that character. The text stands in the sources. GARbro also has the generator of the C runtime library: state × 214013 + 2531011, of which the bits 16 to 30 are the number; it starts from the last byte as it is. arc_unpacker says, after Crass, that the length of the encrypted part, the text and the generator differ between games.
 
 **Packing.** After that the whole file but the last byte is LZSS data. LZSS uses a window of 4,096 bytes, filled with zeroes, with writing started at 0xFEE. A flag byte, read from the lowest bit, says for eight items whether each is a plain byte (1) or a copy (0). A copy is two bytes: the low 8 bits of the place in the window, then the high 4 bits of the place (upper half) and the length less 3 (lower half).
 
