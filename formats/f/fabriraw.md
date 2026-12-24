@@ -58,7 +58,7 @@ None known.
 
 ## Technical specification
 
-Numbers have the low byte first. After the beginning come blocks. Each has a 4-letter name, 32 bits of flags, a 64-bit length, the data and a CRC-32 checksum. Flag 1 means that a program that doesn't know the block must not open the file.
+Numbers have the low byte first. After the beginning come blocks. Each has a 4-letter name, 32 bits of flags, a 64-bit length, the data and a CRC-32 checksum of the name and the data. Flag 1 means that a program that doesn't know the block must not open the file.
 
 | Block | Contents |
 |---|---|
@@ -66,7 +66,7 @@ Numbers have the low byte first. After the beginning come blocks. Each has a 4-l
 | `META` | camera, lens and exposure as JSON |
 | `COLR` | required, 112 bytes: white balance and colour matrices |
 | `THMB` | small picture, JPEG or plain RGB |
-| `DATA` | required: the sensor values, always 16 bits each, in a 2 × 2 Bayer pattern |
+| `DATA` | required, row by row: the sensor values, always 16 bits each, in a 2 × 2 Bayer pattern |
 | `DEV ` | settings for developing the picture, as JSON |
 | `END ` | last and required, empty |
 

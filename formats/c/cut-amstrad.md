@@ -70,5 +70,5 @@ None recorded yet.
 
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/CUT_(Amstrad)), CC0
-- <https://github.com/Hawkynt/PNGCrushCS/tree/main/Hawkynt.FileFormats.Images/Formats/MicroDesignCut>
+- <https://github.com/Hawkynt/PNGCrushCS/tree/95988469ad164b7bfe605b84417f8775986d2513/Hawkynt.FileFormats.Images/Formats/MicroDesignCut>
 - <http://www.chiark.greenend.org.uk/~jacobn/cpm/mdaspec.html>

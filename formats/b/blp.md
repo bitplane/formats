@@ -87,7 +87,9 @@ From wowdev.wiki, for BLP2. Numbers are little-endian. The header has 148 bytes.
 | 20 | 64 | places of up to 16 sizes of the picture |
 | 84 | 64 | their lengths |
 
-Then come 1,024 bytes with the palette, or with the shared start of the JPEG data.
+Then come 1,024 bytes with the palette (blue, green, red and one more byte for each colour), or with the shared start of the JPEG data.
+
+In BLP1, as Pillow reads it, the packing is at 4 (0 JPEG, 1 palette), the bits of transparency at 8, width and height at 12 and 16, a kind at 20 (4 or 5) and another number at 24, all of 4 bytes. The 16 places are at 28, the 16 lengths at 92, and the palette at 156. For JPEG, the length of the shared start (4 bytes) is at 156, and then the shared start. Put it in front of the data of a size to get a JPEG picture, whose colours are in the order blue, green, red.
 
 ## Open questions and notes
 

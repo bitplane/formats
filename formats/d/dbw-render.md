@@ -47,7 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [`ray.txt`](https://github.com/DavidKinder/DBWRender/blob/master/ray.txt), the program's manual, gives the layout of a line
+- [`ray.txt`](https://github.com/DavidKinder/DBWRender/blob/748886b74441d6734ec4ae21f1c81a06968ca369/ray.txt), the program's manual, gives the layout of a line
 - [DBWRender source](https://github.com/DavidKinder/DBWRender): `src/fil.c` writes the file and `src/display.cpp` reads it
 
 ## Samples

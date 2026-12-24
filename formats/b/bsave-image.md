@@ -100,6 +100,10 @@ What the ArchiveTeam wiki says:
 
 BSAVE Image files (of the PC variety) begin with the byte `0xFD`. They may have a 7-byte header, or an 11-byte header that includes the width (measured in bits, not pixels) and height.
 
+Low byte first: `FD`, the segment, the offset and the length of the data, 2 bytes each. The data begin at 7. In the longer header, the width is at 7, the height at 9, and the pixels begin at 11.
+
+In deark, pictures for CGA have the even rows first, and the odd rows from 8,192 bytes on. With 4 colours, the width in pixels is half the number of bits. Pictures with 16 colours have four planes in each row, lowest bit first.
+
 After the image data, there might or might not be a `0x1A` (Ctrl+Z) byte, and/or extra data or padding.
 
 ### Platform-specific images

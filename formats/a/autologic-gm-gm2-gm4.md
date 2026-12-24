@@ -61,7 +61,7 @@ None recorded yet.
 
 ## Technical specification
 
-From PNGCrushCS, which worked it out from XnView's behaviour; there is no other source except TrID for the first four bytes. Numbers are big-endian, and lengths count 2-byte units. The first record is `FF04`, its length (7), the width, the height, nine bytes of unknown use, and the number of grey levels. Other records hold the picture. If the last byte of the first record is 255, there is one byte per pixel. Otherwise a byte below 128 is a pixel, and a higher one says how often to repeat it, less one, once 128 is taken away.
+From PNGCrushCS, which worked it out from XnView's behaviour; there is no other source except TrID for the first four bytes. Numbers are big-endian, and lengths count 2-byte units. The first record is `FF04`, its length (7), the width, the height, nine bytes of unknown use, and the number of grey levels. The width is at offset 4, the height at 6 and the levels at 17. Other records hold the picture: `FF08`, the length, the data. If the levels are 255, there is one byte per pixel. Otherwise a byte below 128 is a pixel. A higher one stands for a count, its value less 127. Right after a pixel in the same record, the count is how many times that pixel stands in all. Elsewhere, it repeats the last pixel that many times more. 0 is white and the highest level is black.
 
 ## Open questions and notes
 

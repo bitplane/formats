@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ### From the ArchiveTeam wiki
 
-- [vibe2svg:artWorks](https://github.com/Sembiance/dexvert/tree/master/bin/vibe2svg/artWorks)
+- [vibe2svg:artWorks](https://github.com/Sembiance/dexvert/tree/9bf9cc42f2bd7f02c18d07bf0de8919cda49c876/bin/vibe2svg/artWorks)
 
 ## Documentation
 

@@ -101,7 +101,9 @@ Some native formats that all have a similar signature style are listed below. "I
 | `dtf` | ? |  |
 | `dcb` | Fenix bytecode (?) | Third-party extension. |
 
-From the DIV wiki, for `.map`: little-endian. A 7-byte signature (`map 1A 0D 0A 00`), a version, width, height, a number and a 32-byte description. Then 256 colours of 3 bytes each, with values up to 63, and 16 groups of 36 bytes that describe colour ranges. Next come the control points, and then one byte per pixel without packing.
+From the DIV wiki, for `.map`: little-endian. A 7-byte signature (`map 1A 0D 0A 00`), a version, width, height, a number and a 32-byte description. Then 256 colours of 3 bytes each, with values up to 63, and 16 groups of 36 bytes that describe colour ranges. Next come the number of control points (2 bytes) and 4 bytes for each, and then one byte per pixel without packing.
+
+In `.fpg` the palette and the colour ranges follow at offset 8; `f16` has neither. Then come the pictures: number (4), length of the whole entry (4), description (32), file name (12), width, height and number of control points (4 each), the points, and the pixels. In `f16` a pixel has 2 bytes, 5-6-5 bits with red highest.
 
 ## Open questions and notes
 

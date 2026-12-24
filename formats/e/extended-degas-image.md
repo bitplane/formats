@@ -73,7 +73,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Technical specification
 
-From RECOIL: Falcon files have a palette of 256 colours with 4 bytes each (1,024 bytes), then the picture in 8 bitplanes. There is no header.
+From RECOIL: Falcon files have a palette of 256 colours with 4 bytes each (1,024 bytes: red, green, an unused byte, blue), then the picture in 8 bitplanes. There is no header. Files of 65,024 bytes have 320 × 200 pixels, 77,824 bytes 320 × 240, and 308,224 bytes 640 × 480.
+
+TT files have 2 bytes for the kind (`00 07`, `00 04` or `00 06`), then 2 bytes for each colour, and then the bitplanes. `00 06` is 1280 × 960 pixels in black and white, 153,606 bytes, with two colours that RECOIL doesn't use.
 
 What the ArchiveTeam wiki says:
 
@@ -88,7 +90,7 @@ What the ArchiveTeam wiki says:
 | TT high resolution | ? | .PI7 | ? | ? | There might be just one PI7 format. |
 | ? | 640×480, 256 colors, 32 bits/color | .PI7 | (none) | 308224 |  |
 | TT low resolution | ? | .PI8 | ? | ? |  |
-| Fuckpaint PI9 (Falcon) | 320×200, 256 colors, 32 bits/color | .PI9 | (none) | 77824 or 65024 | Same as PI4, except that only the first 200 rows are used. |
+| Fuckpaint PI9 (Falcon) | 320×200, 256 colors, 32 bits/color | .PI9 | (none) | 77824 or 65024 | With 77824 bytes the same as PI4; the ArchiveTeam wiki says that only the first 200 rows are used, but RECOIL shows all 240. |
 
 PI4 and PI5 formats come from a program named View ST/TT (a.k.a. ViewST/TT).
 

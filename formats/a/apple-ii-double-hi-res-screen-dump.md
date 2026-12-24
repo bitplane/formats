@@ -32,7 +32,7 @@ There is no signature. Files are 16,384 bytes long. On the Apple II they have ty
 
 | Version | Date | What changed | Source |
 |---|---|---|---|
-| Not packed | not found | 16 KB; file type `FOT`, extra type 0000 to 3FFF, or `BIN` | [CiderPress II](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/DoubleHiRes-notes.md) |
+| Not packed | not found | 16 KB; file type `FOT`, extra type 0000 to 3FFF, or `BIN` | [CiderPress II](https://github.com/fadden/CiderPress2/blob/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/DoubleHiRes-notes.md) |
 | Packed | not found | Packed with Apple's PackBytes; file type `FOT`, extra type 4001 | as above |
 
 ## What opens it
@@ -46,7 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [CiderPress II: Double hi-res notes](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/DoubleHiRes-notes.md)
+- [CiderPress II: Double hi-res notes](https://github.com/fadden/CiderPress2/blob/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/DoubleHiRes-notes.md)
 
 ## Samples
 
@@ -64,7 +64,7 @@ None recorded yet.
 
 From CiderPress II's notes. The first 8 KB come from the computer's extra memory and the second 8 KB from its main memory. Bytes from the two halves alternate across the screen, and seven bits of each byte are used. The picture can be seen as 560 × 192 pixels in black and white, or as 140 × 192 pixels in 16 colours.
 
-The rows are not in order: they are stored in the same mixed-up way as in normal high resolution.
+The rows are not in order. Counting rows and squares from 0, row y begins at (y mod 8) × 1,024 + (y ÷ 8 mod 8) × 128 + (y ÷ 64) × 40, with whole divisions. That place is the same in both halves. Of the 80 bytes of a row, numbered from 0, byte b is byte b ÷ 2 of the row in the first half if b is even, and in the second half if b is odd. The lowest bit is the leftmost pixel, and the top bit is not used. PackBytes is described under [Apple Preferred](../a/apple-preferred.md).
 
 ## Open questions and notes
 
@@ -74,4 +74,4 @@ None recorded yet.
 
 - Date: <https://en.wikipedia.org/wiki/Apple_IIe>
 - [recoil: `recoil.fu` line 8672](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L8672)
-- [CiderPress II: Double hi-res notes](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/DoubleHiRes-notes.md)
+- [CiderPress II: Double hi-res notes](https://github.com/fadden/CiderPress2/blob/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/DoubleHiRes-notes.md)

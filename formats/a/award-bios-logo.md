@@ -82,9 +82,9 @@ Version 1, from Dawson's description:
 | 0 | 2 | width and height in squares, one byte each |
 | 2 | width × height | colours of each square, foreground in the low 4 bits |
 | | width × height × 14 | the squares, 14 bytes each, one bit per pixel |
-| | 70 | a second, small picture: the Award logo |
+| | 70 | a second, small picture: the Award logo, 3 × 2 squares. The first square is empty and not stored, so there are five of 14 bytes |
 
-Version 2, from RECOIL's and deark's source: `AWBM`, width and height (2 bytes each, little-endian), the pixels, then `RGB ` and the palette. Palette values go from 0 to 63. In deark's notes, files with 16 colours usually have them in the order blue, green, red.
+Version 2, from RECOIL's and deark's source: `AWBM`, width and height (2 bytes each, little-endian), the pixels, then `RGB ` and the palette, 3 bytes per colour. A file has 256 colours if `RGB ` stands at 8 + width × height. With 16 colours, every row is four planes of (width + 7) ÷ 8 bytes, lowest bit first. Palette values go from 0 to 63. In deark's notes, files with 16 colours usually have them in the order blue, green, red.
 
 ## Open questions and notes
 

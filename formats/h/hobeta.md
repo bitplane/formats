@@ -45,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [zxtools: `hobeta.py`](https://github.com/codeatcpp/zxtools/blob/master/zxtools/hobeta.py): the layout of the header
+- [zxtools: `hobeta.py`](https://github.com/codeatcpp/zxtools/blob/e0838abab39c1a89f89702e6fc5141add75c1f51/zxtools/hobeta.py): the layout of the header
 - [Hobeta, at speccy.info](http://speccy.info/Hobeta) (not opened)
 
 ## Samples
@@ -83,6 +83,6 @@ None recorded yet.
 
 ## Sources
 
-- [zxtools: `hobeta.py`](https://github.com/codeatcpp/zxtools/blob/master/zxtools/hobeta.py)
+- [zxtools: `hobeta.py`](https://github.com/codeatcpp/zxtools/blob/e0838abab39c1a89f89702e6fc5141add75c1f51/zxtools/hobeta.py)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 499
 - Date: [The Sinclair FAQ: emulator file formats](https://rk.nvg.ntnu.no/sinclair/faq/fileform.html), which lists it as an "image of a TR-DOS file"

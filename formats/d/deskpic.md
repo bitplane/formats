@@ -60,7 +60,7 @@ None recorded yet.
 
 ## Technical specification
 
-In short: big-endian, uncompressed; a 20-byte header, then bitplanes, then a 768-byte palette at the end.
+In short: big-endian, uncompressed; a 20-byte header, then bitplanes, then the palette at the end. The text below says 768 bytes for it, but RECOIL expects 1,536: 256 colours of three 2-byte numbers from 0 to 1,000, in the order of the Atari's VDI. In RECOIL a row of each plane is also filled up to 2 bytes, so its length is (width + 15) ÷ 16 × 2.
 
 What the ArchiveTeam wiki says:
 

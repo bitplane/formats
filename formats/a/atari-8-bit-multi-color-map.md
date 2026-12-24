@@ -65,7 +65,9 @@ From RECOIL's source. The picture has 160 × 240 pixels. It is made of character
 | 0 | 10,240 | ten fonts of 1,024 bytes, one for every 3 rows of characters |
 | 10,240 | 1,200 | the map: 40 × 30 characters, one byte each |
 | 11,440 | | sprites, 30 bytes for each column of them |
-| 11,620 | 6 | colours |
+| 11,620 | 6 | colours: for the values 0, 1, 2, for 3, for 3 in characters with the top bit set, and for the sprites |
+
+The lower 7 bits of a byte in the map are the number of the character. Each byte of a sprite covers 8 rows, except for the first of them, where RECOIL shows no sprites.
 
 ## Open questions and notes
 

@@ -67,7 +67,7 @@ From RECOIL's source. The picture has 160 × 96 pixels in 4 colours.
 | 3,845 | 96 | one byte per row; below 128 if the row changes the colours |
 | 3,941 | 384 | new colours: four lists of 96 bytes, one value per row |
 
-A change of colours stays in force for the rows below.
+Pixel values 1, 2 and 3 use the first three colours and 0 uses the fifth. The four lists hold, in this order, the colours for 1, 2, 3 and 0. RECOIL makes the change after it has drawn the row, so it counts from the next row on.
 
 ## Open questions and notes
 

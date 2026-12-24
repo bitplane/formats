@@ -73,6 +73,10 @@ None recorded yet.
 
 From ExifTool's description. The header has the byte order (`II`), its own length (26, in 4 bytes) and the letters `HEAPCCDR`. The rest is a block that can hold other blocks. The list of what a block holds is at its end: the last 4 bytes say where the list starts, counted from the start of the block. The list has the number of entries (2 bytes) and 10 bytes for each: a tag, a length and a place. Small values are put in the entry itself.
 
+The pixels are packed; LibRaw reads them. The number of the pair of code tables (0 to 2) is in the file, and the tables are in the source. Some files have the lowest 2 bits of all pixels first, from offset 26, four pixels in a byte with the first in the lowest bits. The packed data begin 540 bytes into the file, plus the size of those low bits. A zero byte after `FF` is skipped.
+
+The pixels come in blocks of 64, straight on over the ends of rows. The first value of a block uses the first table, the others the second. A code gives a byte: the high 4 bits are how many zeros to skip, the low 4 bits the length of the number that follows, as in JPEG. Code `00` ends a block, except for the first value, and `FF` is one zero. The first number of a block is added to the first number of the block before. Every number is then added to the last pixel but one, so odd and even columns are separate; both start with 512 in every row.
+
 ## Open questions and notes
 
 - The Pillow plugin [raw-pillow-opener](https://pypi.org/project/raw-pillow-opener/) is tied to [rawpy 0.16.0](https://pypi.org/project/rawpy/0.16.0/) from 2020, which has ready-made builds only for Python 3.6 to 3.9

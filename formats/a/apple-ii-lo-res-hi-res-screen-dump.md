@@ -32,7 +32,7 @@ There is no signature. Files are 8,184 to 8,192 bytes long. On the Apple II they
 
 | Version | Date | What changed | Source |
 |---|---|---|---|
-| Not packed | 1977 | About 8 KB | [CiderPress II](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/HiRes-notes.md) |
+| Not packed | 1977 | About 8 KB | [CiderPress II](https://github.com/fadden/CiderPress2/blob/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/HiRes-notes.md) |
 | Packed | not found | Packed with Apple's PackBytes; file type `FOT`, extra type 4000 | as above |
 | LZ4FH | not found | A modern packed kind; extra type 8066 | as above |
 
@@ -49,7 +49,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [CiderPress II: Hi-res notes](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/HiRes-notes.md)
+- [CiderPress II: Hi-res notes](https://github.com/fadden/CiderPress2/blob/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/HiRes-notes.md)
 
 ## Samples
 
@@ -65,7 +65,7 @@ None recorded yet.
 
 ## Technical specification
 
-From CiderPress II's notes. The picture is 280 × 192 pixels, 40 bytes per row, 7 pixels per byte with the leftmost in the lowest bit. Rows are not in order: groups of three rows, one from each third of the screen, share 128 bytes, 8 of which are not shown.
+From CiderPress II's notes. The picture is 280 × 192 pixels, 40 bytes per row, 7 pixels per byte with the leftmost in the lowest bit. Rows are not in order: groups of three rows, one from each third of the screen, share 128 bytes, 8 of which are not shown. Counting rows and squares from 0, row y begins at (y mod 8) × 1,024 + (y ÷ 8 mod 8) × 128 + (y ÷ 64) × 40, with whole divisions. PackBytes is described under [Apple Preferred](../a/apple-preferred.md).
 
 There is no colour stored as such. Two set pixels side by side are white. Single ones look green or purple by their position, and the top bit of the byte changes that to orange or blue.
 
@@ -77,4 +77,4 @@ There is no colour stored as such. Two set pixels side by side are white. Single
 
 - Date: <https://en.wikipedia.org/wiki/Apple_II_(original)>
 - [recoil: `recoil.fu` line 8655](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L8655)
-- [CiderPress II: Hi-res notes](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/HiRes-notes.md)
+- [CiderPress II: Hi-res notes](https://github.com/fadden/CiderPress2/blob/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/HiRes-notes.md)

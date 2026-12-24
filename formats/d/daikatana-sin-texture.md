@@ -46,7 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [yquake2remaster `files.h`](https://github.com/yquake2/yquake2remaster/blob/master/src/common/header/files.h): structures for SWL and for Daikatana's WAL
+- [yquake2remaster `files.h`](https://github.com/yquake2/yquake2remaster/blob/69b0095581fc7760b69f07b7c7ba7fcd421792d1/src/common/header/files.h): structures for SWL and for Daikatana's WAL
 - The author of swl2pcx says Ritual described the format in "SinEd Support Help_.doc" inside `sintools.zip`; no copy was opened
 
 ## Samples
@@ -72,7 +72,7 @@ Little-endian. Uncompressed 8-bit pixels. The header, as given in yquake2remaste
 | width, height | 4 bytes each |
 | palette | 256 entries of 4 bytes; the first three are used as red, green, blue |
 | palette checksum | 2 bytes, padded to 4 |
-| offsets of the 4 sizes | 4 bytes each, from the start of the file |
+| offsets of the 4 sizes | 4 bytes each, at 1,100; from the start of the file |
 | name of the next animation frame | 64 bytes |
 | flags, contents | 4 bytes each |
 | surface properties | value, direct light, animation time, non-lit, angles, style, translucence, friction, restitution, transparency strength, colour |
@@ -86,5 +86,5 @@ Little-endian. Uncompressed 8-bit pixels. The header, as given in yquake2remaste
 
 - Date: <https://en.wikipedia.org/wiki/Sin_(video_game)>
 - <https://dukeworld.duke4.net/idgames2/utils/graphics_edit/misc/swl2pcx.txt>
-- [yquake2remaster: `src/common/header/files.h`](https://github.com/yquake2/yquake2remaster/blob/master/src/common/header/files.h) and [`src/common/models/image.c`](https://github.com/yquake2/yquake2remaster/blob/master/src/common/models/image.c) (`SWL_Decode`)
+- [yquake2remaster: `src/common/header/files.h`](https://github.com/yquake2/yquake2remaster/blob/69b0095581fc7760b69f07b7c7ba7fcd421792d1/src/common/header/files.h) and [`src/common/models/image.c`](https://github.com/yquake2/yquake2remaster/blob/69b0095581fc7760b69f07b7c7ba7fcd421792d1/src/common/models/image.c) (`SWL_Decode`)
 - [Pakka: SiN PAK format](https://ajbonner.github.io/pakka/formats/sin-pak-format/) (game, maker, year)

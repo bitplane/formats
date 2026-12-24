@@ -66,7 +66,19 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Technical specification
 
-From RECOIL's source, for version 5. The header has 20 bytes. Offset 8 tells how colours are given: one for all, one per tile or one per character. Flags at 9 say whether there are tiles and whether pixels have 2 bits. Then come the number of characters, the number of tiles, the size of a tile and the size of the map. After the header come 8 bytes for each character, one byte for its colour, the tiles, the colours of the tiles, and the map with 2 bytes for each place.
+From RECOIL's source, for version 5. The header has 20 bytes. Offset 8 tells how colours are given: one for all, one per tile or one per character. Flags at 9 say whether there are tiles and whether pixels have 2 bits. Then come the number of characters, the number of tiles, the size of a tile and the size of the map. | Offset | Content |
+| ---: | --- |
+| 4 | background |
+| 5, 6 | the two shared colours |
+| 7 | colour, if there is one for all |
+| 8 | how colours are given: 0, 1, 2 |
+| 9 | flags: 1 tiles, 2 the characters of the tiles aren't listed but simply follow each other, 4 pixels of 2 bits |
+| 10 | number of characters, less 1 (2 bytes) |
+| 12 | number of tiles, less 1 (2 bytes) |
+| 14, 15 | width and height of a tile in characters |
+| 16, 18 | width and height of the map (2 bytes each) |
+
+After the header come 8 bytes for each character, one byte for its colour, the tiles, the colours of the tiles, and the map with 2 bytes for each place.
 
 ## Open questions and notes
 

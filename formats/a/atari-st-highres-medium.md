@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-From the Atari Forum Wiki. The first 64,000 bytes are the picture, 160 bytes for each of 400 lines, as in the screen memory of the medium resolution. The next 28,000 bytes are colours, 70 bytes per line. Which of the 35 colours a pixel uses depends on its position on the line; the wiki gives a short formula. Even lines belong to one picture and odd lines to the other.
+From the Atari Forum Wiki. The first 64,000 bytes are the picture, 160 bytes for each of 400 lines, as in the screen memory of the medium resolution. The next 28,000 bytes are colours, 70 bytes per line. Which of the 35 colours a pixel uses depends on its position on the line; for the pixel at x with the value p, add 80, 72, 40 or 32 to x (for p = 0, 1, 2, 3), divide by 80 and round down, multiply by 4, add p and take away 1. That is the number of the colour in the line's list. Even lines belong to one picture and odd lines to the other.
 
 The wiki gives 96,000 bytes as the total, but its own numbers add up to 92,000, which is also what RECOIL expects.
 

@@ -44,7 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [CiderPress II: Finder icon notes](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/GSFinderIcon-notes.md), which names Apple's File Type Note $CA as its source
+- [CiderPress II: Finder icon notes](https://github.com/fadden/CiderPress2/blob/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/GSFinderIcon-notes.md), which names Apple's File Type Note $CA as its source
 
 ## Samples
 
@@ -64,7 +64,7 @@ From CiderPress II's notes. Numbers are little-endian. After a 26-byte header wi
 
 - length of the entry (2 bytes); zero ends the list
 - path of the program it belongs to (64), name of the files it is for, which may contain `*` (16), their type and extra type (2 each)
-- a large and a small picture. Each has a type, a size in bytes, a height and a width (2 bytes each), then the pixels at 4 bits each and a mask of the same size
+- a large and a small picture. Each has a type, a size in bytes, a height and a width (2 bytes each), then the pixels at 4 bits each and a mask of the same size. A row takes 1 + (width − 1) ÷ 2 bytes, rounded down
 
 ## Open questions and notes
 
@@ -75,4 +75,4 @@ None recorded yet.
 - Date: no source
 - [deark: `modules/misc2.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c)
 - [dexvert: `src/format/image/apple2Icons.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/apple2Icons.js)
-- [CiderPress II: Finder icon notes](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/GSFinderIcon-notes.md)
+- [CiderPress II: Finder icon notes](https://github.com/fadden/CiderPress2/blob/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/GSFinderIcon-notes.md)

@@ -58,7 +58,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-- [Sample CAM files](https://github.com/thorsted/digicam_corpus/tree/master/Casio)
+- [Sample CAM files](https://github.com/thorsted/digicam_corpus/tree/5a2e75001373095357bad33c5eac1086d0880d51/Casio)
 - [Sample files from UK Webarchive](https://www.webarchive.org.uk/shine/search?query=content_type_ext:%22cam%22&tab=results&action=search&facet.in.content_ffb=%2207204d4d%22)
 - [dexvert samples: casioQVCAM](https://sembiance.com/fileFormatSamples/image/casioQVCAM/)
 
@@ -74,7 +74,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Technical specification
 
-From PNGCrushCS, which follows `qvplay`. After the signature comes the number of parts (2 bytes, big-endian), then 16 bytes for each part with its number and its length. The parts follow one after the other. Part 12 is a complete JPEG file. Part 3 is the picture of a QV-10: its number, three lengths, two tables of 64 values, then the brightness and the two colour parts. To get a JPEG file, a reader has to add the headers and the usual tables of codes. The stored picture has 480 × 240 pixels that are not square; it is meant to be shown at 320 × 240.
+From PNGCrushCS, which follows `qvplay`. After the signature comes the number of parts (2 bytes, big-endian), then 16 bytes for each part with its number (2) and its length (4); the rest is not used. The parts follow one after the other. Part 12 is a complete JPEG file. Part 3 is the picture of a QV-10: its number and three lengths (2 bytes each), two tables of 64 values (1 byte each), then the brightness, the blue and the red part. To get a JPEG file, a reader has to add the headers and the usual tables of codes. The stored picture has 480 × 240 pixels that are not square; it is meant to be shown at 320 × 240.
 
 ## Open questions and notes
 

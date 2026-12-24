@@ -101,7 +101,7 @@ The compressed data consists of a code byte, followed by one or more data bytes,
 
 | Code byte (N) | Instructions |
 |---|---|
-| N ≤ 127 | Emit the next N 1 bytes literally. |
+| N ≤ 127 | Emit the next N + 1 bytes literally. |
 | N ≥ 128 | Emit the next byte N−127 times. |
 
 (This is essentially the same algorithm as in [TGA](../t/tga.md), but byte-oriented instead of pixel-oriented.)

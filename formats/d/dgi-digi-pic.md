@@ -79,7 +79,7 @@ What the ArchiveTeam wiki says:
 
 ### Format details
 
-Images are 640×400 pixels, 2 bits per pixel. The image is stored as four 320×200 images, each of which is interlaced. File size is 64008 bytes. The 8 extra bytes are located at offset 32000.
+Images are 640×400 pixels, 2 bits per pixel. The image is stored as four 320×200 images, each of which is interlaced. File size is 64008 bytes. The 8 extra bytes are located at offset 32000. The four images are top left, top right, bottom left and bottom right. In each, the 100 even rows come first and then the 100 odd rows, 80 bytes per row. The leftmost pixel is in the highest bits.
 
 It's not clear if there's a canonical color scheme, but Turbo DiGI uses the CGA black/green/red/brown palette. DGIMAC.EXE converts .DGI images into monochrome by ignoring every second bit of image.
 

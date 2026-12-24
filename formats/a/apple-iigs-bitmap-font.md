@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [CiderPress II: Bitmap Font](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/BitmapFont-notes.md), which also lists Apple's own documents
+- [CiderPress II: Bitmap Font](https://github.com/fadden/CiderPress2/blob/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/BitmapFont-notes.md), which also lists Apple's own documents
 
 ## Samples
 
@@ -60,11 +60,11 @@ None known.
 
 After the name comes the header, in 16-bit numbers with the low byte first: distance to the font record in words (usually 6), family number, style, size in points, version (usually `$0101`) and greatest width.
 
-The font record is the Macintosh one: kind, first and last character, greatest width, kerning, descent, width and height of the letter box, position of the width table, ascent, descent, line gap, and width of the picture in words. Then follow:
+The font record is the Macintosh one: kind, first and last character, greatest width, kerning, descent, width and height of the letter box, position of the width table, ascent, descent, line gap, and width of the picture in words. The position of the width table is counted in words, from the place of that number itself. Then follow:
 
-- one wide picture with all characters side by side, one bit for each pixel;
+- one wide picture with all characters side by side, one bit for each pixel, the highest bit leftmost. These bytes are not swapped;
 - the position of each character in that picture;
-- the offset and width of each character.
+- the offset (high byte) and width (low byte) of each character; `FFFF` if the character is missing.
 
 Both tables have two entries more than there are characters. One of them is the sign for a missing character.
 
@@ -75,4 +75,4 @@ None recorded yet.
 ## Sources
 
 - Date: the Apple IIGS came out in 1986 ([Wikipedia](https://en.wikipedia.org/wiki/Apple_IIGS))
-- <https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/BitmapFont-notes.md>
+- <https://github.com/fadden/CiderPress2/blob/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/BitmapFont-notes.md>

@@ -45,8 +45,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [crunch: README](https://github.com/BinomialLLC/crunch/blob/master/README.md)
-- [`crn_decomp.h`](https://github.com/BinomialLLC/crunch/blob/master/inc/crn_decomp.h), the reader, with the layout of the header
+- [crunch: README](https://github.com/BinomialLLC/crunch/blob/36479bc697be19168daafbf15f47f3c60ccec004/README.md)
+- [`crn_decomp.h`](https://github.com/BinomialLLC/crunch/blob/36479bc697be19168daafbf15f47f3c60ccec004/inc/crn_decomp.h), the reader, with the layout of the header
 
 ## Samples
 
@@ -62,7 +62,7 @@ None recorded yet.
 
 ## Technical specification
 
-From `crn_decomp.h`. All numbers have the high byte first. The header has the signature, its own length, two checksums with the length of the file between them, the width and the height (2 bytes each), then one byte each for the number of sizes, the number of sides (6 for a cube) and the kind of pixels. After some flags and free fields come the places of four shared tables: two for the colours and two for the transparent parts. The blocks of each size only point into these tables.
+From `crn_decomp.h`. All numbers have the high byte first. The header has the signature, its own length, two checksums with the length of the file between them, the width and the height (2 bytes each), then one byte each for the number of sizes, the number of sides (6 for a cube) and the kind of pixels. After some flags and free fields come the places of four shared tables, from offset 33: two for the colours and two for the transparent parts. Each has its place (3 bytes), its size (3) and the number of entries (2). At 65 are the size (2) and the place (3) of the code tables, and from 70 the place of each size of the picture (4 each). The blocks of each size only point into these tables.
 
 ## Open questions and notes
 

@@ -75,7 +75,21 @@ None recorded yet.
 
 From the draft and ImageMagick's source. The header starts with the signature, the place of the picture, the lengths of the parts of the header and the length of the file, 4 bytes each. Then come the version, the file's name, the date and the time.
 
-The next part says which way up the picture is and how many channels it has. There is room for 8 channels, each with its bits per value, width and height. More parts hold facts about the film. The colour values follow a logarithmic scale.
+The next part says which way up the picture is and how many channels it has. There is room for 8 channels, each with its bits per value, width and height. More parts hold facts about the film.
+
+| Offset | Size | Content |
+| ---: | ---: | --- |
+| 0 | 4 | signature |
+| 4 | 4 | place of the picture |
+| 8 | 12 | lengths of the three parts of the header |
+| 20 | 4 | length of the file |
+| 24, 32 | 8, 100 | version, name |
+| 132, 144 | 12 each | date, time |
+| 192, 193 | 1 each | which way up, number of channels |
+| 196 | 8 × 28 | channels: kind (2), bits (1), filler (1), width (4), height (4), and four 4-byte numbers |
+| 680 | 4 | how the channels are mixed, packing, sign, sense, 1 byte each |
+
+The usual files have 10 bits per value. Red, green and blue share 4 bytes, high byte first, from the highest bits down, and the lowest 2 bits are not used. The colour values follow a logarithmic scale.
 
 ## Open questions and notes
 

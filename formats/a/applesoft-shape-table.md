@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [CiderPress II: Applesoft Shape Table](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/ShapeTable-notes.md)
+- [CiderPress II: Applesoft Shape Table](https://github.com/fadden/CiderPress2/blob/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/ShapeTable-notes.md)
 - [Applesoft BASIC Programming Reference Manual](https://archive.org/stream/Applesoft_BASIC_Programming_Reference_Manual_Apple_Computer/Applesoft_BASIC_Programming_Reference_Manual_Apple_Computer_djvu.txt), by Apple, chapter 9, "High-Resolution Shapes": how to make a table by hand
 
 ## Samples
@@ -88,5 +88,5 @@ The table can have unused entries and gaps, which makes these files hard to reco
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Applesoft_BASIC> (Applesoft came out in 1977)
-- <https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/ShapeTable-notes.md>
+- <https://github.com/fadden/CiderPress2/blob/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/ShapeTable-notes.md>
 - <https://archive.org/stream/Applesoft_BASIC_Programming_Reference_Manual_Apple_Computer/Applesoft_BASIC_Programming_Reference_Manual_Apple_Computer_djvu.txt>

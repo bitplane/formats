@@ -49,7 +49,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-- [Firework PNG Sample Files](https://github.com/thorsted/PRONOM_Research/tree/main/Submissions/Adobe%20Fireworks/Samples)
+- [Firework PNG Sample Files](https://github.com/thorsted/PRONOM_Research/tree/1da3769e7a1c3596b0746edbaa9e67a271b8fd28/Submissions/Adobe%20Fireworks/Samples)
 
 ## Original software
 

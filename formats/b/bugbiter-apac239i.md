@@ -64,7 +64,7 @@ None found yet.
 
 ## Technical specification
 
-From RECOIL's source. The picture has 80 × 239 wide pixels with up to 256 colours, made by showing two screens in turn. After the text come the bytes `FF 50 EF`, the last two being the size. The length of a comment is at offset 37 (2 bytes), and the comment starts at 39. Two screens of 9,560 bytes follow, each with its length in front. In one the lines hold the brightness, in the other the colour, and they swap places from line to line.
+From RECOIL's source. The picture has 80 × 239 wide pixels with up to 256 colours, made by showing two screens in turn. After the text come the bytes `FF 50 EF`, the last two being the size. The length of a comment is at offset 37 (2 bytes), and the comment starts at 39. Two screens of 9,560 bytes follow, each with its length (`58 25`) in front. The first holds the brightness for all rows and the second the colour, 40 bytes per row and 4 bits per pixel. They take turns from line to line only when the computer shows them.
 
 ## Open questions and notes
 

@@ -73,7 +73,7 @@ From RECOIL's source. Numbers are little-endian.
 | 7 | 8 | colours, two sets of four |
 | 16 | | the picture, in two parts of the same size |
 
-Kind `0B` has two pictures of 4 colours each, whose rows take turns. Kind `13` has 16 shades.
+Kind `0B` has two pictures of 4 colours each, whose rows take turns. Their colours are at 7 and at 11: three colours and then the background. Byte 15 is not used. Kind `13` has 16 shades, 4 bits per pixel, and every row is 4 lines high; RECOIL shows only the first of its two parts.
 
 ## Open questions and notes
 

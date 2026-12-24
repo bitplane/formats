@@ -61,7 +61,9 @@ None recorded yet.
 
 ## Technical specification
 
-From RECOIL's source. The Atari draws figures 8 pixels wide, so an image is built from 2 or 4 of them, side by side or on top of each other. The header has 19 bytes. It says if rows are doubled (offset 9), how the parts are joined (10), the gaps between them (11 to 13) and if colours change on each row (14). Then come the colours of all parts, the pictures, one bit per pixel, and the colours for each row, if there are any.
+From RECOIL's source. The Atari draws figures 8 pixels wide, so an image is built from 2 or 4 of them, side by side or on top of each other. The header has 19 bytes. It says if rows are doubled (offset 9), how the parts are joined (10), the gaps between them (11 to 13) and if colours change on each row (14). There are 4 figures if bit 2 of the byte at 10 is set, else 2. The background is at offset 6.
+
+From offset 19 come the colours, one byte for each picture, first all of the first figure, then all of the next. Then the pictures, one byte per row, in the same order: all pictures of the first figure, then of the next. If bit 0 of the byte at 10 is set, the missiles (2-pixel figures) follow. If bit 0 at 14 is set, five lists of colours come last, one byte for every row of every picture; the first list is the background.
 
 ## Open questions and notes
 

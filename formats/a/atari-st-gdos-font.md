@@ -73,7 +73,7 @@ From the Atari Forum Wiki. Numbers are little-endian unless bit 2 of the flags i
 | 68 | 12 | where to find the table of offsets, the table of characters and the picture |
 | 80 | 4 | width of the picture in bytes, and its height |
 
-All letters stand side by side in one picture, one bit per pixel. A table gives the place where each letter starts.
+All letters stand side by side in one picture, one bit per pixel. The leftmost pixel is in the highest bit, and 1 is black. The table of characters gives the left edge of each letter in pixels, 2 bytes each. It has one entry more than there are letters, which is where the last one ends. RECOIL doesn't look at the flags: it takes the order of the bytes from which half of the size at offset 2 is zero.
 
 ## Open questions and notes
 

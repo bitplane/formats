@@ -69,7 +69,7 @@ From RECOIL's source.
 | 3 | 5 | colours |
 | 8 | | the map, one character per byte, row by row |
 
-After the map come 463 bytes, some of which choose a font, and the number of fonts. Each font has its number, 8 bytes, and 1,024 bytes of letters.
+The mode is in the lower 7 bits of the first byte. After the map come 256 bytes that RECOIL skips, 204 bytes with the number of the font for each row, and 3 bytes, the last of which is the number of fonts. Each font has its number (1 byte), 8 bytes that are skipped, and 1,024 bytes of letters.
 
 ## Open questions and notes
 

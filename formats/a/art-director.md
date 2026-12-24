@@ -70,7 +70,7 @@ From the Atari Forum Wiki. Numbers are 2 bytes, big-endian. The format is for th
 | 32,256 | 8 | how long to show each set |
 | 32,264 | 248 | unknown |
 
-The picture should be shown with the first set whose time is not zero.
+The wiki says that the picture should be shown with the first set whose time is not zero. RECOIL does something else: it takes the set whose number, below 8, is in the byte at 32,287.
 
 ## Open questions and notes
 

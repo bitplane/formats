@@ -69,7 +69,9 @@ None recorded yet.
 
 ## Technical specification
 
-From RECOIL's source. The picture has 400 lines, twice the height of the screen. After the three bytes at the start come 1,024 bytes of colours for the whole screen, eight tables of 1,024 bytes with two colours for each line of a square, and 8,192 bytes of pixels. The second half follows with its own tables and pixels and uses the same first 1,024 bytes. Each pixel has 2 bits and is twice as wide as high. The tables wrap round at 1,024 bytes, so the start of a table belongs to the bottom of the screen; Ojala's text has a table of this.
+From RECOIL's source. The picture has 400 lines, twice the height of the screen. After the three bytes at the start come 1,024 bytes of colours for the whole screen, eight tables of 1,024 bytes with two colours for each line of a square, and 8,192 bytes of pixels. The second half follows with its own tables and pixels and uses the same first 1,024 bytes. Each pixel has 2 bits and is twice as wide as high. The parts begin at 3 (colours), 1,027 (tables), 9,219 (pixels), 17,411 (second tables) and 25,603 (second pixels).
+
+Count the squares of 4 × 8 pixels from 0, 40 in a row and 50 rows. Square n has its values at place n mod 1,024 of a table, and its pixels at 8 times that place. So the first 24 squares of row 25 still use the last places, but of the second half. The line within the square, 0 to 7, says which of the eight tables to use. Value 1 takes the high 4 bits of the table, 2 the low 4 bits, 3 the first 1,024 bytes, and 0 is black. RECOIL leaves out the first three squares of every row, which the computer can't show properly.
 
 ## Open questions and notes
 

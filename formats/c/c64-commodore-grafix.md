@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Technical specification
 
-From RECOIL's source. The file is made of RIFF parts. `META` is skipped. `FRMT` has 12 bytes: how many frames there are down and across, the size of a frame in squares of 8 × 8 pixels, and the mode. `DATA` holds the frames. Each has 8 bytes of pixels per square, then one byte with two colours per square, one more colour per square, and at the end the background and one more byte. RECOIL reads only mode 4, the multicolour mode, and joins the frames to one picture.
+From RECOIL's source. The file is made of RIFF parts. `META` is skipped. `FRMT` has 12 bytes: how many frames there are down (at 0) and across (1), the number of frames (4), the height (8) and width (9) of a frame in squares of 8 × 8 pixels, and the mode (10). `DATA` holds the frames. Each has 8 bytes of pixels per square, then one byte with two colours per square, one more colour per square, one byte that RECOIL doesn't use, and last the background. RECOIL reads only mode 4, the multicolour mode, and joins the frames to one picture.
 
 ## Open questions and notes
 

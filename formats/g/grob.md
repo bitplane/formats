@@ -85,7 +85,7 @@ Binary format has an 18-byte header, followed by the pixel data.
 
 Although the format only really supports bi-level images, some images are intended to be interpreted as grayscale with 2 bits/pixel (or perhaps more). The physical image consists of the bit-planes stacked vertically. Unfortunately, there does not seem to be any way to detect whether this is the case.
 
-From RECOIL: a binary HP 48 file has the `HPHP48-` line, `1E 2B` at offset 8, and then the length, height and width in numbers of 5 half-bytes. The pixels start at offset 18, one bit each. In the text form, `GROB`, the width and the height are followed by the pixels as hexadecimal digits.
+From RECOIL: a binary HP 48 file has the `HPHP48-` line, `1E 2B` at offset 8, and then the length, height and width in numbers of 5 half-bytes. The length begins in the high half of byte 10, and the low half-byte always comes first. The pixels start at offset 18, one bit each: the lowest bit is the leftmost pixel, 1 is black, and a row is filled up to a whole byte. In the text form, `GROB`, the width and the height are followed by the pixels as hexadecimal digits. Each digit is 4 pixels, again with the lowest bit leftmost.
 
 ## Open questions and notes
 

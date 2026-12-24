@@ -32,7 +32,7 @@ There is no signature. The plain kind is 32,768 bytes long. On the Apple IIGS th
 
 | Version | Date | What changed | Source |
 |---|---|---|---|
-| Plain screen | 1986 | 32 KB copy of the memory; type `PIC`, extra type 0000 | [CiderPress II](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/SuperHiRes-notes.md) |
+| Plain screen | 1986 | 32 KB copy of the memory; type `PIC`, extra type 0000 | [CiderPress II](https://github.com/fadden/CiderPress2/blob/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/SuperHiRes-notes.md) |
 | Packed screen | not found | The same, packed with Apple's PackBytes; type `PNT`, extra type 0001 | as above |
 | [3200 colours](../a/apple-iigs-3200-colour.md) | not found | A new set of colours for every line; type `PIC`, extra type 0002 | as above |
 | [Apple Preferred](../a/apple-preferred.md) | not found | A format made of blocks; type `PNT`, extra type 0002 | as above |
@@ -48,7 +48,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [CiderPress II: Super hi-res notes](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/SuperHiRes-notes.md)
+- [CiderPress II: Super hi-res notes](https://github.com/fadden/CiderPress2/blob/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/SuperHiRes-notes.md)
 
 ## Samples
 
@@ -75,7 +75,7 @@ From CiderPress II's notes.
 | 32,200 | 56 | not used |
 | 32,256 | 512 | 16 sets of 16 colours, 2 bytes each, as 0RGB with 4 bits per part |
 
-A row has 320 pixels of 4 bits or 640 of 2 bits. In 640 mode the position of the pixel also decides which 4 of the 16 colours it can have. Bit 5 of the row byte turns on a fill mode, in which colour 0 repeats the last colour.
+A row has 320 pixels of 4 bits or 640 of 2 bits, the leftmost in the highest bits. PackBytes is described under [Apple Preferred](../a/apple-preferred.md). In 640 mode the position of the pixel also decides which 4 of the 16 colours it can have. Bit 5 of the row byte turns on a fill mode, in which colour 0 repeats the last colour.
 
 ## Open questions and notes
 
@@ -85,4 +85,4 @@ A row has 320 pixels of 4 bits or 640 of 2 bits. In 640 mode the position of the
 
 - Date: <https://en.wikipedia.org/wiki/Apple_IIGS>
 - [recoil: `recoil.fu` line 8721](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L8721)
-- [CiderPress II: Super hi-res notes](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/SuperHiRes-notes.md)
+- [CiderPress II: Super hi-res notes](https://github.com/fadden/CiderPress2/blob/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/SuperHiRes-notes.md)
