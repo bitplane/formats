@@ -1020,7 +1020,7 @@
 | ~1992 | [MaxonCAD (Amiga)](formats/m/maxoncad.md) | mc2 mcdraw mca | vector | nothing found |
 | <=1992 | [MDA](formats/m/mda.md) | mda mdp | raster | library |
 | 1992 | [MDraw (S. Mike Dierken)](formats/m/mdraw.md) | mmf | vector | nothing found |
-| ~1992 | [MegaCAD drawing](formats/m/megacad-drawing.md) | prt pr | vector | nothing found |
+| ~1992 | [MegaCAD drawing](formats/m/megacad-drawing.md) | prt pr mac | vector | nothing found |
 | ~1992 | [Micrografx Icon](formats/m/micrografx-icon.md) | icn | icon or cursor | open tool |
 | 1992 | [Microsoft Video 1](formats/m/microsoft-video-1.md) |  | video | open tool |
 | <=1992 | [Millipede Prisma picture](formats/m/millipede-prisma.md) |  | raster | closed program only |
