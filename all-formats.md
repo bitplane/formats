@@ -1,6 +1,6 @@
 # All formats
 
-5290 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+5292 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -2265,6 +2265,7 @@
 | <=2000 | [Escape from Monkey Island background (TIL)](formats/m/monkey-island-4-til.md) | til | raster, game graphics, sprite or bitmap font | open tool |
 | 2000 | [FIASCO](formats/f/fiasco.md) | fco | raster | library |
 | <=2000 | [FMV film (Nightlong, Amiga)](formats/n/nightlong-fmv.md) |  | animation | open tool |
+| 2000 | [freeCAD (Koh) assembly](formats/f/freecad-koh-assembly.md) | asm | 3D model or scene, animation | original software |
 | ~2000 | [Fujifilm RAF](formats/f/fujifilm-raf.md) | raf | camera raw | library |
 | ?2000 | [G9B](formats/g/g9b.md) | g9b | raster | open tool |
 | 2000 | [Geography Markup Language](formats/g/gml-geography-markup-language.md) | gml xml | vector, scientific or geospatial | library |
@@ -5178,6 +5179,7 @@
 | unknown | [Vision* GINA interchange](formats/v/vision-gina.md) | gia | vector, scientific or geospatial | closed program only |
 |  | [Visions of Mars M88 file](formats/v/visions-of-mars-m88.md) | m88 | animation, catalogue or container | open tool |
 |  | [VisiTech XYS](formats/v/visitech-xys.md) | xys | scientific or geospatial, raster | library |
+|  | [VisualWorks BOSS stream](formats/v/visualworks-boss-stream.md) |  | document, catalogue or container | original software |
 |  | [Vitamin MFC picture](formats/v/vitamin-mfc.md) | mfc | raster | open tool |
 |  | [Vitamin SBI picture](formats/v/vitamin-sbi.md) | cmp | raster | open tool |
 |  | [VivaDesigner colours](formats/v/vivadesigner-colors.md) | xml | vector | open tool |
@@ -5612,6 +5614,7 @@
 - APXL: see [Apple Keynote presentation](formats/k/keynote-presentation.md)
 - AQM: see [AlpineQuest map (AQM)](formats/a/alpinequest-map.md)
 - AR: see [Ultima Underworld GR picture file](formats/u/ultima-underworld-gr.md)
+- AR-CAD freeCAD: see [freeCAD (Koh) assembly](formats/f/freecad-koh-assembly.md)
 - AR2V: see [NEXRAD Level II radar data](formats/n/nexrad-level-ii.md)
 - ARC: see [Proel PUM, PMU and ARC embroidery](formats/p/proel-embroidery.md)
 - ARC Digitized Raster Graphics: see [ADRG](formats/a/adrg.md)
@@ -5968,6 +5971,7 @@
 - BONUS.000: see [Jazz Jackrabbit sprites](formats/j/jazz-jackrabbit-sprites.md)
 - BONUSx.000: see [Jazz Jackrabbit tiles](formats/j/jazz-jackrabbit-tiles.md)
 - BOP: see [Shadow of the Horned Rat sprite (.bop, .fol, .pal)](formats/h/horned-rat-bop.md)
+- BOSS: see [VisualWorks BOSS stream](formats/v/visualworks-boss-stream.md)
 - BPA: see [Liddell BPA picture](formats/l/liddell-bpa.md)
 - BPC: see [C's ware BPC picture](formats/c/csware-bpc.md)
 - BPD: see [PineSoft BPD picture](formats/p/pinesoft-bpd.md)
@@ -6060,11 +6064,14 @@
 - Binary GPU Attribute: see [BGA (Binary GPU Attribute)](formats/b/bga-binary-gpu-attribute.md)
 - Binary Information File: see [BIF (Image Alchemy)](formats/b/bif-image-alchemy.md)
 - Binary JMesh: see [JMesh](formats/j/jmesh.md)
+- Binary Object Storage System: see [VisualWorks BOSS stream](formats/v/visualworks-boss-stream.md)
+- Binary Object Streaming Service: see [VisualWorks BOSS stream](formats/v/visualworks-boss-stream.md)
 - Binary SVG (Symbian): see [SVGB](formats/s/svgb.md)
 - Binary Text: see [BIN (Binary Text)](formats/b/bin-binary-text.md)
 - Binary Tree Predictive Coding: see [BTPC](formats/b/btpc.md)
 - Binary Universal Form for the Representation of meteorological data: see [BUFR](formats/b/bufr.md)
 - Binary glTF: see [glTF](formats/g/gltf.md)
+- BinaryObjectStorage: see [VisualWorks BOSS stream](formats/v/visualworks-boss-stream.md)
 - Bink: see [Bink Video](formats/b/bink-video.md)
 - Bink 2: see [Bink Video](formats/b/bink-video.md)
 - Bio-Rad PIC: see [BioRad confocal image](formats/b/biorad-confocal-image.md)
@@ -11192,6 +11199,7 @@
 - font.obj: see [TasPrint font](formats/t/tasprint-font.md)
 - form-Z: see [form·Z project](formats/f/form-z-project.md)
 - formZ: see [form·Z project](formats/f/form-z-project.md)
+- freeCAD 1 assembly: see [freeCAD (Koh) assembly](formats/f/freecad-koh-assembly.md)
 - game.unx: see [GameMaker data file (data.win)](formats/g/gamemaker-data-win.md)
 - geom: see [Geom (Paul Bourke)](formats/g/geom-paul-bourke.md)
 - geoss files: see [CEReS gridded Himawari data](formats/c/ceres-himawari-gridded.md)
