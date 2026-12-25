@@ -64,7 +64,7 @@ None found.
 
 ## Technical specification
 
-This was worked out from the 41 samples and 74 plans that were made in version 7 for this page, many of them differing from another in one thing. The program was not taken apart. All 1,217 walls and all 183 meshes that were found in the 115 plans can be read from their first to their last byte.
+This was worked out from the 41 samples and 74 plans that were made in version 7 for this page, many of them differing from another in one thing. The program was not taken apart. All 1,217 walls and all 183 meshes that were found in the 115 plans can be read from their first to their last byte. One more plan, with a slab on the second floor, was read later and isn't in the counts.
 
 Numbers are little-endian. Lengths are f64 in millimetres, whatever unit the program shows. Walls and roofs have their angles in radians, everything else in degrees. A name is a u32 length and its letters. A pointer to an object is its number and its kind, 8 bytes; an empty one is a u32 of 0 and nothing else.
 
@@ -90,6 +90,8 @@ Every object begins with a u32 number and its kind, two u16. How a reader finds 
 An object can hold others. The things on a storey stand inside the storey, and its end comes after theirs.
 
 After this most objects have a u32 with a version for their own layout, then u32 1, 0, 0, and in files with 8 one more u32. For a wall that version is 6 in the older files and 7 in the new ones.
+
+Where this page counts bytes back from the end of an object, the last four bytes of a packed one, with its own place, don't count.
 
 | Kind | Object |
 |---|---|
@@ -123,7 +125,7 @@ Types have their name at the start. Only the types used in a plan are in it, and
 
 Number and kind, u32 1, 1, 0, a name, and four f64: the level of its floor and three heights, 2438.4, 2032 and 2438.4 as a rule. The three are, in this order, the **height of the walls**, the height for the tops of doors and windows, and the **height of the ceiling**. Each was changed alone in version 7. The order is the same with 5: in the one plan where the numbers differ, 2438.4, 304.8 and 304.8, the ceilings are 304.8 above the floor. With 3 all samples have equal heights for walls and ceiling.
 
-The wall height is only for new walls. One that is already drawn keeps its own, so take a wall's height from the wall. The level is typed by the user and isn't worked out from the storey below. `Site Location`, of kind 26, 0, holds what belongs to the lot.
+The wall height is only for new walls. One that is already drawn keeps its own, so take a wall's height from the wall. The level is typed by the user and isn't worked out from the storey below. **The corners of walls and rooms have a z of 0 upstairs too**, in all plans that were read. Their height has to come from the storey, or from the bottom and top of the wall's parts, which are counted from the ground floor. `Site Location`, of kind 26, 0, holds what belongs to the lot.
 
 ### Wall
 
@@ -238,9 +240,21 @@ A slab consists of
 - a type of kind 5, 1, with its thickness as an f64 193 bytes after the start of the object in a packed body
 - one wall of that type for each edge
 - a room without a name, with the outline
-- in place of the floor, an object of kind 4, 20. It is laid out as a floor with 8, with one more u32 after the kind and the name of the slab's type. The f64 is 46 bytes after the name
+- in place of the floor, an object of kind 4, 20, see below
 
-In the two slabs seen, on the ground floor, the f64 in the last object is the thickness, 304.8 and 250. By its place it is the level of the slab's top, so upstairs it may include the level of the floor. No slab upstairs was seen. Balconies and decks are built in the same way, but their numbers weren't looked at.
+| Type | Meaning |
+|---|---|
+| | number and kind |
+| 2 u32 | 2, 7 |
+| f64 | level of the storey the slab stands on |
+| name | the slab's type |
+| 46 bytes | not known |
+| f64 | **level of the slab's top**, counted from the ground floor |
+| u32, u32, surfaces | 1, number of surfaces, and the surfaces |
+
+A slab stands on its floor, so its top is the level of the storey plus the thickness. The same slab of 304.8 has 304.8 there on the ground floor, and 3048 on a storey at 2743.2. One of 250 on the ground floor has 250. The thickness itself is only in the type.
+
+A balcony and a deck are built in the same way, with the kinds 6, 20 and 10, 20. A balcony has a u32 of 3 before the 2 and 7, and a deck has 6 and 3. The level of the top is in the same place, 46 bytes after the name: 304.8 for the balcony seen and 660.4 for the deck, both on the ground floor. The same numbers stand in their types, 727 and 1,953 bytes after the start. No balcony or deck upstairs was seen. Their railings and stairs follow in the same object and weren't worked out.
 
 ### Roof
 
@@ -261,7 +275,7 @@ Columns, stairs, railings, fences, cabinets and lamps have the same start. After
 
 Stairs keep only their sizes: a run of f64 has the run, the rise, the depth of a step, its height, the depth again and the width. An L is two flights.
 
-Furniture is put down in the same way, with a type of kind 65535, 73, or 19, 9 in version 7 for some of the maker's own. In the maker's plans, x and y are the middle of the piece: read like this, 55 of 80 pieces beside a wall have their back on its face. In version 7 this isn't certain. By the notes from the program, a box that was put down there has its place on its back edge, and nothing in the file shows that.
+Furniture is put down in the same way, with a type of kind 65535, 73, or 19, 9 in version 7 for some of the maker's own. The x and y are the middle of the piece. In version 7 a box at 1000, 500 was drawn with its middle on that point of the grid. In the maker's plans, 55 of 80 pieces beside a wall have their back on its face when they are read like this.
 
 ### Mesh
 
@@ -302,7 +316,7 @@ No path for walking through the house was found.
 
 ## Open questions and notes
 
-- Textures, terrain, the lot, driveways, balconies, decks, and the settings for dimensions
+- Textures, terrain, the lot, driveways, the railings and stairs of balconies and decks, and the settings for dimensions
 - Skylights and dormers, which have kinds in family 6 and 70
 - The numbers marked as not known above
 - The records have bytes that the program never filled in, so two plans with the same contents can differ in a thousand places
