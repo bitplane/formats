@@ -1,6 +1,6 @@
 # All formats
 
-5292 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+5293 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -5047,6 +5047,7 @@
 |  | [Super Bubsy BMP pictures](formats/s/super-bubsy-bmp.md) | bmp | raster, game graphics, sprite or bitmap font | open tool |
 |  | [Super Street Fighter II Turbo FMV](formats/s/ssf2t-fmv.md) | fmv | animation | open tool |
 |  | [Superbike World Championship MTT textures](formats/s/superbike-mtt.md) | mtt | raster, texture, catalogue or container | open tool |
+|  | [SuperCAD drawing](formats/s/supercad-drawing.md) | zng bid smd | vector | original software |
 |  | [SuperKaramba theme](formats/s/superkaramba-theme.md) | theme skz | catalogue or container | original software |
 |  | [SuperPrint spool file (IMF)](formats/s/superprint-imf.md) |  | document, catalogue or container | closed program only |
 |  | [SuperTux font](formats/s/supertux-font.md) | stf | game graphics, sprite or bitmap font | open tool |
@@ -10256,6 +10257,9 @@
 - Super Smooth Animation: see [Adorage animation (FEE)](formats/a/adorage-ssa.md)
 - Super Smooth Animation: see [IFF-SSA](formats/i/iff-ssa.md)
 - Super Street Fighter II TURBO sprite: see [Super Street Fighter II Turbo SPR](formats/s/super-street-fighter-2-turbo-spr.md)
+- SuperCAD Bildebene: see [SuperCAD drawing](formats/s/supercad-drawing.md)
+- SuperCAD Symboldatei: see [SuperCAD drawing](formats/s/supercad-drawing.md)
+- SuperCAD Zeichnung: see [SuperCAD drawing](formats/s/supercad-drawing.md)
 - Surface Tension video: see [VID video (Soul Hunt)](formats/s/soul-hunt-vid.md)
 - SvPic: see [LdPic](formats/l/ldpic.md)
 - Swedish KF85: see [KF85](formats/s/swedish-kf85.md)
