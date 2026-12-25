@@ -1,6 +1,6 @@
 # All formats
 
-5285 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+5286 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -5154,6 +5154,7 @@
 |  | [Valkyria MAL mask](formats/v/valkyria-mal.md) | mal | raster | open tool |
 |  | [Valkyria MG2 picture](formats/v/valkyria-mg2.md) | mg2 | raster | open tool |
 |  | [Valve Map Format (VMF)](formats/v/valve-map-format-vmf.md) | vmf vmx | 3D model or scene | open tool |
+|  | [Varkon job](formats/v/varkon-job.md) | res mbo job rit mbs | vector, 3D model or scene | original software |
 |  | [VC-1 test stream](formats/v/vc1-test-stream.md) | rcv | video | open tool |
 |  | [VDA-FS](formats/v/vda-fs.md) | vda | 3D model or scene | closed program only |
 |  | [VDatum transformation grid (GTX)](formats/v/vdatum-gtx.md) | gtx | scientific or geospatial | library |
@@ -8281,6 +8282,7 @@
 - MBG: see [Realms of Chaos graphics](formats/r/realms-of-chaos-graphics.md)
 - MBP: see [h.m.p CBF and MBP picture](formats/h/hmp-cbf.md)
 - MBS MODEL: see [Touhou Sky Arena model (MDL)](formats/t/touhou-sky-arena-model.md)
+- MBS module: see [Varkon job](formats/v/varkon-job.md)
 - MBX: see [Mecabricks model (ZMBX)](formats/m/mecabricks-zmbx.md)
 - MC: see [PC-98 CSR mouse cursors](formats/a/adv98-csr.md)
 - MC4D: see [Cinema 4D scene](formats/c/cinema-4d.md)
@@ -10737,6 +10739,7 @@
 - Valve 220 map: see [Quake map source (MAP)](formats/q/quake-map.md)
 - Valve Hammer Editor RMF: see [Worldcraft Rich Map Format (RMF)](formats/w/worldcraft-rmf.md)
 - Valve Hammer Editor map: see [Valve Map Format (VMF)](formats/v/valve-map-format-vmf.md)
+- Varkon result file: see [Varkon job](formats/v/varkon-job.md)
 - Vector Format B: see [FontLab VFB](formats/f/fontlab-vfb.md)
 - Vector Markup Language: see [VML](formats/v/vml.md)
 - Vector Object Utils: see [Vector Object (VO)](formats/v/vector-object-vo.md)
