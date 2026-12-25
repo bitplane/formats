@@ -79,7 +79,7 @@ Numbers are little-endian. There can be up to 255 colour channels, though mostly
 | 2 | 4 | place of the lower left corner |
 | 6 | 4 | width and height |
 | 10 | 1 | flags: 1 clear first, 2 no background, 4 alpha, 8 comments |
-| 11 | 1 | colour channels |
+| 11 | 1 | colour channels, without alpha; 0 means that there is only a palette |
 | 12 | 1 | bits per pixel in each channel: 8 |
 | 13 | 1 | channels in the palette |
 | 14 | 1 | size of the palette, as a power of two |
@@ -97,7 +97,7 @@ The picture is a list of steps, from the lowest row to the highest. A step is a 
 | 6 | the next byte is repeated number + 1 times; a byte of filling follows it |
 | 7 | the end |
 
-The "+ 1" is in [ImageMagick's reader](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/rle.c); the description only speaks of the length.
+Thomas's paper only speaks of the length. That the number is one less stands in the university's rle(5) page, and [ImageMagick's reader](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/rle.c) does it that way. Kind 2 has no long form. Kind 7 can be missing at the end of the file; it is there so that several pictures can follow each other in one file.
 
 ## Open questions and notes
 

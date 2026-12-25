@@ -151,7 +151,9 @@ A skip of 255 with n = 0 is used for longer ways.
 
 A packet is a number of pixels to skip (1 byte) and a byte n. 0x00 to 0x7F: n pairs of pixels follow. 0x80 to 0xFF: one pair follows and is written 256 − n times.
 
-**15, 16 and 24 bits.** All counts mean pixels and not bytes. In 16 bits the highest 5 bits are red, the next 6 green, the lowest 5 blue; in 15 bits each has 5. In 24 bits the bytes are blue, green, red. Kind 27 has no "last pixel": a negative number skips rows, any other is a number of packets, and n counts single pixels.
+**15, 16 and 24 bits.** In kinds 25 and 27 all counts mean pixels and not bytes. In 16 bits the highest 5 bits are red, the next 6 green, the lowest 5 blue; in 15 bits each has 5. In 24 bits the bytes are blue, green, red. Kind 27 has no "last pixel": a negative number skips rows, any other is a number of packets, and n counts single pixels.
+
+FLX files, by Tempra Pro and by 3D Studio MAX, have 15 bits for a pixel too, but the signature of FLC, 0xAF12, and the packings meant for 8 bits. CompuPhase describes how the two programs differ.
 
 ### Relatives
 
