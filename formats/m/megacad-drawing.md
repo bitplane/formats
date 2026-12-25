@@ -181,7 +181,7 @@ The texts are such as `105`, `H7` or `112`, `±0.1`. The sign for a diameter is 
 
 By the notes from the program, the third switch has the kinds of the two arrow heads, three bits each: 1 filled, 2 hollow, 3 slash, 4 open, 5 circle, 6 bar.
 
-Type 12 is used for labels with a pointer, such as the names of parts, and for tolerances of form and place, such as `0.011` and `A`. The frame is made of letters FF.
+Type 12 is used for labels with a pointer, such as the names and numbers of parts, for tolerances of form and place, such as `0.011` and `A`, and for the letter that marks a reference edge. The frame is made of letters FF.
 
 **A DWG from the program has the number of a dimension only in its drawn block.** This was read in three drawings of a bush, written for AutoCAD 12 by MegaCAD 1.5 Lt. The records of all 16 dimensions have no text of their own. The sign for a diameter and the tolerances are only letters in the block as well, and the style of the dimension has its tolerances off and at 0. So a program that draws the block shows the same as MegaCAD, and one that measures again doesn't. MegaCAD's own converter measures again: the 40 over 80 mm comes back as `80.00`, and the tolerances are gone. A diameter of 16 with a pointer is written as a radius, with its two points 16 apart, and comes back as `R16.00`. The DXF has no dimensions at all, only blocks of lines and texts, and there the 40 stays.
 

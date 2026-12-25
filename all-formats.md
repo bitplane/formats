@@ -1,6 +1,6 @@
 # All formats
 
-5289 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+5290 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -4731,6 +4731,7 @@
 |  | [PC-98 CSR mouse cursors](formats/a/adv98-csr.md) | csr dat | raster, icon or cursor | open tool |
 |  | [PC-98 GPC (GPC, GPA)](formats/a/adv98-gpc.md) | gpc gpa | raster, animation | open tool |
 |  | [PC-Animation (Hugo)](formats/p/pc-animation-hugo.md) | ani | animation | open tool |
+|  | [PC-DOGS drawing](formats/p/pc-dogs-drawing.md) | cps | vector | closed program only |
 |  | [PCI representation style table (RST)](formats/p/pci-rst.md) | rst | vector, scientific or geospatial | closed program only |
 |  | [PCStitch pattern (PAT)](formats/p/pcstitch-pattern.md) | pat | vector | open tool |
 |  | [PCStitch Pattern Viewer file (PVF)](formats/p/pcstitch-pattern-viewer.md) | pvf | vector | open tool |
@@ -6635,6 +6636,7 @@
 - DNxHD: see [Avid DNxHD and DNxHR](formats/d/dnxhd.md)
 - DNxHR: see [Avid DNxHD and DNxHR](formats/d/dnxhd.md)
 - DOGA-L2 model: see [DoGA CGA System shape and attribute files (SUF, ATR)](formats/d/doga-suf-atr.md)
+- DOGS drawing: see [PC-DOGS drawing](formats/p/pc-dogs-drawing.md)
 - DOLm: see [Path of Exile model (SM, SMD, AST)](formats/p/path-of-exile-model.md)
 - DOOM (2016) model: see [id Tech 5 and id Tech 6 compiled models (BMODEL, BMD6MODEL)](formats/r/rage-bmodel.md)
 - DOS Toolkit character set: see [Apple II character set (HRCG)](formats/a/apple-ii-hrcg-font.md)
@@ -9049,6 +9051,7 @@
 - PBN XML: see [Paint-by-number puzzle XML (webpbn)](formats/w/webpbn-xml-puzzle.md)
 - PBP: see [C's Ware BMZ](formats/c/cs-ware-bmz.md)
 - PBX: see [QuantumPaint](formats/q/quantumpaint.md)
+- PC DOGS compressed drawing: see [PC-DOGS drawing](formats/p/pc-dogs-drawing.md)
 - PC Research fax: see [Digifax G3 page](formats/d/digifax-g3.md)
 - PC-Arcade graphic file: see [EGAPICS and CGAPICS graphics (Catacomb II, Dangerous Dave)](formats/d/dangerous-dave-egapics.md)
 - PC-PR201: see [NEC PC-PR201 printer graphics](formats/n/nec-pc-pr201.md)
