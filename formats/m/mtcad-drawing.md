@@ -64,9 +64,11 @@ None known.
 
 ## Technical specification
 
-The names of the fields are from the manual, and the layout was checked against the samples: all 109 files divide into whole records, 36,619 objects in all, and the eight that were drawn look right. The program was not run or taken apart.
+The names of the fields are from the manual, and the layout was checked against the samples: all 109 files divide into whole records, 36,619 objects in all, and the eight that were drawn look right. Then 28 drawings and parts with known contents were made in MTcad 2.22 for this page. Their 400 lines, circles, arcs and points on layers that are shown agree with the DXF that the program wrote. The program was not taken apart.
 
 Numbers are little-endian. Coordinates are i32, with y going up. Text is Shift JIS.
+
+**Coordinates are the real size.** One step is 10^(unit - precision) mm, with the two bytes from the header. The scale is only for the sheet: the same drawing at 1:100, 1:50 and 2:1 differs in nothing else.
 
 ### Header
 
@@ -78,11 +80,11 @@ Numbers are little-endian. Coordinates are i32, with y going up. Text is Shift J
 | 42 | 3 u8, u16 | colour, line type, layer and group for new objects |
 | 47 | 32 bytes | one bit for each of the 256 layers: shown |
 | 79 | 32 bytes | the same: locked |
-| 111 | 32 bytes | the same: points on it can be picked |
+| 111 | 32 bytes | the same: points on it can **not** be picked. All 0 as a rule |
 | 143 | 4 i32 | part of the drawing on the screen: smallest x and y, largest x and y |
-| 159 | i32 | scale, the 100 of 1:100 |
-| 163 | u8 | unit: mm, cm or m |
-| 164 | u8 | precision, the size of one step of the coordinates |
+| 159 | i32 | scale, the 100 of 1:100. Negative for enlargements: 2:1 is -2. One sample has -1 for 1:1 |
+| 163 | u8 | unit: 0 mm, 1 cm, 3 m. No 2 was seen |
+| 164 | u8 | precision: 0 to 4 for 1, 0.1, 0.01, 0.001 and 0.0001 of the unit |
 | 165 | u8 | size of the drawing in bits 0 to 3 and of the print in bits 4 to 6: 0 to 4 for A0 to A4, 5 for B4, 6 for B5. Bit 7: upright |
 | 166 | 15 bytes | settings for dimensions |
 | 181 | 8 × 29 bytes | drawings to show under this one: 19 bytes of name, u8 shown, u8 can be picked, 2 i32 offset |
@@ -91,7 +93,7 @@ The rest up to 0x400 is free. Unused parts of a name can hold scraps of an older
 
 The small picture is a whole BMP file of 112 × 84 pixels in 16 colours, in a block of 4,998 bytes.
 
-The layer block has 6,528 bytes: 256 names of 19 bytes; 32 bytes that say which groups of layers are in use; for each of 32 groups, 32 bytes with a bit for each layer; and 32 names of 19 bytes for the groups. So a layer can be in several groups.
+The layer block has 6,528 bytes: 256 names of 19 bytes; 32 bytes that say which groups of layers are switched on, probably a byte for each, since only the first group is on in all files that have groups; for each of 32 groups, 32 bytes with a bit for each layer; and 32 names of 19 bytes for the groups. So a layer can be in several groups.
 
 ### Records
 
@@ -99,15 +101,16 @@ The layer block has 6,528 bytes: 256 names of 19 bytes; 32 bytes that say which 
 |---|---|---|
 | 0 | u8 | kind: 0 line, 1 circle or arc, 2 text and others, 3 goes with the record before |
 | 1 | 5 i32 | depends on the kind |
-| 21 | u8 | colour |
+| 21 | u8 | colour: 1 blue, 2 green, 3 cyan, 4 red, 5 magenta, 6 yellow, 7 white. 8 to 15 are set in the program and aren't in the file |
 | 22 | u8 | line type: 0 solid, 1 dotted, 2 dashed, 3 chain, 4 chain with two dots. In texts it can be a scrap with no meaning |
 | 23 | u8 | layer |
 | 24 | u16 | group |
 | 26 | u8 | 1 if deleted. It is 0 in all samples |
 
 - A line has x1, y1, x2, y2. The last number is not used.
-- A circle or arc has the centre, the radius, and the start and end in millionths of a degree. A full circle goes from 0 to 360,000,000.
-- Curves, ellipses, hatching and dimensions are stored as lines, arcs and texts.
+- A circle or arc has the centre, the radius, and the start and end in millionths of a degree. A full circle goes from 0 to 360,000,000. Arcs run anticlockwise, and one from 90 to 0 degrees is three quarters of a circle. A radius of 0 makes a point.
+- Curves, ellipses, hatching and dimensions are stored as lines, arcs and texts. Only their group number holds them together, and nothing says what the group is.
+- **Layer 255 can hold helper lines.** The program puts them there for each ellipse and free curve, dotted and in the same group, and hides the layer in the header. A reader has to look at the bits at 47, or they will show. They are useful too: the two lines of an ellipse are its axes, and those of a curve join the points that were clicked. The user can put normal things on this layer as well.
 
 A record of kind 2 has x, y, two sizes and the angle. In text, the first size is the width of a letter and the second the height. At least two records of kind 3 follow. The first says what the object is:
 
@@ -115,28 +118,55 @@ A record of kind 2 has x, y, two sizes and the angle. In text, the first size is
 |---|---|---|
 | 1 | i32 | space between letters |
 | 5 | u16 | number of characters |
-| 7 | u8 | bits 0 to 3: which point of the box is at x and y, from 0 to 8, in the order bottom, middle, top, first at the left, then in the middle, then at the right. Bits 4 and 5: 1 for text that runs downwards |
+| 7 | u8 | bits 0 to 3: which point of the box is at x and y, from 0 to 8, in the order bottom, middle, top, first at the left, then in the middle, then at the right. Bits 4 and 5: 1 for upright Japanese writing, see below |
 | 8 | u8 | font |
 | 9 | u8 | 0 text, 1 copy of a group, 2 linked drawing, 3 linked text file, 4 bitmap |
-| 10 | 2 i32 | width and height of the whole object |
+| 10 | 2 i32 | width and height of the whole object, 0 in a text |
 | 18 | u16 | number of lines |
 
-**Text** follows as u16, 13 in each record, up to the number of characters. A Japanese character has its first byte in the high half. The text `%TSTMP%` stands for the time of printing.
+**Text** follows as u16, 13 in each record, up to the number of characters. A Japanese character has its first byte in the high half. The text `%TSTMP%` stands for the time of printing. One sample has a record of kind 3 left over after its text, so skip any that are too many.
 
-**A copy** shows a group of the same drawing in another place. Its second record holds the u16 number of the group, an i32 with the number of the group's first record, and two i32 with the distance from the original. In all 199 copies in the samples, the group is there, its first record has that number, and its box moved by that distance has its corner at x and y. A copy follows the original when that is changed.
+The bit for upright writing only turns each letter a quarter to the left. The text still runs along its angle, so at 0 degrees it goes to the right with its letters lying down. Normal upright writing has the bit and an angle of 270 degrees, as in 28 of the 42 texts with it in the samples.
 
-**A linked drawing** has the name of the file as its text, without `.DRA`, and the angle from the record of kind 2. The drawing is found and shown again each time. Linked drawings can hold linked drawings, down to the second level. In the samples the width and height are those of the linked drawing itself, so none of them is scaled.
+Whether a Latin letter is as wide as a Japanese one or half as wide is a setting of the program, and it isn't in the file. In the DXF made for this page they are equal, and the box around a text is the width times the number of letters.
 
-**A linked text file** has one more record of kind 3 before the name: an i32 distance between lines, a u16 number of letters in a line, and a u8 width of a tab. The number of lines is the most it will show.
+**A copy** shows a group of the same drawing in another place. Its second record holds the u16 number of the group, an i32 with the number of the group's first record, and two i32 with the distance from the original. In all 199 copies in the samples and 8 made for this page, the group is there, its first record has that number, and its box moved by that distance has its corner at x and y. The angle of the record of kind 2 turns the copy around that corner. A copy follows the original when that is changed.
 
-No bitmap is in the samples.
+**A linked drawing** has the name of the file as its text, without `.DRA`, and the angle from the record of kind 2. The drawing is found and shown again each time. Linked drawings can hold linked drawings, down to the second level. By the manual the name has the full path if the file isn't in the same folder.
+
+**Its scale is part of the name:** `s100,1.5,0.5` is `s100.DRA`, 1.5 times as wide and 0.5 times as high. With one number it counts for both, and without one it is 1. A circle takes the first.
+
+**A link can be scaled once more, and the file doesn't say so.** The program has a setting that fits the scales of the two drawings: a link is then also drawn (scale of the drawing it is in) / (scale of the linked drawing) times as large, so a drawing at 1:50 becomes twice as large in one at 1:100. The setting is on at every start, so a reader should do the same, and say so.
+
+To place it, take the lowest x and y of the box around the linked drawing, texts included, times the fitted scale. A point p goes to
+
+`x, y - lowest + p`, with p times both scales and then turned
+
+This holds for the base point 0. The lowest point itself is neither turned nor scaled by the numbers in the name, so a turned link doesn't stand with its corner on x, y. For the other base points use the width and height as in a text.
+
+The two sizes in the record of kind 2 hold that lowest x and y in 13 of the 32 links in the samples and in all made with 2.22. In the other 19, probably from an older version, they are the size of a letter and mean nothing: in two sample rooms a piece of furniture stands partly outside the walls if they are used. So work the numbers out from the linked drawing.
+
+**A linked text file** has one more record of kind 3 before the name: an i32 distance between lines, a u16 number of letters in a line, and a u8 width of a tab. The number of lines is the most it will show. The name has its ending.
+
+**A linked picture** has the name of the file with its ending as its text, x and y at the left bottom, and its size on the drawing as the width and height of the whole object. The two sizes in the record of kind 2 are 0.
+
+### Drawings shown under this one
+
+By the manual they are never fitted to the scale or the precision of the drawing, and copies inside them aren't shown.
+
+### What the program's DXF leaves out
+
+- Linked texts and pictures, hidden layers, and the names of layers
+- The turn of a linked drawing. A link turned by 30 degrees comes out turned by 0.05: 30,000,000 cut down to 16 bits is 50,048. Its own screen shows the link right, and copies are exported right
+- Drawings shown under this one are written as if they were part of it
 
 ## Open questions and notes
 
-- How a linked drawing holds its scale. It could be the width and height
-- The colours that belong to the numbers
+- What the unit 2 would be
+- A linked drawing that has another precision or unit than the one it is in
+- What is shown when a linked file or the original of a copy is gone
 
 ## Sources
 
 - Manual of MTcad 2.22, 1997, on DiscMaster
-- Layout: checked for this page against the samples on DiscMaster, December 2026
+- Layout: checked for this page against the samples on DiscMaster and drawings made in MTcad 2.22, December 2026
