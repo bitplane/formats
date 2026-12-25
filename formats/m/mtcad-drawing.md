@@ -93,7 +93,7 @@ The rest up to 0x400 is free. Unused parts of a name can hold scraps of an older
 
 The small picture is a whole BMP file of 112 × 84 pixels in 16 colours, in a block of 4,998 bytes.
 
-The layer block has 6,528 bytes: 256 names of 19 bytes; 32 bytes that say which groups of layers are switched on, probably a byte for each, since only the first group is on in all files that have groups; for each of 32 groups, 32 bytes with a bit for each layer; and 32 names of 19 bytes for the groups. So a layer can be in several groups.
+The layer block has 6,528 bytes: 256 names of 19 bytes; 32 bytes that say which groups of layers are switched on, a byte for each; for each of 32 groups, 32 bytes with a bit for each layer; and 32 names of 19 bytes for the groups. So a layer can be in several groups.
 
 ### Records
 
@@ -130,7 +130,15 @@ The bit for upright writing only turns each letter a quarter to the left. The te
 
 Whether a Latin letter is as wide as a Japanese one or half as wide is a setting of the program, and it isn't in the file. In the DXF made for this page they are equal, and the box around a text is the width times the number of letters.
 
-**A copy** shows a group of the same drawing in another place. Its second record holds the u16 number of the group, an i32 with the number of the group's first record, and two i32 with the distance from the original. In all 199 copies in the samples and 8 made for this page, the group is there, its first record has that number, and its box moved by that distance has its corner at x and y. The angle of the record of kind 2 turns the copy around that corner. A copy follows the original when that is changed.
+**A copy** shows a group of the same drawing in another place. Its second record holds the u16 number of the group, an i32 with the number of the group's first record, and two i32 with the distance from the original. In all 199 copies in the samples and in a plain drawing made for this page, the group is there, its first record has that number, and its box moved by that distance has its corner at x and y. The angle of the record of kind 2 turns the copy around that corner. Its width and height are those of the box, without the turn. It has the colours of the original, not the one in its own record.
+
+A copy has no shapes in the file, only this reference, so it can be incomplete or empty:
+
+- **It shows the records of the group from the first one on, up to the first record that isn't in the group.** When a part of the original is changed, the changed objects move to the end of the file. They keep their group, but the copies no longer show them, neither on the screen nor in the program's DXF. A command of the program, 実体更新, puts the group together again.
+- **The number of the first record can be wrong.** After that command it was 34 in a file with 32 records, and the program still showed the copies. So look for the first record with the number of the group.
+- When the original is deleted, the copies stay in the file and show nothing, without a message.
+
+A reader that wants the picture of the program has to do the same, and should report how many copies have no original or only a part of it.
 
 **A linked drawing** has the name of the file as its text, without `.DRA`, and the angle from the record of kind 2. The drawing is found and shown again each time. Linked drawings can hold linked drawings, down to the second level. By the manual the name has the full path if the file isn't in the same folder.
 
@@ -138,13 +146,15 @@ Whether a Latin letter is as wide as a Japanese one or half as wide is a setting
 
 **A link can be scaled once more, and the file doesn't say so.** The program has a setting that fits the scales of the two drawings: a link is then also drawn (scale of the drawing it is in) / (scale of the linked drawing) times as large, so a drawing at 1:50 becomes twice as large in one at 1:100. The setting is on at every start, so a reader should do the same, and say so.
 
-To place it, take the lowest x and y of the box around the linked drawing, texts included, times the fitted scale. A point p goes to
+The two sizes in the record of kind 2 are used as an offset. A point p of the linked drawing goes to
 
-`x, y - lowest + p`, with p times both scales and then turned
+`x, y - sizes + p`, with p times both scales and then turned
 
-This holds for the base point 0. The lowest point itself is neither turned nor scaled by the numbers in the name, so a turned link doesn't stand with its corner on x, y. For the other base points use the width and height as in a text.
+The sizes are neither turned nor scaled by the numbers in the name. This holds for the base point 0; how the program places the others wasn't seen.
 
-The two sizes in the record of kind 2 hold that lowest x and y in 13 of the 32 links in the samples and in all made with 2.22. In the other 19, probably from an older version, they are the size of a letter and mean nothing: in two sample rooms a piece of furniture stands partly outside the walls if they are used. So work the numbers out from the linked drawing.
+In links made with 2.22, the sizes are the lowest x and y of the box around the linked drawing, texts included, times the fitted scale. So the link has its corner on x, y, unless it is turned. That is also so in 13 of the 32 links in the samples. In the other 19 the sizes are those of a letter, the width of the box divided by the number of letters in the name, and its height. The maker probably meant something else there, but MTcad 2.22 uses them all the same: in its sample `ROOM3.DRA` it shows a piece of furniture sticking out through a wall, just where this sum puts it. By the notes from the program it doesn't work the sizes out again when the linked drawing changes.
+
+If the linked drawing isn't there, the program shows a crossed box with the stored width and height, and the name of the file.
 
 **A linked text file** has one more record of kind 3 before the name: an i32 distance between lines, a u16 number of letters in a line, and a u8 width of a tab. The number of lines is the most it will show. The name has its ending.
 
@@ -164,7 +174,6 @@ By the manual they are never fitted to the scale or the precision of the drawing
 
 - What the unit 2 would be
 - A linked drawing that has another precision or unit than the one it is in
-- What is shown when a linked file or the original of a copy is gone
 
 ## Sources
 
