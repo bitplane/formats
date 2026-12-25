@@ -1,6 +1,6 @@
 # All formats
 
-5293 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+5294 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -774,6 +774,7 @@
 | ~1990 | [Segmented Hypergraphics](formats/s/segmented-hypergraphics.md) | shg mrb | document, catalogue or container | open tool |
 | ?1990 | [Semi-Graphic logos Editor](formats/s/semi-graphic-logos-editor.md) | sge | text or character art | open tool |
 | ~1990 | [Sharp GPB](formats/s/sharp-gpb.md) | img | raster | closed program only |
+| 1990 | [Sheet Lightning design](formats/s/sheet-lightning-design.md) | grd grp par | 3D model or scene | original software |
 | <=1990 | [Sierra SCI palette](formats/s/sierra-sci-palette.md) | pal | raster, game graphics, sprite or bitmap font | open tool |
 | ~1990 | [Skantek SKN](formats/s/skantek-skn.md) | skn | fax or scanned page | PNGCrushCS only |
 | 1990 | [SNES tile graphics (4bpp / mode 7)](formats/s/snes-tile-graphics.md) | sfc 4bpp | game graphics, sprite or bitmap font | open tool |
@@ -10130,6 +10131,8 @@
 - Sfinx VBM: see [CGE bitmap (VBM)](formats/c/cge-vbm.md)
 - Shadow Warrior (1993 Beta) image: see [Shadow Warrior 1993 beta graphics](formats/s/shadow-warrior-1993-beta-graphics.md)
 - Shapes file: see [Marathon shapes collections](formats/m/marathon-shapes.md)
+- Sheet Lightning group: see [Sheet Lightning design](formats/s/sheet-lightning-design.md)
+- Sheet Lightning parameter file: see [Sheet Lightning design](formats/s/sheet-lightning-design.md)
 - Shell scrap object: see [Windows scrap file](formats/w/windows-scrap.md)
 - ShellIconCache: see [Windows IconCache DB](formats/w/windows-iconcache-db.md)
 - Shiina Rio S25: see [ShiinaRio S25 picture](formats/s/shiinario-s25.md)
