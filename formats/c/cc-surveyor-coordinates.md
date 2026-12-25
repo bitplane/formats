@@ -106,13 +106,15 @@ Written when a plan is plotted. One setting on each line, with commas:
 
 | Lines | Contents |
 |---|---|
-| `CROSS`, `PTNO`, `ELEV`, `DESC`, `LINE` | what is plotted: marks, numbers, heights, descriptions, lines. Then `-1` for on, and 0 |
-| the seven layers by name, then `NET`, `CONTIC`, `CONTOUR` | `-1` for on, and the number of the pen |
+| `CROSS`, `PTNO`, `ELEV`, `DESC`, `LINE` | what is plotted: marks, numbers, heights, descriptions, lines. Then `-1` for on or `0` for off, and 0 |
+| the seven layers by name, then `NET`, `CONTIC`, `CONTOUR` | `-1` for on or `0` for off, and the number of the pen |
 | `PenOption` | 2 in all files, for a plotter with several pens |
 | `Scale` | feet on the ground for an inch on paper |
 | `PenTextHt` | height of the text, in inches |
 | `PlotSize` | 1 for an A sheet |
 | `PrTextHt` | height of the text on a printer, `-1` in all files |
+
+A layer that is off in the plotting half of the program, CC-PLOT, is also left out of the DXF it writes, so a DXF can have less in it than the survey. CC-COGO, the half for calculating and drawing, has its own switches for the screen. The `.lay` file has no mark for them.
 
 ### Points for exchange, `.ccx`
 
@@ -120,7 +122,7 @@ One point on each line: number, north, east, height, description, with commas. T
 
 ## Open questions and notes
 
-- The value for a setting that is off in `.set` files. It is probably 0
+- The `0` for off in `.set` files was seen in the program, for one layer, but no file with it was at hand to check. In the 17 files read for this page everything is on. That a DXF leaves such a layer out is also in the manual
 - Other values of `PenOption`, `PlotSize` and `PrTextHt`
 - Files with more than 99 points weren't seen
 
