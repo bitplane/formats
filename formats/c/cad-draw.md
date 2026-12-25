@@ -26,13 +26,13 @@ CAD/DRAW is a software program released by TommySoftware for Windows. It has sev
 
 ## How to recognise it
 
-The files start with the text `TommySoftware MP` (version 1) or `TommySoftware TV` (versions 2 and 4). A packed drawing of version 4 starts with `PK` and has `TSCD4TMP.T4G` at offset 30.
+The files start with a text of 22 letters: `TommySoftware MPG 1.00` for version 1, `TommySoftware TVG 2.01` and `3.00`, and `TommySoftware TVG 4.00;` for version 4. The number tells the version. `TommySoftware TV` alone doesn't, since a symbol library of version 1 starts with `TommySoftware TVL 1.00`. A packed drawing of version 4 starts with `PK` and has `TSCD4TMP.T4G` at offset 30.
 
 ## Versions and variants
 
 | Version | Date | What changed | Source |
 |---|---|---|---|
-| 1 | <=1991 | `.mpg`, binary; version 1.05 of the program is from 1992 | [archive.org](https://archive.org/details/TSCAD0_ZIP), [TrID definitions](https://mark0.net/soft-trid-e.html) |
+| 1 | <=1991 | `.mpg`, binary; version 1.05 of the program is from 1992, and 1.11a from 1993 | [archive.org](https://archive.org/details/TSCAD0_ZIP), [TrID definitions](https://mark0.net/soft-trid-e.html) |
 | 2 | not found | `.t2g`, binary; the text says 2.01 | [TrID definitions](https://mark0.net/soft-trid-e.html) |
 | 3 | not found | `.t3g` | [dexvert](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/CADDrawDrawing.js) |
 | 4 | <=1995 | `.t4g`, a text file; can be packed as a ZIP file | [TrID definitions](https://mark0.net/soft-trid-e.html) |
@@ -74,7 +74,7 @@ None found yet.
 
 ## Technical specification
 
-Version 4 was worked out from 29 text files and the maker's header [`tosoapi4.h`](https://discmaster.textfiles.com/view/10269/CICA%2032%20For%20Windows%20CD-ROM%20%28Walnut%20Creek%29%20%28March%202000%29%20%28Disc%204%29.iso/disc4/cad/t425l1d.zip/T425L1D.EXE/_001410_/tosoapi4.h), which has the numbers and names used in them. All 29 read to the end, all 549 symbols they place are defined in the same file, and the drawings look right. Versions 2 and 3 were worked out from 12 and 6 files, which are binary but hold the same objects with the same numbers; their objects read to the last byte and look right too. Version 1 was only looked at briefly.
+Version 4 was worked out from 29 text files and the maker's header [`tosoapi4.h`](https://discmaster.textfiles.com/view/10269/CICA%2032%20For%20Windows%20CD-ROM%20%28Walnut%20Creek%29%20%28March%202000%29%20%28Disc%204%29.iso/disc4/cad/t425l1d.zip/T425L1D.EXE/_001410_/tosoapi4.h), which has the numbers and names used in them. All 29 read to the end, all 549 symbols they place are defined in the same file, and the drawings look right. Versions 2 and 3 were worked out from 12 and 6 files, which are binary but hold the same objects with the same numbers; their objects read to the last byte and look right too. Version 1 was worked out from 85 drawings with known contents, made in CAD/DRAW 1.11a for this page, and 7 found files from 1991 to 1994. All 2,289 objects in them fill their records to the last byte.
 
 Sizes and positions are in millimetres on the paper, y points up, and angles are in radians.
 
@@ -142,12 +142,119 @@ After the tables come the symbols and then the objects, as records: u16 size of 
 
 ### Version 1
 
-Starts with `TommySoftware MPG 1.00`. It has the same numbers for points, as u16 before two f64, but no sizes. The rest was not worked out.
+Binary, low byte first: a header, then the objects up to the end of the file. The outlines of all shapes except zigzags and splines were drawn from this description and compared with the program's own pictures. They lie on them to within a pixel, 0.37 mm.
+
+**Header**
+
+| Offset | Type | Contents |
+|---|---|---|
+| 0 | 24 bytes | `TommySoftware MPG 1.00` and two zeros |
+| 0x18 | u32 | size of the file |
+| 0x1C | u16 | where the first object starts, 0x31C in all files |
+| 0x1E | 64 bytes | title |
+| 0x5E | 64 bytes | theme |
+| 0x9E | 64 bytes | author. A guess: the found files have a name or a company there |
+| 0xDE | 64 bytes | not known, empty in all files |
+| 0x11E | 256 bytes | comment |
+| 0x21E | 64 bytes | when it was made, as text in the language of the program, such as `Friday, December 25 2026, 5:20 h` or `Freitag, 22. März 1991, 11.21 Uhr` |
+| 0x25E | 64 bytes | when it was last changed |
+| 0x29E | 64 bytes | probably the author of the change. The same as at 0x9E in five of the seven found files |
+| 0x2E0 | f64 | scale: 1 for 1:1, 2 for 2:1, 0.02 for 1:50 |
+| 0x2E8 | 2 f64 | origin of the rulers. -105, 148.5 is the left top corner of an A4 sheet |
+| 0x2F8 | u32 | 1 in the two drawings with a group and 0 in all others, so probably the highest number of a group |
+| 0x2FC | 4 f64 | box around everything: left, bottom, right, top |
+
+The bytes after a text can be leftovers from memory.
+
+Positions are millimetres on the paper, counted from the middle of the sheet. The real position is (x - origin) / scale: at 1:50 a line of 5000 mm is stored with a length of 100.
+
+**The program doesn't use its own scale and origin when it opens a drawing.** It goes back to 1:1 and the corner of the sheet, and works the dimensions out again. A drawing at 1:50 has the text `4609.77` in the file, and the program shows 92.2. The file is right, so use the header and the stored text.
+
+**Not in the drawing:** the sheet, the units, the names and colours of layers, which layers are hidden, and locks. The program writes most of that to a second file with the same name and the ending `.MPI`, but only when the user asks for it. That file has 21,572 bytes and starts with `TommySoftware MPI 1.00`. Two were looked at:
+
+| Offset | Type | Contents |
+|---|---|---|
+| 0x2B3E | 256 × 28 bytes | the layers: 18 bytes of name, u16 1 in all (probably shown), u16 1 if the layer has a colour of its own, 4 bytes of colour, 2 bytes not known |
+| 0x4B60 | 2 f64 | width and height of the sheet |
+| 0x4B70 | f64 | scale |
+| 0x4B78 | 2 f64 | origin |
+
+With that file loaded, the program shows the right numbers, by the notes from the program.
+
+**Objects**
+
+| Offset | Type | Contents |
+|---|---|---|
+| 0 | 12 bytes | 0 |
+| 12 | u32 | size of the whole record |
+| 16 | u16 | where the points start, 90 in all |
+| 18 | 4 f64 | box: left, bottom, right, top, without the width of the line. It is a little too large for arcs and ellipses, and has the control points of a Bézier curve in it |
+| 50 | 10 bytes | 0 |
+| 60 | u16 | kind |
+| 62 | u16 | layer, from 0. The program counts from 1 |
+| 64 | u16 | group, or 0. There are no groups in groups |
+| 66 | u16 | 0 |
+| 68 | 4 bytes | colour of the line: red, green, blue, 0 |
+| 72 | 4 bytes | colour of the pattern |
+| 76 | 4 bytes | colour of the ground |
+| 80 | u16 | 1 if what is below shows through the pattern |
+| 82 | u16 | 0 outline, 1 filled, 2 both |
+| 84 | u16 | pattern: 0 solid, 1 horizontal, 2 vertical, 3 rising, 4 falling, 5 grid, 6 slanting grid |
+| 86 | u16 | line style: 0 hairline, 1 and 2 full, 3 and 4 dashed, 5 and 6 dash and dot, 7 and 8 dash and two dots, 9 and 10 dotted. The odd ones are called wide and the even ones narrow |
+| 88 | u16 | width of the line in 1/100 mm. The style doesn't change it |
+| 90 | 18 bytes each | the points: u16 number, f64 x, f64 y |
+
+Later objects cover earlier ones. **A solid fill has the colour of the ground**, not that of the pattern.
+
+In the number of a point, the bit 0x8000 marks the last one. **The numbers differ from those of the later versions:** a point has 0, except in outlines. An entry with 0x10, 0x20, 0x30 or 0x40 isn't a point, but holds other values in its 16 bytes.
+
+| Kind | Object | Entries |
+|---|---|---|
+| 1 | line | start, end |
+| 2 | zigzag | start, end; 0x10 with the depth |
+| 3 | hatching | finished lines, as pairs of ends |
+| 4 | polyline | all points. Never filled, whatever the record says |
+| 5, 6 | triangle; shapes with four corners | the corners |
+| 7 | regular polygon | centre, a point on the circle, first corner; 0x30 with an f64 angle and the u32 number of corners |
+| 8 | the same, through 3 points | the three points, first corner, centre; 0x30 as above |
+| 10 | circle | centre, a point on it |
+| 11 | circle through 3 points | the three points, centre |
+| 12, 14 | arc, sector | centre, a point at the radius, start, end; 0x10 with both angles |
+| 13 | arc through 3 points | start, end, a point between, centre; 0x10 with both angles |
+| 15 | ring | centre, a point on each circle |
+| 16 | part of a ring | as 15, then start and end outside, start and end inside; 0x10 with both angles |
+| 20 | ellipse | centre, ends of the two half axes |
+| 21, 22 | arc and sector of an ellipse | as 20, then start, end; 0x10 with both angles |
+| 23 | ring of ellipses | as 20, then the ends of the inner half axes |
+| 24 | part of such a ring | as 23, then the four corners as in 16; 0x10 with both angles, twice |
+| 25 | parabola | top, a point on its axis, one end, the other end |
+| 26 | parabola through 3 points | start, end, a point between, top. Its axis is at right angles to the line between the ends |
+| 30 | Bézier chain | start, two control points, end, and so on. Points left over at the end are joined by straight lines |
+| 31 | spline | the points it goes through |
+| 32 | outline | see below |
+| 40 | marks | one or more points |
+| 50, 51 | straight and curved line with arrows | the ends, with a centre for 51; 0x10 with angles and 0x20 as in a dimension |
+| 52, 53, 54 | dimension of a distance, radius or diameter; of an angle; of the length of an arc | see below |
+
+Arcs run anticlockwise from the first angle to the second. In an ellipse with the centre C and the half axes A and B, in this order, the point at the angle t is C + cos t · (B - C) + sin t · (A - C), and the arc runs with growing t. If A points down, that is clockwise on the paper.
+
+**An outline** is one row of points with one or more rings. 1 starts a ring, 2 is the next corner, 4 and 5 are the control points of a Bézier curve and 6 is its end. Each ring closes itself. The fill rule is **even-odd**: a ring inside another is a hole, whichever way round it was drawn, a third one inside is filled again, and a five-pointed star drawn in one line has an empty middle.
+
+**A dimension** has the two points it measures, the ends of its line and the place of its text; those of angles and arcs have a few more points. Then come 0x10 with the angle of the line and of the text, and 0x20 with eight u16: height of the text and of the tolerances in 1/100 mm, and six switches for the text, the line, and the extension line and the arrow at the start and at the end. Five entries 0x40 have 16 bytes of text each: before the number, the number, after it, and the two tolerances. Those are the same five as in version 4.
+
+**There is no object for text.** The program turns each letter into lines and outlines when it is placed, and the words aren't in the file. A placed symbol is a plain copy as well, without a name.
+
+A library, `.TVL`, has its size and the place of its first symbol in the header like a drawing. By the notes from the program, a symbol has a size, a box, a number and a name, and then the same objects. Only one was seen, so this is a guess.
+
+### Before and after version 1
+
+This was only read in the notes that come with the maker's converter from 1993, and not checked: all of the maker's graphics programs used `MPG 1.0`, version 1 of WINCAD had a `TVG 1.0` equal to it, and `.t2g` came with WINCAD 2, which added symbols.
 
 ## Open questions and notes
 
 - The original tools `MPG_T2G`, `T2G_T3G` and `T3G_T4G` convert each version to the next.
-- The tables of versions 2 and 3, most of version 1, and what the mask of properties does are open.
+- The tables of versions 2 and 3, and what the mask of properties does, are open.
+- In version 1, the curve of a spline is open. Cubic curves with a tangent of 0.45 times the way from the point before to the next stay within 0.8 mm of the program's picture; a natural cubic spline is about 4 mm off. The kinds of arrow and a dimension's switches for them weren't tried one by one.
 - Files of version 4.2 and 4.5 begin with `TommySoftware TVG 4.20` and `Malz++Kassner TVG 4.50`, by the maker's header. None were seen.
 - `.mpg` here has nothing to do with MPEG video.
 
@@ -160,4 +267,5 @@ Starts with `TommySoftware MPG 1.00`. It has the same numbers for points, as u16
 - <https://archive.org/details/t425l2e_zip>
 - [dexvert: `src/program/image`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/program/image)
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `TommySoftware CAD/Draw drawing`
+- Version 1: drawings made in CAD/DRAW 1.11a for this page, December 2026
 - Date limit and samples: [DiscMaster](https://discmaster.textfiles.com/search?format=CADDrawDrawing)
