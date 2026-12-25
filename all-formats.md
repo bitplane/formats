@@ -1,6 +1,6 @@
 # All formats
 
-5287 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+5288 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -5026,6 +5026,7 @@
 |  | [STR video (Sesame Street game)](formats/s/sesame-street-str.md) | str | animation | open tool |
 |  | [Strikes LAG picture](formats/s/strikes-lag.md) | lag | raster | open tool |
 | unknown | [StruMap](formats/s/strumap.md) | sgf sgx | vector, scientific or geospatial | closed program only |
+|  | [STudent-CAD2 drawing](formats/s/student-cad2-drawing.md) | zei | vector | closed program only |
 |  | [Studio e.go! ANT picture](formats/s/studio-ego-ant.md) | ant | raster | open tool |
 |  | [Studio Jikkenshitsu DAT picture](formats/s/studio-jikkenshitsu-dat.md) | dat | raster | open tool |
 |  | [Studio Jikkenshitsu GRC picture](formats/s/studio-jikkenshitsu-grc.md) | grc | raster | open tool |
@@ -10052,6 +10053,7 @@
 - STX: see [Beat Down STX texture (RenderWare image)](formats/b/beat-down-stx.md)
 - STX: see [Data Stitch STX embroidery](formats/d/data-stitch-stx-embroidery.md)
 - STX: see [SRD texture container (Danganronpa)](formats/s/spike-chunsoft-srd.md)
+- STudent-CAD ZEI: see [STudent-CAD2 drawing](formats/s/student-cad2-drawing.md)
 - SUN Online WZM: see [Soul of the Ultimate Nation model (WZM, WZA)](formats/s/soul-of-the-ultimate-nation-wzm.md)
 - SURF: see [Digital Surf SUR and PRO](formats/d/digital-surf-sur.md)
 - SURFCAM design file: see [SURFCAM part](formats/s/surfcam-part.md)
