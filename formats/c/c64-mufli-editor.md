@@ -62,7 +62,20 @@ None recorded yet.
 
 ## Technical specification
 
-From RECOIL's source. The picture shows 296 × 200 pixels, one bit each. For every two lines there are two colours for each group of 8 pixels. The sprites, twice as wide as usual, supply more colours behind them.
+The file is a copy of the computer's memory from `$2100` on, and works like a [NUFLI picture](../c/c64-nufli-editor.md). The byte for the address *a* is at *a* − `$2100` + 2. This follows RECOIL's code.
+
+The addresses of the pixels, of the colours of each row and of the sprite patterns are those of NUFLI. The differences:
+
+- The 24 pixels at the left edge aren't used. RECOIL shows the other 296 × 200 pixels, columns 3 to 39.
+- There are only the six wide sprites (numbers in the bytes `$3F9`–`$3FE` of each table). They cover columns 3 to 38.
+- The six lists at `$2400`, `$2480`, `$2800`, `$2880`, `$2C00` and `$2C80` hold the colour of the sprite for each two rows: entry (*y* + 1) div 2, low half. RECOIL doesn't use the high half.
+- A sprite can have more colours. Bits 1 to 6 of the byte at `$3300` + (*y* + 1) div 2 say this for the sprites 1 to 6 in these two rows. Where the bit is set, the sprite's pixels have two bits each and are four pixels of the picture wide: 1 is the colour at `$3FF1`, 2 the sprite's own colour, 3 the colour at `$3FF0`, and 0 leaves the colour of the table. The two colours at `$3FF0` and `$3FF1` are the same for the whole picture.
+
+As in NUFLI, a sprite only shows where the bit of the picture is zero.
+
+### Packed files
+
+Byte 2 is the mark. The file is read from its last byte backwards, and the picture is filled from its last byte to its first. A byte that isn't the mark stands for itself. After the mark come, still going backwards, a count (0 means 256) and a value to repeat. RECOIL needs 21,760 bytes, the plain file up to `$75FF`; the last 64 bytes of a plain file aren't there.
 
 ## Open questions and notes
 

@@ -1,6 +1,6 @@
 # All formats
 
-5213 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+5215 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -274,7 +274,7 @@
 | <=1986 | [FONTASY font](formats/f/fontasy-font.md) | fy fyb fyi | game graphics, sprite or bitmap font | closed program only |
 | <=1986 | [FONTASY graphics](formats/f/fontasy-graphics.md) | pic tem pv blk bsg | raster | closed program only |
 | >=1986 | [Fontographer font](formats/f/fontographer-fog.md) | fog | vector | closed program only |
-| 1986 | [GeoPaint](formats/g/geopaint.md) |  | raster | open tool |
+| 1986 | [GeoPaint](formats/g/geopaint.md) | cvt | raster | open tool |
 | 1986 | [Giga Cad](formats/g/giga-cad.md) | gcd | raster | open tool |
 | ~1986 | [Graphics Processor](formats/g/graphics-processor.md) | pg1 pg2 pg3 | raster | open tool |
 | ~1986 | [GRASP GL](formats/g/grasp-gl.md) | gl | animation | open tool |
@@ -396,7 +396,7 @@
 | 1987 | [Spectrum 512 (SPU, SPC, SPS)](formats/s/spectrum-512.md) | spu spc sps | raster | library |
 | ~1987 | [SPI (Standard Product Interconnect)](formats/s/spi-standard-product-interconnect.md) | ani | scientific or geospatial | library |
 | 1987 | [STL (stereolithography)](formats/s/stl-stereolithography.md) | stl stla stlb | 3D model or scene | open tool |
-| ~1987 | [Stop Press Canvas](formats/s/stop-press-canvas.md) | spc | raster | nothing found |
+| ~1987 | [Stop Press Canvas](formats/s/stop-press-canvas.md) | spc | raster | open tool |
 | ~1987 | [Sun TAAC image](formats/s/sun-taac-image.md) | iff suniff taac vff | raster, scientific or geospatial | open tool |
 | 1987 | [SURFMODL data file (SRF)](formats/s/surfmodl-srf.md) | srf ini | 3D model or scene | open tool |
 | ~1987 | [TheDraw Pascal screen image](formats/t/thedraw-pascal-screen-image.md) | pas imm | text or character art | nothing found |
@@ -2502,7 +2502,6 @@
 | <=2003 | [Beyond Good & Evil mesh (MDL)](formats/b/beyond-good-and-evil-mdl.md) | mdl | 3D model or scene | open tool |
 | <=2003 | [Cadifra UML Editor diagram](formats/c/cadifra-uml.md) | cdd | vector | closed program only |
 | 2003 | [CebraText](formats/c/cebratext.md) | ttx | text or character art | open tool |
-| ~2003 | [CharPad](formats/c/charpad.md) | ctm | game graphics, sprite or bitmap font | open tool |
 | <=2003 | [Cheetah3D scene (JAS)](formats/c/cheetah3d-jas.md) | jas | 3D model or scene, animation | open tool |
 | 2003 | [Corel Designer](formats/c/corel-designer.md) | des | vector | nothing found |
 | 2003 | [Debugmode Wink tutorial](formats/d/debugmode-wink.md) | wnk wtp wfc | animation, document, catalogue or container | closed program only |
@@ -2800,7 +2799,7 @@
 | <=2006 | [SPML (Scanning Probe Microscopy Markup Language)](formats/s/spml.md) | xml spml | scientific or geospatial | open tool |
 | <=2006 | [Spring map and map tiles (SMF, SMT)](formats/s/spring-map.md) | smf smt | texture, game graphics, sprite or bitmap font | open tool |
 | <=2006 | [Sweet Home 3D home (SH3D)](formats/s/sweet-home-3d-sh3d.md) | sh3d | 3D model or scene | open tool |
-| ~2006 | [SymbOS graphic](formats/s/symbos-graphic.md) | sgx | raster | open tool |
+| ~2006 | [SymbOS graphic](formats/s/symbos-graphic.md) | sgx gfx | raster | open tool |
 | <=2006 | [Tales of the Tempest graphics (NBM, ANA, APA, ASC)](formats/t/tales-of-the-tempest-nbm.md) | nbm ana apa asc | raster, game graphics, sprite or bitmap font | open tool |
 | ?2006 | [TAP (Tencent)](formats/t/tap-tencent.md) | tap | raster | open tool |
 | <=2006 | [Tetris DS graphics](formats/t/tetris-ds-graphics.md) | cz bdz blz clz chr plz slz objs | game graphics, sprite or bitmap font | open tool |
@@ -2967,6 +2966,7 @@
 | <=2009 | [Attocube ASC](formats/a/attocube-asc.md) | asc | scientific or geospatial | open tool |
 | 2009 | [BEF](formats/b/bef.md) | bef | raster | nothing found |
 | <=2009 | [Bohemia Interactive model (P3D)](formats/b/bohemia-p3d-model.md) | p3d | 3D model or scene | open tool |
+| 2009 | [C64 NUFLI](formats/c/c64-nufli-editor.md) | nuf nup | raster | open tool |
 | <=2009 | [Compile Heart TEX (PlayStation 2)](formats/c/compile-heart-ps2-tex.md) | tex tm2 abg bst pac | game graphics, sprite or bitmap font | open tool |
 | <=2009 | [Cryptic WTEX texture](formats/c/cryptic-wtex.md) | wtex | texture | open tool |
 | <=2009 | [DAC DGC picture](formats/d/dac-dgc.md) | dgc | raster | open tool |
@@ -3032,7 +3032,6 @@
 | <=2010 | [Blizzard M3 model](formats/s/starcraft-2-m3.md) | m3 m3a | 3D model or scene | open tool |
 | <=2010 | [BrainSuite surface (DFS)](formats/b/brainsuite-dfs.md) | dfs | 3D model or scene, scientific or geospatial | open tool |
 | ~2010 | [BSP (ZX Spectrum)](formats/b/bsp-zx-spectrum.md) | bsp | raster | open tool |
-| ~2010 | [C64 NUFLI Editor](formats/c/c64-nufli-editor.md) | nuf nup | raster | open tool |
 | <=2010 | [CacheBox map pack (PACK)](formats/c/cachebox-pack.md) | pack | scientific or geospatial, catalogue or container | open tool |
 | <=2010 | [CHNK texture (Metal Max 3)](formats/m/metal-max-chnk.md) | tex | texture | open tool |
 | <=2010 | [CompeGPS raster map (RMAP)](formats/c/compegps-rmap.md) | rmap rtmap cdem | scientific or geospatial, catalogue or container | open tool |
@@ -3066,6 +3065,7 @@
 | <=2010 | [MSH mesh (Dragon Nest)](formats/d/dragon-nest-msh.md) | msh | 3D model or scene | open tool |
 | 2010 | [NES Screen Tool files](formats/n/nes-screen-tool.md) | nam map atr pal rle nss | game graphics, sprite or bitmap font | open tool |
 | <=2010 | [Ni no Kuni map picture (TMAP)](formats/n/ni-no-kuni-tmap.md) |  | raster, catalogue or container | open tool |
+| 2010 | [Nuvie](formats/n/nuvie.md) | reu | animation, video | open tool |
 | ~2010 | [Olympus cellSens VSI](formats/o/olympus-cellsens-vsi.md) | vsi ets | scientific or geospatial | open tool |
 | <=2010 | [Olympus LEXT](formats/o/olympus-lext.md) | lext | scientific or geospatial | open tool |
 | <=2010 | [OpenStreetMap PBF](formats/o/openstreetmap-pbf.md) | osm.pbf pbf | vector, scientific or geospatial | library |
@@ -3313,6 +3313,7 @@
 | ~2015 | [AVCI (AVC still in HEIF)](formats/a/avci-avc-still-in-heif.md) | avci avcs | raster | library |
 | <=2015 | [Barony voxel model](formats/b/barony-voxel.md) | vox | 3D model or scene | open tool |
 | >=2015 | [CEReS gridded Himawari data](formats/c/ceres-himawari-gridded.md) | geoss dat bin bz2 | raster, scientific or geospatial | library |
+| <=2015 | [CharPad](formats/c/charpad.md) | ctm | game graphics, sprite or bitmap font | open tool |
 | <=2015 | [CTE texture (Pokémon Super Mystery Dungeon)](formats/p/pokemon-super-mystery-dungeon-cte.md) | img | texture | open tool |
 | <=2015 | [FARO FLS laser scan](formats/f/faro-fls.md) | fls fws lsproj | 3D model or scene | open tool |
 | <=2015 | [Fit2D mask](formats/f/fit2d-mask.md) | msk | scientific or geospatial | open tool |
@@ -3379,7 +3380,7 @@
 | <=2016 | [Nintendo 3DS binary CTR H3D (BCH)](formats/n/nintendo-3ds-bch.md) | bch | 3D model or scene, texture, animation | open tool |
 | <=2016 | [Orbiter elevation tile](formats/o/orbiter-elevation-tile.md) | elv | scientific or geospatial | open tool |
 | <=2016 | [Orbiter planet texture](formats/o/orbiter-planet-texture.md) | tex tree bin | texture, catalogue or container | open tool |
-| 2016 | [Perfect Pix](formats/p/perfect-pix.md) | eve odd pph | raster | open tool |
+| 2016 | [Perfect Pix](formats/p/perfect-pix.md) | pph odd eve rwo rwe pct | raster | open tool |
 | <=2016 | [SDF package with textures (Snowdrop engine)](formats/s/snowdrop-sdf.md) | sdftoc sdfdata | catalogue or container, texture | open tool |
 | <=2016 | [Semper unformatted file](formats/s/semper-unf.md) | unf | scientific or geospatial | open tool |
 | <=2016 | [SIOS nanomeasuring machine profiles](formats/s/sios-nmm.md) | dsc dat | scientific or geospatial | open tool |
@@ -4566,6 +4567,7 @@
 |  | [NC camera feed](formats/n/nc-camera-feed.md) | v | video | open tool; library |
 |  | [NCH Software project (LSDF)](formats/n/nch-software-project.md) | ppp drp ccd ddp 3dp wpp cdo voxal mpdp deproj ecf | document, catalogue or container, raster and vector | closed program only |
 |  | [Neato MediaFACE label](formats/m/mediaface-label.md) | ntf mfp ntp ntt | document, catalogue or container | closed program only |
+|  | [NEC PC-98 screen planes (B1, R1, G1, E1)](formats/p/pc-98-plane-files.md) | b1 r1 g1 e1 | raster | closed program only |
 |  | [NEC PC-PR201 printer graphics](formats/n/nec-pc-pr201.md) |  | raster | open tool |
 |  | [NekoNyan sliced PNG](formats/n/nekonyan-png.md) | png | raster | open tool |
 |  | [Nemesis compressed tiles (Mega Drive)](formats/n/nemesis-compressed-tiles.md) | nem | raster, game graphics, sprite or bitmap font | open tool |
@@ -8627,11 +8629,13 @@
 - NTT: see [Neato MediaFACE label](formats/m/mediaface-label.md)
 - NTTX: see [OPTPiX iMageStudio files for the Nintendo DS (5BG, 5TX, 5PL, 5PC)](formats/o/optpix-5bg-5tx.md)
 - NTX: see [CARIS NTX](formats/c/caris-ntx.md)
+- NUFLI Editor: see [C64 NUFLI](formats/c/c64-nufli-editor.md)
 - NUI: see [nuru image](formats/n/nuru-image.md)
 - NUP: see [nuru image](formats/n/nuru-image.md)
 - NUT Open Container Format: see [NUT container](formats/n/nut-container.md)
 - NUTEXB: see [NUTEXB texture](formats/n/nutexb.md)
 - NUV: see [NuppelVideo (NUV)](formats/n/nuppelvideo.md)
+- NUVIE: see [Nuvie](formats/n/nuvie.md)
 - NV12: see [YUV](formats/y/yuv.md)
 - NVF: see [VFK (Czech cadastral exchange format)](formats/v/vfk-czech-cadastre.md)
 - NVG: see [Symbian NVG](formats/s/symbian-nvg.md)
@@ -8667,6 +8671,7 @@
 - Neversoft ZLB: see [Neversoft RLE image](formats/n/neversoft-rle.md)
 - Neverwinter Nights DDS: see [BioWare DDS texture (Neverwinter Nights)](formats/b/bioware-dds.md)
 - Nevosoft MSH: see [Dino and Aliens model (MSH)](formats/d/dino-and-aliens-msh.md)
+- New Underlayed Flexible Line Interpretation: see [C64 NUFLI](formats/c/c64-nufli-editor.md)
 - NewDeal font: see [PC/GEOS bitmap font](formats/p/pc-geos-font.md)
 - NewGRF: see [OpenTTD GRF sprites](formats/o/openttd-grf-sprites.md)
 - NewIcon: see [NewIcons](formats/n/newicons.md)

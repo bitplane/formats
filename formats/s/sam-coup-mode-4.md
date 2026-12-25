@@ -26,23 +26,27 @@ SAM Coupé Mode 4 is a graphics format for the SAM Coupé computer.
 
 ## How to recognise it
 
-Usually 24,617 bytes long. No signature.
+There is no signature. The shortest file has 24,617 bytes, as in [mode 3](../s/sam-coupe-screen-mode-1-3.md), so the length alone doesn't tell the two apart. Each change of colour adds four bytes. The last byte is `FF`.
 
 ## Versions and variants
 
-The basic file has 24,617 bytes. It gets longer when colours change part way down the screen; dexvert also lists 25,113 bytes.
+The shortest file has 24,617 bytes. It gets longer when colours change part way down the screen; dexvert also lists 25,113 bytes, which is a file with 124 changes.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | RECOIL | reads, with colour changes; no writing |
+| [scrimage](https://github.com/mfitzp/scrimage) (Python) | `sam2img` reads, with colour changes and flashing; `img2sam` writes |
+| [ssx](https://github.com/flatduckrecords/ssx) (ZX Spectrum Next) | shows them on that computer, with the changes of colour; no flashing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-The layout below comes from RECOIL.
+- [Writing a SAM Coupé SCREEN$ Converter in Python](https://www.martinfitzpatrick.com/writing-a-sam-coupe-screen-converter-in-python/): the whole file in a table, both palettes, flashing and the changes of colour
+- [World of SAM: Screen Modes](https://www.worldofsam.org/products/screen-modes): the pixels, the shortest length and the ending `.ss4`
+- [Manual of the ssx viewer](https://github.com/flatduckrecords/ssx/blob/9fb4b2d6940b971fd2b79758856b05339de4d720/README.md)
 
 ## Samples
 
@@ -59,7 +63,23 @@ None recorded yet.
 
 ## Technical specification
 
-256x192 with 16 colours. The picture is 24,576 bytes, two pixels per byte. The palette follows in 40 bytes. Then comes a list of colour changes, four bytes each, with the line, the colour number and the new colour. The byte `FF` ends it. From [RECOIL's `recoil.fu`, line 8956](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L8956).
+256x192 pixels with 16 colours.
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 24,576 | pixels: 128 bytes in a row, rows from top to bottom, two pixels in a byte, the left one in the high half |
+| 24,576 | 16 | palette A |
+| 24,592 | 4 | palette A, store: colours of mode 3, put aside while mode 4 is on |
+| 24,596 | 16 | palette B |
+| 24,612 | 4 | palette B, store |
+| 24,616 | 4 each | changes of colour |
+| then | 1 | `FF`, the end |
+
+The computer changes between palettes A and B, about three times a second by default, so that colours flash. Without flashing both are the same.
+
+A change has four bytes: row, colour number (0 to 15), new colour for palette A, new colour for palette B. The row is one less than the row in the picture where the new colour starts, counted from 0 at the top. So the first row can't have a change. There can be 127 at most.
+
+The colour byte is explained at [modes 1 to 3](../s/sam-coupe-screen-mode-1-3.md).
 
 ## Open questions and notes
 
@@ -70,3 +90,7 @@ None recorded yet.
 - Date: <https://en.wikipedia.org/wiki/SAM_Coup%C3%A9>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/SAM_Coup%C3%A9_Mode_4), CC0
 - [recoil: `recoil.fu` line 9018](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L9018)
+- [recoil: `recoil.fu` line 8956](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L8956)
+- [Writing a SAM Coupé SCREEN$ Converter in Python](https://www.martinfitzpatrick.com/writing-a-sam-coupe-screen-converter-in-python/)
+- [World of SAM: Screen Modes](https://www.worldofsam.org/products/screen-modes)
+- [Manual of the ssx viewer](https://github.com/flatduckrecords/ssx/blob/9fb4b2d6940b971fd2b79758856b05339de4d720/README.md)

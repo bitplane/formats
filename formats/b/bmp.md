@@ -102,6 +102,7 @@ BMP is widely supported by graphics software, including web browsers. Software l
 
 - Most of the format (but not the BITMAPFILEHEADER) is defined in the [Windows Metafile Specification](https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-wmf/4813e7fd-52d0-4f42-965f-228c8b7488d2) (as "DeviceIndependentBitmap")
 - Defined in the [RIFF specification](https://www.aelius.com/njh/wavemetatools/doc/riffmci.pdf) (as Device Independent Bitmap File Format)
+- [Bitmap Storage](https://learn.microsoft.com/en-us/windows/win32/gdi/bitmap-storage): Microsoft's overview of the file, with all bytes of a 32×32 picture of 16 colours as an example
 - [BITMAPFILEHEADER](https://docs.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-bitmapfileheader)
 - [BITMAPCOREHEADER](https://docs.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-bitmapcoreheader)
 - [BITMAPINFOHEADER](https://docs.microsoft.com/en-us/previous-versions/dd183376(v=vs.85))
@@ -318,3 +319,17 @@ None recorded yet.
 - [dexvert: `src/format/image/bmp.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/bmp.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 476
 - [Wikipedia: BMP file format](https://en.wikipedia.org/wiki/BMP_file_format)
+- [Windows Metafile Specification](https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-wmf/4813e7fd-52d0-4f42-965f-228c8b7488d2)
+- [RIFF specification](https://www.aelius.com/njh/wavemetatools/doc/riffmci.pdf)
+- [Bitmap Storage](https://learn.microsoft.com/en-us/windows/win32/gdi/bitmap-storage)
+- [BITMAPFILEHEADER](https://docs.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-bitmapfileheader)
+- [BITMAPCOREHEADER](https://docs.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-bitmapcoreheader)
+- [BITMAPINFOHEADER](https://docs.microsoft.com/en-us/previous-versions/dd183376(v=vs.85))
+- [BITMAPINFOHEADER (Windows CE 5.0)](https://docs.microsoft.com/en-us/previous-versions/windows/embedded/aa452885(v=msdn.10))
+- [BITMAPV4HEADER](https://docs.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-bitmapv4header)
+- [BITMAPV5HEADER](https://docs.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-bitmapv5header)
+- [Another site with format descriptions](http://www.digicamsoft.com/bmp/bmp.html)
+- [Microsoft Windows Bitmap File Format Summary](https://www.fileformat.info/format/bmp/egff.htm)
+- [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
+- [OS/2 Bitmap File Format Summary](https://www.fileformat.info/format/os2bmp/egff.htm)
+- [Bad Peggy: scans images for problems](http://coptr.digipres.org/Bad_Peggy)

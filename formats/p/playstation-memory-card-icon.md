@@ -53,6 +53,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Martin Korth, "Nocash PSX specifications"](https://problemkaputt.de/psx-spx.htm): the chapters "Memory Card Data Format", "Memory Card Images" and "Pocketstation File Header/Icons"
 - [ROM Properties: ps1_structs.h](https://github.com/GerbilSoft/rom-properties/blob/238f54b984ccf4128ee83c81f7a99be1a9b98a22/src/libromdata/Console/ps1_structs.h): the headers of single saves and of `.psv`
+- [The chapter "Memory Card Data Format"](https://problemkaputt.de/psxspx-memory-card-data-format.htm) of the same text on a page of its own: directory, list of broken sectors, first frame of a save
 
 ## Samples
 
@@ -70,7 +71,17 @@ None recorded yet.
 
 Numbers have the low byte first.
 
-A card has 16 blocks of 8,192 bytes, each of 64 frames of 128 bytes. Block 0 is the directory: frame 0 starts with `MC`, and the frames 1 to 15 describe the other blocks. A state of 51h at the start of such a frame marks the first block of a save.
+A card has 16 blocks of 8,192 bytes, each of 64 frames of 128 bytes. Block 0 is the directory: frame 0 starts with `MC`, and the frames 1 to 15 describe the other blocks. Frames 16 to 35 list broken frames, and 36 to 55 can hold their replacements.
+
+**Frame of the directory**
+
+| Offset | Size | Content |
+|---|---|---|
+| 00h | 4 | state: 51h first (or only) block of a save, 52h middle, 53h last; A0h free; A1h, A2h, A3h the same three when deleted |
+| 04h | 4 | size of the save in bytes, in its first block |
+| 08h | 2 | number of the next block, less 1, or FFFFh |
+| 0Ah | 21 | file name in ASCII, up to 20 characters, ending with 00h |
+| 7Fh | 1 | all 127 bytes before it combined with XOR |
 
 **First frame of a save**
 
@@ -101,3 +112,4 @@ Nocash calls the byte at 03h unclear: in some files it may be the number of the 
 - Date: <https://en.wikipedia.org/wiki/PlayStation_%28console%29>
 - [Martin Korth, "Nocash PSX specifications"](https://problemkaputt.de/psx-spx.htm)
 - [ROM Properties: ps1_structs.h](https://github.com/GerbilSoft/rom-properties/blob/238f54b984ccf4128ee83c81f7a99be1a9b98a22/src/libromdata/Console/ps1_structs.h)
+- [The chapter "Memory Card Data Format"](https://problemkaputt.de/psxspx-memory-card-data-format.htm)

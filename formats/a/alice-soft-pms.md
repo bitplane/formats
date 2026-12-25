@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "original software"]
 ---
 
 # Alice Soft PMS
@@ -55,6 +55,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [GARbro, `ImagePMS.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/AliceSoft/ImagePMS.cs)
 - [arc_unpacker, `pms_image_decoder.cc`](https://github.com/vn-tools/arc_unpacker/blob/215154430ec138e7228b138c57940538017520a0/src/dec/alice_soft/pms_image_decoder.cc)
 - [Crass, `System4.cpp`](https://github.com/shangjiaxuan/Crass-source/blob/4aff113b98fc39fb85f64501ab47c580df779a3d/cui/System4/System4.cpp): the header fields
+- [haniwa.technology: PMS with 256 colours](https://haniwa.technology/tech/pms8.html): header, and commented code for the packing
 
 ## Samples
 
@@ -111,8 +112,8 @@ The palette has 256 entries of 3 bytes: red, green, blue. The top row comes firs
 | `00` to `F7` | low byte of a pixel; the high byte follows |
 | `F8` | a pixel follows in 2 bytes |
 | `F9` n a, then n + 1 bytes | n + 1 pixels with common high bits. a gives the top 3 bits of red, the top 2 of green and the top 3 of blue; each byte adds the lower 2, 4 and 2 bits |
-| `FA` | copy one pixel from above and one to the right |
-| `FB` | copy one pixel from above and one to the left |
+| `FA` | copy the pixel in the row above that is one further to the right |
+| `FB` | copy the pixel in the row above that is one further to the left |
 | `FC` n p q | the pair of pixels p, q, n + 2 times |
 | `FD` n p | p, n + 3 times |
 | `FE` n | copy n + 2 pixels from two rows up |
@@ -135,3 +136,4 @@ The palette has 256 entries of 3 bytes: red, green, blue. The top row comes firs
 - [GARbro, `ImagePMS.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/AliceSoft/ImagePMS.cs)
 - [arc_unpacker, `pms_image_decoder.cc`](https://github.com/vn-tools/arc_unpacker/blob/215154430ec138e7228b138c57940538017520a0/src/dec/alice_soft/pms_image_decoder.cc)
 - [Crass, `System4.cpp`](https://github.com/shangjiaxuan/Crass-source/blob/4aff113b98fc39fb85f64501ab47c580df779a3d/cui/System4/System4.cpp)
+- [haniwa.technology: PMS with 256 colours](https://haniwa.technology/tech/pms8.html)

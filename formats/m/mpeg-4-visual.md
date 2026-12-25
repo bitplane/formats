@@ -52,14 +52,14 @@ A stream alone in a file holds start codes of the form 00 00 01 and one byte. Ty
 | Program | What it does |
 |---|---|
 | [FFmpeg](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/mpeg4videodec.c) (C) | reads and writes it; other shapes than rectangles are not decoded |
-| [NihAV](https://github.com/Pheo/nihav/blob/635e417065c8dee4e7cab8dc51ab597ae57f9345/nihav-mpeg/src/codecs/mpeg4asp_bitstream.rs) (Rust) | reads streams with whole frames; no half-pictures and no partitioned data |
+| [NihAV](https://github.com/Pheo/nihav/blob/635e417065c8dee4e7cab8dc51ab597ae57f9345/nihav-mpeg/src/codecs/mpeg4asp/bitstream.rs) (Rust) | reads streams with whole frames; no half-pictures and no partitioned data |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
 - [mpeg4videodec.c](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/mpeg4videodec.c) and [m4vdec.c](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/m4vdec.c) of FFmpeg
-- [mpeg4asp_bitstream.rs](https://github.com/Pheo/nihav/blob/635e417065c8dee4e7cab8dc51ab597ae57f9345/nihav-mpeg/src/codecs/mpeg4asp_bitstream.rs) of NihAV
+- [mpeg4asp_bitstream.rs](https://github.com/Pheo/nihav/blob/635e417065c8dee4e7cab8dc51ab597ae57f9345/nihav-mpeg/src/codecs/mpeg4asp/bitstream.rs) of NihAV
 
 The standard, ISO/IEC 14496-2, is sold. It was not opened for this page.
 
@@ -165,4 +165,4 @@ Programs leave their name here. FFmpeg looks for `DivX` with version and build n
 - Date: no source
 - [mpeg4videodec.c](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/mpeg4videodec.c)
 - [m4vdec.c](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/m4vdec.c)
-- [mpeg4asp_bitstream.rs](https://github.com/Pheo/nihav/blob/635e417065c8dee4e7cab8dc51ab597ae57f9345/nihav-mpeg/src/codecs/mpeg4asp_bitstream.rs)
+- [mpeg4asp_bitstream.rs](https://github.com/Pheo/nihav/blob/635e417065c8dee4e7cab8dc51ab597ae57f9345/nihav-mpeg/src/codecs/mpeg4asp/bitstream.rs)

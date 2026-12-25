@@ -46,12 +46,15 @@ From [RECOIL's `recoil.fu`, line 9024](https://github.com/pfusik/recoil/blob/c2c
 | Program | What it does |
 |---|---|
 | RECOIL | reads; no writing |
+| zx-image (PHP) | reads `.ssx`; no writing |
+| [ssx](https://github.com/flatduckrecords/ssx) (ZX Spectrum Next) | shows the two kinds of `.ssx` with 24,580 and 24,592 bytes; no writing |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-The layout comes from RECOIL.
+- [zx-image: ssx](https://github.com/moroz1999/zx-image/blob/0cc993f84272e0e79fb839ce004ce1cf86b07217/docs/formats/ssx.md): the five lengths of `.ssx` and the kind with one byte for a pixel
+- [Manual of the ssx viewer](https://github.com/flatduckrecords/ssx/blob/9fb4b2d6940b971fd2b79758856b05339de4d720/README.md)
 
 ## Samples
 
@@ -69,13 +72,28 @@ None recorded yet.
 
 ## Technical specification
 
-An `.lce` file is two [mode 4](../s/sam-coup-mode-4.md) files, one after the other; their lines alternate. An `.ssx` file has the picture first and then the palette, except the largest kind, which has no palette.
+An `.lce` file is two [mode 4](../s/sam-coup-mode-4.md) files, one after the other. Each has its own palettes, its own changes of colour and its own end byte. The first gives rows 0, 2, 4 and so on of the picture, the second rows 1, 3, 5.
+
+An `.ssx` file has the picture first and then one palette, without the list of changes. Colour bytes are explained at [modes 1 to 3](../s/sam-coupe-screen-mode-1-3.md).
+
+| Length | Pixels | Attributes | Palette |
+|---|---|---|---|
+| 6,928 | 0, in the row order of the [ZX Spectrum's screen](../s/scr-zx-spectrum.md) | 6,144, one for 8x8 pixels | 6,912, 16 colours |
+| 12,304 | 0, rows from top to bottom | 6,144, one for 8x1 pixels | 12,288, 16 colours |
+| 24,580 | 0, 128 bytes in a row, 2 bits for a pixel, leftmost pixel in the highest bits | none | 24,576, 4 colours |
+| 24,592 | 0, 128 bytes in a row, 4 bits for a pixel, left pixel in the high half | none | 24,576, 16 colours |
+| 98,304 | 0, 512 bytes in a row, one byte for a pixel | none | none: each byte is a colour byte, 0 to 127 |
+
+The mode 2 kind has no gap between pixels and attributes, unlike `.ss2`.
 
 ## Open questions and notes
 
-None recorded yet.
+- In the kind with 24,580 bytes RECOIL takes the two bits of a pixel as they are. In `.ss3` files it changes them round. zx-image changes them round in both.
+- The repository of zx-image has files for AI tools (`AGENTS.md`, `CLAUDE.md`).
 
 ## Sources
 
 - Date: no source
 - [recoil: `recoil.fu` line 9024](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L9024)
+- [zx-image: ssx](https://github.com/moroz1999/zx-image/blob/0cc993f84272e0e79fb839ce004ce1cf86b07217/docs/formats/ssx.md)
+- [Manual of the ssx viewer](https://github.com/flatduckrecords/ssx/blob/9fb4b2d6940b971fd2b79758856b05339de4d720/README.md)

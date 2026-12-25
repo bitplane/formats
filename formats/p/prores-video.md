@@ -48,14 +48,14 @@ None recorded.
 | Program | What it does |
 |---|---|
 | [FFmpeg](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/proresdec.c) (C) | reads and writes it |
-| [prores-go](https://github.com/theaaf/prores-go/blob/6fd015ca3fa1c015619dff8d5d14b0218210eb6a/src/frame.go) (Go) | reads it |
+| [prores-go](https://github.com/theaaf/prores-go/blob/6fd015ca3fa1c015619dff8d5d14b0218210eb6a/frame.go) (Go) | reads it |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
 - [proresdec.c](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/proresdec.c) of FFmpeg
-- [frame.go](https://github.com/theaaf/prores-go/blob/6fd015ca3fa1c015619dff8d5d14b0218210eb6a/src/frame.go), [picture.go](https://github.com/theaaf/prores-go/blob/6fd015ca3fa1c015619dff8d5d14b0218210eb6a/src/picture.go), [slice.go](https://github.com/theaaf/prores-go/blob/6fd015ca3fa1c015619dff8d5d14b0218210eb6a/src/slice.go) and [bitstream.go](https://github.com/theaaf/prores-go/blob/6fd015ca3fa1c015619dff8d5d14b0218210eb6a/src/bitstream.go) of prores-go
+- [frame.go](https://github.com/theaaf/prores-go/blob/6fd015ca3fa1c015619dff8d5d14b0218210eb6a/frame.go), [picture.go](https://github.com/theaaf/prores-go/blob/6fd015ca3fa1c015619dff8d5d14b0218210eb6a/picture.go), [slice.go](https://github.com/theaaf/prores-go/blob/6fd015ca3fa1c015619dff8d5d14b0218210eb6a/slice.go) and [bitstream.go](https://github.com/theaaf/prores-go/blob/6fd015ca3fa1c015619dff8d5d14b0218210eb6a/bitstream.go) of prores-go
 
 Apple's own description, SMPTE RDD 36, was not opened for this page.
 
@@ -135,7 +135,7 @@ The blocks of a macroblock stand in the order upper left, upper right, lower lef
 ## Sources
 
 - [proresdec.c](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/proresdec.c)
-- [frame.go](https://github.com/theaaf/prores-go/blob/6fd015ca3fa1c015619dff8d5d14b0218210eb6a/src/frame.go)
-- [picture.go](https://github.com/theaaf/prores-go/blob/6fd015ca3fa1c015619dff8d5d14b0218210eb6a/src/picture.go)
-- [slice.go](https://github.com/theaaf/prores-go/blob/6fd015ca3fa1c015619dff8d5d14b0218210eb6a/src/slice.go)
-- [bitstream.go](https://github.com/theaaf/prores-go/blob/6fd015ca3fa1c015619dff8d5d14b0218210eb6a/src/bitstream.go)
+- [frame.go](https://github.com/theaaf/prores-go/blob/6fd015ca3fa1c015619dff8d5d14b0218210eb6a/frame.go)
+- [picture.go](https://github.com/theaaf/prores-go/blob/6fd015ca3fa1c015619dff8d5d14b0218210eb6a/picture.go)
+- [slice.go](https://github.com/theaaf/prores-go/blob/6fd015ca3fa1c015619dff8d5d14b0218210eb6a/slice.go)
+- [bitstream.go](https://github.com/theaaf/prores-go/blob/6fd015ca3fa1c015619dff8d5d14b0218210eb6a/bitstream.go)

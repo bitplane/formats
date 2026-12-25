@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "original software"]
 ---
 
 # Alice Soft VSP
@@ -51,6 +51,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [xsystem35-sdl2, `vsp.c`](https://github.com/kichikuou/xsystem35-sdl2/blob/0656592803a474417142222df895ee4c093d9685/src/vsp.c)
 - [System 3 for Windows](http://takeda-toshiya.my.coocan.jp/alice/), in Japanese: the page of the rebuilt engine that system3-sdl2 comes from, with its source. It names the PC-98 and Windows versions of the games.
 - [arc_unpacker, `vsp_image_decoder.cc`](https://github.com/vn-tools/arc_unpacker/blob/215154430ec138e7228b138c57940538017520a0/src/dec/alice_soft/vsp_image_decoder.cc)
+- [haniwa.technology: VSP](https://haniwa.technology/tech/vsp.html): header, and commented code from xsystem35 for the packing
 
 ## Samples
 
@@ -86,13 +87,13 @@ The picture is stored in columns 8 pixels wide, from left to right. In a column 
 
 | Byte | Meaning |
 |---|---|
-| `00` n | copy n + 1 bytes from the same place in the column before |
+| `00` n | copy n + 1 bytes from the same plane and rows of the column before |
 | `01` n a | a, n + 1 times |
 | `02` n a b | the pair a, b, n + 1 times |
 | `03` n | copy n + 1 bytes from plane 0 of this column |
 | `04` n | the same from plane 1 |
 | `05` n | the same from plane 2 |
-| `06` | the next copy from a plane has all its bits turned round |
+| `06` | the next copy from a plane (`03` to `05`) is inverted: each 0 bit becomes 1 and each 1 becomes 0 |
 | `07` a | the byte a |
 | `08` to `FF` | the byte itself |
 
@@ -110,3 +111,4 @@ The picture is stored in columns 8 pixels wide, from left to right. In a column 
 - [xsystem35-sdl2, `vsp.c`](https://github.com/kichikuou/xsystem35-sdl2/blob/0656592803a474417142222df895ee4c093d9685/src/vsp.c)
 - [System 3 for Windows](http://takeda-toshiya.my.coocan.jp/alice/)
 - [arc_unpacker, `vsp_image_decoder.cc`](https://github.com/vn-tools/arc_unpacker/blob/215154430ec138e7228b138c57940538017520a0/src/dec/alice_soft/vsp_image_decoder.cc)
+- [haniwa.technology: VSP](https://haniwa.technology/tech/vsp.html)

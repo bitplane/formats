@@ -50,7 +50,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [Design of the Utah RLE format](http://www.martinreddy.net/gfx/2d/RLE.txt), Spencer W. Thomas: the specification, without its figures. There is [another copy](https://paulbourke.net/dataformats/urt/index.html)
+- [Design of the Utah RLE format](http://www.martinreddy.net/gfx/2d/RLE.txt), Spencer W. Thomas: the specification, without its figures. There are other copies [by Paul Bourke](https://paulbourke.net/dataformats/urt/index.html) and [on trap.mtview.ca.us](https://trap.mtview.ca.us/~tom/tech/file-formats/Utah-Rasterfile.html)
+- [The same paper as PDF](https://sarnold.github.io/urt/docs/rle.pdf), with its figures of the header and the steps
 - [rle(5)](https://www2.cs.utah.edu/gdc/projects/urt/help/man5/RLE.html), University of Utah: a short description of the bytes
 - [Utah Raster Toolkit](https://www2.cs.utah.edu/gdc/projects/urt/), University of Utah
 - [Utah RLE](https://www.fileformat.info/format/utah/egff.htm), Encyclopedia of Graphics File Formats
@@ -70,7 +71,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Technical specification
 
-Numbers are little-endian. The header has 15 bytes:
+Numbers are little-endian. There can be up to 255 colour channels, though mostly there are three: red, green and blue. The header has 15 bytes:
 
 | Byte | Size | Meaning |
 |---|---|---|
@@ -112,3 +113,6 @@ None recorded yet.
 - <http://www.martinreddy.net/gfx/2d/RLE.txt>
 - <https://www2.cs.utah.edu/gdc/projects/urt/help/man5/RLE.html>
 - [Pillow: third-party plugins](https://pillow.readthedocs.io/en/stable/handbook/third-party-plugins.html)
+- [Design of the Utah RLE format, copy by Paul Bourke](https://paulbourke.net/dataformats/urt/index.html)
+- [Design of the Utah RLE format, copy on trap.mtview.ca.us](https://trap.mtview.ca.us/~tom/tech/file-formats/Utah-Rasterfile.html)
+- [Design of the Utah RLE format, PDF](https://sarnold.github.io/urt/docs/rle.pdf)

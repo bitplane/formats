@@ -51,7 +51,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Autodesk Animator Pro file formats](http://www.textfiles.com/programming/FORMATS/autodesk.txt), Autodesk's own description
-- [The Flic File Format](https://en.wikipedia.org/wiki/FLIC_(file_format)#References), Jim Kent, Dr. Dobb's Journal, March 1993 (linked from Wikipedia)
+- [The Flic File Format](https://jacobfilipp.com/DrDobbs/articles/DDJ/1993/9303/9303a/9303a.htm), Jim Kent, Dr. Dobb's Journal, March 1993: by the author of Animator, with a reader in C
+- [FLI files](https://steve.hollasch.net/cgindex/formats/fli.html), Mike Haaland: only the older FLI, with its five kinds of pieces
 
 - [The FLIC file format](https://www.compuphase.com/flic.htm), CompuPhase: all chunks, with the additions of other programs
 - FFmpeg: [`flicvideo.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/flicvideo.c) and [`flic.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/flic.c): a reader
@@ -201,3 +202,5 @@ A piece of type 3 has 64 bytes. After size and type come x and y of the origin o
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 56
 - [Autodesk Animator Pro file formats](http://www.textfiles.com/programming/FORMATS/autodesk.txt)
 - [Wikipedia: FLIC (file format)](https://en.wikipedia.org/wiki/FLIC_%28file_format%29)
+- [The Flic File Format](https://jacobfilipp.com/DrDobbs/articles/DDJ/1993/9303/9303a/9303a.htm)
+- [FLI files](https://steve.hollasch.net/cgindex/formats/fli.html)

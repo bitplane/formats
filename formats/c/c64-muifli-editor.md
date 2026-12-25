@@ -58,7 +58,14 @@ None recorded yet.
 
 ## Technical specification
 
-From RECOIL's source. The first picture is stored as in a MUFLI file. The second is in two pieces, at 32,770 and 22,018. Both show 296 × 200 pixels.
+The file starts with an address of two bytes. The first picture is stored as in a [MUFLI file](../c/c64-mufli-editor.md), from offset 0. The second has the same layout but lies in two pieces:
+
+| Offset | Size | Part of the second picture |
+|---|---|---|
+| 22,018 (`0x5602`) | 10,496 | its bytes 11,264 to 21,759, counted without the address |
+| 32,770 (`0x8002`) | 11,264 | its bytes 0 to 11,263 |
+
+Both show 296 × 200 pixels. The computer shows them in turn, and RECOIL gives the mean of both colours for each pixel.
 
 ## Open questions and notes
 

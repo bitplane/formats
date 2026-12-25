@@ -37,6 +37,7 @@ Only `bimc0002` is described in the sources read.
 | Program | What it does |
 |---|---|
 | wuimg | reads; no writing |
+| [Signum! Document Toolbox](https://github.com/Xiphoseer/sdo-tool/tree/47826eb3ee9c99182f249431654131b37d0988c5) (Rust) | reads the pictures and turns whole documents into PDF |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -49,6 +50,7 @@ Not all of these have been checked against the table above.
 ## Documentation
 
 - [The Signum! image format (IMC)](https://github.com/Xiphoseer/sdo-tool/blob/47826eb3ee9c99182f249431654131b37d0988c5/docs/formats/bimc.md), worked out by the sdo-tool project
+- [The same text on the project's site](https://sdo.dseiler.eu/formats/bimc)
 
 ## Samples
 
@@ -99,3 +101,4 @@ None recorded yet.
 - Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Signum!_Compressed_Image_(IMC)), CC0
 - [wuimg: `src/lib/signum.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/signum.c)
+- [The Signum! image format (IMC)](https://github.com/Xiphoseer/sdo-tool/blob/47826eb3ee9c99182f249431654131b37d0988c5/docs/formats/bimc.md), also [on the project's site](https://sdo.dseiler.eu/formats/bimc)

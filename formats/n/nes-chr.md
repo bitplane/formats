@@ -45,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [PPU pattern tables](https://www.nesdev.org/wiki/PPU_pattern_tables), NESdev Wiki
 - [CHR ROM and CHR RAM](https://www.nesdev.org/wiki/CHR_ROM_vs._CHR_RAM), NESdev Wiki: where games keep their tiles
+- [Kaitai Struct: iNES](https://formats.kaitai.io/ines/): the file of a whole game (`.nes`), from which most tiles are taken
 
 ## Samples
 
@@ -64,6 +65,8 @@ A tile is 8×8 pixels with 4 colours and takes 16 bytes. The first 8 bytes hold 
 
 The file has no palette. The console picks the colours when it draws, and the value 0 is the background or see-through.
 
+**In a `.nes` file.** This holds a whole game and starts with `NES` and 1Ah. Byte 4 is the size of the program in units of 16 KB, and byte 5 the size of the tiles in units of 8 KB. If byte 5 is 0, the game puts its tiles together while it runs, and the file has no such part. The header has 16 bytes. If bit 2 of byte 6 is set, 512 bytes of extra code follow it. Then come the program and after it the tiles.
+
 ## Open questions and notes
 
 None recorded yet.
@@ -75,3 +78,4 @@ None recorded yet.
 - <https://www.nesdev.org/wiki/PPU_pattern_tables>
 - <https://www.nesdev.org/wiki/CHR_ROM_vs._CHR_RAM>
 - <https://www.nesdev.org/wiki/INES>
+- [Kaitai Struct: iNES](https://formats.kaitai.io/ines/)

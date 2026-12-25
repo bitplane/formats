@@ -45,6 +45,7 @@ CLUT2 files (`.cl2`) have the same structure with a palette and no picture.
 | Program | What it does |
 |---|---|
 | ImageMagick | reads |
+| [ps2-tim2-tool](https://github.com/PS2HomeDeveloper/ps2-tim2-tool/tree/eb6261e478d6bcf441dbf2d2b74e7e150df44d62) (C and Python) | converts pictures to TIM2 and back, with 4, 8, 16, 24 or 32 bits, both storage modes of the palette and smaller copies for direct colours |
 | wuimg | decodes the picture |
 | gameextractor | separate converter |
 | GARbro | separate converter |
@@ -138,3 +139,7 @@ None recorded yet.
 - [wuimg: `src/lib/tim2.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/tim2.c)
 - Date, layout and maker: [TIM2 specification, version 4](https://github.com/GirianSeed/tim2/blob/47ee95bfe12131df21dfb9830eec0a4a436a7350/webtech/tim2v4b_e/tim2.txt), read 2026-12-23
 - [GirianSeed's archive of web technology's files](https://github.com/GirianSeed/tim2)
+- [CLUT2 format specification, version 4](https://github.com/GirianSeed/tim2/blob/47ee95bfe12131df21dfb9830eec0a4a436a7350/webtech/tim2v4b_e/clut2.txt)
+- [The maker's sample programs in C](https://github.com/GirianSeed/tim2/tree/47ee95bfe12131df21dfb9830eec0a4a436a7350/webtech/tim2sample_e)
+- [Sony's changed version of that code](https://github.com/GirianSeed/tim2/tree/47ee95bfe12131df21dfb9830eec0a4a436a7350/sample)
+- [PlayStation 2 GS User's Manual](https://github.com/DarrenRainey/PS2-Programming-Docs/blob/b13fb347ceebd3f71a0ce978adb15b60c64ed6ec/GS_Users_Manual.pdf)

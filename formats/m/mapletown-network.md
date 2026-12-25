@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["ml1", "mx1", "nl3"]
 mime_types: []
 platforms: ["NEC PC-98"]
-developers: []
+developers: ["NOZOMU"]
 first_released: "~1991"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -48,12 +48,14 @@ Names other tools give it: `Mapletown Network bitmap`.
 |---|---|
 | [HTML5 ML1 viewer](https://emk.name/2015/04/ml1.html) (web page, in Japanese) | shows ML1, MX1 and NL3; its bookmark version also NL1, SHINOBU LOADER and NL2 |
 | RECOIL | decodes ML1, MX1 and NL3 |
+| [PictureFan](https://iooiau.net/picturefan/help/formats.html) (Windows, in Japanese) | reads ML1 and NL3; doesn't write them |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
 - [HTML5 ML1 viewer](https://emk.name/2015/04/ml1.html): has technical notes, in Japanese
+- [PictureFan's list of formats](https://iooiau.net/picturefan/help/formats.html): names the author of ML1 and NL3, with the sizes and colours it reads, in Japanese
 
 ## Samples
 
@@ -101,7 +103,9 @@ Pixels between two changes take the colour of the pixel before them. Where a cha
 
 ## Open questions and notes
 
-None recorded yet.
+- PictureFan's help names NOZOMU as the author of ML1 and NL3. It calls NL3 "NLOADER3", version 1.2.
+- An older kind of NL3 can have the byte 7F in its data. PictureFan doesn't read it, says its help. RECOIL's reader takes the characters 20 to 7E and A0 to DF, and FD and FE, so it stops at a 7F too.
+- PictureFan reads ML1 only with 160×100 pixels. RECOIL's reader takes the size from the header.
 
 ## Sources
 
@@ -110,3 +114,4 @@ None recorded yet.
 - [recoil: `recoil.fu` line 9733](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L9733)
 - <https://emk.name/2015/04/ml1.html>
 - [TrID definitions](https://mark0.net/soft-trid-deflist.html)
+- [PictureFan's list of formats](https://iooiau.net/picturefan/help/formats.html)

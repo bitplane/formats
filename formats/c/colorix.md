@@ -57,7 +57,7 @@ Many filename extensions have been reported or observed. Most are listed below. 
 
 New (VGA Paint) format: Files begin with ASCII characters "`RIX3`".
 
-Note that the VGA Paint distribution includes other files, in other formats, that also begin with "`RIX`", but have a different fourth byte.
+Note that the VGA Paint distribution includes other files, in other formats, that also begin with "`RIX`", but have a different fourth byte. One of them, `RIX7`, is a slide show by rix-magic.
 
 Uncompressed old format: There's no robust way to identify the format, though you could check the file size (exactly 112016 bytes for SCR format), and validate the palette.
 
@@ -97,6 +97,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Picture format docs (of a number of formats including this one)](http://www.textfiles.com/programming/FORMATS/pix_fmt.txt)
 - [Fallout 2 RIX File Format](http://falloutmods.wikia.com/wiki/RIX_File_Format)
 - [ColoRIX compressed image format](https://entropymine.wordpress.com/2023/04/12/colorix-compressed-image-format/)
+- [rix-magic](https://github.com/eloj/rix-magic/blob/6e6cea18a13247064d1b8b9748346f2ff8171e89/rix.magic), Eddy Jansson: rules for the program `file`, with the meaning of each bit in the header
 
 ### More links
 
@@ -147,6 +148,18 @@ From deark's source. Numbers have 2 bytes, low byte first.
 
 If there is an extra block, it stands between the header and the palette, with its length in 2 bytes. The colours of the palette go from 0 to 63. The low 4 bits of the byte for the pixels are 0 for 256 colours, one byte each, and 4 for 16 colours. Those have four planes in each row, the lowest bit first, and the width is filled up to a multiple of 8.
 
+By rix-magic, a set bit 7 in the byte for the palette means that there is one, with 2 to the power of (low 3 bits + 1) colours. Without it the pixels hold their colours directly, and the low 7 bits are the bits of a pixel. All values of the low 4 bits of the byte for the pixels are:
+
+| Value | Order |
+|---|---|
+| 0 | one pixel after the other |
+| 1 | planes in the order 0, 2, 1, 3 |
+| 2 | planes |
+| 3 | text |
+| 4 | planes within each row |
+
+The author of rix-magic has not seen programs that write 1 or 3, direct colours, an extra block or encryption.
+
 The old kind is 640 × 350. Its palette has the numbers of 16 EGA colours, from 0 to 63. The four planes stand one after another, in the order 0, 2, 1, 3, and in a packed file each plane is one piece.
 
 ## Open questions and notes
@@ -160,3 +173,10 @@ None recorded yet.
 - [deark: `modules/colorix.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/colorix.c)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 93
 - [dexvert: `src/format/image/rix.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/rix.js)
+- [RIX File Format Summary](https://www.fileformat.info/format/rix/egff.htm)
+- [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
+- [Picture format docs (of a number of formats including this one)](http://www.textfiles.com/programming/FORMATS/pix_fmt.txt)
+- [Fallout 2 RIX File Format](http://falloutmods.wikia.com/wiki/RIX_File_Format)
+- [ColoRIX compressed image format](https://entropymine.wordpress.com/2023/04/12/colorix-compressed-image-format/)
+- [rix-magic](https://github.com/eloj/rix-magic/blob/6e6cea18a13247064d1b8b9748346f2ff8171e89/rix.magic)
+- [EGA Paint ad in PC Magazine, Mar 10, 1987, p. 287](https://books.google.com/books?id=Y01EX9nPrTwC&lpg=PA3&pg=PA287#v=onepage&q&f=false)

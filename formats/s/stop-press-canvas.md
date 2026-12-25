@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "open tool"
 status: researched
 needs: ["date", "original software", "samples"]
 ---
@@ -34,21 +34,26 @@ Only one version is known.
 
 ## What opens it
 
-- SPC2BMP by John Elliott, for CP/M and DOS: turns the files into BMP. It is in [SP2BMSEA.COM](https://www.seasip.info/Cpm/software/sp2bmsea.com).
+| Program | What it does |
+|---|---|
+| SPC2BMP by John Elliott, for CP/M and DOS | turns the files into BMP; it is in [SP2BMSEA.COM](https://www.seasip.info/Cpm/software/sp2bmsea.com), and the ArchiveTeam wiki quotes its source |
+| [MakeSPC](https://github.com/OliWright/MakeSPC), a Python script | writes only: turns a picture of any size into an SPC file |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- [MakeSPC](https://github.com/OliWright/MakeSPC): a Python script that writes the files
+- [ArchiveTeam wiki, Stop Press Canvas](http://fileformats.archiveteam.org/wiki/Stop_Press_Canvas): size and order of the bytes, quoted from SPC2BMP's source of August 1996
+- [`makespc.py`](https://github.com/OliWright/MakeSPC/blob/ddcc5b60de3bdb244b25da0d1a459b4b071ab278/makespc.py): writes the 23,040 bytes in their order
+- [Video memory of the PCW](https://github.com/Zigazou/amstrad-pcw-technical-info/blob/f92262676b32ce6bcf66fd029b4cc2e7f2948121/video-memory/README.md): how the computer keeps its screen, which is the same order
 
 ## Samples
 
-None recorded yet.
+- The source of the [Z80 programs of the Joyce emulator](https://www.seasip.info/Unix/Joyce/joyce-z80-2.1.10.tar.gz) has a file `joyce.spc`, says the ArchiveTeam wiki. It wasn't opened.
 
 ## Original software
 
-- MakeSPC; not stated; source code
-- No copy was found on archive.org
-- The program listed here is a writer by a third party
+- Stop Press, the page layout program these pictures belong to. One search on archive.org found no copy.
 
 ## Related formats
 
@@ -56,33 +61,20 @@ None known.
 
 ## Technical specification
 
-What the ArchiveTeam wiki says:
+There is no header. The file is a copy of the PCW's screen memory: 720 × 256 pixels, 1 bit each, 23,040 bytes, not packed. The pixels are about twice as high as they are wide.
 
-### Format description
+The picture is stored in 32 bands of 720 bytes, from top to bottom. A band is 8 rows high. It holds 90 cells from left to right, and a cell is 8 bytes: one for each row, from top to bottom, 8 pixels wide. So byte 0 is the left end of the first row, byte 1 is below it, and byte 8 is to the right of byte 0.
 
-From [John Elliott](https://fileformats.archiveteam.org/wiki/User:John_e)'s SPC2BMP source code (August 1996):
-
-SPC format:
-
-SPC describes a black-and-white picture, 720 pixels across by 256 down. The aspect ratio is similar to the 640x200 CGA mode.  The file is stored as 32 blocks of 720 bytes.
-
-Within each block, eight lines are stored, interleaved. The top line is in bytes 0,8,16,...; the second in bytes 1,9,17,... and so on.
-
-SPC files work from top to bottom and left to right.
-
-(This is essentially the [in-memory format of the PCW screen](https://github.com/Zigazou/amstrad-pcw-technical-info/blob/f92262676b32ce6bcf66fd029b4cc2e7f2948121/video-memory/README.md).)
-
-### Examples
-
-- [joyce-z80-2.1.10.tar.gz](https://www.seasip.info/Unix/Joyce/joyce-z80-2.1.10.tar.gz) - the source code for the Z80 utilities for the Joyce PCW emulator - includes "joyce.spc".
+The highest bit of a byte is the pixel on the left. A bit that is 1 is a lit (white) pixel: MakeSPC sets it for every pixel that isn't black.
 
 ## Open questions and notes
 
-- the header is documented by that source
-- writer source (MakeSPC) exists, so the layout can be read from it
+- The files have no mark of their own, so only the size and the ending tell what they are.
 
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/Stop_Press_Canvas>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Stop_Press_Canvas), CC0
 - <https://github.com/OliWright/MakeSPC>
+- [`makespc.py`](https://github.com/OliWright/MakeSPC/blob/ddcc5b60de3bdb244b25da0d1a459b4b071ab278/makespc.py)
+- [Video memory of the PCW](https://github.com/Zigazou/amstrad-pcw-technical-info/blob/f92262676b32ce6bcf66fd029b4cc2e7f2948121/video-memory/README.md)

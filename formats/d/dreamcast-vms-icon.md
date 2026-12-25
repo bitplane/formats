@@ -45,6 +45,8 @@ There is no signature. In a data file the word at 46h is a checksum (CRC-16) ove
 | [ROM Properties Page shell extension](https://github.com/GerbilSoft/rom-properties/blob/238f54b984ccf4128ee83c81f7a99be1a9b98a22/src/libromdata/Console/DreamcastSave.cpp) | shows icons and the eyecatch of `.vms`, `.vmi` and `.dci` files |
 | [retro-image](https://github.com/emoon/retro-image/blob/b6fa515f35c55508a1593f64953b8b8807c6d462/crates/retro-image/src/platform/vmu.rs) | reads the icons of `.vms` files and of `ICONDATA_VMS`, not the eyecatch |
 
+| [dcvmu-tool](https://github.com/bucanero/dcvmu-tool/tree/fa9bf6d37ef8ebc25c25e4b3968df8428b94ac41) (C) | writes the icons and the eyecatch as PNG and a moving icon as GIF; takes both icons out of `ICONDATA_VMS`; reads `.vms`, `.vmi` and `.dci` |
+
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
@@ -96,7 +98,7 @@ The eyecatch follows the last icon and has 72 by 56 pixels:
 | 2 | 256 colours (512 bytes), then 4,032 bytes, one for each pixel |
 | 3 | 16 colours (32 bytes), then 2,016 bytes, two pixels in each |
 
-The checksum starts at 0 and works with the polynomial 1021h, highest bit first, over header, icons, eyecatch and data, with the checksum's own two bytes taken as 0.
+The checksum starts at 0 and works with the polynomial 1021h, highest bit first, over header, icons, eyecatch and data, with the checksum's own two bytes taken as 0. By the README of dcvmu-tool, some games never fill it in and leave 0000.
 
 **ICONDATA_VMS.** 16 bytes of text; at 10h the offset of the black and white icon; at 14h the offset of the colour icon, or 0. The first has 32 by 32 pixels of 1 bit (128 bytes, a set bit is black). The second is a palette of 32 bytes and 512 bytes of pixels, both as above. If it starts at 60h, the file also works as a normal save with one icon.
 

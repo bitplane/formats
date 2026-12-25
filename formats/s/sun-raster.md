@@ -84,7 +84,7 @@ Not all of these have been checked against the table above.
 ### More links
 
 - [Sun Raster File Format Summary](https://www.fileformat.info/format/sunraster/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
-- [MultimediaWiki article](http://wiki.multimedia.cx/index.php?title=Sun_rasterfile)
+- [MultimediaWiki article](https://wiki.multimedia.cx/index.php/Sun_rasterfile): the header and the packing; it also names a depth of 4 bits with a palette
 - [Sun Raster](https://en.wikipedia.org/wiki/Sun_Raster)
 
 ## Samples
@@ -102,11 +102,11 @@ None recorded yet.
 
 ## Technical specification
 
-High byte first. The header has eight 32-bit numbers: signature, width, height, bits per pixel, length of the data, type, kind of palette and length of the palette. Pixels have 1, 8, 24 or 32 bits. Lines are filled up to a multiple of 16 bits. 24-bit colours are stored blue first, except in type 3. The palette has all reds, then all greens, then all blues.
+High byte first. The header has eight 32-bit numbers: signature, width, height, bits per pixel, length of the data, type, kind of palette and length of the palette. Pixels have 1, 8, 24 or 32 bits; the MultimediaWiki also names 4 bits with a palette. Lines are filled up to a multiple of 16 bits. 24-bit colours are stored blue first, except in type 3. The palette has all reds, then all greens, then all blues.
 
 In packed files, a byte of 80 (hex) starts a run: the next byte is the count - 1 and the one after it the value. `80 00` is only 2 bytes long and stands for a single byte of 80. All other bytes stand for themselves. Runs can go on from one row into the next.
 
-The top row comes first, and the highest bit of a byte is on the left. In pixels of 32 bits an unused byte comes first, then the colours. The first palette kind is 0 for none and 1 for red, green, blue. Without a palette, 8-bit pictures are grey, and in pictures of 1 bit a 1 is black for [deark](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/sunras.c) and [Pillow](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/SunImagePlugin.py); the Encyclopedia of Graphics File Formats says the opposite.
+The top row comes first, and the highest bit of a byte is on the left. In pixels of 32 bits an unused byte comes first, then the colours. The kind of palette is 0 for none and 1 for red, green, blue. Without a palette, 8-bit pictures are grey, and in pictures of 1 bit a 1 is black for [deark](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/sunras.c) and [Pillow](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/SunImagePlugin.py); the Encyclopedia of Graphics File Formats says the opposite.
 
 What the ArchiveTeam wiki says:
 
@@ -128,3 +128,6 @@ None recorded yet.
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 432
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 742
 - <https://www.fileformat.info/format/sunraster/egff.htm>
+- [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
+- [MultimediaWiki article](https://wiki.multimedia.cx/index.php/Sun_rasterfile)
+- [Sun Raster](https://en.wikipedia.org/wiki/Sun_Raster)
