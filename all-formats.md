@@ -1709,6 +1709,7 @@
 | 1996 | [InterPainter](formats/i/interpainter.md) | inp ins ing | raster | open tool |
 | 1996 | [Kai's Power Goo](formats/k/kai-s-power-goo.md) | goo | raster, animation | closed program only |
 | 1996 | [Kodak DC25 (K25)](formats/k/kodak-dc25.md) | k25 | camera raw | library |
+| ~1996 | [KOMPAS drawing](formats/k/kompas-drawing.md) | cdw frw | vector | closed program only |
 | 1996 | [LBX graphics and fonts (Master of Orion II)](formats/m/master-of-orion-2-lbx.md) | lbx | animation, game graphics, sprite or bitmap font, catalogue or container | open tool |
 | <=1996 | [Lightning Strike](formats/l/lightning-strike.md) | cod | raster | closed program only |
 | ~1996 | [Little Draw](formats/l/little-draw.md) | ldw | raster | nothing found |
@@ -1878,7 +1879,6 @@
 | <=1997 | [Ken Silverman's voxel formats (VOX, KVX, KV6)](formats/s/slab6-voxel-formats.md) | vox kvx kv6 | 3D model or scene | open tool |
 | <=1997 | [KKnD BLIT picture](formats/k/kknd-blit.md) | blit | raster, game graphics, sprite or bitmap font | open tool |
 | <=1997 | [KKnD map (MAPD)](formats/k/kknd-mapd.md) | mapd | game graphics, sprite or bitmap font, raster | open tool |
-| ~1997 | [KOMPAS drawing](formats/k/kompas-drawing.md) | cdw frw | vector | closed program only |
 | <=1997 | [LMF film (PowerSlave)](formats/p/powerslave-lmf.md) | mov | animation | open tool |
 | <=1997 | [LuraWave](formats/l/lurawave.md) | lwf | raster | closed program only |
 | ~1997 | [Mappy tile map (FMP)](formats/m/mappy-fmp.md) | fmp | game graphics, sprite or bitmap font | open tool |
