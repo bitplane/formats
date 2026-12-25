@@ -904,7 +904,7 @@
 | <=1991 | [Plane Minimizing Bitmap (PMBC)](formats/p/plane-minimizing-bitmap.md) | pmbc | raster | library |
 | 1991 | [Portable Compiled Format (PCF)](formats/p/portable-compiled-format.md) | pcf | game graphics, sprite or bitmap font | open tool |
 | 1991 | [POV-Ray scene](formats/p/pov-ray-scene.md) | pov inc | 3D model or scene | open tool |
-| <=1991 | [PrintCADD 3-D drawing](formats/p/printcadd-3-d.md) | gvf srf lyr fnt | 3D model or scene, vector | closed program only |
+| <=1991 | [PrintCADD 3-D drawing](formats/p/printcadd-3-d.md) | gvf srf lyr fnt pfl | 3D model or scene, vector | closed program only |
 | <=1991 | [ProGraphx Toolbox tiles](formats/p/prographx-toolbox-tiles.md) | gfx mni da1 da2 da3 dn1 dn2 dn3 | raster, game graphics, sprite or bitmap font | open tool |
 | 1991 | [ProShape](formats/p/proshape.md) | psp | vector | nothing found |
 | ~1991 | [Psion PIC](formats/p/psion-pic.md) | pic | raster | open tool |
