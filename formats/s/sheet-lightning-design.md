@@ -99,7 +99,9 @@ Checked on 40 files of version 3.6 with known contents and on the maker's 94, al
 | 1 | number of things on the sheet |
 | 20 for each | the things on the sheet |
 
-State 1 is a construction line, not a piece of metal. 2 is an outline and 4 is cut or worked out; that difference can be ignored. 3 is in the maker's files only, and its meaning isn't known.
+State 1 is a piece shown only as a construction line. 2 is an outline. 4 means that the cut or the pattern had been worked out when the file was saved. 3 is in the maker's files only, and its meaning isn't known.
+
+Don't use 2 and 4 to decide whether to show a cut. The program itself ignores the difference: it opens a design with 4 as whole pieces, and saves it again with 2.
 
 ### A piece
 
@@ -217,7 +219,7 @@ This gives the points of twelve exported pieces to the last digit of the DXF.
 
 ### Cuts at the joints
 
-Neither the cut nor the hole is in the file. The program shows the pieces running through each other until it's told to cut.
+Neither the cut nor the hole is in the file. After opening, the program shows whole pieces that run through each other, until it's told to cut. That they are cut follows from the joint, not from the state.
 
 - **End to end:** each ruling ends where it meets the surface of the other piece
 - **End on a side:** each ruling of the branch ends where it meets the surface of the main piece, on the near side. The main piece gets a hole along the same curve
@@ -257,6 +259,7 @@ There are no formulas. When a size is changed, the group is saved with new diame
 
 ## Open questions and notes
 
+- Whether a construction line that is joined to a piece still cuts it
 - The colours, the second of the three flags and state 3
 - The radius in versions 1.1 and 1.2. Only two pieces have it, so whether it's a plain length is a guess
 - Crossing pieces, joint kind 2
