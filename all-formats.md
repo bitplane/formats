@@ -1,6 +1,6 @@
 # All formats
 
-5286 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+5287 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -3963,6 +3963,7 @@
 |  | [CVT texture (Chase: Cold Case Investigations)](formats/c/chase-cold-case-cvt.md) | cvt | texture | open tool |
 |  | [CXF (Italian land register map)](formats/c/cxf-italian-cadastral.md) | cxf ctf | vector, scientific or geospatial | open tool |
 |  | [CyberBoard tile library](formats/c/cyberboard-tile-library.md) | gtl | raster, game graphics, sprite or bitmap font | open tool |
+|  | [CYCAS drawing](formats/c/cycas-drawing.md) |  | vector, 3D model or scene | closed program only |
 |  | [CytoVision images](formats/c/cytovision.md) |  | raster, scientific or geospatial | nothing found |
 |  | [D.O. GGS and GGA pictures](formats/d/d-o-ggs.md) | ggs gga | raster | open tool |
 |  | [D.O. TAN animation](formats/d/d-o-tan.md) | tan | animation, raster | open tool |
@@ -6367,6 +6368,7 @@
 - CWP: see [Crowd CWP picture](formats/c/crowd-cwp.md)
 - CXDLP version 4: see [Creality CXDLPv4 sliced model](formats/c/creality-cxdlpv4.md)
 - CXSW3D: see [Creality CXDLP sliced model](formats/c/creality-cxdlp.md)
+- CYCAS symbol: see [CYCAS drawing](formats/c/cycas-drawing.md)
 - CZ0: see [LucaSystem CZ picture](formats/p/prototype-cz.md)
 - CZ1: see [LucaSystem CZ picture](formats/p/prototype-cz.md)
 - CZ10: see [Leaf CZ10 picture](formats/l/leaf-cz10.md)
