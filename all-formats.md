@@ -1017,7 +1017,7 @@
 | <=1992 | [Lure of the Temptress graphics](formats/l/lure-of-the-temptress-graphics.md) | vga ega | raster, animation, game graphics, sprite or bitmap font | open tool |
 | <=1992 | [MADE engine graphics](formats/m/made-engine-graphics.md) | dat prj | raster, animation, game graphics, sprite or bitmap font | open tool |
 | <=1992 | [MADS engine graphics (MADSPACK)](formats/m/mads-engine-graphics.md) | ss ff tt mm art pik hag | raster, game graphics, sprite or bitmap font | open tool |
-| ~1992 | [MaxonCAD (Amiga)](formats/m/maxoncad.md) | mc2 mcdraw mca | vector | nothing found |
+| ~1992 | [MaxonCAD (Amiga)](formats/m/maxoncad.md) | mc2 mcdraw mca | vector | closed program only |
 | <=1992 | [MDA](formats/m/mda.md) | mda mdp | raster | library |
 | 1992 | [MDraw (S. Mike Dierken)](formats/m/mdraw.md) | mmf | vector | nothing found |
 | ~1992 | [MegaCAD drawing](formats/m/megacad-drawing.md) | prt pr mac | vector | nothing found |
