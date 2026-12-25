@@ -112,7 +112,7 @@ A small step has 4 bits, the high half of a byte first. The new value is the las
 
 ### Packed picture with "ZStream"
 
-A picture has width, height, length of the name, the name, then the left, top, right and bottom edge of the used part, the order of the rows (0 top first, 1 bottom first) and the number of packed pieces, 4 bytes each. Each piece has its length in front and is packed with zlib. The pixels have 4 bytes: blue, green, red and transparency. Old files without a header hold just this.
+A picture has width, height, length of the name, the name, then the left, top, right and bottom edge of the used part, the order of the rows (0 top first, 1 bottom first) and the number of packed pieces, 4 bytes each. Each piece has its length in front and is packed with zlib. Unpacked, it begins with the number of its data bytes (4). The pixels have 4 bytes: blue, green, red and transparency. Old files without a header hold just this.
 
 ### Layers
 

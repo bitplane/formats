@@ -36,7 +36,7 @@ Lines of data about a measurement may stand before it: a reader looks for the li
 
 ## Versions and variants
 
-- With the data in the same file, as in the first and third example below
+- With the data in the same file, as in the first and last example below
 - With the data in another file, which `/ac` names
 
 Differences between the versions of the program were not found.
@@ -54,12 +54,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [rigs.py](https://github.com/stonerlab/Stoner-PythonCode/blob/7eb87001d1dbafe9945b0471022b27ace4353755/Stoner/formats/data/rigs.py), the reader of the Stoner package (`load_easyplot`).
 - [An Interactive Plotting and Data-Analysis Package for the IBM PC](https://archive.ll.mit.edu/publications/journal/pdf/vol02_no2/2.2.5.interactiveplotting.pdf), an article by the program's author from 1989. It describes the program and not the file, but says that a letter sequence stands for each button of the menus, and that the program can read such sequences from a file.
 
-No description by the makers was found. The table below was read from three examples. In two of them the program has written a comment after most of the commands.
+No description by the makers was found. The table below was read from four examples. In three of them the program has written a comment after most of the commands.
 
 ## Samples
 
 - [Old-Xray-EasyPlot.txt](https://github.com/stonerlab/Stoner-PythonCode/blob/7eb87001d1dbafe9945b0471022b27ace4353755/sample-data/Old-Xray-EasyPlot.txt), an X-ray measurement with its data.
 - [Reflections_db.plt](https://github.com/lafefspietz/nist_MM4250_calibration_data_2025/blob/d50f9d44e7805016c657103386d0481cca2c7231/paper_figure_data/Fig3/Reflections_db.plt), a graph with its data elsewhere and with comments.
+- [DilFridge_MC_DUT_S11_uncertainties_db.plt](https://github.com/lafefspietz/nist_MM4250_calibration_data_2025/blob/d50f9d44e7805016c657103386d0481cca2c7231/paper_figure_data/Fig6/Fig6a/DilFridge_MC_DUT_S11_uncertainties_db.plt), another of the same kind, with a computed curve.
 - [modified_winter_plot.sav](https://github.com/nkatsinas/vibrationdata_matlab/blob/5b1ce3ca556c75e4669ea991639d43dc95696fc6/modified_winter_plot.sav), several curves with data and comments.
 
 ## Original software
@@ -111,7 +112,7 @@ Data lines hold numbers with a comma or blanks between them. The reader named ab
 
 ## Open questions and notes
 
-- The list of commands is not complete: it holds only what the three examples use
+- The list of commands is not complete: it holds only what the four examples use
 - Whether files with the ending `epw` differ was not found
 
 ## Sources

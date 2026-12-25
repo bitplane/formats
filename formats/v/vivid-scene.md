@@ -30,7 +30,9 @@ The file is plain text without a signature. It has a block `studio { … }` and 
 
 ## Versions and variants
 
-None recorded.
+Version 2.0 is described here. The author told the writers of the Encyclopedia of Graphics File Formats that the format changed all the time, with 18 test versions in the year after 2.0.
+
+**Bob** is a second ray tracer by the same author, with a scene format of its own that looks alike. It is described in the book "Photorealism and Ray Tracing in C" by Watkins, Coy and Finlay, which came with the program on disk. The book is sold and was not opened for this page, and no free description was found. So it isn't known here in which points Bob differs.
 
 ## What opens it
 
@@ -43,7 +45,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Manual of Vivid 2.0, March 1992, on Paul Bourke's site](https://paulbourke.net/dataformats/vivid/)
-- [Just Solve the File Format Problem: Vivid scene description](http://fileformats.archiveteam.org/wiki/Vivid_scene_description)
+- [Encyclopedia of Graphics File Formats: Vivid and Bob](https://www.fileformat.info/format/vividbob/egff.htm): a short description, with letters from the author
+- [Just Solve the File Format Problem: Vivid scene description](http://fileformats.archiveteam.org/wiki/Vivid_scene_description), and [Bob ray tracer scene description](http://fileformats.archiveteam.org/wiki/Bob_ray_tracer_scene_description)
 
 ## Samples
 
@@ -55,6 +58,7 @@ None recorded yet.
 
 ## Related formats
 
+- [Bob ray tracer bitmap](../b/bob-ray-tracer-bitmap.md): the pictures of the sister program Bob
 - [Alias PIX](../a/alias-pix.md): Vivid writes its pictures (`.img`) in a form the manual calls compatible with Alias
 
 ## Technical specification
@@ -98,9 +102,11 @@ Upper and lower case matter. Coordinates are right-handed: x to the right, y int
 
 - The manual warns that patterns on a surface do not move with a transformed object.
 - Other versions of Vivid may differ. This page follows version 2.0.
-- The program's own reader was not opened, and we have no second description. The encyclopedia of O'Reilly has a chapter on Vivid and a related program called Bob, which we did not open.
+- The program's own reader was not opened, and we have no second description. The chapter in the Encyclopedia of Graphics File Formats agrees on the coordinates, colours and calculations, but doesn't describe the shapes.
 
 ## Sources
 
 - [Manual of Vivid 2.0, March 1992, on Paul Bourke's site](https://paulbourke.net/dataformats/vivid/)
 - [Just Solve the File Format Problem: Vivid scene description](http://fileformats.archiveteam.org/wiki/Vivid_scene_description)
+- [Encyclopedia of Graphics File Formats: Vivid and Bob](https://www.fileformat.info/format/vividbob/egff.htm)
+- [Just Solve the File Format Problem: Bob ray tracer scene description](http://fileformats.archiveteam.org/wiki/Bob_ray_tracer_scene_description)
