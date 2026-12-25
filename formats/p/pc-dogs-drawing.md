@@ -72,7 +72,7 @@ Everything is i32, low byte first, and there are no fractions. A length is in 1/
 
 Angles go anticlockwise, in millionths of a degree for the sweep of an arc and in ten-thousandths for a text. A sweep can be a little off, such as 90,000,008.
 
-Text has four letters to a number, the first in the lowest byte, filled up with spaces. B0 is the degree sign and F9 the diameter sign.
+Text has four letters to a number, the first in the lowest byte, filled up with spaces. B0 is the degree sign, F9 the diameter sign, and `*` stands for ±.
 
 The file is made of blocks of 500 numbers. Below, blocks and numbers are counted from 1.
 
@@ -109,7 +109,7 @@ So a drawing that was only looked at isn't the same file any more. Number 9 is a
 
 View 0 has no record here. Its objects begin in data block 2.
 
-**Tiles.** A view can be cut into up to 4 by 4 tiles, so that the program has less to read when it zooms in. Each tile has a chain of data blocks of its own, and the first blocks of the tiles follow one another, from left to right and then up. An object is in one tile only, also when it runs into others. So all tiles together are the drawing, and the ones in sight aren't enough. A line was mostly in the tile of its lowest x and y, but in the maker's two drawings 22 of 155 were in another one.
+**Tiles.** A view can be cut into up to 4 by 4 tiles, so that the program has less to read when it zooms in. Each tile has a chain of data blocks of its own, and the first blocks of the tiles follow one another, from left to right and then up. An object is in one tile only, also when it runs into others. So all tiles together are the drawing, and the ones in sight aren't enough. A line is in the tile of one of its two ends. That holds for all 155 loose lines in the maker's two drawings, but no rule was found for which end.
 
 ### Data blocks
 
@@ -133,7 +133,7 @@ The first number of a record, without its sign:
 | 7 to 11 | length of the record in sixes, minus 1 |
 | 12 on | 1 line, 2 arc, 3 text, 4 dimension, 5 group |
 
-**If the first number is negative, the object was deleted.** Everything else in it stays, until somebody compacts the drawing. A changed object is mostly deleted and written again at the end. **A deleted group doesn't mean that its members are deleted.** When a symbol is made from objects, the program can delete only the header, and the objects go on as loose ones. So look at the sign of each record by itself.
+**If the first number is negative, the object was deleted.** Everything else in it stays, until somebody compacts the drawing. A changed object is mostly deleted and written again at the end. **A deleted group takes its members with it, even if they aren't marked themselves.** When a symbol is made into another one, only the old header gets the minus sign. The header says how many records after it are its members, and a reader has to skip those too. The program drops them when it compacts the drawing.
 
 Line types:
 
@@ -169,7 +169,7 @@ A letter takes 6/7 of the height. There is only one font, and it's in the progra
 
 ### Dimension
 
-It has finished places, and its number only as text. Nothing says which object it measures, or whether somebody typed the text. A tolerance is part of the same text.
+It has finished places, and its number only as text. Nothing says which object it measures, or whether somebody typed the text. A tolerance is part of the same text, such as `80*0.1` for 80±0.1.
 
 | Number | Meaning |
 |---|---|
@@ -216,9 +216,9 @@ A number never runs over the end of a line. A `~` at the end of a line that is s
 
 ## Open questions and notes
 
-- Number 5 of a dimension, 192 in all known ones
+- Number 5 of a dimension, 192 in all 31 known ones and 0 in all 38 of the maker's
 - Block 2, and the numbers of the header that aren't in the table
-- Which tile a line goes into
+- Which of its two ends decides the tile of a line
 - The files of symbols, which hold the same kind of records, and the archives
 - Drawings of the larger DOGS and of other versions
 - The marks for symbols of different kinds (flexible, defined, fixed, skew) come from the program's menus, and a reader doesn't need them
