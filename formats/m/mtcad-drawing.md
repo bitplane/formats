@@ -148,11 +148,13 @@ A reader that wants the picture of the program has to do the same, and should re
 
 The two sizes in the record of kind 2 are used as an offset. A point p of the linked drawing goes to
 
-`x, y - sizes + p`, with p times both scales and then turned
+`x, y - sizes - b + p`, with p times both scales and then turned, and b turned
 
-The sizes are neither turned nor scaled by the numbers in the name. This holds for the base point 0; how the program places the others wasn't seen.
+Here b is the place of the base point in a box with its left bottom at 0,0 and the width and height of the whole object, from the second record. It is 0,0 for the left bottom, 0,height for the left top, and half of each for the middle. The width and height already hold the scales. The sizes are neither turned nor scaled by the numbers in the name.
 
-In links made with 2.22, the sizes are the lowest x and y of the box around the linked drawing, texts included, times the fitted scale. So the link has its corner on x, y, unless it is turned. That is also so in 13 of the 32 links in the samples. In the other 19 the sizes are those of a letter, the width of the box divided by the number of letters in the name, and its height. The maker probably meant something else there, but MTcad 2.22 uses them all the same: in its sample `ROOM3.DRA` it shows a piece of furniture sticking out through a wall, just where this sum puts it. By the notes from the program it doesn't work the sizes out again when the linked drawing changes.
+This was compared with the screen of MTcad 2.22 for links held at the left bottom, the left top and the middle, turned and not turned, and all of them are in the right place to within a pixel. The other six base points weren't tried, nor was a scale in the name together with a base point other than the left bottom. By the notes from the program the stored width and height count even if the linked drawing has grown since.
+
+In links made with 2.22, the sizes are the lowest x and y of the box around the linked drawing, texts included, times the fitted scale. So the link has its base point on x, y, unless it is turned. That is also so in 13 of the 32 links in the samples. In the other 19 the sizes are those of a letter, the width of the box divided by the number of letters in the name, and its height. The maker probably meant something else there, but MTcad 2.22 uses them all the same: in its sample `ROOM3.DRA` it shows a piece of furniture sticking out through a wall, just where this sum puts it. By the notes from the program it doesn't work the sizes out again when the linked drawing changes.
 
 If the linked drawing isn't there, the program shows a crossed box with the stored width and height, and the name of the file.
 
@@ -167,13 +169,14 @@ By the manual they are never fitted to the scale or the precision of the drawing
 ### What the program's DXF leaves out
 
 - Linked texts and pictures, hidden layers, and the names of layers
-- The turn of a linked drawing. A link turned by 30 degrees comes out turned by 0.05: 30,000,000 cut down to 16 bits is 50,048. Its own screen shows the link right, and copies are exported right
+- The turn of a linked drawing. A link turned by 30 degrees comes out turned by 0.05: 30,000,000 cut down to 16 bits is 50,048. Its own screen shows the link right, and copies are exported right. If the link is held at another point than the left bottom, b is still turned by the whole angle, so the link is in the wrong place too
 - Drawings shown under this one are written as if they were part of it
 
 ## Open questions and notes
 
 - What the unit 2 would be
 - A linked drawing that has another precision or unit than the one it is in
+- Links held at the six base points that weren't tried, and a scale in the name with a base point other than the left bottom
 
 ## Sources
 
