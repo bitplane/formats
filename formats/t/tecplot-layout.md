@@ -1,0 +1,115 @@
+---
+id: tecplot-layout
+name: "Tecplot layout"
+also_known_as: []
+kinds: ["scientific or geospatial", "vector"]
+extensions: ["lay", "lpk"]
+mime_types: []
+platforms: []
+developers: ["Tecplot (first Amtec Engineering)"]
+first_released: "unknown"
+date_basis: "no source"
+registry_ids:
+  just_solve: ""
+  pronom: []
+  wikidata: []
+  loc: []
+  dexvert: []
+opened_by: "closed program only"
+status: researched
+needs: ["date", "samples"]
+---
+
+# Tecplot layout
+
+Holds the look of a page of scientific plots made with Tecplot: which data to load, where the frames stand, and how axes, contours and colours look. It is written in the macro language of the program.
+
+## How to recognise it
+
+- **LAY:** text whose first line is `#!MC` with a number, such as `#!MC 1120`. Macros of Tecplot (`.mcr`) begin in the same way
+- Commands begin with `$!`, for example `$!FRAMELAYOUT`
+- **LPK:** TrID gives `#!PK8000`, CR, LF, 1A hex as the start
+
+## Versions and variants
+
+- **LAY**, a linked layout, has the names of the data files
+- **LPK**, a packaged layout, holds the layout commands and after them copies of the data as binary data
+- **STY**, a style sheet, holds the look of a single frame
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| Tecplot 360 | the original program, for sale |
+| [CAPE](https://nasa.github.io/cape-doc/2.0/api/cape/filecntl/tecfile.html) | Python library of NASA; changes layout files, but leaves the drawing to Tecplot. The repository has files for AI tools (`AGENTS.md`) |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+
+## Documentation
+
+- [File types and an example macro](https://tecplot.com/2013/09/24/tecplot-tip-file-types-and-an-example-macro/), by Tecplot
+- [STY, LAY, LPK: differences and uses](https://tecplot.com/2016/06/28/saving-your-plot-stylesheets-and-layouts/), by Tecplot
+
+## Samples
+
+None recorded yet.
+
+## Original software
+
+- Tecplot 360
+
+## Related formats
+
+- [Tecplot text file](../t/tecplot-ascii.md) is the format of the data
+
+## Technical specification
+
+The layout was read from two files of the versions 1120 and 1410, not from a description.
+
+**LAY** is text, one command per `$!` line:
+
+```
+#!MC 1120
+# Created by Tecplot 360 build 11.2-0-563
+$!VarSet |LFDSFN1| = '"cyl010.plt"'
+$!VarSet |LFDSVL1| = '"x" "y" "u" "v" "Vorticity"'
+$!READDATASET  '|LFDSFN1|'
+  INITIALPLOTTYPE = CARTESIAN2D
+$!FRAMELAYOUT
+  XYPOS
+    {
+    X = 1.0455
+    Y = 3.1591
+    }
+  WIDTH = 7.5322
+  HEIGHT = 3.8977
+```
+
+- `#` begins a comment. `|name|` stands for the value of a variable
+- Under a command there are lines `NAME = value`. A group of values stands between `{` and `}` on lines of their own
+- The variables at the start hold the names of the data files and of the values wanted from them
+
+| Command | Meaning |
+|---|---|
+| `$!GLOBALCOLORMAP` | the colour tables: control points with a fraction from 0 to 1 and the colours before and after it as `R`, `G`, `B` from 0 to 255 |
+| `$!PAGE`, `$!GLOBALPAPER` | the sheet |
+| `$!FRAMELAYOUT` | place and size of a frame |
+| `$!READDATASET` | loads the data into the frame |
+| `$!PLOTTYPE`, `$!TWODAXIS`, `$!THREEDAXIS`, `$!VIEW` | kind of plot, axes and view |
+| `$!FIELDMAP` | how a zone of the data is drawn: mesh, contour, vector, scatter, shade, edge |
+| `$!GLOBALCONTOUR`, `$!CONTOURLEVELS` | which value is shown as colour, and its steps |
+| `$!FRAMECONTROL` | which frame is active |
+
+## Open questions and notes
+
+- The unit of `XYPOS`, `WIDTH` and `HEIGHT` isn't named in the files
+- For LPK only the start and the order "commands, then data" are known. How the data is packed was not found
+
+## Sources
+
+- Date: no source
+- Files read: [cylinder.lay](https://github.com/cwrowley/ibpm/blob/0af66f4195e4de80e1b9d0c33d9a242937a76616/doc/examples/cylinder.lay), [corner.lay](https://github.com/nasa/refine/blob/1563f71f224d59c8712e2181369ff93440957b0f/acceptance/2d/crh/corner.lay)
+- The start of LPK files: [TrID](https://mark0.net/soft-trid-deflist-l.html)
+- Developer: [Wikipedia](https://en.wikipedia.org/wiki/Tecplot)
+- [File types and an example macro](https://tecplot.com/2013/09/24/tecplot-tip-file-types-and-an-example-macro/)
+- [STY, LAY, LPK: differences and uses](https://tecplot.com/2016/06/28/saving-your-plot-stylesheets-and-layouts/)

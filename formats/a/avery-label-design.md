@@ -3,7 +3,7 @@ id: avery-label-design
 name: "Avery Label Pro and DesignPro"
 also_known_as: ["LPD", "ZDP", "ZDL"]
 kinds: ["document, catalogue or container"]
-extensions: ["lpd", "zdp", "zdl", "avery"]
+extensions: ["lpd", "zdp", "zdl", "avery", "cmdx"]
 mime_types: []
 platforms: ["DOS", "Windows", "Mac OS"]
 developers: ["Avery Dennison"]
@@ -37,7 +37,7 @@ Mac files of Label Pro have type `MLPd` and creator `MLP*`. All their data are i
 
 ## Versions and variants
 
-None recorded.
+Avery's British website says that the first version of DesignPro came in 2001 with the ending `.zdp`, that this became `.zdl` in 2005, and that the Mac version uses `.cmdx`. The layout of `.cmdx` was not found.
 
 ## What opens it
 
@@ -51,6 +51,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [ArchiveTeam wiki: Avery Labels](http://fileformats.archiveteam.org/wiki/Avery_Labels)
 - [TrID's list for L](https://mark0.net/soft-trid-deflist-l.html) and [for Z](https://mark0.net/soft-trid-deflist-z.html)
+- [Avery: retired software](https://www.avery.co.uk/software/retired-avery-software), on the endings of DesignPro
 
 ## Samples
 
@@ -78,3 +79,4 @@ None recorded yet.
 - [ArchiveTeam wiki: Avery Labels](http://fileformats.archiveteam.org/wiki/Avery_Labels)
 - [TrID's list for L](https://mark0.net/soft-trid-deflist-l.html)
 - [for Z](https://mark0.net/soft-trid-deflist-z.html)
+- [Avery: retired software](https://www.avery.co.uk/software/retired-avery-software)

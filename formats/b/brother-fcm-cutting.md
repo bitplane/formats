@@ -34,6 +34,8 @@ Other files end in `.fcm` too, among them the recorded movies of the game emulat
 
 `#FCM` and `#VCM` have the same layout in the open library. What sets them apart isn't said.
 
+Canvas Workspace keeps its own work in another file, `.cwprj`, with everything that is needed for editing. It is turned into FCM when the drawing goes to the machine. How a CWPRJ file is built was not found.
+
 ## What opens it
 
 | Program | What it does |
@@ -50,6 +52,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [fcmlib's source](https://github.com/justjanne/fcmlib/tree/c0f6e5e4ce990c48a6a2f521bc66fc65ea2178fc/src): its author aims at the same bytes that Canvas Workspace writes
 - [TrID: definition of the file type](https://github.com/Papyrus7914/TrId2-file-type-identifier/blob/04ad7159f266b5e94de2215ea876a8b6a8fef49f/database/%28fcm%29%20%28application_octet-stream%29%20Brother%20Cutting%20Machine%20data.yaml): the first eight bytes
+- [What file format can be used in CanvasWorkspace?](https://support.brother.com/g/b/faqend.aspx?c=au&faqid=faqh00100943_000&lang=en&prod=hf_sdx2250deas), Brother's list, with the difference between CWPRJ and FCM
 
 ## Samples
 
@@ -179,3 +182,5 @@ An outline is a kind, a count and that many parts. Kind 0 is straight lines, and
 - [TrID: definition of the file type](https://github.com/Papyrus7914/TrId2-file-type-identifier/blob/04ad7159f266b5e94de2215ea876a8b6a8fef49f/database/%28fcm%29%20%28application_octet-stream%29%20Brother%20Cutting%20Machine%20data.yaml)
 - [Embird: supported formats](https://www.embird.net/sw/embird/formats.htm)
 - [OESD: formats supported](https://support.oesd.com/article/152-formats-supported)
+- [Brother: file formats of CanvasWorkspace](https://support.brother.com/g/b/faqend.aspx?c=au&faqid=faqh00100943_000&lang=en&prod=hf_sdx2250deas)
+- [What file format can be used in CanvasWorkspace?](https://support.brother.com/g/b/faqend.aspx?c=au&faqid=faqh00100943_000&lang=en&prod=hf_sdx2250deas)

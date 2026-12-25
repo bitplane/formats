@@ -35,7 +35,7 @@ Version 1.1 came before the British Standard; changes to it were made in April 1
 
 | Level | Version 1.1 | Version 2.0 |
 |---|---|---|
-| 0 | grids | |
+| 0 | raster data | |
 | 1 | simple points and lines; the only attributes are height and direction | the same |
 | 2 | points and lines with any number of attributes | the same |
 | 3 | also how lines meet, up to whole objects | also how lines meet, in part: nodes, chains, complex features |

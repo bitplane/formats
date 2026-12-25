@@ -121,7 +121,7 @@ A point has x and y, the handle on the way in and the handle on the way out. A h
 - An older note of StencilCraft had the colours in the order blue, green, red. It was corrected to red, green, blue. A comment in the reader of craft-libs still has the old order, but its code reads red first.
 - In some files saved by version 4.0 the last section is a few bytes longer than the file.
 - The commands for the machine in sections 5 and 6 are scrambled in a simple way. They repeat what the document already says.
-- The formats `.gsp` and `.gsd` of the same maker are not described here.
+- The older formats `.gsp` and `.gsd` of the same machines are on the page [Graphtec GSD and GSP](../g/graphtec-gsd.md).
 
 ## Sources
 
