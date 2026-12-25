@@ -1186,7 +1186,7 @@
 | 1993 | [JBIG](formats/j/jbig.md) | jbg jbig bie | raster | library |
 | 1993 | [Jet Graphics Planner](formats/j/jet-graphics-planner.md) | jgp | vector | open tool |
 | <=1993 | [Jigsaw (Walter A. Kuhn)](formats/j/jigsaw.md) | jig sav | raster | open tool |
-| ~1993 | [JW_CAD drawing (DOS)](formats/j/jw-cad-drawing.md) | jwc | vector | closed program only |
+| ~1993 | [JW_CAD drawing (DOS)](formats/j/jw-cad-drawing.md) | jwc jwk | vector | closed program only |
 | 1993 | [KeyCAD drawing](formats/k/keycad-drawing.md) | key sym | vector | nothing found |
 | <=1993 | [Knowledge Adventure KAMv film](formats/k/knowledge-adventure-kamv.md) | mov | video, animation | nothing found |
 | 1993 | [Kompresor do Animatora](formats/k/kompresor-do-animatora.md) | kpr | animation | open tool |
