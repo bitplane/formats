@@ -66,7 +66,7 @@ No open reader was found.
 
 ## Technical specification
 
-This was worked out from 14 found files, the 13 drawings that come with the program, and 18 that were drawn in version 2.22B for this page, with known contents. In all 45 the parts add up to the exact size of the file. For 15 of the 18 the program also wrote a DXF, and all 511 lines, 27 round arcs and circles, 77 texts and 14 points agree with it. Three ellipses weren't compared, because the DXF has them only as short lines.
+This was worked out from 14 found files, the 13 drawings that come with the program, and 18 that were drawn in version 2.22B for this page, with known contents. In all 45 the parts add up to the exact size of the file. For 15 of the 18 the program also wrote a DXF, and all 511 lines, 27 round arcs and circles, 78 texts and 14 points agree with it. Three ellipses weren't compared, because the DXF has them only as short lines.
 
 Numbers have the low byte first. Coordinates are 4-byte floats, x to the right and y up, from the lower left corner of the sheet. Texts are in Shift-JIS.
 
@@ -116,7 +116,7 @@ Fields of the first settings line, counted from 0:
 | 26, 27 | distance of the grid points in mm |
 | 30 | width of the sheet in dots, see above |
 
-The third line starts with two addresses of the program's memory, such as `59C7:0000,59C7:00BF`; the distance between them is the size of the strings. The text size that is numbered 0 is the free one.
+The third line starts with two addresses of the program's memory, such as `59C7:0000,59C7:00BF`; the distance between them is the size of the strings. Fields 17 and 18, counted from 0, are the latitude and the height of the sun above the equator in degrees, for the shadows. They are 36 and -23.45, midwinter, in 34 of the files, and 11 old ones don't have them. In a drawing set to the equinox the second is 0. The text size that is numbered 0 is the free one.
 
 The offsets from here on are 32 higher in files with `f`.
 
@@ -144,7 +144,7 @@ Line: x, y of both ends; at 16 line type, pen, layer; at 19 a leftover; at 20 tw
 
 Arc: centre and radius; at 12 u16 height as a part of the width, in 1/10,000, cut and not rounded; at 14, 18 and 22 start, end and tilt as i32 in 1/65,536 of a degree; at 26 line type, pen, layer; at 29 a leftover; at 30 marks; at 31 a leftover. It runs anticlockwise. If start and end are the same it is a full circle or ellipse.
 
-Text: x, y of the start and the end of its base line; at 16 u16 offset of the string; at 18 a leftover memory address; at 20 the number of its size, 1 to 10; at 21 layer; at 22 two bytes of marks. A string is ended by 0. The base line is as long as the letters: each byte of the string takes half the width of the size, with half a gap between them. `^u` and `^d` before a letter make it small, and raise or lower it.
+Text: x, y of the start and the end of its base line; at 16 u16 offset of the string; at 18 a leftover memory address; at 20 the number of its size, 1 to 10; at 21 layer; at 22 two bytes of marks. A string is ended by 0. The base line is as long as the letters. A Japanese letter takes the width of the size and a whole gap after it, and a letter of one byte takes half of both; the gap after the last letter is left out. This fits 1,710 of 1,717 texts. `^u` and `^d` before a letter make it small, and raise or lower it, and take no room themselves. In vertical writing the base line runs straight down, and the DXF has an angle of 270 degrees.
 
 Point: x, y; layer, pen, marks, a leftover.
 
@@ -200,7 +200,7 @@ The DXF has real sizes, but by the scale of group 0 for everything. Objects of g
 - Bit 10 in the first mark byte of a line, seen on shadow curves
 - One file has 3 in the table of states
 - What most of the settings mean
-- That the heights are in metres, that `#lv` lifts a layer and that `-L` fills were seen in the program and in its plot file, and can't be read from the drawings
+- The meaning of heights and layer names was measured in the program, as it can't be read from the drawings. A box marked `9.000` throws a shadow of 15.247 m at midwinter noon, and 9 m gives 15.25. A layer named `#lv3.0` is 24.49 mm higher in a placed isometric view at 1:100, which is 3 m. Without `-L` the plot of a drawing with filled layers has only the outlines
 
 ## Sources
 
