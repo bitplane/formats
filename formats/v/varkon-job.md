@@ -146,7 +146,7 @@ All coordinates are in the system of the whole job, also those of shapes in part
 | 16384 | part | 40 name, 68 how it was called, 72 its own list of shapes, 76 i16 length of that list |
 | 32768 | flat face | 40 four corners. The third and second can be equal, for a triangle |
 
-- A style is 0 solid, 1 dashed, 2 dash and dot. A gap is a quarter of a dash
+- A style is 0 solid, 1 dashed, 2 dash and dot. A gap is a quarter of a dash, and so is the dot. Measured on the program's screen
 - If an arc has segments, it lies in a turned plane: use them and not the centre and angles
 - The stored length of a curve can be about 0.1 % out
 - A letter of a text has the space height × width / 60. The font is the number of a file that isn't in the job. The last letter was always a zero byte

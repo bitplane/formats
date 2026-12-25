@@ -88,7 +88,7 @@ The members of a symbol can come before or after it, so read all records first.
 | 50 | u16: 1 when a filled shape has an outline. This is the field that the declaration lacks |
 | 52 | u16 number of the pattern |
 | 54 | u16 colour, always 1 |
-| 56 | u16 filling: 0 none, 2 patterns 1 to 24, 3 hatchings 1 to 12, 4 the program's own picture. These are the numbers of the Atari's graphics system |
+| 56 | u16 filling: 0 none, 2 patterns 1 to 24, 3 hatchings 1 to 12, 4 the program's own picture. These are the numbers of the Atari's graphics system. The program's screen shows a pattern of its own for each number, 8 is solid black |
 | 58 | u16 kind |
 | 60 | what the kind needs |
 
@@ -107,7 +107,7 @@ The members of a symbol can come before or after it, so read all records first.
 
 The place of circles, ellipses and arcs is their centre. Arcs run anticlockwise from start to end. The corners of a rectangle can be in any order. The declaration also has 9 and 10 for lines, and 16 and 17 for pieces without filling, but the program has no way to draw them.
 
-**Text:** up to 39 letters and a zero from 60. Behind the zero there can be the end of an older text. The place is the left end of the foot line. At 100 the angle, only quarter turns; at 102 the style, added up: 1 bold, 2 light, 4 slanted, 8 underlined, 16 outline, 32 shadow; at 106 the height in points of the screen: 4, 9, 12, 18, 24 or 30.
+**Text:** up to 39 letters and a zero from 60. Behind the zero there can be the end of an older text. The place is the left end of the foot line. At 100 the angle, only quarter turns; at 102 the style, added up: 1 bold, 2 light, 4 slanted, 8 underlined, 16 outline, 32 shadow (the program's screen shows this one as plain text); at 106 the height in points of the screen: 4, 9, 12, 18, 24 or 30.
 
 ### Sizes that belong to the screen
 
@@ -116,6 +116,7 @@ Widths of lines, heights of text, and the radius of round corners are in dots of
 ## Open questions and notes
 
 - The layout before version 3.0
+- How patterns 3 and 20 and hatching 10 look. No drawing seen has them
 - Two numbers of a text, at 104 and 108. The first is 3 in two samples and else 0, the second always 0
 
 ## Sources

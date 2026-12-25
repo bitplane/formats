@@ -137,8 +137,10 @@ The lines of the sign for a door or window aren't stored, and the program draws 
 | Kind | Sign |
 |---|---|
 | opening | 0 nothing, 1 a line along the outer side, 3 along both sides, 5 the same in line type 1. 2, 4 and 6 are 1, 3 and 5 with a middle line |
-| door | 1 one leaf with its quarter circle, 2 two leaves, 3 two half leaves that open opposite ways, 4 one leaf in a frame, 5 two leaves in a frame, 6 a leaf between posts |
+| door | 1 one leaf with its quarter circle, 2 two leaves, 3 two half leaves that open opposite ways, 4 one leaf in a frame, drawn in line type 1, 5 two leaves in a frame, 6 a leaf between posts |
 | window | 1, 3 and 5 a frame with one, two or three panes. 2, 4 and 6 the same with a line along the inner side |
+
+Frames are 8 cm deep, their posts 8 cm wide, and a pane is a line in the middle of the depth. They start at the outer side, or behind the stop. The posts between three panes have their centres at a third and two thirds of the width. With frames and posts a door's leaf is 8 cm in from the outer side. These signs were drawn from this description and compared with the EPS files the program writes, and every line is there.
 
 ### Rooms
 
@@ -162,6 +164,8 @@ The area isn't stored: it is that of the outlines times the factor. A room isn't
 | 84 | the points, ten f64 each |
 
 A point of a chain has its place on the line, the place that was measured, the length to the point before, a typed figure instead of that, a second figure below the line, a zero, and how far the figure was moved. The other kinds use only the first two numbers. Radius: centre, point on the circle, end of the line. Diameter: centre, two ends. Heights: point zero, then the others. Angle: centre, start, end.
+
+The marks have fixed sizes on paper. With figures of 2.5 mm the slanted line is 2 mm long and the circle has a radius of 0.335 mm. A height is marked with a triangle standing on its tip. The arc of an angle goes through its end point, and the start only gives the direction. The EPS files agree with all of this, and the screen with the twelve ways of writing. The architects' way writes 3.527 as 3.52 and a small raised 7.
 
 A dimension follows a wall when it is changed, but nothing in the file ties them together. The program finds it because the place measured is the same as a corner of the wall.
 
