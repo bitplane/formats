@@ -85,7 +85,7 @@ Numbers have the low byte first. x points right and y up. A number with a point 
 | 144 | 4 f64 | box around all objects |
 | 274 | u8 | unit: 0 inch, 1 mm, 2 foot, 3 cm, 4 yard, 5 m, 6 a scale of the user's own |
 | 276 | u8 | decimals shown |
-| 278 | f64 | the user's own scale, in millimetres for each 1 that is typed |
+| 278 | f64 | the user's own scale, in millimetres for each 1 that is typed. Only used when the unit is 6 |
 | 380 | 32 bytes | which of the 256 layers are shown, a bit for each, the lowest first |
 | 412 | 32 bytes | the same for the 256 groups |
 | 444 | | u16 length, then the names of the layers |
@@ -95,6 +95,8 @@ Numbers have the low byte first. x points right and y up. A number with a point 
 A list of names has a byte with the number of the layer, then its name and a 0. Layers without a name are not in it.
 
 The unit and the scale only change what is typed and shown, such as the number of a dimension. In a drawing with cm, a line of 100 mm has a dimension of 10.
+
+**With unit 6 the millimetres are those on the paper**, and the size that was typed is the stored size divided by the scale. A house with the scale 20 was typed in metres, so it is stored at 1:50. A machine typed in millimetres at 1:10 has 0.1. The file doesn't say which unit the user had in mind. This rule fits all 1,190 dimensions in five drawings. A sixth has only one dimension, typed over, and its value doesn't fit. With another unit the scale stays in the file and does nothing: five drawings in mm or cm have 0.01 or 2 there, and 608 of their 617 dimensions fit the unit alone. The other 9 are in a symbol placed at 5.
 
 ### Records
 
@@ -153,6 +155,8 @@ A text has 12 numbers. Their order depends on the version:
 
 In versions 8 to 10 they start at 6, and u16 font, u16 length with the 0, and the text follow. In version 11 they start at 42. Before them are the name of the font file in 32 bytes and two u16; after them are u16 letters in the longest line, u16 number of lines, u16 length, and the text at 96. The second u16 before the numbers has a bit for each style: 100 italic, 200 struck through, 400 underlined, 800 bold, 1000 letters below each other, in hexadecimal. In version 12 the font's name comes after the numbers, the length is at 144 and the text at 146.
 
+In version 11 the letters stand 0.3 of their height above the stored place, at a right angle to the text. The DXF gives that point for all 18 texts made for this page. A text with its letters below each other becomes one text for each letter in the DXF, 1.6 times the height apart.
+
 ### Dimension
 
 | Part | Version 11 | Versions 8 to 10 |
@@ -173,7 +177,7 @@ In versions 8 to 10 they start at 6, and u16 font, u16 length with the 0, and th
 
 The texts are such as `105`, `H7` or `112`, `±0.1`. The sign for a diameter is the letter ED.
 
-**Show the stored text, and take the size from the points.** The number is stored as text and as a value, and neither has a link to the shape. After a drawing was made twice as large, a dimension of 80 mm still said 40. In the found files a number can also be typed over, such as `ca. 1600` for 1585.5. The fourth of the switches has a bit for that, 40 in version 11 and 02 in 8 to 10, in hexadecimal. Without the bit the text fits the value in 4,933 of 5,165 dimensions. Of the other 232, 202 are in one drawing in metres, which writes sizes below 1 m in centimetres: 0.875 is `87` and a raised 5.
+**Show the stored text, and take the size from the points.** The number is stored as text and as a value, and neither has a link to the shape. After a drawing was made twice as large, a dimension of 80 mm still said 40. The same happens to a part that is placed as a symbol with a scale. The scale is in the symbol's record, so the real size of such a part can be worked out. One drawing in mm has 634 dimensions in symbols placed at 0.4, and 625 of them are 0.4 of their number. The other nine are at 0.8, probably details drawn twice as large. 56 loose ones in the same drawing are at 0.4 too, with nothing that tells why. In the found files a number can also be typed over, such as `ca. 1600` for 1585.5. The fourth of the switches has a bit for that, 40 in version 11 and 02 in 8 to 10, in hexadecimal. Without the bit the text fits the value in 4,933 of 5,165 dimensions. Of the other 232, 202 are in one drawing in metres, which writes sizes below 1 m in centimetres: 0.875 is `87` and a raised 5.
 
 By the notes from the program, the third switch has the kinds of the two arrow heads, three bits each: 1 filled, 2 hollow, 3 slash, 4 open, 5 circle, 6 bar.
 
@@ -203,7 +207,7 @@ In files with `Vers`, the records begin at 444 and are as in version 9. In `stru
 
 - Not known: most of the values in a placed symbol, the other switches of a dimension, some settings and the views in version 12
 - The program can also keep many symbols in one library, `.mtl`, which starts with `MEGALIB`. It wasn't looked at
-- In some files the number of many dimensions doesn't fit the distance of their points. In one drawing 678 of 690 are at 0.4 of the number, with 0.4 as the scale in its head and mm as the unit, so the scale may count for other units too
+- In some files the number of many loose dimensions doesn't fit the distance of their points, for example 1.5 times the number in 100 of 114. The parts were probably scaled after they were drawn
 - Versions after 12 were not seen
 - `.prt` files of the 3D program were not seen. The 3D pictures in the samples are flat lines
 
