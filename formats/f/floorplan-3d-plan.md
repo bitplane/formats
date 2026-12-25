@@ -64,7 +64,7 @@ None found.
 
 ## Technical specification
 
-This was worked out from the 41 samples and 59 plans that were made in version 7 for this page, many of them differing from another in one thing. The program was not taken apart. All 1,211 walls in the 100 plans can be read from their first to their last byte.
+This was worked out from the 41 samples and 74 plans that were made in version 7 for this page, many of them differing from another in one thing. The program was not taken apart. All 1,217 walls and all 183 meshes that were found in the 115 plans can be read from their first to their last byte.
 
 Numbers are little-endian. Lengths are f64 in millimetres, whatever unit the program shows. Walls and roofs have their angles in radians, everything else in degrees. A name is a u32 length and its letters. A pointer to an object is its number and its kind, 8 bytes; an empty one is a u32 of 0 and nothing else.
 
@@ -95,8 +95,11 @@ After this most objects have a u32 with a version for their own layout, then u32
 |---|---|
 | 7, 0 | storey |
 | 25, 0 | text |
+| 6, 0 | furniture, put down |
+| 65535, 73 and 19, 9 | types of furniture |
 | 1, 1 | type of wall |
-| 2, 1 and 3, 1 | wall, and a part of a wall |
+| 5, 1; 6, 1 and 7, 1 | type of slab, balcony and deck |
+| 2, 1 and 3, 1 | wall, and a part of a wall. Also the edges of a slab, balcony or deck |
 | 4, 1 | node, where walls meet |
 | 1, 4 and 3, 4 | type of column, column |
 | 1, 6; 2, 6 and 3, 6 | type of roof, roof, one face of it |
@@ -109,14 +112,18 @@ After this most objects have a u32 with a version for their own layout, then u32
 | x, 18 | types of window; x is the sort |
 | 1, 19 | type of door |
 | 15, 83 | type of entry door |
-| 1, 20 | room |
+| 1, 20 | room, or the outline of a slab |
+| 2, 20 | floor or ceiling of a room |
+| 4, 20; 6, 20 and 10, 20 | the inside of a slab, balcony and deck |
 | 1, 32 and 2, 32 | type of fence, fence |
 
 Types have their name at the start. Only the types used in a plan are in it, and a few that weren't.
 
 ### Storey
 
-Number and kind, u32 1, 1, 0, a name, and four f64: the level of its floor and three heights, 2438.4, 2032 and 2438.4 as a rule. The second is the height for the tops of doors and windows. The first and third are the height of the walls and of the ceiling, and which is which isn't certain. In the one plan where they differ they are 2438.4 and 304.8, and its 15 walls are 304.8 high, so the third looks like the walls. The level is typed by the user and isn't worked out from the storey below. `Site Location`, of kind 26, 0, holds what belongs to the lot.
+Number and kind, u32 1, 1, 0, a name, and four f64: the level of its floor and three heights, 2438.4, 2032 and 2438.4 as a rule. The three are, in this order, the **height of the walls**, the height for the tops of doors and windows, and the **height of the ceiling**. Each was changed alone in version 7. The order is the same with 5: in the one plan where the numbers differ, 2438.4, 304.8 and 304.8, the ceilings are 304.8 above the floor. With 3 all samples have equal heights for walls and ceiling.
+
+The wall height is only for new walls. One that is already drawn keeps its own, so take a wall's height from the wall. The level is typed by the user and isn't worked out from the storey below. `Site Location`, of kind 26, 0, holds what belongs to the lot.
 
 ### Wall
 
@@ -138,6 +145,8 @@ Number and kind, u32 1, 1, 0, a name, and four f64: the level of its floor and t
 | u32 | not known |
 
 A type ends with two f64, the places of the two faces beside the line of the wall. They are -101.6 and 101.6 in `8" Wall`, and fit the name in all 141 types that have a size in it.
+
+**The edges of slabs, balconies and decks are stored as walls too**, with a height of 2438.4 that means nothing. Only the kind of their type tells them apart, so check that it is 1, 1 before drawing a wall.
 
 A wall is cut into parts where others meet it. A part has:
 
@@ -184,9 +193,20 @@ It stands in the record of its wall, and it goes with the wall.
 
 Then come surfaces, such as `Frame`, `Sash` and `Glass`.
 
-The distance along the wall is that of one edge. At 0 degrees the opening goes on from there, and at 180 it goes back. Read like this, 3 of 762 pairs in the same wall overlap. An entry door has the distance of its middle.
+The distance along the wall is that of one edge. At 0 degrees the opening goes on from there, and at 180 it goes back. **For a door it is the outer edge of the frame**, so the middle is the distance, the width of the frame and half the width of the door. For a window the frame is part of its width. An entry door has the distance of its middle.
 
-Width and height are two f64 in the type, 272 bytes before its end for a door. For most windows it is 104 bytes, with 116, 108 and 88 for the kinds 2, 8 and 9. The side of the hinge is in the type as well: the byte 296 before the end is 0 for a left swing and 1 for a right one, in all 82 types with a swing in their name.
+The width of the frame is in the type and isn't always the same: 38.1 in 429 doors, and 40, 38 or 25.4 in 22. Eight of the plans made for this page have a door or window put at the same place. With the number from the type, the middle is 1493.77 in all of them, also in the one that was turned. In all plans, none of 576 pairs in the same wall overlap when they are read like this.
+
+A door's type has these f64, counted back from its end:
+
+| Bytes before the end | Meaning |
+|---|---|
+| 272 | width |
+| 264 | height |
+| 256 | depth of the frame |
+| 248 | width of the frame |
+
+The width and height of most windows begin 104 bytes before the end, with 116, 108 and 88 for the kinds 2, 8 and 9. The side of the hinge is in the type as well: the byte 296 before the end is 0 for a left swing and 1 for a right one, in all 82 types with a swing in their name.
 
 ### Room
 
@@ -209,6 +229,19 @@ The outline runs along the faces of the walls. The program makes rooms by itself
 
 Checks: the area is that of the outline in all 180 rooms that have one. All 3,215 parts that the rooms name exist. Where a part names a room of this kind on its left, the room lies on that side in 1,072 of 1,084 cases, and on the right in 773 of 776.
 
+### Floor, ceiling and slab
+
+A room has two objects of kind 2, 20, one for its floor and one for its ceiling. Each has an f64 with its level, counted from the ground floor and not from its own storey, then u32 1 for a floor or 2 for a ceiling, u32 number of surfaces, and the surfaces. The f64 is 30 bytes after the start of the object with 3, 62 with 5 and 70 in a packed body with 8. All 480 floors are at the level of their storey, and all 480 ceilings at that level plus the ceiling height.
+
+A slab consists of
+
+- a type of kind 5, 1, with its thickness as an f64 193 bytes after the start of the object in a packed body
+- one wall of that type for each edge
+- a room without a name, with the outline
+- in place of the floor, an object of kind 4, 20. It is laid out as a floor with 8, with one more u32 after the kind and the name of the slab's type. The f64 is 46 bytes after the name
+
+In the two slabs seen, on the ground floor, the f64 in the last object is the thickness, 304.8 and 250. By its place it is the level of the slab's top, so upstairs it may include the level of the floor. No slab upstairs was seen. Balconies and decks are built in the same way, but their numbers weren't looked at.
+
 ### Roof
 
 **A roof is in the file twice, as a recipe and as finished faces.** The recipe is in the parts of the walls:
@@ -228,7 +261,38 @@ Columns, stairs, railings, fences, cabinets and lamps have the same start. After
 
 Stairs keep only their sizes: a run of f64 has the run, the rise, the depth of a step, its height, the depth again and the width. An L is two flights.
 
-By the notes of the agent that made the plans, furniture has a pointer to a type in the same way, and the type has a mesh with its points as f32. So a chest of drawers adds 85,000 bytes to a plan, once. A lamp has its watts, lumens and colour.
+Furniture is put down in the same way, with a type of kind 65535, 73, or 19, 9 in version 7 for some of the maker's own. In the maker's plans, x and y are the middle of the piece: read like this, 55 of 80 pieces beside a wall have their back on its face. In version 7 this isn't certain. By the notes from the program, a box that was put down there has its place on its back edge, and nothing in the file shows that.
+
+### Mesh
+
+The type of a piece of furniture has its shape, so a plan can be drawn without the program's library. The shape is a mesh that came from a `.3ds` file. A box with 8 points was made for this page, and all 183 meshes in the plans follow the same rule.
+
+| Files | Type | Meaning |
+|---|---|---|
+| all | f32 | millimetres for each unit of the mesh: 25.4 in 179, 1 in the box and three others |
+| all | 3 f32 | scale in x, y and z, already in millimetres for each unit |
+| all | name | path of the `.3ds` file |
+| all | u32 | number of materials |
+| all | | the materials: name, 14 bytes, three colours of 3 bytes, 4 bytes |
+| all | u32 | number of meshes, 1 in all |
+| 8 | u32 | 2 |
+| all | name | `Mesh3d` |
+| all | u32, u16 | number of points, number of faces |
+| all | 3 f32 each | the points |
+| all | u32, u32 | number of texture points, and three times the number of faces; or 0, 0 |
+| all | 2 bytes each | the texture points |
+| all | u16 each | a texture point for each corner of each face |
+| all | 5 u16 each | the faces: three points, a number that comes from the `.3ds`, and the material |
+| all | 12 f32 | a matrix, 1 0 0, 0 1 0, 0 0 1, 0 0 0 in all |
+| all | u32 | 0 |
+
+Points and materials are counted from 0. The box has its points in the same order as its `.3ds` file, but moved, so that the middle is at 0 in x and y and the bottom at 0 in z. The maker's meshes are placed like that too. A stored path can hold names of folders from the user's computer.
+
+By the notes from the program, a lamp has its watts, lumens and colour.
+
+### Dimensions
+
+Dimensions aren't objects. Switching them on in version 7 only adds 188 bytes to the part before the first object, and the sizes it shows aren't in the file. The program works them out from the walls.
 
 ### Cameras
 
@@ -238,7 +302,7 @@ No path for walking through the house was found.
 
 ## Open questions and notes
 
-- Textures, terrain, the lot, slabs, driveways and dimensions
+- Textures, terrain, the lot, driveways, balconies, decks, and the settings for dimensions
 - Skylights and dormers, which have kinds in family 6 and 70
 - The numbers marked as not known above
 - The records have bytes that the program never filled in, so two plans with the same contents can differ in a thousand places
