@@ -54,7 +54,7 @@ CC-SURVeyor. No open reader was found. The program can also write DXF.
 
 ## Technical specification
 
-From the manual, and checked with both samples and with 17 surveys that were made in the program for this page, with known contents. For those the program's own DXF files and plots were compared too: all 195 points, 58 lines and 24 curves agree, apart from one curve of exactly 180 degrees that the program itself draws in two ways (see below).
+From the manual, and checked with both samples and with 18 surveys that were made in the program for this page, with known contents. For those the program's own DXF files and plots were compared too: all 223 points, 64 lines and 25 curves agree, apart from a point on a layer that was switched off and a curve of exactly 180 degrees that the program itself draws in two ways (see below for both).
 
 Coordinates are **north first and then east**, except in `.tic` files. Bearings are only typed and printed, and no file holds one.
 
@@ -74,7 +74,7 @@ Coordinates are **north first and then east**, except in `.tic` files. Bearings 
 
 **A curve doesn't say which way it goes round.** The program and its manual take the short way, and a reader should too. That is right for curves below 180 degrees, and the program's own command for a turning circle makes two curves of what would be more. But a longer curve can be typed, and then the points are right and the curve is on the wrong side: one of 200 degrees comes back as 160 on the other side, on the screen, in the plot and in the DXF. At exactly 180 degrees both sides are equally long. There the DXF had the side that was typed, and the screen and the plot had the other.
 
-So a reader should give a warning for a curve of 180 degrees, within a small tolerance. A longer one can't be recognised from the curve alone. A hint is a line that touches the curve at its end: if the curve turns sharply back there, the long way was probably meant. In all the files seen, 21 curves have such a line, and none turns back.
+So a reader should give a warning for a curve of 180 degrees, within a small tolerance. A longer one can't be recognised from the curve alone. A hint is a line that touches the curve at its end: if the curve turns sharply back there, the long way was probably meant. In all the files seen, 22 curves have such a line, and none turns back.
 
 A byte 1A can stand at the end. Of the files seen, only the sample in the newer archive has it.
 
@@ -106,7 +106,7 @@ Written when a plan is plotted. One setting on each line, with commas:
 
 | Lines | Contents |
 |---|---|
-| `CROSS`, `PTNO`, `ELEV`, `DESC`, `LINE` | what is plotted: marks, numbers, heights, descriptions, lines. Then `-1` for on or `0` for off, and 0 |
+| `CROSS`, `PTNO`, `ELEV`, `DESC`, `LINE` | what is plotted: marks, numbers, heights, descriptions, lines. Then `-1` for on, and 0 |
 | the seven layers by name, then `NET`, `CONTIC`, `CONTOUR` | `-1` for on or `0` for off, and the number of the pen |
 | `PenOption` | 2 in all files, for a plotter with several pens |
 | `Scale` | feet on the ground for an inch on paper |
@@ -114,15 +114,15 @@ Written when a plan is plotted. One setting on each line, with commas:
 | `PlotSize` | 1 for an A sheet |
 | `PrTextHt` | height of the text on a printer, `-1` in all files |
 
-A layer that is off in the plotting half of the program, CC-PLOT, is also left out of the DXF it writes, so a DXF can have less in it than the survey. CC-COGO, the half for calculating and drawing, has its own switches for the screen. The `.lay` file has no mark for them.
+**What is on a layer that is off is missing from the plots and from the DXF**, so a DXF can have less in it than the survey. The switches belong to CC-PLOT, the plotting half of the program. CC-COGO, the half for calculating and drawing, has its own, still shows such a layer, and exports its points to `.ccx`. The `.lay` file has no mark for either. In a survey where only the centre of a curve was on a layer that was off, the curve was still drawn, since it goes by the layer of its first point.
 
 ### Points for exchange, `.ccx`
 
-One point on each line: number, north, east, height, description, with commas. The manual says that -999999 stands for no height. Lines and curves aren't in it.
+One point on each line: number, north, east, height, description, with commas. -999999 stands for no height. Lines and curves aren't in it.
 
 ## Open questions and notes
 
-- The `0` for off in `.set` files was seen in the program, for one layer, but no file with it was at hand to check. In the 17 files read for this page everything is on. That a DXF leaves such a layer out is also in the manual
+- Whether the parts of a plot, such as `CROSS`, are marked with `0` too when they are off. It was seen for a layer only
 - Other values of `PenOption`, `PlotSize` and `PrTextHt`
 - Files with more than 99 points weren't seen
 
