@@ -98,10 +98,10 @@ From the help texts of the DOS programs, which list the same things:
 
 The start of the header is from the article on FCW. The rest was worked out from two groups of files:
 
-- 92 drawings with known contents, made with the demo of FastCAD 32, version 5.16. They were compared with pictures of the program's screen, and some with its DXF
+- 131 drawings with known contents, made with the demo of FastCAD 32, version 5.16. They were compared with pictures of the program's screen, and some with its DXF
 - 19 found drawings, of versions 5.06 (3), 5.21 (1) and 6.03 (15). Most of the last are maps from Campaign Cartographer
 
-All 111 are read to the last byte. Where the two groups differ, the text says which version it means. Nothing here was checked against a version 6 program.
+All 150 are read to the last byte. Where the two groups differ, the text says which version it means. Nothing here was checked against a version 6 program.
 
 | Offset | Size | Contents |
 |---|---|---|
@@ -127,7 +127,7 @@ It is 24 bytes long when the byte at 47 is 21 or 23, and 28 bytes when it is 24.
 |---|---|---|
 | 0 | 0 | u32 length |
 | 4 | 4 | u8 kind |
-| 5 | 5 | u8 flags: 1 arrow at the start, 2 arrow at the end, 0x40 inside another object. Version 6.03 has more, not worked out |
+| 5 | 5 | u8 flags: 1 arrow at the start, 2 arrow at the end, 0x40 inside another object. In 6.03 most objects inside others don't have 0x40, some outside have it, and there are more flags that were not worked out |
 | 6 | 7 | u8 colour |
 | | 8 | u8 second colour, nearly always the same |
 | 8 | 12 | u16 layer |
@@ -179,7 +179,7 @@ Kinds 17, 18, 28 and 29 hold other objects. In 5.x these are inside the length o
 | 37 | u8, not used |
 | 38 | the points |
 
-Start and end count pieces along the path. The whole path is 0 to n - 1 when it is open and 0 to n when it is closed, with n points. Point 0 is the first.
+Start and end count pieces along the path. The whole path is 0 to n - 1 when it is open and 0 to n when it is closed, with n points. A closed straight path that 5.16 read from a DXF ends at n - 1, but its last side is still drawn. So close a path whenever 0x80 is set. Point 0 is the first.
 
 At `u = i + f`, with f from 0 to 1, take the points a, b, c, d with the numbers i - 1 to i + 2. In a closed path the numbers go round. In an open one, the point before the first is `2 P0 - P1`, and the one after the last is `2 Pn-1 - Pn-2`. That makes an open B-spline begin and end at its first and last point.
 
@@ -197,7 +197,7 @@ Trimming in 5.16:
 - A smooth path keeps all its points, and only start or end changes, such as 0 to 2.7375. The points left out still bend the curve
 - A closed smooth path that is broken becomes open, with points repeated: 5 points became 9, with the range 1.8843 to 2.7375
 
-In 6.03, 156 of 2,633 open B-splines are cut. 139 closed straight paths end at n - 1 instead of n, which may mean that the last side isn't drawn. In four of the 6.03 files, 39 paths have bytes left over at the end, which look like points that were removed.
+In 6.03, 156 of 2,633 open B-splines are cut. 139 closed straight paths end at n - 1 instead of n. They are all in one file and on one layer, and were once in groups, so they may come from a DXF too, but nothing in the file proves it. In four of the 6.03 files, 39 paths have bytes left over at the end, which look like points that were removed.
 
 #### Text
 
@@ -209,7 +209,7 @@ In 6.03, 156 of 2,633 open B-splines are cut. 139 closed straight paths end at n
 | 38 | f32 width compared with normal |
 | 42 | f32 angle |
 | 46 | f32 distance between lines, in percent of the height. 150, sometimes 100 in 6.03 |
-| 50 | u8 style: 1 letters below each other, 16 bold, 32 italic, 64 underlined, 128 struck out. 32 is not in the test drawings |
+| 50 | u8 style: 1 letters below each other, 16 bold, 32 italic, 64 underlined, 128 struck out. |
 | 54 | u8 where the text sits on its point |
 | 56 | the text, `0D 0A` between lines, ended by 0 |
 
@@ -223,7 +223,7 @@ Kinds 20 to 23 start the same way:
 |---|---|
 | 24 | u16 font |
 | 26 | u16 arrowhead |
-| 28 | u16 flags: 0x8000 radius, 0xC000 diameter; 0x1000 in slanting and angular ones; 0x10 and 0x40 were set together for "show tolerance" and "text along the line" |
+| 28 | u16 flags: 0x8000 radius, 0xC000 diameter; 0x1000 in slanting and angular ones; 0x10 text along the line; 0x40 tolerance shown |
 | 30 | f32 height of the text |
 | 34 | f32 length of the arrow |
 | 38 | f32 gap at the measured point |
@@ -245,7 +245,7 @@ The measured number is not in the file. It is worked out from the points, unless
 
 #### Symbols and attributes
 
-The matrix takes a point of the definition to its place in the drawing. An object of colour 31 in a definition takes the colour of the placed symbol; the other colours stay. Text and line widths grow with the symbol, but hatches keep their distances. Dashes were seen to do the same, though no test drawing of that was kept.
+The matrix takes a point of the definition to its place in the drawing. An object of colour 31 in a definition takes the colour of the placed symbol; the other colours stay. Text and line widths grow with the symbol. Hatches keep their distances, and dashes their length, also when it is on paper.
 
 An attribute has a tag, a question that the program asks when the symbol is placed, and an answer:
 
@@ -288,13 +288,25 @@ In 5.16, new layers, line styles and fills are numbered from 256.
 | 2 | picture | u16, then the path of a BMP file. The picture itself isn't in the drawing |
 | 3 | symbol | f32 distance in x and y, f32 scale in x and y, f32 angle in radians, name of the symbol |
 
-A hatch is not tied to the shape's own points. In 5.16 it starts at a corner of the upright box around the finished shape, moved by x and y. For a hatch at 30 degrees this was the lower left corner, in seven shapes, also in turned, scaled and mirrored symbols. The one set at 100 degrees started at the upper left corner. So a hatch moves with its shape, but doesn't turn or scale with it. Which corner other angles use wasn't tested.
+A hatch is not tied to the shape's own points. In 5.16 one of its lines goes through a corner of the upright box around the finished shape, moved by x and y:
+
+| Angle | Corner | Lines |
+|---|---|---|
+| 0 to 90 | lower left | rising |
+| over 90, under 135 | upper left | falling, steep |
+| 135 to under 180 | lower right | falling, flat |
+
+One rule gives all three. A rising line can start at the lower left or upper right corner, and a falling one at the upper left or lower right. Of the two, the program takes the left one for steep lines and the lower one for flat lines. For rising lines both are the lower left. The proportions of the shape don't matter. This was measured to a pixel at 17 angles on a wide shape and 4 on a high one. The change comes after 133 and no later than 135.
+
+Over 180 degrees the lines are mirrored: 200 in the file is drawn as 160, and 340 as 20. The corner is that of the angle as drawn.
+
+So a hatch moves with its shape, but doesn't turn or scale with it, also in a placed symbol.
 
 Unused bytes can hold bits of memory. Stop a name at its 0 and a table at its end.
 
 #### Colours
 
-The 256 colours of 5.16, read from the screen, as RGB with 8 in a row. The stored test picture has only 62 colours, so single values could not be checked again. 31 looks like 30, but takes the colour of the symbol. Whether 6.03 has the same colours is not known.
+The 256 colours of 5.16, read from the screen, as RGB with 8 in a row. All were checked against a second picture of the screen. 31 has no colour of its own and shows the one drawn before it, here 30, or that of the symbol. Whether 6.03 has the same colours is not known.
 
 ```
   0 000000 00ff00 e00000 0000ff ffff00 00ffff ff00ff af00ff
@@ -338,6 +350,13 @@ The DXF of 5.16 is a good check of positions, but not of everything:
 - A curve becomes short straight pieces, 8 for each piece, with its own points as the frame
 - Hatches, dots and pictures are gone, and groups are taken apart
 - A hidden layer comes out as an ordinary one. A frozen layer stays frozen
+- Colours 41 to 255 keep their number, but AutoCAD's colours of those numbers are different ones. The DWG has the same fault. The colours 0 to 40 get other numbers, which are:
+
+```
+250   3   1   5   2   4   6 212  20 150  30  24  62  78   8   7
+  9 250 252 253 254  22 144  60 242  19 143 137 163  41 130 130
+ 39  38  37  27  18  17  16  34  25
+```
 
 ### FCD and EC
 
@@ -357,7 +376,7 @@ Only what the small C program writes is known. The first line is a file name. Ea
 
 ## Sources
 
-- 92 drawings made for this page with the demo of FastCAD 32, version 5.16, with pictures of its screen and its DXF
+- 131 drawings made for this page with the demo of FastCAD 32, version 5.16, with pictures of its screen and its DXF
 - Date limit: a sample from 1988 on [DiscMaster](https://discmaster.textfiles.com/search?format=fastCAD)
 - [dexvert: `src/format/image/fastCAD.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/fastCAD.js)
 - <https://fastcad2.com/>
