@@ -139,7 +139,7 @@ The 15 line styles of the program are `FFFF`, `F0F0`, `FBFB`, `CCCC`, `EEEE`, `F
 
 Closed surfaces are filled and hide what is behind them. The program sorts them by the distance of their centres and draws the farthest first. The filling starts at the centre and spreads up to the lines, so with several outlines the centre says which part is filled. If the user gives no point, the centre is the first point of the outline, and the filling can go wrong.
 
-A closed surface can have several rows of points, and they aren't always separate outlines. In 15 surfaces of the samples the rows are pieces of one outline, such as a line and an arc, so join the rows whose ends meet before filling. Other rows are closed in themselves, and make a hole or a second part. A few have loose ends. Nothing makes sure that a face is flat: 117 closed surfaces in the samples aren't.
+A closed surface can have several rows of points, and they aren't always separate outlines. In 15 surfaces of the samples the rows are pieces of one outline, such as a line and an arc, so join the rows whose ends meet before filling. Two rows can start at the same end, and then one has to be turned round. That is so in 11 of the 15. Other rows are closed in themselves, and make a hole or a second part. A few have loose ends. Nothing makes sure that a face is flat: 117 closed surfaces in the samples aren't.
 
 Open surfaces only have lines. A line of text is one open surface with a row of points for each stroke, and a dimension is three: arrows and line, the two side lines, and the text. The words, the font and the measured number aren't stored. Parts are copied in as open surfaces too, with no link to their file.
 
@@ -159,7 +159,7 @@ A closed surface ends with 33, an open one with 34, each followed by the surface
 
 `.lyr` has 16 bytes for each layer, in the order of their numbers: 15 letters of name, then `X` if it is shown or `-` if not. The drawing has no names of layers.
 
-The program writes this file beside a new drawing, but looks for it in the working folder when it loads one, and then the names are lost and hidden layers show. A reader should look beside the drawing, and say so if the file is missing or too short.
+The program writes this file beside a new drawing, but looks for it in the program's own folder when it loads one. If the drawing is somewhere else, the names are lost and hidden layers show. A reader should look beside the drawing, and say so if the file is missing or too short.
 
 ### Parts and fonts
 
