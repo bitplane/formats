@@ -57,7 +57,7 @@ The [description of the repository](https://github.com/antimatter15/splat/blob/b
 
 ## Related formats
 
-The source of the data is normally a [PLY](../p/ply-polygon-file-format.md) file. Several other compact forms for the same kind of scene exist, among them KSPLAT, SPZ and SOG; they are different formats.
+The source of the data is normally a [PLY](../p/ply-polygon-file-format.md) file. Several other compact forms for the same kind of scene exist, among them [KSPLAT](../k/ksplat-gaussian-splats.md), [SPZ](../s/spz-gaussian-splats.md) and [SOG](../s/sog-gaussian-splats.md); they are different formats.
 
 ## Technical specification
 

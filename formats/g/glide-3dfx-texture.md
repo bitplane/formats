@@ -56,7 +56,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Related formats
 
-None recorded yet.
+- [View3DX model](../v/view3dx-3dx.md): a model format whose viewer reads these textures
 
 ## Technical specification
 

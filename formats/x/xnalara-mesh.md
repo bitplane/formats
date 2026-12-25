@@ -63,7 +63,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [XNALara pose](../x/xnalara-pose.md) and [XNALara scene](../x/xnalara-scene.md): other files of the same program
 
 ## Technical specification
 

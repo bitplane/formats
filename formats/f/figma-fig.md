@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Adobe XD document](../a/adobe-xd.md): the documents of another program for screen designs
 
 ## Technical specification
 

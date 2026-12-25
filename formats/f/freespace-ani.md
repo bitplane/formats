@@ -60,6 +60,8 @@ None recorded yet.
 
 ## Related formats
 
+[FreeSpace model](../f/freespace-pof.md) is the model format of the same games.
+
 [Windows Animated Cursor](../w/windows-animated-cursor.md) shares only the ending.
 
 ## Technical specification

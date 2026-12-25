@@ -65,6 +65,8 @@ None recorded yet.
 
 [Descent 3 room](../d/descent-3-room.md) is another model format of the same game.
 
+[Descent 3 texture (OGF)](../d/descent-3-ogf.md) holds its pictures.
+
 ## Technical specification
 
 Numbers have 32 bits and are stored low byte first. A vector is three floats. A string is a 32-bit length and the text.

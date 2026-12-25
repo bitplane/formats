@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [Descent 3 texture (OGF)](../d/descent-3-ogf.md): pictures of the same game
 
 ## Technical specification
 

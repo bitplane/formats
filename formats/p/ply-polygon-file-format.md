@@ -60,7 +60,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [PlayCanvas compressed PLY](../p/playcanvas-compressed-ply.md): a use of this format for packed Gaussian splats
 
 ## Technical specification
 

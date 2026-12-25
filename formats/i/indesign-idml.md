@@ -73,6 +73,7 @@ None recorded yet.
 - [Adobe InDesign document (INDD)](../i/indesign-indd.md): the binary documents of the same program.
 - [Scribus](../s/scribus.md): the documents of a program that opens these files.
 - [DesignCraft document](../d/designcraft.md): another layout program with its own format.
+- [Adobe UCF](../a/adobe-ucf.md): the kind of ZIP package that this format uses.
 
 ## Technical specification
 

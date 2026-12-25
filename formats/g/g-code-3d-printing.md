@@ -65,6 +65,7 @@ None recorded yet.
 
 - [MakerBot instruction file](../m/makerbot-instruction-file.md): movements in JSON.
 - [Chitubox sliced model (CTB, CBDDLP)](../c/chitubox-ctb-cbddlp.md): layers as pictures, for resin printers.
+- [Resin printer ZIP with G-code](../r/resin-printer-g-code-zip.md): commands and layer pictures in one archive.
 
 ## Technical specification
 

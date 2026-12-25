@@ -41,7 +41,7 @@ The first four bytes, a 32-bit little-endian number:
 - **CBDDLP / PHOTON:** one bit per pixel. Grey edges are made from several sets of layers, each with another exposure threshold.
 - **CTB:** 7-bit grey in one set of layers. Version 3 adds settings for each layer, version 4 more settings and layers beyond 4 GB, version 5 a description of the resin.
 - **Encrypted CTB:** another arrangement. The settings, and parts of the pictures, are encrypted with AES, and a signature stands at the end. UVtools reads it; the layout is not described here.
-- **PHZ:** a relative with another arrangement of fields, described in catibo's [phz.adoc](https://github.com/cbiffle/catibo/blob/b573b189255960b0954f2d0f4bda284bda7fed79/doc/phz.adoc).
+- **[PHZ](../c/chitubox-phz.md):** a relative with another arrangement of fields, described in catibo's [phz.adoc](https://github.com/cbiffle/catibo/blob/b573b189255960b0954f2d0f4bda284bda7fed79/doc/phz.adoc).
 
 ## What opens it
 

@@ -74,6 +74,7 @@ None recorded yet.
 ## Related formats
 
 - [Valve studiomdl data (SMD, VTA)](../v/valve-studiomdl-data-smd.md) – the older text form for models and animations
+- [Source engine model (MDL)](../v/valve-source-model-mdl.md) – the compiled model of the same engine
 
 ## Technical specification
 

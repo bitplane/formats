@@ -75,6 +75,7 @@ None recorded yet.
 ## Related formats
 
 - [Quake map source (MAP)](../q/quake-map.md): the text form of the same maps, for the compilers
+- [Valve Map Format (VMF)](../v/valve-map-format-vmf.md): the later format of the same editor, a text
 - [J.A.C.K. map (JMF)](../j/jackhammer-map-jmf.md): the format of a later editor
 - [Quake and Half-Life map (BSP 29 and 30)](../q/quake-bsp.md): the compiled map
 

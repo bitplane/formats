@@ -70,6 +70,7 @@ None recorded yet.
 ## Related formats
 
 - [DDS](../d/directdraw-surface.md): Microsoft's texture format, with the same DXT packing
+- [Source engine model (MDL)](../v/valve-source-model-mdl.md): the models that use these textures
 
 ## Technical specification
 
