@@ -30,7 +30,7 @@ Bytes 0 to 13 are `B1 04 00 00`, the text `vesbld` and `0A D7 A3 3C`. The length
 
 ## Versions and variants
 
-Only files from a demo of version 1.0, 1995, were seen: 13 of the maker's and 31 that were drawn in it for this page.
+Only files from a demo of version 1.0, 1995, were seen: 13 of the maker's and 33 that were drawn in it for this page.
 
 ## What opens it
 
@@ -120,9 +120,11 @@ All sizes in the second record are in inches.
 | half sphere | *D* / 2 |
 | flat | 0 |
 
+The program works with the same depths for elliptical and torispherical heads: its form for a liquid has a button that fills a head, and the numbers it puts in agree to the last digit. Its picture draws some of these heads up to 0.4 inches flatter, so go by the formulas and not by the picture.
+
 ### Details
 
-One record each. Text 1 is the lower or left joint of the part it is fixed to, text 2 the sort, text 3 a name, and text 4 the distance from that joint in feet. It isn't counted from zero. In a head at the lower end the distance can be negative, for liquid or insulation that begins in the curve.
+One record each. Text 1 is the lower or left joint of the part it is fixed to, text 2 the sort, text 3 a name, and text 4 the distance from that joint in feet. It isn't counted from zero. For a nozzle on a head text 4 is something else, see below. In a head at the lower end the distance can be negative, for liquid or insulation that begins in the curve.
 
 | Sort | Detail | Texts from 5 on |
 |---|---|---|
@@ -144,17 +146,17 @@ Sizes are in inches unless the table says otherwise. The first tray is at the di
 
 **The angle of a nozzle** is in degrees around the vessel. In the program's picture of a standing vessel 0 is at the right and 180 at the left, and in one that lies 0 is on top and 180 underneath. The picture has only three places for them, right, left and front, and draws 90 and 270 alike.
 
-A nozzle on a head is drawn in the middle of it, along the axis, whatever its distance and angle are. In three of the maker's samples such nozzles have distances of 18, 20 and 60 on heads 4 and 12 feet wide. That can't be feet along the vessel. It is probably the distance from the axis, in inches.
+**For a nozzle on a head, text 4 is the distance from the middle of the head, in inches.** The nozzle points along the axis of the vessel and starts on the curve at that place. In a standing vessel the picture moves it to the right at 0 degrees and to the left at 180, and draws it in the middle at 90.
 
 A nozzle's size is the nominal one: a 4 inch nozzle is 4.5 inches wide outside. That number is not in the file, and neither are the measures of a steel profile or how far a nozzle sticks out. A reader needs the tables of the standards. The program's own picture does without: it draws the pipe as wide and as long as the nominal size, with a flange twice as wide and a quarter as thick.
 
 ## Open questions and notes
 
-- All 13 samples of the maker and the 31 made for this page were read. The rule for the start of the parts holds in all 44, and the parts form an unbroken row in each
-- The 31 were made in the demo with known contents, and each kind of part and detail in the tables is in at least one of them. The parts and details agree with what was typed
-- Each of the 31 was drawn from its file alone and laid over the program's own picture. The outlines agree within 2 pixels almost everywhere, at 2 to 7 pixels for an inch. Half spheres have the depth that the formula gives. Some elliptical and torispherical heads are up to 0.4 inches flatter in the picture, which is 1 to 3 pixels
-- That the diameter is the inside one rests on the label in the program. The picture doesn't show the wall
-- The distance of a nozzle on a head, as said above
+- All 13 samples of the maker and the 33 made for this page were read. The rule for the start of the parts holds in all 46, and the parts form an unbroken row in each
+- The 33 were made in the demo with known contents, and each kind of part and detail in the tables is in at least one of them. The parts and details agree with what was typed
+- 31 of them were drawn from their files alone and laid over the program's own picture. The outlines agree within 2 pixels almost everywhere, at 2 to 7 pixels for an inch. The flatter heads are off by 1 to 3 pixels. Half spheres have the depth that the formula gives
+- The diameter is the inside one by its label in the program and by a report: for a shell of 40 inches and 5 feet the program gives a volume of 75398.2 cubic inches, which is that of a cylinder 40 inches wide, and the weight of a wall outside of it
+- Nozzles on heads were measured in the picture of one vessel: 18, 12, 6 and 20 in the file came out at 18.0, 12.1, 5.9 and 20.0 inches. Such a nozzle on a vessel that lies wasn't tried
 - Whether 90 or 270 degrees is the front
 - The number at byte 22, perhaps the number of heading lines
 - Whether the full program writes the same file
