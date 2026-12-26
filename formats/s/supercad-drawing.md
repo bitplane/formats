@@ -72,7 +72,7 @@ None recorded yet.
 
 ## Technical specification
 
-The layout was worked out from 20 files with known contents. A second reader, written from this description, takes all of them and the four of the maker to the last byte, and its pictures of nine drawings lie on the program's screen.
+The layout was worked out from 23 files with known contents. A second reader, written from this description, takes all of them and the four of the maker to the last byte, and its pictures of nine drawings lie on the program's screen.
 
 Everything is i16 or u32, high byte first. **Lengths and places in the file count words of 2 bytes.**
 
@@ -132,11 +132,17 @@ Arcs go anticlockwise from the start angle to the end angle. A whole circle goes
 | begin, end | 0 plain, 1 arrow, 2 round |
 | pattern | 0 white, 1 to 7 greys, 8 black, 9 to 23 pictures such as bricks, 24 to 35 hatchings. They look like the Atari's own patterns: 1 to 24 of its dots, and then 1 to 11 of its hatchings (a guess, by eye) |
 
-**The fill from a point** has no outline in the file. The program works it out each time it draws: it spreads from the point to what was drawn before it. With a gap in the outline it fills the whole sheet, which is what the program shows too. So a reader has to draw all earlier records first, or find the outline among them.
+**The fill from a point** has no outline in the file. The program works it out each time it draws: it spreads from the point to what was drawn before it. If it finds a way out, it goes on to the next closed outline or the edge of the sheet. So a reader has to draw all earlier records first.
+
+It goes by the dots on the screen **at the present zoom**, so one file has several right pictures. After opening, the program shows the normal view, with 4 units to a dot.
+
+- A dashed or dotted outline doesn't hold the fill, whatever its type. This was seen with types 2 to 6 in the normal view and with 2 to 4 zoomed in once. With type 5 the program hung there, so 5 and 6 aren't known
+- A gap holds if no dot in it stays empty. In one drawing with gaps of 1, 2, 3, 4, 6 and 8 units, only 8 leaked in the normal view, 4 and more with 2 units to a dot, and 2 and more with 1 unit to a dot
+- All 18 of these cases come out right if positions are rounded down to dots, and not if they are rounded to the nearest dot or up. As it's only one drawing, this is still a guess. By this rule a gap of 5 to 7 units holds or leaks in the normal view, depending on where it is
 
 **Text:** n, x and y of the lower left corner, style, height, turn, then n bytes of text that end in a zero, then n again. n is always even. The style adds up 1 bold, 2 light, 4 slanted, 8 underlined, 16 outlined and 32 shadow. The height is in points of the Atari's font: 5, 9, 10, 16, 18 or 22, which the program calls 1.5, 3, 4, 5, 6 and 9 mm. The turn is 0, 900, 1800 or 2700.
 
-**Placed symbol:** number of the symbol file (1 to 3), number of the symbol in it, x and y of its middle, its width and height after turning, turn (in steps of 900), mirror (1 upside down, 2 left to right), and scale in tenths. To draw it, mirror first, then turn, then scale, then move. Texts in it keep their size and are never mirrored. It is a link: when a symbol is deleted from its library, all copies vanish.
+**Placed symbol:** number of the symbol file (1 to 3), number of the symbol in it, x and y of its middle, its width and height after turning, turn (in steps of 900), mirror (1 upside down, 2 left to right), and scale in tenths. To draw it, mirror first, then turn, then scale, then move. Texts in it keep their size and are never mirrored. It is a link: when a symbol is deleted from its library, all copies vanish from the screen. Their records stay in the layer and are still counted at its start, so expect numbers of symbols that don't exist, and draw nothing there.
 
 ### Symbol file
 
@@ -164,7 +170,7 @@ Each symbol, in words:
 
 ## Open questions and notes
 
-- Whether a dashed outline, or one with a gap of less than a dot, stops a fill
+- Whether dashed lines of types 5 and 6 hold a fill at a closer zoom
 - The word that is always 3 in a layer, and the one that is always 10 in a symbol
 - Exact dots of the patterns, dashes, arrows and letters
 
