@@ -15,7 +15,7 @@ registry_ids:
   wikidata: ["Q28205464"]
   loc: []
   dexvert: ["photoStudio"]
-opened_by: "PNGCrushCS only"
+opened_by: "unproven decoder only"
 status: researched
 needs: ["date"]
 ---

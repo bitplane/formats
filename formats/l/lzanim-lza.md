@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "AI-written decoder only"
+opened_by: "unproven decoder only"
 status: researched
 needs: ["samples", "the date of version 1"]
 ---

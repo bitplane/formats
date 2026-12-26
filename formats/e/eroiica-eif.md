@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["eroiicaEIF"]
-opened_by: "PNGCrushCS only"
+opened_by: "unproven decoder only"
 status: researched
 needs: ["date", "versions", "specification", "original software"]
 ---

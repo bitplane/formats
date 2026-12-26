@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "PNGCrushCS only"
+opened_by: "unproven decoder only"
 status: researched
 needs: ["date", "versions", "samples", "documentation"]
 ---

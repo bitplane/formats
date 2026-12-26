@@ -2,6 +2,9 @@
 {%- when "library" -%}programming libraries
 {%- when "open tool" -%}open-source programs
 {%- when "closed program only" -%}closed programs only
+{%- when "original software" -%}only the program it was made for
+{%- when "unproven decoder only" -%}only decoders that nobody has checked
+{%- when "documentation only" -%}no program we know of, but it is documented
 {%- when "nothing found" -%}nothing we know of
 {%- else -%}{{ include.by | escape }}
 {%- endcase -%}

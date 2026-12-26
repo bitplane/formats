@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "viewer or converter"
+opened_by: "closed program only"
 status: researched
 needs: ["reverse engineering"]
 ---

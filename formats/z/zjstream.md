@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "foo2zjs"
+opened_by: "open tool"
 status: researched
 needs: ["date", "samples", "documentation", "second reader"]
 ---

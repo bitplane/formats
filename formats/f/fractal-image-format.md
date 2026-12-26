@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["fractalImageFormat"]
-opened_by: "AI-written decoder and PNGCrushCS only"
+opened_by: "unproven decoder only"
 status: researched
 needs: ["date", "specification"]
 ---

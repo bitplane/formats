@@ -15,7 +15,7 @@ registry_ids:
   wikidata: ["Q28207028"]
   loc: []
   dexvert: ["pixia"]
-opened_by: "PNGCrushCS only"
+opened_by: "unproven decoder only"
 status: researched
 needs: []
 ---

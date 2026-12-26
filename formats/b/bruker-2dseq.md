@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "library; open tool"
+opened_by: "library"
 status: researched
 needs: ["first release date", "maker's documentation", "layout of files older than the visu_pars file"]
 ---

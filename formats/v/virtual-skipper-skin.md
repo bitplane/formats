@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "viewer or converter"
+opened_by: "open tool"
 status: researched
 needs: ["samples"]
 ---

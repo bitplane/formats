@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["funPhotor"]
-opened_by: "PNGCrushCS only"
+opened_by: "unproven decoder only"
 status: researched
 needs: ["date"]
 ---

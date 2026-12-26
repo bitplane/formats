@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "unknown"
+opened_by: "nothing found"
 status: researched
-needs: ["date", "samples", "developer"]
+needs: ["date", "samples", "developer", "software that opens it"]
 ---
 
 # Nintendo 3DS banner (CBMD)

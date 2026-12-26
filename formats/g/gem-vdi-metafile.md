@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["gemMetafile"]
-opened_by: "AI-written decoder only"
+opened_by: "unproven decoder only"
 status: researched
 needs: ["reverse engineering"]
 ---

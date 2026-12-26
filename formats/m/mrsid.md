@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: ["fdd000031", "fdd000184"]
   dexvert: ["mrSIDImage"]
-opened_by: "PNGCrushCS only"
+opened_by: "unproven decoder only"
 status: researched
 needs: ["specification"]
 ---

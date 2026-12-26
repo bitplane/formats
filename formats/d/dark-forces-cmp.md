@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "the original game"
+opened_by: "original software"
 status: researched
 needs: ["date", "samples", "original software"]
 ---

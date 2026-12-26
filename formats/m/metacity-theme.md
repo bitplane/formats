@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "original software; open tool"
+opened_by: "open tool"
 status: researched
 needs: ["first release", "samples", "which programs read which version"]
 ---

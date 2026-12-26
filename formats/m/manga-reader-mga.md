@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "original software only"
+opened_by: "original software"
 status: researched
 needs: ["date", "developer", "readers", "samples"]
 ---

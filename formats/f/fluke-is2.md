@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "open tool; library"
+opened_by: "library"
 status: researched
 needs: ["date", "the maker's own description", "thermal sections of the Ti55FT and FLXP320 cameras"]
 ---

@@ -15,7 +15,7 @@ registry_ids:
   wikidata: ["Q105857657"]
   loc: []
   dexvert: []
-opened_by: "open tool; library"
+opened_by: "library"
 status: researched
 needs: ["samples", "the date of InDesign CS4"]
 ---

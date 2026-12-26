@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "open tool; library"
+opened_by: "library"
 status: researched
 needs: ["a file with an odd width, to settle the padding of the rows", "whether the game itself wants an even width"]
 ---

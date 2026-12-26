@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["windowsFAXCover"]
-opened_by: "AI-written decoder only"
+opened_by: "unproven decoder only"
 status: researched
 needs: ["date", "samples", "reverse engineering"]
 ---

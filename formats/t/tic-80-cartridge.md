@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "the maker's own program, which is open"
+opened_by: "open tool"
 status: researched
 needs: ["samples"]
 ---

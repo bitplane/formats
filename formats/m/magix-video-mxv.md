@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "open tool; library"
+opened_by: "library"
 status: researched
 needs: ["first release", "a file with interlaced pictures", "the chunks MXJVCO64 and MXJVPD64"]
 ---

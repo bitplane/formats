@@ -6,7 +6,7 @@
   var plain = function (s) { return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); };
 
   // Keep in step with _includes/opened_by.html
-  var OPENED = { "library": "programming libraries", "open tool": "open-source programs", "closed program only": "closed programs only", "nothing found": "nothing we know of" };
+  var OPENED = { "library": "programming libraries", "open tool": "open-source programs", "closed program only": "closed programs only", "original software": "only the program it was made for", "unproven decoder only": "only decoders that nobody has checked", "documentation only": "no program, but documented", "nothing found": "nothing we know of" };
 
   // A smaller number is a better match; -1 is none.
   function rank(r, text) {

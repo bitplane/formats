@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "open tool; library"
+opened_by: "library"
 status: researched
 needs: ["the camera and the maker behind the name NC", "meaning of the other header bytes", "samples"]
 ---
