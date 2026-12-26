@@ -39,6 +39,7 @@ The files of the demo differ from the full game. There the value 85 has to be ta
 | Program | What it does |
 |---|---|
 | [QFG5Extractor](https://github.com/sariousness/QFG5Extractor/blob/f6643ebcdf142a97ed86e3185b60631abaeb135c/README.md) (C#) | Turns an `.IMG` file with its `.NOD` file into a BMP and back. |
+| [jragonfire](https://github.com/sje-mse/jragonfire/blob/88e5814f1d22368e4d92d2bf203e630df4589bb8/scripts/rippanoramas.py) (Python) | turns the backgrounds into PNG |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -53,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-Quest for Glory V: Dragon Fire.
+Quest for Glory V: Dragon Fire. At the Internet Archive: [the two CDs](https://archive.org/details/quest-for-glory-v-sierra-1998) and [the demo](https://archive.org/details/QuestForGloryVDragonFireDemo), both of 1998. They were not opened for this page.
 
 ## Related formats
 
@@ -96,5 +97,6 @@ The notes say that the stored height is twice the useful height and that the low
 
 ## Sources
 
+- [jragonfire, `rippanoramas.py`](https://github.com/sje-mse/jragonfire/blob/88e5814f1d22368e4d92d2bf203e630df4589bb8/scripts/rippanoramas.py)
 - [re-notes.MD](https://github.com/sariousness/QFG5Extractor/blob/f6643ebcdf142a97ed86e3185b60631abaeb135c/re-notes.MD) in the repository of QFG5Extractor
 - [PanoConverter.cs](https://github.com/sariousness/QFG5Extractor/blob/f6643ebcdf142a97ed86e3185b60631abaeb135c/src/Resources/Panorama/PanoConverter.cs)

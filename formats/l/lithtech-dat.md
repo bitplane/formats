@@ -51,6 +51,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
+- The engine's own code in ltjs, a further development of the released engine: [`de_mainworld.cpp`](https://github.com/bibendovsky/ltjs/blob/46aca1800c8b8d6761bc9314dcd8330f82c77998/engine/runtime/world/src/de_mainworld.cpp) reads one world mesh of the Jupiter engine.
+- The tool that writes such worlds: [`PCWorldPacker.cpp`](https://github.com/jsj2008/lithtech/blob/0eab18289bed72879eddb648d3311075b108cf46/tools/PreProcessor/Packer_PC/PCWorldPacker.cpp) in lithtech. Not read for this page.
+- [`worldbsp.cpp`](https://github.com/nolffan/nolfsrc/blob/4e5ec5fbcee4fa8058cfea60e790f54b8022d9e6/src/engine/server/worldbsp.cpp) in nolfsrc, the program of No One Lives Forever built again from source. Not read for this page.
 - Structure of version 85 written for Kaitai Struct: [lithtech_dat.ksy](https://github.com/leoschur/kaitai_lithtech_dat_struct/blob/563d4de2915cc0a0232d0eec840bfb7990d522ec/lithtech_dat.ksy).
 - Readers of versions 66 and 70 in C#: [WorldReader.cs](https://github.com/burmaraider/DAT-Reader/blob/59706e9c2b7e7a49fd81a2bbf92923f106ad9c47/Assets/Scripts/DATv70/WorldReader.cs), [WorldBsp.cs](https://github.com/burmaraider/DAT-Reader/blob/59706e9c2b7e7a49fd81a2bbf92923f106ad9c47/Assets/Scripts/DATv70/WorldBsp.cs), [WorldPoly.cs](https://github.com/burmaraider/DAT-Reader/blob/59706e9c2b7e7a49fd81a2bbf92923f106ad9c47/Assets/Scripts/DATv70/WorldPoly.cs).
 - Reader of version 70 in Pascal: [ltworldreader.pas](https://github.com/thecanonmaster/LTWorldConverter/blob/42aaaa7d074069f0ac89e0b48425aba0537bdf77/ltworldreader.pas), [ltworlddata.pas](https://github.com/thecanonmaster/LTWorldConverter/blob/42aaaa7d074069f0ac89e0b48425aba0537bdf77/ltworlddata.pas), [ltworldobject.pas](https://github.com/thecanonmaster/LTWorldConverter/blob/42aaaa7d074069f0ac89e0b48425aba0537bdf77/ltworldobject.pas).
@@ -62,7 +65,16 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+[lithtech](https://github.com/jsj2008/lithtech/blob/0eab18289bed72879eddb648d3311075b108cf46/README.md) holds the source code of the Jupiter engine, which by its README was released under the GPL, with the maker's tools, among them the [level editor DEdit](https://github.com/jsj2008/lithtech/tree/0eab18289bed72879eddb648d3311075b108cf46/tools/DEdit) and the [program that makes the finished worlds](https://github.com/jsj2008/lithtech/tree/0eab18289bed72879eddb648d3311075b108cf46/tools/PreProcessor).
+
+Games with such files at the Internet Archive:
+
+- [Shogo: Mobile Armor Division](https://archive.org/details/shogo-mobile-armor-division-win) (1998)
+- [Blood II: The Chosen](https://archive.org/details/blood-ii-the-chosen_202605) (1998)
+- [The Operative: No One Lives Forever](https://archive.org/details/The_Operative_No_One_Lives_Forever_USA) (2000)
+- [No One Lives Forever 2](https://archive.org/details/No_One_Lives_Forever_2_A_Spy_in_H.A.R.M.s_Way_USA) (2002)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -175,6 +187,9 @@ The objects stand at their own position: a 32-bit count, then for each object a 
 
 ## Sources
 
+- [ltjs, `de_mainworld.cpp`](https://github.com/bibendovsky/ltjs/blob/46aca1800c8b8d6761bc9314dcd8330f82c77998/engine/runtime/world/src/de_mainworld.cpp)
+- [nolfsrc, README](https://github.com/nolffan/nolfsrc/blob/4e5ec5fbcee4fa8058cfea60e790f54b8022d9e6/README.md)
+- [lithtech, README](https://github.com/jsj2008/lithtech/blob/0eab18289bed72879eddb648d3311075b108cf46/README.md)
 - Date: <https://en.wikipedia.org/wiki/LithTech>
 - [ltworldtree.pas](https://github.com/thecanonmaster/LTWorldConverter/blob/42aaaa7d074069f0ac89e0b48425aba0537bdf77/ltworldtree.pas), the bits of the world tree
 - [LTWorldConverter, README](https://github.com/thecanonmaster/LTWorldConverter/blob/42aaaa7d074069f0ac89e0b48425aba0537bdf77/README.md), versions 56 and 70

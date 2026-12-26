@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # LithTech binary model (LTB)
@@ -30,7 +30,7 @@ A Windows file starts with two 16-bit numbers, 1 and 9 (`01 00 09 00`). Four 32-
 
 ## Versions and variants
 
-None recorded.
+The engine reads the model versions 23 to 25. Boxes with 68 bytes came with version 24.
 
 ## What opens it
 
@@ -44,6 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
+- The engine's own code in ltjs, a further development of the released engine: [`ltb.h`](https://github.com/bibendovsky/ltjs/blob/46aca1800c8b8d6761bc9314dcd8330f82c77998/engine/runtime/model/src/ltb.h) for the start of the file, [`model_load.cpp`](https://github.com/bibendovsky/ltjs/blob/46aca1800c8b8d6761bc9314dcd8330f82c77998/engine/runtime/model/src/model_load.cpp) for the rest.
 - Readers in the Blender add-on: [Windows](https://github.com/haekb/io_scene_lithtech/blob/11c8a299ab1c628c3e8442217bbc8d3945272540/src/reader_ltb_pc.py), [PlayStation 2](https://github.com/haekb/io_scene_lithtech/blob/11c8a299ab1c628c3e8442217bbc8d3945272540/src/reader_ltb_ps2.py).
 - Template for a hex editor: [pc_ltb.bt](https://github.com/haekb/io_scene_lithtech/blob/11c8a299ab1c628c3e8442217bbc8d3945272540/research/pc_ltb.bt).
 - Noesis plug-in: [fmt_LithTech_ltb.py](https://github.com/mrpostiga/noesis-plugins-official/blob/249d6ed953de3caf40376c8113e2bcd2b7a43a2d/finale00/fmt_LithTech_ltb.py).
@@ -54,7 +55,13 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+[lithtech](https://github.com/jsj2008/lithtech/blob/0eab18289bed72879eddb648d3311075b108cf46/README.md) holds the source code of the Jupiter engine, which by its README was released under the GPL, with the maker's tools, among them the [model editor ModelEdit](https://github.com/jsj2008/lithtech/tree/0eab18289bed72879eddb648d3311075b108cf46/tools/ModelEdit).
+
+Games with such files at the Internet Archive:
+
+- [No One Lives Forever 2](https://archive.org/details/No_One_Lives_Forever_2_A_Spy_in_H.A.R.M.s_Way_USA) (2002)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -68,9 +75,12 @@ This is the layout of the Windows files. All numbers are little-endian; a text i
 
 | Offset | Size | Meaning |
 |---|---|---|
-| 0 | 2 | kind of file: 1 = model |
+| 0 | 1 | kind of file, see below |
+| 1 | 1 | not used |
 | 2 | 2 | version of the container: 9 |
-| 4 | 16 | four numbers, meaning not known |
+| 4 | 1 | reserved |
+| 5 | 3 | not used |
+| 8 | 12 | three numbers, reserved |
 | 20 | 4 | version of the model: 23, 24 or 25 |
 | 24 | 4 | number of key frames |
 | 28 | 4 | number of animations |
@@ -84,6 +94,8 @@ This is the layout of the Windows files. All numbers are little-endian; a text i
 | 60 | 4 | number of sockets |
 | 64 | 4 | number of weight sets |
 | 68 | 4 | number of texts |
+
+Kinds of file: 1 model for Windows, 2 model for PlayStation 2, 3 model for Xbox, 4 ABC model, 5 and 6 render styles for Windows and PlayStation 2, 7 render object for Windows.
 
 After this table come the length of all texts, the size of the data for animated corners and of the other animation data (32 bits each), the command text, a float with the inner radius, and a 32-bit number of boxes with 64 bytes each (68 bytes from version 24). Then the rest of the file follows without section names: number of pieces and the pieces, the bones, the weight sets, the child models, the animations, the sockets and the animation bindings, each list after its 32-bit count. The bones have no count of their own. The count of the child models is one too high, because the model itself is counted. Weight sets and bindings are built as in [LithTech model (ABC)](../l/lithtech-abc.md); a child model has only a name, and a socket has a scale (three floats) at its end.
 
@@ -138,6 +150,8 @@ If there are fewer values than key frames, the last value stays.
 
 ## Sources
 
+- [ltjs, `ltb.h`](https://github.com/bibendovsky/ltjs/blob/46aca1800c8b8d6761bc9314dcd8330f82c77998/engine/runtime/model/src/ltb.h), [`model.h`](https://github.com/bibendovsky/ltjs/blob/46aca1800c8b8d6761bc9314dcd8330f82c77998/engine/runtime/model/src/model.h) and [`model_load.cpp`](https://github.com/bibendovsky/ltjs/blob/46aca1800c8b8d6761bc9314dcd8330f82c77998/engine/runtime/model/src/model_load.cpp)
+- [lithtech, README](https://github.com/jsj2008/lithtech/blob/0eab18289bed72879eddb648d3311075b108cf46/README.md)
 - Date: <https://en.wikipedia.org/wiki/The_Operative:_No_One_Lives_Forever>
 - [io_scene_lithtech, README](https://github.com/haekb/io_scene_lithtech/blob/11c8a299ab1c628c3e8442217bbc8d3945272540/README.md), which kinds are read
 - [msLTBImporter, README](https://github.com/crskycode/msLTBImporter/blob/be8a04c5365746c46a1d7804909e04a741d86b44/README.md)

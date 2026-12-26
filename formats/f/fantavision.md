@@ -31,7 +31,7 @@ Drawn animations from Fantavision, a program that first came out for the Apple I
 
 ## Versions and variants
 
-The versions for the Amiga and for DOS (`.mve`) have different files. The program also exists for the Apple II and the Apple IIGS; nothing was found about their files.
+The versions for the Amiga and for DOS (`.mve`) have different files. The program also exists for the Apple II and the Apple IIGS; nothing was found about the layout of their files. On the Apple II, side 2 of the disk holds the movies.
 
 ## What opens it
 
@@ -43,6 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
+- [Fantavision (Reloaded)](https://github.com/Michaelangel007/apple2_fantavision_reloaded/blob/cb4aa516a44a7e340e06e75559d1b999b3089880/README.md), a long study of the Apple II program: how it starts, how the disk is protected and how to copy it, which files lie where on the disk. The file of a movie is an open question there too.
 - [`FantForm.h`](https://web.archive.org/web/20091121222117/http://amigan.1emu.net/reg/FANT.txt) (archived), by Steve Hales for Broderbund
 - [fantavision-converter: README](https://github.com/jaymanu79/fantavision-converter/blob/02981ad152f9d7b2c2de544abbb5ee915eeda6d1/README.md): what its author learned from Broderbund's player and from files
 

@@ -51,6 +51,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
+- [nolfsrc](https://github.com/nolffan/nolfsrc/blob/4e5ec5fbcee4fa8058cfea60e790f54b8022d9e6/README.md), the program of No One Lives Forever built again from source: [`cmodelload.cpp`](https://github.com/nolffan/nolfsrc/blob/4e5ec5fbcee4fa8058cfea60e790f54b8022d9e6/src/engine/lithtech/cmodelload.cpp) and [`modelnew.cpp`](https://github.com/nolffan/nolfsrc/blob/4e5ec5fbcee4fa8058cfea60e790f54b8022d9e6/src/engine/server/modelnew.cpp) belong to its handling of models. Not read for this page.
 - Templates for a hex editor: [version 6](https://github.com/haekb/io_scene_lithtech/blob/11c8a299ab1c628c3e8442217bbc8d3945272540/research/pc_abc_v6.bt), [general](https://github.com/haekb/io_scene_lithtech/blob/11c8a299ab1c628c3e8442217bbc8d3945272540/research/pc_abc.bt), [version 13](https://github.com/haekb/io_scene_lithtech/blob/11c8a299ab1c628c3e8442217bbc8d3945272540/research/pc_abc_v13.bt).
 - Reader of versions 9 to 13: [reader_abc_pc.py](https://github.com/haekb/io_scene_lithtech/blob/11c8a299ab1c628c3e8442217bbc8d3945272540/src/reader_abc_pc.py).
 - Noesis plug-in: [fmt_LithTech_abc.py](https://github.com/mrpostiga/noesis-plugins-official/blob/249d6ed953de3caf40376c8113e2bcd2b7a43a2d/finale00/fmt_LithTech_abc.py).
@@ -61,7 +62,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+[lithtech](https://github.com/jsj2008/lithtech/blob/0eab18289bed72879eddb648d3311075b108cf46/README.md) holds the source code of the Jupiter engine, which by its README was released under the GPL, with the maker's tools, among them the [model editor ModelEdit](https://github.com/jsj2008/lithtech/tree/0eab18289bed72879eddb648d3311075b108cf46/tools/ModelEdit).
+
+Games with such files at the Internet Archive:
+
+- [Shogo: Mobile Armor Division](https://archive.org/details/shogo-mobile-armor-division-win) (1998)
+- [Blood II: The Chosen](https://archive.org/details/blood-ii-the-chosen_202605) (1998)
+- [The Operative: No One Lives Forever](https://archive.org/details/The_Operative_No_One_Lives_Forever_USA) (2000)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -130,10 +139,12 @@ The mesh stands in the section `Geometry`: lowest and highest corner, a 32-bit n
 
 - The Noesis plug-in and the Blender add-on agree on the layout of the pieces and bones.
 - The add-on says that models come out mirrored along the X axis in Blender and are turned back when saved. So the engine uses the other handedness.
-- No One Lives Forever uses one of the versions 9 to 12; which one, and which games use version 13, was not found.
+- No One Lives Forever uses one of the versions 9 to 12; which one, and which games use version 13, was not found. The code of nolfsrc should answer the first question.
 
 ## Sources
 
+- [nolfsrc, README](https://github.com/nolffan/nolfsrc/blob/4e5ec5fbcee4fa8058cfea60e790f54b8022d9e6/README.md)
+- [lithtech, README](https://github.com/jsj2008/lithtech/blob/0eab18289bed72879eddb648d3311075b108cf46/README.md)
 - Date: <https://en.wikipedia.org/wiki/LithTech>
 - [io_scene_lithtech, README](https://github.com/haekb/io_scene_lithtech/blob/11c8a299ab1c628c3e8442217bbc8d3945272540/README.md), versions and games
 - [ABCD, README](https://github.com/thecanonmaster/ABCD/blob/0c653f2403e4a404dbbfbd6c6689f3f3719d4767/README.md), version 12

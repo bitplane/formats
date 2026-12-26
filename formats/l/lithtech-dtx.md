@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # LithTech DTX texture
@@ -48,6 +48,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
+- The engine's own code in ltjs, a further development of the released engine: [`dtxmgr.h`](https://github.com/bibendovsky/ltjs/blob/46aca1800c8b8d6761bc9314dcd8330f82c77998/engine/runtime/shared/src/dtxmgr.h), with the header, the flags and notes on each field, and [`dtxmgr.cpp`](https://github.com/bibendovsky/ltjs/blob/46aca1800c8b8d6761bc9314dcd8330f82c77998/engine/runtime/shared/src/dtxmgr.cpp)
 - [js-lithtech-parser, `lithtech_dtx.rs`](https://github.com/jerry4718/js-lithtech-parser/blob/f2c1c02e70a9c00356d6b487617bcb45324a50ee/src/dtx/lithtech_dtx.rs): header, formats and sections
 - [DAT-Reader, `DTX.cs`](https://github.com/burmaraider/DAT-Reader/blob/59706e9c2b7e7a49fd81a2bbf92923f106ad9c47/Assets/Scripts/DATv70/DTX.cs): header and flags
 - [lithtools, `DTX.md`](https://github.com/nolffan/lithtools/blob/db7e5370365f583ed1724016eb486dff7e97ac7a/plugins/blender/docs/DTX.md): a written description of all versions; most commits of this repository are marked as written with Claude
@@ -56,11 +57,19 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Eight textures of the level editor](https://github.com/jsj2008/lithtech/tree/0eab18289bed72879eddb648d3311075b108cf46/tools/DEdit/res), such as [`Light.dtx`](https://github.com/jsj2008/lithtech/blob/0eab18289bed72879eddb648d3311075b108cf46/tools/DEdit/res/Light.dtx), version −5
 
 ## Original software
 
-None recorded yet.
+[lithtech](https://github.com/jsj2008/lithtech/blob/0eab18289bed72879eddb648d3311075b108cf46/README.md) holds the source code of the Jupiter engine, which by its README was released under the GPL, with the maker's tools: [dtxutil](https://github.com/jsj2008/lithtech/tree/0eab18289bed72879eddb648d3311075b108cf46/tools/dtxutil), [DtxView](https://github.com/jsj2008/lithtech/tree/0eab18289bed72879eddb648d3311075b108cf46/tools/DtxView), [DtxOptimizer](https://github.com/jsj2008/lithtech/tree/0eab18289bed72879eddb648d3311075b108cf46/tools/DtxOptimizer) and a [preview for the Windows Explorer](https://github.com/jsj2008/lithtech/tree/0eab18289bed72879eddb648d3311075b108cf46/tools/DtxShellEx).
+
+Games with such files at the Internet Archive:
+
+- [Blood II: The Chosen](https://archive.org/details/blood-ii-the-chosen_202605) (1998)
+- [The Operative: No One Lives Forever](https://archive.org/details/The_Operative_No_One_Lives_Forever_USA) (2000)
+- [No One Lives Forever 2](https://archive.org/details/No_One_Lives_Forever_2_A_Spy_in_H.A.R.M.s_Way_USA) (2002)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -88,7 +97,7 @@ Numbers are stored with the low byte first. The header of versions −5 and −3
 | 27 | 1 | levels to leave out on cards without S3TC |
 | 28 | 1 | levels to leave out in menus |
 | 29 | 1 | priority |
-| 30 | 4 | scale of the detail texture, a float |
+| 30 | 4 | scale of the detail texture, a float; the engine adds 1 to it, so 0 means 1 |
 | 34 | 2 | angle of the detail texture in degrees |
 | 36 | 128 | command string |
 
@@ -141,11 +150,13 @@ The levels follow the header one after another, the largest first. Each has half
 
 - Game Extractor has a grey variant for files whose width and height are both zero: it skips 6 bytes and then reads width, height and number of levels again. The other readers don't mention it.
 - lithtools says that no known file has version −4.
-- DAT-Reader explains flag bits 0 and 2 in other words than lithtools: bit 0 as shining parts with the opacity as mask, bit 2 as used only in the tools.
-- The names of the flags come from the readers; what an old engine really does with each isn't tested here.
+- DAT-Reader explains flag bit 0 as shining parts with the opacity as mask. The engine's own code says only that the texture has colours of full brightness. Bit 2 is for the tools, by the same code.
+- The engine's code gives bit 6 as never saved. It has a limit of 1,024 dots for a side and of 8 levels.
 
 ## Sources
 
+- [ltjs, `dtxmgr.h`](https://github.com/bibendovsky/ltjs/blob/46aca1800c8b8d6761bc9314dcd8330f82c77998/engine/runtime/shared/src/dtxmgr.h)
+- [lithtech, README](https://github.com/jsj2008/lithtech/blob/0eab18289bed72879eddb648d3311075b108cf46/README.md)
 - [js-lithtech-parser, `lithtech_dtx.rs`](https://github.com/jerry4718/js-lithtech-parser/blob/f2c1c02e70a9c00356d6b487617bcb45324a50ee/src/dtx/lithtech_dtx.rs)
 - [DAT-Reader, `DTX.cs`](https://github.com/burmaraider/DAT-Reader/blob/59706e9c2b7e7a49fd81a2bbf92923f106ad9c47/Assets/Scripts/DATv70/DTX.cs)
 - [lithtools, `DTX.md`](https://github.com/nolffan/lithtools/blob/db7e5370365f583ed1724016eb486dff7e97ac7a/plugins/blender/docs/DTX.md)

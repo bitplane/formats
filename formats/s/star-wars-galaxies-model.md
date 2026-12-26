@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool; library"
 status: researched
-needs: ["sample files", "meaning of the records that no reader explains"]
+needs: ["sample files"]
 ---
 
 # Star Wars Galaxies model
@@ -33,8 +33,8 @@ Star Wars Galaxies, an online game by Sony Online Entertainment, keeps its model
 ## Versions and variants
 
 - **MSH** (`MESH`): a fixed object.
-- **MGN** (`SKMG`): an object that is moved by a skeleton. It can also hold variants of its shape. One of the readers accepts the versions 0003 and 0004.
-- **SKT** (`SKTM`): one skeleton. A file may begin with `SLOD` instead. It then holds several skeletons with a falling number of joints for use at a growing distance.
+- **MGN** (`SKMG`): an object that is moved by a skeleton. It can also hold variants of its shape. The program of the game reads the versions 0002, 0003 and 0004.
+- **SKT** (`SKTM`): one skeleton, version 0001 or 0002. A file may begin with `SLOD` instead. It then holds several skeletons with a falling number of joints for use at a growing distance.
 - **APT**: a tiny file that only names another file, usually a model.
 - **LOD** (`DTLA`): names several files with the same object in different degrees of detail.
 
@@ -44,12 +44,22 @@ Star Wars Galaxies, an online game by Sony Online Entertainment, keeps its model
 |---|---|
 | [meshLib](https://github.com/apathyboy/meshlib/tree/30f9331debbd88b13975bf966f9033c65feff399) (C++) | reads MSH, MGN, SKT, APT, shader files and more of the game's files, and shows the models |
 | [SWGModelExporter](https://github.com/philm001/SWGModelExporter/tree/e58425d1a6c48522e147eea5831d0f4de332e4e3) (C++, partly written with the help of AI) | takes models, skeletons and movements out of the game's archives and writes them as FBX |
+| [io_scene_swg](https://github.com/nostyleguy/io_scene_swg_msh/tree/99e335a596b820e9b4df40eb96cd384caa831533) (Blender add-on) | reads and writes MSH (versions 0004 and 0005), MGN, SKT, LOD and buildings (POB), and writes APT, SAT and LMG |
+| [SWGVulkanClient](https://github.com/maddogg221/SWGVulkanClient/tree/c098e0c4cffccd6eb4c809b785405f03b646ec6b) (C++) | a new client for the game that reads its models; by its own words written without copying code |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-No description by the maker was found. The layout is known from people who worked it out from the files. The author of meshLib writes that he began the library to find out how the MSH file is built.
+The program code of the game itself is on GitHub, in versions that players have developed further: [CSRC](https://github.com/SWG-Titan/CSRC/tree/f865892233a9d286e1497bafa47b88274abc4a75) and [titan-client](https://github.com/BubbaJoeX/titan-client/tree/b2a533c6fdd31ca1e0bc7d279c9a8cdb831a7e02). These files read the models:
+
+- [`SkeletalMeshGeneratorTemplate.cpp`](https://github.com/SWG-Titan/CSRC/blob/f865892233a9d286e1497bafa47b88274abc4a75/src/engine/client/library/clientSkeletalAnimation/src/shared/appearance/SkeletalMeshGeneratorTemplate.cpp): MGN
+- [`BasicSkeletonTemplate.cpp`](https://github.com/SWG-Titan/CSRC/blob/f865892233a9d286e1497bafa47b88274abc4a75/src/engine/client/library/clientSkeletalAnimation/src/shared/appearance/BasicSkeletonTemplate.cpp): SKT
+- [`MeshAppearanceTemplate.cpp`](https://github.com/SWG-Titan/CSRC/blob/f865892233a9d286e1497bafa47b88274abc4a75/src/engine/client/library/clientObject/src/shared/appearance/MeshAppearanceTemplate.cpp): MSH (not read for this page)
+- [`Iff.cpp`](https://github.com/SWG-Titan/CSRC/blob/f865892233a9d286e1497bafa47b88274abc4a75/src/engine/shared/library/sharedFile/src/shared/Iff.cpp): the nested records
+- [`MODELING.md`](https://github.com/SWG-Titan/CSRC/blob/f865892233a9d286e1497bafa47b88274abc4a75/MODELING.md): how to make MSH and MGN files with Maya 8 and the exporter for it, which is in the same repository
+
+Other people worked the layout out from the files. The author of meshLib writes that he began the library to find out how the MSH file is built.
 
 ## Samples
 
@@ -57,7 +67,14 @@ None found that is offered freely. The files are part of the game.
 
 ## Original software
 
-The game Star Wars Galaxies for Windows. Its servers were closed in December 2011, according to [Wikipedia](https://en.wikipedia.org/wiki/Star_Wars_Galaxies).
+The game Star Wars Galaxies for Windows. Its servers were closed in December 2011, according to [Wikipedia](https://en.wikipedia.org/wiki/Star_Wars_Galaxies). At the Internet Archive:
+
+- [An Empire Divided](https://archive.org/details/LucasArts_Star_Wars_Galaxies_An_Empire_Divided_Win98SE_2004_Eng), three CDs
+- [The Total Experience](https://archive.org/details/star-wars-galaxies-the-total-experience), discs and the installed game folder, so the model files are in it
+- [10-Day Trial](https://archive.org/details/Nova_SWGalaxiesTrial_USA)
+- [Star Wars Galaxies Tools](https://archive.org/details/swgsource-v-3.0.1), a collection of tools, source code and server
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -121,10 +138,15 @@ Then follow:
 | `NORM` | directions of the surface, three decimal numbers each |
 | `DOT3`, optional | number of entries in 4 bytes, then four decimal numbers each, used for bump mapping |
 | `FORM BLTS`, optional | shape variants, each in a `FORM BLT ` |
-| `OZN `, `FOZC`, `OZC `, `ZTO `, optional | names and small numbers. No reader uses them |
+| `FORM HPTS`, optional | places where other things are fixed: `STAT` for those that stay the same, `DYN` for those that a shape variant can move |
+| `OZN `, optional | names of the zones of the body that clothing can hide |
+| `FOZC`, optional | the zones that must all be hidden for the whole model to be hidden: a count, then numbers in the list `OZN `, 2 bytes each |
+| `OZC `, optional | sets of zones, each with a count and numbers in the list `OZN `, 2 bytes each |
+| `ZTO `, optional | the zones that this model itself hides, 2 bytes each |
 | `FORM PSDT` | one for each part with its own shader |
+| `FORM TRTS`, optional | textures that are put together while the game runs |
 
-A shape variant begins with `INFO`: number of changed places, number of changed directions, name. `POSN` and `NORM` then give for each change the number of the entry in 4 bytes and three decimal numbers.
+A shape variant begins with `INFO`: number of changed places, number of changed directions, name. `POSN` and `NORM` then give for each change the number of the entry in 4 bytes and three decimal numbers. `DOT3` can do the same for bump mapping, and `HPTS` moves fixing places: number (2 bytes), place, turn.
 
 A part `PSDT` holds:
 
@@ -134,11 +156,12 @@ A part `PSDT` holds:
 | `PIDX` | number of points in 4 bytes, then for each the index of its place |
 | `NIDX` | for each point the index of its direction |
 | `DOT3`, optional | for each point the index in the list `DOT3` |
+| `VDCL`, optional | a colour for each point: opacity, red, green, blue, 1 byte each |
 | `TXCI` | two numbers of 4 bytes: sets of texture places, and numbers in each |
 | `FORM TCSF`, in it `TCSD` | for each point two decimal numbers |
 | `FORM PRIM` | `INFO` with the number of lists, then the lists of triangles |
 
-A list of triangles is called `ITL ` or `OITL`. Both begin with the number of triangles in 4 bytes. Each triangle has three indices of 4 bytes that count in the points of this part, not in the places of the whole model. In `OITL` a number of 2 bytes stands before each triangle and says to which group it belongs.
+A list of triangles is called `ITL ` or `OITL`. Both begin with the number of triangles in 4 bytes. Each triangle has three indices of 4 bytes that count in the points of this part, not in the places of the whole model. In `OITL` a number of 2 bytes stands before each triangle. It is the number of a set in `OZC `: the triangle isn't drawn when these zones are hidden.
 
 ### SKT
 
@@ -152,17 +175,19 @@ A list of triangles is called `ITL ` or `OITL`. Both begin with the number of tr
 | `RPRE`, `RPST` | two turns of four decimal numbers, one applied before and one after the turn of a movement |
 | `BPTR` | place at rest, three decimal numbers |
 | `BPRO` | turn at rest, four decimal numbers |
+| `BPMJ` | only in version 0001: a matrix for each joint. The program reads it but doesn't use it, and works it out itself |
 | `JROR` | order in which the turns about the axes are applied, 4 bytes |
 
 ## Open questions and notes
 
-- The two readers don't agree on the order of the four numbers of a turn. meshLib calls them x, y, z, w. SWGModelExporter takes w first and then x, y, z. The second one uses the values to write skeletons, while the first one only shows them, so the second order is more likely.
-- What the records `OZN `, `FOZC`, `OZC ` and `ZTO ` are for is open.
-- There are more readers of these files. Those that refer to the source code of the game itself were not used for this page.
+- The four numbers of a turn are w, x, y, z in this order, as the program of the game reads them. SWGModelExporter does the same. meshLib calls them x, y, z, w, which is wrong.
 - The movement files (ANS) and the archives (TRE) of the game are not described here.
 
 ## Sources
 
+- Program code of the game: [`SkeletalMeshGeneratorTemplate.cpp`](https://github.com/SWG-Titan/CSRC/blob/f865892233a9d286e1497bafa47b88274abc4a75/src/engine/client/library/clientSkeletalAnimation/src/shared/appearance/SkeletalMeshGeneratorTemplate.cpp), [`BasicSkeletonTemplate.cpp`](https://github.com/SWG-Titan/CSRC/blob/f865892233a9d286e1497bafa47b88274abc4a75/src/engine/client/library/clientSkeletalAnimation/src/shared/appearance/BasicSkeletonTemplate.cpp), [`Iff.cpp`](https://github.com/SWG-Titan/CSRC/blob/f865892233a9d286e1497bafa47b88274abc4a75/src/engine/shared/library/sharedFile/src/shared/Iff.cpp)
+- [io_scene_swg, README](https://github.com/nostyleguy/io_scene_swg_msh/blob/99e335a596b820e9b4df40eb96cd384caa831533/README.md)
+- [SWGVulkanClient, README](https://github.com/maddogg221/SWGVulkanClient/blob/c098e0c4cffccd6eb4c809b785405f03b646ec6b/README.md)
 - [meshLib](https://github.com/apathyboy/meshlib/tree/30f9331debbd88b13975bf966f9033c65feff399), a copy of the library by Kenneth R. Sewell III (Xunil): [readme](https://github.com/apathyboy/meshlib/blob/30f9331debbd88b13975bf966f9033c65feff399/README.md), [msh.cpp](https://github.com/apathyboy/meshlib/blob/30f9331debbd88b13975bf966f9033c65feff399/meshLib/msh.cpp), [mshVertexData.cpp](https://github.com/apathyboy/meshlib/blob/30f9331debbd88b13975bf966f9033c65feff399/meshLib/mshVertexData.cpp), [skmg.cpp](https://github.com/apathyboy/meshlib/blob/30f9331debbd88b13975bf966f9033c65feff399/meshLib/skmg.cpp), [sktm.cpp](https://github.com/apathyboy/meshlib/blob/30f9331debbd88b13975bf966f9033c65feff399/meshLib/sktm.cpp), [apt.cpp](https://github.com/apathyboy/meshlib/blob/30f9331debbd88b13975bf966f9033c65feff399/meshLib/apt.cpp), [sht.cpp](https://github.com/apathyboy/meshlib/blob/30f9331debbd88b13975bf966f9033c65feff399/meshLib/sht.cpp), [base.cpp](https://github.com/apathyboy/meshlib/blob/30f9331debbd88b13975bf966f9033c65feff399/meshLib/base.cpp)
 - [SWGModelExporter](https://github.com/philm001/SWGModelExporter/tree/e58425d1a6c48522e147eea5831d0f4de332e4e3): [IFF_file.cpp](https://github.com/philm001/SWGModelExporter/blob/e58425d1a6c48522e147eea5831d0f4de332e4e3/IFF_file.cpp), [mesh_file.cpp](https://github.com/philm001/SWGModelExporter/blob/e58425d1a6c48522e147eea5831d0f4de332e4e3/mesh_file.cpp), [mgn_parser.cpp](https://github.com/philm001/SWGModelExporter/blob/e58425d1a6c48522e147eea5831d0f4de332e4e3/parsers/mgn_parser.cpp), [skt_parser.cpp](https://github.com/philm001/SWGModelExporter/blob/e58425d1a6c48522e147eea5831d0f4de332e4e3/parsers/skt_parser.cpp)
 - [Wikipedia: Star Wars Galaxies](https://en.wikipedia.org/wiki/Star_Wars_Galaxies)

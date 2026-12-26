@@ -43,6 +43,7 @@ There is no signature. The first number is the coding, 0 to 4, the second the nu
 | Program | What it does |
 |---|---|
 | [QFG5Extractor](https://github.com/sariousness/QFG5Extractor/blob/f6643ebcdf142a97ed86e3185b60631abaeb135c/README.md) (C#) | Shows and exports the frames of the first group of a file. |
+| [jragonfire](https://github.com/sje-mse/jragonfire/blob/88e5814f1d22368e4d92d2bf203e630df4589bb8/scripts/ripviews.py) (Python) | turns the pictures of GRA files into PNG |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -57,7 +58,7 @@ None recorded yet.
 
 ## Original software
 
-Quest for Glory V: Dragon Fire.
+Quest for Glory V: Dragon Fire. At the Internet Archive: [the two CDs](https://archive.org/details/quest-for-glory-v-sierra-1998) and [the demo](https://archive.org/details/QuestForGloryVDragonFireDemo), both of 1998. They were not opened for this page.
 
 ## Related formats
 
@@ -97,5 +98,6 @@ Every line starts at its own first pixel; nothing carries over from the line bef
 
 ## Sources
 
+- [jragonfire, `ripviews.py`](https://github.com/sje-mse/jragonfire/blob/88e5814f1d22368e4d92d2bf203e630df4589bb8/scripts/ripviews.py)
 - [re-notes.MD](https://github.com/sariousness/QFG5Extractor/blob/f6643ebcdf142a97ed86e3185b60631abaeb135c/re-notes.MD) in the repository of QFG5Extractor
 - [GraConverter.cs](https://github.com/sariousness/QFG5Extractor/blob/f6643ebcdf142a97ed86e3185b60631abaeb135c/src/Resources/Gra/GraConverter.cs)
