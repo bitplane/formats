@@ -61,6 +61,7 @@ None recorded yet.
 
 ## Related formats
 
+- [WindowBlinds animation (NWA)](../w/windowblinds-animation.md), the moving pictures of hybrid Dreams
 - [WindowBlinds skin](../w/windowblinds-skin.md), by the same maker. The `.nwa` pictures of hybrid Dreams can be made with its skin editor.
 
 ## Technical specification

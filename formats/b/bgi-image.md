@@ -3,7 +3,7 @@ id: bgi-image
 name: "BGI image"
 also_known_as: ["Borland Graphics Interface image"]
 kinds: ["vector"]
-extensions: ["bgi", "icn"]
+extensions: ["bgi", "icn", "bit"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Borland"]
@@ -43,6 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [deark: `misc2.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c), module `ripicon`
+- [File format of Borland BIT/bitmap saved via BGI API](http://aimstec.com/docs/Borland_BGI-BIT_file_format.pdf) by Arnoud Mulder, November 2026: the header, the order of the planes, the two spare bytes at the end, and files with several pictures of one size. It names `.bit` as the most used ending
 
 ### More links
 
@@ -50,6 +51,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
+- [Four files](http://aimstec.com/docs/samples/BIT/) next to that description: three `.icn` and one `.bgi` with several pictures
 - <http://cd.textfiles.com/qasports/MINIGOLF/> → HOLE*.BGI
 See also [RIPscrip Icon](../r/ripscrip-icon.md).
 
@@ -75,3 +77,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/BGI_image), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt)
 - [deark: `misc2.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c)
+- [File format of Borland BIT/bitmap saved via BGI API](http://aimstec.com/docs/Borland_BGI-BIT_file_format.pdf)

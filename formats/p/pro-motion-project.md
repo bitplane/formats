@@ -51,10 +51,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Pro Motion 4.0.1](https://archive.org/details/pm401ed_zip) (1999) for Windows. The package was not unpacked for this page, and whether this version already saves projects isn't known.
 
 ## Related formats
 
+- [Pro Motion animation (MWF)](../p/pro-motion-animation.md)
 - [Pro Motion tile map](../p/pro-motion-tile-map.md)
 - [Pro Motion sprite](../p/pro-motion-sprite.md)
 - [FLI / FLC (Autodesk Animator)](../f/fli-flc.md)

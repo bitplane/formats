@@ -5,7 +5,7 @@ also_known_as: ["QLabel", "GoDEX label"]
 kinds: ["vector"]
 extensions: ["ezpx"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["GoDEX"]
 first_released: "unknown"
 date_basis: "no source"
@@ -31,6 +31,7 @@ The root element is `<PrintJob>`, and its first child is `<QLabelSDKVersion>`.
 ## Versions and variants
 
 - Files from versions 1.2, 1.3 and 1.5 of the program part called "QLabel SDK" were seen. The newer one has other text types (`WindowText`, `GdiWindowTextBox`) and more attributes
+- An older form of the label ends in `.ezp`. It is a binary file, not XML, and begins with `00 00 C8 42` and the text `Ezpl Pro`. TrID saw this in four files
 
 ## What opens it
 
@@ -43,6 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
+- [TrID: GoLabel document](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/e/ezp-golabel.trid.xml), the first bytes of the older `.ezp` files
 - [GoLabel On-line Help](https://totalcomp.com/image/manual_pdf/GoDex-User-Manual.pdf), the user manual. It names the ending but doesn't describe the file
 - [importers.py](https://github.com/cluo86/rasterezpl/blob/644d99a82aa27fac373932fe304aaf9e04e4cf29/src/rasterezpl/importers.py) of rasterezpl, with notes on the elements that it uses
 
@@ -95,3 +97,4 @@ The text types give the font in `FontCmd`, as name and size in points. Barcodes 
 - Date: no source
 - [GoLabel On-line Help](https://totalcomp.com/image/manual_pdf/GoDex-User-Manual.pdf)
 - [importers.py](https://github.com/cluo86/rasterezpl/blob/644d99a82aa27fac373932fe304aaf9e04e4cf29/src/rasterezpl/importers.py)
+- [TrID: GoLabel document](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/e/ezp-golabel.trid.xml)

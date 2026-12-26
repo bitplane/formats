@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "date", "versions", "specification"]
+needs: ["date", "versions", "specification"]
 ---
 
 # WindowBlinds skin (UIS)
@@ -34,7 +34,7 @@ A `.uis` file is a text file with section names in square brackets, such as `[Ti
 - **UIS2** is the advanced kind. Title bars and borders can have any size, and the frame can have shadows and see-through parts.
 - Skins can also have *per-pixel* frames, with an alpha channel. SkinStudio imports PNG files for them.
 
-The lists of file endings name `.wba` for a packed skin. No description of that file was found.
+A `.wba` file is a ZIP archive with one skin in it. This comes from 23 skins of the Customization Museum (see Samples): each has exactly one `.uis` file and between 163 and 649 files in all. The pictures are BMP and TGA in all 23, and nearly all have PNG and AVI files too. Nine have [`.nwa` animations](../w/windowblinds-animation.md).
 
 ## What opens it
 
@@ -54,14 +54,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - [windowblinds-modern](https://github.com/YellowAfterlife/windowblinds-modern), a skin with two styles that needs WindowBlinds. Not opened, except for its description.
+- [Skins for WindowBlinds](https://archive.org/details/customization-museum-wincustomize-windowblinds), saved from WinCustomize by the Customization Museum. The item has a list of the skins, and they can be fetched one by one
 
 ## Original software
 
-None recorded yet.
+- [WindowBlinds 0.97](https://archive.org/details/wblnd97a_zip) (1999) for Windows. The package was not unpacked for this page.
+- [WindowBlinds 4](https://archive.org/details/tucows_280082_WindowBlinds) (2004), the free version for Windows 2000 and XP. The package was not unpacked for this page.
 
 ## Related formats
 
-None known.
+- [WindowBlinds animation (NWA)](../w/windowblinds-animation.md)
+- [DeskScapes Dream](../d/deskscapes-dream.md)
 
 ## Technical specification
 
@@ -125,3 +128,4 @@ This comes from the help of SkinStudio 6, which describes the screens of that pr
 - [SkinStudio help: Skinning the Start Bar](https://archive.stardock.com/products/skinstudio/help/skinning_start_bar.htm)
 - [SkinStudio help: Making Title Bar Buttons](https://archive.stardock.com/products/skinstudio/help/making_titlebar_buttons.htm)
 - [windowblinds-modern, description](https://github.com/YellowAfterlife/windowblinds-modern/tree/4670654930488f7ca39df34bdd4e6ccf965003ba)
+- [Skins for WindowBlinds](https://archive.org/details/customization-museum-wincustomize-windowblinds), 23 of them opened

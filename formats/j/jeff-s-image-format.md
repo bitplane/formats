@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples"]
+needs: ["developer", "original software"]
 ---
 
 # Jeff's Image Format
@@ -51,7 +51,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Eight pictures](http://aimstec.com/docs/samples/JIF/) in version JIF99a. The first bytes of two, `grafeq.jif` and `ice1d.jif`, were looked at
 
 ## Original software
 
@@ -80,3 +80,4 @@ The same as [GIF](../g/gif.md), except:
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Jeff%27s_Image_Format), CC0
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 228
 - <http://web.archive.org/web/20010603113404/http://jeff.cafe.net/jif/>
+- [Eight pictures](http://aimstec.com/docs/samples/JIF/)
