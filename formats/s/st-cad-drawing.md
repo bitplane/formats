@@ -22,6 +22,8 @@ needs: ["date"]
 
 # ST-CAD drawing
 
+**Not to be confused with [ST CAD by Yaron Kidron](st-cad-kidron-drawing.md)**, another program for the Atari ST.
+
 A drawing from ST-CAD, a program for technical drawings and circuit diagrams on the Atari ST.
 
 ## How to recognise it
@@ -36,7 +38,7 @@ Files start with `STCAD0` and three more digits. Symbol libraries start with `ST
 | `.ptp` | a drawing used as a template for new ones | as above |
 | `.sym` | a library of up to 255 symbols | `ST-CAD-SYM0` |
 
-A different program for the Atari ST was also called [ST Cad](https://discmaster.textfiles.com/view/21225/Floppyshop%20-%20DTP/Floppyshop%20-%20DTP.iso/cad/st_cad/st_cad.doc), by Yaron Kidron. Its format has no page.
+A different program for the Atari ST was also called [ST Cad](https://discmaster.textfiles.com/view/21225/Floppyshop%20-%20DTP/Floppyshop%20-%20DTP.iso/cad/st_cad/st_cad.doc), by Yaron Kidron. Its `.cad` files have [a page of their own](st-cad-kidron-drawing.md).
 
 ## What opens it
 

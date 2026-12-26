@@ -1,6 +1,6 @@
 # All formats
 
-5296 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+5297 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -5007,6 +5007,7 @@
 |  | [Sprint-Layout circuit board](formats/s/sprint-layout.md) | lay lay6 lmk | vector | open tool |
 |  | [Sprite Artist sprite](formats/s/sprite-artist-sprite.md) | spr | game graphics, sprite or bitmap font | nothing found |
 |  | [SSN film (Alfred Pelrock)](formats/p/pelrock-ssn.md) | ssn | animation | open tool |
+|  | [ST CAD drawing (Kidron)](formats/s/st-cad-kidron-drawing.md) | cad | vector | original software |
 |  | [STALCRAFT MIC picture](formats/s/stalcraft-mic.md) | mic | game graphics, sprite or bitmap font | open tool |
 |  | [STALCRAFT texture array](formats/s/stalcraft-texarr.md) | texarr | texture, catalogue or container | open tool |
 | unknown | [Star JJ-100 printer raster](formats/s/star-jj-100.md) |  | raster image | nothing found |
