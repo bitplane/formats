@@ -3,7 +3,7 @@ id: corel-presentations
 name: "Corel Presentations slide show"
 also_known_as: ["SHW", "WordPerfect Presentations"]
 kinds: ["document, catalogue or container", "vector"]
-extensions: ["shw", "mst", "prt"]
+extensions: ["shw", "mst", "prt", "pqf", "pqw", "flc"]
 mime_types: []
 platforms: ["DOS", "Windows"]
 developers: ["WordPerfect Corporation", "Corel"]
@@ -32,6 +32,8 @@ Slides of the presentation program in WordPerfect Office. It was made from DrawP
 | 3 (from TrID) | hex `FF 57 50 43 1A 00 00 00 0F 0F 01` |
 | 7 and later | Microsoft Compound File |
 
+TrID also knows a file with the ending `.pqf`, from 24 samples. It is a compound file too, with parts called `Slide Show` and `Setup`.
+
 The first two are the common start of WordPerfect files: FF and `WPC`.
 
 ## Versions and variants
@@ -58,6 +60,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Original software
 
 - [Wikipedia: Corel Presentations](https://en.wikipedia.org/wiki/Corel_Presentations)
+- [Presentations 2.1 for DOS](https://winworldpc.com/product/corel-presentations) (1995) at WinWorld
+- [WordPerfect Presentations 2.0 for Windows](https://archive.org/details/word-perfect-presentations-for-windows-v-2.0-word-perfect-1993) (1993) at the Internet Archive
 
 ## Related formats
 
@@ -70,9 +74,10 @@ No layout was found.
 
 ## Open questions and notes
 
-None recorded yet.
+- FILExt's list gives [`.pqw`](https://filext.com/list/p) for a show of version 9 that runs without the program, and [`.flc`](https://filext.com/list/f) for a presentation (not checked: the site refuses automated readers). Neither was seen
 
 ## Sources
 
 - [ArchiveTeam wiki: Corel Presentations](http://fileformats.archiveteam.org/wiki/Corel_Presentations)
 - [TrID's list](https://mark0.net/soft-trid-deflist-w.html)
+- [TrID: Corel Presentations file](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/p/pqf.trid.xml)

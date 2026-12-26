@@ -3,7 +3,7 @@ id: freehand
 name: "FreeHand"
 also_known_as: []
 kinds: ["vector"]
-extensions: ["fh3", "fh4", "fh5", "fh7", "fh8", "fh9", "fh10", "fh11"]
+extensions: ["fh3", "fh4", "fh5", "fh7", "fh8", "fh9", "fh10", "fh11", "fh", "fh2", "agd1"]
 mime_types: []
 platforms: ["Macintosh", "Windows"]
 developers: ["Altsys", "Aldus", "Macromedia", "Adobe"]
@@ -28,7 +28,7 @@ Files are found in a number of extensions (and, for Mac versions, often with no 
 
 ## How to recognise it
 
-Aldus FreeHand versions 1 & 2 were Macintosh only, so no official extensions are used.
+Aldus FreeHand versions 1 & 2 were Macintosh only, so no official extensions are used. Lists of endings also give `.fh2` (which TrID uses for version 2), `.agd1` (the mark of versions 4 and 5) and plain `.fh`.
 
 For FreeHand 7, 8, and 9, the first four bytes of the file will spell (in [ASCII](https://fileformats.archiveteam.org/wiki/ASCII)), AGD2, AGD3, and AGD4 respectively. In FreeHand 10, the text "FreeHand10" is within the first 24 bytes. Some other versions possibly also have "FreeHand" followed by a version number somewhere in the early part of the file. Also in early FreeHand formats [LZW](https://fileformats.archiveteam.org/wiki/LZW) compression was used, so some files may have "ALDUS LZW" for the first few bytes.
 
@@ -87,7 +87,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [FreeHand 1.0](https://winworldpc.com/product/freehand) (1988) for the Macintosh, by Altsys and Aldus, at WinWorld
+- [FreeHand Graphics Studio 7](https://archive.org/details/macromedia-freehand-graphics-studio-7) (1996) at the Internet Archive
+
+Links to versions 8 and 9 stand in the wiki's list below.
 
 ## Related formats
 
@@ -122,3 +125,4 @@ None recorded yet.
 - [libfreehand](https://github.com/LibreOffice/libfreehand)
 - [Wikipedia: Adobe FreeHand](https://en.wikipedia.org/wiki/Adobe_FreeHand)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (FreeHand drawing (generic))
+- [TrID: FreeHand drawing (v2)](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/f/fh2-freehand.trid.xml)

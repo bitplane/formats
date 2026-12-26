@@ -3,7 +3,7 @@ id: zjstream
 name: "Zenographics ZjStream"
 also_known_as: ["ZJS", "ZjStream wire protocol"]
 kinds: ["raster image"]
-extensions: []
+extensions: ["zjs"]
 mime_types: []
 platforms: ["laser printers of HP, Minolta, QMS and others"]
 developers: ["Zenographics"]
@@ -26,7 +26,7 @@ Print data for simple laser printers that let the computer do the drawing. The f
 
 ## How to recognise it
 
-The bytes `JZJZ` (4A 5A 4A 5A), often after some lines that begin with `@PJL`. The last of these lines is `@PJL ENTER LANGUAGE=ZJS`, sometimes with blanks around the equals sign. The two bytes `ZZ` (5A 5A) stand at offset 14 of every record.
+The bytes `JZJZ` (4A 5A 4A 5A), often after some lines that begin with `@PJL`. The last of these lines is `@PJL ENTER LANGUAGE=ZJS`, sometimes with blanks around the equals sign. The two bytes `ZZ` (5A 5A) stand at offset 14 of every record. TrID also has a form with the low byte first, which begins `ZJZJ` (from 2 files).
 
 ## Versions and variants
 
@@ -56,7 +56,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [SuperPrint 3.10](https://winworldpc.com/product/superprint) (1994) by Zenographics at WinWorld, an addition to Windows 3 for better printing. Whether this version writes ZjStream wasn't checked
 
 ## Related formats
 
@@ -127,3 +127,4 @@ Numbers from 8000 (hex) are reserved for one maker each: QMS from 8000, Minolta 
 - [zjsdecode.c](https://github.com/OpenPrinting/foo2zjs/blob/3bab462024694eb292d9f6a9ea8db97c9db9a342/zjsdecode.c)
 - [foo2zjs.c](https://github.com/OpenPrinting/foo2zjs/blob/3bab462024694eb292d9f6a9ea8db97c9db9a342/foo2zjs.c)
 - [LJZjStream.cpp](https://github.com/jpopelka/hplip/blob/85b4baf299f26292df905e2ca5f06d6ba34b3335/prnt/hpcups/LJZjStream.cpp)
+- [TrID: ZjStream (little-endian)](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/z/zjs-le.trid.xml)

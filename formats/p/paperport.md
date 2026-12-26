@@ -3,7 +3,7 @@ id: paperport
 name: "PaperPort (MAX)"
 also_known_as: []
 kinds: ["document, catalogue or container"]
-extensions: ["max"]
+extensions: ["max", "ptn"]
 mime_types: []
 platforms: []
 developers: ["Visioneer, ScanSoft, Nuance"]
@@ -76,6 +76,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Original software
 
 - PaperPort, Windows. Its predecessor, MaxMate, came out in 1994 ([Wikipedia](https://en.wikipedia.org/wiki/PaperPort)).
+- [PaperPort 3.01](https://winworldpc.com/product/paperport) (1995) for Windows 3.1 and 95, at WinWorld
+- [PaperPort 5.2](https://archive.org/details/paper-port-52) for Windows 95 and NT, at the Internet Archive
+- [PaperPort Deluxe 6.1](https://archive.org/details/PaperPort_Deluxe_6.1_Windows_1999) (1999) at the Internet Archive
 
 ## Related formats
 
@@ -89,7 +92,7 @@ A page image chunk has the size in pixels, resolution, bits per pixel, number of
 
 ## Open questions and notes
 
-None recorded yet.
+- PaperPort also has files with the ending `.ptn`, which hold small previews. [Konvertor](https://www.logipole.com/formats-g-en.htm), a closed program for Windows, reads them by its own list. How they are built isn't known
 
 ## Sources
 
@@ -99,3 +102,4 @@ None recorded yet.
 - <https://sourceforge.net/projects/maxview/>
 - [dexvert: `src/format/image/paperPortMAX.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/paperPortMAX.js)
 - [Paperman: `filemax.cpp`](https://github.com/sjg20/paperman/blob/4c9dee679e459f9e1cbdcadcc5f2098b28a55b31/filemax.cpp)
+- [Konvertor's list](https://www.logipole.com/formats-g-en.htm)

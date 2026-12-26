@@ -61,7 +61,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [StarOffice 6 for Windows](https://archive.org/details/office60cd) (2002) by Sun at the Internet Archive
 
 ## Related formats
 
@@ -79,7 +79,7 @@ StarOffice Draw is also called StarDraw, but this is not to be confused with the
 
 ## Open questions and notes
 
-None recorded yet.
+- A template has the ending `.std`, and its `mimetype` says `application/vnd.sun.xml.draw.template` (TrID, from 3 files)
 
 ## Sources
 
@@ -87,3 +87,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/SXD), CC0
 - <https://en.wikipedia.org/wiki/OpenOffice.org_XML>
 - <https://pronom.nationalarchives.gov.uk/fmt/127>
+- [TrID: StarOffice Drawing Template](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/s/std-staroffice.trid.xml)

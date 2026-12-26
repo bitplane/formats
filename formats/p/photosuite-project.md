@@ -3,7 +3,7 @@ id: photosuite-project
 name: "PhotoSuite Project"
 also_known_as: []
 kinds: ["document, catalogue or container"]
-extensions: ["pzp", "pspd", "dmsp"]
+extensions: ["pzp", "pspd", "dmsp", "pza"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["MGI Software, Roxio, Corel"]
@@ -26,7 +26,7 @@ MGI PhotoSuite III is image processing software often bundled with digital camer
 
 ## How to recognise it
 
-All are Microsoft compound files, beginning `D0 CF 11 E0 A1 B1 1A E1`. TrID also expects an entry called `Catalog` in `.pzp` files and one starting `Contents` in `.dmsp` files.
+All are Microsoft compound files, beginning `D0 CF 11 E0 A1 B1 1A E1`. TrID also expects an entry called `Catalog` in `.pzp` files and one starting `Contents` in `.dmsp` files. An album, `.pza`, has parts called `CONTENTS`, `ITEM` and `FILE` (TrID, from 5 files).
 
 ## Versions and variants
 
@@ -63,6 +63,7 @@ None found yet.
 
 - MGI PhotoSuite 4.0 (2001); Windows 32-bit; full program
 - MGI PhotoSuite 3 SE, 4.0 and Roxio PhotoSuite 5 on archive.org
+- [MGI PhotoSuite 8.06](https://winworldpc.com/product/photosuite) for Windows, at WinWorld
 
 ## Related formats
 
@@ -94,3 +95,4 @@ None recorded yet.
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/PhotoSuiteProject/PhotoSuiteProjectReader.cs`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/PhotoSuiteProject/PhotoSuiteProjectReader.cs)
 - <https://archive.org/details/MGIPhotoSuite4.02001>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Roxio/MGI PhotoSuite Project)
+- [TrID: Roxio/MGI PhotoSuite Album](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/p/pza.trid.xml)

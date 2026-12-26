@@ -3,7 +3,7 @@ id: timeworks-publisher-dtp
 name: "Timeworks Publisher and Publish-It document"
 also_known_as: ["DTPI", "PressWorks document"]
 kinds: ["document, catalogue or container"]
-extensions: ["dtp", "tpl"]
+extensions: ["dtp", "tpl", "pui"]
 mime_types: []
 platforms: ["DOS", "Windows", "Atari ST"]
 developers: ["GST Software"]
@@ -57,6 +57,7 @@ None recorded yet.
 ## Original software
 
 - [Wikipedia: Timeworks Publisher](https://en.wikipedia.org/wiki/Timeworks_Publisher)
+- [Publish-It 1.10 to 1.21](https://winworldpc.com/product/publish-it) (1988 to 1991) for DOS and GEM, at WinWorld, with later versions
 
 ## Related formats
 
@@ -68,7 +69,7 @@ No layout was found. TrID's samples have the names `FTAB`, `FKEY`, `PAGE`, `POFS
 
 ## Open questions and notes
 
-None recorded yet.
+- [FILExt's list](https://filext.com/list/p) gives the ending `.pui` for a file saved by Publish-It (not checked: the site refuses automated readers). No other source has it
 
 ## Sources
 

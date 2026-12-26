@@ -68,8 +68,11 @@ Uncompressed, no palette. Two frames, one after the other: one in graphics mode 
 
 The ArchiveTeam wiki says the program was published by NewTek in 1987. NewTek's Digi-Paint is an Amiga program; the Atari 8-bit one that these files belong to is credited to Volker Eloesser by AtariOnline, which dates it only "199x".
 
+- The endings `.esc` and `.pzm` belong to a program called EscalPaint, by [Konvertor's list](https://www.logipole.com/formats-g-en.htm). [FAIL](https://aminet.net/package/gfx/conv/fail2png-mos), a converter, treats its pictures and those of Digi Paint as one format of 80 x 192 dots.
+
 ## Sources
 
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Digi_Paint), CC0
 - [recoil: `recoil.fu` line 17719](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L17719)
 - Date and author: [AtariOnline](https://atarionline.pl/v01/index.php?ct=utils&sub=2.%20Grafika&tg=Digi%20Paint#Digi%20Paint) ("199x")
+- [FAIL, the readme of version 1.3.0](https://aminet.net/package/gfx/conv/fail2png-mos)

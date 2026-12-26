@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["printMagicPage"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
-needs: ["versions", "samples", "documentation", "specification", "reverse engineering", "original software"]
+needs: ["versions", "samples", "documentation", "specification", "reverse engineering"]
 ---
 
 # Print Magic page and banner
@@ -41,6 +41,10 @@ No versions were found.
 
 No open reader was found.
 
+| Program | What it does |
+|---|---|
+| Print Magic (DOS, closed) | the program itself |
+
 ## Documentation
 
 None found.
@@ -51,7 +55,8 @@ None found yet.
 
 ## Original software
 
-None found yet.
+- [Print Magic 1.0](https://winworldpc.com/product/print-magic) (1988) for DOS, at WinWorld
+- [Print Magic](https://archive.org/details/epyx_printmagic) (1988) at the Internet Archive, and [another copy](https://archive.org/details/PrintMagic)
 
 ## Related formats
 

@@ -7,8 +7,8 @@ extensions: ["map"]
 mime_types: []
 platforms: ["DOS", "Amiga"]
 developers: ["Echidna"]
-first_released: "<=1993"
-date_basis: "sourced limit: the date of the user's guide"
+first_released: "1989"
+date_basis: "sourced: the old home page of Open tUME"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -46,7 +46,7 @@ All of it is inside the [archive of Open tUME](https://archive.org/details/Opent
 - `TUMEUSER.DOC` in `tumedocs.zip`: tUME User's Guide, 1993, by Dan Chang and Gregg A Tavares
 - `RWTUME.H` and `WRITETUM.C` in `tumesrc.zip`: the parts of the file as the program knows them, and how it writes them
 
-Also there is the [old home page of Open tUME](https://web.archive.org/web/20021010221153/http://members.aol.com:80/opentume/) (archived copy; not opened).
+Also there is the [old home page of Open tUME](https://web.archive.org/web/20021010221153/http://members.aol.com:80/opentume/) (archived copy). It tells the history: Greg Marquez wrote the first version for the Amiga in 1989, and Dan Chang the one for DOS in 1991.
 
 ## Samples
 
@@ -106,9 +106,9 @@ Each layer has width × height cells of four bytes:
 
 - How packed layers look (flag 1) is in the source code, but none of the seven maps has them
 - The ending `.til` stands for pictures of tiles; the ones that were opened are plain [ILBM](../i/ilbm.md) files
-- An Amiga edition is mentioned in the source code. No copy was looked for
+- The first edition was for the Amiga. No copy was looked for
 
 ## Sources
 
-- Date: `TUMEUSER.DOC` in the [archive of Open tUME](https://archive.org/details/OpentUME), dated 25 August 1993
-- [old home page of Open tUME](https://web.archive.org/web/20021010221153/http://members.aol.com:80/opentume/)
+- `TUMEUSER.DOC` in the [archive of Open tUME](https://archive.org/details/OpentUME), dated 25 August 1993
+- Date: [old home page of Open tUME](https://web.archive.org/web/20021010221153/http://members.aol.com:80/opentume/)

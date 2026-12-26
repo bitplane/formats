@@ -3,8 +3,8 @@ id: coreldraw
 name: "CorelDRAW"
 also_known_as: ["CDR"]
 kinds: ["vector"]
-extensions: ["cdr", "cdt", "cdx", "cpx", "csl", "pat"]
-mime_types: []
+extensions: ["cdr", "cdt", "cdx", "cpx", "csl", "pat", "cdrt"]
+mime_types: ["application/x-vnd.corel.draw.template+zip", "application/x-vnd.corel.zcf.draw.template+zip"]
 platforms: ["Windows"]
 developers: ["Corel"]
 first_released: "1989"
@@ -28,6 +28,7 @@ Drawings from CorelDRAW, a program by Corel for drawing with lines and shapes. T
 
 - .cdr: Normal CorelDRAW file
 - .cdt: Template
+- .cdrt: Template of version 14 and later. It is a ZIP file, and the first entry, `mimetype`, says `application/x-vnd.corel.draw.template+zip` (versions 14 to 16) or `application/x-vnd.corel.zcf.draw.template+zip` (17 to 21), by TrID
 - .cdx: Compressed file
 - .cmx: [Corel Presentation Exchange Format](../c/cmx.md)
 - .ccx: Compressed .cmx; see [CCX (Corel)](../c/ccx-corel.md)
@@ -137,6 +138,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [CorelDRAW 2.5 for OS/2](https://archive.org/details/coreldraw2.5foros2-cdrom) (1991)
 - [CorelDRAW 4](https://archive.org/details/corel-corel-draw-4-4.0-1994-02-english-cd) (1994), for Windows
 - [CorelDRAW 5](https://archive.org/details/CorelDraw5) (1994), for Windows
+- [CorelDRAW 1.x](https://winworldpc.com/product/corel-draw) (1989) for Windows 2, at WinWorld
 
 ## Related formats
 
@@ -172,6 +174,7 @@ Compressed formats, .CPX & .CDX are open/import only filters in versions of Core
 - Corel has not published the format, by [Wikipedia](https://en.wikipedia.org/wiki/CorelDRAW).
 - Pattern files (`.pat`) are CorelDRAW files too. For those only the preview was found to open.
 - Needlework programs have other `.pat` files, among them [PCStitch](../p/pcstitch-pattern.md), [DesignaKnit](../d/designaknit-stitch-pattern.md), [Jane Greenoff's program](../j/jane-greenoff-cross-stitch.md), [Innova quilting machines](../i/innova-autopilot-pat.md) and [Saurer SHC](../s/saurer-shc-embroidery.md).
+- A "CorelDRAW metafile" with the ending `.cmf` is named by [FileExtensions.org](https://www.file-extensions.org/file-types/graphic) only (not checked: the site refuses automated readers). It may be a slip for `.cmx`.
 
 ## Sources
 
@@ -183,3 +186,5 @@ Compressed formats, .CPX & .CDX are open/import only filters in versions of Core
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 99
 - [dexvert: `src/format/image/corelDrawPattern.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/corelDrawPattern.js)
 - [libcdr](https://github.com/LibreOffice/libcdr)
+- [TrID: CorelDRAW drawing template (zipped v14-v16)](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/c/cdrt-v14-zip.trid.xml)
+- [TrID: CorelDRAW drawing template (zipped v17-v21)](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/c/cdrt-v17-zip.trid.xml)

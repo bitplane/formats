@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["hypercard"]
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # HyperCard stack
@@ -26,7 +26,7 @@ Stacks of cards from HyperCard, Bill Atkinson's program for the Macintosh. Every
 
 ## How to recognise it
 
-The letters `STAK` at offset 4, then `FF FF FF FF`. On a Macintosh the file type is `STAK`. There is usually no extension.
+The letters `STAK` at offset 4, then `FF FF FF FF`. On a Macintosh the file type is `STAK`. There is usually no extension. A stack that was wrapped as MacBinary for another computer has the file type `STAK` at offset 65, and often the ending `.bin`.
 
 ## Versions and variants
 
@@ -63,7 +63,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None found yet.
+- [HyperCard](https://winworldpc.com/product/hypercard) at WinWorld: versions 1.x and 2.x for the Macintosh, and 1.1 for the Apple IIGS
 
 ## Related formats
 
@@ -85,3 +85,4 @@ None recorded yet.
 - <https://www.kreativekorp.com/swdownload/wildfire/HC%20FILE%20FORMAT%202010.TXT>
 - <https://fileformats.archiveteam.org/wiki/HyperCard_stack>
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `Mac HyperCard stack (MacBinary)`
+- [TrID: Mac HyperCard stack (MacBinary)](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/m/macbin-stak.trid.xml)

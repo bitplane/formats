@@ -57,6 +57,7 @@ None found yet.
 ## Original software
 
 - [Freelance Graphics 1.0 for Windows](https://archive.org/details/lotusfreelancegraphics1.0forwindows1.0199110english3.51.44mb) (1991) on archive.org
+- [Freelance Graphics](https://winworldpc.com/product/freelance-graphics) at WinWorld, in several versions
 
 ## Related formats
 

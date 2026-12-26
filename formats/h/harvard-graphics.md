@@ -3,7 +3,7 @@ id: harvard-graphics
 name: "Harvard Graphics"
 also_known_as: []
 kinds: ["vector"]
-extensions: ["cht", "ch3", "shw", "sh3", "pr4", "sym", "sy3"]
+extensions: ["cht", "ch3", "shw", "sh3", "pr4", "sym", "sy3", "prs", "hcx", "syw"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Software Publishing Corporation"]
@@ -32,6 +32,8 @@ Harvard Graphics (originally named Harvard Presentation Graphics) was a presenta
 | `Falc` | chart, version 2 | TrID (125 files) |
 | `HGB3` | chart, version 3 | TrID (233 files) |
 | `FNTF` | font, version 3 | TrID (7 files) |
+| `SHOW` | slide show (`.shw`), version 2 | TrID (15 files) |
+| `DC FE`, and `00 C8 00 00 00` at offset 10 (hexadecimal) | presentation (`.prs`), versions 1 to 3 | TrID (6 files) |
 
 Names other tools give it: `Harvard Graphics Chart`.
 
@@ -90,8 +92,12 @@ Not all of these have been checked against the table above.
 ## Original software
 
 - Harvard Graphics 3.0; DOS; not stated
-- Harvard Graphics 3.0 on archive.org
+- [Harvard Graphics 3.0](https://archive.org/details/harvard-graphics-3.0) on archive.org
 - The archive.org item does not say whether it is the DOS or the Windows edition
+- [Harvard Presentation Graphics A.00](https://winworldpc.com/product/harvard-graphics), the first version for DOS, at WinWorld, with later versions for DOS and Windows
+- [Harvard Graphics 3.05 for DOS](https://archive.org/details/hg3_msdos) (1992) at the Internet Archive
+- [Harvard Graphics for Windows, demo](https://archive.org/details/HGWDEMO) (1991) at the Internet Archive
+- [Harvard Graphics 98](https://archive.org/details/harvardgraphics98) at the Internet Archive, with the chart program ChartXL
 
 ## Related formats
 
@@ -122,6 +128,7 @@ Some of the file formats used by Harvard Graphics are listed here, by file exten
 
 - dexvert drives ACD Canvas 14 for these charts
 - PNGCrushCS has a request for this format: [issue 925](https://github.com/Hawkynt/PNGCrushCS/issues/925)
+- [FILExt's list](https://filext.com/list/h) gives `.hcx` for a chart of ChartXL and [another page of it](https://filext.com/list/s) `.syw` for a symbol (not checked: the site refuses automated readers). How these files begin isn't known
 
 ## Sources
 
@@ -133,3 +140,5 @@ Some of the file formats used by Harvard Graphics are listed here, by file exten
 - <https://archive.org/details/harvard-graphics-3.0>
 - [Wikipedia: Harvard Graphics](https://en.wikipedia.org/wiki/Harvard_Graphics)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Harvard Graphics Chart)
+- [TrID: Harvard Graphics Presentation (v1-3)](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/p/prs-hgw.trid.xml)
+- [TrID: Harvard Graphics presentation (v2.x)](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/s/shw-hg.trid.xml)

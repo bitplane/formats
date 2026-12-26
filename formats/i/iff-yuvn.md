@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["iffYUVN"]
-opened_by: "nothing found"
+opened_by: "open tool"
 status: researched
-needs: ["date", "original software", "samples"]
+needs: ["date", "samples"]
 ---
 
 # IFF YUVN
@@ -34,11 +34,11 @@ The header has a mode, such as 400 (grey), 411, 422 or 444. It tells how much co
 
 ## What opens it
 
-No open reader for the full picture was found.
-
 | Program | What it does |
 |---|---|
 | dexvert | depth unclear |
+| ShowYUVN (Amiga) | shows the pictures; its source code is in the package of YUVN.datatype |
+| yuvn.datatype (Amiga) | lets Amiga programs read them |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -52,7 +52,9 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+- [YUVN.datatype 43.0a](https://aminet.net/package/util/dtype/YUVNdt) (1999) at Aminet, for the Amiga. The package has the source code of a viewer, a text about it, and the program library of the VLab card
+
+The package was not unpacked for this page.
 
 ## Related formats
 
@@ -65,6 +67,7 @@ From the AmigaOS wiki: a header `YCHD` with the width, height and mode. The brig
 ## Open questions and notes
 
 - a published chunk description exists, so this is a reader to write and not a puzzle
+- The datatype names its files "YUVN/VLAB images". VLab pictures are the same format or a near relation
 
 ## Sources
 
@@ -72,3 +75,4 @@ From the AmigaOS wiki: a header `YCHD` with the width, height and mode. The brig
 - [dexvert: `SUPPORTED.md`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/SUPPORTED.md)
 - [AmigaOS wiki: YUVN](https://wiki.amigaos.net/wiki/YUVN_IFF_YUV_Image_Data)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (IFF YUVN bitmap)
+- [YUVN.datatype 43.0a](https://aminet.net/package/util/dtype/YUVNdt)
