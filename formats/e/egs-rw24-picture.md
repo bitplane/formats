@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["Amiga"]
-developers: []
+developers: ["Viona Development"]
 first_released: "<=1995"
 date_basis: "sourced limit: the converter QRT2RW24"
 registry_ids:
@@ -17,16 +17,16 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["developer", "extension", "reverse engineering"]
+needs: ["specification", "reverse engineering"]
 ---
 
 # EGS RW24 picture (boot logo)
 
-The picture that some graphics cards of the Amiga showed while the machine started. The cards worked with EGS, a graphics system of its own. The picture has 24-bit colour.
+The picture that some graphics cards of the Amiga showed while the machine started. The cards worked with EGS (Enhanced Graphics System), a graphics system by Viona Development. The picture has 24-bit colour.
 
 ## How to recognise it
 
-No mark is known. The file is simply called `bootlogo`.
+The file begins with the four letters `RW24`. It has no ending: it is simply called `bootlogo` and lies in the folder `EGS:Monitors`.
 
 ## Versions and variants
 
@@ -37,6 +37,7 @@ None recorded.
 | Program | What it does |
 |---|---|
 | Drivers of the Piccolo and Piccolo SD64 cards, up to version 7.1 | load the picture and show it |
+| EGS (Amiga), versions 6.2 and 7 | shows the picture at the start. The size of the screen for it is set in EGS-DisplayAdjust or EGS-Tweaker |
 | QRT2RW24 (Amiga) | writes the file from pictures of the ray tracers QRT and DKB |
 
 ## Documentation
@@ -44,17 +45,20 @@ None recorded.
 No description was found.
 
 - [QRT2RW24](https://aminet.net/package/gfx/conv/QRT2RW24) at Aminet: what the file is for
-- [EGS_R3Logo](https://aminet.net/package/driver/video/EGS_R3Logo) at Aminet: a ready logo, and the list of files
+- [EGS_R3Logo](https://aminet.net/package/driver/video/EGS_R3Logo) at Aminet: a ready logo, with a readme that says how large it is and how to install it
 
 ## Samples
 
-- [EGS_R3Logo](https://aminet.net/package/driver/video/EGS_R3Logo) (1995): a logo that was made with a ray tracer, with a small JPEG of the same picture
+- [EGS_R3Logo](https://aminet.net/package/driver/video/EGS_R3Logo) (1995): the logo `BOOTLOGO` (640 x 480, 1,228,808 bytes), drawn with the ray tracer Real 3D, and `Thumbnail.jpg`, a JPEG of it with 160 x 120 pixels
+- [EGSBootLogo](https://aminet.net/package/pix/boot/EGSBootLogo) (1995): another logo (`bootlogo`, 1,101,108 bytes) for EGS 6.2 or 7, with a guide. This package was not unpacked
 
 ## Original software
 
+- EGS 7.1 (1995) at Aminet, without the drivers for the cards: [disk 1](https://aminet.net/package/driver/video/egs71-disk1), [disk 2](https://aminet.net/package/driver/video/egs71-disk2), [disk 3](https://aminet.net/package/driver/video/egs71-disk3), [disk 4](https://aminet.net/package/driver/video/egs71-disk4)
+- [EGS II demo](https://aminet.net/package/driver/video/egsdemo) (1993) at Aminet, which runs on the ordinary Amiga screen
 - [QRT2RW24 1.0](https://aminet.net/package/gfx/conv/QRT2RW24) (1995) at Aminet
 
-The packages were not unpacked for this page.
+Of these, nothing was unpacked for this page. Only the package EGS_R3Logo was.
 
 ## Related formats
 
@@ -63,13 +67,23 @@ The packages were not unpacked for this page.
 
 ## Technical specification
 
-The logo in EGS_R3Logo is 1,228,808 bytes long. That is 640 x 480 x 4 + 8. So the file is most likely a head of 8 bytes, perhaps with width and height, and then 4 bytes for each pixel without packing. This comes from the size alone and wasn't checked in the file.
+No description was found. The logo in EGS_R3Logo shows this start:
+
+| Offset | Bytes | What it is |
+|---|---|---|
+| 0 | `52 57 32 34` | the letters `RW24` |
+| 4 | `02 80` | 640, the width that the readme gives, high byte first |
+| 6 | `01 E0` | 480, the height |
+| 8 | `56 58 54 00` ... | the picture |
+
+The rest of the file is 640 x 480 x 4 bytes long, so a pixel takes 4 bytes and nothing is packed.
 
 ## Open questions and notes
 
-- Check the head of 8 bytes and the order of the colours in the logo of EGS_R3Logo
+- Which of the 4 bytes of a pixel is red, green and blue isn't told. The small JPEG in the package shows the same picture and can settle it
 
 ## Sources
 
 - Date: [QRT2RW24](https://aminet.net/package/gfx/conv/QRT2RW24), whose files are dated April 1995
+- Developer of EGS: [EGS 7.1, disk 1](https://aminet.net/package/driver/video/egs71-disk1)
 - [EGS_R3Logo](https://aminet.net/package/driver/video/EGS_R3Logo)

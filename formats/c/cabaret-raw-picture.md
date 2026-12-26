@@ -3,11 +3,11 @@ id: cabaret-raw-picture
 name: "Cabaret raw picture (ColourPic, SuperPic)"
 also_known_as: ["ColourPic raw", "SuperPic raw"]
 kinds: ["raster"]
-extensions: []
+extensions: ["raw"]
 mime_types: []
 platforms: ["Amiga"]
-developers: []
-first_released: "<=1994"
+developers: ["JCL Business Systems"]
+first_released: "<=1993"
 date_basis: "sourced limit: the converter cpraw"
 registry_ids:
   just_solve: ""
@@ -15,18 +15,18 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
-needs: ["developer", "extension", "samples", "original software", "specification", "reverse engineering"]
+needs: ["samples", "specification", "reverse engineering"]
 ---
 
 # Cabaret raw picture (ColourPic, SuperPic)
 
-Pictures from a video digitizer for the Amiga that was sold as ColourPic and as SuperPic. Cabaret is the program that came with it. It could save a picture with 16 bits in a pixel, which other programs could not read.
+Pictures from a video digitizer for the Amiga that JCL Business Systems in Britain sold from 1989, as ColourPic and, with a genlock, as SuperPic. Cabaret (later also Cabaret Gold and Cabaret Plus) is a better program for it that came with the later models. It could save a picture as raw data with 16 bits in a pixel, which other programs could not read.
 
 ## How to recognise it
 
-No mark or ending is known.
+The ending is `.raw`, which many other formats share. No mark is known.
 
 ## Versions and variants
 
@@ -36,34 +36,48 @@ None recorded.
 
 | Program | What it does |
 |---|---|
-| cpraw (Amiga, closed) | converts the picture for ADPro and ImageFX |
+| Cabaret (Amiga, closed) | saves the picture |
+| cpraw (Amiga, closed) | converts the picture to a 16-bit [ILBM](../i/ilbm.md), which ADPro can load |
 
 ## Documentation
 
-No description was found.
+No description of the bytes was found.
 
-- [cpraw](https://aminet.net/package/gfx/conv/cpraw) at Aminet: a converter with a text about it, and the list of its files
+- [cpraw](https://aminet.net/package/gfx/conv/cpraw) at Aminet: a converter; the text `cpraw.doc` in the package tells what a raw picture is and how to convert it
+- [ColourPic](https://amiga.resource.cx/exp/colourpic), [ColourPic Plus](https://amiga.resource.cx/exp/colourpicplus) and [SuperPic](https://amiga.resource.cx/exp/superpic) at the Amiga Hardware Database: what the devices can do and what came with them, with scans of old advertisements
 
 ## Samples
 
-None. The package of cpraw has two pictures in the form that Cabaret shows (`Clerasil_Cabaret.ILBM`, `SureThing_Cabaret.ILBM`) and the same two after the conversion, but not the 16-bit files.
+None of the raw kind. The package of [cpraw](https://aminet.net/package/gfx/conv/cpraw) shows what comes out: `Clerasil_Cabaret.ILBM` and `SureThing_Cabaret.ILBM` as Cabaret saves them (320 x 256), and the same two from the raw data after cpraw and ADPro (320 x 512). The raw files themselves are not in it.
 
 ## Original software
 
-None was found. The converter [cpraw](https://aminet.net/package/gfx/conv/cpraw) (1994) is at Aminet. It was not unpacked for this page.
+- [SuperPic 1.9](https://amiga.resource.cx/install/SuperPic-19.dms), the tool disk of the SuperPic, at the Amiga Hardware Database (disk image)
+- [Demo disk of SuperPic and ColourPic](https://amiga.resource.cx/install/Superpic_Colourpic_Demo.dms) at the same place (disk image)
+- [cpraw 1.0](https://aminet.net/package/gfx/conv/cpraw) (1994), the converter, at Aminet
+
+The disks were not opened for this page, so it isn't known whether Cabaret is on one of them.
 
 ## Related formats
 
-- [ILBM](../i/ilbm.md): the format of the pictures that cpraw writes, by their names
+- [ILBM](../i/ilbm.md): the format of the pictures that cpraw writes
 
 ## Technical specification
 
-The readme gives two facts: the picture has the full resolution of the digitizer, and it has 16 bits in a pixel. How the bits are shared between red, green and blue isn't told, and neither is the size.
+The text of cpraw gives these facts:
+
+- The data isn't packed in any way.
+- It is "chunky": all bits of a pixel are together, and not spread over bit planes.
+- A pixel has 16 bits (65,536 colours), or as the text puts it, "actually 15 bit + 1".
+- The script beside it calls the result of the conversion a picture of 320 x 256.
+
+How the bits are shared between red, green and blue isn't told, and neither is whether the file has a head.
 
 ## Open questions and notes
 
-- The package has a longer text, `cpraw.doc`, that may tell more
+- A raw file is needed, or a copy of Cabaret. Who wrote Cabaret isn't known either; the text of cpraw only says "someone"
 
 ## Sources
 
-- Date: [cpraw](https://aminet.net/package/gfx/conv/cpraw), whose text file is dated 2 June 1994
+- Date: [cpraw](https://aminet.net/package/gfx/conv/cpraw), in which the program is dated 13 February 1993 and the text 1 June 1994
+- Developer, years and names of the devices: [ColourPic](https://amiga.resource.cx/exp/colourpic), [ColourPic Plus](https://amiga.resource.cx/exp/colourpicplus) and [SuperPic](https://amiga.resource.cx/exp/superpic) at the Amiga Hardware Database

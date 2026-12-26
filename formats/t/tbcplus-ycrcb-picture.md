@@ -7,15 +7,15 @@ extensions: ["tbc"]
 mime_types: []
 platforms: ["Amiga"]
 developers: ["Great Valley Products"]
-first_released: "<=1995"
-date_basis: "sourced limit: the YCrCb loader for ImageFX"
+first_released: "1993"
+date_basis: "sourced"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "viewer or converter"
+opened_by: "closed program only"
 status: researched
 needs: ["samples", "specification", "reverse engineering"]
 ---
@@ -26,7 +26,7 @@ Pictures from the TBCPlus, a card by Great Valley Products for large Amigas. It 
 
 ## How to recognise it
 
-Only the ending is known, from GraphicConverter's list. Captures of video discs made with [ld-decode](https://github.com/happycube/ld-decode) have the ending `.tbc` too and are something else.
+The file begins with `P422` (`50 34 32 32`). That is how ycbcr.datatype tells it from other files. The ending `.tbc` is from GraphicConverter's list. Captures of video discs made with [ld-decode](https://github.com/happycube/ld-decode) have the ending `.tbc` too and are something else.
 
 ## Versions and variants
 
@@ -45,20 +45,20 @@ None recorded.
 
 No description of the bytes was found.
 
-- [YCrCb loader 1.01](https://aminet.net/package/gfx/ifx/YCrCb101) at Aminet: what the file is
-- [ycbcr.datatype 1.0](https://aminet.net/package/util/dtype/ycbcrdatatype) at Aminet
+- [YCrCb loader 1.01](https://aminet.net/package/gfx/ifx/YCrCb101) at Aminet: the guide in the package tells what the file is
+- [ycbcr.datatype 1.0](https://aminet.net/package/util/dtype/ycbcrdatatype) at Aminet: the guide in the package tells more about the colours. The small file `Devs/Datatypes/P422` has the mark
 - [TBCPlus](https://amiga.resource.cx/exp/tbcplus) at the Amiga Hardware Database: what the card does
 - [GraphicConverter's list of formats](http://web.archive.org/web/20140527214439/http://www.lemkesoft.de/en/products/graphicconverter/key-features/import-and-export-formats/), saved in 2014, which gives the ending
 
 ## Samples
 
-None recorded yet.
+None recorded yet. There are none in the two packages.
 
 ## Original software
 
 - [YCrCb loader 1.01](https://aminet.net/package/gfx/ifx/YCrCb101) (1995) and [ycbcr.datatype 1.0](https://aminet.net/package/util/dtype/ycbcrdatatype) (1998) at Aminet
 
-They were not unpacked for this page. The software of the card itself wasn't found.
+These are the readers. The software of the card itself wasn't found.
 
 ## Related formats
 
@@ -66,17 +66,20 @@ They were not unpacked for this page. The software of the card itself wasn't fou
 
 ## Technical specification
 
-The card works with 8 bits in the pattern 4:2:2. That means that each pixel has its own brightness, while two neighbours share the two colour values. The datatype calls its description of the file `P422`, which fits. A file would then take 2 bytes for each pixel, if it isn't packed.
+The card works with 8 bits in the pattern 4:2:2. That means that each pixel has its own brightness, while two neighbours share the two colour values. The mark `P422` fits.
 
-The order of the bytes and the head, if there is one, aren't known.
+By the guides, the values follow the standard for digital television, CCIR 601 (now ITU-R BT.601). Y is the brightness, Cr is red less brightness and Cb is blue less brightness.
+
+The order of the bytes behind the mark isn't described. The author of the two readers found it out himself, and his guides don't give it.
 
 ## Open questions and notes
 
-- Both packages hold a guide of about 4,600 bytes that may tell more
+- Files that were saved with the switch Colour Kill can't be loaded, by the guide of the loader. So they must differ in some way
+- The datatype was tested only with whole frames in colour
 
 ## Sources
 
-- Date: [YCrCb loader 1.01](https://aminet.net/package/gfx/ifx/YCrCb101), whose files are dated 6 September 1995
-- [ycbcr.datatype 1.0](https://aminet.net/package/util/dtype/ycbcrdatatype)
+- Date: the guide of [YCrCb loader 1.01](https://aminet.net/package/gfx/ifx/YCrCb101), which gives 1993 for TBCPlus
+- Mark: [ycbcr.datatype 1.0](https://aminet.net/package/util/dtype/ycbcrdatatype), with the [description of such files](https://wiki.amigaos.net/wiki/Datatypes_Library) in the AmigaOS wiki
 - [TBCPlus](https://amiga.resource.cx/exp/tbcplus)
 - [GraphicConverter's list of formats](http://web.archive.org/web/20140527214439/http://www.lemkesoft.de/en/products/graphicconverter/key-features/import-and-export-formats/)

@@ -1,32 +1,32 @@
 ---
 id: microdot-ii-icon
 name: "MicroDot-II icon"
-also_known_as: ["IMG"]
-kinds: ["icon or cursor"]
+also_known_as: ["IMG", "Microdot-2 icon"]
+kinds: ["icon or cursor", "raster"]
 extensions: ["img"]
 mime_types: []
 platforms: ["Amiga"]
 developers: ["Oliver Wagner"]
 first_released: "<=1999"
-date_basis: "sourced limit: dates of the files"
+date_basis: "sourced limit: dates of the icons in version 1.4"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "open tool"
 status: researched
-needs: ["specification", "reverse engineering"]
+needs: []
 ---
 
 # MicroDot-II icon
 
-Pictures for the buttons of MicroDot-II, an Amiga program for mail and news by Oliver Wagner.
+Pictures for the buttons of MicroDot-II (also written Microdot-2), an Amiga program for mail and news by Oliver Wagner. They are ordinary [ILBM](../i/ilbm.md) pictures with an ending of their own.
 
 ## How to recognise it
 
-Only the ending is known.
+An IFF file: `FORM` at the start and `ILBM` at offset 8, like any other ILBM picture. Only the ending `.img` and the place, the folder `Icons` of the program, set it apart. Many other formats have the ending `.img` too.
 
 ## Versions and variants
 
@@ -37,24 +37,22 @@ None recorded.
 | Program | What it does |
 |---|---|
 | MicroDot-II (Amiga) | the program itself |
+| Any program that reads [ILBM](../i/ilbm.md), such as deark or RECOIL | should read the file; not tested |
 | Konvertor (Windows, closed) | reads the file, by its own list |
 
 ## Documentation
 
-No description was found.
-
-- [MicroDot-II 1.4](https://aminet.net/package/comm/news/md2_14) at Aminet: what the program is, and the list of its files
+- [MicroDot-II 1.4](https://aminet.net/package/comm/news/md2_14) at Aminet: the guide `MicroDot.guide` in the package tells how to give a button its own picture
+- The layout is that of [ILBM](../i/ilbm.md)
 - [Konvertor's list](https://www.logipole.com/formats-g-en.htm), which names the format
 
 ## Samples
 
-- [MicroDot-II 1.4](https://aminet.net/package/comm/news/md2_14): 36 icons in the folder `Icons` of the package
+- [MicroDot-II 1.4](https://aminet.net/package/comm/news/md2_14): 36 icons of 558 to 698 bytes in the folder `Icons` of the package, such as `addressbook.img`, `reply.img` and `mt_sound.img`
 
 ## Original software
 
-- [MicroDot-II 1.4](https://aminet.net/package/comm/news/md2_14) at Aminet
-
-The package was not unpacked for this page.
+- [MicroDot-II 1.4](https://aminet.net/package/comm/news/md2_14) (1999) at Aminet
 
 ## Related formats
 
@@ -62,13 +60,13 @@ The package was not unpacked for this page.
 
 ## Technical specification
 
-The icons in the package are 558 to 698 bytes long. Their names tell what they are for, such as `addressbook.img`, `reply.img` or `mt_sound.img`. They are all nearly of one size but not quite, so they are either packed or hold something of changing length, such as a palette.
+All 36 icons in the package are ILBM pictures with 3 bit planes (8 colours) and the usual packing of ILBM. Most are 36 x 28 or 36 x 27 pixels; the smallest is 34 x 26 and the largest 37 x 29. The chunks are `BMHD`, `CMAP`, `GRAB`, `CAMG` and `BODY`. Eight icons also have a note (`ANNO`) that they were written with Brilliance 2.0.
 
-The bytes aren't described anywhere that was found.
+In the settings of the program, the user can give each button of the group list, the message list and the reader a picture, a name and a command in the script language ARexx. The guide doesn't say which kinds of picture are allowed.
 
 ## Open questions and notes
 
-- Unpack the package and look at the first bytes of an icon
+None recorded yet.
 
 ## Sources
 

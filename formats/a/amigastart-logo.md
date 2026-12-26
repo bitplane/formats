@@ -15,46 +15,52 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "open tool"
 status: researched
-needs: ["specification", "reverse engineering"]
+needs: []
 ---
 
 # AmigaStart logo
 
-Logos for AmigaStart, a small Amiga program that shows a picture and facts about the machine while it starts, as workstations did.
+Logos for AmigaStart, a small Amiga program that shows a picture and facts about the machine while it starts, as workstations did. They are ordinary [ILBM](../i/ilbm.md) pictures with an ending of their own.
 
 ## How to recognise it
 
-Only the endings are known. By Konvertor's list, `.org` belongs to version 95.5 and `.as` to the program in general.
+An IFF file: `FORM` at the start and `ILBM` at offset 8, like any other ILBM picture. The program looks for its logos in the folder `S:Plus` and wants the ending `.as`.
+
+By Konvertor's list, `.org` belongs to version 95.5 and `.as` to the program in general.
 
 ## Versions and variants
 
-None recorded.
+| Version of the program | What changed for the logo |
+|---|---|
+| 95.5 | the first one |
+| 95.6 | support for the AGA chips, which can show 256 colours |
+| 95.8 | the logo may be 390 lines high; other screen modes, such as those of graphics cards |
+
+This is from the history in the guide.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | AmigaStart (Amiga) | shows the logo while the machine starts |
+| Any program that reads [ILBM](../i/ilbm.md), such as deark or RECOIL | should read the file; not tested. The guide tells people to load the logo into a paint program and change it |
 | Konvertor (Windows, closed) | reads both kinds, by its own list |
 
 ## Documentation
 
-No description was found.
-
-- [AmigaStart 95.8](https://aminet.net/package/util/boot/AmigaStart95_8) at Aminet: what the program does, and the list of its files
+- [AmigaStart 95.8](https://aminet.net/package/util/boot/AmigaStart95_8) at Aminet: the guide `AmigaStart.guide` in the package has the limits for a logo
+- The layout is that of [ILBM](../i/ilbm.md)
 - [Konvertor's list](https://www.logipole.com/formats-g-en.htm), which names both formats
 
 ## Samples
 
-- [AmigaStart 95.8](https://aminet.net/package/util/boot/AmigaStart95_8): six logos inside the package
+- [AmigaStart 95.8](https://aminet.net/package/util/boot/AmigaStart95_8): six logos in the folder `s/plus` of the package, listed below
 
 ## Original software
 
-- [AmigaStart 95.8](https://aminet.net/package/util/boot/AmigaStart95_8) (1995) at Aminet
-
-The package was not unpacked for this page.
+- [AmigaStart 95.8](https://aminet.net/package/util/boot/AmigaStart95_8) (1995) at Aminet, freeware
 
 ## Related formats
 
@@ -62,22 +68,22 @@ None known.
 
 ## Technical specification
 
-The bytes aren't described anywhere that was found. The package holds these logos:
+The package holds these logos, all of them ILBM pictures with the usual packing:
 
-| File | Bytes |
-|---|---|
-| `Default_16.as` | 88,170 |
-| `Default_64.as` | 89,622 |
-| `BlueMarble_16.as` | 69,128 |
-| `CreativeMinds_Beige_16.as` | 66,446 |
-| `CreativeMinds_Purple_16.as` | 50,166 |
-| `Future_64.as` | 98,922 |
+| File | Bytes | Pixels | Colours |
+|---|---|---|---|
+| `Default_16.as` | 88,170 | 620 x 400 | 16 |
+| `Default_64.as` | 89,622 | 640 x 400 | 64 |
+| `BlueMarble_16.as` | 69,128 | 720 x 560 | 16 |
+| `CreativeMinds_Beige_16.as` | 66,446 | 720 x 560 | 16 |
+| `CreativeMinds_Purple_16.as` | 50,166 | 720 x 560 | 16 |
+| `Future_64.as` | 98,922 | 640 x 392 | 64 |
 
-The numbers in the names are probably numbers of colours. The readme tells people to use the logo in the package as a template for their own, so the file may be a kind that paint programs could open.
+The guide gives these limits: a logo of at most 330 x 390 pixels, on a screen of 640 x 400 or more. The palette may have 16 colours, or 256 with the AGA chips. The modes HAM and EHB aren't allowed.
 
 ## Open questions and notes
 
-- Unpack the package and look at the first bytes of a logo
+- The package has no file with the ending `.org`, which Konvertor gives to version 95.5. It may be the same kind of picture
 
 ## Sources
 
