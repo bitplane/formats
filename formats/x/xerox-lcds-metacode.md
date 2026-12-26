@@ -5,7 +5,7 @@ also_known_as: ["Line Conditioned Data Stream", "DJDE"]
 kinds: ["document, catalogue or container"]
 extensions: ["img lgo fnt"]
 mime_types: []
-platforms: ["Xerox 9700", "Xerox DocuPrint and other Xerox printers for data centres"]
+platforms: ["printers"]
 developers: ["Xerox"]
 first_released: ""
 date_basis: "no source"
@@ -73,7 +73,8 @@ None found for the Metacode commands or the picture files. Xerox's PDL reference
 
 ## Open questions and notes
 
-None recorded yet.
+- Made for: Xerox 9700
+- Made for: Xerox DocuPrint and other Xerox printers for data centres
 
 ## Sources
 

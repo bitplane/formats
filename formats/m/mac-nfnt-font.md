@@ -5,7 +5,7 @@ also_known_as: ["NFNT resource", "FONT resource", "FontRec"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["f"]
 mime_types: []
-platforms: ["Mac OS"]
+platforms: ["Macintosh"]
 developers: ["Apple"]
 first_released: ""
 date_basis: "no source"

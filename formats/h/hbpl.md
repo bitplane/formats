@@ -5,7 +5,7 @@ also_known_as: ["HBPL version 1", "HBPL version 2", "HBPL2"]
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: ["colour printers of Dell, Epson, Fuji Xerox and Xerox"]
+platforms: ["printers"]
 developers: []
 first_released: "<=2011"
 date_basis: "sourced limit: the first copyright year in the free decoder"

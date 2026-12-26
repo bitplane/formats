@@ -5,7 +5,7 @@ also_known_as: ["Dune II tiles"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["icn"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["Westwood Studios"]
 first_released: "<=1992"
 date_basis: "sourced limit: the year of the game"

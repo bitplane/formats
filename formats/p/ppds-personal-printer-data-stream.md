@@ -5,7 +5,7 @@ also_known_as: ["IBM ASCII data stream", "Proprinter data stream"]
 kinds: ["document, catalogue or container"]
 extensions: []
 mime_types: []
-platforms: ["IBM printers"]
+platforms: ["printers"]
 developers: ["IBM", "Lexmark"]
 first_released: "1981"
 date_basis: "the IBM Graphics Printer 5152; the name PPDS is from 1989"

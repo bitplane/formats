@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["dtx"]
 mime_types: []
-platforms: ["Windows", "Mac OS"]
+platforms: ["Windows", "Macintosh"]
 developers: ["Fiberworks"]
 first_released: ""
 date_basis: "no source"

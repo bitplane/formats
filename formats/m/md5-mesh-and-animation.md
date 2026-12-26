@@ -5,7 +5,7 @@ also_known_as: ["Doom 3 model", "id Tech 4 model", "md5mesh", "md5anim"]
 kinds: ["3D model or scene", "animation"]
 extensions: ["md5mesh", "md5anim", "md5camera"]
 mime_types: []
-platforms: ["Windows", "Linux", "Mac OS X"]
+platforms: ["Windows", "Linux", "macOS"]
 developers: ["id Software"]
 first_released: "<=2004"
 date_basis: "sourced limit: the year of Doom 3"

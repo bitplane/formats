@@ -5,7 +5,7 @@ also_known_as: ["L2VG", "L2SS", "GSCM"]
 kinds: ["game graphics, sprite or bitmap font", "document, catalogue or container", "animation"]
 extensions: ["dat", "iff", "anm"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["DMA Design"]
 first_released: "<=1993"
 date_basis: "sourced limit: the year of the game"

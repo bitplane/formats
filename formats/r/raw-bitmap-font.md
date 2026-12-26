@@ -5,7 +5,7 @@ also_known_as: ["Rocket eBook font"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["rbf"]
 mime_types: []
-platforms: ["Rocket eBook", "Canon digital cameras"]
+platforms: ["Rocket eBook", "digital cameras"]
 developers: []
 first_released: ""
 date_basis: "no source"

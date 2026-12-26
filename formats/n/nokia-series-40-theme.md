@@ -5,7 +5,7 @@ also_known_as: ["NTH", "S40 theme"]
 kinds: ["raster", "document, catalogue or container"]
 extensions: ["nth"]
 mime_types: []
-platforms: ["Nokia Series 40 phones"]
+platforms: ["mobile phones"]
 developers: ["Nokia"]
 first_released: ""
 date_basis: "no source"

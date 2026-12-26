@@ -5,7 +5,7 @@ also_known_as: ["QCF", "QCF1", "QCF2", "QCF3"]
 kinds: ["vector", "raster"]
 extensions: ["qcf"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["Peter Moor"]
 first_released: "<=2001"
 date_basis: "sourced limit: the release of the oldest known files"

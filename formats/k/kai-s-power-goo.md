@@ -5,7 +5,7 @@ also_known_as: ["Goovie"]
 kinds: ["raster", "animation"]
 extensions: ["goo"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["MetaTools"]
 first_released: "1996"
 date_basis: "sourced"

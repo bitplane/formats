@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["ft"]
 mime_types: []
-platforms: ["Amazfit Bip"]
+platforms: ["smartwatches"]
 developers: []
 first_released: ""
 date_basis: "no source"

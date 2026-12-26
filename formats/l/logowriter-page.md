@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster", "vector"]
 extensions: ["lwr"]
 mime_types: []
-platforms: ["LogoWriter, DOS"]
+platforms: ["DOS"]
 developers: ["Logo Computer Systems"]
 first_released: "1986"
 date_basis: "sourced; date of the reference guide on archive.org"

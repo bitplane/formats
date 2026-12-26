@@ -5,7 +5,7 @@ also_known_as: ["AMX"]
 kinds: ["animation"]
 extensions: ["amx"]
 mime_types: []
-platforms: ["NEC PC-98", "Fujitsu FM16, FMR, FM Towns"]
+platforms: ["NEC PC-98", "Fujitsu FM16", "Fujitsu FMR", "FM Towns"]
 developers: ["Hayashi Tatsuya", "Matsubara Katsuyuki"]
 first_released: "<=1995"
 date_basis: "sourced limit: the date in a list of downloads"

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["im"]
 mime_types: []
-platforms: ["Windows", "SGI"]
+platforms: ["Windows", "IRIX"]
 developers: ["Chyron", "Video Design Software"]
 first_released: "~1994"
 date_basis: "unsourced estimate"

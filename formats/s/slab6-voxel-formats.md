@@ -5,7 +5,7 @@ also_known_as: ["SLAB6 VOX", "Build engine KVX", "Voxlap KV6", "Kvxl"]
 kinds: ["3D model or scene"]
 extensions: ["vox", "kvx", "kv6"]
 mime_types: []
-platforms: ["MS-DOS", "Windows"]
+platforms: ["DOS", "Windows"]
 developers: ["Ken Silverman"]
 first_released: "<=1997"
 date_basis: "sourced limit: the maker says that he designed KVX for the games Shadow Warrior and Blood, both of 1997; the other two formats have no known year"

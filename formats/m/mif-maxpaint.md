@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["mif"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["Larry L. Athey", "BBS Utiliteez"]
 first_released: "<=1998"
 date_basis: "sourced"

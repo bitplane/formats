@@ -5,7 +5,7 @@ also_known_as: ["DHAV", "DAV"]
 kinds: ["video"]
 extensions: ["dav"]
 mime_types: []
-platforms: ["security camera recorder"]
+platforms: ["security cameras"]
 developers: ["Dahua Technology"]
 first_released: ""
 date_basis: "no source"

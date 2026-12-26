@@ -5,7 +5,7 @@ also_known_as: ["Karbon14 drawing"]
 kinds: ["vector"]
 extensions: ["karbon"]
 mime_types: ["application/x-karbon"]
-platforms: ["Unix, Linux"]
+platforms: ["Unix", "Linux"]
 developers: ["KDE project"]
 first_released: "<=2002"
 date_basis: "sourced limit: the draft of the format is dated 11 March 2002"

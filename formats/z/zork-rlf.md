@@ -5,7 +5,7 @@ also_known_as: ["RLF"]
 kinds: ["animation", "game graphics, sprite or bitmap font"]
 extensions: ["rlf"]
 mime_types: []
-platforms: ["DOS", "Windows", "Macintosh"]
+platforms: ["DOS", "Windows", "Classic Mac OS"]
 developers: ["Activision"]
 first_released: "<=1996"
 date_basis: "sourced limit: the year of the game"

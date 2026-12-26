@@ -5,7 +5,7 @@ also_known_as: ["ICC"]
 kinds: ["icon or cursor"]
 extensions: ["icc"]
 mime_types: []
-platforms: ["Aha-Soft ArtIcons, Windows"]
+platforms: ["Windows"]
 developers: ["Aha-Soft"]
 first_released: "2002"
 date_basis: "unsourced estimate"

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["fax or scanned page"]
 extensions: ["efx"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["J2 Global"]
 first_released: "~1996"
 date_basis: "estimate, with a sourced limit of <=1999"

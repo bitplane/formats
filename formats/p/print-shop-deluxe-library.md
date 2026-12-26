@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["psg", "pbk", "pbr", "pcg", "prg"]
 mime_types: []
-platforms: ["DOS, Windows"]
+platforms: ["DOS", "Windows"]
 developers: ["Broderbund"]
 first_released: "~1992"
 date_basis: "estimate, with a sourced limit of <=1993"

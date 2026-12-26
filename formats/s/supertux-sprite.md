@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font", "animation"]
 extensions: ["sprite"]
 mime_types: []
-platforms: ["Windows", "Linux", "Mac OS X"]
+platforms: ["Windows", "Linux", "macOS"]
 developers: ["SuperTux team"]
 first_released: ""
 date_basis: "no source"

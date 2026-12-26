@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["mag", "max", "mki"]
 mime_types: []
-platforms: ["PC-88", "PC-98", "Sharp X68000", "MSX2"]
+platforms: ["NEC PC-88", "NEC PC-98", "Sharp X68000", "MSX2"]
 developers: ["Woody-Rinn"]
 first_released: "<=1991"
 date_basis: "sourced; MAG came out in February 1991, and MAKI is older"

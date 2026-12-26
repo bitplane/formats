@@ -5,7 +5,7 @@ also_known_as: ["FONTX", "DOS/V font"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["fnt", "chf"]
 mime_types: []
-platforms: ["DOS/V"]
+platforms: ["DOS"]
 developers: []
 first_released: "<=1992"
 date_basis: "sourced limit: DEN2V at Vector"

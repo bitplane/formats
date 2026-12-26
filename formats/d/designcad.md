@@ -5,7 +5,7 @@ also_known_as: ["DC2", "DW2", "DC3", "DW3"]
 kinds: ["vector"]
 extensions: ["dc2", "dw2", "dc3", "dw3", "dc", "dcd"]
 mime_types: []
-platforms: ["DOS", "Windows", "Macintosh"]
+platforms: ["DOS", "Windows", "Classic Mac OS"]
 developers: ["American Small Business Computers", "IMSI"]
 first_released: "~1986"
 date_basis: "estimate, with a sourced limit of <=1986"

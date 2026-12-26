@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["grb", "gro"]
 mime_types: []
-platforms: ["HP 48"]
+platforms: ["HP calculators"]
 developers: ["Hewlett-Packard"]
 first_released: "1990"
 date_basis: "sourced"

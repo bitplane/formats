@@ -5,7 +5,7 @@ also_known_as: ["SHP", "SHAPES.VGA"]
 kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["shp", "vga", "flx"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["Origin Systems"]
 first_released: "<=1992"
 date_basis: "sourced limit: the year of the game"

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["gliffy"]
 mime_types: ["application/gliffy+json"]
-platforms: ["web"]
+platforms: ["Web"]
 developers: ["Gliffy"]
 first_released: "2006"
 date_basis: "sourced: public beta of the program, Wikipedia"

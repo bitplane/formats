@@ -5,7 +5,7 @@ also_known_as: ["SMUSH", "SAN", "SNM", "SANM"]
 kinds: ["animation", "video"]
 extensions: ["anm", "san", "snm"]
 mime_types: []
-platforms: ["DOS", "Windows", "Mac OS"]
+platforms: ["DOS", "Windows", "Classic Mac OS"]
 developers: ["LucasArts"]
 first_released: "<=1993"
 date_basis: "sourced limit: the year of Rebel Assault, the oldest game that the readers name"

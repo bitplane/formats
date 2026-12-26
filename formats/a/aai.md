@@ -5,7 +5,7 @@ also_known_as: ["Dune AAI"]
 kinds: ["raster"]
 extensions: ["aai"]
 mime_types: []
-platforms: ["Dune HD media players"]
+platforms: ["media players"]
 developers: ["Dune HD"]
 first_released: "~2008"
 date_basis: "unsourced estimate"

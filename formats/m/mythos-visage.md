@@ -5,7 +5,7 @@ also_known_as: ["Visage Format", "Visage Animation Format", "VGS", "VDA", "LBV"]
 kinds: ["raster", "animation", "game graphics, sprite or bitmap font"]
 extensions: ["vgs", "vda", "vdx", "lbv", "all", "pal"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["Mythos Software"]
 first_released: "<=1992"
 date_basis: "sourced limit: the year of the game"

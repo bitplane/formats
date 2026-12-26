@@ -5,7 +5,7 @@ also_known_as: ["LZA", "Lempel-Ziv-Oberhumer Compressed Animation"]
 kinds: ["animation"]
 extensions: ["lza"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["Brian Strack Jensen"]
 first_released: ""
 date_basis: "no source"

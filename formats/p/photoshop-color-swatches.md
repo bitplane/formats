@@ -5,7 +5,7 @@ also_known_as: ["ACO", "Adobe Color Swatch"]
 kinds: ["raster", "vector"]
 extensions: ["aco"]
 mime_types: []
-platforms: ["Windows", "Mac"]
+platforms: ["Windows", "Macintosh"]
 developers: ["Adobe"]
 first_released: ""
 date_basis: "no source"

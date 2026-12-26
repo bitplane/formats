@@ -5,7 +5,7 @@ also_known_as: ["3DMF", "3D Metafile", "QuickDraw 3D object"]
 kinds: ["3D model or scene"]
 extensions: ["3dmf", "3dm", "3df", "qd3", "b3d", "t3d"]
 mime_types: ["x-world/x-3dmf"]
-platforms: ["Mac OS", "Windows"]
+platforms: ["Classic Mac OS", "Windows"]
 developers: ["Apple"]
 first_released: "1995"
 date_basis: "sourced limit: the year in the example of Apple's format description"

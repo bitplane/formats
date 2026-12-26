@@ -5,7 +5,7 @@ also_known_as: ["SG2", "SG3", "555"]
 kinds: ["game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["sg2", "sg3", "555"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["Impressions Games"]
 first_released: "<=1998"
 date_basis: "sourced limit: the year of the game"

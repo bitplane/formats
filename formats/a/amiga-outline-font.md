@@ -5,7 +5,7 @@ also_known_as: ["OTAG", "outline tag file", "Bullet font"]
 kinds: ["vector", "document, catalogue or container"]
 extensions: ["otag", "font"]
 mime_types: []
-platforms: ["AmigaOS", "AROS"]
+platforms: ["Amiga", "AROS"]
 developers: ["Commodore"]
 first_released: ""
 date_basis: "no source"

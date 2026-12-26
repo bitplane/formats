@@ -5,7 +5,7 @@ also_known_as: ["TIL"]
 kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["til"]
 mime_types: []
-platforms: ["MS-DOS", "Windows"]
+platforms: ["DOS", "Windows"]
 developers: ["New World Computing"]
 first_released: "<=1996"
 date_basis: "sourced limit: the year of the game"

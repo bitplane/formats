@@ -5,7 +5,7 @@ also_known_as: ["FOG"]
 kinds: ["vector"]
 extensions: ["fog"]
 mime_types: []
-platforms: ["Mac OS", "Windows"]
+platforms: ["Macintosh", "Windows"]
 developers: ["Altsys", "Macromedia", "FontLab"]
 first_released: ">=1986"
 date_basis: "sourced limit: the first version of the program"

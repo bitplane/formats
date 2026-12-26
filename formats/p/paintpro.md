@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["pic"]
 mime_types: []
-platforms: ["Atari ST/STE"]
+platforms: ["Atari ST", "Atari STE"]
 developers: ["Bernd Lohr"]
 first_released: "1986"
 date_basis: "sourced"

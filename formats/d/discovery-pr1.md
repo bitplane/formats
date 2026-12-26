@@ -5,7 +5,7 @@ also_known_as: ["PR1", "AN1"]
 kinds: ["raster", "animation"]
 extensions: ["pr1", "an1"]
 mime_types: []
-platforms: ["PC-98"]
+platforms: ["NEC PC-98"]
 developers: ["Discovery"]
 first_released: ""
 date_basis: "no source"

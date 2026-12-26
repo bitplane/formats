@@ -5,7 +5,7 @@ also_known_as: ["PCBoard @-codes", "PCBoard @X codes"]
 kinds: ["text or character art"]
 extensions: ["pcb"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["Clark Development Company"]
 first_released: "~1983"
 date_basis: "PCBoard was released in 1983, Wikipedia; when the colour codes came is not known"

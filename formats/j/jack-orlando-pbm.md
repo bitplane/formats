@@ -5,7 +5,7 @@ also_known_as: ["Jack Orlando PM image"]
 kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["bm", "pm", "pbm"]
 mime_types: []
-platforms: ["MS-DOS", "Windows"]
+platforms: ["DOS", "Windows"]
 developers: ["Toontraxx"]
 first_released: "<=1997"
 date_basis: "sourced limit: the year of the game"

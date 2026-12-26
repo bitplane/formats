@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["bld"]
 mime_types: []
-platforms: ["Atari ST", "MS-DOS", "Windows"]
+platforms: ["Atari ST", "DOS", "Windows"]
 developers: ["TommySoftware"]
 first_released: "<=1990"
 date_basis: "sourced"

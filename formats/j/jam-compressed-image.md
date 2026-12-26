@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["jam"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["J. Russell Cook", "Daniel E. Johnson"]
 first_released: "<=1992"
 date_basis: "sourced"

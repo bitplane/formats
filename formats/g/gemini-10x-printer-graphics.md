@@ -5,7 +5,7 @@ also_known_as: ["Gemini 10X", "10x"]
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: ["Star Gemini-10X", "Star Gemini-15X"]
+platforms: ["printers"]
 developers: ["Star Mfg. Co."]
 first_released: "<=1990"
 date_basis: "sourced limit: the date of the oldest program that has it"

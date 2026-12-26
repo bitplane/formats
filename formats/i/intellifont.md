@@ -5,7 +5,7 @@ also_known_as: ["IntelliFont", "Compugraphic typeface library", "FAIS"]
 kinds: ["vector"]
 extensions: ["type", "lib", "typ"]
 mime_types: []
-platforms: ["AmigaOS", "HP PCL printers"]
+platforms: ["Amiga", "printers"]
 developers: ["Compugraphic", "Agfa"]
 first_released: ">=1987"
 date_basis: "sourced limit: the year of the patent"

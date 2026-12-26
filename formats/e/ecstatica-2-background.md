@@ -5,7 +5,7 @@ also_known_as: ["hires RAW"]
 kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["raw"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: []
 first_released: ""
 date_basis: "no source"

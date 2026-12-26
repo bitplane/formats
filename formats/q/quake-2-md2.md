@@ -5,7 +5,7 @@ also_known_as: ["IDP2", "Quake II alias model"]
 kinds: ["3D model or scene", "animation"]
 extensions: ["md2"]
 mime_types: []
-platforms: ["DOS", "Windows", "Linux", "Macintosh"]
+platforms: ["DOS", "Windows", "Linux", "Classic Mac OS"]
 developers: ["id Software"]
 first_released: "<=1997"
 date_basis: "sourced limit: the year of the game"

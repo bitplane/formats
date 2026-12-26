@@ -5,7 +5,7 @@ also_known_as: ["RLE shape", "VGA file", "SHP", "PAK"]
 kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["vga", "v00", "shp", "pak"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["Origin Systems"]
 first_released: "<=1990"
 date_basis: "sourced limit: the year of the game"

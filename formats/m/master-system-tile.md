@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: []
 mime_types: []
-platforms: ["Master System", "Game Gear", "WonderSwan Color"]
+platforms: ["Sega Master System", "Sega Game Gear", "WonderSwan Color"]
 developers: []
 first_released: "<=1985"
 date_basis: "sourced limit: the year the first of the consoles came out"

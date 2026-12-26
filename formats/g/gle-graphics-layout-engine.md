@@ -5,7 +5,7 @@ also_known_as: ["Graphics Language Editor"]
 kinds: ["vector", "scientific or geospatial"]
 extensions: ["gle"]
 mime_types: []
-platforms: ["DOS", "VAX", "OS/2", "Linux", "Windows", "macOS"]
+platforms: ["DOS", "VMS", "OS/2", "Linux", "Windows", "macOS"]
 developers: ["Chris Pugmire, Department of Scientific and Industrial Research, New Zealand"]
 first_released: "1987"
 date_basis: "sourced: history on GLE's website"

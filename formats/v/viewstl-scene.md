@@ -5,7 +5,7 @@ also_known_as: ["VSJ", "VSB", "Stl Viewer scene"]
 kinds: ["3D model or scene"]
 extensions: ["vsj", "vsb"]
 mime_types: ["application/json"]
-platforms: ["web browser"]
+platforms: ["Web"]
 developers: ["Omri Rips"]
 first_released: "<=2021"
 date_basis: "sourced limit: the scripts of version 1 that know both files were last changed in October 2021, by the [repository](https://github.com/omrips/viewstl)"

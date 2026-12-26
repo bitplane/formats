@@ -5,7 +5,7 @@ also_known_as: ["Intermec Printer Language"]
 kinds: ["document, catalogue or container"]
 extensions: []
 mime_types: []
-platforms: ["label printers"]
+platforms: ["printers"]
 developers: ["Intermec", "Honeywell"]
 first_released: ""
 date_basis: "no source"

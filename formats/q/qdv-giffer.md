@@ -5,7 +5,7 @@ also_known_as: ["QDV (Random Dot Software)"]
 kinds: ["raster"]
 extensions: ["qdv"]
 mime_types: []
-platforms: ["Macintosh"]
+platforms: ["Classic Mac OS"]
 developers: ["Steve Blackstock"]
 first_released: "1987"
 date_basis: "sourced"

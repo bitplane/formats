@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["sld"]
 mime_types: ["image/vnd.sld"]
-platforms: ["DOS", "Windows", "Macintosh"]
+platforms: ["DOS", "Windows", "Classic Mac OS"]
 developers: ["Autodesk"]
 first_released: "~1983"
 date_basis: "estimate, with a sourced limit of >=1982"

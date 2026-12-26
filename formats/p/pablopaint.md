@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["pa3", "ppp"]
 mime_types: []
-platforms: ["Atari ST/STE"]
+platforms: ["Atari ST", "Atari STE"]
 developers: ["Groupe CDND"]
 first_released: "~1992"
 date_basis: "unsourced estimate"

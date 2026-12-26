@@ -5,7 +5,7 @@ also_known_as: ["SMF theme"]
 kinds: ["raster", "document, catalogue or container"]
 extensions: ["tar.gz", "tgz", "zip"]
 mime_types: []
-platforms: ["web server"]
+platforms: ["Web"]
 developers: ["Simple Machines"]
 first_released: ""
 date_basis: "no source"

@@ -5,7 +5,7 @@ also_known_as: ["IV31", "IV32"]
 kinds: ["video"]
 extensions: []
 mime_types: []
-platforms: ["Windows", "Mac OS"]
+platforms: ["Windows", "Macintosh"]
 developers: ["Intel"]
 first_released: ""
 date_basis: "no source"

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["drawit"]
 mime_types: []
-platforms: ["Macintosh"]
+platforms: ["macOS"]
 developers: ["Bohemian Coding"]
 first_released: "~2006"
 date_basis: "unsourced estimate"

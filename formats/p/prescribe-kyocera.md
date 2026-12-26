@@ -5,7 +5,7 @@ also_known_as: ["PRESCRIBE II"]
 kinds: ["raster", "vector"]
 extensions: ["prn"]
 mime_types: []
-platforms: ["Kyocera printers"]
+platforms: ["printers"]
 developers: ["Kyocera"]
 first_released: ""
 date_basis: "no source"

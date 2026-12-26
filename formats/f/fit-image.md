@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["fit"]
 mime_types: []
-platforms: ["Silicon Graphics (IRIX)"]
+platforms: ["IRIX"]
 developers: ["Silicon Graphics"]
 first_released: "?1992"
 date_basis: "unsourced estimate"

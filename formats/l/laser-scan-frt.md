@@ -5,7 +5,7 @@ also_known_as: ["Feature Representation Table"]
 kinds: ["vector", "scientific or geospatial"]
 extensions: ["frt", "sri", "tri"]
 mime_types: []
-platforms: ["VAX/VMS"]
+platforms: ["VMS"]
 developers: ["Laser-Scan"]
 first_released: "<=1983"
 date_basis: "sourced limit: first issue of the manual of its library, 14 June 1983"

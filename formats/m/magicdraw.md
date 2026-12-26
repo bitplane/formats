@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["shr", "hr"]
 mime_types: []
-platforms: ["TRS-80/Tandy"]
+platforms: ["TRS-80"]
 developers: []
 first_released: "1993"
 date_basis: "sourced"

@@ -5,7 +5,7 @@ also_known_as: ["PPIC", "PACK"]
 kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: []
 mime_types: []
-platforms: ["Macintosh", "Apple IIGS"]
+platforms: ["Classic Mac OS", "Apple IIGS"]
 developers: ["ICOM Simulations"]
 first_released: "<=1985"
 date_basis: "sourced limit: the year of the game"

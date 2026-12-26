@@ -5,7 +5,7 @@ also_known_as: ["LFD", "Landru", "DELT", "ANIM", "FILM", "PANL"]
 kinds: ["animation", "game graphics, sprite or bitmap font", "raster"]
 extensions: ["lfd", "pnl"]
 mime_types: []
-platforms: ["DOS", "Windows", "Macintosh"]
+platforms: ["DOS", "Windows", "Classic Mac OS"]
 developers: ["LucasArts", "Totally Games"]
 first_released: "<=1993"
 date_basis: "sourced limit: the year of the first game known to use it"

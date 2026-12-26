@@ -5,7 +5,7 @@ also_known_as: ["MEDUSA sheet"]
 kinds: ["vector"]
 extensions: ["she"]
 mime_types: []
-platforms: ["Unix and Windows"]
+platforms: ["Unix", "Windows"]
 developers: ["Cambridge Interactive Systems", "Prime Computer", "Computervision", "CAD Schroer"]
 first_released: "~1979"
 date_basis: "sourced; about when the program was first sold"

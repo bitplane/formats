@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["document, catalogue or container"]
 extensions: []
 mime_types: []
-platforms: ["Konica Minolta magicolor", "Xerox Phaser 6115MFP and 6121MFP", "Oki C110"]
+platforms: ["printers"]
 developers: ["Zenographics"]
 first_released: ""
 date_basis: "no source"
@@ -90,7 +90,9 @@ For each page:
 
 ## Open questions and notes
 
-None recorded yet.
+- Made for: Konica Minolta magicolor
+- Made for: Xerox Phaser 6115MFP and 6121MFP
+- Made for: Oki C110
 
 ## Sources
 

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font", "vector"]
 extensions: ["bene"]
 mime_types: []
-platforms: ["cross-platform"]
+platforms: ["any"]
 developers: []
 first_released: "2017"
 date_basis: "sourced"

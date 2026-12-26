@@ -5,7 +5,7 @@ also_known_as: ["THM"]
 kinds: ["document, catalogue or container", "raster"]
 extensions: ["thm"]
 mime_types: []
-platforms: ["Sony Ericsson phones"]
+platforms: ["mobile phones"]
 developers: ["Sony Ericsson"]
 first_released: ""
 date_basis: "no source"

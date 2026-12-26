@@ -5,7 +5,7 @@ also_known_as: ["FON"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["fon"]
 mime_types: []
-platforms: ["DOS", "Windows", "Macintosh"]
+platforms: ["DOS", "Windows", "Classic Mac OS"]
 developers: ["Interplay Productions"]
 first_released: "<=1997"
 date_basis: "sourced limit: the year of the game"

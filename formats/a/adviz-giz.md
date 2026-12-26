@@ -5,7 +5,7 @@ also_known_as: ["GIZ", "GIZ2", "GIZ3"]
 kinds: ["raster"]
 extensions: ["giz"]
 mime_types: []
-platforms: ["PC-98"]
+platforms: ["NEC PC-98"]
 developers: ["ADVIZ"]
 first_released: "<=1995"
 date_basis: "sourced limit: the year of the game"

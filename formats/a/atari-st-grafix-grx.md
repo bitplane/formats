@@ -5,7 +5,7 @@ also_known_as: ["GRXP"]
 kinds: ["raster"]
 extensions: ["grx"]
 mime_types: []
-platforms: ["Atari ST/STE"]
+platforms: ["Atari ST", "Atari STE"]
 developers: []
 first_released: "?1992"
 date_basis: "unsourced estimate"

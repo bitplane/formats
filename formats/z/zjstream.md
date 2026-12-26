@@ -5,7 +5,7 @@ also_known_as: ["ZJS", "ZjStream wire protocol"]
 kinds: ["raster"]
 extensions: ["zjs"]
 mime_types: []
-platforms: ["laser printers of HP, Minolta, QMS and others"]
+platforms: ["printers"]
 developers: ["Zenographics"]
 first_released: "<=2003"
 date_basis: "sourced limit: the first copyright year in foo2zjs, a free driver"

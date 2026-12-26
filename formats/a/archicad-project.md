@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector", "3D model or scene"]
 extensions: ["pln", "tpl", "pla"]
 mime_types: []
-platforms: ["Mac", "Windows"]
+platforms: ["Macintosh", "Windows"]
 developers: ["Graphisoft"]
 first_released: ""
 date_basis: "unknown"

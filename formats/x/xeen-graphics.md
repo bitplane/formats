@@ -5,7 +5,7 @@ also_known_as: ["Xeen sprite", "CC archive"]
 kinds: ["raster", "game graphics, sprite or bitmap font", "animation", "document, catalogue or container"]
 extensions: ["raw", "pal", "vga", "att", "mon", "obj", "fac", "sky", "til", "int", "icn", "cc"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["New World Computing"]
 first_released: "<=1992"
 date_basis: "sourced limit: the year of the game"

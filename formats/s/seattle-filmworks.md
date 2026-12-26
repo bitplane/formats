@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["sfw", "pwp", "pwm", "alb"]
 mime_types: []
-platforms: ["Windows, Macintosh"]
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["Seattle FilmWorks"]
 first_released: "~1994"
 date_basis: "sourced"

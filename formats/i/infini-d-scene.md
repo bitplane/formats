@@ -5,7 +5,7 @@ also_known_as: ["Infini3D", "Elmo"]
 kinds: ["3D model or scene", "animation"]
 extensions: ["ids", "id4"]
 mime_types: []
-platforms: ["Mac OS", "Windows"]
+platforms: ["Classic Mac OS", "Windows"]
 developers: ["Specular International"]
 first_released: "1995"
 date_basis: "sourced: Infini-D 3.0, the first version with this format, came out in August 1995"

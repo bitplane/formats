@@ -5,7 +5,7 @@ also_known_as: ["Presentation Text Object Content Architecture", "PTX"]
 kinds: ["document, catalogue or container"]
 extensions: ["ptk"]
 mime_types: []
-platforms: ["IBM mainframes", "printers"]
+platforms: ["IBM mainframe", "printers"]
 developers: ["IBM", "AFP Consortium"]
 first_released: "<=1997"
 date_basis: "sourced limit: the copyright of the AFP Consortium's edition starts in 1997"

@@ -5,7 +5,7 @@ also_known_as: ["Kivio flowchart"]
 kinds: ["vector"]
 extensions: ["flw", "sml"]
 mime_types: ["application/x-kivio", "application/vnd.kde.kivio"]
-platforms: ["Unix, Linux"]
+platforms: ["Unix", "Linux"]
 developers: ["Dave Marotti", "theKompany.com", "KDE project"]
 first_released: "<=2000"
 date_basis: "sourced limit: copyright note in the stencil files that came with the program"

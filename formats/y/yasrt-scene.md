@@ -5,7 +5,7 @@ also_known_as: ["Yet Another Simple Ray Tracer"]
 kinds: ["3D model or scene"]
 extensions: ["yst"]
 mime_types: []
-platforms: ["Windows", "Linux", "Unix", "BeOS", "Mac OS"]
+platforms: ["Windows", "Linux", "Unix", "BeOS", "Macintosh"]
 developers: ["Emmanuel Viale"]
 first_released: "2001"
 date_basis: "sourced limit: the manual for version 0.1 beta 12 is dated 14 March 2001"

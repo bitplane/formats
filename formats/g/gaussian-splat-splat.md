@@ -5,7 +5,7 @@ also_known_as: ["antimatter15 splat", ".splat"]
 kinds: ["3D model or scene"]
 extensions: ["splat"]
 mime_types: []
-platforms: ["Web browser"]
+platforms: ["Web"]
 developers: ["antimatter15"]
 first_released: "2023"
 date_basis: "first version of the viewer in its repository, 11 September 2023"

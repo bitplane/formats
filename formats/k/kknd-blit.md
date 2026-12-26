@@ -5,7 +5,7 @@ also_known_as: ["BLT8"]
 kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["blit"]
 mime_types: []
-platforms: ["MS-DOS", "Windows"]
+platforms: ["DOS", "Windows"]
 developers: ["Beam Software"]
 first_released: "<=1997"
 date_basis: "sourced limit: the year of the game"

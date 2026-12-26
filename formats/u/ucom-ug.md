@@ -5,7 +5,7 @@ also_known_as: ["UG"]
 kinds: ["raster"]
 extensions: ["ug"]
 mime_types: []
-platforms: ["PC-98"]
+platforms: ["NEC PC-98"]
 developers: ["Ucom"]
 first_released: "<=1996"
 date_basis: "sourced limit: the year of the game"

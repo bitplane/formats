@@ -5,7 +5,7 @@ also_known_as: ["monobit-yaff"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["yaff"]
 mime_types: []
-platforms: ["cross-platform"]
+platforms: ["any"]
 developers: ["Rob Hagemans"]
 first_released: "2019"
 date_basis: "sourced"

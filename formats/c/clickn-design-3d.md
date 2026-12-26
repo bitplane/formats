@@ -5,7 +5,7 @@ also_known_as: ["CD Stomper", "CDN", "CD2"]
 kinds: ["document, catalogue or container", "vector"]
 extensions: ["cd2", "cdn", "tpl"]
 mime_types: []
-platforms: ["Windows", "Mac OS"]
+platforms: ["Windows", "Macintosh"]
 developers: ["Stomp Inc"]
 first_released: "<=2001"
 date_basis: "sourced limit: the disc at the Internet Archive"

@@ -5,7 +5,7 @@ also_known_as: ["SDT", "SDF"]
 kinds: ["raster", "document, catalogue or container"]
 extensions: ["sdt"]
 mime_types: []
-platforms: ["Siemens mobile phones"]
+platforms: ["mobile phones"]
 developers: ["Siemens"]
 first_released: ""
 date_basis: "no source"

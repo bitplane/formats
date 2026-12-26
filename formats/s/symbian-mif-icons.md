@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["icon or cursor"]
 extensions: ["mif"]
 mime_types: []
-platforms: ["Symbian S60"]
+platforms: ["Symbian"]
 developers: []
 first_released: "~2005"
 date_basis: "unsourced estimate"

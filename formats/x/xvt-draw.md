@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["vtd"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["Marc J. Rochkind", "Advanced Programming Institute"]
 first_released: "<=1990"
 date_basis: "sourced"

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["ei", "eidi"]
 mime_types: []
-platforms: ["Macintosh", "Windows"]
+platforms: ["Classic Mac OS", "Windows"]
 developers: ["Electric Image"]
 first_released: "~1990"
 date_basis: "unsourced estimate"

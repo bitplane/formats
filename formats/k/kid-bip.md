@@ -5,7 +5,7 @@ also_known_as: ["BIP"]
 kinds: ["raster"]
 extensions: ["bip"]
 mime_types: []
-platforms: ["PlayStation 2", "PSP", "Xbox"]
+platforms: ["PlayStation 2", "PlayStation Portable", "Xbox"]
 developers: ["KID"]
 first_released: ""
 date_basis: "no source"

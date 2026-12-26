@@ -5,7 +5,7 @@ also_known_as: ["IFS", "YUVPAK"]
 kinds: ["raster"]
 extensions: ["ifs"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["W. D. Young"]
 first_released: "<=1993"
 date_basis: "sourced limit: the date of the oldest program that has it"

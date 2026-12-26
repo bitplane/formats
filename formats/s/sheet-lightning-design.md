@@ -5,7 +5,7 @@ also_known_as: ["Sheet Lightning group", "Sheet Lightning parameter file"]
 kinds: ["3D model or scene"]
 extensions: ["grd", "grp", "par"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["RevCAD"]
 first_released: "1990"
 date_basis: "sourced limit: the maker's readme, which says the program was in use since then"

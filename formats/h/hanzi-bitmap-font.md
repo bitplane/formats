@@ -5,7 +5,7 @@ also_known_as: ["HBF", "Hanzi Bitmap Format"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["hbf"]
 mime_types: []
-platforms: ["Unix", "DOS", "cross-platform"]
+platforms: ["Unix", "DOS", "any"]
 developers: ["Man-Chi Pong", "Nelson Chin", "Ross Paterson"]
 first_released: "1993"
 date_basis: "sourced"

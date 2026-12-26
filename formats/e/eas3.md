@@ -5,7 +5,7 @@ also_known_as: ["Ein-Ausgabe-System 3"]
 kinds: ["scientific or geospatial"]
 extensions: ["eas"]
 mime_types: []
-platforms: ["POSIX"]
+platforms: ["Unix"]
 developers: ["Institut für Aerodynamik und Gasdynamik, Universität Stuttgart"]
 first_released: "1999"
 date_basis: "sourced: [Wikipedia](https://en.wikipedia.org/wiki/EAS3)"

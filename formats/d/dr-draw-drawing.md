@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["pix"]
 mime_types: []
-platforms: ["CP/M and DOS"]
+platforms: ["CP/M", "DOS"]
 developers: ["Digital Research"]
 first_released: "1983"
 date_basis: "sourced"

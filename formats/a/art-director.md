@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["art"]
 mime_types: []
-platforms: ["Atari ST/STE"]
+platforms: ["Atari ST", "Atari STE"]
 developers: ["Mirrorsoft"]
 first_released: "1986"
 date_basis: "sourced"

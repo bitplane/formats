@@ -5,7 +5,7 @@ also_known_as: ["AOM_Raw"]
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: ["Amiga", "CDTV"]
+platforms: ["Amiga", "Amiga CDTV"]
 developers: ["Applied Optical Media Corporation"]
 first_released: "<=1995"
 date_basis: "sourced limit: the date of the files in the Amiga datatype that reads it, March 1995"

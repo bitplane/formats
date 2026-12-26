@@ -5,7 +5,7 @@ also_known_as: ["DOGA-L2 model", "DoGA shape file", "PolyEdit file"]
 kinds: ["3D model or scene"]
 extensions: ["suf", "atr", "frm"]
 mime_types: []
-platforms: ["X68000", "PC-98", "Windows"]
+platforms: ["Sharp X68000", "NEC PC-98", "Windows"]
 developers: ["Project Team DoGA"]
 first_released: "<=1993"
 date_basis: "limit: the copyright notice in the reader's source code is dated 17 January 1993"

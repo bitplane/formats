@@ -5,7 +5,7 @@ also_known_as: ["raw DOS font"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["814", "88", "914"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["Mylex Corporation"]
 first_released: "<=1986"
 date_basis: "sourced"

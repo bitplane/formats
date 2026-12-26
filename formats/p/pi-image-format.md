@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["pi"]
 mime_types: []
-platforms: ["Japanese PCs (PC-88, PC-98, MSX2, FM Towns)"]
+platforms: ["NEC PC-88", "NEC PC-98", "MSX2", "FM Towns"]
 developers: ["Yanagisawa"]
 first_released: "~1990"
 date_basis: "sourced"

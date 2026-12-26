@@ -5,7 +5,7 @@ also_known_as: ["SMK", "Smacker video"]
 kinds: ["video"]
 extensions: ["smk"]
 mime_types: ["video/vnd.radgamettools.smacker"]
-platforms: ["DOS", "Windows", "Macintosh"]
+platforms: ["DOS", "Windows", "Classic Mac OS"]
 developers: ["RAD Game Tools"]
 first_released: "1994"
 date_basis: "sourced: year of the first release"

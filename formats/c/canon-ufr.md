@@ -5,7 +5,7 @@ also_known_as: ["Ultra Fast Rendering", "UFR", "UFR II LT"]
 kinds: ["document, catalogue or container"]
 extensions: []
 mime_types: []
-platforms: ["Canon laser printers and copiers"]
+platforms: ["printers"]
 developers: ["Canon"]
 first_released: ""
 date_basis: "no source"

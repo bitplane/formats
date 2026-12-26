@@ -5,7 +5,7 @@ also_known_as: ["MPC", "MSD"]
 kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["mpc", "msd"]
 mime_types: []
-platforms: ["Linux", "Windows", "Pocket PC"]
+platforms: ["Linux", "Windows", "Windows Mobile"]
 developers: ["Monkeystone Games"]
 first_released: "<=2001"
 date_basis: "sourced limit: the year of the game"

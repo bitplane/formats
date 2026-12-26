@@ -5,7 +5,7 @@ also_known_as: ["Smart INdependent Glyphlet"]
 kinds: ["vector"]
 extensions: ["gai"]
 mime_types: []
-platforms: ["Windows", "Mac OS"]
+platforms: ["Windows", "Macintosh"]
 developers: ["Adobe"]
 first_released: "<=2008"
 date_basis: "sourced limit: the date of the article"

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["fh3", "fh4", "fh5", "fh7", "fh8", "fh9", "fh10", "fh11", "fh", "fh2", "agd1"]
 mime_types: []
-platforms: ["Macintosh", "Windows"]
+platforms: ["Classic Mac OS", "Windows"]
 developers: ["Altsys", "Aldus", "Macromedia", "Adobe"]
 first_released: "1988"
 date_basis: "sourced"

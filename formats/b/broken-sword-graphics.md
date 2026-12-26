@@ -5,7 +5,7 @@ also_known_as: ["CLU"]
 kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["clu"]
 mime_types: []
-platforms: ["Windows", "PlayStation", "Macintosh"]
+platforms: ["Windows", "PlayStation", "Classic Mac OS"]
 developers: ["Revolution Software"]
 first_released: "<=1996"
 date_basis: "sourced limit: the year of the game"

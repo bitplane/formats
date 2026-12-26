@@ -5,7 +5,7 @@ also_known_as: ["HXVT", "HX camera video"]
 kinds: ["video"]
 extensions: ["264", "265"]
 mime_types: []
-platforms: ["network camera"]
+platforms: ["security cameras"]
 developers: []
 first_released: ""
 date_basis: "no source"

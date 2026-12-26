@@ -5,7 +5,7 @@ also_known_as: ["EGADAVE.DAV"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["dav"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["John Romero", "Softdisk"]
 first_released: "~1990"
 date_basis: "unsourced estimate"

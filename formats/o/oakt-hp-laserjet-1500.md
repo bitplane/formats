@@ -5,7 +5,7 @@ also_known_as: ["OAKRAS", "Oak Technology printer stream"]
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: ["HP Color LaserJet 1500 printer"]
+platforms: ["printers"]
 developers: []
 first_released: "<=2006"
 date_basis: "sourced limit: the copyright line of the free decoder"

@@ -5,7 +5,7 @@ also_known_as: ["Three Space Shape", "DTS"]
 kinds: ["3D model or scene"]
 extensions: ["dts", "dsq"]
 mime_types: []
-platforms: ["Windows", "Linux", "Mac OS"]
+platforms: ["Windows", "Linux", "Macintosh"]
 developers: ["Dynamix", "GarageGames"]
 first_released: "<=2001"
 date_basis: "sourced limit: the year of Tribes 2, whose engine became the Torque engine"

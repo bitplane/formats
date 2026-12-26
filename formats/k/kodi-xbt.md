@@ -5,7 +5,7 @@ also_known_as: ["XBMC texture bundle", "XBTF"]
 kinds: ["texture", "document, catalogue or container"]
 extensions: ["xbt"]
 mime_types: []
-platforms: ["Kodi"]
+platforms: ["any"]
 developers: ["XBMC project"]
 first_released: "<=2010"
 date_basis: "sourced limit: the code is in the 10.0 release of December 2010"

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["bkk"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["Milestone"]
 first_released: "<=1996"
 date_basis: "sourced limit: the year of the game"

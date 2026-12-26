@@ -5,7 +5,7 @@ also_known_as: ["PowerDraw drawing"]
 kinds: ["vector"]
 extensions: ["pcadd"]
 mime_types: []
-platforms: ["Mac"]
+platforms: ["Classic Mac OS"]
 developers: ["Engineered Software"]
 first_released: "1987"
 date_basis: "sourced; first release of the program"

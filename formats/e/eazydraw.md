@@ -5,7 +5,7 @@ also_known_as: ["EazyDraw Mobile Friendly format"]
 kinds: ["vector"]
 extensions: ["ezdraw", "ezdrawlibb", "ezdjson"]
 mime_types: []
-platforms: ["Mac OS X"]
+platforms: ["macOS"]
 developers: ["Dekorra Optics"]
 first_released: "<=2004"
 date_basis: "sourced limit: the oldest entry in the maker's list of changes is of December 2004"

@@ -5,7 +5,7 @@ also_known_as: ["MapML"]
 kinds: ["vector", "scientific or geospatial"]
 extensions: ["mapml"]
 mime_types: ["text/mapml"]
-platforms: ["World Wide Web"]
+platforms: ["Web"]
 developers: ["Maps for HTML Community Group (W3C)"]
 first_released: ""
 date_basis: "no source"

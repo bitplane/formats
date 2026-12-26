@@ -5,7 +5,7 @@ also_known_as: ["vollabel", "disk label"]
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: ["Mac OS", "Mac OS X"]
+platforms: ["Classic Mac OS", "macOS"]
 developers: ["Apple"]
 first_released: "~2001"
 date_basis: "unsourced estimate"

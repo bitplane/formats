@@ -5,7 +5,7 @@ also_known_as: ["Adobe Photoshop Pattern"]
 kinds: ["texture"]
 extensions: ["pat"]
 mime_types: []
-platforms: ["Windows", "Mac OS"]
+platforms: ["Windows", "Macintosh"]
 developers: ["Adobe"]
 first_released: ""
 date_basis: "no source for the year read"

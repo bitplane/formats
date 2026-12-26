@@ -5,7 +5,7 @@ also_known_as: ["SBZ"]
 kinds: ["vector", "raster", "document, catalogue or container"]
 extensions: ["sbz"]
 mime_types: ["application/swatchbook"]
-platforms: ["Linux", "Windows", "Mac"]
+platforms: ["Linux", "Windows", "Macintosh"]
 developers: ["Olivier Berten"]
 first_released: ""
 date_basis: "no source"

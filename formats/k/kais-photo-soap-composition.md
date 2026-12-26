@@ -5,7 +5,7 @@ also_known_as: ["Photo Soap 2 composition"]
 kinds: ["raster", "document, catalogue or container"]
 extensions: ["scf", "alb", "mwd", "dbi"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["MetaTools", "MetaCreations"]
 first_released: "<=1997"
 date_basis: "sourced limit: the year of the first version of the program"

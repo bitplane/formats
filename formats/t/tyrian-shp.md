@@ -5,7 +5,7 @@ also_known_as: ["tyrian.shp"]
 kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["shp"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["Eclipse Software"]
 first_released: "<=1995"
 date_basis: "sourced limit: the year of the game"

@@ -5,7 +5,7 @@ also_known_as: ["UDK"]
 kinds: ["document, catalogue or container"]
 extensions: []
 mime_types: []
-platforms: ["Xerox 2700, 3700, 4045 and other laser printers"]
+platforms: ["printers"]
 developers: ["Xerox"]
 first_released: "1982"
 date_basis: "the Xerox 2700"
@@ -80,6 +80,7 @@ From the 4045 manual.
 
 - That Y goes up from the bottom of the page is seen from the figures of the manual and from the Ghostscript writer, which counts from 3300 dots down.
 - The Ghostscript writer makes every row a multiple of 24 dots, so that a row fills whole groups.
+- Made for: Xerox 2700, 3700, 4045 and other laser printers
 
 ## Sources
 

@@ -5,7 +5,7 @@ also_known_as: ["POG", "PPIG", "DPOG"]
 kinds: ["texture", "game graphics, sprite or bitmap font"]
 extensions: ["pig", "pog"]
 mime_types: []
-platforms: ["MS-DOS", "Mac OS"]
+platforms: ["DOS", "Classic Mac OS"]
 developers: ["Parallax Software"]
 first_released: "<=1995"
 date_basis: "sourced limit: the year of the first game"

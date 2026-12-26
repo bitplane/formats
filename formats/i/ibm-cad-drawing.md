@@ -5,7 +5,7 @@ also_known_as: ["IBM CAD/3X drawing", "IBM CAD/Plus drawing"]
 kinds: ["vector"]
 extensions: ["dwg", "ipr"]
 mime_types: []
-platforms: ["DOS and OS/2"]
+platforms: ["DOS", "OS/2"]
 developers: ["IBM"]
 first_released: "~1988"
 date_basis: "date of the oldest files found"

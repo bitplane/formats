@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: ["Fujitsu FMPR printers"]
+platforms: ["printers"]
 developers: ["Fujitsu"]
 first_released: ""
 date_basis: "no source"

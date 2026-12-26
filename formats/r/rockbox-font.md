@@ -5,7 +5,7 @@ also_known_as: ["RB12", "RB11"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["fnt"]
 mime_types: []
-platforms: ["music players with Rockbox"]
+platforms: ["Rockbox"]
 developers: ["Rockbox"]
 first_released: ""
 date_basis: "no source"

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["vwx", "mcd", "sta"]
 mime_types: []
-platforms: ["Mac and Windows"]
+platforms: ["Classic Mac OS", "Windows"]
 developers: ["Graphsoft", "Vectorworks"]
 first_released: "~1985"
 date_basis: "estimate, with a sourced limit of >=1985"

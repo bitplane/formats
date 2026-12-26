@@ -5,7 +5,7 @@ also_known_as: ["CP3"]
 kinds: ["raster"]
 extensions: ["cp3"]
 mime_types: []
-platforms: ["Atari ST/STE"]
+platforms: ["Atari ST", "Atari STE"]
 developers: []
 first_released: "?1989"
 date_basis: "unsourced estimate"

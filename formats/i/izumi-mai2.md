@@ -5,7 +5,7 @@ also_known_as: ["MAI2", "MAI/IZUMI"]
 kinds: ["raster"]
 extensions: ["mai"]
 mime_types: []
-platforms: ["PC-98"]
+platforms: ["NEC PC-98"]
 developers: ["Izumi"]
 first_released: ""
 date_basis: "no source"

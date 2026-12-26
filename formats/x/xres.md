@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["lrg", "mmi"]
 mime_types: []
-platforms: ["Macintosh", "Windows"]
+platforms: ["Classic Mac OS", "Windows"]
 developers: ["Fauve Software", "Macromedia"]
 first_released: "~1995"
 date_basis: "estimate, with a sourced limit of <=1996"

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["g9b"]
 mime_types: []
-platforms: ["MSX V9990 VDP"]
+platforms: ["MSX"]
 developers: ["Team Bomba"]
 first_released: "?2000"
 date_basis: "unsourced estimate"
@@ -107,6 +107,7 @@ This is what RECOIL does. Three bytes after the palette are skipped; judging by 
 ## Open questions and notes
 
 - The [Bitbuster unpacker in MSXgl](https://github.com/aoineko-fr/MSXgl/blob/2a9fffb5a02fc2e9a9fd00b228de2a047a5dbadd/engine/src/compress/bitbuster.c), a library for MSX programs, is for version 1.2 of the packer. It counts distances in the same way, but there the distance stands before the length, and the length is written differently. So a G9B file can't be unpacked with it. (A few later commits in the MSXgl repository are marked as written with an AI assistant.)
+- Made for: MSX V9990 VDP
 
 ## Sources
 

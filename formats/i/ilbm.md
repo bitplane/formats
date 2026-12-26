@@ -5,7 +5,7 @@ also_known_as: ["IFF-ILBM", "LBM", "Interleaved Bitmap", "HAM", "HAM6", "HAM8", 
 kinds: ["raster"]
 extensions: ["iff", "lbm", "bbm", "ilbm", "pic", "ham", "ham6", "ham8", "sham", "dhr", "mp", "beam", "ehb", "bl1", "bl2", "bl3", "dr"]
 mime_types: []
-platforms: ["Amiga", "PC", "Atari ST/STE"]
+platforms: ["Amiga", "DOS", "Atari ST", "Atari STE"]
 developers: ["Electronic Arts"]
 first_released: "1985"
 date_basis: "sourced"

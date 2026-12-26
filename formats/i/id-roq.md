@@ -5,7 +5,7 @@ also_known_as: ["RoQ", "id RoQ"]
 kinds: ["animation", "video"]
 extensions: ["roq"]
 mime_types: []
-platforms: ["DOS", "Windows", "Mac OS", "Linux"]
+platforms: ["DOS", "Windows", "Classic Mac OS", "Linux"]
 developers: ["Trilobyte", "id Software"]
 first_released: "<=1995"
 date_basis: "sourced limit: the year of The 11th Hour"

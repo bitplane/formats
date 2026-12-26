@@ -5,7 +5,7 @@ also_known_as: ["HMRES", "Huami resource file"]
 kinds: ["raster", "document, catalogue or container"]
 extensions: ["res"]
 mime_types: []
-platforms: ["Amazfit Bip"]
+platforms: ["smartwatches"]
 developers: ["Huami"]
 first_released: ""
 date_basis: "no source"

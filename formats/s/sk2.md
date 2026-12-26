@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["sk2"]
 mime_types: []
-platforms: ["Linux", "Windows", "Mac OS X"]
+platforms: ["Linux", "Windows", "macOS"]
 developers: ["sK1 Project"]
 first_released: ""
 date_basis: "no source"

@@ -5,7 +5,7 @@ also_known_as: ["IBSP 46", "Quake 3 BSP"]
 kinds: ["3D model or scene"]
 extensions: ["bsp"]
 mime_types: []
-platforms: ["Windows", "Linux", "Mac OS"]
+platforms: ["Windows", "Linux", "Classic Mac OS"]
 developers: ["id Software"]
 first_released: "<=1999"
 date_basis: "sourced limit: the release of Quake III Arena"

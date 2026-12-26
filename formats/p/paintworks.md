@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["cl0", "sc0", "cl1", "sc1", "cl2", "sc2", "pg0", "pg1", "pg2"]
 mime_types: []
-platforms: ["Atari ST/STE"]
+platforms: ["Atari ST", "Atari STE"]
 developers: ["Audio Light, Activision"]
 first_released: "1986"
 date_basis: "sourced"

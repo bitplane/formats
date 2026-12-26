@@ -5,7 +5,7 @@ also_known_as: ["SPEC format", "SPE"]
 kinds: ["raster", "game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["spe", "lvl"]
 mime_types: []
-platforms: ["MS-DOS", "Linux"]
+platforms: ["DOS", "Linux"]
 developers: ["Crack dot Com"]
 first_released: "<=1996"
 date_basis: "sourced limit: the year of the game"

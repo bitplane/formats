@@ -5,7 +5,7 @@ also_known_as: ["RBT", "SCI Robot", "Sierra robot format"]
 kinds: ["animation"]
 extensions: ["rbt"]
 mime_types: []
-platforms: ["DOS", "Windows", "Macintosh"]
+platforms: ["DOS", "Windows", "Classic Mac OS"]
 developers: ["Sierra On-Line"]
 first_released: "<=1994"
 date_basis: "sourced limit: the year of a game that uses it"

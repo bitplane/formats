@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["document, catalogue or container"]
 extensions: []
 mime_types: []
-platforms: ["IBM mainframes and midrange computers", "page printers"]
+platforms: ["IBM mainframe", "printers"]
 developers: ["IBM", "AFP Consortium"]
 first_released: ""
 date_basis: "no source"
@@ -90,7 +90,7 @@ Packing: 01 IBM MMR, 03 none, 06 RL4, 81 fax group 3 (two-dimensional), 82 fax g
 
 ## Open questions and notes
 
-None recorded yet.
+- Made for: IBM mainframes and midrange computers
 
 ## Sources
 

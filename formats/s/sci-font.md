@@ -5,7 +5,7 @@ also_known_as: ["SCI font resource", "FON"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["fon"]
 mime_types: []
-platforms: ["DOS", "Windows", "Amiga", "Atari ST", "Macintosh"]
+platforms: ["DOS", "Windows", "Amiga", "Atari ST", "Classic Mac OS"]
 developers: ["Sierra On-Line"]
 first_released: "<=1988"
 date_basis: "sourced limit: the year of the game"

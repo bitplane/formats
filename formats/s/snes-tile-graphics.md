@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["sfc", "4bpp"]
 mime_types: []
-platforms: ["Super Nintendo"]
+platforms: ["Super NES"]
 developers: ["Nintendo"]
 first_released: "1990"
 date_basis: "sourced limit: the year the console came out"

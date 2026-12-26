@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["pic"]
 mime_types: []
-platforms: ["SGI IRIX", "Windows"]
+platforms: ["IRIX", "Windows"]
 developers: ["Softimage"]
 first_released: "~1988"
 date_basis: "sourced limit: the year of the first version of the program"

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["document, catalogue or container"]
 extensions: []
 mime_types: []
-platforms: ["Kyocera printers"]
+platforms: ["printers"]
 developers: ["Kyocera"]
 first_released: ""
 date_basis: "no source"

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["texture"]
 extensions: ["stex", "ctex"]
 mime_types: []
-platforms: ["Godot Engine"]
+platforms: ["any"]
 developers: []
 first_released: "2018"
 date_basis: "sourced; 2018-01-29"

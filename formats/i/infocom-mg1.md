@@ -5,7 +5,7 @@ also_known_as: ["MG1", "EG1", "CG1", "Infocom V6 graphics"]
 kinds: ["raster", "game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["mg1", "eg1", "eg2", "cg1"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["Infocom"]
 first_released: "<=1988"
 date_basis: "sourced limit: the year of the game"

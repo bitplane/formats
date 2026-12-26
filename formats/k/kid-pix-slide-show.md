@@ -5,7 +5,7 @@ also_known_as: ["KPP"]
 kinds: ["animation", "document, catalogue or container"]
 extensions: ["kpp"]
 mime_types: []
-platforms: ["Windows", "Mac OS"]
+platforms: ["Windows", "Macintosh"]
 developers: ["Software MacKiev", "Broderbund"]
 first_released: ""
 date_basis: "no source"

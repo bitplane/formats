@@ -5,7 +5,7 @@ also_known_as: ["Swivel 3D Professional", "SMDL"]
 kinds: ["3D model or scene"]
 extensions: []
 mime_types: []
-platforms: ["Macintosh"]
+platforms: ["Classic Mac OS"]
 developers: ["Paracomp", "Macromedia"]
 first_released: ""
 date_basis: ""

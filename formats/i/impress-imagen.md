@@ -5,7 +5,7 @@ also_known_as: ["Imagen printer data"]
 kinds: ["raster", "vector"]
 extensions: ["imp"]
 mime_types: []
-platforms: ["Imagen laser printers"]
+platforms: ["printers"]
 developers: ["IMAGEN Corporation"]
 first_released: "<=1981"
 date_basis: "sourced limit: the date of the oldest description"

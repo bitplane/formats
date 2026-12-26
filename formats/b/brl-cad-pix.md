@@ -5,7 +5,7 @@ also_known_as: ["PIX", "BW"]
 kinds: ["raster"]
 extensions: ["pix", "bw"]
 mime_types: []
-platforms: ["Unix", "Linux", "Windows", "Mac OS"]
+platforms: ["Unix", "Linux", "Windows", "Classic Mac OS"]
 developers: ["US Army Ballistic Research Laboratory"]
 first_released: "<=1991"
 date_basis: "sourced"

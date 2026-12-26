@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["bnr"]
 mime_types: []
-platforms: ["DOS", "Macintosh", "Apple II"]
+platforms: ["DOS", "Classic Mac OS", "Apple II"]
 developers: ["Christopher Schardt", "Dane Bigham", "Presage", "Pixellite Group", "Broderbund"]
 first_released: "<=1989"
 date_basis: "sourced limit: the year of version 1.0 of the program"

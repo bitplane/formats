@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["3D model or scene", "vector"]
 extensions: []
 mime_types: []
-platforms: ["Mac"]
+platforms: ["Macintosh"]
 developers: ["Challenger Software"]
 first_released: ""
 date_basis: "unknown"

@@ -5,7 +5,7 @@ also_known_as: ["MLV"]
 kinds: ["video", "camera raw"]
 extensions: ["mlv", "m00"]
 mime_types: []
-platforms: ["Canon cameras"]
+platforms: ["digital cameras"]
 developers: ["Magic Lantern"]
 first_released: ""
 date_basis: "no source"

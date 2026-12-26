@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["pxm"]
 mime_types: []
-platforms: ["Macintosh"]
+platforms: ["macOS"]
 developers: ["Pixelmator Team"]
 first_released: "2007"
 date_basis: "sourced"

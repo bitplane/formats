@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: []
 mime_types: []
-platforms: ["Mac OS"]
+platforms: ["Classic Mac OS"]
 developers: ["Keith Hamel"]
 first_released: "<=1988"
 date_basis: "sourced limit: the program came out late in 1988"

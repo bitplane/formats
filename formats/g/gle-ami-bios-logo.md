@@ -5,7 +5,7 @@ also_known_as: ["AMI BIOS Energy Star logo"]
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: ["BIOS"]
+platforms: ["PC firmware"]
 developers: ["American Megatrends"]
 first_released: ""
 date_basis: "no source"

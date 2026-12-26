@@ -5,7 +5,7 @@ also_known_as: ["LWS", "LWSC"]
 kinds: ["3D model or scene", "animation"]
 extensions: ["lws", "scn"]
 mime_types: []
-platforms: ["Amiga", "Windows", "Mac OS X"]
+platforms: ["Amiga", "Windows", "macOS"]
 developers: ["NewTek"]
 first_released: "1990"
 date_basis: "sourced limit: the year of the first version of the program"

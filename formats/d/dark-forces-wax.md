@@ -5,7 +5,7 @@ also_known_as: ["WAX", "FME"]
 kinds: ["animation", "game graphics, sprite or bitmap font"]
 extensions: ["wax", "fme"]
 mime_types: []
-platforms: ["DOS", "Macintosh"]
+platforms: ["DOS", "Classic Mac OS"]
 developers: ["LucasArts"]
 first_released: "<=1995"
 date_basis: "sourced limit: the year of the game"

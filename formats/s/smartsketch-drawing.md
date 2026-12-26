@@ -5,7 +5,7 @@ also_known_as: ["SSK"]
 kinds: ["vector"]
 extensions: ["ssk"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["FutureWave Software"]
 first_released: "<=1994"
 date_basis: "sourced limit: the year of version 1.0 of the program"

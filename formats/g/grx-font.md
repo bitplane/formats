@@ -5,7 +5,7 @@ also_known_as: ["FNA", "ASCII font format"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["fnt", "fna"]
 mime_types: []
-platforms: ["MS-DOS", "Linux", "Windows"]
+platforms: ["DOS", "Linux", "Windows"]
 developers: ["Csaba Biegl", "Mariano Alvarez Fernandez"]
 first_released: "<=1995"
 date_basis: "sourced limit: copyright in the source"

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font", "raster"]
 extensions: []
 mime_types: []
-platforms: ["kiosk printers"]
+platforms: ["printers"]
 developers: ["Zebra"]
 first_released: "<=2012"
 date_basis: "sourced limit: the manual for the TTP 2100 is of 2012"

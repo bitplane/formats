@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: []
 mime_types: []
-platforms: ["Macintosh"]
+platforms: ["Classic Mac OS"]
 developers: ["Strider Software"]
 first_released: "1989"
 date_basis: "sourced"

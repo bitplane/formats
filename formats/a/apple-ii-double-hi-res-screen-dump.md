@@ -5,7 +5,7 @@ also_known_as: ["DHR", "DHGR"]
 kinds: ["raster"]
 extensions: ["dhgr", "dhr"]
 mime_types: []
-platforms: ["Apple IIe"]
+platforms: ["Apple II"]
 developers: ["Apple"]
 first_released: "1983"
 date_basis: "sourced limit: the year the computer came out"

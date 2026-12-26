@@ -5,7 +5,7 @@ also_known_as: ["DeBox"]
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: ["Amiga", "CDTV", "Amiga CD32"]
+platforms: ["Amiga", "Amiga CDTV", "Amiga CD32"]
 developers: []
 first_released: "<=1995"
 date_basis: "sourced limit: the date of the files in the Amiga datatype that reads it, March 1995"

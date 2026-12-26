@@ -5,7 +5,7 @@ also_known_as: ["compressed.ply", "compressed PLY"]
 kinds: ["3D model or scene"]
 extensions: ["ply"]
 mime_types: []
-platforms: ["Web browser"]
+platforms: ["Web"]
 developers: ["PlayCanvas"]
 first_released: ""
 date_basis: "no source"

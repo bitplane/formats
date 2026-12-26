@@ -5,7 +5,7 @@ also_known_as: ["DAT", "SHAP", "SHPL"]
 kinds: ["raster", "game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["dat"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["Broderbund"]
 first_released: "<=1990"
 date_basis: "sourced limit: the year of the game"

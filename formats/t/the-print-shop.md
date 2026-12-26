@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["nam", "dat", "pnm", "pog"]
 mime_types: []
-platforms: ["Apple II", "Commodore 64", "DOS", "Windows", "Macintosh"]
+platforms: ["Apple II", "Commodore 64", "DOS", "Windows", "Classic Mac OS"]
 developers: ["Broderbund"]
 first_released: "1984"
 date_basis: "sourced"

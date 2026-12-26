@@ -5,7 +5,7 @@ also_known_as: ["Chaos Strikes Back GRAPHICS.DAT", "Dungeon Master II GRAPHICS.D
 kinds: ["document, catalogue or container", "game graphics, sprite or bitmap font"]
 extensions: ["dat"]
 mime_types: []
-platforms: ["Atari ST", "Amiga", "Apple IIGS", "DOS", "Macintosh", "FM Towns", "PC-98", "X68000", "Sega CD"]
+platforms: ["Atari ST", "Amiga", "Apple IIGS", "DOS", "Classic Mac OS", "FM Towns", "NEC PC-98", "Sharp X68000", "Sega CD"]
 developers: ["FTL Games"]
 first_released: "<=1987"
 date_basis: "sourced limit: the year of the first game"

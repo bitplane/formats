@@ -5,7 +5,7 @@ also_known_as: ["FLF", "FIGfont", "TOIlet font"]
 kinds: ["text or character art"]
 extensions: ["flf", "flc", "tlf"]
 mime_types: []
-platforms: ["Any"]
+platforms: ["any"]
 developers: ["Glenn Chappell", "Ian Chai", "John Cowan", "Paul Burton"]
 first_released: "1991"
 date_basis: "sourced"

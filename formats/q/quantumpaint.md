@@ -5,7 +5,7 @@ also_known_as: ["PBX"]
 kinds: ["raster"]
 extensions: ["pbx"]
 mime_types: []
-platforms: ["Atari ST/STE"]
+platforms: ["Atari ST", "Atari STE"]
 developers: ["Eidersoft"]
 first_released: "~1989"
 date_basis: "unsourced estimate"

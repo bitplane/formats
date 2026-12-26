@@ -5,7 +5,7 @@ also_known_as: ["Datamax Programming Language"]
 kinds: ["document, catalogue or container"]
 extensions: []
 mime_types: []
-platforms: ["label printers"]
+platforms: ["printers"]
 developers: ["Datamax"]
 first_released: "<=2004"
 date_basis: "sourced limit: the manual that was read is of 2004"

@@ -5,7 +5,7 @@ also_known_as: ["POD", "CEL"]
 kinds: ["raster", "game graphics, sprite or bitmap font", "animation"]
 extensions: ["pod"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["Disney Interactive Victoria"]
 first_released: "<=1998"
 date_basis: "sourced limit: the year of the game"

@@ -5,7 +5,7 @@ also_known_as: ["Genesis tile"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: []
 mime_types: []
-platforms: ["Mega Drive"]
+platforms: ["Sega Mega Drive"]
 developers: []
 first_released: "<=1988"
 date_basis: "sourced limit: the year the console came out"

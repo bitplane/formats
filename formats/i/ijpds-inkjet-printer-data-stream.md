@@ -5,7 +5,7 @@ also_known_as: ["Inkjet Printer Data Stream", "Kodak Versamark data stream"]
 kinds: ["document, catalogue or container"]
 extensions: ["ijpds", "ijp"]
 mime_types: []
-platforms: ["Kodak Versamark printers"]
+platforms: ["printers"]
 developers: ["Kodak Versamark"]
 first_released: "<=2016"
 date_basis: "sourced limit: the grammar for Synalyze It! is of October 2016"

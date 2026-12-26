@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["cm", "pzl"]
 mime_types: []
-platforms: ["Unix/X11"]
+platforms: ["Unix", "X Window System"]
 developers: ["Don Bennett"]
 first_released: "~1988"
 date_basis: "sourced"

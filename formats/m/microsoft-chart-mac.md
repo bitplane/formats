@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: []
 mime_types: []
-platforms: ["Macintosh"]
+platforms: ["Classic Mac OS"]
 developers: ["Microsoft"]
 first_released: "1984"
 date_basis: "sourced"

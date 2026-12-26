@@ -5,7 +5,7 @@ also_known_as: ["EA Multimedia", "WVE", "UV2", "EA DCT", "EA MPC"]
 kinds: ["video"]
 extensions: ["wve", "uv", "uv2", "tgq", "tgv", "mad", "dct", "mpc", "cmv"]
 mime_types: []
-platforms: ["DOS", "Windows", "PlayStation", "other game consoles"]
+platforms: ["DOS", "Windows", "PlayStation", "game consoles"]
 developers: ["Electronic Arts"]
 first_released: ""
 date_basis: "no source"

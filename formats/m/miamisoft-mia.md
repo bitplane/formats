@@ -5,7 +5,7 @@ also_known_as: ["MIA", "CoB42"]
 kinds: ["raster"]
 extensions: ["mia"]
 mime_types: []
-platforms: ["PC-98"]
+platforms: ["NEC PC-98"]
 developers: ["Miamisoft"]
 first_released: "<=1995"
 date_basis: "sourced limit: the year of the game"

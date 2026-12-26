@@ -5,7 +5,7 @@ also_known_as: ["LIDIL"]
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: ["HP DeskJet and other inkjet printers"]
+platforms: ["printers"]
 developers: ["HP"]
 first_released: "<=2015"
 date_basis: "sourced limit: the last copyright year in HP's driver"

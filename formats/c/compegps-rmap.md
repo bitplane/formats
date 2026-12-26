@@ -5,7 +5,7 @@ also_known_as: ["TwoNav map", "CompeGPS RMAP", "RTMAP", "CDEM"]
 kinds: ["scientific or geospatial", "document, catalogue or container"]
 extensions: ["rmap", "rtmap", "cdem"]
 mime_types: []
-platforms: ["Windows", "Windows CE", "TwoNav GPS receivers"]
+platforms: ["Windows", "Windows CE", "GPS devices"]
 developers: ["CompeGPS"]
 first_released: "<=2010"
 date_basis: "sourced limit: Mobile Atlas Creator could write the format from version 1.9 preview 2 of 18 December 2010"

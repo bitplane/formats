@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster", "vector"]
 extensions: ["pict", "pct", "pic"]
 mime_types: ["image/x-pict", "image/pict"]
-platforms: ["Macintosh"]
+platforms: ["Classic Mac OS"]
 developers: ["Apple Inc."]
 first_released: "1984"
 date_basis: "sourced"

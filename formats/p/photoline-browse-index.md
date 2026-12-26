@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["document, catalogue or container"]
 extensions: ["plb"]
 mime_types: []
-platforms: ["Windows", "Mac OS X"]
+platforms: ["Windows", "macOS"]
 developers: ["Computerinsel (Gerhard and Martin Huber)"]
 first_released: ""
 date_basis: "no source"

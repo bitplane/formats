@@ -5,7 +5,7 @@ also_known_as: ["PPA", "HP Printing Performance Architecture"]
 kinds: ["raster"]
 extensions: ["ppa"]
 mime_types: []
-platforms: ["HP DeskJet 710C, 712C, 720C, 722C, 820C, 1000C"]
+platforms: ["printers"]
 developers: ["Hewlett-Packard"]
 first_released: "1997"
 date_basis: "sourced"

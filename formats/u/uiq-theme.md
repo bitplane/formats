@@ -5,7 +5,7 @@ also_known_as: ["UTZ", "application/vnd.uiq.theme"]
 kinds: ["raster", "document, catalogue or container"]
 extensions: ["utz"]
 mime_types: ["application/vnd.uiq.theme"]
-platforms: ["Symbian UIQ"]
+platforms: ["Symbian"]
 developers: ["Symbian"]
 first_released: "<=2003"
 date_basis: "sourced limit: the year of the entry at IANA"

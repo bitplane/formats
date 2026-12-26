@@ -5,7 +5,7 @@ also_known_as: ["House Planning System"]
 kinds: ["vector", "3D model or scene"]
 extensions: ["pln", "ptn"]
 mime_types: []
-platforms: ["DOS", "PC-98"]
+platforms: ["DOS", "NEC PC-98"]
 developers: []
 first_released: ""
 date_basis: ""

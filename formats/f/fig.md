@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["fig"]
 mime_types: []
-platforms: ["Unix/X11"]
+platforms: ["Unix", "X Window System"]
 developers: ["Supoj Sutanthavibul"]
 first_released: "1985"
 date_basis: "sourced limit: the year of the first version of the program"

@@ -5,7 +5,7 @@ also_known_as: ["RFNT", "Revolution font"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["brfnt"]
 mime_types: []
-platforms: ["Nintendo Wii"]
+platforms: ["Wii"]
 developers: ["Nintendo"]
 first_released: ""
 date_basis: "no source"

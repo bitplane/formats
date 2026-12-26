@@ -5,7 +5,7 @@ also_known_as: ["Media Station context"]
 kinds: ["raster", "game graphics, sprite or bitmap font", "animation", "document, catalogue or container"]
 extensions: ["cxt"]
 mime_types: []
-platforms: ["Microsoft Windows", "Classic Mac OS"]
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["Media Station"]
 first_released: "<=1994"
 date_basis: "sourced limit: the year of the game"

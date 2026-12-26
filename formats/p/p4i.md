@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["p4i"]
 mime_types: []
-platforms: ["Commodore 16/116/Plus4"]
+platforms: ["Commodore 16", "Commodore Plus/4"]
 developers: []
 first_released: "~1989"
 date_basis: "unsourced estimate"

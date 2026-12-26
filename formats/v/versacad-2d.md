@@ -5,7 +5,7 @@ also_known_as: ["VersaCAD"]
 kinds: ["vector"]
 extensions: ["2d"]
 mime_types: []
-platforms: ["DOS", "Macintosh"]
+platforms: ["DOS", "Classic Mac OS"]
 developers: ["Versacad Corp."]
 first_released: "~1980"
 date_basis: "estimate, with a sourced limit of <=1988"

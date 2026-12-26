@@ -5,7 +5,7 @@ also_known_as: ["RCV"]
 kinds: ["video"]
 extensions: ["rcv"]
 mime_types: []
-platforms: ["Windows", "other"]
+platforms: ["Windows"]
 developers: ["Microsoft"]
 first_released: ""
 date_basis: "no source"

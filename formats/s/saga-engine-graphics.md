@@ -5,7 +5,7 @@ also_known_as: ["SAGA picture", "SAGA sprite", "ITE and IHNM resources"]
 kinds: ["raster", "animation", "game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["rsc", "res"]
 mime_types: []
-platforms: ["MS-DOS", "Macintosh", "Amiga"]
+platforms: ["DOS", "Classic Mac OS", "Amiga"]
 developers: ["The Dreamers Guild"]
 first_released: "<=1994"
 date_basis: "sourced limit: the year of the game"

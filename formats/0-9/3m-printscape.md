@@ -5,7 +5,7 @@ also_known_as: ["PSC", "STD"]
 kinds: ["document, catalogue or container"]
 extensions: ["psc", "std"]
 mime_types: []
-platforms: ["Windows", "Mac OS"]
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["3M", "SureThing"]
 first_released: "2000"
 date_basis: "year on the ArchiveTeam wiki, for the program"

@@ -5,7 +5,7 @@ also_known_as: ["vgagrX.dat", "groundXo.dat", "Lemmings DAT"]
 kinds: ["game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["dat"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["DMA Design"]
 first_released: "<=1991"
 date_basis: "sourced limit: the year of the game"

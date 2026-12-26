@@ -5,7 +5,7 @@ also_known_as: ["KRZ"]
 kinds: ["vector"]
 extensions: ["krz"]
 mime_types: []
-platforms: ["Windows", "Mac"]
+platforms: ["Windows", "Macintosh"]
 developers: ["mySewnet"]
 first_released: ""
 date_basis: "no source"

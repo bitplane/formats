@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["dwg"]
 mime_types: []
-platforms: ["Windows 3.x"]
+platforms: ["Windows"]
 developers: ["Gamma Software"]
 first_released: "~1992"
 date_basis: "estimate, with a sourced limit of <=1992"

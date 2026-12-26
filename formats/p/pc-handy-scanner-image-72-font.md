@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["fnt"]
 mime_types: []
-platforms: ["PC"]
+platforms: ["DOS"]
 developers: []
 first_released: "~1987"
 date_basis: "unsourced estimate"

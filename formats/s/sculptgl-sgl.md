@@ -5,7 +5,7 @@ also_known_as: ["SGL"]
 kinds: ["3D model or scene"]
 extensions: ["sgl"]
 mime_types: []
-platforms: ["Web browser"]
+platforms: ["Web"]
 developers: ["Stéphane Ginier"]
 first_released: "2014"
 date_basis: "first version of the exporter in the program's repository, 24 November 2014"

@@ -5,7 +5,7 @@ also_known_as: ["CRG"]
 kinds: ["raster"]
 extensions: ["crg"]
 mime_types: []
-platforms: ["Atari ST/STE"]
+platforms: ["Atari ST", "Atari STE"]
 developers: ["DMC GmbH", "invers Software"]
 first_released: "~1987"
 date_basis: "sourced limit: the year of the first version of the program"

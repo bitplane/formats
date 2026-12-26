@@ -5,7 +5,7 @@ also_known_as: ["Animated Texture Collection", "Animation View Position"]
 kinds: ["texture", "animation"]
 extensions: ["atc", "avp"]
 mime_types: []
-platforms: ["Windows", "Mac OS X"]
+platforms: ["Windows", "macOS"]
 developers: ["Maxis"]
 first_released: "<=2003"
 date_basis: "sourced limit: the year of the game"

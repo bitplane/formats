@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["pict", "drw"]
 mime_types: []
-platforms: ["Macintosh"]
+platforms: ["Classic Mac OS"]
 developers: ["Apple", "Claris"]
 first_released: "1984"
 date_basis: "sourced"

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["sf1"]
 mime_types: []
-platforms: ["Windows 3.x"]
+platforms: ["Windows"]
 developers: ["Advanced Technology Group"]
 first_released: "~1992"
 date_basis: "unsourced estimate"

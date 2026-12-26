@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["cmp"]
 mime_types: []
-platforms: ["Atari ST/STE"]
+platforms: ["Atari ST", "Atari STE"]
 developers: ["Hans-Joachim Berndt"]
 first_released: "1992"
 date_basis: "sourced"

@@ -5,7 +5,7 @@ also_known_as: ["S60 skin", "Series 60 skin descriptor"]
 kinds: ["raster", "vector", "document, catalogue or container"]
 extensions: ["skn"]
 mime_types: []
-platforms: ["Symbian Series 60"]
+platforms: ["Symbian"]
 developers: ["Nokia"]
 first_released: "<=2003"
 date_basis: "sourced limit: the oldest copyright year in the released source"

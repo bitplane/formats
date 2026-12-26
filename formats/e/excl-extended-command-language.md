@@ -5,7 +5,7 @@ also_known_as: ["Talaris EXCL"]
 kinds: ["document, catalogue or container", "vector"]
 extensions: []
 mime_types: []
-platforms: ["Talaris laser printers"]
+platforms: ["printers"]
 developers: ["Talaris Systems"]
 first_released: "<=1989"
 date_basis: "sourced limit: the first version of PGPLOT's driver is of 10 November 1989"

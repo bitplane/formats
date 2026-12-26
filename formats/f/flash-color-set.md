@@ -5,7 +5,7 @@ also_known_as: ["CLR"]
 kinds: ["vector"]
 extensions: ["clr"]
 mime_types: []
-platforms: ["Windows", "Mac"]
+platforms: ["Windows", "Macintosh"]
 developers: ["Macromedia", "Adobe"]
 first_released: ""
 date_basis: "no source"

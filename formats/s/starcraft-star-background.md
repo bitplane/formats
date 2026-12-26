@@ -5,7 +5,7 @@ also_known_as: ["SPK"]
 kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["spk"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["Blizzard Entertainment"]
 first_released: "<=1998"
 date_basis: "sourced limit: the year of the game"

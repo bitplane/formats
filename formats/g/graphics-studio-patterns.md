@@ -5,7 +5,7 @@ also_known_as: ["GSPT"]
 kinds: ["raster"]
 extensions: ["dat"]
 mime_types: []
-platforms: ["Amiga", "Apple IIgs"]
+platforms: ["Amiga", "Apple IIGS"]
 developers: ["Accolade"]
 first_released: "<=1987"
 date_basis: "sourced limit: the Amiga version 1.0"

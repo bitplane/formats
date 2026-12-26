@@ -5,7 +5,7 @@ also_known_as: ["CHART", "MOTIF", "X-Stitch Studio chart", "WinStitch chart"]
 kinds: ["vector"]
 extensions: ["chart", "motif"]
 mime_types: []
-platforms: ["Windows", "Mac"]
+platforms: ["Windows", "Macintosh"]
 developers: ["Ursa Software"]
 first_released: ""
 date_basis: "no source"

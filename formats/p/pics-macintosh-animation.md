@@ -5,7 +5,7 @@ also_known_as: ["PICS"]
 kinds: ["animation"]
 extensions: ["pics"]
 mime_types: []
-platforms: ["Macintosh"]
+platforms: ["Classic Mac OS"]
 developers: ["Visual Information", "MacroMind"]
 first_released: "1988"
 date_basis: "sourced: makers of animation programs agreed on the format at the Macintosh Developers Conference in spring 1988 (format description by MacroMind)"

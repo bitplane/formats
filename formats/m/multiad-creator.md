@@ -5,7 +5,7 @@ also_known_as: ["Ctr6", "Multi-Ad Creator"]
 kinds: ["document, catalogue or container"]
 extensions: ["crtr"]
 mime_types: ["application/vnd.multiad.creator"]
-platforms: ["Mac OS"]
+platforms: ["Macintosh"]
 developers: ["Multi-Ad"]
 first_released: ""
 date_basis: "no source"

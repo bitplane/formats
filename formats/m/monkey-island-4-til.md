@@ -5,7 +5,7 @@ also_known_as: ["TIL0"]
 kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["til"]
 mime_types: []
-platforms: ["Windows", "PlayStation 2", "Macintosh"]
+platforms: ["Windows", "PlayStation 2", "Classic Mac OS"]
 developers: ["LucasArts"]
 first_released: "<=2000"
 date_basis: "sourced limit: the year of the game"

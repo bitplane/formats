@@ -5,7 +5,7 @@ also_known_as: ["T42"]
 kinds: ["vector"]
 extensions: ["t42"]
 mime_types: []
-platforms: ["PostScript"]
+platforms: ["any"]
 developers: ["Adobe"]
 first_released: "<=1998"
 date_basis: "sourced limit: the date of Adobe's Technical Note 5012, 31 July 1998"

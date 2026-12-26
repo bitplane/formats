@@ -5,7 +5,7 @@ also_known_as: ["Evolus Pencil"]
 kinds: ["vector"]
 extensions: ["epgz", "epz", "ep"]
 mime_types: []
-platforms: ["Windows, Linux, macOS"]
+platforms: ["Windows", "Linux", "macOS"]
 developers: ["Evolus"]
 first_released: ""
 date_basis: "no source"

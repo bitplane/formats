@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["wrk"]
 mime_types: []
-platforms: ["Windows", "Mac OS"]
+platforms: ["Windows", "Macintosh"]
 developers: ["Xpertware Consulting"]
 first_released: ""
 date_basis: "no source"

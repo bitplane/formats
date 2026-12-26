@@ -5,7 +5,7 @@ also_known_as: [".spz", "NGSP"]
 kinds: ["3D model or scene"]
 extensions: ["spz"]
 mime_types: []
-platforms: ["Web browser", "Windows", "Linux", "macOS"]
+platforms: ["Web", "Windows", "Linux", "macOS"]
 developers: ["Niantic"]
 first_released: "2024"
 date_basis: "first commit of the public repository, 16 September 2024"

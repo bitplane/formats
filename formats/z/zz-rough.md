@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["rgh"]
 mime_types: []
-platforms: ["Atari ST/STE"]
+platforms: ["Atari ST", "Atari STE"]
 developers: ["F. Marchal"]
 first_released: "1988"
 date_basis: "sourced"

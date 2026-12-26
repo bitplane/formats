@@ -5,7 +5,7 @@ also_known_as: ["IGP/PGL"]
 kinds: ["document, catalogue or container"]
 extensions: []
 mime_types: []
-platforms: ["line and label printers"]
+platforms: ["printers"]
 developers: ["Printronix"]
 first_released: "<=1995"
 date_basis: "sourced limit: the manual that was read is of 1995"

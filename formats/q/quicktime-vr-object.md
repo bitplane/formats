@@ -5,7 +5,7 @@ also_known_as: ["QTVR object"]
 kinds: ["animation"]
 extensions: ["mov"]
 mime_types: []
-platforms: ["Macintosh", "Windows"]
+platforms: ["Classic Mac OS", "Windows"]
 developers: ["Apple"]
 first_released: "1995"
 date_basis: "sourced limit: the year of the first version of the program"

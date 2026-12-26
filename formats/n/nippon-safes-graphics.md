@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster", "game graphics, sprite or bitmap font", "animation", "document, catalogue or container"]
 extensions: ["cnv", "dyn", "slide", "msk", "talk"]
 mime_types: []
-platforms: ["MS-DOS", "Amiga"]
+platforms: ["DOS", "Amiga"]
 developers: ["Dynabyte"]
 first_released: "<=1992"
 date_basis: "sourced limit: the year of the game"

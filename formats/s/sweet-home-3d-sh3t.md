@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["texture", "document, catalogue or container"]
 extensions: ["sh3t"]
 mime_types: []
-platforms: ["Windows", "Mac OS X", "Linux"]
+platforms: ["Windows", "macOS", "Linux"]
 developers: ["eTeks"]
 first_released: ""
 date_basis: "no source"

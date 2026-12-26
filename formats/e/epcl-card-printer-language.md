@@ -5,7 +5,7 @@ also_known_as: ["Eltron Printer Command Language"]
 kinds: ["document, catalogue or container"]
 extensions: []
 mime_types: []
-platforms: ["Eltron and Zebra card printers"]
+platforms: ["printers"]
 developers: ["Eltron", "Zebra Technologies"]
 first_released: ""
 date_basis: "no source"

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster", "text or character art"]
 extensions: ["fil"]
 mime_types: []
-platforms: ["Agat-7", "Agat-9"]
+platforms: ["Agat"]
 developers: []
 first_released: ">=1983"
 date_basis: "sourced limit: the year the computer came out"

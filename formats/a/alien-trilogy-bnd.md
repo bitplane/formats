@@ -5,7 +5,7 @@ also_known_as: ["BND", "B16"]
 kinds: ["texture", "game graphics, sprite or bitmap font"]
 extensions: ["bnd", "b16", "16", "bin"]
 mime_types: []
-platforms: ["MS-DOS", "PlayStation", "Sega Saturn"]
+platforms: ["DOS", "PlayStation", "Sega Saturn"]
 developers: ["Probe Entertainment"]
 first_released: "<=1996"
 date_basis: "sourced limit: the year of the game"

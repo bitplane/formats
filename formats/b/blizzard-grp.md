@@ -5,7 +5,7 @@ also_known_as: ["StarCraft GRP", "Warcraft II GFX and GFU"]
 kinds: ["game graphics, sprite or bitmap font", "animation"]
 extensions: ["grp"]
 mime_types: []
-platforms: ["MS-DOS", "Windows", "Macintosh"]
+platforms: ["DOS", "Windows", "Classic Mac OS"]
 developers: ["Blizzard Entertainment"]
 first_released: "<=1995"
 date_basis: "sourced limit: the year of the first game known to use it"

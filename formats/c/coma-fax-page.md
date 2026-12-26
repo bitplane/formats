@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["fax or scanned page"]
 extensions: ["f01", "f02", "f03"]
 mime_types: []
-platforms: ["CoMa, Atari ST and Mac"]
+platforms: ["Atari ST", "Classic Mac OS"]
 developers: []
 first_released: "~1993"
 date_basis: "unsourced estimate"

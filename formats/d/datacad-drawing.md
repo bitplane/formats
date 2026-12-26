@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["dc5"]
 mime_types: []
-platforms: ["DOS and Windows"]
+platforms: ["DOS", "Windows"]
 developers: ["Cadkey", "DATACAD LLC"]
 first_released: "1993"
 date_basis: "sourced"

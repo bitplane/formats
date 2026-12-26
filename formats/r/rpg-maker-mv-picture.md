@@ -5,7 +5,7 @@ also_known_as: ["RPGMVP", "PNG_"]
 kinds: ["raster"]
 extensions: ["rpgmvp", "png_"]
 mime_types: []
-platforms: ["Windows", "macOS", "web browser"]
+platforms: ["Windows", "macOS", "Web"]
 developers: ["Kadokawa"]
 first_released: ">=2015"
 date_basis: "sourced limit: the year of the first version of the program"

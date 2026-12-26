@@ -5,7 +5,7 @@ also_known_as: ["BDF", "Bitmap Distribution Format"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["bdf"]
 mime_types: []
-platforms: ["X Window System", "Unix", "cross-platform"]
+platforms: ["X Window System", "Unix", "any"]
 developers: ["Adobe"]
 first_released: "<=1988"
 date_basis: "sourced limit: the X Consortium took over version 2.1"

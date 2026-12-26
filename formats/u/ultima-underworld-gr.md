@@ -5,7 +5,7 @@ also_known_as: ["GR", "CR", "SR", "AR"]
 kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["gr", "cr", "sr", "ar"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["Blue Sky Productions"]
 first_released: "<=1992"
 date_basis: "sourced limit: the year of the game"

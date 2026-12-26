@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["idw"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["Aldus"]
 first_released: "1992"
 date_basis: "sourced"

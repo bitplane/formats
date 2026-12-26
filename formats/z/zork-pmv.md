@@ -5,7 +5,7 @@ also_known_as: ["PMV"]
 kinds: ["video"]
 extensions: ["pmv"]
 mime_types: []
-platforms: ["DOS", "Macintosh"]
+platforms: ["DOS", "Classic Mac OS"]
 developers: ["Activision"]
 first_released: "<=1993"
 date_basis: "sourced limit: the year of the game"

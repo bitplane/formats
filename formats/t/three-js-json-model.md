@@ -5,7 +5,7 @@ also_known_as: ["three.js JSON Model format 3", "three.js geometry"]
 kinds: ["3D model or scene", "animation"]
 extensions: ["json", "js"]
 mime_types: []
-platforms: ["web browsers"]
+platforms: ["Web"]
 developers: ["three.js project"]
 first_released: ""
 date_basis: ""

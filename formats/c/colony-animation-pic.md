@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["animation", "game graphics, sprite or bitmap font"]
 extensions: ["pic"]
 mime_types: []
-platforms: ["Macintosh", "DOS"]
+platforms: ["Classic Mac OS", "DOS"]
 developers: ["David Alan Smith"]
 first_released: "<=1988"
 date_basis: "sourced limit: the year of the game"

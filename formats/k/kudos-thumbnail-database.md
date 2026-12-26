@@ -5,7 +5,7 @@ also_known_as: ["Kudos thumbnail database", "KdoS", "Kdb2", "KroC"]
 kinds: ["document, catalogue or container"]
 extensions: ["kdb", "kdn", "kdo", "hsn", "hsh"]
 mime_types: []
-platforms: ["Mac OS", "Windows"]
+platforms: ["Classic Mac OS", "Windows"]
 developers: ["Imspace Systems Corporation"]
 first_released: "<=1993"
 date_basis: "sourced limit: a CD with Kudo catalogues"

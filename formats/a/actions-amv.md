@@ -5,7 +5,7 @@ also_known_as: ["Actions Media Video", "ALIAVI"]
 kinds: ["video"]
 extensions: ["amv"]
 mime_types: ["video/amv"]
-platforms: ["portable media player"]
+platforms: ["media players"]
 developers: ["Actions Semiconductor"]
 first_released: ""
 date_basis: "no source"

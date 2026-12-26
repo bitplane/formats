@@ -5,7 +5,7 @@ also_known_as: ["ATF"]
 kinds: ["texture"]
 extensions: ["atf"]
 mime_types: []
-platforms: ["Flash Player", "Adobe AIR"]
+platforms: ["Flash", "Adobe AIR"]
 developers: ["Adobe"]
 first_released: ""
 date_basis: "no source"

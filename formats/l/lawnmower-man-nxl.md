@@ -5,7 +5,7 @@ also_known_as: ["NXL1", "NXL2"]
 kinds: ["animation"]
 extensions: ["nxl"]
 mime_types: []
-platforms: ["DOS", "Mac OS"]
+platforms: ["DOS", "Macintosh"]
 developers: []
 first_released: ""
 date_basis: "no source"

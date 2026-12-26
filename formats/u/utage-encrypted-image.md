@@ -5,7 +5,7 @@ also_known_as: ["UTAGE"]
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: ["Unity"]
+platforms: ["any"]
 developers: []
 first_released: ""
 date_basis: "no source"

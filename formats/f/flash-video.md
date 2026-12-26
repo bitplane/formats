@@ -5,7 +5,7 @@ also_known_as: ["FLV", "KUX"]
 kinds: ["video"]
 extensions: ["flv", "kux"]
 mime_types: ["video/x-flv"]
-platforms: ["Flash Player"]
+platforms: ["Flash"]
 developers: ["Macromedia", "Adobe"]
 first_released: ""
 date_basis: "no source"

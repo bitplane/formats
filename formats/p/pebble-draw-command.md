@@ -5,7 +5,7 @@ also_known_as: ["PDC", "PDCI", "PDCS"]
 kinds: ["vector", "animation"]
 extensions: ["pdc"]
 mime_types: []
-platforms: ["Pebble smartwatches"]
+platforms: ["smartwatches"]
 developers: ["Pebble"]
 first_released: ""
 date_basis: "no source"

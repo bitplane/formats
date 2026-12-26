@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["animation"]
 extensions: ["dat", "anm"]
 mime_types: []
-platforms: ["Amiga", "DOS", "FM Towns", "PC-98", "Sharp X68000", "Sega CD"]
+platforms: ["Amiga", "DOS", "FM Towns", "NEC PC-98", "Sharp X68000", "Sega CD"]
 developers: ["FTL Games"]
 first_released: "<=1990"
 date_basis: "sourced limit: the year of the versions of Chaos Strikes Back that have such files"

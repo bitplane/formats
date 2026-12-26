@@ -5,7 +5,7 @@ also_known_as: ["JMesh", "JSON mesh", "Binary JMesh"]
 kinds: ["3D model or scene", "scientific or geospatial"]
 extensions: ["jmsh", "bmsh"]
 mime_types: ["application/jmesh-text", "application/jmesh-binary"]
-platforms: ["independent"]
+platforms: ["any"]
 developers: ["Qianqian Fang"]
 first_released: "<=2011"
 date_basis: "sourced limit: the first year in the copyright line of the specification"

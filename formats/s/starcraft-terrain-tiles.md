@@ -5,7 +5,7 @@ also_known_as: ["StarCraft tileset", "VF4", "VX4EX"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["cv5", "vx4", "vx4ex", "vr4", "vf4", "wpe"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["Blizzard Entertainment"]
 first_released: "<=1998"
 date_basis: "sourced limit: the year of the game"

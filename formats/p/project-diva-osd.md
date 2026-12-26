@@ -5,7 +5,7 @@ also_known_as: ["MOSD", "Project Diva object set"]
 kinds: ["3D model or scene"]
 extensions: ["osd", "bin"]
 mime_types: []
-platforms: ["PlayStation 3", "PlayStation Vita", "Arcade"]
+platforms: ["PlayStation 3", "PlayStation Vita", "arcade"]
 developers: ["Crypton Future Media", "Sega"]
 first_released: "<=2014"
 date_basis: "sourced limit: the year of Project Diva F 2nd, one of the games with .osd files"

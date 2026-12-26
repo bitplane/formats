@@ -5,7 +5,7 @@ also_known_as: ["AMV for MTV players"]
 kinds: ["video"]
 extensions: ["mtv", "amv"]
 mime_types: []
-platforms: ["portable media player"]
+platforms: ["media players"]
 developers: []
 first_released: ""
 date_basis: "no source"

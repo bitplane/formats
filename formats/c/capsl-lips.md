@@ -5,7 +5,7 @@ also_known_as: ["Canon Printing System Language", "Laser-beam Image Processing S
 kinds: ["document, catalogue or container"]
 extensions: []
 mime_types: []
-platforms: ["Canon laser printers", "Canon BJC-680J", "Canon BJC-880J"]
+platforms: ["printers"]
 developers: ["Canon"]
 first_released: "1984"
 date_basis: "the printers with LIPS I"

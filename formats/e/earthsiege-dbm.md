@@ -5,7 +5,7 @@ also_known_as: ["Dynamix DBM", "3Space 2.0 bitmap"]
 kinds: ["raster", "game graphics, sprite or bitmap font", "icon or cursor"]
 extensions: ["dbm", "dba", "db0", "db1", "db2", "dci"]
 mime_types: []
-platforms: ["MS-DOS", "Windows"]
+platforms: ["DOS", "Windows"]
 developers: ["Dynamix"]
 first_released: ""
 date_basis: "no source"

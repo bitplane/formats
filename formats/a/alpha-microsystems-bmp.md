@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["bmp"]
 mime_types: []
-platforms: ["AMOS (Alpha Microsystems)"]
+platforms: ["Alpha Microsystems AMOS"]
 developers: ["Alpha Microsystems"]
 first_released: "1990"
 date_basis: "estimate, with a sourced limit of <=1990"

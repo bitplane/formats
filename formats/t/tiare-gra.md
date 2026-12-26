@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["gra"]
 mime_types: []
-platforms: ["PC-98"]
+platforms: ["NEC PC-98"]
 developers: ["Tiare", "JAST"]
 first_released: "<=1995"
 date_basis: "sourced limit: GARbro lists games of June and September 1995"

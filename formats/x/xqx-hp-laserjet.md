@@ -5,7 +5,7 @@ also_known_as: ["ZxStream", "Zenographics ZX format"]
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: ["HP LaserJet printers"]
+platforms: ["printers"]
 developers: []
 first_released: "<=2015"
 date_basis: "sourced limit: the last copyright year in HP's driver that writes it"

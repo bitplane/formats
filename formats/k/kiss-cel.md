@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["cel", "kcf"]
 mime_types: []
-platforms: ["NEC PC-98", "others"]
+platforms: ["NEC PC-98"]
 developers: ["K.O.S."]
 first_released: "1991"
 date_basis: "sourced; the first KiSS viewer, March 1991"

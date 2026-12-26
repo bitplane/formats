@@ -5,7 +5,7 @@ also_known_as: ["Entity Relationship Diagram Model"]
 kinds: ["vector"]
 extensions: ["erm"]
 mime_types: []
-platforms: ["Eclipse", "Windows", "Linux", "macOS"]
+platforms: ["Windows", "Linux", "macOS"]
 developers: ["ERMaster project"]
 first_released: ""
 date_basis: "no source"

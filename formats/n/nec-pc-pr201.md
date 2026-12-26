@@ -5,7 +5,7 @@ also_known_as: ["PC-PR201", "201PL"]
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: ["NEC PC-PR printers"]
+platforms: ["printers"]
 developers: ["NEC"]
 first_released: ""
 date_basis: "no source"

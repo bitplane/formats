@@ -5,7 +5,7 @@ also_known_as: ["opening.bnr", "IMET", "00000000.app"]
 kinds: ["animation", "texture"]
 extensions: ["bnr", "app"]
 mime_types: []
-platforms: ["Nintendo Wii"]
+platforms: ["Wii"]
 developers: ["Nintendo"]
 first_released: ""
 date_basis: "no source"

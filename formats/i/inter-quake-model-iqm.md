@@ -5,7 +5,7 @@ also_known_as: ["IQM", "Inter-Quake Export", "IQE"]
 kinds: ["3D model or scene"]
 extensions: ["iqm", "iqe"]
 mime_types: []
-platforms: ["independent"]
+platforms: ["any"]
 developers: ["Lee Salzman"]
 first_released: "2010"
 date_basis: "sourced: the date of version 1 in the description, 20 April 2010"

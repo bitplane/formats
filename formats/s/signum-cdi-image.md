@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["cdi", "c01"]
 mime_types: []
-platforms: ["Atari ST/STE"]
+platforms: ["Atari ST", "Atari STE"]
 developers: []
 first_released: "~1993"
 date_basis: "unsourced estimate"

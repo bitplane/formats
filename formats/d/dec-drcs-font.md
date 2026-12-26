@@ -5,7 +5,7 @@ also_known_as: ["DECDLD", "Dynamically Redefinable Character Set"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: []
 mime_types: []
-platforms: ["DEC VT200, VT300, VT400 and VT500 terminals"]
+platforms: ["DEC VT terminals"]
 developers: ["Digital Equipment Corporation"]
 first_released: "1983"
 date_basis: "sourced limit: the year of the first terminals with it"
@@ -89,7 +89,7 @@ From the VT510 manual and the page on the VT320.
 
 ## Open questions and notes
 
-None recorded yet.
+- Made for: DEC VT200, VT300, VT400 and VT500 terminals
 
 ## Sources
 

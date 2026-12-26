@@ -5,7 +5,7 @@ also_known_as: ["Pixlet", "Apple Pixlet still"]
 kinds: ["video"]
 extensions: ["mov"]
 mime_types: []
-platforms: ["Mac OS X"]
+platforms: ["macOS"]
 developers: ["Apple"]
 first_released: "2003"
 date_basis: "sourced"

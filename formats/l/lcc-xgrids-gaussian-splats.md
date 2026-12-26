@@ -5,7 +5,7 @@ also_known_as: ["LCC", "LCC2", "XGRIDS LCC", "Collision.lci"]
 kinds: ["3D model or scene"]
 extensions: ["lcc", "lcc2", "lci", "bin"]
 mime_types: []
-platforms: ["Windows", "Web browser"]
+platforms: ["Windows", "Web"]
 developers: ["XGRIDS"]
 first_released: ""
 date_basis: "no source"

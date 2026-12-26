@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["rle"]
 mime_types: []
-platforms: ["CompuServe; many 8-bit machines"]
+platforms: ["any"]
 developers: ["CompuServe"]
 first_released: "<=1986"
 date_basis: "sourced"

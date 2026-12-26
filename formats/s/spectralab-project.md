@@ -5,7 +5,7 @@ also_known_as: ["SLP", "SLW"]
 kinds: ["raster", "document, catalogue or container"]
 extensions: ["slp", "slw"]
 mime_types: ["application/json"]
-platforms: ["web browser"]
+platforms: ["Web"]
 developers: ["Bedazzle"]
 first_released: "2026"
 date_basis: "sourced: the [repository](https://github.com/Bedazzle/SpectraLab) began in January 2026"

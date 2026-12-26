@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["xpr", "design"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["Creature House", "Microsoft"]
 first_released: "1996"
 date_basis: "sourced"

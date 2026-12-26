@@ -5,7 +5,7 @@ also_known_as: ["Metasequoia model"]
 kinds: ["3D model or scene"]
 extensions: ["mqo", "mqoz", "mqx", "mqm"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["Osamu Mizuno", "tetraface"]
 first_released: "1999"
 date_basis: "sourced: the year of the program's first release; the format was described from version 1.0 on"

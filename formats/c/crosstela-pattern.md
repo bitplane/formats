@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["crosstela"]
 mime_types: []
-platforms: ["iOS", "Mac"]
+platforms: ["iOS", "Macintosh"]
 developers: ["Crosstela"]
 first_released: ""
 date_basis: "no source"

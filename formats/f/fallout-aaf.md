@@ -5,7 +5,7 @@ also_known_as: ["AAF"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["aaf"]
 mime_types: []
-platforms: ["Windows", "DOS", "Macintosh"]
+platforms: ["Windows", "DOS", "Classic Mac OS"]
 developers: ["Interplay Productions"]
 first_released: "<=1997"
 date_basis: "sourced limit: the year of the game"

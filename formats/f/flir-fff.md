@@ -5,7 +5,7 @@ also_known_as: ["FLIR File Format", "FLIR SEQ"]
 kinds: ["raster", "scientific or geospatial"]
 extensions: ["fff", "seq", "fcf", "csq"]
 mime_types: []
-platforms: ["thermal cameras"]
+platforms: ["digital cameras"]
 developers: ["FLIR Systems"]
 first_released: ""
 date_basis: "no source"

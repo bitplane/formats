@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["spx"]
 mime_types: []
-platforms: ["Atari ST/STE"]
+platforms: ["Atari ST", "Atari STE"]
 developers: []
 first_released: "~1990"
 date_basis: "unsourced estimate"

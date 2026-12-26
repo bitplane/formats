@@ -5,7 +5,7 @@ also_known_as: ["Microline 620CL", "IPL mode"]
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: ["Okidata Microline 600CL and 620CL printers"]
+platforms: ["printers"]
 developers: ["Oki"]
 first_released: "<=1998"
 date_basis: "sourced limit: Ghostscript's driver is dated 14 March 1998"

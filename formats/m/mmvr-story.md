@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["animation", "document, catalogue or container"]
 extensions: ["mvr mri"]
 mime_types: []
-platforms: ["PC-98"]
+platforms: ["NEC PC-98"]
 developers: ["Keiko Nakayama (中山恵子)"]
 first_released: ""
 date_basis: "no source"

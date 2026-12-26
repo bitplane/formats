@@ -5,7 +5,7 @@ also_known_as: ["FTI", "IRIX desktop icon", "Icon Description Language"]
 kinds: ["icon or cursor"]
 extensions: ["fti"]
 mime_types: []
-platforms: ["Silicon Graphics (IRIX)"]
+platforms: ["IRIX"]
 developers: ["Silicon Graphics"]
 first_released: "<=1994"
 date_basis: "sourced limit: copyright of the manual"

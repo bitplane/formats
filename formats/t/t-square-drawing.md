@@ -5,7 +5,7 @@ also_known_as: ["TSquare"]
 kinds: ["vector"]
 extensions: ["drw", "seg"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["HIT Systems"]
 first_released: ""
 date_basis: ""

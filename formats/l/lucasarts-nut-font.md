@@ -5,7 +5,7 @@ also_known_as: ["SMUSH font"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["nut"]
 mime_types: []
-platforms: ["MS-DOS", "Windows"]
+platforms: ["DOS", "Windows"]
 developers: ["LucasArts"]
 first_released: ""
 date_basis: "no source"

@@ -5,7 +5,7 @@ also_known_as: ["CMV", "CCMV", "Curses movie"]
 kinds: ["animation", "text or character art"]
 extensions: ["cmv", "ccmv"]
 mime_types: []
-platforms: ["Windows", "Linux", "Mac OS X"]
+platforms: ["Windows", "Linux", "macOS"]
 developers: ["Bay 12 Games"]
 first_released: ""
 date_basis: "no source"

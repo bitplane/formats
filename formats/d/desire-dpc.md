@@ -5,7 +5,7 @@ also_known_as: ["DPC"]
 kinds: ["raster"]
 extensions: ["dpc"]
 mime_types: []
-platforms: ["PC-98"]
+platforms: ["NEC PC-98"]
 developers: ["Desire"]
 first_released: "<=1997"
 date_basis: "sourced limit: the year of the game"

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["vwf", "bin"]
 mime_types: []
-platforms: ["DOS and Windows"]
+platforms: ["DOS", "Windows"]
 developers: ["ISICAD", "F I T Inc."]
 first_released: "~1986"
 date_basis: "unsourced estimate"

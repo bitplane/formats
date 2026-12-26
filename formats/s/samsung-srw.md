@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["camera raw"]
 extensions: ["srw"]
 mime_types: []
-platforms: ["Samsung NX cameras"]
+platforms: ["digital cameras"]
 developers: ["Samsung"]
 first_released: "2010"
 date_basis: "sourced limit: the year of the camera"

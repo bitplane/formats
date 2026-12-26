@@ -5,7 +5,7 @@ also_known_as: ["NLM", "Nokia Logo File"]
 kinds: ["raster"]
 extensions: ["nlm"]
 mime_types: []
-platforms: ["Nokia phones"]
+platforms: ["mobile phones"]
 developers: []
 first_released: "~1998"
 date_basis: "unsourced estimate"

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["hr"]
 mime_types: []
-platforms: ["TRS-80/Tandy"]
+platforms: ["TRS-80"]
 developers: []
 first_released: "?1984"
 date_basis: "unsourced estimate"

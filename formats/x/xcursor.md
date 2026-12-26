@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["icon or cursor"]
 extensions: []
 mime_types: []
-platforms: ["Unix/X11"]
+platforms: ["Unix", "X Window System"]
 developers: ["Keith Packard"]
 first_released: "~2002"
 date_basis: "unsourced estimate"

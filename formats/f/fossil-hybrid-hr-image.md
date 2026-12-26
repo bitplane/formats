@@ -5,7 +5,7 @@ also_known_as: ["Fossil HR RLE image", "Fossil HR raw background"]
 kinds: ["raster", "icon or cursor"]
 extensions: ["rle", "raw"]
 mime_types: []
-platforms: ["smartwatch"]
+platforms: ["smartwatches"]
 developers: ["Fossil"]
 first_released: "2019"
 date_basis: "sourced: the watch, see Sources"

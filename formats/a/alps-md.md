@@ -5,7 +5,7 @@ also_known_as: ["Alps Micro Dry printer data"]
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: ["Alps MD printers"]
+platforms: ["printers"]
 developers: ["Alps"]
 first_released: "<=1999"
 date_basis: "sourced limit: version 0.1 of a driver for these printers is dated 3 February 1999"

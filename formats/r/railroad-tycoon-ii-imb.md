@@ -5,7 +5,7 @@ also_known_as: ["IMB", "LAD"]
 kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["imb"]
 mime_types: []
-platforms: ["Windows", "Mac OS"]
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["PopTop Software"]
 first_released: "<=1998"
 date_basis: "sourced limit: the year of the game"

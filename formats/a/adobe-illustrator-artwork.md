@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["ai"]
 mime_types: []
-platforms: ["Macintosh", "Windows"]
+platforms: ["Classic Mac OS", "Windows"]
 developers: ["Adobe"]
 first_released: "1987"
 date_basis: "sourced"

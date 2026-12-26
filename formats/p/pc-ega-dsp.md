@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["dsp"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: []
 first_released: ""
 date_basis: "no source"

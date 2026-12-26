@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["animation"]
 extensions: ["af"]
 mime_types: []
-platforms: ["MVP Paint, DOS"]
+platforms: ["DOS"]
 developers: ["MVP Software"]
 first_released: "~1992"
 date_basis: "unsourced estimate"

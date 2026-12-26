@@ -5,7 +5,7 @@ also_known_as: ["WAGE design"]
 kinds: ["raster", "vector", "game graphics, sprite or bitmap font"]
 extensions: []
 mime_types: []
-platforms: ["Macintosh"]
+platforms: ["Classic Mac OS"]
 developers: ["Silicon Beach Software"]
 first_released: "<=1986"
 date_basis: "sourced limit: the date of the oldest program that has it"

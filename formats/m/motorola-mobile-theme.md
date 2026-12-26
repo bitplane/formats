@@ -5,7 +5,7 @@ also_known_as: ["MTF"]
 kinds: ["raster", "document, catalogue or container"]
 extensions: ["mtf"]
 mime_types: []
-platforms: ["Motorola mobile phones"]
+platforms: ["mobile phones"]
 developers: ["Motorola"]
 first_released: ""
 date_basis: "no source"

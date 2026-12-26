@@ -5,7 +5,7 @@ also_known_as: ["FACT", "ElectricImage 3D file"]
 kinds: ["3D model or scene"]
 extensions: ["fact", "fac"]
 mime_types: []
-platforms: ["Mac OS"]
+platforms: ["Macintosh"]
 developers: ["Electric Image"]
 first_released: ""
 date_basis: ""

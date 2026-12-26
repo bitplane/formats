@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: ["Star JJ-100 printer"]
+platforms: ["printers"]
 developers: ["Star"]
 first_released: ""
 date_basis: "no source"

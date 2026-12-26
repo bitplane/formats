@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["prt", "pr", "mac"]
 mime_types: []
-platforms: ["DOS and Windows"]
+platforms: ["DOS", "Windows"]
 developers: ["Megatech Software"]
 first_released: "~1992"
 date_basis: "date of the oldest files found"

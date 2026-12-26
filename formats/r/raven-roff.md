@@ -5,7 +5,7 @@ also_known_as: ["ROFF", "Rotation, Origin File Format", "Ghoul 2 ROFF animation"
 kinds: ["animation"]
 extensions: ["rof"]
 mime_types: []
-platforms: ["Windows", "Mac OS", "Xbox", "GameCube"]
+platforms: ["Windows", "Macintosh", "Xbox", "GameCube"]
 developers: ["Raven Software"]
 first_released: "<=2002"
 date_basis: "sourced limit: the game whose released source reads it"

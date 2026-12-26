@@ -5,7 +5,7 @@ also_known_as: ["MAD", "EA MAD", "Madcow"]
 kinds: ["video"]
 extensions: ["mad"]
 mime_types: []
-platforms: ["Windows", "PlayStation 2", "other game consoles"]
+platforms: ["Windows", "PlayStation 2", "game consoles"]
 developers: ["Electronic Arts"]
 first_released: ""
 date_basis: "no source"

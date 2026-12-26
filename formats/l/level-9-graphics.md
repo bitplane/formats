@@ -5,7 +5,7 @@ also_known_as: ["Level 9 bitmap", "SQU"]
 kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["pic", "squ"]
 mime_types: []
-platforms: ["DOS", "Atari ST/STE", "Amiga", "Macintosh", "Commodore 64", "BBC Micro", "Amstrad CPC", "ZX Spectrum"]
+platforms: ["DOS", "Atari ST", "Atari STE", "Amiga", "Classic Mac OS", "Commodore 64", "BBC Micro", "Amstrad CPC", "ZX Spectrum"]
 developers: ["Level 9 Computing"]
 first_released: "<=1987"
 date_basis: "sourced limit: the year of the game"

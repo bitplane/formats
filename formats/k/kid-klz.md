@@ -5,7 +5,7 @@ also_known_as: ["KLZ"]
 kinds: ["raster"]
 extensions: ["klz"]
 mime_types: []
-platforms: ["PlayStation 2", "PSP"]
+platforms: ["PlayStation 2", "PlayStation Portable"]
 developers: ["KID"]
 first_released: ""
 date_basis: "no source"

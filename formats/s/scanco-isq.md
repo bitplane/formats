@@ -5,7 +5,7 @@ also_known_as: ["ISQ", "RSQ", "RAD", "CTDATA-HEADER_V1"]
 kinds: ["scientific or geospatial", "raster"]
 extensions: ["isq", "rsq", "rad"]
 mime_types: []
-platforms: ["OpenVMS"]
+platforms: ["VMS"]
 developers: ["SCANCO Medical"]
 first_released: ""
 date_basis: "no source"

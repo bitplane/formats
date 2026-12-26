@@ -5,7 +5,7 @@ also_known_as: ["Kerkythea XML"]
 kinds: ["3D model or scene"]
 extensions: ["xml"]
 mime_types: []
-platforms: ["Windows", "Linux", "Mac"]
+platforms: ["Windows", "Linux", "Macintosh"]
 developers: ["Kerkythea team"]
 first_released: "<=2007"
 date_basis: "sourced limit: the maker's website of January 2007"

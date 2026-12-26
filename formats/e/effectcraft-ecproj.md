@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["animation"]
 extensions: ["ecproj", "ecprojx"]
 mime_types: []
-platforms: ["Windows", "macOS", "Linux", "web browser"]
+platforms: ["Windows", "macOS", "Linux", "Web"]
 developers: ["Storytold (ArtCraft)"]
 first_released: "2026"
 date_basis: "sourced"

@@ -5,7 +5,7 @@ also_known_as: ["MaxonCAD 2"]
 kinds: ["vector"]
 extensions: ["mc2", "mcdraw", "mca"]
 mime_types: []
-platforms: ["Amiga", "NeXT", "Windows"]
+platforms: ["Amiga", "NeXTSTEP", "Windows"]
 developers: ["Maxon"]
 first_released: "~1992"
 date_basis: "estimate, with a sourced limit of <=1992"

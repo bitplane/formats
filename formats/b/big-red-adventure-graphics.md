@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster", "game graphics, sprite or bitmap font", "animation"]
 extensions: ["bmp", "ras", "bkg", "ani", "tal", "win", "msk", "pth", "fnt"]
 mime_types: []
-platforms: ["MS-DOS", "Amiga"]
+platforms: ["DOS", "Amiga"]
 developers: ["Dynabyte"]
 first_released: "<=1995"
 date_basis: "sourced limit: the year of the game"

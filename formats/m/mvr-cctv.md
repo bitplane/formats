@@ -5,7 +5,7 @@ also_known_as: ["MVR"]
 kinds: ["video"]
 extensions: ["mvr"]
 mime_types: []
-platforms: ["security camera recorder"]
+platforms: ["security cameras"]
 developers: []
 first_released: ""
 date_basis: "no source"

@@ -5,7 +5,7 @@ also_known_as: ["NXV"]
 kinds: ["video"]
 extensions: ["nxv"]
 mime_types: []
-platforms: ["MP4 watches"]
+platforms: ["smartwatches"]
 developers: ["Shenzhen Adragon Digitek"]
 first_released: ""
 date_basis: "no source"

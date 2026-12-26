@@ -5,7 +5,7 @@ also_known_as: ["Qmage", "QMG", "Quram Qmage", "bootsamsung.qmg"]
 kinds: ["raster", "animation"]
 extensions: ["qmg"]
 mime_types: []
-platforms: ["Android", "Samsung phones"]
+platforms: ["Android", "mobile phones"]
 developers: ["Quramsoft"]
 first_released: "<=2010"
 date_basis: "sourced limit: found in the firmware of phones of 2009 and 2010"

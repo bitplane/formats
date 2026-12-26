@@ -5,7 +5,7 @@ also_known_as: ["Software Imaging K.K. SLX"]
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: ["Lexmark C500n printer"]
+platforms: ["printers"]
 developers: ["Software Imaging K.K."]
 first_released: "<=2006"
 date_basis: "sourced limit: the copyright line of the free decoder"

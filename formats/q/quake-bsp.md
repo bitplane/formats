@@ -5,7 +5,7 @@ also_known_as: ["BSP", "Quake BSP", "Half-Life BSP", "GoldSrc BSP"]
 kinds: ["3D model or scene"]
 extensions: ["bsp"]
 mime_types: []
-platforms: ["MS-DOS", "Windows"]
+platforms: ["DOS", "Windows"]
 developers: ["id Software", "Valve"]
 first_released: "<=1996"
 date_basis: "sourced limit: the release of Quake"

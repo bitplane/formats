@@ -5,7 +5,7 @@ also_known_as: ["FLA", "FutureSplash Animator document"]
 kinds: ["animation", "vector"]
 extensions: ["fla", "spa"]
 mime_types: []
-platforms: ["Windows", "Mac OS"]
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["FutureWave Software", "Macromedia", "Adobe"]
 first_released: "1996"
 date_basis: "sourced: [FLA and XFL version differences](https://github.com/jindrapetrik/jpexs-fla-convert/blob/d83b2cdfa8d8aa81afcee9eac5fe012248a00e8b/FLA_VERSION_DIFF.md) (FutureSplash Animator 1.0 and Flash 1.0, both 1996)"

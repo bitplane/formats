@@ -5,7 +5,7 @@ also_known_as: ["formZ", "form-Z"]
 kinds: ["3D model or scene"]
 extensions: []
 mime_types: []
-platforms: ["Macintosh"]
+platforms: ["Classic Mac OS"]
 developers: ["auto·des·sys"]
 first_released: "1991"
 date_basis: "release of the program"

@@ -5,7 +5,7 @@ also_known_as: ["Insta360 Panoramic image bitmap"]
 kinds: ["raster"]
 extensions: ["insp"]
 mime_types: []
-platforms: ["Insta360 cameras"]
+platforms: ["digital cameras"]
 developers: ["Insta360"]
 first_released: ""
 date_basis: "no source"

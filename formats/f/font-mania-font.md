@@ -5,7 +5,7 @@ also_known_as: ["FMANIA"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["com"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["REXXCOM Systems"]
 first_released: "1991"
 date_basis: "sourced"

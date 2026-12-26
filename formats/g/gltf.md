@@ -5,7 +5,7 @@ also_known_as: ["GL Transmission Format", "GLB", "Binary glTF"]
 kinds: ["3D model or scene"]
 extensions: ["gltf", "glb"]
 mime_types: ["model/gltf+json", "model/gltf-binary"]
-platforms: ["independent"]
+platforms: ["any"]
 developers: ["Khronos Group"]
 first_released: "2015"
 date_basis: "sourced: the release of version 1.0 on 19 October 2015"

@@ -5,7 +5,7 @@ also_known_as: ["DrawCraft drawing"]
 kinds: ["vector"]
 extensions: ["vectorcraft", "drawcraft", "vctemplate"]
 mime_types: []
-platforms: ["macOS", "Windows", "Linux", "FreeBSD", "web browser"]
+platforms: ["macOS", "Windows", "Linux", "FreeBSD", "Web"]
 developers: ["Storytold (ArtCraft)"]
 first_released: "2026"
 date_basis: "sourced"

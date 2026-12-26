@@ -5,7 +5,7 @@ also_known_as: ["DSF"]
 kinds: ["vector", "game graphics, sprite or bitmap font"]
 extensions: ["dsf"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["Daniel L. Nice"]
 first_released: "<=2001"
 date_basis: "sourced limit: version 1.9 of the program"

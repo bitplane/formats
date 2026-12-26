@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["ss4", "scs4"]
 mime_types: []
-platforms: ["SAM Coupe"]
+platforms: ["SAM Coupé"]
 developers: []
 first_released: "1989"
 date_basis: "sourced"

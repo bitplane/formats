@@ -5,7 +5,7 @@ also_known_as: ["AOL ART", "Johnson-Grace"]
 kinds: ["raster"]
 extensions: ["art"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["Johnson-Grace", "AOL"]
 first_released: "~1994"
 date_basis: "estimate, with a sourced limit of >=1992"

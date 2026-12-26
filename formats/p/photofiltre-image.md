@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["pfi"]
 mime_types: []
-platforms: ["PhotoFiltre Studio, Windows"]
+platforms: ["Windows"]
 developers: ["Antonio Da Cruz"]
 first_released: "~2003"
 date_basis: "unsourced estimate"

@@ -5,7 +5,7 @@ also_known_as: ["Granite Image Printer Driver", "GDIJ"]
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: ["Dell 1125 and Lexmark X500 printers"]
+platforms: ["printers"]
 developers: ["Granite Systems"]
 first_released: "<=2006"
 date_basis: "sourced limit: the copyright line of the free decoder"

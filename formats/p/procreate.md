@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["procreate"]
 mime_types: []
-platforms: ["iPadOS, iOS"]
+platforms: ["iPadOS", "iOS"]
 developers: ["Savage Interactive"]
 first_released: "2011"
 date_basis: "sourced"

@@ -5,7 +5,7 @@ also_known_as: ["hwt watch face", "com.huawei.watchface"]
 kinds: ["raster", "document, catalogue or container"]
 extensions: ["hwt"]
 mime_types: []
-platforms: ["Huawei watches"]
+platforms: ["smartwatches"]
 developers: ["Huawei"]
 first_released: ""
 date_basis: "no source"

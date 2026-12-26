@@ -5,7 +5,7 @@ also_known_as: ["Quake pack file", "id PAK"]
 kinds: ["document, catalogue or container"]
 extensions: ["pak"]
 mime_types: []
-platforms: ["MS-DOS", "Windows"]
+platforms: ["DOS", "Windows"]
 developers: ["id Software"]
 first_released: "<=1996"
 date_basis: "sourced limit: Quake came out in 1996, [Quake](https://en.wikipedia.org/wiki/Quake_%28video_game%29)"

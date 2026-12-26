@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["png"]
 mime_types: ["image/png"]
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["Macromedia", "Adobe"]
 first_released: "1998"
 date_basis: "sourced"

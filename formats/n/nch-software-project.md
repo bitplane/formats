@@ -5,7 +5,7 @@ also_known_as: ["LSDF"]
 kinds: ["document, catalogue or container", "raster", "vector"]
 extensions: ["ppp", "drp", "ccd", "ddp", "3dp", "wpp", "cdo", "voxal", "mpdp", "deproj", "ecf"]
 mime_types: []
-platforms: ["Windows", "Mac"]
+platforms: ["Windows", "Macintosh"]
 developers: ["NCH Software"]
 first_released: ""
 date_basis: "no source"

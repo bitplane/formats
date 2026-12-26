@@ -5,7 +5,7 @@ also_known_as: ["Lugaru solid"]
 kinds: ["3D model or scene"]
 extensions: ["solid"]
 mime_types: []
-platforms: ["Mac OS X", "Windows", "Linux"]
+platforms: ["macOS", "Windows", "Linux"]
 developers: ["Wolfire Games"]
 first_released: "<=2005"
 date_basis: "sourced limit: the game came out in January 2005"

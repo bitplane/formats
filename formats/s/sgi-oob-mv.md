@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["video"]
 extensions: ["mv", "mov"]
 mime_types: []
-platforms: ["SGI IRIX"]
+platforms: ["IRIX"]
 developers: ["Silicon Graphics"]
 first_released: ""
 date_basis: "no source"

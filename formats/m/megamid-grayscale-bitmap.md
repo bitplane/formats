@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["gbm", "map"]
 mime_types: []
-platforms: ["Megamid MIDI player, DOS"]
+platforms: ["DOS"]
 developers: []
 first_released: "~1995"
 date_basis: "unsourced estimate"

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["xwd"]
 mime_types: []
-platforms: ["Unix/X11"]
+platforms: ["Unix", "X Window System"]
 developers: ["X Consortium"]
 first_released: "1985"
 date_basis: "sourced"

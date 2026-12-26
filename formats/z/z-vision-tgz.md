@@ -5,7 +5,7 @@ also_known_as: ["Zork Nemesis TGA", "Zork: Grand Inquisitor TGZ"]
 kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["tga", "tgz"]
 mime_types: []
-platforms: ["Windows", "DOS", "Macintosh"]
+platforms: ["Windows", "DOS", "Classic Mac OS"]
 developers: ["Activision"]
 first_released: "<=1996"
 date_basis: "sourced limit: the year of the game"

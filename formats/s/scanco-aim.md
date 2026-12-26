@@ -5,7 +5,7 @@ also_known_as: ["AIM", "AIMDATA"]
 kinds: ["scientific or geospatial", "raster"]
 extensions: ["aim"]
 mime_types: []
-platforms: ["OpenVMS"]
+platforms: ["VMS"]
 developers: ["SCANCO Medical"]
 first_released: ""
 date_basis: "no source"

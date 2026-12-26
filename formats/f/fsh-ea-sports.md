@@ -5,7 +5,7 @@ also_known_as: ["QFS", "SHPI"]
 kinds: ["raster", "texture"]
 extensions: ["fsh", "qfs", "ssh", "msh", "xsh", "psh", "gsh", "cmb"]
 mime_types: []
-platforms: ["Windows", "PlayStation", "PlayStation 2", "Xbox", "PSP", "GameCube", "Wii", "Game Boy Advance"]
+platforms: ["Windows", "PlayStation", "PlayStation 2", "Xbox", "PlayStation Portable", "GameCube", "Wii", "Game Boy Advance"]
 developers: ["Electronic Arts"]
 first_released: "1994"
 date_basis: "sourced; the year of the first game known to use it"

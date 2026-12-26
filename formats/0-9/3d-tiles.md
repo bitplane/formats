@@ -5,7 +5,7 @@ also_known_as: ["Batched 3D Model", "Instanced 3D Model", "3D Tiles point cloud"
 kinds: ["3D model or scene", "scientific or geospatial"]
 extensions: ["b3dm", "i3dm", "pnts", "cmpt"]
 mime_types: []
-platforms: ["independent"]
+platforms: ["any"]
 developers: ["Cesium"]
 first_released: ""
 date_basis: ""

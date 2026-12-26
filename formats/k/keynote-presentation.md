@@ -5,7 +5,7 @@ also_known_as: ["APXL", "IWA"]
 kinds: ["document, catalogue or container", "raster", "vector"]
 extensions: ["key", "apxl", "iwa", "kth"]
 mime_types: []
-platforms: ["macOS", "iOS", "iCloud"]
+platforms: ["macOS", "iOS"]
 developers: ["Apple"]
 first_released: "2003"
 date_basis: "release of Keynote 1.0, 7 January 2003"

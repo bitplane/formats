@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster", "animation", "game graphics, sprite or bitmap font"]
 extensions: ["vga", "ega"]
 mime_types: []
-platforms: ["DOS", "Amiga", "Atari ST/STE"]
+platforms: ["DOS", "Amiga", "Atari ST", "Atari STE"]
 developers: ["Revolution Software"]
 first_released: "<=1992"
 date_basis: "sourced limit: the year of the game"

@@ -5,7 +5,7 @@ also_known_as: ["OBR"]
 kinds: ["raster"]
 extensions: ["obr"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["Arachne Labs"]
 first_released: ""
 date_basis: "no source"

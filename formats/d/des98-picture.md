@@ -5,7 +5,7 @@ also_known_as: ["DES98"]
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: ["PC-98"]
+platforms: ["NEC PC-98"]
 developers: ["Desire"]
 first_released: "<=1994"
 date_basis: "sourced limit: the year of the game"

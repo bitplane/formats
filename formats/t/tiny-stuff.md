@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["tny", "tn1", "tn2", "tn3", "tn4"]
 mime_types: []
-platforms: ["Atari ST/STE"]
+platforms: ["Atari ST", "Atari STE"]
 developers: ["David Mumper"]
 first_released: "~1986"
 date_basis: "unsourced estimate"

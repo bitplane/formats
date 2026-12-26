@@ -5,7 +5,7 @@ also_known_as: ["AdventureSoft VGA", "HorrorSoft VGA"]
 kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["vga", "out", "pkd"]
 mime_types: []
-platforms: ["DOS", "Amiga", "Atari ST/STE", "Windows"]
+platforms: ["DOS", "Amiga", "Atari ST", "Atari STE", "Windows"]
 developers: ["Horror Soft", "Adventure Soft"]
 first_released: "<=1990"
 date_basis: "sourced limit: the year of the game"

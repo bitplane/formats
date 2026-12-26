@@ -5,7 +5,7 @@ also_known_as: ["SPL", "SPL2", "SPLc", "Samsung Printer Language", "Quick Page D
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: ["Samsung laser printers"]
+platforms: ["printers"]
 developers: ["Samsung"]
 first_released: "<=2006"
 date_basis: "sourced limit: the copyright line of foo2zjs's decoder"

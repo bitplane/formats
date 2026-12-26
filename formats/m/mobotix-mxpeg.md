@@ -5,7 +5,7 @@ also_known_as: ["MxPEG", "MXG"]
 kinds: ["video"]
 extensions: ["mxg"]
 mime_types: []
-platforms: ["network camera"]
+platforms: ["security cameras"]
 developers: ["Mobotix"]
 first_released: ""
 date_basis: "no source"

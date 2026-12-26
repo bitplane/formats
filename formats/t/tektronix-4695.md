@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: ["Tektronix 4695 and 4696 printers"]
+platforms: ["printers"]
 developers: ["Tektronix"]
 first_released: ""
 date_basis: "no source"

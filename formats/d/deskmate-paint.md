@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["pnt"]
 mime_types: []
-platforms: ["TRS-80/Tandy"]
+platforms: ["Tandy 1000", "DOS"]
 developers: ["Tandy"]
 first_released: "1986"
 date_basis: "sourced"

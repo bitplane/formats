@@ -5,7 +5,7 @@ also_known_as: ["Psion font", "Psion fast font"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["fon"]
 mime_types: []
-platforms: ["Psion Series 3"]
+platforms: ["Psion"]
 developers: ["Psion"]
 first_released: "<=1994"
 date_basis: "sourced limit: the date of the description"

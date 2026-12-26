@@ -5,7 +5,7 @@ also_known_as: ["CADet drawing", "ProCAD drawing"]
 kinds: ["vector"]
 extensions: []
 mime_types: []
-platforms: ["Acorn RISC OS"]
+platforms: ["RISC OS"]
 developers: ["Minerva Software"]
 first_released: ""
 date_basis: "unknown"

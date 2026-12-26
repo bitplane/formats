@@ -5,7 +5,7 @@ also_known_as: ["DOGS drawing", "PC DOGS compressed drawing"]
 kinds: ["vector"]
 extensions: ["cps"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["PAFEC Ltd."]
 first_released: ""
 date_basis: "no source"

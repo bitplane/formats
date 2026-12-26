@@ -5,7 +5,7 @@ also_known_as: ["PSFCOM"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["com"]
 mime_types: []
-platforms: ["Amstrad PCW", "Amstrad CPC", "ZX Spectrum +3", "CP/M"]
+platforms: ["Amstrad PCW", "Amstrad CPC", "ZX Spectrum", "CP/M"]
 developers: ["John Elliott"]
 first_released: ""
 date_basis: "no source"

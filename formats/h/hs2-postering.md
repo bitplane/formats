@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["hs2"]
 mime_types: []
-platforms: ["PC"]
+platforms: ["DOS"]
 developers: []
 first_released: "<=1991"
 date_basis: "sourced"

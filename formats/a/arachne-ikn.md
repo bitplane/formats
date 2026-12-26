@@ -5,7 +5,7 @@ also_known_as: ["IKN"]
 kinds: ["raster", "icon or cursor"]
 extensions: ["ikn"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["Arachne Labs"]
 first_released: "<=1998"
 date_basis: "sourced limit: the date of the oldest description"

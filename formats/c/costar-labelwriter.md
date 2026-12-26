@@ -5,7 +5,7 @@ also_known_as: ["Dymo LabelWriter print data"]
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: ["CoStar LabelWriter", "Dymo LabelWriter"]
+platforms: ["printers"]
 developers: ["CoStar"]
 first_released: ""
 date_basis: "no source"

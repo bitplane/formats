@@ -5,7 +5,7 @@ also_known_as: ["HRM"]
 kinds: ["raster"]
 extensions: ["hrm"]
 mime_types: []
-platforms: ["Atari ST/STE"]
+platforms: ["Atari ST", "Atari STE"]
 developers: ["Paradox"]
 first_released: "?1992"
 date_basis: "unsourced estimate"

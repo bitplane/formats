@@ -5,7 +5,7 @@ also_known_as: ["Easy Video Animation", "EVA3", "EVA5"]
 kinds: ["animation", "video"]
 extensions: ["eva"]
 mime_types: []
-platforms: ["HP 100LX", "HP 200LX"]
+platforms: ["HP 100LX/200LX"]
 developers: ["Tetsushi Yamamoto"]
 first_released: ""
 date_basis: "no source"

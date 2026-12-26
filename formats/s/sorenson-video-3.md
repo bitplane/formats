@@ -5,7 +5,7 @@ also_known_as: ["SVQ3"]
 kinds: ["video"]
 extensions: []
 mime_types: []
-platforms: ["Mac OS", "Windows"]
+platforms: ["Macintosh", "Windows"]
 developers: ["Sorenson Media"]
 first_released: ""
 date_basis: "no source"

@@ -5,7 +5,7 @@ also_known_as: ["Standard Interchange Format"]
 kinds: ["vector", "scientific or geospatial"]
 extensions: ["sif"]
 mime_types: []
-platforms: ["VAX/VMS"]
+platforms: ["VMS"]
 developers: ["Intergraph"]
 first_released: "<=1985"
 date_basis: "sourced limit: Laser-Scan's description names an Intergraph manual of 12 May 1985"

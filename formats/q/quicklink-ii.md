@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["fax or scanned page"]
 extensions: ["qfx"]
 mime_types: []
-platforms: ["DOS", "Windows", "Macintosh"]
+platforms: ["DOS", "Windows", "Classic Mac OS"]
 developers: ["Smith Micro Software"]
 first_released: "~1991"
 date_basis: "estimate, with a sourced limit of <=1994"

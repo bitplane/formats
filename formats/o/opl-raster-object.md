@@ -5,7 +5,7 @@ also_known_as: ["OPL"]
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: ["Konica Minolta magicolor 2480 MF printer"]
+platforms: ["printers"]
 developers: []
 first_released: "<=2006"
 date_basis: "sourced limit: the copyright line of the free decoder"

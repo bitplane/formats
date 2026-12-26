@@ -5,7 +5,7 @@ also_known_as: ["ICN sprite"]
 kinds: ["game graphics, sprite or bitmap font", "animation"]
 extensions: ["icn"]
 mime_types: []
-platforms: ["MS-DOS", "Windows", "Macintosh"]
+platforms: ["DOS", "Windows", "Classic Mac OS"]
 developers: ["New World Computing"]
 first_released: "<=1996"
 date_basis: "sourced limit: the year of the game"

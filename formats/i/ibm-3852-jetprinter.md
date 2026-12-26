@@ -5,7 +5,7 @@ also_known_as: ["IBM Color Jetprinter"]
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: ["IBM 3852 printer"]
+platforms: ["printers"]
 developers: ["IBM"]
 first_released: "<=1992"
 date_basis: "sourced limit: Ghostscript's driver was written in September 1992"

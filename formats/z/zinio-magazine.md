@@ -5,7 +5,7 @@ also_known_as: ["ZNO"]
 kinds: ["document, catalogue or container"]
 extensions: ["zno"]
 mime_types: []
-platforms: ["Windows", "Mac OS"]
+platforms: ["Windows", "Macintosh"]
 developers: ["Zinio"]
 first_released: ""
 date_basis: "no source"

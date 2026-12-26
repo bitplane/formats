@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["animation"]
 extensions: ["breff"]
 mime_types: []
-platforms: ["Nintendo Wii"]
+platforms: ["Wii"]
 developers: ["Nintendo"]
 first_released: ""
 date_basis: "no source"

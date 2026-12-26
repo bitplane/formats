@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["vek", "vlb"]
 mime_types: []
-platforms: ["Atari ST", "MS-DOS", "Windows"]
+platforms: ["Atari ST", "DOS", "Windows"]
 developers: ["TommySoftware"]
 first_released: "~1989"
 date_basis: "unsourced estimate"

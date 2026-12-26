@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["icon or cursor"]
 extensions: ["icns"]
 mime_types: []
-platforms: ["Macintosh"]
+platforms: ["Classic Mac OS", "macOS"]
 developers: ["Apple Inc."]
 first_released: "~1997"
 date_basis: "unsourced estimate"

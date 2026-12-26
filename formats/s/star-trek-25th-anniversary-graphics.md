@@ -5,7 +5,7 @@ also_known_as: ["Star Trek: Judgment Rites graphics", "Interplay Star Trek BMP"]
 kinds: ["raster", "animation", "game graphics, sprite or bitmap font"]
 extensions: ["bmp", "anm", "ban", "xor", "pal", "pri", "lut", "fnt"]
 mime_types: []
-platforms: ["DOS", "Amiga", "Macintosh"]
+platforms: ["DOS", "Amiga", "Classic Mac OS"]
 developers: ["Interplay"]
 first_released: "<=1992"
 date_basis: "sourced limit: the year of the game"

@@ -5,7 +5,7 @@ also_known_as: ["H3 PCX"]
 kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["pcx"]
 mime_types: []
-platforms: ["Windows", "Macintosh", "Linux"]
+platforms: ["Windows", "Classic Mac OS", "Linux"]
 developers: ["New World Computing"]
 first_released: "<=1999"
 date_basis: "sourced limit: the year of the game"

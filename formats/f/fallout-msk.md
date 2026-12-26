@@ -5,7 +5,7 @@ also_known_as: ["walk mask"]
 kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["msk"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["Black Isle Studios"]
 first_released: "<=1998"
 date_basis: "sourced limit: the year of the game"

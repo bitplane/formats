@@ -5,7 +5,7 @@ also_known_as: ["LG movie", "Looking Glass MOVI"]
 kinds: ["animation"]
 extensions: ["res"]
 mime_types: []
-platforms: ["DOS", "Mac OS", "Windows"]
+platforms: ["DOS", "Classic Mac OS", "Windows"]
 developers: ["Looking Glass Studios"]
 first_released: "<=1994"
 date_basis: "sourced limit: the year of the game"

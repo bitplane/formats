@@ -5,7 +5,7 @@ also_known_as: ["Brother host-based raster", "Brother packed raster mode 1030"]
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: ["Brother laser printers"]
+platforms: ["printers"]
 developers: ["Brother"]
 first_released: ""
 date_basis: "no source"

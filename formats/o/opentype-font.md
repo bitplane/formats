@@ -5,7 +5,7 @@ also_known_as: ["TrueType", "OpenType", "sfnt", "TTF", "OTF", "TrueType Collecti
 kinds: ["vector", "raster", "game graphics, sprite or bitmap font"]
 extensions: ["ttf", "otf", "ttc", "otc"]
 mime_types: []
-platforms: ["Windows", "Mac OS", "any"]
+platforms: ["Windows", "Classic Mac OS", "any"]
 developers: ["Apple", "Microsoft", "Adobe"]
 first_released: "1991"
 date_basis: "sourced: TrueType came out with System 7 of the Macintosh in May 1991, OpenType was announced in 1996"

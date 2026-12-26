@@ -5,7 +5,7 @@ also_known_as: ["SCI pic resource", "P56"]
 kinds: ["vector", "raster", "game graphics, sprite or bitmap font"]
 extensions: ["p56"]
 mime_types: []
-platforms: ["DOS", "Windows", "Amiga", "Atari ST", "Macintosh"]
+platforms: ["DOS", "Windows", "Amiga", "Atari ST", "Classic Mac OS"]
 developers: ["Sierra On-Line"]
 first_released: "<=1988"
 date_basis: "sourced limit: the year of the first game with the engine"

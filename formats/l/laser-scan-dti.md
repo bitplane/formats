@@ -5,7 +5,7 @@ also_known_as: ["Digital Terrain Image", "LAMPS DTI"]
 kinds: ["raster", "scientific or geospatial"]
 extensions: ["dti"]
 mime_types: []
-platforms: ["VAX/VMS"]
+platforms: ["VMS"]
 developers: ["Laser-Scan"]
 first_released: "<=1985"
 date_basis: "sourced limit: the maker's format description says that most files made since 1985 use the newest header"

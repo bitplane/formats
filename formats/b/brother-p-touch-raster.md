@@ -5,7 +5,7 @@ also_known_as: ["Brother label printer raster", "P-touch raster command data"]
 kinds: ["raster"]
 extensions: ["prn", "bin"]
 mime_types: []
-platforms: ["Brother label printers"]
+platforms: ["printers"]
 developers: ["Brother"]
 first_released: ""
 date_basis: "no source"

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["sketch"]
 mime_types: []
-platforms: ["Macintosh"]
+platforms: ["macOS"]
 developers: ["Sketch B.V."]
 first_released: "2010"
 date_basis: "sourced"

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["gro2", "gro4"]
 mime_types: []
-platforms: ["HP 49"]
+platforms: ["HP calculators"]
 developers: []
 first_released: "<=2004"
 date_basis: "estimate, with a sourced limit of <=2004"

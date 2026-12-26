@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["spu", "spc", "sps"]
 mime_types: []
-platforms: ["Atari ST/STE"]
+platforms: ["Atari ST", "Atari STE"]
 developers: ["Trio Engineering"]
 first_released: "1987"
 date_basis: "sourced"

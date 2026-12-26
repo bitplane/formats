@@ -5,7 +5,7 @@ also_known_as: ["VUE"]
 kinds: ["animation"]
 extensions: ["vue"]
 mime_types: []
-platforms: ["DOS", "Mac OS"]
+platforms: ["DOS", "Classic Mac OS"]
 developers: ["Autodesk", "LucasArts"]
 first_released: "<=1995"
 date_basis: "sourced limit: the year of the game"

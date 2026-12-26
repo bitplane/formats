@@ -5,7 +5,7 @@ also_known_as: ["XSPro", "XSP", "XSM"]
 kinds: ["vector"]
 extensions: ["xsp", "xsm"]
 mime_types: []
-platforms: ["Windows", "Mac"]
+platforms: ["Windows", "Macintosh"]
 developers: ["DP Software"]
 first_released: ""
 date_basis: "no source"

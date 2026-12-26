@@ -5,7 +5,7 @@ also_known_as: ["PIC", "Actor98"]
 kinds: ["raster"]
 extensions: ["pic"]
 mime_types: []
-platforms: ["PC-98"]
+platforms: ["NEC PC-98"]
 developers: ["Grocer"]
 first_released: "<=1994"
 date_basis: "sourced limit: the year of the game"

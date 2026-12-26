@@ -5,7 +5,7 @@ also_known_as: ["BG", "SEQ", "NIS", "TBM"]
 kinds: ["raster", "animation", "game graphics, sprite or bitmap font"]
 extensions: ["bg", "seq", "nis", "tbm", "dat"]
 mime_types: []
-platforms: ["DOS", "Windows", "Macintosh"]
+platforms: ["DOS", "Windows", "Classic Mac OS"]
 developers: ["Smoking Car Productions"]
 first_released: "<=1997"
 date_basis: "sourced limit: the year of the game"

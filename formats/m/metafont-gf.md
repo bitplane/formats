@@ -5,7 +5,7 @@ also_known_as: ["GF", "Generic Font"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["gf"]
 mime_types: []
-platforms: ["Any"]
+platforms: ["any"]
 developers: ["David R. Fuchs", "Donald Knuth"]
 first_released: "1984"
 date_basis: "sourced"

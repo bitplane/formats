@@ -5,7 +5,7 @@ also_known_as: ["Might and Magic Image Format"]
 kinds: ["raster", "game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["dta"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["New World Computing"]
 first_released: "<=1988"
 date_basis: "sourced limit: the year of the game"

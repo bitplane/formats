@@ -5,7 +5,7 @@ also_known_as: ["Stork", "Stork CMYK"]
 kinds: ["raster"]
 extensions: ["pre", "idx", "tab"]
 mime_types: []
-platforms: ["Stork proofing printers"]
+platforms: ["printers"]
 developers: ["Stork Colorproofing B.V."]
 first_released: "<=1998"
 date_basis: "sourced limit: the date of the oldest description"

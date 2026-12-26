@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["texture"]
 extensions: ["pap"]
 mime_types: []
-platforms: ["Fractal Design Painter, Mac and Windows"]
+platforms: ["Classic Mac OS", "Windows"]
 developers: ["Fractal Design"]
 first_released: "~1992"
 date_basis: "unsourced estimate"

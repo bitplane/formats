@@ -5,7 +5,7 @@ also_known_as: ["CLB"]
 kinds: ["vector", "document, catalogue or container"]
 extensions: ["clb"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["Claris"]
 first_released: "<=1995"
 date_basis: "sourced limit: ClarisDraw 1.0 for Windows"

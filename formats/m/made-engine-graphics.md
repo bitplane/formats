@@ -5,7 +5,7 @@ also_known_as: ["FLEX", "Multimedia Applications Development Environment"]
 kinds: ["raster", "animation", "game graphics, sprite or bitmap font"]
 extensions: ["dat", "prj"]
 mime_types: []
-platforms: ["DOS", "Macintosh", "FM Towns", "PC-98"]
+platforms: ["DOS", "Classic Mac OS", "FM Towns", "NEC PC-98"]
 developers: ["Activision"]
 first_released: "<=1992"
 date_basis: "sourced limit: the year of the game"

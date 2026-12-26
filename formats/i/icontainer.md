@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["icon or cursor", "document, catalogue or container"]
 extensions: ["icontainer"]
 mime_types: []
-platforms: ["Mac"]
+platforms: ["macOS"]
 developers: ["Panic", "The Iconfactory"]
 first_released: ""
 date_basis: "no source"

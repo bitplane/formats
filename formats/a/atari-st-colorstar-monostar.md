@@ -5,7 +5,7 @@ also_known_as: ["ColorSTar BIL", "ColorSTar OBJ", "MonoSTar OBJ"]
 kinds: ["raster"]
 extensions: ["bil", "obj"]
 mime_types: []
-platforms: ["Atari ST/STE"]
+platforms: ["Atari ST", "Atari STE"]
 developers: []
 first_released: "?1988"
 date_basis: "unsourced estimate"

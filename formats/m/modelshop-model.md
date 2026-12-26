@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["3D model or scene"]
 extensions: []
 mime_types: []
-platforms: ["Mac"]
+platforms: ["Macintosh"]
 developers: ["Macromedia", "Electric Café"]
 first_released: ""
 date_basis: "unknown"

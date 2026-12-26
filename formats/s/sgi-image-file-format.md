@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["sgi", "bw", "rgb", "rgba"]
 mime_types: []
-platforms: ["SGI IRIX"]
+platforms: ["IRIX"]
 developers: ["Paul Haeberli"]
 first_released: "~1986"
 date_basis: "unsourced estimate"

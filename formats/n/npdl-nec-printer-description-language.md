@@ -5,7 +5,7 @@ also_known_as: ["NEC Printer Description Language"]
 kinds: ["document, catalogue or container"]
 extensions: []
 mime_types: []
-platforms: ["NEC printers"]
+platforms: ["printers"]
 developers: ["NEC"]
 first_released: "<=1998"
 date_basis: "sourced limit: the driver for Ghostscript is of September 1998"

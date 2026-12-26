@@ -5,7 +5,7 @@ also_known_as: ["EPL1", "EPL2"]
 kinds: ["document, catalogue or container"]
 extensions: []
 mime_types: []
-platforms: ["Eltron and Zebra label printers"]
+platforms: ["printers"]
 developers: ["Eltron", "Zebra Technologies"]
 first_released: ""
 date_basis: "no source"

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["document, catalogue or container"]
 extensions: []
 mime_types: []
-platforms: ["Windows 10"]
+platforms: ["Windows"]
 developers: ["Microsoft"]
 first_released: "2017"
 date_basis: "sourced"

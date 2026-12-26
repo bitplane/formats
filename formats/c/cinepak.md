@@ -5,7 +5,7 @@ also_known_as: ["CVID", "Cinepak for Sega"]
 kinds: ["video"]
 extensions: []
 mime_types: []
-platforms: ["Macintosh", "Windows", "Sega Saturn", "Sega CD", "3DO"]
+platforms: ["Classic Mac OS", "Windows", "Sega Saturn", "Sega CD", "3DO"]
 developers: ["SuperMac Technologies"]
 first_released: "1991"
 date_basis: "sourced: released with the Video Spigot"

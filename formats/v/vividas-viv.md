@@ -5,7 +5,7 @@ also_known_as: ["Vividas"]
 kinds: ["video"]
 extensions: ["viv"]
 mime_types: []
-platforms: ["Windows", "Mac OS", "Linux"]
+platforms: ["Windows", "Macintosh", "Linux"]
 developers: ["Vividas"]
 first_released: ""
 date_basis: "no source"

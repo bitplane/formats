@@ -5,7 +5,7 @@ also_known_as: ["BANG model"]
 kinds: ["3D model or scene", "animation"]
 extensions: ["brg"]
 mime_types: []
-platforms: ["Windows", "Mac OS X"]
+platforms: ["Windows", "macOS"]
 developers: ["Ensemble Studios"]
 first_released: "2002"
 date_basis: "sourced: [Wikipedia](https://en.wikipedia.org/wiki/Age_of_Mythology), release of the game on 31 October 2002"

@@ -5,7 +5,7 @@ also_known_as: ["THM"]
 kinds: ["raster", "document, catalogue or container"]
 extensions: ["thm"]
 mime_types: []
-platforms: ["Samsung mobile phones"]
+platforms: ["mobile phones"]
 developers: ["Samsung"]
 first_released: ""
 date_basis: "no source"

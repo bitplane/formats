@@ -5,7 +5,7 @@ also_known_as: ["BRender model", "BRender actor file", "BRender material file"]
 kinds: ["3D model or scene"]
 extensions: ["dat", "act", "mat"]
 mime_types: []
-platforms: ["MS-DOS", "Windows"]
+platforms: ["DOS", "Windows"]
 developers: ["Argonaut"]
 first_released: "<=1995"
 date_basis: "sourced limit: release of FX Fighter, a game that uses BRender"

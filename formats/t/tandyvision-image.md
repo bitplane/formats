@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["vga"]
 mime_types: []
-platforms: ["TRS-80/Tandy"]
+platforms: ["Tandy 1000"]
 developers: []
 first_released: "~1989"
 date_basis: "unsourced estimate"

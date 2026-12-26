@@ -5,7 +5,7 @@ also_known_as: ["USM", "Sofdec2", "CRI Movie", "Scaleform video"]
 kinds: ["video"]
 extensions: ["usm"]
 mime_types: []
-platforms: ["PlayStation 3", "Xbox 360", "Wii", "Windows", "other"]
+platforms: ["PlayStation 3", "Xbox 360", "Wii", "Windows"]
 developers: ["CRI Middleware"]
 first_released: ""
 date_basis: "no source"

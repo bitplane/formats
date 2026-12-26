@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["gfx"]
 mime_types: []
-platforms: ["Magnetic Scrolls adventures"]
+platforms: []
 developers: ["Magnetic Scrolls"]
 first_released: "~1985"
 date_basis: "unsourced estimate"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["magneticGraphics"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "versions", "samples"]
+needs: ["date", "versions", "samples", "platform"]
 ---
 
 # Magnetic Scrolls graphics

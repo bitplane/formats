@@ -5,7 +5,7 @@ also_known_as: ["AFX"]
 kinds: ["raster"]
 extensions: ["afx"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["Auto F/X"]
 first_released: "~1996"
 date_basis: "estimate, with a sourced limit of <=1996"

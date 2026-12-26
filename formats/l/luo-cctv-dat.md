@@ -5,7 +5,7 @@ also_known_as: ["Video CCTV DAT"]
 kinds: ["video"]
 extensions: ["dat"]
 mime_types: []
-platforms: ["security camera recorder"]
+platforms: ["security cameras"]
 developers: []
 first_released: ""
 date_basis: "no source"

@@ -5,7 +5,7 @@ also_known_as: ["TQI", "UV2", "EA TQI"]
 kinds: ["video"]
 extensions: ["uv2", "wve", "tgq", "tgv"]
 mime_types: []
-platforms: ["DOS", "Windows", "PlayStation", "other game consoles"]
+platforms: ["DOS", "Windows", "PlayStation", "game consoles"]
 developers: ["Electronic Arts"]
 first_released: ""
 date_basis: "no source"

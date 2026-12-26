@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["mdd"]
 mime_types: []
-platforms: ["Mac"]
+platforms: ["Classic Mac OS"]
 developers: ["Innovative Data Design", "Microspot"]
 first_released: "1984"
 date_basis: "sourced; first release of the program"

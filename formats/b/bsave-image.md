@@ -5,7 +5,7 @@ also_known_as: ["BSAVE", "BLOAD", "BSV"]
 kinds: ["raster"]
 extensions: ["pic", "scn", "bsv", "cgx"]
 mime_types: []
-platforms: ["DOS", "Apple II", "MSX", "Commodore"]
+platforms: ["DOS", "Apple II", "MSX", "Commodore 8-bit"]
 developers: ["Microsoft"]
 first_released: "~1981"
 date_basis: "estimate, with a sourced limit of <=1981"

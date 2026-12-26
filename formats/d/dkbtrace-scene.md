@@ -5,7 +5,7 @@ also_known_as: ["DKB Ray Trace scene description"]
 kinds: ["3D model or scene"]
 extensions: ["dat"]
 mime_types: []
-platforms: ["Amiga", "DOS", "classic Mac OS", "Unix", "VMS"]
+platforms: ["Amiga", "DOS", "Classic Mac OS", "Unix", "VMS"]
 developers: ["David K. Buck", "Aaron A. Collins"]
 first_released: "<=1991"
 date_basis: "sourced limit: the press text for version 2.10 in the program's archive speaks of April 14, 1991"

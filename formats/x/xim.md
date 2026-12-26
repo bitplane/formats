@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["xim"]
 mime_types: []
-platforms: ["Unix/X11"]
+platforms: ["Unix", "X Window System"]
 developers: ["Philip R. Thompson"]
 first_released: "~1989"
 date_basis: "sourced"

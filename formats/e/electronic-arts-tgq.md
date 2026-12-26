@@ -5,7 +5,7 @@ also_known_as: ["TGQ", "EA TGQ"]
 kinds: ["video"]
 extensions: ["tgq", "uv"]
 mime_types: []
-platforms: ["DOS", "PlayStation", "other game consoles"]
+platforms: ["DOS", "PlayStation", "game consoles"]
 developers: ["Electronic Arts"]
 first_released: ""
 date_basis: "no source"

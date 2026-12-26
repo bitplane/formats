@@ -5,7 +5,7 @@ also_known_as: ["Poser Scene", "Poser Character", "Poser Prop", "Poser Pose", "C
 kinds: ["3D model or scene", "animation"]
 extensions: ["pz3", "pzz", "cr2", "crz", "pp2", "ppz", "pz2", "p2z", "fc2", "fcz", "hr2", "hrz", "hd2", "hdz", "lt2", "ltz", "cm2", "cmz", "mc6", "mcz", "mt5", "mz5"]
 mime_types: []
-platforms: ["Windows", "Mac OS"]
+platforms: ["Windows", "Macintosh"]
 developers: ["Fractal Design", "MetaCreations", "Bondware"]
 first_released: ">=1995"
 date_basis: "sourced limit: Poser itself came out in 1995; which version first wrote these files was not found"

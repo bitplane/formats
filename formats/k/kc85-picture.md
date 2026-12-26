@@ -5,7 +5,7 @@ also_known_as: ["HIRES picture of the KC 85/4"]
 kinds: ["raster"]
 extensions: ["pic", "pip", "pif", "hip", "hif"]
 mime_types: []
-platforms: ["KC 85/2", "KC 85/3", "KC 85/4", "KC 85/5"]
+platforms: ["KC 85"]
 developers: []
 first_released: ">=1985"
 date_basis: "sourced limit: the year the computer came out"

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster", "game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["lst"]
 mime_types: []
-platforms: ["MS-DOS", "Macintosh"]
+platforms: ["DOS", "Classic Mac OS"]
 developers: ["Blue Byte Software"]
 first_released: "<=1996"
 date_basis: "sourced limit: the year of the game"

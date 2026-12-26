@@ -5,7 +5,7 @@ also_known_as: ["BMF"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["bmf"]
 mime_types: []
-platforms: ["cross-platform"]
+platforms: ["any"]
 developers: []
 first_released: ""
 date_basis: "no source"

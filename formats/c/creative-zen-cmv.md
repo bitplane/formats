@@ -5,7 +5,7 @@ also_known_as: ["CMV", "Creative Media Video", "Creative Video Format"]
 kinds: ["video"]
 extensions: ["cmv"]
 mime_types: []
-platforms: ["portable media player"]
+platforms: ["media players"]
 developers: ["Creative Technology"]
 first_released: ""
 date_basis: "no source"

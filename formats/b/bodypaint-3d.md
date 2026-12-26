@@ -5,7 +5,7 @@ also_known_as: ["B3D"]
 kinds: ["raster"]
 extensions: ["b3d", "b2d"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["Maxon"]
 first_released: "2000"
 date_basis: "sourced limit: the year of the first version of the program"

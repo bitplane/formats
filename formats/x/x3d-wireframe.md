@@ -5,7 +5,7 @@ also_known_as: ["x3d 2.2 data"]
 kinds: ["3D model or scene", "vector"]
 extensions: []
 mime_types: []
-platforms: ["Unix (X11)"]
+platforms: ["Unix", "X Window System"]
 developers: []
 first_released: "<=1996"
 date_basis: "sourced limit: the [manual of snap3dv](https://github.com/teuben/nemo/blob/ff3d3ef9b81cb51e97f32c014d780646b961bad9/man/man1/snap3dv.1) dates its support for version 2.2 to 10 January 1996"

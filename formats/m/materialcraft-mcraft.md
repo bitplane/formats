@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["texture"]
 extensions: ["mcraft"]
 mime_types: []
-platforms: ["Windows", "macOS", "Linux", "FreeBSD", "web browser"]
+platforms: ["Windows", "macOS", "Linux", "FreeBSD", "Web"]
 developers: ["Storytold (ArtCraft)"]
 first_released: "2026"
 date_basis: "sourced"

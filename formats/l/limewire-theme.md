@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster", "document, catalogue or container"]
 extensions: ["lwtp"]
 mime_types: []
-platforms: ["Windows", "Mac OS X", "Linux"]
+platforms: ["Windows", "macOS", "Linux"]
 developers: []
 first_released: ""
 date_basis: "no source"

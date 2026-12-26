@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["fnt"]
 mime_types: []
-platforms: ["DOS", "Mac OS"]
+platforms: ["DOS", "Macintosh"]
 developers: ["Presage", "Pixellite", "Broderbund"]
 first_released: ""
 date_basis: "no source"

@@ -5,7 +5,7 @@ also_known_as: ["SVQ1", "Sorenson Vector Quantizer"]
 kinds: ["video"]
 extensions: []
 mime_types: []
-platforms: ["Mac OS", "Windows"]
+platforms: ["Classic Mac OS", "Windows"]
 developers: ["Sorenson Vision"]
 first_released: "1998"
 date_basis: "sourced: [Wikipedia](https://en.wikipedia.org/wiki/Sorenson_codec), with QuickTime 3; 1998-03-30"

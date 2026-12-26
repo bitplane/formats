@@ -5,7 +5,7 @@ also_known_as: ["Canvas"]
 kinds: ["raster"]
 extensions: ["cpt", "ful", "cnv", "img", "pal", "hbl"]
 mime_types: []
-platforms: ["Atari ST/STE"]
+platforms: ["Atari ST", "Atari STE"]
 developers: ["Kingfisher Software", "Microdeal"]
 first_released: "~1989"
 date_basis: "estimate, with a sourced limit of <=1990"

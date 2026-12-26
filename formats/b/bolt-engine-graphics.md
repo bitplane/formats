@@ -5,7 +5,7 @@ also_known_as: ["BOLT", "BLT", "RL7"]
 kinds: ["document, catalogue or container", "raster", "animation", "game graphics, sprite or bitmap font"]
 extensions: ["blt", "rtf"]
 mime_types: []
-platforms: ["Windows", "CD-i"]
+platforms: ["Windows", "Philips CD-i"]
 developers: []
 first_released: ""
 date_basis: "no source"

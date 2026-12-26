@@ -5,7 +5,7 @@ also_known_as: ["BRRES", "TEX0", "PLT0"]
 kinds: ["texture", "3D model or scene"]
 extensions: ["brres", "tex0", "plt0"]
 mime_types: []
-platforms: ["Nintendo Wii"]
+platforms: ["Wii"]
 developers: ["Nintendo"]
 first_released: "2006"
 date_basis: "sourced limit: the year the console came out"

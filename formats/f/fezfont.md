@@ -5,7 +5,7 @@ also_known_as: [".fezfont.json", ".fezfont.png"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["json", "png"]
 mime_types: []
-platforms: ["Windows", "Linux", "Mac"]
+platforms: ["Windows", "Linux", "Macintosh"]
 developers: ["FEZModding"]
 first_released: ""
 date_basis: "no source"

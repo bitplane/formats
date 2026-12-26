@@ -5,7 +5,7 @@ also_known_as: ["Apple Dot Matrix Printer graphics"]
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: ["Apple Dot Matrix Printer", "ImageWriter", "ImageWriter II", "ImageWriter LQ"]
+platforms: ["printers"]
 developers: ["Apple"]
 first_released: ""
 date_basis: "no source"

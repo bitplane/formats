@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["du1", "du2", "duo"]
 mime_types: []
-platforms: ["Atari ST/STE"]
+platforms: ["Atari ST", "Atari STE"]
 developers: ["Anders Eriksson"]
 first_released: "?1990"
 date_basis: "unsourced estimate"

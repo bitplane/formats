@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["img8", "img16"]
 mime_types: []
-platforms: ["DOS / Windows games"]
+platforms: ["DOS", "Windows"]
 developers: ["Creative Edge Studios"]
 first_released: "~1995"
 date_basis: "unsourced estimate"

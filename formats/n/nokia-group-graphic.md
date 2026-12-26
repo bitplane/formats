@@ -5,7 +5,7 @@ also_known_as: ["NGG"]
 kinds: ["raster"]
 extensions: ["ngg"]
 mime_types: []
-platforms: ["Nokia phones"]
+platforms: ["mobile phones"]
 developers: ["Nokia"]
 first_released: "~1998"
 date_basis: "unsourced estimate"

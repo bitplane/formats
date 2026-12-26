@@ -5,7 +5,7 @@ also_known_as: ["TomTom Raster"]
 kinds: ["scientific or geospatial"]
 extensions: ["sat"]
 mime_types: []
-platforms: ["TomTom navigation devices"]
+platforms: ["GPS devices"]
 developers: ["TomTom"]
 first_released: "<=2012"
 date_basis: "sourced limit: Mobile Atlas Creator could write the format from version 1.9.6 of 2 April 2012"

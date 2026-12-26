@@ -5,7 +5,7 @@ also_known_as: ["SketchUp thumbnail"]
 kinds: ["3D model or scene"]
 extensions: ["skp"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["@Last Software"]
 first_released: "2000"
 date_basis: "sourced"

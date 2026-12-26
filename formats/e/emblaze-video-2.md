@@ -5,7 +5,7 @@ also_known_as: ["EV2", "GEO Interactive video"]
 kinds: ["video"]
 extensions: ["ev2"]
 mime_types: []
-platforms: ["Java", "web browser"]
+platforms: ["Java", "Web"]
 developers: ["GEO Interactive Media Group"]
 first_released: ""
 date_basis: "no source"

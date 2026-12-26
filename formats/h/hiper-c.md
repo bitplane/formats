@@ -5,7 +5,7 @@ also_known_as: ["HIPERC"]
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: ["Oki colour laser printers"]
+platforms: ["printers"]
 developers: ["Oki Data"]
 first_released: "<=2006"
 date_basis: "sourced limit: the copyright line of the free decoder"

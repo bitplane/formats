@@ -5,7 +5,7 @@ also_known_as: ["OTB", "Over the Air Bitmap"]
 kinds: ["raster"]
 extensions: ["otb"]
 mime_types: []
-platforms: ["Nokia phones"]
+platforms: ["mobile phones"]
 developers: ["Nokia"]
 first_released: "~1997"
 date_basis: "unsourced estimate"

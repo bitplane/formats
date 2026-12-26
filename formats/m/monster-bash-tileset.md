@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["tbg", "tfg", "tbn", "pbg", "pfg", "pbn"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["Apogee Software"]
 first_released: "~1993"
 date_basis: "unsourced estimate"

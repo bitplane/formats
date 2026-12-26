@@ -5,7 +5,7 @@ also_known_as: ["yumimi-cut", "yumimi-ablk"]
 kinds: ["animation", "game graphics, sprite or bitmap font"]
 extensions: []
 mime_types: []
-platforms: ["Mega CD"]
+platforms: ["Sega CD"]
 developers: ["Game Arts"]
 first_released: "<=1993"
 date_basis: "sourced limit: year of the game"

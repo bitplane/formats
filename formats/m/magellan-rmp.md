@@ -5,7 +5,7 @@ also_known_as: ["RMP"]
 kinds: ["scientific or geospatial", "document, catalogue or container"]
 extensions: ["rmp"]
 mime_types: []
-platforms: ["Magellan GPS receivers", "Windows"]
+platforms: ["GPS devices", "Windows"]
 developers: ["Magellan"]
 first_released: "<=2010"
 date_basis: "sourced limit: Mobile Atlas Creator could write the format from version 1.7 of 5 February 2010"

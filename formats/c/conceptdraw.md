@@ -5,7 +5,7 @@ also_known_as: ["ConceptDraw PRO", "ConceptDraw DIAGRAM"]
 kinds: ["vector"]
 extensions: ["cdd", "cddz", "cdx", "cdl", "cdtz", "cdsz", "cdpz"]
 mime_types: []
-platforms: ["Windows", "Mac"]
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["CS Odessa (Computer Systems Odessa)"]
 first_released: "1999"
 date_basis: "sourced: the program was developed in 1999, Wikipedia. The age of each file type was not found"

@@ -5,7 +5,7 @@ also_known_as: ["LUCAM-RECORDER"]
 kinds: ["video", "scientific or geospatial"]
 extensions: ["ser"]
 mime_types: []
-platforms: ["Windows", "other"]
+platforms: ["Windows"]
 developers: ["Grischa Hahn", "Heiko Wilkens"]
 first_released: ""
 date_basis: "no source"

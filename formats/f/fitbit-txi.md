@@ -5,7 +5,7 @@ also_known_as: ["TXI"]
 kinds: ["raster"]
 extensions: ["txi"]
 mime_types: []
-platforms: ["Fitbit"]
+platforms: ["smartwatches"]
 developers: ["Fitbit"]
 first_released: "<=2018"
 date_basis: "sourced limit: [npm](https://registry.npmjs.org/@fitbit/image-codec-txi)"

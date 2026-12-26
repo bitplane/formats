@@ -5,7 +5,7 @@ also_known_as: ["Esko ArtPro"]
 kinds: ["vector"]
 extensions: ["ap"]
 mime_types: []
-platforms: ["Macintosh"]
+platforms: ["Classic Mac OS"]
 developers: ["Artwork Systems", "Esko"]
 first_released: "1993"
 date_basis: "sourced"

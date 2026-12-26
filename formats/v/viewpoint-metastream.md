@@ -5,7 +5,7 @@ also_known_as: ["MetaStream 3", "MTS3", "Viewpoint Experience Technology", "VET"
 kinds: ["3D model or scene"]
 extensions: ["mtx", "mtz", "mts"]
 mime_types: []
-platforms: ["Windows", "Mac OS"]
+platforms: ["Windows", "Macintosh"]
 developers: ["MetaCreations", "Viewpoint Corporation"]
 first_released: "?1999"
 date_basis: "sourced limit: the year in which MetaCreations put its money into the new MetaStream"

@@ -5,7 +5,7 @@ also_known_as: ["PM3", "PM4"]
 kinds: ["raster"]
 extensions: ["pm3", "pm4"]
 mime_types: []
-platforms: ["Dragon 32", "Dragon 64"]
+platforms: ["Dragon 32/64"]
 developers: []
 first_released: "<=2011"
 date_basis: "sourced limit: the forum thread with the tools is from January 2011"

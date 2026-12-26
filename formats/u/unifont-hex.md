@@ -5,7 +5,7 @@ also_known_as: ["HEX", ".hex format"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["hex"]
 mime_types: []
-platforms: ["Any"]
+platforms: ["any"]
 developers: ["Roman Czyborra"]
 first_released: "1998"
 date_basis: "sourced"

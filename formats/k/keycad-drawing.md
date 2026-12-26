@@ -5,7 +5,7 @@ also_known_as: ["KEY"]
 kinds: ["vector"]
 extensions: ["key", "sym"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["SoftKey"]
 first_released: "1993"
 date_basis: "sourced"

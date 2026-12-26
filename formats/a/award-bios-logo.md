@@ -5,7 +5,7 @@ also_known_as: ["EPA", "AWBM"]
 kinds: ["raster"]
 extensions: ["epa", "bmp"]
 mime_types: []
-platforms: ["PC"]
+platforms: ["PC firmware"]
 developers: ["Award Software"]
 first_released: "~1995"
 date_basis: "unsourced estimate"

@@ -5,7 +5,7 @@ also_known_as: ["Epson ESC/P2 raster", "ESC/P2 raster"]
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: ["Epson printers"]
+platforms: ["printers"]
 developers: ["Epson"]
 first_released: "1980"
 date_basis: "sourced"

@@ -5,7 +5,7 @@ also_known_as: ["BEF", "Unified Color BEF"]
 kinds: ["raster"]
 extensions: ["bef"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "macOS"]
 developers: ["Unified Color Technologies"]
 first_released: "2009"
 date_basis: "sourced"

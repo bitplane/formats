@@ -5,7 +5,7 @@ also_known_as: ["LBRC", "BMAP", "Magic Tales graphics"]
 kinds: ["game graphics, sprite or bitmap font", "animation", "document, catalogue or container"]
 extensions: ["rsc"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["Animation Magic"]
 first_released: "<=1995"
 date_basis: "sourced limit: the year of the first games"

@@ -5,7 +5,7 @@ also_known_as: ["CHR ROM", "NES pattern table"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["chr"]
 mime_types: []
-platforms: ["Nintendo Entertainment System"]
+platforms: ["NES"]
 developers: ["Nintendo"]
 first_released: "1983"
 date_basis: "sourced limit: the year the console came out"

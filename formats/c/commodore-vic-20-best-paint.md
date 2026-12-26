@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["bp"]
 mime_types: []
-platforms: ["Commodore VIC-20"]
+platforms: ["VIC-20"]
 developers: []
 first_released: "~2016"
 date_basis: "estimate, with a sourced limit of <=2022"

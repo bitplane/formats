@@ -5,7 +5,7 @@ also_known_as: ["VRM"]
 kinds: ["3D model or scene"]
 extensions: ["vrm"]
 mime_types: []
-platforms: ["independent"]
+platforms: ["any"]
 developers: ["VRM Consortium"]
 first_released: ""
 date_basis: ""

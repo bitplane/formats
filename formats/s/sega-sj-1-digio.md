@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["camera raw"]
 extensions: ["sj1"]
 mime_types: []
-platforms: ["Sega Digio SJ-1 camera"]
+platforms: ["digital cameras"]
 developers: ["Sega"]
 first_released: "1996"
 date_basis: "sourced limit: the year of the camera"

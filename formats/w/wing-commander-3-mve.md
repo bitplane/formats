@@ -5,7 +5,7 @@ also_known_as: ["WC3 MVE", "Origin MVE"]
 kinds: ["video"]
 extensions: ["mve"]
 mime_types: []
-platforms: ["DOS", "Macintosh"]
+platforms: ["DOS", "Classic Mac OS"]
 developers: ["Origin Systems"]
 first_released: "1994"
 date_basis: "sourced: the year of the game"

@@ -5,7 +5,7 @@ also_known_as: ["ESC/Page-Color"]
 kinds: ["document, catalogue or container"]
 extensions: []
 mime_types: []
-platforms: ["Epson laser printers"]
+platforms: ["printers"]
 developers: ["Epson"]
 first_released: ""
 date_basis: "no source"

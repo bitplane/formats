@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector", "scientific or geospatial"]
 extensions: ["ep", "epw", "ezp", "txt"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["Stuart Karon (MIT Lincoln Laboratory)", "Spiral Software"]
 first_released: "~1988"
 date_basis: "EasyPlot appeared a year after work began in February 1987, Lincoln Laboratory Journal"

@@ -5,7 +5,7 @@ also_known_as: ["Mecabricks scene", "MBX"]
 kinds: ["3D model or scene"]
 extensions: ["zmbx", "mbx"]
 mime_types: []
-platforms: ["Web", "Blender"]
+platforms: ["Web"]
 developers: ["Nicolas Jarraud"]
 first_released: "<=2012"
 date_basis: "sourced limit: the web site opened in May 2012; the year of the file format itself is not known"
@@ -91,6 +91,7 @@ All numbers count from 0. The converter splits a face with four corners into 0, 
 
 - All that is said here comes from one converter. A second program, ZMBX-Ripper, was seen but not opened.
 - The numbers for the materials are not explained in the file. The converter has a table of its own.
+- Made for: Blender
 
 ## Sources
 

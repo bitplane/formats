@@ -5,7 +5,7 @@ also_known_as: ["osk"]
 kinds: ["document, catalogue or container", "game graphics, sprite or bitmap font"]
 extensions: ["osk", "ini"]
 mime_types: []
-platforms: ["osu!"]
+platforms: ["any"]
 developers: ["ppy"]
 first_released: ""
 date_basis: "no source"

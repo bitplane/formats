@@ -5,7 +5,7 @@ also_known_as: ["DIFF", "VGAF"]
 kinds: ["raster", "animation", "game graphics, sprite or bitmap font"]
 extensions: []
 mime_types: []
-platforms: ["DOS", "Windows", "Amiga", "Macintosh", "Amiga CD32"]
+platforms: ["DOS", "Windows", "Amiga", "Classic Mac OS", "Amiga CD32"]
 developers: ["Terra Nova Development"]
 first_released: "<=1993"
 date_basis: "sourced limit: the year of the game"

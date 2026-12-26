@@ -5,7 +5,7 @@ also_known_as: ["TAL"]
 kinds: ["vector"]
 extensions: ["tal"]
 mime_types: []
-platforms: ["Mac OS", "Windows"]
+platforms: ["Classic Mac OS", "Windows"]
 developers: ["Adobe Systems"]
 first_released: "<=1990"
 date_basis: "sourced limit: the manual"

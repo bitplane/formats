@@ -5,7 +5,7 @@ also_known_as: ["Printronix plot data", "ptx"]
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: ["Printronix line printers"]
+platforms: ["printers"]
 developers: ["Printronix"]
 first_released: "<=1988"
 date_basis: "sourced limit: the date of the oldest program that has it"

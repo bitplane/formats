@@ -5,7 +5,7 @@ also_known_as: ["FLIB", "font library"]
 kinds: ["document, catalogue or container"]
 extensions: ["fli"]
 mime_types: []
-platforms: ["MS-DOS", "OS/2"]
+platforms: ["DOS", "OS/2"]
 developers: ["Eberhard Mattes"]
 first_released: "<=1995"
 date_basis: "sourced limit: date of the libraries in emTeX's archive"

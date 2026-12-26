@@ -5,7 +5,7 @@ also_known_as: ["Imaris", "IMS"]
 kinds: ["scientific or geospatial"]
 extensions: ["ims"]
 mime_types: []
-platforms: ["Windows", "SGI"]
+platforms: ["Windows", "IRIX"]
 developers: ["Bitplane", "Oxford Instruments"]
 first_released: "~1993"
 date_basis: "estimate, with a sourced limit of >=1993"

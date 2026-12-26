@@ -5,7 +5,7 @@ also_known_as: ["Y4M"]
 kinds: ["video"]
 extensions: ["y4m"]
 mime_types: ["video/x-yuv4mpeg"]
-platforms: ["Linux", "other"]
+platforms: ["Linux"]
 developers: []
 first_released: ""
 date_basis: "no source"

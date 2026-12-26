@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: ["Macintosh"]
+platforms: ["Classic Mac OS"]
 developers: ["NCSA"]
 first_released: "~1989"
 date_basis: "unsourced estimate"

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["dp"]
 mime_types: []
-platforms: ["not stated"]
+platforms: []
 developers: ["Cadlogic"]
 first_released: ""
 date_basis: "unsourced estimate"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["cadlogicInstinctDrawing"]
 opened_by: "nothing found"
 status: researched
-needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
+needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering", "platform"]
 ---
 
 # Cadlogic Instinct drawing

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["bmx"]
 mime_types: []
-platforms: ["Siemens mobile phones"]
+platforms: ["mobile phones"]
 developers: ["Siemens"]
 first_released: "~2002"
 date_basis: "unsourced estimate"

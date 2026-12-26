@@ -5,7 +5,7 @@ also_known_as: ["tBMP", "tBMH", "BMAP", "WDIB"]
 kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["mhk", "dat"]
 mime_types: []
-platforms: ["Microsoft Windows", "Classic Mac OS", "MS-DOS"]
+platforms: ["Windows", "Classic Mac OS", "DOS"]
 developers: ["Broderbund"]
 first_released: "<=1992"
 date_basis: "sourced limit: the year of the game"

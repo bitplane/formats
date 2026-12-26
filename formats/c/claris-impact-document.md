@@ -5,7 +5,7 @@ also_known_as: ["ClarisImpact drawing"]
 kinds: ["vector", "document, catalogue or container"]
 extensions: ["cid", "idrw"]
 mime_types: []
-platforms: ["Macintosh"]
+platforms: ["Classic Mac OS"]
 developers: ["Claris"]
 first_released: "<=1993"
 date_basis: "sourced limit: the year of the manuals of version 1.0"

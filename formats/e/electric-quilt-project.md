@@ -5,7 +5,7 @@ also_known_as: ["EQ project"]
 kinds: ["vector"]
 extensions: ["prj"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["The Electric Quilt Company"]
 first_released: ""
 date_basis: ""

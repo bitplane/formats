@@ -5,7 +5,7 @@ also_known_as: ["Texture Palette Library"]
 kinds: ["texture"]
 extensions: ["tpl"]
 mime_types: []
-platforms: ["Nintendo Wii"]
+platforms: ["Wii"]
 developers: ["Nintendo"]
 first_released: "<=2008"
 date_basis: "sourced; between 2006 and 2008"

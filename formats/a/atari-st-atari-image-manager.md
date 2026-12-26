@@ -5,7 +5,7 @@ also_known_as: ["AIM"]
 kinds: ["raster"]
 extensions: ["im", "col"]
 mime_types: []
-platforms: ["Atari ST/STE"]
+platforms: ["Atari ST", "Atari STE"]
 developers: ["Delft University of Technology"]
 first_released: "~1990"
 date_basis: "unsourced estimate"

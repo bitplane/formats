@@ -5,7 +5,7 @@ also_known_as: ["PLG", "polygon file"]
 kinds: ["3D model or scene"]
 extensions: ["plg"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["Bernie Roehl", "Dave Stampe"]
 first_released: "1992"
 date_basis: "sourced: the loader is dated March 1992"

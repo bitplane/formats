@@ -5,7 +5,7 @@ also_known_as: ["STH", "STHBW", "STHMB"]
 kinds: ["vector"]
 extensions: ["sth", "sthbw", "sthmb"]
 mime_types: []
-platforms: ["Windows", "Mac OS X"]
+platforms: ["Windows", "macOS"]
 developers: ["Mozusystems"]
 first_released: ""
 date_basis: "no source"

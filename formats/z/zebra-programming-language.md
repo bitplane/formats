@@ -5,7 +5,7 @@ also_known_as: ["ZPL II", "Zebra Printer Language"]
 kinds: ["vector", "document, catalogue or container"]
 extensions: ["zpl"]
 mime_types: []
-platforms: ["Zebra label printers"]
+platforms: ["printers"]
 developers: ["Zebra Technologies"]
 first_released: ""
 date_basis: "no source"

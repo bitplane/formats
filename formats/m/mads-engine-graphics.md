@@ -5,7 +5,7 @@ also_known_as: ["MADSPACK", "PIK", "HAG"]
 kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["ss", "ff", "tt", "mm", "art", "pik", "hag"]
 mime_types: []
-platforms: ["DOS", "Macintosh"]
+platforms: ["DOS", "Classic Mac OS"]
 developers: ["MicroProse"]
 first_released: "<=1992"
 date_basis: "sourced limit: the year of the game"

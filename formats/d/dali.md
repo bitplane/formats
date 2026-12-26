@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["sd0", "sd1", "sd2", "hpk", "lpk", "mpk"]
 mime_types: []
-platforms: ["Atari ST/STE"]
+platforms: ["Atari ST", "Atari STE"]
 developers: ["Thierry Decorniquet"]
 first_released: "<=1989"
 date_basis: "sourced"

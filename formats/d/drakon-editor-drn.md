@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["drn"]
 mime_types: []
-platforms: ["Windows", "Mac OS X", "Linux"]
+platforms: ["Windows", "macOS", "Linux"]
 developers: ["Stepan Mitkin"]
 first_released: "2011"
 date_basis: "sourced: first release of DRAKON Editor, Wikipedia"

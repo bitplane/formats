@@ -5,7 +5,7 @@ also_known_as: ["SURFMODL model"]
 kinds: ["3D model or scene"]
 extensions: ["srf", "ini"]
 mime_types: []
-platforms: ["MS-DOS", "SunOS (NeWS)"]
+platforms: ["DOS", "SunOS"]
 developers: ["Kenneth Van Camp"]
 first_released: "1987"
 date_basis: "the history in the program's source gives version 1.0 as February 1987, [surfsrc3.zip](https://server.ccl.net/cca/software/MS-DOS/surfer/surfmodl/surfsrc3.zip)"

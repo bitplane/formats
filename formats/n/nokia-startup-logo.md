@@ -5,7 +5,7 @@ also_known_as: ["NSL"]
 kinds: ["raster"]
 extensions: ["nsl"]
 mime_types: []
-platforms: ["Nokia phones"]
+platforms: ["mobile phones"]
 developers: []
 first_released: "~1999"
 date_basis: "unsourced estimate"

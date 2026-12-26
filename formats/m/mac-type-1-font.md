@@ -5,7 +5,7 @@ also_known_as: ["LWFN", "Mac PostScript Type 1 font", "laser font"]
 kinds: ["vector"]
 extensions: []
 mime_types: []
-platforms: ["Mac OS"]
+platforms: ["Classic Mac OS"]
 developers: ["Adobe"]
 first_released: ""
 date_basis: "no source"

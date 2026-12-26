@@ -5,7 +5,7 @@ also_known_as: ["LG RES image", "System Shock bitmap"]
 kinds: ["raster", "game graphics, sprite or bitmap font", "animation"]
 extensions: ["res", "image"]
 mime_types: []
-platforms: ["MS-DOS", "Windows"]
+platforms: ["DOS", "Windows"]
 developers: ["Looking Glass Studios"]
 first_released: ""
 date_basis: "no source"

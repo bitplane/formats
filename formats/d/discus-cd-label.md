@@ -5,7 +5,7 @@ also_known_as: ["CDL", "CD4", "Discus RE"]
 kinds: ["document, catalogue or container", "raster", "vector"]
 extensions: ["cdl", "cd4"]
 mime_types: []
-platforms: ["Mac OS", "Windows"]
+platforms: ["Macintosh", "Windows"]
 developers: ["Magic Mouse Productions"]
 first_released: ""
 date_basis: "no source"

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["animation"]
 extensions: []
 mime_types: []
-platforms: ["PC-98", "FM Towns"]
+platforms: ["NEC PC-98", "FM Towns"]
 developers: []
 first_released: ""
 date_basis: "no source"

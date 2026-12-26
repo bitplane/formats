@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["texture"]
 extensions: ["gvr"]
 mime_types: []
-platforms: ["Nintendo GameCube, Nintendo Wii"]
+platforms: ["GameCube", "Wii"]
 developers: ["Sega"]
 first_released: "2001"
 date_basis: "sourced limit: the year the console came out"

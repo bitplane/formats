@@ -5,7 +5,7 @@ also_known_as: ["MPEG-2 I-Frame", "MPEG-2 Video \"drips\""]
 kinds: ["raster", "video"]
 extensions: ["mpg", "drip"]
 mime_types: ["image/mpeg", "video/vnd.dvb.mpeg.drip", "video/dvb.mpeg.drip"]
-platforms: ["Television set-top boxes"]
+platforms: ["set-top boxes"]
 developers: ["DVB Project"]
 first_released: ""
 date_basis: "no source"

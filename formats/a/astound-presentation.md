@@ -5,7 +5,7 @@ also_known_as: ["AWND", "AMAC"]
 kinds: ["document, catalogue or container", "animation"]
 extensions: ["asd", "smp", "asv", "asn", "ast"]
 mime_types: ["application/astound"]
-platforms: ["Mac OS", "Windows"]
+platforms: ["Classic Mac OS", "Windows"]
 developers: ["Gold Disk", "Astound"]
 first_released: "1992"
 date_basis: "year on the ArchiveTeam wiki"

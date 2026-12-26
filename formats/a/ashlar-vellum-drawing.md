@@ -5,7 +5,7 @@ also_known_as: ["VLM"]
 kinds: ["vector"]
 extensions: ["vlm"]
 mime_types: []
-platforms: ["Macintosh", "Windows"]
+platforms: ["Classic Mac OS", "Windows"]
 developers: ["Ashlar"]
 first_released: "~1989"
 date_basis: "estimate, with a sourced limit of >=1988"

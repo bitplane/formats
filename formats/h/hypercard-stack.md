@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["document, catalogue or container"]
 extensions: []
 mime_types: []
-platforms: ["Macintosh", "Apple IIGS"]
+platforms: ["Classic Mac OS", "Apple IIGS"]
 developers: ["Apple"]
 first_released: "1987"
 date_basis: "sourced"

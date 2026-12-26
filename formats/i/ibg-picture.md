@@ -5,7 +5,7 @@ also_known_as: ["IBG"]
 kinds: ["raster"]
 extensions: ["ibg"]
 mime_types: []
-platforms: ["Windows 3.x"]
+platforms: ["Windows"]
 developers: []
 first_released: ""
 date_basis: "no source"

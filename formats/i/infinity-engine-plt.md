@@ -5,7 +5,7 @@ also_known_as: ["PLT V1"]
 kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["plt"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["BioWare"]
 first_released: "<=1998"
 date_basis: "sourced limit: the year of the game"

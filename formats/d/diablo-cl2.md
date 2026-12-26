@@ -5,7 +5,7 @@ also_known_as: ["CL2"]
 kinds: ["animation", "game graphics, sprite or bitmap font"]
 extensions: ["cl2"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["Blizzard North"]
 first_released: "<=1997"
 date_basis: "sourced limit: the year of the game"

@@ -5,7 +5,7 @@ also_known_as: ["JWC"]
 kinds: ["vector"]
 extensions: ["jwc", "jwk"]
 mime_types: []
-platforms: ["DOS", "PC-98"]
+platforms: ["DOS", "NEC PC-98"]
 developers: ["JW_CAD's authors"]
 first_released: "~1993"
 date_basis: "date of the oldest files found"

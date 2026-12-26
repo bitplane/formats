@@ -5,7 +5,7 @@ also_known_as: ["FFN", "SFN", "XFN", "MFN", "EA font", "FNTF"]
 kinds: ["game graphics, sprite or bitmap font", "texture"]
 extensions: ["ffn", "sfn", "xfn", "mfn"]
 mime_types: []
-platforms: ["Windows", "PlayStation", "PlayStation 2", "Xbox", "PSP", "GameCube", "Wii", "Game Boy Advance"]
+platforms: ["Windows", "PlayStation", "PlayStation 2", "Xbox", "PlayStation Portable", "GameCube", "Wii", "Game Boy Advance"]
 developers: ["Electronic Arts"]
 first_released: ""
 date_basis: "no source"

@@ -5,7 +5,7 @@ also_known_as: ["Multipaint BIN"]
 kinds: ["raster"]
 extensions: ["bin"]
 mime_types: []
-platforms: ["Windows", "Linux", "Mac OS X"]
+platforms: ["Windows", "Linux", "macOS"]
 developers: ["Tero Heikkinen"]
 first_released: ""
 date_basis: "no source"

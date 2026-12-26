@@ -5,7 +5,7 @@ also_known_as: ["Dr. Genius font"]
 kinds: ["game graphics, sprite or bitmap font", "vector"]
 extensions: ["fon", "fnt"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["Media Cybernetics"]
 first_released: ">=1984"
 date_basis: "sourced limit: the first version of the program"

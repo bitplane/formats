@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["pxi", "pxs"]
 mime_types: []
-platforms: ["Windows, Java"]
+platforms: ["Windows", "Java"]
 developers: ["Burry Holms Research"]
 first_released: "1997"
 date_basis: "sourced"

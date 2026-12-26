@@ -5,7 +5,7 @@ also_known_as: ["J2A", "Anims.j2a", "ALIB"]
 kinds: ["raster", "game graphics, sprite or bitmap font", "animation"]
 extensions: ["j2a"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["Epic MegaGames"]
 first_released: "<=1998"
 date_basis: "sourced limit: the year of the game"

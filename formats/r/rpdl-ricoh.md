@@ -5,7 +5,7 @@ also_known_as: ["Ricoh Page Description Language"]
 kinds: ["document, catalogue or container"]
 extensions: []
 mime_types: []
-platforms: ["Ricoh printers"]
+platforms: ["printers"]
 developers: ["Ricoh"]
 first_released: ""
 date_basis: "no source"

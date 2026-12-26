@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["xbm", "bm"]
 mime_types: ["image/x-xbitmap"]
-platforms: ["Unix/X11"]
+platforms: ["Unix", "X Window System"]
 developers: ["X Consortium"]
 first_released: "1989"
 date_basis: "sourced"

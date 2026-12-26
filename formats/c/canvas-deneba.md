@@ -5,7 +5,7 @@ also_known_as: ["Deneba Canvas", "Canvas X"]
 kinds: ["vector"]
 extensions: ["cvs", "cnv", "cv5", "cvx", "cvi"]
 mime_types: []
-platforms: ["Mac OS", "Windows"]
+platforms: ["Classic Mac OS", "Windows"]
 developers: ["Deneba Systems", "ACD Systems", "Canvas GFX"]
 first_released: "1987"
 date_basis: "sourced"

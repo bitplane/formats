@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["srt"]
 mime_types: []
-platforms: ["Atari ST/STE"]
+platforms: ["Atari ST", "Atari STE"]
 developers: ["Metal Ages"]
 first_released: "<=1990"
 date_basis: "sourced limit: work on version 2 began in 1990"

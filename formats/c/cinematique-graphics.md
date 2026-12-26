@@ -5,7 +5,7 @@ also_known_as: ["PI1", "PRC", "ANI", "MSK", "SPL", "SET"]
 kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["pi1", "ani", "msk", "spl", "set"]
 mime_types: []
-platforms: ["Amiga", "Atari ST/STE", "DOS"]
+platforms: ["Amiga", "Atari ST", "Atari STE", "DOS"]
 developers: ["Delphine Software"]
 first_released: "<=1989"
 date_basis: "sourced limit: the year of the game"

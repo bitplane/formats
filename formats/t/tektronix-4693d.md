@@ -5,7 +5,7 @@ also_known_as: ["Tektronix 4693D colour printer data"]
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: ["Tektronix 4693D printer"]
+platforms: ["printers"]
 developers: ["Tektronix"]
 first_released: "<=1992"
 date_basis: "sourced limit: Ghostscript's driver has a copyright of 1992"

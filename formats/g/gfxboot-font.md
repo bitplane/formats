@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["fnt"]
 mime_types: []
-platforms: ["Linux", "x86 boot loaders"]
+platforms: ["Linux", "PC firmware"]
 developers: ["SUSE"]
 first_released: "<=2008"
 date_basis: "sourced limit: the font tool is in the [first version of the repository](https://github.com/openSUSE/gfxboot/commits/f51d4c4477608df64ed541d87c75b1baf353d917/gfxboot-font.c) of 2008-04-08"

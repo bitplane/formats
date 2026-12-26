@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["neo"]
 mime_types: ["image/x-neo", "image/x-neochrome"]
-platforms: ["Atari ST/STE"]
+platforms: ["Atari ST", "Atari STE"]
 developers: ["Dave Staugas", "Atari"]
 first_released: "1985"
 date_basis: "sourced"

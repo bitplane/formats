@@ -5,7 +5,7 @@ also_known_as: ["CVG"]
 kinds: ["vector"]
 extensions: ["cvg"]
 mime_types: []
-platforms: ["Atari ST/STE"]
+platforms: ["Atari ST", "Atari STE"]
 developers: ["DMC GmbH", "invers Software"]
 first_released: ">=1987"
 date_basis: "sourced"

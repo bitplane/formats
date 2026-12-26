@@ -5,7 +5,7 @@ also_known_as: ["Phoenix palette"]
 kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["pal", "dpl", "spl", "ppl", "ipl"]
 mime_types: []
-platforms: ["MS-DOS", "Windows"]
+platforms: ["DOS", "Windows"]
 developers: ["Dynamix"]
 first_released: ""
 date_basis: "no source"

@@ -5,7 +5,7 @@ also_known_as: ["SPM"]
 kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["spm"]
 mime_types: []
-platforms: ["Web browser"]
+platforms: ["Web"]
 developers: ["Esshahn"]
 first_released: "<=2017"
 date_basis: "sourced limit: the date of the oldest description"

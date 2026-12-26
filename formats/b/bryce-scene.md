@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["3D model or scene"]
 extensions: ["br3", "br4", "br5", "br6", "obp"]
 mime_types: []
-platforms: ["Macintosh", "Windows"]
+platforms: ["Classic Mac OS", "Windows"]
 developers: ["MetaTools", "MetaCreations", "Corel", "Daz 3D"]
 first_released: "1994"
 date_basis: "sourced limit: the year of the first version of the program"

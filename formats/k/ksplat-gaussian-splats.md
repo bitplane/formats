@@ -5,7 +5,7 @@ also_known_as: [".ksplat", "SplatBuffer"]
 kinds: ["3D model or scene"]
 extensions: ["ksplat"]
 mime_types: []
-platforms: ["Web browser"]
+platforms: ["Web"]
 developers: ["mkkellogg"]
 first_released: ""
 date_basis: "no source"

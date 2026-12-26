@@ -5,7 +5,7 @@ also_known_as: ["Vector Format B"]
 kinds: ["vector"]
 extensions: ["vfb"]
 mime_types: []
-platforms: ["Windows", "Mac OS"]
+platforms: ["Windows", "Macintosh"]
 developers: ["FontLab", "Yuri Yarmola"]
 first_released: ""
 date_basis: "no source"

@@ -5,7 +5,7 @@ also_known_as: ["CMK"]
 kinds: ["document, catalogue or container"]
 extensions: ["cmk"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["High Desert Software", "Mindscape"]
 first_released: "<=1995"
 date_basis: "sourced limit: the year of CardShop Plus Deluxe 2.0"

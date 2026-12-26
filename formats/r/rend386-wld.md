@@ -5,7 +5,7 @@ also_known_as: ["WLD", "world file"]
 kinds: ["3D model or scene"]
 extensions: ["wld"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["Bernie Roehl"]
 first_released: "1992"
 date_basis: "sourced: version 2.00 of the description is dated August 1992"

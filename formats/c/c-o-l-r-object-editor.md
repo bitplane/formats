@@ -5,7 +5,7 @@ also_known_as: ["COLR Object Editor"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["mur", "pal"]
 mime_types: []
-platforms: ["Atari ST/STE"]
+platforms: ["Atari ST", "Atari STE"]
 developers: ["Rugby Circle"]
 first_released: "1985"
 date_basis: "sourced"

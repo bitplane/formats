@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["jam"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: []
 first_released: "<=1993"
 date_basis: "sourced; the date archive.org gives a game that used it"

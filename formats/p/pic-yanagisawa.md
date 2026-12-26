@@ -5,7 +5,7 @@ also_known_as: ["NEC PC-88 VA PIC", "MSX2 YPIC"]
 kinds: ["raster"]
 extensions: ["pic", "jpc"]
 mime_types: []
-platforms: ["Sharp X68000", "NEC PC-88 VA", "FM Towns", "Macintosh", "MSX2"]
+platforms: ["Sharp X68000", "NEC PC-88 VA", "FM Towns", "Classic Mac OS", "MSX2"]
 developers: ["Akira Yanagisawa"]
 first_released: "~1990"
 date_basis: "sourced"

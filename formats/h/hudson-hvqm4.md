@@ -5,7 +5,7 @@ also_known_as: ["H4M", "HVQM4"]
 kinds: ["video"]
 extensions: ["h4m"]
 mime_types: []
-platforms: ["Nintendo GameCube", "Wii"]
+platforms: ["GameCube", "Wii"]
 developers: ["Hudson Soft"]
 first_released: ""
 date_basis: "no source"

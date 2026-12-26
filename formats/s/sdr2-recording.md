@@ -5,7 +5,7 @@ also_known_as: ["SDR2"]
 kinds: ["video"]
 extensions: ["sdr2"]
 mime_types: []
-platforms: ["security camera recorder"]
+platforms: ["security cameras"]
 developers: []
 first_released: ""
 date_basis: "no source"

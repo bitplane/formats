@@ -5,7 +5,7 @@ also_known_as: ["RWZ"]
 kinds: ["camera raw"]
 extensions: ["rwz"]
 mime_types: []
-platforms: ["Windows", "Mac OS X"]
+platforms: ["Windows", "macOS"]
 developers: []
 first_released: "~2008"
 date_basis: "sourced limit: the copyright year on the maker's home page"

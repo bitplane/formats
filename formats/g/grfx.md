@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["grfx", "grf"]
 mime_types: []
-platforms: ["PC BIOS"]
+platforms: ["PC firmware"]
 developers: ["AMI"]
 first_released: "?1990"
 date_basis: "unsourced estimate"

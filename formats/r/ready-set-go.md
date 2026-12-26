@@ -5,7 +5,7 @@ also_known_as: ["RSG"]
 kinds: ["document, catalogue or container", "raster", "vector"]
 extensions: ["rsg"]
 mime_types: []
-platforms: ["Mac OS"]
+platforms: ["Classic Mac OS"]
 developers: ["Manhattan Graphics", "Letraset", "Diwan"]
 first_released: "1985"
 date_basis: "release of version 1"

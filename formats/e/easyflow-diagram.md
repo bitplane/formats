@@ -5,7 +5,7 @@ also_known_as: ["EFS", "HavenTree EasyFlow", "Interactive EasyFlow"]
 kinds: ["vector"]
 extensions: ["efs"]
 mime_types: []
-platforms: ["DOS", "Windows", "Macintosh"]
+platforms: ["DOS", "Windows", "Classic Mac OS"]
 developers: ["HavenTree Software"]
 first_released: "<=1991"
 date_basis: "sourced limit: version 7.0"

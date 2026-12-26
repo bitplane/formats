@@ -5,7 +5,7 @@ also_known_as: ["DFONT", "Data Fork Suitcase", "resource fork font"]
 kinds: ["document, catalogue or container"]
 extensions: ["dfont", "suit", "sui", "rsrc"]
 mime_types: []
-platforms: ["Mac OS", "macOS"]
+platforms: ["Classic Mac OS", "macOS"]
 developers: ["Apple"]
 first_released: ""
 date_basis: "no source"

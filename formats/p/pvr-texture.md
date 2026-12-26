@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["texture"]
 extensions: ["pvr"]
 mime_types: []
-platforms: ["Sega Dreamcast"]
+platforms: ["Dreamcast"]
 developers: ["Sega"]
 first_released: "1998"
 date_basis: "sourced limit: the year the console came out"

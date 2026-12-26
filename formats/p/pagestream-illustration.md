@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["ilus"]
 mime_types: []
-platforms: ["Amiga, Mac and Windows"]
+platforms: ["Amiga", "Classic Mac OS", "Windows"]
 developers: []
 first_released: "~1995"
 date_basis: "unsourced estimate"

@@ -5,7 +5,7 @@ also_known_as: ["NPS Image Editor Document"]
 kinds: ["raster", "document, catalogue or container"]
 extensions: ["npsd"]
 mime_types: []
-platforms: ["Windows", "macOS", "Linux", "Android", "iOS", "Web browser"]
+platforms: ["Windows", "macOS", "Linux", "Android", "iOS", "Web"]
 developers: ["Lyosha Blinnikov"]
 first_released: ""
 date_basis: "no source"

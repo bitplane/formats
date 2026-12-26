@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["ic1", "ic2", "ic3"]
 mime_types: []
-platforms: ["Atari ST/STE"]
+platforms: ["Atari ST", "Atari STE"]
 developers: []
 first_released: "~1988"
 date_basis: "unsourced estimate"

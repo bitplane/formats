@@ -5,7 +5,7 @@ also_known_as: ["DCDOC"]
 kinds: ["document, catalogue or container"]
 extensions: ["designcraft", "dcdoc"]
 mime_types: ["application/vnd.designcraft+zip"]
-platforms: ["Windows", "macOS", "Linux", "web browser"]
+platforms: ["Windows", "macOS", "Linux", "Web"]
 developers: ["Storytold (ArtCraft)"]
 first_released: "2026"
 date_basis: "sourced"

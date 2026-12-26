@@ -5,7 +5,7 @@ also_known_as: ["Spatially Ordered Gaussians", ".sog", "Streamed SOG", "lod-meta
 kinds: ["3D model or scene"]
 extensions: ["sog", "json", "webp"]
 mime_types: []
-platforms: ["Web browser"]
+platforms: ["Web"]
 developers: ["PlayCanvas"]
 first_released: ""
 date_basis: "no source"

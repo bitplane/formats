@@ -5,7 +5,7 @@ also_known_as: ["SMV"]
 kinds: ["video"]
 extensions: ["smv"]
 mime_types: []
-platforms: ["portable media player"]
+platforms: ["media players"]
 developers: ["SigmaTel"]
 first_released: ""
 date_basis: "no source"

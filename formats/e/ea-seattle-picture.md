@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["pic"]
 mime_types: []
-platforms: ["EA Seattle games"]
+platforms: []
 developers: ["Electronic Arts Seattle"]
 first_released: "~1996"
 date_basis: "unsourced estimate"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["eaSeattlePictureGameData"]
 opened_by: "nothing found"
 status: researched
-needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
+needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering", "platform"]
 ---
 
 # EA Seattle picture (UNCP)

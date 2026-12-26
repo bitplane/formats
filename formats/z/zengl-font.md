@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font", "texture"]
 extensions: ["zfi"]
 mime_types: []
-platforms: ["cross-platform"]
+platforms: ["any"]
 developers: ["Andrey Kemka"]
 first_released: ""
 date_basis: "no source"

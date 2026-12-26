@@ -5,7 +5,7 @@ also_known_as: ["ART IV"]
 kinds: ["document, catalogue or container"]
 extensions: []
 mime_types: []
-platforms: ["Fuji Xerox printers"]
+platforms: ["printers"]
 developers: ["Fuji Xerox"]
 first_released: ""
 date_basis: "no source"

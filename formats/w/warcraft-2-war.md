@@ -5,7 +5,7 @@ also_known_as: ["maindat.war", "Warcraft II tileset"]
 kinds: ["document, catalogue or container", "game graphics, sprite or bitmap font"]
 extensions: ["war"]
 mime_types: []
-platforms: ["MS-DOS", "Windows", "Macintosh"]
+platforms: ["DOS", "Windows", "Classic Mac OS"]
 developers: ["Blizzard Entertainment"]
 first_released: "<=1995"
 date_basis: "sourced limit: the year of the game"

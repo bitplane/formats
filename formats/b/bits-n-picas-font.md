@@ -5,7 +5,7 @@ also_known_as: ["KBITS", "KBITX"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["kbits", "kbitx"]
 mime_types: []
-platforms: ["cross-platform"]
+platforms: ["any"]
 developers: ["Kreative Korp"]
 first_released: "<=2022"
 date_basis: "sourced limit: the reader for the second version"

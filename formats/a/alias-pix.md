@@ -5,7 +5,7 @@ also_known_as: ["Vivid IMG", "Alias Matte"]
 kinds: ["raster"]
 extensions: ["img", "pix", "als"]
 mime_types: []
-platforms: ["SGI IRIX", "Windows"]
+platforms: ["IRIX", "Windows"]
 developers: ["Alias Research"]
 first_released: "~1985"
 date_basis: "unsourced estimate"

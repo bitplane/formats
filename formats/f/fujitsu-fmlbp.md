@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["document, catalogue or container"]
 extensions: []
 mime_types: []
-platforms: ["Fujitsu laser printers in Japan"]
+platforms: ["printers"]
 developers: ["Fujitsu"]
 first_released: "1997"
 date_basis: "sourced limit: the first version of a writer for it"

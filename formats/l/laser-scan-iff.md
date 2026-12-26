@@ -5,7 +5,7 @@ also_known_as: ["Internal Feature Format", "LSLIFF", "IFF text"]
 kinds: ["vector", "scientific or geospatial"]
 extensions: ["iff", "prim"]
 mime_types: []
-platforms: ["VAX/VMS"]
+platforms: ["VMS"]
 developers: ["Laser-Scan"]
 first_released: "~1980"
 date_basis: "sourced: dates in the source code of the library"

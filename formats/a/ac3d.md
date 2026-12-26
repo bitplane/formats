@@ -5,7 +5,7 @@ also_known_as: ["AC3D geometry file", "AC3Db"]
 kinds: ["3D model or scene"]
 extensions: ["ac", "acc", "ac3d"]
 mime_types: []
-platforms: ["Windows", "Linux", "Mac OS X"]
+platforms: ["Windows", "Linux", "macOS"]
 developers: ["Inivis"]
 first_released: ""
 date_basis: ""

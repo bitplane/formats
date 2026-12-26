@@ -5,7 +5,7 @@ also_known_as: ["NMI", "TSZ", "TCZ"]
 kinds: ["raster"]
 extensions: ["tsz", "tcz"]
 mime_types: []
-platforms: ["PC-98"]
+platforms: ["NEC PC-98"]
 developers: ["Ponytail Soft"]
 first_released: "<=1993"
 date_basis: "sourced limit: the year of the game"

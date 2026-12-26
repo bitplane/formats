@@ -5,7 +5,7 @@ also_known_as: ["HMZK"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["hmzk", "ft"]
 mime_types: []
-platforms: ["Mi Band 2"]
+platforms: ["smartwatches"]
 developers: ["Xiaomi"]
 first_released: "2016"
 date_basis: "sourced: the year of the device"

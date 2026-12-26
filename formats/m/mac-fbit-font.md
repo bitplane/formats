@@ -5,7 +5,7 @@ also_known_as: ["Resolvable Font"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: []
 mime_types: []
-platforms: ["Mac OS"]
+platforms: ["Classic Mac OS"]
 developers: ["Apple"]
 first_released: ""
 date_basis: "no source"

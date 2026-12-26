@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["p7"]
 mime_types: []
-platforms: ["Unix/X11"]
+platforms: ["Unix", "X Window System"]
 developers: ["John Bradley"]
 first_released: "1992"
 date_basis: "sourced: example with a date in the source of XV"

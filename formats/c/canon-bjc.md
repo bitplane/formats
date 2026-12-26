@@ -5,7 +5,7 @@ also_known_as: ["Canon raster command mode"]
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: ["Canon Bubble Jet printers"]
+platforms: ["printers"]
 developers: ["Canon"]
 first_released: "<=1996"
 date_basis: "sourced limit: a change note of 28 February 1996 in Ghostscript's driver for these printers"

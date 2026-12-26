@@ -5,7 +5,7 @@ also_known_as: ["WOF"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["wof"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["Hercules"]
 first_released: ""
 date_basis: "no source"

@@ -5,7 +5,7 @@ also_known_as: ["FMV", "MakerVector"]
 kinds: ["vector"]
 extensions: ["fmv"]
 mime_types: []
-platforms: ["Windows", "Mac OS", "Unix"]
+platforms: ["Windows", "Macintosh", "Unix"]
 developers: ["Frame Technology", "Adobe"]
 first_released: ""
 date_basis: "no source"

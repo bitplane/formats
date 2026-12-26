@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["spr"]
 mime_types: []
-platforms: ["The Civil War, DOS"]
+platforms: ["DOS"]
 developers: []
 first_released: "~1995"
 date_basis: "unsourced estimate"

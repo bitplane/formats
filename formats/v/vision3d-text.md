@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["3D model or scene"]
 extensions: ["txt"]
 mime_types: []
-platforms: ["Macintosh"]
+platforms: ["Classic Mac OS"]
 developers: ["Paul Bourke"]
 first_released: "1987"
 date_basis: "sourced: the date of the description, August 1987"

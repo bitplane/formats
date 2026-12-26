@@ -5,7 +5,7 @@ also_known_as: ["Unidraw PostScript", "InterViews idraw drawing"]
 kinds: ["vector", "raster"]
 extensions: ["ps", "eps"]
 mime_types: []
-platforms: ["Unix", "X11"]
+platforms: ["Unix", "X Window System"]
 developers: ["InterViews project, Stanford University", "ivtools"]
 first_released: "<=1993"
 date_basis: "sourced limit: the date of the oldest program that has it"

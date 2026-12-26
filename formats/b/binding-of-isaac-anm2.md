@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["animation"]
 extensions: ["anm2"]
 mime_types: []
-platforms: ["Windows", "Mac OS", "Linux"]
+platforms: ["Windows", "macOS", "Linux"]
 developers: ["Nicalis"]
 first_released: "2014"
 date_basis: "sourced limit: the year of the game"

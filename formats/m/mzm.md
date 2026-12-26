@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["text or character art"]
 extensions: ["mzm"]
 mime_types: []
-platforms: ["MS-DOS", "Windows", "Linux", "macOS"]
+platforms: ["DOS", "Windows", "Linux", "macOS"]
 developers: ["Alexis Janson and the MegaZeux project"]
 first_released: "~1994"
 date_basis: "unsourced estimate"

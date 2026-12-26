@@ -5,7 +5,7 @@ also_known_as: ["GCT0"]
 kinds: ["texture"]
 extensions: ["bin"]
 mime_types: []
-platforms: ["Nintendo Wii"]
+platforms: ["Wii"]
 developers: ["Grasshopper Manufacture"]
 first_released: ""
 date_basis: "no source"

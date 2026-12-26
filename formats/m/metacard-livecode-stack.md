@@ -5,7 +5,7 @@ also_known_as: ["Runtime Revolution stack", "REV"]
 kinds: ["document, catalogue or container", "raster", "vector"]
 extensions: ["mc", "rev", "livecode"]
 mime_types: []
-platforms: ["Unix", "Windows", "Mac OS"]
+platforms: ["Unix", "Windows", "Classic Mac OS"]
 developers: ["MetaCard Corporation", "Runtime Revolution", "LiveCode Ltd."]
 first_released: "1997"
 date_basis: "release year on the ArchiveTeam wiki, for the program"

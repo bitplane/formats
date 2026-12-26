@@ -5,7 +5,7 @@ also_known_as: ["FTX", "FAKK 2 texture"]
 kinds: ["texture"]
 extensions: ["ftx"]
 mime_types: []
-platforms: ["Windows", "Linux", "Mac OS"]
+platforms: ["Windows", "Linux", "Classic Mac OS"]
 developers: ["Ritual Entertainment"]
 first_released: "2000"
 date_basis: "sourced: release of Heavy Metal: F.A.K.K. 2, Wikipedia"

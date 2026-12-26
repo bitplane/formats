@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster", "vector"]
 extensions: []
 mime_types: []
-platforms: ["Mac"]
+platforms: ["Classic Mac OS"]
 developers: ["Beagle Bros"]
 first_released: "1992"
 date_basis: "sourced"

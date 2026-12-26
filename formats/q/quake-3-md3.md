@@ -5,7 +5,7 @@ also_known_as: ["IDP3", "MD3 model", "id Tech 3 model"]
 kinds: ["3D model or scene", "animation"]
 extensions: ["md3"]
 mime_types: []
-platforms: ["Windows", "Linux", "Mac OS"]
+platforms: ["Windows", "Linux", "Classic Mac OS"]
 developers: ["id Software"]
 first_released: "<=1999"
 date_basis: "sourced limit: the year of Quake III Arena"

@@ -5,7 +5,7 @@ also_known_as: ["SlideCraft presentation"]
 kinds: ["document, catalogue or container"]
 extensions: ["deckcraft", "slidecraft"]
 mime_types: ["application/vnd.storyteller.deckcraft+zip", "application/vnd.storyteller.slidecraft+zip"]
-platforms: ["Windows", "macOS", "Linux", "FreeBSD", "web browser"]
+platforms: ["Windows", "macOS", "Linux", "FreeBSD", "Web"]
 developers: ["Storytold (ArtCraft)"]
 first_released: "2026"
 date_basis: "sourced"

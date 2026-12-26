@@ -5,7 +5,7 @@ also_known_as: ["ZX Graphics Script"]
 kinds: ["vector"]
 extensions: ["zgs", "zgt", "zgp"]
 mime_types: []
-platforms: ["ZX Spectrum", "web browser"]
+platforms: ["ZX Spectrum", "Web"]
 developers: ["Bedazzle"]
 first_released: "2026"
 date_basis: "sourced: the [first version of the editor](https://github.com/Bedazzle/SpectraLab/blob/12f1e017d8d941bcce4652d90f09a60ed0d9dde6/CHANGELOG.md) was put in its repository on 2026-05-06"

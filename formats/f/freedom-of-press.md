@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster", "vector"]
 extensions: ["001", "fop"]
 mime_types: []
-platforms: ["Macintosh"]
+platforms: ["Classic Mac OS"]
 developers: ["Custom Applications"]
 first_released: "<=1988"
 date_basis: "sourced"

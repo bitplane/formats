@@ -5,7 +5,7 @@ also_known_as: ["SLS"]
 kinds: ["game graphics, sprite or bitmap font", "animation"]
 extensions: ["sls"]
 mime_types: ["application/json"]
-platforms: ["web browser"]
+platforms: ["Web"]
 developers: ["Bedazzle"]
 first_released: "2026"
 date_basis: "sourced: the [repository](https://github.com/Bedazzle/SpectraLab) began in January 2026"

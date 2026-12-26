@@ -5,7 +5,7 @@ also_known_as: ["Canon Advanced Printing Technology", "Hi-SCoA", "SCoA"]
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: ["Canon LBP printers"]
+platforms: ["printers"]
 developers: ["Canon"]
 first_released: ""
 date_basis: "no source"

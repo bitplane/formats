@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["pi1", "pi2", "pi3", "suh", "pc1", "pc2", "pc3"]
 mime_types: []
-platforms: ["Atari ST/STE"]
+platforms: ["Atari ST", "Atari STE"]
 developers: ["Tom Hudson"]
 first_released: "1985"
 date_basis: "sourced"

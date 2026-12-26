@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["document, catalogue or container"]
 extensions: []
 mime_types: []
-platforms: ["label and receipt printers"]
+platforms: ["printers"]
 developers: ["Comtec", "Zebra"]
 first_released: "<=2011"
 date_basis: "sourced limit: the manual that was read is of April 2011"

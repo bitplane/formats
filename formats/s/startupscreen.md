@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["scrn"]
 mime_types: []
-platforms: ["Macintosh"]
+platforms: ["Classic Mac OS"]
 developers: ["Apple"]
 first_released: "~1985"
 date_basis: "unsourced estimate; the only source found has not been read"

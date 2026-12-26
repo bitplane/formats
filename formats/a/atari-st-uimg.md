@@ -5,7 +5,7 @@ also_known_as: ["UIMG"]
 kinds: ["raster"]
 extensions: ["bp1", "bp2", "bp4", "bp6", "bp8", "c01", "c16", "c24", "c02", "c04", "c06", "c08", "c32"]
 mime_types: []
-platforms: ["Atari ST, Falcon"]
+platforms: ["Atari ST", "Atari Falcon"]
 developers: ["mikrosk"]
 first_released: ">=2022"
 date_basis: "sourced limit: the year of the first version of the program"

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["tile"]
 mime_types: []
-platforms: ["Silicon Graphics (IRIX)", "Windows"]
+platforms: ["IRIX", "Windows"]
 developers: ["Full Color Computing", "Alias Research"]
 first_released: "?1993"
 date_basis: "unsourced estimate"

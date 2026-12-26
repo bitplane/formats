@@ -5,7 +5,7 @@ also_known_as: ["SmartGDI", "SMART"]
 kinds: ["raster"]
 extensions: ["prn"]
 mime_types: []
-platforms: ["Samsung laser printers"]
+platforms: ["printers"]
 developers: ["Samsung"]
 first_released: ""
 date_basis: "no source"

@@ -5,7 +5,7 @@ also_known_as: ["PACo", "CoSA PACo"]
 kinds: ["animation"]
 extensions: ["paco"]
 mime_types: []
-platforms: ["Mac OS", "Windows"]
+platforms: ["Classic Mac OS", "Windows"]
 developers: []
 first_released: "<=1993"
 date_basis: "sourced limit: the year of Iron Helix and Hell Cab"

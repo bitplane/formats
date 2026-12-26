@@ -5,7 +5,7 @@ also_known_as: ["Code-V", "Magnum Code V", "IGP/VGL"]
 kinds: ["document, catalogue or container"]
 extensions: []
 mime_types: []
-platforms: ["QMS Magnum", "Printronix", "TSC label printers"]
+platforms: ["printers"]
 developers: ["QMS"]
 first_released: ""
 date_basis: "no source"
@@ -85,7 +85,7 @@ Bitmaps stay in memory until the printer is turned off.
 
 ## Open questions and notes
 
-None recorded yet.
+- Made for: QMS Magnum
 
 ## Sources
 

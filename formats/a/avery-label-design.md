@@ -5,7 +5,7 @@ also_known_as: ["LPD", "ZDP", "ZDL"]
 kinds: ["document, catalogue or container"]
 extensions: ["lpd", "lvd", "zdp", "zdl", "avery", "cmdx"]
 mime_types: []
-platforms: ["DOS", "Windows", "Mac OS"]
+platforms: ["DOS", "Windows", "Classic Mac OS"]
 developers: ["Avery Dennison"]
 first_released: "<=1991"
 date_basis: "sourced limit: a review of Label Pro of May 1991"

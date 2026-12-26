@@ -5,7 +5,7 @@ also_known_as: ["vgaspecX.dat"]
 kinds: ["game graphics, sprite or bitmap font", "raster"]
 extensions: ["dat"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["DMA Design"]
 first_released: "<=1991"
 date_basis: "sourced limit: the year of the game"

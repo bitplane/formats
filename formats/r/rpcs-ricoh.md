@@ -5,7 +5,7 @@ also_known_as: ["Refined Printing Command Stream"]
 kinds: ["document, catalogue or container"]
 extensions: []
 mime_types: []
-platforms: ["Ricoh printers and copiers", "Windows"]
+platforms: ["printers", "Windows"]
 developers: ["Ricoh"]
 first_released: ""
 date_basis: "no source"

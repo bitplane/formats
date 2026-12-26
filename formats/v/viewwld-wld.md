@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["3D model or scene", "vector"]
 extensions: ["wld"]
 mime_types: []
-platforms: ["SunOS (SunTools)"]
+platforms: ["SunOS"]
 developers: []
 first_released: "<=1991"
 date_basis: "sourced limit: the [manual of snap3dv](https://github.com/teuben/nemo/blob/ff3d3ef9b81cb51e97f32c014d780646b961bad9/man/man1/snap3dv.1) dates its support for the format to 11 October 1991"

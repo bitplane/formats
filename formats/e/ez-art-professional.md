@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["eza"]
 mime_types: []
-platforms: ["Atari ST/STE"]
+platforms: ["Atari ST", "Atari STE"]
 developers: ["Richard Stockdale", "Floppyshop"]
 first_released: "1994"
 date_basis: "sourced"

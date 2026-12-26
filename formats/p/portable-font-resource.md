@@ -5,7 +5,7 @@ also_known_as: ["TrueDoc font"]
 kinds: ["vector", "game graphics, sprite or bitmap font"]
 extensions: ["pfr"]
 mime_types: []
-platforms: ["cross-platform"]
+platforms: ["any"]
 developers: ["Bitstream"]
 first_released: "<=2002"
 date_basis: "sourced limit: version 1.2 of the specification is from December 2002"
