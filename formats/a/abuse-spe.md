@@ -2,7 +2,7 @@
 id: abuse-spe
 name: "Abuse SPEC file"
 also_known_as: ["SPEC format", "SPE"]
-kinds: ["raster", "game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["raster", "game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["spe", "lvl"]
 mime_types: []
 platforms: ["MS-DOS", "Linux"]

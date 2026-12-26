@@ -2,7 +2,7 @@
 id: southpeak-mco
 name: "SouthPeak Interactive puzzle library (MCO)"
 also_known_as: []
-kinds: ["game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["mco"]
 mime_types: []
 platforms: []

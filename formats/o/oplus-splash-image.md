@@ -2,7 +2,7 @@
 id: oplus-splash-image
 name: "OPlus splash image"
 also_known_as: ["OPPO splash image", "OnePlus splash image", "Realme splash image"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["img"]
 mime_types: []
 platforms: ["Android"]

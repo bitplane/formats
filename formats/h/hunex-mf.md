@@ -2,7 +2,7 @@
 id: hunex-mf
 name: "huneX MF"
 also_known_as: ["MF", "IMG"]
-kinds: ["game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["img"]
 mime_types: []
 platforms: ["PlayStation 2"]

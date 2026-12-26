@@ -2,7 +2,7 @@
 id: omniform
 name: "OmniForm"
 also_known_as: []
-kinds: ["raster and vector"]
+kinds: ["raster", "vector"]
 extensions: ["ofm"]
 mime_types: []
 platforms: ["Windows"]

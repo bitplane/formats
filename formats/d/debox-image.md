@@ -2,7 +2,7 @@
 id: debox-image
 name: "debox.library image"
 also_known_as: ["DeBox"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["Amiga", "CDTV", "Amiga CD32"]

@@ -2,7 +2,7 @@
 id: fluxbox-style
 name: "Fluxbox style"
 also_known_as: ["Fluxbox theme"]
-kinds: ["catalogue or container"]
+kinds: ["document, catalogue or container"]
 extensions: ["cfg"]
 mime_types: []
 platforms: ["Linux", "Unix"]

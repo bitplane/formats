@@ -2,7 +2,7 @@
 id: kjofol-skin
 name: "K-Jöfol skin"
 also_known_as: ["KJ skin"]
-kinds: ["catalogue or container", "raster"]
+kinds: ["document, catalogue or container", "raster"]
 extensions: ["kjofol", "rc", "dck", "wsh", "zip"]
 mime_types: []
 platforms: ["Windows", "Linux"]

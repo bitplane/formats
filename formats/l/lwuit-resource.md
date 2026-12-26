@@ -2,7 +2,7 @@
 id: lwuit-resource
 name: "LWUIT resource file"
 also_known_as: ["Lightweight UI Toolkit resource", "Codename One resource", "RES"]
-kinds: ["catalogue or container", "raster", "animation"]
+kinds: ["document, catalogue or container", "raster", "animation"]
 extensions: ["res"]
 mime_types: []
 platforms: ["Java ME", "Java"]

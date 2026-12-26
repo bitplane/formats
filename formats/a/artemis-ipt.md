@@ -2,7 +2,7 @@
 id: artemis-ipt
 name: "Artemis IPT"
 also_known_as: []
-kinds: ["raster", "document"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["ipt"]
 mime_types: []
 platforms: ["Windows"]

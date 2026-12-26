@@ -2,7 +2,7 @@
 id: phoxo-oxo
 name: "PhoXo picture (oXo)"
 also_known_as: ["oXo"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: ["oxo"]
 mime_types: ["image/phoxo"]
 platforms: ["Windows"]

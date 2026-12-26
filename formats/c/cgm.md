@@ -2,7 +2,7 @@
 id: cgm
 name: "CGM"
 also_known_as: ["Computer Graphics Metafile", "ISO 8632", "WebCGM"]
-kinds: ["raster and vector"]
+kinds: ["raster", "vector"]
 extensions: ["cgm"]
 mime_types: ["image/cgm"]
 platforms: []

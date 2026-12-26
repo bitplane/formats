@@ -2,7 +2,7 @@
 id: zx-spectrum-szx
 name: "ZX Spectrum snapshot (SZX)"
 also_known_as: ["zx-state", ".szx snapshot"]
-kinds: ["catalogue or container"]
+kinds: ["document, catalogue or container"]
 extensions: ["szx"]
 mime_types: []
 platforms: ["ZX Spectrum"]

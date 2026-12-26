@@ -2,7 +2,7 @@
 id: modern-bitmap-mbm
 name: "Modern BitMap (MBM)"
 also_known_as: ["MyBitmap", "4Neurons MBM"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: ["mbm"]
 mime_types: []
 platforms: ["Windows"]

@@ -2,7 +2,7 @@
 id: affinity
 name: "Affinity documents"
 also_known_as: ["Affinity Designer", "Affinity Photo", "Affinity Publisher"]
-kinds: ["raster and vector"]
+kinds: ["raster", "vector"]
 extensions: ["af", "afdesign", "afphoto", "afpub", "aftemplate"]
 mime_types: []
 platforms: ["macOS", "Windows", "iPadOS"]

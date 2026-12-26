@@ -2,7 +2,7 @@
 id: aston-theme
 name: "Aston theme"
 also_known_as: ["ATZ", "compiled Aston theme"]
-kinds: ["catalogue or container"]
+kinds: ["document, catalogue or container"]
 extensions: ["atz"]
 mime_types: []
 platforms: ["Windows"]

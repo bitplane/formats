@@ -2,7 +2,7 @@
 id: opl-raster-object
 name: "OPL Raster Object (magicolor 2480 MF)"
 also_known_as: ["OPL"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["Konica Minolta magicolor 2480 MF printer"]

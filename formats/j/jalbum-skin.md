@@ -2,7 +2,7 @@
 id: jalbum-skin
 name: "jAlbum skin"
 also_known_as: ["jalbum project settings"]
-kinds: ["catalogue or container", "raster"]
+kinds: ["document, catalogue or container", "raster"]
 extensions: ["jaskin", "jap"]
 mime_types: []
 platforms: []

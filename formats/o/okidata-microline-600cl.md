@@ -2,7 +2,7 @@
 id: okidata-microline-600cl
 name: "Okidata Microline 600CL printer raster"
 also_known_as: ["Microline 620CL", "IPL mode"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["Okidata Microline 600CL and 620CL printers"]

@@ -2,7 +2,7 @@
 id: ninja-gaiden-dds-archive
 name: "Ninja Gaiden DDS archive"
 also_known_as: []
-kinds: ["texture", "catalogue or container"]
+kinds: ["texture", "document, catalogue or container"]
 extensions: []
 mime_types: []
 platforms: ["Windows"]

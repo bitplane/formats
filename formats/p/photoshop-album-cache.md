@@ -2,7 +2,7 @@
 id: photoshop-album-cache
 name: "Adobe Photoshop Album thumbnail cache"
 also_known_as: ["tn.4.cache"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["cache"]
 mime_types: []
 platforms: ["Windows"]

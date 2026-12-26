@@ -2,7 +2,7 @@
 id: all-dogs-go-to-heaven-db
 name: "All Dogs Go To Heaven graphics archive (DB0 to DB6)"
 also_known_as: []
-kinds: ["raster", "game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["raster", "game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["db0", "db1", "db2", "db3", "db4", "db5", "db6"]
 mime_types: []
 platforms: ["DOS"]

@@ -2,7 +2,7 @@
 id: laserdrw-lyz
 name: "LaserDRW"
 also_known_as: ["LaserDraw", "Lihuiyu"]
-kinds: ["vector", "raster image"]
+kinds: ["vector", "raster"]
 extensions: ["lyz"]
 mime_types: []
 platforms: ["Windows"]

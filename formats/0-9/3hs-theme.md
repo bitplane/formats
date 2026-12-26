@@ -2,7 +2,7 @@
 id: 3hs-theme
 name: "3hs Theme (HSTX)"
 also_known_as: ["3hs Theme Extensible", "HSTX"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["hstx"]
 mime_types: []
 platforms: ["Nintendo 3DS"]

@@ -2,7 +2,7 @@
 id: frontpage-theme
 name: "Microsoft FrontPage Theme Pack"
 also_known_as: ["ELM", "MS-Theme"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["elm"]
 mime_types: []
 platforms: ["Windows"]

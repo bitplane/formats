@@ -2,7 +2,7 @@
 id: shadow-of-rome-oim
 name: "Shadow of Rome OIM3 pictures"
 also_known_as: []
-kinds: ["raster", "texture", "catalogue or container"]
+kinds: ["raster", "texture", "document, catalogue or container"]
 extensions: ["oim"]
 mime_types: []
 platforms: ["PlayStation 2"]

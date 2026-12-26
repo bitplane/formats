@@ -2,7 +2,7 @@
 id: might-and-magic-2-graphics
 name: "Might and Magic II pictures (.16, .4)"
 also_known_as: []
-kinds: ["raster", "game graphics, sprite or bitmap font", "animation", "catalogue or container"]
+kinds: ["raster", "game graphics, sprite or bitmap font", "animation", "document, catalogue or container"]
 extensions: ["16", "4"]
 mime_types: []
 platforms: ["MS-DOS"]

@@ -2,7 +2,7 @@
 id: lego-super-mario-bin
 name: "LEGO Super Mario BIN pictures"
 also_known_as: []
-kinds: ["game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["bin"]
 mime_types: []
 platforms: ["Android", "iOS"]

@@ -2,7 +2,7 @@
 id: altdesk-skin
 name: "AltDesk skin"
 also_known_as: ["ASZ"]
-kinds: ["catalogue or container"]
+kinds: ["document, catalogue or container"]
 extensions: ["asz", "ini"]
 mime_types: []
 platforms: ["Windows"]

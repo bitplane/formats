@@ -2,7 +2,7 @@
 id: os-9-coco-image
 name: "OS-9 image (Color Computer 3)"
 also_known_as: []
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["TRS-80 Color Computer"]

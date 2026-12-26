@@ -2,7 +2,7 @@
 id: insta360-insp
 name: "Insta360 INSP photo"
 also_known_as: ["Insta360 Panoramic image bitmap"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: ["insp"]
 mime_types: []
 platforms: ["Insta360 cameras"]

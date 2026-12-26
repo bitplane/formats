@@ -2,7 +2,7 @@
 id: plasma-style
 name: "Plasma style"
 also_known_as: ["Plasma theme", "desktop theme"]
-kinds: ["catalogue or container", "vector"]
+kinds: ["document, catalogue or container", "vector"]
 extensions: []
 mime_types: []
 platforms: ["Linux", "Unix"]

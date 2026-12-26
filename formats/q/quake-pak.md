@@ -2,7 +2,7 @@
 id: quake-pak
 name: "Quake PAK"
 also_known_as: ["Quake pack file", "id PAK"]
-kinds: ["catalogue or container"]
+kinds: ["document, catalogue or container"]
 extensions: ["pak"]
 mime_types: []
 platforms: ["MS-DOS", "Windows"]

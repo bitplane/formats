@@ -2,7 +2,7 @@
 id: playstation-3-theme
 name: "PlayStation 3 theme (P3T)"
 also_known_as: ["P3T", "P3TF"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["p3t"]
 mime_types: []
 platforms: ["PlayStation 3"]

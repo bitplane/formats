@@ -2,7 +2,7 @@
 id: hunex-hep
 name: "huneX HEP"
 also_known_as: ["HFU2"]
-kinds: ["game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: []
 mime_types: []
 platforms: ["PlayStation 2"]

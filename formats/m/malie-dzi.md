@@ -2,7 +2,7 @@
 id: malie-dzi
 name: "Malie DZI picture list"
 also_known_as: []
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["dzi"]
 mime_types: []
 platforms: ["Windows"]

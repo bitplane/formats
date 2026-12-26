@@ -2,7 +2,7 @@
 id: 7th-level-bin
 name: "BIN graphics and films (7th Level)"
 also_known_as: ["7L", "7LB", "7lev_bin", "7lev_movie", "mov_toc", "mov_data"]
-kinds: ["game graphics, sprite or bitmap font", "animation", "catalogue or container"]
+kinds: ["game graphics, sprite or bitmap font", "animation", "document, catalogue or container"]
 extensions: ["bin"]
 mime_types: []
 platforms: []

@@ -2,7 +2,7 @@
 id: tektronix-4695
 name: "Tektronix 4695 and 4696 printer raster"
 also_known_as: []
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["Tektronix 4695 and 4696 printers"]

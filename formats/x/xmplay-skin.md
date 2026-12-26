@@ -2,7 +2,7 @@
 id: xmplay-skin
 name: "XMPlay skin"
 also_known_as: []
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["xmpskin"]
 mime_types: []
 platforms: ["Windows"]

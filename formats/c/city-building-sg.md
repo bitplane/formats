@@ -2,7 +2,7 @@
 id: city-building-sg
 name: "City-building games graphics (SG2, SG3 and 555)"
 also_known_as: ["SG2", "SG3", "555"]
-kinds: ["game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["sg2", "sg3", "555"]
 mime_types: []
 platforms: ["Windows", "Macintosh"]

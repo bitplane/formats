@@ -2,7 +2,7 @@
 id: dino-crisis-2-dat
 name: "Dino Crisis 2 DAT and DBS graphics"
 also_known_as: ["DAT", "DBS", "ITEM.DAT", "MAP.DAT", "FILE.DAT"]
-kinds: ["raster", "game graphics, sprite or bitmap font", "texture", "catalogue or container"]
+kinds: ["raster", "game graphics, sprite or bitmap font", "texture", "document, catalogue or container"]
 extensions: ["dat", "dbs", "tex"]
 mime_types: []
 platforms: ["Windows"]

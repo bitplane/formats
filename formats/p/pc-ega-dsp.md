@@ -2,7 +2,7 @@
 id: pc-ega-dsp
 name: "PC EGA screen (.dsp)"
 also_known_as: []
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: ["dsp"]
 mime_types: []
 platforms: ["MS-DOS"]

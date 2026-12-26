@@ -2,7 +2,7 @@
 id: rainmeter-skin
 name: "Rainmeter skin package"
 also_known_as: ["rmskin"]
-kinds: ["catalogue or container", "raster"]
+kinds: ["document, catalogue or container", "raster"]
 extensions: ["rmskin"]
 mime_types: []
 platforms: ["Windows"]

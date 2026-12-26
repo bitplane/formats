@@ -2,7 +2,7 @@
 id: ipod-photo-database
 name: "iPod Photo Database"
 also_known_as: ["PhotosDB", "ArtworkDB", "Photo Database"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["iPod"]

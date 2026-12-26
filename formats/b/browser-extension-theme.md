@@ -2,7 +2,7 @@
 id: browser-extension-theme
 name: "Browser theme (extension)"
 also_known_as: []
-kinds: ["catalogue or container"]
+kinds: ["document, catalogue or container"]
 extensions: ["xpi", "crx"]
 mime_types: []
 platforms: []

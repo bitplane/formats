@@ -2,7 +2,7 @@
 id: mustangpeak-thumbnail-album
 name: "Mustangpeak thumbnail album"
 also_known_as: ["UltraExplorer thumbnails", "Thumbnails.album"]
-kinds: ["catalogue or container", "raster"]
+kinds: ["document, catalogue or container", "raster"]
 extensions: ["album"]
 mime_types: []
 platforms: ["Windows"]

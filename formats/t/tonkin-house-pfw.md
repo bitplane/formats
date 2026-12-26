@@ -2,7 +2,7 @@
 id: tonkin-house-pfw
 name: "Tonkin House PFW character picture"
 also_known_as: ["PFW", "PFW3"]
-kinds: ["game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["pfw"]
 mime_types: []
 platforms: ["PlayStation 2"]

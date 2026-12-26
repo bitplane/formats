@@ -2,7 +2,7 @@
 id: saga2-engine-graphics
 name: "SAGA2 engine graphics"
 also_known_as: ["SAGA2 sprite set", "HRES resource file"]
-kinds: ["raster", "game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["raster", "game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["hrs"]
 mime_types: []
 platforms: ["MS-DOS", "Windows"]

@@ -2,7 +2,7 @@
 id: setosa-rsrc
 name: "Setosa graphics (RSRC) for the Nintendo DS"
 also_known_as: []
-kinds: ["game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: []
 mime_types: []
 platforms: ["Nintendo DS"]

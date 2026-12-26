@@ -2,7 +2,7 @@
 id: nintendo-3ds-home-menu-theme
 name: "Nintendo 3DS HOME Menu theme"
 also_known_as: ["body_LZ.bin"]
-kinds: ["texture", "catalogue or container"]
+kinds: ["texture", "document, catalogue or container"]
 extensions: ["bin"]
 mime_types: []
 platforms: ["Nintendo 3DS"]

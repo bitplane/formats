@@ -2,7 +2,7 @@
 id: practical-automation-atx
 name: "Practical Automation ATX and ITK printer raster"
 also_known_as: ["ATX-23", "ATX-24", "ATX-38", "ITK-24i", "ITK-38"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["Practical Automation ticket and label printers"]

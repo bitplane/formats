@@ -2,7 +2,7 @@
 id: pixelmator-pro
 name: "Pixelmator Pro document"
 also_known_as: ["PXD"]
-kinds: ["raster and vector"]
+kinds: ["raster", "vector"]
 extensions: ["pxd"]
 mime_types: []
 platforms: ["macOS"]

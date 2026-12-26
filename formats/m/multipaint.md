@@ -2,7 +2,7 @@
 id: multipaint
 name: "Multipaint page"
 also_known_as: ["Multipaint BIN"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: ["bin"]
 mime_types: []
 platforms: ["Windows", "Linux", "Mac OS X"]

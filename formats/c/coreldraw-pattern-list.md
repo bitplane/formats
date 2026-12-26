@@ -2,7 +2,7 @@
 id: coreldraw-pattern-list
 name: "CorelDRAW two-colour patterns (BPT)"
 also_known_as: ["BPT"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["bpt"]
 mime_types: []
 platforms: ["Windows"]

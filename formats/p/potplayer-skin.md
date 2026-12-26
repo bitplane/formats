@@ -2,7 +2,7 @@
 id: potplayer-skin
 name: "PotPlayer Skin"
 also_known_as: ["dsf"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["dsf"]
 mime_types: []
 platforms: ["Windows"]

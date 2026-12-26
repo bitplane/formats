@@ -2,7 +2,7 @@
 id: calcomp-raster-format
 name: "CalComp raster format (CCRF)"
 also_known_as: ["CCRF", "Calcomp CRF"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: ["crf"]
 mime_types: []
 platforms: []

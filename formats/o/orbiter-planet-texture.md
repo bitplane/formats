@@ -2,7 +2,7 @@
 id: orbiter-planet-texture
 name: "Orbiter planet texture"
 also_known_as: ["TEX", "Orbiter tree archive"]
-kinds: ["texture", "catalogue or container"]
+kinds: ["texture", "document, catalogue or container"]
 extensions: ["tex", "tree", "bin"]
 mime_types: []
 platforms: ["Windows"]

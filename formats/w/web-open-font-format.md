@@ -2,7 +2,7 @@
 id: web-open-font-format
 name: "Web Open Font Format (WOFF)"
 also_known_as: ["WOFF", "WOFF 1.0"]
-kinds: ["vector", "catalogue or container"]
+kinds: ["vector", "document, catalogue or container"]
 extensions: ["woff"]
 mime_types: []
 platforms: ["any"]

@@ -2,7 +2,7 @@
 id: opera-skin
 name: "Opera Skin"
 also_known_as: ["Opera browser skin"]
-kinds: ["raster", "icon or cursor", "catalogue or container"]
+kinds: ["raster", "icon or cursor", "document, catalogue or container"]
 extensions: ["zip"]
 mime_types: []
 platforms: ["Windows", "Linux", "macOS"]

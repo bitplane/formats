@@ -2,7 +2,7 @@
 id: rockbox-theme
 name: "Rockbox theme"
 also_known_as: ["Rockbox WPS", "While Playing Screen", "Rockbox skin"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["zip", "wps", "sbs", "fms", "cfg"]
 mime_types: []
 platforms: ["Rockbox"]

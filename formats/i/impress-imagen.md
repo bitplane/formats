@@ -2,7 +2,7 @@
 id: impress-imagen
 name: "imPRESS (Imagen printer language)"
 also_known_as: ["Imagen printer data"]
-kinds: ["raster and vector"]
+kinds: ["raster", "vector"]
 extensions: ["imp"]
 mime_types: []
 platforms: ["Imagen laser printers"]

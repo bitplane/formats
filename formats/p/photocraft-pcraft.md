@@ -2,7 +2,7 @@
 id: photocraft-pcraft
 name: "PhotoCraft project"
 also_known_as: []
-kinds: ["raster and vector"]
+kinds: ["raster", "vector"]
 extensions: ["pcraft"]
 mime_types: []
 platforms: ["Windows", "macOS", "Linux", "web browser"]

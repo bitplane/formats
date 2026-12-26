@@ -2,7 +2,7 @@
 id: eet-archive
 name: "Eet archive"
 also_known_as: ["EET"]
-kinds: ["catalogue or container", "raster"]
+kinds: ["document, catalogue or container", "raster"]
 extensions: ["eet", "edj"]
 mime_types: []
 platforms: ["Linux", "Unix", "Windows", "macOS"]

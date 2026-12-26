@@ -2,7 +2,7 @@
 id: rad-cad-drawing
 name: "Rad CAD drawing"
 also_known_as: []
-kinds: ["vector", "3d"]
+kinds: ["vector", "3D model or scene"]
 extensions: ["cad"]
 mime_types: []
 platforms: ["DOS"]

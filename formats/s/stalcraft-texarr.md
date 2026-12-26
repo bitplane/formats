@@ -2,7 +2,7 @@
 id: stalcraft-texarr
 name: "STALCRAFT texture array"
 also_known_as: ["TEXARR"]
-kinds: ["texture", "catalogue or container"]
+kinds: ["texture", "document, catalogue or container"]
 extensions: ["texarr"]
 mime_types: []
 platforms: ["Windows"]

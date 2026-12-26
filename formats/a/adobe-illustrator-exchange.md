@@ -2,7 +2,7 @@
 id: adobe-illustrator-exchange
 name: "Adobe Illustrator Exchange"
 also_known_as: ["AIX"]
-kinds: ["raster and vector"]
+kinds: ["raster", "vector"]
 extensions: ["aix"]
 mime_types: []
 platforms: ["Windows"]

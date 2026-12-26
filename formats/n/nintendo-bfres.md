@@ -2,7 +2,7 @@
 id: nintendo-bfres
 name: "BFRES textures (FTEX)"
 also_known_as: ["FRES", "FTEX"]
-kinds: ["texture", "3D model or scene", "catalogue or container"]
+kinds: ["texture", "3D model or scene", "document, catalogue or container"]
 extensions: ["bfres"]
 mime_types: []
 platforms: ["Wii U", "Nintendo Switch"]

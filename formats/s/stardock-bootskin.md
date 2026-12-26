@@ -2,7 +2,7 @@
 id: stardock-bootskin
 name: "Stardock BootSkin"
 also_known_as: ["BootSkin theme", "XP boot screen"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["bootskin"]
 mime_types: []
 platforms: ["Windows"]

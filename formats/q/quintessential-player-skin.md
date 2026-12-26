@@ -2,7 +2,7 @@
 id: quintessential-player-skin
 name: "Quintessential Player skin"
 also_known_as: ["QCD skin", "QMP skin", "Quintessential Media Player skin"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["qsk", "qsf"]
 mime_types: []
 platforms: ["Windows"]

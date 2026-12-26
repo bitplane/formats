@@ -2,7 +2,7 @@
 id: specialist-screen
 name: "Specialist screen"
 also_known_as: ["Specialist MX screen"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: ["sps"]
 mime_types: []
 platforms: ["Specialist"]

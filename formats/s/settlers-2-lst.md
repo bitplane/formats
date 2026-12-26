@@ -2,7 +2,7 @@
 id: settlers-2-lst
 name: "The Settlers II LST archive"
 also_known_as: []
-kinds: ["raster", "game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["raster", "game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["lst"]
 mime_types: []
 platforms: ["MS-DOS", "Macintosh"]

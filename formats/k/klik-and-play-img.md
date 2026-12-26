@@ -2,7 +2,7 @@
 id: klik-and-play-img
 name: "Klik & Play picture bank"
 also_known_as: ["Klik & Play IMG", "KNP image file"]
-kinds: ["raster", "game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["raster", "game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["img"]
 mime_types: []
 platforms: ["Windows"]

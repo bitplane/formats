@@ -2,7 +2,7 @@
 id: yam-theme
 name: "YAM theme"
 also_known_as: []
-kinds: ["icon or cursor", "catalogue or container"]
+kinds: ["icon or cursor", "document, catalogue or container"]
 extensions: ["theme"]
 mime_types: []
 platforms: ["Amiga", "MorphOS"]

@@ -2,7 +2,7 @@
 id: engauge-digitizer-document
 name: "Engauge Digitizer document"
 also_known_as: ["DIG"]
-kinds: ["raster and vector", "document, catalogue or container"]
+kinds: ["raster", "vector", "document, catalogue or container"]
 extensions: ["dig"]
 mime_types: []
 platforms: ["Linux", "Windows", "macOS"]

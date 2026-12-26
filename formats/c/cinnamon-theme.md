@@ -2,7 +2,7 @@
 id: cinnamon-theme
 name: "Cinnamon theme"
 also_known_as: ["Cinnamon spice theme"]
-kinds: ["vector", "raster", "catalogue or container"]
+kinds: ["vector", "raster", "document, catalogue or container"]
 extensions: ["zip"]
 mime_types: []
 platforms: ["Linux"]

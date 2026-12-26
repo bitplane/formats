@@ -2,7 +2,7 @@
 id: mediatek-logo-bin
 name: "MediaTek logo.bin"
 also_known_as: ["MTK logo partition"]
-kinds: ["catalogue or container", "raster"]
+kinds: ["document, catalogue or container", "raster"]
 extensions: ["bin"]
 mime_types: []
 platforms: ["Android"]

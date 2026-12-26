@@ -2,7 +2,7 @@
 id: kodi-xbt
 name: "Kodi texture bundle (XBT)"
 also_known_as: ["XBMC texture bundle", "XBTF"]
-kinds: ["texture", "catalogue or container"]
+kinds: ["texture", "document, catalogue or container"]
 extensions: ["xbt"]
 mime_types: []
 platforms: ["Kodi"]

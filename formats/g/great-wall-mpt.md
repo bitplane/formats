@@ -2,7 +2,7 @@
 id: great-wall-mpt
 name: "Building the Great Wall of China MPT and JPT pictures"
 also_known_as: ["MPT", "JPT"]
-kinds: ["raster", "game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["raster", "game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["mpt", "jpt"]
 mime_types: []
 platforms: ["Windows"]

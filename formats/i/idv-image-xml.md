@@ -2,7 +2,7 @@
 id: idv-image-xml
 name: "IDV image XML (XIMG)"
 also_known_as: ["XIMG"]
-kinds: ["scientific or geospatial", "catalogue or container"]
+kinds: ["scientific or geospatial", "document, catalogue or container"]
 extensions: ["ximg"]
 mime_types: []
 platforms: ["Java"]

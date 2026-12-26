@@ -2,7 +2,7 @@
 id: fluke-is2
 name: "Fluke IS2 thermal image"
 also_known_as: []
-kinds: ["raster", "scientific or geospatial", "catalogue or container"]
+kinds: ["raster", "scientific or geospatial", "document, catalogue or container"]
 extensions: ["is2"]
 mime_types: []
 platforms: []

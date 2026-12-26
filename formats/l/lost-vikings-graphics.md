@@ -2,7 +2,7 @@
 id: lost-vikings-graphics
 name: "The Lost Vikings and Blackthorne graphics"
 also_known_as: ["DATA.DAT (The Lost Vikings)", "Blackthorne graphics"]
-kinds: ["raster", "game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["raster", "game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["dat"]
 mime_types: []
 platforms: ["DOS"]

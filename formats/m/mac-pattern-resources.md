@@ -2,7 +2,7 @@
 id: mac-pattern-resources
 name: "Macintosh pattern resources"
 also_known_as: ["PAT", "PAT#", "ppat", "ppt#"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: ["rsrc"]
 mime_types: []
 platforms: ["Classic Mac OS"]

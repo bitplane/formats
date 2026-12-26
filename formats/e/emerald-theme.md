@@ -2,7 +2,7 @@
 id: emerald-theme
 name: "Emerald theme"
 also_known_as: ["Compiz window decoration"]
-kinds: ["catalogue or container"]
+kinds: ["document, catalogue or container"]
 extensions: ["emerald"]
 mime_types: []
 platforms: ["Linux"]

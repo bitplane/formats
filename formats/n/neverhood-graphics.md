@@ -2,7 +2,7 @@
 id: neverhood-graphics
 name: "The Neverhood pictures and animation (BLB)"
 also_known_as: ["BLB"]
-kinds: ["game graphics, sprite or bitmap font", "animation", "catalogue or container"]
+kinds: ["game graphics, sprite or bitmap font", "animation", "document, catalogue or container"]
 extensions: ["blb"]
 mime_types: []
 platforms: ["Windows"]

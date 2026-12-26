@@ -2,7 +2,7 @@
 id: grub-theme
 name: "GRUB theme"
 also_known_as: ["GRUB 2 graphical menu theme", "theme.txt"]
-kinds: ["catalogue or container"]
+kinds: ["document, catalogue or container"]
 extensions: ["txt"]
 mime_types: []
 platforms: ["Linux", "Unix"]

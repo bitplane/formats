@@ -2,7 +2,7 @@
 id: volition-peg
 name: "Volition PEG textures (CPEG and GPEG)"
 also_known_as: ["CVBM", "GVBM", "Volition packed textures"]
-kinds: ["raster", "texture", "catalogue or container", "animation"]
+kinds: ["raster", "texture", "document, catalogue or container", "animation"]
 extensions: ["cpeg_pc", "gpeg_pc", "cvbm_pc", "gvbm_pc", "cpeg", "gpeg", "cvbm", "gvbm", "cvbh", "gvbh"]
 mime_types: []
 platforms: ["Windows", "Xbox 360", "PlayStation 3"]

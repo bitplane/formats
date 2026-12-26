@@ -2,7 +2,7 @@
 id: prince-of-persia-graphics
 name: "Prince of Persia pictures (DAT)"
 also_known_as: ["DAT", "SHAP", "SHPL"]
-kinds: ["raster", "game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["raster", "game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["dat"]
 mime_types: []
 platforms: ["MS-DOS"]

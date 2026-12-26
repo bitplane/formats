@@ -2,7 +2,7 @@
 id: ibm-3852-jetprinter
 name: "IBM 3852 Jetprinter raster"
 also_known_as: ["IBM Color Jetprinter"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["IBM 3852 printer"]

@@ -2,7 +2,7 @@
 id: cursorfx-theme
 name: "CursorFX theme"
 also_known_as: ["Stardock CursorFX theme"]
-kinds: ["icon or cursor", "animation", "catalogue or container"]
+kinds: ["icon or cursor", "animation", "document, catalogue or container"]
 extensions: ["cursorfx"]
 mime_types: []
 platforms: ["Windows"]

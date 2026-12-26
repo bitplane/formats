@@ -2,7 +2,7 @@
 id: hi-octane-texture-atlas
 name: "Hi-Octane texture atlas"
 also_known_as: []
-kinds: ["raster", "game graphics", "texture"]
+kinds: ["raster", "game graphics, sprite or bitmap font", "texture"]
 extensions: ["dat", "tab"]
 mime_types: []
 platforms: ["DOS"]

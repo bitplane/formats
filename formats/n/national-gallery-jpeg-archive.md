@@ -2,7 +2,7 @@
 id: national-gallery-jpeg-archive
 name: "JPEG archive of The National Gallery catalogue"
 also_known_as: []
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: []
 mime_types: []
 platforms: []

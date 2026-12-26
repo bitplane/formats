@@ -2,7 +2,7 @@
 id: pokemon-conquest-graphics
 name: "Pokémon Conquest graphics (GBCS, STL, LINK)"
 also_known_as: ["SCBG", "GBCS", "STL"]
-kinds: ["raster", "game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["raster", "game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["g2dr", "all"]
 mime_types: []
 platforms: ["Nintendo DS"]

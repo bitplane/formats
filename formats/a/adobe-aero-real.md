@@ -2,7 +2,7 @@
 id: adobe-aero-real
 name: "Adobe Aero experience"
 also_known_as: ["REAL"]
-kinds: ["3D model or scene", "catalogue or container"]
+kinds: ["3D model or scene", "document, catalogue or container"]
 extensions: ["real"]
 mime_types: ["application/vnd.adobe.real+dcxucf"]
 platforms: ["iOS", "iPadOS", "macOS", "Windows"]

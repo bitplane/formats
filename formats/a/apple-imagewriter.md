@@ -2,7 +2,7 @@
 id: apple-imagewriter
 name: "Apple ImageWriter printer graphics"
 also_known_as: ["Apple Dot Matrix Printer graphics"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["Apple Dot Matrix Printer", "ImageWriter", "ImageWriter II", "ImageWriter LQ"]

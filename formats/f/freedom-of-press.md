@@ -2,7 +2,7 @@
 id: freedom-of-press
 name: "Freedom of Press"
 also_known_as: []
-kinds: ["raster and vector"]
+kinds: ["raster", "vector"]
 extensions: ["001", "fop"]
 mime_types: []
 platforms: ["Macintosh"]

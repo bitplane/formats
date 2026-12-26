@@ -2,7 +2,7 @@
 id: master-of-orion-lbx
 name: "LBX graphics and fonts (Master of Orion, Master of Magic)"
 also_known_as: []
-kinds: ["animation", "game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["animation", "game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["lbx"]
 mime_types: []
 platforms: ["DOS"]

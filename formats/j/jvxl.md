@@ -2,7 +2,7 @@
 id: jvxl
 name: "Jmol voxel data (JVXL)"
 also_known_as: ["Jmol VXL", "JVXL surface"]
-kinds: ["\"3D model or scene\""]
+kinds: ["3D model or scene"]
 extensions: ["jvxl"]
 mime_types: []
 platforms: []

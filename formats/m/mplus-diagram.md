@@ -2,7 +2,7 @@
 id: mplus-diagram
 name: "Mplus diagram"
 also_known_as: []
-kinds: ["scientific", "vector"]
+kinds: ["scientific or geospatial", "vector"]
 extensions: ["dgm"]
 mime_types: []
 platforms: []

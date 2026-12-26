@@ -2,7 +2,7 @@
 id: motorola-mobile-theme
 name: "Motorola theme (MTF)"
 also_known_as: ["MTF"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["mtf"]
 mime_types: []
 platforms: ["Motorola mobile phones"]

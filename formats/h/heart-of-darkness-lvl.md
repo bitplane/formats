@@ -2,7 +2,7 @@
 id: heart-of-darkness-lvl
 name: "Heart of Darkness level file"
 also_known_as: ["HOD.LVL", "SETUP.DAT"]
-kinds: ["raster", "game graphics, sprite or bitmap font", "animation", "catalogue or container"]
+kinds: ["raster", "game graphics, sprite or bitmap font", "animation", "document, catalogue or container"]
 extensions: ["lvl", "dat", "dax"]
 mime_types: []
 platforms: ["Windows", "PlayStation"]

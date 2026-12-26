@@ -2,7 +2,7 @@
 id: dragon-pmode-screen
 name: "Dragon PMODE 3 and PMODE 4 screens"
 also_known_as: ["PM3", "PM4"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: ["pm3", "pm4"]
 mime_types: []
 platforms: ["Dragon 32", "Dragon 64"]

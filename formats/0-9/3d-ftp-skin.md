@@ -2,7 +2,7 @@
 id: 3d-ftp-skin
 name: "3D-FTP skin"
 also_known_as: ["3DS"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["3ds"]
 mime_types: []
 platforms: ["Windows"]

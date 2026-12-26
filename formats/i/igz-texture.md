@@ -2,7 +2,7 @@
 id: igz-texture
 name: "IGZ texture (Crash Bandicoot N. Sane Trilogy)"
 also_known_as: []
-kinds: ["texture", "catalogue or container"]
+kinds: ["texture", "document, catalogue or container"]
 extensions: ["igz"]
 mime_types: []
 platforms: ["PlayStation 4", "Windows", "Nintendo Switch"]

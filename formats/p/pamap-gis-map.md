@@ -2,7 +2,7 @@
 id: pamap-gis-map
 name: "PAMAP GIS map"
 also_known_as: ["GDA"]
-kinds: ["raster and vector"]
+kinds: ["raster", "vector"]
 extensions: ["hdr", "rfl", "vfl", "dfl"]
 mime_types: []
 platforms: []

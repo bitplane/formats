@@ -2,7 +2,7 @@
 id: metacard-livecode-stack
 name: "MetaCard and LiveCode stack"
 also_known_as: ["Runtime Revolution stack", "REV"]
-kinds: ["document, catalogue or container", "raster and vector"]
+kinds: ["document, catalogue or container", "raster", "vector"]
 extensions: ["mc", "rev", "livecode"]
 mime_types: []
 platforms: ["Unix", "Windows", "Mac OS"]

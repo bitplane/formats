@@ -2,7 +2,7 @@
 id: sony-ericsson-theme
 name: "Sony Ericsson theme"
 also_known_as: ["THM"]
-kinds: ["catalogue or container", "raster"]
+kinds: ["document, catalogue or container", "raster"]
 extensions: ["thm"]
 mime_types: []
 platforms: ["Sony Ericsson phones"]

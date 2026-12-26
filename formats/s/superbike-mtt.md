@@ -2,7 +2,7 @@
 id: superbike-mtt
 name: "Superbike World Championship MTT textures"
 also_known_as: ["MTLB", "PIC", "MTDT"]
-kinds: ["raster", "texture", "catalogue or container"]
+kinds: ["raster", "texture", "document, catalogue or container"]
 extensions: ["mtt"]
 mime_types: []
 platforms: ["Windows"]

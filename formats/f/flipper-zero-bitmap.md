@@ -2,7 +2,7 @@
 id: flipper-zero-bitmap
 name: "Flipper Zero bitmap"
 also_known_as: ["BM", "Flipper Zero icon"]
-kinds: ["raster image", "icon or cursor", "animation"]
+kinds: ["raster", "icon or cursor", "animation"]
 extensions: ["bm"]
 mime_types: []
 platforms: ["Flipper Zero"]

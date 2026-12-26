@@ -2,7 +2,7 @@
 id: uiq-theme
 name: "UIQ theme (UTZ)"
 also_known_as: ["UTZ", "application/vnd.uiq.theme"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["utz"]
 mime_types: ["application/vnd.uiq.theme"]
 platforms: ["Symbian UIQ"]

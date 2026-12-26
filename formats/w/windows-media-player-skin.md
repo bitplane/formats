@@ -2,7 +2,7 @@
 id: windows-media-player-skin
 name: "Windows Media Player skin"
 also_known_as: ["WMZ skin", "WMS", "Windows Media Player theme"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["wmz", "wms"]
 mime_types: []
 platforms: ["Windows"]

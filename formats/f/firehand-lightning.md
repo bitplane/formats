@@ -2,7 +2,7 @@
 id: firehand-lightning
 name: "Firehand Lightning file"
 also_known_as: ["FLF"]
-kinds: ["catalogue or container"]
+kinds: ["document, catalogue or container"]
 extensions: ["flf"]
 mime_types: []
 platforms: ["Windows"]

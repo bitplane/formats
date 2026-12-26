@@ -2,7 +2,7 @@
 id: realjukebox-skin
 name: "RealJukebox and RealOne Skin"
 also_known_as: ["RealSystem skin", "rjs"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["rjs"]
 mime_types: []
 platforms: ["Windows"]

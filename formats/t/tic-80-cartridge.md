@@ -2,7 +2,7 @@
 id: tic-80-cartridge
 name: "TIC-80 cartridge"
 also_known_as: ["TIC"]
-kinds: ["catalogue or container", "game graphics, sprite or bitmap font"]
+kinds: ["document, catalogue or container", "game graphics, sprite or bitmap font"]
 extensions: ["tic", "png"]
 mime_types: []
 platforms: ["TIC-80"]

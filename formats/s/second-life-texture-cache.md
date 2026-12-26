@@ -2,7 +2,7 @@
 id: second-life-texture-cache
 name: "Second Life texture cache"
 also_known_as: []
-kinds: ["texture", "catalogue or container"]
+kinds: ["texture", "document, catalogue or container"]
 extensions: ["cache", "entries", "texture"]
 mime_types: []
 platforms: ["Second Life viewer"]

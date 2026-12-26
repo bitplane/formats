@@ -2,7 +2,7 @@
 id: amiga-outline-font
 name: "Amiga outline font (OTAG)"
 also_known_as: ["OTAG", "outline tag file", "Bullet font"]
-kinds: ["vector", "catalogue or container"]
+kinds: ["vector", "document, catalogue or container"]
 extensions: ["otag", "font"]
 mime_types: []
 platforms: ["AmigaOS", "AROS"]

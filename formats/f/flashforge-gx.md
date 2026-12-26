@@ -2,7 +2,7 @@
 id: flashforge-gx
 name: "FlashForge print file (GX)"
 also_known_as: ["xgcode"]
-kinds: ["catalogue or container", "raster"]
+kinds: ["document, catalogue or container", "raster"]
 extensions: ["gx"]
 mime_types: []
 platforms: []

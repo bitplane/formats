@@ -2,7 +2,7 @@
 id: infocom-mg1
 name: "Infocom picture file (MG1, EG1, CG1)"
 also_known_as: ["MG1", "EG1", "CG1", "Infocom V6 graphics"]
-kinds: ["raster", "game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["raster", "game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["mg1", "eg1", "eg2", "cg1"]
 mime_types: []
 platforms: ["MS-DOS"]

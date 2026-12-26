@@ -2,7 +2,7 @@
 id: canon-bjc
 name: "Canon BJC printer raster"
 also_known_as: ["Canon raster command mode"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["Canon Bubble Jet printers"]

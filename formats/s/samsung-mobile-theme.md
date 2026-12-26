@@ -2,7 +2,7 @@
 id: samsung-mobile-theme
 name: "Samsung mobile phone theme (THM)"
 also_known_as: ["THM"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["thm"]
 mime_types: []
 platforms: ["Samsung mobile phones"]

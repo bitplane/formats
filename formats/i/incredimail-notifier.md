@@ -2,7 +2,7 @@
 id: incredimail-notifier
 name: "IncrediMail notifier"
 also_known_as: []
-kinds: ["animation", "catalogue or container"]
+kinds: ["animation", "document, catalogue or container"]
 extensions: ["imn"]
 mime_types: []
 platforms: ["Windows"]

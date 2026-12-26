@@ -2,7 +2,7 @@
 id: game-boy-camera-save
 name: "Game Boy Camera save memory"
 also_known_as: ["Pocket Camera save", "Game Boy Camera SRAM dump"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: ["sav", "srm"]
 mime_types: []
 platforms: ["Game Boy", "Windows"]

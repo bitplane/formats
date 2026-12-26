@@ -2,7 +2,7 @@
 id: nextstart-theme
 name: "NextSTART theme"
 also_known_as: ["WST"]
-kinds: ["catalogue or container"]
+kinds: ["document, catalogue or container"]
 extensions: ["wst"]
 mime_types: []
 platforms: ["Windows"]

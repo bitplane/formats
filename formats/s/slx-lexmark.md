@@ -2,7 +2,7 @@
 id: slx-lexmark
 name: "SLX (Lexmark C500)"
 also_known_as: ["Software Imaging K.K. SLX"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["Lexmark C500n printer"]

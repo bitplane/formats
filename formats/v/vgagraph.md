@@ -2,7 +2,7 @@
 id: vgagraph
 name: "Wolfenstein 3-D graphics file (VGAGRAPH)"
 also_known_as: ["VGAGRAPH.WL6", "VGAHEAD", "VGADICT"]
-kinds: ["raster", "game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["raster", "game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["wl6"]
 mime_types: []
 platforms: ["DOS"]

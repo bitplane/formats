@@ -2,7 +2,7 @@
 id: multi-vue-icon
 name: "Multi-Vue icon"
 also_known_as: []
-kinds: ["raster image", "icon or cursor"]
+kinds: ["raster", "icon or cursor"]
 extensions: []
 mime_types: []
 platforms: ["TRS-80 Color Computer"]

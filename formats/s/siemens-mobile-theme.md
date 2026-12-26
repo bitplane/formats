@@ -2,7 +2,7 @@
 id: siemens-mobile-theme
 name: "Siemens mobile phone theme (SDT)"
 also_known_as: ["SDT", "SDF"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["sdt"]
 mime_types: []
 platforms: ["Siemens mobile phones"]

@@ -2,7 +2,7 @@
 id: openbox-theme
 name: "Openbox theme"
 also_known_as: ["themerc"]
-kinds: ["catalogue or container"]
+kinds: ["document, catalogue or container"]
 extensions: []
 mime_types: []
 platforms: ["Linux", "Unix"]

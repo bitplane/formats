@@ -2,7 +2,7 @@
 id: aston-2-theme
 name: "Aston 2 theme"
 also_known_as: ["Aston 2 menu", "Aston 2 panel", "Aston 2 desktop"]
-kinds: ["catalogue or container", "animation"]
+kinds: ["document, catalogue or container", "animation"]
 extensions: ["a2theme", "a2menu", "a2panel", "a2desktop"]
 mime_types: []
 platforms: ["Windows"]

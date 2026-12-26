@@ -2,7 +2,7 @@
 id: nokia-raw-nokiaraw
 name: "Nokia raw (NOKIARAW)"
 also_known_as: []
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: []

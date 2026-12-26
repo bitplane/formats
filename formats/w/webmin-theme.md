@@ -2,7 +2,7 @@
 id: webmin-theme
 name: "Webmin theme"
 also_known_as: ["Usermin theme"]
-kinds: ["catalogue or container", "raster"]
+kinds: ["document, catalogue or container", "raster"]
 extensions: ["wbt", "wbt.gz"]
 mime_types: []
 platforms: ["Linux"]

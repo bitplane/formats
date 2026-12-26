@@ -2,7 +2,7 @@
 id: lvov-pk-01-screen
 name: "Lvov PK-01 screen"
 also_known_as: ["Lviv PK-01 screen"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: ["lvs"]
 mime_types: []
 platforms: ["Lvov PK-01"]

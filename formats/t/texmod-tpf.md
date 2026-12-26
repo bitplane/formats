@@ -2,7 +2,7 @@
 id: texmod-tpf
 name: "TexMod package (TPF)"
 also_known_as: ["TexMod Package File", "OpenTexMod package"]
-kinds: ["catalogue or container", "texture"]
+kinds: ["document, catalogue or container", "texture"]
 extensions: ["tpf"]
 mime_types: []
 platforms: ["Windows"]

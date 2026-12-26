@@ -2,7 +2,7 @@
 id: bolt-engine-graphics
 name: "BOLT library and RTF animation"
 also_known_as: ["BOLT", "BLT", "RL7"]
-kinds: ["catalogue or container", "raster", "animation", "game graphics, sprite or bitmap font"]
+kinds: ["document, catalogue or container", "raster", "animation", "game graphics, sprite or bitmap font"]
 extensions: ["blt", "rtf"]
 mime_types: []
 platforms: ["Windows", "CD-i"]

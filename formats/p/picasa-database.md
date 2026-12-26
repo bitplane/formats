@@ -2,7 +2,7 @@
 id: picasa-database
 name: "Picasa database and thumbnails"
 also_known_as: ["PMP", "thumbindex.db", "Picasa thumbnail cache"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["pmp", "db"]
 mime_types: []
 platforms: ["Windows", "Macintosh"]

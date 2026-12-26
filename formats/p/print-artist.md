@@ -2,7 +2,7 @@
 id: print-artist
 name: "Print Artist"
 also_known_as: []
-kinds: ["raster and vector"]
+kinds: ["raster", "vector"]
 extensions: ["gfx", "pa", "pra"]
 mime_types: []
 platforms: []

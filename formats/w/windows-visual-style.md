@@ -2,7 +2,7 @@
 id: windows-visual-style
 name: "Windows visual style"
 also_known_as: []
-kinds: ["catalogue or container"]
+kinds: ["document, catalogue or container"]
 extensions: ["msstyles"]
 mime_types: []
 platforms: ["Windows"]

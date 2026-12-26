@@ -2,7 +2,7 @@
 id: woolz
 name: "Woolz object file"
 also_known_as: ["WLZ"]
-kinds: ["scientific or geospatial", "raster and vector"]
+kinds: ["scientific or geospatial", "raster", "vector"]
 extensions: ["wlz"]
 mime_types: []
 platforms: ["Unix", "Linux", "Windows", "macOS"]

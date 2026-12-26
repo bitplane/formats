@@ -2,7 +2,7 @@
 id: visions-of-mars-m88
 name: "Visions of Mars M88 file"
 also_known_as: ["M88 Movie"]
-kinds: ["animation", "catalogue or container"]
+kinds: ["animation", "document, catalogue or container"]
 extensions: ["m88"]
 mime_types: []
 platforms: []

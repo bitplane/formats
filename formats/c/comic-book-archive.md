@@ -2,7 +2,7 @@
 id: comic-book-archive
 name: "Comic book archive (CBZ, CBR, CB7, CBT, CBA)"
 also_known_as: ["CBZ", "CBR", "CB7", "CBT", "CBA", "Comic archive"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["cbz", "cbr", "cb7", "cbt", "cba"]
 mime_types: []
 platforms: []

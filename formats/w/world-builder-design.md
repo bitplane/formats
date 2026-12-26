@@ -2,7 +2,7 @@
 id: world-builder-design
 name: "World Builder design"
 also_known_as: ["WAGE design"]
-kinds: ["raster and vector", "game graphics, sprite or bitmap font"]
+kinds: ["raster", "vector", "game graphics, sprite or bitmap font"]
 extensions: []
 mime_types: []
 platforms: ["Macintosh"]

@@ -2,7 +2,7 @@
 id: comic-setter-project
 name: "Comic Setter project"
 also_known_as: []
-kinds: ["raster and vector"]
+kinds: ["raster", "vector"]
 extensions: []
 mime_types: []
 platforms: ["Amiga"]

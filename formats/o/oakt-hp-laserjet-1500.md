@@ -2,7 +2,7 @@
 id: oakt-hp-laserjet-1500
 name: "OAKT (HP Color LaserJet 1500)"
 also_known_as: ["OAKRAS", "Oak Technology printer stream"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["HP Color LaserJet 1500 printer"]

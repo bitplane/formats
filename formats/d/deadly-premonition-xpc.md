@@ -2,7 +2,7 @@
 id: deadly-premonition-xpc
 name: "Deadly Premonition XPC textures"
 also_known_as: ["XPC2"]
-kinds: ["raster", "texture", "catalogue or container"]
+kinds: ["raster", "texture", "document, catalogue or container"]
 extensions: ["xpc"]
 mime_types: []
 platforms: ["Windows", "Xbox 360"]

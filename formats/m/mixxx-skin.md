@@ -2,7 +2,7 @@
 id: mixxx-skin
 name: "Mixxx skin"
 also_known_as: []
-kinds: ["raster and vector", "catalogue or container"]
+kinds: ["raster", "vector", "document, catalogue or container"]
 extensions: ["xml", "zip"]
 mime_types: []
 platforms: ["Linux", "Windows", "macOS"]

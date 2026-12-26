@@ -2,7 +2,7 @@
 id: windows-metafile
 name: "Windows Metafile"
 also_known_as: ["WMF"]
-kinds: ["raster and vector"]
+kinds: ["raster", "vector"]
 extensions: ["wmf", "wmz", "apm"]
 mime_types: ["image/wmf"]
 platforms: ["Windows"]

@@ -2,7 +2,7 @@
 id: xtool-project
 name: "xTool Creative Space and xTool Studio project (XCS, XS)"
 also_known_as: ["XCS"]
-kinds: ["vector", "raster and vector"]
+kinds: ["vector", "raster"]
 extensions: ["xcs", "xs"]
 mime_types: []
 platforms: []

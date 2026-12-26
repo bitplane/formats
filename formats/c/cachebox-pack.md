@@ -2,7 +2,7 @@
 id: cachebox-pack
 name: "CacheBox map pack (PACK)"
 also_known_as: ["CacheBox"]
-kinds: ["scientific or geospatial", "catalogue or container"]
+kinds: ["scientific or geospatial", "document, catalogue or container"]
 extensions: ["pack"]
 mime_types: []
 platforms: []

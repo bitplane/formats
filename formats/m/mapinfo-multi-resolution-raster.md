@@ -2,7 +2,7 @@
 id: mapinfo-multi-resolution-raster
 name: "MapInfo Multi-Resolution Raster"
 also_known_as: ["MRR", "Pitney Bowes Multi-Resolution Raster", "Precisely Multi-Resolution Raster"]
-kinds: ["scientific or geospatial", "raster image"]
+kinds: ["scientific or geospatial", "raster"]
 extensions: ["mrr"]
 mime_types: []
 platforms: ["Windows", "Linux"]

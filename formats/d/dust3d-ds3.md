@@ -2,7 +2,7 @@
 id: dust3d-ds3
 name: "Dust3D project"
 also_known_as: ["DS3"]
-kinds: ["3D model or scene", "catalogue or container"]
+kinds: ["3D model or scene", "document, catalogue or container"]
 extensions: ["ds3"]
 mime_types: []
 platforms: ["Windows", "macOS", "Linux"]

@@ -2,7 +2,7 @@
 id: kvirc-theme
 name: "KVIrc theme package"
 also_known_as: ["KVPF"]
-kinds: ["catalogue or container", "raster"]
+kinds: ["document, catalogue or container", "raster"]
 extensions: ["kvt", "kvc"]
 mime_types: []
 platforms: ["Windows", "Linux", "Macintosh"]

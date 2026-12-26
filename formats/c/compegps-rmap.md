@@ -2,7 +2,7 @@
 id: compegps-rmap
 name: "CompeGPS raster map (RMAP)"
 also_known_as: ["TwoNav map", "CompeGPS RMAP", "RTMAP", "CDEM"]
-kinds: ["scientific or geospatial", "catalogue or container"]
+kinds: ["scientific or geospatial", "document, catalogue or container"]
 extensions: ["rmap", "rtmap", "cdem"]
 mime_types: []
 platforms: ["Windows", "Windows CE", "TwoNav GPS receivers"]

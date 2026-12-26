@@ -2,7 +2,7 @@
 id: ocif
 name: "OpenComputers Image Format (OCIF)"
 also_known_as: ["OCIF"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: ["pic"]
 mime_types: []
 platforms: ["Minecraft with the OpenComputers mod"]

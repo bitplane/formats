@@ -2,7 +2,7 @@
 id: ivue
 name: "IVUE (Live Picture)"
 also_known_as: ["IVUE/C", "Live Picture image view"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: ["ivue"]
 mime_types: []
 platforms: ["Classic Mac OS"]

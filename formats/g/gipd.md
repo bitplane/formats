@@ -2,7 +2,7 @@
 id: gipd
 name: "GIPD (Granite Image Printer Driver)"
 also_known_as: ["Granite Image Printer Driver", "GDIJ"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["Dell 1125 and Lexmark X500 printers"]

@@ -2,7 +2,7 @@
 id: simple-machines-forum-theme
 name: "Simple Machines Forum theme"
 also_known_as: ["SMF theme"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["tar.gz", "tgz", "zip"]
 mime_types: []
 platforms: ["web server"]

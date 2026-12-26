@@ -2,7 +2,7 @@
 id: free-hero-mesh-class-pictures
 name: "Free Hero Mesh class pictures (.xclass)"
 also_known_as: ["Free Hero Mesh class resource file"]
-kinds: ["game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["xclass"]
 mime_types: []
 platforms: []

@@ -2,7 +2,7 @@
 id: might-and-magic-1-graphics
 name: "Might and Magic I pictures (DTA, SCREEN)"
 also_known_as: ["Might and Magic Image Format"]
-kinds: ["raster", "game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["raster", "game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["dta"]
 mime_types: []
 platforms: ["MS-DOS"]

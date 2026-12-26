@@ -2,7 +2,7 @@
 id: devexpress-skin
 name: "DevExpress skin"
 also_known_as: ["WinForms skin", "Skin Editor skin"]
-kinds: ["catalogue or container", "raster and vector"]
+kinds: ["document, catalogue or container", "raster", "vector"]
 extensions: ["skin", "xml", "blob", "skinproj", "skinres", "skn"]
 mime_types: []
 platforms: ["Windows"]

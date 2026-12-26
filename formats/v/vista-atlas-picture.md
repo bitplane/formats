@@ -2,7 +2,7 @@
 id: vista-atlas-picture
 name: "American Vista Atlas / World Vista Atlas picture"
 also_known_as: ["AOM_Raw"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["Amiga", "CDTV"]

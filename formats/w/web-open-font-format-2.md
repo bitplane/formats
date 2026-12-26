@@ -2,7 +2,7 @@
 id: web-open-font-format-2
 name: "Web Open Font Format 2 (WOFF2)"
 also_known_as: ["WOFF2", "WOFF 2.0"]
-kinds: ["vector", "catalogue or container"]
+kinds: ["vector", "document, catalogue or container"]
 extensions: ["woff2"]
 mime_types: []
 platforms: ["any"]

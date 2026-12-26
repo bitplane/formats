@@ -2,7 +2,7 @@
 id: costar-labelwriter
 name: "CoStar and Dymo LabelWriter raster"
 also_known_as: ["Dymo LabelWriter print data"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["CoStar LabelWriter", "Dymo LabelWriter"]

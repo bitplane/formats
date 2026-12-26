@@ -2,7 +2,7 @@
 id: amule-skin
 name: "aMule Skin"
 also_known_as: ["aMule theme"]
-kinds: ["icon or cursor", "catalogue or container"]
+kinds: ["icon or cursor", "document, catalogue or container"]
 extensions: ["zip"]
 mime_types: []
 platforms: ["Linux", "Windows", "macOS"]

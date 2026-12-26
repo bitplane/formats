@@ -2,7 +2,7 @@
 id: pwdraw
 name: "PWDraw"
 also_known_as: []
-kinds: ["raster and vector"]
+kinds: ["raster", "vector"]
 extensions: ["drw"]
 mime_types: []
 platforms: ["Windows"]

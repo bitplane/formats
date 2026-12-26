@@ -2,7 +2,7 @@
 id: run-gps-atlas
 name: "Run.GPS atlas (RATLAS)"
 also_known_as: ["Run.GPS Atlas File"]
-kinds: ["scientific or geospatial", "catalogue or container"]
+kinds: ["scientific or geospatial", "document, catalogue or container"]
 extensions: ["ratlas"]
 mime_types: []
 platforms: ["mobile phones"]

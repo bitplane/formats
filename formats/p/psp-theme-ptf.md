@@ -2,7 +2,7 @@
 id: psp-theme-ptf
 name: "PlayStation Portable theme (PTF)"
 also_known_as: ["PTF", "Sony PSP theme"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["ptf"]
 mime_types: []
 platforms: ["PlayStation Portable"]

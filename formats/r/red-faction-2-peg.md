@@ -2,7 +2,7 @@
 id: red-faction-2-peg
 name: "Red Faction 2 PEG textures"
 also_known_as: []
-kinds: ["texture", "catalogue or container"]
+kinds: ["texture", "document, catalogue or container"]
 extensions: ["peg"]
 mime_types: []
 platforms: ["Windows"]

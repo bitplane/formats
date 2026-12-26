@@ -2,7 +2,7 @@
 id: huawei-watchface
 name: "Huawei Watch Face"
 also_known_as: ["hwt watch face", "com.huawei.watchface"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["hwt"]
 mime_types: []
 platforms: ["Huawei watches"]

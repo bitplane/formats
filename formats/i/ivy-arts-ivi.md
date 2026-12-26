@@ -2,7 +2,7 @@
 id: ivy-arts-ivi
 name: "Ivy Arts IVI"
 also_known_as: ["IPK1"]
-kinds: ["game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["ivi", "ipk"]
 mime_types: []
 platforms: ["PlayStation 2"]

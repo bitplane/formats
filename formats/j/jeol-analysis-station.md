@@ -2,7 +2,7 @@
 id: jeol-analysis-station
 name: "JEOL Analysis Station files"
 also_known_as: ["JEOL ASW"]
-kinds: ["scientific or geospatial", "catalogue or container"]
+kinds: ["scientific or geospatial", "document, catalogue or container"]
 extensions: ["asw", "img", "map", "pts"]
 mime_types: []
 platforms: ["Windows"]

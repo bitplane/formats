@@ -2,7 +2,7 @@
 id: adobe-hds-f4f
 name: "Adobe HTTP Dynamic Streaming (F4M, F4F)"
 also_known_as: ["HDS", "Flash Media Manifest", "F4F fragment"]
-kinds: ["video", "catalogue or container"]
+kinds: ["video", "document, catalogue or container"]
 extensions: ["f4m", "f4f", "f4x", "abst"]
 mime_types: []
 platforms: []

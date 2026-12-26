@@ -2,7 +2,7 @@
 id: rollercoaster-tycoon-g1
 name: "RollerCoaster Tycoon graphics file (g1.dat)"
 also_known_as: ["RCT G1", "CSG1"]
-kinds: ["raster", "game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["raster", "game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["dat"]
 mime_types: []
 platforms: ["Windows", "Android", "iOS"]

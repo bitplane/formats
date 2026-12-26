@@ -2,7 +2,7 @@
 id: picviewer-stg
 name: "PicViewer STG"
 also_known_as: ["STG"]
-kinds: ["catalogue or container"]
+kinds: ["document, catalogue or container"]
 extensions: ["stg"]
 mime_types: []
 platforms: ["Windows"]

@@ -2,7 +2,7 @@
 id: bitstream-makeup-document
 name: "Bitstream MakeUp document and picture library"
 also_known_as: ["MKU", "PXL"]
-kinds: ["vector", "catalogue or container"]
+kinds: ["vector", "document, catalogue or container"]
 extensions: ["mku", "pxl"]
 mime_types: []
 platforms: ["Windows"]

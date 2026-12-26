@@ -2,7 +2,7 @@
 id: dr-brain-pgf
 name: "The Time Warp of Dr. Brain PGF pictures"
 also_known_as: []
-kinds: ["game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["pgf"]
 mime_types: []
 platforms: ["Windows"]

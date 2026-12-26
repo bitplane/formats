@@ -2,7 +2,7 @@
 id: freedesktop-icon-theme
 name: "freedesktop.org icon theme"
 also_known_as: ["icon theme", "index.theme"]
-kinds: ["catalogue or container", "icon or cursor"]
+kinds: ["document, catalogue or container", "icon or cursor"]
 extensions: ["theme", "icon"]
 mime_types: []
 platforms: ["Linux", "Unix"]

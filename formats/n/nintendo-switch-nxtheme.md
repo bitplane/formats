@@ -2,7 +2,7 @@
 id: nintendo-switch-nxtheme
 name: "Nintendo Switch theme (nxtheme)"
 also_known_as: ["NXTheme"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["nxtheme"]
 mime_types: []
 platforms: ["Nintendo Switch"]

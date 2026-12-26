@@ -2,7 +2,7 @@
 id: tigerman-chr
 name: "Tigerman Project CHR picture"
 also_known_as: ["CHR", "CLS", "EV"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["chr", "cls", "ev"]
 mime_types: []
 platforms: ["Windows"]

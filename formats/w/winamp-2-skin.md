@@ -2,7 +2,7 @@
 id: winamp-2-skin
 name: "Winamp 2 skin"
 also_known_as: ["Winamp classic skin", "WSZ"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["wsz", "zip"]
 mime_types: []
 platforms: ["Windows"]

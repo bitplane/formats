@@ -2,7 +2,7 @@
 id: bsplayer-skin
 name: "BSPlayer skin"
 also_known_as: ["BSZ", "BS.Player skin"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["bsz"]
 mime_types: []
 platforms: ["Windows"]

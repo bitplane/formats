@@ -2,7 +2,7 @@
 id: walk-with-me-ntf
 name: "Walk with Me texture (NTF, XTF)"
 also_known_as: []
-kinds: ["texture", "catalogue or container"]
+kinds: ["texture", "document, catalogue or container"]
 extensions: ["ntf", "xtf"]
 mime_types: []
 platforms: ["Nintendo DS"]

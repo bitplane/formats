@@ -2,7 +2,7 @@
 id: lemmings-2-graphics
 name: "Lemmings 2 graphics"
 also_known_as: ["L2VG", "L2SS", "GSCM"]
-kinds: ["game graphics, sprite or bitmap font", "catalogue or container", "animation"]
+kinds: ["game graphics, sprite or bitmap font", "document, catalogue or container", "animation"]
 extensions: ["dat", "iff", "anm"]
 mime_types: []
 platforms: ["MS-DOS"]

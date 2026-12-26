@@ -2,7 +2,7 @@
 id: mega-man-x4-arc
 name: "Mega Man X4 ARC graphics"
 also_known_as: ["Rockman X4 ARC"]
-kinds: ["game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["arc"]
 mime_types: []
 platforms: ["PlayStation", "Windows"]

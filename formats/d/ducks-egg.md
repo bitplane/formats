@@ -2,7 +2,7 @@
 id: ducks-egg
 name: "EGG picture package (Ducks)"
 also_known_as: []
-kinds: ["catalogue or container", "game graphics, sprite or bitmap font"]
+kinds: ["document, catalogue or container", "game graphics, sprite or bitmap font"]
 extensions: ["egg"]
 mime_types: []
 platforms: ["DOS"]

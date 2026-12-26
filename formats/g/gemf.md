@@ -2,7 +2,7 @@
 id: gemf
 name: "GEMF map archive"
 also_known_as: ["Osmdroid GEMF"]
-kinds: ["scientific or geospatial", "catalogue or container"]
+kinds: ["scientific or geospatial", "document, catalogue or container"]
 extensions: ["gemf"]
 mime_types: []
 platforms: ["Android", "Windows", "Linux"]

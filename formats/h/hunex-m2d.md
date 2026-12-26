@@ -2,7 +2,7 @@
 id: hunex-m2d
 name: "huneX M2D and MGrp"
 also_known_as: ["M2D", "MGrp", "LPKT", "EGA_PACK"]
-kinds: ["game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: []
 mime_types: []
 platforms: ["PlayStation 2"]

@@ -2,7 +2,7 @@
 id: winrar-theme
 name: "WinRAR Interface Theme"
 also_known_as: ["theme.rar"]
-kinds: ["icon or cursor", "catalogue or container"]
+kinds: ["icon or cursor", "document, catalogue or container"]
 extensions: ["rar"]
 mime_types: []
 platforms: ["Windows"]

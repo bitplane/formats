@@ -2,7 +2,7 @@
 id: xqx-hp-laserjet
 name: "XQX (HP LaserJet)"
 also_known_as: ["ZxStream", "Zenographics ZX format"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["HP LaserJet printers"]

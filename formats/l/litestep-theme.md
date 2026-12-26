@@ -2,7 +2,7 @@
 id: litestep-theme
 name: "LiteStep Theme"
 also_known_as: ["lsz", "OTS theme", "Open Theme Standard"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["lsz"]
 mime_types: []
 platforms: ["Windows"]

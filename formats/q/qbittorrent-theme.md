@@ -2,7 +2,7 @@
 id: qbittorrent-theme
 name: "qBittorrent theme"
 also_known_as: []
-kinds: ["catalogue or container", "vector"]
+kinds: ["document, catalogue or container", "vector"]
 extensions: ["qbtheme"]
 mime_types: []
 platforms: ["Windows", "Linux", "Macintosh"]

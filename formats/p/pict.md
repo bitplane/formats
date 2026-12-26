@@ -2,7 +2,7 @@
 id: pict
 name: "PICT"
 also_known_as: []
-kinds: ["raster and vector"]
+kinds: ["raster", "vector"]
 extensions: ["pict", "pct", "pic"]
 mime_types: ["image/x-pict", "image/pict"]
 platforms: ["Macintosh"]

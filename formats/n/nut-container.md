@@ -2,7 +2,7 @@
 id: nut-container
 name: "NUT container"
 also_known_as: ["NUT Open Container Format"]
-kinds: ["video", "catalogue or container"]
+kinds: ["video", "document, catalogue or container"]
 extensions: ["nut"]
 mime_types: []
 platforms: ["any"]

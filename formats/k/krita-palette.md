@@ -2,7 +2,7 @@
 id: krita-palette
 name: "Krita palette"
 also_known_as: ["KPL"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["kpl"]
 mime_types: ["application/x-krita-palette"]
 platforms: ["Linux", "Windows", "macOS"]

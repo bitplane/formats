@@ -2,7 +2,7 @@
 id: superkaramba-theme
 name: "SuperKaramba theme"
 also_known_as: ["Karamba theme", "SKZ"]
-kinds: ["catalogue or container"]
+kinds: ["document, catalogue or container"]
 extensions: ["theme", "skz"]
 mime_types: []
 platforms: ["Linux", "Unix"]

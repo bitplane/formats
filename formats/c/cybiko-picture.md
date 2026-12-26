@@ -2,7 +2,7 @@
 id: cybiko-picture
 name: "Cybiko picture and icon"
 also_known_as: ["Cybiko PIC", "Cybiko ICO"]
-kinds: ["raster image", "icon or cursor"]
+kinds: ["raster", "icon or cursor"]
 extensions: ["pic", "ico", "spl"]
 mime_types: []
 platforms: ["Cybiko"]

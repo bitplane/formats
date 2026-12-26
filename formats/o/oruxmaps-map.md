@@ -2,7 +2,7 @@
 id: oruxmaps-map
 name: "OruxMaps map (OTRK2.XML)"
 also_known_as: ["OruxMaps", "OruxMapsImages.db"]
-kinds: ["scientific or geospatial", "catalogue or container"]
+kinds: ["scientific or geospatial", "document, catalogue or container"]
 extensions: ["xml", "db", "omc2"]
 mime_types: []
 platforms: ["Android"]

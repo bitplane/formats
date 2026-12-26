@@ -2,7 +2,7 @@
 id: gamemaker-data-win
 name: "GameMaker data file (data.win)"
 also_known_as: ["data.win", "game.unx", "GMQOI", "TXTR"]
-kinds: ["texture", "game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["texture", "game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["win"]
 mime_types: []
 platforms: ["Windows"]

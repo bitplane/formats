@@ -2,7 +2,7 @@
 id: media-station-graphics
 name: "Media Station pictures (CXT)"
 also_known_as: ["Media Station context"]
-kinds: ["raster", "game graphics, sprite or bitmap font", "animation", "catalogue or container"]
+kinds: ["raster", "game graphics, sprite or bitmap font", "animation", "document, catalogue or container"]
 extensions: ["cxt"]
 mime_types: []
 platforms: ["Microsoft Windows", "Classic Mac OS"]

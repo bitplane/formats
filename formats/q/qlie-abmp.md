@@ -2,7 +2,7 @@
 id: qlie-abmp
 name: "QLIE ABMP picture set"
 also_known_as: ["ABMP6", "ABMP7", "abmp10", "abmp11", "abmp12"]
-kinds: ["raster", "animation", "catalogue or container"]
+kinds: ["raster", "animation", "document, catalogue or container"]
 extensions: ["b"]
 mime_types: []
 platforms: ["Windows"]

@@ -2,7 +2,7 @@
 id: f1gp-media-container
 name: "Formula One Grand Prix pictures (f1pcanim)"
 also_known_as: ["F1GP media container", "World Circuit pictures"]
-kinds: ["raster", "animation", "catalogue or container"]
+kinds: ["raster", "animation", "document, catalogue or container"]
 extensions: ["dat"]
 mime_types: []
 platforms: ["DOS"]

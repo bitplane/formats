@@ -2,7 +2,7 @@
 id: hiper-c
 name: "Hiper-C (Oki)"
 also_known_as: ["HIPERC"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["Oki colour laser printers"]

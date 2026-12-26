@@ -2,7 +2,7 @@
 id: palm-photos
 name: "Palm Photos database"
 also_known_as: ["Zire 71 photo database", "PhotosDB-Foto"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: ["pdb", "db"]
 mime_types: []
 platforms: ["Palm OS"]

@@ -2,7 +2,7 @@
 id: okean-240-screen
 name: "Okean-240 screen"
 also_known_as: []
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: ["oks"]
 mime_types: []
 platforms: ["Okean-240"]

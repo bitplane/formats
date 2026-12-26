@@ -2,7 +2,7 @@
 id: stp-stamp-image
 name: "STP and ROL (Papyrus stamps)"
 also_known_as: ["Stamp", "Stamp roll", "Papyrus stamp image"]
-kinds: ["raster", "game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["raster", "game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["stp", "rol"]
 mime_types: []
 platforms: ["DOS"]

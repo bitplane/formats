@@ -2,7 +2,7 @@
 id: directory-opus-icon-set
 name: "Directory Opus icon set"
 also_known_as: []
-kinds: ["icon or cursor", "catalogue or container"]
+kinds: ["icon or cursor", "document, catalogue or container"]
 extensions: ["dis"]
 mime_types: []
 platforms: ["Windows"]

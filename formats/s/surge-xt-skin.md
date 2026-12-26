@@ -2,7 +2,7 @@
 id: surge-xt-skin
 name: "Surge XT skin"
 also_known_as: ["surge-skin"]
-kinds: ["vector", "catalogue or container"]
+kinds: ["vector", "document, catalogue or container"]
 extensions: ["surge-skin", "xml"]
 mime_types: []
 platforms: ["Windows", "Macintosh", "Linux"]

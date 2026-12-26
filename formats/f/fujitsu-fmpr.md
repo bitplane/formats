@@ -2,7 +2,7 @@
 id: fujitsu-fmpr
 name: "Fujitsu FMPR printer raster"
 also_known_as: []
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["Fujitsu FMPR printers"]

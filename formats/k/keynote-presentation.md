@@ -2,7 +2,7 @@
 id: keynote-presentation
 name: "Apple Keynote presentation"
 also_known_as: ["APXL", "IWA"]
-kinds: ["document, catalogue or container", "raster and vector"]
+kinds: ["document, catalogue or container", "raster", "vector"]
 extensions: ["key", "apxl", "iwa", "kth"]
 mime_types: []
 platforms: ["macOS", "iOS", "iCloud"]

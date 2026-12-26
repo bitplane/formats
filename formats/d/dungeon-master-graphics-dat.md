@@ -2,7 +2,7 @@
 id: dungeon-master-graphics-dat
 name: "Dungeon Master GRAPHICS.DAT"
 also_known_as: ["Chaos Strikes Back GRAPHICS.DAT", "Dungeon Master II GRAPHICS.DAT"]
-kinds: ["catalogue or container", "game graphics, sprite or bitmap font"]
+kinds: ["document, catalogue or container", "game graphics, sprite or bitmap font"]
 extensions: ["dat"]
 mime_types: []
 platforms: ["Atari ST", "Amiga", "Apple IIGS", "DOS", "Macintosh", "FM Towns", "PC-98", "X68000", "Sega CD"]

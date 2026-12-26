@@ -2,7 +2,7 @@
 id: pocket-tunes-skin
 name: "Pocket Tunes skin"
 also_known_as: ["PocketSkin"]
-kinds: ["catalogue or container"]
+kinds: ["document, catalogue or container"]
 extensions: ["pdb", "xml"]
 mime_types: []
 platforms: ["Palm OS"]

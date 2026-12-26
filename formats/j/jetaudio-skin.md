@@ -2,7 +2,7 @@
 id: jetaudio-skin
 name: "jetAudio Skin"
 also_known_as: ["JSK", "JSC"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["jsk", "jsc", "jcsk", "uib"]
 mime_types: []
 platforms: ["Windows"]

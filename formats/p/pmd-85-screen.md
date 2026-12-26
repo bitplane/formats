@@ -2,7 +2,7 @@
 id: pmd-85-screen
 name: "PMD 85 screen"
 also_known_as: ["ColorACE picture"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: ["bin", "85a", "85b", "85c", "85d", "85e", "85f", "85h"]
 mime_types: []
 platforms: ["PMD 85"]

@@ -2,7 +2,7 @@
 id: flash-xfl
 name: "Flash and Animate document, XML (XFL, ZIP FLA)"
 also_known_as: ["XFL", "FLA from Flash CS5 on"]
-kinds: ["animation", "vector", "catalogue or container"]
+kinds: ["animation", "vector", "document, catalogue or container"]
 extensions: ["fla", "xfl"]
 mime_types: []
 platforms: ["Windows", "macOS"]

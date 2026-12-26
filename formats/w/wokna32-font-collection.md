@@ -2,7 +2,7 @@
 id: wokna32-font-collection
 name: "Wokna32 font collections (WFN, WFV)"
 also_known_as: ["WFN", "WFV"]
-kinds: ["game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["wfn", "wfv"]
 mime_types: []
 platforms: ["DOS"]

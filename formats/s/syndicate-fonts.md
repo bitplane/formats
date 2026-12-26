@@ -2,7 +2,7 @@
 id: syndicate-fonts
 name: "Syndicate fonts (HFNT01.DAT, HREQ.DAT)"
 also_known_as: []
-kinds: ["sprite or bitmap font", "game graphics"]
+kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["dat"]
 mime_types: []
 platforms: ["DOS"]

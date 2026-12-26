@@ -2,7 +2,7 @@
 id: smsqe-sprite
 name: "SMSQ/E sprite"
 also_known_as: ["QL sprite", "pointer environment sprite", "GD2 sprite"]
-kinds: ["raster image", "icon or cursor"]
+kinds: ["raster", "icon or cursor"]
 extensions: ["_spr", "spr"]
 mime_types: []
 platforms: ["Sinclair QL", "SMSQ/E"]

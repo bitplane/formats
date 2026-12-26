@@ -2,7 +2,7 @@
 id: tektronix-4693d
 name: "Tektronix 4693D printer raster"
 also_known_as: ["Tektronix 4693D colour printer data"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["Tektronix 4693D printer"]

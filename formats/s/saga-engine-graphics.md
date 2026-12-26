@@ -2,7 +2,7 @@
 id: saga-engine-graphics
 name: "SAGA engine graphics"
 also_known_as: ["SAGA picture", "SAGA sprite", "ITE and IHNM resources"]
-kinds: ["raster", "animation", "game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["raster", "animation", "game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["rsc", "res"]
 mime_types: []
 platforms: ["MS-DOS", "Macintosh", "Amiga"]

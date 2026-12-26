@@ -2,7 +2,7 @@
 id: pureref
 name: "PureRef scene"
 also_known_as: ["PUR", "PureRef board"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: ["pur"]
 mime_types: []
 platforms: ["Windows", "macOS", "Linux"]

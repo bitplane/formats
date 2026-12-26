@@ -2,7 +2,7 @@
 id: alpinequest-map
 name: "AlpineQuest map (AQM)"
 also_known_as: ["AQM", "FLATPACK"]
-kinds: ["scientific or geospatial", "catalogue or container"]
+kinds: ["scientific or geospatial", "document, catalogue or container"]
 extensions: ["aqm"]
 mime_types: []
 platforms: ["Android"]

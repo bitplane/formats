@@ -2,7 +2,7 @@
 id: fti1-image
 name: "FTI1 image"
 also_known_as: ["Flat Transparency Image", "FTI Studio image"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: ["fti"]
 mime_types: []
 platforms: []

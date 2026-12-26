@@ -2,7 +2,7 @@
 id: rembrandt
 name: "Rembrandt"
 also_known_as: []
-kinds: ["raster and vector"]
+kinds: ["raster", "vector"]
 extensions: ["tcp"]
 mime_types: []
 platforms: ["Atari Falcon"]

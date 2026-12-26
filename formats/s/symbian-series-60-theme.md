@@ -2,7 +2,7 @@
 id: symbian-series-60-theme
 name: "Symbian Series 60 theme (SKN)"
 also_known_as: ["S60 skin", "Series 60 skin descriptor"]
-kinds: ["raster and vector", "catalogue or container"]
+kinds: ["raster", "vector", "document, catalogue or container"]
 extensions: ["skn"]
 mime_types: []
 platforms: ["Symbian Series 60"]

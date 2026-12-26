@@ -2,7 +2,7 @@
 id: rails-across-america-giz
 name: "Rails Across America GIZ pictures"
 also_known_as: []
-kinds: ["game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["giz"]
 mime_types: []
 platforms: ["Windows"]

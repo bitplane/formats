@@ -2,7 +2,7 @@
 id: foobar2000-title-bar-skin
 name: "Title Bar skin for foobar2000"
 also_known_as: []
-kinds: ["catalogue or container"]
+kinds: ["document, catalogue or container"]
 extensions: ["xml"]
 mime_types: []
 platforms: ["Windows"]

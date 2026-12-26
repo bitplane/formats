@@ -2,7 +2,7 @@
 id: xfwm4-theme
 name: "Xfwm4 theme"
 also_known_as: ["Xfce window manager theme"]
-kinds: ["catalogue or container"]
+kinds: ["document, catalogue or container"]
 extensions: []
 mime_types: []
 platforms: ["Linux", "Unix"]

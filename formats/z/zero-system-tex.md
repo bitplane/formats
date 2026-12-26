@@ -2,7 +2,7 @@
 id: zero-system-tex
 name: "Zero System TEX and EXT"
 also_known_as: ["TEX", "EXT", "PAC", "LZS"]
-kinds: ["game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["tex", "ext", "pac"]
 mime_types: []
 platforms: ["PlayStation 2"]

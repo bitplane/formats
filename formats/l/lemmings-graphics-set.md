@@ -2,7 +2,7 @@
 id: lemmings-graphics-set
 name: "Lemmings graphics set (VGAGR and GROUND)"
 also_known_as: ["vgagrX.dat", "groundXo.dat", "Lemmings DAT"]
-kinds: ["game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["dat"]
 mime_types: []
 platforms: ["MS-DOS"]

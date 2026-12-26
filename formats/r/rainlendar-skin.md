@@ -2,7 +2,7 @@
 id: rainlendar-skin
 name: "Rainlendar 2 Skin"
 also_known_as: ["r2skin"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["r2skin"]
 mime_types: []
 platforms: ["Windows", "Linux"]

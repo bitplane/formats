@@ -2,7 +2,7 @@
 id: edje-theme
 name: "Edje theme"
 also_known_as: ["EDJ"]
-kinds: ["catalogue or container", "raster and vector"]
+kinds: ["document, catalogue or container", "raster", "vector"]
 extensions: ["edj"]
 mime_types: []
 platforms: ["Linux", "Unix", "Windows", "macOS"]

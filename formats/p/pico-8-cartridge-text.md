@@ -2,7 +2,7 @@
 id: pico-8-cartridge-text
 name: "PICO-8 cartridge (text)"
 also_known_as: []
-kinds: ["game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["p8"]
 mime_types: []
 platforms: []

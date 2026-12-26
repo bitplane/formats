@@ -2,7 +2,7 @@
 id: colorburst-ii-bst
 name: "ColorBurst II picture"
 also_known_as: []
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: ["bst"]
 mime_types: []
 platforms: ["Atari ST"]

@@ -2,7 +2,7 @@
 id: winamp-modern-skin
 name: "Winamp modern skin (WAL)"
 also_known_as: ["Winamp 3 skin", "Winamp 5 skin", "Wasabi skin"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["wal"]
 mime_types: []
 platforms: ["Windows"]

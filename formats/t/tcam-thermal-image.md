@@ -2,7 +2,7 @@
 id: tcam-thermal-image
 name: "tCam thermal image"
 also_known_as: ["tjsn", "tmjsn"]
-kinds: ["raster image", "animation"]
+kinds: ["raster", "animation"]
 extensions: ["tjsn", "tmjsn"]
 mime_types: []
 platforms: []

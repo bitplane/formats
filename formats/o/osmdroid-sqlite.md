@@ -2,7 +2,7 @@
 id: osmdroid-sqlite
 name: "osmdroid tile database (SQLITE)"
 also_known_as: ["Osmdroid SQLite"]
-kinds: ["scientific or geospatial", "catalogue or container"]
+kinds: ["scientific or geospatial", "document, catalogue or container"]
 extensions: ["sqlite", "db"]
 mime_types: []
 platforms: ["Android"]

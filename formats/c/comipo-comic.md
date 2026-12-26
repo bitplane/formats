@@ -2,7 +2,7 @@
 id: comipo-comic
 name: "Manga Maker ComiPo! comic"
 also_known_as: ["CPD"]
-kinds: ["document, catalogue or container", "raster and vector"]
+kinds: ["document, catalogue or container", "raster", "vector"]
 extensions: ["cpd"]
 mime_types: []
 platforms: ["Windows"]

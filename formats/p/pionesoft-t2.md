@@ -2,7 +2,7 @@
 id: pionesoft-t2
 name: "PioneSoft T2"
 also_known_as: ["T2", "SAF0"]
-kinds: ["game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: []
 mime_types: []
 platforms: ["PlayStation 2"]

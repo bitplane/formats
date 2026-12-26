@@ -2,7 +2,7 @@
 id: virtualdj-skin
 name: "VirtualDJ skin"
 also_known_as: []
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["zip", "xml"]
 mime_types: []
 platforms: ["Windows", "macOS"]

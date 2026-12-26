@@ -2,7 +2,7 @@
 id: tiled-tmx
 name: "Tiled map and tile set (TMX, TSX)"
 also_known_as: ["Tile Map XML", "Tile Set XML"]
-kinds: ["catalogue or container", "game graphics, sprite or bitmap font"]
+kinds: ["document, catalogue or container", "game graphics, sprite or bitmap font"]
 extensions: ["tmx", "tsx"]
 mime_types: []
 platforms: []

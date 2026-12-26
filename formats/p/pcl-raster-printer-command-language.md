@@ -2,7 +2,7 @@
 id: pcl-raster-printer-command-language
 name: "PCL raster / Printer Command Language"
 also_known_as: []
-kinds: ["raster and vector"]
+kinds: ["raster", "vector"]
 extensions: ["pcl", "prn"]
 mime_types: []
 platforms: []

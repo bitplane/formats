@@ -2,7 +2,7 @@
 id: openlp-theme
 name: "OpenLP theme"
 also_known_as: []
-kinds: ["catalogue or container", "raster"]
+kinds: ["document, catalogue or container", "raster"]
 extensions: ["otz"]
 mime_types: []
 platforms: ["Windows", "Linux", "Macintosh"]

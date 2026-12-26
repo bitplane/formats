@@ -2,7 +2,7 @@
 id: open-shell-skin
 name: "Open-Shell start menu skin"
 also_known_as: ["Classic Shell skin", "Classic Start Menu skin"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["skin", "skin7"]
 mime_types: []
 platforms: ["Windows"]

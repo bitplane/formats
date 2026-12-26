@@ -2,7 +2,7 @@
 id: x-motor-racing-trc
 name: "X Motor Racing texture pack"
 also_known_as: ["TexturePack4", "TexturePackDDS2"]
-kinds: ["texture", "catalogue or container"]
+kinds: ["texture", "document, catalogue or container"]
 extensions: ["trc", "pnt", "shd"]
 mime_types: []
 platforms: ["PC"]

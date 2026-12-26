@@ -2,7 +2,7 @@
 id: alps-md
 name: "Alps MD printer raster"
 also_known_as: ["Alps Micro Dry printer data"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["Alps MD printers"]

@@ -2,7 +2,7 @@
 id: vector-06c-screen
 name: "Vector-06C screen"
 also_known_as: []
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: ["scr"]
 mime_types: []
 platforms: ["Vector-06C"]

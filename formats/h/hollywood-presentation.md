@@ -2,7 +2,7 @@
 id: hollywood-presentation
 name: "Hollywood presentation"
 also_known_as: ["HWD", "HWT"]
-kinds: ["raster and vector", "document, catalogue or container"]
+kinds: ["raster", "vector", "document, catalogue or container"]
 extensions: ["hwd", "hwt"]
 mime_types: []
 platforms: ["Windows"]

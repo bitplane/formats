@@ -2,7 +2,7 @@
 id: azpainter-apd
 name: "AzPainter picture (APD)"
 also_known_as: ["APD", "AZPDATA"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: ["apd"]
 mime_types: []
 platforms: ["Linux", "Windows"]

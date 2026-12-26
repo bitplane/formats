@@ -2,7 +2,7 @@
 id: shareaza-skin
 name: "Shareaza Skin"
 also_known_as: ["sks"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["sks"]
 mime_types: []
 platforms: ["Windows"]

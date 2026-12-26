@@ -2,7 +2,7 @@
 id: slayer-engine-mtx
 name: "Slayer engine textures (MTX)"
 also_known_as: ["MULTITEX"]
-kinds: ["texture", "catalogue or container"]
+kinds: ["texture", "document, catalogue or container"]
 extensions: ["mtx"]
 mime_types: []
 platforms: ["Windows", "PlayStation 2"]

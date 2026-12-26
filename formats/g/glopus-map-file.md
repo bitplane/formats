@@ -2,7 +2,7 @@
 id: glopus-map-file
 name: "Glopus Map File (GMF)"
 also_known_as: ["GMF"]
-kinds: ["scientific or geospatial", "catalogue or container"]
+kinds: ["scientific or geospatial", "document, catalogue or container"]
 extensions: ["gmf"]
 mime_types: []
 platforms: ["Windows CE", "Symbian"]

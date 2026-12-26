@@ -2,7 +2,7 @@
 id: painter-frisket
 name: "Fractal Design Painter frisket and other libraries"
 also_known_as: ["FRS", "WEV", "LIT", "GRD", "SSK"]
-kinds: ["vector", "catalogue or container"]
+kinds: ["vector", "document, catalogue or container"]
 extensions: ["frs", "wev", "lit", "grd", "ssk"]
 mime_types: []
 platforms: ["Windows"]

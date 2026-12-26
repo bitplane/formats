@@ -2,7 +2,7 @@
 id: idea-factory-art2
 name: "Idea Factory ART2"
 also_known_as: ["ART2", "UNI2"]
-kinds: ["game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["uni"]
 mime_types: []
 platforms: ["PlayStation 2"]

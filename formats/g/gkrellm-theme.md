@@ -2,7 +2,7 @@
 id: gkrellm-theme
 name: "GKrellM theme"
 also_known_as: []
-kinds: ["catalogue or container"]
+kinds: ["document, catalogue or container"]
 extensions: []
 mime_types: []
 platforms: ["Linux", "Unix"]

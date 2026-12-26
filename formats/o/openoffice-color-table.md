@@ -2,7 +2,7 @@
 id: openoffice-color-table
 name: "OpenOffice colour, gradient and bitmap tables"
 also_known_as: ["SOC", "SOG", "SOB"]
-kinds: ["vector", "catalogue or container"]
+kinds: ["vector", "document, catalogue or container"]
 extensions: ["soc", "sog", "sob"]
 mime_types: []
 platforms: ["Windows", "Linux", "macOS"]

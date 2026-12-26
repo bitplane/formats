@@ -2,7 +2,7 @@
 id: embedded-opentype
 name: "Embedded OpenType (EOT)"
 also_known_as: ["EOT", "EOT font", "MicroType Express", "MTX"]
-kinds: ["vector", "catalogue or container"]
+kinds: ["vector", "document, catalogue or container"]
 extensions: ["eot", "fntdata"]
 mime_types: []
 platforms: ["Windows"]

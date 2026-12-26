@@ -2,7 +2,7 @@
 id: magellan-rmp
 name: "Magellan raster map (RMP)"
 also_known_as: ["RMP"]
-kinds: ["scientific or geospatial", "catalogue or container"]
+kinds: ["scientific or geospatial", "document, catalogue or container"]
 extensions: ["rmp"]
 mime_types: []
 platforms: ["Magellan GPS receivers", "Windows"]

@@ -2,7 +2,7 @@
 id: autoshade-rendering-slide
 name: "AutoShade rendering slide"
 also_known_as: ["RND file"]
-kinds: ["vector", "raster image"]
+kinds: ["vector", "raster"]
 extensions: ["rnd"]
 mime_types: []
 platforms: ["DOS"]

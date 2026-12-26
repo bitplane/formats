@@ -2,7 +2,7 @@
 id: prescribe-kyocera
 name: "PRESCRIBE (Kyocera page description language)"
 also_known_as: ["PRESCRIBE II"]
-kinds: ["raster and vector"]
+kinds: ["raster", "vector"]
 extensions: ["prn"]
 mime_types: []
 platforms: ["Kyocera printers"]

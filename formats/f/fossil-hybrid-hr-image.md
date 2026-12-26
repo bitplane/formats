@@ -2,7 +2,7 @@
 id: fossil-hybrid-hr-image
 name: "Fossil Hybrid HR watch picture"
 also_known_as: ["Fossil HR RLE image", "Fossil HR raw background"]
-kinds: ["raster image", "icon or cursor"]
+kinds: ["raster", "icon or cursor"]
 extensions: ["rle", "raw"]
 mime_types: []
 platforms: ["smartwatch"]

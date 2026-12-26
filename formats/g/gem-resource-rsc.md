@@ -2,7 +2,7 @@
 id: gem-resource-rsc
 name: "GEM resource file (RSC)"
 also_known_as: ["Atari ST resource", "Digital Research GEM resource"]
-kinds: ["catalogue or container", "icon or cursor"]
+kinds: ["document, catalogue or container", "icon or cursor"]
 extensions: ["rsc"]
 mime_types: []
 platforms: ["Atari ST", "Atari TT", "Atari Falcon", "DOS"]

@@ -2,7 +2,7 @@
 id: shining-force-feather-cg4
 name: "Shining Force Feather graphics (CG4, CG8, SC4, SC8, CGT)"
 also_known_as: []
-kinds: ["game graphics, sprite or bitmap font", "texture", "catalogue or container"]
+kinds: ["game graphics, sprite or bitmap font", "texture", "document, catalogue or container"]
 extensions: ["pac"]
 mime_types: []
 platforms: ["Nintendo DS"]

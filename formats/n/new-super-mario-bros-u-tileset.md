@@ -2,7 +2,7 @@
 id: new-super-mario-bros-u-tileset
 name: "New Super Mario Bros. U tileset"
 also_known_as: ["NSMBU tileset"]
-kinds: ["texture", "catalogue or container"]
+kinds: ["texture", "document, catalogue or container"]
 extensions: ["sarc"]
 mime_types: []
 platforms: ["Wii U"]

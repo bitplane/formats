@@ -2,7 +2,7 @@
 id: nokia-series-40-theme
 name: "Nokia Series 40 theme (NTH)"
 also_known_as: ["NTH", "S40 theme"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["nth"]
 mime_types: []
 platforms: ["Nokia Series 40 phones"]

@@ -2,7 +2,7 @@
 id: enhanced-metafile
 name: "Enhanced Metafile"
 also_known_as: []
-kinds: ["raster and vector"]
+kinds: ["raster", "vector"]
 extensions: ["emf", "emz"]
 mime_types: ["image/emf"]
 platforms: ["Windows"]

@@ -2,7 +2,7 @@
 id: lightroom-preview-lrprev
 name: "Adobe Lightroom preview (LRPREV)"
 also_known_as: ["LRPREV"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["lrprev"]
 mime_types: []
 platforms: ["Windows", "Macintosh"]

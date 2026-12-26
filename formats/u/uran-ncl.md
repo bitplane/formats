@@ -2,7 +2,7 @@
 id: uran-ncl
 name: "Uran NCL picture"
 also_known_as: ["NCL", "NCL/URAN"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["ncl"]
 mime_types: []
 platforms: ["Windows"]

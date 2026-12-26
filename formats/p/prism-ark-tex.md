@@ -2,7 +2,7 @@
 id: prism-ark-tex
 name: "Prism Ark TEX"
 also_known_as: ["TEX"]
-kinds: ["game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["tex"]
 mime_types: []
 platforms: ["PlayStation 2"]

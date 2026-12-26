@@ -2,7 +2,7 @@
 id: sonique-skin
 name: "Sonique Skin"
 also_known_as: ["Sonique Graphics File", "SGF", "Data Archive Format", "DAF"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["sgf"]
 mime_types: []
 platforms: ["Windows"]

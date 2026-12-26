@@ -2,7 +2,7 @@
 id: finder-picture-clipping
 name: "Finder picture clipping"
 also_known_as: ["pictClipping", "Picture clipping"]
-kinds: ["raster and vector", "document, catalogue or container"]
+kinds: ["raster", "vector", "document, catalogue or container"]
 extensions: ["pictClipping"]
 mime_types: []
 platforms: ["Classic Mac OS", "macOS"]

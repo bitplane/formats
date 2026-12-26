@@ -2,7 +2,7 @@
 id: cellworx-htd
 name: "CellWorX HTD plate file"
 also_known_as: ["HTD", "PNL"]
-kinds: ["scientific or geospatial", "catalogue or container"]
+kinds: ["scientific or geospatial", "document, catalogue or container"]
 extensions: ["htd", "pnl"]
 mime_types: []
 platforms: ["Windows"]

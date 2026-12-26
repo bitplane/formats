@@ -2,7 +2,7 @@
 id: logowriter-page
 name: "LogoWriter page"
 also_known_as: []
-kinds: ["raster and vector"]
+kinds: ["raster", "vector"]
 extensions: ["lwr"]
 mime_types: []
 platforms: ["LogoWriter, DOS"]

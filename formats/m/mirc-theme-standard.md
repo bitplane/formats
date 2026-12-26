@@ -2,7 +2,7 @@
 id: mirc-theme-standard
 name: "mIRC Theme Standard (MTS)"
 also_known_as: ["MTS"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["mts"]
 mime_types: []
 platforms: ["Windows"]

@@ -2,7 +2,7 @@
 id: iavf-video
 name: "IAVF video"
 also_known_as: ["IAVF"]
-kinds: ["catalogue or container", "video"]
+kinds: ["document, catalogue or container", "video"]
 extensions: ["avi", "tsh"]
 mime_types: []
 platforms: []

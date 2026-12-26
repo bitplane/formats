@@ -2,7 +2,7 @@
 id: 3do-cel
 name: "3DO cel and image files"
 also_known_as: ["3DO cel", "3DO IMAG", "3DO ANIM", "3DO banner", "CCB"]
-kinds: ["raster image", "animation", "game graphics, sprite or bitmap font"]
+kinds: ["raster", "animation", "game graphics, sprite or bitmap font"]
 extensions: ["cel", "anim", "imag", "img"]
 mime_types: []
 platforms: ["3DO"]

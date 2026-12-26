@@ -2,7 +2,7 @@
 id: osu-skin
 name: "osu! skin"
 also_known_as: ["osk"]
-kinds: ["catalogue or container", "game graphics, sprite or bitmap font"]
+kinds: ["document, catalogue or container", "game graphics, sprite or bitmap font"]
 extensions: ["osk", "ini"]
 mime_types: []
 platforms: ["osu!"]

@@ -2,7 +2,7 @@
 id: starview-metafile
 name: "StarView Metafile"
 also_known_as: ["SVM", "SVM1", "SVM2"]
-kinds: ["raster and vector"]
+kinds: ["raster", "vector"]
 extensions: ["svm"]
 mime_types: []
 platforms: []

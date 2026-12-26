@@ -2,7 +2,7 @@
 id: perry-rhodan-cd-pictures
 name: "Perry Rhodan CD picture file"
 also_known_as: []
-kinds: ["catalogue or container", "raster"]
+kinds: ["document, catalogue or container", "raster"]
 extensions: []
 mime_types: []
 platforms: []

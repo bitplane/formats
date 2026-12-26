@@ -2,7 +2,7 @@
 id: metacity-theme
 name: "Metacity theme"
 also_known_as: ["Marco theme", "metacity-theme-1.xml"]
-kinds: ["catalogue or container"]
+kinds: ["document, catalogue or container"]
 extensions: ["xml"]
 mime_types: []
 platforms: ["Linux", "Unix"]

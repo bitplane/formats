@@ -2,7 +2,7 @@
 id: beagleworks-wordperfect-works-drawing-and-painting
 name: "BeagleWorks / WordPerfect Works drawing and painting"
 also_known_as: []
-kinds: ["raster and vector"]
+kinds: ["raster", "vector"]
 extensions: []
 mime_types: []
 platforms: ["Mac"]

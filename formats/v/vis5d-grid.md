@@ -2,7 +2,7 @@
 id: vis5d-grid
 name: "Vis5D grid file"
 also_known_as: ["McIDAS 5D grid file (older form)", "v5d", "COMP5D file"]
-kinds: ["\"scientific or geospatial\""]
+kinds: ["scientific or geospatial"]
 extensions: ["v5d"]
 mime_types: []
 platforms: []

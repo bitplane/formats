@@ -2,7 +2,7 @@
 id: miui-theme
 name: "MIUI theme"
 also_known_as: ["HyperOS theme", "MTZ"]
-kinds: ["catalogue or container", "raster"]
+kinds: ["document, catalogue or container", "raster"]
 extensions: ["mtz"]
 mime_types: []
 platforms: ["Android"]

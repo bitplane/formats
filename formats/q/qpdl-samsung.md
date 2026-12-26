@@ -2,7 +2,7 @@
 id: qpdl-samsung
 name: "QPDL and SPL (Samsung)"
 also_known_as: ["SPL", "SPL2", "SPLc", "Samsung Printer Language", "Quick Page Description Language"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["Samsung laser printers"]

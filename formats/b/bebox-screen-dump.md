@@ -2,7 +2,7 @@
 id: bebox-screen-dump
 name: "BeBox screen dump"
 also_known_as: ["BeBox ImageViewer clip"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["BeOS"]

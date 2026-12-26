@@ -2,7 +2,7 @@
 id: xeen-graphics
 name: "World of Xeen pictures (Might and Magic IV and V)"
 also_known_as: ["Xeen sprite", "CC archive"]
-kinds: ["raster", "game graphics, sprite or bitmap font", "animation", "catalogue or container"]
+kinds: ["raster", "game graphics, sprite or bitmap font", "animation", "document, catalogue or container"]
 extensions: ["raw", "pal", "vga", "att", "mon", "obj", "fac", "sky", "til", "int", "icn", "cc"]
 mime_types: []
 platforms: ["MS-DOS"]

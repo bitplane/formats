@@ -2,7 +2,7 @@
 id: aurorae-theme
 name: "Aurorae window decoration"
 also_known_as: ["Aurorae theme", "Plasma window decoration"]
-kinds: ["catalogue or container", "vector"]
+kinds: ["document, catalogue or container", "vector"]
 extensions: []
 mime_types: []
 platforms: ["Linux", "Unix"]

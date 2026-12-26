@@ -2,7 +2,7 @@
 id: amazfit-bip-resource
 name: "Amazfit Bip resource file"
 also_known_as: ["HMRES", "Huami resource file"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["res"]
 mime_types: []
 platforms: ["Amazfit Bip"]

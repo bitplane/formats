@@ -2,7 +2,7 @@
 id: deluxepaint-gallery
 name: "DeluxePaint gallery"
 also_known_as: ["GAL"]
-kinds: ["catalogue or container"]
+kinds: ["document, catalogue or container"]
 extensions: ["gal"]
 mime_types: []
 platforms: ["DOS"]

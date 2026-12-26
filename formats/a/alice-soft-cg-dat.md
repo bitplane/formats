@@ -2,7 +2,7 @@
 id: alice-soft-cg-dat
 name: "Alice Soft picture disk (ACG.DAT)"
 also_known_as: ["?CG.DAT"]
-kinds: ["catalogue or container", "raster"]
+kinds: ["document, catalogue or container", "raster"]
 extensions: ["dat"]
 mime_types: []
 platforms: ["NEC PC-98"]

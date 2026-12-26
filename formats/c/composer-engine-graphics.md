@@ -2,7 +2,7 @@
 id: composer-engine-graphics
 name: "Magic Composer pictures and animation (RSC)"
 also_known_as: ["LBRC", "BMAP", "Magic Tales graphics"]
-kinds: ["game graphics, sprite or bitmap font", "animation", "catalogue or container"]
+kinds: ["game graphics, sprite or bitmap font", "animation", "document, catalogue or container"]
 extensions: ["rsc"]
 mime_types: []
 platforms: ["Windows", "Macintosh"]

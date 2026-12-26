@@ -2,7 +2,7 @@
 id: icon-archiver
 name: "Icon Archiver archive"
 also_known_as: []
-kinds: ["icon or cursor", "catalogue or container"]
+kinds: ["icon or cursor", "document, catalogue or container"]
 extensions: []
 mime_types: []
 platforms: ["Classic Mac OS"]

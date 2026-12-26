@@ -2,7 +2,7 @@
 id: atlus-spr3
 name: "Atlus SPR3 sprite file"
 also_known_as: ["SPR3"]
-kinds: ["raster", "game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["raster", "game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["spr3"]
 mime_types: []
 platforms: ["Nintendo 3DS"]

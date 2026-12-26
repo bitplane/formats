@@ -2,7 +2,7 @@
 id: knotplot
 name: "KnotPlot knot and link"
 also_known_as: ["KnotPlot binary format"]
-kinds: ["3D model or scene", "scientific"]
+kinds: ["3D model or scene", "scientific or geospatial"]
 extensions: ["k"]
 mime_types: []
 platforms: []

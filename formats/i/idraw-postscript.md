@@ -2,7 +2,7 @@
 id: idraw-postscript
 name: "idraw drawing"
 also_known_as: ["Unidraw PostScript", "InterViews idraw drawing"]
-kinds: ["vector", "raster and vector"]
+kinds: ["vector", "raster"]
 extensions: ["ps", "eps"]
 mime_types: []
 platforms: ["Unix", "X11"]

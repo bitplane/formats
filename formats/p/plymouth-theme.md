@@ -2,7 +2,7 @@
 id: plymouth-theme
 name: "Plymouth theme"
 also_known_as: ["Plymouth boot splash"]
-kinds: ["catalogue or container", "animation"]
+kinds: ["document, catalogue or container", "animation"]
 extensions: ["plymouth"]
 mime_types: []
 platforms: ["Linux"]

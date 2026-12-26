@@ -2,7 +2,7 @@
 id: trillian-skin
 name: "Trillian Skin"
 also_known_as: ["Stixe"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["zip"]
 mime_types: []
 platforms: ["Windows"]

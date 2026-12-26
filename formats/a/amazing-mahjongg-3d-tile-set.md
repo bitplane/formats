@@ -2,7 +2,7 @@
 id: amazing-mahjongg-3d-tile-set
 name: "Amazing Mahjongg 3D tile set and skin"
 also_known_as: ["MJT", "MJI"]
-kinds: ["game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["mjt", "mji", "mjl"]
 mime_types: []
 platforms: ["Windows"]

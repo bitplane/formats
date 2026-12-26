@@ -2,7 +2,7 @@
 id: kudos-thumbnail-database
 name: "Kudo image catalogue (KDB, KDN)"
 also_known_as: ["Kudos thumbnail database", "KdoS", "Kdb2", "KroC"]
-kinds: ["catalogue or container"]
+kinds: ["document, catalogue or container"]
 extensions: ["kdb", "kdn", "kdo", "hsn", "hsh"]
 mime_types: []
 platforms: ["Mac OS", "Windows"]

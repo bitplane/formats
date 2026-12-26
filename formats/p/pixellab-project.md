@@ -2,7 +2,7 @@
 id: pixellab-project
 name: "PixelLab project"
 also_known_as: ["PixelLab preset"]
-kinds: ["raster and vector", "catalogue or container"]
+kinds: ["raster", "vector", "document, catalogue or container"]
 extensions: ["plp"]
 mime_types: []
 platforms: ["Android"]

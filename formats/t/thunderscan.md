@@ -2,7 +2,7 @@
 id: thunderscan
 name: "ThunderScan"
 also_known_as: ["SCAN file"]
-kinds: ["raster image", "fax or scanned page"]
+kinds: ["raster", "fax or scanned page"]
 extensions: []
 mime_types: []
 platforms: ["Classic Mac OS"]

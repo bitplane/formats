@@ -2,7 +2,7 @@
 id: fastbid-sheet
 name: "FastBid Sheet"
 also_known_as: []
-kinds: ["raster and vector"]
+kinds: ["raster", "vector"]
 extensions: ["fbs"]
 mime_types: ["image/vnd.fastbidsheet"]
 platforms: []

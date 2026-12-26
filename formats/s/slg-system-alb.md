@@ -2,7 +2,7 @@
 id: slg-system-alb
 name: "SLG System ALB picture"
 also_known_as: ["ALB1"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["alb"]
 mime_types: []
 platforms: ["Windows"]

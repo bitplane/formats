@@ -2,7 +2,7 @@
 id: warcraft-2-war
 name: "Warcraft II archive (WAR)"
 also_known_as: ["maindat.war", "Warcraft II tileset"]
-kinds: ["catalogue or container", "game graphics, sprite or bitmap font"]
+kinds: ["document, catalogue or container", "game graphics, sprite or bitmap font"]
 extensions: ["war"]
 mime_types: []
 platforms: ["MS-DOS", "Windows", "Macintosh"]

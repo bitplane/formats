@@ -2,7 +2,7 @@
 id: microsoft-test-screen
 name: "Microsoft Test screen file"
 also_known_as: ["SCN", "WTS"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["scn", "wts"]
 mime_types: []
 platforms: ["Windows", "OS/2"]

@@ -2,7 +2,7 @@
 id: aperio-afi
 name: "Aperio fluorescence image list (AFI)"
 also_known_as: ["AFI"]
-kinds: ["scientific or geospatial", "catalogue or container"]
+kinds: ["scientific or geospatial", "document, catalogue or container"]
 extensions: ["afi"]
 mime_types: []
 platforms: ["Windows"]

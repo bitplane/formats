@@ -2,7 +2,7 @@
 id: pixelstyle-psdb
 name: "PixelStyle project"
 also_known_as: ["PSDB"]
-kinds: ["raster and vector"]
+kinds: ["raster", "vector"]
 extensions: ["psdb"]
 mime_types: []
 platforms: ["macOS"]

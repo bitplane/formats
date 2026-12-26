@@ -2,7 +2,7 @@
 id: brother-hbp
 name: "Brother HBP printer raster"
 also_known_as: ["Brother host-based raster", "Brother packed raster mode 1030"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["Brother laser printers"]

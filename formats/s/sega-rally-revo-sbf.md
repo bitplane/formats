@@ -2,7 +2,7 @@
 id: sega-rally-revo-sbf
 name: "SEGA Rally Revo data file and mesh (SBF)"
 also_known_as: ["SBZ1"]
-kinds: ["3D model or scene", "catalogue or container"]
+kinds: ["3D model or scene", "document, catalogue or container"]
 extensions: ["sbf", "mesh"]
 mime_types: []
 platforms: ["Windows", "PlayStation 3"]

@@ -2,7 +2,7 @@
 id: nippon-safes-graphics
 name: "Nippon Safes Inc. graphics (Parallaction)"
 also_known_as: []
-kinds: ["raster", "game graphics, sprite or bitmap font", "animation", "catalogue or container"]
+kinds: ["raster", "game graphics, sprite or bitmap font", "animation", "document, catalogue or container"]
 extensions: ["cnv", "dyn", "slide", "msk", "talk"]
 mime_types: []
 platforms: ["MS-DOS", "Amiga"]

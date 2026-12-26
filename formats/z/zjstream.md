@@ -2,7 +2,7 @@
 id: zjstream
 name: "Zenographics ZjStream"
 also_known_as: ["ZJS", "ZjStream wire protocol"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: ["zjs"]
 mime_types: []
 platforms: ["laser printers of HP, Minolta, QMS and others"]

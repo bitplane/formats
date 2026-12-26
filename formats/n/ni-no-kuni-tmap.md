@@ -2,7 +2,7 @@
 id: ni-no-kuni-tmap
 name: "Ni no Kuni map picture (TMAP)"
 also_known_as: ["TMAP"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: []
 mime_types: []
 platforms: ["Nintendo DS"]

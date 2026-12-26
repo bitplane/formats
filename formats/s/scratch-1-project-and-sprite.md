@@ -2,7 +2,7 @@
 id: scratch-1-project-and-sprite
 name: "Scratch 1 project and sprite"
 also_known_as: ["Scratch 1.4 project", "BYOB sprite", "Scratch object table"]
-kinds: ["raster image", "animation"]
+kinds: ["raster", "animation"]
 extensions: ["sb", "sprite"]
 mime_types: []
 platforms: []

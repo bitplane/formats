@@ -2,7 +2,7 @@
 id: avro-keyboard-skin
 name: "Avro Keyboard skin"
 also_known_as: ["AvroSkin"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["avroskin"]
 mime_types: []
 platforms: ["Windows"]

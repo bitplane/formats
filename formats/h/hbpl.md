@@ -2,7 +2,7 @@
 id: hbpl
 name: "HBPL (Host Based Printer Language)"
 also_known_as: ["HBPL version 1", "HBPL version 2", "HBPL2"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["colour printers of Dell, Epson, Fuji Xerox and Xerox"]

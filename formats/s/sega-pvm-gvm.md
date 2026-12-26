@@ -2,7 +2,7 @@
 id: sega-pvm-gvm
 name: "PVM and GVM texture archives"
 also_known_as: ["PVMH", "GVMH"]
-kinds: ["catalogue or container", "texture"]
+kinds: ["document, catalogue or container", "texture"]
 extensions: ["pvm", "gvm"]
 mime_types: []
 platforms: ["Dreamcast", "GameCube", "Windows"]

@@ -2,7 +2,7 @@
 id: sega-saturn-dgt
 name: "Sega Saturn DGT and DGT2"
 also_known_as: ["DGT", "DGT2", "Sega DIGITIZER 3"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["Classic Mac OS", "Sega Saturn"]

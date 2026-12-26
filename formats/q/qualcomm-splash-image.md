@@ -2,7 +2,7 @@
 id: qualcomm-splash-image
 name: "Qualcomm splash image"
 also_known_as: ["splash.img"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["img"]
 mime_types: []
 platforms: ["Android"]

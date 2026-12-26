@@ -2,7 +2,7 @@
 id: icewm-theme
 name: "IceWM theme"
 also_known_as: []
-kinds: ["catalogue or container"]
+kinds: ["document, catalogue or container"]
 extensions: ["theme"]
 mime_types: []
 platforms: ["Linux", "Unix"]

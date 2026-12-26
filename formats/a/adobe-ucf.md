@@ -2,7 +2,7 @@
 id: adobe-ucf
 name: "Adobe Universal Container Format (UCF)"
 also_known_as: ["UCF", "DCXUCF"]
-kinds: ["catalogue or container"]
+kinds: ["document, catalogue or container"]
 extensions: ["xd", "dn", "idml", "mars", "xfl"]
 mime_types: []
 platforms: ["Windows", "macOS"]

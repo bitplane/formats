@@ -2,7 +2,7 @@
 id: bd-pathway-exp
 name: "BD Pathway experiment"
 also_known_as: ["Experiment.exp"]
-kinds: ["scientific or geospatial", "catalogue or container"]
+kinds: ["scientific or geospatial", "document, catalogue or container"]
 extensions: ["exp"]
 mime_types: []
 platforms: ["Windows"]

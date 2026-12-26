@@ -2,7 +2,7 @@
 id: schlumberger-pds-well-log-picture
 name: "Schlumberger PDS (well log picture)"
 also_known_as: ["PDS"]
-kinds: ["raster and vector"]
+kinds: ["raster", "vector"]
 extensions: ["pds"]
 mime_types: []
 platforms: ["Windows"]

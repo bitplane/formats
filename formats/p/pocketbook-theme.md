@@ -2,7 +2,7 @@
 id: pocketbook-theme
 name: "PocketBook Theme"
 also_known_as: ["pbt"]
-kinds: ["raster", "icon or cursor", "catalogue or container"]
+kinds: ["raster", "icon or cursor", "document, catalogue or container"]
 extensions: ["pbt"]
 mime_types: []
 platforms: ["PocketBook e-book readers"]

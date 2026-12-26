@@ -2,7 +2,7 @@
 id: mmfw-resource-file
 name: "MMFW resource file"
 also_known_as: ["MMFW Pictures"]
-kinds: ["raster image", "game graphics, sprite or bitmap font"]
+kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["mmp", "pic", "mma", "mms", "snd"]
 mime_types: []
 platforms: []

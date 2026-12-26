@@ -2,7 +2,7 @@
 id: zx-spectrum-z80
 name: "ZX Spectrum snapshot (Z80)"
 also_known_as: [".z80 snapshot"]
-kinds: ["catalogue or container"]
+kinds: ["document, catalogue or container"]
 extensions: ["z80"]
 mime_types: []
 platforms: ["ZX Spectrum"]

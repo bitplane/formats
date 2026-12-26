@@ -2,7 +2,7 @@
 id: microsoft-agent-character
 name: "Microsoft Agent character"
 also_known_as: ["ACS", "ACF", "ACA", "AAF", "MSAgent character"]
-kinds: ["animation", "catalogue or container"]
+kinds: ["animation", "document, catalogue or container"]
 extensions: ["acs", "acf", "aca", "aaf"]
 mime_types: []
 platforms: ["Windows"]

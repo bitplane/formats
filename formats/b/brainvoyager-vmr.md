@@ -2,7 +2,7 @@
 id: brainvoyager-vmr
 name: "BrainVoyager volume (VMR and V16)"
 also_known_as: ["BrainVoyager VMR", "BrainVoyager V16", "BrainVoyager QX anatomical 3D data set"]
-kinds: ["scientific or geospatial, raster"]
+kinds: ["scientific or geospatial", "raster"]
 extensions: ["vmr", "v16"]
 mime_types: []
 platforms: ["Windows", "Linux", "macOS"]

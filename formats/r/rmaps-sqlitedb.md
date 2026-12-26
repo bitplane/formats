@@ -2,7 +2,7 @@
 id: rmaps-sqlitedb
 name: "RMaps, BigPlanet and OsmAnd map database (SQLITEDB)"
 also_known_as: ["RMaps SQLite", "BigPlanet SQLite", "OsmAnd SQLite"]
-kinds: ["scientific or geospatial", "catalogue or container"]
+kinds: ["scientific or geospatial", "document, catalogue or container"]
 extensions: ["sqlitedb"]
 mime_types: []
 platforms: ["Android"]

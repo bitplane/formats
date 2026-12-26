@@ -2,7 +2,7 @@
 id: aimp-skin-project
 name: "AIMP skin project (ACSJ)"
 also_known_as: ["ACLIMG32", "AIMP Skin Editor project"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["acs5proj"]
 mime_types: []
 platforms: ["Windows"]

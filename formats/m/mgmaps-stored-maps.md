@@ -2,7 +2,7 @@
 id: mgmaps-stored-maps
 name: "MGMaps stored maps (MGM)"
 also_known_as: ["Mobile GMaps", "MyTrails maps"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["mgm"]
 mime_types: []
 platforms: ["mobile phones"]

@@ -2,7 +2,7 @@
 id: halic
 name: "HALIC image"
 also_known_as: ["High Availability Lossless Image Compression"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: ["halic"]
 mime_types: []
 platforms: ["Windows", "Linux"]

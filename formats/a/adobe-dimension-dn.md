@@ -2,7 +2,7 @@
 id: adobe-dimension-dn
 name: "Adobe Dimension document"
 also_known_as: ["DN", "Project Felix document"]
-kinds: ["3D model or scene", "catalogue or container"]
+kinds: ["3D model or scene", "document, catalogue or container"]
 extensions: ["dn"]
 mime_types: ["model/vnd.adobe.dn+dcxucf", "3d/vnd.adobe.dn+dcxucf", "3D/vnd.adobe.dn+dcx"]
 platforms: ["Windows", "macOS"]

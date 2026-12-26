@@ -2,7 +2,7 @@
 id: azdrawing-adw
 name: "AzDrawing picture (ADW)"
 also_known_as: ["ADW", "AZDWDAT"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: ["adw"]
 mime_types: []
 platforms: ["Linux"]

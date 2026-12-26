@@ -2,7 +2,7 @@
 id: firefox-complete-theme
 name: "Firefox complete theme"
 also_known_as: ["Mozilla Firebird theme", "Mozilla skin"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["jar"]
 mime_types: []
 platforms: []

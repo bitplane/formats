@@ -2,7 +2,7 @@
 id: egagraph
 name: "id Software graphics file (EGAGRAPH)"
 also_known_as: ["CGAGRAPH", "EGA graphics library", "KDREAMS.EGA"]
-kinds: ["raster", "game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["raster", "game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["ck4", "ck5", "ck6", "c3d", "abs", "apc", "bm1", "ega", "cga"]
 mime_types: []
 platforms: ["DOS"]

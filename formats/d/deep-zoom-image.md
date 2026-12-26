@@ -2,7 +2,7 @@
 id: deep-zoom-image
 name: "Deep Zoom Image"
 also_known_as: ["DZI", "Deep Zoom Collection", "Seadragon image"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: ["dzi", "dzc", "xml"]
 mime_types: []
 platforms: []

@@ -2,7 +2,7 @@
 id: ulead-iphoto-template
 name: "Ulead iPhoto Plus template"
 also_known_as: ["TPL"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["tpl"]
 mime_types: []
 platforms: ["Windows"]

@@ -2,7 +2,7 @@
 id: swatchbooker-palette
 name: "SwatchBooker palette"
 also_known_as: ["SBZ"]
-kinds: ["vector", "raster", "catalogue or container"]
+kinds: ["vector", "raster", "document, catalogue or container"]
 extensions: ["sbz"]
 mime_types: ["application/swatchbook"]
 platforms: ["Linux", "Windows", "Mac"]

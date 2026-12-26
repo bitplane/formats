@@ -2,7 +2,7 @@
 id: xuse-eb0
 name: "Xuse Eb0"
 also_known_as: ["Eb0", "SZ3", "DARC0091"]
-kinds: ["game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: []
 mime_types: []
 platforms: ["PlayStation 2"]

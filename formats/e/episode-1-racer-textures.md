@@ -2,7 +2,7 @@
 id: episode-1-racer-textures
 name: "Star Wars Episode I: Racer textures and sprites"
 also_known_as: []
-kinds: ["raster", "texture", "game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["raster", "texture", "game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["bin"]
 mime_types: []
 platforms: ["Windows", "Nintendo 64"]

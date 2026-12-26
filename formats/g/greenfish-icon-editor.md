@@ -2,7 +2,7 @@
 id: greenfish-icon-editor
 name: "Greenfish Icon Editor Pro document"
 also_known_as: ["GFIE", "GFI"]
-kinds: ["icon or cursor", "raster image"]
+kinds: ["icon or cursor", "raster"]
 extensions: ["gfi", "gfie"]
 mime_types: []
 platforms: ["Windows"]

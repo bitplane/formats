@@ -2,7 +2,7 @@
 id: photoshop-custom-shape-csh
 name: "Photoshop custom shapes (CSH)"
 also_known_as: ["Adobe Photoshop Custom Shape"]
-kinds: ["vector", "catalogue or container"]
+kinds: ["vector", "document, catalogue or container"]
 extensions: ["csh"]
 mime_types: []
 platforms: ["Windows", "Macintosh"]

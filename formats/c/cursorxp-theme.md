@@ -2,7 +2,7 @@
 id: cursorxp-theme
 name: "CursorXP theme"
 also_known_as: ["Stardock CursorXP theme"]
-kinds: ["icon or cursor", "animation", "catalogue or container"]
+kinds: ["icon or cursor", "animation", "document, catalogue or container"]
 extensions: ["CurXPTheme"]
 mime_types: []
 platforms: ["Windows"]

@@ -2,7 +2,7 @@
 id: windows-res
 name: "Windows compiled resource file (RES)"
 also_known_as: ["RES", "compiled resources"]
-kinds: ["icon or cursor", "raster", "catalogue or container"]
+kinds: ["icon or cursor", "raster", "document, catalogue or container"]
 extensions: ["res"]
 mime_types: []
 platforms: ["Windows"]

@@ -2,7 +2,7 @@
 id: huawei-theme
 name: "Huawei and Honor Phone Theme"
 also_known_as: ["EMUI theme", "hwt", "hnt"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["hwt", "hnt"]
 mime_types: []
 platforms: ["Android"]

@@ -2,7 +2,7 @@
 id: emote-dref
 name: "DREF layered picture"
 also_known_as: ["DREF"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["dref"]
 mime_types: []
 platforms: ["Windows"]

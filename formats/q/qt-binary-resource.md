@@ -2,7 +2,7 @@
 id: qt-binary-resource
 name: "Qt binary resource file"
 also_known_as: ["RCC file", "compiled Qt resource collection"]
-kinds: ["catalogue or container"]
+kinds: ["document, catalogue or container"]
 extensions: ["rcc"]
 mime_types: []
 platforms: ["Windows", "Linux", "macOS"]

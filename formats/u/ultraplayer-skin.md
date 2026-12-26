@@ -2,7 +2,7 @@
 id: ultraplayer-skin
 name: "UltraPlayer skin"
 also_known_as: ["USK"]
-kinds: ["raster", "catalogue or container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["usk"]
 mime_types: []
 platforms: ["Windows"]

@@ -2,7 +2,7 @@
 id: linar-thumbnails
 name: "Linar thumbnail file (DVI)"
 also_known_as: ["DVI"]
-kinds: ["raster", "container"]
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["dvi"]
 mime_types: []
 platforms: ["Windows"]

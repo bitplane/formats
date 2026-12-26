@@ -2,7 +2,7 @@
 id: spectra-zx-spectrum
 name: "SPECTRA screen (ZX Spectrum)"
 also_known_as: ["SPECTRA attribute mode picture"]
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: ["bin"]
 mime_types: []
 platforms: ["ZX Spectrum"]

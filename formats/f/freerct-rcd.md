@@ -2,7 +2,7 @@
 id: freerct-rcd
 name: "FreeRCT data file (RCD)"
 also_known_as: ["RCD", "RCDF"]
-kinds: ["raster", "game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["raster", "game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["rcd"]
 mime_types: []
 platforms: ["Linux", "Windows", "macOS"]

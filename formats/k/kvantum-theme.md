@@ -2,7 +2,7 @@
 id: kvantum-theme
 name: "Kvantum theme"
 also_known_as: ["kvconfig"]
-kinds: ["catalogue or container", "vector"]
+kinds: ["document, catalogue or container", "vector"]
 extensions: ["kvconfig"]
 mime_types: []
 platforms: ["Linux", "Unix"]

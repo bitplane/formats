@@ -2,7 +2,7 @@
 id: chrysalisp-cpm
 name: "ChrysaLisp pixmap (CPM)"
 also_known_as: ["CPM", "FLM"]
-kinds: ["raster image", "animation"]
+kinds: ["raster", "animation"]
 extensions: ["cpm", "flm"]
 mime_types: []
 platforms: ["ChrysaLisp"]

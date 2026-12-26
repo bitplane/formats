@@ -2,7 +2,7 @@
 id: nintendo-3ds-banner-cbmd
 name: "Nintendo 3DS banner (CBMD)"
 also_known_as: ["CTR Banner Model Data", "BNR"]
-kinds: ["catalogue or container", "3D model or scene"]
+kinds: ["document, catalogue or container", "3D model or scene"]
 extensions: ["bnr", "cbmd"]
 mime_types: []
 platforms: ["Nintendo 3DS"]

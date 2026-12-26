@@ -2,7 +2,7 @@
 id: star-jj-100
 name: "Star JJ-100 printer raster"
 also_known_as: []
-kinds: ["raster image"]
+kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["Star JJ-100 printer"]

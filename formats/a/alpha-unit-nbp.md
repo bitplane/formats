@@ -2,7 +2,7 @@
 id: alpha-unit-nbp
 name: "Alpha Unit NBP"
 also_known_as: ["MLH", "NFP"]
-kinds: ["game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["nbp", "mlh", "nfp"]
 mime_types: []
 platforms: ["PlayStation 2"]

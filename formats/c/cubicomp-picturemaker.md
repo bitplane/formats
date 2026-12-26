@@ -2,7 +2,7 @@
 id: cubicomp-picturemaker
 name: "Cubicomp PictureMaker"
 also_known_as: ["PictureMaker", ".r8 .g8 .b8 files"]
-kinds: ["raster image", "texture"]
+kinds: ["raster", "texture"]
 extensions: ["r8", "g8", "b8", "a8"]
 mime_types: []
 platforms: []

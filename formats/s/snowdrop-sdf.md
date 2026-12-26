@@ -2,7 +2,7 @@
 id: snowdrop-sdf
 name: "SDF package with textures (Snowdrop engine)"
 also_known_as: ["SDFTOC", "SDFDATA"]
-kinds: ["catalogue or container", "texture"]
+kinds: ["document, catalogue or container", "texture"]
 extensions: ["sdftoc", "sdfdata"]
 mime_types: []
 platforms: ["Windows", "Nintendo Switch"]

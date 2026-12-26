@@ -2,7 +2,7 @@
 id: thunderstone-cmp
 name: "Thunderstone CMP"
 also_known_as: ["CMP", "G2D", "NOAH"]
-kinds: ["game graphics, sprite or bitmap font", "catalogue or container"]
+kinds: ["game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["cmp", "bmp", "g2d"]
 mime_types: []
 platforms: ["PlayStation 2"]

@@ -2,7 +2,7 @@
 id: clarisdraw-library
 name: "ClarisDraw clip art library"
 also_known_as: ["CLB"]
-kinds: ["vector", "catalogue or container"]
+kinds: ["vector", "document, catalogue or container"]
 extensions: ["clb"]
 mime_types: []
 platforms: ["Windows", "Macintosh"]
