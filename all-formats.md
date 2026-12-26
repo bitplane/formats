@@ -1,6 +1,6 @@
 # All formats
 
-5297 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+5298 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -1111,6 +1111,7 @@
 | ~1993 | [Atari ST GEMView MGF](formats/a/atari-st-gemview-mgf.md) | mgf | raster | nothing found |
 | 1993 | [AWD (At Work Document)](formats/a/awd-at-work-document.md) | awd | fax or scanned page | open tool |
 | <=1993 | [Baron Baldric graphics](formats/b/baron-baldric-graphics.md) | spr chr int opr key ico fnt | raster, game graphics, sprite or bitmap font | AI-written decoder only |
+| 1993 | [bCAD drawing (version 1)](formats/b/bcad-drawing.md) | bdf mcr | vector | original software |
 | ~1993 | [Bitplane Imaris IMS](formats/b/bitplane-imaris-ims.md) | ims | scientific or geospatial | open tool |
 | ~1993 | [BMG (Bert's Coloring Programs)](formats/b/bmg-bert-s-coloring-programs.md) | bmg ibg | raster | open tool |
 | ~1993 | [BRender PIX](formats/b/brender-pix.md) | pix | texture | open tool |
@@ -5875,6 +5876,7 @@
 - BDF: see [Brother embroidery file (BDF)](formats/b/brother-bdf-embroidery.md)
 - BDF: see [Glyph Bitmap Distribution Format (BDF)](formats/g/glyph-bitmap-distribution-format.md)
 - BDF: see [Nastran bulk data](formats/n/nastran-bulk-data.md)
+- BDF: see [bCAD drawing (version 1)](formats/b/bcad-drawing.md)
 - BDL4: see [Nintendo J3D model (BMD, BDL)](formats/n/nintendo-j3d-bmd-bdl.md)
 - BDP: see [C64 Boogie Down Paint](formats/c/c64-boogie-down-paint.md)
 - BDV: see [BigDataViewer XML + HDF5](formats/b/bigdataviewer-xml-hdf5.md)
@@ -11131,6 +11133,7 @@
 - b13_fli: see [Films of Bureau 13](formats/b/bureau-13-video.md)
 - b13_gl: see [Films of Bureau 13](formats/b/bureau-13-video.md)
 - b3dm: see [3D Tiles tile files](formats/0-9/3d-tiles.md)
+- bCAD macro: see [bCAD drawing (version 1)](formats/b/bcad-drawing.md)
 - banner.bin: see [Nintendo DS banner](formats/n/nintendo-ds-banner.md)
 - banner.bin: see [Wii save banner (WIBN)](formats/n/nintendo-wii-save-banner.md)
 - banner.sav: see [Nintendo DS banner](formats/n/nintendo-ds-banner.md)
