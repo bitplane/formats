@@ -1,6 +1,6 @@
 # All formats
 
-5301 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+5302 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -2375,6 +2375,7 @@
 | >=2001 | [GameCube memory card save (GCI)](formats/g/gamecube-memory-card-save.md) | gci gcs sav | raster, icon or cursor, animation | open tool |
 | <=2001 | [GLF 3D font](formats/g/glf-3d-font.md) | glf | game graphics, sprite or bitmap font | open tool |
 | <=2001 | [Gothic ZTEX texture](formats/g/gothic-ztex.md) | tex | texture | open tool; library |
+| <=2001 | [Gran Turismo texture (Tex1)](formats/g/gran-turismo-tex1.md) | img | texture | open tool |
 | <=2001 | [Granny 3D model, version 1 (GRN)](formats/g/granny-grn.md) | grn | 3D model or scene, animation | open tool |
 | ~2001 | [GraphicsGale GAL](formats/g/graphicsgale-gal.md) | gal | raster, animation | open tool |
 | <=2001 | [GrayPaint](formats/g/graypaint.md) | pdb | raster | closed program only |
@@ -7488,6 +7489,7 @@
 - GrFn: see [Palm GrayFont](formats/p/palm-grayfont.md)
 - GrafX2 autoloading BIN: see [Thomson self-loading screen](formats/t/thomson-self-loading-screen.md)
 - Graffiti: see [Thomson MAP picture (SAVEP, TO-SNAP, PPM, Graffiti)](formats/t/thomson-map.md)
+- Gran Turismo IMG: see [Gran Turismo texture (Tex1)](formats/g/gran-turismo-tex1.md)
 - Granite Image Printer Driver: see [GIPD (Granite Image Printer Driver)](formats/g/gipd.md)
 - Granny 1 file: see [Granny 3D model, version 1 (GRN)](formats/g/granny-grn.md)
 - Granny V1: see [Granny 3D model, version 1 (GRN)](formats/g/granny-grn.md)
@@ -10495,6 +10497,7 @@
 - Texture Palette Library: see [Nintendo Wii TPL](formats/n/nintendo-wii-tpl.md)
 - TexturePack4: see [X Motor Racing texture pack](formats/x/x-motor-racing-trc.md)
 - TexturePackDDS2: see [X Motor Racing texture pack](formats/x/x-motor-racing-trc.md)
+- TextureSet1: see [Gran Turismo texture (Tex1)](formats/g/gran-turismo-tex1.md)
 - The Bard's Tale TEX: see [Snowblind TEX texture](formats/s/snowblind-tex.md)
 - The Blues Brothers sprite: see [The Blues Brothers graphics](formats/b/blues-brothers-sprites.md)
 - The Elder Scrolls Adventures: Redguard palette: see [Redguard palette (COL)](formats/r/redguard-col.md)
