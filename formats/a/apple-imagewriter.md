@@ -7,7 +7,7 @@ extensions: []
 mime_types: []
 platforms: ["Apple Dot Matrix Printer", "ImageWriter", "ImageWriter II", "ImageWriter LQ"]
 developers: ["Apple"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

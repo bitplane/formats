@@ -7,7 +7,7 @@ extensions: ["sprite"]
 mime_types: []
 platforms: ["Windows", "Linux", "Mac OS X"]
 developers: ["SuperTux team"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

@@ -7,7 +7,7 @@ extensions: ["nil"]
 mime_types: []
 platforms: ["Windows"]
 developers: []
-first_released: "1991?"
+first_released: "?1991"
 date_basis: "sourced"
 registry_ids:
   just_solve: "Icon library (Norton Icon Editor)"

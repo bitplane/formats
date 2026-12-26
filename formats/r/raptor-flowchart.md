@@ -7,7 +7,7 @@ extensions: ["rap"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Martin Carlisle and others"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

@@ -7,7 +7,7 @@ extensions: ["apd"]
 mime_types: []
 platforms: ["Linux", "Windows"]
 developers: ["Azel"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

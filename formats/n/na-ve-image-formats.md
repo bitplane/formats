@@ -7,8 +7,8 @@ extensions: ["nie", "nii", "nia"]
 mime_types: ["image/nie", "image/nii", "image/nia"]
 platforms: []
 developers: ["Google (Wuffs project)"]
-first_released: "2018 (draft)"
-date_basis: "sourced"
+first_released: "2018"
+date_basis: "sourced; a draft"
 registry_ids:
   just_solve: "Naïve Image Formats"
   pronom: []

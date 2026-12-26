@@ -7,8 +7,8 @@ extensions: ["pic"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Pegasus Imaging"]
-first_released: "<=1998?"
-date_basis: "sourced"
+first_released: "?1998"
+date_basis: "sourced; 1998 or earlier, uncertain"
 registry_ids:
   just_solve: "Pegasus PIC2"
   pronom: []

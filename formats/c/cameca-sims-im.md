@@ -7,7 +7,7 @@ extensions: ["im"]
 mime_types: []
 platforms: []
 developers: ["Cameca"]
-first_released: "unknown"
+first_released: ""
 date_basis: "the readers give no date"
 registry_ids:
   just_solve: ""

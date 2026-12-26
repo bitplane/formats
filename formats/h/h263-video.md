@@ -7,8 +7,8 @@ extensions: ["h263"]
 mime_types: []
 platforms: ["any"]
 developers: ["ITU-T"]
-first_released: "1996-03"
-date_basis: "sourced: [Wikipedia](https://en.wikipedia.org/wiki/H.263), first published"
+first_released: "1996"
+date_basis: "sourced: [Wikipedia](https://en.wikipedia.org/wiki/H.263), first published; 1996-03"
 registry_ids:
   just_solve: ""
   pronom: []

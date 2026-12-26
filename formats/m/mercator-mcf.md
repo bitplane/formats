@@ -7,7 +7,7 @@ extensions: ["dto", "mcf"]
 mime_types: []
 platforms: []
 developers: ["STAR-APIC", "1Spatial"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

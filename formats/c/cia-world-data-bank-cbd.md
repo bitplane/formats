@@ -7,7 +7,7 @@ extensions: ["cbd"]
 mime_types: []
 platforms: []
 developers: ["Brian Reid, Digital Equipment Corporation (Decwrl)"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

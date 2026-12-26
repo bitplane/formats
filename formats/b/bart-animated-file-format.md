@@ -7,7 +7,7 @@ extensions: ["aff"]
 mime_types: []
 platforms: []
 developers: ["Jonas Lext", "Ulf Assarsson", "Tomas Möller"]
-first_released: "=2000"
+first_released: "2000"
 date_basis: "sourced: the draft is dated 15 May 2000"
 registry_ids:
   just_solve: ""

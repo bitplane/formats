@@ -7,7 +7,7 @@ extensions: ["sys", "icn", "ico"]
 mime_types: []
 platforms: ["PlayStation 2"]
 developers: ["Sony"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

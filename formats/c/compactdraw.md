@@ -7,7 +7,7 @@ extensions: ["idr"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["MediaChance"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

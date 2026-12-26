@@ -7,7 +7,7 @@ extensions: ["oct"]
 mime_types: []
 platforms: []
 developers: ["Optovue"]
-first_released: "unknown"
+first_released: ""
 date_basis: "the reader gives no date"
 registry_ids:
   just_solve: ""

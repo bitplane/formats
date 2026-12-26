@@ -7,7 +7,7 @@ extensions: ["vga"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Matthew Hildebrand"]
-first_released: "1992?"
+first_released: "?1992"
 date_basis: "sourced"
 registry_ids:
   just_solve: "Draw256"

@@ -7,7 +7,7 @@ extensions: ["bnr", "app"]
 mime_types: []
 platforms: ["Nintendo Wii"]
 developers: ["Nintendo"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

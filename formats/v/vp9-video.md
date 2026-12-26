@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["any"]
 developers: ["Google"]
-first_released: "2013-06-17"
-date_basis: "sourced: [Wikipedia](https://en.wikipedia.org/wiki/VP9)"
+first_released: "2013"
+date_basis: "sourced: [Wikipedia](https://en.wikipedia.org/wiki/VP9); 2013-06-17"
 registry_ids:
   just_solve: ""
   pronom: []

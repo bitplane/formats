@@ -7,7 +7,7 @@ extensions: ["mtx", "mtz", "mts"]
 mime_types: []
 platforms: ["Windows", "Mac OS"]
 developers: ["MetaCreations", "Viewpoint Corporation"]
-first_released: "<=>=1999"
+first_released: "?1999"
 date_basis: "sourced limit: the year in which MetaCreations put its money into the new MetaStream"
 registry_ids:
   just_solve: ""

@@ -7,7 +7,7 @@ extensions: ["fdb"]
 mime_types: []
 platforms: []
 developers: ["Extensis Inc."]
-first_released: "~1992?"
+first_released: "?1992"
 date_basis: "sourced"
 registry_ids:
   just_solve: "Portfolio catalog"

@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["Plan 9"]
 developers: ["Bell Labs"]
-first_released: "1980s?"
-date_basis: "sourced"
+first_released: "?1989"
+date_basis: "sourced; 1980s, uncertain"
 registry_ids:
   just_solve: "Plan 9 Image"
   pronom: []

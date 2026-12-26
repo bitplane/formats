@@ -7,7 +7,7 @@ extensions: ["pdt"]
 mime_types: []
 platforms: []
 developers: ["Zeiss"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

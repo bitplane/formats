@@ -7,8 +7,8 @@ extensions: ["indd", "indt"]
 mime_types: []
 platforms: ["Windows", "macOS"]
 developers: ["Adobe"]
-first_released: "1999-08-31"
-date_basis: "sourced: [Wikipedia](https://en.wikipedia.org/wiki/Adobe_InDesign) for the first version of InDesign"
+first_released: "1999"
+date_basis: "sourced: [Wikipedia](https://en.wikipedia.org/wiki/Adobe_InDesign) for the first version of InDesign; 1999-08-31"
 registry_ids:
   just_solve: ""
   pronom: []

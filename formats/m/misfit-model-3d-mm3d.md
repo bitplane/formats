@@ -7,8 +7,8 @@ extensions: ["mm3d"]
 mime_types: []
 platforms: ["Linux", "Windows", "macOS"]
 developers: ["Kevin Worcester"]
-first_released: "2004..2009"
-date_basis: "period in which Kevin Worcester developed Misfit Model 3D, as given by the site of Maverick Model 3D; the year of the file format itself was not found"
+first_released: "<=2009"
+date_basis: "period in which Kevin Worcester developed Misfit Model 3D, as given by the site of Maverick Model 3D; the year of the file format itself was not found; between 2004 and 2009"
 registry_ids:
   just_solve: ""
   pronom: []

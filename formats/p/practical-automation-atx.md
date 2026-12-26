@@ -7,7 +7,7 @@ extensions: []
 mime_types: []
 platforms: ["Practical Automation ticket and label printers"]
 developers: ["Practical Automation"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

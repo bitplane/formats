@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["ZX Spectrum", "Sinclair QL", "Amstrad CPC", "Amstrad PCW"]
 developers: ["Tasman Software"]
-first_released: ">=1983, <=1987"
-date_basis: "sourced limit: the years that a later collector gives for the fonts"
+first_released: "<=1987"
+date_basis: "sourced limit: the years that a later collector gives for the fonts; between 1983 and 1987"
 registry_ids:
   just_solve: ""
   pronom: []

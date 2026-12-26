@@ -7,8 +7,8 @@ extensions: ["flm", "mflm"]
 mime_types: []
 platforms: ["Windows", "Amiga"]
 developers: ["Black Belt Systems"]
-first_released: "<=1993-02"
-date_basis: "sourced limit: the date of the first Amiga loader for it"
+first_released: "<=1993"
+date_basis: "sourced limit: the date of the first Amiga loader for it; 1993-02"
 registry_ids:
   just_solve: ""
   pronom: []

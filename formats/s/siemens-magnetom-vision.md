@@ -7,7 +7,7 @@ extensions: ["ima"]
 mime_types: []
 platforms: []
 developers: ["Siemens"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

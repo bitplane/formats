@@ -7,8 +7,8 @@ extensions: ["tvg", "tvgt"]
 mime_types: ["image/tinyvg"]
 platforms: []
 developers: ["Felix Queißner"]
-first_released: "2021 (draft)"
-date_basis: "sourced"
+first_released: "2021"
+date_basis: "sourced; a draft"
 registry_ids:
   just_solve: "TinyVG"
   pronom: []

@@ -7,7 +7,7 @@ extensions: []
 mime_types: []
 platforms: ["Fujitsu FMPR printers"]
 developers: ["Fujitsu"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

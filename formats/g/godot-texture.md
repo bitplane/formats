@@ -7,8 +7,8 @@ extensions: ["stex", "ctex"]
 mime_types: []
 platforms: ["Godot Engine"]
 developers: []
-first_released: "2018-01-29"
-date_basis: "sourced"
+first_released: "2018"
+date_basis: "sourced; 2018-01-29"
 registry_ids:
   just_solve: ""
   pronom: []

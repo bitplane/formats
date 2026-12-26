@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["any"]
 developers: ["On2 Technologies"]
-first_released: "2003-05"
-date_basis: "sourced: [Wikipedia](https://en.wikipedia.org/wiki/VP6)"
+first_released: "2003"
+date_basis: "sourced: [Wikipedia](https://en.wikipedia.org/wiki/VP6); 2003-05"
 registry_ids:
   just_solve: ""
   pronom: []

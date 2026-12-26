@@ -7,7 +7,7 @@ extensions: ["oct"]
 mime_types: []
 platforms: []
 developers: ["Bioptigen"]
-first_released: "unknown"
+first_released: ""
 date_basis: "the readers give no date"
 registry_ids:
   just_solve: ""

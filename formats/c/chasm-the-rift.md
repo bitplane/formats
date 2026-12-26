@@ -7,7 +7,7 @@ extensions: ["obj"]
 mime_types: []
 platforms: ["DOS", "Windows"]
 developers: ["Action Forms"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

@@ -7,7 +7,7 @@ extensions: ["monopic"]
 mime_types: []
 platforms: ["macOS"]
 developers: ["Helftone"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

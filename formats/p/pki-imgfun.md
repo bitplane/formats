@@ -7,8 +7,8 @@ extensions: ["pki"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Chin-Chi Hsu, Speedy Software"]
-first_released: "1993-04-17"
-date_basis: "sourced"
+first_released: "1993"
+date_basis: "sourced; 1993-04-17"
 registry_ids:
   just_solve: "PKI (ImgFun)"
   pronom: []

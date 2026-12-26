@@ -7,7 +7,7 @@ extensions: []
 mime_types: []
 platforms: ["Tektronix 4695 and 4696 printers"]
 developers: ["Tektronix"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

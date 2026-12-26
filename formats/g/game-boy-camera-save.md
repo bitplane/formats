@@ -7,7 +7,7 @@ extensions: ["sav", "srm"]
 mime_types: []
 platforms: ["Game Boy", "Windows"]
 developers: ["Nintendo"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source for the year read"
 registry_ids:
   just_solve: ""

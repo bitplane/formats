@@ -7,8 +7,8 @@ extensions: ["flf"]
 mime_types: []
 platforms: ["Commodore 64", "VIC-20", "Amiga", "Atari ST", "Amstrad CPC", "DOS"]
 developers: []
-first_released: "2018 to 2019"
-date_basis: "sourced: the source code went online in May 2018, and RECOIL read the format in November 2019"
+first_released: "<=2019"
+date_basis: "sourced: the source code went online in May 2018, and RECOIL read the format in November 2019; between 2018 and 2019"
 registry_ids:
   just_solve: "Turbo Rascal Syntax Error"
   pronom: []

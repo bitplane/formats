@@ -7,8 +7,8 @@ extensions: ["da4", "psc"]
 mime_types: []
 platforms: ["Atari ST/STE"]
 developers: []
-first_released: "1989-1991"
-date_basis: "sourced"
+first_released: "<=1991"
+date_basis: "sourced; between 1989 and 1991"
 registry_ids:
   just_solve: "PaintShop (Atari ST)"
   pronom: ["fmt/1733"]

@@ -7,7 +7,7 @@ extensions: ["ebmp"]
 mime_types: []
 platforms: []
 developers: ["AviSynth developers"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

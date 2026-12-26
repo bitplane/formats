@@ -7,7 +7,7 @@ extensions: ["epgz", "epz", "ep"]
 mime_types: []
 platforms: ["Windows, Linux, macOS"]
 developers: ["Evolus"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

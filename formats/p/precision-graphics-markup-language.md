@@ -7,8 +7,8 @@ extensions: ["pgml"]
 mime_types: []
 platforms: []
 developers: ["Adobe, IBM, Netscape, Sun Microsystems"]
-first_released: "1998-04-10"
-date_basis: "sourced"
+first_released: "1998"
+date_basis: "sourced; 1998-04-10"
 registry_ids:
   just_solve: "Precision Graphics Markup Language"
   pronom: []

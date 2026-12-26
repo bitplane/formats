@@ -7,7 +7,7 @@ extensions: ["txt", "asc"]
 mime_types: []
 platforms: []
 developers: ["NV5 Geospatial Solutions"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

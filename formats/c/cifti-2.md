@@ -7,7 +7,7 @@ extensions: ["dconn.nii", "dtseries.nii", "dscalar.nii", "dlabel.nii", "pconn.ni
 mime_types: []
 platforms: []
 developers: []
-first_released: "unknown"
+first_released: ""
 date_basis: "the reader gives no date"
 registry_ids:
   just_solve: ""

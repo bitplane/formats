@@ -7,7 +7,7 @@ extensions: ["uxf"]
 mime_types: []
 platforms: []
 developers: ["UMLet"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source; the program's web page says it has been made since 2001"
 registry_ids:
   just_solve: ""

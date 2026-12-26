@@ -7,7 +7,7 @@ extensions: ["lvs"]
 mime_types: []
 platforms: ["Lvov PK-01"]
 developers: []
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

@@ -7,7 +7,7 @@ extensions: ["oxo"]
 mime_types: ["image/phoxo"]
 platforms: ["Windows"]
 developers: ["PhoXo"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

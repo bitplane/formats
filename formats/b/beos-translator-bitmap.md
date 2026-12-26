@@ -7,8 +7,8 @@ extensions: []
 mime_types: ["image/x-be-bitmap"]
 platforms: ["BeOS", "Haiku"]
 developers: ["Be Inc.", "Haiku"]
-first_released: "<=1998-07-01"
-date_basis: "sourced limit: the date of the oldest description"
+first_released: "<=1998"
+date_basis: "sourced limit: the date of the oldest description; 1998-07-01"
 registry_ids:
   just_solve: ""
   pronom: []

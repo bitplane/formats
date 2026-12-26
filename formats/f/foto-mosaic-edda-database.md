@@ -7,7 +7,7 @@ extensions: ["dat", "idx", "fmedb"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Steffen Schirmer"]
-first_released: "2004?"
+first_released: "?2004"
 date_basis: "sourced"
 registry_ids:
   just_solve: "Foto-Mosaic-Edda Database"

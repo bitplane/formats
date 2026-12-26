@@ -7,8 +7,8 @@ extensions: ["flame", "flam3"]
 mime_types: []
 platforms: ["Linux", "macOS", "Windows"]
 developers: ["Scott Draves"]
-first_released: "<=2003-06-02"
-date_basis: "sourced limit: the date of the oldest description"
+first_released: "<=2003"
+date_basis: "sourced limit: the date of the oldest description; 2003-06-02"
 registry_ids:
   just_solve: ""
   pronom: []

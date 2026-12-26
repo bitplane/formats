@@ -7,7 +7,7 @@ extensions: ["dm4"]
 mime_types: []
 platforms: []
 developers: ["Gatan"]
-first_released: "2013?"
+first_released: "?2013"
 date_basis: "sourced"
 registry_ids:
   just_solve: "DM4"

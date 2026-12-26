@@ -7,7 +7,7 @@ extensions: ["axf"]
 mime_types: []
 platforms: []
 developers: ["Esri"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

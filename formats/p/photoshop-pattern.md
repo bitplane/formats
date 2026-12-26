@@ -7,7 +7,7 @@ extensions: ["pat"]
 mime_types: []
 platforms: ["Windows", "Mac OS"]
 developers: ["Adobe"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source for the year read"
 registry_ids:
   just_solve: ""

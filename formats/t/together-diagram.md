@@ -7,7 +7,7 @@ extensions: ["txvpck", "txvclassdiagram20", "txvactivitydiagram20"]
 mime_types: []
 platforms: ["Java"]
 developers: ["Object International", "TogetherSoft", "Borland", "Micro Focus", "OpenText"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

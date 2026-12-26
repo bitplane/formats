@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["any"]
 developers: ["RealNetworks"]
-first_released: "1997-02"
-date_basis: "sourced: [Wikipedia](https://en.wikipedia.org/wiki/RealVideo)"
+first_released: "1997"
+date_basis: "sourced: [Wikipedia](https://en.wikipedia.org/wiki/RealVideo); 1997-02"
 registry_ids:
   just_solve: ""
   pronom: []

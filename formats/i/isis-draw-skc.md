@@ -7,7 +7,7 @@ extensions: ["skc"]
 mime_types: []
 platforms: []
 developers: ["MDL Information Systems"]
-first_released: "unknown"
+first_released: ""
 date_basis: "the sources give no year"
 registry_ids:
   just_solve: ""

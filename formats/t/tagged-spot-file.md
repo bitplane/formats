@@ -7,8 +7,8 @@ extensions: ["tsf"]
 mime_types: []
 platforms: []
 developers: ["Nico Stuurman", "Steve Wolter"]
-first_released: "<=2013-04-03"
-date_basis: "sourced limit: the date of the oldest description"
+first_released: "<=2013"
+date_basis: "sourced limit: the date of the oldest description; 2013-04-03"
 registry_ids:
   just_solve: ""
   pronom: []

@@ -7,7 +7,7 @@ extensions: ["zargo", "uml", "argo"]
 mime_types: []
 platforms: []
 developers: ["ArgoUML project"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source; ArgoUML itself first came out in April 1999, says Wikipedia"
 registry_ids:
   just_solve: ""

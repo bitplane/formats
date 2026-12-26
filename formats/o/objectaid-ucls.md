@@ -7,7 +7,7 @@ extensions: ["ucls", "useq"]
 mime_types: []
 platforms: ["Java"]
 developers: ["ObjectAid"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

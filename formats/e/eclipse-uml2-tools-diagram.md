@@ -7,7 +7,7 @@ extensions: ["umlclass_diagram", "umlstatemachine_diagram"]
 mime_types: []
 platforms: ["Java"]
 developers: ["Eclipse Foundation"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

@@ -7,7 +7,7 @@ extensions: ["drh", "dra", "srh", "jsh", "jah", "jth", "jbh", "juh", "jhd", "jht
 mime_types: []
 platforms: ["NEC PC-98", "Windows"]
 developers: ["JustSystems"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

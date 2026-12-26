@@ -7,7 +7,7 @@ extensions: ["mpx"]
 mime_types: []
 platforms: []
 developers: ["John D. Hobby"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

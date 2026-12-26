@@ -7,7 +7,7 @@ extensions: []
 mime_types: []
 platforms: ["iPod"]
 developers: ["Apple"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source for the year read"
 registry_ids:
   just_solve: ""

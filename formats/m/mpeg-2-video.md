@@ -7,8 +7,8 @@ extensions: ["m2v"]
 mime_types: []
 platforms: ["any"]
 developers: ["ITU-T", "ISO/IEC (MPEG)"]
-first_released: "1995-07"
-date_basis: "sourced: the first edition in the list of the [ITU](https://www.itu.int/rec/T-REC-H.262)"
+first_released: "1995"
+date_basis: "sourced: the first edition in the list of the [ITU](https://www.itu.int/rec/T-REC-H.262); 1995-07"
 registry_ids:
   just_solve: ""
   pronom: []

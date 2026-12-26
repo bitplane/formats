@@ -7,7 +7,7 @@ extensions: ["img", "bin"]
 mime_types: []
 platforms: []
 developers: ["Zeiss"]
-first_released: "unknown"
+first_released: ""
 date_basis: "the readers give no date"
 registry_ids:
   just_solve: ""

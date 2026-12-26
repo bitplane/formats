@@ -7,7 +7,7 @@ extensions: ["nmw"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Microsoft"]
-first_released: "2001?"
+first_released: "?2001"
 date_basis: "sourced"
 registry_ids:
   just_solve: "NetMeeting Whiteboard"

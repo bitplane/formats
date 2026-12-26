@@ -7,7 +7,7 @@ extensions: ["grd"]
 mime_types: []
 platforms: []
 developers: ["PenMetrics"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

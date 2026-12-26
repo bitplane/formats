@@ -7,8 +7,8 @@ extensions: ["cff"]
 mime_types: []
 platforms: ["any"]
 developers: ["Adobe"]
-first_released: "1996-11-18"
-date_basis: "sourced: the first publication of the description"
+first_released: "1996"
+date_basis: "sourced: the first publication of the description; 1996-11-18"
 registry_ids:
   just_solve: ""
   pronom: []

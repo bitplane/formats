@@ -7,8 +7,8 @@ extensions: ["n3d"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["The Quest Company"]
-first_released: "1987-1991"
-date_basis: "copyright years in the manual of version 4.2, from April 1991"
+first_released: "<=1991"
+date_basis: "copyright years in the manual of version 4.2, from April 1991; between 1987 and 1991"
 registry_ids:
   just_solve: ""
   pronom: []

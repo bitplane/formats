@@ -7,7 +7,7 @@ extensions: ["lay", "lpk"]
 mime_types: []
 platforms: []
 developers: ["Tecplot (first Amtec Engineering)"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

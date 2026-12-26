@@ -7,7 +7,7 @@ extensions: ["eddx", "edx"]
 mime_types: []
 platforms: []
 developers: ["Edraw"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

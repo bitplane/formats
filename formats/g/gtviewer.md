@@ -7,7 +7,7 @@ extensions: ["gtm", "gtx", "gtg", "gtn", "dfn", "flt"]
 mime_types: []
 platforms: []
 developers: ["Graphic Technologies, Inc."]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

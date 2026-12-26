@@ -7,7 +7,7 @@ extensions: ["pvm"]
 mime_types: []
 platforms: []
 developers: ["Stefan Roettger"]
-first_released: "unknown"
+first_released: ""
 date_basis: "the code gives no date"
 registry_ids:
   just_solve: ""

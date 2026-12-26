@@ -7,7 +7,7 @@ extensions: ["shp"]
 mime_types: []
 platforms: ["Amiga"]
 developers: []
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

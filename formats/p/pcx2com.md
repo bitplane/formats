@@ -7,7 +7,7 @@ extensions: ["com"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["\"Dr.Destiny\""]
-first_released: "1997?"
+first_released: "?1997"
 date_basis: "sourced"
 registry_ids:
   just_solve: "PCX2COM"

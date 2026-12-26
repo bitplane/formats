@@ -7,8 +7,8 @@ extensions: ["avif", "avifs"]
 mime_types: ["image/avif", "image/avif-sequence"]
 platforms: []
 developers: ["Alliance for Open Media"]
-first_released: "2018 (draft)"
-date_basis: "sourced"
+first_released: "2018"
+date_basis: "sourced; a draft"
 registry_ids:
   just_solve: "AVIF"
   pronom: ["fmt/2062"]

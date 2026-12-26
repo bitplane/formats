@@ -7,7 +7,7 @@ extensions: ["bshort", "bfloat", "bhdr"]
 mime_types: []
 platforms: []
 developers: ["Massachusetts General Hospital"]
-first_released: "unknown"
+first_released: ""
 date_basis: "the description gives no date"
 registry_ids:
   just_solve: ""

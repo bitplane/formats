@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["any"]
 developers: ["Sorenson Media"]
-first_released: "2002-03"
-date_basis: "sourced: [Wikipedia](https://en.wikipedia.org/wiki/Sorenson_codec), with Flash MX"
+first_released: "2002"
+date_basis: "sourced: [Wikipedia](https://en.wikipedia.org/wiki/Sorenson_codec), with Flash MX; 2002-03"
 registry_ids:
   just_solve: ""
   pronom: []

@@ -7,7 +7,7 @@ extensions: []
 mime_types: []
 platforms: ["Brother laser printers"]
 developers: ["Brother"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

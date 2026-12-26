@@ -7,7 +7,7 @@ extensions: ["fti"]
 mime_types: []
 platforms: []
 developers: []
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

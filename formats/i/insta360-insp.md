@@ -7,7 +7,7 @@ extensions: ["insp"]
 mime_types: []
 platforms: ["Insta360 cameras"]
 developers: ["Insta360"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

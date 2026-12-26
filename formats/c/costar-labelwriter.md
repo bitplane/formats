@@ -7,7 +7,7 @@ extensions: []
 mime_types: []
 platforms: ["CoStar LabelWriter", "Dymo LabelWriter"]
 developers: ["CoStar"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

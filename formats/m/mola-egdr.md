@@ -7,7 +7,7 @@ extensions: ["tab"]
 mime_types: []
 platforms: []
 developers: ["Mars Orbiter Laser Altimeter (MOLA) team"]
-first_released: "unknown"
+first_released: ""
 date_basis: "the description only shows that the data includes July 1999"
 registry_ids:
   just_solve: ""

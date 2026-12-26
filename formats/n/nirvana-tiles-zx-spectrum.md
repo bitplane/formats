@@ -7,7 +7,7 @@ extensions: ["btile", "wtile"]
 mime_types: []
 platforms: ["ZX Spectrum"]
 developers: ["Einar Saukas"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source for the year read"
 registry_ids:
   just_solve: ""

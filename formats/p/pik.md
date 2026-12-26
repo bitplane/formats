@@ -7,8 +7,8 @@ extensions: ["pik"]
 mime_types: []
 platforms: []
 developers: ["Jyrki Alakuijala, Google"]
-first_released: "2017 (draft)"
-date_basis: "sourced"
+first_released: "2017"
+date_basis: "sourced; a draft"
 registry_ids:
   just_solve: "PIK"
   pronom: []

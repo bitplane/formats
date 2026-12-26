@@ -7,8 +7,8 @@ extensions: []
 mime_types: ["video/theora", "video/ogg"]
 platforms: ["any"]
 developers: ["Xiph.Org Foundation"]
-first_released: "2004-06-01"
-date_basis: "sourced: [Wikipedia](https://en.wikipedia.org/wiki/Theora), when the form of the stream was frozen"
+first_released: "2004"
+date_basis: "sourced: [Wikipedia](https://en.wikipedia.org/wiki/Theora), when the form of the stream was frozen; 2004-06-01"
 registry_ids:
   just_solve: ""
   pronom: []

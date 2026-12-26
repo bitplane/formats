@@ -7,7 +7,7 @@ extensions: ["simplediagram", "sdlibrary", "sdvector"]
 mime_types: []
 platforms: ["macOS"]
 developers: ["McQuillen Interactive"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

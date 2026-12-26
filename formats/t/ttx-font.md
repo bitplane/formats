@@ -7,8 +7,8 @@ extensions: ["ttx"]
 mime_types: []
 platforms: ["any"]
 developers: ["FontTools"]
-first_released: "1999-04-27"
-date_basis: "sourced: the first release of the program"
+first_released: "1999"
+date_basis: "sourced: the first release of the program; 1999-04-27"
 registry_ids:
   just_solve: ""
   pronom: []

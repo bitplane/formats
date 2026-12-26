@@ -7,8 +7,8 @@ extensions: ["hta"]
 mime_types: []
 platforms: []
 developers: ["Hemera Technologies"]
-first_released: "late 1990s"
-date_basis: "sourced"
+first_released: "~1998"
+date_basis: "sourced; late 1990s"
 registry_ids:
   just_solve: "HTA (Hemera)"
   pronom: []

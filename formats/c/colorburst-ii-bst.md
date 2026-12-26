@@ -7,7 +7,7 @@ extensions: ["bst"]
 mime_types: []
 platforms: ["Atari ST"]
 developers: []
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

@@ -7,7 +7,7 @@ extensions: ["thf", "gen", "geo", "dic", "scd", "qal", "vec"]
 mime_types: []
 platforms: []
 developers: ["AFNOR"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

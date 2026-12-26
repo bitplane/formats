@@ -7,7 +7,7 @@ extensions: []
 mime_types: []
 platforms: ["Star JJ-100 printer"]
 developers: ["Star"]
-first_released: "unknown"
+first_released: ""
 date_basis: "no source"
 registry_ids:
   just_solve: ""

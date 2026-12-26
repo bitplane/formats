@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["Mac OS", "Windows"]
 developers: ["Sorenson Vision"]
-first_released: "1998-03-30"
-date_basis: "sourced: [Wikipedia](https://en.wikipedia.org/wiki/Sorenson_codec), with QuickTime 3"
+first_released: "1998"
+date_basis: "sourced: [Wikipedia](https://en.wikipedia.org/wiki/Sorenson_codec), with QuickTime 3; 1998-03-30"
 registry_ids:
   just_solve: ""
   pronom: []

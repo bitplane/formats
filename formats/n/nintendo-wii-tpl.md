@@ -7,8 +7,8 @@ extensions: ["tpl"]
 mime_types: []
 platforms: ["Nintendo Wii"]
 developers: ["Nintendo"]
-first_released: "2006-2008"
-date_basis: "sourced"
+first_released: "<=2008"
+date_basis: "sourced; between 2006 and 2008"
 registry_ids:
   just_solve: "Nintendo Wii TPL"
   pronom: []
