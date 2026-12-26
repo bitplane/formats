@@ -1,6 +1,6 @@
 # All formats
 
-5295 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+5296 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -1888,6 +1888,7 @@
 | 1997 | [MetaCard and LiveCode stack](formats/m/metacard-livecode-stack.md) | mc rev livecode | document, catalogue or container, raster and vector | open tool |
 | 1997 | [Microsoft Agent character](formats/m/microsoft-agent-character.md) | acs acf aca aaf | animation, catalogue or container | open tool |
 | 1997 | [Microsoft Camcorder Video (CGDI)](formats/m/microsoft-office-camcorder.md) | avi | video, vector | open tool |
+| 1997 | [MINOS drawing and cell library](formats/m/minos-drawing.md) | ids clb | 3D model or scene, vector | original software |
 | 1997 | [Mitsubishi DJ-1000 raw](formats/m/mitsubishi-dj-1000-raw.md) | dat | camera raw | open tool |
 | <=1997 | [MOBD sprite (KKnD)](formats/k/kknd-mobd.md) | mobd | animation, game graphics, sprite or bitmap font | open tool |
 | 1997 | [MRF (Monochrome Recursive Format)](formats/m/mrf-monochrome-recursive-format.md) | mrf | raster | library |
@@ -8390,6 +8391,8 @@
 - MIL-STD-2407: see [Vector Product Format](formats/v/vector-product-format.md)
 - MIL-STD-2413: see [Standard Linear Format](formats/s/standard-linear-format.md)
 - MINERVGA.LBR: see [MinerVGA sprite library](formats/m/minervga-lbr.md)
+- MINOS cell library: see [MINOS drawing and cell library](formats/m/minos-drawing.md)
+- MINOS for Windows: see [MINOS drawing and cell library](formats/m/minos-drawing.md)
 - MIT: see [Mitsubishi MIT embroidery](formats/m/mitsubishi-mit-embroidery.md)
 - MJD: see [Time & Space MJD embroidery](formats/t/time-and-space-mjd-embroidery.md)
 - MJP: see [V.Flash MJP film](formats/v/v-flash-mjp.md)
