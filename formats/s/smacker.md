@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software", "official document"]
+needs: ["official document"]
 ---
 
 # Smacker
@@ -50,11 +50,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Deer's Revenge](https://archive.org/details/deers-revenge) (1998), a game with 234 films. They can be fetched one by one from the disc image. One was opened: `SMK2`, 164×152 dots, 21 pictures
 
 ## Original software
 
-None recorded yet.
+- [The RAD Video Tools](https://www.radgametools.com/bnkdown.htm) for Windows, from the maker. The program that packs Smacker films is part of them, says the [maker's page on Smacker](https://www.radgametools.com/smkmain.htm). They were not downloaded for this page
 
 ## Related formats
 
@@ -176,3 +176,4 @@ In `SMK4` one or two bits come first, after t, for all squares of this t:
 - [`smacker.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/smacker.c)
 - [`smacker.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/smacker.c)
 - [`smk_decoder.cpp`](https://github.com/scummvm/scummvm/blob/64ce4b065f92c5f1c326e9bbf7f793c559a44383/video/smk_decoder.cpp)
+- [Maker's page on Smacker](https://www.radgametools.com/smkmain.htm)

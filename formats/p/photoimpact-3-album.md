@@ -50,7 +50,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [PhotoImpact 3.0](https://archive.org/details/PI3CANON) (1996) for Windows, a disc that came with a camera. No album was looked for on it
 
 ## Related formats
 

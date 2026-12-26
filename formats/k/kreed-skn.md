@@ -36,7 +36,7 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
-| - [Plugin for Noesis](https://github.com/AlexKimov/xtend-engine-file-formats) | shows the model |
+| [Plugin for Noesis](https://github.com/AlexKimov/xtend-engine-file-formats) | shows the model |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -50,11 +50,11 @@ None recorded yet.
 
 ## Original software
 
-- Kreed by Burut
+- [Kreed: Battle for Savitar](https://archive.org/details/kreed_202410) for Windows, in Russian. The package was not opened for this page
 
 ## Related formats
 
-None recorded yet.
+- [Kreed font](../k/kreed-font.md)
 
 ## Technical specification
 

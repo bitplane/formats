@@ -1,14 +1,14 @@
 ---
 id: redguard-font
 name: "Redguard font (FNT)"
-also_known_as: []
+also_known_as: ["XCar font"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["fnt"]
 mime_types: []
 platforms: ["DOS", "Windows"]
 developers: ["Bethesda Softworks"]
-first_released: "<=1998"
-date_basis: "sourced limit: the year of the game"
+first_released: "<=1997"
+date_basis: "sourced limit: the year of XCar"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,16 +17,16 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Redguard font (FNT)
 
-The fonts of The Elder Scrolls Adventures: Redguard (1998). Each letter is a small picture with 256 colours, and the file brings its own palette.
+The fonts of The Elder Scrolls Adventures: Redguard (1998). Each letter is a small picture with 256 colours, and the file brings its own palette. The older game XCar: Experimental Racing (1997), also by Bethesda, has fonts of the same kind.
 
 ## How to recognise it
 
-The file starts with the letters `FNHD`.
+The file starts with the letters `FNHD`. The palette chunk `BPAL` or `FPAL` follows at 64. TrID found the same marks in three fonts of XCar.
 
 ## Versions and variants
 
@@ -50,11 +50,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [XCar: Experimental Racing](https://archive.org/details/XCAR_Bethesda_1997) (1997) for DOS. The disc was not opened for this page.
 
 ## Related formats
 
 - [Bethesda BSI texture](../b/bethesda-bsi-texture.md): the textures of the same game, made of similar chunks
+- [GXA](../g/gxa-bethesda-softworks.md): pictures of both games, built of the same kind of chunks
 
 ## Technical specification
 
@@ -98,3 +99,4 @@ The file is a row of chunks. A chunk has a name of 4 letters and the size of its
 - Date: <https://en.wikipedia.org/wiki/The_Elder_Scrolls_Adventures:_Redguard>
 - [`fnt.rs`](https://github.com/michidk/redguard-preservation/blob/b1c4320a71a8ce021d78312de93f1445d7a2d9ac/src/import/fnt.rs)
 - [FNT bitmap font](https://github.com/michidk/redguard-preservation/blob/b1c4320a71a8ce021d78312de93f1445d7a2d9ac/docs/formats/FNT.md)
+- [TrID: XCar Font](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/f/fnt-xcar.trid.xml)

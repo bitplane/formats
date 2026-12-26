@@ -30,7 +30,7 @@ The file begins with its version as text: `v2.6`, `v2.7`, `v4.0` or `v5.0`.
 
 ## Versions and variants
 
-Versions 2.6 and 2.7 use some fields of the header differently, have shorter faces, and store the place of a point in bytes and not its number. A fan project states that version 5.0 adds larger entries to the fourth section, which holds boxes around parts of the model.
+The models of the racing game XCar are of version 2.6: they start with the text `v2.6`, says [TrID's definition](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/0/3d-xcar.trid.xml), which was made from 65 files. Versions 2.6 and 2.7 use some fields of the header differently, have shorter faces, and store the place of a point in bytes and not its number. A fan project states that version 5.0 adds larger entries to the fourth section, which holds boxes around parts of the model.
 
 ## What opens it
 
@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [XCar: Experimental Racing](https://archive.org/details/XCAR_Bethesda_1997) (1997) for DOS, an image of the disc. It was not opened for this page
 
 ## Related formats
 
@@ -124,3 +124,4 @@ U and V are differences: each corner adds its values to those of the corner befo
 - [`Redguard3dFile.cpp`](https://github.com/uesp/redguard-3dfiletest/blob/749fc42e6f3c67606680dd0ab12c121e68bea1bf/3DFileTest/Common/Redguard3dFile.cpp)
 - [`RG3DFile.cs`](https://github.com/RGUnity/redguard-unity/blob/41f09dea85183cdca93ecddd78e94b0628b9126e/io_tst/3dctst/RG3DFile.cs)
 - [3D Model File Format](https://michidk.github.io/redguard-preservation/formats/models/3d.html)
+- [TrID's definition of the models of XCar](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/0/3d-xcar.trid.xml)

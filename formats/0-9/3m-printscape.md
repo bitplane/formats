@@ -60,7 +60,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [SureThing CD Labeler document](../s/surething-cd-labeler.md): the same ending `.std` and the same four bytes at the start as version 1
 
 ## Technical specification
 

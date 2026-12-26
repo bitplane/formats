@@ -42,6 +42,7 @@ Names other tools give it: `QuickLink II Fax bitmap`.
 | Program | What it does |
 |---|---|
 | wuimg | decodes all pages of the older kind |
+| BGFAX (DOS) | receives faxes and can store them in this format |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -61,6 +62,7 @@ None found on the file.
 
 - [QuickLink II Fax](https://archive.org/details/smith-micro-software-quicklink-ii-fax), 1993, on archive.org
 - [QuickLink II Fax for Windows and DOS](https://archive.org/details/QuickLinkIIFaxWindowsDOSClass1Class21995), 1995, on archive.org
+- [BGFAX 1.10, revision B](https://archive.org/details/FAX110B_ZIP) (January 1994) for DOS, by another maker. Its [settings file](https://archive.org/download/FAX110B_ZIP/FAX110B.ZIP/BGFAX.CNF) offers "Quick Link II format" as one of two types of fax. The programs in the package were not run
 
 ## Related formats
 
@@ -91,3 +93,4 @@ None recorded yet.
 - Date: <https://archive.org/details/quicklinkiifaxwi00smit>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/QuickLink_II), CC0
 - [wuimg: `src/lib/fax.c` line 406](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/fax.c#L406)
+- [Settings file of BGFAX](https://archive.org/download/FAX110B_ZIP/FAX110B.ZIP/BGFAX.CNF)

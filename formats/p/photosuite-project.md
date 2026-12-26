@@ -3,7 +3,7 @@ id: photosuite-project
 name: "PhotoSuite Project"
 also_known_as: []
 kinds: ["document, catalogue or container"]
-extensions: ["pzp", "pspd", "dmsp", "pza"]
+extensions: ["pzp", "pspd", "pssd", "dmsp", "pza"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["MGI Software, Roxio, Corel"]
@@ -34,6 +34,7 @@ All are Microsoft compound files, beginning `D0 CF 11 E0 A1 B1 1A E1`. TrID also
 |---|---|---|
 | `.pzp` | MGI PhotoSuite III and 4 | ArchiveTeam wiki |
 | `.pspd` | Roxio PhotoSuite 5 and later | same |
+| `.pssd` | a slide show of Roxio PhotoSuite 5; not seen | lists of file endings |
 | `.dmsp` | Roxio PhotoSuite 7 and later; same structure as `.pspd` | same |
 
 Roxio bought MGI's program in 2001. Corel's help pages still describe `.dmsp`: it keeps layers and lets changes be undone ([Corel](https://help.corel.com/creator/nxt9/en/help/creator/PS_GettingStarted.088.3.html)).
@@ -58,11 +59,13 @@ None found yet.
 - [MGI PhotoSuite III with sample PZP files](https://archive.org/details/mgi-photo-suite-iii-family-edition-1999)
 - [MGI PhotoSuite 4 with sample PZP files](https://archive.org/details/MGIPhotoSuite4.02001)
 - [Roxio EMC 7 with DMSP files](https://archive.org/details/roxio-emc7-content)
+- [Roxio PhotoSuite 5](https://archive.org/details/RoxioPhotoSuite52003): 102 `.pspd` files in the folder `Content` (cards, calendars, collages, frames), which can be fetched one by one from the disc image. Five were looked at: all begin with the bytes of a Compound File
 
 ## Original software
 
 - MGI PhotoSuite 4.0 (2001); Windows 32-bit; full program
-- MGI PhotoSuite 3 SE, 4.0 and Roxio PhotoSuite 5 on archive.org
+- MGI PhotoSuite 3 SE and 4.0 on archive.org
+- [Roxio PhotoSuite 5](https://archive.org/details/RoxioPhotoSuite52003) (2003) for Windows, an image of the disc. The program was not run for this page
 - [MGI PhotoSuite 8.06](https://winworldpc.com/product/photosuite) for Windows, at WinWorld
 
 ## Related formats
@@ -96,3 +99,4 @@ None recorded yet.
 - <https://archive.org/details/MGIPhotoSuite4.02001>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Roxio/MGI PhotoSuite Project)
 - [TrID: Roxio/MGI PhotoSuite Album](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/p/pza.trid.xml)
+- [List of the files on the disc of Roxio PhotoSuite 5](https://archive.org/download/RoxioPhotoSuite52003/PhotoSuite5.iso/)

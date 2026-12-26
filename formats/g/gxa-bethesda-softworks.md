@@ -41,7 +41,7 @@ Names other tools give it: `XCar Graphics`.
 
 ## Versions and variants
 
-wuimg knows three kinds of packing: 0 is none, 1 is run lengths, and 2 is not understood.
+Three kinds of packing: 0 is none, 1 is run lengths, and 2 is LZHUF.
 
 ## What opens it
 
@@ -53,7 +53,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found yet.
+- Redguard Preservation, [GXA bitmap archives](https://michidk.github.io/redguard-preservation/formats/GXA.html)
 
 ## Samples
 
@@ -62,11 +62,13 @@ None found yet.
 
 ## Original software
 
-- The Elder Scrolls Adventures: Redguard; XCar: Experimental Racing; T-Mek: DOS games
+- [XCar: Experimental Racing](https://archive.org/details/XCAR_Bethesda_1997) (1997) for DOS. The disc was not opened for this page.
+- The Elder Scrolls Adventures: Redguard and T-Mek, also DOS games
 
 ## Related formats
 
-None recorded yet.
+- [Redguard font (FNT)](../r/redguard-font.md)
+- [Redguard model (3D, 3DC)](../r/redguard-3d-3dc.md)
 
 ## Technical specification
 
@@ -76,11 +78,35 @@ What the ArchiveTeam wiki says:
 
 GXA has inconsistent endianness. Chunk lengths are big-endian; most other fields are little-endian.
 
-From wuimg: the header part `BMHD` has 34 bytes, with the number of pictures at its offset 32. A palette follows in `BPAL`. Each picture has a small header with its width, height and packing, then one byte per pixel.
+### Layout
+
+From the notes of Redguard Preservation. The order is `BMHD`, `BPAL`, `BBMP`, `END `. Each has its name (4) and the size of its content (4, **high byte first**), but `END ` has no size. The other numbers have the low byte first.
+
+**BMHD**, 34 bytes: a title (22), not known (10), the number of pictures (2).
+
+**BPAL**, 768 bytes: 256 colours of red, green and blue, from 0 to 63. Colour 0 is see-through.
+
+**BBMP**: the pictures one after the other. Each has a head of 18 bytes, then its pixels, 1 byte each, row by row from the top.
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 2 | not known |
+| 2 | 2 | width |
+| 4 | 2 | height |
+| 6 | 2 | x offset |
+| 8 | 2 | y offset |
+| 10 | 2 | packing: 0, 1 or 2 |
+| 12 | 6 | not known |
+
+- **Packing 0**: width × height bytes.
+- **Packing 1**: the packed size (4), then the data. A byte n of 128 or more means that the next byte is repeated n − 127 times. A smaller n means that n + 1 bytes follow as they are.
+- **Packing 2**: the packed size (4), the unpacked size (4), then the data. It is the method of Okumura's `lzhuf.c`, the same as `lh1` in LHA archives: a window of 4,096 bytes that starts full of spaces, and Huffman codes that change while reading.
+
+In some files the size of `BBMP` is the size of the whole file minus 4. A reader should stop at the end of the file.
 
 ## Open questions and notes
 
-None recorded yet.
+- Redguard has 65 of these files with 450 pictures: 320 are plain, 128 use packing 1 and 2 use packing 2.
 
 ## Sources
 
@@ -88,3 +114,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/GXA_(Bethesda_Softworks)), CC0
 - [wuimg: `src/lib/bethesda.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/bethesda.c)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (XCar Graphics)
+- [GXA bitmap archives](https://michidk.github.io/redguard-preservation/formats/GXA.html)

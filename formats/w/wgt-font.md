@@ -30,7 +30,7 @@ Begins with `WGT Font File` and two spaces, 15 bytes. All six fonts that come wi
 
 ## Versions and variants
 
-No versions were found.
+Fonts came with version 3.5 of the library in 1993. Its example code names files with the endings `.fnt` and `.wfn`. Whether fonts of 3.5 are built like those of 5.1 wasn't checked.
 
 ## What opens it
 
@@ -43,6 +43,7 @@ This comes from the tool's own source, documentation or format list.
 ## Documentation
 
 - A comment in `WLOADFON.C`, in the [WGT 5.1 source](https://github.com/Fissuras/WGT/releases/tag/opensource) (`wgt51_sc.zip`, inside `SOURCE/WGT5S.ZIP`)
+- [FONT.DOC](https://archive.org/download/WGT35/WGT35.zip/FONT.DOC) of version 3.5: fonts are drawn as 128 sprites in the sprite editor, and the program `spr2fnt` turns that file into a font
 - `WGTFILES.TXT`, the maker's description of its other formats, leaves the fonts out
 
 ## Samples
@@ -53,6 +54,7 @@ This comes from the tool's own source, documentation or format list.
 
 - [WGT 5.1](https://archive.org/download/programmers-heaven-2/Programmers%20Heaven%202.iso/FILES%2FGRAPHICS%2FLIBRARY%2FWGT51_R2.ZIP), with the sprite editor
 - [WGT source code](https://github.com/Fissuras/WGT/releases/tag/opensource): WGT 4.5, 5.1 and 95 as released by the maker in September 1999, under the GNU Library General Public License. They had been lost until the owner of that repository found them on an old hard drive
+- [WGT 3.5](https://archive.org/details/WGT35) (1993), with `spr2fnt` and the sprite editor
 
 ## Related formats
 
@@ -82,3 +84,4 @@ None recorded yet.
 - Date: <https://fileformats.archiveteam.org/wiki/WGT_Font> (1993 or earlier)
 - [EDM/2: WordUp Graphics Toolkit](https://www.edm2.com/index.php/WordUp_Graphics_Toolkit)
 - [WGT source code](https://github.com/Fissuras/WGT/releases/tag/opensource), read 2026-12-23
+- [FONT.DOC](https://archive.org/download/WGT35/WGT35.zip/FONT.DOC) and [WGT35.DOC](https://archive.org/download/WGT35/WGT35.zip/WGT35.DOC) of version 3.5

@@ -80,15 +80,14 @@ Tested on six projects. All numbers have the low byte first.
 | 0x3A | 32 | width |
 | 0x3E | 32 | height |
 | 0x74 | 16 | number of colours |
-| 0x76 | | colours, 3 bytes each: red, green, blue |
-| after them | | pixels, 1 byte each, up to the end of the stream |
+| 0x76 | | colours, 3 bytes each: blue, green, red |
+| after them | | pixels, 1 byte each, up to the end of the stream, the bottom row first |
 
-The numbers fit to the last byte in all six. Whether the first row is the top or the bottom one isn't certain.
+The numbers fit to the last byte in all six. The order of the colours was settled with 14 projects of [Corel PrintOffice](../c/corel-printoffice.md), which have the same layout and show things of known colour.
 
 ## Open questions and notes
 
 - The layout of `Contents`
-- The order of the rows in the small picture
 
 ## Sources
 

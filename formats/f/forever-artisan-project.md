@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [Storybook Creator page template](../s/storybook-creator-page.md), with the first bytes of other files of Artisan
 
 ## Technical specification
 

@@ -3,7 +3,7 @@ id: videogram-vgm
 name: "VideoGram (VGM, VG2)"
 also_known_as: ["VGM", "VG2", "XVD"]
 kinds: ["video"]
-extensions: ["vgm", "vg2"]
+extensions: ["vgm", "vg2", "vgx"]
 mime_types: []
 platforms: ["Windows", "Java"]
 developers: ["Alaris", "XVD Corporation"]
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "PNGCrushCS only"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # VideoGram (VGM, VG2)
@@ -34,6 +34,7 @@ A video format for short clips on the web and in mail. Two forms of the file are
 - VGM1, numbers with the high byte first
 - VGM2, numbers with the low byte first
 - Packings of pictures: `VTLP`, `VGMV` (V2K-II), Domen
+- `.vgx` isn't a film. The one file that was opened is a line of text with the web address of a `.vgm` film, so that a player can fetch it
 
 ## What opens it
 
@@ -52,10 +53,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - FFmpeg's sample collection, [`internets/bha-xvd-vg2`](https://samples.ffmpeg.org/internets/bha-xvd-vg2/)
+- [`qvdemo.vgx`](https://archive.org/download/qvdemo/qvdemo.vgx), 42 bytes. The film that it points to was on the maker's site
 
 ## Original software
 
-None recorded yet.
+- [Alaris QuickVideo Demo](https://archive.org/details/qvdemo) (1996) for Windows. The package was not unpacked for this page.
 
 ## Related formats
 
@@ -145,3 +147,4 @@ The wiki gives the order of the fields of a picture for all but VT. It gives no 
 - [notes on VGM](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Video/Formats/Vgm/SPEC.md)
 - [VGM](https://wiki.multimedia.cx/index.php?title=VGM)
 - [VGM Video](https://wiki.multimedia.cx/index.php?title=VGM_Video)
+- [`qvdemo.vgx`](https://archive.org/download/qvdemo/qvdemo.vgx)

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # Neutral File Format (NFF)
@@ -51,6 +51,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Eric Haines: NFF description, version 3.1](https://paulbourke.net/dataformats/nff/nff1.html)
 - [The extended format, ENFF](https://paulbourke.net/dataformats/nff/enff.html)
 - [Assimp: the reader](https://github.com/assimp/assimp/blob/b4af70c194cb7a8d35a3f32e8fe464c28e9a6809/code/AssetLib/NFF/NFFLoader.cpp)
+- [`NFF.DOC`](http://cd.textfiles.com/graphics16000/FORMATS/NFF/NFF.DOC): an older text by the same author, version 3.0 of December 1990
 
 ## Samples
 
@@ -106,3 +107,4 @@ Assimp reads the basic shapes; the Bezier and NURBS parts of ENFF weren't found 
 - [Eric Haines: NFF description, version 3.1](https://paulbourke.net/dataformats/nff/nff1.html)
 - [The extended format, ENFF](https://paulbourke.net/dataformats/nff/enff.html)
 - [Assimp: the reader](https://github.com/assimp/assimp/blob/b4af70c194cb7a8d35a3f32e8fe464c28e9a6809/code/AssetLib/NFF/NFFLoader.cpp)
+- [`NFF.DOC`, version 3.0](http://cd.textfiles.com/graphics16000/FORMATS/NFF/NFF.DOC)
