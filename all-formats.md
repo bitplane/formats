@@ -1,6 +1,6 @@
 # All formats
 
-5294 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+5295 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -2018,6 +2018,7 @@
 | 1998 | [Infinity Engine MOS](formats/i/infinity-engine-mos.md) | mos | game graphics, sprite or bitmap font | open tool |
 | <=1998 | [Infinity Engine paper doll (PLT)](formats/i/infinity-engine-plt.md) | plt | raster, game graphics, sprite or bitmap font | open tool |
 | 1998 | [Infinity Engine TIS](formats/i/infinity-engine-tis.md) | tis tiz | game graphics, sprite or bitmap font | open tool |
+| 1998 | [Isoptikon drawing](formats/i/isoptikon-drawing.md) | iso | vector | original software |
 | <=1998 | [J2V video (Jazz Jackrabbit 2)](formats/j/jazz-jackrabbit-2-j2v.md) | j2v | animation | open tool |
 | ~1998 | [J6I](formats/j/j6i.md) | j6i | raster | open tool |
 | <=1998 | [JAMES JMG picture](formats/j/james-jmg.md) | jmg | raster | open tool |
