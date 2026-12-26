@@ -52,7 +52,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Fantavision for the Apple IIGS](https://archive.org/details/a2gs_Fansion_1987_Broderbund) (1987), disk images at the Internet Archive
+- [Fantavision at WinWorld](https://winworldpc.com/product/fantavision)
+- [User's manual for the 8-bit Apple II](https://archive.org/details/FantavisionUsersManualForAppleII8Bit) (1985)
+
+None of them was opened for this page.
 
 ## Related formats
 

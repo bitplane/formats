@@ -87,11 +87,13 @@ The distance b counts from the byte after it, so the fields behind it lie inside
 
 **Header and body** are encrypted with AES. The header repeats the comments at the start of the G-code, such as the time and the material. A ZIP body is encrypted in pieces: each piece of 8192 bytes becomes 8208, and each starts anew. The other kind of body is encrypted without a link between its blocks.
 
+The key is the same for all files. The header and a ZIP body use the 16 letters `@xyzprinting.com`, with a starting value of 16 zero bytes. The other kind of body uses the same text twice, 32 letters. Both stand in [xyzv3.cpp](https://github.com/reality-boy/miniMover/blob/e7da9d3a343c072f354a74688558b7bd68fba03d/miniMoverLib/xyzv3.cpp).
+
 **The checksum** uses the usual table of CRC-32, but the author of miniMover notes that the result differs from the usual one.
 
 ## Open questions and notes
 
-- The keys can be found in the programs. They are not repeated here.
+- [XYZware User Manual](https://archive.org/details/manualzilla-id-5844467) at the Internet Archive tells about the maker's program. It was not read for this page.
 
 ## Sources
 

@@ -75,7 +75,7 @@ Numbers have the high byte first.
 
 All pictures are in the colour form RGB5A3, two bytes per pixel, in tiles of 4 by 4 pixels. With the top bit set, a pixel has 5 bits each of red, green and blue; with it clear, 3 bits of opacity and 4 bits each of red, green and blue.
 
-The header of `data.bin` (F0C0h bytes) is a main part of 32 bytes and then this banner, packed together with AES-128 in CBC mode. The key is the same for all consoles and is not given here.
+The header of `data.bin` (F0C0h bytes) is a main part of 32 bytes and then this banner, packed together with AES-128 in CBC mode. The key and the starting value are the same for all consoles. [WiiBrew](https://wiibrew.org/wiki/Savegame_Files) calls them `sd-key` and `sd-iv`, but its page doesn't give the values.
 
 ## Open questions and notes
 

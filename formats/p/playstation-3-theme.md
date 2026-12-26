@@ -32,7 +32,7 @@ A theme for the menu of the PlayStation 3: wallpapers, icons, pointers and sound
 
 - Plain theme: the wallpapers are JPEG files
 - Dynamic theme: the wallpaper is a moving 3D scene in a file of its own, which begins with `RAFO` after unpacking and has the same layout
-- Themes from the shop come locked in another file, which this page doesn't cover
+- Themes from the shop come locked: a package (PKG) holds the theme as an `.edat` file, which needs a licence file (`.rap`) to open. [formats.md](https://github.com/jwfeniello/dynamicthemer/blob/98005d090430d7ebca2cc36a26f0a4ceee18f604/docs/formats.md) describes both
 
 ## What opens it
 
@@ -47,6 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - ps3theme-p3t-extract, [Extractor.php](https://github.com/hoshsadiq/ps3theme-p3t-extract/blob/158980d688220a257f5cc638d8e3824acc9cca0e/src/P3TExtractor/Extractor.php), [Element.php](https://github.com/hoshsadiq/ps3theme-p3t-extract/blob/158980d688220a257f5cc638d8e3824acc9cca0e/src/P3TExtractor/Element.php), [Attribute.php](https://github.com/hoshsadiq/ps3theme-p3t-extract/blob/158980d688220a257f5cc638d8e3824acc9cca0e/src/P3TExtractor/Attribute.php) and [Header.php](https://github.com/hoshsadiq/ps3theme-p3t-extract/blob/158980d688220a257f5cc638d8e3824acc9cca0e/src/P3TExtractor/Header.php): code of a reader
 - dynamicthemer, [p3t_unpack.py](https://github.com/jwfeniello/dynamicthemer/blob/98005d090430d7ebca2cc36a26f0a4ceee18f604/tools/p3t_unpack.py): code of a second reader
+- dynamicthemer, [formats.md](https://github.com/jwfeniello/dynamicthemer/blob/98005d090430d7ebca2cc36a26f0a4ceee18f604/docs/formats.md): all the layers of a dynamic theme, from the package of the shop to the 3D scene
 
 ## Samples
 

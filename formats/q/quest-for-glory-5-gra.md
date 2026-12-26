@@ -48,7 +48,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- The notes `re-notes.MD` in the same repository sum up the posts on codecs.multimedia.cx, a second source for the format. They were read for this page but are not linked.
+- [re-notes.MD](https://github.com/sariousness/QFG5Extractor/blob/f6643ebcdf142a97ed86e3185b60631abaeb135c/re-notes.MD) in the same repository sums up the posts on codecs.multimedia.cx, a second source for the format, and lists all sixteen kinds of files of the game.
 - [GraConverter.cs](https://github.com/sariousness/QFG5Extractor/blob/f6643ebcdf142a97ed86e3185b60631abaeb135c/src/Resources/Gra/GraConverter.cs) is the reader.
 
 ## Samples
@@ -97,5 +97,5 @@ Every line starts at its own first pixel; nothing carries over from the line bef
 
 ## Sources
 
-- The notes `re-notes.MD` in the repository of QFG5Extractor, not linked
+- [re-notes.MD](https://github.com/sariousness/QFG5Extractor/blob/f6643ebcdf142a97ed86e3185b60631abaeb135c/re-notes.MD) in the repository of QFG5Extractor
 - [GraConverter.cs](https://github.com/sariousness/QFG5Extractor/blob/f6643ebcdf142a97ed86e3185b60631abaeb135c/src/Resources/Gra/GraConverter.cs)

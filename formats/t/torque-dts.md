@@ -114,7 +114,7 @@ A **skin** has in addition its corners at rest, a matrix for each bone and the l
 ## Open questions and notes
 
 - The add-on turns the sign of w when it reads a quaternion, because Blender turns the other way round from the engine.
-- Version 29 scrambles the main block with a fixed key inside the engine. It is not repeated here.
+- Version 29 scrambles the main block by exclusive or with 256 bytes that repeat. They aren't the same in every game: the engine works them out from the game's name (`TORQUE_APP_NAME`) followed by the password of its archives. A number starts at 5381, and for each letter it is multiplied by 33 and combined with the letter by exclusive or. Then, for each of the 256 bytes, it is multiplied by 1664525, 1013904223 is added, and bits 16 to 23 are the byte. All with 32 bits. See `compressionKey` in [tsShape.cpp](https://github.com/TorqueGameEngines/Torque3D/blob/3178c7b62dbf6b6843a816c46cb45ee22e3c24d6/Engine/source/ts/tsShape.cpp).
 - The file layout before version 19, which the older Tribes games use, is different and not described here.
 
 ## Sources

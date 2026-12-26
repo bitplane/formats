@@ -43,7 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [TrID's list](https://mark0.net/soft-trid-deflist-z.html)
-- MobileRead forum, talk "Zinio Reader". It is not linked here because readers also tell there how to get round the protection
+- [MobileRead forum: Zinio Reader](https://www.mobileread.com/forums/showthread.php?p=12214): readers on the program, its files and their protection
 
 ## Samples
 
@@ -51,7 +51,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Zinio Reader for Windows 8](https://archive.org/details/ZinioRT) (2012) at the Internet Archive
+- [Zinio 1.23.5453 for Android](https://archive.org/details/TMOUS_Zinio-455231964229) at the Internet Archive
+
+Neither was opened for this page.
 
 ## Related formats
 

@@ -47,7 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Neato: *MediaFACE II*, manual in Portuguese. Read as a reader's upload, which is not linked here
+- Neato: [*MediaFACE II*](https://archive.org/details/manualzilla-id-6039922), manual in Portuguese, at the Internet Archive
 - [TrID's list for M](https://mark0.net/soft-trid-deflist-m.html) and [for N](https://mark0.net/soft-trid-deflist-n.html)
 
 ## Samples
@@ -56,7 +56,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [MediaFACE 1.64 for Windows and 1.02 for the Macintosh](https://archive.org/details/mediafacev164pc_v102mac), the CD of 1998 at the Internet Archive. It was not opened for this page.
 
 ## Related formats
 
@@ -73,5 +73,6 @@ None recorded yet.
 ## Sources
 
 - Date: no source
+- [*MediaFACE II*](https://archive.org/details/manualzilla-id-6039922), the manual
 - [TrID's list for M](https://mark0.net/soft-trid-deflist-m.html)
 - [for N](https://mark0.net/soft-trid-deflist-n.html)

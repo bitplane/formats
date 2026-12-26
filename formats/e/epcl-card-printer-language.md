@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- "EPCL Programmer's Guide", Zebra Technologies, 980415-001 Rev. D: all the commands. No copy at the maker was found.
+- [EPCL Programmer's Guide](https://archive.org/details/p110_720_programming_2), Zebra Technologies, 980415-001 Rev. D, at the Internet Archive: all the commands. No copy at the maker was found.
 - [Undocumented Printing](http://web.archive.org/web/2015id_/http://www.undocprint.org/formats/page_description_languages), archived: names the language and its makers
 
 ## Samples

@@ -1,6 +1,6 @@
 # All formats
 
-5299 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+5300 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -4888,6 +4888,7 @@
 |  | [Riddle Soft GCP picture](formats/r/riddle-soft-gcp.md) | gcp | raster | open tool |
 |  | [ringtex2 texture (Croixleur, Harugeki)](formats/r/ringtex2.md) | rin | texture | open tool |
 |  | [Rit's HBM picture](formats/r/rits-hbm.md) | hbm | raster | open tool |
+|  | [RivaTuner skin (USF)](formats/r/rivatuner-skin-usf.md) | usf | raster, document, catalogue or container | closed program only |
 |  | [Rockbox font](formats/r/rockbox-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
 |  | [Rockbox theme](formats/r/rockbox-theme.md) | zip wps sbs fms cfg | raster, catalogue or container | open tool |
 |  | [Rocko's Quest BMP picture](formats/r/rockos-quest-bmp.md) | bmp | raster, game graphics, sprite or bitmap font | open tool |
@@ -6533,6 +6534,7 @@
 - Cyclone PTS: see [Leica Cyclone point clouds (PTS, PTX, PTG)](formats/l/leica-pts-ptx.md)
 - Cyclone PTX: see [Leica Cyclone point clouds (PTS, PTX, PTG)](formats/l/leica-pts-ptx.md)
 - D32: see [Heroes of Might and Magic III sprite (DEF, D32)](formats/h/heroes-3-def.md)
+- D3DOverrider skin: see [RivaTuner skin (USF)](formats/r/rivatuner-skin-usf.md)
 - D3GR: see [Sanitarium graphics resource (D3GR)](formats/s/sanitarium-d3gr.md)
 - DA1: see [CsWare GDT](formats/c/csware-gdt.md)
 - DAE: see [COLLADA](formats/c/collada.md)
@@ -6932,6 +6934,8 @@
 - EVC: see [MPEG-5 EVC video](formats/e/evc-video.md)
 - EVD: see [Overflow CRGB picture](formats/o/overflow-crgb.md)
 - EVD: see [VID video (Interactive Pictures)](formats/i/interactive-pictures-vid.md)
+- EVGA Precision X skin: see [RivaTuner skin (USF)](formats/r/rivatuner-skin-usf.md)
+- EVGA Precision skin: see [RivaTuner skin (USF)](formats/r/rivatuner-skin-usf.md)
 - EWKB: see [Well-known text and binary](formats/w/well-known-text-and-binary.md)
 - EWKT: see [Well-known text and binary](formats/w/well-known-text-and-binary.md)
 - EXAPUNKS texture: see [Zachtronics texture (TEX)](formats/z/zachtronics-tex.md)
@@ -8478,6 +8482,7 @@
 - MSH: see [Orbiter mesh](formats/o/orbiter-mesh.md)
 - MSH: see [Star Wars Galaxies model](formats/s/star-wars-galaxies-model.md)
 - MSHX1: see [Orbiter mesh](formats/o/orbiter-mesh.md)
+- MSI Afterburner skin: see [RivaTuner skin (USF)](formats/r/rivatuner-skin-usf.md)
 - MSI Planet: see [PlaNet map data (MSI, Marconi)](formats/p/planet-radio-planning-map-data.md)
 - MSK: see [Ankh GPD and MSK](formats/a/ankh-gpd.md)
 - MSK: see [Cinématique pictures (Future Wars, Operation Stealth)](formats/c/cinematique-graphics.md)
@@ -9746,6 +9751,7 @@
 - Riot Engine model: see [The Suffering model (MDU)](formats/t/the-suffering-model.md)
 - Ripple: see [Lispix Ripple](formats/l/lispix-ripple.md)
 - Risa SYG: see [West Vision SYG picture](formats/w/west-vision-syg.md)
+- RivaTuner Statistics Server skin: see [RivaTuner skin (USF)](formats/r/rivatuner-skin-usf.md)
 - RoQ: see [RoQ video (id Software, Trilobyte)](formats/i/id-roq.md)
 - Road Avenger film: see [Sega CD film of Data East games](formats/d/data-east-sega-cd-film.md)
 - Road Pizza: see [Apple Video (RPZA)](formats/a/apple-video-rpza.md)

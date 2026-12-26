@@ -42,7 +42,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-Nothing published by the maker was found in the sources of this page. The layout below follows the reader in UVtools.
+- UVtools: [ZCodeFile.cs](https://github.com/sn4k3/UVtools/blob/4eb28698ad397d59f911b93c8e1d9e914ee6a0cf/UVtools.Core/FileFormats/ZCodeFile.cs), a reader and writer, from which the layout below is taken
+
+Nothing published by the maker was found.
 
 ## Samples
 
@@ -74,12 +76,14 @@ UnizMaker
 
 The pictures and the settings are plain; only the commands are encrypted.
 
+**Commands.** Each line of the G-code is encrypted by itself with RSA in blocks of 64 bytes and written as one line of Base64. Before that a block is filled up: the bytes 0 and 1, then as many bytes 255 as needed, then a 0, then the text in UTF-8. So a line can have at most 61 bytes. Empty lines and comments are left out. The writer uses the private key and a reader needs the public one. Both are the same for all files and stand in [ZCodeFile.cs](https://github.com/sn4k3/UVtools/blob/4eb28698ad397d59f911b93c8e1d9e914ee6a0cf/UVtools.Core/FileFormats/ZCodeFile.cs).
+
 ## Open questions and notes
 
-- How the commands are encrypted is left out here on purpose.
 - No second reader has been compared.
 
 ## Sources
 
 - Date: no source
-- [UVtools](https://github.com/sn4k3/UVtools/blob/4eb28698ad397d59f911b93c8e1d9e914ee6a0cf/README.md): list of formats; its reader for this file was read for the layout
+- [UVtools](https://github.com/sn4k3/UVtools/blob/4eb28698ad397d59f911b93c8e1d9e914ee6a0cf/README.md): list of formats
+- [ZCodeFile.cs](https://github.com/sn4k3/UVtools/blob/4eb28698ad397d59f911b93c8e1d9e914ee6a0cf/UVtools.Core/FileFormats/ZCodeFile.cs): the reader and writer
