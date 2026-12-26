@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["gx2"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Brightbill-Roberts and Company"]
 first_released: "<=1988"
 date_basis: "sourced"
 registry_ids:
@@ -57,6 +57,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
+- [Show Partner F/X 3.2](https://winworldpc.com/product/show-partner) (1988, DOS) at WinWorld, with a manual. It was not opened for this page
 - [Show Partner F/X](http://web.archive.org/web/20021101154759/http://www.megaiq.com/showpartner/), DOS (2002 archive), and at [oldskool.org](ftp://ftp.oldskool.org/pub/misc/Software/Graphics/Presentation/Show%20Partner%20FX/)
 
 ## Related formats
@@ -100,5 +101,6 @@ The reader treats every picture as having one byte for each pixel. How GX2 store
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/GX2>
+- Maker: [Show Partner F/X at WinWorld](https://winworldpc.com/product/show-partner)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/GX2), CC0
 - [abydos' format list](http://snisurset.net/code/abydos/)

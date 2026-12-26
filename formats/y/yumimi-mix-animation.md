@@ -5,10 +5,10 @@ also_known_as: ["yumimi-cut", "yumimi-ablk"]
 kinds: ["animation", "game graphics, sprite or bitmap font"]
 extensions: []
 mime_types: []
-platforms: []
-developers: []
-first_released: ""
-date_basis: "no source"
+platforms: ["Mega CD"]
+developers: ["Game Arts"]
+first_released: "<=1993"
+date_basis: "sourced limit: year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "platform", "extension", "samples", "original software"]
+needs: ["extension"]
 ---
 
 # Animations of Yumimi Mix (ACUT and ABLK)
 
-Two kinds of file from the game Yumimi Mix. `ACUT` is a scene made of four layers of tiles, `ABLK` holds backgrounds and figures or a row of whole pictures. All pictures are built from tiles of 8 × 8 pixels.
+Two kinds of file from Yumimi Mix (ゆみみみっくす), an interactive cartoon by the Japanese maker Game Arts for the Mega CD (1993). `ACUT` is a scene made of four layers of tiles, `ABLK` holds backgrounds and figures or a row of whole pictures. All pictures are built from tiles of 8 × 8 pixels.
 
 ## How to recognise it
 
@@ -37,20 +37,24 @@ None recorded.
 | Program | What it does |
 |---|---|
 | [NihAV Game Tool](https://nihav.org/game_tool.html) | converts both kinds. Its list of formats says: for `ACUT` "Decoding is incomplete and timings are often wrong", for `ABLK` "Only individual sprites are decoded, colours may be wrong too" |
+| [YUMIX](https://www.vector.co.jp/soft/dos/art/se015530.html) by ＡＯＩ☆ (PC-98, closed) | plays the whole cartoon from the disc of the Mega CD |
+| [YUMIX/V](https://www.vector.co.jp/soft/dos/art/se022025.html) by 雅(MASA) (DOS, closed) | the same on ordinary PCs |
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+This comes from the source, the documentation or the format list of each tool. No files have been opened to test it.
 
 ## Documentation
 
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2), file `src/input/decoders/yumimi.rs`: a reader
+- [YUMIX](https://www.vector.co.jp/soft/dos/art/se015530.html) and [YUMIX/V](https://www.vector.co.jp/soft/dos/art/se022025.html) at Vector, in Japanese: what the players can do. The layout is not described
 
 ## Samples
 
-None recorded yet.
+- [Yumimi Mix for Windows](https://archive.org/details/YumimiMixWindows) at the Internet Archive. The disc image was not opened for this page, so it is not known if its files are the same
 
 ## Original software
 
-None recorded yet.
+- [Yumimi Mix for Windows](https://archive.org/details/YumimiMixWindows) at the Internet Archive
+- [Manual of the version for the Mega CD, 1993](https://archive.org/details/Yumimi_Mix_1993_Game_Arts_JP) at the Internet Archive
 
 ## Related formats
 
@@ -175,9 +179,13 @@ If the first byte is 0x80, the unpacked size in bytes follows (4 bytes) and then
 ## Open questions and notes
 
 - For pictures of 16 bits that are wider than the screen the tool skips only half of the bytes. This looks like a slip, but it checks before that the width is at most 336.
+- There are several versions of the game. The source of the open tool doesn't say which one it was made for.
 - This rests on one tool with a reader for each kind. No search for a second one was made.
 
 ## Sources
 
-- Date: no source
+- Date: [manual of the version for the Mega CD](https://archive.org/details/Yumimi_Mix_1993_Game_Arts_JP), which the Internet Archive dates to 1993
+- [YUMIX at Vector](https://www.vector.co.jp/soft/dos/art/se015530.html)
+- [YUMIX/V at Vector](https://www.vector.co.jp/soft/dos/art/se022025.html)
+- [Yumimi Mix for Windows](https://archive.org/details/YumimiMixWindows)
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

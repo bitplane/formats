@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "specification"]
 ---
 
 # The Neverhood pictures and animation (BLB)
@@ -56,11 +56,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- The `.blb` files in the folder `DATA` of [The Neverhood](https://archive.org/details/neverhood_202508), inside `Neverhood.iso`
 
 ## Original software
 
-None recorded yet.
+- [The Neverhood](https://archive.org/details/neverhood_202508) (1996) at the Internet Archive: an image of the CD. The game was not run
 
 ## Related formats
 
@@ -148,6 +148,7 @@ The pixels of a frame are always packed, and have no header of their own.
 
 ## Sources
 
+- [The Neverhood](https://archive.org/details/neverhood_202508) at the Internet Archive: list of what is on the CD
 - Date and maker: <https://en.wikipedia.org/wiki/The_Neverhood>
 - [`blbarchive.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/neverhood/blbarchive.cpp), [`graphics.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/neverhood/graphics.cpp), [`resource.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/neverhood/resource.cpp), [`resourceman.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/neverhood/resourceman.cpp)
 - [`pyBLB.py`](https://github.com/michal4132/pyBLB/blob/9e17510a3272aa8c48e25dae8ff0e6d5764ae27e/pyBLB.py)

@@ -6,9 +6,9 @@ kinds: ["vector"]
 extensions: ["pln", "clp"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Home Plan Software"]
+first_released: "<=2000"
+date_basis: "sourced limit: version 4.3"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["homePlanPro5Plan"]
 opened_by: "nothing found"
 status: researched
-needs: ["date", "developer"]
+needs: ["date"]
 ---
 
 # Home Plan Pro drawing
@@ -53,6 +53,7 @@ None found.
 
 ## Original software
 
+- [Home Plan Pro 4.3](https://archive.org/details/hppro43_zip) (2000) at the Internet Archive
 - Home Plan Pro 5, on [several discs at DiscMaster](https://discmaster.textfiles.com/search?format=homePlanPro5Plan)
 
 ## Related formats
@@ -191,6 +192,7 @@ One unit in its DXF files is one pixel of the screen, at the zoom of the moment.
 
 ## Sources
 
+- [Home Plan Pro 4.3](https://archive.org/details/hppro43_zip), whose program is of 13 June 2000: date and maker. Whether this version already wrote the layout described here was not looked at
 - <https://discmaster.textfiles.com/search?format=homePlanPro5Plan>
 - [dexvert](https://github.com/Sembiance/dexvert), which names the format `homePlanPro5Plan`
 - 21 drawings with known contents, made in Home Plan Pro 5.2.19 for this purpose, December 2026

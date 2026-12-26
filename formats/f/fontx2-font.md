@@ -3,12 +3,12 @@ id: fontx2-font
 name: "FONTX2"
 also_known_as: ["FONTX", "DOS/V font"]
 kinds: ["game graphics, sprite or bitmap font"]
-extensions: ["fnt"]
+extensions: ["fnt", "chf"]
 mime_types: []
 platforms: ["DOS/V"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=1992"
+date_basis: "sourced limit: DEN2V at Vector"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "developer", "samples", "original software", "reverse engineering"]
 ---
 
 # FONTX2
@@ -30,15 +30,22 @@ The file starts with `FONTX2`.
 
 ## Versions and variants
 
-None recorded.
+| Ending | What it holds |
+|---|---|
+| `.fnt` | a whole font, described below |
+| `.chf` | a "change file" for the driver `$FONTX.SYS`: only some characters, to put in place of others. Its layout is not known here |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | [monobit](https://github.com/robhagemans/monobit) | reads and writes it |
+| [ふぉんと昆布](https://www.vector.co.jp/soft/dos/writing/se018864.html) by Natrium (DOS, closed) | turns FONTX2 into about twenty other font formats and back, and writes `.chf` from two more |
+| [chf2txt and txt2chf](https://www.vector.co.jp/soft/dos/writing/se023554.html) by なかた あたる (DOS, closed) | turn `.chf` into text and back |
+| [FNTX2TXT](https://www.vector.co.jp/soft/dos/writing/se022754.html) by Stadio Lilla (DOS, closed) | writes a font or a `.chf` as text |
+| [fxmerge](https://www.vector.co.jp/soft/dos/writing/se015963.html) by たかぴゅう (DOS, closed) | joins fonts |
 
-This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+This comes from the source, the documentation or the format list of each tool. No files have been opened to test it.
 
 ## Documentation
 
@@ -57,6 +64,7 @@ None recorded yet.
 
 - [DOS code page fonts (CPI)](../d/dos-code-page-information.md): the fonts of western DOS
 - [Hanzi Bitmap Font (HBF)](../h/hanzi-bitmap-font.md)
+- [MARUJ font](../m/maruj-font.md) and [Sharp X68000 user fonts](../x/x68000-user-fonts.md): fonts that converters turn into FONTX
 
 ## Technical specification
 
@@ -80,6 +88,10 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [DEN2V, HIB2V and TC2V at Vector](https://www.vector.co.jp/soft/dl/dos/writing/se009279.html), whose file `cv68fn01.lzh` is of 26 February 1992. They make fonts for version 2 of `$FONTX`
+- [ふぉんと昆布 at Vector](https://www.vector.co.jp/soft/dos/writing/se018864.html)
+- [chf2txt and txt2chf at Vector](https://www.vector.co.jp/soft/dos/writing/se023554.html)
+- [FNTX2TXT at Vector](https://www.vector.co.jp/soft/dos/writing/se022754.html)
+- [fxmarge at Vector](https://www.vector.co.jp/soft/dos/writing/se015963.html)
 - [elm-chan: FONTX file format](http://elm-chan.org/docs/dosv/fontx_e.html)
 - [`fontx.py`](https://github.com/robhagemans/monobit/blob/806eb16420ab541cd10ea76045e25b43cce14eef/monobit/storage/fontformats/fontx.py)

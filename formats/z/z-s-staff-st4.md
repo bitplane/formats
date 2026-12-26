@@ -52,9 +52,7 @@ None recorded yet.
 
 ## Original software
 
-- [Collection of programs for the PC-98](https://archive.org/details/pc-98_compilation) at the Internet Archive. Its list has a file with the name Zs Staff Kid98
-
-It was not opened for this page.
+- [PC-98 Software and Games Compilation](https://archive.org/details/pc-98_compilation), at the Internet Archive. Its list has a file `Zs Staff Kid98.rar`. It was not opened
 
 ## Related formats
 

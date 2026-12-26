@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "reverse engineering", "developer"]
+needs: ["samples", "reverse engineering", "developer", "original software"]
 ---
 
 # NOVA picture (PC-98 game)
@@ -50,12 +50,7 @@ None recorded yet.
 
 ## Original software
 
-Two collections at the Internet Archive have a game called NOVA 魅入られた肢体, which is probably the one:
-
-- [Collection of programs for the PC-98](https://archive.org/details/pc-98_compilation)
-- [Another collection for the PC-98](https://archive.org/details/pc-98_20230120)
-
-They were not opened for this page.
+None is linked here.
 
 ## Related formats
 
@@ -67,7 +62,7 @@ Nothing is known about the layout.
 
 ## Open questions and notes
 
-- The page of the viewer says only "for NOVA". Whether it means this game is not certain
+- The page of the viewer says only "for NOVA". Which game of this name it means is not certain
 
 ## Sources
 

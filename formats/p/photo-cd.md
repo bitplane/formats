@@ -78,7 +78,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-- <http://cd.textfiles.com/prettywomen/IMAGES/>
 - <https://web.archive.org/web/20150518113241/http://www.fileformat.info/format/photocd/sample/index.htm> (archived copy) (file uses a [PICT](../p/pict.md) wrapper)
 - [Kodak PhotoCD Sampler Disc Image](https://archive.org/details/Kodak_PhotoCD_Photo_Sampler_Eastman_Kodak_Company_1991)
 - [dexvert samples: pcd](https://sembiance.com/fileFormatSamples/image/pcd/)

@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["gx1"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
-first_released: "?1988"
-date_basis: "unsourced estimate"
+developers: ["Brightbill-Roberts and Company"]
+first_released: "<=1988"
+date_basis: "sourced limit: Show Partner F/X 3.2"
 registry_ids:
   just_solve: "GX1"
   pronom: []
@@ -55,6 +55,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Original software
 
 - [Show Partner F/X](ftp://ftp.oldskool.org/pub/misc/Software/Graphics/Presentation/Show%20Partner%20FX/), DOS (not checked)
+- [Show Partner F/X 3.2](https://winworldpc.com/product/show-partner) (1988) at WinWorld, with a manual. It was not opened for this page
 
 ## Related formats
 
@@ -70,7 +71,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date and maker: [Show Partner F/X at WinWorld](https://winworldpc.com/product/show-partner)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/GX1), CC0
 - [abydos' format list](http://snisurset.net/code/abydos/)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (GX1 bitmap)

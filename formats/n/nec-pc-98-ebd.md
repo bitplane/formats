@@ -53,9 +53,8 @@ None found. The layout here comes from RECOIL's source.
 ## Original software
 
 - Dante98 II, a program by ASCII for making role-playing games on the PC-98, by the page of EXDLD
-- [PC-98 Software and Games Compilation](https://archive.org/details/pc-98_compilation), at the Internet Archive, has it by its list. It was not opened
-- The same goes for this [PC-98 collection](https://archive.org/details/pc-98_20230120)
 - [Dante98 RPG Maker](https://archive.org/details/Dante98RPGMaker): a scanned book by ASCII on the first Dante98, at the Internet Archive
+- [PC-98 Software and Games Compilation](https://archive.org/details/pc-98_compilation), at the Internet Archive, has it by its list. It was not opened
 
 ## Related formats
 
