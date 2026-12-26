@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["original software", "a full description"]
+needs: ["original software", "documentation"]
 ---
 
 # NUAGES contours

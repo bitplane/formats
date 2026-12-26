@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "proof of the maker", "a second reader"]
+needs: ["date", "developer", "second reader"]
 ---
 
 # TamTam packed bitmap
@@ -69,6 +69,7 @@ With 24 and 32 bits each step begins with a control byte. If its highest bit is 
 - The files keep the ending `.bmp` when they are packed. Normal bitmaps occur in the same games.
 - Five more games that the reader files under TamTam, such as Men at Work! 3 and Dear My Friend, have a container with a list of files called `BIND.TBL`. The reader only unpacks it.
 - No other reader was found under this name in GARbro or Verviewer.
+- Still to find: proof of the maker
 
 ## Sources
 

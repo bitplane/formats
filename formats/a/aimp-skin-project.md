@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "unproven decoder only"
 status: researched
-needs: ["date", "samples", "second source", "finished skin acs2"]
+needs: ["date", "samples", "documentation", "specification"]
 ---
 
 # AIMP skin project (ACSJ)
@@ -94,6 +94,8 @@ An entry is its name (text), the length of its data (4 bytes), its kind (1 byte)
 ## Open questions and notes
 
 - Everything here rests on one tool that was worked out from files, without a word from the maker of AIMP.
+- Still to find: a second source
+- Still to find: finished skin acs2
 
 ## Sources
 

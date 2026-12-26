@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "date", "developer of XNALara"]
+needs: ["samples", "date", "developer"]
 ---
 
 # XNALara model
@@ -138,6 +138,7 @@ The name of a mesh starts with a number, the render group, followed by an unders
 - The two sources give a different order for models with several layers of texture coordinates: the add-on reads texture coordinates and tangent layer by layer, GLLara's text has all texture coordinates first and then all tangents.
 - The project page of XNALara gives its author only by an account name. Discussions in the Tomb Raider Forums could not be read, because the site refuses automated readers.
 - The year of the first release of XNALara was not found in a source that could be opened. The project page was registered at the end of 2010.
+- Still to find: developer of XNALara
 
 ## Sources
 

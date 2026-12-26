@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["maker and year of the game", "meaning of the head's unknown bytes", "a second reader"]
+needs: ["date", "specification", "second reader"]
 ---
 
 # Eclipse picture file (FRT)
@@ -88,6 +88,8 @@ The pictures follow, one straight after the other. Each has a head of the same f
 
 - The voices of the game are in files with the ending `.fvt`: `FVT`, the number of sounds (2), and for each sound the text `ECLIPSE`, 3 unknown bytes, the size (4) and a VOC file.
 - The format list of the tool only says "Eclipse game". There are several games with this name.
+- Still to find: maker and year of the game
+- Still to find: meaning of the head's unknown bytes
 
 ## Sources
 

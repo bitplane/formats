@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "layout of the binary files"]
+needs: ["date", "samples", "specification"]
 ---
 
 # 3D-DOCTOR files
@@ -103,6 +103,7 @@ END
 
 - The binary files `.prj`, `.vol` and `.suf`
 - One list of formats gives `.obj` to 3D-DOCTOR. In the handbook this is only the well-known [OBJ](../w/wavefront-obj.md) of Wavefront
+- Still to find: layout of the binary files
 
 ## Sources
 

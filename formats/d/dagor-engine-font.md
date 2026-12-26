@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "layout of version 2", "samples"]
+needs: ["date", "versions", "samples"]
 ---
 
 # Dagor Engine font

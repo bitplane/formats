@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "original software", "developer", "platform", "mime type"]
+needs: ["date", "samples", "original software", "developer", "platform", "MIME type"]
 ---
 
 # BRAINS2 mask

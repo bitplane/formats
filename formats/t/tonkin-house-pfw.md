@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "proof of the maker", "a second reader"]
+needs: ["date", "developer", "second reader"]
 ---
 
 # Tonkin House PFW character picture
@@ -84,6 +84,7 @@ The map has a number of 2 bytes for each tile, row by row. It counts the tiles o
 ## Open questions and notes
 
 - No other reader was found under this name in GARbro or Verviewer.
+- Still to find: proof of the maker
 
 ## Sources
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["full name of the game", "developer", "date", "samples", "meaning of the other bits of the map"]
+needs: ["original software", "developer", "date", "samples", "specification"]
 ---
 
 # Naruto graphics for the Nintendo DS (ACL, ACG, ASC)
@@ -68,6 +68,8 @@ Numbers have the low byte first.
 ## Open questions and notes
 
 - The map differs from the usual one of the console, where the tile number has 10 bits and the palette 4. Bits 9 to 13 may still have a meaning that the reader doesn't know.
+- Still to find: full name of the game
+- Still to find: meaning of the other bits of the map
 
 ## Sources
 

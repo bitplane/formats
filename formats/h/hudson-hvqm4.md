@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "official document"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Hudson HVQM4 (H4M)

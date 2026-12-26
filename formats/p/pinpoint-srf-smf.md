@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["a second reader", "samples", "the maker's own words on the files", "meaning of the filter bits"]
+needs: ["second reader", "samples", "developer", "specification"]
 ---
 
 # PinPoint point cloud (SRF, SMF)
@@ -115,6 +115,8 @@ The head has 24 bytes: 8 unknown bytes, the number 1 and the number of sections,
 
 - All of this rests on one reader, whose authors worked from files. They call the meaning of `FilterBits` unproved.
 - The program is counted here to Leica only after a web search; the maker's page could not be read. So the field for the maker is empty.
+- Still to find: the maker's own words on the files
+- Still to find: meaning of the filter bits
 
 ## Sources
 

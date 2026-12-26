@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["haynesSoftwareSpriteArchive"]
 opened_by: "open tool"
 status: researched
-needs: ["the program or game that used it", "first release", "meaning of the 22 unknown bytes of each entry", "a second reader"]
+needs: ["original software", "date", "specification", "second reader"]
 ---
 
 # Haynes Software sprite archive
@@ -90,6 +90,8 @@ The pixels aren't packed. The reader takes pictures of up to 320 × 240 pixels.
 
 - A search of the web and of the code on GitHub found no game that has such files, and no second description.
 - The reader starts with the palette of the picture before it. A picture with a short palette keeps the other colours of that one.
+- Still to find: the program or game that used it
+- Still to find: meaning of the 22 unknown bytes of each entry
 
 ## Sources
 

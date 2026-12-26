@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["samples", "a date", "the resource AMAP and the ones added with Windows 8"]
+needs: ["samples", "date", "specification"]
 ---
 
 # Windows visual style
@@ -148,6 +148,7 @@ At the end of the file [there can be a signature](https://github.com/nptr/msstyl
 - The two readers disagree on type 240. msstyleEditor writes the colours as blue, green, red. libqmsstyles reads red first and moves on by one byte only for each colour, which looks like a slip.
 - libqmsstyles reads the list of type 211 from the count on, so the count is the first number of its list.
 - Newer versions of Windows are told apart by the names of their classes, not by a number in the file.
+- Still to find: the resource AMAP and the ones added with Windows 8
 
 ## Sources
 

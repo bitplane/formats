@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "the old frame kind 7"]
+needs: ["samples", "specification"]
 ---
 
 # Lagarith Lossless Codec
@@ -111,6 +111,7 @@ The first line goes by the value to the left. From the second line on it is the 
 
 - FFmpeg fills a plane of kind 255 with the value. The original puts it only in the first pixel and lets the predicting do the rest. The result is the same.
 - FFmpeg's source says that newer versions of the original no longer write kind 7.
+- Still to find: the old frame kind 7
 
 ## Sources
 

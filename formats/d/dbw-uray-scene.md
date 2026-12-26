@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software", "the usual file name ending"]
+needs: ["samples", "original software", "extension"]
 ---
 
 # DBW_uRay scene

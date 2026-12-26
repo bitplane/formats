@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "official document", "original software"]
+needs: ["date", "documentation", "original software"]
 ---
 
 # Windows Recorded TV Show (WTV)

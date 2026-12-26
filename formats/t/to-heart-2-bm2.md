@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["exact date", "maker of the format", "a second reader"]
+needs: ["date", "developer", "second reader"]
 ---
 
 # To Heart 2 BM2

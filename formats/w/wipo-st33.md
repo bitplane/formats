@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["date", "samples", "software that opens it", "second reader", "mime type"]
+needs: ["date", "samples", "software that opens it", "second reader", "MIME type"]
 ---
 
 # WIPO ST.33 facsimile file

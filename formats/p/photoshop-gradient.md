@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "date", "Adobe's own description", "noise gradients"]
+needs: ["samples", "date", "documentation", "specification"]
 ---
 
 # Photoshop Gradient
@@ -144,6 +144,7 @@ A colour stop has `Lctn`, the place from 0 to 4096, `Mdpn`, the middle in percen
 - `GrdF` can also name blends made of noise. None of the three readers takes them apart.
 - psd-grd and grd_to_cmap skip the start of the tree by a fixed length, 32 and 28 bytes, and don't look at the version.
 - psd-grd knows the type for raw bytes as `tdtd`, the other two as `tdta`.
+- Still to find: noise gradients
 
 ## Sources
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "the schema (XSD) and the pages on single tags"]
+needs: ["samples", "documentation"]
 ---
 
 # 3DMLW, 3D Markup Language for Web
@@ -97,6 +97,7 @@ Models can also come from other files: `.3ds`, `.obj`, `.an8` and `.blend`. Pict
 
 - The attributes of most elements, the units and the direction of the axes are not given in the pages that were opened. The source on SourceForge has a schema; its server refuses automatic readers, so it was not opened.
 - A web search found no reader besides the maker's own; Wikipedia names none either.
+- Still to find: the schema (XSD) and the pages on single tags
 
 ## Sources
 

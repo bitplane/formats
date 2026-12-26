@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples beside the one example", "a description by the author"]
+needs: ["samples", "documentation"]
 ---
 
 # WinOSi scene (VMODEL)
@@ -66,6 +66,8 @@ After the first line come lines for the name of the object, the author, the date
 ## Open questions and notes
 
 Other shapes certainly exist, but the example does not show how they are all written.
+
+- Still to find: samples beside the one example
 
 ## Sources
 

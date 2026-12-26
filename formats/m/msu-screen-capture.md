@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "official document"]
+needs: ["date", "documentation"]
 ---
 
 # MSU Screen Capture Lossless (SCLS)

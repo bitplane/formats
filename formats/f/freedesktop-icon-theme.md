@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "documentation only"
 status: researched
-needs: ["a program that reads it, looked up in its source", "the year of the first draft", "samples"]
+needs: ["software that opens it", "date", "samples"]
 ---
 
 # freedesktop.org icon theme
@@ -110,6 +110,8 @@ A theme can be spread over several places. The program looks in `~/.icons`, in `
 - The specification names SVG as an optional form. A program that can't read it leaves those files out.
 - The names of the icons themselves are set down in another specification, which was not opened for this page.
 - The two developers named here are the authors of the specification.
+- Still to find: a program that reads it, looked up in its source
+- Still to find: the year of the first draft
 
 ## Sources
 

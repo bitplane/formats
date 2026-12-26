@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "date", "rest of the keys of the modern kind"]
+needs: ["samples", "date", "specification"]
 ---
 
 # AltDesk skin
@@ -110,6 +110,7 @@ From the top down the layers are: foreground, flanks (borders around the grid), 
 
 - The names of the sections for one row and one column, and the keys after `OptButton`, are missing because the page on the site is cut off.
 - The help says that a skin has to have the foreground only once, but also that it "affects a single cell".
+- Still to find: rest of the keys of the modern kind
 
 ## Sources
 

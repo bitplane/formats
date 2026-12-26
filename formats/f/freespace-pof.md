@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "what the versions before 19.00 look like"]
+needs: ["date", "samples", "versions"]
 ---
 
 # FreeSpace model (POF)
@@ -122,6 +122,7 @@ A corner in record 2 has a point number and a direction number of 16 bits each. 
 - The files of versions before 20.09 give the weight as a volume. The game works out a weight from it.
 - The order of the colours in record 2 was not looked into.
 - Both readers agree on the layout. Pof Tools doesn't use the lists of a division other than front and back, because its author found them unused.
+- Still to find: what the versions before 19.00 look like
 
 ## Sources
 

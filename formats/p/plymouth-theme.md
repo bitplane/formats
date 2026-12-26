@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["first release", "samples", "modules added after the version read here"]
+needs: ["date", "samples", "versions"]
 ---
 
 # Plymouth theme
@@ -106,6 +106,7 @@ The script language looks like C. It has objects for pictures, for sprites that 
 ## Open questions and notes
 
 - The source read here is an older copy on GitHub, whose files name years up to 2009. The project's own server doesn't let programs read it, so later modules and settings are not described.
+- Still to find: modules added after the version read here
 
 ## Sources
 

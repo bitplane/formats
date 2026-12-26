@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["a second reader"]
+needs: ["second reader"]
 ---
 
 # Laser-Scan FRT

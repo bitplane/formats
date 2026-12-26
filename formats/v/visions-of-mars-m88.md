@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["maker of the software", "year of the disc", "how the disc's player uses the time of the pictures", "a second reader"]
+needs: ["developer", "date", "specification", "second reader"]
 ---
 
 # Visions of Mars M88 file
@@ -91,6 +91,9 @@ A picture uses the last palette that began before it in the file, of kind 0 or 3
 ## Open questions and notes
 
 - The tool gives single pictures, without the time between them. Whether the disc shows them as a film isn't said, only the name "M88 Movie" suggests it.
+- Still to find: maker of the software
+- Still to find: year of the disc
+- Still to find: how the disc's player uses the time of the pictures
 
 ## Sources
 

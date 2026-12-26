@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["file name ending", "samples", "a second reader"]
+needs: ["extension", "samples", "second reader"]
 ---
 
 # Ni no Kuni map picture (TMAP)

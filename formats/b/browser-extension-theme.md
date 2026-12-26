@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "dates", "what other browsers built on Chromium accept"]
+needs: ["samples", "date", "specification"]
 ---
 
 # Browser theme (extension)
@@ -122,6 +122,7 @@ Three numbers from 0 to 1. For the hue, 0 and 1 both mean red. For saturation an
 ## Open questions and notes
 
 - Chrome's own guide is from 2012 and sends the reader to the source code for the full list of names. The lists here come from that code, as it was in December 2026.
+- Still to find: what other browsers built on Chromium accept
 
 ## Sources
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "software that opens it", "mime type"]
+needs: ["date", "samples", "software that opens it", "MIME type"]
 ---
 
 # MapInfo Multi-Resolution Raster

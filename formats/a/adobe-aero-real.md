@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "original software", "layout of the parts"]
+needs: ["samples", "original software", "specification"]
 ---
 
 # Adobe Aero experience

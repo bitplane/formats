@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "date"]
+needs: ["date", "samples", "original software"]
 ---
 
 # Silo model (SIB)

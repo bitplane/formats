@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "version 4"]
+needs: ["samples", "versions"]
 ---
 
 # FFV1
@@ -119,6 +119,7 @@ YCbCr is stored plane by plane. RGB is stored line by line: from red, green and 
 ## Open questions and notes
 
 - With RGB of 9 to 15 bits and no transparency, blue and green swap their places. The RFC says that all programs known at the time did so, and makes it a rule.
+- Still to find: version 4
 
 ## Sources
 

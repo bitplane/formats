@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "date", "official document"]
+needs: ["samples", "date", "documentation"]
 ---
 
 # DAZ High Definition Morph (DHDM)

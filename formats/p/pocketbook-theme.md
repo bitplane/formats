@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "the mask of pictures with 8 and 24 bits"]
+needs: ["samples", "specification"]
 ---
 
 # PocketBook Theme

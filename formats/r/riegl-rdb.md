@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["layout"]
+needs: ["specification"]
 ---
 
 # RIEGL laser scan database (RDB)

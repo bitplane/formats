@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["the skins of versions before 8", "dates", "samples"]
+needs: ["versions", "date", "samples"]
 ---
 
 # VirtualDJ skin

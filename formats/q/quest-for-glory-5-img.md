@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["exact meaning of the two floats", "the original posts on codecs.multimedia.cx, which didn't answer", "first half of the NOD header"]
+needs: ["specification", "documentation"]
 ---
 
 # Quest for Glory V room background
@@ -94,6 +94,9 @@ The notes say that the stored height is twice the useful height and that the low
 - The reader simply skips the zero bytes and counts pixels. That gives the right picture only when each line is stored in full. Its writer leaves the zero bytes out altogether, so its files may not work with a reader that needs them.
 - The byte at offset 6 of the `.NOD` file lies inside the field that the notes call the length of the file. It may be the third byte of that length and not a version number.
 - Room 900, the map, has a normal [BMP](../b/bmp.md) file as background, according to the notes.
+- Still to find: exact meaning of the two floats
+- Still to find: the original posts on codecs.multimedia.cx, which didn't answer
+- Still to find: first half of the NOD header
 
 ## Sources
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["first release"]
+needs: ["date"]
 ---
 
 # 3D Tiles tile files

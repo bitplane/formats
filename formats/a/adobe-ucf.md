@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["Adobe's own description", "which endings the touch programs used", "content of Collage, Ideas, Proto and ASND files"]
+needs: ["documentation", "specification"]
 ---
 
 # Adobe Universal Container Format (UCF)
@@ -86,6 +86,8 @@ None recorded yet.
 ## Open questions and notes
 
 - No reader was looked for that opens the content of Collage, Ideas, Proto or Adobe Sound documents.
+- Still to find: which endings the touch programs used
+- Still to find: content of Collage, Ideas, Proto and ASND files
 
 ## Sources
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["maker", "date", "ending of the plain files", "a second reader"]
+needs: ["developer", "date", "specification", "second reader"]
 ---
 
 # Datam Polystar [image2]
@@ -84,6 +84,7 @@ The palette is in plain order.
 ## Open questions and notes
 
 - No other reader was found under this name in GARbro or Verviewer.
+- Still to find: ending of the plain files
 
 ## Sources
 

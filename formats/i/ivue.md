@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "original software", "second reader", "mime type"]
+needs: ["date", "samples", "original software", "second reader", "MIME type"]
 ---
 
 # IVUE (Live Picture)

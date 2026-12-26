@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "name of the original programs", "samples", "a second reader"]
+needs: ["date", "original software", "samples", "second reader"]
 ---
 
 # Intelligent Systems graphics (ICG, ICL, ISC, ACG, ACL, ASC, AOB)
@@ -75,7 +75,7 @@ Numbers have the low byte first. A block behind the picture data has a mark (4 b
 
 ## Open questions and notes
 
-None recorded yet.
+- Still to find: name of the original programs
 
 ## Sources
 

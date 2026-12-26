@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["exact date", "proof of the maker", "ending", "a second reader"]
+needs: ["date", "developer", "extension", "second reader"]
 ---
 
 # Tose P2IG
@@ -88,6 +88,7 @@ The palette has red, green, blue and alpha for each colour. In a palette of 256 
 - In Canvas 2 the names and places of the pictures are in a table inside the program. One of them has only a palette.
 - Another container of Canvas 2 begins with `Wpbb`: the number of files at 4, then the start and the size of each from 8.
 - No other reader was found under this name in GARbro or Verviewer.
+- Still to find: proof of the maker
 
 ## Sources
 

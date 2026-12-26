@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["samples", "the date of InDesign CS4"]
+needs: ["samples", "date"]
 ---
 
 # InDesign Markup Language (IDML)
@@ -118,6 +118,7 @@ Between two points runs a cubic curve. Areas are filled by the nonzero winding r
 - For rotations, the specification calls the matrix *cos sin −sin cos* counterclockwise. Its own table a page later gives 0 1 −1 0 as a turn by 90 degrees clockwise, which fits an axis that points down. A later example has *cos −sin sin cos* for a counterclockwise turn, which fits too.
 - Scribus doesn't read WMF pictures or placed InDesign pages from these files.
 - Version 8.0 is the last specification found. Newer versions of InDesign write higher numbers, and their additions were not looked at.
+- Still to find: the date of InDesign CS4
 
 ## Sources
 

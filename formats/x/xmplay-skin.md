@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "full list of the numbers in a mask"]
+needs: ["date", "specification"]
 ---
 
 # XMPlay skin
@@ -68,6 +68,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Open questions and notes
 
 - The skinning kit with the full list was not opened for this page.
+- Still to find: full list of the numbers in a mask
 
 ## Sources
 

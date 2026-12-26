@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["release date", "a specification, if one was published"]
+needs: ["date", "specification"]
 ---
 
 # Jmol voxel data (JVXL)
@@ -89,6 +89,8 @@ A character that is followed by at least four more of its kind is written once, 
 ## Open questions and notes
 
 The class comment and the code of Jmol are the only sources; the exact order in which the points and lines of the box are visited was not worked out here. The XML form can have the data packed or as separate attributes.
+
+- Still to find: a specification, if one was published
 
 ## Sources
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["ActionScript records of Flash 1 to MX described", "text, video and component records described"]
+needs: ["specification"]
 ---
 
 # Flash source document, binary (FLA, SPA)
@@ -181,6 +181,8 @@ Rows run from top to bottom. 32-bit pixels are A, R, G, B, with the colours alre
 - Colours of half transparent pixels: JPEXS's film decompiler, which reads the same layout, treats alpha values between 1 and 254 as one too high when it takes the multiplication back; AniCraft divides by the stored alpha.
 - The scripts of Flash 1 to MX are stored as lists of actions and changed from version to version. They are left out here, as are text fields, video and components.
 - Two endings are shared with other formats: `.spa` is also used for particle files on the Nintendo DS, and `.fla` for the [films of Little Big Adventure](../l/little-big-adventure-fla.md).
+- Still to find: ActionScript records of Flash 1 to MX described
+- Still to find: text, video and component records described
 
 ## Sources
 

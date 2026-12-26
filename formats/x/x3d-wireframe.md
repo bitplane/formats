@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "documentation only"
 status: researched
-needs: ["the source of x3d", "its author", "samples"]
+needs: ["documentation", "developer", "samples"]
 ---
 
 # x3d wireframe text
@@ -69,6 +69,7 @@ The writer counts the points from 0.
 ## Open questions and notes
 
 - The manual names no ending and doesn't say from which number the points count.
+- Still to find: the source of x3d
 
 ## Sources
 

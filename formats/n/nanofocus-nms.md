@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "meaning of most of the head", "unit of the distance between points", "program that wrote the files"]
+needs: ["date", "specification", "original software"]
 ---
 
 # NanoFocus NMS height map
@@ -84,6 +84,8 @@ lowest + v ÷ 65534 × (greatest − lowest)
 - The readers don't agree on the unit of the distance between points. SurfaceTopography takes it as millimetres, surfalize as nanometres.
 - 0 may stand for a point that wasn't measured. In surfalize this is written but switched off.
 - Only surfalize knows the date and the grey picture. Its two test files are 789,900 bytes long. This fits 512 × 512 points with a grey picture.
+- Still to find: meaning of most of the head
+- Still to find: program that wrote the files
 
 ## Sources
 

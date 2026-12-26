@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["a file with an odd width, to settle the padding of the rows", "whether the game itself wants an even width"]
+needs: ["samples", "original software"]
 ---
 
 # Gabriel Knight 3 bitmap
@@ -92,6 +92,8 @@ The head of a list has the name of another archive (32), or zeros if the files a
 ## Open questions and notes
 
 - The readers treat odd widths differently. gengine and the NihAV game tool add one pixel to an odd row. GK3-extractor reads width + (width mod 4) pixels for each row, but then steps by an even width when it writes the picture. For a picture on its own that makes no difference except at the end of the file.
+- Still to find: a file with an odd width, to settle the padding of the rows
+- Still to find: whether the game itself wants an even width
 
 ## Sources
 

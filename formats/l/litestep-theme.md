@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "the Open Theme Standard"]
+needs: ["date", "developer", "samples", "documentation"]
 ---
 
 # LiteStep Theme
@@ -70,6 +70,7 @@ None known.
 
 - The extension `.lsz` comes from a list of formats. The program above doesn't name it in the parts that were read.
 - What the drawing settings are depends on the modules, which are separate programs.
+- Still to find: the Open Theme Standard
 
 ## Sources
 

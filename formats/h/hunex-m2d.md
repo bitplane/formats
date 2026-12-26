@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "ending", "proof of the maker", "a second reader"]
+needs: ["date", "extension", "developer", "second reader"]
 ---
 
 # huneX M2D and MGrp
@@ -91,6 +91,7 @@ The reader puts two parts in each row.
 
 - The place of the files on the disc of Izumo 2 is in a table inside the program.
 - No other reader was found under this name in GARbro or Verviewer.
+- Still to find: proof of the maker
 
 ## Sources
 

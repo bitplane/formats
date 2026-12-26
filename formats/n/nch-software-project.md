@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "meaning of the record numbers", "samples"]
+needs: ["date", "specification", "samples"]
 ---
 
 # NCH Software project (LSDF)
@@ -125,6 +125,7 @@ The printed start of a PhotoPad file has a record of kind 6 with the text `origi
 - The meanings of the kinds are read off a few examples and have not been tested on other files.
 - The numbers of the records are not explained anywhere that was found.
 - Other endings of the company, such as the older sound format `.dct`, don't use this layout.
+- Still to find: meaning of the record numbers
 
 ## Sources
 

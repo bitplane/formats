@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "mime type"]
+needs: ["date", "samples", "MIME type"]
 ---
 
 # Prusa SL1 sliced model

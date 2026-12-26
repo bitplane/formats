@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date of the first release"]
+needs: ["date"]
 ---
 
 # Indexed 3D Scene Layer (I3S, SLPK)

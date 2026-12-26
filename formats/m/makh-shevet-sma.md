@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["date", "platforms", "samples", "original software", "specification"]
+needs: ["date", "platform", "samples", "original software", "specification"]
 ---
 
 # SMA animation (Armed & Delirious)

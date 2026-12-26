@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date of the first editor that wrote it", "the pages of Valve's wiki", "samples"]
+needs: ["date", "documentation", "samples"]
 ---
 
 # Valve Map Format (VMF)
@@ -146,6 +146,8 @@ The bits of a number in `triangle_tags`: 1 can be walked on, 8 can be built on, 
 
 - The compiler reads `contents` and `flags` in a side as well. They are added to those of the material.
 - Whether Hammer applies `elevation` itself when it writes the points isn't clear from the sources read.
+- Still to find: date of the first editor that wrote it
+- Still to find: the pages of Valve's wiki
 
 ## Sources
 

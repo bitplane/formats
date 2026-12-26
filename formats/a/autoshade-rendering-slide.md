@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "software that opens it", "mime type"]
+needs: ["date", "samples", "software that opens it", "MIME type"]
 ---
 
 # AutoShade rendering slide

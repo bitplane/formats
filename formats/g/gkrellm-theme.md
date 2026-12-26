@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "first release", "samples"]
+needs: ["developer", "date", "samples"]
 ---
 
 # GKrellM theme

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["a makers' page on the final form", "first and last Firefox version", "samples", "a source for the platforms"]
+needs: ["documentation", "versions", "samples", "platform"]
 ---
 
 # Firefox complete theme
@@ -86,6 +86,8 @@ There is no fixed list of pictures. The style sheets name them and cut out the p
 ## Open questions and notes
 
 - A theme packed with RAR gives the error −207, according to a reader's comment below one of the guides.
+- Still to find: a makers' page on the final form
+- Still to find: first and last Firefox version
 
 ## Sources
 

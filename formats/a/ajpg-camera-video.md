@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "official document", "original software"]
+needs: ["date", "developer", "documentation", "original software"]
 ---
 
 # AJPG camera video

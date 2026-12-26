@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["first release date", "maker's documentation", "which types of numbers occur in the pictures"]
+needs: ["date", "documentation", "specification"]
 ---
 
 # JEOL Analysis Station files
@@ -132,6 +132,7 @@ The energy of channel n in kiloelectronvolts is `CoefB` + `CoefA` × (n − z), 
 
 - The two readers disagree by one: jeol_eds_reader takes 1 from the column and row after dividing, RosettaSciIO doesn't. The script says of itself that the start of the counts is a guess.
 - The types of the entry `Bits` in `.map` files are not listed in the sources.
+- Still to find: which types of numbers occur in the pictures
 
 ## Sources
 

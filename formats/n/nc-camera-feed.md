@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["the camera and the maker behind the name NC", "meaning of the other header bytes", "samples"]
+needs: ["specification", "samples"]
 ---
 
 # NC camera feed
@@ -78,6 +78,8 @@ There is no file header. The file is a chain of packets.
 ## Open questions and notes
 
 - `00 00 01` is also the start of a mark inside MPEG-4 data. `00 00 01 A5` may be meant to look like one.
+- Still to find: the camera and the maker behind the name NC
+- Still to find: meaning of the other header bytes
 
 ## Sources
 

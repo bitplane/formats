@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "ending", "proof of the maker", "a second reader"]
+needs: ["date", "extension", "developer", "second reader"]
 ---
 
 # Xuse Eb0
@@ -79,6 +79,7 @@ The data of kind 1 is a palette of 256 times red, green, blue and alpha in plain
 
 - The container also holds normal Windows bitmaps.
 - No other reader was found under this name in GARbro or Verviewer.
+- Still to find: proof of the maker
 
 ## Sources
 

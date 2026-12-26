@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "proof of the maker", "how the parts are arranged", "a second reader"]
+needs: ["date", "developer", "specification", "second reader"]
 ---
 
 # huneX MF
@@ -89,6 +89,8 @@ The palettes have red, green, blue and alpha for each colour. In one of 256 colo
 
 - The reader guesses how the parts lie next to each other. The place may be in the text or in a part of the heads that it skips.
 - No other reader was found under this name in GARbro or Verviewer.
+- Still to find: proof of the maker
+- Still to find: how the parts are arranged
 
 ## Sources
 

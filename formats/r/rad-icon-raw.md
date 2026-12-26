@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["a description by the maker of the detectors", "samples", "the meaning of the codes in the header"]
+needs: ["documentation", "samples", "specification"]
 ---
 
 # Rad-icon RAW
@@ -100,6 +100,8 @@ Each picture has 52 bytes before its pixels: a number (4 characters), the time (
 - The reader takes the two numbers at the start as a mark. It doesn't use them to find the pixels, so a file with other values there is refused.
 - The reader's text for the user calls the exposure time microseconds and milliseconds in one line. Its comments say microseconds.
 - Only this one reader was found.
+- Still to find: a description by the maker of the detectors
+- Still to find: the meaning of the codes in the header
 
 ## Sources
 

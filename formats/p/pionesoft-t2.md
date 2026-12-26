@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "ending", "proof of the maker", "pixels of 16 bits", "a second reader"]
+needs: ["date", "extension", "developer", "specification", "second reader"]
 ---
 
 # PioneSoft T2
@@ -79,6 +79,7 @@ The width is rounded up to a multiple of 8 for one byte, 16 for 4 bits and 4 for
 
 - The reader shows also the pixels of 16 bits by way of a palette. So it isn't clear how they are meant.
 - No other reader was found under this name in GARbro or Verviewer.
+- Still to find: proof of the maker
 
 ## Sources
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "how the files .m2s are packed", "list of the names of the icons", "samples"]
+needs: ["developer", "specification", "samples"]
 ---
 
 # Maxthon 2 skin
@@ -101,6 +101,8 @@ The numbers are separated by a space.
 - SkinWizard doesn't pack the folder.
 - It reads the names of the icons from the lists `bigicons.xml` and `smallicons.xml`, which are not in the archive with the source.
 - That the two offsets of `3Image` are cuts is taken from their names.
+- Still to find: how the files .m2s are packed
+- Still to find: list of the names of the icons
 
 ## Sources
 

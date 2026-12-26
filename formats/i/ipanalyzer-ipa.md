@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["a sample", "the names of the parts of WaveProperty", "the year when IPAnalyzer first wrote it"]
+needs: ["samples", "specification", "date"]
 ---
 
 # IPAnalyzer IPA
@@ -82,6 +82,8 @@ The list has the pixels row by row. In version 0 the brightness is the whole num
 - The reader takes the list as it is and doesn't compare its length with width times height.
 - The source doesn't name the units of `Resolution` and `CameraLength` at this place.
 - No second reader is known. None was searched for in depth.
+- Still to find: the names of the parts of WaveProperty
+- Still to find: the year when IPAnalyzer first wrote it
 
 ## Sources
 

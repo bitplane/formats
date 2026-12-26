@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "date", "first program version"]
+needs: ["samples", "date"]
 ---
 
 # Corel XML palette
@@ -84,6 +84,7 @@ Kinds of colour: `CMYK`, `CMY`, `RGB`, `sRGB`, `AdobeRGB`, `HksRGB`, `Hexachrome
 
 - A name in `colorspaces` can end in a blank and `(2)`. SwatchBooker takes that as a second entry for the same colour.
 - For colours of the usual inks Scribus wants `process="true"`. SwatchBooker only looks whether there is such an attribute.
+- Still to find: first program version
 
 ## Sources
 

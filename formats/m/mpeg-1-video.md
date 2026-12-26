@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["the standard itself", "samples"]
+needs: ["documentation", "samples"]
 ---
 
 # MPEG-1 video

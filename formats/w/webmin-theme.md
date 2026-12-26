@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date of the first themes", "samples"]
+needs: ["date", "samples"]
 ---
 
 # Webmin theme
@@ -94,6 +94,7 @@ An optional file, again `name=value`.
 ## Open questions and notes
 
 - A theme can hold programs as well as pictures, and Webmin runs them.
+- Still to find: date of the first themes
 
 ## Sources
 

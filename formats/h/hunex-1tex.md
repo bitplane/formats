@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "ending", "proof of the maker", "a second reader"]
+needs: ["date", "extension", "developer", "second reader"]
 ---
 
 # huneX 1tex
@@ -83,6 +83,7 @@ A second head of 32 bytes follows the pixels, with the size of the palette, in u
 - Three files in Koi suru Otome to Shugo no Tate hold several pictures: the number of pictures, then the start and the size of each.
 - The place of the files on the disc is in a table inside the program.
 - No other reader was found under this name in GARbro or Verviewer.
+- Still to find: proof of the maker
 
 ## Sources
 

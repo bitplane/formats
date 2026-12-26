@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "mime type"]
+needs: ["samples", "MIME type"]
 ---
 
 # Orbiter elevation tile

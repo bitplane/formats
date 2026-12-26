@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "date", "Adobe's own description", "the two bytes at the end"]
+needs: ["samples", "date", "documentation", "specification"]
 ---
 
 # Adobe Color Table
@@ -84,6 +84,7 @@ SwatchBooker takes only as many colours as the tail says. GIMP and Krita read co
 
 - The file doesn't say which colour space is meant. GIMP takes sRGB.
 - Because there is no mark, a program can only judge by the length and the ending.
+- Still to find: the two bytes at the end
 
 ## Sources
 

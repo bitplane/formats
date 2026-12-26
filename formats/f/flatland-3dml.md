@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "the tag definition once published by Flatland"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Flatland 3DML
@@ -84,6 +84,8 @@ A sprite block has one part with a picture that always faces the viewer.
 ## Open questions and notes
 
 The only source for the layout is the program's own. The tag definition on Flatland's site was not found. The ending `3dm` also belongs to the CAD program Rhinoceros.
+
+- Still to find: the tag definition once published by Flatland
 
 ## Sources
 

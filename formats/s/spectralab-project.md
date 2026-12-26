@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["the layouts of older versions of the workspace"]
+needs: ["versions"]
 ---
 
 # SpectraLab project and workspace
@@ -123,6 +123,7 @@ A picture has `fileName`, `format`, `screenData` with the whole screen file, `la
 ## Open questions and notes
 
 - Some things that the editor keeps for a picture are not among the values that it writes for a project: palettes, the second picture of a Gigascreen layer, and the inverted cells of a text screen. No files have been opened to see what comes back.
+- Still to find: the layouts of older versions of the workspace
 
 ## Sources
 

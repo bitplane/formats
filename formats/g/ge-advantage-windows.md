@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["first release date", "file name or ending", "second independent reader", "maker's documentation"]
+needs: ["date", "extension", "second reader", "documentation"]
 ---
 
 # GE Advantage Windows image

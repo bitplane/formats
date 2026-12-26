@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "date", "the program that uses it", "a second reader"]
+needs: ["samples", "date", "original software", "second reader"]
 ---
 
 # RAL colour book
@@ -77,6 +77,7 @@ Each colour then has one byte with the length of its name, the name, and three r
 - The reader first takes names as UTF-8 and falls back to Latin-1.
 - Its test accepts the three letters in capitals, but the mark for spot colours only works with small ones.
 - No second reader was found by repository name.
+- Still to find: the program that uses it
 
 ## Sources
 

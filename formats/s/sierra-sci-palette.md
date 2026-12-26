@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "what the unknown bytes mean"]
+needs: ["date", "samples", "original software", "specification"]
 ---
 
 # Sierra SCI palette
@@ -106,6 +106,7 @@ Numbers have the low byte first. On the Macintosh the number of colours has the 
 - ScummVM takes a palette as the old kind if it starts with `00 01`, or with `00 00` and has 0 as the number at 29. The engine version doesn't settle it.
 - According to ScummVM, the first byte should be the size of the header, but the value is wrong in nearly all files and the real size is 13. What comes from 15 on then belongs to the single palette.
 - According to the wiki, colour 0 is always black and colour 255 always white.
+- Still to find: what the unknown bytes mean
 
 ## Sources
 

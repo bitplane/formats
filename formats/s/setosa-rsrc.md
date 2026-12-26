@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["what Setosa is", "maker", "extension", "games", "samples", "a second reader"]
+needs: ["specification", "developer", "extension", "original software", "samples", "second reader"]
 ---
 
 # Setosa graphics (RSRC) for the Nintendo DS
@@ -70,7 +70,8 @@ Numbers have the low byte first. After the mark come the number of blocks and th
 
 ## Open questions and notes
 
-None recorded yet.
+- Still to find: what Setosa is
+- Still to find: the games that used it
 
 ## Sources
 

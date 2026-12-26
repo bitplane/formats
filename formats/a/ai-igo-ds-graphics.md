@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "date", "samples", "the letters of the marks", "the values of the texture kind"]
+needs: ["developer", "date", "samples", "specification"]
 ---
 
 # AI Igo DS graphics (ANCL, ANCG, ANSC, ATEX, BIN)
@@ -86,6 +86,8 @@ Numbers have the low byte first. Colours have 2 bytes with 5 bits each, red lowe
 - A `.bin` file doesn't say how many bits a pixel has. Tinke first takes 8 bits if there is one map, and 4 bits if there are more. The user can change it.
 - Tinke shows `.ansc` maps with 256×176 pixels, as the file holds no size of the picture.
 - If a `.bin` file has no palette, Tinke uses one of its own.
+- Still to find: the letters of the marks
+- Still to find: the values of the texture kind
 
 ## Sources
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "meaning of several colours"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Nintendo 3DS HOME Menu theme
@@ -129,6 +129,7 @@ Most of the other fields from 0x2C to 0xB4 are pairs of a switch and an offset. 
 - The editor calls the 16-bit kind "Bgr565" and the wiki "RGB565". The code puts red in the top bits, so both mean the same data.
 - The editor treats the numbers of the top colour as a scale from 0 to 100, while the wiki speaks of 0 to 255 for the gradient. Neither was tried.
 - The control file of the shop content also holds icons, `icons/<number>.icn`: 48 × 48 pixels in the same 16-bit order, without a head. This is from the wiki alone.
+- Still to find: meaning of several colours
 
 ## Sources
 

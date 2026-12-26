@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "unproven decoder only"
 status: researched
-needs: ["samples", "the date of version 1"]
+needs: ["samples", "date"]
 ---
 
 # LZANIM animation
@@ -98,6 +98,7 @@ The screen is cleared at the start and is kept from frame to frame. A frame writ
 - The author's text names LZO 0.13 of 20 June 1996, so the text for version 2 is not older than that.
 - By the author's text the frame count seems to count all frames. PNGCrushCS found that the sample file counts only the pixel frames: it says 72 and has 72 pixel frames and one palette.
 - The packing LZO1C is not described here. PNGCrushCS's notes describe its codes.
+- Still to find: the date of version 1
 
 ## Sources
 

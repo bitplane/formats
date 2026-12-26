@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "platforms", "what the maker's program does with the angle of a rectangle or picture"]
+needs: ["date", "platform", "specification"]
 ---
 
 # xTool Creative Space and xTool Studio project (XCS, XS)
@@ -117,6 +117,7 @@ The laser settings are arranged in another way: `profiles.json` has named sets o
 - Readers don't agree about `angle`: xcs2svg and XCS Reader take degrees, xtool-utilities radians.
 - They don't agree about rectangles and pictures either: for xcs2svg `x`, `y` is the upper left corner, for xtool-utilities the middle. The two writers put the upper left corner there.
 - `skew` is in radians. An element that was mirrored top to bottom has π as the x value of `skew` instead of a negative scale, according to lbrn2xcs; the formula in xcs2svg gives the same result.
+- Still to find: what the maker's program does with the angle of a rectangle or picture
 
 ## Sources
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "second reader", "mime type"]
+needs: ["date", "samples", "second reader", "MIME type"]
 ---
 
 # Dragon PMODE 3 and PMODE 4 screens

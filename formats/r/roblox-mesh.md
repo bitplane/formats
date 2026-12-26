@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "an official description"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Roblox mesh

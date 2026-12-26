@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["developer", "samples", "first released"]
+needs: ["developer", "samples", "date"]
 ---
 
 # Common Layer Interface (CLI)

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "the maker's own description", "thermal sections of the Ti55FT and FLXP320 cameras"]
+needs: ["date", "documentation", "specification"]
 ---
 
 # Fluke IS2 thermal image
@@ -138,6 +138,7 @@ In `CalTempDataRex.gpbenc`, field 4 is a message. Its field 11 holds one signed 
 - For the TiS75+ and PTi120, Fluke Thermal Reader finds the same numbers in `CalTempDataRex.gpbenc` as serendip, but takes them as readings. It turns them into temperatures with a scale worked out from exported examples, and its author calls the result for the TiS75+ close but not exact. It also takes −1 as a pixel without a reading, where serendip sees −0.1 °C.
 - `CalibrationData.gpbenc` can hold several curves. serendip uses the last one. Fluke Thermal Reader tries each and compares the result with the lowest and highest temperature in the file.
 - Section `0x108` of the binary form seems to hold the scale of colours for display. No reader uses it.
+- Still to find: thermal sections of the Ti55FT and FLXP320 cameras
 
 ## Sources
 

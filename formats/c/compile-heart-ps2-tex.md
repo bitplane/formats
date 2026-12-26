@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["exact date", "a second reader", "16 and 32 bits"]
+needs: ["date", "second reader", "specification"]
 ---
 
 # Compile Heart TEX (PlayStation 2)

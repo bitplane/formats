@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["a sample", "the year of the first version"]
+needs: ["samples", "date"]
 ---
 
 # TGV (EFL texture)

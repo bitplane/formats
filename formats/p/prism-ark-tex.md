@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["exact date", "maker", "a second reader"]
+needs: ["date", "developer", "second reader"]
 ---
 
 # Prism Ark TEX

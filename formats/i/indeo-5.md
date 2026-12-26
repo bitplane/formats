@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "some fields of the head"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Intel Indeo Video Interactive 5
@@ -116,6 +116,7 @@ The transform is fixed. A single band and the first of four use slant 8 × 8, th
 ## Open questions and notes
 
 - **The readers differ on the size of a band.** FFmpeg reads it if flag 80 of the frame is set, NihAV if flag 80 of the band is set.
+- Still to find: some fields of the head
 
 ## Sources
 

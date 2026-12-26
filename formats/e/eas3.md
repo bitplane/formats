@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["the makers' own description", "order of the axes in the data", "samples", "the older EAS2"]
+needs: ["documentation", "specification", "samples"]
 ---
 
 # EAS3
@@ -98,6 +98,8 @@ Then follow, without gaps:
 - The order in which the directions, quantities and times follow each other in the values was not found in what was read.
 - When it reads, BigWhoop checks the length of the file with 8 bytes for each value, also for files with 32-bit values.
 - The makers' wiki is gone. The archive has its main page, but the page with the file format wasn't found in it.
+- Still to find: order of the axes in the data
+- Still to find: the older EAS2
 
 ## Sources
 

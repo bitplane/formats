@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "a second reader", "meaning of the unknown field"]
+needs: ["samples", "second reader", "specification"]
 ---
 
 # Tales of the Tempest graphics (NBM, ANA, APA, ASC)
@@ -82,6 +82,7 @@ Numbers have the low byte first. Colours have 2 bytes with 5 bits each, red lowe
 
 - Tinke also takes an `.ana` file as one with 8 bits if its length fits only that.
 - When Tinke writes an `.apa` file, it fills it up to 512 bytes.
+- Still to find: meaning of the unknown field
 
 ## Sources
 

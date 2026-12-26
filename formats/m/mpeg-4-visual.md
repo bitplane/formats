@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["the standard itself", "a date", "samples"]
+needs: ["documentation", "date", "samples"]
 ---
 
 # MPEG-4 Visual

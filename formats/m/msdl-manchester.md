@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software", "release date", "file name ending"]
+needs: ["samples", "original software", "date", "extension"]
 ---
 
 # Manchester Scene Description Language (MSDL)

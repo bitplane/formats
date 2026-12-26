@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "versions 2 and 3"]
+needs: ["samples", "versions"]
 ---
 
 # Indigo Renderer mesh
@@ -93,6 +93,8 @@ In version 1 the header has only the magic number, the version and the number of
 ## Open questions and notes
 
 The maker's specification and the maker's Python module are the two sources; no reader from outside was found, and GitHub's search was not free for a proper look.
+
+- Still to find: versions 2 and 3
 
 ## Sources
 

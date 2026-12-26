@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["first release", "the form of the edits", "libraries before version 3", "samples"]
+needs: ["date", "specification", "versions", "samples"]
 ---
 
 # Aperture library
@@ -105,6 +105,8 @@ Times are seconds since 1 January 2001.
 ## Open questions and notes
 
 - Edits are kept as a list of settings, not as changed pixels. Neither reader explains these settings yet.
+- Still to find: the form of the edits
+- Still to find: libraries before version 3
 
 ## Sources
 

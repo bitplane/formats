@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["maker", "date", "ending", "order of the parts", "a second reader"]
+needs: ["developer", "date", "extension", "specification", "second reader"]
 ---
 
 # Di Gi Charat Fantasy FL
@@ -100,6 +100,7 @@ The next part follows right after the pixels.
 
 - Kind 2 has 16 bits for each pixel. The reader's grey and alpha may only be a stand-in for a colour format that its author didn't know.
 - No other reader was found under this name in GARbro or Verviewer.
+- Still to find: order of the parts
 
 ## Sources
 

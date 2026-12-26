@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "release date"]
+needs: ["samples", "date"]
 ---
 
 # Showcase 3D object (SGO)

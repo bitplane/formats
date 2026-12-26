@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "names of the files in the archive"]
+needs: ["samples", "specification"]
 ---
 
 # Aston theme
@@ -104,6 +104,7 @@ The three pictures of the start button (normal, under the mouse, pressed) have t
 
 - How the archive is packed and where the settings are stored is open.
 - The older themes, made before version 1.9.2, were not described in what was read.
+- Still to find: names of the files in the archive
 
 ## Sources
 

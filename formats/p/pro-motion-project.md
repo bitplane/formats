@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "layout of the brush file", "samples"]
+needs: ["date", "specification", "samples"]
 ---
 
 # Pro Motion project
@@ -75,6 +75,7 @@ None recorded yet.
 
 - The answer in the forum gives `.tlc` for the set of tiles and `.tls` for the codes. The documentation uses `.tlc` for the codes, so the two may have been mixed up in the answer.
 - Pro Motion stores a time for each picture in FLC files, in bytes 8 and 9 of the picture's head. The [documentation](https://www.cosmigo.com/promotion/docs/onlinehelp/technicalInfos.htm) describes it.
+- Still to find: layout of the brush file
 
 ## Sources
 

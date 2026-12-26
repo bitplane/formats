@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["game", "maker", "extension", "samples", "a second reader"]
+needs: ["original software", "developer", "extension", "samples", "second reader"]
 ---
 
 # Nintendo DS texture NTGA
@@ -79,7 +79,7 @@ Only kind 5, blocks of 4×4 pixels, has palette numbers. NitroPaint doesn't use 
 
 ## Open questions and notes
 
-None recorded yet.
+- Still to find: the game that used it
 
 ## Sources
 

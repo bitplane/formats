@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software", "release date"]
+needs: ["samples", "original software", "date"]
 ---
 
 # Morfit WorldBuilder world

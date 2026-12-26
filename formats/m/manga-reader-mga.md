@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "developer", "readers", "samples"]
+needs: ["date", "developer", "software that opens it", "samples"]
 ---
 
 # Manga Reader document (MGA, WMGA)

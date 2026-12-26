@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "a date"]
+needs: ["samples", "date"]
 ---
 
 # PICO-8 cartridge (text)

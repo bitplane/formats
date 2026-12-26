@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "order of the colours in the picture data", "how text objects are stored"]
+needs: ["samples", "specification"]
 ---
 
 # PixelStyle project
@@ -106,6 +106,8 @@ They have no pixels; the program draws them anew.
 ## Open questions and notes
 
 - The PNG writer of the program takes the last channel as transparency. So the order red, green, blue, transparency is likely, but no file was looked at.
+- Still to find: order of the colours in the picture data
+- Still to find: how text objects are stored
 
 ## Sources
 

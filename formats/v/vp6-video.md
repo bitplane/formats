@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date of VP5", "samples"]
+needs: ["date", "samples"]
 ---
 
 # On2 VP6
@@ -118,6 +118,7 @@ All of it is in the arithmetic code: 1 bit (0 = key frame), 1 bit, 6 bits quanti
 ## Open questions and notes
 
 - FFmpeg takes the four size bytes of VP6 as plain bytes. NihAV reads them through the arithmetic code, which begins four bytes earlier there. No sample was tried.
+- Still to find: date of VP5
 
 ## Sources
 

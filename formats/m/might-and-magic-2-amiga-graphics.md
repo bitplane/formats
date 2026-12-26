@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "unproven decoder only"
 status: researched
-needs: ["samples", "a second reader", "meaning of three bytes in the head of `.anm`", "meaning of the flags of a picture"]
+needs: ["samples", "second reader", "specification"]
 ---
 
 # Might and Magic II pictures for the Amiga (.32, .anm)
@@ -90,6 +90,8 @@ Picture 0 shows the whole monster. Each later picture is a patch: the player sta
 ## Open questions and notes
 
 - All of this comes from one project. A search of GitHub found no second reader, and ScummVM reads the DOS version only.
+- Still to find: meaning of three bytes in the head of `.anm`
+- Still to find: meaning of the flags of a picture
 
 ## Sources
 

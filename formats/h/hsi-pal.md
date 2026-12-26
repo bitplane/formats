@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "a second reader"]
+needs: ["date", "samples", "second reader"]
 ---
 
 # HSI PAL (Image Alchemy)

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["the edition of 2012", "samples"]
+needs: ["versions", "samples"]
 ---
 
 # MPEG-2 video
@@ -147,6 +147,7 @@ Up to four tables of 64 weights in zigzag order, each after a bit that says if i
 
 - The standard also has layers for one stream in several qualities. FFmpeg and libmpeg2 were not checked for them.
 - The Huffman tables are in annex B of the standard.
+- Still to find: the edition of 2012
 
 ## Sources
 

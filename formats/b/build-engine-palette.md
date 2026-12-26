@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "which other games of the engine have a LOOKUP.DAT, and what it holds there"]
+needs: ["date", "samples", "original software"]
 ---
 
 # Build engine palette (PALETTE.DAT, LOOKUP.DAT)
@@ -83,6 +83,7 @@ The rest of the file is palettes of 768 bytes, stored like the first one. JFDuke
 ## Open questions and notes
 
 - To get values from 0 to 255, Ken Silverman says to multiply by 4. That gives at most 252.
+- Still to find: which other games of the engine have a LOOKUP.DAT, and what it holds there
 
 ## Sources
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["game", "maker", "date", "samples", "a second reader", "unknown fields"]
+needs: ["original software", "developer", "date", "samples", "second reader", "specification"]
 ---
 
 # Nintendo DS screen file MBB
@@ -73,7 +73,7 @@ The head has at least 0x70 bytes. An entry of a map has 2 bytes.
 
 ## Open questions and notes
 
-None recorded yet.
+- Still to find: the game that used it
 
 ## Sources
 

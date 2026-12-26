@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "the program that writes it", "a description of LCC2 by its maker", "samples"]
+needs: ["date", "original software", "documentation", "samples"]
 ---
 
 # Lixel CyberColor (LCC, LCC2)
@@ -109,6 +109,8 @@ A mesh is the points (three floats each), the triangles (three 32-bit numbers ea
 - SplatTransform reads column and row as signed numbers; the white paper calls the pair one unsigned 32-bit number.
 - The white paper says that the left child is found by the order of the nodes ("preorder") and doesn't give it a field.
 - XGRIDS also publishes software kits for viewers; they were not opened.
+- Still to find: the program that writes it
+- Still to find: a description of LCC2 by its maker
 
 ## Sources
 

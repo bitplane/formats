@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "maker of the format", "a second reader"]
+needs: ["date", "developer", "second reader"]
 ---
 
 # Routes PE TXX

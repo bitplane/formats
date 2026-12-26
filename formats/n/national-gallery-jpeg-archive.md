@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["maker and year of the disc", "the 14 unknown bytes before each description", "a second reader"]
+needs: ["date", "documentation", "second reader"]
 ---
 
 # JPEG archive of The National Gallery catalogue
@@ -72,6 +72,8 @@ Numbers have the high byte first. The file has 01 00, the number of pictures (2)
 ## Open questions and notes
 
 - With the letters `JFIF` at 0x72 the description has 86 bytes. Its size at the start, the letters `jpeg` after it and the 86 bytes fit the image description of QuickTime. The reader doesn't say so.
+- Still to find: maker and year of the disc
+- Still to find: the 14 unknown bytes before each description
 
 ## Sources
 

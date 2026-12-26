@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "documentation only"
 status: researched
-needs: ["date", "samples", "endings", "platforms", "order of the pixels"]
+needs: ["date", "samples", "extension", "platform", "specification"]
 ---
 
 # Alaris VideoGramPiX
@@ -123,6 +123,7 @@ The first colour part has its own table of difference codes, the second and thir
 - The wiki describes the last two columns as those for "when global skip length is non-zero". It is taken here to be the same as the other set chosen by flag 0x05.
 - How a pixel below or to the right can be copied in a picture that is built from one corner isn't explained. In a picture that is not complete it may be that of the picture before.
 - The address of the Java player given on the wiki was not tried.
+- Still to find: order of the pixels
 
 ## Sources
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software", "official document"]
+needs: ["samples", "original software", "documentation"]
 ---
 
 # Wing Commander III film (MVE)

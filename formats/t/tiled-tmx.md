@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "platforms", "samples"]
+needs: ["date", "platform", "samples"]
 ---
 
 # Tiled map and tile set (TMX, TSX)

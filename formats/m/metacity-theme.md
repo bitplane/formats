@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["first release", "samples", "which programs read which version"]
+needs: ["date", "samples", "software that opens it"]
 ---
 
 # Metacity theme
@@ -110,6 +110,7 @@ A button has three states: `normal`, `pressed` and `prelight`, when the pointer 
 
 - The newest formats differ between programs. Marco's text describes 3.5, which adds a button for the program menu. The Metacity source seen here stops at 3.4.
 - Marco's text says that the button for the program menu was only used by Mutter, another window manager of GNOME. Mutter's own source was not opened.
+- Still to find: which programs read which version
 
 ## Sources
 

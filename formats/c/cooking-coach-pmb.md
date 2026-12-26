@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "documentation only"
 status: researched
-needs: ["file name endings", "developer", "date", "samples", "a program that opens it", "order of the pixels"]
+needs: ["extension", "developer", "date", "samples", "software that opens it", "specification"]
 ---
 
 # Cooking Coach picture (PMB, TTLP)
@@ -74,6 +74,7 @@ Numbers have the low byte first.
 ## Open questions and notes
 
 - The size of the screen and the size of the palette suggest 1 byte for each pixel, but the description doesn't say it.
+- Still to find: order of the pixels
 
 ## Sources
 

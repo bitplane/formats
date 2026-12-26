@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "a second reader"]
+needs: ["samples", "second reader"]
 ---
 
 # Kirby: Squeak Squad picture (BIN)

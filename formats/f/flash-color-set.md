@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "date", "a second reader", "the unknown bytes"]
+needs: ["samples", "date", "second reader", "specification"]
 ---
 
 # Flash Color Set

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "a second reader", "documentation by Nintendo"]
+needs: ["date", "samples", "second reader", "documentation"]
 ---
 
 # Nintendo DS texture in TGA or PIC (NNS_Tga, NNS_Pic)
@@ -84,7 +84,7 @@ Width and height are those of the ordinary picture.
 
 ## Open questions and notes
 
-None recorded yet.
+- Still to find: documentation by Nintendo
 
 ## Sources
 

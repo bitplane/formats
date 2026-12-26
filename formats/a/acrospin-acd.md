@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "documentation only"
 status: researched
-needs: ["maker and manual of AcroSpin", "samples", "the other commands of the format"]
+needs: ["developer", "samples", "specification"]
 ---
 
 # AcroSpin data (ACD)
@@ -92,6 +92,8 @@ R0C0 R0C1
 
 - The manual of snap3dv names AcroTran, a DOS program that turns a binary form of AutoCAD into this one. The manual calls that form DCX.
 - This rests on writers alone. No reader was found.
+- Still to find: maker and manual of AcroSpin
+- Still to find: the other commands of the format
 
 ## Sources
 

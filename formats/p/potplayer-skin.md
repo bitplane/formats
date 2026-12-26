@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "full list of elements"]
+needs: ["date", "samples", "specification"]
 ---
 
 # PotPlayer Skin
@@ -74,6 +74,7 @@ None known.
 ## Open questions and notes
 
 - The names above are those of one skin. The player may accept others.
+- Still to find: full list of elements
 
 ## Sources
 

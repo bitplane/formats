@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "a second reader", "meaning of the 8 bytes before some packed files"]
+needs: ["samples", "second reader", "specification"]
 ---
 
 # Tetris DS graphics
@@ -85,6 +85,7 @@ The rest of the file is colours.
 ## Open questions and notes
 
 - The files don't hold a width. Tinke shows `.cz` with 64 pixels in a row, 8-bit tiles with 256, and maps with 256×256.
+- Still to find: meaning of the 8 bytes before some packed files
 
 ## Sources
 

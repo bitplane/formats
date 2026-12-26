@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "the number of the encoder version in the head"]
+needs: ["samples", "versions"]
 ---
 
 # Ut Video
@@ -134,6 +134,7 @@ In interlaced pictures two lines count as one.
 ## Open questions and notes
 
 - FFmpeg doesn't know all forms of the original: not the packing by FSE (value 2 in the flags of `UL`), not gradient with 10 bits, and of `UM` not the difference frames and not the widths with LZ4.
+- Still to find: the number of the encoder version in the head
 
 ## Sources
 

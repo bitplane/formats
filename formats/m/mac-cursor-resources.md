@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "mime type"]
+needs: ["date", "samples", "MIME type"]
 ---
 
 # Macintosh cursor resources

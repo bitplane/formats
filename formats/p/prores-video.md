@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["the description by Apple (RDD 36)", "samples", "the coding of transparency"]
+needs: ["documentation", "samples", "specification"]
 ---
 
 # Apple ProRes
@@ -131,6 +131,8 @@ The blocks of a macroblock stand in the order upper left, upper right, lower lef
 ## Open questions and notes
 
 - How transparency is packed wasn't studied. It isn't a cosine transform.
+- Still to find: the description by Apple (RDD 36)
+- Still to find: the coding of transparency
 
 ## Sources
 

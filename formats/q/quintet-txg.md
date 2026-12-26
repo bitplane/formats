@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "proof of the maker", "order of the two pixels in a byte", "a second reader"]
+needs: ["date", "developer", "specification", "second reader"]
 ---
 
 # Quintet TXG
@@ -77,6 +77,8 @@ If a file starts with a table, its size is the first number times 8, plus 8, rou
 - It isn't clear from the reader which half of a byte is the left pixel.
 - The author of the reader names one file, `BB019.TXG`, that it can't handle.
 - No other reader was found under this name in GARbro or Verviewer.
+- Still to find: proof of the maker
+- Still to find: order of the two pixels in a byte
 
 ## Sources
 

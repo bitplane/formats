@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["exact date", "proof of the maker", "a second reader"]
+needs: ["date", "developer", "second reader"]
 ---
 
 # Ivy Arts IVI
@@ -87,6 +87,7 @@ The palettes have red, green, blue and alpha for each colour. In a palette of 25
 ## Open questions and notes
 
 - No other reader was found under this name in GARbro or Verviewer.
+- Still to find: proof of the maker
 
 ## Sources
 

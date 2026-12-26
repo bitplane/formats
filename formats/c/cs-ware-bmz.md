@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["maker of the PlayStation 2 versions", "date", "a second reader"]
+needs: ["developer", "date", "second reader"]
 ---
 
 # C's Ware BMZ
@@ -88,6 +88,7 @@ The first picture has a head of 8 bytes: width (2), height (2), size of the pixe
 - The files lie in an AFS container.
 - For these pictures the reader leaves alpha as it is, while other PlayStation 2 formats take 128 as solid. Whether that is right here isn't said.
 - No other reader was found under this name in GARbro or Verviewer.
+- Still to find: maker of the PlayStation 2 versions
 
 ## Sources
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "date"]
+needs: ["date", "samples"]
 ---
 
 # Mine-imator project, object and model

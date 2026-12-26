@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "date", "maker", "a second reader", "the length of an ink entry"]
+needs: ["samples", "date", "developer", "second reader", "specification"]
 ---
 
 # ASCII and Binary Color Format
@@ -137,6 +137,7 @@ Places for values that the head doesn't announce are there but are passed over. 
 - SwatchBooker calls the value of `Rows:` its number of columns and the value of `Columns:` its number of rows. In the binary form it reads columns first. So the binary form probably has the rows first.
 - The reader unpacks an ink as 10, 10, 2 and 32 bytes, which makes 54. No file was opened to see if that is right.
 - A second reader was not looked for in the code of other projects.
+- Still to find: the length of an ink entry
 
 ## Sources
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "platforms", "samples", "the name of the preview picture in an MRB"]
+needs: ["date", "platform", "samples", "specification"]
 ---
 
 # MRML scene (3D Slicer)

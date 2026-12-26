@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "packing of the normals in versions 13–17"]
+needs: ["samples", "versions"]
 ---
 
 # Age of Mythology model (BRG)
@@ -182,6 +182,7 @@ Other flags: 1 has a picture, 0x10 and 0x20 repeat it across and down, 0x400 two
 
 - The Blender add-on says of its own names for the attachment points that they aren't right yet. The names above come from the C# library.
 - The bytes 0x64 0x34 0x77 that the editor writes as filler have no known meaning.
+- Still to find: packing of the normals in versions 13–17
 
 ## Sources
 

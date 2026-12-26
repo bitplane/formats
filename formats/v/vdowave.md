@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "official document", "reverse engineering"]
+needs: ["date", "documentation", "reverse engineering"]
 ---
 
 # VDOWave (VDOM, VDOW)

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["the standard", "the pictures with movement", "samples"]
+needs: ["documentation", "specification", "samples"]
 ---
 
 # VC-1 and Windows Media Video 9

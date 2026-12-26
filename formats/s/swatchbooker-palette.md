@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["samples", "date", "first release of the program"]
+needs: ["samples", "date"]
 ---
 
 # SwatchBooker palette
@@ -91,6 +91,7 @@ Values run from 0 to 1, but Lab is in its usual numbers.
 ## Open questions and notes
 
 - The identifier of a colour is in its `metadata`. Without it the program refuses the file.
+- Still to find: first release of the program
 
 ## Sources
 

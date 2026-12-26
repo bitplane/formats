@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["values of xflVersion after CS6", "differences of the XFL files of CS4"]
+needs: ["versions", "specification"]
 ---
 
 # Flash and Animate document, XML (XFL, ZIP FLA)
@@ -113,6 +113,8 @@ An edge can have the attribute `cubics` instead, with the cubic curves as the us
 
 - Readers treat the hexadecimal numbers differently. JPEXS and the edge reader shared by the Craft programs work as described above. If only one digit stands after the point, both read it as the first of two (`#A.8` is 10.5). fla-viewer takes a number as negative only if it has at least 6 digits before the point, and then takes the fraction away instead of adding it.
 - The list of files follows the JPEXS version notes. Not every file has all of them.
+- Still to find: values of xflVersion after CS6
+- Still to find: differences of the XFL files of CS4
 
 ## Sources
 

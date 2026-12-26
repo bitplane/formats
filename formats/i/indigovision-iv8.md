@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "official document", "original software", "extension"]
+needs: ["date", "documentation", "original software", "extension"]
 ---
 
 # IndigoVision 8000 recording (IV8)

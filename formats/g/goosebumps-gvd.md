@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["the codec of the films with compression 1", "the unknown numbers in the head and in each picture", "where the game keeps the speed of the film", "a second reader"]
+needs: ["specification", "original software", "second reader"]
 ---
 
 # Goosebumps film (GVD)
@@ -88,6 +88,9 @@ Numbers have the low byte first.
 ## Open questions and notes
 
 - The tool writes 15 pictures per second into the AVI file. This is a number in its code and not read from the film.
+- Still to find: the codec of the films with compression 1
+- Still to find: the unknown numbers in the head and in each picture
+- Still to find: where the game keeps the speed of the film
 
 ## Sources
 

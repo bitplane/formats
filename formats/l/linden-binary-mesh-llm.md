@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "date"]
+needs: ["date", "samples"]
 ---
 
 # Linden Binary Mesh (LLM)

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["samples", "the kinds of objects beyond those that the readers know"]
+needs: ["samples", "specification"]
 ---
 
 # Adobe XD document
@@ -115,6 +115,7 @@ An object can have a `syncSourceGuid`. XdParser lists this field without using i
 
 - The readers don't agree on everything they cover. Repeat grids and states are read only by XdParser.
 - No description by Adobe was found.
+- Still to find: the kinds of objects beyond those that the readers know
 
 ## Sources
 

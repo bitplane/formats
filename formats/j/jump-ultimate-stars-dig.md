@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "meaning of byte 7", "an account of the tile map"]
+needs: ["samples", "specification"]
 ---
 
 # Jump Ultimate Stars picture (DSIG)
@@ -82,6 +82,8 @@ Numbers have the low byte first.
 - JUSToolkit skips zero bytes at the start of the palette. Tinke doesn't.
 - Another part of Tinke ([`DSIG.cs`](https://github.com/pleonex/tinke/blob/3263fc2baeea40c847e5267f826730210864fb8c/Plugins/Images/Images/DSIG.cs)) reads the same mark. It doesn't know the size of the picture and always shows 256×192 pixels.
 - The game packs many files, and archives start with `ALAR`.
+- Still to find: meaning of byte 7
+- Still to find: an account of the tile map
 
 ## Sources
 

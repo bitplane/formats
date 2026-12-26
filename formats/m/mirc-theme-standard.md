@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "the standard itself"]
+needs: ["date", "developer", "samples", "documentation"]
 ---
 
 # mIRC Theme Standard (MTS)

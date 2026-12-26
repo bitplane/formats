@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["a second reader", "samples", "what lies in the other entries, such as the panorama pictures"]
+needs: ["second reader", "samples", "specification"]
 ---
 
 # Leica project file (LGS, LGSx)
@@ -155,6 +155,7 @@ A cell with several filled parts passes its own colour and brightness on to the 
 - All of this rests on one reader, whose authors worked from files. The pattern of the mask is left out here; the reader finds it in the file itself.
 - The planes 4–11 of the older LGSx blocks are not explained.
 - The panorama pictures that such projects show are not covered by the reader.
+- Still to find: what lies in the other entries, such as the panorama pictures
 
 ## Sources
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "names of the other streams", "samples"]
+needs: ["date", "specification", "samples"]
 ---
 
 # Windows scrap file
@@ -66,6 +66,7 @@ The names of the streams other than `ITEM000FMT` are not listed in the sources t
 
 - Scrap files were counted as a security risk.
 - What Microsoft wrote about the files was not opened for this page.
+- Still to find: names of the other streams
 
 ## Sources
 

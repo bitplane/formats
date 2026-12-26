@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "layout of the package", "samples"]
+needs: ["date", "specification", "samples"]
 ---
 
 # DeskScapes Dream
@@ -119,6 +119,7 @@ An `.nwa` file holds one picture or a row of them as an animation. Stardock's NW
 - A dynamic Dream contains program code that runs on the computer.
 - The free development kit for dynamic Dreams was not looked at.
 - The forum of the maker refuses automated readers, so its articles about Dreams were not read.
+- Still to find: layout of the package
 
 ## Sources
 

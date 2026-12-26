@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["file name endings of backgrounds and sprites", "samples"]
+needs: ["specification", "samples"]
 ---
 
 # Pokémon Conquest graphics (GBCS, STL, LINK)
@@ -96,6 +96,7 @@ Numbers have the low byte first. Colours have 2 bytes with 5 bits each, red lowe
 
 - The file doesn't tell if the pixels of a `GBCS` picture are in rows or in tiles of 8×8. RanseiLink lets the caller decide. Tinke always takes tiles.
 - RanseiLink fills the end of each file in an archive with the bytes EF CD AB 89 and zero bytes, as the original archives do. It doesn't know what these four bytes are for.
+- Still to find: file name endings of backgrounds and sprites
 
 ## Sources
 

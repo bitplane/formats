@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "ending", "proof of the maker", "a second reader"]
+needs: ["date", "extension", "developer", "second reader"]
 ---
 
 # huneX HEP
@@ -86,6 +86,7 @@ In a palette of 256 colours the entries 8 to 15 and 16 to 23 of every 32 have ch
 
 - The first of the 16 bytes behind the places holds a number that the reader uses to choose how the parts are put together. The values 2 and 6 are known to it.
 - No other reader was found under this name in GARbro or Verviewer.
+- Still to find: proof of the maker
 
 ## Sources
 

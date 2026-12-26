@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "proof of the maker", "a second reader"]
+needs: ["date", "developer", "second reader"]
 ---
 
 # Thunderstone CMP
@@ -84,6 +84,7 @@ What lies before the start of the data counts as zero. The result is a Windows b
 - The table of modes comes from the program of the game by way of the reader. It isn't known which modes the pictures use.
 - Some files with these endings aren't packed and begin with `BM`.
 - No other reader was found under this name in GARbro or Verviewer.
+- Still to find: proof of the maker
 
 ## Sources
 

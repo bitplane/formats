@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "contents of the INFO frame"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Filesystem Dialogs thumbnail database
@@ -82,6 +82,7 @@ The `THUM` frames stand in the same order as the files in the list. A `THUM` fra
 - Because the list has full paths, one database can serve one folder or many.
 - The text encoding of the list is not given.
 - No second reader was found.
+- Still to find: contents of the INFO frame
 
 ## Sources
 

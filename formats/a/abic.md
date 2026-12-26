@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "original software", "software that opens it", "mime type"]
+needs: ["date", "samples", "original software", "software that opens it", "MIME type"]
 ---
 
 # ABIC

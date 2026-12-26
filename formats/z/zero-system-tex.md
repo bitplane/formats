@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "proof of the maker", "a second reader"]
+needs: ["date", "developer", "second reader"]
 ---
 
 # Zero System TEX and EXT
@@ -80,6 +80,7 @@ Width and height take 2 bytes each. The palettes have red, green, blue and alpha
 
 - For the files of the `PAC` container the reader fills the window with 0x20, for loose `.tex` files with zeroes. It isn't clear whether that matters.
 - No other reader was found under this name in GARbro or Verviewer.
+- Still to find: proof of the maker
 
 ## Sources
 

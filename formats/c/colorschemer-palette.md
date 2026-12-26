@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "date", "maker", "a second reader", "the unknown bytes"]
+needs: ["samples", "date", "developer", "second reader", "specification"]
 ---
 
 # ColorSchemer palette

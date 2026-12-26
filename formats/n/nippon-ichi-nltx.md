@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "layout of version 0x64", "packing types 2 and 10"]
+needs: ["date", "samples", "versions", "specification"]
 ---
 
 # Nippon Ichi NLTX texture
@@ -126,6 +126,8 @@ Divisions are rounded down. A copy may run into the bytes that it writes.
 - The game Village in the Shade also knows the types 2 and 10. No reader opened for this page unpacks them.
 - Kind 2 is BC2 in nltxEx. MrdLevelEditor goes by the bits for each pixel and takes 4 as BC1, but shows all others with 8 bits as BC3 unless the kind is 6.
 - MrdLevelEditor takes the colours of kind 1 on the consoles as red, green, blue, opacity.
+- Still to find: layout of version 0x64
+- Still to find: packing types 2 and 10
 
 ## Sources
 

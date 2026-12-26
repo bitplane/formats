@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "meaning of the unused number in the picture's head", "what flag 0x2000 does"]
+needs: ["samples", "specification"]
 ---
 
 # LBX graphics and fonts (Master of Orion II)
@@ -122,6 +122,8 @@ A letter is stored row by row from the top. In each row a byte below 0x80 is one
 - If a frame doesn't begin with 1, OpenOrion2 refuses it and jslbx leaves it empty.
 - jslbx knows the flag for frames that aren't packed but doesn't act on it. The fonts and the flags 0x0400 and 0x0800 rest on OpenOrion2 alone.
 - jslbx reads the first 8 bytes of the package in another way: number of items (2), 0xFEAD (4), flags (2).
+- Still to find: meaning of the unused number in the picture's head
+- Still to find: what flag 0x2000 does
 
 ## Sources
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["samples", "an account of the version 3 files made on a computer", "order of the six sides in a cube image"]
+needs: ["samples", "versions", "specification"]
 ---
 
 # Wild Magic image (WMIF)
@@ -95,6 +95,8 @@ The palette file has its text in 29 bytes, then 4 bytes that seem to be zero, th
 - The reader of version 4 still has a branch for files older than version 3.1, with only a kind, a width and a height. But it refuses such files before it comes to that point.
 - The kinds of version 3 have other numbers than those of version 4. They were seen only in the files of the DS game.
 - The source of version 4 has a licence that restricts its use. The linked copy was put on GitHub by another person.
+- Still to find: an account of the version 3 files made on a computer
+- Still to find: order of the six sides in a cube image
 
 ## Sources
 

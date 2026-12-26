@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "mime type", "second reader"]
+needs: ["date", "MIME type", "second reader"]
 ---
 
 # HYD93

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["second reader", "mime type"]
+needs: ["second reader", "MIME type"]
 ---
 
 # DRAKON Editor diagram

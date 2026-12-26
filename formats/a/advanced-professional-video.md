@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["samples", "the date of the first version"]
+needs: ["samples", "date"]
 ---
 
 # Advanced Professional Video (APV)

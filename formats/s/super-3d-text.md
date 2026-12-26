@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["a full description", "original software", "date"]
+needs: ["documentation", "original software", "date"]
 ---
 
 # Super 3D text export

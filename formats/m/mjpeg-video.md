@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples of formats A and B"]
+needs: ["date", "samples"]
 ---
 
 # Motion JPEG
@@ -123,6 +123,7 @@ In format B the parts have no FF markers and begin with their length. The packed
 ## Open questions and notes
 
 - NihAV has no code for formats A and B, so they were compared only between Apple's description and FFmpeg.
+- Still to find: samples of formats A and B
 
 ## Sources
 

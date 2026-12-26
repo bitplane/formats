@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["meaning of the flags", "order of rows and columns for each kind of sprite", "the original posts on codecs.multimedia.cx, which didn't answer"]
+needs: ["specification", "documentation"]
 ---
 
 # Quest for Glory V GRA sprite
@@ -95,6 +95,9 @@ Every line starts at its own first pixel; nothing carries over from the line bef
 - The reader treats coding 4 like coding 3 and shows colour 255 as transparent.
 - For files with several frames it shows the last one first, because the first can be empty.
 - The files lie in the game's `.SPK` archives.
+- Still to find: meaning of the flags
+- Still to find: order of rows and columns for each kind of sprite
+- Still to find: the original posts on codecs.multimedia.cx, which didn't answer
 
 ## Sources
 

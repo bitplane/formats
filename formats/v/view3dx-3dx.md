@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["samples", "a reader in source code"]
+needs: ["samples", "software that opens it"]
 ---
 
 # View3DX object and scene (3DX, SCN)

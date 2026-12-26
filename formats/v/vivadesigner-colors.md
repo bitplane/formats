@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "date", "platforms"]
+needs: ["samples", "date", "platform"]
 ---
 
 # VivaDesigner colours

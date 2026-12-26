@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["the specification itself, which was not opened", "samples"]
+needs: ["specification", "samples"]
 ---
 
 # NUT container
@@ -130,6 +130,7 @@ Numbers with a fixed size have the high byte first. This is the layout FFmpeg re
 
 - Codec names in NUT are mostly those of AVI. `nut.texi` has its own scheme for unpacked pictures, with letters for the order of the colours and numbers for the bits.
 - The packing of the index is not described here in full.
+- Still to find: the specification itself, which was not opened
 
 ## Sources
 

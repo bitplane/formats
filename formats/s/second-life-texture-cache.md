@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["first release", "samples", "older versions of the header"]
+needs: ["date", "samples", "versions"]
 ---
 
 # Second Life texture cache
@@ -114,6 +114,7 @@ The rows run from the bottom to the top, according to texture-courier. The pictu
 ## Open questions and notes
 
 - PySLCacheDebugger names the two sizes in an entry the other way round. The viewer's source has the full size first.
+- Still to find: older versions of the header
 
 ## Sources
 

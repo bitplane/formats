@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "date", "a second reader", "Quark's own description"]
+needs: ["samples", "date", "second reader", "documentation"]
 ---
 
 # QuarkXPress Color Library

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date of TAP and of the first TZX", "samples with picture blocks"]
+needs: ["date", "samples"]
 ---
 
 # ZX Spectrum tape file (TAP, TZX)
@@ -119,6 +119,8 @@ A block 0x35 has a name of 16 characters, filled with spaces, a length of 4 byte
 - In the specification's table for `Picture`, both one-byte fields have the offset 0x14. The second must be 0x15.
 - The specification was at first kept by Tomaz Kac, then by Martijn van der Heide and then by Ramsoft. Kinds 0x18, 0x19, 0x2B and 0x4B are not in the version read here. They are from tzxtools.
 - Newer copies of the specification, on World of Spectrum, could not be opened.
+- Still to find: date of TAP and of the first TZX
+- Still to find: samples with picture blocks
 
 ## Sources
 

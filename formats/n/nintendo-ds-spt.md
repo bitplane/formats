@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["maker", "date", "games", "samples", "a second reader"]
+needs: ["developer", "date", "original software", "samples", "second reader"]
 ---
 
 # Nintendo DS texture SPT ( TPS)
@@ -77,6 +77,7 @@ The number at 4 has the texture kind in bits 0 to 3, the width in bits 4 to 7 an
 ## Open questions and notes
 
 - A comment in the source of NitroPaint calls it "SPL texture format". What `SPL` is, it doesn't say.
+- Still to find: the games that used it
 
 ## Sources
 

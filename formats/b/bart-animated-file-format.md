@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["samples", "original software", "platforms"]
+needs: ["samples", "original software", "platform"]
 ---
 
 # Animated File Format (BART AFF)

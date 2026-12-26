@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "full list of elements"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Nokia Series 40 theme (NTH)
@@ -83,6 +83,7 @@ None recorded yet.
 ## Open questions and notes
 
 - The lists come from two programs that only read a part of the elements. Nokia's own description was not found.
+- Still to find: full list of elements
 
 ## Sources
 

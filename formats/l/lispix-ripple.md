@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["first release date", "the text in the Lispix manual that defines it"]
+needs: ["date", "documentation"]
 ---
 
 # Lispix Ripple
@@ -94,6 +94,7 @@ The place of a number in the vector form is ((row × width + column) × depth + 
 - NIST's library is freer than RosettaSciIO about spaces instead of tabs and about capitals, but it refuses `record-by image` and 8-byte whole numbers.
 - For single-byte data NIST's library writes `+dont-care` as byte order. Neither its own reader nor RosettaSciIO accepts that spelling, so such a file may need to be corrected by hand.
 - Many other programs write bare data with the ending `.raw`. Without the `.rpl` file the size can't be known.
+- Still to find: the text in the Lispix manual that defines it
 
 ## Sources
 

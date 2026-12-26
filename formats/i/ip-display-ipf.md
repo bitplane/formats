@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["what IP Display is and who made it", "a sample"]
+needs: ["developer", "samples"]
 ---
 
 # IP Display IPF
@@ -68,6 +68,7 @@ If the top bit is 0, the number is the brightness. If it is 1, all 16 bits are t
 
 - This is one reader's view. It has the size fixed in its code, so it isn't known whether other sizes exist.
 - A small brightness gives a small number below 8000h, but the numbers with the top bit set run the other way: FFFFh gives 0 and 8000h the highest value. No file has been opened to check this.
+- Still to find: what IP Display is and who made it
 
 ## Sources
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["developer", "date", "samples", "keys for high-resolution pictures"]
+needs: ["developer", "date", "samples", "specification"]
 ---
 
 # Internet Download Manager toolbar skin
@@ -80,6 +80,8 @@ The colour 192, 192, 192 is transparent.
 ## Open questions and notes
 
 A [newer skin by a user](https://github.com/Plus98ir/IDM-Theme/blob/592f0fb83cf4a3576ba8ef7068c13d055850b5c0/README.md) has pictures of a third size for sharp screens, and buttons of 56 × 42, 32 × 32 and 84 × 63 pixels. The makers' instructions don't name that size.
+
+- Still to find: keys for high-resolution pictures
 
 ## Sources
 

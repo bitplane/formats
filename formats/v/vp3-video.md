@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["dates", "samples of version 3.0"]
+needs: ["date", "samples"]
 ---
 
 # On2 VP3
@@ -112,6 +112,7 @@ The rest is coded as in Theora, with these differences:
 ## Open questions and notes
 
 - **The readers differ on VP3.0.** FFmpeg skips one byte of the key frame head and then reads the data as VP3.1. NihAV has codes of its own for runs, kinds and vectors of VP3.0. No sample was tried.
+- Still to find: samples of version 3.0
 
 ## Sources
 

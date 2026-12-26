@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "official document", "samples"]
+needs: ["date", "documentation", "samples"]
 ---
 
 # Winamp modern skin (WAL)

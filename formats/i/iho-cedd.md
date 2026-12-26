@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["the original document", "samples", "its relation to DX-87"]
+needs: ["documentation", "samples", "specification"]
 ---
 
 # IHO CEDD format
@@ -140,6 +140,7 @@ Coordinates are whole steps from the origin in the south-west and never negative
 - For geographic data the description speaks of "delta latitude and longitude". The reader takes the first number as x, the longitude, and the writer writes x first.
 - A paper on [the history of S-57](https://www.transnav.eu/files/Towards_a_Universal_Hydrographic_Data_Model,468.pdf) says that the first work for that standard came out in 1987 as DX-87 and became DX-90 and S-57 in 1990. It doesn't say whether DX-87 had to do with this format.
 - Laser-Scan's codes for the features stand in a file of their own, `FACS.CODES`, which was not opened.
+- Still to find: its relation to DX-87
 
 ## Sources
 

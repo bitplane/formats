@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "date", "Adobe's own description", "the scale of Lab and gray values"]
+needs: ["samples", "date", "documentation", "specification"]
 ---
 
 # Photoshop Color Swatches
@@ -119,6 +119,7 @@ SwatchBooker has names for more kinds: 3 Pantone, 4 Focoltone, 5 Trumatch, 6 Toy
 - Scribus only uses the second part if it holds as many colours as the first.
 - GIMP reads the first part and stops. Its code for names in a file that starts with version 2 moves to a place counted from the start of the file and can't work beyond the first colour, as far as the source shows.
 - The Aseprite script moves on by one character more than the length says. That is right only if the zero at the end isn't counted.
+- Still to find: the scale of Lab and gray values
 
 ## Sources
 

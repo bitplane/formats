@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "two unknown fields", "original software"]
+needs: ["date", "samples", "documentation", "specification", "original software"]
 ---
 
 # DFA animation (The Elder Scrolls: Arena)

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "platforms"]
+needs: ["date", "samples", "original software", "platform"]
 ---
 
 # Unity mesh

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "official document", "platform"]
+needs: ["date", "samples", "original software", "documentation", "platform"]
 ---
 
 # Electronic Arts MAD

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation of NITRO-CHARACTER", "contents of the blocks that no reader uses"]
+needs: ["date", "samples", "documentation", "software that opens it"]
 ---
 
 # NITRO-CHARACTER files (NCG, NCL, NSC, NCE)
@@ -97,7 +97,8 @@ Numbers have the low byte first. Every file has the common head of the Nitro fil
 
 ## Open questions and notes
 
-None recorded yet.
+- Still to find: documentation of NITRO-CHARACTER
+- Still to find: contents of the blocks that no reader uses
 
 ## Sources
 

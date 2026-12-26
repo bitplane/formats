@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["exact date", "proof of the maker", "a second reader"]
+needs: ["date", "developer", "second reader"]
 ---
 
 # Kita he. Diamond Dust background
@@ -93,6 +93,7 @@ The palette has red, green, blue and alpha for each colour. In the palette the e
 - The reader takes the number of colours from the file but always reads 256.
 - It skips entries whose third number isn't 0. What they hold isn't known.
 - No other reader was found under this name in GARbro or Verviewer.
+- Still to find: proof of the maker
 
 ## Sources
 

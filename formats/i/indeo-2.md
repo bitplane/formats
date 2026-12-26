@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "date", "most of the frame head"]
+needs: ["samples", "date", "specification"]
 ---
 
 # Intel Indeo 2
@@ -91,6 +91,7 @@ Results are held between 0 and 255. The code and step tables are in the sources 
 ## Open questions and notes
 
 - FFmpeg reads only three things from the head. What the other bytes mean is open.
+- Still to find: most of the frame head
 
 ## Sources
 

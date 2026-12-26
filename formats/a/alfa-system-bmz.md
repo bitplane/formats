@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["maker", "date", "a second reader"]
+needs: ["developer", "date", "second reader"]
 ---
 
 # Alfa System BMZ

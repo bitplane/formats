@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["first release", "samples", "the packed form that the settings program installs"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Openbox theme
@@ -121,6 +121,7 @@ For the buttons more pictures can follow, with `_toggled`, `_pressed`, `_disable
 
 - The program's list of changes doesn't give dates, so no year is stated here.
 - Themes are also passed on as one packed file. How that is built was not looked up.
+- Still to find: the packed form that the settings program installs
 
 ## Sources
 

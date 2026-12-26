@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "a source by the maker", "samples", "date", "a second independent reader"]
+needs: ["developer", "documentation", "samples", "date", "second reader"]
 ---
 
 # PixelLab project
@@ -110,6 +110,7 @@ There are many more names, for shadow, outline, relief and depth. An object has 
 - When PixelLab saves a file, it gives the resources new names, sometimes keeps the old ones as well, and numbers the objects anew.
 - One key of the drawn shapes, `qUDmYrz`, has a name without meaning. It holds the kind of shape.
 - One website calls the format plain text. That fits only the `data.plab` inside.
+- Still to find: a source by the maker
 
 ## Sources
 

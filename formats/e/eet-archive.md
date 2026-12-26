@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["a sample", "whether colours in picture entries are multiplied with their opacity"]
+needs: ["samples", "specification"]
 ---
 
 # Eet archive
@@ -142,6 +142,7 @@ A byte of 128 or more joins two types: the low four bits plus 100 are the group,
 - The header of version 2 has no size of the file. The reader checks each place against the real size.
 - The source doesn't say at this place whether colours are multiplied with the opacity.
 - Only the library itself was read. No second reader was found among the first search results.
+- Still to find: whether colours in picture entries are multiplied with their opacity
 
 ## Sources
 

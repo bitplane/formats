@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "documentation only"
 status: researched
-needs: ["samples", "a program that opens it", "meaning of the unknown fields"]
+needs: ["samples", "software that opens it", "specification"]
 ---
 
 # Nanostray texture (TEX.)
@@ -76,7 +76,7 @@ The palette and the pixels each start with 4 bytes: how they are packed (0 not a
 
 ## Open questions and notes
 
-None recorded yet.
+- Still to find: meaning of the unknown fields
 
 ## Sources
 

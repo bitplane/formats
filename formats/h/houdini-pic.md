@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "specification", "the example source code that came with Houdini"]
+needs: ["date", "samples", "specification", "documentation"]
 ---
 
 # Houdini picture
@@ -71,6 +71,7 @@ The manual also names source code that reads and writes the format: `sidefx.Pic.
 
 - A user of the SideFX forum looked for the source code and didn't find it in Houdini.
 - A search of GitHub found no reader.
+- Still to find: the example source code that came with Houdini
 
 ## Sources
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "date", "Microsoft's own description", "the extended form"]
+needs: ["samples", "date", "documentation", "specification"]
 ---
 
 # Microsoft RIFF Palette
@@ -88,6 +88,7 @@ As in every RIFF file other parts can come before `data`. Each has four letters 
 
 - GIMP starts to read at byte 28. In the simple form that would leave out the first colour.
 - Krita has a head of fixed length and takes the number of colours with the high byte first. A small number then becomes a large one, and the reader stops only at the end of the file.
+- Still to find: the extended form
 
 ## Sources
 

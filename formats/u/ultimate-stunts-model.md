@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "platforms", "samples"]
+needs: ["date", "developer", "platform", "samples"]
 ---
 
 # Ultimate Stunts model (GLB, GL)

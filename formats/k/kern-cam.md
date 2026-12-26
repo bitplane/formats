@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["Kern's own guide", "samples", "second reader", "platform"]
+needs: ["documentation", "samples", "second reader", "platform"]
 ---
 
 # Kern CAM

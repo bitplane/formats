@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "a page about the SBS format inside"]
+needs: ["samples", "specification"]
 ---
 
 # MaterialCraft package
@@ -73,6 +73,7 @@ The same content can also be kept as loose files in a folder.
 
 - The SBS format itself is not described here.
 - The program is from 2026 and still changing, so the fields may change too.
+- Still to find: a page about the SBS format inside
 
 ## Sources
 

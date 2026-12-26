@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "the meaning of some bits in the head"]
+needs: ["samples", "specification"]
 ---
 
 # Sorenson Video 1
@@ -107,6 +107,7 @@ There are separate lists for blocks coded by themselves and for differences. Vec
 
 - An old writer swapped the mean values −128 and 128. FFmpeg tries to notice this.
 - The mixed text of the head has no use in the readers.
+- Still to find: the meaning of some bits in the head
 
 ## Sources
 

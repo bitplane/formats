@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["release date"]
+needs: ["date"]
 ---
 
 # P3D (Pittsburgh Supercomputing Center)

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["name of the game", "file name ending", "developer", "date", "samples", "meaning of the unknown fields"]
+needs: ["original software", "extension", "developer", "date", "samples", "specification"]
 ---
 
 # Nintendo DS picture with the mark STD
@@ -82,6 +82,8 @@ A3I5 and A5I3 have 1 byte for each pixel: the colour number in the low bits, and
 ## Open questions and notes
 
 - The reader shows a warning if width and height of the tiles differ, so such files may not be read well.
+- Still to find: name of the game
+- Still to find: meaning of the unknown fields
 
 ## Sources
 

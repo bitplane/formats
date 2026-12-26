@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "meaning of the 30 bytes after the palette"]
+needs: ["samples", "specification"]
 ---
 
 # Professor Layton animation (.arc, .arj)
@@ -95,6 +95,7 @@ Parts can stick out over the edge of the picture. What is outside is cut off.
 
 - Tinke calls the durations unknown and keeps the end of the file as it is.
 - LaytonEditor names Tinke among the projects that helped it, so the two may not be independent.
+- Still to find: meaning of the 30 bytes after the palette
 
 ## Sources
 

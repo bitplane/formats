@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "the versions after 1.11 from the program itself"]
+needs: ["date", "samples", "versions"]
 ---
 
 # XNALara scene
@@ -114,6 +114,7 @@ The number of bones is not in the file, nor are their names. The program takes t
 
 - The program writes `data\ground.png` as the picture of the ground in every file, and no name for the background picture. It ignores both when it reads.
 - The add-on turns the angles only after rounding; it was not looked into in what unit XPS keeps the camera.
+- Still to find: the versions after 1.11 from the program itself
 
 ## Sources
 

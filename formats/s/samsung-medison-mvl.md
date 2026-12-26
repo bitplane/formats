@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "documentation", "original software", "platform", "software that opens it", "second reader", "mime type"]
+needs: ["date", "samples", "documentation", "original software", "platform", "software that opens it", "second reader", "MIME type"]
 ---
 
 # Samsung Medison ultrasound volume

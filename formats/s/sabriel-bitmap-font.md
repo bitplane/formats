@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "platforms", "samples", "original software", "specification"]
+needs: ["date", "developer", "platform", "samples", "original software", "specification"]
 ---
 
 # Sabriel Bitmap Font (SBF)

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "developer", "samples", "original software", "date"]
+needs: ["developer", "samples", "original software", "date"]
 ---
 
 # Intrinsic Alchemy scene (IGB)

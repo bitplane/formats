@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["maker of the names", "date", "samples"]
+needs: ["developer", "date", "samples"]
 ---
 
 # Nintendo DS bare graphics files (NTFT, NBFC, NBFS)
@@ -79,6 +79,7 @@ An entry of the tile map has 2 bytes: bits 0 to 9 tile number, bit 10 mirrored l
 - GBATEK says that a `.ntfp` can be as short as 6 or 8 bytes.
 - If the number of pixels is a square number, Tinke first shows a square. Otherwise it puts 256 pixels in a row. This is a guess of the program and not in the file.
 - Tinke reads at most 0x2000 bytes of a palette.
+- Still to find: maker of the names
 
 ## Sources
 

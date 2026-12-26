@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "date", "a second reader for TSCC2"]
+needs: ["samples", "date", "software that opens it"]
 ---
 
 # TechSmith Screen Capture Codec
@@ -97,6 +97,7 @@ In a small block the first number is the mean value. It is a step from that of t
 ## Open questions and notes
 
 - No second reader was found; NihAV has none.
+- Still to find: a second reader for TSCC2
 
 ## Sources
 

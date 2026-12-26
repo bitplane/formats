@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["first release date", "maker's documentation", "layout of files older than the visu_pars file"]
+needs: ["date", "documentation", "specification"]
 ---
 
 # Bruker ParaVision 2dseq
@@ -95,6 +95,7 @@ Bruker ParaVision.
 
 - brukerMRI turns every picture by 90 degrees after reading. That is a choice of the script; ITK keeps the stored order and uses the matrix.
 - The other readers known by name, bruker2nifti and BrkRaw, were not opened.
+- Still to find: layout of files older than the visu_pars file
 
 ## Sources
 

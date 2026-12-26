@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["second independent reader", "first device that used it", "statement which devices read which pixel format"]
+needs: ["second reader", "date", "specification"]
 ---
 
 # Fitbit TXI image
@@ -102,6 +102,8 @@ When the data is packed, `10000000h` is added to the value. For full 32-bit colo
 - The source doesn't say what the extra row and column are for. They would suit a display that mixes neighbouring pixels when it scales a picture, but that is a guess.
 - The encoder's `auto` setting takes the packed form unless it is longer than the plain form can be.
 - A search of GitHub for a second reader by the name of the format found none. The code search was not used.
+- Still to find: first device that used it
+- Still to find: statement which devices read which pixel format
 
 ## Sources
 

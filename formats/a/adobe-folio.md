@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "documentation only"
 status: researched
-needs: ["date", "readers", "samples", "original software"]
+needs: ["date", "software that opens it", "samples", "original software"]
 ---
 
 # Adobe Folio

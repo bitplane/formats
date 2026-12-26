@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "documentation only"
 status: researched
-needs: ["date", "samples", "a decoder"]
+needs: ["date", "samples", "software that opens it"]
 ---
 
 # Symbian Series 60 theme (SKN)

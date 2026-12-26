@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["Intergraph's own manual", "a reader by someone else", "the binary form, if there was one"]
+needs: ["documentation", "second reader", "specification"]
 ---
 
 # Intergraph SIF
@@ -95,6 +95,8 @@ ASCII lines of 40 to 80 characters, normally 72, filled up with blanks. A longer
 - For circles, the list in Laser-Scan's description gives the centre as `CE=`, its detailed part as `OR=`. The converter writes `CE=`, followed by the key `P1=` twice.
 - SIF2IFF also knows the commands `PTN`, `TPC`, `PAR`, `PLN`, `CLP` and `PA3`.
 - [Andor SIF](../a/andor-sif.md) and [NXEngine sprite information (SIF)](../n/nxengine-sif.md) have the same ending and nothing to do with it.
+- Still to find: Intergraph's own manual
+- Still to find: the binary form, if there was one
 
 ## Sources
 

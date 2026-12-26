@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["first release", "samples", "the kind with program code in QML"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Aurorae window decoration
@@ -131,6 +131,7 @@ A letter stands for each button: `X` close, `I` minimize, `A` maximize and resto
 - The guide writes `DecorationPositon` once in its list and `DecorationPosition` further down. The source reads `DecorationPosition`.
 - The guide says that the shadow of the text is white if its colour isn't set. The source seen here puts in the normal text colour, black.
 - Decorations of a second kind are written as programs in QML. They are not described here.
+- Still to find: the kind with program code in QML
 
 ## Sources
 

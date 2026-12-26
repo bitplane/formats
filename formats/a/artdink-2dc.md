@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "meaning of the numbers in most pieces", "whether files that begin with ENDILTLE have the low byte first"]
+needs: ["samples", "specification"]
 ---
 
 # Artdink 2DC character picture
@@ -104,6 +104,8 @@ The picture is a whole GIM or TGA file. The parts are drawn at their x and y on 
 - Verviewer draws only the first two pictures of a file.
 - In the PlayStation 3 files the pictures are saved with the ending `.jpga`. The tool doesn't say what is in them. It also reads the size with the low byte first, unlike the two others.
 - What Verviewer does with the x and y of `CH2DPLAN`: it reads them but doesn't use them.
+- Still to find: meaning of the numbers in most pieces
+- Still to find: whether files that begin with ENDILTLE have the low byte first
 
 ## Sources
 

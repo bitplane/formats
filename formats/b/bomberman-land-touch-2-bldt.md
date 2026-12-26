@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["extensions", "samples", "a second reader", "unknown fields"]
+needs: ["extension", "samples", "second reader", "specification"]
 ---
 
 # Bomberman Land Touch! 2 graphics (BLDT)

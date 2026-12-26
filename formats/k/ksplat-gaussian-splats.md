@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date of the first version with this layout", "samples"]
+needs: ["date", "samples"]
 ---
 
 # 3D Gaussian splats (KSPLAT)
@@ -116,6 +116,7 @@ So a splat takes 44, 80 or 140 bytes at level 0, then 24, 42 or 72 at level 1, a
 - SplatTransform counts the splats of a section with the number at offset 0. The viewer's own reader ignores that number and works with the one at offset 4.
 - SplatTransform also has code for degree 3, with a remark that it is probably not used. The viewer has no size for it.
 - The remark in SplatTransform that names another person as the format's author was not followed; the layout is defined in mkkellogg's viewer.
+- Still to find: date of the first version with this layout
 
 ## Sources
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "official document"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Photoshop custom shapes (CSH)

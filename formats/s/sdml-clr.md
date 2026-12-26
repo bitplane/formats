@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["platforms", "samples", "original software"]
+needs: ["platform", "samples", "original software"]
 ---
 
 # Spatial Data Modelling Language (SDML)

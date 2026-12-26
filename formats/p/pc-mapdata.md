@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["maker", "samples", "second reader"]
+needs: ["developer", "samples", "second reader"]
 ---
 
 # MapData (PC)

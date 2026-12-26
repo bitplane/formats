@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["a description by the maker", "samples of RV60"]
+needs: ["documentation", "samples"]
 ---
 
 # RealVideo
@@ -167,6 +167,7 @@ The first byte is the number of table entries less 1. The frame begins after 9 b
 ## Open questions and notes
 
 - **The readers differ** in the byte order of the slice offsets and, in RV60, in the lengths of the message in the head and in one code for the quantizer.
+- Still to find: samples of RV60
 
 ## Sources
 

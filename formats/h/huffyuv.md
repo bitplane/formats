@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "whether files of the first version with their own code tables exist"]
+needs: ["samples", "versions"]
 ---
 
 # Huffyuv
@@ -116,6 +116,7 @@ In interlaced pictures the line above is two lines away.
 
 - **The readers differ** for version 1. The original reads code tables that follow the picture head at byte 40. FFmpeg uses the fixed tables and asks in a remark whether such files exist.
 - The original has a user setting for the height from which a picture is taken as interlaced. FFmpeg uses more than 288 lines.
+- Still to find: whether files of the first version with their own code tables exist
 
 ## Sources
 

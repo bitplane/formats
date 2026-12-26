@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software", "official document"]
+needs: ["date", "original software", "documentation"]
 ---
 
 # SigmaTel Motion Video

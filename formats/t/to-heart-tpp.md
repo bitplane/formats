@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "maker of the format", "how the parts are arranged", "a second reader"]
+needs: ["date", "developer", "specification", "second reader"]
 ---
 
 # To Heart TPP (PlayStation 2)

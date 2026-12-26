@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["a reader by someone else", "the papers of the Ordnance Survey themselves", "platforms"]
+needs: ["second reader", "documentation", "platform"]
 ---
 
 # Ordnance Survey Transfer Format
@@ -112,6 +112,7 @@ The first character `c` is normally blank. In OSTF-2 and OSTF-3 it can be 1 for 
 
 - Laser-Scan's description contradicts itself about some versions. Its list of the records of OSTF-1 and OSTF-2 leaves out -16 and -22, its table has them. For -44 the text says only OSTF-3, the table and the converter say from OSTF-3 on.
 - The description doesn't say whether the size in -15 is in whole squares or in thousandths. The converter writes thousandths.
+- Still to find: the papers of the Ordnance Survey themselves
 
 ## Sources
 

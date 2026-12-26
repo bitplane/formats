@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "documentation only"
 status: researched
-needs: ["maker of ViewWld", "samples", "a reader"]
+needs: ["developer", "samples", "software that opens it"]
 ---
 
 # ViewWld points and lines
@@ -72,6 +72,7 @@ There is no head and no count.
 ## Open questions and notes
 
 - The ending comes from the name of the mode in snap3dv.
+- Still to find: maker of ViewWld
 
 ## Sources
 

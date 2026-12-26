@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "full list of elements"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Shareaza Skin
@@ -75,6 +75,7 @@ The tutorial advises BMP pictures with 256 colours. The finished folder is packe
 ## Open questions and notes
 
 - The source of the program wasn't read.
+- Still to find: full list of elements
 
 ## Sources
 

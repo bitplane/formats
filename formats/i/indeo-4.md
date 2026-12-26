@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "three of the transforms"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Intel Indeo Video Interactive 4
@@ -121,6 +121,7 @@ After a frame of kind 0 a text that ends with 00 and a second frame, of kind 2, 
 
 - The cosine transforms and two others aren't in FFmpeg, which asks for samples.
 - The added fields at the end of the head are read once by NihAV, and again and again by FFmpeg.
+- Still to find: three of the transforms
 
 ## Sources
 

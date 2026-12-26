@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "proof of the maker", "how pictures of 16 bits are stored", "a second reader"]
+needs: ["date", "developer", "specification", "second reader"]
 ---
 
 # Idea Factory ART2
@@ -82,6 +82,8 @@ The palette of a picture with 8 bits has 256 times red, green, blue and alpha. T
 - For 4 bits the reader takes colours of 16 bits with red in the high bits. That is unusual for the PlayStation 2, which has red in the low bits. It wasn't possible to check this without a file.
 - Pictures of 16 bits are saved by the reader without converting them.
 - No other reader was found under this name in GARbro or Verviewer.
+- Still to find: proof of the maker
+- Still to find: how pictures of 16 bits are stored
 
 ## Sources
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["a second reader", "samples", "the true scale of the points"]
+needs: ["second reader", "samples", "specification"]
 ---
 
 # EdgeWise point cloud (C3DB, C3PTX)
@@ -79,6 +79,7 @@ There is no colour and no brightness.
 ## Open questions and notes
 
 - The scale of the 16-bit numbers isn't in the file. The reader takes 0.128 / 32768 metres and says that this is an assumption.
+- Still to find: the true scale of the points
 
 ## Sources
 

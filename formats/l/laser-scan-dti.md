@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["a file to look at", "byte order and floating point form in files of the later Gothic products"]
+needs: ["samples", "specification"]
 ---
 
 # Laser-Scan DTI
@@ -136,6 +136,7 @@ The full lists are in the library manual and in `DTIPROJ.CMN`.
 ## Open questions and notes
 
 - Before August 1992 the library allowed 32,767 columns and values in a column, later 65,535. The two size fields are therefore best read as unsigned.
+- Still to find: byte order and floating point form in files of the later Gothic products
 
 ## Sources
 

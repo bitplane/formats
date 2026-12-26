@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["samples", "an independent reader"]
+needs: ["samples", "second reader"]
 ---
 
 # 3DV wireframe text

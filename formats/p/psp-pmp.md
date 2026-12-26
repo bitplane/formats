@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software", "official document", "developer"]
+needs: ["date", "original software", "documentation", "developer"]
 ---
 
 # PlayStation Portable PMP

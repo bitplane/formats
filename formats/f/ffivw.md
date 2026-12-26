@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "documentation only"
 status: researched
-needs: ["file name ending", "any file or program"]
+needs: ["extension", "samples"]
 ---
 
 # File Format for the Interchange of Virtual Worlds (FFIVW)
@@ -68,6 +68,8 @@ A block is a tag and its content in braces. A reader skips tags that it does not
 ## Open questions and notes
 
 The authors asked for comments on the draft. Whether a later draft exists is not known.
+
+- Still to find: any file or program
 
 ## Sources
 

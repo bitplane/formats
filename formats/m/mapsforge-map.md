@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["samples", "versions 1 and 2"]
+needs: ["samples", "versions"]
 ---
 
 # Mapsforge map
@@ -168,6 +168,7 @@ The first point counts from the top left corner of the tile. After that:
 - That reader takes the place of a label as a full coordinate. The specification and mapsforge add it to the first point.
 - The style is an XML file of its own, called a render theme. It isn't described here.
 - Many other map formats use the ending `.map`.
+- Still to find: versions 1 and 2
 
 ## Sources
 

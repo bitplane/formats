@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["Macintosh file type and creator", "meaning of the unknown header bytes", "second independent reader"]
+needs: ["specification", "second reader"]
 ---
 
 # Icon Archiver archive
@@ -134,6 +134,8 @@ Bit 0 is the lowest bit. The four bytes of a 32-bit pixel are alpha, red, green,
 
 - The file holds no palette. The reader copies the 4- and 8-bit icons unchanged into `.icns` files, which have none either.
 - A search of GitHub by the name of the program found no second reader. The code search was not used.
+- Still to find: Macintosh file type and creator
+- Still to find: meaning of the unknown header bytes
 
 ## Sources
 

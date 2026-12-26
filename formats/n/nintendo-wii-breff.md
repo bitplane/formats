@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "a date", "the layout of version 7"]
+needs: ["samples", "date", "versions"]
 ---
 
 # Nintendo Wii particle effects (BREFF)
@@ -131,6 +131,7 @@ The tables follow. A key has the frame, says if the value is fixed or random, an
 
 - The two programs agree on the head, the table and the particle.
 - The emitter and the tables of the animations are only outlined here. The converter's source has all fields.
+- Still to find: the layout of version 7
 
 ## Sources
 

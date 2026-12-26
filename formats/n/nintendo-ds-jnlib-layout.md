@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "layout of BNGL"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Nintendo DS layout files of JNLIB (BNCD, BNLL, BNCL, BNBL)
@@ -79,6 +79,7 @@ In x and y the low 12 bits are the place, with sign. Bits 12 and 13 say from whe
 ## Open questions and notes
 
 - There is also `BNGL`. No description of it was found.
+- Still to find: layout of BNGL
 
 ## Sources
 

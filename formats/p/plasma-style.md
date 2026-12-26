@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["first release", "samples", "differences between KDE 4, 5 and 6"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Plasma style
@@ -116,6 +116,7 @@ If the SVG has a style element with the name `current-color-scheme`, the desktop
 ## Open questions and notes
 
 - Only the guide was read, not the program that loads the files.
+- Still to find: differences between KDE 4, 5 and 6
 
 ## Sources
 

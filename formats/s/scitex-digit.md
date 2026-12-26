@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["Scitex's own description", "samples", "a reader"]
+needs: ["documentation", "samples", "software that opens it"]
 ---
 
 # Scitex DIGIT

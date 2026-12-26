@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "the text of versions 3.0 and 3.1"]
+needs: ["samples", "documentation"]
 ---
 
 # RenderMan Interface Bytestream (RIB)
@@ -94,6 +94,8 @@ Options for the picture and the camera come first; `WorldBegin` and `WorldEnd` e
 ## Open questions and notes
 
 The older version 3.1 is said to describe the binary code in its appendix C too; that document was not opened for this page. The Aqsis source agrees with the table above. It takes byte 377 as the end of a stream from a helper program.
+
+- Still to find: the text of versions 3.0 and 3.1
 
 ## Sources
 

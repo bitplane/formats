@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["exact date", "ending", "proof of the maker", "a second reader"]
+needs: ["date", "extension", "developer", "second reader"]
 ---
 
 # Vridge OBJ
@@ -78,6 +78,7 @@ The sections together give the pixels, from the top row down: one byte each, or 
 ## Open questions and notes
 
 - No other reader was found under this name in GARbro or Verviewer.
+- Still to find: proof of the maker
 
 ## Sources
 

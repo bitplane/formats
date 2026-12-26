@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "a second reader", "the meaning of kind 5"]
+needs: ["samples", "second reader", "specification"]
 ---
 
 # Sonic Rush background (BBG)
@@ -82,6 +82,7 @@ Colours have 2 bytes with 5 bits each, red lowest. Tiles have 8×8 pixels. A map
 ## Open questions and notes
 
 - The tile numbers of a map needn't start at 0, because the game loads several sets of tiles. The tool subtracts the number where the set of the file starts.
+- Still to find: the meaning of kind 5
 
 ## Sources
 

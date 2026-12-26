@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["endings of the single files", "samples", "a second reader", "meaning of the unknown fields"]
+needs: ["specification", "samples", "second reader"]
 ---
 
 # Shining Force Feather graphics (CG4, CG8, SC4, SC8, CGT)
@@ -119,6 +119,8 @@ Tiles have 8×8 pixels. With 4 bits the left pixel is in the low half of the byt
 ## Open questions and notes
 
 - Tinke shows tiles in rows of 32 pixels. The file doesn't hold a width.
+- Still to find: endings of the single files
+- Still to find: meaning of the unknown fields
 
 ## Sources
 

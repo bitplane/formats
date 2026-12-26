@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["open tool"]
+needs: ["software that opens it"]
 ---
 
 # Chartist flowchart

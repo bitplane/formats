@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["first released", "samples"]
+needs: ["date", "samples"]
 ---
 
 # Hoppe mesh (M)

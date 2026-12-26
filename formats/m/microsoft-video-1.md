@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "what the codes 0x88 to 0x8F mean in the 8-bit form"]
+needs: ["samples", "specification"]
 ---
 
 # Microsoft Video 1
@@ -96,6 +96,7 @@ Two zero bytes may stand at the end of a frame.
 
 - **The readers differ** in the 8-bit form. FFmpeg takes 0x88–0x8F as one colour, NihAV as eight colours.
 - FFmpeg counts only whole blocks of 4 pixels in the width; NihAV rounds up.
+- Still to find: what the codes 0x88 to 0x8F mean in the 8-bit form
 
 ## Sources
 

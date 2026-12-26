@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "reverse engineering of the QG kind"]
+needs: ["date", "samples", "reverse engineering"]
 ---
 
 # Samsung Qmage (QMG)
@@ -167,6 +167,7 @@ That is the whole basic head in the description, taken from one file. How the fl
 - A file with version 1.2 is treated like 2.0, but without the check of the last byte. Such files aren't known outside of tests.
 - How the plane with the transparency is packed isn't described: none of the decoders reads it. Packings other than 0 and 1 aren't known either.
 - qmgd is made from the patch, so the two aren't independent. openQMG seems to be, and agrees on the packing of animations. It takes the field for the end of the colours, which has 2 bytes in the other two, for one of 4 bytes.
+- Still to find: reverse engineering of the QG kind
 
 ## Sources
 

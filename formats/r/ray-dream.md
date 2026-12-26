@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["rayDreamDesignerScene"]
 opened_by: "closed program only"
 status: researched
-needs: ["original software", "layout"]
+needs: ["original software", "specification"]
 ---
 
 # Ray Dream Designer and Ray Dream Studio scene

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "the container of versions 1.0 and 1.5"]
+needs: ["samples", "versions"]
 ---
 
 # Adobe InDesign document (INDD)
@@ -128,6 +128,7 @@ All parts of an object, joined in order, are its content. In the class tree, the
 - The checksum at the end of every page isn't worked out.
 - indd-utils lists many settings whose place in the file isn't known yet.
 - Books (`.indb`), libraries (`.indl`) and packages were not looked at.
+- Still to find: the container of versions 1.0 and 1.5
 
 ## Sources
 

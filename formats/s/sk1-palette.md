@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["samples", "date", "the name of the outer element of the XML form"]
+needs: ["samples", "date", "specification"]
 ---
 
 # sK1 palette
@@ -99,6 +99,7 @@ Texts and lists are written as in the language Python.
 
 - UniConvertor runs each line of a palette as Python code. A file from a stranger could do anything with it. A new reader should only take the commands above apart.
 - Scribus passes over colours without a name.
+- Still to find: the name of the outer element of the XML form
 
 ## Sources
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "original software", "layout"]
+needs: ["date", "samples", "original software", "specification"]
 ---
 
 # PRO100 project and catalogue element

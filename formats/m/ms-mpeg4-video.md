@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["dates", "a description by the maker", "samples"]
+needs: ["date", "documentation", "samples"]
 ---
 
 # Microsoft MPEG-4 and Windows Media Video 7 and 8

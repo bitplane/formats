@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["extensions", "games", "date", "samples", "a second reader"]
+needs: ["extension", "original software", "date", "samples", "second reader"]
 ---
 
 # Tose graphics for the Nintendo DS (NCG, NCL, NSC)
@@ -67,7 +67,7 @@ Numbers have the low byte first.
 
 ## Open questions and notes
 
-None recorded yet.
+- Still to find: the games that used it
 
 ## Sources
 

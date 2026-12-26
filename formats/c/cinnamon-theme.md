@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "the full list of style names", "samples"]
+needs: ["date", "specification", "samples"]
 ---
 
 # Cinnamon theme
@@ -85,6 +85,7 @@ For a theme `NAME` it takes the first folder that has a `cinnamon.css`: `themes/
 
 - The README of the collection writes the names of the three parts of the panel as `.panelLeft`, `.panelCenter` and `.panelRight`. The style sheet of the theme CBlack has them as `#panelLeft`, `#panelCenter` and `#panelRight`, with `.vertical` for an upright panel.
 - Archives inside the archive are not accepted by the collection.
+- Still to find: the full list of style names
 
 ## Sources
 

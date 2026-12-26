@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "unproven decoder only"
 status: researched
-needs: ["date", "samples", "original software", "official document"]
+needs: ["date", "samples", "original software", "documentation"]
 ---
 
 # Creative ZEN CMV

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date of the first version", "the layout of versions other than 44 to 49", "samples"]
+needs: ["date", "versions", "samples"]
 ---
 
 # Source engine model (MDL, VVD, VTX)
@@ -147,6 +147,7 @@ A moving part has three 16-bit offsets, one for each axis, which count from the 
 - Faces, eyes, joints and collision data (`.phy`) are left out here.
 - The author of source-mdl writes that choosing a body part other than the first was not tested against the engine.
 - Crowbar's source was not opened for this page.
+- Still to find: the layout of versions other than 44 to 49
 
 ## Sources
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "platform", "official document"]
+needs: ["date", "platform", "documentation"]
 ---
 
 # Tecplot text file

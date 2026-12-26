@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["the maker's documentation", "the full list of settings in an album project", "samples", "a source for the platforms"]
+needs: ["documentation", "specification", "samples", "platform"]
 ---
 
 # jAlbum skin
@@ -92,6 +92,7 @@ A Java properties file: a line with the date starting with `#`, then `name=value
 
 - The skin that was read is of 2012 and asks for jAlbum 10.4. The `.jap` files in it set start values for a skin. A whole album project should have more lines; none was seen.
 - The help pages of jalbum.net that were tried no longer exist at their old addresses.
+- Still to find: the full list of settings in an album project
 
 ## Sources
 

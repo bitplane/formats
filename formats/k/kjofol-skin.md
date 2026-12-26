@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["the makers' own description of the format", "the year of the first version and the makers of K-Jöfol", "samples from K-Jöfol itself"]
+needs: ["documentation", "date", "samples"]
 ---
 
 # K-Jöfol skin
@@ -114,6 +114,8 @@ If the size is missing, the width of the picture divided by the number of charac
 - With `DARKEN`, both make the button brighter by a fifth, not darker. A comment in Noatun says that its author was looking for the right effect.
 - Noatun leaves out the buttons for spectrum and oscilloscope.
 - The pictures of some skins are not exactly magenta where they should be. skinamp accepts nearby colours.
+- Still to find: the year of the first version and the makers of K-Jöfol
+- Still to find: samples from K-Jöfol itself
 
 ## Sources
 

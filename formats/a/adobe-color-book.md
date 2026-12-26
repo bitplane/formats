@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "date", "Adobe's own description"]
+needs: ["samples", "date", "documentation"]
 ---
 
 # Adobe Color Book

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "a second reader"]
+needs: ["date", "samples", "second reader"]
 ---
 
 # OPTPiX iMageStudio files for the Nintendo DS (5BG, 5TX, 5PL, 5PC)

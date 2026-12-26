@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "meaning of the unknown fields"]
+needs: ["samples", "specification"]
 ---
 
 # Sonic Rush sprite (BAC)
@@ -101,6 +101,7 @@ More records of kind 2 can follow. Other kinds are skipped.
 - sonic-rush-tools calls the animations frames, as it only shows the first picture of each.
 - In Sonic Rush Adventure Tinke takes 8 bits for each pixel if the palette has 512 bytes or more. It doesn't unpack the tiles.
 - Some files are kept in archives with the mark `BB`: number of files, then offset and size of each.
+- Still to find: meaning of the unknown fields
 
 ## Sources
 

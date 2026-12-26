@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "documentation only"
 status: researched
-needs: ["date", "samples", "tools that make or show such files"]
+needs: ["date", "samples", "software that opens it"]
 ---
 
 # DVB MPEG-2 stills and drips
@@ -95,6 +95,7 @@ The receiver may scale the picture, but it ignores the shape of the screen that 
 
 - The standard lists `video/mpeg` with `.mpg` too, for normal films.
 - In a type I picture all blocks must be there, so a still always fills its whole frame.
+- Still to find: tools that make or show such files
 
 ## Sources
 

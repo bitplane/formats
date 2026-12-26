@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["samples", "versions before CC 2018", "the date of the format"]
+needs: ["samples", "versions", "date"]
 ---
 
 # Adobe After Effects project
@@ -140,6 +140,7 @@ All numbers have the high byte first, except for the few fields that are named b
 - After Effects itself expects the chunks in a fixed order. It passes over chunks it doesn't know, but reports missing data if one is missing or in the wrong place.
 - Where the Go reader looks for the frames per second of footage, it agrees with py-aep. The notes from craft-libs read bytes 60 to 63 of `sspc` as one number for the depth of the picture. According to py-aep, bytes 60 and 61 belong to the frames per second and only 62 and 63 give the depth.
 - Templates (`.aet`) were not looked at.
+- Still to find: versions before CC 2018
 
 ## Sources
 

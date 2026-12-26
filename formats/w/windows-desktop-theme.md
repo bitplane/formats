@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "description of deskthemepack", "samples"]
+needs: ["date", "documentation", "samples"]
 ---
 
 # Windows desktop theme
@@ -93,7 +93,7 @@ In a `.themepack` the sounds should lie at the top level of the archive. The the
 
 ## Open questions and notes
 
-None recorded yet.
+- Still to find: description of deskthemepack
 
 ## Sources
 

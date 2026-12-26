@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["whether HotHouse is the developer of the game", "year", "content of the second table", "a second reader"]
+needs: ["developer", "date", "specification", "second reader"]
 ---
 
 # HotHouse picture file (EGG)
@@ -74,6 +74,8 @@ After the tables come the pictures one after the other, without gaps. A pixel ha
 ## Open questions and notes
 
 - "HotHouse" is the name in the format list of the tool.
+- Still to find: whether HotHouse is the developer of the game
+- Still to find: content of the second table
 
 ## Sources
 

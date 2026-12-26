@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["exact game and maker", "extension", "samples", "a second reader", "two unknown fields"]
+needs: ["original software", "extension", "samples", "second reader", "specification"]
 ---
 
 # To Love-Ru texture (tex)
@@ -80,6 +80,7 @@ Only kind 5, blocks of 4×4 pixels, has palette numbers. They are half as long a
 ## Open questions and notes
 
 - The first game of the series came out for the Nintendo DS in 2008. Whether the files are from this game wasn't checked.
+- Still to find: exact game and maker
 
 ## Sources
 

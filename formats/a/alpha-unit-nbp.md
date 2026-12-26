@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["exact date", "a second reader"]
+needs: ["date", "second reader"]
 ---
 
 # Alpha Unit NBP

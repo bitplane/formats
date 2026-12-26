@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation of the older head `HDR `"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # GRF graphics file of grit and BlocksDS
@@ -91,6 +91,7 @@ The data of these blocks start with 4 bytes. The low byte says how they are pack
 
 - A height of a texture needn't be a power of two.
 - Offset 6 and offsets 12 and 13 come from the source of grit and libnds. NitroPaint doesn't use them.
+- Still to find: documentation of the older head `HDR `
 
 ## Sources
 

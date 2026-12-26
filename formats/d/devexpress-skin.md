@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["layout of the blob and skinres files", "what a file with the ending skn is", "dates", "samples"]
+needs: ["specification", "date", "samples"]
 ---
 
 # DevExpress skin
@@ -92,6 +92,8 @@ For a vector skin `<SvgImage>` entries name the files, one per state, such as `b
 
 - A list of file endings gives `.skn` for skins of this maker. The maker's pages that were read don't name this ending.
 - The layout of the packed files was not found described.
+- Still to find: layout of the blob and skinres files
+- Still to find: what a file with the ending skn is
 
 ## Sources
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["layout", "date of RXP"]
+needs: ["specification", "date"]
 ---
 
 # RIEGL scan data (RXP, 3DD) and RiSCAN PRO project
@@ -87,6 +87,7 @@ PDAL numbers the echoes of a shot from 1.
 
 - We looked for a description of the bytes or a reader without RIEGL's library, by web search and in GitHub's list of projects, and found none.
 - PDAL maps reflectance from -25 to 5 onto 0 to 65535 when it writes an intensity. These limits are PDAL's own choice, not part of the format.
+- Still to find: date of RXP
 
 ## Sources
 

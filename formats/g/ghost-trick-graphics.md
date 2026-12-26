@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["extensions", "samples", "a second reader", "layout of the animations"]
+needs: ["extension", "samples", "second reader", "specification"]
 ---
 
 # Ghost Trick graphics

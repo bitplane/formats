@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["maker and year from a source that can be opened", "meaning of the head", "range of the colours in the palettes", "a second reader"]
+needs: ["date", "specification", "second reader"]
 ---
 
 # Marco Polo picture and sound file (MMF)
@@ -92,6 +92,9 @@ Numbers have the low byte first.
 
 - The tool writes the colours of the palette as they are, so they seem to have 8 bits.
 - The tool steps over the sound of the small form. What kind of sound it is isn't said.
+- Still to find: maker and year from a source that can be opened
+- Still to find: meaning of the head
+- Still to find: range of the colours in the palettes
 
 ## Sources
 

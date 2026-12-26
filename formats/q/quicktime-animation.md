@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "date", "Apple's own description", "the unknown numbers in the frame head"]
+needs: ["samples", "date", "documentation", "specification"]
 ---
 
 # QuickTime Animation
@@ -103,6 +103,7 @@ A unit is 2 bytes or 16 pixels, the highest bit first. Here every code byte has 
 ## Open questions and notes
 
 - NihAV uses only the lower 5 bits as the skip in the 1-bit form; FFmpeg uses 7.
+- Still to find: the unknown numbers in the frame head
 
 ## Sources
 

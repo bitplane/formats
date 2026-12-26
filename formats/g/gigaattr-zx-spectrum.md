@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["whether other programs used the format before"]
+needs: ["specification"]
 ---
 
 # Gigaattr (ZX Spectrum)
@@ -101,6 +101,7 @@ None recorded yet.
 
 - SpectraLab takes a `.ga` file of any size from 7680 bytes up, other than the pattern size, and ignores the rest.
 - Its guide counts the 136 mixtures from 16 colours. The two blacks are the same on a real machine, so fewer can be told apart.
+- Still to find: whether other programs used the format before
 
 ## Sources
 

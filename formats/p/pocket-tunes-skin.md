@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["developer", "layout of the compiled file", "samples"]
+needs: ["developer", "specification", "samples"]
 ---
 
 # Pocket Tunes skin
@@ -120,6 +120,7 @@ Places are given by `Bounds` with `X`, `Y`, `Width` and `Height`.
 - The manual speaks of six kinds of control and describes seven.
 - How the pictures lie in the `.pdb` file is not known here.
 - The manual doesn't name the maker of Pocket Tunes.
+- Still to find: layout of the compiled file
 
 ## Sources
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "date", "developer's own description", "unknown bytes in the head", "other head versions"]
+needs: ["samples", "date", "documentation", "specification", "versions"]
 ---
 
 # MagicYUV
@@ -120,6 +120,8 @@ RGB planes come in the order blue, green, red, and blue and red are the differen
 
 - Only FFmpeg was found as a reader. NihAV has none; other sources were not searched in full.
 - With median FFmpeg takes the first pixel of the line above as described. That comes from the code, not from a description.
+- Still to find: unknown bytes in the head
+- Still to find: other head versions
 
 ## Sources
 

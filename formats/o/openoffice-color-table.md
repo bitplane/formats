@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["samples", "date", "the tables for lines, hatches, arrows and patterns"]
+needs: ["samples", "date", "specification"]
 ---
 
 # OpenOffice colour, gradient and bitmap tables
@@ -103,6 +103,7 @@ One element `fill-image` for each, with `name` and a link `href` in the space of
 ## Open questions and notes
 
 - LibreOffice's reader of the XML itself was not opened. The names come from SwatchBooker and, for colours, also from Scribus.
+- Still to find: the tables for lines, hatches, arrows and patterns
 
 ## Sources
 

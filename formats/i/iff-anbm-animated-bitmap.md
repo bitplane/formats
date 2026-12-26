@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "readers", "samples", "original software"]
+needs: ["date", "software that opens it", "samples", "original software"]
 ---
 
 # ANBM (IFF animated bitmap)

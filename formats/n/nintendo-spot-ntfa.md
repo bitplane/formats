@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "documentation only"
 status: researched
-needs: ["file name ending", "developer", "date", "samples", "a program that opens it"]
+needs: ["extension", "developer", "date", "samples", "software that opens it"]
 ---
 
 # Nintendo Spot picture (NTFA)

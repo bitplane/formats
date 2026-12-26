@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "effects and trails"]
+needs: ["date", "samples", "specification"]
 ---
 
 # CursorFX theme

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "how the unpacked numbers become pixels", "samples"]
+needs: ["date", "specification", "samples"]
 ---
 
 # Fluke IS3 thermal video
@@ -84,6 +84,7 @@ The bits of each code have to be reversed. The codes then form a complete set, i
 - Nobody has shown how the unpacked values become pixels. The notes list the orders and predictions that were tried without a match.
 - Pictures with only two codes don't fit the table above: the lengths come out as 0 and −1.
 - The 481st row may be a head of the kind that `IR.data` has in [Fluke IS2 thermal image](../f/fluke-is2.md). That is a guess of this page.
+- Still to find: how the unpacked numbers become pixels
 
 ## Sources
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "a second reader", "the unknown bytes", "the layout of the movements"]
+needs: ["date", "samples", "second reader", "specification"]
 ---
 
 # Haemimont model (HGM)
@@ -115,6 +115,7 @@ A byte of a direction becomes (value - 127) / 127, and the three are stored in t
 - The author calls the box and ball of version 12 a theory. The viewer reads the box of each mesh, but its code then scales with the box of the whole model.
 - Files with the ending `.hgacl` were not understood by him.
 - No second reader turned up in a search by repository name.
+- Still to find: the layout of the movements
 
 ## Sources
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "full list of elements"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Rainlendar 2 Skin
@@ -79,6 +79,7 @@ Parts of a window are `image`, `text`, `month`, `year`, `calendar`, `eventlist`,
 ## Open questions and notes
 
 - The tutorial builds a skin without picture files, so the element for a picture isn't shown in it.
+- Still to find: full list of elements
 
 ## Sources
 

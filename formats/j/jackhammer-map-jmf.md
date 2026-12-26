@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "samples", "original software", "the first year of the format"]
+needs: ["developer", "samples", "original software", "date"]
 ---
 
 # J.A.C.K. map (JMF)

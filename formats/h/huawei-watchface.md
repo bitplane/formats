@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "layout of the older binary version"]
+needs: ["date", "samples", "versions"]
 ---
 
 # Huawei Watch Face
@@ -107,6 +107,7 @@ Runs of the same pixel are packed. The word 0x23456789 (bytes 89 67 45 23) says 
 
 - The Delphi program writes a run only for more than three equal pixels.
 - The reader for the older layout doesn't check the first four bytes of a picture.
+- Still to find: layout of the older binary version
 
 ## Sources
 

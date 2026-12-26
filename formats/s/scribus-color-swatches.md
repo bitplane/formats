@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["samples", "date", "when the newer form began"]
+needs: ["samples", "date"]
 ---
 
 # Scribus colour swatches
@@ -97,6 +97,7 @@ One element `Gradient` with `Name` for each, and in it one `CSTOP` for each stop
 ## Open questions and notes
 
 - SwatchBooker compares the text of `Spot` with a number and so, as far as the source shows, never finds a spot colour.
+- Still to find: when the newer form began
 
 ## Sources
 

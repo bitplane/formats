@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["maker and platforms from a source", "the MOSS document itself", "the other options of GENIO", "an open reader"]
+needs: ["developer", "documentation", "specification", "software that opens it"]
 ---
 
 # MOSS GENIO
@@ -86,6 +86,9 @@ As written by the converter. A file is a set of cards: ASCII lines of 80 charact
 - The description says that the offset is first northing, then easting, and the end pair the other way round. The converter writes the X offset of the map first, that is the easting. One of the two must be wrong, and no file was compared.
 - A string that passes through the end pair needs another pair, for example 9999.999 twice.
 - With an offset, no coordinate may be negative.
+- Still to find: maker and platforms from a source
+- Still to find: the MOSS document itself
+- Still to find: the other options of GENIO
 
 ## Sources
 

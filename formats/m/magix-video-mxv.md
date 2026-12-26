@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["first release", "a file with interlaced pictures", "the chunks MXJVCO64 and MXJVPD64"]
+needs: ["date", "samples", "specification"]
 ---
 
 # MAGIX Video (MXV)
@@ -108,6 +108,8 @@ The outer chunk `MXRIFF64` and the lists `MXLIST64` and `MXLIST32` have 8 more l
 - NihAV EOFDEC reads the chunks one after the other and always gives 10 pictures per second.
 - A comment in NihAV EOFDEC says that the size in the list can be off by 16 bytes. It takes the 8 letters after the size as part of it; mxv-demuxer doesn't. That may explain half of the difference.
 - The author of mxv-demuxer tested files from Video deluxe 2007/2008, Video Pro X5 and Video deluxe 2025.
+- Still to find: a file with interlaced pictures
+- Still to find: the chunks MXJVCO64 and MXJVPD64
 
 ## Sources
 

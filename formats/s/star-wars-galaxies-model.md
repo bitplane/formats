@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["sample files"]
+needs: ["samples"]
 ---
 
 # Star Wars Galaxies model

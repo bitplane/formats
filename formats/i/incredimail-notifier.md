@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["how the imn file packs its parts", "the other IncrediMail files ime, imi and rsr", "date", "samples"]
+needs: ["specification", "date", "samples"]
 ---
 
 # IncrediMail notifier
@@ -82,6 +82,8 @@ The four films have the names `GotMail`, `HaveMail`, `MoreMail` and `ReadMail`.
 
 - The section `[X-Extensions]` holds long values, `IMBL1` to `IMBL3`. What they are for is not known here.
 - IncrediMail has more packed files of its own: `.ime`, `.imi` and `.rsr`. Lists name them, but no description was found.
+- Still to find: how the imn file packs its parts
+- Still to find: the other IncrediMail files ime, imi and rsr
 
 ## Sources
 

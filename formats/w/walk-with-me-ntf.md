@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "documentation only"
 status: researched
-needs: ["samples", "a program that opens it", "meaning of the list in `.xtf`"]
+needs: ["samples", "software that opens it", "specification"]
 ---
 
 # Walk with Me texture (NTF, XTF)
@@ -83,6 +83,7 @@ Head of a picture:
 ## Open questions and notes
 
 - GBATEK isn't sure about the size of the field for the texture kind.
+- Still to find: meaning of the list in `.xtf`
 
 ## Sources
 

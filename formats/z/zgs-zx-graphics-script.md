@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["a writer that uses the packed form"]
+needs: ["specification"]
 ---
 
 # ZGS (ZX Graphics Script)
@@ -148,6 +148,7 @@ After a line the pen is at its end. After a rectangle, circle or ellipse with a 
 - The Z80 player also keeps the state of a repeat in one place only. A repeat inside a repeat works in the editor but not there.
 - The header has a version, but no reader does more than compare it with 1, and the Z80 player skips it.
 - Other readers were searched for by name on GitHub. None was found.
+- Still to find: a writer that uses the packed form
 
 ## Sources
 

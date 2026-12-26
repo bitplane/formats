@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "a second description"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # TomTom raster map (SAT)

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["samples", "first release"]
+needs: ["samples", "date"]
 ---
 
 # LWUIT resource file

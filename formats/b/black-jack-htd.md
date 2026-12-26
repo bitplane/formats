@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["maker", "date", "ending", "a second reader"]
+needs: ["developer", "date", "extension", "second reader"]
 ---
 
 # Black Jack HTD

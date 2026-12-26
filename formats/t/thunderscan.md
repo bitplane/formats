@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "second reader", "mime type"]
+needs: ["samples", "second reader", "MIME type"]
 ---
 
 # ThunderScan

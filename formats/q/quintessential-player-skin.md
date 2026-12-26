@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "the year of the first skins", "a free reader"]
+needs: ["samples", "date", "software that opens it"]
 ---
 
 # Quintessential Player skin
@@ -117,6 +117,8 @@ The time display has the digits 0 to 9, a colon and a minus sign side by side wi
 ## Open questions and notes
 
 The manual is 58 pages long. This page leaves out the colours of the single buttons and most settings.
+
+- Still to find: the year of the first skins
 
 ## Sources
 

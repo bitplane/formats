@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "platforms", "samples", "original software"]
+needs: ["date", "platform", "samples", "original software"]
 ---
 
 # GLF 3D font

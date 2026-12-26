@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["samples", "proof that UltraExplorer writes this file", "files made with the later version of the code"]
+needs: ["samples", "developer"]
 ---
 
 # Mustangpeak thumbnail album
@@ -98,6 +98,8 @@ Either each folder has its own file, or all lie in one folder. In that case a fi
 
 - Entries are sorted by file name. When a file is read, entries of files that no longer exist are dropped.
 - That UltraExplorer uses this very file comes from a list of formats. Its README only says that it is built with this library. A web search found nothing more.
+- Still to find: proof that UltraExplorer writes this file
+- Still to find: files made with the later version of the code
 
 ## Sources
 

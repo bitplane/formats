@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "official document"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Pegasus PICVideo Wavelet 2000 (PVW2)

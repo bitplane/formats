@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "developer", "a second description"]
+needs: ["date", "samples", "developer", "documentation"]
 ---
 
 # Glopus Map File (GMF)

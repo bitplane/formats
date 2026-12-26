@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["names of the games", "first release", "the kinds of items besides `r16c`", "the names inside the file", "a second reader"]
+needs: ["original software", "date", "specification", "second reader"]
 ---
 
 # SouthPeak Interactive puzzle library (MCO)
@@ -103,6 +103,9 @@ The list, from 0 on, 8 entries in each row:
 ## Open questions and notes
 
 - The highest bit of a pixel is always 0, because a byte from 0x80 on means a copy.
+- Still to find: names of the games
+- Still to find: the kinds of items besides `r16c`
+- Still to find: the names inside the file
 
 ## Sources
 

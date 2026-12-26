@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["SysScan's own manual", "the binary DST form", "second reader", "platform"]
+needs: ["documentation", "specification", "second reader", "platform"]
 ---
 
 # SysScan DST text form (TDST)
@@ -101,6 +101,8 @@ In these two the line with the number of points of a chain seems to hold the fir
 
 - The reader puts the later lines of a text at a distance of its own choice, so the distance is not in the file.
 - No second reader was found by a web search. There DST mostly means the embroidery format of Tajima, which has nothing to do with this one.
+- Still to find: SysScan's own manual
+- Still to find: the binary DST form
 
 ## Sources
 

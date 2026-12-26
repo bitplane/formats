@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "open tool"]
+needs: ["date", "software that opens it"]
 ---
 
 # PhotoImpact

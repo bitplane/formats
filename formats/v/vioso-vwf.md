@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["samples in the zip-compressed kind", "exact date"]
+needs: ["samples", "date"]
 ---
 
 # VIOSO warp and blend file (VWF)
@@ -131,6 +131,7 @@ The next `vwf0` begins the map of the next projector.
 
 - Paul Bourke writes that a simple entry consists of two floats, u and v. His listing of the entry has four, as in the library. The two others are the mark and a zero.
 - VIOSO's own documentation site refuses automatic reading and was not opened.
+- Still to find: samples in the zip-compressed kind
 
 ## Sources
 

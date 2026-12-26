@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "documentation", "full list of settings"]
+needs: ["samples", "documentation", "specification"]
 ---
 
 # RealJukebox and RealOne Skin
@@ -73,6 +73,7 @@ None known.
 ## Open questions and notes
 
 - The lines of `skin.ini` are explained in the second part of the article.
+- Still to find: full list of settings
 
 ## Sources
 
