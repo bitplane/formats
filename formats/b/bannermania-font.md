@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "specification", "samples", "software that opens it"]
+needs: ["date", "specification", "software that opens it"]
 ---
 
 # BannerMania font
@@ -48,14 +48,18 @@ None found from the maker.
 
 ## Samples
 
-None recorded yet.
+- 19 fonts, such as `HOLYWOOD.FNT` (11,405 bytes) and `AMBASDOR.FNT` (6,085 bytes), in the archive of [BannerMania 1.0](https://archive.org/details/BannerMania1.01989) at the Internet Archive
 
 ## Original software
 
-None recorded yet.
+- [BannerMania 1.0](https://archive.org/details/BannerMania1.01989) (1989, DOS) at the Internet Archive
+- [BannerMania](https://winworldpc.com/product/bannermania) at WinWorld
+
+None of them was opened for this page.
 
 ## Related formats
 
+- [BannerMania banner](../b/bannermania-banner.md): the banners, which name these fonts
 - [The Print Shop](../t/the-print-shop.md): pictures of another program by Broderbund
 
 ## Technical specification
@@ -71,3 +75,4 @@ None recorded yet.
 - Date: no source
 - [TrID's list](https://mark0.net/soft-trid-deflist.html): the mark
 - [NeoTeo: BannerMania](https://www.neoteo.com/en/retrosoftware-bannermania-the-ancestor-of-wordart)
+- [BannerMania 1.0 at the Internet Archive](https://archive.org/details/BannerMania1.01989)

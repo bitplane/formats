@@ -57,7 +57,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [F1GP backdrop](../f/f1gp-backdrop.md): backdrops of the Amiga version, a different format
 
 ## Technical specification
 

@@ -30,7 +30,7 @@ Begins with `FORM`, a u32 length and `VMDL`. The next chunk is `VERS`.
 
 ## Versions and variants
 
-All samples have 1.0 (`0100 0000`) in `VERS`. Later programs of the series, such as WalkThrough Pro, weren't looked at.
+All samples have 1.0 (`0100 0000`) in `VERS`. Files of the later WalkThrough Pro weren't looked at. Pro 1.0 brought pictures on surfaces, and Pro 2.0 (1994) also takes QuickTime films for them. A list of endings gives `.wlk` for the models.
 
 ## What opens it
 
@@ -39,6 +39,7 @@ No open reader was found.
 | Program | What it does |
 |---|---|
 | Virtus WalkThrough for the Macintosh (closed) | the original program |
+| [Virtus WalkThrough Pro 2.0](https://www.macintoshrepository.org/295-virtus-walkthrough-pro-2-0) (Macintosh, closed) | the later program. It saves a view as PICT, TIFF or EPS |
 
 ## Documentation
 
@@ -51,6 +52,7 @@ None found.
 ## Original software
 
 - A demo from 1991 on the Apple Color Graphics Sampler, on [DiscMaster](https://discmaster.textfiles.com/browse/27242)
+- [Virtus WalkThrough Pro 2.0](https://www.macintoshrepository.org/295-virtus-walkthrough-pro-2-0) (1994) at Macintosh Repository. It was not opened for this page
 
 ## Related formats
 
@@ -143,3 +145,4 @@ The place counts from a corner of the face. On the sides of a solid with axis z,
 ## Sources
 
 - <https://discmaster.textfiles.com/browse/22152>
+- [Virtus WalkThrough Pro 2.0 at Macintosh Repository](https://www.macintoshrepository.org/295-virtus-walkthrough-pro-2-0)

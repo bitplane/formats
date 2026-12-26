@@ -5,7 +5,7 @@ also_known_as: ["CFT"]
 kinds: ["animation"]
 extensions: ["cft"]
 mime_types: []
-platforms: ["Amiga"]
+platforms: ["Amiga", "DOS"]
 developers: ["Walt Disney Software"]
 first_released: "1991"
 date_basis: "sourced"
@@ -33,7 +33,7 @@ The file starts with `GUCF`, `LOCK` or `STDY`. `LOCK` marks a film that should n
 | Version | Date | What changed | Source |
 |---|---|---|---|
 | CFAST, `.cft` | 1991 | The kind described below | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/CFAST) |
-| `.sec` | not found | A different format of the same program | as above |
+| [`.sec`](../d/disney-animation-studio-secure-animation.md) | not found | A different format of the same program | as above |
 
 ## What opens it
 
@@ -60,12 +60,16 @@ No open reader for the full picture was found.
 
 ## Original software
 
-- Disney's The Animation Studio (1991); Amiga, DOS; full program
-- Disney Animation Studio for DOS and Amiga, with a user guide, on archive.org
-- Which edition writes .cft was not checked
+- [The Animation Studio for the Amiga](https://archive.org/details/dtas-amiga) (1991) at the Internet Archive, with its user guide
+- [The Animation Studio for DOS](https://archive.org/details/STUDIO_dos) at the Internet Archive
+- [The Animation Studio for DOS, another copy](https://archive.org/details/msdos_Disney_Presents_-_The_Animation_Studio_1990) at the Internet Archive
+- [Disney Animation Studio](https://winworldpc.com/product/disney-animation-studio) at WinWorld
+
+Both editions have `.cft` files. The two that were opened for this page are from the DOS edition. The programs were not run.
 
 ## Related formats
 
+- [Disney Animation Studio secure animation](../d/disney-animation-studio-secure-animation.md): films of the same program that can only be shown
 - [ANIM](../i/iff-anim.md): another film format for the Amiga
 
 ## Technical specification
@@ -140,6 +144,26 @@ else code+1 words are copied literally
 
 ```
 
+### Exposure sheet
+
+The wiki leaves this part open. It was worked out from two files of the DOS edition, `ARC.CFT` and `SACK-BW.CFT`, and both can be read to the end with it. After the last picture comes the text `XPOS`. Here the numbers have the low byte first, unlike in the rest of the file:
+
+| Size | Meaning |
+|---|---|
+| 4 | 12 in both files. Not known |
+| 2 | number of lines |
+
+Then for each line:
+
+| Size | Meaning |
+|---|---|
+| 2 | number of the picture to show, counted from 1 |
+| 1 | length of the text |
+| | a text with commands for the sound, such as `!sfx "squeaks.ins"`. Most are empty |
+| 1 | 0. The last line doesn't have it |
+
+The program can also save the sheet in a file of its own, `.xpo`, which starts with `XPOS` as well by [TrID's list](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/x/xpo-das.trid.xml).
+
 ## Open questions and notes
 
 None recorded yet.
@@ -149,3 +173,6 @@ None recorded yet.
 - Date: <https://en.wikipedia.org/wiki/The_Animation_Studio>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/CFAST_Disney_Animation_Studio), CC0
 - <https://archive.org/details/dtas-amiga>
+- [The Animation Studio for DOS](https://archive.org/details/STUDIO_dos), for the two files
+- [The Animation Studio for DOS, another copy](https://archive.org/details/msdos_Disney_Presents_-_The_Animation_Studio_1990)
+- [TrID: exposure sheet](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/x/xpo-das.trid.xml)

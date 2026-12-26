@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["reko", "rkp"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "~1994"
-date_basis: "unsourced estimate"
+platforms: ["Amiga"]
+developers: ["REKO Productions"]
+first_released: "<=1993"
+date_basis: "sourced limit: the year given for two extension disks of the game"
 registry_ids:
   just_solve: "REKO Cardset"
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["rekoCardset"]
 opened_by: "open tool"
 status: researched
-needs: ["date"]
+needs: ["date", "original software"]
 ---
 
 # REKO Cardset
@@ -52,6 +52,7 @@ Names other tools give it: `Reko CardSet`.
 | deark | decodes the Amiga and PC kinds |
 | [reko2png](https://github.com/Sembiance/reko2png) (C) | converts to PNG |
 | [sdiREKO-DT](http://aminet.net/package/util/dtype/sdiREKO-DT) (Amiga) | lets Amiga programs open `.reko` and `.rkp` |
+| [MREKO 1.2](https://aminet.net/util/dtype/mreko-1.2.readme) (Amiga, freeware), by Michal Letowski | lets Amiga programs open the Amiga kind: sets of 55, 59 and 68 cards |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -61,11 +62,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
+- Card sets for the Amiga game at the Internet Archive, such as [Ocean](https://archive.org/details/Klondike_Deluxe_2_Card_Set_Ocean_19xx_Tom-Tiger_addon) and [Birds](https://archive.org/details/Klondike_Deluxe_3_Card_Set_Birds_19xx_DeJardin_John_addon). A search for "Klondike Deluxe Card Set" shows about 30 more
 - [dexvert samples: rekoCardset](https://sembiance.com/fileFormatSamples/image/rekoCardset/)
 
 ## Original software
 
-None recorded yet.
+- [Klondike Deluxe 4.53](https://archive.org/details/klondike_REKO_exe) (2001, for the PC), by REKO Productions, at the Internet Archive. It follows the maker's earlier Amiga game Klondike Deluxe AGA, and also reads the card sets made for that
+- Klondike for the Amiga, [extension disk 1](https://archive.org/details/Klondike_Extension_Disk_1_1993_Reko_AGA_h_LGD_use_as_disk_3) and [extension disk 2](https://archive.org/details/Klondike_Extension_Disk_2_1993_Reko_AGA_h_LGD_use_as_disk_3) (1993), at the Internet Archive. The disk with the game itself was not found
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -98,8 +103,10 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Klondike, extension disk 1](https://archive.org/details/Klondike_Extension_Disk_1_1993_Reko_AGA_h_LGD_use_as_disk_3)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/REKO_Cardset), CC0
 - [deark: `modules/reko.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/reko.c)
 - [dexvert: `src/format/image/rekoCardset.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/rekoCardset.js)
 - <http://aminet.net/package/util/dtype/sdiREKO-DT>
+- [MREKO 1.2](https://aminet.net/util/dtype/mreko-1.2.readme)
+- [Klondike Deluxe 4.53 at the Internet Archive](https://archive.org/details/klondike_REKO_exe)

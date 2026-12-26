@@ -124,6 +124,7 @@ And some people modified it to display a custom image. A few of these mods may b
 
 ## Related formats
 
+- [RIX Softworks font](../r/rix-softworks-font.md): fonts by the same maker
 - [PCPaint PIC](../p/pcpaint-pic.md): another paint format for DOS
 
 ## Technical specification
