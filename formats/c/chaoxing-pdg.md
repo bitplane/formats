@@ -32,24 +32,24 @@ The file starts with `HH` and has at least 140 bytes. A file named `.pdg` withou
 
 | Version | What changed | Source |
 | --- | --- | --- |
-| 00 | Not encrypted | `pdg_decoder` |
-| 01 to 05 | The whole picture is encrypted | `pdg_decoder` |
-| 10 | Only width and height are scrambled | `pdg_decoder` |
-| 11 to 1C | Some of the first 512 bytes of the picture are changed or exchanged | `pdg_decoder` |
-| A0 to AF | Small pieces of the first 544 bytes of the picture are encrypted | `pdg_decoder` |
+| 00 | Not encrypted | [pdg_decoder](https://github.com/100apps/pdg_decoder/blob/aa6f00258534e537f1be06223fb4aee2772e3546/pdg_decoder.py) |
+| 01 to 05 | The whole picture is encrypted | [pdg_decoder](https://github.com/100apps/pdg_decoder/blob/aa6f00258534e537f1be06223fb4aee2772e3546/pdg_decoder.py) |
+| 10 | Only width and height are scrambled | [pdg_decoder](https://github.com/100apps/pdg_decoder/blob/aa6f00258534e537f1be06223fb4aee2772e3546/pdg_decoder.py) |
+| 11 to 1C | Some of the first 512 bytes of the picture are changed or exchanged | [pdg_decoder](https://github.com/100apps/pdg_decoder/blob/aa6f00258534e537f1be06223fb4aee2772e3546/pdg_decoder.py) |
+| A0 to AF | Small pieces of the first 544 bytes of the picture are encrypted | [pdg_decoder](https://github.com/100apps/pdg_decoder/blob/aa6f00258534e537f1be06223fb4aee2772e3546/pdg_decoder.py) |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| `pdg_decoder` | turns pages into BMP or takes out the picture inside; by its own words not all files work, and it was translated from the maker's Windows library with the help of an AI tool |
+| [pdg_decoder](https://github.com/100apps/pdg_decoder/blob/aa6f00258534e537f1be06223fb4aee2772e3546/pdg_decoder.py) | turns pages into BMP or takes out the picture inside; by its own words not all files work, and it was translated from the maker's Windows library with the help of an AI tool |
 | [PDGViewer](https://github.com/phoenine/PDGViewer/blob/f1a34c7acc6bdd255af67f719bf42cd7a3edb479/README.md) | shows whole books in the browser and turns them into PDF; reads kinds 00 and 02. Its own part is open, but the decoder in it is a compiled program without public source |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-- `pdg_decoder.py`: the decoder from which the header and the packing below are taken.
+- [pdg_decoder.py](https://github.com/100apps/pdg_decoder/blob/aa6f00258534e537f1be06223fb4aee2772e3546/pdg_decoder.py): the decoder from which the header and the packing below are taken.
 - [PDGViewer](https://github.com/phoenine/PDGViewer/blob/f1a34c7acc6bdd255af67f719bf42cd7a3edb479/README.md) and [the notice on its decoder](https://github.com/phoenine/PDGViewer/blob/f1a34c7acc6bdd255af67f719bf42cd7a3edb479/THIRD-PARTY-NOTICE.md) (in Chinese): which kinds it reads, and what comes out.
 
 ## Samples
@@ -96,14 +96,13 @@ In kind AB width and height have changed places. For kinds AA and AC the decoder
 
 ## Open questions and notes
 
-- Both decoders agree that kinds 00 and 02 have one bit per pixel. Everything else in the table rests on `pdg_decoder` alone.
+- Both decoders agree that kinds 00 and 02 have one bit per pixel. Everything else in the table rests on [pdg_decoder](https://github.com/100apps/pdg_decoder/blob/aa6f00258534e537f1be06223fb4aee2772e3546/pdg_decoder.py) alone.
 - The decoder follows a row in a simpler way than the Group 4 standard when a run edge moves by two or three pixels. Whether the format or the decoder differs there isn't known.
-- `pdg_decoder` is named here without a link, because its repository also holds the maker's own Windows libraries.
 - One search of the web in Chinese found no description of the header.
 
 ## Sources
 
 - Date: no source
-- `pdg_decoder.py`
+- [pdg_decoder.py](https://github.com/100apps/pdg_decoder/blob/aa6f00258534e537f1be06223fb4aee2772e3546/pdg_decoder.py)
 - [PDGViewer](https://github.com/phoenine/PDGViewer/blob/f1a34c7acc6bdd255af67f719bf42cd7a3edb479/README.md)
 - [the notice on its decoder](https://github.com/phoenine/PDGViewer/blob/f1a34c7acc6bdd255af67f719bf42cd7a3edb479/THIRD-PARTY-NOTICE.md)
