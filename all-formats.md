@@ -1,6 +1,6 @@
 # All formats
 
-5298 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+5299 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -3890,6 +3890,7 @@
 |  | [CEWE photo book project](formats/c/cewe-photo-book.md) | mcf mcfx xmcf | document, catalogue or container | open tool |
 |  | [CGFX graphics container (Nintendo 3DS)](formats/n/nintendo-3ds-cgfx.md) | bcres cgfx bcmdl bctex | texture, 3D model or scene | open tool |
 |  | [ChangeFSI packed portable bitmap (P15)](formats/c/changefsi-p15.md) |  | raster | closed program only |
+|  | [Chaoxing PDG page](formats/c/chaoxing-pdg.md) | pdg | raster, fax or scanned page | AI-written decoder only |
 |  | [Character Studio marker file (CSM)](formats/c/character-studio-marker.md) | csm | animation | open tool |
 | unknown | [Chasm: The Rift sprites and floor tiles](formats/c/chasm-the-rift.md) | obj | game graphics, sprite or bitmap font, texture | open tool |
 |  | [ChemDraw drawing (CDX and CDXML)](formats/c/chemdraw-cdx-cdxml.md) | cdx cdxml ctr | vector | open tool |
@@ -10045,6 +10046,7 @@
 - SSN: see [SSN film (Alfred Pelrock)](formats/p/pelrock-ssn.md)
 - SSP: see [Axialis ScreenSaver Producer](formats/a/axialis-screensaver-producer.md)
 - SSP: see [Garudan SSP sewing pattern](formats/g/garudan-ssp-sewing.md)
+- SSReader document: see [Chaoxing PDG page](formats/c/chaoxing-pdg.md)
 - SSS: see [Smarteer Sew Style SSS pattern](formats/s/smarteer-sss-sewing.md)
 - SST: see [AVHRR SST image](formats/a/avhrr-sst-image.md)
 - SS_SIF: see [ArtMaster88](formats/a/artmaster88.md)
@@ -10270,6 +10272,7 @@
 - SuperCAD Bildebene: see [SuperCAD drawing](formats/s/supercad-drawing.md)
 - SuperCAD Symboldatei: see [SuperCAD drawing](formats/s/supercad-drawing.md)
 - SuperCAD Zeichnung: see [SuperCAD drawing](formats/s/supercad-drawing.md)
+- Superstar PDG: see [Chaoxing PDG page](formats/c/chaoxing-pdg.md)
 - Surface Tension video: see [VID video (Soul Hunt)](formats/s/soul-hunt-vid.md)
 - SvPic: see [LdPic](formats/l/ldpic.md)
 - Swedish KF85: see [KF85](formats/s/swedish-kf85.md)
