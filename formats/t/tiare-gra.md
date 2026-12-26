@@ -40,6 +40,8 @@ None recorded. A bit in the header says whether the file has a palette.
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
+[Just/Tiara graphic loader](https://www.vector.co.jp/soft/dos/art/se051823.html), a closed program for the PC-98 of 1997, shows GRA files and turns them into Pi. Its page says that some GRA files are not pictures or have another form.
+
 ## Documentation
 
 - [GARbro: `ImageGRA.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/Legacy/Tiare/ImageGRA.cs)
@@ -81,3 +83,4 @@ Without a palette GARbro uses fixed colours. The colours 0 to 7 are black, blue,
 
 - Date: <https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/Legacy/Tiare/ImageGRA.cs>
 - [GARbro: `ImageGRA.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/Legacy/Tiare/ImageGRA.cs)
+- [Just/Tiara graphic loader at Vector](https://www.vector.co.jp/soft/dos/art/se051823.html)

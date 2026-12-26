@@ -56,12 +56,13 @@ No written description of the layout was found.
 
 ## Original software
 
-Not looked for beyond a search by title. RECOIL's list names the program only.
+- [PC-98 Software and Games Compilation](https://archive.org/details/pc-98_compilation), at the Internet Archive, names a file `Zs Staff Kid98.rar` in its list. It was not opened
 
 ## Related formats
 
 - [NEC PC-98 screen planes](../p/pc-98-plane-files.md): Z's Staff Kid also wrote each colour plane to a file of its own, with the endings `.B1`, `.R1`, `.G1` and `.E1`.
 - Two more kinds of unpacked pictures of the same computers have no page of their own, because only outlines are known. `.BLK` files, screen saves of Alice Soft's games among other things, are copies of the screen memory: 640 x 400 pixels, 4 bits each. `.FRM` files, from the paint program Esquisse among others, have the same size and take their colours from a `.PAL` file next to them. The order of the planes is not given for either.
+- [Z's STAFF ST4](../z/z-s-staff-st4.md): another picture format of the Z's STAFF programs
 
 ## Technical specification
 

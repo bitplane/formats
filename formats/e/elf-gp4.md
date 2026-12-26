@@ -45,6 +45,8 @@ There is no signature. All four numbers at the start are big-endian: place acros
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
+[ELFGLD](https://www.vector.co.jp/soft/dos/art/se021654.html), a closed program for the PC-98 of 1995, is one more.
+
 ## Documentation
 
 - [lime-juice, `gp4-ada.md`](https://github.com/FuzionCD/lime-juice/blob/1b862f087e3b9b985f17af3ee744aca2607c72be/doc/gp4-ada.md): a full description of both files, copied from the SuperSakura project

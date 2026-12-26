@@ -44,6 +44,8 @@ From [ZSoft's manual](https://www.martinreddy.net/gfx/2d/PCX.txt) of 1988, with 
 
 The Apogee game Secret Agent keeps its full-screen pictures (320x200, 16 colours) as PCX files with the endings `.apo`, `.crd`, `.end` and `.ttl`. Crystal Caves does the same with `.apg`, `.cdt`, `.end` and `.ttl`.
 
+Two colouring programs for children hide PCX pictures behind other endings. [Sunday School Colors 3.7](https://archive.org/details/SUNDAY_201709) (1993) uses `.pic`. The 4 pictures in it have 640 x 350 pixels in 16 colours. [Bert's Dinosaurs](https://archive.org/details/BertsDinosaurs) uses `.ibg` for a picture that starts at column 80 and has 560 x 480 pixels in 16 colours.
+
 ## What opens it
 
 | Program | What it does |

@@ -50,7 +50,7 @@ The file lists of FM Towns Free Software Collections 4, 6, 7, 8, 10 and 11 on ar
 
 ## Related formats
 
-None recorded yet.
+- [TownsPAINT picture](../t/townspaint-picture.md): the older program
 
 ## Technical specification
 

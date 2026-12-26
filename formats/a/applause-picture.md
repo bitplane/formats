@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["applausePicture"]
 opened_by: "nothing found"
 status: researched
-needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
+needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # Applause Picture
@@ -46,11 +46,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Applause](https://winworldpc.com/product/applause) at WinWorld
 
 ## Related formats
 
-None recorded yet.
+- [Applause chart](applause-chart.md): the charts of the same program
 
 ## Technical specification
 

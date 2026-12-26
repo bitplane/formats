@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "specification", "samples", "software that opens it"]
+needs: ["date", "specification", "software that opens it"]
 ---
 
 # Neato MediaFACE label
@@ -52,11 +52,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [MediaFACE 1.64](https://archive.org/details/mediafacev164pc_v102mac), the CD at the Internet Archive, has templates (`.ntt`) in its folder `TEMPLATE`
 
 ## Original software
 
-- [MediaFACE 1.64 for Windows and 1.02 for the Macintosh](https://archive.org/details/mediafacev164pc_v102mac), the CD of 1998 at the Internet Archive. It was not opened for this page.
+- [MediaFACE 1.64 for Windows and 1.02 for the Macintosh](https://archive.org/details/mediafacev164pc_v102mac), the CD of 1998 at the Internet Archive. Its readme says that the program was called CDFACE before.
 
 ## Related formats
 
@@ -68,7 +68,7 @@ No layout was found. The manual says that a picture is either stored whole in th
 
 ## Open questions and notes
 
-None recorded yet.
+- Two more endings are named in lists only: `.mft` for a template of a project and `.mfo` for a file saved by MediaFACE Online. No such file was found on the CD.
 
 ## Sources
 
@@ -76,3 +76,4 @@ None recorded yet.
 - [*MediaFACE II*](https://archive.org/details/manualzilla-id-6039922), the manual
 - [TrID's list for M](https://mark0.net/soft-trid-deflist-m.html)
 - [for N](https://mark0.net/soft-trid-deflist-n.html)
+- [MediaFACE 1.64](https://archive.org/details/mediafacev164pc_v102mac), its readme and list of files

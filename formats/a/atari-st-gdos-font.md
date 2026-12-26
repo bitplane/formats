@@ -54,11 +54,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [NeoPaint 2.1](https://archive.org/details/NEOPAINT_ZIP) (DOS, 1993), at the Internet Archive, has fonts with the ending `.gft`
 
 ## Original software
 
-None recorded yet.
+- [NeoPaint 2.1](https://archive.org/details/NEOPAINT_ZIP) for DOS uses this format for its own fonts (`.gft`)
 
 ## Related formats
 
@@ -88,7 +88,7 @@ All letters stand side by side in one picture, one bit per pixel. The leftmost p
 
 ## Open questions and notes
 
-None recorded yet.
+- The `.gft` fonts of NeoPaint fit this layout. In 8 fonts of version 2.1 the table of characters ends where the picture begins, and the picture ends at the end of the file.
 
 ## Sources
 
@@ -99,3 +99,4 @@ None recorded yet.
 - [Animator Pro, stfont.c](https://github.com/AnimatorPro/Animator-Pro-C/blob/b38e313891cebd43dfcab1bc72d05c587cfd4104/src/PJ/font/stfont.c)
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `GEM GDOS font`
 - [The Atari Compendium, appendix C](http://cd.textfiles.com/ataricompendium/BOOK/HTML/APPENDC.HTM)
+- [NeoPaint 2.1](https://archive.org/details/NEOPAINT_ZIP): 8 of its fonts were read

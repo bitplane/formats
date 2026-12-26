@@ -60,10 +60,12 @@ None from the maker. [libstaroffice](https://github.com/fosnola/libstaroffice) i
 
 - StarOffice 5.1 (1999); Windows; full program
 - StarOffice 5.1 (1999) and the StarOffice 8 trial on archive.org
+- [StarDraw](https://winworldpc.com/product/stardraw) at WinWorld, the older program that was sold on its own
 
 ## Related formats
 
 - [SXD](../s/sxd.md): the format that replaced it
+- [StarDraw 1 drawing](stardraw-1-drawing.md): the older format
 
 ## Technical specification
 
