@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["zbr"]
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["original software", "reverse engineering"]
+needs: ["reverse engineering"]
 ---
 
 # ZBR (Zoner Zebra)
@@ -49,6 +49,8 @@ No open reader for the full picture was found.
 
 | Program | What it does |
 |---|---|
+| Zebra for Windows, Zoner (closed) | the original program |
+| Zoner Callisto, Zoner (closed) | the program that came after it, for Windows 95; the [maker's page](https://web.archive.org/web/19970606134822/http://www.zoner.com/us/callisto.htm) of 1997 lists ZBR among the files it supports |
 | deark | preview only |
 | XnView | preview only |
 
@@ -63,10 +65,18 @@ This comes from the tool's own source, documentation or format list. No files ha
 - <https://web.archive.org/web/20140123043732/http://www.fileformat.info/format/zbr/sample/index.htm> (archived copy)
 - [libzmf](https://wiki.documentfoundation.org/DLP/Libraries/libzmf): src/test/data/zebra.zbr
 - [dexvert samples: zbr](https://sembiance.com/fileFormatSamples/image/zbr/)
+- Zoner's [download page](https://web.archive.org/web/19970606134930/http://www.zoner.com/us/download.htm) of June 1997 offered 19 pictures in this form, `nove_zbr.arj` (150 kB). The web archive has the page but not the file
 
 ## Original software
 
-Zebra for Windows, for Windows 3.1. No copy was found on archive.org.
+Zebra for Windows, for Windows 3.1x. No copy of it was found. Its successor Zoner Callisto lists ZBR among the files it supports:
+
+- Zoner Callisto on the cover disc of the Czech [PC World, November 1997](https://archive.org/details/czpcw199711cd), in the folder `SOFTWARE/PROGRAMY/ZONER/CALLISTO`, files of August 1997
+- Zoner Callisto, trial version, on the cover disc of the Czech [Chip, September 1998](https://archive.org/details/czchip199809cd), in the folder `TEMA/ZONER/CALLISTO`
+- [Zoner Callisto 2.01](https://archive.org/details/computer200023cd), full version, on the cover disc of the Czech magazine Computer, 2000
+- [Zoner Callisto 3](https://archive.org/details/jnp200517cd), on the cover disc of the Czech magazine Jak na počítač, 2005
+
+None of them was opened for this page. The program Zebra for DOS ([1.0](https://archive.org/details/zebra-dos-1_0), 1994, and [1.1](https://archive.org/details/zebra-dos), 1995) is a different one, for bitmaps.
 
 ## Related formats
 
@@ -96,3 +106,4 @@ None recorded yet.
 - <https://github.com/Hawkynt/PNGCrushCS/tree/95988469ad164b7bfe605b84417f8775986d2513/Hawkynt.FileFormats.Images/Formats/ZonerBrush>
 - <https://web.archive.org/web/19970606135058/http://www.zoner.com:80/us/zbr_ff.htm>
 - <https://web.archive.org/web/19970606135424/http://www.zoner.com:80/us/Zebrawin.htm>
+- [Zoner: Callisto](https://web.archive.org/web/19970606134822/http://www.zoner.com/us/callisto.htm) and [downloads](https://web.archive.org/web/19970606134930/http://www.zoner.com/us/download.htm), archived copies of June 1997

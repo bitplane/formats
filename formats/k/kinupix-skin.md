@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["thb"]
 mime_types: []
 platforms: ["Windows"]
-developers: ["David Cox"]
-first_released: "?2002"
-date_basis: "unsourced estimate"
+developers: ["COMIRAM Innovation", "David Cox"]
+first_released: "<=2001"
+date_basis: "sourced limit: the date of a program file on a cover CD"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -22,7 +22,7 @@ needs: ["date", "samples", "documentation"]
 
 # KinuPix Skin
 
-A picture used as a "skin" by KinuPix, a slide show and presentation program for Windows by David Cox. XnView and PNGCrushCS treat it as an ordinary [BMP](../b/bmp.md) with another extension.
+A small picture from KinuPix, a slide show program for Windows. A [list of file extensions](https://archive.org/details/CompleteListOfAllFileExtensionsAndInformation) calls `.thb` "KinuPix Preview THumBnail", by COMIRAM Innovation, so it is most likely the preview of a skin. XnView calls it "KinuPix Skin". TrID names David Cox as the author of the program. XnView and PNGCrushCS treat it as an ordinary [BMP](../b/bmp.md) with another extension.
 
 ## How to recognise it
 
@@ -57,7 +57,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Cover CD of PC World Italia 131](https://archive.org/details/PC_World_Italia_131_Gennaio_2002_January_2002), January 2002: KinuPix Web Edition 1.02 in Italian, for Windows, as `inprova/Kinupix/kwe102it.exe` (3.7 MB, 23 November 2001). Whether it is the full program is not said
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -70,11 +72,12 @@ See [BMP](../b/bmp.md). That it is a plain BMP rests on PNGCrushCS, which took i
 
 ## Open questions and notes
 
-- The program's site was kinupix.com, according to TrID. It was not looked up.
+- The program's site was kinupix.com, according to TrID. It refuses automated readers, so it was not opened for this page.
 
 ## Sources
 
-- Date: no source
+- Date: the [cover CD](https://archive.org/details/PC_World_Italia_131_Gennaio_2002_January_2002)
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Bmp`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Bmp)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 235
 - [TrID definitions](https://mark0.net/soft-trid-deflist.html)
+- [A list of file extensions](https://archive.org/details/CompleteListOfAllFileExtensionsAndInformation)

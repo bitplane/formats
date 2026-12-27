@@ -5,7 +5,7 @@ also_known_as: ["AFF", "BART"]
 kinds: ["3D model or scene"]
 extensions: ["aff"]
 mime_types: []
-platforms: []
+platforms: ["any"]
 developers: ["Jonas Lext", "Ulf Assarsson", "Tomas Möller"]
 first_released: "2000"
 date_basis: "sourced: the draft is dated 15 May 2000"
@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "open tool"
 status: researched
-needs: ["samples", "original software", "platform"]
+needs: []
 ---
 
 # Animated File Format (BART AFF)
@@ -34,19 +34,25 @@ None recorded.
 
 ## What opens it
 
-No other program that opens these files was found.
+| Program | What it does |
+|---|---|
+| The parser of the BART authors, in C, in the [package with the scenes](https://www.cse.chalmers.se/~uffe/BART/BART_scenes_src.tar.gz) | reads the files; the package also has code for the animation |
+| [BART-Animations](https://github.com/libingzeng/BART-Animations), 2018 | a later reader in C++ |
+
+Neither of them was run for this page.
 
 ## Documentation
 
 - [Lext, Assarsson and Möller: The Animated File Format, draft](http://www.cse.chalmers.se/~uffe/BART/aff.html)
+- [BART: A Benchmark for Animated Ray Tracing](https://www.cse.chalmers.se/~uffe/BART/bart_tr_lores.pdf), technical report 00-14: the scenes and how to measure with them
 
 ## Samples
 
-None recorded yet.
+- [BART home page](https://www.cse.chalmers.se/~uffe/BART): three moving scenes, Kitchen, Robots and Museum, which the authors put into the public domain. They are in one [package with the source](https://www.cse.chalmers.se/~uffe/BART/BART_scenes_src.tar.gz) (24 MB, May 2000). Two corrected files, `animart7.aff.gz` and `animart8.aff.gz`, stand beside it
 
 ## Original software
 
-None recorded yet.
+There is no original program. The authors made the three scenes of the benchmark and gave a reader away; every tester was to use his own ray tracer.
 
 ## Related formats
 
@@ -90,3 +96,4 @@ The page calls itself a first draft; the mesh command came in on 26 June 2000.
 ## Sources
 
 - [Lext, Assarsson and Möller: The Animated File Format, draft](http://www.cse.chalmers.se/~uffe/BART/aff.html)
+- [BART home page](https://www.cse.chalmers.se/~uffe/BART)

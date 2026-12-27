@@ -61,7 +61,7 @@ None recorded yet.
 
 - [Stitch R-XP: shop page](https://www.ilsoft.co.uk/stitch-r-xp) (not checked: the site's certificate has run out). A [copy of 2021](http://web.archive.org/web/20210926070636/http://www.ilsoft.co.uk/stitch-r-xp) sells it as a download, for Windows 98 to 10
 - [Demo of Stitch R-XP](http://web.archive.org/web/20130729054141/http://www.stitchrxp.co.uk/downloads/demosetup.zip) (2.9 MB, copy of 2013), in the web archive. Its [page](http://web.archive.org/web/20070701023122/http://www.stitchrxp.co.uk:80/downloads/index.htm) says that saving and printing are switched off
-- Demos of two older programs by ILSoft, [Stitch 2000](http://web.archive.org/web/20010419104138/http://www.ilsoft.co.uk:80/demos/st2kdemo.exe) (2.7 MB) and [X Stitch Designer Premium Plus](http://web.archive.org/web/20010418220202/http://www.ilsoft.co.uk:80/demos/ppsetup.exe) (2.8 MB). On a [page of 2000](http://web.archive.org/web/20000307214336/http://www.ilsoft.co.uk:80/craft/demos.html) they are for Windows 95 and 98, and can't save, export or print. Which endings they have isn't told
+- Demos of two older programs by ILSoft, [Stitch 2000](http://web.archive.org/web/20010419104138/http://www.ilsoft.co.uk:80/demos/st2kdemo.exe) (2.7 MB) and [X Stitch Designer Premium Plus](http://web.archive.org/web/20010418220202/http://www.ilsoft.co.uk:80/demos/ppsetup.exe) (2.9 MB). On a [page of 2000](http://web.archive.org/web/20000307214336/http://www.ilsoft.co.uk:80/craft/demos.html) they are for Windows 95 and 98, and can't save, export or print. Which endings they have isn't told
 
 None of them was run for this page.
 

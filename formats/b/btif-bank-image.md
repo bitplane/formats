@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["specification", "samples", "original software"]
 ---
@@ -50,7 +50,7 @@ None found yet.
 
 ## Original software
 
-None found yet.
+No copy of the plug-in or the viewers was found.
 
 ## Related formats
 

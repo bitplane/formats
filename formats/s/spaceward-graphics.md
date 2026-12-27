@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["satoriPaint"]
 opened_by: "closed program only"
 status: researched
-needs: ["versions", "specification", "original software", "reverse engineering"]
+needs: ["versions", "specification", "reverse engineering"]
 ---
 
 # Spaceward Graphics
@@ -39,8 +39,10 @@ From TrID.
 | Extension | What it holds |
 |---|---|
 | `.r`, `.g`, `.b`, `.a` | a picture: red, green, blue and, if there is one, alpha, says the manual of Image Alchemy. It can have 1 bit for black and white, 8-bit greys, 8 bits with a palette, or 24-bit colour, packed or not |
-| `.cvs` | a Satori canvas; the wiki takes it for a drawing |
-| `.rir` | a picture stored at several sizes, going by its signature |
+| `.cvs` | a Satori canvas, the program's normal kind of file. It does not depend on a resolution and can be turned into a picture of any size, with 1 to 32 bits per pixel. The pictures used in it are not inside, only the places where they are |
+| `.rir` | a picture stored at several sizes, for very large files (over 100 MB). Each copy is divided into areas, and each area is packed without loss in the way that suits it best |
+
+The last two rows are from the magazine XtremPC, see below.
 
 ## What opens it
 
@@ -63,6 +65,9 @@ Not all of these have been checked against the table above.
 
 - [Image Alchemy user's manual, version 1.11](https://archive.org/details/manualzilla-id-5894277), Handmade Software, 1998, page 220: the kinds of `.r` file, without the layout
 - [Spaceward Graphics](https://anjackson.net/codex/formats/spaceward/index.html) in the Codex, a private web page on file formats: many links on the firm and on Satori Paint
+- [XtremPC 10](https://archive.org/details/xpc-10), 2000, in Romanian: an article on Satori PhotoXL 2.5 that explains `.cvs` and `.rir`
+- [Maximum PC, November 1998](https://archive.org/details/maximum-pc-1998-12): a review of Satori PhotoXL, which cost $150
+- [DV, September 1998](https://archive.org/details/dv-digital-video-1998-09): a review of Satori FilmFX64 2.1 for Windows NT
 
 ## Samples
 
@@ -70,9 +75,13 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
+- [Win Magazine 30](https://archive.org/details/win-mag-30), cover CD, May 2001: Satori PhotoXL 2.29 for Windows as `Software/satorip.zip` (6.1 MB)
+- [Chip 11/2002](https://archive.org/details/czchip200211cd), a Czech cover CD: its description also lists Satori PhotoXL 2.29
 - Satori; Windows. The Codex page gives [this forum thread](http://www.win3x.org/win3board/viewtopic.php?t=27398&view=min) as the place of a disk image (not checked: the site refuses automated readers)
 - [Review of Satori WebFX 2000, version 3.02](https://www.irt.org/software/sw020/): shows what the program was like
 - An archive.org item with a similar name is a tile game
+
+None of the programs was opened for this page.
 
 ## Related formats
 
@@ -103,3 +112,5 @@ For ".R" format, [Image Alchemy](https://fileformats.archiveteam.org/wiki/Image_
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html)
 - [Image Alchemy user's manual, version 1.11](https://archive.org/details/manualzilla-id-5894277), Handmade Software, 1998
 - [Codex: Spaceward Graphics](https://anjackson.net/codex/formats/spaceward/index.html)
+- [XtremPC 10](https://archive.org/details/xpc-10), 2000
+- [Win Magazine 30: list of files](https://archive.org/details/win-mag-30)

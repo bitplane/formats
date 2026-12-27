@@ -7,8 +7,8 @@ extensions: ["fsp"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Wondershare"]
-first_released: "<=2009"
-date_basis: "sourced limit: the date of TrID's definition"
+first_released: "<=2006"
+date_basis: "sourced limit: the maker's site offered the program in August 2006"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # Flash Slideshow Builder project
@@ -45,6 +45,7 @@ The program was not run for this page.
 No description was found.
 
 - [TrID's definition](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/f/fsp.trid.xml), made from 7 files
+- [Wondershare's page about the program](https://web.archive.org/web/20060820104416/http://www.wondershare.com/photo.html), 2006: it writes Flash films (SWF)
 
 ## Samples
 
@@ -52,7 +53,12 @@ None recorded yet.
 
 ## Original software
 
-None found. The [Amara Flash Slideshow Builder](https://archive.org/details/tucows_366226_Amara_Flash_Slideshow_Builder) (2004) at the Internet Archive has nearly the same name but is by another maker.
+- [fssb_trial.exe](https://web.archive.org/web/20061217224534/http://www.wondershare.com/download/fssb_trial.exe) (16.6 MB): trial version from Wondershare's site, copy of December 2006 in the web archive. The [page about it](https://web.archive.org/web/20060820104416/http://www.wondershare.com/photo.html) is there too
+- [CHIP DVD Romania, September 2006](https://archive.org/details/CDVD0906): an older trial, `Software/Shareware/Multimedia/fssb/fssb_trial.exe` (11.6 MB, 8 August 2006)
+
+Neither was opened for this page. What the trial leaves out is not known.
+
+The [Amara Flash Slideshow Builder](https://archive.org/details/tucows_366226_Amara_Flash_Slideshow_Builder) (2004) at the Internet Archive has nearly the same name but is by another maker.
 
 ## Related formats
 
@@ -68,4 +74,5 @@ Only the start is known. All the files that TrID's definition was made from have
 
 ## Sources
 
-- The date: [TrID's definition](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/f/fsp.trid.xml)
+- The date: [Wondershare's page](https://web.archive.org/web/20060820104416/http://www.wondershare.com/photo.html)
+- [TrID's definition](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/f/fsp.trid.xml)

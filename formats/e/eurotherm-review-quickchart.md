@@ -46,6 +46,7 @@ Neither program was run for this page. The maker stopped both sale and service o
 No description of the bytes was found.
 
 - [Review QuickChart](https://www.eurotherm.com/en/?p=19069), the maker's page: the chart "will be created in an encrypted (urq) format", so that the notes are kept safe together with the measured values
+- [Manual of a Eurotherm recorder, HA029324, issue 5](https://archive.org/details/manualzilla-id-6892909), October 2010: the recorder keeps its history in `.uhh` files "for use in Review or Quickchart applications". It does not name `.urq`
 
 ## Samples
 
@@ -72,3 +73,4 @@ The bytes aren't described anywhere that was found.
 
 - Date: no source
 - [Review QuickChart](https://www.eurotherm.com/en/?p=19069)
+- [Manual of a Eurotherm recorder, HA029324](https://archive.org/details/manualzilla-id-6892909), 2010

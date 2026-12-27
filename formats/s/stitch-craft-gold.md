@@ -54,8 +54,8 @@ None recorded on their own. The demo below comes with some projects.
 
 The maker's site is gone, but the web archive has both programs:
 
-- [Demo of Stitch Crafts Gold 5.01](http://web.archive.org/web/20000901060441/http://www.compucrafts.com:80/SCWDEMO.EXE) (1 MB). It [can't save or export](http://web.archive.org/web/20000302022442/http://www.antibe.com/stitchery/demo5.html), and prints only the projects that come with it. It needs Windows 3.1 or later
-- [Stitch Crafts Viewer 1.1](http://web.archive.org/web/20000901060512/http://www.compucrafts.com:80/scvsetup.exe) (456 kB), a [free program](http://web.archive.org/web/20000229193246/http://www.compucrafts.com/CCSCV.html) that shows and prints charts. It also takes in files of Stitch Grapher and of Stitch Crafts for the Mac
+- [Demo of Stitch Crafts Gold 5.01](http://web.archive.org/web/20000901060441/http://www.compucrafts.com:80/SCWDEMO.EXE) (1.1 MB). It [can't save or export](http://web.archive.org/web/20000302022442/http://www.antibe.com/stitchery/demo5.html), and prints only the projects that come with it. It needs Windows 3.1 or later
+- [Stitch Crafts Viewer 1.1](http://web.archive.org/web/20000901060512/http://www.compucrafts.com:80/scvsetup.exe) (462 kB), a [free program](http://web.archive.org/web/20000229193246/http://www.compucrafts.com/CCSCV.html) that shows and prints charts. It also takes in files of Stitch Grapher and of Stitch Crafts for the Mac
 
 None of them was run for this page.
 

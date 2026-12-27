@@ -1,7 +1,7 @@
 ---
 id: bef
 name: "BEF"
-also_known_as: ["BEF", "Unified Color BEF"]
+also_known_as: ["Unified Color BEF"]
 kinds: ["raster"]
 extensions: ["bef"]
 mime_types: []
@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["versions", "specification", "samples", "original software", "reverse engineering"]
 ---
@@ -24,7 +24,7 @@ needs: ["versions", "specification", "samples", "original software", "reverse en
 
 BEF is a proprietary raster graphics format developed by a company called Unified Color Technologies. It supports high dynamic range images. Except for some brochures, there is very little public information available about it.
 
-It was the own format of the company's program HDR PhotoStudio and packs with loss.
+It was the own format of the company's programs HDR PhotoStudio, HDR Expose and 32 Float. It packs with loss or, if wanted, without. The programs keep the list of changes to the picture in its metadata.
 
 ## How to recognise it
 
@@ -36,11 +36,18 @@ None recorded. The company's sheet names two kinds: 96 bits per pixel with decim
 
 ## What opens it
 
-No open reader for the full picture was found.
+| Program | What it does |
+|---|---|
+| HDR PhotoStudio 2 and HDR Expose 1 to 3, Unified Color (closed) | read and write it |
+| the maker's plug-in for Adobe Photoshop (closed) | reads and writes it in Photoshop; it comes with HDR Expose and 32 Float |
+
+No open reader was found.
 
 ## Documentation
 
 - [BEF Format](https://web.archive.org/web/2013/http://www.unifiedcolor.com/download/Unified_Color_BEF_format.pdf), the company's information sheet, archived copy; it does not describe the layout
+- [HDR PhotoStudio 2 user manual](https://archive.org/details/manualzilla-id-5675534), Unified Color, 2010: BEF as the program's own format, and the settings for quality
+- [HDR Expose user manual](https://archive.org/details/manualzilla-id-5851645), Unified Color, 2010: the same for the next program
 
 ### More links
 
@@ -53,7 +60,9 @@ None recorded yet.
 
 ## Original software
 
-- HDR PhotoStudio (Windows and macOS) by Unified Color; it stopped in 2010. A plug-in for Adobe Photoshop that reads and writes BEF came with it. Where to find it was not found.
+- HDR PhotoStudio (Windows and macOS) by Unified Color; it stopped in 2010, and the last version was 2.15.42. No copy was found
+- HDR Expose, its successor. The maker's [download page for version 3](https://web.archive.org/web/20130810174623/http://www.unifiedcolor.com/download-hdr-expose-3), archived in August 2013, offered a trial of 30 days for Windows Vista to 8 and Mac OS 10.5 to 10.8. It asks for a name and an email address before the download, so no file was found in the archive
+- [Comparison of the maker's programs](https://web.archive.org/web/20130817080746/http://www.unifiedcolor.com/compare-product-features), archived in August 2013: which of them open BEF and which bring the plug-in for Photoshop
 
 ## Related formats
 
@@ -73,3 +82,6 @@ Not written yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/BEF), CC0
 - <https://en.wikipedia.org/wiki/HDR_PhotoStudio>
 - [BEF Format](https://web.archive.org/web/2013/http://www.unifiedcolor.com/download/Unified_Color_BEF_format.pdf), information sheet, archived copy
+- [HDR PhotoStudio 2 user manual](https://archive.org/details/manualzilla-id-5675534)
+- [HDR Expose user manual](https://archive.org/details/manualzilla-id-5851645)
+- [Comparison of the maker's programs](https://web.archive.org/web/20130817080746/http://www.unifiedcolor.com/compare-product-features)

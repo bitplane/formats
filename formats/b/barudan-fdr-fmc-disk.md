@@ -56,7 +56,7 @@ None recorded yet.
 
 ## Original software
 
-- [TES Viewer 3](http://web.archive.org/web/20060822011817/http://www.barudan.com:80/accessories/Software/TES/Viewer/TESViewer.exe), `TESViewer.exe`, 12 MB, saved from Barudan's site in 2006. Barudan put its name on it; the program is by Compucon. Its manual names Windows 2000 and XP. The floppies need a real floppy drive
+- [TES Viewer 3](http://web.archive.org/web/20060822011817/http://www.barudan.com:80/accessories/Software/TES/Viewer/TESViewer.exe), `TESViewer.exe`, 12.9 MB, saved from Barudan's site in 2006. Barudan put its name on it; the program is by Compucon. Its manual names Windows 2000 and XP. The floppies need a real floppy drive
 
 It was not downloaded for this page. The bigger TES programs were sold.
 

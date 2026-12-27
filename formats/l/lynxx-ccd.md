@@ -6,7 +6,7 @@ kinds: ["raster", "scientific or geospatial"]
 extensions: ["ccd"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["SpectraSource Instruments"]
 first_released: "<=1996"
 date_basis: "sourced limit: the date of the oldest description"
 registry_ids:
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["date", "samples", "documentation", "specification", "original software"]
+needs: ["date", "samples", "documentation", "specification", "original software", "platform"]
 ---
 
 # Lynxx CCD image
 
-Pictures from the Lynxx, a small CCD camera for telescopes. Two pixels of 12 bits share three bytes.
+Pictures from the Lynxx, a small CCD camera for telescopes by SpectraSource Instruments of California. The camera was connected to a card in an IBM PC. Two pixels of 12 bits share three bytes.
 
 ## How to recognise it
 
@@ -39,6 +39,7 @@ No program that reads these files was found.
 ## Documentation
 
 - [Data formats of small CCD cameras](https://hea-www.harvard.edu/~swolk/thesis/node65.html): a page of the thesis of S. J. Wolk, 1996, with the packing
+- [Investigation of a CCD camera for measurements of optical atmospheric turbulence](https://archive.org/details/DTIC_ADA252972), a thesis of the Naval Postgraduate School, March 1992: about the camera Lynxx PC Plus and its card, not the file
 
 ## Samples
 
@@ -46,7 +47,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy was found. The camera came with programs for amateur astronomers, says the [thesis of 1992](https://archive.org/details/DTIC_ADA252972). It names two books by the maker that would help: "Lynxx/Lynxx Plus CCD Digital Imaging System User's Manual" (1990) and "PC-Lynxx Runtime Library Manual" (1991).
 
 ## Related formats
 
@@ -66,10 +67,11 @@ So the first pixel is `(byte 2 >> 4) × 256 + byte 1`, and the second is `(byte 
 
 ## Open questions and notes
 
-- The thesis does not say how large a picture is, whether the file has a header, or which row comes first.
+- The thesis of 1996 does not say how large a picture is, whether the file has a header, or which row comes first. The sensor of the Lynxx PC Plus had 192 x 165 pixels ([thesis of 1992](https://archive.org/details/DTIC_ADA252972)). A full picture of that size would have 47,520 bytes without a header.
 - The thesis says "first nibble" and "second nibble" of byte 2. The table above takes the first one as the high half.
-- One search found no other description and no program that reads these files.
+- No other description and no program that reads these files was found.
 
 ## Sources
 
 - [Data formats of small CCD cameras](https://hea-www.harvard.edu/~swolk/thesis/node65.html)
+- [Investigation of a CCD camera for measurements of optical atmospheric turbulence](https://archive.org/details/DTIC_ADA252972), 1992

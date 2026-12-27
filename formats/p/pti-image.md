@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["specification", "samples", "original software"]
 ---
@@ -43,7 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [IANA: image/prs.pti](https://www.iana.org/assignments/media-types/image/prs.pti)
-- A specification in German was at `http://server.hvzgymn.wn.schule-bw.de/pti/`; it was not found again
+- A specification in German was at `http://server.hvzgymn.wn.schule-bw.de/pti/`; the web archive has no copy of it
 
 ## Samples
 
@@ -51,7 +51,7 @@ None found yet.
 
 ## Original software
 
-None found yet.
+No copy of the plug-in was found.
 
 ## Related formats
 

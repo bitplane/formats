@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+Not known.
 
 ## Related formats
 
@@ -63,10 +63,12 @@ Not written yet.
 
 ## Open questions and notes
 
-PNGCrushCS has a reader with this name. No source was found for the header it expects, so it is not counted as a reader here.
+- PNGCrushCS has a reader with this name. No source was found for the header it expects, so it is not counted as a reader here.
+- HF-Lab by John P. Beale, a DOS program for height fields, has a name that fits. An [article about it](https://archive.org/details/Pcmania58) (PCmanía 58, in Spanish) only shows how it saves TGA files, so there is no proof.
 
 ## Sources
 
 - Date: no source
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 181
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/HfImage`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/HfImage)
+- [PCmanía 58](https://archive.org/details/Pcmania58): article about HF-Lab

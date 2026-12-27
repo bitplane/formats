@@ -7,8 +7,8 @@ extensions: ["zfs"]
 mime_types: []
 platforms: []
 developers: ["Zoller + Fröhlich"]
-first_released: "<=2019"
-date_basis: "sourced limit: the documentation of FME 2019.1 describes a reader, [Safe Software](https://docs.safe.com/fme/2019.1/html/FME_Desktop_Documentation/FME_ReadersWriters/zfs/zfs.htm)"
+first_released: "<=2012"
+date_basis: "sourced limit: a table of laser scanners lists it for the Z+F Imager 5010, [AUTOCAD Magazin 3/2012](https://archive.org/details/manualzilla-id-6806935)"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "original software", "specification"]
+needs: ["samples", "original software", "specification", "date", "platform"]
 ---
 
 # Zoller + Fröhlich scan (ZFS)
@@ -47,6 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Safe Software: Z+F LaserControl ZFS reader](https://docs.safe.com/fme/2019.1/html/FME_Desktop_Documentation/FME_ReadersWriters/zfs/zfs.htm)
 - [Leica Geosystems: import into Cyclone 3DR](https://rcdocs.leica-geosystems.com/cyclone-3dr/2026.1/ImportC)
+- [Z+F Laser Control: filtering and exporting your data](https://gmv.cast.uark.edu/scanning/zf-laser-control-filtering-and-exporting-your-data-2/), University of Arkansas: a guide. The menu entry "Batch Convert to ZFS" writes cleaned scans as new ZFS files
 
 ## Samples
 
@@ -54,7 +55,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Z+F LaserControl](https://www.zofre.de/en/laser-scanners/laserscanning-software/z-f-lasercontrolr), the maker's page: the current program, in the editions Office and Scout, sold on request. No copy of an old version was found
 
 ## Related formats
 
@@ -85,3 +86,6 @@ Files often have many points outside the range from property 100 to property 112
 
 - [Safe Software: Z+F LaserControl ZFS reader](https://docs.safe.com/fme/2019.1/html/FME_Desktop_Documentation/FME_ReadersWriters/zfs/zfs.htm)
 - [Leica Geosystems: import into Cyclone 3DR](https://rcdocs.leica-geosystems.com/cyclone-3dr/2026.1/ImportC)
+- Date: [AUTOCAD Magazin 3/2012](https://archive.org/details/manualzilla-id-6806935), in German
+- [Zoller + Fröhlich: Z+F LaserControl](https://www.zofre.de/en/laser-scanners/laserscanning-software/z-f-lasercontrolr)
+- [University of Arkansas: filtering and exporting](https://gmv.cast.uark.edu/scanning/zf-laser-control-filtering-and-exporting-your-data-2/)

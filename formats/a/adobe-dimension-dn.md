@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "original software", "specification"]
+needs: ["samples", "specification"]
 ---
 
 # Adobe Dimension document
@@ -49,6 +49,7 @@ None recorded.
 | Program | What it does |
 |---|---|
 | Adobe Dimension | the program itself |
+| Adobe Substance 3D Stager (closed) | opens Dimension files, according to [Adobe](https://community.adobe.com/t5/dimension/introducing-adobe-substance-3d-stager-and-dimension-update/m-p/12211369) |
 | Adobe XMP Toolkit (open source) | reads and writes only the metadata in `META-INF/metadata.xml` |
 | any ZIP program | takes the package apart |
 
@@ -68,7 +69,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Adobe Dimension CC 2018](https://archive.org/details/adobe-dimension-cc-2018) for macOS, 1.4 GB. The item calls it the official trial
+- Adobe still offers the program to subscribers. According to [Wikipedia](https://en.wikipedia.org/wiki/Adobe_Dimension), version 4.1.8 of March 2026 is the newest
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -100,3 +104,4 @@ Metadata in XMP can stand in `META-INF/metadata.xml`. Which components a Dimensi
 - [Adobe's XMP Toolkit, handler for UCF packages](https://github.com/adobe/XMP-Toolkit-SDK/blob/7093513bd3caaad29da01db0f275d88a39d6bcc2/XMPFiles/source/FileHandlers/UCF_Handler.cpp)
 - [Adobe's glossary for Creative Cloud Libraries](https://developer.adobe.com/creative-cloud-libraries/docs/integrate/references/glossary/)
 - [Just Solve: Adobe Dimension](http://fileformats.archiveteam.org/wiki/Adobe_Dimension)
+- [Adobe: Substance 3D Stager and Dimension update](https://community.adobe.com/t5/dimension/introducing-adobe-substance-3d-stager-and-dimension-update/m-p/12211369), June 2021

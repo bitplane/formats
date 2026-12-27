@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["samples", "original software", "reverse engineering"]
+needs: ["samples", "reverse engineering"]
 ---
 
 # Portable Bitmap Format
@@ -47,7 +47,7 @@ None recorded yet.
 
 ## Original software
 
-- It was a draft that led to PNG
+There is no program. The format was a draft that led to PNG.
 
 ## Related formats
 

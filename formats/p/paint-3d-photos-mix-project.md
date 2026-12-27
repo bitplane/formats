@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["versions", "specification", "samples", "original software", "reverse engineering"]
+needs: ["versions", "specification", "samples", "reverse engineering"]
 ---
 
 # Paint 3D / Photos MIX project
@@ -34,7 +34,7 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
+No open reader for the full picture was found. Paint 3D opens its own projects.
 
 ## Documentation
 
@@ -46,7 +46,10 @@ None recorded yet.
 
 ## Original software
 
-- Paint 3D, Photos; Windows
+- [The Paint 3D Archive](https://archive.org/details/paint-3-d_202504): every version of Paint 3D for Windows 10 and 11 that Microsoft had on its servers on 4 November 2024, says the page (913 MB)
+- [Microsoft Paint 3D builds](https://archive.org/details/microsoft-paint-3d-builds): another collection
+
+None of them was opened for this page.
 
 ## Related formats
 

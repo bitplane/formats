@@ -55,7 +55,7 @@ Two searches found no layout and no open reader.
 
 ## Samples
 
-- Charts from the maker's site, in the web archive (2016): [kgwk_001.sth](http://web.archive.org/web/20160827163307/http://iktsoft.net/download/7857/941/201/kgwk_001.sth), [leaf_key.sth](http://web.archive.org/web/20160827191332/http://iktsoft.net/download/7858/943/201/leaf_key.sth), [niredsampler.sth](http://web.archive.org/web/20160908234341/http://iktsoft.net/download/9346/1096/201/niredsampler.sth) and [angel.sth](http://web.archive.org/web/20160827183635/http://iktsoft.net/download/9348/1098/201/angel.sth), of 2 to 7 kB. No licence was looked for. No `.sthbw` or `.sthmb` was found
+- Charts from the maker's site, in the web archive (2016): [kgwk_001.sth](http://web.archive.org/web/20160827163307/http://iktsoft.net/download/7857/941/201/kgwk_001.sth), [leaf_key.sth](http://web.archive.org/web/20160827191332/http://iktsoft.net/download/7858/943/201/leaf_key.sth), [niredsampler.sth](http://web.archive.org/web/20160908234341/http://iktsoft.net/download/9346/1096/201/niredsampler.sth) and [angel.sth](http://web.archive.org/web/20160827183635/http://iktsoft.net/download/9348/1098/201/angel.sth), of 2 to 8 kB. No licence was looked for. No `.sthbw` or `.sthmb` was found
 
 ## Original software
 

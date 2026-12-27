@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["specification", "samples", "original software", "reverse engineering", "documentation"]
+needs: ["specification", "samples", "reverse engineering", "documentation"]
 ---
 
 # PXM (Pixelmator)
@@ -34,6 +34,10 @@ The two beginnings may be an older and a newer version; no source says.
 
 ## What opens it
 
+| Program | What it does |
+|---|---|
+| Pixelmator (Mac OS X) | the program itself |
+
 No open reader for the full picture was found.
 
 ## Documentation
@@ -46,8 +50,11 @@ None recorded yet.
 
 ## Original software
 
-- Pixelmator; macOS
+- [MAC Easy 06/2011](https://archive.org/details/me-2011-06), cover CD: Pixelmator 1.6.7 as `Shareware/Pixelmator.zip` (39 MB). The program ran for 30 days without a licence, says the maker's [page of 2010](https://web.archive.org/web/20101026073813/http://www.pixelmator.com/try)
+- [Pixelmator Classic: old versions](https://www.macupdate.com/app/mac/25879/pixelmator-classic/old-versions) on MacUpdate: 1.5.1 of February 2010 to 3.4.2 of December 2015
 - An archive.org item with this name is the iPhone app
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -71,3 +78,6 @@ Not known. Files that begin `PXMT_DOC` contain the names `HEADER` and `METADATA`
 - <https://github.com/yunruse/pxdlib>
 - <https://en.wikipedia.org/wiki/Pixelmator>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Pixelmator bitmap; Pixelmator graphic; Pixelmator Pro image)
+- [MAC Easy 06/2011: list of files](https://archive.org/details/me-2011-06)
+- [Pixelmator: Try](https://web.archive.org/web/20101026073813/http://www.pixelmator.com/try), 2010
+- [MacUpdate: Pixelmator Classic, old versions](https://www.macupdate.com/app/mac/25879/pixelmator-classic/old-versions)

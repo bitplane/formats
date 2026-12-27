@@ -61,7 +61,7 @@ The [maker's site](https://www.easygrapher.com/) is still there and has [demos](
 
 Older demos in the web archive:
 
-- [EasyGrapher 97](http://web.archive.org/web/20000901060544/http://www.easygrapher.com:80/Files/Eg97dem.exe) (1 MB) and [Professional II](http://web.archive.org/web/20000901060606/http://www.easygrapher.com:80/Files/Egp2dem.exe). In [December 1998](http://web.archive.org/web/19981201035128/http://www.easygrapher.com:80/download.htm) they were offered for Windows 3.1 and 95
+- [EasyGrapher 97](http://web.archive.org/web/20000901060544/http://www.easygrapher.com:80/Files/Eg97dem.exe) (2.4 MB) and [Professional II](http://web.archive.org/web/20000901060606/http://www.easygrapher.com:80/Files/Egp2dem.exe) (2.8 MB). In [December 1998](http://web.archive.org/web/19981201035128/http://www.easygrapher.com:80/download.htm) they were offered for Windows 3.1 and 95
 - [Professional 2000](http://web.archive.org/web/20011115102917/http://easygrapher.com:80/Files/EGP2KDem.exe) (6.4 MB)
 
 The [site in 2001](https://web.archive.org/web/20010202032300/http://easygrapher.com/) is kept as well. None of the programs was run for this page.

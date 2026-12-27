@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["compW"]
 opened_by: "closed program only"
 status: researched
-needs: ["date", "versions", "specification", "original software", "reverse engineering"]
+needs: ["date", "versions", "specification", "reverse engineering"]
 ---
 
 # WLM
@@ -53,10 +53,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - [dexvert samples: compW](https://sembiance.com/fileFormatSamples/image/compW/)
+- The maker's own examples in the web archive: [aguia.wlm](https://web.archive.org/web/20040111182551/http://www.paralelo.com.br/compw/aguia.wlm) (13 kB), [nave.wlm](https://web.archive.org/web/20040114072008/http://www.paralelo.com.br/compw/nave.wlm) (70 kB) and [tenis.wlm](https://web.archive.org/web/20040114081004/http://www.paralelo.com.br/compw/tenis.wlm) (18 kB)
 
 ## Original software
 
-None recorded yet.
+- [CompW10.exe](https://web.archive.org/web/20030404161002/http://www.paralelo.com.br/arquivos/CompW10.exe) (863 kB): the CompW package for Windows 95, from the maker's page of April 2003. The page says that CompW has a program that writes `.wlm` files, an applet in Java and an ActiveX control for web pages, and C++ source code for reading and writing the files
+- [wlmview.cab](https://web.archive.org/web/20031110135454/http://www.paralelo.com.br/compw/wlmview.cab) (8 kB): the ActiveX control for web pages, copy of November 2003
+- [CompW_OLE.doc](https://web.archive.org/web/20030727215121/http://www.paralelo.com.br/compw/CompW_OLE.doc) (37 kB): the maker's example of a Word file with a `.wlm` picture in it
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -68,7 +73,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- The CompW page of 2003 said that the package had C++ source code for reading and writing WLM files. No copy of the package was found.
+- The CompW page of 2003 said that the package had C++ source code for reading and writing WLM files. The package is under Original software. Whether the source code is in it was not checked.
 - The date comes from a copyright line in XnView's plug-in, "copyright 1998".
 
 ## Sources

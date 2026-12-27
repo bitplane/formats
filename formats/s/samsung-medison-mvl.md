@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "documentation", "original software", "platform", "software that opens it", "second reader", "MIME type"]
+needs: ["date", "samples", "documentation", "platform", "software that opens it", "second reader", "MIME type", "original software"]
 ---
 
 # Samsung Medison ultrasound volume
@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-The software of the ultrasound machines. The forum names the Samsung HM70A, RS85, SonoAce and Accuvix.
+The software of the ultrasound machines; no copy of it was found. The forum names the Samsung HM70A, RS85, SonoAce and Accuvix.
 
 ## Related formats
 

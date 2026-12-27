@@ -22,7 +22,7 @@ needs: ["date", "versions", "specification", "samples", "original software", "re
 
 # Artisan ART
 
-A picture that XnView lists as Artisan, with the extension `.art`. Which program made it was not found.
+A picture that XnView lists as Artisan, with the extension `.art`. Which program made it is not certain. The best candidate is Artisan by Media Logic, a paint program for Unix workstations.
 
 ## How to recognise it
 
@@ -42,7 +42,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found yet.
+No description of the format was found. About the program of Media Logic:
+
+- [Unix World, April 1991](https://archive.org/details/unix-world-volume-viii-number-4-april-1991): a review; the program also reads and writes SunView, TIFF and Targa pictures
+- [Sony NEWS brochure](https://archive.org/details/bitsavers_sonynewsNE_21663823), 1988: a short text on Artisan for the Sony NEWS
 
 ## Samples
 
@@ -50,7 +53,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+XnView only gives the name. These programs were called Artisan:
+
+- Artisan by Media Logic, for workstations of Sun, HP and Sony, and for NeXT. A review says that it saves "a couple of Artisan-specific formats", which fits. It doesn't give the file endings. A demo is in the folder `catalyst_software` of Sun's [SunCD Demo Disc 1.0](https://archive.org/details/sparcstation-1-suncd-demo-disc-1.0-1989), 1990
+- Artisan by Clares, for the Acorn Archimedes: [manual](https://archive.org/details/artisan-1.00-manual). It saves the computer's usual screens and sprites, so it is less likely
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -70,3 +78,5 @@ Not written yet.
 - Date: no source
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 47
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Art`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Art)
+- [Unix World, April 1991](https://archive.org/details/unix-world-volume-viii-number-4-april-1991)
+- [Sony NEWS brochure](https://archive.org/details/bitsavers_sonynewsNE_21663823)

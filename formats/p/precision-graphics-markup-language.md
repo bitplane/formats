@@ -6,7 +6,7 @@ kinds: ["vector"]
 extensions: ["pgml"]
 mime_types: []
 platforms: []
-developers: ["Adobe, IBM, Netscape, Sun Microsystems"]
+developers: ["Adobe", "IBM", "Netscape", "Sun Microsystems"]
 first_released: "1998"
 date_basis: "sourced; 1998-04-10"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["samples", "original software", "reverse engineering"]
+needs: ["samples", "reverse engineering"]
 ---
 
 # Precision Graphics Markup Language
@@ -45,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [W3C Note: Precision Graphics Markup Language](https://www.w3.org/TR/1998/NOTE-PGML-19980410), 10 April 1998
+- [IBM and Adobe: press release on the PGML viewer](https://www.coverpages.org/ibmAdobePGML.html), 16 November 1998, copy on the Cover Pages
 - [Wikipedia: Precision Graphics Markup Language](https://en.wikipedia.org/wiki/Precision_Graphics_Markup_Language)
 
 ## Samples
@@ -53,7 +54,9 @@ None recorded yet.
 
 ## Original software
 
-- PGML was published as a W3C Note
+PGML was only a proposal, published as a W3C Note.
+
+IBM and Adobe showed a viewer in November 1998, a part for web browsers written with XML and Java. It ran on Windows 95, JavaOS for Business and Windows CE 2.0, says the [press release](https://www.coverpages.org/ibmAdobePGML.html). No copy of it was found.
 
 ## Related formats
 
@@ -76,3 +79,4 @@ XML elements describe shapes, text and pictures, using the drawing rules of Post
 - <https://github.com/argouml-tigris-org/argouml/blob/master/src/argouml-app/src/org/argouml/persistence/PGMLStackParser.java>
 - <https://www.w3.org/TR/1998/NOTE-PGML-19980410>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Precision Graphics Markup Language)
+- [IBM and Adobe: press release](https://www.coverpages.org/ibmAdobePGML.html), 16 November 1998

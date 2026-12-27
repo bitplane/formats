@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "original software", "software that opens it"]
+needs: ["samples", "software that opens it"]
 ---
 
 # SEG P1
@@ -51,7 +51,7 @@ The paper prints a head and 20 records.
 
 ## Original software
 
-None recorded yet.
+There is no single program. The format is a standard for the exchange of positions between the firms that take part in a survey.
 
 ## Related formats
 

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["hpx"]
 mime_types: []
-platforms: []
+platforms: ["Windows", "macOS", "Linux"]
 developers: ["Human Monitoring"]
 first_released: "2010"
 date_basis: "sourced"
@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["versions", "specification", "samples", "original software", "reverse engineering"]
 ---
@@ -38,7 +38,7 @@ No open reader for the full picture was found.
 
 | Program | What it does |
 |---|---|
-| hipix software for PC and mobile (Human Monitoring) | original program: the vendor's archived site has download pages; the files themselves were not checked |
+| hipix for the PC, Human Monitoring (closed) | turns JPEG, TIFF, PCX and BMP files into HPX, and HPX into JPEG and BMP |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -56,7 +56,8 @@ None recorded yet.
 
 ## Original software
 
-The maker's site is gone. Its archived copy has download pages, but the files were not checked.
+- hipix for Windows XP, Vista and 7, by Human Monitoring. The [maker's page for it](https://web.archive.org/web/20130911024310/http://hipixpro.com/Products.asp?id=14), archived in September 2013, links `HPX_Setup_x86.exe` and `HPX_Setup_x64.exe`, but the web archive did not keep them. For Linux and the Mac it announces new versions. The older ones, such as `hipix-viewer_10.10.04-02_i386.deb` and `hipixviewer.dmg`, are not in the web archive either. No other copy was found
+- [Thread in the XnView forum](https://newsgroup.xnview.com/viewtopic.php?p=87545), October 2010: names the files of the Windows version of September 2010. The reader is in `HPXDecoderLibrary.dll`
 
 ## Related formats
 
@@ -64,7 +65,7 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+Not known. The maker's page says that the program hipix plus puts sounds, voices, links and text notes at chosen spots of a picture, and that they are saved inside the picture file.
 
 ## Open questions and notes
 
@@ -75,3 +76,5 @@ Not written yet.
 - Date: <http://fileformats.archiveteam.org/wiki/Hipix>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Hipix), CC0
 - <https://web.archive.org/web/20131014174846/http://www.hipixpro.com/>
+- [hipix for the PC](https://web.archive.org/web/20130911024310/http://hipixpro.com/Products.asp?id=14), archived copy
+- [Thread in the XnView forum](https://newsgroup.xnview.com/viewtopic.php?p=87545)

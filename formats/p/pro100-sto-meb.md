@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # PRO100 project and catalogue element
@@ -59,7 +59,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [PRO100 demo](https://www.ecru.pl/en/dnd2/cty/free-trials), the maker's page: the current version for Windows, free (2.5 GB). It cannot save, print or export, so it makes no samples. No older version was found
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -80,3 +82,4 @@ Not public. From the manual:
 ## Sources
 
 - [PRO100 user's manual (PDF)](http://download.pro100.eu/en/pro100_manual_en.pdf)
+- [Ecru: free trials](https://www.ecru.pl/en/dnd2/cty/free-trials)

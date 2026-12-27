@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "original software", "second reader"]
+needs: ["samples", "second reader"]
 ---
 
 # Standard Linear Format
@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+There is no single program. The format is a standard of the US military, and the agency's production systems wrote and read it.
 
 ## Related formats
 

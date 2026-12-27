@@ -53,7 +53,7 @@ None recorded yet.
 ## Original software
 
 - [X-Stitch: the maker's page](https://web.archive.org/web/19991127201228/http://pilgrimworks.com:80/xstitch.htm), as it was in 1999, at the Wayback Machine
-- [Demo of X-Stitch](http://web.archive.org/web/20020224162115/http://www.pilgrimworks.com:80/xsins.exe) (208 kB), in the web archive. Its [page](http://web.archive.org/web/20010119073600/http://www.pilgrimworks.com:80/xsdown.htm) of 1999 says that it has all functions but works for 30 days only
+- [Demo of X-Stitch](http://web.archive.org/web/20020224162115/http://www.pilgrimworks.com:80/xsins.exe) (215 kB), in the web archive. Its [page](http://web.archive.org/web/20010119073600/http://www.pilgrimworks.com:80/xsdown.htm) of 1999 says that it has all functions but works for 30 days only
 
 It was not run for this page.
 

@@ -51,7 +51,7 @@ None recorded yet.
 ## Original software
 
 - [Easy Cross at its maker in 2004](https://web.archive.org/web/20040101003230/http://www.easycross.ndirect.co.uk/), at the Wayback Machine. The maker's site is gone
-- [Demo of Easy Cross 2004](http://web.archive.org/web/20040519045651/http://www.easycross.ndirect.co.uk:80/demo2004/ecdemo.exe) (15.6 MB), in the web archive. Its [page](http://web.archive.org/web/20040515151758/http://www.easycross.ndirect.co.uk:80/demonstration_version.htm) says that saving and printing one's own designs is switched off
+- [Demo of Easy Cross 2004](http://web.archive.org/web/20040519045651/http://www.easycross.ndirect.co.uk:80/demo2004/ecdemo.exe) (15.7 MB), in the web archive. Its [page](http://web.archive.org/web/20040515151758/http://www.easycross.ndirect.co.uk:80/demonstration_version.htm) says that saving and printing one's own designs is switched off
 - [Easy Cross 4.0 for Windows](https://archive.org/details/ECW40_ZIP) (1996) and [for Windows 95](https://archive.org/details/ECW95_40_ZIP): demos that can't save or print changed designs
 - [Contents of a CICA disc of 1996](http://cd.textfiles.com/cica9608/disk1/00GLOBAL.TXT): lists version 4.0 as `ecw40.zip`
 

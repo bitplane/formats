@@ -5,7 +5,7 @@ also_known_as: ["3PI"]
 kinds: ["3D model or scene", "scientific or geospatial"]
 extensions: ["3pi"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["ShapeGrabber"]
 first_released: ""
 date_basis: "no source"
@@ -22,7 +22,7 @@ needs: ["date", "samples", "original software"]
 
 # ShapeGrabber 3PI points
 
-Points measured by the laser scanners of ShapeGrabber, as plain text. The points are measured in profiles, one after the other, and each point carries its number within its profile.
+Points measured by the laser scanners of ShapeGrabber, a company in Ottawa, as plain text. The scanners came with the program ShapeGrabber Central. The points are measured in profiles, one after the other, and each point carries its number within its profile.
 
 ## How to recognise it
 
@@ -37,7 +37,7 @@ None recorded.
 | Program | What it does |
 |---|---|
 | Cyclone 3DR (Leica Geosystems) | reads the points, with an option for files that come with a transformation |
-| PolyTrans, NuGraf (Okino) | read the points |
+| PolyTrans, NuGraf (Okino) | read and write the points |
 
 Because the file is text, most programs for point clouds that let the user choose the columns should also be able to read it. This was not tested.
 
@@ -47,6 +47,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Leica Geosystems: import into Cyclone 3DR](https://rcdocs.leica-geosystems.com/cyclone-3dr/2026.1/ImportC): the five values
 - [Okino: 3D points file import](https://okino.com/conv/imp_point_files.htm): names it the native format of ShapeGrabber's software
+- [Okino: 3D points file export](https://okino.com/conv/exp_point_files.htm)
+- [ShapeGrabber 3D Scanning Systems, user's manual](https://archive.org/details/manualzilla-id-5882580), October 2001: about the scanners SG-100 and SG-1000 and the program
 
 ## Samples
 
@@ -54,7 +56,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy was found. The program is ShapeGrabber Central for Windows 98 and 2000. It came on a CD with the scanner, according to the [manual of 2001](https://archive.org/details/manualzilla-id-5882580).
 
 ## Related formats
 
@@ -74,7 +76,7 @@ What stands between the values, whether the numbering starts at 0 or 1, the unit
 
 ## Open questions and notes
 
-- Both sources describe programs that read the format. A description by ShapeGrabber was not found.
+- Both sources describe programs that read the format. A description by ShapeGrabber was not found. The manual of 2001 doesn't speak of the file.
 - Since n counts within a profile, a new profile should begin where n becomes smaller. That is our conclusion; no source says it.
 
 ## Sources
@@ -82,3 +84,5 @@ What stands between the values, whether the numbering starts at 0 or 1, the unit
 - Date: no source
 - [Leica Geosystems: import into Cyclone 3DR](https://rcdocs.leica-geosystems.com/cyclone-3dr/2026.1/ImportC)
 - [Okino: 3D points file import](https://okino.com/conv/imp_point_files.htm)
+- [Okino: 3D points file export](https://okino.com/conv/exp_point_files.htm)
+- [ShapeGrabber user's manual](https://archive.org/details/manualzilla-id-5882580)

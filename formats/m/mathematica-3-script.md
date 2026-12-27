@@ -5,19 +5,19 @@ also_known_as: ["ThreeScript", "3-Script"]
 kinds: ["3D model or scene"]
 extensions: ["ts"]
 mime_types: []
-platforms: []
+platforms: ["Windows", "Unix", "Linux", "NeXTSTEP"]
 developers: ["Wolfram Research"]
-first_released: "<=1991"
-date_basis: "limit: the technical report on the format has the copyright years 1988 to 1991"
+first_released: "1988"
+date_basis: "[source text of the package](https://archive.org/download/mathematica-nextstep-3.0.0/Mathematica%203.0.0.iso/PC%2FFiles%2FAddOns%2FStandardPackages%2FGraphics%2FThreeScript.m): version 1.0 is of 1988"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # Mathematica 3-Script (TS)
@@ -26,12 +26,12 @@ needs: ["samples", "original software"]
 
 ## How to recognise it
 
-- Plain ASCII text of words and numbers. Mathematica's own files start with the word `boundingbox` and a line `% Graphics3D objects`.
-- There is no mark or version number.
+- Plain ASCII text of words and numbers. Mathematica's own files start with the line `% Graphics3D objects` or `% SurfaceGraphics objects`. The next line is `boundingbox`.
+- Files by others need not have such a line. There is no version number.
 
 ## Versions and variants
 
-None recorded.
+The format has one version. The package that writes it is of 1988 and was rewritten in May 1991.
 
 ## What opens it
 
@@ -46,6 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - Wolfram Research's technical report [The 3-Script File Format](https://library.wolfram.com/infocenter/TechNotes/198/3ScriptTechReport.txt), with its [entry in the library](https://library.wolfram.com/infocenter/TechNotes/198).
 - Wolfram's [note on the package](https://reference.wolfram.com/language/Compatibility/tutorial/Graphics/ThreeScript.html) for users of newer versions.
+- [ThreeScript.m](https://archive.org/download/mathematica-nextstep-3.0.0/Mathematica%203.0.0.iso/PC%2FFiles%2FAddOns%2FStandardPackages%2FGraphics%2FThreeScript.m): source text of the package from the CD of Mathematica 3.0, 7 kB
 
 ## Samples
 
@@ -53,7 +54,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Mathematica 3.0 for Windows, NeXTSTEP and Unix](https://archive.org/details/mathematica-nextstep-3.0.0), 1996: images of the CDs of 3.0.0 and 3.0.2. The package lies on them as readable source text, [ThreeScript.m](https://archive.org/download/mathematica-nextstep-3.0.0/Mathematica%203.0.0.iso/PC%2FFiles%2FAddOns%2FStandardPackages%2FGraphics%2FThreeScript.m), with its help page `ThreeScript.nb`
+- [Mathematica for Windows](https://archive.org/details/mathematica-for-windows-1991), 1991, three disks for Windows 3.0. Whether the package is on them was not found out
+- [Mathematica 2.2 for Unix and VMS](https://archive.org/details/mathematica-2.2-unix), 1994, and [Mathematica 3.0 for Linux](https://archive.org/details/math30), 1997
+
+Of these only the text of the package was opened for this page.
 
 ## Related formats
 
@@ -74,7 +79,7 @@ Commands, numbers and names are separated by blanks or line ends. The arguments 
 | `colormesh m n z11 … zmn r11 g11 b11 …` | the same, followed by a colour for each of the (m − 1) × (n − 1) fields |
 | `color r g b` | colour of all objects that follow, each part from 0 to 1 |
 
-Points have no numbers: a corner that several polygons share is written each time. Polygons need not be convex or flat.
+`%` begins a remark, up to the end of the line. Points have no numbers: a corner that several polygons share is written each time. Polygons need not be convex or flat.
 
 **Commands for the scene.** They usually stand at the start of the file and only give default values.
 
@@ -85,13 +90,15 @@ Points have no numbers: a corner that several polygons share is written each tim
 | `ambientlight r g b` | light that comes from everywhere |
 | `lightsources x y z r g b …` | for each light its direction and its colour |
 
+**What the package writes.** The order is the remark, `boundingbox`, `viewpoint`, `ambientlight`, `lightsources` and then the objects. A cuboid becomes six polygons. A surface is a `mesh`, or a `colormesh` if it has colours of its own, with the remarks `% z values` and `% color values` before the two lists. The report doesn't say over which x and y a mesh lies. The package gives it a square: its `boundingbox` goes from 0 0 zmin to d d zmax, where d is the range of the heights divided by 0.4.
+
 Only the relations between coordinates count, not their size. Surfaces are taken as dull (Lambertian). The report allows further commands for other surfaces.
 
 ## Open questions and notes
 
-- The report is the only description that was found. A search for other readers' source code gave nothing.
-- `%` begins a remark in the examples; the text of the report doesn't mention it.
-- The report doesn't say over which x and y a `mesh` lies, or which side of a polygon is the front. In its tetrahedron the corners run anticlockwise when seen from outside.
+- The report is the only description that was found, next to the source text of the package. A search for other readers' source code gave nothing.
+- The report doesn't mention remarks. They are in its examples and in the files that the package writes.
+- The report doesn't say which side of a polygon is the front. In its tetrahedron the corners run anticlockwise when seen from outside.
 - A version with bytes instead of text was planned. No sign of it was found.
 
 ## Sources
@@ -99,3 +106,4 @@ Only the relations between coordinates count, not their size. Surfaces are taken
 - [The 3-Script File Format](https://library.wolfram.com/infocenter/TechNotes/198/3ScriptTechReport.txt)
 - [entry in the library](https://library.wolfram.com/infocenter/TechNotes/198)
 - [note on the package](https://reference.wolfram.com/language/Compatibility/tutorial/Graphics/ThreeScript.html)
+- [ThreeScript.m](https://archive.org/download/mathematica-nextstep-3.0.0/Mathematica%203.0.0.iso/PC%2FFiles%2FAddOns%2FStandardPackages%2FGraphics%2FThreeScript.m), Wolfram Research

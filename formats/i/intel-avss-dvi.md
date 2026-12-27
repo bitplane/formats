@@ -7,8 +7,8 @@ extensions: ["avs"]
 mime_types: []
 platforms: ["DOS", "OS/2", "Windows"]
 developers: ["Intel", "IBM"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1991"
+date_basis: "sourced limit: IBM announced tools for these files in October 1991"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Intel DVI AVSS
@@ -31,18 +31,20 @@ The film file of Intel's Digital Video Interactive, one of the first ways to pla
 ## Versions and variants
 
 - By the way the pictures are packed, see the list below
-- [DVI](../d/dvi.md) is another format with the same letters
+- The still pictures of the same system have files of their own, see [DVI](../d/dvi.md)
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | [dexvert](https://github.com/Sembiance/dexvert) | converts files with RTV 2.0 and 2.1 |
+| [AVS to AVI File Converter](https://ardent-tool.com/video/avsavi.txt), Intel (closed) | turns files with RTV 2.0 and 2.1 or PLV 2.0 into AVI; for Windows |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
+- [Appendix F, DVI Multimedia File Format](https://archive.org/download/EncyclopediaOfGraphicsFileFormatsCompanionCd-rom/GFF_CD.ISO/FORMATS%2FINTDVI%2FSPEC%2FAPPENDF.TXT): Intel's own specification, as plain text. It is on the [CD-ROM of the Encyclopedia of Graphics File Formats](https://archive.org/details/EncyclopediaOfGraphicsFileFormatsCompanionCd-rom), 1994, in the folder `FORMATS/INTDVI/SPEC`, also as a Word file. The drawings are missing in the text
 - dexvert, [`avssVideo.txt`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2avi/avssVideo/avssVideo.txt): description, with a reader beside it whose file says it was written by an AI program
 - FFmpeg, [`indeo2.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/indeo2.c) and [`indeo2data.h`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/indeo2data.h): reader for the same packing in AVI files, with the four tables of pairs
 
@@ -52,11 +54,14 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Disks for IBM's ActionMedia II board](https://ardent-tool.com/video/ActionMedia.html): drivers of version 2.12.22 for Windows 3.1 (`am2win.zip`) and for OS/2 1.3 and 2.0 (`am2os2.zip`), and older ones of version 1.2
+- [AVS to AVI File Converter](https://ardent-tool.com/video/avsavi.txt) X1.01 by Intel, for Windows, on the same page: turns some `.avs` films into AVI
+
+None of them was opened for this page. IBM also sold an [ActionMedia II Developer's Toolkit](https://ardent-tool.com/video/291-594.txt), announced on 17 October 1991, with sample source code in C, a technical manual and tools for `.avs` files. No copy of it was found.
 
 ## Related formats
 
-None known.
+- [DVI](../d/dvi.md): the still pictures of the same system
 
 ## Technical specification
 
@@ -148,7 +153,9 @@ All results are limited to 0 to 255. Then the picture is stretched to its full s
 
 ## Sources
 
-- Date: no source
+- Date: [IBM announcement 291-594](https://ardent-tool.com/video/291-594.txt), 17 October 1991
 - [`avssVideo.txt`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2avi/avssVideo/avssVideo.txt)
 - [`indeo2.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/indeo2.c)
 - [`indeo2data.h`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/indeo2data.h)
+- [Appendix F, DVI Multimedia File Format](https://archive.org/download/EncyclopediaOfGraphicsFileFormatsCompanionCd-rom/GFF_CD.ISO/FORMATS%2FINTDVI%2FSPEC%2FAPPENDF.TXT), Intel
+- [ActionMedia II page of ardent-tool.com](https://ardent-tool.com/video/ActionMedia.html), and the [text about the converter](https://ardent-tool.com/video/avsavi.txt)

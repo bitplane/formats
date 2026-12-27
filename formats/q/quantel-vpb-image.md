@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["vpb"]
 mime_types: ["image/vpb"]
 platforms: []
-developers: []
-first_released: "~1987"
-date_basis: "unsourced estimate"
+developers: ["Quantel"]
+first_released: "<=1999"
+date_basis: "sourced limit: the release notes of Liberty 7.0, August 1999, [Chyron](https://web.archive.org/web/20151028183130/http://031909e.netsolhost.com/Portals/0/Brochures/release7_0.pdf)"
 registry_ids:
   just_solve: "Quantel VPB image"
   pronom: []
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "versions", "documentation", "specification", "samples", "reverse engineering"]
+needs: ["date", "versions", "documentation", "specification", "samples", "reverse engineering", "original software"]
 ---
 
 # Quantel VPB image
 
-Colour pictures with the extension `.vpb`, which XnView's format list calls "Quantel VPB". They probably come from the British company Quantel, which made graphics machines for television, such as the Paintbox of 1981. This was not proved.
+The picture file of the graphics machines by the British company Quantel, such as the Paintbox of 1981, a paint system for television.
 
 ## How to recognise it
 
@@ -36,15 +36,17 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
+| Liberty 7.0 (Chyron, 1999; Windows NT, IRIX) | shows the small picture inside, opens and saves the files, says its [release notes](https://web.archive.org/web/20151028183130/http://031909e.netsolhost.com/Portals/0/Brochures/release7_0.pdf) |
+| reQuest (Video Design Software) | a plug-in for Quantel's own editing programs QEdit, QEffects and QUtility; imports and exports "Quantel (vpb)", says its [page of 2011](https://web.archive.org/web/20111205130210/http://videodesignsoftware.com/Products/reQuest.aspx) |
 | XnView | in its format list |
-| reQuest | a paid plugin for conversion, named by the ArchiveTeam wiki. Its website is gone |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-None found.
+No description of the bytes was found.
 
+- [Liberty 7.0 release notes](https://web.archive.org/web/20151028183130/http://031909e.netsolhost.com/Portals/0/Brochures/release7_0.pdf), Chyron, 31 August 1999, item 29: says what such a file contains
 - [Wikipedia: Quantel](https://en.wikipedia.org/wiki/Quantel): the company for television graphics
 
 ## Samples
@@ -53,25 +55,26 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The programs of the Quantel machines. No copy was found.
 
 ## Related formats
 
-None recorded yet.
+- [Liberty IM](../l/liberty-im.md): the picture file of a program that reads and writes VPB files
 
 ## Technical specification
 
-Not known.
+The layout is not known. Chyron describes the file as "containing a header and YUV data with optional key channel and thumbnail". The key channel says how transparent the picture is.
 
 ## Open questions and notes
 
-- The ArchiveTeam wiki says that the format belongs to Quantel, a maker of lasers. That is a different company, and no source was found for it. The plugin that the wiki names was sold on a site about video design, which fits the television company better.
+- The ArchiveTeam wiki says that the format belongs to Quantel, a maker of lasers. That is a different company. Chyron's release notes name the Paintbox, so the format is from the television company.
 - PNGCrushCS has a reader with this name. No source was found for the header it expects (`QVPB`), so it is not counted as a reader here.
 
 ## Sources
 
-- Date: no source
+- Date: [Liberty 7.0 release notes](https://web.archive.org/web/20151028183130/http://031909e.netsolhost.com/Portals/0/Brochures/release7_0.pdf)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Quantel_VPB_image), CC0
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 381
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/QuantelVpb`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/QuantelVpb)
 - <https://en.wikipedia.org/wiki/Quantel>
+- [reQuest: product page](https://web.archive.org/web/20111205130210/http://videodesignsoftware.com/Products/reQuest.aspx), 2011

@@ -5,7 +5,7 @@ also_known_as: ["REAL"]
 kinds: ["3D model or scene", "document, catalogue or container"]
 extensions: ["real"]
 mime_types: ["application/vnd.adobe.real+dcxucf"]
-platforms: ["iOS", "iPadOS", "macOS", "Windows"]
+platforms: ["iOS", "iPadOS", "macOS", "Windows", "Android"]
 developers: ["Adobe"]
 first_released: "2019"
 date_basis: "[Wikipedia](https://en.wikipedia.org/wiki/Adobe_Aero): launch of the program at Adobe MAX 2019"
@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["samples", "original software", "specification"]
 ---
@@ -38,7 +38,7 @@ None recorded.
 
 | Program | What it does |
 |---|---|
-| Adobe Aero | the program itself; no longer offered |
+| Adobe Aero | the program itself. It is no longer offered, and according to Adobe `.real` files stopped working in it on 3 December 2025 |
 | any ZIP program | takes the package apart |
 
 No other program that reads these files was found.
@@ -49,6 +49,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Just Solve: Adobe Aero](http://fileformats.archiveteam.org/wiki/Adobe_Aero)
 - [Adobe's glossary for Creative Cloud Libraries](https://developer.adobe.com/creative-cloud-libraries/docs/integrate/references/glossary/): the parts of a DCX snapshot
+- [Adobe: end of support for Aero](https://community.adobe.com/questions-82/announcing-adobe-aero-end-of-support-1219182), 7 August 2025
 
 ## Samples
 
@@ -56,7 +57,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy was found. Adobe took the program out of Creative Cloud, Apple's App Store and Google Play on 6 November 2025 ([announcement](https://community.adobe.com/questions-82/announcing-adobe-aero-end-of-support-1219182)).
+
+The volunteers of [Archive Team](https://wiki.archiveteam.org/index.php/Adobe_Aero) saved about 62 million items of the program's server, 8.79 TiB, by 1 December 2025. The wiki marks the data as restricted.
 
 ## Related formats
 
@@ -76,3 +79,5 @@ Not described in the sources we opened. If the file is a DCX snapshot, as its me
 - [Wikipedia: Adobe Aero](https://en.wikipedia.org/wiki/Adobe_Aero)
 - [Just Solve: Adobe Aero](http://fileformats.archiveteam.org/wiki/Adobe_Aero)
 - [Adobe's glossary for Creative Cloud Libraries](https://developer.adobe.com/creative-cloud-libraries/docs/integrate/references/glossary/)
+- [Adobe: end of support for Aero](https://community.adobe.com/questions-82/announcing-adobe-aero-end-of-support-1219182)
+- [Archive Team: Adobe Aero](https://wiki.archiveteam.org/index.php/Adobe_Aero)

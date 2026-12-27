@@ -54,7 +54,7 @@ None recorded yet.
 ## Original software
 
 - [Stitch & Motif Maker 3: what it can do](https://web.archive.org/web/20081120222549/http://www.knittingsoftware.com/pstitchmotifnewweb/smmfeatures.htm), at the Wayback Machine
-- [Demo of version 3](http://web.archive.org/web/20031008211232/http://www.software4knitting.com:80/software/st3demo.exe) (2.8 MB, October 2003) and a [smaller one without the help](http://web.archive.org/web/20060507073652/http://www.knittingsoftware.com/software/stdemo.exe), in the web archive. The [demo page](http://web.archive.org/web/20060518212712/http://www.knittingsoftware.com/pstitchmotif/demo.htm) says that saving, importing, exporting and printing are switched off, and that the grid is limited
+- [Demo of version 3](http://web.archive.org/web/20031008211232/http://www.software4knitting.com:80/software/st3demo.exe) (3 MB, October 2003) and a [smaller one without the help](http://web.archive.org/web/20060507073652/http://www.knittingsoftware.com/software/stdemo.exe), in the web archive. The [demo page](http://web.archive.org/web/20060518212712/http://www.knittingsoftware.com/pstitchmotif/demo.htm) says that saving, importing, exporting and printing are switched off, and that the grid is limited
 - [Demo of version 2](http://web.archive.org/web/20010423163110/http://www.knittingsoftware.com:80/software/stitchdemo.exe) (1.8 MB, 2001), in the web archive. It [can't save, export or print](http://web.archive.org/web/20020627114323/http://www.knittingsoftware.com:80/pstitchmotif/demo.htm) either
 
 None of them was run for this page.

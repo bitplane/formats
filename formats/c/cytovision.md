@@ -5,24 +5,24 @@ also_known_as: []
 kinds: ["raster", "scientific or geospatial"]
 extensions: []
 mime_types: []
-platforms: []
-developers: ["Applied Images"]
+platforms: ["Windows"]
+developers: ["Applied Imaging", "Leica Biosystems"]
 first_released: ""
-date_basis: "sourced"
+date_basis: "no source"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
-needs: ["date", "versions", "samples", "documentation", "specification", "reverse engineering", "original software"]
+needs: ["date", "versions", "samples", "specification", "reverse engineering", "original software"]
 ---
 
 # CytoVision images
 
-Pictures of chromosomes from CytoVision, a program for genetics laboratories by Applied Images.
+Pictures of chromosomes from CytoVision, a program for genetics laboratories. Applied Imaging made it. It now belongs to Leica Biosystems, which still sells it.
 
 ## How to recognise it
 
@@ -34,7 +34,7 @@ Pictures of chromosomes from CytoVision, a program for genetics laboratories by 
 | `ED FE DA BE` or `ED AB ED FE` | FLEX file |
 | `AD FD EA AD` | RATS file |
 
-This is from the `file` program. No other source was found for it.
+This is from the `file` program. The names of the kinds fit those in the user guide of CytoVision DX, but the guide gives neither first bytes nor file endings. In it a "flexible screen" is a sheet on which the user puts several pictures together; that is probably the FLEX file.
 
 ## Versions and variants
 
@@ -42,11 +42,16 @@ No versions were found.
 
 ## What opens it
 
+| Program | What it does |
+|---|---|
+| CytoVision DX, Leica Biosystems (closed) | the current program. It can save a picture as BMP, TIFF, PNG, JPEG or GIF |
+
 No open reader was found.
 
 ## Documentation
 
-None found.
+- [CytoVision DX 9.0 user guide](https://www.leicabiosystems.com/sites/default/files/media_product-download/2025-11/CytoVision_DX_User_Guide-23MAN9D04.A_de-DE.pdf), Leica Biosystems, 2024, in German: the kinds of pictures and how to export them. The files themselves are not described
+- [FDA summary K042542](https://www.accessdata.fda.gov/cdrh_docs/reviews/K042542.pdf) (PDF): what the program was for and who made it
 
 ## Samples
 
@@ -54,7 +59,7 @@ None found yet.
 
 ## Original software
 
-None found yet.
+- CytoVision, for Windows. It is sold together with a microscope and scanner; no public copy and no demo were found. The current version is CytoVision DX, see its [user guide](https://www.leicabiosystems.com/sites/default/files/media_product-download/2025-11/CytoVision_DX_User_Guide-23MAN9D04.A_de-DE.pdf)
 
 ## Related formats
 
@@ -72,3 +77,5 @@ None recorded yet.
 
 - Date: no source
 - [file: magic/Magdir/images](https://github.com/file/file/blob/master/magic/Magdir/images), entries by Gustavo Junior Alves
+- [CytoVision DX 9.0 user guide](https://www.leicabiosystems.com/sites/default/files/media_product-download/2025-11/CytoVision_DX_User_Guide-23MAN9D04.A_de-DE.pdf)
+- [FDA summary K042542](https://www.accessdata.fda.gov/cdrh_docs/reviews/K042542.pdf)

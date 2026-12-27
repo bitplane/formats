@@ -64,7 +64,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 These are copies of files from the maker's own site, in the web archive:
 
 - [sample.mtx](http://web.archive.org/web/20021221195751id_/http://www.viewpoint.com:80/developerzone/vet_content/bkey_example/sample.mtx), a small scene written by Carrara Studio
-- [3dinstall.mts](http://web.archive.org/web/20020405212648/http://www.viewpoint.com:80/developerzone/download/installer_files/3dinstall.mts), about 14 KB. The archive's index has a `3dinstall.mtz` of March 2002 from the same folder too, but it gave an error
+- [3dinstall.mts](http://web.archive.org/web/20020405212648/http://www.viewpoint.com:80/developerzone/download/installer_files/3dinstall.mts), about 14 KB. A packed `3dinstall.mtz` lay in the same folder, but the web archive answers "not found" for it
 - [CubeDemo.zip](http://web.archive.org/web/20001002151810/http://www.metastream.com:80/cubedemo/CubeDemo.zip), an example of 2000 (111 KB)
 
 Only `sample.mtx` was opened for this page.

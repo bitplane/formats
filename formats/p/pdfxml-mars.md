@@ -5,7 +5,7 @@ also_known_as: ["Adobe Mars"]
 kinds: ["document, catalogue or container"]
 extensions: ["mars", "pdfxml"]
 mime_types: ["application/vnd.adobe.x-mars", "application/vnd.adobe.pdfxml"]
-platforms: []
+platforms: ["Windows", "macOS"]
 developers: ["Adobe"]
 first_released: "2006"
 date_basis: "sourced"
@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["samples", "original software", "specification"]
 ---
@@ -30,13 +30,14 @@ A ZIP archive with `mimetype` as its first file and `backbone.xml` at the top. `
 
 ## Versions and variants
 
-The project was called Mars at first, with the ending `.mars`. Later it became PDFXML, with `.pdfxml`.
+The project was called Mars at first, with the ending `.mars`. Later it became PDFXML, with `.pdfxml`. The newer plug-in still opened `.mars` files. The format was never fixed: Adobe warned that it could change until the end of the trial ([release notes](https://web.archive.org/web/20081219232949/http://labs.adobe.com/technologies/mars/releasenotes.html)).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Acrobat with Adobe's plug-in | the closed programs. The plug-in is no longer offered |
+| Acrobat Professional 8.1 or 9 with Adobe's plug-in (Windows, Mac) | wrote and opened the files. The plug-in is no longer offered |
+| Adobe Reader 8.1 or 9 with the plug-in | opened them |
 
 Any ZIP program can unpack the file. The drawings and pictures in it are in common formats.
 
@@ -46,6 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Matthew Hardy: The Mars Project — PDF in XML](http://csis.pace.edu/~marchese/CS835/Student_Readings/p161-hardy.pdf), a paper by Adobe
 - [Just Solve wiki: PDFXML](http://fileformats.archiveteam.org/wiki/PDFXML), with a list of the files in one archive
+- Adobe Labs, copies in the web archive: [release notes](https://web.archive.org/web/20081219232949/http://labs.adobe.com/technologies/mars/releasenotes.html), [questions and answers](https://web.archive.org/web/20081220080832/http://labs.adobe.com/technologies/mars/faq.html)
 
 ## Samples
 
@@ -53,7 +55,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy was found. The plug-in needs Acrobat or Adobe Reader 8.1 or 9. Adobe's pages about it are in the web archive, but the installers and example programs they link are not:
+
+- [Project page](https://web.archive.org/web/20081219091623/http://labs.adobe.com/technologies/mars/), [release notes](https://web.archive.org/web/20081219232949/http://labs.adobe.com/technologies/mars/releasenotes.html) of 15 September 2008 and [questions and answers](https://web.archive.org/web/20081220080832/http://labs.adobe.com/technologies/mars/faq.html)
+- [Example programs](https://web.archive.org/web/20081219231004/http://labs.adobe.com/technologies/mars/samples.html), which list a "PDFXML Inspector" that shows the parts of a file
+- [Page of the first version](https://web.archive.org/web/20081219221305/http://labs.adobe.com/downloads/mars.html) of December 2006: files `mars_acrobat8_plugin_120606.dmg` and `.msi`
 
 ## Related formats
 
@@ -62,7 +68,7 @@ None recorded yet.
 
 ## Technical specification
 
-From Adobe's paper and the wiki. The full specification and its schemas were published, but the copies in the web archive are cut short, according to the wiki.
+From Adobe's paper and the wiki. The full specification and its schemas were published, but the copies in the web archive are cut short. They hold only the first 131 kB of 1.6 to 3.9 MB, and PDF programs can't open them.
 
 The archive is an ordinary ZIP file with three rules: `mimetype` comes first, `backbone.xml` must exist, and `META-INF/container.xml` describes links between parts if there are any. Other names are free. These are the usual ones:
 
@@ -83,9 +89,12 @@ The archive is an ordinary ZIP file with three rules: `mimetype` comes first, `b
 
 ## Open questions and notes
 
-None recorded yet.
+- The specification's files were `mars_p2_spec_062407.pdf`, `mars_p2_reference_111207.pdf` and `mars_p2_devguide_111207.pdf`. A full copy would answer most questions.
+- An Adobe employee wrote in [a forum](https://acrobatusers.com/forum/general-acrobat-topics/what-happened-mars) in June 2008 that Acrobat 9 has some support for Mars. What it can do was not said.
 
 ## Sources
 
 - Dates, endings, MIME types, list of files: [Just Solve wiki: PDFXML](http://fileformats.archiveteam.org/wiki/PDFXML)
 - [Matthew Hardy: The Mars Project — PDF in XML](http://csis.pace.edu/~marchese/CS835/Student_Readings/p161-hardy.pdf)
+- Adobe Labs: [release notes](https://web.archive.org/web/20081219232949/http://labs.adobe.com/technologies/mars/releasenotes.html), [questions and answers](https://web.archive.org/web/20081220080832/http://labs.adobe.com/technologies/mars/faq.html), [first version](https://web.archive.org/web/20081219221305/http://labs.adobe.com/downloads/mars.html)
+- [Forum of Acrobat users](https://acrobatusers.com/forum/general-acrobat-topics/what-happened-mars)

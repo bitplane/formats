@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["md0", "tb0", "bc", "bct"]
 mime_types: []
-platforms: []
+platforms: ["Windows", "macOS"]
 developers: ["Adobe"]
 first_released: "~2002"
 date_basis: "estimate, with a sourced limit of >=1990"
@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
+needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # Photoshop Thumbnail Cache
@@ -43,9 +43,16 @@ TrID adds that Bridge's `.bct` files continue with `02`, zeros and `ffmt` after 
 
 ## Versions and variants
 
-The file names point to Photoshop's File Browser (names starting `AdobeP8`) and Adobe Bridge. No dates or version details were found.
+| Names | Program |
+|---|---|
+| start with `AdobeP8` | Photoshop's File Browser. The 8 fits Photoshop CS of October 2003, the eighth version. That is a guess |
+| start with `Adobe Bridge Cache` | Adobe Bridge, which took the place of the File Browser in Photoshop CS2, April 2005 |
 
 ## What opens it
+
+| Program | What it does |
+|---|---|
+| Photoshop's File Browser, Adobe Bridge | make and use these files |
 
 No open reader for the full picture was found.
 
@@ -59,8 +66,12 @@ None recorded yet.
 
 ## Original software
 
-- Photoshop and Adobe Bridge; Windows, macOS
-- The program has not been searched for
+- [Digit 71, disc 1](https://archive.org/details/digit-uk-071-disc-1-2004), UK, 2004: trial version of Photoshop CS as `Demos/AdobePhotoshopCS.zip` (159 MB)
+- [One Click 27](https://archive.org/details/onck-027-01), 2005: trial version of Photoshop CS2 as `Photoshop CS2/Photoshop CS2.exe` (301 MB)
+
+Both programs were for Windows and the Mac.
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -79,3 +90,4 @@ Not written yet.
 - Date: <https://en.wikipedia.org/wiki/Adobe_Photoshop>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Photoshop_Thumbnail_Cache), CC0
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Photoshop Thumbnail Cache; Adobe Bridge cache)
+- [Wikipedia: Adobe Photoshop](https://en.wikipedia.org/wiki/Adobe_Photoshop) and [Adobe Bridge](https://en.wikipedia.org/wiki/Adobe_Bridge): versions and dates

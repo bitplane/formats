@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["original software"]
+needs: ["original software", "platform"]
 ---
 
 # 3D Systems SLC
@@ -26,7 +26,7 @@ A solid object cut into thin flat slices, for stereolithography machines. These 
 
 ## How to recognise it
 
-The file starts with a header in plain text, with words such as `-SLCVER 2.0` and `-UNIT MM`. It ends with the bytes `0D 0A 1A`. The rest of the file is binary.
+The file starts with a header in plain text, with words such as `-SLCVER 2.0` and `-UNIT MM`. The header ends with the bytes `0D 0A 1A`. The rest of the file is binary.
 
 ## Versions and variants
 
@@ -52,7 +52,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+No copy was found. The format was made for the stereolithography machines of 3D Systems and the programs that came with them.
 
 ## Related formats
 
