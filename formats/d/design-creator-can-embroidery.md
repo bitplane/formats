@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "samples", "original software", "reverse engineering"]
 ---
@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+6D or 5D Design Creator, part of 6D and 5D Embroidery. They were sold, and 6D needs its USB key. No copy was found. The [questions and answers](https://softwarehelp.mysewnet.com/FAQ/6d_embroidery_faq.html) name Windows XP, Vista, 7 and 8.1. The newer [mySewnet Digitizing](https://www.creativate.com/pages/get-software), now called CREATIVATE, only takes the outlines in.
 
 ## Related formats
 
@@ -74,3 +74,4 @@ No description of the layout was found.
 - [mySewnet Digitizing: file formats](https://softwarehelp.mysewnet.com/MSW/140/Digitizing/Topics/File_Formats.htm)
 - [6D Embroidery: questions and answers](https://softwarehelp.mysewnet.com/FAQ/6d_embroidery_faq.html)
 - [TrID: definition for `.can`](https://github.com/Papyrus7914/TrId2-file-type-identifier/blob/04ad7159f266b5e94de2215ea876a8b6a8fef49f/database/%28can%29%20%28application_octet-stream%29%20CAN%20embroidery%20format.yaml)
+- [CREATIVATE: get the software](https://www.creativate.com/pages/get-software)

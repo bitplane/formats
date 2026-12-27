@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "specification", "samples", "original software", "reverse engineering"]
+needs: ["date", "specification", "original software", "reverse engineering"]
 ---
 
 # QuiltDesign Creator project (ECQ)
@@ -48,11 +48,11 @@ One search found no layout and no open reader.
 
 ## Samples
 
-None recorded yet.
+- [mySewnet samples](https://download.mysewnet.com/Samples/mySewnetSamples_120.zip), a ZIP file of 159 MB from the maker. It has one, `Digitizing/Pics/Leaves.ecq`, 8 KB. Only its list of contents was read.
 
 ## Original software
 
-None recorded yet.
+PREMIER+ QuiltDesign Creator was sold. No copy was found, and the maker's page of downloads doesn't have it.
 
 ## Related formats
 
@@ -70,3 +70,5 @@ None recorded yet.
 
 - Date: no source
 - [PREMIER+ QuiltDesign Creator: file formats](https://softwarehelp.mysewnet.com/ECQ/help/win/10/Topics/File_Formats.htm)
+- [mySewnet samples](https://download.mysewnet.com/Samples/mySewnetSamples_120.zip): list of contents
+- [CREATIVATE: get the software](https://www.creativate.com/pages/get-software)

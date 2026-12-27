@@ -7,8 +7,8 @@ extensions: ["c2s"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["G7 Solutions"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2021"
+date_basis: "sourced limit: the date of the oldest program that has it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -45,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Pro-Stitcher Designer manual](https://www.sewingmachinesplus.com/media/products/handi_quilter/pro-stitcher-designer/manual.pdf), "File Formats": what the file keeps
+- [Pro-Stitcher manuals](https://prostitcher.com/manuals/), with the newer ones of Designer
 
 Two searches found no layout and no open reader.
 
@@ -54,7 +55,13 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Click2Stitch itself is no longer sold, and no copy was found.
+
+[Pro-Stitcher Designer](https://prostitcher.com/prostitcher-designer/) by Handi Quilter is still sold. It needs Windows 11, says its page, which also has a link to download or try the software. The [page of updates](https://prostitcher.com/prostitcher-software-update/) asks for a sign-in first. What the program does without a licence isn't said.
+
+The [Perfect Stitch Viewer](https://oesd.com/perfect-stitch-viewer) reads the format too. It is sold by OESD for Windows 11 and macOS, and the download needs an account there.
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -70,8 +77,11 @@ No description of the layout was found.
 
 ## Sources
 
-- Date: not found
+- Date: <https://montavilla-sewing.files.svdcdn.com/production/product-pdfs/ProStitcherSpec.pdf> (made on 20 September 2021; it has "CS2" among the exports, which we take for a slip for C2S)
 - [Pro-Stitcher Designer manual](https://www.sewingmachinesplus.com/media/products/handi_quilter/pro-stitcher-designer/manual.pdf)
 - [OESD: formats supported](https://support.oesd.com/article/152-formats-supported)
 - [Allbrands: DIME Inspirations](https://www.allbrands.com/products/54485-dime-inspirations-psv-perfect-stitch-viewer-softwa): the makers
 - [Generations: file types of Gen-AIC](https://web.archive.org/web/20120107212222/http://www.generationsemb.com/supported_file_types_for_gen-aic.html)
+- [Handi Quilter: Pro-Stitcher Designer](https://prostitcher.com/prostitcher-designer/) and [updates](https://prostitcher.com/prostitcher-software-update/)
+- [OESD: Perfect Stitch Viewer](https://oesd.com/perfect-stitch-viewer)
+- [Pro-Stitcher specification](https://montavilla-sewing.files.svdcdn.com/production/product-pdfs/ProStitcherSpec.pdf)

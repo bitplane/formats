@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "samples", "original software", "reverse engineering"]
 ---
@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+4D and 5D QuiltDesign Creator were sold on CDs and don't start without their USB key. The maker's answers are about [version 1.1](https://softwarehelp.mysewnet.com/FAQ/4d_quiltdesign_creator_faq.html) of the first and [version 3.0](https://softwarehelp.mysewnet.com/FAQ/5d_quiltdesign_creator_faq.html) of the second, and name Windows Vista and 7. No copy was found, and the maker's [page of downloads](https://www.creativate.com/pages/get-software) doesn't have them.
 
 ## Related formats
 
@@ -76,3 +76,4 @@ No description of the layout was found.
 - [Questions and answers on 5D QuiltDesign Creator](https://softwarehelp.mysewnet.com/FAQ/5d_quiltdesign_creator_faq.html) (about the colours)
 - [PREMIER+ QuiltDesign Creator: file formats](https://softwarehelp.mysewnet.com/ECQ/help/win/10/Topics/File_Formats.htm)
 - [mySewnet Digitizing: file formats](https://softwarehelp.mysewnet.com/MSW/120/Digitizing/Topics/File_Formats.htm)
+- [CREATIVATE: get the software](https://www.creativate.com/pages/get-software)

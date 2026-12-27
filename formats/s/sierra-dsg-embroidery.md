@@ -7,8 +7,8 @@ extensions: ["dsg"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Sierra Technology Group"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2013"
+date_basis: "sourced limit: the date of the oldest description"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "specification", "samples", "original software", "reverse engineering"]
+needs: ["date", "specification", "samples", "reverse engineering"]
 ---
 
 # Sierra DSG embroidery design
@@ -44,6 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Embroidery Office 17, user's manual](https://web.archive.org/web/20240918224054id_/http://www.sierra-software.com/Downloads/Manuals/EO17-10.pdf) (Spanish, 2016), chapter 1: condensed and expanded files
+- [Stitch Era manual, chapter 1](https://archive.org/details/manualzilla-id-5836701) (6th edition, 2013): the design file and what is packed into it
 
 Two searches found no layout and no open reader.
 
@@ -53,7 +54,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+[Stitch Era](https://www.sierra-software.com/Sites/Products/StitchEraLiberty/StitchEraLiberty.aspx) and [Embroidery Office](https://www.sierra-software.com/Sites/Products/EmbroideryOffice/EmbroideryOffice.aspx) by Sierra, both still sold. They need [64-bit Windows 10 or 11](https://www.sierra-software.com/Sites/Products/StitchEraLiberty/SystemRequirements.aspx). There is no free download: a demo has to be asked for on those pages. Sierra sells them [with a dongle or without one](https://www.sierra-software.com/Sites/Products/Licensing/KeyLessBenefits.aspx).
+
+The programs were not downloaded for this page.
 
 ## Related formats
 
@@ -69,6 +72,8 @@ No description of the layout was found.
 
 ## Sources
 
-- Date: not found
+- Date: <https://archive.org/details/manualzilla-id-5836701> (copyright and 6th edition, September 2013)
 - [Embroidery Office 17, user's manual](https://web.archive.org/web/20240918224054id_/http://www.sierra-software.com/Downloads/Manuals/EO17-10.pdf)
 - [Embroideres: working and machine formats](https://forum.embroideres.com/articles.html/articles/the-difference-between-the-editable-and-working-embroidery-formats-r107): names both programs
+- [Stitch Era manual, chapter 1](https://archive.org/details/manualzilla-id-5836701)
+- [Sierra: Stitch Era](https://www.sierra-software.com/Sites/Products/StitchEraLiberty/StitchEraLiberty.aspx), its [system requirements](https://www.sierra-software.com/Sites/Products/StitchEraLiberty/SystemRequirements.aspx), [Embroidery Office](https://www.sierra-software.com/Sites/Products/EmbroideryOffice/EmbroideryOffice.aspx) and [dongles](https://www.sierra-software.com/Sites/Products/Licensing/KeyLessBenefits.aspx)

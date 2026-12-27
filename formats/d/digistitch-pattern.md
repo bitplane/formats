@@ -7,8 +7,8 @@ extensions: ["ptn"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Creative Craftware"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1998"
+date_basis: "sourced limit: the date of the oldest program that has it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "specification", "samples", "original software", "reverse engineering"]
+needs: ["date", "specification", "samples", "reverse engineering"]
 ---
 
 # DigiStitch pattern (PTN)
@@ -54,7 +54,10 @@ None recorded yet.
 
 ## Original software
 
-- [DigiStitch: home page](https://web.archive.org/web/19980201221324/http://www.digistitch.com:80/index.html), as it was in 1998, at the Wayback Machine. Whether the program itself was kept wasn't checked
+- [DigiStitch: home page](https://web.archive.org/web/19980201221324/http://www.digistitch.com:80/index.html), as it was in 1998, at the Wayback Machine
+- [Demo of DigiStitch](http://web.archive.org/web/19971113123352/http://www.digistitch.com:80/ds_setup.exe) (1.65 MB, November 1997), in the web archive. Its [page](http://web.archive.org/web/19980201221202/http://www.digistitch.com:80/freedemo.htm) calls it a free demo version and doesn't say what it leaves out
+
+It was not run for this page.
 
 ## Related formats
 
@@ -70,8 +73,9 @@ None recorded yet.
 
 ## Sources
 
-- Date: not found. The maker's pages are © 1997-98, which is a limit
+- Date: <https://web.archive.org/web/19980201221132/http://www.digistitch.com:80/features.htm> (copy of 1 February 1998, version 3.0 of the program, which is a limit)
 - DigiStitch: [home page](https://web.archive.org/web/19980201221324/http://www.digistitch.com:80/index.html), [what it can do](https://web.archive.org/web/19980201221132/http://www.digistitch.com:80/features.htm) and [pictures it takes in](https://web.archive.org/web/19980201221147/http://www.digistitch.com:80/import.htm)
 - [myriaCross: changes to the viewer](https://web.archive.org/web/20100906202824/http://www.myriacross.com:80/history-qv-en.html): the ending and the versions
 - [myriaCross: changes to the editor](https://web.archive.org/web/20161225020521/http://myriacross.com/ChangesEdt-en.pdf)
 - [Ursa Software: conversion service](https://sites.fastspring.com/ursasoftware/product/WinPrem)
+- DigiStitch: [demo](http://web.archive.org/web/19980201221202/http://www.digistitch.com:80/freedemo.htm) in 1998 and [download page](http://web.archive.org/web/20020721103531/http://www.digistitch.com:80/down.htm) in 2002

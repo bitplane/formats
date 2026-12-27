@@ -7,8 +7,8 @@ extensions: ["phd"]
 mime_types: []
 platforms: ["Windows"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=2007"
+date_basis: "sourced limit: the date of the oldest samples"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "specification", "samples", "original software", "reverse engineering"]
+needs: ["date", "specification", "samples", "reverse engineering"]
 ---
 
 # PixelHobby design (PHD)
@@ -47,11 +47,17 @@ Two searches found no layout and no open reader.
 
 ## Samples
 
-None recorded yet.
+None recorded yet. The maker's server had patterns such as `1_cat.phd` in October 2007. The web archive has a [list of their addresses](http://web.archive.org/cdx/search/cdx?url=files.pixelhobby.com/patterns/&matchType=prefix), but not the files.
 
 ## Original software
 
-- [Pixelhobby Designer](https://pixelhobby.uk/free-design-software) makes a pattern from a photo or from nothing. Its page says that it can't be had at the moment, and doesn't say what files it writes
+PixelHobby Designer Lite makes a pattern from a picture. The [British shop](https://pixelhobby.uk/free-design-software) says that it can't be had at the moment. The web archive has three versions of it from the maker's download server; the [maker's page of 2013](http://web.archive.org/web/20131115182843/http://pixelhobby.com/download) links to 2.0.2. The files were not checked, because that server refuses automated readers:
+
+- [2.0](http://web.archive.org/web/20120216110135/https://s3.amazonaws.com/pixelhobby.downloads/phd_2_0_europe.exe) (6.6 MB, copy of 2012)
+- [2.0.2](http://web.archive.org/web/20131206161930/http://s3.amazonaws.com/pixelhobby.downloads/phd_2_0_2_europe.exe) (3.5 MB, copy of 2013)
+- [2.1.0](http://web.archive.org/web/20250402184954/http://s3.amazonaws.com/pixelhobby.downloads/phd_2_1_0_ml_europe.exe) (3.8 MB, copy of 2025), by its name for more than one language
+
+Version 1.5 was for [Windows 95 to XP](http://web.archive.org/web/20071019042019/http://www.pixelhobby.com/download.php) in 2007. No copy of it was found.
 
 ## Related formats
 
@@ -63,11 +69,13 @@ No description of the layout was found.
 
 ## Open questions and notes
 
-None recorded yet.
+- No page by the maker says that Designer Lite writes `.phd`. That its patterns were on the maker's server speaks for it.
 
 ## Sources
 
-- Date: not found
+- Date: <http://web.archive.org/cdx/search/cdx?url=files.pixelhobby.com/patterns/&matchType=prefix> (patterns with this ending on the maker's server in October 2007, which is a limit)
 - [myriaCross: changes to the editor](https://web.archive.org/web/20161225020521/http://myriacross.com/ChangesEdt-en.pdf)
 - [Pixelhobby Designer](https://pixelhobby.uk/free-design-software)
 - [Ursa Software: conversion service](https://sites.fastspring.com/ursasoftware/product/WinPrem)
+- PixelHobby: [download page in 2013](http://web.archive.org/web/20131115182843/http://pixelhobby.com/download) and [in 2007](http://web.archive.org/web/20071019042019/http://www.pixelhobby.com/download.php)
+- Web archive: [addresses of patterns on the maker's server](http://web.archive.org/cdx/search/cdx?url=files.pixelhobby.com/patterns/&matchType=prefix)

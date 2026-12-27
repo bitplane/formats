@@ -52,13 +52,13 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The machine or program that it belongs to was not found. [Embird 2026](https://www.embird.net/sw/embird/download.htm) (Windows 11 and older) has it in its list of formats. The free demo runs for 30 days, and no account is needed to download it. It isn't the program that the format was made for.
+
+Embird was not downloaded for this page.
 
 ## Related formats
 
 - [Janome JEF](../j/janome-jef-embroidery.md): the machines' usual format
-
-DigiStitch, a cross stitch program, is said to use `.ptn` too. That would be another format.
 
 ## Technical specification
 
@@ -73,3 +73,4 @@ No description of the layout was found.
 
 - Date: no source
 - [Embird's list of formats](https://www.embird.net/sw/embird/formats.htm)
+- [Embird: download page](https://www.embird.net/sw/embird/download.htm)

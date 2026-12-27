@@ -5,10 +5,10 @@ also_known_as: ["DQP"]
 kinds: ["vector"]
 extensions: ["dqp"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=2021"
+date_basis: "sourced limit: the date of the oldest program that has it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -51,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+[Pro-Stitcher Designer](https://prostitcher.com/prostitcher-designer/) by Handi Quilter is still sold. It needs Windows 11, says its page, which also has a link to download or try the software. The [page of updates](https://prostitcher.com/prostitcher-software-update/) asks for a sign-in first. What the program does without a licence isn't said. It only writes the format. Which program or machine takes it isn't known.
+
+It was not downloaded for this page.
 
 ## Related formats
 
@@ -67,6 +69,7 @@ No description of the layout was found.
 
 ## Sources
 
-- Date: no source
+- Date: <https://montavilla-sewing.files.svdcdn.com/production/product-pdfs/ProStitcherSpec.pdf> (made on 20 September 2021)
 - [Pro-Stitcher Designer: what it can do](https://prostitcher.com/prostitcher-designer/)
 - [Baby Lock Pro-Stitcher Premium: specifications](https://montavilla-sewing.files.svdcdn.com/production/product-pdfs/ProStitcherSpec.pdf) (PDF)
+- [Handi Quilter: software updates](https://prostitcher.com/prostitcher-software-update/)

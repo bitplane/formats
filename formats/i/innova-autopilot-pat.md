@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "original software"]
 ---
 
 # Innova AutoPilot quilting path (PAT)
@@ -51,7 +51,7 @@ One search found no description by the maker.
 
 ## Samples
 
-None recorded yet.
+- Urban Elementz has three free patterns, [Pansies](https://www.urbanelementz.com/pansies-free.html), [Heatwave](https://www.urbanelementz.com/heatwave-free.html) and [Plumeria](https://www.urbanelementz.com/plumeria-free.html). The page of each says that the download for quilting machines has PAT beside the files for other machines. The files themselves were not checked: the site refuses automated readers. The copyright is the designer's.
 
 ## Original software
 
@@ -92,3 +92,4 @@ pat-tools writes three digits after the point and cuts a curve into lines of at 
 - [Embird: machine embroidery formats](https://www.embird.net/machine-embroidery-formats/)
 - [Art and Stitch: list of changes](https://cdn.sewingmachinesplus.com/media/products/handi_quilter/hq-qm20807-artnstitch-software/moreinfo/artandstitch_versionhistory.pdf)
 - [Quiltworx: digital design formats](https://www.quiltworx.com/?p=7381)
+- [Urban Elementz: Pansies](https://www.urbanelementz.com/pansies-free.html)

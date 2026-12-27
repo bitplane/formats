@@ -5,7 +5,7 @@ also_known_as: ["EYS", "Sierra Expanded"]
 kinds: ["vector"]
 extensions: ["eys", "dat"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Sierra"]
 first_released: ""
 date_basis: "no source"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "specification", "documentation", "samples", "original software", "reverse engineering"]
+needs: ["date", "specification", "documentation", "samples", "reverse engineering"]
 ---
 
 # Sierra Expanded embroidery (EYS, old DAT)
@@ -61,7 +61,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+[Stitch Era](https://www.sierra-software.com/Sites/Products/StitchEraLiberty/StitchEraLiberty.aspx) and [Embroidery Office](https://www.sierra-software.com/Sites/Products/EmbroideryOffice/EmbroideryOffice.aspx) by Sierra, both still sold. They need [64-bit Windows 10 or 11](https://www.sierra-software.com/Sites/Products/StitchEraLiberty/SystemRequirements.aspx). There is no free download: a demo has to be asked for on those pages. Sierra sells them [with a dongle or without one](https://www.sierra-software.com/Sites/Products/Licensing/KeyLessBenefits.aspx).
+
+The programs were not downloaded for this page.
 
 ## Related formats
 
@@ -82,3 +84,4 @@ None recorded yet.
 - [Stitch Era's table of formats](https://www.sierra-software.com/downloads/manuals/se20/emb-io-compatibility.html)
 - [libembroidery: `format-eys.c`](https://github.com/Embroidermodder/libembroidery/blob/b6ce12cbd199f71fe0b5c6e2645a6e2b9901acc8/format-eys.c)
 - [embroidery-ksy: Sierra EYS](https://github.com/broideryfab/embroidery-ksy/blob/6e7c33ec64c71575284d012bc65e203f6a67ff7e/formats/sierra_eys/README.md)
+- [Sierra: Stitch Era](https://www.sierra-software.com/Sites/Products/StitchEraLiberty/StitchEraLiberty.aspx), its [system requirements](https://www.sierra-software.com/Sites/Products/StitchEraLiberty/SystemRequirements.aspx), [Embroidery Office](https://www.sierra-software.com/Sites/Products/EmbroideryOffice/EmbroideryOffice.aspx) and [dongles](https://www.sierra-software.com/Sites/Products/Licensing/KeyLessBenefits.aspx)

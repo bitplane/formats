@@ -7,8 +7,8 @@ extensions: ["oef"]
 mime_types: []
 platforms: []
 developers: ["Oklahoma Embroidery"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2015"
+date_basis: "sourced limit: the date of the oldest program that has it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -52,7 +52,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No program by Oklahoma Embroidery was found.
+
+[Melco DesignShop](https://melco.com/designshop/) reads the format and is still sold. Version 12 has to be activated with an account, and the price is on request. It isn't the program that the format was made for.
 
 ## Related formats
 
@@ -68,5 +70,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: <http://web.archive.org/web/20151219013024/http://www.melco-service.com:80/docs/DS_V9_090309/Working_with_Files_in_DesignShop.htm> (copy of 19 December 2015, the help of DesignShop 9)
 - [Melco DesignShop 9: working with files](https://www.melco-service.com/docs/DS_V9_090309/Working_with_Files_in_DesignShop.htm)
+- [Melco: DesignShop 12](https://melco.com/designshop/)

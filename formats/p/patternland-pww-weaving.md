@@ -7,17 +7,17 @@ extensions: ["pww"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Maple Hill Software"]
-first_released: ""
-date_basis: "no source"
+first_released: ">=1996"
+date_basis: "sourced limit: the year of the first version of the program"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["date", "specification", "samples", "original software", "reverse engineering"]
+needs: ["date", "specification", "samples", "reverse engineering"]
 ---
 
 # Patternland weaving (PWW)
@@ -40,6 +40,10 @@ These files go with it:
 | `.pwd` | a tapestry-like design, since version 6.05 of 1997 |
 | `.pcb` | one part of a draft, saved from the clipboard |
 
+The notes to [version 6.07](http://www.tantradharma.com/maplehill/patternland/whatsnew.html) (January 2000) also name `.pwv` as a file that the program can open. What it holds isn't told.
+
+Version 6.0 was the first with the name Patternland Weave Simulator. It took over the work of four older DOS programs by the same maker: Weave Simulator, Light Weave, Weave Publisher and Pattern Grapher. Their files aren't described.
+
 ## What opens it
 
 | Program | What it does |
@@ -58,11 +62,17 @@ Two searches found no layout and no open reader.
 
 ## Samples
 
-None recorded yet.
+None on their own. A library of weavings comes with the program, says its [list of changes](http://www.tantradharma.com/maplehill/patternland/whatsnew.html).
 
 ## Original software
 
-- [Trial version, download page](https://web.archive.org/web/20060317212533/http://www.mhsoft.com/maplehill/patternland/pwswdown.html), at the Wayback Machine. The trial can't save. Whether the file itself was kept wasn't checked
+A copy of the maker's site is still up, and its [download page](http://www.tantradharma.com/maplehill/patternland/pwswdown.html) needs no account. The trial works for 21 days, can't save and prints only small sections. A licence file from the maker unlocks the full program. It needs a 32-bit Windows; the [introduction](http://www.tantradharma.com/maplehill/patternland/pwswintr.html) names Windows 3.x and 95.
+
+- [Patternland Weave Simulator 6.07, trial](http://www.tantradharma.com/maplehill/patternland/download/setuppws.exe) (1.2 MB), or the same [as ZIP](http://www.tantradharma.com/maplehill/patternland/download/pwsetup.zip)
+- Older copies in the web archive: [2006](http://web.archive.org/web/20060317212802/http://www.mhsoft.com/maplehill/patternland/download/setuppws.exe) and [1997](http://web.archive.org/web/19970625070046/http://www.mhsoft.com:80/patternland/download/setuppws.exe)
+- [Download page in 2006](https://web.archive.org/web/20060317212533/http://www.mhsoft.com/maplehill/patternland/pwswdown.html), at the Wayback Machine
+
+None of them was run for this page.
 
 ## Related formats
 
@@ -78,7 +88,8 @@ None recorded yet.
 
 ## Sources
 
-- Date: not found
+- Date: <http://www.tantradharma.com/maplehill/patternland/whatsnew.html> (version 6.0, the first, of 1 August 1996. The ending is first named in the notes to 6.07 of January 2000)
 - [Step-by-step guide](https://web.archive.org/web/20060317212753id_/http://www.mhsoft.com/maplehill/patternland/download/Step1.pdf): the endings
 - [Patternland: introduction](https://web.archive.org/web/20060317212609/http://www.mhsoft.com/maplehill/patternland/pwswintr.html)
 - [Patternland: what's new](https://web.archive.org/web/20060317212613/http://www.mhsoft.com/maplehill/patternland/whatsnew.html): version 6.05a of 15 June 1997
+- Copy of the maker's site: [introduction](http://www.tantradharma.com/maplehill/patternland/pwswintr.html), [what's new](http://www.tantradharma.com/maplehill/patternland/whatsnew.html) and [download page](http://www.tantradharma.com/maplehill/patternland/pwswdown.html)

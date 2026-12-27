@@ -5,7 +5,7 @@ also_known_as: ["FDR", "FMC", "S-FMC"]
 kinds: ["vector"]
 extensions: ["fdr", "fmc"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Barudan"]
 first_released: ""
 date_basis: "no source"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "specification", "samples", "documentation", "original software", "reverse engineering"]
+needs: ["date", "specification", "samples", "reverse engineering"]
 ---
 
 # Barudan FDR and FMC disk
@@ -30,12 +30,13 @@ Not known.
 
 ## Versions and variants
 
-Embird can work with four kinds: Barudan FDR, FDR HD, FMC and S-FMC. Sierra's table gives its "Barudan HD" the ending `.u01`, so the designs on a disk of that kind are [U01](../b/barudan-u01-embroidery.md) files.
+Embird can work with four kinds: Barudan FDR, FDR HD, FMC and S-FMC. Barudan's own TES Viewer has "Barudan FDR 1.44" and "Barudan FMC". Sierra's table gives its "Barudan HD" the ending `.u01`, so the designs on a disk of that kind are [U01](../b/barudan-u01-embroidery.md) files.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
+| [Barudan TES Viewer](https://archive.org/details/manualzilla-id-5877746) (Windows) | reads, writes and formats FDR 1.44 and FMC floppies |
 | [Embird](https://www.embird.net/sw/embird/formats.htm) | lists the four kinds of disk |
 | [Sierra's Stitch Era](https://www.sierra-software.com/downloads/manuals/se20/emb-io-compatibility.html) | sends FDR and FMC designs to a machine, but doesn't read or save them |
 
@@ -47,6 +48,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Sierra: table of machine formats](https://www.sierra-software.com/downloads/manuals/se20/emb-io-compatibility.html)
 
 Two searches found no layout and no open reader.
+- [TES Viewer 3-01, manual](https://archive.org/details/manualzilla-id-5877746), a scan: the menu "Machine disk"
 
 ## Samples
 
@@ -54,7 +56,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [TES Viewer 3](http://web.archive.org/web/20060822011817/http://www.barudan.com:80/accessories/Software/TES/Viewer/TESViewer.exe), `TESViewer.exe`, 12 MB, saved from Barudan's site in 2006. Barudan put its name on it; the program is by Compucon. Its manual names Windows 2000 and XP. The floppies need a real floppy drive
+
+It was not downloaded for this page. The bigger TES programs were sold.
 
 ## Related formats
 
@@ -73,3 +77,5 @@ Not known.
 - Date: not found
 - [Embird: file formats](https://www.embird.net/sw/embird/formats.htm)
 - [Sierra: table of machine formats](https://www.sierra-software.com/downloads/manuals/se20/emb-io-compatibility.html)
+- [TES Viewer 3-01, manual](https://archive.org/details/manualzilla-id-5877746)
+- [Barudan: software downloads in 2008](http://web.archive.org/web/20080915060753/http://www.barudan.com:80/series.aspx?type=SoftwareDownloads) (web archive)

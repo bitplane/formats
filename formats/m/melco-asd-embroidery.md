@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "samples", "original software", "reverse engineering"]
 ---
@@ -54,7 +54,12 @@ None recorded yet.
 
 ## Original software
 
-Melco EDS III and EDS EZ, for Windows 3.x and 95.
+Melco EDS III and EDS EZ, for Windows 3.x and 95. No full copy was found.
+
+- An update is kept in the web archive: [EDS III Service Pack 2, disk 1](http://web.archive.org/web/20060524040225/http://www.melco-service.com/Downloads/edsiiisp2/SP2_Dsk1.exe) (1.4 MB) and [disk 2](http://web.archive.org/web/20060524040305/http://www.melco-service.com/Downloads/edsiiisp2/SP2_Dsk2.exe) (0.4 MB). It is from the maker's [page of downloads](http://web.archive.org/web/20040804194504/http://www.melco-service.com:80/downloads.htm) of 2004.
+- Manuals of all versions are on Melco's [EDS page](https://melco-service.com/eds.html).
+
+None of the programs was opened for this page.
 
 ## Related formats
 
@@ -75,3 +80,5 @@ None recorded yet.
 - [EDS III 3.0 user manual](https://melco-service.com/docs/legacy/110283B.PDF)
 - [EDS III basic operations](https://melco-service.com/docs/legacy/11503a.pdf)
 - [EDS EZ manual](https://melco-service.com/docs/legacy/10268b.pdf)
+- [Melco: EDS legacy support](https://melco-service.com/eds.html)
+- [Melco's downloads in 2004](http://web.archive.org/web/20040804194504/http://www.melco-service.com:80/downloads.htm)

@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["crosstela"]
 mime_types: []
-platforms: ["iOS", "Macintosh"]
+platforms: ["iOS", "macOS"]
 developers: ["Crosstela"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2026"
+date_basis: "sourced limit: the date of the oldest description"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "specification", "samples", "original software", "reverse engineering"]
+needs: ["date", "specification", "samples", "reverse engineering"]
 ---
 
 # Crosstela project
@@ -52,7 +52,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Crosstela in the App Store](https://apps.apple.com/app/id6806811084): free to download, for iPhone and iPad. The handbook is for version 3.6
+
+It was not run for this page.
 
 ## Related formats
 
@@ -68,5 +70,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: <https://crosstela.com/handbook/formats/> (read in December 2026, which is a limit)
 - [Crosstela: files it opens](https://crosstela.com/handbook/formats/)
+- [Crosstela in the App Store](https://apps.apple.com/app/id6806811084)

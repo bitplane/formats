@@ -52,7 +52,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Compucon EOS 3. No copy was found. The web archive only has files for versions before it, from the maker's old site: an [update to EOS 1.1](http://web.archive.org/web/20020423065151/http://www.compucon.gr:80/ftp/EOSv1.1/Eos11_upd.exe) (13.8 MB) and the [update of October 2002 for EOS 2.0](http://web.archive.org/web/20030420220844/http://www.compucon.gr:80/ftp/common/download/full/EOS2.0_October_2002_Full_Update.exe) (1.5 MB). A [driver for a HASP dongle](http://web.archive.org/web/20030121193133/http://www.compucon.gr:80/ftp/common/download/drivers/hldrv32.exe) lies beside them.
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -71,3 +73,4 @@ None recorded yet.
 
 - Date: <https://screenprintingmag.com/digitizing-software/amp/> (April 2007)
 - [Screen Printing: digitizing software](https://screenprintingmag.com/digitizing-software/amp/)
+- Compucon's old site in the web archive: the names of the three files linked above

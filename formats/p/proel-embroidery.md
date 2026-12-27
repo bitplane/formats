@@ -5,10 +5,10 @@ also_known_as: ["PUM", "PMU", "ARC", "ProFlex", "ProWin"]
 kinds: ["vector"]
 extensions: ["pum", "pmu", "arc"]
 mime_types: []
-platforms: []
+platforms: ["DOS", "Windows"]
 developers: ["Proel"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2009"
+date_basis: "sourced limit: the date of the oldest program that has it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -64,7 +64,11 @@ Two searches found no layout and no open reader.
 
 ## Original software
 
-- Proel's ProFlex and ProWin; no copies found
+Proel's ProFlex, for DOS, and ProWin. No copies of either were found.
+
+Their follower Millennium is still sold by Proel TSI. The trial of Millennium X is on its [download page](https://win.proelembroiderysoftware.com/download/MX/Download.aspx) (not checked: the site refuses automated readers). Whether it reads `.pum` and `.pmu` isn't said. A customer on [Proel's page](https://www.proeltsi.com/en/proelembroiderysoftwareen) calls Millennium the natural development of ProWin.
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -150,11 +154,13 @@ All five files of each were compared with the DST and EXP files that Wilcom wrot
 - The layouts are proven for files of Wilcom only. A file from ProFlex or ProWin would show what the fixed bytes are for, whether `.pum` can hold cuts, and whether the end is missing there too.
 - In `.pmu`, whether there are other palettes, sizes of picture or commands isn't known.
 - The Spanish table calls all three working files. Wilcom has `.pum` and `.pmu` among the machine files.
+- Proel began in 1977 and showed its first system for Schiffli machines in 1984. Version III of Millennium came out in 1999, says the [maker's story](https://www.proeltsi.com/en/story). So `.pum` and `.pmu` are probably older than 2009.
 
 ## Sources
 
-- Date: not found
+- Date: <http://web.archive.org/web/20091215120803/http://www.embird.net:80/sw/embird/formats.htm> (copy of 15 December 2009, names PUM; no date was found for the other two)
 - The ten sample files, for the layouts
 - [Wilcom EmbroideryStudio: supported machine file formats](https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Management/formats/formats-7.htm)
 - [Embird: file formats](https://www.embird.net/sw/embird/formats.htm)
 - [Spanish table of embroidery formats](https://mibordadora.blogspot.com/2021/04/formatos-de-archivo-para-maquinas-de.html)
+- [Proel TSI: story](https://www.proeltsi.com/en/story), [embroidery software](https://www.proelembroiderysoftware.com/en) and [customers' words](https://www.proeltsi.com/en/proelembroiderysoftwareen)

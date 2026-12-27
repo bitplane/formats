@@ -50,7 +50,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not known. These old programs by Bernina are places to look; nothing shows yet that they write `.wcn`:
+
+- [ARTlink 2.0](https://archive.org/details/artlink-v-20), 1999, with a manual
+- [Artista Data Transfer CD 1.02](https://archive.org/details/Bernina_ADX_102), 2003: ARTlink 4.0 and a service pack for the Artista software 3.0
+
+None of them was opened for this page.
 
 ## Related formats
 

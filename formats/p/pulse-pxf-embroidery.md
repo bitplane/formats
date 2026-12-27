@@ -5,10 +5,10 @@ also_known_as: ["PXF", "POF", "PED", "KWK", "Tajima DG/ML design"]
 kinds: ["vector"]
 extensions: ["pxf", "pof", "ped", "kwk", "psf"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Pulse Microsystems"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2016"
+date_basis: "sourced limit: the date of the oldest description"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -63,7 +63,12 @@ None found with a clear licence. Pulse Ambassador can write PXF files.
 
 ## Original software
 
-- [Pulse Ambassador](https://ambassador.pulsemicro.com/): free, in the browser, with an account
+Tajima DG17 is the present version. [Tajima Software Solutions](https://www.tajimasoftware.com/), the new name of Pulse, sells it through dealers and has no free download. No copy of DG/ML was found.
+
+- [Pulse Ambassador](https://ambassador.pulsemicro.com/): free, in the browser, with an account. It writes PXF.
+- Tajima Ambassador, an older free program for Windows, is kept in the web archive: [11.0.20.2680](http://web.archive.org/web/20060518162028/http://www.pulsemicro.com:80/pulseweb/FreeDownloads.nsf/65d855fc09e8f76c85256404004e488e/52ae0f7fdcd247d985257142005cca64/$FILE/TajimaAmbassador%2011.0.20.2680.exe) (May 2006) and [11.0.25.2696](http://web.archive.org/web/20061113064052/http://www.pulsemicro.com/pulseweb/FreeDownloads.nsf/65d855fc09e8f76c85256404004e488e/6abe8721053e5916852571b000544c67/$FILE/TajimaAmbassador%2011.0.25.2696.exe) (November 2006). Whether it reads PXF isn't said. The [page of version 2.0](http://web.archive.org/web/20030114135742/http://www.pulsemicro.com:80/ambassadordownload) (2002) names Windows 95 to 2000.
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -79,8 +84,10 @@ No description of the layout was found.
 
 ## Sources
 
-- Date: not found
+- Date: <https://community.pulsemicro.com/topic84-changing-a-bunch-of-pxf-files-into-dst.aspx> (13 January 2016, PXF had been in use for "some years")
 - [Tajima Software: PXF](https://www.tajimasoftware.com/pxf)
 - [Pulse: DG/ML 14](https://dgml14.pulsemicro.com/pulse-products.htm)
 - [Pulse's user forum](https://community.pulsemicro.com/topic84-changing-a-bunch-of-pxf-files-into-dst.aspx)
 - [Table of embroidery formats](https://mibordadora.blogspot.com/2021/04/formatos-de-archivo-para-maquinas-de.html)
+- [Tajima Software Solutions](https://www.tajimasoftware.com/)
+- [Pulse: Tajima Ambassador 2.0](http://web.archive.org/web/20030114135742/http://www.pulsemicro.com:80/ambassadordownload) (web archive)

@@ -52,7 +52,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The maker's own program was not found. [Embird 2026](https://www.embird.net/sw/embird/download.htm) (Windows 11 and older) has it in its list of formats. The free demo runs for 30 days, and no account is needed to download it. It isn't the program that the format was made for.
+
+Embird was not downloaded for this page.
 
 ## Related formats
 
@@ -71,3 +73,4 @@ None recorded yet.
 - Date: not found
 - [Embird: file formats](https://www.embird.net/sw/embird/formats.htm)
 - [Spanish table of embroidery formats](https://mibordadora.blogspot.com/2021/04/formatos-de-archivo-para-maquinas-de.html)
+- [Embird: download page](https://www.embird.net/sw/embird/download.htm)

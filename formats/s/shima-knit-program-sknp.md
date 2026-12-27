@@ -48,7 +48,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Which of the maker's programs writes these files isn't known. Shima Seiki makes two kinds of design system, and both work with its knitting machines:
+
+- [SDS-ONE APEX4](https://www.shimaseiki.com/product/design/), computer and program sold as one
+- [APEXFiz](https://www.shimaseiki.com/product/design/software/), a subscription for Windows 11 ([system requirements](https://www.shimaseiki.com/product/design/software/specs/)). There is a [free trial](https://www.shimaseiki.com/product/design/software/features/) of the smallest version, Design Jr., after signing up. That version only simulates cloth; converting a design for a machine is a matter of the larger ones
 
 ## Related formats
 
@@ -67,3 +70,4 @@ None recorded yet.
 - Date: no source
 - [TrID: definition for SKNP](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/s/sknp.trid.xml)
 - [TrID: list of file types](https://mark0.net/soft-trid-deflist-s.html)
+- Shima Seiki: [design systems](https://www.shimaseiki.com/product/design/), [APEXFiz](https://www.shimaseiki.com/product/design/software/), [its versions](https://www.shimaseiki.com/product/design/software/features/) and [system requirements](https://www.shimaseiki.com/product/design/software/specs/)

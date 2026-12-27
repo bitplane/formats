@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "specification", "samples", "original software", "reverse engineering"]
+needs: ["date", "specification", "samples", "reverse engineering"]
 ---
 
 # Wilcom ESD, INP, EMC, EMX, ESL and ESS embroidery
@@ -64,7 +64,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+[Wilcom EmbroideryStudio](https://wilcom.com/embroiderystudio/download). The setup files, from e4.2 to version 2027 of December 2026, are there without an account. The [14-day trial](https://wilcom.com/embroiderystudio/trial) needs an account and 64-bit Windows 11. It reads all six kinds, and writes `.emc`, `.ess` and `.esl`.
+
+No copies were found of the programs that `.inp` and `.esd` were made for, CED and ES for DOS.
+
+Wilcom's program was not downloaded for this page.
 
 ## Related formats
 
@@ -88,3 +92,4 @@ No description of the bytes was found. Wilcom's help says what an `.inp` design 
 - [Wilcom: Schiffli file formats, version 26](https://docs.wilcom.com/embroiderystudio/26/en/OnlineHelp/Schiffli/schiffli_setup/Supported_Schiffli_file_formats.htm)
 - [Wilcom's Web API guide](https://apiguide.wilcom.com/documents/api-interface-specification/supported-formats/embroidery-formats/)
 - [Mi Bordadora: table of formats](https://mibordadora.blogspot.com/2021/04/formatos-de-archivo-para-maquinas-de.html) (Spanish)
+- [Wilcom: downloads](https://wilcom.com/embroiderystudio/download) and [trial](https://wilcom.com/embroiderystudio/trial)

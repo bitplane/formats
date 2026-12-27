@@ -7,8 +7,8 @@ extensions: ["ela"]
 mime_types: []
 platforms: []
 developers: ["GMI"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1999"
+date_basis: "sourced limit: the date of the oldest program that has it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -44,6 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Table of embroidery formats](https://mibordadora.blogspot.com/2021/04/formatos-de-archivo-para-maquinas-de.html) (Spanish)
+- [Help of eXXXterminator](http://web.archive.org/web/20070622143700/http://www.achatina.de:80/sewing/help/exxxhelp/EXXXHELP.HTM): the name "ELA - Tape"
 
 Two searches found no layout and no open reader. The maker's site is gone.
 
@@ -53,7 +54,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+GMI's own program was not found.
+
+The free converter eXXXterminator is kept in the web archive: [xxxview.exe](http://web.archive.org/web/20020602210701/http://www.achatina.de:80/sewing/xxxview.exe). Its [help](http://web.archive.org/web/20070622143700/http://www.achatina.de:80/sewing/help/exxxhelp/EXXXHELP.HTM) covers versions up to 2.5 of February 1999, and names two files, VB40016.DLL and OC25.DLL, that it needs beside it. It runs on Windows only.
+
+It was not run for this page.
 
 ## Related formats
 
@@ -69,6 +74,7 @@ No description of the layout was found.
 
 ## Sources
 
-- Date: not found
+- Date: <http://web.archive.org/web/20070622143700/http://www.achatina.de:80/sewing/help/exxxhelp/EXXXHELP.HTM> (help of version 2.5, February 1999, has "ELA - Tape" in its list)
 - [Table of embroidery formats](https://mibordadora.blogspot.com/2021/04/formatos-de-archivo-para-maquinas-de.html)
 - [Rudolf's old page of programs](https://web.archive.org/web/20070616023240id_/http://www.achatina.de:80/sewing/main/PROGRAMS.HTM)
+- [Help of eXXXterminator](http://web.archive.org/web/20070622143700/http://www.achatina.de:80/sewing/help/exxxhelp/EXXXHELP.HTM)

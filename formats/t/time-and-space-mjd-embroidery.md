@@ -7,8 +7,8 @@ extensions: ["mjd"]
 mime_types: []
 platforms: []
 developers: ["Time & Space"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2012"
+date_basis: "sourced limit: the date of the oldest program that has it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -43,6 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Wilcom: supported machine files](https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Management/formats/formats-7.htm): the name only
+- [Wilcom EmbroideryStudio e2.0Q SP2 update](https://archive.org/details/manualzilla-id-5638306) (6 August 2012), page 13: a fix for the thread colours in the files of several machines
 
 One search found no layout and no open reader.
 
@@ -52,7 +53,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No program or machine by "Time & Space" was found. [Wilcom EmbroideryStudio](https://wilcom.com/embroiderystudio/download) has the format in its list. The setup files, from e4.2 to version 2027 of December 2026, are there without an account. The [14-day trial](https://wilcom.com/embroiderystudio/trial) needs an account and 64-bit Windows 11, but no dongle. It isn't the program that the format was made for.
+
+Wilcom's program was not downloaded for this page.
 
 ## Related formats
 
@@ -68,5 +71,6 @@ No description of the layout was found.
 
 ## Sources
 
-- Date: no source
+- Date: <https://archive.org/details/manualzilla-id-5638306> (6 August 2012, names MJD among the formats)
 - [Wilcom: supported machine files](https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Management/formats/formats-7.htm)
+- [Wilcom: downloads](https://wilcom.com/embroiderystudio/download) and [trial](https://wilcom.com/embroiderystudio/trial)

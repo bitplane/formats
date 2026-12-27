@@ -48,7 +48,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not known. Brother's own programs for home machines are the first place to look: old copies of PE-DESIGN are linked on the page of [PEL and PEM](../b/brother-pel-pem-design-center.md). The [manual of version 6](https://archive.org/details/manuallib-id-2484453) doesn't name `.bdf`.
 
 ## Related formats
 
@@ -67,3 +67,4 @@ No description of the layout was found.
 - Date: not found
 - [TrID: definition for `.bdf`](https://github.com/Papyrus7914/TrId2-file-type-identifier/blob/04ad7159f266b5e94de2215ea876a8b6a8fef49f/database/%28bdf%29%20Brother%20Embroidery%20File.yaml)
 - [Embird: list of formats](https://www.embird.net/sw/embird/formats.htm)
+- [Brother: PE-Design 6 manual](https://archive.org/details/manuallib-id-2484453), 2004, a scan whose text was searched

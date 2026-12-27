@@ -5,10 +5,10 @@ also_known_as: ["SLT"]
 kinds: ["vector"]
 extensions: ["slt"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=2021"
+date_basis: "sourced limit: the date of the oldest program that has it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Pro-Stitcher Premium comes with the quilting machine. Its [specification](https://montavilla-sewing.files.svdcdn.com/production/product-pdfs/ProStitcherSpec.pdf) names Windows 8 to 8.1. No download was found, and which program or machine takes the format isn't known.
 
 ## Related formats
 
@@ -66,6 +66,6 @@ No description of the layout was found.
 
 ## Sources
 
-- Date: no source
+- Date: <https://montavilla-sewing.files.svdcdn.com/production/product-pdfs/ProStitcherSpec.pdf> (made on 20 September 2021)
 - [Baby Lock Pro-Stitcher Premium: specifications](https://montavilla-sewing.files.svdcdn.com/production/product-pdfs/ProStitcherSpec.pdf) (PDF)
 - [Pro-Stitcher Designer: what it can do](https://prostitcher.com/prostitcher-designer/)

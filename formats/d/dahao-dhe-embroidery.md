@@ -54,7 +54,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Dahao's own program for this format was not found. Wilcom's [add-on for DHE](https://wilcom.com/embroiderystudio/export-dahao-dhe-files) has no download on its page, only a button to ask for it. It works with [EmbroideryStudio](https://wilcom.com/embroiderystudio/download) for Windows.
+
+Neither was downloaded for this page.
 
 ## Related formats
 
@@ -66,7 +68,7 @@ No description of the layout was found.
 
 ## Open questions and notes
 
-None recorded yet.
+- Dahao also has a design program, [EmCAD](https://m.made-in-china.com/product/Dahao-Emcad-Embroidery-Pattern-Design-System-816150595.html). The seller's page doesn't say which files it writes.
 
 ## Sources
 
@@ -74,3 +76,5 @@ None recorded yet.
 - [Wilcom: export of Dahao DHE files](https://wilcom.com/embroiderystudio/export-dahao-dhe-files)
 - [Wilcom: machine formats](https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Management/formats/formats-2.htm)
 - [Wilcom: chenille machine formats](https://docs.wilcom.com/embroiderystudio/e4/fr/MainHelp/Chenille/chenille_basics/Standard_machine_formats.htm)
+- [Made-in-China: Dahao EmCAD](https://m.made-in-china.com/product/Dahao-Emcad-Embroidery-Pattern-Design-System-816150595.html)
+- [Wilcom: downloads](https://wilcom.com/embroiderystudio/download)

@@ -5,8 +5,8 @@ also_known_as: ["SEF xp"]
 kinds: ["vector"]
 extensions: ["sef"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Saurer", "Laesser"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "original software", "samples"]
+needs: ["date", "samples"]
 ---
 
 # SEF embroidery
 
-A stitch file that DRAWings 8 PRO can write, called "SEF xp" there. Who made the format, and for which machine, is not known.
+The single design file of EmStudio, a program for Schiffli embroidery machines, which sew the same pattern many times side by side on a long piece of cloth. Saurer made EmStudio, and it now belongs to Lässer. DRAWings 8 PRO can write the format too, and calls it "SEF xp".
 
 No published layout was found. **The layout below is our own reading** of five files that one program, Wings My Editor, wrote. The stitches are stored much as in [EXP](../m/melco-exp-embroidery.md), after a header with the colours and a small picture.
 
@@ -38,6 +38,7 @@ None recorded.
 
 | Program | What it does |
 |---|---|
+| [EmStudio](https://laesser.ch/produkte/schiffchen-stickerei-software/emstudio/) (Laesser, earlier Saurer; Windows) | "import and export of SEF and LGF" |
 | [DRAWings 8 PRO](https://drawstitch.com/index.php/Products/DRAWings_8/FAQ) | writes, as "SEF xp (.sef)" |
 | Wings My Editor | wrote the sample files |
 
@@ -45,6 +46,7 @@ The line on DRAWings comes from its maker's own page, and was not tried. My Edit
 
 ## Documentation
 
+- [EmStudio V7 brochure](https://laesser.ch/wp-content/uploads/2023/06/Prospekt_EmStudio_V7_06-26_EN.pdf) (Lässer, June 2026): the name, and which versions have it
 - [DRAWings 8 questions and answers](https://drawstitch.com/index.php/Products/DRAWings_8/FAQ): the name only
 
 Two searches found no layout and no open reader.
@@ -55,7 +57,9 @@ Two searches found no layout and no open reader.
 
 ## Original software
 
-None recorded yet.
+[EmStudio](https://laesser.ch/produkte/schiffchen-stickerei-software/emstudio/). The [brochure of version 7](https://laesser.ch/wp-content/uploads/2023/06/Prospekt_EmStudio_V7_06-26_EN.pdf) has the line "Support of single file format sef", and marks it for versions 5, 6 and 7 as a feature for Saurer's machines. The program was [Saurer's](https://www.textileworld.com/textile-world/new-products/2007/08/saurer-updates-emstudio-software) in 2007 and is Lässer's today. Version 7 runs on Windows 10 and 11. Lässer rents it out through its [web shop](https://shop.laesser.ch/), which needs an account. No free version was found.
+
+The program was not downloaded for this page.
 
 ## Related formats
 
@@ -109,7 +113,7 @@ The first six colours have their own numbers in the picture. From the seventh on
 
 ## Open questions and notes
 
-- The maker and the machine are not known.
+- That Saurer made the format is our conclusion: EmStudio was Saurer's program, and its brochure names SEF for Saurer's machines only in versions 5 and 6. No page says it outright, and none tells since when there is a SEF.
 - The layout is proven for files of My Editor only. A file from DRAWings would show whether the fixed bytes can change, and whether the picture can have another size.
 - What number the sixteenth colour has in the picture isn't clear: one file has that many.
 
@@ -118,3 +122,5 @@ The first six colours have their own numbers in the picture. From the seventh on
 - Date: no source
 - The five sample files, for the layout
 - [DRAWings 8 questions and answers](https://drawstitch.com/index.php/Products/DRAWings_8/FAQ)
+- [Lässer: EmStudio](https://laesser.ch/produkte/schiffchen-stickerei-software/emstudio/) and the [brochure of version 7](https://laesser.ch/wp-content/uploads/2023/06/Prospekt_EmStudio_V7_06-26_EN.pdf)
+- [Textile World on EmStudio 2.20](https://www.textileworld.com/textile-world/new-products/2007/08/saurer-updates-emstudio-software) (2007): Saurer as its maker

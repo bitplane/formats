@@ -62,6 +62,7 @@ No description by Melco was found.
 ## Samples
 
 - [EmbroidePy samples](https://github.com/EmbroidePy/samples/tree/6e65f1ae8599b1e04d3e082aae1b86abed52ec9e) (MIT): 35 files, some with `.inf` and `.bmp`
+- Discs by Bernina at the Internet Archive: [Bernina 830 Design](https://archive.org/details/Bernina830Design) (2008) has designs as `.EXP` with `.bmp` pictures, and [Bernina Artista 630 & 640](https://archive.org/details/BerninaArtista630640) (2005) has 196 `.exp` files for its simulator of the machine. Only the lists of contents were read
 
 ## Original software
 

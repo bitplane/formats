@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["vp4"]
 mime_types: []
-platforms: []
+platforms: ["Windows", "macOS"]
 developers: ["Husqvarna Viking", "Pfaff"]
-first_released: "<=2023"
-date_basis: "sourced"
+first_released: "<=2015"
+date_basis: "sourced limit: the date of the oldest samples"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["specification", "samples", "reverse engineering"]
+needs: ["date", "specification", "reverse engineering"]
 ---
 
 # VP4 embroidery
@@ -37,6 +37,7 @@ No versions were found.
 | Program | What it does |
 |---|---|
 | PREMIER+ | the original program |
+| [CREATIVATE Embroidery Software](https://www.creativate.com/pages/get-software), once mySewnet | its programs Digitizing and Cross Stitcher prefer it for saving stitches |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -46,11 +47,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None found yet.
+- [mySewnet samples](https://download.mysewnet.com/Samples/mySewnetSamples_120.zip), a ZIP file of 159 MB from the maker. It has 307 `.vp4` files, the oldest from March 2015. Only its list of contents was read.
 
 ## Original software
 
-None found yet.
+- [CREATIVATE Embroidery Software](https://www.creativate.com/pages/get-software), the new name of mySewnet's software, version 1.10.0, for Windows 10 or later and macOS 10.15 or later. It needs a [free account](https://www.creativate.com/pages/faqs) before it runs
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -68,4 +71,9 @@ None recorded yet.
 
 - [Tyler Thorsted: embroidery formats](https://preservation.tylerthorsted.com/2023/12/01/embroidery-formats/)
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `Husqvarna PREMIER+ embroidery format`
-- Date: no source for the first year; it was in use in December 2023
+- Date: the oldest of the maker's samples is dated March 2015 in their ZIP file, which is a limit
+- [mySewnet samples](https://download.mysewnet.com/Samples/mySewnetSamples_120.zip): list of contents
+- [mySewnet Cross Stitcher: file formats](https://softwarehelp.mysewnet.com/MSW/140/CrossStitcher/Topics/File_Formats.htm)
+- [mySewnet Digitizing: file formats](https://softwarehelp.mysewnet.com/MSW/120/Digitizing/Topics/File_Formats.htm)
+- [CREATIVATE: get the software](https://www.creativate.com/pages/get-software)
+- [CREATIVATE: questions and answers](https://www.creativate.com/pages/faqs)

@@ -52,7 +52,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No program by a maker called Nova was found. [Wilcom EmbroideryStudio](https://wilcom.com/embroiderystudio/download) has the format in its list. The setup files, from e4.2 to version 2027 of December 2026, are there without an account. The [14-day trial](https://wilcom.com/embroiderystudio/trial) needs an account and 64-bit Windows 11, but no dongle. It isn't the program that the format was made for.
+
+Wilcom's program was not downloaded for this page.
 
 ## Related formats
 
@@ -70,3 +72,4 @@ No description of the layout was found.
 
 - Date: no source
 - [Wilcom: supported machine files](https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Management/formats/formats-7.htm)
+- [Wilcom: downloads](https://wilcom.com/embroiderystudio/download) and [trial](https://wilcom.com/embroiderystudio/trial)

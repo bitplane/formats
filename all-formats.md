@@ -1034,6 +1034,7 @@
 | ?1992 | [Discorp CMP](formats/d/discorp-cmp.md) | cmp | raster | closed program only |
 | ?1992 | [Draw256](formats/d/draw256.md) | vga | raster | open tool |
 | <=1992 | [DSFL](formats/d/dsfl.md) | dsf dsfl | vector, scientific or geospatial | open tool |
+| >=1992 | [Easy Cross chart](formats/e/easy-cross-pattern.md) | wxs xst | vector | original software |
 | ~1992 | [EnVision Publisher document](formats/e/envision-publisher.md) | evp evt | document, catalogue or container | closed program only |
 | ~1992 | [EnVision Publisher font](formats/e/envision-publisher-font.md) | ff1 svf | vector | original software |
 | ~1992 | [ERDAS Imagine IMG](formats/e/erdas-imagine-img.md) | img ige | scientific or geospatial | open tool |
@@ -1857,7 +1858,7 @@
 | <=1996 | [May-Be Soft HHP picture](formats/m/may-be-soft-hhp.md) | hhp | raster | open tool |
 | <=1996 | [Mayura Draw](formats/m/mayura-draw.md) | md pdx | vector | closed program only |
 | ~1996 | [Media Pro](formats/m/media-pro.md) | ivc mpcatalog | document, catalogue or container | closed program only |
-| <=1996 | [Melco Auto Send Design (ASD)](formats/m/melco-asd-embroidery.md) | asd | vector | closed program only |
+| <=1996 | [Melco Auto Send Design (ASD)](formats/m/melco-asd-embroidery.md) | asd | vector | original software |
 | 1996 | [Microsoft Comic Chat](formats/m/microsoft-comic-chat.md) | avb bgb | vector | open tool |
 | ~1996 | [Microsoft Image Composer](formats/m/microsoft-image-composer.md) | mic | raster | library |
 | 1996 | [Microsoft Office Drawing](formats/m/microsoft-office-drawing.md) | msod | vector | open tool |
@@ -1881,6 +1882,7 @@
 | <=1996 | [Packed FLC film (Stargunner)](formats/s/stargunner-flc.md) |  | animation | open tool |
 | ~1996 | [Palm bitmap](formats/p/palm-bitmap.md) | palm | raster | library |
 | 1996 | [Paradox (graphics)](formats/p/paradox.md) | mcpp | raster | open tool |
+| >=1996 | [Patternland weaving (PWW)](formats/p/patternland-pww-weaving.md) | pww | vector | original software |
 | 1996 | [PCX2EXE (Arminio Grgic)](formats/p/pcx2exe-arminio-grgic.md) | exe | raster | closed program only |
 | ~1996 | [Pegs](formats/p/pegs.md) | pxs pxa | raster | closed program only |
 | 1996 | [PhotoDeluxe](formats/p/photodeluxe.md) | pdd | raster | open tool |
@@ -2142,6 +2144,7 @@
 | 1998 | [Daikatana / SiN texture (SWL)](formats/d/daikatana-sin-texture.md) | swl | texture | open tool |
 | <=1998 | [DemonStar GLB picture](formats/d/demonstar-glb.md) | glb | game graphics, sprite or bitmap font | open tool |
 | 1998 | [Dia](formats/d/dia.md) | dia | vector | open tool |
+| <=1998 | [DigiStitch pattern (PTN)](formats/d/digistitch-pattern.md) | ptn | vector | closed program only |
 | ~1998 | [DIV Games Studio](formats/d/div-games-studio.md) | map fpg pal fnt | game graphics, sprite or bitmap font | open tool |
 | 1998 | [DjVu](formats/d/djvu.md) | djvu djv iw4 iw44 | raster | library |
 | >=1998 | [Dreamcast VMS icon and eyecatch](formats/d/dreamcast-vms-icon.md) | vms vmi dci | raster, icon or cursor, animation | open tool |
@@ -2257,6 +2260,7 @@
 | <=1998 | [StarCraft terrain tiles (CV5, VX4, VR4 and WPE)](formats/s/starcraft-terrain-tiles.md) | cv5 vx4 vx4ex vr4 vf4 wpe | game graphics, sprite or bitmap font | open tool |
 | ~1998 | [Starlight Xpress SX raw](formats/s/starlight-xpress-sx-raw.md) |  | scientific or geospatial | closed program only |
 | 1998 | [STiNG](formats/s/sting.md) | stn | raster | closed program only |
+| <=1998 | [Stitch Crafts Gold chart (SCW)](formats/s/stitch-craft-gold.md) | scw | vector | closed program only |
 | <=1998 | [Stork proofing image](formats/s/stork-cmyk.md) | pre idx tab | raster | closed program only |
 | 1998 | [T.38 fax stream](formats/t/t-38-fax.md) | t38 | fax or scanned page | nothing found |
 | ~1998 | [Terragen terrain](formats/t/terragen-terrain.md) | ter | scientific or geospatial | open tool |
@@ -2300,6 +2304,7 @@
 | <=1999 | [ASCII Header Format (AHF)](formats/a/ascii-header-format-ahf.md) | ahf | raster, scientific or geospatial | open tool |
 | ~1999 | [Atari 8-bit The Last Word font](formats/a/atari-8-bit-the-last-word-font.md) | f80 | game graphics, sprite or bitmap font | open tool |
 | ~1999 | [Axialis ScreenSaver Producer](formats/a/axialis-screensaver-producer.md) | ssp | document, catalogue or container | nothing found |
+| <=1999 | [Bernina ART and ARX embroidery](formats/b/bernina-art-embroidery.md) | art art42 arx | vector | closed program only |
 | ~1999 | [Blue Scan drawing](formats/b/blue-scan-drawing.md) | blsc | vector | nothing found |
 | <=1999 | [BVH (Biovision Hierarchy)](formats/b/bvh-biovision-hierarchy.md) | bvh | 3D model or scene, animation | open tool |
 | <=1999 | [Chef's Luv Shack EXP textures](formats/c/chefs-luv-shack-exp.md) | exp | texture | open tool |
@@ -2335,6 +2340,7 @@
 | 1999 | [Geom (Paul Bourke)](formats/g/geom-paul-bourke.md) | geom | 3D model or scene | documentation only |
 | ~1999 | [GIMP Animated Brush](formats/g/gimp-animated-brush.md) | gih | raster | open tool |
 | ~1999 | [GlowIcons](formats/g/glowicons.md) | info | icon or cursor | library |
+| <=1999 | [GMI ELA embroidery](formats/g/gmi-ela-embroidery.md) | ela | vector | closed program only |
 | <=1999 | [Gorky 17 SPR sprites](formats/g/gorky-17-spr.md) | spr | game graphics, sprite or bitmap font | open tool |
 | <=1999 | [Greg Hood triangle file (TRIA and TRIB)](formats/g/greg-hood-triangles.md) | tria trib | 3D model or scene | open tool |
 | <=1999 | [h.m.p CBF and MBP picture](formats/h/hmp-cbf.md) | cbf mbp | raster | open tool |
@@ -2409,6 +2415,7 @@
 | <=1999 | [Westwood voxel movement (HVA)](formats/w/westwood-hva.md) | hva | animation | open tool |
 | <=1999 | [WinOSi scene (VMODEL)](formats/w/winosi-vmodel.md) | vmd | 3D model or scene | open tool |
 | <=1999 | [WIPO ST.33 facsimile file](formats/w/wipo-st33.md) | pat | fax or scanned page | nothing found |
+| <=1999 | [X-Stitch pattern (XSW)](formats/x/x-stitch-pattern.md) | xsw | vector | original software |
 | <=1999 | [Zipper Interactive game world (gamez.zbd)](formats/z/zipper-gamez-zbd.md) | zbd | 3D model or scene | open tool |
 | <=1999 | [Zone BM_ picture](formats/z/zone-bm.md) | bm_ | raster | open tool |
 | ~2000 | [3D Browser Pro catalogue](formats/0-9/3d-browser-pro-catalogue.md) | obv | document, catalogue or container | closed program only |
@@ -2443,6 +2450,7 @@
 | <=2000 | [DiceSystem RBP picture](formats/d/dicesystem-rbp.md) | rbp | raster | open tool |
 | <=2000 | [Die Hard Trilogy 2 TB textures](formats/d/die-hard-trilogy-2-tb.md) | tb | texture | open tool |
 | <=2000 | [E-Icons theme](formats/e/e-icons-theme.md) | eit ei_ | icon or cursor | original software |
+| <=2000 | [EasyGrapher chart (EGX)](formats/e/easygrapher-pattern.md) | egx bkx | vector | closed program only |
 | 2000 | [Eet archive](formats/e/eet-archive.md) | eet edj | document, catalogue or container, raster | library |
 | <=2000 | [EGG picture package (Ducks)](formats/d/ducks-egg.md) | egg | document, catalogue or container, game graphics, sprite or bitmap font | open tool |
 | 2000 | [Elecard Wavelet Image](formats/e/elecard-wavelet-image.md) | wlt | raster | closed program only |
@@ -2685,6 +2693,7 @@
 | <=2002 | [Overflow MainSystem BGD background](formats/o/overflow-mainsystem-bgd.md) | bgd | raster | open tool |
 | <=2002 | [Overflow MANP animation](formats/o/overflow-manp.md) | manp | animation | open tool |
 | <=2002 | [Panda3D egg](formats/p/panda3d-egg.md) | egg | 3D model or scene, animation | open tool |
+| <=2002 | [PC Quilter path (TXT)](formats/p/pc-quilter-path.md) | txt | vector | closed program only |
 | <=2002 | [Penguin Works PXL picture](formats/p/penguin-works-pxl.md) | pxl | raster | open tool |
 | ~2002 | [Photoshop Thumbnail Cache](formats/p/photoshop-thumbnail-cache.md) | md0 tb0 bc bct | raster | nothing found |
 | <=2002 | [Piles'O'Tiles DXP](formats/p/piles-o-tiles.md) | dxp | game graphics, sprite or bitmap font | original software |
@@ -2729,6 +2738,7 @@
 | 2003 | [Diagram Designer drawing and template palette](formats/d/diagram-designer.md) | ddd ddt | vector | open tool |
 | <=2003 | [Digital Monkey PKT picture](formats/d/digital-monkey-pkt.md) | pkt msk | raster | open tool |
 | <=2003 | [EDAX SPD and SPC](formats/e/edax-spd.md) | spd ipr lsd spc | scientific or geospatial | open tool |
+| <=2003 | [Embird Studio project (EOF)](formats/e/embird-eof-embroidery.md) | eof | vector | closed program only |
 | <=2003 | [ExHIBIT GYU picture](formats/e/exhibit-gyu.md) | gyu lvg | raster | open tool |
 | <=2003 | [FaceGen face and head model (FG, EGT, EGM, TRI)](formats/f/facegen-face.md) | fg egt egm tri ctl | 3D model or scene, texture | library |
 | ~2003 | [Fenix / BennuGD map](formats/f/fenix-bennugd-map.md) | map fpg | game graphics, sprite or bitmap font | open tool |
@@ -2782,6 +2792,7 @@
 | <=2003 | [Pixel Studio (FileStream)](formats/p/pixel-studio.md) | ibw | raster | closed program only |
 | <=2003 | [Project-μ GAM picture](formats/p/project-myu-gam.md) | gam | raster | open tool |
 | 2003 | [PSB](formats/p/psb.md) | psb | raster | library |
+| <=2003 | [Puntotek pattern (PTK)](formats/p/puntotek-pattern.md) | ptk | vector | closed program only |
 | <=2003 | [Pure3D file (P3D)](formats/p/pure3d-p3d.md) | p3d | 3D model or scene, animation, texture | open tool |
 | <=2003 | [RealJukebox and RealOne Skin](formats/r/realjukebox-skin.md) | rjs | raster, document, catalogue or container | closed program only |
 | <=2003 | [Rina RAD picture](formats/r/rina-rad.md) | rad | raster | open tool |
@@ -2830,6 +2841,7 @@
 | <=2004 | [Babya Color Collection (BBC)](formats/b/babya-color-collection.md) | bbc | document, catalogue or container | closed program only |
 | 2004 | [BigTIFF](formats/b/bigtiff.md) | tif tiff btf tf8 | raster | library |
 | <=2004 | [BrilliantPhoto database (BPTHUMBDATA)](formats/b/brilliantphoto-thumbnails.md) | bpthumbdata | document, catalogue or container | closed program only |
+| <=2004 | [Brother PEL and PEM Design Center files](formats/b/brother-pel-pem-design-center.md) | pel pem | raster, vector | closed program only |
 | 2004 | [Canon RAW 2](formats/c/canon-raw-2.md) | cr2 | camera raw | library |
 | ~2004 | [Casio BAY raw](formats/c/casio-bay-raw.md) | bay | camera raw | open tool |
 | <=2004 | [City of Heroes TEXTURE](formats/c/city-of-heroes-texture.md) | texture | texture | open tool |
@@ -2850,6 +2862,7 @@
 | <=2004 | [Ford Racing 3 DXT3 texture](formats/f/ford-racing-3-dxt3.md) | dxt3 | texture | open tool |
 | ?2004 | [Foto-Mosaic-Edda Database](formats/f/foto-mosaic-edda-database.md) | dat idx fmedb | document, catalogue or container | closed program only |
 | <=2004 | [Glest model (G3D)](formats/g/glest-g3d.md) | g3d | 3D model or scene | open tool |
+| <=2004 | [Great Notions GNC embroidery](formats/g/great-notions-gnc-embroidery.md) | gnc | vector | closed program only |
 | <=2004 | [HP-49 OpenFire GRO2 / GRO4](formats/h/hp-49-openfire-gro2-gro4.md) | gro2 gro4 | raster | closed program only |
 | ~2004 | [IIQ](formats/i/iiq.md) | iiq tif cap | camera raw | library |
 | <=2004 | [ImageForge PRO graphic objects (IFO)](formats/i/imageforge-pro-objects.md) | ifo | vector | closed program only |
@@ -2870,6 +2883,7 @@
 | <=2004 | [MD5 mesh and animation](formats/m/md5-mesh-and-animation.md) | md5mesh md5anim md5camera | 3D model or scene, animation | open tool |
 | <=2004 | [Michigan: Report from Hell TME textures](formats/m/michigan-report-from-hell-tme.md) | tme gmd gmf | texture | open tool |
 | <=2004 | [MSH model (RF Online)](formats/r/rf-online-msh.md) | msh | 3D model or scene | open tool |
+| <=2004 | [mySewnet Cross Stitcher design (KRZ)](formats/m/mysewnet-cross-stitcher-krz.md) | krz | vector | closed program only |
 | 2004 | [NeatReceipts](formats/n/neatreceipts.md) | nrx nrf nrt | document, catalogue or container | nothing found |
 | <=2004 | [Nexus: The Jupiter Incident TEX texture](formats/n/nexus-the-jupiter-incident-tex.md) | tex | texture | open tool |
 | ~2004 | [Nikon LIM](formats/n/nikon-lim.md) | lim | scientific or geospatial | open tool |
@@ -2896,8 +2910,10 @@
 | <=2004 | [Riot Engine texture (The Suffering)](formats/r/riot-engine-texture.md) | tdu sdu | texture | open tool |
 | ~2004 | [SAGA GIS binary grid](formats/s/saga-gis-binary-grid.md) | sdat sgrd | scientific or geospatial | open tool |
 | <=2004 | [Sensofar PLu](formats/s/sensofar-plu.md) | plu apx | scientific or geospatial | open tool |
+| <=2004 | [Singer Futura FHE embroidery](formats/s/singer-futura-fhe.md) | fhe | vector | closed program only |
 | <=2004 | [SKIN mesh (Yulgang, Scions of Fate)](formats/y/yulgang-skin.md) | skin | 3D model or scene | open tool |
 | <=2004 | [SkinCrafter skin](formats/s/skincrafter-skin.md) | skf | document, catalogue or container | original software |
+| <=2004 | [Stitch & Motif Maker knitting chart (SMM)](formats/s/stitch-motif-maker-smm.md) | smm | vector | closed program only |
 | <=2004 | [Street Racing Syndicate mesh (ARC_VERTS)](formats/s/street-racing-syndicate-mesh.md) | arc_verts arc_faces | 3D model or scene | open tool |
 | <=2004 | [Surface Imaging Systems (SIScan)](formats/s/sis-siscan.md) | sis | scientific or geospatial | open tool |
 | <=2004 | [The Chronicles of Riddick XTC texture](formats/r/riddick-xtc-texture.md) | xtc | texture | open tool |
@@ -2971,6 +2987,8 @@
 | <=2005 | [Sonic Rush sprite (BAC)](formats/s/sonic-rush-bac.md) | bac | animation, game graphics, sprite or bitmap font | open tool |
 | 2005 | [Sony SR2](formats/s/sony-sr2.md) | sr2 | camera raw | library |
 | ~2005 | [SRF (Garmin vehicle)](formats/s/srf-garmin-vehicle.md) | srf | raster | library |
+| <=2005 | [Stoll M1plus pattern (MDV)](formats/s/stoll-m1plus-mdv.md) | mdv | vector | closed program only |
+| <=2005 | [Stoll machine program (SIN, JAC, SET, SETX)](formats/s/stoll-machine-program.md) | sin jac set setx | vector | closed program only |
 | 2005 | [StuffIt Image Format](formats/s/stuffit-image-format.md) | sif | document, catalogue or container | nothing found |
 | <=2005 | [Surface Data File (SDF)](formats/s/surfstand-sdf.md) | sdf sdfa | scientific or geospatial | open tool |
 | ~2005 | [Symbian MIF icons](formats/s/symbian-mif-icons.md) | mif | icon or cursor | nothing found |
@@ -2994,6 +3012,7 @@
 | ~2006 | [AWD (Artweaver)](formats/a/awd-artweaver.md) | awd | raster | closed program only |
 | 2006 | [BAG (Bathymetry Attributed Grid)](formats/b/bag-bathymetry-attributed-grid.md) | bag | scientific or geospatial | open tool |
 | <=2006 | [BANANA Shu-Shu MAG](formats/b/banana-shu-shu-mag.md) | mag | raster | open tool |
+| <=2006 | [BERNINA Quilter ARQ](formats/b/bernina-arq-quilt.md) | arq | vector | closed program only |
 | <=2006 | [Bruns EENC](formats/b/bruns-eenc.md) | brs png bmp | raster | open tool |
 | ~2006 | [C64 Boogie Down Paint](formats/c/c64-boogie-down-paint.md) | bdp | raster | open tool |
 | ~2006 | [C64 MUFLI Editor](formats/c/c64-mufli-editor.md) | muf mup | raster | open tool |
@@ -3081,14 +3100,17 @@
 | <=2007 | [Caramel BOX FCB (fcb1)](formats/c/caramel-box-fcb.md) | fcb | raster | open tool |
 | 2007 | [CgBI](formats/c/cgbi.md) | png | raster | open tool |
 | <=2007 | [Compucon EMF embroidery](formats/c/compucon-emf-embroidery.md) | emf | vector, raster | closed program only |
+| <=2007 | [CompuQuilter quilting paths (CQP, CMD)](formats/c/compuquilter-cqp.md) | cqp cmd | vector | closed program only |
 | <=2007 | [COSMOS WashU image](formats/c/cosmos-washu.md) | wu | raster, scientific or geospatial | open tool |
 | <=2007 | [Cotton Club LMG picture](formats/c/cotton-club-lmg.md) | lmg | raster | open tool |
 | <=2007 | [Crazy Machines 2 FTEXTURE](formats/c/crazy-machines-2-ftexture.md) | ftexture | texture | open tool |
 | <=2007 | [Design and Print Business Edition document](formats/d/design-and-print-business-edition.md) | pvn | document, catalogue or container | original software |
 | <=2007 | [GE amorphous silicon detector image](formats/g/ge-amorphous-silicon-detector.md) |  | scientific or geospatial | open tool |
+| <=2007 | [Generations GEN embroidery](formats/g/generations-gen-embroidery.md) | gen | vector | closed program only |
 | <=2007 | [GeoConcept map and export](formats/g/geoconcept.md) | gcm gcr gxt gct | vector, scientific or geospatial | open tool |
 | <=2007 | [GIFTI surface](formats/g/gifti.md) | gii | 3D model or scene, scientific or geospatial | open tool |
 | <=2007 | [Hamamatsu HiPic image (ITEX)](formats/h/hamamatsu-hipic.md) | img tif | scientific or geospatial | open tool |
+| <=2007 | [Husqvarna DHV embroidery](formats/h/husqvarna-dhv-embroidery.md) | dhv | vector | closed program only |
 | <=2007 | [Ikura GDL GGA picture](formats/i/ikura-gdl-gga.md) | gg0 gg1 gg2 gg3 | raster | open tool |
 | <=2007 | [Ikura GDL GGD picture](formats/i/ikura-gdl-ggd.md) | ggd drg dgd | raster | open tool |
 | <=2007 | [Ikura GDL GGP picture](formats/i/ikura-gdl-ggp.md) | ggp gg | raster | open tool |
@@ -3100,6 +3122,7 @@
 | <=2007 | [Maxthon 2 skin](formats/m/maxthon-2-skin.md) | ini | document, catalogue or container | open tool |
 | <=2007 | [MT Framework texture (Capcom)](formats/c/capcom-mt-framework-tex.md) | tex | texture | open tool |
 | <=2007 | [MyScript Notes page](formats/m/myscript-notes.md) | notes | vector | open tool |
+| <=2007 | [mySewnet machine font (VF3)](formats/m/mysewnet-vf3-font.md) | vf3 | vector | closed program only |
 | <=2007 | [Nitro Stunt Racing TEX texture](formats/n/nitro-stunt-racing-tex.md) | tex | texture | open tool |
 | ~2007 | [NumPy NPY / NPZ](formats/n/numpy-npy.md) | npy npz | scientific or geospatial | open tool |
 | <=2007 | [OLPC 565](formats/o/olpc-565.md) | 565 | raster | open tool |
@@ -3107,6 +3130,7 @@
 | 2007 | [Paint-by-number puzzle XML (webpbn)](formats/w/webpbn-xml-puzzle.md) | xml | raster, vector | open tool |
 | <=2007 | [PerkinElmer UltraVIEW](formats/p/perkinelmer-ultraview.md) | tim cfg htm csv zpo ano rec | scientific or geospatial | open tool |
 | 2007 | [Pixel Perfect](formats/p/pixel-perfect.md) | pp ppp | raster | open tool |
+| <=2007 | [PixelHobby design (PHD)](formats/p/pixelhobby-phd.md) | phd | vector | closed program only |
 | <=2007 | [Pocket Tunes skin](formats/p/pocket-tunes-skin.md) | pdb xml | document, catalogue or container | closed program only |
 | <=2007 | [Professor Layton animation (.arc, .arj)](formats/l/layton-animation.md) | arc arj | animation, game graphics, sprite or bitmap font | open tool |
 | <=2007 | [Professor Layton background (.arc, .bgx, .arb)](formats/l/layton-background.md) | arc bgx arb | raster | open tool |
@@ -3116,6 +3140,7 @@
 | <=2007 | [Quintessential Player skin](formats/q/quintessential-player-skin.md) | qsk qsf | raster, document, catalogue or container | closed program only |
 | 2007 | [RADARSAT-2 product](formats/r/radarsat-2-product.md) | xml tif | scientific or geospatial | open tool |
 | 2007 | [RED R3D](formats/r/red-r3d.md) | r3d | camera raw, video | closed program only |
+| <=2007 | [Saurer SHC embroidery](formats/s/saurer-shc-embroidery.md) | pat | vector | closed program only |
 | 2007 | [Scratch 1 project and sprite](formats/s/scratch-1-project-and-sprite.md) | sb sprite | raster, animation | open tool |
 | <=2007 | [SEGA Rally Revo data file and mesh (SBF)](formats/s/sega-rally-revo-sbf.md) | sbf mesh | 3D model or scene, document, catalogue or container | open tool |
 | <=2007 | [Seraphim CP picture with several frames](formats/s/seraphim-cp3.md) | cp3 | raster, animation | open tool |
@@ -3140,6 +3165,7 @@
 | 2007 | [Uniform Office Format (UOF)](formats/u/uniform-office-format.md) | uop uof | document, catalogue or container, vector | open tool |
 | <=2007 | [Walmart Digital Photo Manager photo message (IPM)](formats/w/walmart-photo-message.md) | ipm | document, catalogue or container | closed program only |
 | <=2007 | [WALTOP Digital Ink Pad page](formats/w/waltop-digital-ink-top.md) | top | vector | open tool |
+| <=2007 | [X-Stitch Designer and Stitch R-XP pattern (PT5, PT6, PT7, RXT)](formats/s/stitch-rxp-pattern.md) | pt5 pt6 pt7 jgg rxt | vector | closed program only |
 | 2007 | [ZXpaintyONE](formats/z/zxpaintyone.md) | zp1 | raster | open tool |
 | ~2008 | [AAI](formats/a/aai.md) | aai | raster | library |
 | <=2008 | [Adobe SING glyphlet (GAI)](formats/a/adobe-sing-glyphlet.md) | gai | vector | closed program only |
@@ -3156,6 +3182,7 @@
 | 2008 | [CityGML](formats/c/citygml.md) | gml | 3D model or scene, scientific or geospatial | open tool |
 | <=2008 | [CMVS engine picture PB3](formats/c/cvns-pb3.md) | pb3 jbp | raster | open tool |
 | <=2008 | [Crash Bandicoot: Mutant Island font](formats/c/crash-mutant-island-font.md) |  | game graphics, sprite or bitmap font | open tool |
+| <=2008 | [Cross Stitch Professional pattern (XSP, XSM)](formats/c/cross-stitch-professional.md) | xsp xsm | vector | closed program only |
 | <=2008 | [Cvns engine mask (MSK0)](formats/c/cvns-msk0.md) | msk | raster | open tool |
 | <=2008 | [Dagor Engine font](formats/d/dagor-engine-font.md) | bin | game graphics, sprite or bitmap font | open tool |
 | <=2008 | [Deep Zoom Image](formats/d/deep-zoom-image.md) | dzi dzc xml | raster | open tool |
@@ -3174,10 +3201,12 @@
 | <=2008 | [KaGuYa AP picture](formats/k/kaguya-ap.md) | bg_ cg_ cgw sp_ aps alp prs | raster | open tool |
 | <=2008 | [KaGuYa APS picture parts](formats/k/kaguya-aps.md) | aps parts ap3 | raster | open tool |
 | <=2008 | [Lambda CLS picture](formats/l/lambda-cls.md) | cls | raster, game graphics, sprite or bitmap font | open tool |
+| <=2008 | [Le Point de Croix d'Edwige pattern (CRX, ACX, MCX, MLX)](formats/p/point-de-croix-edwige-crx.md) | crx acx mcx mlx | vector | closed program only |
 | 2008 | [Leapster Didj texture](formats/l/leapster-didj-tex.md) | tex texs | texture | library |
 | ~2008 | [Leica RWL](formats/l/leica-rwl.md) | rwl | camera raw | library |
 | <=2008 | [Littlest Pet Shop model (FPM)](formats/l/littlest-pet-shop-fpm.md) | fpm | 3D model or scene | open tool |
 | <=2008 | [Lunia mesh (SKINNEDMESH)](formats/l/lunia-skinnedmesh.md) | skinnedmesh | 3D model or scene | open tool |
+| <=2008 | [MacStitch and WinStitch chart (CHART, MOTIF)](formats/u/ursa-chart-motif.md) | chart motif | vector | closed program only |
 | <=2008 | [Magellan BLX](formats/m/magellan-blx.md) | blx | scientific or geospatial | open tool |
 | <=2008 | [MAI pictures (CM, AM and MSK)](formats/m/mai-picture.md) | cmp amp ami msk | raster | open tool |
 | <=2008 | [Marble Engine YB picture](formats/m/marble-yb.md) | prs yb | raster | open tool |
@@ -3204,6 +3233,7 @@
 | <=2008 | [Samsung YP-P2 theme](formats/s/samsung-yp-p2-theme.md) | uci | document, catalogue or container | original software |
 | <=2008 | [SAS5 IAR picture](formats/s/sas5-iar-picture.md) | iar | raster | open tool |
 | <=2008 | [SiroVision 3D image (SJT)](formats/s/sirovision-sjt.md) | sjt | scientific or geospatial | open tool |
+| <=2008 | [StitchCraft chart (SCC)](formats/s/stitchcraft-scc-pattern.md) | scc | vector | closed program only |
 | ?2008 | [STL (ZX Spectrum)](formats/s/stl-zx-spectrum.md) | stl | raster | open tool |
 | 2008 | [TkImg RAW](formats/t/tkimg-raw.md) | raw | raster | open tool |
 | <=2008 | [TopCat SPD picture](formats/t/topcat-spd.md) | spd | raster | open tool |
@@ -3258,6 +3288,7 @@
 | <=2009 | [Leaf YANI animation](formats/l/leaf-yani.md) | ani | animation, raster | open tool |
 | <=2009 | [Liar-soft LIM picture](formats/l/liar-soft-lim.md) | lim | raster | open tool |
 | <=2009 | [Liar-soft WCG picture](formats/l/liar-soft-wcg.md) | wcg | raster | open tool |
+| <=2009 | [Machine Quilting Robot path (MQR)](formats/m/machine-quilting-robot-mqr.md) | mqr | vector | closed program only |
 | <=2009 | [MapVue](formats/m/mapvue.md) | map | scientific or geospatial | open tool |
 | <=2009 | [Marmoset engine mesh (Darkest of Days, MESH)](formats/d/darkest-of-days-mesh.md) | mesh | 3D model or scene | open tool |
 | <=2009 | [Misfit Model 3D model](formats/m/misfit-model-3d-mm3d.md) | mm3d | 3D model or scene | open tool |
@@ -3273,6 +3304,7 @@
 | <=2009 | [PanoramaStudio project (PAP)](formats/p/panoramastudio-project.md) | pap | document, catalogue or container | closed program only |
 | <=2009 | [PicoQuant PicoHarp T3 data (PT3)](formats/p/picoquant-pt3.md) | pt3 | scientific or geospatial | open tool |
 | 2009 | [PlantUML diagram](formats/p/plantuml.md) | puml pu | vector | open tool |
+| <=2009 | [Proel PUM, PMU and ARC embroidery](formats/p/proel-embroidery.md) | pum pmu arc | vector | closed program only |
 | <=2009 | [Rise of Flight model (MGM)](formats/r/rise-of-flight-mgm.md) | mgm | 3D model or scene | open tool |
 | <=2009 | [RMaps, BigPlanet and OsmAnd map database (SQLITEDB)](formats/r/rmaps-sqlitedb.md) | sqlitedb | scientific or geospatial, document, catalogue or container | open tool |
 | <=2009 | [Scooby-Doo! First Frights HNK textures](formats/s/scooby-doo-first-frights-hnk.md) | hnk | texture | open tool |
@@ -3281,6 +3313,7 @@
 | <=2009 | [ShiinaRio MI4 picture](formats/s/shiinario-mi4.md) | mi4 | raster | open tool |
 | <=2009 | [ShiinaRio S25 picture](formats/s/shiinario-s25.md) | s25 | raster | open tool |
 | <=2009 | [Shining Force Feather graphics (CG4, CG8, SC4, SC8, CGT)](formats/s/shining-force-feather-cg4.md) | pac | game graphics, sprite or bitmap font, texture, document, catalogue or container | open tool |
+| <=2009 | [Side Saddle quilting path (SSD)](formats/s/side-saddle-ssd.md) | ssd | vector | closed program only |
 | <=2009 | [SKN and SKL model (League of Legends)](formats/l/league-of-legends-skn.md) | skn skl | 3D model or scene | open tool |
 | ~2009 | [SlideShow for VBXE](formats/s/slideshow-for-vbxe.md) | dap | raster | open tool |
 | <=2009 | [SPIP ASCII](formats/s/spip-ascii.md) | asc | scientific or geospatial | open tool |
@@ -3293,6 +3326,7 @@
 | <=2010 | [AlpineQuest map (AQM)](formats/a/alpinequest-map.md) | aqm | scientific or geospatial, document, catalogue or container | open tool |
 | <=2010 | [Anfatec microscope data](formats/a/anfatec.md) | txt par int | scientific or geospatial | open tool |
 | <=2010 | [Arcania: Gothic 4 static model (BAKEDGEOM)](formats/a/arcania-bakedgeom.md) | bakedgeom | 3D model or scene | open tool |
+| >=2010 | [Art and Stitch design (ANS)](formats/a/art-and-stitch-ans.md) | ans | vector | closed program only |
 | 2010 | [Artdink 2DC character picture](formats/a/artdink-2dc.md) | 2dc | game graphics, sprite or bitmap font | open tool |
 | ?2010 | [Atari 8-bit Multi Color Map (MCM)](formats/a/atari-8-bit-multi-color-map.md) | mcm | raster | open tool |
 | ~2010 | [BCIF](formats/b/bcif.md) | bcif | raster | open tool |
@@ -3453,10 +3487,14 @@
 | <=2012 | [GEMF map archive](formats/g/gemf.md) | gemf | scientific or geospatial, document, catalogue or container | library |
 | <=2012 | [Guild Wars 2 model (MODL)](formats/g/guild-wars-2-model.md) | modl | 3D model or scene | open tool |
 | ~2012 | [Hamamatsu DCIMG](formats/h/hamamatsu-dcimg.md) | dcimg | scientific or geospatial | open tool |
+| <=2012 | [Hiraoka DAT embroidery](formats/h/hiraoka-dat-embroidery.md) | dat | vector | closed program only |
+| <=2012 | [Hiraoka VEP embroidery](formats/h/hiraoka-vep-embroidery.md) | vep | vector | closed program only |
 | ~2012 | [IHO S-102 bathymetric surface](formats/i/iho-s-102-bathymetric-surface.md) | h5 | scientific or geospatial | open tool |
 | ~2012 | [ImageZero](formats/i/imagezero.md) |  | raster | open tool |
 | <=2012 | [IMG0 texture (Lone Survivor)](formats/l/lone-survivor-img0.md) | tex | texture | open tool |
 | <=2012 | [Infinity Engine Enhanced Edition font (FNT)](formats/i/infinity-engine-ee-fnt.md) | fnt | game graphics, sprite or bitmap font | nothing found |
+| <=2012 | [KG-Chart cross stitch chart (STH)](formats/k/kg-chart-sth-pattern.md) | sth sthbw sthmb | vector | closed program only |
+| <=2012 | [Laesser MST embroidery](formats/l/laesser-mst-embroidery.md) | mst | vector | closed program only |
 | <=2012 | [Legend of Grimrock model (MODEL)](formats/l/legend-of-grimrock-model.md) | model | 3D model or scene | open tool |
 | 2012 | [Lytro LFP](formats/l/lytro-lfp.md) | lfp lfr | camera raw | open tool |
 | <=2012 | [MakerBot S3G and X3G toolpath](formats/m/makerbot-s3g-x3g.md) | s3g x3g | 3D model or scene | open tool |
@@ -3479,12 +3517,14 @@
 | ~2012 | [Raw Media Format (RMF)](formats/r/raw-media-format.md) | rmf | camera raw | library |
 | <=2012 | [Roleplaying City Map Generator city](formats/c/city-map-generator-sgs.md) | sgs | vector | nothing found |
 | <=2012 | [Rune Factory 4 Special texture](formats/r/rune-factory-4-special-texture.md) | texture | texture | open tool |
+| <=2012 | [Saurer SLC embroidery (SAS, PLS)](formats/s/saurer-slc-embroidery.md) | sas pls | vector | closed program only |
 | <=2012 | [Scarlet Legacy model (BSM)](formats/s/scarlet-legacy-bsm.md) | bsm | 3D model or scene | open tool |
 | <=2012 | [SeeYou map description file](formats/s/seeyou-map-description-mds.md) | mds | scientific or geospatial, document, catalogue or container | closed program only |
 | 2012 | [SPECTRA screen (ZX Spectrum)](formats/s/spectra-zx-spectrum.md) | bin | raster | closed program only |
 | <=2012 | [SPIF](formats/s/spif.md) | spif | raster | open tool |
 | <=2012 | [STEX texture (Atlus)](formats/a/atlus-stex.md) | stex | texture | open tool |
 | <=2012 | [The Simpsons: Tapped Out picture (.rgb)](formats/s/simpsons-tapped-out-rgb.md) | rgb | raster, game graphics, sprite or bitmap font, texture | open tool |
+| <=2012 | [Time & Space MJD embroidery](formats/t/time-and-space-mjd-embroidery.md) | mjd | vector | closed program only |
 | <=2012 | [TomTom raster map (SAT)](formats/t/tomtom-sat.md) | sat | scientific or geospatial | open tool |
 | <=2012 | [TTPod skin (TSK)](formats/t/ttpod-skin.md) | tsk | raster, document, catalogue or container | original software |
 | <=2012 | [Valve DMX (Data Model Exchange)](formats/v/valve-dmx-data-model-exchange.md) | dmx | 3D model or scene, animation | open tool |
@@ -3513,6 +3553,7 @@
 | <=2013 | [Kolor Raw](formats/k/kolor-raw.md) | kro | raster | open tool |
 | <=2013 | [LRIT and HRIT weather satellite files](formats/l/lrit-hrit.md) | lrit hrit | scientific or geospatial | open tool |
 | >=2013 | [Marq's PETSCII editor picture](formats/m/marq-petscii-editor.md) | c | text or character art, animation | open tool |
+| <=2013 | [mySewnet Digitizing EDO design](formats/m/mysewnet-edo-embroidery.md) | edo | vector, raster | closed program only |
 | <=2013 | [NanoMagnetics NMI](formats/n/nanomagnetics-nmi.md) | nmi | scientific or geospatial | open tool |
 | ~2013 | [Nitrogen Fingers Text](formats/n/nitrogen-fingers-text.md) | nft | text or character art | open tool |
 | 2013 | [Open Game Engine Exchange (OpenGEX)](formats/o/opengex.md) | ogex | 3D model or scene, animation | open tool |
@@ -3529,6 +3570,7 @@
 | 2013 | [RGF (LEGO Mindstorms EV3)](formats/r/rgf-lego-mindstorms-ev3.md) | rgf | raster | library |
 | <=2013 | [RLEINC packed tiles](formats/r/rleinc-packed-tiles.md) |  | raster, game graphics, sprite or bitmap font | nothing found |
 | <=2013 | [S94](formats/s/s94-stm.md) | s94 | scientific or geospatial | open tool |
+| <=2013 | [Sierra DSG embroidery design](formats/s/sierra-dsg-embroidery.md) | dsg | vector | closed program only |
 | <=2013 | [Source 2 compiled model and mesh (VMDL_C, VMESH_C)](formats/s/source-2-model-and-mesh.md) | vmdl_c vmesh_c | 3D model or scene | open tool |
 | <=2013 | [Tagged Spot File](formats/t/tagged-spot-file.md) | tsf | scientific or geospatial | open tool |
 | <=2013 | [Tescan SEM images](formats/t/tescan-sem.md) | tif hdr | scientific or geospatial | open tool |
@@ -3602,6 +3644,7 @@
 | <=2015 | [LIDIL (HP DeskJet)](formats/l/lidil-hp-deskjet.md) |  | raster | nothing found |
 | 2015 | [Lottie](formats/l/lottie.md) | json | vector | open tool |
 | <=2015 | [MapInfo Multi-Resolution Raster](formats/m/mapinfo-multi-resolution-raster.md) | mrr | scientific or geospatial, raster | closed program only |
+| <=2015 | [Oklahoma Embroidery OEF](formats/o/oklahoma-oef-embroidery.md) | oef | vector | closed program only |
 | 2015 | [PHM](formats/p/phm.md) | phm | raster | library |
 | 2015 | [PICO-8 cartridge PNG](formats/p/pico-8-cartridge-png.md) | p8.png | game graphics, sprite or bitmap font | library |
 | <=2015 | [PixelStyle project](formats/p/pixelstyle-psdb.md) | psdb | raster, vector | open tool |
@@ -3614,6 +3657,7 @@
 | 2015 | [SXG (ZX Spectrum)](formats/s/sxg-zx-spectrum.md) | sxg | raster | open tool |
 | <=2015 | [TGV (EFL texture)](formats/e/efl-tgv.md) | tgv | texture | library |
 | <=2015 | [Topcon OCT file (FDA, FDS)](formats/t/topcon-fda-fds.md) | fda fds | scientific or geospatial | library |
+| <=2015 | [VP4 embroidery](formats/v/vp4-embroidery.md) | vp4 | vector | closed program only |
 | <=2015 | [World of Warships geometry (.geometry)](formats/w/world-of-warships-geometry.md) | geometry | 3D model or scene | open tool |
 | <=2015 | [XQX (HP LaserJet)](formats/x/xqx-hp-laserjet.md) |  | raster | open tool |
 | <=2015 | [XYZprinting print file (3W)](formats/x/xyzprinting-3w.md) | 3w | 3D model or scene | open tool |
@@ -3630,6 +3674,7 @@
 | ~2016 | [Commodore VIC-20 Best Paint](formats/c/commodore-vic-20-best-paint.md) | bp | raster | open tool |
 | <=2016 | [Dead Rising 4 BCT texture](formats/d/dead-rising-4-bct.md) | bct | texture | open tool |
 | <=2016 | [Dektak OPDx](formats/d/dektak-opdx.md) | opdx xml | scientific or geospatial | open tool |
+| <=2016 | [EmbroideryWare STICH embroidery](formats/s/stich-embroidery.md) | stich | vector | closed program only |
 | 2016 | [Farbfeld](formats/f/farbfeld.md) | ff | raster | library |
 | 2016 | [Figma FIG](formats/f/figma-fig.md) | fig | vector | open tool |
 | <=2016 | [Fit2D binary data](formats/f/fit2d-binary.md) | f2d | scientific or geospatial | open tool |
@@ -3652,6 +3697,7 @@
 | <=2016 | [Orbiter elevation tile](formats/o/orbiter-elevation-tile.md) | elv | scientific or geospatial | open tool |
 | <=2016 | [Orbiter planet texture](formats/o/orbiter-planet-texture.md) | tex tree bin | texture, document, catalogue or container | open tool |
 | 2016 | [Perfect Pix](formats/p/perfect-pix.md) | pph odd eve rwo rwe pct | raster | open tool |
+| <=2016 | [Pulse PXF embroidery](formats/p/pulse-pxf-embroidery.md) | pxf pof ped kwk psf | vector | closed program only |
 | <=2016 | [SDF package with textures (Snowdrop engine)](formats/s/snowdrop-sdf.md) | sdftoc sdfdata | document, catalogue or container, texture | open tool |
 | <=2016 | [Semper unformatted file](formats/s/semper-unf.md) | unf | scientific or geospatial | open tool |
 | <=2016 | [SIOS nanomeasuring machine profiles](formats/s/sios-nmm.md) | dsc dat | scientific or geospatial | open tool |
@@ -3722,6 +3768,7 @@
 | <=2018 | [Zpng](formats/z/zpng.md) | zpng | raster | open tool |
 | 2019 | [Adobe Aero experience](formats/a/adobe-aero-real.md) | real | 3D model or scene, document, catalogue or container | closed program only |
 | 2019 | [Basis Universal](formats/b/basis-universal.md) | basis | texture | open tool |
+| <=2019 | [Brother BAS sewing data](formats/b/brother-bas-sew.md) | sew | vector | closed program only |
 | 2019 | [Brunsli](formats/b/brunsli.md) |  | raster | open tool |
 | <=2019 | [Corning Tropel UltraSort](formats/c/corning-tropel.md) | ttf csv | scientific or geospatial | open tool |
 | <=2019 | [Facet XDR](formats/f/facet-xdr.md) | xdr | scientific or geospatial, 3D model or scene | closed program only |
@@ -3730,6 +3777,7 @@
 | 2019 | [HEJ2 / JPEG 2000 in HEIF](formats/h/hej2-jpeg-2000-in-heif.md) | hej2 hsj2 | raster, animation | open tool |
 | 2019 | [HTJ2K](formats/h/htj2k.md) | jph jhc | raster | open tool |
 | <=2019 | [J.A.C.K. map (JMF)](formats/j/jackhammer-map-jmf.md) | jmf | 3D model or scene | open tool |
+| <=2019 | [Janome CLF embroidery layout](formats/j/janome-clf-embroidery.md) | clf | vector | original software |
 | 2019 | [JPEG XS](formats/j/jpeg-xs.md) | jxs jxsc jxsi jxss | raster | open tool |
 | 2019 | [MIAF](formats/m/miaf.md) |  | raster | library |
 | ~2019 | [Pixelorama PXO](formats/p/pixelorama-pxo.md) | pxo | animation | open tool |
@@ -3746,6 +3794,7 @@
 | 2020 | [dotLottie](formats/d/dotlottie.md) | lottie | vector | open tool |
 | <=2020 | [EMPAD](formats/e/empad.md) | raw xml | scientific or geospatial | open tool |
 | >=2020 | [Excalidraw drawing](formats/e/excalidraw.md) | excalidraw | vector | open tool |
+| <=2020 | [Grace Pattern File (GPF)](formats/g/grace-pattern-file.md) | gpf | vector | closed program only |
 | 2020 | [H.266 / VVC video](formats/v/vvc-video.md) | 266 vvc h266 | video | open tool |
 | <=2020 | [INKATLAS texture atlas (Cyberpunk 2077)](formats/c/cyberpunk-2077-inkatlas.md) | inkatlas | texture | open tool |
 | 2020 | [JPEG Pleno](formats/j/jpeg-pleno.md) |  | raster | open tool |
@@ -3753,25 +3802,32 @@
 | 2020 | [nuru image](formats/n/nuru-image.md) | nui nup | text or character art | open tool |
 | ~2020 | [OME-Zarr / NGFF](formats/o/ome-zarr-ngff.md) | zarr | scientific or geospatial | open tool |
 | <=2020 | [Phenom ELID](formats/p/phenom-elid.md) | elid | scientific or geospatial | open tool |
+| <=2020 | [QDATA quilting file](formats/q/qdata-quilting-file.md) | qdata | vector | closed program only |
 | ~2020 | [Rive](formats/r/rive.md) | riv | vector | open tool |
 | 2020 | [Separations output format](formats/s/separations-output-format.md) |  | raster | open tool |
 | <=2020 | [Supercell model (SCW)](formats/s/supercell-scw.md) | scw | 3D model or scene | open tool |
 | 2020 | [TeXnicard image mask](formats/t/texnicard-image-mask.md) |  | raster | open tool |
 | ~2020 | [WebP 2](formats/w/webp-2.md) | wp2 | raster | open tool |
 | <=2020 | [XBM texture (Cyberpunk 2077)](formats/c/cyberpunk-2077-xbm.md) | xbm | texture | open tool |
+| <=2020 | [XY quilting path](formats/x/xy-quilting-path.md) | xy | vector | closed program only |
+| <=2021 | [Click2Stitch C2S embroidery](formats/c/click2stitch-c2s-embroidery.md) | c2s | vector | closed program only |
+| <=2021 | [DQP quilting file](formats/q/quilting-dqp.md) | dqp | vector | closed program only |
 | <=2021 | [Effekseer model](formats/e/effekseer-model.md) | efkmodel | 3D model or scene | open tool |
 | ~2021 | [eLeMeNt ZX (HGFX / HiResColor)](formats/e/element-zx.md) | hgl hgh shr hrc 546 skl xkl hrx | raster | open tool |
 | <=2021 | [Frostbite texture](formats/f/frostbite-texture.md) |  | texture | open tool |
 | <=2021 | [IconVG](formats/i/iconvg.md) | ivg | vector | open tool |
 | 2021 | [JPEG XL](formats/j/jpeg-xl.md) | jxl | raster, animation | library |
 | 2021 | [KTX2](formats/k/ktx2.md) | ktx2 | texture | open tool |
+| <=2021 | [LDF quilting file](formats/q/quilting-ldf.md) | ldf | vector | closed program only |
 | <=2021 | [pgAdmin ERD project](formats/p/pgadmin-erd.md) | pgerd | vector | open tool |
 | ~2021 | [PMTiles](formats/p/pmtiles.md) | pmtiles | scientific or geospatial | open tool |
+| <=2021 | [Pro-Stitcher HQW quilting file](formats/p/pro-stitcher-hqw.md) | hqw | vector | closed program only |
 | <=2021 | [PS-PPT](formats/p/park-ps-ppt.md) | ps-ppt | scientific or geospatial | open tool |
 | <=2021 | [QMK Quantum Font Format](formats/q/qmk-qff.md) | qff | game graphics, sprite or bitmap font | open tool |
 | <=2021 | [QMK Quantum Graphics Format](formats/q/qmk-qgf.md) | qgf | raster, animation | open tool |
 | 2021 | [Quite OK Image Format](formats/q/quite-ok-image-format.md) | qoi | raster | library |
 | <=2021 | [Relic RRTEX texture](formats/r/relic-rrtex.md) | rrtex | texture | open tool |
+| <=2021 | [SLT quilting file](formats/q/quilting-slt.md) | slt | vector | closed program only |
 | <=2021 | [tCam thermal image](formats/t/tcam-thermal-image.md) | tjsn tmjsn | raster, animation | open tool |
 | 2021 | [TinyVG](formats/t/tinyvg.md) | tvg tvgt | vector | open tool |
 | 2021 | [Tldraw](formats/t/tldraw.md) | tldr | vector | open tool |
@@ -3779,8 +3835,10 @@
 | <=2021 | [WRUST Department of Nanometrology](formats/w/wrust-nanometrology.md) | dat | scientific or geospatial | open tool |
 | >=2022 | [Atari ST UIMG](formats/a/atari-st-uimg.md) | bp1 bp2 bp4 bp6 bp8 c01 c16 c24 c02 c04 c06 c08 c32 | raster | open tool |
 | <=2022 | [Bits'N'Picas font (KBITS, KBITX)](formats/b/bits-n-picas-font.md) | kbits kbitx | game graphics, sprite or bitmap font | open tool |
+| <=2022 | [Cross Stitch Paradise chart (DIZE)](formats/c/cross-stitch-paradise-dize.md) | dize | vector | closed program only |
 | <=2022 | [CrysAlisPro CCD characteristics](formats/c/crysalispro-ccd.md) | ccd | scientific or geospatial | open tool |
 | <=2022 | [Garmin Quickdraw Contours](formats/g/garmin-quickdraw-contours.md) | qdc | scientific or geospatial | open tool |
+| <=2022 | [Komtekst CEM embroidery](formats/k/komtekst-cem-embroidery.md) | cem | vector | closed program only |
 | <=2022 | [NTSP and NTSI textures (Hedgehog Engine 2)](formats/h/hedgehog-ntsp.md) | ntsp dds | texture, document, catalogue or container | library |
 | ~2022 | [PIF (Portable Image Format)](formats/p/pif-portable-image-format.md) | pif | raster | open tool |
 | >=2022 | [Playdate compiled image](formats/p/playdate-compiled-image.md) | pdi pdt | raster, game graphics, sprite or bitmap font, animation | open tool |
@@ -3798,12 +3856,12 @@
 | <=2023 | [Merlin MIB](formats/m/merlin-mib.md) | mib | scientific or geospatial | open tool |
 | <=2023 | [Panta Rhei PRZ](formats/p/panta-rhei-prz.md) | prz | scientific or geospatial | open tool |
 | 2023 | [PETSCII BOT](formats/p/petscii-bot.md) | pbot c64 | text or character art, game graphics, sprite or bitmap font | open tool |
+| <=2023 | [Punto PDC embroidery](formats/p/punto-pdc-embroidery.md) | pdc | vector | closed program only |
 | <=2023 | [STALCRAFT texture (OL)](formats/s/stalcraft-ol.md) | ol | texture | open tool |
 | <=2023 | [TpaCAD custom font (FCAD)](formats/t/tpacad-font.md) | fcad | vector | closed program only |
 | <=2023 | [TriVista TVF](formats/t/trivista-tvf.md) | tvf | scientific or geospatial | open tool |
 | 2023 | [Ultra HDR / gain-map JPEG (ISO 21496-1)](formats/u/ultra-hdr-gain-map-jpeg.md) | jpg | raster | library |
 | <=2023 | [Vircon32 texture](formats/v/vircon32-vtex.md) | vtex | texture | open tool |
-| <=2023 | [VP4 embroidery](formats/v/vp4-embroidery.md) | vp4 | vector | closed program only |
 | 2024 | [BitBank Group5 image](formats/b/bitbank-group5.md) | g5 h | raster | open tool |
 | <=2024 | [Cyber Technologies SCAN and SCNX](formats/c/cyber-technologies-scan.md) | scan scnx | scientific or geospatial | open tool |
 | <=2024 | [Delmic HDF5](formats/d/delmic-hdf5.md) | h5 | scientific or geospatial | open tool |
@@ -3819,12 +3877,15 @@
 | 2025 | [eBraille](formats/e/ebraille.md) | ebrl | document, catalogue or container | documentation only |
 | 2025 | [FACTI](formats/f/facti-blockfact.md) | facti | raster, document, catalogue or container | closed program only |
 | 2025 | [JPEG AI](formats/j/jpeg-ai.md) | jaii jais jai | raster, animation | open tool |
+| <=2025 | [Modaris pattern symbol](formats/m/modaris-pattern-symbol.md) | pst | vector | closed program only |
 | 2025 | [PEP (Prediction-Encoded Pixels)](formats/p/pep-prediction-encoded-pixels.md) | pep | raster | open tool |
 | 2025 | [Screen Animation Format (SCA)](formats/s/screen-animation-format-sca.md) | sca | animation | open tool |
+| <=2025 | [Stoll CREATE files (SDPF, SPF and others)](formats/s/stoll-create-files.md) | sdpf spef smf sii sgsf slsf spf spfm1 pal | vector | closed program only |
 | <=2025 | [TopSpin APP5](formats/t/topspin-app5.md) | app5 | scientific or geospatial | open tool |
 | <=2026 | [Advanced Professional Video (APV)](formats/a/advanced-professional-video.md) | apv | video | library |
 | 2026 | [AIMG](formats/a/aimg-ai-media-format.md) | aimg | raster | open tool |
 | 2026 | [AniCraft project](formats/a/anicraft.md) | anicraft | animation, vector | open tool |
+| <=2026 | [Crosstela project](formats/c/crosstela-pattern.md) | crosstela | vector | closed program only |
 | 2026 | [DeckCraft presentation](formats/d/deckcraft.md) | deckcraft slidecraft | document, catalogue or container | open tool |
 | 2026 | [DesignCraft document](formats/d/designcraft.md) | designcraft dcdoc | document, catalogue or container | open tool |
 | 2026 | [EffectCraft project](formats/e/effectcraft-ecproj.md) | ecproj ecprojx | animation | open tool |
@@ -3978,7 +4039,6 @@
 |  | [Armobiles textures](formats/a/armobiles-textures.md) | gtx bmb | texture | open tool |
 |  | [Arsenal Extended Power RGBRLE picture](formats/a/arsenal-rgbrle.md) | rgbrle | raster, game graphics, sprite or bitmap font | open tool |
 |  | [ART (Advanced Rendering Tools, Fuji Xerox)](formats/x/xerox-art.md) |  | document, catalogue or container | closed program only |
-|  | [Art and Stitch design (ANS)](formats/a/art-and-stitch-ans.md) | ans | vector | closed program only |
 |  | [Artdink AGI](formats/a/artdink-agi.md) | agi | raster | open tool |
 |  | [Artdink FAC](formats/a/artdink-fac.md) | fac | raster | open tool |
 |  | [Artdink TAG](formats/a/artdink-tag.md) | tag | raster | open tool |
@@ -4040,9 +4100,7 @@
 |  | [BeF ALO](formats/b/bef-alo.md) | alo | raster | open tool |
 |  | [BeF ALP mask](formats/h/hmp-bef-alp.md) | alp | raster | open tool |
 |  | [BELL-DA packed bitmap](formats/b/bell-da-cp.md) | bmp | raster | open tool |
-|  | [Bernina ART and ARX embroidery](formats/b/bernina-art-embroidery.md) | art art42 arx | vector | closed program only |
 |  | [BERNINA Q-matic quilting path (BQM)](formats/b/bernina-q-matic-bqm.md) | bqm | vector | closed program only |
-|  | [BERNINA Quilter ARQ](formats/b/bernina-arq-quilt.md) | arq | vector | closed program only |
 |  | [Bernina WCN thumbnail](formats/b/bernina-wcn-thumbnail.md) | wcn | raster | closed program only |
 |  | [Bethesda Softworks film (VID)](formats/b/bethesda-vid.md) | vid | video, animation | open tool |
 |  | [BF_Movie frame sequence](formats/e/ethornell-bf-movie.md) | bm | animation | open tool |
@@ -4078,14 +4136,12 @@
 |  | [Broken Sword 5 SDW shadow](formats/b/broken-sword-5-sdw.md) | sdw | raster, game graphics, sprite or bitmap font | open tool |
 |  | [Broken Sword 5 STRM animation](formats/b/broken-sword-5-strm.md) | strm | raster, game graphics, sprite or bitmap font, animation | open tool |
 |  | [Broken Sword: The Director's Cut graphics](formats/b/broken-sword-directors-cut-graphics.md) | bm16 back face fg16 fore spr4 spr8 spra | raster, game graphics, sprite or bitmap font, animation | open tool |
-|  | [Brother BAS sewing data](formats/b/brother-bas-sew.md) | sew | vector | closed program only |
 |  | [Brother BFN and PEF embroidery fonts](formats/b/brother-bfn-embroidery-font.md) | bfn pef | vector | closed program only |
 |  | [Brother embroidery file (BDF)](formats/b/brother-bdf-embroidery.md) | bdf | vector | closed program only |
 |  | [Brother FCM cutting data](formats/b/brother-fcm-cutting.md) | fcm | vector | open tool |
 |  | [Brother HBP printer raster](formats/b/brother-hbp.md) |  | raster | nothing found |
 |  | [Brother KH-930 and KH-940 pattern disk](formats/b/brother-kh930-pattern-disk.md) | dat img | raster | open tool |
 |  | [Brother P-touch / QL raster](formats/b/brother-p-touch-raster.md) | prn bin | raster | open tool |
-|  | [Brother PEL and PEM Design Center files](formats/b/brother-pel-pem-design-center.md) | pel pem | raster, vector | closed program only |
 |  | [Brother PEN stitch data](formats/b/brother-pen-embroidery.md) | pen | vector | open tool |
 |  | [Brother PHB embroidery](formats/b/brother-phb-embroidery.md) | phb | vector | open tool |
 |  | [Brother PHC embroidery](formats/b/brother-phc-embroidery.md) | phc | vector | open tool |
@@ -4153,7 +4209,6 @@
 |  | [City of Dreams model (GCF)](formats/c/city-of-dreams-gcf.md) | gcf | 3D model or scene | open tool |
 |  | [Claris CAD drawing](formats/c/claris-cad-drawing.md) |  | vector | closed program only |
 |  | [Claws and Feathers image](formats/c/claws-and-feathers-image.md) | image | raster, game graphics, sprite or bitmap font | open tool |
-|  | [Click2Stitch C2S embroidery](formats/c/click2stitch-c2s-embroidery.md) | c2s | vector | closed program only |
 |  | [Clio EXP bitmap](formats/c/clio-exp.md) | exp | raster | open tool |
 |  | [Cloud Nine and Argo Online models (XGEOM, XSKIN)](formats/x/xbin-xgeom-xskin.md) | xgeom xskin | 3D model or scene | open tool |
 |  | [COASP radar data](formats/c/coasp-radar.md) | hdr rc | scientific or geospatial | library |
@@ -4175,7 +4230,6 @@
 |  | [CompactDRAW project](formats/c/compactdraw.md) | idr | vector | closed program only |
 |  | [Company Logo Designer project](formats/c/company-logo-designer.md) | companylogo | document, catalogue or container, vector | closed program only |
 |  | [CompressedBG picture](formats/e/ethornell-compressedbg.md) |  | raster | open tool |
-|  | [CompuQuilter quilting paths (CQP, CMD)](formats/c/compuquilter-cqp.md) | cqp cmd | vector | closed program only |
 |  | [Consoleet glyph (CLT)](formats/c/consoleet-glyph.md) | txt | game graphics, sprite or bitmap font, text or character art | open tool |
 |  | [Continent of the Ninth models (R3M, R3CM)](formats/c/continent-of-the-ninth-r3m-r3cm.md) | r3m r3cm | 3D model or scene | open tool |
 |  | [ConvImgCpc screen (SCR, CMP)](formats/c/convimgcpc-screen.md) | scr cmp | raster | open tool |
@@ -4192,11 +4246,8 @@
 |  | [Creative ZEN CMV](formats/c/creative-zen-cmv.md) | cmv | video | unproven decoder only |
 |  | [CRI Sofdec2 USM](formats/c/cri-sofdec2-usm.md) | usm | video | open tool |
 |  | [CRI XTX texture](formats/c/cri-xtx.md) | xtx spc | raster, texture | open tool |
-|  | [Cross Stitch Paradise chart (DIZE)](formats/c/cross-stitch-paradise-dize.md) | dize | vector | closed program only |
-|  | [Cross Stitch Professional pattern (XSP, XSM)](formats/c/cross-stitch-professional.md) | xsp xsm | vector | closed program only |
 |  | [Cross Stitch Saga pattern (SAGA)](formats/c/cross-stitch-saga-pattern.md) | saga css sp xpub | vector | closed program only |
 |  | [CrossNet GRB picture](formats/c/crossnet-grb.md) | grb | raster | open tool |
-|  | [Crosstela project](formats/c/crosstela-pattern.md) | crosstela | vector | closed program only |
 |  | [Crowd CRZ picture](formats/c/crowd-crz.md) | crz | raster | open tool |
 |  | [Crowd CWD and CWL picture](formats/c/crowd-cwd.md) | cwd cwl | raster | open tool |
 |  | [Crowd ZBM picture](formats/c/crowd-zbm.md) | zbm | raster | open tool |
@@ -4253,7 +4304,7 @@
 |  | [Deluxe Game Animator files](formats/d/deluxe-game-animator.md) |  | animation, game graphics, sprite or bitmap font | original software |
 |  | [DeluxePaint gallery](formats/d/deluxepaint-gallery.md) | gal | document, catalogue or container | original software |
 |  | [Descent font (FNT)](formats/d/descent-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
-|  | [Design Creator outline (CAN)](formats/d/design-creator-can-embroidery.md) | can | vector | closed program only |
+|  | [Design Creator outline (CAN)](formats/d/design-creator-can-embroidery.md) | can | vector | original software |
 |  | [Design Your Own Home plan](formats/d/design-your-own-home-plan.md) |  | vector | nothing found |
 |  | [DesignaKnit stitch pattern (STP, PAT)](formats/d/designaknit-stitch-pattern.md) | stp pat | raster | open tool |
 |  | [DesignWorkshop model](formats/d/designworkshop-model.md) | dw | 3D model or scene | closed program only |
@@ -4264,7 +4315,6 @@
 |  | [Digifax G3 page](formats/d/digifax-g3.md) | fax | fax or scanned page | open tool |
 |  | [Digimix CPX](formats/d/digimix-cpx.md) |  | game graphics, sprite or bitmap font | open tool |
 |  | [Digistar II VLA](formats/d/digistar-vla.md) | vla | 3D model or scene, vector | open tool |
-|  | [DigiStitch pattern (PTN)](formats/d/digistitch-pattern.md) | ptn | vector | closed program only |
 |  | [Digital Almanac surface map](formats/d/digital-almanac-map.md) | map map24 | texture | closed program only |
 |  | [Digital Map Data Format](formats/d/dmdf.md) |  | vector, scientific or geospatial | closed program only |
 |  | [Digital Pictures film (SGA)](formats/d/digital-pictures-sga.md) | sga | video, game graphics, sprite or bitmap font | open tool |
@@ -4286,7 +4336,6 @@
 |  | [Dokapon font (FNT)](formats/d/dokapon-fnt.md) | fnt | game graphics, sprite or bitmap font | open tool |
 |  | [Dorling Kindersley animation (ANI)](formats/d/dorling-kindersley-animation.md) | ani | animation | open tool |
 |  | [DOS screen font (F08, F14, F16)](formats/d/dos-screen-font.md) | f08 f14 f16 f19 fnt | game graphics, sprite or bitmap font | open tool |
-|  | [DQP quilting file](formats/q/quilting-dqp.md) | dqp | vector | closed program only |
 |  | [Dragon Ball texture bundle (PlayStation 2)](formats/d/dragon-ball-texture-bin.md) | bin | texture | open tool |
 |  | [Dragon's Lair and Space Ace scenes (ReadySoft)](formats/d/dragons-lair-space-ace-scenes.md) |  | animation | open tool |
 |  | [Dreamcast PVP palette](formats/d/dreamcast-pvp-palette.md) | pvp | texture | open tool |
@@ -4305,9 +4354,7 @@
 |  | [Earthsiege DBM, DBA and DCI bitmaps](formats/e/earthsiege-dbm.md) | dbm dba db0 db1 db2 dci | raster, game graphics, sprite or bitmap font, icon or cursor | open tool |
 |  | [Earthsiege DFN font](formats/e/earthsiege-dfn.md) | dfn | game graphics, sprite or bitmap font | open tool |
 |  | [Easy CD Creator label](formats/e/easy-cd-creator-label.md) | jwl | document, catalogue or container | closed program only |
-|  | [Easy Cross chart](formats/e/easy-cross-pattern.md) | wxs xst | vector | closed program only |
 |  | [Easy Draft drawing](formats/e/easy-draft-drawing.md) |  | vector | closed program only |
-|  | [EasyGrapher chart (EGX)](formats/e/easygrapher-pattern.md) | egx bkx | vector | closed program only |
 |  | [Eclipse picture file (FRT)](formats/e/eclipse-frt.md) | frt | game graphics, sprite or bitmap font, animation | open tool |
 |  | [Eclipse UML2 Tools diagram](formats/e/eclipse-uml2-tools-diagram.md) | umlclass_diagram umlstatemachine_diagram | vector | open tool |
 |  | [Ecstatica II packed background](formats/e/ecstatica-2-background.md) | raw | raster, game graphics, sprite or bitmap font | open tool |
@@ -4340,7 +4387,6 @@
 |  | [Emake3D Galaxy 1 sliced model (QDT)](formats/e/emake3d-qdt.md) | qdt | raster | open tool |
 |  | [Embird ECF cross stitch](formats/e/embird-ecf-cross-stitch.md) | ecf | vector | closed program only |
 |  | [Embird EDR, COL and RGB thread colours](formats/e/embird-edr-thread-colours.md) | edr col rgb | document, catalogue or container | open tool |
-|  | [Embird Studio project (EOF)](formats/e/embird-eof-embroidery.md) | eof | vector | closed program only |
 |  | [Emblaze Video 2](formats/e/emblaze-video-2.md) | ev2 | video | open tool |
 |  | [Embrilliance BE design](formats/e/embrilliance-be-design.md) | be | vector | closed program only |
 |  | [Embrilliance BX font](formats/e/embrilliance-bx-font.md) | bx | vector | closed program only |
@@ -4468,7 +4514,6 @@
 |  | [GEM/vnengine ZAW picture](formats/v/vnengine-zaw.md) | zaw | raster | open tool |
 |  | [GenaMap map](formats/g/genamap-map.md) | fh ff fl fe fn fc ft tg ts | vector | closed program only |
 |  | [General eXchange Format (GXF)](formats/g/general-exchange-format.md) | gxf | video | open tool |
-|  | [Generations GEN embroidery](formats/g/generations-gen-embroidery.md) | gen | vector | closed program only |
 |  | [Generic ASCII Vector (GAV)](formats/p/pci-gav.md) | gav txt | vector, scientific or geospatial | closed program only |
 |  | [Generic binary with HDR (GenBin)](formats/g/genbin-raster.md) | hdr bil | raster, scientific or geospatial | library |
 |  | [Gensou Rondou model (DGO)](formats/g/gensou-rondou-dgo.md) | dgo | 3D model or scene | open tool |
@@ -4487,7 +4532,6 @@
 |  | [GLE (AMI BIOS logo)](formats/g/gle-ami-bios-logo.md) |  | raster | open tool |
 |  | [Glib2 PGX picture](formats/g/glib2-pgx.md) | pgx | raster | open tool |
 |  | [Glyphs source file](formats/g/glyphs-source.md) | glyphs glyphspackage | vector | open tool |
-|  | [GMI ELA embroidery](formats/g/gmi-ela-embroidery.md) | ela | vector | closed program only |
 |  | [GMS TIN (triangulated ground surface)](formats/g/gms-tin.md) | tin | 3D model or scene, scientific or geospatial | open tool |
 |  | [Gmsh mesh (MSH)](formats/g/gmsh-mesh.md) | msh | 3D model or scene, scientific or geospatial | open tool |
 |  | [Gmsh post-processing view (POS)](formats/g/gmsh-post-processing.md) | pos | 3D model or scene, scientific or geospatial | open tool |
@@ -4503,13 +4547,11 @@
 |  | [Gothic 3 and Risen XIMG texture](formats/g/genome-ximg.md) | ximg _ximg | texture | open tool |
 |  | [GPK2 GFB picture](formats/g/gpk2-gfb.md) | gfb | raster | open tool |
 |  | [Graal animation (GANI)](formats/g/graal-gani.md) | gani | animation | open tool |
-|  | [Grace Pattern File (GPF)](formats/g/grace-pattern-file.md) | gpf | vector | closed program only |
 |  | [Grafiek chart data](formats/g/grafiek-chart.md) | gk2 | vector | closed program only |
 |  | [Granny 3D file (GR2)](formats/g/granny-gr2.md) | gr2 | 3D model or scene, animation, texture | open tool |
 |  | [Graph-in-the-Box presentation](formats/g/graph-in-the-box.md) | giw mas | document, catalogue or container, vector | closed program only |
 |  | [Graphtec GSD and GSP](formats/g/graphtec-gsd.md) | gsd gsp | vector | open tool |
 |  | [Grasshopper Manufacture GCT0 texture](formats/g/grasshopper-gct0.md) | bin | texture | open tool |
-|  | [Great Notions GNC embroidery](formats/g/great-notions-gnc-embroidery.md) | gnc | vector | closed program only |
 |  | [Greebles GSIF picture](formats/g/greebles-gsif.md) | rsrc | game graphics, sprite or bitmap font, raster | open tool |
 |  | [Greenfish Icon Editor Pro document](formats/g/greenfish-icon-editor.md) | gfi gfie | icon or cursor, raster | open tool |
 |  | [Gremlin Digital Video (GDV)](formats/g/gremlin-gdv.md) | gdv | video | open tool |
@@ -4541,8 +4583,6 @@
 |  | [HIBR hyperspectral image (VQ)](formats/h/hibr-hyperspectral-vq.md) | vq | raster, scientific or geospatial | closed program only |
 |  | [High Heat Baseball 2000 TEX textures](formats/h/high-heat-baseball-2000-tex.md) | tex | texture | open tool |
 |  | [High Voltage PNT texture](formats/h/hvsi-pnt.md) | pnt | raster, texture | open tool |
-|  | [Hiraoka DAT embroidery](formats/h/hiraoka-dat-embroidery.md) | dat | vector | closed program only |
-|  | [Hiraoka VEP embroidery](formats/h/hiraoka-vep-embroidery.md) | vep | vector | closed program only |
 |  | [Hitachi MRP MR image](formats/h/hitachi-mrp.md) |  | scientific or geospatial | library |
 |  | [HNM film, first versions (Cryo)](formats/c/cryo-hnm-1.md) | hnm | video | open tool |
 |  | [HOOPS Metafile](formats/h/hoops-metafile.md) | hmf | 3D model or scene | library |
@@ -4568,7 +4608,6 @@
 |  | [huneX HEP](formats/h/hunex-hep.md) |  | game graphics, sprite or bitmap font, document, catalogue or container | open tool |
 |  | [huneX M2D and MGrp](formats/h/hunex-m2d.md) |  | game graphics, sprite or bitmap font, document, catalogue or container | open tool |
 |  | [huneX MF](formats/h/hunex-mf.md) | img | game graphics, sprite or bitmap font, document, catalogue or container | open tool |
-|  | [Husqvarna DHV embroidery](formats/h/husqvarna-dhv-embroidery.md) | dhv | vector | closed program only |
 |  | [Husqvarna Viking SHV embroidery](formats/h/husqvarna-viking-shv-embroidery.md) | shv mhv phv | vector | open tool |
 |  | [HXVS](formats/h/hxvs-ip-camera.md) | 264 265 | video | open tool |
 |  | [HYPACK border file](formats/h/hypack-border.md) | brd b84 | vector, scientific or geospatial | closed program only |
@@ -4641,7 +4680,6 @@
 |  | [Jam HTF picture](formats/j/jam-htf.md) | htf | raster | open tool |
 |  | [JAM video](formats/j/jam-video.md) | jam | animation | open tool |
 |  | [Jane Greenoff's Cross Stitch Designer pattern (PAT)](formats/j/jane-greenoff-cross-stitch.md) | pat jgm jgg | vector | open tool |
-|  | [Janome CLF embroidery layout](formats/j/janome-clf-embroidery.md) | clf | vector | closed program only |
 |  | [Janome JAN embroidery](formats/j/janome-jan-embroidery.md) | jan | vector | closed program only |
 |  | [Janome JEF and JEF+ embroidery](formats/j/janome-jef-embroidery.md) | jef jef+ | vector | open tool |
 |  | [Janome JPX design](formats/j/janome-jpx-embroidery.md) | jpx | vector, raster | open tool |
@@ -4661,7 +4699,6 @@
 |  | [Key Greeting Card Designer card](formats/k/key-greeting-card-designer.md) | crd dsn | document, catalogue or container | closed program only |
 |  | [KeyCAD Deluxe](formats/k/keycad-deluxe.md) | kcw mdl | vector, 3D model or scene | closed program only |
 |  | [KF85](formats/s/swedish-kf85.md) | k85 | vector, scientific or geospatial | closed program only |
-|  | [KG-Chart cross stitch chart (STH)](formats/k/kg-chart-sth-pattern.md) | sth sthbw sthmb | vector | closed program only |
 |  | [Kheops Studio Video](formats/k/kheops-studio-ksv.md) | ksv | video | open tool |
 |  | [KID BIP picture](formats/k/kid-bip.md) | bip | raster | open tool |
 |  | [KID KLZ picture](formats/k/kid-klz.md) | klz | raster | open tool |
@@ -4677,7 +4714,6 @@
 |  | [Knitout (K)](formats/k/knitout.md) | k | vector | open tool |
 |  | [Kogado LSG picture](formats/k/kogado-lsg.md) | lsg | raster | open tool |
 |  | [KOMPAS-3D model](formats/k/kompas-3d-model.md) | m3d a3d | 3D model or scene | open tool |
-|  | [Komtekst CEM embroidery](formats/k/komtekst-cem-embroidery.md) | cem | vector | closed program only |
 |  | [Konami packed tiles (NES)](formats/k/konami-rle-tiles.md) |  | raster, game graphics, sprite or bitmap font | open tool |
 |  | [Kosinski compressed art (Mega Drive)](formats/k/kosinski-compressed-art.md) | kos | game graphics, sprite or bitmap font | open tool |
 |  | [KPDL (Kyocera)](formats/k/kpdl-kyocera.md) |  | document, catalogue or container | library |
@@ -4689,15 +4725,12 @@
 |  | [KungFu Strike model (A3D)](formats/k/kungfu-strike-a3d.md) | a3d | 3D model or scene | open tool |
 |  | [Kvantum theme](formats/k/kvantum-theme.md) | kvconfig | document, catalogue or container, vector | original software |
 |  | [KVIrc theme package](formats/k/kvirc-theme.md) | kvt kvc | document, catalogue or container, raster | open tool |
-|  | [Laesser MST embroidery](formats/l/laesser-mst-embroidery.md) | mst | vector | closed program only |
 |  | [Lantern Movie](formats/l/lantern-movie.md) | mov | animation | open tool |
 |  | [LaserDRW](formats/l/laserdrw-lyz.md) | lyz | vector, raster | open tool |
 |  | [LaserMaster printer font (LXO)](formats/l/lasermaster-font.md) | lxo | font | closed program only |
 |  | [LAVAFLOW (Zenographics printer language)](formats/l/lavaflow.md) |  | document, catalogue or container | open tool |
 |  | [LayoutEditor macro dump](formats/l/layouteditor-macro-dump.md) | layout | vector | closed program only |
 |  | [LBG picture (PlayStation 2)](formats/p/playstation-2-lbg.md) | lbg spc | raster | open tool |
-|  | [LDF quilting file](formats/q/quilting-ldf.md) | ldf | vector | closed program only |
-|  | [Le Point de Croix d'Edwige pattern (CRX, ACX, MCX, MLX)](formats/p/point-de-croix-edwige-crx.md) | crx acx mcx mlx | vector | closed program only |
 |  | [LEADTOOLS Vector Dump](formats/l/leadtools-vector-dump.md) | vec | vector | library |
 |  | [Leaf BBM picture](formats/l/leaf-bbm.md) | bbm | raster | open tool |
 |  | [Leaf BMP with alpha plane](formats/l/leaf-bmp-alpha.md) | bmp | raster | open tool |
@@ -4752,12 +4785,10 @@
 |  | [M95 video (Interplay)](formats/i/interplay-m95.md) | m95 | animation | open tool |
 |  | [Mac OS X panic screen image (kraw)](formats/m/mac-os-x-panic-image.md) | kraw | raster | open tool |
 |  | [Mac3D drawing](formats/m/mac3d-drawing.md) |  | 3D model or scene, vector | closed program only |
-|  | [Machine Quilting Robot path (MQR)](formats/m/machine-quilting-robot-mqr.md) | mqr | vector | closed program only |
 |  | [Macintosh bitmap font (FONT and NFNT)](formats/m/mac-nfnt-font.md) | f | game graphics, sprite or bitmap font | open tool |
 |  | [Macintosh font suitcase](formats/m/mac-font-suitcase.md) | dfont suit sui rsrc | document, catalogue or container | open tool |
 |  | [Macintosh Japanese bitmap font (fbit and HFNT)](formats/m/mac-fbit-font.md) |  | game graphics, sprite or bitmap font | open tool |
 |  | [Macintosh Type 1 font (LWFN)](formats/m/mac-type-1-font.md) |  | vector | library |
-|  | [MacStitch and WinStitch chart (CHART, MOTIF)](formats/u/ursa-chart-motif.md) | chart motif | vector | closed program only |
 |  | [Made Man WIM texture](formats/m/made-man-wim.md) | wim | raster, texture | open tool |
 |  | [Madori Windows floor plan](formats/m/madori-windows-plan.md) | mdw | vector | closed program only |
 |  | [MAGES. plain console picture](formats/m/mages-console-picture.md) |  | raster, texture | open tool |
@@ -4818,7 +4849,6 @@
 |  | [MMVR story (MVR, MRI)](formats/m/mmvr-story.md) | mvr mri | animation, document, catalogue or container | closed program only |
 |  | [MobiClip film (MODS, MOFLEX)](formats/m/mobiclip-video.md) | mods moflex | video | open tool |
 |  | [Mobotix MxPEG](formats/m/mobotix-mxpeg.md) | mxg | video | open tool |
-|  | [Modaris pattern symbol](formats/m/modaris-pattern-symbol.md) | pst | vector | closed program only |
 |  | [ModelShop model](formats/m/modelshop-model.md) |  | 3D model or scene | closed program only |
 |  | [modo scene (LXO)](formats/m/modo-lxo.md) | lxo lxp lxe lxl | 3D model or scene | open tool |
 |  | [MOEP map file](formats/b/bc-moep.md) |  | vector, scientific or geospatial | closed program only |
@@ -4859,9 +4889,6 @@
 |  | [My Disney Kitchen SPRI picture](formats/m/my-disney-kitchen-spri.md) | spri | raster, game graphics, sprite or bitmap font | open tool |
 |  | [MyEclipse entity-relationship diagram](formats/m/myeclipse-er-diagram.md) | mer | vector | closed program only |
 |  | [myHouse floor plan](formats/m/myhouse-floor-plan.md) | 0 1 2 3 prj myh | vector, 3D model or scene | nothing found |
-|  | [mySewnet Cross Stitcher design (KRZ)](formats/m/mysewnet-cross-stitcher-krz.md) | krz | vector | closed program only |
-|  | [mySewnet Digitizing EDO design](formats/m/mysewnet-edo-embroidery.md) | edo | vector, raster | closed program only |
-|  | [mySewnet machine font (VF3)](formats/m/mysewnet-vf3-font.md) | vf3 | vector | closed program only |
 |  | [N3 model (N3PMESH, N3CSKINS)](formats/a/ares-n3-mesh.md) | n3pmesh n3cskins | 3D model or scene | open tool |
 |  | [NADCON grid files (LAS and LOS)](formats/n/noaa-nadcon-las-los.md) | las los geo | scientific or geospatial | library |
 |  | [NAGS NGP picture](formats/n/nags-ngp.md) | ngp | raster | open tool |
@@ -4936,7 +4963,6 @@
 |  | [Ocarina RED picture](formats/o/ocarina-red.md) | red | raster | open tool |
 |  | [Ogg video](formats/o/ogg-video.md) | ogv ogg ogm ogx | video | open tool |
 |  | [OHRRPGCE font (FNT, OHF)](formats/o/ohrrpgce-font.md) | fnt ohf | game graphics, sprite or bitmap font | open tool |
-|  | [Oklahoma Embroidery OEF](formats/o/oklahoma-oef-embroidery.md) | oef | vector | closed program only |
 |  | [On2 VP3](formats/v/vp3-video.md) |  | video | open tool |
 |  | [On2 VP7](formats/v/vp7-video.md) |  | video | open tool |
 |  | [ONI GR2 picture](formats/o/oni-gr2.md) | gr2 | raster | open tool |
@@ -4976,11 +5002,9 @@
 |  | [Paprika NP picture](formats/p/paprika-np.md) | pic | raster, animation | open tool |
 |  | [Pattern Maker cross stitch pattern (XSD)](formats/p/pattern-maker-xsd.md) | xsd | vector | open tool |
 |  | [Pattern Maker thread palette](formats/p/pattern-maker-palette.md) | master user | document, catalogue or container | open tool |
-|  | [Patternland weaving (PWW)](formats/p/patternland-pww-weaving.md) | pww | vector | closed program only |
 |  | [PBA Bowling 2 TEX texture](formats/p/pba-bowling-2-tex.md) | tex | texture | open tool |
 |  | [PBMP palette image](formats/p/pbmp-palette-image.md) | bmp pba pbm | raster, texture, game graphics, sprite or bitmap font | open tool |
 |  | [PC EGA screen (.dsp)](formats/p/pc-ega-dsp.md) | dsp | raster | open tool |
-|  | [PC Quilter path (TXT)](formats/p/pc-quilter-path.md) | txt | vector | closed program only |
 |  | [PC-98 CSR mouse cursors](formats/a/adv98-csr.md) | csr dat | raster, icon or cursor | open tool |
 |  | [PC-98 GPC (GPC, GPA)](formats/a/adv98-gpc.md) | gpc gpa | raster, animation | open tool |
 |  | [PC-Animation (Hugo)](formats/p/pc-animation-hugo.md) | ani | animation | open tool |
@@ -5023,7 +5047,6 @@
 |  | [PinPoint point cloud (SRF, SMF)](formats/p/pinpoint-srf-smf.md) | srf smf | 3D model or scene, scientific or geospatial | library |
 |  | [PioneSoft T2](formats/p/pionesoft-t2.md) |  | game graphics, sprite or bitmap font, document, catalogue or container | open tool |
 |  | [Pixar tile codecs (pix0 to pixA)](formats/p/pixar-tile-codecs.md) | mov | video, animation, game graphics, sprite or bitmap font | nothing found |
-|  | [PixelHobby design (PHD)](formats/p/pixelhobby-phd.md) | phd | vector | closed program only |
 |  | [PixelLab project](formats/p/pixellab-project.md) | plp | raster, vector, document, catalogue or container | open tool |
 |  | [Pixelmator Pro document](formats/p/pixelmator-pro.md) | pxd | raster, vector | library |
 |  | [Plan 9 font and subfont](formats/p/plan-9-font.md) | font | game graphics, sprite or bitmap font | open tool |
@@ -5068,12 +5091,10 @@
 |  | [Pro Motion project](formats/p/pro-motion-project.md) | pmp | animation, document, catalogue or container | closed program only |
 |  | [Pro Motion sprite](formats/p/pro-motion-sprite.md) | spr | animation, game graphics, sprite or bitmap font | closed program only |
 |  | [Pro Motion tile map](formats/p/pro-motion-tile-map.md) | stm txm map | game graphics, sprite or bitmap font | closed program only |
-|  | [Pro-Stitcher HQW quilting file](formats/p/pro-stitcher-hqw.md) | hqw | vector | closed program only |
 |  | [Pro-Stitcher quilting files (HQF, HQV, HQA)](formats/p/pro-stitcher-hqf.md) | hqf hqv hqa | vector | closed program only |
 |  | [PRO100 project and catalogue element](formats/p/pro100-sto-meb.md) | sto meb | 3D model or scene | closed program only |
 |  | [ProCAD+ drawing](formats/p/procad-plus-drawing.md) |  | vector | closed program only |
 |  | [Processing font (VLW)](formats/p/processing-vlw-font.md) | vlw | game graphics, sprite or bitmap font | library |
-|  | [Proel PUM, PMU and ARC embroidery](formats/p/proel-embroidery.md) | pum pmu arc | vector | closed program only |
 |  | [Project Eden EDI texture](formats/p/project-eden-edi.md) | edi | raster, texture | open tool |
 |  | [Project-μ KGR picture](formats/p/project-myu-kgr.md) | kgr | raster | open tool |
 |  | [ProPresenter presentation](formats/p/propresenter-presentation.md) | pro4 pro5 pro6 pro | document, catalogue or container, raster, vector | open tool |
@@ -5087,16 +5108,12 @@
 |  | [Psychonauts texture](formats/p/psychonauts-texture.md) | 1tx ppf | raster, texture, animation | open tool |
 |  | [Psygnosis YOP film](formats/p/psygnosis-yop.md) | yop | video | open tool |
 |  | [PTI bitmap](formats/p/pti-bitmap.md) | pti | raster | open tool |
-|  | [Pulse PXF embroidery](formats/p/pulse-pxf-embroidery.md) | pxf pof ped kwk psf | vector | closed program only |
-|  | [Punto PDC embroidery](formats/p/punto-pdc-embroidery.md) | pdc | vector | closed program only |
-|  | [Puntotek pattern (PTK)](formats/p/puntotek-pattern.md) | ptk | vector | closed program only |
 |  | [PV Elite vessel (DOS)](formats/p/pv-elite-vessel.md) | pvi | 3D model or scene, scientific or geospatial | closed program only |
 |  | [PVM and GVM texture archives](formats/s/sega-pvm-gvm.md) | pvm gvm | document, catalogue or container, texture | open tool |
 |  | [PVM volume of the V^3 renderer](formats/p/pvm-dds-volume.md) | pvm | scientific or geospatial | open tool |
 |  | [Q video (Legend Entertainment)](formats/l/legend-entertainment-q.md) | q | animation | open tool |
 |  | [qBittorrent theme](formats/q/qbittorrent-theme.md) | qbtheme | document, catalogue or container, vector | open tool |
 |  | [QCad font (CXF)](formats/q/qcad-cxf.md) | cxf | vector | open tool |
-|  | [QDATA quilting file](formats/q/qdata-quilting-file.md) | qdata | vector | closed program only |
 |  | [qdEngine animation (QDA)](formats/q/qd-engine-qda.md) | qda | raster, animation, game graphics, sprite or bitmap font | open tool |
 |  | [Qnami ProteusQ](formats/q/qnami-proteusq.md) | dat | scientific or geospatial | open tool |
 |  | [QNX Photon bitmap font (PHF)](formats/p/photon-phf-font.md) | phf | game graphics, sprite or bitmap font | closed program only |
@@ -5107,7 +5124,7 @@
 |  | [QuarkXPress Color Library](formats/q/quarkxpress-color-library.md) | qcl | vector | open tool |
 |  | [Quick3D object and scene](formats/q/quick3d-object-and-scene.md) | q3o q3s | 3D model or scene | open tool |
 |  | [QuickTime Animation](formats/q/quicktime-animation.md) |  | video | open tool |
-|  | [QuiltDesign Creator outline (4QB)](formats/q/quiltdesign-creator-4qb.md) | 4qb | vector | closed program only |
+|  | [QuiltDesign Creator outline (4QB)](formats/q/quiltdesign-creator-4qb.md) | 4qb | vector | original software |
 |  | [QuiltDesign Creator project (ECQ)](formats/q/quiltdesign-creator-ecq.md) | ecq | vector | closed program only |
 |  | [QuiltEZ quilting path (QCC)](formats/q/quiltez-qcc.md) | qcc | vector | open tool |
 |  | [Quintet TXG](formats/q/quintet-txg.md) | txg txf | game graphics, sprite or bitmap font | open tool |
@@ -5164,8 +5181,6 @@
 |  | [SALA ONE IPG](formats/s/sala-one-ipg.md) | ipg | raster | open tool |
 |  | [Samsung mobile phone theme (THM)](formats/s/samsung-mobile-theme.md) | thm | raster, document, catalogue or container | open tool |
 |  | [Samsung SMART printer data (SmartGDI)](formats/s/samsung-smartgdi.md) | prn | raster | open tool |
-|  | [Saurer SHC embroidery](formats/s/saurer-shc-embroidery.md) | pat | vector | closed program only |
-|  | [Saurer SLC embroidery (SAS, PLS)](formats/s/saurer-slc-embroidery.md) | sas pls | vector | closed program only |
 |  | [SBV video (Gunmetal)](formats/g/gunmetal-sbv.md) | sbv | animation | open tool |
 |  | [SCANCO AIM](formats/s/scanco-aim.md) | aim | scientific or geospatial, raster | library |
 |  | [SCANCO ISQ and RAD](formats/s/scanco-isq.md) | isq rsq rad | scientific or geospatial, raster | library |
@@ -5203,12 +5218,10 @@
 |  | [Showcase 3D object (SGO)](formats/s/showcase-sgo.md) | sgo | 3D model or scene | open tool |
 |  | [Showdown: Legends of Wrestling 8IMAGE and 16IMAGE](formats/s/showdown-wrestling-image.md) | 8image 16image | raster, texture | open tool |
 |  | [SHTX texture (Shade, Danganronpa)](formats/s/shade-shtx.md) | shtx btx | texture | open tool |
-|  | [Side Saddle quilting path (SSD)](formats/s/side-saddle-ssd.md) | ssd | vector | closed program only |
 |  | [Siemens Magnetom GBS MR image](formats/s/siemens-magnetom-gbs.md) |  | scientific or geospatial | nothing found |
 |  | [Siemens Magnetom Vision MR image](formats/s/siemens-magnetom-vision.md) | ima | scientific or geospatial | open tool |
 |  | [Siemens mobile phone theme (SDT)](formats/s/siemens-mobile-theme.md) | sdt | raster, document, catalogue or container | open tool |
 |  | [Siemens Somatom DR CT image](formats/s/siemens-somatom-dr.md) |  | scientific or geospatial | library |
-|  | [Sierra DSG embroidery design](formats/s/sierra-dsg-embroidery.md) | dsg | vector | closed program only |
 |  | [Sierra Expanded embroidery (EYS, old DAT)](formats/s/sierra-expanded-embroidery.md) | eys dat | vector | closed program only |
 |  | [SIFF video (Beam Software)](formats/b/beam-software-siff-video.md) | vbc | animation | open tool |
 |  | [SigmaPlot notebook](formats/s/sigmaplot-notebook.md) | jnb | vector, scientific or geospatial | closed program only |
@@ -5228,13 +5241,11 @@
 |  | [Sinar IA camera raw](formats/s/sinar-ia.md) | ia br wr | raster, camera raw | library |
 |  | [Sinclair QL area save (PIC, PSA)](formats/q/ql-area-save-pic-psa.md) | pic psa cut | raster | open tool |
 |  | [Singer CSD embroidery](formats/s/singer-csd-embroidery.md) | csd | vector | open tool |
-|  | [Singer Futura FHE embroidery](formats/s/singer-futura-fhe.md) | fhe | vector | closed program only |
 |  | [Singer XXX embroidery](formats/s/singer-xxx-embroidery.md) | xxx | vector | open tool |
 |  | [Siruba PLT sewing pattern](formats/s/siruba-plt-sewing.md) | plt | vector | closed program only |
 |  | [sK1 palette](formats/s/sk1-palette.md) | skp | vector | original software |
 |  | [SK2](formats/s/sk2.md) | sk2 | vector | open tool |
 |  | [SLG System TIM picture](formats/s/slg-system-tim.md) | tim | raster | open tool |
-|  | [SLT quilting file](formats/q/quilting-slt.md) | slt | vector | closed program only |
 |  | [Smarteer Sew Style SSS pattern](formats/s/smarteer-sss-sewing.md) | sss | vector | closed program only |
 |  | [SmartFax fax (SMF)](formats/s/smartfax-pro.md) | smf | fax or scanned page | closed program only |
 |  | [SMJPEG](formats/s/smjpeg.md) | mjpg mjpeg | video | open tool |
@@ -5273,17 +5284,10 @@
 |  | [Statler Stitcher quilting path (QLI)](formats/s/statler-qli.md) | qli | vector | closed program only |
 |  | [Step On It! sssf pictures](formats/s/step-on-it-sssf.md) | rsrc | game graphics, sprite or bitmap font | open tool |
 |  | [Stereo PNG (PNS)](formats/s/stereo-png-pns.md) | pns | raster | open tool |
-|  | [STICH embroidery file](formats/s/stich-embroidery.md) | stich | vector | nothing found |
 |  | [Stimulate SDT and SPR](formats/s/stimulate-sdt-spr.md) | sdt spr | scientific or geospatial | library |
-|  | [Stitch & Motif Maker knitting chart (SMM)](formats/s/stitch-motif-maker-smm.md) | smm | vector | closed program only |
-|  | [Stitch Craft Gold design (SCW)](formats/s/stitch-craft-gold.md) | scw | vector | closed program only |
 |  | [Stitch mesh (SMOBJ)](formats/s/smobj-stitch-mesh.md) | smobj sf | 3D model or scene | open tool |
 |  | [Stitch pattern (SPF)](formats/s/stitch-spf-pattern.md) | spf | vector | closed program only |
-|  | [StitchCraft chart (SCC)](formats/s/stitchcraft-scc-pattern.md) | scc | vector | closed program only |
 |  | [STOIK Stitch Creator pattern (CSE)](formats/s/stoik-stitch-creator.md) | cse | vector | closed program only |
-|  | [Stoll CREATE files (SDPF, SPF and others)](formats/s/stoll-create-files.md) | sdpf spef smf sii sgsf slsf spf spfm1 pal | vector | closed program only |
-|  | [Stoll M1plus pattern (MDV)](formats/s/stoll-m1plus-mdv.md) | mdv | vector | closed program only |
-|  | [Stoll machine program (SIN, JAC, SET, SETX)](formats/s/stoll-machine-program.md) | sin jac set setx | vector | closed program only |
 |  | [Storm engine TX texture](formats/s/storm-engine-tx.md) | tx | raster, texture | open tool |
 |  | [STR video (Sesame Street game)](formats/s/sesame-street-str.md) | str | animation | open tool |
 |  | [Strikes LAG picture](formats/s/strikes-lag.md) | lag | raster | open tool |
@@ -5366,7 +5370,6 @@
 |  | [TiEmu skin](formats/t/tiemu-skin.md) | skn | raster | open tool |
 |  | [Tiertex SEQ](formats/t/tiertex-seq.md) | seq | animation | library |
 |  | [Tiled map and tile set (TMX, TSX)](formats/t/tiled-tmx.md) | tmx tsx | document, catalogue or container, game graphics, sprite or bitmap font | open tool |
-|  | [Time & Space MJD embroidery](formats/t/time-and-space-mjd-embroidery.md) | mjd | vector | closed program only |
 |  | [TimeSplitters texture (.gct, .raw)](formats/t/timesplitters-gct.md) | gct raw | raster, texture | open tool |
 |  | [Title Bar skin for foobar2000](formats/f/foobar2000-title-bar-skin.md) | xml | document, catalogue or container | original software |
 |  | [TiVo recording (TY)](formats/t/tivo-ty.md) | ty ty+ tmf | video | open tool |
@@ -5500,8 +5503,6 @@
 |  | [WYS texture (With Your Destiny)](formats/w/with-your-destiny-wys.md) | wys | texture | open tool |
 |  | [X Motor Racing texture pack](formats/x/x-motor-racing-trc.md) | trc pnt shd | texture, document, catalogue or container | open tool |
 |  | [X-Plane object (OBJ8)](formats/x/x-plane-obj.md) | obj | 3D model or scene | open tool |
-|  | [X-Stitch Designer and Stitch R-XP pattern (PT5, PT6, PT7, RXT)](formats/s/stitch-rxp-pattern.md) | pt5 pt6 pt7 jgg rxt | vector | closed program only |
-|  | [X-Stitch pattern (XSW)](formats/x/x-stitch-pattern.md) | xsw | vector | closed program only |
 |  | [X2D](formats/x/x2d-stanford.md) | x2d | vector, animation | nothing found |
 |  | [Xaos Tools bitmap image](formats/x/xaos-tools-xos.md) | xos | raster | closed program only |
 |  | [Xara palette](formats/x/xara-palette.md) | jcw | vector | open tool |
@@ -5523,7 +5524,6 @@
 |  | [Xuse 4AG obfuscated PNG](formats/x/xuse-4ag-png.md) |  | raster | open tool |
 |  | [Xuse Eb0](formats/x/xuse-eb0.md) |  | game graphics, sprite or bitmap font, document, catalogue or container | open tool |
 |  | [XWIN-PLOT layout](formats/x/xwinplot-layout.md) | xwp | vector, scientific or geospatial | nothing found |
-|  | [XY quilting path](formats/x/xy-quilting-path.md) | xy | vector | closed program only |
 |  | [XYZ gridded text](formats/x/xyz-gridded-text.md) | xyz txt csv | scientific or geospatial | library |
 |  | [YAM theme](formats/y/yam-theme.md) | theme | icon or cursor, document, catalogue or container | open tool |
 |  | [Yarn curves (YARNS)](formats/y/yarns-yarn-curves.md) | yarns | 3D model or scene | open tool |
@@ -8036,6 +8036,7 @@
 - Halo: Combat Evolved font: see [Halo font tag](formats/h/halo-1-font.md)
 - Hamamatsu NGR: see [Hamamatsu VMS and VMU](formats/h/hamamatsu-vms.md)
 - Hamamatsu VMU: see [Hamamatsu VMS and VMU](formats/h/hamamatsu-vms.md)
+- HandStitch: see [EmbroideryWare STICH embroidery](formats/s/stich-embroidery.md)
 - Handi Quilter File: see [Pro-Stitcher quilting files (HQF, HQV, HQA)](formats/p/pro-stitcher-hqf.md)
 - Hanzi Bitmap Format: see [Hanzi Bitmap Font (HBF)](formats/h/hanzi-bitmap-font.md)
 - Harro Media VDO: see [VDO video (Harrow Media)](formats/h/harrow-media-vdo.md)
@@ -10612,7 +10613,7 @@
 - STHBW: see [KG-Chart cross stitch chart (STH)](formats/k/kg-chart-sth-pattern.md)
 - STHMB: see [KG-Chart cross stitch chart (STH)](formats/k/kg-chart-sth-pattern.md)
 - STI: see [Sir-Tech's Crazy Image (STCI)](formats/s/sir-tech-crazy-image.md)
-- STICH: see [STICH embroidery file](formats/s/stich-embroidery.md)
+- STICH: see [EmbroideryWare STICH embroidery](formats/s/stich-embroidery.md)
 - STK: see [MetaMorph Stack](formats/m/metamorph-stack.md)
 - STL: see [Pokémon Conquest graphics (GBCS, STL, LINK)](formats/p/pokemon-conquest-graphics.md)
 - STLA: see [STL (stereolithography)](formats/s/stl-stereolithography.md)
@@ -10808,6 +10809,7 @@
 - Steel Panthers SHP: see [VFX pictures (SHP and SPR)](formats/p/panzer-general-shp.md)
 - Stereo CAD-3D 2.0: see [CAD-3D object file](formats/c/cad-3d-object.md)
 - StereoLithography Contour: see [3D Systems SLC](formats/0-9/3d-systems-slc.md)
+- Stitch Craft Gold design: see [Stitch Crafts Gold chart (SCW)](formats/s/stitch-craft-gold.md)
 - Stixe: see [Trillian Skin](formats/t/trillian-skin.md)
 - Stl Viewer scene: see [ViewSTL scene VSJ and VSB](formats/v/viewstl-scene.md)
 - Stooge exporter mesh: see [Marmoset engine mesh (Darkest of Days, MESH)](formats/d/darkest-of-days-mesh.md)

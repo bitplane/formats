@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["specification", "samples", "original software", "reverse engineering"]
+needs: ["specification", "reverse engineering"]
 ---
 
 # myriaCross pattern (MCPAT)
@@ -56,11 +56,17 @@ Two searches found no layout and no open reader.
 
 ## Samples
 
-None recorded yet.
+The maker's free patterns, in the web archive: [mc18.mcpat](http://web.archive.org/web/20140919193907/http://www.myriacross.com/free/mc18.mcpat), [mc19.mcpat](http://web.archive.org/web/20140919211932/http://www.myriacross.com/free/mc19.mcpat), [Free_Game_Oct2013-1.mcpat](http://web.archive.org/web/20160307002454/http://www.myriacross.com:80/Free_Game_Oct2013-1.mcpat) and [Free_Motif_Feb2013.mcpat](http://web.archive.org/web/20160307004144/http://www.myriacross.com:80/Free_Motif_Feb2013.mcpat). No licence is named.
 
 ## Original software
 
-None recorded yet.
+The maker's site is gone, and its name now belongs to somebody else. The web archive has demos of 2013 and 2014. What they leave out wasn't found. The [home page](http://web.archive.org/web/20140625052415/http://www.myriacross.com/) of 2014 names Windows XP (from Service Pack 2), Vista, 7 and 8.
+
+- [myriaCross editor](http://web.archive.org/web/20131029024221/http://myriacross.com/myriaCrossEdt-demo-setup.exe) (7.6 MB)
+- [myriaCross viewers](http://web.archive.org/web/20140713103303/http://www.myriacross.com/myriaCross-demo-setup.exe) (3.7 MB)
+- [myriaCross converter](http://web.archive.org/web/20140713093702/http://www.myriacross.com/myriaCrossConv-demo-setup.exe) (1.7 MB)
+
+None of them was run for this page.
 
 ## Related formats
 
@@ -79,3 +85,4 @@ No description of the layout was found.
 - Date: <https://web.archive.org/web/20120304225057/http://www.myriacross.com:80/history-edt-en.html> (version 1.00.66 of May 2011 already changes the format, so it is from 2011 or before)
 - [Changes in the editor up to 1.58](https://web.archive.org/web/20161225020521id_/http://myriacross.com/ChangesEdt-en.pdf): July 2016
 - [History of the editor up to 2012](https://web.archive.org/web/20120304225057/http://www.myriacross.com:80/history-edt-en.html)
+- [myriaCross: home page](http://web.archive.org/web/20140625052415/http://www.myriacross.com/) (copy of June 2014)

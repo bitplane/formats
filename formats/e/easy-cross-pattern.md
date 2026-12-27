@@ -7,17 +7,17 @@ extensions: ["wxs", "xst"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Fulford Software Solutions"]
-first_released: ""
-date_basis: "no source"
+first_released: ">=1992"
+date_basis: "sourced limit: the year of the first version of the program"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["date", "specification", "samples", "original software", "reverse engineering"]
+needs: ["date", "specification", "samples", "reverse engineering"]
 ---
 
 # Easy Cross chart
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-- [Easy Cross at its maker in 2004](https://web.archive.org/web/20040101003230/http://www.easycross.ndirect.co.uk/), at the Wayback Machine. The site had a demonstration version that couldn't save. Whether the file itself was kept wasn't checked
+- [Easy Cross at its maker in 2004](https://web.archive.org/web/20040101003230/http://www.easycross.ndirect.co.uk/), at the Wayback Machine. The maker's site is gone
+- [Demo of Easy Cross 2004](http://web.archive.org/web/20040519045651/http://www.easycross.ndirect.co.uk:80/demo2004/ecdemo.exe) (15.6 MB), in the web archive. Its [page](http://web.archive.org/web/20040515151758/http://www.easycross.ndirect.co.uk:80/demonstration_version.htm) says that saving and printing one's own designs is switched off
+- [Easy Cross 4.0 for Windows](https://archive.org/details/ECW40_ZIP) (1996) and [for Windows 95](https://archive.org/details/ECW95_40_ZIP): demos that can't save or print changed designs
 - [Contents of a CICA disc of 1996](http://cd.textfiles.com/cica9608/disk1/00GLOBAL.TXT): lists version 4.0 as `ecw40.zip`
 
 ## Related formats
@@ -70,3 +72,5 @@ None recorded yet.
 - Date: <https://web.archive.org/web/20040101003230/http://www.easycross.ndirect.co.uk/> (first produced in 1992; a limit for the program, not proof for the file)
 - [Contents of a CICA disc of 1996](http://cd.textfiles.com/cica9608/disk1/00GLOBAL.TXT): version 4.0 of 26 April 1996
 - [FILExt: endings with X](https://filext.com/list/x) and [with W](https://filext.com/list/w): the two endings
+- [Easy Cross 2004: demonstration version](http://web.archive.org/web/20040515151758/http://www.easycross.ndirect.co.uk:80/demonstration_version.htm)
+- Internet Archive: [Easy Cross 4.0](https://archive.org/details/ECW40_ZIP) and [4.0 for Windows 95](https://archive.org/details/ECW95_40_ZIP)

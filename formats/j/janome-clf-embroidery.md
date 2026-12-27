@@ -5,24 +5,24 @@ also_known_as: ["CLF"]
 kinds: ["vector"]
 extensions: ["clf"]
 mime_types: []
-platforms: []
-developers: []
-first_released: ""
-date_basis: "no source"
+platforms: ["Windows"]
+developers: ["Janome"]
+first_released: "<=2019"
+date_basis: "sourced limit: the date of the oldest samples"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "original software", "reverse engineering"]
 ---
 
 # Janome CLF embroidery layout
 
-A file from Janome's embroidery software. The only proof we could open is a set of samples whose names end in `-janome.clf`. A page by Janome seems to describe it as the layout file of the program Customizer 11000, but we couldn't check that.
+The layout file of Customizer 11000, a Windows program by Janome for its embroidery machines. It keeps a design as it was put together, with the place of every pattern and every text, so that it can be changed later. A design made from a colour picture keeps its line drawing too. The stitches for the machine go into a `.jef` file, which the program can't take apart again.
 
 ## How to recognise it
 
@@ -30,13 +30,13 @@ Only the ending is known. All the samples are between 68,484 and 68,712 bytes lo
 
 ## Versions and variants
 
-None recorded.
+None recorded. The manual names other layout files that the program opens: `.caf`, `.arf` and `.arr`.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| Customizer 11000 (Janome) | probably; not checked |
+| [Customizer 11000](https://lawinsider.com/ja/contracts/XvTsrdDazN) (Janome, Windows) | reads and writes |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -45,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Janome: Customizer 11000, saving designs](https://janome.com/learn/software-lessons/customizer-11000/customizer-11000---saving-designs) (not checked: the site refuses automated readers)
 
 One search found no layout and no open reader.
+- [Janome: Customizer 11000 Ver. 1.2, manual](https://lawinsider.com/ja/contracts/XvTsrdDazN), in Japanese: section 3-6 is about saving
 
 ## Samples
 
@@ -52,7 +53,9 @@ One search found no layout and no open reader.
 
 ## Original software
 
-None recorded yet.
+Customizer 11000 is the program to look for. It was sold on a CD, and its manual names Windows Me, 2000, XP and Vista. No copy was found. An older relative is [Customizer 10000 Plus](https://archive.org/details/c-10-kplusinstruction); whether it knows `.clf` is not known.
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -64,9 +67,11 @@ No description of the layout was found.
 
 ## Open questions and notes
 
-- What the file holds, and which program wrote the samples, needs a source that can be read.
+- Which program wrote the samples is not said.
 
 ## Sources
 
-- Date: no source
+- Date: the samples were put on GitHub in July 2019. The program runs on Windows Me to Vista, so the format is probably older
 - [Janome: Customizer 11000, saving designs](https://janome.com/learn/software-lessons/customizer-11000/customizer-11000---saving-designs)
+- [Janome: Customizer 11000 Ver. 1.2, manual](https://lawinsider.com/ja/contracts/XvTsrdDazN) (Japanese)
+- [EmbroidePy samples: list of changes](https://github.com/EmbroidePy/samples/commits)

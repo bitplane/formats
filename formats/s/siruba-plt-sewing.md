@@ -53,7 +53,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The maker's own program was not found. [Embird 2026](https://www.embird.net/sw/embird/download.htm) (Windows 11 and older) has it in its list of formats. The free demo runs for 30 days, and no account is needed to download it. It isn't the program that the format was made for.
+
+Embird was not downloaded for this page.
 
 ## Related formats
 
@@ -75,3 +77,4 @@ None recorded yet.
 - [Spanish table of embroidery formats](https://mibordadora.blogspot.com/2021/04/formatos-de-archivo-para-maquinas-de.html)
 - [pystitch: `PltReader.py`](https://github.com/inkstitch/pystitch/blob/0593ccd8271fa565548ed38774ea9a27d598b9f3/src/pystitch/PltReader.py)
 - [libembroidery: `format-plt.c`](https://github.com/Embroidermodder/libembroidery/blob/b6ce12cbd199f71fe0b5c6e2645a6e2b9901acc8/format-plt.c)
+- [Embird: download page](https://www.embird.net/sw/embird/download.htm)

@@ -7,17 +7,17 @@ extensions: ["xsw"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Bill Lovegrove", "Pilgrim Works"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1999"
+date_basis: "sourced limit: the date of the oldest program that has it"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["date", "specification", "samples", "original software", "reverse engineering"]
+needs: ["date", "specification", "samples", "reverse engineering"]
 ---
 
 # X-Stitch pattern (XSW)
@@ -52,7 +52,10 @@ None recorded yet.
 
 ## Original software
 
-- [X-Stitch: the maker's page](https://web.archive.org/web/19991127201228/http://pilgrimworks.com:80/xstitch.htm), as it was in 1999, at the Wayback Machine. It speaks of a demo; whether that was kept wasn't checked
+- [X-Stitch: the maker's page](https://web.archive.org/web/19991127201228/http://pilgrimworks.com:80/xstitch.htm), as it was in 1999, at the Wayback Machine
+- [Demo of X-Stitch](http://web.archive.org/web/20020224162115/http://www.pilgrimworks.com:80/xsins.exe) (208 kB), in the web archive. Its [page](http://web.archive.org/web/20010119073600/http://www.pilgrimworks.com:80/xsdown.htm) of 1999 says that it has all functions but works for 30 days only
+
+It was not run for this page.
 
 ## Related formats
 
@@ -69,7 +72,8 @@ None recorded yet.
 
 ## Sources
 
-- Date: not found. The maker's page is of 1999, which is a limit
+- Date: <https://web.archive.org/web/19991127201228/http://pilgrimworks.com:80/xstitch.htm> (the maker's page about the program, of November 1999, which is a limit. It doesn't name the ending)
 - [X-Stitch: the maker's page](https://web.archive.org/web/19991127201228/http://pilgrimworks.com:80/xstitch.htm)
 - [Archive Team: X-Stitch](https://fileformats.archiveteam.org/wiki/X-Stitch)
 - [TrID: definition for `.xsw`](https://github.com/Papyrus7914/TrId2-file-type-identifier/blob/04ad7159f266b5e94de2215ea876a8b6a8fef49f/database/%28xsw%29%20%28application_octet-stream%29%20X-Stitch%20cross%20stitch%20pattern%20%28v2.0%29.yaml)
+- [X-Stitch: how to get the demo](http://web.archive.org/web/20010119073600/http://www.pilgrimworks.com:80/xsdown.htm)

@@ -7,8 +7,8 @@ extensions: ["dat"]
 mime_types: []
 platforms: []
 developers: ["Hiraoka"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2012"
+date_basis: "sourced limit: the date of the oldest program that has it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -36,6 +36,7 @@ None recorded.
 
 | Program | What it does |
 |---|---|
+| [EmStudio](https://laesser.ch/wp-content/uploads/2023/06/Prospekt_EmStudio_V7_06-26_EN.pdf) (Laesser, earlier Saurer; Windows) | imports |
 | [Wilcom EmbroideryStudio](https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Management/formats/formats-7.htm) | reads and writes; its Schiffli part converts to and from T12 |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -45,6 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Wilcom: supported machine files](https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Management/formats/formats-7.htm)
 - [Wilcom: Schiffli file formats](https://docs.wilcom.com/embroiderystudio/26/en/OnlineHelp/Schiffli/schiffli_setup/Supported_Schiffli_file_formats.htm)
 - [Wilcom: conversions](https://docs.wilcom.com/embroiderystudio/26/en/OnlineHelp/Schiffli/schiffli_rcc/Supported_RCC_INC_conversions.htm)
+- [Wilcom EmbroideryStudio e2.0Q SP2 update](https://archive.org/details/manualzilla-id-5638306) (6 August 2012), page 13: a fix for the thread colours in the files of several machines
 
 One search found no layout and no open reader.
 
@@ -54,7 +56,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The maker's own program was not found. [Wilcom EmbroideryStudio](https://wilcom.com/embroiderystudio/download) has the format in its list. The setup files, from e4.2 to version 2027 of December 2026, are there without an account. The [14-day trial](https://wilcom.com/embroiderystudio/trial) needs an account and 64-bit Windows 11, but no dongle. It isn't the program that the format was made for.
+
+Wilcom's program was not downloaded for this page.
 
 ## Related formats
 
@@ -72,7 +76,9 @@ No description of the layout was found.
 
 ## Sources
 
-- Date: no source
+- Date: <https://archive.org/details/manualzilla-id-5638306> (6 August 2012, names DAT, beside VEP, among the formats)
 - [Wilcom: supported machine files](https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Management/formats/formats-7.htm)
 - [Wilcom: Schiffli file formats](https://docs.wilcom.com/embroiderystudio/26/en/OnlineHelp/Schiffli/schiffli_setup/Supported_Schiffli_file_formats.htm)
 - [Wilcom: conversions](https://docs.wilcom.com/embroiderystudio/26/en/OnlineHelp/Schiffli/schiffli_rcc/Supported_RCC_INC_conversions.htm)
+- [EmStudio V7 brochure](https://laesser.ch/wp-content/uploads/2023/06/Prospekt_EmStudio_V7_06-26_EN.pdf) (June 2026)
+- [Wilcom: downloads](https://wilcom.com/embroiderystudio/download) and [trial](https://wilcom.com/embroiderystudio/trial)

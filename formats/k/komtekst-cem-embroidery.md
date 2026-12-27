@@ -7,8 +7,8 @@ extensions: ["cem"]
 mime_types: []
 platforms: []
 developers: ["Komtekst"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2022"
+date_basis: "sourced limit: the date of the oldest description"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -54,7 +54,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Komtekst's own program was not found.
+
+Two other programs know the format: [Stitch Era](https://www.sierra-software.com/Sites/Products/StitchEraLiberty/StitchEraLiberty.aspx) and [Embroidery Office](https://www.sierra-software.com/Sites/Products/EmbroideryOffice/EmbroideryOffice.aspx) by Sierra, both still sold. They need [64-bit Windows 10 or 11](https://www.sierra-software.com/Sites/Products/StitchEraLiberty/SystemRequirements.aspx). There is no free download: a demo has to be asked for on those pages. Sierra sells them [with a dongle or without one](https://www.sierra-software.com/Sites/Products/Licensing/KeyLessBenefits.aspx).
+
+Neither is the program that the format was made for. They were not downloaded for this page.
 
 ## Related formats
 
@@ -70,6 +74,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: not found
+- Date: <https://www.sierra-software.com/downloads/manuals/se20/emb-io-compatibility.html> (its file is dated 19 September 2022 by the server)
 - [Sierra: formats](https://www.sierra-software.com/downloads/manuals/se20/emb-io-compatibility.html)
 - [Table of embroidery formats](https://mibordadora.blogspot.com/2021/04/formatos-de-archivo-para-maquinas-de.html)
+- [Sierra: Stitch Era](https://www.sierra-software.com/Sites/Products/StitchEraLiberty/StitchEraLiberty.aspx), its [system requirements](https://www.sierra-software.com/Sites/Products/StitchEraLiberty/SystemRequirements.aspx), [Embroidery Office](https://www.sierra-software.com/Sites/Products/EmbroideryOffice/EmbroideryOffice.aspx) and [dongles](https://www.sierra-software.com/Sites/Products/Licensing/KeyLessBenefits.aspx)

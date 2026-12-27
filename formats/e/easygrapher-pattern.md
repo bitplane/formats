@@ -7,8 +7,8 @@ extensions: ["egx", "bkx"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Davis Computer Services"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2000"
+date_basis: "sourced limit: the date of the oldest description"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "specification", "samples", "original software", "reverse engineering"]
+needs: ["date", "specification", "samples", "reverse engineering"]
 ---
 
 # EasyGrapher chart (EGX)
@@ -32,7 +32,7 @@ Only the endings are known. The maker says that whoever moves charts to another 
 
 ## Versions and variants
 
-There was EasyGrapher 97, EasyGrapher Specialty and EasyGrapher Professional 2000. Whether their files differ isn't known.
+There was EasyGrapher 97, Professional II, Specialty, and Professional 2000, 2002 and 2004. The [maker's site](https://www.easygrapher.com/) now names Home, Specialty, Professional 2004 and Stitch Wiz. Whether their files differ isn't known.
 
 ## What opens it
 
@@ -50,11 +50,21 @@ Two searches found no layout and no open reader.
 
 ## Samples
 
-None recorded yet.
+None on their own. The demos below come with a sample chart; what kind of file it is wasn't looked at.
 
 ## Original software
 
-- [EasyGrapher at its maker in 2001](https://web.archive.org/web/20010202032300/http://easygrapher.com/), at the Wayback Machine. The site had demonstration versions. Whether the files themselves were kept wasn't checked
+The [maker's site](https://www.easygrapher.com/) is still there and has [demos](https://www.easygrapher.com/download.htm) that need no account. They are the complete programs, but can't save, and print only the sample chart that comes with them. They work with Windows 98 to 10, and [since Vista](https://www.easygrapher.com/Vista.htm) need an extra step.
+
+- [EasyGrapher Home demo](https://www.easygrapher.com/Files/EGH5Demo.exe) (7.7 MB)
+- [EasyGrapher Professional 2004 demo](https://www.easygrapher.com/Files/EGP2K4Demo.exe) (8.7 MB)
+
+Older demos in the web archive:
+
+- [EasyGrapher 97](http://web.archive.org/web/20000901060544/http://www.easygrapher.com:80/Files/Eg97dem.exe) (1 MB) and [Professional II](http://web.archive.org/web/20000901060606/http://www.easygrapher.com:80/Files/Egp2dem.exe). In [December 1998](http://web.archive.org/web/19981201035128/http://www.easygrapher.com:80/download.htm) they were offered for Windows 3.1 and 95
+- [Professional 2000](http://web.archive.org/web/20011115102917/http://easygrapher.com:80/Files/EGP2KDem.exe) (6.4 MB)
+
+The [site in 2001](https://web.archive.org/web/20010202032300/http://easygrapher.com/) is kept as well. None of the programs was run for this page.
 
 ## Related formats
 
@@ -70,7 +80,8 @@ None recorded yet.
 
 ## Sources
 
-- Date: not found
+- Date: <https://web.archive.org/web/20001204151600/http://www.easygrapher.com/faq.htm> (copy of 4 December 2000, names both endings)
 - [EasyGrapher: questions and answers](https://web.archive.org/web/20001204151600/http://www.easygrapher.com/faq.htm)
 - [EasyGrapher 97](https://web.archive.org/web/19990127225421/http://www.easygrapher.com:80/eg97.htm)
 - [About Davis Computer Services](https://web.archive.org/web/19990127130619/http://www.easygrapher.com:80/about.htm)
+- EasyGrapher today: [demos](https://www.easygrapher.com/download.htm), [newer versions of Windows](https://www.easygrapher.com/Vista.htm) and [questions and answers](https://www.easygrapher.com/faq.htm), which still names the two endings

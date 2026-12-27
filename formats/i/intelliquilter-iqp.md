@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples"]
+needs: ["date"]
 ---
 
 # IntelliQuilter quilting path (IQP)
@@ -51,7 +51,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet. Sellers of quilting patterns, like [Anne Bright](https://annebrightdesigns.com/product/dan-de-lion/), have it in their sets.
+- Urban Elementz has three free patterns, [Pansies](https://www.urbanelementz.com/pansies-free.html), [Heatwave](https://www.urbanelementz.com/heatwave-free.html) and [Plumeria](https://www.urbanelementz.com/plumeria-free.html). The page of each says that the download for quilting machines has IQP beside the files for other machines. The files themselves were not checked: the site refuses automated readers. The copyright is the designer's.
+
+Sellers of quilting patterns, like [Anne Bright](https://annebrightdesigns.com/product/dan-de-lion/), have it in their sets.
 
 ## Original software
 
@@ -89,3 +91,4 @@ Y goes up.
 - Date: <https://embrilliance.com/archives/tag/machine-quilting> (a notice of 6 February 2012 has it among the files that the Thumbnailer takes, which is a limit)
 - [pystitch: `IqpReader.py`](https://github.com/inkstitch/pystitch/blob/0593ccd8271fa565548ed38774ea9a27d598b9f3/src/pystitch/IqpReader.py)
 - [TrID: file types by ending](https://mark0.net/soft-trid-deflist-i.html)
+- [Urban Elementz: Pansies](https://www.urbanelementz.com/pansies-free.html)

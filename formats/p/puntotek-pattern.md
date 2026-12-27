@@ -7,8 +7,8 @@ extensions: ["ptk"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Mediatek Sistemas"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2003"
+date_basis: "sourced limit: the date of the oldest samples"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "specification", "samples", "original software", "reverse engineering"]
+needs: ["date", "specification", "reverse engineering"]
 ---
 
 # Puntotek pattern (PTK)
@@ -55,11 +55,17 @@ Two searches found no layout and no open reader.
 
 ## Samples
 
-None recorded yet.
+Users sent in charts, and the maker had them on his site. At least forty are in the web archive, without a licence. The oldest are of February 2003:
+
+- [dama1.ptk](http://web.archive.org/web/20030224035457/http://www.puntotek.com:80/trabajos/dama1.ptk) (27 kB) and [hada40.ptk](http://web.archive.org/web/20030228191727/http://www.puntotek.com:80/trabajos/hada40.ptk) (37 kB)
+- [calcetin.ptk](http://web.archive.org/web/20031218050717/http://www.puntotek.com:80/trabajos/ptk/calcetin.ptk) (7 kB), [cara.ptk](http://web.archive.org/web/20030817033620/http://www.puntotek.com:80/trabajos/ptk/2/cara.ptk) (42 kB) and [cenefas_01.ptk](http://web.archive.org/web/20060227041613/http://puntotek.com:80/trabajos/ptk/cenefas_01.ptk) (13 kB, 2006)
 
 ## Original software
 
-- [Puntotek: home page](https://web.archive.org/web/20101219191049/http://puntotek.com/), at the Wayback Machine. It offered a demo; whether that was kept wasn't checked
+- [Puntotek: home page](https://web.archive.org/web/20101219191049/http://puntotek.com/), at the Wayback Machine. The maker's site is gone, and its name now belongs to somebody else
+- Demos of [2.6](http://web.archive.org/web/20060222154751/http://puntotek.com:80/descargas/Puntotek26.exe) (13.4 MB, 2006), [2.7](http://web.archive.org/web/20131127051322/http://www.puntotek.com/descargas/Puntotek27.exe) (14.7 MB, 2013) and [2.8](http://web.archive.org/web/20150217165456/http://www.puntotek.com/descargas/Puntotek28.exe) (15.3 MB, 2015), in the web archive. The [download page](http://web.archive.org/web/20110202201101/http://www.puntotek.com:80/descargas) of 2011 says that the demo saves only charts of up to 50 × 50 points, and needs Windows 98, 2000, XP or later
+
+None of them was run for this page.
 
 ## Related formats
 
@@ -76,7 +82,8 @@ No description of the layout was found.
 
 ## Sources
 
-- Date: not found. The manual is © 2005, which is a limit
+- Date: <http://web.archive.org/web/20030224035457/http://www.puntotek.com:80/trabajos/dama1.ptk> (a chart, in a copy of 24 February 2003, which is a limit)
 - [Puntotek 2.6: manual](https://web.archive.org/web/20101219224610/http://puntotek.com/manual.pdf)
 - [Puntotek: home page](https://web.archive.org/web/20101219191049/http://puntotek.com/), 2010
 - [TrID: definition for `.ptk`](https://github.com/Papyrus7914/TrId2-file-type-identifier/blob/04ad7159f266b5e94de2215ea876a8b6a8fef49f/database/%28ptk%29%20Puntotek%20Embroidery%20Design.yaml)
+- [Puntotek: download page](http://web.archive.org/web/20110202201101/http://www.puntotek.com:80/descargas) (copy of 2 February 2011)

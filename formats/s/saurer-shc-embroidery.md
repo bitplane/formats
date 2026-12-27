@@ -7,8 +7,8 @@ extensions: ["pat"]
 mime_types: []
 platforms: []
 developers: ["Saurer"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2007"
+date_basis: "sourced limit: the date of the oldest program that has it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "specification", "samples", "original software", "reverse engineering"]
+needs: ["date", "specification", "samples", "reverse engineering"]
 ---
 
 # Saurer SHC embroidery
@@ -36,6 +36,7 @@ None recorded.
 
 | Program | What it does |
 |---|---|
+| [EmStudio](https://laesser.ch/produkte/schiffchen-stickerei-software/emstudio/) (Laesser, earlier Saurer; Windows) | reads, edits and converts; version 2.20 of 2007 had an "SHC Editor" |
 | [Melco DesignShop](https://www.melco-service.com/docs/DS_V9_090309/Working_with_Files_in_DesignShop.htm) | in its list of files to open, as "Saurer SHC (*.pat)" |
 | [Wilcom EmbroideryStudio](https://docs.wilcom.com/embroiderystudio/26/en/OnlineHelp/Schiffli/schiffli_rcc/Supported_RCC_INC_conversions.htm) | converts between SHC and the T20 paper tape format, in one direction only |
 
@@ -46,6 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Wilcom: Schiffli file formats](https://docs.wilcom.com/embroiderystudio/26/en/OnlineHelp/Schiffli/schiffli_setup/Supported_Schiffli_file_formats.htm): what SHC stands for
 - [Wilcom: conversions](https://docs.wilcom.com/embroiderystudio/26/en/OnlineHelp/Schiffli/schiffli_rcc/Supported_RCC_INC_conversions.htm)
 - [Melco DesignShop 9: working with files](https://www.melco-service.com/docs/DS_V9_090309/Working_with_Files_in_DesignShop.htm)
+- [EmStudio V7 brochure](https://laesser.ch/wp-content/uploads/2023/06/Prospekt_EmStudio_V7_06-26_EN.pdf) (Lässer, June 2026): the formats it takes, and the editor iSed for SHC
 
 One search found no layout and no open reader.
 
@@ -55,7 +57,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+[EmStudio](https://laesser.ch/produkte/schiffchen-stickerei-software/emstudio/). It was [Saurer's own program](https://www.textileworld.com/textile-world/new-products/2007/08/saurer-updates-emstudio-software) in 2007, when version 2.20 ran on Windows 2000, XP and Vista. Today Lässer makes it, and version 7 runs on Windows 10 and 11. Lässer rents it out through its [web shop](https://shop.laesser.ch/), which needs an account. No free version was found.
+
+The program was not downloaded for this page.
 
 ## Related formats
 
@@ -71,7 +75,9 @@ No description of the layout was found.
 
 ## Sources
 
-- Date: no source
+- Date: <https://www.textileworld.com/textile-world/new-products/2007/08/saurer-updates-emstudio-software> (20 August 2007, the "SHC Editor" of EmStudio 2.20)
 - [Wilcom: Schiffli file formats](https://docs.wilcom.com/embroiderystudio/26/en/OnlineHelp/Schiffli/schiffli_setup/Supported_Schiffli_file_formats.htm)
 - [Wilcom: conversions](https://docs.wilcom.com/embroiderystudio/26/en/OnlineHelp/Schiffli/schiffli_rcc/Supported_RCC_INC_conversions.htm)
 - [Melco DesignShop 9: working with files](https://www.melco-service.com/docs/DS_V9_090309/Working_with_Files_in_DesignShop.htm)
+- [Lässer: EmStudio](https://laesser.ch/produkte/schiffchen-stickerei-software/emstudio/) and the [brochure of version 7](https://laesser.ch/wp-content/uploads/2023/06/Prospekt_EmStudio_V7_06-26_EN.pdf)
+- [Textile World on EmStudio 2.20](https://www.textileworld.com/textile-world/new-products/2007/08/saurer-updates-emstudio-software) (2007): Saurer as its maker

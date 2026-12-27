@@ -7,8 +7,8 @@ extensions: ["scc"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Crafted Software"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2008"
+date_basis: "sourced limit: the date of the oldest description"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -22,7 +22,7 @@ needs: ["date", "specification", "samples", "original software", "reverse engine
 
 # StitchCraft chart (SCC)
 
-The cross stitch chart of StitchCraft, a Windows program by Crafted Software.
+The cross stitch chart of StitchCraft, a Windows program by Crafted Software in Australia. In [February 1996](https://archive.org/details/communique-1996_02) it was at version 2.2, in a Home and a Designer Edition, and also made charts for tapestry, knitting and rug-hooking.
 
 ## How to recognise it
 
@@ -56,7 +56,7 @@ None recorded yet.
 
 ## Related formats
 
-- [Stitch Craft Gold](../s/stitch-craft-gold.md): a program of nearly the same name with other files. No source links the two
+- [Stitch Crafts Gold](../s/stitch-craft-gold.md): a program of nearly the same name with other files. No source links the two
 - [myriaCross pattern](../m/myriacross-pattern.md)
 
 ## Technical specification
@@ -69,7 +69,8 @@ None recorded yet.
 
 ## Sources
 
-- Date: not found
+- Date: <https://web.archive.org/web/20080626152437/http://www.myriacross.com:80/info-en.html> (copy of 26 June 2008, names the ending)
 - [myriaCross: what it reads and writes](https://web.archive.org/web/20080626152437/http://www.myriacross.com:80/info-en.html): the versions, and the owner of the name StitchCraft
 - [myriaCross converter: history](https://web.archive.org/web/20100906133711/http://www.myriacross.com:80/history-conv-en.html)
 - [WinStitch at its shop](https://sites.fastspring.com/ursasoftware/product/WindowsVersionStore)
+- [Communique, February 1996](https://archive.org/details/communique-1996_02): an advertisement for version 2.2

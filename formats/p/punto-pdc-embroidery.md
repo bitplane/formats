@@ -7,8 +7,8 @@ extensions: ["pdc"]
 mime_types: []
 platforms: []
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=2023"
+date_basis: "sourced limit: the date of the oldest description"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -52,7 +52,7 @@ Two searches found no other layout and no open reader.
 
 ## Original software
 
-None recorded yet.
+Punto. Three searches found neither the program nor its maker.
 
 ## Related formats
 
@@ -77,7 +77,7 @@ The developer takes the blocks for shapes that the program turns into stitches l
 
 ## Sources
 
-- Date: not found
+- Date: <https://github.com/EmbroidePy/pyembroidery/issues/168> (1 December 2023)
 - [pyembroidery, issue 168](https://github.com/EmbroidePy/pyembroidery/issues/168)
 - [Table of embroidery formats](https://mibordadora.blogspot.com/2021/04/formatos-de-archivo-para-maquinas-de.html) (Spanish): PDC as the working file of Punto
 - [ZDigitizing: file formats](https://zdigitizing.com/machine-embroidery-file-formats/): PUM as Punto's

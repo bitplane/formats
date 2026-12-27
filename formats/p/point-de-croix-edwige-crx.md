@@ -7,8 +7,8 @@ extensions: ["crx", "acx", "mcx", "mlx"]
 mime_types: []
 platforms: []
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=2008"
+date_basis: "sourced limit: the date of the oldest description"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None recorded yet. Another program that reads the files, [myriaCross](../m/myriacross-pattern.md), has demos in the web archive.
 
 ## Related formats
 
@@ -70,7 +70,7 @@ No description of the layout was found.
 
 ## Sources
 
-- Date: not found. myriaCross's list is of 2008, which is a limit
+- Date: <https://web.archive.org/web/20080626152437/http://www.myriacross.com:80/info-en.html> (copy of 26 June 2008, names the endings)
 - [myriaCross: what it reads and writes](https://web.archive.org/web/20080626152437/http://www.myriacross.com:80/info-en.html)
 - [myriaCross: changes to the viewer](https://web.archive.org/web/20100906202824/http://www.myriacross.com:80/history-qv-en.html)
 - [Ursa Software: conversion service](https://sites.fastspring.com/ursasoftware/product/WinPrem)

@@ -36,6 +36,7 @@ Wilcom's list names version 2.9 of GemMaster.
 
 | Program | What it does |
 |---|---|
+| [StonesCAD](https://www.proeltsi.com/en/stonescaden) (Proel TSI; Windows 10 and 11) | writes, for use with GemMaster |
 | [Wilcom EmbroideryStudio](https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Management/formats/formats-8.htm) | reads and writes, and can send the pattern to a CAMS machine |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -44,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Wilcom: supported formats for other crafts](https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Management/formats/formats-8.htm): the name, the program and its version
 - [Wilcom: sending rhinestone designs](https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Production/export/export-18.htm): how a CAMS machine gets it
+- [Proel TSI: StonesCAD](https://www.proeltsi.com/en/stonescaden): that GemMaster takes `.yng` files and is often used to send them to CAMS machines
 
 One search found no layout and no open reader.
 
@@ -53,11 +55,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+GemMaster by Yongnam. No copy was found.
+
+Two other programs write the format. [StonesCAD](https://www.proeltsi.com/en/stonescaden) by Proel TSI is made for Windows 11 and runs on Windows 10 too. Its [download page](https://win.proeltsi.com/proeltsi_accounts/Download.aspx) needs an account. [Wilcom EmbroideryStudio](https://wilcom.com/embroiderystudio/download) can be downloaded without an account, but its [14-day trial](https://wilcom.com/embroiderystudio/trial) needs one.
+
+None of them was downloaded for this page.
 
 ## Related formats
 
-None known.
+- The page on StonesCAD names two other files for machines that place stones: `.srt` for CAMS and `.dsr` for Vision Tech.
 
 ## Technical specification
 
@@ -72,3 +78,5 @@ None recorded yet.
 - Date: no source
 - [Wilcom: supported formats for other crafts](https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Management/formats/formats-8.htm)
 - [Wilcom: sending rhinestone designs](https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Production/export/export-18.htm)
+- [Proel TSI: StonesCAD](https://www.proeltsi.com/en/stonescaden)
+- [Wilcom: downloads](https://wilcom.com/embroiderystudio/download) and [trial](https://wilcom.com/embroiderystudio/trial)

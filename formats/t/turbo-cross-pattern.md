@@ -53,7 +53,10 @@ None recorded yet.
 
 ## Original software
 
-- [Turbo Cross at its maker in 2006](https://web.archive.org/web/20060505022908/http://www.easycross.ision.co.uk/turbocross/index.htm), at the Wayback Machine. The page names a demonstration version. Whether the file itself was kept wasn't checked
+- [Turbo Cross at its maker in 2006](https://web.archive.org/web/20060505022908/http://www.easycross.ision.co.uk/turbocross/index.htm), at the Wayback Machine. The page names a demonstration version
+- [Demo of Turbo Cross](http://web.archive.org/web/20031223201653/http://www.easycross.ndirect.co.uk:80/turbocross/demo/tcdemo.exe) (7.8 MB, copy of 2003), in the web archive. Its [page](http://web.archive.org/web/20010703053921/http://www.easycross.ndirect.co.uk:80/turbocross/demonstr.htm) of 2001 says that saving and stitching are switched off, and that some designs come with it
+
+It was not run for this page.
 
 ## Related formats
 
@@ -72,3 +75,4 @@ No description of the layout was found.
 - Date: <https://web.archive.org/web/20060505022908/http://www.easycross.ision.co.uk/turbocross/index.htm> (the maker's page has a copyright from 2000 on, which is a limit for the program)
 - [BuzzXplore: files it opens](https://www.buzztools.com/buzzxplore.asp)
 - [TrID: file types by ending](https://mark0.net/soft-trid-deflist-t.html)
+- [Turbo Cross: demonstration version](http://web.archive.org/web/20010703053921/http://www.easycross.ndirect.co.uk:80/turbocross/demonstr.htm) (copy of July 2001)

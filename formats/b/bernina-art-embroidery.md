@@ -7,8 +7,8 @@ extensions: ["art", "art42", "arx"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Bernina", "Wilcom"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1999"
+date_basis: "sourced limit: the date of the oldest program that has it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "specification", "samples", "reverse engineering"]
+needs: ["date", "specification", "reverse engineering"]
 ---
 
 # Bernina ART and ARX embroidery
@@ -61,11 +61,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet. A [design disc by Bernina of 2005](https://archive.org/details/BerninaArtista630640) is at the Internet Archive; its contents weren't looked at.
+- [Bernina 830 Design](https://archive.org/details/Bernina830Design), a disc of 2008 at the Internet Archive: 150 `.ART` files, and the same designs as `.EXP` files with `.bmp` pictures. Only its list of contents was read
+
+A [disc about the artista 630 and 640](https://archive.org/details/BerninaArtista630640) of 2005 is at the Internet Archive too. Its list of contents shows a simulator of the machines with 196 designs as `.exp` files, but no `.art`.
 
 ## Original software
 
 - [ARTlink 8.2](https://archive.org/details/berninaembroidery-software-artlink-v-8.2-aug-2019) of 2019 and [ARTlink 2.0](https://archive.org/details/artlink-v-20) of 1999 at the Internet Archive
+- [Artista Data Transfer CD 1.02](https://archive.org/details/Bernina_ADX_102) of 2003: ARTlink 4.0 and a service pack for the Artista software 3.0
 
 ## Related formats
 
@@ -96,10 +99,12 @@ The property set and the icon have the same names as in EMB, so they may be read
 
 ## Sources
 
-- Date: not found
+- Date: ARTlink 2.0, a CD of 1999, is for `.art` files
 - [BERNINA: design files](https://softwarehelp.bernina.com/en/MainHelp/PART_Basics/assets/assets-3.htm)
 - [pystitch: `ArtReader.py`](https://github.com/inkstitch/pystitch/blob/0593ccd8271fa565548ed38774ea9a27d598b9f3/src/pystitch/ArtReader.py)
 - [embroidery-ksy: `bernina_art`](https://github.com/broideryfab/embroidery-ksy/blob/6e7c33ec64c71575284d012bc65e203f6a67ff7e/formats/bernina_art/README.md)
 - [libembroidery: `format-art.c`](https://github.com/Embroidermodder/libembroidery/blob/b6ce12cbd199f71fe0b5c6e2645a6e2b9901acc8/format-art.c)
 - [Wilcom: design files](https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Management/formats/formats-6.htm) and [machine files](https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Management/formats/formats-7.htm)
 - [TrID definition for `.art`](https://github.com/Papyrus7914/TrId2-file-type-identifier/blob/04ad7159f266b5e94de2215ea876a8b6a8fef49f/database/%28art%29%20Bernina%20Artista.yaml)
+- [ARTlink 2.0](https://archive.org/details/artlink-v-20), 1999, at the Internet Archive
+- [Bernina 830 Design](https://archive.org/details/Bernina830Design): list of contents

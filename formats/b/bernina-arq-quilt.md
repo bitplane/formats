@@ -6,9 +6,9 @@ kinds: ["vector"]
 extensions: ["arq"]
 mime_types: []
 platforms: ["Windows"]
-developers: ["BERNINA"]
-first_released: ""
-date_basis: "no source"
+developers: ["BERNINA", "Wilcom"]
+first_released: "<=2006"
+date_basis: "sourced limit: the date of the oldest description"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "specification", "samples", "original software", "reverse engineering"]
+needs: ["date", "specification", "samples", "reverse engineering"]
 ---
 
 # BERNINA Quilter ARQ
 
-A quilt design of BERNINA Quilter, a program that comes with BERNINA's embroidery software. If embroidery designs are placed on the quilt, the file contains them as well.
+A quilt design of BERNINA Quilter, a program that comes with BERNINA's embroidery software. That software is [built on Wilcom's](../b/bernina-art-embroidery.md), and Wilcom has the copyright of its [manual](https://archive.org/details/manualzilla-id-6800284). If embroidery designs are placed on the quilt, the file contains them as well.
 
 ## How to recognise it
 
@@ -46,14 +46,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [BERNINA: embroidery in quilt designs](https://softwarehelp.bernina.com/es/MainHelp/PART_Quilter/quilting_editing/Incorporating_embroidery_into_quilt_designs.htm): the embroidery files are inside
 
 One search found no layout and no open reader.
+- [BERNINA artista software, manual](https://archive.org/details/manualzilla-id-6800284), 1997 to 2006, in German: the part about quilts
 
 ## Samples
 
-None recorded yet.
+None recorded yet. The manual shows the names `stencil sampler.arq` and `Adding Autoapplique.arq`; they probably come with the program.
 
 ## Original software
 
-None recorded yet.
+- [BERNINA Embroidery Software 9, trial](https://bernina.com/V9trial), for 30 days, on [64-bit Windows 10 and 11](https://softwarehelp.bernina.com/en/MainHelp/PART_Release/introduction/introduction-3.htm). By the [guide](https://www.BERNINA.com/Bernina/media/Support/Software/Embroidery_Software/V9/02_EN-V9-QIG-Trial.pdf) it has everything the bought program has, and it can be started only after signing in with an account at BERNINA
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -70,6 +73,9 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: the manual of the BERNINA artista software has the years 1997 to 2006 and names it
 - [BERNINA: native file formats](https://softwarehelp.bernina.com/en/MainHelp/PART_Basics/assets/assets-3.htm)
 - [BERNINA: embroidery in quilt designs](https://softwarehelp.bernina.com/es/MainHelp/PART_Quilter/quilting_editing/Incorporating_embroidery_into_quilt_designs.htm)
+- [BERNINA artista software, manual](https://archive.org/details/manualzilla-id-6800284)
+- [BERNINA: guide to the trial of version 9](https://www.BERNINA.com/Bernina/media/Support/Software/Embroidery_Software/V9/02_EN-V9-QIG-Trial.pdf)
+- [BERNINA: systems for version 9](https://softwarehelp.bernina.com/en/MainHelp/PART_Release/introduction/introduction-3.htm)

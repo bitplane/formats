@@ -5,10 +5,10 @@ also_known_as: ["KRZ"]
 kinds: ["vector"]
 extensions: ["krz"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "macOS"]
 developers: ["mySewnet"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2004"
+date_basis: "sourced limit: the date of the oldest samples"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "specification", "samples", "original software", "reverse engineering"]
+needs: ["date", "specification", "reverse engineering"]
 ---
 
 # mySewnet Cross Stitcher design (KRZ)
@@ -30,7 +30,7 @@ Only the ending is known.
 
 ## Versions and variants
 
-Files made by older versions of the program load, and their thread colours are matched to the threads of the newer one. Nothing is said about how the files differ.
+The older 6D Embroidery software had `.krz` files too. Files made by older versions of the program load, and their thread colours are matched to the threads of the newer one. Nothing is said about how the files differ.
 
 ## What opens it
 
@@ -47,14 +47,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [mySewnet Cross Stitcher: file formats](https://softwarehelp.mysewnet.com/MSW/140/CrossStitcher/Topics/File_Formats.htm)
 
 One search found no layout and no open reader.
+- [mySewnet Cross Stitcher, reference guide](https://download.mysewnet.com/Education/MSW/140/PDF/mySewnetCrossStitcher_RefGuide_Win140.pdf), 2024, 165 pages
 
 ## Samples
 
-None recorded yet.
+- [mySewnet samples](https://download.mysewnet.com/Samples/mySewnetSamples_120.zip), a ZIP file of 159 MB from the maker, for the exercises in the guides. It has 421 `.krz` files, from 149 bytes to nearly 2 MB, dated 2004 to 2019. Only its list of contents was read.
 
 ## Original software
 
-None recorded yet.
+- [CREATIVATE Embroidery Software](https://www.creativate.com/pages/get-software), the new name of mySewnet's software, version 1.10.0, for Windows 10 or later and macOS 10.15 or later. It needs a [free account](https://www.creativate.com/pages/faqs) before it runs
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -71,7 +74,12 @@ No description of the layout was found.
 
 ## Sources
 
-- Date: no source
+- Date: the oldest of the maker's samples are dated April 2004 in their ZIP file
 - [mySewnet Cross Stitcher for Windows: file formats](https://softwarehelp.mysewnet.com/MSW/140/CrossStitcher/Topics/File_Formats.htm)
 - [mySewnet Cross Stitcher for Mac: file formats](https://softwarehelp.mysewnet.com/MSM/120/CrossStitcher/Topics/File_Formats.htm)
 - [Ursa Software: conversion service](https://sites.fastspring.com/ursasoftware/product/WinPrem)
+- [mySewnet Cross Stitcher, reference guide](https://download.mysewnet.com/Education/MSW/140/PDF/mySewnetCrossStitcher_RefGuide_Win140.pdf)
+- [6D Embroidery: questions and answers](https://softwarehelp.mysewnet.com/FAQ/6d_embroidery_faq.html)
+- [CREATIVATE: get the software](https://www.creativate.com/pages/get-software)
+- [CREATIVATE: questions and answers](https://www.creativate.com/pages/faqs)
+- [mySewnet samples](https://download.mysewnet.com/Samples/mySewnetSamples_120.zip): list of contents

@@ -5,10 +5,10 @@ also_known_as: ["XSPro", "XSP", "XSM"]
 kinds: ["vector"]
 extensions: ["xsp", "xsm"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "macOS"]
 developers: ["DP Software"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2008"
+date_basis: "sourced limit: the date of the oldest description"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "specification", "samples", "original software", "reverse engineering"]
+needs: ["date", "specification", "samples", "reverse engineering"]
 ---
 
 # Cross Stitch Professional pattern (XSP, XSM)
@@ -55,11 +55,16 @@ One search found no other layout and no open reader.
 
 ## Samples
 
-None recorded yet.
+None recorded yet. The demos below can open designs, but whether some come with them isn't said.
 
 ## Original software
 
-None recorded yet.
+[Demos of Cross Stitch Professional](https://www.dpsoftware.com/downloads), from the maker and without an account. They have no time limit, but can't save or export. They print designs that already exist.
+
+- [Windows](https://www.dpsoftware.com/xspro/xsplatdemo.exe), one demo for all three editions (April 2025)
+- Mac: the Plus edition, one demo for macOS 11 or later and one for 10.7 or later
+
+None of them was run for this page.
 
 ## Related formats
 
@@ -76,8 +81,9 @@ Little is known. By PinCushion's notes, the ZIP file has a member named `adesign
 
 ## Sources
 
-- Date: no source
+- Date: <https://web.archive.org/web/20080626152437/http://www.myriacross.com:80/info-en.html> (copy of 26 June 2008, names `.xsm` motifs of versions 1.32 and 1.33; no date for `.xsp`)
 - [DP Software: features](https://www.dpsoftware.com/xspro/features.html)
 - [Crosstela: formats](https://crosstela.com/handbook/formats/)
 - [PinCushion: notes on pattern files](https://github.com/ianfhunter/pincushion/blob/41be030e80487beef8272f1f66dc15632e943485/docs/ECOSYSTEM.md)
 - [Ursa Software: conversion service](https://sites.fastspring.com/ursasoftware/product/WinPrem)
+- [DP Software: demos](https://www.dpsoftware.com/downloads)

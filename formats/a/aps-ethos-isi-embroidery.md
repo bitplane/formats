@@ -5,7 +5,7 @@ also_known_as: ["ISI", "STC"]
 kinds: ["vector"]
 extensions: ["isi", "stc"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["CadCam Technology"]
 first_released: ""
 date_basis: "no source"
@@ -53,6 +53,10 @@ None recorded yet.
 ## Original software
 
 - [The maker's old site](https://web.archive.org/web/20110111122930/http://www.aps-ethos.com/) names the parts of the program. CadCam Technology says there that it has made embroidery software since 1984.
+- A [copy of the site of December 2018](http://web.archive.org/web/20181227231151/http://www.aps-ethos.com:80/) announces version 18.
+- No copy of the whole program was found. The web archive has a [patch for Windows 10](http://web.archive.org/web/20150813062638/http://aps-ethos.com/Aps-Ethos%20Windows%2010%20compatibily%20Patch.exe) (18.5 MB).
+
+The maker's present site could not be read, because its certificate has run out. None of the files was opened for this page.
 
 ## Related formats
 
@@ -73,3 +77,5 @@ No description of the layout was found.
 - [Table of embroidery formats](https://mibordadora.blogspot.com/2021/04/formatos-de-archivo-para-maquinas-de.html)
 - [The maker's old site](https://web.archive.org/web/20110111122930/http://www.aps-ethos.com/)
 - [pyembroidery, issue 187](https://github.com/EmbroidePy/pyembroidery/issues/187)
+- [The maker's site in December 2018](http://web.archive.org/web/20181227231151/http://www.aps-ethos.com:80/)
+- [APS-Ethos newsletter](http://web.archive.org/web/20040910171549/http://aps-ethos.com:80/TNewsletter.pdf) (March 2004): version 6.00
