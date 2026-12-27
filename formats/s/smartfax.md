@@ -1,14 +1,14 @@
 ---
 id: smartfax
 name: "SmartFax"
-also_known_as: []
+also_known_as: ["SmartFax48"]
 kinds: ["fax or scanned page"]
-extensions: ["001"]
+extensions: ["001", "smf"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "~1991"
-date_basis: "unsourced estimate"
+platforms: ["DOS"]
+developers: ["American Data Technology"]
+first_released: "<=1990"
+date_basis: "sourced limit: a table of fax boards"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,16 +17,16 @@ registry_ids:
   dexvert: []
 opened_by: "unproven decoder only"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["samples", "original software"]
 ---
 
 # SmartFax
 
-A fax page in black and white. The name is in XnView's format list. Which SmartFax program made it was not found.
+Fax pages in black and white from SmartFax, a line of fax boards for PCs by American Data Technology. WordStar 7 gives the maker as "American Data Tech".
 
 ## How to recognise it
 
-Files start with `FAX1D`.
+Files start with `FAX1D`. The program gave them the ending `.001`; `.SMF` is the one that WordStar 7 asked its users to put in its place.
 
 ## Versions and variants
 
@@ -38,6 +38,8 @@ None recorded.
 |---|---|
 | PNGCrushCS | reads and writes; its layout comes from XnView's converter |
 | XnView | named in its format list, depth unknown |
+| WordStar 7 for DOS (WordStar International, 1992; [archive](https://archive.org/details/sawyer-wordstar-7-archive-20240812)) | puts such pages into a document, says its manual |
+| AutoVue (Oracle), releases before 19.3.1 | viewer; its release notes say that 19.3.1 dropped the format |
 
 PNGCrushCS says its layout came from: XnView's converter.
 
@@ -45,7 +47,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found. [NConvert's page](https://www.xnview.com/en/nconvert/) only gives the name.
+- [WordStar 7 for DOS manual](https://archive.org/details/wordstar-7-manual), WordStar International, 1992: a table on pages 9-19 and 9-20 names the maker of each fax format, the ending of its files and the ending that WordStar wants
+- [PC Magazine, August 1990](https://archive.org/details/PC-Mag-1990-08-01), "Fax boards": a table of the board's functions, with the formats it converts
 
 ## Samples
 
@@ -69,6 +72,8 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [PC Magazine, August 1990](https://archive.org/details/PC-Mag-1990-08-01), "Fax boards"
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/SmartFax`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/SmartFax)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 412
+- [WordStar 7 for DOS manual](https://archive.org/details/wordstar-7-manual), pages 9-19 and 9-20
+- [AutoVue 19.3.2 release notes](https://archive.org/details/manualzilla-id-5667932), April 2009: list of dropped formats

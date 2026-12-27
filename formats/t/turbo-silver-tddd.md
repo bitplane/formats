@@ -7,8 +7,8 @@ extensions: ["iob", "obj", "tdd", "cel", "t3d"]
 mime_types: []
 platforms: ["Amiga", "DOS"]
 developers: ["Impulse"]
-first_released: "1990"
-date_basis: "sourced limit: the year of the first version of Imagine; Turbo Silver, which used the format before, is older"
+first_released: "<=1988"
+date_basis: "sourced limit: the date of Turbo Silver 3.0 in a list of its disks"
 registry_ids:
   just_solve: "TDDD; Imagine Object File"
   pronom: ["fmt/1206"]
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # TDDD (Turbo Silver and Imagine objects)
@@ -66,14 +66,22 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 The import script's own [notes](https://github.com/wizardgsz/Imagine-T3D-Importer/blob/35c7917b1603040fb8bc827f8608d8f10ffd17ff/README.md) name Aminet's folder `pix/3dobj` as a place with sample objects.
 
+- [Examples of the first TTDDD package](https://web.archive.org/web/20210120024450/http://memphisamigagroup.net/diskmags/199101/TTDDD/Examples/) (1990) at the Wayback Machine: three files with a link of a chain, and a chain that is there as TDDD and as text
+- [Commodore Amiga Applications](https://archive.org/details/CommodoreAmigaApplicationsADF) at the Internet Archive has disks with objects for Turbo Silver: Schram Object Disk 1 (1988), and Architectural Design, Future Design and Microbots by Antic Publishing (1991). They were not opened
+
 ## Original software
 
-None recorded yet.
+- [Commodore Amiga Applications](https://archive.org/details/CommodoreAmigaApplicationsADF) at the Internet Archive has disks of Silver 1.0 (1987), Turbo Silver Pro 3.0A (October 1988) and 3.01SV (May 1989), and of Imagine 1.0 (1991) to 4.0 (1995)
+- [Imagine 2.0, 3.0 and 4.0 for DOS](https://archive.org/details/imagine-3D-for-DOS) at the Internet Archive
+- [Imagine 5.13 for the Amiga](https://archive.org/details/Imagine3D) (1998) at the Internet Archive
+- [Imagine 2.0 for Windows](https://archive.org/details/ifw-20.7z) (1999) at the Internet Archive
+
+None of them was opened for this page.
 
 ## Related formats
 
 - [TTDDD (Textual Three-Dimensional Data Description)](../t/ttddd.md): the same data as text
-- [Imagine texture (Amiga)](../i/imagine-texture.md): textures of the same program
+- [Imagine texture](../i/imagine-texture.md): textures of the same program
 
 ## Technical specification
 
@@ -112,6 +120,7 @@ Points, edges and faces are counted from 0. A triangle names its edges, so a rea
 
 ## Sources
 
+- Date: [Commodore Amiga Applications](https://archive.org/details/CommodoreAmigaApplicationsADF) at the Internet Archive, names of the disks
 - [Wikipedia: Imagine](https://en.wikipedia.org/wiki/Imagine_(3D_modeling_software))
 - [Turbo Silver file formats, from Impulse's "File formats" disk, posted by Helge Egelund Rasmussen](http://cd.textfiles.com/graphics16000/FORMATS/TURBOSLR/TRBSLVRB.FRM)
 - [FORM TDDD, Imagine 3.0 object file format, by S. Kirvan, Impulse, May 1994](http://www.textfiles.com/programming/FORMATS/t3d_doc1.txt)

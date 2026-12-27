@@ -527,6 +527,7 @@
 | 1988 | [STOS memory bank](formats/s/stos-memory-bank.md) | mbk mbs | game graphics, sprite or bitmap font | open tool |
 | 1988 | [STOS packed screen](formats/s/stos-packed-screen.md) | pac mbk | raster | open tool |
 | <=1988 | [SysScan DST text form (TDST)](formats/s/sysscan-tdst.md) | tdst | vector, scientific or geospatial | open tool |
+| <=1988 | [TDDD (Turbo Silver and Imagine objects)](formats/t/turbo-silver-tddd.md) | iob obj tdd cel t3d | 3D model or scene | open tool |
 | <=1988 | [TelePaint/Splash graphics](formats/t/telepaint-splash-graphics.md) | ss st | raster | closed program only |
 | <=1988 | [text87 font](formats/t/text87-font.md) | f87 | game graphics, sprite or bitmap font | closed program only |
 | <=1988 | [The Colony animation (PIC)](formats/c/colony-animation-pic.md) | pic | animation, game graphics, sprite or bitmap font | open tool |
@@ -564,7 +565,7 @@
 | 1989 | [CDU-Paint](formats/c/cdu-paint.md) | cdu | raster | open tool |
 | <=1989 | [Cinématique pictures (Future Wars, Operation Stealth)](formats/c/cinematique-graphics.md) | pi1 ani msk spl set | raster, game graphics, sprite or bitmap font | open tool |
 | ~1989 | [Command Simulations ILBM](formats/c/command-simulations-ilbm.md) |  | raster | open tool |
-| ~1989 | [Complete PC / Complete Fax](formats/c/complete-pc-complete-fax.md) | cpf cfp | fax or scanned page | open tool |
+| ~1989 | [Complete PC / Complete Fax](formats/c/complete-pc-complete-fax.md) | 001 cpf cfp | fax or scanned page | open tool |
 | 1989 | [Corel WFN font](formats/c/corel-wfn-font.md) | wfn | vector | closed program only |
 | 1989 | [CorelDRAW](formats/c/coreldraw.md) | cdr cdt cdx cpx csl pat cdrt | vector | open tool |
 | ~1989 | [Crack Art](formats/c/crack-art.md) | ca1 ca2 ca3 | raster | open tool |
@@ -669,7 +670,7 @@
 | ?1990 | [ATR (ZX Spectrum)](formats/a/atr-zx-spectrum.md) | atr | raster | open tool |
 | ~1990 | [AutoSketch icon library](formats/a/autosketch-icon-library.md) | icn | icon or cursor | nothing found |
 | ?1990 | [BIN (Binary Text)](formats/b/bin-binary-text.md) | bin | text or character art | open tool |
-| ?1990 | [Brooktrout](formats/b/brooktrout.md) | 301 302 300 brk brt | fax or scanned page | unproven decoder only |
+| <=1990 | [Brooktrout](formats/b/brooktrout.md) | 301 302 300 brk brt | fax or scanned page | unproven decoder only |
 | 1990 | [C64 EMC-editor](formats/c/c64-emc-editor.md) | emc | raster | open tool |
 | ~1990 | [C64 FLI Designer 2](formats/c/c64-fli-designer-2.md) | fd2 fli | raster | open tool |
 | ~1990 | [C64 FLI raw screen](formats/c/c64-fli-raw-screen.md) | fli | raster | open tool |
@@ -815,6 +816,7 @@
 | 1990 | [Sheet Lightning design](formats/s/sheet-lightning-design.md) | grd grp par | 3D model or scene | original software |
 | <=1990 | [Sierra SCI palette](formats/s/sierra-sci-palette.md) | pal | raster, game graphics, sprite or bitmap font | open tool |
 | ~1990 | [Skantek SKN](formats/s/skantek-skn.md) | skn | fax or scanned page | unproven decoder only |
+| <=1990 | [SmartFax](formats/s/smartfax.md) | 001 smf | fax or scanned page | unproven decoder only |
 | 1990 | [SNES tile graphics (4bpp / mode 7)](formats/s/snes-tile-graphics.md) | sfc 4bpp | game graphics, sprite or bitmap font | open tool |
 | 1990 | [Spatial Archive and Interchange Format](formats/s/saif.md) | saf zip | vector, scientific or geospatial | closed program only |
 | ~1990 | [Spectrum 512 Extended](formats/s/spectrum-512-extended.md) | spx | raster | open tool |
@@ -824,7 +826,6 @@
 | ?1990 | [Super IRG](formats/s/super-irg.md) | irg ir2 | raster | open tool |
 | 1990 | [Swamp Gas PPic pictures](formats/s/swampgas-ppic.md) | rsrc | game graphics, sprite or bitmap font, raster | open tool |
 | <=1990 | [Synthetic Arts](formats/s/synthetic-arts.md) | srt | vector | open tool |
-| 1990 | [TDDD (Turbo Silver and Imagine objects)](formats/t/turbo-silver-tddd.md) | iob obj tdd cel t3d | 3D model or scene | open tool |
 | <=1990 | [Tempra font (KST)](formats/t/tempra-font.md) | kst | game graphics, sprite or bitmap font | original software |
 | ?1990 | [TG4 (Image Machines)](formats/t/tg4-image-machines.md) | tg4 | raster | closed program only |
 | 1990 | [Tgif](formats/t/tgif.md) | obj sym | vector | open tool |
@@ -967,7 +968,6 @@
 | <=1991 | [Server Normal Format (SNF)](formats/s/server-normal-format.md) | snf | game graphics, sprite or bitmap font | open tool |
 | ~1991 | [Shapefile](formats/s/shapefile.md) | shp | vector | open tool |
 | <=1991 | [Sharp X68000 user fonts (Hibiya, Dennou, TC/IOCS)](formats/x/x68000-user-fonts.md) |  | game graphics, sprite or bitmap font | closed program only |
-| ~1991 | [SmartFax](formats/s/smartfax.md) | 001 | fax or scanned page | unproven decoder only |
 | 1991 | [Sprite Master](formats/s/sprite-master.md) | spr ary | game graphics, sprite or bitmap font | nothing found |
 | ~1991 | [Stanford Graphics](formats/s/stanford-graphics.md) | sg1 sgx shw dat sty | vector | nothing found |
 | <=1991 | [STP and ROL (Papyrus stamps)](formats/s/stp-stamp-image.md) | stp rol | raster, game graphics, sprite or bitmap font, document, catalogue or container | open tool |
@@ -1092,6 +1092,7 @@
 | ~1992 | [NIFF (Navy Image File Format)](formats/n/niff-navy-image-file-format.md) | nif ct3 | raster | nothing found |
 | <=1992 | [Nippon Safes Inc. graphics (Parallaction)](formats/n/nippon-safes-graphics.md) | cnv dyn slide msk talk | raster, game graphics, sprite or bitmap font, animation, document, catalogue or container | open tool |
 | ?1992 | [Nova AEX](formats/n/nova-aex.md) | aex | raster | nothing found |
+| <=1992 | [OAZ Fax (NetFax)](formats/o/oaz-fax.md) | oaz xfx | fax or scanned page | closed program only |
 | ~1992 | [Olicom Fax](formats/o/olicom-fax.md) | ofx | fax or scanned page | closed program only |
 | 1992 | [OS/2 2.x BMP (Huffman 1D, RLE24)](formats/o/os-2-2-x-bmp.md) | bmp | raster | open tool |
 | ~1992 | [PabloPaint](formats/p/pablopaint.md) | pa3 ppp | raster | open tool |
@@ -1117,7 +1118,7 @@
 | ~1992 | [Quattro Pro clip art](formats/q/quattro-pro-clip-art.md) | clp | vector | nothing found |
 | <=1992 | [R&R font information file](formats/r/r-and-r-font-information.md) | fif | document, catalogue or container | original software |
 | ~1992 | [RHK Technology SPM](formats/r/rhk-technology-spm.md) | sm2 sm3 sm4 | scientific or geospatial | open tool |
-| ~1992 | [Ricoh Fax](formats/r/ricoh-fax.md) | 001 ric | fax or scanned page | unproven decoder only |
+| <=1992 | [Ricoh Fax](formats/r/ricoh-fax.md) | 001 ric | fax or scanned page | unproven decoder only |
 | <=1992 | [SciFax](formats/s/scifax.md) | sci | fax or scanned page | closed program only |
 | <=1992 | [Score Perfect Professional font (SPF)](formats/s/score-perfect-font.md) | spf | game graphics, sprite or bitmap font | closed program only |
 | ~1992 | [Second Nature Screensaver Graphic](formats/s/second-nature-screensaver-graphic.md) | snx | raster | nothing found |
@@ -1281,7 +1282,6 @@
 | ~1993 | [NeoPaint mask / stamp / pattern](formats/n/neopaint-mask-stamp-pattern.md) | npm stw pat | raster | closed program only |
 | <=1993 | [Nomad graphics](formats/n/nomad-graphics.md) | del pln lbm | raster, game graphics, sprite or bitmap font, animation, texture | open tool |
 | 1993 | [NUAGES contours](formats/n/nuages-contours.md) | cnt | 3D model or scene, vector | nothing found |
-| ~1993 | [OAZ Fax (NetFax)](formats/o/oaz-fax.md) | oaz xfx | fax or scanned page | closed program only |
 | <=1993 | [PACo video](formats/p/paco-video.md) | paco | animation | open tool |
 | <=1993 | [Pagesetter (Plus/4)](formats/p/pagesetter-plus4.md) |  | raster | open tool |
 | 1993 | [Pathways into Darkness .256 pictures](formats/p/pathways-into-darkness-256.md) | rsrc | game graphics, sprite or bitmap font, texture | open tool |
@@ -7052,6 +7052,7 @@
 - DVR-MS: see [Windows Media Video (ASF)](formats/a/advanced-systems-format.md)
 - DW2: see [DesignCAD](formats/d/designcad.md)
 - DW3: see [DesignCAD](formats/d/designcad.md)
+- DX-1 Adapter: see [Ricoh Fax](formats/r/ricoh-fax.md)
 - DXN: see [DirectDraw Surface](formats/d/directdraw-surface.md)
 - DXP: see [Piles'O'Tiles DXP](formats/p/piles-o-tiles.md)
 - DXT1: see [Glacier engine texture (Hitman: Codename 47)](formats/g/glacier-texture.md)
@@ -7538,6 +7539,7 @@
 - Facet: see [Facet XDR](formats/f/facet-xdr.md)
 - FalconView File: see [FalconView drawing](formats/f/falconview-drawing.md)
 - Fatal Action Zero model: see [Fatal Fake family model (LMD, LMD2, CDT)](formats/c/crucis-fatal-fake-lmd.md)
+- Fax-Mail 96: see [Brooktrout](formats/b/brooktrout.md)
 - Fax3: see [CCITT Group 3](formats/c/ccitt-group-3.md)
 - Fax4: see [CCITT Group 4](formats/c/ccitt-group-4.md)
 - FaxMan: see [FaxManager](formats/f/faxmanager.md)
@@ -9316,6 +9318,7 @@
 - NeoN Grafix 3D: see [NeoN Grafix](formats/n/neon-grafix.md)
 - Neon Animation Studio: see [NeoN Grafix](formats/n/neon-grafix.md)
 - NetFax: see [OAZ Fax (NetFax)](formats/o/oaz-fax.md)
+- NetFax Manager: see [OAZ Fax (NetFax)](formats/o/oaz-fax.md)
 - NetImmerse File Format: see [NIF (NetImmerse and Gamebryo)](formats/n/nif.md)
 - Network Common Data Form: see [netCDF](formats/n/netcdf.md)
 - Neutral File Format: see [Sense8 NFF (WorldToolKit)](formats/s/sense8-nff.md)
@@ -10260,6 +10263,7 @@
 - Revenge of the Ninja film: see [Sega CD film of Data East games](formats/d/data-east-sega-cd-film.md)
 - Revolution font: see [Nintendo Wii font (BRFNT)](formats/n/nintendo-revolution-font.md)
 - Rich Map Format: see [Worldcraft Rich Map Format (RMF)](formats/w/worldcraft-rmf.md)
+- Ricoh Fax Card: see [Ricoh Fax](formats/r/ricoh-fax.md)
 - Ricoh J6I: see [J6I](formats/j/j6i.md)
 - Ricoh Page Description Language: see [RPDL (Ricoh)](formats/r/rpdl-ricoh.md)
 - Ringworld graphics: see [TsAGE graphics](formats/t/tsage-graphics.md)
@@ -10730,6 +10734,7 @@
 - Smacker video: see [Smacker](formats/s/smacker.md)
 - Smart INdependent Glyphlet: see [Adobe SING glyphlet (GAI)](formats/a/adobe-sing-glyphlet.md)
 - Smart Zoom Image: see [SZI (Smart Zoom Image)](formats/s/szi.md)
+- SmartFax48: see [SmartFax](formats/s/smartfax.md)
 - SmartGDI: see [Samsung SMART printer data (SmartGDI)](formats/s/samsung-smartgdi.md)
 - SmartScan: see [Park Systems TIFF](formats/p/park-systems-tiff.md)
 - Snow Data Assimilation System grid: see [SNODAS snow grid](formats/s/snodas-snow-grid.md)

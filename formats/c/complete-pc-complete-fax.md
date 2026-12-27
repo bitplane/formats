@@ -3,7 +3,7 @@ id: complete-pc-complete-fax
 name: "Complete PC / Complete Fax"
 also_known_as: ["CPC"]
 kinds: ["fax or scanned page"]
-extensions: ["cpf", "cfp"]
+extensions: ["001", "cpf", "cfp"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["The Complete PC"]
@@ -42,12 +42,15 @@ Pages from the fax card "The Complete FAX" and the scanners of the company The C
 | Program | What it does |
 |---|---|
 | `cpctopbm` by Steve Hayman | turns type 1 into PBM; the other types are not read |
+| HiJaak (Inset Systems), 1990 | converts between this and other fax formats |
+| WordStar 7 for DOS (WordStar International, 1992; [archive](https://archive.org/details/sawyer-wordstar-7-archive-20240812)) | puts such pages into a document, says its manual |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
 - [cpctopbm, with a description of the format](https://www.tuhs.org/Usenet/alt.sources/1990-December/003205.html). The description came from the maker's technical support in 1990
+- [WordStar 7 for DOS manual](https://archive.org/details/wordstar-7-manual), WordStar International, 1992: a table on pages 9-19 and 9-20 names the maker of each fax format, the ending of its files and the ending that WordStar wants
 
 ## Samples
 
@@ -69,9 +72,11 @@ Each line is a row of runs, white first, then black and white in turn. A byte fr
 
 ## Open questions and notes
 
-- The extensions `.cpf` and `.cfp` are not named in the description; its author's files end in `.001`, `.002` and so on.
+- The files end in `.001`, `.002` and so on. `.cpf` and `.cfp` are the endings that WordStar 7 asked its users to give them: `.CPF` for the Complete FAX of the PC, `.CFP` for "Complete FAX/Portable". Whether the two differ inside is not said.
 
 ## Sources
 
 - Date: <https://www.tuhs.org/Usenet/alt.sources/1990-December/003205.html>
 - <https://www.tuhs.org/Usenet/alt.sources/1990-December/003205.html>
+- [WordStar 7 for DOS manual](https://archive.org/details/wordstar-7-manual), pages 9-19 and 9-20
+- [PC Magazine, August 1990](https://archive.org/details/PC-Mag-1990-08-01), "Fax boards": HiJaak and its fax formats

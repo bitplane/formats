@@ -61,13 +61,14 @@ None recorded yet.
 
 - [Imagine 2.0 for DOS](https://winworldpc.com/product/imagine) (1993) at WinWorld
 - [Imagine 2.0, 3.0 and 4.0 for DOS](https://archive.org/details/imagine-3D-for-DOS) at the Internet Archive
+- [Commodore Amiga Applications](https://archive.org/details/CommodoreAmigaApplicationsADF) at the Internet Archive has disks of Imagine for the Amiga from 1.0 (1991) to 4.0 (1995)
 
 They were not opened for this page.
 
 ## Related formats
 
 - [TDDD (Turbo Silver and Imagine objects)](../t/turbo-silver-tddd.md): 3D objects of Turbo Silver and Imagine
-- [Imagine texture (Amiga)](../i/imagine-texture.md): another file of the same program
+- [Imagine texture](../i/imagine-texture.md): another file of the same program
 - [IFF ANIM](../i/iff-anim.md): the usual animation format of the Amiga, with the type `ANIM`
 
 ## Technical specification
