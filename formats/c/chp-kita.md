@@ -7,7 +7,7 @@ extensions: []
 mime_types: []
 platforms: ["Windows"]
 developers: ["KiTa laboratory"]
-first_released: ""
+first_released: "2000"
 date_basis: "sourced"
 registry_ids:
   just_solve: ""
@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification", "reverse engineering"]
+needs: ["samples", "specification", "reverse engineering"]
 ---
 
 # CHP!
@@ -34,6 +34,10 @@ The library on the makers' page is version 0.01, for Windows.
 
 ## What opens it
 
+| Program | What it does |
+|---|---|
+| the makers' library (Windows, closed) | reads and writes. Its page names Windows 95 to 2000 and Me |
+
 No open reader was found.
 
 ## Documentation
@@ -46,7 +50,10 @@ None found yet.
 
 ## Original software
 
-None found yet.
+- [CHP! library 0.01](http://archiv.sega-dc.de/_ch3/chp01.zip) for Windows, with sample source
+- [The makers' page](http://archiv.sega-dc.de/_ch3/randd_e.html) that offers it
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -69,9 +76,9 @@ The picture is cut into small blocks. The program looks for blocks that are alik
 
 ## Open questions and notes
 
-- The page offers a library with sample source. It was not downloaded.
+None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [news of the makers](http://archiv.sega-dc.de/_ch3/main_e.html): the format was added on 27 August 2000
 - <http://archiv.sega-dc.de/_ch3/randd_e.html>

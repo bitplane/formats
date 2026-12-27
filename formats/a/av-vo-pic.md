@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "original software"]
 ---
 
 # AV_VO picture (.pic)
@@ -36,13 +36,15 @@ None recorded.
 
 | Program | What it does |
 |---|---|
-| ChangeFSI (Acorn) | reads it |
+| [ChangeFSI](https://github.com/barryc-ro/RiscOS_2003/blob/b40b11be6b03270497337380ed530de532333d58/RiscOS/Sources/Apps/ChangeFSI/source/ChangeFSI%2Cffb) (Acorn), a program for RISC OS whose source is public | reads it |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
 - [ChangeFSI formats](https://4corn.co.uk/archive/acornftp/riscos3/36/36DiscImage/Utilities/!ChangeFSI/Documents/Formats): the mark and the size. Its author writes that he never saw a description
+- [ChangeFSI's source code](https://github.com/barryc-ro/RiscOS_2003/blob/b40b11be6b03270497337380ed530de532333d58/RiscOS/Sources/Apps/ChangeFSI/source/ChangeFSI%2Cffb), Acorn Computers, 1989 to 1994 and later (BBC BASIC in its packed form): the layout
+- [ChangeFSI, text on the formats](https://archive.org/download/cdrom-riscos-au-cd9/AU_CD9.iso/Art_Directory/Translators/ChangeFSI/%21CHANGEFSI/FSIINFO): calls it "an unknown PC .PIC format" that is used for some VGA demos
 
 ## Samples
 
@@ -58,7 +60,20 @@ None known.
 
 ## Technical specification
 
-The file has the pixels of a VGA screen of 320 × 200, one byte each and not packed, and a palette of 256 colours chosen from 2^24. The place and the layout of the palette were not found.
+The layout, by ChangeFSI's source code. Numbers have the low byte first.
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 5 | `AV_VO` |
+| 5 | 87 | not read by ChangeFSI |
+| 92 | 768 | palette: 256 times red, green and blue, from 0 to 255 |
+| 860 | 18 | not read by ChangeFSI |
+| 878 | 2 | height |
+| 880 | 2 | width |
+| 882 | 14 | not read by ChangeFSI |
+| 896 | width × height | pixels, one byte each and not packed, from the top row down |
+
+ChangeFSI's text says that the pictures have 320 × 200 pixels.
 
 ## Open questions and notes
 
@@ -68,3 +83,5 @@ The file has the pixels of a VGA screen of 320 × 200, one byte each and not pac
 
 - Date: no source
 - [ChangeFSI formats](https://4corn.co.uk/archive/acornftp/riscos3/36/36DiscImage/Utilities/!ChangeFSI/Documents/Formats)
+- [ChangeFSI's source code](https://github.com/barryc-ro/RiscOS_2003/blob/b40b11be6b03270497337380ed530de532333d58/RiscOS/Sources/Apps/ChangeFSI/source/ChangeFSI%2Cffb)
+- [ChangeFSI, text on the formats](https://archive.org/download/cdrom-riscos-au-cd9/AU_CD9.iso/Art_Directory/Translators/ChangeFSI/%21CHANGEFSI/FSIINFO)

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["printPartnerBorder"]
 opened_by: "nothing found"
 status: researched
-needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering", "documentation"]
+needs: ["date", "versions", "specification", "samples", "reverse engineering", "documentation"]
 ---
 
 # PrintPartner borders
@@ -46,8 +46,10 @@ None found.
 
 ## Original software
 
-- On archive.org there is only a scanned booklet
-- The [PrintPartner](../p/printpartner.md) page links to copies of the program. It was not checked whether they include borders.
+- [PrintPartner 1.1](http://cd.textfiles.com/powerpakgold/GRAPHV_E/PRNTPTNR.ZIP) for DOS
+- [PrintPartner 2.0](http://cd.textfiles.com/swheaven1/GRAPHICS/PP20.ZIP) (1992), and [another copy](http://cd.textfiles.com/ibmgopher/PRINTER/PP20.ZIP)
+
+None of them was opened for this page, so whether they include borders is not known. On archive.org there is a scanned booklet.
 
 ## Related formats
 

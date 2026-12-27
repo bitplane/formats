@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # AN2
@@ -53,7 +53,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- ArtWorx, for DOS: [artx091a.zip](http://ftp.icm.edu.pl/packages/demos/resources/graphics/artx091a.zip), by its name version 0.91a. Whether this version already saves the format is not known
+
+It was not opened for this page.
 
 ## Related formats
 

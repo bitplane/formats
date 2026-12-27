@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["versions", "original software", "specification"]
+needs: ["versions", "specification"]
 ---
 
 # VEGX
@@ -34,7 +34,7 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
+The author's own package for QuickBASIC, linked below. No open reader for the full picture was found.
 
 ## Documentation
 
@@ -46,7 +46,9 @@ No open reader for the full picture was found.
 
 ## Original software
 
-None recorded yet.
+- [vegx20.zip](http://cd.textfiles.com/astra/ts/01a/vegx20.zip) (15 November 1990), the author's package for QuickBASIC. The [list of files](http://cd.textfiles.com/astra/ts/01a/files.bbs) on that disc calls it "EGA/VGA graphics file formats for QBASIC"
+
+It was not opened for this page.
 
 ## Related formats
 

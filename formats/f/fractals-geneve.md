@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # FRACTALS! picture (Geneve 9640)
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [MDOS folder of the WHTech archive](http://ftp.whtech.com/Geneve/mdos/): `fractal.ark`. The name is all that points to this program
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -86,6 +88,7 @@ In the second kind the count leaves out the pixel in the word itself: `180C 2345
 - The table in the source gives a count 9 bits, but the text names 512 as the longest run, which needs 10. How the program writes a run of 512 is open.
 - The form of the four numbers of the fractal is not told.
 - One search of public code found no open reader.
+- [Asgard News, volume 1, number 3](https://archive.org/details/asgard-news-v1-n3) lists a program called FRACTALS of 3 November 1988, a demonstration by Al Beard in the language Fortran for this computer. Whether it is the program of this page is not known.
 
 ## Sources
 

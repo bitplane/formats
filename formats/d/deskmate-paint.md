@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["deskMatePaint"]
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # DeskMate Paint
@@ -58,10 +58,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ### More links
 
-- [Personal Deskmate manual](ftp://ftp.oldskool.org/pub/tvdog/tandy1000/deskmate/pdm2man.zip)
-- [Personal Deskmate 2 manual](ftp://ftp.oldskool.org/pub/tvdog/tandy1000/deskmate/pdmman.zip)
+- [Personal DeskMate manual](ftp://ftp.oldskool.org/pub/tvdog/tandy1000/deskmate/pdmman.zip)
+- [Personal DeskMate 2 manual](ftp://ftp.oldskool.org/pub/tvdog/tandy1000/deskmate/pdm2man.zip)
 - [Timeline of MS-DOS-based DeskMate versions](http://toastytech.com/guis/pdm3.html)
 - [DeskMate](https://en.wikipedia.org/wiki/DeskMate)
+- [Personal DeskMate, quick reference card](https://archive.org/details/Personal_Deskmate_Quick_Reference_Card_19xx_Tandy) (Tandy), with the keys of Paint
 
 ## Samples
 
@@ -70,7 +71,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- Personal DeskMate 2 for the Tandy 1000, as `pdm2.zip` in the list of [DeskMate Programs and Related Files](http://www.oldskool.org/guides/tvdog/deskmate.html); it needs the screen of a Tandy. The manuals of Personal DeskMate (`pdmman.zip`) and Personal DeskMate 2 (`pdm2man.zip`) are there too
+- [DeskMate II for the Tandy 1000 SX](https://archive.org/details/desk-mate-ii-for-tandy-1000-sx) (1986). Whether it has Paint is not known
+
+None of them was opened for this page.
 
 ## Related formats
 

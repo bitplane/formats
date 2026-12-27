@@ -5,19 +5,19 @@ also_known_as: []
 kinds: ["3D model or scene"]
 extensions: ["txt"]
 mime_types: []
-platforms: ["Macintosh"]
+platforms: ["Classic Mac OS"]
 developers: ["Silicon Beach Software"]
-first_released: ""
-date_basis: ""
+first_released: "<=1989"
+date_basis: "sourced limit: the manual of another program that names these files"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["documentation", "original software", "date"]
+needs: ["documentation", "date"]
 ---
 
 # Super 3D text export
@@ -34,11 +34,12 @@ None recorded.
 
 ## What opens it
 
-No program that opens these files was found.
+No program that opens these files was found. Whether Super 3D could read its own text again is not known. Vision-3D 1.7 (1989) lists them as an import, with the remark that it is not yet built in.
 
 ## Documentation
 
 - [Paul Bourke: Super3D Text Export Format](https://paulbourke.net/dataformats/super3d/), an example of a cube with a few remarks; the author had no description
+- [MacWEEK, volume 2, number 36](https://archive.org/details/mac-week-v-2-n-36) (1988): review of Super 3D
 
 ## Samples
 
@@ -46,7 +47,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- Super 3D 2.5, in its folder on [Apple Reference and Presentations Library, spring 1992](https://discmaster.textfiles.com/browse/29119/) on DiscMaster (not checked: the site refuses automated readers)
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -73,3 +76,4 @@ In the example each `normal` is followed by the four corners of one side of the 
 ## Sources
 
 - [Paul Bourke: Super3D Text Export Format](https://paulbourke.net/dataformats/super3d/)
+- Date: [user manual of Vision-3D 1.7](https://archive.org/details/Macintosh_Garden_Manuals_2021_U-Z) (file `Vision-3D_man`), © 1989

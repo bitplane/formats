@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Newton bitmap
@@ -38,6 +38,11 @@ An icon for the Extras Drawer is a pair of pix families, one normal and one high
 
 ## What opens it
 
+| Program | What it does |
+|---|---|
+| Newton OS (closed) | shows them |
+| Newton Toolkit (Macintosh and Windows, closed) | makes them for programs |
+
 No program outside the Newton that reads these objects was found.
 
 ## Documentation
@@ -51,7 +56,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Newton Toolkit](https://web.mit.edu/unna/apple/development/NTK/), Apple's development system, for the Macintosh and for Windows, kept at the UNNA archive
+- [Example programs](https://web.mit.edu/unna/apple/development/Examples/) by Apple
+- [Newton toolkit user's guide](https://archive.org/details/bwb_S0-EKR-823) (1997), at the Internet Archive
+
+None of them was opened for this page.
 
 ## Related formats
 

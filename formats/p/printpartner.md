@@ -61,7 +61,9 @@ The layout below is the only description found.
 
 ## Original software
 
-None recorded yet.
+- PrintPartner 1.1 and 2.0 (August 1992) for DOS. The copies are linked above, in the list of software
+
+None of them was opened for this page.
 
 ## Related formats
 

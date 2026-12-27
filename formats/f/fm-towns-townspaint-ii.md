@@ -7,17 +7,17 @@ extensions: ["pii"]
 mime_types: []
 platforms: ["FM Towns"]
 developers: []
-first_released: "~1991"
-date_basis: "unsourced estimate"
+first_released: "<=1994"
+date_basis: "sourced limit: a disc with samples"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: ["townsPaintII"]
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "specification", "original software", "reverse engineering"]
+needs: ["date", "developer", "documentation", "specification", "original software", "reverse engineering"]
 ---
 
 # FM Towns TownsPaint II
@@ -34,7 +34,11 @@ Versions 1 and 2 are known by their signatures (TrID).
 
 ## What opens it
 
-No open reader for the full picture was found.
+| Program | What it does |
+|---|---|
+| TownsPaint II (FM Towns, closed) | the program itself. The text with the samples below says to look at them with it |
+
+No open reader was found.
 
 ## Documentation
 
@@ -43,10 +47,11 @@ None found yet.
 ## Samples
 
 - [dexvert samples: townsPaintII](https://sembiance.com/fileFormatSamples/image/townsPaintII/)
+- [FM Towns Free Software Collection 9](https://archive.org/details/fm-towns-free-software-collection-9) (1994) at the Internet Archive has two pictures, `ROTEN.PII` and `YOKAZE.PII`, in the folder `GRAPHICS/SONOTA/PI`, with a short text by the person who drew them
 
 ## Original software
 
-The file lists of FM Towns Free Software Collections 4, 6, 7, 8, 10 and 11 on archive.org were read.
+No copy of the program was found. The file lists of FM Towns Free Software Collections 4, 6, 7, 8, 9, 10 and 11 on archive.org were read.
 
 ## Related formats
 
@@ -63,6 +68,6 @@ Not written yet.
 
 ## Sources
 
-- Date: no source
+- Date: [FM Towns Free Software Collection 9](https://archive.org/details/fm-towns-free-software-collection-9), whose samples are of 16 November 1994
 - [dexvert: `src/format/unsupported.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/unsupported.js)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (TownsPaint II (v1))

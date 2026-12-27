@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["logoWriterPage"]
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["versions", "specification", "samples", "original software", "reverse engineering"]
+needs: ["versions", "specification", "reverse engineering"]
 ---
 
 # LogoWriter page
@@ -36,7 +36,7 @@ Only version 2.0 for DOS is known from the file itself.
 
 ## What opens it
 
-No reader was found.
+LogoWriter itself, for DOS. No other reader was found.
 
 ## Documentation
 
@@ -44,11 +44,17 @@ None found about the file.
 
 ## Samples
 
-None found.
+- Both copies of LogoWriter Robotics linked below have pages, such as `HELP.LWR` and `MATHTOOL.LWR`. They were not opened
 
 ## Original software
 
-No copy of the DOS program was found. The [reference guide](https://archive.org/details/logowriter_reference_guide) is on archive.org.
+- [LogoWriter Robotics](https://archive.org/details/LRWORK) (IBM, 1992) for DOS, a larger edition of LogoWriter 2.0
+- [LogoWriter Robotique](https://archive.org/details/logowriter_robotique), the French edition, with files from 1993 to 1996
+- [Learning With LogoWriter](https://archive.org/details/logowriter_202302) (1988), a disk, with a scan of the quick start sheet
+
+None of them was opened for this page.
+
+The [reference guide](https://archive.org/details/logowriter_reference_guide) is on archive.org.
 
 ## Related formats
 

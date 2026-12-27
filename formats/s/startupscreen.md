@@ -7,17 +7,17 @@ extensions: ["scrn"]
 mime_types: []
 platforms: ["Classic Mac OS"]
 developers: ["Apple"]
-first_released: "~1985"
-date_basis: "unsourced estimate; the only source found has not been read"
+first_released: "<=1986"
+date_basis: "sourced limit: a magazine of May 1986 on a program that makes such files"
 registry_ids:
   just_solve: "StartupScreen"
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "specification", "original software"]
+needs: ["date"]
 ---
 
 # StartupScreen
@@ -30,25 +30,43 @@ The name `StartupScreen` and its place in the System Folder. The `.scrn` extensi
 
 ## Versions and variants
 
-One kind has the picture as a `PICT` resource. No other kind could be confirmed.
+There are two kinds, says the [manual of GIFConverter](https://archive.org/details/Macintosh_Garden_Manuals_2021_G-I):
+
+- The original kind is a picture of 512 by 342 pixels in black and white, not packed, in the data fork.
+- The kind for the Macintosh II and later is a picture in the resource fork: a `PICT` resource with the number 0. It can be in colour.
 
 ## What opens it
 
-Several paint programs can save in this form, says the author of a startup screen from 1998.
+| Program | What it does |
+|---|---|
+| GraphicConverter (macOS, closed) | its [list of formats](http://web.archive.org/web/20140527214439/http://www.lemkesoft.de/en/products/graphicconverter/key-features/import-and-export-formats/) of 2014 has StartupScreen for import and export |
+| GIFConverter (Classic Mac OS, closed) | reads and writes both kinds, by its manual |
+| ScreenMaker (Classic Mac OS) | turns a MacPaint picture into a startup screen and back |
+| MacPaint 2.0, SuperPaint, NuPaint, PixelPaint | save in this form, says the [Encyclopedia Macintosh](https://archive.org/details/mac_Encyclopedia_Macintosh_1990) |
+
+This comes from the tool's own documentation or format list, or from the books and magazines named. No files have been opened to test it.
 
 ## Documentation
 
 - [68kMLA: Modifying Startup Screens](https://68kmla.org/bb/threads/modifying-startup-screens.46375/), a forum thread
 - [DaVinci Startup Screen](https://www.applefritter.com/node/11511): how one is installed
+- [Manual of GIFConverter](https://archive.org/details/Macintosh_Garden_Manuals_2021_G-I) (file `GIFConverter_Documentation`), by Kevin A. Mitchell, 1998: the two kinds
+- [MiC MAC 4](https://archive.org/details/mic-mac-04) (May 1986, in French): how ScreenMaker makes one from a MacPaint picture
+- [Apple User, August 1987](https://archive.org/details/AppleUserV7n9Sept1987): only the top left 512 by 342 pixels of a MacPaint picture are used
+- [Encyclopedia Macintosh](https://archive.org/details/mac_Encyclopedia_Macintosh_1990) (1990): how to put in a colour picture by hand
 
 ## Samples
 
-None recorded yet.
+- [Intel Outside](https://archive.org/details/intel-outside-macintosh-system-startup-screen) (1993), a startup screen; not opened
 
 ## Original software
 
-- StUpCr (1986); classic Mac
-- No copy of the program was found
+- StUpCr (1986); classic Mac. No copy of the program was found
+- PICT to StartupScreen 1.1.1 (April 1995), on disc 2 of [HyperLib, October 1995](https://archive.org/details/hyperlib-1995-october)
+- Startup Screen Picker, on the discs of [HyperLib 1994, number 1](https://archive.org/details/hyperlib-1994-no-1)
+- [StartupScreen Randomizer](https://archive.org/details/tucows_204239_StartupScreen_Randomizer) (2000)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -56,7 +74,9 @@ None recorded yet.
 
 ## Technical specification
 
-Not written yet.
+The original kind is a bitmap of 512 by 342 pixels in the data fork, without packing. The manual of GIFConverter gives no more than that: it names no header and doesn't say which bit value is black.
+
+The later kind is a [PICT](../p/pict.md) in the resource `PICT` with the number 0.
 
 ## Open questions and notes
 
@@ -64,7 +84,12 @@ Not written yet.
 
 ## Sources
 
-- Date: [instructions for StUpCr](https://discmaster.textfiles.com/view/6950/carousel.iso/mactosh/util/startups.sit/Instructions) on DiscMaster; not checked
+- [Instructions for StUpCr](https://discmaster.textfiles.com/view/6950/carousel.iso/mactosh/util/startups.sit/Instructions) on DiscMaster; not checked
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/StartupScreen), CC0
 - <https://68kmla.org/bb/threads/modifying-startup-screens.46375/>
 - <https://www.applefritter.com/node/11511>
+- Date: [MiC MAC 4](https://archive.org/details/mic-mac-04)
+- The two kinds: [manual of GIFConverter](https://archive.org/details/Macintosh_Garden_Manuals_2021_G-I)
+- [Apple User, August 1987](https://archive.org/details/AppleUserV7n9Sept1987)
+- [Encyclopedia Macintosh](https://archive.org/details/mac_Encyclopedia_Macintosh_1990)
+- [GraphicConverter's list of formats](http://web.archive.org/web/20140527214439/http://www.lemkesoft.de/en/products/graphicconverter/key-features/import-and-export-formats/)

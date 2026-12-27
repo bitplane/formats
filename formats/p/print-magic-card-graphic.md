@@ -56,7 +56,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Print Magic](https://archive.org/details/PrintMagic) for DOS (Epyx, 1988), and [another copy](https://archive.org/details/epyx_printmagic)
+- [Print Magic on WinWorld](https://winworldpc.com/product/print-magic)
+
+None of them was opened for this page.
 
 ## Related formats
 

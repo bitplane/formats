@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "specification"]
 ---
 
 # Animation Magic ANI
@@ -37,19 +37,24 @@ The first bytes are `ANI ` with a space. At offset 8 stands `hdr `, also with a 
 
 ## What opens it
 
-None known.
+The two games play their own films. No other program is known.
 
 ## Documentation
 
 - MultimediaWiki: [description](https://wiki.multimedia.cx/index.php?title=Animation_Magic_ANI)
+- [Manual of I.M. Meen](https://archive.org/details/manual_202010), a scan; it is about the game
 
 ## Samples
 
-None recorded yet.
+- The CD of Chill Manor, linked below, has six films in its folder `ANIM`, such as `SSI.ANI` with 418,860 bytes. They were not opened
 
 ## Original software
 
-None recorded yet.
+- [I.M. Meen](https://archive.org/details/msdos_I.M._Meen_1995) (1995) for DOS, a copy of the CD
+- [Chill Manor](https://archive.org/details/chill-manor) (1996) for DOS, the CD
+- [Chill Manor, a demo](https://archive.org/details/CHILL_201407) (1996)
+
+None of them was opened for this page.
 
 ## Related formats
 

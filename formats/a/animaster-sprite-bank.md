@@ -6,23 +6,23 @@ kinds: ["game graphics, sprite or bitmap font", "animation"]
 extensions: ["asb"]
 mime_types: []
 platforms: ["Atari ST"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Homegrown Arts"]
+first_released: "<=1991"
+date_basis: "sourced limit: a magazine with the program on its disk"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["specification"]
 ---
 
 # Animaster sprite bank (ASB)
 
-Frames of a moving figure, made with the program Animaster for the Atari ST. They are for its low resolution with 16 colours.
+Frames of a moving figure, made with the program Animaster by Homegrown Arts for the Atari ST. They are for its low resolution with 16 colours.
 
 ## How to recognise it
 
@@ -34,19 +34,29 @@ None recorded.
 
 ## What opens it
 
-None known.
+| Program | What it does |
+|---|---|
+| Animaster (Atari ST, closed) | the program itself |
+
+No other reader was found.
 
 ## Documentation
 
 - [Description on the Atari-Forum wiki](https://temlib.org/AtariForumWiki/index.php?title=Animaster_Sprite_Bank_file_format&action=raw)
+- [ST Format](https://archive.org/details/stformat18jan91), numbers 21 to 37 and others in one collection. Number 21 (April 1991) shows from page 32 how to use the demo version. Number 37 (August 1992) describes the complete program, with examples in GFA Basic that use its files
 
 ## Samples
 
-None recorded yet.
+- [Cover disks of ST Format 37](https://archive.org/details/st-format-37-cover-disks-august-1992): `SPIN.ASB` on the disk "Animaster & STOS"
 
 ## Original software
 
-None recorded yet.
+- [Cover disk of ST Format 21](https://archive.org/details/st-format-21-april-1991-cover-disk) (April 1991): the demo version, made for the magazine
+- [Cover disks of ST Format 37](https://archive.org/details/st-format-37-cover-disks-august-1992) (August 1992): the complete program, on the disk "Animaster & STOS"
+
+The magazine names a later version 3.4, which was sold through the GFA User Group.
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -73,5 +83,7 @@ A frame is its width less 1, its height less 1, the number of planes (4) and the
 
 ## Sources
 
-- Date: no source
+- Date and maker: [ST Format](https://archive.org/details/stformat18jan91), number 21, April 1991, page 32
+- [ST Format](https://archive.org/details/stformat18jan91), number 37, August 1992
+- [Cover disks of ST Format 37](https://archive.org/details/st-format-37-cover-disks-august-1992): list of the files
 - [Description on the Atari-Forum wiki](https://temlib.org/AtariForumWiki/index.php?title=Animaster_Sprite_Bank_file_format&action=raw)

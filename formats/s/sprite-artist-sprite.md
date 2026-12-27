@@ -5,24 +5,24 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["spr"]
 mime_types: []
-platforms: ["DOS"]
-developers: ["Oleg Alexeev"]
-first_released: ""
-date_basis: "unsourced estimate"
+platforms: ["DOS", "Windows"]
+developers: ["Oleg Alekseev"]
+first_released: "<=1999"
+date_basis: "sourced limit: the maker's page of January 1999"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: ["spriteArtistSprite"]
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering", "documentation"]
 ---
 
 # Sprite Artist sprite
 
-A sprite file from Sprite Artist, a DOS program by Oleg Alexeev for drawing sprites. Only TrID knows the format.
+A sprite file from Sprite Artist, a shareware program by Oleg Alekseev for drawing and animating sprites. It runs on DOS and Windows, on a 386 with 4 MB and a VESA screen. Only TrID knows the format.
 
 ## How to recognise it
 
@@ -34,11 +34,13 @@ Not known.
 
 ## What opens it
 
-No open reader for the full picture was found.
+Sprite Artist itself. No open reader for the full picture was found.
 
 ## Documentation
 
-None found.
+No description of the file was found.
+
+- [Home page of Sprite Artist](https://web.archive.org/web/19990129043355/http://www.kis.ru:80/~oa/) (January 1999), in the web archive
 
 ## Samples
 
@@ -46,7 +48,7 @@ None found.
 
 ## Original software
 
-None recorded yet.
+- The [home page of Sprite Artist](https://web.archive.org/web/19990129043355/http://www.kis.ru:80/~oa/) offers version 1.51 as `spart151.zip`, which can also save a picture as source code in C, and version 1.50 as `spart150.zip`. The web archive has the page but not the two files, and no other copy was found
 
 ## Related formats
 
@@ -59,8 +61,9 @@ Not written yet.
 ## Open questions and notes
 
 - begins FF "CDF" and has "RPS" at byte 9
+- TrID writes the author's name Alexeev, his own page Alekseev
 
 ## Sources
 
-- Date: no source
+- Date: [home page of Sprite Artist](https://web.archive.org/web/19990129043355/http://www.kis.ru:80/~oa/)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Sprite Artist Sprite)

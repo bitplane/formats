@@ -46,7 +46,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+This is a plain copy of memory, and which program wrote such files first is not known. The [TOSEC collection for the Commodore 64](https://archive.org/details/Commodore_C64_TOSEC_2012_04_23) has several programs for IFLI pictures among its applications: UIFLI Editor 1.0 by Crest, Bitmap 2 Ifli 3.1 by Bitbreaker, IFLI Ripper 2.0 (1994) by Albion, IFLI to Funpaint Converter (1995) by Fresh and BMP - IFLI 3.0 (2000) by VOZ. Whether one of them uses this layout is not known.
+
+None of them was opened for this page.
 
 ## Related formats
 

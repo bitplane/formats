@@ -7,8 +7,8 @@ extensions: ["b1", "r1", "g1", "e1"]
 mime_types: []
 platforms: ["NEC PC-98"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=1994"
+date_basis: "sourced limit: BIN2IMG at Vector"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "specification", "original software"]
+needs: ["samples", "specification"]
 ---
 
 # NEC PC-98 screen planes (B1, R1, G1, E1)
@@ -42,6 +42,7 @@ PictureFan also tells three kinds of these files apart: "standard", "N88-BASIC" 
 | Program | What it does |
 |---|---|
 | [PictureFan](https://iooiau.net/picturefan/help/formats.html) (Windows, in Japanese) | reads the planes as one colour picture; doesn't write them |
+| [mg](https://www.vector.co.jp/soft/dos/art/se002524.html) (MS-DOS, in Japanese) | reads and writes the planes |
 | [BIN2IMG](https://www.vector.co.jp/soft/dos/art/se007627.html) (MS-DOS, in Japanese) | shows and converts one-bit pictures; its list has the four endings as plain files of Z's STAFF KiD |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -50,6 +51,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [PictureFan's list of formats](https://iooiau.net/picturefan/help/formats.html): size, colours, and what happens when a plane or the palette is missing, in Japanese
 - [BIN2IMG](https://www.vector.co.jp/soft/dos/art/se007627.html): names the endings and the program they come from, in Japanese
+- [A paper on a database of pictures](https://archive.org/details/manualzilla-id-6607504), in Japanese: the writers read pictures with Z's STAFF Kid98 and saved them as plain files
 
 ## Samples
 
@@ -57,7 +59,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [PC-98 Software and Games Compilation](https://archive.org/details/pc-98_compilation) at the Internet Archive names a file `Zs Staff Kid98.rar` in its list
+- [mg](https://www.vector.co.jp/soft/dos/art/se002524.html) at Vector: a converter for DOS, freeware
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -81,6 +86,7 @@ At 1 bit per pixel, a plane of this size is 32,000 bytes.
 
 ## Sources
 
-- Date: no source
+- Date: [BIN2IMG 1.53b at Vector](https://www.vector.co.jp/soft/dl/dos/art/se007627.html), whose file `b2i153b.lzh` is of 27 September 1994
+- [mg](https://www.vector.co.jp/soft/dos/art/se002524.html)
 - [PictureFan's list of formats](https://iooiau.net/picturefan/help/formats.html)
 - [BIN2IMG](https://www.vector.co.jp/soft/dos/art/se007627.html)

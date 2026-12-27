@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "samples", "original software", "software that opens it"]
+needs: ["date", "software that opens it"]
 ---
 
 # Executioners font
@@ -34,7 +34,7 @@ None recorded.
 
 ## What opens it
 
-None known for the font as a whole. The [Engie File Converter](https://github.com/Nyerguds/EngieFileConverter) reads single pictures of the game.
+The game itself. No other program is known for the font as a whole. The [Engie File Converter](https://github.com/Nyerguds/EngieFileConverter) reads single pictures of the game.
 
 ## Documentation
 
@@ -43,11 +43,15 @@ None known for the font as a whole. The [Engie File Converter](https://github.co
 
 ## Samples
 
-None recorded yet.
+- The demo linked below has a file `FONT.VOL` with 6,977 bytes. It was not opened
 
 ## Original software
 
-None recorded yet.
+- [Executioners](https://archive.org/details/Executioners) (1992) for DOS, the shareware game and a demo
+- [Executioners, another copy](https://archive.org/details/msdos_Executioners_1992) (1992)
+- [Executioners for the PC-98](https://archive.org/details/executioners-pc98) (Softec, 1993). Whether it has the same files is not known
+
+None of them was opened for this page.
 
 ## Related formats
 

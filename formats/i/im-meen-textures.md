@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # I.M. Meen textures (IMG)
@@ -37,7 +37,14 @@ There is no signature, and `.img` is used by many other formats. In I.M. Meen th
 
 ## What opens it
 
-No finished program was found. Players posted small converters as source code in the forum thread listed below.
+| Program | What it does |
+|---|---|
+| [Reader in Python](https://www.classicdosgames.com/forum/viewtopic.php?p=8950) (2025) | posted as source code in a forum, for the files of both games |
+| [Converter in Delphi](https://www.classicdosgames.com/forum/viewtopic.php?p=3925) | an older one from the same thread |
+
+No finished program was found.
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
@@ -52,6 +59,12 @@ None recorded yet.
 ## Original software
 
 I.M. Meen and Chill Manor by Animation Magic. No page of the maker was found.
+
+- [I.M. Meen](https://archive.org/details/msdos_I.M._Meen_1995) (1995) for DOS, a copy of the CD
+- [Chill Manor](https://archive.org/details/chill-manor) (1996) for DOS, the CD
+- [Chill Manor, a demo](https://archive.org/details/CHILL_201407) (1996)
+
+None of them was opened for this page.
 
 ## Related formats
 

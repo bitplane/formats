@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "samples", "reverse engineering", "original software"]
 ---
@@ -45,6 +45,7 @@ No description was found.
 
 - [JPIFV at Vector](https://www.vector.co.jp/soft/dos/art/se029531.html), in Japanese, with a few words about the format
 - [PIF2BMP at Vector](https://www.vector.co.jp/soft/dos/art/se029529.html), in Japanese
+- [Verbum, 1988](https://archive.org/details/verbum202unse): names DynaPix, by Dynaware of Japan, as a paint program for pixel pictures
 
 ## Samples
 
@@ -64,10 +65,12 @@ By the page of JPIFV: 8 digital colours in planes, packed with run lengths. The 
 
 ## Open questions and notes
 
-None recorded yet.
+- Which version of Dynapix wrote the format first. The program itself is older than the date above: [Hacker no. 1, September 1986](https://archive.org/details/hacker-no.-1-sepember-4th-1986), a Japanese magazine, has a Dynapix V system in a list, with the date 1 February 1986
 
 ## Sources
 
 - Date: [JPIFV 0.14 at Vector](https://www.vector.co.jp/soft/dl/dos/art/se029531.html), whose file `jpifv014.lzh` is of 23 December 1995
 - [JPIFV at Vector](https://www.vector.co.jp/soft/dos/art/se029531.html)
 - [PIF2BMP at Vector](https://www.vector.co.jp/soft/dos/art/se029529.html)
+- [Verbum, 1988](https://archive.org/details/verbum202unse)
+- [Hacker no. 1, September 1986](https://archive.org/details/hacker-no.-1-sepember-4th-1986)

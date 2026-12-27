@@ -5,9 +5,9 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["kif", "kiff"]
 mime_types: []
-platforms: []
+platforms: ["Windows", "Windows CE"]
 developers: ["KiTa laboratory"]
-first_released: "<=2001"
+first_released: "2000"
 date_basis: "sourced"
 registry_ids:
   just_solve: "KIFF"
@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["specification", "samples", "original software", "reverse engineering"]
+needs: ["specification", "samples", "reverse engineering"]
 ---
 
 # KIFF
@@ -30,15 +30,20 @@ KIFF files begin with the ASCII signature "`KIFF`".
 
 ## Versions and variants
 
-No versions were found.
+The makers' page has version 0.08 for Windows and 0.07 for Windows CE. Whether the files differ is not known.
 
 ## What opens it
 
-No open reader for the full picture was found.
+| Program | What it does |
+|---|---|
+| the makers' library (Windows, closed) | reads and writes. Its page names Windows 95 to 2000 and Me |
+| the makers' library (Windows CE, closed) | reads |
+
+No open reader was found.
 
 ## Documentation
 
-- [Research and development page](http://archiv.sega-dc.de/_ch3/randd_e.html) of KiTa laboratory, in English: has the header and the steps of the compression, but not the code tables. It offers a library with sample source, versions 0.07 and 0.08, free to use (not downloaded).
+- [Research and development page](http://archiv.sega-dc.de/_ch3/randd_e.html) of KiTa laboratory, in English: has the header and the steps of the compression, but not the code tables. It offers a library with sample source, free to use.
 
 ## Samples
 
@@ -46,7 +51,11 @@ None recorded yet.
 
 ## Original software
 
-None found; no copy is on archive.org under this name.
+- [KIFF library 0.08](http://archiv.sega-dc.de/_ch3/kif86_08.zip) for Windows, with sample source
+- [KIFF library 0.07](http://archiv.sega-dc.de/_ch3/kifce_07.zip) for Windows CE
+- [The makers' page](http://archiv.sega-dc.de/_ch3/randd_e.html) that offers them
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -82,6 +91,6 @@ The packed picture is made like this. The tables of the Huffman code are not giv
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/KIFF>
+- Date: [news of the makers](http://archiv.sega-dc.de/_ch3/main_e.html): "KIFF" was added on 1 July 2000
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/KIFF), CC0
 - <http://archiv.sega-dc.de/_ch3/randd_e.html>

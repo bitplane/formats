@@ -6,23 +6,23 @@ kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["Geneve 9640"]
-developers: []
-first_released: ">=1987"
-date_basis: "sourced limit: the year the computer came out"
+developers: ["Myarc"]
+first_released: "1987"
+date_basis: "sourced"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["samples"]
 ---
 
 # MyArt picture (Geneve 9640)
 
-The picture of MyArt, the painting program of the Geneve 9640, a computer that follows on from the TI-99/4A. It is 512 pixels wide in 16 colours, or 256 pixels wide in 256 colours, and packed in runs.
+The picture of MyArt (also written MY-Art), a painting program for the Geneve 9640, a computer that follows on from the TI-99/4A. Myarc, the maker of the computer, sold the program together with its mouse. It is 512 pixels wide in 16 colours, or 256 pixels wide in 256 colours, and packed in runs.
 
 ## How to recognise it
 
@@ -48,6 +48,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Ninerpedia: graphic file formats](https://ninerpedia.org/wiki/Graphic_file_formats): byte 1, the colours and the runs
+- [Micropendium, November 1987](https://archive.org/details/11-november-1987): describes the program, with 256 by 212 and 512 by 212 pixels and up to 256 colours
 
 ## Samples
 
@@ -55,7 +56,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- MyArt: `myart.ark` in the [MDOS folder of the WHTech archive](http://ftp.whtech.com/Geneve/mdos/)
+- YAPP: `yapp055.ark` in the same folder
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -80,5 +84,6 @@ Lengths count pixels, and nothing is added to them. A run never goes over the en
 
 ## Sources
 
-- Date: [Wikipedia: Geneve 9640](https://en.wikipedia.org/wiki/Geneve_9640)
+- Date and maker: [Micropendium, November 1987](https://archive.org/details/11-november-1987): the mouse and version 1.0 of the program "are now in distribution"
 - [Ninerpedia: graphic file formats](https://ninerpedia.org/wiki/Graphic_file_formats)
+- [Wikipedia: Geneve 9640](https://en.wikipedia.org/wiki/Geneve_9640): the computer, which came out in 1987

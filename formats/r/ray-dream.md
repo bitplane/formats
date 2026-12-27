@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["rayDreamDesignerScene"]
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["original software", "specification"]
+needs: ["specification"]
 ---
 
 # Ray Dream Designer and Ray Dream Studio scene
@@ -47,7 +47,7 @@ Just Solve says that the Corel and the Carrara files are the same format under a
 | Program | What it does |
 |---|---|
 | Ray Dream Studio 5.5 | the converter dexvert drives this program to open rd3, rd4 and rds files |
-| Carrara | the program that followed; whether it opens all older files was not checked |
+| Carrara (1999 and later) | the program that followed; whether it opens the older files is not known |
 
 No program with public source that reads these files was found.
 
@@ -64,7 +64,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Ray Dream Designer 3.0](https://archive.org/details/raydreamdesigner30) (1993) for the Macintosh
+- [Ray Dream Designer 3.1](https://archive.org/details/ray-dream-designer-3-3.1-1994-07-english-3.5-1.44-mb) (July 1994)
+- [Ray Dream Studio](https://archive.org/details/Ray_Dream_Studio_CDRAYD1_Ray_Dream_1995) (1995), a CD
+- [Ray Dream 3D](https://archive.org/details/Ray_Dream_3D_1997_MetaCreations_Disc) (MetaCreations, 1997), a CD
+- [Ray Dream Studio 5.5](https://archive.org/details/Ray_Dream_Studio_5.5_MetaCreations_1999) (MetaCreations, 1999), a CD
+- [Carrara 1.0](https://archive.org/details/Carrara) (MetaCreations, 1999) for Windows, and [Carrara Studio 1.1](https://archive.org/details/carrarastudio) (Eovia, 2001) for Macintosh and Windows
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -84,7 +91,7 @@ Not known beyond the first bytes:
 
 - That rd3 belongs to version 3 is our reading of the ending and of the Macintosh type `RD3F`. Just Solve only says it of rd4 and version 4.
 - We searched the web and GitHub for a description or a reader of the inside of these files and found none.
-- Wikipedia gives 1991 for the first release of the program, 1993 for version 2, January 1994 for version 3 and 1995 for version 4. Just Solve gives 1989 for the program; Wikipedia says it was developed from 1989 to 1991. Whether versions 1 and 2 wrote the same format is not known.
+- Wikipedia gives 1991 for the first release of the program, 1993 for version 2, January 1994 for version 3 and 1995 for version 4. The copy of version 3.0 at archive.org is dated 1993. Just Solve gives 1989 for the program; Wikipedia says it was developed from 1989 to 1991. Whether versions 1 and 2 wrote the same format is not known.
 - Wikipedia lets Corel's version start in 1995, Just Solve in about 1996.
 
 ## Sources

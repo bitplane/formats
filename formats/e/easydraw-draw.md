@@ -6,23 +6,23 @@ kinds: ["vector"]
 extensions: []
 mime_types: []
 platforms: ["Sharp X68000"]
-developers: []
-first_released: "<=1995"
-date_basis: "sourced limit: the converter at Vector"
+developers: ["Sharp"]
+first_released: "1993"
+date_basis: "sourced"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["samples", "original software", "reverse engineering"]
 ---
 
 # Easydraw drawing (X68000)
 
-Drawing data of Easydraw, a drawing program for the Sharp X68000, a Japanese home computer.
+Drawing data of Easydraw SX-68K, a drawing program by Sharp for its own X68000, a Japanese home computer. The program runs under SX-WINDOW, the graphical system of that computer. It puts a drawing on the clipboard in two forms: as PICT and as DRAW. DRAW is an extended PICT, for example with filled Bézier curves.
 
 ## How to recognise it
 
@@ -36,7 +36,8 @@ None recorded.
 
 | Program | What it does |
 |---|---|
-| Easydraw (X68000, closed) | the program itself |
+| Easydraw SX-68K (X68000, closed) | the program itself |
+| シャーペン (Sharpen), the text editor of SX-WINDOW (X68000, closed) | takes DRAW data from the clipboard |
 | [PICTtoDRAW](https://www.vector.co.jp/soft/x68/art/se014183.html) (X68000, closed) | turns PICT data in the clipboard into DRAW data for Easydraw |
 
 ## Documentation
@@ -44,6 +45,8 @@ None recorded.
 No description was found.
 
 - [PICTtoDRAW at Vector](https://www.vector.co.jp/soft/x68/art/se014183.html), in Japanese
+- [Oh!X, August 1994](https://archive.org/details/OhX_1994-08), in Japanese: an article on PICT in SX-WINDOW by 石上達也. It tells how DRAW and PICT differ in use, without a layout of DRAW
+- [Oh!X, November 1993](https://archive.org/details/OhX_1993-11), in Japanese: review of the program
 
 ## Samples
 
@@ -59,7 +62,7 @@ No copy of Easydraw for the X68000 was found at the Internet Archive or on the w
 
 ## Technical specification
 
-Nothing is known about the layout.
+An extended form of the PICT of SX-WINDOW, by the article in Oh!X. The additions are not described there.
 
 ## Open questions and notes
 
@@ -67,5 +70,7 @@ Nothing is known about the layout.
 
 ## Sources
 
-- Date: [PICTtoDRAW 1.03 at Vector](https://www.vector.co.jp/soft/dl/x68/art/se014183.html), whose file `ptod103.lzh` is of 15 January 1995
+- Date and maker: [Oh!X, November 1993](https://archive.org/details/OhX_1993-11): its sales list has the program with the date 5 August 1993
+- [Oh!X, August 1994](https://archive.org/details/OhX_1994-08): the article on PICT
 - [PICTtoDRAW at Vector](https://www.vector.co.jp/soft/x68/art/se014183.html)
+- [PICTtoDRAW 1.03 at Vector, the page for loading it](https://www.vector.co.jp/soft/dl/x68/art/se014183.html): its file `ptod103.lzh` is of 15 January 1995

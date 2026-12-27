@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["DOS"]
 developers: ["Duckbill Group"]
 first_released: ""
-date_basis: "sourced"
+date_basis: "no source"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -46,7 +46,11 @@ None found yet.
 
 ## Original software
 
-None found yet.
+No copy was found.
+
+- Perhaps an earlier program of the same kind: Kris_Jr 1.2, which makes Christmas cards that show themselves, as `KRIS_JR1.ZIP` and `KRIS_JR2.ZIP` (1993) in the folder `GRAPHICS` of the disc [So Much Shareware 4](https://archive.org/details/So_Much_Shareware_4_Power_User_Software_1994). Whether it has to do with KrisCards is not known
+
+It was not opened for this page.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "original software", "reverse engineering"]
+needs: ["samples", "reverse engineering"]
 ---
 
 # DJP picture
@@ -56,7 +56,13 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The plug-in system for which the format was made up was not found. These programs write the format:
+
+- [PictureFan](https://iooiau.net/picturefan.html): for Windows, free. The author still works on it (version 0.64.0 of October 2026)
+- [mg](https://www.vector.co.jp/soft/dos/art/se002524.html) at Vector: for DOS, freeware
+- [MKIP100](https://www.vector.co.jp/soft/dos/art/se023766.html) at Vector: for DOS, freeware. It is itself a set of DJP plug-ins
+
+None of them was opened for this page.
 
 ## Related formats
 

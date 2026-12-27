@@ -6,23 +6,23 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["spr"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
-first_released: "~1995"
-date_basis: "unsourced estimate"
+developers: ["Dagger Interactive Technologies"]
+first_released: "<=1995"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: ["theCivilWarSpriteLibrary"]
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "specification", "samples", "original software", "reverse engineering", "documentation"]
+needs: ["date", "specification", "reverse engineering", "documentation"]
 ---
 
 # The Civil War sprite library
 
-A set of pictures from the DOS game The Civil War.
+A set of pictures from The Civil War (1995), a strategy game for DOS by Dagger Interactive Technologies and Empire Interactive.
 
 ## How to recognise it
 
@@ -34,7 +34,7 @@ None recorded.
 
 ## What opens it
 
-No open reader for the full picture was found.
+The game itself. No open reader for the full picture was found.
 
 ## Documentation
 
@@ -42,11 +42,13 @@ None found.
 
 ## Samples
 
-None recorded yet.
+- The copy linked below has files that end in `.SPR`, such as `TEXTURE.SPR` and `ICONS_1.SPR`. They were not opened
 
 ## Original software
 
-None confirmed. archive.org has [Civil War, The - Master Players Edition](https://archive.org/details/msdos_Civil_War_The_-_Master_Players_Edition_1996) (1996), which may be a different game.
+- [The Civil War, Master Players Edition](https://archive.org/details/msdos_Civil_War_The_-_Master_Players_Edition_1996) (1996) for DOS, an extended edition of the game by the same makers
+
+It was not opened for this page. No copy of the first edition was found.
 
 ## Related formats
 
@@ -62,6 +64,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [The Civil War, Master Players Edition](https://archive.org/details/msdos_Civil_War_The_-_Master_Players_Edition_1996). The text there says that the first edition came out a year before
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (The Civil War Sprite library)
-- <https://archive.org/details/msdos_Civil_War_The_-_Master_Players_Edition_1996>

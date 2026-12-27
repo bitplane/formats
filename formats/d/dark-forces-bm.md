@@ -50,7 +50,10 @@ None found yet.
 
 ## Original software
 
-None found yet.
+- [Star Wars: Dark Forces](https://archive.org/details/Star_Wars_-_Dark_Forces_1995_LucasArts_K-4984) (LucasArts, 1995) for DOS, the CD
+- [Star Wars: Dark Forces, a German demo](https://archive.org/details/dfdemo_g) (January 1995)
+
+None of them was opened for this page.
 
 ## Related formats
 

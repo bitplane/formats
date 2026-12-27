@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["signumCDI"]
 opened_by: "nothing found"
 status: researched
-needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering", "documentation"]
+needs: ["date", "versions", "specification", "samples", "reverse engineering", "documentation"]
 ---
 
 # Signum! CDI image
@@ -46,7 +46,12 @@ None found.
 
 ## Original software
 
-None recorded yet.
+Which program wrote these files is not known. Copies of Signum! itself:
+
+- [SuperGAU](https://archive.org/details/atarist-super-gau), a disc at the Internet Archive, has Signum! 3.0 in `USER_118.LZH` and `USER_119.LZH`, and Signum! 2 in `USER_008.LZH`, by its own list
+- [TCE Falcon 030 Power CD 1](https://archive.org/details/atarist-tce-f030-powercd-1) (1997) at the Internet Archive has a file `SIGN410U.ARJ` among its word processors
+
+None of them was opened for this page.
 
 ## Related formats
 

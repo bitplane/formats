@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "specification", "original software"]
+needs: ["date", "samples", "specification"]
 ---
 
 # YuvPak fractal image
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- YUVPAK for DOS, with its source in C, as `YUV20.ZIP` (31 January 1993) in the folder `PROGRAMM/DOS_GRAF` of the disc [Pegasus Grafik 2.0](https://archive.org/details/pegasus_grafik_2) (1994). By its name this is version 2.0; the list on the disc says 2.1
+- `YUV20.ZIP` was also on the disc of the book [Visual C++ Power Toolkit](https://archive.org/details/visualcpowertool0000lein) (1995); only the book is on archive.org
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -69,8 +72,11 @@ The text gives sizes of a tenth to a 45th of the original. The method follows a 
 
 ## Open questions and notes
 
-- The order of the values within the 40 bits, and how the colours are split, aren't in the text. They would have to be taken from the program's source, which wasn't opened for this page.
+- The order of the values within the 40 bits, and how the colours are split, aren't in the text. They would have to be taken from the program's source, which is linked above and wasn't opened for this page.
 
 ## Sources
 
 - [YUVPAK on the Atari Forum wiki's mirror](http://temlib.org/AtariForumWiki/index.php/YUVPAK)
+- [Pegasus Grafik 2.0](https://archive.org/details/pegasus_grafik_2), list of what is on the disc
+- [Visual C++ Power Toolkit](https://archive.org/details/visualcpowertool0000lein), list of what is on the disc
+- [DP Tool, catalogue 22](https://archive.org/details/dp-tool-22-decembre-1993) (December 1993, in French), page 85: version 2.0 with source, program and a short text

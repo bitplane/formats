@@ -7,17 +7,17 @@ extensions: ["fon"]
 mime_types: []
 platforms: ["Psion"]
 developers: ["Psion"]
-first_released: "<=1994"
-date_basis: "sourced limit: the date of the description"
+first_released: "<=1991"
+date_basis: "sourced limit: the programming manual"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "samples", "original software", "software that opens it"]
+needs: ["date"]
 ---
 
 # Psion Series 3 font
@@ -37,20 +37,28 @@ None recorded.
 | Program | What it does |
 |---|---|
 | Psion Series 3 | programs load them |
+| Fonteditor by Steve Godfrey (Psion Series 3a, closed) | opens, changes and saves them |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
 - [Psionics Files: FONT.FMT](http://www.davros.org/psion/psionics/font.fmt), a description by the collectors of these papers, 13 September 1994
+- [The physical structure of font files](https://archive.org/download/palmtop-cd-2/palmtop%20cd2.zip/palmtop%20cd2%2Flibrary%2Fprog%2FOPLEXAMP%2FFONTFORM.TXT), a text of 1993 on [Palmtop User Magazine CD 2](https://archive.org/details/palmtop-cd-2): the header as a structure in C, and both kinds of font
+- [Psion Series 3 Programming Manual](https://archive.org/details/psion-series-3-programming-manual) (1991): how programs load a font
 
 ## Samples
 
-None recorded yet.
+- [Psion software from cdtextfiles.com](https://archive.org/details/psion-cdtextfiles.com): many `.FON` files, for example in `PSION/GAMES/INFOCOM/FONTS`
+- [Palmtop User Magazine CD 2](https://archive.org/details/palmtop-cd-2) (1998): `library/vault/FONTS1.ZIP` and others
 
 ## Original software
 
-None recorded yet.
+- Fonteditor 1.31 by Steve Godfrey (1994), for the Series 3a: folder `PSIPROG/FONTED` on [Koch Psion Series 3/3a Shareware 2](https://archive.org/details/koch-psion-series-3-3a-shareware-vol-2) (1995)
+- [PC emulation of the Psion Series 3](https://archive.org/details/s3-emul) by Psion (1992), for DOS
+- [Psion ODE](https://archive.org/details/psion-ode), Psion's Windows editor and translators for OPL programs
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -58,7 +66,7 @@ None known.
 
 ## Technical specification
 
-From that paper. Numbers have two bytes, the low one first.
+From the Psionics paper. Numbers have two bytes, the low one first.
 
 | Offset | Size | Meaning |
 |---|---|---|
@@ -88,8 +96,10 @@ From that paper. Numbers have two bytes, the low one first.
 
 ## Open questions and notes
 
-None recorded yet.
+- The two descriptions agree on the mark, the checksum, the widths and the picture. Only the Psionics paper gives the bytes from offset 42 to 61.
 
 ## Sources
 
+- Date: [Psion Series 3 Programming Manual](https://archive.org/details/psion-series-3-programming-manual), November 1991: fonts of one's own and `gLOADFONT`
+- [The physical structure of font files](https://archive.org/download/palmtop-cd-2/palmtop%20cd2.zip/palmtop%20cd2%2Flibrary%2Fprog%2FOPLEXAMP%2FFONTFORM.TXT)
 - [Psionics Files: FONT.FMT](http://www.davros.org/psion/psionics/font.fmt)

@@ -46,7 +46,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [DFliConv](https://plus4world.powweb.com/tools/DFliConv) 0.9 by bubis (2003), a converter in Java. Its mode `mcfli` turns BMP, JPEG and GIF pictures into pictures of 160 by 200 points. It writes a Plus/4 program that shows the picture, a PixelShop file, or colours, bitmap and raster data in three separate files. A single file like the one described here is not among them
+- [Tools for the Plus/4, crossplatform graphics](https://plus4world.powweb.com/tools/Crossplatform_Graphics/all): a list with other FLI converters
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -72,9 +75,12 @@ A table has one byte for each block of 8 by 8 points. The brightness table has p
 
 ## Open questions and notes
 
-The source doesn't say which bits of the picture stand for which pen, nor which table belongs to which lines; a set covers 8 by 2 points.
+- The source doesn't say which bits of the picture stand for which pen, nor which table belongs to which lines; a set covers 8 by 2 points.
+- In a [forum thread of December 2024](https://plus4world.powweb.com/forum/51239) the writer of the encyclopedia article says that he first made up a layout of his own and then took the one that DFliConv's pictures use in memory. Others there point out that many layouts are possible. So files with other layouts may exist.
 
 ## Sources
 
 - Date: no source
+- [DFliConv](https://plus4world.powweb.com/tools/DFliConv)
+- [Forum thread on Plus/4 World](https://plus4world.powweb.com/forum/51239)
 - [Plus/4 World encyclopedia: Image File Formats](https://plus4world.powweb.com/plus4encyclopedia/500289)

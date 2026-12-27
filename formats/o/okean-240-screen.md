@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "original software", "documentation"]
+needs: ["samples", "documentation"]
 ---
 
 # Okean-240 screen
@@ -52,7 +52,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [DaDither](https://www.dadither.com/), for Windows, converts BMP, PNG, JPEG and GIF pictures and writes the files. Whether an older program on the computer itself used this ending is not known
+
+It was not opened for this page.
 
 ## Related formats
 

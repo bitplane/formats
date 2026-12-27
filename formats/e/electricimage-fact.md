@@ -5,19 +5,19 @@ also_known_as: ["FACT", "ElectricImage 3D file"]
 kinds: ["3D model or scene"]
 extensions: ["fact", "fac"]
 mime_types: []
-platforms: ["Macintosh"]
+platforms: ["Classic Mac OS", "Windows"]
 developers: ["Electric Image"]
-first_released: ""
-date_basis: ""
+first_released: "<=1991"
+date_basis: "sourced limit: a review of version 1.0 that names the format"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # ElectricImage FACT model
@@ -34,11 +34,18 @@ None recorded.
 
 ## What opens it
 
-A Perl script by Edward Smith-Rowland turns FACT into Open Inventor or VRML. It is linked from the description. We didn't open it.
+| Program | What it does |
+|---|---|
+| [fact2vrml.pl](https://paulbourke.net/dataformats/fact/fact2vrml.pl), a Perl script by Edward Smith-Rowland | turns FACT into Open Inventor or VRML |
+| ElectricImage Animation System (closed) | the program itself |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
 - [FACT format, contributed by Edward Smith-Rowland](https://paulbourke.net/dataformats/fact/)
+- [MacWorld, December 1991](https://archive.org/details/MacWorld_9112_December_1991): review of version 1.0. Models are made in other programs, and the utility Transporter turns them into FACT; it reads more than 20 formats
+- [MacWorld, February 1993](https://archive.org/details/MacWorld_9302_February_1993): review of version 1.5.1; the program itself imports only FACT
 
 ## Samples
 
@@ -46,7 +53,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Electric Image Animation System 6.5](https://archive.org/details/eias65F) (2006), for the Macintosh and for PCs
+- [Cover CD of MacFormat 27, Spain](https://archive.org/details/macformat_27_spain_dump) (May 1997), with version 2.7.6, and [that of number 23](https://archive.org/details/macformat_23_spain_dump) (February 1997), with version 2.7. Whether these are full versions is not stated
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -108,3 +118,7 @@ Z points into the screen, and corners go clockwise, as far as the author could t
 
 - [Wikipedia: Electric Image Animation System](https://en.wikipedia.org/wiki/Electric_Image_Animation_System), for the history
 - [FACT format, contributed by Edward Smith-Rowland](https://paulbourke.net/dataformats/fact/)
+- Date: [MacWorld, December 1991](https://archive.org/details/MacWorld_9112_December_1991)
+- [MacWorld, February 1993](https://archive.org/details/MacWorld_9302_February_1993)
+- [fact2vrml.pl](https://paulbourke.net/dataformats/fact/fact2vrml.pl)
+- Windows: [Electric Image Animation System 6.5](https://archive.org/details/eias65F)

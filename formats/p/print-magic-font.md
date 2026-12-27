@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["printMagicFont"]
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["versions", "samples", "documentation", "specification", "reverse engineering", "original software"]
+needs: ["versions", "documentation", "specification", "reverse engineering"]
 ---
 
 # Print Magic font
@@ -34,19 +34,25 @@ No versions were found.
 
 ## What opens it
 
-No open reader was found.
+Print Magic itself, for DOS. No open reader was found.
 
 ## Documentation
 
-None found.
+No description of the file was found.
+
+- [Manual of the Apple II version](https://archive.org/details/PrintMagicInstructionManualForAppleII1987Epyx) (1987), a scan
 
 ## Samples
 
-None found yet.
+- The first copy linked below comes with 15 fonts that end in `.PMF`, dated 14 April 1988. They were not opened
 
 ## Original software
 
-None found yet.
+- [Print Magic](https://archive.org/details/PrintMagic) for DOS (Epyx, April 1988)
+- [Print Magic, another copy](https://archive.org/details/epyx_printmagic)
+- [Print Magic on WinWorld](https://winworldpc.com/product/print-magic)
+
+None of them was opened for this page.
 
 ## Related formats
 

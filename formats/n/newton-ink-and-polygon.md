@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "samples", "documentation", "original software", "second reader"]
+needs: ["date", "samples", "documentation", "second reader"]
 ---
 
 # Newton ink and polygon shape
@@ -40,6 +40,10 @@ There are three forms of ink, and the function `InkConvert` changes one into the
 
 ## What opens it
 
+| Program | What it does |
+|---|---|
+| Newton OS (closed) | the system itself |
+
 No program for current systems was found.
 
 ## Documentation
@@ -54,7 +58,13 @@ None recorded yet.
 
 ## Original software
 
-The Notes application of Newton OS, and every program that uses its drawing view.
+The Notes application of Newton OS, and every program that uses its drawing view. The system is in the ROM of the machines. The UNNA archive has:
+
+- [Newton Toolkit](https://web.mit.edu/unna/apple/development/NTK/), Apple's development system
+- [Updates of the system](https://web.mit.edu/unna/apple/software/SystemPatches/)
+- [Emulators](https://web.mit.edu/unna/development/emulators/)
+
+None of them was opened for this page.
 
 ## Related formats
 

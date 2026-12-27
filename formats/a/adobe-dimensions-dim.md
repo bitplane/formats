@@ -15,9 +15,9 @@ registry_ids:
   wikidata: ["Q66458674"]
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["samples", "original software", "specification"]
+needs: ["samples", "specification"]
 ---
 
 # Adobe Dimensions document
@@ -51,6 +51,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Just Solve: Adobe Dimensions](http://fileformats.archiveteam.org/wiki/Adobe_Dimensions): how to tell the versions apart
+- [Quick reference card](https://archive.org/details/pkmm_Adobe_Dimensions) for the program, a scan
 
 ## Samples
 
@@ -58,7 +59,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [WinWorld: Adobe Dimensions](https://winworldpc.com/product/adobe-dimensions): 1.0 for the Macintosh (1992) and later versions
+- [Adobe Dimensions 3.0](https://archive.org/details/adobe-dimensions-3-0) (1997), a CD
+- [Adobe Dimensions 3.0.1](https://archive.org/details/adobe-dimensions-301) for the Macintosh
+
+None of them was opened for this page.
 
 ## Related formats
 

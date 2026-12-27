@@ -7,17 +7,17 @@ extensions: ["awi", "awa", "awm"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Gold Disk Inc."]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1992"
+date_basis: "sourced limit: a magazine that describes the program"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "samples", "original software", "software that opens it", "specification"]
+needs: ["date", "specification"]
 ---
 
 # Animation Works project
@@ -34,19 +34,23 @@ None recorded.
 
 ## What opens it
 
-None known.
+Animation Works itself, for Windows 3.x. Its small player `awpa.exe` shows films too, and the driver for Windows (MCI) shows them in other programs. No other program is known.
 
 ## Documentation
 
 - [MultimediaWiki: Gold Disk Animation](https://wiki.multimedia.cx/index.php/Gold_Disk_Animation)
+- [Sarasota PC Monitor, October 1992](https://archive.org/details/sarasota-technology-users-group-1992-10), a review of version 1.0
+- [PC Magazine, 17 March 1992](https://archive.org/details/PC-Mag-1992-03-17) and [1 August 1992](https://archive.org/details/PC-Mag-1992-08-01): the program compared with others
 
 ## Samples
 
-None recorded yet.
+- The copy linked below has `aw/tutorial/tutfin.awm` and ten more films in the archive with the MCI driver, such as `cockatoo.awm` and `dinosaur.awm`. They were not opened
 
 ## Original software
 
-- Animation Works (Gold Disk Inc.)
+- [Animation Works 1.0](https://archive.org/details/animation-works) (Gold Disk Inc.) for Windows, with the player and the MCI driver 2.01. The files are dated April 1994
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -89,9 +93,12 @@ The outer block `GDAW` holds `VERS` (version), `PREF` (settings, such as the siz
 ## Open questions and notes
 
 - The names starting with `fn` aren't understood.
-- The wiki doesn't give the byte order, or say how the endings `.awi`, `.awa` and `.awm` differ. This page rests on it alone.
+- The wiki doesn't give the byte order, or say how the endings `.awi`, `.awa` and `.awm` differ. The layout rests on it alone. The readme of version 1.0 calls `.awm` a film and `.awl` a list of films; the actors in the tutorial end in `.act`.
+- In 1992 the program was sold as Animation Works Interactive.
+- There was a program Animation Works for the Macintosh too. Whether it uses the same files is not known.
 
 ## Sources
 
-- Date: no source
+- Date: [PC Magazine, 17 March 1992](https://archive.org/details/PC-Mag-1992-03-17)
+- [Animation Works 1.0](https://archive.org/details/animation-works), readme and list of files
 - [MultimediaWiki: Gold Disk Animation](https://wiki.multimedia.cx/index.php/Gold_Disk_Animation)

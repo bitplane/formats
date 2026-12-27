@@ -7,7 +7,7 @@ extensions: []
 mime_types: []
 platforms: ["Windows"]
 developers: ["KiTa laboratory"]
-first_released: ""
+first_released: "2000"
 date_basis: "sourced"
 registry_ids:
   just_solve: ""
@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification", "reverse engineering", "original software"]
+needs: ["samples", "specification", "reverse engineering"]
 ---
 
 # FVQC
@@ -34,6 +34,10 @@ The program on the makers' page is version 0.00e. They warn that later versions 
 
 ## What opens it
 
+| Program | What it does |
+|---|---|
+| the makers' program (Windows, closed) | packs and unpacks, from the command line |
+
 No open reader was found.
 
 ## Documentation
@@ -46,7 +50,10 @@ None found yet.
 
 ## Original software
 
-None found yet.
+- [FVQC 0.00e](http://archiv.sega-dc.de/_ch3/fvqc00e.zip) for Windows
+- [The makers' page](http://archiv.sega-dc.de/_ch3/randd_e.html) that offers it
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -69,5 +76,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [news of the makers](http://archiv.sega-dc.de/_ch3/main_e.html): the test version was added on 27 August 2000
 - <http://archiv.sega-dc.de/_ch3/randd_e.html>

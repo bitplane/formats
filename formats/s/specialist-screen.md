@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "original software", "documentation"]
+needs: ["samples", "documentation"]
 ---
 
 # Specialist screen
@@ -45,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [special_v.cpp](https://github.com/mamedev/mame/blob/700b394169920d073f79ebe3bcd738b9b3d1570e/src/mame/ussr/special_v.cpp), the screens of the Specialist family in the emulator MAME
 - [Specialist.cpp](https://github.com/vpyk/emu80v4/blob/1e587dc838ab1fbbac5b1bbb12a8841b7e114c54/src/Specialist.cpp) and [Specialist.h](https://github.com/vpyk/emu80v4/blob/1e587dc838ab1fbbac5b1bbb12a8841b7e114c54/src/Specialist.h), the same in the emulator Emu80
 - [Wikipedia: Specialist (computer)](https://en.wikipedia.org/wiki/Specialist_(computer)), the computer
+- [Technical information on the Specialist](http://www.emuverse.ru/wiki/%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82/%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F), in Russian: 384 by 256 points, stored in columns from address 9000H, with the highest bit at the left
 
 ## Samples
 
@@ -52,7 +53,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [DaDither](https://www.dadither.com/), for Windows, converts BMP, PNG, JPEG and GIF pictures and writes the files. Whether an older program on the computer itself used this ending is not known
+
+It was not opened for this page.
 
 ## Related formats
 

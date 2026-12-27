@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "original software", "documentation"]
+needs: ["samples", "documentation"]
 ---
 
 # Vector-06C screen
@@ -45,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [vector06.cpp](https://github.com/mamedev/mame/blob/700b394169920d073f79ebe3bcd738b9b3d1570e/src/mame/ussr/vector06.cpp), the emulator MAME
 - [Vector.cpp](https://github.com/vpyk/emu80v4/blob/1e587dc838ab1fbbac5b1bbb12a8841b7e114c54/src/Vector.cpp), the emulator Emu80
 - [Wikipedia: Vector-06C](https://en.wikipedia.org/wiki/Vector-06C), the computer
+- [Technical description of the Vector-06C, version 2](http://www.emuverse.ru/wiki/%D0%92%D0%B5%D0%BA%D1%82%D0%BE%D1%80-06%D0%A6/%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5_%D0%BE%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5._%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F_2), in Russian: the screen memory from 8000H on, with 256 by 256 points in 16 colours or 512 by 256 in 4
 
 ## Samples
 
@@ -52,7 +53,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [DaDither](https://www.dadither.com/), for Windows, converts BMP, PNG, JPEG and GIF pictures and writes the files
+- [Graphics programs in a catalogue for the Vector-06C](https://caglrc.cc/scalar/categories/53/), in Russian, with downloads. [«Дизайнер»](https://caglrc.cc/scalar/ware/626/) (1999), offered with its source code, has a tool that turns `.SCR` files into `.SPR` files. Whether these `.SCR` files are the ones of this page is not known
+
+None of them was opened for this page.
 
 ## Related formats
 

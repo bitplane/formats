@@ -7,22 +7,22 @@ extensions: ["tix"]
 mime_types: []
 platforms: ["FM Towns"]
 developers: []
-first_released: "<=1994"
-date_basis: "sourced limit: TIFDIR at Vector"
+first_released: "<=1992"
+date_basis: "sourced limit: a magazine that names the program"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["samples", "original software", "reverse engineering"]
+needs: ["developer", "samples", "original software", "reverse engineering"]
 ---
 
 # HyperSPOT picture (TIX)
 
-Pictures made with the old version of HyperSPOT, a program for the FM Towns, a Japanese home computer by Fujitsu. By a loader's page they are a kind of TIFF.
+Pictures made with the old version of HyperSPOT, a program for the FM Towns, a Japanese home computer by Fujitsu. HyperSPOT came with the paint program [TownsPAINT](../t/townspaint-picture.md) and brings a picture down to fewer colours. By a loader's page they are a kind of TIFF.
 
 ## How to recognise it
 
@@ -43,6 +43,7 @@ None recorded.
 No description was found. The page of TIFDIR has a short remark on the format.
 
 - [TIFDIR at Vector](https://www.vector.co.jp/soft/towns/art/se019243.html), in Japanese
+- [Oh! FM TOWNS, November 1992](https://archive.org/details/oh-fmtowns-1992-11), in Japanese: what HyperSPOT is for
 
 ## Samples
 
@@ -67,5 +68,6 @@ A TIFF, by the page of TIFDIR. The same page says that TIFF files made with prog
 
 ## Sources
 
-- Date: [TIFDIR 4.3 at Vector](https://www.vector.co.jp/soft/dl/towns/art/se019243.html), whose file `tifdir43.lzh` is of 23 December 1994
+- Date: [Oh! FM TOWNS, November 1992](https://archive.org/details/oh-fmtowns-1992-11)
+- [TIFDIR 4.3 at Vector](https://www.vector.co.jp/soft/dl/towns/art/se019243.html)
 - [TIFDIR at Vector](https://www.vector.co.jp/soft/towns/art/se019243.html)

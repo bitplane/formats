@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["fontographer"]
 opened_by: "closed program only"
 status: researched
-needs: ["date", "original software", "specification"]
+needs: ["date", "specification"]
 ---
 
 # Fontographer font
@@ -45,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Just Solve the File Format Problem: Fontographer](http://fileformats.archiveteam.org/wiki/Fontographer)
 - [Wikipedia: Fontographer](https://en.wikipedia.org/wiki/Fontographer)
+- [User manual of Fontographer 4.1](https://archive.org/details/macromedia-fontographer-4.1-user-manual), a scan
 
 ## Samples
 
@@ -52,7 +53,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Fontographer 2.4.1](https://archive.org/details/moofaday_Fontographer_241) (Altsys, 1987) for the Macintosh
+- [WinWorld: Fontographer 3.x](https://winworldpc.com/product/fontographer): 3.5 (1992), the first version for Windows
+- [Macromedia Fontographer 4.1](https://archive.org/details/macromedia-fontographer-41-win) (1996) for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

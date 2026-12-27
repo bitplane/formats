@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Arachne screen picture (OBR)
@@ -51,6 +51,10 @@ None recorded yet.
 ## Original software
 
 - [Arachne](https://github.com/sraase/arachne-browser), the source of the DOS version.
+- [Arachne 1.70, revision 3](https://archive.org/details/archn170) (2001)
+- [Arachne](https://archive.org/details/msdos_arachne), a copy that is dated 1996 there
+
+The two copies were not opened for this page.
 
 ## Related formats
 

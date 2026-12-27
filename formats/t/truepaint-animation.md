@@ -6,23 +6,23 @@ kinds: ["animation"]
 extensions: ["tpa"]
 mime_types: []
 platforms: ["Atari Falcon", "Atari TT", "Atari ST"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["HiSoft"]
+first_released: "1993"
+date_basis: "sourced"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["samples", "specification"]
 ---
 
 # TruePaint animation (TPA)
 
-Animations of the painting program TruePaint for Atari computers. Only the first frame is understood.
+Animations of TruePaint, a painting program by HiSoft for Atari computers. Only the first frame is understood.
 
 ## How to recognise it
 
@@ -34,11 +34,16 @@ None recorded.
 
 ## What opens it
 
-None known.
+| Program | What it does |
+|---|---|
+| TruePaint (Atari ST, TT and Falcon, closed) | the program itself |
+
+No other reader was found.
 
 ## Documentation
 
 - [Description on the Atari-Forum wiki](https://temlib.org/AtariForumWiki/index.php?title=TruePaint_Animation_file_format&action=raw)
+- [Atari ST Review 14, June 1993](https://archive.org/details/atari-st-review-014): review of the program from page 18. It names the program's own two formats, TPA for animations and TPI for pictures
 
 ## Samples
 
@@ -46,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [TCE Falcon 030 Power CD 1](https://archive.org/details/atarist-tce-f030-powercd-1) (1997) at the Internet Archive has the program as `TRUEPAIN.ARJ`, in its folder of paint programs
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -80,5 +87,5 @@ The first frame follows, a whole picture as it is in the memory of the screen. T
 
 ## Sources
 
-- Date: no source
+- Date and maker: [Atari ST Review 14, June 1993](https://archive.org/details/atari-st-review-014)
 - [Description on the Atari-Forum wiki](https://temlib.org/AtariForumWiki/index.php?title=TruePaint_Animation_file_format&action=raw)

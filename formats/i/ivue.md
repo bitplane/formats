@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["date", "samples", "original software", "second reader", "MIME type"]
+needs: ["date", "samples", "second reader", "MIME type"]
 ---
 
 # IVUE (Live Picture)
@@ -34,13 +34,21 @@ In plain IVUE the tiles are not packed. In IVUE/C each tile is packed by itself,
 
 ## What opens it
 
+| Program | What it does |
+|---|---|
+| Live Picture (Classic Mac OS, closed) | the program itself |
+| Adobe Photoshop 3.0 to 7.0 | supported it, says [Wikipedia](https://en.wikipedia.org/wiki/IVUE) |
+| FASTedit/IVUE by Total Integration, a plug-in for Photoshop | named by [MacWEEK](https://archive.org/details/mac-week-v-10-n-8) |
+
 No program for current systems was found.
-Adobe Photoshop 3.0 to 7.0 | supported it, says Wikipedia
 
 ## Documentation
 
 - [US patent 5790708](https://patents.google.com/patent/US5790708A/en), Bruno Delean: explains how the tiles and copies are arranged, without a table of bytes
 - [Wikipedia: IVUE](https://en.wikipedia.org/wiki/IVUE)
+- [Live Picture tutorial](https://archive.org/details/LivePictureTutorial) (1994), a scan
+- [MacWEEK, volume 10, number 8](https://archive.org/details/mac-week-v-10-n-8) (1996): a scan is first saved as IVUE, and the changes are kept apart from it as FITS
+- [Plug-in Power](https://archive.org/details/pluginpowerenerg0000beal) (1996), a book, calls IVUE the internal format of Live Picture
 
 ## Samples
 
@@ -48,7 +56,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Epson Digital Darkroom](https://archive.org/details/epson-digital-darkroom) (1997), a CD with Live Picture for the Macintosh
+- [Cover CD of El Mac 7](https://archive.org/details/el_mac_7_spain_dump) (September 1996), with Live Picture 2.0, and [that of number 8](https://archive.org/details/el_mac_8_spain_dump) (October 1996), with 2.5
+- [Kai's magic toolbox](https://archive.org/details/kaismagictoolbox00gior) (1996), a book that came with a CD, a demo of Live Picture 2.5 among others
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -75,3 +87,4 @@ The program edited the packed file and used the full one only for the final outp
 
 - Date: [US patent 5790708](https://patents.google.com/patent/US5790708A/en)
 - [Wikipedia: IVUE](https://en.wikipedia.org/wiki/IVUE)
+- [MacWEEK, volume 10, number 8](https://archive.org/details/mac-week-v-10-n-8)

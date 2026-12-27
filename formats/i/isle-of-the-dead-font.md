@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "samples", "original software", "software that opens it"]
+needs: ["date", "software that opens it"]
 ---
 
 # Isle of the Dead font
@@ -34,7 +34,7 @@ None recorded.
 
 ## What opens it
 
-None known. ModdingWiki names no program either.
+The game itself. ModdingWiki names no other program.
 
 ## Documentation
 
@@ -42,11 +42,15 @@ None known. ModdingWiki names no program either.
 
 ## Samples
 
-None recorded yet.
+- The first copy linked below has a file `SYSTEM.FNT` with 3,624 bytes. It was not opened
 
 ## Original software
 
-None recorded yet.
+- [Isle of the Dead](https://archive.org/details/msdos_Isle_of_the_Dead_1993) (Merit Software, December 1993) for DOS
+- [Isle of the Dead, the CD](https://archive.org/details/isle-of-the-dead-cd) (1994)
+- [Isle of the Dead, a demo](https://archive.org/details/demoiod) (1994)
+
+None of them was opened for this page.
 
 ## Related formats
 

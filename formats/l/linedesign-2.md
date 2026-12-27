@@ -7,17 +7,17 @@ extensions: []
 mime_types: []
 platforms: ["Sinclair QL"]
 developers: ["PROGS"]
-first_released: "<=1995"
-date_basis: "sourced limit: the date of the oldest description"
+first_released: "<=1994"
+date_basis: "sourced limit: a magazine that reports the new version"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # LINEdesign 2 page (QL)
@@ -46,11 +46,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Clip art on the Sinclair QL pages](https://www.sinclairql.net/djw/clipart/index.html): `calldps.zip`, calendar pictures "in Line Design page format"
+- [ProWesS and its programs](https://www.sinclairql.net/djw/prowess/index.html): five disks of clip art for the program
 
 ## Original software
 
-None recorded yet.
+- [ProWesS and its programs](https://www.sinclairql.net/djw/prowess/index.html): LineDesign 2.07, by the page the last version that runs without ProWesS and now freeware, with its fonts and clip art, and the later version for ProWesS
+- [Demo programs](https://www.sinclairql.net/djw/demos/index.html): a demo of version 2.06
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -88,5 +92,7 @@ Each object starts with one `char` for its kind:
 ## Sources
 
 - Name of the maker: [PROWESS: QL windowing meets the future](https://timexsinclair.com/article/prowess-ql-windowing-meets-the-future/index.html)
-- Date: [QReview volume 2, issue 3](https://archive.org/download/qreview/qreview_v2i3.pdf), March 1995, where a dealer offers LINEdesign 2
+- Date: [Sinclair QL World, February 1994](https://archive.org/details/Sinclair_Ql_World_1994_02.pdf): version 2 is out, and the first version came in 1993
+- [QReview volume 1, issue 3](https://archive.org/download/qreview/qreview_v1i3.pdf): version 2, "less than a year after the initial release of version 1"
 - [ld.zip on the Sinclair QL pages](https://www.sinclairql.net/djw/docs/formats/ld.zip)
+- [QReview volume 2, issue 3](https://archive.org/download/qreview/qreview_v2i3.pdf), March 1995, where a dealer offers LINEdesign 2

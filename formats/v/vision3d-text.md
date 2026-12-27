@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # Vision-3D text file
@@ -43,6 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Paul Bourke: Vision3D text format](https://paulbourke.net/dataformats/vision3d/)
+- [User manual of Vision-3D 1.7](https://archive.org/details/Macintosh_Garden_Manuals_2021_U-Z) (file `Vision-3D_man`), by Paul Bourke, 1989: section 7.2.7.1 describes the same layout and has a pyramid as an example
 
 ## Samples
 
@@ -50,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- Vision3D 1.5, `Vision3D 1.5.sit` (November 1993), on disc 2 of [HyperLib 1994, number 2](https://archive.org/details/hyperlib-1994-no-2)
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -71,7 +74,9 @@ One vertex is a point, two are a line, three or four a flat face. Text behind th
 ## Open questions and notes
 
 - The description allows up to 10 vertices in the file but says that the program works with 1 to 4.
+- The description is dated August 1987, but the manual says that the program was begun in November 1988. One of the two may be wrong, or the format is older than the program.
 
 ## Sources
 
 - [Paul Bourke: Vision3D text format](https://paulbourke.net/dataformats/vision3d/)
+- [User manual of Vision-3D 1.7](https://archive.org/details/Macintosh_Garden_Manuals_2021_U-Z)

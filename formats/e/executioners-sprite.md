@@ -58,7 +58,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Executioners](https://archive.org/details/Executioners) (Bloodlust Software, 1992) for DOS, the shareware game and a demo
+- [Executioners, another copy](https://archive.org/details/msdos_Executioners_1992) (1992)
+- [Executioners for the PC-98](https://archive.org/details/executioners-pc98) (Softec, 1993). Whether it has the same files is not known
+
+None of them was opened for this page.
 
 ## Related formats
 

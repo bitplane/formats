@@ -7,17 +7,17 @@ extensions: ["gbm", "map"]
 mime_types: []
 platforms: ["DOS"]
 developers: []
-first_released: "~1995"
-date_basis: "unsourced estimate"
+first_released: "<=1995"
+date_basis: "sourced limit: the date of a disc with the program"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: ["megamidGrayscaleBitMap"]
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
+needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # Megamid grayscale bitmap
@@ -34,7 +34,7 @@ None recorded yet.
 
 ## What opens it
 
-No reader was found.
+MegaMID itself, for DOS. No other reader was found.
 
 ## Documentation
 
@@ -46,7 +46,9 @@ None found. TrID's list is the only source that names the format, and it was mad
 
 ## Original software
 
-No copy was found for certain. A shareware disc on archive.org, [budget-gold-23](https://archive.org/details/budget-gold-23), may have the program; this comes from a search by name, and the disc was not opened.
+- MegaMID 1.11, on the disc [Budget Gold 23](https://archive.org/details/budget-gold-23) (November 1995), by the list of contents that is given there
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -62,6 +64,5 @@ Not written yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Budget Gold 23](https://archive.org/details/budget-gold-23)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Grayscale BitMap)
-- <https://archive.org/details/budget-gold-23>

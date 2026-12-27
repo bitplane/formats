@@ -7,8 +7,8 @@ extensions: ["lvs"]
 mime_types: []
 platforms: ["Lvov PK-01"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: ">=1986"
+date_basis: "sourced limit: the year the computer came out"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Lvov PK-01 screen
@@ -44,6 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [lviv_v.cpp](https://github.com/mamedev/mame/blob/700b394169920d073f79ebe3bcd738b9b3d1570e/src/mame/ussr/lviv_v.cpp), the screen in the emulator MAME
 - [Lvov.cpp](https://github.com/vpyk/emu80v4/blob/1e587dc838ab1fbbac5b1bbb12a8841b7e114c54/src/Lvov.cpp), the screen in the emulator Emu80
+- [Programmer's guide of the Lvov PK-01](http://www.emuverse.ru/wiki/%D0%9B%D1%8C%D0%B2%D0%BE%D0%B2/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%81%D1%82%D1%83), in Russian: section 1.6 explains the screen memory. One byte holds four neighbouring pixels
 
 ## Samples
 
@@ -51,7 +52,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [DaDither](https://www.dadither.com/), for Windows, converts BMP, PNG, JPEG and GIF pictures and writes the files. Whether an older program on the computer itself used this ending is not known
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -89,6 +92,6 @@ The palette byte is not in the screen memory.
 
 ## Sources
 
-- Date: no source
+- Date: [Emuverse: Lvov PK-01](http://www.emuverse.ru/wiki/%D0%9B%D1%8C%D0%B2%D0%BE%D0%B2_%D0%9F%D0%9A-01), in Russian: made from 1986 on
 - [lviv_v.cpp](https://github.com/mamedev/mame/blob/700b394169920d073f79ebe3bcd738b9b3d1570e/src/mame/ussr/lviv_v.cpp)
 - [Lvov.cpp](https://github.com/vpyk/emu80v4/blob/1e587dc838ab1fbbac5b1bbb12a8841b7e114c54/src/Lvov.cpp)

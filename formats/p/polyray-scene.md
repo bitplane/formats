@@ -7,17 +7,17 @@ extensions: ["pi"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Alexander R. Enzmann"]
-first_released: "1994"
-date_basis: "sourced limit: the manual for version 1.7 has copyright years 1991 to 1994"
+first_released: "<=1992"
+date_basis: "sourced limit: the dates of version 1.4 on a shareware disc"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # Polyray scene
@@ -36,21 +36,25 @@ None recorded.
 
 | Program | What it does |
 |---|---|
-| Polyray | the program itself |
+| Polyray, for DOS | the program itself |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
 - [Polyray manual, version 1.7, on Paul Bourke's site](https://paulbourke.net/dataformats/polyray/)
+- [Adventures in ray tracing](https://archive.org/details/adventures-in-ray-tracing) (1992), a book
 
 ## Samples
 
-None recorded yet.
+- The [Animation How-to CD](https://archive.org/details/animation-how-to-cd) has more than 100 scenes that end in `.PI`, in the folders below `PLY` and in `FLY/BONUS/SRC`. They were not opened
 
 ## Original software
 
-None recorded yet.
+- Polyray 1.4 (April 1992) for DOS, as `PLYEXE14.ZIP`, `PLYDOC14.ZIP` (the text) and `PLYDAT14.ZIP` in the folder `GRAPHICS` of the disc [So Much Shareware 2](https://archive.org/details/SoMuchShareware2), and in the same place on [So Much Shareware 3](https://archive.org/details/So_Much_Shareware_3_Power_User_Software)
+- [Animation How-to CD](https://archive.org/details/animation-how-to-cd) (1994), the disc of a book on animation; the program is in the folder `PLY`
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -98,3 +102,4 @@ Objects can be joined, cut and subtracted. In the manual's examples `+` joins th
 ## Sources
 
 - [Polyray manual, version 1.7, on Paul Bourke's site](https://paulbourke.net/dataformats/polyray/)
+- Date: the list of files on [So Much Shareware 2](https://archive.org/details/SoMuchShareware2)
