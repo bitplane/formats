@@ -3,21 +3,21 @@ id: pagerender-3d-object
 name: "PageRender 3D object"
 also_known_as: ["Page Render 3D object"]
 kinds: ["3D model or scene"]
-extensions: []
+extensions: ["facet"]
 mime_types: []
 platforms: ["Amiga"]
 developers: ["Mindware International"]
-first_released: "<=1991"
-date_basis: "sourced limit: the year of a magazine article on the program"
+first_released: "<=1989"
+date_basis: "sourced limit: a magazine that announces the program"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["original software", "reverse engineering", "samples", "date"]
+needs: ["documentation", "specification", "samples", "reverse engineering"]
 ---
 
 # PageRender 3D object
@@ -26,7 +26,7 @@ Objects of PageRender 3D, a program for the Amiga that makes 3D pictures and ani
 
 ## How to recognise it
 
-No mark or ending was found.
+TrID has a definition for a "PageRender3D facet/object" with the ending `.facet`: the file starts with the text `facet   cart   `, and the words `AXIS  THETA` and `CENTER` stand in it. It was made from 82 files.
 
 ## Versions and variants
 
@@ -36,7 +36,7 @@ None recorded.
 
 | Program | What it does |
 |---|---|
-| PageRender 3D (Amiga, closed) | the program itself |
+| PageRender 3D (Amiga, closed), by Michael Abrams | the program itself |
 | VS2PR 1.0 (Amiga, closed), by Syd Bolton | turns objects of VideoScape 3D into PageRender 3D and back, with their colours. It can also change their size, and work on many files at once |
 
 ## Documentation
@@ -45,6 +45,9 @@ No description was found.
 
 - [Readme of VS2PR](https://aminet.net/gfx/conv/vs2pr.readme) at Aminet: what the converter does
 - [Amiga World, March 1991](https://archive.org/details/amiga-world-1991-03), page 36: Phil Fitzpatrick on working with PageRender 3D
+- [Antic's Amiga Plus, February/March 1990](https://archive.org/details/Antics_AMIGA_Plus_Volume_1_Number_6_1990-02_Antic_Publishing_US): review of version 1.0
+- [Amiga World, December 1989](https://archive.org/details/amiga-world-1989-12): review by Gene Brawn
+- [Amiga Kickstart, October 1989](https://archive.org/details/amiga-kickstart-89-10): an article on the program, in German
 
 ## Samples
 
@@ -52,11 +55,10 @@ None recorded yet.
 
 ## Original software
 
-No copy of PageRender 3D was found.
-
+- [Commodore Amiga Applications](https://archive.org/details/CommodoreAmigaApplicationsADF) at the Internet Archive has the two disks of PageRender3D (1989)
 - [VS2PR](https://aminet.net/gfx/conv/vs2pr.readme) at Aminet, the converter
 
-It was not opened for this page.
+None of them was opened for this page.
 
 ## Related formats
 
@@ -64,13 +66,16 @@ It was not opened for this page.
 
 ## Technical specification
 
-The layout isn't described anywhere that was found. The converter is there, and the [VideoScape](../v/videoscape-3d-geo.md) side of it is known, so the layout can be worked out from what it writes.
+The layout isn't described anywhere that was found. By TrID's definition the file is text, at least at the start. VS2PR and the known format of [VideoScape](../v/videoscape-3d-geo.md) can help somebody who wants to work it out.
 
 ## Open questions and notes
 
-- A copy of the program, and its manual
+- The program's manual wasn't found.
 
 ## Sources
 
+- Date and maker: [Amiga World, February 1989](https://archive.org/details/amiga-world-1989-02)
+- [Antic's Amiga Plus, February/March 1990](https://archive.org/details/Antics_AMIGA_Plus_Volume_1_Number_6_1990-02_Antic_Publishing_US): review of version 1.0, which names the author
+- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (PageRender3D facet/object)
 - [Readme of VS2PR](https://aminet.net/gfx/conv/vs2pr.readme)
 - [Amiga World, March 1991](https://archive.org/details/amiga-world-1991-03)

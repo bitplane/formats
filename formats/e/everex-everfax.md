@@ -1,14 +1,14 @@
 ---
 id: everex-everfax
 name: "Everex Everfax"
-also_known_as: []
+also_known_as: ["EverFax 24/96"]
 kinds: ["fax or scanned page"]
-extensions: ["efx", "ef3"]
+extensions: ["fax", "efx", "ef3"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "~1990"
-date_basis: "unsourced estimate"
+platforms: ["DOS"]
+developers: ["Everex Systems"]
+first_released: "1989"
+date_basis: "sourced"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,32 +17,38 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
+needs: ["specification", "samples", "original software", "reverse engineering"]
 ---
 
 # Everex Everfax
 
-A fax picture format that XnView lists as "Everex Everfax".
+Fax pages of EverFax 24/96, a fax modem by Everex Systems for PCs. It came as a card or as a box, and its programs run under DOS. Pictures in PCX, IMG or TIFF had to be converted to the fax format before they could be sent.
 
 ## How to recognise it
 
-Extension `.efx` or `.ef3`. [eFax](../e/efax.md) files also use `.efx`.
+No fixed beginning was found. The program gave its files the ending `.FAX`. WordStar 7 asked its users to change it to `.EFX` for "Mode C" and `.EF3` for "Mode B", because many fax programs used the same few endings. XnView lists `.efx` and `.ef3` too. [eFax](../e/efax.md) files also use `.efx`.
 
 ## Versions and variants
 
-None were found.
+| Version | Date | What changed | Source |
+|---|---|---|---|
+| Mode B | <=1992 | not found | [WordStar 7 manual](https://archive.org/details/wordstar-7-manual) |
+| Mode C | <=1992 | not found | as above |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | XnView | named in its format list, depth unknown |
+| WordStar 7 for DOS (WordStar International, 1992; [archive](https://archive.org/details/sawyer-wordstar-7-archive-20240812)) | puts such pages into a document, says its manual |
+| AutoVue (Oracle), releases before 19.3.1 | viewer; its release notes say that 19.3.1 dropped the format |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-None found yet.
+- [WordStar 7 for DOS manual](https://archive.org/details/wordstar-7-manual), WordStar International, 1992: a table on pages 9-19 and 9-20 names the maker of each fax format, the ending of its files and the ending that WordStar wants
+- [PC Magazine, August 1990](https://archive.org/details/PC-Mag-1990-08-01), "Fax boards": a review of the board and its programs
 
 ## Samples
 
@@ -63,10 +69,13 @@ Not written yet.
 ## Open questions and notes
 
 - PNGCrushCS has a reader with this name. No source was found for the header it expects, so it is not counted as a reader here.
-- Searches of archive.org by title found nothing
+- What "Mode B" and "Mode C" mean isn't explained in WordStar's manual.
 
 ## Sources
 
-- Date: no source
+- Date: [Datapro report on fax boards](https://archive.org/details/bitsavers_dataproDatANCommunications1992Vol1570_8081282): announced in November 1989
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 143
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/EverexFax`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/EverexFax)
+- [PC Magazine, August 1990](https://archive.org/details/PC-Mag-1990-08-01), "Fax boards"
+- [WordStar 7 for DOS manual](https://archive.org/details/wordstar-7-manual), pages 9-19 and 9-20
+- [AutoVue 19.3.2 release notes](https://archive.org/details/manualzilla-id-5667932), April 2009: list of dropped formats

@@ -6,18 +6,18 @@ kinds: ["animation"]
 extensions: ["pfx"]
 mime_types: []
 platforms: ["Amiga"]
-developers: ["Mindware"]
-first_released: ""
-date_basis: "no source"
+developers: ["Mindware International"]
+first_released: "<=1989"
+date_basis: "sourced limit: a magazine that reviews the program"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["samples", "specification"]
 ---
 
 # PageFlipper Plus F/X
@@ -42,12 +42,13 @@ See the table above.
 
 ## What opens it
 
-PageFlipper Plus F/X itself makes and plays the files. [XAnim](https://github.com/MaddTheSane/xanim/blob/61c384aed9349a6e4677f21f0d8862ae8cde70e9/docs/Formats.doc) (Unix) lists the animations, but says that the reader is switched off for a time, and its source has only the test for the first bytes.
+PageFlipper Plus F/X (Amiga, closed) itself makes and plays the files. A player that may be passed on freely came with it. [XAnim](https://github.com/MaddTheSane/xanim/blob/61c384aed9349a6e4677f21f0d8862ae8cde70e9/docs/Formats.doc) (Unix) lists the animations, but says that the reader is switched off for a time, and its source has only the test for the first bytes.
 
 ## Documentation
 
 - [XAnim: list of formats](https://github.com/MaddTheSane/xanim/blob/61c384aed9349a6e4677f21f0d8862ae8cde70e9/docs/Formats.doc)
 - [XAnim: `xa_formats.c`](https://github.com/MaddTheSane/xanim/blob/61c384aed9349a6e4677f21f0d8862ae8cde70e9/xa_formats.c), the test for the first bytes
+- [Amiga World, February 1989](https://archive.org/details/amiga-world-1989-02): what the program does. It has more than 70 built-in transitions, and turns animations of Aegis into single IFF pictures
 
 ## Samples
 
@@ -55,7 +56,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Commodore Amiga Applications](https://archive.org/details/CommodoreAmigaApplicationsADF) at the Internet Archive has the two disks of PageFlipper Plus FX 1.0 (1988), and the two of the older PageFlipper 1.0 (1987)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -67,12 +70,11 @@ No layout was found. TrID's definitions list the codes that its files have in co
 
 ## Open questions and notes
 
-- The maker's name comes from TrID.
 - Searched XAnim's source on GitHub and the web by the name of the program and by the codes. A version of XAnim with the reader was not found.
 
 ## Sources
 
-- Date: no source
+- Date and maker: [Amiga World, February 1989](https://archive.org/details/amiga-world-1989-02): a test of animation programs, and an advertisement of the maker
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html)
 - [XAnim: list of formats](https://github.com/MaddTheSane/xanim/blob/61c384aed9349a6e4677f21f0d8862ae8cde70e9/docs/Formats.doc)
 - [XAnim: `xa_formats.c`](https://github.com/MaddTheSane/xanim/blob/61c384aed9349a6e4677f21f0d8862ae8cde70e9/xa_formats.c)

@@ -7,17 +7,17 @@ extensions: []
 mime_types: []
 platforms: ["RISC OS"]
 developers: ["Wild Vision"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1993"
+date_basis: "sourced limit: the date of a ChangeFSI list that has the format"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["samples", "original software"]
 ---
 
 # Wild Vision Hawk V12 picture
@@ -43,6 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [ChangeFSI formats](https://4corn.co.uk/archive/acornftp/riscos3/36/36DiscImage/Utilities/!ChangeFSI/Documents/Formats): size, number of greys and file type
+- [ChangeFSI's source code](https://github.com/barryc-ro/RiscOS_2003/blob/b40b11be6b03270497337380ed530de532333d58/RiscOS/Sources/Apps/ChangeFSI/source/ChangeFSI%2Cffb), Acorn Computers, 1989 to 1994 and later (BBC BASIC in its packed form): that there is no header, and the order of the rows
 
 ## Samples
 
@@ -55,18 +56,19 @@ None recorded yet.
 ## Related formats
 
 - [Wild Vision Hawk V9 picture](../w/wild-vision-hawk-v9.md): the colour digitiser of the maker
+- [Archimedes Image Manager picture (AIM)](../a/archimedes-image-manager.md): the same kind of file, used by the maker's Hawk V10
 
 ## Technical specification
 
-512 × 512 pixels, not packed, with 256 levels of grey, so one byte per pixel. No header is mentioned.
+512 × 512 pixels, not packed, with 256 levels of grey, so one byte per pixel; 0 is black. By ChangeFSI's source code there is no header, and the top row comes first.
 
 ## Open questions and notes
 
-- Row order and the direction of the grey scale are not described. In the 256 × 256 pictures of the same group ([Archimedes Image Manager picture (AIM)](../a/archimedes-image-manager.md)) 0 is black.
 - A list of Acorn file types has &006 for three other programs and not for the Hawk.
 
 ## Sources
 
-- Date: no source
+- [ChangeFSI's list of formats](https://archive.org/download/cdrom-riscos-au-cd8/AU_CD8.iso/Boot/NewBoot/Utilities/310/%21ChangeFSI/FSIformats), dated 1 June 1993 on the disc: the date limit
 - [Unofficial Acorn file type list](https://mdfs.net/Docs/Comp/Acorn/Filetypes)
 - [ChangeFSI formats](https://4corn.co.uk/archive/acornftp/riscos3/36/36DiscImage/Utilities/!ChangeFSI/Documents/Formats)
+- [ChangeFSI's source code](https://github.com/barryc-ro/RiscOS_2003/blob/b40b11be6b03270497337380ed530de532333d58/RiscOS/Sources/Apps/ChangeFSI/source/ChangeFSI%2Cffb)

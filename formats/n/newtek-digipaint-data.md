@@ -7,7 +7,7 @@ extensions: ["ntpd"]
 mime_types: []
 platforms: ["Amiga"]
 developers: ["NewTek"]
-first_released: "~1987"
+first_released: ">=1987"
 date_basis: "sourced limit: the year of the first version of the program"
 registry_ids:
   just_solve: ""
@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["newTekDigiPaintData"]
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "versions", "samples", "documentation", "specification", "reverse engineering", "original software"]
+needs: ["date", "versions", "samples", "documentation", "specification", "reverse engineering"]
 ---
 
 # NewTek DigiPaint data
@@ -34,11 +34,18 @@ No versions were found.
 
 ## What opens it
 
+| Program | What it does |
+|---|---|
+| Digi-Paint (Amiga, closed) | the program itself. Which version made or used these files is not known |
+
 No open reader was found.
 
 ## Documentation
 
-None found.
+No description was found.
+
+- [COMPUTE!, November 1987](https://www.atarimagazines.com/compute/issue90/Reviews_Digi-Paint_For_Amiga.php): review of the first Digi-Paint
+- [Antic's Amiga Plus, February/March 1990](https://archive.org/details/Antics_AMIGA_Plus_Volume_1_Number_6_1990-02_Antic_Publishing_US): review of Digi-Paint 3
 
 ## Samples
 
@@ -46,7 +53,10 @@ None found yet.
 
 ## Original software
 
-None found yet.
+- [NewTek Digit Paint Releases](https://archive.org/details/digitpaint) at the Internet Archive: Digi-Paint 1.0, and 3.0 for NTSC and for PAL
+- [Commodore Amiga Applications](https://archive.org/details/CommodoreAmigaApplicationsADF) at the Internet Archive has disks of Digi-Paint (1987) and 3.0 (1989), and DeluxeHelp for Digi-Paint (1988)
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["Amiga"]
 developers: ["Mike Posehn", "Tom Case", "Electronic Arts"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1988"
+date_basis: "sourced limit: a list of IFF names of November 1988"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "software that opens it", "samples", "original software"]
+needs: ["software that opens it", "samples"]
 ---
 
 # ANBM (IFF animated bitmap)
@@ -43,6 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - Mike Posehn: [ANBM IFF Animated Bitmap](https://wiki.amigaos.net/wiki/ANBM_IFF_Animated_Bitmap), in the AmigaOS documentation
+- [IFF FORM and Chunk Registry](https://wiki.amigaos.net/wiki/IFF_FORM_and_Chunk_Registry): the official list of names
 
 ## Samples
 
@@ -50,7 +51,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Commodore Amiga Applications](https://archive.org/details/CommodoreAmigaApplicationsADF) at the Internet Archive has three disks of Deluxe Video 1.0 (1986) and four of Deluxe Video III 1.06 (1989)
+- [Deluxe Video III](https://archive.org/details/deluxe-video-iii) at the Internet Archive: the manual and the disks, two of them with examples
+
+None of them was opened for this page. The manual of Deluxe Video III speaks of animations and moving brushes from Deluxe Paint, and names neither `ANBM` nor Framer. So the first version is the better place to look.
 
 ## Related formats
 
@@ -86,5 +90,6 @@ In the sequence the first picture in the file is `a`, the second `b`, and so on 
 
 ## Sources
 
-- Date: no source
+- Date: [Amiga ROM Kernel Reference Manual, 1989](https://archive.org/details/amiga-rom-kernel-reference-manual-v-1.3), with the list of November 1988
 - [ANBM IFF Animated Bitmap](https://wiki.amigaos.net/wiki/ANBM_IFF_Animated_Bitmap)
+- [IFF FORM and Chunk Registry](https://wiki.amigaos.net/wiki/IFF_FORM_and_Chunk_Registry)

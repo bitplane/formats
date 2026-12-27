@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "samples", "original software", "software that opens it", "specification"]
+needs: ["date", "specification"]
 ---
 
 # The Complete Animator film
@@ -34,7 +34,13 @@ None recorded.
 
 ## What opens it
 
-None known.
+| Program | What it does |
+|---|---|
+| The Complete Animator (Iota Software), RISC OS and Windows | makes and opens films |
+| [The player of the maker](http://www.cap.iota.co.uk/tca/indexfdb6.html?page=playin), Windows 95, Windows NT and RISC OS | plays films |
+| Projector with EuclidX, RISC OS | plays ACE films |
+
+This comes from the maker's pages and from lists of discs. No files have been opened to test it.
 
 ## Documentation
 
@@ -43,11 +49,16 @@ None known.
 
 ## Samples
 
-None recorded yet.
+- [The Movie gallery](http://www.cap.iota.co.uk/tca/index93f2.html?page=tcas1), Iota Software: films with the ending `.tca`, over several pages
+- [ACE films on the ARM Club CD](https://archive.org/download/cdrom-riscos-arm-club-1/ARM_CLUB_CD.iso/), folder `CONTENTS/ACEFILMS`
 
 ## Original software
 
-- The Complete Animator (Iota Software)
+- [The Complete Animator, demo for Windows](http://www.cap.iota.co.uk/tca/indexf837.html?page=demo), Iota Software: page of the maker
+- [The Complete Animator 1.3, trial version](https://archive.org/details/animtc13_zip), 2000, for Windows. Its readme says that it works for 15 days and then needs a key
+- [Projector with EuclidX](https://archive.org/download/cdrom-riscos-aprodserv/AcornProductsServices.iso/DEMOS/OAK/ANIMATION/), Oak Solutions: plays ACE films on RISC OS; the module has the date 1990
+
+None of the programs was opened for this page.
 
 ## Related formats
 
@@ -109,3 +120,6 @@ A colour of the palette is one number: from the highest byte, red, green, blue a
 - [Iota Software: format.txt](http://www.cap.iota.co.uk/tca/filefmt/format.txt)
 - [Iota Software: The Complete Animator File Format](http://www.cap.iota.co.uk/tca/index78f5.html?page=filefmt/default)
 - [its page on the palette](http://www.cap.iota.co.uk/tca/indexe466.html?page=filefmt/pale)
+- [Iota Software: The Movie gallery](http://www.cap.iota.co.uk/tca/index93f2.html?page=tcas1)
+- [Iota Software: playing films](http://www.cap.iota.co.uk/tca/indexfdb6.html?page=playin)
+- [Centre for Computing History: The Complete Animator](https://www.computinghistory.org.uk/det/42740/The-Complete-Animator/): Acorn Archimedes, 1994

@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "open tool"
 status: researched
 needs: ["date", "samples", "original software", "specification"]
 ---
@@ -42,7 +42,7 @@ Files for ChangeFSI start with `FSIfile` (the same document also spells it `FSIF
 | Program | What it does |
 |---|---|
 | ChangeFSI (Acorn) | reads the `FSIfile` kind |
-| Translator (John Kortink) | reads Pineapple pictures; which kind isn't said |
+| Translator (John Kortink) | reads the `FSIfile` kind |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -50,6 +50,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Colour video digitiser manual](https://chrisacorns.computinghistory.org.uk/docs/Pineapple/Pineapple_digitiser.pdf), Pineapple Software, 1991: what each command saves and how many bits a colour has
 - [ChangeFSI formats](https://4corn.co.uk/archive/acornftp/riscos3/36/36DiscImage/Utilities/!ChangeFSI/Documents/Formats): the mark, the size and the pixels of the file for ChangeFSI
+- [ChangeFSI's source code](https://github.com/barryc-ro/RiscOS_2003/blob/b40b11be6b03270497337380ed530de532333d58/RiscOS/Sources/Apps/ChangeFSI/source/ChangeFSI%2Cffb), Acorn Computers, 1989 to 1994 and later (BBC BASIC in its packed form): the pixels of the `FSIfile` kind
+- [Translator user guide](https://archive.org/download/cdrom-riscos-au-cd9/AU_CD9.iso/Art_Directory/Translators/John_Kortink/Translator/%21Translatr/Docs/Guide), John Kortink: file type, mark and size
 
 ## Samples
 
@@ -65,7 +67,14 @@ None recorded yet.
 
 ## Technical specification
 
-**The file for ChangeFSI** starts with `FSIfile`. It holds 512 × 256 pixels of 16 bits, not packed: 5 bits red, 6 bits green, 5 bits blue. A pixel is drawn half as wide as it is high. Where the pixels begin and which bits belong to which colour is not described.
+**The file for ChangeFSI** starts with `FSIfile`. It holds 512 × 256 pixels of 16 bits, not packed: 5 bits red, 6 bits green, 5 bits blue. A pixel is drawn half as wide as it is high. By ChangeFSI's source code the pixels begin right after the mark, at offset 7, with the top row first. Each takes two bytes:
+
+| Byte | Bits | Holds |
+|---|---|---|
+| first | 3–7 | red |
+| first | 0–2 | the upper three bits of green |
+| second | 3–7 | blue |
+| second | 0–2 | the lower three bits of green |
 
 **The file of `*SAVEVIDEO`** holds the same picture with a choice of sizes. The manual gives the disc space:
 
@@ -88,3 +97,5 @@ So 12-bit pixels are stored without gaps, two in three bytes. A second choice ha
 - [Chris's Acorns: Pineapple digitiser](https://chrisacorns.computinghistory.org.uk/32bit_UpgradesH2Z/Pineapple_Digitiser.html)
 - [Colour video digitiser manual](https://chrisacorns.computinghistory.org.uk/docs/Pineapple/Pineapple_digitiser.pdf)
 - [ChangeFSI formats](https://4corn.co.uk/archive/acornftp/riscos3/36/36DiscImage/Utilities/!ChangeFSI/Documents/Formats)
+- [ChangeFSI's source code](https://github.com/barryc-ro/RiscOS_2003/blob/b40b11be6b03270497337380ed530de532333d58/RiscOS/Sources/Apps/ChangeFSI/source/ChangeFSI%2Cffb)
+- [Translator user guide](https://archive.org/download/cdrom-riscos-au-cd9/AU_CD9.iso/Art_Directory/Translators/John_Kortink/Translator/%21Translatr/Docs/Guide)
