@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["fnt"]
 mime_types: []
 platforms: ["Windows", "macOS", "Linux", "iOS", "Android"]
-developers: []
+developers: ["Beamdog"]
 first_released: "<=2012"
 date_basis: "sourced limit: the year of the first game that uses it"
 registry_ids:
@@ -15,14 +15,14 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "developer", "samples", "original software", "software that opens it"]
+needs: ["date", "samples", "software that opens it"]
 ---
 
 # Infinity Engine Enhanced Edition font (FNT)
 
-Fonts of the "Enhanced Edition" versions of Baldur's Gate, Baldur's Gate II, Icewind Dale and Planescape: Torment, before their update 2.0. The file only says where each letter is. The pixels are in a `.bmp` file with the same name. One pair holds a font in several sizes.
+Fonts of the "Enhanced Edition" versions of Baldur's Gate, Baldur's Gate II, Icewind Dale and Planescape: Torment, before their update 2.0. Overhaul Games, a part of Beamdog, made the first of them. The file only says where each letter is. The pixels are in a `.bmp` file with the same name. One pair holds a font in several sizes.
 
 ## How to recognise it
 
@@ -34,7 +34,7 @@ None recorded.
 
 ## What opens it
 
-None known.
+Only the games themselves are known to read it.
 
 ## Documentation
 
@@ -46,7 +46,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Baldur's Gate: Enhanced Edition](https://www.beamdog.com/games/baldurs-gate-enhanced/), Beamdog. It came out for Windows in November 2012 and is still sold. The font files belong to the versions before 2.0
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -96,6 +98,6 @@ Numbers have the low byte first. G is the number of letters and S the number of 
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/Baldur%27s_Gate:_Enhanced_Edition>
+- Date: <https://en.wikipedia.org/wiki/Baldur%27s_Gate:_Enhanced_Edition>, also for the developer
 - Near Infinity, [`FntResource.java`](https://github.com/NearInfinityBrowser/NearInfinity/blob/50021b834e0360c6400a6a818626b50edabdd868/src/org/infinity/resource/other/FntResource.java)
 - [IESDP: FNT file format](https://gibberlings3.github.io/iesdp/file_formats/ie_formats/fnt_v1.htm)

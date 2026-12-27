@@ -22,7 +22,7 @@ needs: ["date", "versions", "specification", "samples", "original software", "re
 
 # EA Seattle picture (UNCP)
 
-A picture format in games by Electronic Arts Seattle.
+A picture format in games by Electronic Arts Seattle. The studio was Manley & Associates until Electronic Arts bought it in 1996.
 
 ## How to recognise it
 
@@ -46,7 +46,12 @@ None recorded yet.
 
 ## Original software
 
-[MobyGames](https://www.mobygames.com/company/1227/electronic-arts-seattle/) lists the studio's games (address from TrID, not opened).
+Two games for Windows by this studio:
+
+- [Need for Speed III: Hot Pursuit](https://archive.org/details/need-for-speed-iii-hot-pursuit_202206), 1998, disc image
+- [Need for Speed: High Stakes](https://archive.org/details/need-for-speed-high-stakes_202404), 1999, disc image with manual
+
+None of them was opened for this page. Nothing says whether they are among the games with UNCP pictures. [Wikipedia](https://en.wikipedia.org/wiki/EA_Seattle) and [MobyGames](https://www.mobygames.com/company/1227/electronic-arts-seattle/) (address from TrID, not opened) list the others.
 
 ## Related formats
 
@@ -64,3 +69,4 @@ TrID does not say which games the files came from. Its definition was made from 
 
 - Date: no source
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (EA Seattle picture game data)
+- <https://en.wikipedia.org/wiki/EA_Seattle>: the studio

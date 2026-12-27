@@ -6,7 +6,7 @@ kinds: ["3D model or scene"]
 extensions: ["glc"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Ivan Logan"]
 first_released: "1995"
 date_basis: "sourced: the date under the description"
 registry_ids:
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["developer", "samples", "original software"]
+needs: ["samples", "original software"]
 ---
 
 # GLC triangle model
 
-A list of triangles with a normal for each corner, as text. It belongs to `dxfconv`, a program that converts DXF drawings.
+A list of triangles with a normal for each corner, as text. It belongs to `dxfconv`, a program that converts DXF drawings. The description is from the text that came with that program, and Ivan Logan signed it.
 
 ## How to recognise it
 
@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+`dxfconv` was given out as `dxfconv.tar`. No copy was found.
 
 ## Related formats
 

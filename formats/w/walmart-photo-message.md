@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["date", "samples", "original software", "reverse engineering"]
+needs: ["date", "samples", "reverse engineering"]
 ---
 
 # Walmart Digital Photo Manager photo message (IPM)
@@ -53,6 +53,7 @@ None recorded yet.
 
 ## Original software
 
+- [Walmart Free Digital Photo Manager Software](https://archive.org/details/Nova_WalmartPhotoManager_USA), a copy of the disc with the program itself. It was not opened for this page
 - [My Walmart Digital Photo Center at Home](https://archive.org/details/photo-cd_202503), a disc with another photo program of the same shop. The package was not unpacked for this page. Its list of files has no `.ipm`
 - [Preclick Silver](https://archive.org/details/tucows_321714_Preclick_Silver_Digital_Photo_Software) (2004) for Windows, a photo program under the maker's own name. The package was not unpacked for this page. Whether it writes `.ipm` isn't known
 
@@ -66,7 +67,7 @@ The bytes aren't described anywhere that was found.
 
 ## Open questions and notes
 
-- No copy of the program itself was found
+- Whether the disc has a sample `.ipm` file is not known
 
 ## Sources
 

@@ -7,8 +7,8 @@ extensions: ["al"]
 mime_types: []
 platforms: ["Xerox Alto"]
 developers: ["Xerox PARC"]
-first_released: "<=1980"
-date_basis: "sourced limit: the date of a report that describes it"
+first_released: "<=1975"
+date_basis: "sourced limit: the date of the oldest files in the Xerox Alto archive"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Xerox Alto screen font (CONVERT)
@@ -44,14 +44,19 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Xerox: Font Representations and Formats](http://www.bitsavers.org/pdf/xerox/alto/printing/AltoFontFormats_Oct1980.pdf), report of 1 October 1980 by Bob Sproull, Dan Swinehart and Lyle Ramshaw, section 7.1
 - [monobit: `xerox.py`](https://github.com/robhagemans/monobit/blob/806eb16420ab541cd10ea76045e25b43cce14eef/monobit/storage/fontformats/xerox.py), source of a reader
+- [PrePress manual](https://xeroxalto.computerhistory.org/_cd8_/altodocs/.prepress.press!2.pdf), September 1980: `MakeAL` and `ReadAL`, section 14
 
 ## Samples
 
-None recorded yet.
+- [Hundreds of `.al` files](https://xeroxalto.computerhistory.org/Indigo/AltoFonts/.index.html) in the Xerox Alto file archive
 
 ## Original software
 
-None recorded yet.
+- [PrePress](https://xeroxalto.computerhistory.org/_cd8_/alto/.index.html) (`prepress.run`, 20 January 1982) reads and writes the files. The archive has [its source](https://xeroxalto.computerhistory.org/Indigo/AltoSource/PREPRESSSOURCES.DM!2_/.index.html) too
+
+All of it is in the [Xerox Alto file archive](https://xeroxalto.computerhistory.org/xerox_alto_file_system_archive.html) of the Computer History Museum, which shows files from the servers of Xerox PARC with PARC's permission.
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -93,3 +98,5 @@ The picture comes right before these two words: one word for each row, the top r
 
 - [Xerox: Font Representations and Formats](http://www.bitsavers.org/pdf/xerox/alto/printing/AltoFontFormats_Oct1980.pdf)
 - [monobit: `xerox.py`](https://github.com/robhagemans/monobit/blob/806eb16420ab541cd10ea76045e25b43cce14eef/monobit/storage/fontformats/xerox.py)
+- [PrePress manual](https://xeroxalto.computerhistory.org/_cd8_/altodocs/.prepress.press!2.pdf)
+- [Xerox Alto file archive](https://xeroxalto.computerhistory.org/xerox_alto_file_system_archive.html)

@@ -7,8 +7,8 @@ extensions: ["x2d"]
 mime_types: []
 platforms: []
 developers: ["Stanford University, Interactive Workspaces project"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1999"
+date_basis: "sourced limit: the server dates the specification page to 10 November 1999"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No program was found. The project's [old pages](https://graphics.stanford.edu/projects/iwork/old/) offer none for download.
 
 ## Related formats
 
@@ -86,7 +86,6 @@ A place is given as `position="x y"` or as `x` and `y`, a size as `size` or as `
 
 ## Sources
 
-- Date: no source
 - [X2D specifications](https://graphics.stanford.edu/projects/iwork/old/x2d/)
 - [Structure](https://graphics.stanford.edu/projects/iwork/old/x2d/document-structure.htm)
 - [shapes](https://graphics.stanford.edu/projects/iwork/old/x2d/shapes.htm)
@@ -100,3 +99,4 @@ A place is given as `position="x y"` or as `x` and `y`, a size as `size` or as `
 - [their nodes](https://graphics.stanford.edu/projects/iwork/old/x2d/nodes.html)
 - [Display](https://graphics.stanford.edu/projects/iwork/old/x2d/display.htm)
 - [other elements](https://graphics.stanford.edu/projects/iwork/old/x2d/misc.html)
+- [Interactive Workspaces, old pages](https://graphics.stanford.edu/projects/iwork/old/)

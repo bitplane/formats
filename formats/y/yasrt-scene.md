@@ -5,10 +5,10 @@ also_known_as: ["Yet Another Simple Ray Tracer"]
 kinds: ["3D model or scene"]
 extensions: ["yst"]
 mime_types: []
-platforms: ["Windows", "Linux", "Unix", "BeOS", "Macintosh"]
+platforms: ["Windows", "Linux", "Unix", "BeOS", "macOS"]
 developers: ["Emmanuel Viale"]
-first_released: "2001"
-date_basis: "sourced limit: the manual for version 0.1 beta 12 is dated 14 March 2001"
+first_released: "2000"
+date_basis: "sourced: the maker's history dates version 0.1 beta 1 to 25 April 2000"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # YASRT scene
@@ -30,7 +30,7 @@ There is no mark. The file is made of blocks such as `settings { … }`, `camera
 
 ## Versions and variants
 
-None recorded.
+The language grew with the program. The [history](http://www.yasrt.org/history.html) lists what each version added, up to 0.1 beta 14 of October 2002.
 
 ## What opens it
 
@@ -43,14 +43,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [YASRT user's documentation, 0.1 beta 12](https://paulbourke.net/dataformats/yasrt/yasrtdoc.txt), also [as a web page](https://paulbourke.net/dataformats/yasrt/)
+- [YASRT manual](http://www.yasrt.org/YasrtDoc.pdf): PDF, on the maker's site
 
 ## Samples
 
-None recorded yet.
+The program comes with example scenes; the [maker's site](http://www.yasrt.org/) shows the pictures made from them.
 
 ## Original software
 
-None recorded yet.
+- [YASRT, downloads](http://www.yasrt.org/download.html): the maker's page. Version 0.1 beta 14 for Windows, Linux, Mac OS X, BeOS and several kinds of Unix, and also for small devices; beta 12 for Solaris and others. Free for personal use
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -88,3 +91,5 @@ A `surface` applies to all shapes that follow, until the next one. Corners are l
 
 - [YASRT user's documentation, 0.1 beta 12](https://paulbourke.net/dataformats/yasrt/yasrtdoc.txt)
 - [as a web page](https://paulbourke.net/dataformats/yasrt/)
+- [YASRT, history](http://www.yasrt.org/history.html)
+- [YASRT, downloads](http://www.yasrt.org/download.html)

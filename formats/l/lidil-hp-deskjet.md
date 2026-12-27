@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["date", "samples", "original software", "documentation", "software that opens it", "second reader"]
+needs: ["date", "samples", "documentation", "software that opens it", "second reader"]
 ---
 
 # LIDIL (HP DeskJet)
@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [HPLIP](https://github.com/jpopelka/hplip/blob/85b4baf299f26292df905e2ca5f06d6ba34b3335/prnt/hpcups/Lidil.cpp), HP's free driver for Linux, writes the format. Its source is public. The Internet Archive keeps [many versions of it](https://archive.org/details/archlinux_pkg_hplip) as Arch Linux packed them
 
 ## Related formats
 

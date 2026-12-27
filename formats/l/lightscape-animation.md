@@ -43,6 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Lightscape: User's Guide](https://web.mit.edu/4.455/software/lightscape/Docs/Lightscape%20User%20Guide.pdf) (PDF): how to make and use the files
+- [Lightscape: User's Guide](https://archive.org/details/manualzz-id-1073209) for version 3.2
 
 ## Samples
 
@@ -50,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Lightscape Visualization System 1.0](https://archive.org/details/lightscape_vs) for Silicon Graphics computers, with files of June 1994, taken from the disc [Hot Mix 8](https://archive.org/details/hot-mix-8). Its list of files has no `.la`
+
+It was not opened for this page.
 
 ## Related formats
 

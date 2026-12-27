@@ -48,6 +48,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Image Alchemy manual, version 1.11](http://tex.imm.uran.ru/alchemy.pdf): the three files and the four types, page 223.
+- The same manual [at the Internet Archive](https://archive.org/details/manualzilla-id-5894277)
+- [Image Alchemy 1.10 for Linux](https://archive.org/details/alchemy.1.10.tar), Handmade Software: not opened for this page, so it isn't known whether this version has the format
 
 ## Samples
 
@@ -55,7 +57,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not known: no program by Stork was found.
 
 ## Related formats
 

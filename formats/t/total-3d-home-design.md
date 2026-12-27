@@ -52,6 +52,7 @@ None recorded yet.
 ## Original software
 
 - [Total 3D Home 2.0](https://archive.org/details/Total_3D_Home_2.0_-_Win95_BroderbundEng) by Brøderbund, for Windows 95. It may be a different program: the plans on its disc end in `.th2`. The package was not unpacked for this page. Only the list of files and the readme were read
+- [Total 3D Home Deluxe](https://archive.org/details/total-3d-home-deluxe-1998-goodhome-broderbund) (1998, two discs) and [disc 3 of Total 3D Home Suite Deluxe](https://archive.org/details/Total3DHomeSuiteDeluxeDisc3378156-CD32000) (2000), later programs by Brøderbund. They were not opened for this page
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "specification", "developer", "original software"]
+needs: ["date", "samples", "specification", "developer"]
 ---
 
 # iPod game pictures (PIX, LCD5)
@@ -50,7 +50,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Apple sold games for iPods with a click wheel in its iTunes Store from 2006 to 2011. They are no longer sold.
+
+- [iPod Click Wheel Games Archive](https://archive.org/details/ipod-click-wheel-games-archive): games as `.ipg` files, such as Bejeweled and Brain Challenge
+- [iPod Clickwheel Games Preservation Project](https://github.com/Olsro/ipodclickwheelgamespreservationproject): how to get such games onto an iPod again, and [its release 16](https://archive.org/details/icgpp)
+
+None of them was opened for this page. Which of the games have PIX or LCD5 files is not known.
 
 ## Related formats
 
@@ -68,3 +73,4 @@ None recorded yet.
 
 - Date: no source
 - [Import and export formats](http://web.archive.org/web/20140527214439/http://www.lemkesoft.de/en/products/graphicconverter/key-features/import-and-export-formats/)
+- <https://en.wikipedia.org/wiki/IPod_game>: years and number of games

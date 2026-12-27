@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Nintendo stripe image
@@ -38,11 +38,12 @@ There is no signature. In the NES form the first two bytes are an address in the
 
 ## What opens it
 
-No program that reads these files on a computer was found. Popslide, a library for NES games named by the NESdev Wiki, uses the format inside a game.
+The games read the lists themselves. No program that reads them on a computer was found. Popslide, a library for NES games named by the NESdev Wiki, uses the format inside a game.
 
 ## Documentation
 
 - [NESdev Wiki: Tile compression](https://www.nesdev.org/wiki/Tile_compression): tables for both consoles
+- [NESdev Wiki: FDS BIOS](https://www.nesdev.org/wiki/FDS_BIOS): the routine `VRAMStructWrite` of the Famicom Disk System, which reads the variant
 
 ## Samples
 
@@ -50,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The lists are inside games. The NESdev Wiki names Nintendo's versions of arcade games and its Mario games. A [collection of Famicom Disk System games](https://archive.org/details/nintendo-famicom-disk-system-champion-collection) has `Super Mario Bros. (JP).fds` and `Super Mario Bros. 2 (JP, Rev 2).fds`.
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -81,3 +84,4 @@ The wiki doesn't say in which order the two bytes of the Super NES length stand,
 
 - Date: no source
 - [NESdev Wiki: Tile compression](https://www.nesdev.org/wiki/Tile_compression)
+- [NESdev Wiki: FDS BIOS](https://www.nesdev.org/wiki/FDS_BIOS)

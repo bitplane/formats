@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # GDB Text Export (GTE)
@@ -50,7 +50,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [CATALYST Professional](https://catalyst.earth/about/), the program of today, by PCI Geomatics: closed; the page has a form to ask for a free trial
+- Geomatica, the program before it. It came out in 2000 and joined EASI/PACE, OrthoEngine, SPANS, PAMAP and ACE, [says Earth Observation Magazine](https://www.eomonline.com/Common/Archives/Sep00/paul.htm). No copy was found
 
 ## Related formats
 
@@ -89,3 +90,5 @@ At the end of the file there may be a block `GTEFileMetaData` … `GTEEndFileMet
 
 - Date: no source
 - [CATALYST, GDB Text Export](https://catalyst.earth/catalyst-system-files/professional-help/references/gdb_r/GTE.html)
+- [CATALYST, about](https://catalyst.earth/about/)
+- [Earth Observation Magazine, September 2000](https://www.eomonline.com/Common/Archives/Sep00/paul.htm)

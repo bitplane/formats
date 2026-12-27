@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: []
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=1995"
+date_basis: "sourced limit: the month in which the book with the CD came out, March 1995"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "developer", "extension", "samples", "original software", "specification"]
+needs: ["developer", "extension", "samples", "original software", "specification", "date"]
 ---
 
 # Perry Rhodan CD picture file
 
-One big file with many pictures, on a CD that came with volume 50 of the hardcover books of the German series Perry Rhodan. The pictures inside are [BMP](../b/bmp.md) files.
+One big file with many pictures, on a CD that came with volume 50 of the hardcover books of the German series Perry Rhodan. The book, "Gruelfin", came out in March 1995, and the CD was called "Perry Rhodan Demo CD-ROM". The pictures inside are [BMP](../b/bmp.md) files.
 
 ## How to recognise it
 
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None found. The CD was looked for at the Internet Archive.
+The "Perry Rhodan Demo CD-ROM" of 1995 was not found, neither at the Internet Archive nor by a web search.
 
 ## Related formats
 
@@ -66,5 +66,5 @@ Each picture has a name, such as `pr0.bmp`. How the names and places are stored 
 
 ## Sources
 
-- Date: no source
+- Date: [Perrypedia: Gruelfin (Silberband)](https://www.perrypedia.de/wiki/Gruelfin_(Silberband)), also for the name of the CD
 - [Text file of ExtractPRCD at Aminet](https://aminet.net/gfx/conv/ExtractPRCD.readme)

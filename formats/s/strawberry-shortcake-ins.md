@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["developer", "samples", "original software"]
+needs: ["developer", "samples", "original software", "date"]
 ---
 
 # Strawberry Shortcake: The Sweet Dreams Game model (INS)
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The game for Windows wasn't found. There is the [manual of the version for PlayStation 2](https://archive.org/details/ps2_Strawberry_Shortcake-_The_Sweet_Dreams_Game_USA).
 
 ## Related formats
 

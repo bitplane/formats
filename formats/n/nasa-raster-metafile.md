@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["rm"]
 mime_types: []
-platforms: []
+platforms: ["VMS", "Unix"]
 developers: ["NASA Langley Research Center"]
-first_released: "1989"
-date_basis: "sourced"
+first_released: "<=1988"
+date_basis: "sourced limit: the date of the oldest description"
 registry_ids:
   just_solve: "NASA Raster Metafile"
   pronom: []
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples", "original software", "date"]
 ---
 
 # NASA Raster Metafile
 
-A file for one or more raster pictures, made at NASA's Langley Research Center so that its graphics programs could exchange pictures and make films. NASA published the layout in 1989, together with a program that converts to and from other formats.
+A file for one or more raster pictures, made at NASA's Langley Research Center so that its graphics programs could exchange pictures and make films. A manual of December 1988 already describes it. NASA published the layout in 1989, together with a program that converts to and from other formats.
 
 ## How to recognise it
 
@@ -46,6 +46,7 @@ No open program was found.
 
 - [Raster Metafile and Raster Metafile Translator](https://ntrs.nasa.gov/api/citations/19900008850/downloads/19900008850.pdf), NASA Technical Memorandum 102588, 1989: appendix A has the full layout
 - [Viewing Raster Metafiles with Framer](https://kb.tecplot.com/2019/06/12/viewing-raster-metafiles-framer/), Tecplot
+- [IMAT User's Guide for the VAX/VMS computer](https://archive.org/details/NASA_NTRS_Archive_19890005104), NASA, December 1988: appendix C describes the format in words and the commands of the prototype of the Raster Metafile Translator
 
 ## Samples
 
@@ -53,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-- Raster Metafile Translator (RMT), NASA's own converter: no copy found
+- Raster Metafile Translator (RMT), NASA's own converter. In December 1988 there was a prototype, described with NASA's IMAT for VAX/VMS computers. The version of 1989 ran under UNIX, for example on a CONVEX 210; with it came `sun2rm` and `rm2sun`, which convert Sun's image files. No copy was found
 - Framer, by Tecplot: only reads
 
 ## Related formats
@@ -87,5 +88,6 @@ There are commands for runs of equal pixels, single pixels, brightness, colour n
 ## Sources
 
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/NASA_Raster_Metafile), CC0
-- Date: <https://ntrs.nasa.gov/api/citations/19900008850/downloads/19900008850.pdf>
+- Date, as a limit: the IMAT user's guide of December 1988
+- <https://ntrs.nasa.gov/api/citations/19900008850/downloads/19900008850.pdf>
 - <https://kb.tecplot.com/2019/06/12/viewing-raster-metafiles-framer/>

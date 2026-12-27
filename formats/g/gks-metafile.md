@@ -5,7 +5,7 @@ also_known_as: ["GKSM"]
 kinds: ["vector"]
 extensions: []
 mime_types: []
-platforms: []
+platforms: ["Unix", "VMS"]
 developers: ["ISO"]
 first_released: "1985"
 date_basis: "sourced; the year of the standard"
@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "open tool"
 status: researched
-needs: ["specification", "samples", "original software"]
+needs: ["samples"]
 ---
 
 # GKS metafile
@@ -26,7 +26,7 @@ A record of a session with GKS, the Graphical Kernel System, which was the first
 
 ## How to recognise it
 
-Begins with the letters `GKSM` in the layout of annex E. The name of the author or the installation follows and can fill 40 bytes; in files from Sun's GKS it contains `SunGKS` at offset 24 (libmagic).
+Begins with the letters `GKSM` in the layout of annex E. The name of the author or the installation follows and can fill 40 bytes; in files from Sun's GKS it contains `SunGKS` at offset 24 (libmagic). Files from XGKS have `XPPLP Profile F 1.0` there.
 
 ## Versions and variants
 
@@ -38,7 +38,12 @@ Begins with the letters `GKSM` in the layout of annex E. The name of the author 
 
 ## What opens it
 
-No open reader was found.
+| Program | What it does |
+|---|---|
+| [XGKS](https://github.com/NOAA-PMEL/Ferret/blob/89f53cb33aab44906d78b508dabb6eae2e6208df/xgks/README) (open source) | GKS for the X window system, by the University of Illinois and IBM; reads and writes the text form |
+| [gksm2ps](https://github.com/NOAA-PMEL/Ferret/blob/89f53cb33aab44906d78b508dabb6eae2e6208df/gksm2ps/gksm2ps.c) (open source) | turns metafiles into PostScript or shows them; by Larry Oolman, University of Wyoming, 1991, with changes by NOAA |
+
+Both are kept in the source of [Ferret](https://github.com/NOAA-PMEL/Ferret), NOAA's program for ocean and climate data.
 
 ## Documentation
 
@@ -46,6 +51,8 @@ No open reader was found.
 - [DEC GKS Reference Manual, volume I](https://archive.decromancer.ca/vtda.org/docs/computing/DEC/VMS/AA-HW43C-TE_DEC_GKS_Reference_Manual_Volume_I_Apr1989.pdf) (April 1989, scan of 41 MB): chapter 10 tells how DEC's program writes and reads these files. The layout is in appendix E, which is not in this volume.
 - [ISO 7942:1985, Amendment 1 (1991)](https://cdn.standards.iteh.ai/samples/14916/03ec1554545d4c3096e5b96becef9007/ISO-7942-1985-Amd-1-1991.pdf): the first pages, with the start of the session metafile; the rest is sold
 - [Enderle, Kansy, Pfaff: "The GKS Metafile"](https://link.springer.com/chapter/10.1007/978-3-642-96707-8_12), a book chapter of 1984, sold (not read)
+- [ANSI X3.124-1985](https://archive.org/details/bitsavers_ansiX3X3.1elSystemGKSFunctionalDescription_27112590), the American edition of the GKS standard (scan): annex E has the whole layout. The annex says that it isn't part of the standard itself
+- XGKS: [`gksm.c`](https://github.com/NOAA-PMEL/Ferret/blob/89f53cb33aab44906d78b508dabb6eae2e6208df/xgks/src/lib/gksm/gksm.c), the code that reads and writes the file
 
 ## Samples
 
@@ -53,7 +60,12 @@ None found yet.
 
 ## Original software
 
-None found yet.
+Each GKS library wrote its own files.
+
+- [XGKS](https://github.com/NOAA-PMEL/Ferret/tree/89f53cb33aab44906d78b508dabb6eae2e6208df/xgks), 1987 to 1989: the whole source is public
+- DEC GKS for VAX/VMS: [user manual of version 4.1](https://archive.org/details/bitsavers_decvaxvmsg1UserManual199002_13381996), February 1990; no copy of the program was found
+
+IBM's [Graphical Kernel System](https://archive.org/details/graphical-kernel-system) for PCs (1984) comes with a second set of programs that save in another format, called Virtual Device Metafile (VDM), says its programmer's guide.
 
 ## Related formats
 

@@ -7,15 +7,15 @@ extensions: ["lxo"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["LaserMaster"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1992"
+date_basis: "sourced limit: the date of the oldest text that names it"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "samples", "original software", "reverse engineering"]
 ---
@@ -38,6 +38,7 @@ None recorded.
 | Program | What it does |
 |---|---|
 | LaserMaster printers and their software | use the font |
+| Tipotek, a font editor by Infotek of Belgrade (DOS) | loads and saves it |
 
 The program was not run for this page.
 
@@ -46,6 +47,7 @@ The program was not run for this page.
 No description of the bytes was found.
 
 - [LaserMaster WinPrinter 800](https://archive.org/details/bitsavers_laserMasteerWinPrinter800_899511), a brochure of 1992. It names TrueType, Type 1, SFP and SFL fonts, but not `.lxo`
+- [Svet kompjutera, September 1992](https://archive.org/details/Svet_Kompjutera_1992_09), a Serbian magazine: a review of the font editor Tipotek. It lists "LaserMaster (LXO)" among the outline fonts that the program loads and saves
 
 ## Samples
 
@@ -53,7 +55,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet. The driver discs of a LaserMaster printer, such as the WinPrinter 800, would be the place to look.
+None recorded yet. The driver discs of a LaserMaster printer, such as the WinPrinter 800, would be the place to look. Of Tipotek no copy was found.
 
 ## Related formats
 
@@ -70,5 +72,5 @@ The bytes aren't described anywhere that was found.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [Svet kompjutera, September 1992](https://archive.org/details/Svet_Kompjutera_1992_09)
 - [LaserMaster WinPrinter 800](https://archive.org/details/bitsavers_laserMasteerWinPrinter800_899511)

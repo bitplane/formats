@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "samples", "software that opens it", "original software"]
+needs: ["date", "samples", "software that opens it"]
 ---
 
 # ATC and AVP animations (SimCity 4)
@@ -39,7 +39,7 @@ None recorded.
 
 ## What opens it
 
-Nothing was found that shows them as pictures. The encyclopedia page speaks of the Reader, a tool for the game's archives, in which such animations can appear.
+The game itself reads them. Nothing else was found that shows them as pictures. The encyclopedia page speaks of the Reader, a tool for the game's archives, in which such animations can appear.
 
 ## Documentation
 
@@ -49,11 +49,15 @@ Nothing was found that shows them as pictures. The encyclopedia page speaks of t
 
 ## Samples
 
-None recorded yet.
+The files are inside the game's DBPF archives. [scdbpf](https://github.com/memo33/scdbpf) (Scala, open source) reads such archives, but says nothing of ATC and AVP.
 
 ## Original software
 
-None recorded yet.
+- [SimCity 4](https://archive.org/details/simcity4_202306), Maxis and Electronic Arts, 2003, for Windows
+- [SimCity 4 for the Macintosh](https://archive.org/details/SimCity_4_Macintosh_USA), disc images
+- [SimCity 4 Deluxe Edition](https://archive.org/details/simcity-4-deluxe-edition-2008-ea-disc-1-cd-alt), an edition of 2008, first disc
+
+None of them was opened for this page.
 
 ## Related formats
 

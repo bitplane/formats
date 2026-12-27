@@ -5,7 +5,7 @@ also_known_as: ["LSB"]
 kinds: ["3D model or scene"]
 extensions: ["lsb"]
 mime_types: []
-platforms: []
+platforms: ["Unix"]
 developers: ["Lightscape Graphics Software"]
 first_released: "<=1993"
 date_basis: "sourced limit: the year in the copyright notice of the reader that the company wrote"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software", "specification"]
+needs: ["samples", "original software", "specification", "date"]
 ---
 
 # Lightscape LSB
@@ -51,7 +51,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Lightscape Visualization System 1.0](https://archive.org/details/lightscape_vs) for Silicon Graphics computers, with files of June 1994, taken from the disc [Hot Mix 8](https://archive.org/details/hot-mix-8). Its list of files has no `.lsb`
+- [IRIS Performer 2.2](https://archive.org/details/iris-performer-2-2) (1997) by Silicon Graphics, the library that the public loader was written for. Whether this version has the loader is not known
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -83,3 +86,4 @@ After that come the data of the cluster:
 
 - [LSB file reader](https://pastebin.com/AWWujE77)
 - [LSB, at Just Solve the File Format Problem](http://fileformats.archiveteam.org/wiki/LSB)
+- [Lightscape Visualization System 1.0](https://archive.org/details/lightscape_vs): the platform

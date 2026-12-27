@@ -5,19 +5,19 @@ also_known_as: ["MEGA"]
 kinds: ["texture"]
 extensions: ["mega"]
 mime_types: []
-platforms: []
+platforms: ["Windows", "Linux", "macOS"]
 developers: ["id Software", "Splash Damage"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2007"
+date_basis: "sourced limit: the year of the first game known to have such files"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "samples", "platform", "original software", "software that opens it"]
+needs: ["date", "samples", "software that opens it"]
 ---
 
 # MegaTexture (.mega)
@@ -34,7 +34,7 @@ None recorded.
 
 ## What opens it
 
-No program that changes the files to pictures was found. Doom 3's source code has a command that makes a small preview as a TGA file.
+The games themselves read the files. No program that changes them to pictures was found. Doom 3's source code has a command that makes a small preview as a TGA file.
 
 ## Documentation
 
@@ -47,7 +47,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- Enemy Territory: Quake Wars, Splash Damage, 2007: [demo for Windows](https://archive.org/details/enemy-territory-quake-wars-demo-client-windows), version 2.0
+- [Disc image of the same game with updates](https://archive.org/details/enemy-territory-quake-wars_202304) to version 1.5 and its development kit, `ETQW-SDK-1.5.exe`
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -75,7 +78,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: <https://en.wikipedia.org/wiki/Enemy_Territory:_Quake_Wars>, also for the systems
 - [`MegaTexture.cpp`](https://github.com/dhewm/dhewm3/blob/505c5c85303b5db3e4a6290550c7dc239c169b6c/neo/renderer/MegaTexture.cpp)
 - [`MegaTexture.h`](https://github.com/dhewm/dhewm3/blob/505c5c85303b5db3e4a6290550c7dc239c169b6c/neo/renderer/MegaTexture.h)
 - [TrID's list](https://mark0.net/soft-trid-deflist-m.html)

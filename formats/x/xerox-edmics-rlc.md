@@ -7,8 +7,8 @@ extensions: ["rlc"]
 mime_types: ["image/vnd.fujixerox.edmics-rlc"]
 platforms: []
 developers: ["Fuji Xerox"]
-first_released: "~1988"
-date_basis: "unsourced estimate"
+first_released: "<=2002"
+date_basis: "sourced limit: the date of the oldest list that names it"
 registry_ids:
   just_solve: "Xerox EDMICS-RLC"
   pronom: []
@@ -46,7 +46,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+EDMICS 2000 and DocuFile, by Fuji Xerox. No copy was found.
 
 ## Related formats
 
@@ -66,6 +66,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: the list of registered types in [HTTP: The Definitive Guide](https://archive.org/details/httpdefinitivegu00gour), O'Reilly, 2002 (lent out only; found by a text search, the page itself was not read)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Xerox_EDMICS-RLC), CC0
 - <https://www.iana.org/assignments/media-types/image/vnd.fujixerox.edmics-rlc>

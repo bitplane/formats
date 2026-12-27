@@ -46,7 +46,7 @@ None found yet.
 
 ## Original software
 
-None found yet.
+The Scitex systems themselves: computers sold together with their programs. No copy of the programs was found.
 
 ## Related formats
 

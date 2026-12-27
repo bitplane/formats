@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Windows"]
 developers: []
 first_released: "<=2007"
-date_basis: "sourced limit: the date of the oldest samples"
+date_basis: "sourced limit: the date of the oldest list that names it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -47,7 +47,7 @@ Two searches found no layout and no open reader.
 
 ## Samples
 
-None recorded yet. The maker's server had patterns such as `1_cat.phd` in October 2007. The web archive has a [list of their addresses](http://web.archive.org/cdx/search/cdx?url=files.pixelhobby.com/patterns/&matchType=prefix), but not the files.
+None recorded yet. In October 2007 the web archive asked the maker's server for patterns such as `1_cat.phd`, but the server answered "not found" each time. So only a [list of their addresses](http://web.archive.org/cdx/search/cdx?url=files.pixelhobby.com/patterns/&matchType=prefix) was kept, and no file.
 
 ## Original software
 
@@ -69,11 +69,11 @@ No description of the layout was found.
 
 ## Open questions and notes
 
-- No page by the maker says that Designer Lite writes `.phd`. That its patterns were on the maker's server speaks for it.
+- No page by the maker says that Designer Lite writes `.phd`. That addresses on the maker's own server had this ending speaks for it.
 
 ## Sources
 
-- Date: <http://web.archive.org/cdx/search/cdx?url=files.pixelhobby.com/patterns/&matchType=prefix> (patterns with this ending on the maker's server in October 2007, which is a limit)
+- Date: <http://web.archive.org/cdx/search/cdx?url=files.pixelhobby.com/patterns/&matchType=prefix> (addresses with this ending on the maker's server, asked for in October 2007, which is a limit)
 - [myriaCross: changes to the editor](https://web.archive.org/web/20161225020521/http://myriacross.com/ChangesEdt-en.pdf)
 - [Pixelhobby Designer](https://pixelhobby.uk/free-design-software)
 - [Ursa Software: conversion service](https://sites.fastspring.com/ursasoftware/product/WinPrem)

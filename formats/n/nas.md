@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["nas"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: []
 first_released: "?1990"
 date_basis: "unsourced estimate"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["date", "versions", "original software", "reverse engineering"]
+needs: ["date", "versions", "reverse engineering"]
 ---
 
 # NAS
@@ -73,7 +73,7 @@ The format of this chunk is unknown:
 
 ## Original software
 
-Not found.
+- Corsage, a disc with these files: see Samples. It is listed there with the year 1998; it wasn't opened for this page
 
 ## Related formats
 

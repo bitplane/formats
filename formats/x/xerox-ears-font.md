@@ -7,15 +7,15 @@ extensions: ["ep", "el"]
 mime_types: []
 platforms: ["Xerox Alto"]
 developers: ["Xerox PARC"]
-first_released: "<=1980"
-date_basis: "sourced limit: the date of a report that describes it"
+first_released: "<=1977"
+date_basis: "sourced limit: a report of March 1977 describes it"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["date", "samples", "original software"]
 ---
@@ -45,14 +45,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Xerox: Font Representations and Formats](http://www.bitsavers.org/pdf/xerox/alto/printing/AltoFontFormats_Oct1980.pdf), report of 1 October 1980 by Bob Sproull, Dan Swinehart and Lyle Ramshaw, section 7.5, with an example
+- [Font Representations and Formats, March 1977](https://archive.org/details/bitsavers_xeroxaltoptationsandFormatsMar77_1762159), 5 March 1977: an earlier form of the same report, by Bob Sproull
 
 ## Samples
 
-None recorded yet.
+None found. The [Xerox Alto file archive](https://xeroxalto.computerhistory.org/xerox_alto_file_system_archive.html) has no files with these endings.
 
 ## Original software
 
-None recorded yet.
+The report of March 1977 names Compress, a program that made these files from [`.CU` files](../x/xerox-xgp-font.md). Neither it nor the printer's own software was found in the [Xerox Alto file archive](https://xeroxalto.computerhistory.org/xerox_alto_file_system_archive.html).
 
 ## Related formats
 
@@ -101,3 +102,5 @@ None recorded yet.
 ## Sources
 
 - [Xerox: Font Representations and Formats](http://www.bitsavers.org/pdf/xerox/alto/printing/AltoFontFormats_Oct1980.pdf)
+- [Font Representations and Formats, March 1977](https://archive.org/details/bitsavers_xeroxaltoptationsandFormatsMar77_1762159)
+- [Xerox Alto file archive](https://xeroxalto.computerhistory.org/xerox_alto_file_system_archive.html)

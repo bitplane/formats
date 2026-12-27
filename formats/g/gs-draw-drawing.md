@@ -46,7 +46,13 @@ None recorded yet.
 
 ## Original software
 
-Versions 6, 7 and 9 of Surfer are on archive.org, but whether they write this file was not checked.
+No program called GS Draw was found. These are versions of Surfer, the map program of the same maker; whether they write this file is not known:
+
+- [Surfer 6](https://archive.org/details/surfer-6) (1996) for Windows 3.1 and 95
+- [Surfer 7](https://archive.org/details/surfer-7) (1999) for Windows 95, 98 and NT 4
+- [Surfer 9](https://archive.org/details/surfer-9) (2009) for Windows 2000 and later
+
+None of them was opened for this page.
 
 ## Related formats
 

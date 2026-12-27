@@ -7,8 +7,8 @@ extensions: ["prn"]
 mime_types: []
 platforms: ["printers"]
 developers: ["Kyocera"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1987"
+date_basis: "sourced limit: the date of the oldest description"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # PRESCRIBE (Kyocera page description language)
@@ -39,6 +39,8 @@ No program that shows these files outside a printer was found. A search of publi
 ## Documentation
 
 - [PRESCRIBE Commands, Command Reference](https://dam.kyoceradocumentsolutions.com/content/dam/gdam_dc/dc_global/document/manual/common/PrescribeCom_KD_EN_202301.pdf), January 2023, 381 pages, from Kyocera: every command with its parameters and examples.
+- [BYTE, October 1987](https://archive.org/details/byte-magazine-1987-10-rescan), page 216: a test of laser printers with a few words on the language of the Kyocera F-1010
+- [PC Magazine, 10 November 1987](https://archive.org/details/PC-Mag-1987-11-10): another test of the F-1010, with more on the language
 
 ## Samples
 
@@ -46,7 +48,11 @@ No program that shows these files outside a printer was found. A search of publi
 
 ## Original software
 
-None recorded yet.
+The language is built into Kyocera's printers. The programs for it are the printer drivers:
+
+- [Kyocera Digital Library](https://archive.org/details/kdl_20240317), February 1999: a CD for Britain with drivers for Windows, OS/2 and WordPerfect for DOS, and manuals for many printers
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -76,9 +82,10 @@ After `!R!` comes a space or a new line. Commands may be written in upper or low
 
 - For mode 1 the manual gives the range of the number but doesn't say whether one is added. For mode 2 it says only that numbers from 129 repeat the byte that follows; 257 minus the number is the rule of PackBits.
 - One example in the manual writes the numbers of a bitmap row as letters (`2;GG0;`). The explanation is in Kyocera's Technical Reference, which was not opened.
-- No year was found for the first version.
+- The year of the first version was not found. In October 1987 the F-1010, a printer with this language, had already been on sale longer than the others in a test.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [BYTE, October 1987](https://archive.org/details/byte-magazine-1987-10-rescan)
 - [PRESCRIBE Commands, Command Reference](https://dam.kyoceradocumentsolutions.com/content/dam/gdam_dc/dc_global/document/manual/common/PrescribeCom_KD_EN_202301.pdf)
+- [PC Magazine, 10 November 1987](https://archive.org/details/PC-Mag-1987-11-10)

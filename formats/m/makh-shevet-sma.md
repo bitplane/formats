@@ -5,7 +5,7 @@ also_known_as: ["SMA", "Dementia SMA"]
 kinds: ["animation"]
 extensions: ["sma"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Makh-Shevet"]
 first_released: "<=1997"
 date_basis: "sourced limit: the year of the game"
@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "platform", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # SMA animation (Armed & Delirious)
@@ -34,7 +34,7 @@ None recorded.
 
 ## What opens it
 
-None known.
+Only the game itself is known to read it.
 
 ## Documentation
 
@@ -46,7 +46,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Armed & Delirious](https://archive.org/details/armeddelirious), Makh-Shevet, 1997, for Windows 95, the American version on five CDs
+- [Dementia, or Granny](https://archive.org/details/DEMENTIA_201712), the European version, five disc images
+- [Manual](https://archive.org/details/Armed_and_Delirious) and a [walkthrough](https://archive.org/details/armed-delirious-complete-walkthrough) from the site of its publisher Sir-Tech
+
+None of them was opened for this page. The lists of files of the first three European discs show no loose `.sma` files. Discs 2 and 3 have one file of about 650 MB, `ADVENT.RES`.
 
 ## Related formats
 
@@ -107,3 +111,4 @@ A tile with way 2, 3, 4 or 8 begins with a list of colours: a byte with their nu
 
 - Date: <https://en.wikipedia.org/wiki/Armed_%26_Delirious>
 - [description](https://wiki.multimedia.cx/index.php?title=SMA)
+- [Armed & Delirious](https://archive.org/details/armeddelirious) at the Internet Archive: system, maker, number of discs

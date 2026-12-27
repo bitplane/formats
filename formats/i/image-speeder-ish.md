@@ -22,7 +22,7 @@ needs: ["date", "versions", "specification", "samples", "original software", "re
 
 # Image Speeder ISH
 
-A picture format that XnView lists as "Image Speeder". Nothing else was found about it.
+A picture format that XnView lists as "Image Speeder". The name may belong to the 3K Image Speeder, a workstation for printing firms: an Atari TT030 with extra hardware by 3K ComputerBild GmbH, shown in 1991. No source ties the ending `.ish` to it.
 
 ## How to recognise it
 
@@ -42,7 +42,7 @@ No open reader was found.
 
 ## Documentation
 
-None found yet.
+- [Z\*NET 91-15](https://archive.org/details/z-net-91-15), 12 April 1991, and [The Paragon Report, May 1991](https://archive.org/details/paragon-report-1991-05): what the 3K Image Speeder was. Neither names a file format
 
 ## Samples
 
@@ -68,3 +68,5 @@ None recorded yet.
 
 - Date: no source
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 204
+- [Z\*NET 91-15](https://archive.org/details/z-net-91-15)
+- [The Paragon Report, May 1991](https://archive.org/details/paragon-report-1991-05)

@@ -5,7 +5,7 @@ also_known_as: ["Scitex HandShake LW"]
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: ["Scitex workstations"]
+platforms: ["Scitex workstations", "Classic Mac OS"]
 developers: ["Scitex"]
 first_released: "1986"
 date_basis: "sourced"
@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["samples", "original software"]
 ---
@@ -34,6 +34,13 @@ No versions were found.
 
 ## What opens it
 
+| Program | What it does |
+|---|---|
+| Handshake/LW (closed, old) | a plug-in for Photoshop by Total Integration; reads and writes |
+| LineWorker (closed, old) | a plug-in for Photoshop 2.0.1 or later by IN Software; reads and writes |
+| Colorize (closed, old) | a picture editor for the Macintosh by DS Design; reads and writes |
+| IMPosing Color System (closed, old) | puts pages together on the Macintosh; reads |
+
 No open reader was found.
 
 ## Documentation
@@ -46,7 +53,7 @@ None found yet.
 
 ## Original software
 
-None found yet.
+The Scitex systems themselves. The programs for the Macintosh in the table above are from 1994. No copy of any of them was found.
 
 ## Related formats
 
@@ -84,3 +91,4 @@ None recorded yet.
 
 - Date, the year HandShake came into use: <https://web.archive.org/web/20140711150035/http://oreilly.com/www/centers/gff/formats/scitex/>
 - <https://web.archive.org/web/20140711150035/http://oreilly.com/www/centers/gff/formats/scitex/>
+- The programs for the Macintosh: [Macintosh Product Registry](https://archive.org/details/macintosh-product-registry-v-7-n-4), volume 7, number 4, 1994

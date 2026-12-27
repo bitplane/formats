@@ -43,6 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [FME's page on the format](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/kf85/kf85.htm) and [on its shapes](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/kf85/Feature_Representation.htm)
+- KF85 Reference Manual: named by [FME](https://docs.safe.com/fme/2018.0/html/FME_Desktop_Documentation/FME_ReadersWriters/kf85/kf85.htm) as the full description, not found
 
 ## Samples
 
@@ -50,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+KF85 was also the name of the program that the format was made for. FME's page speaks of the "KF85 product" and of a KF85 Reference Manual. Neither the program nor its maker was found.
 
 ## Related formats
 

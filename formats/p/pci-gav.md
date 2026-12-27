@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Generic ASCII Vector (GAV)
@@ -52,7 +52,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [CATALYST Professional](https://catalyst.earth/about/), the program of today, by PCI Geomatics: closed; the page has a form to ask for a free trial
+- Geomatica, the program before it. It came out in 2000 and joined EASI/PACE, OrthoEngine, SPANS, PAMAP and ACE, [says Earth Observation Magazine](https://www.eomonline.com/Common/Archives/Sep00/paul.htm). No copy was found
 
 ## Related formats
 
@@ -93,3 +94,5 @@ A `DATA` line says what a column is and where it stands: `TYPE(X) POSITION(1)` m
 - [CATALYST, Generic ASCII Vector](https://catalyst.earth/catalyst-system-files/professional-help/references/gdb_r/gdb3N182.html)
 - [CATALYST, GAV introduction](https://catalyst.earth/catalyst-system-files/professional-help/references/gdb_r/gdb4N183.html)
 - [CATALYST, GAV schema file](https://catalyst.earth/catalyst-system-files/professional-help/references/gdb_r/gdb4N184.html)
+- [CATALYST, about](https://catalyst.earth/about/)
+- [Earth Observation Magazine, September 2000](https://www.eomonline.com/Common/Archives/Sep00/paul.htm)

@@ -5,7 +5,7 @@ also_known_as: ["ABF", "Adobe screen font"]
 kinds: ["game graphics, sprite or bitmap font", "raster"]
 extensions: ["abf"]
 mime_types: []
-platforms: ["any"]
+platforms: ["Atari ST", "Amiga"]
 developers: ["Adobe"]
 first_released: "<=1989"
 date_basis: "sourced limit: the description names an earlier version of 16 January 1989"
@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["date", "samples", "original software"]
 ---
@@ -34,11 +34,18 @@ None recorded.
 
 ## What opens it
 
-None known.
+| Program | What it does |
+|---|---|
+| PageStream 2 (Atari ST) | shows text with these files instead of the outlines |
+| BitMaker (Atari ST) | wrote them for PageStream, from Type 1 fonts |
+| FontConv 1.2 (Amiga) | wrote them from Macintosh screen fonts |
 
 ## Documentation
 
 - [Adobe Technical Note 5006: Adobe Binary Screen Font Files Specification](https://adobe-type-tools.github.io/font-tech-notes/pdfs/5006.ABF_Spec.pdf), 31 March 1992, by the maker
+- [PageStream 2 user manual](https://archive.org/details/atari-page-stream-2-user-manual-1st-ed-june-1991), June 1991: what ABF files are for, in the chapter on fonts
+- [ST Report 8.20](https://archive.org/details/st-report-820), 15 May 1992: announcement of BitMaker
+- [AC's Guide to the Commodore Amiga, summer 1992](https://archive.org/details/ACs_Guide_To_The_Commodore_Amiga_Summer_92_1992_PiM_Publications_US): the entry on FontConv in the list of free programs
 
 ## Samples
 
@@ -46,7 +53,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- PageStream 2 by Soft-Logik, 1991, for the Atari ST: only its manual was found, see above
+- BitMaker 1.1 by MegaType Software, 1992, for the Atari ST: only its announcement was found
+- FontConv 1.2 by Gary Knight, for the Amiga: on disc 528 of the Fred Fish library of free programs
 
 ## Related formats
 
@@ -83,9 +92,12 @@ The widths for the printer that a BDF file has are left out.
 
 - The description contradicts itself about the offsets at 144 to 155. A table has two of them, a drawing has three. This page follows the drawing, in which the sizes add up to its own offsets.
 - It counts the place of a letter "from the beginning of the second section", which would be the list of letters. Its text says that places count from the start of the picture.
-- This page rests on the maker's description alone. No program that reads the format was found.
+- This page rests on the maker's description alone. It was not compared with a program or a file.
 
 ## Sources
 
 - [Adobe Technical Note 5006](https://adobe-type-tools.github.io/font-tech-notes/pdfs/5006.ABF_Spec.pdf)
 - Date: <https://adobe-type-tools.github.io/font-tech-notes/pdfs/5006.ABF_Spec.pdf>
+- [PageStream 2 user manual](https://archive.org/details/atari-page-stream-2-user-manual-1st-ed-june-1991)
+- [ST Report 8.20](https://archive.org/details/st-report-820)
+- [AC's Guide to the Commodore Amiga](https://archive.org/details/ACs_Guide_To_The_Commodore_Amiga_Summer_92_1992_PiM_Publications_US)

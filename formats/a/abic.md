@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "original software", "software that opens it", "MIME type"]
+needs: ["date", "samples", "software that opens it", "MIME type"]
 ---
 
 # ABIC
@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+There is no original program: ABIC is a way of packing, made first for a chip.
 
 ## Related formats
 

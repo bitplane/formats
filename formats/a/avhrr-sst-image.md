@@ -7,8 +7,8 @@ extensions: ["sst"]
 mime_types: []
 platforms: []
 developers: []
-first_released: "~1981"
-date_basis: "unsourced estimate"
+first_released: ""
+date_basis: "no source"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -22,11 +22,13 @@ needs: ["date", "versions", "specification", "samples", "original software", "re
 
 # AVHRR SST image
 
-A picture made from AVHRR, an instrument on weather satellites. By its extension it shows the temperature of the sea's surface (sea surface temperature). Which program made it was not found.
+A picture made from AVHRR, an instrument on weather satellites. By its extension it shows the temperature of the sea's surface (sea surface temperature). It is probably a file of NOAA's CoastWatch programme.
 
 ## How to recognise it
 
 The file starts `D5 C8 00 01 00 03 00 01` and eight zero bytes, in the 30 files TrID used. The extension is `.sst`.
+
+Read as 16-bit numbers with the high byte first, these are the first eight words of the [CoastWatch IMGMAP](../c/coastwatch-imgmap.md) header: the letters N and H in the EBCDIC code (`D5 C8`, the satellite NOAA-12), 1 for an afternoon satellite, 3 for the kind of data (HRPT), 1 for the Mercator projection, and four corners that are empty. This is a conclusion from that format's description; no file was compared.
 
 ## Versions and variants
 
@@ -42,7 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found yet.
+None under this name. See [CoastWatch IMGMAP](../c/coastwatch-imgmap.md) for the header that fits.
 
 ## Samples
 
@@ -50,10 +52,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+See [CoastWatch IMGMAP](../c/coastwatch-imgmap.md). NOAA used a similar format called SSTMAP before it, and the ending `.sst` may come from that; this is a guess.
 
 ## Related formats
 
+- [CoastWatch IMGMAP](../c/coastwatch-imgmap.md): probably the same format, or the one that followed it
 - [AVHRR NOAA Level 1b](../a/avhrr-noaa-level-1b.md): the instrument's raw data
 
 ## Technical specification
@@ -70,3 +73,5 @@ Not written yet.
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 23
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/AvhrrImage`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/AvhrrImage)
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `AVHRR satellite bitmap`
+- [CWF](https://cwcaribbean.aoml.noaa.gov/cwf.html): the header words
+- [USGS Open-File Report 96-19](https://pubs.usgs.gov/of/1996/0019/report.pdf): SSTMAP

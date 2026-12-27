@@ -7,17 +7,17 @@ extensions: ["xh", "cu"]
 mime_types: []
 platforms: ["Xerox Alto"]
 developers: ["Xerox PARC"]
-first_released: "<=1980"
-date_basis: "sourced limit: the date of a report that describes it"
+first_released: "<=1977"
+date_basis: "sourced limit: a report of March 1977 describes it"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Xerox XGP font (XH and CU)
@@ -36,7 +36,8 @@ None recorded.
 
 | Program | What it does |
 |---|---|
-| XPRINT; PrePress (Xerox Alto) | the programs that used them |
+| PrePress (Xerox Alto) | reads and writes `.CU` |
+| XPRINT | printed text with `.XH` |
 
 No other reader was found.
 
@@ -45,14 +46,20 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Xerox: Font Representations and Formats](http://www.bitsavers.org/pdf/xerox/alto/printing/AltoFontFormats_Oct1980.pdf), report of 1 October 1980 by Bob Sproull, Dan Swinehart and Lyle Ramshaw, sections 6.3 and 7.6
+- [Font Representations and Formats, March 1977](https://archive.org/details/bitsavers_xeroxaltoptationsandFormatsMar77_1762159), 5 March 1977: an earlier form of the same report, by Bob Sproull. It says that the `.XH` files had already been put away into the archive
+- [PrePress manual](https://xeroxalto.computerhistory.org/_cd8_/altodocs/.prepress.press!2.pdf), September 1980: `MakeCU` and `ReadCU`, section 16
 
 ## Samples
 
-None recorded yet.
+None found. The [Xerox Alto file archive](https://xeroxalto.computerhistory.org/xerox_alto_file_system_archive.html) has no files with these endings.
 
 ## Original software
 
-None recorded yet.
+- [PrePress](https://xeroxalto.computerhistory.org/_cd8_/alto/.index.html) (`prepress.run`, 20 January 1982) reads and writes `.CU`. The archive has [its source](https://xeroxalto.computerhistory.org/Indigo/AltoSource/PREPRESSSOURCES.DM!2_/.index.html) too
+
+XPRINT was not found. All of it is in the [Xerox Alto file archive](https://xeroxalto.computerhistory.org/xerox_alto_file_system_archive.html) of the Computer History Museum, which shows files from the servers of Xerox PARC with PARC's permission.
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -85,3 +92,6 @@ None recorded yet.
 ## Sources
 
 - [Xerox: Font Representations and Formats](http://www.bitsavers.org/pdf/xerox/alto/printing/AltoFontFormats_Oct1980.pdf)
+- [Font Representations and Formats, March 1977](https://archive.org/details/bitsavers_xeroxaltoptationsandFormatsMar77_1762159)
+- [PrePress manual](https://xeroxalto.computerhistory.org/_cd8_/altodocs/.prepress.press!2.pdf)
+- [Xerox Alto file archive](https://xeroxalto.computerhistory.org/xerox_alto_file_system_archive.html)

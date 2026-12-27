@@ -5,24 +5,24 @@ also_known_as: ["Speedo", "SPD", "Speedo outline font"]
 kinds: ["vector", "game graphics, sprite or bitmap font"]
 extensions: ["spd"]
 mime_types: []
-platforms: ["Unix"]
+platforms: ["DOS", "Windows", "Atari ST", "Unix"]
 developers: ["Bitstream"]
-first_released: "<=1991"
-date_basis: "sourced limit: the maker's copyright line in the source code says 1989\u20131991"
+first_released: "1990"
+date_basis: "sourced"
 registry_ids:
-  just_solve: ""
-  pronom: []
+  just_solve: "Speedo"
+  pronom: ["fmt/1569"]
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "open tool"
 status: researched
-needs: ["samples", "original software", "specification"]
+needs: ["specification"]
 ---
 
 # Bitstream Speedo font (SPD)
 
-A scalable font by Bitstream. The letters are outlines of lines and Bézier curves. Each letter also has rules that keep its stems and heights even when it is drawn small. Bitstream gave its program for drawing these fonts to the X Window System, together with the font Charter.
+A scalable font by Bitstream. The letters are outlines of lines and Bézier curves. Each letter also has rules that keep its stems and heights even when it is drawn small. They were made for DOS and Windows programs such as Bitstream's own FaceLift, and Atari's SpeedoGDOS used them too. Bitstream gave its program for drawing these fonts to the X Window System, together with the font Charter.
 
 ## How to recognise it
 
@@ -34,19 +34,30 @@ None recorded.
 
 ## What opens it
 
-None known. The X servers of the 1990s could draw these fonts, but the code [was removed from libXfont in January 2009](https://github.com/qtmlabs/libXfont/commit/85b66b8a7f3095f10437c8ecb3dcbfe68c9cfced).
+| Program | What it does |
+|---|---|
+| Bitstream FaceLift (Windows; WordPerfect for DOS) | draws and prints with the fonts |
+| SpeedoGDOS (Atari ST) | the same, for Atari's computers |
+| [libXfont before 2009](https://github.com/qtmlabs/libXfont/tree/b6f793d7d5c7f7c55911e6524dede41b92dcbc22/src/Speedo) (open source) | let X servers draw the fonts, with Bitstream's own code. The code [was removed in January 2009](https://github.com/qtmlabs/libXfont/commit/85b66b8a7f3095f10437c8ecb3dcbfe68c9cfced) |
 
 ## Documentation
 
 - Bitstream's own code in libXfont: [`speedo.h`](https://github.com/qtmlabs/libXfont/blob/b6f793d7d5c7f7c55911e6524dede41b92dcbc22/src/Speedo/speedo.h) and [`spdo_prv.h`](https://github.com/qtmlabs/libXfont/blob/b6f793d7d5c7f7c55911e6524dede41b92dcbc22/src/Speedo/spdo_prv.h) with the header, [`do_char.c`](https://github.com/qtmlabs/libXfont/blob/b6f793d7d5c7f7c55911e6524dede41b92dcbc22/src/Speedo/do_char.c) with the letters, [`do_trns.c`](https://github.com/qtmlabs/libXfont/blob/b6f793d7d5c7f7c55911e6524dede41b92dcbc22/src/Speedo/do_trns.c) with the outlines, [`set_trns.c`](https://github.com/qtmlabs/libXfont/blob/b6f793d7d5c7f7c55911e6524dede41b92dcbc22/src/Speedo/set_trns.c) with the scaling rules
+- [PRONOM fmt/1569](https://www.nationalarchives.gov.uk/PRONOM/fmt/1569): the National Archives' entry. It looks for Bitstream's copyright line between bytes 100 and 300
+- [PC Magazine, 27 October 1992](https://archive.org/details/PC-Mag-1992-10-27): an article on type formats. It says that Bitstream did not publish the format, and that it came out in 1990
 
 ## Samples
 
-None recorded yet.
+- [Typefaces for FaceLift 1.5 for WordPerfect](https://archive.org/details/bitstream-facelift-1.5-for-word-perfect-1991-typefaces), Bitstream, 1991: the packed copies of the discs hold `.SPD` files such as `BX000013.SPD`
+- [The Speedo fonts of the X Window System](https://github.com/freedesktop-unofficial-mirror/xorg__font__bitstream-speedo): eight `.spd` files
 
 ## Original software
 
-None recorded yet.
+- [Bitstream FaceLift 1.0 for Windows](https://archive.org/details/BitstreamFaceLiftForWindows1990), 1990, four discs
+- [Bitstream FaceLift for DOS and Windows](https://archive.org/details/bitstream-facelift-1993_202609), 1992 or 1993, three discs. The item is dated 1992 and its files are named 1993
+- [SpeedoGDOS](https://www.atarimania.com/utility-atari-st-speedogdos_34198.html), Atari, 1992, with its instructions
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -154,3 +165,5 @@ The first point is measured from 0, 0.
 ## Sources
 
 - libXfont: [`speedo.h`](https://github.com/qtmlabs/libXfont/blob/b6f793d7d5c7f7c55911e6524dede41b92dcbc22/src/Speedo/speedo.h), [`spdo_prv.h`](https://github.com/qtmlabs/libXfont/blob/b6f793d7d5c7f7c55911e6524dede41b92dcbc22/src/Speedo/spdo_prv.h), [`set_spcs.c`](https://github.com/qtmlabs/libXfont/blob/b6f793d7d5c7f7c55911e6524dede41b92dcbc22/src/Speedo/set_spcs.c), [`do_char.c`](https://github.com/qtmlabs/libXfont/blob/b6f793d7d5c7f7c55911e6524dede41b92dcbc22/src/Speedo/do_char.c), [`do_trns.c`](https://github.com/qtmlabs/libXfont/blob/b6f793d7d5c7f7c55911e6524dede41b92dcbc22/src/Speedo/do_trns.c), [`set_trns.c`](https://github.com/qtmlabs/libXfont/blob/b6f793d7d5c7f7c55911e6524dede41b92dcbc22/src/Speedo/set_trns.c), [`spfile.c`](https://github.com/qtmlabs/libXfont/blob/b6f793d7d5c7f7c55911e6524dede41b92dcbc22/src/Speedo/spfile.c)
+- Date: [PC Magazine, 27 October 1992](https://archive.org/details/PC-Mag-1992-10-27)
+- [PRONOM fmt/1569](https://www.nationalarchives.gov.uk/PRONOM/fmt/1569)

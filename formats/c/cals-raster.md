@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["cals"]
 opened_by: "library"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # CALS raster
@@ -63,7 +63,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+There is no original program: this is a standard for exchanging scanned drawings and pages.
 
 ## Related formats
 
@@ -111,7 +111,7 @@ Refer to [JEDMICS C4](../j/jedmics-c4.md).
 
 ## Open questions and notes
 
-- The links to the military standards (MIL-PRF-28002C, MIL-STD-1840C) no longer open or refuse automated readers.
+- The links to the military standards (MIL-PRF-28002C, MIL-STD-1840C) no longer open or refuse automated readers. EverySpec has [a page on MIL-PRF-28002C](https://everyspec.com/MIL-PRF/MIL-PRF-010000-29999/MIL-PRF-28002C_4830/) of 30 September 1997; its link to the PDF gave an error to our reader.
 
 ## Sources
 

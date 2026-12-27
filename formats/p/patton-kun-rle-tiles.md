@@ -6,23 +6,23 @@ kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: []
 mime_types: []
 platforms: ["Famicom Disk System"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Soft Pro International"]
+first_released: "<=1988"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["samples", "documentation", "date"]
 ---
 
 # Bakutoushi Patton-kun packed tiles
 
-A packing for tiles and program code in one game for the Famicom Disk System, Bakutoushi Patton-kun. Unlike most simple packings it can repeat groups of several bytes.
+A packing for tiles and program code in one game for the Famicom Disk System, Bakutoushi Patton-kun. Soft Pro International made and published it in 1988. Unlike most simple packings it can repeat groups of several bytes.
 
 ## How to recognise it
 
@@ -34,7 +34,7 @@ None recorded yet.
 
 ## What opens it
 
-The NESdev Wiki links to a forum thread with unpackers in C and Python; the thread wasn't read, because its site refuses automated readers.
+The game itself unpacks the data. The NESdev Wiki links to a forum thread with unpackers in C and Python; the thread wasn't read, because its site refuses automated readers.
 
 ## Documentation
 
@@ -42,11 +42,11 @@ The NESdev Wiki links to a forum thread with unpackers in C and Python; the thre
 
 ## Samples
 
-None recorded yet.
+The packed data is inside the game.
 
 ## Original software
 
-None recorded yet.
+- `Bakutoushi Patton-kun (JP).fds` in a [collection of Famicom Disk System games](https://archive.org/details/nintendo-famicom-disk-system-champion-collection) at the Internet Archive. It was not opened for this page.
 
 ## Related formats
 
@@ -72,5 +72,6 @@ The table comes from the wiki alone. One search found no other description.
 
 ## Sources
 
-- Date: no source
+- Date: <https://en.wikipedia.org/wiki/List_of_Famicom_Disk_System_games>, also for the maker
 - [NESdev Wiki: Tile compression](https://www.nesdev.org/wiki/Tile_compression)
+- [Collection of Famicom Disk System games](https://archive.org/details/nintendo-famicom-disk-system-champion-collection): list of files

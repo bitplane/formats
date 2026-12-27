@@ -7,8 +7,8 @@ extensions: ["pic"]
 mime_types: []
 platforms: []
 developers: []
-first_released: "~2008"
-date_basis: "unsourced estimate"
+first_released: ""
+date_basis: "no source"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -22,7 +22,7 @@ needs: ["date", "specification", "original software", "reverse engineering"]
 
 # GLPaint PIC
 
-A picture format known from sample files with the extension `.pic`. The program that it is named after, GLPaint, was not found.
+A picture format known from sample files with the extension `.pic`. It is probably the picture format of GLPaint, a paint program by John Bridges from 1995. GLPaint came with the animation program GLPro, and by 1998 it had true colour, for which the older [Pictor PIC](../p/pcpaint-pic.md) format was extended ([Wikipedia](https://en.wikipedia.org/wiki/PCPaint)). That the sample files come from this program is a conclusion from the name.
 
 ## How to recognise it
 
@@ -52,11 +52,12 @@ None found yet.
 
 ## Original software
 
-[Graphic Workshop Professional](http://www.mindworkshop.com/gwspro.html) can only be used as a viewer.
+No copy of GLPaint or GLPro was found. [Graphic Workshop Professional](http://www.mindworkshop.com/gwspro.html) can only be used as a viewer.
 
 ## Related formats
 
-None recorded yet.
+- [PCPaint and Pictor PIC](../p/pcpaint-pic.md): the format of the older programs by the same author
+- [GRASP GL](../g/grasp-gl.md): animations of the program that GLPro followed
 
 ## Technical specification
 
@@ -71,3 +72,4 @@ The PNGCrushCS project has this format on its to-do list, as issue 819.
 - Date: no source
 - [dexvert: `src/format/image/glPaintPIC.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/glPaintPIC.js)
 - <http://www.mindworkshop.com/gwspro.html>
+- [Wikipedia: PCPaint](https://en.wikipedia.org/wiki/PCPaint): GLPaint and GLPro

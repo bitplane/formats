@@ -55,7 +55,7 @@ None found yet.
 ## Related formats
 
 - [SGI (image file format)](../s/sgi-image-file-format.md): may be the same
-- [IRIS CMYK Front End Processor CT](../i/iris-cmyk-front-end-processor-ct.md): from Iris printers
+- [IRIS CMYK Front End Processor CT](../i/iris-cmyk-front-end-processor-ct.md): from Iris printers. XnView has a line of its own for it
 
 ## Technical specification
 

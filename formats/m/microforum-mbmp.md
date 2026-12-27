@@ -7,7 +7,7 @@ extensions: ["mbm", "csf"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Microforum International"]
-first_released: "~1995"
+first_released: "<=1995"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["versions", "samples", "documentation", "specification", "reverse engineering", "original software"]
+needs: ["versions", "documentation", "specification", "reverse engineering", "date"]
 ---
 
 # Microforum MBMP
@@ -34,7 +34,7 @@ No versions were found.
 
 ## What opens it
 
-No open reader was found.
+Only the games themselves are known to read it.
 
 ## Documentation
 
@@ -42,11 +42,15 @@ None found.
 
 ## Samples
 
-None found yet.
+- Inside the disc image of [Dagger's Rage](https://archive.org/details/daggers-rage): the list of its files has 62 `.MBM` files, such as `DAGGER/ABURNER.MBM` with 48,538 bytes, from 1995 (not opened)
+- Inside that of [Expect No Mercy](https://archive.org/details/expect-no-mercy): 15 `.CSF` files in the folder `DUDES`, such as `BLACK.CSF` with 1,448,130 bytes (not opened)
 
 ## Original software
 
-None found yet.
+- [Dagger's Rage](https://archive.org/details/daggers-rage), Microforum International, 1995, for Windows 3.1, disc image, with its [manual](https://archive.org/details/daggers-rage-manual) and a [demo](https://archive.org/details/DAGGER)
+- [Expect No Mercy](https://archive.org/details/expect-no-mercy), Microforum, 1995, for Windows 3.x, disc image, with its [manual](https://archive.org/details/expect-no-mercy-manual) and a [demo](https://archive.org/details/NOMERCY_201407)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -64,3 +68,4 @@ None recorded yet.
 
 - Date, the year of Expect No Mercy: <https://en.wikipedia.org/wiki/Expect_No_Mercy_(video_game)>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Microforum MBMP Multi-Bitmap)
+- [Dagger's Rage](https://archive.org/details/daggers-rage) and [Expect No Mercy](https://archive.org/details/expect-no-mercy) at the Internet Archive: maker, year, system and lists of files

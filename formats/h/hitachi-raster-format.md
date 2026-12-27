@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["hrf"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Hitachi Software Engineering"]
 first_released: "~1990"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -22,7 +22,7 @@ needs: ["date", "versions", "specification", "samples", "original software", "re
 
 # Hitachi Raster Format
 
-A picture format with the name of the Japanese maker Hitachi. It was probably used in drawing offices, because files begin with `CADC/KR RST`.
+A picture format with the name of the Japanese maker Hitachi. It holds black-and-white scans for CADCore, a program that turns scanned drawings into CAD drawings. The user's manual of Image Alchemy names Hitachi Software Engineering Co., Ltd. as the maker of the format, and a second firm, Information and Graphics Systems, Inc. (IGS), as a user.
 
 ## How to recognise it
 
@@ -32,7 +32,7 @@ Names other tools give it: `Hitachi Raster Format bitmap`.
 
 ## Versions and variants
 
-None were found.
+A file can hold more than one page. A pixel has one bit.
 
 ## What opens it
 
@@ -40,12 +40,12 @@ No open reader was found.
 
 | Program | What it does |
 |---|---|
-| Image Alchemy (DOS) | reads, according to dexvert, which could not test it |
+| Image Alchemy (DOS) | reads and writes it, also files with several pages, says its manual. dexvert's author could not test it |
 | dexvert | identifies only |
 
 ## Documentation
 
-None found yet.
+- [Image Alchemy user's manual, version 1.11](https://archive.org/details/manualzilla-id-5894277), Handmade Software, 1998, page 148: a short entry, without the layout
 
 ## Samples
 
@@ -53,11 +53,11 @@ dexvert's author found no working files.
 
 ## Original software
 
-None found yet.
+- CADCore, a family of programs for scanned drawings. No copy was found. Hitachi America released version 3.0 for the PC in 1991, says [Computer Graphics World, February 1991](https://archive.org/details/computer-graphics-world-february-1991)
 
 ## Related formats
 
-None recorded yet.
+- [ARF (XnView)](../a/arf-xnview.md): another manual gives "Arf" as the format of CADCore. It is not known whether that is the same ARF
 
 ## Technical specification
 
@@ -73,3 +73,4 @@ None recorded yet.
 - [dexvert: `src/format/image/hitachiRaster.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/hitachiRaster.js)
 - <https://archive.org/details/alchemy.1.10.tar>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Hitachi Raster Format bitmap)
+- [Image Alchemy user's manual, version 1.11](https://archive.org/details/manualzilla-id-5894277), Handmade Software, 1998

@@ -65,10 +65,11 @@ The only source is PNGCrushCS, which worked it out from XnView's behaviour. The 
 
 ## Open questions and notes
 
-None recorded yet.
+- The [Océ Scan user manual](https://archive.org/details/manualzilla-id-5707682), 2006, lists a format "Arf" and calls it "CADCore format (Hitachi Inc.)". It does not say how the files begin, so it is not known whether that is this format. CADCore also used the [Hitachi Raster Format](../h/hitachi-raster-format.md).
 
 ## Sources
 
 - Date: no source
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Arf`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Arf)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 21
+- [Océ Scan user manual](https://archive.org/details/manualzilla-id-5707682), 2006, page 127

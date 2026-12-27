@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # CCSDS 122 image compression
@@ -37,11 +37,15 @@ Not found.
 
 ## What opens it
 
-No open reader was found.
+| Program | What it does |
+|---|---|
+| [LeoDOS](https://github.com/leodos-project/LeoDOS) (Rust, Apache licence) | packs and unpacks 122.0-B-2, only without loss, and only sizes that can be divided by 8 |
 
 ## Documentation
 
 - [Wikipedia: CCSDS 122.0-B-1](https://en.wikipedia.org/wiki/CCSDS_122.0-B-1)
+- [LeoDOS, module `ccsds122`](https://leodos-project.github.io/LeoDOS/rustdoc/leodos_protocols/application/compression/ccsds122/index.html): what the reader supports
+- [The New CCSDS Image Compression Recommendation](https://archive.org/details/nasa_techdoc_20050156924), 2005: paper from NASA's report server; not opened
 
 ### More links
 
@@ -53,7 +57,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+There is no single original program: this is a standard for the electronics on board of spacecraft.
+
+- [Implementation in C by the University of Nebraska–Lincoln](https://hyperspectral.unl.edu/) (not checked: the site did not answer). A search engine lists it as a program for 122.0-B-1 with its source
 
 ## Related formats
 
@@ -72,3 +78,4 @@ From Wikipedia. The picture goes through wavelets, a way to split it into coarse
 
 - Date: <https://en.wikipedia.org/wiki/CCSDS_122.0-B-1>
 - [Wikipedia: CCSDS 122.0-B-1](https://en.wikipedia.org/wiki/CCSDS_122.0-B-1)
+- [LeoDOS, module `ccsds122`](https://leodos-project.github.io/LeoDOS/rustdoc/leodos_protocols/application/compression/ccsds122/index.html)

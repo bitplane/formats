@@ -6,7 +6,7 @@ kinds: ["vector", "icon or cursor"]
 extensions: ["svgb"]
 mime_types: []
 platforms: ["Symbian"]
-developers: []
+developers: ["Nokia"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -22,7 +22,7 @@ needs: ["date", "samples"]
 
 # SVGB
 
-A binary form of [SVG](../s/scalable-vector-graphics.md) for Symbian phones. The phones used it for icons, because it is smaller and faster to read than the text form. "SVGB" is also short for SVG Basic, a smaller set of SVG for simple devices, which is something else.
+A binary form of [SVG](../s/scalable-vector-graphics.md) for Symbian phones. Nokia made the programs that write and read it. The phones used it for icons, because it is smaller and faster to read than the text form. "SVGB" is also short for SVG Basic, a smaller set of SVG for simple devices, which is something else.
 
 ## How to recognise it
 
@@ -43,6 +43,7 @@ NVG-Decoder's page connects the first two with S60 version 3, `CE` with its Feat
 
 | Program | What it does |
 |---|---|
+| [SVG Engine](https://github.com/SymbianSource/oss.FCL.sf.mw.svgt/blob/a6e9f61716263f102bd673b7b9161c4519b95dae/svgtopt/SVG/SVGEngine/src/Svgdecoder.cpp) (Nokia, open source, for the phone itself) | reads all four kinds |
 | [svgb2svg](https://sourceforge.net/projects/svgb2svg/) (open source, by Ilya Averyanov and Anton Mihailov) | converts to SVG; built on a decoder by Slava Monich |
 | [NvgConvSymbian](https://github.com/zaiood999/NvgConvSymbian) (for Symbian phones) | converts SVGB and NVG to SVG, also from MIF and ZIP files |
 | [NVG-Decoder](https://github.com/WunderWungiel/NVG-Decoder) (JavaScript, by Wunder Wungiel) | converts SVGB and NVG to SVG in the browser |
@@ -52,6 +53,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [NVG-Decoder: nvg2svg.js](https://github.com/WunderWungiel/NVG-Decoder/blob/88202132662d8a37c72acfef0227228fc1dee74a/web/nvg2svg.js): the comment at the top describes the whole layout. It was worked out from the encoder in the Symbian^3 developer kit and from an older converter.
+- [Nokia's reader, `Svgdecoder.cpp`](https://github.com/SymbianSource/oss.FCL.sf.mw.svgt/blob/a6e9f61716263f102bd673b7b9161c4519b95dae/svgtopt/SVG/SVGEngine/src/Svgdecoder.cpp), under the Eclipse Public License
 
 ## Samples
 
@@ -59,7 +61,9 @@ None found yet.
 
 ## Original software
 
-None found yet.
+`svgtbinencode` from Nokia's developer kits changes SVG to SVGB, say the [release notes of mifconv](https://github.com/SymbianSource/oss.FCL.sf.mw.platformtools/blob/68e210607f481f1ec30ab607dd5c6176a4e6f913/gfxconversion/mifconv/group/ReleaseNotes_Mifconv.txt), the program that puts the files into [MIF](../s/symbian-mif-icons.md) files. No copy of it was found by itself. The [S60 3rd Edition SDK](https://archive.org/details/S603rdSDKV1.0), Nokia, 2006, is one of the kits; whether it has the program is not known here.
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -97,3 +101,4 @@ The page of NvgConvSymbian thanks Wunder Wungiel for the decoder it is based on,
 - <https://github.com/WunderWungiel/NVG-Decoder/blob/88202132662d8a37c72acfef0227228fc1dee74a/web/nvg2svg.js>
 - [svgb_decoder.cpp](https://github.com/huellif/svgb2svg/blob/97e1895b410292677876a2c56608a1306a85fd15/svgb_decoder.cpp), a copy of svgb2svg's source; it has the same four signatures and codes
 - Date: no source
+- [`Svgdecoder.cpp`](https://github.com/SymbianSource/oss.FCL.sf.mw.svgt/blob/a6e9f61716263f102bd673b7b9161c4519b95dae/svgtopt/SVG/SVGEngine/src/Svgdecoder.cpp) and [mifconv: release notes](https://github.com/SymbianSource/oss.FCL.sf.mw.platformtools/blob/68e210607f481f1ec30ab607dd5c6176a4e6f913/gfxconversion/mifconv/group/ReleaseNotes_Mifconv.txt)

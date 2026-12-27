@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: []
+platforms: ["printers"]
 developers: ["Mitsubishi"]
-first_released: "~1992"
-date_basis: "unsourced estimate"
+first_released: "<=1989"
+date_basis: "sourced limit: the printer was on sale in 1989"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Mitsubishi S340-10 printer raster
 
-Pictures on their way to a Mitsubishi S340-10, a colour printer that works with heat and dye. The file is the list of commands that the printer gets.
+Pictures on their way to a Mitsubishi S340-10, a colour printer that works with heat and dye. It was on sale in 1989 for 13,995 dollars, and printed a page with 150 dots per inch in less than two minutes. The file is the list of commands that the printer gets.
 
 ## How to recognise it
 
@@ -95,7 +95,7 @@ The largest A4 picture is 1184×1452 pixels.
 
 ## Sources
 
-- Date: no source
+- Date and the facts about the printer: [MacWorld, November 1989](https://archive.org/details/MacWorld_8911_November_1989)
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - [Netpbm: `mitsu.h`](https://sourceforge.net/p/netpbm/code/HEAD/tree/trunk/converter/ppm/mitsu.h)
 - [Manual of `ppmtomitsu`](https://netpbm.sourceforge.net/doc/ppmtomitsu.html)

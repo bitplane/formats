@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "specification", "documentation", "original software"]
+needs: ["date", "samples", "specification", "documentation"]
 ---
 
 # Motic Images Plus capture (SFC)
@@ -26,7 +26,7 @@ Pictures from Motic's microscope cameras, as the maker's program saves them. The
 
 ## How to recognise it
 
-No signature is known.
+The file begins with the five letters `JUN-G`. Two zero bytes and the word `Copyright` follow at offset 17, and `-20` stands at offset 33. TrID found this in 44 files.
 
 ## Versions and variants
 
@@ -34,12 +34,17 @@ None recorded.
 
 ## What opens it
 
-A blog article has a few lines of Matlab code that show such a file. No finished program that reads these files was found.
+The maker's program Motic Images opens its own files again. The maker says that measurements and sound in such a file can still be changed after it was saved.
+
+A blog article has a few lines of Matlab code that show such a file. No other finished program that reads these files was found.
 
 ## Documentation
 
 - [Johann Glaser: Motic Microscope Camera SFC File Format](https://johann-glaser.blogspot.com/2011/04/motic-microscope-camera-sfc-file-format.html): places of the size and of the pixels, from April 2011.
 - One search of public code found no reader.
+- [Motic Images Plus Version 2.0 ML](https://archive.org/details/manualzilla-id-6463499), a short manual in French. Its pictures show folders full of `.sfc` files
+- [Motic's article on its programs](https://moticmicroscopes.com/blogs/news/enhance-your-digital-microscopy-platform-with-motics-professional-image-analysis-tools)
+- [TrID's definition](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/s/sfc-motic.trid.xml): the first bytes
 
 ## Samples
 
@@ -47,7 +52,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Motic Images Plus 2.0](https://archive.org/details/motic-images-plus-2.0) for Windows, a disc of about 2010
+- [Motic Educator](https://archive.org/details/motic-educator) (2004), a teaching disc of Motic China Group with drivers for its cameras. Its list of files has no `.sfc`
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -70,3 +78,6 @@ The article gives no byte order. Its code uses the one of the computer, so on a 
 ## Sources
 
 - [Johann Glaser: Motic Microscope Camera SFC File Format](https://johann-glaser.blogspot.com/2011/04/motic-microscope-camera-sfc-file-format.html)
+- [TrID's definition](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/s/sfc-motic.trid.xml)
+- [Motic's article on its programs](https://moticmicroscopes.com/blogs/news/enhance-your-digital-microscopy-platform-with-motics-professional-image-analysis-tools)
+- [Motic Images Plus Version 2.0 ML](https://archive.org/details/manualzilla-id-6463499)

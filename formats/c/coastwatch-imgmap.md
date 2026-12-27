@@ -5,28 +5,28 @@ also_known_as: ["CWF", "image map"]
 kinds: ["raster", "scientific or geospatial"]
 extensions: ["cwf", "cim"]
 mime_types: []
-platforms: []
+platforms: ["DOS", "Windows", "Unix", "VMS"]
 developers: ["National Oceanic and Atmospheric Administration"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1993"
+date_basis: "sourced limit: the year of DECCON, a program that reads it"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["samples", "original software", "date"]
 ---
 
 # CoastWatch IMGMAP (CWF)
 
-Satellite pictures of coastal waters from NOAA's CoastWatch programme: sea surface temperature, visible light, clouds and viewing angles from the AVHRR instrument. Coastlines, grids and other drawings are kept in the same file as four extra bits for every pixel.
+Satellite pictures of coastal waters from NOAA's CoastWatch programme: sea surface temperature, visible light, clouds and viewing angles from the AVHRR instrument. Coastlines, grids and other drawings are kept in the same file as four extra bits for every pixel. NOAA gave out its CoastWatch pictures in this format until 2003.
 
 ## How to recognise it
 
-The first two bytes are letters in the EBCDIC code: N (`D5`) and a letter from B on for the satellite. Nothing else serves as a signature.
+The first two bytes are letters in the EBCDIC code: N (`D5`) and a letter from B on for the satellite. Nothing else serves as a signature. TrID's mark for [`.sst` files](../a/avhrr-sst-image.md) fits the first eight words of this header.
 
 ## Versions and variants
 
@@ -37,11 +37,17 @@ The first two bytes are letters in the EBCDIC code: N (`D5`) and a letter from B
 
 ## What opens it
 
-No program that reads these files was found. The CoastWatch utilities still mention the format in their documentation, but their public source no longer has a reader for it.
+| Program | What it does |
+|---|---|
+| Windows Image Manager (WIM) | reads the files; closed, still sold for Windows |
+
+Older programs stand under Original software. The CoastWatch utilities still mention the format in their documentation, but their public source no longer has a reader for it.
 
 ## Documentation
 
 - [CWF](https://cwcaribbean.aoml.noaa.gov/cwf.html): header words, packing and values, by the Caribbean node of CoastWatch.
+- [DECCON, USGS Open-File Report 96-19](https://pubs.usgs.gov/of/1996/0019/report.pdf): PDF. What the program does and how the values are turned into 8 bits; its `HEADER.DOC` and `IMGFILE.DOC` aren't printed in it.
+- [CoastWatch Format Software Library and Utilities, user's guide](https://cwcaribbean.aoml.noaa.gov/software/cwf/doc/cwflib.pdf): PDF, November 1999. How the format relates to IMGMAP, and a C library to read and write it.
 
 ## Samples
 
@@ -49,11 +55,20 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+[CoastWatch Caribbean, software list](https://cwcaribbean.aoml.noaa.gov/software/) names these programs with their years. Only WIM was found for download, as a trial version of today:
+
+- DECCON, 1993, for DOS and Unix: turns the files into GIF, TIFF, Sun raster or plain raster. By Bill Townsley and Rick Stumpf of the US Geological Survey, given out with its C source and a description of the header. [Report with the manual of version 1.4](https://pubs.usgs.gov/of/1996/0019/report.pdf)
+- CoastWatch Image Plotting Software (CWIPS), 1994
+- CCoast, 1995
+- Windows Image Manager (WIM), 1998, by Mati Kahru: [maker's site](https://www.wimsoft.com/) with the current version, and [an older manual](https://archive.org/details/manualzilla-id-5693278)
+- CoastWatch Format Software Library and Utilities, version 2, 1998, by Peter Hollemans: [manual](https://cwcaribbean.aoml.noaa.gov/software/cwf/doc/cwflib.pdf). Version 3 of 2003 has moved on to other formats
+
+NOAA's own program was IDIDAS, which needed a special graphics board. VAX computers and PCs had small Fortran programs that unpacked the picture only.
 
 ## Related formats
 
-None known.
+- [AVHRR SST image](../a/avhrr-sst-image.md): probably the same format, or its forerunner
+- SSTMAP: a similar format that NOAA used before this one; not described
 
 ## Technical specification
 
@@ -103,3 +118,7 @@ Then come the drawings as pairs of bytes: a value and the number of pixels that 
 
 - Date: no source
 - [CWF](https://cwcaribbean.aoml.noaa.gov/cwf.html)
+- [CoastWatch Caribbean, software list](https://cwcaribbean.aoml.noaa.gov/software/)
+- [USGS Open-File Report 96-19](https://pubs.usgs.gov/of/1996/0019/report.pdf)
+- [CoastWatch Format Software Library and Utilities, user's guide](https://cwcaribbean.aoml.noaa.gov/software/cwf/doc/cwflib.pdf)
+- [CoastWatch Utilities, user's guide 3.6.0](https://www.star.nesdis.noaa.gov/socd/coastwatch/cwf/cwutils_ug_3_6_0.pdf): until 2003

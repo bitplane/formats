@@ -7,17 +7,17 @@ extensions: ["csf"]
 mime_types: []
 platforms: ["Windows"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=2004"
+date_basis: "sourced limit: the date of a file on a disc with the game"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "developer", "specification", "samples", "original software", "software that opens it"]
+needs: ["date", "developer", "specification", "samples", "software that opens it"]
 ---
 
 # ICE-land font (CSF)
@@ -34,7 +34,7 @@ None recorded.
 
 ## What opens it
 
-None found.
+Only the game itself is known to read it.
 
 ## Documentation
 
@@ -42,11 +42,15 @@ None found.
 
 ## Samples
 
-The files are part of the game.
+The files are part of the game. No single files were found.
 
 ## Original software
 
-None recorded yet.
+- [Ice Land](https://archive.org/details/ice-land), a German edition by TREND, disc image; its installer `setup-iceland.exe` is from 28 November 2004
+- [Ice Land](https://archive.org/details/ice-land_202404), an edition in several languages by Max Kids, disc image
+- [Ice Land 2](https://archive.org/details/ice-land-2_202502), Play Publishing, 2006, disc image
+
+None of them was opened for this page. The wiki doesn't say who made its ICE-land. That it is this game is a guess from the name.
 
 ## Related formats
 
@@ -62,5 +66,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: the list of files of [Ice Land](https://archive.org/details/ice-land) at the Internet Archive
 - [Reverse Engineering Wiki: ICE-land CSF](https://rewiki.miraheze.org/wiki/ICE-land_CSF)

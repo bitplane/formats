@@ -7,22 +7,22 @@ extensions: ["arr"]
 mime_types: []
 platforms: []
 developers: []
-first_released: "?1995"
-date_basis: "unsourced estimate"
+first_released: "<=2003"
+date_basis: "sourced limit: the manual of GraphicConverter 4 from April 2003 lists it"
 registry_ids:
   just_solve: "Amber ARR Bitmap Image"
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # Amber ARR Bitmap Image
 
-A picture format that is said to use the extension `.arr` and to have something to do with a microscope. The ArchiveTeam wiki found nothing more about it; no other source was found.
+A picture format of a microscope, with up to 256 greys. All that is known comes from GraphicConverter, a program for the Macintosh that reads it. Which microscope it was, and who made it, was not found.
 
 ## How to recognise it
 
@@ -34,7 +34,11 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
+| Program | What it does |
+|---|---|
+| GraphicConverter (macOS, commercial) | reads it, says the maker's [list of formats from 2014](http://web.archive.org/web/20140527214439/http://www.lemkesoft.de/en/products/graphicconverter/key-features/import-and-export-formats/) |
+
+No open reader was found.
 
 ## Documentation
 
@@ -58,9 +62,10 @@ Not written yet.
 
 ## Open questions and notes
 
-- Not in TrID's definitions, XnView's list or any reader's source that was searched. It may not exist under this name.
+- Not in TrID's definitions, XnView's list or any reader's source that was searched.
 
 ## Sources
 
-- Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Amber_ARR_Bitmap_Image), CC0
+- [GraphicConverter, import and export formats, 2014](http://web.archive.org/web/20140527214439/http://www.lemkesoft.de/en/products/graphicconverter/key-features/import-and-export-formats/)
+- [GraphicConverter 4, manual of April 2003](https://archive.org/details/Macintosh_Garden_Manuals_2021_G-I), in a collection of manuals

@@ -5,7 +5,7 @@ also_known_as: ["VQ"]
 kinds: ["raster", "scientific or geospatial"]
 extensions: ["vq"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: []
 first_released: ""
 date_basis: "no source"
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The program that made these files isn't known. What is known of today's reader and the one before it:
+
+- [CATALYST Professional](https://catalyst.earth/about/), by PCI Geomatics: closed; the page has a form to ask for a free trial
+- Geomatica 9, an earlier program of the same maker. No copy was found
 
 ## Related formats
 
@@ -80,9 +83,12 @@ To get a pixel, take its number from the index map and look that number up in th
 ## Open questions and notes
 
 - The source doesn't say what HIBR stands for or who made the format.
-- One web search found no other description.
+- Geomatica 9 had a compression for hyperspectral pictures that was [made together with the Canadian Space Agency](https://geospatialworld.net/news/hyperspectral-innovation-and-csa-data-compression-exclusive-in-new-geomatica-9/). Whether that is this format isn't known.
+- Web searches found no other description.
 
 ## Sources
 
 - Date: no source
 - [HIBR Hyperspectral Image (VQ)](https://catalyst.earth/catalyst-system-files/professional-help/references/gdb_r/gdb3N216.html)
+- [CATALYST, about](https://catalyst.earth/about/)
+- [Geospatial World, Geomatica 9](https://geospatialworld.net/news/hyperspectral-innovation-and-csa-data-compression-exclusive-in-new-geomatica-9/)

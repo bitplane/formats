@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["img"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["Datacopy"]
 first_released: "~1986"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -22,7 +22,7 @@ needs: ["date", "versions", "specification", "samples", "original software", "re
 
 # Datacopy IMG
 
-An image format that XnView's converter names "Datacopy IMG". The name suggests the scanner maker Datacopy, but no document linking the two was found.
+An image format that XnView's converter names "Datacopy IMG". Datacopy Corp. of Mountain View, California, made scanners. Its program WIPS (Word Image Processing System) for the PC worked with "Datacopy image files", so these are probably the files that XnView means. No source gives their ending.
 
 ## How to recognise it
 
@@ -50,11 +50,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- WIPS with the WIPS Editor, Datacopy; for the IBM PC XT and AT. It is described in [Architectural Record, October 1985](https://archive.org/details/usmodernist-AR-1985-10). No copy was found
 
 ## Related formats
 
-None recorded yet.
+- [Microtek Eyestar](../m/microtek-eyestar.md): the program of another scanner, which could change its files to and from WIPS
 
 ## Technical specification
 
@@ -62,9 +62,11 @@ Not written yet.
 
 ## Open questions and notes
 
-Searched the web for a Datacopy image format description, and archive.org titles (only Datacopy patents and unrelated reports came up). Nothing found.
+Searched the web for a Datacopy image format description, and archive.org titles (only Datacopy patents and unrelated reports came up). No description was found.
 
 ## Sources
 
 - Date: no source
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 113
+- [Architectural Record, October 1985](https://archive.org/details/usmodernist-AR-1985-10)
+- [PC Magazine, 13 October 1987](https://archive.org/details/PC-Mag-1987-10-13): EyeStar and WIPS

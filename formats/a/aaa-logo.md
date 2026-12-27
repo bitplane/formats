@@ -7,8 +7,8 @@ extensions: ["bpr"]
 mime_types: []
 platforms: ["Windows"]
 developers: []
-first_released: "?1995"
-date_basis: "unsourced estimate"
+first_released: "~2004"
+date_basis: "estimate: the oldest version of the program that was found, 1.10, is of October 2004"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
+needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # AAA logo
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [AAA Logo 1.10](https://archive.org/details/tucows_361033_AAA_Logo) for Windows, of October 2004. Whether this version already wrote `.bpr` files is not known
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -66,6 +68,6 @@ Not written yet.
 
 ## Sources
 
-- Date: no source
+- Date: [AAA Logo 1.10](https://archive.org/details/tucows_361033_AAA_Logo)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 17
 - <https://www.aaa-logo.com/>

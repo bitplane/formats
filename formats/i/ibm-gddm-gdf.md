@@ -7,7 +7,7 @@ extensions: ["admgdf"]
 mime_types: []
 platforms: ["IBM mainframe"]
 developers: ["IBM"]
-first_released: "<=1988"
+first_released: "<=1986"
 date_basis: "sourced limit: the date of the oldest description"
 registry_ids:
   just_solve: ""
@@ -47,6 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [GDDM Base Programming Reference, volume 2](https://archive.org/details/bitsavers_ibm370GDDMogrammingReferenceVolume2Sep1988_22701269), SC33-0332-1, September 1988, IBM: chapter 9 and appendix D describe every order.
+- [GDDM Application Programming Guide, volume 1](https://archive.org/details/bitsavers_ibm370GDDMationProgrammingGuideVolume1Sep1986_44671250), SC33-0337-0, September 1986, IBM: chapter 13 introduces the format, with examples
 
 ## Samples
 
@@ -54,7 +55,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+GDDM, a program that IBM sold for its mainframes. No copy was found.
 
 ## Related formats
 
@@ -122,5 +123,5 @@ With the bit 40 the old value is saved first, and `3F` brings it back. The patte
 
 ## Sources
 
-- Date: the date of the manual. It says that saving came with version 1, release 4.
+- Date, as a limit: the programming guide of September 1986 (linked above). Saving came with version 1, release 4, as both manuals say.
 - [GDDM Base Programming Reference, volume 2](https://archive.org/details/bitsavers_ibm370GDDMogrammingReferenceVolume2Sep1988_22701269)

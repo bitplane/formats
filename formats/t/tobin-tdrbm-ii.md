@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "original software", "second reader", "documentation"]
+needs: ["samples", "second reader", "documentation", "date"]
 ---
 
 # TOBIN TDRBM II
 
-A text format in which the company TOBIN handed out its survey maps, with points, lines, areas and labels. Its main lines are known; the exact columns aren't known here.
+A text format in which the company TOBIN, an old maker of aerial maps in San Antonio, Texas, handed out its survey maps, with points, lines, areas and labels. Its main lines are known; the exact columns aren't known here.
 
 ## How to recognise it
 
@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+TOBIN sold the data itself, not a program for it. The company was called Tobin International from 1998, and P2 Energy Solutions bought it in 2004.
 
 ## Related formats
 
@@ -81,3 +81,4 @@ None.
 
 - [FME's page on the format](https://docs.safe.com/fme/2019.1/html/FME_Desktop_Documentation/FME_ReadersWriters/tdrbm/tdrbm.htm)
 - [on its shapes](https://docs.safe.com/fme/2019.1/html/FME_Desktop_Documentation/FME_ReadersWriters/tdrbm/Feature_Representation.htm)
+- [90 years of Tobin](https://www.prnewswire.com/news-releases/from-maps-to-megabytes-p2s-tobin-celebrates-90-years-300698338.html), press release of P2 Energy Solutions, 2018: the company

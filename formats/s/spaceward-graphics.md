@@ -3,7 +3,7 @@ id: spaceward-graphics
 name: "Spaceward Graphics"
 also_known_as: []
 kinds: ["raster"]
-extensions: ["r", "cvs", "rir"]
+extensions: ["r", "g", "b", "a", "cvs", "rir"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Spaceward"]
@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["satoriPaint"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
-needs: ["versions", "specification", "original software", "reverse engineering", "documentation"]
+needs: ["versions", "specification", "original software", "reverse engineering"]
 ---
 
 # Spaceward Graphics
@@ -38,7 +38,7 @@ From TrID.
 
 | Extension | What it holds |
 |---|---|
-| `.r` | a picture |
+| `.r`, `.g`, `.b`, `.a` | a picture: red, green, blue and, if there is one, alpha, says the manual of Image Alchemy. It can have 1 bit for black and white, 8-bit greys, 8 bits with a palette, or 24-bit colour, packed or not |
 | `.cvs` | a Satori canvas; the wiki takes it for a drawing |
 | `.rir` | a picture stored at several sizes, going by its signature |
 
@@ -48,6 +48,7 @@ No open reader for the full picture was found.
 
 | Program | What it does |
 |---|---|
+| Image Alchemy | reads and writes `.r` files (closed). [A web page](https://anjackson.net/codex/formats/spaceward/index.html) tells of old `.R` files that version 1.11 turned into PNG |
 | dexvert | identifies only |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -60,7 +61,8 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-None found.
+- [Image Alchemy user's manual, version 1.11](https://archive.org/details/manualzilla-id-5894277), Handmade Software, 1998, page 220: the kinds of `.r` file, without the layout
+- [Spaceward Graphics](https://anjackson.net/codex/formats/spaceward/index.html) in the Codex, a private web page on file formats: many links on the firm and on Satori Paint
 
 ## Samples
 
@@ -68,8 +70,9 @@ None found.
 
 ## Original software
 
-- Satori; Windows
-- No copy was found. An archive.org item with a similar name is a tile game
+- Satori; Windows. The Codex page gives [this forum thread](http://www.win3x.org/win3board/viewtopic.php?t=27398&view=min) as the place of a disk image (not checked: the site refuses automated readers)
+- [Review of Satori WebFX 2000, version 3.02](https://www.irt.org/software/sw020/): shows what the program was like
+- An archive.org item with a similar name is a tile game
 
 ## Related formats
 
@@ -98,3 +101,5 @@ For ".R" format, [Image Alchemy](https://fileformats.archiveteam.org/wiki/Image_
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Spaceward_Graphics), CC0
 - [dexvert: `src/format/image/satoriPaint.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/satoriPaint.js)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html)
+- [Image Alchemy user's manual, version 1.11](https://archive.org/details/manualzilla-id-5894277), Handmade Software, 1998
+- [Codex: Spaceward Graphics](https://anjackson.net/codex/formats/spaceward/index.html)

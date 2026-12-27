@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [Imaging Technology IMG](../i/imaging-technology-img.md): files of the library ITEX, which has the same name, a comment and a packed form too. They are probably related, but no source says so
 
 ## Technical specification
 

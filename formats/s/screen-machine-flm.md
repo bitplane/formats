@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["samples", "date", "original software", "reverse engineering"]
+needs: ["samples", "date", "reverse engineering"]
 ---
 
 # Screen Machine FLM
@@ -51,7 +51,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Screen Machine II software 1.1](https://archive.org/details/smiiv-1.1), of February 1994, by FAST Electronic, for DOS and Windows. The item gives the release notes. The files on the two disks are packed, so whether there is a picture among them is not known
+- [M-JPEG option for the Screen Machine II](https://archive.org/details/SMIIMJPG), an addition by FAST Multimedia
+
+None of them was opened for this page.
 
 ## Related formats
 

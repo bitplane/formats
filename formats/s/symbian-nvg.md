@@ -30,12 +30,13 @@ Begins with `6E 76 67` (`nvg`) and a version number, 2. Files can have the exten
 
 ## Versions and variants
 
-Only version 2 is known. The program in the developer kit writes SVGB instead when a drawing uses something that NVG lacks, such as dashed lines.
+Only version 2 is known. Nokia's own reader needs version 2 or later. It also knows two kinds of NVG file: the one described here, which it calls NVG-CS, and NVG-TLV, which is built in another way. The lowest two bits of the number at offset 6 tell them apart: 0 for the first, 1 for the second. The program in the developer kit writes SVGB instead when a drawing uses something that NVG lacks, such as dashed lines.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
+| [NVG decoder](https://github.com/SymbianSource/oss.FCL.sf.mw.svgt/blob/a6e9f61716263f102bd673b7b9161c4519b95dae/svgtopt/nvgdecoder/src/nvg.cpp) (Nokia, open source, for the phone itself) | draws both kinds of NVG |
 | [NVG-Decoder](https://github.com/WunderWungiel/NVG-Decoder) (JavaScript, by Wunder Wungiel) | converts to SVG in the browser |
 | [NvgConvSymbian](https://github.com/zaiood999/NvgConvSymbian) (for Symbian phones) | converts to SVG; based on NVG-Decoder |
 
@@ -44,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [NVG-Decoder: nvg2svg.js](https://github.com/WunderWungiel/NVG-Decoder/blob/88202132662d8a37c72acfef0227228fc1dee74a/web/nvg2svg.js): the comment at the top describes the whole layout
+- [Nokia's reader, `nvg.cpp`](https://github.com/SymbianSource/oss.FCL.sf.mw.svgt/blob/a6e9f61716263f102bd673b7b9161c4519b95dae/svgtopt/nvgdecoder/src/nvg.cpp) for NVG-CS and [`TLVRenderer.cpp`](https://github.com/SymbianSource/oss.FCL.sf.mw.svgt/blob/a6e9f61716263f102bd673b7b9161c4519b95dae/svgtopt/nvgdecoder/src/TLVRenderer.cpp) for NVG-TLV, under the Eclipse Public License
 
 ## Samples
 
@@ -51,7 +53,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None found yet.
+Nokia's developer kits for Symbian^3 have the program `svgtbinencode`, which makes these files. [mifconv](https://github.com/SymbianSource/oss.FCL.sf.mw.platformtools/blob/68e210607f481f1ec30ab607dd5c6176a4e6f913/gfxconversion/mifconv/group/ReleaseNotes_Mifconv.txt), whose source is public, calls it to fill [MIF](../s/symbian-mif-icons.md) files. No copy of `svgtbinencode` was found by itself.
 
 ## Related formats
 
@@ -93,3 +95,5 @@ The author of NVG-Decoder studied the encoder `svgtbinencode.exe`. Paths, areas,
 - <https://github.com/WunderWungiel/NVG-Decoder>
 - <https://github.com/WunderWungiel/NVG-Decoder/blob/88202132662d8a37c72acfef0227228fc1dee74a/web/nvg2svg.js>
 - Date: <https://en.wikipedia.org/wiki/Symbian> (Symbian^3 is from 2010)
+- [`nvg.cpp`](https://github.com/SymbianSource/oss.FCL.sf.mw.svgt/blob/a6e9f61716263f102bd673b7b9161c4519b95dae/svgtopt/nvgdecoder/src/nvg.cpp): the kinds, and the same places in the head as in NVG-Decoder's description
+- [mifconv: release notes](https://github.com/SymbianSource/oss.FCL.sf.mw.platformtools/blob/68e210607f481f1ec30ab607dd5c6176a4e6f913/gfxconversion/mifconv/group/ReleaseNotes_Mifconv.txt)

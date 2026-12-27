@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples", "date"]
 ---
 
 # RLEINC packed tiles
@@ -44,11 +44,13 @@ No program that unpacks these files on a computer was found. The author offers a
 
 ## Samples
 
-None recorded yet.
+The packed data is inside the translated game.
 
 ## Original software
 
-None recorded yet.
+- [Simon's Quest in new translations](https://bisqwit.iki.fi/cv2fin/), Joel Yliluoma. His page makes a patch for the game in a chosen language. It advises against the newest version, 2.12.2 of June 2022, which has known problems, and for 2.12.1.1
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -77,3 +79,4 @@ The place in the picture memory isn't part of the data; the program gives it.
 - [Joel Yliluoma: nes-ppu_rleinc_v2b.inc](https://bisqwit.iki.fi/src/nes-ppu_rleinc_v2b.inc)
 - [Joel Yliluoma: nes-ppu_rleinc_compress.php.txt](https://bisqwit.iki.fi/src/nes-ppu_rleinc_compress.php.txt)
 - [NESdev Wiki: Tile compression](https://www.nesdev.org/wiki/Tile_compression)
+- [Joel Yliluoma: Castlevania II retranslation](https://bisqwit.iki.fi/cv2fin/)
