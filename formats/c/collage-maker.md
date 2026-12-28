@@ -48,8 +48,9 @@ None recorded yet.
 
 ## Original software
 
-- Collage Maker 2 and 3 by Galleria Software. The support page says that version 3.80 is not offered and that version 4 is being made.
-- Changed copy: [Collage Maker 3.80](https://archive.org/details/galleria-software-collage-maker-v-3.80-incl-crack-tor-digger), a package that includes a crack. No unchanged copy was found. It was not opened for this page
+- Collage Maker 2 by Galleria Software, copies of the maker's own files: [2.06, installer](https://web.archive.org/web/20101230202439/http://www.galleriasoftware.com/downloads/collage/collage2.06_installer.exe), [installer saved in March 2004](https://web.archive.org/web/20040314084428/http://www.galleriasoftware.com:80/downloads/collage/collage2x_install.exe) and [zip saved in October 2005](https://web.archive.org/web/20051028015731/http://www.galleriasoftware.com:80/downloads/collage/collage.zip). They were not opened for this page
+- Collage Maker 3: the support page says that version 3.80 is not offered and that version 4 is being made.
+- Changed copy: [Collage Maker 3.80](https://archive.org/details/galleria-software-collage-maker-v-3.80-incl-crack-tor-digger), a package that includes a crack. No unchanged copy of version 3 was found. It was not opened for this page
 
 ## Related formats
 

@@ -37,12 +37,14 @@ None recorded.
 | Program | What it does |
 |---|---|
 | [bipfont.py](https://github.com/amazfitbip/tools) (Python) | takes the letters out as BMP files and puts them back |
+| [Amazfit Bip FontROM builder](https://github.com/perillamint/amazfit-bip-fontrom-builder) (web page or Node.js) | makes the font file |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
 - [amazfitbip tools: `bipfont.py`](https://github.com/amazfitbip/tools/blob/1e8971cea96228697b4ec1a2bda2ea87653bf27a/bipfont.py), source of a reader and writer
+- [Amazfit Bip FontROM builder: `BipFont.js`](https://github.com/perillamint/amazfit-bip-fontrom-builder/blob/3cba32bd6bd80b93957ba9954c4ffe8a06d94302/src/BipFont.js), source of another reader and writer
 
 ## Samples
 

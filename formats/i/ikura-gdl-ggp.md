@@ -1,7 +1,7 @@
 ---
 id: ikura-gdl-ggp
 name: "Ikura GDL GGP picture"
-also_known_as: ["GGP", "GGPFAIKE"]
+also_known_as: ["GGP", "GGPFAIKE", "GemCom Graphic"]
 kinds: ["raster"]
 extensions: ["ggp", "gg"]
 mime_types: []
