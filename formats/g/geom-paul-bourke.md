@@ -46,7 +46,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The items of the Internet Archive were searched by title and maker. The author names no program.
 
 ## Related formats
 

@@ -59,7 +59,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+No copy was found. The items of the Internet Archive were searched by title and maker. The saved pages of brooktrout.com offer manuals and drivers for the boards, not the fax programs for DOS.
 
 ## Related formats
 

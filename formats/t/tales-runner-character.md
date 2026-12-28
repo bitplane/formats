@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["animation", "3D model or scene"]
 extensions: ["ca1", "m1"]
 mime_types: []
-platforms: []
-developers: []
-first_released: ""
-date_basis: "no source"
+platforms: ["Windows"]
+developers: ["Rhaon"]
+first_released: "<=2011"
+date_basis: "sourced limit: the dates of the files in the client for Hong Kong, April 2011"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "documentation", "samples", "original software", "developer", "platform"]
+needs: ["documentation", "samples", "date"]
 ---
 
 # Tales Runner character animation and mesh
@@ -36,7 +36,7 @@ None recorded.
 
 | Program | What it does |
 |---|---|
-| Tales Runner | the program itself; no copy found |
+| Tales Runner | the program itself |
 
 ## Documentation
 
@@ -49,7 +49,13 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Installers of the game for Windows:
+
+- [Clients for Hong Kong and Japan](https://archive.org/details/talesrunner-client). The file `Talesland.zip` has packages named `char1.pkg` to `char8.pkg`, dated April 2011
+- [Client for Taiwan](https://archive.org/details/talesrunner-tw-setup) (December 2012)
+- [Korean client](https://archive.org/details/talesrunner-R164896) (October 2023)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -62,9 +68,12 @@ No description was found. Only the first bytes are known.
 ## Open questions and notes
 
 - This page rests on TrID alone. Searches of public source code and of archive.org gave no description.
+- The packages in the client were not opened, so it was not seen whether the `.ca1` and `.m1` files are in them.
 
 ## Sources
 
-- Date: no source
+- Date: [Tales Runner client](https://archive.org/details/talesrunner-client), file list
 - [TrID: `ca1-tr`](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/c/ca1-tr.trid.xml)
 - [TrID: `m1-tr`](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/m/m1-tr.trid.xml)
+- [Tales Runner client](https://archive.org/details/talesrunner-client)
+- [Tales Runner, Korean client](https://archive.org/details/talesrunner-R164896)

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "reverse engineering", "date", "original software"]
+needs: ["samples", "reverse engineering", "date"]
 ---
 
 # Effect3D Studio scene
@@ -54,7 +54,8 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+- [Effect3D Studio, trial version](https://www.tamindir.com/indir/effect3d-studio/) (Windows 98 to XP, 12.25 MB), at the Turkish download site Tamindir, page of May 2012. It was not opened for this page.
+- [Trial download at Reallusion](http://web.archive.org/web/2005/http://www.reallusion.com/e3dstudio/e3ds_download.asp), saved page of the maker. It asks for a form to be filled in, and the program itself is not reached from there
 
 ## Related formats
 
@@ -74,3 +75,5 @@ None recorded yet.
 - [Importing Effect3D objects](http://iclone.helpmax.net/en/adjusting-scene-settings-and-other-effects/3d-props/importing-effect3d-objects/)
 - [Effect3D Studio](https://www.reallusion.com/go/effect3d.htm)
 - [Formats of 3D Object Converter](http://3dconverter.synology.me/3doc/formats-f.html)
+- [Effect3D Studio at Tamindir](https://www.tamindir.com/indir/effect3d-studio/)
+- [Trial download at Reallusion](http://web.archive.org/web/2005/http://www.reallusion.com/e3dstudio/e3ds_download.asp)

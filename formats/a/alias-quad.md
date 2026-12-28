@@ -54,7 +54,14 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+Whether these programs write `.quad` files is not known. They are the modellers of Alias:
+
+- [PowerAnimator 8.0](https://archive.org/details/alias-wavefront-poweranimator-8.0-irix) (SGI IRIX)
+- [PowerAnimator 9.0](https://archive.org/details/poweranimator_9a_202112) (SGI IRIX)
+- [StudioTools 9.7](https://archive.org/details/studiotools-9.7) (2001, Windows)
+- [StudioTools 13](https://archive.org/details/str_studio13_02_irix) (SGI IRIX)
+
+None of them was opened for this page.
 
 ## Related formats
 

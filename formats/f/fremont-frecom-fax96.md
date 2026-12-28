@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy was found. The items of the Internet Archive were searched by title and maker. The address frecom.com now belongs to another firm.
 
 ## Related formats
 

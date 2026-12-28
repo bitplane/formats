@@ -52,7 +52,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Which program of Brother writes these files is not known. A later package of the maker:
+
+- [MFL Pro Suite](https://archive.org/details/mfl-pro) (Windows, files of October 2000), software for the MFC machines. Its list shows no `.uni` file. It was not opened for this page.
 
 ## Related formats
 

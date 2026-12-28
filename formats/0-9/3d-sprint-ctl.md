@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+No copy was found outside the maker's site. The items of the Internet Archive were searched by title and maker. 3D Systems gives the program out through its [support page](https://support.3dsystems.com/s/article/3D-Sprint), which shows nothing without scripts, so versions and conditions were not seen.
 
 ## Related formats
 

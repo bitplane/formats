@@ -5,7 +5,7 @@ also_known_as: ["XGST"]
 kinds: ["texture"]
 extensions: ["xgt"]
 mime_types: []
-platforms: []
+platforms: ["Android"]
 developers: ["Exient"]
 first_released: "<=2013"
 date_basis: "sourced limit: the year of the game Angry Birds Go!"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "unproven decoder only"
 status: researched
-needs: ["date", "samples", "specification", "platform", "original software"]
+needs: ["date", "samples", "specification"]
 ---
 
 # XGT texture (Exient XGS)
@@ -30,7 +30,7 @@ The file starts with `XGST`.
 
 ## Versions and variants
 
-None recorded.
+- In version 2.9 of the game many textures are there four times, for different graphics chips: `.xgt_dxt`, `.xgt_etc`, `.xgt_pvr` and `.xgt_atc`
 
 ## What opens it
 
@@ -44,6 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [`xgt.rs`](https://github.com/omonkeyz/angry-birds-go-rust/blob/7cd02d36d42b58b652fdc98848de08221d1a0469/abgtool/src/xgt.rs), abgtool: a reader. The whole project was written by an AI model
 - [TrID's list](https://mark0.net/soft-trid-deflist-x.html)
+- [`FORMATS.md`](https://github.com/omonkeyz/angry-birds-go-rust/blob/7cd02d36d42b58b652fdc98848de08221d1a0469/FORMATS.md), abgtool: all file formats of the game, from versions 1.0.1 and 2.9 for Android
 
 ## Samples
 
@@ -51,7 +52,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The game Angry Birds Go!:
+
+- [Version 1.0.1](https://archive.org/details/angry-birds-go-1-0-1-en-android) (Android), the version that abgtool describes
+- [Version 1.8.7](https://archive.org/details/angry-birds-go-windows-phone) (December 2013, Windows Phone). Whether it has the same files was not checked
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -108,3 +114,5 @@ None recorded yet.
 - Date: [Wikipedia](https://en.wikipedia.org/wiki/Angry_Birds_Go!)
 - [`xgt.rs`](https://github.com/omonkeyz/angry-birds-go-rust/blob/7cd02d36d42b58b652fdc98848de08221d1a0469/abgtool/src/xgt.rs)
 - [TrID's list](https://mark0.net/soft-trid-deflist-x.html)
+- [`FORMATS.md`](https://github.com/omonkeyz/angry-birds-go-rust/blob/7cd02d36d42b58b652fdc98848de08221d1a0469/FORMATS.md)
+- [Angry Birds Go! 1.0.1](https://archive.org/details/angry-birds-go-1-0-1-en-android)

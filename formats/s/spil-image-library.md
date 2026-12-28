@@ -5,8 +5,8 @@ also_known_as: ["PaintSPA library"]
 kinds: ["raster", "document, catalogue or container"]
 extensions: ["ilb", "slb"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS", "Windows"]
+developers: ["Software Production Associates (SPA)"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "developer", "platform", "samples", "original software", "specification", "software that opens it"]
+needs: ["date", "samples", "specification"]
 ---
 
 # SPIL image library
@@ -36,11 +36,12 @@ None recorded.
 
 | Program | What it does |
 |---|---|
-| Nothing found | the only source is TrID |
+| PaintSPA (DOS on the RM Nimbus, Windows) | the program itself |
 
 ## Documentation
 
 - [TrID: SPIL image library](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/s/spil.trid.xml): the first bytes
+- [PaintSpa at the RM Nimbus museum](https://thenimbus.co.uk/nimbus-software-titles/paintspa): the history of the program, with pictures. It was made by SPA for British schools, had a "library of useful pictures", and was followed by PaintSpa Plus and by PaintSpa for Windows, late in 2000
 
 ## Samples
 
@@ -48,7 +49,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [PaintSPA for the RM Nimbus](https://www.chiark.greenend.org.uk/~theom/pc/nimbus/index.html) (DOS), on a private page with Nimbus software, file `PAINTSPA.zip`
+- [PaintSpa for Windows, demo](https://thenimbus.co.uk/nimbus-software-titles/paintspa) (Windows 95 and later), at the RM Nimbus museum
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -60,9 +64,11 @@ Not described in the sources opened here.
 
 ## Open questions and notes
 
-This page rests on TrID alone. Searches for both names found nothing.
+What is said of the bytes rests on TrID alone. Which of the versions of PaintSPA has these files was not seen.
 
 ## Sources
 
 - Date: no source
 - [TrID: SPIL image library](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/s/spil.trid.xml)
+- [PaintSpa at the RM Nimbus museum](https://thenimbus.co.uk/nimbus-software-titles/paintspa)
+- [RM Nimbus PC186 software](https://www.chiark.greenend.org.uk/~theom/pc/nimbus/index.html)

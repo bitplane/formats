@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy was found. The items of the Internet Archive were searched by title and maker. The address talaris.com now belongs to another firm.
 
 ## Related formats
 
@@ -90,6 +90,5 @@ The numbers 112 and 5279 of the pen are a sign and a font. The printer smears th
 ## Sources
 
 - Date: [DEC Professional, May 1989](https://archive.org/details/bitsavers_DECProfesslV08N05198905_111495548), page 152: a review of a Talaris printer that names EXCL and a program that converts the older QUIC files
-- <https://github.com/kirxkirx/vast/blob/003708cea94565c9833f1c1f957991eced83c569/src/pgplot/drivers/exdriv.f>
 - [`exdriv.f`](https://github.com/kirxkirx/vast/blob/003708cea94565c9833f1c1f957991eced83c569/src/pgplot/drivers/exdriv.f)
 - [`excl.trm`](https://github.com/gnuplot/gnuplot/blob/079926581424c7c53616a3939dc389a21bdbf639/term/excl.trm)

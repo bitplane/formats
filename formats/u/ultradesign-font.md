@@ -49,7 +49,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The program was not found. The items of the Internet Archive were searched by title, and Aminet by name.
 
 ## Related formats
 

@@ -50,6 +50,7 @@ No description of the bytes was found.
 
 - [EnVideo](http://web.archive.org/web/2006id_/http://www.ensight.com/envideo.html), by the maker
 - [EnSight 8.2 Interface Manual](https://dav.lbl.gov/archive/NERSC/Software/ensight/docs82/InterfaceManual.pdf) (August 2006, PDF): how to write a film from Python
+- [EVO Animation File Library](http://web.archive.org/web/20080704170655/http://www.ensight.com/downloads/doc_details-18.html) at CEI, saved page of 2008: an open source library that reads and writes `.evo`. The format has compression with and without loss, and stereo pictures. The library itself was not found
 
 ## Samples
 
@@ -57,7 +58,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy of EnVideo was found. The items of the Internet Archive were searched by title and maker, and the web was searched. CEI gave it out free; its [downloads page of 2008](http://web.archive.org/web/20080704170655/http://www.ensight.com/downloads/cat_view-6.html) has the EVO library and plug-ins for QuickTime and DirectShow, but no saved copy of the files was found.
 
 ## Related formats
 
@@ -78,3 +79,5 @@ The maker's page of 2006 offers an open source library that writes `.evo` files.
 - [Konvertor's list of video formats](https://www.logipole.com/formats-v-en.htm)
 - [EnVideo](http://web.archive.org/web/2006id_/http://www.ensight.com/envideo.html)
 - [EnSight 8.2 Interface Manual](https://dav.lbl.gov/archive/NERSC/Software/ensight/docs82/InterfaceManual.pdf)
+- [EVO Animation File Library](http://web.archive.org/web/20080704170655/http://www.ensight.com/downloads/doc_details-18.html)
+- [CEI downloads, Libraries and Plugins](http://web.archive.org/web/20080704170655/http://www.ensight.com/downloads/cat_view-6.html)

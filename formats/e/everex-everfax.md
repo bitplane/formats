@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["specification", "samples", "original software", "reverse engineering"]
+needs: ["specification", "samples", "reverse engineering"]
 ---
 
 # Everex Everfax
@@ -58,7 +58,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [EFax4, release A](http://web.archive.org/web/20010424150632/http://everex.com:80/support/faq/efax4_a.exe) (DOS), from the maker's site. The [list of fax programs](http://web.archive.org/web/1996/http://www.everex.com:80/supp/techlib/faxpc.html) there dates it 10 May 1994. It was not opened for this page.
+
+The same list names EFax4 release C, EFax3, EFax2.2, KeyFax 2.3, a program that converts EFax files (`EFAX2PCX`) and one that cuts them (`FAXSNIP`). No saved copy of these was found. By that list, older cards need changed hardware for EFax3 and EFax4.
 
 ## Related formats
 
@@ -82,3 +84,4 @@ Not written yet.
 - [PC Magazine, August 1990](https://archive.org/details/PC-Mag-1990-08-01), "Fax boards"
 - [WordStar 7 for DOS manual](https://archive.org/details/wordstar-7-manual), pages 9-19 and 9-20
 - [AutoVue 19.3.2 release notes](https://archive.org/details/manualzilla-id-5667932), April 2009: list of dropped formats
+- [PC fax software at Everex](http://web.archive.org/web/1996/http://www.everex.com:80/supp/techlib/faxpc.html)

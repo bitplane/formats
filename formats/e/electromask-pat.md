@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The files were made for pattern generators, machines that draw masks. The items of the Internet Archive were searched by title and maker.
 
 ## Related formats
 

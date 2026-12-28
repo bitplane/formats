@@ -1166,6 +1166,7 @@
 | <=1992 | [Polyray scene](formats/p/polyray-scene.md) | pi | 3D model or scene | original software |
 | ?1992 | [Portfolio catalog](formats/p/portfolio-catalog.md) | fdb | document, catalogue or container | original software |
 | 1992 | [PowerAlbum](formats/p/poweralbum.md) | alb | document, catalogue or container | original software |
+| <=1992 | [PPrint picture, stencil and pattern](formats/p/pprint-image.md) | ima frm pat pag col | raster, document, catalogue or container | original software |
 | 1992 | [Print Artist](formats/p/print-artist.md) | gfx pa pra hcdx ban bc cal cer crf env gc lbl lth pc qot sgn dsy sbk gfs pts | raster, vector | original software |
 | <=1992 | [Print Shop Deluxe library](formats/p/print-shop-deluxe-library.md) | psg pbk pbr pcg prg | vector | original software |
 | ~1992 | [Print-Technik](formats/p/print-technik.md) | hir pir | raster | open tool |
@@ -1567,7 +1568,9 @@
 | >=1994 | [PlayStation memory card icon](formats/p/playstation-memory-card-icon.md) | mcr mcd psm ps ddf mem psx gme mcs psv | raster, icon or cursor, animation | open tool |
 | <=1994 | [PlayStation TMD model](formats/p/playstation-tmd.md) | tmd | 3D model or scene | open tool |
 | 1994 | [PLY Polygon File Format](formats/p/ply-polygon-file-format.md) | ply | 3D model or scene | open tool |
+| <=1994 | [PSM Engine font](formats/p/psm-engine-font.md) | fnt | font, game graphics, sprite or bitmap font | original software |
 | <=1994 | [PTF film (Under a Killing Moon)](formats/u/under-a-killing-moon-ptf.md) | ptf ap | animation | open tool |
+| <=1994 | [PuzzleART puzzle](formats/p/puzzleart-kpz.md) | kpz | raster | original software |
 | <=1994 | [Q video (Legend Entertainment)](formats/l/legend-entertainment-q.md) | q | animation | open tool |
 | <=1994 | [Quickstart icon](formats/q/quickstart-icon.md) | icn | icon or cursor | open tool |
 | 1994 | [RAG-D](formats/r/rag-d.md) | rag | raster | open tool |
@@ -3170,6 +3173,7 @@
 | <=2003 | [exPressit SE design (EXP)](formats/e/expressit-exp.md) | exp | document, catalogue or container | original software |
 | <=2003 | [eZediaMX project (ZOI, XOI)](formats/e/ezedia-mx.md) | zoi xoi wel | animation, document, catalogue or container | original software |
 | <=2003 | [FaceGen face and head model (FG, EGT, EGM, TRI)](formats/f/facegen-face.md) | fg egt egm tri ctl | 3D model or scene, texture | library |
+| 2003 | [Fake Elektronik Lightshow model (PNTS, EDGE, FACE)](formats/e/ephidrena-fake-elektronik-lightshow.md) | pnts edge face | 3D model or scene | closed program only |
 | 2003 | [FFV1](formats/f/ffv1.md) |  | video | open tool |
 | <=2003 | [FontTwister](formats/f/fonttwister.md) | ftw | vector | original software |
 | <=2003 | [FontZip XP (FZF)](formats/f/fontzip-xp.md) | fzf | font, document, catalogue or container | original software |
@@ -4172,6 +4176,7 @@
 | <=2011 | [Software Ideas Modeler project (SIMP)](formats/s/software-ideas-modeler.md) | simp | vector, document, catalogue or container | original software |
 | 2011 | [SPM data transfer format (ISO 28600)](formats/i/iso-28600-spm.md) | spm | scientific or geospatial | open tool |
 | 2011 | [Stardock Tiles skin](formats/s/stardock-tiles-skin.md) | tileskinzip tileskin | texture, document, catalogue or container | original software |
+| <=2011 | [Tales Runner character animation and mesh](formats/t/tales-runner-character.md) | ca1 m1 | animation, 3D model or scene | original software |
 | <=2011 | [Techland RPACK texture](formats/t/techland-rpack-texture.md) | rpack | texture | open tool |
 | <=2011 | [The Last Dance model (MESH)](formats/l/last-dance-mesh.md) | mesh | 3D model or scene | closed program only |
 | <=2011 | [Touhou Sky Arena model (MDL)](formats/t/touhou-sky-arena-model.md) | mdl | 3D model or scene | open tool |
@@ -4637,6 +4642,7 @@
 | <=2019 | [YafaRay XML scene](formats/y/yafaray-xml.md) | xml | 3D model or scene | open tool |
 | 2019 | [yaff](formats/y/yaff-font.md) | yaff | game graphics, sprite or bitmap font | open tool |
 | 2020 | [Adobe Illustrator Exchange](formats/a/adobe-illustrator-exchange.md) | aix | raster, vector | original software |
+| <=2020 | [Banuba Face AR mesh (BSM2)](formats/b/banuba-bsm2.md) | bsm2 toml | 3D model or scene | closed program only |
 | 2020 | [BMF0 foot scan (FleetFeet, Volumental)](formats/v/volumental-bmf.md) | bmf | 3D model or scene | documentation only |
 | 2020 | [dotLottie](formats/d/dotlottie.md) | lottie | vector | open tool |
 | <=2020 | [EMPAD](formats/e/empad.md) | raw xml | scientific or geospatial | open tool |
@@ -4699,7 +4705,6 @@
 | <=2021 | [WRUST Department of Nanometrology](formats/w/wrust-nanometrology.md) | dat | scientific or geospatial | open tool |
 | <=2022 | [3D Sprint compressed STL (CTL)](formats/0-9/3d-sprint-ctl.md) | ctl | 3D model or scene | closed program only |
 | >=2022 | [Atari ST UIMG](formats/a/atari-st-uimg.md) | bp1 bp2 bp4 bp6 bp8 c01 c16 c24 c02 c04 c06 c08 c32 | raster | open tool |
-| <=2022 | [Banuba Face AR mesh (BSM2)](formats/b/banuba-bsm2.md) | bsm2 toml | 3D model or scene | closed program only |
 | <=2022 | [Bits'N'Picas font (KBITS, KBITX)](formats/b/bits-n-picas-font.md) | kbits kbitx | game graphics, sprite or bitmap font | open tool |
 | <=2022 | [Chuanshuo Online model (MESH)](formats/c/chuanshuo-mesh.md) | mesh bp anim | 3D model or scene, animation | closed program only |
 | <=2022 | [Cross Stitch Paradise chart (DIZE)](formats/c/cross-stitch-paradise-dize.md) | dize | vector | closed program only |
@@ -4764,7 +4769,6 @@
 | 2025 | [eBraille](formats/e/ebraille.md) | ebrl | document, catalogue or container | documentation only |
 | <=2025 | [Face3d model (3DED)](formats/f/face3d-warp3d-demo.md) | 3ded | 3D model or scene | closed program only |
 | 2025 | [FACTI](formats/f/facti-blockfact.md) | facti | raster, document, catalogue or container | open tool |
-| <=2025 | [Fake Elektronik Lightshow model (PNTS, EDGE, FACE)](formats/e/ephidrena-fake-elektronik-lightshow.md) | pnts edge face | 3D model or scene | closed program only |
 | <=2025 | [Gossett Graphics model (GOSSETT)](formats/g/gossett-graphics.md) | gossett | 3D model or scene | closed program only |
 | <=2025 | [Invizimals model (MESHDATA)](formats/i/invizimals-meshdata.md) | meshdata_07 meshdata_29 | 3D model or scene | closed program only |
 | 2025 | [JPEG AI](formats/j/jpeg-ai.md) | jaii jais jai | raster, animation | open tool |
@@ -6102,7 +6106,6 @@
 |  | [PotPlayer Skin](formats/p/potplayer-skin.md) | dsf | raster, document, catalogue or container | open tool |
 |  | [POV-Ray DF3 density file](formats/p/pov-ray-df3.md) | df3 | texture, scientific or geospatial | open tool |
 |  | [PowerVR texture](formats/p/powervr-texture.md) | pvr | texture | open tool |
-|  | [PPrint picture, stencil and pattern](formats/p/pprint-image.md) | ima frm pat pag col | raster, document, catalogue or container | original software |
 |  | [Praetorians PTX texture](formats/p/praetorians-ptx.md) | ptx | raster, texture | open tool |
 |  | [Presage PPSS pictures (Macintosh)](formats/p/presage-ppss.md) | rsrc | raster, game graphics, sprite or bitmap font | open tool |
 |  | [Presage SHPD picture sets (Macintosh)](formats/p/presage-shpd.md) |  | game graphics, sprite or bitmap font, raster | open tool |
@@ -6128,7 +6131,6 @@
 |  | [PSF Tools font text](formats/p/psftools-font-text.md) | txt | game graphics, sprite or bitmap font, text or character art | open tool |
 |  | [PSF2AMS font](formats/p/psf2ams-font.md) | com | game graphics, sprite or bitmap font | open tool |
 |  | [PSI-LOGIC font file](formats/p/psi-logic-fontfile.md) | drv | font | nothing found |
-|  | [PSM Engine font](formats/p/psm-engine-font.md) | fnt | font, game graphics, sprite or bitmap font | original software |
 |  | [PSM picture](formats/p/psm-png.md) | psm | raster | open tool |
 |  | [PSSG (EGO engine)](formats/e/ego-pssg.md) | pssg | texture, 3D model or scene | open tool |
 |  | [PSY image (PSY)](formats/p/psy-image.md) | psy | raster | closed program only |
@@ -6136,7 +6138,6 @@
 |  | [Psygnosis YOP film](formats/p/psygnosis-yop.md) | yop | video | open tool |
 |  | [PTGui project](formats/p/ptgui-project.md) | pts ptgbatch | document, catalogue or container | original software |
 |  | [PTI bitmap](formats/p/pti-bitmap.md) | pti | raster | open tool |
-|  | [PuzzleART puzzle](formats/p/puzzleart-kpz.md) | kpz | raster | nothing found |
 |  | [PVM and GVM texture archives](formats/s/sega-pvm-gvm.md) | pvm gvm | document, catalogue or container, texture | open tool |
 |  | [PVM volume of the V^3 renderer](formats/p/pvm-dds-volume.md) | pvm | scientific or geospatial | open tool |
 |  | [qBittorrent theme](formats/q/qbittorrent-theme.md) | qbtheme | document, catalogue or container, vector | open tool |
@@ -6314,7 +6315,7 @@
 |  | [SouthPeak Interactive puzzle library (MCO)](formats/s/southpeak-mco.md) | mco | game graphics, sprite or bitmap font, document, catalogue or container | open tool |
 |  | [Spec Ops: Covert Assault SPR sprites](formats/s/spec-ops-covert-assault-spr.md) | spr psx | raster, game graphics, sprite or bitmap font, animation | open tool |
 |  | [SpecSCII text stream](formats/s/specscii-text-stream.md) | specscii C | text or character art | open tool |
-|  | [SPIL image library](formats/s/spil-image-library.md) | ilb slb | raster, document, catalogue or container | nothing found |
+|  | [SPIL image library](formats/s/spil-image-library.md) | ilb slb | raster, document, catalogue or container | original software |
 |  | [Spine skeleton](formats/s/spine-skeleton.md) | json skel | animation | open tool |
 |  | [Spine texture atlas](formats/s/spine-atlas.md) | atlas | texture, document, catalogue or container | open tool |
 |  | [Spline Font Database (SFD)](formats/s/spline-font-database.md) | sfd | vector, raster, game graphics, sprite or bitmap font | open tool |
@@ -6389,7 +6390,6 @@
 |  | [Tactics TGF packed bitmap](formats/t/tactics-tgf.md) | tgf | raster | open tool |
 |  | [Tail CFP picture](formats/t/tail-cfp.md) | cfp | raster | open tool |
 |  | [Tajima TBF embroidery](formats/t/tajima-tbf-embroidery.md) | tbf ct0 dgf lt0 | vector | open tool |
-|  | [Tales Runner character animation and mesh](formats/t/tales-runner-character.md) | ca1 m1 | animation, 3D model or scene | original software |
 |  | [Talisman animation](formats/t/talisman-animation.md) | ani | animation | open tool |
 |  | [TamaSoft SUR picture](formats/t/tamasoft-sur.md) | sur btn | raster | open tool |
 |  | [TamTam packed bitmap](formats/t/tamtam-packed-bmp.md) | bmp | game graphics, sprite or bitmap font | open tool |
@@ -6484,7 +6484,7 @@
 |  | [V-Ray image (VRIMG)](formats/v/v-ray-vrimg.md) | vrimg | raster | original software |
 |  | [V8FONT (V8F)](formats/v/v8font.md) | v8f | game graphics, sprite or bitmap font | open tool |
 |  | [V9990 font (VFF)](formats/v/v9990-vff.md) | vff | font | original software |
-|  | [V9990 picture (VGF)](formats/v/v9990-vgf.md) | vgf | raster | nothing found |
+|  | [V9990 picture (VGF)](formats/v/v9990-vgf.md) | vgf | raster | original software |
 |  | [Valkyria MAL mask](formats/v/valkyria-mal.md) | mal | raster | open tool |
 |  | [Valkyria MG2 picture](formats/v/valkyria-mg2.md) | mg2 | raster | open tool |
 |  | [Valve Map Format (VMF)](formats/v/valve-map-format-vmf.md) | vmf vmx | 3D model or scene | open tool |

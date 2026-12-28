@@ -51,11 +51,14 @@ No description by the maker was found.
 
 ## Samples
 
-None recorded yet.
+- [Model Exchange](http://web.archive.org/web/20100510014001/http://www.aras360.com:80/downloads/model-exchange.html), page of the maker, May 2010: models for customers of ARAS 360
+- [ModelPack1.zip](http://web.archive.org/web/20120519102848/http://www.aras360.com/modelexchange/ModelPack1.zip) and packages of single cars, such as [Subaru Legacy 1998-2003](http://web.archive.org/web/20120519104235/http://www.aras360.com/modelexchange/Subaru_legacy_Third_Edition_1998_2003.zip), are saved from that site. They should hold such models, but none was opened to see it
 
 ## Original software
 
-None found yet.
+ARAS 360 itself was not found. The items of the Internet Archive were searched by title and maker, and the web was searched. The [downloads page of October 2011](http://web.archive.org/web/20111007183221/http://www.aras360.com:80/downloads/software.html) links the installer of version 1.3, `ARAS360Setupv1.3.msi`; no saved copy of it was found.
+
+Another program of the maker is saved: [ARAS Genius 1.10](http://web.archive.org/web/20120521184415/http://c719729.r29.cf2.rackcdn.com/ArasGenius110Setup.exe) (Windows). Whether it uses these models is not known. It was not opened for this page.
 
 ## Related formats
 
@@ -67,7 +70,7 @@ By the thread numbers have the low byte first. Each point has three numbers for 
 
 ## Open questions and notes
 
-The thread names a page for exchanging models at aras360.com, which was not opened.
+The thread names a page for exchanging models at aras360.com. It is linked under Samples.
 
 The name was searched for by itself on archive.org, the code on GitHub and the web on 28 December 2026; what was found is linked above.
 
@@ -77,3 +80,5 @@ The name was searched for by itself on archive.org, the code on GitHub and the w
 - [FARO acquires ARAS 360 Technologies](https://www.policemag.com/news/faro-acquires-aras-360-technologies)
 - [Formats of 3D Object Converter](http://3dconverter.synology.me/3doc/formats-f.html)
 - [its history](http://3dconverter.synology.me/3doc/history-h.html)
+- [Model Exchange](http://web.archive.org/web/20100510014001/http://www.aras360.com:80/downloads/model-exchange.html)
+- [ARAS 360 downloads, October 2011](http://web.archive.org/web/20111007183221/http://www.aras360.com:80/downloads/software.html)

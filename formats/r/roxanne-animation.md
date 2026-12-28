@@ -48,7 +48,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The program was not found. The items of the Internet Archive were searched by title, Aminet by name, and the web was searched.
 
 ## Related formats
 

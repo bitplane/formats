@@ -36,7 +36,7 @@ None recorded.
 
 | Program | What it does |
 |---|---|
-| EZ-Fax by Calculus | the maker's own program; no copy found |
+| EZ-Fax by Calculus | the maker's own program |
 | WordStar 7 (DOS) | puts the picture in a text |
 
 ## Documentation
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy was found. The items of the Internet Archive were searched by title and maker. The address calculus.com now belongs to another firm.
 
 ## Related formats
 

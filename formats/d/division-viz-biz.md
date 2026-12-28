@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy was found. The items of the Internet Archive were searched by title and maker. The [page of free downloads](http://web.archive.org/web/20020621231554/http://www.division.com:80/community/free_downloads.htm) of division.com, saved in June 2002, offers no program of Division itself.
 
 ## Related formats
 
@@ -126,3 +126,4 @@ The low bits of a list of points say what each has after x, y and z: 1 normal, 2
 
 - [Division: dVS File Specifications, version 2.1, first edition, revision 8](http://www.martinreddy.net/gfx/3d/VIZ.spec)
 - [AVS/Express community modules: writer of VGF files](https://github.com/avs/express-community/blob/c699a68330d3b678b7e6bcea823e0891b874049c/xp_comm_proj/wr_vgf/wr_vgf.cxx)
+- [Free downloads at division.com, June 2002](http://web.archive.org/web/20020621231554/http://www.division.com:80/community/free_downloads.htm)

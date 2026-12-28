@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "documentation", "original software", "date"]
+needs: ["samples", "documentation", "date"]
 ---
 
 # Feamber racing game model (ZDO)
@@ -40,6 +40,7 @@ By the forum the same games have `.zda` for movement, `.zdp` and `.zbp` for text
 
 | Program | What it does |
 |---|---|
+| the games | the programs themselves |
 | 3D Object Converter (Windows, closed) | reads it, by its list |
 
 ## Documentation
@@ -56,7 +57,8 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+- [My old Feamber collection](https://archive.org/details/FEAMBER), games for Android. `FEAMBER.zip` has `city-racing-3d-5-9-5082.apk`. It was not opened for this page.
+- [Feamber](http://www.feamber.com/), the site of the maker in Chinese, leads to its games in the shops of Apple and Microsoft and in Chinese shops
 
 ## Related formats
 
@@ -78,3 +80,5 @@ The name was searched for by itself on archive.org, the repositories of GitHub a
 - [how do you extract feamber file formats](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/how%20do%20you%20extract%20feamber%20file%20formats_24148.md)
 - [Formats of 3D Object Converter](http://3dconverter.synology.me/3doc/formats-f.html)
 - [its history](http://3dconverter.synology.me/3doc/history-h.html)
+- [My old Feamber collection](https://archive.org/details/FEAMBER)
+- [Feamber](http://www.feamber.com/)

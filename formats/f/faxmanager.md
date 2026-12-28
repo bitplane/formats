@@ -54,7 +54,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+No copy was found. The items of the Internet Archive were searched by title and maker. The saved files of data-tech.com are trial versions of ImageMan, another program of the maker.
 
 ## Related formats
 

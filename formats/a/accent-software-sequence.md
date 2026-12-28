@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-No copy was found. The items of the Internet Archive were searched by title and maker.
+No copy was found. The items of the Internet Archive were searched by title and maker. The [download page of accentsoft.com](http://web.archive.org/web/19961023170403/http://www.accentsoft.com:80/download/dleng.htm) of October 1996 has only language programs.
 
 ## Related formats
 

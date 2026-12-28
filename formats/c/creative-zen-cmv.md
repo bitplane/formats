@@ -53,7 +53,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Which program makes these files is not known. The program for films of the maker is Creative Centrale:
+
+- [Creative ZEN Mozaic installation CD](https://archive.org/details/creative_20230909) (2008, Windows), with the installer of Creative Centrale. It was not opened for this page.
 
 ## Related formats
 
@@ -93,3 +95,4 @@ The WAV file has the usual layout, with IMA ADPCM, two channels and 24,000 sampl
 - Date: no source
 - [CMV](https://wiki.multimedia.cx/index.php?title=CMV)
 - [`SPEC.md`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Video/Formats/CreativeCmv/SPEC.md)
+- [Creative ZEN Mozaic installation CD](https://archive.org/details/creative_20230909)

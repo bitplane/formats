@@ -6,9 +6,9 @@ kinds: ["font", "game graphics, sprite or bitmap font"]
 extensions: ["fnt"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["The Art Department"]
+first_released: "<=1994"
+date_basis: "sourced limit: the year of the game Skyworker"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "documentation", "samples", "original software", "developer"]
+needs: ["documentation", "samples", "date"]
 ---
 
 # PSM Engine font
@@ -36,7 +36,7 @@ None recorded.
 
 | Program | What it does |
 |---|---|
-| games with the PSM Engine | the programs themselves; no copy found |
+| games with the PSM Engine | the programs themselves |
 
 ## Documentation
 
@@ -49,7 +49,16 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Games in the list of the engine at MultimediaWiki, by The Art Department:
+
+- [Dunkle Schatten 1 & 2](https://archive.org/details/dunkle-schatten-1-2) (1996, DOS), a German CD-ROM. The folder of the first game has the driver of the engine, `PSMDRV.DAT`, and that of the second a font, `000.FNT` (1,082 bytes). The list names only the first game, so it is not proven that this font is of the kind on this page
+- [Captain Zins](https://archive.org/details/001897-CaptainZins) (1994, DOS), a floppy disk
+- [Skyworker](https://archive.org/details/skyworker) (1994, DOS)
+- [Bi-Fi Roll: Action in Hollywood](https://archive.org/details/bifi-2-action-in-hollywood-ms-dos) (1994, DOS)
+- [Die Enviro-Kids greifen ein](https://archive.org/details/die-enviro-kids-greifen-ein) (1996)
+- [Captain Gysi und das Raumschiff Bonn](https://archive.org/details/000010-CaptainGysiunddasRaumschiffBonn) (1997), a floppy disk
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -65,6 +74,8 @@ No description was found. Only the first bytes are known.
 
 ## Sources
 
-- Date: no source
+- Date: [Skyworker](https://archive.org/details/skyworker)
 - [TrID: `fnt-psm`](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/f/fnt-psm.trid.xml)
 - [MultimediaWiki: PSM](https://wiki.multimedia.cx/index.php/Engines/PSM)
+- [Skyworker](https://archive.org/details/skyworker)
+- [Dunkle Schatten 1 & 2](https://archive.org/details/dunkle-schatten-1-2)
