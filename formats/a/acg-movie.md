@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. No source names the program or its maker. archive.org was searched for the name of the format.
 
 ## Related formats
 

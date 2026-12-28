@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation"]
 ---
 
 # X-COM SPK picture
@@ -49,11 +49,18 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+From the two demos of UFO Defense, folder `UFOGRAPH`:
+
+- [`MANIP_0.SPK`](https://archive.org/download/XCOMUFODefense_1020/UFO.ZIP/UFOGRAPH%2FMANIP_0.SPK) (4,476 bytes)
+- [`MANIP_2.SPK`](https://archive.org/download/XCOMUFODefense_1020/UFO.ZIP/UFOGRAPH%2FMANIP_2.SPK) (5,436 bytes)
+- [`MAN_1F0.SPK`](https://archive.org/download/XCOMUFODefense_1020/XCOMDEMO.ZIP/UFOGRAPH%2FMAN_1F0.SPK) (4,344 bytes)
+- [`MAN_1F1.SPK`](https://archive.org/download/XCOMUFODefense_1020/XCOMDEMO.ZIP/UFOGRAPH%2FMAN_1F1.SPK) (4,376 bytes)
 
 ## Original software
 
-None recorded yet.
+- [X-COM: UFO Defense, demo](https://archive.org/details/XCOMUFODefense_1020), MicroProse, 1994, DOS
+- [X-COM: Terror from the Deep, demo](https://archive.org/details/XCOMTerrorfromtheDeep_1020), MicroProse, 1995, DOS
+- [X-COM: UFO Defense](https://archive.org/details/000754-XComUfoDefense), 1994, DOS, images of the three floppy disks
 
 ## Related formats
 

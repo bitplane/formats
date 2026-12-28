@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The program that wrote these files is not known. [ChangeFSI](https://4corn.co.uk/archive/acornftp/riscos/releases/changefsi.arc) by Acorn, for RISC OS, reads them.
 
 ## Related formats
 

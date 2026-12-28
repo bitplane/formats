@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation", "developer"]
+needs: ["date", "original software", "documentation", "developer"]
 ---
 
 # MUL (Aarhus STM)
@@ -45,14 +45,18 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [mulfile.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/mulfile.c), Gwyddion's reader, in a copy of its source on GitHub
 
 The reader refers to a description of the format, but does not say where it is.
+- [mulfile](https://github.com/matkrin/mulfile/blob/e8f70c270bf07ee2bf9bc4bff4f79211a71e77ae/README.rst): a reader in Python. Its readme says that the files come from SpecsProbe, the program for the SPM 150 Aarhus microscope of SPECS
 
 ## Samples
 
-None recorded yet.
+From the tests of mulfile:
+
+- [`test_single_image.mul`](https://github.com/matkrin/mulfile/blob/e8f70c270bf07ee2bf9bc4bff4f79211a71e77ae/tests/test_files/test_single_image.mul) (524,800 bytes)
+- [`test_mul.mul`](https://github.com/matkrin/mulfile/blob/e8f70c270bf07ee2bf9bc4bff4f79211a71e77ae/tests/test_files/test_mul.mul) (2,098,048 bytes)
 
 ## Original software
 
-None recorded yet.
+Not found. The program is SpecsProbe by SPECS, says the readme of mulfile. archive.org and the web were searched.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Xbox font (XTF)
@@ -48,11 +48,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+From the Dashboard 5960:
+
+- [`Xbox.xtf`](https://archive.org/download/xbox-dashboard-5960/Xbox%20Dashboard%205960.zip/Xbox.xtf) (15,613,736 bytes)
+- [`XBox Book.xtf`](https://archive.org/download/xbox-dashboard-5960/Xbox%20Dashboard%205960.zip/XBox%20Book.xtf) (17,068,868 bytes)
+- [`fonts/Xbox.xtf`](https://archive.org/download/xbox-dashboard-5960/Xbox%20Dashboard%205960.zip/fonts%2FXbox.xtf) (19,124,720 bytes)
+- [`fonts/XBox Book.xtf`](https://archive.org/download/xbox-dashboard-5960/Xbox%20Dashboard%205960.zip/fonts%2FXBox%20Book.xtf) (14,440,996 bytes)
 
 ## Original software
 
-None recorded yet.
+- [Xbox Dashboard 5960](https://archive.org/details/xbox-dashboard-5960), Microsoft, the files of the Dashboard for the first Xbox
 
 ## Related formats
 

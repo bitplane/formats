@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "original software", "documentation"]
 ---
 
 # Zeiss SEM images
@@ -48,11 +48,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [`test.tif`](https://github.com/ks00x/zeiss_tiff_meta/blob/486d9ebc2574e9d6f58eb50d2f3574c632d2169f/zeisstiffmeta/test.tif) (892,678 bytes), the test picture of a reader
 
 ## Original software
 
-None recorded yet.
+Not found. SmartSEM, the program of the microscopes, is not on archive.org, and the [software page of Zeiss](https://www.zeiss.com/microscopy/en/products/software.html) does not name it among its downloads.
 
 ## Related formats
 

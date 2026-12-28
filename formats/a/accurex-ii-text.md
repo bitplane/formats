@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org and the web were searched for the microscope and its software.
 
 ## Related formats
 

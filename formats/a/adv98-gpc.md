@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["idesGPC"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # PC-98 GPC (GPC, GPA)
@@ -58,7 +58,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Can Can Bunny IDES](https://archive.org/details/can-can-bunny-ides), 1992, disc and floppy disk
+- [Gokuraku Mandara](https://archive.org/details/gokuraku-mandara-pc98), FairyTale, October 1993, floppy disks
+- [Virtuacall](https://archive.org/details/virtuacall), FairyTale, February 1995, floppy disks
+
+Games for the PC-98, for adults. Not checked that they have this format.
 
 ## Related formats
 

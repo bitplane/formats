@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched for Guren, the game that GARbro names, and for the maker.
 
 ## Related formats
 

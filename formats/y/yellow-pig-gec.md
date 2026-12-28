@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched for the maker and for the games that GARbro names.
 
 ## Related formats
 

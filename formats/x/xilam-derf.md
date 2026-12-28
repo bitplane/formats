@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # DERF film (Xilam)
@@ -50,7 +50,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Stupid Invaders, demo](https://archive.org/details/StupidInvadersDemo), Xilam, 2001, Windows, installer
+- [Stupid Invaders](https://archive.org/details/stupid-invaders-german-deutsch), 2000, Windows, German, images of the four CDs
 
 ## Related formats
 

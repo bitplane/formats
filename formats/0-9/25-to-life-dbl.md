@@ -6,9 +6,9 @@ kinds: ["texture"]
 extensions: ["dbl"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Avalanche Software", "Ritual Entertainment"]
+first_released: "<=2005"
+date_basis: "sourced limit: a prototype of the game of 8 December 2005"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # 25 to Life DBL texture
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [25 to Life](https://archive.org/details/25toLife20051208), prototype of 8 December 2005, for the Xbox. Not checked that it has this format.
 
 ## Related formats
 
@@ -97,6 +97,7 @@ The reader doubles the opacity, so 128 is the full value.
 
 ## Sources
 
-- Date: no source
+- Date: [25 to Life, prototype](https://archive.org/details/25toLife20051208), 8 December 2005, on archive.org
 - [`Viewer_DBL_DBLTEX`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_DBL_DBLTEX.java)
 - [`Plugin_DBL`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_DBL.java)
+- [Wikipedia, "25 to Life"](https://en.wikipedia.org/wiki/25_to_Life): the makers

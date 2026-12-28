@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Agat FIL picture
@@ -62,11 +62,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+No FIL files were found. Three disks with pictures of 256 × 256 dots from 1993 are in [`USNZXGR.rar`](http://agatcomp.ru/agat/Software/Graphic/UsnZxGr/USNZXGR.rar) (876,336 bytes), as disk images; their [page](http://agatcomp.ru/agat/Software/Graphic/UsnZxGr.shtml) (Russian) describes them.
 
 ## Original software
 
-None recorded yet.
+FIL files are made on a PC, by [Fil Converter](https://github.com/snake-scaly/filconv/tree/a42f1758ce4b7482a722783d129a576db2dbcd1f), source, for Windows. The pictures inside come from drawing programs of the Agat, which stand on [a page of agatcomp.ru](http://agatcomp.ru/agat/Software/Graphic.shtml) (Russian) as archives with disk images:
+
+- [MouseGraf](http://agatcomp.ru/agat/Software/Graphic/MouseGraf.shtml), 1991 to 1994: [`MOUSEGRAF.rar`](http://agatcomp.ru/agat/Software/Graphic/MouseGraf/MOUSEGRAF.rar) (931,497 bytes)
+- [Markis](http://agatcomp.ru/agat/Software/Graphic/Markis.shtml): [`MARKIS.rar`](http://agatcomp.ru/agat/Software/Graphic/Markis/MARKIS.rar) (251,404 bytes)
 
 ## Related formats
 

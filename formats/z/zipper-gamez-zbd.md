@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Zipper Interactive game world (gamez.zbd)
@@ -59,11 +59,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [`GAME/ZBD/PLANES.ZBD`](https://archive.org/download/cri_ski_oem_ger/C_SKIES.iso/GAME%2FZBD%2FPLANES.ZBD) (6,083,868 bytes), from Crimson Skies
+- [`3485_ZBD.rar`](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/file/3485_ZBD.rar) (92,999 bytes): a `.zbd` file from MechWarrior 3, from a [topic of the XeNTaX forum](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Humble%20Request%20For%20.zbd%20File%20Format%20Support_5101.md). Not checked which kind it is
 
 ## Original software
 
-None recorded yet.
+- [Recoil, demo](https://archive.org/details/RecoilDemo), Zipper Interactive, 1999, Windows, installer
+- [Crimson Skies, demo](https://archive.org/details/CrimsonSkiesDemo), Zipper Interactive and Microsoft, 2000, Windows, installer
+- [Crimson Skies](https://archive.org/details/cri_ski_oem_ger), 2000, Windows, German disc
+- [MechWarrior 3](https://archive.org/details/MechWarrior_3_USA), Windows, American disc
+- [MechWarrior 3: Pirate's Moon](https://archive.org/details/Nova_MechWarrior3PM_USA), Windows, American disc
 
 ## Related formats
 

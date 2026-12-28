@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # ZyX SPL tiled picture
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Ikazuchi no Senshi Raidy](https://archive.org/details/zyx-ikazuchi-no-senshi-raidy), ZyX, 1996, Windows, for adults. Changed copy: patched for newer Windows in 2023; no unchanged copy was found
+- [Ikazuchi no Senshi Raidy 2](https://archive.org/details/zyx-ikazuchi-no-senshi-raidy-2), ZyX, Windows, for adults. Changed copy: made to run on newer Windows; no unchanged copy was found
+
+Not checked that they have this format.
 
 ## Related formats
 

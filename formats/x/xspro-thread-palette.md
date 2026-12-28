@@ -5,7 +5,7 @@ also_known_as: ["RNG"]
 kinds: ["document, catalogue or container"]
 extensions: ["rng"]
 mime_types: []
-platforms: []
+platforms: ["Windows", "macOS"]
 developers: ["DP Software"]
 first_released: ""
 date_basis: "no source"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # XSPro thread palette (RNG)
@@ -53,7 +53,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [XSPro demo](https://www.dpsoftware.com/xspro/xsplatdemo.exe), DP Software, April 2025, Windows (22,407,336 bytes). It shows all editions, but does not save
+- [Downloads of the maker](https://www.dpsoftware.com/downloads/), also a demo for the Mac
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Yuke's YOBJ model
@@ -53,11 +53,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [`10021_import-rumble-roses-ps2-2011-11-06.rar`](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/file/10021_import-rumble-roses-ps2-2011-11-06.rar) (66,666 bytes): a sample model from *Rumble Roses* on the PlayStation 2, with notes for a hex editor, from a [topic of the XeNTaX forum](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/%2420%20for%20importerexporter%20for%20PS2%20YOBJ%20model%20format_13544.md)
 
 ## Original software
 
-None recorded yet.
+- [Rumble Roses](https://archive.org/details/rumble-roses-usa), Yuke's and Konami, PlayStation 2, American disc
+- [WWE SmackDown! vs. Raw](https://archive.org/details/wwe-smack-down-vs.-raw-europe-beta), Yuke's, PlayStation 2, public beta of August 2004
 
 ## Related formats
 

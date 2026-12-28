@@ -6,9 +6,9 @@ kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: []
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Spellbound Entertainment"]
+first_released: "1998"
+date_basis: "sourced: the game came out in August 1998"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["documentation"]
 ---
 
 # Airline Tycoon GLI picture
@@ -47,11 +47,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+From the Polish disc, folder `DATA/GLI`:
+
+- [`ANA1.GLI`](https://archive.org/download/airline-tycoon-pl-redump/AirlineTycoon.iso/DATA%2FGLI%2FANA1.GLI) (31,949 bytes)
+- [`AMSTER1.GLI`](https://archive.org/download/airline-tycoon-pl-redump/AirlineTycoon.iso/DATA%2FGLI%2FAMSTER1.GLI) (35,305 bytes)
+- [`ADRESSEN.GLI`](https://archive.org/download/airline-tycoon-pl-redump/AirlineTycoon.iso/DATA%2FGLI%2FADRESSEN.GLI) (98,257 bytes)
 
 ## Original software
 
-None recorded yet.
+- [Airline Tycoon](https://archive.org/details/airline-tycoon-pl-redump), Spellbound, 1999, Windows, Polish, disc image
+- [Airline Tycoon Evolution](https://archive.org/details/airline-tycoon-evolution-poland), Windows, Polish, disc image
 
 ## Related formats
 
@@ -86,6 +91,6 @@ A pixel has 5 bits of blue in the lowest bits, then 6 of green and 5 of red.
 
 ## Sources
 
-- Date: no source
+- Date: [Wikipedia, "Airline Tycoon"](https://en.wikipedia.org/wiki/Airline_Tycoon)
 - [Game Extractor, `Viewer_GLI_GLIB_IMG.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_GLI_GLIB_IMG.java)
 - [XeNTaX wiki backup, page "GRAF:Airline Tycoon"](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/XentaxWiki-20230130220202.xml)

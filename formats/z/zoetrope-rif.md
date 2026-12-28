@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org, Aminet and the web were searched for the program.
 
 ## Related formats
 

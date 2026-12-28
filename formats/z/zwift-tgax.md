@@ -5,7 +5,7 @@ also_known_as: ["ZTX"]
 kinds: ["texture"]
 extensions: ["tgax", "ztx"]
 mime_types: []
-platforms: []
+platforms: ["Windows", "macOS", "iOS", "Android", "Apple TV"]
 developers: ["Zwift"]
 first_released: ">=2014"
 date_basis: "sourced limit: the year in which the company was founded"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "platform", "original software", "versions"]
+needs: ["date", "samples", "versions"]
 ---
 
 # TGAX and ZTX textures (Zwift)
@@ -56,7 +56,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Zwift](https://www.zwift.com/download), the current program for all its platforms
 
 ## Related formats
 

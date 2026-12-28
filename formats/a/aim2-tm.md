@@ -6,9 +6,9 @@ kinds: ["raster", "texture"]
 extensions: ["tm"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["SkyRiver Studios"]
+first_released: "<=2007"
+date_basis: "sourced limit: the release date of the game at Steam"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # A.I.M. 2 TM texture
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The game is still sold:
+
+- [A.I.M. 2: Clan Wars](https://www.gog.com/en/game/aim_2_clan_wars) at GOG
+- [A.I.M. 2: Clan Wars](https://store.steampowered.com/app/289180) at Steam
 
 ## Related formats
 
@@ -79,5 +82,5 @@ A 16-bit pixel has 4 bits each for blue, green, red and opacity, from the lowest
 
 ## Sources
 
-- Date: no source
+- Date: [A.I.M. 2: Clan Wars](https://store.steampowered.com/app/289180) at Steam: 18 August 2007
 - [Game Extractor, `Viewer_PAK_SGMF_TM.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_PAK_SGMF_TM.java)

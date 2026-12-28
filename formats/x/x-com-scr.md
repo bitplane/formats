@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation"]
 ---
 
 # X-COM SCR and DAT picture
@@ -51,11 +51,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+From the demos, folder `UFOGRAPH`:
+
+- [`TAC00.SCR`](https://archive.org/download/XCOMUFODefense_1020/UFO.ZIP/UFOGRAPH%2FTAC00.SCR) (64,000 bytes), UFO Defense
+- [`SPICONS.DAT`](https://archive.org/download/XCOMUFODefense_1020/XCOMDEMO.ZIP/UFOGRAPH%2FSPICONS.DAT) (1,536 bytes), UFO Defense, second demo on the same page
+- [`TAC00.SCR`](https://archive.org/download/XCOMTerrorfromtheDeep_1020/TFTD.ZIP/UFOGRAPH%2FTAC00.SCR) (64,000 bytes), Terror from the Deep
 
 ## Original software
 
-None recorded yet.
+- [X-COM: UFO Defense, demo](https://archive.org/details/XCOMUFODefense_1020), MicroProse, 1994, DOS
+- [X-COM: Terror from the Deep, demo](https://archive.org/details/XCOMTerrorfromtheDeep_1020), MicroProse, 1995, DOS
+- [X-COM: UFO Defense](https://archive.org/details/000754-XComUfoDefense), 1994, DOS, images of the three floppy disks
 
 ## Related formats
 

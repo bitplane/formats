@@ -1777,6 +1777,7 @@
 | <=1995 | [LaTeX-CAD](formats/l/latex-cad.md) | lp sp | vector | open tool |
 | 1995 | [LDraw model and part](formats/l/ldraw.md) | ldr dat mpd | 3D model or scene | open tool |
 | <=1995 | [Lightscape LSA](formats/l/lightscape-lsa.md) | lsa | 3D model or scene | original software |
+| <=1995 | [LinePack (Acorn Replay)](formats/a/acorn-linepack.md) |  | video | open tool |
 | <=1995 | [LivePix and Live Picture project (LPI, FITS)](formats/l/livepix-lpi.md) | lpi fit | document, catalogue or container, raster | original software |
 | 1995 | [Logitech Fotoman PXN](formats/l/logitech-fotoman-pxn.md) | pxn | camera raw | open tool |
 | <=1995 | [LSD film (Whale's Voyage II)](formats/w/whales-voyage-2-lsd.md) | lsd | animation | open tool |
@@ -2342,7 +2343,9 @@
 | <=1997 | [XIFF](formats/x/xiff.md) | xif | fax or scanned page | closed program only |
 | ~1998 | ["2 percent" demo vectors (00X)](formats/t/two-percent-demo-00x.md) | 00x | 3D model or scene | closed program only |
 | ~1998 | [3i SlideBook](formats/0-9/3i-slidebook.md) | sld sldy sldyz | scientific or geospatial | open tool |
+| <=1998 | [Addiction Pinball IMG picture](formats/a/addiction-pinball-img.md) | img | raster, game graphics, sprite or bitmap font | open tool |
 | <=1998 | [ADSC and d*TREK image (SMV)](formats/a/adsc-smv.md) | img smv | scientific or geospatial | open tool |
+| 1998 | [Airline Tycoon GLI picture](formats/a/airline-tycoon-gli.md) |  | raster, game graphics, sprite or bitmap font | open tool |
 | <=1998 | [Alps MD printer raster](formats/a/alps-md.md) |  | raster | nothing found |
 | <=1998 | [Analyze AVW](formats/a/analyze-avw.md) | avw | scientific or geospatial | closed program only |
 | <=1998 | [Apache Havoc textures](formats/a/apache-havoc-textures.md) | bin | texture | open tool |
@@ -3564,6 +3567,7 @@
 | <=2004 | [Yuke's YOBJ model](formats/y/yukes-yobj.md) | yobj ymp | 3D model or scene | open tool |
 | <=2004 | [ZFX model of Stefan Zerbst (ZFX)](formats/z/zerbst-zfx.md) | zfx | 3D model or scene | closed program only |
 | <=2004 | [ZTX textures (Shadowkey)](formats/s/shadowkey-ztx.md) | ztx | texture | open tool |
+| <=2005 | [25 to Life DBL texture](formats/0-9/25-to-life-dbl.md) | dbl | texture | open tool |
 | <=2005 | [AeroFly model (OBJ, TGO)](formats/a/aerofly-model.md) | obj tgo | 3D model or scene | closed program only |
 | 2005 | [Age of Empires III DDT](formats/a/age-of-empires-iii-ddt.md) | ddt | texture | open tool |
 | <=2005 | [Alice 2 model (VFB, VFT, BIN)](formats/a/alice-vfb.md) | vfb vft bin a2w a2c | 3D model or scene | open tool |
@@ -3685,6 +3689,7 @@
 | <=2005 | [WITec WIT](formats/w/witec-wit.md) | wit | scientific or geospatial | open tool |
 | <=2005 | [WSxM data](formats/n/nanotec-wsxm.md) | stp top tom cur | scientific or geospatial | open tool |
 | ~2005 | [Zeiss XRM / TXRM](formats/z/zeiss-xrm-txrm.md) | txm txrm | scientific or geospatial | open tool |
+| <=2006 | [8088 Corruption film (TMV)](formats/0-9/8088-corruption-tmv.md) | tmv | video, text or character art | open tool |
 | <=2006 | [Art Text document](formats/a/art-text-document.md) | artx | vector | original software |
 | <=2006 | [Aston 3PIC](formats/a/aston-3pic.md) | 3pic | raster | original software |
 | <=2006 | [Aston ANK animated object](formats/a/aston-ank.md) | ank ankz | animation | original software |
@@ -3797,6 +3802,7 @@
 | 2006 | [XPS / OpenXPS](formats/x/xps-openxps.md) | xps oxps | vector | library |
 | <=2006 | [Zygo MetroPro DAT](formats/z/zygo-metropro-dat.md) | dat | scientific or geospatial | open tool |
 | <=2007 | [9Dragons model (X3D)](formats/n/nine-dragons-x3d.md) | x3d | 3D model or scene | open tool |
+| <=2007 | [A.I.M. 2 TM texture](formats/a/aim2-tm.md) | tm | raster, texture | open tool |
 | 2007 | [Apple ProRes](formats/p/prores-video.md) |  | video | open tool |
 | 2007 | [ArcPad AXF](formats/a/arcpad-axf.md) | axf | vector, scientific or geospatial | closed program only |
 | <=2007 | [Bishop BSG](formats/b/bishop-bsg.md) | bsg | raster | open tool |
@@ -4995,7 +5001,6 @@
 | 2026 | [ZGS (ZX Graphics Script)](formats/z/zgs-zx-graphics-script.md) | zgs zgt zgp | vector | open tool |
 |  | [.NET Micro Framework TinyFont](formats/t/tinyfnt.md) | tinyfnt | game graphics, sprite or bitmap font | open tool |
 |  | [187 Ride or Die BTX texture](formats/r/ride-or-die-btx.md) | btx | raster, texture | open tool |
-|  | [25 to Life DBL texture](formats/0-9/25-to-life-dbl.md) | dbl | texture | open tool |
 |  | [2FAX font](formats/0-9/2fax-font.md) | fnt | game graphics, sprite or bitmap font | original software |
 |  | [3D Editor scene (Acorn)](formats/0-9/3d-editor-acorn-scene.md) |  | 3D model or scene | original software |
 |  | [3D GameStudio terrain (HMP)](formats/0-9/3d-gamestudio-hmp.md) | hmp | 3D model or scene | open tool |
@@ -5005,9 +5010,7 @@
 |  | [3D World Studio map (3DW)](formats/0-9/3d-world-studio-map.md) | 3dw | 3D model or scene | open tool |
 |  | [3DO stream](formats/0-9/3do-stream.md) | str film stream | video | open tool |
 |  | [3hs Theme (HSTX)](formats/0-9/3hs-theme.md) | hstx | raster, document, catalogue or container | open tool |
-|  | [8088 Corruption film (TMV)](formats/0-9/8088-corruption-tmv.md) | tmv | video, text or character art | open tool |
 |  | [8bit mapped color (CLR)](formats/0-9/8bit-mapped-color.md) | clr | raster | closed program only |
-|  | [A.I.M. 2 TM texture](formats/a/aim2-tm.md) | tm | raster, texture | open tool |
 |  | [AAPP level 1b, 1c and 1d](formats/a/aapp-level-1b.md) | l1a l1b l1c l1d | raster, scientific or geospatial | library |
 |  | [Aaru BM2 picture](formats/a/aaru-bm2.md) | bm2 | raster | open tool |
 |  | [Abel CBF](formats/a/abel-cbf.md) | cbf alp | raster | open tool |
@@ -5027,7 +5030,6 @@
 |  | [Active Soft EDT](formats/a/active-soft-edt.md) | edt | raster | open tool |
 |  | [ActorX skeletal mesh and animation (PSK, PSA)](formats/a/actorx-psk-psa.md) | psk psa pskx | 3D model or scene, animation | open tool |
 |  | [Adafruit GFX font](formats/a/adafruit-gfx-font.md) | h | game graphics, sprite or bitmap font | library |
-|  | [Addiction Pinball IMG picture](formats/a/addiction-pinball-img.md) | img | raster, game graphics, sprite or bitmap font | open tool |
 |  | [Ades skin and theme disk (ASK, ATD)](formats/a/ades-skin.md) | ask atd | document, catalogue or container | closed program only |
 |  | [Adium icon and emoticon packs](formats/a/adium-xtras.md) | adiumicon adiummenubaricons adiumemoticonset | icon or cursor, document, catalogue or container | original software |
 |  | [Adobe After Effects project](formats/a/after-effects-project.md) | aep aepx | animation | library |
@@ -5054,7 +5056,6 @@
 |  | [AI Igo DS graphics (ANCL, ANCG, ANSC, ATEX, BIN)](formats/a/ai-igo-ds-graphics.md) | ancl ancg ansc atex bin r00 | game graphics, sprite or bitmap font, texture | open tool |
 |  | [Aika Online texture (JIT)](formats/a/aika-online-jit.md) | jit | texture | open tool |
 |  | [AIMP skin project (ACSJ)](formats/a/aimp-skin-project.md) | acs5proj | raster, document, catalogue or container | original software |
-|  | [Airline Tycoon GLI picture](formats/a/airline-tycoon-gli.md) |  | raster, game graphics, sprite or bitmap font | open tool |
 |  | [AJPG camera video](formats/a/ajpg-camera-video.md) | avi | video, camera raw | open tool |
 |  | [Akatombo FB picture](formats/a/akatombo-fb.md) | fb | raster | open tool |
 |  | [Alaris VideoGramPiX](formats/a/alaris-videogrampix.md) |  | video | documentation only |
@@ -5860,7 +5861,6 @@
 |  | [LIMG picture (Level-5, Nintendo DS)](formats/l/level-5-limg.md) | cimg | texture | open tool |
 |  | [Linearity Curve](formats/l/linearity-curve.md) | curve vectornator | vector | open tool |
 |  | [Linearity Move animation](formats/l/linearity-move.md) | move | animation | original software |
-|  | [LinePack (Acorn Replay)](formats/a/acorn-linepack.md) |  | video | open tool |
 |  | [LiquidArt image](formats/l/liquidart-image.md) | lai | raster | nothing found |
 |  | [Lispix Ripple](formats/l/lispix-ripple.md) | rpl raw | scientific or geospatial | library |
 |  | [LiteStep Theme](formats/l/litestep-theme.md) | lsz | raster, document, catalogue or container | open tool |

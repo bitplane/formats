@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "original software"]
 ---
 
 # Xbox XMV film
@@ -51,7 +51,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+Not found. The tool that makes these films belonged to Microsoft's development kit for the Xbox, which was not sold to the public. No published copy of it was found on archive.org.
 
 ## Related formats
 

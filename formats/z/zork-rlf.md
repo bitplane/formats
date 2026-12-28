@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # RLF animation (Zork Nemesis, Zork: Grand Inquisitor)
@@ -48,11 +48,18 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+From the two demos:
+
+- [`ZASSETS/THMEA81C.RLF`](https://archive.org/download/Zork_Nemesis_demo/Zork_Nemesis_demo.iso/ZASSETS%2FTHMEA81C.RLF) (20,712 bytes)
+- [`ZASSETS/TH4EA11C.RLF`](https://archive.org/download/Zork_Nemesis_demo/Zork_Nemesis_demo.iso/ZASSETS%2FTH4EA11C.RLF) (49,296 bytes)
+- [`DATA/ZASSETS/UC6EA012.RLF`](https://archive.org/download/ZGIDEMO/ZGI_DEMO.zip/DATA%2FZASSETS%2FUC6EA012.RLF) (14,344 bytes)
+- [`DATA/ZASSETS/GP0AA041.RLF`](https://archive.org/download/ZGIDEMO/ZGI_DEMO.zip/DATA%2FZASSETS%2FGP0AA041.RLF) (71,310 bytes)
 
 ## Original software
 
-None recorded yet.
+- [Zork Nemesis, demo](https://archive.org/details/Zork_Nemesis_demo), Activision, 1996, disc image
+- [Zork: Grand Inquisitor, demo](https://archive.org/details/ZGIDEMO), Activision, 1997, Windows
+- [Zork Nemesis](https://archive.org/details/msdos_Zork_Nemesis_1996), 1996, DOS
 
 ## Related formats
 

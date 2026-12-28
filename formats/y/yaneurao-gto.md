@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched for Seishun Ouka, the game that GARbro names, and for the maker Apple Pie.
 
 ## Related formats
 

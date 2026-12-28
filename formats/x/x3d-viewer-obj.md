@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # X3D viewer object (OBJ)
@@ -52,11 +52,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+None listed one by one. The page of the [HP-UX Porting and Archive Centre](http://hpux.connect.org.uk/hppd/hpux/X11/Viewers/x3d-2.2/) says that the package has several example objects.
 
 ## Original software
 
-None recorded yet.
+- [x3d 2.2](http://hpux.connect.org.uk/hppd/hpux/X11/Viewers/x3d-2.2/) at the HP-UX Porting and Archive Centre, archived there in February 2001. The page has the source and the program for HP-UX 11.00
 
 ## Related formats
 

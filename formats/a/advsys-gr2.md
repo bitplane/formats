@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched for the engine and for the games that GARbro names.
 
 ## Related formats
 

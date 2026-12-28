@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # X-Plane object (OBJ8)
@@ -46,11 +46,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+From the tests of XPlane2Blender, the exporter in X-Plane's own GitHub account:
+
+- [`test_multiple_export_works_simple.obj`](https://github.com/X-Plane/XPlane2Blender/blob/ee03ed6a96601199d7bccf3d65fb1378664e828e/tests/addon/fixtures/test_multiple_export_works_simple.obj) (1,024 bytes)
+- [`test_multiple_export_works_uv_map.obj`](https://github.com/X-Plane/XPlane2Blender/blob/ee03ed6a96601199d7bccf3d65fb1378664e828e/tests/addon/fixtures/test_multiple_export_works_uv_map.obj) (25,011 bytes)
+- [`armature_rotation_arbitrary_axis.obj`](https://github.com/X-Plane/XPlane2Blender/blob/ee03ed6a96601199d7bccf3d65fb1378664e828e/tests/animation/fixtures/TestCase1/armature_rotation_arbitrary_axis.obj) (3,425 bytes)
 
 ## Original software
 
-None recorded yet.
+- [X-Plane 12, free demo](https://www.x-plane.com/desktop/try-it/), Laminar Research, for Windows, macOS and Linux
+- [XPlane2Blender](https://github.com/X-Plane/XPlane2Blender/blob/ee03ed6a96601199d7bccf3d65fb1378664e828e/README.md), the export add-on for Blender, source
 
 ## Related formats
 

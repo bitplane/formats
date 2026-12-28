@@ -6,9 +6,9 @@ kinds: ["video"]
 extensions: []
 mime_types: []
 platforms: ["RISC OS"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Henrik Bjerregaard Pedersen"]
+first_released: "<=1995"
+date_basis: "sourced limit: the date of the program for it on a CD, 12 September 1995"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # LinePack (Acorn Replay)
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [CineClips](https://archive.org/details/cdrom-riscos-cineclips), Oregan Software Developments, 1995, for RISC OS. The folder `EXTRAS/ARMOVIE/_ARMOVIE/DECOMP800` has the programs that pack and unpack this format: [`COMPRESS`](https://archive.org/download/cdrom-riscos-cineclips/CINECLIPS.iso/EXTRAS%2FARMOVIE%2F_ARMOVIE%2FDECOMP800%2FCOMPRESS) (1,828 bytes) and [`DECOMPRESS`](https://archive.org/download/cdrom-riscos-cineclips/CINECLIPS.iso/EXTRAS%2FARMOVIE%2F_ARMOVIE%2FDECOMP800%2FDECOMPRESS) (900 bytes)
 
 ## Related formats
 
@@ -78,5 +78,6 @@ The data are numbers v of 2 bytes, low byte first. If the highest bit is 0, v is
 
 ## Sources
 
-- Date: no source
+- Date: [CineClips CD](https://archive.org/details/cdrom-riscos-cineclips), 1995, on archive.org: folder `EXTRAS/ARMOVIE/_ARMOVIE/DECOMP800`
 - [`linepack.rs`](https://git.nihav.org/?p=nihav.git;a=blob;f=nihav-acorn/src/codecs/linepack.rs)
+- [MultimediaWiki, "ARMovie"](https://wiki.multimedia.cx/index.php/ARMovie): the author

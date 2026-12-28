@@ -6,9 +6,9 @@ kinds: ["video", "text or character art"]
 extensions: ["tmv"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Jim Leonard"]
+first_released: "<=2006"
+date_basis: "sourced limit: a description of the data was published on 24 January 2006"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "samples", "original software"]
 ---
 
 # 8088 Corruption film (TMV)
@@ -44,6 +44,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - FFmpeg, [`tmv.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/tmv.c): reader of the file
 - FFmpeg, [`tmv.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/tmv.c): how a picture is drawn
+- [8088 Corruption Data Format](https://multimedia.cx/eggs/8088-corruption-data-format/), by Multimedia Mike: a short description of the data, with a [player in C](https://multimedia.cx/sdl-corruption/)
+- [8088 Corruption Explained](https://archive.org/details/8088CorruptionExplained), 2007, film of a talk in which the author explains the method
 
 ## Samples
 
@@ -51,7 +53,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found on archive.org. The author's own site refuses automated readers, so it was not looked at.
+
+- [8088 Domination](https://archive.org/details/8088-domination-party-version), 2014, DOS, is the program that came after it. Its films are XDV files, not this format
 
 ## Related formats
 
@@ -85,6 +89,6 @@ This rests on one reader. No search for a second one was made.
 
 ## Sources
 
-- Date: no source
+- Date: [Multimedia Mike, "8088 Corruption Data Format"](https://multimedia.cx/eggs/8088-corruption-data-format/), 24 January 2006
 - FFmpeg, [`tmv.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/tmv.c): the name of the format
 - [`tmv.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/tmv.c)

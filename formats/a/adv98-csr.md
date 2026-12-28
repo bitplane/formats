@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # PC-98 CSR mouse cursors
@@ -53,7 +53,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Can Can Bunny IDES](https://archive.org/details/can-can-bunny-ides), 1992, disc and floppy disk
+- [Gokuraku Mandara](https://archive.org/details/gokuraku-mandara-pc98), FairyTale, October 1993, floppy disks
+- [Virtuacall](https://archive.org/details/virtuacall), FairyTale, February 1995, floppy disks
+
+Games for the PC-98, for adults. Not checked that they have this format.
 
 ## Related formats
 

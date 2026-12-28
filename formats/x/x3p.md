@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # X3P (ISO 5436-2, ISO 25178-72)
@@ -49,11 +49,21 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+The example files of the openGPS project, in the tests of a library:
+
+- [`ISO5436-sample1.x3p`](https://github.com/aschet/x3pio/blob/b326855024395896532c0dec621ef1c8704c6a0e/tests/interop_samples/opengps/ISO5436-sample1.x3p) (2,712 bytes)
+- [`ISO5436-sample1_bin.x3p`](https://github.com/aschet/x3pio/blob/b326855024395896532c0dec621ef1c8704c6a0e/tests/interop_samples/opengps/ISO5436-sample1_bin.x3p) (2,881 bytes)
+- [`ISO5436-sample2.x3p`](https://github.com/aschet/x3pio/blob/b326855024395896532c0dec621ef1c8704c6a0e/tests/interop_samples/opengps/ISO5436-sample2.x3p) (1,793 bytes)
+- [`ISO5436-sample4.x3p`](https://github.com/aschet/x3pio/blob/b326855024395896532c0dec621ef1c8704c6a0e/tests/interop_samples/opengps/ISO5436-sample4.x3p) (2,493 bytes)
+
+Real measurements:
+
+- [Sample files of the openGPS project](https://sourceforge.net/projects/open-gps/files/Sample-Files/): a ZIP file by NanoFocus, June 2011. The project says that they are untested
+- [NIST Ballistics Toolmark Research Database](https://tsapps.nist.gov/nrbtd/home/dataformat): bullets and cartridge cases as X3P
 
 ## Original software
 
-None recorded yet.
+- [openGPS SDK 0.2.261](https://sourceforge.net/projects/open-gps/files/openGPS%20SDK/Win32%20V0.2.261/), October 2009, for Windows
 
 ## Related formats
 

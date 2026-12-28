@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # XYZprinting print file (3W)
@@ -59,7 +59,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [XYZware Pro 1.1.28.1](https://archive.org/details/xyzware-pro-v-1.1.28.1), XYZprinting, Windows, for the da Vinci 1.0 Pro
+- [XYZmaker Suite 1.1.5](https://archive.org/details/xyzmaker-suite-1.1.5-1-b-14690), XYZprinting, Windows
+
+The maker's old web address, xyzprinting.com, now shows another site.
 
 ## Related formats
 

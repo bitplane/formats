@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # ZSK USA embroidery
@@ -54,7 +54,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [EPCwin 7.1](https://www.zsk.de/upload/EPCwin71/EPCwin7-10-CD-Image.zip) (346,494,050 bytes), ZSK, Windows
+- [EPCwin 6.0.6](https://www.zsk.de/upload/Update6x/UpdateNormal/EPCwinInstallation_060006.zip) (129,903,674 bytes)
+
+Both stand on the maker's [download page](https://www.zsk.de/en/software/epc-win/epcwin-download/). The program needs a USB dongle. Not checked that it writes this format.
 
 ## Related formats
 

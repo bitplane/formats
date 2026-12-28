@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Youyou Kengeki Musou model (MDL)
@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Youyou Kengeki Musou](https://archive.org/details/youyou-kengeki-musou-japan), Ankake Spa, Windows, disc image
 
 ## Related formats
 

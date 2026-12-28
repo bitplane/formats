@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Xuse 4AG obfuscated PNG
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Omoide no Photograph](https://archive.org/details/omoide-no-photograph), Xuse, 1999, Windows, for adults. Changed copy: patched for newer Windows in 2022; no unchanged copy was found. Not checked that it has this format.
 
 ## Related formats
 

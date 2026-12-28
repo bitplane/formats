@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Zero Engine model (MSH)
@@ -51,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The tools for people who make their own maps, Star Wars: Battlefront II Mod Tools, came out free of charge as a beta in [February 2006](https://worthplaying.com/article/2006/2/21/news/31247-star-wars-battlefront-ii-mod-tools-beta-available-now). A [site with their documentation](https://sites.google.com/site/swbf2modtoolsdocumentation) names places to download them. Those were not checked.
+
+- [XSI2MSHExporter](https://github.com/Acewell/XSI2MSHExporter/tree/d84f8272305b6a427581a21d4c01af19a0628952), the source of Pandemic's export program for Softimage XSI
 
 ## Related formats
 

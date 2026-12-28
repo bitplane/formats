@@ -6,9 +6,9 @@ kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["img"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Team17"]
+first_released: "<=1998"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Addiction Pinball IMG picture
@@ -50,7 +50,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Addiction Pinball, demo](https://archive.org/details/PINBALL), Team17, 1998, Windows
+- [Addiction Pinball](https://archive.org/details/addiction_pinball_team17), Team17, 1998, Windows, disc image
 
 ## Related formats
 
@@ -87,5 +88,5 @@ Some pictures hold depth values instead of colours. Their names contain "depth".
 
 ## Sources
 
-- Date: no source
+- Date: [Addiction Pinball](https://archive.org/details/addiction_pinball_team17), 1998, on archive.org
 - [Game Extractor, `Viewer_ANB_LZPK_IMG_IMG.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_ANB_LZPK_IMG_IMG.java)

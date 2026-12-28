@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # AGSI TIL tiled picture
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Majokko a la Mode: Majo no Natsuyasumi](https://archive.org/details/majokabe), F&C, February 2004, Windows, edition for all, disc image. Not checked that it has this format.
 
 ## Related formats
 

@@ -54,7 +54,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None found.
+Not found. archive.org was searched. An advertisement in [ST Magazine 14](https://archive.org/details/st-magazine-014) of November 1987 offers the program for 495 francs.
 
 ## Related formats
 
