@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: []
 mime_types: []
 platforms: ["Neo Geo Pocket", "Neo Geo Pocket Color"]
-developers: []
+developers: ["SNK"]
 first_released: "<=1999"
 date_basis: "sourced limit: the year the console with colours came out"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Neo Geo Pocket Color tile
@@ -45,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Console Graphics Document](https://mrclick.zophar.net/TilEd/download/consolegfx.txt), chapter 9
 - SuperFamiconv, [`tile.rs`](https://github.com/Optiroc/SuperFamiconv/blob/54f10893432f14c4fa81d7d8b8e5826f929b5f7f/src/mode/tile.rs) and [`color.rs`](https://github.com/Optiroc/SuperFamiconv/blob/54f10893432f14c4fa81d7d8b8e5826f929b5f7f/src/mode/color.rs)
 - Beetle NeoPop, [`gfx.c`](https://github.com/libretro/beetle-ngp-libretro/blob/a50d5ac288a81f2104ddf43195a4efdd15c72227/mednafen/ngp/gfx.c): an emulator that reads the pixels in the same way
+- [Neo Geo Pocket Development Resources](https://archive.org/details/neopop_source): in `NGPDev COMPLETE.zip` are `K1GETechRef.PDF`, `K2GETechRef.PDF`, `K2GEpal.PDF` and `K2GEres.PDF`, on the picture chips of the two consoles; not read for this page
 
 ## Samples
 
@@ -52,7 +53,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The tool that makers of games used for pictures was not found. Kits for writing programs:
+
+- [Neo Geo Pocket Development Resources](https://archive.org/details/neopop_source), a collection with manuals, a small demo and an emulator with source
+- [Toshiba C compiler 4.23 for the TLCS-900/H](https://archive.org/details/toshiba-cc900-4.23-neo-geo-pocket-tlcs-900h-docs), the compiler for the processor of the console
 
 ## Related formats
 
@@ -70,6 +74,7 @@ None recorded yet.
 
 ## Sources
 
+- Maker: [Wikipedia: Neo Geo Pocket Color](https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color)
 - Date: <https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color>
 - [Console Graphics Document](https://mrclick.zophar.net/TilEd/download/consolegfx.txt)
 - [`tile.rs`](https://github.com/Optiroc/SuperFamiconv/blob/54f10893432f14c4fa81d7d8b8e5826f929b5f7f/src/mode/tile.rs)

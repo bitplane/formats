@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["tex"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Mithis Games"]
 first_released: "<=2004"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Nexus: The Jupiter Incident TEX texture
@@ -50,7 +50,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Nexus: The Jupiter Incident, demo](https://archive.org/details/NexusMP), Windows, 2005
+- [Nexus - The Jupiter Incident](https://store.steampowered.com/app/6420), Windows, at Steam
 
 ## Related formats
 
@@ -83,5 +84,6 @@ The place is usually 103, the length of the header. There the width and the heig
 
 ## Sources
 
+- Maker: [the game at Steam](https://store.steampowered.com/app/6420)
 - Date: <https://en.wikipedia.org/wiki/Nexus:_The_Jupiter_Incident>
 - [`Viewer_TEX_TEX1999C`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_TEX_TEX1999C.java)

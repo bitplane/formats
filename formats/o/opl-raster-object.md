@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["printers"]
-developers: []
+developers: ["Konica Minolta"]
 first_released: "<=2006"
 date_basis: "sourced limit: the copyright line of the free decoder"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation", "developer", "second reader"]
+needs: ["date", "samples", "original software", "documentation", "second reader"]
 ---
 
 # OPL Raster Object (magicolor 2480 MF)
@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The files come from the printer's driver. archive.org was searched on 28 December 2026; it has manuals of this printer, and driver discs only of other magicolor printers. The archive copy of the maker's support page of 2007 shows no list of drivers.
 
 ## Related formats
 
@@ -84,6 +84,7 @@ None recorded yet.
 
 ## Sources
 
+- Maker: [user manual of the magicolor 2480 MF](https://archive.org/details/manualsbase-id-10132)
 - [opldecode.c](https://github.com/OpenPrinting/foo2zjs/blob/3bab462024694eb292d9f6a9ea8db97c9db9a342/opldecode.c)
 - [foo2lava.c](https://github.com/OpenPrinting/foo2zjs/blob/3bab462024694eb292d9f6a9ea8db97c9db9a342/foo2lava.c)
 - [Undocumented Printing](http://web.archive.org/web/2015/http://www.undocprint.org/formats/page_description_languages/opl)

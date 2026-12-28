@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The description names no program or maker, so there was no name to search for.
 
 ## Related formats
 

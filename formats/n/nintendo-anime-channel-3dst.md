@@ -7,8 +7,8 @@ extensions: ["3dst"]
 mime_types: []
 platforms: ["Nintendo 3DS"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=2015"
+date_basis: "sourced limit: a film of the channel recorded in 2015"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["developer", "samples", "original software"]
 ---
 
 # Nintendo Anime Channel texture (3DST)
@@ -54,7 +54,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The program itself was not found; archive.org was searched on 28 December 2026. The films that it showed, which are another format:
+
+- [Nintendo Anime Channel](https://archive.org/details/krbay-nintendo-anime-channel), 2015, films in the Moflex format
 
 ## Related formats
 
@@ -97,7 +99,7 @@ The picture is stored upside down. The 3DS turns it over when it loads it.
 
 ## Sources
 
-- Date: no source
+- Date: [a film of the channel](https://archive.org/details/youtube-qu2lPPSMAb4)
 - <https://github.com/FanTranslatorsInternational/Kuriimu2/blob/8cc3c310a597fdf78209d693c7333009d772c15f/plugins/Nintendo/plugin_nintendo/Images/3dstPlugin.cs>
 - <https://github.com/DaniElectra/3DSTTool/blob/baf24731f91bd44ba3c77ba9b3ebd7df643d86d5/3DSTTool/RGBA8.cs>
 - [`3dst.cs`](https://github.com/FanTranslatorsInternational/Kuriimu2/blob/8cc3c310a597fdf78209d693c7333009d772c15f/plugins/Nintendo/plugin_nintendo/Images/3dst.cs)

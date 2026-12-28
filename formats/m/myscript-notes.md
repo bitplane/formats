@@ -6,7 +6,7 @@ kinds: ["vector"]
 extensions: ["notes"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Vision Objects"]
 first_released: "<=2007"
 date_basis: "sourced limit: the date of the oldest program that has it"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "specification", "documentation", "original software"]
+needs: ["date", "samples", "specification", "documentation"]
 ---
 
 # MyScript Notes page
@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Intellipen Manual and Disk Archive](https://archive.org/details/intellipen-archive), 2008: the CD of MyScript Notes 2.2 for Windows, as it came with the Intellipen digital pen, in the folder `MyScript Notes 2.2 Disk (MS2201)`, and the pen's own software and manual
 
 ## Related formats
 
@@ -83,6 +83,7 @@ The first number of a stroke looks like a colour with opacity, red, green and bl
 
 ## Sources
 
+- Maker: [Intellipen Manual and Disk Archive](https://archive.org/details/intellipen-archive)
 - Date: the year in TopScribe's source; MyScript Notes itself is older.
 - [TopScribe's reader](https://sourceforge.net/p/topscribe/code/14/tree/trunk/TopScribe/source/net/sf/topscribe/NotesParser.java)
 - [TopScribe's page](https://topscribe.sourceforge.net/)

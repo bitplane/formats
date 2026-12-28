@@ -6,9 +6,9 @@ kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["spri"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Disney Interactive"]
+first_released: "<=1998"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["documentation"]
 ---
 
 # My Disney Kitchen SPRI picture
@@ -46,11 +46,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- On the disc `MDKitchen.iso` of the first item below, in `MDKitchen/Assets`: 58 files with the ending `.shop`, the kind that Game Extractor opens to show such pictures, for example `GMG.shop` and `MAC.shop`
 
 ## Original software
 
-None recorded yet.
+- [My Disney Kitchen](https://archive.org/details/my-disney-kitchen-d2654-1998), Windows, 1998, image of the CD
+- [My Disney Kitchen](https://archive.org/details/MDKitchen), Windows, 1998
+- [My Disney Kitchen](https://archive.org/details/MyDisneyKitchenDisneyInteractive1998), Windows; its page says 2002
+- [My Disney Kitchen](https://archive.org/details/psx_diskitch), PlayStation, 2002
 
 ## Related formats
 
@@ -89,5 +92,5 @@ The number is used as it is; nothing is added to it.
 
 ## Sources
 
-- Date: no source
+- Date, maker: [My Disney Kitchen at archive.org](https://archive.org/details/my-disney-kitchen-d2654-1998)
 - [Game Extractor, `Viewer_SHOP_SPRI_IRPS.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_SHOP_SPRI_IRPS.java)

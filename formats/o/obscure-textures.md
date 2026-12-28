@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["dic", "dip", "xbr", "hvi", "hvt"]
 mime_types: []
 platforms: ["Windows", "Xbox", "PlayStation 2", "PlayStation Portable", "Wii", "PlayStation 3", "Xbox 360"]
-developers: []
+developers: ["Hydravision Entertainment", "Mighty Rocket Studio"]
 first_released: "<=2004"
 date_basis: "sourced limit: the year of the first game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Obscure textures (DIC, DIP, XBR, HVI, HVT)
@@ -62,7 +62,14 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Final Exam, demo](https://store.steampowered.com/app/237130), Windows, at Steam, 2013
+- [Final Exam](https://store.steampowered.com/app/233190), Windows, at Steam, 2013
+- [Obscure](https://store.steampowered.com/app/254460), Windows, at Steam
+- [Obscure II](https://store.steampowered.com/app/254480), Windows, at Steam
+- [ObsCure](https://archive.org/details/obscure-cn-2006-win-1.0), Windows, 2006, Chinese
+- [Obscure II](https://archive.org/details/obscure-ii.-pl), Windows, 2008, Polish
+- [ObsCure](https://archive.org/details/ObsCure_USA), USA
+- [Obscure: The Aftermath](https://archive.org/details/obscure-the-aftermath-usa), PlayStation 2, 2008, USA
 
 ## Related formats
 
@@ -129,6 +136,7 @@ On the Xbox 360 the pixels are at 0x84, in the mixed order of its graphics chip,
 
 ## Sources
 
+- Makers: [Obscure](https://store.steampowered.com/app/254460) and [Final Exam](https://store.steampowered.com/app/233190) at Steam
 - Date: <https://en.wikipedia.org/wiki/ObsCure>
 - [`texDict.py` of zwoBlender](https://github.com/Al-Hydra/zwoBlender/blob/c93c3f7a031e97c1faa4d4e08442b61102394284/zwoLib/texDict.py)
 - [`dic.rs`](https://github.com/Kapie77/Obscure-Explorer/blob/e9d88293a1a3e3ebe9fcf3a427c359745059d9c9/crates/textures/src/dic.rs)

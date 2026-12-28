@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: []
 mime_types: []
 platforms: ["PC Engine"]
-developers: []
+developers: ["Hudson Soft", "NEC"]
 first_released: "<=1987"
 date_basis: "sourced limit: the year the console came out"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # PC Engine sprite
@@ -45,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - Beetle PCE Fast, [`vdc.c`](https://github.com/libretro/beetle-pce-fast-libretro/blob/2e08e70fdb558ad865b738d48ffab5b03c4716e7/mednafen/pce_fast/vdc.c): an emulator
 - SuperFamiconv, [`tile.rs`](https://github.com/Optiroc/SuperFamiconv/blob/54f10893432f14c4fa81d7d8b8e5826f929b5f7f/src/mode/tile.rs) and [`color.rs`](https://github.com/Optiroc/SuperFamiconv/blob/54f10893432f14c4fa81d7d8b8e5826f929b5f7f/src/mode/color.rs)
 - [Console Graphics Document](https://mrclick.zophar.net/TilEd/download/consolegfx.txt), chapter 6: the tiles of the background
+- [PC Engine Developer Documentation](https://archive.org/details/PCEDev), NEC and Hudson, in English: among them a manual of the picture chip; not read for this page
 
 ## Samples
 
@@ -52,7 +53,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+A kit for writing programs that the public could buy. Whether it has a tool for sprites was not checked:
+
+- [Develo Starter Kit: Assembler-hen](https://archive.org/details/develo-starter-kit-assembler-hen), Tokuma Shoten, 1996, for PC-9801 and MSX with a disc for the PC Engine
+- [Develo Book: Assembler](https://archive.org/details/develo-book-assembler-nec-pc-engine), the book, 1996
 
 ## Related formats
 
@@ -72,6 +76,7 @@ A colour in a palette has 2 bytes, low byte first: 7 unused bits, then 3 bits ea
 
 ## Sources
 
+- Makers: [Wikipedia: TurboGrafx-16](https://en.wikipedia.org/wiki/TurboGrafx-16)
 - Date: <https://en.wikipedia.org/wiki/TurboGrafx-16>
 - [`vdc.c`](https://github.com/libretro/beetle-pce-fast-libretro/blob/2e08e70fdb558ad865b738d48ffab5b03c4716e7/mednafen/pce_fast/vdc.c)
 - [`tile.rs`](https://github.com/Optiroc/SuperFamiconv/blob/54f10893432f14c4fa81d7d8b8e5826f929b5f7f/src/mode/tile.rs)

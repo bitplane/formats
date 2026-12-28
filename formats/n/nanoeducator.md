@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched on 28 December 2026 for the name. The site of the maker NT-MDT, ntmdt-si.com, refuses automatic readers and was not read.
 
 ## Related formats
 

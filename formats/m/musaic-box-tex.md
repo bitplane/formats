@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["texture"]
 extensions: []
 mime_types: []
-platforms: ["PC"]
-developers: []
-first_released: ""
-date_basis: "no source"
+platforms: ["Windows"]
+developers: ["KranX Productions"]
+first_released: "<=2008"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["samples", "specification"]
 ---
 
 # Musaic Box texture
@@ -50,7 +50,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Musaic Box, test version](https://archive.org/details/musaic-box-focus-test-russian), Windows, 23 May 2008, before the release
+- [Musaic Box](https://archive.org/details/Musaic_Box-DE-trgf), Windows, 2008, German; it holds the archive `bam-musaic.bin`
 
 ## Related formats
 
@@ -76,5 +77,5 @@ Numbers have 4 bytes, the low byte first.
 
 ## Sources
 
-- Date: no source
+- Date, maker: [Musaic Box at archive.org](https://archive.org/details/Musaic_Box-DE-trgf)
 - [`Viewer_DAT_KYRA_TEX`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_DAT_KYRA_TEX.java)

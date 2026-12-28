@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["ZX Spectrum"]
 developers: []
 first_released: "?1995"
-date_basis: "unsourced estimate"
+date_basis: "estimate: without a source"
 registry_ids:
   just_solve: "Multicolor (ZX Spectrum)"
   pronom: []
@@ -59,7 +59,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched on 28 December 2026 for editors of such screens and gave none. No source names the program that first wrote these files; SpectraLab, listed above, is a later editor.
 
 ## Related formats
 
@@ -80,7 +80,6 @@ The 8×4 kind has 1,536 bytes of colours: 48 rows of 32 bytes, each byte for 8×
 
 ## Sources
 
-- Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Multicolor_(ZX_Spectrum)), CC0
 - [recoil: `recoil.fu` line 6705](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L6705)
 - [zx-image: `multicolor.md`](https://github.com/moroz1999/zx-image/blob/0cc993f84272e0e79fb839ce004ce1cf86b07217/docs/formats/multicolor.md)

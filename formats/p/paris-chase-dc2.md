@@ -6,9 +6,9 @@ kinds: ["raster", "texture"]
 extensions: ["dct"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Team6 Game Studios"]
+first_released: "<=2006"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["samples", "documentation"]
 ---
 
 # DC2 texture (Paris Chase)
@@ -51,7 +51,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Paris Chase](https://archive.org/details/paris-chase_202502), Windows, 2006, Italian, image of the disc
+- [Paris Chase](https://archive.org/details/parischase_revistabilliken), Windows, 2007, disc of an Argentine magazine
 
 ## Related formats
 
@@ -90,5 +91,5 @@ Numbers have the low byte first.
 
 ## Sources
 
-- Date: no source
+- Date, maker: [Paris Chase at archive.org](https://archive.org/details/paris-chase_202502)
 - [Game Extractor, `Viewer_DCT_DC2.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_DCT_DC2.java)

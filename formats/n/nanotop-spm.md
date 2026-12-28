@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["scientific or geospatial"]
 extensions: ["spm"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Microtestmachines"]
 first_released: "<=2006"
 date_basis: "sourced limit: the copyright year in Gwyddion's reader"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation", "developer"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Nanotop SPM
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [The maker's page of programs](http://web.archive.org/web/20160927013806/http://microtm.com/download/downloadsw.htm), archive copy of 2016, for the microscope NT-206: the control program SurfaceScan and the viewers SurfaceView 1.0 and SurfaceXplorer 1.1.5, for Windows 98SE to XP. The site is gone, and no copy of the programs themselves was found; that they write this very format is not said there
 
 ## Related formats
 
@@ -74,4 +74,5 @@ None recorded yet.
 
 ## Sources
 
+- Maker, platform: [the maker's page of programs](http://web.archive.org/web/20160927013806/http://microtm.com/download/downloadsw.htm), archive copy
 - Date: [nanotop.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/nanotop.c)

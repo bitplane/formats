@@ -6,7 +6,7 @@ kinds: ["texture", "document, catalogue or container"]
 extensions: []
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Team Ninja"]
 first_released: "<=2009"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Ninja Gaiden DDS archive
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [NINJA GAIDEN Σ2](https://store.steampowered.com/app/1580790), Windows, at Steam, 2021
+- [NINJA GAIDEN 3: Razor's Edge](https://store.steampowered.com/app/1369760), Windows, at Steam, 2021
+- [Ninja Gaiden Sigma 2](https://archive.org/details/ninja-gaiden-sigma-2.-play-station-3), PlayStation 3, 2009
+- [Ninja Gaiden Sigma 2 Plus](https://archive.org/details/NINJA_GAIDEN_SIGMA_2_PLUS_PCSE00233_USA), PlayStation Vita, USA
 
 ## Related formats
 
@@ -68,6 +71,7 @@ A file with 32 bits per pixel that is 256 wide and less than 20 high holds palet
 
 ## Sources
 
+- Maker: [Wikipedia: Ninja Gaiden Sigma 2](https://en.wikipedia.org/wiki/Ninja_Gaiden_Sigma_2)
 - Date: <https://en.wikipedia.org/wiki/Ninja_Gaiden_Sigma_2>
 - [`Viewer_N_DDS_DDS`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_N_DDS_DDS.java)
 - [`Plugin_N`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_N.java)

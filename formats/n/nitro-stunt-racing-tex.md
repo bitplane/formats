@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["tex"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["GameSeed"]
 first_released: "<=2007"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Nitro Stunt Racing TEX texture
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Nitro Stunt Racing](https://archive.org/details/nitro-stunt-racing), Windows, image of the Polish disc, together with Offroad Racers
 
 ## Related formats
 
@@ -77,5 +77,6 @@ Numbers have 4 bytes, the low byte first.
 
 ## Sources
 
+- Maker: [Wikipedia: Nitro Stunt Racing](https://en.wikipedia.org/wiki/Nitro_Stunt_Racing)
 - Date: <https://en.wikipedia.org/wiki/Nitro_Stunt_Racing>
 - [`Viewer_TEX_XET`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_TEX_XET.java)

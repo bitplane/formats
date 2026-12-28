@@ -6,7 +6,7 @@ kinds: ["3D model or scene"]
 extensions: ["mdl"]
 mime_types: []
 platforms: ["iOS"]
-developers: []
+developers: ["Marza Animation Planet"]
 first_released: "<=2012"
 date_basis: "sourced limit: a news report on the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Music Girl Hatsune Miku model (MDL)
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Music Girl Hatsune Miku](https://archive.org/details/com-marza-musicgirl-miku-apk), Android, 2013
+- [Music Girl Hatsune Miku 1.0](https://archive.org/details/com.marza.MusicGirl_Miku_en), Android, English
+- [Music Girl Hatsune Miku 1.0](https://archive.org/details/music_girl_hatsune_miku_1_0_android_2_3_3), Android 2.3.3
+- Changed copy: [Music Girl for Miku](https://archive.org/details/music-girl-for-miku-by-pass), iOS. The copy protection was removed, by its own page; no unchanged copy for iOS was found
 
 ## Related formats
 
@@ -101,5 +104,6 @@ Each texture is a complete [PVR](../p/pvr-texture.md) file with PVRTC compressio
 
 ## Sources
 
+- Maker: [the game at archive.org](https://archive.org/details/com-marza-musicgirl-miku-apk)
 - Date: <https://animenewsnetwork.com/interest/2012-09-19/raise-hatsune-miku-into-a-star-in-new-sega-ios/android-game>
 - [`fmt_MusicGirlForMiku_mdl.py`](https://github.com/mrpostiga/noesis-plugins-official/blob/249d6ed953de3caf40376c8113e2bcd2b7a43a2d/finale00/fmt_MusicGirlForMiku_mdl.py)

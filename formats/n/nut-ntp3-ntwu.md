@@ -7,8 +7,8 @@ extensions: ["nut", "ntxr"]
 mime_types: []
 platforms: ["PlayStation 3", "Wii U", "Xbox 360"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=2008"
+date_basis: "sourced limit: the year of Dragon Ball Z: Burst Limit"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["developer", "samples"]
 ---
 
 # NUT texture package (NTP3, NTWU, NTWD, NTXR)
@@ -60,7 +60,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Games that have such files, by the programs above:
+
+- [Super Smash Bros. for Wii U](https://archive.org/details/super-smash-bros.-for-wii-u-0005000010144-f-00_20251127), Wii U, 2014
+- [Dragon Ball Z: Burst Limit](https://archive.org/details/dragon-ball-z-burst-limit-bles-00231.7z), PlayStation 3, 2008; the program above is for `NTXR`, the kind of the Xbox 360
 
 ## Related formats
 
@@ -118,7 +121,7 @@ If the version is lower than 0x0200 and the file isn't `NTWU`, the place at 0x20
 
 ## Sources
 
-- Date: no source
+- Date: [Wikipedia: Dragon Ball Z: Burst Limit](https://en.wikipedia.org/wiki/Dragon_Ball_Z:_Burst_Limit)
 - [`NUT.cs`](https://github.com/jam1garner/Smash-Forge/blob/5021771aba6266d42ae0b6e81c0bd7a7712d7c34/Smash%20Forge/Filetypes/Textures/NUT.cs)
 - [`NUT.cs`](https://github.com/KillzXGaming/Switch-Toolbox/blob/70aae263da606733e720c97c7dd0e0ae24131594/File_Format_Library/FileFormats/Texture/NUT.cs)
 - [Template for 010 Editor](https://github.com/jam1garner/SSB4-File-Format-Documentation/blob/cfdc5725825e45f742b0e9ced24d5eb6b959e7de/nut.bt)

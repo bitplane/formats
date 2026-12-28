@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["nao"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Concept Scientific Instruments"]
 first_released: "<=2012"
 date_basis: "sourced limit: Gwyddion's news list, which says when the reader was added"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation", "developer"]
+needs: ["date", "samples", "original software", "documentation"]
 ---
 
 # NanoObserver NAO
@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched on 28 December 2026 for the name, and the maker's site was looked at as it is now and as it was in 2010 and 2013. It describes the microscope and offers no program.
 
 ## Related formats
 
@@ -76,5 +76,6 @@ None recorded yet.
 
 ## Sources
 
+- Maker: [the maker's site in 2013](http://web.archive.org/web/20130527010850/http://www.csinstruments.eu:80/), archive copy
 - Date: [Gwyddion's news list](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/NEWS)
 - [nanoobserver.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/nanoobserver.c)

@@ -6,9 +6,9 @@ kinds: ["raster", "texture"]
 extensions: ["p3d", "bmp"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Radical Entertainment"]
+first_released: "<=1999"
+date_basis: "sourced limit: the release of the game, 4 November 1999"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["samples", "documentation"]
 ---
 
 # NHL Championship 2000 P3D picture
@@ -51,7 +51,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [NHL Championship 2000](https://archive.org/details/NHL_Championship_2000_Windows), Windows, image of the CD
+- [NHL Championship 2000](https://archive.org/details/nhl-championship-2000-1999-fox-interactive), Windows, 1999
+- [NHL Championship 2000](https://archive.org/details/foxnhl-2-k), Windows
+- [NHL Championship 2000](https://archive.org/details/psx_nhlchm2k), PlayStation
 
 ## Related formats
 
@@ -79,6 +82,6 @@ The reader steps over all other kinds. Nothing is packed.
 
 ## Sources
 
-- Date: no source
+- Date, maker: [Wikipedia: NHL Championship 2000](https://en.wikipedia.org/wiki/NHL_Championship_2000)
 - [Game Extractor, `Viewer_P3D_NHLChampionship2000.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_P3D_NHLChampionship2000.java)
 - [Game Extractor, `Viewer_P3D_BMP.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_P3D_BMP.java)

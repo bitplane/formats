@@ -6,9 +6,9 @@ kinds: ["3D model or scene"]
 extensions: ["x3d"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: ""
+developers: ["Indy21"]
+first_released: "<=2007"
+date_basis: "sourced limit: the public test of the game in February 2007"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "samples", "original software", "date"]
+needs: ["samples"]
 ---
 
 # 9Dragons model (X3D)
@@ -50,7 +50,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [9Dragons](https://store.steampowered.com/app/390100), Windows, at Steam, free to play: a later edition by Masang Soft. That it still has the same files is not proven
+- [GamesCampus downloaders](https://archive.org/details/GCGamesCampus9DragonsLegendOfEddaShotOnlineDownloaderOnly), 2011: only the small program that fetched the client of 9Dragons, not the client
 
 ## Related formats
 
@@ -83,4 +84,5 @@ Each part:
 
 ## Sources
 
+- Date, maker: [Worthplaying, 8 February 2007](https://worthplaying.com/article/2007/2/8/news/39633-acclaim-opens-9dragons-beta-test-screens/)
 - [`fmt_9Dragon_x3d.py`](https://github.com/mrpostiga/noesis-plugins-official/blob/249d6ed953de3caf40376c8113e2bcd2b7a43a2d/finale00/fmt_9Dragon_x3d.py)

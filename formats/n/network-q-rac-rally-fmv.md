@@ -6,7 +6,7 @@ kinds: ["animation"]
 extensions: []
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Magnetic Fields"]
 first_released: "<=1996"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "extension", "samples", "original software"]
+needs: ["date"]
 ---
 
 # FMV film (Network Q RAC Rally Championship)
@@ -46,11 +46,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- On the disc of the first item below, in `FILES/FMV`: `EURLOGO`, `INGAME1` and others. The names have no ending
 
 ## Original software
 
-None recorded yet.
+- [Network Q RAC Rally Championship](https://archive.org/details/network-q-rac-rally-championship-cdrom), DOS, 1996, image of the CD
+- [Network Q RAC Rally Championship](https://archive.org/details/nqracrally), later edition with the extra X-Miles, 2000
+- [Network Q RAC Rally Championship](https://archive.org/details/nq-rally-champ), 1998
+- [Network Q RAC Rally Championship](https://archive.org/details/Network_Q_RAC_Rally_Championship_Reissue_Netherlands), reissue, Netherlands
 
 ## Related formats
 
@@ -106,5 +109,6 @@ After each row of squares stands one of the two end codes.
 
 ## Sources
 
+- Maker: [Wikipedia: Network Q RAC Rally Championship](https://en.wikipedia.org/wiki/Network_Q_RAC_Rally_Championship)
 - Date: <https://en.wikipedia.org/wiki/Network_Q_RAC_Rally_Championship>
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

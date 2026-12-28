@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["document, catalogue or container"]
 extensions: ["master", "user"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["HobbyWare"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Pattern Maker thread palette
@@ -58,7 +58,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Trial versions from the maker's site, Windows, archive copies. Which of them have such lists is not known:
+
+- [Version 4, all editions](http://web.archive.org/web/20021015051801/http://hobbyware.com:80/downloads/pmv4_all.exe), 2002
+- [Version 3.53](http://web.archive.org/web/20011230052055/http://hobbyware.com:80/downloads/PM353.exe), 2001
+- Version 3.05, 1998: [Windows 95](http://web.archive.org/web/19980508151151/http://hobbyware.com:80/downloads/pm305_95.exe) and [Windows 3.1](http://web.archive.org/web/19980508151343/http://hobbyware.com:80/downloads/pm305_31.exe)
+- [Update of the list of DMC threads](http://web.archive.org/web/20190615024412/http://hobbyware.com:80/downloads/pm_2017_dmc_floss_update.exe), 2017
 
 ## Related formats
 
@@ -102,6 +107,7 @@ None recorded yet.
 
 ## Sources
 
+- Maker, platform: the maker's files, listed below
 - Date: no source
 - [xsp-specs: `palette.hexpat`](https://github.com/embroidery-space/xsp-specs/blob/8b347879a81b5c5f82661bc8db9165c6ba1640c3/pmaker/patterns/palette.hexpat)
 - [xsp-specs: `Color_Brand_List.hexpat`](https://github.com/embroidery-space/xsp-specs/blob/8b347879a81b5c5f82661bc8db9165c6ba1640c3/pmaker/patterns/Color_Brand_List.hexpat) and [`Fabric_Colors.hexpat`](https://github.com/embroidery-space/xsp-specs/blob/8b347879a81b5c5f82661bc8db9165c6ba1640c3/pmaker/patterns/Fabric_Colors.hexpat)

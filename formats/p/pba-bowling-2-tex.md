@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["texture"]
 extensions: ["tex"]
 mime_types: []
-platforms: ["PC"]
-developers: []
-first_released: ""
-date_basis: "no source"
+platforms: ["Windows"]
+developers: ["Bethesda Softworks"]
+first_released: "<=2000"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["samples", "specification"]
 ---
 
 # PBA Bowling 2 TEX texture
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [PBA Bowling 2, demo](http://web.archive.org/web/20000818033042/http://www.bethsoft.com/downloads/demos/PBABowling2Demo.exe), Windows, 2000, archive copy from the maker's site; [the maker's page on the game](http://web.archive.org/web/20000521073806/http://www.bethsoft.com:80/games/pba2.html)
 
 ## Related formats
 
@@ -70,5 +70,5 @@ None known.
 
 ## Sources
 
-- Date: no source
+- Date, maker: [Wikipedia: PBA Tour Bowling 2](https://en.wikipedia.org/wiki/PBA_Tour_Bowling_2)
 - [`Viewer_TEX`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_TEX.java)

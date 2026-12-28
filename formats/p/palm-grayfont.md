@@ -6,9 +6,9 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["pdb", "prc"]
 mime_types: []
 platforms: ["Palm OS"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Alexander R. Pruss"]
+first_released: "<=2004"
+date_basis: "sourced limit: the date in `grayfont.h`, 10 February 2004"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["samples"]
 ---
 
 # Palm GrayFont
@@ -43,6 +43,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [monobit: `grayfont.py`](https://github.com/robhagemans/monobit/blob/806eb16420ab541cd10ea76045e25b43cce14eef/monobit/storage/fontformats/palm/grayfont.py), source of a reader, with quotes from `GrayFormat.txt`, a description in the font tool FontConv
+- [GrayFormat.txt](https://github.com/nsbasic-archive/NS-Basic-for-Symbian-OS/blob/0337e87ad1ea1bec3673788ed5a4db1fb73f7e9c/Font%20Hacking/PalmFontConv160full/GrayFormat.txt): the maker's own description of the format, in a copy of PalmFontConv
+- [grayfont.c](https://github.com/nsbasic-archive/NS-Basic-for-Symbian-OS/blob/0337e87ad1ea1bec3673788ed5a4db1fb73f7e9c/Font%20Hacking/PalmFontConv160full/grayfont.c) and [grayfont.h](https://github.com/nsbasic-archive/NS-Basic-for-Symbian-OS/blob/0337e87ad1ea1bec3673788ed5a4db1fb73f7e9c/Font%20Hacking/PalmFontConv160full/grayfont.h): the maker's library that draws the fonts
 
 ## Samples
 
@@ -50,7 +52,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [PalmFontConv](https://sourceforge.net/projects/palmfontconv/files/), Windows, with source, by the maker of the format: version 1.63 (`FontConvForPalmOS163full.zip`); [older versions](https://sourceforge.net/projects/palmfontconv/files/OldFiles/) from 0.1b of June 2003 on
+- [Copy of an older version on GitHub](https://github.com/nsbasic-archive/NS-Basic-for-Symbian-OS/tree/0337e87ad1ea1bec3673788ed5a4db1fb73f7e9c/Font%20Hacking/PalmFontConv160full), unpacked; [togray.exe](https://github.com/nsbasic-archive/NS-Basic-for-Symbian-OS/blob/0337e87ad1ea1bec3673788ed5a4db1fb73f7e9c/Font%20Hacking/PalmFontConv160full/togray.exe) makes the grey fonts
 
 ## Related formats
 
@@ -94,5 +97,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, maker: [grayfont.h](https://github.com/nsbasic-archive/NS-Basic-for-Symbian-OS/blob/0337e87ad1ea1bec3673788ed5a4db1fb73f7e9c/Font%20Hacking/PalmFontConv160full/grayfont.h)
 - [monobit: `grayfont.py`](https://github.com/robhagemans/monobit/blob/806eb16420ab541cd10ea76045e25b43cce14eef/monobit/storage/fontformats/palm/grayfont.py)

@@ -50,11 +50,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- In the test files of MetPy, folder `staticdata/nids`: [KDDC_N0Q_20200817_0501.nids](https://github.com/Unidata/MetPy/blob/db468230546b0f2b382d23ef13a5088fc498398c/staticdata/nids/KDDC_N0Q_20200817_0501.nids), [KGJX_NAF_20200817_0551.nids](https://github.com/Unidata/MetPy/blob/db468230546b0f2b382d23ef13a5088fc498398c/staticdata/nids/KGJX_NAF_20200817_0551.nids), [KLZK_H0C_20200814_0417](https://github.com/Unidata/MetPy/blob/db468230546b0f2b382d23ef13a5088fc498398c/staticdata/nids/KLZK_H0C_20200814_0417), [KOUN_SDUS24_N1QTLX_201305202016](https://github.com/Unidata/MetPy/blob/db468230546b0f2b382d23ef13a5088fc498398c/staticdata/nids/KOUN_SDUS24_N1QTLX_201305202016) and others
 
 ## Original software
 
-None recorded yet.
+Not found. The files come from the radar's own computers. archive.org was searched on 28 December 2026 and has only reports about the radar; the pages of the weather service at noaa.gov refuse automatic readers.
 
 ## Related formats
 

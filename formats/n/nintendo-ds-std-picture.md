@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["original software", "extension", "developer", "date", "samples", "specification"]
+needs: ["extension", "developer", "date", "samples", "specification"]
 ---
 
 # Nintendo DS picture with the mark STD
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The code `TBWJ` is Pokémon Card Game: Asobikata DS, Japan, by [a list of game codes](https://github.com/izzy2lost/ds-covers/blob/6d5cb8cc38d289a7ba4f0333fe2588405a41d79a/titles/EN.txt).
+
+- [Nintendo DS (Japan) P](https://archive.org/details/nintendo-ds-japan-p), a collection of cartridge images: `Pokemon Card Game - Asobikata DS (Japan).zip` (12,758,186 bytes), and two demos of the game in the folder `Demos`
 
 ## Related formats
 
@@ -87,5 +89,6 @@ A3I5 and A5I3 have 1 byte for each pixel: the colour number in the low bits, and
 
 ## Sources
 
+- Name of the game: [a list of game codes](https://github.com/izzy2lost/ds-covers/blob/6d5cb8cc38d289a7ba4f0333fe2588405a41d79a/titles/EN.txt)
 - Date: no source
 - [`PCT.cs`](https://github.com/pleonex/tinke/blob/3263fc2baeea40c847e5267f826730210864fb8c/Plugins/Images/Images/Games/PCT.cs)

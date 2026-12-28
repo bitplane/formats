@@ -6,9 +6,9 @@ kinds: ["raster", "game graphics, sprite or bitmap font", "animation"]
 extensions: ["epf"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Nexon"]
+first_released: "<=1998"
+date_basis: "sourced limit: the year Nexus came out in North America; in Korea it is of 1996"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["samples"]
 ---
 
 # EPF image (Nexus: The Kingdom of the Winds, Dark Ages)
@@ -58,7 +58,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Installers of the game clients:
+
+- [Nexus TK 4.66](https://archive.org/details/nexus-tk-v-4.66.7z), Windows, May 2000
+- [Nexus TK 7.01](https://archive.org/details/nexus-tk-701single), Windows
+- [Nexus TK, several versions](https://archive.org/details/NexusTKKruSetups), Windows
+- [Dark Ages 7.39 to 7.41](https://archive.org/details/DarkAgesKruSetups), Windows
 
 ## Related formats
 
@@ -109,7 +114,7 @@ Dark Ages uses colour 0 as the clear colour instead.
 
 ## Sources
 
-- Date: no source
+- Date, maker: [Wikipedia: Nexus: The Kingdom of the Winds](https://en.wikipedia.org/wiki/Nexus:_The_Kingdom_of_the_Winds)
 - [TKViewer, README](https://github.com/DizzyThermal/TKViewer/blob/35c4dd4bb59abbae19d4ff1514b29217f2c82172/README.md)
 - [TKViewer, `Stencil.java`](https://github.com/DizzyThermal/TKViewer/blob/35c4dd4bb59abbae19d4ff1514b29217f2c82172/common/src/main/java/com/gamemode/tkviewer/resources/Stencil.java)
 - [darkages-741-re, `epf.md`](https://github.com/ewrogers/darkages-741-re/blob/ebb35fe397e0f0153c836690fa4e3a3a85107c5f/docs/file-formats/epf.md)

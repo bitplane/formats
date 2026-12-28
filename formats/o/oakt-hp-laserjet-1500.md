@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["printers"]
-developers: []
-first_released: "<=2006"
-date_basis: "sourced limit: the copyright line of the free decoder"
+developers: ["Hewlett-Packard"]
+first_released: "<=2003"
+date_basis: "sourced limit: the driver CD of 2003"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation", "developer", "second reader"]
+needs: ["date", "samples", "documentation", "second reader"]
 ---
 
 # OAKT (HP Color LaserJet 1500)
@@ -45,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [oak.h](https://github.com/OpenPrinting/foo2zjs/blob/3bab462024694eb292d9f6a9ea8db97c9db9a342/oak.h) and [oakdecode.c](https://github.com/OpenPrinting/foo2zjs/blob/3bab462024694eb292d9f6a9ea8db97c9db9a342/oakdecode.c): record types and a decoder
 - [foo2oak.c](https://github.com/OpenPrinting/foo2zjs/blob/3bab462024694eb292d9f6a9ea8db97c9db9a342/foo2oak.c): the writer
 - [Undocumented Printing](http://web.archive.org/web/2015/http://www.undocprint.org/formats/page_description_languages/oakt): a wiki page with a listing of a decoded file, archive copy
+- [HP Color LaserJet 1500, service manual](https://archive.org/details/printermanual-hp-color-laserjet-1500-service-manual): about the printer; not read for the format
 
 ## Samples
 
@@ -52,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [HP Color LaserJet 1500](https://archive.org/details/hpcolorlaserjet1500), driver CD for Windows, 2003; the driver writes the print data
 
 ## Related formats
 
@@ -93,6 +94,7 @@ A block of 32 or 33 gives, among numbers of unknown meaning, the width and heigh
 
 ## Sources
 
+- Date, maker: [the driver CD at archive.org](https://archive.org/details/hpcolorlaserjet1500)
 - [oak.h](https://github.com/OpenPrinting/foo2zjs/blob/3bab462024694eb292d9f6a9ea8db97c9db9a342/oak.h)
 - [oakdecode.c](https://github.com/OpenPrinting/foo2zjs/blob/3bab462024694eb292d9f6a9ea8db97c9db9a342/oakdecode.c)
 - [foo2oak.c](https://github.com/OpenPrinting/foo2zjs/blob/3bab462024694eb292d9f6a9ea8db97c9db9a342/foo2oak.c)

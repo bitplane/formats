@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched on 28 December 2026 for the name. In the lists of Nintendo's kits for makers of games found there, no tool has it.
 
 ## Related formats
 

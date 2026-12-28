@@ -6,9 +6,9 @@ kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["spr"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Activision"]
+first_released: "<=1996"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["samples", "documentation"]
 ---
 
 # Muppet Treasure Island SPR picture
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Muppet Treasure Island, playable demo](https://archive.org/details/Muppet_interactive_demo), Windows, July 1996
+- [Muppet Treasure Island, demo](https://archive.org/details/Muppetstreas), Windows, January 1996
+- [Muppet Treasure Island](https://archive.org/details/MuppetTreasureIslandPC), Windows 3.1 and 95, 1996, images of the three CDs; the list of the first shows archives with the ending `.mpz`, no `.spr` by name
+- [Muppet Treasure Island](https://archive.org/details/muppet-treasure-island-usa), Classic Mac OS
 
 ## Related formats
 
@@ -79,5 +82,5 @@ A `.pal` file is 256 colours of 3 bytes, red, green and blue. A sprite doesn't s
 
 ## Sources
 
-- Date: no source
+- Date, maker: [Wikipedia: Muppet Treasure Island](https://en.wikipedia.org/wiki/Muppet_Treasure_Island_%28video_game%29)
 - [Game Extractor, `Viewer_Q3_MDM_SPR.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_Q3_MDM_SPR.java)

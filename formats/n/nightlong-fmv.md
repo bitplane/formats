@@ -6,7 +6,7 @@ kinds: ["animation"]
 extensions: []
 mime_types: []
 platforms: ["Amiga"]
-developers: []
+developers: ["Trecision", "ClickBOOM"]
 first_released: "<=2000"
 date_basis: "sourced limit: the year of the Amiga version"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "extension", "samples", "original software"]
+needs: ["date", "extension", "samples", "original software"]
 ---
 
 # FMV film (Nightlong, Amiga)
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The Amiga version, made by ClickBOOM, was not found; archive.org was searched on 28 December 2026. It has the Windows version, whose films may be of another kind:
+
+- [Nightlong: Union City Conspiracy](https://archive.org/details/DreamCatcher_Nightlong_Win95_1998_Eng), Windows, 1998, English
+- [Nightlong: Union City Conspiracy](https://archive.org/details/nightlong-union-city-conspiracy-german-pc), Windows, 1998, German
 
 ## Related formats
 
@@ -105,5 +108,6 @@ The tool shows 10 frames in a second.
 
 ## Sources
 
+- Makers: [Wikipedia: Nightlong: Union City Conspiracy](https://en.wikipedia.org/wiki/Nightlong:_Union_City_Conspiracy)
 - Date: <https://en.wikipedia.org/wiki/Nightlong:_Union_City_Conspiracy>
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

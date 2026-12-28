@@ -5,10 +5,10 @@ also_known_as: ["NMAP"]
 kinds: ["raster", "document, catalogue or container"]
 extensions: ["nmap"]
 mime_types: []
-platforms: []
+platforms: ["Windows Mobile", "Windows Phone"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=2009"
+date_basis: "sourced limit: version 0.8 R2 of the program, 30 December 2009"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "platform", "samples", "original software"]
+needs: ["developer", "samples"]
 ---
 
 # NaviComputer map
@@ -50,7 +50,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+From the maker's site, archive copies:
+
+- [NaviComputer 0.8 R2](http://web.archive.org/web/20120105155740/http://navicomputer.com/files/NaviComputer%20V0.8R2_Setup.exe), Windows Mobile, December 2009, free
+- [NaviComputer 0.8](http://web.archive.org/web/20120922224314/http://navicomputer.com/files/NaviComputer%20V0.8_Setup.exe), Windows Mobile
+- NaviMapper, the program for the PC that loads maps: [version 2.1](http://web.archive.org/web/20140415105323/http://navicomputer.com/download/navimapper/NaviMapper_V2.1_Setup.exe) and [version 2.3](http://web.archive.org/web/20160912090351/http://navicomputer.com/download/navimapper/NaviMapper_V2.3_Setup.exe), Windows
 
 ## Related formats
 
@@ -76,5 +80,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, platform: the maker's site [in 2010](http://web.archive.org/web/20100114103559/http://navicomputer.com:80/download.php) and [in 2016](http://web.archive.org/web/20160601111712/http://navicomputer.com:80/), archive copies
 - [Mobile Atlas Creator: the code that writes the file](https://github.com/larroy/mobac/blob/a94c3bc6926e2202122de9c93c5661a2a905c2f7/src/main/java/mobac/program/atlascreators/NaviComputer.java)

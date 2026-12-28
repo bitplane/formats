@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["Apple IIGS"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=1988"
+date_basis: "sourced limit: version 1.0 of Paintworks Gold"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["paintWorksAnimation"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["samples"]
 ---
 
 # Paintworks animation
@@ -50,7 +50,11 @@ None found yet.
 
 ## Original software
 
-None found yet.
+- [Paintworks Gold 1.0](https://archive.org/details/a2gs_Paintworks_Gold_v1.0_1988_Activision), Apple IIGS, 1988, Activision
+- [Paintworks Gold 1.5](https://archive.org/details/wozaday_Paintworks_Gold_IIgs), Apple IIGS, copies of the original disks and scans; by Luc Barthelet, Henri Lamiraux, Paul Zuzelo and Sydney Williams
+- [Paintworks Gold 1.5](https://archive.org/details/e2gs_0737_Paintworks_Gold_v1.5), Apple IIGS
+- [Paintworks Plus](https://archive.org/details/a2gs_Paintworks_Plus_1986_Activision), Apple IIGS, 1986, the program before it
+- [Paintworks Plus 1.2](https://archive.org/details/e2gs_0225_Paintworks_Plus_v1.2), Apple IIGS
 
 ## Related formats
 
@@ -77,5 +81,5 @@ Some newer programs write 4 as the length of the block. The length of the file h
 
 ## Sources
 
+- Date: [Paintworks Gold 1.0 at archive.org](https://archive.org/details/a2gs_Paintworks_Gold_v1.0_1988_Activision)
 - <https://github.com/fadden/CiderPress2/blob/3134148daf0436b1197085fa4fe7f255beb2e9de/FileConv/Gfx/PaintworksAnim-notes.md>
-- Date: no source

@@ -6,9 +6,9 @@ kinds: ["raster", "texture"]
 extensions: ["res"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Digital Furnace Games"]
+first_released: "<=2015"
+date_basis: "sourced limit: the release of the game, 27 August 2015"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["samples", "documentation"]
 ---
 
 # Onikira: Demon Killer texture
@@ -50,7 +50,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Onikira - Demon Killer](https://store.steampowered.com/app/310850), Windows, at Steam, 2015
+- [Onikira](https://archive.org/details/Onikira-2015), Windows, 2015, a disc image that also has a trainer, a program that changes the running game; not from the maker
 
 ## Related formats
 
@@ -74,5 +75,5 @@ The file doesn't say which kind of pixels it has. If its length is the width tim
 
 ## Sources
 
-- Date: no source
+- Date, maker: [the game at Steam](https://store.steampowered.com/app/310850)
 - [Game Extractor, `Viewer_ZIP_PK_RES.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_ZIP_PK_RES.java)

@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["Commodore Plus/4"]
-developers: []
-first_released: "<=1993"
-date_basis: "sourced limit: the date of the oldest program that has it"
+developers: ["Frank Voigtlaender (FV-Soft)"]
+first_released: "1989"
+date_basis: "sourced: the page on the program at Plus/4 World"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["samples", "original software"]
 ---
 
 # Pagesetter (Plus/4)
@@ -60,7 +60,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The page on [Page-Setter](https://plus4world.powweb.com/software/Page-Setter) at Plus/4 World, 1989, German, says "No downloads available". It names later versions, 2.0 and 256k, a cartridge, and a demo version on the disk magazines Softy 13 and Club Info 05. archive.org was searched on 28 December 2026 too.
 
 ## Related formats
 
@@ -88,5 +88,6 @@ In the header of a block, the byte at offset 6 of the file is the height in rows
 
 ## Sources
 
+- Date, maker: [Page-Setter at Plus/4 World](https://plus4world.powweb.com/software/Page-Setter)
 - [GoDot: Pagesetter loader](https://www.godot64.de/german/l_psets.htm)
 - [GoDot: l_PSetSelect.a](https://github.com/godot64/GoDot/blob/d08cc20e79235b5d9b0e6bc75cb73772e9ce5a80/loaders/l_PSetSelect.a)

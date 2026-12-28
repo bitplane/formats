@@ -6,9 +6,9 @@ kinds: ["animation"]
 extensions: ["paco"]
 mime_types: []
 platforms: ["Classic Mac OS", "Windows"]
-developers: []
-first_released: "<=1993"
-date_basis: "sourced limit: the year of Iron Helix and Hell Cab"
+developers: ["CoSA"]
+first_released: "<=1992"
+date_basis: "sourced limit: an advertisement for PACo Producer 2.0 in Macworld, May 1992"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # PACo video
@@ -45,6 +45,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [ScummVM, `paco_decoder.cpp`](https://github.com/scummvm/scummvm/blob/64ce4b065f92c5f1c326e9bbf7f793c559a44383/video/paco_decoder.cpp): a reader
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2), file `src/input/decoders/paco.rs`: another reader
+- [Iron Helix, manual for Windows](https://archive.org/details/manual-iron-helix-windows), 1993: thanks CoSA and says what PACo Producer does
+- [Quicktime Handbook](https://archive.org/details/quicktimehandboo0000davi), 1992: on PACo Producer beside QuickTime
 
 ## Samples
 
@@ -52,7 +54,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The program that wrote the films is PACo Producer by the Company of Science and Art (CoSA), for Classic Mac OS and Windows. It was not found; archive.org was searched on 28 December 2026. A demo of version 2.0.1 is named in the book [Multimedia power tools](https://archive.org/details/multimediapowert00jerr), 1993. Games with such films:
+
+- [Hell Cab](https://archive.org/details/hell-cab), Windows, 1993; the players `PACOP.EXE`, `PACO.DLL` and `PACOPLAY.DLL` are in `HCDATA/PA`
+- [Hell Cab](https://archive.org/details/hell_cab.toast_), Classic Mac OS, 1993
+- [Iron Helix](https://archive.org/details/IronHelix), Classic Mac OS
+- [Iron Helix](https://archive.org/details/iron-helix-win31), Windows 3.1
 
 ## Related formats
 
@@ -135,6 +142,7 @@ After an uneven number of half bytes the rest of the last byte isn't used.
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/Iron_Helix> and <https://en.wikipedia.org/wiki/Hell_Cab>
+- Date, maker: [Macworld, May 1992](https://archive.org/details/MacWorld_9205_May_1992)
+- Years of the games: <https://en.wikipedia.org/wiki/Iron_Helix> and <https://en.wikipedia.org/wiki/Hell_Cab>
 - [ScummVM, `paco_decoder.cpp`](https://github.com/scummvm/scummvm/blob/64ce4b065f92c5f1c326e9bbf7f793c559a44383/video/paco_decoder.cpp)
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

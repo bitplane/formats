@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["dat", "tex", "tif"]
 mime_types: []
 platforms: ["PlayStation", "PlayStation 2"]
-developers: []
+developers: ["Killer Game", "SolWorks"]
 first_released: "<=1998"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # NHL FaceOff textures
@@ -54,7 +54,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [NHL FaceOff 99, demo](https://archive.org/details/psx_nhlfce99d), PlayStation, 1998
+- [NHL FaceOff 99](https://archive.org/details/psx_nhlfce99), PlayStation, 1998
+- [NHL FaceOff 2001, demo](https://archive.org/details/psx_nhlfc2k1d), PlayStation
+- [NHL FaceOff 2001](https://archive.org/details/psx_nhlfc2k1), PlayStation, 2000
+- [NHL FaceOff 2001, build of 13 July 2000](https://archive.org/details/NHLFaceOff2001Jul132000prototype), from before the release
 
 ## Related formats
 
@@ -103,6 +107,8 @@ The list has 56 bytes for each picture: the name (32 bytes), the width, the heig
 
 ## Sources
 
+- Maker of FaceOff 99: [Wikipedia: NHL FaceOff 99](https://en.wikipedia.org/wiki/NHL_FaceOff_99)
+- Maker of FaceOff 2001: [Wikipedia: NHL FaceOff 2001](https://en.wikipedia.org/wiki/NHL_FaceOff_2001)
 - Date: <https://en.wikipedia.org/wiki/NHL_FaceOff_99>
 - [`Viewer_DAT_TEXPSX_TEXPSX`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_DAT_TEXPSX_TEXPSX.java)
 - [`Viewer_TEX_SOLWORKSTEX_TIF`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_TEX_SOLWORKSTEX_TIF.java)

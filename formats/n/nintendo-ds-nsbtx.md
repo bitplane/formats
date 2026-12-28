@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["nsbtx"]
 mime_types: []
 platforms: ["Nintendo DS"]
-developers: []
+developers: ["Nintendo"]
 first_released: "<=2004"
 date_basis: "sourced limit: the year the console came out"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Nintendo DS textures (NSBTX)
@@ -59,7 +59,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Nintendo's kits for makers of games. Which part of them writes the files was not checked:
+
+- [Nitro SDK](https://archive.org/details/nitro-sdk), with version 3.0 of January 2006
+- [Nintendo DS SDK](https://archive.org/details/NintendoDSSDK)
+- [Nitro SDK, documents](https://archive.org/details/nitro-sdk-docs)
 
 ## Related formats
 
@@ -134,6 +138,7 @@ The other 4 bytes repeat the width (bits 0 to 10) and the height (bits 11 to 21)
 
 ## Sources
 
+- Maker: [NitroSDK at archive.org](https://archive.org/details/nitro-sdk)
 - Date: <https://en.wikipedia.org/wiki/Nintendo_DS>
 - [GBATEK](https://problemkaputt.de/gbatek.htm)
 - [`tex.rs`](https://github.com/scurest/apicula/blob/3d4e91e14045392a49c89e86dab8cb936225588c/src/nitro/tex.rs)

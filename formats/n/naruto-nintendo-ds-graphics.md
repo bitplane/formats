@@ -6,9 +6,9 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["acl", "acg", "asc"]
 mime_types: []
 platforms: ["Nintendo DS"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Tose"]
+first_released: "<=2007"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["original software", "developer", "date", "samples", "specification"]
+needs: ["original software", "samples", "specification"]
 ---
 
 # Naruto graphics for the Nintendo DS (ACL, ACG, ASC)
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The code `YN5E` is Naruto: Path of the Ninja, North America, by [a list of game codes](https://github.com/izzy2lost/ds-covers/blob/6d5cb8cc38d289a7ba4f0333fe2588405a41d79a/titles/EN.txt). archive.org was searched on 28 December 2026 for that name; it has films about the games, not this game.
 
 ## Related formats
 
@@ -73,5 +73,6 @@ Numbers have the low byte first.
 
 ## Sources
 
-- Date: no source
+- Date, maker: [Wikipedia: List of Naruto video games](https://en.wikipedia.org/wiki/List_of_Naruto_video_games)
+- Name of the game: [a list of game codes](https://github.com/izzy2lost/ds-covers/blob/6d5cb8cc38d289a7ba4f0333fe2588405a41d79a/titles/EN.txt)
 - [`NARUTO_POTN.cs`](https://github.com/pleonex/tinke/blob/3263fc2baeea40c847e5267f826730210864fb8c/Plugins/Images/Images/Games/NARUTO_POTN.cs)

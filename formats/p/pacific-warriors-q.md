@@ -6,9 +6,9 @@ kinds: ["texture"]
 extensions: ["q"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["InterActive Vision"]
+first_released: "<=2000"
+date_basis: "sourced limit: the year of the European edition of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["samples", "specification"]
 ---
 
 # Pacific Warriors Q textures
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Beyond Pearl Harbor: Pacific Warriors](https://archive.org/details/BeyondPearlHarborPacificWarriorsGame), Windows, 2001, American edition by ValuSoft
+- [Beyond Pearl Harbor: Pacific Warriors](https://archive.org/details/Nova_BeyondPearlHarborPacificWarriors_USA), Windows, USA
+- [Pacific Warriors](https://archive.org/details/pacificwarriors_2000_multi), Windows, 2000, European edition in six languages; a separate file beside the disc image is not from the maker
 
 ## Related formats
 
@@ -68,6 +70,6 @@ A picture has 16,384 bytes with the numbers of the colours and then 256 colours 
 
 ## Sources
 
-- Date: no source
+- Date, maker: [Pacific Warriors at archive.org](https://archive.org/details/pacificwarriors_2000_multi)
 - [`Viewer_Q_QTEX`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_Q_QTEX.java)
 - [`Plugin_Q`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_Q.java)

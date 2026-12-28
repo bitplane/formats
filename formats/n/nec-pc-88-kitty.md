@@ -53,7 +53,7 @@ No description in words was found.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched on 28 December 2026 for the name. The converter MKIP100 at Vector, listed above, only reads the pictures.
 
 ## Related formats
 

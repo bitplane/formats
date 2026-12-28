@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched on 28 December 2026, titles and texts; it has manuals and disk collections of OS-9, and no program was found there that names this kind of image.
 
 ## Related formats
 

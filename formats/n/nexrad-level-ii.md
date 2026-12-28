@@ -7,8 +7,8 @@ extensions: ["ar2v", "raw"]
 mime_types: []
 platforms: []
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=1999"
+date_basis: "sourced limit: a sample file of 3 May 1999"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software", "developer"]
+needs: ["original software", "developer"]
 ---
 
 # NEXRAD Level II radar data
@@ -54,11 +54,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- In the test files of MetPy: [KTLX19990503_235621.gz](https://github.com/Unidata/MetPy/blob/db468230546b0f2b382d23ef13a5088fc498398c/staticdata/KTLX19990503_235621.gz), [KTLX20130520_201643_V06.gz](https://github.com/Unidata/MetPy/blob/db468230546b0f2b382d23ef13a5088fc498398c/staticdata/KTLX20130520_201643_V06.gz), [Level2_KFTG_20150430_1419.ar2v](https://github.com/Unidata/MetPy/blob/db468230546b0f2b382d23ef13a5088fc498398c/staticdata/Level2_KFTG_20150430_1419.ar2v), [Level2_FOP1_20191223_003655.ar2v](https://github.com/Unidata/MetPy/blob/db468230546b0f2b382d23ef13a5088fc498398c/staticdata/Level2_FOP1_20191223_003655.ar2v), [Level2_KDDC_20200823_204121.ar2v](https://github.com/Unidata/MetPy/blob/db468230546b0f2b382d23ef13a5088fc498398c/staticdata/Level2_KDDC_20200823_204121.ar2v)
 
 ## Original software
 
-None recorded yet.
+Not found. The files come from the radar's own computers. archive.org was searched on 28 December 2026 and has only reports about the radar; the pages of the weather service at noaa.gov refuse automatic readers.
 
 ## Related formats
 
@@ -121,7 +121,7 @@ Measure = (value − offset) ÷ scale. The value 0 means below the threshold and
 
 ## Sources
 
-- Date: no source
+- Date: [KTLX19990503_235621.gz](https://github.com/Unidata/MetPy/blob/db468230546b0f2b382d23ef13a5088fc498398c/staticdata/KTLX19990503_235621.gz), a file with its date in the name
 - [McIDAS-V: data formats and sources](https://www.ssec.wisc.edu/mcidas/doc/mcv_guide/current/data/DataSources.html)
 - [nexrad_level2.py](https://github.com/ARM-DOE/pyart/blob/cd4bfec50244f9d5c80ff4aca79248ad6d81452a/pyart/io/nexrad_level2.py)
 - [nexrad.py](https://github.com/Unidata/MetPy/blob/db468230546b0f2b382d23ef13a5088fc498398c/src/metpy/io/nexrad.py)
