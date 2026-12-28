@@ -45,7 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [IANA: image/vnd.globalgraphics.pgb](https://www.iana.org/assignments/media-types/image/vnd.globalgraphics.pgb)
 - Global Graphics: [the headers of page buffer files](https://documentation.globalgraphics.com/hqnc/pagebuffer-file-headers) and [page buffer files](https://documentation.globalgraphics.com/hqnc/pagebuffer-files): what they are for, with a whole header as an example
 - [ECRM RIP manual for Windows NT](https://archive.org/details/manualzilla-id-5890221), 2002: chapters on saving pages and on printing page buffer files. There is one [for Classic Mac OS](https://archive.org/details/manualzilla-id-5852246) too, May 2004
-- [Navigator RIP manual, version 8.1](https://archive.org/details/manualzilla-id-5942433), 2009: a later version of the same RIP
+- [Navigator RIP manual, version 8.1](https://archive.org/details/manualzilla-id-5942433), 2009: a later version of the same RIP. It also puts single-page PGB files together into one flat, and has a chapter on printing page buffer files
 
 ## Samples
 

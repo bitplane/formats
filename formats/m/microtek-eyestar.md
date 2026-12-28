@@ -51,7 +51,8 @@ None recorded yet.
 
 ## Original software
 
-- EyeStar, DOS, by 1986, and EyeStar Plus, Windows, by 1987; Microtek. No copy was found
+- EyeStar, DOS, by 1986, and EyeStar Plus, Windows, by 1987; Microtek. No copy was found. Microtek gave its source code to firms that sold the scanners under their own name, and AST Research sold a changed EyeStar, says [EDN, 31 March 1987](https://archive.org/details/edn-1987_03_31). So the same files may come from programs with other names
+- EyeStar Mail is another program, for Microtek's cameras: [manual of the Take-it 350](https://archive.org/details/generalmanual_000040819)
 
 ## Related formats
 
@@ -73,3 +74,4 @@ Not written yet.
 - [PC Magazine, 30 September 1986](https://archive.org/details/PC-Mag-1986-09-30)
 - [PC Magazine, 13 October 1987](https://archive.org/details/PC-Mag-1987-10-13)
 - [Océ Scan user manual](https://archive.org/details/manualzilla-id-5707682), 2006
+- [EDN, 31 March 1987](https://archive.org/details/edn-1987_03_31)

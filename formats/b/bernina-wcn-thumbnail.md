@@ -54,6 +54,7 @@ Not known. These old programs by Bernina are places to look; nothing shows yet t
 
 - [ARTlink 2.0](https://archive.org/details/artlink-v-20), 1999, with a manual
 - [Artista Data Transfer CD 1.02](https://archive.org/details/Bernina_ADX_102), 2003: ARTlink 4.0 and a service pack for the Artista software 3.0
+- [CPS 3.1](https://archive.org/details/cps-31), 2000
 
 None of them was opened for this page.
 

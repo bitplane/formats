@@ -55,7 +55,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet. The driver discs of a LaserMaster printer, such as the WinPrinter 800, would be the place to look. Of Tipotek no copy was found.
+- WinPrint 1.6, 1993, in four parts on the CD [The World of Computer Software](https://archive.org/details/the-world-of-computer-software): `WP160_1.ZIP`, `WP160_2.ZIP`, `WP160_3.EXE` and `WP160_4.EXE`. WinPrint was LaserMaster's software for printing from Windows. By the name and date these are probably its discs; they were not opened, and whether they hold an `.lxo` isn't known
+
+The driver discs of a LaserMaster printer, such as the WinPrinter 800, would be the place to look. Of Tipotek no copy was found.
 
 ## Related formats
 

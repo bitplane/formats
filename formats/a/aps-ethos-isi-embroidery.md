@@ -26,7 +26,7 @@ Working files of APS-Ethos, a set of professional embroidery programs by CadCam 
 
 ## How to recognise it
 
-Only the endings are known. [Gunold](../g/gunold-stc-embroidery.md) has another `.stc`. `.isi` is also a list of citations from the Web of Science.
+Only the endings are known. [Gunold](../g/gunold-stc-embroidery.md) has a `.stc` too. `.isi` is also a list of citations from the Web of Science.
 
 ## Versions and variants
 
@@ -61,7 +61,7 @@ None of the files was opened for this page.
 
 ## Related formats
 
-None recorded yet.
+- [Gunold STC](../g/gunold-stc-embroidery.md): the same ending; perhaps the same format
 
 ## Technical specification
 
@@ -71,7 +71,7 @@ No description of the layout was found.
 
 - A [user of pyembroidery](https://github.com/EmbroidePy/pyembroidery/issues/187) puts ISI down to Wilcom. Wilcom's own lists don't have it.
 - The same table says that APS-Ethos reads two more working files: `.stn` of Microstitch and `.gtm` of Singer. Nothing else was found about either.
-- Wilcom calls [`.pch` and `.stc`](http://web.archive.org/web/20060820055949/http://www.wilcom.com.au/support/truesizer/faq_detail.cfm?id=179) "Gunold APS" in 2002. Whether that APS is an older APS-Ethos isn't known. If it is, this `.stc` is the [Gunold STC](../g/gunold-stc-embroidery.md)
+- Wilcom calls [`.pch` and `.stc`](http://web.archive.org/web/20060820055949/http://www.wilcom.com.au/support/truesizer/faq_detail.cfm?id=179) "Gunold APS" in 2002. Whether that APS is an older APS-Ethos isn't known. If it is, the two `.stc` are one format, [Gunold STC](../g/gunold-stc-embroidery.md). No files of the two were compared, so they have two pages
 
 ## Sources
 

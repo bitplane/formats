@@ -42,9 +42,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [EDS III 3.0 user manual](https://melco-service.com/docs/legacy/110283B.PDF) (Melco, 1996), page 4-10
-- [EDS III basic operations](https://melco-service.com/docs/legacy/11503a.pdf) (Melco, 1998), the same text
-- [EDS EZ manual](https://melco-service.com/docs/legacy/10268b.pdf) (Melco), page 6-5
+- [EDS III 3.0 user manual](https://melco-service.com/docs/legacy/110283B.PDF) (Melco, 1996), page 4-10; [copy on archive.org](https://archive.org/details/manualzilla-id-5849389)
+- [EDS III basic operations](https://melco-service.com/docs/legacy/11503a.pdf) (Melco, 1998), the same text; [copy](https://archive.org/details/manualzilla-id-5710636)
+- [EDS EZ manual](https://melco-service.com/docs/legacy/10268b.pdf) (Melco), page 6-5; [copy](https://archive.org/details/manualzilla-id-5778910)
 
 One search found no layout and no open reader.
 

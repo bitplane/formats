@@ -3,7 +3,7 @@ id: coastwatch-imgmap
 name: "CoastWatch IMGMAP (CWF)"
 also_known_as: ["CWF", "image map"]
 kinds: ["raster", "scientific or geospatial"]
-extensions: ["cwf", "cim"]
+extensions: ["cwf", "cim", "sst"]
 mime_types: []
 platforms: ["DOS", "Windows", "Unix", "VMS"]
 developers: ["National Oceanic and Atmospheric Administration"]
@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "open tool"
 status: researched
-needs: ["samples", "original software", "date"]
+needs: ["samples", "date"]
 ---
 
 # CoastWatch IMGMAP (CWF)
@@ -39,9 +39,12 @@ The first two bytes are letters in the EBCDIC code: N (`D5`) and a letter from B
 
 | Program | What it does |
 |---|---|
+| [DECCON](https://cwcaribbean.aoml.noaa.gov/deccon.html) (DOS, Unix) | turns the files into GIF, TIFF, Sun raster or plain raster; given out with its C source |
+| [CoastWatch Format Software Library, version 2](https://cwcaribbean.aoml.noaa.gov/cwfv2.html) (Windows, Unix) | reads and writes; given out with its source |
+| Image Alchemy | reads and writes it under the name [AVHRR](../a/avhrr-sst-image.md), with the ending `.sst`; closed |
 | Windows Image Manager (WIM) | reads the files; closed, still sold for Windows |
 
-Older programs stand under Original software. The CoastWatch utilities still mention the format in their documentation, but their public source no longer has a reader for it.
+The downloads stand under Original software. None of the programs was run for this page. The CoastWatch utilities still mention the format in their documentation, but their public source no longer has a reader for it.
 
 ## Documentation
 
@@ -55,19 +58,19 @@ None recorded yet.
 
 ## Original software
 
-[CoastWatch Caribbean, software list](https://cwcaribbean.aoml.noaa.gov/software/) names these programs with their years. Only WIM was found for download, as a trial version of today:
+[CoastWatch Caribbean, software list](https://cwcaribbean.aoml.noaa.gov/software/) names these programs with their years. The addresses worked in December 2026; nothing was opened for this page:
 
-- DECCON, 1993, for DOS and Unix: turns the files into GIF, TIFF, Sun raster or plain raster. By Bill Townsley and Rick Stumpf of the US Geological Survey, given out with its C source and a description of the header. [Report with the manual of version 1.4](https://pubs.usgs.gov/of/1996/0019/report.pdf)
-- CoastWatch Image Plotting Software (CWIPS), 1994
-- CCoast, 1995
+- DECCON, 1993, for DOS and Unix: turns the files into GIF, TIFF, Sun raster or plain raster. By Bill Townsley and Rick Stumpf of the US Geological Survey, given out with its C source and a description of the header. [Version 1.5 for DOS](https://cwcaribbean.aoml.noaa.gov/software/deccon.v1.5.zip) (0.4 MB) and [for Unix](https://cwcaribbean.aoml.noaa.gov/software/deccon.v1.5.tar.Z) (2.2 MB). [Report with the manual of version 1.4](https://pubs.usgs.gov/of/1996/0019/report.pdf)
+- [CoastWatch Image Plotting Software (CWIPS)](https://cwcaribbean.aoml.noaa.gov/cwips.html), 1994, by David J. Schwab and Glenn C. Muhr of NOAA's Great Lakes laboratory, in Fortran and with its source: [download](https://cwcaribbean.aoml.noaa.gov/software/unpkcwip.exe) (0.3 MB)
+- [CCoast](https://cwcaribbean.aoml.noaa.gov/ccoast.html), 1995, for DOS: [download](https://cwcaribbean.aoml.noaa.gov/software/ccoast.exe) (0.5 MB) and [fonts](https://cwcaribbean.aoml.noaa.gov/software/fonts.exe)
 - Windows Image Manager (WIM), 1998, by Mati Kahru: [maker's site](https://www.wimsoft.com/) with the current version, and [an older manual](https://archive.org/details/manualzilla-id-5693278)
-- CoastWatch Format Software Library and Utilities, version 2, 1998, by Peter Hollemans: [manual](https://cwcaribbean.aoml.noaa.gov/software/cwf/doc/cwflib.pdf). Version 3 of 2003 has moved on to other formats
+- CoastWatch Format Software Library and Utilities, version 2, 1998, by Peter Hollemans. Version 2.3 of November 1999: source [for Unix](https://cwcaribbean.aoml.noaa.gov/software/cwf/source/cwf_2.3.tar.gz) and [for Windows](https://cwcaribbean.aoml.noaa.gov/software/cwf/source/cwf23.zip) (0.5 MB each), programs [for Windows 95](https://cwcaribbean.aoml.noaa.gov/software/cwf/win95/cwf23win.zip) and [for Linux](https://cwcaribbean.aoml.noaa.gov/software/cwf/linux/cwf_2.3_linux.tar.gz) (0.9 MB each); [its page](https://cwcaribbean.aoml.noaa.gov/cwfv2.html) also has those for HP-UX, IRIX and Solaris. [Manual](https://cwcaribbean.aoml.noaa.gov/software/cwf/doc/cwflib.pdf). Version 3 of 2003 has moved on to other formats
 
 NOAA's own program was IDIDAS, which needed a special graphics board. VAX computers and PCs had small Fortran programs that unpacked the picture only.
 
 ## Related formats
 
-- [AVHRR SST image](../a/avhrr-sst-image.md): probably the same format, or its forerunner
+- [AVHRR SST image](../a/avhrr-sst-image.md): the same format or its forerunner; the manual of Image Alchemy names IDIDAS, SSTMAP and IMGMAP together as its users
 - SSTMAP: a similar format that NOAA used before this one; not described
 
 ## Technical specification
@@ -112,6 +115,7 @@ Then come the drawings as pairs of bytes: a value and the number of pixels that 
 ## Open questions and notes
 
 - The description numbers the bits of the one-byte form wrongly: it gives bits 6 to 0 to the difference and bit 7 to the sign, which leaves nine bits. The layout above is the only one that fits a limit of 63.
+- The ending isn't fixed. A picture printed in a [NOAA report of 1994](https://archive.org/details/quarterly-report-sfsc_1994_second-quarter) has the line "IMGMAP Image" and a file name that ends in `.HS9`.
 - Its sample code for the runs starts each run after the first at 0 and moves on without counting the new pixel. It also never writes the last run. Whether real files count one pixel too few isn't known.
 
 ## Sources
@@ -122,3 +126,4 @@ Then come the drawings as pairs of bytes: a value and the number of pixels that 
 - [USGS Open-File Report 96-19](https://pubs.usgs.gov/of/1996/0019/report.pdf)
 - [CoastWatch Format Software Library and Utilities, user's guide](https://cwcaribbean.aoml.noaa.gov/software/cwf/doc/cwflib.pdf)
 - [CoastWatch Utilities, user's guide 3.6.0](https://www.star.nesdis.noaa.gov/socd/coastwatch/cwf/cwutils_ug_3_6_0.pdf): until 2003
+- [Image Alchemy user's manual, version 1.11](https://archive.org/details/manualzilla-id-5894277), Handmade Software, 1998, pages 105 and 106

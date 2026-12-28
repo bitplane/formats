@@ -56,7 +56,7 @@ None found.
 
 ## Related formats
 
-- [APS-Ethos ISI and STC](../a/aps-ethos-isi-embroidery.md): the same ending, another program
+- [APS-Ethos ISI and STC](../a/aps-ethos-isi-embroidery.md): the same ending; perhaps the same format
 - [Gunold PCH](../g/gunold-pch-embroidery.md): the design file, with outlines instead of stitches
 
 ## Technical specification
@@ -74,6 +74,7 @@ The first 40 bytes are skipped. Then come records of 3 bytes: the step across, t
 
 ## Open questions and notes
 
+- This may be one format with the `.stc` of [APS-Ethos](../a/aps-ethos-isi-embroidery.md): Wilcom called this one "Gunold APS" in 2002. No source settles it, and no files of the two were compared, so they have two pages.
 - pystitch drops the step of a record that changes the needle.
 
 ## Sources

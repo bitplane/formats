@@ -120,6 +120,7 @@
 | 1984 | [CaPSL and LIPS (Canon printer languages)](formats/c/capsl-lips.md) |  | document, catalogue or container | nothing found |
 | ~1984 | [CCITT Group 4](formats/c/ccitt-group-4.md) | g4 | fax or scanned page | library |
 | ~1984 | [CEOS SAR / image product](formats/c/ceos-sar-image-product.md) | dat | scientific or geospatial | open tool |
+| <=1984 | [Datacopy IMG](formats/d/datacopy-img.md) | img | raster | closed program only |
 | <=1984 | [DMPL](formats/d/dmpl.md) | dmpl | vector | nothing found |
 | 1984 | [Dr. Halo CUT](formats/d/dr-halo-cut.md) | cut | raster | library |
 | >=1984 | [Dr. Halo font](formats/d/dr-halo-font.md) | fon fnt | game graphics, sprite or bitmap font, vector | open tool |
@@ -265,7 +266,6 @@
 | <=1986 | [CompuServe RLE](formats/c/compuserve-rle.md) | rle | raster | library |
 | ~1986 | [ComputerEyes](formats/c/computereyes.md) | ce1 ce2 ce3 | raster | open tool |
 | 1986 | [Dark Castle pictures (PPCT, PSCR, PBLK)](formats/d/dark-castle-ppct-pscr.md) | rsrc | game graphics, sprite or bitmap font, raster | open tool |
-| ~1986 | [Datacopy IMG](formats/d/datacopy-img.md) | img | raster | closed program only |
 | ~1986 | [DDIF](formats/d/ddif.md) | ddif | vector | original software |
 | 1986 | [DEC Object File Format (OFF)](formats/d/dec-object-file-format.md) | off aoff geom bgeom | 3D model or scene | open tool |
 | 1986 | [DEGAS Elite brush](formats/d/degas-elite-brush.md) | bru | raster | open tool |
@@ -294,6 +294,7 @@
 | 1986 | [IFF ACBM (continuous bitmap)](formats/i/iff-acbm.md) | acbm iff | raster | open tool |
 | 1986 | [IHO CEDD format](formats/i/iho-cedd.md) |  | vector, scientific or geospatial | open tool |
 | 1986 | [Image System](formats/i/image-system.md) | ish ism | raster | open tool |
+| <=1986 | [Imaging Technology IMG](formats/i/imaging-technology-img.md) | img | scientific or geospatial | closed program only |
 | <=1986 | [Inset PIX](formats/i/inset-pix.md) | pix | raster | open tool |
 | 1986 | [Intergraph Raster](formats/i/intergraph-raster.md) | cot cit rle rgb | raster | open tool |
 | ~1986 | [Interpaint](formats/i/interpaint.md) | iph ipt | raster | open tool |
@@ -479,7 +480,6 @@
 | ~1988 | [IFF PBM (DeluxePaint PC)](formats/i/iff-pbm.md) | lbm bbm | raster | open tool |
 | ~1988 | [ILWIS raster map](formats/i/ilwis-raster-map.md) | mpr mpl | scientific or geospatial | open tool |
 | ~1988 | [Imagic Film/Picture](formats/i/imagic-film-picture.md) | ic1 ic2 ic3 | raster | open tool |
-| <=1988 | [Imaging Technology IMG](formats/i/imaging-technology-img.md) | img | scientific or geospatial | closed program only |
 | <=1988 | [Infocom picture file (MG1, EG1, CG1)](formats/i/infocom-mg1.md) | mg1 eg1 eg2 cg1 | raster, game graphics, sprite or bitmap font, document, catalogue or container | open tool |
 | 1988 | [Instant Graphics and Sound](formats/i/instant-graphics-and-sound.md) | ig igs | vector | closed program only |
 | <=1988 | [IRAF OIF image](formats/i/iraf-imh.md) | imh pix | raster, scientific or geospatial | open tool |
@@ -606,7 +606,7 @@
 | <=1989 | [Img Software Set](formats/i/img-software-set.md) | p a r g b | raster | open tool |
 | ~1989 | [IMG/HDR](formats/i/img-hdr.md) | img hdr | scientific or geospatial | open tool |
 | <=1989 | [Interfile](formats/i/interfile.md) | hdr img h33 i33 hv v hs s | scientific or geospatial | open tool |
-| <=1989 | [IslandDraw](formats/i/islanddraw.md) | draw | vector | original software |
+| <=1989 | [IslandDraw](formats/i/islanddraw.md) | draw vec | vector | original software |
 | ~1989 | [LabEye IM (IFUNC)](formats/l/labeye-im.md) | im | scientific or geospatial | library |
 | ~1989 | [LaserData LDA](formats/l/laserdata-lda.md) | lda | fax or scanned page | unproven decoder only |
 | 1989 | [Logo-Painter](formats/l/logo-painter.md) | lp3 | raster | open tool |
@@ -753,7 +753,6 @@
 | ~1990 | [GS Draw drawing](formats/g/gs-draw-drawing.md) | grs grf | vector | nothing found |
 | ~1990 | [HAM-E (Black Belt)](formats/h/ham-e.md) | iff | raster | open tool |
 | ?1990 | [HiRes Player Missile](formats/h/hires-player-missile.md) | hpm | raster | open tool |
-| ~1990 | [Hitachi Raster Format](formats/h/hitachi-raster-format.md) | hrf | raster | closed program only |
 | <=1990 | [Hollywood presentation](formats/h/hollywood-presentation.md) | hwd hwt | raster, vector, document, catalogue or container | original software |
 | ?1990 | [HRU](formats/h/hru.md) | hru | raster | unproven decoder only |
 | <=1990 | [Hugo's House of Horrors graphics](formats/h/hugo-house-of-horrors-graphics.md) | art pix b o ob dat | raster, game graphics, sprite or bitmap font | open tool |
@@ -1224,7 +1223,7 @@
 | <=1993 | [CCIR 601 picture (Acorn, type &601)](formats/a/acorn-ccir601.md) |  | raster, video | open tool |
 | 1993 | [Claris Impact document](formats/c/claris-impact-document.md) | cid cit idrw | vector, document, catalogue or container | original software |
 | ~1993 | [ClarisDraw](formats/c/clarisdraw.md) | cdd | vector | open tool |
-| <=1993 | [CoastWatch IMGMAP (CWF)](formats/c/coastwatch-imgmap.md) | cwf cim | raster, scientific or geospatial | closed program only |
+| <=1993 | [CoastWatch IMGMAP (CWF)](formats/c/coastwatch-imgmap.md) | cwf cim sst | raster, scientific or geospatial | open tool |
 | ~1993 | [COKE (Atari Falcon)](formats/c/coke-atari-falcon.md) | tg1 | raster | open tool |
 | ~1993 | [CoMa fax page](formats/c/coma-fax-page.md) | f01 f02 f03 | fax or scanned page | nothing found |
 | 1993 | [Common Ground Digital Paper](formats/c/common-ground.md) | dp | document, catalogue or container | unproven decoder only |
@@ -1271,6 +1270,7 @@
 | <=1993 | [Halloween Harry tiles and sprites (CHR, HSB, ICO)](formats/h/halloween-harry-graphics.md) | chr hsb ico | raster, game graphics, sprite or bitmap font | open tool |
 | 1993 | [Hanzi Bitmap Font (HBF)](formats/h/hanzi-bitmap-font.md) | hbf | game graphics, sprite or bitmap font | open tool |
 | <=1993 | [Harvard F/X drawing and effects](formats/h/harvard-f-x-drawing-and-effects.md) | hdp hfx | vector | original software |
+| <=1993 | [Hitachi Raster Format](formats/h/hitachi-raster-format.md) | hrf | raster | closed program only |
 | 1993 | [HomeBrew / Gateworld icon](formats/h/homebrew-gateworld-icon.md) | hic | game graphics, sprite or bitmap font | nothing found |
 | 1993 | [HomeBrew / Gateworld palette](formats/h/homebrew-gateworld-palette.md) | hpa | document, catalogue or container | nothing found |
 | 1993 | [HomeBrew / Gateworld picture](formats/h/homebrew-gateworld-picture.md) | hpi | game graphics, sprite or bitmap font | nothing found |
@@ -2183,6 +2183,7 @@
 | <=1998 | [Assault Wing sprite](formats/a/assault-wing-sprite.md) | spr | game graphics, sprite or bitmap font | original software |
 | ?1998 | [Atari 8-bit Plama 256](formats/a/atari-8-bit-plama-256.md) | pls | raster | open tool |
 | <=1998 | [AVF film (Her Interactive)](formats/h/her-interactive-avf.md) | avf | animation | open tool |
+| <=1998 | [AVHRR SST image](formats/a/avhrr-sst-image.md) | sst | scientific or geospatial | closed program only |
 | 1998 | [BAM](formats/b/bam.md) | bam | game graphics, sprite or bitmap font | open tool |
 | 1998 | [Base64 inline image (data: URI)](formats/b/base64-inline-image.md) | txt | document, catalogue or container | library |
 | ?1998 | [Beam Software SIFF image](formats/b/beam-software-siff-image.md) | pim | game graphics, sprite or bitmap font | open tool |
@@ -2551,6 +2552,7 @@
 | ~2000 | [GetRight skin](formats/g/getright-skin.md) | grs | document, catalogue or container | open tool |
 | <=2000 | [Glacier engine texture (Hitman: Codename 47)](formats/g/glacier-texture.md) | tex 1txd 3txd abgr nlap | texture | open tool |
 | ?2000 | [HCI](formats/h/hci.md) | hci hr2 | raster | open tool |
+| <=2000 | [HIBR hyperspectral image (VQ)](formats/h/hibr-hyperspectral-vq.md) | vq | raster, scientific or geospatial | closed program only |
 | <=2000 | [Hobeta](formats/h/hobeta.md) | $c $s !s $b | document, catalogue or container | open tool |
 | <=2000 | [Home Plan Pro drawing](formats/h/home-plan-pro-drawing.md) | pln clp | vector | nothing found |
 | 2000 | [Huffyuv](formats/h/huffyuv.md) |  | video | open tool |
@@ -2907,6 +2909,7 @@
 | <=2003 | [NextSTART theme](formats/n/nextstart-theme.md) | wst | document, catalogue or container | original software |
 | 2003 | [NIfTI](formats/n/nifti.md) | nii nii.gz hdr img | scientific or geospatial | open tool |
 | 2003 | [NUT container](formats/n/nut-container.md) | nut | video, document, catalogue or container | library |
+| <=2003 | [Oklahoma Embroidery OEF](formats/o/oklahoma-oef-embroidery.md) | oef | vector | closed program only |
 | 2003 | [On2 VP6](formats/v/vp6-video.md) |  | video | open tool |
 | <=2003 | [Openbox theme](formats/o/openbox-theme.md) | obt | document, catalogue or container | open tool |
 | 2003 | [OpenEXR](formats/o/openexr.md) | exr | raster | library |
@@ -3852,7 +3855,6 @@
 | 2015 | [Lottie](formats/l/lottie.md) | json | vector | open tool |
 | <=2015 | [MapInfo Multi-Resolution Raster](formats/m/mapinfo-multi-resolution-raster.md) | mrr | scientific or geospatial, raster | closed program only |
 | 2015 | [Monodraw diagram](formats/m/monodraw-diagram.md) | monopic monojson | vector, text or character art | closed program only |
-| <=2015 | [Oklahoma Embroidery OEF](formats/o/oklahoma-oef-embroidery.md) | oef | vector | closed program only |
 | 2015 | [PHM](formats/p/phm.md) | phm | raster | library |
 | 2015 | [PICO-8 cartridge PNG](formats/p/pico-8-cartridge-png.md) | p8.png | game graphics, sprite or bitmap font | library |
 | <=2015 | [PixelStyle project](formats/p/pixelstyle-psdb.md) | psdb | raster, vector | open tool |
@@ -4292,7 +4294,6 @@
 |  | [AutoKa transfer file](formats/s/swedish-autoka-ff.md) | ff | vector, scientific or geospatial | closed program only |
 |  | [AV film (The Lord of the Rings)](formats/l/lord-of-the-rings-av.md) | av | animation | open tool |
 |  | [AV_VO picture (.pic)](formats/a/av-vo-pic.md) | pic | raster | open tool |
-|  | [AVHRR SST image](formats/a/avhrr-sst-image.md) | sst | scientific or geospatial | closed program only |
 |  | [Avid DNxHD and DNxHR](formats/d/dnxhd.md) | dnxhd dnxhr | video | open tool |
 |  | [AviSynth EBMP](formats/a/avisynth-ebmp.md) | ebmp | raster, video | open tool |
 |  | [Avro Keyboard skin](formats/a/avro-keyboard-skin.md) | avroskin | raster, document, catalogue or container | open tool |
@@ -4359,7 +4360,7 @@
 |  | [Broken Sword 5 STRM animation](formats/b/broken-sword-5-strm.md) | strm | raster, game graphics, sprite or bitmap font, animation | open tool |
 |  | [Broken Sword: The Director's Cut graphics](formats/b/broken-sword-directors-cut-graphics.md) | bm16 back face fg16 fore spr4 spr8 spra | raster, game graphics, sprite or bitmap font, animation | open tool |
 |  | [Brother BFN and PEF embroidery fonts](formats/b/brother-bfn-embroidery-font.md) | bfn pef | vector | closed program only |
-|  | [Brother embroidery file (BDF)](formats/b/brother-bdf-embroidery.md) | bdf | vector | closed program only |
+|  | [Brother embroidery file (BDF)](formats/b/brother-bdf-embroidery.md) | bdf | vector | nothing found |
 |  | [Brother FCM cutting data](formats/b/brother-fcm-cutting.md) | fcm | vector | open tool |
 |  | [Brother HBP printer raster](formats/b/brother-hbp.md) |  | raster | nothing found |
 |  | [Brother KH-930 and KH-940 pattern disk](formats/b/brother-kh930-pattern-disk.md) | dat img | raster | open tool |
@@ -4807,7 +4808,6 @@
 |  | [Herb Soft GRP picture](formats/h/herb-grp.md) | grp | raster | open tool |
 |  | [Hercules Write On! font](formats/h/hercules-write-on-font.md) | wof | game graphics, sprite or bitmap font | open tool |
 |  | [Hero of the Kingdom TPX picture](formats/h/hero-of-the-kingdom-tpx.md) | tpx | raster, game graphics, sprite or bitmap font, animation | open tool |
-|  | [HIBR hyperspectral image (VQ)](formats/h/hibr-hyperspectral-vq.md) | vq | raster, scientific or geospatial | closed program only |
 |  | [High Heat Baseball 2000 TEX textures](formats/h/high-heat-baseball-2000-tex.md) | tex | texture | open tool |
 |  | [High Voltage PNT texture](formats/h/hvsi-pnt.md) | pnt | raster, texture | open tool |
 |  | [Hitachi MRP MR image](formats/h/hitachi-mrp.md) |  | scientific or geospatial | library |
@@ -9831,6 +9831,7 @@
 - OED: see [Open Embroidery Format (OED, OEF)](formats/o/open-embroidery-format.md)
 - OEF: see [Oklahoma Embroidery OEF](formats/o/oklahoma-oef-embroidery.md)
 - OEF: see [Open Embroidery Format (OED, OEF)](formats/o/open-embroidery-format.md)
+- OESD: see [Oklahoma Embroidery OEF](formats/o/oklahoma-oef-embroidery.md)
 - OFF: see [DEC Object File Format (OFF)](formats/d/dec-object-file-format.md)
 - OFF: see [Object File Format (Geomview OFF)](formats/o/object-file-format-off.md)
 - OFM: see [Melco OFM project](formats/m/melco-ofm-embroidery.md)

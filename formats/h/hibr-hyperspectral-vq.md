@@ -6,9 +6,9 @@ kinds: ["raster", "scientific or geospatial"]
 extensions: ["vq"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["MacDonald Dettwiler (MDA)", "Canadian Space Agency"]
+first_released: "<=2000"
+date_basis: "sourced limit: a brochure that describes the program"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -22,7 +22,7 @@ needs: ["date", "samples", "documentation", "original software"]
 
 # HIBR hyperspectral image (VQ)
 
-A compressed picture with many narrow colour bands. A codebook holds typical spectra, and every pixel is only the number of the spectrum that fits it best. VQ stands for vector quantisation.
+A compressed picture with many narrow colour bands. A codebook holds typical spectra, and every pixel is only the number of the spectrum that fits it best. VQ stands for vector quantisation. HIBR is the Hyperspectral Image Browser of the Canadian firm MacDonald Dettwiler (MDA), a program for looking through large collections of such pictures over the Web. The Canadian Space Agency held the patent on the packing and licensed it to MDA.
 
 ## How to recognise it
 
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-The program that made these files isn't known. What is known of today's reader and the one before it:
+The Hyperspectral Image Browser (HIBR) by MDA, about 2000. It was meant for the keepers of picture archives, and no copy was found. What is known of today's reader and the one before it:
 
 - [CATALYST Professional](https://catalyst.earth/about/), by PCI Geomatics: closed; the page has a form to ask for a free trial
 - Geomatica 9, an earlier program of the same maker. No copy was found
@@ -82,13 +82,12 @@ To get a pixel, take its number from the index map and look that number up in th
 
 ## Open questions and notes
 
-- The source doesn't say what HIBR stands for or who made the format.
 - Geomatica 9 had a compression for hyperspectral pictures that was [made together with the Canadian Space Agency](https://geospatialworld.net/news/hyperspectral-innovation-and-csa-data-compression-exclusive-in-new-geomatica-9/). Whether that is this format isn't known.
 - Web searches found no other description.
 
 ## Sources
 
-- Date: no source
+- Date, name and makers: [Space technologies: investing in our future](https://archive.org/details/micro_IA40243306_0013), a brochure of the Canadian Space Agency, dated 2000 by the library that scanned it; page 25
 - [HIBR Hyperspectral Image (VQ)](https://catalyst.earth/catalyst-system-files/professional-help/references/gdb_r/gdb3N216.html)
 - [CATALYST, about](https://catalyst.earth/about/)
 - [Geospatial World, Geomatica 9](https://geospatialworld.net/news/hyperspectral-innovation-and-csa-data-compression-exclusive-in-new-geomatica-9/)

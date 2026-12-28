@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Windows"]
 developers: ["Individual Software"]
 first_released: "<=2015"
-date_basis: "sourced limit: the date of the oldest program that has it"
+date_basis: "sourced limit: the date of the program (on sale in March 2015); no source dates the format"
 registry_ids:
   just_solve: ""
   pronom: []

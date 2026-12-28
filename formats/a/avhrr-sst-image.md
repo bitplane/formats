@@ -6,9 +6,9 @@ kinds: ["scientific or geospatial"]
 extensions: ["sst"]
 mime_types: []
 platforms: []
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["National Oceanic and Atmospheric Administration"]
+first_released: "<=1998"
+date_basis: "sourced limit: the manual of a program that reads and writes it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
+needs: ["date", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # AVHRR SST image
 
-A picture made from AVHRR, an instrument on weather satellites. By its extension it shows the temperature of the sea's surface (sea surface temperature). It is probably a file of NOAA's CoastWatch programme.
+A picture made from AVHRR, an instrument on weather satellites. By its extension it shows the temperature of the sea's surface (sea surface temperature). The manual of Image Alchemy names the American agency NOAA as its maker, and IDIDAS, SSTMAP and IMGMAP as the software that uses it. So it is very probably a file of NOAA's CoastWatch programme.
 
 ## How to recognise it
 
@@ -32,19 +32,22 @@ Read as 16-bit numbers with the high byte first, these are the first eight words
 
 ## Versions and variants
 
-None recorded yet.
+Image Alchemy knows two kinds, not compressed and "compressed type 1", with 8 or 11 bits per pixel. That fits the two kinds of [CoastWatch IMGMAP](../c/coastwatch-imgmap.md).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
+| Image Alchemy (closed) | reads 8 and 11 bits per pixel, writes 11; keeps only the 8 highest bits and leaves out the drawings, says its manual |
 | XnView (closed) | named in its format list, depth unknown |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-None under this name. See [CoastWatch IMGMAP](../c/coastwatch-imgmap.md) for the header that fits.
+- [Image Alchemy user's manual, version 1.11](https://archive.org/details/manualzilla-id-5894277), Handmade Software, 1998, pages 105 and 106: "AVHRR", what it reads and writes, without the layout
+
+See [CoastWatch IMGMAP](../c/coastwatch-imgmap.md) for the header that fits.
 
 ## Samples
 
@@ -52,7 +55,9 @@ None recorded yet.
 
 ## Original software
 
-See [CoastWatch IMGMAP](../c/coastwatch-imgmap.md). NOAA used a similar format called SSTMAP before it, and the ending `.sst` may come from that; this is a guess.
+See [CoastWatch IMGMAP](../c/coastwatch-imgmap.md), which links the old programs of NOAA with their source. NOAA used a similar format called SSTMAP before it, and the ending `.sst` may come from that; this is a guess.
+
+[Image Alchemy 1.10](https://archive.org/details/alchemy.1.10.tar) (1997) for Linux can change pictures into this format and back, if it is like version 1.11. It was not opened for this page.
 
 ## Related formats
 
@@ -69,7 +74,7 @@ Not written yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit, and makers: [Image Alchemy user's manual, version 1.11](https://archive.org/details/manualzilla-id-5894277), Handmade Software, 1998
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 23
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/AvhrrImage`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/AvhrrImage)
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `AVHRR satellite bitmap`

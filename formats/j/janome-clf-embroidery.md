@@ -53,7 +53,7 @@ One search found no layout and no open reader.
 
 ## Original software
 
-Customizer 11000 is the program to look for. It was sold on a CD, and its manual names Windows Me, 2000, XP and Vista. No copy was found. An older relative is [Customizer 10000 Plus](https://archive.org/details/c-10-kplusinstruction); whether it knows `.clf` is not known.
+Customizer 11000 is the program to look for. It was sold on a CD, and its manual names Windows Me, 2000, XP and Vista. No copy was found. An older relative is [Customizer 10000 Plus](https://archive.org/details/c-10-kplusinstruction); whether it knows `.clf` is not known. The still older discs [Customizer 2000](https://archive.org/details/c-2-k-11) and [Personalizer 2000](https://archive.org/details/p-2-k) of 1999 have no `.clf` file among their designs.
 
 It was not opened for this page.
 

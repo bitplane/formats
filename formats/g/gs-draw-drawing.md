@@ -64,9 +64,11 @@ Not written yet.
 
 ## Open questions and notes
 
+- Grapher, the graph program of the same maker, uses `.grf` for its files. Those of Grapher for DOS and Grapher 1 [can't be opened by the Grapher of today](https://grapherhelp.goldensoftware.com/how_to/Convert_Older_Grapher_Files.htm). They may be these files; no copy of so old a Grapher was found
 - begins with the text "GS Draw File:" and Golden Software's copyright line. TrID gives the extension .grf, dexvert .grs
 
 ## Sources
 
 - Date: no source
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (GS Draw drawing)
+- [Grapher help: older files](https://grapherhelp.goldensoftware.com/how_to/Convert_Older_Grapher_Files.htm)

@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Original software
 
-Click2Stitch itself is no longer sold, and no copy was found.
+Click2Stitch itself is no longer sold, and no copy was found. A program of the same family is on archive.org: [Floriani Total Control U](https://archive.org/details/ftc-u), version 2714, a disc image without a licence. Whether it opens `.c2s` was not tested.
 
 [Pro-Stitcher Designer](https://prostitcher.com/prostitcher-designer/) by Handi Quilter is still sold. It needs Windows 11, says its page, which also has a link to download or try the software. The [page of updates](https://prostitcher.com/prostitcher-software-update/) asks for a sign-in first. What the program does without a licence isn't said.
 

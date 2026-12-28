@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+StitchCraft by Crafted Software. No copy was found. A [comparison of cross stitch programs](https://lordlibidan.com/best-cross-stitch-pattern-software/) says that it was thought dead and is on sale again, from $155.
 
 ## Related formats
 
@@ -74,3 +74,4 @@ None recorded yet.
 - [myriaCross converter: history](https://web.archive.org/web/20100906133711/http://www.myriacross.com:80/history-conv-en.html)
 - [WinStitch at its shop](https://sites.fastspring.com/ursasoftware/product/WindowsVersionStore)
 - [Communique, February 1996](https://archive.org/details/communique-1996_02): an advertisement for version 2.2
+- [Lord Libidan: cross stitch programs compared](https://lordlibidan.com/best-cross-stitch-pattern-software/)
