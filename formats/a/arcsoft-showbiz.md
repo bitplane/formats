@@ -65,7 +65,11 @@ None recorded yet.
 
 ## Original software
 
-- [ArcSoft ShowBiz DVD](https://archive.org/details/tucows_353446_ArcSoft_ShowBiz_DVD) (January 2004) for Windows. The package was not unpacked for this page.
+- [ArcSoft ShowBiz DVD](https://archive.org/details/tucows_353446_ArcSoft_ShowBiz_DVD) (January 2004) for Windows
+- [ArcSoft ShowBiz DVD 2, trial version](https://archive.org/details/arcsoft-media-card-companion-arcsoft-try-before-you-buy-2004) (2004): the file `ShowBizDVD2_Trial.exe` on the disc "Try Before You Buy"
+- [ArcSoft ShowBiz 3.5](https://archive.org/details/ArcSoft_ShowBiz_3.5) (2010) for Windows
+
+None of them was unpacked for this page.
 
 ## Related formats
 

@@ -7,8 +7,8 @@ extensions: ["abm", "sld"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["ArcSoft"]
-first_released: "?2000"
-date_basis: "unsourced estimate"
+first_released: "<=1996"
+date_basis: "sourced limit: a packed sample album on the disc of PhotoStudio 2.0"
 registry_ids:
   just_solve: "Arcsoft Album/Slide Show"
   pronom: ["fmt/1833"]
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples"]
+needs: ["date"]
 ---
 
 # Arcsoft Album/Slide Show
@@ -50,16 +50,20 @@ No open reader was found. The program was not run for this page.
 
 ## Documentation
 
-None found yet.
+- [Tyler Thorsted's notes on ArcSoft files](https://github.com/thorsted/PRONOM_Research/tree/1da3769e7a1c3596b0746edbaa9e67a271b8fd28/Submissions/ArcSoft%20Formats): the first bytes, and which endings go with them
+- [Manual of PhotoStudio for Windows, in Dutch](https://archive.org/details/manuallib-id-2488386): an album holds only links to the pictures
 
 ## Samples
 
-- [PhotoImpression 4 installer with ABM Samples](https://archive.org/download/photo-impression-4)
+- [PhotoImpression 4](https://archive.org/download/photo-impression-4): `albums/PI4 Sample.abm` and ten albums in the folder `SysAlbum`
 - [PhotoSuite Software](https://archive.org/details/ds-3868-3989)
+- [Two albums and a slide show](https://github.com/thorsted/PRONOM_Research/tree/1da3769e7a1c3596b0746edbaa9e67a271b8fd28/Submissions/ArcSoft%20Formats/Samples), kept by Tyler Thorsted for his work on PRONOM
 - `Albums/Sample.abm` and the four files in `album-2` inside [PhotoStudio 5.5](https://archive.org/details/photo-studio-5.5)
 
 ## Original software
 
+- [ArcSoft PhotoStudio 2.0](https://archive.org/details/arc-soft-photo-studio-win-1996) (1996) for Windows 3.1, 95 and NT. Its folder `PSTUDIO/ALBUMS` has a sample album, packed as `SAMPLE.AB_`
+- [ArcSoft PhotoBase 4.5, trial version](https://archive.org/details/tucows_318785_ArcSoft_PhotoBase) (2004)
 - [ArcSoft PhotoStudio 5.5](https://archive.org/details/photo-studio-5.5) (2005) for Windows. Five of its `.abm` files were opened, but not the program
 - [PhotoImpression 4](https://archive.org/details/photo-impression-4), on archive.org. The package was not unpacked for this page.
 
@@ -130,6 +134,6 @@ These sizes fit all four files exactly. The 28 bytes and most of the last part w
 
 ## Sources
 
-- Date: no source
+- Date: the listing of the disc of [ArcSoft PhotoStudio 2.0](https://archive.org/details/arc-soft-photo-studio-win-1996), where the packed album is of August 1996
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Arcsoft_Album/Slide_Show), CC0
 - [ArcSoft PhotoStudio 5.5](https://archive.org/details/photo-studio-5.5): five `.abm` files

@@ -1779,6 +1779,7 @@
 | ~1996 | [AN2](formats/a/an2.md) | an2 | raster | nothing found |
 | <=1996 | [ANIM sprites (The Adventures of Lomax)](formats/l/lomax-anim.md) |  | animation, game graphics, sprite or bitmap font | open tool |
 | ?1996 | [Apac3 APP](formats/a/apac3-app.md) | app aps ils | raster | open tool |
+| <=1996 | [Arcsoft Album/Slide Show](formats/a/arcsoft-album-slide-show.md) | abm sld | document, catalogue or container | closed program only |
 | 1996 | [ART (Duke Nukem 3D)](formats/a/art-duke-nukem-3d.md) | art | game graphics, sprite or bitmap font | open tool |
 | 1996 | [ArtWorx Data Format](formats/a/artworx-data-format.md) | adf | text or character art | open tool |
 | <=1996 | [ASAP WordPower presentation](formats/a/asap-wordpower.md) | asp | document, catalogue or container | closed program only |
@@ -1904,6 +1905,7 @@
 | ~1996 | [PhotoImpact](formats/p/photoimpact.md) | ufo ufp | raster | closed program only |
 | ~1996 | [PhotoImpact 3 album](formats/p/photoimpact-3-album.md) | ab3 | document, catalogue or container | open tool |
 | ?1996 | [Photomatrix CAT](formats/p/photomatrix-cat.md) | cat | raster | closed program only |
+| <=1996 | [PhotoStudio Stamp](formats/p/photostudio-stamp.md) | stm | raster | unproven decoder only |
 | 1996 | [PKM](formats/p/pkm.md) | pkm | texture | open tool |
 | >=1996 | [PLD (PhotoLine)](formats/p/pld-photoline.md) | pld | raster | closed program only |
 | <=1996 | [PMM video (Psygnosis)](formats/p/psygnosis-pmm.md) | pmm | animation | open tool |
@@ -2250,7 +2252,6 @@
 | ?1998 | [Pegasus PIC2](formats/p/pegasus-pic2.md) | pic | raster | closed program only |
 | ~1998 | [PhotoFantasy FSY](formats/p/photofantasy-fsy.md) | fsy | raster | unproven decoder only |
 | ~1998 | [PhotoParade slideshow](formats/p/photoparade-slideshow.md) | php 4pp | document, catalogue or container | unproven decoder only |
-| ~1998 | [PhotoStudio Stamp](formats/p/photostudio-stamp.md) | stm | raster | unproven decoder only |
 | ~1998 | [PhotoSuite Project](formats/p/photosuite-project.md) | pzp pspd pssd dmsp pza | document, catalogue or container | nothing found |
 | <=1998 | [Populous: The Beginning sprite bank (PSFB)](formats/p/populous-beginning-psfb.md) | dat | raster, game graphics, sprite or bitmap font | open tool |
 | ~1998 | [Poser Bump Map](formats/p/poser-bump-map.md) | bum | raster | open tool |
@@ -2447,7 +2448,6 @@
 | <=2000 | [Angel Studios TEX texture](formats/a/angel-studios-tex.md) | tex | texture | open tool |
 | 2000 | [Animated File Format (BART AFF)](formats/b/bart-animated-file-format.md) | aff | 3D model or scene | open tool |
 | 2000 | [Anime 4ever slideshow](formats/a/anime-4ever-slideshow.md) | a4r | raster | open tool |
-| ?2000 | [Arcsoft Album/Slide Show](formats/a/arcsoft-album-slide-show.md) | abm sld | document, catalogue or container | closed program only |
 | ?2000 | [Atari 8-bit Texture Editor by Mikey](formats/a/atari-8-bit-texture-editor-by-mikey.md) | txe | texture | open tool |
 | ~2000 | [Becker & Hickl SDT FLIM](formats/b/becker-hickl-sdt-flim.md) | sdt | scientific or geospatial | open tool |
 | <=2000 | [BeOS bitmap font](formats/b/beos-bitmap-font.md) |  | game graphics, sprite or bitmap font | open tool |
@@ -2678,6 +2678,7 @@
 | <=2002 | [3D Studio MAX ASCII export (ASE)](formats/0-9/3d-studio-max-ase.md) | ase ask | 3D model or scene | open tool |
 | 2002 | [Age of Mythology model (BRG)](formats/a/age-of-mythology-brg.md) | brg | 3D model or scene, animation | open tool |
 | <=2002 | [Amazing Mahjongg 3D tile set and skin](formats/a/amazing-mahjongg-3d-tile-set.md) | mjt mji mjl | game graphics, sprite or bitmap font, document, catalogue or container | open tool |
+| <=2002 | [ArcSoft Greeting Card Creator project](formats/a/arcsoft-greeting-card-creator.md) | gcf | document, catalogue or container | original software |
 | <=2002 | [ArcSoft PhotoPrinter mask (MSK)](formats/a/arcsoft-photoprinter-mask.md) | msk | raster | closed program only |
 | 2002 | [ArtIcons icon collection](formats/a/articons-icon-collection.md) | icc | icon or cursor | nothing found |
 | <=2002 | [Asheron's Call 2 texture](formats/a/asherons-call-2-texture.md) |  | texture | open tool |
@@ -3134,7 +3135,6 @@
 | 2006 | [XPS / OpenXPS](formats/x/xps-openxps.md) | xps oxps | vector | library |
 | <=2006 | [Zygo MetroPro DAT](formats/z/zygo-metropro-dat.md) | dat | scientific or geospatial | open tool |
 | 2007 | [Apple ProRes](formats/p/prores-video.md) |  | video | open tool |
-| <=2007 | [ArcSoft Greeting Card Creator project](formats/a/arcsoft-greeting-card-creator.md) | gcf | document, catalogue or container | original software |
 | <=2007 | [Bishop BSG](formats/b/bishop-bsg.md) | bsg | raster | open tool |
 | <=2007 | [BMZ (ZLC3)](formats/b/bmz-zlc3.md) | bmz | raster | open tool |
 | <=2007 | [Bomberman Land Touch! 2 graphics (BLDT)](formats/b/bomberman-land-touch-2-bldt.md) |  | game graphics, sprite or bitmap font | open tool |

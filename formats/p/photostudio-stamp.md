@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["stm"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["ArcSoft"]
-first_released: "~1998"
-date_basis: "unsourced estimate"
+first_released: "<=1996"
+date_basis: "sourced limit: the disc of PhotoStudio 2.0"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,16 +17,16 @@ registry_ids:
   dexvert: []
 opened_by: "unproven decoder only"
 status: researched
-needs: ["date", "versions", "specification", "samples"]
+needs: ["date", "versions", "specification"]
 ---
 
 # PhotoStudio Stamp
 
-A picture file that XnView calls "PhotoStudio Stamp". According to PNGCrushCS it is a Windows BMP file with another extension.
+A stamp of ArcSoft PhotoStudio, a paint program: a small picture to put into other pictures. XnView calls the files "PhotoStudio Stamp". According to PNGCrushCS it is a Windows BMP file with another extension.
 
 ## How to recognise it
 
-Not recorded yet.
+The ending is `.stm`. If the files are Windows bitmaps, as PNGCrushCS says, they start with `BM`.
 
 ## Versions and variants
 
@@ -49,15 +49,19 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Eight stamps in the folder `PSTUDIO/STAMPS` of the disc of [ArcSoft PhotoStudio 2.0](https://archive.org/details/arc-soft-photo-studio-win-1996), such as `BUTTFLY.STM`
 
 ## Original software
 
-None recorded yet.
+- [ArcSoft PhotoStudio 1.5 SE](https://archive.org/details/arc-soft-photo-studio-1.5-for-windows-se-1995) (1995) for Windows, one floppy disk
+- [ArcSoft PhotoStudio 2.0](https://archive.org/details/arc-soft-photo-studio-win-1996) (1996) for Windows 3.1, 95 and NT
+
+None of them was opened for this page.
 
 ## Related formats
 
 - [BMP](../b/bmp.md)
+- [PSF (PhotoStudio)](../p/psf-photostudio.md): the pictures of the same program
 
 ## Technical specification
 
@@ -65,10 +69,10 @@ Not written yet.
 
 ## Open questions and notes
 
-- PhotoStudio is a paint program by ArcSoft; that this file comes from it is an assumption from the name.
+- PhotoStudio 5.5 has no `.stm` files any more. Its stamps are in files with the ending `.abm`, see [Arcsoft Album/Slide Show](../a/arcsoft-album-slide-show.md)
 
 ## Sources
 
-- Date: no source
+- Date: the listing of the disc of [ArcSoft PhotoStudio 2.0](https://archive.org/details/arc-soft-photo-studio-win-1996). The disc is of 1996, and the oldest of its stamps of June 1994
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Bmp`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Bmp)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 339

@@ -53,6 +53,9 @@ None recorded yet.
 
 ## Original software
 
+- [ArcSoft PhotoStudio 1.5 SE](https://archive.org/details/arc-soft-photo-studio-1.5-for-windows-se-1995) (1995) for Windows, one floppy disk. It was not opened
+- [ArcSoft PhotoStudio 2.0](https://archive.org/details/arc-soft-photo-studio-win-1996) (1996) for Windows 3.1, 95 and NT. No file with the ending `.ims` is in the list of its disc
+- [ArcSoft PhotoStudio 2000 SE](https://archive.org/details/ArcSoftPhotoStudio2000SE) (2000) for Windows. It was not unpacked
 - [ArcSoft PhotoStudio 5.5](https://archive.org/details/photo-studio-5.5) (2005) for Windows. The names of its files were read. None ends in `.ims`, so the program may write the file only while it is used
 
 ## Related formats

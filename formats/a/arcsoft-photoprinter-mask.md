@@ -53,7 +53,11 @@ None recorded yet.
 
 ## Original software
 
-- [ArcSoft PhotoPrinter](https://archive.org/details/tucows_316028_ArcSoft_PhotoPrinter) (2002) for Windows. The package was not unpacked for this page.
+- [ArcSoft PhotoPrinter](https://archive.org/details/tucows_316028_ArcSoft_PhotoPrinter) (2002) for Windows
+- [ArcSoft PhotoPrinter 2000](https://archive.org/details/EpsonStylusColor580PrinterSoftwareArcSoftPhotoPrinter2000CPD-108462000) (2000), in the folder `Titles/PhotoPrinter 2000` of a disc that came with an Epson printer
+- [ArcSoft PhotoPrinter 4, trial version](https://archive.org/details/arcsoft-media-card-companion-arcsoft-try-before-you-buy-2004) (2002): the file `PhotoPrinter4_Trial.exe` on the disc "Try Before You Buy"
+
+None of them was unpacked for this page.
 
 ## Related formats
 

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["psf"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["ArcSoft"]
 first_released: "~1997"
 date_basis: "estimate, with a sourced limit of >=1994"
@@ -26,7 +26,9 @@ PSF is a proprietary raster image file format associated with the ArcSoft PhotoS
 
 ## How to recognise it
 
-PSF begin with the hex values `46 53 50 41` or `FSPA` in ASCII. The files also appear to have [JPEG](../j/jpeg.md) data encoded within the file after the proprietary header.
+PSF files begin with the hex values `46 53 50 41` or `FSPA` in ASCII. The files also appear to have [JPEG](../j/jpeg.md) data encoded within the file after the proprietary header.
+
+Tyler Thorsted found `46 53 50 41 03 00 00 00` in all the files he had, and thinks that the 3 may be a version.
 
 Names other tools give it: `photoStudio bitmap`, `PhotoStudio File :psf:`.
 
@@ -64,11 +66,17 @@ Not all of these have been checked against the table above.
 ## Samples
 
 - [dexvert samples: photoStudio](https://sembiance.com/fileFormatSamples/image/photoStudio/)
-- 3 or more local, beginning "FSPA"
+- [PhotoImpression 4](https://archive.org/details/photo-impression-4): 270 files, in the folders `Calendar`, `Fantasy`, `Frames` and `Greeting`
+- [ArcSoft for Cameras](https://archive.org/details/arc-soft-for-cameras): 730 files below `PhotoImp/Contents`
 
 ## Original software
 
-None recorded yet.
+- [ArcSoft PhotoStudio 1.5 SE](https://archive.org/details/arc-soft-photo-studio-1.5-for-windows-se-1995) (1995) for Windows. Whether this version has the format already wasn't checked
+- [ArcSoft PhotoStudio 2000 SE](https://archive.org/details/ArcSoftPhotoStudio2000SE) (2000) for Windows
+- [ArcSoft PhotoImpression 4](https://archive.org/details/arcsoft-photoimpression-version-4.0.1.64) (2002) for Windows
+- [ArcSoft PhotoStudio 5.5](https://archive.org/details/photo-studio-5.5) (2005) for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -98,3 +106,4 @@ None recorded yet.
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 338
 - [dexvert: `src/format/image/photoStudio.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/photoStudio.js)
 - <https://web.archive.org/web/20111118114851/http://www.arcsoft.com/support/photostudio/faqs.html>
+- [Tyler Thorsted's notes on ArcSoft files](https://github.com/thorsted/PRONOM_Research/tree/1da3769e7a1c3596b0746edbaa9e67a271b8fd28/Submissions/ArcSoft%20Formats)
