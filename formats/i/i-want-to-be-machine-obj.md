@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["3D model or scene"]
 extensions: ["obj"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "<=2001"
-date_basis: "sourced limit: version 1.06 of 3D Object Converter, April 2001"
+platforms: ["Amiga"]
+developers: ["Appendix"]
+first_released: "2000"
+date_basis: "sourced: the demo was shown at the Satellite 2000 party; its files are of November 2000"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "documentation", "original software", "date"]
+needs: ["documentation"]
 ---
 
 # "I Want To Be Machine" demo object (OBJ)
 
-A 3D object from a demo called "I Want To Be Machine". No other source on the file was found, so this page rests on the list of 3D Object Converter, a closed Windows program that opens it.
+A 3D object from "I Want To Be Machine", a demo for the Amiga by the group Appendix. No description of the file was found, so this page rests on the list of 3D Object Converter, a closed Windows program that opens it.
 
 ## How to recognise it
 
@@ -48,11 +48,14 @@ No description was found.
 
 ## Samples
 
-None recorded yet.
+- About 20 files in the folder `APX-ITBM/obj` of the demo below, such as `2faceplane.obj` (80 bytes), `simplecube.obj` (248), `sphere1.obj` (9,536) and `anyobject.obj` (21,344)
 
 ## Original software
 
-None found yet.
+- [I Want To Be Machine](http://aminet.net/demo/aga/APX-ITBM.lha), the demo itself, 3.7 MB, at Aminet since December 2000. It needs a 68040 processor and 16 MB of memory
+- [Its page at Pouet](https://www.pouet.net/prod.php?which=3461)
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -64,9 +67,10 @@ Nothing is known about the bytes.
 
 ## Open questions and notes
 
-The name was searched for by itself on archive.org, the repositories of GitHub and the web on 28 December 2026, without finding anything on the file.
+No description of the file was found on archive.org, GitHub or the web on 28 December 2026. Beside the objects the demo has the same shapes as `.geo`, `.c4d` and `.lwo`; the `.lwo` files are probably [LightWave objects](../l/lightwave-object.md).
 
 ## Sources
 
+- Date, maker, computer: [the demo at Aminet](http://aminet.net/demo/aga/APX-ITBM.readme) and [at Pouet](https://www.pouet.net/prod.php?which=3461)
 - [Formats of 3D Object Converter](http://3dconverter.synology.me/3doc/formats-f.html)
 - [its history](http://3dconverter.synology.me/3doc/history-h.html)

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "unproven decoder only"
 status: researched
-needs: ["samples", "documentation", "original software", "date"]
+needs: ["documentation", "date"]
 ---
 
 # My Hero Academia: The Strongest Hero model (AXMD)
@@ -41,7 +41,7 @@ By the ending. No signature was found.
 | Script for Noesis by Durik256 (2022) | shapes, texture coordinates, bones and weights |
 | 3D Object Converter (Windows, closed) | reads it, by its list |
 
-The script is attached to the thread, with a hint for one fault. It was not run for this page.
+The script is attached to the thread ([first version](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/file/22242_fmt_axmd.zip), [second version](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/file/22243_fmt_axmd_v2.zip)), with a hint for one fault. It was not run for this page.
 
 ## Documentation
 
@@ -52,11 +52,17 @@ No description by the makers was found.
 
 ## Samples
 
-None recorded yet.
+- [AXMD Models.zip](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/file/22240_AXMD%20Models.zip), attached to the thread. By a user there it holds only a file with a single part
+- [MHA mesh samples.zip](https://drive.google.com/file/d/14xoqoe-_fTo6nZyejpJjRBFak8BFLcPS/view), files with several parts, from the same thread
 
 ## Original software
 
-None found yet.
+At APKPure, for Android:
+
+- [MHA: The Strongest Hero 40009.7.2](https://apkpure.com/mha-the-strongest-hero/com.sonypicturestelevision.myheroacademia), published by Crunchyroll Games, 24 November 2023, 3.3 GB; older versions are listed there
+- [Version for Europe](https://apkpure.com/mha-the-strongest-hero/com.mhatsh.eu)
+
+Neither was opened for this page.
 
 ## Related formats
 
@@ -72,6 +78,7 @@ The name was searched for by itself on archive.org, the repositories of GitHub a
 
 ## Sources
 
+- The game: [MHA: The Strongest Hero at APKPure](https://apkpure.com/mha-the-strongest-hero/com.sonypicturestelevision.myheroacademia)
 - [MHA The Strongest Hero .axmd format](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/MHA%20The%20Strongest%20Hero%20.axmd%20format_25373.md)
 - [Formats of 3D Object Converter](http://3dconverter.synology.me/3doc/formats-f.html)
 - [its history](http://3dconverter.synology.me/3doc/history-h.html)

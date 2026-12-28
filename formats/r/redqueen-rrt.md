@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+The version of 2003 was not found. The titles on archive.org and the repositories on GitHub were searched for the name on 28 December 2026. The [Redqueen of 2015](https://github.com/shinjiogaki/redqueen_legacy/tree/b13256b6988d2b1b073dda0ed52f045ddc1ff032) contains a program, `bin/redqueen.exe`; it is probably a later version and uses scenes with another ending.
 
 ## Related formats
 

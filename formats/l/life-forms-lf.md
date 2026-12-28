@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+Not found. The titles on archive.org and the repositories on GitHub were searched for the name on 28 December 2026. The site of Credo Interactive, the maker of the dance program Life Forms, was looked at in the web archive. It keeps plug-ins and lessons, but no trial version was found.
 
 ## Related formats
 

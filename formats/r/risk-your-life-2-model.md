@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles on archive.org and the repositories on GitHub were searched for the name on 28 December 2026. The site ryl2.com is in the web archive from 2005 on; its first page there shows no text and no download.
 
 ## Related formats
 

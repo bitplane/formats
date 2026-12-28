@@ -1980,6 +1980,7 @@
 | 1996 | [InterPainter](formats/i/interpainter.md) | inp ins ing | raster | open tool |
 | <=1996 | [JETPilot graphics](formats/j/jetpilot-graphics.md) |  | game graphics, sprite or bitmap font | original software |
 | <=1996 | [JG vector font (FN0, FN1, FN2)](formats/j/jg-font.md) | fn0 fn1 fn2 | vector | open tool |
+| <=1996 | [JPEG Tagged Interchange Format (JTF)](formats/j/jpeg-tagged-interchange-format-jtf.md) | jtf | raster | closed program only |
 | 1996 | [Kai's Power Goo](formats/k/kai-s-power-goo.md) | goo | raster, animation | original software |
 | <=1996 | [Kakyuusei picture](formats/k/kakyuusei-picture.md) |  | raster, game graphics, sprite or bitmap font | closed program only |
 | <=1996 | [Klick-N-View Business Cards document](formats/k/klick-n-view-business-cards.md) | kvb | vector | original software |
@@ -2055,6 +2056,7 @@
 | <=1996 | [Sega Saturn Sprite Editor file](formats/s/sega-saturn-sprite-editor.md) | cl cg map anm pat | game graphics, sprite or bitmap font | original software |
 | 1996 | [Sega SJ-1 DIGIO](formats/s/sega-sj-1-digio.md) | sj1 | camera raw | closed program only |
 | <=1996 | [SEGA2D (Sega Saturn scroll data)](formats/s/sega2d-saturn-scroll.md) | s2d | game graphics, sprite or bitmap font | original software |
+| <=1996 | [SFS4 Soaring Simulator model (DDD)](formats/s/sfs4-soaring-ddd.md) | ddd | 3D model or scene | closed program only |
 | <=1996 | [SG3D (Sega Saturn model)](formats/s/sega-saturn-sg3d.md) | sg3 | 3D model or scene | original software |
 | <=1996 | [SGTX (Sega Saturn textures)](formats/s/sega-saturn-sgtx.md) | sgt | texture | original software |
 | <=1996 | [Siemens Somatom Plus CT image](formats/s/siemens-somatom-plus.md) |  | scientific or geospatial | library |
@@ -2185,7 +2187,6 @@
 | <=1997 | [Jack Orlando BM and PBM image](formats/j/jack-orlando-pbm.md) | bm pm pbm | raster, game graphics, sprite or bitmap font | open tool |
 | <=1997 | [JEDMICS C4](formats/j/jedmics-c4.md) | c4 ct4 | raster | closed program only |
 | <=1997 | [JOC Screen Designer screen](formats/j/joc-screen-designer.md) | ep | text or character art | original software |
-| <=1997 | [JPEG Tagged Interchange Format (JTF)](formats/j/jpeg-tagged-interchange-format-jtf.md) | jtf | raster | closed program only |
 | <=1997 | [JPS](formats/j/jps.md) | jps | raster | library |
 | <=1997 | [Kai's Photo Soap composition](formats/k/kais-photo-soap-composition.md) | scf alb mwd dbi | raster, document, catalogue or container | original software |
 | <=1997 | [Ken Silverman's voxel formats (VOX, KVX, KV6)](formats/s/slab6-voxel-formats.md) | vox kvx kv6 | 3D model or scene | open tool |
@@ -2281,6 +2282,7 @@
 | 1997 | [Xar (vector graphics)](formats/x/xar-vector-graphics.md) | xar web | vector | open tool |
 | 1997 | [XCF](formats/x/xcf.md) | xcf xcfgz xcfbz2 | raster | library |
 | <=1997 | [XIFF](formats/x/xiff.md) | xif | fax or scanned page | closed program only |
+| ~1998 | ["2 percent" demo vectors (00X)](formats/t/two-percent-demo-00x.md) | 00x | 3D model or scene | closed program only |
 | ~1998 | [3i SlideBook](formats/0-9/3i-slidebook.md) | sld sldy sldyz | scientific or geospatial | open tool |
 | <=1998 | [ADSC and d*TREK image (SMV)](formats/a/adsc-smv.md) | img smv | scientific or geospatial | open tool |
 | <=1998 | [Alps MD printer raster](formats/a/alps-md.md) |  | raster | nothing found |
@@ -2616,7 +2618,7 @@
 | <=1999 | [Start Me Up model (HCR)](formats/s/start-me-up-hcr.md) | hcr | 3D model or scene | closed program only |
 | <=1999 | [Sun TAAC image](formats/s/sun-taac-image.md) | iff suniff taac vff | raster, scientific or geospatial | open tool |
 | <=1999 | [SureThing CD Labeler document](formats/s/surething-cd-labeler.md) | std | vector | original software |
-| <=1999 | [SurRender 3D model (HX)](formats/s/surrender-3d-hx.md) | hx | 3D model or scene | closed program only |
+| <=1999 | [SurRender 3D model (HX)](formats/s/surrender-3d-hx.md) | hx | 3D model or scene | open tool |
 | 1999 | [Therion cave survey (TH, TH2)](formats/t/therion.md) | th th2 thconfig | scientific or geospatial, vector | open tool |
 | ~1999 | [TilePic](formats/t/tilepic.md) | tjp | raster | unproven decoder only |
 | <=1999 | [TIM2](formats/t/tim2.md) | tm2 tim2 cl2 | texture | library |
@@ -2640,6 +2642,7 @@
 | <=1999 | [X2D](formats/x/x2d-stanford.md) | x2d | vector, animation | nothing found |
 | <=1999 | [Zipper Interactive game world (gamez.zbd)](formats/z/zipper-gamez-zbd.md) | zbd | 3D model or scene | open tool |
 | <=1999 | [Zone BM_ picture](formats/z/zone-bm.md) | bm_ | raster | open tool |
+| 2000 | ["I Want To Be Machine" demo object (OBJ)](formats/i/i-want-to-be-machine-obj.md) | obj | 3D model or scene | closed program only |
 | ~2000 | [3D Browser Pro catalogue](formats/0-9/3d-browser-pro-catalogue.md) | obv | document, catalogue or container | closed program only |
 | <=2000 | [3DAce model (ACE)](formats/0-9/3dace-ace.md) | ace | 3D model or scene | original software |
 | 2000 | [3M Printscape document](formats/0-9/3m-printscape.md) | psc std | document, catalogue or container | original software |
@@ -2808,7 +2811,6 @@
 | ~2000 | [ZoomBrowser Ex thumbnail cache](formats/z/zoombrowser-ex-thumbnail-cache.md) | info | raster | open tool |
 | 2000 | [Zoomify PFF](formats/z/zoomify-pff.md) | pff | scientific or geospatial | open tool |
 | <=2001 | ["B and dbl W" demo model (GEO)](formats/b/b-and-dbl-w-demo-geo.md) | geo | 3D model or scene | closed program only |
-| <=2001 | ["I Want To Be Machine" demo object (OBJ)](formats/i/i-want-to-be-machine-obj.md) | obj | 3D model or scene | closed program only |
 | <=2001 | ["Insane" demo model (R3D)](formats/i/insane-demo-r3d.md) | r3d | 3D model or scene | closed program only |
 | <=2001 | [3dedit model (3D)](formats/0-9/3dedit-3d.md) | 3d | 3D model or scene | closed program only |
 | 2001 | [ACE texture (Microsoft Train Simulator)](formats/a/ace-texture.md) | ace | texture | open tool |
@@ -3087,6 +3089,7 @@
 | <=2002 | [Radiosity file of IOSuite (RADIO)](formats/r/radio-iosuite.md) | radio | 3D model or scene | open tool |
 | <=2002 | [Ragnarok Online model (RSM)](formats/r/ragnarok-rsm.md) | rsm rsm2 | 3D model or scene | open tool |
 | <=2002 | [Raven ROFF (rotation and origin file)](formats/r/raven-roff.md) | rof | animation | open tool |
+| <=2002 | [Revolution3D Graphics Engine model (DXE)](formats/r/revolution3d-dxe.md) | dxe | 3D model or scene | closed program only |
 | <=2002 | [Robot Arena model (GMF)](formats/r/robot-arena-gmf.md) | gmf | 3D model or scene | open tool |
 | <=2002 | [Rollei RDC](formats/r/rollei-rdc.md) | rdc | camera raw | open tool |
 | <=2002 | [RPCS (Ricoh)](formats/r/rpcs-ricoh.md) |  | document, catalogue or container | original software |
@@ -3413,13 +3416,11 @@
 | 2004 | [Relic RGT / RSH](formats/r/relic-rgt-rsh.md) | rgt rsh rtx | texture | open tool |
 | 2004 | [Relic WTP team colour texture](formats/r/relic-wtp.md) | wtp | texture | open tool |
 | <=2004 | [RenderStar model (VOL)](formats/r/renderstar-vol.md) | vol | 3D model or scene | closed program only |
-| <=2004 | [Revolution3D Graphics Engine model (DXE)](formats/r/revolution3d-dxe.md) | dxe | 3D model or scene | closed program only |
 | <=2004 | [Riot Engine texture (The Suffering)](formats/r/riot-engine-texture.md) | tdu sdu | texture | open tool |
 | ~2004 | [SAGA GIS binary grid](formats/s/saga-gis-binary-grid.md) | sdat sgrd | scientific or geospatial | open tool |
 | <=2004 | [Scape model (STM)](formats/s/scape-stm.md) | stm | 3D model or scene | closed program only |
 | <=2004 | [SDF model (3D Object Converter)](formats/s/sdf-3d-object-converter.md) | sdf | 3D model or scene | closed program only |
 | <=2004 | [Sensofar PLu](formats/s/sensofar-plu.md) | plu apx | scientific or geospatial | open tool |
-| <=2004 | [SFS4 Soaring Simulator model (DDD)](formats/s/sfs4-soaring-ddd.md) | ddd | 3D model or scene | closed program only |
 | <=2004 | [Shadow of Rome OIM3 pictures](formats/s/shadow-of-rome-oim.md) | oim | raster, texture, document, catalogue or container | open tool |
 | <=2004 | [Singer Futura FHE embroidery](formats/s/singer-futura-fhe.md) | fhe | vector | original software |
 | <=2004 | [SKIN mesh (Yulgang, Scions of Fate)](formats/y/yulgang-skin.md) | skin | 3D model or scene | open tool |
@@ -3965,6 +3966,8 @@
 | <=2009 | [SPIP ASCII](formats/s/spip-ascii.md) | asc | scientific or geospatial | open tool |
 | <=2009 | [Statler Stitcher quilting path (QLI)](formats/s/statler-qli.md) | qli | vector | closed program only |
 | <=2009 | [Symbian bitmap font (GDR)](formats/s/symbian-gdr-font.md) | gdr | font | open tool |
+| 2009 | [Touhou Dokasuka model (GSA)](formats/t/touhou-dokasuka-gsa.md) | gsa | 3D model or scene | closed program only |
+| <=2009 | [Trinity Online model (MMB)](formats/t/trinity-online-mmb.md) | mmb | 3D model or scene | closed program only |
 | <=2009 | [Twelve Sky model (SOBJECT, MOBJECT)](formats/t/twelve-sky-2-model.md) | sobject mobject tsmdl | 3D model or scene | open tool |
 | <=2009 | [U-Me Soft GRX picture](formats/u/u-me-soft-grx.md) | grx sgx | raster | open tool |
 | <=2009 | [Vanishing Point Exchange (VPE)](formats/p/photoshop-vanishing-point-vpe.md) | vpe | 3D model or scene | original software |
@@ -4182,7 +4185,6 @@
 | <=2011 | [Techland RPACK texture](formats/t/techland-rpack-texture.md) | rpack | texture | open tool |
 | <=2011 | [The Last Dance model (MESH)](formats/l/last-dance-mesh.md) | mesh | 3D model or scene | closed program only |
 | <=2011 | [Touhou Sky Arena model (MDL)](formats/t/touhou-sky-arena-model.md) | mdl | 3D model or scene | open tool |
-| <=2011 | [Trinity Online model (MMB)](formats/t/trinity-online-mmb.md) | mmb | 3D model or scene | closed program only |
 | ~2011 | [Ventana BIF slide](formats/v/ventana-bif-slide.md) | bif | scientific or geospatial | library |
 | <=2011 | [Virtual textures of Rage (.pages)](formats/r/rage-virtual-texture.md) | pages page vmtr | texture | original software |
 | <=2011 | [Virtual Tuning model (GEO, MAT)](formats/v/virtual-tuning-geo.md) | geo mat | 3D model or scene | closed program only |
@@ -4273,7 +4275,6 @@
 | <=2012 | [The Simpsons: Tapped Out picture (.rgb)](formats/s/simpsons-tapped-out-rgb.md) | rgb | raster, game graphics, sprite or bitmap font, texture | open tool |
 | <=2012 | [Time & Space MJD embroidery](formats/t/time-and-space-mjd-embroidery.md) | mjd | vector | closed program only |
 | <=2012 | [TomTom raster map (SAT)](formats/t/tomtom-sat.md) | sat | scientific or geospatial | open tool |
-| <=2012 | [Touhou Dokasuka model (GSA)](formats/t/touhou-dokasuka-gsa.md) | gsa | 3D model or scene | closed program only |
 | <=2012 | [TTPod skin (TSK)](formats/t/ttpod-skin.md) | tsk | raster, document, catalogue or container | original software |
 | <=2012 | [Valve DMX (Data Model Exchange)](formats/v/valve-dmx-data-model-exchange.md) | dmx | 3D model or scene, animation | open tool |
 | 2012 | [Vertex buffer object (Windows 8 sample)](formats/d/directxtk-vbo.md) | vbo | 3D model or scene | library |
@@ -4501,6 +4502,7 @@
 | <=2016 | [Heroes & Generals mesh (BIN)](formats/h/heroes-and-generals-mesh.md) | bin | 3D model or scene | open tool |
 | <=2016 | [Hexels drawing](formats/h/hexels.md) | hxl xml | vector, raster, animation | original software |
 | <=2016 | [IntelliWave ESD](formats/i/intelliwave-esd.md) | esd | scientific or geospatial | open tool |
+| <=2016 | [Invizimals model (MESHDATA)](formats/i/invizimals-meshdata.md) | meshdata_07 meshdata_29 | 3D model or scene | closed program only |
 | <=2016 | [KSLT texture atlas (Koei Tecmo)](formats/k/koei-tecmo-kslt.md) | kslt | texture | open tool |
 | <=2016 | [Leica LOF / XLEF](formats/l/leica-lof-xlef.md) | lof xlef | scientific or geospatial | open tool |
 | 2016 | [Lepton](formats/l/lepton.md) | lep ujg | raster | library |
@@ -4597,7 +4599,7 @@
 | <=2018 | [Sabriel Bitmap Font (SBF)](formats/s/sabriel-bitmap-font.md) | sbf | game graphics, sprite or bitmap font | open tool |
 | <=2018 | [Samsung Medison ultrasound volume](formats/s/samsung-medison-mvl.md) | mvl | scientific or geospatial | closed program only |
 | <=2018 | [SIGDEM height grid](formats/s/sigdem.md) | sigdem | scientific or geospatial | library |
-| <=2018 | [SparkMaker print file](formats/s/sparkmaker-wow.md) | wow | 3D model or scene | documentation only |
+| <=2018 | [SparkMaker print file](formats/s/sparkmaker-wow.md) | wow | 3D model or scene | library |
 | <=2018 | [Supercell model (SCW)](formats/s/supercell-scw.md) | scw | 3D model or scene | open tool |
 | 2018 | [SWFTY](formats/s/swfty.md) | swfty | animation, game graphics, sprite or bitmap font | open tool |
 | <=2018 | [SZI (Smart Zoom Image)](formats/s/szi.md) | szi | raster, document, catalogue or container | open tool |
@@ -4662,6 +4664,7 @@
 | ~2020 | [OME-Zarr / NGFF](formats/o/ome-zarr-ngff.md) | zarr | scientific or geospatial | open tool |
 | <=2020 | [Phenom ELID](formats/p/phenom-elid.md) | elid | scientific or geospatial | open tool |
 | <=2020 | [QDATA quilting file](formats/q/qdata-quilting-file.md) | qdata | vector | closed program only |
+| <=2020 | [Race and Drift model (M3D)](formats/r/race-and-drift-m3d.md) | m3d | 3D model or scene | closed program only |
 | ~2020 | [Rive](formats/r/rive.md) | riv | vector | open tool |
 | 2020 | [Separations output format](formats/s/separations-output-format.md) |  | raster | open tool |
 | 2020 | [TeXnicard image mask](formats/t/texnicard-image-mask.md) |  | raster | open tool |
@@ -4694,7 +4697,6 @@
 | <=2021 | [QMK Quantum Font Format](formats/q/qmk-qff.md) | qff | game graphics, sprite or bitmap font | open tool |
 | <=2021 | [QMK Quantum Graphics Format](formats/q/qmk-qgf.md) | qgf | raster, animation | open tool |
 | 2021 | [Quite OK Image Format](formats/q/quite-ok-image-format.md) | qoi | raster | library |
-| <=2021 | [Race and Drift model (M3D)](formats/r/race-and-drift-m3d.md) | m3d | 3D model or scene | closed program only |
 | <=2021 | [Relic RRTEX texture](formats/r/relic-rrtex.md) | rrtex | texture | open tool |
 | <=2021 | [SLT quilting file](formats/q/quilting-slt.md) | slt | vector | closed program only |
 | <=2021 | [SubDivFormer model (OM, SDF)](formats/s/subdivformer-sdf.md) | om sdf | 3D model or scene | closed program only |
@@ -4772,7 +4774,6 @@
 | <=2025 | [Face3d model (3DED)](formats/f/face3d-warp3d-demo.md) | 3ded | 3D model or scene | closed program only |
 | 2025 | [FACTI](formats/f/facti-blockfact.md) | facti | raster, document, catalogue or container | open tool |
 | <=2025 | [Gossett Graphics model (GOSSETT)](formats/g/gossett-graphics.md) | gossett | 3D model or scene | closed program only |
-| <=2025 | [Invizimals model (MESHDATA)](formats/i/invizimals-meshdata.md) | meshdata_07 meshdata_29 | 3D model or scene | closed program only |
 | 2025 | [JPEG AI](formats/j/jpeg-ai.md) | jaii jais jai | raster, animation | open tool |
 | 2025 | [Microsoft Paint project](formats/m/microsoft-paint-project.md) | paint | raster | original software |
 | <=2025 | [Modaris pattern symbol](formats/m/modaris-pattern-symbol.md) | pst | vector | original software |
@@ -4782,7 +4783,6 @@
 | 2025 | [Screen Animation Format (SCA)](formats/s/screen-animation-format-sca.md) | sca | animation | open tool |
 | <=2025 | [Stoll CREATE files (SDPF, SPF and others)](formats/s/stoll-create-files.md) | sdpf spef smf sii sgsf slsf spf spfm1 pal | vector | original software |
 | <=2025 | [TopSpin APP5](formats/t/topspin-app5.md) | app5 | scientific or geospatial | open tool |
-| <=2026 | ["2 percent" demo vectors (00X)](formats/t/two-percent-demo-00x.md) | 00x | 3D model or scene | closed program only |
 | <=2026 | [3D Forgastest Editor model (KFI, KS3)](formats/0-9/3d-forgastest-editor.md) | kfi ks3 | 3D model or scene | closed program only |
 | <=2026 | [Advanced Professional Video (APV)](formats/a/advanced-professional-video.md) | apv | video | library |
 | 2026 | [AIMG](formats/a/aimg-ai-media-format.md) | aimg | raster | open tool |
@@ -14029,6 +14029,7 @@
 - 六角大王: see [HexaGreat (Rokkaku Daioh) model (ROK, 6KT, 6KH)](formats/h/hexagreat-rokkaku-daioh.md)
 - 天剑奇缘: see [Sword and Romance model (BMESH)](formats/s/sword-and-romance-bmesh.md)
 - 天天动听 skin: see [TTPod skin (TSK)](formats/t/ttpod-skin.md)
+- 幻想郷どかすかウォーズ: see [Touhou Dokasuka model (GSA)](formats/t/touhou-dokasuka-gsa.md)
 - 文豪MINI7: see [NEC Bungo Mini 7 drawing (IMG)](formats/n/nec-bungo-mini-drawing.md)
 - 日比谷計画: see [Sharp X68000 user fonts (Hibiya, Dennou, TC/IOCS)](formats/x/x68000-user-fonts.md)
 - 書体倶楽部: see [Shotai Club vector font (VF1, VF2)](formats/s/shotai-club-font.md)

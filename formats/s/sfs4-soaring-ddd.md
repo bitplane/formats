@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["3D model or scene"]
 extensions: ["ddd"]
 mime_types: []
-platforms: []
+platforms: ["DOS"]
 developers: []
-first_released: "<=2004"
-date_basis: "sourced limit: version 3.10 of 3D Object Converter, October 2004"
+first_released: "<=1996"
+date_basis: "sourced limit: version 3 of the simulator holds a file with this ending dated 24 December 1996"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "documentation", "original software", "date"]
+needs: ["samples", "documentation", "date"]
 ---
 
 # SFS4 Soaring Simulator model (DDD)
@@ -48,11 +48,16 @@ No description was found.
 
 ## Samples
 
-None recorded yet.
+- Perhaps: `TheSoari/DATEN/KA8.DDD` (13,757 bytes) in version 3 below
 
 ## Original software
 
-None found yet.
+Version 4 was not found. Version 3 for MS-DOS, by its text files 3.04:
+
+- [The Soaring Simulator](https://archive.org/details/msdos_Soaring_Simulator_The_1998)
+- [The Soaring Simulator](https://archive.org/details/msdos_The_Soaring_Simulator_1998), another copy
+
+Neither was opened for this page.
 
 ## Related formats
 
@@ -64,9 +69,10 @@ Nothing is known about the bytes.
 
 ## Open questions and notes
 
-The name was searched for by itself on archive.org, the repositories of GitHub and the web on 28 December 2026, without finding anything on the file.
+No description of the file was found on archive.org, GitHub or the web on 28 December 2026. The files of version 3 may be built differently from those of version 4, which the list names.
 
 ## Sources
 
+- Date: the list of files in [The Soaring Simulator](https://archive.org/details/msdos_Soaring_Simulator_The_1998)
 - [Formats of 3D Object Converter](http://3dconverter.synology.me/3doc/formats-f.html)
 - [its history](http://3dconverter.synology.me/3doc/history-h.html)

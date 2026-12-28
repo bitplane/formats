@@ -1,14 +1,14 @@
 ---
 id: touhou-dokasuka-gsa
 name: "Touhou Dokasuka model (GSA)"
-also_known_as: []
+also_known_as: ["幻想郷どかすかウォーズ"]
 kinds: ["3D model or scene"]
 extensions: ["gsa"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: "<=2012"
-date_basis: "sourced limit: version 5.0 of 3D Object Converter, December 2012"
+developers: ["Kouryokutei"]
+first_released: "2009"
+date_basis: "sourced: the game is dated 15 August 2009 at the Internet Archive, the days of Comiket 76, where its maker says it was shown"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "documentation", "original software", "date"]
+needs: ["documentation"]
 ---
 
 # Touhou Dokasuka model (GSA)
 
-The 3D models of Touhou Dokasuka, a fan game. It is written in the language D and comes with its source, by a forum user.
+The 3D models of Gensokyo Dokasuka Wars, a fan game by the group Kouryokutei (紅緑亭) about the characters of Touhou. It is written in the language D and comes with its source code.
 
 ## How to recognise it
 
@@ -42,18 +42,22 @@ The file is XML.
 
 ## Documentation
 
-No description was found.
+No description was found. The source code of the game is in `GEDOU.zip` below; by their names `staticmesh.d` and `skinnedmesh.d` in `src/gedo/video` are about the models. They were not opened for this page.
 
 - [Touhou Dokasuka](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Touhou%20Dokasuka_7873.md), forum thread
 - [Formats of 3D Object Converter](http://3dconverter.synology.me/3doc/formats-f.html) and [its history](http://3dconverter.synology.me/3doc/history-h.html)
 
 ## Samples
 
-None recorded yet.
+- 172 `.gsa` files in `GEDOU.zip` of the first item below, in the folders `vs/action`, `vs/aki`, `vs/field`, `vs/inusakuya` and others
 
 ## Original software
 
-None found yet.
+- [Gensokyo Dokasuka Wars](https://archive.org/details/dokasuka-wars), the game with its source code, `GEDOU.zip`, 67.5 MB
+- [Gensokyo Dokasuka Wars](https://archive.org/details/dokasuka), image of the disc
+- [The page of the game](http://kouryokutei.web.fc2.com/gedou.html) offers a trial version of 28.8 MB, but its file is gone
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -69,6 +73,8 @@ The name was searched for by itself on archive.org, the repositories of GitHub a
 
 ## Sources
 
+- Date: [Gensokyo Dokasuka Wars](https://archive.org/details/dokasuka-wars)
+- Maker, Comiket 76: [the page of the game](http://kouryokutei.web.fc2.com/gedou.html), in Japanese
 - [Touhou Dokasuka](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Touhou%20Dokasuka_7873.md)
 - [Formats of 3D Object Converter](http://3dconverter.synology.me/3doc/formats-f.html)
 - [its history](http://3dconverter.synology.me/3doc/history-h.html)

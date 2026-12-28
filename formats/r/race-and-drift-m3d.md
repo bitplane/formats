@@ -6,9 +6,9 @@ kinds: ["3D model or scene"]
 extensions: ["m3d"]
 mime_types: []
 platforms: ["Android"]
-developers: []
-first_released: "<=2021"
-date_basis: "sourced limit: a forum thread of August 2021 is about the files"
+developers: ["MINDSENSE GAMES"]
+first_released: "<=2020"
+date_basis: "sourced limit: version 0.0.18 of the game is dated 11 December 2020"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "documentation", "original software", "date"]
+needs: ["documentation", "date"]
 ---
 
 # Race and Drift model (M3D)
@@ -49,11 +49,13 @@ No description was found.
 
 ## Samples
 
-None recorded yet.
+- [car1.m3d](https://www.mediafire.com/file/c00jl98bl39r9o0/car1.m3d/file), from the thread; also a road, [road_28.s3d](https://www.mediafire.com/file/n3immsxecxf8z3z/road_28.s3d/file)
 
 ## Original software
 
-None found yet.
+- [Race and Drift 0.0.18](https://apkpure.com/race-and-drift/com.boomhits.racedrift), 11 December 2020, 28.6 MB, for Android 4.4 and newer, at APKPure
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -69,6 +71,7 @@ The name was searched for by itself on archive.org, the repositories of GitHub a
 
 ## Sources
 
+- Date, maker: [the game at APKPure](https://apkpure.com/race-and-drift/com.boomhits.racedrift)
 - [Race and Drift Android Models](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Race%20and%20Drift%20Android%20Models_24326.md)
 - [Formats of 3D Object Converter](http://3dconverter.synology.me/3doc/formats-f.html)
 - [its history](http://3dconverter.synology.me/3doc/history-h.html)

@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+No copy was found. [The site of the game in 2010](http://web.archive.org/web/20100927175725/http://zu.igg.com:80/) offers the client, version 1.12.01, but the web archive did not keep it. The titles on archive.org were searched as well, on 28 December 2026.
 
 ## Related formats
 

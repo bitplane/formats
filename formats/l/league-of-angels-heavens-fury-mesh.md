@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+Not found. The titles on archive.org and the repositories on GitHub were searched for the name on 28 December 2026. APKPure has other games of the series but not this one, and the maker's page of games, www.gtarcade.com, was not found.
 
 ## Related formats
 

@@ -48,11 +48,11 @@ No mark is known.
 
 ## Samples
 
-None recorded yet.
+None found yet. A link to samples in the thread of 2015 no longer works.
 
 ## Original software
 
-None recorded yet.
+No copy was found. The [site of the game in 2012](http://web.archive.org/web/20120930054155/http://www.luneofeden.com/) is in the web archive, but the client, `LOE_Setup.exe`, was saved only as a page of errors. The titles on archive.org were searched as well, on 28 December 2026.
 
 ## Related formats
 

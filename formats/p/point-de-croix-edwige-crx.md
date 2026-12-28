@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet. Another program that reads the files, [myriaCross](../m/myriacross-pattern.md), has demos in the web archive.
+Not found. The titles on archive.org and the repositories on GitHub were searched for the name on 28 December 2026. Another program that reads the files, [myriaCross](../m/myriacross-pattern.md), has demos in the web archive.
 
 ## Related formats
 

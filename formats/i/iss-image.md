@@ -22,7 +22,7 @@ needs: ["date", "samples", "original software"]
 
 # ISS image
 
-A picture format that XnView lists as "ISS". Which program it comes from was not found.
+A picture format that XnView lists as "ISS". It probably belongs to the Image Speeder of 3K ComputerBild, a machine for printing firms: the first bytes `3KCBIMSP` can be read as "3K ComputerBild IMage SPeeder". No source says so.
 
 ## How to recognise it
 
@@ -51,11 +51,11 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+Not found. The titles on archive.org and the repositories on GitHub were searched for "Image Speeder" on 28 December 2026.
 
 ## Related formats
 
-None recorded yet.
+- [Image Speeder ISH](../i/image-speeder-ish.md): probably of the same maker
 
 ## Technical specification
 

@@ -52,7 +52,14 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+Not settled, because several works have the name "Insane". Demos older than the entry in the list:
+
+- [Insane by anaconda](https://www.pouet.net/prod.php?which=282), Windows, April 2000: [the demo](https://files.scene.org/view/demos/groups/collapse/ana_insane.zip). Its [source code](https://github.com/shashClp/insane_fix/tree/98dc71291e199964f76fae845673b0e6503c5106) was searched for the ending `.r3d` without a hit
+- [Insane by acidrain](https://www.pouet.net/prod.php?which=17145), MS-DOS, April 1998: [the demo](https://files.scene.org/view/demos/groups/acidrain/ar_insan.zip)
+- [Insane by Extend](https://www.pouet.net/prod.php?which=17439), Amiga, August 1996: [the demo](https://files.scene.org/view/parties/1996/assembly96/amiga/demo/ext_insa.lha)
+- [Insane by Sagazity](https://www.pouet.net/prod.php?which=63129), Amiga, 1993
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -65,9 +72,9 @@ Nothing is known about the bytes.
 
 ## Open questions and notes
 
-It is not known whether a trial version of the game 1nsane is meant or a demo of the demo scene. The list writes other works of the demo scene in quotation marks too.
+It is not known which demo is meant, or whether it is a trial version of the game 1nsane. The list writes other works of the demo scene in quotation marks too.
 
-The name was searched for by itself on archive.org, the repositories of GitHub and the web on 28 December 2026, without finding anything on the file.
+No description of the file was found on archive.org, GitHub or the web on 28 December 2026.
 
 ## Sources
 

@@ -49,7 +49,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The name is too general to find a program by it; the titles on archive.org and the repositories on GitHub were searched on 28 December 2026.
 
 ## Related formats
 

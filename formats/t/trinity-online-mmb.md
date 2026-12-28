@@ -6,9 +6,9 @@ kinds: ["3D model or scene"]
 extensions: ["mmb"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: "<=2011"
-date_basis: "sourced limit: version 4.80 of 3D Object Converter, September 2011"
+developers: ["Goorm"]
+first_released: "<=2009"
+date_basis: "sourced limit: the game's download page was saved on 15 June 2009"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+No copy was found. [The download page of 2009](http://web.archive.org/web/20090615060239/http://trinity.goorm.com:80/pds/download/download.grm), in Korean, starts the client by a script without giving its address. The [site of the Indonesian version](http://web.archive.org/web/20150218154021/http://trinity.maingames.co.id:80/) only says goodbye to the players. The titles on archive.org were searched as well, on 28 December 2026.
 
 ## Related formats
 
@@ -77,6 +77,7 @@ The name was searched for by itself on archive.org, the repositories of GitHub a
 
 ## Sources
 
+- Date, maker: [the download page of Trinity Online](http://web.archive.org/web/20090615060239/http://trinity.goorm.com:80/pds/download/download.grm), in Korean
 - [Trinity Online](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Trinity%20Online_7114.md)
 - [Trinity online](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Trinity%20online_7071.md)
 - [Trinity Online](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Trinity%20Online_11831.md)

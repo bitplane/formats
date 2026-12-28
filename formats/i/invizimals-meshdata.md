@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["3D model or scene"]
 extensions: ["meshdata_07", "meshdata_29"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "<=2025"
-date_basis: "sourced limit: version 11.30 of 3D Object Converter, April 2025"
+platforms: ["Android"]
+developers: ["PlayStation Mobile Inc."]
+first_released: "<=2016"
+date_basis: "sourced limit: version 1.3 of the game is dated 3 December 2016"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "documentation", "original software", "date"]
+needs: ["samples", "documentation", "date"]
 ---
 
 # Invizimals model (MESHDATA)
@@ -53,7 +53,9 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+- [Invizimals: Battle Hunters 1.3](https://apkpure.com/invizimals-battle-hunters/com.playstation.invizimalsboth), 3 December 2016, 492 MB, for Android 4.0 and newer, at APKPure. It is a free trial version
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -71,5 +73,6 @@ The name was searched for by itself on archive.org, the repositories of GitHub a
 
 ## Sources
 
+- Date, maker: [the game at APKPure](https://apkpure.com/invizimals-battle-hunters/com.playstation.invizimalsboth)
 - [Formats of 3D Object Converter](http://3dconverter.synology.me/3doc/formats-f.html)
 - [its history](http://3dconverter.synology.me/3doc/history-h.html)
