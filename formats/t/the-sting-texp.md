@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # The Sting! TEXP textures
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [The Sting!](https://archive.org/details/the-sting_202609), Neo Software, 2001, Windows, English, disc image
+- [The Sting!](https://archive.org/details/the-sting-pl), Polish edition, disc image
+- [The Sting!](https://archive.org/details/the-sting_202510), French edition
 
 ## Related formats
 

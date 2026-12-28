@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Terminal Reality model (BIN)
@@ -50,11 +50,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Monster Truck Madness 2, Beta 2](https://archive.org/details/mtm-2-beta-2): `POD` archives lie open on the disc, such as `TRUCK2.POD` (3,487,326 bytes) and `MAIN.POD` (5,217,409). The files of this format are inside such archives; these were not opened
 
 ## Original software
 
-None recorded yet.
+- [CART Precision Racing, demo](https://archive.org/details/CARTPrecisionRacing_1020), 1997, Windows
+- [Hellbender, trial version](https://archive.org/details/HellTrial), 1996, Windows 95
+- [Monster Truck Madness 2, Beta 2](https://archive.org/details/mtm-2-beta-2), 13 February 1998, Windows, disc image
+- [Monster Truck Madness 2](https://archive.org/details/monster-truck-madness-2-pc), 1998, Windows, disc image
 
 ## Related formats
 

@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. It is not known which games of Tose use this layout. archive.org was searched for the maker.
 
 ## Related formats
 

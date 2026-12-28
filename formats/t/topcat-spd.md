@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # TopCat SPD picture
@@ -62,7 +62,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Zap! The Magic](https://archive.org/details/zap-the-magic), TopCat, 1996, free edition of 2008, Windows. Changed copy: patched to run on newer Windows and made to run without installing; no unchanged copy was found. Not checked that it holds this format
+
+The maker's other games were not found on archive.org. The copies of its site in the Web Archive of December 2006 that were looked at have no download.
 
 ## Related formats
 

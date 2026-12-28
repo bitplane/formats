@@ -7,8 +7,8 @@ extensions: ["bmp"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Oren Bartal"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2008"
+date_basis: "sourced limit: the release of the game on 2 October 2008"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Temporal bitmap (.bmp)
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Temporal 1.0.0](https://www.majorgeeks.com/files/details/temporal.html), Oren Bartal, freeware, Windows, 22.1 MB, at MajorGeeks
 
 ## Related formats
 
@@ -75,6 +75,6 @@ The top row comes first, and rows aren't filled up. Nothing is packed.
 
 ## Sources
 
-- Date: no source
+- Date: [Wikipedia: Temporal](https://en.wikipedia.org/wiki/Temporal_%28video_game%29)
 - <https://en.wikipedia.org/wiki/Temporal_%28video_game%29>
 - [Game Extractor, `Viewer_DAT_SLHALL_BMP.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_DAT_SLHALL_BMP.java)

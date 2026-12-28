@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # System-98 G picture
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Lilith](https://archive.org/details/lilith-pc98), Four-Nine, 16 December 1995, NEC PC-9801: images of the 5 floppy disks
 
 ## Related formats
 

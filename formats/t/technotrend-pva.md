@@ -7,8 +7,8 @@ extensions: ["pva"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["TechnoTrend"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2006"
+date_basis: "sourced limit: the oldest disc of the maker's software that was found"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "developer"]
+needs: ["date", "samples"]
 ---
 
 # TechnoTrend PVA
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [TechnoTrend 2.19e](https://archive.org/details/tt-219e), 12 January 2006, Windows: drivers and manual
+- [TechnoTrend 2.19h](https://archive.org/details/2.19h), 8 September 2006, Windows: drivers and the program for television
+- [TechnoTrend Software 22/08](https://archive.org/details/tt-software-2208), 5 March 2008, Windows: with TT-MediaCenter and TT-Viewer
 
 ## Related formats
 
@@ -79,5 +81,5 @@ There is no head. The file is a row of packets. Numbers have the high byte first
 
 ## Sources
 
-- Date: no source
+- Date: [TechnoTrend 2.19e](https://archive.org/details/tt-219e), 12 January 2006
 - [`pva.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/pva.c)

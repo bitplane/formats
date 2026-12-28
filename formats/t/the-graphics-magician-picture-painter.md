@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["graphicsMagicianPainter"]
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # The Graphics Magician Picture Painter
@@ -48,6 +48,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Graphics Magician Picture Painter disassembly](https://6502disassembly.com/a2-graphics-magician/), Andy McFadden, 2025: the drawing commands of the Apple II version, and links to the manuals
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L19871), `DecodeAtari8Spc`: a reader of the Atari files
+- [Manual of the Picture Painter](https://archive.org/details/TheGraphicsMagicianPicturePainterManual), 1984, for the Atari and the Commodore 64
 
 ## Samples
 
@@ -55,7 +56,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [The Graphics Magician](https://archive.org/details/a2woz_The_Graphics_Magician_1982_Penguin_Software), 1982, Apple II, image of the original disk
+- [The Graphics Magician, version 12.82](https://archive.org/details/a2_Graphics_Magician_The_v12.82_1982_Penguin_Software), 1982, Apple II
+- [The Graphics Magician, version 9.84](https://archive.org/details/a2_Graphics_Magician_The_v9.84_1984_Penguin_Software), 1984, Apple II
+
+The versions for the other computers were not found.
 
 ## Related formats
 

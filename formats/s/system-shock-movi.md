@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # MOVI film (System Shock)
@@ -60,7 +60,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [System Shock](https://archive.org/details/000093-SystemShock), 1994, DOS, 9 floppy disks
+- [System Shock for the Macintosh](https://archive.org/details/shockmac_bin-cue), 1995, disc image
+- [System Shock and System Shock 2](https://archive.org/details/system-shock-system-shock-2): one ZIP file; its page gives no version
+
+The CD version for DOS was not found by itself on archive.org.
 
 ## Related formats
 

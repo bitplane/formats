@@ -5,7 +5,7 @@ also_known_as: ["TetGen NODE", "TetGen POLY", "TetGen SMESH", "TetGen ELE"]
 kinds: ["3D model or scene"]
 extensions: ["node", "poly", "smesh", "ele", "face", "edge", "neigh", "vol", "var", "mtr", "region"]
 mime_types: []
-platforms: []
+platforms: ["Windows", "macOS", "Linux"]
 developers: ["Hang Si", "Weierstrass Institute for Applied Analysis and Stochastics"]
 first_released: "<=2005"
 date_basis: "sourced limit: version 1.3.4 of the program of June 2005"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # TetGen files (NODE, POLY, SMESH, ELE, FACE, EDGE)
@@ -58,16 +58,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [TetGen's list of changes](https://github.com/TetGen/TetGen/blob/258776e1e61ed6b13fa8c6348d7729a77dbc5f01/CHANGELOG.md)
 - [Read-me of TetGen](https://github.com/TetGen/TetGen/blob/258776e1e61ed6b13fa8c6348d7729a77dbc5f01/README.md): maker and versions
 - [TetGen reader of meshio](https://github.com/nschloe/meshio/blob/b2ee99842e119901349fdeee06b5bf61e01f450a/src/meshio/tetgen/_tetgen.py)
-
-The manual describes the files at https://www.wias-berlin.de/software/tetgen/fformats.html. That site did not answer when this page was written.
+- [TetGen's file formats](https://www.wias-berlin.de/software/tetgen/fformats.html): the description by the maker
 
 ## Samples
 
-None recorded yet.
+- [Example files](https://www.wias-berlin.de/software/tetgen/1.5/fformats.examples.html) on the maker's site: `tet.poly`, `bar3.poly`, `socket.poly`, `brain.node`, `brain.smesh` and more
 
 ## Original software
 
-None recorded yet.
+- [TetGen](https://www.wias-berlin.de/software/tetgen/) 1.5.0, 4 November 2013, source for all systems, on the maker's site
+- [TetGen 1.4.3](https://www.wias-berlin.de/software/tetgen/tetgen143.html), an older version, on the same site
 
 ## Related formats
 

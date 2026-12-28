@@ -5,7 +5,7 @@ also_known_as: ["TMM Fractal Video", "TMM-Frac"]
 kinds: ["video"]
 extensions: ["xxx"]
 mime_types: []
-platforms: []
+platforms: ["DOS"]
 developers: ["Total Multimedia"]
 first_released: ""
 date_basis: "no source"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "platform", "samples", "original software"]
+needs: ["date", "samples", "original software"]
 ---
 
 # TMM-Frac video (Total Multimedia)
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched for Total Multimedia and for fractal video on CD-ROM. The maker's [SoftVideo Sampler](https://archive.org/details/cdrinc_Total_Multimedia_SoftVideo_Sampler_December_1991) of December 1991 has no `.xxx` file.
 
 ## Related formats
 
@@ -134,3 +134,4 @@ Before the first frame all values are 0xAB.
 
 - Date: no source
 - [NihAV EOFDEC 0.1.5, source archive](https://nihav.org/na_eofdec-0.1.5.tar.bz2)
+- [MultimediaWiki: TMM-Frac](https://wiki.multimedia.cx/index.php/TMM-Frac): used on interactive discs in the time of DOS

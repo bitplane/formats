@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Tibia sprite file
@@ -57,7 +57,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Tibia 3.0](https://archive.org/details/tibia30), test version, 28 October 1997, Windows
+- [Tibia 3.1](https://archive.org/details/tibia31), Windows
+- [Tibia 4.0](https://archive.org/details/tibia40), 19 May 1998, Windows
+- [Tibia 4.11 for Linux](https://archive.org/details/tibia411-linux), 1998
+- [Tibia 6.5 for Linux](https://archive.org/details/tibia65-linux), 2001
+- [Tibia 7.0](https://archive.org/details/tibia-7.00), 28 August 2002, Windows
+- [Tibia 7.13](https://archive.org/details/tibia-7.13), 2003, Windows
+
+These are installers. Which of them is the first with `Tibia.spr` was not checked.
 
 ## Related formats
 

@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched for the maker Tail and for its games Kago no Tori, Koijibashi and Rimlet. The Web Archive has no copy of tail-soft.com.
 
 ## Related formats
 

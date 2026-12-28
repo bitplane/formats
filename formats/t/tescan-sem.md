@@ -43,6 +43,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [tescan.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/tescan.c), Gwyddion's reader, in a copy of its source on GitHub
+- [NexusLIMS: reader for Tescan TIFF](https://datasophos.github.io/NexusLIMS/2.6.0/api/nexusLIMS/nexusLIMS.extractors.plugins.tescan_tif.html): the `.hdr` file with the parts `MAIN` and `SEM`, and the tag 50431
+- [Manual of the microscope Tescan VEGA3](https://www.dartmouth.edu/emlab/docs/tescan_vega3_sem_manual.pdf) (PDF, 165 pages): how pictures are saved; not the layout of the files
 
 ## Samples
 
@@ -50,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The maker's program Atlas is [described on the maker's site](https://web.archive.org/web/20081220113921/http://www.tescan.com:80/product.php?id_menu=24&id=41&name=Atlas) (archived copy), without a download. The present site was looked at too, and archive.org was searched.
 
 ## Related formats
 

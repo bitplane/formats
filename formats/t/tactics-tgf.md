@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Tactics TGF packed bitmap
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Games of the maker. Which of them has `.tgf` files was not checked.
+
+- [Suzu ga Utau Hi](https://archive.org/details/suzu_20240710), 28 May 1999, Windows, disc image. Programs for running it on newer Windows lie beside it
+- [Sui Sui Sweet](https://archive.org/details/sss_20230128), 27 October 2000, Windows, with a bonus disc
 
 ## Related formats
 

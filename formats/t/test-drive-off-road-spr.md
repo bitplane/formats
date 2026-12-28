@@ -7,8 +7,8 @@ extensions: ["spr"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Elite Systems"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1997"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Test Drive: Off-Road sprite (.spr)
@@ -51,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Test Drive: Off-Road, demo](https://archive.org/details/Tdordemo), 1997, Windows (13,696,497 bytes)
+- [Test Drive: Off-Road](https://archive.org/details/tdor_cdrom), Accolade, 1997, DOS and Windows, disc image
+- [Test Drive: Off-Road](https://archive.org/details/tdorcdrom), a later edition of 1999, disc image
 
 ## Related formats
 
@@ -87,7 +89,7 @@ The opacity is stored the other way round: 0 is solid and 255 is clear.
 
 ## Sources
 
-- Date: no source
+- Date: [Demo of Test Drive: Off-Road](https://archive.org/details/Tdordemo), 1997
 - <https://en.wikipedia.org/wiki/Test_Drive:_Off-Road>
 - [Game Extractor, `Viewer_TMF_TMUF_SPR.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_TMF_TMUF_SPR.java)
 - [Game Extractor, `Plugin_TMF_TMUF.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_TMF_TMUF.java)

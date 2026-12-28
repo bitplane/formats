@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Talisman Online model (EVS)
@@ -51,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Talisman Online 1578](https://archive.org/details/talisman-online-1578-setup), 11 June 2009, Windows, the installer of the client (265,655,646 bytes)
+
+archive.org also has later versions, up to 2000 of 2013.
 
 ## Related formats
 

@@ -60,6 +60,7 @@ Not all of these have been checked against the table above.
 ## Documentation
 
 - [Softimage Wiki: PIC file format](https://web.archive.org/web/20160802085201/http://softimage.wiki.softimage.com/index.php?title=PIC_file_format) (archived copy)
+- [Avid Softimage 3D 4.0](https://archive.org/details/avidsoftimage3d4.0english), CD 4: the manuals of the program as PDF and as web pages, in English and Japanese. The set also has files for getting round the copy protection
 
 ### More links
 
@@ -78,6 +79,7 @@ Not all of these have been checked against the table above.
 - [Softimage 3D 3.8 SP2](https://archive.org/details/soft-image-cd-3-8-sp2), 1999, IRIX and Windows NT, 3 CDs. The second and third hold sample databases and reference works
 - [Softimage 3D 3.9.1](https://archive.org/details/si3d39install), 1999
 - [Softimage 3D 3.9.2](https://archive.org/details/si3d_irix), IRIX
+- [Avid Softimage 3D 4.0](https://archive.org/details/avidsoftimage3d4.0english), IRIX and Windows NT, 6 CDs. Changed copy: the set also has files for getting round the copy protection; no unchanged copy was found
 
 ## Related formats
 

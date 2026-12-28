@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Terminal Reality TEX texture
@@ -51,7 +51,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [BloodRayne, Game Preview CD](https://archive.org/details/redump-id-76900), USA, disc image. The page doesn't say for which system
+- [BloodRayne](https://archive.org/details/blood-rayne-1_202508), Windows, installer in a RAR file, with the manual
+- [BloodRayne](https://archive.org/details/bloodrayne_rus), Russian edition, disc image
+- [BloodRayne 2](https://archive.org/details/607_20251016), Windows, Polish edition
 
 ## Related formats
 

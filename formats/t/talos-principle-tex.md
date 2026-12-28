@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # The Talos Principle texture
@@ -50,7 +50,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [The Talos Principle on Steam](https://store.steampowered.com/app/257510/), Croteam, 11 December 2014, on sale
+- [The Talos Principle](https://archive.org/details/the-talos-principle): a disc image dated 26 November 2020. The page doesn't say for which system it is. Perhaps a changed copy: its maker isn't stated
 
 ## Related formats
 

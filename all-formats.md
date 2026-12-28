@@ -992,6 +992,7 @@
 | 1991 | [PGC (Portfolio Graphics Compressed)](formats/p/pgc-portfolio-graphics-compressed.md) | pgc | raster | open tool |
 | <=1991 | [PGF (Portfolio Graphics)](formats/p/pgf-portfolio-graphics.md) | pgf | raster | open tool |
 | 1991 | [PGX (Portfolio)](formats/p/pgx-portfolio.md) | pgx | raster | open tool |
+| <=1991 | [PH video (Total Multimedia)](formats/t/total-multimedia-ph.md) | ph | animation | open tool |
 | <=1991 | [PICLAB raw picture (R8, G8, B8)](formats/p/piclab-raw.md) | r8 g8 b8 | raster | original software |
 | <=1991 | [Pineapple digitiser picture](formats/p/pineapple-digitiser.md) |  | raster | open tool |
 | <=1991 | [PixFolio catalog](formats/p/pixfolio-catalog.md) | cat cix | document, catalogue or container | open tool |
@@ -1846,6 +1847,7 @@
 | <=1995 | [System-98 G picture](formats/s/system-98-g.md) | g | raster | open tool |
 | 1995 | [Tachyon scene](formats/t/tachyon-scene.md) | dat | 3D model or scene | open tool |
 | <=1995 | [Teenagent graphics](formats/t/teenagent-graphics.md) | res | raster, animation, game graphics, sprite or bitmap font | open tool |
+| <=1995 | [Terminal Reality RAW texture](formats/t/terminal-reality-raw.md) | raw act opa | raster, texture, game graphics, sprite or bitmap font | open tool |
 | <=1995 | [The Big Red Adventure graphics (Parallaction)](formats/b/big-red-adventure-graphics.md) | bmp ras bkg ani tal win msk pth fnt | raster, game graphics, sprite or bitmap font, animation | open tool |
 | <=1995 | [The Civil War sprite library](formats/t/the-civil-war-sprite-library.md) | spr | game graphics, sprite or bitmap font | original software |
 | <=1995 | [Tiare GRA](formats/t/tiare-gra.md) | gra | raster | open tool |
@@ -1880,6 +1882,7 @@
 | <=1995 | [Warcraft II archive (WAR)](formats/w/warcraft-2-war.md) | war | document, catalogue or container, game graphics, sprite or bitmap font | open tool |
 | 1995 | [Windows Fax cover page (CPE)](formats/w/windows-fax-cover-page.md) | cpe cov | fax or scanned page | unproven decoder only |
 | <=1995 | [Windows scrap file](formats/w/windows-scrap.md) | shs | document, catalogue or container | original software |
+| <=1995 | [WMO film (Theatrix)](formats/t/theatrix-wmo.md) | wmo mov | animation | open tool |
 | <=1995 | [X-COM BDY picture](formats/x/x-com-bdy.md) | bdy | game graphics, sprite or bitmap font | open tool |
 | ~1995 | [XRes](formats/x/xres.md) | lrg mmi | raster | original software |
 | 1995 | [Zoop IMX](formats/z/zoop-imx.md) | imx | game graphics, sprite or bitmap font | closed program only |
@@ -2266,10 +2269,12 @@
 | 1997 | [SPIFF](formats/s/spiff.md) | jpg jpeg spf | raster | library |
 | <=1997 | [SURFCAM part](formats/s/surfcam-part.md) | dsn | 3D model or scene, vector | original software |
 | <=1997 | [Team17 picture (Worms IMG)](formats/w/worms-img.md) | img | raster, game graphics, sprite or bitmap font | library |
+| <=1997 | [Test Drive: Off-Road sprite (.spr)](formats/t/test-drive-off-road-spr.md) | spr | raster, game graphics, sprite or bitmap font | open tool |
 | 1997 | [TexFont (TXF)](formats/t/texfont.md) | txf | game graphics, sprite or bitmap font, texture | open tool |
 | <=1997 | [The Last Express pictures](formats/l/last-express-graphics.md) | bg seq nis tbm dat | raster, animation, game graphics, sprite or bitmap font | open tool |
 | <=1997 | [Theme Hospital animation](formats/t/theme-hospital-animation.md) | dat tab | animation | open tool |
 | <=1997 | [TIL ground tiles (Dark Reign)](formats/d/dark-reign-til.md) | til | game graphics, sprite or bitmap font, texture | open tool |
+| <=1997 | [Total Annihilation font (FNT)](formats/t/total-annihilation-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
 | <=1997 | [Total Annihilation SCT map section](formats/t/total-annihilation-sct.md) | sct | game graphics, sprite or bitmap font | open tool |
 | <=1997 | [Total Annihilation TNT map](formats/t/total-annihilation-tnt.md) | tnt | game graphics, sprite or bitmap font | open tool |
 | <=1997 | [Turok: Dinosaur Hunter texture (Windows)](formats/t/turok-dinosaur-hunter-texture.md) | dat | texture | open tool |
@@ -2448,6 +2453,7 @@
 | <=1998 | [Super Meize-X32 model (32D)](formats/s/super-meize-x32-32d.md) | 32d | 3D model or scene | closed program only |
 | <=1998 | [Superscape VRT files](formats/s/superscape-vrt.md) | vrt vca svr xvr shp wld spr fnt pal | 3D model or scene, vector, raster, font | original software |
 | 1998 | [T.38 fax stream](formats/t/t-38-fax.md) | t38 | fax or scanned page | library |
+| <=1998 | [TechnoBrain IPH picture](formats/t/technobrain-iph.md) | iph | raster | open tool |
 | ~1998 | [Terragen terrain](formats/t/terragen-terrain.md) | ter | scientific or geospatial | open tool |
 | <=1998 | [The Lost Souls "II" demo object (BIN)](formats/t/tls-ii-demo-object.md) | bin | 3D model or scene | open tool |
 | <=1998 | [The Prince and the Coward font](formats/p/prince-and-coward-font.md) | raw | game graphics, sprite or bitmap font | open tool |
@@ -3126,10 +3132,12 @@
 | <=2002 | [Studio Jikkenshitsu GRC picture](formats/s/studio-jikkenshitsu-grc.md) | grc | raster | open tool |
 | <=2002 | [SXD](formats/s/sxd.md) | sxd std | vector | open tool |
 | 2002 | [Syberia Texture](formats/s/syberia-texture.md) | syj | texture | open tool |
+| <=2002 | [Symbian bitmap font (GDR)](formats/s/symbian-gdr-font.md) | gdr | font | open tool |
 | <=2002 | [TealPaint](formats/t/tealpaint.md) | pdb | raster | open tool |
 | <=2002 | [Thumbnail TNL](formats/t/thumbnail-tnl.md) | tnl | raster | nothing found |
 | <=2002 | [Tigerman Project CHR picture](formats/t/tigerman-chr.md) | chr cls ev | raster, document, catalogue or container | open tool |
 | 2002 | [Timeline Maker timeline](formats/t/timeline-maker.md) | tlm tlmp tlm3 tlm4 tlmz | vector, document, catalogue or container | original software |
+| <=2002 | [TimeSplitters texture (.gct, .raw)](formats/t/timesplitters-gct.md) | gct raw | raster, texture | open tool |
 | <=2002 | [Toyota 10o embroidery](formats/t/toyota-10o-embroidery.md) | 10o 00o | vector | open tool |
 | <=2002 | [Trillian Skin](formats/t/trillian-skin.md) | zip | raster, document, catalogue or container | original software |
 | <=2002 | [Twente Object (TOF)](formats/t/twente-object-tof.md) | tof | 3D model or scene | closed program only |
@@ -3668,7 +3676,9 @@
 | <=2006 | [Symbian MIF icons](formats/s/symbian-mif-icons.md) | mif | icon or cursor | open tool |
 | ~2006 | [SymbOS graphic](formats/s/symbos-graphic.md) | sgx gfx | raster | open tool |
 | <=2006 | [Tales of the Tempest graphics (NBM, ANA, APA, ASC)](formats/t/tales-of-the-tempest-nbm.md) | nbm ana apa asc | raster, game graphics, sprite or bitmap font | open tool |
+| <=2006 | [TamaSoft SUR picture](formats/t/tamasoft-sur.md) | sur btn | raster | open tool |
 | ?2006 | [TAP (Tencent)](formats/t/tap-tencent.md) | tap | raster | open tool |
+| <=2006 | [TechnoTrend PVA](formats/t/technotrend-pva.md) | pva | video | open tool |
 | <=2006 | [Tetris DS graphics](formats/t/tetris-ds-graphics.md) | cz bdz blz clz chr plz slz objs | game graphics, sprite or bitmap font | open tool |
 | <=2006 | [Titan Quest model (MSH, ANM)](formats/t/titan-quest-msh.md) | msh anm | 3D model or scene, animation | open tool |
 | <=2006 | [Titan Quest TEX texture](formats/t/titan-quest-tex.md) | tex | texture, animation | open tool |
@@ -3881,7 +3891,9 @@
 | 2008 | [Spore raster texture](formats/s/spore-raster.md) | raster rast | texture | open tool |
 | <=2008 | [StitchCraft chart (SCC)](formats/s/stitchcraft-scc-pattern.md) | scc | vector | closed program only |
 | ?2008 | [STL (ZX Spectrum)](formats/s/stl-zx-spectrum.md) | stl | raster | open tool |
+| <=2008 | [Temporal bitmap (.bmp)](formats/t/temporal-bitmap.md) | bmp | raster, game graphics, sprite or bitmap font | open tool |
 | <=2008 | [Thang Online model (MSH)](formats/t/thang-online-msh.md) | msh | 3D model or scene | closed program only |
+| <=2008 | [The Club texture (ResPack .pct)](formats/t/the-club-pct.md) | pct | raster, texture | open tool |
 | 2008 | [TkImg RAW](formats/t/tkimg-raw.md) | raw | raster | open tool |
 | <=2008 | [TopCat SPD picture](formats/t/topcat-spd.md) | spd | raster | open tool |
 | <=2008 | [Tose P2IG](formats/t/tose-p2ig.md) |  | game graphics, sprite or bitmap font | open tool |
@@ -3985,7 +3997,6 @@
 | <=2009 | [SKN and SKL model (League of Legends)](formats/l/league-of-legends-skn.md) | skn skl | 3D model or scene | open tool |
 | ~2009 | [SlideShow for VBXE](formats/s/slideshow-for-vbxe.md) | dap | raster | open tool |
 | <=2009 | [Statler Stitcher quilting path (QLI)](formats/s/statler-qli.md) | qli | vector | closed program only |
-| <=2009 | [Symbian bitmap font (GDR)](formats/s/symbian-gdr-font.md) | gdr | font | open tool |
 | 2009 | [Touhou Dokasuka model (GSA)](formats/t/touhou-dokasuka-gsa.md) | gsa | 3D model or scene | closed program only |
 | <=2009 | [Trinity Online model (MMB)](formats/t/trinity-online-mmb.md) | mmb | 3D model or scene | closed program only |
 | <=2009 | [Twelve Sky model (SOBJECT, MOBJECT)](formats/t/twelve-sky-2-model.md) | sobject mobject tsmdl | 3D model or scene | open tool |
@@ -6054,7 +6065,6 @@
 |  | [Pfaff MAX embroidery](formats/p/pfaff-max-embroidery.md) | max | vector | open tool |
 |  | [PGA Tour 97 video animation (VAN)](formats/p/pga-tour-97-van.md) | van | animation, game graphics, sprite or bitmap font | original software |
 |  | [PGMYUV](formats/p/pgmyuv.md) | pgmyuv | raster | library |
-|  | [PH video (Total Multimedia)](formats/t/total-multimedia-ph.md) | ph | animation | open tool |
 |  | [Phantom Cine](formats/p/phantom-cine.md) | cine cci | video, scientific or geospatial, camera raw | open tool |
 |  | [PHD (Netlib polyhedra)](formats/p/phd-netlib.md) | phd | 3D model or scene | open tool |
 |  | [Philips PAR/REC](formats/p/philips-par-rec.md) | par rec | raster, scientific or geospatial | library |
@@ -6392,26 +6402,19 @@
 |  | [Tail CFP picture](formats/t/tail-cfp.md) | cfp | raster | open tool |
 |  | [Tajima TBF embroidery](formats/t/tajima-tbf-embroidery.md) | tbf ct0 dgf lt0 | vector | open tool |
 |  | [Talisman animation](formats/t/talisman-animation.md) | ani | animation | open tool |
-|  | [TamaSoft SUR picture](formats/t/tamasoft-sur.md) | sur btn | raster | open tool |
 |  | [TamTam packed bitmap](formats/t/tamtam-packed-bmp.md) | bmp | game graphics, sprite or bitmap font | open tool |
 |  | [TanukiSoft AMAP mask](formats/t/tanukisoft-amap.md) | af | raster | open tool |
 |  | [TatukGIS project (TTKGP, TTKPROJECT)](formats/t/tatukgis-project.md) | ttkgp ttkproject | scientific or geospatial | original software |
-|  | [TechnoBrain IPH picture](formats/t/technobrain-iph.md) | iph | raster | open tool |
-|  | [TechnoTrend PVA](formats/t/technotrend-pva.md) | pva | video | open tool |
 |  | [TechSmith Screen Capture Codec](formats/t/techsmith-screen-codec.md) |  | video | open tool |
 |  | [Techsoft TDF](formats/t/techsoft-tdf.md) | tdf | raster | closed program only |
 |  | [Tecplot text file](formats/t/tecplot-ascii.md) | dat tec tp plt | scientific or geospatial, vector | open tool |
 |  | [Tempest bitmap (TIS)](formats/t/tempest-tis-bitmap.md) | tis | raster | original software |
-|  | [Temporal bitmap (.bmp)](formats/t/temporal-bitmap.md) | bmp | raster, game graphics, sprite or bitmap font | open tool |
 |  | [TempoWeave draft (TWA)](formats/t/tempoweave-draft.md) | twa | vector | open tool |
-|  | [Terminal Reality RAW texture](formats/t/terminal-reality-raw.md) | raw act opa | raster, texture, game graphics, sprite or bitmap font | open tool |
-|  | [Test Drive: Off-Road sprite (.spr)](formats/t/test-drive-off-road-spr.md) | spr | raster, game graphics, sprite or bitmap font | open tool |
 |  | [TeX PXL font](formats/t/tex-pxl-font.md) | pxl | game graphics, sprite or bitmap font | open tool |
 |  | [TexMesh3D textured mesh](formats/t/texmesh3d-tri.md) | tri | 3D model or scene | closed program only |
 |  | [TexMod package (TPF)](formats/t/texmod-tpf.md) | tpf | document, catalogue or container, texture | open tool |
 |  | [Texture database (GTA mobile versions)](formats/g/gta-mobile-texdb.md) | txt dat toc tmb sz | texture, document, catalogue or container | open tool |
 |  | [TexturePacker project](formats/t/texturepacker-tps.md) | tps | texture, document, catalogue or container | original software |
-|  | [The Club texture (ResPack .pct)](formats/t/the-club-pct.md) | pct | raster, texture | open tool |
 |  | [The Geometer's Sketchpad](formats/g/geometers-sketchpad.md) | gsp | vector | open tool |
 |  | [The Office Publisher files](formats/o/office-publisher.md) | doc art fwt lib | document, catalogue or container, font, raster | nothing found |
 |  | [TheZone Spri sprite](formats/t/the-zone-spri.md) | rsrc | game graphics, sprite or bitmap font | open tool |
@@ -6428,7 +6431,6 @@
 |  | [TiEmu skin](formats/t/tiemu-skin.md) | skn | raster | open tool |
 |  | [Tiertex SEQ](formats/t/tiertex-seq.md) | seq | animation | library |
 |  | [Tiled map and tile set (TMX, TSX)](formats/t/tiled-tmx.md) | tmx tsx | document, catalogue or container, game graphics, sprite or bitmap font | open tool |
-|  | [TimeSplitters texture (.gct, .raw)](formats/t/timesplitters-gct.md) | gct raw | raster, texture | open tool |
 |  | [TintDB database (DB)](formats/t/tintdb-database.md) | db | document, catalogue or container | closed program only |
 |  | [TiVo recording (TY)](formats/t/tivo-ty.md) | ty ty+ tmf | video | open tool |
 |  | [TMM screen (SCR)](formats/t/tmm-screen.md) | scr | raster | original software |
@@ -6445,7 +6447,6 @@
 |  | [Tools Media texture (GIL)](formats/t/tools-media-gil-texture.md) | mcgil tcgil | texture | nothing found |
 |  | [TopoJSON](formats/t/topojson.md) | topojson json | vector, scientific or geospatial | library |
 |  | [Tose graphics for the Nintendo DS (NCG, NCL, NSC)](formats/t/tose-nintendo-ds-graphics.md) |  | game graphics, sprite or bitmap font | open tool |
-|  | [Total Annihilation font (FNT)](formats/t/total-annihilation-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
 |  | [TotalImage skin (CSK)](formats/t/totalimage-skin.md) | csk | document, catalogue or container | closed program only |
 |  | [TOTX texture (Dragon Ball Heroes)](formats/d/dragon-ball-heroes-totx.md) | ttx | texture | open tool |
 |  | [Toyota 100 embroidery](formats/t/toyota-100-embroidery.md) | 100 101 | vector | open tool |
@@ -6569,7 +6570,6 @@
 |  | [Witchcraft (MVV)](formats/w/witchcraft-mvv.md) | mvv | raster | closed program only |
 |  | [WizAlbum (MGC)](formats/w/wizalbum.md) | mgc | document, catalogue or container | closed program only |
 |  | [WizBrush cursor (NCR)](formats/w/wizbrush-cursor.md) | ncr | icon or cursor | closed program only |
-|  | [WMO film (Theatrix)](formats/t/theatrix-wmo.md) | wmo mov | animation | open tool |
 |  | [Wokna32 font collections (WFN, WFV)](formats/w/wokna32-font-collection.md) | wfn wfv | game graphics, sprite or bitmap font, document, catalogue or container | open tool |
 |  | [Woolz object file](formats/w/woolz.md) | wlz | scientific or geospatial, raster, vector | library |
 |  | [WorldPainter world](formats/w/worldpainter-world.md) | world | scientific or geospatial, game graphics, sprite or bitmap font | open tool |

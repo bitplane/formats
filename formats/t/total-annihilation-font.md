@@ -7,8 +7,8 @@ extensions: ["fnt"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Cavedog Entertainment"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1997"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Total Annihilation font (FNT)
@@ -54,7 +54,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Total Annihilation, demo](https://archive.org/details/TotalAnnihilation_201405), 1997, Windows (21,540,864 bytes)
+- [Total Annihilation 1.0](https://archive.org/details/total-annihilation-us-1997-win-1.0), Cavedog Entertainment, 1997, Windows, version for the USA, 2 CDs
 
 ## Related formats
 
@@ -88,7 +89,7 @@ The pixels are one stream of bits. A row does **not** start at a new byte. The t
 
 ## Sources
 
-- Date: no source
+- Date: [Total Annihilation, demo](https://archive.org/details/TotalAnnihilation_201405), 1997
 - [nanolathe: FNT](https://nanolathe.gg/docs/formats/fnt)
 - [kbot: FNT](https://github.com/coreprime/kbot/blob/0ab97bfd2633983ba276a3e67ceb76eac95731ff/docs/formats/fnt.md)
 - Open Annihilation: [`font.cpp`](https://github.com/open-annihilation/open-annihilation/blob/cde972f066a12aa8fb4c7ecdc7cbcdbfa182fe2d/src/formats/fnt/src/font.cpp)

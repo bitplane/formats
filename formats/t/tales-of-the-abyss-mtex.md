@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # MTEX texture (Tales of the Abyss 3D)
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Tales of the Abyss](https://archive.org/details/3ds-tales-of-the-abyss-usa.-7z), Nintendo 3DS, version for the USA
 
 ## Related formats
 

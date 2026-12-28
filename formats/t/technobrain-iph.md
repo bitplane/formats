@@ -7,8 +7,8 @@ extensions: ["iph"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["TechnoBrain"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1998"
+date_basis: "sourced limit: the date of the oldest .iph file on a disc of the maker"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation"]
 ---
 
 # TechnoBrain IPH picture
@@ -48,11 +48,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [I am an Air Traffic Controller: Full Stage](https://archive.org/details/atc1-fullstage): 347 files in the folder `atc32`, such as [`CTS__MS1.iph`](https://archive.org/download/atc1-fullstage/ATC_FullStages.iso/atc32%2FDAT%2FCTS__MS1.iph) (740 bytes), [`VER.IPH`](https://archive.org/download/atc1-fullstage/ATC_FullStages.iso/atc32%2FMENU%2FVER.IPH) (1,696) and [`pic04d.iph`](https://archive.org/download/atc1-fullstage/ATC_FullStages.iso/atc32%2Fopen%2Fpic04d.iph) (60,316)
 
 ## Original software
 
-None recorded yet.
+- [I am an Air Traffic Controller: Full Stage](https://archive.org/details/atc1-fullstage), TechnoBrain, 18 May 2001, Windows 95, 98 and ME, disc image
 
 ## Related formats
 
@@ -94,6 +94,6 @@ Then comes the extra bit of the pixels, again with a leading byte. If it is 0, o
 
 ## Sources
 
-- Date: no source
+- Date: [I am an Air Traffic Controller: Full Stage](https://archive.org/details/atc1-fullstage): `atc32/open/pic04d.iph` is dated 30 August 1998
 - [GARbro, `ImageIPH.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/TechnoBrain/ImageIPH.cs)
 - [CrySirror, `media.rs`](https://github.com/xmoezzz/CrySirror/blob/fa82e8bacf09db898fb776bca1ec2e3f7bfbde54/crates/crysirror-aoi/src/media.rs)

@@ -7,8 +7,8 @@ extensions: ["ph"]
 mime_types: []
 platforms: ["DOS", "Windows"]
 developers: ["Total Multimedia"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1991"
+date_basis: "sourced limit: the date of the oldest .ph file on a disc of the maker"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # PH video (Total Multimedia)
@@ -46,11 +46,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [SoftVideo Sampler](https://archive.org/details/cdrinc_Total_Multimedia_SoftVideo_Sampler_December_1991): 20 `.PH` files, such as [`BUFF3.PH`](https://archive.org/download/cdrinc_Total_Multimedia_SoftVideo_Sampler_December_1991/Total%20Multimedia%20SoftVideo%20Sampler%20December%201991.ISO/BUFF3.PH) (1,068,544 bytes) and [`GRT2.PH`](https://archive.org/download/cdrinc_Total_Multimedia_SoftVideo_Sampler_December_1991/Total%20Multimedia%20SoftVideo%20Sampler%20December%201991.ISO/GRT2.PH) (1,106,432)
 
 ## Original software
 
-None recorded yet.
+- [SoftVideo Sampler](https://archive.org/details/cdrinc_Total_Multimedia_SoftVideo_Sampler_December_1991), Total Multimedia, December 1991, disc image
 
 ## Related formats
 
@@ -97,5 +97,5 @@ In a whole picture the pixels fill the rows one after another. In a changed one 
 
 ## Sources
 
-- Date: no source
+- Date: [SoftVideo Sampler](https://archive.org/details/cdrinc_Total_Multimedia_SoftVideo_Sampler_December_1991): `DEMO4.PH` is dated 23 September 1991
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

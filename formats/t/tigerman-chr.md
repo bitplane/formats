@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched for Hotaruko, Black Gate and the maker Tigerman Project. The Web Archive has no copy of tigerman.jp, and the address no longer exists.
 
 ## Related formats
 

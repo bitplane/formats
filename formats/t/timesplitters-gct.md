@@ -7,8 +7,8 @@ extensions: ["gct", "raw"]
 mime_types: []
 platforms: ["PlayStation 2", "GameCube"]
 developers: ["Free Radical Design"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2002"
+date_basis: "sourced limit: the year of TimeSplitters 2, whose textures have this layout"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # TimeSplitters texture (.gct, .raw)
@@ -56,7 +56,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [TimeSplitters 2](https://archive.org/details/time-splitters-2-europe-beta), PlayStation 2, test version for Europe
+- [TimeSplitters: Future Perfect](https://archive.org/details/redump-id-126028), PlayStation 2, test version for Europe, 15 February 2005
 
 ## Related formats
 
@@ -86,7 +87,6 @@ In Future Perfect the pixels are in swizzled order, and the bottom row comes fir
 
 ## Sources
 
-- Date: no source
-- <https://en.wikipedia.org/wiki/TimeSplitters_2>
+- Date: [Wikipedia: TimeSplitters 2](https://en.wikipedia.org/wiki/TimeSplitters_2)
 - [TS-ReSplit, `TS2Texture.cs`](https://github.com/GoomiiV2/TS-ReSplit/blob/11205fe86c4ac131ec42b3523dc8f1f3c6e88c82/TS%20ReSplit/Assets/Scripts/TSLoader/TS2Texture.cs)
 - [Game Extractor, `Viewer_PAK_P5CK_2_GCT.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_PAK_P5CK_2_GCT.java)

@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched for Thanksgiving Special, Oyako Donburi, May Club DX and the makers System21, Beenyan and Haoh. It has only older versions of May Club. No address of a site of the maker was found.
 
 ## Related formats
 

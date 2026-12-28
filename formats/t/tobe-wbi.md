@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched for One's Own and for the maker TOBE. No address of a site of the maker was found.
 
 ## Related formats
 

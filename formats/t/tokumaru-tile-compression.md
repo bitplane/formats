@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. Tokumaru gave out his program in a topic of the NESdev forum, which refuses automated readers. Joel Yliluoma's [tokumaru](https://bisqwit.iki.fi/source/tokumaru.html) (1.0.0 of 2 May 2016 to 1.3.0 of 5 May 2016, with source) is a second program, made after it.
 
 ## Related formats
 

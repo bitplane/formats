@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched for the game. A page of 17173 about the game (Web Archive, October 2007) has no download, and no address of a site of the maker was found.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # three.js JSON model
@@ -52,11 +52,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Models in the source of three.js r84: [`flamingo.js`](https://github.com/mrdoob/three.js/blob/3d8e0d43c6b79468a585cb37c63c3692a58125dc/examples/models/animated/flamingo.js) (79,998 bytes) and [`horse.js`](https://github.com/mrdoob/three.js/blob/3d8e0d43c6b79468a585cb37c63c3692a58125dc/examples/models/animated/horse.js) (162,420), which move, and [`simple.js`](https://github.com/mrdoob/three.js/blob/3d8e0d43c6b79468a585cb37c63c3692a58125dc/examples/models/skinned/simple/simple.js) (5,714), which has bones
 
 ## Original software
 
-None recorded yet.
+- [three.js r84](https://github.com/mrdoob/three.js/tree/3d8e0d43c6b79468a585cb37c63c3692a58125dc), free, open source, with the exporters for [Blender, Maya and 3ds Max](https://github.com/mrdoob/three.js/tree/3d8e0d43c6b79468a585cb37c63c3692a58125dc/utils/exporters)
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Tales of Fantasy model (SKEM, SM)
@@ -56,7 +56,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Tales of Fantasy 0.2.170](https://web.archive.org/web/2011/http://download.igg.com/tof/20110428/tof_setup_0.2.170.exe), IGG, April 2011, Windows: the installer of the game, from the maker's server (archived copy). The [game's site](https://web.archive.org/web/20111225031535/http://tof.igg.com:80/) led to it. Whether the whole file was saved was not checked
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Tilt Brush and Open Brush sketch
@@ -50,11 +50,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- In Google's source: [`OneStroke.tilt`](https://github.com/googlevr/tilt-brush/blob/c5fb8671934fe4f164ce315c675367d46267b1b5/Assets/Scripts/Export/Tests/OneStroke.tilt) (25,408 bytes), [`Intro_Sketch_Simple.tilt`](https://github.com/googlevr/tilt-brush/blob/c5fb8671934fe4f164ce315c675367d46267b1b5/Support/Sketches/Intro/Intro_Sketch_Simple.tilt) (3,107,396) and [`sketch1.tilt`](https://github.com/googlevr/tilt-brush-toolkit/blob/a00160639c0b231fd2acd1a05f85084d9970c353/tests/data/sketch1.tilt) (53,287)
 
 ## Original software
 
-None recorded yet.
+- [Tilt Brush at Steam](https://store.steampowered.com/app/327140/), Google, 5 April 2016, Windows, free
+- [Source of Tilt Brush](https://github.com/googlevr/tilt-brush/tree/c5fb8671934fe4f164ce315c675367d46267b1b5), Google
+- [Open Brush, older builds](https://archive.org/details/openbrushwinbuilds), Icosa Foundation, Windows, free
+- [Source of Open Brush](https://github.com/icosa-foundation/open-brush/tree/bab2f7291f0e26fb09c74f31a94511f67eb29342)
 
 ## Related formats
 

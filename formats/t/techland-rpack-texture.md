@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "specification"]
 ---
 
 # Techland RPACK texture
@@ -47,11 +47,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Dead Island](https://archive.org/details/Dead_Island_CSF): the folder `Dead Island/DI/Data` has `.rpack` files, such as `common_meshes_PC.rpack` (53,248 bytes) and `menu_main_PC.rpack` (120,832)
+- [Call of Juarez: The Cartel](https://archive.org/details/Call_of_Juarez_The_Cartel_CSF): the folder `Call of Juarez - The Cartel/MD/Data` has `common_meshes_PC.rpack` (28,672 bytes) and `default_load_PC.rpack` (237,568)
 
 ## Original software
 
-None recorded yet.
+- [Dead Island, Game of the Year Edition](https://archive.org/details/Dead_Island_CSF), Techland, first published in 2011, Windows, Linux and macOS, the files as Steam gives them out
+- [Call of Juarez: The Cartel](https://archive.org/details/Call_of_Juarez_The_Cartel_CSF), Techland, 2011, Windows, the files as Steam gives them out
 
 ## Related formats
 

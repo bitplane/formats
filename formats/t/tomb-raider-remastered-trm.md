@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Tomb Raider I–III Remastered model (TRM)
@@ -52,7 +52,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Tomb Raider I-III Remastered 1.01, patch 4](https://archive.org/details/tomb-raider-i-iii-remastered-starring-lara-croft_202603), Windows, the installer sold by GOG
+- [Tomb Raider I-III Remastered](https://archive.org/details/gog_tomb_raider_i-iii_remastered_starring_lara_croft), Windows, installers and patches sold by GOG
 
 ## Related formats
 

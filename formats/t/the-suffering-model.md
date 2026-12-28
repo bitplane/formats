@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # The Suffering model (MDU)
@@ -51,11 +51,13 @@ This comes from the tools' own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [The Suffering, free version of the US Air Force](https://archive.org/details/the-suffering-freeware-full): `.mdu` files such as `LEVELS/0 Prelude Docks/0 Prelude Docks.mdu` (265,274 bytes), `COMMON/System/System.mdu` (780,474) and `COMMON/FX/FX.mdu` (4,985,038). Changed copy: a later patch and DxWrapper were put in; the `.mdu` files are dated 2004
 
 ## Original software
 
-None recorded yet.
+- [The Suffering 1.0.1 and The Suffering: Ties That Bind](https://archive.org/details/the-suffering-ties-that-bind_202609), Windows, the installers sold by GOG
+- [The Suffering: Ties That Bind](https://archive.org/details/the-sufferingtiesthatbind), Windows, the installer sold by GOG
+- [The Suffering, free version of the US Air Force](https://archive.org/details/the-suffering-freeware-full), 2004, Windows. Changed copy: a later patch and DxWrapper were put in
 
 ## Related formats
 

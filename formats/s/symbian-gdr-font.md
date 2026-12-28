@@ -7,8 +7,8 @@ extensions: ["gdr"]
 mime_types: []
 platforms: ["Symbian"]
 developers: ["Symbian", "Nokia"]
-first_released: "<=2009"
-date_basis: "sourced limit: copyright years in the source of the font store"
+first_released: "<=2002"
+date_basis: "sourced limit: the dates of the .gdr files on a development kit"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "documentation", "original software"]
+needs: ["date", "documentation"]
 ---
 
 # Symbian bitmap font (GDR)
@@ -68,10 +68,12 @@ The font store of Symbian refuses other versions below 41.
 - [`CEUROPE.GDR`](https://github.com/SymbianSource/oss.FCL.sf.os.textandloc/blob/59666d6704fee305b0fdd74974f7b4f42659c6a6/fontservices/fontstore/tfs/CEUROPE.GDR), version 39
 - [`clearlyu.gdr`](https://github.com/SymbianSource/oss.FCL.sf.os.textandloc/blob/59666d6704fee305b0fdd74974f7b4f42659c6a6/textrendering/textformatting/testfont/clearlyu.gdr), version 41
 - [`TLinkedFont1.gdr`](https://github.com/SymbianSource/oss.FCL.sf.os.textandloc/blob/59666d6704fee305b0fdd74974f7b4f42659c6a6/fontservices/fontstore/tfs/fonts/TLinkedFont1.gdr) and its text form [`TLinkedFont1.GD`](https://github.com/SymbianSource/oss.FCL.sf.os.textandloc/blob/59666d6704fee305b0fdd74974f7b4f42659c6a6/fontservices/fontstore/tfs/fonts/TLinkedFont1.GD)
+- [EPOC32 C++ SDK](https://archive.org/details/epoc32-cpp-sdk), Psion, release 5: [`EON14.GDR`](https://archive.org/download/epoc32-cpp-sdk/epoc32-cpp-sdk.iso/EPOC32%2FRelease%2FWINS%2FRel%2FZ%2FSystem%2FFonts%2FEON14.GDR) (209,993 bytes) and [`UNICODE.GDR`](https://archive.org/download/epoc32-cpp-sdk/epoc32-cpp-sdk.iso/Eikon%2Fgroup%2FUNICODE.GDR) (2,613,939)
 
 ## Original software
 
-None recorded yet.
+- [EPOC32 C++ SDK](https://archive.org/details/epoc32-cpp-sdk), Psion, release 5, files of 2002, Windows; the kit for the system that Symbian grew out of
+- [S60 3rd Edition SDK](https://archive.org/details/S603rdSDKV1.0), Nokia, 2006, Windows. Its files were not looked through
 
 ## Related formats
 
@@ -102,6 +104,7 @@ The list of fonts has first the sizes and then the typefaces. Each size has:
 
 - In the list of files for a test phone, the fonts lie in `Resource\Fonts`.
 - The files `.gd` are text and describe which bitmap fonts make up a typeface.
+- The files of EPOC release 5 have the same ending. Whether they have the same version of the layout as later Symbian phones was not checked.
 
 ## Sources
 
@@ -109,3 +112,4 @@ The list of fonts has first the sizes and then the typefaces. Each size has:
 - [Font store: `FNTBODY.H`](https://github.com/SymbianSource/oss.FCL.sf.os.textandloc/blob/59666d6704fee305b0fdd74974f7b4f42659c6a6/fontservices/fontstore/src/FNTBODY.H)
 - [Font store: `FNTSTORE.CPP`](https://github.com/SymbianSource/oss.FCL.sf.os.textandloc/blob/59666d6704fee305b0fdd74974f7b4f42659c6a6/fontservices/fontstore/src/FNTSTORE.CPP)
 - [Font store: `FntstoreTest.iby`](https://github.com/SymbianSource/oss.FCL.sf.os.textandloc/blob/59666d6704fee305b0fdd74974f7b4f42659c6a6/fontservices/fontstore/group/FntstoreTest.iby)
+- Date: [EPOC32 C++ SDK](https://archive.org/details/epoc32-cpp-sdk): its `.gdr` files are dated 15 April 2002

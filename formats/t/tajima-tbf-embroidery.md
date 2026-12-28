@@ -70,7 +70,12 @@ One search found no layout from Tajima. One reader is used here:
 
 ## Original software
 
-None recorded yet.
+Not found. Two programs of Tajima are known, but neither was found as a download that writes this format:
+
+- [Tajima's own software](https://sai.tajima.com/en/software/index.html): a trial version of Tajima Writer PLUS for Windows can be had there. By the page it can't save or put out data, and the page doesn't name `.tbf`
+- [Tajima DG/ML by Pulse](https://dgml14.pulsemicro.com/pulse-products.htm), Windows: every level supports the `.tbf` format by the maker's table; there is no download
+
+archive.org was searched too.
 
 ## Related formats
 

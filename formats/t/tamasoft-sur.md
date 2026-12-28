@@ -7,8 +7,8 @@ extensions: ["sur", "btn"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["TamaSoft"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2006"
+date_basis: "sourced limit: the dates of the files on a disc of the maker's game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # TamaSoft SUR picture
@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [LOST CHILD](https://archive.org/details/lc-001), Tama-Soft, 2006, Windows, disc image. GARbro names this game for the maker's archives
 
 ## Related formats
 
@@ -88,6 +88,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [LOST CHILD](https://archive.org/details/lc-001): the files on the disc are dated 21 February 2006
 - [`ImageSUR.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/TamaSoft/ImageSUR.cs)
 - [ExtractData, `LostChild.cpp`](https://github.com/lioncash/ExtractData/blob/e42dde4e96f00be68ac36f1b5b09b4a3211bd10a/Extract/LostChild.cpp)

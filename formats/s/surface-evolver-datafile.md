@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # Surface Evolver datafile
@@ -47,11 +47,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Example files of the program, in a copy of its source: [`cube.fe`](https://github.com/kashif/evolver/blob/311714617a630afabf72411bff184f3c42b4aa58/fe/cube.fe) (1,226 bytes), [`cat.fe`](https://github.com/kashif/evolver/blob/311714617a630afabf72411bff184f3c42b4aa58/fe/cat.fe) (2,361) and [`phelanc.fe`](https://github.com/kashif/evolver/blob/311714617a630afabf72411bff184f3c42b4aa58/fe/phelanc.fe) (7,878), with more in the same folder
 
 ## Original software
 
-None recorded yet.
+- [Surface Evolver](https://kenbrakke.com/evolver/evolver.html) 2.70, 25 August 2013, free, on the maker's page: for [Windows](https://kenbrakke.com/evolver/downloads/Evolver2.70-Win32.zip), for [macOS](https://kenbrakke.com/evolver/downloads/Evolver270-OSX.tar.gz) and as [source](https://kenbrakke.com/evolver/downloads/evolver-2.70.tar.gz) for Unix and Linux. The packages have example files in the folder `fe`
 
 ## Related formats
 
@@ -89,3 +89,4 @@ In the so-called simplex model, edges and faces are lists of points.
 
 - [Ken Brakke: the datafile](http://facstaff.susqu.edu/brakke/evolver/html/datafile.htm)
 - [Ken Brakke: rules for writing](http://facstaff.susqu.edu/brakke/evolver/html/syntax.htm)
+- [Surface Evolver](https://kenbrakke.com/evolver/evolver.html), the maker's page

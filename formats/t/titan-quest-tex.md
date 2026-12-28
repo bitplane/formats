@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Titan Quest TEX texture
@@ -57,7 +57,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Titan Quest, demo](https://archive.org/details/TitanQuest_201404), 2006, Windows
+- [Titan Quest](https://archive.org/details/TitanQuestUSA), Iron Lore Entertainment, 26 June 2006, Windows, version for the USA, disc image
 
 ## Related formats
 

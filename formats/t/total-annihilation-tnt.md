@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Total Annihilation TNT map
@@ -64,7 +64,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Total Annihilation, demo](https://archive.org/details/TotalAnnihilation_201405), 1997, Windows (21,540,864 bytes)
+- [Total Annihilation 1.0](https://archive.org/details/total-annihilation-us-1997-win-1.0), Cavedog Entertainment, 1997, Windows, version for the USA, 2 CDs
 
 ## Related formats
 

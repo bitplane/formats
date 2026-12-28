@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["animation"]
 extensions: ["wmo", "mov"]
 mime_types: []
-platforms: []
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["Theatrix"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1995"
+date_basis: "sourced limit: the date of the oldest film on a disc of the maker"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "platform", "samples", "original software"]
+needs: ["date"]
 ---
 
 # WMO film (Theatrix)
@@ -46,11 +46,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Theatrix Sampler](https://archive.org/details/theatrix-sampler): [`Snootz/Tar_Crd2.wmo`](https://archive.org/download/theatrix-sampler/Theatrix%20Sampler%20%281996%29%28Theatrix%29%5BMac-PC%5D.iso/Snootz%2FTar_Crd2.wmo) (62,468 bytes), [`JMA/Mov5998.wmo`](https://archive.org/download/theatrix-sampler/Theatrix%20Sampler%20%281996%29%28Theatrix%29%5BMac-PC%5D.iso/JMA%2FMov5998.wmo) (72,693) and [`Bumptz/Bum_Logo.wmo`](https://archive.org/download/theatrix-sampler/Theatrix%20Sampler%20%281996%29%28Theatrix%29%5BMac-PC%5D.iso/Bumptz%2FBum_Logo.wmo) (792,819)
 
 ## Original software
 
-None recorded yet.
+- [Theatrix Sampler](https://archive.org/details/theatrix-sampler), 1996, Windows 95 and Macintosh: demo versions of four programs of the maker
+- [Big Science Comics](https://archive.org/details/big-science-comics), 1996, Windows 3.1, Windows 95 and Macintosh, disc image
 
 ## Related formats
 
@@ -89,8 +90,9 @@ A palette hasn't been found in the file.
 ## Open questions and notes
 
 - This rests on one reader. No search for a second one was made.
+- On the Theatrix Sampler some films lie twice, with the endings `.wmo` and `.mov` and the same size.
 
 ## Sources
 
-- Date: no source
+- Date: [Theatrix Sampler](https://archive.org/details/theatrix-sampler): `Hollywd/HOB_LOGO.mov` is dated 21 September 1995
 - [NihAV EOFDEC 0.1.5, source archive](https://nihav.org/na_eofdec-0.1.5.tar.bz2)

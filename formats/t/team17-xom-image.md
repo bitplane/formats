@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Team17 XOM picture (XImage)
@@ -56,7 +56,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Worms 3D](https://archive.org/details/worms-3d-pl-2003), 2003, Windows, the first Polish edition, 2 CDs
+- [Worms 4: Mayhem](https://archive.org/details/Worms4PC), 2005, Windows, DVD
 
 ## Related formats
 

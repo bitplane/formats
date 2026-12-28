@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # The Sims sprite
@@ -69,11 +69,12 @@ The source of three readers:
 
 ## Samples
 
-None recorded yet.
+- [The Sims 1.01, test version of 5 January 2000](https://archive.org/details/edith-internal-release): `.iff` archives in the folder `The Sims/Edith/GameData/Objects`, such as `AlarmClock.iff` (21,791 bytes)
 
 ## Original software
 
-None recorded yet.
+- [The Sims](https://archive.org/details/the_sims_swedish_big_box), Maxis, 2000, Windows, Swedish edition in six languages, disc image
+- [The Sims 1.01, test version](https://archive.org/details/edith-internal-release), Maxis, 5 January 2000, Windows, with the maker's editor Edith. It was made for testing inside Maxis and never sold
 
 ## Related formats
 

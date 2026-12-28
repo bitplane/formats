@@ -5,10 +5,10 @@ also_known_as: ["POD RAW", "POD2 RAW", "4x4 Evolution RAW", "Monster Truck Madne
 kinds: ["raster", "texture", "game graphics, sprite or bitmap font"]
 extensions: ["raw", "act", "opa"]
 mime_types: []
-platforms: ["Windows"]
+platforms: ["DOS", "Windows"]
 developers: ["Terminal Reality"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1995"
+date_basis: "sourced limit: the dates of the files in the shareware version of the oldest of these games"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Terminal Reality RAW texture
@@ -49,11 +49,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Monster Truck Madness 2, Beta 2](https://archive.org/details/mtm-2-beta-2): `POD` archives lie open on the disc, such as `TRUCK2.POD` (3,487,326 bytes) and `MAIN.POD` (5,217,409). The files of this format are inside such archives; these were not opened
 
 ## Original software
 
-None recorded yet.
+- [Terminal Velocity 1.2](https://archive.org/details/TerminalVelocity), 1995, DOS, shareware
+- [Terminal Velocity 1.2](https://archive.org/details/terminal-velocity-1.2_202204), July 1995, DOS, CD
+- [Fury3](https://archive.org/details/microsoft-fury-3), August 1995, Windows 95, disc image
+- [CART Precision Racing, demo](https://archive.org/details/CARTPrecisionRacing_1020), 1997, Windows
+- [Hellbender, trial version](https://archive.org/details/HellTrial), 1996, Windows 95
+- [Monster Truck Madness 2, Beta 2](https://archive.org/details/mtm-2-beta-2), 13 February 1998, Windows, disc image
+- [Monster Truck Madness 2](https://archive.org/details/monster-truck-madness-2-pc), 1998, Windows, disc image
 
 ## Related formats
 
@@ -93,6 +99,6 @@ In Monster Truck Madness 2 black pixels are clear on some kinds of surface, such
 
 ## Sources
 
-- Date: no source
+- Date: [Terminal Velocity 1.2](https://archive.org/details/TerminalVelocity): the files are dated 30 June 1995
 - [OpenPhotex, `RAW_ACT.md`](https://github.com/juanputrerasm/OpenPhotex/blob/4937e2056852ec42d8038458b6033584c4bfca97/docs/RAW_ACT.md)
 - [Game Extractor, `Viewer_POD_POD2_RAW.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_POD_POD2_RAW.java)

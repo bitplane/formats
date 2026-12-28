@@ -7,8 +7,8 @@ extensions: ["pct"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Bizarre Creations"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2008"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # The Club texture (ResPack .pct)
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [The Club](https://archive.org/details/nnxk-the-club), 2008, Windows, Polish edition, disc image. A file that takes the place of Games for Windows Live lies beside it
 
 ## Related formats
 
@@ -92,6 +92,6 @@ In the `Header` block, 8 bytes follow the name (20 as a 2-byte number, 0 in 4 by
 
 ## Sources
 
-- Date: no source
+- Date: [The Club, Polish edition](https://archive.org/details/nnxk-the-club): the files on the disc are dated January 2008
 - <https://en.wikipedia.org/wiki/The_Club_%28video_game%29>
 - [Game Extractor, `Viewer_PAK_PAK_2_PCT_RESPACK.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_PAK_PAK_2_PCT_RESPACK.java)

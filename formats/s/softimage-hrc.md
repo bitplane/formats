@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples"]
+needs: []
 ---
 
 # Softimage HRC model
@@ -51,11 +51,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - John Burkardt: [reader and writer in IVCON, with an example file in a comment](https://github.com/johannesgerer/jburkardt-cpp/blob/92f5302e9442757b4a1f8e4f335b34395847c096/ivcon/ivcon.cpp) (free, open source)
 - Surface Evolver: [writer for version 1.6](https://github.com/kashif/evolver/blob/311714617a630afabf72411bff184f3c42b4aa58/src/softimag.c) (source)
+- [Avid Softimage 3D 4.0](https://archive.org/details/avidsoftimage3d4.0english), CD 4: the manuals of the program as PDF and as web pages, in English and Japanese. The set also has files for getting round the copy protection
 - [Softimage 3D 4.0 Library CD](https://archive.org/details/softimage-3d-4.0-docs): the manuals of the program. Changed copy: the help pages were altered to work in newer browsers, and manuals of 3.8 were added
 
 ## Samples
 
-None recorded yet.
+- [Avid Softimage 3D 4.0](https://archive.org/details/avidsoftimage3d4.0english), CD 6: 11 `.hrc` files in the folder `intel/dist/plugins/actor`, and the same names in `irix/dist/plugins/actor`, such as `PT_BlowUpIcon` (14,482 bytes), `PT_FlakesIcon` (8,477), `PT_ClothExtremeIcon` (31,316) and `PT_ViewerIcon` (24,330). The set also has files for getting round the copy protection
 
 ## Original software
 
@@ -64,6 +65,7 @@ None recorded yet.
 - [Softimage 3D 3.8 SP2](https://archive.org/details/soft-image-cd-3-8-sp2), 1999, IRIX and Windows NT, 3 CDs. The second and third hold sample databases and reference works
 - [Softimage 3D 3.9.1](https://archive.org/details/si3d39install), 1999
 - [Softimage 3D 3.9.2](https://archive.org/details/si3d_irix), IRIX
+- [Avid Softimage 3D 4.0](https://archive.org/details/avidsoftimage3d4.0english), IRIX and Windows NT, 6 CDs. Changed copy: the set also has files for getting round the copy protection; no unchanged copy was found
 
 ## Related formats
 
