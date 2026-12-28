@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "samples", "specification", "platform"]
 ---
@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+[Rage, Anarchy Edition](https://archive.org/details/rage-anarchy-edition-games-for-windows-2011-id-software-zenimax-bethesda-3-dvd-set) (2011) for Windows, three DVDs. They were not opened for this page.
 
 ## Related formats
 

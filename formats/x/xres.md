@@ -15,7 +15,7 @@ registry_ids:
   wikidata: ["Q109370242"]
   loc: []
   dexvert: ["xRes"]
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "reverse engineering"]
 ---
@@ -60,6 +60,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [xRes 2.0 demo](https://archive.org/details/XRES_zip_20) (1996) for Windows, on archive.org
 - [xRes 3.0](https://www.macintoshrepository.org/502-xres-3-0) for the Macintosh
+- [xRes 2.0](https://archive.org/details/macromediaxresv20_zremcda), the disc of the full program, dated 1995 and 1996
 
 ## Related formats
 
@@ -79,7 +80,7 @@ LRG files begin with the ASCII `XRES LARGE FORMAT`
 
 ## Open questions and notes
 
-- A disc with xRes 2.0 SE has stock photos in this format, as its [read-me file](https://discmaster.textfiles.com/view/21414/macformat_xres.iso/xRes%202.0%20SE/Image%20Partners/Read%20Me) says (not checked).
+- A disc with xRes 2.0 SE ([MacFormat Spain, 1997](https://archive.org/details/macformat_xres)) has stock photos in this format, as its [read-me file](https://discmaster.textfiles.com/view/21414/macformat_xres.iso/xRes%202.0%20SE/Image%20Partners/Read%20Me) says (not checked).
 
 ## Sources
 

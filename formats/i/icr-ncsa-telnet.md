@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["date", "samples", "reverse engineering"]
 ---
@@ -60,7 +60,8 @@ None recorded yet.
 ## Original software
 
 - [Netpbm: ppmtoicr](https://netpbm.sourceforge.net/doc/ppmtoicr.html), open source; writes the format
-- NCSA Telnet, Macintosh; shows the pictures
+- NCSA Telnet, Macintosh; shows the pictures. No copy of this version was found
+- Relatives: NCSA Telnet for Windows, [1.0 beta 2](https://archive.org/details/WTEL1B2_ZIP) (1993), and [BetterTelnet](https://archive.org/details/tucows_206669_BetterTelnet) (1999), a later Macintosh program that mends faults of NCSA Telnet. Whether they know this format was not checked
 
 ## Related formats
 

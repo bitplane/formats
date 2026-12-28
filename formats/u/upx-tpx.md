@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "versions", "documentation", "specification", "reverse engineering"]
+needs: ["date", "documentation", "specification", "reverse engineering"]
 ---
 
 # UPX/TPX (Photo Express)
@@ -30,11 +30,11 @@ The files are [Microsoft Compound Files](https://fileformats.archiveteam.org/wik
 
 ## Versions and variants
 
-None recorded yet.
+Version 2.0 of the program (1998) and SE 3.0 (2000) both come with files of both kinds. Whether the files changed between them is not known.
 
 ## What opens it
 
-No open source reader was found. The ArchiveTeam wiki lists the program Konvertor, but marks it as unconfirmed.
+They belong to Photo Express itself. No open source reader was found. The ArchiveTeam wiki lists the program Konvertor, but marks it as unconfirmed.
 
 ## Documentation
 
@@ -44,10 +44,15 @@ None found.
 
 - [Ulead Photo Express Special Edition](https://archive.org/details/Ulead_Systes_Photo_Express_Special_Edition_Packard_Bell_1998) (1998), a CD on archive.org with `.upx` and `.tpx` files
 - [Photo Explosion Deluxe 2.0](https://archive.org/details/explosion_thumb), a CD on archive.org with `.upx` and `.tpx` files
+- [Photo Express 2.0](https://archive.org/details/ulead-photo-express-2.0) (1998): 399 `.upx` files (frames, edges, props and textures) and 100 `.tpx` files below `Templates`
+- [Photo Express SE 3.0](https://archive.org/details/UleadPhotoExpressSEVersion3.02000) (2000): 337 `.upx` files, and 100 `.tpx` files below `pe3/Card`
 
 ## Original software
 
-- [Ulead Photo Express 2.0](https://archive.org/details/ulead-photo-express-2.0), on archive.org: Windows. Whether this version writes the format was not checked.
+- [Ulead Photo Express 2.0](https://archive.org/details/ulead-photo-express-2.0), on archive.org: Windows. Its disc has files of both kinds.
+- [Photo Express 3.0](https://archive.org/details/UleadPhotoExpress3) (1999), [SE 3.0](https://archive.org/details/UleadPhotoExpressSEVersion3.02000) (2000), [4.0 SE](https://archive.org/details/ulead-photoexpress4-dvdpictureshow2) (2003, with DVD PictureShow 2) and [5 SE](https://archive.org/details/pe-5-dps-3) (2006), all for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

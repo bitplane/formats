@@ -7,17 +7,17 @@ extensions: ["ufo", "ufp"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Ulead Systems, Corel"]
-first_released: "~1996"
-date_basis: "unsourced estimate"
+first_released: "<=1995"
+date_basis: "sourced limit: the dates of sample files on the disc of PhotoImpact SE 3.02"
 registry_ids:
   just_solve: "PhotoImpact"
   pronom: []
   wikidata: ["Q75540713"]
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["date", "software that opens it"]
+needs: ["date"]
 ---
 
 # PhotoImpact
@@ -64,14 +64,20 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Ulead PhotoImpact 4.2](https://archive.org/details/Ulead_PhotoImpact_4.2_-_Windows95-NT_UleadENG-FRE-DE) (CD image from archive.org) → ISO IMAGE → Samples/Samples/.../*.ufo
 - Random .ufo files found on the web: <https://web.archive.org/web/20191223093708/http://www.saumingps.edu.hk/plprw/> (archived copy), <http://www.vitaled.com.tw/images/products/> and <http://sabera.persiangig.com/image/Post/Religion/> (both dead links, no archived copy found)
-- PhotoImpact 4.2 CD image (Samples folder)
 - Five `.ufo` files on the disc of [PhotoImpact 3.0](https://archive.org/details/PI3CANON), in `SAMPLES`: `BUBBLES`, `BALLOON`, `BUNGALOW`, `SKIERS` and `TREES`. They were unpacked for this page
+- 18 `.ufo` files on the disc of [PhotoImpact SE 3.02](https://archive.org/details/ulead-photo-impact-se-v-3.02): 12 in `SAMPLES/SAMPLES` and 6 in `SAMPLES/TUTORIAL`
+- 91 on the disc of [PhotoImpact 5](https://archive.org/details/ulead-photo-impact-v-5-multi-lang-2000): 50 frames in `Data/Frmmask` and 41 files below `Data/WcsData`
+- 197 on the disc of [PhotoImpact 11](https://archive.org/details/ulead-photoimpact-11): 129 in `Frames/Frmmask` and 68 in `Stamps`
+
+The files of the last three discs were seen in the lists of contents only.
 
 ## Original software
 
-- PhotoImpact 4.2 on the same CD image
 - [PhotoImpact 3.0](https://archive.org/details/PI3CANON) (1996) for Windows. The program was not run
 - [PhotoImpact 4.2](https://archive.org/details/Ulead_PhotoImpact_4.2_-_Windows95-NT_UleadENG-FRE-DE), the CD image itself. It was not opened for this page
+- [PhotoImpact SE 3.02](https://archive.org/details/ulead-photo-impact-se-v-3.02) (1997), [5](https://archive.org/details/ulead-photo-impact-v-5-multi-lang-2000) (2000, several languages), [a download of 2004](https://archive.org/details/tucows_194911_Ulead_PhotoImpact), [10](https://archive.org/details/ulead-photoimpact-10-chinese-cd) (2005, Chinese), [11](https://archive.org/details/ulead-photoimpact-11) and [12 SE](https://archive.org/details/photo-impact-12-se) (2006), all for Windows
+
+None of these was opened for this page.
 
 ## Related formats
 
@@ -128,7 +134,7 @@ The rows run from top to bottom, and a pixel is red, green, blue. The packing wo
 
 ## Sources
 
-- Date: no source
+- Date: the oldest `.ufo` file on the disc of [PhotoImpact SE 3.02](https://archive.org/details/ulead-photo-impact-se-v-3.02) is dated 10 November 1995
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PhotoImpact), CC0
 - <https://photopea.com/tuts/open-ufo-files-without-photoimpact>
 - <https://www.paintshoppro.com/en/pages/ufo-file/>

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "unproven decoder only"
 status: researched
-needs: ["date", "versions", "samples", "original software", "specification"]
+needs: ["date", "versions", "samples", "platform", "specification"]
 ---
 
 # Amapi 2D
@@ -53,7 +53,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Demo of Amapi 3D 5](https://archive.org/details/tiom-eovia) for Windows 95, 98 and NT 4
+- Amapi 3D, downloads of 2001 from [TGS](https://archive.org/details/tucows_206466_Amapi_3D) and [Eovia](https://archive.org/details/tucows_196100_Amapi_3D)
+- [Amapi 6.1](https://archive.org/details/amapi-6.1) (2005) by Eovia for Windows, once given away by the site polyloop.net
+
+None of them was opened for this page. Whether Amapi writes `.2d` files at all isn't known, and their lists of contents show none.
 
 ## Related formats
 

@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["samples", "software that opens it"]
+needs: ["samples"]
 ---
 
 # Photofont
@@ -44,6 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Photofont format specification, version 1.0, June 2003](https://web.archive.org/web/2008id_/http://www.photofont.com/photofont/devel/) (archived copy; the address now belongs to another site)
+- Manuals of the programs: [Photofont Start](https://archive.org/details/manualzilla-id-6914780) and [BitFonter 3 for Windows](https://archive.org/details/manualzilla-id-6918316). They were not read for this page
 
 ## Samples
 

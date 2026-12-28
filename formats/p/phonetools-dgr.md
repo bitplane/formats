@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
@@ -44,7 +44,7 @@ This comes from an independent secondary source. No files have been opened to te
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- Description: <https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/SUPPORTED.md>
 
 ## Samples
 
@@ -52,8 +52,12 @@ None recorded yet.
 
 ## Original software
 
-- BVRP PhoneTools 1.05 (1997); Windows; full program
-- BVRP Software PhoneTools 1.05-02 on archive.org
+- [PhoneTools 1.05-02](https://archive.org/details/phonetools-10502) (1997), English, two disks from Option International
+- [PhoneTools 1.04](https://archive.org/details/phonetools-v104-disk1) (1997), from U.S. Robotics
+- [PhoneTools 2.01](https://archive.org/details/phonetools_v2.01_ger) (1998), German, second disk only, from 3Com
+- [WinPhone PhoneTools](https://archive.org/details/bvrp_winphonephonetools) (2000) and [another disc of it](https://archive.org/details/745-5032-0004) (2001)
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["camera raw"]
 extensions: ["pmp"]
 mime_types: []
-platforms: []
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["Sony"]
 first_released: "1996"
 date_basis: "sourced limit: the year of the camera"
@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "unproven decoder only"
+opened_by: "original software"
 status: researched
 needs: ["samples"]
 ---
@@ -38,6 +38,7 @@ Only one version is known.
 |---|---|
 | PNGCrushCS | reads and writes; the JPEG picture is copied out |
 | XnView | named in its format list, depth unknown |
+| Sony Digital Still Camera Album Utility 1.5 (Windows, Macintosh, closed) | the maker's program: opens the files and saves them as BMP, TIFF or JPEG |
 
 PNGCrushCS says its layout came from: published spec.
 
@@ -50,6 +51,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [ExifTool: Sony PMP Tags](https://exiftool.org/TagNames/Sony.html): the header field by field
 - [Optimal Conversion of DSC-F1 PMP to JPEG](https://mike.pub/20041015-pmp-to-jpeg): notes by an owner of the camera
+- [PC Connecting Kit, operating instructions](https://archive.org/details/manualzilla-id-6977327): describes the Album Utility for Windows and Macintosh. Its album folders hold the pictures as `.pmp` files
+- [Operating instructions of the camera](https://archive.org/details/manualzilla-id-6976913) and [Marketing specifications](https://archive.org/details/manualzilla-id-6976915) of the DSC-F1
 
 ## Samples
 
@@ -57,7 +60,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- Digital Still Camera Album Utility 1.5 and a TWAIN driver by Sony, on a CD-ROM for Windows and Macintosh that came with the PC Connecting Kit. No copy was found
 
 ## Related formats
 
@@ -78,3 +81,4 @@ None recorded yet.
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 416
 - <https://exiftool.org/TagNames/Sony.html>
 - <https://mike.pub/20041015-pmp-to-jpeg>
+- [PC Connecting Kit, operating instructions](https://archive.org/details/manualzilla-id-6977327)

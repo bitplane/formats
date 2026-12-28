@@ -15,7 +15,7 @@ registry_ids:
   wikidata: ["Q28205464"]
   loc: []
   dexvert: ["photoStudio"]
-opened_by: "unproven decoder only"
+opened_by: "original software"
 status: researched
 needs: ["date"]
 ---
@@ -60,7 +60,7 @@ Not all of these have been checked against the table above.
 ### More links
 
 - [PhotoStudio FAQ](https://web.archive.org/web/20111118114851/http://www.arcsoft.com/support/photostudio/faqs.html) → "What is a PSF file?"
-- [Trid PSF definition](https://github.com/digipres/digipres.github.io/blob/master/_sources/registries/trid/triddefs_xml/bitmap-psf.trid.xml)
+- [Trid PSF definition](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/b/bitmap-psf.trid.xml)
 - [PNGCrushCS: `PhotoStudioFile.cs`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/PhotoStudio/PhotoStudioFile.cs)
 
 ## Samples

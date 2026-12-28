@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["samples", "reverse engineering"]
+needs: ["reverse engineering"]
 ---
 
 # jetAudio Skin
@@ -48,11 +48,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [jetAudio skins](https://archive.org/details/jet-audio-skins-backup): 53 single `.jsk` files, saved by a user. They were not opened for this page.
 
 ## Original software
 
 - jetAudio Skin Maker comes with the player.
+- [jetAudio 4](https://archive.org/details/jetaudiopro_202512) by Cowon, a disc image, and [jetAudio Basic](https://archive.org/details/jad-8103-basic) (`JAD8103_BASIC.exe`), both for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

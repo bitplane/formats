@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["cmp"]
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "versions", "specification", "reverse engineering"]
 ---
@@ -64,6 +64,7 @@ This comes from an independent secondary source. No files have been opened to te
 
 - <https://archive.org/details/EXGOURMET> → *.CMP
 - [dexvert samples: cmp](https://sembiance.com/fileFormatSamples/image/cmp/)
+- Two `.CMP` files in the [LEADTOOLS demo of 1993](https://archive.org/details/JPEG35_ZIP). One is `GIRL.CMP`
 
 ## Original software
 

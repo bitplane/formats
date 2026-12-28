@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples"]
+needs: ["date"]
 ---
 
 # Westwood VQP colour tables
@@ -48,11 +48,11 @@ No other program was found.
 
 ## Samples
 
-None recorded yet.
+- Two `.vqp` files on each of the two discs of [the Dutch edition](https://archive.org/details/Command_And_Conquer_-_Red_Alert_1996_Dice_NL), in the main folder beside the films. One is `SIZZLE.VQP`.
 
 ## Original software
 
-- Command & Conquer: Red Alert
+- Command & Conquer: Red Alert (1996), [the two discs](https://archive.org/details/command-and-conquer-red-alert-1996-westwood-studios-2-cd-set) and [a Dutch edition](https://archive.org/details/Command_And_Conquer_-_Red_Alert_1996_Dice_NL). They were not opened for this page.
 
 ## Related formats
 

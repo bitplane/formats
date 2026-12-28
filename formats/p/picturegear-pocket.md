@@ -96,6 +96,6 @@ None recorded yet.
 
 - Date: <https://en.wikipedia.org/wiki/CLI%C3%89>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PictureGear_Pocket), CC0
-- <https://github.com/Hawkynt/PNGCrushCS/tree/main/Hawkynt.FileFormats.Images/Formats/PictureGearPocket>
+- <https://github.com/Hawkynt/PNGCrushCS/tree/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/PictureGearPocket>
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 343
 - <https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/PictureGearPocket/SPEC.md>

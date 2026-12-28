@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["whyPic"]
-opened_by: "unproven decoder only"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "reverse engineering"]
 ---
@@ -63,7 +63,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+WhyPic for Windows and DOS. The author's page, kept by the [Wayback Machine](https://web.archive.org/web/20051120055113/http://www-lab25.kuee.kyoto-u.ac.jp/member/yamaji/freesoft.html), describes it. No copy of the program was found.
 
 ## Related formats
 
@@ -81,7 +81,7 @@ Not written yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/WhyPic>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/WhyPic), CC0
-- <https://github.com/Hawkynt/PNGCrushCS/tree/main/Hawkynt.FileFormats.Images/Formats/WhyPic>
+- <https://github.com/Hawkynt/PNGCrushCS/tree/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/WhyPic>
 - [dexvert: `src/format/image/whyPic.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/whyPic.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 471
 - [WhyPic website (archived)](https://web.archive.org/web/20051120055113/http://www-lab25.kuee.kyoto-u.ac.jp/member/yamaji/freesoft.html), in Japanese; the original is gone

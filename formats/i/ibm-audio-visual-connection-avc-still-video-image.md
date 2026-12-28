@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
@@ -65,6 +65,9 @@ None recorded yet.
 ## Original software
 
 - [IBM Storyboard Live! 2.0](https://winworldpc.com/product/ibm-storyboard/live-20), DOS, WinWorld; its Picture Maker is listed by the ArchiveTeam wiki
+- [IBM Storyboard Live! 1.0](https://archive.org/details/ibm-storyboard-live-1.0-3.5) (1990), DOS
+
+None of them was opened for this page.
 
 ## Related formats
 

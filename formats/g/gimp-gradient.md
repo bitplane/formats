@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["samples", "date"]
+needs: ["date"]
 ---
 
 # GIMP gradient
@@ -48,7 +48,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Gradients that come with GIMP](https://github.com/GNOME/gimp/tree/b2325c1df8409e59c088482c5b2381e044aa0a29/data/gradients): 78 `.ggr` files, such as `Abstract_1.ggr`
 
 ## Original software
 

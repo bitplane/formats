@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None found.
+Version 1.0 was not found. [Zinc Application Framework 5, beta 3](https://archive.org/details/zaf_5b3) (1997) is a much later version of the library. It was not opened for this page.
 
 ## Related formats
 
@@ -68,6 +68,6 @@ None recorded yet.
 ## Sources
 
 - Date: <https://netpbm.sourceforge.net/doc/pbmtozinc.html>
-- <https://github.com/Hawkynt/PNGCrushCS/tree/main/Hawkynt.FileFormats.Images/Formats/Zinc>
+- <https://github.com/Hawkynt/PNGCrushCS/tree/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Zinc>
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - [netpbm: `pbmtozinc.c`](https://sourceforge.net/p/netpbm/code/HEAD/tree/trunk/converter/pbm/pbmtozinc.c)

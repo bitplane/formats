@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["versions", "documentation", "specification", "reverse engineering"]
+needs: ["documentation", "specification", "reverse engineering"]
 ---
 
 # Kai's Power Goo
@@ -47,10 +47,16 @@ None found.
 ## Samples
 
 - [ALIEN.GOO](https://archive.org/download/POWERGOO/POWERGOO.iso/GOOVIES%2FALIEN.GOO), on the program's CD-ROM
+- 34 `.goo` files in `GOOVIES`, dated April to June 1996, on each of these discs: [MetaTools, 1996](https://archive.org/details/Kais_Power_Goo_MetaTools_Z-KPG-C10-R-002), [the French SE, 1997](https://archive.org/details/kais-power-goo-se-fr) and [the Spanish edition by Edusoft](https://archive.org/details/kais-power-goo-edusoft)
 
 ## Original software
 
 - [Kai's Power Goo](https://archive.org/details/POWERGOO) (1996), Windows and Macintosh, archive.org
+- [Version 1.0](https://archive.org/details/kais-power-goo-1.0) (1996), and [version 1.0 in Spanish](https://archive.org/details/KaisPowerGoo) for makers of computers (OEM)
+- [Kai's Power Goo SE](https://archive.org/details/snappy-v3.0-kais-power-goo-se-1997-play-inc.-cd) (1997), on the disc of the Snappy 3.0 frame grabber
+- [Demo](https://archive.org/details/GooDemo_zip) (1996), a film that shows the program
+
+None of them was opened for this page.
 
 ## Related formats
 

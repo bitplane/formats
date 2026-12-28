@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "samples"]
 ---
@@ -53,7 +53,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- Opera 9: [installer](https://archive.org/details/opera-setup-9), [beta version](https://archive.org/details/opera-9-beta-eng-setup) and [a copy for the Macintosh](https://archive.org/details/Opera-9)
+
+None of them was opened for this page.
 
 ## Related formats
 

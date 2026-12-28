@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+[Collage 2.90](https://archive.org/details/pixel-power-ver-2-90) by Pixel Power, six disks for the European television standard with 625 lines. The list of contents shows no file with one of the four extensions. The disks were not opened for this page.
 
 ## Related formats
 

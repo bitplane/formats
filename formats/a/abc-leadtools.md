@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
@@ -54,7 +54,7 @@ None recorded yet.
 ## Original software
 
 - LEADTOOLS SDK; Windows; sold; the format owner's own
-- LEADTOOLS demos of 1993 and 1994 on archive.org; whether they include ABC was not checked
+- LEADTOOLS demos of [1993](https://archive.org/details/JPEG35_ZIP) and [1994](https://archive.org/details/LEADTOOL_ZIP); whether they include ABC was not checked
 
 ## Related formats
 

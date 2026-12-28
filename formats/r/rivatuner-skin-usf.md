@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "developer", "reverse engineering"]
 ---
@@ -57,6 +57,7 @@ This comes from the maker's manual. No files have been opened to test it.
 - [MSI Afterburner 1.2 to 2.0](https://archive.org/details/msiafterburner-1.2-2.0) at the Internet Archive
 - [EVGA Precision X OC 6.2.7](https://archive.org/details/evga-precision-x-oc-setup-v-6.2.7) at the Internet Archive
 - [RivaTuner Statistics Server](https://www.guru3d.com/download/rtss-rivatuner-statistics-server-download/) at Guru3D
+- MSI's discs for its graphics cards: [2010](https://archive.org/details/g-71-vnl-1062) and [2011](https://archive.org/details/MSIAfterburnerRadeonDriverAndUtilityDVDG71-VA31025)
 
 None of them was opened for this page.
 

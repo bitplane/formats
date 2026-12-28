@@ -45,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Gemini-10X/15X User's Manual, Star](https://www.minuszerodegrees.net/manuals/Star%20Micronics/dot_matrix/Star%20Micronics%20-%20Gemini-10X%20and%20Gemini-15X%20-%20Users%20Manual.pdf): pages 90 to 92 explain the graphics commands; the reference part lists the line feeds
 - [Netpbm: `pbmto10x.c`](https://github.com/jwilk-mirrors/netpbm/blob/d19b6511bec0b9f714f0397350cfecb8df115135/converter/pbm/pbmto10x.c), Ken Yap, 1990 and 1994, in an unofficial mirror of Netpbm
 - [Netpbm: manual of `pbmto10x`](https://netpbm.sourceforge.net/doc/pbmto10x.html)
+- [Gemini-10X/15X User's Manual](https://archive.org/details/manualzilla-id-5976185), another scan on archive.org
 
 ## Samples
 
@@ -52,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+[Printer driver for Windows 3.1](https://archive.org/details/SG10_ZIP) (1992). It was not opened for this page.
 
 ## Related formats
 

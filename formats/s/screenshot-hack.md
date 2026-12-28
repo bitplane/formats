@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "samples", "reverse engineering"]
 ---
@@ -60,7 +60,7 @@ None recorded yet.
 ## Original software
 
 - ScreenShot Hack (2002); Palm OS; shareware
-- 2002 copy on archive.org
+- [Copy of 2002](https://archive.org/details/tucows_34130_ScreenShot_Hack) at the Internet Archive
 - The program itself converts its captures to BMP, GIF or JPEG on a memory card
 
 ## Related formats

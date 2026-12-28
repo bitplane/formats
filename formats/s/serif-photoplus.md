@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["specification", "reverse engineering"]
 ---
@@ -66,7 +66,7 @@ No description of the layout was found.
 
 ## Samples
 
-In [a file format researcher's repository](https://github.com/thorsted/pronom-research-week/tree/master/Serif/Samples/PhotoPlus):
+In [a file format researcher's repository](https://github.com/thorsted/pronom-research-week/tree/fe8c1b4d785744833ed45f98ef28ffd7c3d66957/Serif/Samples/PhotoPlus):
 
 - `PhotoPlusv6-Circles.Spp` and `PhotoPlusX2-Sample.Spp`, of the older kind
 - `PhotoPlusX4-Circles.Spp` and `PhotoPlusX4-Sample.Spp`, of the later kind
@@ -108,4 +108,4 @@ None recorded yet.
 - <https://en.wikipedia.org/wiki/Serif_PhotoPlus>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html)
 - [Konvertor's list](https://www.logipole.com/formats-g-en.htm)
-- [Sample files of PhotoPlus](https://github.com/thorsted/pronom-research-week/tree/master/Serif/Samples/PhotoPlus): list of the files
+- [Sample files of PhotoPlus](https://github.com/thorsted/pronom-research-week/tree/fe8c1b4d785744833ed45f98ef28ffd7c3d66957/Serif/Samples/PhotoPlus): list of the files

@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["reverse engineering", "samples"]
 ---
@@ -61,6 +61,9 @@ None recorded yet.
 - [Kai's Photo Soap](https://archive.org/details/PhotoSoap) (1997) at the Internet Archive
 - [Kai's Photo Soap 2](https://archive.org/details/Soap2_201906) (1999) at the Internet Archive
 - [Kai's Photo Soap 2 SE](https://archive.org/details/KaisPhotoSoap2SEVersionPN90.00002.0011999) (1999) at the Internet Archive
+
+- [Kai's Photo Soap SE](https://archive.org/details/Z-SOP-C10-R-006) (1997) for the Macintosh
+- [A disc for Power Macintosh and for Windows 95 and NT 4](https://archive.org/details/KAISPHOTOSOAP), disc number Z-SOP-C10-R-001
 
 The programs were not run for this page.
 

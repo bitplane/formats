@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["text/gimpPalette"]
 opened_by: "original software"
 status: researched
-needs: ["samples", "date"]
+needs: ["date"]
 ---
 
 # GIMP palette
@@ -52,7 +52,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Palettes that come with GIMP](https://github.com/GNOME/gimp/tree/b2325c1df8409e59c088482c5b2381e044aa0a29/data/palettes): 40 `.gpl` files, such as `Bears.gpl`
 
 ## Original software
 

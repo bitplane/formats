@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "samples", "reverse engineering"]
 ---
@@ -54,8 +54,13 @@ None recorded yet.
 
 ## Original software
 
-- [PictureMan Album 2.0](https://archive.org/details/pmalb20s_zip) (1999) for Windows, a trial version. The package was not unpacked for this page.
+- [PictureMan Album 2.0](https://archive.org/details/pmalb20s_zip) (1999) for Windows, a trial version
 - [Picture Man 1.55](http://cd.textfiles.com/graphics16000/MSDOS/EDITORS/PMAN/) (1992) for Windows. Only the texts were opened
+- Picture Man [1.51](https://archive.org/details/PMAN151_ZIP) and [1.55](https://archive.org/details/PMAN155_ZIP) (1993), for Windows 3
+- [Picture Man 3.0](https://archive.org/details/picturemanv-30) for Windows
+- [Picture Man Painter 2.0](https://archive.org/details/pm-painter-2.0) by STOIK Imaging, on the disc of a Russian magazine of October 2002
+
+The packages on archive.org were not opened for this page.
 
 ## Related formats
 

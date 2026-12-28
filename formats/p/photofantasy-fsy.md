@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["fsy"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: []
 first_released: "~1998"
 date_basis: "unsourced estimate"
@@ -53,7 +53,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- PhotoFantasy 1.0 by ArcSoft, on discs of [1997](https://archive.org/details/arc-soft-photo-fantasy-win-1997) (Windows 3.1x, 95 or NT) and [1998](https://archive.org/details/arcsoft_980515)
+- CompuPic by Photodex: [1.52](https://archive.org/details/cpic_20250707) for Windows 3.1, [5.0](https://archive.org/details/cpic5_zip) and [Pro 5.0](https://archive.org/details/cpicpro5_zip) (2000), and [a download of 2003](https://archive.org/details/tucows_9117_CompuPic)
+
+None of them was opened for this page. The lists of contents show no `.fsy` file, so they don't settle which program writes it.
 
 ## Related formats
 

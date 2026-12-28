@@ -55,11 +55,11 @@ Not all of these have been checked against the table above.
 
 - [Genuine Fractals](https://en.wikipedia.org/wiki/Genuine_Fractals) Photoshop plug-in
 - Microsoft Encarta Encyclopedia licensed FIF for image compression.
-- [vibe2png:fractalImageFormat](https://github.com/Sembiance/dexvert/tree/master/bin/vibe2png/fractalImageFormat)
+- [vibe2png:fractalImageFormat](https://github.com/Sembiance/dexvert/tree/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2png/fractalImageFormat)
 
 ## Documentation
 
-- [vibe2png:fractalImageFormat/fractalImageFormat.txt](https://github.com/Sembiance/dexvert/blob/master/bin/vibe2png/fractalImageFormat/fractalImageFormat.txt)
+- [vibe2png:fractalImageFormat/fractalImageFormat.txt](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2png/fractalImageFormat/fractalImageFormat.txt)
 
 ### More links
 
@@ -97,7 +97,7 @@ None recorded yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/Fractal_Image_Format>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Fractal_Image_Format), CC0
-- <https://github.com/Hawkynt/PNGCrushCS/tree/main/Hawkynt.FileFormats.Images/Formats/Fif>
+- <https://github.com/Hawkynt/PNGCrushCS/tree/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Fif>
 - [dexvert: `bin/vibe2png/fractalImageFormat/fractalImageFormat.txt`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2png/fractalImageFormat/fractalImageFormat.txt)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 145
 - [dexvert: `src/format/image/fractalImageFormat.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/fractalImageFormat.js)

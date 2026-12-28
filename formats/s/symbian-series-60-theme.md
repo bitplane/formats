@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "documentation only"
+opened_by: "original software"
 status: researched
-needs: ["date", "samples", "software that opens it"]
+needs: ["date", "samples"]
 ---
 
 # Symbian Series 60 theme (SKN)
@@ -56,6 +56,10 @@ The source of the system has themes as text and as compiled files, in `skins/Akn
 
 - AknSkinDescCompiler, Nokia's compiler. Its source is in the repository above.
 - [Carbide.ui](https://github.com/SymbianSource/oss.FCL.sftools.dev.ui/tree/969ab3746bd3d8356ef26d62e850479c041712b2), Nokia's theme editor for the PC, which runs that compiler.
+- [Carbide.ui Theme Edition 3.4](https://archive.org/details/carbide.ui-theme-34) (2008), the installer for Windows
+- Nokia's development kits for [S60 3rd Edition](https://archive.org/details/S603rdSDKV1.0) (2006) and [Symbian^3](https://archive.org/details/symbian-3-9.5-sdk-v-1.0-en)
+
+None of them was opened for this page.
 
 ## Related formats
 

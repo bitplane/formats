@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["samples", "specification", "reverse engineering"]
+needs: ["samples"]
 ---
 
 # Raster Master RAW
@@ -38,7 +38,7 @@ No open program that reads it was found, besides Raster Master itself, whose [so
 
 ## Documentation
 
-- [rmast50.zip](https://www.sac.sk/download/graph/rmast50.zip): the file `rm.doc` inside has a section "THE 'RAW' FORMAT", according to the ArchiveTeam wiki
+- [rmast50.zip](https://www.sac.sk/download/graph/rmast50.zip): the file `rm.doc` inside has a section "THE 'RAW' FORMAT". It is the manual of version 5.0 (1996)
 
 ## Samples
 
@@ -50,7 +50,7 @@ None recorded yet.
 - [3.6](http://cd.textfiles.com/svgold/CDR15/RMASTR36.ZIP), [3.7A](http://cd.textfiles.com/ems/emspro1/PASUTIL/RMAST37A.ZIP), [4.0](http://cd.textfiles.com/ems/emspro20/disk1/PASUTIL/RMAST40.ZIP) and [5.0](https://www.sac.sk/download/graph/rmast50.zip) for DOS
 - [Raster Master for Windows](https://github.com/RetroNick2020/raster-master), with source
 
-The wiki says that `RM.DOC` tells how to change to this format.
+A right click on "Open" or "Save" changes the format.
 
 ## Related formats
 
@@ -59,7 +59,19 @@ The wiki says that `RM.DOC` tells how to change to this format.
 
 ## Technical specification
 
-Not written. The description is inside a package that was not opened.
+From the manual of version 5.0. It counts the bytes from 1.
+
+| Bytes | Meaning |
+| --- | --- |
+| 1, 2 | width |
+| 3, 4 | height |
+| 5, 6 | number of colours; 0 means that there is no palette |
+| from 7 | the palette, if there is one: red, green and blue of each colour, 0 to 63 |
+| after it | the picture, row by row from the top left. Every dot takes one byte, no matter how many colours there are |
+
+The manual doesn't say which of the two bytes of a number comes first.
+
+Version 5.0 also uses this form to talk to other programs. It writes a file `RM$$.RAW` and starts a converter that is named in the text file `RM.FIL`, and it reads pictures back in the same way.
 
 ## Open questions and notes
 
@@ -70,3 +82,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/Raster_Master_RAW>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Raster_Master_RAW), CC0
 - <https://archive.org/details/RM09_ZIP>
+- `rm.doc` in [rmast50.zip](https://www.sac.sk/download/graph/rmast50.zip)

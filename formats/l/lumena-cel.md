@@ -7,15 +7,15 @@ extensions: ["cel"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Time Arts"]
-first_released: "~1986"
-date_basis: "unsourced estimate"
+first_released: "<=1984"
+date_basis: "sourced limit: the manual for the Mindset computer"
 registry_ids:
   just_solve: "Lumena CEL"
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "versions", "samples"]
 ---
@@ -44,6 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [LUMENA.TXT](https://web.archive.org/web/20181114055656/http://www.fileformat.info/format/lumena/spec/23431e80921549a09268cd1132db4e41/view.htm) (archived copy): Time Arts' own notes; see "File Format For Lumena .CEL File"
+- [Lumena User's Manual for the Mindset](https://archive.org/details/bitsavers_mindset100nual1984_7288516), Time Arts, 1984. Page 4-21 says that cells are saved with the extension `.CEL`, which the program adds itself. It doesn't describe the bytes, so they may differ from those of the later program for the PC
 
 ## Samples
 
@@ -51,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Lumena 1.x](https://winworldpc.com/product/lumena/1x) at WinWorld: version 1.06 for the Tandy 2000, from 1985. It was not opened for this page
 
 ## Related formats
 
@@ -73,7 +74,7 @@ Several cells can follow one another in the same file. Nothing in the header say
 
 ## Sources
 
-- Date: no source
+- Date: [Lumena User's Manual for the Mindset](https://archive.org/details/bitsavers_mindset100nual1984_7288516), 1984
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Lumena_CEL), CC0
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 251
 - [LUMENA.TXT, archived copy](https://web.archive.org/web/20181114055656/http://www.fileformat.info/format/lumena/spec/23431e80921549a09268cd1132db4e41/view.htm)

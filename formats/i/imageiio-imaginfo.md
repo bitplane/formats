@@ -7,8 +7,8 @@ extensions: ["pe3", "pe4"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Ulead Systems"]
-first_released: "~1996"
-date_basis: "estimate, with a sourced limit of <=1996"
+first_released: "<=1995"
+date_basis: "sourced limit: the dates of the files on the disc of PhotoImpact SE 3.02"
 registry_ids:
   just_solve: "Imageiio/imaginfo (Ulead)"
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["uleadPattern", "uleadTexture"]
 opened_by: "unproven decoder only"
 status: researched
-needs: ["date", "specification", "samples"]
+needs: ["date", "specification"]
 ---
 
 # Imageiio/imaginfo (Ulead)
@@ -67,10 +67,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [dexvert samples: uleadPattern](https://sembiance.com/fileFormatSamples/image/uleadPattern/)
 - [dexvert samples: uleadTexture](https://sembiance.com/fileFormatSamples/image/uleadTexture/)
 - [dexvert samples: uleadImageiioThumbnailInfo](https://sembiance.com/fileFormatSamples/other/uleadImageiioThumbnailInfo/)
+- [PhotoImpact SE 3.02](https://archive.org/details/ulead-photo-impact-se-v-3.02): 26 `.pe3` files, always two together, for example in `SAMPLES/SAMPLES`, `SAMPLES/IMAGES` and `SAMPLES/TEXTURES`
+- [Photo Express SE 3.0](https://archive.org/details/UleadPhotoExpressSEVersion3.02000): one `imaginfo.pe4` in `pe3/WEBALBUM/Reunion/Image`
 
 ## Original software
 
-- Ulead iPhoto Plus, PhotoImpact and Photo Explorer, Windows (not looked for)
+- [PhotoImpact 3.0](https://archive.org/details/PI3CANON) (1996) and [PhotoImpact SE 3.02](https://archive.org/details/ulead-photo-impact-se-v-3.02) (1997), Windows
+- [iPhoto Plus 4](https://archive.org/details/Ulead_Systems_iPhotoPlus_4_ULEAD_1996) (1996), Windows
+
+They were not opened for this page.
 
 ## Related formats
 
@@ -86,7 +91,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/Imageiio/imaginfo_(Ulead)>
+- Date: the `.pe3` files in `SAMPLES/SAMPLES` on the disc of [PhotoImpact SE 3.02](https://archive.org/details/ulead-photo-impact-se-v-3.02) are dated 21 December 1995
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Imageiio/imaginfo_(Ulead)), CC0
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/UleadAlbumTemplate`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/UleadAlbumTemplate)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 449

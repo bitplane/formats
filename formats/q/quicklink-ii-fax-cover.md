@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["quickLinkFaxCover"]
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["date", "versions", "documentation", "specification", "samples", "reverse engineering"]
 ---
@@ -47,6 +47,11 @@ None recorded yet.
 ## Original software
 
 - [QuickLink II Fax](https://archive.org/details/smith-micro-software-quicklink-ii-fax), on archive.org: Windows, 1993, the full program. It can turn a cover page into a fax in the [`.qfx` format](../q/quicklink-ii.md), which other programs can read.
+- [A set of 1993](https://archive.org/details/quicklinkiifaxpc3.5) for Windows and DOS, with scans of the disk and the manual
+- [Version 2.1.4.3](https://archive.org/details/smith-micro-quicklink-ii-fax-2.1.4.3-1994-04-english-3.5-1.44-mb) (April 1994)
+- Installers of 1995: [for Windows](https://archive.org/details/QuickLink_II_Fax_Windows_installer_v1.1) and [for Windows and DOS](https://archive.org/details/QuickLinkIIFaxWindowsDOSClass1Class21995)
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -7,15 +7,15 @@ extensions: ["pix", "bpx"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Time Arts"]
-first_released: "~1986"
-date_basis: "unsourced estimate"
+first_released: "<=1984"
+date_basis: "sourced limit: the manual for the Mindset computer"
 registry_ids:
   just_solve: "Lumena PIX/BPX"
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["date", "samples"]
 ---
@@ -43,6 +43,7 @@ No reader that names this format was found. Since `.pix` files from version 3.4 
 
 - [LUMENA.TXT](https://web.archive.org/web/20181114055656/http://www.fileformat.info/format/lumena/spec/23431e80921549a09268cd1132db4e41/view.htm) (archived copy): Time Arts' own notes
 - [Lumena Paint](https://www.fileformat.info/format/lumena/egff.htm) in the Encyclopedia of Graphics File Formats
+- [Lumena User's Manual for the Mindset](https://archive.org/details/bitsavers_mindset100nual1984_7288516), Time Arts, 1984. Page 4-21 says that pictures are saved with the extension `.PIX` and colour maps with `.MAP`, which the program adds itself. It doesn't describe the bytes, so they may differ from those of the later program for the PC
 
 ## Samples
 
@@ -83,7 +84,7 @@ The masks and the background colour take two bytes each in 16-bit files and four
 
 ## Sources
 
-- Date: no source
+- Date: [Lumena User's Manual for the Mindset](https://archive.org/details/bitsavers_mindset100nual1984_7288516), 1984
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Lumena_PIX/BPX), CC0
 - [LUMENA.TXT, archived copy](https://web.archive.org/web/20181114055656/http://www.fileformat.info/format/lumena/spec/23431e80921549a09268cd1132db4e41/view.htm)
 - <https://www.fileformat.info/format/lumena/egff.htm>

@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["samples", "specification"]
 ---
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+[Viscosity 1.5](https://archive.org/details/Vis15) (2000) by Sonic Foundry, for Windows. It was not opened for this page.
 
 ## Related formats
 

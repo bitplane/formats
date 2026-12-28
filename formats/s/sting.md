@@ -15,7 +15,7 @@ registry_ids:
   wikidata: ["Q111395863"]
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["specification", "samples", "reverse engineering"]
 ---
@@ -58,9 +58,7 @@ None recorded yet.
 
 ## Original software
 
-- Genuine Fractals 2.0; classic Mac (PowerPC); full program
-- Genuine Fractals 2.0 AltaMira Group Macintosh PowerPC on archive.org
-- It is a Photoshop plug-in, so Photoshop is needed too
+- [Genuine Fractals 2.0](https://archive.org/details/Genuine_Fractals_2.0_AltaMira_Group_Macintosh_PowerPC) by the Altamira Group, for the Macintosh. It is a plug-in, so Photoshop is needed too. It was not opened for this page
 
 ## Related formats
 

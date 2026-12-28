@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["date", "samples"]
 ---
@@ -39,7 +39,7 @@ There is no signature. A program can try the header of each version and see whet
 
 ## What opens it
 
-No open reader was found.
+The games play the files. No open reader was found.
 
 ## Documentation
 
@@ -51,7 +51,10 @@ None found yet.
 
 ## Original software
 
-None found yet.
+- [Dune II 1.07](https://archive.org/details/dune-ii-1.07) (1992) for DOS
+- [Demo of Dune II](https://archive.org/details/DuneIiTheBuildingOfADynastyDemo) (1992) for DOS
+
+None of them was opened for this page. Their lists of contents show `.PAK` archives but no single `.wsa` file.
 
 ## Related formats
 

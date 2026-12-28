@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "versions", "specification"]
 ---
@@ -55,11 +55,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [windowblinds-modern](https://github.com/YellowAfterlife/windowblinds-modern), a skin with two styles that needs WindowBlinds. Not opened, except for its description.
 - [Skins for WindowBlinds](https://archive.org/details/customization-museum-wincustomize-windowblinds), saved from WinCustomize by the Customization Museum. The item has a list of the skins, and they can be fetched one by one
+- [Skins for WindowBlinds, second list](https://archive.org/details/customization-museum-wincustomize-windowblinds_textures), from the same collection: 76 `.wba` files in three ZIP files. They were not opened
 
 ## Original software
 
 - [WindowBlinds 0.97](https://archive.org/details/wblnd97a_zip) (1999) for Windows. The package was not unpacked for this page.
 - [WindowBlinds 4](https://archive.org/details/tucows_280082_WindowBlinds) (2004), the free version for Windows 2000 and XP. The package was not unpacked for this page.
+- [WindowBlinds 1.3](https://archive.org/details/wblind13) and [WindowBlinds 3.4.1](https://archive.org/details/windowblinds-341) (2001) for Windows. They were not opened
+- Themes made to order: [Nintendo of Europe](https://archive.org/details/nintendo-desktop-themes-WindowBlinds) (2002, for WindowBlinds 4.5) and [Xbox](https://archive.org/details/officialxboxthemeandwmpskin) (2002, works without a paid copy). They were not opened
 
 ## Related formats
 
