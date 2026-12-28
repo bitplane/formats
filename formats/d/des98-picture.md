@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # DES98 picture
@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [H+](https://archive.org/details/h-plus-pc98), Desire, 23 July 1994, for the PC-98. Whether it holds pictures of this kind was not checked
 
 ## Related formats
 

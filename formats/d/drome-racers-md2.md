@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Drome Racers model (MD2)
@@ -51,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Drome Racers](https://archive.org/details/Igotitfromadiscnos), 2002, the disc, for Windows
+- [Drome Racers, Dutch edition](https://archive.org/details/drome-racers_202107), for Windows
+- [Drome Racers and LEGO Creator](https://archive.org/details/lego-creator-kk_202601), a double pack of 2005, for Windows
 
 ## Related formats
 

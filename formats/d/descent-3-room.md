@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Descent 3 room
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Descent 3 level editor](https://archive.org/details/d3edit_v11), for Windows: `d3edit11.exe` of 30 July 2000, with source
+- [Descent 3](https://archive.org/details/descent-3-disc-1), Interplay, June 1999, two discs, for Windows
+- [Descent 3 at Steam](https://store.steampowered.com/app/273590/Descent_3/), for sale
 
 ## Related formats
 

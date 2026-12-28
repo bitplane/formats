@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # Dino and Aliens model (MSH)
@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Dino and Aliens, demo](https://archive.org/details/dino_demo), Nevosoft, 2004, for Windows
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["deluxePaintAnimation"]
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # DeluxePaint Animation ANM
@@ -52,10 +52,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - <http://samples.mplayerhq.hu/game-formats/anm/>
 - [dexvert samples: deluxePaintAnimation](https://sembiance.com/fileFormatSamples/video/deluxePaintAnimation/)
+- [DPANIM10.zip](https://archive.org/details/dpanim-10): `ANM/BALLMONS.ANM`, `CINEOV2.ANM`, `HORSE.ANM`, `INTRO1.ANM` and others; some seem to be made by users (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Deluxe Paint Animation 1.0](https://archive.org/details/dpanim-10), for DOS
 
 ## Related formats
 

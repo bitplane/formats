@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Dogenzaka Lab A picture
@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Pub Encounter at Steam](https://store.steampowered.com/app/447190/Pub_Encounter/), Dogenzaka Lab, 2016, for Windows, for sale. Whether its files are of this kind was not checked
 
 ## Related formats
 

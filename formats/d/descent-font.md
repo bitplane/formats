@@ -7,8 +7,8 @@ extensions: ["fnt"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Parallax Software"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1995"
+date_basis: "sourced limit: the game came out in March 1995, [Wikipedia](https://en.wikipedia.org/wiki/Descent_%28video_game%29)"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Descent font (FNT)
@@ -52,7 +52,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Descent](https://archive.org/details/descent_202209), for DOS, with `DESCENT.HOG`, the archive of the game
+- [Descent: Anniversary Edition](https://archive.org/details/descentanniversaryeditionusa), March 1996, for DOS
+- [Descent: Destination Saturn 1.0](https://archive.org/details/DESTSAT), 1995, for DOS, sold with 3D glasses
+- [Descent for the Mac](https://archive.org/details/Descent_Parallax_MacPLay_CD-MCR-118-0_1995), MacPlay, 1995, for Classic Mac OS
+- [Descent at Steam](https://store.steampowered.com/app/273570/Descent/), for sale
 
 ## Related formats
 
@@ -97,6 +101,6 @@ A character that is not in the font takes the space of half the width in the hea
 
 ## Sources
 
-- Date: no source
+- Date: the game came out in March 1995, [Wikipedia](https://en.wikipedia.org/wiki/Descent_%28video_game%29)
 - DXX-Rebirth, [`font.cpp`](https://github.com/dxx-rebirth/dxx-rebirth/blob/5bdea2b5a41e71a9e5315ed559f1b2021e1c0a98/common/2d/font.cpp), with the copyright line of Parallax
 - LibDescent, [`Font.cs`](https://github.com/InsanityBringer/LibDescent/blob/dedb461a467bb136beb8b698ba75b73b2cb7b273/Data/Font.cs) (field at 18, values of the flags)

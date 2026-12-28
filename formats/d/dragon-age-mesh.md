@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Dragon Age mesh (MSH, MMH)
@@ -56,7 +56,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Dragon Age: Origins, Ultimate Edition at Steam](https://store.steampowered.com/app/47810/Dragon_Age_Origins_Ultimate_Edition/), for Windows, for sale
+- [Dragon Age II, Ultimate Edition at Steam](https://store.steampowered.com/app/1238040/Dragon_Age_II_Ultimate_Edition/), for Windows, for sale
 
 ## Related formats
 

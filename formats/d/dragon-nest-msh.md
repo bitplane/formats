@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # MSH mesh (Dragon Nest)
@@ -50,7 +50,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Dragon Nest client 1362](https://archive.org/details/dragon-nest-v1362_202302), the edition by Nexon, February 2023, for Windows
+- [Dragon Nest client 227](https://archive.org/details/data2_20260307), March 2017, for Windows
 
 ## Related formats
 

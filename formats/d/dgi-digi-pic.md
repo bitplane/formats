@@ -65,7 +65,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for "Digi-Pic" and its authors, and one web search was made. The [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DGI_%28Digi-Pic%29) names no download of the program.
 
 ## Related formats
 

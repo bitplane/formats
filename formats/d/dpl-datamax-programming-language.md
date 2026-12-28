@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # DPL (Datamax Programming Language)
@@ -53,7 +53,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Datamax-O'Neil Accessories CD 9.6](https://archive.org/details/1237-23022018), 2013: the maker's label program Netira, a tool to set up the printers, and the manuals of the language
+- [QualSoft Datamax DPL driver](https://archive.org/details/dmx95_zip), 2000, a printer driver for Windows 95
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # DirectX X file
@@ -59,11 +59,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Dx7.iso](https://archive.org/details/cdrom-directx-7-sdk): in `DXF/samples/multimedia/d3dim/media` `car.x`, `dolphin.x`, `teapot.x` and `tiger.x`; in `DXF/samples/multimedia/d3drm/media` `bigship1.x`, `camera.x`, `cherry.x`, `cube.x` and `dropship.x`; all of 1999 (not opened)
 
 ## Original software
 
-None recorded yet.
+- [DirectX 7 SDK](https://archive.org/details/cdrom-directx-7-sdk), Microsoft, 1999, for Windows
+- [DirectX 5 SDK](https://archive.org/details/idx5sdk), August 1997
+- [DirectX 5.2a SDK](https://archive.org/details/ms-dx52a-sdk), 1998
+- [DirectX 6.1 SDK](https://archive.org/details/dx61sdkimage), January 1999
+- [DirectX 8 SDK](https://archive.org/details/direct-x-8), 2000
+- [DirectX 9 SDK](https://archive.org/details/dx9sdk_202501), for Windows 98, 2000 and XP
+- [DirectX SDK of April 2007](https://archive.org/details/dxsdk_apr2007), for Windows
 
 ## Related formats
 

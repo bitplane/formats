@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Diablo dungeon tiles (MIN and TIL)
@@ -54,7 +54,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Diablo](https://archive.org/details/Diablo_Windows_95_CD-ROM_Blizzard_Entertainment_1996), the CD-ROM of December 1996, for Windows
+- [Diablo, pre-release demo](https://archive.org/details/diablo-pre-release-demo), August 1996, for Windows
+- [Diablo, demo](https://archive.org/details/Diablo_1020), 1996, for Windows
+- [Diablo](https://archive.org/details/Blizzard_Diablo_Win95NT_Mac_2000_Eng), an edition of 2000, for Windows and Classic Mac OS
+
+The files of the game stand inside its archive `DIABDAT.MPQ`.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # DiceSystem RBP picture
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Setsunai](https://archive.org/details/v16679_JP_PKG_v115a), Marimo, June 2000, for Windows: the disc image, with the maker's update 1.15a beside it. Whether it holds pictures of this kind was not checked
 
 ## Related formats
 

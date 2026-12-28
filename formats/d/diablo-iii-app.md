@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Diablo III appearance (APP)
@@ -52,7 +52,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Diablo III](https://archive.org/details/diablo-iii-germany), the German edition of May 2012
+- [Diablo III](https://archive.org/details/Nova_Diablo3USA), the American disc
+- [Diablo III client 1.0.8.16603](https://archive.org/details/diablo-iii-1-0-8-16603), May 2013
 
 ## Related formats
 

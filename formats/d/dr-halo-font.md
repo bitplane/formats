@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "specification"]
 ---
 
 # Dr. Halo font
@@ -47,11 +47,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [DRHALO.zip](https://archive.org/details/emerson-mouse-driver-and-utilities-with-dr.-halo-iii): `CENTITAL.FON`, `CENTMED.FON` and `CURSBOLD.FON` of 1985, `F8X8A.FON` of July 1984, `F9X14.FON`, `F12X12.FON`, `F6X9.FON` (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Dr. Halo III](https://archive.org/details/emerson-mouse-driver-and-utilities-with-dr.-halo-iii), 1990, with an Emerson mouse, for DOS
+- [Dr. Halo III 3.0](https://archive.org/details/Dr.HaloIII3.0KyeOEM), 1988, the edition for Kye
+- [Dr. Halo II 2.03](https://archive.org/details/DrHALOIIV2031985), 1985, two disks
+- [Dr. Halo User's Guide 1.23](https://archive.org/details/DrHALOUsersGuideVersion1231984), 1984, the manual
 
 ## Related formats
 

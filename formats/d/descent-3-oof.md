@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Descent 3 polygon model (OOF)
@@ -59,7 +59,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Descent 3](https://archive.org/details/descent-3-disc-1), Interplay, June 1999, two discs, for Windows
+- [Descent 3, demo](https://archive.org/details/D3DEMO_ISO), January 1999, for Windows
+- [Descent 3: Sol Ascent](https://archive.org/details/descent-3-sol-ascent-oem-cd-rom), an edition for makers of hardware, March 1999, for Windows
+- [Descent 3 at Steam](https://store.steampowered.com/app/273590/Descent_3/), for sale
 
 ## Related formats
 

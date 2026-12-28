@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # DreamGrafix picture (Apple IIGS)
@@ -59,7 +59,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [DreamGrafix 1.06](https://archive.org/details/wozaday_DreamGrafix_IIgs), DreamWorld Software, 1992, for the Apple IIGS
+- [DreamGrafix manual](https://archive.org/details/DreamGrafix-Manual), the manual
 
 ## Related formats
 

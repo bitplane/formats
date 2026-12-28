@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # Binary render model (Doom 3 BFG Edition)
@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Doom 3 at Steam](https://store.steampowered.com/app/208200/DOOM_3/), id Software, October 2012, for Windows, for sale. This is the BFG Edition under its present name
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Discworld Noir models
@@ -46,11 +46,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Discworld Noir](https://archive.org/details/disc-noir): `DiscNoir/cd1/lewton.gbl`, `lewton.rbh`, `lewton.vmc`, `lewton_dagofish.rbh` (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Discworld Noir, German edition](https://archive.org/details/disc-noir), 1999, for Windows
+- [Discworld Noir, English edition](https://archive.org/details/discworld-noir-usa), 1999, three discs, for Windows
+- [Discworld Noir, edition of 2003](https://archive.org/details/discworld-noir-europe-en-es-it-disc-1-rerelease-20030203), the first disc, in English, Spanish and Italian
 
 ## Related formats
 

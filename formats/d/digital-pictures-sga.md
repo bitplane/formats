@@ -7,8 +7,8 @@ extensions: ["sga"]
 mime_types: []
 platforms: ["Sega CD", "Sega 32X"]
 developers: ["Digital Pictures"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1992"
+date_basis: "sourced limit: Night Trap for the Sega CD came out in 1992, [Wikipedia](https://en.wikipedia.org/wiki/Night_Trap)"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Digital Pictures film (SGA)
@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Night Trap](https://archive.org/details/nighttrap_segacd), for the Sega CD, with the version for the 32X
 
 ## Related formats
 
@@ -135,7 +135,7 @@ Read 16 flags (2 bytes), highest first:
 ## Sources
 
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)
-- Date: no source
+- Date: Night Trap for the Sega CD came out in 1992, [Wikipedia](https://en.wikipedia.org/wiki/Night_Trap)
 - [`sga.c` of libavformat](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/sga.c)
 - [`sga.c` of libavcodec](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/sga.c)
 - [notes on SGA](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Video/Formats/Sga/SPEC.md)

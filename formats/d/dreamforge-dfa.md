@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # DreamForge film (DFA)
@@ -47,11 +47,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Chronomaster, demo](https://archive.org/details/Chronomaster_demo): `0000.DFA` to `0008.DFA` of May to July 1995 (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Chronomaster](https://archive.org/details/chronomaster), DreamForge, 1995, for DOS
+- [Chronomaster, demo](https://archive.org/details/Chronomaster_demo), 1995, for DOS
 
 ## Related formats
 

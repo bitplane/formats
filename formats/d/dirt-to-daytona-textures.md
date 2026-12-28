@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "documentation", "original software"]
+needs: ["samples", "documentation"]
 ---
 
 # Dirt to Daytona textures
@@ -54,7 +54,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [PlayStation 2 discs, K to R](https://archive.org/details/PS2-part2-CHD-Arquivista), a collection of American discs, with `NASCAR - Dirt to Daytona (US).chd`; an account at archive.org is needed
+- [PlayStation 2 discs, S to Z](https://archive.org/details/PS2-part3-CHD-Arquivista), the same collection, with `Test Drive - Eve of Destruction (US).chd`
 
 ## Related formats
 

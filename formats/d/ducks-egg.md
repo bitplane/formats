@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # EGG picture package (Ducks)
@@ -46,11 +46,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Ducks](https://archive.org/details/msdos_Ducks_1998): `ducks/Eggs/Main.egg` (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Ducks](https://archive.org/details/msdos_Ducks_1998), Hungry Software, 1998, for DOS, shareware at first and free later
 
 ## Related formats
 

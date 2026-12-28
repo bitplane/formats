@@ -7,8 +7,8 @@ extensions: ["spranm"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Sting Entertainment"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2025"
+date_basis: "sourced limit: the game came out for Windows in January 2025, [Wikipedia](https://en.wikipedia.org/wiki/Dokapon%21_Sword_of_Fury)"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # SPRANM sprite animation (Dokapon! Sword of Fury)
@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Dokapon! Sword of Fury at Steam](https://store.steampowered.com/app/3077020/DOKAPON_Sword_of_Fury/), Sting, January 2025, for Windows, for sale
 
 ## Related formats
 
@@ -82,6 +82,6 @@ Some files have no picture inside. They have a block `PartsColor`, and the game 
 
 ## Sources
 
-- Date: no source
+- Date: the game came out for Windows in January 2025, [Wikipedia](https://en.wikipedia.org/wiki/Dokapon%21_Sword_of_Fury)
 - [Dokapon tools, animation format](https://dinasor.github.io/dokaponsof/docs/technical/spranm-format.html)
 - [Dokapon tools, compression](https://dinasor.github.io/dokaponsof/docs/technical/lz77-compression.html)

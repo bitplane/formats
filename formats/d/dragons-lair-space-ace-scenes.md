@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "extension", "samples", "original software"]
+needs: ["date", "extension", "samples"]
 ---
 
 # Dragon's Lair and Space Ace scenes (ReadySoft)
@@ -53,7 +53,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Dragon's Lair CD-ROM](https://archive.org/details/dragons-lair-cd-rom-1993), ReadySoft, 1993, for DOS
+- [Dragon's Lair](https://archive.org/details/dragons-lair-1993-readysoft-cd), another copy of the disc
+- [Space Ace CD-ROM](https://archive.org/details/space_ace_cd-rom_us_ca_1995_win_mac), 1995, for Windows and Classic Mac OS. Whether these discs use the formats of this page was not checked
 
 ## Related formats
 

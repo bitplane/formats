@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # DOS code page fonts (CPI)
@@ -62,7 +62,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [IBM PC-DOS 3.30](https://archive.org/details/ibm-330-1), 1987, two disks
+- [IBM DOS 3.30, German](https://archive.org/details/ibm_dos_3.3_de_525), 1987
+- [Microsoft DOS 5.0, Spanish](https://archive.org/details/microsoft-ms-dos-5.0-spanish), 1991
+- [Microsoft DOS 5.0 by Mitac](https://archive.org/details/mitac-ms-dos-version-5.0), 1992
+- [FreeDOS beta 8](https://archive.org/details/freedos-beta-8), 2002
 
 ## Related formats
 

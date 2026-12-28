@@ -7,8 +7,8 @@ extensions: ["vla"]
 mime_types: []
 platforms: []
 developers: ["Evans & Sutherland"]
-first_released: ""
-date_basis: ""
+first_released: "<=2002"
+date_basis: "sourced limit: the description by Paul Bourke is of 2002; Digistar II came out in 1995, [Wikipedia](https://en.wikipedia.org/wiki/Digistar)"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for "Digistar", and the [maker's site](https://www.es.com/) was looked at. It sells newer versions and offers no old software.
 
 ## Related formats
 
@@ -94,6 +94,7 @@ An obstinate model does not move with the viewer at all. A galactic one follows 
 
 ## Sources
 
+- Date: the description by Paul Bourke is of 2002; Digistar II came out in 1995, [Wikipedia](https://en.wikipedia.org/wiki/Digistar)
 - [Digistar II VLA file format](https://paulbourke.net/dataformats/vla/)
 - [ivcon.cpp](https://github.com/johannesgerer/jburkardt-cpp/blob/92f5302e9442757b4a1f8e4f335b34395847c096/ivcon/ivcon.cpp)
 - [its manual](https://github.com/johannesgerer/jburkardt-cpp/blob/92f5302e9442757b4a1f8e4f335b34395847c096/ivcon/ivcon.html)

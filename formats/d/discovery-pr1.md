@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Discovery PR1 and AN1 picture
@@ -54,7 +54,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Mirage](https://archive.org/details/mirage-pc98), Discovery, January 1992, for the PC-98
+- [Red](https://archive.org/details/red-pc98), December 1992
+- [Mirage 2](https://archive.org/details/mirage2-pc98), March 1994
+- [Frontier](https://archive.org/details/frontier-pc98), August 1995. Whether these games hold pictures of this kind was not checked
 
 ## Related formats
 

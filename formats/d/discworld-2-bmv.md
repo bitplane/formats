@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software", "documentation"]
+needs: ["documentation"]
 ---
 
 # Discworld film (BMV)
@@ -49,11 +49,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Discworld II](https://archive.org/details/msdos_Discworld_2_-_Missing_Presumed_1996): `dw2/ARNIE.BMV`, `BOMB.BMV`, `CONCERT.BMV`, `INTRO.BMV` (not opened)
+- [Discworld Noir](https://archive.org/details/disc-noir): `DiscNoir/cd1/epilogue.bmv`, `evilmap.bmv` (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Discworld II: Missing Presumed...!?](https://archive.org/details/msdos_Discworld_2_-_Missing_Presumed_1996), Perfect Entertainment, 1996, for DOS
+- [Discworld II, demo](https://archive.org/details/Discworld_II_demo), 1996
+- [Discworld II: Mortality Bytes!](https://archive.org/details/psx_discwrl2), the American version for the PlayStation, 1997
+- [Discworld Noir, German edition](https://archive.org/details/disc-noir), 1999, for Windows
 
 ## Related formats
 

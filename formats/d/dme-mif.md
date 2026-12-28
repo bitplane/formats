@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for the name of the maker. The [maker's site](https://www.dme-spm.com/) offers no such program now. Its [copy of 2008](https://web.archive.org/web/20080509163744/http://www.dme-spm.com/freeware.html) offers only a calculator, the DME Calculator, that was part of the package for controlling the instruments.
 
 ## Related formats
 

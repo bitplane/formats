@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Dreamcast VMS icon and eyecatch
@@ -57,11 +57,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Programs and games for the VMU](https://archive.org/details/dreamcast-vmu): in `VMU Aplicaciones.7z` `Aplicaciones/VM-A-Sketch v1.3 (2000)(RAMTronics)(PD).vms` and others (not opened)
+- [Saves of ChuChu Rocket!](https://archive.org/details/reamcast-express-vol.-6-japan-disc-1-special-disk-ccr-vmu-files): `CHU_CHU_.VMI`, `CHU_CHU_.VMS` and others (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Dream Explorer 0.85](https://archive.org/details/dream-explorer-by-speud), Speud, June 2006, a program by a fan that shows and copies saves, for the Dreamcast
 
 ## Related formats
 

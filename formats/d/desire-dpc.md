@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Desire DPC picture
@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Yuugiri: Ningyoushi no Isan](https://archive.org/details/yuugiri-pc98), Desire, 23 August 1996 by the item, for the PC-98. Whether it holds pictures of this kind was not checked
 
 ## Related formats
 

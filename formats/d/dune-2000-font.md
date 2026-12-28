@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Dune 2000 font
@@ -48,11 +48,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Installed copy of Dune 2000](https://archive.org/details/dune-2000-europe) with files by others added: `Dune 2000/Data/FONT.FNT` and `FONTCOL.FNT`, fonts by their names (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Dune 2000](https://archive.org/details/dune-2000.iso), the CD-ROM of August 1998, for Windows
+- [Dune 2000](https://archive.org/details/rootifera-dune-2000-1998), another CD-ROM of 1998
+- [Dune 2000, German edition](https://archive.org/details/dune-2000-windows-german), 1998
+- [Dune 2000, Italian edition](https://archive.org/details/dune-2000_20240131), 1998
 
 ## Related formats
 

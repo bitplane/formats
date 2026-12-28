@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Double Fine textures
@@ -58,7 +58,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Brütal Legend at Steam](https://store.steampowered.com/app/225260/Brutal_Legend/), for sale
+- [Brütal Legend, demo](https://archive.org/details/brutal-legend-demo-xbox-360), for the Xbox 360
+- [Broken Age at Steam](https://store.steampowered.com/app/232790/Broken_Age/), for sale
+- [Broken Age 2.2.2](https://archive.org/details/ouya_com.doublefine.dfa_2.2.2), 2015, for the OUYA console
+- [Day of the Tentacle Remastered at Steam](https://store.steampowered.com/app/388210/Day_of_the_Tentacle_Remastered/), for sale
+- [Full Throttle Remastered at Steam](https://store.steampowered.com/app/228360/Full_Throttle_Remastered/), for sale
 
 ## Related formats
 

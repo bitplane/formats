@@ -1082,6 +1082,7 @@
 | <=1992 | [Dark Seed pictures (PIC, NSP, IMG)](formats/d/dark-seed-graphics.md) | pic nsp img pal | raster, game graphics, sprite or bitmap font | open tool |
 | 1992 | [DEFF (Data Exchange File Format)](formats/d/deff.md) | aci cri pdi | scientific or geospatial | open tool |
 | <=1992 | [Diashow Maker](formats/d/diashow-maker.md) |  | raster | open tool |
+| <=1992 | [Digital Pictures film (SGA)](formats/d/digital-pictures-sga.md) | sga | video, game graphics, sprite or bitmap font | open tool |
 | 1992 | [DIN](formats/d/din.md) | din | raster | open tool |
 | 1992 | [Dir Logo Maker](formats/d/dir-logo-maker.md) | dlm | raster | open tool |
 | ?1992 | [Draw256](formats/d/draw256.md) | vga | raster | open tool |
@@ -1698,6 +1699,7 @@
 | <=1995 | [Dark Forces WAX sprite](formats/d/dark-forces-wax.md) | wax fme | animation, game graphics, sprite or bitmap font | open tool |
 | <=1995 | [debox.library image](formats/d/debox-image.md) |  | raster | open tool |
 | <=1995 | [Delphine Software film (CIN)](formats/d/delphine-cin.md) | cin | video | open tool |
+| <=1995 | [Descent font (FNT)](formats/d/descent-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
 | <=1995 | [DJP picture](formats/d/djp.md) | djp | raster | closed program only |
 | <=1995 | [Doukyuusei 2 picture](formats/d/doukyuusei-2-picture.md) |  | raster, game graphics, sprite or bitmap font | open tool |
 | <=1995 | [DPEG film (Bloodwings)](formats/d/dpeg-bloodwings.md) | dpg | animation | open tool |
@@ -3075,6 +3077,7 @@
 | <=2002 | [CrazyTalk model (TJM)](formats/c/crazytalk-model.md) | tjm | raster | closed program only |
 | <=2002 | [Data Stitch STX embroidery](formats/d/data-stitch-stx-embroidery.md) | stx | vector | open tool |
 | <=2002 | [DEXIS X-ray image (DEX)](formats/d/dexis-dex.md) | dex | raster | original software |
+| <=2002 | [Digistar II VLA](formats/d/digistar-vla.md) | vla | 3D model or scene, vector | open tool |
 | <=2002 | [Dino Crisis 2 DAT and DBS graphics](formats/d/dino-crisis-2-dat.md) | dat dbs tex | raster, game graphics, sprite or bitmap font, texture, document, catalogue or container | open tool |
 | <=2002 | [Dino Crisis 2 PXL picture](formats/d/dino-crisis-2-pxl.md) | pxl | raster, game graphics, sprite or bitmap font | open tool |
 | <=2002 | [Dirt to Daytona textures](formats/d/dirt-to-daytona-textures.md) | img tex | raster, texture | open tool |
@@ -4131,6 +4134,7 @@
 | <=2010 | [Diner Dash texture (Wii)](formats/d/diner-dash-wii-texture.md) | texture_wii | texture | nothing found |
 | <=2010 | [DME GDEF](formats/d/dme-gdef.md) | gdf | scientific or geospatial | open tool |
 | <=2010 | [DME MIF](formats/d/dme-mif.md) | mif | scientific or geospatial | open tool |
+| <=2010 | [Doctor Who: The Adventure Games EMTR texture](formats/d/doctor-who-emtr.md) | emtr | raster, texture | open tool |
 | <=2010 | [eBeam whiteboard (ESB, WBD)](formats/e/ebeam-whiteboard.md) | esb wbd | document, catalogue or container | original software |
 | ~2010 | [ECRG](formats/e/ecrg.md) | ntf | scientific or geospatial | open tool |
 | <=2010 | [EggPaint](formats/e/eggpaint.md) | trp | raster | open tool |
@@ -4473,6 +4477,7 @@
 | <=2013 | [TEX and ATEX textures (Final Fantasy XIV)](formats/f/ffxiv-tex.md) | tex atex | texture | library |
 | <=2013 | [TEX texture (Sting Entertainment)](formats/s/sting-tex.md) | tex | texture | open tool |
 | <=2013 | [Texture of Luigi's Mansion: Dark Moon](formats/l/luigis-mansion-2-powe.md) | dict data | texture | open tool |
+| <=2013 | [TOTX texture (Dragon Ball Heroes)](formats/d/dragon-ball-heroes-totx.md) | ttx | texture | open tool |
 | <=2013 | [Trainz mesh in XML](formats/t/trainz-mesh-xml.md) | xml | 3D model or scene | closed program only |
 | <=2013 | [UbiArt CKD texture](formats/u/ubiart-ckd.md) | ckd | texture | open tool |
 | <=2013 | [Vimage image (FIX)](formats/v/vimage-fix.md) | fix | raster, scientific or geospatial | original software |
@@ -4929,10 +4934,12 @@
 | 2025 | [JPEG AI](formats/j/jpeg-ai.md) | jaii jais jai | raster, animation | open tool |
 | 2025 | [Microsoft Paint project](formats/m/microsoft-paint-project.md) | paint | raster | original software |
 | <=2025 | [Modaris pattern symbol](formats/m/modaris-pattern-symbol.md) | pst | vector | original software |
+| <=2025 | [MPD cell map (Dokapon! Sword of Fury)](formats/d/dokapon-mpd.md) | mpd | game graphics, sprite or bitmap font | open tool |
 | <=2025 | [Opticks model (OBJ)](formats/o/opticks-obj.md) | obj | 3D model or scene | closed program only |
 | 2025 | [PEP (Prediction-Encoded Pixels)](formats/p/pep-prediction-encoded-pixels.md) | pep | raster | open tool |
 | <=2025 | [PolyNova3D scene](formats/p/polynova3d-scn.md) | scn | 3D model or scene | open tool |
 | 2025 | [Screen Animation Format (SCA)](formats/s/screen-animation-format-sca.md) | sca | animation | open tool |
+| <=2025 | [SPRANM sprite animation (Dokapon! Sword of Fury)](formats/d/dokapon-spranm.md) | spranm | animation | open tool |
 | <=2025 | [Stoll CREATE files (SDPF, SPF and others)](formats/s/stoll-create-files.md) | sdpf spef smf sii sgsf slsf spf spfm1 pal | vector | original software |
 | <=2025 | [TopSpin APP5](formats/t/topspin-app5.md) | app5 | scientific or geospatial | open tool |
 | <=2026 | [3D Forgastest Editor model (KFI, KS3)](formats/0-9/3d-forgastest-editor.md) | kfi ks3 | 3D model or scene | closed program only |
@@ -5366,7 +5373,6 @@
 |  | [DeluxePaint gallery](formats/d/deluxepaint-gallery.md) | gal | document, catalogue or container | original software |
 |  | [DemoManiac files](formats/d/demomaniac-files.md) | dat font script txt | vector, font | original software |
 |  | [Denouvel bitmap (ACT)](formats/d/denouvel-bitmap.md) | act | raster | closed program only |
-|  | [Descent font (FNT)](formats/d/descent-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
 |  | [DESI telephone label (DSI)](formats/d/desi-label.md) | dsi | document, catalogue or container | original software |
 |  | [Design Creator outline (CAN)](formats/d/design-creator-can-embroidery.md) | can | vector | original software |
 |  | [DesignaKnit stitch pattern (STP, PAT)](formats/d/designaknit-stitch-pattern.md) | stp pat | raster | open tool |
@@ -5380,16 +5386,13 @@
 |  | [DICOM resources (RES)](formats/d/dicom-resources.md) | res | document, catalogue or container | closed program only |
 |  | [Digifax G3 page](formats/d/digifax-g3.md) | fax | fax or scanned page | open tool |
 |  | [Digimix CPX](formats/d/digimix-cpx.md) |  | game graphics, sprite or bitmap font | open tool |
-|  | [Digistar II VLA](formats/d/digistar-vla.md) | vla | 3D model or scene, vector | open tool |
 |  | [Digital Animations model (MDO)](formats/d/digital-animations-mdo.md) | mdo | 3D model or scene, game graphics, sprite or bitmap font | nothing found |
-|  | [Digital Pictures film (SGA)](formats/d/digital-pictures-sga.md) | sga | video, game graphics, sprite or bitmap font | open tool |
 |  | [Digital Works TX texture](formats/d/digital-works-tx.md) | tx tmx | raster, texture | open tool |
 |  | [DigitalPro (CMP)](formats/d/digitalpro-cmp.md) | cmp | raster | closed program only |
 |  | [Dirac and VC-2](formats/d/dirac-vc2.md) | drc vc2 | video | open tool |
 |  | [DirectX Tool Kit SpriteFont](formats/d/directxtk-spritefont.md) | spritefont | game graphics, sprite or bitmap font | library |
 |  | [Discovery PR1 and AN1 picture](formats/d/discovery-pr1.md) | pr1 an1 | raster, animation | open tool |
 |  | [Discworld Japanese font (MULTIBYT.FNT)](formats/d/discworld-psx-japanese-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
-|  | [Doctor Who: The Adventure Games EMTR texture](formats/d/doctor-who-emtr.md) | emtr | raster, texture | open tool |
 |  | [Dogenzaka Lab A picture](formats/d/dogenzaka-lab-a.md) | a | raster | open tool |
 |  | [Dokapon font (FNT)](formats/d/dokapon-fnt.md) | fnt | game graphics, sprite or bitmap font | open tool |
 |  | [Dorling Kindersley animation (ANI)](formats/d/dorling-kindersley-animation.md) | ani | animation | open tool |
@@ -5929,7 +5932,6 @@
 |  | [MotionCam RAW video (MCRAW)](formats/m/motioncam-mcraw.md) | mcraw | video, camera raw | open tool |
 |  | [Motorola theme (MTF)](formats/m/motorola-mobile-theme.md) | mtf | raster, document, catalogue or container | open tool |
 |  | [MOV and IMG (Knowledge Adventure, LzH2)](formats/k/knowledge-adventure-lzh2.md) | mov img im0 mv0 mvi | animation, raster | open tool |
-|  | [MPD cell map (Dokapon! Sword of Fury)](formats/d/dokapon-mpd.md) | mpd | game graphics, sprite or bitmap font | open tool |
 |  | [MPEG program stream](formats/m/mpeg-program-stream.md) | mpg mpeg vob pss pmf pam pamf sfd | video | open tool |
 |  | [MPEG-4 Visual](formats/m/mpeg-4-visual.md) | m4v | video | open tool |
 |  | [MPlayer skin](formats/m/mplayer-skin.md) | fnt png | raster, document, catalogue or container | open tool |
@@ -6362,7 +6364,6 @@
 |  | [Spine texture atlas](formats/s/spine-atlas.md) | atlas | texture, document, catalogue or container | open tool |
 |  | [Spline Font Database (SFD)](formats/s/spline-font-database.md) | sfd | vector, raster, game graphics, sprite or bitmap font | open tool |
 |  | [Spline scene (SPLINE)](formats/s/spline-scene.md) | spline splinecode | 3D model or scene, animation | original software |
-|  | [SPRANM sprite animation (Dokapon! Sword of Fury)](formats/d/dokapon-spranm.md) | spranm | animation | open tool |
 |  | [Spring 3D object (S3O)](formats/s/spring-s3o.md) | s3o | 3D model or scene | open tool |
 |  | [Sprint-Layout circuit board](formats/s/sprint-layout.md) | lay lay6 lmk | vector | open tool |
 |  | [Squid note (SQUIDNOTE)](formats/s/squid-note.md) | squidnote page | vector, document, catalogue or container | open tool |
@@ -6470,7 +6471,6 @@
 |  | [TopoJSON](formats/t/topojson.md) | topojson json | vector, scientific or geospatial | library |
 |  | [Tose graphics for the Nintendo DS (NCG, NCL, NSC)](formats/t/tose-nintendo-ds-graphics.md) |  | game graphics, sprite or bitmap font | open tool |
 |  | [TotalImage skin (CSK)](formats/t/totalimage-skin.md) | csk | document, catalogue or container | closed program only |
-|  | [TOTX texture (Dragon Ball Heroes)](formats/d/dragon-ball-heroes-totx.md) | ttx | texture | open tool |
 |  | [Toyota 100 embroidery](formats/t/toyota-100-embroidery.md) | 100 101 | vector | open tool |
 |  | [Trezor Optimized Image Format](formats/t/trezor-toif.md) | toif | raster, icon or cursor | open tool |
 |  | [Triangle IAF picture](formats/t/triangle-iaf.md) | iaf | raster | open tool |

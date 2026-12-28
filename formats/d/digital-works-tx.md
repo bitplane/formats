@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Digital Works TX texture
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Magical Tale](https://archive.org/details/img-1290_202408), Patissier, May 2005, for Windows. Whether it holds pictures of this kind was not checked
 
 ## Related formats
 

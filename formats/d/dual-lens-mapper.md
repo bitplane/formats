@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for the name of the instrument, one web search was made, and the [maker's site](https://www.ar.be/en/) was looked at. It offers no program.
 
 ## Related formats
 
@@ -79,6 +79,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: [Gwyddion's news list](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/NEWS), version 2.25 (2011)
+- Date: [Gwyddion's news list](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/NEWS), version 2.25 (2011). The [maker's history](https://www.ar.be/en/our-company-1/history.html) says that the instrument came out in 2008
 - [Gwyddion's list of formats](https://gwyddion.net/documentation/user-guide-en/file-formats.html)
 - [robotics.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/robotics.c)

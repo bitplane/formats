@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Devil May Cry 3 model (MOD, SCM)
@@ -59,7 +59,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Devil May Cry 3, Special Edition](https://archive.org/details/devil-may-cry-3-dantes-awakening-usa-en-ja-special-edition), the American disc of January 2006, for the PlayStation 2
+- [Devil May Cry 3, Special Edition](https://archive.org/details/devil-may-cry-3-special-edition-japan), the Japanese version for Windows by Sourcenext, June 2006
+- [Devil May Cry HD Collection at Steam](https://store.steampowered.com/app/631510/Devil_May_Cry_HD_Collection/), for Windows, the high-definition edition, for sale
 
 ## Related formats
 

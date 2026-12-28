@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Q3 animation (Digital Integration)
@@ -46,11 +46,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Hind.ISO](https://archive.org/details/hind_20220713): `ANIMS/AFCITY.Q3`, `AIRPORT.Q3`, `AMMO.Q3`, `APCHE.Q3` and others of August and September 1996 (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Hind](https://archive.org/details/hind_20220713), 1996, for DOS and Windows
+- [Hind](https://archive.org/details/Hind_Digital_Integration_Ltd._1996), another copy of the disc
+- [Hind 1.0, German edition](https://archive.org/details/hind-v10-1997-digital-intergration-de-dos-windows-95), 1997, for DOS and Windows
 
 ## Related formats
 

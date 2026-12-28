@@ -7,8 +7,8 @@ extensions: ["emtr"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Sumo Digital"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2010"
+date_basis: "sourced limit: the first of the games came out in June 2010, [Wikipedia](https://en.wikipedia.org/wiki/Doctor_Who%3A_The_Adventure_Games)"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Doctor Who: The Adventure Games EMTR texture
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Doctor Who: The Adventure Games](https://archive.org/details/doctor_who_the_adventure_games), BBC, 2010 and 2011, the installers of all episodes for Windows
+- [Press copy of August 2010](https://archive.org/details/dw-tag-press-copy-august-2010), for Windows and macOS
+- [City of the Daleks](https://archive.org/details/installer-cityofthe-daleks), 2010, for macOS
 
 ## Related formats
 
@@ -80,5 +82,5 @@ The pixel format isn't read from the header. If the picture has more pixels than
 
 ## Sources
 
-- Date: no source
+- Date: the first of the games came out in June 2010, [Wikipedia](https://en.wikipedia.org/wiki/Doctor_Who%3A_The_Adventure_Games)
 - [Game Extractor, `Viewer_EPC_EMDF_EMTR.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_EPC_EMDF_EMTR.java)

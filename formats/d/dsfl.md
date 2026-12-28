@@ -49,11 +49,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-[dsfl2gis](https://github.com/lethorable/dsfl2gis) comes with a sample, `test.dsf`.
+[dsfl2gis](https://github.com/lethorable/dsfl2gis/tree/c93a3444c5c8eeef68e0f529f69969182bfa8397) comes with a sample, `test.dsf`.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for the name of the format and of the society behind it, and one web search was made.
 
 ## Related formats
 
