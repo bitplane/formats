@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [X-FLI Converter 2.0](https://archive.org/details/d64_X-FLI_Converter_v2.0_1991_Faces) (Faces, 1991): a disk image
+
+The X-FLI Editor itself was not found on archive.org or zimmers.net. Whether the converter writes these files isn't known.
 
 ## Related formats
 

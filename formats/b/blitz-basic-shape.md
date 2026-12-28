@@ -6,9 +6,9 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["shp"]
 mime_types: []
 platforms: ["Amiga"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Acid Software"]
+first_released: "<=1997"
+date_basis: "sourced limit: the year of the CD with samples"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "documentation"]
 ---
 
 # Blitz Basic shape
@@ -46,11 +46,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+From the CD of [Ultimate Blitz Basic 2.1](https://archive.org/details/ultimate-blitz-basic-v2_1):
+
+- Folder `BLITZ2_PDDISK_1/ZOMBIES`: [`SCORE.SHP`](https://archive.org/download/ultimate-blitz-basic-v2_1/Ultimate%20Blitz%20Basic%202.1%20%281997%29%28Acid%20Software%29.iso/BLITZ2_PDDISK_1/ZOMBIES/SCORE.SHP) (600 bytes), [`THROWN.SHP`](https://archive.org/download/ultimate-blitz-basic-v2_1/Ultimate%20Blitz%20Basic%202.1%20%281997%29%28Acid%20Software%29.iso/BLITZ2_PDDISK_1/ZOMBIES/THROWN.SHP) (928 bytes), [`BLOOD.SHP`](https://archive.org/download/ultimate-blitz-basic-v2_1/Ultimate%20Blitz%20Basic%202.1%20%281997%29%28Acid%20Software%29.iso/BLITZ2_PDDISK_1/ZOMBIES/BLOOD.SHP) (960 bytes), [`ZOMBIES2.SHP`](https://archive.org/download/ultimate-blitz-basic-v2_1/Ultimate%20Blitz%20Basic%202.1%20%281997%29%28Acid%20Software%29.iso/BLITZ2_PDDISK_1/ZOMBIES/ZOMBIES2.SHP) (27,872 bytes)
+- Folder `BLITZ2_PDDISK_2/BUZZBAR`: [`SHARDS.SHAPES`](https://archive.org/download/ultimate-blitz-basic-v2_1/Ultimate%20Blitz%20Basic%202.1%20%281997%29%28Acid%20Software%29.iso/BLITZ2_PDDISK_2/BUZZBAR/SHARDS.SHAPES) (440 bytes) and [`BOMBS.SHAPES`](https://archive.org/download/ultimate-blitz-basic-v2_1/Ultimate%20Blitz%20Basic%202.1%20%281997%29%28Acid%20Software%29.iso/BLITZ2_PDDISK_2/BUZZBAR/BOMBS.SHAPES) (450 bytes)
 
 ## Original software
 
-None recorded yet.
+- [Ultimate Blitz Basic 2.1](https://archive.org/details/ultimate-blitz-basic-v2_1) (Acid Software, 1997, Amiga): the CD
+- [Blitz Basic 2, reference manual](https://archive.org/details/blitz-basic-2-reference-manual) (1992)
 
 ## Related formats
 
@@ -86,5 +90,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [Ultimate Blitz Basic 2.1](https://archive.org/details/ultimate-blitz-basic-v2_1), 1997; the language itself is of 1990, says [Wikipedia](https://en.wikipedia.org/wiki/Blitz_BASIC)
 - [shp2ilbm 1.1](https://aminet.net/gfx/conv/shp2ilbm.readme)

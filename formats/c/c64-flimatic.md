@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["flm"]
 mime_types: []
 platforms: ["Commodore 64"]
-developers: []
+developers: ["Shape"]
 first_released: "~1993"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # C64 Flimatic
@@ -50,7 +50,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Shape FLImatic 3.7](https://archive.org/details/d64_Shape_FLImatic_v3.7_19xx_Shape) (Shape): a disk image
+- [FLI Matic 3.7](https://archive.org/details/d64_FLI_Matic_v3.7_19xx_Shape) (Shape): another copy
 
 ## Related formats
 

@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles on archive.org, the names in TOSEC's collection for the Commodore 64 and the directory of [zimmers.net](https://www.zimmers.net/anonftp/pub/cbm/c64/graphics/editors/) gave nothing for the name. csdb.dk refuses automated readers.
 
 ## Related formats
 

@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["shf", "shx"]
 mime_types: []
 platforms: ["Commodore 64"]
-developers: []
-first_released: "~1996"
-date_basis: "unsourced estimate"
+developers: ["Crest"]
+first_released: "<=1996"
+date_basis: "sourced limit: the year of the disk with version 1.0"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["shfXLEdit"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # C64 Super Hires FLI Editor / SHF-XL
@@ -56,7 +56,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Krestology Tools](https://archive.org/details/d64_Krestology_Tools_1996_Crest) (Crest, 1996): a disk image with `SHF-EDITOR V1.0`
+- [SHF-XL 1.0](https://archive.org/details/d64_SHF-XL_v1.0_1997_Crest) (Crest, 1997): a disk image
+- [Super Hires FLI Editor 1.0](https://archive.org/details/d64_Super_Hires_FLI_Editor_v1.0_19xx_CP_Verlag) (published by CP Verlag): a disk image
+- [Page in the Commodore 64 Scene Database](https://csdb.dk/release/?id=12668) (not checked: the site refuses automated readers)
 
 ## Related formats
 
@@ -134,7 +137,8 @@ The last byte of the file is the mark. The data is read from the byte before it 
 
 ## Sources
 
-- Date: no source that could be opened; the first survey named <https://csdb.dk/release/?id=12668>, a site that refuses automated readers
+- Date, as a limit: [Krestology Tools](https://archive.org/details/d64_Krestology_Tools_1996_Crest), 1996 by its title
+- Contents of the Krestology Tools disk: `DEMOS.SB-info/CBMDirs.txt` in the [Scenebase collection](https://archive.org/details/scenebase-complete_202508)
 - [recoil: `recoil.fu` line 12142](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L12142)
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)
 - [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03)

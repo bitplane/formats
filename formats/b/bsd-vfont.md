@@ -6,9 +6,9 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: []
 mime_types: []
 platforms: ["Unix", "BSD", "SunOS"]
-developers: []
-first_released: "<=1986"
-date_basis: "sourced limit: the manual page"
+developers: ["University of California, Berkeley"]
+first_released: "<=1979"
+date_basis: "sourced limit: the date in an older manual page"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # BSD vfont
@@ -52,7 +52,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [4.3BSD](https://www.tuhs.org/Archive/Distributions/UCB/4BSD/4.3BSD/) (University of California, Berkeley, 1986): the whole system, with the font editor `fed` in the source, folder `old/fed`
+- [2.10BSD](https://archive.org/details/2.10bsd.tar)
+
+The lists of 4.3BSD show no font files.
 
 ## Related formats
 
@@ -94,7 +97,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: the manual page is dated 13 May 1986
+- Date, as a limit: [the manual page in 3BSD](https://www.tuhs.org/cgi-bin/utree.pl?file=3BSD/usr/man/man5/vfont.5) is dated 26 February 1979
 - [Just Solve the File Format Problem](http://fileformats.archiveteam.org/wiki/Vfont)
 - [2.10BSD manual: vfont(5)](https://web.archive.org/web/20210303052254/https://remilia.otherone.xyz/man/2.10BSD/5/vfont)
 - [`vfont.py`](https://github.com/robhagemans/monobit/blob/806eb16420ab541cd10ea76045e25b43cce14eef/monobit/storage/fontformats/unix/vfont.py)

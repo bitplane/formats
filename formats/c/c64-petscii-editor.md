@@ -56,7 +56,9 @@ This comes from the tools' own source. No files have been opened to test it.
 
 ## Original software
 
-None recorded yet.
+- [PETSCII Editor](https://petscii.krissz.hu/): runs in the browser
+
+Whether this is the program that RECOIL means isn't known.
 
 ## Related formats
 

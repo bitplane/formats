@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles on archive.org gave nothing. The maker's own site refuses automated readers.
 
 ## Related formats
 

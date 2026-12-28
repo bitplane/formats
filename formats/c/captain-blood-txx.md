@@ -7,8 +7,8 @@ extensions: ["txx"]
 mime_types: []
 platforms: ["Windows"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=2004"
+date_basis: "sourced limit: the year of the oldest demo with such files"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation"]
 ---
 
 # Captain Blood TXX texture
@@ -48,11 +48,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+In [the demos](https://archive.org/details/captain-blood-ects-2004-demo-improved):
+
+- `Captain Blood E3 2005 Demo.7z`: `1.txx` (21,804 bytes), `2.txx` to `7.txx` (21,884 bytes each) and `complete.txx` (699,084 bytes)
+- `Captain Blood ECTS 2004 Demo (Improved).zip`, folder `Resource/Missions/mission9/textures`: `Blade02.txx` (86,060 bytes) and `Blood.txx` (688,172 bytes)
 
 ## Original software
 
-None recorded yet.
+- [Age of Pirates: Captain Blood, demos](https://archive.org/details/captain-blood-ects-2004-demo-improved) (Windows): the demos for the ECTS fair of 2004 ("Improved", so perhaps a changed copy) and the E3 fair of 2005, the press version of April 2009, and one of 2008 for the Xbox 360
 
 ## Related formats
 
@@ -92,6 +95,6 @@ The levels follow each other, the largest first. The bytes per row × 8 are the 
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [the demo for the ECTS fair of 2004](https://archive.org/details/captain-blood-ects-2004-demo-improved)
 - [Game Extractor, `Viewer_PKX_STORMPKX210_TXX_TXX10.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_PKX_STORMPKX210_TXX_TXX10.java)
 - [seawolves, `texture_file.cpp`](https://github.com/maxyo/seawolves/blob/149f18342777d23e2fd8f58303edb8db8eb58f9d/engine/src/libs/renderer_bgfx/src/texture/core/texture_file.cpp)

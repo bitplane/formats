@@ -57,7 +57,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+Not found. The titles on archive.org gave nothing, and the sources of this page name no program that makes these files.
 
 ## Related formats
 

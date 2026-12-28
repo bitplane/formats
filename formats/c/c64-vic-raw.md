@@ -62,7 +62,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Advanced Art Studio 1.2b](https://archive.org/details/d64_Advanced_Art_Studio_v1.2b_1987_Rainbird_Software) (Rainbird Software, 1987): a disk image
+- [Shape FLImatic 3.7](https://archive.org/details/d64_Shape_FLImatic_v3.7_19xx_Shape) (Shape): a disk image
+
+These programs belong to two of the kinds in the table above. Whether they used the extension `.vic` isn't known.
 
 ## Related formats
 

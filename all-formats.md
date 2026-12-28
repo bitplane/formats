@@ -32,6 +32,7 @@
 | ~1978 | [SPIDER](formats/s/spider.md) | spi spider | scientific or geospatial | library |
 | >=1979 | [Atari 8-bit ANTIC / GTIA screen dump](formats/a/atari-8-bit-antic-gtia-screen-dump.md) | gr7 gr8 gr9 gr9p g9s sfd g09 bg9 pi9 g10 g11 pic | raster | open tool |
 | ~1979 | [Atari 8-bit bitmap font (8x8)](formats/a/atari-8-bit-bitmap-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
+| <=1979 | [BSD vfont](formats/b/bsd-vfont.md) |  | game graphics, sprite or bitmap font | open tool |
 | ~1979 | [DTED](formats/d/dted.md) | dt0 dt1 dt2 dted avg min max | scientific or geospatial | open tool |
 | 1979 | [Intergraph SIF](formats/i/intergraph-sif.md) | sif | vector, scientific or geospatial | original software |
 | ~1979 | [Medusa 2D drawing](formats/m/medusa-2d-drawing.md) | she | vector | original software |
@@ -257,8 +258,6 @@
 | ~1986 | [Atari ST GDOS font](formats/a/atari-st-gdos-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
 | <=1986 | [AutoCAD CAD-camera IMG](formats/a/autocad-cad-camera-img.md) | img | raster | closed program only |
 | ~1986 | [AutoSketch](formats/a/autosketch.md) | skd skf cad | vector | original software |
-| <=1986 | [BSD vfont](formats/b/bsd-vfont.md) |  | game graphics, sprite or bitmap font | open tool |
-| ~1986 | [C64 Art Studio window](formats/c/c64-art-studio-window.md) | mwi mwin | raster | open tool |
 | 1986 | [C64 Create with Garfield](formats/c/c64-create-with-garfield.md) | cwg | raster | open tool |
 | <=1986 | [CAD-3D object file](formats/c/cad-3d-object.md) | 3d2 3d | 3D model or scene | closed program only |
 | ~1986 | [CADVANCE drawing](formats/c/cadvance-drawing.md) | vwf bin | vector | nothing found |
@@ -351,6 +350,7 @@
 | 1987 | [BMP](formats/b/bmp.md) | bmp rle dib 854 i61 ggp | raster | library |
 | 1987 | [Borland BGI stroked font](formats/b/bgi-stroked-font.md) | chr | vector, font | open tool |
 | <=1987 | [Brooktrout](formats/b/brooktrout.md) | 301 302 300 brk brt | fax or scanned page | unproven decoder only |
+| <=1987 | [C64 Art Studio window](formats/c/c64-art-studio-window.md) | mwi mwin | raster | open tool |
 | 1987 | [C64 SEUCK font](formats/c/c64-seuck-font.md) | g | game graphics, sprite or bitmap font | open tool |
 | ~1987 | [Calamus Raster Graphic](formats/c/calamus-raster-graphic.md) | crg | raster | open tool |
 | >=1987 | [Calamus Vector Graphic](formats/c/calamus-vector-graphic.md) | cvg | vector | open tool |
@@ -908,7 +908,7 @@
 | <=1991 | [Atech FastFont (FFI)](formats/a/atech-fastfont.md) | ffi | vector | original software |
 | <=1991 | [Avery Label Pro and DesignPro](formats/a/avery-label-design.md) | lpd lvd zdp zdl avery cmdx | document, catalogue or container | original software |
 | <=1991 | [BRL-CAD pix and bw](formats/b/brl-cad-pix.md) | pix bw | raster | open tool |
-| ~1991 | [C64 CFLI Designer](formats/c/c64-cfli-designer.md) | cfli | raster | open tool |
+| 1991 | [C64 CFLI Designer](formats/c/c64-cfli-designer.md) | cfli | raster | open tool |
 | <=1991 | [C64 Hires-Editor](formats/c/c64-hires-editor.md) | het | raster | open tool |
 | <=1991 | [Cabaret raw picture (ColourPic, SuperPic)](formats/c/cabaret-raw-picture.md) | raw | raster | original software |
 | 1991 | [Calamus vector document (CVD)](formats/c/calamus-vector-document.md) | cvd | vector | original software |
@@ -1496,7 +1496,7 @@
 | <=1994 | [C13 film (Hammer of the Gods)](formats/h/hammer-of-the-gods-c13.md) | c13 | animation | open tool |
 | ~1994 | [C64 Hireslace Editor](formats/c/c64-hireslace-editor.md) | hle hil | raster | open tool |
 | ~1994 | [C64 Interlace-Super-Hires Painter](formats/c/c64-interlace-super-hires-painter.md) | ish | raster | open tool |
-| ~1994 | [C64 Super Hires Interlace Editor](formats/c/c64-super-hires-interlace-editor.md) | shi | raster | open tool |
+| <=1994 | [C64 Super Hires Interlace Editor](formats/c/c64-super-hires-interlace-editor.md) | shi | raster | open tool |
 | <=1994 | [CA2 animation (Microcosm)](formats/m/microcosm-ca2.md) | ca2 | animation | open tool |
 | 1994 | [CADRG](formats/c/cadrg.md) | toc | scientific or geospatial | open tool |
 | <=1994 | [Caligari trueSpace object and scene (COB, SCN)](formats/c/caligari-truespace.md) | cob scn | 3D model or scene, animation | open tool |
@@ -1690,7 +1690,7 @@
 | <=1995 | [Blobbo pictures (BTMP and PMP8)](formats/b/blobbo-btmp-pmp8.md) | rsrc | game graphics, sprite or bitmap font, raster | open tool |
 | >=1995 | [BPwin model (BP1)](formats/b/bpwin-model.md) | bp1 | vector | original software |
 | <=1995 | [BRender data file](formats/b/brender-dat.md) | dat act mat | 3D model or scene | open tool |
-| ~1995 | [C64 Extend Super Hires Interlace Editor](formats/c/c64-extend-super-hires-interlace-editor.md) | esh | raster | open tool |
+| 1995 | [C64 Extend Super Hires Interlace Editor](formats/c/c64-extend-super-hires-interlace-editor.md) | esh | raster | open tool |
 | ~1995 | [C64 Interlaced Logo Editor](formats/c/c64-interlaced-logo-editor.md) | ile | raster | open tool |
 | ~1995 | [C64 Super Hires Editor](formats/c/c64-super-hires-editor.md) | she | raster | open tool |
 | ~1995 | [C64 X-FLI Editor](formats/c/c64-x-fli-editor.md) | xfl | raster | open tool |
@@ -1959,9 +1959,10 @@
 | <=1996 | [Broken Sword sprites and screens](formats/b/broken-sword-graphics.md) | clu | raster, game graphics, sprite or bitmap font | open tool |
 | <=1996 | [Build engine palette (PALETTE.DAT, LOOKUP.DAT)](formats/b/build-engine-palette.md) | dat | game graphics, sprite or bitmap font | open tool |
 | <=1996 | [Business Card Designer Plus (BCP)](formats/b/business-card-designer-plus.md) | bcp | document, catalogue or container | original software |
-| ~1996 | [C64 Super Hires FLI Editor / SHF-XL](formats/c/c64-super-hires-fli-editor-shf-xl.md) | shf shx | raster | open tool |
+| <=1996 | [C64 Super Hires FLI Editor / SHF-XL](formats/c/c64-super-hires-fli-editor-shf-xl.md) | shf shx | raster | open tool |
+| <=1996 | [C64 Super Hires Interlace FLI Editor](formats/c/c64-super-hires-interlace-fli-editor.md) | sif | raster | open tool |
 | ~1996 | [C64 Super Hires Studio](formats/c/c64-super-hires-studio.md) | shs | raster | open tool |
-| ~1996 | [C64 UFLI-editor](formats/c/c64-ufli-editor.md) | ufl | raster | open tool |
+| <=1996 | [C64 UFLI-editor](formats/c/c64-ufli-editor.md) | ufl | raster | open tool |
 | <=1996 | [Canon BJC printer raster](formats/c/canon-bjc.md) |  | raster | open tool |
 | 1996 | [Cavewars animation and dialog](formats/c/cavewars-animation.md) | fin fdg | game graphics, sprite or bitmap font, animation | original software |
 | 1996 | [Cavewars font](formats/c/cavewars-font.md) | fnt | game graphics, sprite or bitmap font | original software |
@@ -2190,10 +2191,10 @@
 | <=1997 | [Blade Runner font (FON)](formats/b/blade-runner-font.md) | fon | game graphics, sprite or bitmap font | open tool |
 | <=1997 | [Blade Runner pictures (IMG, SHP)](formats/b/blade-runner-graphics.md) | img shp | raster, game graphics, sprite or bitmap font | open tool |
 | <=1997 | [Blade Runner slice animation](formats/b/blade-runner-slice-animation.md) | dat | animation, 3D model or scene | open tool |
+| <=1997 | [Blitz Basic shape](formats/b/blitz-basic-shape.md) | shp | game graphics, sprite or bitmap font | open tool |
 | <=1997 | [Blue Byte VISN image](formats/b/blue-byte-visn.md) | lib visn | raster, texture, game graphics, sprite or bitmap font | open tool |
 | <=1997 | [Bruker SFRM](formats/b/bruker-sfrm.md) | sfrm | scientific or geospatial | open tool |
 | ~1997 | [BTPC](formats/b/btpc.md) | btpc | raster | open tool |
-| ~1997 | [C64 UIFLI-editor](formats/c/c64-uifli-editor.md) | uif ufi uf2 | raster | open tool |
 | ~1997 | [C64 Vertical Hires Interlace Editor](formats/c/c64-vertical-hires-interlace-editor.md) | vhi | raster | open tool |
 | ~1997 | [Calendar Creator clip art archive](formats/c/calendar-creator-ca5.md) | ca5 | document, catalogue or container | original software |
 | <=1997 | [CARIS NTX](formats/c/caris-ntx.md) | ntx | vector, scientific or geospatial | closed program only |
@@ -2393,7 +2394,7 @@
 | <=1998 | [Brownie NGW bitmap](formats/b/brownie-ngw.md) | ngw | raster | open tool |
 | <=1998 | [BTIF bank image](formats/b/btif-bank-image.md) | btif btf | fax or scanned page | original software |
 | <=1998 | [BVH (Biovision Hierarchy)](formats/b/bvh-biovision-hierarchy.md) | bvh | 3D model or scene, animation | open tool |
-| ~1998 | [C64 Super Hires Interlace FLI Editor](formats/c/c64-super-hires-interlace-fli-editor.md) | sif | raster | open tool |
+| <=1998 | [C64 UIFLI-editor](formats/c/c64-uifli-editor.md) | uif ufi uf2 | raster | open tool |
 | <=1998 | [CAR model (Carnivores)](formats/c/carnivores-car-model.md) | car | 3D model or scene, animation, texture | open tool |
 | <=1998 | [CCX (Corel)](formats/c/ccx-corel.md) | ccx | vector | open tool |
 | <=1998 | [cdrLabel label](formats/c/cdrlabel-label.md) | clb | document, catalogue or container | original software |
@@ -3118,6 +3119,7 @@
 | <=2002 | [Award BIOS logo](formats/a/award-bios-logo.md) | epa bmp | raster | open tool |
 | <=2002 | [Barudan DSB embroidery](formats/b/barudan-dsb-embroidery.md) | dsb t03 | vector | open tool |
 | <=2002 | [Barudan U01 embroidery](formats/b/barudan-u01-embroidery.md) | u00 u01 u02 u03 u36 uxy | vector | open tool |
+| <=2002 | [Batman Vengeance TSD texture](formats/b/batman-vengeance-tsd.md) | tsd | raster, texture, animation | open tool |
 | <=2002 | [BFLI](formats/b/bfli.md) | bfli | raster | open tool |
 | <=2002 | [Big Mutha Truckers ARC texture](formats/b/big-mutha-truckers-arc-texture.md) | arc | texture | open tool |
 | <=2002 | [BioWare DDS texture (Neverwinter Nights)](formats/b/bioware-dds.md) | dds | texture | open tool |
@@ -3489,6 +3491,7 @@
 | <=2004 | [BrilliantPhoto database (BPTHUMBDATA)](formats/b/brilliantphoto-thumbnails.md) | bpthumbdata | document, catalogue or container | closed program only |
 | <=2004 | [Brother PEL and PEM Design Center files](formats/b/brother-pel-pem-design-center.md) | pel pem | raster, vector | original software |
 | 2004 | [Canon RAW 2](formats/c/canon-raw-2.md) | cr2 | camera raw | library |
+| <=2004 | [Captain Blood TXX texture](formats/c/captain-blood-txx.md) | txx | raster, texture | open tool |
 | ~2004 | [Casio BAY raw](formats/c/casio-bay-raw.md) | bay | camera raw | open tool |
 | <=2004 | [City of Heroes TEXTURE](formats/c/city-of-heroes-texture.md) | texture | texture | open tool |
 | <=2004 | [CodedColor picture cache](formats/c/codedcolor-cache.md) | dat pano | document, catalogue or container | closed program only |
@@ -3641,6 +3644,7 @@
 | ?2005 | [Atari Graphics Studio](formats/a/atari-graphics-studio.md) | ags | raster | open tool |
 | ~2005 | [Augmented PFM](formats/a/augmented-pfm.md) | pfm | raster | nothing found |
 | <=2005 | [AY Emulator Skin](formats/a/ay-emul-skin.md) | ays | raster | open tool |
+| <=2005 | [Beat Down STX texture (RenderWare image)](formats/b/beat-down-stx.md) | stx bin | raster, texture | open tool |
 | <=2005 | [Behemot Editor model (BRP, RT)](formats/b/behemot-editor.md) | brp rt | 3D model or scene | closed program only |
 | <=2005 | [BMS mesh (Silkroad Online)](formats/s/silkroad-bms.md) | bms | 3D model or scene | open tool |
 | <=2005 | [Brian Lara International Cricket 2005 TEX](formats/b/brian-lara-cricket-2005-tex.md) | tex | texture | open tool |
@@ -4219,6 +4223,8 @@
 | <=2010 | [BIAS FringeProcessor](formats/b/bias-fringeprocessor.md) | msk img raw flt | scientific or geospatial | unproven decoder only |
 | <=2010 | [Blizzard M3 model](formats/s/starcraft-2-m3.md) | m3 m3a | 3D model or scene | open tool |
 | <=2010 | [BrainSuite surface (DFS)](formats/b/brainsuite-dfs.md) | dfs | 3D model or scene, scientific or geospatial | open tool |
+| <=2010 | [Broken Sword 2 VIM picture](formats/b/broken-sword-2-vim.md) | vim | raster, game graphics, sprite or bitmap font | open tool |
+| <=2010 | [Broken Sword: The Director's Cut graphics](formats/b/broken-sword-directors-cut-graphics.md) | bm16 back face fg16 fore spr4 spr8 spra | raster, game graphics, sprite or bitmap font, animation | open tool |
 | <=2010 | [Brother fax UNI](formats/b/brother-fax-uni.md) | uni | fax or scanned page | closed program only |
 | ~2010 | [BSP (ZX Spectrum)](formats/b/bsp-zx-spectrum.md) | bsp | raster | open tool |
 | <=2010 | [C64 Dolphin Ed](formats/c/c64-dolphin-ed.md) | dol bed | raster | open tool |
@@ -4524,9 +4530,12 @@
 | <=2012 | [ZTEX texture (Fantasy Life)](formats/l/level-5-ztex.md) | ztex | texture | open tool |
 | <=2013 | [A.P.E. Research DAX and APDT](formats/a/ape-research-dax.md) | dax apdt | scientific or geospatial | open tool |
 | <=2013 | [AzDrawing picture (ADW)](formats/a/azdrawing-adw.md) | adw | raster | open tool |
+| <=2013 | [Ballad of Solar ZIMG texture](formats/b/ballad-of-solar-zimg.md) | zimg | raster, texture | open tool |
 | <=2013 | [Bio-Rad Image Lab SCN](formats/b/bio-rad-scn.md) | scn mscn | scientific or geospatial, raster | library |
 | <=2013 | [BirdFont project (BF)](formats/b/birdfont-project.md) | bf | font | open tool |
 | <=2013 | [BrainNet Viewer surface, node and edge files](formats/b/brainnet-viewer-nv.md) | nv node edge | 3D model or scene, scientific or geospatial | open tool |
+| <=2013 | [Broken Sword 5 SDW shadow](formats/b/broken-sword-5-sdw.md) | sdw | raster, game graphics, sprite or bitmap font | open tool |
+| <=2013 | [Broken Sword 5 STRM animation](formats/b/broken-sword-5-strm.md) | strm | raster, game graphics, sprite or bitmap font, animation | open tool |
 | <=2013 | [BTGA texture (Lego games)](formats/t/travellers-tales-btga.md) | btga lga | texture | open tool |
 | ?2013 | [DM4](formats/d/dm4.md) | dm4 | scientific or geospatial | open tool |
 | <=2013 | [DOSXYZnrc 3ddose dose file](formats/d/dosxyznrc-3ddose.md) | 3ddose bindos | scientific or geospatial | open tool |
@@ -5233,7 +5242,6 @@
 |  | [AzPainter picture (APD)](formats/a/azpainter-apd.md) | apd | raster | open tool |
 |  | [AZSystem CPB](formats/a/az-system-cpb.md) | cpb | raster | open tool |
 |  | [BAG 2.0 extract (Dutch addresses and buildings)](formats/l/lv-bag-extract.md) | xml zip | vector, scientific or geospatial | library |
-|  | [Ballad of Solar ZIMG texture](formats/b/ballad-of-solar-zimg.md) | zimg | raster, texture | open tool |
 |  | [Bandai Namco TXP texture package (NSTP, VTXP)](formats/b/bandai-namco-txp.md) | txp | texture | open tool |
 |  | [Bannerlord asset package](formats/b/bannerlord-tpac.md) | tpac | document, catalogue or container, texture, 3D model or scene | open tool |
 |  | [Bar-One label (LAB)](formats/b/bar-one-label.md) | lab | document, catalogue or container | original software |
@@ -5241,13 +5249,11 @@
 |  | [Barudan FDR and FMC disk](formats/b/barudan-fdr-fmc-disk.md) | fdr fmc | vector | closed program only |
 |  | [BasiL BCF](formats/b/basil-bcf.md) | bcf | raster | open tool |
 |  | [BasiL NG3](formats/b/basil-ng3.md) | ng3 | raster | open tool |
-|  | [Batman Vengeance TSD texture](formats/b/batman-vengeance-tsd.md) | tsd | raster, texture, animation | open tool |
 |  | [BBC Micro soft font](formats/b/bbc-micro-soft-font.md) |  | game graphics, sprite or bitmap font | open tool |
 |  | [BC packed bitmap](formats/t/tanaka-bc.md) | bc | raster | open tool |
 |  | [BD Pathway experiment](formats/b/bd-pathway-exp.md) | exp | scientific or geospatial, document, catalogue or container | library |
 |  | [BDI raster (BDI)](formats/b/bdi-raster.md) | bdi | raster | closed program only |
 |  | [Beastboot (BR)](formats/b/beastboot.md) | br | raster | closed program only |
-|  | [Beat Down STX texture (RenderWare image)](formats/b/beat-down-stx.md) | stx bin | raster, texture | open tool |
 |  | [BeF ALO](formats/b/bef-alo.md) | alo | raster | open tool |
 |  | [BeF ALP mask](formats/h/hmp-bef-alp.md) | alp | raster | open tool |
 |  | [BELL-DA packed bitmap](formats/b/bell-da-cp.md) | bmp | raster | open tool |
@@ -5269,7 +5275,6 @@
 |  | [Black Matrix 2 RWI picture](formats/b/black-matrix-2-rwi.md) | rwi | raster, texture | open tool |
 |  | [Black Rainbow BMD](formats/b/black-rainbow-bmd.md) | bmd | raster | open tool |
 |  | [Blade Chronicles model (MDL, MBN)](formats/b/blade-chronicles-mdl-mbn.md) | mdl mbn | 3D model or scene | open tool |
-|  | [Blitz Basic shape](formats/b/blitz-basic-shape.md) | shp | game graphics, sprite or bitmap font | open tool |
 |  | [Blitz3D model (B3D)](formats/b/blitz3d-model.md) | b3d | 3D model or scene, animation | open tool |
 |  | [Blockbench project (BBMODEL)](formats/b/blockbench-project-bbmodel.md) | bbmodel | 3D model or scene, animation | open tool |
 |  | [Bloček Unicode font (FU)](formats/b/blocek-fu-font.md) | fu ufn | game graphics, sprite or bitmap font | open tool |
@@ -5284,10 +5289,6 @@
 |  | [BPP picture (X68000)](formats/b/bpp-x68000.md) | bpp | raster | nothing found |
 |  | [BrainVISA mesh (MESH, TRI)](formats/b/brainvisa-mesh.md) | mesh tri | 3D model or scene, scientific or geospatial | library |
 |  | [BraveViewer (BRV)](formats/b/braveviewer.md) | brv | raster | closed program only |
-|  | [Broken Sword 2 VIM picture](formats/b/broken-sword-2-vim.md) | vim | raster, game graphics, sprite or bitmap font | open tool |
-|  | [Broken Sword 5 SDW shadow](formats/b/broken-sword-5-sdw.md) | sdw | raster, game graphics, sprite or bitmap font | open tool |
-|  | [Broken Sword 5 STRM animation](formats/b/broken-sword-5-strm.md) | strm | raster, game graphics, sprite or bitmap font, animation | open tool |
-|  | [Broken Sword: The Director's Cut graphics](formats/b/broken-sword-directors-cut-graphics.md) | bm16 back face fg16 fore spr4 spr8 spra | raster, game graphics, sprite or bitmap font, animation | open tool |
 |  | [Brother BFN and PEF embroidery fonts](formats/b/brother-bfn-embroidery-font.md) | bfn pef | vector | original software |
 |  | [Brother embroidery file (BDF)](formats/b/brother-bdf-embroidery.md) | bdf | vector | nothing found |
 |  | [Brother FCM cutting data](formats/b/brother-fcm-cutting.md) | fcm | vector | open tool |
@@ -5324,7 +5325,6 @@
 |  | [Canon CAPT printer data](formats/c/canon-capt.md) |  | raster | open tool |
 |  | [Canon Cinema RAW Light (CRM)](formats/c/canon-cinema-raw-light.md) | crm rmf | video, camera raw | open tool |
 |  | [Canvas collage and template (COLLAGE, TPL)](formats/c/canvas-collage.md) | collage tpl | document, catalogue or container | closed program only |
-|  | [Captain Blood TXX texture](formats/c/captain-blood-txx.md) | txx | raster, texture | open tool |
 |  | [Capture One preview (COP)](formats/c/capture-one-preview.md) | cop | raster | original software |
 |  | [Carriere CGD](formats/c/carriere-cgd.md) | cgd | raster | open tool |
 |  | [Cartography Shop map (CSM)](formats/c/cartography-shop-map.md) | csm | 3D model or scene | library |

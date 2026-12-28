@@ -53,7 +53,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Super Hires Editor](https://archive.org/details/d64_Super_Hires_Editor_1993_Vermes) (Vermes, 1993): a disk image
+- [Super Hires Editor 1.2](https://www.zimmers.net/anonftp/pub/cbm/c64/graphics/editors/SuperHiresEditor-v1.2.prg) (3Lux, 1994)
+- [Super Hires Editor 2.2](https://archive.org/download/Commodore_C64_TOSEC_2012_04_23/Commodore_C64_TOSEC_2012_04_23.zip/Commodore%20C64%20%5BTOSEC%20v2012-04-23%5D/Applications/Commodore%20C64%20-%20Applications%20-%20%5BPRG%5D%20%28TOSEC-v2012-04-14_CM%29/Super%20Hires%20Editor%20v2.2%20%281994-04-26%29%283Lux%29.zip) (3Lux, 26 April 1994): from TOSEC's collection
+
+Which of them writes `.sh1` and `.sh2` files isn't known.
 
 ## Related formats
 

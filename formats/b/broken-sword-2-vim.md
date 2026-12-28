@@ -6,9 +6,9 @@ kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["vim"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Revolution Software"]
+first_released: "<=2010"
+date_basis: "sourced limit: the year of the remastered version for Windows"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Broken Sword 2 VIM picture
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Broken Sword 2](https://archive.org/details/broken-sword-2-linux) (Revolution Software): the game of 1997 and the remastered version. Changed copy: the games for Windows packed in one file to run on Linux, by its description; no unchanged copy was found
 
 ## Related formats
 
@@ -74,5 +74,5 @@ Numbers have the low byte first. If the top bit is set, the unpacked pixels are 
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [Wikipedia](https://en.wikipedia.org/wiki/Broken_Sword_II:_The_Smoking_Mirror), the remastered version for Windows came out in September 2010
 - [Game Extractor, `Viewer_VIM_RGBA.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_VIM_RGBA.java)

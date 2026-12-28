@@ -7,8 +7,8 @@ extensions: ["stx", "bin"]
 mime_types: []
 platforms: ["PlayStation 2"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=2005"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Beat Down STX texture (RenderWare image)
@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Beat Down: Fists of Vengeance, test version of 11 May 2005](https://archive.org/details/BeatDownFistsofVengeanceMay112005prototype) (PlayStation 2): the version for the E3 fair, by the note on the item
 
 ## Related formats
 
@@ -89,7 +89,7 @@ Numbers have 4 bytes, the low byte first.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [Wikipedia](https://en.wikipedia.org/wiki/Beat_Down:_Fists_of_Vengeance), the game came out in August 2005
 - [XeNTaX wiki backup, page "Beat Down: Fists of Vengeance STX"](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/XentaxWiki-20230130220202.xml)
 - [Game Extractor, `Viewer_XAF_XAF_STX.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_XAF_XAF_STX.java)
 - [librw, `rwbase.h`](https://github.com/aap/librw/blob/18532c2e13efbc1aa43f0b00b4459831f9414de0/src/rwbase.h)

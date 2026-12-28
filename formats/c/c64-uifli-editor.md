@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["uif", "ufi", "uf2"]
 mime_types: []
 platforms: ["Commodore 64"]
-developers: []
-first_released: "~1997"
-date_basis: "unsourced estimate"
+developers: ["Crest"]
+first_released: "<=1998"
+date_basis: "sourced limit: the date of a disk with the first version"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # C64 UIFLI-editor
@@ -51,7 +51,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [UIFLI Editor 1.0](https://archive.org/download/Commodore_C64_TOSEC_2012_04_23/Commodore_C64_TOSEC_2012_04_23.zip/Commodore%20C64%20%5BTOSEC%20v2012-04-23%5D/Applications/Commodore%20C64%20-%20Applications%20-%20%5BD64%5D%20%28TOSEC-v2012-04-08_CM%29/UIFLI%20Editor%20v1.0%20%2819xx%29%28Crest%29.zip) (Crest): a disk image from TOSEC's collection
+- [UIFLI Editor 1.0, the program alone](https://archive.org/download/Commodore_C64_TOSEC_2012_04_23/Commodore_C64_TOSEC_2012_04_23.zip/Commodore%20C64%20%5BTOSEC%20v2012-04-23%5D/Applications/Commodore%20C64%20-%20Applications%20-%20%5BPRG%5D%20%28TOSEC-v2012-04-14_CM%29/UIFLI%20Editor%20v1.0%20%2819xx%29%28Crest%29.zip)
 
 ## Related formats
 
@@ -82,7 +83,7 @@ Colours, sprites and bitmap work together as in a [UFLI picture](../c/c64-ufli-e
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: the disk magazine News Press 17b of 16 February 1998 has `UIFLI-EDITOR V.1`, by the disk lists of `Derbyshire_Ram_Collection_Complete_Public_Version.b` in the [Scenebase collection](https://archive.org/details/scenebase-complete_202508)
 - [recoil: `recoil.fu` line 12217](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L12217)
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)
 - [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03)

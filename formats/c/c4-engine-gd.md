@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles on archive.org have no copy of the games that GARbro names.
 
 ## Related formats
 

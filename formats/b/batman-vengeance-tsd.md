@@ -6,9 +6,9 @@ kinds: ["raster", "texture", "animation"]
 extensions: ["tsd"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Ubi Soft Montreal"]
+first_released: "<=2002"
+date_basis: "sourced limit: the year of the version for Windows"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Batman Vengeance TSD texture
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Batman: Vengeance, demo](https://archive.org/details/batman-vengeance) (Ubi Soft Montreal, published by Ubi Soft, Windows): from the disc of DVD Gamer, October 2002
+- [Batman: Vengeance](https://archive.org/details/batman-vengeance-pc) (Windows): the CD
+- [Batman: Vengeance, Spanish version](https://archive.org/details/batman-vengeance-pc-2002-es) (2002, Windows)
+- [Manual](https://archive.org/details/batman-pc-uk-manual), British edition
 
 ## Related formats
 
@@ -88,5 +91,5 @@ Numbers have 4 bytes, the low byte first.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [Wikipedia](https://en.wikipedia.org/wiki/Batman:_Vengeance) has the first versions in October 2001 and the one for Windows in September 2002
 - [Game Extractor, `Viewer_000_8_TSD.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_000_8_TSD.java)

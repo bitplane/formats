@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["shs"]
 mime_types: []
 platforms: ["Commodore 64"]
-developers: []
+developers: ["Rascal (Sun Designs)"]
 first_released: "~1996"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # C64 Super Hires Studio
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Super Hires Studio](https://www.zimmers.net/anonftp/pub/cbm/c64/graphics/editors/SuperHiresStudio.sfx) (Rascal of Sun Designs): with the source of a program that shows the pictures
 
 ## Related formats
 

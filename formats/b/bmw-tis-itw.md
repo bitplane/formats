@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles on archive.org have only a copy of the manual for the E36 turned into web pages, without the program.
 
 ## Related formats
 

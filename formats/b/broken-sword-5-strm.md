@@ -6,9 +6,9 @@ kinds: ["raster", "game graphics, sprite or bitmap font", "animation"]
 extensions: ["strm"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Revolution Software"]
+first_released: "<=2013"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Broken Sword 5 STRM animation
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Broken Sword 5: The Serpent's Curse, GOG version 2.1.0.3](https://archive.org/details/broken-sword-5-the-serpents-curse-linux-gog-phoenix-games-lab) (Revolution Software, 2013, Linux)
+- [Broken Sword 5, another copy](https://archive.org/details/broken-sword-5-linux): the game for Windows, packed in one file to run on Linux
+- [The maker's page](https://revolution.co.uk/games_catalog/broken-sword-5/)
 
 ## Related formats
 
@@ -95,5 +97,5 @@ The palette has 256 colours of 4 bytes: red, green, blue, opacity.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [Wikipedia](https://en.wikipedia.org/wiki/Broken_Sword_5:_The_Serpent%27s_Curse), the first part came out in December 2013
 - [Game Extractor, `Viewer_VT7A_VT7A_STRM_STRM.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_VT7A_VT7A_STRM_STRM.java)

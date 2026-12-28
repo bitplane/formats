@@ -50,7 +50,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [FLI Editor](https://archive.org/details/d64_FLI_Editor_1992_Faces) (Faces, 1992): a disk image
+- [FLI Editor](https://archive.org/download/Commodore_C64_TOSEC_2012_04_23/Commodore_C64_TOSEC_2012_04_23.zip/Commodore%20C64%20%5BTOSEC%20v2012-04-23%5D/Applications/Commodore%20C64%20-%20Applications%20-%20%5BPRG%5D%20%28TOSEC-v2012-04-14_CM%29/FLI%20Editor%20%281989%29%28Saga%29.zip) (Saga, 1989): from TOSEC's collection
+- [FLI Editor 3.2](https://www.zimmers.net/anonftp/pub/cbm/c64/graphics/editors/FLI-Editor-v3.2.prg) (Dolphins, 1989)
+
+These programs make pictures with the FLI trick. Whether one of them writes this kind of file isn't known.
 
 ## Related formats
 

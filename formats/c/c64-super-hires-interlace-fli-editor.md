@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["sif"]
 mime_types: []
 platforms: ["Commodore 64"]
-developers: []
-first_released: "~1998"
-date_basis: "unsourced estimate"
+developers: ["Crest"]
+first_released: "<=1996"
+date_basis: "sourced limit: the year of the disk with version 1.0"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # C64 Super Hires Interlace FLI Editor
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Krestology Tools](https://archive.org/details/d64_Krestology_Tools_1996_Crest) (Crest, 1996): a disk image with `SHIF-EDITOR V1.0`
+- [Super Hires Interlace FLI Editor](https://archive.org/details/d64_Super-Hires_Interlace_FLI_Editor_1996_Magna_Media) (published by Magna Media, 1996): a disk image
+- [Page in the Commodore 64 Scene Database](https://csdb.dk/release/?id=101839) (not checked: the site refuses automated readers)
 
 ## Related formats
 
@@ -67,6 +69,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source that could be opened; the first survey named <https://csdb.dk/release/?id=101839>, a site that refuses automated readers
+- Date, as a limit: [Krestology Tools](https://archive.org/details/d64_Krestology_Tools_1996_Crest), 1996 by its title
+- Contents of the Krestology Tools disk: `DEMOS.SB-info/CBMDirs.txt` in the [Scenebase collection](https://archive.org/details/scenebase-complete_202508)
 - [recoil: `recoil.fu` line 12163](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L12163)
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)

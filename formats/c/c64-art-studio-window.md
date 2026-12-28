@@ -7,8 +7,8 @@ extensions: ["mwi", "mwin"]
 mime_types: []
 platforms: ["Commodore 64"]
 developers: []
-first_released: "~1986"
-date_basis: "unsourced estimate"
+first_released: "<=1987"
+date_basis: "sourced limit: the year of version 1.2b"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # C64 Art Studio window
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Advanced Art Studio 1.2b](https://archive.org/details/d64_Advanced_Art_Studio_v1.2b_1987_Rainbird_Software) (Rainbird Software, 1987): a disk image
 
 ## Related formats
 
@@ -66,6 +66,6 @@ From RECOIL's source. The first byte is not used. The next two give the position
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [Advanced Art Studio 1.2b](https://archive.org/details/d64_Advanced_Art_Studio_v1.2b_1987_Rainbird_Software), 1987 by its title
 - [recoil: `recoil.fu` line 10915](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10915)
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)

@@ -6,7 +6,7 @@ kinds: ["raster", "animation"]
 extensions: ["cgx"]
 mime_types: []
 platforms: ["Commodore 64"]
-developers: []
+developers: ["OpCoders Inc."]
 first_released: "2023"
 date_basis: "sourced"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # C64 Commodore Grafix
@@ -56,7 +56,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [C64 OS](https://www.c64os.com/store/) (OpCoders Inc.): sold by its maker, also as a download only
+- [Image Viewer](https://www.c64os.com/c64os/imageviewer): the maker's page about the program that shows these files
 
 ## Related formats
 

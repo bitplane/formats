@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Black Matrix 2 RWI picture
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Black Matrix II](https://archive.org/details/ps-2-c-00000-black-matrix-ii-japan-ps-2-classic) (PlayStation 2, Japanese). Changed copy: packed again to run on the PlayStation 3, by its title; no unchanged copy was found
 
 ## Related formats
 

@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["ufl"]
 mime_types: []
 platforms: ["Commodore 64"]
-developers: []
-first_released: "~1996"
-date_basis: "unsourced estimate"
+developers: ["Crest"]
+first_released: "<=1996"
+date_basis: "sourced limit: the year of the disk with version 1.0"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["uflEditor"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # C64 UFLI-editor
@@ -51,7 +51,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Krestology Tools](https://archive.org/details/d64_Krestology_Tools_1996_Crest) (Crest, 1996): a disk image with `UFLI-EDITOR V1.0`
+- [UFLI-Editor 1.0](https://archive.org/download/Commodore_C64_TOSEC_2012_04_23/Commodore_C64_TOSEC_2012_04_23.zip/Commodore%20C64%20%5BTOSEC%20v2012-04-23%5D/Applications/Commodore%20C64%20-%20Applications%20-%20%5BPRG%5D%20%28TOSEC-v2012-04-14_CM%29/UFLI-Editor%20v1.0%20%2819xx%29%28Crest%29.zip) (Crest): from TOSEC's collection
+- [Page in the Commodore 64 Scene Database](https://csdb.dk/release/?id=12670) (not checked: the site refuses automated readers)
 
 ## Related formats
 
@@ -91,7 +93,8 @@ In a packed file the third byte is the mark. The data after it is read forwards:
 
 ## Sources
 
-- Date: no source that could be opened; the first survey named <https://csdb.dk/release/?id=12670>, a site that refuses automated readers
+- Date, as a limit: [Krestology Tools](https://archive.org/details/d64_Krestology_Tools_1996_Crest), 1996 by its title
+- Contents of the Krestology Tools disk: `DEMOS.SB-info/CBMDirs.txt` in the [Scenebase collection](https://archive.org/details/scenebase-complete_202508)
 - [recoil: `recoil.fu` line 12205](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L12205)
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)
 - [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03)

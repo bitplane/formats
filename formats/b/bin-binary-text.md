@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["binaryText"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # BIN (Binary Text)
@@ -60,7 +60,9 @@ See also [ANSI Art](../a/ansi-art.md).
 
 ## Original software
 
-None recorded yet.
+- [TheDraw, version of September 1991](https://archive.org/details/msdos_festival_TDRAW500) (Ian E. Davis, DOS, shareware)
+
+TheDraw can save its pictures as `.BIN`, says [Wikipedia](https://en.wikipedia.org/wiki/TheDraw). Which program did so first isn't known.
 
 ## Related formats
 

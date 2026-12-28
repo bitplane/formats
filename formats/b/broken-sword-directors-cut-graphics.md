@@ -6,9 +6,9 @@ kinds: ["raster", "game graphics, sprite or bitmap font", "animation"]
 extensions: ["bm16", "back", "face", "fg16", "fore", "spr4", "spr8", "spra"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Revolution Software"]
+first_released: "<=2010"
+date_basis: "sourced limit: the year of the version for Windows"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Broken Sword: The Director's Cut graphics
@@ -64,7 +64,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Broken Sword: The Shadow of the Templars, Director's Cut](https://archive.org/details/pc-dvd-game-ita-broken-sword-il-segreto-dei-templari-the-director-s-cut-iso.by-hackers-god) (Windows): the Italian DVD. Perhaps a changed copy: it comes from a file-sharing network, and its description says no more; no other copy was found
+- [The maker's page](https://revolution.co.uk/games_catalog/broken-sword-1/)
 
 ## Related formats
 
@@ -106,7 +107,7 @@ The **frame table** has 12 bytes for each frame: width, height, x and y of 2 byt
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [Wikipedia](https://en.wikipedia.org/wiki/Broken_Sword:_The_Shadow_of_the_Templars), the version for Windows came out in September 2010; [the maker](https://revolution.co.uk/games_catalog/broken-sword-1/) gives 2009 for the first one
 - [sword1-dc, `dump.py`](https://github.com/vpelletier/sword1-dc/blob/24fddb349ad6295ec2f933702adf9c2af829cca3/dump.py)
 - [Game Extractor, `Viewer_DAT_HSFS_SPR8_SPR8.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_DAT_HSFS_SPR8_SPR8.java)
 - [Game Extractor, `Viewer_DAT_HSFS_BM16_BM16.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_DAT_HSFS_BM16_BM16.java)
