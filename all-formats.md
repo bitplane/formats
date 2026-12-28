@@ -53,6 +53,7 @@
 | ~1980 | [ZMap Plus grid](formats/z/zmap-plus-grid.md) | dat | scientific or geospatial | open tool |
 | 1981 | [BBC Micro mode image](formats/b/bbc-micro-mode-image.md) | bb0 bb1 bb2 bb4 bb5 | raster | open tool |
 | ~1981 | [BSAVE Image](formats/b/bsave-image.md) | pic scn bsv cgx | raster | open tool |
+| <=1981 | [CalComp 906/907 plotter language](formats/c/calcomp-906-907.md) | 906 907 | vector | library |
 | <=1981 | [ELAS raster (NASA Earth Resources Laboratory)](formats/e/elas-raster.md) | elas | scientific or geospatial | open tool |
 | 1981 | [Flexible Image Transport System](formats/f/flexible-image-transport-system.md) | fits fts fit | scientific or geospatial | library |
 | <=1981 | [imPRESS (Imagen printer language)](formats/i/impress-imagen.md) | imp | raster, vector | documentation only |
@@ -464,7 +465,6 @@
 | <=1988 | [Bakutoushi Patton-kun packed tiles](formats/p/patton-kun-rle-tiles.md) |  | raster, game graphics, sprite or bitmap font | original software |
 | <=1988 | [Bradford font (BF2)](formats/b/bradford-font.md) | bf2 | game graphics, sprite or bitmap font | original software |
 | 1988 | [BUFR](formats/b/bufr.md) | bufr | scientific or geospatial | open tool |
-| <=1988 | [CalComp 906/907 plotter language](formats/c/calcomp-906-907.md) | 906 907 | vector | closed program only |
 | <=1988 | [Captain Comic image](formats/c/captain-comic-image.md) | ega | raster, game graphics, sprite or bitmap font | open tool |
 | <=1988 | [Captain Comic tiles and sprites (TT2, SHP)](formats/c/captain-comic-tiles.md) | tt2 shp 0 1 2 | raster, game graphics, sprite or bitmap font | open tool |
 | ~1988 | [Cheese](formats/c/cheese.md) | che | raster | open tool |
@@ -2198,7 +2198,7 @@
 | ~1997 | [BTPC](formats/b/btpc.md) | btpc | raster | open tool |
 | ~1997 | [C64 Vertical Hires Interlace Editor](formats/c/c64-vertical-hires-interlace-editor.md) | vhi | raster | open tool |
 | ~1997 | [Calendar Creator clip art archive](formats/c/calendar-creator-ca5.md) | ca5 | document, catalogue or container | original software |
-| <=1997 | [CARIS NTX](formats/c/caris-ntx.md) | ntx | vector, scientific or geospatial | closed program only |
+| <=1997 | [CARIS NTX](formats/c/caris-ntx.md) | ntx | vector, scientific or geospatial | open tool |
 | ~1997 | [Cartesian Perceptual Compression](formats/c/cartesian-perceptual-compression.md) | cpi cpc | raster | original software |
 | <=1997 | [CEL picture (Ready for Math with Pooh)](formats/p/pooh-cel.md) | cel pal | raster, game graphics, sprite or bitmap font | open tool |
 | 1997 | [CIFF / CRW (Canon)](formats/c/ciff-crw.md) | crw | camera raw | library |
@@ -2589,6 +2589,7 @@
 | <=1999 | [AVS X image](formats/a/avs-x-image.md) | x avs mbfavs | raster | library |
 | ~1999 | [Axialis ScreenSaver Producer](formats/a/axialis-screensaver-producer.md) | ssp | document, catalogue or container | original software |
 | <=1999 | [Bernina ART and ARX embroidery](formats/b/bernina-art-embroidery.md) | art art42 arx | vector | closed program only |
+| <=1999 | [BImageQuantize image](formats/b/bimagequantize.md) | biq | raster | original software |
 | <=1999 | [Bink Video](formats/b/bink-video.md) | bik bik2 bk2 tgr | video | open tool |
 | ~1999 | [Blue Scan drawing](formats/b/blue-scan-drawing.md) | blsc | vector | nothing found |
 | <=1999 | [Brilliant Digital b3d movie (B3D)](formats/b/brilliant-digital-b3d.md) | b3d | 3D model or scene, animation | closed program only |
@@ -5265,7 +5266,6 @@
 |  | [BF_Movie frame sequence](formats/e/ethornell-bf-movie.md) | bm | animation | open tool |
 |  | [BFRES textures (FTEX)](formats/n/nintendo-bfres.md) | bfres | texture, 3D model or scene, document, catalogue or container | open tool |
 |  | [BigWorld model in World of Tanks (VISUAL, PRIMITIVES)](formats/b/bigworld-visual-primitives.md) | visual visual_processed primitives primitives_processed | 3D model or scene | open tool |
-|  | [BImageQuantize image](formats/b/bimagequantize.md) | biq | raster | original software |
 |  | [Bioptigen OCT file](formats/b/bioptigen-oct.md) | oct | scientific or geospatial | library |
 |  | [BioWare TPC textures](formats/b/bioware-tpc.md) | tpc | raster, texture, animation | open tool |
 |  | [BioWare TXB textures](formats/b/bioware-txb.md) | txb | raster, texture | open tool |
@@ -5293,7 +5293,7 @@
 |  | [Brother BFN and PEF embroidery fonts](formats/b/brother-bfn-embroidery-font.md) | bfn pef | vector | original software |
 |  | [Brother embroidery file (BDF)](formats/b/brother-bdf-embroidery.md) | bdf | vector | nothing found |
 |  | [Brother FCM cutting data](formats/b/brother-fcm-cutting.md) | fcm | vector | open tool |
-|  | [Brother HBP printer raster](formats/b/brother-hbp.md) |  | raster | nothing found |
+|  | [Brother HBP printer raster](formats/b/brother-hbp.md) |  | raster | open tool |
 |  | [Brother KH-930 and KH-940 pattern disk](formats/b/brother-kh930-pattern-disk.md) | dat img | raster | open tool |
 |  | [Brother P-touch / QL raster](formats/b/brother-p-touch-raster.md) | prn bin | raster | open tool |
 |  | [Brother PEN stitch data](formats/b/brother-pen-embroidery.md) | pen | vector | open tool |

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification"]
+needs: ["date", "specification"]
 ---
 
 # BizTalk XLANG schedule drawing (SKV)
@@ -47,7 +47,12 @@ None recorded.
 
 ## Samples
 
-No loose sample was found. Whether the discs below hold some was not checked.
+From the disc of BizTalk Server 2002, folder `PROGRAM FILES/Microsoft BizTalk Server/SDK`, which has 42 of these drawings:
+
+- [`XLANG Samples/Schedule Throttling/ThrottlingSample.skv`](https://archive.org/download/X08-56350/BTS2002DEV_EN.iso/PROGRAM%20FILES%2FMicrosoft%20BizTalk%20Server%2FSDK%2FXLANG%20Samples%2FSchedule%20Throttling%2FThrottlingSample.skv) (158,720 bytes)
+- [`XLANG Samples/QueueListener/ListenerApp/ClientApp.skv`](https://archive.org/download/X08-56350/BTS2002DEV_EN.iso/PROGRAM%20FILES%2FMicrosoft%20BizTalk%20Server%2FSDK%2FXLANG%20Samples%2FQueueListener%2FListenerApp%2FClientApp.skv) (167,424 bytes)
+- [`Messaging Samples/SOC/Schedule/RequestResponse.skv`](https://archive.org/download/X08-56350/BTS2002DEV_EN.iso/PROGRAM%20FILES%2FMicrosoft%20BizTalk%20Server%2FSDK%2FMessaging%20Samples%2FSOC%2FSchedule%2FRequestResponse.skv) (175,616 bytes)
+- [`Messaging Samples/BTSAppIntegration/VB/source.skv`](https://archive.org/download/X08-56350/BTS2002DEV_EN.iso/PROGRAM%20FILES%2FMicrosoft%20BizTalk%20Server%2FSDK%2FMessaging%20Samples%2FBTSAppIntegration%2FVB%2Fsource.skv) (178,688 bytes)
 
 ## Original software
 
@@ -55,8 +60,7 @@ No loose sample was found. Whether the discs below hold some was not checked.
 - [BizTalk Server 2000, early version for a conference in 2000](https://archive.org/details/bts-pdc-microsoft-biz-talk-server-2000-pdc-pre-release)
 - [Resource CD for BizTalk Server 2000](https://archive.org/details/ms-biztalk2000-rescd-v1)
 - [Visio 2000 Standard SR-1](https://archive.org/details/X06-25080): the designer needs Visio 2000
-
-None of them was opened for this page.
+- [BizTalk Server 2002, version for development and test](https://archive.org/details/X08-56350)
 
 ## Related formats
 

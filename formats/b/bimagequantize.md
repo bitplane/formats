@@ -7,8 +7,8 @@ extensions: ["biq"]
 mime_types: []
 platforms: ["Amiga"]
 developers: ["Naveed Khugiani"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1999"
+date_basis: "sourced limit: the program is at Aminet since 9 June 1999"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -49,7 +49,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [BImageQuantize](https://aminet.net/package/util/pack/BImageQuantize) at Aminet, 58 KB, for any Amiga. It has its own documentation in the package
 
 ## Related formats
 
@@ -61,10 +61,10 @@ Not described in the sources opened here. The readme says only that the pictures
 
 ## Open questions and notes
 
-The program was not opened for this page.
+None.
 
 ## Sources
 
-- Date: no source
+- Date: [BImageQuantize at Aminet](https://aminet.net/package/util/pack/BImageQuantize), 9 June 1999
 - [Aminet: readme of BImageQuantize](https://aminet.net/util/pack/BImageQuantize.readme)
 - [TrID: BImageQuantize bitmap](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/b/bitmap-biq.trid.xml)

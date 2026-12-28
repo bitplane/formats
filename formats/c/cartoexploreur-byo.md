@@ -5,7 +5,7 @@ also_known_as: ["BYO map", "Bayo map"]
 kinds: ["raster", "scientific or geospatial"]
 extensions: ["byo"]
 mime_types: []
-platforms: ["Windows", "Pocket PC"]
+platforms: ["Windows", "Windows Mobile"]
 developers: ["Bayo"]
 first_released: "2000"
 date_basis: "sourced: a manual says that the discs were published from 2000 on"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["samples", "reverse engineering"]
+needs: ["reverse engineering"]
 ---
 
 # CartoExploreur map
@@ -48,13 +48,20 @@ No description of the layout was found.
 ## Samples
 
 - The disc of the eastern Morbihan below has 58 `.byo` files in its folder `Cartes`, from 2.8 to 16.8 MB each
+From the disc of the eastern Morbihan:
+
+- [`Cartes/959_879F.byo`](https://archive.org/download/56-est/56%20EST.ISO/Cartes%2F959_879F.byo) (2,791,566 bytes)
+- [`Cartes/069_879F.byo`](https://archive.org/download/56-est/56%20EST.ISO/Cartes%2F069_879F.byo) (6,321,620 bytes)
+
+From the disc of Brittany:
+
+- [`Cartes/3800CS.byo`](https://archive.org/download/bretagne_202402/BRETAGNE.ISO/Cartes%2F3800CS.byo) (3,812,459 bytes)
+- [`Cartes/2889CS.byo`](https://archive.org/download/bretagne_202402/BRETAGNE.ISO/Cartes%2F2889CS.byo) (4,218,478 bytes)
 
 ## Original software
 
 - [CartoExploreur 3, eastern Morbihan](https://archive.org/details/56-est) (2003): the program and a map disc
 - [CartoExploreur 3, all of Brittany](https://archive.org/details/bretagne_202402) (2003): the program and a map disc
-
-They were not opened for this page, apart from their lists of files.
 
 ## Related formats
 

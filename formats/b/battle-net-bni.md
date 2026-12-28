@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "documentation only"
 status: researched
-needs: ["date", "samples"]
+needs: ["date"]
 ---
 
 # Battle.net icons (BNI)
@@ -44,7 +44,13 @@ None recorded.
 
 ## Samples
 
-None recorded yet.
+From PvPGN, a free server that works like Battle.net:
+
+- [`icons_STAR.bni`](https://github.com/pvpgn/pvpgn-server/raw/2d6ff18d61bf60f716255bd1d075f3be22dee7bf/files/icons_STAR.bni) (24,555 bytes)
+- [`icons.bni`](https://github.com/pvpgn/pvpgn-server/raw/2d6ff18d61bf60f716255bd1d075f3be22dee7bf/files/icons.bni) (26,090 bytes)
+- [`icons-WAR3.bni`](https://github.com/pvpgn/pvpgn-server/raw/2d6ff18d61bf60f716255bd1d075f3be22dee7bf/files/icons-WAR3.bni) (36,931 bytes)
+
+The first two begin as described above.
 
 ## Original software
 

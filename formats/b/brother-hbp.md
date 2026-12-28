@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "software that opens it"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Brother HBP printer raster
@@ -41,7 +41,8 @@ The rows are packed in the same way in both.
 
 | Program | What it does |
 |---|---|
-| No program that shows the data was found. [Ghostscript](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/devices/gdevhl7x.c) | writes the first kind (devices `hl7x0`) |
+| [brdecode](https://github.com/pdewacht/brlaser/blob/2a49e3287c70c254e7e3ac9dabe9d6a07218c3fa/src/brdecode.cc), part of brlaser | turns the second kind into PBM pictures, one for each page |
+| [Ghostscript](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/devices/gdevhl7x.c) | writes the first kind (devices `hl7x0`) |
 | [brlaser](https://github.com/pdewacht/brlaser/blob/2a49e3287c70c254e7e3ac9dabe9d6a07218c3fa/src/job.cc) | a driver for CUPS; writes the second kind |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -58,8 +59,6 @@ None recorded yet.
 ## Original software
 
 - [Driver disk of the HL-1020](https://archive.org/details/hl-1020_disk1_kryoflux) (June 1998), for Windows 3.1 and 95
-
-It was not opened for this page.
 
 ## Related formats
 
@@ -102,3 +101,4 @@ When a field has its largest value, more bytes follow and are added to it: first
 - [line.cc](https://github.com/pdewacht/brlaser/blob/2a49e3287c70c254e7e3ac9dabe9d6a07218c3fa/src/line.cc)
 - [block.h](https://github.com/pdewacht/brlaser/blob/2a49e3287c70c254e7e3ac9dabe9d6a07218c3fa/src/block.h)
 - [job.cc](https://github.com/pdewacht/brlaser/blob/2a49e3287c70c254e7e3ac9dabe9d6a07218c3fa/src/job.cc)
+- [brdecode.cc](https://github.com/pdewacht/brlaser/blob/2a49e3287c70c254e7e3ac9dabe9d6a07218c3fa/src/brdecode.cc)
