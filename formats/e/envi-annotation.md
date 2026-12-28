@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector", "scientific or geospatial"]
 extensions: ["ann", "anz"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["NV5 Geospatial"]
 first_released: ""
 date_basis: "no source"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "platform", "samples", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # ENVI annotation (ANN, ANZ)
@@ -52,7 +52,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [ENVI 3.1](https://archive.org/details/1998-envi-31), Research Systems, 1998, for Windows
+- [ENVI 4.5](https://archive.org/details/envi-45), April 2008, for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

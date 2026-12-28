@@ -51,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Gravit Designer 3.3.3](https://archive.org/details/GravitDesignerInstaller3.3.3), April 2018
+
+It was not opened for this page.
 
 ## Related formats
 

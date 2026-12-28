@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification"]
+needs: ["date", "specification"]
 ---
 
 # LiveCycle Designer template (TDS)
@@ -44,11 +44,13 @@ None recorded.
 
 ## Samples
 
-None recorded yet.
+- [LiveCycle Designer 9.0](https://archive.org/details/designer-9.0): 306 templates in the folders `Templates` of `Designer 9.0.zip`, October 2010 (not opened)
 
 ## Original software
 
-None recorded yet.
+- [LiveCycle Designer 9.0](https://archive.org/details/designer-9.0), Adobe, 2010, for Windows
+
+It was not opened for this page.
 
 ## Related formats
 

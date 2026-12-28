@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification", "original software"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Punch! home design project (PRO)
@@ -49,7 +49,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [5 in 1 Home Design 3.5.2](https://archive.org/details/5-in-1-home-design), Punch! Software, 2000, for Windows
+- [Professional Home Design Suite Platinum 12](https://archive.org/details/my_disc), 2007, for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

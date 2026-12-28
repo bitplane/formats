@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector", "document, catalogue or container"]
 extensions: ["simp"]
 mime_types: []
-platforms: []
+platforms: ["Windows", "Linux", "macOS"]
 developers: ["Dusan Rodina"]
 first_released: "<=2011"
 date_basis: "sourced limit: [the author in his forum](https://www.softwareideas.net/tp/30/Archive?page=7), 20 February 2011"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification", "platform"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Software Ideas Modeler project (SIMP)
@@ -48,7 +48,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Download page of the maker](https://www.softwareideas.net/en/download), for Windows; under Linux and macOS it runs with Mono
+
+It was not opened for this page.
 
 ## Related formats
 

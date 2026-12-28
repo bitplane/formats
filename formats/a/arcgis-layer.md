@@ -60,10 +60,14 @@ ArcGIS Pro has a file for a whole map too, `.mapx`. It is JSON of the same model
 ## Samples
 
 - The [file formats wiki](http://fileformats.archiveteam.org/wiki/ArcGIS_Layer) links to samples of `.lyr` and `.lyrx`
+- [ArcView 9.3](https://archive.org/details/arcview93), 2008: 53 `.lyr` files in the folders `world_elevation` and `world_images` of the disc `Elev_Image_2008.ISO` (not opened)
 
 ## Original software
 
-None recorded yet.
+- [ArcGIS Desktop 10, education edition](https://archive.org/details/ArcGIS_Desktop_Education_Edition_121230_ERSI_10_2010), Esri, 2010, for Windows
+- [ArcView 9.3](https://archive.org/details/arcview93), Esri, 2008, for Windows; the item says that the program has to be activated
+
+None of them was opened for this page.
 
 ## Related formats
 

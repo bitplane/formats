@@ -7,8 +7,8 @@ extensions: ["lxf", "lxfml", "lxg", "lif"]
 mime_types: []
 platforms: ["Windows", "macOS"]
 developers: ["The LEGO Group"]
-first_released: ""
-date_basis: "no source"
+first_released: ">=2003"
+date_basis: "sourced limit: [Wikipedia on LEGO Digital Designer](https://en.wikipedia.org/wiki/Lego_Digital_Designer), first version of the program, 24 July 2003"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -55,7 +55,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [LEGO Digital Designer 1.6](https://archive.org/details/lego-digital-designer-1.6), for Windows
+- [2.2.6](https://archive.org/details/setup-lego-digital-designer-2.2.6) and [3.1.3](https://archive.org/details/setupldd-pc-3_1_3), for Windows. Each holds the original installer, and beside it a copy without its certificate
+- [4.2.5 to 4.3.12](https://archive.org/details/ldd_complete), with a custom version beside them
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -60,7 +60,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [XMind Pro 3.2.2](https://archive.org/details/xmind-pro-3.2.2)
+
+It was not opened for this page.
 
 ## Related formats
 

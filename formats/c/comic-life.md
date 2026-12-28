@@ -65,7 +65,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Download page of the maker](https://plasq.com/downloads/comic-life-desktop/), plasq: the present version, for macOS and Windows
+- [Comic Life 1.2.4](https://archive.org/details/comic-life-1.2.4-mac), 2006, for Mac OS X
+
+None of them was opened for this page.
 
 ## Related formats
 

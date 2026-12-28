@@ -64,7 +64,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [CS ChemOffice Net 3.1](https://archive.org/details/COFNET31_ZIP), CambridgeSoft, October 1995, for Windows: free, with CS ChemDraw Net 3.5.1, which shows drawings but does not save them. It is older than CDX
+- [ChemDraw Pro 8.0](https://archive.org/details/ChemDrawPro8.0), December 2003, for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

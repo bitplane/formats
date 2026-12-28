@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["characterStudioThumbnail"]
-opened_by: "original software"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---

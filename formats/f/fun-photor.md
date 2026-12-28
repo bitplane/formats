@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["funPhotor"]
-opened_by: "original software"
+opened_by: "closed program only"
 status: researched
 needs: ["date"]
 ---

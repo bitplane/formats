@@ -7,8 +7,8 @@ extensions: ["minder"]
 mime_types: []
 platforms: ["Linux"]
 developers: ["Trevor Williams"]
-first_released: ""
-date_basis: "no source"
+first_released: "2018"
+date_basis: "sourced: [release 1.0.0 of Minder](https://github.com/phase1geo/Minder/releases/tag/1.0.0), first version of the program, 26 June 2018"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples"]
+needs: ["samples"]
 ---
 
 # Minder mind map (MINDER)
@@ -49,7 +49,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Releases of Minder](https://github.com/phase1geo/Minder/releases), source code
+
+It was not opened for this page.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["samples", "specification", "original software"]
+needs: ["samples", "specification"]
 ---
 
 # PhotoFiltre path (PFV)
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [PhotoFiltre Studio 9.0](https://archive.org/details/PhotoFiltreStudio_6CdE1F), for Windows; it is older than Studio X, from which the format is known
+
+It was not opened for this page.
 
 ## Related formats
 

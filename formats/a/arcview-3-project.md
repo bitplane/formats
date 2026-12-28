@@ -7,8 +7,8 @@ extensions: ["apr", "avl", "def"]
 mime_types: []
 platforms: ["Windows", "Unix", "Classic Mac OS"]
 developers: ["Esri"]
-first_released: "<=1997"
-date_basis: "sourced limit: [ArcView 3.x on Wikipedia](https://en.wikipedia.org/wiki/ArcView_3.x): ArcView 3.0a of 1997; version 1.0 was of 1991"
+first_released: "<=1996"
+date_basis: "sourced limit: [disc of ArcView GIS 3.0](https://archive.org/details/1996-arcview-gis-30), September 1996; [version 1.0 was of 1991](https://en.wikipedia.org/wiki/ArcView_3.x)"
 registry_ids:
   just_solve: ""
   pronom: ["fmt/332"]
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["samples", "specification", "versions"]
+needs: ["specification", "versions"]
 ---
 
 # ArcView GIS project (APR)
@@ -53,11 +53,14 @@ The number after the slash is the version of ArcView. Version 3.3 of May 2002 wa
 
 ## Samples
 
-None recorded yet.
+- [ArcView GIS tutorial disc](https://archive.org/details/ArcView_GS_Tutorial_Disc_for_Windows_76002_GIS_by_ESRI_1997), 1997: `INTROAV/DATA/GTKAV.APR` of January 1997 (not opened)
 
 ## Original software
 
-None recorded yet.
+- [ArcView GIS 3.0](https://archive.org/details/1996-arcview-gis-30), Esri, September 1996, for Windows NT and 3.x
+- [ArcView GIS tutorial disc](https://archive.org/details/ArcView_GS_Tutorial_Disc_for_Windows_76002_GIS_by_ESRI_1997), Esri, 1997, for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

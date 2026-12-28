@@ -62,7 +62,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Download page of the maker](https://staruml.io/download/): trial of the present version, for Windows, macOS and Linux. The older program that wrote `.uml` was not looked for
+
+It was not opened for this page.
 
 ## Related formats
 

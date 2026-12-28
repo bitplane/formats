@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Download page of the maker](http://www.flowgorithm.org/download/): the present version and older ones, for Windows
+- [Flowgorithm 3.3.1](https://archive.org/details/flowgorithm), for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

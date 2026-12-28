@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["canvasImage"]
 opened_by: "open tool"
 status: researched
-needs: ["specification", "original software"]
+needs: ["specification"]
 ---
 
 # Canvas (Deneba)
@@ -46,7 +46,7 @@ Files of version 5 and later can be packed as a whole. They then have the text `
 |---|---|---|---|
 | 1 | November 1987 | For the Macintosh | [Wikipedia](https://en.wikipedia.org/wiki/Canvas_X) |
 | 3.5 | not found | Also for Windows; both use the same files | as above |
-| 5 | not found | Written anew | as above |
+| 5 | <=1996 | Written anew | as above; the date from a [disc of August 1996](https://archive.org/details/deneba-canvas-5-for-windows-95-and-windows-nt-5.0-1996-08-english-cd) |
 | 6 | <=1998 | `CANVAS6` at offset 25 | as above, [TrID definitions](https://mark0.net/soft-trid-e.html) |
 | 6 to 8 | not found | Ending `.cnv` | [Thorsted](https://preservation.tylerthorsted.com/2024/03/29/canvas/) |
 | 9 | after April 2003 | The first from ACD Systems. Ending `.cvx`, used up to Canvas X | [Wikipedia](https://en.wikipedia.org/wiki/Canvas_X), [Thorsted](https://preservation.tylerthorsted.com/2024/03/29/canvas/) |
@@ -78,7 +78,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Canvas 5.0](https://archive.org/details/deneba-canvas-5-for-windows-95-and-windows-nt-5.0-1996-08-english-cd), August 1996, for Windows 95 and NT
+- [Canvas 5.0.3](https://archive.org/details/canvas-5-5.0.3-installer-mac), 1997, for the Mac
+- [Canvas 6, the maker's trial](https://archive.org/details/canvas-6-trial), 1999, for Windows and the Mac
+- [Canvas 7.0.2](https://archive.org/details/canvas-702-windows-1999), 1999, for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

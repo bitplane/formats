@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # BrickLink Studio model
@@ -57,7 +57,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Download page of the maker](https://www.bricklink.com/v3/studio/download.page): Studio for Windows and macOS
+
+It was not opened for this page.
 
 ## Related formats
 

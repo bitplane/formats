@@ -50,7 +50,11 @@ Layouts for DYMO label printers, with text, bar codes and pictures at fixed plac
 
 ## Original software
 
-None recorded yet.
+- [DYMO Label Software 4.2.1](https://archive.org/details/dymo-label-software-v4.2.1-win-95-nt), 2001, for Windows 95 and NT
+- [DYMO Label Software 5.0.5, 6.1.1 and 7.2](https://archive.org/details/dymo-label-software-v7.2-mac-os), for Mac OS 8.6 to 9 and Mac OS X; with the kit for programmers
+- [DYMO Label Software 8.3](https://archive.org/details/dymo-label-software-v-8.3)
+
+None of them was opened for this page.
 
 ## Related formats
 

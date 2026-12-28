@@ -7,8 +7,8 @@ extensions: ["gst"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["MapInfo"]
-first_released: "<=2010"
-date_basis: "sourced limit: a discussion of September 2010 on [MapInfo-L](https://groups.google.com/g/mapinfo-l/c/42MQpWIRK5o)"
+first_released: "<=2004"
+date_basis: "sourced limit: the oldest `.gst` file on the [disc of MapInfo Professional 8.0](https://archive.org/details/map-info-8), 26 August 2004"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "documentation", "reverse engineering"]
+needs: ["date", "documentation", "reverse engineering"]
 ---
 
 # MapInfo geoset (GST)
@@ -46,11 +46,14 @@ None recorded.
 
 ## Samples
 
-None recorded yet.
+- [MapInfo Professional 8.0](https://archive.org/details/map-info-8): ten `.gst` files of 2004 and 2005 in `MAPINFO/Data/extras/StreetPro Samples` of `MapInfo8.iso` (not opened)
 
 ## Original software
 
-None recorded yet.
+- [MapInfo Professional 5.5](https://archive.org/details/mipro-55), for Windows
+- [MapInfo Professional 8.0](https://archive.org/details/map-info-8), May 2005, for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

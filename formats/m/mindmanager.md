@@ -62,7 +62,9 @@ Mind maps: a subject in the middle, with branches, notes, icons and pictures aro
 
 ## Original software
 
-None recorded yet.
+- [MindManager 9.1.157](https://archive.org/details/20240819_20240819_0748), 2010, for Windows, with the user guide
+
+It was not opened for this page.
 
 ## Related formats
 

@@ -57,7 +57,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [OpenMind, the maker's demo](https://archive.org/details/tucows_348348_MatchWare_OpenMind), January 2004, for Windows
+- [OpenMind 2](https://archive.org/details/open-mind-2), 2005
+
+None of them was opened for this page.
 
 ## Related formats
 

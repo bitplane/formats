@@ -49,7 +49,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [HyperSnap 7.23](https://archive.org/details/hypersnap_723), 2013, for Windows; it saves this format
+- [HyperSnap-DX 5.04.02](https://archive.org/details/hypersnap-dx-version-5.04.02), 2003, the maker's trial; it is older than the format
+
+None of them was opened for this page.
 
 ## Related formats
 

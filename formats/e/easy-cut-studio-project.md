@@ -54,7 +54,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Download page of the maker](https://www.easycutstudio.com/download.html): trial of version 6, for Windows and macOS
+
+It was not opened for this page.
 
 ## Related formats
 

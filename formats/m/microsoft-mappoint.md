@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "specification", "versions"]
+needs: ["specification", "versions"]
 ---
 
 # Microsoft MapPoint, Streets & Trips and AutoRoute map (PTM, EST, AXE)
@@ -58,11 +58,16 @@ The layout changed with each version, and an older version cannot open files of 
 
 ## Samples
 
-None recorded yet.
+- [MapPoint 2004](https://archive.org/details/microsoft-mappoint-2004-north-american-maps-x09-62389), 2003: maps such as `Sales.ptm` in `MapPoint/MSMap/PFiles/MSMap/Samples` of disc 1, and a template `.ptt` (not opened)
+- [MapPoint 2001](https://archive.org/details/microsoft-mappoint-2001-english-north-america): the template `MSMap/PFiles/MSMap/Template/NewMap.ptt` of January 2000 on `CD1.iso` (not opened)
 
 ## Original software
 
-None recorded yet.
+- [MapPoint 2001](https://archive.org/details/microsoft-mappoint-2001-english-north-america), Microsoft, 2000, for Windows
+- [MapPoint 2004](https://archive.org/details/microsoft-mappoint-2004-north-american-maps-x09-62389), 2003, for Windows
+- [Streets & Trips 2001](https://archive.org/details/Microsoft_Streets_and_Trips_2001_Microsoft_X05-38338_2000), 2000, for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

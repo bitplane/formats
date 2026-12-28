@@ -15,7 +15,7 @@ registry_ids:
   wikidata: ["Q28205464"]
   loc: []
   dexvert: ["photoStudio"]
-opened_by: "original software"
+opened_by: "closed program only"
 status: researched
 needs: ["date"]
 ---

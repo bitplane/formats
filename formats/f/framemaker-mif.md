@@ -49,7 +49,11 @@ None recorded.
 
 ## Original software
 
-None recorded yet.
+- [FrameMaker 5](https://archive.org/details/framemaker-5), Adobe, May 1996, for the Mac
+- [FrameMaker 5.0](https://archive.org/details/framemaker-5-unix), for HP-UX and Solaris
+- [FrameMaker 6](https://archive.org/details/adobe-framemaker-6-unix-2000), Adobe, 2000, for Unix
+
+None of them was opened for this page.
 
 ## Related formats
 

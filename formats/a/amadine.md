@@ -53,7 +53,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Installer from the maker](https://cdn.belightsoft.com/downloads/Amadine.dmg), BeLight, for macOS
+
+It was not opened for this page.
 
 ## Related formats
 

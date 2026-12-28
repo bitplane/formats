@@ -7,8 +7,8 @@ extensions: ["xdw", "xbd"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Fuji Xerox", "FUJIFILM Business Innovation"]
-first_released: ""
-date_basis: "no source"
+first_released: ">=1996"
+date_basis: "sourced limit: [Japanese Wikipedia on DocuWorks](https://ja.wikipedia.org/wiki/DocuWorks), first version of the program, December 1996"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -54,7 +54,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [DocuWorks Viewer Light 10](https://archive.org/details/Fujifilm_DocuWorks_Viewer_Light_10), Fujifilm: the free viewer, for Windows
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -72,7 +74,7 @@ From the free specification, not from the makers:
 
 ## Open questions and notes
 
-- The year of the first version was not found in a source that was opened.
+- The program is of December 1996. Whether its first version wrote the same files was not checked.
 
 ## Sources
 

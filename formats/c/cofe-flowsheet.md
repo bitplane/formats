@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "specification", "original software"]
+needs: ["date", "specification"]
 ---
 
 # COFE flowsheet (FSD)
@@ -52,7 +52,9 @@ A plan of a chemical plant, with its streams and units, from COFE. This is the f
 
 ## Original software
 
-None recorded yet.
+- [Download page of AmsterCHEM](https://www.amsterchem.com/downloads.html), which sends its readers to cocosimulator.org for COCO with COFE
+
+It was not opened for this page.
 
 ## Related formats
 

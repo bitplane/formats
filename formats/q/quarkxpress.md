@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["document/quarkXPress"]
 opened_by: "open tool"
 status: researched
-needs: ["specification", "samples"]
+needs: ["specification"]
 ---
 
 # QuarkXPress (QXD, QXP)
@@ -73,11 +73,14 @@ On the Macintosh the type is `XDOC`, or `XTMP` for a template.
 
 ## Samples
 
-None recorded yet.
+- [QuarkXPress 4.1](https://archive.org/details/quarkxpress-4.1): lessons of 1997 and 1998 in the folder `TUTORIAL`, such as `LESSON5/POSTER.QX_`. The ending suggests that they are packed (not opened)
 
 ## Original software
 
-None recorded yet.
+- [QuarkXPress 4.1](https://archive.org/details/quarkxpress-4.1), 1999
+- [QuarkXPress 6.0](https://archive.org/details/QuarkXPress60), 2003, for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -59,7 +59,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Silhouette Studio 4.3.263](https://archive.org/details/silhouette-studio_v4.3.263), October 2019, for Windows
+
+It was not opened for this page.
 
 ## Related formats
 

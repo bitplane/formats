@@ -7,8 +7,8 @@ extensions: ["lbrn", "lbrn2", "lbart"]
 mime_types: []
 platforms: []
 developers: ["LightBurn Software"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2020"
+date_basis: "sourced limit: [the maker's own list of releases](https://github.com/LightBurnSoftware/deployment/releases), whose oldest entry was put there on 7 February 2020"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -60,7 +60,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Trial from the maker](https://lightburnsoftware.com/pages/download-trial)
+- [All releases since 0.6.00](https://github.com/LightBurnSoftware/deployment/releases), from the maker
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -55,7 +55,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Edge Animate 6.0](https://archive.org/details/edge-animate-6-0-0-ls-17), Adobe
+
+It was not opened for this page.
 
 ## Related formats
 

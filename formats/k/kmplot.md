@@ -49,7 +49,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [KmPlot 0.3](https://archive.org/details/tucows_31897_kmplot), April 2001, source code
+- [Page of KmPlot at KDE](https://apps.kde.org/kmplot/): the present version
+
+None of them was opened for this page.
 
 ## Related formats
 

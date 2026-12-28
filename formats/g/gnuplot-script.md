@@ -57,7 +57,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Download page of gnuplot](https://www.gnuplot.info/download.html)
+- [gnuplot 3.3](https://archive.org/details/GPT3311_ZIP), 1993
+- [gnuplot 3.4, source code](https://archive.org/details/GPT34SRC_ZIP), 1993
+- [gnuplot 3.5](https://archive.org/details/GPT35WIN_ZIP), 1993, for Windows and DOS
+
+None of them was opened for this page.
 
 ## Related formats
 
