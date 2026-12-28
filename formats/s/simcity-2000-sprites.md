@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # SimCity 2000 sprites
@@ -49,11 +49,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- In `SC2K_SE_WIN.ISO` of the [Special Edition](https://archive.org/details/sc2k_se_win_202503): `WIN31/DATA/LARGE.DAT` with the sprites of the Windows version, `DOS/SC2000.DAT` for DOS, and many `.MIF` files in `WIN31/SCURKART`, such as `BIGBEN.MIF`
 
 ## Original software
 
-None recorded yet.
+- [SimCity 2000 Special Edition](https://archive.org/details/sc2k_se_win_202503), Windows and DOS: the disc, with SCURK
+- [SimCity 2000, demo](https://archive.org/details/Simcity2000Demo), DOS
+- [SimCity 2000 Urban Renewal Kit](https://archive.org/details/001577-Simcity2000UrbanRenewalKit) (SCURK), Windows, 1994: two disks
 
 ## Related formats
 

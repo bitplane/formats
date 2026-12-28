@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # The Simpsons: Tapped Out picture (.rgb)
@@ -59,7 +59,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [The Simpsons: Tapped Out 1.0.0](https://archive.org/details/The_Simpsons___Tapped_Out_1.0.0_ios_4.0), iOS 4.0 and later. The list of its package names no `.rgb` file
 
 ## Related formats
 

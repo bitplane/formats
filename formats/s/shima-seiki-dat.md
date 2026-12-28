@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Shima Seiki knitting program (DAT)
@@ -55,7 +55,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [SDS KnitPaint-Online](https://www.shimaseiki.com/product/knit/sds_knitpaint-online/), Windows 11, by Shima Seiki: the KnitPaint program of the maker's design system SDS-ONE APEX as a program of its own. It needs a code from the maker, and its page doesn't name the format
+
+No copy was found at archive.org.
 
 ## Related formats
 

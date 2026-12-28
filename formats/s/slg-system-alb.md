@@ -54,7 +54,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The files belong to games for Windows by Ge-sen18 (げーせん18) and unicorn-a. No full game was found at archive.org. The makers' own updates are kept in the web archive; what is in them was not looked at.
+
+- 詩篇Ⅱ (Shihen II, 2009), update 1.01a: [page](http://web.archive.org/web/20201110110729/http://www.unicorn-a.com/download/gesen18/shihen2.html), [file](http://web.archive.org/web/20201110110859/http://www.unicorn-a.com/download/gesen18/data/shihen2v101a.exe)
+- More updates, such as 三極姫 (Sangoku Hime, 2010), update 1.02a: [page](http://web.archive.org/web/20201110113030/http://www.unicorn-a.com/download/gesen18/sangokus.html), [file](http://web.archive.org/web/20201110113328/http://www.unicorn-a.com/download/gesen18/data/sangokuhimev102as.exe)
+
+asmodean's tool was made for 詩篇69 and 詩篇Ⅱ.
 
 ## Related formats
 
@@ -89,10 +94,11 @@ To unpack, take a byte. If the first byte of its pair is the value itself, write
 
 ## Open questions and notes
 
-- asmodean's page is dated 17 August 2007 and names Gesen 18 (ゲーセン18) and unicorn-a as makers of games with this engine.
+- asmodean's page is dated 17 August 2007 and names Gesen 18 (げーせん18) and unicorn-a as makers of games with this engine.
 
 ## Sources
 
 - [GARbro, `ImageALB.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/Slg/ImageALB.cs)
 - [SLGSystemDataTool, `SLG_Images.py`](https://github.com/TesterTesterov/SLGSystemDataTool/blob/57a0bc753eca2e599bc22b40b745779388b681c7/SLG_Images.py)
 - [asmodean's page on alb2png](https://web.archive.org/web/2012id_/http://asmodean.reverse.net/pages/alb2png.html)
+- [unicorn-a: update of 詩篇Ⅱ](http://web.archive.org/web/20201110110729/http://www.unicorn-a.com/download/gesen18/shihen2.html)

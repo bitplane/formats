@@ -52,7 +52,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+GARbro's [list of games](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/docs/supported.html) puts Silky's IFLS archives, the kind these pictures come from, in three games: Flutter of Birds, Flutter of Birds II and Nikutai Ten'i.
+
+The right edition was not found at archive.org, searched by the titles. It has [a copy of the first game](https://archive.org/details/v2379_r65881-JP) with other archives and the program `AI6WIN.exe`, a later engine. Perhaps a changed copy: a file `AI6WIN.exe.org` lies beside the program. The web archive has nothing of silkys.co.jp but its file for robots.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Sierra SEQ film
@@ -46,11 +46,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- `1.SEQ`, `BLOOD.SEQ`, `INTRO.SEQ`, `MORPH.SEQ` and five more in `gkdemo.zip` of the [Gabriel Knight demo](https://archive.org/details/GabrielKnightSinsoftheFathers_1020), dated May and June 1993
 
 ## Original software
 
-None recorded yet.
+- [Gabriel Knight: Sins of the Fathers, demo](https://archive.org/details/GabrielKnightSinsoftheFathers_1020), DOS, 1993
+- [Gabriel Knight: Sins of the Fathers](https://archive.org/details/Gabriel_Knight_Sins_of_the_Father_SierraOriginals_Sierra_On-Line_1996), 1996, the SierraOriginals edition
+- [King's Quest VI](https://archive.org/details/kq6_1992), DOS, 1992
 
 ## Related formats
 

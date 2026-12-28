@@ -7,8 +7,8 @@ extensions: ["oim"]
 mime_types: []
 platforms: ["PlayStation 2"]
 developers: ["Capcom"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2004"
+date_basis: "sourced limit: the dates of the files on the European disc"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Shadow of Rome OIM3 pictures
@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Shadow of Rome](https://archive.org/details/shadow-of-rome-europe-australia-en-fr-de-es-it), PlayStation 2, Europe and Australia, in five languages: the disc. The pictures are not named in its list; it has three large files, `IMAGE0.IMG` to `IMAGE2.IMG`
 
 ## Related formats
 
@@ -94,6 +94,6 @@ The pictures come first in the list, then the palettes: the first picture takes 
 
 ## Sources
 
-- Date: no source
+- Date: <https://archive.org/details/shadow-of-rome-europe-australia-en-fr-de-es-it> (the list of the disc: the large files are of 9 December 2004)
 - [Game Extractor, `Plugin_OIM_OIM3.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_OIM_OIM3.java)
 - [Game Extractor, `Viewer_OIM_OIM3_IMG.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_OIM_OIM3_IMG.java)

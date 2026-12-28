@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # BMS mesh (Silkroad Online)
@@ -53,7 +53,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Silkroad Online 1.01](https://archive.org/details/silkroadonlineclient20050930), Windows, 30 September 2005: the program of the game for the whole world
+- [Silkroad Online 1.240](https://archive.org/details/silkroadonlineclient20081219), 19 December 2008
+- [Silkroad Online 1.377](https://archive.org/details/silkroad-online-global-official-v-1-377), 2012
+- [Silkroad Online 2.051](https://archive.org/details/ksro_2_051), the Korean edition
 
 ## Related formats
 

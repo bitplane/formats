@@ -52,7 +52,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The maker's programs are Moviemaker and Movieplayer, which the [guide to the Indy](https://archive.org/details/sgi-indy-product-guide-94) of July 1994 names among its tools for digital media. They belong to the IRIX system. A disc whose list names them was not found; these are the nearest:
+
+- [IRIX 6.5.16](https://archive.org/details/irix-6-5-16): the discs of the system
+- [SGI Desktop Special Edition 1.1](https://archive.org/details/SGIDesktopSpecialEdition11), 1995, and [1.0](https://archive.org/details/SGIDesktopSpecialEdition10)
+- [Hot Mix 4](https://archive.org/details/sgi_Hot_Mix_4), 1993: a disc of demos
 
 ## Related formats
 
@@ -153,3 +157,4 @@ This rests on one reader. No search for a second one was made.
 - Date: no source
 - FFmpeg, [`mvdec.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/mvdec.c): the maker
 - [`mvcdec.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/mvcdec.c)
+- [SGI Indy Product Guide](https://archive.org/details/sgi-indy-product-guide-94), July 1994

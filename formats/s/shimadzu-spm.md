@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. Archive.org has only other programs by Shimadzu, the [American site](https://www.ssi.shimadzu.com/products/surface-analysis/index.html) offers no download, and neither did a web search.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Sierra SCI cursor
@@ -53,7 +53,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [King's Quest IV](https://archive.org/details/kq4_1988), DOS, 1988: `KQ4.RAR` has this engine; `KQ4_AGI.RAR` is the version with the [older engine](../s/sierra-agi-view.md)
+- [Leisure Suit Larry III, demo](https://archive.org/details/LeisureSuitLarryIIIPassionatePattiinPursuitofthePulsatingPectorals_1020), DOS, 1989, 16 colours
+
+The pointers are inside the games' `RESOURCE` files.
 
 ## Related formats
 

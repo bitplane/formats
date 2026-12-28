@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # Robot animation (Sierra SCI32)
@@ -55,11 +55,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- `90.RBT`, `91.RBT`, `161.RBT` and others in the folder `ROBOT` of `PHANTAS2.ISO` in [Phantasmagoria](https://archive.org/details/phantasmagoria-1995-sierra-online-ms-dos-cd-rom), dated July 1995
 
 ## Original software
 
-None recorded yet.
+- [Phantasmagoria](https://archive.org/details/phantasmagoria-1995-sierra-online-ms-dos-cd-rom), DOS, 1995: all seven discs
+- [King's Quest VII, demo](https://archive.org/details/Princeless_Bride_demo), Windows, 1994. Whether the demo has films in this format was not checked
 
 ## Related formats
 

@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+GARbro's [list of games](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/docs/supported.html) gives one game for this format, Sweet ~Hanjuku na Tenshi-tachi~. It was not found at archive.org, searched by its title. The web archive has nothing of silkys.co.jp but its file for robots.
 
 ## Related formats
 

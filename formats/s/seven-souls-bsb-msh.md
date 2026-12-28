@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. Archive.org has nothing under the name in English or Korean, and the web archive has pages of the Korean site 7souls.hangame.com but no program.
 
 ## Related formats
 

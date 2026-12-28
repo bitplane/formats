@@ -5,7 +5,7 @@ also_known_as: ["SHTXFS", "SHTXFF", "SHTXF4"]
 kinds: ["texture"]
 extensions: ["shtx", "btx"]
 mime_types: []
-platforms: ["Wii", "PlayStation Vita"]
+platforms: ["Wii", "PlayStation Vita", "PlayStation Portable"]
 developers: ["Shade"]
 first_released: ""
 date_basis: "no source"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # SHTX texture (Shade, Danganronpa)
@@ -45,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Kuriimu2, `SHTX.cs`](https://github.com/FanTranslatorsInternational/Kuriimu2/blob/6babcdc3562975f445f258f0b7f1d9bd8e5e2a83/plugins/Shade/plugin_shade/Images/SHTX.cs) and [`ShtxSupport.cs`](https://github.com/FanTranslatorsInternational/Kuriimu2/blob/6babcdc3562975f445f258f0b7f1d9bd8e5e2a83/plugins/Shade/plugin_shade/Images/ShtxSupport.cs): three kinds
 - [Scarlet, `SHTXFS.cs`](https://github.com/xdanieldzd/Scarlet/blob/8d9e9cd34f6563da4a0f9b8797c3a1dd35542a4c/Scarlet.IO.ImageFormats/SHTXFS.cs) and [`SHTX.cs`](https://github.com/xdanieldzd/Scarlet/blob/8d9e9cd34f6563da4a0f9b8797c3a1dd35542a4c/Scarlet.IO.ImageFormats/SHTX.cs): a second reader for `FS`, and the only one for the kind without letters
+- [Strikers 2013 Documentation](https://github.com/obluda3/obluda3.github.io/blob/34f895fabff960c680854c8d758254b461e00dee/strikers/index.md#shtx), by obluda3: the header and the three kinds, and the name in full, "Shade Texture"
 
 ## Samples
 
@@ -52,7 +53,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The files belong to games. Notes on the files of Inazuma Eleven GO Strikers 2013 for the Wii name SHTX as the main kind of texture in the game.
+
+- [Inazuma Eleven GO Strikers 2013](https://archive.org/details/inazuma-eleven-go-strikers-2013-japan.-7z), Wii, Japan: the disc is `Inazuma Eleven Go - Strikers 2013 (Japan).7z`; the second file there is a patch with English textures by players
+- [Inazuma Eleven Strikers](https://archive.org/details/inazuma-eleven-strikers-e), Wii, Europe: an earlier game of the series; whether it has the same files was not checked
 
 ## Related formats
 
@@ -92,3 +96,4 @@ None recorded yet.
 - [`ShtxSupport.cs`](https://github.com/FanTranslatorsInternational/Kuriimu2/blob/6babcdc3562975f445f258f0b7f1d9bd8e5e2a83/plugins/Shade/plugin_shade/Images/ShtxSupport.cs)
 - [Scarlet, `SHTXFS.cs`](https://github.com/xdanieldzd/Scarlet/blob/8d9e9cd34f6563da4a0f9b8797c3a1dd35542a4c/Scarlet.IO.ImageFormats/SHTXFS.cs)
 - [`SHTX.cs`](https://github.com/xdanieldzd/Scarlet/blob/8d9e9cd34f6563da4a0f9b8797c3a1dd35542a4c/Scarlet.IO.ImageFormats/SHTX.cs)
+- [Strikers 2013 Documentation](https://github.com/obluda3/obluda3.github.io/blob/34f895fabff960c680854c8d758254b461e00dee/strikers/index.md)

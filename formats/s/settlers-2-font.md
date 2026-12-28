@@ -7,8 +7,8 @@ extensions: ["fnt"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Blue Byte"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1996"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "specification"]
 ---
 
 # The Settlers II font
@@ -48,11 +48,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- `FONT14.FNT` (16,315 bytes) in `SETTLER2/DATA/IO` of [The Gold Edition](https://archive.org/details/msdos_Settlers_II_The_Gold_Edition_1997)
 
 ## Original software
 
-None recorded yet.
+- [The Settlers II: The Gold Edition](https://archive.org/details/msdos_Settlers_II_The_Gold_Edition_1997), DOS, 1997, the full game
+- [The Settlers II, demo 1.02](https://archive.org/details/settlers-fr), DOS, 1996, in French; its fonts were not looked for
 
 ## Related formats
 
@@ -97,6 +98,6 @@ The data starts with 2 bytes for each row: the place of the row, counted from th
 
 ## Sources
 
-- Date: no source
+- Date: <https://en.wikipedia.org/wiki/The_Settlers_II>
 - libsiedler2, [`ArchivItem_Font.cpp`](https://github.com/Return-To-The-Roots/libsiedler2/blob/62d848dfcfc9d6be715953377b838ac24f995106/src/ArchivItem_Font.cpp)
 - Robigo, [LST archives and their items](https://github.com/WelshProgrammer/RobigoEngine/blob/a6c17d13c4c20cc8e3eb300ba88cfc84e5154d64/docs/formats/lst.md)

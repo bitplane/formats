@@ -1,9 +1,9 @@
 ---
 id: expressit-xpr
-name: "exPressIT and CD LabelMaker design (XPR)"
-also_known_as: ["XPR", "exPressIt label", "Memorex CD LabelMaker design"]
+name: "exPressIT and CD LabelMaker design (XPR, GDS)"
+also_known_as: ["XPR", "GDS", "exPressIt label", "Memorex CD LabelMaker design"]
 kinds: ["document, catalogue or container"]
-extensions: ["xpr"]
+extensions: ["xpr", "gds"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["RMT"]
@@ -20,29 +20,32 @@ status: researched
 needs: ["date", "specification", "second reader"]
 ---
 
-# exPressIT and CD LabelMaker design (XPR)
+# exPressIT and CD LabelMaker design (XPR, GDS)
 
 Designs for the labels and paper inserts of CDs, floppy, Zip and Jaz disks, MiniDiscs, audio and video tapes. The program is exPressIT by RMT, which Memorex sold as CD LabelMaker.
 
 ## How to recognise it
 
-The file starts with `TPF0`, then a byte 12 (hexadecimal) and the name `TDocumentContainer`. `TPF0` is the mark of objects saved by a program written in Delphi; other programs have it too, so look for the name as well. Seen in three samples.
+An `.xpr` file starts with `TPF0`, then a byte 12 (hexadecimal) and the name `TDocumentContainer`. `TPF0` is the mark of objects saved by a program written in Delphi; other programs have it too, so look for the name as well. Seen in three samples.
+
+A `.gds` file starts with the bytes 36 00 00 00 78 01 (hexadecimal): the length of the first block, then packed data. Seen in two samples. The GDSII files of chip design have the same ending and are something else.
 
 ## Versions and variants
 
 | Program | Ending of its designs |
 |---|---|
 | CD LabelMaker 4.6 (1999) | `.xpr` |
-| CD LabelMaker 5 (2001) | `.gds`, the only one that its help names |
-| exPressit SE 2.1 (2003) | `.exp`, on six sample designs |
+| CD LabelMaker 5, which is exPressit 5.1 (2001) | `.gds`, the same kind of objects in packed blocks |
+| exPressit SE 2.1 (2003) | `.exp`, [a different format](expressit-exp.md) |
 
-Whether the later two are related to `.xpr` inside was not checked. exPressit 4.3 (2006) has no designs of any of these endings on its disc.
+exPressit 4.3 (2006) has no designs of any of these endings on its disc.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| exPressIT, sold as CD LabelMaker 4.6 (RMT, Memorex; Windows) | makes, prints and saves the designs |
+| exPressIT, sold as CD LabelMaker 4.6 (RMT, Memorex; Windows) | makes, prints and saves the designs as `.xpr` |
+| CD LabelMaker 5 (RMT, Memorex; Windows) | the same as `.gds` |
 
 ## Documentation
 
@@ -56,6 +59,10 @@ Whether the later two are related to `.xpr` inside was not checked. exPressit 4.
 - [ACKEYBRD.XPR](https://archive.org/download/CD_Labelmaker_Memorex_Clip_Art_Images_version_4.6_Memtek_Products_Inc._1999/CD%20Labelmaker%20%28Memorex%29%28Clip%20Art%20Images%29%28version%204.6%29%28Memtek%20Products%2C%20Inc.%29%281999%29.iso/CD%20LabelMaker%2FSample%20Designs%2FACKEYBRD.XPR), 45,754 bytes, audio cassette
 - [MDVICTR.XPR](https://archive.org/download/CD_Labelmaker_Memorex_Clip_Art_Images_version_4.6_Memtek_Products_Inc._1999/CD%20Labelmaker%20%28Memorex%29%28Clip%20Art%20Images%29%28version%204.6%29%28Memtek%20Products%2C%20Inc.%29%281999%29.iso/CD%20LabelMaker%2FSample%20Designs%2FMDVICTR.XPR), 79,266 bytes, MiniDisc
 - [FDRIBBNS.XPR](https://archive.org/download/CD_Labelmaker_Memorex_Clip_Art_Images_version_4.6_Memtek_Products_Inc._1999/CD%20Labelmaker%20%28Memorex%29%28Clip%20Art%20Images%29%28version%204.6%29%28Memtek%20Products%2C%20Inc.%29%281999%29.iso/CD%20LabelMaker%2FSample%20Designs%2FFDRIBBNS.XPR), 233,899 bytes, floppy disk
+20 `.gds` designs in the folder `Sample Designs` of [the disc of version 5](https://archive.org/details/memorex-cd-dvd-label-maker-system), from April to July 2001. Two whose blocks were looked at:
+
+- [Dual Format JCI USQ.gds](https://archive.org/download/memorex-cd-dvd-label-maker-system/Memorex%20CD%20%26%20DVD%20LabelMaker%20System.iso/Sample%20Designs%2FUS%20Letter%2FDual%20Format%20JCI%20USQ.gds), 91,794 bytes, jewel case insert
+- [CD A4.gds](https://archive.org/download/memorex-cd-dvd-label-maker-system/Memorex%20CD%20%26%20DVD%20LabelMaker%20System.iso/Sample%20Designs%2FA4%2FCD%20A4.gds), 141,723 bytes, CD label
 
 ## Original software
 
@@ -68,11 +75,19 @@ None of them was opened for this page.
 
 ## Related formats
 
-None known.
+- [exPressit SE design](expressit-exp.md), from the later program
 
 ## Technical specification
 
-A tree of named objects and properties, as Delphi writes it. The start of the samples holds the name of the file with its old folder (`FileName`), `ViewMargin`, and `CurrentDocument` with a `TDocument` whose `PaperName` is `A4` and whose `PageOrientation` is `Portrait` or `Landscape`. The rest was not looked at.
+**XPR.** A tree of named objects and properties, as Delphi writes it. The start of the samples holds the name of the file with its old folder (`FileName`), `ViewMargin`, and `CurrentDocument` with a `TDocument` whose `PaperName` is `A4` and whose `PageOrientation` is `Portrait` or `Landscape`. The rest was not looked at.
+
+**GDS.** A row of blocks. Each is a length of 4 bytes, lowest byte first, and then that many bytes packed with zlib. Unpacked, a block is a tree of Delphi objects as in `.xpr`:
+
+| Block | Object | What it holds |
+|---|---|---|
+| 1 | `TVersion` | version 5.1 and the text `xpr` |
+| 2 | `TDocumentContainerInfo` | a small preview as BMP |
+| 3 | `TDocumentContainer` | the design, with paper, label shape and the objects on it |
 
 ## Open questions and notes
 

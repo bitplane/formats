@@ -57,7 +57,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found: the software belongs to the scanner. Archive.org has only manuals of later scanners, and Siemens' present site has nothing about the Vision's software.
 
 ## Related formats
 

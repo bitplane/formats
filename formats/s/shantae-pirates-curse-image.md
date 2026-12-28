@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Shantae and the Pirate's Curse image
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Shantae and the Pirate's Curse](https://store.steampowered.com/app/345820), Windows, 23 April 2015: sold at Steam; no demo is offered there
 
 ## Related formats
 

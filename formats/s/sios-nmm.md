@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. Archive.org has nothing, and the maker's [software page](https://www.sios-precision.com/en/products/metrology-software) and [download page](https://www.sios-precision.com/en/download) have only data sheets and drawings.
 
 ## Related formats
 

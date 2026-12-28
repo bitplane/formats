@@ -51,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The early version itself was not found at archive.org.
+
+- [Shadow Warrior Classic (1997)](https://store.steampowered.com/app/238070), Windows, free at Steam. Since May 2017 it also brings two early versions, [as players reported](https://forums.duke4.net/topic/9298-shadow-warrior-betas-released/). Whether one of them is the beta of 1993 is not known
 
 ## Related formats
 
@@ -85,3 +87,4 @@ Each part has one byte with its own width, and then this width × height pixels,
 - [Image Format](https://moddingwiki.shikadi.net/wiki/Shadow_Warrior_%281993_Beta%29_Image_Format)
 - [`img-sw93beta-bg-planar.cpp`](https://github.com/Malvineous/libgamegraphics/blob/8f9e0ef96e9a1731798db5651bc8daf76bd33f0c/src/img-sw93beta-bg-planar.cpp)
 - [`img-sw93beta-planar.cpp`](https://github.com/Malvineous/libgamegraphics/blob/8f9e0ef96e9a1731798db5651bc8daf76bd33f0c/src/img-sw93beta-planar.cpp)
+- [Duke4.net: Shadow Warrior betas released!](https://forums.duke4.net/topic/9298-shadow-warrior-betas-released/)

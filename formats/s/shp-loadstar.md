@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["loadstarSHP"]
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # SHP (Loadstar)
@@ -69,7 +69,12 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+The pictures came on the disks of the magazine, with the program that shows them.
+
+- [LOADSTAR 20](https://archive.org/details/Loadstar_Issue_020_1985_Softdisk_Side_A), Commodore 64, 1985: side A
+- [LOADSTAR 40](https://archive.org/details/Loadstar_Issue_040_1987_Softdisk_Side_B), 1987: side B
+
+What is on these two sides was not looked at.
 
 ## Related formats
 

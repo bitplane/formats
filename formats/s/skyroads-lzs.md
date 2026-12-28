@@ -7,8 +7,8 @@ extensions: ["lzs"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["BlueMoon Software"]
-first_released: "1993"
-date_basis: "sourced limit: the year of the game"
+first_released: "<=1992"
+date_basis: "sourced limit: the date of a file in the beta version of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["skyRoadsLZS"]
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # SkyRoads LZS
@@ -48,10 +48,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - [dexvert samples: skyRoadsLZS](https://sembiance.com/fileFormatSamples/image/skyRoadsLZS/)
+- `ANIM.LZS`, `CARS.LZS`, `DASHBRD.LZS` and `INTRO.LZS` in [SkyRoads](https://archive.org/details/SkyRoads)
+- `ANIM.LZS` and `WORLD0.LZS` in the [beta](https://archive.org/details/Skyroads_Beta_Cosmonaut2)
 
 ## Original software
 
-None recorded yet.
+- [SkyRoads](http://www.bluemoon.ee/history/skyroads/), DOS, on the maker's own page: the full game and the SkyRoads Xmas Special, both free, and a demo of each
+- [SkyRoads](https://archive.org/details/SkyRoads) at archive.org
+- [SkyRoads, beta](https://archive.org/details/Skyroads_Beta_Cosmonaut2), December 1992
 
 ## Related formats
 
@@ -67,6 +71,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/SkyRoads_(video_game)>
+- Date: [SkyRoads, beta](https://archive.org/details/Skyroads_Beta_Cosmonaut2), whose `ANIM.LZS` is dated 4 December 1992
 - [wuimg: `src/lib/skyroads.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/skyroads.c)
 - <https://moddingwiki.shikadi.net/wiki/SkyRoads_Image_Format>
+- [Wikipedia: SkyRoads](https://en.wikipedia.org/wiki/SkyRoads_%28video_game%29): the year of the game

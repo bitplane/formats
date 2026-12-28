@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation"]
 ---
 
 # The Settlers II LST archive
@@ -57,11 +57,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Many in the [demo](https://archive.org/details/settlers-fr), such as `DATA/BOBS/BOAT.LST` and `DATA/CBOB/ROM_BOBS.LST`, dated 4 June 1996
+- `BOAT.LST`, `MAP00.LST`, `CREDITS.LST` and others in `SETTLER2/DATA` of [The Gold Edition](https://archive.org/details/msdos_Settlers_II_The_Gold_Edition_1997)
 
 ## Original software
 
-None recorded yet.
+- [The Settlers II: The Gold Edition](https://archive.org/details/msdos_Settlers_II_The_Gold_Edition_1997), DOS, 1997, the full game
+- [The Settlers II, demo 1.02](https://archive.org/details/settlers-fr), DOS, 1996, in French
 
 ## Related formats
 

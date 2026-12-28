@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "platform", "original software"]
+needs: ["date", "platform"]
 ---
 
 # Skype emoticon set
@@ -49,7 +49,12 @@ None recorded.
 
 ## Original software
 
-None recorded yet.
+Which versions take such a set isn't known. The collection under Samples is of 2010, the time of Skype 2.8 for the Mac; its list is of the kind that Apple's programs use. Skype for the Mac, from the maker's own server:
+
+- [2.8.0.851](http://web.archive.org/web/20100807145907/http://download.skype.com/macosx/Skype_2.8.0.851.dmg), saved in 2010
+- [2.6.0.151](http://web.archive.org/web/20070810223200/http://download.skype.com/macosx/Skype_2.6.0.151.dmg), saved in 2007
+- [5.0.0.6378](http://web.archive.org/web/20101106032949/http://download.skype.com/macosx/Skype_5.0.0.6378.dmg), saved in 2010
+- [5.11.0.33](http://web.archive.org/web/20120918034156/http://download.skype.com/macosx/Skype_5.11.0.33.dmg), saved in 2012
 
 ## Related formats
 

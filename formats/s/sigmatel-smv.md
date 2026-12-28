@@ -44,6 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - FFmpeg, [`wavdec.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/wavdec.c) and [`mjpegdec.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/mjpegdec.c): reader
 - PNGCrushCS, [`SPEC.md`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Video/Formats/Smv/SPEC.md): description
+- [User guide of the Sylvania SMPK2066](https://archive.org/details/manualsonline-id-abda25fa-0924-8fb4-614e-091a1571d569) and [manual of the TrekStor i.Beat pink](https://archive.org/details/central-manuals-player_trekstor_i-beat_pink_v1-10_all.pdf): how the owner of a player makes the films
 
 ## Samples
 
@@ -51,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The converter came with the players; the manuals call it "SigmaTel Motion" and `video2smv.exe`. It was not found at archive.org under these names, nor among the files that the web archive has of sigmatel.com.
 
 ## Related formats
 

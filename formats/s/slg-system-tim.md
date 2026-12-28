@@ -52,7 +52,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The files belong to games for Windows by Ge-sen18 (げーせん18) and unicorn-a. No full game was found at archive.org. The makers' own updates are kept in the web archive; what is in them was not looked at.
+
+- 戦極姫 (Sengoku Hime, 2008), update 1.04: [page](http://web.archive.org/web/20150107045750/http://www.unicorn-a.com/download/gesen18/sengoku.html), [file](http://web.archive.org/web/20201110122027/http://www.unicorn-a.com/download/gesen18/data/sengokuv104.exe)
+- 三極姫 (Sangoku Hime, 2010), update 1.02a: [page](http://web.archive.org/web/20201110113030/http://www.unicorn-a.com/download/gesen18/sangokus.html), [file](http://web.archive.org/web/20201110113328/http://www.unicorn-a.com/download/gesen18/data/sangokuhimev102as.exe)
+
+Which games have TIM pictures isn't known.
 
 ## Related formats
 
@@ -85,3 +90,4 @@ None recorded yet.
 - Date: no source
 - [GARbro, `ImageTIM.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/Slg/ImageTIM.cs)
 - [SLGSystemDataTool, `SLG_Images.py`](https://github.com/TesterTesterov/SLGSystemDataTool/blob/57a0bc753eca2e599bc22b40b745779388b681c7/SLG_Images.py)
+- [unicorn-a: update of 戦極姫](http://web.archive.org/web/20150107045750/http://www.unicorn-a.com/download/gesen18/sengoku.html)

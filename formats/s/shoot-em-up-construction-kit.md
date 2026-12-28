@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["seuckSprite"]
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # Shoot 'Em Up Construction Kit
@@ -62,7 +62,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Shoot 'Em Up Construction Kit](https://archive.org/details/d64_Shoot_Em_Up_Construction_Kit_1987_Outlaw_Productions), Commodore 64, 1987, Outlaw Productions: disk
+- [Shoot'em-Up Construction Kit](https://archive.org/details/uta_Shootem-Up_Construction_Kit_1989_Toolbox_3094), 1989, Toolbox: tape
+- [Shoot'em-Up Construction Kit](https://archive.org/details/uta_Shootem-Up_Construction_Kit_1992_Gremlin_Graphics_GBH_6728), 1992, Gremlin Graphics: tape
 
 ## Related formats
 

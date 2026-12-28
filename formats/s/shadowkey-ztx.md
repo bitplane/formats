@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # ZTX textures (Shadowkey)
@@ -49,11 +49,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- `Crypt3.ztx`, `GhstPass.ztx` and others in `system/apps/6R51/CompiledMaps` of [version 0928](https://archive.org/details/Nokia_N-Gage_The_Elder_Scrolls_Travels_Shadowkey_v0928_1.0), dated 28 September 2004
+- `azra.ztx` with its palette `azra.pal`, `broken1.ztx` and others in `system/apps/6r51` of [the version of 26 October 2004](https://archive.org/details/Nokia_N-Gage_The_Elder_Scrolls_Travels_Shadowkey_26.10.2004)
 
 ## Original software
 
-None recorded yet.
+- [Shadowkey](https://archive.org/details/Nokia_N-Gage_The_Elder_Scrolls_Travels_Shadowkey_v0928_1.0), Nokia N-Gage, version 0928 (1.0)
+- [Shadowkey](https://archive.org/details/Nokia_N-Gage_The_Elder_Scrolls_Travels_Shadowkey_26.10.2004), Nokia N-Gage, 26 October 2004
+- [Manual](https://archive.org/details/shadowkey-manual)
 
 ## Related formats
 

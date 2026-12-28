@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Sierra SCI view
@@ -56,11 +56,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- `3759.V56` and `4101.V56` in `gkdemo.zip` of the [Gabriel Knight demo](https://archive.org/details/GabrielKnightSinsoftheFathers_1020)
 
 ## Original software
 
-None recorded yet.
+- [King's Quest IV](https://archive.org/details/kq4_1988), DOS, 1988: `KQ4.RAR` has this engine; `KQ4_AGI.RAR` is the version with the [older engine](../s/sierra-agi-view.md)
+- [Leisure Suit Larry III, demo](https://archive.org/details/LeisureSuitLarryIIIPassionatePattiinPursuitofthePulsatingPectorals_1020), DOS, 1989, 16 colours
+- [Leisure Suit Larry 5, demo](https://archive.org/details/LeisureSuitLarry5PassionatePattiDoesALittleUndercoverWorkDemo), DOS, 1991, 256 colours
+- [Gabriel Knight: Sins of the Fathers, demo](https://archive.org/details/GabrielKnightSinsoftheFathers_1020), DOS, 1993, 256 colours
+
+Most views are inside the games' `RESOURCE` files.
 
 ## Related formats
 

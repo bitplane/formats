@@ -54,9 +54,9 @@ None was found.
 
 ## Original software
 
-- [Rokkaku Daioh 5.25](https://archive.org/details/rokkaku-daioh-525), 1995: the Japanese original; the item also has a translated copy
+- [Rokkaku Daioh 5.25](https://archive.org/details/rokkaku-daioh-525), 1995: the Japanese original; the item also has a translated copy. Version 5.25 of 12 March 1996 is [at Vector](http://www.vector.co.jp/soft/dl/win95/art/se029598.html) (Japanese)
 - [HexaGreat 3D 5.25 in English](https://archive.org/details/hexagreat-3-d-5.25-en). Changed copy: translated; the original is the item above
-- [3DAce at Vector](http://www.vector.co.jp/soft/dl/win95/art/se029598.html) (Japanese), the original
+- [3DAce at Vector](http://www.vector.co.jp/soft/win95/art/se147323.html) (Japanese), the original
 - [3DAce 2.72](https://archive.org/details/3-dace-2.72-en), in English and French. Changed copy: translated
 - [NekoViewer 1.33](https://archive.org/details/neko-viewer-1.33-fr), in English and French. Changed copy: translated; no unchanged copy was found
 
@@ -64,7 +64,7 @@ None of them was opened for this page.
 
 ## Related formats
 
-None known.
+- [3DAce model](../0-9/3dace-ace.md) (ACE), from a similar program that reads and writes `.rok`
 
 ## Technical specification
 

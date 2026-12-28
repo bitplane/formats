@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["svf"]
 mime_types: ["image/vnd.svf"]
-platforms: []
+platforms: ["Windows"]
 developers: ["SoftSource", "NCSA"]
 first_released: "1994"
 date_basis: "sourced"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["simpleVectorFormat"]
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # Simple Vector Format
@@ -58,7 +58,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [SVF plug-in 1.8](http://web.archive.org/web/20010414013040/http://www.softsource.com:80/plugins/svf32v18.exe) for web browsers, Windows, by SoftSource: shows the files
+- [Vdraft 2.2, trial](http://web.archive.org/web/20160423124207/http://softsource.com/vtrial/vtrial22.exe), Windows, SoftSource's drawing program. Whether this version writes SVF was not checked
+- [SoftSource's page on SVF](http://www.softsource.com/svf/) also names a converter from HPGL
 
 ## Related formats
 

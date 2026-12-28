@@ -55,6 +55,7 @@ One search found no layout from the maker.
 
 - [libembroidery: `format-csd.c`](https://github.com/Embroidermodder/libembroidery/blob/b6ce12cbd199f71fe0b5c6e2645a6e2b9901acc8/format-csd.c): the reader used here
 - [Wilcom EmbroideryStudio: save designs in Singer CSD format](https://docs.wilcom.com/embroiderystudio/e4/en/MainHelp/Production/output/Save_designs_in_Singer_CSD_format.htm): the two types and their use
+- [MacEmbroidery user's manual](https://archive.org/details/mac-embroidery-users-manual): the manual of a Mac program for the POEM 500
 
 ## Samples
 
@@ -62,7 +63,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The files come from the programs for the machines, which were not found. Archive.org has only a [disc of Singer Futura software](https://archive.org/details/singer-futura-2004) of 2004, for a later machine. Whether it writes this format isn't known. The files that the web archive has of singerco.com are pages and designs in other formats.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Sierra SCI palette
@@ -57,7 +57,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Leisure Suit Larry 5, demo](https://archive.org/details/LeisureSuitLarry5PassionatePattiDoesALittleUndercoverWorkDemo), DOS, 1991, 256 colours
+- [Gabriel Knight: Sins of the Fathers, demo](https://archive.org/details/GabrielKnightSinsoftheFathers_1020), DOS, 1993, 256 colours
+
+The palettes are inside the games' `RESOURCE` files.
 
 ## Related formats
 

@@ -7,8 +7,8 @@ extensions: ["vmd"]
 mime_types: []
 platforms: ["DOS", "Windows"]
 developers: ["Coktel Vision", "Sierra On-Line"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1995"
+date_basis: "sourced limit: the year of the first game found that uses it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Video and Music Data (Sierra, Coktel Vision)
@@ -51,11 +51,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- In [`PHANTAS1.ISO`](https://archive.org/details/phantasmagoria-1995-sierra-online-ms-dos-cd-rom) and `PHANTAS2.ISO` of Phantasmagoria, folder `VMD`: 14 and 10 films, for example `VMD/999.VMD` (538,335 bytes) on the first disc
 
 ## Original software
 
-None recorded yet.
+- [Phantasmagoria](https://archive.org/details/phantasmagoria-1995-sierra-online-ms-dos-cd-rom), DOS, 1995: all seven discs. ScummVM plays its films with its [VMD player](https://github.com/scummvm/scummvm/blob/64ce4b065f92c5f1c326e9bbf7f793c559a44383/engines/sci/graphics/video32.h)
+- [The Bizarre Adventures of Woodruff and the Schnibble](https://archive.org/details/woodruff-and-the-schnibble-of-azimuth-1995-cdeu), 1995, by Coktel Vision; ScummVM's list has a demo of it with a file [`wooddem3.vmd`](https://github.com/scummvm/scummvm/blob/64ce4b065f92c5f1c326e9bbf7f793c559a44383/engines/gob/detection/tables_woodruff.h)
+- [Urban Runner](https://archive.org/details/urbanrcd3), in Italian: four discs, by Coktel Vision; its demo has [`demo.vmd`](https://github.com/scummvm/scummvm/blob/64ce4b065f92c5f1c326e9bbf7f793c559a44383/engines/gob/detection/tables_urban.h) in the same list
+
 
 ## Related formats
 
@@ -173,7 +176,7 @@ Every byte that is written also goes into the window. It ends when the size is r
 
 ## Sources
 
-- Date: no source
+- Date: [Phantasmagoria](https://archive.org/details/phantasmagoria-1995-sierra-online-ms-dos-cd-rom) (1995; films of July to September 1995), a game with such films by [ScummVM's source](https://github.com/scummvm/scummvm/blob/64ce4b065f92c5f1c326e9bbf7f793c559a44383/engines/sci/graphics/video32.h)
 - ScummVM, [`coktel_decoder.h`](https://github.com/scummvm/scummvm/blob/64ce4b065f92c5f1c326e9bbf7f793c559a44383/video/coktel_decoder.h): the maker
 - [`sierravmd.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/sierravmd.c)
 - [`vmdvideo.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/vmdvideo.c)

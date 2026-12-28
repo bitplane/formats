@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "extension", "samples", "original software"]
+needs: ["date", "extension"]
 ---
 
 # ShadowCaster film
@@ -46,11 +46,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- `INTRO.DAT`, `GOLEM.DAT`, `WOLF.DAT` and seven more in `SCAST/SCASTCD` of `1ShadowCaster_CD_Video_Eng.rar` in [this item](https://archive.org/details/ShadowCasterEngJap), dated 16 February 1994. The uploader calls the archive the video of the CD; the files themselves were not checked
 
 ## Original software
 
-None recorded yet.
+- [ShadowCaster CD](https://archive.org/details/shadowcaster-cd), DOS: the disc
+- [ShadowCaster, English and Japanese](https://archive.org/details/ShadowCasterEngJap): two disc images whose names give 16 February 1994 and 10 February 1995, and a set of the files alone
 
 ## Related formats
 

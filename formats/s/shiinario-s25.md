@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # ShiinaRio S25 picture
@@ -59,7 +59,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Sorcery Jokers All Ages Version](https://store.steampowered.com/app/703730), Windows, 2018, by 3rdEye and MangaGamer: sold at Steam. [GARbro's list of games](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/docs/supported.html) has Sorcery Jokers with version 2.50 of the engine
+
+The same list names many more games with the engine, among them Draculius (2.38) and Helter Skelter (2.40). Which of them hold S25 files is not said. The titles tried at archive.org weren't there.
 
 ## Related formats
 

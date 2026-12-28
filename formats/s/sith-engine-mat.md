@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["texture"]
 extensions: ["mat"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["LucasArts"]
 first_released: "1997"
 date_basis: "sourced limit: the year of the game"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["sithEngineTexture"]
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # Sith engine texture (MAT)
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [Game Extractor's reader for `.mat`](https://github.com/wattostudios/GameExtractor/blob/master/src/org/watto/ge/plugin/viewer/Viewer_GOB_GOB_2_MAT_MAT.java)
+- [Game Extractor's reader for `.mat`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_GOB_GOB_2_MAT_MAT.java)
 - [Wikipedia: Jedi Knight: Dark Forces II](https://en.wikipedia.org/wiki/Star_Wars_Jedi_Knight:_Dark_Forces_II)
 
 ## Samples
@@ -51,7 +51,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Jedi Knight, demo with one level](https://archive.org/details/star-wars-jedi-knight-dark-forces-ii-one-level-demo-cd-rom_202107), Windows 95, September 1997. The textures are inside its packed files, such as `RES1DEMO.GOB`
+- [Star Wars Jedi Knight: Dark Forces II](https://archive.org/details/Star_Wars_Jedi_Knight_Dark_Forces_II_USA), Windows, the full game
 
 ## Related formats
 
@@ -68,5 +69,5 @@ None recorded yet.
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Star_Wars_Jedi_Knight:_Dark_Forces_II>
-- [Game Extractor: `Viewer_GOB_GOB_2_MAT_MAT.java`](https://github.com/wattostudios/GameExtractor/blob/master/src/org/watto/ge/plugin/viewer/Viewer_GOB_GOB_2_MAT_MAT.java)
+- [Game Extractor: `Viewer_GOB_GOB_2_MAT_MAT.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_GOB_GOB_2_MAT_MAT.java)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html)

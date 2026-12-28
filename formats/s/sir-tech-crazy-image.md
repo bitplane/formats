@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Sir-Tech's Crazy Image (STCI)
@@ -62,7 +62,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Jagged Alliance 2, demo](https://archive.org/details/JaggedAlliance2_1020), Windows; its files are of August 1998
+- [Jagged Alliance 2, demo 1.0.04](https://archive.org/details/jagged-alliance-2-demo-de-1.0.04), in German
+- [Wizardry 8, demo](https://archive.org/details/Wiz8b), Windows, 2001
+- [Jagged Alliance 2](https://archive.org/details/ja-2-inst), Windows, 1999, the full game in the European edition
+
+The pictures are inside packed files.
 
 ## Related formats
 

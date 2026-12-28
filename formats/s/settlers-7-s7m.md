@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # The Settlers 7 model (S7M)
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [The Settlers 7: Gold Edition](https://archive.org/details/the-settlers-7-paths-to-a-kingdom-gold-edition), Windows, Europe, 2011: the disc
+- [The Settlers 7](https://archive.org/details/settlers-7), Windows, 2010, the Russian edition
+
+The models are inside packed files, so none can be named here.
 
 ## Related formats
 

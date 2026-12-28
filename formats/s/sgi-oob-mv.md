@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No program that writes these films is known by name. Silicon Graphics' own discs at archive.org, such as [IRIX 6.5.16](https://archive.org/details/irix-6-5-16) and [Hot Mix 4](https://archive.org/details/sgi_Hot_Mix_4), show no list of files, so nothing could be checked.
 
 ## Related formats
 
