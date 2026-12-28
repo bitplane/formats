@@ -1,6 +1,6 @@
 # All formats
 
-6472 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+6484 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -1408,6 +1408,8 @@
 | <=1993 | [WinImages:morph film strip](formats/w/winimages-morph-film-strip.md) | flm mflm | raster, animation | library |
 | ~1993 | [WSQ](formats/w/wsq.md) | wsq | raster | library |
 | <=1993 | [XGA (Falcon)](formats/x/xga-falcon.md) | xga | raster | open tool |
+| <=1993 | [XLIB Mode X bitmap (LBM, PBM, CBM)](formats/x/xlib-mode-x-bitmap.md) | lbm pbm cbm | game graphics, sprite or bitmap font | original software |
+| <=1993 | [XLIB Mode X font (FNT)](formats/x/xlib-mode-x-font.md) | fnt | game graphics, sprite or bitmap font | original software |
 | <=1993 | [Young Picasso](formats/y/young-picasso.md) | yp | raster | open tool |
 | <=1993 | [YuvPak fractal image](formats/y/yuvpak-ifs.md) | ifs | raster | open tool |
 | 1993 | [ZBR (Zoner Zebra)](formats/z/zbr-zoner-zebra.md) | zbr | vector | original software |
@@ -1832,6 +1834,7 @@
 | <=1995 | [X-COM BDY picture](formats/x/x-com-bdy.md) | bdy | game graphics, sprite or bitmap font | open tool |
 | ~1995 | [XRes](formats/x/xres.md) | lrg mmi | raster | original software |
 | 1995 | [Zoop IMX](formats/z/zoop-imx.md) | imx | game graphics, sprite or bitmap font | closed program only |
+| <=1995 | [ZX Spectrum snapshot (ACH)](formats/z/zx-spectrum-ach.md) | ach archimedes | document, catalogue or container | open tool |
 | <=1996 | [3 Skulls of the Toltecs graphics](formats/0-9/3-skulls-of-the-toltecs-graphics.md) |  | raster, animation, game graphics, sprite or bitmap font | open tool |
 | <=1996 | [3D Studio scene (3DS, PRJ, MLI)](formats/0-9/3d-studio-3ds.md) | 3ds prj mli | 3D model or scene | open tool |
 | 1996 | [3DS Max thumbnail](formats/0-9/3ds-max-thumbnail.md) | max | raster | nothing found |
@@ -3433,6 +3436,7 @@
 | <=2005 | [Punch! home design texture (PTX, PTI)](formats/p/punch-home-design-texture.md) | ptx pti ppv | texture | open tool |
 | <=2005 | [Sonic Rush background (BBG)](formats/s/sonic-rush-bbg.md) | bbg | game graphics, sprite or bitmap font | open tool |
 | <=2005 | [Sonic Rush sprite (BAC)](formats/s/sonic-rush-bac.md) | bac | animation, game graphics, sprite or bitmap font | open tool |
+| <=2005 | [Sony Network Walkman display screen (NWM)](formats/s/sony-walkman-nwm.md) | nwm | animation | original software |
 | 2005 | [Sony SR2](formats/s/sony-sr2.md) | sr2 | camera raw | library |
 | ~2005 | [SRF (Garmin vehicle)](formats/s/srf-garmin-vehicle.md) | srf | raster | library |
 | 2005 | [StarUML model (MDJ, UML)](formats/s/staruml.md) | mdj mdf uml | vector, document, catalogue or container | open tool |
@@ -3486,6 +3490,7 @@
 | <=2006 | [Evolution GT DXT texture](formats/e/evolution-gt-dxt.md) | dxt | texture | open tool |
 | <=2006 | [Fantasy Earth Zero model (MDL, OCT)](formats/f/fantasy-earth-zero-mdl-oct.md) | mdl oct | 3D model or scene | open tool |
 | <=2006 | [Flash Slideshow Builder project](formats/f/flash-slideshow-builder.md) | fsp | document, catalogue or container | original software |
+| <=2006 | [FormDocs form (FDD)](formats/f/formdocs-form.md) | fdd | vector, document, catalogue or container | original software |
 | <=2006 | [GIPD (Granite Image Printer Driver)](formats/g/gipd.md) |  | raster | open tool |
 | 2006 | [Gliffy diagram](formats/g/gliffy.md) | gliffy | vector | open tool |
 | 2006 | [GMLJP2](formats/g/gmljp2.md) | jpf jpx | scientific or geospatial | library |
@@ -3889,6 +3894,7 @@
 | <=2010 | [Diner Dash texture (Wii)](formats/d/diner-dash-wii-texture.md) | texture_wii | texture | nothing found |
 | <=2010 | [DME GDEF](formats/d/dme-gdef.md) | gdf | scientific or geospatial | open tool |
 | <=2010 | [DME MIF](formats/d/dme-mif.md) | mif | scientific or geospatial | open tool |
+| <=2010 | [eBeam whiteboard (ESB, WBD)](formats/e/ebeam-whiteboard.md) | esb wbd | document, catalogue or container | original software |
 | ~2010 | [ECRG](formats/e/ecrg.md) | ntf | scientific or geospatial | open tool |
 | <=2010 | [EggPaint](formats/e/eggpaint.md) | trp | raster | open tool |
 | ~2010 | [Esri Compact Cache](formats/e/esri-compact-cache.md) | bundle | scientific or geospatial | open tool |
@@ -4226,6 +4232,7 @@
 | <=2013 | [Vimage image (FIX)](formats/v/vimage-fix.md) | fix | raster, scientific or geospatial | original software |
 | <=2013 | [Vimage Vector Plot Assembler (VPA)](formats/v/vimage-vpa.md) | vpa | vector | original software |
 | 2013 | [VP9](formats/v/vp9-video.md) |  | video | open tool |
+| 2013 | [Windows panorama (PANO)](formats/w/windows-pano.md) | pano | raster, document, catalogue or container | open tool |
 | <=2013 | [XGT texture (Exient XGS)](formats/e/exient-xgt.md) | xgt | texture | unproven decoder only |
 | <=2013 | [Zemax grid sag](formats/z/zemax-grid-sag.md) | dat | scientific or geospatial | open tool |
 | <=2014 | [3D Object Viewer Screen Saver model (3D)](formats/0-9/3d-object-viewer-screen-saver.md) | 3d | 3D model or scene | closed program only |
@@ -4439,6 +4446,7 @@
 | <=2017 | [SCS texture object (TOBJ)](formats/s/scs-tobj.md) | tobj | texture | open tool |
 | 2017 | [Sketch-PadDles](formats/s/sketch-paddles.md) | skp | raster | open tool |
 | <=2017 | [Slug font and vector graphics album](formats/s/slug-album.md) | slug | vector, font | library |
+| <=2017 | [Softlink Whiteboard (WBD)](formats/s/softlink-whiteboard.md) | wbd | document, catalogue or container | original software |
 | <=2017 | [Spritemate project](formats/s/spritemate-spm.md) | spm | raster, game graphics, sprite or bitmap font | open tool |
 | <=2017 | [SRD texture container (Danganronpa)](formats/s/spike-chunsoft-srd.md) | srd srdv srdi stx | texture, game graphics, sprite or bitmap font | open tool |
 | <=2017 | [Strife model](formats/s/strife-model.md) | model | 3D model or scene | unproven decoder only |
@@ -4462,6 +4470,8 @@
 | 2018 | [Godot texture (STEX / CTEX)](formats/g/godot-texture.md) | stex ctex | texture | open tool |
 | <=2018 | [Invivo case file (INV)](formats/a/anatomage-invivo-inv.md) | inv | raster, scientific or geospatial | open tool |
 | 2018 | [Krita palette](formats/k/krita-palette.md) | kpl | raster, document, catalogue or container | open tool |
+| <=2018 | [Lotus Impress and Wysiwyg font (IFL)](formats/l/lotus-impress-font.md) | ifl | font | original software |
+| <=2018 | [Lotus raster and vector font (LRF, LVF)](formats/l/lotus-dos-font.md) | lrf lvf | font | original software |
 | <=2018 | [LucaSystem CZ picture](formats/p/prototype-cz.md) | cz cz0 cz1 cz3 cz4 | raster, game graphics, sprite or bitmap font | open tool |
 | <=2018 | [Lullaby model (LULLMODEL)](formats/l/lullaby-lullmodel.md) | lullmodel | 3D model or scene | library |
 | <=2018 | [Microsoft Font Maker project (JFPROJ)](formats/m/microsoft-font-maker-jfproj.md) | jfproj | font | original software |
@@ -5066,6 +5076,7 @@
 |  | [Cryo sprite bank](formats/s/sprcryo.md) | spr | raster, game graphics, sprite or bitmap font | unproven decoder only |
 |  | [Crystal Dynamics !WAR picture](formats/c/crystal-dynamics-war.md) | war | raster, texture | open tool |
 |  | [CsWare GDT](formats/c/csware-gdt.md) | gdt da1 | game graphics, sprite or bitmap font | open tool |
+|  | [CTF MRI (MRI)](formats/c/ctf-mri.md) | mri | scientific or geospatial | open tool |
 |  | [CTFF picture (CTF)](formats/c/ctff-ctf.md) | ctf | raster | open tool |
 |  | [CTGD texture (Memory Tales: Time Travel)](formats/n/nns-ctgd.md) | tgd ctgd | texture | open tool |
 |  | [CTX 10 texture (Kadokawa)](formats/k/kadokawa-ctx.md) | ctx | texture | open tool |
@@ -5474,7 +5485,7 @@
 |  | [Ikusabune T32 picture](formats/i/ikusabune-t32.md) | t32 | raster | open tool |
 |  | [Ikusabune TBM picture](formats/i/ikusabune-tbm.md) | tbm | raster | open tool |
 |  | [Illusion model (XX)](formats/i/illusion-xx.md) | xx | 3D model or scene | open tool |
-|  | [ILWIS vector map (MPS, MPA, MPP)](formats/i/ilwis-vector-map.md) | mps mpa mpp grf | scientific or geospatial, vector | closed program only |
+|  | [ILWIS vector map (MPS, MPA, MPP)](formats/i/ilwis-vector-map.md) | mps mpa mpp grf | scientific or geospatial, vector | open tool |
 |  | [ImageDesk catalog](formats/i/imagedesk-catalog.md) | cat | document, catalogue or container | original software |
 |  | [ImageLab pixel attributes map (PCMP)](formats/i/imagelab-pcmp.md) | pcmp | scientific or geospatial | original software |
 |  | [Imagination Pilots Matte Animation](formats/i/imagination-pilots-matte.md) | avi | video, game graphics, sprite or bitmap font | open tool |
@@ -5564,6 +5575,7 @@
 |  | [KmPlot function plot (FKT)](formats/k/kmplot.md) | fkt | vector, scientific or geospatial | open tool |
 |  | [Kniterate machine file (KC)](formats/k/kniterate-kc.md) | kc | vector | open tool |
 |  | [Knitout (K)](formats/k/knitout.md) | k | vector | open tool |
+|  | [Kodak EasyShare catalogue](formats/k/kodak-easyshare-catalogue.md) | mb mbb me mm | document, catalogue or container | original software |
 |  | [Kodak Internet postcard (KIZ)](formats/k/kodak-internet-postcard.md) | kiz | raster, document, catalogue or container | original software |
 |  | [Kodi thumbnail (TBN)](formats/k/kodi-tbn-thumbnail.md) | tbn | raster | original software |
 |  | [Kogado LSG picture](formats/k/kogado-lsg.md) | lsg | raster | open tool |
