@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "unproven decoder only"
 status: researched
-needs: ["date", "samples", "specification", "original software"]
+needs: ["date", "samples", "specification"]
 ---
 
 # StarCraft II map file (S2MV)
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [StarCraft II demo](https://archive.org/details/starcraft-ii-demo-1-0-0-17164) (Windows and macOS, December 2010)
+- [StarCraft II: Wings of Liberty](https://archive.org/details/starcraft-ii-pc) (2010), the DVD
+
+None of them was opened for this page. The game fetches `.s2mv` files from the servers of the maker, so the discs may hold none.
 
 ## Related formats
 

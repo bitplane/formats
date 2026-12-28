@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["3D model or scene"]
 extensions: ["p3d"]
 mime_types: []
-platforms: ["Classic Mac OS"]
+platforms: ["Classic Mac OS", "Windows"]
 developers: ["MetaCreations"]
-first_released: "<=2014"
-date_basis: "sourced limit: the format list of 3D Object Converter, archived copy of 24 September 2014"
+first_released: "<=1998"
+date_basis: "sourced limit: a review of the program, October 1998"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "documentation", "original software", "date"]
+needs: ["samples", "documentation", "date"]
 ---
 
 # Painter 3D model (P3D)
@@ -55,7 +55,10 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+- [Painter 3D 1.0](https://archive.org/details/paint-3-d-10) (1998)
+- Perhaps changed copies: [Painter 3D 1.00](https://archive.org/details/painter3D) (Windows 95 and NT 4) and [Painter 3D 1.01](https://archive.org/details/painter-3d-101). Both are cut-down copies of the CD
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -78,3 +81,4 @@ The name was searched for by itself on archive.org, the repositories of GitHub a
 - [Formats of 3D Object Converter](http://3dconverter.synology.me/3doc/formats-f.html)
 - [its history](http://3dconverter.synology.me/3doc/history-h.html)
 - [The list of September 2014](http://web.archive.org/web/20140924112648/http://3doc.i3dconverter.com:80/formats-f.html)
+- Date: [Review: Painter 3D](https://www.atpm.com/4.10/page13.shtml), October 1998

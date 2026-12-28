@@ -56,7 +56,13 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+The importer itself was not found. The wiki of the makers refuses automated readers, so it was not looked at. The game it is made for:
+
+- [Trainz Railroad Simulator 2004, demo](https://archive.org/details/Trainz) (2003)
+- [Trainz Railroad Simulator 2006](https://archive.org/details/trainz-2006)
+- [Trainz Simulator 2009](https://archive.org/details/trainz-simulator-2009)
+
+None of them was opened for this page.
 
 ## Related formats
 

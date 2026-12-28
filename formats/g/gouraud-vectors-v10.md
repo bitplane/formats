@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+No copy was found. The items of the Internet Archive were searched by title and maker, and the web was searched. VED 1.0 lay as `ved10.zip` on ftp.cdrom.com, below `/pub/demos/code/utils/`, but the web archive has no copy of it.
 
 ## Related formats
 

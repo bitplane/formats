@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["versions", "specification", "samples", "original software", "reverse engineering"]
+needs: ["versions", "specification", "samples", "reverse engineering"]
 ---
 
 # OAZ Fax (NetFax)
@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [netfax.EXE](http://web.archive.org/web/20010423075448/http://www.oaz.com:80/netfax.EXE), saved from the maker's site in 2001. The [page that offers it](http://web.archive.org/web/19980613232442/http://www.oaz.com:80/NetFax.html), of 1997 or 1998, calls it EMS Client: it sends faxes from a program on the PC and shows them. Whether it still uses `.oaz` files is not known. It was not opened for this page.
 
 ## Related formats
 
@@ -76,3 +76,4 @@ Not known.
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 302
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/OazFax`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/OazFax)
 - [AutoVue 19.3.2 release notes](https://archive.org/details/manualzilla-id-5667932), April 2009: list of dropped formats
+- [NetFax datasheet](http://web.archive.org/web/19980613232442/http://www.oaz.com:80/NetFax.html) of OAZ, archived copy of June 1998

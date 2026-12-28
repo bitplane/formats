@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy was found. The items of the Internet Archive were searched by title and maker. The [list of programs](https://www.loni.usc.edu/research/software) of the laboratory names none for this format, and the formats named for its ShapeViewer do not include it.
 
 ## Related formats
 
@@ -76,3 +76,4 @@ The order of the points sets the direction of the normal, so `1 2 -3` and `2 3 -
 ## Sources
 
 - [TM format](https://paulbourke.net/dataformats/tm/)
+- [Software of LONI](https://www.loni.usc.edu/research/software) and its [ShapeViewer](https://www.loni.usc.edu/research/software?name=ShapeViewer)

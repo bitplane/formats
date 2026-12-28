@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["3D model or scene"]
 extensions: ["vib", "vb"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Stéphane Marty"]
 first_released: "<=2001"
 date_basis: "sourced limit: version 1.16 of 3D Object Converter, November 2001"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "documentation only"
 status: researched
-needs: ["samples", "documentation", "original software", "date"]
+needs: ["samples", "documentation", "date"]
 ---
 
 # VirtuaLight scene (VIB, VB)
@@ -53,7 +53,10 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+- VirtuaLight 1.4.0 is on the [CD of the magazine c't, 5 of 2005](https://archive.org/details/ctsw0505), where it is listed as free
+- [3ds max 5.1 SP1](https://archive.org/details/3dsmax51SP1) lists a plug-in of VirtuaLight for 3ds Max
+
+None of them was opened for this page.
 
 ## Related formats
 

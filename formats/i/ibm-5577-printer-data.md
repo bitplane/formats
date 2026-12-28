@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "documentation only"
 status: researched
-needs: ["samples", "date", "reverse engineering", "original software"]
+needs: ["samples", "date", "reverse engineering"]
 ---
 
 # IBM 5577 printer data
@@ -46,7 +46,12 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+IBM still offers its [Japanese printer drivers for Windows](https://public.dhe.ibm.com/printers/downloads/jp/download/driver/code/). They turn a printed page into the data of these printers. For example:
+
+- [557x_77_nt_330.exe](https://public.dhe.ibm.com/printers/downloads/jp/download/driver/code/557x_77_nt_330.exe) and [557x_77_me_330.exe](https://public.dhe.ibm.com/printers/downloads/jp/download/driver/code/557x_77_me_330.exe), dated 2008 on the server
+- [5577c_77_vt_160.exe](https://public.dhe.ibm.com/printers/downloads/jp/download/driver/code/5577c_77_vt_160.exe), 2008, and [5577c02_77_w7_32_180.exe](https://public.dhe.ibm.com/printers/downloads/jp/download/driver/code/5577c02_77_w7_32_180.exe), 2010
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -72,3 +77,4 @@ The entry began as a name in a list of page description languages. That the 5573
 
 - Date: no source
 - [Notes on writing data streams](https://public.dhe.ibm.com/printers/downloads/jp/manual/pdf/5573l02-c-4.pdf)
+- [Drivers on IBM's server](https://public.dhe.ibm.com/printers/downloads/jp/download/driver/code/)

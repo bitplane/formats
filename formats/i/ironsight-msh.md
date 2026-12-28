@@ -59,7 +59,7 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+No copy was found. The items of the Internet Archive were searched by title and maker, and the web was searched. The game was given out through Steam, where its page is gone.
 
 ## Related formats
 

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["3D model or scene"]
 extensions: ["tri"]
 mime_types: []
-platforms: []
+platforms: ["Windows", "Linux"]
 developers: ["Carlos Hernández"]
 first_released: ""
 date_basis: "no source"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "date", "reverse engineering", "original software"]
+needs: ["samples", "date", "reverse engineering"]
 ---
 
 # TexMesh3D textured mesh
@@ -50,7 +50,12 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+The author still offers it on [his page](https://www.carlos-hernandez.org/software.html), with older versions.
+
+- [TexMesh3D 2.1.3](https://www.carlos-hernandez.org/files/texmesh3d_2.1.3_win32.zip) (Windows)
+- [TexMesh3D 2.1.0-1](https://www.carlos-hernandez.org/files/texmesh3d_2.1.0-1_i386.gz) (Linux)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -69,3 +74,4 @@ None recorded yet.
 - Date: no source
 - [User guide of TexMesh3D](https://www.carlos-hernandez.org/files/texmesh3d_user_guide.pdf)
 - [Formats of 3D Object Converter](http://3dconverter.synology.me/3doc/formats-f.html)
+- [Software of Carlos Hernández](https://www.carlos-hernandez.org/software.html)

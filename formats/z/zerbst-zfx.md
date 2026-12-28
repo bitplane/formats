@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+No copy was found. The items of the Internet Archive were searched by title and maker. The [companion CD](https://archive.org/details/3d-game-engine-programming.companion-cdrom) of the author's book "3D Game Engine Programming" is there; whether it has to do with the file is not known. It was not opened for this page.
 
 ## Related formats
 

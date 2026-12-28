@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+No copy was found. The items of the Internet Archive were searched by title and maker. The site of Micronet, which is probably the maker, micronet.co.kr, refuses automated readers, so it was not looked at.
 
 ## Related formats
 

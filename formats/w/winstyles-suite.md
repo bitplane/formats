@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "specification", "documentation", "original software"]
+needs: ["date", "samples", "specification", "documentation"]
 ---
 
 # WinStyles suite (SUITE)
@@ -53,7 +53,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Two trial versions are saved from the maker's server:
+
+- [WinStyles 0.96](http://web.archive.org/web/20020205131031/http://hand.stardock.com:80/winstyles/winstyles096_public.exe), 16 January 2002
+- [WinStyles 0.95](http://web.archive.org/web/20020126195236/http://hand.stardock.com:80/winstyles/winstyles095_public.exe)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -71,3 +76,4 @@ The bytes aren't described anywhere that was found.
 
 - [Konvertor's list](https://www.logipole.com/formats-g-en.htm)
 - [WinStyles 1.0](https://www.warp2search.net/story/winstyles-10/)
+- [WinStyles download page, February 2002](http://web.archive.org/web/20020206005624/http://www.winstyles.com:80/download.html), archived copy

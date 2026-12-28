@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "documentation", "original software", "date"]
+needs: ["samples", "documentation", "date"]
 ---
 
 # 1nsane model (FFF)
@@ -52,11 +52,15 @@ No description of the models was found. Fans have described the archive in which
 
 ## Samples
 
-None recorded yet.
+The [patches and extras](https://archive.org/details/insane-patches-extras) hold `vehicles.zip` with four cars as `.idf` archives, by its list. Such archives should have models inside; none was opened to see it.
 
 ## Original software
 
-None found yet.
+- [1NSANE Demo](https://archive.org/details/1nsaneDemo) (Windows, 2001), with two cars and two landscapes
+- The full game: [Redump copy](https://archive.org/details/Redump.org31596), [European version](https://archive.org/details/1nsaneEuropeEnFrDeEsItHu), [another copy](https://archive.org/details/rootifera-insane-2000)
+- [Patches and extras](https://archive.org/details/insane-patches-extras): patches, tools by fans and cars
+
+None of them was opened for this page.
 
 ## Related formats
 

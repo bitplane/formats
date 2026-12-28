@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy of the game was found. The items of the Internet Archive were searched by title and maker.
 
 ## Related formats
 

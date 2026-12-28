@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["fax or scanned page"]
 extensions: ["ica", "ioca", "mod", "ioc"]
 mime_types: []
-platforms: []
+platforms: ["OS/2", "Windows"]
 developers: ["IBM"]
 first_released: "1989"
 date_basis: "sourced: IBM announced it on 16 May 1989"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["iocaCCITT"]
 opened_by: "unproven decoder only"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # IOCA / IBM MO:DCA image
@@ -56,7 +56,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None found yet.
+Two programs for AFP documents, which hold such pictures:
+
+- [IBM Print Services Facility/2 1.10](https://archive.org/details/ibm-print-services-facility-2-v1.10) (1994, OS/2), images of the diskettes; one diskette of fonts is missing
+- [AFP Workbench Viewer for Windows 2.08.03.00](https://archive.org/details/afpworkbench) (Ricoh, 2003), a viewer for AFP documents
+
+None of them was opened for this page.
 
 ## Related formats
 

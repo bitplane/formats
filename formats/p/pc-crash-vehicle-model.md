@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy was found. The items of the Internet Archive were searched by title and maker. The maker's site refuses automated readers. His [old demo page](http://web.archive.org/web/20010204180700/http://www.dsd.at:80/demo.html) lists a demo of PC-Crash 6.0 of November 1999 for Windows 95, 98, NT 4 and 2000, but its files are not saved.
 
 ## Related formats
 
@@ -72,3 +72,4 @@ Not described. The program keeps the models in the folder `3D Dxf`, with parts f
 
 - Date: no source
 - [PC-Crash user manual](https://archive.org/details/manualzilla-id-6883763)
+- [PC-Crash demo](http://web.archive.org/web/20010204180700/http://www.dsd.at:80/demo.html), archived copy

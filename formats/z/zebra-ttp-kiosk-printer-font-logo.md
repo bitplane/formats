@@ -47,11 +47,18 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+Perhaps: [TTP52x0 Fonts with Euro character](http://web.archive.org/web/20021129014353/http://www.swecoin.se:80/support/fonts/content/TTP52x0Fonts%20.exe), fonts for older printers by Swecoin ([page about them](http://web.archive.org/web/20010418015247/http://www.swecoin.com:80/support/Fonts/index.htm), March 2000). It was not opened for this page.
 
 ## Original software
 
-None recorded yet.
+No copy of Zebra Toolbox was found. The items of the Internet Archive were searched by title and maker, and the web was searched. The pages for these printers on Zebra's site gave only errors.
+
+Programs for the older TTP printers by Swecoin. Whether their files are the same is not known:
+
+- [TTP Editor 6.20](http://web.archive.org/web/20020206141643/http://www.swecoin.com:80/support/utilities/files/ttp_edit.exe) (Windows 3.1 or later, 15 September 1997), saved from the [site of Swecoin](http://web.archive.org/web/20020131175020/http://www.swecoin.com:80/support/utilities/utilities.htm). It loads fonts into the printer and converts pictures and logotypes for it
+- [SWFedit 1.0.2](https://sourceforge.net/projects/swfedit/files/) (Linux, 2001, open source), an editor for the fonts of Swecoin printers
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -89,7 +96,8 @@ A letter with the width 0 has no bitmap. For the others only the rows from the f
 
 - The manual allows 1 to 8 bytes for the width of a letter, but only 1 to 24 dots in another place.
 - The table in the manual ends with the row "first row + number of rows", which would be one row more than the number says.
-- An index of format descriptions once had a text by Jonathan Hunt on "SWF, Swecoin Font Format" and "PKT, Swecoin Packet Format for Kiosk applications". Swecoin made kiosk printers with names such as [TTPM2](https://www.zebra.com/content/dam/support-dam/en/documentation/unrestricted/guide/product/ttpm2-ts-en.pdf). The text can't be read any more, so whether SWF is this font format is open.
+- An index of format descriptions once had a text by Jonathan Hunt on "SWF, Swecoin Font Format" and "PKT, Swecoin Packet Format for Kiosk applications". Swecoin made kiosk printers with names such as [TTPM2](https://www.zebra.com/content/dam/support-dam/en/documentation/unrestricted/guide/product/ttpm2-ts-en.pdf). The text can't be read any more. The font files of Swecoin's printers did have the ending SWF, says the [project page of SWFedit](https://sourceforge.net/projects/swfedit/). Whether they are the same as the font described here is open; the source code of SWFedit should tell.
+- Swecoin's [questions and answers](http://web.archive.org/web/20040120175350/http://www.swecoin.com:80/support/faq/faq.htm) say that the picture format of its printers is similar to the ART format of Graphic Workshop.
 
 ## Sources
 
@@ -98,3 +106,7 @@ A letter with the width 0 has no bitmap. For the others only the rows from the f
 - <http://web.archive.org/web/20051213215027id_/http://www.wotsit.org/search.asp?s=font>
 - [TTP 2100 Technical Manual](https://www.zebra.com/content/dam/support-dam/en/documentation/unrestricted/guide/product/ttp2100-tm-en.pdf)
 - [TTP 8000 Technical Manual](https://www.zebra.com/content/dam/support-dam/en/documentation/unrestricted/guide/product/ttp8000-tm-en.pdf)
+- [Utilities of Swecoin](http://web.archive.org/web/20020131175020/http://www.swecoin.com:80/support/utilities/utilities.htm), archived copy of January 2002
+- [Fonts of Swecoin](http://web.archive.org/web/20010418015247/http://www.swecoin.com:80/support/Fonts/index.htm), archived copy of April 2001
+- [Questions and answers of Swecoin](http://web.archive.org/web/20040120175350/http://www.swecoin.com:80/support/faq/faq.htm), archived copy of January 2004
+- [SWFedit](http://swfedit.sourceforge.net/) and its [project page](https://sourceforge.net/projects/swfedit/)

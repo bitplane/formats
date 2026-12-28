@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "documentation only"
 status: researched
-needs: ["date", "software that opens it", "samples", "original software"]
+needs: ["date", "software that opens it", "samples"]
 ---
 
 # IPL (Intermec Programming Language)
@@ -52,7 +52,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Intermec PB22, 203 dpi, IPL](https://www.bartendersoftware.com/resources/printer-drivers/intermec/intermec-pb22-203-dpi-ipl), a printer driver for Windows by Seagull Scientific, offered now. It was not opened for this page.
+
+Intermec had a program of its own, [PrintSet](http://web.archive.org/web/20000118065049/http://www.intermec.com:80/products/printset.htm) 1.6 and 2.1, which loaded fonts, pictures and formats into the printers. No saved copy was found.
 
 ## Related formats
 
@@ -91,3 +93,5 @@ A number up to 127 is one byte, with 128 added. A larger one, up to 8191, has a 
 
 - Date: [manual of the 4630 and 4830](https://archive.org/details/manualzilla-id-5663778)
 - [IPL Command Reference](https://www.ers-online.co.uk/files/products/files/IPL-EN-CR.pdf)
+- [Driver for the PB22 in IPL](https://www.bartendersoftware.com/resources/printer-drivers/intermec/intermec-pb22-203-dpi-ipl)
+- [PrintSet, January 2000](http://web.archive.org/web/20000118065049/http://www.intermec.com:80/products/printset.htm), archived copy

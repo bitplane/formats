@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "documentation", "original software", "date"]
+needs: ["samples", "documentation", "date"]
 ---
 
 # GLView model (3DV)
@@ -54,7 +54,12 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+Found on the maker's old site. GLView 4.3 is of 13 January 2000, runs on Windows NT 4.0, 95 and 98, and was free. It shows VRML worlds and other 3D files; whether it writes `.3dv` is not said there.
+
+- [glview.zip](http://web.archive.org/web/20000824161931/http://home.snafu.de:80/hg/glview.zip), the version for OpenGL, saved in August 2000; also as saved in [June 2001](http://web.archive.org/web/20010603093149/http://home.snafu.de:80/hg/glview.zip)
+- [glvdx.zip](http://web.archive.org/web/20000902202745/http://home.snafu.de:80/hg/glvdx.zip), the version for Direct3D, saved in September 2000
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -76,3 +81,4 @@ The name was searched for by itself on archive.org, the repositories of GitHub a
 - [Formats of 3D Object Converter](http://3dconverter.synology.me/3doc/formats-f.html)
 - [its history](http://3dconverter.synology.me/3doc/history-h.html)
 - [The list of September 2014](http://web.archive.org/web/20140924112648/http://3doc.i3dconverter.com:80/formats-f.html)
+- [GLView page of August 2000](http://web.archive.org/web/20000817213818/http://home.snafu.de:80/hg/), archived copy

@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy was found. The items of the Internet Archive were searched by title and maker.
 
 ## Related formats
 
@@ -110,6 +110,5 @@ If a letter goes on in another record, it is cut between two rows.
 ## Sources
 
 - Date: [Kodak Versamark and Emtex sign reseller agreement](https://whattheythink.com/news/21503-kodak-versamark-emtex-sign-reseller-agreement), WhatTheyThink, October 2004
-- <https://github.com/synalysis/Grammars/blob/d7559d0a9d00e975485b4cbc4b5ae062507c1131/ijpds.grammar>
 - [`ijpds.grammar`](https://github.com/synalysis/Grammars/blob/d7559d0a9d00e975485b4cbc4b5ae062507c1131/ijpds.grammar)
 - [Just Solve the File Format Problem: IJPDS](http://fileformats.archiveteam.org/wiki/IJPDS)

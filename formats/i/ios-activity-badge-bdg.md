@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+The files are part of iOS. No separate program was found.
 
 ## Related formats
 

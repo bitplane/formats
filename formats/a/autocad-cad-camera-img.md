@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-No copy was found. The items of the Internet Archive were searched by title and maker.
+No copy was found. The items of the Internet Archive were searched by title and maker. The site of Autodesk refuses automated readers, so it was not looked at.
 
 ## Related formats
 

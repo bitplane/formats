@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "unproven decoder only"
 status: researched
-needs: ["samples", "original software", "second reader"]
+needs: ["original software", "second reader"]
 ---
 
 # YAODL (Yet Another Object Description Language)
@@ -46,11 +46,17 @@ None recorded.
 
 ## Samples
 
-None recorded yet.
+- [Models of powerflip](https://github.com/remileonard/legacy_opengl_demo/tree/d55d81b71c586b715b91b757ccc424764d707a93/data/powerflip): `beethoven.ydl`, `porsche.ydl`, `tricera.ydl`, `x29.ydl` and others
 
 ## Original software
 
-None recorded yet.
+The original Powerflip was not found by name. It was one of the demos of Silicon Graphics, so these discs may hold it. That was not checked:
+
+- [SGI Demos (IRIX)](https://archive.org/details/demos.tar)
+- [General and Platform Demos 6.5.12](https://archive.org/details/SGIGeneralPlatformDemos6512)
+- [IRIX 6.5 Applications, June 1998](https://archive.org/details/sgi-irix-6.5-applications-1998-june)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -101,3 +107,4 @@ A name has to be given before it is used. Comments stand between `/*` and `*/`, 
 - [YAODL manual page, edited by Paul Bourke](https://paulbourke.net/dataformats/yaodl/)
 - [The parser of the new powerflip](https://github.com/remileonard/legacy_opengl_demo/blob/d55d81b71c586b715b91b757ccc424764d707a93/src/powerflip/yaodl.c) and [its description](https://github.com/remileonard/legacy_opengl_demo/blob/d55d81b71c586b715b91b757ccc424764d707a93/src/powerflip/README.md)
 - [Nondestructive Evaluation for Data Fusion](https://archive.org/details/DTIC_ADA364303)
+- [Models of powerflip](https://github.com/remileonard/legacy_opengl_demo/tree/d55d81b71c586b715b91b757ccc424764d707a93/data/powerflip)

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "documentation only"
 status: researched
-needs: ["date", "software that opens it", "samples", "original software"]
+needs: ["date", "software that opens it", "samples"]
 ---
 
 # PGL (Printronix Graphics Language)
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Printronix P8000 - PGL](https://www.bartendersoftware.com/resources/printer-drivers/printronix/printronix-p8000-pgl), a printer driver for Windows by Seagull Scientific, offered now. It was not opened for this page.
 
 ## Related formats
 
@@ -86,3 +86,4 @@ With `;DISK` at the end of the first line the logo is stored on the memory card.
 
 - Date: <https://archive.org/download/manualsonline-id-655dffd0-bc39-415e-8b0b-a2d605c2408a/655dffd0-bc39-415e-8b0b-a2d605c2408a.pdf>
 - [IGP/PGL Programmer's Reference Manual](https://archive.org/download/manualsonline-id-655dffd0-bc39-415e-8b0b-a2d605c2408a/655dffd0-bc39-415e-8b0b-a2d605c2408a.pdf)
+- [Driver for the P8000 in PGL](https://www.bartendersoftware.com/resources/printer-drivers/printronix/printronix-p8000-pgl)

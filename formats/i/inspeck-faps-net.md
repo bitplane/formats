@@ -52,7 +52,9 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+FAPS, the program that makes these files, was not found. The items of the Internet Archive were searched by title and maker, and the saved pages of inspeck.com were read.
+
+A sister program is saved from that site: the [demo of InSpeck EM 3.0](http://web.archive.org/web/20011105230608/http://www.inspeck.com:80/images/downloads/InSpeckEMDemo.exe) (Windows 95, 98 and NT), which joins partial scans to one model. The demo cannot export. Models for it were offered beside it. Whether it reads `.net` files is not known. It was not opened for this page.
 
 ## Related formats
 
@@ -70,3 +72,5 @@ The name was searched for by itself on archive.org, the repositories of GitHub a
 
 - [Formats of 3D Object Converter](http://3dconverter.synology.me/3doc/formats-f.html)
 - [its history](http://3dconverter.synology.me/3doc/history-h.html)
+- [Downloads of InSpeck, April 2001](http://web.archive.org/web/20010418172156/http://www.inspeck.com:80/content-download.html), archived copy
+- [Read-me file of the EM demo](http://web.archive.org/web/20010420120026/http://www.inspeck.com:80/images/downloads/readme.txt), archived copy

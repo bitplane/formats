@@ -2012,6 +2012,7 @@
 | 1996 | [MAG (GIF archiver)](formats/m/mag-gif-archiver.md) | mag gif | raster | original software |
 | <=1996 | [May-Be Soft HHP picture](formats/m/may-be-soft-hhp.md) | hhp | raster | open tool |
 | ~1996 | [Media Pro](formats/m/media-pro.md) | ivc mpcatalog | document, catalogue or container | original software |
+| 1996 | [Megahedron SMPL program](formats/m/megahedron-smpl.md) | smpl | 3D model or scene | closed program only |
 | <=1996 | [Melco Auto Send Design (ASD)](formats/m/melco-asd-embroidery.md) | asd | vector | original software |
 | <=1996 | [MetalMan part](formats/m/metalman-part.md) | mmo | 3D model or scene, vector | original software |
 | 1996 | [Micrografx QuickSilver (QSF)](formats/m/micrografx-quicksilver-qsf.md) | qsf | vector, animation | original software |
@@ -2078,6 +2079,7 @@
 | <=1996 | [SGTX (Sega Saturn textures)](formats/s/sega-saturn-sgtx.md) | sgt | texture | original software |
 | <=1996 | [Siemens Somatom Plus CT image](formats/s/siemens-somatom-plus.md) |  | scientific or geospatial | library |
 | <=1996 | [Simbiosis IMX](formats/s/simbiosis-imx.md) | imx | game graphics, sprite or bitmap font | open tool |
+| <=1996 | [SIMM bone file](formats/s/simm-bone-file.md) | phd dat | 3D model or scene, scientific or geospatial | closed program only |
 | <=1996 | [Sizzler animation](formats/s/sizzler-animation.md) | sprite spr | animation, raster | original software |
 | 1996 | [SMAUG ANSI Executable](formats/s/smaug-ansi-executable.md) | com | text or character art | nothing found |
 | 1996 | [Sony DSC-F1 Cyber-shot PMP](formats/s/sony-dsc-f1-cyber-shot-pmp.md) | pmp | camera raw | open tool |
@@ -2424,6 +2426,7 @@
 | <=1998 | [OpenMTP Meteosat image](formats/o/openmtp-meteosat.md) |  | scientific or geospatial | open tool |
 | <=1998 | [Packed Animation File (PAF)](formats/p/packed-animation-file.md) | paf | animation | open tool |
 | <=1998 | [Paco film (Cydonia)](formats/c/cydonia-paco.md) | pac | video | open tool |
+| <=1998 | [Painter 3D model (P3D)](formats/p/painter-3d-p3d.md) | p3d | 3D model or scene | closed program only |
 | ~1998 | [PaintShop Pro Browser Cache](formats/p/paintshop-pro-browser-cache.md) | jbf | raster | open tool |
 | <=1998 | [Pearl Soft PL4 picture](formats/p/pearl-soft-pl4.md) | pl4 | raster | open tool |
 | ?1998 | [Pegasus PIC2](formats/p/pegasus-pic2.md) | pic | raster | closed program only |
@@ -2868,6 +2871,7 @@
 | 2001 | [Embedded Vector Editor](formats/e/embedded-vector-editor.md) | eve eve.exe | vector | open tool |
 | <=2001 | [Empire Earth SST texture](formats/e/empire-earth-sst.md) | sst | texture, game graphics, sprite or bitmap font | open tool |
 | <=2001 | [EMSE wireframe](formats/e/emse-wireframe.md) | wfr | 3D model or scene, scientific or geospatial | open tool |
+| <=2001 | [EnVideo movie (EVO)](formats/e/envideo-evo.md) | evo | video | closed program only |
 | <=2001 | [EPL (Eltron Programming Language)](formats/e/epl-eltron-programming-language.md) |  | document, catalogue or container | original software |
 | <=2001 | [ERocket Skin](formats/e/erocket-skin.md) | skn | raster | open tool |
 | <=2001 | [FazeX FGP picture](formats/f/fazex-fgp.md) | fgp | raster | open tool |
@@ -3628,7 +3632,6 @@
 | 2006 | [DrawingML](formats/d/drawingml.md) |  | vector | open tool |
 | <=2006 | [Emerald theme](formats/e/emerald-theme.md) | emerald | document, catalogue or container | open tool |
 | <=2006 | [Emergency 4 model (V3O, VMO)](formats/e/emergency-4-model.md) | v3o vmo | 3D model or scene, animation | open tool |
-| <=2006 | [EnVideo movie (EVO)](formats/e/envideo-evo.md) | evo | video | closed program only |
 | <=2006 | [EPC Markup Language (EPML)](formats/e/epml.md) | epml epc | vector, document, catalogue or container | open tool |
 | 2006 | [EPSILON](formats/e/epsilon.md) | psi | raster | open tool |
 | <=2006 | [Evolution GT DXT texture](formats/e/evolution-gt-dxt.md) | dxt | texture | open tool |
@@ -4443,7 +4446,6 @@
 | <=2014 | [Oasys (BND, FWD, GWB)](formats/o/oasys-bnd-fwd-gwb.md) | bnd fwd gwb | scientific or geospatial | closed program only |
 | <=2014 | [ObEd model (OBJ)](formats/o/obed-obj.md) | obj | 3D model or scene | closed program only |
 | ~2014 | [Olympus OIR](formats/o/olympus-oir.md) | oir poir mpoir | scientific or geospatial | open tool |
-| <=2014 | [Painter 3D model (P3D)](formats/p/painter-3d-p3d.md) | p3d | 3D model or scene | closed program only |
 | <=2014 | [Pebble bitmap image (PBI)](formats/p/pebble-bitmap-image.md) | pbi | raster | open tool |
 | <=2014 | [Pixel 3D model (PXL)](formats/p/pixel-3d-pxl.md) | pxl | 3D model or scene | closed program only |
 | <=2014 | [POVLAB scene and lathe files (SCN, LTH)](formats/p/povlab-scene-lathe.md) | scn lth | 3D model or scene | closed program only |
@@ -4462,6 +4464,7 @@
 | <=2014 | [SPMx (ATC)](formats/a/atc-spmx.md) | spm | scientific or geospatial | open tool |
 | <=2014 | [SR 3D Builder model (L3B)](formats/s/sr-3d-builder-l3b.md) | l3b | 3D model or scene | original software |
 | <=2014 | [StlView model (SOL)](formats/s/stlview-sol.md) | sol | 3D model or scene | closed program only |
+| <=2014 | [Strife model](formats/s/strife-model.md) | model | 3D model or scene | unproven decoder only |
 | <=2014 | [SUN "shaded" model (DAT)](formats/s/sun-shaded-dat.md) | dat | 3D model or scene | closed program only |
 | <=2014 | [Sutherland's Volkswagen data (DAT)](formats/s/sutherland-vw-dat.md) | dat | 3D model or scene | closed program only |
 | 2014 | [Sxz](formats/s/sxz.md) |  | raster | open tool |
@@ -4614,7 +4617,6 @@
 | <=2017 | [Softlink Whiteboard (WBD)](formats/s/softlink-whiteboard.md) | wbd | document, catalogue or container | original software |
 | <=2017 | [Spritemate project](formats/s/spritemate-spm.md) | spm | raster, game graphics, sprite or bitmap font | open tool |
 | <=2017 | [SRD texture container (Danganronpa)](formats/s/spike-chunsoft-srd.md) | srd srdv srdi stx | texture, game graphics, sprite or bitmap font | open tool |
-| <=2017 | [Strife model](formats/s/strife-model.md) | model | 3D model or scene | unproven decoder only |
 | <=2017 | [TIC-80 cartridge](formats/t/tic-80-cartridge.md) | tic png | document, catalogue or container, game graphics, sprite or bitmap font | open tool |
 | ~2017 | [TileDB raster](formats/t/tiledb-raster.md) |  | scientific or geospatial | open tool |
 | <=2017 | [Universal Spectroscopic and Imaging Data](formats/u/usid.md) | h5 hdf5 | scientific or geospatial | open tool |
@@ -5843,7 +5845,6 @@
 |  | [Mateusz Bitmap Data](formats/m/mateusz-bitmap-data.md) | dat | game graphics, sprite or bitmap font | original software |
 |  | [MDD point cache](formats/p/point-oven-mdd.md) | mdd | animation, 3D model or scene | open tool |
 |  | [MediaTek logo.bin](formats/m/mediatek-logo-bin.md) | bin | document, catalogue or container, raster | open tool |
-|  | [Megahedron SMPL program](formats/m/megahedron-smpl.md) | smpl | 3D model or scene | closed program only |
 |  | [Melco OFM project](formats/m/melco-ofm-embroidery.md) | ofm | vector | open tool |
 |  | [Memir sprite set (MSS)](formats/m/memir-sprite-set.md) | mss | game graphics, sprite or bitmap font | original software |
 |  | [MENSI SOISIC scan (SOI)](formats/m/mensi-soisic-soi.md) | soi | 3D model or scene, scientific or geospatial | open tool |
@@ -6308,7 +6309,6 @@
 |  | [Silky's MFG](formats/s/silkys-mfg.md) |  | raster | open tool |
 |  | [Silky's ZIT](formats/s/silkys-zit.md) | zit | raster | open tool |
 |  | [SimLab scene (SIM, ZIM)](formats/s/simlab-scene.md) | sim zim vrsim vrzim | 3D model or scene | original software |
-|  | [SIMM bone file](formats/s/simm-bone-file.md) | phd dat | 3D model or scene, scientific or geospatial | closed program only |
 |  | [Simple Machines Forum theme](formats/s/simple-machines-forum-theme.md) | tar.gz tgz zip | raster, document, catalogue or container | open tool |
 |  | [SimpleDiagrams document](formats/s/simplediagram.md) | simplediagram sdlibrary sdvector | vector | original software |
 |  | [SimpleFormat Changeables graphic (LCA)](formats/s/simpleformat-changeables.md) | lca | raster | nothing found |

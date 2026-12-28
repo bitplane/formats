@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-No copy was found. The items of the Internet Archive were searched by title and maker.
+No copy was found. The items of the Internet Archive were searched by title and maker. The site of Fujitsu Imaging Systems, fujitsu-fisa.com, is gone, and its saved copies up to 2002 show nothing of the fax programs.
 
 ## Related formats
 

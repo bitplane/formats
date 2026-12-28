@@ -7,8 +7,8 @@ extensions: ["evo"]
 mime_types: []
 platforms: ["Windows", "Linux", "Unix", "macOS"]
 developers: ["Computational Engineering International (CEI)"]
-first_released: "<=2006"
-date_basis: "sourced limit: the interface manual of EnSight 8.2, August 2006, writes such files"
+first_released: "<=2001"
+date_basis: "sourced limit: the maker's page on EnVideo, saved in January 2001"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "specification", "original software"]
+needs: ["date", "specification"]
 ---
 
 # EnVideo movie (EVO)
@@ -50,15 +50,29 @@ No description of the bytes was found.
 
 - [EnVideo](http://web.archive.org/web/2006id_/http://www.ensight.com/envideo.html), by the maker
 - [EnSight 8.2 Interface Manual](https://dav.lbl.gov/archive/NERSC/Software/ensight/docs82/InterfaceManual.pdf) (August 2006, PDF): how to write a film from Python
-- [EVO Animation File Library](http://web.archive.org/web/20080704170655/http://www.ensight.com/downloads/doc_details-18.html) at CEI, saved page of 2008: an open source library that reads and writes `.evo`. The format has compression with and without loss, and stereo pictures. The library itself was not found
+- [EVO Animation File Library](http://web.archive.org/web/20080704170655/http://www.ensight.com/downloads/doc_details-18.html) at CEI, saved page of 2008: an open source library that reads and writes `.evo`. The format has compression with and without loss, and stereo pictures. The [library](http://web.archive.org/web/20061111013539/http://www.ensight.com/downloads/doc_download-18.html) is saved. It was not opened for this page
 
 ## Samples
 
-None recorded yet.
+Saved from the maker's site:
+
+- [ftruck.evo](http://web.archive.org/web/20020220045906/http://www.ensight.com:80/images/ftruck.evo) and [ice.evo](http://web.archive.org/web/20020220051521/http://www.ensight.com:80/images/ice.evo), 2002
+- [anim1.evo](http://web.archive.org/web/20030503110309/http://www.ensight.com:80/animations/anim1.evo) to [anim20.evo](http://web.archive.org/web/20021113231648/http://www.ensight.com:80/animations/anim20.evo), 2002 and 2003
+- [airbag_jpg.evo](http://web.archive.org/web/20040130031532/http://www.ensight.com:80/currentissue/images/airbag_jpg.evo) and [airbag_rle.evo](http://web.archive.org/web/20040130032045/http://www.ensight.com:80/currentissue/images/airbag_rle.evo), 2004: by their names, one film with two kinds of compression
+- [Examples of EnVideo 8](http://web.archive.org/web/20060315032446/http://www.ensight.com/products/viewers/envideo8/examples.tar.gz), 2006
+
+None of them was opened for this page.
 
 ## Original software
 
-No copy of EnVideo was found. The items of the Internet Archive were searched by title and maker, and the web was searched. CEI gave it out free; its [downloads page of 2008](http://web.archive.org/web/20080704170655/http://www.ensight.com/downloads/cat_view-6.html) has the EVO library and plug-ins for QuickTime and DirectShow, but no saved copy of the files was found.
+Saved from the maker's site in 2006:
+
+- EnVideo 2, in the folder of release 7.6.6: [Windows](http://web.archive.org/web/20060315065717/http://www.ensight.com/pub/LEGACY_RELEASE766/envideo2/machines/envideo2.exe), [Mac](http://web.archive.org/web/20060315070350/http://www.ensight.com/pub/LEGACY_RELEASE766/envideo2/machines/envideo-2.dmg), [Linux](http://web.archive.org/web/20060315070047/http://www.ensight.com/pub/LEGACY_RELEASE766/envideo2/machines/linux_2.4.tar.gz), [SGI](http://web.archive.org/web/20060315070503/http://www.ensight.com/pub/LEGACY_RELEASE766/envideo2/machines/sgi_6.5.tar.gz) and other Unix systems
+- The viewers of EnSight 8.0: [Windows](http://web.archive.org/web/20060315004209/http://www.ensight.com/products/viewers/cei80-viewers-win.exe) and [Mac](http://web.archive.org/web/20060315010645/http://www.ensight.com/products/viewers/cei80-viewers-mac.dmg). EnVideo 8 should be among them, since its examples lie in the same place; that was not checked
+- [CEI_EVO_DSPlugin_Inst.exe](http://web.archive.org/web/20060315060857/http://www.ensight.com/FAQ/CEI_EVO_DSPlugin_Inst.exe) (Windows), by its name the plug-in for DirectShow
+- The plug-ins for QuickTime, from the [downloads page](http://web.archive.org/web/20080704170655/http://www.ensight.com/downloads/cat_view-6.html): [for Windows, with the one for DirectShow](http://web.archive.org/web/20061111013544/http://www.ensight.com/downloads/doc_download-20.html) and [for the Mac](http://web.archive.org/web/20070212000159/http://www.ensight.com:80/downloads/doc_download-21.html)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -66,11 +80,11 @@ No copy of EnVideo was found. The items of the Internet Archive were searched by
 
 ## Technical specification
 
-The maker's page of 2006 offers an open source library that writes `.evo` files. No copy of it was found.
+The maker's page of 2006 offers an open source library that writes `.evo` files. A [saved copy](http://web.archive.org/web/20061111013539/http://www.ensight.com/downloads/doc_download-18.html) was found, but not opened for this page.
 
 ## Open questions and notes
 
-- Find the `.evo` library. Its source code would describe the format.
+- Read the saved `.evo` library. Its source code should describe the format.
 - [EnVideo 8.0 for the Mac](https://en.freedownloadmanager.org/Mac-OS/amp/EnVideo-FREE.html) is listed at a download site as freeware. The download was not tried.
 
 ## Sources
@@ -81,3 +95,4 @@ The maker's page of 2006 offers an open source library that writes `.evo` files.
 - [EnSight 8.2 Interface Manual](https://dav.lbl.gov/archive/NERSC/Software/ensight/docs82/InterfaceManual.pdf)
 - [EVO Animation File Library](http://web.archive.org/web/20080704170655/http://www.ensight.com/downloads/doc_details-18.html)
 - [CEI downloads, Libraries and Plugins](http://web.archive.org/web/20080704170655/http://www.ensight.com/downloads/cat_view-6.html)
+- Date: [EnVideo, January 2001](http://web.archive.org/web/20010127003500/http://www.ensight.com:80/envideo.html), archived copy

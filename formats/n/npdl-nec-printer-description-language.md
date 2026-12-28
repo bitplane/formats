@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy was found. The items of the Internet Archive were searched by title and maker, and the web was searched. NEC's site has drivers for its MultiWriter printers, but it refuses automated readers, so it was not looked at.
 
 ## Related formats
 
@@ -86,5 +86,4 @@ A form feed prints the page.
 ## Sources
 
 - Date: [printers of 1991 at the IPSJ Computer Museum](https://museum.ipsj.or.jp/en/computer/device/printer/0047.html)
-- <https://github.com/ArtifexSoftware/ghostpdl/blob/36ac25fca7ba65a2a24d96d553e8dd63990210b9/contrib/japanese/gdevnpdl.c>
 - [`gdevnpdl.c`](https://github.com/ArtifexSoftware/ghostpdl/blob/36ac25fca7ba65a2a24d96d553e8dd63990210b9/contrib/japanese/gdevnpdl.c)

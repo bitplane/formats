@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["pse"]
 mime_types: []
-platforms: []
+platforms: ["OS/2", "Windows"]
 developers: ["IBM"]
 first_released: "~1984"
 date_basis: "estimate, with a sourced limit of >=1984"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "unproven decoder only"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # IBM Printer Page Segment (PSEG)
@@ -52,7 +52,12 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+Two programs for AFP, the family that this format belongs to:
+
+- [IBM Print Services Facility/2 1.10](https://archive.org/details/ibm-print-services-facility-2-v1.10) (1994, OS/2), images of the diskettes; one diskette of fonts is missing
+- [AFP Workbench Viewer for Windows 2.08.03.00](https://archive.org/details/afpworkbench) (Ricoh, 2003), a viewer for AFP documents
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+No copy was found. The items of the Internet Archive were searched by title and maker, and the web was searched. The address hayes.com closes the connection, so it and its saved copies were not looked at. Two later fax programs of Hayes are there, for other modems: [Smartcom FAX 1.0B](https://archive.org/details/SmartcomFax10B-3.5) (1992) and [Smartcom FAX for Windows 1.2a](https://archive.org/details/hayes-smartcom-fax-for-windows-version-1.2a) (1994). They were not opened for this page.
 
 ## Related formats
 
