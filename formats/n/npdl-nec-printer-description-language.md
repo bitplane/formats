@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["printers"]
 developers: ["NEC"]
-first_released: "<=1998"
-date_basis: "sourced limit: the driver for Ghostscript is of September 1998"
+first_released: "<=1991"
+date_basis: "sourced limit: printers with level 2 were announced in November 1991"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -30,7 +30,7 @@ Commands start with the byte 28 (`FS`) and end with a full stop. A page often st
 
 ## Versions and variants
 
-NPDL, and NPDL level 2. The driver for Ghostscript works with both.
+NPDL, and NPDL level 2. Level 2 can turn letters to any angle and print them in any size. It was in four printers that NEC [announced in November 1991](https://museum.ipsj.or.jp/en/computer/device/printer/0047.html). The driver for Ghostscript works with both.
 
 ## What opens it
 
@@ -85,5 +85,6 @@ A form feed prints the page.
 
 ## Sources
 
-- Date: <https://github.com/ArtifexSoftware/ghostpdl/blob/36ac25fca7ba65a2a24d96d553e8dd63990210b9/contrib/japanese/gdevnpdl.c>
+- Date: [printers of 1991 at the IPSJ Computer Museum](https://museum.ipsj.or.jp/en/computer/device/printer/0047.html)
+- <https://github.com/ArtifexSoftware/ghostpdl/blob/36ac25fca7ba65a2a24d96d553e8dd63990210b9/contrib/japanese/gdevnpdl.c>
 - [`gdevnpdl.c`](https://github.com/ArtifexSoftware/ghostpdl/blob/36ac25fca7ba65a2a24d96d553e8dd63990210b9/contrib/japanese/gdevnpdl.c)

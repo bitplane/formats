@@ -7,15 +7,15 @@ extensions: ["pez"]
 mime_types: []
 platforms: ["Windows", "macOS"]
 developers: ["Prezi"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2013"
+date_basis: "sourced limit: a book of 2013 that names the format"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "samples"]
 ---
@@ -42,6 +42,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
+- [Make an Impact: the step by step guide to mastering Prezi](https://archive.org/details/makeimpactstepby0000macr) (2013), a book, only for lending: a `.pez` file is what one gets when saving in Prezi Desktop
+- [Cong ru men dao jing tong: Prezi wan quan jie du](https://archive.org/details/congrumendaojing0000jiyu) (2015), a book in Chinese, only for lending: shows how to rename the file to `.zip`
 - [TrID's list](https://mark0.net/soft-trid-deflist-p.html)
 
 ## Samples
@@ -66,5 +68,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Make an Impact](https://archive.org/details/makeimpactstepby0000macr)
 - [TrID's list](https://mark0.net/soft-trid-deflist-p.html)

@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "samples", "software that opens it"]
 ---
@@ -42,6 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
+- [vortex ATonce-Plus User Manual](https://archive.org/details/vortex-atonce-plus-manual-en), September 1991, for the Amiga: tells of a font for bright and one for normal text, and how to choose between letters of 8 × 8 and 8 × 16 pixels. It does not describe the files
 - [Atarimania: Vortex ATonce 286 Plus](https://www.atarimania.com/games/atari-st-utilities-vortex-atonce-286-plus-38758): the text file of version 3.62 names the fonts
 
 ## Samples

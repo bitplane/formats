@@ -7,8 +7,8 @@ extensions: ["ijpds", "ijp"]
 mime_types: []
 platforms: ["printers"]
 developers: ["Kodak Versamark"]
-first_released: "<=2016"
-date_basis: "sourced limit: the grammar for Synalyze It! is of October 2016"
+first_released: "<=2004"
+date_basis: "sourced limit: news of a program that converts to it, October 2004"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -109,6 +109,7 @@ If a letter goes on in another record, it is cut between two rows.
 
 ## Sources
 
-- Date: <https://github.com/synalysis/Grammars/blob/d7559d0a9d00e975485b4cbc4b5ae062507c1131/ijpds.grammar>
+- Date: [Kodak Versamark and Emtex sign reseller agreement](https://whattheythink.com/news/21503-kodak-versamark-emtex-sign-reseller-agreement), WhatTheyThink, October 2004
+- <https://github.com/synalysis/Grammars/blob/d7559d0a9d00e975485b4cbc4b5ae062507c1131/ijpds.grammar>
 - [`ijpds.grammar`](https://github.com/synalysis/Grammars/blob/d7559d0a9d00e975485b4cbc4b5ae062507c1131/ijpds.grammar)
 - [Just Solve the File Format Problem: IJPDS](http://fileformats.archiveteam.org/wiki/IJPDS)

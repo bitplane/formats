@@ -7,17 +7,17 @@ extensions: ["btw"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Seagull Scientific"]
-first_released: ""
-date_basis: "no source"
+first_released: ">=1987"
+date_basis: "sourced limit: the maker launched the program in 1987, and a version for Windows in 1993"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["date", "specification", "samples"]
+needs: ["specification", "samples"]
 ---
 
 # BarTender document
@@ -42,6 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
+- [BarTender label printing software](https://archive.org/details/manualzilla-id-5831876), a brochure from the time of Windows 2000: what the program can do, and when it began. It does not describe the file
 - [Creating and Modifying Documents](https://help.seagullscientific.com/2019/en/Content/CreateModifyDocs_LP.htm), help of BarTender 2019
 - [A reader for the start of the file](https://github.com/SaadiqDaya/label-printer/blob/80b661902dbbb9949006fa151fd55f9f377e02d5/LabelDesigner.Core/Services/BtwImportService.cs), made with an AI tool
 - [TrID's list](https://mark0.net/soft-trid-deflist-b.html)
@@ -52,7 +53,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [BarTender UltraLite 2016](https://archive.org/details/bartender_ultralite) for Windows: installers of the free editions that came with label printers of several makers
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -68,7 +71,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [an old brochure of Seagull Scientific](https://archive.org/details/manualzilla-id-5831876)
 - [Creating and Modifying Documents](https://help.seagullscientific.com/2019/en/Content/CreateModifyDocs_LP.htm)
 - [A reader for the start of the file](https://github.com/SaadiqDaya/label-printer/blob/80b661902dbbb9949006fa151fd55f9f377e02d5/LabelDesigner.Core/Services/BtwImportService.cs)
 - [TrID's list](https://mark0.net/soft-trid-deflist-b.html)

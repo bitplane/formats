@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["specification", "reverse engineering"]
 ---
@@ -59,7 +59,10 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-None found yet.
+- [Calendar Creator Plus manual](https://archive.org/details/calendarcreatorp00spin) (1993): an appendix is about PowerAlbum
+- [Clipart User's Guide](https://archive.org/details/clipartusersguid00soft) (SoftKey, 1994): has a chapter on using PowerAlbum
+
+Both books are only for lending. They tell how to use the program, not how the file is built.
 
 ## Samples
 
@@ -69,8 +72,10 @@ None found yet.
 
 ## Original software
 
-- PowerAlbum 1.03 and 2.00; Windows 16-bit; not stated
-- No copy was found on archive.org
+- [Multimedia Organizer](https://archive.org/details/MMSAMPLE) (SoftKey, 1995), an image of the disc: an installer of the program, with `PICTURES.ALB`, `SOUNDS.ALB`, `VIDEOS.ALB` and `BLANK.ALB`
+- [Softkey Key Photos](https://archive.org/details/softkey-key-photos), an image of the disc: `KYPHOTOS.ALB` and an installer in the folder `PROGRAM`
+
+Neither was opened for this page.
 
 ## Related formats
 

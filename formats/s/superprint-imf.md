@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "samples"]
 ---
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [PC Advisor March 1997](https://archive.org/details/pc-advisor-march-1997), an image of a magazine's disc: an installer of Zenographics' SuperQueue of 1996 in the folder `SUPERQUE`
+
+SuperQueue is the part of SuperPrint that holds the print jobs, by the book [Windows 3.1 Secrets](https://archive.org/details/Windows_3.1_Secrets_Revised_and_Expanded) (1992). Whether this version writes IMF files was not checked. The installer was not opened for this page.
 
 ## Related formats
 

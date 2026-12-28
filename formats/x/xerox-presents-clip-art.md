@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["xeroxPresentsClipart"]
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["specification", "samples", "reverse engineering", "documentation"]
 ---
@@ -38,7 +38,7 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-None found.
+- [Inside Xerox Presents: a guide to professional presentations](https://archive.org/details/insidexeroxprese0000lubo) (1989), a book about the program, only for lending. It was not read for this page
 
 ## Samples
 

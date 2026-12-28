@@ -46,6 +46,7 @@ No description was found.
 
 - [TrID's definition](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/u/uci.trid.xml), made from 16 files
 - [User's manual of the YP-P2](https://archive.org/details/manualzz-id-3432641) (2007). It tells how to choose between the menu styles Cosmos, Matrix and My Skin. It doesn't mention files with themes
+- [Later manual of the YP-P2](https://archive.org/details/central-manuals-player_samsung_YPP2J-USA-ENGLISH4.0.pdf): the files are called UCI. The program EmoDio on the computer sends them to the player, and they are then found under Menu Design
 
 ## Samples
 
@@ -53,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None found. The program inside the player would be the source.
+EmoDio, the program by Samsung that sends the files to the player. The version for the YP-P2 was not found, but there is [one for the YP-R0](https://archive.org/details/setup-yp-r-0-ums-rev-4) (2009). It was not opened for this page.
 
 ## Related formats
 

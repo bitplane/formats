@@ -7,15 +7,15 @@ extensions: ["lab"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Teklynx"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2012"
+date_basis: "sourced limit: the tutorial of CODESOFT 10, which names such files"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "samples"]
 ---
@@ -42,6 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
+- [CODESOFT 10 tutorial](https://archive.org/details/manualzilla-id-6802926) (2012), in German: how to make and open labels. It does not describe the file. The sample labels that it uses, such as `PRODUCTION_00.LAB`, were installed with the program in the folder `Samples\Forms\Tutorial`
 - [Can Brady Workstation import CODESOFT files?](https://support.bradyid.com/articles/en_US/Knowledge/Can-Brady-Workstation-import-Codesoft-files), Brady: names the ending
 - [TrID's list](https://mark0.net/soft-trid-deflist-l.html)
 
@@ -67,6 +68,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [CODESOFT 10 tutorial](https://archive.org/details/manualzilla-id-6802926)
 - [Can Brady Workstation import CODESOFT files?](https://support.bradyid.com/articles/en_US/Knowledge/Can-Brady-Workstation-import-Codesoft-files)
 - [TrID's list](https://mark0.net/soft-trid-deflist-l.html)

@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["printers"]
 developers: ["Eltron", "Zebra Technologies"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2001"
+date_basis: "sourced limit: the manual of a printer that names EPL2, 2001"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -81,6 +81,6 @@ From Zebra's guide. A command ends with a line feed. Positions are in dots from 
 
 ## Sources
 
-- Date: no source
+- Date: [Eltron TLP 2722 user's manual](https://archive.org/details/manualsbase-id-386807), Zebra, 2001
 - [Zebra: EPL Programming Guide](https://www.zebra.com/content/dam/support-dam/en/documentation/unrestricted/guide/software/epl2-pm-en.pdf)
 - [Undocumented Printing: EPL1](http://web.archive.org/web/2015id_/http://www.undocprint.org/formats/page_description_languages/epl1)

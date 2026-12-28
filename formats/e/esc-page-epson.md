@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["printers"]
 developers: ["Epson"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1999"
+date_basis: "sourced limit: the year in the older writer in Ghostscript"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -98,7 +98,7 @@ A job starts with 1B 01, `@EJL` and lines of settings.
 
 ## Sources
 
-- Date: no source
+- Date: [`gdevespg.c` in Ghostscript](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/contrib/japanese/gdevespg.c)
 - [Ghostscript](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/contrib/eplaser/gdevescv.c)
 - [Ghostscript](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/contrib/japanese/gdevespg.c)
 - [Ghostscript](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/contrib/lips4/gdevlips.c)

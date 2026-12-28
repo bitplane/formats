@@ -53,7 +53,12 @@ None recorded yet.
 
 ## Original software
 
-- [Wendy 2](https://archive.org/details/wendy-2-track-1), an image of a disc of the game. It was not unpacked for this page, so it isn't known whether this game uses the format
+- [Wendy 2](https://archive.org/details/wendy-2-track-1), an image of a disc of the game
+- [Agent XXL und das Geheimnis der Quadrate](https://archive.org/details/agent-xxl-und-das-geheimnis-der-quadrate) (1996)
+- [Pulleralarm](https://archive.org/details/Pulleralarm) (2000), an image of a disc of the game
+- [Elvis](https://archive.org/details/Elvis-DE-trgf) (2002), a packed image of a disc of the game
+
+None was unpacked for this page, so it isn't known which of them use the format.
 
 ## Related formats
 

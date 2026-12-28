@@ -7,15 +7,15 @@ extensions: ["zno"]
 mime_types: []
 platforms: ["Windows", "Macintosh"]
 developers: ["Zinio"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2003"
+date_basis: "sourced limit: news of the Zinio Reader for Mac OS X, May 2003"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "software that opens it"]
 ---
@@ -70,6 +70,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [TMUG Insider, May 2003](https://archive.org/details/tri-valley-macintosh-users-group-2003-05), the paper of a Macintosh user group
 - [TrID's list](https://mark0.net/soft-trid-deflist-z.html)
 - [A talk among readers](https://www.mobileread.com/forums/showthread.php?p=12214)

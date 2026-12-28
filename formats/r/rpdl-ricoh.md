@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["printers"]
 developers: ["Ricoh"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2002"
+date_basis: "sourced limit: the paper on the printer IPSiO Color 8100 in Ricoh's technical report no. 28"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -87,7 +87,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Ricoh Technical Report no. 28](https://jp.ricoh.com/technology/techreport/28/pdf/C2804.pdf), in Japanese: the printer has both RPCS and RPDL
 - [Undocumented Printing: RPDL](http://web.archive.org/web/2015id_/http://www.undocprint.org/formats/page_description_languages/rpdl)
 - [Ghostscript](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/contrib/japanese/gdevrpdl.c)
 - [Ghostscript](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/contrib/lips4/gdevlips.c)

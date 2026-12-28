@@ -48,7 +48,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [Secret Photos](http://www.colorpilot.com/secretphotos.html)
+- [Secret Photos, the maker's page of 2006](http://web.archive.org/web/20061017185755/http://www.colorpilot.com/secretphotos.html): "turn your photos into puzzles and create gifts for your friends". The [present address](http://www.colorpilot.com/secretphotos.html) shows only the list of today's products
 
 ## Documentation
 

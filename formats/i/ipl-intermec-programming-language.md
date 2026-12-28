@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["printers"]
 developers: ["Intermec", "Honeywell"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1997"
+date_basis: "sourced limit: the user's manual of the printers 4630 and 4830"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -43,6 +43,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - Honeywell: [IPL Command Reference](https://www.ers-online.co.uk/files/products/files/IPL-EN-CR.pdf) (PDF), with a worked example for each kind of picture
+- [4630 and 4830 Bar Code Label Printers User's Manual](https://archive.org/details/manualzilla-id-5663778), Intermec, 1997: a chapter on labels in IPL and a list of the commands
+- [Intermec Printer Language Developer's Guide](https://archive.org/details/manualzilla-id-5886407), Intermec, 2007 to 2009
 
 ## Samples
 
@@ -87,5 +89,5 @@ A number up to 127 is one byte, with 128 added. A larger one, up to 8191, has a 
 
 ## Sources
 
-- Date: no source
+- Date: [manual of the 4630 and 4830](https://archive.org/details/manualzilla-id-5663778)
 - [IPL Command Reference](https://www.ers-online.co.uk/files/products/files/IPL-EN-CR.pdf)

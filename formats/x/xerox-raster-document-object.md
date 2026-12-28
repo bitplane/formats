@@ -7,8 +7,8 @@ extensions: ["rdo", "con", "xjt"]
 mime_types: []
 platforms: []
 developers: ["Xerox"]
-first_released: "<=2001"
-date_basis: "sourced limit: a patent application filed in August 2001 describes the format"
+first_released: "<=1994"
+date_basis: "sourced limit: Cornell University began to convert such files in 1994"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -47,6 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [RDO-to-PDF conversion tool](https://patents.google.com/patent/US20030167271A1/en), United States patent application 2003/0167271 by Wolfram Arnold for Electronics for Imaging, filed in 2001. It says that no published documentation was known, so the names of the parts are the inventor's own
 - [Raster Document Object](https://en.wikipedia.org/wiki/Raster_Document_Object), Wikipedia
+- [Risk Management of Digital Information: A File Format Investigation](https://archive.org/details/ERIC_ED449802), a study of Cornell University, June 2000: how older RDO files were converted. A tool by Xerox, the XDOD Export Tool for Windows 3.1, turned them into text files first
 
 ## Samples
 
@@ -114,5 +115,6 @@ The `.xjt` file has fixed places, with numbers stored lowest byte first and text
 
 ## Sources
 
+- Date: [the study of Cornell University](https://archive.org/details/ERIC_ED449802)
 - [RDO-to-PDF conversion tool](https://patents.google.com/patent/US20030167271A1/en)
 - [Raster Document Object](https://en.wikipedia.org/wiki/Raster_Document_Object)

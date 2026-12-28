@@ -7,15 +7,15 @@ extensions: ["pvl"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Hi-Tech Expressions"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1993"
+date_basis: "sourced limit: news of an improved version of the program, July/August 1993"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "samples", "software that opens it"]
 ---
@@ -66,5 +66,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Game Players PC Entertainment, July/August 1993](https://archive.org/details/game-players-pc-entertainment-vol.-6-no.-4-july-august-1993)
 - [TrID's list](https://mark0.net/soft-trid-deflist-p.html)

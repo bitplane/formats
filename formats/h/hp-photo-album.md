@@ -7,8 +7,8 @@ extensions: ["albm"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Hewlett-Packard"]
-first_released: "~2002"
-date_basis: "unsourced estimate"
+first_released: "<=2001"
+date_basis: "sourced limit: the year in the title of the disc with the program at the Internet Archive"
 registry_ids:
   just_solve: "HP Photo Album"
   pronom: ["fmt/1332"]
@@ -85,6 +85,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [HP Photosmart disc C8441-10005](https://archive.org/details/HP_Photosmart_1315-1218-1215-1115-1100-1000-100_Printers_C8441-10005_HP_2001)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/HP_Photo_Album), CC0
 - <https://www.softpedia.com/get/Multimedia/Graphic/Graphic-Viewers/Albm.shtml>

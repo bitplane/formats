@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["printers"]
 developers: ["Fuji Xerox"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2001"
+date_basis: "sourced limit: IBM Japan's guide to ART IV, October 2001"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -68,6 +68,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
-- [IBM Japan: IBM 5591 guide to ART IV and emulations](https://public.dhe.ibm.com/printers/downloads/jp/manual/pdf/5591_art4_introduction.pdf)
+- Date: [IBM Japan: IBM 5591 guide to ART IV and emulations](https://public.dhe.ibm.com/printers/downloads/jp/manual/pdf/5591_art4_introduction.pdf)
 - [Undocumented Printing: ART](http://web.archive.org/web/2015id_/http://www.undocprint.org/formats/page_description_languages/art)

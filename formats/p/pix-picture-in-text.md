@@ -6,16 +6,16 @@ kinds: ["text or character art"]
 extensions: ["pix"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
-first_released: "?2000"
-date_basis: "unsourced estimate"
+developers: ["Black Jec Soft"]
+first_released: "<=1995"
+date_basis: "sourced limit: the archive with version 0.22, 20 November 1995"
 registry_ids:
   just_solve: "PIX (PIcture in teXt)"
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["date", "samples", "reverse engineering"]
 ---
@@ -59,7 +59,7 @@ None recorded yet.
 
 ## Original software
 
-- PIX 0.22; DOS; full program
+- [PIX 0.22](https://www.sac.sk/download/graph/pix22.zip) (1995) for DOS, at the Slovak Antivirus Center. It was not opened for this page
 
 ## Related formats
 
@@ -81,5 +81,5 @@ PIX v0.22 format is a raw bitmap format, 160×140 pixels, organized as 20 strips
 
 ## Sources
 
-- Date: no source
+- Date: [list of files at SAC](https://www.sac.sk/files.php?d=5&l=P)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PIX_(PIcture_in_teXt)), CC0

@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["Amiga"]
 developers: ["Vex (Shoah)"]
-first_released: "<=1996"
-date_basis: "sourced limit: the viewer"
+first_released: "<=1995"
+date_basis: "sourced limit: the demo of version 1.2 at Aminet, 28 January 1995"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -52,8 +52,9 @@ No description was found.
 ## Original software
 
 - [GRIME Viewer](https://aminet.net/gfx/misc/GRIME_Viewer.readme) at Aminet
+- [GRIME 1.2](https://aminet.net/dev/misc/Grime_v12.lha) at Aminet, a slightly limited version of the editor ([text file](https://aminet.net/dev/misc/Grime_v12.readme))
 
-The same text names a demo of the editor, `dev/misc/GRIME_V12.lha`, and a version on a disk of the magazine Amiga Shopper.
+Neither was opened for this page. The text of the viewer also names a version on a disk of the magazine Amiga Shopper.
 
 ## Related formats
 
@@ -69,4 +70,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: [text file of GRIME Viewer](https://aminet.net/gfx/misc/GRIME_Viewer.readme), whose viewer is of 6 February 1996
+- Date: [text file of GRIME 1.2 at Aminet](https://aminet.net/dev/misc/Grime_v12.readme)
+- [text file of GRIME Viewer](https://aminet.net/gfx/misc/GRIME_Viewer.readme), whose viewer is of 6 February 1996

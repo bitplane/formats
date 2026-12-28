@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["printers"]
 developers: ["Zebra"]
-first_released: "<=2012"
-date_basis: "sourced limit: the manual for the TTP 2100 is of 2012"
+first_released: "<=2009"
+date_basis: "sourced limit: the manual of the TTP 8000"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -93,7 +93,7 @@ A letter with the width 0 has no bitmap. For the others only the rows from the f
 
 ## Sources
 
-- Date: <https://www.zebra.com/content/dam/support-dam/en/documentation/unrestricted/guide/product/ttp2100-tm-en.pdf>
+- Date: <https://www.zebra.com/content/dam/support-dam/en/documentation/unrestricted/guide/product/ttp8000-tm-en.pdf>
 - <https://www.zebra.com/content/dam/support-dam/en/documentation/unrestricted/guide/product/ttpm2-ts-en.pdf>
 - <http://web.archive.org/web/20051213215027id_/http://www.wotsit.org/search.asp?s=font>
 - [TTP 2100 Technical Manual](https://www.zebra.com/content/dam/support-dam/en/documentation/unrestricted/guide/product/ttp2100-tm-en.pdf)

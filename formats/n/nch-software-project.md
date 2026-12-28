@@ -7,15 +7,15 @@ extensions: ["ppp", "drp", "ccd", "ddp", "3dp", "wpp", "cdo", "voxal", "mpdp", "
 mime_types: []
 platforms: ["Windows", "Macintosh"]
 developers: ["NCH Software"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2020"
+date_basis: "sourced limit: the date of an installer of PhotoPad 6.59, November 2020"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "samples"]
 ---
@@ -71,6 +71,9 @@ The programs are sold by NCH Software for Windows and Mac.
 
 - [PhotoPad](https://www.nchsoftware.com/photoeditor/index.html)
 - [DrawPad](https://www.nchsoftware.com/drawpad/index.html)
+- [NCH Suite Setup Applications](https://archive.org/details/nch-suite-setup-applications) for Windows: installers of 15 programs of the company, most of them of 2020, among them PhotoPad 6.59, WavePad 11.29 and Disketch 6.21
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -129,7 +132,7 @@ The printed start of a PhotoPad file has a record of kind 6 with the text `origi
 
 ## Sources
 
-- Date: no source
+- Date: [NCH Suite Setup Applications](https://archive.org/details/nch-suite-setup-applications)
 - [NCH Software, article by Tyler Thorsted](https://preservation.tylerthorsted.com/2024/12/06/nch-software/)
 - [PhotoPad, product page](https://www.nchsoftware.com/photoeditor/index.html)
 - [DrawPad, product page](https://www.nchsoftware.com/drawpad/index.html)

@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["printers"]
 developers: ["Talaris Systems"]
 first_released: "<=1989"
-date_basis: "sourced limit: the first version of PGPLOT's driver is of 10 November 1989"
+date_basis: "sourced limit: a review in DEC Professional, May 1989"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -89,6 +89,7 @@ The numbers 112 and 5279 of the pen are a sign and a font. The printer smears th
 
 ## Sources
 
-- Date: <https://github.com/kirxkirx/vast/blob/003708cea94565c9833f1c1f957991eced83c569/src/pgplot/drivers/exdriv.f>
+- Date: [DEC Professional, May 1989](https://archive.org/details/bitsavers_DECProfesslV08N05198905_111495548), page 152: a review of a Talaris printer that names EXCL and a program that converts the older QUIC files
+- <https://github.com/kirxkirx/vast/blob/003708cea94565c9833f1c1f957991eced83c569/src/pgplot/drivers/exdriv.f>
 - [`exdriv.f`](https://github.com/kirxkirx/vast/blob/003708cea94565c9833f1c1f957991eced83c569/src/pgplot/drivers/exdriv.f)
 - [`excl.trm`](https://github.com/gnuplot/gnuplot/blob/079926581424c7c53616a3939dc389a21bdbf639/term/excl.trm)

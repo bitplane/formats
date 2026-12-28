@@ -3,12 +3,12 @@ id: xerox-lcds-metacode
 name: "Xerox LCDS and Metacode"
 also_known_as: ["Line Conditioned Data Stream", "DJDE"]
 kinds: ["document, catalogue or container"]
-extensions: ["img lgo fnt"]
+extensions: ["img", "lgo", "fnt"]
 mime_types: []
 platforms: ["printers"]
 developers: ["Xerox"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1980"
+date_basis: "sourced limit: a manual of the Xerox 9700 with DJDE commands, June 1980"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -45,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
+- [Xerox 9700 Electronic Printing System Reference Manual](https://bitsavers.org/pdf/xerox/9700/910002D-1_Xerox_9700_Electronic_Printing_System_Reference_Manual_w_upd_198006.pdf), with changes up to June 1980 (PDF): the DJDE commands of the first years
 - [Xerox: Print Description Language Reference for the 4050, 4090, 4450 and 4650](https://bitsavers.org/pdf/xerox/laser_printing_systems/DocuPrint/720P94090_LPS4050-4090-4450-4650_PDLRef_199504.pdf), 1995 (PDF): DJDE commands, how pictures are sent, and what Metacode is
 - [Xerox: Tape Formats Manual](https://bitsavers.org/pdf/xerox/laser_printing_systems/600P86176_Xerox_Tape_Formats_Manual_199901.pdf), 1999 (PDF): the tapes these printers read
 - [Precisely: Metacode Print Streams](https://docs.precisely.com/docs/sftw/e1-enrichment/7.4.2/en-us/webhelp/DevelopersGuideDITA/PrintStreams/metacode_print_streams.html): what the commands do
@@ -78,7 +79,7 @@ None found for the Metacode commands or the picture files. Xerox's PDL reference
 
 ## Sources
 
-- Date: no source
+- Date: [Xerox 9700 Reference Manual](https://bitsavers.org/pdf/xerox/9700/910002D-1_Xerox_9700_Electronic_Printing_System_Reference_Manual_w_upd_198006.pdf)
 - [Xerox: Print Description Language Reference for the 4050, 4090, 4450 and 4650](https://bitsavers.org/pdf/xerox/laser_printing_systems/DocuPrint/720P94090_LPS4050-4090-4450-4650_PDLRef_199504.pdf)
 - [Xerox: Tape Formats Manual](https://bitsavers.org/pdf/xerox/laser_printing_systems/600P86176_Xerox_Tape_Formats_Manual_199901.pdf)
 - [Precisely: Metacode Print Streams](https://docs.precisely.com/docs/sftw/e1-enrichment/7.4.2/en-us/webhelp/DevelopersGuideDITA/PrintStreams/metacode_print_streams.html)

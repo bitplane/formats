@@ -7,15 +7,15 @@ extensions: ["sec", "cfc"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Walt Disney Computer Software"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1990"
+date_basis: "sourced limit: the year in the name that the Internet Archive gives a copy of the program with such files"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "reverse engineering"]
 ---
@@ -86,5 +86,5 @@ The number of pictures is 21 in both `SACK` files. `SACK-BW.CFT` has 21 as well.
 
 ## Sources
 
-- Date: no source
+- Date: [The Animation Studio for DOS](https://archive.org/details/msdos_Disney_Presents_-_The_Animation_Studio_1990)
 - [ArchiveTeam wiki: CFAST Disney Animation Studio](https://fileformats.archiveteam.org/wiki/CFAST_Disney_Animation_Studio)

@@ -7,15 +7,15 @@ extensions: ["bcw"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Mojosoft"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2008"
+date_basis: "sourced limit: a review of version 3.93 of the program, October 2008"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "samples"]
 ---
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-- [BusinessCards MX](https://www.businesscards-mx.com/), Mojosoft
+- [BusinessCards MX](https://www.businesscards-mx.com/), Mojosoft, with a [demo version](https://www.businesscards-mx.com/demo-version.php) for Windows. It was not opened for this page
 
 ## Related formats
 
@@ -66,5 +66,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [PC World (Hungary), October 2008](https://archive.org/details/pc_world_1992-2017), in a collection of all issues
 - [TrID's list](https://mark0.net/soft-trid-deflist-b.html)

@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["spr", "ary"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Frederick P. Sexton Jr."]
 first_released: "1991"
 date_basis: "sourced"
 registry_ids:
@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["specification", "reverse engineering", "documentation"]
 ---

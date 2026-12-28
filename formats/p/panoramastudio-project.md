@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "samples", "reverse engineering"]
 ---
@@ -55,7 +55,6 @@ None recorded yet.
 ## Original software
 
 - [PanoramaStudio](https://www.tshsoft.de/en/), the maker's page, with a trial version of 4.2 (September 2026). The package was not unpacked for this page.
-- [PanoramaStudio Pro 3.6.5](https://archive.org/details/panorama.-studio.-pro) for Windows. The package was not unpacked for this page.
 
 ## Related formats
 

@@ -7,8 +7,8 @@ extensions: ["pig"]
 mime_types: []
 platforms: []
 developers: ["Ricoh"]
-first_released: "~1988"
-date_basis: "unsourced estimate"
+first_released: "<=1987"
+date_basis: "sourced limit: the scanner is in a buyers' guide of 1987, by the title of the book"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -77,6 +77,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [APC 1987 Hardware Buyers Guide](https://archive.org/details/apc_1987_hardware_buyers_guide): the scanner was sold with a card for the PC and a program to change the pictures
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/RicohIs30`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/RicohIs30)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 391

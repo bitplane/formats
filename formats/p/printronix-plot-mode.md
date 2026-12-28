@@ -7,17 +7,17 @@ extensions: []
 mime_types: []
 platforms: ["printers"]
 developers: ["Printronix"]
-first_released: "<=1988"
-date_basis: "sourced limit: the date of the oldest program that has it"
+first_released: "<=1977"
+date_basis: "sourced limit: the manual of the P300, November 1977"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "documentation only"
 status: researched
-needs: ["samples", "date"]
+needs: ["samples"]
 ---
 
 # Printronix P-Series plot mode
@@ -45,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
+- [Printronix P300 Application Manual](https://bitsavers.org/pdf/printronix/102487_P300_ApplMan_Nov77.pdf), November 1977 (PDF): the plot mode of an early printer, with 60 dots per inch across and 72 down
 - [Printronix P3000 Series User Manual](https://www.manualsdir.com/manuals/172177/printronix-p3000-series.html?page=68): pages [4-6](https://www.manualsdir.com/manuals/172177/printronix-p3000-series.html?page=68) (densities), [4-7](https://www.manualsdir.com/manuals/172177/printronix-p3000-series.html?page=69) (the plot byte) and [4-8](https://www.manualsdir.com/manuals/172177/printronix-p3000-series.html?page=70) (the plot line)
 - [Netpbm: `pbmtoptx.c`](https://github.com/jwilk-mirrors/netpbm/blob/d19b6511bec0b9f714f0397350cfecb8df115135/converter/pbm/pbmtoptx.c), Jef Poskanzer, 1988, in an unofficial mirror of Netpbm
 - [Netpbm: manual of `pbmtoptx`](https://netpbm.sourceforge.net/doc/pbmtoptx.html)
@@ -77,6 +78,7 @@ Netpbm fills the last byte of a row from its row buffer, so there can be a few d
 
 ## Sources
 
+- Date: [P300 Application Manual](https://bitsavers.org/pdf/printronix/102487_P300_ApplMan_Nov77.pdf)
 - [Printronix P3000 Series User Manual](https://www.manualsdir.com/manuals/172177/printronix-p3000-series.html?page=68)
 - [4-7](https://www.manualsdir.com/manuals/172177/printronix-p3000-series.html?page=69)
 - [4-8](https://www.manualsdir.com/manuals/172177/printronix-p3000-series.html?page=70)
