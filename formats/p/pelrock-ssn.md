@@ -6,9 +6,9 @@ kinds: ["animation"]
 extensions: ["ssn"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Digital Dreams Multimedia"]
+first_released: "<=1997"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["samples", "specification"]
 ---
 
 # SSN film (Alfred Pelrock)
@@ -51,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Alfred Pelrock](https://archive.org/details/alfred-pelrock_202606), DOS, 1997
+- [Alfred Pelrock](https://archive.org/details/alfred-pelrock), DOS, Spanish
+- [Alfred Pelrock: En busca de un sueño](https://archive.org/details/alfred-pelrock-en-busca-de-un-sueno-cire), DOS, Spanish, the CD set up for DOSBox, with the manual
 
 ## Related formats
 
@@ -90,6 +92,6 @@ The first frame is shown as it is. For every later one the shown picture is old 
 
 ## Sources
 
-- Date: no source
+- Date, maker: [the game at archive.org](https://archive.org/details/alfred-pelrock_202606)
 - [player](https://github.com/scummvm/scummvm/blob/64ce4b065f92c5f1c326e9bbf7f793c559a44383/engines/pelrock/video.cpp)
 - [description](https://wiki.multimedia.cx/index.php?title=Pelrock_cutscene)

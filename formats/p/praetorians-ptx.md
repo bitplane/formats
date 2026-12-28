@@ -6,9 +6,9 @@ kinds: ["raster", "texture"]
 extensions: ["ptx"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Pyro Studios"]
+first_released: "<=2003"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["samples", "documentation"]
 ---
 
 # Praetorians PTX texture
@@ -50,7 +50,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Praetorians](https://archive.org/details/Nova_Praetorians_USA), Windows, North America, image of the CD
+- [Praetorians](https://archive.org/details/2003_02_04_Praetorians), Windows, files of the CD, 4 February 2003
+- [Praetorians](https://archive.org/details/praetorians_20230212), Windows, 2003, image of the CD
+- [Praetorians](https://archive.org/details/praetorians_202510), Windows, 2003, Finland, image of the CD
+- [Praetorians](https://store.steampowered.com/app/277460), Windows, on sale
+- [Praetorians - HD Remaster](https://store.steampowered.com/app/1100420), on sale; its textures may be of another kind
 
 ## Related formats
 
@@ -75,5 +80,5 @@ Numbers have the low byte first.
 
 ## Sources
 
-- Date: no source
+- Date, maker: [Wikipedia: Praetorians](https://en.wikipedia.org/wiki/Praetorians_%28video_game%29)
 - [Game Extractor, `Viewer_PAK_60_PTX.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_PAK_60_PTX.java)

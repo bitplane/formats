@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # PMD 85 screen
@@ -60,7 +60,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No single program: a screen is a copy of the memory. Programs for the computer:
+
+- [PMD 85 Infoserver, downloads](https://pmd85.borik.net/wiki/Download): a package of drawing programs ("Grafické programy", 2 March 2008) by Petr Tůma, Karel Šuhajda, S. Kneifl, Vlastimil Veselý and Milan Smolík, and QuidoScr 1.1, a tool that packs pictures of the PMD 85
+- [TOSEC: Tesla PMD 85](https://archive.org/details/Tesla_PMD_85_TOSEC_2012_04_23), 2012, a collection of programs for the computer
 
 ## Related formats
 
@@ -101,6 +104,7 @@ The editor can also save a part of the picture as a sprite (`sprite.bin`). That 
 
 ## Sources
 
+- Programs: [PMD 85 Infoserver, downloads](https://pmd85.borik.net/wiki/Download)
 - Date: [Wikipedia: PMD 85](https://en.wikipedia.org/wiki/PMD_85)
 - [Pixelator.ts](https://github.com/mborik/ColorAceEditor/blob/fd7bbc6ef9ffdda00818d53ee544d8efe6d16eb5/src/editor/Pixelator.ts)
 - [FileOps.ts](https://github.com/mborik/ColorAceEditor/blob/fd7bbc6ef9ffdda00818d53ee544d8efe6d16eb5/src/editor/FileOps.ts)

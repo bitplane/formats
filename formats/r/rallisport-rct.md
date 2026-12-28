@@ -6,9 +6,9 @@ kinds: ["raster", "texture"]
 extensions: ["rct"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Digital Illusions CE"]
+first_released: "<=2002"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["samples", "documentation"]
 ---
 
 # RalliSport Challenge RCT texture
@@ -50,7 +50,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [RalliSport Challenge, demo](https://archive.org/details/RalliTrl_exe), Windows, 2002
+- [RalliSport Challenge, demo](https://archive.org/details/ralli-trl), Windows
+- [RalliSport Challenge, demo](https://archive.org/details/rsc-japandemo), Windows, Japan
+
+Changed copy: [RalliSport Challenge](https://archive.org/details/ralli-sport-challenge), Windows, 2002: the files of the CD in one archive, with changed copies of the program in a folder of their own; no unchanged copy of the full game was found
 
 ## Related formats
 
@@ -87,5 +91,5 @@ Swizzled pixels follow each other in small squares and not in rows.
 
 ## Sources
 
-- Date: no source
+- Date, maker: [Wikipedia: RalliSport Challenge](https://en.wikipedia.org/wiki/RalliSport_Challenge)
 - [Game Extractor, `Viewer_RFA_REFRACTOR2_RCT.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_RFA_REFRACTOR2_RCT.java)

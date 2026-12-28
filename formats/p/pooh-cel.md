@@ -6,9 +6,9 @@ kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["cel", "pal"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Disney Interactive"]
+first_released: "<=1997"
+date_basis: "sourced limit: the year of the files on the disc of Ready for Math with Pooh"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["documentation"]
 ---
 
 # CEL picture (Ready for Math with Pooh)
@@ -46,11 +46,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- On the disc `PoohRFM.iso` of [Ready for Math with Pooh](https://archive.org/details/poohrfm1999), in `CDAssets`: archives with the ending `.pod` from July 1997, the kind that Game Extractor opens to show such pictures, for example `BUGS/BC.pod`
 
 ## Original software
 
-None recorded yet.
+- [Ready for Math with Pooh](https://archive.org/details/poohrfm1999), Windows, 1999, image of the CD
+- [Ready for Math with Pooh](https://archive.org/details/ReadyForMathWithPooh), Windows
+- [Ready to Read with Pooh](https://archive.org/details/ready-to-read-with-pooh), Windows, 1997, image of the CD
+- [Ready to Read with Pooh](https://archive.org/details/E9210), Windows 95 and Classic Mac OS, image of the CD
+- [Ready to Read with Pooh](https://archive.org/details/WinnieThePoohReadyToReadWithPooh1999), 1999
+- [Ready to Read with Pooh](https://archive.org/details/poohrtr1999), 1999
 
 ## Related formats
 
@@ -79,5 +84,5 @@ Numbers have the high byte first, 4 bytes each. A block starts with 4 letters an
 
 ## Sources
 
-- Date: no source
+- Date, maker: [Ready for Math with Pooh at archive.org](https://archive.org/details/poohrfm1999), with the dates in the file list of `PoohRFM.iso`
 - [Game Extractor, `Viewer_POD_PODFILE_2_CEL_CEL.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_POD_PODFILE_2_CEL_CEL.java)

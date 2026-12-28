@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. GARbro names no game or maker, so there was no name to search for.
 
 ## Related formats
 

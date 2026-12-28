@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["pnt", "tpi"]
 mime_types: []
-platforms: ["Atari Falcon"]
-developers: []
-first_released: "~1993"
-date_basis: "unsourced estimate"
+platforms: ["Atari ST", "Atari TT", "Atari Falcon"]
+developers: ["Lexicor Software"]
+first_released: "<=1991"
+date_basis: "sourced limit: the demo program of Prism Paint is dated March 1991"
 registry_ids:
   just_solve: "Prism Paint"
   pronom: ["fmt/1732"]
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["prismPaint"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: []
 ---
 
 # Prism Paint
@@ -65,10 +65,13 @@ Not all of these have been checked against the table above.
 - <http://cd.textfiles.com/atarilibrary/atari_cd08/TT/TTPAINT/SOURCE/> (uncompressed)
 - <http://cd.textfiles.com/suzybatari2/picmanip/pic_r2z/stis2/>
 - [dexvert samples: prismPaint](https://sembiance.com/fileFormatSamples/image/prismPaint/)
+- On the disc of [Lexicor Phase IV](https://archive.org/details/lexicor-phase-iv): `PICSW7/SANTA.PNT`, December 1990, and `ANIMAT.FLM/BIRD.PNT`, March 1991
 
 ## Original software
 
-None recorded yet.
+- Prism Paint, on [Lexicor Phase IV Limited Edition CD](https://archive.org/details/lexicor-phase-iv), Atari ST and TT, 1995, by the maker: `DASRENDE.RKT/PRISMPNT/PRISMPNT.PRG` of February 1992, and the demo `DASRENDE.RKT/PLAYER/FLM/PRISMDEM.PRG` of March 1991
+- TruePaint, on [TCE Falcon 030 Power CD 1](https://archive.org/details/atarist-tce-f030-powercd-1), Atari Falcon, 1997: `TRUEPAIN.ARJ` in `ANWENDER/GFX_PROG/PAINTING/FULLVERS`
+- [Brushworks TT](http://cd.textfiles.com/atarilibrary/atari_cd08/TT/TTPAINT/), Tony Barker, Moving Pixels, Atari TT, 1995: another drawing program that uses `.PNT` files, with its [manual](http://cd.textfiles.com/atarilibrary/atari_cd08/TT/TTPAINT/README.DOC)
 
 ## Related formats
 
@@ -105,7 +108,8 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, maker, platforms: [Lexicor Phase IV Limited Edition CD at archive.org](https://archive.org/details/lexicor-phase-iv), with the dates in its file list
+- Platforms: [AtariUpToDate: Prism Paint](https://atariuptodate.de/en/566/prism-paint)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Prism_Paint), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 648
 - [dexvert: `src/format/image/prismPaint.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/prismPaint.js)

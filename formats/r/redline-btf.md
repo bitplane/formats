@@ -6,9 +6,9 @@ kinds: ["texture"]
 extensions: ["btf"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Beyond Games"]
+first_released: "<=1999"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["samples", "documentation"]
 ---
 
 # Redline BTF texture
@@ -50,7 +50,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Redline, demo](https://archive.org/details/RedlineDemo), Windows, 1999
+- [Redline, manual](https://archive.org/details/redline-manual-pc), 1999
 
 ## Related formats
 
@@ -84,5 +85,5 @@ The bottom row comes first.
 
 ## Sources
 
-- Date: no source
+- Date, maker: [Wikipedia: Redline](https://en.wikipedia.org/wiki/Redline_%281999_video_game%29)
 - [Game Extractor, `Viewer_BGD_BTF.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_BGD_BTF.java)

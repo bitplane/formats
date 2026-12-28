@@ -6,9 +6,9 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["rbf"]
 mime_types: []
 platforms: ["Rocket eBook", "digital cameras"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["NuvoMedia"]
+first_released: "<=1998"
+date_basis: "sourced limit: the year of the Rocket eBook"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["original software", "specification"]
 ---
 
 # Raw Bitmap Font (RBF)
@@ -49,11 +49,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- CHDK, folder [`CHDK/FONTS`](https://github.com/mattkime/CHDK/tree/6884d63c6077bc137543f6a9b07f2f42ba3cf2fd/CHDK/FONTS): many fonts, among them [Arial14.rbf](https://github.com/mattkime/CHDK/blob/6884d63c6077bc137543f6a9b07f2f42ba3cf2fd/CHDK/FONTS/Arial14.rbf), [AriUni14.rbf](https://github.com/mattkime/CHDK/blob/6884d63c6077bc137543f6a9b07f2f42ba3cf2fd/CHDK/FONTS/AriUni14.rbf) and [Courier16b.rbf](https://github.com/mattkime/CHDK/blob/6884d63c6077bc137543f6a9b07f2f42ba3cf2fd/CHDK/FONTS/Courier16b.rbf)
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched on 28 December 2026 and has books for the Rocket eBook and [the guide to the program eRocket](https://archive.org/details/e-rocket-users-guide), 1998, but no program that makes its fonts. Of the maker's site, rocket-ebook.com, copies are in the web archive; their list could be read only in part, and no such program was seen in it.
 
 ## Related formats
 
@@ -91,7 +91,7 @@ All pictures have the same size: the bytes per character divided by the height g
 
 ## Sources
 
-- Date: no source
+- Date, maker: [Wikipedia: Rocket eBook](https://en.wikipedia.org/wiki/Rocket_eBook)
 - [The eBook: format of the Rocket's font files](https://web.archive.org/web/20040402101802/http://www.the-ebook.org/news/font/index.html)
 - CHDK, [`rbf_font.c`](https://github.com/mattkime/CHDK/blob/6884d63c6077bc137543f6a9b07f2f42ba3cf2fd/lib/font/rbf_font.c)
 - [rbfEditor 0.2, source](https://sourceforge.net/projects/rbfeditor/files/rbfeditor/version%200.2/rbfeditor-0.2.tar.bz2/download)

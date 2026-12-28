@@ -57,7 +57,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched on 28 December 2026 for QuiltEZ, Quilt Artist, Shirley Stitcher and QuiltSewClever, and one web search was made. The [site of Quilt EZ](https://www.quiltez.com/downloads) offers the app of its present machines, but [says](https://www.quiltez.com/long-arm-automation-patterns) that they take `.QLI` and `.DXF`; QCC isn't named there.
 
 ## Related formats
 

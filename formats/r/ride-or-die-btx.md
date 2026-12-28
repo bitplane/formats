@@ -6,9 +6,9 @@ kinds: ["raster", "texture"]
 extensions: ["btx"]
 mime_types: []
 platforms: ["Xbox"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Ubisoft Paris"]
+first_released: "<=2005"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["samples", "documentation"]
 ---
 
 # 187 Ride or Die BTX texture
@@ -50,7 +50,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [187 Ride or Die, press kit](https://archive.org/details/redump-id-71378), 2005, Europe, image of the disc
+- [187 Ride or Die, demo](https://archive.org/details/187-ride-or-die-sled-53537), PlayStation 2, 30 May 2005, Europe; its files may be of another kind
+- [187 Ride or Die](https://archive.org/details/20240524_20240524_2340), PlayStation 2, North America, image of the DVD; its files may be of another kind
+
+Perhaps a changed copy: [187 Ride or Die](https://archive.org/details/187rideordie), Xbox, in Spanish: the files of the disc in one archive, dated 2020; no unchanged copy for the Xbox was found
 
 ## Related formats
 
@@ -76,5 +80,5 @@ Numbers have 4 bytes, the low byte first.
 
 ## Sources
 
-- Date: no source
+- Date, maker: [Wikipedia: 187 Ride or Die](https://en.wikipedia.org/wiki/187_Ride_or_Die)
 - [Game Extractor, `Viewer_MFD_BTX_BTX.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_MFD_BTX_BTX.java)

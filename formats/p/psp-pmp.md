@@ -6,9 +6,9 @@ kinds: ["video"]
 extensions: ["pmp"]
 mime_types: []
 platforms: ["PlayStation Portable"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["jonny", "David Voswinkel"]
+first_released: "<=2006"
+date_basis: "sourced limit: the year of the oldest version found"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software", "documentation", "developer"]
+needs: ["documentation"]
 ---
 
 # PlayStation Portable PMP
@@ -51,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [PMP Mod M4g3](https://archive.org/details/pmp_mod_bin_20060225), PlayStation Portable, 25 February 2006, by David Voswinkel (optixx)
+- [PMP Mod 2.02](https://archive.org/details/pmp_mod_2_02.7z), PlayStation Portable, 17 July 2006, by jonny; older versions are in the same archive
+- [PMP Mod AVC 1.02](https://archive.org/details/pmp_mod_avc_1_02.7z), PlayStation Portable, 23 February 2007, by jonny and madruscoe, with a list of questions and answers and a list of changes
 
 ## Related formats
 
@@ -96,6 +98,6 @@ An entry of the list is the size of a packet × 2, plus 1 for a key picture. The
 
 ## Sources
 
-- Date: no source
+- Date, makers: [PMP Mod M4g3](https://archive.org/details/pmp_mod_bin_20060225) and [PMP Mod 2.02](https://archive.org/details/pmp_mod_2_02.7z) at archive.org
 - [`pmpdec.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/pmpdec.c)
 - [`SPEC.md`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Video/Formats/Pmp/SPEC.md)

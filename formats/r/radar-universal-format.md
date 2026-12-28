@@ -8,7 +8,7 @@ mime_types: []
 platforms: []
 developers: []
 first_released: "1980"
-date_basis: "article of November 1980, named in Py-ART's reader"
+date_basis: "sourced: article of November 1980, named in Py-ART's reader"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["original software"]
 ---
 
 # Universal Format radar data
@@ -53,11 +53,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Py-ART: [example_uf_ppi.uf](https://github.com/ARM-DOE/pyart/blob/cd4bfec50244f9d5c80ff4aca79248ad6d81452a/pyart/testing/data/example_uf_ppi.uf), a small file for its tests
+- open-radar-data: [20110427_164233_rvp8-rel_v001_SUR.uf.gz](https://github.com/openradar/open-radar-data/blob/012b4d52fa65ef778980cfe8ebfdb77b3ab87803/data/20110427_164233_rvp8-rel_v001_SUR.uf.gz), [CHL19950617_182848.uf.gz](https://github.com/openradar/open-radar-data/blob/012b4d52fa65ef778980cfe8ebfdb77b3ab87803/data/CHL19950617_182848.uf.gz), [MC3E_NPOL_2011_0524_2356_hid.uf.gz](https://github.com/openradar/open-radar-data/blob/012b4d52fa65ef778980cfe8ebfdb77b3ab87803/data/MC3E_NPOL_2011_0524_2356_hid.uf.gz) (packed with gzip)
 
 ## Original software
 
-None recorded yet.
+Not found. It is a format for exchange between radars and institutes, and no source names one program that first wrote it. The programs above write it too.
 
 ## Related formats
 

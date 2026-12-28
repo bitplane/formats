@@ -6,9 +6,9 @@ kinds: ["texture"]
 extensions: ["pst"]
 mime_types: []
 platforms: ["PlayStation 2"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Ratbag Games"]
+first_released: "<=2004"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["samples", "original software", "specification"]
 ---
 
 # PS2Tex PST texture
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched on 28 December 2026 for the game and for its other name, Stock Car Speedway, and one web search was made. Archive.org has only [the manual](https://archive.org/details/ps2_Saturday_Night_Speedway_USA).
 
 ## Related formats
 
@@ -81,5 +81,6 @@ The pixels are in the mixed order in which this console keeps 8-bit pictures whe
 
 ## Sources
 
-- Date: no source
+- Date: [TheGamesDB: Saturday Night Speedway](https://thegamesdb.net/game.php?id=41313)
+- Maker: [Wikipedia: Ratbag Games](https://en.wikipedia.org/wiki/Ratbag_Games)
 - [`Viewer_PRE_OPEN_2_PST_PS2TEX`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_PRE_OPEN_2_PST_PS2TEX.java)

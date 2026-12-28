@@ -6,9 +6,9 @@ kinds: ["texture"]
 extensions: ["txg"]
 mime_types: []
 platforms: ["PlayStation Portable"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Netchubiyori"]
+first_released: "<=2013"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["samples", "original software"]
 ---
 
 # TXG, XGTL and CBG textures (PlayStation Portable)
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched on 28 December 2026 for the game by its Japanese and English names. It has the books and the animated series, not the game.
 
 ## Related formats
 
@@ -95,7 +95,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, maker: [Wikipedia: The Pet Girl of Sakurasou](https://en.wikipedia.org/wiki/The_Pet_Girl_of_Sakurasou)
 - [`TXG.cs`](https://github.com/xdanieldzd/Scarlet/blob/8d9e9cd34f6563da4a0f9b8797c3a1dd35542a4c/Scarlet.IO.ImageFormats/TXG.cs)
 - [`XGTL.cs`](https://github.com/xdanieldzd/Scarlet/blob/8d9e9cd34f6563da4a0f9b8797c3a1dd35542a4c/Scarlet.IO.ImageFormats/XGTL.cs)
 - [`CBG.cs`](https://github.com/xdanieldzd/Scarlet/blob/8d9e9cd34f6563da4a0f9b8797c3a1dd35542a4c/Scarlet.IO.ImageFormats/CBG.cs)

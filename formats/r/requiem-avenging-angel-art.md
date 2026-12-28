@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["art"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Cyclone Studios"]
 first_released: "<=1999"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["samples", "specification"]
 ---
 
 # Requiem: Avenging Angel ART textures
@@ -52,7 +52,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Requiem: Avenging Angel, demo](https://archive.org/details/RequiemAvengingAngel), Windows, 1999
+- [Requiem: Avenging Angel 1.0](https://archive.org/details/requiem-avenging-angel-us-1999-win), Windows, 1999, North America, image of the CD
+- [Requiem: Avenging Angel](https://archive.org/details/Requiem_Avenging_Angel_USA), Windows, North America
+- [Requiem: Avenging Angel](https://archive.org/details/Requiem_Avenging_Angel_Europe), Windows, Europe
+- [Requiem: Avenging Angel](https://archive.org/details/requiemjp), Windows, 1999, Japan
+- [Requiem: Avenging Angel](https://archive.org/details/3DO_Requiem_Avenging_Angel_Win95_2000_Eng), Windows, 2000, image of the CD
 
 ## Related formats
 
@@ -89,6 +94,7 @@ A pixel with 2 bytes has 4 bits for each colour: blue in bits 0 to 3, green in 4
 
 ## Sources
 
+- Maker: [the demo at archive.org](https://archive.org/details/RequiemAvengingAngel)
 - Date: <https://en.wikipedia.org/wiki/Requiem:_Avenging_Angel>
 - [`Viewer_ART_ARTTEX`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_ART_ARTTEX.java)
 - [`Plugin_ART`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_ART.java)

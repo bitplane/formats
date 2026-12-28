@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["w32"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Midway Games"]
 first_released: "<=2004"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["samples", "specification"]
 ---
 
 # Psi-Ops: The Mindgate Conspiracy texture
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Score 146 DVD-ROM](https://archive.org/details/score146dvd), April 2006, image of the DVD of a Czech magazine, with the full game Psi-Ops: The Mindgate Conspiracy for Windows
+- [Psi-Ops: The Mindgate Conspiracy](https://archive.org/details/psi-ops-pc), Windows, 2004, as it was given away at MajorGeeks
+- [Psi-Ops: The Mindgate Conspiracy](https://archive.org/details/psi-ops-the-mindgate-conspiracy-pc), Windows, with cover and manual
+- [Psi-Ops, unfinished version](https://archive.org/details/PsiOpsTheMindgateConspiracyJan302004prototype), PlayStation 2, 30 January 2004; its files may be of another kind
 
 ## Related formats
 

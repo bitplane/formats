@@ -6,7 +6,7 @@ kinds: ["animation"]
 extensions: ["str"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Colossal Pictures", "Electronic Arts"]
 first_released: "<=1995"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["samples"]
 ---
 
 # STR film (Psychic Detective)
@@ -50,7 +50,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Psychic Detective](https://archive.org/details/msdos_Psychic_Detective_1995), DOS, 1995, images of the three CDs
+- [Psychic Detective, disc 3](https://archive.org/details/Nova_PsychicDetective-Disc3_USA), North America, image of the CD
 
 ## Related formats
 

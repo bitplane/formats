@@ -6,9 +6,9 @@ kinds: ["animation"]
 extensions: ["cda"]
 mime_types: []
 platforms: ["DOS", "Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Light Shock Software"]
+first_released: "<=1996"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: []
 ---
 
 # CDA film (Pray for Death)
@@ -46,11 +46,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- In `pfddemo.zip` of [the demo](https://archive.org/details/pfddemo), 16 May 1996: `ANCH.CDA`, `ANVS.CDA`, `ANWI.CDA`, `PBCH.CDA`, `PBVS.CDA` and `PBWI.CDA`
+- In `Pray_for_Death_1996.zip` of [the game](https://archive.org/details/msdos_Pray_for_Death_1996), folder `PrayforD/PRAY`: nine files, `CHEAT.CDA`, `CLOSEUP.CDA`, `HAND1.CDA`, `HAND1R.CDA`, `HAND1T.CDA`, `HAND2.CDA`, `HAND2R.CDA`, `HAND2T.CDA` and `TALK.CDA`
 
 ## Original software
 
-None recorded yet.
+- [Pray for Death, demo](https://archive.org/details/pfddemo), DOS, 1996
+- [Pray for Death](https://archive.org/details/msdos_Pray_for_Death_1996), DOS, 1996, with an image of the CD
+- [Pray for Death](https://archive.org/details/pray-for-deaht), 1996
 
 ## Related formats
 
@@ -126,5 +129,5 @@ Samples have no sign. With two channels, left and right come in turn. One frame 
 
 ## Sources
 
-- Date: no source
+- Date, maker: [the demo at archive.org](https://archive.org/details/pfddemo)
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

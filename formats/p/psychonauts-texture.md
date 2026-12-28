@@ -6,9 +6,9 @@ kinds: ["raster", "texture", "animation"]
 extensions: ["1tx", "ppf"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Double Fine Productions"]
+first_released: "<=2005"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["samples"]
 ---
 
 # Psychonauts texture
@@ -56,7 +56,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Psychonauts, demo](https://archive.org/details/Psychonauts1.02), Windows, 2005
+- [Psychonauts](https://archive.org/details/Psychonauts__Europe), Europe, image of the DVD
+- [Psychonauts 1.04](https://archive.org/details/psychonauts-linux-gog-phoenix-games-lab), Linux
+- [Psychonauts, unfinished version](https://archive.org/details/PsychonautsDec172004prototype), 17 December 2004
+- [Psychonauts](https://store.steampowered.com/app/3830), on sale
 
 ## Related formats
 
@@ -111,7 +115,7 @@ Then for an animation 28 bytes, the first 4 of them the number of frames. Then f
 
 ## Sources
 
-- Date: no source
+- Date, maker: [Wikipedia: Psychonauts](https://en.wikipedia.org/wiki/Psychonauts)
 - [noclip.website, `ppf.ts`](https://github.com/magcius/noclip.website/blob/6825ebad9f1b44fa4f404f15cc15307269b1c863/src/psychonauts/ppf.ts)
 - [Game Extractor, `Viewer_PPF_PPAK_1TX_XT1.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_PPF_PPAK_1TX_XT1.java)
 - [Psychonauts Explorer, `PsychoImageDumper.pas`](https://github.com/bgbennyboy/Psychonauts-Explorer/blob/2cbd7ab91d4d291281c10dd3ff6f147efc0d591e/PsychoImageDumper.pas)

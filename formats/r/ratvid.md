@@ -6,7 +6,7 @@ kinds: ["animation"]
 extensions: ["vdo", "vdx"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Toys for Bob", "Electronic Arts"]
 first_released: "<=1994"
 date_basis: "sourced limit: the year of The Horde"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["samples"]
 ---
 
 # RATVID video
@@ -50,7 +50,13 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The Horde, published by Crystal Dynamics:
+
+- [The Horde, demo](https://archive.org/details/HORDEDEM), DOS, 1994
+- [The Horde](https://archive.org/details/msdos_The_Horde_1994), DOS, 1994
+- [The Horde](https://archive.org/details/the-horde-crystal-dynamics-1994disk-1), DOS, 1994, images of the six floppy disks
+- [The Horde, shareware](https://archive.org/details/the-horde), DOS, image of the floppy disk
+- [The Horde](https://archive.org/details/panasonic-3do-the-horde-usa-longbox), 3DO, 1994, North America, image of the CD; its films may be of another kind
 
 ## Related formats
 
@@ -117,5 +123,6 @@ f is the lower half of the byte plus 1. The steps are added to the last sample, 
 
 ## Sources
 
+- Maker of The Horde: [Wikipedia: The Horde](https://en.wikipedia.org/wiki/The_Horde_%28video_game%29)
 - Date: <https://en.wikipedia.org/wiki/The_Horde_(video_game)>
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

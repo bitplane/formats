@@ -8,7 +8,7 @@ mime_types: []
 platforms: []
 developers: []
 first_released: ""
-date_basis: "the reader gives no date"
+date_basis: "no source"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched on 28 December 2026 and gave only medical papers that name the planning system Pinnacle3 (first of ADAC, later of Philips), not the program.
 
 ## Related formats
 

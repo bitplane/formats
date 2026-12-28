@@ -6,9 +6,9 @@ kinds: ["text or character art"]
 extensions: ["pdr"]
 mime_types: []
 platforms: ["Commodore 64"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["David Murray"]
+first_released: "<=2015"
+date_basis: "sourced limit: the program and its pictures are of March 2015"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["documentation"]
 ---
 
 # PetDraw64 picture
@@ -49,11 +49,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- In `PetDraw-Distro(2).zip` of [8-bit Guy Freeware](https://archive.org/details/8-bit-guy-freeware.), folder `PetDraw Distro/PetDraw64`: 14 pictures of 2,029 bytes from March 2015, without an ending, among them `abstract`, `evening`, `floppy`, `gary`, `leela`, `officeblock`, `walter` and `xmas1` to `xmas4`. The folder `PetDraw-Plus4` has six more from the version for the Plus/4
 
 ## Original software
 
-None recorded yet.
+- [PetDraw64, PetDraw-Plus4 and PetDraw4032](https://archive.org/details/8-bit-guy-freeware.), Commodore 64, Plus/4 and PET, 2015, freeware by the maker, in `PetDraw-Distro(2).zip` with a text on each version
+- [PetDraw for the Plus/4 at Plus/4 World](https://plus4world.powweb.com/software/PetDraw), 2015
 
 ## Related formats
 
@@ -81,7 +82,7 @@ David Murray (The 8-Bit Guy) wrote a program PetDraw in 2015, with versions for 
 
 ## Sources
 
-- Date: no source
+- Date, maker: [8-bit Guy Freeware at archive.org](https://archive.org/details/8-bit-guy-freeware.), with the dates in the file list of `PetDraw-Distro(2).zip`
 - [Plus/4 World: PetDraw](https://plus4world.powweb.com/software/PetDraw)
 - [RECOIL](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L11616)
 - [retro-image](https://github.com/emoon/retro-image/blob/b6fa515f35c55508a1593f64953b8b8807c6d462/crates/retro-image/src/platform/commodore/petscii.rs)

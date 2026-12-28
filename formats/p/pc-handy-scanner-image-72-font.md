@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["DOS"]
 developers: []
 first_released: "~1987"
-date_basis: "unsourced estimate"
+date_basis: "estimate: without a source"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -22,7 +22,7 @@ needs: ["date", "versions", "samples", "original software"]
 
 # PC Handy Scanner / Image 72 font
 
-A bitmap font of 256 characters, all 8 pixels wide. RECOIL's code calls it an "Image 72" font; what that program was is not known.
+A bitmap font of 256 characters, all 8 pixels wide. RECOIL's code calls it an "Image 72" font; the painting program iMAGE 72, named below, is probably meant.
 
 ## How to recognise it
 
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [iMAGE 72](https://archive.org/details/image-72_202506), DOS, files of 1988 to 1990: a painting program of that name. Whether it is the one RECOIL means is not certain: its archive `IMAGE72.zip` has no file with the ending `.FNT`, only `FONT.15`, without the three bytes at the start
 
 ## Related formats
 
