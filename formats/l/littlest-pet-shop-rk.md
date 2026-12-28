@@ -7,8 +7,8 @@ extensions: ["rk", "anim"]
 mime_types: []
 platforms: ["Android"]
 developers: ["Gameloft"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2012"
+date_basis: "sourced limit: the date of the Android game Littlest Pet Shop 1.0.0"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Gameloft model (RK)
@@ -56,7 +56,14 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Littlest Pet Shop](https://archive.org/details/lpsAPK) (Gameloft, Android)
+- [Littlest Pet Shop 1.0.0](https://archive.org/details/littlestpetshopapklatam) (November 2012, Android)
+- [Littlest Pet Shop, data packs](https://archive.org/details/littlest-pet-shop-gameloft-droid06-cdn) (Android): from the maker's download server
+- [My Little Pony, game data](https://archive.org/details/mlp-gameloft-game-data) (Android and others): the `.ark` archives of many versions
+- [My Little Pony: Magic Princess](https://archive.org/details/my-little-pony-magic-princess-windows-store) (2014, Windows)
+- [Ice Age Adventures 1.3.0.10](https://archive.org/details/ice_age_adventures_v1.3.0.10) (January 2015, Windows Phone)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -99,3 +106,4 @@ A material is described in a text file of its own (`.rkm`) with lines such as `D
 ## Sources
 
 - [Viewer_OBB_2_RK_RKFORMAT.java](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_OBB_2_RK_RKFORMAT.java)
+- Date: [archive.org](https://archive.org/details/littlestpetshopapklatam) gives 22 November 2012 for Littlest Pet Shop 1.0.0

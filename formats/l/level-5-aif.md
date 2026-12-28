@@ -7,8 +7,8 @@ extensions: ["aif"]
 mime_types: []
 platforms: ["Nintendo 3DS"]
 developers: ["Level-5"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2015"
+date_basis: "sourced limit: the year of the 3DS game in the West"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # AIF texture (Little Battlers Experience)
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [LBX: Little Battlers eXperience](https://archive.org/details/lbx-little-battlers-e-xperience_202603) (Level-5, Nintendo 3DS)
+- [Extra content for the same game](https://archive.org/details/lbx-dlc-package.-7z) (Nintendo 3DS)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -90,6 +93,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Wikipedia, Little Battlers Experience](https://en.wikipedia.org/wiki/Little_Battlers_Experience): the first 3DS game came out in North America in August 2015. The Japanese games are older
 - [Kuriimu2, `Aif.cs`](https://github.com/FanTranslatorsInternational/Kuriimu2/blob/6babcdc3562975f445f258f0b7f1d9bd8e5e2a83/plugins/Level5/plugin_level5/N3DS/Image/Aif.cs)
 - [`AifSupport.cs`](https://github.com/FanTranslatorsInternational/Kuriimu2/blob/6babcdc3562975f445f258f0b7f1d9bd8e5e2a83/plugins/Level5/plugin_level5/N3DS/Image/AifSupport.cs)

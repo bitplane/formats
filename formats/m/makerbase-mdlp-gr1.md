@@ -5,10 +5,10 @@ also_known_as: ["MKS-DLP", "GR1 Workshop"]
 kinds: ["raster"]
 extensions: ["mdlp", "gr1"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Makerbase"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2020"
+date_basis: "sourced limit: the last change to the source of MKS DHost, which handles `.mdlp` files"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Makerbase MDLP and GR1 sliced model
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [MKS DHost 1.0.0](https://github.com/makerbase-mks/MKS-DLP/tree/5462bf4e33172d1b83dc2f70f5e6dbfa6265f53d/release/DHost/V1.0.0) (Makerbase, Windows): the program that slices models for the MKS DLP board
+- [MKS DHost, source code](https://github.com/makerbase-mks/MKS-DHost/tree/c3c93d2650ba031d303e510862478ff61305b39e) (March 2020)
+
+GR1 Workshop was not found: archive.org was searched. MKS DHost was not run for this page.
 
 ## Related formats
 
@@ -77,7 +80,7 @@ Numbers are stored high byte first.
 
 ## Sources
 
-- Date: no source
+- Date: [MKS DHost, `mainwindow.cpp`](https://github.com/makerbase-mks/MKS-DHost/blob/c3c93d2650ba031d303e510862478ff61305b39e/mainwindow.cpp): names the ending `.mdlp`; last change 12 March 2020
 - [UVtools](https://github.com/sn4k3/UVtools/blob/4eb28698ad397d59f911b93c8e1d9e914ee6a0cf/README.md)
 - [MDLPFile.cs](https://github.com/sn4k3/UVtools/blob/4eb28698ad397d59f911b93c8e1d9e914ee6a0cf/UVtools.Core/FileFormats/MDLPFile.cs)
 - [GR1File.cs](https://github.com/sn4k3/UVtools/blob/4eb28698ad397d59f911b93c8e1d9e914ee6a0cf/UVtools.Core/FileFormats/GR1File.cs)

@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Metal Max 4: Moonlight Diva, extra content](https://archive.org/details/mm-4-dlc-patch) (Nintendo 3DS). Changed copy: repaired, because the public copies were damaged; no unchanged copy was found
+
+It isn't known whether the extra content has such pictures. The game itself was not found on archive.org. It was not opened for this page.
 
 ## Related formats
 

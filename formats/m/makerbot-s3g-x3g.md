@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # MakerBot S3G and X3G toolpath
@@ -54,11 +54,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [`benchmark.s3g`](https://github.com/makerbot/s3g/blob/d7991b8ba85502222c99852a6bb29c68d2dd63ef/examples/benchmark.s3g) in the repository of the maker
 
 ## Original software
 
-None recorded yet.
+- ReplicatorG 0040 (MakerBot, November 2012), the maker's early program for its printers: [Windows](https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/replicatorg/ReplicatorG-0040-Installer.exe), [macOS](https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/replicatorg/ReplicatorG-0040-Installer.dmg), [Linux](https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/replicatorg/replicatorg-0040-linux.tgz). The [list of downloads](https://code.google.com/archive/p/replicatorg/downloads) has the older versions
+- [ReplicatorG, source code](https://github.com/makerbot/ReplicatorG/tree/d6f2b07785a5a5f1e172fb87cb4303b17c575d5d) (state of April 2013)
+- [MakerBot Print 4.10.1](https://www.makerbot.com/3d-printers/apps/makerbot-print/) (Windows and macOS): the maker's later program; whether it writes X3G wasn't checked
+
+None of them was opened for this page.
 
 ## Related formats
 

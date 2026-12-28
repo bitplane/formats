@@ -7,8 +7,8 @@ extensions: ["scm"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Lotus Development"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1998"
+date_basis: "sourced limit: the year of the Windows 95 edition; version 1.1 is older"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation", "developer"]
+needs: ["date", "samples", "documentation", "developer"]
 ---
 
 # Lotus ScreenCam
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Lotus ScreenCam for Windows 95](https://archive.org/details/Lotus_ScreenCam_for_Windows_95_Windows_95_Only_T14991_1998) (1998)
+- [Lotus ScreenCam 1.1](https://archive.org/details/lotus-screencam-11): image of a floppy disk
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -112,5 +115,5 @@ Numbers have the low byte first. Times are in milliseconds.
 
 ## Sources
 
-- Date: no source
+- Date: [archive.org](https://archive.org/details/Lotus_ScreenCam_for_Windows_95_Windows_95_Only_T14991_1998) gives 1998 for the edition for Windows 95
 - [`screenCamVideo.txt`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2avi/screenCamVideo/screenCamVideo.txt)

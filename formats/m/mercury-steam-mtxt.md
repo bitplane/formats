@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # MTXT texture (MercurySteam)
@@ -52,7 +52,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Metroid: Samus Returns](https://archive.org/details/metroid-samus-returns) (MercurySteam, Nintendo 3DS)
+- [Castlevania: Lords of Shadow - Mirror of Fate](https://archive.org/details/castlevania-lords-of-shadow-mirror-of-fate-usa-en-fr-es) (MercurySteam, Nintendo 3DS)
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -51,7 +51,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Professor Layton and the Unwound Future](https://archive.org/details/professor-layton-and-the-unwound-future.-nintendo-ds) (Level-5, Nintendo DS)
+- [Professor Layton and Pandora's Box](https://archive.org/details/nds-professor-layton-and-pandoras-box) (Nintendo DS)
+- [Inazuma Eleven](https://archive.org/details/056-inazuma-eleven) (Nintendo DS)
+- [Inazuma Eleven 3: Sekai e no Chousen!! The Ogre](https://archive.org/details/055-inazuma-eleven-3-sekai-e-no-chousen-the-ogre) (Nintendo DS)
+
+The sources name no game, so it isn't known which of these have LIMG files. None of them was opened for this page.
 
 ## Related formats
 

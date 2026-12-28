@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [The Lion's Song 1.0.9](https://archive.org/details/The_Lion_s_Song_1.0.9_ios_9.0) (Mipumi, iOS)
+
+This is the edition for iPhone and iPad; whether it has the same files isn't known. The Windows edition was not found: archive.org was searched, and the web archive's lists of mipumi.com and lionssong.com have no program. It was not opened for this page.
 
 ## Related formats
 

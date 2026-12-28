@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [KanjiTalk 7.5](https://archive.org/details/maclife-kanjitalk-75) (Apple, January 1995): a disc of the magazine MacLife
+- [KanjiTalk 7.5.3 for the PowerBook 1400](https://archive.org/details/pb1400-kt753.iso) (1996)
+
+Whether these versions still have fonts of this kind isn't known. None of them was opened for this page.
 
 ## Related formats
 

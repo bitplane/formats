@@ -59,11 +59,14 @@ None recorded yet.
 
 ## Original software
 
-- [Fist of the North Star: Ken's Rage](https://archive.org/details/fist-of-the-north-star-kens-rage.-7z) (2010, PlayStation 3), made ready for an emulator
+- [Fist of the North Star: Ken's Rage, demo](https://archive.org/details/d-25-ac-3-b-7419-a-8-a-5-e-5-d-13-ef-325-ec-2-ed-0-dbc-0-c-6-c-5-b-4-b) (Xbox 360)
+- [Fist of the North Star: Ken's Rage](https://archive.org/details/fist-of-the-north-star-kens-rage.-7z) (2010, PlayStation 3). Changed copy: it is set up for the emulator RPCS3; no unchanged copy of the full game was found
 - [Fist of the North Star: Ken's Rage 2](https://archive.org/details/fist-of-the-north-star-kens-rage-2.7z)
 - [Atelier Sophie: The Alchemist of the Mysterious Book](https://archive.org/details/Atelier_Sophie_The_Alchemist_of_the_Mysterious_Book_CSF) (Gust, Windows): the files from Steam, build 4737285
 - [Atelier Firis: The Alchemist and the Mysterious Journey](https://archive.org/details/Atelier_Firis_The_Alchemist_and_the_Mysterious_Journey_CSF) (Gust, Windows): the files from Steam, build 2357263
-- [Hyrule Warriors Legends](https://archive.org/details/hyrule-warriors-legends-usa-decrypted.-3ds) (Nintendo 3DS), decrypted
+- [Hyrule Warriors Legends, European demo](https://archive.org/details/LNZ-CTR-BZHP-EUR) (2016, Nintendo 3DS): the cartridge for shops
+- [Hyrule Warriors, demo](https://archive.org/details/wii-u-kiosk-demo-update-hyrule-warriors-de-12bfd3f7) (2014, Wii U): the disc for shops
+- [Hyrule Warriors Legends](https://archive.org/details/hyrule-warriors-legends-usa-decrypted.-3ds) (Nintendo 3DS). Changed copy: it is decrypted; no copy of the full game described as unchanged was found
 
 None of them was opened for this page.
 

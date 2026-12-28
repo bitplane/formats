@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Liar-soft LIM picture
@@ -57,7 +57,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Sekien no Inganock, full voice edition](https://archive.org/details/sekien-no-inganock-fvr) (Liar-soft, 2007, Windows)
+- [Shikkoku no Sharnoth, full voice edition](https://archive.org/details/shikkoku-no-sharnoth-fvr-what-a-beautiful-tomorrow) (Liar-soft, 2008, Windows)
+
+Both are games for adults, and GARbro names both among the games of this engine. None of them was opened for this page.
 
 ## Related formats
 

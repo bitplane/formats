@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "specification"]
 ---
 
 # LucasArts SMUSH film (ANM, SAN, SNM)
@@ -61,11 +61,21 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Grim Fandango, demo](https://archive.org/details/grim-win-demo): `grim-win-demo1-en.zip` has `.san` files in the folder `grimdemo/Movies`, such as `al_open.san`
+- [Full Throttle](https://archive.org/details/msdos_Full_Throttle_1995): the ZIP file has `.SAN` files in the folder `fullt/DATA`, such as `BENFLIP.SAN`
 
 ## Original software
 
-None recorded yet.
+- [Star Wars: Rebel Assault](https://archive.org/details/star-wars-rebel-assault-1993-lucas-arts-ms-dos-cd-rom) (LucasArts, 1993, DOS)
+- [Star Wars: Rebel Assault II](https://archive.org/details/star-wars-rebel-assault-ii-1995-lucas-arts-ms-dos-cd-rom) (1995, DOS)
+- [Full Throttle](https://archive.org/details/msdos_Full_Throttle_1995) (LucasArts, 1995, DOS)
+- [The Dig 1.00](https://archive.org/details/the_dig_usa_pc) (1995, DOS)
+- [The Curse of Monkey Island](https://archive.org/details/the-curse-of-monkey-island-disc-1) (1997, Windows): both discs
+- [Grim Fandango, demo](https://archive.org/details/grim-win-demo) (1998, Windows), in five languages
+- [Grim Fandango 1.0](https://archive.org/details/grim-fandango-us-1998-win-1.0) (1998, Windows)
+- [LucasArts demo disc for Chrysler and Plymouth](https://archive.org/details/chrysler-plymouth-lucasarts-demodisc-1) (1995): demos of Full Throttle, Rebel Assault II and The Dig
+
+None of them was opened for this page.
 
 ## Related formats
 

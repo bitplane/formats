@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # GTXT texture (Professor Layton, Nintendo DS)
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [El profesor Layton y la llamada del espectro](https://archive.org/details/profesor-layton-y-la-llamada-del-espectro-spain) (Level-5, Nintendo DS): the Spanish edition of the Last Specter
+
+It was not opened for this page.
 
 ## Related formats
 

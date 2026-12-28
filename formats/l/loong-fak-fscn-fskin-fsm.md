@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found: archive.org was searched. The [download page](https://web.archive.org/web/20120322003011/http://loong.gamigo.com:80/de/download/) of the European publisher Gamigo is in the web archive, but without the game.
 
 ## Related formats
 

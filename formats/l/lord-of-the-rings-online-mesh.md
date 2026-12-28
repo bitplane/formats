@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # The Lord of the Rings Online mesh (BIN)
@@ -51,7 +51,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [The Lord of the Rings Online: Shadows of Angmar](https://archive.org/details/lord-of-the-rings-online-the-shadows-of-angmar-usa) (Turbine, 2007, Windows): two discs
+- [The same, DVD edition, disc 1](https://archive.org/details/the-lord-of-the-rings-online-shadows-of-angmar-2007-midway-games-for-windows-dvd-disc-1) (2007)
+- [The game as it is now](https://www.lotro.com/en/download) (Windows): the maker's download page
+- [Patches 34 and 35](https://archive.org/details/lord-of-the-rings-online-patch-34-35)
+
+None of them was opened for this page.
 
 ## Related formats
 

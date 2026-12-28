@@ -60,7 +60,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No game is linked: archive.org was searched for a trial and for an edition for all ages, and has neither. The maker's site no longer answers, and the web archive's list of lucifen.jp has no program.
 
 ## Related formats
 

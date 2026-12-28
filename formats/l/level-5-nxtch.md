@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found: archive.org was searched for Yo-kai Watch 4, Layton's Mystery Journey, Megaton Musashi, Snack World and Inazuma Eleven: Victory Road, and has no copy of the Switch games. The start page of the maker's site offers no download.
 
 ## Related formats
 

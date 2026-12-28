@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # MakerBot instruction file
@@ -57,7 +57,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [MakerBot Print 4.10.1](https://www.makerbot.com/3d-printers/apps/makerbot-print/) (MakerBot, Windows and macOS): the maker's page still has both installers. Support ended in March 2022
+
+It was not opened for this page.
 
 ## Related formats
 

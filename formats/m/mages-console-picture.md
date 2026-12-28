@@ -56,7 +56,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Steins;Gate: Senkei Kousoku no Phenogram](https://archive.org/details/redump_disc_66791) (PlayStation 3), Japanese disc
+- [Steins;Gate 0](https://archive.org/details/redump_disc_98628) (PlayStation 3), Japanese disc
+- [Steins;Gate: Linear Bounded Phenogram](https://archive.org/details/steins-gate-linear-bounded-phenogram.-ps-vita) (PlayStation Vita)
+
+The sources name no game, so it isn't known whether these have such pictures. None of them was opened for this page.
 
 ## Related formats
 

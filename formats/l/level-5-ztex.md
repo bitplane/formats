@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # ZTEX texture (Fantasy Life)
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Fantasy Life (USA)](https://archive.org/details/fantasy-life-usa) (Level-5, Nintendo 3DS)
+- [Fantasy Life](https://archive.org/details/fantasy-life) (Nintendo 3DS): another copy
+
+None of them was opened for this page.
 
 ## Related formats
 

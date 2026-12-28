@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # CHNK texture (Metal Max 3)
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Metal Max 3](https://archive.org/details/metal-max-3) (Nintendo DS game). Changed copy: made for the Wii U, with changed brightness; no unchanged copy was found
+
+It was not opened for this page.
 
 ## Related formats
 

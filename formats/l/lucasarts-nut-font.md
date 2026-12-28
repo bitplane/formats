@@ -7,8 +7,8 @@ extensions: ["nut"]
 mime_types: []
 platforms: ["DOS", "Windows"]
 developers: ["LucasArts"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1995"
+date_basis: "sourced limit: the year of Full Throttle, which has such files"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # LucasArts NUT font
@@ -46,11 +46,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Full Throttle](https://archive.org/details/msdos_Full_Throttle_1995): the ZIP file has `BENCUT.NUT` and `BENSGOGG.NUT` in the folder `fullt/DATA`
 
 ## Original software
 
-None recorded yet.
+- [Full Throttle](https://archive.org/details/msdos_Full_Throttle_1995) (LucasArts, 1995, DOS)
+- [The Dig 1.00](https://archive.org/details/the_dig_usa_pc) (1995, DOS)
+- [The Curse of Monkey Island](https://archive.org/details/the-curse-of-monkey-island-disc-1) (1997, Windows): both discs
+- [LucasArts demo disc for Chrysler and Plymouth](https://archive.org/details/chrysler-plymouth-lucasarts-demodisc-1) (1995): demos of Full Throttle, Rebel Assault II and The Dig
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -86,7 +91,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [archive.org](https://archive.org/details/msdos_Full_Throttle_1995) has the game Full Throttle of 1995, with `.NUT` files in its list
 - [ScummVM: `nut_renderer.cpp`](https://github.com/scummvm/scummvm/blob/4f25fc2db5438bac84dd204c78c0b784c8419e56/engines/scumm/nut_renderer.cpp)
 - [`codec1.cpp`](https://github.com/scummvm/scummvm/blob/4f25fc2db5438bac84dd204c78c0b784c8419e56/engines/scumm/smush/codec1.cpp)
 - [`bomp.cpp`](https://github.com/scummvm/scummvm/blob/4f25fc2db5438bac84dd204c78c0b784c8419e56/engines/scumm/bomp.cpp)

@@ -7,8 +7,8 @@ extensions: ["mcg", "msk"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Mebius"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2004"
+date_basis: "sourced limit: the date of the game named in the source of GARbro"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -60,7 +60,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found: archive.org was searched for the maker and its games. The web archive's list for mebius-soft.com, the likely address of the maker, has no program.
 
 ## Related formats
 
@@ -90,6 +90,6 @@ The kinds 0, 2 and 3 hold all blue values first, then all green ones, all red on
 
 ## Sources
 
-- Date: no source
+- Date: [GARbro, `ImageMCG.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/Mebius/ImageMCG.cs) names the game Oyatsu no Jikan with the date 041224, which is 24 December 2004
 - [GARbro, `ImageMCG.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/Mebius/ImageMCG.cs)
 - [arc_unpacker, `mcg_image_decoder.cc`](https://github.com/vn-tools/arc_unpacker/blob/215154430ec138e7228b138c57940538017520a0/src/dec/mebius/mcg_image_decoder.cc)

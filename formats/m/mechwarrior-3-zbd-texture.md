@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # MechWarrior 3 and Recoil ZBD textures
@@ -52,7 +52,14 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [MechWarrior 3, demo](https://archive.org/details/Mechwarrior3Demo) (Zipper Interactive, 1999, Windows)
+- [MechWarrior 3](https://archive.org/details/mech-warrior-3.iso) (1999, Windows)
+- [MechWarrior 3: Pirate's Moon](https://archive.org/details/MechWarrior3PiratesMoonExpansionPackUSA) (December 1999, Windows)
+- [Recoil, demo](https://archive.org/details/RecoilDemo) (1999, Windows)
+- [Recoil 1.0.6.8](https://archive.org/details/recoil-us-1999-win-1.0.6.8) (1999, Windows)
+- [Crimson Skies](https://archive.org/details/crimsonskies-pc-redump) (Windows): several editions
+
+None of them was opened for this page.
 
 ## Related formats
 

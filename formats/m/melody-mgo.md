@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Melody MGO picture
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Rendezvous](https://archive.org/details/rendezvous_200003) (Melody, March 2000, Windows): a game for adults, as a disc image
+
+It was not opened for this page.
 
 ## Related formats
 

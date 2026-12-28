@@ -57,7 +57,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [EUMETSAT Data Tailor 4.3.0](https://anaconda.org/Eumetsat/epct) (EUMETSAT): the maker's open-source program that cuts and converts its data products
+
+The page of the program doesn't name this form of the pictures, so it isn't known whether it reads it. archive.org was searched too, without a result. It was not opened for this page.
 
 ## Related formats
 

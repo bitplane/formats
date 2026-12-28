@@ -7,8 +7,8 @@ extensions: ["res", "image"]
 mime_types: []
 platforms: ["DOS", "Windows"]
 developers: ["Looking Glass Studios"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1994"
+date_basis: "sourced limit: the date of the files in the demo of System Shock"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Looking Glass resource bitmap
@@ -51,11 +51,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [System Shock, demo](https://archive.org/details/SSHOCK): `SSHOCK.zip` has `.RES` files in the folders `SSHOCK/SSDEMO/CDROM/DATA` and `SSHOCK/SSDEMO/HD/DATA`, among them `OBJART.RES` and `SPLASH.RES`
 
 ## Original software
 
-None recorded yet.
+- [System Shock, demo](https://archive.org/details/SSHOCK) (1994, DOS)
+- [System Shock, floppy disks](https://archive.org/details/000093-SystemShock) (1994, DOS): English, French and German
+- [System Shock](https://archive.org/details/msdos_System_Shock_1994) (1994, DOS)
+- [British Open Championship Golf](https://archive.org/details/british-open-championship-golf) (1997, Windows)
+- [British Open Championship Golf, two discs](https://archive.org/details/Nova_BOCG_USA)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -108,7 +114,7 @@ Pixels that are left out keep the value of the picture before. In animations thi
 
 ## Sources
 
-- Date: no source
+- Date: the file list of the [demo of System Shock](https://archive.org/details/SSHOCK) gives June to October 1994
 - [HackEd, `Header.go`](https://github.com/inkyblackness/hacked/blob/e61a1307a9284ad07112491b2778d4613d187d6e/ss1/content/bitmap/Header.go)
 - [HackEd, `Bitmap.go`](https://github.com/inkyblackness/hacked/blob/e61a1307a9284ad07112491b2778d4613d187d6e/ss1/content/bitmap/Bitmap.go)
 - [HackEd, `Decompress.go`](https://github.com/inkyblackness/hacked/blob/e61a1307a9284ad07112491b2778d4613d187d6e/ss1/serial/rle/Decompress.go)

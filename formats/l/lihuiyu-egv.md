@@ -7,8 +7,8 @@ extensions: ["egv"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Lihuiyu Studio Labs"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2013"
+date_basis: "sourced limit: the year in the version number 2013.02"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Lihuiyu EGV laser file
@@ -52,7 +52,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [LaserDRW, CorelLASER and mLaserArt 2024.11](http://www.3wcad.com/download.asp) (Lihuiyu Studio Labs, November 2024, Windows): the maker's download page
+- [LaserDRW 2013.02](https://web.archive.org/web/20201112031104/http://www.3wcad.com/download/LaserDRW%202013.02.rar) (Windows)
+- [CorelLASER 2013.02](https://web.archive.org/web/20201114020106/http://www.3wcad.com/download/CorelLASER%202013.02.rar) (Windows): the add-on for CorelDRAW
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -101,7 +105,7 @@ When a picture is scanned and the direction turns round (`B` and `T`, or `R` and
 
 ## Sources
 
-- Date: no source
+- Date: the [maker's download page](http://www.3wcad.com/download.asp) offers LaserDRW and CorelLASER 2013.02. It was not checked that these versions write EGV files
 - [MeerK40t, `parser.py`](https://github.com/meerk40t/meerk40t/blob/d511944e08788e88077727f682957759884ff5ca/meerk40t/lihuiyu/parser.py)
 - [MeerK40t, `loader.py`](https://github.com/meerk40t/meerk40t/blob/d511944e08788e88077727f682957759884ff5ca/meerk40t/lihuiyu/loader.py)
 - [`device.py`](https://github.com/meerk40t/meerk40t/blob/d511944e08788e88077727f682957759884ff5ca/meerk40t/lihuiyu/device.py)

@@ -61,7 +61,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found: archive.org was searched for the maker and its games. The web archive's list for lilim.com, the likely address of the maker, has no program.
 
 ## Related formats
 

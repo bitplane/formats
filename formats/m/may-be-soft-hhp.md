@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Blind Games](https://archive.org/details/blind-games) (May-Be Soft, September 1996, NEC PC-9801): images of the floppy disks
+
+This is the edition for the PC-9801, a game for adults; whether it has the same files as the one for Windows isn't known. The Windows edition was not found on archive.org. It was not opened for this page.
 
 ## Related formats
 

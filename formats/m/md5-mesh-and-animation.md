@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # MD5 mesh and animation
@@ -51,7 +51,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Doom 3, demo](https://archive.org/details/Doom3_201405) (id Software, 2004, Windows)
+- [Doom 3](https://archive.org/details/doom-3-pc-dvd-disks) (Windows): the files of the three discs
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -49,7 +49,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found: archive.org was searched. The maker's site had a [download page](https://web.archive.org/web/20000824105134/http://www.mensi.com:80/english/download.html) with a few sample files in other formats, but no program.
 
 ## Related formats
 

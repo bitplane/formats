@@ -7,8 +7,8 @@ extensions: ["f"]
 mime_types: []
 platforms: ["Classic Mac OS"]
 developers: ["Apple"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1984"
+date_basis: "sourced limit: the year of the first system of the Macintosh, for the older type FONT"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["macOSFont"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # Macintosh bitmap font (FONT and NFNT)
@@ -58,7 +58,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Macintosh System Software 1.0](https://archive.org/details/MacintoshSystemSoftware1.0AppleComputerInc.1984) (Apple, 1984)
+- [System 1.1 with Finder 1.1g](https://archive.org/details/mac-os-system-1.1-finder-1.1g-macintosh-system-disk-apr-1984-3.5-400k) (April 1984)
+- [System 6.0.8](https://archive.org/details/apple-macintosh-system-608-l-us-systemdisk-hd) (1992)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -104,7 +108,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [archive.org](https://archive.org/details/MacintoshSystemSoftware1.0AppleComputerInc.1984) gives 1984 for the first system of the Macintosh
 - [Inside Macintosh: Text: The Bitmapped Font Resource](https://developer.apple.com/library/archive/documentation/mac/Text/Text-250.html)
 - [The Font Type Element](https://developer.apple.com/library/archive/documentation/mac/Text/Text-251.html)
 - [monobit: `nfnt.py`](https://github.com/robhagemans/monobit/blob/806eb16420ab541cd10ea76045e25b43cce14eef/monobit/storage/fontformats/apple/nfnt.py)

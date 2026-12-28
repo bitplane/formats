@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No game is linked: archive.org was searched for the maker and its games. For Drill Shoujo Spiral Nami, one of the games with this engine, it has scans of the box only. The maker's site was not found.
 
 ## Related formats
 

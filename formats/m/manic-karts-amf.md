@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # AMF animation (Manic Karts)
@@ -46,11 +46,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Manic Karts, demo](https://archive.org/details/KART_ZIP): `KART.ZIP` has `INTRO.AMF` and `MANIC.AMF`
 
 ## Original software
 
-None recorded yet.
+- [Manic Karts, demo](https://archive.org/details/KART_ZIP) (1995, DOS)
+- [Manic Karts](https://archive.org/details/manic-karts-pc-virgin-interactive) (Virgin Interactive, November 1995, DOS)
+- [Manic Karts, Sold Out edition](https://archive.org/details/so-mkarts) (1999)
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # LucasArts LFD
@@ -63,11 +63,20 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Dark Forces, demo](https://archive.org/details/dfdemo_g): `dfdemo_g.zip` has `DFBRIEF.LFD`, `MENU.LFD` and `STANDARD.LFD`
+- [Dark Forces, demo with three levels](https://archive.org/details/LucasArts_Dark_Forces_3-levels_Playable_Demo_MSDOS_1996_Eng): `.LFD` files in the folder `DARK/LFD` of the disc image
 
 ## Original software
 
-None recorded yet.
+- [Star Wars: Dark Forces, demo](https://archive.org/details/dfdemo_g) (LucasArts, 1995, DOS): the German edition
+- [Dark Forces, demo with three levels](https://archive.org/details/LucasArts_Dark_Forces_3-levels_Playable_Demo_MSDOS_1996_Eng) (DOS)
+- [Star Wars: Dark Forces](https://archive.org/details/LucasArts_Star_Wars_Dark_Forces_MSDOS_1995_Eng) (1995, DOS)
+- [Star Wars: X-Wing, Collector's CD-ROM](https://archive.org/details/StarWarsXWingCollectorsCDROMUSA) (1994, DOS)
+- [X-Wing: Imperial Pursuit](https://archive.org/details/001830-XWingImperialPursuit) (1993, DOS)
+- [Star Wars: TIE Fighter](https://archive.org/details/star-wars-tie-fighter-1994) (1994, DOS): floppy disks
+- [Star Wars: TIE Fighter, Collector's CD-ROM](https://archive.org/details/Star_Wars_Tie_Fighter_Collectors_CD-ROM_2062130_Macintosh_LucasArts) (Macintosh)
+
+None of them was opened for this page.
 
 ## Related formats
 

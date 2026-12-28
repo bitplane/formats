@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["osXDataForkFont", "macOSFont"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Macintosh font suitcase
@@ -55,7 +55,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Macintosh System Software 1.0](https://archive.org/details/MacintoshSystemSoftware1.0AppleComputerInc.1984) (Apple, 1984)
+- [System 1.1 with Finder 1.1g](https://archive.org/details/mac-os-system-1.1-finder-1.1g-macintosh-system-disk-apr-1984-3.5-400k) (April 1984)
+- [System 6.0.8](https://archive.org/details/apple-macintosh-system-608-l-us-systemdisk-hd) (1992)
+
+None of them was opened for this page.
 
 ## Related formats
 

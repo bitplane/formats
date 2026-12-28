@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Lone Survivor, demo](https://www.kongregate.com/games/superflat/lone-survivor-demo): the maker's demo, played in the browser. The [maker's page of March 2012](https://web.archive.org/web/20120329213613/http://www.lonesurvivor.co.uk:80/demo.html) links it
+- [Lone Survivor 0.2](https://web.archive.org/web/20190307170609/http://www.superflatgames.com/LoneSurvivor_v0-2.swf): an early version by the maker, as a Flash file
+
+Whether these have IMG0 files isn't known. The full game was not found: archive.org was searched, and the maker's site offers it for sale only. Neither was opened for this page.
 
 ## Related formats
 

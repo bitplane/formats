@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # AV film (The Lord of the Rings)
@@ -50,7 +50,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [J.R.R. Tolkien's The Lord of the Rings, Vol. I](https://archive.org/details/lord-of-the-rings-volume-1-mr-abandonware) (Interplay, DOS): the floppy and the CD-ROM version, each with its original files
+- [Vol. I, floppy disks](https://archive.org/details/000733-TheLordOfTheRingsVol1) (1990)
+- [Vol. II: The Two Towers](https://archive.org/details/TTOWERS) (1992, DOS)
+- [Vol. II, floppy disks](https://archive.org/details/001215-TheLordOfTheRingsVol2TheTwoTowers) (1992)
+
+It isn't known which edition has the films; the CD-ROM version of the first game is the likely one. None of them was opened for this page.
 
 ## Related formats
 

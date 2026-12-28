@@ -77,6 +77,7 @@
 | ~1982 | [ZX Spectrum bitmap fonts (CH4 / CH6 / CH8)](formats/z/zx-spectrum-bitmap-fonts.md) | ch4 ch6 ch8 chx | game graphics, sprite or bitmap font | open tool |
 | >=1983 | [Agat FIL picture](formats/a/agat-fil-picture.md) | fil | raster, text or character art | open tool |
 | 1983 | [Apple II double hi-res screen dump](formats/a/apple-ii-double-hi-res-screen-dump.md) | dhgr dhr | raster | open tool |
+| <=1983 | [Apple Lisa font library](formats/l/lisa-font-library.md) | bin | game graphics, sprite or bitmap font | open tool |
 | <=1983 | [Atari 8-bit screen picture (MIC, PIC, PI8)](formats/a/atari-8-bit-pic-mic-pi8.md) | mic pic pi8 | raster | open tool |
 | ~1983 | [AutoCAD Slide](formats/a/autocad-slide.md) | sld | vector | library |
 | <=1983 | [BBN BitGraph graphics](formats/b/bbn-bitgraph-graphics.md) | bg | raster | original software |
@@ -139,6 +140,7 @@
 | <=1984 | [Lumena PIX/BPX](formats/l/lumena-pix-bpx.md) | pix bpx | raster | original software |
 | 1984 | [MacDraft drawing](formats/m/macdraft-drawing.md) | mdd | vector | open tool |
 | 1984 | [MacDraw](formats/m/macdraw.md) | pict drw | vector | open tool |
+| <=1984 | [Macintosh bitmap font (FONT and NFNT)](formats/m/mac-nfnt-font.md) | f | game graphics, sprite or bitmap font | open tool |
 | 1984 | [MacPaint](formats/m/macpaint.md) | mac pntg pic | raster | library |
 | 1984 | [Magic Painter](formats/m/magic-painter.md) | mgp | raster | open tool |
 | 1984 | [METAFONT generic font (GF)](formats/m/metafont-gf.md) | gf | game graphics, sprite or bitmap font | open tool |
@@ -1542,6 +1544,7 @@
 | <=1994 | [LINEdesign 2 page (QL)](formats/l/linedesign-2.md) |  | vector | original software |
 | <=1994 | [Little Big Adventure film (FLA)](formats/l/little-big-adventure-fla.md) | fla | animation | open tool |
 | <=1994 | [Little Big Adventure graphics](formats/l/little-big-adventure-graphics.md) | hqr | raster, vector, game graphics, sprite or bitmap font | open tool |
+| <=1994 | [Looking Glass resource bitmap](formats/l/looking-glass-res-bitmap.md) | res image | raster, game graphics, sprite or bitmap font, animation | open tool |
 | 1994 | [Lords of the Realm animation (VAS)](formats/l/lords-of-the-realm-vas.md) | vas | animation | open tool |
 | 1994 | [Ludek Maker](formats/l/ludek-maker.md) | ldm | vector | open tool |
 | 1994 | [Marathon shapes collections](formats/m/marathon-shapes.md) | shpA shps | game graphics, sprite or bitmap font, texture, animation | open tool |
@@ -1749,6 +1752,7 @@
 | <=1995 | [Lightscape LSA](formats/l/lightscape-lsa.md) | lsa | 3D model or scene | original software |
 | <=1995 | [LivePix and Live Picture project (LPI, FITS)](formats/l/livepix-lpi.md) | lpi fit | document, catalogue or container, raster | original software |
 | 1995 | [Logitech Fotoman PXN](formats/l/logitech-fotoman-pxn.md) | pxn | camera raw | open tool |
+| <=1995 | [LucasArts NUT font](formats/l/lucasarts-nut-font.md) | nut | game graphics, sprite or bitmap font | open tool |
 | <=1995 | [M4 engine graphics (M4SS)](formats/m/m4-engine-graphics.md) | tt fnt cod ss ssb ssc hag | raster, game graphics, sprite or bitmap font | open tool |
 | <=1995 | [M95 video (Interplay)](formats/i/interplay-m95.md) | m95 | animation | open tool |
 | <=1995 | [Magic Composer pictures and animation (RSC)](formats/c/composer-engine-graphics.md) | rsc | game graphics, sprite or bitmap font, animation, document, catalogue or container | open tool |
@@ -2382,6 +2386,7 @@
 | <=1998 | [LithTech model (ABC)](formats/l/lithtech-abc.md) | abc | 3D model or scene | open tool |
 | <=1998 | [LithTech world (DAT)](formats/l/lithtech-dat.md) | dat | 3D model or scene | open tool |
 | 1998 | [LogLuv TIFF](formats/l/logluv-tiff.md) | tif | raster | library |
+| <=1998 | [Lotus ScreenCam](formats/l/lotus-screencam.md) | scm | video, animation | open tool |
 | ~1998 | [LView Pro LVP](formats/l/lview-pro-lvp.md) | lvp | raster | unproven decoder only |
 | <=1998 | [Magic & Mayhem sprites](formats/m/magic-and-mayhem-sprites.md) | spr | game graphics, sprite or bitmap font, animation | open tool |
 | <=1998 | [Mapl MI2 picture](formats/m/mapl-mi2.md) | mi2 fcg | raster | open tool |
@@ -3392,6 +3397,7 @@
 | ~2004 | [Mamiya MEF](formats/m/mamiya-mef.md) | mef | camera raw | library |
 | <=2004 | [MapInfo geoset (GST)](formats/m/mapinfo-geoset.md) | gst | scientific or geospatial | original software |
 | <=2004 | [MD5 mesh and animation](formats/m/md5-mesh-and-animation.md) | md5mesh md5anim md5camera | 3D model or scene, animation | open tool |
+| <=2004 | [Mebius MCG picture](formats/m/mebius-mcg.md) | mcg msk | raster | open tool |
 | <=2004 | [Michigan: Report from Hell TME textures](formats/m/michigan-report-from-hell-tme.md) | tme gmd gmf | texture | open tool |
 | <=2004 | [MSH model (RF Online)](formats/r/rf-online-msh.md) | msh | 3D model or scene | open tool |
 | <=2004 | [MyPhotoZip photo](formats/m/myphotozip.md) |  | raster | original software |
@@ -4238,6 +4244,7 @@
 | <=2012 | [EMotion FX actor (XAC)](formats/e/emotion-fx-actor-xac.md) | xac | 3D model or scene | open tool |
 | <=2012 | [Favorite HZC picture](formats/f/favorite-hzc.md) | hzc nvsg | raster | open tool |
 | <=2012 | [ForgeLight model (DME)](formats/f/forgelight-dme.md) | dme dma dsk | 3D model or scene | open tool |
+| <=2012 | [Gameloft model (RK)](formats/l/littlest-pet-shop-rk.md) | rk anim | 3D model or scene | open tool |
 | <=2012 | [GEMF map archive](formats/g/gemf.md) | gemf | scientific or geospatial, document, catalogue or container | library |
 | <=2012 | [Guild Wars 2 model (MODL)](formats/g/guild-wars-2-model.md) | modl | 3D model or scene | open tool |
 | ~2012 | [Hamamatsu DCIMG](formats/h/hamamatsu-dcimg.md) | dcimg | scientific or geospatial | open tool |
@@ -4315,6 +4322,7 @@
 | <=2013 | [jIMG texture (Ganbarion)](formats/g/ganbarion-jtex.md) | jtex | texture | open tool |
 | 2013 | [KEA image](formats/k/kea-image.md) | kea | scientific or geospatial | open tool |
 | <=2013 | [Kolor Raw](formats/k/kolor-raw.md) | kro | raster | open tool |
+| <=2013 | [Lihuiyu EGV laser file](formats/l/lihuiyu-egv.md) | egv | vector | open tool |
 | <=2013 | [LRIT and HRIT weather satellite files](formats/l/lrit-hrit.md) | lrit hrit | scientific or geospatial | open tool |
 | >=2013 | [Marq's PETSCII editor picture](formats/m/marq-petscii-editor.md) | c | text or character art, animation | open tool |
 | <=2013 | [MegaDraw drawing (XGL, XGZ)](formats/m/megadraw-drawing.md) | xgz | vector | library |
@@ -4446,6 +4454,7 @@
 | <=2014 | [Zu Online model (MEX)](formats/z/zu-online-mex.md) | mex | 3D model or scene | closed program only |
 | 2014 | [ZX-Paintbrush map (ZXM)](formats/z/zx-paintbrush-map.md) | zxm | game graphics, sprite or bitmap font | original software |
 | 2015 | [3D Manufacturing Format (3MF)](formats/0-9/3d-manufacturing-format-3mf.md) | 3mf | 3D model or scene | open tool |
+| <=2015 | [AIF texture (Little Battlers Experience)](formats/l/level-5-aif.md) | aif | texture | open tool |
 | 2015 | [Apple II hi-res picture packed with LZ4FH](formats/l/lz4fh-hi-res.md) |  | raster | open tool |
 | <=2015 | [ARAS 360 model (A3X)](formats/a/aras-360-a3x.md) | a3x | 3D model or scene | unproven decoder only |
 | <=2015 | [Avalanche DDSC texture](formats/a/avalanche-ddsc.md) | ddsc hmddsc atx1 atx2 atx3 | texture | open tool |
@@ -4672,6 +4681,7 @@
 | >=2020 | [Inker drawing (INK)](formats/i/inker-ink.md) | ink | vector | original software |
 | 2020 | [JPEG Pleno](formats/j/jpeg-pleno.md) |  | raster | open tool |
 | <=2020 | [LightBurn project](formats/l/lightburn-project.md) | lbrn lbrn2 lbart | vector, raster | open tool |
+| <=2020 | [Makerbase MDLP and GR1 sliced model](formats/m/makerbase-mdlp-gr1.md) | mdlp gr1 | raster | open tool |
 | 2020 | [MPEG-5 EVC video](formats/e/evc-video.md) | evc | video | open tool |
 | <=2020 | [NCH Software project (LSDF)](formats/n/nch-software-project.md) | ppp drp ccd ddp 3dp wpp cdo voxal mpdp deproj ecf | document, catalogue or container, raster, vector | original software |
 | 2020 | [nuru image](formats/n/nuru-image.md) | nui nup | text or character art | open tool |
@@ -4888,7 +4898,6 @@
 |  | [Agon Game (SIM)](formats/a/agon-game-sim.md) | sim | animation | closed program only |
 |  | [AGSI TIL tiled picture](formats/a/agsi-til.md) | til | raster | open tool |
 |  | [AI Igo DS graphics (ANCL, ANCG, ANSC, ATEX, BIN)](formats/a/ai-igo-ds-graphics.md) | ancl ancg ansc atex bin r00 | game graphics, sprite or bitmap font, texture | open tool |
-|  | [AIF texture (Little Battlers Experience)](formats/l/level-5-aif.md) | aif | texture | open tool |
 |  | [Aika Online texture (JIT)](formats/a/aika-online-jit.md) | jit | texture | open tool |
 |  | [AIMP skin project (ACSJ)](formats/a/aimp-skin-project.md) | acs5proj | raster, document, catalogue or container | original software |
 |  | [Airline Tycoon GLI picture](formats/a/airline-tycoon-gli.md) |  | raster, game graphics, sprite or bitmap font | open tool |
@@ -4948,7 +4957,6 @@
 |  | [AppFace skin (URF)](formats/a/appface-skin.md) | urf | document, catalogue or container, raster | original software |
 |  | [Apple II character set (HRCG)](formats/a/apple-ii-hrcg-font.md) | set | game graphics, sprite or bitmap font | open tool |
 |  | [Apple ImageWriter printer graphics](formats/a/apple-imagewriter.md) |  | raster | open tool |
-|  | [Apple Lisa font library](formats/l/lisa-font-library.md) | bin | game graphics, sprite or bitmap font | open tool |
 |  | [Apple Pie GT picture](formats/a/apple-pie-gt.md) | gt | raster | open tool |
 |  | [Apple ProRes RAW](formats/p/prores-raw.md) | mov | video, camera raw | open tool |
 |  | [APS-Ethos ISI and STC embroidery](formats/a/aps-ethos-isi-embroidery.md) | isi stc | vector | original software |
@@ -5475,7 +5483,6 @@
 |  | [Game Boy Camera save memory](formats/g/game-boy-camera-save.md) | sav srm | raster | open tool |
 |  | [Game System pictures](formats/g/game-system-pictures.md) | alp bgd cgd crgb chr texb | raster, game graphics, sprite or bitmap font | open tool |
 |  | [Gamebryo keyframe manager (KFM)](formats/g/gamebryo-kfm.md) | kfm | animation | open tool |
-|  | [Gameloft model (RK)](formats/l/littlest-pet-shop-rk.md) | rk anim | 3D model or scene | open tool |
 |  | [Gamma Mesh Format (MESH, MESHB)](formats/g/gamma-mesh-format.md) | mesh meshb sol solb | 3D model or scene, scientific or geospatial | open tool |
 |  | [GAP animation (Atlus)](formats/a/atlus-gap.md) | gap | animation | open tool |
 |  | [Gaussian cube file](formats/g/gaussian-cube.md) | cube cub | scientific or geospatial | open tool |
@@ -5761,7 +5768,6 @@
 |  | [Lightning Strike Video](formats/l/lightning-strike-video.md) |  | video | nothing found |
 |  | [Lightscape animation (LA)](formats/l/lightscape-animation.md) | la | animation, 3D model or scene | original software |
 |  | [LightView (SSL)](formats/l/lightview-ssl.md) | ssl | raster | closed program only |
-|  | [Lihuiyu EGV laser file](formats/l/lihuiyu-egv.md) | egv | vector | open tool |
 |  | [LiLiM IMG hidden picture](formats/l/lilim-img.md) | img | raster | open tool |
 |  | [LimeWire theme pack](formats/l/limewire-theme.md) | lwtp | raster, document, catalogue or container | open tool |
 |  | [LIMG picture (Level-5, Nintendo DS)](formats/l/level-5-limg.md) | cimg | texture | open tool |
@@ -5779,16 +5785,12 @@
 |  | [LMS video (Ecco the Dolphin)](formats/e/ecco-lms.md) | lms | animation | open tool |
 |  | [Loksim3D object (L3DOBJ)](formats/l/loksim3d-object.md) | l3dobj l3dgrp | 3D model or scene | open tool |
 |  | [Longer Orange sliced model (LGS)](formats/l/longer-orange-lgs.md) | lgs lgs30 lgs120 lgs4k | raster | library |
-|  | [Looking Glass resource bitmap](formats/l/looking-glass-res-bitmap.md) | res image | raster, game graphics, sprite or bitmap font, animation | open tool |
 |  | [Loopy model (LOOPY)](formats/l/loopy.md) | loopy | vector | open tool |
-|  | [Lotus ScreenCam](formats/l/lotus-screencam.md) | scm | video, animation | open tool |
 |  | [LSD film (Whale's Voyage II)](formats/w/whales-voyage-2-lsd.md) | lsd | animation | open tool |
-|  | [LucasArts NUT font](formats/l/lucasarts-nut-font.md) | nut | game graphics, sprite or bitmap font | open tool |
 |  | [Lucifen ELG picture](formats/l/lucifen-elg.md) | elg | raster | open tool |
 |  | [LVF recording](formats/l/lvf-video.md) | lvf | video | open tool |
 |  | [LZS packed bitmap](formats/l/lzs-lzss-bitmap.md) | lzs moo | raster | open tool |
 |  | [Mac OS X panic screen image (kraw)](formats/m/mac-os-x-panic-image.md) | kraw | raster | open tool |
-|  | [Macintosh bitmap font (FONT and NFNT)](formats/m/mac-nfnt-font.md) | f | game graphics, sprite or bitmap font | open tool |
 |  | [Macintosh font suitcase](formats/m/mac-font-suitcase.md) | dfont suit sui rsrc | document, catalogue or container | open tool |
 |  | [Macintosh Japanese bitmap font (fbit and HFNT)](formats/m/mac-fbit-font.md) |  | game graphics, sprite or bitmap font | open tool |
 |  | [Macintosh Type 1 font (LWFN)](formats/m/mac-type-1-font.md) |  | vector | library |
@@ -5805,7 +5807,6 @@
 |  | [Majiro RCT and RC8 pictures](formats/m/majiro-image.md) | rct rc8 | raster | open tool |
 |  | [Make The Cut! project (MTC)](formats/m/make-the-cut-project.md) | mtc | vector | original software |
 |  | [Maker Interchange Format (MIF)](formats/f/framemaker-mif.md) | mif | document, catalogue or container, vector | original software |
-|  | [Makerbase MDLP and GR1 sliced model](formats/m/makerbase-mdlp-gr1.md) | mdlp gr1 | raster | open tool |
 |  | [MakerBot instruction file](formats/m/makerbot-instruction-file.md) | makerbot | 3D model or scene | open tool |
 |  | [Makkoya font](formats/m/makkoya-font.md) | fnt | font, game graphics, sprite or bitmap font | nothing found |
 |  | [Malie DZI picture list](formats/m/malie-dzi.md) | dzi | raster, document, catalogue or container | open tool |
@@ -5820,7 +5821,6 @@
 |  | [Material eXchange Format (MXF)](formats/m/material-exchange-format.md) | mxf | video | open tool |
 |  | [Mateusz Bitmap Data](formats/m/mateusz-bitmap-data.md) | dat | game graphics, sprite or bitmap font | original software |
 |  | [MDD point cache](formats/p/point-oven-mdd.md) | mdd | animation, 3D model or scene | open tool |
-|  | [Mebius MCG picture](formats/m/mebius-mcg.md) | mcg msk | raster | open tool |
 |  | [MediaTek logo.bin](formats/m/mediatek-logo-bin.md) | bin | document, catalogue or container, raster | open tool |
 |  | [Megahedron SMPL program](formats/m/megahedron-smpl.md) | smpl | 3D model or scene | closed program only |
 |  | [Melco OFM project](formats/m/melco-ofm-embroidery.md) | ofm | vector | open tool |

@@ -7,8 +7,8 @@ extensions: ["bin"]
 mime_types: []
 platforms: ["Apple Lisa"]
 developers: ["Apple"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1983"
+date_basis: "sourced limit: the date of the first Lisa Office System"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Apple Lisa font library
@@ -51,7 +51,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Lisa Office System 1.0](https://archive.org/details/los-1.0-en) (Apple, January 1983, Lisa)
+- [Lisa Office System 3.1](https://archive.org/details/apple-lisa-profile-hd-disk-images-for-lisaem-and-idle-lisa-office-system-3.1-lis): hard disk images for emulators
+- [Apple Lisa disks in French](https://archive.org/details/apple-lisa-french-disks) (release 3)
+- [Apple Lisa Software](https://archive.org/details/apple-lisa-software): a large collection of disk images and firmware
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -90,7 +95,7 @@ These places are counted in words from the end of the header. In bytes from the 
 
 ## Sources
 
-- Date: no source
+- Date: [archive.org](https://archive.org/details/los-1.0-en) gives 19 January 1983 for the Lisa Office System 1.0. It was not checked that this version has the font library
 - [Rebecca Bettencourt: Apple Lisa Font Format](https://www.kreativekorp.com/swdownload/lisa/AppleLisaFontFormat.pdf)
 - [monobit: `lisa.py`](https://github.com/robhagemans/monobit/blob/806eb16420ab541cd10ea76045e25b43cce14eef/monobit/storage/fontformats/apple/lisa.py)
 - [`nfnt.py`](https://github.com/robhagemans/monobit/blob/806eb16420ab541cd10ea76045e25b43cce14eef/monobit/storage/fontformats/apple/nfnt.py)
