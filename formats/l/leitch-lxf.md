@@ -56,7 +56,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [LEGO Digital Designer model](../l/lego-digital-designer.md) shares the ending `.lxf`
 
 ## Technical specification
 

@@ -60,6 +60,7 @@ None recorded yet.
 
 - [Nanosurf NHF](../n/nanosurf-nhf.md): the later format
 - [Nanosurf PLT](../n/nanosurf-plt.md): a text export
+- [EzCad laser marking job](../e/ezcad-ezd.md) shares the ending `.ezd`
 
 ## Technical specification
 

@@ -62,6 +62,7 @@ None recorded yet.
 
 - [Mecabricks model (ZMBX)](../m/mecabricks-zmbx.md): another format for building bricks
 - [BrickLink Studio model](../b/bricklink-studio-io.md): a ZIP archive with an LDraw model in it
+- [LEGO Digital Designer model](../l/lego-digital-designer.md): models of the maker's own program
 
 ## Technical specification
 

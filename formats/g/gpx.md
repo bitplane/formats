@@ -62,6 +62,7 @@ None recorded yet.
 
 - [GeoJSON](../g/geojson.md): a general format for points and lines
 - [Garmin MapSource GDB and MPS](../g/garmin-mapsource.md), the older binary files of Garmin's own program.
+- [GPS TrackMaker file](../g/gps-trackmaker-gtm.md) and [TomTom places](../t/tomtom-ov2.md)
 
 ## Technical specification
 

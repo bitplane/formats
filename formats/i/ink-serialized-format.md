@@ -1,0 +1,75 @@
+---
+id: ink-serialized-format
+name: "Ink Serialized Format (ISF)"
+also_known_as: ["Microsoft ink"]
+kinds: ["vector"]
+extensions: ["isf"]
+mime_types: []
+platforms: ["Windows"]
+developers: ["Microsoft"]
+first_released: ""
+date_basis: "no source"
+registry_ids:
+  just_solve: ""
+  pronom: []
+  wikidata: []
+  loc: []
+  dexvert: []
+opened_by: "documentation only"
+status: researched
+needs: ["date", "samples", "software that opens it"]
+---
+
+# Ink Serialized Format (ISF)
+
+Pen strokes from Microsoft's software for tablet computers, packed small. It is found as a file and inside other documents.
+
+## How to recognise it
+
+- There is no fixed mark. The first number is the version, 0 for version 1.0, and the second is the size of the rest.
+
+## Versions and variants
+
+- Version 1.0 is the only one in the specification.
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| No program was checked | see the documentation |
+
+## Documentation
+
+- [Ink Serialized Format Specification](https://www.loc.gov/preservation/digital/formats/digformatspecs/InkSerializedFormat%28ISF%29Specification.pdf) (PDF, 50 pages): Microsoft's own text, kept by the Library of Congress
+- [Wikipedia, Ink Serialized Format](https://en.wikipedia.org/wiki/Ink_Serialized_Format)
+
+## Samples
+
+None recorded yet.
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+- [Ink Markup Language (InkML)](../i/inkml.md) is the open standard for the same thing
+- [Windows Journal (JNT, JTP)](../w/windows-journal.md), [WALTOP Digital Ink Pad page](../w/waltop-digital-ink-top.md) and [Newton ink and polygon shape](../n/newton-ink-and-polygon.md) also hold pen strokes
+
+## Technical specification
+
+- Order: version, size, properties of the whole drawing, then the strokes.
+- Whole numbers are cut into groups of 7 bits. The high bit of a byte means that more follow.
+- Known properties have a tag. Other ones have a GUID, listed in a table.
+- Tables hold the kinds of stroke, the units of the pen and the transforms, so that strokes can share them.
+- The points are compressed. The specification gives the methods and a full grammar.
+
+## Open questions and notes
+
+None recorded yet.
+
+## Sources
+
+- Date: no source
+- [Ink Serialized Format Specification](https://www.loc.gov/preservation/digital/formats/digformatspecs/InkSerializedFormat%28ISF%29Specification.pdf)
+- [Wikipedia, Ink Serialized Format](https://en.wikipedia.org/wiki/Ink_Serialized_Format)

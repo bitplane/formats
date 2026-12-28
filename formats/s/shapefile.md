@@ -3,7 +3,7 @@ id: shapefile
 name: "Shapefile"
 also_known_as: []
 kinds: ["vector"]
-extensions: ["shp"]
+extensions: ["shp", "shx", "sbn", "sbx"]
 mime_types: ["application/vnd.shp"]
 platforms: []
 developers: ["Esri"]
@@ -39,6 +39,19 @@ The `.shp` file starts with `00 00 27 0A` (the number 9994). A shapefile is a se
 
 Most also come with a height (Z) or a measure (M).
 
+Files that can stand next to the `.shp`:
+
+| Ending | Holds |
+|---|---|
+| `.shx` | where each shape starts |
+| `.dbf` | the table |
+| `.sbn`, `.sbx` | index of places, to find shapes faster |
+| `.fbn`, `.fbx` | the same, for shapefiles that are read-only |
+| `.ain`, `.aih` | index of the table in ArcView GIS 3 |
+| `.atx` | index of the table in ArcGIS |
+
+A map can be drawn without the index files. GDAL can use `.sbn` and `.sbx` but does not write them.
+
 ## What opens it
 
 | Program | What it does |
@@ -54,6 +67,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Library of Congress: ESRI Shapefile](https://www.loc.gov/preservation/digital/formats/fdd/fdd000280.shtml)
 - [GDAL: ESRI Shapefile](https://gdal.org/en/stable/drivers/vector/shapefile.html)
 - [Wikipedia: Shapefile](https://en.wikipedia.org/wiki/Shapefile)
+- [Esri: shapefile file extensions](https://desktop.arcgis.com/en/arcmap/10.3/manage-data/shapefiles/shapefile-file-extensions.htm)
 
 ## Samples
 
@@ -65,7 +79,8 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [ArcView GIS 3 project](../a/arcview-3-project.md): the program that used shapefiles first
+- [Esri file geodatabase](../e/esri-file-geodatabase.md): the newer store for map data
 
 ## Technical specification
 
@@ -82,3 +97,4 @@ The `.shp` file has a 100-byte header and then one record for each shape. A reco
 - [gdal: `doc/source/drivers/vector/shapefile.rst`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/vector/shapefile.rst)
 - <https://www.loc.gov/preservation/digital/formats/fdd/fdd000280.shtml>
 - <https://en.wikipedia.org/wiki/Shapefile>
+- <https://desktop.arcgis.com/en/arcmap/10.3/manage-data/shapefiles/shapefile-file-extensions.htm>

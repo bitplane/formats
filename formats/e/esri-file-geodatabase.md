@@ -65,6 +65,8 @@ None recorded yet.
 
 - [Shapefile](../s/shapefile.md), the older format of the maker
 - [Esri Compact Cache](../e/esri-compact-cache.md)
+- [ArcGIS map document](../a/arcgis-map-document.md): the map that shows such data
+- [Shapefile](../s/shapefile.md): the older store for map data
 
 ## Technical specification
 

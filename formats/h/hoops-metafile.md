@@ -63,6 +63,7 @@ Programs built on the HOOPS library.
 ## Related formats
 
 - [Wavefront OBJ](../w/wavefront-obj.md), another text format with a list of points and a list of faces
+- [HOOPS Stream File (HSF)](../h/hoops-stream-file.md): the later format of the same library
 
 ## Technical specification
 

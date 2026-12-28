@@ -56,6 +56,7 @@ QuarkXPress.
 ## Related formats
 
 - [ASCII and Binary Color Format](../a/ascii-binary-color-format.md) and [Adobe Color Book](../a/adobe-color-book.md), colour books of other programs
+- [QuarkXPress document](../q/quarkxpress.md)
 
 ## Technical specification
 

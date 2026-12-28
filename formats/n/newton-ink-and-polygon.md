@@ -69,6 +69,7 @@ None of them was opened for this page.
 ## Related formats
 
 - [Newton bitmap](../n/newton-bitmap.md), the picture with pixels on the same machines
+- [Ink Serialized Format (ISF)](../i/ink-serialized-format.md): pen strokes of Microsoft
 
 ## Technical specification
 

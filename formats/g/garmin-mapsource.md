@@ -67,6 +67,7 @@ None recorded yet.
 
 - [GPS Exchange Format](../g/gpx.md): open format for the same things
 - [Garmin JNX tile map](../g/garmin-jnx-tile-map.md) and [Garmin Quickdraw Contours](../g/garmin-quickdraw-contours.md): other Garmin files
+- [GPS TrackMaker file](../g/gps-trackmaker-gtm.md)
 
 ## Technical specification
 

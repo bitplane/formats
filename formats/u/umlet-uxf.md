@@ -61,6 +61,7 @@ UMLet, as a program of its own and as an add-on for Eclipse and Visual Studio Co
 ## Related formats
 
 - [pgAdmin ERD project](../p/pgadmin-erd.md), another diagram format of this kind
+- [StarUML model](../s/staruml.md) and [Astah and JUDE model](../a/astah.md) are files of other programs for UML
 
 ## Technical specification
 

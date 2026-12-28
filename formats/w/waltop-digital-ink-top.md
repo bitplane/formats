@@ -59,6 +59,7 @@ None recorded yet.
 
 - [MyScript Notes page](../m/myscript-notes.md), the form of the program sold with the pad.
 - [ACECAD DigiMemo page](../a/acecad-digimemo-dhw.md), the same idea from another maker.
+- [Ink Markup Language (InkML)](../i/inkml.md) and [Ink Serialized Format (ISF)](../i/ink-serialized-format.md) also hold pen strokes
 
 ## Technical specification
 

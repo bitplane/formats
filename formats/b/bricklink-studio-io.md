@@ -63,6 +63,7 @@ None recorded yet.
 
 - [LDraw model and part](../l/ldraw.md): the format of the model inside
 - [Mecabricks model (ZMBX)](../m/mecabricks-zmbx.md): file of another program for brick models, also a ZIP archive
+- [LEGO Digital Designer model](../l/lego-digital-designer.md): the program that LEGO retired in favour of Studio
 
 ## Technical specification
 

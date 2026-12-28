@@ -65,6 +65,7 @@ Osmosis has the reference code.
 ## Related formats
 
 - [Mapbox Vector Tile](../m/mapbox-vector-tile.md), map tiles for drawing, which can also end in `.pbf`
+- [OsmAnd map](../o/osmand-obf.md) and [MAPS.ME map](../m/maps-me-mwm.md): maps for telephones, made from this data
 
 ## Technical specification
 
