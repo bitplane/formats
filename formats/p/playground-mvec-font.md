@@ -7,8 +7,8 @@ extensions: ["mvec"]
 mime_types: []
 platforms: ["Windows", "macOS"]
 developers: ["PlayFirst"]
-first_released: ">=2005"
-date_basis: "sourced limit: the year in which work on the program began"
+first_released: "<=2006"
+date_basis: "sourced limit: the fonts of the game Diner Dash 2, 17 April 2006; work on the program began in 2005"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "software that opens it"]
+needs: ["software that opens it"]
 ---
 
 # Playground SDK font (MVEC)
@@ -46,11 +46,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- In the source of the game Balloon Storm: [`DomCasualStd.mvec`](https://github.com/janvanderkamp/balloon_storm/blob/314098e1763899f10bb87cc902cd5292a98230da/assets/fonts/DomCasualStd.mvec) (27,809 bytes), [`DomCasualStd-Bold.mvec`](https://github.com/janvanderkamp/balloon_storm/blob/314098e1763899f10bb87cc902cd5292a98230da/assets/fonts/DomCasualStd-Bold.mvec) (29,030 bytes), [`arial.mvec`](https://github.com/janvanderkamp/balloon_storm/blob/314098e1763899f10bb87cc902cd5292a98230da/assets/fonts/arial.mvec) (76,844 bytes). The last begins with `MVC4`, as the guide says
+- In games by PlayFirst, perhaps a changed copy, [Diner Dash Collection](https://archive.org/details/diner.-dash.-collection): [`corona.mvec`](https://archive.org/download/diner.-dash.-collection/Diner.Dash.Collection.zip/Diner.Dash.Collection/Diner%20Dash%20Collection/Diner%20Dash%20-%20Flo%20On%20The%20Go/assets/fonts/corona.mvec) (32,556 bytes), [`mercurius.mvec`](https://archive.org/download/diner.-dash.-collection/Diner.Dash.Collection.zip/Diner.Dash.Collection/Diner%20Dash%20Collection/Diner%20Dash%202/assets/fonts/mercurius.mvec) (65,569 bytes)
 
 ## Original software
 
-None recorded yet.
+- [PlayFirst Playground SDK](https://archive.org/details/PlayFirstPlaygroundSDK) 4.0.22.1 and the beta version 4.9.9.35, for the Mac. By the description of the item they have no development tools; two sample projects are with them
 
 ## Related formats
 
@@ -98,4 +99,5 @@ None recorded yet.
 
 ## Sources
 
+- Date: the `.mvec` files of Diner Dash 2 in [Diner Dash Collection](https://archive.org/details/diner.-dash.-collection), 17 April 2006
 - [Playground SDK Reference Guide](https://archive.org/details/playground-sdk-2pdf), version 5.0.7.1

@@ -2315,6 +2315,7 @@
 | <=1997 | [PILfont](formats/p/pilfont.md) | pil | game graphics, sprite or bitmap font | library |
 | 1997 | [Pixie (vector graphics)](formats/p/pixie.md) | pxi pxs | vector | nothing found |
 | <=1997 | [POF (Sega Saturn model)](formats/s/sega-saturn-pof.md) | pof | 3D model or scene | original software |
+| <=1997 | [POVLAB scene and lathe files (SCN, LTH)](formats/p/povlab-scene-lathe.md) | scn lth | 3D model or scene | closed program only |
 | <=1997 | [Pro Motion animation (MWF)](formats/p/pro-motion-animation.md) | mwf | animation | original software |
 | ~1997 | [PSF (PhotoStudio)](formats/p/psf-photostudio.md) | psf | raster | closed program only |
 | <=1997 | [Psygnosis YOP film](formats/p/psygnosis-yop.md) | yop | video | open tool |
@@ -3731,7 +3732,6 @@
 | 2005 | [PhotoFiltre image (PFI)](formats/p/photofiltre-image.md) | pfi | raster | closed program only |
 | <=2005 | [PICT picture of CAM archives (CYLBPC)](formats/c/cylbpc-pict.md) | pict | raster, texture | open tool |
 | <=2005 | [Pixen image and animation](formats/p/pixen.md) | pxi pxa pxpattern | raster, animation | open tool |
-| >=2005 | [Playground SDK font (MVEC)](formats/p/playground-mvec-font.md) | mvec | vector | original software |
 | >=2005 | [PlayStation GIM (PSP / PS3)](formats/p/playstation-gim.md) | gim | texture | open tool |
 | <=2005 | [PrintPratic (CGB)](formats/p/printpratic-cgb.md) | cgb | raster | closed program only |
 | <=2005 | [Psychonauts texture](formats/p/psychonauts-texture.md) | 1tx ppf | raster, texture, animation | open tool |
@@ -3842,6 +3842,7 @@
 | 2006 | [PDFXML (Mars)](formats/p/pdfxml-mars.md) | mars pdfxml | document, catalogue or container | original software |
 | ~2006 | [PerkinElmer Nuance IM3](formats/p/perkinelmer-nuance-im3.md) | im3 | scientific or geospatial | open tool |
 | <=2006 | [PGF (Progressive Graphics File)](formats/p/pgf-progressive-graphics-file.md) | pgf | raster | open tool |
+| <=2006 | [Playground SDK font (MVEC)](formats/p/playground-mvec-font.md) | mvec | vector | original software |
 | 2006 | [PlayStation 3 GTF](formats/p/playstation-3-gtf.md) | gtf | texture | open tool |
 | <=2006 | [PlayStation Portable PMP](formats/p/psp-pmp.md) | pmp | video | open tool |
 | 2006 | [Ptex](formats/p/ptex.md) | ptx ptex | texture | open tool |
@@ -4663,7 +4664,6 @@
 | ~2014 | [Olympus OIR](formats/o/olympus-oir.md) | oir poir mpoir | scientific or geospatial | open tool |
 | <=2014 | [Pebble bitmap image (PBI)](formats/p/pebble-bitmap-image.md) | pbi | raster | open tool |
 | <=2014 | [Pixel 3D model (PXL)](formats/p/pixel-3d-pxl.md) | pxl | 3D model or scene | closed program only |
-| <=2014 | [POVLAB scene and lathe files (SCN, LTH)](formats/p/povlab-scene-lathe.md) | scn lth | 3D model or scene | closed program only |
 | <=2014 | [Project Diva model (OSD)](formats/p/project-diva-osd.md) | osd bin | 3D model or scene | open tool |
 | <=2014 | [QuickSilver Engine model (DAT, QSG)](formats/q/quicksilver-engine-moonlight-blade.md) | dat dfont qsg | 3D model or scene | unproven decoder only |
 | <=2014 | [R2: Reign of Revolution model](formats/r/r2-reign-of-revolution-rmb.md) | rmb | 3D model or scene | open tool |
@@ -4877,6 +4877,7 @@
 | <=2018 | [NUTEXB texture](formats/n/nutexb.md) | nutexb | texture | library |
 | <=2018 | [OpenComputers Image Format (OCIF)](formats/o/ocif.md) | pic | raster | open tool |
 | >=2018 | [Petmate workspace and PET picture](formats/p/petmate.md) | petmate pet json | text or character art | open tool |
+| <=2018 | [Planner 5D project](formats/p/planner-5d-project.md) | p5d | 3D model or scene | original software |
 | <=2018 | [RIEGL laser scan database (RDB)](formats/r/riegl-rdb.md) | rds rdx rdbx | 3D model or scene, scientific or geospatial | open tool |
 | <=2018 | [Sabriel Bitmap Font (SBF)](formats/s/sabriel-bitmap-font.md) | sbf | game graphics, sprite or bitmap font | open tool |
 | <=2018 | [Samsung Medison ultrasound volume](formats/s/samsung-medison-mvl.md) | mvl | scientific or geospatial | closed program only |
@@ -5035,6 +5036,7 @@
 | <=2023 | [Merlin MIB](formats/m/merlin-mib.md) | mib | scientific or geospatial | open tool |
 | <=2023 | [Panta Rhei PRZ](formats/p/panta-rhei-prz.md) | prz | scientific or geospatial | open tool |
 | 2023 | [PETSCII BOT](formats/p/petscii-bot.md) | pbot c64 | text or character art, game graphics, sprite or bitmap font | open tool |
+| <=2023 | [Pixilart drawing (PIXIL)](formats/p/pixilart-pixil.md) | pixil | raster, animation | original software |
 | <=2023 | [Punto PDC embroidery](formats/p/punto-pdc-embroidery.md) | pdc | vector | original software |
 | <=2023 | [STALCRAFT texture (OL)](formats/s/stalcraft-ol.md) | ol | texture | open tool |
 | <=2023 | [Sword and Romance model (BMESH)](formats/s/sword-and-romance-bmesh.md) | bmesh | 3D model or scene | open tool |
@@ -6159,12 +6161,10 @@
 |  | [Pixela digital picture (PME)](formats/p/pixela-digital-picture.md) | pme | raster | nothing found |
 |  | [PixelLab project](formats/p/pixellab-project.md) | plp | raster, vector, document, catalogue or container | open tool |
 |  | [Pixelmator Pro document](formats/p/pixelmator-pro.md) | pxd | raster, vector | library |
-|  | [Pixilart drawing (PIXIL)](formats/p/pixilart-pixil.md) | pixil | raster, animation | original software |
 |  | [PixView gallery (GDB)](formats/p/pixview-gallery.md) | gdb | document, catalogue or container | closed program only |
 |  | [Plan 9 font and subfont](formats/p/plan-9-font.md) | font | game graphics, sprite or bitmap font | open tool |
 |  | [Plan 9 plot](formats/p/plan-9-plot.md) |  | vector | open tool |
 |  | [PlaNet map data (MSI, Marconi)](formats/p/planet-radio-planning-map-data.md) |  | raster, vector | open tool |
-|  | [Planner 5D project](formats/p/planner-5d-project.md) | p5d | 3D model or scene | original software |
 |  | [PlanTech PAC bitmap package](formats/p/plantech-pac.md) | pac | raster | open tool |
 |  | [PlayCanvas compressed PLY (3D Gaussian splats)](formats/p/playcanvas-compressed-ply.md) | ply | 3D model or scene | open tool |
 |  | [Playdate font (PFT, FNT)](formats/p/playdate-font.md) | pft fnt | game graphics, sprite or bitmap font | open tool |

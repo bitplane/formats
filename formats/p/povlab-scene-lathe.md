@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["3D model or scene"]
 extensions: ["scn", "lth"]
 mime_types: []
-platforms: ["Windows", "Linux"]
-developers: ["P. Delagrange"]
-first_released: "<=2014"
-date_basis: "sourced limit: the format list of 3D Object Converter, archived copy of 24 September 2014"
+platforms: ["DOS", "Windows", "Linux"]
+developers: ["Denis Olivier", "P. Delagrange"]
+first_released: "<=1997"
+date_basis: "sourced limit: the list of changes of POVLAB 4.0 names the file POVLAB.SCN on 6 February 1997"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "documentation", "date"]
+needs: ["documentation"]
 ---
 
 # POVLAB scene and lathe files (SCN, LTH)
@@ -56,13 +56,13 @@ No description was found. The source code of the program is open, but was not re
 
 ## Samples
 
-None recorded yet.
+- [`scenes.zip`](http://pdelagrange.free.fr/povlab/download/scenes.zip) (1.00 MB by the [download page](http://pdelagrange.free.fr/povlab/download.html)): the example scenes of version 4.0, with folders `scene` and `lathe`
+- Single objects on the [page of extras](http://pdelagrange.free.fr/povlab/store.html): [`apple.zip`](http://pdelagrange.free.fr/povlab/download/objects/apple.zip), [`floppy.zip`](http://pdelagrange.free.fr/povlab/download/objects/floppy.zip), [`toy.zip`](http://pdelagrange.free.fr/povlab/download/objects/toy.zip). What files they hold was not seen
 
 ## Original software
 
 - [POVLAB files](https://sourceforge.net/projects/povlab/files/) on SourceForge
-
-They were not opened for this page.
+- [POVLAB 4.0](http://pdelagrange.free.fr/povlab/download/povlab40.zip) (2.71 MB) for DOS, with POV-Ray 3.0, from its home page. There are also the [source code](http://pdelagrange.free.fr/povlab/download/plab_src.zip) and [Lather 1.02](http://pdelagrange.free.fr/povlab/download/lather.zip), a Windows program that makes lathe shapes for it
 
 ## Related formats
 
@@ -78,6 +78,8 @@ The name was searched for by itself on archive.org, the repositories of GitHub a
 
 ## Sources
 
+- Date: [list of changes](http://pdelagrange.free.fr/povlab/release.html), 6 February 1997. Lathe objects came on 28 August 1996
+- First author: [credits](http://pdelagrange.free.fr/povlab/credits.html)
 - [POVLAB on SourceForge](https://sourceforge.net/projects/povlab/)
 - [News of the project](https://sourceforge.net/p/povlab/news/)
 - [Home page of the author](http://pdelagrange.free.fr/povlab/index.html)

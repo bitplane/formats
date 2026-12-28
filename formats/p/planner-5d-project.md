@@ -7,8 +7,8 @@ extensions: ["p5d"]
 mime_types: []
 platforms: ["Windows", "Android", "iOS"]
 developers: ["Planner 5D"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2018"
+date_basis: "sourced limit: a project file put on GitHub on 17 October 2018"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "reverse engineering", "samples"]
+needs: ["reverse engineering"]
 ---
 
 # Planner 5D project
@@ -26,7 +26,7 @@ Floor plans and furnished rooms of Planner 5D, a program for planning homes in 2
 
 ## How to recognise it
 
-By TrID's list, made from 8 files, the file starts with `{"hash":"`. So it is JSON text. No file was at hand to check this.
+By TrID's list, made from 8 files, the file starts with `{"hash":"`. So it is JSON text. Of two samples the first begins just so; the second has a new line and a tab between `{` and `"hash"`.
 
 ## Versions and variants
 
@@ -46,15 +46,13 @@ No description was found.
 
 ## Samples
 
-None recorded yet.
+- In repositories of users: [`k.p5d`](https://github.com/tuturis/planner5d-preview-service/blob/97fa5fb9bc569eacca8075e480df47ba77b29dc7/migrations/k.p5d) (2,561 bytes), [`Naujas.p5d`](https://github.com/LaurynasRagelskis/planner5d/blob/a1ac0751fb1b1b9c07b670fca0ec7c0bb289e171/uzduotis/Naujas.p5d) (3,395 bytes), [`Demo-3.p5d`](https://github.com/LaurynasRagelskis/planner5d/blob/a1ac0751fb1b1b9c07b670fca0ec7c0bb289e171/uzduotis/Demo-3.p5d) (7,694 bytes), [`Demo-2.p5d`](https://github.com/LaurynasRagelskis/planner5d/blob/a1ac0751fb1b1b9c07b670fca0ec7c0bb289e171/uzduotis/Demo-2.p5d) (43,767 bytes)
 
 ## Original software
 
 - [Planner 5D](https://planner5d.com), the maker's site
 - [Planner 5D 1.21.7 for Android](https://archive.org/details/planner-5d-1-21-7) at the Internet Archive
 - [Planner 5D 2.9.2 for iOS](https://archive.org/details/planner_5d_2.9.2_ios_7.1) at the Internet Archive
-
-None of them was opened for this page.
 
 ## Related formats
 
@@ -71,5 +69,5 @@ The layout isn't described anywhere that was found. It is plain JSON, so a file 
 
 ## Sources
 
-- Date: no source
+- Date: [`k.p5d`](https://github.com/tuturis/planner5d-preview-service/blob/97fa5fb9bc569eacca8075e480df47ba77b29dc7/migrations/k.p5d), put on GitHub on 17 October 2018
 - [TrID's definition](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/p/p5d.trid.xml)
