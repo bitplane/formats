@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: []
 mime_types: []
-platforms: []
+platforms: ["NEC PC-98"]
 developers: ["Elf"]
 first_released: "<=1996"
 date_basis: "sourced limit: KG at Vector"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "platform", "extension", "samples", "reverse engineering"]
+needs: ["date", "extension", "samples", "reverse engineering"]
 ---
 
 # Kakyuusei picture
@@ -69,3 +69,4 @@ None recorded yet.
 
 - Date: [KG 1.00 at Vector](https://www.vector.co.jp/soft/dl/dos/art/se038269.html), whose file is of 27 August 1996
 - [KG at Vector](https://www.vector.co.jp/soft/dos/art/se038269.html)
+- Platform: [Wikipedia: Kakyūsei](https://en.wikipedia.org/wiki/Kaky%C5%ABsei): the first version, of 1996, was for the PC-98

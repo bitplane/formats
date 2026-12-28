@@ -5,10 +5,10 @@ also_known_as: ["WABM", "Lantern MOV"]
 kinds: ["animation"]
 extensions: ["mov"]
 mime_types: []
-platforms: []
-developers: []
-first_released: ""
-date_basis: "no source"
+platforms: ["Windows"]
+developers: ["Lantern Corporation"]
+first_released: "<=1992"
+date_basis: "sourced limit: the dates of the program and its films on a disc"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "platform", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Lantern Movie
 
-Animations in two forms that share little more than the name `WABM`: version 2 looks like IFF and has 16 colours in planes, version 3 is a RIFF file with bitmaps of Windows.
+Animations of Movie, a shareware program by Lantern Corporation that takes pictures of the screen under Windows and shows them as a film. There are two forms that share little more than the name `WABM`: version 2 looks like IFF and has 16 colours in planes, version 3 is a RIFF file with bitmaps of Windows.
 
 ## How to recognise it
 
@@ -46,11 +46,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Microforum Disc 2](https://archive.org/details/Microforum_Disc_2_The_Worlds_Largest_Collection_of_Windows_Software_1995), in the folder `WIN/PRO68`: `BALLOON.MOV` (87,774 bytes), `BOUNCE.MOV` (28,562 bytes) and `VOYAGER.MOV` (63,319 bytes), April 1992. They were not opened, so which version they are is not known
 
 ## Original software
 
-Not found. archive.org was searched on 28 December 2026 for the name; the tool that reads the format names no maker, so there was no other place to look.
+- Movie, Lantern Corporation, May 1992, Windows, on the [Microforum Disc 2](https://archive.org/details/Microforum_Disc_2_The_Worlds_Largest_Collection_of_Windows_Software_1995) (1995), in the folder `WIN/PRO68`: `MOVIE.EXE` (31,376 bytes), `MOVIE.HLP` and `README.TXT`
 
 ## Related formats
 
@@ -127,5 +127,5 @@ From 20 + h on follow the frames: `fram`, size (4 bytes), a time (4 bytes), flag
 
 ## Sources
 
-- Date: no source
+- Date, maker and platform: `README.TXT` and the list of files on the [Microforum Disc 2](https://archive.org/details/Microforum_Disc_2_The_Worlds_Largest_Collection_of_Windows_Software_1995)
 - [NihAV EOFDEC 0.1.5, source archive](https://nihav.org/na_eofdec-0.1.5.tar.bz2)

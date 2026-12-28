@@ -7,8 +7,8 @@ extensions: ["iax"]
 mime_types: []
 platforms: []
 developers: ["IBM"]
-first_released: "<=1991"
-date_basis: "sourced limit: the IBM Journal of Research and Development, volume 35 number 1 (1991), names the program"
+first_released: "<=1988"
+date_basis: "sourced limit: the year of the manual, as the IBM Journal of Research and Development cites it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -49,7 +49,7 @@ No program was run for this page.
 
 ### More links
 
-- [IBM Journal of Research and Development 35-1](https://archive.org/details/bitsavers_ibmIBMJourelopment351ibmrd3501a2M_2655382), 1991: names the IBM manual "IBM Image Access Executive, IAX, Program Description and Operations". The manual itself was not found
+- [IBM Journal of Research and Development 35-1](https://archive.org/details/bitsavers_ibmIBMJourelopment351ibmrd3501a2M_2655382), 1991: names the IBM manual "IBM Image Access Executive, IAX, Program Description and Operations Manual, Release 1.0", 1988, order number SB11-8415-0. The manual itself was not found
 - [VOICE Newsletter, May 2001](https://archive.org/details/os2-voice-newsletter-2001-05): on WarPaint
 
 ## Samples

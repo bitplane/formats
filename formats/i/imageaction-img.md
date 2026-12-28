@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["img"]
 mime_types: []
 platforms: []
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Imaging Technology"]
+first_released: "<=1986"
+date_basis: "sourced limit: a thesis of June 1986 used the program"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "developer", "platform", "samples", "specification", "documentation", "original software"]
+needs: ["date", "platform", "samples", "specification", "original software"]
 ---
 
 # ImageAction (IMG)
 
-A format known only from the list of file formats by the maker of Konvertor, a converter for Windows. The list has "ImageAction" with the ending `.img`.
+Grey pictures of ImageAction, a program for improving and measuring pictures. It ran on an IBM PC/AT with the frame grabber board PC Vision, which takes pictures from a video camera. Konvertor, a converter for Windows, lists the format with the ending `.img`.
 
 ## How to recognise it
 
@@ -42,7 +42,7 @@ The program was not run for this page.
 
 ## Documentation
 
-No description of the bytes was found.
+- [Image Analysis of Solid Propellant Combustion Holograms Using an ImageAction Software Package](https://archive.org/details/imageanalysisofs00redm), a thesis by D. N. Redman, Naval Postgraduate School, June 1986. It tells how a saved picture is built: a head of 64 bytes, a comment of up to 32 bytes, then the pixels. A quarter of the screen has 65,536 bytes
 
 - [Konvertor's list](https://www.logipole.com/formats-g-en.htm), which names the format
 
@@ -64,9 +64,10 @@ The bytes aren't described anywhere that was found.
 
 ## Open questions and notes
 
-- Searched for this name: archive.org (titles and full text), GitHub and the web. Nothing found is known to be the original program or a sample
+- That Konvertor means this ImageAction is probable, not proven: the thesis does not name an ending
+- The program and a sample were not found on archive.org (titles and full text), GitHub or the web
 
 ## Sources
 
-- Date: no source
+- Date, maker and layout: [thesis of 1986](https://archive.org/details/imageanalysisofs00redm)
 - [Konvertor's list](https://www.logipole.com/formats-g-en.htm)

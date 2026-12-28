@@ -5,7 +5,7 @@ also_known_as: ["KAMv", "Space Adventure MOV"]
 kinds: ["video", "animation"]
 extensions: ["mov"]
 mime_types: []
-platforms: []
+platforms: ["DOS"]
 developers: ["Knowledge Adventure"]
 first_released: "<=1993"
 date_basis: "sourced limit: the year in the title of the program at the Internet Archive"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["date", "platform", "software that opens it", "reverse engineering"]
+needs: ["date", "software that opens it", "reverse engineering"]
 ---
 
 # Knowledge Adventure KAMv film
@@ -53,8 +53,6 @@ Nothing found besides the program itself.
 - [Space Adventure with Buzz Aldrin and Tom McDonough](https://archive.org/details/Space_Adventure_With_Buzz_Aldrin_and_Tom_McDonough_Knowledge_Adventure_1994) (1994)
 - [Space Adventure for the Macintosh](https://archive.org/details/Knowledge_Adventure_Space_Adventure_-_Macintosh_ENG)
 
-None of them was opened for this page.
-
 ## Related formats
 
 - [MOV and IMG (Knowledge Adventure, LzH2)](../k/knowledge-adventure-lzh2.md), the later format
@@ -85,3 +83,4 @@ Numbers have the low byte first.
 
 - [Space Adventure MOV](https://wiki.multimedia.cx/index.php?title=Space_Adventure_MOV)
 - [Space Adventure CD-ROM](https://multimedia.cx/eggs/?p=3586)
+- Platform: [Wikipedia: Knowledge Adventure](https://en.wikipedia.org/wiki/Knowledge_Adventure): until 1997 its programs were for the IBM PC with MS-DOS

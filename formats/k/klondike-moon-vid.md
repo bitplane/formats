@@ -6,7 +6,7 @@ kinds: ["animation"]
 extensions: ["vid"]
 mime_types: []
 platforms: ["DOS", "Windows"]
-developers: []
+developers: ["TerraForm Software"]
 first_released: "<=1997"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples"]
+needs: ["date", "samples"]
 ---
 
 # VID film (Klondike Moon)
@@ -52,8 +52,6 @@ None recorded yet.
 
 - [Klondike Moon](https://archive.org/details/msdos_Klondike_Moon_1997), DOS, 1997, runs in the browser; the disc is inside as `KlonMoon/CD/KMOON.iso`
 
-It was not opened for this page.
-
 ## Related formats
 
 None known.
@@ -87,5 +85,5 @@ The tool shows 10 frames in a second. The file has no value for it.
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/Klondike_Moon>
+- Date and maker: [Wikipedia: Klondike Moon](https://en.wikipedia.org/wiki/Klondike_Moon)
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

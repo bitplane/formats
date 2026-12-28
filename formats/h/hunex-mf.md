@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font", "document, catalogue or containe
 extensions: ["img"]
 mime_types: []
 platforms: ["PlayStation 2"]
-developers: []
+developers: ["HuneX"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "specification", "second reader"]
+needs: ["date", "specification", "second reader"]
 ---
 
 # huneX MF
@@ -89,7 +89,7 @@ The palettes have red, green, blue and alpha for each colour. In one of 256 colo
 
 - The reader guesses how the parts lie next to each other. The place may be in the text or in a part of the heads that it skips.
 - No other reader was found under this name in GARbro or Verviewer.
-- Still to find: proof of the maker
+- Wikipedia lists Komorebi no Namikimichi among the games of HuneX
 - Still to find: how the parts are arranged
 
 ## Sources
@@ -97,3 +97,4 @@ The palettes have red, green, blue and alpha for each colour. In one of 256 colo
 - Date: no source
 - [PS2 Visual Novel Tool, `huneX.gd`](https://github.com/punk7890/PS2-Visual-Novel-Tool/blob/e27f4f940af07f46ae1dbed7cdefd9e4be5cf667/src/scenes/huneX.gd)
 - [`comFuncs.gd`](https://github.com/punk7890/PS2-Visual-Novel-Tool/blob/e27f4f940af07f46ae1dbed7cdefd9e4be5cf667/src/comFuncs.gd)
+- Maker: [Wikipedia: HuneX](https://en.wikipedia.org/wiki/HuneX)

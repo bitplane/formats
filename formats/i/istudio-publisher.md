@@ -6,7 +6,7 @@ kinds: ["document, catalogue or container"]
 extensions: ["ispx"]
 mime_types: []
 platforms: ["macOS"]
-developers: []
+developers: ["iStudio Software"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "developer", "samples", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # iStudio Publisher document (ISPX)
@@ -50,8 +50,6 @@ None recorded yet.
 
 - [Download page of the maker](https://www.istudiopublisher.com/downloads/), iStudio Publisher 2.0.0, December 2026, for macOS
 
-It was not opened for this page.
-
 ## Related formats
 
 - [Swift Publisher document (SPUB)](../s/swift-publisher.md): files of another layout program for the Mac
@@ -68,3 +66,4 @@ None recorded yet.
 
 - Date: no source
 - [Frequently asked questions](https://www.istudiopublisher.com/support/frequently-asked-questions/)
+- Maker: the copyright line of the [download page](https://www.istudiopublisher.com/downloads/)

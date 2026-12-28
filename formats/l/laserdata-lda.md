@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["fax or scanned page"]
 extensions: ["lda"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["DOS"]
+developers: ["LaserData"]
 first_released: "<=2002"
 date_basis: "sourced limit: XnView's format list of June 2002 names it; our estimate without a source: about 1989"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "unproven decoder only"
 status: researched
-needs: ["date", "versions", "samples", "documentation", "developer"]
+needs: ["date", "versions", "samples", "documentation"]
 ---
 
 # LaserData LDA
@@ -79,6 +79,7 @@ In uncompressed files a set bit is white.
 
 ## Open questions and notes
 
+- Maker and platform rest on the name: no source says that this file is the one of LaserData's program LaserView.
 - The layout needs a second source.
 - TrID has no definition for it.
 

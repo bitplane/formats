@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font", "document, catalogue or containe
 extensions: []
 mime_types: []
 platforms: ["PlayStation 2"]
-developers: []
+developers: ["HuneX"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "extension", "developer", "second reader"]
+needs: ["date", "extension", "second reader"]
 ---
 
 # huneX M2D and MGrp
@@ -91,9 +91,10 @@ The reader puts two parts in each row.
 
 - The place of the files on the disc of Izumo 2 is in a table inside the program.
 - No other reader was found under this name in GARbro or Verviewer.
-- Still to find: proof of the maker
+- Wikipedia lists Izumo: Takeki Tsurugi no Senki among the games of HuneX. For Izayoi Renka the maker rests on the reader alone
 
 ## Sources
 
 - Date: no source
 - [PS2 Visual Novel Tool, `huneX.gd`](https://github.com/punk7890/PS2-Visual-Novel-Tool/blob/e27f4f940af07f46ae1dbed7cdefd9e4be5cf667/src/scenes/huneX.gd)
+- Maker: [Wikipedia: HuneX](https://en.wikipedia.org/wiki/HuneX)

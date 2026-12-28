@@ -62,8 +62,6 @@ Which program had the font first is not known. Chinese systems for DOS, which dr
 
 In neither was a file named `HZK16` seen: they hold images of disks.
 
-None of them was opened for this page.
-
 ## Related formats
 
 None known.

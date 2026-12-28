@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "specification", "original software", "platform"]
+needs: ["samples", "specification", "original software"]
 ---
 
 # Virtual textures of Doom 2016 (.mega2)
@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-No unchanged copy of the full game for Windows was found on archive.org. A [test version for the PlayStation 4](https://archive.org/details/EP1003-CUSA00712_00-DOOMBETAPREORDER) of April 2016 is there; whether it has `.mega2` files is not known. It was not opened for this page.
+No unchanged copy of the full game for Windows was found on archive.org. A [test version for the PlayStation 4](https://archive.org/details/EP1003-CUSA00712_00-DOOMBETAPREORDER) of April 2016 is there; whether it has `.mega2` files is not known.
 
 ## Related formats
 
@@ -75,8 +75,10 @@ A square has 128 × 128 dots, of which 120 × 120 count. Each begins with `0x0C1
 ## Open questions and notes
 
 - The Evil Within, a relative with the same idea, uses a simpler packing (DCT), by the same thread.
+- The game also came out for the PlayStation 4, the Xbox One and later the Nintendo Switch. Whether those versions have the same files is not known
 
 ## Sources
 
 - [Doom 2016 Mega2 Virtualtexture format](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Doom%202016%20Mega2%20Virtualtexture%20format_14679.md)
 - [Megatextures research](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Megatextures%20research_16112.md)
+- Platforms: [Wikipedia: Doom (2016)](https://en.wikipedia.org/wiki/Doom_%282016_video_game%29)

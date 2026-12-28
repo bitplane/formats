@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["hdr", "img", "h33", "i33", "hv", "v", "hs", "s"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["COST-B2 project"]
 first_released: "<=1989"
 date_basis: "an article on the exchange protocol, cited in the specification; version 3.3 is dated 1 January 1992"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "developer"]
+needs: ["samples"]
 ---
 
 # Interfile

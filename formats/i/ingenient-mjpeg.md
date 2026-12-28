@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation", "developer"]
+needs: ["date", "samples", "original software", "documentation"]
 ---
 
 # Ingenient MJPEG
@@ -85,3 +85,4 @@ The file is a row of heads with a picture after each. Numbers have the low byte 
 - Date: no source
 - [`ingenientdec.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/ingenientdec.c)
 - [`SPEC.md`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Video/Formats/Ingenient/SPEC.md)
+- Maker: [home page of Ingenient Technologies](https://web.archive.org/web/20061231222923/http://www.ingenient.com:80/), copy of 2006

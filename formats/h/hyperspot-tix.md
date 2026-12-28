@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["tix"]
 mime_types: []
 platforms: ["FM Towns"]
-developers: []
+developers: ["Fujitsu"]
 first_released: "<=1992"
 date_basis: "sourced limit: a magazine that names the program"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["developer", "samples", "reverse engineering"]
+needs: ["samples", "reverse engineering"]
 ---
 
 # HyperSPOT picture (TIX)
@@ -65,6 +65,7 @@ A TIFF, by the page of TIFDIR. The same page says that TIFF files made with prog
 ## Open questions and notes
 
 - How a `.tix` file differs from a common TIFF
+- The maker is that of TownsPAINT, which HyperSPOT came with
 
 ## Sources
 
@@ -72,3 +73,4 @@ A TIFF, by the page of TIFDIR. The same page says that TIFF files made with prog
 - [Set of FM Towns discs](https://archive.org/details/noaen-redump-fujitsu-fm-towns): list of its files
 - [TIFDIR 4.3 at Vector](https://www.vector.co.jp/soft/dl/towns/art/se019243.html)
 - [TIFDIR at Vector](https://www.vector.co.jp/soft/towns/art/se019243.html)
+- Maker: [FM Towns Super Book](https://archive.org/details/FMTOWNSSUPERBOOK1992), 1992, in Japanese, which counts TownsPAINT among Fujitsu's own software

@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["tbi", "bmp"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Tonec"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["developer", "date", "samples", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Internet Download Manager toolbar skin
@@ -88,3 +88,4 @@ A [newer skin by a user](https://github.com/Plus98ir/IDM-Theme/blob/592f0fb83cf4
 - Date: no source
 - [Toolbar creation instructions](https://www.internetdownloadmanager.com/support/make_toolbar.html)
 - [README of IDM-Theme](https://github.com/Plus98ir/IDM-Theme/blob/592f0fb83cf4a3576ba8ef7068c13d055850b5c0/README.md)
+- Maker: the copyright line of the instructions, and [Wikipedia: Internet Download Manager](https://en.wikipedia.org/wiki/Internet_Download_Manager)

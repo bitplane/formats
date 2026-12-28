@@ -6,9 +6,9 @@ kinds: ["game graphics, sprite or bitmap font", "document, catalogue or containe
 extensions: ["uni"]
 mime_types: []
 platforms: ["PlayStation 2"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Idea Factory"]
+first_released: "<=2004"
+date_basis: "sourced limit: the year of the oldest of the games named here"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "specification", "second reader"]
+needs: ["date", "specification", "second reader"]
 ---
 
 # Idea Factory ART2
@@ -82,10 +82,10 @@ The palette of a picture with 8 bits has 256 times red, green, blue and alpha. T
 - For 4 bits the reader takes colours of 16 bits with red in the high bits. That is unusual for the PlayStation 2, which has red in the low bits. It wasn't possible to check this without a file.
 - Pictures of 16 bits are saved by the reader without converting them.
 - No other reader was found under this name in GARbro or Verviewer.
-- Still to find: proof of the maker
+- Wikipedia lists Lost Aya Sophia, Steady x Study (both 2004) and Hiiro no Kakera (2006) among the games of Idea Factory for this console. Asobi ni Iku yo! was not found there
 - Still to find: how pictures of 16 bits are stored
 
 ## Sources
 
-- Date: no source
+- Date and maker: [Wikipedia: Idea Factory](https://en.wikipedia.org/wiki/Idea_Factory)
 - [PS2 Visual Novel Tool, `ideaFactory.gd`](https://github.com/punk7890/PS2-Visual-Novel-Tool/blob/e27f4f940af07f46ae1dbed7cdefd9e4be5cf667/src/scenes/ideaFactory.gd)

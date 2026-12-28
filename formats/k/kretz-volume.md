@@ -5,7 +5,7 @@ also_known_as: ["KRETZFILE", "GE Voluson volume", "VOL", "Kretzfile"]
 kinds: ["3D model or scene", "scientific or geospatial"]
 extensions: ["vol", "v00"]
 mime_types: []
-platforms: []
+platforms: ["ultrasound scanners"]
 developers: ["Kretz", "GE Healthcare"]
 first_released: ""
 date_basis: ""
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "date", "platform", "specification"]
+needs: ["samples", "date", "specification"]
 ---
 
 # Kretz ultrasound volume (KRETZFILE)

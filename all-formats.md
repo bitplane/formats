@@ -301,6 +301,7 @@
 | 1986 | [IFF ACBM (continuous bitmap)](formats/i/iff-acbm.md) | acbm iff | raster | open tool |
 | 1986 | [IHO CEDD format](formats/i/iho-cedd.md) |  | vector, scientific or geospatial | open tool |
 | 1986 | [Image System](formats/i/image-system.md) | ish ism | raster | open tool |
+| <=1986 | [ImageAction (IMG)](formats/i/imageaction-img.md) | img | raster | closed program only |
 | <=1986 | [Imaging Technology IMG](formats/i/imaging-technology-img.md) | img | scientific or geospatial | closed program only |
 | <=1986 | [Inset PIX](formats/i/inset-pix.md) | pix | raster | open tool |
 | 1986 | [Intergraph Raster](formats/i/intergraph-raster.md) | cot cit rle rgb | raster | open tool |
@@ -493,6 +494,7 @@
 | <=1988 | [HotShot Graphics picture](formats/h/hotshot-graphics-picture.md) | hsg scr | raster, text or character art | original software |
 | ~1988 | [IBM 23XX printer raster](formats/i/ibm-23xx-printer-raster.md) |  | raster | nothing found |
 | ~1988 | [IBM CAD drawing](formats/i/ibm-cad-drawing.md) | dwg ipr | vector | original software |
+| <=1988 | [IBM Image Access eXecutive (IAX)](formats/i/ibm-image-access-executive.md) | iax | raster | open tool |
 | 1988 | [IFF ANIM](formats/i/iff-anim.md) | anim | animation | open tool |
 | ~1988 | [IFF PBM (DeluxePaint PC)](formats/i/iff-pbm.md) | lbm bbm | raster | open tool |
 | ~1988 | [ILWIS raster map](formats/i/ilwis-raster-map.md) | mpr mpl | scientific or geospatial | open tool |
@@ -967,7 +969,6 @@
 | <=1991 | [HSI Raw](formats/h/hsi-raw.md) | raw hst | raster | open tool |
 | <=1991 | [Hullform hull](formats/h/hullform-hull.md) | hud | 3D model or scene | original software |
 | <=1991 | [HZK16 Chinese bitmap font](formats/h/hzk16.md) | lib | game graphics, sprite or bitmap font | open tool |
-| <=1991 | [IBM Image Access eXecutive (IAX)](formats/i/ibm-image-access-executive.md) | iax | raster | open tool |
 | ~1991 | [Icon library (hDC Icon Designer)](formats/i/icon-library-hdc-icon-designer.md) | il | icon or cursor | open tool |
 | 1991 | [Icon library (Impact Software)](formats/i/icon-library-impact-software.md) | icl | icon or cursor | open tool |
 | ?1991 | [Icon library (Norton Icon Editor)](formats/i/icon-library-norton-icon-editor.md) | nil | icon or cursor | open tool |
@@ -1149,6 +1150,7 @@
 | <=1992 | [Kosinski compressed art (Mega Drive)](formats/k/kosinski-compressed-art.md) | kos | game graphics, sprite or bitmap font | open tool |
 | 1992 | [KwikDraw](formats/k/kwikdraw.md) | kwk | vector | nothing found |
 | 1992 | [KYG](formats/k/kyg.md) | kyg | raster | open tool |
+| <=1992 | [Lantern Movie](formats/l/lantern-movie.md) | mov | animation | open tool |
 | <=1992 | [LaserMaster printer font (LXO)](formats/l/lasermaster-font.md) | lxo | font | original software |
 | 1992 | [Laughing Dog Screen Maker](formats/l/laughing-dog-screen-maker.md) | dog | text or character art | original software |
 | 1992 | [Laughing Dog Screen Maker COM file](formats/l/laughing-dog-screen-maker-com-file.md) | com | text or character art | open tool |
@@ -3543,6 +3545,7 @@
 | <=2004 | [ICE-land font (CSF)](formats/i/ice-land-csf.md) | csf | game graphics, sprite or bitmap font | original software |
 | 2004 | [IconLover project (ICPR)](formats/a/aha-soft-icon-project.md) | icpr | icon or cursor, raster | closed program only |
 | <=2004 | [IconTweaker theme](formats/i/icontweaker-theme.md) | ita | icon or cursor | original software |
+| <=2004 | [Idea Factory ART2](formats/i/idea-factory-art2.md) | uni | game graphics, sprite or bitmap font, document, catalogue or container | open tool |
 | <=2004 | [Idol FX model (FXM)](formats/i/idol-fx-model.md) | fxm | 3D model or scene | closed program only |
 | ~2004 | [IIQ](formats/i/iiq.md) | iiq tif cap | camera raw | library |
 | <=2004 | [IJPDS (Inkjet Printer Data Stream)](formats/i/ijpds-inkjet-printer-data-stream.md) | ijpds ijp | document, catalogue or container | documentation only |
@@ -5755,7 +5758,6 @@
 |  | [IBM film (World Fairy Tales)](formats/w/world-fairy-tales-ibm.md) | tj tj_ | animation | open tool |
 |  | [IcoFX image](formats/i/icofx-image.md) | ifx | raster, icon or cursor | original software |
 |  | [id Tech binary image](formats/i/id-bimage.md) | bimage | raster, texture | open tool |
-|  | [Idea Factory ART2](formats/i/idea-factory-art2.md) | uni | game graphics, sprite or bitmap font, document, catalogue or container | open tool |
 |  | [Idrisi vector map](formats/i/idrisi-vector.md) | vct vdc vec dvc | vector, scientific or geospatial | library |
 |  | [IDV image XML (XIMG)](formats/i/idv-image-xml.md) | ximg | scientific or geospatial, document, catalogue or container | open tool |
 |  | [IFV recording](formats/i/ifv-recording.md) | ifv | video | open tool |
@@ -5768,7 +5770,6 @@
 |  | [Illusion model (XX)](formats/i/illusion-xx.md) | xx | 3D model or scene | open tool |
 |  | [Illusions ClipArt (CLIP)](formats/i/illusions-clipart.md) | clip | document, catalogue or container | closed program only |
 |  | [ILWIS vector map (MPS, MPA, MPP)](formats/i/ilwis-vector-map.md) | mps mpa mpp grf | scientific or geospatial, vector | open tool |
-|  | [ImageAction (IMG)](formats/i/imageaction-img.md) | img | raster | closed program only |
 |  | [ImageDesk catalog](formats/i/imagedesk-catalog.md) | cat | document, catalogue or container | original software |
 |  | [ImageLab pixel attributes map (PCMP)](formats/i/imagelab-pcmp.md) | pcmp | scientific or geospatial | original software |
 |  | [Imagerie Personnelle (SKN)](formats/i/imagerie-personnelle-skn.md) | skn | raster | closed program only |
@@ -5865,7 +5866,6 @@
 |  | [KyPlot document](formats/k/kyplot.md) | kyp fun | document, catalogue or container, vector | original software |
 |  | [Label Artist label (LAFX)](formats/l/label-artist-document.md) | lafx | vector, document, catalogue or container | original software |
 |  | [LABEL MATRIX label (QDF)](formats/l/label-matrix-label.md) | qdf qdw | document, catalogue or container | original software |
-|  | [Lantern Movie](formats/l/lantern-movie.md) | mov | animation | open tool |
 |  | [LaserDRW](formats/l/laserdrw-lyz.md) | lyz | vector, raster | open tool |
 |  | [LAVAFLOW (Zenographics printer language)](formats/l/lavaflow.md) |  | document, catalogue or container | open tool |
 |  | [LaVision DaVis images and vector fields (IM7, VC7, IMX, IMG, VEC)](formats/l/lavision-davis.md) | im7 vc7 imx img vec ims | scientific or geospatial, raster, vector | library |

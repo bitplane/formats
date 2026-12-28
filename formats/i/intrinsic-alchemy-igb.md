@@ -6,7 +6,7 @@ kinds: ["3D model or scene", "animation", "texture"]
 extensions: ["igb"]
 mime_types: []
 platforms: ["Windows", "Xbox", "Xbox 360", "PlayStation 2", "PlayStation Portable", "Wii"]
-developers: []
+developers: ["Intrinsic Graphics", "Vicarious Visions"]
 first_released: "<=2004"
 date_basis: "sourced limit: release of [X-Men Legends](https://en.wikipedia.org/wiki/X-Men_Legends), one of the games with these files"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "date"]
+needs: ["date"]
 ---
 
 # Intrinsic Alchemy scene (IGB)
@@ -59,8 +59,6 @@ Games that hold such files:
 - [X-Men Legends II](https://archive.org/details/XML2PC), Windows, American edition by Raven Software, images of three discs; the item also has a changed program file beside them
 - [Marvel: Ultimate Alliance](https://archive.org/details/marvel-ultimate-alliance-region-free-xbox-360), Xbox 360, 2006
 - [X-Men Legends II](https://archive.org/details/Videogame___hygtd), Windows, 2005, Spanish disc
-
-None of them was opened for this page.
 
 ## Related formats
 
@@ -109,6 +107,7 @@ The pixel forms include 5 for RGB with 24 bits, 7 for RGBA with 32 bits, 13 to 1
 - Vertices have an old form (`igVertexArray1_1`) and a newer one (`igVertexArray2`) in which each property has a list of its own. The console versions pack some of the data in their own ways; these are not described here.
 - Just Solve says that IGB is a model file of Google Earth. No other source for that was found, and none of the sources read here mentions it.
 - Several readers of 2025 and 2026 on GitHub were written with AI help and were not used.
+- Intrinsic Graphics made the engine, first called Intrinsic Alchemy. Vicarious Visions bought the company in 2003 and gave the engine its own name
 
 ## Sources
 
@@ -116,3 +115,4 @@ The pixel forms include 5 for RGB with 24 bits, 7 for RGBA with 32 bits, 13 to 1
 - [IGB format](http://www.cute.or.jp/~makuchan/pce/diva2b.html)
 - [XeNTaX topic 6345](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Project%20Diva%201%20%26%202%20Models%20(.IGB)_6345.md)
 - [IGB](http://fileformats.archiveteam.org/wiki/IGB)
+- Makers: [Wikipedia: Vicarious Visions](https://en.wikipedia.org/wiki/Vicarious_Visions)

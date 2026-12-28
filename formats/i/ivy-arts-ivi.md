@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["PlayStation 2"]
 developers: []
 first_released: "<=2006"
-date_basis: "sourced limit: [Wikipedia, Black Cat (manga)](https://en.wikipedia.org/wiki/Black_Cat_(manga)): the game on the PlayStation 2 came out on 30 March 2006"
+date_basis: "sourced limit: [Wikipedia, Black Cat (manga)](https://en.wikipedia.org/wiki/Black_Cat_%28manga%29): the game on the PlayStation 2 came out on 30 March 2006"
 registry_ids:
   just_solve: ""
   pronom: []

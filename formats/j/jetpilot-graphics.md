@@ -54,8 +54,6 @@ None recorded yet.
 
 - Jet Pilot 10.36, demo that can be played, Vulcan Software, Amiga, disks of [5 October 1996](https://archive.org/details/Jet_Pilot_v10.36_demo-playable_1996-10-05_Vulcan) and [7 November 1996](https://archive.org/details/Jet_Pilot_v10.36_demo-playable_1996-11-07_Vulcan)
 
-None of them was opened for this page.
-
 ## Related formats
 
 None known.

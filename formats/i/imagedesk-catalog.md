@@ -6,7 +6,7 @@ kinds: ["document, catalogue or container"]
 extensions: ["cat"]
 mime_types: []
 platforms: ["Amiga"]
-developers: []
+developers: ["Haslbeck"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "developer", "samples", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # ImageDesk catalog
@@ -49,7 +49,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [ImageDesk 3.04](https://aminet.net/gfx/misc/ImageDesk304.lha), Amiga, needs AmigaOS 3.0
 
 ## Related formats
 
@@ -61,7 +61,7 @@ Not described in the sources opened here.
 
 ## Open questions and notes
 
-The program was not opened for this page.
+- The readme gives the maker's name only as part of an address.
 
 ## Sources
 

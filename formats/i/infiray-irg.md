@@ -5,7 +5,7 @@ also_known_as: ["IRG"]
 kinds: ["raster", "scientific or geospatial"]
 extensions: ["irg"]
 mime_types: []
-platforms: []
+platforms: ["digital cameras"]
 developers: ["InfiRay"]
 first_released: ""
 date_basis: "no source"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "platform"]
+needs: ["date"]
 ---
 
 # InfiRay thermal image (IRG)

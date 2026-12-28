@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font", "document, catalogue or containe
 extensions: []
 mime_types: []
 platforms: ["PlayStation 2"]
-developers: []
+developers: ["HuneX"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "extension", "developer", "second reader"]
+needs: ["date", "extension", "second reader"]
 ---
 
 # huneX HEP
@@ -86,10 +86,11 @@ In a palette of 256 colours the entries 8 to 15 and 16 to 23 of every 32 have ch
 
 - The first of the 16 bytes behind the places holds a number that the reader uses to choose how the parts are put together. The values 2 and 6 are known to it.
 - No other reader was found under this name in GARbro or Verviewer.
-- Still to find: proof of the maker
+- Wikipedia lists Wind: A Breath of Heart, Mizuiro and Thread Colors among the games of HuneX
 
 ## Sources
 
 - Date: no source
 - [PS2 Visual Novel Tool, `huneX.gd`](https://github.com/punk7890/PS2-Visual-Novel-Tool/blob/e27f4f940af07f46ae1dbed7cdefd9e4be5cf667/src/scenes/huneX.gd)
 - [`comFuncs.gd`](https://github.com/punk7890/PS2-Visual-Novel-Tool/blob/e27f4f940af07f46ae1dbed7cdefd9e4be5cf667/src/comFuncs.gd)
+- Maker: [Wikipedia: HuneX](https://en.wikipedia.org/wiki/HuneX)

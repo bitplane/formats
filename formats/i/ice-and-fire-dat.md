@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["dat"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Zombie Studios"]
 first_released: "<=1995"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "specification"]
+needs: ["specification"]
 ---
 
 # Ice and Fire DAT textures
@@ -51,8 +51,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Original software
 
 - [Ice and Fire](https://archive.org/details/Ice_and_Fire_Win31_1995), Windows 3.1, 1995, image of the disc
-
-It was not opened for this page.
 
 ## Related formats
 
@@ -89,3 +87,4 @@ The other kinds name textures and figures by their names of 16 bytes: `ITextureM
 - Date, platform: [the game at archive.org](https://archive.org/details/Ice_and_Fire_Win31_1995)
 - [`Viewer_DAT_ITEXTURE_ITEXTURE`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_DAT_ITEXTURE_ITEXTURE.java)
 - [`Plugin_DAT_ITEXTURE`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_DAT_ITEXTURE.java)
+- Maker: [Wikipedia: Ice & Fire](https://en.wikipedia.org/wiki/Ice_%26_Fire)
