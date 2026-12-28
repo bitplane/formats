@@ -1163,6 +1163,7 @@
 | ~1992 | [MegaCAD drawing](formats/m/megacad-drawing.md) | prt pr mac | vector | nothing found |
 | ~1992 | [Micrografx Icon](formats/m/micrografx-icon.md) | icn | icon or cursor | open tool |
 | 1992 | [Microsoft Video 1](formats/m/microsoft-video-1.md) |  | video | open tool |
+| <=1992 | [Milestones schedule](formats/m/milestones-schedule.md) | mls ml3 ml4 ml5 ml6 ml7 ml8 ml9 mla mlb mld mle mlf mlg mlh mlj mlp mlq | document, catalogue or container, vector | original software |
 | 1992 | [MINC MRI](formats/m/minc-mri.md) | mnc | scientific or geospatial | open tool |
 | ?1992 | [MLDF](formats/m/mldf.md) | mld cma | raster | open tool |
 | <=1992 | [Mohawk bitmap (tBMP, BMAP, WDIB)](formats/m/mohawk-bitmap.md) | mhk dat | raster, game graphics, sprite or bitmap font | open tool |
@@ -5952,7 +5953,6 @@
 |  | [MicroVision GPC picture](formats/m/microvision-gpc.md) | gtx | raster | open tool |
 |  | [Mii data](formats/m/mii-data.md) | rcd rsd cfsd ffsd charinfo mii mae miigx | 3D model or scene | open tool |
 |  | [MikuMikuDance sphere map](formats/m/mikumikudance-sphere-map.md) | sph spa | texture, raster | open tool |
-|  | [Milestones schedule](formats/m/milestones-schedule.md) | mls ml3 ml4 ml5 ml6 ml7 ml8 ml9 mla mlb mld mle mlf mlg mlh mlj mlp mlq | document, catalogue or container, vector | original software |
 |  | [MilkShape 3D model](formats/m/milkshape-3d-model.md) | ms3d txt | 3D model or scene, animation | open tool |
 |  | [MindGenius map (MGMF, MGMX)](formats/m/mindgenius.md) | mgmf mgmx mgmt mgtx | vector, document, catalogue or container | closed program only |
 |  | [MindView and OpenMind map (MVDX, MVD, OMP)](formats/m/mindview.md) | mvdx mvd omp omd mvtx | vector, document, catalogue or container | closed program only |

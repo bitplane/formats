@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["samples", "documentation", "date", "software that opens it"]
+needs: ["documentation", "date", "software that opens it"]
 ---
 
 # Moebius tile and graphics library
@@ -51,7 +51,7 @@ None recorded.
 
 ## Samples
 
-None recorded yet.
+- In the DOS version of the game: [`COMBAM.TLB`](https://archive.org/download/msdos_Moebius_-_The_Orb_of_Celestial_Harmony_1987/Moebius_-_The_Orb_of_Celestial_Harmony_1987.zip/moebius/COMBAM.TLB) (1,798 bytes), [`HERCBAM.TLB`](https://archive.org/download/msdos_Moebius_-_The_Orb_of_Celestial_Harmony_1987/Moebius_-_The_Orb_of_Celestial_Harmony_1987.zip/moebius/HERCBAM.TLB) (1,942 bytes), [`PCPLAY.TLB`](https://archive.org/download/msdos_Moebius_-_The_Orb_of_Celestial_Harmony_1987/Moebius_-_The_Orb_of_Celestial_Harmony_1987.zip/moebius/PCPLAY.TLB) (2,006 bytes), [`LENS.TLB`](https://archive.org/download/msdos_Moebius_-_The_Orb_of_Celestial_Harmony_1987/Moebius_-_The_Orb_of_Celestial_Harmony_1987.zip/moebius/LENS.TLB) (2,974 bytes)
 
 ## Original software
 
@@ -68,8 +68,6 @@ Not described in the sources opened here.
 ## Open questions and notes
 
 The sound library of the game, `.slb`, starts with `SLBR`.
-
-The program was not opened for this page.
 
 ## Sources
 

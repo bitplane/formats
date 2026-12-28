@@ -5,7 +5,7 @@ also_known_as: ["Mighty Draw library"]
 kinds: ["vector"]
 extensions: ["mig", "mwl", "mdl"]
 mime_types: []
-platforms: ["Windows", "DOS"]
+platforms: ["Windows", "DOS", "Classic Mac OS"]
 developers: []
 first_released: "<=1993"
 date_basis: "sourced limit: a review of Mighty Draw in PCM, August 1993"
@@ -58,11 +58,13 @@ No description was found.
 
 ## Samples
 
-None recorded yet.
+- Of the Macintosh version, on the [CD](https://archive.org/details/mighty-draw), without endings: `Macintosh/Mighty Draw 1.1/Sample Drawings/Organizational Chart` (2,526 bytes), `Bar Chart` (4,105), `Flowchart` (5,268), and the libraries `Symbol Libraries/Creatures` (8,350) and `Maps3` (8,362)
+- No `.mig` or `.mwl` file was found on its own; those of the Windows version are probably packed in its installer
 
 ## Original software
 
 - [Trial versions](https://www.theliquidateher.com/demos.html) at the shop: Mighty Draw for Windows (1.1 MB) and for the Macintosh (120 KB), both dated 23 March 2001
+- [CD of Mighty Draw](https://archive.org/details/mighty-draw), July 1997: the versions for Windows (installer of July 1995) and for the Macintosh (1.1), with a manual, `PC/MANUAL.PDF`
 
 They were not opened for this page. By the shop, the Windows program doesn't run under Windows NT, 2000 or XP.
 

@@ -52,7 +52,8 @@ None recorded yet.
 
 ## Original software
 
-- NACDraw 2.11 (18 August 1997) for Windows, in the [list of the PsL library](http://cd.textfiles.com/pslv5nv10/FILES.BBS) as `NACDRAW2.ZIP`. It was not downloaded for this page
+- NACDraw 2.11 (18 August 1997) for Windows, in the [list of the PsL library](http://cd.textfiles.com/pslv5nv10/FILES.BBS) as `NACDRAW2.ZIP`
+- `HTML/RES/RESOURCE/GENERAL/NACDRAW/NACDRAW.ZIP` (2,302,620 bytes, 21 November 1997) on the [CD of What PC?, February 1998](https://archive.org/details/wpcfeb-98)
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["samples", "documentation"]
+needs: ["documentation"]
 ---
 
 # Monodraw diagram
@@ -55,7 +55,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- `.monopic`, drawings of a blog: [`feedback.monopic`](https://github.com/brandur/sorg/blob/083bad0d8b07c92d698a046196c85f155cb9b147/content/raws/postgres-standby/feedback.monopic) (1,188 bytes), [`core.monopic`](https://github.com/brandur/sorg/blob/083bad0d8b07c92d698a046196c85f155cb9b147/content/raws/mud/core.monopic) (1,247), [`cluster.monopic`](https://github.com/brandur/sorg/blob/083bad0d8b07c92d698a046196c85f155cb9b147/content/raws/psql-objects/cluster.monopic) (1,519)
+- `.monojson`: [`api-second-wave.monojson`](https://github.com/brandur/sorg/blob/083bad0d8b07c92d698a046196c85f155cb9b147/content/raws/second-wave-api-first/api-second-wave.monojson) (81,799 bytes) from the same blog, [`module_diagram.monojson`](https://github.com/duncaneddy/brahe/blob/313b8ae29f23314a8686d4d5d89a76c6afa53ec1/docs/assets/module_diagram.monojson) (90,843) from the documentation of brahe
 
 ## Original software
 

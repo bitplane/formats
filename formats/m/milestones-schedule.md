@@ -7,8 +7,8 @@ extensions: ["mls", "ml3", "ml4", "ml5", "ml6", "ml7", "ml8", "ml9", "mla", "mlb
 mime_types: []
 platforms: ["Windows"]
 developers: ["KIDASA Software"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1992"
+date_basis: "sourced limit: an advertisement for Milestones, Etc. 3.0 in Windows Showcase, volume 1, 1992"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification", "MIME type"]
+needs: ["specification", "MIME type"]
 ---
 
 # Milestones schedule
@@ -70,7 +70,7 @@ None recorded.
 
 ## Samples
 
-None recorded yet.
+- In the collection of the author of dexvert: [`STARTREK.ML`](https://sembiance.com/fileFormatSamples/text/milestonesScheduleData/STARTREK.ML) (12,203 bytes), [`Widget With Data in Columns.ML5`](https://sembiance.com/fileFormatSamples/text/milestonesScheduleData/Widget%252520With%252520Data%252520in%252520Columns.ML5) (22,095 bytes), [`Contract Proposal.ML5`](https://sembiance.com/fileFormatSamples/text/milestonesScheduleData/Contract%252520Proposal.ML5) (25,044 bytes), [`Move to Permanent Site.ML5`](https://sembiance.com/fileFormatSamples/text/milestonesScheduleData/Move%252520to%252520Permanent%252520Site.ML5) (32,238 bytes)
 
 ## Original software
 
@@ -92,5 +92,5 @@ Not published, and no open reader was found.
 
 ## Sources
 
-- Date: no source
+- Date: [Windows Showcase, volume 1, 1992](https://archive.org/details/windows-showcase-volume-1-1992), which advertises Milestones, Etc. 3.0
 - [Known Milestones file signatures](https://kidasa.com/milestones-file-signatures/)
