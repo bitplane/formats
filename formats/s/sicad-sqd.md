@@ -57,6 +57,13 @@ None recorded yet. The Bavarian rules print short examples of every element.
 
 SICAD, later SICAD/open (Siemens, from 1979). It ran on Unix, Linux and Windows. From 1998 SICAD Geomatics sold it, from 2002 AED-SICAD. The last corrections came at the end of 2007.
 
+No copy of the program was found. The web archive has parts from the maker's site:
+
+- [GSP 10.00](https://web.archive.org/web/20021128224758/http://www.sicad.de:80/pages/produkte/support/downloads/downloads/gsp_v10a00.exe) (4.8 MB), an add-on that needs SICAD/open 6.1C or later ([page of 2002](https://web.archive.org/web/20020223004154/http://www.sicad.de:80/pages/produkte/support/downloads/tech_gsp.html))
+- [SICAD/SD DevKit 5.0](https://web.archive.org/web/20020927191258/http://www.sicad.de:80/pages/produkte/support/downloads/downl_devkit_v50.html): the page only. It offered building blocks for programs that show SICAD maps
+
+Whether they read SQD is not said.
+
 ## Related formats
 
 - [Laser-Scan IFF](../l/laser-scan-iff.md) is the format that I2GDB starts from.
@@ -132,3 +139,4 @@ PCI's page also names `TA` (variable text), but not its values.
 - History: [SICAD/open](https://de.wikipedia.org/wiki/SICAD/open), German Wikipedia
 - [Datenaustausch von digitalen Flurkarten](https://www.gesetze-bayern.de/Content/Resource?path=resources%2fBayVwV151542_BayVV2192-F-234-A003.PDF)
 - [Siemens SICAD (SQD)](https://catalyst.earth/catalyst-system-files/professional-help/references/gdb_r/gdb3N278.html)
+- SICAD Geomatics, 2002: [GSP](https://web.archive.org/web/20020223004154/http://www.sicad.de:80/pages/produkte/support/downloads/tech_gsp.html), [SICAD/SD DevKit](https://web.archive.org/web/20020927191258/http://www.sicad.de:80/pages/produkte/support/downloads/downl_devkit_v50.html)

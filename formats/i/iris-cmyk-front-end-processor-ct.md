@@ -61,7 +61,7 @@ None recorded yet.
 ## Original software
 
 - The software of the FEP, for DOS; IRIS Graphics, by 1990. No copy was found
-- Iris/CT, a plug-in for Photoshop on the Macintosh that read and wrote "Iris CMYK FEP image files". It is described in the [Macintosh Product Registry of 1994](https://archive.org/details/macintosh-product-registry-v-7-n-4). No copy was found
+- Iris/CT, a plug-in for Photoshop on the Macintosh that read and wrote "Iris CMYK FEP image files". It cost $495 in September 1992 ([MacUser, September 1992](https://archive.org/details/MacUser9209September1992)) and is described in the [Macintosh Product Registry of 1994](https://archive.org/details/macintosh-product-registry-v-7-n-4). The program itself was not found. The maker's [updater from 4.0.0 to 4.0.1](https://web.archive.org/web/20060328200721/http://www.totalint.com/support/downloads/IRISCT4.0.0to4.0.1.sit.hqx) (42 KB) is in the web archive; it only changes an installed copy
 
 ## Related formats
 
@@ -101,3 +101,4 @@ None recorded yet.
 - <http://bitsavers.informatik.uni-stuttgart.de/pdf/irisGraphics/01703-201_Reference_Manual_IRIS_Series_3000_Front_End_Processor_Feb_1990.pdf>
 - [Reference manual: IRIS Series 3000 Front End Processor](https://archive.org/details/bitsavers_irisGraphiManualIRISSeries3000FrontEndProcessorFeb_12601628)
 - [Image Alchemy user's manual, version 1.11](https://archive.org/details/manualzilla-id-5894277), Handmade Software, 1998
+- Iris/CT: [MacUser, September 1992](https://archive.org/details/MacUser9209September1992); [Total Integration's downloads](https://web.archive.org/web/20011022035226/http://www.totalint.com:80/support/downloads.asp), 2001

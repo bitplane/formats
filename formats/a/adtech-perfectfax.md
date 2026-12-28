@@ -66,7 +66,6 @@ Not written yet.
 ## Open questions and notes
 
 - PNGCrushCS has an entry with the signature `ADTF`, but names no source for it, so it is not used here.
-- [FILExt: ADT](https://filext.com/file-extension/ADT) lists the ending as "AdTech Fax" (not checked: the site refuses automated readers).
 
 ## Sources
 

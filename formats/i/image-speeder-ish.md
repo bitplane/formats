@@ -7,8 +7,8 @@ extensions: ["ish"]
 mime_types: []
 platforms: []
 developers: []
-first_released: "?1994"
-date_basis: "unsourced estimate"
+first_released: "<=1999"
+date_basis: "sourced limit: XnView's format list of October 1999 names it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -43,6 +43,8 @@ No open reader was found.
 ## Documentation
 
 - [Z\*NET 91-15](https://archive.org/details/z-net-91-15), 12 April 1991, and [The Paragon Report, May 1991](https://archive.org/details/paragon-report-1991-05): what the 3K Image Speeder was. Neither names a file format
+- [Z\*NET 91-53](https://archive.org/details/z-net-91-53), December 1991: the machine had a circuit board for screening and drove Ultre recorders. It was used with the programs Didot Professional and Retouche. The text names TIFF as the format of Retouche, and no `.ish`
+- [ST Report 9.09](https://archive.org/details/st-report-909), February 1993: the machine cost $19,995
 
 ## Samples
 
@@ -66,7 +68,8 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/19991001211954/http://perso.wanadoo.fr:80/pierre.g/html/formats.html), archived 1 October 1999
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 204
 - [Z\*NET 91-15](https://archive.org/details/z-net-91-15)
 - [The Paragon Report, May 1991](https://archive.org/details/paragon-report-1991-05)
+- [Z\*NET 91-53](https://archive.org/details/z-net-91-53) and [ST Report 9.09](https://archive.org/details/st-report-909)

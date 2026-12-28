@@ -7,8 +7,8 @@ extensions: ["b3d", "b2d"]
 mime_types: []
 platforms: []
 developers: []
-first_released: "~1996"
-date_basis: "unsourced estimate"
+first_released: "<=2010"
+date_basis: "sourced limit: XnView's format list of February 2010 names it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -68,5 +68,5 @@ Not written yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20100203105104/http://www.xnview.com/en/formats.html), archived 3 February 2010. The [list of 28 February 2009](https://web.archive.org/web/20090228021946/http://www.xnview.com:80/en/formats.html) does not have it yet
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 446

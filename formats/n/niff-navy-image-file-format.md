@@ -47,6 +47,7 @@ No open program was found.
 - [Notice 1 to MIL-PRF-28002C](https://everyspec.com/MIL-PRF/MIL-PRF-010000-29999/MIL-PRF-28002C_NOTICE-1_27383/), 22 April 2010: the standard is no longer for new designs
 - [Acquisition guide for electronic manuals](https://archive.org/details/DTIC_ADA376398), US Navy, April 2000: names the four types of the standard and calls NIFF "the Navy derivative" of TIFF
 - [Papers of the 28th technical symposium](https://archive.org/details/DTIC_ADA262032) of the Association of Scientists and Engineers, April 1991: one of them tells why the Navy chose scanned pages for its ships' manuals
+- [DTIC report ADA272420](https://archive.org/details/DTIC_ADA272420), June 1993: a guide of the Navy that asks for NIFF for scanned pages
 
 ## Samples
 

@@ -7,8 +7,8 @@ extensions: ["cmp"]
 mime_types: []
 platforms: []
 developers: []
-first_released: "?1992"
-date_basis: "unsourced estimate"
+first_released: "<=2002"
+date_basis: "sourced limit: XnView's format list of June 2002 names it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -73,7 +73,7 @@ The pictures may be black and white pages: the US National Archives used Discorp
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20020604001613/http://perso.wanadoo.fr:80/pierre.g/xnview/enformats.html), archived 4 June 2002
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 120
 - [dexvert: `src/WEAK.js` line 737](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/WEAK.js#L737)
 - About the firm: [HP Professional, February 1989](https://archive.org/details/HP-Professional_Vol._03_No._02_Feb_1989), [Computerworld, 3 June 1991](https://archive.org/details/computerworld2522unse), [report on the optical image system of the US National Archives](https://archive.org/details/DTIC_ADA242068), 1991

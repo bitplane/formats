@@ -56,6 +56,7 @@ None recorded yet.
 ## Original software
 
 - [Z+F LaserControl](https://www.zofre.de/en/laser-scanners/laserscanning-software/z-f-lasercontrolr), the maker's page: the current program, in the editions Office and Scout, sold on request. No copy of an old version was found
+- Earlier programs of the maker, from its [page of 2004](https://web.archive.org/web/20040707081453/http://www.zf-laser.com:80/body_e_z_f-software.html): Z+F Viewer, LFM Server, LFM Comparator and LFM Modeller. The page does not say which files they read
 
 ## Related formats
 
@@ -89,3 +90,4 @@ Files often have many points outside the range from property 100 to property 112
 - Date: [AUTOCAD Magazin 3/2012](https://archive.org/details/manualzilla-id-6806935), in German
 - [Zoller + Fröhlich: Z+F LaserControl](https://www.zofre.de/en/laser-scanners/laserscanning-software/z-f-lasercontrolr)
 - [University of Arkansas: filtering and exporting](https://gmv.cast.uark.edu/scanning/zf-laser-control-filtering-and-exporting-your-data-2/)
+- Zoller + Fröhlich: [page of 2004](https://web.archive.org/web/20040707081453/http://www.zf-laser.com:80/body_e_z_f-software.html)

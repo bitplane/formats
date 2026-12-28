@@ -36,7 +36,7 @@ No versions were found.
 
 | Program | What it does |
 |---|---|
-| Handshake/LW (closed, old) | a plug-in for Photoshop by Total Integration; reads and writes |
+| Handshake/LW (closed, old) | a plug-in for Photoshop by Total Integration; reads and writes, also only a part of a file |
 | LineWorker (closed, old) | a plug-in for Photoshop 2.0.1 or later by IN Software; reads and writes |
 | Colorize (closed, old) | a picture editor for the Macintosh by DS Design; reads and writes |
 | IMPosing Color System (closed, old) | puts pages together on the Macintosh; reads |
@@ -53,7 +53,12 @@ None found yet.
 
 ## Original software
 
-The Scitex systems themselves. The programs for the Macintosh in the table above are from 1994. No copy of any of them was found.
+The Scitex systems themselves. No copy of the programs for the Macintosh in the table above was found:
+
+- Handshake/LW was on sale by September 1992 for $895, says [MacUser, September 1992](https://archive.org/details/MacUser9209September1992). It needed a key plugged into the computer, say the maker's [questions and answers](https://web.archive.org/web/20060328200418/http://www.totalint.com/support/handshakefaq.asp)
+- Combine/CTLW, also by Total Integration, put a Scitex CT file and a linework file together into one CMYK picture ([MacUser, September 1992](https://archive.org/details/MacUser9209September1992))
+- LineWorker and IMPosing Color System are in a list of programs of 1994
+- Colorize is in the same list. Version 2.0 came out in 1995, says [Editor & Publisher, 30 September 1995](https://archive.org/details/sim_editor-publisher_1995-09-30_128_39)
 
 ## Related formats
 
@@ -92,3 +97,5 @@ None recorded yet.
 - Date, the year HandShake came into use: <https://web.archive.org/web/20140711150035/http://oreilly.com/www/centers/gff/formats/scitex/>
 - <https://web.archive.org/web/20140711150035/http://oreilly.com/www/centers/gff/formats/scitex/>
 - The programs for the Macintosh: [Macintosh Product Registry](https://archive.org/details/macintosh-product-registry-v-7-n-4), volume 7, number 4, 1994
+- Total Integration: [MacUser, September 1992](https://archive.org/details/MacUser9209September1992) and the maker's [questions and answers](https://web.archive.org/web/20060328200418/http://www.totalint.com/support/handshakefaq.asp), archived in 2006
+- Colorize 2.0: [Editor & Publisher, 30 September 1995](https://archive.org/details/sim_editor-publisher_1995-09-30_128_39)

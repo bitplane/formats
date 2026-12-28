@@ -27,7 +27,7 @@ A font for the printers and printer boards of LaserMaster.
 ## How to recognise it
 
 Only the ending is known.
-The ending comes from lists of file endings, not from the maker.
+The ending comes from [Svet kompjutera, September 1992](https://archive.org/details/Svet_Kompjutera_1992_09), not from the maker.
 
 ## Versions and variants
 

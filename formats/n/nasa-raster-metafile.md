@@ -47,6 +47,8 @@ No open program was found.
 - [Raster Metafile and Raster Metafile Translator](https://ntrs.nasa.gov/api/citations/19900008850/downloads/19900008850.pdf), NASA Technical Memorandum 102588, 1989: appendix A has the full layout
 - [Viewing Raster Metafiles with Framer](https://kb.tecplot.com/2019/06/12/viewing-raster-metafiles-framer/), Tecplot
 - [IMAT User's Guide for the VAX/VMS computer](https://archive.org/details/NASA_NTRS_Archive_19890005104), NASA, December 1988: appendix C describes the format in words and the commands of the prototype of the Raster Metafile Translator
+- [Image Processing Mini Manual](https://archive.org/details/NASA_NTRS_Archive_19920023961), NASA, June 1992: section 5.12 is about the translator, there called Rmtran
+- [NASA Tech Briefs, March 1994](https://archive.org/details/NASA_NTRS_Archive_20100030368), from page 82: short article that offers the format's programs to the public
 
 ## Samples
 
@@ -91,3 +93,5 @@ There are commands for runs of equal pixels, single pixels, brightness, colour n
 - Date, as a limit: the IMAT user's guide of December 1988
 - <https://ntrs.nasa.gov/api/citations/19900008850/downloads/19900008850.pdf>
 - <https://kb.tecplot.com/2019/06/12/viewing-raster-metafiles-framer/>
+- [Image Processing Mini Manual](https://archive.org/details/NASA_NTRS_Archive_19920023961), 1992
+- [NASA Tech Briefs, March 1994](https://archive.org/details/NASA_NTRS_Archive_20100030368)

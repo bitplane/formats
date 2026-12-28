@@ -48,11 +48,19 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+No file that is certainly `.mvl` was found. Medison's site had packages with volumes, probably for the viewer below. They are `.exe` files, archived in March 2006, and were not opened, so what is in them is not known:
+
+- [Fetal Heart](https://web.archive.org/web/20060322130002/http://www.medison.com/file/Data/Fetal%20Heart.exe) (3.1 MB)
+- [Breast Cyst](https://web.archive.org/web/20060322130947/http://www.medison.com/file/Data/Breast%20Cyst.exe)
+- [Kidney](https://web.archive.org/web/20060322130105/http://www.medison.com/file/Data/Kidney.exe)
+- [Twins](https://web.archive.org/web/20060322130655/http://www.medison.com/file/Data/Twins.exe)
 
 ## Original software
 
-The software of the ultrasound machines; no copy of it was found. The forum names the Samsung HM70A, RS85, SonoAce and Accuvix.
+- The software of the ultrasound machines; no copy of it was found
+- View3DXI, a viewer for Windows by Medison: [trial 1.1.0.723](https://web.archive.org/web/20060322130616/http://www.medison.com/file/View3DXI%20Trial1.1.0.723.exe) (2.0 MB), archived in March 2006. Whether it reads `.mvl` is not known; it was not opened
+
+ The forum names the Samsung HM70A, RS85, SonoAce and Accuvix.
 
 ## Related formats
 

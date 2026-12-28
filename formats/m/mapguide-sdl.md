@@ -7,8 +7,8 @@ extensions: ["sdl"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Autodesk"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1997"
+date_basis: "sourced limit: an article of 1997 in the magazine CAD Világ names it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "documentation", "specification", "original software"]
+needs: ["date", "samples", "documentation", "specification"]
 ---
 
 # Autodesk MapGuide SDL
 
-A text format for the map objects of Autodesk MapGuide. A file holds points, lines or areas, each with a name, a number and a web address.
+A text format for the map objects of Autodesk MapGuide. The name is short for "Spatial Data Loader": the program SDF Loader turned these files and others into the maps of MapGuide. A file holds points, lines or areas, each with a name, a number and a web address.
 
 ## How to recognise it
 
@@ -36,6 +36,7 @@ None recorded.
 
 | Program | What it does |
 |---|---|
+| SDF Loader (Windows), Autodesk | reads it and makes `.sdf` files, say two articles in CAD Világ |
 | FME | reads and writes the format (closed) |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -51,7 +52,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The SDF Loader of Autodesk MapGuide, a free program for Windows. "This utility is freely distributable and will not time out", says the [maker's page of 1999](https://web.archive.org/web/19990429053052/http://www.mapguide.com:80/docs/sdf_load.htm).
+
+- [SDF Loader, release 6](https://web.archive.org/web/20011206075607/http://www.mapguide.com:80/Downloads/MG_R6/En/SDFLoader/MGSDFLoader60.exe) (13.5 MB), archived in December 2001. It was not run
 
 ## Related formats
 
@@ -70,10 +73,11 @@ The line-by-line syntax isn't described in any source found. What FME's manual s
 
 ## Open questions and notes
 
-- Two searches found no description from Autodesk, and a search of public code found no reader.
+- Two searches found no description from Autodesk to read, and a search of public code found no reader.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [CAD Világ](https://archive.org/details/cadvilag_1997_2008), issue 1997/1, in Hungarian: "SDL (Spatial Data Loader Files)" among the formats that MapGuide knows. The issue 1998/2 calls it an ASCII text file
+- [SDF Loader](https://web.archive.org/web/19990429053052/http://www.mapguide.com:80/docs/sdf_load.htm), Autodesk's page of 1999
 - [FME, MapGuide SDL reader and writer](https://docs.safe.com/fme/2019.1/html/FME_Desktop_Documentation/FME_ReadersWriters/sdl/sdl.htm)
 - [FME, how SDL objects are represented](https://docs.safe.com/fme/2017.0/html/FME_Desktop_Documentation/FME_ReadersWriters/sdl/Feature_Representation.htm)

@@ -7,8 +7,8 @@ extensions: ["tnl"]
 mime_types: []
 platforms: []
 developers: []
-first_released: "?1995"
-date_basis: "unsourced estimate"
+first_released: "<=2002"
+date_basis: "sourced limit: XnView's format list of June 2002 names it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -68,5 +68,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20020604001613/http://perso.wanadoo.fr:80/pierre.g/xnview/enformats.html), archived 4 June 2002
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 443

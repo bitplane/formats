@@ -7,8 +7,8 @@ extensions: ["cp8"]
 mime_types: []
 platforms: []
 developers: []
-first_released: "?1990"
-date_basis: "unsourced estimate"
+first_released: "<=1999"
+date_basis: "sourced limit: XnView's format list of October 1999 names it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -66,6 +66,6 @@ Not written yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/19991001211954/http://perso.wanadoo.fr:80/pierre.g/html/formats.html), archived 1 October 1999
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 83
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Cp8Gray`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Cp8Gray)

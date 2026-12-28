@@ -67,7 +67,6 @@ Not known.
 
 - PNGCrushCS has an entry with this name whose header (`SF`) has no source, so it is not used here.
 - TrID, dexvert, deark and RECOIL do not know this format.
-- [FILExt: SCI](https://filext.com/file-extension/SCI) is said to name GraphicConverter for Windows as a program that used the name SciFax too (not checked: the site refuses automated readers).
 
 ## Sources
 

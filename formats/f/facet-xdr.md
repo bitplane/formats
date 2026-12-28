@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Cause&Effect](https://web.archive.org/web/20020318025356/http://www.facet.com:80/software/ce.html), by Facet Decision Systems of Vancouver, Canada: the maker's page of 2002. It handled large amounts of data for maps and planning. A [brochure of 1998](https://web.archive.org/web/19980523174847/http://www.facet.com:80/download/FacetCB.pdf) also names FrameWorks and FastTracks. Neither text speaks of file formats. No copy was found; the demos on the maker's site are not in the web archive
 
 ## Related formats
 
@@ -89,3 +89,4 @@ Structures can contain simple values, methods and further structures, to any dep
 ## Sources
 
 - [Safe Software: Facet XDR reader and writer](https://docs.safe.com/fme/2019.1/html/FME_Desktop_Documentation/FME_ReadersWriters/facet/facet.htm)
+- Facet Decision Systems: [Cause&Effect](https://web.archive.org/web/20020318025356/http://www.facet.com:80/software/ce.html), 2002, and [brochure of 1998](https://web.archive.org/web/19980523174847/http://www.facet.com:80/download/FacetCB.pdf)

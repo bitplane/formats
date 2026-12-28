@@ -27,7 +27,7 @@ A house plan from Total 3D Home Design Deluxe, a program for planning a house.
 ## How to recognise it
 
 Only the ending is known.
-The ending comes from lists of file endings, not from the maker.
+No source that we opened confirms the ending. The page of the maker's shop doesn't name it.
 
 ## Versions and variants
 

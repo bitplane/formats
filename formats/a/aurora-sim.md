@@ -67,13 +67,11 @@ Not known.
 
 - That the format belongs to Aurora Systems is put together from three things: XnView calls it "Aurora", Chyron's program "AU sim", and Chyron had bought Aurora Systems.
 - The manual lists a second format, "Aurora 280", also with 8 bits per colour and alpha. How the two differ is not known.
-- FileInfo describes `.sim` only as an obsolete picture format of an unknown maker.
 - Searched TrID's definitions, PNGCrushCS and the web by name and extension.
 
 ## Sources
 
 - Date: [Liberty Artist's Manual](https://archive.org/details/manualzilla-id-5828918), October 1997
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 51
-- [FileInfo: .sim](https://fileinfo.com/extension/sim)
 - [Broadcasting, 25 April 1988](https://archive.org/details/bc-1988-04-25): Aurora Systems and its machines
 - [Chyron, annual report 1989](https://archive.org/details/micro_IA41159625_0719): the purchase of Aurora Systems

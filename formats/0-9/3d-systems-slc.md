@@ -52,7 +52,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-No copy was found. The format was made for the stereolithography machines of 3D Systems and the programs that came with them.
+No copy was found. The format was made for the stereolithography machines of 3D Systems and the programs that came with them. One of these was Maestro, says the book [Medical Modelling](https://archive.org/details/medicalmodelling0000bibb).
 
 ## Related formats
 
@@ -103,3 +103,4 @@ None recorded yet.
 - [Rhino 8: Slice import and export](https://docs.mcneel.com/rhino/8/help/en-us/fileio/slice_slc_import_export.htm)
 - [B9Creator: writer for SLC](https://github.com/B9Creations/B9Creator/blob/107599731025a9d8c90086754c1bfdc6ca9e6e02/Root/B9Creator/b9layout/SlcExporter.cpp)
 - [Asiga: Sleece](https://www.asiga.com/?p=1600)
+- [Medical Modelling](https://archive.org/details/medicalmodelling0000bibb), 2006 (lent out only; found by a text search)
