@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched for this game and for Twelve Sky. No saved copy of a site of the game was found.
 
 ## Related formats
 

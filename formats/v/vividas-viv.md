@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The [support page](https://web.archive.org/web/20100107215948/http://www.vividas.com:80/support/) of the maker (archived copy of January 2010) says that no player has to be installed, so there was none to download. archive.org was searched for Vividas.
 
 ## Related formats
 

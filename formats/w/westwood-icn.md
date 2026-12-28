@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Westwood ICN icon set
@@ -56,7 +56,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Dune II: The Building of a Dynasty, demo](https://archive.org/details/DuneIiTheBuildingOfADynastyDemo), Westwood Studios, DOS
+- [Dune II: The Building of a Dynasty](https://archive.org/details/dune-ii-1.07), 1992, DOS, version 1.07
 
 ## Related formats
 

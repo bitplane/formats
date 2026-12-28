@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Westwood BitFont
@@ -56,7 +56,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Nox, demo](https://archive.org/details/NoxDemo), Westwood Studios, 2000, Windows, installer
+- [Nox](https://archive.org/details/Nox_Europe), 2000, Windows, images of the two discs
+- [Command & Conquer: Red Alert 2](https://archive.org/details/CC_Red_Alert_2_Europe_201708), 2000, Windows, images of the two discs
 
 ## Related formats
 

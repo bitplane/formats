@@ -5,7 +5,7 @@ also_known_as: ["VPF", "VRF", "MIL-STD-2407", "VMap", "Digital Chart of the Worl
 kinds: ["vector", "scientific or geospatial"]
 extensions: ["lft", "aft", "pft", "tft", "cft"]
 mime_types: []
-platforms: []
+platforms: ["DOS", "Windows"]
 developers: ["Defense Mapping Agency"]
 first_released: "<=1992"
 date_basis: "sourced limit: MIL-STD-600006 of 27 April 1992, named in the [standard](https://www.download-telecharger.services.geo.ca/pub/nrcan_rncan/vector/vmap1/doc/2407_VPF.pdf)"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # Vector Product Format
@@ -57,11 +57,21 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+Digital Chart of the World, edition 1, July 1992, US Defense Mapping Agency: [images of the four discs](https://archive.org/details/digital-chart-of-the-world). Some small tables from the disc of Europe and Northern Asia:
+
+- [`DCW/BROWSE/CO/COAREA.AFT`](https://archive.org/download/digital-chart-of-the-world/eurnasia.iso/DCW%2FBROWSE%2FCO%2FCOAREA.AFT) (2,519 bytes)
+- [`DCW/BROWSE/DN/DNLINE.LFT`](https://archive.org/download/digital-chart-of-the-world/eurnasia.iso/DCW%2FBROWSE%2FDN%2FDNLINE.LFT) (1,683 bytes)
+- [`DCW/BROWSE/PP/PPPOINT.PFT`](https://archive.org/download/digital-chart-of-the-world/eurnasia.iso/DCW%2FBROWSE%2FPP%2FPPPOINT.PFT) (15,427 bytes)
+- [`DCW/BROWSE/GR/GRTEXT.TFT`](https://archive.org/download/digital-chart-of-the-world/eurnasia.iso/DCW%2FBROWSE%2FGR%2FGRTEXT.TFT) (569 bytes)
 
 ## Original software
 
-None recorded yet.
+The viewer of the US agency NIMA, VPFVIEW 2.1, for the PC. It stands on the [page about VMap programs](https://mapability.com/info/vmap0_soft.php) of Mapability.
+
+- [`vpfv2132.exe`](https://www.mapability.com/download/nima_muse/vpfv2132.exe) (1,877,141 bytes)
+- [`vpf_view.zip`](https://www.mapability.com/download/nima_muse/vpf_view.zip) (8,710,060 bytes)
+- [`NIMAMUSE213.exe`](https://www.mapability.com/download/nima_muse/NIMAMUSE213.exe) (6,492,477 bytes), NIMA MUSE 2.1
+- [guide to VPFVIEW](https://www.mapability.com/download/nima_muse/VFPView.pdf), June 1996, PDF
 
 ## Related formats
 

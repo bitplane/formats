@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "original software"]
 ---
 
 # With Your Destiny mesh (MSH)
@@ -47,11 +47,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [`5070_bn010401.zip`](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/file/5070_bn010401.zip) (28,451 bytes): a model of the game, from a topic of the XeNTaX forum
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched for the game under its names "With Your Destiny" and "Supreme Destiny". The [first page of its English site](https://web.archive.org/web/20090105164327/http://wydglobal.com/) of January 2009 is saved, but no copy of the installer was found.
 
 ## Related formats
 

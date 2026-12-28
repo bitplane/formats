@@ -7,8 +7,8 @@ extensions: ["viv"]
 mime_types: []
 platforms: ["Windows", "Classic Mac OS"]
 developers: ["Vivo Software"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1997"
+date_basis: "sourced limit: the maker's download page of June 1997"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # VivoActive video (VIV)
@@ -52,7 +52,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [VivoActive Player 2.1](https://archive.org/details/VivoActivePlayer-2), 1997, plug-in for Netscape Navigator, Windows
+- [VivoActive Producer for Microsoft NetShow 2.0](https://archive.org/details/vivoactiveproducerformicrosoftnetshowv20_sw000025), 1997, Windows. This edition is for NetShow; not checked whether it also writes this format
 
 ## Related formats
 
@@ -102,6 +103,6 @@ Others such as `Title`, `Author` and `Copyright` are only shown. FFmpeg skips pi
 
 ## Sources
 
-- Date: no source
+- Date: [Vivo Software, trial of VivoActive Producer 2.0](https://web.archive.org/web/19970605081113/http://www.vivo.com:80/dldv2/dldprod.htm), June 1997 (archived copy)
 - [`vivo.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/vivo.c)
 - [notes on Vivo](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Video/Formats/Vivo/SPEC.md)

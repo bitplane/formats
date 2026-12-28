@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation"]
 ---
 
 # X-COM BDY picture
@@ -49,11 +49,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+From the demo of Terror from the Deep:
+
+- [`UFOGRAPH/MAN_0F0.BDY`](https://archive.org/download/XCOMTerrorfromtheDeep_1020/TFTD.ZIP/UFOGRAPH%2FMAN_0F0.BDY) (4,564 bytes)
+- [`UFOGRAPH/MAN_0F1.BDY`](https://archive.org/download/XCOMTerrorfromtheDeep_1020/TFTD.ZIP/UFOGRAPH%2FMAN_0F1.BDY) (4,681 bytes)
+- [`UFOGRAPH/ICONS.BDY`](https://archive.org/download/XCOMTerrorfromtheDeep_1020/TFTD.ZIP/UFOGRAPH%2FICONS.BDY) (10,635 bytes)
 
 ## Original software
 
-None recorded yet.
+- [X-COM: Terror from the Deep, demo](https://archive.org/details/XCOMTerrorfromtheDeep_1020), MicroProse, 1995, DOS
+- [X-COM: Terror from the Deep](https://archive.org/details/000430-XComTerrorFromTheDeep), DOS
 
 ## Related formats
 

@@ -52,6 +52,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Wikipedia: Wavefront .obj file](https://en.wikipedia.org/wiki/Wavefront_.obj_file)
 - [Just Solve the File Format Problem: Wavefront OBJ](http://fileformats.archiveteam.org/wiki/Wavefront_OBJ)
 - [OBJ_SPEC.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FWAVEOBJ%2FOBJ_SPEC.TXT): description by the maker, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
+- [Wavefront OBJ File Format 4.0](https://archive.org/details/obj_format), July 1994: the maker's own description, scanned, from the manuals of Explore 4.0
 
 ## Samples
 
@@ -59,7 +60,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched for the Advanced Visualizer and for Explore. It has later programs of the joined company Alias|Wavefront, such as [PowerAnimator 8.0](https://archive.org/details/alias-wavefront-poweranimator-8.0-irix) for IRIX.
 
 ## Related formats
 

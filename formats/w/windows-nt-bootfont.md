@@ -7,8 +7,8 @@ extensions: ["bin"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Microsoft"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1999"
+date_basis: "sourced limit: the date of the file on the Japanese disc of Windows 2000, 17 December 1999"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # Windows NT boot screen font (bootfont.bin)
@@ -47,10 +47,11 @@ None recorded.
 ## Samples
 
 - [`topaz.bin`](https://github.com/tehKaiN/nt_bootfont_edit/blob/0b8dd5ab2399e0485bfc1ac9e69735c93daa049e/new_bootfonts/topaz.bin) and [`topaz_plus_stretched.bin`](https://github.com/tehKaiN/nt_bootfont_edit/blob/0b8dd5ab2399e0485bfc1ac9e69735c93daa049e/new_bootfonts/topaz_plus_stretched.bin), made with the editor after a font of the Amiga
+- [`BOOTFONT.BIN`](https://archive.org/download/Win2000ServerSP4JPN/Windows%202000%20Server%20SP4%20%28Japanese%29.iso/BOOTFONT.BIN) (124,866 bytes, December 1999), on the Japanese disc of Windows 2000 Server
 
 ## Original software
 
-None recorded yet.
+- [Windows 2000 Server SP4, Japanese](https://archive.org/details/Win2000ServerSP4JPN), Microsoft, disc image
 
 ## Related formats
 
@@ -79,7 +80,7 @@ A narrow character has 19 bytes in Windows XP and in the Chinese font: its numbe
 
 ## Sources
 
-- Date: no source
+- Date: [Windows 2000 Server SP4, Japanese](https://archive.org/details/Win2000ServerSP4JPN), on archive.org
 - [TrID: `bin-bootfont-nt`](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/b/bin-bootfont-nt.trid.xml)
 - [Windows NT bootfont.bin Editor](https://github.com/tehKaiN/nt_bootfont_edit/blob/0b8dd5ab2399e0485bfc1ac9e69735c93daa049e/README.md)
 - [Notes on the header](https://github.com/tehKaiN/nt_bootfont_edit/blob/0b8dd5ab2399e0485bfc1ac9e69735c93daa049e/doc/bootfonthdr.c)

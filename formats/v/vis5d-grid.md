@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # Vis5D grid file
@@ -61,11 +61,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+In the repository of a viewer for the browser:
+
+- [`hole.v5d`](https://github.com/bytecoder-code/vis5d-web/blob/7790d315d6129f99dc1bf3e0f7fb0c99adab7526/samples/hole.v5d) (143,310 bytes)
+- [`SCHL.v5d`](https://github.com/bytecoder-code/vis5d-web/blob/7790d315d6129f99dc1bf3e0f7fb0c99adab7526/samples/SCHL.v5d) (3,448,298 bytes)
+- [`111695.v5d`](https://github.com/bytecoder-code/vis5d-web/blob/7790d315d6129f99dc1bf3e0f7fb0c99adab7526/samples/111695.v5d) (15,034,598 bytes)
 
 ## Original software
 
-None recorded yet.
+- [Vis5D 1.3.1](https://github.com/VisualIdeation/vis5d--1.3.1/tree/9a1a192c5b8b9a926a749f42752f6abf2f5d6107), source
+- [Vis5d+](https://vis5d.sourceforge.net/), which others carried on from Vis5D 5.2, source
+- [Page of the maker](https://web.archive.org/web/20051230210643/http://www.ssec.wisc.edu:80/~billh/vis5d.html), December 2005 (archived copy). The files it points to were not saved
 
 ## Related formats
 

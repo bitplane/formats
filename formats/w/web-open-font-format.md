@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Web Open Font Format (WOFF)
@@ -46,11 +46,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [`blocks-extraneous-data-001.woff`](https://github.com/w3c/woff/blob/c509acda9b5e4b976b1f07d268c47b67e1430047/woff1/tests/Format/Tests/xhtml1/blocks-extraneous-data-001.woff) (1,348 bytes), one of the W3C's [test files](https://github.com/w3c/woff/tree/c509acda9b5e4b976b1f07d268c47b67e1430047/woff1/tests/Format/Tests/xhtml1). Many of them are broken on purpose
 
 ## Original software
 
-None recorded yet.
+- [sfnt2woff and woff2sfnt](https://github.com/bramstein/sfnt2woff/tree/b4098d5dda521f369008f5c62a6e2388611c0725), source: pack a font as WOFF and unpack it
 
 ## Related formats
 

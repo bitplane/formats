@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # ViewSTL scene VSJ and VSB
@@ -54,11 +54,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+From the tests of the program:
+
+- [`url-scene.vsj`](https://github.com/omrips/viewstl/blob/6981f323e9fd31c02b9743c7c4a2a17f21bdea30/tests/v2/data/url-scene.vsj) (80 bytes)
+- [`legacy-scene.vsb`](https://github.com/omrips/viewstl/blob/6981f323e9fd31c02b9743c7c4a2a17f21bdea30/tests/v2/data/legacy-scene.vsb) (1,355 bytes)
+- [`legacy-multi.vsb`](https://github.com/omrips/viewstl/blob/6981f323e9fd31c02b9743c7c4a2a17f21bdea30/tests/v2/data/legacy-multi.vsb) (123,698 bytes)
 
 ## Original software
 
-None recorded yet.
+- [ViewSTL](https://www.viewstl.com/), the website
+- [ViewSTL plugin](https://github.com/omrips/viewstl/blob/6981f323e9fd31c02b9743c7c4a2a17f21bdea30/README.md), source, MIT licence; the newest [release](https://github.com/omrips/viewstl/releases/tag/v2.0.0-rc.10) is 2.0.0-rc.10 of November 2026
 
 ## Related formats
 

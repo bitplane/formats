@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # WillPlus WIP picture
@@ -59,7 +59,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [I/O Revision II](https://archive.org/details/i-o-revision-ii), Regista, 2006, Windows. GARbro lists I/O among the games of this engine. Not checked that it has this format.
 
 ## Related formats
 

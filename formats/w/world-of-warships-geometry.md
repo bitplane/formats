@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # World of Warships geometry (.geometry)
@@ -52,7 +52,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [World of Warships](https://archive.org/details/WorldOfWarshipsEUVersion), Wargaming, Windows: packages of the European game, version 0.7.10
+- [World of Warships, installer](https://archive.org/details/wows_20241007), Windows, small program that loads the game
+
+Not checked that it has this format.
 
 ## Related formats
 

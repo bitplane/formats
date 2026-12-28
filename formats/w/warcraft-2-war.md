@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "documentation"]
 ---
 
 # Warcraft II archive (WAR)
@@ -46,11 +46,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+From the demo of 1996:
+
+- [`demodata/strdat.war`](https://archive.org/download/WarcraftIiTidesOfDarknessDemo/war2sw108.zip/demodata%2Fstrdat.war) (54,391 bytes)
+- [`demodata/rezdat.war`](https://archive.org/download/WarcraftIiTidesOfDarknessDemo/war2sw108.zip/demodata%2Frezdat.war) (2,374,055 bytes)
+- [`demodata/maindat.war`](https://archive.org/download/WarcraftIiTidesOfDarknessDemo/war2sw108.zip/demodata%2Fmaindat.war) (4,360,157 bytes)
+- [`demodata/snddat.war`](https://archive.org/download/WarcraftIiTidesOfDarknessDemo/war2sw108.zip/demodata%2Fsnddat.war) (10,308,758 bytes)
 
 ## Original software
 
-None recorded yet.
+- [Warcraft II: Tides of Darkness, demo](https://archive.org/details/WarcraftIiTidesOfDarknessDemo), Blizzard Entertainment, 1996, DOS
+- [Warcraft II: Tides of Darkness](https://archive.org/details/msdos_Warcraft_II_-_Tides_of_Darkness_1995), 1995, DOS
 
 ## Related formats
 

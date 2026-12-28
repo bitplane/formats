@@ -7,8 +7,8 @@ extensions: ["geo", "obj"]
 mime_types: []
 platforms: ["Amiga"]
 developers: ["Aegis", "Allen Hastings"]
-first_released: "1988"
-date_basis: "sourced: the year of VideoScape 3D"
+first_released: "<=1987"
+date_basis: "sourced limit: the year of version 1.0 of VideoScape 3D, by its copy on archive.org"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # VideoScape 3D object (GEO)
@@ -53,11 +53,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+From the LightWave 3D 7.5 developer kit, in the source of a game engine:
+
+- [`pyramid.geo`](https://github.com/OpenXRay/xray-15/blob/ad7b68b700d73abf6487675ab5905c06617a714a/cs/sdk/3d_sdk/lw/ver-7.5/sample/vidscape/pyramid.geo) (122 bytes)
+- [`colortest.geo`](https://github.com/OpenXRay/xray-15/blob/ad7b68b700d73abf6487675ab5905c06617a714a/cs/sdk/3d_sdk/lw/ver-7.5/sample/vidscape/colortest.geo) (1,277 bytes)
+- [`ball.geo`](https://github.com/OpenXRay/xray-15/blob/ad7b68b700d73abf6487675ab5905c06617a714a/cs/sdk/3d_sdk/lw/ver-7.5/sample/vidscape/ball.geo) (4,964 bytes)
 
 ## Original software
 
-None recorded yet.
+- [Aegis VideoScape 3D 1.0](https://archive.org/details/Aegis_VideoScape_3D_v1.0_1987_Aegis), Aegis, 1987, Amiga, disk image
 
 ## Related formats
 
@@ -93,3 +97,4 @@ A program from the Amiga's time, `vs2pr`, converts between VideoScape and PageRe
 - [Max Gilead and Paul Bourke: description of the format](https://paulbourke.net/dataformats/geo/)
 - [Blender 2.49: the reader and writer](https://github.com/blender/blender/blob/00f3356d5f4c1705829a959961e4812d7c9a7821/source/blender/blenkernel/intern/exotic.c)
 - [Wikipedia: LightWave 3D](https://en.wikipedia.org/wiki/LightWave_3D)
+- Date: [Aegis VideoScape 3D 1.0](https://archive.org/details/Aegis_VideoScape_3D_v1.0_1987_Aegis), 1987, on archive.org

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # American Vista Atlas / World Vista Atlas picture
@@ -50,7 +50,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [World Vista Atlas](https://archive.org/details/commodore-amiga-cdtv-redump-collection), Amiga CDTV, European disc: the file [`World Vista (Europe).chd`](https://archive.org/download/commodore-amiga-cdtv-redump-collection/World%20Vista%20%28Europe%29.chd) (280,468,066 bytes)
+- [World Vista Atlas for Windows](https://archive.org/details/world-vista-atlas-1992), 1992. Its pictures are DIB files, not this format
 
 ## Related formats
 

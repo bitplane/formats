@@ -7,8 +7,8 @@ extensions: ["cpeg_pc", "gpeg_pc", "cvbm_pc", "gvbm_pc", "cpeg", "gpeg", "cvbm",
 mime_types: []
 platforms: ["Windows", "Xbox 360", "PlayStation 3"]
 developers: ["Volition"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2008"
+date_basis: "sourced limit: a prototype of Saints Row 2 of 15 August 2008"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Volition PEG textures (CPEG and GPEG)
@@ -61,7 +61,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Red Faction: Guerrilla](https://archive.org/details/redump_disc_89075), PlayStation 3, European disc
+- [Saints Row 2](https://archive.org/details/SaintsRow2Aug152008prototype), prototype of 15 August 2008
+- [Red Faction: Armageddon](https://archive.org/details/RedFactionArmageddon20110317), Xbox 360, prototype of 17 March 2011
 
 ## Related formats
 
@@ -138,7 +140,7 @@ Rows go from top to bottom, and apart from the block formats (DXT and BC5) nothi
 
 ## Sources
 
-- Date: no source
+- Date: [Saints Row 2, prototype](https://archive.org/details/SaintsRow2Aug152008prototype), 15 August 2008, on archive.org
 - [Gibbed.Volition, `PegFileV8.cs`](https://github.com/gibbed/Gibbed.Volition/blob/5f921fa3e4f510977939e3342360dcf89ea92150/projects/Gibbed.Volition.FileFormats/PegFileV8.cs)
 - [`PegFileV10.cs`](https://github.com/gibbed/Gibbed.Volition/blob/5f921fa3e4f510977939e3342360dcf89ea92150/projects/Gibbed.Volition.FileFormats/PegFileV10.cs)
 - [`PegFileV13.cs`](https://github.com/gibbed/Gibbed.Volition/blob/5f921fa3e4f510977939e3342360dcf89ea92150/projects/Gibbed.Volition.FileFormats/PegFileV13.cs)

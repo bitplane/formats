@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Voyage Century Online model (GM)
@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Voyage Century Online 0.156](https://archive.org/details/vc_setup_0.156), Windows, installer of the game (2,406,249,648 bytes)
 
 ## Related formats
 

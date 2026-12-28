@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Westwood voxel model (VXL)
@@ -52,7 +52,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Command & Conquer: Tiberian Sun, demo](https://archive.org/details/CommandConquerTiberianSunDemo), Westwood Studios, 1999, Windows, installer
+- [Command & Conquer: Tiberian Sun with Firestorm](https://archive.org/details/official-cn-ctiberian-sun), Windows, the later free release
+- [Command & Conquer: Tiberian Sun](https://archive.org/details/cnc-tiberiansun-nod-108), 1999, Windows, disc image. The files of the game are inside `INSTALL/TIBSUN.MIX`
 
 ## Related formats
 

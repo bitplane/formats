@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched for Vivid and for discs with ray tracing programs. A web search found only descriptions of the program.
 
 ## Related formats
 

@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched for the game. The [site of the maker](https://web.archive.org/web/20101230103540/http://www.bhvr.com/) of December 2010 (archived copy) shows no download on its first page.
 
 ## Related formats
 

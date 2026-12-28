@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Worlds of Ultima font
@@ -50,7 +50,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Worlds of Ultima: The Savage Empire](https://archive.org/details/000102-WorldsOfUltimaTheSavageEmpire), Origin Systems, 1990, DOS, disk images
+- [Ultima Worlds of Adventure 2: Martian Dreams](https://archive.org/details/000071-UltimaWorldsOfAdventure2MartianDreams), 1991, DOS, disk images
 
 ## Related formats
 

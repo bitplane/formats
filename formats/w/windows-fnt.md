@@ -7,8 +7,8 @@ extensions: ["fnt", "fon"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Microsoft"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1985"
+date_basis: "sourced limit: the year of Windows 1.0"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Windows font (FNT, FON)
@@ -56,11 +56,18 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+From the [Windows 3.1 disc with the developer kit](https://archive.org/details/CDRM-871700), 1992:
+
+- [`SDK/WINDEV/BIN/ATRM1111.FNT`](https://archive.org/download/CDRM-871700/WINDOWS_310.iso/SDK%2FWINDEV%2FBIN%2FATRM1111.FNT) (6,446 bytes)
+- [`SDK/WINDEV/BIN/VGASYS.FNT`](https://archive.org/download/CDRM-871700/WINDOWS_310.iso/SDK%2FWINDEV%2FBIN%2FVGASYS.FNT) (5,441 bytes)
+- [`SDK/WINDEV/REDIST/SMALLB.FON`](https://archive.org/download/CDRM-871700/WINDOWS_310.iso/SDK%2FWINDEV%2FREDIST%2FSMALLB.FON) (22,016 bytes)
+- [`WINDOWS/FLAT/8514FIX.FON`](https://archive.org/download/CDRM-871700/WINDOWS_310.iso/WINDOWS%2FFLAT%2F8514FIX.FON) (10,976 bytes)
 
 ## Original software
 
-None recorded yet.
+- [Windows 1.0 Premiere Edition](https://archive.org/details/Win_1.0), Microsoft, 1985, the test version, images of 4 disks
+- [Windows 1.0](https://archive.org/details/win1.0_202203), disk images
+- [Windows 3.1 and its developer kit](https://archive.org/details/CDRM-871700), 1992, disc image
 
 ## Related formats
 
@@ -122,7 +129,7 @@ All numbers are low byte first. Offsets count from the start of the font, not of
 
 ## Sources
 
-- Date: no source
+- Date: [Windows 1.0 Premiere Edition](https://archive.org/details/Win_1.0), 1985, on archive.org
 - [Just Solve the File Format Problem](http://fileformats.archiveteam.org/wiki/FNT_%28Windows_Font%29), which also names Microsoft's manual for Windows 1.03 as the description of version 1 (not opened)
 - [Microsoft: Windows font-file format](https://web.archive.org/web/20120215123301/http://support.microsoft.com/kb/65123)
 - [`fnt.py`](https://github.com/robhagemans/monobit/blob/806eb16420ab541cd10ea76045e25b43cce14eef/monobit/storage/fontformats/microsoft/windows/fnt.py)

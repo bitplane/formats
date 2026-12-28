@@ -55,6 +55,7 @@ None recorded yet.
 ## Original software
 
 None found yet. MobileRead's wiki says that [software for PCs](https://wiki.mobileread.com/wiki/LBook_V3) with tools for the format came with the lBook V3, but gives no copy of it.
+Not found. archive.org was searched for the maker and the readers. The [English site of the maker](https://web.archive.org/web/20071231221002/http://www.jinke.com.cn:80/compagesql/English/index.asp) of December 2007 (archived copy) shows no download on the pages looked at.
 
 ## Related formats
 

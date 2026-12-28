@@ -242,6 +242,7 @@
 | 1985 | [Windows 1.0 Cursor](formats/w/windows-1-0-cursor.md) | cur | icon or cursor | open tool |
 | 1985 | [Windows 1.0 Icon](formats/w/windows-1-0-icon.md) | ico | icon or cursor | open tool |
 | 1985 | [Windows DDB](formats/w/windows-ddb.md) | ddb bmp | raster | open tool |
+| <=1985 | [Windows font (FNT, FON)](formats/w/windows-fnt.md) | fnt fon | game graphics, sprite or bitmap font, vector | open tool |
 | 1985 | [XWD](formats/x/xwd.md) | xwd | raster | library |
 | ~1986 | [Amstrad CPC Advanced OCP Art Studio window](formats/a/amstrad-cpc-advanced-ocp-art-studio-window.md) | win | raster | open tool |
 | 1986 | [Apple IIGS bitmap font](formats/a/apple-iigs-bitmap-font.md) |  | game graphics, sprite or bitmap font | open tool |
@@ -439,6 +440,7 @@
 | ~1987 | [Vector-06C sprite](formats/v/vector-06c-sprite.md) | spr | raster | open tool |
 | <=1987 | [VEF picture (OS-9)](formats/v/vef-os-9-picture.md) | vef |  | open tool |
 | <=1987 | [Ventura Publisher fonts and width tables](formats/v/ventura-publisher-fonts.md) | psf ega vga cga 091 b30 w30 xfn wid vfm | font | original software |
+| <=1987 | [VideoScape 3D object (GEO)](formats/v/videoscape-3d-geo.md) | geo obj | 3D model or scene | open tool |
 | 1987 | [Vision-3D text file](formats/v/vision3d-text.md) | txt | 3D model or scene | original software |
 | <=1987 | [VP-Graphics drawing](formats/v/vp-graphics-vpg.md) | vpg | vector | original software |
 | 1987 | [WOBA](formats/w/woba.md) |  | raster | open tool |
@@ -560,7 +562,6 @@
 | <=1988 | [Ultima V graphics](formats/u/ultima-5-graphics.md) | 16 4 bit ch | raster, game graphics, sprite or bitmap font | open tool |
 | ~1988 | [VariCAD drawing](formats/v/varicad-drawing.md) | dwb bkb | vector | original software |
 | >=1988 | [Verity Image](formats/v/verity-image.md) | vif | raster | closed program only |
-| 1988 | [VideoScape 3D object (GEO)](formats/v/videoscape-3d-geo.md) | geo obj | 3D model or scene | open tool |
 | 1988 | [Vis5D grid file](formats/v/vis5d-grid.md) | v5d | scientific or geospatial | open tool |
 | <=1988 | [Wasteland graphics](formats/w/wasteland-graphics.md) | pic cpa wlf fnt | raster, game graphics, sprite or bitmap font, icon or cursor, animation | open tool |
 | <=1988 | [Watford Video Digitiser picture](formats/w/watford-digitiser.md) |  | raster | open tool |
@@ -1901,6 +1902,7 @@
 | <=1995 | [Virtua Fighter CG Portrait Collection picture](formats/v/virtua-fighter-portrait-collection.md) |  | raster, game graphics, sprite or bitmap font | closed program only |
 | <=1995 | [Virtual Boy tile](formats/v/virtual-boy-tile.md) |  | game graphics, sprite or bitmap font | open tool |
 | <=1995 | [Virtual Stupidity sprite module](formats/v/virtual-stupidity-sprites.md) | vnm 000 | raster, game graphics, sprite or bitmap font | open tool |
+| <=1995 | [VPX1 video (BIING!)](formats/v/vpx1-biing.md) | vpx | animation | open tool |
 | <=1995 | [Warcraft II archive (WAR)](formats/w/warcraft-2-war.md) | war | document, catalogue or container, game graphics, sprite or bitmap font | open tool |
 | 1995 | [Windows Fax cover page (CPE)](formats/w/windows-fax-cover-page.md) | cpe cov | fax or scanned page | unproven decoder only |
 | <=1995 | [Windows scrap file](formats/w/windows-scrap.md) | shs | document, catalogue or container | original software |
@@ -2321,6 +2323,7 @@
 | <=1997 | [VID film (Klondike Moon)](formats/k/klondike-moon-vid.md) | vid | animation | open tool |
 | 1997 | [View3DX object and scene (3DX, SCN)](formats/v/view3dx-3dx.md) | 3dx scn | 3D model or scene | original software |
 | <=1997 | [Visual Labels and Visual Business Cards (VL, VBC)](formats/v/visual-labels.md) | vl vbc | document, catalogue or container | original software |
+| <=1997 | [VivoActive video (VIV)](formats/v/vivo-active-viv.md) | viv | video | open tool |
 | 1997 | [VTP Binary Terrain](formats/v/vtp-binary-terrain.md) | bt | scientific or geospatial | library |
 | ~1997 | [Vue d'Esprit VOB](formats/v/vue-d-esprit-vob.md) | vob mat | raster | original software |
 | ~1997 | [Webshots picture](formats/w/webshots-picture.md) | wbz wb1 wbd wbc wbp | raster | open tool |
@@ -2700,6 +2703,7 @@
 | <=1999 | [Westwood isometric tileset](formats/w/westwood-isometric-tileset.md) | tem sno urb ubn lun des | game graphics, sprite or bitmap font | open tool |
 | <=1999 | [Westwood voxel model (VXL)](formats/w/westwood-vxl.md) | vxl | 3D model or scene | open tool |
 | <=1999 | [Westwood voxel movement (HVA)](formats/w/westwood-hva.md) | hva | animation | open tool |
+| <=1999 | [Windows NT boot screen font (bootfont.bin)](formats/w/windows-nt-bootfont.md) | bin | font | open tool |
 | <=1999 | [WinOSi scene (VMODEL)](formats/w/winosi-vmodel.md) | vmd | 3D model or scene | open tool |
 | <=1999 | [WIPO ST.33 facsimile file](formats/w/wipo-st33.md) | pat | fax or scanned page | closed program only |
 | <=1999 | [X-Stitch pattern (XSW)](formats/x/x-stitch-pattern.md) | xsw | vector | original software |
@@ -2862,6 +2866,7 @@
 | <=2000 | [Uncanny CII picture](formats/u/uncanny-cii.md) | cii | raster | open tool |
 | ~2000 | [VertiZontal Interlacing](formats/v/vertizontal-interlacing.md) | vzi | raster | open tool |
 | 2000 | [Viewpoint scene (MTX and MTS)](formats/v/viewpoint-metastream.md) | mtx mtz mts | 3D model or scene | original software |
+| <=2000 | [Virgin Snow GRA picture](formats/v/virgin-snow-gra.md) | gra | raster | open tool |
 | <=2000 | [Viscosity (VSC)](formats/v/viscosity-vsc.md) | vsc | raster, animation | original software |
 | <=2000 | [VisualWorks BOSS stream](formats/v/visualworks-boss-stream.md) |  | document, catalogue or container | original software |
 | <=2000 | [Westwood BitFont](formats/w/westwood-bitfont.md) | fnt | game graphics, sprite or bitmap font | open tool |
@@ -3973,6 +3978,7 @@
 | 2008 | [Ut Video](formats/u/ut-video.md) |  | video | open tool |
 | <=2008 | [Valkyria ODN picture](formats/v/valkyria-odn-picture.md) |  | raster | open tool |
 | ~2008 | [Vizrt Binary Image (VBN)](formats/v/vizrt-binary-image.md) | vbn | raster | library |
+| <=2008 | [Volition PEG textures (CPEG and GPEG)](formats/v/volition-peg.md) | cpeg_pc gpeg_pc cvbm_pc gvbm_pc cpeg gpeg cvbm gvbm cvbh gvbh | raster, texture, document, catalogue or container, animation | open tool |
 | 2008 | [VP8](formats/v/vp8-video.md) |  | video | open tool |
 | <=2008 | [Walk with Me texture (NTF, XTF)](formats/w/walk-with-me-ntf.md) | ntf xtf | texture, document, catalogue or container | documentation only |
 | <=2008 | [WindowBlinds animation (NWA)](formats/w/windowblinds-animation.md) | nwa | animation | original software |
@@ -4076,6 +4082,7 @@
 | <=2009 | [Twelve Sky model (SOBJECT, MOBJECT)](formats/t/twelve-sky-2-model.md) | sobject mobject tsmdl | 3D model or scene | open tool |
 | <=2009 | [U-Me Soft GRX picture](formats/u/u-me-soft-grx.md) | grx sgx | raster | open tool |
 | <=2009 | [Vanishing Point Exchange (VPE)](formats/p/photoshop-vanishing-point-vpe.md) | vpe | 3D model or scene | original software |
+| <=2009 | [WebEx recording](formats/w/webex-recording.md) | wrf wot | video | open tool |
 | <=2009 | [Zebra TTP font and logotype](formats/z/zebra-ttp-kiosk-printer-font-logo.md) |  | game graphics, sprite or bitmap font, raster | documentation only |
 | <=2010 | [3D World Studio mesh (SMF)](formats/0-9/3d-world-studio-mesh.md) | smf | 3D model or scene | library |
 | <=2010 | [3dMD face scan (TSB)](formats/0-9/3dmd-tsb.md) | tsb | 3D model or scene, scientific or geospatial | original software |
@@ -4836,6 +4843,7 @@
 | 2021 | [TinyVG](formats/t/tinyvg.md) | tvg tvgt | vector | open tool |
 | 2021 | [Tldraw](formats/t/tldraw.md) | tldr | vector | open tool |
 | <=2021 | [ViewSTL scene VSJ and VSB](formats/v/viewstl-scene.md) | vsj vsb | 3D model or scene | open tool |
+| <=2021 | [Vlare OSF and VLR sliced model](formats/v/vlare-osf-vlr.md) | osf vlr | raster | open tool |
 | <=2021 | [Vuforia Engine model (V3D)](formats/v/vuforia-v3d.md) | v3d | 3D model or scene | closed program only |
 | <=2021 | [WRUST Department of Nanometrology](formats/w/wrust-nanometrology.md) | dat | scientific or geospatial | open tool |
 | <=2022 | [3D Sprint compressed STL (CTL)](formats/0-9/3d-sprint-ctl.md) | ctl | 3D model or scene | closed program only |
@@ -6506,7 +6514,6 @@
 |  | [VideoGram (VGM, VG2)](formats/v/videogram-vgm.md) | vgm vg2 vgx | video | unproven decoder only |
 |  | [Videostream VAXL (Optonica)](formats/o/optonica-vaxl.md) | vaxl | video | open tool |
 |  | [VinylMaster document](formats/v/vinylmaster-document.md) | vdoc | vector | original software |
-|  | [Virgin Snow GRA picture](formats/v/virgin-snow-gra.md) | gra | raster | open tool |
 |  | [Virtools composition (NMO, CMO, VMO)](formats/v/virtools-nmo.md) | nmo cmo vmo nms | 3D model or scene | open tool |
 |  | [Virtual TI skin](formats/v/virtual-ti-skin.md) | skn | raster | open tool |
 |  | [VirtualDJ skin](formats/v/virtualdj-skin.md) | zip xml | raster, document, catalogue or container | original software |
@@ -6519,17 +6526,13 @@
 |  | [VivaDesigner colours](formats/v/vivadesigner-colors.md) | xml | vector | open tool |
 |  | [Vividas VIV](formats/v/vividas-viv.md) | viv | video | open tool |
 |  | [Vivien drawing (VVN)](formats/v/vivien-drawing.md) | vvn | 3D model or scene, vector | original software |
-|  | [VivoActive video (VIV)](formats/v/vivo-active-viv.md) | viv | video | open tool |
-|  | [Vlare OSF and VLR sliced model](formats/v/vlare-osf-vlr.md) | osf vlr | raster | open tool |
 |  | [VnMaker encrypted PNG](formats/v/vnmaker-encrypted-png.md) | png | raster | open tool |
-|  | [Volition PEG textures (CPEG and GPEG)](formats/v/volition-peg.md) | cpeg_pc gpeg_pc cvbm_pc gvbm_pc cpeg gpeg cvbm gvbm cvbh gvbh | raster, texture, document, catalogue or container, animation | open tool |
 |  | [VolumeViz large volume data (LDM)](formats/l/ldm-volumeviz.md) | ldm lda fcp | scientific or geospatial | original software |
 |  | [Voxelab FDG sliced model](formats/v/voxelab-fdg.md) | fdg | raster | library |
 |  | [Voxeldance Additive ZIP](formats/v/voxeldance-additive-zip.md) | zip | raster | open tool |
 |  | [Voxeldance Tango sliced model (VDT)](formats/v/voxeldance-tango-vdt.md) | vdt | raster | open tool |
 |  | [VP3 embroidery](formats/v/vp3-embroidery.md) | vp3 | vector | library |
 |  | [VPHybridCAD drawing](formats/v/vphybridcad-rvd.md) | rvd | raster, vector | original software |
-|  | [VPX1 video (BIING!)](formats/v/vpx1-biing.md) | vpx | animation | open tool |
 |  | [VRM avatar](formats/v/vrm.md) | vrm | 3D model or scene | library |
 |  | [VTK legacy file](formats/v/vtk-legacy.md) | vtk | scientific or geospatial, 3D model or scene | library |
 |  | [VTK XML files (VTI, VTP, VTU and others)](formats/v/vtk-xml.md) | vti vtp vtr vts vtu pvti pvtp pvtr pvts pvtu | scientific or geospatial, 3D model or scene | library |
@@ -6537,7 +6540,6 @@
 |  | [WAsP map file](formats/w/wasp-map.md) | map | vector, scientific or geospatial | library |
 |  | [Waveme timing diagram](formats/w/waveme.md) | xml | vector | original software |
 |  | [WeavePoint draft (WPO)](formats/w/weavepoint-draft.md) | wpo | vector | open tool |
-|  | [WebEx recording](formats/w/webex-recording.md) | wrf wot | video | open tool |
 |  | [WebEye wavelet picture (EYE)](formats/w/webeye-wavelet.md) | eye | raster | original software |
 |  | [Webmin theme](formats/w/webmin-theme.md) | wbt wbt.gz | document, catalogue or container, raster | open tool |
 |  | [Well logs (RWL)](formats/w/well-logs-rwl.md) | rwl | raster | closed program only |
@@ -6561,9 +6563,7 @@
 |  | [Winamp modern skin (WAL)](formats/w/winamp-modern-skin.md) | wal | raster, document, catalogue or container | library |
 |  | [Windows account picture](formats/a/accountpicture-ms.md) | accountpicture-ms | document, catalogue or container | open tool |
 |  | [Windows desktop theme](formats/w/windows-desktop-theme.md) | theme themepack deskthemepack | document, catalogue or container | open tool |
-|  | [Windows font (FNT, FON)](formats/w/windows-fnt.md) | fnt fon | game graphics, sprite or bitmap font, vector | open tool |
 |  | [Windows Media Video (ASF)](formats/a/advanced-systems-format.md) | asf wmv dvr-ms xesc | video | open tool |
-|  | [Windows NT boot screen font (bootfont.bin)](formats/w/windows-nt-bootfont.md) | bin | font | open tool |
 |  | [Windows private character bitmaps (EUF)](formats/w/windows-euf.md) | euf tte | game graphics, sprite or bitmap font | original software |
 |  | [Windows Recorded TV Show (WTV)](formats/w/windows-recorded-tv.md) | wtv | video | open tool |
 |  | [Windows visual style](formats/w/windows-visual-style.md) | msstyles | document, catalogue or container | library |

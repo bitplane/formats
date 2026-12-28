@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "documentation", "original software"]
+needs: ["date", "documentation"]
 ---
 
 # Windows Recorded TV Show (WTV)
@@ -48,10 +48,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - FFmpeg's sample collection, [`wtv`](https://samples.ffmpeg.org/wtv/)
+- [`video.wtv`](https://github.com/spacedriveapp/test-files/blob/1efe55ae57b8c57598499d55b5aab0428678dde1/files/video/video.wtv), in a collection of test files
 
 ## Original software
 
-None recorded yet.
+- [Windows Media Center TV Pack 2008](https://archive.org/details/kb-950754), Microsoft, for Windows Vista, 32 and 64 bits
+- [Windows 7 Ultimate SP1](https://archive.org/details/Win7UltSP1CHT), 2011, Chinese, disc images
 
 ## Related formats
 

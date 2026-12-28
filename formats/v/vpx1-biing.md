@@ -5,10 +5,10 @@ also_known_as: ["VPX1 video package", "reLINE VPX1"]
 kinds: ["animation"]
 extensions: ["vpx"]
 mime_types: []
-platforms: []
+platforms: ["DOS"]
 developers: ["reLINE"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1995"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "platform", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # VPX1 video (BIING!)
@@ -50,7 +50,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Biing! Sex, Intrigue and Scalpels](https://archive.org/details/msdos_Biing_Sex_Intrigue_and_Scalpels_1995), reLINE, 1995, DOS
+- [Biing! Sex, Intrigen und Skalpelle](https://archive.org/details/biing-sex-intrigen-und-skalpelle), the German game, version 4, disc image
 
 ## Related formats
 
@@ -95,5 +96,5 @@ A `CODE` stands before each `VIDE`. Each byte of it holds the kinds of two squar
 
 ## Sources
 
-- Date: no source
+- Date: [Biing!](https://archive.org/details/msdos_Biing_Sex_Intrigue_and_Scalpels_1995), 1995, on archive.org
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

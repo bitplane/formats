@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Warcraft III model (MDX, MDL)
@@ -57,11 +57,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [`2539_XemnasPerfectMDL.rar`](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/file/2539_XemnasPerfectMDL.rar) (253,116 bytes): a model as MDL with its textures, made by a player, from a topic of the XeNTaX forum
 
 ## Original software
 
-None recorded yet.
+- [Warcraft III: Reign of Chaos, demo](https://archive.org/details/WarcraftIiiReignOfChaosDemo), Blizzard Entertainment, 2002, Windows, installer
 
 ## Related formats
 

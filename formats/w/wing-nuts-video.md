@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # Video in the DAT files of Wing Nuts
@@ -46,11 +46,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+From the disc of the game:
+
+- [`OPT3.DAT`](https://archive.org/download/wingnuts-softkey-96/WINGNUTS-SOFTKEY-96.ISO/OPT3.DAT) (1,073,152 bytes)
+- [`OPT1.DAT`](https://archive.org/download/wingnuts-softkey-96/WINGNUTS-SOFTKEY-96.ISO/OPT1.DAT) (1,130,496 bytes)
+- [`CRED.DAT`](https://archive.org/download/wingnuts-softkey-96/WINGNUTS-SOFTKEY-96.ISO/CRED.DAT) (2,881,536 bytes)
+- [`FILM1.DAT`](https://archive.org/download/wingnuts-softkey-96/WINGNUTS-SOFTKEY-96.ISO/FILM1.DAT) (6,414,336 bytes)
 
 ## Original software
 
-None recorded yet.
+- [Wing Nuts: Battle in the Sky](https://archive.org/details/wingnuts-softkey-96), Rocket Science Games, SoftKey edition of 1996, disc image
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "original software", "documentation"]
 ---
 
 # Wyko OPD
@@ -49,11 +49,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [`test_1.opd`](https://github.com/fredericjs/surfalize/blob/565bf8e45766eacca8cba658b319af135cd3913b/tests/test_files/test_1.opd) and [`test_2.opd`](https://github.com/fredericjs/surfalize/blob/565bf8e45766eacca8cba658b319af135cd3913b/tests/test_files/test_2.opd) (1,067,668 bytes each), from the tests of surfalize
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched for Wyko and Veeco. The copies of the makers' sites that were looked at ([Wyko, January 1999](https://web.archive.org/web/19990117100638/http://www.wyko.com:80/), [Veeco, December 2008](https://web.archive.org/web/20081221105746/http://www.veeco.com:80/)) show no download on the first page.
 
 ## Related formats
 

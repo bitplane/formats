@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Web Open Font Format 2 (WOFF2)
@@ -46,11 +46,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+From the tests for web browsers:
+
+- [`available-002.woff2`](https://github.com/web-platform-tests/wpt/blob/5967c3ce7f835c31e52b70f2e44d758095873353/css/WOFF2/support/available-002.woff2) (1,868 bytes)
+- [`blocks-extraneous-data-004.woff2`](https://github.com/web-platform-tests/wpt/blob/5967c3ce7f835c31e52b70f2e44d758095873353/css/WOFF2/support/blocks-extraneous-data-004.woff2) (1,430 bytes)
+- [`blocks-extraneous-data-001.woff2`](https://github.com/web-platform-tests/wpt/blob/5967c3ce7f835c31e52b70f2e44d758095873353/css/WOFF2/support/blocks-extraneous-data-001.woff2) (984 bytes, broken on purpose)
 
 ## Original software
 
-None recorded yet.
+- [google/woff2](https://github.com/google/woff2/tree/116d85cea28f27754acda0d0469ff8c0cc92e593), source: packs and unpacks the fonts
 
 ## Related formats
 

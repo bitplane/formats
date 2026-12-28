@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # Worldcraft Rich Map Format (RMF)
@@ -70,7 +70,9 @@ No description by the makers was found. The two sources below agree on version 2
 
 ## Original software
 
-None recorded yet.
+- [Worldcraft and Valve Hammer Editor](https://archive.org/details/goldsrc_worldcraft_valvehammereditor), Windows, collection of versions from 1.0 on
+- [Worldcraft 1.6](https://archive.org/details/wc-16a), 1998, Windows, disc image
+- [Worldcraft 1.6](https://archive.org/details/the-forge-worldcraft-1.6-archive), with files from the site The Forge
 
 ## Related formats
 

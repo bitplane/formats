@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # Virtools composition (NMO, CMO, VMO)
@@ -52,7 +52,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Virtools 4.0](https://archive.org/details/dassault.-systemes.-virtools.-v-4.0), Dassault Systèmes, 2006, Windows, installer
+- [Virtools Web Player 3.5](https://archive.org/details/virtools-web-player-3.5), 2005, Windows: only shows finished scenes
+- [3DVIA Virtools Player 5.0.0.20](https://archive.org/details/3dvia-virtools-player-5.0.0.20), Windows
 
 ## Related formats
 

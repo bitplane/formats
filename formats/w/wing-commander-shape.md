@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Wing Commander shape
@@ -61,7 +61,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Wing Commander with The Secret Missions](https://archive.org/details/001224-WingCommander), Origin Systems, 1990, DOS, disk images
+- [Wing Commander: Armada](https://archive.org/details/msdos_Wing_Commander_Armada_1994), 1994, DOS
 
 ## Related formats
 

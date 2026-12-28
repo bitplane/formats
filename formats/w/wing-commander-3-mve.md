@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software", "documentation"]
+needs: ["samples", "documentation"]
 ---
 
 # Wing Commander III film (MVE)
@@ -50,7 +50,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Wing Commander III: Heart of the Tiger](https://archive.org/details/WingCommanderIIIHeartOfTheTigerUSAEnFrDe), Origin Systems, 1994, DOS, images of the four discs
+- [Wing Commander III, demo](https://archive.org/details/WingCommanderIIIHeartoftheTiger_1020), 1994, DOS. No MVE file is in its list
 
 ## Related formats
 

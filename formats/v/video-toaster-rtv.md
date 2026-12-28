@@ -5,7 +5,7 @@ also_known_as: ["NewTek RTV", "Video Toaster video"]
 kinds: ["video"]
 extensions: ["rtv"]
 mime_types: []
-platforms: []
+platforms: ["Amiga", "Windows"]
 developers: ["NewTek"]
 first_released: ""
 date_basis: "no source"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "platform", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # RTV video (Video Toaster)
@@ -50,7 +50,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Video Toaster NT](https://archive.org/details/video-toaster-software-nt), NewTek, 1999, Windows NT 4 and 2000: images of the program disc and the discs with content. It works only with the first Video Toaster card for the PC
+- [Video Toaster 4.2](https://archive.org/details/video-toaster-v4.2), 1997, Amiga, disc image
+- [Video Toaster 4.0](https://archive.org/details/video-toaster-v4.0), 1995, Amiga, disc image
+
+Not checked which of them writes this format.
 
 ## Related formats
 

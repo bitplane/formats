@@ -7,8 +7,8 @@ extensions: ["wrf", "wot"]
 mime_types: []
 platforms: ["Windows", "macOS"]
 developers: ["WebEx", "Cisco"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2009"
+date_basis: "sourced limit: the date of the saved player for the Mac, 9 December 2009"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # WebEx recording
@@ -51,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [WebEx Player for Mac OS X on PowerPC](https://web.archive.org/web/20100116163526/http://welcome.webex.com/client/T26L/mac/powerpc/webexplayer_ppc.dmg), December 2009 (archived copy, 1,593,017 bytes), from the maker's [download page](https://web.archive.org/web/20091221121644/http://www.webex.com:80/downloadplayer.html)
+
+No saved copy of the player for Windows was found.
 
 ## Related formats
 
@@ -118,6 +120,6 @@ Areas include left and top but not right and bottom. Drawing happens only inside
 
 ## Sources
 
-- Date: no source
+- Date: [`webexplayer_ppc.dmg`](https://web.archive.org/web/20100116163526/http://welcome.webex.com/client/T26L/mac/powerpc/webexplayer_ppc.dmg), 9 December 2009 (archived copy)
 - Maker: <https://en.wikipedia.org/wiki/WebEx>
 - [`webExRecording.txt`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2avi/webExRecording/webExRecording.txt)

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # West Gate NBMP picture
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Mahjong Mokushiroku Remix](https://archive.org/details/mahjong-mokushiroku-remix), West Gate, 2000, Windows, for adults. Not checked that it has this format. Changed copy: patched for newer Windows and with menus in English; no unchanged copy was found
 
 ## Related formats
 

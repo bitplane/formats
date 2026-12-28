@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched for WITec. The maker's [download page](https://web.archive.org/web/20120615003632/http://www.witec.de:80/en/download/) of June 2012 (archived copy) has papers and pictures; no program was seen there.
 
 ## Related formats
 

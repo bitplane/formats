@@ -5,10 +5,10 @@ also_known_as: ["Vlare Open File Format", ".osf", ".vlr"]
 kinds: ["raster"]
 extensions: ["osf", "vlr"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Vlare"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2021"
+date_basis: "sourced limit: the maker's repository of the format was started in December 2021"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Vlare OSF and VLR sliced model
@@ -47,6 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [OSFFile.cs](https://github.com/sn4k3/UVtools/blob/4eb28698ad397d59f911b93c8e1d9e914ee6a0cf/UVtools.Core/FileFormats/OSFFile.cs): the layout, with comments on the fields
 - [VlrRleCodec.cs](https://github.com/sn4k3/UVtools/blob/4eb28698ad397d59f911b93c8e1d9e914ee6a0cf/UVtools.Core/FileFormats/VlrRleCodec.cs): the picture coding of VLR
+- [OSF](https://github.com/vlare3d/OSF/blob/c3abdbe28e8278528bd19ebe7109545618ce79e8/README.md): the maker's own description, with [source that writes the file](https://github.com/vlare3d/OSF/blob/c3abdbe28e8278528bd19ebe7109545618ce79e8/src/OsfEncoder.cpp)
 
 ## Samples
 
@@ -54,7 +55,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [VlareSlicer 2.3.1](https://github.com/mypeopoly/vlare/releases/tag/VlareSlicer_V2.3.1_win64), Peopoly, February 2025, Windows
 
 ## Related formats
 
@@ -99,7 +100,7 @@ UVtools takes a 0D as the start of a run only if no 0A or 0B follows it, because
 
 ## Sources
 
-- Date: no source
+- Date: [vlare3d/OSF](https://github.com/vlare3d/OSF), first commit of 16 December 2021
 - [UVtools](https://github.com/sn4k3/UVtools/blob/4eb28698ad397d59f911b93c8e1d9e914ee6a0cf/README.md)
 - [OSFFile.cs](https://github.com/sn4k3/UVtools/blob/4eb28698ad397d59f911b93c8e1d9e914ee6a0cf/UVtools.Core/FileFormats/OSFFile.cs)
 - [VlrRleCodec.cs](https://github.com/sn4k3/UVtools/blob/4eb28698ad397d59f911b93c8e1d9e914ee6a0cf/UVtools.Core/FileFormats/VlrRleCodec.cs)
