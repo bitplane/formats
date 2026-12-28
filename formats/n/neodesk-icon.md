@@ -57,7 +57,10 @@ None found besides the [wiki page](https://fileformats.archiveteam.org/wiki/NeoD
 
 ## Original software
 
-None recorded yet.
+The program was not found. Archive.org has papers about it, but the titles searched there gave no disk. The address gribnif.com no longer exists, and the web archive lists no program from it.
+
+- [NeoDesk 3 manual](https://archive.org/details/atari-neodesk-3-manuel-francais), 1991, in French
+- [NeoDesk 3 flyer](https://archive.org/details/GribnifNeoDesk3Flyer1990Images), 1990
 
 ## Related formats
 

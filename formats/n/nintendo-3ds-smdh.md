@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Nintendo 3DS icon file (SMDH)
@@ -49,11 +49,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Badge Arcade Themes](https://archive.org/details/body_lz_202401): a folder for each theme with a file `info.smdh`, such as `Badge Arcade Themes/ACNL - Festive Fun/info.smdh`
+- [CTR-SDK 11.6.1](https://archive.org/details/ctr-sdk_11_6_1): `CTR-SDK/SDK/ctr_sdk/resources/banner/Default.icn` has the size of such a file (14,016 bytes)
 
 ## Original software
 
-None recorded yet.
+- [Nintendo 3DS SDK, CTR-SDK 11.6.1](https://archive.org/details/ctr-sdk_11_6_1): the development kit that Nintendo gave to makers of games. Nintendo did not publish it
+- [FBI](https://archive.org/details/fbi.-3dsx) (Nintendo 3DS): a program by users, as a `.3dsx` file
+
+None of them was opened for this page.
 
 ## Related formats
 

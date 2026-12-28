@@ -7,8 +7,8 @@ extensions: ["btx"]
 mime_types: []
 platforms: ["PlayStation Vita"]
 developers: ["Nippon Ichi Software"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2016"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The game was not found on archive.org, only [scans of its cover, card and leaflet](https://archive.org/details/yuusha-shisu) (Nippon Ichi Software, February 2016, PlayStation Vita).
 
 ## Related formats
 
@@ -83,6 +83,6 @@ Format 0 is 32 bits (red, green, blue, alpha), 1 is 24 bits (blue, green, red), 
 
 ## Sources
 
-- Date: no source
+- Date: [scans of the game's cover](https://archive.org/details/yuusha-shisu), dated 25 February 2016. The format may be older
 - [Kuriimu2, `BTX.cs`](https://github.com/FanTranslatorsInternational/Kuriimu2/blob/6babcdc3562975f445f258f0b7f1d9bd8e5e2a83/plugins/NipponIchiSoftware/plugin_yuusha_shisu/Images/BTX.cs)
 - [`BtxSupport.cs`](https://github.com/FanTranslatorsInternational/Kuriimu2/blob/6babcdc3562975f445f258f0b7f1d9bd8e5e2a83/plugins/NipponIchiSoftware/plugin_yuusha_shisu/Images/BtxSupport.cs)

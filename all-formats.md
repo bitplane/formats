@@ -2054,6 +2054,7 @@
 | <=1996 | [Normality DAS textures](formats/n/normality-das.md) | das | texture | open tool |
 | ~1996 | [NSIDC sea ice concentration grid](formats/n/nsidc-sea-ice-grid.md) | bin | scientific or geospatial, raster | library |
 | <=1996 | [NTitler font](formats/n/ntitler-nfont.md) | nfont | vector, font | original software |
+| <=1996 | [Object File Format (Geomview OFF)](formats/o/object-file-format-off.md) | off | 3D model or scene | open tool |
 | 1996 | [Odyssey: The Legend of Nemesis SHPS shapes](formats/o/odyssey-shps.md) | rsrc | game graphics, sprite or bitmap font | open tool |
 | 1996 | [Ovation Pro (DPD)](formats/o/ovation-pro.md) | dpd dps | document, catalogue or container | open tool |
 | <=1996 | [Packed FLC film (Stargunner)](formats/s/stargunner-flc.md) |  | animation | open tool |
@@ -2257,6 +2258,7 @@
 | <=1997 | [NACDraw document](formats/n/nacdraw.md) | nac | vector, animation | original software |
 | <=1997 | [NIF (NetImmerse and Gamebryo)](formats/n/nif.md) | nif kf kfa nifcache nft item cat bto btr rdt nif_wii | 3D model or scene, texture, animation | open tool |
 | <=1997 | [Nikita NAV](formats/n/nikita-nav.md) | nav | video, animation | nothing found |
+| <=1997 | [Ninell NAF](formats/n/ninell-naf-animation.md) | naf | animation | open tool |
 | 1997 | [OmniForm](formats/o/omniform.md) | ofm | raster, vector | original software |
 | 1997 | [Open CASCADE vector font (MFT)](formats/o/open-cascade-mft-font.md) | mft | vector | open tool |
 | ~1997 | [OziExplorer map / OZF](formats/o/oziexplorer-map-ozf.md) | ozf2 ozf3 map | scientific or geospatial | open tool |
@@ -3598,6 +3600,7 @@
 | ~2005 | [MSN Messenger wink](formats/m/msn-messenger-wink.md) | mco mct | animation, document, catalogue or container | open tool |
 | <=2005 | [Nanostray texture (TEX.)](formats/n/nanostray-tex.md) | tex | texture | documentation only |
 | <=2005 | [Nanosurf NID and EZD](formats/n/nanosurf-nid.md) | nid ezd | scientific or geospatial | open tool |
+| <=2005 | [Nendo model](formats/n/nendo-model.md) | ndo | 3D model or scene | open tool |
 | ~2005 | [NPZ (Npic)](formats/n/npz-npic.md) | npz | scientific or geospatial | open tool |
 | <=2005 | [OGRE mesh and skeleton](formats/o/ogre-mesh-and-skeleton.md) | mesh skeleton | 3D model or scene, animation | open tool |
 | <=2005 | [Oleg's RWB format (RWB)](formats/o/olegs-rwb.md) | rwb | 3D model or scene | closed program only |
@@ -4101,6 +4104,7 @@
 | <=2010 | [Commander: Conquest of the Americas model (S3D)](formats/c/commander-conquest-americas-s3d.md) | s3d | 3D model or scene | closed program only |
 | <=2010 | [Compact Shared Document (CSD)](formats/c/compact-shared-document.md) | csd | document, catalogue or container | original software |
 | <=2010 | [CompeGPS raster map (RMAP)](formats/c/compegps-rmap.md) | rmap rtmap cdem | scientific or geospatial, document, catalogue or container | open tool |
+| <=2010 | [CTGD texture (Memory Tales: Time Travel)](formats/n/nns-ctgd.md) | tgd ctgd | texture | open tool |
 | <=2010 | [Deadly Premonition XPC textures](formats/d/deadly-premonition-xpc.md) | xpc | raster, texture, document, catalogue or container | open tool |
 | <=2010 | [Diner Dash texture (Wii)](formats/d/diner-dash-wii-texture.md) | texture_wii | texture | nothing found |
 | <=2010 | [DME GDEF](formats/d/dme-gdef.md) | gdf | scientific or geospatial | open tool |
@@ -4286,6 +4290,7 @@
 | <=2011 | [Techland RPACK texture](formats/t/techland-rpack-texture.md) | rpack | texture | open tool |
 | <=2011 | [The Last Dance model (MESH)](formats/l/last-dance-mesh.md) | mesh | 3D model or scene | closed program only |
 | <=2011 | [Touhou Sky Arena model (MDL)](formats/t/touhou-sky-arena-model.md) | mdl | 3D model or scene | open tool |
+| <=2011 | [TXF texture (Disgaea 4)](formats/n/nippon-ichi-txf.md) | txf | texture | open tool |
 | ~2011 | [Ventana BIF slide](formats/v/ventana-bif-slide.md) | bif | scientific or geospatial | library |
 | <=2011 | [Virtual textures of Rage (.pages)](formats/r/rage-virtual-texture.md) | pages page vmtr | texture | original software |
 | <=2011 | [Virtual Tuning model (GEO, MAT)](formats/v/virtual-tuning-geo.md) | geo mat | 3D model or scene | closed program only |
@@ -4498,6 +4503,7 @@
 | ~2014 | [Meta Raster Format (NASA MRF)](formats/m/meta-raster-format.md) | mrf | scientific or geospatial | open tool |
 | <=2014 | [Moonlight Creator RAW (MLRAW)](formats/m/moonlight-creator-mlraw.md) | mlraw | 3D model or scene | closed program only |
 | >=2014 | [Nintendo Badge Arcade badge (PRBS, CABS)](formats/n/nintendo-badge-arcade.md) | prb cab | raster, icon or cursor | open tool |
+| <=2014 | [Nippon Ichi NMT texture](formats/n/nippon-ichi-nmt.md) | nmt | raster, texture | open tool |
 | <=2014 | [Oasys (BND, FWD, GWB)](formats/o/oasys-bnd-fwd-gwb.md) | bnd fwd gwb | scientific or geospatial | closed program only |
 | <=2014 | [ObEd model (OBJ)](formats/o/obed-obj.md) | obj | 3D model or scene | closed program only |
 | ~2014 | [Olympus OIR](formats/o/olympus-oir.md) | oir poir mpoir | scientific or geospatial | open tool |
@@ -4596,6 +4602,7 @@
 | 2016 | [Adobe Dimension document](formats/a/adobe-dimension-dn.md) | dn | 3D model or scene, document, catalogue or container | original software |
 | <=2016 | [BrickLink Studio model](formats/b/bricklink-studio-io.md) | io | 3D model or scene | open tool |
 | <=2016 | [Bruker composite file](formats/b/bruker-bcf.md) | bcf | scientific or geospatial | open tool |
+| <=2016 | [BTX texture (Yuusha Shisu)](formats/n/nippon-ichi-btx.md) | btx | texture | open tool |
 | <=2016 | [Carmageddon: Max Damage TDX texture](formats/c/carmageddon-max-damage-tdx.md) | tdx | texture | open tool |
 | <=2016 | [Casio calculator picture and animation (C2P, C2B, G3P, G4P)](formats/c/casio-calculator-picture.md) | c2p c2b g3p g4p | raster, animation | open tool |
 | 2016 | [Clip Studio Paint (CLIP)](formats/c/clip-studio-paint.md) | clip | raster | open tool |
@@ -5184,7 +5191,6 @@
 |  | [Browser theme (extension)](formats/b/browser-extension-theme.md) | xpi crx | document, catalogue or container | open tool |
 |  | [Bruker ParaVision 2dseq](formats/b/bruker-2dseq.md) |  | scientific or geospatial | library |
 |  | [BSPlayer skin](formats/b/bsplayer-skin.md) | bsz | raster, document, catalogue or container | original software |
-|  | [BTX texture (Yuusha Shisu)](formats/n/nippon-ichi-btx.md) | btx | texture | open tool |
 |  | [Building the Great Wall of China MPT and JPT pictures](formats/g/great-wall-mpt.md) | mpt jpt | raster, game graphics, sprite or bitmap font, document, catalogue or container | open tool |
 |  | [BYOND icon (DMI)](formats/b/byond-dmi.md) | dmi | game graphics, sprite or bitmap font, animation, icon or cursor | library |
 |  | [ByteMap font (BMF)](formats/b/bytemap-font.md) | bmf | game graphics, sprite or bitmap font | open tool |
@@ -5289,7 +5295,6 @@
 |  | [CsWare GDT](formats/c/csware-gdt.md) | gdt da1 | game graphics, sprite or bitmap font | open tool |
 |  | [CTF MRI (MRI)](formats/c/ctf-mri.md) | mri | scientific or geospatial | open tool |
 |  | [CTFF picture (CTF)](formats/c/ctff-ctf.md) | ctf | raster | open tool |
-|  | [CTGD texture (Memory Tales: Time Travel)](formats/n/nns-ctgd.md) | tgd ctgd | texture | open tool |
 |  | [CTX 10 texture (Kadokawa)](formats/k/kadokawa-ctx.md) | ctx | texture | open tool |
 |  | [Cubic Player animation (CPANI)](formats/c/cubic-player-animation.md) | dat | animation | open tool |
 |  | [Cubit facet file (FAC)](formats/c/cubit-facet.md) | fac | 3D model or scene, scientific or geospatial | original software |
@@ -5954,7 +5959,6 @@
 |  | [NEC PC-PR201 printer graphics](formats/n/nec-pc-pr201.md) |  | raster | open tool |
 |  | [NekoNyan sliced PNG](formats/n/nekonyan-png.md) | png | raster | open tool |
 |  | [Nemesis compressed tiles (Mega Drive)](formats/n/nemesis-compressed-tiles.md) | nem | raster, game graphics, sprite or bitmap font | open tool |
-|  | [Nendo model](formats/n/nendo-model.md) | ndo | 3D model or scene | open tool |
 |  | [Neotion recording (TRP)](formats/n/neotion-trp.md) | trp | video | closed program only |
 |  | [NetBSD wsfont](formats/n/netbsd-wsfont.md) | wsf h | game graphics, sprite or bitmap font | open tool |
 |  | [New Super Mario Bros. U tileset](formats/n/new-super-mario-bros-u-tileset.md) | sarc | texture, document, catalogue or container | open tool |
@@ -5968,7 +5972,6 @@
 |  | [NIB picture (Color Computer 3)](formats/n/nib-coco-3-picture.md) | nib |  | open tool |
 |  | [Nikon Elements TIFF](formats/n/nikon-elements-tiff.md) | tif tiff | raster, scientific or geospatial | open tool |
 |  | [Nikon EZ-C1 TIFF](formats/n/nikon-ez-c1-tiff.md) | tif tiff | raster, scientific or geospatial | open tool |
-|  | [Ninell NAF](formats/n/ninell-naf-animation.md) | naf | animation | open tool |
 |  | [Nintendo 3DS HOME Menu theme](formats/n/nintendo-3ds-home-menu-theme.md) | bin | texture, document, catalogue or container | open tool |
 |  | [Nintendo Anime Channel texture (3DST)](formats/n/nintendo-anime-channel-3dst.md) | 3dst | texture | open tool |
 |  | [Nintendo console font (BRFNT, BCFNT, BFFNT)](formats/n/nintendo-bffnt.md) | bffnt bcfnt brfnt brfna | game graphics, sprite or bitmap font | open tool |
@@ -5991,7 +5994,6 @@
 |  | [Nintendo Wii opening banner](formats/n/nintendo-wii-opening-banner.md) | bnr app | animation, texture | open tool |
 |  | [Nintendo Wii particle effects (BREFF)](formats/n/nintendo-wii-breff.md) | breff | animation | open tool |
 |  | [Nippon Ichi NLTX texture](formats/n/nippon-ichi-nltx.md) | nltx | texture | open tool |
-|  | [Nippon Ichi NMT texture](formats/n/nippon-ichi-nmt.md) | nmt | raster, texture | open tool |
 |  | [NIRVANA tiles (ZX Spectrum)](formats/n/nirvana-tiles-zx-spectrum.md) | btile wtile | game graphics, sprite or bitmap font | open tool |
 |  | [NITRO-CHARACTER files (NCG, NCL, NSC, NCE)](formats/n/nintendo-ds-nccg.md) | ncg ncl nsc nce | game graphics, sprite or bitmap font | open tool |
 |  | [NKT texture (Konami)](formats/k/konami-nkt.md) | nkt | texture | nothing found |
@@ -6014,7 +6016,6 @@
 |  | [Nyx image bank](formats/n/nyx-image-bank.md) |  | game graphics, sprite or bitmap font | original software |
 |  | [O2 Interactive packed picture (RunL)](formats/o/o2-interactive-runl.md) |  | raster | nothing found |
 |  | [Obfuscated OpenType font](formats/o/obfuscated-opentype-font.md) | odttf | font | library |
-|  | [Object File Format (Geomview OFF)](formats/o/object-file-format-off.md) | off | 3D model or scene | open tool |
 |  | [OCAD map](formats/o/ocad-map.md) | ocd | vector, scientific or geospatial | open tool |
 |  | [Ocarina RED picture](formats/o/ocarina-red.md) | red | raster | open tool |
 |  | [OGC Web Map Context (CML)](formats/o/ogc-web-map-context.md) | cml xml | scientific or geospatial, document, catalogue or container | documentation only |
@@ -6468,7 +6469,6 @@
 |  | [Turbo Cross design (TBX)](formats/t/turbo-cross-pattern.md) | tbx | vector | closed program only |
 |  | [Twixl article and publication](formats/t/twixl-article-publication.md) | article publication | document, catalogue or container | original software |
 |  | [TWS picture or icon (MetaGraphics)](formats/t/tws-icon.md) | icn | icon or cursor | nothing found |
-|  | [TXF texture (Disgaea 4)](formats/n/nippon-ichi-txf.md) | txf | texture | open tool |
 |  | [TXFL/LFXT texture (The Urbz, The Sims 2, Pitfall)](formats/e/edge-of-reality-texture.md) | txfl tgq | raster, texture | open tool |
 |  | [TXG, XGTL and CBG textures (PlayStation Portable)](formats/p/psp-txg.md) | txg | texture | open tool |
 |  | [TXP texture set (Hatsune Miku: Project Diva)](formats/p/project-diva-txd.md) | txd txi bin | texture | open tool |

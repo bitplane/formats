@@ -7,8 +7,8 @@ extensions: ["ndo"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Nichimen Graphics"]
-first_released: ""
-date_basis: ""
+first_released: "<=2005"
+date_basis: "sourced limit: the year of the shareware version 1.5"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software", "date"]
+needs: ["samples", "date"]
 ---
 
 # Nendo model
@@ -55,7 +55,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Nendo 1.5, shareware](https://archive.org/details/nendo-1-5-setup) (Izware, 2005, Windows). It cannot save
+- [Nendo 1.5, full version](https://archive.org/details/nendo-15) (Izware, Windows): a RAR file
+
+None of them was opened for this page.
 
 ## Related formats
 

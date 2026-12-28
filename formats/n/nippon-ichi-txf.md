@@ -7,8 +7,8 @@ extensions: ["txf"]
 mime_types: []
 platforms: ["PlayStation 3", "PlayStation Vita", "PlayStation 4", "Windows"]
 developers: ["Nippon Ichi Software"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2011"
+date_basis: "sourced limit: the year of Disgaea 4"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # TXF texture (Disgaea 4)
@@ -51,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Makai Senki Disgaea 4](https://archive.org/details/redump_disc_61293) (Nippon Ichi Software, PlayStation 3): the Japanese disc
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -86,6 +88,6 @@ Numbers have the high byte first.
 
 ## Sources
 
-- Date: no source
+- Date: [Wikipedia, Disgaea 4](https://en.wikipedia.org/wiki/Disgaea_4): the game came out in February 2011. The format may be older
 - [Scarlet, `TXF.cs`](https://github.com/xdanieldzd/Scarlet/blob/8d9e9cd34f6563da4a0f9b8797c3a1dd35542a4c/Scarlet.IO.ImageFormats/TXF.cs)
 - [Disgaea Modding Knowledge, textures](https://github.com/Sean13128/Disgaea-Modding-Knowledge/blob/548c51d9b5fa8af1ec1996642382bc55fa0f5f8e/formats/textures.md)

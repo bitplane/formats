@@ -7,8 +7,8 @@ extensions: ["naf"]
 mime_types: []
 platforms: []
 developers: ["Ninell"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1997"
+date_basis: "sourced limit: the date of a file on a cover disc"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "original software"]
 ---
 
 # Ninell NAF
@@ -46,11 +46,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None found yet.
+- [Secret Service, cover disc 59A](https://archive.org/details/secretservice_cdrom_59a), June 1998: `Cd/Ninell/MOVIE.NAF`
+- [Secret Service, cover disc 63](https://archive.org/details/secretservice_cdrom_63), November 1998: `Cd/Ninell/MOVIE.NAF`, with the same date and size
 
 ## Original software
 
-None found yet.
+The program that made the animations was not found. The sources name no program.
 
 ## Related formats
 
@@ -75,4 +76,4 @@ None recorded yet.
 ## Sources
 
 - <https://wiki.multimedia.cx/index.php/NAF>
-- Date: no source
+- Date: the file list of [Secret Service disc 59A](https://archive.org/details/secretservice_cdrom_59a) gives 12 September 1997 for `MOVIE.NAF`

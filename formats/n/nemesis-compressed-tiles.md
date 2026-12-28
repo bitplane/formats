@@ -52,7 +52,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Sonic the Hedgehog](https://archive.org/details/sonic1rev1) (Sega, Mega Drive), revision 1
+- [Sonic the Hedgehog, prototype](https://archive.org/details/sonic1prototype_bin) (Mega Drive)
+- [Sonic the Hedgehog 3](https://archive.org/details/sonic3_bin) (Sega, Mega Drive)
+
+The sources name no game, so it isn't known whether these have such files. None of them was opened for this page.
 
 ## Related formats
 

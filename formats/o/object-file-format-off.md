@@ -7,8 +7,8 @@ extensions: ["off"]
 mime_types: []
 platforms: ["Unix", "Windows", "macOS"]
 developers: ["The Geometry Center"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1996"
+date_basis: "sourced limit: the date of the Geomview manual"
 registry_ids:
   just_solve: "OFF"
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Object File Format (Geomview OFF)
@@ -58,11 +58,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Shapes that come with Geomview](https://github.com/geomview/geomview/tree/1d6759ec9771fbc6bdc71ec79b7a5a28711cd9fd/data/geom), such as [`cube.off`](https://github.com/geomview/geomview/blob/1d6759ec9771fbc6bdc71ec79b7a5a28711cd9fd/data/geom/cube.off) and [`dodec.off`](https://github.com/geomview/geomview/blob/1d6759ec9771fbc6bdc71ec79b7a5a28711cd9fd/data/geom/dodec.off)
 
 ## Original software
 
-None recorded yet.
+- [Geomview 1.8.1](http://geomview.sourceforge.io/download.html) (Unix): the maker's page with the source and Linux packages
+- [Geomview](https://github.com/geomview/geomview/tree/1d6759ec9771fbc6bdc71ec79b7a5a28711cd9fd): source of June 2019
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -100,7 +103,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [OOGL file formats, from the Geomview manual](https://paulbourke.net/dataformats/oogl/), October 1996
 - [OOGL file formats, from the Geomview manual, October 1996](https://paulbourke.net/dataformats/oogl/)
 - [Geomview's reader](https://github.com/geomview/geomview/blob/1d6759ec9771fbc6bdc71ec79b7a5a28711cd9fd/src/lib/gprim/polylist/plload.c)
 - [Assimp's reader](https://github.com/assimp/assimp/blob/b4af70c194cb7a8d35a3f32e8fe464c28e9a6809/code/AssetLib/OFF/OFFLoader.cpp)

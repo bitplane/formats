@@ -46,6 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [lextfile.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/lextfile.c), Gwyddion's reader, in a copy of its source on GitHub
 - [lext.py](https://github.com/fredericjs/surfalize/blob/565bf8e45766eacca8cba658b319af135cd3913b/surfalize/file/lext.py), the reader of surfalize
+- [Installation manual for the LEXT OLS4100 software 3.1.8](https://wiki.nanofab.ucsb.edu/w/images/0/01/LEXT_OLS4100_InstallManual_Ver.3.1.8_offline.pdf), at the University of California, Santa Barbara. It was not opened for this page
 
 ## Samples
 
@@ -53,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. A search of the titles on archive.org gave nothing. The maker's pages on olympus-ims.com and evidentscientific.com could not be read.
 
 ## Related formats
 

@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles on archive.org gave nothing. The web archive's list of nonius.nl has three small programs, none of them for this camera by its name; the list of nonius.com could not be read.
 
 ## Related formats
 

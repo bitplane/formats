@@ -52,7 +52,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [New Super Mario Bros.](https://archive.org/details/new-super-mario-bros._202408) (Nintendo, 2006, Nintendo DS)
+- [Picross 3D, demo](https://archive.org/details/picross-3-d-y-6-ue-01-00) (Nintendo, Nintendo DS), American
+
+The sources name no game, so it isn't known whether these have such files. None of them was opened for this page.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Nintendo THP film
@@ -45,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - FFmpeg, [`thp.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/thp.c): reader of the file
 - FFmpeg, [`mjpegdec.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/mjpegdec.c): the pictures
 - FFmpeg, [`adpcm.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/adpcm.c): the sound
+- [Nintendo Wii SDK documentation](https://archive.org/details/wii-sdk): `Wii SDK.zip` has the maker's own paper `THP.pdf`. It was not opened for this page
 
 ## Samples
 
@@ -52,7 +53,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Mario Kart Wii](https://archive.org/details/mario-kart-wii-usa-en-fr-es_202406) (Nintendo, 2008, Wii), American
+- [Super Mario Sunshine](https://archive.org/details/super-mario-sunshine-usa) (Nintendo, 2002, GameCube), American
+- [Full Revolution SDK](https://archive.org/details/rvl_sdk): the development kit for the Wii. Nintendo did not publish it
+
+Which of them have such films was not looked at. None of them was opened for this page.
 
 ## Related formats
 

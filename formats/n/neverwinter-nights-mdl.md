@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Neverwinter Nights model (MDL)
@@ -52,11 +52,13 @@ Torlack's text was worked out from the files, not published by BioWare.
 
 ## Samples
 
-None recorded yet.
+- [Tilesets from DVD Gamer, October 2002](https://archive.org/details/nwn-tilesets-dvd-gamer-oct-2002): five sets made by players, as `.hak` packages. The models are inside the packages
 
 ## Original software
 
-None recorded yet.
+- [Neverwinter Nights](https://archive.org/details/Nova_NeverwinterNightsRev1_USA) (Windows): the three American discs
+
+It was not opened for this page.
 
 ## Related formats
 

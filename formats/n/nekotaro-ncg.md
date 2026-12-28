@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles of the known games were searched on archive.org without success. The web archive's list of the maker's site could not be read.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "date", "original software"]
+needs: ["samples", "date"]
 ---
 
 # NeoX mesh
@@ -53,7 +53,11 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+- [Onmyoji 1.0.2](https://archive.org/details/onmyoji-1.0.2-ios-7.1) (NetEase, September 2016, iPhone). Changed copy: decrypted; no unchanged copy was found
+- [Onmyoji 1.0.15](https://archive.org/details/com.netease.onmyoji-iOS8.0-1.0.15) (NetEase, iPhone). Changed copy: decrypted; no unchanged copy was found
+- [Onmyoji 1.8.13](https://archive.org/details/decrypt-download-com.netease.onmyoji.gb) (NetEase, iPhone). Changed copy: decrypted; no unchanged copy was found
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # TX2 and TXP textures (Nippon Ichi Software)
@@ -53,7 +53,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Phantom Brave, prototype of 10 June 2004](https://archive.org/details/PhantomBraveJun102004prototype) (PlayStation 2)
+- [Phantom Brave, prototype of 25 June 2004](https://archive.org/details/PhantomBraveJun252004prototype) (PlayStation 2)
+- [Disgaea 2, prototype of 26 June 2006](https://archive.org/details/Disgaea2CursedMemoriesJun262006prototype) (PlayStation 2)
+- [Disgaea 2: Dark Hero Days](https://archive.org/details/disgaea-2-dark-hero-days) (PlayStation Portable)
+
+None of them was opened for this page.
 
 ## Related formats
 

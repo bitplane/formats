@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # BFRES textures (FTEX)
@@ -48,11 +48,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Splatoon, unpacked](https://archive.org/details/splatoon_202511): packed `.szs` archives in the folder `base files/content/Model`. That they hold such files is taken from the folder's name
 
 ## Original software
 
-None recorded yet.
+- [Splatoon, showfloor demo](https://archive.org/details/splatoon_202402) (Nintendo, 2015, Wii U)
+- [Splatoon](https://archive.org/details/splatoon_202511) (Nintendo, Wii U). Changed copy: unpacked; an unchanged full game was not found
+- [Mario Kart 8 Deluxe, demo for shops](https://archive.org/details/mk8d-kiosk-demo) (Nintendo, Nintendo Switch)
+
+None of them was opened for this page.
 
 ## Related formats
 

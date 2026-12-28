@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Nastran bulk data
@@ -52,11 +52,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Input files of NASTRAN-95](https://github.com/nasa/NASTRAN-95/tree/65e29e9db7b21a02bb42e723afa74fa7635ed765/inp): the folder `inp`, with files such as [`d01000a.inp`](https://github.com/nasa/NASTRAN-95/blob/65e29e9db7b21a02bb42e723afa74fa7635ed765/inp/d01000a.inp)
 
 ## Original software
 
-None recorded yet.
+- [NASTRAN-95](https://github.com/nasa/NASTRAN-95/tree/65e29e9db7b21a02bb42e723afa74fa7635ed765) (NASA): the source of NASA's own version, on NASA's page on GitHub
+
+It was not opened for this page.
 
 ## Related formats
 

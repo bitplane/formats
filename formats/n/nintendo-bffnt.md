@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Nintendo console font (BRFNT, BCFNT, BFFNT)
@@ -49,11 +49,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [CTR-SDK 11.6.1](https://archive.org/details/ctr-sdk_11_6_1): four `.bcfnt` fonts in `CTR-SDK/SDK/ctr_sdk/resources/shareddata/data/font`, such as `std/cbf_std.bcfnt`
+- [Splatoon, unpacked](https://archive.org/details/splatoon_202511): `base files/content/Font/BmpFont_US.szs`, a packed archive with fonts by its name
 
 ## Original software
 
-None recorded yet.
+- [Mario Kart Wii](https://archive.org/details/mario-kart-wii-usa-en-fr-es_202406) (Nintendo, 2008, Wii), American
+- [Splatoon](https://archive.org/details/splatoon_202511) (Nintendo, Wii U). Changed copy: unpacked; an unchanged full game was not found
+- [Mario Kart 8 Deluxe, demo for shops](https://archive.org/details/mk8d-kiosk-demo) (Nintendo, Nintendo Switch)
+- [Nintendo 3DS SDK, CTR-SDK 11.6.1](https://archive.org/details/ctr-sdk_11_6_1): the development kit that Nintendo gave to makers of games. Nintendo did not publish it
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Nintendo DS banner
@@ -56,11 +56,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [MoonShell 2.10](https://archive.org/details/Moonshell-V2_10): a program by users, with `.nds` files such as `moonshl2.nds`. Every such file has room for a banner
 
 ## Original software
 
-None recorded yet.
+- [New Super Mario Bros.](https://archive.org/details/new-super-mario-bros._202408) (Nintendo, 2006, Nintendo DS)
+- [Picross 3D, demo](https://archive.org/details/picross-3-d-y-6-ue-01-00) (Nintendo, Nintendo DS), American
+- [Nintendo DS SDK](https://archive.org/details/NintendoDSSDK), with `TWL_Banner_Viewer_1_0_2_0.zip`: tools that Nintendo gave to makers of games but did not publish
+
+None of them was opened for this page.
 
 ## Related formats
 

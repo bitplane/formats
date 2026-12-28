@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Wii save banner (WIBN)
@@ -44,14 +44,18 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [WiiBrew: Savegame Files](https://wiibrew.org/wiki/Savegame_Files): `data.bin` with the banner part
 - [ROM Properties: wii_banner.h](https://github.com/GerbilSoft/rom-properties/blob/238f54b984ccf4128ee83c81f7a99be1a9b98a22/src/libromdata/Console/wii_banner.h): the structure
+- [Nintendo Wii SDK documentation](https://archive.org/details/wii-sdk): `Wii SDK.zip` has the maker's paper `IconBanner_Specification.pdf`. It was not opened for this page
 
 ## Samples
 
-None recorded yet.
+- [Saved games of the Wii](https://archive.org/details/wii-saves-not-mine): `wii saves not mine.zip` has 38 folders, each with a file `banner.bin`
 
 ## Original software
 
-None recorded yet.
+- [Mario Kart Wii](https://archive.org/details/mario-kart-wii-usa-en-fr-es_202406) (Nintendo, 2008, Wii), American
+- [New Super Mario Bros. Wii](https://archive.org/details/new-super-mario-bros-wii_202509) (Nintendo, 2009, Wii), American
+
+None of them was opened for this page.
 
 ## Related formats
 

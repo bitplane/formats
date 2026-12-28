@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # NIF (NetImmerse and Gamebryo)
@@ -68,7 +68,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [The Elder Scrolls III: Morrowind, Game of the Year Edition](https://archive.org/details/the-elder-scrolls-iii-morrowind-goty) (Bethesda, 2002, Windows)
+- [The Elder Scrolls IV: Oblivion](https://archive.org/details/oblivionnl) (Bethesda, 2006, Windows): DVD image, English game with a Dutch cover
+- [Sid Meier's Civilization IV](https://archive.org/details/Nova_SidMeiersCivilizationIVUSA) (Windows): the two American discs
+
+None of them was opened for this page.
 
 ## Related formats
 

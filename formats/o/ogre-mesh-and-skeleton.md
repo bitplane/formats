@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # OGRE mesh and skeleton
@@ -54,11 +54,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Models that come with OGRE](https://github.com/OGRECave/ogre/tree/f68c2328a5e954b0ad589a60f2dde2760102f5b2/Samples/Media), such as [`building_exterior.mesh`](https://github.com/OGRECave/ogre/blob/f68c2328a5e954b0ad589a60f2dde2760102f5b2/Samples/Media/PCZAppMedia/building_exterior.mesh)
 
 ## Original software
 
-None recorded yet.
+- [OGRE SDK 14.6.5](https://www.ogre3d.org/download/sdk) (Windows): the maker's page with the kit
+- [OGRE, tools](https://www.ogre3d.org/download/tools): the maker's page with exporters and converters
+- [Torchlight](https://archive.org/details/torchlight-v1.0-2009-runic-encore-dvd) (Runic Games, 2009, Windows): a game made with the engine
+
+None of them was opened for this page.
 
 ## Related formats
 

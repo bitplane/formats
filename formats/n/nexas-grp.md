@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation"]
 ---
 
 # NeXAS GRP picture
@@ -54,11 +54,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Baldr Bullet Revellion](https://archive.org/details/baldr-bullet-revellion): has `.grp` files such as `BBREVELLION/BMP/ADV/CHR_00.grp`
+- [Baldr Fist](https://archive.org/details/baldrfist): has `.grp` files such as `BALFIS/AdvGrp/op/OP_02.grp`; whether files of this age are already of this kind isn't known
 
 ## Original software
 
-None recorded yet.
+- [Baldr Force EXE](https://archive.org/details/ps-2-c-00000-baldr-force-exe-japan-ps-2-classic) (PlayStation 2), Japanese. Changed copy: converted for the PlayStation 3; no unchanged copy was found
+- [Baldr Fist](https://archive.org/details/baldrfist) (GIGA, December 1999, Windows)
+- [Baldr Bullet Revellion](https://archive.org/details/baldr-bullet-revellion) (GIGA, September 2006, Windows)
+
+The two Windows games are for adults. None of them was opened for this page.
 
 ## Related formats
 

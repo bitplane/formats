@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The films of the console's online shop were not found on archive.org.
 
 ## Related formats
 

@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Final Fantasy III](https://archive.org/details/nds-final-fantasy-iii) (Square Enix, Nintendo DS)
+
+[Wikipedia](https://en.wikipedia.org/wiki/Mobiclip) names this game among those with video by the maker. Whether it is this kind isn't known. The maker's encoder was not found on archive.org. It was not opened for this page.
 
 ## Related formats
 

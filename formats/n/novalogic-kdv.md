@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # KDV video (NovaLogic)
@@ -54,11 +54,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Armored Fist](https://archive.org/details/Armored_Fist_1994_Nova_Logic): the folder `FISTDATA` has films such as `EWIN.KDV`, `TITLE.KDV` and `WCAMP.KDV`, all of October 1994
 
 ## Original software
 
-None recorded yet.
+- [Armored Fist](https://archive.org/details/Armored_Fist_1994_Nova_Logic) (NovaLogic, 1994, DOS): disc
+- [Comanche: Maximum Overkill](https://archive.org/details/001397-ComancheMaximumOverkill) (NovaLogic, 1993, DOS): floppy disks
+- [Comanche CD](https://archive.org/details/msdos_Comanche_CD_1994) (NovaLogic, 1994, DOS)
+- [Armored Fist 2](https://archive.org/details/Nova_ArmoredFist2_USA) (NovaLogic): the American disc
+- [F-22 Raptor](https://archive.org/details/F-22_Raptor_1997_Nova_Logic) (NovaLogic, 1997, Windows): disc
+
+None of them was opened for this page.
 
 ## Related formats
 

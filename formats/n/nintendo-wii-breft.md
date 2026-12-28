@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # BREFT effect textures (Wii)
@@ -53,7 +53,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Mario Kart Wii](https://archive.org/details/mario-kart-wii-usa-en-fr-es_202406) (Nintendo, 2008, Wii), American
+- [New Super Mario Bros. Wii](https://archive.org/details/new-super-mario-bros-wii_202509) (Nintendo, 2009, Wii), American
+- [New Super Mario Bros. Wii](https://archive.org/details/smnp-01_202510) (Nintendo, Wii), European
+- [Full Revolution SDK](https://archive.org/details/rvl_sdk): the development kit for the Wii, with the library NW4R. Nintendo did not publish it
+
+None of them was opened for this page.
 
 ## Related formats
 

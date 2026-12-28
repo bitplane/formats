@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Normality DAS textures
@@ -52,7 +52,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Normality](https://archive.org/details/normality_usa_pc) (Gremlin, 1996, DOS): the American disc
+- [Normality](https://archive.org/details/Normality_1996_Gremlin_DE) (Gremlin, 1996, DOS): the German disc
+
+None of them was opened for this page.
 
 ## Related formats
 

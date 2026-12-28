@@ -52,7 +52,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+The program was not found. Archive.org has papers about NEOchrome, but the titles searched there gave no disk of it:
+
+- [NEOchrome manual](https://archive.org/details/neochrome-atari), 1986
+- [NEOchrome flyer](https://archive.org/details/Atari_NEOchrome_flyer_1985), 1985
 
 ## Related formats
 

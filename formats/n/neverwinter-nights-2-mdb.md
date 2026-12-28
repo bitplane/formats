@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Neverwinter Nights 2 model (MDB)
@@ -53,7 +53,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Neverwinter Nights 2](https://archive.org/details/Nova_NeverwinterNights2USA) (Windows): the American discs
+
+It was not opened for this page.
 
 ## Related formats
 

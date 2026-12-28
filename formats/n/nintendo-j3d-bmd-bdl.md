@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software", "date"]
+needs: ["samples", "date"]
 ---
 
 # Nintendo J3D model (BMD, BDL)
@@ -59,7 +59,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Super Mario Sunshine](https://archive.org/details/super-mario-sunshine-usa) (Nintendo, 2002, GameCube), American
+- [The Legend of Zelda: The Wind Waker](https://archive.org/details/legend-of-zelda-the-the-wind-waker-usa.-7z) (Nintendo, 2003, GameCube), American
+
+None of them was opened for this page.
 
 ## Related formats
 

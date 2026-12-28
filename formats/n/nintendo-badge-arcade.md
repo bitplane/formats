@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation"]
 ---
 
 # Nintendo Badge Arcade badge (PRBS, CABS)
@@ -46,11 +46,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Badge Arcade data](https://archive.org/details/badge-arcade-data): the machines and badges that the program loaded from Nintendo, such as `USA/v130/allbadge_v130.dat`
+- [3DS badges](https://archive.org/details/3-ds-badges.-7z): a collection of the badges
 
 ## Original software
 
-None recorded yet.
+- [Nintendo Badge Arcade](https://archive.org/details/nintendo-badge-arcade) (Nintendo, Nintendo 3DS): the first version and an update. Changed copy: decrypted; no unchanged copy was found
+
+It was not opened for this page.
 
 ## Related formats
 

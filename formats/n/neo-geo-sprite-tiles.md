@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Neo Geo sprite tiles
@@ -54,7 +54,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [The King of Fighters '95](https://archive.org/details/King_of_Fighters_95_NGCD-084_SNK_Neo_Geo_CD) (SNK, September 1995, Neo Geo CD)
+- [Samurai Spirits](https://archive.org/details/NGCD-0850_SNK_Neo_Geo_CD) (SNK, 1997, Neo Geo CD), Japanese
+- [Metal Slug 4](https://archive.org/details/metal-slug-4-neogeo-wad) (Neo Geo, made for the Wii's Virtual Console)
+
+How the tiles are stored on the discs and in the Wii file was not looked at. None of them was opened for this page.
 
 ## Related formats
 

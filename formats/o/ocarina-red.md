@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The title of the known game, Stay ~Anata no Tonari ni~, was searched on archive.org and with one web search. The web archive's lists of two likely addresses could not be read.
 
 ## Related formats
 

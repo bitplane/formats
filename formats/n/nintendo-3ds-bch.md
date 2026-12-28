@@ -54,7 +54,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Mario Kart 7](https://archive.org/details/mario-kart-7-usa-en-fr-es-rev-1-decrypted.-3ds) (Nintendo, Nintendo 3DS), American. Changed copy: decrypted; no unchanged copy was found
+- [Animal Crossing: New Leaf](https://archive.org/details/3-ds-0493-animal-crossing-new-leaf-usa.-3ds) (Nintendo, Nintendo 3DS), American
+- [Fire Emblem Awakening](https://archive.org/details/fire-emblem-awakening-legit-cia) (Nintendo 3DS)
+
+The sources name no game, so it isn't known whether these have such files. None of them was opened for this page.
 
 ## Related formats
 

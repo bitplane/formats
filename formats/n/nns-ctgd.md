@@ -7,8 +7,8 @@ extensions: ["tgd", "ctgd"]
 mime_types: []
 platforms: ["Nintendo DS"]
 developers: ["Most Wanted Entertainment"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2010"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The shops sold the game as Mystery Tales: Time Travel; the readers call it Memory Tales. Neither name was found among the titles on archive.org. The site mwe.hu, tried as the maker's, only shows a note that it is being rebuilt.
 
 ## Related formats
 
@@ -71,6 +71,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Worthplaying, news of 30 July 2010](https://worthplaying.com/article/2010/7/30/news/75882-mystery-tales-time-travel-nds-announced): the game is announced for September 2010
 - [Kuriimu2, `Ctgd.cs`](https://github.com/FanTranslatorsInternational/Kuriimu2/blob/6babcdc3562975f445f258f0b7f1d9bd8e5e2a83/plugins/MostWantedEntertainment/plugin_most_wanted_ent/Images/Ctgd.cs)
 - [Kuriimu, `CTGD.cs`](https://github.com/IcySon55/Kuriimu/blob/ebfbf8de50755cc32a7e1ea4aee394628d49d3d2/src/image/image_ctgd/CTGD.cs)
