@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Pure3D file (P3D)
@@ -59,7 +59,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [The Simpsons: Hit & Run](https://archive.org/details/the-simpsons-hit-run_202107) (Windows, 2003)
+- [Another copy](https://archive.org/details/The_Simpsons_Hit_and_Run) (three CDs)
+- [Prototype 2](https://store.steampowered.com/app/115320/) at Steam (Windows, 2012)
 
 ## Related formats
 

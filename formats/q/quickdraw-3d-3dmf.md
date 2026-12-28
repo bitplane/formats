@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # QuickDraw 3D Metafile (3DMF)
@@ -59,7 +59,10 @@ Quesa's source code has a folder of [example models](https://github.com/jwwalker
 
 ## Original software
 
-None recorded yet.
+- [StudioPro Blitz 1.75](https://archive.org/details/studiopro-blitz) (Power Macintosh, 1995) by Strata. Its text calls it the first product that fully supports QuickDraw 3D.
+- [QuickDraw 3D Library for Macintosh Common Lisp](https://archive.org/details/mcl-qd3d) (1998), for programmers
+
+QuickDraw 3D itself was not found as an item of its own on the Internet Archive.
 
 ## Related formats
 

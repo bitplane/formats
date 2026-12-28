@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+RAL's own package, RAL Digital, was not found. The Internet Archive was searched by its name, and a web search was made. A [page of Graphisoft](https://dl.graphisoft.com/ftp/techsupport/downloads/goodies17/ReadMe/RALColourSystem/00_RAL_Colours.htm) describes the old package. Today RAL offers [colour libraries](https://www.ral-farben.de/en/ral-digital-colour-library) for other programs to download; its page does not name `.bcs` files.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["pvrTexture"]
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # PVR Texture (Sega Dreamcast)
@@ -65,7 +65,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Katana SDK, release 9](https://archive.org/details/sega-dreamcast-katana-sdk-r-9-installer-cd-rip.-7z), Sega's development kit for the Dreamcast, without a year
+- [Several Katana SDKs](https://archive.org/details/official-katana-sdks)
+
+Whether these copies hold the programs for PVR pictures was not checked.
 
 ## Related formats
 

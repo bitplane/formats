@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # Reflections animation (ANI)
@@ -48,11 +48,14 @@ None found from the maker.
 
 ## Samples
 
-None recorded yet.
+The [CD of Reflections 3.05 light](https://archive.org/details/reflections_20210324) has animations, by its file list, for example `BLOKAD3D.ANI` and `ENTERP.ANI` in the folder `GALERIE/ANIM`.
 
 ## Original software
 
-None recorded yet.
+- [Amiga Reflections](https://archive.org/details/amiga-reflections) (book with disks, German, 1989)
+- [Reflections Animator](https://archive.org/details/reflections-animator) (book with disks, German, 1991)
+- [Amiga Reflections 3.0](https://archive.org/details/amiga-reflections-3.0) (German, 1995)
+- [Reflections 3.05 light](https://archive.org/details/reflections_20210324) (CD, German, 1995)
 
 ## Related formats
 

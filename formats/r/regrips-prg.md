@@ -7,8 +7,8 @@ extensions: ["prg", "brg"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Regrips"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2002"
+date_basis: "sourced limit: the year of a game that has it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation"]
 ---
 
 # Regrips PRG and BRG picture
@@ -49,11 +49,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+The [files of the game ひまわり](https://archive.org/details/20260923_20260923_1247) are listed one by one on the Internet Archive: 40 `.prg` files in the folder `hdat_a`, such as `tan_01.prg`, and `.brg` files, such as `cursor0.brg`.
 
 ## Original software
 
-None recorded yet.
+- [ひまわり](https://archive.org/details/himawari_202609) (Himawari; Windows, CD, 2002), a game for adults
+- [its last patch](https://archive.org/details/himawari_regrips_20260927_20260927_0557), October 2002
 
 ## Related formats
 
@@ -70,5 +71,5 @@ The file has no header of its own. Every byte of the inner picture is combined w
 
 ## Sources
 
-- Date: no source
+- Date: [ひまわり](https://archive.org/details/20260923_20260923_1247), 30 August 2002
 - [GARbro, `ImagePRG.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/Legacy/Regrips/ImagePRG.cs)

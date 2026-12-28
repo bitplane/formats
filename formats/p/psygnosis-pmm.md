@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # PMM video (Psygnosis)
@@ -46,11 +46,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- FFmpeg's sample collection, [`krazy-ivan-pmm`](https://samples.ffmpeg.org/game-formats/krazy-ivan-pmm/)
+- [dexvert samples: psygnosisMultiMedia](https://sembiance.com/fileFormatSamples/video/psygnosisMultiMedia/)
+- The [demo of Krazy Ivan](https://archive.org/details/IVANDEMO) and the [CD of Area 51](https://archive.org/details/area-51-1996-windows-95) have `.PMM` films, by their file lists
 
 ## Original software
 
-None recorded yet.
+- [Krazy Ivan Demo](https://archive.org/details/IVANDEMO) (1996)
+- [Krazy Ivan](https://archive.org/details/KRAZYIVAN_ITA) (PC, Italian edition, 1996)
+- [Area 51](https://archive.org/details/area-51-1996-windows-95) (Windows 95, 1996)
+- [Maximum Force](https://archive.org/details/maximum-force-1997-windows-95) (Windows 95, 1997)
 
 ## Related formats
 

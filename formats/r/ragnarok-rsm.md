@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Ragnarok Online model (RSM)
@@ -62,7 +62,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Ragnarok Online:
+
+- [Several setup programs for Windows](https://archive.org/details/iRO_ver12.0) (the international version 4.0, 12.0 and Korean ones)
+- [Game download](https://renewal.playragnarok.com/downloads/clientdownload.aspx) at the American site of the maker
 
 ## Related formats
 

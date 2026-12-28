@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Re-Volt model (PRM) and world (W)
@@ -52,7 +52,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Re-Volt Demo](https://archive.org/details/Re-Volt) (Windows, 1999)
+- [Several demos](https://archive.org/details/re-volt-pc-demos-1999) (Windows, 1999)
+- [CD of the game](https://archive.org/details/cdrom_ReVolt_CD1)
+- [Re-Volt](https://store.steampowered.com/app/287310/) at Steam (new edition, 2022)
 
 ## Related formats
 

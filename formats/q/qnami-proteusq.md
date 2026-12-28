@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["scientific or geospatial"]
 extensions: ["dat"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Qnami"]
 first_released: ""
 date_basis: "no source"
@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The program is LabQ, which runs the microscope [ProteusQ](https://qnami.ch/portfolio/proteusq/). It is built on the open source program Qudi. The microscope also comes with a Windows program for the scanning head. There is a [brochure](https://qnami.ch/wp-content/uploads/2020/06/Brochure-ProteusQ_202012_min.pdf). The maker offers no download on this page.
 
 ## Related formats
 

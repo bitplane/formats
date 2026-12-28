@@ -7,8 +7,8 @@ extensions: ["ebm"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Gravity"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2002"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Ragnarok Online guild emblem (EBM)
@@ -51,7 +51,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Ragnarok Online:
+
+- [Several setup programs for Windows](https://archive.org/details/iRO_ver12.0) (the international version 4.0, 12.0 and Korean ones)
+- [Game download](https://renewal.playragnarok.com/downloads/clientdownload.aspx) at the American site of the maker
 
 ## Related formats
 
@@ -70,6 +73,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: <https://en.wikipedia.org/wiki/Ragnarok_Online>
 - [Ragnarok Research Lab: EBM](https://ragnarokresearchlab.github.io/file-formats/ebm/)
 - [`Gr2Monster.cpp`](https://github.com/Sziadan/open-midgard/blob/9fc8f193299a1def861fad38b1e3c276bc5190ee/src/world/Gr2Monster.cpp)

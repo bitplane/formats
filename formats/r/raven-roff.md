@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Raven ROFF (rotation and origin file)
@@ -56,7 +56,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Jedi Outcast Demo](https://archive.org/details/jk2demo) (Windows, 10 May 2002)
+- [Star Wars Jedi Knight II: Jedi Outcast](https://store.steampowered.com/app/6030/) at Steam
+- [Star Wars Jedi Knight: Jedi Academy](https://store.steampowered.com/app/6020/) at Steam
 
 ## Related formats
 

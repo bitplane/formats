@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["video"]
 extensions: ["yop"]
 mime_types: []
-platforms: []
+platforms: ["DOS"]
 developers: ["Psygnosis"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1997"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "platform", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Psygnosis YOP film
@@ -47,11 +47,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- FFmpeg's sample collection, [`yop`](https://samples.ffmpeg.org/game-formats/yop/)
+- [dexvert samples: psygnosisYOP](https://sembiance.com/fileFormatSamples/video/psygnosisYOP/)
 
 ## Original software
 
-None recorded yet.
+- [The City of Lost Children Demo](https://archive.org/details/CityChld_zip) (1997)
+- [Another demo](https://archive.org/details/Lost_Children_demo) (1997)
+- [The City of Lost Children](https://archive.org/details/tco-lc) (PC, Italian, English and Spanish, 1997)
 
 ## Related formats
 
@@ -134,6 +137,6 @@ This rests on one reader. No search for a second one was made.
 
 ## Sources
 
-- Date: no source
+- Date: <https://en.wikipedia.org/wiki/The_City_of_Lost_Children_(video_game)>
 - FFmpeg, [`yop.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/yop.c): the name of the maker
 - [`yop.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/yop.c)

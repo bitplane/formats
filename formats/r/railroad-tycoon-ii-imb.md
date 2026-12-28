@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Railroad Tycoon II picture
@@ -54,7 +54,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Railroad Tycoon II Demo](https://archive.org/details/SETUPEX) (Windows, 1998)
+- [Railroad Tycoon II: Platinum Edition](https://archive.org/details/rt-2-platinum) (Windows, 2001)
+- [Railroad Tycoon II](https://store.steampowered.com/app/7620/) at Steam
 
 ## Related formats
 

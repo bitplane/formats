@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Quake III MD3
@@ -50,11 +50,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [dexvert samples: quake3Model](https://sembiance.com/fileFormatSamples/poly/quake3Model/)
 
 ## Original software
 
-None recorded yet.
+- [Quake III Arena Demo](https://archive.org/details/Q3A-Demo) (Windows, 1999)
+- [Quake III: Team Arena Demo](https://archive.org/details/QuakeIiiTeamArenaDemo) (2000)
+- [Quake III Arena](https://archive.org/details/Quake_III_Arena_Id_Software_1999) (CD, 1999)
+- [Quake III Arena](https://store.steampowered.com/app/2200/) at Steam (1999)
 
 ## Related formats
 

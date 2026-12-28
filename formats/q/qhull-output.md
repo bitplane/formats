@@ -5,7 +5,7 @@ also_known_as: ["Qhull OFF", "Qhull Mathematica"]
 kinds: ["3D model or scene"]
 extensions: ["txt", "m"]
 mime_types: []
-platforms: []
+platforms: ["Windows", "Unix"]
 developers: ["C. B. Barber", "The Geometry Center"]
 first_released: "<=1993"
 date_basis: "sourced limit: copyright notice in the source, from 1993"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # Qhull output files (OFF, Mathematica, Maple, Geomview)
@@ -62,11 +62,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+Qhull comes with the results of its own tests, for example [q_test-ok.txt](https://github.com/qhull/qhull/blob/d1c2fc0caa5f644f3a0f220290d4a868c68ed4f6/eg/q_test-ok.txt) and [q_benchmark-ok.txt](https://github.com/qhull/qhull/blob/d1c2fc0caa5f644f3a0f220290d4a868c68ed4f6/eg/q_benchmark-ok.txt).
 
 ## Original software
 
-None recorded yet.
+- [Qhull 2020.2](http://www.qhull.org/download/) for Windows and Unix, from its makers
 
 ## Related formats
 

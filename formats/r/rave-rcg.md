@@ -56,7 +56,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No game was found as an item of its own. The Internet Archive was searched by maker, and no site of the makers was found.
 
 ## Related formats
 

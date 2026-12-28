@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Quake II cinematic (CIN)
@@ -47,11 +47,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [dexvert samples: quake2Cinematic](https://sembiance.com/fileFormatSamples/video/quake2Cinematic/)
 
 ## Original software
 
-None recorded yet.
+- [Quake II Demo](https://archive.org/details/QuakeII_1020) (Windows, 1997)
+- [Quake II](https://store.steampowered.com/app/2320/) at Steam (1997)
 
 ## Related formats
 

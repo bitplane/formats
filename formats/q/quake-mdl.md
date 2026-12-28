@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Quake MDL
@@ -50,11 +50,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [dexvert samples: quakeModel](https://sembiance.com/fileFormatSamples/poly/quakeModel/)
 
 ## Original software
 
-None recorded yet.
+- [Quake: Episode 1, shareware 1.01](https://archive.org/details/quake-episode-1-shareware) (CD, 1996)
+- [Quake Shareware Disc](https://archive.org/details/quake-sw) (1996)
+- [Quake](https://store.steampowered.com/app/2310/) at Steam (1996)
 
 ## Related formats
 

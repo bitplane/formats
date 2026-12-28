@@ -7,8 +7,8 @@ extensions: ["cmp"]
 mime_types: []
 platforms: ["Atari ST", "Atari STE"]
 developers: ["Hans-Joachim Berndt"]
-first_released: "1992"
-date_basis: "sourced"
+first_released: "<=1992"
+date_basis: "sourced limit: the year given by the ArchiveTeam wiki"
 registry_ids:
   just_solve: "Public Painter"
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["publicPainter"]
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: ["date", "original software"]
 ---
 
 # Public Painter
@@ -53,7 +53,7 @@ The layout below comes from RECOIL.
 
 ## Original software
 
-None recorded yet.
+The program was not found. The Internet Archive was searched by the name of the program. AtariUpToDate names collections of public domain disks that have it, such as [ST-Computer PD 081](https://atariuptodate.de/en/7032/public-painter-pd), and lists [version 2.1](https://atariuptodate.de/en/567/public-painter) as a program that was sold.
 
 ## Related formats
 
@@ -65,7 +65,7 @@ The first byte is a marker. The second gives the height: 0 for 640x400, 200 for 
 
 ## Open questions and notes
 
-None recorded yet.
+- The ArchiveTeam wiki gives 1992. AtariUpToDate lists a version 0.1 of the program with the date [1 January 1987](https://atariuptodate.de/en/7032/public-painter-pd), so the format may be older.
 
 ## Sources
 

@@ -6,7 +6,7 @@ kinds: ["animation"]
 extensions: ["fmv"]
 mime_types: []
 platforms: ["Windows"]
-developers: ["Psygnosis"]
+developers: ["Attention to Detail", "Psygnosis"]
 first_released: "<=1999"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Reaper video (Rollcage)
@@ -46,11 +46,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+The [CD of Rollcage](https://archive.org/details/rollcage-pc) has the films, by its file list, for example `DISK1/ROLLCAGE/MOVIES/ATD.FMV`.
 
 ## Original software
 
-None recorded yet.
+- [Rollcage Demo](https://archive.org/details/RollcageDemo) (Windows, 1999)
+- [Rollcage](https://archive.org/details/rollcage-pc) (Windows, 1999)
 
 ## Related formats
 

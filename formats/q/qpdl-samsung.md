@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["printers"]
 developers: ["Samsung"]
-first_released: "<=2006"
-date_basis: "sourced limit: the copyright line of foo2zjs's decoder"
+first_released: "<=2005"
+date_basis: "sourced limit: the year of a driver for a printer that uses it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # QPDL and SPL (Samsung)
@@ -60,7 +60,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Samsung ML-2010 Series Laser Printer Driver 1.19](https://archive.org/details/samsungml2010serieslaserprinterdriver119_jc4600258a) (CD, 2005). SpliX's list of printers has the ML-2010.
 
 ## Related formats
 
@@ -138,3 +138,4 @@ For the packings 11, 13 and 15 the data starts with the signature 09 AB CD EF, i
 - [algo0x11.cpp](https://github.com/OpenPrinting/splix/blob/5e1d28fdf03b27bac2fe01f0f8bdab8be1b8e516/src/algo0x11.cpp)
 - [tools/algo0x11.cpp](https://github.com/OpenPrinting/splix/blob/5e1d28fdf03b27bac2fe01f0f8bdab8be1b8e516/tools/algo0x11.cpp)
 - [Undocumented Printing](http://web.archive.org/web/2015/http://www.undocprint.org/formats/page_description_languages/qpdl)
+- Date: [driver of the ML-2010](https://archive.org/details/samsungml2010serieslaserprinterdriver119_jc4600258a), and the list of printers of [SpliX](https://github.com/OpenPrinting/splix/blob/5e1d28fdf03b27bac2fe01f0f8bdab8be1b8e516/README.md)

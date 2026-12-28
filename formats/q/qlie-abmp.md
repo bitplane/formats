@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+QLIE is a set of tools for making games on Windows 98 SE to Vista. An [old copy of its site](https://web.archive.org/web/20080723213624/http://www.qlie.net/) of 2008, in Japanese, names the games made with it. Neither the tools nor an unchanged game was found. The Internet Archive was searched by the name of the engine and by the titles of several games.
 
 ## Related formats
 

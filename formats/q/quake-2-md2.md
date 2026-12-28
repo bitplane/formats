@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # MD2 model (Quake II)
@@ -50,11 +50,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [dexvert samples: quake2Model](https://sembiance.com/fileFormatSamples/poly/quake2Model/)
 
 ## Original software
 
-None recorded yet.
+- [Quake II Demo](https://archive.org/details/QuakeII_1020) (Windows, 1997)
+- [Quake II](https://store.steampowered.com/app/2320/) at Steam (1997)
 
 ## Related formats
 

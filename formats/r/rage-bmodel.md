@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # id Tech 5 and id Tech 6 compiled models (BMODEL, BMD6MODEL)
@@ -55,7 +55,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Rage Anarchy Edition](https://archive.org/details/rage-anarchy-edition-games-for-windows-2011-id-software-zenimax-bethesda-3-dvd-set) (three DVDs, 2011)
+- [RAGE](https://store.steampowered.com/app/9200/) at Steam (Windows, 2011)
+- [DOOM](https://store.steampowered.com/app/379720/) at Steam (Windows, 2016)
 
 ## Related formats
 

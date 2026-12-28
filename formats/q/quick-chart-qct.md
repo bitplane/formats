@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "platform", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Quick Chart map (QCT, QC3)
@@ -57,7 +57,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Memory-Map Navigator 6.4.3](https://memory-map.com/downloads/index.html) for Windows, from the maker's site. It also offers apps for other systems and a [history of the versions](https://memory-map.com/downloads/pc-version-history/index.html).
 
 ## Related formats
 

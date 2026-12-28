@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # RenderWare script (RWX)
@@ -50,11 +50,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [dexvert samples: renderWare](https://sembiance.com/fileFormatSamples/poly/renderWare/)
+- [Active Worlds Explorer 0.99](https://archive.org/details/activeworlds-explorer) has figures, by its file list, such as `avatars/bird.rwx` and `avatars/butch.rwx`
 
 ## Original software
 
-None recorded yet.
+- [RenderWare Demos](https://archive.org/details/renderwaredemos-1194) (Criterion Software, November 1994)
+- [Active Worlds Explorer 0.99](https://archive.org/details/activeworlds-explorer) (Windows, 1996), a program that uses such files
 
 ## Related formats
 

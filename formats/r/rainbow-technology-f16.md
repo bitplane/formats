@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "platform", "samples", "original software"]
+needs: ["date", "platform", "original software"]
 ---
 
 # F16 video (Rainbow Technology)
@@ -43,14 +43,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [NihAV EOFDEC 0.1.5, source archive](https://nihav.org/na_eofdec-0.1.5.tar.bz2), file `src/input/decoders/f16.rs`: a reader
+- [Rainbow Technology F16](https://wiki.multimedia.cx/index.php/Rainbow_Technology_F16), at MultimediaWiki. It gives the maker as Rainbow Technology Group of America.
 
 ## Samples
 
-None recorded yet.
+- [dexvert samples: f16Video](https://sembiance.com/fileFormatSamples/video/f16Video/)
 
 ## Original software
 
-None recorded yet.
+The program was not found. The Internet Archive was searched by the name of the maker, and a web search was made.
 
 ## Related formats
 

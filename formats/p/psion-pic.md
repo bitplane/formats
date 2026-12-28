@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["psionPIC"]
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # Psion PIC
@@ -72,7 +72,8 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Psion SIBO C SDK](https://archive.org/details/psion-sibo-c-sdk), Psion's development kit for these computers, with its books. The kit has the tool `wspcx.exe`, which makes PIC files from [PCX](../p/pcx.md) pictures, says its book for the Series 3. By the file list it also has small `.pic` files.
+- [PC emulation of Psion Series 3](https://archive.org/details/s3-emul) (DOS, 1992)
 
 ## Related formats
 

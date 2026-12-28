@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "original software", "specification"]
 ---
 
 # QPEG video
@@ -47,11 +47,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- FFmpeg's sample collection, [`QPEG`](https://samples.ffmpeg.org/V-codecs/QPEG/): AVI files
+- [dexvert samples: qpegDVC](https://sembiance.com/fileFormatSamples/video/qpegDVC/): DVC files
 
 ## Original software
 
-None recorded yet.
+The program was not found. The Internet Archive was searched by the name QPEG, and a web search was made. The site of the Q-Team refuses automated readers. The copies of QPEG on the Internet Archive, such as [1.3n](https://archive.org/details/QPEG13N_ZIP) of 1994, are a viewer for still pictures. Whether it has to do with this video is not known.
 
 ## Related formats
 

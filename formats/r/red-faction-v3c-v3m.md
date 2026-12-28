@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # V3C and V3M model (Red Faction)
@@ -55,7 +55,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Red Faction Demo](https://archive.org/details/RedFactionInternationalDemo) (Windows, 2001)
+- [Red Faction](https://store.steampowered.com/app/20530/) at Steam (2001)
 
 ## Related formats
 

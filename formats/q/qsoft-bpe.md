@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No game was found. The Internet Archive was searched by maker, and a web search was made. No site of the maker was found.
 
 ## Related formats
 

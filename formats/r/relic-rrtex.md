@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Relic RRTEX texture
@@ -52,7 +52,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Age of Empires IV Beta](https://archive.org/details/age-of-empires-iv-beta) (Windows, September 2021)
+- [Age of Empires IV](https://store.steampowered.com/app/1466860/) at Steam (Windows, 2021)
 
 ## Related formats
 

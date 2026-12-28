@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Quake III MD4 skeletal model
@@ -52,7 +52,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The reader is in the engine of Quake III Arena, but the game itself has no such files:
+
+- [Quake III Arena Demo](https://archive.org/details/Q3A-Demo) (Windows, 1999)
+- [Quake III Arena](https://archive.org/details/Quake_III_Arena_Id_Software_1999) (CD, 1999)
+- [Quake III Arena](https://store.steampowered.com/app/2200/) at Steam (1999)
 
 ## Related formats
 

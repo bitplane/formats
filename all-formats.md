@@ -1192,7 +1192,7 @@
 | ~1992 | [PrintPartner borders](formats/p/printpartner-borders.md) | bdr | icon or cursor | original software |
 | 1992 | [PROmotion (Macintosh)](formats/p/promotion-mac.md) | mw | animation | original software |
 | 1992 | [ProtoCAD 3D drawing](formats/p/protocad-3d-drawing.md) | pcf | vector | nothing found |
-| 1992 | [Public Painter](formats/p/public-painter.md) | cmp | raster | open tool |
+| <=1992 | [Public Painter](formats/p/public-painter.md) | cmp | raster | open tool |
 | <=1992 | [Pushover graphics](formats/p/pushover-graphics.md) | plx bcx pix dlx spx anx flx | raster, game graphics, sprite or bitmap font, animation | unproven decoder only |
 | ~1992 | [Quattro Pro clip art](formats/q/quattro-pro-clip-art.md) | clp | vector | original software |
 | <=1992 | [R&R font information file](formats/r/r-and-r-font-information.md) | fif | document, catalogue or container | original software |
@@ -2288,11 +2288,13 @@
 | <=1997 | [POF (Sega Saturn model)](formats/s/sega-saturn-pof.md) | pof | 3D model or scene | original software |
 | <=1997 | [Pro Motion animation (MWF)](formats/p/pro-motion-animation.md) | mwf | animation | original software |
 | ~1997 | [PSF (PhotoStudio)](formats/p/psf-photostudio.md) | psf | raster | closed program only |
+| <=1997 | [Psygnosis YOP film](formats/p/psygnosis-yop.md) | yop | video | open tool |
 | <=1997 | [PTOCA (IBM presentation text)](formats/p/ptoca-ibm-presentation-text.md) | ptk | document, catalogue or container | open tool |
 | 1997 | [Quake 2 Texture](formats/q/quake-2-texture.md) | wal | texture | library |
 | <=1997 | [Quake II cinematic (CIN)](formats/q/quake-2-cin.md) | cin | video | open tool |
 | <=1997 | [Quake II map (BSP 38)](formats/q/quake-ii-bsp.md) | bsp | 3D model or scene | open tool |
 | <=1997 | [RayStorm object](formats/r/raystorm-rsob.md) | rob | 3D model or scene | open tool |
+| <=1997 | [RealMedia and RealVideo](formats/r/realmedia.md) | rm rmvb rv ivr rmf | video | open tool |
 | <=1997 | [RealSpace Image Worlds panorama (IVR)](formats/r/realspace-image-worlds.md) | ivr | 3D model or scene | original software |
 | 1997 | [RealVideo](formats/r/realvideo.md) |  | video | open tool |
 | <=1997 | [Redguard font (FNT)](formats/r/redguard-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
@@ -2857,6 +2859,8 @@
 | 2000 | [Pro Pixel 2D palette](formats/p/pro-pixel-palette.md) | ppp pp2p | document, catalogue or container | original software |
 | 2000 | [Pro Pixel demo image](formats/p/pro-pixel-demo-image.md) | pp2d | raster | original software |
 | 2000 | [Pro Pixel image](formats/p/pro-pixel-image.md) | ppg | raster | original software |
+| <=2000 | [Ragnarok Online ACT animation](formats/r/ragnarok-act.md) | act | animation | open tool |
+| <=2000 | [Ragnarok Online SPR sprite](formats/r/ragnarok-spr.md) | spr | game graphics, sprite or bitmap font | open tool |
 | <=2000 | [Raw bitmap](formats/r/raw-bitmap.md) | raw rgb yuv mono cmyk cmyka ycbcr ycbcra | raster | library |
 | ~2000 | [RealLive PDT / G00](formats/r/reallive-pdt-g00.md) | pdt g00 | raster | open tool |
 | <=2000 | [RealPix presentation](formats/r/realpix.md) | rp | animation, document, catalogue or container | original software |
@@ -3193,8 +3197,11 @@
 | <=2002 | [Punk Productions Picture](formats/p/punk-productions-picture.md) | ppp | raster | closed program only |
 | >=2002 | [QGIS project (QGS, QGZ)](formats/q/qgis-project.md) | qgs qgz qgd qlr qml qpt qmd | scientific or geospatial, document, catalogue or container | open tool |
 | <=2002 | [Radiosity file of IOSuite (RADIO)](formats/r/radio-iosuite.md) | radio | 3D model or scene | open tool |
+| <=2002 | [Ragnarok Online guild emblem (EBM)](formats/r/ragnarok-ebm.md) | ebm | raster, game graphics, sprite or bitmap font | open tool |
 | <=2002 | [Ragnarok Online model (RSM)](formats/r/ragnarok-rsm.md) | rsm rsm2 | 3D model or scene | open tool |
 | <=2002 | [Raven ROFF (rotation and origin file)](formats/r/raven-roff.md) | rof | animation | open tool |
+| <=2002 | [Red Faction 2 PEG textures](formats/r/red-faction-2-peg.md) | peg | texture, document, catalogue or container | open tool |
+| <=2002 | [Regrips PRG and BRG picture](formats/r/regrips-prg.md) | prg brg | raster | open tool |
 | <=2002 | [Revolution3D Graphics Engine model (DXE)](formats/r/revolution3d-dxe.md) | dxe | 3D model or scene | closed program only |
 | <=2002 | [Robot Arena model (GMF)](formats/r/robot-arena-gmf.md) | gmf | 3D model or scene | open tool |
 | <=2002 | [Rollei RDC](formats/r/rollei-rdc.md) | rdc | camera raw | open tool |
@@ -3659,6 +3666,7 @@
 | >=2005 | [PlayStation GIM (PSP / PS3)](formats/p/playstation-gim.md) | gim | texture | open tool |
 | <=2005 | [PrintPratic (CGB)](formats/p/printpratic-cgb.md) | cgb | raster | closed program only |
 | <=2005 | [Punch! home design texture (PTX, PTI)](formats/p/punch-home-design-texture.md) | ptx pti ppv | texture | open tool |
+| <=2005 | [QPDL and SPL (Samsung)](formats/q/qpdl-samsung.md) |  | raster | open tool |
 | <=2005 | [Sonic Rush background (BBG)](formats/s/sonic-rush-bbg.md) | bbg | game graphics, sprite or bitmap font | open tool |
 | <=2005 | [Sonic Rush sprite (BAC)](formats/s/sonic-rush-bac.md) | bac | animation, game graphics, sprite or bitmap font | open tool |
 | <=2005 | [Sony Network Walkman display screen (NWM)](formats/s/sony-walkman-nwm.md) | nwm | animation | original software |
@@ -3760,7 +3768,6 @@
 | <=2006 | [PGF (Progressive Graphics File)](formats/p/pgf-progressive-graphics-file.md) | pgf | raster | open tool |
 | 2006 | [PlayStation 3 GTF](formats/p/playstation-3-gtf.md) | gtf | texture | open tool |
 | 2006 | [Ptex](formats/p/ptex.md) | ptx ptex | texture | open tool |
-| <=2006 | [QPDL and SPL (Samsung)](formats/q/qpdl-samsung.md) |  | raster | open tool |
 | <=2006 | [Retro Engine animation](formats/r/retro-engine-animation.md) | bin | animation, game graphics, sprite or bitmap font | library |
 | <=2006 | [Retro Engine GFX](formats/r/retro-engine-gfx.md) | gfx | game graphics, sprite or bitmap font | library |
 | <=2006 | [Roblox mesh](formats/r/roblox-mesh.md) | mesh | 3D model or scene | open tool |
@@ -4697,6 +4704,7 @@
 | <=2016 | [Panono panorama (UPF)](formats/p/panono-upf.md) | upf | raster, document, catalogue or container | open tool |
 | 2016 | [Perfect Pix](formats/p/perfect-pix.md) | pph odd eve rwo rwe pct | raster | open tool |
 | <=2016 | [Pulse PXF embroidery](formats/p/pulse-pxf-embroidery.md) | pxf pof ped kwk psf | vector | original software |
+| <=2016 | [RE Engine TEX texture](formats/r/re-engine-tex.md) | tex | texture | open tool |
 | <=2016 | [SDF package with textures (Snowdrop engine)](formats/s/snowdrop-sdf.md) | sdftoc sdfdata | document, catalogue or container, texture | open tool |
 | <=2016 | [Semper unformatted file](formats/s/semper-unf.md) | unf | scientific or geospatial | open tool |
 | <=2016 | [SIOS nanomeasuring machine profiles](formats/s/sios-nmm.md) | dsc dat | scientific or geospatial | open tool |
@@ -4731,7 +4739,6 @@
 | 2017 | [Paint 3D / Photos MIX project](formats/p/paint-3d-photos-mix-project.md) |  | document, catalogue or container | original software |
 | 2017 | [PIK](formats/p/pik.md) | pik | raster | open tool |
 | <=2017 | [R16, R8 and R32 height map](formats/r/r16-heightmap.md) | r16 r8 r32 raw | raster, scientific or geospatial, game graphics, sprite or bitmap font | open tool |
-| <=2017 | [RE Engine TEX texture](formats/r/re-engine-tex.md) | tex | texture | open tool |
 | <=2017 | [SCS texture object (TOBJ)](formats/s/scs-tobj.md) | tobj | texture | open tool |
 | 2017 | [Sketch-PadDles](formats/s/sketch-paddles.md) | skp | raster | open tool |
 | <=2017 | [Slug font and vector graphics album](formats/s/slug-album.md) | slug | vector, font | library |
@@ -6192,7 +6199,6 @@
 |  | [PSSG (EGO engine)](formats/e/ego-pssg.md) | pssg | texture, 3D model or scene | open tool |
 |  | [PSY image (PSY)](formats/p/psy-image.md) | psy | raster | closed program only |
 |  | [Psychonauts texture](formats/p/psychonauts-texture.md) | 1tx ppf | raster, texture, animation | open tool |
-|  | [Psygnosis YOP film](formats/p/psygnosis-yop.md) | yop | video | open tool |
 |  | [PTGui project](formats/p/ptgui-project.md) | pts ptgbatch | document, catalogue or container | original software |
 |  | [PTI bitmap](formats/p/pti-bitmap.md) | pti | raster | open tool |
 |  | [PVM and GVM texture archives](formats/s/sega-pvm-gvm.md) | pvm gvm | document, catalogue or container, texture | open tool |
@@ -6221,9 +6227,6 @@
 |  | [QXEngine texture, model and animation (QXT, QXM, QXA)](formats/q/qxengine-asset.md) | qxt qxm qxa | texture, 3D model or scene, animation | nothing found |
 |  | [Rad-icon RAW](formats/r/rad-icon-raw.md) | raw | raster, scientific or geospatial | open tool |
 |  | [Radius Studio Video (PGVV)](formats/r/radius-studio-video.md) | mov | video | open tool |
-|  | [Ragnarok Online ACT animation](formats/r/ragnarok-act.md) | act | animation | open tool |
-|  | [Ragnarok Online guild emblem (EBM)](formats/r/ragnarok-ebm.md) | ebm | raster, game graphics, sprite or bitmap font | open tool |
-|  | [Ragnarok Online SPR sprite](formats/r/ragnarok-spr.md) | spr | game graphics, sprite or bitmap font | open tool |
 |  | [Rainbow II Multimedia sprite](formats/r/rainbow-multimedia-sprite.md) | spr | game graphics, sprite or bitmap font | original software |
 |  | [Rainlendar 2 Skin](formats/r/rainlendar-skin.md) | r2skin | raster, document, catalogue or container | original software |
 |  | [Rainmeter skin package](formats/r/rainmeter-skin.md) | rmskin | document, catalogue or container, raster | open tool |
@@ -6235,10 +6238,7 @@
 |  | [Raw Bitmap Font (RBF)](formats/r/raw-bitmap-font.md) | rbf | game graphics, sprite or bitmap font | open tool |
 |  | [Real-DRAW project](formats/r/real-draw-project.md) | rdw jpg | vector, raster | original software |
 |  | [Real-Time 3D scene and object (Amiga)](formats/r/real-time-3d-amiga.md) | mov obj | 3D model or scene | original software |
-|  | [RealMedia and RealVideo](formats/r/realmedia.md) | rm rmvb rv ivr rmf | video | open tool |
-|  | [Red Faction 2 PEG textures](formats/r/red-faction-2-peg.md) | peg | texture, document, catalogue or container | open tool |
 |  | [Redline BTF texture](formats/r/redline-btf.md) | btf | texture | open tool |
-|  | [Regrips PRG and BRG picture](formats/r/regrips-prg.md) | prg brg | raster | open tool |
 |  | [Relisys TEFAX page](formats/r/relisys-tefax.md) | 001 tef | fax or scanned page | closed program only |
 |  | [Remote Desktop bitmap cache](formats/r/rdp-bitmap-cache.md) | bmc bin | raster, document, catalogue or container | open tool |
 |  | [ReneFNT bitmap font](formats/r/renefnt-font.md) | fnt | font, game graphics, sprite or bitmap font | original software |

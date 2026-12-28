@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Rails Across America GIZ pictures
@@ -50,7 +50,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Rails Across America Demo](https://archive.org/details/railsinstall) (Windows, 2001)
+- [Rails Across America](https://archive.org/details/Nova_RailsAcrossAmerica_USA)
 
 ## Related formats
 

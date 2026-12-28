@@ -7,8 +7,8 @@ extensions: ["act"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Gravity"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2000"
+date_basis: "sourced limit: the year of the Korean release of Arcturus"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Ragnarok Online ACT animation
@@ -60,7 +60,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Ragnarok Online:
+
+- [Several setup programs for Windows](https://archive.org/details/iRO_ver12.0) (the international version 4.0, 12.0 and Korean ones)
+- [Game download](https://renewal.playragnarok.com/downloads/clientdownload.aspx) at the American site of the maker
+
+Arcturus:
+
+- [Arcturus: The Curse and Loss of Divinity](https://archive.org/details/ArcturusKORGravityCOLTD) (Korean, December 2000)
+- [English demo](https://archive.org/details/arcturus_e3_demo) (April 2001)
 
 ## Related formats
 
@@ -111,7 +119,7 @@ Numbers have the low byte first. Where nothing else is said, a number has 4 byte
 
 ## Sources
 
-- Date: no source
+- Date: [Arcturus](https://archive.org/details/ArcturusKORGravityCOLTD), 14 December 2000
 - [Ragnarok Research Lab, ACT](https://ragnarokresearchlab.github.io/file-formats/act/)
 - [roBrowser, `Action.js`](https://github.com/vthibault/roBrowser/blob/e4b5b53aa1f8b7e429bfa987ab321c96502ba1da/src/Loaders/Action.js)
 - [RagLite, `RagnarokACT.lua`](https://github.com/RagnarokResearchLab/RagLite/blob/d1ce2b1e2136c46b1409d5c6701f64d7c3cddaf9/Core/FileFormats/RagnarokACT.lua)

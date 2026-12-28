@@ -7,8 +7,8 @@ extensions: ["rm", "rmvb", "rv", "ivr", "rmf"]
 mime_types: []
 platforms: ["Windows", "Classic Mac OS", "Unix"]
 developers: ["RealNetworks"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1997"
+date_basis: "sourced limit: the year RealVideo came out"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # RealMedia and RealVideo
@@ -53,7 +53,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [RealEncoder 5.0 to 5.1](https://archive.org/details/RealEncoder5.0-5.0.1-5.1) (1997)
+- [RealProducer Plus G2](https://archive.org/details/realnetworks-realproducer-plus-g2) (1998)
+- [RealProducer 6.0 to 8.51](https://archive.org/details/RealProducer6.0-G2-6.1-G2-7.0-8.0-8.5-8.51) (several versions)
+- [RealProducer 10](https://archive.org/details/RealProducer10) (2004)
+- [RealPlayer 4.0.1 to 8](https://archive.org/details/RealPlayer4.0.1-5.0-6.0-G2-7-8) (several versions, from 1997)
 
 ## Related formats
 
@@ -101,6 +105,6 @@ A recording: `.REC`, 0, number of facts (4). A fact: kind (1), size of the name 
 
 ## Sources
 
-- Date: no source
+- Date: <https://en.wikipedia.org/wiki/RealVideo>
 - [`rmdec.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/rmdec.c)
 - [notes on IVR](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Video/Formats/Ivr/README.md)

@@ -5,7 +5,7 @@ also_known_as: ["R3D", "render input"]
 kinds: ["3D model or scene"]
 extensions: ["r3d"]
 mime_types: []
-platforms: ["Unix"]
+platforms: ["Unix", "macOS", "Windows"]
 developers: ["David J. Bacon", "Ethan A. Merritt"]
 first_released: ""
 date_basis: ""
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # Raster3D scene
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Raster3D 3.0-9](http://skuld.bmsc.washington.edu/raster3d/), the source code, from its makers. The page also has older versions for macOS (3.0-2) and Windows (2.6c).
 
 ## Related formats
 

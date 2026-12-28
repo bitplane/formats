@@ -7,8 +7,8 @@ extensions: ["peg"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Volition"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2002"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Red Faction 2 PEG textures
@@ -56,7 +56,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Red Faction II](https://archive.org/details/red-faction-ii_202504) (Windows, two CDs, 2003)
+- [German edition](https://archive.org/details/redfaciiger) (Windows, 2003)
+- [Red Faction II](https://store.steampowered.com/app/20550/) at Steam (2003)
 
 ## Related formats
 
@@ -115,7 +117,7 @@ Gibbed's tool also has the sizes, but no names or colours, for kind 5 (a palette
 
 ## Sources
 
-- Date: no source
+- Date: <https://en.wikipedia.org/wiki/Red_Faction_II>
 - [Game Extractor, `Viewer_PEG_GEKV_TGA.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_PEG_GEKV_TGA.java)
 - [Game Extractor, `Plugin_PEG_GEKV.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_PEG_GEKV.java)
 - [XeNTaX wiki backup, page "Red Faction 2 PEG"](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/XentaxWiki-20230130220202.xml)

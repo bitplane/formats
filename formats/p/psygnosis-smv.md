@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # SMV video (Psygnosis)
@@ -50,7 +50,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [WipEout Demo](https://archive.org/details/WIPEOUTDemo) (DOS, 1995)
+- [WipEout](https://archive.org/details/msdos_WipEout_1995) (DOS, 1995)
+- [Wipeout 1.0](https://archive.org/details/wipeout-v1.0-ati-bundle-1996-psygnosis-cd) (edition for ATI graphics cards, 1996)
+- [WipEout 1.0.0.11](https://archive.org/details/wipeout_jp_1996_win) (Windows, Japanese edition by GameBank, 1996)
+
+The file lists that could be read name no `.SMV` file.
 
 ## Related formats
 

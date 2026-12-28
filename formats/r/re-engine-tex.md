@@ -7,8 +7,8 @@ extensions: ["tex"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Capcom"]
-first_released: "<=2017"
-date_basis: "sourced limit: the year of the game"
+first_released: "<=2016"
+date_basis: "sourced limit: the year of the demo"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # RE Engine TEX texture
@@ -52,7 +52,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Resident Evil 7 Teaser: Beginning Hour](https://archive.org/details/resident-evil-7-biohazard-demo) (Windows, demo, December 2016), also at [Steam](https://store.steampowered.com/app/530620/)
+- [Resident Evil 7 Biohazard](https://store.steampowered.com/app/418370/) at Steam (Windows, 2017)
 
 ## Related formats
 
@@ -91,6 +92,6 @@ Some kinds of pixels: 28 and 29 red, green, blue, opacity; 71 and 72 DXT1; 80 BC
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/Resident_Evil_7:_Biohazard>
+- Date: <https://store.steampowered.com/app/530620/>
 - [`Viewer_PAK_KPKA_TEX_TEX`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_PAK_KPKA_TEX_TEX.java)
 - [`file_re_tex.py`](https://github.com/NSACloud/RE-Mesh-Editor/blob/622daa75b41ec622c3444ecb44ef31a651692687/modules/tex/file_re_tex.py)
