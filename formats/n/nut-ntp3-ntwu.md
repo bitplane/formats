@@ -1,11 +1,11 @@
 ---
 id: nut-ntp3-ntwu
-name: "NUT texture package (NTP3, NTWU, NTWD)"
+name: "NUT texture package (NTP3, NTWU, NTWD, NTXR)"
 also_known_as: []
 kinds: ["texture"]
-extensions: ["nut"]
+extensions: ["nut", "ntxr"]
 mime_types: []
-platforms: ["PlayStation 3", "Wii U"]
+platforms: ["PlayStation 3", "Wii U", "Xbox 360"]
 developers: []
 first_released: ""
 date_basis: "no source"
@@ -20,17 +20,22 @@ status: researched
 needs: ["date", "developer", "samples", "original software"]
 ---
 
-# NUT texture package (NTP3, NTWU, NTWD)
+# NUT texture package (NTP3, NTWU, NTWD, NTXR)
 
-A package of textures. The best known files are from Super Smash Bros. for Wii U. The signature says where the pixels come from: `NTWU` has the tiles of the Wii U, `NTP3` and `NTWD` have plain rows and blocks as in DDS.
+A package of textures. The best known files are from Super Smash Bros. for Wii U. The signature says where the pixels come from: `NTWU` has the tiles of the Wii U, `NTP3` and `NTWD` have plain rows and blocks as in DDS. `NTXR` is the kind of the Xbox 360.
 
 ## How to recognise it
 
-Begins with the text `NTP3`, `NTWU` or `NTWD`. Each picture has the texts `eXt` and `GIDX` in its header.
+Begins with the text `NTP3`, `NTWU`, `NTWD` or `NTXR`. Each picture has the texts `eXt` and `GIDX` in its header.
 
 ## Versions and variants
 
-None recorded.
+| Signature | Kind |
+|---|---|
+| `NTP3` | plain pixels, high byte first |
+| `NTWU` | Wii U, pixels in tiles |
+| `NTWD` | plain pixels, low byte first |
+| `NTXR` | Xbox 360: Dragon Ball Z: Burst Limit, THE IDOLM@STER |
 
 ## What opens it
 
@@ -38,6 +43,7 @@ None recorded.
 |---|---|
 | [Switch Toolbox](https://github.com/KillzXGaming/Switch-Toolbox) (Windows) | shows and exports the textures |
 | [Smash Forge](https://github.com/jam1garner/Smash-Forge) (Windows) | shows, exports and replaces the textures |
+| [DBZ Burst Limit ModKit](https://github.com/iExplosiveRage/DBZ-Burst-Limit-ModKit/tree/dcb32c4e2904343b9f73a56be7577507a249be63) | reads and writes `NTXR` |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -46,6 +52,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - Smash Forge, [`NUT.cs`](https://github.com/jam1garner/Smash-Forge/blob/5021771aba6266d42ae0b6e81c0bd7a7712d7c34/Smash%20Forge/Filetypes/Textures/NUT.cs)
 - Switch Toolbox, [`NUT.cs`](https://github.com/KillzXGaming/Switch-Toolbox/blob/70aae263da606733e720c97c7dd0e0ae24131594/File_Format_Library/FileFormats/Texture/NUT.cs)
 - [Template for 010 Editor](https://github.com/jam1garner/SSB4-File-Format-Documentation/blob/cfdc5725825e45f742b0e9ced24d5eb6b959e7de/nut.bt)
+- [NUX format](https://github.com/iExplosiveRage/DBZ-Burst-Limit-ModKit/blob/dcb32c4e2904343b9f73a56be7577507a249be63/docs/NUX_FORMAT.md): `NTXR` in Dragon Ball Z: Burst Limit
 
 ## Samples
 
@@ -58,6 +65,7 @@ None recorded yet.
 ## Related formats
 
 - [GTX (Wii U)](../w/wii-u-gtx.md): the description of a texture that `NTWU` holds
+- [NUD model](../n/namco-nud-model.md): the models that go with it
 - [NUTEXB texture](../n/nutexb.md): the format of the next Smash Bros. game
 
 ## Technical specification
@@ -100,6 +108,8 @@ If the version is lower than 0x0200 and the file isn't `NTWU`, the place at 0x20
 | 16 | 32 bits |
 | 21, 22 | BC4, BC5 |
 
+`NTXR` in Dragon Ball Z: Burst Limit has version 0x0100 and the same plan. The high byte comes first. The formats 0, 1 and 2 are DXT1, DXT3 and DXT5, in plain order. The pixels are kept as 16-bit numbers with the high byte first, so each pair of bytes must be swapped to get the usual DXT data.
+
 ## Open questions and notes
 
 - The readers don't agree on format 8 (5, 6, 5 in Smash Forge and 5, 5, 5, 1 in Switch Toolbox) or on the order of the parts in 14, 16 and 17. The order in the table is that of Smash Forge. Switch Toolbox takes all three as red, green, blue, alpha.
@@ -111,3 +121,4 @@ If the version is lower than 0x0200 and the file isn't `NTWU`, the place at 0x20
 - [`NUT.cs`](https://github.com/jam1garner/Smash-Forge/blob/5021771aba6266d42ae0b6e81c0bd7a7712d7c34/Smash%20Forge/Filetypes/Textures/NUT.cs)
 - [`NUT.cs`](https://github.com/KillzXGaming/Switch-Toolbox/blob/70aae263da606733e720c97c7dd0e0ae24131594/File_Format_Library/FileFormats/Texture/NUT.cs)
 - [Template for 010 Editor](https://github.com/jam1garner/SSB4-File-Format-Documentation/blob/cfdc5725825e45f742b0e9ced24d5eb6b959e7de/nut.bt)
+- [NUX format](https://github.com/iExplosiveRage/DBZ-Burst-Limit-ModKit/blob/dcb32c4e2904343b9f73a56be7577507a249be63/docs/NUX_FORMAT.md)
