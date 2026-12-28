@@ -5,7 +5,7 @@ also_known_as: ["Kerkythea XML"]
 kinds: ["3D model or scene"]
 extensions: ["xml"]
 mime_types: []
-platforms: ["Windows", "Linux", "Macintosh"]
+platforms: ["Windows", "Linux", "macOS"]
 developers: ["Ioannis Pantazopoulos"]
 first_released: "2005"
 date_basis: "sourced: [Wikipedia](https://en.wikipedia.org/wiki/Kerkythea)"

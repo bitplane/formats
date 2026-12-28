@@ -5,7 +5,7 @@ also_known_as: ["ACB"]
 kinds: ["raster", "vector"]
 extensions: ["acb"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "Classic Mac OS", "macOS"]
 developers: ["Adobe"]
 first_released: ""
 date_basis: "no source"

@@ -72,7 +72,7 @@ No layout was found. TrID's samples have the names `FTAB`, `FKEY`, `PAGE`, `POFS
 
 ## Open questions and notes
 
-- [FILExt's list](https://filext.com/list/p) gives the ending `.pui` for a file saved by Publish-It (not checked: the site refuses automated readers). No other source has it
+- The ending `.pui` for a file saved by Publish-It is known only from lists of file endings
 
 ## Sources
 

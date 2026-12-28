@@ -93,7 +93,7 @@ Not known. Only the outer file, a Microsoft compound file, is understood.
 - Any tool for compound files can open the outer file, which has a stream called `Contents`. The page inside has not been worked out.
 - TrID knows 13 of the endings, from 230 files.
 - PRONOM's text calls the common format of versions 10 to 23 one of Broderbund; the wiki has it from version 2 on, when MicroLogic and Mindscape sold the program.
-- FILExt's list has [`.pm`](https://filext.com/list/p) for a picture in one colour from PrintMaster (not checked: the site refuses automated readers), and FileExtensions.org has [`.vfl`](https://www.file-extensions.org/file-types/bitmap-image-files?page=3) for clip art of PrintMaster Gold (not checked: the site refuses automated readers). Neither was seen
+- `.pm`, for a picture in one colour from PrintMaster, and `.vfl`, for clip art of PrintMaster Gold, are known only from lists of file endings. Neither was seen
 
 ## Sources
 

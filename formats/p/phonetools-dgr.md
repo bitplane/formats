@@ -26,7 +26,7 @@ A fax page saved by PhoneTools, a phone and fax program from BVRP Software.
 
 ## How to recognise it
 
-Begins with the text `PGF - (c) BVRP Software 89-` (TrID, from 7 files). FILExt has seen `89-95`.
+Begins with the text `PGF - (c) BVRP Software 89-` (TrID, from 7 files).
 
 ## Versions and variants
 
@@ -74,6 +74,5 @@ Not written yet.
 ## Sources
 
 - Date: <https://archive.org/details/phonetools-10502>
-- <https://filext.com/file-extension/DGR>
 - <https://archive.org/details/phonetools-10502>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (PhoneTools Internal Graphic Format)

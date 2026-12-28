@@ -5,7 +5,7 @@ also_known_as: ["LSDF"]
 kinds: ["document, catalogue or container", "raster", "vector"]
 extensions: ["ppp", "drp", "ccd", "ddp", "3dp", "wpp", "cdo", "voxal", "mpdp", "deproj", "ecf"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "macOS"]
 developers: ["NCH Software"]
 first_released: "<=2020"
 date_basis: "sourced limit: the date of an installer of PhotoPad 6.59, November 2020"

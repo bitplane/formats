@@ -66,11 +66,10 @@ Not written yet.
 ## Open questions and notes
 
 - It is a cache kept for the program's own use, not a picture format people exchange.
-- [FilExt](https://filext.com/file-extension/OBV) ties `.obv` to Autodesk 3ds Max; no support for that was found.
+- Lists of file endings tie `.obv` to Autodesk 3ds Max; no support for that was found.
 - The Mootools help page about it is gone, and web searches found no description of the file.
 
 ## Sources
 
 - Date: no source
 - [dexvert: `src/format/image/threeDBrowserProCatalogue.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/threeDBrowserProCatalogue.js)
-- [FilExt: OBV](https://filext.com/file-extension/OBV)

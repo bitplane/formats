@@ -5,7 +5,7 @@ also_known_as: ["density file"]
 kinds: ["texture", "scientific or geospatial"]
 extensions: ["df3"]
 mime_types: []
-platforms: ["DOS", "Windows", "Macintosh", "Unix", "Amiga"]
+platforms: ["DOS", "Windows", "Classic Mac OS", "macOS", "Unix", "Amiga"]
 developers: ["POV-Ray Team"]
 first_released: ""
 date_basis: "no source"

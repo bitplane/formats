@@ -5,7 +5,7 @@ also_known_as: ["LRPREV"]
 kinds: ["raster", "document, catalogue or container"]
 extensions: ["lrprev"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "macOS"]
 developers: ["Adobe"]
 first_released: ""
 date_basis: "no source"

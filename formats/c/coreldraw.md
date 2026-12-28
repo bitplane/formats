@@ -109,7 +109,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [libcdr](https://wiki.documentfoundation.org/DLP/Libraries/libcdr)
 - [LibreOffice](https://www.libreoffice.org/)
 - [unoconv](https://github.com/unoconv/unoconv)
-- [coreldraw_cdr.ksy KaiTai structure](https://github.com/kaitai-io/coreldraw_cdr.ksy/blob/master/bin/cdr-unpk)
+- [coreldraw_cdr.ksy KaiTai structure](https://github.com/kaitai-io/coreldraw_cdr.ksy/blob/9d8e2704b946961f5114115f1a488750a3c86ed0/bin/cdr-unpk)
 - [Converts .CDR to .SVG](https://github.com/Xelitan/cdr2svg---converts-Corel-Draw-.CDR-to-.SVG)
 
 ## Documentation
@@ -174,7 +174,7 @@ Compressed formats, .CPX & .CDX are open/import only filters in versions of Core
 - Corel has not published the format, by [Wikipedia](https://en.wikipedia.org/wiki/CorelDRAW).
 - Pattern files (`.pat`) are CorelDRAW files too. For those only the preview was found to open.
 - Needlework programs have other `.pat` files, among them [PCStitch](../p/pcstitch-pattern.md), [DesignaKnit](../d/designaknit-stitch-pattern.md), [Jane Greenoff's program](../j/jane-greenoff-cross-stitch.md), [Innova quilting machines](../i/innova-autopilot-pat.md) and [Saurer SHC](../s/saurer-shc-embroidery.md).
-- A "CorelDRAW metafile" with the ending `.cmf` is named by [FileExtensions.org](https://www.file-extensions.org/file-types/graphic) only (not checked: the site refuses automated readers). It may be a slip for `.cmx`.
+- A "CorelDRAW metafile" with the ending `.cmf` is known only from lists of file endings. It may be a slip for `.cmx`.
 
 ## Sources
 

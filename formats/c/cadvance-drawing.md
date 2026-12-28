@@ -182,6 +182,5 @@ Only objects of class 0, and the 3D ones, are drawn by themselves. The others ar
 
 - Date: no source
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (CADVANCE drawing)
-- <https://www.file-extensions.org/extension/vwf>
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `CADVANCE drawing`
 - [Announcement of version 5.0](https://discmaster.textfiles.com/view/19845/2012.11.24.garbo.uwasa.fi.zip/garbo.uwasa.fi/pub/pc/garbo/pc/baker/bnew9206.zip/CADVANCE.TXT)

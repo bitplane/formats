@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["text/gimpPalette"]
-opened_by: "original software"
+opened_by: "open tool"
 status: researched
 needs: ["date"]
 ---

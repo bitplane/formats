@@ -5,7 +5,7 @@ also_known_as: ["ZNO"]
 kinds: ["document, catalogue or container"]
 extensions: ["zno"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "macOS"]
 developers: ["Zinio"]
 first_released: "<=2003"
 date_basis: "sourced limit: news of the Zinio Reader for Mac OS X, May 2003"

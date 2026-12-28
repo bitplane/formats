@@ -5,7 +5,7 @@ also_known_as: ["Scripting Language for Unhindered Development of a Gaming Envir
 kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["duc", "slx", "zbu"]
 mime_types: []
-platforms: ["Windows", "Macintosh", "Linux"]
+platforms: ["Windows", "macOS", "Linux"]
 developers: ["Hungry Software"]
 first_released: "<=2003"
 date_basis: "sourced limit: the year of the game"

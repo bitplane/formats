@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["twa"]
 mime_types: []
-platforms: ["Windows", "Macintosh", "Linux"]
+platforms: ["Windows", "macOS", "Linux"]
 developers: ["LoftyFiber"]
 first_released: ""
 date_basis: "no source"

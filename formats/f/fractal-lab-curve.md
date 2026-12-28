@@ -43,7 +43,6 @@ None recorded.
 No description of the file was found.
 
 - [FractalLab 1.0](https://aminet.net/package/gfx/fract/FractalLab) at Aminet: the guide `Fractal Lab.Docs` in the package explains everything that is saved in a file
-- [FILExt's list](https://filext.com/list/c), which gives the ending `.cs` to Fractal Lab and names Mystic Fractal as its maker (not checked: the site refuses automated readers)
 
 ## Samples
 
@@ -74,7 +73,7 @@ The order of the bytes isn't described. The guide tells what a file holds:
 
 The screen of the program has 672 x 432 pixels.
 
-All files have nearly the same size, whether the curve is simple or not. Nothing is known about the `.cs` file. It may belong to a later version for another computer.
+All files have nearly the same size, whether the curve is simple or not. The ending `.cs` is known only from lists of file endings, which name Mystic Fractal as the maker. Nothing else is known about it. It may belong to a later version for another computer.
 
 ## Open questions and notes
 

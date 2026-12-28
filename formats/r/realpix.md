@@ -5,7 +5,7 @@ also_known_as: ["RP"]
 kinds: ["animation", "document, catalogue or container"]
 extensions: ["rp"]
 mime_types: []
-platforms: ["Windows", "Macintosh", "Unix"]
+platforms: ["Windows", "Classic Mac OS", "macOS", "Unix"]
 developers: ["RealNetworks"]
 first_released: "<=2000"
 date_basis: "sourced limit: the date of the RealPix Authoring Guide"

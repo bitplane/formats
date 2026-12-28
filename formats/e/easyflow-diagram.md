@@ -26,7 +26,7 @@ Flowcharts of EasyFlow, one of the first programs that drew diagrams on a PC. Ha
 
 ## How to recognise it
 
-Only the ending is known. It comes from a list of endings.
+Only the ending `.efs` is known, and only from lists of file endings.
 
 ## Versions and variants
 
@@ -44,7 +44,6 @@ No description was found.
 
 - [Wikipedia: Interactive EasyFlow](https://en.wikipedia.org/wiki/Interactive_EasyFlow): the history of the program
 - [WinWorld](https://winworldpc.com/product/easyflow): what the program is
-- [FILExt's list](https://filext.com/list/e), which names the ending (not checked: the site refuses automated readers)
 
 ## Samples
 

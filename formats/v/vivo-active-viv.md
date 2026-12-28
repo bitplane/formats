@@ -5,7 +5,7 @@ also_known_as: ["VIV", "Vivo"]
 kinds: ["video"]
 extensions: ["viv"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["Vivo Software"]
 first_released: ""
 date_basis: "no source"

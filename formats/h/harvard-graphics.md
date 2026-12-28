@@ -128,7 +128,7 @@ Some of the file formats used by Harvard Graphics are listed here, by file exten
 
 - dexvert drives ACD Canvas 14 for these charts
 - PNGCrushCS has a request for this format: [issue 925](https://github.com/Hawkynt/PNGCrushCS/issues/925)
-- [FILExt's list](https://filext.com/list/h) gives `.hcx` for a chart of ChartXL and [another page of it](https://filext.com/list/s) `.syw` for a symbol (not checked: the site refuses automated readers). How these files begin isn't known
+- `.hcx`, for a chart of ChartXL, and `.syw`, for a symbol, are known only from lists of file endings. How these files begin isn't known
 
 ## Sources
 

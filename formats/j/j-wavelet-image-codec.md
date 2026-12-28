@@ -85,5 +85,4 @@ From PNGCrushCS's reader, whose notes say it follows the JWICTranslator sources;
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/J_Wavelet_Image_Codec), CC0
 - <https://github.com/Hawkynt/PNGCrushCS/tree/95988469ad164b7bfe605b84417f8775986d2513/Hawkynt.FileFormats.Images/Formats/Wic>
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 219
-- <https://fileinfo.com/extension/wic>
 - Date and software: <https://wavlet.chat.ru/beos.html>

@@ -5,7 +5,7 @@ also_known_as: ["Art Explosion album"]
 kinds: ["raster"]
 extensions: ["aex"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["Nova Development Corporation"]
 first_released: "?1992"
 date_basis: "unsourced estimate"

@@ -26,7 +26,7 @@ The cross stitch chart of Easy Cross, a program by Fulford Software Solutions in
 
 ## How to recognise it
 
-Only the endings are known, and only from [lists of endings](https://filext.com/list/x): `.wxs` for the Windows program and `.xst`. None of the maker's old pages names an ending. `.wxs` is better known as a source file of the WiX installer tools.
+Only the endings are known, and only from lists of file endings: `.wxs` for the Windows program and `.xst`. None of the maker's old pages names an ending. `.wxs` is better known as a source file of the WiX installer tools.
 
 ## Versions and variants
 
@@ -71,6 +71,5 @@ None recorded yet.
 
 - Date: <https://web.archive.org/web/20040101003230/http://www.easycross.ndirect.co.uk/> (first produced in 1992; a limit for the program, not proof for the file)
 - [Contents of a CICA disc of 1996](http://cd.textfiles.com/cica9608/disk1/00GLOBAL.TXT): version 4.0 of 26 April 1996
-- [FILExt: endings with X](https://filext.com/list/x) and [with W](https://filext.com/list/w): the two endings
 - [Easy Cross 2004: demonstration version](http://web.archive.org/web/20040515151758/http://www.easycross.ndirect.co.uk:80/demonstration_version.htm)
 - Internet Archive: [Easy Cross 4.0](https://archive.org/details/ECW40_ZIP) and [4.0 for Windows 95](https://archive.org/details/ECW95_40_ZIP)

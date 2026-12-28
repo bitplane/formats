@@ -5,7 +5,7 @@ also_known_as: ["BIK", "Bink", "Bink 2", "BK2"]
 kinds: ["video"]
 extensions: ["bik", "bik2", "bk2", "tgr"]
 mime_types: []
-platforms: ["DOS", "Windows", "Macintosh", "game consoles"]
+platforms: ["DOS", "Windows", "Classic Mac OS", "macOS", "game consoles"]
 developers: ["RAD Game Tools"]
 first_released: ""
 date_basis: "no source"

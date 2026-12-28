@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["tbd", "tbp"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "Classic Mac OS", "macOS"]
 developers: ["Toon Boom Animation"]
 first_released: "2001"
 date_basis: "sourced"

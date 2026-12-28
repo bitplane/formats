@@ -15,7 +15,7 @@ registry_ids:
   wikidata: ["Q75540713"]
   loc: []
   dexvert: []
-opened_by: "original software"
+opened_by: "closed program only"
 status: researched
 needs: ["date"]
 ---
@@ -130,7 +130,7 @@ The rows run from top to bottom, and a pixel is red, green, blue. The packing wo
 
 ## Open questions and notes
 
-- NConvert lists a second PhotoImpact format, `.upi`. FILExt says that it holds a picture and its editing details. No description was found, so it has no page of its own.
+- NConvert lists a second PhotoImpact format, `.upi`. That it holds a picture and its editing details is said only by lists of file endings. No description was found, so it has no page of its own.
 
 ## Sources
 
@@ -141,5 +141,4 @@ The rows run from top to bottom, and a pixel is red, green, blue. The packing wo
 - <https://archive.org/details/Ulead_PhotoImpact_4.2_-_Windows95-NT_UleadENG-FRE-DE>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Ulead PhotoImpact Object(s))
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 450
-- <https://filext.com/file-extension/UPI>
 - [PhotoImpact 3.0](https://archive.org/details/PI3CANON): the five sample files

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["document, catalogue or container", "raster"]
 extensions: ["otz"]
 mime_types: []
-platforms: ["Windows", "Linux", "Macintosh"]
+platforms: ["Windows", "Linux", "macOS"]
 developers: ["The OpenLP team"]
 first_released: ""
 date_basis: "no source"

@@ -49,7 +49,7 @@ No open reader was found.
 
 | Program | What it does |
 |---|---|
-| Bryce | the original program; Bryce 3 and later open `.br3` files (FileInfo) |
+| Bryce | the original program; Bryce 3 and later open `.br3` files, by a list of file endings |
 
 ## Documentation
 
@@ -86,5 +86,4 @@ None recorded yet.
 - Date: <https://en.wikipedia.org/wiki/Bryce_(software)>
 - [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Kai%27s_Power_Tools), CC0
 - [Daz 3D forum: CCmFile::kIdentify4 and .obp file formats](https://www.daz3d.com/forums/discussion/101551/ccmfile-kidentify4-and-obp-file-formats)
-- [FileInfo: BR3](https://fileinfo.com/extension/br3)
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `Bryce 6 Scene`, `Bryce Object Presets`

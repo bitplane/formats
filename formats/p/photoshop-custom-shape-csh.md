@@ -5,7 +5,7 @@ also_known_as: ["Adobe Photoshop Custom Shape"]
 kinds: ["vector", "document, catalogue or container"]
 extensions: ["csh"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "Classic Mac OS", "macOS"]
 developers: ["Adobe"]
 first_released: ""
 date_basis: "no source"

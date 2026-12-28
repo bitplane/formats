@@ -5,7 +5,7 @@ also_known_as: ["M2 skin", "M2SkinProfile"]
 kinds: ["3D model or scene"]
 extensions: ["skin"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "macOS"]
 developers: ["Blizzard Entertainment"]
 first_released: "<=2008"
 date_basis: "sourced limit: the year of the first game version that has it"

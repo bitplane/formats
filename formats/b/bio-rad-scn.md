@@ -5,7 +5,7 @@ also_known_as: ["Image Lab scan", "MSCN"]
 kinds: ["scientific or geospatial", "raster"]
 extensions: ["scn", "mscn"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "macOS"]
 developers: ["Bio-Rad"]
 first_released: "<=2013"
 date_basis: "sourced limit: version 5.0.0-RC1 of Bio-Formats, of 19 December 2013, could read it"

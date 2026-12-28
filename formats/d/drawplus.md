@@ -80,7 +80,7 @@ No open reader for the full picture was found. DrawPlus itself (Serif, Windows) 
 ## Samples
 
 - [Sample v3 DPP](https://archive.org/download/Software_of_the_Month_Club_249_Software_Showcase_May_1998/Software_of_the_Month_Club_249_Software_Showcase_May_1998.iso/SPCOTH%2FDRAWP30%2FSERIF%2FDRAWP30%2FTEMPLATE%2FBACKGRND%2FFUNKY.DPP)
-- [Sample Files](https://github.com/thorsted/pronom-research-week/tree/master/Serif/Samples/DrawPlus)
+- [Sample Files](https://github.com/thorsted/pronom-research-week/tree/fe8c1b4d785744833ed45f98ef28ffd7c3d66957/Serif/Samples/DrawPlus)
 
 ## Original software
 
@@ -103,6 +103,5 @@ Not documented. Versions 1 and 2 are text-like files, versions 3 to X2 are Micro
 
 - Date: <http://fileformats.archiveteam.org/wiki/DrawPlus>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DrawPlus), CC0
-- <https://fileinfo.com/extension/dpp>
 - <https://archive.org/details/esdpk-dpx-8-draw-plus-x-8-en-us>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Serif DrawPlus Picture/drawing)

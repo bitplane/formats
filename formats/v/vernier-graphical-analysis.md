@@ -5,7 +5,7 @@ also_known_as: ["Graphical Analysis 3 document", "Logger Pro data", "LabQuest re
 kinds: ["vector", "scientific or geospatial"]
 extensions: ["ga3", "cmbl", "qmbl"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "Classic Mac OS", "macOS"]
 developers: ["Vernier"]
 first_released: "<=2003"
 date_basis: "sourced limit: the example file was saved by a program built in November 2003"

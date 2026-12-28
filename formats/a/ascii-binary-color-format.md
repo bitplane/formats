@@ -5,7 +5,7 @@ also_known_as: ["ACF", "BCF"]
 kinds: ["vector"]
 extensions: ["acf", "bcf"]
 mime_types: []
-platforms: ["Macintosh", "Windows"]
+platforms: ["Classic Mac OS", "macOS", "Windows"]
 developers: []
 first_released: ""
 date_basis: "no source"

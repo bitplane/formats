@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["3D model or scene"]
 extensions: ["p3d"]
 mime_types: []
-platforms: ["Macintosh"]
+platforms: ["Classic Mac OS"]
 developers: ["MetaCreations"]
 first_released: "<=2014"
 date_basis: "sourced limit: the format list of 3D Object Converter, archived copy of 24 September 2014"

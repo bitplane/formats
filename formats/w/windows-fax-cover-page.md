@@ -54,7 +54,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-- The Fax Cover Page Editor is part of the Business, Ultimate and Enterprise editions of Windows, by [FileInfo](https://fileinfo.com/extension/cov).
+- The Fax Cover Page Editor came with Windows. The fax server of Windows Server 2008 has four finished pages, `Confident.cov`, `Fyi.cov`, `Generic.cov` and `Urgent.cov`, says [Microsoft](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/cc772493%28v=ws.10%29)
 
 ## Related formats
 
@@ -73,5 +73,5 @@ The only description found was written by AI, so check it against real files. By
 
 - Date: <https://en.wikipedia.org/wiki/Windows_95>
 - [dexvert: `bin/vibe2png/windowsFAXCover/windowsFAXCover.txt`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2png/windowsFAXCover/windowsFAXCover.txt)
-- <https://fileinfo.com/extension/cov>
+- [Microsoft: Managing Cover Pages](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/cc772493%28v=ws.10%29)
 - [TrID definitions](https://mark0.net/soft-trid-e.html)

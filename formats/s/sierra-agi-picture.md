@@ -5,7 +5,7 @@ also_known_as: ["AGI PICTURE resource", "PIC resource"]
 kinds: ["vector", "game graphics, sprite or bitmap font"]
 extensions: ["agp"]
 mime_types: []
-platforms: ["DOS", "Apple II", "Amiga", "Atari ST", "Macintosh", "TRS-80 Color Computer"]
+platforms: ["DOS", "Apple II", "Amiga", "Atari ST", "Classic Mac OS", "TRS-80 Color Computer"]
 developers: ["Sierra On-Line"]
 first_released: ">=1984"
 date_basis: "sourced limit: the year of the first version of the program"

@@ -5,7 +5,7 @@ also_known_as: ["ChemDraw Exchange", "ChemDraw XML", "ChemDraw template", "ChemD
 kinds: ["vector"]
 extensions: ["cdx", "cdxml", "ctr", "chm", "cds"]
 mime_types: ["chemical/x-cdx"]
-platforms: ["Macintosh", "Windows"]
+platforms: ["Classic Mac OS", "macOS", "Windows"]
 developers: ["Cambridge Scientific Computing", "CambridgeSoft"]
 first_released: ""
 date_basis: "no source"

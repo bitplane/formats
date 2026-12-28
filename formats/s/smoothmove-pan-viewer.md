@@ -47,8 +47,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [CAD Világ, 1999 no. 5](https://archive.org/details/cadvilag_1997_2008), in Hungarian: an article on making these files with 3D Studio VIZ R2, with pictures of the viewer
 - [NewTekniques, February 1998](https://archive.org/details/NewTekniques_Volume_2_No._01_1998-02_Advanstar_Communications_US), page 37: a review of the version for LightWave
 
-The [file-extensions.org page on `.pan`](https://www.file-extensions.org/extension/pan) only lists the name.
-
 ## Samples
 
 - `BOORA.PAN` (299 kB, October 1997) on the [demo CD of 3D Studio VIZ R2](https://archive.org/details/3-d-studio-viz-r-2-demo-cd), in the folder `PAN VIEWER`
@@ -81,7 +79,6 @@ Not written yet.
 
 - Date: [NewTekniques, April 1997](https://archive.org/details/NewTekniques_Volume_1_No._01_1997-04_Advanstar_Communications_US)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 413
-- <https://www.file-extensions.org/extension/pan>
 - [Infinite Pictures v. Interactive Pictures](https://archive.org/details/micro_IA40386010_1358), appendix
 - [CAD Világ, 1999 no. 5](https://archive.org/details/cadvilag_1997_2008)
 - [NewTekniques, April 1997](https://archive.org/details/NewTekniques_Volume_1_No._01_1997-04_Advanstar_Communications_US), and [February 1998](https://archive.org/details/NewTekniques_Volume_2_No._01_1998-02_Advanstar_Communications_US)

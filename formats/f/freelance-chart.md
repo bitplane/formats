@@ -26,7 +26,7 @@ Two endings of Freelance, a program for charts and slides. Graphic Communication
 
 ## How to recognise it
 
-Only the endings are known, and only from a list of endings.
+Only the endings `.ch1` and `.gph` are known, and only from lists of file endings. No other source was found.
 
 ## Versions and variants
 
@@ -43,7 +43,6 @@ None recorded.
 No description was found.
 
 - [WinWorld](https://winworldpc.com/product/freelance-graphics): the versions of the program
-- FILExt's lists, which name [`.ch1`](https://filext.com/list/c) and [`.gph`](https://filext.com/list/g) (not checked: the site refuses automated readers)
 - [Lotus Guide to Freelance Plus](https://archive.org/details/lotusguidetofree0000wain), a book of 1989 about release 3. Not opened for this page
 
 ## Samples

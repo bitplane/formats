@@ -5,7 +5,7 @@ also_known_as: ["Free42 layout"]
 kinds: ["raster"]
 extensions: ["layout", "gif"]
 mime_types: []
-platforms: ["Windows", "Macintosh", "Linux", "Android", "iOS"]
+platforms: ["Windows", "macOS", "Linux", "Android", "iOS"]
 developers: ["Thomas Okken"]
 first_released: "2005"
 date_basis: "sourced: release 1.1.14, 27 February 2005"

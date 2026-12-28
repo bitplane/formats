@@ -5,7 +5,7 @@ also_known_as: ["PMP", "thumbindex.db", "Picasa thumbnail cache"]
 kinds: ["raster", "document, catalogue or container"]
 extensions: ["pmp", "db"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "macOS"]
 developers: ["Google"]
 first_released: ""
 date_basis: "no source"

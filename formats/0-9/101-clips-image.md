@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["oneOhOneClipsImage"]
-opened_by: "original software"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "versions", "specification", "reverse engineering"]
 ---

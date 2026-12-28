@@ -213,4 +213,4 @@ DataCAD's present files are called AEC files and have no page here. When they re
 
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (DataCAD Drawing)
 - <https://archive.org/details/datacad-professional-v-5.02-cadkey-1993>
-- Date: DataCAD 5, October 1993, [Wikipedia: DataCAD](https://en.wikipedia.org/wiki/DataCAD); DC5 means DataCAD 5 according to [FILExt](https://filext.com/file-extension/DC5)
+- Date: DataCAD 5, October 1993, [Wikipedia: DataCAD](https://en.wikipedia.org/wiki/DataCAD). That DC5 stands for DataCAD 5 is said only by lists of file endings

@@ -5,7 +5,7 @@ also_known_as: ["GSP", "Sketchpad document"]
 kinds: ["vector"]
 extensions: ["gsp"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "Classic Mac OS", "macOS"]
 developers: ["Nicholas Jackiw", "KCP Technologies"]
 first_released: ""
 date_basis: "no source"

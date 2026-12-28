@@ -26,11 +26,11 @@ A drawing file of DataCAD, a computer-aided design program for architects. DataC
 
 ## How to recognise it
 
-The site filext.com says that a fifth of the files it knows begin with the characters `28 31` and that many contain the words `DataCAD compressed file version 15.00`. It does not say whether `28 31` is text or byte values. Cinema 4D uses the same extension for files that go to After Effects.
+Not known for certain. By a list of file endings, many files contain the words `DataCAD compressed file version 15.00`. No other source was found for this. Cinema 4D uses the same extension for files that go to After Effects.
 
 ## Versions and variants
 
-The extension belongs to DataCAD 11 and later (filext.com). The version number in the text above shows that there is more than one kind.
+DataCAD 11 of November 2003 brought a drawing database with double precision and compressed files, about a fifth of the size of the older ones, says [the maker](https://www.datacad.com/products/Whats_New_11.html). That this was the first version with the ending `.aec` is said only by lists of file endings. The maker names `.aec` beside `.dc5` in its [notes on DataCAD 16](https://www.datacad.com/products/Whats_New_16.html).
 
 ## What opens it
 
@@ -66,5 +66,6 @@ A manual page of DataCAD 23 about the change from DC5 no longer opens at its [ol
 
 ## Sources
 
-- <https://filext.com/file-extension/AEC>
+- [What was new in DataCAD 11](https://www.datacad.com/products/Whats_New_11.html) and [in DataCAD 16](https://www.datacad.com/products/Whats_New_16.html), at the maker
+- [Wikipedia: DataCAD](https://en.wikipedia.org/wiki/DataCAD): the date of version 11
 - Date: no source

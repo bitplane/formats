@@ -5,7 +5,7 @@ also_known_as: ["SimpleSkin"]
 kinds: ["3D model or scene"]
 extensions: ["skn", "skl"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "macOS"]
 developers: ["Riot Games"]
 first_released: "<=2009"
 date_basis: "sourced limit: the year of the game"

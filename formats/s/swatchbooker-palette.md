@@ -5,7 +5,7 @@ also_known_as: ["SBZ"]
 kinds: ["vector", "raster", "document, catalogue or container"]
 extensions: ["sbz"]
 mime_types: ["application/swatchbook"]
-platforms: ["Linux", "Windows", "Macintosh"]
+platforms: ["Linux", "Windows", "macOS"]
 developers: ["Olivier Berten"]
 first_released: "<=2010"
 date_basis: "sourced limit: first package of version 0.7, 20 June 2010"
@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "original software"
+opened_by: "open tool"
 status: researched
 needs: ["date"]
 ---

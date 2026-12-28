@@ -5,7 +5,7 @@ also_known_as: ["DJX"]
 kinds: ["raster", "document, catalogue or container"]
 extensions: ["djx"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "macOS"]
 developers: ["Fluid Entertainment"]
 first_released: "<=2004"
 date_basis: "sourced limit: news of 2004 on the maker's site"

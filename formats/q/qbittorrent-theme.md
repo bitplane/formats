@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["document, catalogue or container", "vector"]
 extensions: ["qbtheme"]
 mime_types: []
-platforms: ["Windows", "Linux", "Macintosh"]
+platforms: ["Windows", "Linux", "macOS"]
 developers: ["The qBittorrent project"]
 first_released: ""
 date_basis: "no source"

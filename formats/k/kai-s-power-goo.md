@@ -75,4 +75,3 @@ None recorded yet.
 
 - Date: <https://archive.org/details/POWERGOO>
 - [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Kai%27s_Power_Tools), CC0
-- [FileInfo: GOO](https://fileinfo.com/extension/goo), for the other meaning of the extension

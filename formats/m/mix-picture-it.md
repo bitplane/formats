@@ -79,7 +79,7 @@ Nothing more than the way to tell the versions apart is known. See the table abo
 
 ## Open questions and notes
 
-- [FILExt's list](https://filext.com/list/p) gives the ending `.php` for a picture of Picture It! Publishing (not checked: the site refuses automated readers). The two editions of 2001 above are the place to look
+- The ending `.php` for a picture of Picture It! Publishing is known only from lists of file endings. The two editions of 2001 above are the place to look
 
 ## Sources
 

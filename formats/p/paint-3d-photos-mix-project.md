@@ -61,11 +61,10 @@ Not written yet.
 
 ## Open questions and notes
 
-- FileInfo lists `.p3d` for four other programs, among them KAUTARUMA Paint 3D Project Manager, but not for Microsoft Paint 3D.
+- Lists of file endings give `.p3d` to four other programs, among them KAUTARUMA Paint 3D Project Manager, but not for Microsoft Paint 3D.
 - The link with "MIX" projects in the Photos app was not confirmed.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Paint_3D>
 - [MiniTool: recovering Paint 3D projects](https://www.minitool.com/news/how-to-recover-paint-3d-projects.html)
-- [FileInfo: .p3d](https://fileinfo.com/extension/p3d)

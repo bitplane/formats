@@ -43,7 +43,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Siemens S55 user manual](https://www.mobile-review.com/preview/image/2002/s55/s55manual.pdf), draft of June 2002 (PDF): the phone's bitmap viewer shows `.bmx` files as animations. An animation in an EMS message has four black-and-white pictures of 8x8 or 16x16 pixels
-- [FileInfo: `.bmx`](https://fileinfo.com/extension/bmx): a short description
 
 ## Samples
 
@@ -57,11 +56,11 @@ It was not opened for this page.
 
 ## Related formats
 
-- [BMP](../b/bmp.md): FileInfo says that a BMP viewer can open the files
+- [BMP](../b/bmp.md): the sizes of the files fit a plain BMP
 
 ## Technical specification
 
-FileInfo says that the file is a bitmap, for example 16x64 pixels for four frames of 16x16. The manual of the S55 gives four pictures of 16x16 pixels too.
+The manual of the S55 gives four black-and-white pictures of 8x8 or 16x16 pixels. Four of 16x16, one above the other, make 16x64. That this is an ordinary bitmap is said only by lists of file endings.
 
 ## Open questions and notes
 
@@ -71,7 +70,6 @@ FileInfo says that the file is a bitmap, for example 16x64 pixels for four frame
 
 - Date: [Siemens S55 user manual](https://www.mobile-review.com/preview/image/2002/s55/s55manual.pdf)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 406
-- <https://fileinfo.com/extension/bmx>
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/SiemensBmx`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/SiemensBmx)
 - [Siemens S55 user manual](https://www.mobile-review.com/preview/image/2002/s55/s55manual.pdf)
 - [List of the files on the CD of the S55](https://archive.org/download/samsung-s55/S55.iso/)

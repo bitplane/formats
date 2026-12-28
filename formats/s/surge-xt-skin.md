@@ -5,7 +5,7 @@ also_known_as: ["surge-skin"]
 kinds: ["vector", "document, catalogue or container"]
 extensions: ["surge-skin", "xml"]
 mime_types: []
-platforms: ["Windows", "Macintosh", "Linux"]
+platforms: ["Windows", "macOS", "Linux"]
 developers: ["Surge Synth Team"]
 first_released: ""
 date_basis: "no source"

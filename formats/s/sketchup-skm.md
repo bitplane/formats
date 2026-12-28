@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["texture", "document, catalogue or container"]
 extensions: ["skm"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "macOS"]
 developers: ["Google", "Trimble"]
 first_released: ""
 date_basis: "no source"

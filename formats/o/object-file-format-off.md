@@ -5,7 +5,7 @@ also_known_as: ["OFF", "COFF", "NOFF", "STOFF"]
 kinds: ["3D model or scene"]
 extensions: ["off"]
 mime_types: []
-platforms: ["Unix", "Windows", "Macintosh"]
+platforms: ["Unix", "Windows", "macOS"]
 developers: ["The Geometry Center"]
 first_released: ""
 date_basis: "no source"

@@ -74,7 +74,7 @@ No layout was found.
 
 ## Open questions and notes
 
-- FILExt's list gives [`.pqw`](https://filext.com/list/p) for a show of version 9 that runs without the program, and [`.flc`](https://filext.com/list/f) for a presentation (not checked: the site refuses automated readers). Neither was seen
+- `.pqw`, for a show of version 9 that runs without the program, and `.flc`, for a presentation, are known only from lists of file endings. Neither was seen
 
 ## Sources
 

@@ -5,7 +5,7 @@ also_known_as: ["QuickTime RLE", "QTRLE", "Apple Animation"]
 kinds: ["video"]
 extensions: []
 mime_types: []
-platforms: ["Macintosh", "Windows"]
+platforms: ["Classic Mac OS", "macOS", "Windows"]
 developers: ["Apple"]
 first_released: ""
 date_basis: "no source"

@@ -77,7 +77,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 ### More links
 
 - [Wikipedia article](https://en.wikipedia.org/wiki/Adobe_FreeHand)
-- [File extensions itemized](http://www.file-extensions.org/adobe-freehand-mx-file-extensions)
 - [Discussion of file format specs, or lack of same (archived)](https://web.archive.org/web/20151028155956/https://forums.adobe.com/thread/115280)
 - [More discussion of FreeHand files](https://groups.google.com/forum/#!topic/macromedia.freehand/g6bGwP-YYks)
 
@@ -102,7 +101,7 @@ What the ArchiveTeam wiki says:
 
 ### Sample Files & Software
 
-- [Freehand 1,2 & 4 Sample Files](https://github.com/thorsted/pronom-research-week/tree/master/Freehand/Samples)
+- [Freehand 1,2 & 4 Sample Files](https://github.com/thorsted/pronom-research-week/tree/fe8c1b4d785744833ed45f98ef28ffd7c3d66957/Freehand/Samples)
 - [Freehand 7 Software & Sample Files](https://archive.org/details/macromedia-freehand-graphics-studio-7)
 - [Freehand 8 Software & Sample Files](https://archive.org/details/Macromedia_Freehand_8.0.1_Macromedia_ZFHW801CD_1998)
 - [dexvert samples](https://sembiance.com/fileFormatSamples/image/freeHandDrawing)

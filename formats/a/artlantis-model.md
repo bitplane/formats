@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["3D model or scene"]
 extensions: ["atl", "db", "opt"]
 mime_types: []
-platforms: ["Windows", "Mac"]
+platforms: ["Windows", "Classic Mac OS", "macOS"]
 developers: []
 first_released: "<=2005"
 date_basis: "sourced limit: version 3.60 of 3D Object Converter, November 2005"

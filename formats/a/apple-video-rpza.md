@@ -5,7 +5,7 @@ also_known_as: ["RPZA", "Apple Video", "Road Pizza"]
 kinds: ["video"]
 extensions: ["pdv"]
 mime_types: []
-platforms: ["Macintosh", "Windows"]
+platforms: ["Classic Mac OS", "macOS", "Windows"]
 developers: ["Apple"]
 first_released: ""
 date_basis: "no source"

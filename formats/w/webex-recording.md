@@ -5,7 +5,7 @@ also_known_as: ["WRF", "WOTF", "WOT"]
 kinds: ["video"]
 extensions: ["wrf", "wot"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "macOS"]
 developers: ["WebEx", "Cisco"]
 first_released: ""
 date_basis: "no source"

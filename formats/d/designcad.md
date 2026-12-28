@@ -22,7 +22,7 @@ needs: ["date", "versions"]
 
 # DesignCAD
 
-The drawing files of DesignCAD, a cheap line of 2D and 3D CAD programs by American Small Business Computers, later sold by [IMSI](https://fileinfo.com/software/imsi/designcad). The first ones are plain text.
+The drawing files of DesignCAD, a cheap line of 2D and 3D CAD programs by American Small Business Computers, later sold by [IMSI](https://www.turbocad.com/designcad/). The first ones are plain text.
 
 ## How to recognise it
 
@@ -65,6 +65,7 @@ No open reader was found.
 
 - [DesignCAD 3.0](https://archive.org/details/designcad3) (1987), archive.org
 - [DesignCAD 2-D demo](https://archive.org/details/DesignCAD2DDemo1993) (1993), archive.org
+- Later versions, not opened for this page: [DesignCAD Pro 2000 demo](https://archive.org/details/DesignCAD_Pro_2000_Demo_ViaGrafix) by ViaGrafix, [3D Max Plus](https://archive.org/details/tucows_275582_DesignCAD_3D_Max_Plus) (2002) and [3D Max](https://archive.org/details/tucows_313244_DesignCAD_3D_Max) (2003) by Upperspace
 
 ## Related formats
 

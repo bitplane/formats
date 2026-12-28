@@ -26,7 +26,7 @@ A saved screen of pcAnywhere, a program with which you see and use another compu
 
 ## How to recognise it
 
-Only the ending is known. It comes from a list of endings.
+Only the ending `.scn` is known, from lists of file endings and from the title of the question in a forum named below.
 
 ## Versions and variants
 
@@ -43,7 +43,6 @@ None recorded.
 No description was found.
 
 - [WinWorld](https://winworldpc.com/product/pcanywhere): the history of the program
-- [FILExt's list](https://filext.com/list/s), which names the ending (not checked: the site refuses automated readers)
 - [howto convert pcanywhere scn file](https://tek-tips.com/threads/howto-convert-pcanywhere-scn-file.1102701), a question in a forum (not checked: the site refuses automated readers)
 
 ## Samples

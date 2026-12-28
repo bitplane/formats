@@ -5,7 +5,7 @@ also_known_as: ["ASE"]
 kinds: ["vector", "raster"]
 extensions: ["ase"]
 mime_types: []
-platforms: ["Windows", "Macintosh"]
+platforms: ["Windows", "macOS"]
 developers: ["Adobe"]
 first_released: ""
 date_basis: "no source"

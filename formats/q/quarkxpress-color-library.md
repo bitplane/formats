@@ -5,7 +5,7 @@ also_known_as: ["QCL"]
 kinds: ["vector"]
 extensions: ["qcl"]
 mime_types: []
-platforms: ["Macintosh", "Windows"]
+platforms: ["Classic Mac OS", "macOS", "Windows"]
 developers: ["Quark"]
 first_released: ""
 date_basis: "no source"

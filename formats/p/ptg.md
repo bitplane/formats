@@ -62,7 +62,6 @@ Not all of these have been checked against the table above.
 - [Wikipedia article](https://en.wikipedia.org/wiki/ArtRage)
 - [Working with ArtRage files](http://www.artrage.com/manuals/working-with-artrage-files/)
 - [Discussion of file conversion](http://forums.artrage.com/showthread.php?13114-Convert-PTG-to-other-image-file)
-- [FILExt page](http://filext.com/file-extension/PTG)
 - [The developer's post with example code](https://newsgroup.xnview.com/viewtopic.php?p=50329), on the XnView forum, July 2007
 
 ## Samples

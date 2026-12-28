@@ -5,7 +5,7 @@ also_known_as: ["CMOD", "Celestia 3D model"]
 kinds: ["3D model or scene"]
 extensions: ["cmod"]
 mime_types: []
-platforms: ["Windows", "Linux", "Macintosh"]
+platforms: ["Windows", "Linux", "macOS"]
 developers: ["Chris Laurel", "Celestia Development Team"]
 first_released: "<=2001"
 date_basis: "sourced limit: the first release of Celestia; the format may be younger"

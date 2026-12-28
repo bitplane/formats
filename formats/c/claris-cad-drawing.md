@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: []
 mime_types: []
-platforms: ["Macintosh"]
+platforms: ["Classic Mac OS"]
 developers: ["Claris"]
 first_released: ""
 date_basis: "unknown"

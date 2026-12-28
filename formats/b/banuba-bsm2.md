@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["3D model or scene"]
 extensions: ["bsm2", "toml"]
 mime_types: []
-platforms: ["Android", "iOS", "Windows", "Mac"]
+platforms: ["Android", "iOS", "Windows", "macOS"]
 developers: ["Banuba"]
 first_released: "<=2022"
 date_basis: "sourced limit: version 10.0 of 3D Object Converter, December 2022"

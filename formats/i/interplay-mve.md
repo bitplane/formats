@@ -5,7 +5,7 @@ also_known_as: ["MVE", "Interplay MVE", "Interplay Video"]
 kinds: ["video"]
 extensions: ["mve", "mv8"]
 mime_types: []
-platforms: ["DOS", "Windows", "Macintosh"]
+platforms: ["DOS", "Windows", "Classic Mac OS"]
 developers: ["Interplay"]
 first_released: ""
 date_basis: "no source"

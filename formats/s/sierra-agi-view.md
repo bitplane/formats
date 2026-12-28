@@ -5,7 +5,7 @@ also_known_as: ["AGI VIEW resource"]
 kinds: ["raster", "animation", "game graphics, sprite or bitmap font"]
 extensions: ["agv"]
 mime_types: []
-platforms: ["DOS", "Apple II", "Amiga", "Atari ST", "Macintosh", "TRS-80 Color Computer"]
+platforms: ["DOS", "Apple II", "Amiga", "Atari ST", "Classic Mac OS", "TRS-80 Color Computer"]
 developers: ["Sierra On-Line"]
 first_released: ">=1984"
 date_basis: "sourced limit: the year of the first version of the program"

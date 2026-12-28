@@ -5,7 +5,7 @@ also_known_as: ["GLM", "GLA", "Ghoul II", "Ghoul2"]
 kinds: ["3D model or scene", "animation"]
 extensions: ["glm", "gla"]
 mime_types: []
-platforms: ["Windows", "Macintosh", "Xbox", "GameCube"]
+platforms: ["Windows", "Classic Mac OS", "macOS", "Xbox", "GameCube"]
 developers: ["Raven Software"]
 first_released: "<=2002"
 date_basis: "sourced limit: the first games that used it, Star Wars Jedi Knight II: Jedi Outcast and Soldier of Fortune II"

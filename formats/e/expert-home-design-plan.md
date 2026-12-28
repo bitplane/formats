@@ -5,7 +5,7 @@ also_known_as: ["Expert Landscape Design plan"]
 kinds: ["vector"]
 extensions: []
 mime_types: []
-platforms: ["Macintosh"]
+platforms: ["Classic Mac OS"]
 developers: ["Expert Software"]
 first_released: ""
 date_basis: ""

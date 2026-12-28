@@ -63,11 +63,10 @@ Not written yet.
 
 ## Open questions and notes
 
-- The same extension is used for StarOffice presentation templates and SampleTank data, says FileInfo.
+- Lists of file endings give `.sti` to StarOffice presentation templates and SampleTank data too.
 
 ## Sources
 
 - Date: no source
 - [libraw](https://github.com/LibRaw/LibRaw)
 - [ImageMagick: `coders/dng.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/dng.c)
-- <https://fileinfo.com/extension/sti>
