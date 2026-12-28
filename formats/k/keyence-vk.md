@@ -5,7 +5,7 @@ also_known_as: ["VK3", "VK4", "VK6", "VK7"]
 kinds: ["scientific or geospatial"]
 extensions: ["vk3", "vk4", "vk6", "vk7"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Keyence"]
 first_released: "<=2015"
 date_basis: "sourced limit: Gwyddion's news list, which says when its reader for VK4 was added"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "samples", "original software"]
 ---
 
 # Keyence VK
@@ -49,6 +49,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [keyence.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/keyence.c), Gwyddion's reader, in a copy of its source on GitHub
 - [VK.py](https://github.com/ContactEngineering/SurfaceTopography/blob/893f322c7539f19dafd3c945a9ffc853fc05a83a/SurfaceTopography/IO/VK.py), the reader of SurfaceTopography
+- [Extracting the data from the LCM vk4 formatted output file](https://www.osti.gov/servlets/purl/1419732) (PDF), James Wendelberger, Los Alamos National Laboratory, January 2018: how to read a VK4 file
+- [Manual of the MultiFile Analyzer for the VK-X3000](https://protowiki.oasis.ucsb.edu/images/6/6d/Ref_Manual_Multifile_Analyzer_Software_VK-X3000-compressed.pdf) (PDF), Keyence: says which microscopes write `.vk4`, `.vk6` and `.vk7`
 
 ## Samples
 
@@ -56,7 +58,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [VK-X4000 viewer](https://www.keyence.com/support/software-activation/vk-x/vk-x4000/viewer/select.jsp) and [VK-X4000 analysis application](https://www.keyence.com/support/software-activation/vk-x/vk-x4000/analyzer/select.jsp): Keyence's pages for the present programs, for Windows. A region has to be chosen first; what follows wasn't seen
+
+No copy of the older programs was found on archive.org.
 
 ## Related formats
 

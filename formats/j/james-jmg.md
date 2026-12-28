@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Jain Juushinden Jevald](https://archive.org/details/cdrom-jevald), Berserker, 1997, for Windows; a game for adults, image of the CD
+
+It is by the maker that GARbro names. It was not opened for this page, and it wasn't checked that it has this format.
 
 ## Related formats
 

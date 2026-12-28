@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # MUX video (Infogrames)
@@ -46,11 +46,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [samples.mplayerhq.hu, `game-formats/chaoscontrol-mux`](https://samples.mplayerhq.hu/game-formats/chaoscontrol-mux/): seven films of the game, such as `intro1.mux` and `credits.mux`
 
 ## Original software
 
-None recorded yet.
+- [Chaos Control](https://archive.org/details/chaos-control), 1995, for DOS; image of the CD
+- [Chaos Control](https://archive.org/details/macpcChaosControl), for DOS and Macintosh; image of the CD, with files of 1995 and 1996
+- [Chaos Control, German edition](https://archive.org/details/chaos-control-dos-german), 1995, for DOS
+
+None of them was opened for this page.
 
 ## Related formats
 

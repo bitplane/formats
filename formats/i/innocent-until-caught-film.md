@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Film of Innocent Until Caught and Guilty
@@ -46,11 +46,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Demo of Guilty](https://archive.org/details/GUILTY_zip): `GUILTY.zip` holds `GBG_F00.DAT` and `GBG_F02.DAT`
 
 ## Original software
 
-None recorded yet.
+- [Guilty, demo](https://archive.org/details/GUILTY_zip), 1995, for DOS
+- [Guilty, demo](https://archive.org/details/Guilty_demo), 1995, for DOS; another copy
+- [Guilty](https://archive.org/details/GuiltyUSAEnFrDeEsIt), 1995, for DOS; image of the CD in five languages
+- [Innocent Until Caught](https://archive.org/details/001768-InnocentUntilCaught), for DOS; images of the floppy disks
+- [Innocent Until Caught](https://archive.org/details/003174-InnocentUntilCaught), for DOS; images of the floppy disks
+
+None of them was opened for this page.
 
 ## Related formats
 

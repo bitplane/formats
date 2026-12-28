@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Azure Striker Gunvolt](https://store.steampowered.com/app/388800/) on Steam, for Windows; a game by Inti Creates, sold there
+
+It was not opened for this page, and it wasn't checked that it has this format.
 
 ## Related formats
 

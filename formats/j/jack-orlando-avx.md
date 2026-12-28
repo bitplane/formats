@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # AVX film (Jack Orlando)
@@ -46,11 +46,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Jack Orlando](https://archive.org/details/Jack_Orlando_-_A_Cinematic_Adventure_1997_TopWare_NL_en): the folder `MOVIES` of the CD has the films, such as `INTRO.AVX`, `OUTRO.AVX` and `83JC.AVX`
 
 ## Original software
 
-None recorded yet.
+- [Jack Orlando](https://archive.org/details/Jack_Orlando_-_A_Cinematic_Adventure_1997_TopWare_NL_en), TopWare, edition for the Netherlands in English, for Windows; image of the CD, files up to February 1998
+- [Jack Orlando](https://archive.org/details/msdos_Jack_Orlando_1997), 1997
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -7,8 +7,8 @@ extensions: ["mve", "mv8"]
 mime_types: []
 platforms: ["DOS", "Windows", "Classic Mac OS"]
 developers: ["Interplay"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1995"
+date_basis: "sourced limit: the year of the game Stonekeep"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date"]
 ---
 
 # Interplay film (MVE)
@@ -47,14 +47,25 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - FFmpeg, [`ipmovie.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/ipmovie.c) and [`interplayvideo.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/interplayvideo.c): reader
 - ScummVM, [`mve_decoder.cpp`](https://github.com/scummvm/scummvm/blob/64ce4b065f92c5f1c326e9bbf7f793c559a44383/video/mve_decoder.cpp): another reader, without command 0x11
+- [MultimediaWiki: Interplay MVE](https://wiki.multimedia.cx/index.php/Interplay_MVE): description, with a list of games
 
 ## Samples
 
-None recorded yet.
+- [samples.mplayerhq.hu, `game-formats/interplay-mve`](https://samples.mplayerhq.hu/game-formats/interplay-mve/): films from several games, such as `interplay-logo.mve` and `baldursgate-logo.mve`
+- [Redneck Rampage Rides Again](https://archive.org/details/msdos_Redneck_Rampage_Rides_Again_1998): `RedRamRA/RIDES/REDINT.MVE`
+- [dexvert samples: interplayMVE](https://sembiance.com/fileFormatSamples/video/interplayMVE/)
 
 ## Original software
 
-None recorded yet.
+- [Stonekeep, demo](https://archive.org/details/sksample), 1995, for DOS
+- [Fallout, demo](https://archive.org/details/FalloutDemo), April 1997, for DOS and Windows
+- [Baldur's Gate, demo](https://archive.org/details/BALDUR), 1998, for Windows
+- [Descent 3, demo](https://archive.org/details/D3DEMO_ISO), 1999, for Windows
+- [Descent II, demo for Macintosh](https://archive.org/details/tucows_205997_Descent_II), 1998
+- [Descent II: Destination Quartzon](https://archive.org/details/decentiidestinationquartzon), 1996; image of the CD
+- [Redneck Rampage Rides Again](https://archive.org/details/msdos_Redneck_Rampage_Rides_Again_1998), 1998, for DOS
+
+MultimediaWiki names these games for the format. None of them was opened for this page, and the demos may leave the films out.
 
 ## Related formats
 
@@ -182,7 +193,7 @@ The map of 0x0E is made of numbers of 2 bytes, read from the highest bit: 1 mean
 
 ## Sources
 
-- Date: no source
+- Date: [Stonekeep, demo](https://archive.org/details/sksample), and [MultimediaWiki](https://wiki.multimedia.cx/index.php/Interplay_MVE), which names the game for the format
 - [`ipmovie.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/ipmovie.c)
 - [`interplayvideo.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/interplayvideo.c)
 - [`mve_decoder.cpp`](https://github.com/scummvm/scummvm/blob/64ce4b065f92c5f1c326e9bbf7f793c559a44383/video/mve_decoder.cpp)

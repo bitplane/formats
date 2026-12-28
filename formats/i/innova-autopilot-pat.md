@@ -55,7 +55,9 @@ One search found no description by the maker.
 
 ## Original software
 
-None recorded yet.
+- [INNOVA software](https://www.innovalongarm.com/pages/software): the maker's page on AutoPilot Mach 3, the present version. The updates can only be fetched by customers
+
+No copy to download was found on archive.org.
 
 ## Related formats
 

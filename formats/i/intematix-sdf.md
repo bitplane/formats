@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found: archive.org was searched for software by Intematix, and the list of old copies of the maker's site shows no program.
 
 ## Related formats
 

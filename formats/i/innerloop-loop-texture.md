@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Innerloop LOOP texture (Project I.G.I.)
@@ -58,7 +58,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Project I.G.I.](https://archive.org/details/ProjectIGIImGoingInUSAEnFrDeEsIt), 2000, for Windows; image of the CD in five languages
+- [Project I.G.I. 1.0, Japanese edition](https://archive.org/details/project-igi-im-going-in-jp-20010323-win-1.0), 23 March 2001, for Windows; the item also has the demo
+- [I.G.I.-2: Covert Strike, Swedish edition](https://archive.org/details/i.g.i-2-covert-strike-sweden), for Windows; two discs
+- [I.G.I.-2: Covert Strike, disc 1](https://archive.org/details/igi2_covert_strike_disc-1), 2003, for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

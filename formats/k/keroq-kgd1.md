@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No game is linked yet: archive.org and the old copies of the maker's site were searched for Nijuubako and Moekan, games by KeroQ, without finding them.
 
 ## Related formats
 

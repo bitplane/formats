@@ -1109,6 +1109,7 @@
 | <=1992 | [Imagemaster mask](formats/i/imagemaster-mask.md) | msk | raster | library |
 | <=1992 | [Interpaint](formats/i/interpaint.md) | iph ipt | raster | open tool |
 | <=1992 | [Invision Elite animation](formats/i/invision-delta-animation.md) | a01 r01 bru fnr cnf | animation, raster | original software |
+| <=1992 | [IRIT data file](formats/i/irit.md) | itd dat irt | 3D model or scene | open tool |
 | <=1992 | [JAM (compressed image)](formats/j/jam-compressed-image.md) | jam | raster | original software |
 | 1992 | [JPEG](formats/j/jpeg.md) | jpg jpeg jpe jif mph | raster | library |
 | <=1992 | [KDV video (NovaLogic)](formats/n/novalogic-kdv.md) | kdv | animation | open tool |
@@ -1715,10 +1716,12 @@
 | 1995 | [Infini-D scene and object library](formats/i/infini-d-scene.md) | ids id4 | 3D model or scene, animation | original software |
 | ~1995 | [INT95a](formats/i/int95a.md) | int | raster | open tool |
 | 1995 | [Interlace Graphics Editor](formats/i/interlace-graphics-editor.md) | ige | raster | open tool |
+| <=1995 | [Interplay film (MVE)](formats/i/interplay-mve.md) | mve mv8 | video | open tool |
 | <=1995 | [IRIS Performer star chart (STAR)](formats/p/performer-star.md) | star | scientific or geospatial, 3D model or scene | original software |
 | <=1995 | [IRIS Performer terrain control file (PTU)](formats/p/performer-ptu.md) | ptu | 3D model or scene | original software |
 | <=1995 | [IRIS Performer test scene (IM)](formats/p/performer-im.md) | im | 3D model or scene | original software |
 | ~1995 | [JEOL TEM image](formats/j/jeol-tem-image.md) | dat img par | scientific or geospatial | open tool |
+| <=1995 | [Karl Morton's Video Codec](formats/k/karl-morton-video.md) | avi | video | open tool |
 | <=1995 | [Key Greeting Card Designer card](formats/k/key-greeting-card-designer.md) | crd dsn | document, catalogue or container | original software |
 | ?1995 | [KFX (Atari graphics format)](formats/k/kfx-atari-graphics-format.md) | kfx | raster | open tool |
 | <=1995 | [KIM picture (PC-98)](formats/k/kim-picture.md) | kim krc hgr | raster | closed program only |
@@ -1733,6 +1736,7 @@
 | <=1995 | [LivePix and Live Picture project (LPI, FITS)](formats/l/livepix-lpi.md) | lpi fit | document, catalogue or container, raster | original software |
 | 1995 | [Logitech Fotoman PXN](formats/l/logitech-fotoman-pxn.md) | pxn | camera raw | open tool |
 | <=1995 | [M4 engine graphics (M4SS)](formats/m/m4-engine-graphics.md) | tt fnt cod ss ssb ssc hag | raster, game graphics, sprite or bitmap font | open tool |
+| <=1995 | [M95 video (Interplay)](formats/i/interplay-m95.md) | m95 | animation | open tool |
 | <=1995 | [Magic Composer pictures and animation (RSC)](formats/c/composer-engine-graphics.md) | rsc | game graphics, sprite or bitmap font, animation, document, catalogue or container | open tool |
 | <=1995 | [Magic Knight Rayearth picture (PRESEA, Saturn)](formats/r/rayearth-presea-picture.md) | bin | raster, game graphics, sprite or bitmap font | closed program only |
 | ?1995 | [Mamut](formats/m/mamut.md) | rys | raster | open tool |
@@ -3324,6 +3328,7 @@
 | <=2004 | [Iris Virtual Photo Album (IVP)](formats/i/iris-virtual-photo-album.md) | ivp | document, catalogue or container | closed program only |
 | ~2004 | [IThmb](formats/i/ithmb.md) | ithmb | raster | open tool |
 | <=2004 | [Janome JAN embroidery](formats/j/janome-jan-embroidery.md) | jan | vector | closed program only |
+| <=2004 | [Kheops Studio Video](formats/k/kheops-studio-ksv.md) | ksv | video | open tool |
 | 2004 | [KML ground overlay (KMZ)](formats/k/kml-ground-overlay.md) | kmz kml | scientific or geospatial | open tool |
 | <=2004 | [Kogado Studio LPC picture set](formats/k/kogado-lpc.md) | lpc | raster | open tool |
 | <=2004 | [Kogado Studio LPG picture](formats/k/kogado-lpg.md) | lpg | raster | open tool |
@@ -5588,7 +5593,6 @@
 |  | [Interheart HMP hover map](formats/i/interheart-hmp.md) | hmp | raster | open tool |
 |  | [Interleaf Printerleaf document](formats/i/interleaf-printerleaf.md) | pl | document, catalogue or container | original software |
 |  | [Internet Download Manager toolbar skin](formats/i/internet-download-manager-toolbar.md) | tbi bmp | raster | original software |
-|  | [Interplay film (MVE)](formats/i/interplay-mve.md) | mve mv8 | video | open tool |
 |  | [IP Display IPF](formats/i/ip-display-ipf.md) | ipf | raster, scientific or geospatial | open tool |
 |  | [IPAC IES picture](formats/i/ipac-ies.md) | ies | raster | open tool |
 |  | [IPAnalyzer IPA](formats/i/ipanalyzer-ipa.md) | ipa | raster, scientific or geospatial | open tool |
@@ -5596,7 +5600,6 @@
 |  | [iPod game pictures (PIX, LCD5)](formats/i/ipod-game-pix.md) | pix lcd5 | texture, raster | closed program only |
 |  | [iPod Photo Database](formats/i/ipod-photo-database.md) |  | raster | library |
 |  | [IRIS Showcase presentation](formats/i/iris-showcase.md) | showcase sc | vector, document, catalogue or container | original software |
-|  | [IRIT data file](formats/i/irit.md) | itd dat irt | 3D model or scene | open tool |
 |  | [ISCE raster](formats/i/isce-raster.md) | xml | scientific or geospatial | library |
 |  | [ISIS/Draw sketch](formats/i/isis-draw-skc.md) | skc | vector, scientific or geospatial | library |
 |  | [ISM engine ISG picture](formats/i/ism-isg.md) | isg | raster | open tool |
@@ -5625,12 +5628,10 @@
 |  | [Juki AMS stitch data (M1, M2, M3)](formats/j/juki-ams-embroidery.md) | m1 m2 m3 | vector | closed program only |
 |  | [JWP kanji font (F00)](formats/j/jwp-kanji-font.md) | f00 | font | original software |
 |  | [KAAS engine picture](formats/k/kaas-pic.md) |  | raster | open tool |
-|  | [Karl Morton's Video Codec](formats/k/karl-morton-video.md) | avi | video | open tool |
 |  | [KeroQ CBM picture](formats/k/keroq-cbm.md) | cbm | raster | open tool |
 |  | [KeroQ KGD1 picture](formats/k/keroq-kgd1.md) | kgd | raster | open tool |
 |  | [KeyCAD Deluxe](formats/k/keycad-deluxe.md) | kcw mdl | vector, 3D model or scene | original software |
 |  | [KF85](formats/s/swedish-kf85.md) | k85 | vector, scientific or geospatial | closed program only |
-|  | [Kheops Studio Video](formats/k/kheops-studio-ksv.md) | ksv | video | open tool |
 |  | [KID BIP picture](formats/k/kid-bip.md) | bip | raster | open tool |
 |  | [KID KLZ picture](formats/k/kid-klz.md) | klz | raster | open tool |
 |  | [Kid Pix slide show](formats/k/kid-pix-slide-show.md) | kpp | animation, document, catalogue or container | original software |
@@ -5721,7 +5722,6 @@
 |  | [Lucifen ELG picture](formats/l/lucifen-elg.md) | elg | raster | open tool |
 |  | [LVF recording](formats/l/lvf-video.md) | lvf | video | open tool |
 |  | [LZS packed bitmap](formats/l/lzs-lzss-bitmap.md) | lzs moo | raster | open tool |
-|  | [M95 video (Interplay)](formats/i/interplay-m95.md) | m95 | animation | open tool |
 |  | [Mac OS X panic screen image (kraw)](formats/m/mac-os-x-panic-image.md) | kraw | raster | open tool |
 |  | [Macintosh bitmap font (FONT and NFNT)](formats/m/mac-nfnt-font.md) | f | game graphics, sprite or bitmap font | open tool |
 |  | [Macintosh font suitcase](formats/m/mac-font-suitcase.md) | dfont suit sui rsrc | document, catalogue or container | open tool |

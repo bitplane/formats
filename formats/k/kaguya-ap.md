@@ -60,7 +60,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found: archive.org was searched for Dungeon Crusaderz, Magical Witch Academy and other games by Atelier Kaguya. No game with this format is linked yet. The web archive has no program from the maker's site, at-kaguya.com.
 
 ## Related formats
 

@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found: archive.org was searched for the games Hikari no Naka de Dakishimete (Sepia, 1999), Rinjin Mousou (Sepia, 2000) and Depaga (Sweet, 2000).
 
 ## Related formats
 

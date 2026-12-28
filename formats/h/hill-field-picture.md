@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found: archive.org was searched for the game Zero Jikan (1999), which GARbro names.
 
 ## Related formats
 

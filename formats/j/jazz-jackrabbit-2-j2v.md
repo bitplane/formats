@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # J2V video (Jazz Jackrabbit 2)
@@ -46,11 +46,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Jazz Jackrabbit 2](https://archive.org/details/jazz-jackrabbit-2): the folder `Resources` has nine films, such as `Intro.j2v`, `Ending.j2v` and `Logo.j2v`
 
 ## Original software
 
-None recorded yet.
+- [Jazz Jackrabbit 2, shareware version](https://archive.org/details/jazz2shareware), April 1998, for Windows
+- [Jazz Jackrabbit 2, demo](https://archive.org/details/jazzjackrabbit-2-rollingdemo), 1998, for Windows
+- [Jazz Jackrabbit 2](https://archive.org/details/jazz-jackrabbit-2), 1998, for Windows
+- [Jazz Jackrabbit 2: Holiday Hare](https://archive.org/details/HolidayHare), 1998, for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

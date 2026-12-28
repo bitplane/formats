@@ -5,10 +5,10 @@ also_known_as: ["IRIT object", "IRIT ITD"]
 kinds: ["3D model or scene"]
 extensions: ["itd", "dat", "irt"]
 mime_types: []
-platforms: ["Unix", "DOS", "Windows"]
+platforms: ["Unix", "DOS", "OS/2", "Amiga", "Windows"]
 developers: ["Gershon Elber"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1992"
+date_basis: "sourced limit: the date of version 3.0 in the SimTel collection; parts of the modeller there are dated 1989 and 1990"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # IRIT data file
@@ -30,7 +30,7 @@ The data starts with `[OBJECT`. Before the first bracket there may be free text,
 
 ## Versions and variants
 
-None recorded.
+The modeller had version 3.0 by 1992, 4.0 by 1994, 5.0 by 1995 and 7.0 by 1997. Whether the files changed isn't recorded.
 
 ## What opens it
 
@@ -50,7 +50,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [CCT MS-DOS Collection, October 1994](https://archive.org/details/simtel_1094): IRIT 3.0 of March 1992 for DOS, in the folder `SimTel/msdos/irit`, with source code (`iritsm3s.zip`)
+- [IBM Presents OS/2 Software Hits, 1994](https://archive.org/details/os2_94): IRIT 4.0 of January 1994 for OS/2 (`IRIT40E1.ZIP`, `IRIT40E2.ZIP`)
+- [UNIX Applications & Utilities for DOS & OS/2](https://archive.org/details/unixapplicationsutilities): IRIT 5.0 of March 1995 for OS/2 (`irit50e1.zip`, `irit50e2.zip`)
+- [IRIT 7.0 for Amiga](https://aminet.net/package/gfx/3d/irit70bin), May 1997, by Kriton Kyrimis
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -89,8 +94,9 @@ Every element has the form `[KEYWORD … ]`. An object is `[OBJECT NAME … ]` a
 
 - The page describes the text form only.
 - IRIT's own reader was not opened for this page, and we have no second description.
+- Made for: AmigaOS
 
 ## Sources
 
-- Date: no source
+- Date: [the list of the SimTel files, October 1994](https://archive.org/download/simtel_1094/SIMIBM.txt)
 - [The data files of IRIT, on Paul Bourke's site](https://paulbourke.net/dataformats/irit/)

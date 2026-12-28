@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found: archive.org was searched for software by Keyence, and a web search found only the maker's programs for the VK microscopes.
 
 ## Related formats
 

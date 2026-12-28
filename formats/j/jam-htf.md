@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found: archive.org was searched for games by Jam. GARbro doesn't name a game for the format.
 
 ## Related formats
 

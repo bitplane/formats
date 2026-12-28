@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # jMonkeyEngine binary object (J3O)
@@ -62,7 +62,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [jMonkeyEngine 3.10.0](https://github.com/jMonkeyEngine/jmonkeyengine/releases/tag/v3.10.0-stable), and [all versions](https://github.com/jMonkeyEngine/jmonkeyengine/releases), with source code
+- [jMonkeyEngine 3.6.0](https://archive.org/details/jmonkeyengine-3.6.0-stable), March 2023
+- [jMonkeyEngine 3.5.2](https://archive.org/details/jME3.5.2-stable), April 2022
+
+None of them was opened for this page.
 
 ## Related formats
 

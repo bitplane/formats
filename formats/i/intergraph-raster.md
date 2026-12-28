@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["intergraphRasterImage"]
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # Intergraph Raster
@@ -72,7 +72,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None found yet.
+- [Intergraph Systems Software](https://archive.org/details/intergraph_systems_software_02DEC1998), 2 December 1998, for Intergraph's own computers and other Unix systems; four CDs. Disc 3 has parts called `RASTERC1` to `RASTERC4`
+- [Intergraph Multimedia CD-ROM, spring 1994](https://archive.org/details/intergraph_multimediacdrom_spring1994), presents Intergraph's raster programs I/RAS and I/RAS B
+- [MicroStation 5.0](https://archive.org/details/ustnv5), 1993, for DOS; the drawing program that Intergraph sold, with support for raster pictures
+
+None of them was opened for this page. A copy of I/RAS B itself wasn't found.
 
 ## Related formats
 

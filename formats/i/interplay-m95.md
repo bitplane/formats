@@ -5,10 +5,10 @@ also_known_as: ["Cyberia 2 video"]
 kinds: ["animation"]
 extensions: ["m95"]
 mime_types: []
-platforms: ["DOS"]
+platforms: ["DOS", "Windows"]
 developers: ["Interplay"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1995"
+date_basis: "sourced limit: the dates of the sample films, September to December 1995"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # M95 video (Interplay)
@@ -46,11 +46,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [samples.mplayerhq.hu, `game-formats/cyberia2-m95`](https://samples.mplayerhq.hu/game-formats/cyberia2-m95/): films of the game, such as `gameover.m95` and `xatrix.m95`
+- [Cyberia 2: Resurrection](https://archive.org/details/Cyberia_2_-_Resurrection_1995_Virgin): the first CD has many, such as `CRYO/000.M95`
 
 ## Original software
 
-None recorded yet.
+- [Cyberia 2: Resurrection](https://archive.org/details/Cyberia_2_-_Resurrection_1995_Virgin), Virgin, 1995; images of both CDs
+- [Cyberia 2: Resurrection](https://archive.org/details/Xatrix_Entertainment_Cyberia_2_Resurrection_MSDOS_Win95_1996_Eng), 1996, for DOS and Windows 95; images of both CDs
+- [Cyberia 2: Resurrection](https://archive.org/details/msdos_Cyberia_2_-_Resurrection_1995), 1995, for DOS
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -113,5 +118,5 @@ The kinds 0 and 5 aren't known to the reader. In a move the low 4 bits are the c
 
 ## Sources
 
-- Date: no source
+- Date and samples: [samples.mplayerhq.hu](https://samples.mplayerhq.hu/game-formats/cyberia2-m95/)
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # HyperWorks G picture
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Ace of Spades](https://archive.org/details/acespades), Love Gun, 7 March 1996, for Windows; image of the CD
+- [Ace of Spades](https://archive.org/details/ace-of-spades-pc98), Love Gun, 7 December 1995, for the NEC PC-98; images of the floppy disks
+
+GARbro names this game for the format. None of them was opened for this page, and whether the PC-98 version has the same pictures isn't known.
 
 ## Related formats
 

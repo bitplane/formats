@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Invisible, Inc. texture
@@ -51,7 +51,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Invisible, Inc.](https://www.klei.com/games/invisible-inc), the maker's page, with links to the shops
+- [Invisible, Inc.](https://store.steampowered.com/app/243970/) on Steam, sold there
+
+None of them was opened for this page.
 
 ## Related formats
 

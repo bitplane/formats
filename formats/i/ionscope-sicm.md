@@ -43,6 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [sicmfile.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/sicmfile.c), Gwyddion's reader by Matthew Caldwell, in a copy of its source on GitHub
+- [Ionscope brochure](https://cmurdc.cmu.edu.tw/HVIS/workshop/990114-Ionscope_Brochure_vSept.pdf) (PDF): gives the picture format as IMG with 16-bit grey values and 64 × 64 to 1024 × 1024 pixels
 
 ## Samples
 
@@ -50,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found: archive.org and the site of [Ionscope](https://www.ionscope.com/) were searched. The site describes the software but doesn't offer it.
 
 ## Related formats
 

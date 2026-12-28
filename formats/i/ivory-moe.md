@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found: archive.org was searched for Triangle Heart (1998) and Happy Breeding, games by Ivory. The web archive has no copies of ivory-soft.com.
 
 ## Related formats
 

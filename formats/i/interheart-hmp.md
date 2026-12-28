@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found on archive.org, which was searched for the games by Interheart and Candy Soft that GARbro names. The web archive has old trial versions from Candy Soft's site, but it isn't known whether they have this format.
 
 ## Related formats
 

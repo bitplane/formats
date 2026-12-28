@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Jade engine texture
@@ -53,7 +53,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Prince of Persia: The Sands of Time, limited version](https://archive.org/details/pop-pc-limited), a demo for Windows
+- [Prince of Persia: The Sands of Time, demo](https://archive.org/details/pop4demo), November 2003, for Xbox
+- [Beyond Good & Evil, French edition](https://archive.org/details/Ubisoft_Beyond_Good_Evil_French_Version_2004_Win98SE_FRE), for Windows; three CDs
+- [Beyond Good & Evil, version of 14 August 2003](https://archive.org/details/BeyondGoodEvilAug142003prototype), before the game was finished
+
+None of them was opened for this page.
 
 ## Related formats
 

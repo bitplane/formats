@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+- [Record of the project `inrimage`](https://repos.ecosystem.code.gouv.fr/hosts/gitlab.lip6.fr/repositories/inrimage%2Finrimage) in a French list of public source code. It names the place of the source, gitlab.lip6.fr in Paris, which didn't answer when this page was written
 
 ## Related formats
 

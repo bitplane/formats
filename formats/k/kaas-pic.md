@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found: archive.org was searched for games by KAAS, and the old copies of the maker's site show no program.
 
 ## Related formats
 

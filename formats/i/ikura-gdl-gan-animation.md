@@ -54,7 +54,7 @@ The only descriptions found are the sources of the readers:
 
 ## Original software
 
-None found yet.
+Not found: archive.org was searched for games made with IKURA GDL, by the titles that GARbro and ikuradroid name. No game with this format is linked yet.
 
 ## Related formats
 

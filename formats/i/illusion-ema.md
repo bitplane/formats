@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No game is linked yet: archive.org has several games by Illusion, but it isn't known which of them hold this format. The web archive has some old demos from the maker's site, illusion.jp, but what they hold isn't known either.
 
 ## Related formats
 

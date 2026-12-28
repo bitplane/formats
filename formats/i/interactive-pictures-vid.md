@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found: it isn't known which programs used the format. The disc [National Lampoon's Blind Date](https://archive.org/details/national-lampoons-blinddate) of a maker with this name has QuickTime films instead.
 
 ## Related formats
 

@@ -56,7 +56,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No game is linked yet: archive.org was searched for the games that GARbro names for the maker ISM.
 
 ## Related formats
 

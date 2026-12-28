@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found: archive.org was searched for games by Izumi for the PC-98.
 
 ## Related formats
 

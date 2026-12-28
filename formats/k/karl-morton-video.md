@@ -5,10 +5,10 @@ also_known_as: ["KMVC"]
 kinds: ["video"]
 extensions: ["avi"]
 mime_types: []
-platforms: ["Windows"]
+platforms: ["DOS", "Windows"]
 developers: ["Karl Morton"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1995"
+date_basis: "sourced limit: the year of the game Worms"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Karl Morton's Video Codec
@@ -44,14 +44,18 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - FFmpeg, [`kmvc.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/kmvc.c): reader
 - PNGCrushCS, [notes on KMVC](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Video/Codecs/Kmvc.md): description
+- [MultimediaWiki: KMVC](https://wiki.multimedia.cx/index.php/KMVC): description, names games by Team17
 
 ## Samples
 
-None recorded yet.
+- [samples.mplayerhq.hu, `V-codecs/KMVC`](https://samples.mplayerhq.hu/V-codecs/KMVC/): AVI files from Worms, such as `AIRSTRKE.AVI` and `UZI.AVI`
 
 ## Original software
 
-None recorded yet.
+- [Worms](https://archive.org/details/worms_team17), Team17, 1995, for DOS; image of the CD, in English
+- [Worms: Reinforcements](https://archive.org/details/msdos_Worms_-_Reinforcements_1995), Team17, 1995, for DOS
+
+MultimediaWiki names Worms for the format. None of them was opened for this page.
 
 ## Related formats
 
@@ -103,6 +107,6 @@ Places are counted on a field of 320 × 200 pixels, whatever the size of the fil
 
 ## Sources
 
-- Date: no source
+- Date: [MultimediaWiki: KMVC](https://wiki.multimedia.cx/index.php/KMVC) names Worms, which is [dated 1995](https://archive.org/details/worms_team17)
 - [`kmvc.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/kmvc.c)
 - [notes on KMVC](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Video/Codecs/Kmvc.md)

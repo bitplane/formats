@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found: archive.org was searched for Winter Kiss (Ucom, 1997) and Ace of Spades 2 (Love Gun, 1998), the games that GARbro names.
 
 ## Related formats
 

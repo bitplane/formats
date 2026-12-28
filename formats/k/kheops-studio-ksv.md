@@ -7,8 +7,8 @@ extensions: ["ksv"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Kheops Studio"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2004"
+date_basis: "sourced limit: the dates of the films on the disc of Return to Mysterious Island, September 2004"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "documentation"]
 ---
 
 # Kheops Studio Video
@@ -47,11 +47,18 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Return to Mysterious Island, disc 1](https://archive.org/details/return-to-mysterious-island-disc-1): the folder `datas/CMN/CMN/vid` has `Kheops.ksv`, `TAC.ksv` and `gps.ksv`
 
 ## Original software
 
-None recorded yet.
+- [Return to Mysterious Island, demo](https://archive.org/details/ReturnToMysticIsland), 2004, for Windows
+- [Return to Mysterious Island, disc 1](https://archive.org/details/return-to-mysterious-island-disc-1), 2004, for Windows; image of the CD
+- [Echo: Secrets of the Lost Cavern, demo](https://archive.org/details/EchoSecretOfTheLostCavern), 2005, for Windows
+- [Treasure Island, demo](https://archive.org/details/Treasure_Island_demo), 2006, for Windows
+- [Nostradamus, demo](https://archive.org/details/Nostradamus_demo), 2007, for Windows
+- [Return to Mysterious Island 2, demo](https://archive.org/details/Mysterious_Island_2_demo), 2009, for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -114,6 +121,6 @@ All other bytes of all `AA` together are one stream of IMA ADPCM with 4 bits for
 
 ## Sources
 
-- Date: no source
+- Date and samples: [Return to Mysterious Island, disc 1](https://archive.org/details/return-to-mysterious-island-disc-1), list of files
 - [`kheopsStudioVideo.txt`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2avi/kheopsStudioVideo/kheopsStudioVideo.txt)
 - [`SPEC.md`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Video/Formats/Ksv/SPEC.md)

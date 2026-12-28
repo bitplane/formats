@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # KID PRT picture
@@ -63,7 +63,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Ever17, demo](https://archive.org/details/ever17-us-demo-trial), Hirameki, for Windows, in English
+- [Ever17](https://archive.org/details/ever-17-3), for Windows, in English
+- [Memories Off](https://archive.org/details/memooffpc), February 2001, for Windows
+- [Memories Off 2nd](https://archive.org/details/MO2NDJap), December 2002, for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

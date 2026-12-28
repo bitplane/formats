@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found: archive.org and a web search had no copy of WinSPM, and JEOL's [page of products](https://www.jeol.com/products/scientific/) doesn't show it.
 
 ## Related formats
 

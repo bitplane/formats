@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # KID BIP picture
@@ -65,7 +65,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Ever17, Premium Edition](https://archive.org/details/ever-17-the-out-of-infinity-premium-edition), CyberFront, 2009, for the PlayStation Portable
+- [Omoide ni Kawaru Kimi: Memories Off](https://archive.org/details/omoide-ni-kawaru-kimi-memories-off-psp), for the PlayStation Portable
+
+None of them was opened for this page. No disc for the PlayStation 2 was found.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software", "samples", "second reader"]
+needs: ["date", "samples", "second reader"]
 ---
 
 # Intelligent Systems graphics (ICG, ICL, ISC, ACG, ACL, ASC, AOB)
@@ -55,7 +55,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Intelligent Systems development kit](https://archive.org/details/nintendo-game-machines-intelligent-systems-development-kit-2001-5-2), 2 May 2001, for Windows; the disc for makers of Game Boy Color and Game Boy Advance games. The description names the graphics editor IS-AGB-CHARACTER
+
+It was not opened for this page. Which of the endings this version writes isn't known.
 
 ## Related formats
 

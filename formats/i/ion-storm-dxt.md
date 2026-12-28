@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "specification"]
 ---
 
 # Thief: Deadly Shadows DXT texture
@@ -46,11 +46,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Demo of Deus Ex: Invisible War](https://archive.org/details/DeusExInvisibleWarDemo): `DeusEx.zip` holds the archive `setup.ibt`. What is in it wasn't checked
 
 ## Original software
 
-None recorded yet.
+- [Deus Ex: Invisible War, demo](https://archive.org/details/DeusExInvisibleWarDemo), December 2003, for Windows
+- [Thief: Deadly Shadows, demo](https://archive.org/details/Thief3DeadlyShadows_201404), 2004, for Windows
+- [Deus Ex: Invisible War](https://archive.org/details/Nova_DeusExInvisibleWarUSA), for Windows; two discs
+
+None of them was opened for this page.
 
 ## Related formats
 

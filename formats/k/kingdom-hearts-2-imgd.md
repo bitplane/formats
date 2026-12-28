@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # IMGD picture (Kingdom Hearts II)
@@ -53,7 +53,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Kingdom Hearts II, Japanese edition](https://archive.org/details/kingdom-hearts-ii-japan-rom), December 2005, for the PlayStation 2; image of the disc
+- [Kingdom Hearts II, American edition](https://archive.org/details/kingdom-hearts-ii-ps2-classics-slus-21005), 2006, for the PlayStation 2
+
+None of them was opened for this page.
 
 ## Related formats
 

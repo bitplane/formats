@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software", "date"]
+needs: ["samples", "date"]
 ---
 
 # Illusion model (XX)
@@ -52,7 +52,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Real Play, first edition](https://archive.org/details/18-140307-illusion-real-play-disk-1-mdfmdsrr-3), Illusion, 14 March 2014, for Windows; a game for adults, image of the disc. The item also holds a patch made by fans
+
+SB3Utility names this game. It was not opened for this page.
 
 ## Related formats
 
