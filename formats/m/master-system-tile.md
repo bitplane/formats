@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: []
 mime_types: []
 platforms: ["Sega Master System", "Sega Game Gear", "WonderSwan Color"]
-developers: []
+developers: ["Sega"]
 first_released: "<=1985"
 date_basis: "sourced limit: the year the first of the consoles came out"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "samples", "original software"]
 ---
 
 # Master System and Game Gear tile
@@ -57,8 +57,6 @@ The maker's own kits for games were not found on archive.org on 28 December 2026
 - [Tile Layer Pro 1.1](https://archive.org/details/tlp11), Windows, 2001
 - [Tile Molester](https://archive.org/details/tm_20230212), 2005
 
-Neither was opened for this page.
-
 ## Related formats
 
 - [WonderSwan Color packed tile](../w/wonderswan-color-packed-tile.md): the other way of the WonderSwan Color
@@ -87,3 +85,4 @@ The colours are not in the tiles. Where a palette is saved as the console has it
 - [`tile.rs`](https://github.com/Optiroc/SuperFamiconv/blob/54f10893432f14c4fa81d7d8b8e5826f929b5f7f/src/mode/tile.rs)
 - [`color.rs`](https://github.com/Optiroc/SuperFamiconv/blob/54f10893432f14c4fa81d7d8b8e5826f929b5f7f/src/mode/color.rs)
 - [`vdp_render.c`](https://github.com/ekeeke/Genesis-Plus-GX/blob/6f6d34f43e4bb691588361f99f0733b78424c698/core/vdp_render.c)
+- Developer: [Wikipedia: Master System](https://en.wikipedia.org/wiki/Master_System), the maker of the console

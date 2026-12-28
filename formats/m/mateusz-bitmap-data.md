@@ -6,9 +6,9 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["dat"]
 mime_types: []
 platforms: ["DOS", "Windows", "Linux"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Mateusz Viste"]
+first_released: "<=2010"
+date_basis: "sourced limit: the author's list of programs gives 2010 for FancyMines, [Mateusz Viste's software](https://mateusz.fr/)"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "developer", "samples", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Mateusz Bitmap Data
@@ -65,6 +65,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
 - [FancyMines](https://mateusz.fr/fmines/)
 - [TrID: Mateusz Bitmap Data](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/d/dat-mdb.trid.xml)
+- Developer and date: [Mateusz Viste's software](https://mateusz.fr/), the author's own list

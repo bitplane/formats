@@ -5,7 +5,7 @@ also_known_as: ["map_0.dat", "filled map"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["dat"]
 mime_types: []
-platforms: []
+platforms: ["Windows", "macOS", "Linux", "Android", "iOS"]
 developers: ["Mojang"]
 first_released: "<=2011"
 date_basis: "sourced limit: Image Map's table of versions starts with Beta 1.8, and the game left its test phase in November 2011, Wikipedia"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "platform", "samples"]
+needs: ["date", "samples"]
 ---
 
 # Minecraft map item
@@ -138,3 +138,4 @@ The file `idcounts.dat` in the same folder holds the number of the last map.
 - [versions.yaml](https://github.com/tryashtar/image-map/blob/2034bd7c40b29e4db8b7b23f6ea8d5cef76a4b31/ImageMap4.CMD/Resources/versions.yaml)
 - [JavaVersion.cs](https://github.com/tryashtar/image-map/blob/2034bd7c40b29e4db8b7b23f6ea8d5cef76a4b31/ImageMap4.CMD/Versions/JavaVersion.cs)
 - [BedrockWorld.cs](https://github.com/tryashtar/image-map/blob/2034bd7c40b29e4db8b7b23f6ea8d5cef76a4b31/ImageMap4.CMD/Models/BedrockWorld.cs)
+- Platforms: [Wikipedia: Minecraft](https://en.wikipedia.org/wiki/Minecraft); the game is also there for many consoles

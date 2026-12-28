@@ -6,9 +6,9 @@ kinds: ["raster", "document, catalogue or container"]
 extensions: ["mts"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Variant", "pai"]
+first_released: "2001"
+date_basis: "sourced: the change log in the text of the standard has version 0.91 on 3 August and version 1.0 on 17 August 2001"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "documentation"]
+needs: ["samples"]
 ---
 
 # mIRC Theme Standard (MTS)
@@ -45,6 +45,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
+- [MTS 1.1, draft 8.2](http://web.archive.org/web/20041215155206/http://www.mircscripts.org:80/mts/MTS%201.1%20%28draft%208.2%29.txt), 24 September 2001: the text of the standard, with a sample theme and a change log
+- [Page of the standard at mircscripts.org](http://web.archive.org/web/20041231004826/http://www.mircscripts.org/mts.php), 2004, with a shorter text for makers of themes and the drafts for versions 1.2 and 1.3 of May 2002
 - [The help of MTS Loader](https://github.com/mIRC-Scripters/MTS-Themes/blob/3c2e5ff1dab2159f10ac1a4d64bef5b3ded63f22/Engines/mtsloader171/contents.htm) comes with the script.
 - [Draft for version 2.0](https://github.com/jpdillingham/MTS-2.0-Documentation/blob/f31f2007962f23cb0edeb52e6a9fa8e721bc62cc/index.html).
 
@@ -80,14 +82,14 @@ Sections `[scheme1]`, `[scheme2]` and so on hold other colours for the same them
 
 ## Open questions and notes
 
-- The text of the standard wasn't found. The names above come from the scripts and themes.
+- The names above come from the scripts and themes. They were not compared with the text of the standard, which was found later.
 
 ## Sources
 
-- Date: no source
 - [hMTSe, script](https://github.com/mIRC-Scripters/MTS-Themes/blob/3c2e5ff1dab2159f10ac1a4d64bef5b3ded63f22/Engines/hMTSe/hmtse.mrc)
 - [MTS Loader, script](https://github.com/mIRC-Scripters/MTS-Themes/blob/3c2e5ff1dab2159f10ac1a4d64bef5b3ded63f22/Engines/mtsloader171/mts.mrc)
 - [Theme DIGITAL](https://github.com/mIRC-Scripters/MTS-Themes/blob/3c2e5ff1dab2159f10ac1a4d64bef5b3ded63f22/MTS10/DIGITAL/DIGITAL.MTS)
 - [Theme Pimped](https://github.com/mIRC-Scripters/MTS-Themes/blob/3c2e5ff1dab2159f10ac1a4d64bef5b3ded63f22/MTS10/Pimped/pimped.mts)
 - [The help of MTS Loader](https://github.com/mIRC-Scripters/MTS-Themes/blob/3c2e5ff1dab2159f10ac1a4d64bef5b3ded63f22/Engines/mtsloader171/contents.htm)
 - [Draft for version 2.0](https://github.com/jpdillingham/MTS-2.0-Documentation/blob/f31f2007962f23cb0edeb52e6a9fa8e721bc62cc/index.html)
+- Developers and date: [MTS 1.1, draft 8.2](http://web.archive.org/web/20041215155206/http://www.mircscripts.org:80/mts/MTS%201.1%20%28draft%208.2%29.txt). Variant and pai signed nearly all changes in its log; the credits name twelve more people of mircscripts.org

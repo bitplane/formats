@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: []
 mime_types: []
 platforms: []
-developers: []
+developers: ["EUMETSAT"]
 first_released: "<=1998"
 date_basis: "the EUMETSAT document that the reader names (EUM TD 02, Revision 4) is dated April 1998"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software", "developer", "second reader"]
+needs: ["samples", "original software", "second reader"]
 ---
 
 # Meteosat HRI
@@ -115,3 +115,4 @@ Where a file holds two channels, their lines take turns. In format B one infrare
 - [HRI_subframe_label.cpp](https://github.com/ARPA-SIMC/meteosatlib/blob/f7a4eae3e285ce157520d1e224c1e02cf9bf4f75/msat/hri/HRI_subframe_label.cpp)
 - [HRI_subframe_identification.cpp](https://github.com/ARPA-SIMC/meteosatlib/blob/f7a4eae3e285ce157520d1e224c1e02cf9bf4f75/msat/hri/HRI_subframe_identification.cpp)
 - [HRI_image.cpp](https://github.com/ARPA-SIMC/meteosatlib/blob/f7a4eae3e285ce157520d1e224c1e02cf9bf4f75/msat/hri/HRI_image.cpp)
+- Developer: the document that the reader follows is of EUMETSAT, [HRI.h](https://github.com/ARPA-SIMC/meteosatlib/blob/f7a4eae3e285ce157520d1e224c1e02cf9bf4f75/msat/hri/HRI.h)

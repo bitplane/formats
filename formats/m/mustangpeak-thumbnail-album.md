@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["samples", "developer"]
+needs: ["samples"]
 ---
 
 # Mustangpeak thumbnail album

@@ -6,9 +6,9 @@ kinds: ["raster", "icon or cursor"]
 extensions: []
 mime_types: []
 platforms: ["TRS-80 Color Computer"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Microware Systems Corporation"]
+first_released: "<=1987"
+date_basis: "sourced limit: the manual of Multi-Vue is of 1987"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "developer"]
+needs: ["date", "samples"]
 ---
 
 # Multi-Vue icon
@@ -26,7 +26,7 @@ Icons of Multi-Vue, a graphical desktop for OS-9 on the Color Computer 3: 24x24 
 
 ## How to recognise it
 
-144 bytes without a signature or header. The extension is not known.
+144 bytes without a signature or header. The manual has no fixed ending; its example is a file `icon.scred` in the folder `ICONS`.
 
 ## Versions and variants
 
@@ -42,6 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
+- [Multi-Vue, manual](https://archive.org/details/Multi-Vue_1987_Tandy), Tandy, 1987: pages 9-22 to 9-25 tell how the desktop finds an icon, and begin a dump of one
 - [png_utilities.py](https://github.com/jamieleecho/coco-tools/blob/19a7c0c5144fa7abcbad5597e19a7f2ad5572e8b/coco/png_utilities.py), the program that writes the icons
 
 ## Samples
@@ -58,15 +59,15 @@ None recorded yet.
 
 ## Technical specification
 
-From coco-tools, which only writes the format. No second source was found.
+From coco-tools, which only writes the format. The manual agrees on the size and the four colours.
 
 24 lines of 6 bytes, from top to bottom. A byte has four pixels, the leftmost in the highest bits. The colours are the first four of the palette in Multi-Vue's settings file `env.file`, where they are lines such as `PALET0=3,3,3` with red, green and blue from 0 to 3. The icon file holds no colours.
 
 ## Open questions and notes
 
-None recorded yet.
+- By the manual, an icon is a bitmap for the system's Get/Put buffer. It belongs to a program or its data files through a small text file (AIF) that names it in its third line.
 
 ## Sources
 
-- Date: no source
 - [png_utilities.py](https://github.com/jamieleecho/coco-tools/blob/19a7c0c5144fa7abcbad5597e19a7f2ad5572e8b/coco/png_utilities.py)
+- Developer and date: [manual of Multi-Vue](https://archive.org/details/Multi-Vue_1987_Tandy): copyright 1987 by Microware Systems Corporation, licensed to Tandy

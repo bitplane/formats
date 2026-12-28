@@ -5,8 +5,8 @@ also_known_as: [".nanodlp"]
 kinds: ["raster"]
 extensions: ["nanodlp"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Raspberry Pi", "Windows", "Linux", "macOS"]
+developers: ["NanoDLP"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # NanoDLP plate archive
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-NanoDLP
+- [NanoDLP](https://www.nanodlp.com/), for the Raspberry Pi, Windows, Linux and macOS, at the site of its maker
 
 ## Related formats
 
@@ -81,3 +81,4 @@ No second reader has been compared.
 - Date: no source
 - [UVtools](https://github.com/sn4k3/UVtools/blob/4eb28698ad397d59f911b93c8e1d9e914ee6a0cf/README.md)
 - [NanoDLPFile.cs](https://github.com/sn4k3/UVtools/blob/4eb28698ad397d59f911b93c8e1d9e914ee6a0cf/UVtools.Core/FileFormats/NanoDLPFile.cs)
+- Developer and platforms: [site of NanoDLP](https://www.nanodlp.com/), which names no person

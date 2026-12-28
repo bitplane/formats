@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["Nintendo DS"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=2011"
+date_basis: "sourced limit: the game came out on 5 August 2011, [Wikipedia](https://en.wikipedia.org/wiki/Pok%C3%A9mon_Trading_Card_Game)"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -84,11 +84,10 @@ A3I5 and A5I3 have 1 byte for each pixel: the colour number in the low bits, and
 ## Open questions and notes
 
 - The reader shows a warning if width and height of the tiles differ, so such files may not be read well.
-- Still to find: name of the game
 - Still to find: meaning of the unknown fields
 
 ## Sources
 
 - Name of the game: [a list of game codes](https://github.com/izzy2lost/ds-covers/blob/6d5cb8cc38d289a7ba4f0333fe2588405a41d79a/titles/EN.txt)
-- Date: no source
 - [`PCT.cs`](https://github.com/pleonex/tinke/blob/3263fc2baeea40c847e5267f826730210864fb8c/Plugins/Images/Images/Games/PCT.cs)
+- Date: [Wikipedia: Pokémon Trading Card Game](https://en.wikipedia.org/wiki/Pok%C3%A9mon_Trading_Card_Game)

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: []
 mime_types: []
-platforms: []
+platforms: ["mobile phones"]
 developers: ["Nokia"]
 first_released: ""
 date_basis: "no source"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "second reader", "platform"]
+needs: ["date", "samples", "second reader"]
 ---
 
 # Nokia raw (NOKIARAW)
@@ -86,3 +86,4 @@ The bits per pixel aren't written. LibRaw works them out: size × 8 / (width × 
 - Date: no source
 - [identify.cpp](https://github.com/LibRaw/LibRaw/blob/a8f6488f4403ea3bd8d7ec6b16e904b2e82b89b3/src/metadata/identify.cpp)
 - [decoders_dcraw.cpp](https://github.com/LibRaw/LibRaw/blob/a8f6488f4403ea3bd8d7ec6b16e904b2e82b89b3/src/decoders/decoders_dcraw.cpp)
+- Platform: LibRaw's list of cameras has Nokia phones, such as the N95 and the X2

@@ -406,6 +406,7 @@
 | 1987 | [Mono Magic](formats/m/mono-magic.md) | mon | raster | open tool |
 | 1987 | [MSX Graphos III](formats/m/msx-graphos-iii.md) | scr alf lay shp vdc atc | raster, game graphics, sprite or bitmap font | open tool |
 | 1987 | [MSX2 Dynamic Publisher (stamp, screen, font)](formats/m/msx2-dynamic-publisher.md) | stp pct fnt pap | raster | open tool |
+| <=1987 | [Multi-Vue icon](formats/m/multi-vue-icon.md) |  | raster, icon or cursor | open tool |
 | 1987 | [MyArt picture (Geneve 9640)](formats/m/myart-geneve.md) |  | raster | original software |
 | 1987 | [National Imagery Transmission Format](formats/n/national-imagery-transmission-format.md) | ntf nitf nsf | scientific or geospatial | open tool |
 | ~1987 | [NEC PC-98 Z's Staff Kid98 (ZIM)](formats/n/nec-pc-98-z-s-staff-kid98.md) | zim | raster | open tool |
@@ -3022,6 +3023,7 @@
 | <=2001 | [Mindjongg tileset](formats/m/mindjongg-tileset.md) | ipg | game graphics, sprite or bitmap font | open tool |
 | <=2001 | [Ming font (FDB)](formats/m/ming-fdb.md) | fdb | font | open tool |
 | 2001 | [Minolta MRW](formats/m/minolta-mrw.md) | mrw | camera raw | library |
+| 2001 | [mIRC Theme Standard (MTS)](formats/m/mirc-theme-standard.md) | mts | raster, document, catalogue or container | open tool |
 | 2001 | [MJ2](formats/m/mj2.md) | mj2 mjp2 | animation | open tool |
 | 2001 | [mkwinfont font description](formats/m/mkwinfont-fd.md) | fd | game graphics, sprite or bitmap font, text or character art | open tool |
 | 2001 | [MNG](formats/m/mng.md) | mng | animation | library |
@@ -4285,6 +4287,7 @@
 | <=2010 | [MAG (File Magic)](formats/m/mag-file-magic.md) | mag | document, catalogue or container | closed program only |
 | <=2010 | [Magellan raster map (RMP)](formats/m/magellan-rmp.md) | rmp | scientific or geospatial, document, catalogue or container | open tool |
 | 2010 | [Mapsforge map](formats/m/mapsforge-map.md) | map | vector, scientific or geospatial | library |
+| <=2010 | [Mateusz Bitmap Data](formats/m/mateusz-bitmap-data.md) | dat | game graphics, sprite or bitmap font | original software |
 | <=2010 | [Michael Jackson: The Experience BIN textures](formats/m/michael-jackson-the-experience-bin.md) | bin | texture | open tool |
 | <=2010 | [MSH mesh (Dragon Nest)](formats/d/dragon-nest-msh.md) | msh | 3D model or scene | open tool |
 | <=2010 | [National Geographic CNG](formats/n/national-geographic-cng.md) | cng | raster | open tool |
@@ -4405,6 +4408,7 @@
 | ~2011 | [Nintendo 3DS CTPK](formats/n/nintendo-3ds-ctpk.md) | ctpk | texture | open tool |
 | >=2011 | [Nintendo 3DS icon file (SMDH)](formats/n/nintendo-3ds-smdh.md) | smdh icn | raster, icon or cursor | open tool |
 | ~2011 | [Nintendo BCLIM / BFLIM](formats/n/nintendo-bclim-bflim.md) | bclim bflim | texture | open tool |
+| <=2011 | [Nintendo DS picture with the mark STD](formats/n/nintendo-ds-std-picture.md) |  | raster | open tool |
 | <=2011 | [Nonius KappaCCD image](formats/n/nonius-kappaccd.md) | kcd kccd | scientific or geospatial | open tool |
 | <=2011 | [ObjectView model (3DO)](formats/o/objectview-3do.md) | 3do | 3D model or scene | closed program only |
 | <=2011 | [Oldskool Demomaker object](formats/o/oldskool-demomaker-vobj.md) | vobj obj mvobj mobj | 3D model or scene | open tool |
@@ -5931,7 +5935,6 @@
 |  | [Masik](formats/m/masik.md) |  | vector, scientific or geospatial | closed program only |
 |  | [Masys Enhanced Game Unit pictures (AGd and ALPd)](formats/m/masys-agd.md) | ag alp | raster | open tool |
 |  | [Material eXchange Format (MXF)](formats/m/material-exchange-format.md) | mxf | video | open tool |
-|  | [Mateusz Bitmap Data](formats/m/mateusz-bitmap-data.md) | dat | game graphics, sprite or bitmap font | original software |
 |  | [MediaTek logo.bin](formats/m/mediatek-logo-bin.md) | bin | document, catalogue or container, raster | open tool |
 |  | [Melco OFM project](formats/m/melco-ofm-embroidery.md) | ofm | vector | open tool |
 |  | [Memir sprite set (MSS)](formats/m/memir-sprite-set.md) | mss | game graphics, sprite or bitmap font | original software |
@@ -5963,7 +5966,6 @@
 |  | [Mink FC picture](formats/m/mink-fc.md) | bmp | raster | open tool |
 |  | [Mink FD and FE picture](formats/m/mink-fd.md) | bmp | raster | open tool |
 |  | [MIRAX slide (MRXS)](formats/m/mirax-mrxs.md) | mrxs | raster, scientific or geospatial | library |
-|  | [mIRC Theme Standard (MTS)](formats/m/mirc-theme-standard.md) | mts | raster, document, catalogue or container | open tool |
 |  | [MISA (未沙ちゃんファイル)](formats/m/misa-animation.md) | msa | animation | closed program only |
 |  | [Mitsubishi MIT embroidery](formats/m/mitsubishi-mit-embroidery.md) | mit | vector | open tool |
 |  | [MIUI theme](formats/m/miui-theme.md) | mtz | document, catalogue or container, raster | open tool |
@@ -5989,7 +5991,6 @@
 |  | [MSU Screen Capture Lossless (SCLS)](formats/m/msu-screen-capture.md) | avi | video | open tool |
 |  | [MTcad drawing](formats/m/mtcad-drawing.md) | dra par | vector | original software |
 |  | [MTXT texture (MercurySteam)](formats/m/mercury-steam-mtxt.md) | bin | texture | open tool |
-|  | [Multi-Vue icon](formats/m/multi-vue-icon.md) |  | raster, icon or cursor | open tool |
 |  | [Multipaint page](formats/m/multipaint.md) | bin | raster | open tool |
 |  | [MuPAD graphics (XVC, XVZ)](formats/m/mupad-vcam-graphics.md) | xvc xvz | vector, scientific or geospatial | original software |
 |  | [MVI1 and MVI2 (Ikarion)](formats/i/ikarion-mvi.md) | mvi | animation | open tool |
@@ -6030,7 +6031,6 @@
 |  | [Nintendo DS bare graphics files (NTFT, NBFC, NBFS)](formats/n/nintendo-ds-ntft.md) | ntft ntfp nbfc nbfp nbfs plt char | texture, game graphics, sprite or bitmap font | open tool |
 |  | [Nintendo DS font (NFTR)](formats/n/nintendo-nitro-font.md) | nftr | game graphics, sprite or bitmap font | open tool |
 |  | [Nintendo DS layout files of JNLIB (BNCD, BNLL, BNCL, BNBL)](formats/n/nintendo-ds-jnlib-layout.md) | bncd bnll bncl bnbl | game graphics, sprite or bitmap font, document, catalogue or container | open tool |
-|  | [Nintendo DS picture with the mark STD](formats/n/nintendo-ds-std-picture.md) |  | raster | open tool |
 |  | [Nintendo DS screen file MBB](formats/n/nintendo-ds-mbb.md) | mbb | raster | open tool |
 |  | [Nintendo DS texture in TGA or PIC (NNS_Tga, NNS_Pic)](formats/n/nintendo-ds-nns-tga.md) | tga pic | texture, raster | open tool |
 |  | [Nintendo DS texture NTGA](formats/n/nintendo-ds-ntga.md) |  | texture | open tool |

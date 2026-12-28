@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["noecube"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Rich Whitehouse"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples"]
+needs: ["date", "samples"]
 ---
 
 # Noesis cube map
@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Noesis](https://www.richwhitehouse.com/index.php?content=inc_projects.php&showproject=91) by Rich Whitehouse, for Windows, version 4.474
 
 ## Related formats
 
@@ -75,3 +75,4 @@ None recorded yet.
 - Date: no source
 - [Noesis plugin](https://github.com/mrpostiga/noesis-plugins-official/blob/249d6ed953de3caf40376c8113e2bcd2b7a43a2d/Rich/fmt_noecube.py)
 - [`sky.noecube`](https://github.com/mrpostiga/noesis-plugins-official/blob/249d6ed953de3caf40376c8113e2bcd2b7a43a2d/Rich/data/sky.noecube)
+- Developer: [Noesis, page of its author](https://www.richwhitehouse.com/index.php?content=inc_projects.php&showproject=91)

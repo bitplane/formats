@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["nut"]
 mime_types: []
 platforms: ["GameCube", "Wii"]
-developers: []
+developers: ["Namco"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples"]
+needs: ["date", "samples"]
 ---
 
 # Namco texture for the GameCube (NUTC)
@@ -118,3 +118,4 @@ The picture follows the header, and the palette follows the picture. Each mipmap
 - [`NUTTexture.Serializer.cs`](https://github.com/marco-calautti/Rainbow/blob/51bb1834181c474893bdfbd810e3a45fe6397914/Rainbow.ImgLib/ImgLib/Formats/Implementation/NUTTexture.Serializer.cs)
 - [`NamcoTexture.Serializer.cs`](https://github.com/marco-calautti/Rainbow/blob/51bb1834181c474893bdfbd810e3a45fe6397914/Rainbow.ImgLib/ImgLib/Formats/Implementation/NamcoTexture.Serializer.cs)
 - [`NUTC.cs`](https://github.com/Venomalia/DolphinTextureExtraction-tool/blob/2b9619ced977277ad0be11dae7a1e13c031df822/lib/AuroraLip/Texture/Formats/NUTC.cs)
+- Developer: Rainbow's description calls it a special version of a format "supposedly developed by Namco"; Switch Toolbox names the later kind "Namco Universal Texture Container", [`NUT.cs`](https://github.com/KillzXGaming/Switch-Toolbox/blob/70aae263da606733e720c97c7dd0e0ae24131594/File_Format_Library/FileFormats/Texture/NUT.cs)

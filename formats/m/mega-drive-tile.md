@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: []
 mime_types: []
 platforms: ["Sega Mega Drive"]
-developers: []
+developers: ["Sega"]
 first_released: "<=1988"
 date_basis: "sourced limit: the year the console came out"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "samples", "original software"]
 ---
 
 # Mega Drive tile
@@ -57,8 +57,6 @@ The maker's own kits for games were not found on archive.org on 28 December 2026
 - [Tile Layer Pro 1.1](https://archive.org/details/tlp11), Windows, 2001
 - [Tile Molester](https://archive.org/details/tm_20230212), 2005
 
-Neither was opened for this page.
-
 ## Related formats
 
 - [Master System and Game Gear tile](../m/master-system-tile.md): the older consoles of the same maker
@@ -82,3 +80,4 @@ A colour in a palette has 2 bytes, high byte first. From the highest bit: 4 unus
 - [`vdp_render.c`](https://github.com/ekeeke/Genesis-Plus-GX/blob/6f6d34f43e4bb691588361f99f0733b78424c698/core/vdp_render.c)
 - [`tile.rs`](https://github.com/Optiroc/SuperFamiconv/blob/54f10893432f14c4fa81d7d8b8e5826f929b5f7f/src/mode/tile.rs)
 - [`color.rs`](https://github.com/Optiroc/SuperFamiconv/blob/54f10893432f14c4fa81d7d8b8e5826f929b5f7f/src/mode/color.rs)
+- Developer: [Wikipedia: Sega Genesis](https://en.wikipedia.org/wiki/Sega_Genesis), the maker of the console

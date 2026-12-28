@@ -6,7 +6,7 @@ kinds: ["document, catalogue or container"]
 extensions: ["ini"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Maxthon Limited"]
 first_released: "<=2007"
 date_basis: "sourced limit: the date of the tool SkinWizard"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "specification", "samples"]
+needs: ["specification", "samples"]
 ---
 
 # Maxthon 2 skin
@@ -108,3 +108,4 @@ The numbers are separated by a space.
 
 - [SkinWizard, files on SourceForge (Form1.cs and inifile.cs in the archive with the source)](https://sourceforge.net/projects/skinwizard/files/)
 - [SkinWizard, project page](https://sourceforge.net/p/skinwizard/wiki/)
+- Developer: [Wikipedia: Maxthon](https://en.wikipedia.org/wiki/Maxthon), which writes the name "Maxthon limited Ltd"; other sources there have "Maxthon International Limited"

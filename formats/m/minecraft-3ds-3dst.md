@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["3dst"]
 mime_types: []
 platforms: ["Nintendo 3DS"]
-developers: []
+developers: ["Other Ocean Interactive"]
 first_released: "<=2017"
 date_basis: "sourced limit: Minecraft came out for the New Nintendo 3DS on 13 September 2017 (Wikipedia)"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples"]
+needs: ["date", "samples"]
 ---
 
 # Minecraft 3DS texture (3DST)
@@ -57,8 +57,6 @@ None recorded yet.
 Perhaps a changed copy, because its page calls it modified, without saying what was done; no unchanged copy of the whole game was found:
 
 - [Minecraft: New Nintendo 3DS Edition](https://archive.org/details/minecraft-new-nintendo-3-ds-edition-usa.-3ds), New Nintendo 3DS, USA
-
-Neither was opened for this page.
 
 ## Related formats
 
@@ -108,3 +106,4 @@ The picture is stored upside down, with the bottom row first. If the used height
 - <https://github.com/Cracko298/3DST-Converter/blob/6cacd0cbfe5023f35c7b05f4a67b1f1fcedcc3cc/etc_converter.py>
 - [`tex3dst.py`](https://github.com/STBrian/py3dst/blob/501712ee5e58a607f8d815f42368a2bf9a147b5e/src/py3dst/tex3dst.py)
 - [MC-3DST-Documentation](https://github.com/Cracko298/MC-3DST-Documentation/blob/f1cf0089444595e60f0ada3ea67595d8f61473f2/README.md)
+- Developer: [Wikipedia: New Nintendo 3DS](https://en.wikipedia.org/wiki/New_Nintendo_3DS), table of games; the publisher was Mojang

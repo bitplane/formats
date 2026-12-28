@@ -50,7 +50,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-- [The 7th Guest, version for Windows 95](https://archive.org/details/t7gdisk1): 1997, first disc
+- [The 7th Guest, version for Windows 95](https://archive.org/details/t7gdisk1): 1997, both discs
 - [The 7th Guest 2.0](https://archive.org/details/the-7th-guest-version-2.0): 1993, for DOS, disc images
 - [The 7th Guest, Macintosh](https://archive.org/details/the-7th-guest-1996-macintosh-cd-rom): 1996, disc image
 - [The 7th Guest on Steam](https://store.steampowered.com/app/255920/): sold for Windows
