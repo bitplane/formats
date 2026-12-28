@@ -5,7 +5,7 @@ also_known_as: ["Extended BMP"]
 kinds: ["raster", "video"]
 extensions: ["ebmp"]
 mime_types: []
-platforms: []
+platforms: ["Windows", "Linux", "macOS"]
 developers: ["AviSynth developers"]
 first_released: ""
 date_basis: "no source"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "second reader", "platform"]
+needs: ["date", "samples", "second reader"]
 ---
 
 # AviSynth EBMP
@@ -105,3 +105,4 @@ With three planes, the whole Y plane comes first, then U, then V, one byte per v
 - [ImageWriter](https://github.com/AviSynth/AviSynthPlus/blob/a8c8422173bedf1114d2da58dc08413648e7a794/distrib/docs/english/source/avisynthdoc/corefilters/imagewriter.rst)
 - [ImageWriter.cpp](https://github.com/AviSynth/AviSynthPlus/blob/a8c8422173bedf1114d2da58dc08413648e7a794/plugins/ImageSeq/ImageWriter.cpp)
 - [ImageReader.cpp](https://github.com/AviSynth/AviSynthPlus/blob/a8c8422173bedf1114d2da58dc08413648e7a794/plugins/ImageSeq/ImageReader.cpp)
+- [Wikipedia: AviSynth](https://en.wikipedia.org/wiki/AviSynth): the platforms

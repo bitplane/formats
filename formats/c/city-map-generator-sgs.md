@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["sgs"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: []
-first_released: "<=2012"
-date_basis: "the description is dated November 2012"
+first_released: "<=2009"
+date_basis: "sourced limit: a post about the program of 27 February 2009"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["date", "samples", "developer", "platform", "software that opens it", "second reader"]
+needs: ["date", "samples", "developer", "software that opens it", "second reader"]
 ---
 
 # Roleplaying City Map Generator city
@@ -46,7 +46,8 @@ None recorded yet.
 
 ## Original software
 
-Roleplaying City Map Generator 5.4.
+- [Roleplaying City Map Generator](https://inkwellideas.com/worldbuilding/roleplaying-city-map-generator), Windows: a copy on the site of Inkwell Ideas
+- [Version 5.40](https://stargazersworld.com/2009/02/27/roleplaying-city-map-generator/), a copy on Stargazer's World, February 2009
 
 ## Related formats
 
@@ -125,3 +126,5 @@ First their number, then x, y and diameter for each tree. The file ends with a l
 ## Sources
 
 - [SGS file format](https://paulbourke.net/dataformats/sgs/)
+- Date: [Stargazer's World, 27 February 2009](https://stargazersworld.com/2009/02/27/roleplaying-city-map-generator/)
+- [Inkwell Ideas](https://inkwellideas.com/worldbuilding/roleplaying-city-map-generator): the platform

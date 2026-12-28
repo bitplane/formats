@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["cs"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Color Schemer"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "date", "developer", "second reader", "specification"]
+needs: ["samples", "date", "second reader", "specification"]
 ---
 
 # ColorSchemer palette
@@ -85,3 +85,4 @@ Each colour:
 
 - Date: no source
 - [colorschemer.py](https://github.com/olivierberten/SwatchBooker/blob/c5c8b021c8f9420c26c11372c95a4a6f440dcc97/src/swatchbook/codecs/colorschemer.py)
+- [Review by Indezine](https://www.indezine.com/products/other/colorschemer.html): the maker

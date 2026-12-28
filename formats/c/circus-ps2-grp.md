@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["grp", "dat"]
 mime_types: []
 platforms: ["PlayStation 2"]
-developers: []
+developers: ["Circus"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "date", "second reader"]
+needs: ["date", "second reader"]
 ---
 
 # Circus GRP (PlayStation 2)
@@ -86,9 +86,11 @@ In the second line bit 7 is not part of the length, so only bits 5 and 6 count, 
 
 ## Open questions and notes
 
+- The maker given here is that of the Da Capo games. The makers of the other games were not looked up.
 - No other reader was found under this name in GARbro or Verviewer. GARbro reads the Windows formats of Circus.
 
 ## Sources
 
 - Date: no source
 - [PS2 Visual Novel Tool, `circus.gd`](https://github.com/punk7890/PS2-Visual-Novel-Tool/blob/e27f4f940af07f46ae1dbed7cdefd9e4be5cf667/src/scenes/circus.gd)
+- [Wikipedia: Da Capo](https://en.wikipedia.org/wiki/Da_Capo_%28visual_novel%29): made by Circus, also on the PlayStation 2

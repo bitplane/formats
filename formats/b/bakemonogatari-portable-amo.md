@@ -6,9 +6,9 @@ kinds: ["3D model or scene"]
 extensions: ["amo"]
 mime_types: []
 platforms: ["PlayStation Portable"]
-developers: []
-first_released: ""
-date_basis: ""
+developers: ["Bandai Namco Games"]
+first_released: "<=2012"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "samples", "original software", "date"]
+needs: ["samples", "date"]
 ---
 
 # Bakemonogatari Portable model (AMO)
@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Bakemonogatari Portable](https://archive.org/details/bakemonogatari-portable), 2012, PlayStation Portable, Japanese disc
 
 ## Related formats
 
@@ -116,3 +116,4 @@ The textures are in a file of the same name with the ending `.amt`, which begins
 - [`fmt_BakemonogatariPSP_amo.py`](https://github.com/mrpostiga/noesis-plugins-official/blob/249d6ed953de3caf40376c8113e2bcd2b7a43a2d/finale00/fmt_BakemonogatariPSP_amo.py)
 - [`imp_bakemonogatari.ms`](https://github.com/coreynguyen/mxs_bakemonogatari_psp/blob/a2c5631fbaf5769f4230c3cf521c207e0e394b50/imp_bakemonogatari.ms)
 - [model-format.md](https://github.com/vVKamiVv/bakemonogatari-portable-research/blob/ec9c481c50be23758d8e5f2ee6566a1983779ac4/docs/model-format.md)
+- Date: [Wikipedia: Bakemonogatari](https://en.wikipedia.org/wiki/Bakemonogatari), 23 August 2012. Also the maker

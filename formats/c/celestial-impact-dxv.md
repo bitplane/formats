@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["animation"]
 extensions: ["dxv"]
 mime_types: []
-platforms: []
-developers: []
-first_released: ""
-date_basis: "no source"
+platforms: ["Windows"]
+developers: ["Celestial Impact Team"]
+first_released: "<=2008"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "platform", "samples", "original software"]
+needs: ["date", "samples", "original software"]
 ---
 
 # DXV film (Celestial Impact)
@@ -75,5 +75,5 @@ The reader shows 10 frames in a second.
 
 ## Sources
 
-- Date: no source
+- Date: [RAWG: Celestial Impact](https://rawg.io/games/celestial-impact), 15 May 2008. Also the maker and the platform
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

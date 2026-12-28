@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["int"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Optical Research Associates", "Synopsys"]
 first_released: "<=2011"
 date_basis: "sourced limit: Gwyddion's news list, which says when the reader was added"
 registry_ids:
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation", "developer"]
+needs: ["date", "samples", "original software", "documentation"]
 ---
 
 # Code V INT
 
-Text files with the measured shape or effect of a lens or mirror, for the optical design program Code V. A grid file is a picture: one whole number for each point. Other files of the same kind hold a few coefficients instead.
+Text files with the measured shape or effect of a lens or mirror, for the optical design program Code V. Optical Research Associates made it; Synopsys bought the firm in 2010. A grid file is a picture: one whole number for each point. Other files of the same kind hold a few coefficients instead.
 
 ## How to recognise it
 
@@ -87,3 +87,4 @@ The readers do not agree on the sizes after `GRD`. Gwyddion takes the first as t
 - [Gwyddion's list of formats](https://gwyddion.net/documentation/user-guide-en/file-formats.html)
 - [codevfile.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/codevfile.c)
 - [io.py](https://github.com/brandondube/prysm/blob/5008f47803af6ff69eed474fca049456076e4a7d/prysm/io.py)
+- [Wikipedia: Synopsys](https://en.wikipedia.org/wiki/Synopsys): the maker of Code V

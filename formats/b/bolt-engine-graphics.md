@@ -6,9 +6,9 @@ kinds: ["document, catalogue or container", "raster", "animation", "game graphic
 extensions: ["blt", "rtf"]
 mime_types: []
 platforms: ["Windows", "Philips CD-i"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Funhouse Design"]
+first_released: "<=1993"
+date_basis: "sourced limit: the year of Cartoon Carnival on the CD-i"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "specification"]
 ---
 
 # BOLT library and RTF animation
@@ -49,11 +49,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Cartoon Carnival](https://archive.org/details/win3_hbcc), file `win3_hbcc.zip`, folder `ASSETS`: seven `.BLT` libraries, such as `BOOTHS.BLT` and `SCOOBY.BLT`
+- [Merlin's Apprentice](https://archive.org/details/merlins-apprentice), file `BOLTLIB.BLT`, and [Labyrinth of Crete](https://archive.org/details/labyrinth-of-crete), file `DISC/BOLTLIB.BLT`
 
 ## Original software
 
-None recorded yet.
+- [Merlin's Apprentice](https://archive.org/details/merlins-apprentice), 1995, Windows 3.1 and Macintosh, and [for the CD-i](https://archive.org/details/merlins-apprentice-philips-cd-i-europe), 1995, European disc
+- [Labyrinth of Crete](https://archive.org/details/labyrinth-of-crete), 1996, Windows and Macintosh
+- [Cartoon Carnival](https://archive.org/details/win3_hbcc), 1995, Windows, and [for the CD-i](https://archive.org/details/CARTOONCARNIVAL), 1993
 
 ## Related formats
 
@@ -141,7 +144,8 @@ Width and height aren't in the file. The program knows them. Pictures with small
 
 ## Sources
 
-- Date: no source
+- Date: [Cartoon Carnival on the CD-i](https://archive.org/details/CARTOONCARNIVAL), 1993
+- [Cartoon Carnival for Windows](https://archive.org/details/win3_hbcc): made by Funhouse Design
 - [`carnival/resource.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/bolt/carnival/resource.cpp) for the kinds, [`detection_tables.h`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/bolt/detection_tables.h) for the games, [`carnival/cdi_stream.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/bolt/carnival/cdi_stream.cpp) for `RTFH`
 - [CD-i notes: real-time files](https://github.com/vs-sr-dev/cdi-merlinsapprentice-doc/blob/b7146c9a511151ffe80cf89df6073542b0e4bc4a/docs/06-realtime-files.md)
 - [`resource.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/bolt/resource.cpp)

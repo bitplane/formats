@@ -6,9 +6,9 @@ kinds: ["game graphics, sprite or bitmap font", "raster"]
 extensions: ["rsrc"]
 mime_types: []
 platforms: ["Classic Mac OS"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Glenn Andreas"]
+first_released: "<=1995"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "documentation"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Blobbo pictures (BTMP and PMP8)
@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Blobbo](https://www.macintoshrepository.org/6199-blobbo), 1995, Classic Mac OS
 
 ## Related formats
 
@@ -83,6 +83,6 @@ The pixels follow, row by row from the top. The highest bit of a byte is the lef
 
 ## Sources
 
-- Date: no source
+- Date: [Macintosh Repository: Blobbo](https://www.macintoshrepository.org/6199-blobbo), 1995. Also the maker
 - [resource_dasm, `README.md`](https://github.com/fuzziqersoftware/resource_dasm/blob/fc793422dd3cb5740aca4a7a81307de028c888f7/README.md): resource types, colour table, `blobbo_render`
 - [resource_dasm, `Blobbo-BTMP-PMP8.cc`](https://github.com/fuzziqersoftware/resource_dasm/blob/fc793422dd3cb5740aca4a7a81307de028c888f7/src/SpriteDecoders/Blobbo-BTMP-PMP8.cc)

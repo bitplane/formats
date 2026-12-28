@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["fn"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["D. Ment"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples"]
+needs: ["date"]
 ---
 
 # FN bitmap font (Bloček)

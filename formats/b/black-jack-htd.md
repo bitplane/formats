@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: []
 mime_types: []
 platforms: ["PlayStation 2"]
-developers: []
+developers: ["SystemSoft Alpha"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "date", "extension", "second reader"]
+needs: ["date", "extension", "second reader"]
 ---
 
 # Black Jack HTD
@@ -85,6 +85,7 @@ The palette has red, green, blue and alpha for each colour, in plain order. An a
 
 ## Open questions and notes
 
+- The maker given here is that of Moe Moe 2-Ji Taisen Deluxe. The makers of the other games were not found.
 - No other reader was found under this name in GARbro or Verviewer.
 
 ## Sources
@@ -92,3 +93,4 @@ The palette has red, green, blue and alpha for each colour, in plain order. An a
 - Date: no source
 - [PS2 Visual Novel Tool, `blackJack.gd`](https://github.com/punk7890/PS2-Visual-Novel-Tool/blob/e27f4f940af07f46ae1dbed7cdefd9e4be5cf667/src/scenes/blackJack.gd)
 - [`comFuncs.gd`](https://github.com/punk7890/PS2-Visual-Novel-Tool/blob/e27f4f940af07f46ae1dbed7cdefd9e4be5cf667/src/comFuncs.gd)
+- [Game Watch, 4 April 2008](https://game.watch.impress.co.jp/docs/20080404/moe.htm), in Japanese: Moe Moe 2-Ji Taisen Deluxe by SystemSoft Alpha

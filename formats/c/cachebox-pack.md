@@ -5,8 +5,8 @@ also_known_as: ["CacheBox"]
 kinds: ["scientific or geospatial", "document, catalogue or container"]
 extensions: ["pack"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Android", "Windows"]
+developers: ["Team CacheBox"]
 first_released: "<=2010"
 date_basis: "sourced limit: Mobile Atlas Creator could write the format from version 1.7 of 5 February 2010"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "developer", "platform", "documentation"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # CacheBox map pack (PACK)
@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [CacheBox, source code](https://github.com/Ging-Buh/cachebox/blob/5416d6729ab50d65db3e3a224518087352c30009/README.md), for Android and Windows. Its code for these maps was not looked for
 
 ## Related formats
 
@@ -86,3 +86,4 @@ This is what Mobile Atlas Creator writes. All numbers are stored low byte first.
 
 - [Mobile Atlas Creator: `CHANGELOG.txt`](https://github.com/larroy/mobac/blob/a94c3bc6926e2202122de9c93c5661a2a905c2f7/CHANGELOG.txt)
 - [`CacheBox.java`](https://github.com/larroy/mobac/blob/a94c3bc6926e2202122de9c93c5661a2a905c2f7/src/main/java/mobac/program/atlascreators/CacheBox.java)
+- [CacheBox, `README.md`](https://github.com/Ging-Buh/cachebox/blob/5416d6729ab50d65db3e3a224518087352c30009/README.md): the maker and the platforms

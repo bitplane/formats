@@ -6,7 +6,7 @@ kinds: ["raster", "animation"]
 extensions: ["cpm", "flm"]
 mime_types: []
 platforms: ["ChrysaLisp"]
-developers: []
+developers: ["Chris Hinsley"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "developer", "second reader"]
+needs: ["date", "samples", "second reader"]
 ---
 
 # ChrysaLisp pixmap (CPM)
@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [ChrysaLisp](https://github.com/vygr/ChrysaLisp/tree/d386fd99835d0f058fecdace3e7313fe38500105), source code
 
 ## Related formats
 
@@ -101,3 +101,4 @@ The first colour named is in the highest bits.
 - [rle.inc](https://github.com/vygr/ChrysaLisp/blob/d386fd99835d0f058fecdace3e7313fe38500105/lib/streams/rle.inc)
 - [class.vp](https://github.com/vygr/ChrysaLisp/blob/d386fd99835d0f058fecdace3e7313fe38500105/gui/pixmap/class.vp)
 - [flm.vp](https://github.com/vygr/ChrysaLisp/blob/d386fd99835d0f058fecdace3e7313fe38500105/gui/pixmap/flm.vp)
+- [GitHub account of the maker](https://github.com/vygr): his name

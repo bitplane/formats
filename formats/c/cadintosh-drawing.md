@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "developer"]
+needs: ["date"]
 ---
 
 # CADintosh drawing
@@ -122,3 +122,4 @@ A library begins with 4 bytes, and then has 26 bytes for each symbol: 20 for the
 ## Sources
 
 - Layout: worked out for this page from the samples on DiscMaster, December 2026
+- [Site of Lemkesoft](http://www.lemkesoft.com/en/products/cadintosh/cadintosh-history): CADintosh is among its programs

@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["t2b"]
 mime_types: []
 platforms: ["Cybook"]
-developers: []
+developers: ["Bookeen"]
 first_released: "<=2009"
 date_basis: "sourced limit: the copyright line in calibre's source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "unproven decoder only"
 status: researched
-needs: ["date", "samples", "second reader", "developer"]
+needs: ["date", "samples", "second reader"]
 ---
 
 # Cybook thumbnail (T2B)
@@ -52,8 +52,6 @@ None recorded yet.
 
 - [Cybook firmware](https://archive.org/details/cybook_fw), for the Cybook Gen3
 
-It was not opened for this page.
-
 ## Related formats
 
 None known.
@@ -69,3 +67,4 @@ None recorded yet.
 ## Sources
 
 - [calibre: `t2b.py`](https://github.com/kovidgoyal/calibre/blob/16443907b55b7c0234626fcbdbe88434ccd53919/src/calibre/devices/cybook/t2b.py)
+- [Wikipedia: Bookeen](https://en.wikipedia.org/wiki/Bookeen): the maker of the Cybook

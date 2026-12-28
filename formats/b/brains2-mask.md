@@ -6,9 +6,9 @@ kinds: ["scientific or geospatial"]
 extensions: ["mask"]
 mime_types: []
 platforms: []
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["University of Iowa"]
+first_released: "<=2002"
+date_basis: "sourced limit: the year of an article on the BRAINS2 toolbox"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "original software", "developer", "platform", "MIME type"]
+needs: ["date", "samples", "original software", "platform", "MIME type"]
 ---
 
 # BRAINS2 mask
@@ -109,7 +109,7 @@ In the number of a part, bit 0 is set for the upper half in x, bit 1 for y and b
 
 ## Sources
 
-- Date: no source
+- Date: [Fully automated analysis using BRAINS: AutoWorkup](https://pmc.ncbi.nlm.nih.gov/articles/PMC3827877), which names an article of 2002 on the BRAINS2 toolbox. Its authors are at the University of Iowa
 - [itkBrains2MaskImageIO.cxx](https://github.com/InsightSoftwareConsortium/ITK/blob/389c62087f77cf116cf53039f4d667a544c824bc/Code/IO/itkBrains2MaskImageIO.cxx)
 - [itkBrains2HeaderBase.cxx](https://github.com/InsightSoftwareConsortium/ITK/blob/389c62087f77cf116cf53039f4d667a544c824bc/Code/IO/itkBrains2HeaderBase.cxx)
 - [itkOctree.txx](https://github.com/InsightSoftwareConsortium/ITK/blob/389c62087f77cf116cf53039f4d667a544c824bc/Code/Common/itkOctree.txx)

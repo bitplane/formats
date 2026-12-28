@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["cfp"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Answers 2000 Limited"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "developer", "samples", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # CoverFactory project
@@ -62,10 +62,10 @@ Not described in the sources opened here.
 
 ## Open questions and notes
 
-The program was not opened for this page.
+The site has a copyright line of 2001 to 2018. Which year the program is from, is not known.
 
 ## Sources
 
 - Date: no source
-- [CoverFactory](http://www.coverfactory.com/)
+- [CoverFactory](http://www.coverfactory.com/): also the maker
 - [TrID: CoverFactory Project](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/c/cfp.trid.xml)

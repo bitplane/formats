@@ -6,9 +6,9 @@ kinds: ["document, catalogue or container", "raster"]
 extensions: ["dsl"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Qkiz"]
+first_released: "<=2004"
+date_basis: "sourced limit: the news on the maker's page, July 2004"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "documentation", "samples", "developer"]
+needs: ["date", "documentation", "samples"]
 ---
 
 # Critical Seeker picture packet (DSL)
@@ -66,7 +66,7 @@ No description was found. Only the first bytes are known.
 
 ## Sources
 
-- Date: no source
+- Date: the maker's page of December 2006, below: version 4.0 came out on 16 July 2004
 - [TrID: `dsl`](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/d/dsl.trid.xml)
 - [Critical Seeker, the maker's page of December 2006](https://web.archive.org/web/20061224032425/http://www.qkiz.com:80/critical-seeker/)
 - [dexvert: `embeddedJPG.js`](https://github.com/Sembiance/dexvert/blob/9bf9cc42f2bd7f02c18d07bf0de8919cda49c876/src/format/image/embeddedJPG.js)

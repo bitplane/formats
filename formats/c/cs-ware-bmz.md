@@ -7,8 +7,8 @@ extensions: ["bmz", "fcz", "pbp", "pbd"]
 mime_types: []
 platforms: ["PlayStation 2"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=2003"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -92,5 +92,5 @@ The first picture has a head of 8 bytes: width (2), height (2), size of the pixe
 
 ## Sources
 
-- Date: no source
+- Date: [Wikipedia: EVE Burst Error](https://en.wikipedia.org/wiki/EVE_Burst_Error). The PlayStation 2 version came out on 24 July 2003
 - [PS2 Visual Novel Tool, `c'sWare.gd`](https://github.com/punk7890/PS2-Visual-Novel-Tool/blob/e27f4f940af07f46ae1dbed7cdefd9e4be5cf667/src/scenes/c%27sWare.gd)

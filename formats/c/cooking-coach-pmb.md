@@ -75,9 +75,10 @@ Numbers have the low byte first.
 
 - The size of the screen and the size of the palette suggest 1 byte for each pixel, but the description doesn't say it.
 - Still to find: order of the pixels
-- The game is probably the one sold as "My Healthy Cooking Coach". GBATEK gives only the short name, and nothing found so far proves it
+- The game is probably the one sold as "My Healthy Cooking Coach". GBATEK gives only the short name, and nothing found so far proves it. My Healthy Cooking Coach is by Ubisoft and came out in North America on 23 June 2009
 
 ## Sources
 
 - Date: no source
 - [GBATEK: DS Files, 2D Video](https://problemkaputt.de/gbatek-ds-files-2d-video.htm)
+- [Wikipedia: list of Nintendo DS games, J to P](https://en.wikipedia.org/wiki/List_of_Nintendo_DS_games_%28J%E2%80%93P%29): My Healthy Cooking Coach

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "developer", "samples"]
 ---
 
 # Creation Workshop and NovaMaker sliced model (CWS)
@@ -57,7 +57,8 @@ None recorded yet.
 
 ## Original software
 
-Creation Workshop; NovaMaker
+- [Creation Workshop D7 1.0.0.54](https://archive.org/details/creation-workshop-d-7-1.0.0.54.7z)
+- NovaMaker
 
 ## Related formats
 
@@ -82,7 +83,7 @@ Then the commands follow. Special comments steer the pictures: `;<Slice> 12` sho
 
 ## Open questions and notes
 
-The example line is in the form in which uv3dp and UVtools write it; the original programs were not looked at.
+The example line is in the form in which uv3dp and UVtools write it; the original programs were not looked at. The item of Creation Workshop on archive.org has the date 20 January 2015, but it was put there only in 2025, so the date is uncertain.
 
 ## Sources
 

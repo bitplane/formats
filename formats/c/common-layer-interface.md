@@ -6,9 +6,9 @@ kinds: ["3D model or scene"]
 extensions: ["cli"]
 mime_types: []
 platforms: []
-developers: []
-first_released: ""
-date_basis: ""
+developers: ["CLI Development Group"]
+first_released: "<=1994"
+date_basis: "sourced limit: the page with the description has been on the web since September 1994"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["developer", "samples", "date"]
+needs: ["samples", "date"]
 ---
 
 # Common Layer Interface (CLI)
@@ -106,5 +106,5 @@ The example in the description has the date 7 April 1993. The page itself has be
 
 ## Sources
 
-- [Common Layer Interface (CLI), version 2.0, a copy of the description](http://www.hmilch.net/downloads/cli_format.html)
+- Date: [Common Layer Interface (CLI), version 2.0, a copy of the description](http://www.hmilch.net/downloads/cli_format.html). Its appendix names the CLI Development Group
 - [3D Converter: list of formats](http://3dconverter.synology.me/3doc/formats-f.htm)

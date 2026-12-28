@@ -6,9 +6,9 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: []
 mime_types: []
 platforms: ["Java ME"]
-developers: []
-first_released: "<=2008"
-date_basis: "sourced limit: the tool's notes give 2008 as the year of the game"
+developers: ["Vivendi Games Mobile"]
+first_released: "<=2009"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "samples", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Crash Bandicoot: Mutant Island font
@@ -83,6 +83,7 @@ Numbers have the high byte first.
 
 ## Open questions and notes
 
+- The notes of the tool give 2008 as the year of the game, Wikipedia gives July 2009. Glu Mobile published it.
 - The text file doesn't name the two parts of a composed letter. They are from the code of the tool.
 
 ## Sources
@@ -90,3 +91,4 @@ Numbers have the high byte first.
 - [`Crash_font_file_format.txt`](https://github.com/bartlomiejduda/Tools/blob/7f7ce0095177186f61635c70153d746dac9f23d5/NEW%20Tools/Crash%20Bandicoot%20Mutant%20Island%202008/Crash%20Mutant%20Island%20Font%20Tool/Crash_font_file_format.txt)
 - [`Crash_Mutant_Island_Font_Tool.py`](https://github.com/bartlomiejduda/Tools/blob/7f7ce0095177186f61635c70153d746dac9f23d5/NEW%20Tools/Crash%20Bandicoot%20Mutant%20Island%202008/Crash%20Mutant%20Island%20Font%20Tool/Crash_Mutant_Island_Font_Tool.py)
 - [Manual](https://github.com/bartlomiejduda/Tools/blob/7f7ce0095177186f61635c70153d746dac9f23d5/NEW%20Tools/Crash%20Bandicoot%20Mutant%20Island%202008/Crash%20Mutant%20Island%20Font%20Tool/crash_font_tool_manual.html)
+- Date: [Wikipedia: list of Crash Bandicoot games](https://en.wikipedia.org/wiki/List_of_Crash_Bandicoot_video_games), July 2009. Also the maker

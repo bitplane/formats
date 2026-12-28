@@ -5,8 +5,8 @@ also_known_as: ["CBZ", "CBR", "CB7", "CBT", "CBA", "Comic archive"]
 kinds: ["raster", "document, catalogue or container"]
 extensions: ["cbz", "cbr", "cb7", "cbt", "cba"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["any"]
+developers: ["David Ayton"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "platform", "developer", "samples"]
+needs: ["date", "samples"]
 ---
 
 # Comic book archive (CBZ, CBR, CB7, CBT, CBA)
@@ -59,7 +59,7 @@ None recorded yet.
 
 ## Original software
 
-- CDisplay, the first program for `.cbr`
+- CDisplay by David Ayton, the first program for `.cbr`
 - ComicRack, from which `ComicInfo.xml` comes
 
 ## Related formats
@@ -104,6 +104,6 @@ Some programs put such facts into the comment of the ZIP file instead.
 ## Sources
 
 - Date: no source
-- [Comic book archive](https://en.wikipedia.org/wiki/Comic_book_archive)
+- [Comic book archive](https://en.wikipedia.org/wiki/Comic_book_archive): also the maker
 - [documentation of ComicInfo.xml](https://github.com/anansi-project/comicinfo/blob/99e1453a163c777b4b5320a68732f6f133ac7918/DOCUMENTATION.md)
 - [schema 2.0](https://github.com/anansi-project/comicinfo/blob/99e1453a163c777b4b5320a68732f6f133ac7918/schema/v2.0/ComicInfo.xsd)

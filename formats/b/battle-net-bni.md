@@ -5,7 +5,7 @@ also_known_as: ["icons.bni", "Battle.net icon file"]
 kinds: ["icon or cursor"]
 extensions: ["bni"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Blizzard Entertainment"]
 first_released: "<=2003"
 date_basis: "sourced limit: description of 2 January 2003"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "documentation only"
 status: researched
-needs: ["date", "platform", "samples"]
+needs: ["date", "samples"]
 ---
 
 # Battle.net icons (BNI)
@@ -77,3 +77,4 @@ None recorded yet.
 ## Sources
 
 - [Loading icons.bni](https://github.com/BNETDocs/bnetdocs-web/blob/812fbc8bed97a60b28e178453d647f11c4074b2f/src/Static/a/loading-icons-bni.txt)
+- [Wikipedia: Battle.net](https://en.wikipedia.org/wiki/Battle.net): the platform

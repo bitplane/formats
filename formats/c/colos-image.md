@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["image"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Markem-Imaje"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2007"
+date_basis: "sourced limit: an article of October 2007 on CoLOS"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "documentation", "samples", "platform"]
+needs: ["date", "documentation", "samples"]
 ---
 
 # CoLOS image
@@ -66,6 +66,6 @@ No description was found. Only the first bytes are known.
 
 ## Sources
 
-- Date: no source
+- Date: [Food Engineering, 2 October 2007](https://foodengineeringmag.com/articles/85870-coding-and-labeling-software): CoLOS is certified for Windows Vista. Also the platform
 - [TrID: `image-colos`](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/i/image-colos.trid.xml)
 - [CoLOS Create 5.0, free to try](http://web.archive.org/web/20111016064256/http://www.markem-imaje.com:80/products/software/packaged-coding-software&p=colos_create_free_evaluation)
