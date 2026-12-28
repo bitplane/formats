@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["fnt"]
 mime_types: []
-platforms: ["MS-DOS", "Windows", "Linux"]
+platforms: ["DOS", "Windows", "Linux"]
 developers: ["Hans Harder"]
 first_released: ""
 date_basis: "no source"

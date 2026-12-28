@@ -5,7 +5,7 @@ also_known_as: ["TIG font"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["9", "24", "40", "cga", "h&e"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["Spółdzielnia Pracy Informatyków InfoService"]
 first_released: "~1989"
 date_basis: "first release of the word processor"

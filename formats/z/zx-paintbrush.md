@@ -84,7 +84,7 @@ The number of colour lines tells how high a block is. For a picture of 192 rows 
 
 ## Open questions and notes
 
-None recorded yet.
+- ZX-Paintbrush also knows `.zxb`, a container of its sister program ZX-Blockeditor, for blocks of a tape ([PixULA: comparison](https://github.com/D0k-Soundwave/PixULA/blob/484022c7f2c8fb1e6a4d1edd038ebe1bb005b831/docs/ZX_PAINTBRUSH_COMPARISON.md)). Its layout was not found
 
 ## Sources
 
@@ -92,3 +92,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ZX-Paintbrush), CC0
 - [recoil: `recoil.fu` line 6982](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L6982)
 - [SpectraLab: ZX Spectrum Graphics Format Reference](https://github.com/Bedazzle/SpectraLab/blob/12f1e017d8d941bcce4652d90f09a60ed0d9dde6/ZX_SPECTRUM_GRAPHICS_GUIDE.md)
+- [PixULA: comparison with ZX-Paintbrush](https://github.com/D0k-Soundwave/PixULA/blob/484022c7f2c8fb1e6a4d1edd038ebe1bb005b831/docs/ZX_PAINTBRUSH_COMPARISON.md)

@@ -41,6 +41,7 @@ No program that opens these files today was found.
 - [Description in the Encyclopedia of Graphics File Formats](https://www.fileformat.info/format/sgo/egff.htm)
 - [Silicon Graphics' own description, 1993](http://web.archive.org/web/2015id_/http://www.fileformat.info/format/sgo/spec/9063472f54e9479289184c8f356785c7/text.txt), an archive copy; it ends with a small program in C that writes a file. By the encyclopedia the text is also appendix C of the "IRIS Showcase User's Guide"
 - [SGO.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FSGO%2FSGO.TXT): Silicon Graphics' own description, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
+- [IRIS Performer Programmer's Guide](https://archive.org/details/manualzilla-id-5665691) (1995), chapter 9: a description of the same layout
 
 ## Samples
 
@@ -48,7 +49,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [IRIS Performer 2.2](https://archive.org/details/iris-performer-2-2) (December 1997), for IRIX 6.2 and later: it came with a loader for the files, in source code. It was not opened for this page.
 
 ## Related formats
 
@@ -89,3 +90,4 @@ The instruction 4 has no count after it in the examples of the description.
 - [Description in the Encyclopedia of Graphics File Formats](https://www.fileformat.info/format/sgo/egff.htm)
 - [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996
 - Date: [SGO.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FSGO%2FSGO.TXT)
+- [IRIS Performer Programmer's Guide](https://archive.org/details/manualzilla-id-5665691)

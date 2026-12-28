@@ -5,7 +5,7 @@ also_known_as: ["TOP"]
 kinds: ["document, catalogue or container", "font", "raster"]
 extensions: ["doc", "art", "fwt", "lib"]
 mime_types: []
-platforms: ["MS-DOS"]
+platforms: ["DOS"]
 developers: ["Print Tree", "Laser Friendly"]
 first_released: ""
 date_basis: "no source"

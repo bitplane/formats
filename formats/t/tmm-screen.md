@@ -61,6 +61,7 @@ No description was found. Only the first bytes are known.
 ## Open questions and notes
 
 - This page rests on TrID alone. A search in the software collections of archive.org gave no description.
+- A search in the source code on GitHub gave only a copy of TrID's definition.
 
 ## Sources
 

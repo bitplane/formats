@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Related formats
 
-- Aha-Soft's icon project files (`.icpr`) are another format, which starts `B7 49 43 50`
+- [IconLover project](../a/aha-soft-icon-project.md): Aha-Soft's icon project files (`.icpr`) are another format, which starts `B7 49 43 50`
 
 ## Technical specification
 

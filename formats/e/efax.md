@@ -51,7 +51,8 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-None found yet.
+- [Manual of JetSuite Pro](https://archive.org/details/generalmanual_000039270), on HotSend
+- [Manual of eFax Messenger Plus](https://archive.org/details/manualzilla-id-5668127)
 
 ## Samples
 
@@ -74,6 +75,7 @@ Not written yet.
 - versions 3 and 4 start DC FE
 - the older .JFX is TIFF-F
 - PNGCrushCS has a request for this format: [issue 943](https://github.com/Hawkynt/PNGCrushCS/issues/943)
+- HotSend, a name some lists give with the ending `.hot`, is a small viewer that is packed together with a document, so that the receiver can read and print it without the program. The manual of JetSuite Pro says that the result is an `.exe` file. The manual of eFax Messenger Plus says that this program was called HotSend before. No source for `.hot` was found.
 
 ## Sources
 
@@ -81,3 +83,5 @@ Not written yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/EFax), CC0
 - <https://archive.org/details/tucows_8198_eFax>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (eFax Document (generic))
+- [Manual of JetSuite Pro](https://archive.org/details/generalmanual_000039270)
+- [Manual of eFax Messenger Plus](https://archive.org/details/manualzilla-id-5668127)

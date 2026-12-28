@@ -62,6 +62,7 @@ From the maker's page: the pictures can be BMP, JPEG or GIF. The files are packe
 ## Open questions and notes
 
 - No description of the bytes was found.
+- A search in the source code on GitHub gave only copies of TrID's definition.
 
 ## Sources
 

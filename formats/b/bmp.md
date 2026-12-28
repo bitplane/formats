@@ -3,7 +3,7 @@ id: bmp
 name: "BMP"
 also_known_as: ["DIB", "Windows Bitmap", "Device-Independent Bitmap"]
 kinds: ["raster"]
-extensions: ["bmp", "rle", "dib"]
+extensions: ["bmp", "rle", "dib", "854", "i61", "ggp"]
 mime_types: ["image/bmp", "image/x-bmp", "image/x-ms-bmp"]
 platforms: ["Windows", "OS/2"]
 developers: ["Microsoft", "IBM"]
@@ -60,6 +60,14 @@ Names other tools give it: `Windows Bitmap`, `Device independent bitmap graphic`
 | Windows NT | 1993 | 16 and 32 bits per pixel, with masks for the colours | as above, [fmt/117](https://pronom.nationalarchives.gov.uk/fmt/117) |
 | Windows 4 | 1995 | Header of 108 bytes; transparency and colour spaces | as above, [fmt/118](https://pronom.nationalarchives.gov.uk/fmt/118) |
 | Windows 5 | not found here | Header of 124 bytes; ICC colour profiles; came with Windows 98, says the wiki | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/BMP), [fmt/119](https://pronom.nationalarchives.gov.uk/fmt/119) |
+
+### Endings for a kind of screen
+
+Microsoft's manual of 1992 for making Windows help files names BMP files after the screen that they are for: `MYBUTTON.EGA`, `MYBUTTON.VGA` and `MYBUTTON.854` (for IBM's 8514). A compiler joins them into one [`.mrb` file](../s/segmented-hypergraphics.md) ([Windows 3.1 Programming Tools](https://archive.org/details/bitsavers_microsoftwProgrammingTools1992_10444198), page 30).
+
+### Logos for Nokia phones
+
+The program gnokii takes the endings `.i61` and `.ggp` for plain BMP pictures: it knows them by the same `BM` and writes the same bytes for all three ([source](https://github.com/pkot/gnokii/blob/93c43615e201e482e6326e24418363fe693b44b6/common/gsm-filetypes.c)).
 
 ## What opens it
 
@@ -338,3 +346,5 @@ None recorded yet.
 - [OS/2 Bitmap File Format Summary](https://www.fileformat.info/format/os2bmp/egff.htm)
 - [Bad Peggy: scans images for problems](http://coptr.digipres.org/Bad_Peggy)
 - [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996
+- [Windows 3.1 Programming Tools](https://archive.org/details/bitsavers_microsoftwProgrammingTools1992_10444198), 1992
+- [gnokii: `gsm-filetypes.c`](https://github.com/pkot/gnokii/blob/93c43615e201e482e6326e24418363fe693b44b6/common/gsm-filetypes.c)

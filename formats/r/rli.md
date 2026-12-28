@@ -77,6 +77,7 @@ A program should skip blocks that it does not know.
 ## Open questions and notes
 
 - PNGCrushCS has a request for this format: [issue 1074](https://github.com/Hawkynt/PNGCrushCS/issues/1074)
+- The specification also names the endings `.rri` and `.rvi` for files inside a layer, since version 2012.1: RRI when the layer reaches outside the visible area, RVI when it is made of lines and shapes. They are not described
 
 ## Sources
 

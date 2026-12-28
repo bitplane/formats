@@ -42,6 +42,7 @@ There are two kinds, says the [manual of GIFConverter](https://archive.org/detai
 | GraphicConverter (macOS, closed) | its [list of formats](http://web.archive.org/web/20140527214439/http://www.lemkesoft.de/en/products/graphicconverter/key-features/import-and-export-formats/) of 2014 has StartupScreen for import and export |
 | GIFConverter (Classic Mac OS, closed) | reads and writes both kinds, by its manual |
 | ScreenMaker (Classic Mac OS) | turns a MacPaint picture into a startup screen and back |
+| [BIN2IMG](https://www.vector.co.jp/soft/dos/art/se007627.html) (DOS) | reads and writes the black and white kind, under the ending `.sus` |
 | MacPaint 2.0, SuperPaint, NuPaint, PixelPaint | save in this form, says the [Encyclopedia Macintosh](https://archive.org/details/mac_Encyclopedia_Macintosh_1990) |
 
 This comes from the tool's own documentation or format list, or from the books and magazines named. No files have been opened to test it.
@@ -93,3 +94,4 @@ The later kind is a [PICT](../p/pict.md) in the resource `PICT` with the number 
 - [Apple User, August 1987](https://archive.org/details/AppleUserV7n9Sept1987)
 - [Encyclopedia Macintosh](https://archive.org/details/mac_Encyclopedia_Macintosh_1990)
 - [GraphicConverter's list of formats](http://web.archive.org/web/20140527214439/http://www.lemkesoft.de/en/products/graphicconverter/key-features/import-and-export-formats/)
+- [BIN2IMG](https://www.vector.co.jp/soft/dos/art/se007627.html), in Japanese

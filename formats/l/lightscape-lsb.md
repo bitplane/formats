@@ -44,6 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [LSB file reader](https://pastebin.com/AWWujE77): the source of the loader for IRIS Performer
 - [LSB, at Just Solve the File Format Problem](http://fileformats.archiveteam.org/wiki/LSB): what the format was for
+- [IRIS Performer Programmer's Guide](https://archive.org/details/manualzilla-id-5665691) (1995), chapter 9: the parts of the file in words
 
 ## Samples
 
@@ -52,7 +53,7 @@ None recorded yet.
 ## Original software
 
 - [Lightscape Visualization System 1.0](https://archive.org/details/lightscape_vs) for Silicon Graphics computers, with files of June 1994, taken from the disc [Hot Mix 8](https://archive.org/details/hot-mix-8). Its list of files has no `.lsb`
-- [IRIS Performer 2.2](https://archive.org/details/iris-performer-2-2) (1997) by Silicon Graphics, the library that the public loader was written for. Whether this version has the loader is not known
+- [IRIS Performer 2.2](https://archive.org/details/iris-performer-2-2) (1997) by Silicon Graphics, the library that the public loader was written for. The programming guide of 1995 lists the loader among those that come with it
 
 None of them was opened for this page.
 
@@ -87,3 +88,4 @@ After that come the data of the cluster:
 - [LSB file reader](https://pastebin.com/AWWujE77)
 - [LSB, at Just Solve the File Format Problem](http://fileformats.archiveteam.org/wiki/LSB)
 - [Lightscape Visualization System 1.0](https://archive.org/details/lightscape_vs): the platform
+- [IRIS Performer Programmer's Guide](https://archive.org/details/manualzilla-id-5665691)

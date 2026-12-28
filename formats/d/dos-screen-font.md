@@ -1,9 +1,9 @@
 ---
 id: dos-screen-font
 name: "DOS screen font (F08, F14, F16)"
-also_known_as: ["F08", "F14", "F16", "F19", "VGA font", "code page bitmap", "raw console font"]
+also_known_as: ["F06", "F08", "F14", "F16", "F19", "VGA font", "code page bitmap", "raw console font"]
 kinds: ["game graphics, sprite or bitmap font"]
-extensions: ["f08", "f14", "f16", "f19", "fnt"]
+extensions: ["f06", "f08", "f14", "f16", "f19", "fnt"]
 mime_types: []
 platforms: ["DOS", "Linux"]
 developers: []
@@ -26,7 +26,7 @@ The letters of the text screen, as the EGA and VGA cards keep them: 256 pictures
 
 ## How to recognise it
 
-There is no signature. The size of the file is 256 times the height: 2048 bytes for 8 rows, 3584 for 14, 4096 for 16 and 4864 for 19.
+There is no signature. The size of the file is 256 times the height: 1536 bytes for 6 rows, 2048 for 8, 3584 for 14, 4096 for 16 and 4864 for 19.
 
 ## Versions and variants
 
@@ -47,6 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - kbd: [`setfont.c`](https://github.com/legionus/kbd/blob/0e9573ac68a5742fd9c6892c6e536e86b71f0aa2/src/libkfont/setfont.c)
 - Moebius: [`font.js`](https://github.com/blocktronics/moebius/blob/1f624d62654d614177635ab18a288253c3b917eb/app/libtextmode/font.js)
 - monobit: [`raw.py`](https://github.com/robhagemans/monobit/blob/806eb16420ab541cd10ea76045e25b43cce14eef/monobit/storage/fontformats/raw/raw.py)
+- dos-font-utils: [`README.md`](https://github.com/twardoch/dos-font-utils/blob/2b6466ac6e0a8a2ed275ebfd29f91372b1d2c913/README.md), which says that the number in the ending is the height, from 4 to 20 rows
 
 ## Samples
 

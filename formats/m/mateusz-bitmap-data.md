@@ -5,7 +5,7 @@ also_known_as: ["FancyMines graphics"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["dat"]
 mime_types: []
-platforms: ["MS-DOS", "Windows", "Linux"]
+platforms: ["DOS", "Windows", "Linux"]
 developers: []
 first_released: ""
 date_basis: "no source"

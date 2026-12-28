@@ -3,7 +3,7 @@ id: swf
 name: "SWF"
 also_known_as: ["Shockwave Flash"]
 kinds: ["vector"]
-extensions: ["swf", "spl"]
+extensions: ["swf", "spl", "gfx"]
 mime_types: []
 platforms: []
 developers: ["FutureWave Software", "Macromedia", "Adobe"]
@@ -79,9 +79,11 @@ Low byte first. After the signature and the version comes the length of the unpa
 ## Open questions and notes
 
 - `.spl` is the ending for documents of FutureSplash Animator, the program that became Flash, according to [Wikipedia](https://en.wikipedia.org/wiki/SWF).
+- TrID also has a kind it calls "Macromedia Flash SWF/Scaleform GFX Video", with the ending `.gfx`. The packed files begin with `43 46 58` (`CFX`) where a packed Flash film has `CWS`; it gives this from 6 files. No other source was opened.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/SWF>
 - <https://github.com/ruffle-rs/ruffle>
 - [SWF File Format Specification, version 19](https://open-flash.github.io/mirrors/swf-spec-19.pdf)
+- [TrID definitions, letter G](https://mark0.net/soft-trid-deflist-g.html)
