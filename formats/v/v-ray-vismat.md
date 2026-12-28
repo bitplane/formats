@@ -5,10 +5,10 @@ also_known_as: ["VRMAT"]
 kinds: ["texture"]
 extensions: ["vismat", "vrmat", "vismatzip"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["ASGVIS", "Chaos"]
-first_released: ""
-date_basis: "no source"
+first_released: ">=2006"
+date_basis: "sourced limit: ASGVIS planned its first V-Ray for Rhino for 14 January 2006"
 registry_ids:
   just_solve: "V-Ray"
   pronom: ["fmt/1364"]
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "specification"]
+needs: ["date", "specification"]
 ---
 
 # V-Ray material (VISMAT)
@@ -47,18 +47,19 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [V-Ray Material](https://www.nationalarchives.gov.uk/PRONOM/fmt/1364), PRONOM: the signature of the XML form
+- [V-Ray Material](https://pronom.nationalarchives.gov.uk/fmt/1364), PRONOM: the signature of the XML form
 - [V-Ray](http://fileformats.archiveteam.org/wiki/V-Ray), Just Solve the File Format Problem
+- [Material libraries](https://courses.washington.edu/arch481/1.Tapestry%20Reader/6.How%20To/2.Rhino%20+%20V-Ray/3.Textures/6.Libraries.html), University of Washington: how to save a `.vismat` file in Rhino. It holds only the paths of the pictures, not the pictures
 - "VRayVRmatMtl", Chaos's manual of V-Ray 5 for 3ds Max
 - [TrID's list](https://mark0.net/soft-trid-deflist-v.html)
 
 ## Samples
 
-Just Solve links to a collection of `.vismat` files.
+- [VISMAT material collection](https://web.archive.org/web/20120129224305/http://vray.com/free_vray_tools/vismat_material_collection/vismat_material_collection.zip) (ZIP, archived). It was not opened for this page
 
 ## Original software
 
-None recorded yet.
+- [V-Ray 3.40.03 for Rhino 5](https://archive.org/details/VRay3.40.03ForRhino5X64) for Windows, 64 bits. It was not opened for this page
 
 ## Related formats
 
@@ -74,7 +75,8 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
-- [V-Ray Material](https://www.nationalarchives.gov.uk/PRONOM/fmt/1364)
+- Date: [V-Ray for Rhino 1.0](https://www.cgarchitect.com/features/articles/672a7a43-v-ray-for-rhino-1-0-0)
+- [Material libraries](https://courses.washington.edu/arch481/1.Tapestry%20Reader/6.How%20To/2.Rhino%20+%20V-Ray/3.Textures/6.Libraries.html)
+- [V-Ray Material](https://pronom.nationalarchives.gov.uk/fmt/1364)
 - [V-Ray](http://fileformats.archiveteam.org/wiki/V-Ray)
 - [TrID's list](https://mark0.net/soft-trid-deflist-v.html)

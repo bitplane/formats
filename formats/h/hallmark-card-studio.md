@@ -6,16 +6,16 @@ kinds: ["document, catalogue or container"]
 extensions: ["hmk", "hcs", "csf", "ccf", "pa"]
 mime_types: []
 platforms: ["Windows"]
-developers: ["Hallmark"]
-first_released: ""
-date_basis: "no source"
+developers: ["Hallmark", "Micrografx", "Sierra"]
+first_released: "<=1995"
+date_basis: "sourced limit: the year of the first program"
 registry_ids:
   just_solve: "Hallmark Card Studio"
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "samples", "software that opens it"]
 ---
@@ -57,7 +57,13 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Hallmark Card Studio](https://archive.org/details/hallmark_1995) (1995), by Micrografx and Hallmark
+- [Hallmark Card Studio 3](https://archive.org/details/hallmark-card-studio-3-by-sierra-home-cd-1) (2001), by Sierra
+- [2004 Deluxe](https://archive.org/details/hcs-2004-cd-2), by Sierra
+- [Photo Card Edition](https://archive.org/details/hallmark-card-studio-photo-card-edition-05hpc-01-2007) (2007)
+- [2010 Deluxe](https://archive.org/details/hallmark-card-studio-2010-deluxe)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -73,7 +79,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Hallmark Card Studio, 1995](https://archive.org/details/hallmark_1995)
 - [ArchiveTeam wiki: Hallmark Card Studio](http://fileformats.archiveteam.org/wiki/Hallmark_Card_Studio)
 - [Help pages of the program](https://support.hallmarksoftware.com/support/solutions/1000104357)
 - [TrID's list](https://mark0.net/soft-trid-deflist-h.html)

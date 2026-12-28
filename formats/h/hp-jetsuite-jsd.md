@@ -7,15 +7,15 @@ extensions: ["jsd"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Hewlett-Packard"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1998"
+date_basis: "sourced limit: the year of the CD for the LaserJet 3100"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "samples", "software that opens it"]
 ---
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [HP LaserJet 3100 Jet Suite Pro](https://archive.org/details/hp-laserjet-3100-jet-suite-pro-1998) (1998) for Windows, an image of the CD. Only its list of files and a readme were read; the packages were not opened
 
 ## Related formats
 
@@ -66,5 +66,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [HP LaserJet 3100 Jet Suite Pro](https://archive.org/details/hp-laserjet-3100-jet-suite-pro-1998)
 - [Converting JetSuite files](https://www.techrepublic.com/forums/discussions/converting-jetsuite-jsd-files/)

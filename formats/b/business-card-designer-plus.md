@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "samples", "reverse engineering"]
 ---
@@ -53,7 +53,8 @@ None recorded yet.
 
 ## Original software
 
-- [Business Card Designer Plus 2000.4](https://archive.org/details/bcd20004_zip) (2000) for Windows. The package was not unpacked for this page.
+- [Business Card Designer Plus 2000.2](https://archive.org/details/bcd20002_zip) (2000) for Windows. The package was not unpacked for this page.
+- [Business Card Designer Plus 2000.4](https://archive.org/details/bcd20004_zip) (2000) for Windows. The package holds only installers
 - [Business Card Designer Plus 8](https://archive.org/details/tucows_198984_Business_Card_Designer_Plus) (2004) for Windows. The package was not unpacked for this page.
 
 ## Related formats

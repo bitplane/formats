@@ -32,7 +32,7 @@ Not recorded yet.
 
 ## Versions and variants
 
-Two forms were announced in January 2005: a way of packing [JPEG](../j/jpeg.md) pictures inside a StuffIt X file, and a separate file with the extension `.sif`.
+Two forms were announced on 25 January 2005: a way of packing [JPEG](../j/jpeg.md) pictures inside a StuffIt X file, and a separate file with the extension `.sif`. The second was offered to other makers under a licence.
 
 ## What opens it
 
@@ -52,8 +52,10 @@ None recorded yet.
 
 ## Original software
 
-- StuffIt Deluxe 9 (2004); macOS; full program
-- StuffIt Deluxe 9, 11 and 2009 are [on archive.org](https://archive.org/details/stuffit-deluxe-9)
+- StuffIt Deluxe for the Macintosh: [9](https://archive.org/details/stuffit-deluxe-9) (2004), [11](https://archive.org/details/stuff-itdeluxe-11-mac), [2009](https://archive.org/details/stuffit-deluxe-2009)
+- StuffIt Deluxe for Windows: [9.0.1](https://archive.org/details/stuff-it-dlx-9.0.1.27-setup) (2005), [2010](https://archive.org/details/stuffit-deluxe-2010)
+
+None of them was opened for this page. Nothing was found that says one of them writes `.sif` files.
 
 ## Related formats
 

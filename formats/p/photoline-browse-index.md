@@ -7,8 +7,8 @@ extensions: ["plb"]
 mime_types: []
 platforms: ["Windows", "macOS"]
 developers: ["Computerinsel (Gerhard and Martin Huber)"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2001"
+date_basis: "sourced limit: version 7.13"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -50,7 +50,11 @@ None found yet.
 
 ## Original software
 
-- [PhotoLine](https://www.pl32.com/), sold by its makers
+- [PhotoLine](https://www.pl32.com/), sold by its makers (not checked: the site refuses automated readers)
+- [PhotoLine 7.13](https://archive.org/details/photo-line-713) (2001) for Windows
+- [PhotoLine 32](https://archive.org/details/tucows_203962_PhotoLine_32) (2003) for the Mac and [for Windows](https://archive.org/details/tucows_194870_PhotoLine_32)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -67,4 +71,4 @@ None recorded yet.
 ## Sources
 
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `PhotoLine browse index`
-- Date: no source
+- Date: [PhotoLine 7.13](https://archive.org/details/photo-line-713). Whether this version already wrote the list isn't known

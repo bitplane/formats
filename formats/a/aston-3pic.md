@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["samples"]
 ---
@@ -50,7 +50,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Aston, October 2004](https://archive.org/details/tucows_194336_Aston) for Windows, without a version number. It was not opened for this page
+- [Aston](http://www.astonshell.com/), the site of the makers
 
 ## Related formats
 

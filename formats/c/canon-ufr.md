@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["printers"]
 developers: ["Canon"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2005"
+date_basis: "sourced limit: a press release of 7 July 2005 names UFR II"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -30,7 +30,8 @@ Not known
 
 ## Versions and variants
 
-- UFR II
+- UFR, for example in the copier imageRUNNER C2620
+- UFR II, for example in the imageRUNNER C3170U and C3170i
 - UFR II LT
 
 ## What opens it
@@ -47,6 +48,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 None found that gives the layout.
 
 - [Canon Canada: Printing System](https://www.canon.ca/en/business/Learn-More/Our-Technologies/Printing-System): how the language works
+- [UFR II driver guide](https://archive.org/details/manualzilla-id-7441420), for users
 - [Wikipedia: Page description language](https://en.wikipedia.org/wiki/Page_description_language): the long name
 
 ## Samples
@@ -55,7 +57,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [UFR II User Software CD](https://archive.org/details/canon-util) (2006), in English. It was not opened for this page
 
 ## Related formats
 
@@ -71,6 +73,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [press release on the new imageRUNNER copiers](https://www.webwire.com/ViewPressRel.asp?aId=3236)
 - [Canon Canada: Printing System](https://www.canon.ca/en/business/Learn-More/Our-Technologies/Printing-System)
 - [Wikipedia: Page description language](https://en.wikipedia.org/wiki/Page_description_language)

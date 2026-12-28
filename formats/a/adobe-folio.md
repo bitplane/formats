@@ -44,7 +44,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Adobe: [Folio format specification](http://web.archive.org/web/20151007035813id_/http://www.adobe.com/content/dam/Adobe/en/products/digital-publishing-suite-family/pdfs/FolioFormatSpecification.pdf), version 2.4, March 2014 (PDF, archived)
+- [Adobe's announcement](https://whattheythink.com/news/67770-adobe-expands-digital-publishing-suite-drive-innovation-mobile-content-publishing/) of 18 March 2014: the specification may be used under a free licence
+- Adobe: [Folio format specification](http://web.archive.org/web/20151007035813id_/http://www.adobe.com/content/dam/Adobe/en/products/digital-publishing-suite-family/pdfs/FolioFormatSpecification.pdf), version 2.4, March 2014 (PDF, archived). It also lists the changes since version 1.3
 - [Just Solve the File Format Problem: Folio](http://fileformats.archiveteam.org/wiki/Folio)
 
 ## Samples
@@ -83,3 +84,4 @@ An image sequence is a list of `overlayAsset`, one picture for each step, with t
 - Date: <http://web.archive.org/web/20151007035813id_/http://www.adobe.com/content/dam/Adobe/en/products/digital-publishing-suite-family/pdfs/FolioFormatSpecification.pdf>
 - [Folio format specification](http://web.archive.org/web/20151007035813id_/http://www.adobe.com/content/dam/Adobe/en/products/digital-publishing-suite-family/pdfs/FolioFormatSpecification.pdf)
 - [Just Solve the File Format Problem: Folio](http://fileformats.archiveteam.org/wiki/Folio)
+- [Adobe's announcement](https://whattheythink.com/news/67770-adobe-expands-digital-publishing-suite-drive-innovation-mobile-content-publishing/)

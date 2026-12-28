@@ -7,15 +7,15 @@ extensions: ["bfl"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Codemasters"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2000"
+date_basis: "sourced limit: the year of the game's disc"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "samples", "specification"]
 ---
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Colin McRae Rally 2.0, European disc](https://archive.org/details/cmr-2.0-europe-en-fr-de-it-es) (2000) for Windows
+- [Demo](https://archive.org/details/cmr2pcdemo) (2000), with the Ford Focus only
+
+Neither of them was opened for this page.
 
 ## Related formats
 
@@ -66,6 +69,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [the disc of 2000](https://archive.org/details/cmr-2.0-europe-en-fr-de-it-es)
 - [Unpacking your textures](https://archive.kontek.net/cmr2.sportplanet.gamespy.com/guide/paint2.shtm)
 - [Painting and packing](https://archive.kontek.net/cmr2.sportplanet.gamespy.com/guide/paint3.shtm)

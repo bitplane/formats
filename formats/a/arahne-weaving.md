@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["document, catalogue or container"]
 extensions: []
 mime_types: []
-platforms: []
+platforms: ["Linux", "macOS", "Windows"]
 developers: ["Arahne"]
 first_released: ""
 date_basis: "no source"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "specification", "samples", "platform", "software that opens it"]
+needs: ["date", "specification", "software that opens it"]
 ---
 
 # Arahne weaving files
@@ -52,15 +52,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [ArahWeave](https://www.arahne.si/products/arahweave/), Arahne: the page has a list of the picture and loom formats it reads and writes
+- [ArahWeave 6.0 user's manual](https://archive.org/details/manualzilla-id-6154050), scanned pages with text. It names `.col` as the ending of colour atlases
+- [Newest manual of ArahWeave](https://www.arahne.eu/pdf/aweave-EN.pdf) (PDF, over 20 MB) and [all manuals](https://www.arahne.si/detailed-users-manuals/). These were not read for this page
 - [TrID's list](https://mark0.net/soft-trid-deflist.html)
 
 ## Samples
 
-None recorded yet.
+- The [demo of ArahWeave](https://www.arahne.si/software-demo) comes with 5025 weaves and 4207 fabrics. It was not opened for this page
 
 ## Original software
 
-None recorded yet.
+- [Demo versions](https://www.arahne.si/software-demo) from the maker: Linux, macOS, and Windows with Linux in a virtual machine
 
 ## Related formats
 
@@ -77,5 +79,7 @@ None recorded yet.
 ## Sources
 
 - Date: no source
+- [Demo versions](https://www.arahne.si/software-demo)
+- [ArahWeave 6.0 user's manual](https://archive.org/details/manualzilla-id-6154050)
 - [ArahWeave](https://www.arahne.si/products/arahweave/)
 - [TrID's list](https://mark0.net/soft-trid-deflist.html)

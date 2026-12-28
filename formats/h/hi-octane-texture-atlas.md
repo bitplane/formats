@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["date", "samples"]
+needs: ["date", "software that opens it"]
 ---
 
 # Hi-Octane texture atlas
@@ -42,11 +42,15 @@ The ModdingWiki names no program for these files. The Hi-Octane Tools on GitHub 
 
 ## Samples
 
-None recorded yet.
+- [Demo of the game](https://archive.org/details/HiOctane_1020): `TEX0-0.DAT`, `TEX0-0.TAB`, `TEX0-1.DAT` and `TEX0-1.TAB` in the folder `HIOCTANE/OBJECTS/DATA` of `hioctane.zip`. The colours are in `HIOCTANE/DATA/PALET0-0.DAT`
+- [The full game](https://archive.org/details/Hi-Octane_1995_Electronic_Arts_) has the same folders
+
+Only the lists of files were read.
 
 ## Original software
 
-None recorded yet.
+- [Hi-Octane](https://archive.org/details/Hi-Octane_1995_Electronic_Arts_) for DOS, with files of June 1995
+- [Demo](https://archive.org/details/HiOctane_1020)
 
 ## Related formats
 
@@ -70,7 +74,7 @@ The colours come from `palet0-0.dat`: 256 colours of red, green and blue, 0 to 6
 
 ## Open questions and notes
 
-None recorded yet.
+- In the demo `TEX0-0.DAT` has 201,216 bytes, which makes 786 rows, not 768. The size of `TEX0-1.DAT` fits the 88 rows
 
 ## Sources
 

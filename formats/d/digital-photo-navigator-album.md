@@ -53,6 +53,8 @@ None recorded yet.
 ## Original software
 
 - [JVC Digital Photo Navigator 1.5](https://archive.org/details/jvc-photo) for Windows, an image of the disc. The disc was not unpacked for this page, only its manual was read
+- [Version 1.0](https://archive.org/details/jvc-digital-photo-navigator-1.0) (2002), for Windows and Mac, from the camera GR-SXM540. Its list of files has no `.jia`
+- [Version 1.5](https://archive.org/details/jvc-windows-digital-photo-navigator) (2005), another disc. It was not opened for this page
 
 ## Related formats
 

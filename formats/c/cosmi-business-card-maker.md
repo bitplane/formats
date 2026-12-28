@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "samples", "reverse engineering"]
 ---
@@ -55,6 +55,8 @@ None recorded yet.
 - [Swift Business Card Maker 6.27](https://archive.org/details/swiftbusinesscardmakerversion6.27cdr791pd1cosmicorporation2000) (2000). The package was not unpacked for this page.
 - [Business Card Maker, CD of 2003](https://archive.org/details/bcm-031008). The package was not unpacked for this page.
 - [Cosmi Deluxe Printing 10 Pack](https://archive.org/details/cosmi-deluxe-printing-10-pack-2004-10-english-cd) (2004). Business Card Maker is on its second disc. The package was not unpacked for this page.
+- [CD number CDR791PD1](https://archive.org/details/Cosmi_Business_Card_Maker_CDR791PD1_Windows_2000_Eng) (2000), an image of the disc. It was not unpacked for this page.
+- [Swift Jewel edition](https://archive.org/details/Business_Card_Maker_Swift_Jewel_Cosmi_MASCD-38_2000) (2000). It was not unpacked for this page.
 
 ## Related formats
 

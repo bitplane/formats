@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["axialisProScreensaverProducerProject"]
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "versions", "samples"]
+needs: ["date", "versions"]
 ---
 
 # Axialis ScreenSaver Producer
@@ -34,10 +34,9 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
-
 | Program | What it does |
 |---|---|
+| Axialis Professional Screen Saver Producer (Windows) | makes and opens the projects |
 | XnView | stored pictures only |
 | PNGCrushCS (C#, LGPL-3.0, 2025-26) | stored pictures only: hands back every picture inside; the animation is not drawn |
 
@@ -51,8 +50,10 @@ No open reader for the full picture was found.
 
 ## Original software
 
-- ScreenSaver Producer 3.02 (1999); Windows 32-bit; not stated
-- 3.02 (1999) on archive.org
+- [Version 3.02](https://archive.org/details/axscr-prod-corp) (1999) for Windows
+- [A version of March 2002](https://archive.org/details/tucows_170878_Axialis_Professional_Screen_Saver_Producer) for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -64,7 +65,7 @@ From PNGCrushCS, which worked it out from 12 files; there is no other source. Af
 
 ## Open questions and notes
 
-- the pictures inside are ordinary JPEG and PNG files, so there is little to work out for picture readers
+- the pictures inside are ordinary JPEG and PNG files, so there is little to work out for picture readers. No open program shows the animation
 
 ## Sources
 

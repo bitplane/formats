@@ -7,17 +7,17 @@ extensions: ["pss"]
 mime_types: []
 platforms: ["Windows Mobile"]
 developers: ["CNetX"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2003"
+date_basis: "sourced limit: a package of version 1.30 of June 2003"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["date", "specification", "samples", "software that opens it"]
+needs: ["date", "specification", "samples"]
 ---
 
 # Pocket SlideShow file
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Pocket SlideShow 1.30](https://archive.org/details/tucows_208810_CNetX_Pocket_Slideshow) (2003), installer
+- [Pocket SlideShow 1.51](https://archive.org/details/ss151aze-extracted), installation files for several kinds of pocket computers
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -66,5 +69,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [version 1.30](https://archive.org/details/tucows_208810_CNetX_Pocket_Slideshow)
 - [Dave's PDA Place: Pocket SlideShow](http://www.davespda.com/reviews/software/pss.htm)

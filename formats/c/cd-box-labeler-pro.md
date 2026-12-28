@@ -7,8 +7,8 @@ extensions: ["cbl", "cbp"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Green Point Software"]
-first_released: "<=2000"
-date_basis: "sourced limit: version 1.3.5"
+first_released: "<=1999"
+date_basis: "sourced limit: version 1.2"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -49,8 +49,10 @@ None recorded yet.
 ## Original software
 
 - [CD Box Labeler Pro 1.3.5](https://archive.org/details/cdbxp135_zip) (2000) at the Internet Archive
+- [CD Box Labeler Pro 1.3](https://archive.org/details/cdboxp13_zip) (1999)
+- [CD Box Labeler Pro 1.2](https://archive.org/details/cdboxp12_zip) (1999), from before the new way of saving
 
-Its text files were opened for this page. The program was not run.
+The text files of 1.3.5 were opened for this page. The two older packages were not, and no program was run.
 
 ## Related formats
 
@@ -66,5 +68,5 @@ Nothing is known about the layout.
 
 ## Sources
 
-- Date: [CD Box Labeler Pro 1.3.5](https://archive.org/details/cdbxp135_zip), whose installer is of 10 March 2000
+- Date: [CD Box Labeler Pro 1.2](https://archive.org/details/cdboxp12_zip), 1999
 - [CD Box Labeler Pro 1.3.5](https://archive.org/details/cdbxp135_zip): its text files

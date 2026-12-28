@@ -7,8 +7,8 @@ extensions: ["img8", "img16"]
 mime_types: []
 platforms: ["DOS", "Windows"]
 developers: ["Creative Edge Studios"]
-first_released: "~1995"
-date_basis: "unsourced estimate"
+first_released: "<=1996"
+date_basis: "sourced limit: a demo with files of October 1996"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -47,6 +47,9 @@ None recorded yet.
 ## Original software
 
 - [Baldies](https://archive.org/details/Baldies-bdm) (1995), a game for DOS and Windows
+- Demos of Baldies [for DOS](https://archive.org/details/BALDY_zip) (1995) and [for Windows](https://archive.org/details/baldem_zip) (1996)
+
+Only the list of files of the demos was read. The one for DOS has files `.BAL`, but none with the endings of this page.
 
 ## Related formats
 
@@ -62,7 +65,7 @@ Not written yet.
 
 ## Sources
 
-- Date: no source
+- Date: [demo for Windows](https://archive.org/details/baldem_zip)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Creative Edge Studios Image)
 - <https://archive.org/details/Baldies-bdm>
 - [TrID definitions](https://mark0.net/soft-trid-e.html)

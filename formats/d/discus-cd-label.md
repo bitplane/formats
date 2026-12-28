@@ -7,17 +7,17 @@ extensions: ["cdl", "cd4"]
 mime_types: []
 platforms: ["Macintosh", "Windows"]
 developers: ["Magic Mouse Productions"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2004"
+date_basis: "sourced limit: packages of 2004; version 1 is older"
 registry_ids:
   just_solve: "Discus"
-  pronom: ["fmt/2103"]
+  pronom: ["fmt/2103", "fmt/2104"]
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["date", "specification", "samples", "software that opens it"]
+needs: ["date", "specification", "software that opens it"]
 ---
 
 # Discus CD label
@@ -36,7 +36,7 @@ On a Mac the type code is `DISC`, and files of versions 2 and 3 have no ending. 
 
 ## Versions and variants
 
-None recorded.
+Versions 2 and 3 use `.cdl` on Windows. Version 4, the last, uses `.cd4` on both systems.
 
 ## What opens it
 
@@ -49,15 +49,20 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [ArchiveTeam wiki: Discus](http://fileformats.archiveteam.org/wiki/Discus)
+- PRONOM: [versions 2-3](https://pronom.nationalarchives.gov.uk/fmt/2103) and [version 4](https://pronom.nationalarchives.gov.uk/fmt/2104)
 - [TrID's list](https://mark0.net/soft-trid-deflist-d.html)
 
 ## Samples
 
-None recorded yet.
+- [Tyler Thorsted's samples](https://github.com/thorsted/PRONOM_Research/tree/1da3769e7a1c3596b0746edbaa9e67a271b8fd28/Submissions/Discus/Samples): eight files from Discus 2, 3.06, 3.13 and 4 and Discus RE 2.6, 2.7 and 3
 
 ## Original software
 
-None recorded yet.
+- [Demo for Windows](https://archive.org/details/tucows_356046_Discus) of March 2004
+- [Discus 3.06](https://archive.org/details/tucows_204731_Discus) for the Macintosh, of April 2004
+- [Discus from the extras of Roxio Toast 5.2.1](https://archive.org/details/magic-mouse-discus-roxio-toast-5.2.1-extras) for the Macintosh
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -73,6 +78,8 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [demo for Windows](https://archive.org/details/tucows_356046_Discus)
+- [PRONOM: versions 2-3](https://pronom.nationalarchives.gov.uk/fmt/2103)
+- [PRONOM: version 4](https://pronom.nationalarchives.gov.uk/fmt/2104)
 - [ArchiveTeam wiki: Discus](http://fileformats.archiveteam.org/wiki/Discus)
 - [TrID's list](https://mark0.net/soft-trid-deflist-d.html)

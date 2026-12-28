@@ -52,8 +52,10 @@ None recorded yet.
 ## Original software
 
 - [DeluxePaint for DOS](https://winworldpc.com/product/deluxepaint) (1988) at WinWorld
+- [DeluxePaint II](https://archive.org/details/deluxe-paint-ii-for-ibm-and-compatible-electronic-arts-1988) (1988) for DOS, two disks and the manual
+- [DeluxePaint II Enhanced](https://archive.org/details/deluxe-paint-ii-enhanced) (1991) for DOS, in Catalan
 
-It was not opened for this page. Which version brought the gallery isn't known.
+None of them was opened for this page. Which version brought the gallery isn't known.
 
 ## Related formats
 

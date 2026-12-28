@@ -7,15 +7,15 @@ extensions: ["pca"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Alexander Sabov"]
-first_released: "<=2004"
-date_basis: "sourced limit: the date of the program's entry at a download site"
+first_released: "<=1999"
+date_basis: "sourced limit: version 1.1 of the program, whose texts name catalogues"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "samples", "reverse engineering"]
 ---
@@ -30,7 +30,7 @@ Only the ending is known.
 
 ## Versions and variants
 
-None recorded.
+No versions of the format are recorded. The program went on at least to [3.95](https://handwiki.org/wiki/Software:PicMaster) of November 2005.
 
 ## What opens it
 
@@ -54,8 +54,9 @@ None recorded yet.
 
 ## Original software
 
-- [PicMaster](https://archive.org/details/tucows_356123_PicMaster) (2004) for Windows. The file there has only 93 bytes, so it isn't the program. The entry was read for its description
-- [PicMaster](https://web.archive.org/web/20041231085435/http://www.graphics-tools.com:80/), the maker's page, had it as a free download. The package was not unpacked for this page.
+- [PicMaster 1.1](https://archive.org/details/picmas11_zip) and [1.11](https://archive.org/details/picm111_zip) (1999) for Windows. Of 1.1 only the text file was read
+- [PicMaster 1.25](https://archive.org/details/picma125_zip) (2000). Its description names catalogues. The package was not opened
+- [PicMaster](https://web.archive.org/web/20041231085435/http://www.graphics-tools.com:80/), the maker's page, had version 3.9.1 as a free download
 
 ## Related formats
 
@@ -71,6 +72,7 @@ The bytes aren't described anywhere that was found.
 
 ## Sources
 
-- The date: [PicMaster](https://archive.org/details/tucows_356123_PicMaster)
+- The date: [PicMaster 1.1](https://archive.org/details/picmas11_zip)
+- [HandWiki: PicMaster](https://handwiki.org/wiki/Software:PicMaster)
 - [Konvertor's list](https://www.logipole.com/formats-g-en.htm)
 - [PicMaster](https://web.archive.org/web/20041231085435/http://www.graphics-tools.com:80/)

@@ -7,8 +7,8 @@ extensions: ["spr"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Cosmigo"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1998"
+date_basis: "sourced limit: the year of the manual of version 4"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -45,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Technical Information](https://www.cosmigo.com/promotion/docs/onlinehelp/technicalInfos.htm) in the documentation of Pro Motion
+- [Manual of Pro Motion 4](https://archive.org/details/ETC3209) (1998), scanned; pages 76 to 78 describe the format
 
 ## Samples
 
@@ -52,7 +53,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Pro Motion 4.0.1](https://archive.org/details/pm401ed_zip) (1999) for Windows
+- [Pro Motion today](https://www.cosmigo.com/pixel_animation_software/downloads), the maker's page, with a free edition
+
+Neither program was opened for this page.
 
 ## Related formats
 
@@ -87,5 +91,5 @@ After the last picture there can be the letters `TRANSP` and one byte with the n
 
 ## Sources
 
-- Date: no source
+- Date: [manual of Pro Motion 4](https://archive.org/details/ETC3209), copyright 1998
 - [Technical Information](https://www.cosmigo.com/promotion/docs/onlinehelp/technicalInfos.htm)

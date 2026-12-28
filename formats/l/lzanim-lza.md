@@ -7,8 +7,8 @@ extensions: ["lza"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Brian Strack Jensen"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1997"
+date_basis: "sourced limit: the package of version 2 is of 29 January 1997"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "unproven decoder only"
 status: researched
-needs: ["samples", "date"]
+needs: ["date"]
 ---
 
 # LZANIM animation
@@ -51,12 +51,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-- [PNGCrushCS](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Video/Formats/Lza/SPEC.md) names `CAR01.LZA` in the original archive `lzanim2.zip`. It was not opened for this page.
+- [`car01.lza`](https://files.mpoli.fi/unpacked/software/programm/general/lzanim2.zip/car01.lza), from the author's package. It was not opened for this page
 
 ## Original software
 
-- PLAYLZA: the player
-- FLI2LZA: the converter
+[The author's package](https://files.mpoli.fi/unpacked/software/programm/general/lzanim2.zip/), unpacked, for DOS:
+
+- [`playlza.exe`](https://files.mpoli.fi/unpacked/software/programm/general/lzanim2.zip/playlza.exe): the player
+- [`fli2lza.exe`](https://files.mpoli.fi/unpacked/software/programm/general/lzanim2.zip/fli2lza.exe): the converter
 
 ## Related formats
 
@@ -102,6 +104,6 @@ The screen is cleared at the start and is kept from frame to frame. A frame writ
 
 ## Sources
 
-- Date: no source
+- Date: [the package](https://files.mpoli.fi/unpacked/software/programm/general/lzanim2.zip/)
 - [`LZA.TXT`](https://files.mpoli.fi/unpacked/software/programm/general/lzanim2.zip/lza.txt)
 - [PNGCrushCS: `SPEC.md`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Video/Formats/Lza/SPEC.md)

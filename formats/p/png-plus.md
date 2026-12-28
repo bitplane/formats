@@ -7,17 +7,17 @@ extensions: ["png"]
 mime_types: ["image/png"]
 platforms: ["Windows"]
 developers: ["Microsoft"]
-first_released: "~2005"
-date_basis: "estimate, with a sourced limit of <=2006"
+first_released: "<=2002"
+date_basis: "sourced limit: Picture It! 7 of 2002, from which there are sample files"
 registry_ids:
   just_solve: "PNG Plus"
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "specification", "samples", "reverse engineering"]
+needs: ["date", "specification", "reverse engineering"]
 ---
 
 # PNG Plus
@@ -30,7 +30,7 @@ An ordinary PNG file with a `cpIp` chunk near the end.
 
 ## Versions and variants
 
-No versions are recorded. It took the place of the older MIX format in Picture It! and Digital Image.
+No versions are recorded. It took the place of the older MIX format in Picture It! and Digital Image. [A user wrote in a newsgroup](https://groups.google.com/g/microsoft.public.digitalimaging/c/y3bDAGnDPTo) that this came with the version 2002 of Picture It!, and that it stayed the usual format until Digital Image 2006, the last one.
 
 ## What opens it
 
@@ -54,11 +54,18 @@ None found yet.
 
 ## Samples
 
-None recorded yet.
+- [Tyler Thorsted's samples](https://github.com/thorsted/PRONOM_Research/tree/1da3769e7a1c3596b0746edbaa9e67a271b8fd28/Submissions/PNG%20Plus/Samples): eight files from Picture It! 7, 9 and 10 and Digital Image 10
 
 ## Original software
 
-- [Microsoft Digital Image Starter 2006](https://web.archive.org/web/20100222220057/http://download.microsoft.com/download/7/c/1/7c156099-eb1e-4046-9c38-b5eef806f0bc/DigitalImageStarter06.exe) (archived)
+All for Windows:
+
+- [Picture It! Photo Premium 7](https://archive.org/details/microsoft-picture-it-photo-premium-7-2002) (2002)
+- [Digital Image Pro 9](https://archive.org/details/Microsoft_Digital_Image_Pro_9_Windows_2003_Eng) (2003)
+- [Digital Image Suite 10, first disc](https://archive.org/details/X10-73277) and [second disc](https://archive.org/details/X10-73280) (2004)
+- [Digital Image Starter Edition 2006](https://archive.org/details/MSDigitalImageTrial), a trial of 2005; also [from Microsoft](https://web.archive.org/web/20100222220057/http://download.microsoft.com/download/7/c/1/7c156099-eb1e-4046-9c38-b5eef806f0bc/DigitalImageStarter06.exe) (archived)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -75,7 +82,7 @@ PNG Plus format is used to store layers, pages, and other edits. (source: <https
 
 #### Format Information
 
-PNG Plus files have a OLE container near the end of a PNG file in the cpIp chunk, but before the IEND chunk. (source: <https://github.com/corkami/pics/blob/master/binary/pngplus.png>)
+PNG Plus files have a OLE container near the end of a PNG file in the cpIp chunk, but before the IEND chunk. (source: <https://github.com/corkami/pics/blob/669facbb0b6a977f959ae6473b8346e98cf23f53/binary/pngplus.png>)
 
 ## Open questions and notes
 
@@ -84,7 +91,9 @@ PNG Plus files have a OLE container near the end of a PNG file in the cpIp chunk
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/PNG_Plus>
+- Date: [Picture It! Photo Premium 7](https://archive.org/details/microsoft-picture-it-photo-premium-7-2002) and [Tyler Thorsted's samples](https://github.com/thorsted/PRONOM_Research/tree/1da3769e7a1c3596b0746edbaa9e67a271b8fd28/Submissions/PNG%20Plus/Samples)
+- [ArchiveTeam wiki: PNG Plus](http://fileformats.archiveteam.org/wiki/PNG_Plus)
+- [microsoft.public.digitalimaging](https://groups.google.com/g/microsoft.public.digitalimaging/c/y3bDAGnDPTo)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PNG_Plus), CC0
 - <https://exiftool.org/forum/index.php?msg=83540>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (PNG Plus)

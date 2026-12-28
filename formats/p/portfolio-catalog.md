@@ -15,7 +15,7 @@ registry_ids:
   wikidata: ["Q133789864"]
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["specification", "reverse engineering"]
 ---
@@ -65,6 +65,8 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
+- [Aldus Fetch User Guide](https://archive.org/details/pkmm_Aldus_Fetch_User_Guide_OCR), scanned
+
 ### More links
 
 - [Extensis Portfolio website](https://www.extensis.com/portfolio)
@@ -81,7 +83,11 @@ Not all of these have been checked against the table above.
 ## Original software
 
 - Extensis Portfolio 4.1 (1999); not stated; not stated
-- Extensis Portfolio 4.1 (1999), 5.0 and 6.0 on archive.org
+- [Extensis Portfolio 4.1](https://archive.org/details/portfolio_202611) (1999)
+- [Extensis Portfolio 5.0](https://archive.org/details/eport-5) (2000)
+- Extensis Portfolio 6.0 is on archive.org too
+
+None of them was opened for this page.
 
 ## Related formats
 

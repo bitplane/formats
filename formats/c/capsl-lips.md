@@ -4,7 +4,7 @@ name: "CaPSL and LIPS (Canon printer languages)"
 also_known_as: ["Canon Printing System Language", "Laser-beam Image Processing System"]
 kinds: ["document, catalogue or container"]
 extensions: []
-mime_types: []
+mime_types: ["application/vnd.canon-lips"]
 platforms: ["printers"]
 developers: ["Canon"]
 first_released: "1984"
@@ -52,8 +52,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found from Canon. Undocumented Printing names Japanese reference manuals on Canon's old FTP site.
+Canon's own manuals for programmers weren't found. IANA's entry names those of LIPS 4.2: LLEEFA1 (statements), LLEEFA2 (commands) and LLEEFA3 (cook book). Undocumented Printing names Japanese reference manuals on Canon's old FTP site. By [a manual of Canon](https://oip.manual.canon/USRMA-0667-zz-SS-jaJP/contents/SS843_appendix_465mozisettokodoomotetokontororukomandor.html), in Japanese, the CDs of its printers hold a list of the commands, `LIPSCONT.TXT` in the folder `COMLIST`.
 
+- [Command summary of the LBP-8 A1 and A2](https://ftp.math.utah.edu/pub/tex/dvi/doc/canon.ltx), 1987, by Nelson Beebe, a LaTeX file
+- [IANA: application/vnd.canon-lips](https://www.iana.org/assignments/media-types/application/vnd.canon-lips), Canon's entry for the MIME type
 - [Undocumented Printing: LIPS](http://web.archive.org/web/2015id_/http://www.undocprint.org/formats/page_description_languages/lips), archived: versions and some commands
 - [Undocumented Printing: CaPSL](http://web.archive.org/web/2015id_/http://www.undocprint.org/formats/page_description_languages/capsl), archived: the two names
 - [Ghostscript](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/contrib/lips4/gdevl4r.c): `contrib/lips4/gdevl4r.c`, source of a writer
@@ -109,6 +111,9 @@ A command starts with CSI, which is the byte 9B (hex) or the two bytes 1B 5B (`E
 
 ## Sources
 
+- [IANA: application/vnd.canon-lips](https://www.iana.org/assignments/media-types/application/vnd.canon-lips)
+- [Command summary of the LBP-8 A1 and A2](https://ftp.math.utah.edu/pub/tex/dvi/doc/canon.ltx)
+- [Manual of Canon](https://oip.manual.canon/USRMA-0667-zz-SS-jaJP/contents/SS843_appendix_465mozisettokodoomotetokontororukomandor.html)
 - [Undocumented Printing: LIPS](http://web.archive.org/web/2015id_/http://www.undocprint.org/formats/page_description_languages/lips)
 - [Undocumented Printing: CaPSL](http://web.archive.org/web/2015id_/http://www.undocprint.org/formats/page_description_languages/capsl)
 - [Ghostscript](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/contrib/lips4/gdevl4r.c)

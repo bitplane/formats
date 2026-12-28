@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "samples", "reverse engineering"]
 ---
@@ -55,6 +55,8 @@ None recorded yet.
 ## Original software
 
 - [InAlbum](https://archive.org/details/tucows_362848_InAlbum) (2004) for Windows. The package was not unpacked for this page. The file name points to version 1.02
+- [InAlbum 1.00 and 2.5 Standard](https://archive.org/details/inalbum-for-windows-2000-to-vista) for Windows. They were not opened for this page
+- [InAlbum Everything 2.5](https://archive.org/details/in-album-everything-2.5) (2005). Only the list of files was read. Its backgrounds end in `.i2c`
 
 ## Related formats
 

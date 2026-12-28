@@ -8,16 +8,16 @@ mime_types: []
 platforms: ["Windows"]
 developers: ["Aha-Soft"]
 first_released: "2002"
-date_basis: "unsourced estimate"
+date_basis: "sourced"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: ["artIconsIconCollection"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+needs: ["versions", "specification", "samples", "reverse engineering"]
 ---
 
 # ArtIcons icon collection
@@ -34,11 +34,17 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
+| Program | What it does |
+|---|---|
+| ArtIcons (Windows) | makes and opens the files, from version 3.25 on |
+
+No open reader was found.
 
 ## Documentation
 
-None found yet.
+No description of the bytes was found.
+
+- Aha-Soft: [press release on ArtIcons 3.25](https://www.aha-soft.com/news/press13.htm), 18 November 2002, and [history of the versions](https://www.aha-soft.com/iconutils/history.htm)
 
 ## Samples
 
@@ -46,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-- ArtIcons; Windows 32-bit; not stated
+- [ArtIcons Pro](https://archive.org/details/tucows_219096_ArtIcons_Pro) (2004) for Windows. The package was not opened for this page
 - Aha-Soft's Icon Extractor and ArtIcons are offered by the maker
 - Can export .ico, .png and .bmp from the maker's Icon Extractor
 
@@ -60,11 +66,12 @@ Not written yet.
 
 ## Open questions and notes
 
-- introduced with ArtIcons 3.25 in late 2002
+- Version 3.25 of 16 November 2002 brought the format. Older copies, such as version 2.2 of 2000, don't have it
 
 ## Sources
 
-- Date: no source
+- Date: [history of the versions](https://www.aha-soft.com/iconutils/history.htm)
+- [Press release](https://www.aha-soft.com/news/press13.htm)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Art Icons Pro - IconCollection)
 - <https://www.aha-soft.com/extract-icon/icon-extractor.htm>
 - <https://www.aha-soft.com/news/rev15.htm>

@@ -45,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - PNGCrushCS, [`SPEC.md`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Video/Formats/CreativeCmv/SPEC.md): description
 - MultimediaWiki, [CMV](https://wiki.multimedia.cx/index.php?title=CMV): older description
+- [Manual of the ZEN MX](https://archive.org/details/central-manuals-player_creative_ZEN_MX_English.pdf). The program Creative Centrale turns films into a kind that the player shows. The manual doesn't name CMV
 
 ## Samples
 

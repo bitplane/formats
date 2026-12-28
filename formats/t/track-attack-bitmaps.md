@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["samples", "reverse engineering"]
+needs: ["reverse engineering"]
 ---
 
 # Track Attack bitmaps
@@ -52,10 +52,14 @@ No description of the bytes was found. The headings are known from TrID, a progr
 
 ## Samples
 
-None recorded yet.
+- [Demo of the game](https://archive.org/details/TrackAttack_1020): 33 `.RLE` and `.RAW` files in the folders `DATA/BACKDROP`, `DATA/CARS/ANIM` and `DATA/OBJECTS/POWERS` of `TRAKATAC.zip`
+- [The full game](https://archive.org/details/msdos_Track_Attack_1996) has more, among them the insides of the cars `BUGGY1.RLE`, `MUSTANG.RLE` and `VETTE.RLE`
+
+Only the lists of files were read.
 
 ## Original software
 
+- [The full game](https://archive.org/details/msdos_Track_Attack_1996), 1996, for DOS
 - [Track Attack at the DOS Games Archive](https://www.dosgamesarchive.com/download/track-attack), for DOS. It was not downloaded for this page
 - [Quick reference card](https://archive.org/details/track-attack-quick-reference-card) of the game (1996)
 

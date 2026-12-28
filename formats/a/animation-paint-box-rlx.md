@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["samples", "specification"]
 ---
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-- [Animation Paint Box, at WinWorld](https://winworldpc.com/product/animation-paint-box)
+- [Animation Paint Box 3.5, at WinWorld](https://winworldpc.com/product/animation-paint-box). It was not opened for this page
 
 ## Related formats
 

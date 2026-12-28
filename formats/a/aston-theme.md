@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["samples", "specification"]
 ---
@@ -50,7 +50,13 @@ None recorded yet.
 
 ## Original software
 
-Aston, a paid program for Windows. The [site of the makers](http://www.astonshell.com/) is still there.
+Aston, a paid program for Windows. The [site of the makers](http://www.astonshell.com/) is still there. Older copies are at the Internet Archive:
+
+- [Aston 1.2.3](https://archive.org/details/aston123_zip) (2000)
+- [Aston XP 1.81](https://archive.org/details/aston-xp-1.81) (2003)
+- [Aston, October 2004](https://archive.org/details/tucows_194336_Aston), without a version number
+
+None of them was opened for this page. The first two are too old for `.atz` files.
 
 ## Related formats
 

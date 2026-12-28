@@ -53,6 +53,7 @@ None recorded yet.
 
 - [Pro Motion 4.0.1](https://archive.org/details/pm401ed_zip) (1999) for Windows. The package was not unpacked for this page.
 - [pm32v30e.zip in the list of a CD-ROM](http://cd.textfiles.com/cica32/disk1/00GLOBAL.TXT): Pro Motion 3.0 of 6 November 1997. Only the list was read
+- [Pro Motion today](https://www.cosmigo.com/pixel_animation_software/downloads), the maker's page, with a free edition
 
 ## Related formats
 
@@ -66,6 +67,7 @@ The bytes aren't described anywhere that was found.
 
 ## Open questions and notes
 
+- The technical part of the [manual of version 4](https://archive.org/details/ETC3209) (1998) describes the sprite format and FLC, but not `.mwf`
 - Which version wrote `.mwf`, and does the current one still open it?
 
 ## Sources

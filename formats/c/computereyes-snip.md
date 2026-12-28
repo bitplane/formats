@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["DOS"]
 developers: ["Digital Vision"]
 first_released: "<=1993"
-date_basis: "sourced limit: the year of the archived copy"
+date_basis: "sourced limit: the files are of 8 March 1993"
 registry_ids:
   just_solve: ""
   pronom: []

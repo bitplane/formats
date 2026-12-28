@@ -15,7 +15,7 @@ registry_ids:
   wikidata: ["Q28206657"]
   loc: []
   dexvert: ["aheadNeroCoverDesigner"]
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "versions", "specification", "reverse engineering"]
 ---
@@ -76,7 +76,7 @@ None recorded yet.
 - Date: <https://en.wikipedia.org/wiki/Nero_Burning_ROM>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Nero_CoverDesigner), CC0
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 105
-- <https://github.com/Hawkynt/PNGCrushCS/tree/main/Hawkynt.FileFormats.Images/Formats/NeroCoverDesigner>
+- <https://github.com/Hawkynt/PNGCrushCS/tree/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/NeroCoverDesigner>
 - <https://archive.org/details/nero-coverdesigner>
 - <https://pronom.nationalarchives.gov.uk/fmt/1368>
 - [TrID's definitions](https://mark0.net/soft-trid-deflist.html)

@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["date", "samples", "software that opens it"]
+needs: ["date", "samples"]
 ---
 
 # Personal Fonts Maker font
@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-[Personal Fonts Maker on Aminet](http://aminet.net/package/gfx/edit/PFM), offered there by its maker
+[Personal Fonts Maker on Aminet](http://aminet.net/package/gfx/edit/PFM), offered there by its maker: the full last version, not a demo
 
 ## Related formats
 

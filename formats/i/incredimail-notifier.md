@@ -46,11 +46,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-- [Three unpacked notifiers](https://github.com/Drarig29/incredimail-notifiers)
+- [Three unpacked notifiers](https://github.com/Drarig29/incredimail-notifiers/tree/4475f078cd65558e3c544750e8cc43deccfeca5b)
 
 ## Original software
 
-IncrediMail.
+- [IncrediMail XE](https://archive.org/details/incredimail-xe-setup) (2003)
+- [IncrediMail CD](https://archive.org/details/IncrediMail_CD) (2007)
+- [IncrediMail 5.80](https://archive.org/details/incredi-mail-setup_202310)
+- [IncrediMail 6.6.0](https://archive.org/details/incredi-mail-setup-nl5328)
+
+None of them was opened for this page.
 
 ## Related formats
 

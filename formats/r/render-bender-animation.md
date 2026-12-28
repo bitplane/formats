@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["RISC OS"]
 developers: ["Clares Micro Supplies"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1989"
+date_basis: "sourced limit: a review of the new program in Risc User, May 1989"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -30,7 +30,7 @@ On RISC OS the file has the type `D57`, named `RendAnim`.
 
 ## Versions and variants
 
-None recorded.
+No versions of the format are recorded. Render Bender II was reviewed in November 1991.
 
 ## What opens it
 
@@ -45,6 +45,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Graphics on the ARM, chapter 13](https://riscos.com/support/users/grapharm/chap13.htm), by Roger Amos: how the program works
+- [Risc User, May 1989](https://archive.org/stream/eu_RiscUser_1989-05_OCR/RiscUser_1989-05_OCR_djvu.txt), pages 5 to 7: review. The two discs came with a manual of about 80 pages, and a simple BASIC program could play the films without Render Bender
+- [Risc User, November 1991](https://archive.org/details/risc-user-vol-5-iss-01-1991-november): review of Render Bender II
 
 ## Samples
 
@@ -52,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-- [Render Bender](https://www.computinghistory.org.uk/det/21572/Render-Bender/), at the Centre for Computing History
+- [Render Bender](https://www.computinghistory.org.uk/det/21572/Render-Bender/), at the Centre for Computing History. No copy to download was found
 
 ## Related formats
 
@@ -68,6 +70,6 @@ Single pictures of the program are packed too, and have the type `D58`, `RendPic
 
 ## Sources
 
-- Date: no source
+- Date: [Risc User, May 1989](https://archive.org/stream/eu_RiscUser_1989-05_OCR/RiscUser_1989-05_OCR_djvu.txt)
 - [List of RISC OS file types](https://mdfs.net/Docs/Comp/Acorn/Filetypes)
 - [Graphics on the ARM, chapter 13](https://riscos.com/support/users/grapharm/chap13.htm)

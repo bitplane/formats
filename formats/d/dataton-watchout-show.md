@@ -7,8 +7,8 @@ extensions: ["watch"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Dataton"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2006"
+date_basis: "sourced limit: the manual of version 3.1"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -44,6 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Importing from WATCHOUT 6](https://docs.dataton.com/guide/watchout/working-with-shows/importing-from-watchout-6.html), Dataton
+- [Manual of WATCHOUT 3.1](https://archive.org/details/watchout_202401) (2006), Dataton. It names `.watch` as the ending of show files, and tells how to gather a show with all its pictures and films in one folder
 
 ## Samples
 
@@ -51,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [WATCHOUT](https://www.dataton.com/downloads), the maker's page, with the newest version and older ones. None was opened for this page
 
 ## Related formats
 
@@ -67,5 +68,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [manual of WATCHOUT 3.1](https://archive.org/details/watchout_202401)
 - [Importing from WATCHOUT 6](https://docs.dataton.com/guide/watchout/working-with-shows/importing-from-watchout-6.html)

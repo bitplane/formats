@@ -7,15 +7,15 @@ extensions: ["ftu", "ftd"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["FotoTime"]
-first_released: "<=2003"
-date_basis: "sourced limit: the date of the program's entry at a download site"
+first_released: "<=2000"
+date_basis: "sourced limit: version 1.12.2"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "samples", "reverse engineering"]
 ---
@@ -55,6 +55,7 @@ None recorded yet.
 ## Original software
 
 - [FotoAlbum](https://archive.org/details/tucows_195001_FotoAlbum) (2003) for Windows. The package was not unpacked for this page.
+- [FotoAlbum 1.12.2](https://archive.org/details/fotoalbum-1.12.2) (2000) for Windows. It was not opened for this page.
 
 ## Related formats
 
@@ -70,6 +71,6 @@ The bytes aren't described anywhere that was found.
 
 ## Sources
 
-- The date: [FotoAlbum](https://archive.org/details/tucows_195001_FotoAlbum)
+- The date: [FotoAlbum 1.12.2](https://archive.org/details/fotoalbum-1.12.2)
 - [Konvertor's list](https://www.logipole.com/formats-g-en.htm)
 - [FotoTime](https://web.archive.org/web/20041229183750/http://fototime.com:80/)

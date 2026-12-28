@@ -7,8 +7,8 @@ extensions: ["ldp", "cct"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["CAM Development"]
-first_released: "<=2004"
-date_basis: "sourced limit: the package at the Internet Archive"
+first_released: "<=2000"
+date_basis: "sourced limit: version 2000.2 of the program"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -52,12 +52,14 @@ None recorded yet.
 
 ## Original software
 
+- [Label & Envelope Designer Plus 2000.2](https://archive.org/details/ldp20002_zip) (2000) for Windows. The package was not unpacked for this page.
+- [Label & Envelope Designer Plus 2000.4](https://archive.org/details/ldp20004_zip) (2000) for Windows. The package holds only installers
 - [Label Designer Plus DELUXE](https://archive.org/details/tucows_198999_Label_Designer_Plus_DELUXE) (2004) for Windows. The package was not unpacked for this page.
 - [Maker's page](https://web.archive.org/web/20050101091822/http://www.camdevelopment.com:80/) of January 2005, in the Wayback Machine
 
 ## Related formats
 
-None known.
+- [Business Card Designer Plus](../b/business-card-designer-plus.md): business cards from the same maker
 
 ## Technical specification
 
@@ -69,5 +71,6 @@ The bytes after the start aren't described anywhere that was found. BC 02 hex is
 
 ## Sources
 
-- The date: [Label Designer Plus DELUXE](https://archive.org/details/tucows_198999_Label_Designer_Plus_DELUXE)
+- The date: [Label & Envelope Designer Plus 2000.2](https://archive.org/details/ldp20002_zip)
+- [Label Designer Plus DELUXE](https://archive.org/details/tucows_198999_Label_Designer_Plus_DELUXE)
 - [TrID's definition](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/c/cct-labdes.trid.xml)

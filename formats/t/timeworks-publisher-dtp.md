@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["specification", "samples", "software that opens it"]
 ---
@@ -49,6 +49,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Tyler Thorsted: Greenstreet](https://preservation.tylerthorsted.com/2023/05/12/greenstreet/), with a list of the names
 - [TrID's list](https://mark0.net/soft-trid-deflist-d.html), with first bytes from sample files
+- [German manual of Timeworks Desktop Publisher 1.00](https://archive.org/details/timeworks-desktop-publisher-fur-den-atari-st-v-1.00-1987) (1987) for the Atari ST. It was not opened for this page
+- [Manuals of Publisher 2](https://archive.org/details/publisher-2-timeworks) (1991) for the Atari ST. They were not opened for this page
 
 ## Samples
 
@@ -58,6 +60,7 @@ None recorded yet.
 
 - [Wikipedia: Timeworks Publisher](https://en.wikipedia.org/wiki/Timeworks_Publisher)
 - [Publish-It 1.10 to 1.21](https://winworldpc.com/product/publish-it) (1988 to 1991) for DOS and GEM, at WinWorld, with later versions
+- [Timeworks Publisher](https://archive.org/details/TimeworksPublisher) (1992). It was not opened for this page
 
 ## Related formats
 

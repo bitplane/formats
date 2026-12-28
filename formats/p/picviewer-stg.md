@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "samples", "reverse engineering"]
 ---
@@ -51,9 +51,11 @@ None recorded yet.
 
 ## Original software
 
-- [PicViewer 2.51](https://archive.org/details/picvw251_zip) (2000) at the Internet Archive
+- [PicViewer 2.2](https://archive.org/details/picvw22_zip) (1999)
+- [PicViewer 2.51](https://archive.org/details/picvw251_zip) (2000). Its text files were read for this page
+- [PicViewer 2.7](https://archive.org/details/picvw27_zip) (2000)
 
-Its text files were opened for this page. The program was not run.
+None of them was run.
 
 ## Related formats
 

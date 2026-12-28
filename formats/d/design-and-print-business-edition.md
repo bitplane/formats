@@ -6,9 +6,9 @@ kinds: ["document, catalogue or container"]
 extensions: ["pvn"]
 mime_types: []
 platforms: ["Windows"]
-developers: ["Avanquest"]
-first_released: "<=2007"
-date_basis: "sourced limit: the disc at the Internet Archive"
+developers: ["MySoftware", "Avanquest"]
+first_released: "<=2005"
+date_basis: "sourced limit: the disc of 2005"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -53,6 +53,7 @@ None recorded yet.
 ## Original software
 
 - [MySoftware Design and Print Business Edition](https://archive.org/details/avanquest-my-software-design-and-print-business-edition-2007-04-english-cd) (April 2007) for Windows, an image of the disc. It was not unpacked for this page
+- [Disc of 2005](https://archive.org/details/designprint-business-disc1) by MySoftware, and its [second disc](https://archive.org/details/designandprint-business-clipart) with clip art. They were not unpacked for this page
 
 ## Related formats
 
@@ -73,5 +74,5 @@ The bytes after the start aren't described anywhere that was found.
 
 ## Sources
 
-- The date: [the disc](https://archive.org/details/avanquest-my-software-design-and-print-business-edition-2007-04-english-cd)
+- The date: [the disc of 2005](https://archive.org/details/designprint-business-disc1)
 - [TrID's definition](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/p/pvn.trid.xml)

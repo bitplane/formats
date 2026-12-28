@@ -43,6 +43,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [TrID's list](https://mark0.net/soft-trid-deflist-p.html)
+- Interleaf 3.0 Reference for Sun, December 1986, [volume 1](https://archive.org/details/bitsavers_interleaf3nReferenceVol1Dec86_32563633) and [volume 2](https://archive.org/details/bitsavers_interleaf3nReferenceVol2Dec86_22702365)
+- [Writer's Guide to Interleaf Lisp](https://archive.org/details/bitsavers_interleafWrersGuidetoInterleafLisp1994_19329688), 1994
+
+The manuals from Interleaf were not opened for this page.
 
 ## Samples
 

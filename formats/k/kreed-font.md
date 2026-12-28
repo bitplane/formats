@@ -54,6 +54,8 @@ None recorded yet.
 ## Original software
 
 - [Kreed: Battle for Savitar](https://archive.org/details/kreed_202410) for Windows, in Russian. The package was not unpacked for this page.
+- [Kreed](https://archive.org/details/kreed_202508), an image of the disc. It was not unpacked for this page.
+- [Doupě 13](https://archive.org/details/doupe13dvd) (January 2006), the DVD of a Czech magazine, with the full game. It was not unpacked for this page.
 
 ## Related formats
 

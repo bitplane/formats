@@ -58,6 +58,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Original software
 
 - [Alaris QuickVideo Demo](https://archive.org/details/qvdemo) (1996) for Windows. The package was not unpacked for this page.
+- [Videogram Creator](https://archive.org/details/tucows_258869_Videogram_Creator) (2002) for the Macintosh
+
+In 1996 "Videograms" were also sent around as Windows programs with film and player in one, such as [a part of a television show by c|net](https://archive.org/details/cnet_20210921). Whether they hold films in this format isn't known.
 
 ## Related formats
 

@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["document, catalogue or container"]
 extensions: ["php", "4pp"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Callisto"]
-first_released: "~1998"
-date_basis: "unsourced estimate"
+first_released: "<=1999"
+date_basis: "sourced limit: the oldest slide show on a disc of the program is of 12 April 1999"
 registry_ids:
   just_solve: "PhotoParade slideshow"
   pronom: []
@@ -55,16 +55,22 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-None found yet.
+No description of the format was found.
+
+- [Wikipedia: Callisto Corporation](https://en.wikipedia.org/wiki/Callisto_Corporation)
 
 ## Samples
 
 - <http://laci.hostcentric.com/photoparade/>
 - [dexvert samples: adobePhotoParade](https://sembiance.com/fileFormatSamples/image/adobePhotoParade/)
+- [The CD-ROM of the Wal-Mart edition](https://archive.org/details/s-l400_202512): twelve `.PHP` files in the folder `SAMPLES`, such as `KITTY.PHP`. Only the list of files was read
 
 ## Original software
 
-- PhotoParade Maker, by Callisto. No copy was looked for.
+- [PhotoParade, Wal-Mart Portrait Studio edition](https://archive.org/details/s-l400_202512) (2001) for Windows, CD-ROM
+- Photo Viewer and Photo E-Mailer for the Macintosh, [announced in June 2001](https://www.mactech.com/2001/06/27/photo-e-mailer-and-photo-viewer-for-the-macintosh/). No copy was found
+
+None of them was opened for this page. Callisto existed from 1997 to 2007.
 
 ## Related formats
 
@@ -80,7 +86,9 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [the CD-ROM](https://archive.org/details/s-l400_202512)
+- [Wikipedia: Callisto Corporation](https://en.wikipedia.org/wiki/Callisto_Corporation)
+- [MacTech, June 2001](https://www.mactech.com/2001/06/27/photo-e-mailer-and-photo-viewer-for-the-macintosh/)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PhotoParade_slideshow), CC0
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/PhotoParade`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/PhotoParade)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Photoparade Slideshow)
