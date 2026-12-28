@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "specification"]
+needs: ["date", "specification"]
 ---
 
 # CrystalMaker document (CMTX, CMDF, CMDX)
@@ -31,7 +31,7 @@ Binary documents of versions 2 to 4 start with `CMDFCrystalMakerM`, those of ver
 ## Versions and variants
 
 - `.cmtx`: text, easy for people to read and write; `.cmt` in older use
-- `.cmdf`: binary, versions 2 to 4 and 7 to 9
+- `.cmdf`: binary, versions 2 to 4 and 7 to 9; the ending also occurs on text files
 - `.cmd5`: binary, versions 5 and 6
 - `.cmdx`: binary, versions 10 and 11
 
@@ -49,7 +49,7 @@ Binary documents of versions 2 to 4 start with `CMDFCrystalMakerM`, those of ver
 
 ## Samples
 
-None recorded yet.
+- [`example.cmdf`](https://github.com/partridgejiang/Kekule.js/raw/09cf6aae0f982354e88d76feeca71e9e8df698df/test/_chemFiles/MIME_Examples/example.cmdf) (2,655 bytes): paragonite, a mica. In spite of its ending this file is text
 
 ## Original software
 
@@ -65,6 +65,20 @@ None recorded yet.
 
 The text format is made of lines called cards. The release notes name `TYPE` (colours of elements and, from 10.7.3, of single sites), `BRNG` (between which distances bonds are drawn) and `NOTE`.
 
+The file under Samples has these cards, among others. What they mean was worked out from the values:
+
+| Card | Content |
+|---|---|
+| `TITL` | title |
+| `NOTE` | text over several lines |
+| `CELL` | the three lengths and three angles of the unit cell |
+| `SPGR` | space group |
+| `XYZR` | the part that is shown: from and to, in each direction |
+| `BKCL` | colour of the background, as three numbers from 0 to 1 |
+| `BMAX` | two elements and the longest bond between them |
+| `TYPE` | then a line for each element: name, radius, three parts of the colour |
+| `ATOM` | then a line for each atom: element, label, x, y, z |
+
 ## Open questions and notes
 
 None recorded yet.
@@ -73,3 +87,4 @@ None recorded yet.
 
 - [CrystalDiffract specifications](https://crystalmaker.com/crystaldiffract/specs/index.html)
 - [release notes of CrystalMaker 10](https://crystalmaker.com/crystalmaker/release-notes/win/10/)
+- The file under Samples: the cards

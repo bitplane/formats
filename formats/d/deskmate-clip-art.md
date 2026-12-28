@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "reverse engineering"]
+needs: ["date", "reverse engineering"]
 ---
 
 # DeskMate clip art
@@ -49,14 +49,20 @@ No description was found.
 
 ## Samples
 
-None recorded yet.
+- [`hdemudeskmate/tandy/FRAMES.CLP`](https://archive.org/download/hdemudeskmate/hdemudeskmate.zip/hdemudeskmate%2Ftandy%2FFRAMES.CLP) (398 bytes)
+- [`hdemudeskmate/tandy/NOTES.CLP`](https://archive.org/download/hdemudeskmate/hdemudeskmate.zip/hdemudeskmate%2Ftandy%2FNOTES.CLP) (446 bytes)
+- [`hdemudeskmate/tandy/STARS.CLP`](https://archive.org/download/hdemudeskmate/hdemudeskmate.zip/hdemudeskmate%2Ftandy%2FSTARS.CLP) (846 bytes)
+- [`hdemudeskmate/tandy/BUG.CLP`](https://archive.org/download/hdemudeskmate/hdemudeskmate.zip/hdemudeskmate%2Ftandy%2FBUG.CLP) (1,006 bytes)
+- [`hdemudeskmate/tandy/WRITE.CLP`](https://archive.org/download/hdemudeskmate/hdemudeskmate.zip/hdemudeskmate%2Ftandy%2FWRITE.CLP) (1,096 bytes)
+- [`CFRAME.CLP`](https://github.com/glepore70/pronom-research/raw/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/c/clp/CFRAME.CLP) (465 bytes)
+- [`COLORDSK.CLP`](https://github.com/glepore70/pronom-research/raw/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/c/clp/COLORDSK.CLP) (581 bytes)
+- [`DISKS.CLP`](https://github.com/glepore70/pronom-research/raw/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/c/clp/DISKS.CLP) (581 bytes)
 
 ## Original software
 
 - [dmclip.zip](http://ftp.oldskool.org/pub/tvdog/tandy1000/deskmate/dmclip.zip) in Tvdog's archive: Clipart, the program from Tandy that turns `.fig` drawings into `.clp`
 - [DeskMate 3.05](https://archive.org/details/DOS-GUI-DOS-Tandy-DeskMate-v3.05-1990) (1990)
-
-Neither was opened for this page.
+- [DeskMate for the Tandy 1000](https://archive.org/details/hdemudeskmate), with 12 clip art files
 
 ## Related formats
 

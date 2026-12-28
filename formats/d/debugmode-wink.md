@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["specification", "samples", "software that opens it"]
+needs: ["specification", "software that opens it"]
 ---
 
 # Debugmode Wink tutorial
@@ -28,7 +28,7 @@ Tutorials made of screenshots, with notes, sound and buttons. Each screenshot is
 
 | Ending | File | Start |
 |---|---|---|
-| `.wnk` | project | ASCII `RPKWI` |
+| `.wnk` | project | ASCII `RPKW`. The wiki has `RPKWI`, but in the first three files under Samples the bytes `00 01` follow |
 | `.wtp` | template | `WTP ` for version 1, `WTP2` for versions 2 and 3 (from TrID) |
 | `.wfc` | control bar | XML that begins with `<ControlBar>` or `<FlashControlBar>` (from TrID) |
 
@@ -51,7 +51,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [`websample.wnk`](https://github.com/glepore70/pronom-research/raw/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/w/wnk/websample.wnk) (52,917 bytes)
+- [`sample.wnk`](https://github.com/glepore70/pronom-research/raw/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/w/wnk/sample.wnk) (431,304 bytes)
+- [`tutorial.wnk`](https://github.com/glepore70/pronom-research/raw/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/w/wnk/tutorial.wnk) (896,754 bytes)
+- [`secondlife_createaccount.wnk`](https://archive.org/download/WinkTutorialCreatingAnAccountWithSecondLife/secondlife_createaccount.zip/secondlife_createaccount.wnk) (45,762,962 bytes)
 
 ## Original software
 
@@ -73,3 +76,4 @@ None recorded yet.
 
 - [ArchiveTeam wiki: Wink](http://fileformats.archiveteam.org/wiki/Wink)
 - [TrID's list](https://mark0.net/soft-trid-deflist-w.html)
+- The first three files under Samples: the start

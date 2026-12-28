@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification"]
+needs: ["date", "specification"]
 ---
 
 # Creately diagram (CDML)
@@ -26,7 +26,7 @@ A backup file for diagrams from Creately, a web page for drawing diagrams. It ke
 
 ## How to recognise it
 
-By the ending `.cdml`. No first bytes are known.
+By the ending `.cdml`. The file is XML; the one under Samples starts with the element `<creately-doc`, which has the attribute `format-version="1.0"`.
 
 ## Versions and variants
 
@@ -44,7 +44,7 @@ None recorded.
 
 ## Samples
 
-None recorded yet.
+- [`01 - FRONTEND DEVELOPMENT WORKFLOW.cdml`](https://github.com/senthilsweb/Presales/raw/321e69d4c26c7931c2cac671e0cbc88684a9159a/Architectural%20Diagrams/01%20-%20FRONTEND%20DEVELOPMENT%20WORKFLOW.cdml) (239,910 bytes)
 
 ## Original software
 
@@ -56,7 +56,7 @@ None known.
 
 ## Technical specification
 
-The maker has not described the layout. The name says that it is a markup language.
+The maker has not described the layout. The file under Samples is XML with the outer element `creately-doc`. The name of the diagram is in `docname`, the lines between the shapes are `connector` elements inside `connectors`, and each has a kind and a place in the order of drawing (`zorder`).
 
 ## Open questions and notes
 
@@ -65,3 +65,4 @@ The maker has not described the layout. The name says that it is a markup langua
 ## Sources
 
 - [Backup diagrams locally](https://creately.com/blog/announcements/backup-diagrams-locally-and-bulk-pricing/)
+- The file under Samples: the start and the elements

@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "original software"
+opened_by: "open tool"
 status: researched
 needs: ["date", "samples"]
 ---
@@ -36,7 +36,8 @@ None recorded.
 
 | Program | What it does |
 |---|---|
-| The game itself | no other program was looked for |
+| The game itself | the original program |
+| [The Force Engine](https://github.com/TheForceEngine/TheForceEngine/blob/33f39c0e39aee090064e9b5b98c210ec08c9d6f6/TheForceEngine/TFE_Asset/colormapAsset.cpp) (open source) | a new engine for the game; also makes new tables out of a palette |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -52,8 +53,6 @@ None recorded yet.
 
 - [Star Wars: Dark Forces](https://archive.org/details/Star_Wars_-_Dark_Forces_1995_LucasArts_K-4984) (LucasArts, 1995) for DOS, the CD
 - [Star Wars: Dark Forces, a German demo](https://archive.org/details/dfdemo_g) (January 1995)
-
-None of them was opened for this page.
 
 ## Related formats
 
@@ -73,9 +72,10 @@ In the last part 0 is the brightest and 0x1F the darkest light. Values from 0x20
 
 ## Open questions and notes
 
-- The document doesn't give the number of light strengths. The 32 follow from the values 0 to 0x1F, and the size of the file from that.
+- The fans' document doesn't give the number of light strengths. The Force Engine uses 32 too.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Star_Wars:_Dark_Forces>
 - [DF Specs: CMP files](https://bitcores.neocities.org/df_specs/s_cmp.htm)
+- [colormapAsset.h of The Force Engine](https://github.com/TheForceEngine/TheForceEngine/blob/33f39c0e39aee090064e9b5b98c210ec08c9d6f6/TheForceEngine/TFE_Asset/colormapAsset.h): 256 colours, 32 light strengths and 128 values for the headlight

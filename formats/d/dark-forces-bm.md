@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "open tool"
 status: researched
-needs: ["samples"]
+needs: []
 ---
 
 # Dark Forces BM
@@ -38,7 +38,12 @@ Begins with `42 4D 20 1E` (`BM`, a space and the byte 30). A Windows bitmap also
 
 ## What opens it
 
-No open reader was found.
+| Program | What it does |
+|---|---|
+| [The Force Engine](https://github.com/TheForceEngine/TheForceEngine/blob/33f39c0e39aee090064e9b5b98c210ec08c9d6f6/TheForceEngine/TFE_Asset/textureAsset.cpp) (open source) | a new engine for the game; reads all kinds |
+| [BMPDF](https://github.com/anov/BMPDF/tree/d680dd0219f7267bdf69489a9d8771b481d12b33) (Turbo Pascal, with source) | turns the files into BMP and back |
+
+This comes from the source of the tools. They were not run.
 
 ## Documentation
 
@@ -46,14 +51,15 @@ No open reader was found.
 
 ## Samples
 
-None found yet.
+- [`HudStatusLeftAddon.bm`](https://github.com/TheForceEngine/TheForceEngine/raw/33f39c0e39aee090064e9b5b98c210ec08c9d6f6/TheForceEngine/Mods/TFE/AdjustableHud/HudStatusLeftAddon.bm) (512 bytes): 12 x 40 pixels
+- [`HudStatusRightAddon.bm`](https://github.com/TheForceEngine/TheForceEngine/raw/33f39c0e39aee090064e9b5b98c210ec08c9d6f6/TheForceEngine/Mods/TFE/AdjustableHud/HudStatusRightAddon.bm) (752 bytes): 18 x 40 pixels
+
+Both were made for The Force Engine and are not from the game itself.
 
 ## Original software
 
 - [Star Wars: Dark Forces](https://archive.org/details/Star_Wars_-_Dark_Forces_1995_LucasArts_K-4984) (LucasArts, 1995) for DOS, the CD
 - [Star Wars: Dark Forces, a German demo](https://archive.org/details/dfdemo_g) (January 1995)
-
-None of them was opened for this page.
 
 ## Related formats
 
@@ -77,7 +83,27 @@ The header has 32 bytes, with the low byte first:
 
 Pixels are 8-bit palette numbers, column by column, from the bottom up. The palette is in another file. The height must be a power of 2, except for weapons.
 
-With several pictures, the header is followed by the speed in frames per second (0 means a switch), the byte 2 and a table of positions. Each picture then has a header of its own with 28 bytes.
+With several pictures, the header is followed by the speed in frames per second (0 means a switch), the byte 2 and a table of positions. Each picture then has a header of its own with 28 bytes:
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 2 and 2 | width and height |
+| 4 | 2 and 2 | width and height of the part in use |
+| 8 | 4 | size of the data |
+| 12 | 1 | the height as a power of 2 |
+| 13 | 11 | not known |
+| 24 | 1 | the same marks as at offset 12 of the file header |
+| 25 | 2 | packing |
+| 27 | 1 | filler |
+
+### Packing
+
+Each column is packed by itself. After the packed data comes a table with the position of each column, 4 bytes each. A column is a row of parts, each with a count byte first:
+
+| Count | Method 1 | Method 2 |
+|---|---|---|
+| up to 128 | that many pixels follow as they are | the same |
+| above 128 | the next byte is repeated, count − 128 times | count − 128 see-through pixels (colour 0); no byte follows |
 
 ## Open questions and notes
 
@@ -87,3 +113,4 @@ None recorded yet.
 
 - Date: <https://en.wikipedia.org/wiki/Star_Wars:_Dark_Forces> (the game came out in 1995)
 - <https://bitcores.neocities.org/df_specs/s_bm.htm> (the offsets were added up from the structure printed there)
+- [textureAsset.cpp of The Force Engine](https://github.com/TheForceEngine/TheForceEngine/blob/33f39c0e39aee090064e9b5b98c210ec08c9d6f6/TheForceEngine/TFE_Asset/textureAsset.cpp): the packing and the header of each picture

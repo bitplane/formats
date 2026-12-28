@@ -1712,8 +1712,8 @@
 | <=1995 | [Command & Conquer tileset](formats/c/command-and-conquer-tileset.md) | tem win des sno int | raster, game graphics, sprite or bitmap font | open tool |
 | 1995 | [CONK sprites](formats/c/conk-sprites.md) | sprites | game graphics, sprite or bitmap font | original software |
 | <=1995 | [Dark Forces 3D object (3DO)](formats/d/dark-forces-3do.md) | 3do | 3D model or scene | open tool |
-| 1995 | [Dark Forces BM](formats/d/dark-forces-bm.md) | bm | texture, game graphics, sprite or bitmap font | nothing found |
-| <=1995 | [Dark Forces CMP](formats/d/dark-forces-cmp.md) | cmp | game graphics, sprite or bitmap font | original software |
+| 1995 | [Dark Forces BM](formats/d/dark-forces-bm.md) | bm | texture, game graphics, sprite or bitmap font | open tool |
+| <=1995 | [Dark Forces CMP](formats/d/dark-forces-cmp.md) | cmp | game graphics, sprite or bitmap font | open tool |
 | <=1995 | [Dark Forces movement (VUE)](formats/d/dark-forces-vue.md) | vue | animation | open tool |
 | <=1995 | [Dark Forces WAX sprite](formats/d/dark-forces-wax.md) | wax fme | animation, game graphics, sprite or bitmap font | open tool |
 | <=1995 | [Delphine Software film (CIN)](formats/d/delphine-cin.md) | cin | video | open tool |
@@ -5457,7 +5457,7 @@
 |  | [DeluxePaint gallery](formats/d/deluxepaint-gallery.md) | gal | document, catalogue or container | original software |
 |  | [DemoManiac files](formats/d/demomaniac-files.md) | dat font script txt | vector, font | original software |
 |  | [Denouvel bitmap (ACT)](formats/d/denouvel-bitmap.md) | act | raster | closed program only |
-|  | [DESI telephone label (DSI)](formats/d/desi-label.md) | dsi | document, catalogue or container | original software |
+|  | [DESI telephone label (DSI)](formats/d/desi-label.md) | dsi | document, catalogue or container | open tool |
 |  | [Design Creator outline (CAN)](formats/d/design-creator-can-embroidery.md) | can | vector | original software |
 |  | [DesignaKnit stitch pattern (STP, PAT)](formats/d/designaknit-stitch-pattern.md) | stp pat | raster | open tool |
 |  | [DeskMate clip art](formats/d/deskmate-clip-art.md) | clp | vector | original software |
