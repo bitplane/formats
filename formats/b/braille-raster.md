@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["brf", "ubrl", "isobrl", "ubrl6", "isobrl6"]
 mime_types: []
 platforms: []
-developers: ["ImageMagick"]
-first_released: "~2016"
-date_basis: "unsourced estimate"
+developers: ["Samuel Thibault"]
+first_released: "2008"
+date_basis: "sourced: the head of the source file, February 2008"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["date"]
+needs: []
 ---
 
 # Braille raster (BRF, UBRL, ISOBRL)
 
-A black and white picture written in braille characters, each of which stands for a small block of dots. ImageMagick makes such files but can't read them back.
+A black and white picture written in braille characters, each of which stands for a small block of dots. ImageMagick makes such files but can't read them back. Samuel Thibault wrote that part of it.
 
 ## How to recognise it
 
@@ -42,7 +42,7 @@ No open reader for the full picture was found.
 
 | Program | What it does |
 |---|---|
-| ImageMagick | writes only: only writes it |
+| ImageMagick | writes only |
 
 ## Documentation
 
@@ -70,6 +70,5 @@ From ImageMagick's source. The picture is first turned into black and white. Eac
 
 ## Sources
 
-- Date: no source
+- Date: the head of `braille.c`, below
 - [im: `coders/braille.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/braille.c)
-- [im: `coders/braille.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/braille.c) ::

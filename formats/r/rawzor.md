@@ -40,6 +40,8 @@ The header has two version numbers. The last test version known is 0.47, of Febr
 | XnView, with a plug-in | opens the picture, says Wikipedia |
 | RawTherapee 2.4 | the same |
 | Konvertor | the same |
+| Zoner Photo Studio, from version 12 | the same |
+| FastPictureViewer, since March 2010 | the same |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 

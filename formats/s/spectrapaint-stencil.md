@@ -7,8 +7,8 @@ extensions: ["stencil", "palette"]
 mime_types: []
 platforms: ["Amiga"]
 developers: ["Great Valley Products"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1994"
+date_basis: "sourced limit: SpectraPaint 1.2 in a magazine of May 1994"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "reverse engineering"]
+needs: ["samples", "reverse engineering"]
 ---
 
 # EGS-SpectraPaint stencil and palette
@@ -35,7 +35,7 @@ By TrID's list:
 
 ## Versions and variants
 
-None recorded.
+SpectraPaint 1.2 was the new name of EGS-Paint, the paint program that came with the card before. GVP gave it away as an upgrade. Its functions for stencils were extended in that version.
 
 ## What opens it
 
@@ -50,6 +50,7 @@ No description was found.
 - [TrID's definition of the stencil](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/s/stencil-egs.trid.xml)
 - [TrID's definition of the palette](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/a/apl-egs.trid.xml)
 - [HookSpectrum](https://aminet.net/package/gfx/edit/HookSpectrum) at Aminet: a small program that makes SpectraPaint run with other cards too. Its author writes that SpectraPaint was no longer sold and was freely available
+- [Amiga Down Under 8, May 1994](https://archive.org/details/Amiga_Down_Under_Issue_08_1994-05_Fromont_Holdings_NZ): a note on SpectraPaint 1.2, and an advertisement that offers it with the video card IV-24 too
 
 ## Samples
 
@@ -73,7 +74,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Amiga Down Under 8, May 1994](https://archive.org/details/Amiga_Down_Under_Issue_08_1994-05_Fromont_Holdings_NZ), on SpectraPaint 1.2
 - [TrID's definition of the stencil](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/s/stencil-egs.trid.xml)
 - [TrID's definition of the palette](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/a/apl-egs.trid.xml)
 - [HookSpectrum](https://aminet.net/package/gfx/edit/HookSpectrum)

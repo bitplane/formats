@@ -7,8 +7,8 @@ extensions: ["layout", "gif"]
 mime_types: []
 platforms: ["Windows", "Macintosh", "Linux", "Android", "iOS"]
 developers: ["Thomas Okken"]
-first_released: ""
-date_basis: "no source"
+first_released: "2005"
+date_basis: "sourced: release 1.1.14, 27 February 2005"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples"]
+needs: []
 ---
 
 # Free42 skin (LAYOUT)
@@ -30,13 +30,20 @@ A text file with the lines `Skin:`, `Display:` and `Key:`. Beside it lies a GIF 
 
 ## Versions and variants
 
-None recorded yet.
+| Version of Free42 | Date | What changed |
+|---|---|---|
+| 1.1.14 | 27 February 2005 | the version for Motif loads skins from files |
+| 1.1.15 | 2 March 2005 | the version for Windows does too |
+| 1.1.16 | 7 March 2005 | so does the version for PalmOS, from files of its own made out of the same two |
+| 1.2.5 | 18 March 2005 | macros, and keys of the computer keyboard in the skin |
+
+From the [history of Free42](https://thomasokken.com/free42/history.html).
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| - [Free42](https://thomasokken.com/free42/) | uses it |
+| [Free42](https://thomasokken.com/free42/) | uses it |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -80,5 +87,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [History of Free42](https://thomasokken.com/free42/history.html)
 - [README for skins](https://thomasokken.com/free42/skins/README.html)

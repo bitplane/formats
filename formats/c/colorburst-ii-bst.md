@@ -6,18 +6,18 @@ kinds: ["raster"]
 extensions: ["bst"]
 mime_types: []
 platforms: ["Atari ST"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Peter Beery", "Andrew Beery"]
+first_released: "<=1989"
+date_basis: "sourced limit: version 1.2 in a magazine of July 1989"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "developer", "documentation", "samples", "software that opens it", "second reader"]
+needs: ["documentation", "samples", "software that opens it", "second reader"]
 ---
 
 # ColorBurst II picture
@@ -35,15 +35,16 @@ There is no signature. The word at offset 6400 holds the version, 5 or 10 times 
 | 5 | ColorBurst II 1.2 |
 | 10 | ColorBurst II 1.3 |
 
-The two versions seem to pack the picture differently.
+The two versions seem to pack the picture differently. A magazine of 1989 calls 1.2 the last version that will be offered, so it is not clear where 1.3 comes from.
 
 ## What opens it
 
-No program for current systems was found.
+ColorBurst II itself. No program for current systems was found.
 
 ## Documentation
 
 - [ColorBurst file format](https://www.temlib.org/AtariForumWiki/index.php?title=ColorBurst_file_format), a page of the Atari Forum wiki
+- [Saint Paul Computer Enthusiasts, July 1989](https://archive.org/details/Saint_Paul_Computer_Enthusiasts_1989-07): what the program can do. It has 3200 shades in low and 800 in medium resolution, and holds ten pictures, each with its own palettes. It says nothing about the file
 
 ## Samples
 
@@ -51,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-ColorBurst II.
+- ColorBurst II 1.2 for the Atari ST, by Peter and Andrew Beery. No copy was found. The magazine below says that its source code, in C, was on the disk "MAST DOM #382"
 
 ## Related formats
 
@@ -71,9 +72,9 @@ The four bits of each colour part stand in plain order, the lowest bit last. The
 
 ## Open questions and notes
 
-None recorded yet.
+- The source code of ColorBurst II would show how the picture is packed
 
 ## Sources
 
-- Date: no source
+- Date and authors: [Saint Paul Computer Enthusiasts, July 1989](https://archive.org/details/Saint_Paul_Computer_Enthusiasts_1989-07), a club magazine, on version 1.2
 - [ColorBurst file format](https://www.temlib.org/AtariForumWiki/index.php?title=ColorBurst_file_format)

@@ -7,8 +7,8 @@ extensions: ["mpg", "drip"]
 mime_types: ["image/mpeg", "video/vnd.dvb.mpeg.drip", "video/dvb.mpeg.drip"]
 platforms: ["set-top boxes"]
 developers: ["DVB Project"]
-first_released: ""
-date_basis: "no source"
+first_released: "2000"
+date_basis: "sourced: ETSI TS 101 812 V1.1.1, July 2000"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "documentation only"
 status: researched
-needs: ["date", "samples", "software that opens it"]
+needs: ["samples", "software that opens it"]
 ---
 
 # DVB MPEG-2 stills and drips
@@ -45,6 +45,7 @@ Nothing found.
 
 - [ETSI TS 102 728, version 1.2.1](https://www.etsi.org/deliver/etsi_ts/102700_102799/102728/01.02.01_60/ts_102728v010201p.pdf): Globally Executable MHP; clauses 7.1.2 and 7.1.3, the list of file types, and the Java class that takes drips
 - [DripFeedDataSource.java](https://github.com/MediaPortal/libbluray/blob/2b3ae21849a9913975669685e4019f3ba2fb0b24/src/libbluray/bdj/java/org/dvb/media/DripFeedDataSource.java) of libbluray: the class is there, but has no function
+- [ETSI TS 101 812, version 1.1.1](https://www.etsi.org/deliver/etsi_ts/101800_101899/101812/01.01.01_60/ts_101812v010101p.pdf): MHP 1.0 of July 2000, clauses 7.1.2 and 7.1.3. It already has both kinds, but gives no ending or type for drips
 
 ## Samples
 
@@ -99,6 +100,6 @@ The receiver may scale the picture, but it ignores the shape of the screen that 
 
 ## Sources
 
-- Date: no source
+- Date: [ETSI TS 101 812, version 1.1.1](https://www.etsi.org/deliver/etsi_ts/101800_101899/101812/01.01.01_60/ts_101812v010101p.pdf), July 2000
 - [ETSI TS 102 728, version 1.2.1](https://www.etsi.org/deliver/etsi_ts/102700_102799/102728/01.02.01_60/ts_102728v010201p.pdf)
 - [DripFeedDataSource.java](https://github.com/MediaPortal/libbluray/blob/2b3ae21849a9913975669685e4019f3ba2fb0b24/src/libbluray/bdj/java/org/dvb/media/DripFeedDataSource.java)

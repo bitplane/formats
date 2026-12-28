@@ -30,7 +30,9 @@ No signature is described.
 
 ## Versions and variants
 
-Only one form is described: CMYK with 4 bits per pixel.
+Only one form of MRL-1 is described: CMYK with 4 bits per pixel.
+
+Later machines take newer languages of the same family. Mimaki's manuals name MRL-IIC for the JF2, and MRL-III for the JV400 and the JFX200, as far as the scans can be read. How they differ from MRL-1 is not said.
 
 ## What opens it
 
@@ -43,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Image Alchemy manual, version 1.11](http://tex.imm.uran.ru/alchemy.pdf): what the format can hold, page 186.
+- Manuals of later machines, in Japanese: [Mimaki JF2](https://archive.org/details/manualzilla-id-6585705), [Mimaki JV400-130LX and 160LX](https://archive.org/details/manualzilla-id-6528538) and [Mimaki JFX200-2513](https://archive.org/details/manualzilla-id-6662940). They name the language, but don't describe the commands
 
 ## Samples
 
@@ -69,3 +72,6 @@ None recorded yet.
 ## Sources
 
 - [Image Alchemy manual, version 1.11](http://tex.imm.uran.ru/alchemy.pdf)
+- [Mimaki JF2](https://archive.org/details/manualzilla-id-6585705)
+- [Mimaki JV400-130LX and 160LX](https://archive.org/details/manualzilla-id-6528538)
+- [Mimaki JFX200-2513](https://archive.org/details/manualzilla-id-6662940)

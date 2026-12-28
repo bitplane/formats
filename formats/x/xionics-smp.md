@@ -53,7 +53,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found.
+No description of the bytes was found.
+
+- [Guide to Comdex Fall 1999](https://archive.org/details/ComdexFall99ProgramsExhibitsGuide): Xionics of Burlington, Massachusetts, made software and chips for printing, scanning and copying
+- [Document Delivery System](https://archive.org/details/DTIC_ADA307943) (1995), a report on a scanning system: PCs with a Xionics board beside Fujitsu scanners. Whether they made this format is not said
 
 ## Samples
 
@@ -82,3 +85,5 @@ None recorded yet.
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/XionicsSmp`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/XionicsSmp)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 493
 - [PNGCrushCS: `XionicsSmpFile.cs`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/XionicsSmp/XionicsSmpFile.cs)
+- [Guide to Comdex Fall 1999](https://archive.org/details/ComdexFall99ProgramsExhibitsGuide)
+- [Document Delivery System](https://archive.org/details/DTIC_ADA307943)

@@ -7,15 +7,15 @@ extensions: ["tb1", "ppp"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Vince Weaver"]
-first_released: "1995"
-date_basis: "estimate, with a sourced limit of >=1994"
+first_released: "1992"
+date_basis: "sourced: the author's page; the text form of 1992, the binary form came in 1994 or later"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["samples"]
 ---
@@ -39,7 +39,7 @@ The file starts with `PAINTPROV5.0` or `PAINTPROV6.0`. The extension is `.ppp`; 
 
 ## What opens it
 
-No open reader was found. The author's page offers DOS programs with their source.
+Paintpro and the author's DOS programs, which he offers with their source. No other reader was found.
 
 ## Documentation
 

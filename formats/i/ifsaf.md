@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-IFSAF for Windows 3.x and IFSAF dlg lite. The author's page also names a version for Linux.
+IFSAF for Windows 3.x and IFSAF dlg lite. The author's page also has a text about a version for Linux, but it is hidden and has no working link.
 
 ## Related formats
 

@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["samples"]
 ---
@@ -36,7 +36,7 @@ No versions are known. The header's `pixel` value sets the kind of data; see bel
 
 ## What opens it
 
-No stand-alone reader was found.
+The Doré library. No stand-alone reader was found.
 
 The Doré library's source code has converters in its `test` folder to [Sun Raster](../s/sun-raster.md), [Iris (SGI)](../s/sgi-image-file-format.md) and [XWD](../x/xwd.md), according to the ArchiveTeam wiki.
 

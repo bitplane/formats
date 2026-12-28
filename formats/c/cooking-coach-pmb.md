@@ -75,6 +75,7 @@ Numbers have the low byte first.
 
 - The size of the screen and the size of the palette suggest 1 byte for each pixel, but the description doesn't say it.
 - Still to find: order of the pixels
+- The game is probably the one sold as "My Healthy Cooking Coach". GBATEK gives only the short name, and nothing found so far proves it
 
 ## Sources
 

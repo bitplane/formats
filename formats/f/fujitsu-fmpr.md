@@ -43,6 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [gdevfmpr.c](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/contrib/japanese/gdevfmpr.c): the driver
+- [Fujitsu catalogue of printers](https://archive.org/details/manualzilla-id-6550886) of the XL and FMPR series, in Japanese: the machines, without the commands
 
 ## Samples
 
@@ -81,3 +82,4 @@ None recorded yet.
 
 - Date: no source
 - [gdevfmpr.c](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/contrib/japanese/gdevfmpr.c)
+- [Fujitsu catalogue of printers](https://archive.org/details/manualzilla-id-6550886)

@@ -598,6 +598,7 @@
 | ~1989 | [CD-I IFF IMAG](formats/c/cd-i-iff-imag.md) |  | raster | open tool |
 | 1989 | [CDU-Paint](formats/c/cdu-paint.md) | cdu | raster | open tool |
 | <=1989 | [Cinématique pictures (Future Wars, Operation Stealth)](formats/c/cinematique-graphics.md) | pi1 ani msk spl set | raster, game graphics, sprite or bitmap font | open tool |
+| <=1989 | [ColorBurst II picture](formats/c/colorburst-ii-bst.md) | bst | raster | original software |
 | <=1989 | [Comic Setter project](formats/c/comic-setter-project.md) |  | raster, vector | original software |
 | ~1989 | [Command Simulations ILBM](formats/c/command-simulations-ilbm.md) |  | raster | open tool |
 | 1989 | [Corel WFN font](formats/c/corel-wfn-font.md) | wfn | vector | original software |
@@ -1167,6 +1168,7 @@
 | <=1992 | [Open Inventor scene](formats/o/open-inventor.md) | iv | 3D model or scene | open tool |
 | 1992 | [OS/2 2.x BMP (Huffman 1D, RLE24)](formats/o/os-2-2-x-bmp.md) | bmp | raster | open tool |
 | ~1992 | [PabloPaint](formats/p/pablopaint.md) | pa3 ppp | raster | open tool |
+| 1992 | [Paintpro (DOS)](formats/p/paintpro-dos.md) | tb1 ppp | raster | original software |
 | 1992 | [PC Animate Plus](formats/p/pc-animate-plus.md) | ani ffx | animation | open tool |
 | <=1992 | [PDL (Trionum)](formats/p/pdl-trionum.md) | pdl | vector | nothing found |
 | 1992 | [Photo CD](formats/p/photo-cd.md) | pcd | raster | library |
@@ -1368,7 +1370,7 @@
 | <=1993 | [Painter color set](formats/p/painter-color-set.md) | pcs txt | raster | documentation only |
 | 1993 | [Pathways into Darkness .256 pictures](formats/p/pathways-into-darkness-256.md) | rsrc | game graphics, sprite or bitmap font, texture | open tool |
 | 1993 | [PCX-to-Executable](formats/p/pcx-to-executable.md) |  | raster | nothing found |
-| 1993 | [PCX2EXE (Mike Williams)](formats/p/pcx2exe-mike-williams.md) |  | raster | nothing found |
+| 1993 | [PCX2EXE (Mike Williams)](formats/p/pcx2exe-mike-williams.md) |  | raster | original software |
 | 1993 | [PDF](formats/p/pdf.md) | pdf | vector | library |
 | <=1993 | [PIC pictures and cutscenes (Legend Entertainment)](formats/l/legend-entertainment-pic.md) | pic | animation, raster | open tool |
 | 1993 | [PICTRIS PIC](formats/p/pictris-pic.md) | pic | raster | open tool |
@@ -1485,12 +1487,13 @@
 | <=1994 | [DFA animation (The Elder Scrolls: Arena)](formats/a/arena-dfa.md) | dfa | animation, game graphics, sprite or bitmap font | open tool |
 | <=1994 | [Division VTX texture](formats/d/division-vtx.md) | vtx | raster | documentation only |
 | ~1994 | [Dorling Kindersley SBMP](formats/d/dorling-kindersley-sbmp.md) | sbm | raster | open tool |
-| <=1994 | [Doré Raster](formats/d/dor-raster.md) | dore img | raster | nothing found |
+| <=1994 | [Doré Raster](formats/d/dor-raster.md) | dore img | raster | original software |
 | 1994 | [DPX](formats/d/dpx.md) | dpx | raster | library |
 | 1994 | [Drazlace](formats/d/drazlace.md) | drl dlp | raster | open tool |
 | <=1994 | [Drazpaint](formats/d/drazpaint.md) | drz drp | raster | open tool |
 | <=1994 | [Duck video of Star Control II (3DO)](formats/s/star-control-2-duck-video.md) | duk hdr frm tbl | video | open tool |
 | 1994 | [DuneGraph](formats/d/dunegraph.md) | dc1 dg1 | raster | open tool |
+| <=1994 | [EGS-SpectraPaint stencil and palette](formats/s/spectrapaint-stencil.md) | stencil palette | raster | original software |
 | <=1994 | [Elf GP4 (GP4, ADA)](formats/e/elf-gp4.md) | gp4 ada | raster, animation | open tool |
 | ~1994 | [ENVI labelled raster](formats/e/envi-labelled-raster.md) | hdr img dat | scientific or geospatial | open tool |
 | 1994 | [EZ-Art Professional](formats/e/ez-art-professional.md) | eza | raster | open tool |
@@ -1766,7 +1769,6 @@
 | ~1995 | [Optocat ABS](formats/o/optocat-abs.md) | abs | scientific or geospatial | unproven decoder only |
 | <=1995 | [Origin flic codec (JYV1, RRV1, RRV2)](formats/o/origin-flic-codec.md) | avi | video | open tool |
 | <=1995 | [PageStream illustration (IFF ILUS)](formats/p/pagestream-illustration.md) | ilus | vector | closed program only |
-| 1995 | [Paintpro (DOS)](formats/p/paintpro-dos.md) | tb1 ppp | raster | nothing found |
 | 1995 | [PaperPort (MAX)](formats/p/paperport.md) | max ptn | document, catalogue or container | open tool |
 | <=1995 | [PC-98 full-colour RGB (PHOTOPAQ-98, GV-98)](formats/p/pc-98-full-colour-rgb.md) | rgb | raster | original software |
 | ~1995 | [PCI .aux labelled raw](formats/p/pci-aux-labelled-raw.md) | aux | scientific or geospatial | open tool |
@@ -2138,6 +2140,7 @@
 | <=1997 | [IPL (Intermec Programming Language)](formats/i/ipl-intermec-programming-language.md) |  | document, catalogue or container | documentation only |
 | <=1997 | [Jack Orlando BM and PBM image](formats/j/jack-orlando-pbm.md) | bm pm pbm | raster, game graphics, sprite or bitmap font | open tool |
 | <=1997 | [JEDMICS C4](formats/j/jedmics-c4.md) | c4 ct4 | raster | closed program only |
+| <=1997 | [JOC Screen Designer screen](formats/j/joc-screen-designer.md) | ep | text or character art | original software |
 | <=1997 | [JPS](formats/j/jps.md) | jps | raster | library |
 | <=1997 | [Kai's Photo Soap composition](formats/k/kais-photo-soap-composition.md) | scf alb mwd dbi | raster, document, catalogue or container | original software |
 | <=1997 | [Ken Silverman's voxel formats (VOX, KVX, KV6)](formats/s/slab6-voxel-formats.md) | vox kvx kv6 | 3D model or scene | open tool |
@@ -2600,6 +2603,7 @@
 | <=2000 | [DiceSystem RBP picture](formats/d/dicesystem-rbp.md) | rbp | raster | open tool |
 | <=2000 | [Die Hard Trilogy 2 TB textures](formats/d/die-hard-trilogy-2-tb.md) | tb | texture | open tool |
 | <=2000 | [Digital Almanac surface map](formats/d/digital-almanac-map.md) | map map24 | texture | original software |
+| 2000 | [DVB MPEG-2 stills and drips](formats/d/dvb-mpeg-2-still.md) | mpg drip | raster, video | documentation only |
 | <=2000 | [E-Icons theme](formats/e/e-icons-theme.md) | eit ei_ | icon or cursor | original software |
 | <=2000 | [EasyGrapher chart (EGX)](formats/e/easygrapher-pattern.md) | egx bkx | vector | closed program only |
 | 2000 | [Eet archive](formats/e/eet-archive.md) | eet edj | document, catalogue or container, raster | library |
@@ -2628,7 +2632,6 @@
 | ~2000 | [IVision IPM](formats/i/ivision-ipm.md) | ipm | scientific or geospatial | open tool |
 | 2000 | [J Wavelet Image Codec](formats/j/j-wavelet-image-codec.md) | wic | raster | open tool |
 | 2000 | [JBIG2](formats/j/jbig2.md) | jb2 jbig2 | raster | open tool |
-| <=2000 | [JOC Screen Designer screen](formats/j/joc-screen-designer.md) | ep | raster | original software |
 | 2000 | [JP2](formats/j/jp2.md) | jp2 | raster | library |
 | 2000 | [JPEG 2000 codestream](formats/j/jpeg-2000-codestream.md) | j2k j2c jpc | raster | library |
 | ~2000 | [JPK AFM](formats/j/jpk-afm.md) | jpk jpk-qi-image jpk-force jpk-force-map jpk-qi-data | scientific or geospatial | open tool |
@@ -3201,6 +3204,7 @@
 | <=2005 | [FinePrint print job](formats/f/fineprint-print-job.md) | fp | document, catalogue or container | closed program only |
 | ?2005 | [FL32 (FilmLight)](formats/f/fl32-filmlight.md) | fl32 | raster | library |
 | ~2005 | [FREE!ship model](formats/f/freeship-model.md) | fbm ftm | 3D model or scene | open tool |
+| 2005 | [Free42 skin (LAYOUT)](formats/f/free42-skin.md) | layout gif | raster | original software |
 | <=2005 | [FRT MicroProf](formats/f/frt-microprof.md) | frt txt | scientific or geospatial | open tool |
 | <=2005 | [GeoRSS](formats/g/georss.md) | xml | vector, scientific or geospatial | library |
 | <=2005 | [GPS TrackMaker file (GTM)](formats/g/gps-trackmaker-gtm.md) | gtm | scientific or geospatial | open tool |
@@ -3449,6 +3453,7 @@
 | <=2008 | [ai sp@ce model (DXG)](formats/a/aispace-dxg.md) | dxg | 3D model or scene | open tool |
 | ~2008 | [Atari 8-bit SprEd](formats/a/atari-8-bit-spred.md) | spr | game graphics, sprite or bitmap font | open tool |
 | 2008 | [Balsamiq Mockups (BMML, BMPR)](formats/b/balsamiq-mockups.md) | bmml bmpr | vector, document, catalogue or container | open tool |
+| 2008 | [Braille raster (BRF, UBRL, ISOBRL)](formats/b/braille-raster.md) | brf ubrl isobrl ubrl6 isobrl6 | raster | nothing found |
 | <=2008 | [BREFT effect textures (Wii)](formats/n/nintendo-wii-breft.md) | breft | texture | open tool |
 | ?2008 | [Bugbiter APAC239i](formats/b/bugbiter-apac239i.md) | bgp | raster | open tool |
 | <=2008 | [Burnout Paradise texture](formats/b/burnout-paradise-texture.md) |  | texture | open tool |
@@ -4006,7 +4011,6 @@
 | 2015 | [Zarr](formats/z/zarr.md) | zarr | scientific or geospatial | open tool |
 | ~2015 | [ZX-Uno Radastan](formats/z/zx-uno-radastan.md) | rad scr | raster | open tool |
 | 2016 | [Adobe Dimension document](formats/a/adobe-dimension-dn.md) | dn | 3D model or scene, document, catalogue or container | closed program only |
-| ~2016 | [Braille raster (BRF, UBRL, ISOBRL)](formats/b/braille-raster.md) | brf ubrl isobrl ubrl6 isobrl6 | raster | nothing found |
 | <=2016 | [BrickLink Studio model](formats/b/bricklink-studio-io.md) | io | 3D model or scene | open tool |
 | <=2016 | [Bruker composite file](formats/b/bruker-bcf.md) | bcf | scientific or geospatial | open tool |
 | <=2016 | [Carmageddon: Max Damage TDX texture](formats/c/carmageddon-max-damage-tdx.md) | tdx | texture | open tool |
@@ -4578,7 +4582,6 @@
 |  | [Coktel Vision film (IMD)](formats/c/coktel-imd.md) | imd | video, animation | open tool |
 |  | [Color Computer 3 HRS picture](formats/c/coco-3-hrs.md) | hrs |  | open tool |
 |  | [Color Computer PIX picture](formats/c/coco-pix-digitised-picture.md) | pix | raster | open tool |
-|  | [ColorBurst II picture](formats/c/colorburst-ii-bst.md) | bst | raster | nothing found |
 |  | [ColorSchemer palette](formats/c/colorschemer-palette.md) | cs | raster | open tool |
 |  | [Comfy pictures and animation (PICFILE.DAT, ANMFILE.DAT)](formats/c/comfy-engine-graphics.md) | dat | animation, game graphics, sprite or bitmap font | open tool |
 |  | [Comic book archive (CBZ, CBR, CB7, CBT, CBA)](formats/c/comic-book-archive.md) | cbz cbr cb7 cbt cba | raster, document, catalogue or container | open tool |
@@ -4700,7 +4703,6 @@
 |  | [Dreams drawing](formats/d/dreams-drawing.md) |  | vector | nothing found |
 |  | [DREF layered picture](formats/e/emote-dref.md) | dref | raster, document, catalogue or container | open tool |
 |  | [Duke Nukem II graphics (MNI, PAL)](formats/d/duke-nukem-ii-graphics.md) | mni pal | game graphics, sprite or bitmap font, animation | open tool |
-|  | [DVB MPEG-2 stills and drips](formats/d/dvb-mpeg-2-still.md) | mpg drip | raster, video | documentation only |
 |  | [Dwarf Fortress CMV](formats/d/dwarf-fortress-cmv.md) | cmv ccmv | animation, text or character art | open tool |
 |  | [DXA film (The Feeble Files)](formats/d/dxa-video.md) | dxa | video | open tool |
 |  | [DXV film (Celestial Impact)](formats/c/celestial-impact-dxv.md) | dxv | animation | open tool |
@@ -4721,7 +4723,6 @@
 |  | [EdrawMax diagram](formats/e/edrawmax.md) | eddx edx | vector | closed program only |
 |  | [EGN packed bitmap](formats/e/egn-bitmap.md) | egn | raster | open tool |
 |  | [Egon animation](formats/e/egon-animation.md) | egon | animation | original software |
-|  | [EGS-SpectraPaint stencil and palette](formats/s/spectrapaint-stencil.md) | stencil palette | raster | original software |
 |  | [Electromask / Mann pattern generator (PAT)](formats/e/electromask-pat.md) | pat | vector | closed program only |
 |  | [Electronic Arts CMV](formats/e/electronic-arts-cmv.md) | cmv | video, animation | open tool |
 |  | [Electronic Arts film](formats/e/electronic-arts-film.md) | wve uv uv2 tgq tgv mad dct mpc cmv | video | open tool |
@@ -4839,7 +4840,6 @@
 |  | [FPS Creator entity (FPE)](formats/f/fps-creator-entity.md) | fpe | 3D model or scene | original software |
 |  | [FRAMME Standard Exchange Format](formats/f/framme-sef.md) |  | vector, scientific or geospatial | nothing found |
 |  | [Free Hero Mesh class pictures (.xclass)](formats/f/free-hero-mesh-class-pictures.md) | xclass | game graphics, sprite or bitmap font, document, catalogue or container | open tool |
-|  | [Free42 skin (LAYOUT)](formats/f/free42-skin.md) | layout gif | raster | original software |
 |  | [FreeBSD console font (VFNT)](formats/f/freebsd-vt-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
 |  | [FreeCAD mesh kernel (BMS)](formats/f/freecad-mesh-kernel-bms.md) | bms | 3D model or scene | open tool |
 |  | [Freelance chart (CH1, GPH)](formats/f/freelance-chart.md) | ch1 gph | vector | original software |
@@ -5305,7 +5305,7 @@
 |  | [Nippon Ichi NMT texture](formats/n/nippon-ichi-nmt.md) | nmt | raster, texture | open tool |
 |  | [NIRVANA tiles (ZX Spectrum)](formats/n/nirvana-tiles-zx-spectrum.md) | btile wtile | game graphics, sprite or bitmap font | open tool |
 |  | [NITRO-CHARACTER files (NCG, NCL, NSC, NCE)](formats/n/nintendo-ds-nccg.md) | ncg ncl nsc nce | game graphics, sprite or bitmap font | open tool |
-|  | [NKT texture (Konami)](formats/k/konami-nkt.md) | nkt nkp | texture | nothing found |
+|  | [NKT texture (Konami)](formats/k/konami-nkt.md) | nkt | texture | nothing found |
 |  | [NLAPS Data Format (NDF)](formats/n/nlaps-ndf.md) | h1 hd i1 i2 i3 i4 i5 i6 i7 | raster, scientific or geospatial | library |
 |  | [Noesis cube map](formats/n/noesis-cubemap.md) | noecube | texture | open tool |
 |  | [Nokia raw (NOKIARAW)](formats/n/nokia-raw-nokiaraw.md) |  | raster | library |
@@ -9855,7 +9855,6 @@
 - NITRO texture image: see [Nintendo DS texture in TGA or PIC (NNS_Tga, NNS_Pic)](formats/n/nintendo-ds-nns-tga.md)
 - NIfTI-1: see [NIfTI](formats/n/nifti.md)
 - NIfTI-2: see [NIfTI](formats/n/nifti.md)
-- NKP: see [NKT texture (Konami)](formats/k/konami-nkt.md)
 - NL3: see [Mapletown Network](formats/m/mapletown-network.md)
 - NLAP: see [Glacier engine texture (Hitman: Codename 47)](formats/g/glacier-texture.md)
 - NLM: see [Nokia Logo Manager bitmap](formats/n/nokia-logo-manager-bitmap.md)

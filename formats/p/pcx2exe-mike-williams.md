@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["specification", "samples", "reverse engineering"]
 ---
@@ -40,7 +40,7 @@ The file begins with one of several ready-made viewers. TrID has definitions for
 
 ## What opens it
 
-No open reader for the full picture was found.
+The file is a DOS program and shows itself. No other reader was found.
 
 ### Software listed by the ArchiveTeam wiki
 
@@ -52,7 +52,9 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-None found yet.
+- [DP Tool Club, February 1994](https://archive.org/details/dp-tool-nouvelles-dascq-fevrier-1994): a short note in French on version 1.4 by Mike Williams. It takes PCX files from 640 x 350 to 800 x 600 in 16 colours, and 256 colours for MCGA
+
+The manual in the package was not opened for this page.
 
 ## Samples
 
@@ -60,9 +62,7 @@ None recorded yet.
 
 ## Original software
 
-- PCX2EXE 1.4 (1994); DOS; shareware
-- PCX2EXE 1.4 on archive.org (which of the three programs of that name was not checked)
-- Which of the programs of this name it is was not checked
+- [PCX2EXE 1.4](https://archive.org/details/PCX2EX14_ZIP) for DOS, with files of 1 February 1994. The package also has a manual (`PCX2EXE.DOC`), a history and tools to catch and scale screens
 
 ## Related formats
 
@@ -82,3 +82,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PCX2EXE_(Mike_Williams)), CC0
 - <https://archive.org/details/PCX2EX14_ZIP>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (16bit DOS PCX2EXE (Mike Williams) Executable)
+- [DP Tool Club, February 1994](https://archive.org/details/dp-tool-nouvelles-dascq-fevrier-1994)
