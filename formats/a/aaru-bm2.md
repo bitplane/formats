@@ -50,9 +50,9 @@ None recorded yet.
 
 ## Original software
 
-- [Rare Vintage Windows Eroge Collection](https://archive.org/details/eroge94-02), games for adults, for Windows, among them two by Aaru: Zest to fantasy (April 1997) and Rabid Helix (July 1997)
+- [Zest to Fantasy](https://archive.org/details/zest-to-fantasy), Aaru, April 1997, for the PC-98
 
-Whether they hold files of this kind was not checked. The address of the maker's site was not found. archive.org was also searched for Koutei Heika ni Narou! and Naked Edge in December 2026, without a find.
+The format is known from games for Windows. Whether this version for the PC-98 holds files of the kind was not checked. The address of the maker's site was not found. archive.org was also searched for Koutei Heika ni Narou! and Naked Edge in December 2026, without a find.
 
 ## Related formats
 
