@@ -26,7 +26,7 @@ A recording of how a picture was painted in openCanvas, a paint program for Wind
 
 ## How to recognise it
 
-The sources don't say how the file starts. The ending tells the version of the program.
+By TrID, an `.oes` file starts with the text `OTNL`, and the bytes `00 01`, then seven zeros, stand at offset 7. The texts `OBEV` and `OEVP` stand further on. For the other endings no source says how the file starts.
 
 ## Versions and variants
 
@@ -51,6 +51,7 @@ No source was found for an ending of version 5. The finished pictures are `.wpb`
 - [Thread in the XnView forum](https://newsgroup.xnview.com/viewtopic.php?p=43529) (2007): endings of versions 1 to 4
 - [OpenCanvas](https://en.wikibooks.org/wiki/OpenCanvas), at Wikibooks: how to record and play in version 1
 - [openCanvas](https://en.wikipedia.org/wiki/OpenCanvas), at Wikipedia: versions and dates
+- [TrID's definition of `.oes`](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/o/oes.trid.xml), from 3 files
 
 ## Samples
 
@@ -60,7 +61,11 @@ Users share files in [a thread at Steam](https://steamcommunity.com/app/301610/d
 
 ## Original software
 
-[DELETER CG illust 2E](https://archive.org/details/deleter-cg-illust-2-e) for Windows, from 2002, an edition of openCanvas 2. It was not opened for this page.
+- [DELETER CG illust 2E](https://archive.org/details/deleter-cg-illust-2-e) for Windows, from 2002, an edition of openCanvas 2
+- [openCanvas 4.5.20](https://archive.org/details/open-canvas-4.5) for Windows, 2007
+- [openCanvas 5.05e](https://archive.org/details/setup_oC5_05e) for Windows, 2011
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -81,3 +86,4 @@ None recorded yet.
 - [OpenCanvas](https://en.wikibooks.org/wiki/OpenCanvas)
 - [openCanvas](https://en.wikipedia.org/wiki/OpenCanvas)
 - Date: [list of the files](https://archive.org/details/deleter-cg-illust-2-e) on the disc DELETER CG illust 2E
+- [TrID's definition of `.oes`](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/o/oes.trid.xml)

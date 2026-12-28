@@ -3,7 +3,7 @@ id: pvr-texture
 name: "PVR Texture (Sega Dreamcast)"
 also_known_as: []
 kinds: ["texture"]
-extensions: ["pvr"]
+extensions: ["pvr", "spr"]
 mime_types: []
 platforms: ["Dreamcast"]
 developers: ["Sega"]
@@ -35,6 +35,7 @@ Begins `PVRT`, or `GBIX` with `PVRT` after it, normally at offset 16. In the run
 | `PVRT` | texture alone |
 | `GBIX`, then `PVRT` | with an index number in front |
 | 4 bytes, then `GBIX` or `PVRT` | packed with runs; read by Puyo Tools |
+| `TEXN`, then `GBIX` at offset 16 and `PVRT` at 28 | files with the extension `.pvr` or `.spr`; known only from TrID, which made its rule from 12 files |
 
 Imagination Technologies has its own `.pvr` format with a different layout. Some of those files begin `PVR` and the byte 3 (TrID).
 
@@ -52,7 +53,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [PVR Graphic Formats](https://fabiensanglard.net/Mykaruga/tools/segaPVRFormat.txt), version 0.1, March 2006, a fan's description of the headers and the numbers of the kinds. The [Shenmue modding notes](https://github.com/Shenmue-Mods/Knowledgebase/blob/master/Dreamcast_Information/PVR_Graphic_Format.md) have the same text
+- [PVR Graphic Formats](https://fabiensanglard.net/Mykaruga/tools/segaPVRFormat.txt), version 0.1, March 2006, a fan's description of the headers and the numbers of the kinds. The [Shenmue modding notes](https://github.com/Shenmue-Mods/Knowledgebase/blob/30ea1cf7b965db63a2d78e382f0a3f11a85b4ee5/Dreamcast_Information/PVR_Graphic_Format.md) have the same text
 - [Puyo Tools: PVR texture](https://github.com/nickworonekin/puyotools/wiki/PVR-Texture): the headers, field by field
 - [Puyo Tools: `PvrTextureDecoder.cs`](https://github.com/nickworonekin/puyotools/blob/62118d22d06ca19c66e8d97cb14358ffd2be1df1/src/PuyoTools.Core/Textures/Pvr/PvrTextureDecoder.cs): order of the parts, sizes of the VQ tables, filler before the smaller copies
 - [rom-properties: `pvr_structs.h`](https://github.com/GerbilSoft/rom-properties/blob/238f54b984ccf4128ee83c81f7a99be1a9b98a22/src/librptexture/fileformat/pvr_structs.h) and [`ImageDecoder_DC.cpp`](https://github.com/GerbilSoft/rom-properties/blob/238f54b984ccf4128ee83c81f7a99be1a9b98a22/src/librptexture/decoder/ImageDecoder_DC.cpp): the headers and kinds, also for GameCube and PlayStation 2, and the order of the pixels
@@ -157,11 +158,11 @@ In this kind the file has 4 more bytes at the start: the length of the file when
 - Date: <https://en.wikipedia.org/wiki/Dreamcast>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PVR_Texture), CC0
 - <https://github.com/nickworonekin/puyotools>
-- [Game Extractor: `Viewer_PVM_PVMH_PVR_PVRT.java`](https://github.com/wattostudios/GameExtractor/blob/master/src/org/watto/ge/plugin/viewer/Viewer_PVM_PVMH_PVR_PVRT.java)
+- [Game Extractor: `Viewer_PVM_PVMH_PVR_PVRT.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_PVM_PVMH_PVR_PVRT.java)
 - [dexvert: `src/format/image/pvrTexture.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/pvrTexture.js)
 - <https://fabiensanglard.net/Mykaruga/tools/segaPVRFormat.txt>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Dreamcast PVR texture; PowerVR PVR texture)
-- [Shenmue modding notes](https://github.com/Shenmue-Mods/Knowledgebase/blob/master/Dreamcast_Information/PVR_Graphic_Format.md)
+- [Shenmue modding notes](https://github.com/Shenmue-Mods/Knowledgebase/blob/30ea1cf7b965db63a2d78e382f0a3f11a85b4ee5/Dreamcast_Information/PVR_Graphic_Format.md)
 - [Puyo Tools: PVR texture](https://github.com/nickworonekin/puyotools/wiki/PVR-Texture)
 - [Puyo Tools: `PvrTextureDecoder.cs`](https://github.com/nickworonekin/puyotools/blob/62118d22d06ca19c66e8d97cb14358ffd2be1df1/src/PuyoTools.Core/Textures/Pvr/PvrTextureDecoder.cs)
 - [rom-properties: `pvr_structs.h`](https://github.com/GerbilSoft/rom-properties/blob/238f54b984ccf4128ee83c81f7a99be1a9b98a22/src/librptexture/fileformat/pvr_structs.h)
