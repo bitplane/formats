@@ -48,7 +48,8 @@ No list of versions was found. Some discs say 1988, but the box and the program 
 | Program | What it does |
 |---|---|
 | RECOIL | decodes pages (`.pct`), the older fonts, and stamps without a signature |
-| MSX Sketch Tools and MSX Viewer | name the formats on their website |
+| [MSX Sketch Tools](https://github.com/MarMSX/Sketch) (Java, GPL-3.0) | reads and converts `.pct`, `.fnt` and `.stp`, by [its README](https://github.com/MarMSX/Sketch/blob/5cf5b6929f6f2a19ba6666ae8133c2280ca9cd57/README.md) |
+| MSX Viewer | names the formats on its website |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -114,6 +115,7 @@ None recorded yet.
 ## Sources
 
 - [recoil: `recoil.fu` line 8089](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L8089)
+- [MSX Sketch Tools: README](https://github.com/MarMSX/Sketch/blob/5cf5b6929f6f2a19ba6666ae8133c2280ca9cd57/README.md)
 - Date: <https://www.generation-msx.nl/software/radarsoft/dynamic-publisher/2585/>
 - <https://marmsx.msxall.com/projetos/sketch/formats.php>
 - [Dynamic Publisher Screen (.PCT)](https://marmsx.msxall.com/projetos/sketch/pct_en.php)

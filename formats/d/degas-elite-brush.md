@@ -43,7 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found yet.
+- [DEGAS Elite manual](https://archive.org/details/degas-elite-integral-solutions) (Batteries Included, 1986), Appendix E, page 77: the layout of the brush file, which is the same in the first DEGAS
 
 ## Samples
 

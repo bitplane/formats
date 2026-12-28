@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
-needs: ["specification", "reverse engineering", "samples"]
+needs: ["specification", "reverse engineering"]
 ---
 
 # Serif PhotoPlus
@@ -44,28 +44,42 @@ The years are from Wikipedia.
 
 ## What opens it
 
+| Program | What it does |
+|---|---|
+| Serif PhotoPlus (Windows, closed) | the original program, no longer made |
+| Konvertor (Windows, closed) | reads it, by [its own list](https://www.logipole.com/formats-g-en.htm) |
+
 No open program that reads the full picture was found. In the later kind, unpacking the ZIP file gives a flattened PNG and a preview JPEG.
 
 ## Documentation
 
-- Notes: PRONOM: OLE2 container for versions 5 to X2, ZIP with XML from X3; no pixel-level notes
+No description of the layout was found.
+
+- [User guide of PhotoPlus X3](https://archive.org/details/manualzilla-id-7155631) and [of X8](https://archive.org/details/manualzilla-id-5669237)
 
 ### More links
 
 - [Serif PhotoPlus | Wikipedia](https://en.wikipedia.org/wiki/Serif_PhotoPlus)
 - [Serif PhotoPlusX4 DVD](https://archive.org/details/dvdrom-photoplus-x4)
 - [Serif PhotoPlus SE download](https://web.archive.org/web/20090527191614/http://www.freeserifsoftware.com/software/photoplus/default.asp)
-- [Sample Files](https://github.com/thorsted/pronom-research-week/tree/master/Serif/Samples/PhotoPlus)
 - Affinity forum: [opening DrawPlus and PhotoPlus files](https://forum.affinity.serif.com/index.php?/topic/21473-open-drawplusphotoplus-files-and-export-to-smf/) and [Affinity does not read `.spp`](https://forum.affinity.serif.com/index.php?/topic/29606-affinity-does-not-read-or-understand-native-photoplus-spp-files/)
 
 ## Samples
 
-None recorded yet.
+In [a file format researcher's repository](https://github.com/thorsted/pronom-research-week/tree/master/Serif/Samples/PhotoPlus):
+
+- `PhotoPlusv6-Circles.Spp` and `PhotoPlusX2-Sample.Spp`, of the older kind
+- `PhotoPlusX4-Circles.Spp` and `PhotoPlusX4-Sample.Spp`, of the later kind
 
 ## Original software
 
-- PhotoPlus 6 (1999); Windows 32-bit; full program, freeware
-- Serif PhotoPlus 6 (2005) on archive.org
+- [PhotoPlus 6](https://archive.org/details/serif-photo-plus-6) (1999), given away by Serif from 2005 on
+- [PhotoPlus 7](https://archive.org/details/serif-photo-plus-7) (2001)
+- [PhotoPlus X4](https://archive.org/details/dvdrom-photoplus-x4) (2010)
+- [PhotoPlus X7](https://archive.org/details/serif-photo-plus-x-7-v-17.0.1.20)
+- [PhotoPlus X8](https://archive.org/details/esdpk-hpx-8-photo-plus-x-8-en-us) (2015), the last version
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -93,3 +107,5 @@ None recorded yet.
 - <https://archive.org/details/serif-photo-plus-6>
 - <https://en.wikipedia.org/wiki/Serif_PhotoPlus>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html)
+- [Konvertor's list](https://www.logipole.com/formats-g-en.htm)
+- [Sample files of PhotoPlus](https://github.com/thorsted/pronom-research-week/tree/master/Serif/Samples/PhotoPlus): list of the files

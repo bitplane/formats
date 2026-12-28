@@ -59,6 +59,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
+- [DEGAS Elite manual](https://archive.org/details/degas-elite-integral-solutions) (Batteries Included, 1986), Appendix E: the picture files, their packing, the 32 bytes for colour cycling, and the brush, icon and fill files
+
 ### More links
 
 - [ST Picture Formats](https://temlib.org/AtariForumWiki/index.php/ST_Picture_Formats)

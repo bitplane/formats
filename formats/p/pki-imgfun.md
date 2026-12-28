@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["specification", "samples", "reverse engineering"]
+needs: ["specification", "samples", "reverse engineering", "documentation"]
 ---
 
 # PKI (ImgFun)
@@ -28,7 +28,7 @@ PKI format was new in ImgFun v1.01b (1993-04-17).
 
 ## How to recognise it
 
-PKI files start with ASCII "`PKI100`".
+PKI files start with ASCII "`PKI100`" (TrID, from 2 files).
 
 ## Versions and variants
 
@@ -36,7 +36,7 @@ Only one form is known. It came with ImgFun 1.01b; versions 0.99 and 1.00 don't 
 
 ## What opens it
 
-No open reader for the full picture was found.
+ImgFun itself, from version 1.01 on. No other reader was found.
 
 ### Software listed by the ArchiveTeam wiki
 
@@ -50,7 +50,9 @@ The following items are listed here for reference, but don't support PKI format.
 
 ## Documentation
 
-None found yet.
+No description of the layout was found.
+
+- The [manual of ImgFun 1.00](https://archive.org/details/graphgallry) (`graphgallry.zip` → `graphgallry/UTILS/IFSE100/IMGFUN.TXT`) lists the formats of that version. PKI is not among them yet.
 
 ## Samples
 
@@ -58,8 +60,10 @@ None recorded yet.
 
 ## Original software
 
-- ImgFun, IFSE101.ZIP; DOS; shareware
-- IFSE101.ZIP (DOS) at textfiles.com
+- [ImgFun 1.01](http://cd.textfiles.com/svgold/CDR15/IFSE101.ZIP) (June 1993), shareware for DOS, a 286 and a VGA card
+- [Pegasus Grafik 2](https://archive.org/details/pegasus_grafik_2) → `PROGRAMM/DOS_GRAF/IFSE10.ZIP`, 130,874 bytes, dated 12 June 1993 like version 1.01; the version inside was not checked
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -77,4 +81,5 @@ Not written yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/PKI_(ImgFun)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PKI_(ImgFun)), CC0
-- [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (PKI/ImgFun bitmap)
+- [TrID definition: PKI/ImgFun bitmap](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/b/bitmap-pki.trid.xml)
+- [Graphics Gallery disc](https://archive.org/details/graphgallry): `IMGFUN.TXT` and `README.TXT` of ImgFun 1.00

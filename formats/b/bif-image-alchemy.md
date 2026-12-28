@@ -7,17 +7,17 @@ extensions: ["bif"]
 mime_types: []
 platforms: ["DOS", "Windows", "Unix"]
 developers: ["Handmade Software"]
-first_released: "~1991"
-date_basis: "sourced"
+first_released: "<=1992"
+date_basis: "sourced; 1992-05"
 registry_ids:
   just_solve: "BIF (Image Alchemy)"
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
-needs: ["samples"]
+needs: ["date", "samples", "second reader"]
 ---
 
 # BIF (Image Alchemy)
@@ -34,12 +34,16 @@ The manual names the `.bif` that a person writes to describe a file, and five ki
 
 ## What opens it
 
-No open reader for the full picture was found.
+| Program | What it does |
+|---|---|
+| Image Alchemy (closed) | reads the raw picture through its `.bif` file; writes both files |
+
+This comes from the program's own manual. No open reader was found.
 
 ## Documentation
 
-- [Image Alchemy manual](http://tex.imm.uran.ru/alchemy.pdf), Appendix E
-See [Image Alchemy](https://fileformats.archiveteam.org/wiki/Image_Alchemy) for other versions.
+- [Image Alchemy manual](http://tex.imm.uran.ru/alchemy.pdf), Appendix E; also [on archive.org](https://archive.org/details/manualzilla-id-5894277), where the text can be searched
+- The manual of version 1.6 is the file `ALCHEMY.DOC` in [this package](https://archive.org/details/msdos_shareware_fb_ALCH16), Appendix E
 
 ## Samples
 
@@ -47,9 +51,12 @@ None recorded yet.
 
 ## Original software
 
-- Image Alchemy; DOS, Linux; converter; the format owner's own
-- Image Alchemy 1.10 for Linux and the user manual on archive.org
-- The file is a short text description, so test files can be typed by hand
+- [Image Alchemy 1.4](https://archive.org/details/msdos_shareware_fb_ALCHMY14) (March 1991), DOS, shareware; its manual doesn't have the format yet
+- [Image Alchemy 1.5.1](https://archive.org/details/msdos_shareware_fb_ALCV151) (December 1991), DOS
+- [Image Alchemy 1.6](https://archive.org/details/msdos_shareware_fb_ALCH16) (May 1992), DOS, with its manual and an addendum as text files
+- [Image Alchemy 1.10](https://archive.org/details/alchemy.1.10.tar) (1997), Linux; its page says that it works on a modern Linux once the old library `libc.so.5` is installed
+
+None of them was opened for this page. The file is a short text, so test files can be typed by hand.
 
 ## Related formats
 
@@ -85,7 +92,7 @@ Some of the manual's examples have a tag `channels` where the list has `planes`.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/BIF_(Image_Alchemy)>
+- Date: `ALCHEMY.DOC` of [Image Alchemy 1.6](https://archive.org/details/msdos_shareware_fb_ALCH16), 20 May 1992, describes the format; the manual of [version 1.4](https://archive.org/details/msdos_shareware_fb_ALCHMY14), March 1991, doesn't name it. The ArchiveTeam wiki says that it came with version 1.5
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/BIF_(Image_Alchemy)), CC0
 - <http://tex.imm.uran.ru/alchemy.pdf>
 - <https://archive.org/details/alchemy.1.10.tar>

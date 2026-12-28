@@ -6,7 +6,7 @@ kinds: ["raster", "document, catalogue or container"]
 extensions: ["sgf"]
 mime_types: []
 platforms: ["Windows"]
-developers: ["Mediascience"]
+developers: ["Mediascience", "Lycos"]
 first_released: "<=1999"
 date_basis: "sourced limit: the year of the skin maker"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "reverse engineering"]
+needs: ["reverse engineering"]
 ---
 
 # Sonique Skin
@@ -26,7 +26,7 @@ A skin for the music player Sonique. One file holds the settings, the JPEG pictu
 
 ## How to recognise it
 
-No description of the bytes was found.
+The first 8 bytes are `44 41 46 00 4C 49 53 54`, that is `DAF`, a zero byte and `LIST`. This comes from TrID, which looked at 31 files.
 
 ## Versions and variants
 
@@ -36,7 +36,8 @@ None recorded.
 
 | Program | What it does |
 |---|---|
-| Sonique | uses them |
+| Sonique (Windows, closed) | uses them |
+| Konvertor (Windows, closed) | reads it, by [its own list](https://www.logipole.com/formats-g-en.htm) |
 | Sonique Skinmaker X | makes them and can load finished ones. Its help was read, not the program |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -48,11 +49,22 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [`phantom.sgf`](https://github.com/SegenTra/Sonique-Skin-Makers/tree/0442083f93ac5eb736b8ac4ea64fb87c51726448/Sonique%20Skin%20Makers/skinpack/example%20skin), the example of the skin pack, together with the pictures, outlines and `phantom.ini` it was made from
+- [Customize.org archive](https://archive.org/details/customizeorgarchivestuff) → `sonique.zip`: 65 packed skins. The uploader warns of malware in the programs of this item
+- [Turtlesoup II: Razor](https://archive.org/details/turtlesoupII-razor): one skin in a ZIP archive
 
 ## Original software
 
-None recorded yet.
+The player:
+
+- [Level, April 1999](https://archive.org/details/LEVEL0499R) → `Shareware/Sonique/soniq90d.exe`: Sonique 0.90d
+- [Sonique 1.9](https://archive.org/details/Sonique_4PqR8S)
+- [Sonique 1.96](https://archive.org/details/tucows_193562_Sonique) (2002)
+- [Sonique 2 beta](https://archive.org/details/s2beta_103_install_202606) (2004), by Lycos
+
+[Programs that make skins](https://github.com/SegenTra/Sonique-Skin-Makers/tree/0442083f93ac5eb736b8ac4ea64fb87c51726448/Sonique%20Skin%20Makers): `skinpack/SkinMaker.exe` and `Skinmaker X v.51/ssx.exe`.
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -81,6 +93,8 @@ The help calls the file an archive much like a ZIP file. It doesn't say how it i
 
 ## Sources
 
+- [TrID definition: Sonique skin](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/s/skin-sgf.trid.xml)
+- [Konvertor's list](https://www.logipole.com/formats-g-en.htm), which calls it "Sonique 1 Skin"
 - [How to Make Skins](https://github.com/SegenTra/Sonique-Skin-Makers/blob/0442083f93ac5eb736b8ac4ea64fb87c51726448/Sonique%20Skin%20Makers/skinpack/How%20to%20Make%20Skins.txt)
 - [misc.txt](https://github.com/SegenTra/Sonique-Skin-Makers/blob/0442083f93ac5eb736b8ac4ea64fb87c51726448/Sonique%20Skin%20Makers/skinpack/misc.txt)
 - [pathdesc.txt](https://github.com/SegenTra/Sonique-Skin-Makers/blob/0442083f93ac5eb736b8ac4ea64fb87c51726448/Sonique%20Skin%20Makers/skinpack/Data/pathdesc.txt)

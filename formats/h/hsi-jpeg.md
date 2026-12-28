@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["hsi", "jpg"]
 mime_types: []
-platforms: []
+platforms: ["DOS", "Linux"]
 developers: ["Handmade Software"]
 first_released: "1991"
 date_basis: "sourced"
@@ -26,7 +26,7 @@ HSI JPEG is a proprietary raster graphics format associated with [Image Alchemy]
 
 ## How to recognise it
 
-Files begin with `hsi1`. The extension is `.hsi`; Image Alchemy's manual says `.jpg`.
+Files begin with `hsi1`, says the ArchiveTeam wiki. The extension is `.hsi`; Image Alchemy's manual says `.jpg`.
 
 ## Versions and variants
 
@@ -38,9 +38,10 @@ No open reader for the full picture was found.
 
 | Program | What it does |
 |---|---|
-| Image Alchemy (Handmade Software, closed) | original program: JPEG variant for images with few colours |
+| Image Alchemy (Handmade Software, closed) | original program: reads and writes it, with 256 colours |
+| GIF2JPG (Handmade Software, closed) | uses the format |
 
-This comes from an independent secondary source. No files have been opened to test it.
+This comes from the manual of Image Alchemy. No files have been opened to test it.
 
 ### Software listed by the ArchiveTeam wiki
 
@@ -50,7 +51,8 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-- [Image Alchemy manual](https://archive.org/details/alchemy.1.10.tar), archive.org
+- [Image Alchemy manual](https://archive.org/details/manualzilla-id-5894277), page 165: what the format is for, but not its layout; also [as PDF](http://tex.imm.uran.ru/alchemy.pdf)
+- `ALCHEMY.DOC` in the package of [version 1.6](https://archive.org/details/msdos_shareware_fb_ALCH16) (May 1992): the same text
 - [alchemy.doc](https://discmaster.textfiles.com/view/4573/ClipArt%20Heaven%202.iso/utility/alch162/alchemy.doc) on DiscMaster, from the ArchiveTeam wiki; not checked
 
 ## Samples
@@ -59,7 +61,11 @@ None recorded yet.
 
 ## Original software
 
-- [Image Alchemy 1.10](https://archive.org/details/alchemy.1.10.tar), Linux, archive.org; writes the format
+- [Image Alchemy 1.5.1](https://archive.org/details/msdos_shareware_fb_ALCV151) (December 1991), DOS
+- [Image Alchemy 1.6](https://archive.org/details/msdos_shareware_fb_ALCH16) (May 1992), DOS, with its manual and an addendum as text files
+- [Image Alchemy 1.10](https://archive.org/details/alchemy.1.10.tar) (1997), Linux; its page says that it works on a modern Linux once the old library `libc.so.5` is installed
+
+None of them was opened for this page. The option `--j` writes the format. The file `SAMPLE.JPG` in the DOS packages is an ordinary JPEG.
 
 ## Related formats
 
@@ -74,10 +80,12 @@ What the ArchiveTeam wiki says:
 
 An HSI JPEG file contains what looks like an embedded [JPEG](../j/jpeg.md) file, but which isn't quite in standard JPEG format.
 
+### What the manual says
+
+The format is for pictures with a palette of 256 colours. They often have large areas with only one or two colours, which JPEG packs badly and LZW packs well. The file is a mix of both. It can't be read as JPEG or JFIF. The makers offered the layout to anyone who asked.
+
 ## Open questions and notes
 
-- "a combination of JPEG and LZW compression"
-- also written by GIF2JPG
 - PNGCrushCS has a request for this format: [issue 822](https://github.com/Hawkynt/PNGCrushCS/issues/822)
 
 ## Sources
@@ -85,4 +93,6 @@ An HSI JPEG file contains what looks like an embedded [JPEG](../j/jpeg.md) file,
 - Date: <http://fileformats.archiveteam.org/wiki/HSI_JPEG>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/HSI_JPEG), CC0
 - <https://archive.org/details/alchemy.1.10.tar>
+- [Image Alchemy manual](https://archive.org/details/manualzilla-id-5894277)
+- `ALCHEMY.DOC` of [Image Alchemy 1.6](https://archive.org/details/msdos_shareware_fb_ALCH16)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (HSI JPEG bitmap)

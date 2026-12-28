@@ -40,7 +40,7 @@ Files start with the header of MSX binary files, whose first byte is `FE`. Only 
 
 | Program | What it does |
 |---|---|
-| [MSX Sketch Tools](https://marmsx.msxall.com/projetos/sketch/english.php) (Java) | converts all three kinds |
+| [MSX Sketch Tools](https://github.com/MarMSX/Sketch) (Java, GPL-3.0; [its website](https://marmsx.msxall.com/projetos/sketch/english.php)) | converts all three kinds |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -54,7 +54,11 @@ None found yet.
 
 ## Original software
 
-None found yet.
+In the [TOSEC set for the MSX](https://archive.org/details/MSX_MSX_TOSEC_2012_04_23) at the Internet Archive:
+
+- Aquarela (1989), by Paulisoft: [disk 1](https://archive.org/download/MSX_MSX_TOSEC_2012_04_23/MSX_MSX_TOSEC_2012_04_23.zip/MSX%20MSX%20%5BTOSEC%5D%2FMSX%20MSX%20-%20Applications%20-%20%5BDSK%5D%20%28TOSEC-v2012-04-15_CM%29%2FAquarela%20%281989%29%28Paulisoft%20Informatica%29%28BR%29%28Disk%201%20of%202%29.zip) and [disk 2](https://archive.org/download/MSX_MSX_TOSEC_2012_04_23/MSX_MSX_TOSEC_2012_04_23.zip/MSX%20MSX%20%5BTOSEC%5D%2FMSX%20MSX%20-%20Applications%20-%20%5BDSK%5D%20%28TOSEC-v2012-04-15_CM%29%2FAquarela%20%281989%29%28Paulisoft%20Informatica%29%28BR%29%28Disk%202%20of%202%29.zip)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -73,3 +77,5 @@ None recorded yet.
 - Date: <https://msxall.com/articles/aquarela> (the program is from 1989)
 - <https://marmsx.msxall.com/projetos/sketch/aquarela_en.php>
 - <https://marmsx.msxall.com/projetos/sketch/formats.php>
+- [MSX Sketch Tools: README](https://github.com/MarMSX/Sketch/blob/5cf5b6929f6f2a19ba6666ae8133c2280ca9cd57/README.md)
+- [TOSEC set for the MSX](https://archive.org/details/MSX_MSX_TOSEC_2012_04_23): list of its files

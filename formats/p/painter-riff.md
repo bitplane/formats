@@ -67,7 +67,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Fractal Design Painter 1.2](https://winworldpc.com/product/fractal-design-painter) (1992), Windows, at WinWorld
+- [Painter 3](https://archive.org/details/fdp-2.0) (1994), Windows, an image of the installer
+- [Painter 4](https://archive.org/details/fractaldesignpainter4_pa40cd2) (1995) and [Painter 5](https://archive.org/details/fractaldesignpainter5_pa50cd1) (1997), Windows and Mac
+- [Painter 6](https://archive.org/details/painter-6), by MetaCreations, and later versions by Corel
+
+None of them was opened for this page.
 
 ## Related formats
 

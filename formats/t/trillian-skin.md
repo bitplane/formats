@@ -7,8 +7,8 @@ extensions: ["zip"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Cerulean Studios"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2002"
+date_basis: "sourced limit: a program of September 2002 that is said to have skins in XML; 2002-09"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "documentation"]
+needs: ["date", "documentation"]
 ---
 
 # Trillian Skin
@@ -26,7 +26,7 @@ A skin for the chat program Trillian: a folder with a short description, XML fil
 
 ## How to recognise it
 
-A folder or ZIP archive with the files `desc.ini` and `trillian.xml`.
+A folder or ZIP archive with the files `desc.ini` and `trillian.xml`. TrID looked at 19 zipped skins: these have `desc.txt` and `trillian.xml`, and pictures in BMP and ICO.
 
 ## Versions and variants
 
@@ -47,11 +47,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [TrillianLiveMessagewindow](https://github.com/dizzy-egg/TrillianLiveMessagewindow/tree/3ebdb2f88a9415aaa50b4d61a6079f8f04ddb439/skins): two skins for Trillian 5 with all their files, `TrillianLiveMessagewindow` and `windows`; the first one also [as a ZIP archive](https://github.com/dizzy-egg/TrillianLiveMessagewindow/blob/3ebdb2f88a9415aaa50b4d61a6079f8f04ddb439/TrillianLiveMessagewindow.zip)
 
 ## Original software
 
-None recorded yet.
+- [Trillian 0.52](https://archive.org/details/trillian-v0.5x), the oldest version found
+- [Trillian 0.70 to 0.73](https://archive.org/details/trillian-v0.7x) and [0.74](https://archive.org/details/tucows_193885_Trillian) (2002)
+- [Trillian Pro 1.0](https://archive.org/details/trillianpro-v1.0) and [2.0](https://archive.org/details/trillianpro-v2.0x)
+- [Trillian 3.0 and 3.1](https://archive.org/details/trillian-v3.x)
+- [Trillian 4.0](https://archive.org/details/trillian-v4.0)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -74,11 +80,12 @@ A button has one picture each for lying flat, for the pointer above it, pressed 
 
 ## Open questions and notes
 
-- This rests on one skin for Trillian 5. Older skins may be built in another way.
+- The layout above rests on one skin for Trillian 5. Older skins differ at least in `desc.txt` and the BMP pictures.
 
 ## Sources
 
-- Date: no source
+- Date: [Trillian 0.74](https://archive.org/details/tucows_193885_Trillian), described as "a skinnable interface that uses XML"
+- [TrID definition: Trillian zipped Skin](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/t/trill-skin.trid.xml)
 - [TrillianLiveMessagewindow, README](https://github.com/dizzy-egg/TrillianLiveMessagewindow/blob/3ebdb2f88a9415aaa50b4d61a6079f8f04ddb439/README.md)
 - [TrillianLiveMessagewindow, desc.ini](https://github.com/dizzy-egg/TrillianLiveMessagewindow/blob/3ebdb2f88a9415aaa50b4d61a6079f8f04ddb439/skins/TrillianLiveMessagewindow/desc.ini)
 - [TrillianLiveMessagewindow, trillian.xml](https://github.com/dizzy-egg/TrillianLiveMessagewindow/blob/3ebdb2f88a9415aaa50b4d61a6079f8f04ddb439/skins/TrillianLiveMessagewindow/trillian.xml)

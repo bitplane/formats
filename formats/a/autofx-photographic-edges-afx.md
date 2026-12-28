@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["autoFX"]
-opened_by: "unproven decoder only"
+opened_by: "closed program only"
 status: researched
-needs: ["date", "versions", "original software"]
+needs: ["date", "versions"]
 ---
 
 # AutoFX PhotoGraphic Edges AFX
@@ -38,6 +38,8 @@ None recorded yet.
 |---|---|
 | PNGCrushCS (C#, LGPL-3.0, 2025-26) | unpacks the pictures inside: layout from: real sample files; twelve samples; pulls out the picture JPEG by the offset in the header; the edge settings are not read; own claims: written files checked with XnView, ffmpeg |
 | XnView | named in its format list, depth unknown |
+| Konvertor (Windows, closed) | reads it, by [its own list](https://www.logipole.com/formats-g-en.htm) |
+| Photo/Graphic Edges (Windows, Mac, closed) | the original program |
 
 PNGCrushCS says its layout came from: real sample files.
 
@@ -50,10 +52,22 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - [dexvert samples: autoFX](https://sembiance.com/fileFormatSamples/image/autoFX/)
+- [Photo/Graphic Edges 4, four discs](https://archive.org/details/photo-graphic-edges-never-do-square-again), all together 11,280 files. The files on the first disc date from May 1998 on, the others from November and December 1999:
+
+| Disc | `.afx` files | Folders |
+|---|---|---|
+| 1 | 2,457 | `Light Tiles`, `Matte Textures`, `Volume IV` and others |
+| 2 | 2,829 | `Volume V` to `Volume VII` |
+| 3 | 2,375 | `Volume VIII`, `Volume IX` and others |
+| 4 | 3,619 | `Volume XI` to `Volume XVII` |
 
 ## Original software
 
-None recorded yet.
+- [Photo/Graphic Edges 4.01](https://archive.org/details/photo-graphic-edges-never-do-square-again) (1999) → disc 1, `PGE401.EXE`. The notes on the disc say that it works alone or as a plug-in for Photoshop, on Windows and the Mac
+- [Demo of Photo/Graphic Edges 6](https://archive.org/details/CMCD0404) (2003) → `Software/Demo/AutoFX/PGE6_Demo_Setup.exe`
+- [Photo/Graphic Edges, volume 1](https://archive.org/details/auto-fx-graphic-photo-edges-vol-1) (1995): only pictures, and these are TIFF files, not `.afx`
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -74,3 +88,5 @@ From PNGCrushCS, which worked it out from 12 files; there is no other source. Nu
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 52
 - [PNGCrushCS: AutoFx](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/AutoFx/AutoFxFile.cs)
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `Auto FX PhotoGraphic Edges image`
+- [Konvertor's list](https://www.logipole.com/formats-g-en.htm)
+- [Photo/Graphic Edges 4](https://archive.org/details/photo-graphic-edges-never-do-square-again): lists of the files, `README.TXT`

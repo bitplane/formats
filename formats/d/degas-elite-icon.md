@@ -46,6 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
+- [DEGAS Elite manual](https://archive.org/details/degas-elite-integral-solutions) (Batteries Included, 1986), Appendix E, page 76: the layout, with an example
 - [ST Picture Formats](https://temlib.org/AtariForumWiki/index.php/ST_Picture_Formats)
 
 ## Samples
