@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "reverse engineering"]
+needs: ["date", "reverse engineering"]
 ---
 
 # Spline scene (SPLINE)
@@ -37,6 +37,7 @@ None recorded.
 | Program | What it does |
 |---|---|
 | [Spline](https://spline.design/) (closed) | the program itself; saves and loads the files |
+| [react-spline](https://github.com/splinetool/react-spline) | shows `.splinecode` files in a web page, with the maker's runtime |
 
 ## Documentation
 
@@ -44,7 +45,7 @@ None recorded.
 
 ## Samples
 
-None recorded yet.
+- Two scenes in the `.splinecode` form, from the examples of Spline's own [React component](https://github.com/splinetool/react-spline/blob/0e93b105f2bbb4d0520bf6e98d20bfb650d36408/README.md): [first](https://prod.spline.design/6Wq1Q7YGyM-iab9i/scene.splinecode), [second](https://prod.spline.design/KFonZGtsoUXP-qx7/scene.splinecode)
 
 ## Original software
 

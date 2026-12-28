@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "reverse engineering"]
+needs: ["date", "reverse engineering"]
 ---
 
 # Stata graph (GPH)
@@ -26,7 +26,7 @@ Graphs of Stata, a program for statistics. The usual kind keeps the numbers behi
 
 ## How to recognise it
 
-Newer files start with `StataFileTM:00001:01`, by TrID's list.
+Newer files start with `StataFileTM:00001:01`, by TrID's list. Files of the live kind go on with `000:LiveGPH:`, by a [signature made from 65 files](https://github.com/glepore70/pronom-research/blob/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/g/gph2/Stata-Graph-1.0-signature-file.xml).
 
 ## Versions and variants
 
@@ -51,11 +51,12 @@ The live kind has a version of its own: 7 in Stata 17, 8 in Stata 18. Stata 17 c
 
 ## Samples
 
-None recorded yet.
+- [`Forecast_Changes_Zoomed.gph`](https://github.com/glepore70/pronom-research/blob/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/g/gph2/Forecast_Changes_Zoomed.gph) (12,066 bytes), [`Forecast_Levels_Zoomed.gph`](https://github.com/glepore70/pronom-research/blob/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/g/gph2/Forecast_Levels_Zoomed.gph) (13,232 bytes) and [`Figure_4G.gph`](https://github.com/glepore70/pronom-research/blob/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/g/gph2/Figure_4G.gph) (14,082 bytes)
+- [The folder they are in](https://github.com/glepore70/pronom-research/tree/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/g/gph2), 65 graphs collected by G. Lepore
 
 ## Original software
 
-[Stata 3, student version](https://archive.org/details/wadsworth-publishing-stata-3-student-version-1992-10-english-3.5-720-kb) from 1992. Graphs of that time are of the old kind. It was not opened for this page.
+[Stata 3, student version](https://archive.org/details/wadsworth-publishing-stata-3-student-version-1992-10-english-3.5-720-kb) from 1992. Graphs of that time are of the old kind.
 
 ## Related formats
 

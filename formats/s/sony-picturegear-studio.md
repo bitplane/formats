@@ -74,7 +74,10 @@ No description of the layouts was found. These manuals say how to use the progra
 
 ## Samples
 
-None recorded yet.
+On the second [installation CD of the Clié NX70V](https://archive.org/details/SonyClie_PEG-NX70V_Installation), the French and German one, `CLIE_CD2_PEGNX70V_FRGR_v1.0.iso`:
+
+- [`02_0621_Geschäftswelt 3 blau.amd`](https://archive.org/download/SonyClie_PEG-NX70V_Installation/CLIE_CD2_PEGNX70V_FRGR_v1.0.iso/PC%2FDe%2FPictureGear%20Studio%2FAddOn%2FAlbumDesign%2F02_0621_Gesch%C3%A4ftswelt%203%20blau.amd) (1,065,325 bytes) and [`02_0602_Geschäftswelt 1 rot.amd`](https://archive.org/download/SonyClie_PEG-NX70V_Installation/CLIE_CD2_PEGNX70V_FRGR_v1.0.iso/PC%2FDe%2FPictureGear%20Studio%2FAddOn%2FAlbumDesign%2F02_0602_Gesch%C3%A4ftswelt%201%20rot.amd) (1,296,623 bytes), album designs, in `PC/De/PictureGear Studio/AddOn/AlbumDesign`
+- [`Créer des albums avec PictureGear Studio.amu`](https://archive.org/download/SonyClie_PEG-NX70V_Installation/CLIE_CD2_PEGNX70V_FRGR_v1.0.iso/PC%2FFr%2FPictureGear%20Studio%2FAddOn%2FSamples%2FCr%C3%A9er%20des%20albums%20avec%20PictureGear%20Studio.amu) (6,575,000 bytes), a finished album, in `PC/Fr/PictureGear Studio/AddOn/Samples`
 
 ## Original software
 
@@ -82,8 +85,6 @@ None recorded yet.
 - [Installation CD of the Clié NX70V](https://archive.org/details/SonyClie_PEG-NX70V_Installation) → `PC/En/PictureGear Studio`: version 1.0
 - [CD of the DPP-FP30 printer](https://archive.org/details/dpp-fp30) (2004), with version 2.0
 - [PictureGear 4.0](https://archive.org/details/picture-gear-4.0) and [4.1](https://archive.org/details/picture-gear-4.1): an older and different program. Whether it knows these files is not known
-
-None of them was opened for this page.
 
 ## Related formats
 

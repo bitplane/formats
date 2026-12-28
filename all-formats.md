@@ -1,6 +1,6 @@
 # All formats
 
-6635 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+6636 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -857,6 +857,7 @@
 | ~1990 | [SDW (AmiDraw)](formats/s/sdw-amidraw.md) | sdw | vector | closed program only |
 | ~1990 | [Segmented Hypergraphics](formats/s/segmented-hypergraphics.md) | shg mrb | document, catalogue or container | open tool |
 | ?1990 | [Semi-Graphic logos Editor](formats/s/semi-graphic-logos-editor.md) | sge | text or character art | open tool |
+| <=1990 | [SGI radiosity geometry](formats/s/sgi-gfo.md) | gfo | 3D model or scene | open tool |
 | 1990 | [Sheet Lightning design](formats/s/sheet-lightning-design.md) | grd grp par | 3D model or scene | original software |
 | <=1990 | [Sierra SCI palette](formats/s/sierra-sci-palette.md) | pal | raster, game graphics, sprite or bitmap font | open tool |
 | 1990 | [SNES tile graphics (4bpp / mode 7)](formats/s/snes-tile-graphics.md) | sfc 4bpp | game graphics, sprite or bitmap font | open tool |
@@ -1870,15 +1871,13 @@
 | <=1995 | [SEGA 3D (Sega Saturn model as text)](formats/s/sega-3d-text.md) |  | 3D model or scene | original software |
 | ~1995 | [Seiko SPM](formats/s/seiko-spm.md) | xqd xqf | scientific or geospatial | open tool |
 | <=1995 | [SGI (image file format)](formats/s/sgi-image-file-format.md) | sgi bw rgb rgba | raster | library |
-| <=1995 | [SGI radiosity geometry](formats/s/sgi-gfo.md) | gfo | 3D model or scene | closed program only |
 | 1995 | [SGX](formats/s/sgx.md) | svg sgx | vector | open tool |
 | <=1995 | [Shadow of the Horned Rat sprite (.bop, .fol, .pal)](formats/h/horned-rat-bop.md) | bop fol pal | raster, game graphics, sprite or bitmap font | open tool |
 | <=1995 | [Shapefile](formats/s/shapefile.md) | shp shx sbn sbx | vector | open tool |
-| <=1995 | [Silicon Graphics BIN object](formats/s/sgi-powerflip-bin.md) | bin | 3D model or scene | original software |
+| <=1995 | [Silicon Graphics BIN object](formats/s/sgi-powerflip-bin.md) | bin | 3D model or scene | open tool |
 | <=1995 | [Silicon Graphics polyhedron (PHD)](formats/p/performer-phd.md) | phd | 3D model or scene | original software |
 | <=1995 | [SIMNET S1000 control file (S1K)](formats/s/simnet-s1000-control.md) | s1k | 3D model or scene | closed program only |
 | <=1995 | [SMV video (Psygnosis)](formats/p/psygnosis-smv.md) | smv | animation | open tool |
-| ~1995 | [SolidWorks sketch](formats/s/solidworks-sketch.md) | ske | vector | nothing found |
 | 1995 | [SPDL (Standard Page Description Language)](formats/s/spdl-standard-page-description-language.md) |  | document, catalogue or container | nothing found |
 | <=1995 | [Spooky Sprites](formats/s/spooky-sprites.md) | trs trp tre tru | game graphics, sprite or bitmap font | open tool |
 | ~1995 | [ST-CAD drawing](formats/s/st-cad-drawing.md) | dvg ptp sym | vector | nothing found |
@@ -2135,6 +2134,7 @@
 | <=1996 | [SIMM bone file](formats/s/simm-bone-file.md) | phd dat | 3D model or scene, scientific or geospatial | closed program only |
 | <=1996 | [Sizzler animation](formats/s/sizzler-animation.md) | sprite spr | animation, raster | original software |
 | 1996 | [SMAUG ANSI Executable](formats/s/smaug-ansi-executable.md) | com | text or character art | nothing found |
+| <=1996 | [SolidWorks sketch](formats/s/solidworks-sketch.md) | ske | vector | original software |
 | 1996 | [Sony DSC-F1 Cyber-shot PMP](formats/s/sony-dsc-f1-cyber-shot-pmp.md) | pmp | camera raw | open tool |
 | ~1996 | [Spaceward Graphics](formats/s/spaceward-graphics.md) | r g b a cvs rir | raster | closed program only |
 | <=1996 | [SPIHT coded images](formats/s/spiht.md) | ims lsp | raster | library |
@@ -4915,6 +4915,7 @@
 | <=2019 | [Malie DZI picture list](formats/m/malie-dzi.md) | dzi | raster, document, catalogue or container | open tool |
 | 2019 | [MIAF](formats/m/miaf.md) |  | raster | library |
 | <=2019 | [NeoX mesh](formats/n/neox-mesh.md) | mesh gim mtg | 3D model or scene | open tool |
+| <=2019 | [Orbit Multiresolution Image](formats/o/orbit-multiresolution-image.md) | omi | raster, scientific or geospatial | original software |
 | ~2019 | [Pixelorama PXO](formats/p/pixelorama-pxo.md) | pxo | animation | open tool |
 | <=2019 | [Poly-Raster image](formats/p/poly-raster.md) | pri | raster, animation | open tool |
 | 2019 | [SBAnimation text animation](formats/s/sbanimation.md) | sbanim | animation | open tool |
@@ -10995,6 +10996,7 @@
 - OIF: see [IRAF OIF image](formats/i/iraf-imh.md)
 - OIF: see [Olympus FluoView Image](formats/o/olympus-fluoview-image.md)
 - OLS: see [Olympus LEXT OLS3000](formats/o/olympus-lext-ols.md)
+- OMI: see [Orbit Multiresolution Image](formats/o/orbit-multiresolution-image.md)
 - OMOD: see [Platoon model (OBST, DUMY)](formats/p/platoon-obst-model.md)
 - OMP skin: see [Charamin OMP skin](formats/o/omp-skin.md)
 - ON84: see [NMC Office Note 84 packed grid](formats/n/nmc-office-note-84.md)

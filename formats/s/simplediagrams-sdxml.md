@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "second reader"]
+needs: ["date", "second reader"]
 ---
 
 # SimpleDiagrams sdxml
@@ -48,7 +48,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+Drawings for the manual of Unity's Input System, the first two with a finished PNG beside them:
+
+- [`InteractionsDiagram.sdxml`](https://github.com/Unity-Technologies/InputSystem/blob/2fdaceac36f14640cfd84705f6a1066ea8fcc1a8/Packages/com.unity.inputsystem/Documentation~/Images/InteractionsDiagram.sdxml) (94,238 bytes)
+- [`InputArchitectureLowLevel.sdxml`](https://github.com/Unity-Technologies/InputSystem/blob/2fdaceac36f14640cfd84705f6a1066ea8fcc1a8/Packages/com.unity.inputsystem/Documentation~/Images/InputArchitectureLowLevel.sdxml) (181,624 bytes)
+- [`TheConcepts.sdxml`](https://github.com/Unity-Technologies/InputSystem/blob/2fdaceac36f14640cfd84705f6a1066ea8fcc1a8/Docs/Presentation/TheConcepts.sdxml) (32,488 bytes), one of six of a talk
 
 ## Original software
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "specification", "samples", "software that opens it"]
+needs: ["date", "specification", "software that opens it"]
 ---
 
 # Soft-Logik font (PageStream)
@@ -53,7 +53,7 @@ None found from the maker beyond the page of the manual below.
 
 ## Samples
 
-None recorded yet.
+- [Cubi](https://aminet.net/package/text/tfont/cubi) on Aminet, a font of 2002 made with TypeSmith: `Cubi.dmf` (27,020 bytes) with `Cubi.fm` (562 bytes), and the same font as TrueType beside it
 
 ## Original software
 

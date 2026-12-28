@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification"]
+needs: ["date", "specification"]
 ---
 
 # SkinMagic skin
@@ -45,7 +45,10 @@ None recorded.
 
 ## Samples
 
-None recorded yet.
+Ten skins lie in the top folder of [a program for card readers](https://github.com/LEOch007/mfc--Reader/tree/59b541a4918a6a5c0ac0fe4cf2dcbd9ba9743589) that uses the library, among them:
+
+- [`x-plus.smf`](https://github.com/LEOch007/mfc--Reader/blob/59b541a4918a6a5c0ac0fe4cf2dcbd9ba9743589/x-plus.smf) (35,867 bytes); it begins as described above
+- [`Devior.smf`](https://github.com/LEOch007/mfc--Reader/blob/59b541a4918a6a5c0ac0fe4cf2dcbd9ba9743589/Devior.smf) (32,214 bytes), [`Kromo.smf`](https://github.com/LEOch007/mfc--Reader/blob/59b541a4918a6a5c0ac0fe4cf2dcbd9ba9743589/Kromo.smf) (34,427 bytes) and [`corona.smf`](https://github.com/LEOch007/mfc--Reader/blob/59b541a4918a6a5c0ac0fe4cf2dcbd9ba9743589/corona.smf) (72,710 bytes)
 
 ## Original software
 

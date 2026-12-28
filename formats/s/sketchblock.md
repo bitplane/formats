@@ -61,10 +61,8 @@ None recorded yet.
 
 The [author's page](https://www.broad.ology.org.uk/amiga/sketchblock/) says where to get it:
 
-- version 2.6 at OS4Depot, which the author calls a basic demo
+- version 2.6 at [OS4Depot](http://os4depot.net/?function=showfile&file=graphics/edit/sketchblock.lha) (21 May 2014), which the author calls a basic demo
 - version 3, "Professional Edition", for sale in the AmiStore
-
-Neither was opened for this page.
 
 ## Related formats
 
