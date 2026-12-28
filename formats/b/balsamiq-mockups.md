@@ -5,7 +5,7 @@ also_known_as: ["Balsamiq Wireframes", "Balsamiq Mockups Markup Language"]
 kinds: ["vector", "document, catalogue or container"]
 extensions: ["bmml", "bmpr"]
 mime_types: []
-platforms: ["Windows", "macOS", "web"]
+platforms: ["Windows", "macOS", "Web"]
 developers: ["Balsamiq"]
 first_released: "2008"
 date_basis: "sourced: [Balsamiq on Wikipedia](https://en.wikipedia.org/wiki/Balsamiq), first release of the program, June 2008"

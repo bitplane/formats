@@ -5,7 +5,7 @@ also_known_as: ["FluxTime Studio clip"]
 kinds: ["animation"]
 extensions: ["ftc"]
 mime_types: []
-platforms: ["web"]
+platforms: ["Web"]
 developers: []
 first_released: ""
 date_basis: "no source"

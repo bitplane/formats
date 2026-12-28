@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector", "document, catalogue or container"]
 extensions: ["bfly", "tbfly"]
 mime_types: []
-platforms: ["Windows", "Linux", "Android", "web"]
+platforms: ["Windows", "Linux", "Android", "Web"]
 developers: ["Linwood"]
 first_released: "2023"
 date_basis: "sourced: [Butterfly 2.0](https://www.linwood.dev/butterfly/2.0/), first stable version with the archive layout, 24 December 2023"

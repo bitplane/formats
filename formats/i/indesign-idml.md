@@ -3,7 +3,7 @@ id: indesign-idml
 name: "InDesign Markup Language (IDML)"
 also_known_as: ["IDML", "Adobe InDesign Markup Language", "InDesign Snippet", "ICML", "InCopy document"]
 kinds: ["document, catalogue or container", "vector"]
-extensions: ["idml", "idms", "icml", "icmt", "icma"]
+extensions: ["idml", "idms", "icml", "icmt", "icma", "icap", "idap"]
 mime_types: ["application/vnd.adobe.indesign-idml-package"]
 platforms: ["Windows", "macOS"]
 developers: ["Adobe"]
@@ -24,7 +24,7 @@ needs: ["samples", "date"]
 
 The open form of Adobe InDesign documents, for exchange and for older versions of the program. It is a ZIP archive with XML files that hold pages, frames, outlines, texts, styles and colours. InDesign CS4 was the first version with it. Adobe published a specification with a schema.
 
-Single parts of a document are written as one XML file without an archive: snippets (`.idms`), InCopy stories (`.icml`, templates `.icmt`) and InCopy assignments (`.icma`).
+Single parts of a document are written as one XML file without an archive: snippets (`.idms`), InCopy stories (`.icml`, templates `.icmt`) and InCopy assignments (`.icma`). There are also packages: `.icap` for InCopy and `.idap` for InDesign ([Wikipedia](https://en.wikipedia.org/wiki/Adobe_InDesign)). What is inside them was not checked.
 
 ## How to recognise it
 
